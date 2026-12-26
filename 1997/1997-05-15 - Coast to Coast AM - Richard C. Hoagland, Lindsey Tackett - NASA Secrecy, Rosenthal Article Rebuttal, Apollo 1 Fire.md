@@ -213,7 +213,7 @@ The only problem I see with you is it seems you're not asleep. But and that was 
 All right, mind control. Well, if 90% of the American people sit down and watch the evening news, and they get an agenda instead of the truth, their minds are being controlled. So to that degree, we have mind control. Is would that be right, Richard?
 
 [00:31:08] Richard C. Hoagland:  
-Well, let me give you an example of what I call inadvertent mind control on the Heaven's Gate thing. You know, since obviously I've been now linked to it, what I did was on our show raise the question, which I had not heard anyone else in any media coverage in any interview situation raise, which is how do we really know these people committed suicide? and I did that because I just wanted to inject a note of questioning into a set of assumptions. Everyone covering the story assumed that these people would do what they did in the ways that they did it, and yet when I was looking at the interviews with members of this group, and I I don't even want to call it a cult because I think that's a very pejorative. These people had sincerely held beliefs. Nichelle Nichols, who was a friend of mine, her brother died in this scenario, and we you know need to respect those people for being people first and foremost.
+Well, let me give you an example of what I call inadvertent mind control on the Heaven's Gate thing. You know, since obviously I've been now linked to it, what I did was on our show raise the question, which I had not heard anyone else in any media coverage in any interview situation raise, which is how do we really know these people committed suicide? and I did that because I just wanted to inject a note of questioning into a set of assumptions. Everyone covering the story assumed that these people would do what they did in the ways that they did it, and yet when I was looking at the interviews with members of this group, and I don't even want to call it a cult because I think that's a very pejorative. These people had sincerely held beliefs. Nichelle Nichols, who was a friend of mine, her brother died in this scenario, and we you know need to respect those people for being people first and foremost.
 
 [00:32:06] Art Bell:  
 Richard,
@@ -222,7 +222,7 @@ Richard,
 I have no idea where they are right now. Anyway, my my my my point was this: if you don't ask questions, if you don't go against the standard wisdom. You never learn anything. So I asked the question, and opened myself up, obviously, to the accusation that somehow I am linked. You know, this investigation is somehow linked to this particular group of individuals.
 
 [00:32:31] Art Bell:  
-Yes, Richard, but I I said clearly last night, Richard, that you had had nothing to say about Heaven's Gate prior to the event. What you said came long after the event. There is no way you could be connected to the event itself. Period.
+Yes, Richard, but I said clearly last night, Richard, that you had had nothing to say about Heaven's Gate prior to the event. What you said came long after the event. There is no way you could be connected to the event itself. Period.
 
 [00:32:48] Richard C. Hoagland:  
 No, but in Time Magazine, before we even talked about it, before I raised the question,
@@ -555,7 +555,7 @@ That you. That's right. He asked. His exact words were, I wanted, I wanted the a
 His language translating to the most irate.
 
 [00:59:38] Lindsey Tackett:  
-Right. And and then I I said you got you mean to tell me that you got twenty four but you only printed six or have a mini? And he said, well maybe it was about twenty. And those and those were his exact words. And I mean, as as the thirty minutes or so progressed, the things that he was saying were just absolutely incredible. What? Well, I'll give you an example. As as the minutes progress, I started to ask him about well why didn't you want to why did why did you want to put such a slant on it why didn't you want to have more of a less of a derogatory slant and why didn't you want to have more of one favorable to Richard's position and he said it's not it's because the people don't want to hear that stuff they want to hear the screaming wackos and all that stuff he didn't want it in that way but but he those were his in essence what he was saying he wanted
+Right. And and then I said you got you mean to tell me that you got twenty four but you only printed six or have a mini? And he said, well maybe it was about twenty. And those and those were his exact words. And I mean, as as the thirty minutes or so progressed, the things that he was saying were just absolutely incredible. What? Well, I'll give you an example. As as the minutes progress, I started to ask him about well why didn't you want to why did why did you want to put such a slant on it why didn't you want to have more of a less of a derogatory slant and why didn't you want to have more of one favorable to Richard's position and he said it's not it's because the people don't want to hear that stuff they want to hear the screaming wackos and all that stuff he didn't want it in that way but but he those were his in essence what he was saying he wanted
 
 [01:00:27] Richard C. Hoagland:  
 Well what were his precise words if you can remember
@@ -603,7 +603,7 @@ Was atrocious,
 More or less. What did he say?
 
 [01:02:53] Lindsey Tackett:  
-Well, he said that that he couldn't see anything. You were just pointing out to him natural structures, and and you were a charlatan. You were pointing out things that had no consequence as being unnatural or alien structures. Which I I commented and said, look, Mr. Rosenthal, you can see a shadow on the shard, and that's what's questioning me because I wonder I wanted that explained. If that's just an artifact, which it ought, then why in the heck does it have a shadow?
+Well, he said that that he couldn't see anything. You were just pointing out to him natural structures, and and you were a charlatan. You were pointing out things that had no consequence as being unnatural or alien structures. Which I commented and said, look, Mr. Rosenthal, you can see a shadow on the shard, and that's what's questioning me because I wonder I wanted that explained. If that's just an artifact, which it ought, then why in the heck does it have a shadow?
 
 [01:03:26] Art Bell:  
 All right. On that note, both of you hold on a moment. We have reached the bottom of the hour. We have a man, Lindsey Tackett, who talked with Mr. Rosenthal earlier today. And some conversation it was indeed. I'm Art Bell, and this is CBC.
@@ -711,7 +711,7 @@ That's right, and and I said, I could not believe it. I mean, all of these peopl
 What about Gordon Cooper?
 
 [01:10:29] Lindsey Tackett:  
-I I mentioned Gordon Cooper. I I said, well, if you don't like Doctor Mitchell, then what do you have against Gordon Cooper? Is it Colonel? Is he a Colonel? A Major.
+I mentioned Gordon Cooper. I I said, well, if you don't like Doctor Mitchell, then what do you have against Gordon Cooper? Is it Colonel? Is he a Colonel? A Major.
 
 [01:10:40] Richard C. Hoagland:  
 I don't remember his military rank.
@@ -726,7 +726,7 @@ I do know that he was an astronaut. Right. Who who was at one point on the fast 
 That's right. I'll be damned! I didn't know that. So anyway, what did Mr. Rosenthal have to have to say about Gordon Cooper?
 
 [01:11:16] Lindsey Tackett:  
-Well, I I mentioned his experiences and and and I said, well and and this is where it started to get violent. Not you know not violent, violent, but he started to show his weakness, withholding his composure, not Richard. he he said, let me use exact words here. I mentioned well well if you don't like Dr. Mitchell, Mr. Mr. Rosen Rosenthal, then what about Gordon Cooper? What do you have against Gordon Cooper? And then there were little chuckles after he said Gordon Cooper, and but there wasn't the guffaws it was with Dr. Mitchell, and he said well well what what does Dr. What does Edgar I mean Gordon Cooper have to do with anything? And I said well you don't know about his was it the UN? Did he go to the UN and talk about?
+Well, I mentioned his experiences and and and I said, well and and this is where it started to get violent. Not you know not violent, violent, but he started to show his weakness, withholding his composure, not Richard. he he said, let me use exact words here. I mentioned well well if you don't like Dr. Mitchell, Mr. Mr. Rosen Rosenthal, then what about Gordon Cooper? What do you have against Gordon Cooper? And then there were little chuckles after he said Gordon Cooper, and but there wasn't the guffaws it was with Dr. Mitchell, and he said well well what what does Dr. What does Edgar I mean Gordon Cooper have to do with anything? And I said well you don't know about his was it the UN? Did he go to the UN and talk about?
 
 [01:12:01] Richard C. Hoagland:  
 Yes.
@@ -954,7 +954,7 @@ That's right.
 You have propaganda institutions designed to get people to believe and to think what the government wants you to believe. This is so scary and frightening. I know. What Lindsey discovered in his twenty-year-old way was that that attitude: we will control what you see, we will control what you hear, we will control what you think. What's important? That attitude apparently tonight is alive and well in the largest press organization in the world.
 
 [01:31:08] Art Bell:  
-It's so serious, Richard, because when the Associated Press dispatches a story over the wire, as we just learned, it is then virtually reprinted by probably 90% of all the newspapers across America. That means that you've got one central source of information, and I use the word the word information, not news, because in this case it's quite obvious that what passed for a news story was actually actually belonged on the op-ed page or as an editorial, where it would have been just fine. This is a very non-trivial delineation between news and editorial comment. And as you point out, if we have now crossed that line, then we're in a very very different America. So I I think that the appeal to Mister Rosenthal should be made on journalistic integrity grounds rather than getting into an argument about you or for that matter me.
+It's so serious, Richard, because when the Associated Press dispatches a story over the wire, as we just learned, it is then virtually reprinted by probably 90% of all the newspapers across America. That means that you've got one central source of information, and I use the word the word information, not news, because in this case it's quite obvious that what passed for a news story was actually actually belonged on the op-ed page or as an editorial, where it would have been just fine. This is a very non-trivial delineation between news and editorial comment. And as you point out, if we have now crossed that line, then we're in a very very different America. So I think that the appeal to Mister Rosenthal should be made on journalistic integrity grounds rather than getting into an argument about you or for that matter me.
 
 [01:32:12] Richard C. Hoagland:  
 Absolutely,
@@ -1382,7 +1382,7 @@ All right. Sure.
 Okay. Hold hold. Just a second.
 
 [02:07:39] Art Bell:  
-All right. I'd be glad to. I I have a little bit of a problem with where you've been on this, Richard. on the murder aspect of it. I understand what you're saying when you say, "What else could it be?"
+All right. I'd be glad to. I have a little bit of a problem with where you've been on this, Richard. on the murder aspect of it. I understand what you're saying when you say, "What else could it be?"
 
 [02:07:51] Richard C. Hoagland:  
 No, I no. There are two data points. We have figured out the accident was on a clock. That immediately implies planning.
@@ -1562,7 +1562,7 @@ You know, I've been kind of scratching my head here tonight. I have a feeling th
 Well, you made him somebody
 
 [02:17:24] Richard C. Hoagland:  
-Now. I am going to go through the library and I'm going to look and see if he is in fact a veteran. You know, I I didn't ask him. I didn't even think to ask him the other day. And
+Now. I am going to go through the library and I'm going to look and see if he is in fact a veteran. You know, I didn't ask him. I didn't even think to ask him the other day. And
 
 [02:17:32] Caller 8 (John):  
 Don't you think NASA has also sacrificed him?
@@ -1601,7 +1601,7 @@ Yeah, his wife would be. They've been married 40 years.
 Yes, probably so. I mean, turn right around without any justification, without any higher up sources, turn right around and and and come off with all these facts. Now, on this other subject you're coming up with, I'm I am having a little difficulty following you.
 
 [02:18:59] Art Bell:  
-Well, all right, I understand, caller. I I have difficulty with that as well. But let's stick with the Rosenthal business for a second. Why would Mr. Rosenthal be willing to accept faxes sent to NASA without names and addresses or phone numbers, so that he could pick up the phone and say, Mister and Misses so and so or whoever, did you send this fax? Is this an accurate rendition of what you said? To be sure that NASA didn't plant faxes. Well, I
+Well, all right, I understand, caller. I have difficulty with that as well. But let's stick with the Rosenthal business for a second. Why would Mr. Rosenthal be willing to accept faxes sent to NASA without names and addresses or phone numbers, so that he could pick up the phone and say, Mister and Misses so and so or whoever, did you send this fax? Is this an accurate rendition of what you said? To be sure that NASA didn't plant faxes. Well, I
 
 [02:19:34] Richard C. Hoagland:  
 Think when Mr. Tackett was was reporting earlier in the evening, he said that the attitude was this really doesn't matter, which gets into another area of journalism. Those issues that are of importance to society, and those areas where reporters basically can exercise you know kind of free fire zone because it doesn't matter. Now the problem is that their opinion as to what doesn't matter, in fact, matters. The reason that I have put 15 years into this investigation is because I think this matters enormously. If we're going to change the direction, the downward slide, the downward spiral of civilization. We need confirmation of some big events, big enough to capture everyone's attention and to refocus our direction and give us a dream once again. And that's why the possibility of extraterrestrial intelligence and us part of a larger framework, a larger stage, on which maybe the human race has done incredible things in the past and can do them again, is worthy, I think, of our attention and our asking the appropriate questions.
@@ -1663,7 +1663,7 @@ Yes, Curtis.
 It's amazing. Everything that comes out of ears and his mouth is just right on the nail, right on the head about everything. And it's you've got to understand, though, it's not just about Apollo One. It's a lot deeper than that. When our leaders, this country, start lying to us, and like the Kennedy assassination, that's all a cover-up. The Apollo's probably a cover-up, and many things other than those kind of things, but I'm telling you, when when leaders of a country that's supposed to be under God start lying to us folks, and then it develops a big secrecy, and it's a sin, turns into a bigger sin, turns into a bigger sin, and it's gone on for 35, 40 years now, and it's I think that you mark my word, I know because the truth always prevails in the end, and you mark my word today that it's all going to come out, and us as American folks, we're getting smarter as we get older, you know, as time goes on, we get smarter, and we know it might be my children, but it might be my generation that's going to bring everything out, and I'm not going to be 85 years old when those Kennedy things are unsealed. I want to know now. I deserve to know.
 
 [02:26:18] Art Bell:  
-All right. I I appreciate the call, Richard. Going back to the Apollo One situation, based on what you've said, I would have used the accusatory word of negligence. I would have said that sounds like negligence. To make the leap to murder requires a leap to accept.
+All right. I appreciate the call, Richard. Going back to the Apollo One situation, based on what you've said, I would have used the accusatory word of negligence. I would have said that sounds like negligence. To make the leap to murder requires a leap to accept.
 
 [02:26:43] Richard C. Hoagland:  
 Art, you're forgetting the timeline. We have clock. We have a celestial clock, which is as predictive.
@@ -1816,7 +1816,7 @@ Hello. Hi, my name is Rick from Long Beach.
 Hi, Rick. How are you doing tonight?
 
 [02:37:08] Caller 10 (Rick):  
-Okay. All right. Yeah, I just wanted to I wanted to comment on some stuff that Richard had said earlier pertaining to is you know ideas that those people on the Apollo craft were murdered. I thought, you know, Richard, you know, the way you present yourself on the radio and from a few of the things I've read about you, you're very discreet about the you, you know, that you, you let out, you know, especially on the air, I've noticed that you're very concise and you don't normally say things unless you can absolutely back it up. And I can remember on a number of occasions, you know, when when you actually stated that that you didn't have the material yet for solid proof, and that's why tonight, you know, I was kind of disappointed, you know, when I heard you actually say, you know, that you these people were murdered, and there's a couple of reasons for it. you know, I was listening the night that you were talking about the the 39 people that committed suicide, you know, supposedly, and I remember using the word " hypothetically" when you first started that conversation out, and so, you know, this guy with the AP that had a field day with and that had happened once before with another group. You see, I understand what you guys are talking about with that. Okay, where that was misrepresentation. It was just phantasmagoria. It's just you know media hype. And tonight, I I get the impression that that you may just set yourself up for that again. The reason I say that is because you use the term circumstantial evidence and things like that, and it's just it's kind of disappointing because the way you present yourself normally, I can listen to what you say, and I can buy a lot of that. You know, I don't understand a lot of physics or anything, but I I can entertain your ideas with an open mind and actually go over them. And tonight, the way you presented yourself with this this murder, you know, accusation or whatever. You didn't use any hypothetical sense or anything, and I think maybe that might have that might hurt you. I know that. I found it to be a disappointment. And all.
+Okay. All right. Yeah, I just wanted to I wanted to comment on some stuff that Richard had said earlier pertaining to is you know ideas that those people on the Apollo craft were murdered. I thought, you know, Richard, you know, the way you present yourself on the radio and from a few of the things I've read about you, you're very discreet about the you, you know, that you, you let out, you know, especially on the air, I've noticed that you're very concise and you don't normally say things unless you can absolutely back it up. And I can remember on a number of occasions, you know, when when you actually stated that that you didn't have the material yet for solid proof, and that's why tonight, you know, I was kind of disappointed, you know, when I heard you actually say, you know, that you these people were murdered, and there's a couple of reasons for it. you know, I was listening the night that you were talking about the the 39 people that committed suicide, you know, supposedly, and I remember using the word " hypothetically" when you first started that conversation out, and so, you know, this guy with the AP that had a field day with and that had happened once before with another group. You see, I understand what you guys are talking about with that. Okay, where that was misrepresentation. It was just phantasmagoria. It's just you know media hype. And tonight, I get the impression that that you may just set yourself up for that again. The reason I say that is because you use the term circumstantial evidence and things like that, and it's just it's kind of disappointing because the way you present yourself normally, I can listen to what you say, and I can buy a lot of that. You know, I don't understand a lot of physics or anything, but I can entertain your ideas with an open mind and actually go over them. And tonight, the way you presented yourself with this murder, you know, accusation or whatever. You didn't use any hypothetical sense or anything, and I think maybe that might have that might hurt you. I know that. I found it to be a disappointment. And all.
 
 [02:39:12] Richard C. Hoagland:  
 Well, I'm sorry you're disappointed, but when you're dealing with something as serious as this, you have to call the spade a spade. If the deaths were not accidental, they were murder. It's very binary. All right. Either either they died inadvertently or they died because someone wanted them to die.

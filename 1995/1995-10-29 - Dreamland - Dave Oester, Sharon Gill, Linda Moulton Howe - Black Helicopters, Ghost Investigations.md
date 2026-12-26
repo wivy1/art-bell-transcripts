@@ -648,7 +648,7 @@ Yeah, see that that's an entity with a sense of humor.
 [00:49:13] Dave Oester:  
 Yeah. Yet now let's talk about this entity. That, as far as I know, his name was Paul. He was a pimp back in the, in the '30s, and he had two ladies of the evenings that worked for him, Lily and Mary. And Mary, and threw one of them off the balcony when she wanted to get out of the business, and the other lady got her throat slit in the in the main theater downstairs. And yet these three still continue to haunt there.
 
-Paul has appeared to not only the the manager but some of the customers at time, and appears as a six-foot man dressed in white, very slim, with a Panama hat, a white tuxedo, and a devilish smile on his face. And as soon as you look at him, he grins and he's gone instantly.
+Paul has appeared to not only the manager but some of the customers at time, and appears as a six-foot man dressed in white, very slim, with a Panama hat, a white tuxedo, and a devilish smile on his face. And as soon as you look at him, he grins and he's gone instantly.
 
 [00:50:01] Art Bell:  
 No, all right, I'll tell you a story in a moment. You two stand by, my guests, Dave Oester, Sharon Gill, the subject, ghosts.
@@ -1113,7 +1113,7 @@ But a spin - a swirling funnel shape. Now in the Liberty Theater, we captured on
 When you have a photographic expert look at these, what do they say?
 
 [01:22:52] Dave Oester:  
-Well, the, the first when they look at it, the first reaction is that it's a a chemical problem or a developing problem.
+Well, the, the first when they look at it, the first reaction is that it's a chemical problem or a developing problem.
 
 [01:23:00] Art Bell:  
 Yes.

@@ -1020,7 +1020,7 @@ But, but what, what was the time travel aspect? The time travel aspect, I think,
 Where you think they would be from?
 
 [01:15:49] Kevin Randle:  
-Then- oh, I- there is nothing that we have that gives us a clue based on, on the evidence that we got from Roswell and what the witnesses could tell us about it. The only clue that I've ever heard that, that suggests anything, of course, was the Betty Hill star map that suggested Zeta 1, Zeta 2 Reticuli, and I don't think that's a, a real good clue. It's an interesting clue, but I don't think it's a very good one. So we really don't know where they're from.
+Then- oh, I- there is nothing that we have that gives us a clue based on the evidence that we got from Roswell and what the witnesses could tell us about it. The only clue that I've ever heard that, that suggests anything, of course, was the Betty Hill star map that suggested Zeta 1, Zeta 2 Reticuli, and I don't think that's a, a real good clue. It's an interesting clue, but I don't think it's a very good one. So we really don't know where they're from.
 
 The question becomes: Is- if you can travel interstellar distances, does the length of, of the, of the trip become relevant? In other words, is it as easy to travel eight or ten light years as it would be a hundred light years or two hundred light years? And if that's the case, then of course it could be from practically anywhere.
 
@@ -1087,7 +1087,7 @@ And then Don would be out there by himself with me, just saying, "Well, if I was
 And that's exactly what they're doing. So time, time taking care of a lot for them.
 
 [01:21:25] Kevin Randle:  
-Yeah, I think so. And again, this brilliantly orchestrated cover story that they started, and, and the curtain of ridicule that they've pushed down on, on UFO sighters works wonders for us. We did the Chicago Tribune, for example.
+Yeah, I think so. And again, this brilliantly orchestrated cover story that they started, and, and the curtain of ridicule that they've pushed down on UFO sighters works wonders for us. We did the Chicago Tribune, for example.
 
 [01:21:41] Art Bell:  
 No, we're going to have to hold it there, Kevin. We'll come back to that point. It does work wonders. There is no question. This is Dreamland on a Sunday evening. I'm Art Bell. More in a moment.
@@ -1109,7 +1109,7 @@ Oh.
 [01:22:45] Kevin Randle:  
 And these were launched in June. Some of them were launched in June and July of 1947. And the emerging theory by some is that what was found at- by Brazel was nothing more extraordinary than this Project Mogul balloon.
 
-But what they've really done is reinvent the balloon explanation. They have ignored a large body of testimony to, to get to that point. Accepted some testimony from three specific witnesses: Bessie Brazel Schreiber, the Jason Kellahin, and a fellow identified only as Reluctant, but, but without good evidence to, to support it.
+But what they've really done is reinvent the balloon explanation. They have ignored a large body of testimony to get to that point. Accepted some testimony from three specific witnesses: Bessie Brazel Schreiber, the Jason Kellahin, and a fellow identified only as Reluctant, but, but without good evidence to support it.
 
 But more importantly, the documentation available shows that they believe it was balloon launch number nine, but they cannot prove there was any balloon launch number nine. And there's some documentation that came out of Project Sign in the Cambridge Research Station, run by the Air Materiel Command, dated April of 1949, that also fails to mention any balloon launch number nine. So we've built a foundation for this, this Project Mogul balloon on, on the will- will-o’-the-wisp, if you will. There's just- there's no solid evidence that there was a balloon launch number nine that would account for the Brazel Ranch. Yet there are people who accept balloon launch number nine as the explanation for at least the debris field that was found by Roswell, found out by Brazel.
 

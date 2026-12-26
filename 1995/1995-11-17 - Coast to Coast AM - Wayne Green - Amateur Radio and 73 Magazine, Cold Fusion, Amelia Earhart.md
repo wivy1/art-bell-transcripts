@@ -110,7 +110,7 @@ Oh no, you know I'm not a big fan of out of band people doing that. No,
 You think it's wrong.
 
 [00:06:11] Wayne Green:  
-We we don't like the government the way it restricts us on things.
+We don't like the government the way it restricts us on things.
 
 [00:06:17] Art Bell:  
 Right.
@@ -795,7 +795,7 @@ How does it feel to be always a step ahead and living a life? You know, I mean, 
 [00:54:02] Wayne Green:  
 Well, it is a fight. Now, in the music business, we have six major labels that, at the time I started, had 96% of all sales, and there were about several thousand small independent labels that had no way of getting good performers, had no way of getting airplay, had no way of getting distribution in the stores, and so forth, because it was all controlled by this cartel. Five of the six being foreign foreign companies.
 
-So I said, "Hey, this stinks." So I started pushing independent music, and I did a a magazine that went out to the retailers. I did a magazine that went out to the independent record companies, and I started putting out samplers of the music that was available on the independent record because it was the best music in the world. It was fabulous music, but nobody was hearing it. So I put out over 150 of these samplers and got them out by the millions to the readers of my magazine. And the sales of independent music went from 4% up to 12% within three years. So we we generated a you know a few billion dollars of sales for the independent record companies, and I built my own studio here because very few of the recording studios were geared for digital recording.
+So I said, "Hey, this stinks." So I started pushing independent music, and I did a a magazine that went out to the retailers. I did a magazine that went out to the independent record companies, and I started putting out samplers of the music that was available on the independent record because it was the best music in the world. It was fabulous music, but nobody was hearing it. So I put out over 150 of these samplers and got them out by the millions to the readers of my magazine. And the sales of independent music went from 4% up to 12% within three years. So we generated a you know a few billion dollars of sales for the independent record companies, and I built my own studio here because very few of the recording studios were geared for digital recording.
 
 [00:55:27] Art Bell:  
 Right,

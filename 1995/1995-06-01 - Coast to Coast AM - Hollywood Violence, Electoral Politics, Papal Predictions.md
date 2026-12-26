@@ -137,10 +137,10 @@ No,
 No.
 
 [00:28:03] Art Bell:  
-I I wonder what they would have to say. I mean, obviously his words were designed to please them. Yeah. I I just wonder if people on the religious right. And I got plenty of listeners in that category. Saw through what he said, and see it as a political statement, not necessarily a statement of real belief.
+I wonder what they would have to say. I mean, obviously his words were designed to please them. Yeah. I just wonder if people on the religious right. And I got plenty of listeners in that category. Saw through what he said, and see it as a political statement, not necessarily a statement of real belief.
 
 [00:28:21] Caller 3:  
-Yeah, I mean, I mean, I can't. I I don't think they could be that stupid, basically. You know what I'm saying? Because if he were really genuinely concerned, he'd be blasting all of them. You know, not just the ones that are coming from the so-called liberals like Oliver Stone and all that. You know. Did you
+Yeah, I mean, I mean, I can't. I don't think they could be that stupid, basically. You know what I'm saying? Because if he were really genuinely concerned, he'd be blasting all of them. You know, not just the ones that are coming from the so-called liberals like Oliver Stone and all that. You know. Did you
 
 [00:28:35] Art Bell:  
 Did you hear Norman Lear's statement?
@@ -161,7 +161,7 @@ Yeah, I thought so too.
 All right. Well, thanks a lot.
 
 [00:29:10] Art Bell:  
-Thank you very much for the call, sir. I I really thought both statements. I mean, look. In a sense, I've complained about television as well. To me, it's television. I worry a lot more about television, and specifically, I'm referring to programs that are on during the hours that children, you know, so many latchkey kids-they come home at what two thirty, three o'clock, whenever. The television goes on, and whatever's there is there.
+Thank you very much for the call, sir. I really thought both statements. I mean, look. In a sense, I've complained about television as well. To me, it's television. I worry a lot more about television, and specifically, I'm referring to programs that are on during the hours that children, you know, so many latchkey kids-they come home at what two thirty, three o'clock, whenever. The television goes on, and whatever's there is there.
 
 Now, if if we want to do something about this, it seems to me, number one, we delineate between adults and children. I watched Natural Born Killers. Besides having production values, it did not, for one second, cause me to want to go out and kill a bunch of people. Not even for a second. But I am an adult with a with a mind such as it is, formed already, and I can accept and assimilate this material and properly classify it. I've always been of the view that children are not necessarily in that category, and I know it sounds Hitleresque to many, but I would have no problem with a regulation that, from certain hours to certain hours, there not be gratuitous violence and sex on TV.
 
@@ -205,7 +205,7 @@ All right, sir. Thank you. I disagree. Again, cable is something that you've got
 
 Look, I really do delineate between an adult and a child. A child's mind is not yet formed. When it comes to children, I begin to bend, and I say, look, let's not fill up their little heads with all of this. There's no reason to do that. During certain hours, we can just keep it off the television set. If adults want violence or sex as entertainment, God knows there's enough of it out there. God does know, by the way. There's enough of it out there. You can go rent it, whatever.
 
-Married with Children, interesting case. A lot of people think of it as extremely anti-family, anti-moral, anti-everything that is American. And but you know, it is not presented as a serious presentation of any sort of American value. It is presented as a comedy. And I might add, it's incredibly funny. I I really love that show. It's one of my favorite shows, Married with Children. But I'm able to assimilate it and laugh at it, and not for one second do I begin to emulate it or consider that it is any sort of serious presentation or anything else. It's just a comedy, an irreverent comedy, kind of in the spirit of and an extension of Archie Bunker. I think it's a riot. I mean, I've some of the funniest programs I've ever seen. Comedies are Married with Children. I know a lot of people think it's absolutely disgusting. I I don't. I think it's funny. West of the Rockies, you're on the air. Hi.
+Married with Children, interesting case. A lot of people think of it as extremely anti-family, anti-moral, anti-everything that is American. And but you know, it is not presented as a serious presentation of any sort of American value. It is presented as a comedy. And I might add, it's incredibly funny. I really love that show. It's one of my favorite shows, Married with Children. But I'm able to assimilate it and laugh at it, and not for one second do I begin to emulate it or consider that it is any sort of serious presentation or anything else. It's just a comedy, an irreverent comedy, kind of in the spirit of and an extension of Archie Bunker. I think it's a riot. I mean, I've some of the funniest programs I've ever seen. Comedies are Married with Children. I know a lot of people think it's absolutely disgusting. I I don't. I think it's funny. West of the Rockies, you're on the air. Hi.
 
 [00:35:23] Caller 5 (the Anarchist):  
 Hi. Is this Pahrump?
@@ -892,7 +892,7 @@ Well, say I didn't know that. I'm sorry. I don't know much about it.
 Well, I mean, well, that's just what I've heard, but I haven't read it myself. But it, you know, as far as morality and all, you won't hear anybody attacking that. I don't think, and it's, you know, very popular.
 
 [01:11:27] Art Bell:  
-Well, I I think the ones he picked were easy targets. I think that I'm sorry, but I think that it was just a sort of a political thing for Bob Dole to do, and because I think that it makes me less interested in Bob Dole. I mean, there's a lot of really important issues right now that Bob Dole could have used his present forum to pound on. I mean, really important stuff. Bosnia comes to mind. Leadership in a situation like Bosnia comes to mind. There are just all kinds of things: the welfare state, the fact that Clinton really hasn't done anything, health care, all kinds of issues. Bob Dole could have used the forum to pound on, but he took an easy shot and he did it for an apparent. To me, it was very transparent.
+Well, I think the ones he picked were easy targets. I think that I'm sorry, but I think that it was just a sort of a political thing for Bob Dole to do, and because I think that it makes me less interested in Bob Dole. I mean, there's a lot of really important issues right now that Bob Dole could have used his present forum to pound on. I mean, really important stuff. Bosnia comes to mind. Leadership in a situation like Bosnia comes to mind. There are just all kinds of things: the welfare state, the fact that Clinton really hasn't done anything, health care, all kinds of issues. Bob Dole could have used the forum to pound on, but he took an easy shot and he did it for an apparent. To me, it was very transparent.
 
 [01:12:16] Caller 16 (Craig):  
 There's one other thing I wanted to mention. Back when Perot was running for president, I pretty much liked a lot of what he was saying, and I was glad to hear someone you know first start talking about deficit spending,
@@ -925,7 +925,7 @@ Yeah, hi, Art. Let me turn my radio off here real quick.
 Thank you.
 
 [01:14:53] Caller 17:  
-I I really enjoy your show. It gives me a lot to think about during the daytime. And something I was thinking about: Have you seen the movie The Lion King?
+I really enjoy your show. It gives me a lot to think about during the daytime. And something I was thinking about: Have you seen the movie The Lion King?
 
 [01:15:04] Art Bell:  
 No, but I would like to.
@@ -995,7 +995,7 @@ Yeah, there you are. Yeah, he had a guy talking on there a while back about the 
 No, that was me.
 
 [01:19:09] Caller 19:  
-Well, yeah, that's right. That was you. That's right. That's right. That's right. I'm sorry. All right. Excuse me. I I find those very very fascinating. Just real quick. I've been hearing a lot about Bosnia tonight on CBS News or I think it was NBC News. They were talking about how the president was changing his mind again and that there might not be any ground troops committed. However, there are some 2,000 troops in Germany now preparing and so on and so forth.
+Well, yeah, that's right. That was you. That's right. That's right. That's right. I'm sorry. All right. Excuse me. I find those very very fascinating. Just real quick. I've been hearing a lot about Bosnia tonight on CBS News or I think it was NBC News. They were talking about how the president was changing his mind again and that there might not be any ground troops committed. However, there are some 2,000 troops in Germany now preparing and so on and so forth.
 
 [01:19:37] Art Bell:  
 Live fire exercises. Yeah, they're getting ready to go in. Sure.
@@ -1426,7 +1426,7 @@ Yes.
 And what they were saying, they were kind of evenly split on who was going to win. It was a toss-up at that point. One, the thing that I just jumped out at me yesterday, and I don't know why I remember this. One of the women said that Clinton would win, but it would be irrelevant because it would be-he would be the last democratically elected president that we would have. She didn't elaborate too much. I'm guessing some sort of martial law situation after that. What I was wondering is the next time you had a futurist on, if you could ask him to comment.
 
 [02:01:26] Art Bell:  
-Oh, I'd be glad to. I I have them on whenever I I get a good one to have on. Good, sure.
+Oh, I'd be glad to. I have them on whenever I get a good one to have on. Good, sure.
 
 [02:01:32] Caller 26:  
 And I know it's a kind of a general thing, but I don't know why that jumped out at me. So, and also the previous caller said something about a letter from a gentleman in Mat station, Macedonia. What was that? If you could just give me a brief thing.
@@ -1495,7 +1495,7 @@ Yes, June fifth.
 Yeah. What's supposed to happen that day?
 
 [02:05:37] Art Bell:  
-McDonald's will have sold over three billion hamburgers on that day. I don't, sir. I just read the whole thing. I I can't go through it again.
+McDonald's will have sold over three billion hamburgers on that day. I don't, sir. I just read the whole thing. I can't go through it again.
 
 [02:05:45] Caller 28:  
 Oh, okay.
@@ -2886,7 +2886,7 @@ I'm not sure what all this.
 I love your show. You really like I, like I say, it's kind of a dilemma. I love to hate you.
 
 [03:03:08] Art Bell:  
-No. I I can accept that. I I can live with it.
+No. I can accept that. I can live with it.
 
 [03:03:12] Caller 49:  
 Cool. You know, but there's some Republican ideas I like. I like the death penalty. You know, I like the chain gang thing,

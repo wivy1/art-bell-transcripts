@@ -1375,7 +1375,7 @@ Do you know anything about that?
 Let's say that there are many societies out there that have excellent hidden agendas, and they certainly practice magic very well. Practitioners, very proficient practitioners.
 
 [01:43:26] Art Bell:  
-So you you cite the rumor that there could be others actually pulling the strings. Do you?
+So you cite the rumor that there could be others actually pulling the strings. Do you?
 
 [01:43:33] Evelyn Paglini:  
 Yes, from England to the Middle East, to here in America.
@@ -2607,7 +2607,7 @@ After the poor lonely J Lo, are you? That was a joke, sir. Sorry.
 No, I'm serious. I was wondering, like like a celebrity or something.
 
 [02:46:31] Evelyn Paglini:  
-No, you don't have to go after a celebrity. You you go after not a person in particular, but the person that has the general attributes that you desire, sir.
+No, you don't have to go after a celebrity. You go after not a person in particular, but the person that has the general attributes that you desire, sir.
 
 [02:46:39] Art Bell:  
 You know, there's a pretty interesting question, though. A lot of people would go after celebrities just because, I don't know, because they're exposed to them, because they see them, because they develop crushes on them, or for whatever reason, you know, out of sight, out of mind. But suddenly, inside, on TV and in movie and the big screen and all of that, I would think celebrities would be the target of an awful lot of these attraction type things, aren't they?

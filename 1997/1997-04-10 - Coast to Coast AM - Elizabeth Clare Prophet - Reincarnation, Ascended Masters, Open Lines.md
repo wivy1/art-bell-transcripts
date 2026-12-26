@@ -26,7 +26,7 @@ Right.
 I think I would rather have you sort of tell your own story, Elizabeth. In other words, when Elizabeth Clare Prophet, the regular woman, came to be changed.
 
 [00:03:10] Elizabeth Clare Prophet:  
-I had a profound changing experience when I was four years old, and this was the beginning of my spiritual life in this incarnation. I was playing in the sand in my sandbox that my father had built for me. It was a beautiful day. It was blue skies and clouds, and my parents had beautiful gardens that we worked together in. And all of a sudden, I I found that I was no longer in Red Bank, New Jersey, playing in my sandbox, but I was on the Nile River in Egypt.
+I had a profound changing experience when I was four years old, and this was the beginning of my spiritual life in this incarnation. I was playing in the sand in my sandbox that my father had built for me. It was a beautiful day. It was blue skies and clouds, and my parents had beautiful gardens that we worked together in. And all of a sudden, I found that I was no longer in Red Bank, New Jersey, playing in my sandbox, but I was on the Nile River in Egypt.
 
 [00:03:48] Art Bell:  
 Egypt.
@@ -38,13 +38,13 @@ In Egypt, and there I was, four years old, still. But I was in a different life,
 Elizabeth, can you recall when you were in Egypt? Can you recall a physical form? Can you recall, in other words, was was it with the clarity of a conscious experience in the here and now, or was there something different about it?
 
 [00:05:30] Elizabeth Clare Prophet:  
-It was very concrete. It was as simple as sand flowing between your fingers. I I was just as real and concrete and physical in my own sense of it, at least. And there there was just nothing to it. It was as easy as it was soul travel when I knew nothing about soul travel and the word hadn't even been coined.
+It was very concrete. It was as simple as sand flowing between your fingers. I was just as real and concrete and physical in my own sense of it, at least. And there there was just nothing to it. It was as easy as it was soul travel when I knew nothing about soul travel and the word hadn't even been coined.
 
 [00:05:53] Art Bell:  
 Yes, a lot of talk about it now, soul travel. So that began an obvious change for you?
 
 [00:06:00] Elizabeth Clare Prophet:  
-Well, I I then decided. Well, I have to find a church. I have to find out about God. I have to find out what Jesus wants me to do because I know I have a mission in this life. And so, I went to every church in town, and I found that much of what was being said was like a milksop. It really wasn't getting to the core of inner communion with God as a mystical path, as something we live every day of our lives. And I was finding a Christianity that I knew was not right. I knew in my own heart that that Jesus taught the mysteries and that He gave them to the inner circle and then to the wider circle of the other seventy, and that somehow, world religion today or or Protestantism and and Christianity itself, Catholicism, were simply not willing to tell the truth about the message of Jesus Christ, and it became a fire that would burn in me that I could not put out. I had to follow that fire until I would have all the answers.
+Well, I then decided. Well, I have to find a church. I have to find out about God. I have to find out what Jesus wants me to do because I know I have a mission in this life. And so, I went to every church in town, and I found that much of what was being said was like a milksop. It really wasn't getting to the core of inner communion with God as a mystical path, as something we live every day of our lives. And I was finding a Christianity that I knew was not right. I knew in my own heart that that Jesus taught the mysteries and that He gave them to the inner circle and then to the wider circle of the other seventy, and that somehow, world religion today or or Protestantism and and Christianity itself, Catholicism, were simply not willing to tell the truth about the message of Jesus Christ, and it became a fire that would burn in me that I could not put out. I had to follow that fire until I would have all the answers.
 
 [00:07:03] Art Bell:  
 You are convinced that there is a big missing part of Christianity, not told that involves the teachings of reincarnation. Is that about right?
@@ -614,7 +614,7 @@ And suddenly you're very public again. What changed? Why did you decide to do th
 Because I feel that we have a window of opportunity for of three years or less to give people a real spiritual dimension and a Holy Spirit centered life, where no matter what happens happens to them, whether we go into a golden age or whether we see a period of great darkness, that the people I talk to that I give that empowerment to of the science of the spoken word that they will have something to hang on to, no matter what happens in this world, in the United States, in the whole planet.
 
 [01:01:13] Art Bell:  
-Do you think, in fact, life will go on? I I visualize a change, and I don't I don't know what it is. Whether it is a gigantic spiritual event, a physical event like a war, I have no idea. I just know we're racing towards something, and it seems to me there will be something on the other side of that. It's not the end of the world, but there's going to be a big change, isn't there?
+Do you think, in fact, life will go on? I visualize a change, and I don't I don't know what it is. Whether it is a gigantic spiritual event, a physical event like a war, I have no idea. I just know we're racing towards something, and it seems to me there will be something on the other side of that. It's not the end of the world, but there's going to be a big change, isn't there?
 
 [01:01:36] Elizabeth Clare Prophet:  
 I think so. I think that life will go on, but it may go on quite differently. And I think it depends how much prayer force we bring to the altars of our churches, our synagogues, our mosques, our temples.
@@ -632,7 +632,7 @@ I think if you clear your aura and the aura of the etheric the etheric mental ph
 So, so then it's something you have to do. It's not like going out and just searching and searching and searching or bar hopping or whatever it is people do to try to find a mate. But it's something that comes from you and is then recognized, and it just happens.
 
 [01:05:19] Elizabeth Clare Prophet:  
-I think it happens. You know, I I believe love on in love at first sight. I think you can recognize your soulmate the moment you see him or her.
+I think it happens. You know, I believe love on in love at first sight. I think you can recognize your soulmate the moment you see him or her.
 
 [01:05:28] Art Bell:  
 Exactly, I do too. I experience that. Could you explain to the audience just who Saint Germain is? Who is he? What is his role? That sort of thing.
@@ -758,7 +758,7 @@ That's true.
 And the products of these clones could have gone off of Atlantis to other areas, such as Greece and the Mediterranean areas. And for all we know, we may be walking around and rubbing elbows with people who were created by Atlantean scientists and have come down the chain of evolution and are here on Earth, and we call them soulless ones.
 
 [01:14:27] Art Bell:  
-You said something that I I would like to try and understand. You said that a lot of the new souls would be the pure people. They're
+You said something that I would like to try and understand. You said that a lot of the new souls would be the pure people. They're
 
 [01:14:35] Elizabeth Clare Prophet:  
 Younger souls.
@@ -773,7 +773,7 @@ They haven't had as much time to make negative karma as people have been here lo
 Right. My traditional understanding of reincarnation was that you get it better, or you're supposed to be trying to get it better each time. But the way you've explained it seems to suggest that the older souls are the more evil of the souls, they have had time to learn the evil the evil ways, or is it is there a great curve where a soul becomes more evil and then begins to correct for that with karma?
 
 [01:15:14] Elizabeth Clare Prophet:  
-I I don't distinguish quantities of karma between those of who have been on the earth longer as opposed to those who have been on the earth at a lesser length of time. What I'm saying here is that if you come in as as a younger soul because you have reincarnated reincarnated for the first time in the Piscean age, that gives you two thousand years period of having been on Earth. If you were began to be born during this Piscean Age, so what we're saying here is souls are younger; they may have less experience, they may have less development in certain areas. It's not a question of good and bad so much as it is what is their momentum of service to God and what is their momentum to service to life. So,
+I don't distinguish quantities of karma between those of who have been on the earth longer as opposed to those who have been on the earth at a lesser length of time. What I'm saying here is that if you come in as as a younger soul because you have reincarnated reincarnated for the first time in the Piscean age, that gives you two thousand years period of having been on Earth. If you were began to be born during this Piscean Age, so what we're saying here is souls are younger; they may have less experience, they may have less development in certain areas. It's not a question of good and bad so much as it is what is their momentum of service to God and what is their momentum to service to life. So,
 
 [01:16:08] Art Bell:  
 All right, east of the Rockies, you're on the air with Elizabeth Clare Prophet. Hi, where are you, please?
@@ -845,13 +845,13 @@ And I started studying them, and I found them to be very full of very loving ene
 On
 
 [01:20:12] Caller 4:  
-Her. It seems like we're in a spiritual warfare. warfare, where people are attacked if they have a message of love and healing, and they just want to help others. Because it seems like this seems to be the dawn of the real hardening of heart. It's warned in the Bible that you know the worst thing is the hardening of heart, and we all seem to be getting that way toward one another because of media sensationalism. So, you know, I I would like to ask Mrs. Prophet, you know, what she would recommend is a book which someone might go to the bookstore and pick up just to investigate what your teachings are. Which book do you think they could start with?
+Her. It seems like we're in a spiritual warfare. warfare, where people are attacked if they have a message of love and healing, and they just want to help others. Because it seems like this seems to be the dawn of the real hardening of heart. It's warned in the Bible that you know the worst thing is the hardening of heart, and we all seem to be getting that way toward one another because of media sensationalism. So, you know, I would like to ask Mrs. Prophet, you know, what she would recommend is a book which someone might go to the bookstore and pick up just to investigate what your teachings are. Which book do you think they could start with?
 
 [01:20:52] Art Bell:  
 All right, that's a good question. You have written many books. Which would you recommend as a beginner?
 
 [01:20:57] Elizabeth Clare Prophet:  
-I would recommend the book that I I have just recently finished, reincarnation: the missing link in Christianity, because Christians are truly missing the link that they could have with God if they really understood what Christ's message was and is.
+I would recommend the book that I have just recently finished, reincarnation: the missing link in Christianity, because Christians are truly missing the link that they could have with God if they really understood what Christ's message was and is.
 
 [01:21:15] Art Bell:  
 Exactly. How did that message get removed?
@@ -875,13 +875,13 @@ When I meet that anger in people?
 Yes.
 
 [01:22:42] Elizabeth Clare Prophet:  
-Well, I I have no desire to be angry with people whatsoever. I have no desire to argue with them.
+Well, I have no desire to be angry with people whatsoever. I have no desire to argue with them.
 
 [01:22:51] Art Bell:  
-I can tell that. I I meant when they come at you that way.
+I can tell that. I meant when they come at you that way.
 
 [01:22:55] Elizabeth Clare Prophet:  
-When they come at me that way, I just listen to what they have to say, and I don't try to change their minds because most people come with a mindset. Yes. And only they can change their mindset. I I pray for them that through the Holy Spirit maybe they may become liberated, and truly not have this burden where they feel they have to argue religion. I think it's a sin against Jesus Christ to argue religion.
+When they come at me that way, I just listen to what they have to say, and I don't try to change their minds because most people come with a mindset. Yes. And only they can change their mindset. I pray for them that through the Holy Spirit maybe they may become liberated, and truly not have this burden where they feel they have to argue religion. I think it's a sin against Jesus Christ to argue religion.
 
 [01:23:22] Art Bell:  
 I do too, Elizabeth. We're at the top of an hour. Can you spend one more?
@@ -1223,7 +1223,7 @@ My name is Julie. I'm calling from West LA.
 Hi, Julie.
 
 [01:47:33] Caller 9 (Julie):  
-Hi, Elizabeth. I've just recently been exposed to your teachings, so it's really a joy to talk to you. My question is that it makes sense to me that we're all energy, and so by invoking a vibration or you know or a color to create change within ourselves or outside of ourselves with these kind of affirmations, that makes sense. When I'm you know looking at these decrees, I'm a little overwhelmed with the number of them, and some of the words are unfamiliar. And I I think it's important to come from the heart. How do you know when you're really, you know, when you're really there? And how long does it take, or what do you have to do to make sure that you're really coming from the place that's going to create that transformation in your life or in the lives of, you know, things that are important outside of ourselves?
+Hi, Elizabeth. I've just recently been exposed to your teachings, so it's really a joy to talk to you. My question is that it makes sense to me that we're all energy, and so by invoking a vibration or you know or a color to create change within ourselves or outside of ourselves with these kind of affirmations, that makes sense. When I'm you know looking at these decrees, I'm a little overwhelmed with the number of them, and some of the words are unfamiliar. And I think it's important to come from the heart. How do you know when you're really, you know, when you're really there? And how long does it take, or what do you have to do to make sure that you're really coming from the place that's going to create that transformation in your life or in the lives of, you know, things that are important outside of ourselves?
 
 [01:48:12] Elizabeth Clare Prophet:  
 Well, you can go to the Minneapolis Teaching Center and get some booklets on just on decrees, like angel booklets on how to decree for certain things. How do you know when you've accomplished it? Because you feel the Holy Spirit upon you, because you feel that that that through your prayers and your communion with God, you've come to a new plane of oneness with that Spirit. And I think you come to recognize it after you've decreed and given the type of science of the spoken word that we do. You get to recognize and you know when you have accomplished that goal,
@@ -1673,7 +1673,7 @@ Well, I'd be in trouble then. I like I like burgers. I like steak.
 You and me both. I like a good rib steak once
 
 [02:15:45] Art Bell:  
-Right. Well, listen. Thank you very much. Yeah, I don't have a problem with that. Matter of fact, I had two delicious hamburgers tonight before I got on the air. Absolutely delicious. But that's a small matter, and the point-the the point that man was trying to make is well taken. One that it's more than time that we stopped looking at people because they possess firearms to protect themselves. With so what? Now I know that doesn't go down so easily on the East Coast, but I live out here in the West. I live, and I I mentioned it during the interview in an area where, if somebody came after me, I am my own first line of protection. I have no illusions about that. And those who live out here and think that they will be protected if somebody comes after them are, in my opinion, delusional. Yes, the police, the sheriff, they'll do whatever they can. But when there is a large space between you and those who would endeavor and certainly try to protect you, then, well, then, in my opinion, you better be able to protect yourself. There's no guarantees in life, but you do what you can. And Second Amendment says you have that right. And I believe it is not only a Second Amendment right, but it's a God-given or Creator-given right for you to protect your own life. That, folks, is choosing life. And if there was a thread throughout the interview with Miss Prophet, it was the choice of life. Did you not get that? Did that not come through? Whether you agree or disagree with what she believes from a spiritual point of view, it was obvious that she believes in life. East of the Rockies, you're on the air. Hi.
+Right. Well, listen. Thank you very much. Yeah, I don't have a problem with that. Matter of fact, I had two delicious hamburgers tonight before I got on the air. Absolutely delicious. But that's a small matter, and the point-the the point that man was trying to make is well taken. One that it's more than time that we stopped looking at people because they possess firearms to protect themselves. With so what? Now I know that doesn't go down so easily on the East Coast, but I live out here in the West. I live, and I mentioned it during the interview in an area where, if somebody came after me, I am my own first line of protection. I have no illusions about that. And those who live out here and think that they will be protected if somebody comes after them are, in my opinion, delusional. Yes, the police, the sheriff, they'll do whatever they can. But when there is a large space between you and those who would endeavor and certainly try to protect you, then, well, then, in my opinion, you better be able to protect yourself. There's no guarantees in life, but you do what you can. And Second Amendment says you have that right. And I believe it is not only a Second Amendment right, but it's a God-given or Creator-given right for you to protect your own life. That, folks, is choosing life. And if there was a thread throughout the interview with Miss Prophet, it was the choice of life. Did you not get that? Did that not come through? Whether you agree or disagree with what she believes from a spiritual point of view, it was obvious that she believes in life. East of the Rockies, you're on the air. Hi.
 
 [02:17:56] Caller 19:  
 Hi. How are you, Art?
@@ -1682,7 +1682,7 @@ Hi. How are you, Art?
 I'm fine.
 
 [02:17:58] Caller 19:  
-Man, it's great to talk to you. Let me let me tell you, I I agree with this prophet and I disagree with this prophet. I tell you why. I think you and I are spiritual brothers in a lot of ways.
+Man, it's great to talk to you. Let me let me tell you, I agree with this prophet and I disagree with this prophet. I tell you why. I think you and I are spiritual brothers in a lot of ways.
 
 [02:18:07] Art Bell:  
 Maybe so.
@@ -1697,7 +1697,7 @@ Well, I thought I thought a key thing that she said, and you may have heard me a
 And what what a stress reliever that is when when you know I find the openness to people when when when you can see that connectedness and they say okay you know let's say they're Buddhist the connectedness I mean there's not a stress that you don't feel withdrawn from them because you know that you're a part of them.
 
 [02:19:49] Art Bell:  
-Well, I I appreciate that, sir. Thank you. You're right. I'm leery of people and leaders who say I am the only way. I am the only path. You must follow me, and any other path is going to send you down to shovel and coal into the fire. If you follow me, I'm not so sure there's any single path. I think there are many paths For a person to become spiritual on their own, does that make sense to you? It does to me, and I know a lot of you are sitting out there saying blasphemy. There's only one true path. Well, I'm sorry, I'm not that sure. So burn me. Well, sure, we'd love to. West of the Rockies, you're on the air. Hello,
+Well, I appreciate that, sir. Thank you. You're right. I'm leery of people and leaders who say I am the only way. I am the only path. You must follow me, and any other path is going to send you down to shovel and coal into the fire. If you follow me, I'm not so sure there's any single path. I think there are many paths For a person to become spiritual on their own, does that make sense to you? It does to me, and I know a lot of you are sitting out there saying blasphemy. There's only one true path. Well, I'm sorry, I'm not that sure. So burn me. Well, sure, we'd love to. West of the Rockies, you're on the air. Hello,
 
 [02:20:38] Caller 20 (William):  
 Art.
@@ -1883,7 +1883,7 @@ Well, there's a lot of people that moved from California out to my state and Mon
 This is what occurred, and we saw the locals bankrupt at least a dozen businesses of people that came and moved from California and set up businesses there who were not associated with her, but the locals got became so paranoid that they felt that anybody from California.
 
 [02:31:17] Art Bell:  
-Well, yeah, but you know what? The fault of the you know why? It's because of the media. I'll tell you something. I've learned a big lesson in the last few weeks about our media. I sincerely mean this, and a lot of you who are regular listeners to my program, I suspect, have learned this lesson along with me. And I, I mean this from the bottom of my, and it's one of the reasons I had Elizabeth Clare Prophet on because I wanted you to really hear her, what she believed. And I found that generally, when the media, whether it's print media, and they're a little better, television is the worst offender of all. When they come to visit you, ostensibly to get the truth or a story, very, very, very few of them, in 1997, Really care at all about getting the story. There are some exceptions, and I could name them, but I won't. I I just simply learned over this last several weeks that the media makes up their mind about who you are and what you are, or a story. And you know, I don't want to go back into the whole hillbub thing, but that's the origins of it, and then the suicides and all the rest of it. And once the media has decided they're going to tell a story a certain way, by God, they're going to tell it that way, and don't let the facts get in the way. They don't want to hear about the facts, particularly if it's going to ruin the angle of their story. And so, some time ago, the media decided that Elizabeth Clare Prophet was leading a cult. and they talk about the weapons, and they talk about the bunkers, and they talk about bunker mentality, and all the rest of that, and nobody ever really sits down and listens to what her belief system is. Now, did she sound to you like David Koresh? Did she sound to you like somebody who was or is trying to instigate her own Armageddon? Not even close. Not if you listened. Now, you may certainly disagree with her spiritual philosophy, and that's fine. But the point of the interview, the real point of the interview was that you understand what her philosophy is. That you may disagree with it, but that you understand it, so that you understand it is not what ABC's 20/20 portrayed it to be, or what so many other news organizations who are bent on telling the story the way they want the angle to be. Instead, we had three hours and we laid it out. So I know a lot of you disagree with her view of spirituality. All right, biblically, religiously, you disagree. But one thing I think you should have gathered from that interview is that this is a woman who believes in life, not death. Who believes that if there is prophecy, there is hope to try and change it, not to make it self-fulfilling. That should have come through crystal clear. If it did, then we did a service. I hope. East of the Rockies, you're on the air. Hi.
+Well, yeah, but you know what? The fault of the you know why? It's because of the media. I'll tell you something. I've learned a big lesson in the last few weeks about our media. I sincerely mean this, and a lot of you who are regular listeners to my program, I suspect, have learned this lesson along with me. And I, I mean this from the bottom of my, and it's one of the reasons I had Elizabeth Clare Prophet on because I wanted you to really hear her, what she believed. And I found that generally, when the media, whether it's print media, and they're a little better, television is the worst offender of all. When they come to visit you, ostensibly to get the truth or a story, very, very, very few of them, in 1997, Really care at all about getting the story. There are some exceptions, and I could name them, but I won't. I just simply learned over this last several weeks that the media makes up their mind about who you are and what you are, or a story. And you know, I don't want to go back into the whole hillbub thing, but that's the origins of it, and then the suicides and all the rest of it. And once the media has decided they're going to tell a story a certain way, by God, they're going to tell it that way, and don't let the facts get in the way. They don't want to hear about the facts, particularly if it's going to ruin the angle of their story. And so, some time ago, the media decided that Elizabeth Clare Prophet was leading a cult. and they talk about the weapons, and they talk about the bunkers, and they talk about bunker mentality, and all the rest of that, and nobody ever really sits down and listens to what her belief system is. Now, did she sound to you like David Koresh? Did she sound to you like somebody who was or is trying to instigate her own Armageddon? Not even close. Not if you listened. Now, you may certainly disagree with her spiritual philosophy, and that's fine. But the point of the interview, the real point of the interview was that you understand what her philosophy is. That you may disagree with it, but that you understand it, so that you understand it is not what ABC's 20/20 portrayed it to be, or what so many other news organizations who are bent on telling the story the way they want the angle to be. Instead, we had three hours and we laid it out. So I know a lot of you disagree with her view of spirituality. All right, biblically, religiously, you disagree. But one thing I think you should have gathered from that interview is that this is a woman who believes in life, not death. Who believes that if there is prophecy, there is hope to try and change it, not to make it self-fulfilling. That should have come through crystal clear. If it did, then we did a service. I hope. East of the Rockies, you're on the air. Hi.
 
 [02:34:52] Caller 23 (Rick):  
 Oh, good morning, Art. I very much enjoy your show, and I'm so glad I got through. My name's Rick. I'm calling from the south side of Chicago in Flossmoor.

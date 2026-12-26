@@ -1925,7 +1925,7 @@ I see. All right, tell us about Tampa now. What happened in Tampa? You said the 
 [01:32:22] Pat Murphy:  
 He was broadcasting rock and roll.
 
-Rock and roll. He had a little rock and roll station. He had a hundred watts. You could hear him probably at the most fifteen miles out from Tampa. Had a frequency that was not interfering with anyone. It was in one of those those frequencies in the middle of two big giant stations and wasn't interfering with either one.
+Rock and roll. He had a little rock and roll station. He had a hundred watts. You could hear him probably at the most fifteen miles out from Tampa. Had a frequency that was not interfering with anyone. It was in one of those frequencies in the middle of two big giant stations and wasn't interfering with either one.
 
 [01:32:43] Art Bell:  
 All right, but let me take the broadcaster's side for a second. All right, there he is broadcasting rock and roll. Now a hundred watts, properly at a decent altitude anyway, was going to cover Tampa very well.
@@ -2040,7 +2040,7 @@ I think you're safe right now.
 [01:37:16] Art Bell:  
 All right, then. I'll hold the story and I'll tell it a little while and I'll trust you, and I'll send you a bill if I get in trouble. But first, let us cover what is probably very dangerous stuff for me because I am part of a gigantic conglomerate, Jacor which owns Rush Limbaugh, Dr. Laura Schlessinger, and myself.
 
-And I am on four hundred radio stations, and I am very mindful of the fact that there I am on 400 stations. That means four hundred local guys don't have a job. That means four hundred local stations are not originating programming in their town or their their city, but rather running my show from satellite.
+And I am on four hundred radio stations, and I am very mindful of the fact that there I am on 400 stations. That means four hundred local guys don't have a job. That means four hundred local stations are not originating programming in their town or their city, but rather running my show from satellite.
 
 [01:38:03] Pat Murphy:  
 Let me let me interrupt you for a second. I'd have to disagree with that because even in the beginning days of radio, they went to the networks. They went to NBC, CBS, NBC Blue. There was always some kind of a network entertainment that was coming in.

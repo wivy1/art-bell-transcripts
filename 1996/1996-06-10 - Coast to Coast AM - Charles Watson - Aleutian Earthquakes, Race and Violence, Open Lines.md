@@ -90,7 +90,7 @@ Yeah, yeah. That's the 64, the Great Alaska earthquake, measured 9.2. These are 
 Huh.
 
 [00:07:58] Charles Watson:  
-Yeah, these are. This is calculated on the length of the rupture of the fault that ruptures and the amount of force or the energy that's released. And so those are some of the two largest quakes that have ever struck the world the century, and that they they fall second and third only from the the great Chilean quake, which was 1960, measured nine point six.
+Yeah, these are. This is calculated on the length of the rupture of the fault that ruptures and the amount of force or the energy that's released. And so those are some of the two largest quakes that have ever struck the world the century, and that they fall second and third only from the the great Chilean quake, which was 1960, measured nine point six.
 
 [00:08:25] Art Bell:  
 Whew!
@@ -252,7 +252,7 @@ Ah, I understand.
 But yeah, if I could go outside, if I could be outside, and an earthquake were to happen, it's exciting. It's exhilarating.
 
 [00:18:00] Art Bell:  
-Now I understand that because I I chase storms, tornadoes. Now this is a multi-part question. Six point oh. Would you go stand at the epicenter at seven oh?
+Now I understand that because I chase storms, tornadoes. Now this is a multi-part question. Six point oh. Would you go stand at the epicenter at seven oh?
 
 [00:18:14] Charles Watson:  
 Yeah.
@@ -396,7 +396,7 @@ What can you tell us?
 Well, I do have some other information for you. We've actually had three earthquakes that began on Saturday, and the first one was six point three, and then one Sunday evening at eight oh three, and then one this morning. And I was just curious if it could be really related to the volcano at Akutan in any way, and just want to let you guys know that.
 
 [00:26:57] Charles Watson:  
-Yeah. Well, I I haven't heard from my buddies about volcanoes doing anything unusual. I imagine at the end of tomorrow we'll get some information on what's happening with the volcanoes. Because sometimes when you get big quakes, they do like shaking a can of warm soda pop. You know, they just go fizz. And right,
+Yeah. Well, I haven't heard from my buddies about volcanoes doing anything unusual. I imagine at the end of tomorrow we'll get some information on what's happening with the volcanoes. Because sometimes when you get big quakes, they do like shaking a can of warm soda pop. You know, they just go fizz. And right,
 
 [00:27:17] Caller 1:  
 We had gotten some tsunami warnings here in Kodiak, but they had all been canceled. Luckily, so it didn't generate a very big wave, about a two footer over there around Adak or so.
@@ -594,13 +594,13 @@ I guess is because it's really it's happening now. This is what's going on, and 
 Yeah, when it when it goes quiet and it stays quiet for a long time in a particular area, is there more reason to be then concerned? Do you think? Is that a reasonable assumption?
 
 [00:37:11] Charles Watson:  
-Yeah, yeah. Standard plate tectonic says that the plates are in constant motion, and so that you always have these plates that are moving, and they have to relieve the strain of you know because some you know they bind and they they don't quite move and they build up strain and then they go, and so that process of building strain is always going on. Places like Parkfield or famous place called San Juan Bautista along the San Andreas Fault.
+Yeah, yeah. Standard plate tectonic says that the plates are in constant motion, and so that you always have these plates that are moving, and they have to relieve the strain of you know because some you know they bind and they don't quite move and they build up strain and then they go, and so that process of building strain is always going on. Places like Parkfield or famous place called San Juan Bautista along the San Andreas Fault.
 
 [00:37:42] Art Bell:  
 I know where it is. Yes,
 
 [00:37:43] Charles Watson:  
-They they have active creep in which they get you know a few dozen you know ones, twos, and threes each week. We've got a newspaper down there that we submit a Seismo-Watch graphic to, and it's really exciting.
+They have active creep in which they get you know a few dozen you know ones, twos, and threes each week. We've got a newspaper down there that we submit a Seismo-Watch graphic to, and it's really exciting.
 
 [00:37:58] Art Bell:  
 All right, listen, we've got to get going. And now I will get back to you as events dictate. This is very interesting in the Aleutians, though, Charles. I want to thank you for coming on. Tell people how to get involved with your fax setup. I love that.
@@ -1516,7 +1516,7 @@ Yes. Yes. Correct.
 Mm-hmm.
 
 [01:29:37] Caller 13:  
-You know, unfortunately, they they I think they kind of missed the point. They they spent so much emphasis on how the book influences people in a negative way, as though this book. In other words, they gave they gave the book more appeal than it probably deserves. You know, because it's like I said, even as far as books go, it's and as far as the idea goes, both of them are nonsensical. You know,
+You know, unfortunately, they they I think they kind of missed the point. They spent so much emphasis on how the book influences people in a negative way, as though this book. In other words, they gave they gave the book more appeal than it probably deserves. You know, because it's like I said, even as far as books go, it's and as far as the idea goes, both of them are nonsensical. You know,
 
 [01:30:07] Art Bell:  
 Well, the problem with it is, sir. Thank you. If you listen to Doctor Pierce, his delivery was literate, articulate, carefully presented, and just dangerous as hell because of all of the above. He is a brilliant man who, you know, I hesitate to use the word evil, but that much intelligence directed to what I consider to be an evil end is particularly chilling to me. And I would bet that a lot of the rest of you heard it exactly and feel exactly the same way. First-time caller line, you're on the air.
@@ -1792,7 +1792,7 @@ Us knew about it.
 Yeah, it's better than thinking you're about to become a volcano.
 
 [01:44:30] Caller 17 (Ralph):  
-Correct. And I just wanted to bring it to attention that they just had that similar situation happen in L.A. down there by Burbank and that in the Glendale area of a smell where they were also looking looking for the cause of it and weren't able to find it. And after a few days, again, it disappeared. and I I wanted to bring it to the attention that to everybody's attention that that after an earthquake I do believe that there are gases that are released and the sulfur smell that they had encountered is is somewhat similar to what happens after an earthquake in a volcanic area. 
+Correct. And I just wanted to bring it to attention that they just had that similar situation happen in L.A. down there by Burbank and that in the Glendale area of a smell where they were also looking looking for the cause of it and weren't able to find it. And after a few days, again, it disappeared. and I wanted to bring it to the attention that to everybody's attention that that after an earthquake I do believe that there are gases that are released and the sulfur smell that they had encountered is is somewhat similar to what happens after an earthquake in a volcanic area. 
 
 That's one question. Another you know thing that I was thinking about was the church situation. I do believe the government is correct in their does in their belief that there isn't a conspiracy because the situation that I was involved with with the L A burnings where the riots became very the L.A.
 
@@ -2490,7 +2490,7 @@ I agree
 With that.
 
 [02:18:48] Art Bell:  
-I mean, they they said now from what I've heard, thank you. They said they sent the papers back to the FBI, right? So presumably these papers are in FBI hands right now, and absolutely they ought to go over them and look and see whose fingerprints they find. If all they find is a low-level military guy, then fine. If they find other fingerprints, then it could be a bit of a problem. West of the Rockies, you're on the air.
+I mean, they said now from what I've heard, thank you. They said they sent the papers back to the FBI, right? So presumably these papers are in FBI hands right now, and absolutely they ought to go over them and look and see whose fingerprints they find. If all they find is a low-level military guy, then fine. If they find other fingerprints, then it could be a bit of a problem. West of the Rockies, you're on the air.
 
 [02:19:21] Caller 27:  
 Hey, Art Bell.
@@ -2568,7 +2568,7 @@ Well, they view it with some degree of accuracy
 On my dad.
 
 [02:21:28] Art Bell:  
-Well, they they claim a great degree of accuracy, as a matter of fact,
+Well, they claim a great degree of accuracy, as a matter of fact,
 
 [02:21:31] Caller 27:  
 But they also claim technology. Is there actual technology involved?
@@ -2739,7 +2739,7 @@ Yeah. Hi, Art. How you doing?
 I'm okay.
 
 [02:32:36] Caller 31:  
-Good. You know the Christian identity people. Twice they I've noticed when they called, they always say there will be a race war, but then you never go into it. I would like to know exactly what they're talking about. I think the church burnings are, you know, these kind of things can cause the race war, and I want to know what they mean when they say they they actually know there will be a race war. I think a debate between them would be very good.
+Good. You know the Christian identity people. Twice they I've noticed when they called, they always say there will be a race war, but then you never go into it. I would like to know exactly what they're talking about. I think the church burnings are, you know, these kind of things can cause the race war, and I want to know what they mean when they say they actually know there will be a race war. I think a debate between them would be very good.
 
 [02:33:02] Art Bell:  
 Oh, you do, huh? Do you think there's going to be one?
@@ -3113,13 +3113,13 @@ Yes.
 Uh huh. Then how do you respond to the fact that those same tests, when given to Asians, score higher than whites?
 
 [02:54:12] Caller 38 (Steve):  
-I I don't believe that those tests are exactly.
+I don't believe that those tests are exactly.
 
 [02:54:17] Art Bell:  
 So you believe them when they show whites outscoring blacks, but not when they show Asians outscoring whites. Interesting.
 
 [02:54:25] Caller 38 (Steve):  
-Well, I I don't know what your data is on? I think mathematically the Asians are are trained harder and they're more disciplined.
+Well, I don't know what your data is on? I think mathematically the Asians are are trained harder and they're more disciplined.
 
 [02:54:35] Art Bell:  
 These are general intelligence tests, sir.
@@ -3444,7 +3444,7 @@ On the
 Other hand,
 
 [03:04:46] Art Bell:  
-There there are degrees of dignity, and I I guess I don't want to go too far with this, but dying with a diaper on, not in control of any of your own bodily processes. That's not much dignity either. 
+There there are degrees of dignity, and I guess I don't want to go too far with this, but dying with a diaper on, not in control of any of your own bodily processes. That's not much dignity either. 
 
 So, my take on this is that it is your life. It is my life, and I can tell you this: no government would stand in my way if I decided that I was going to take my life. And I'm certainly not here telling you I am. But if I decided I was going to, no government has a right to step in my way. That's my take on it. So, in some ways, Kevorkian is a hero. I certainly don't want what Kevorkian is doing to become the way it is done. There needs to be structure. There needs to be several doctors that concur. There needs to be, eventually, and Kevorkian even agrees with this. There needs to be a lot of safeguards in place, so that we don't begin to get murders, convenient dispossessions of the of the older and no longer enjoyed, you know that sort of thing, and that's the slippery slope that you've got to worry about. 
 
@@ -3469,19 +3469,19 @@ Hello. This is Edward in Salt Lake City.
 Hi.
 
 [03:10:52] Caller 43 (Edward):  
-Boy, I tried to get through the night. You had Dr. Pierce on. You didn't take any calls that night with him, and then again to talk to your skinhead, I I have to come at that not to avoid your last topic there, but you know I I have to come at the white supremacist stuff from another angle because I was raised in that crap for quite a while.
+Boy, I tried to get through the night. You had Dr. Pierce on. You didn't take any calls that night with him, and then again to talk to your skinhead, I have to come at that not to avoid your last topic there, but you know I have to come at the white supremacist stuff from another angle because I was raised in that crap for quite a while.
 
 [03:11:18] Art Bell:  
 Yeah,
 
 [03:11:19] Caller 43 (Edward):  
-In my life, my grandfather never did believe there was a Holocaust. He was a German immigrant. My father eventually accepted it, but but I I had to learn that for myself in school.
+In my life, my grandfather never did believe there was a Holocaust. He was a German immigrant. My father eventually accepted it, but but I had to learn that for myself in school.
 
 [03:11:33] Art Bell:  
 Well, when you believe it, when you when you embrace it, when you believe it, then you have to accept some genetic shame, I guess, and so the inclination is not to do that.
 
 [03:11:44] Caller 43 (Edward):  
-Yes, and you know, having having seen my father involved, both as you know, he was he was a a good American as far as most things went, very active politically. But then I also saw him involved. I mean, I I met Joe Clark in Denver, you know, the sheriff that stopped the civil rights march, and and Barry Goldwater and all kinds of people. But those things all blended together in those days. But there were still a lot of people that didn't, you know, a lot of old people that could not accept things. Now I think it's a different problem because I think that most of the population should be a lot more educated about.
+Yes, and you know, having having seen my father involved, both as you know, he was he was a a good American as far as most things went, very active politically. But then I also saw him involved. I mean, I met Joe Clark in Denver, you know, the sheriff that stopped the civil rights march, and and Barry Goldwater and all kinds of people. But those things all blended together in those days. But there were still a lot of people that didn't, you know, a lot of old people that could not accept things. Now I think it's a different problem because I think that most of the population should be a lot more educated about.
 
 [03:12:29] Art Bell:  
 I know this is. You're absolutely right about that. This is a different problem. Yeah. It's the same old thing, but it's something new.
@@ -3493,7 +3493,7 @@ Yes, and you know what's what's bothered me greatly of late is the fact that tha
 Yeah.
 
 [03:13:08] Caller 43 (Edward):  
-I I know of where I speak. You know, as a as a child, I. fired automatic weapons that were being manufactured for the KKK. I mean, this is how radical some of the people that I saw. But I knew it was wrong then. But these guys are not very well organized yet. What we see and what we constantly hear about now is is more organized, as if it's being agitated a lot.
+I know of where I speak. You know, as a as a child, I. fired automatic weapons that were being manufactured for the KKK. I mean, this is how radical some of the people that I saw. But I knew it was wrong then. But these guys are not very well organized yet. What we see and what we constantly hear about now is is more organized, as if it's being agitated a lot.
 
 [03:13:38] Art Bell:  
 I I think your point. Look, I really take your point to heart, sir, and hope everybody else listening does too. I tend to agree. This is not your granddad's racism. This is something new. What do I mean by that? Racism is racism. Well, not exactly. This is born of some new center. This is born of some new. This is not the old Southern racism, segregation. This is something new. This this is a new kind of hatred, and it's hard to even, frankly, put into words. Because I don't know where it comes from. Maybe some of you can help. But whatever it is, there is a new source for it. 
@@ -3713,7 +3713,7 @@ Yes.
 And it was saying they found documents saying like one in six of the demonstrators at the Democratic Convention in Chicago was actually either hired by the CIA or paid by them, you know, to cause trouble. And I start looking at that, and I start looking at like the L.A. riots and other things. And what I'm starting to see is like you have all these people blaming each other, and somebody gets them to point the finger, and that they're so caught up in this race deal where they got to attack and hate each other that they miss the point. And things like you know terrible social programs and eugenics programs and stuff are just going straight through straight by them, and they never see it. You know, they're so focused on hating blacks or white and blacking whites, it's just it gets to the point where you wonder if there's not a different agenda.
 
 [03:26:34] Art Bell:  
-Well, all right, I I see where you're headed. You're trying to say the government is doing it, the CIA is out here sponsoring it, encouraging it, whatever. I don't think so. Or if there's something to that, there's not much to it. You can't really create hatreds that aren't there. They're really there. That's an attempt to shift blame. Say, I'm not doing it. I, I don't. You know, it's not people out there really hating each other. It's the CIA making them do it. I don't believe in that. Sorry. East of the Rockies, you're on the air. Hello.
+Well, all right, I see where you're headed. You're trying to say the government is doing it, the CIA is out here sponsoring it, encouraging it, whatever. I don't think so. Or if there's something to that, there's not much to it. You can't really create hatreds that aren't there. They're really there. That's an attempt to shift blame. Say, I'm not doing it. I, I don't. You know, it's not people out there really hating each other. It's the CIA making them do it. I don't believe in that. Sorry. East of the Rockies, you're on the air. Hello.
 
 [03:27:10] Caller 48 (Mike):  
 Well, good morning, Art.

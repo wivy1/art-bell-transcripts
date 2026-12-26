@@ -4,7 +4,7 @@
 **Topics:** Proposition 187, Congressional Elections, San Diego Booms
 
 [00:00:31] Art Bell:  
-From the High Desert and the Great American Southwest. I bid you all good evening, good morning. Welcome to Coast to Coast AM, live talk radio throughout the nighttime on the CBC Radio Network. I'm Art Bell. Hi, everybody. It's, it's good to be here. I'm barely here. My dentist did me some damage today. I don't I don't get numb that easily for dental work, and so it took about four shots in the gums. And I don't think it's the dental work that's hurting me. I think it's the shots gums. Oh, man. Anyway, that's out of my life for a couple more weeks, and then I'm back for part two. It's like a rematch or something. Anyway, hello.
+From the High Desert and the Great American Southwest. I bid you all good evening, good morning. Welcome to Coast to Coast AM, live talk radio throughout the nighttime on the CBC Radio Network. I'm Art Bell. Hi, everybody. It's good to be here. I'm barely here. My dentist did me some damage today. I don't I don't get numb that easily for dental work, and so it took about four shots in the gums. And I don't think it's the dental work that's hurting me. I think it's the shots gums. Oh, man. Anyway, that's out of my life for a couple more weeks, and then I'm back for part two. It's like a rematch or something. Anyway, hello.
 
 We were going to have a guest this evening, but I think I got the date wrong. I called the hotel in Las Vegas where my guest was supposed to be, and my guest is not even due to check in for a couple of days, so I think my guest is on next week, and it's going to be an interesting appearance. It's on a virtual reality, perhaps even the darker aspect of virtual reality. My guest is going to be next week, I guess, from Penthouse magazine, and they're doing a really strange thing with virtual reality and computers, and so that'll be next week, next Thursday, I guess, not this Thursday.
 
@@ -235,7 +235,7 @@ And do they call it mandatory volunteerism?
 Well, they call it com- They call it required community service.
 
 [00:33:24] Art Bell:  
-Yeah, I understand. Required. That's that's mandatory. That is a requirement that you volunteer.
+Yeah, I understand. Required. That's mandatory. That is a requirement that you volunteer.
 
 [00:33:30] Caller 3 (Anthony):  
 No, it's a requirement that you perform service. They schoolyarded it by using.
@@ -738,7 +738,7 @@ You know, but these these are semi-automatic rifles that have been legal for ove
 Did you hear the survey I read in the first hour? It it said it asked the American people who should be making policy right now, high level policy in this country, Congress or the president. 55% of the people responded Congress. Only 30% of the people said the president.
 
 [00:58:28] Caller 12 (Dale):  
-Yeah, well that's that's good news.
+Yeah, well that's good news.
 
 [00:58:32] Art Bell:  
 So, who - you know, if the president begins to veto these measures, who's going to be accused of gridlock? Yeah.
@@ -890,7 +890,7 @@ Really?
 Yeah.
 
 [01:03:00] Caller 14:  
-That's that's sooner than I thought. I'd like to ask you about the openness of the media.
+That's sooner than I thought. I'd like to ask you about the openness of the media.
 
 [01:03:05] Art Bell:  
 Now
@@ -914,7 +914,7 @@ I don't think I wish to respond to it. Art, the tremors, booms, and shakes that 
 
 “I don't know when the term 'lame duck' was coined, but I do know that it is a bit archaic. Perhaps we need a new term for the new millennium. And who better to personify the term? I propose the new term for lame duck ought to be virtual Clinton.”
 
-I don't know if that's the one, but I do agree. Perhaps a. In fact, where did lame duck come from? Does anybody know? Does it mean a duck that has gone lame? And why why has the why do we have that term? There's a lot of terms that I that we have that we use in the English language that would be really hard to explain to somebody trying to learn the language. In other words, what it means or why it means what it means probably be very confusing, cause them to say I don't like English. On the wild card line, you're you're on the air. Hello.
+I don't know if that's the one, but I do agree. Perhaps a. In fact, where did lame duck come from? Does anybody know? Does it mean a duck that has gone lame? And why why has the why do we have that term? There's a lot of terms that I that we have that we use in the English language that would be really hard to explain to somebody trying to learn the language. In other words, what it means or why it means what it means probably be very confusing, cause them to say I don't like English. On the wild card line, you're on the air. Hello.
 
 [01:07:45] Caller 15 (Rob):  
 Hey, good morning, Art. This is Rob in Waikiki.
@@ -1834,7 +1834,7 @@ Well, we did. Thank you. Contain yourself, though. What we have won does entail 
 
 In other words, we've got to come through, and that may be difficult to do if we get an obstinate veto wielding president. If that's what we have on our hands, it's going to be very difficult to come through, and he can endeavor to do to Congress what essentially was just done to him. I don't think it's going to work, but I think he may try, and that is to stop things by vetoing them, giving the appearance of gridlock, and then blaming Congress. May be hard for him to do, but I believe he may try.
 
-If his intent is to proceed with his agenda, he's going to try, and don't underestimate this man. Though down, he may not be out, even though it looks like he's out, even though it looks like he's a duck swimming in circles. He's he's come back from the dead before. He has a propensity for doing that, and so I'm not taking anything for granted. Nor should you. On the toll free line, you're on the air. Hi,
+If his intent is to proceed with his agenda, he's going to try, and don't underestimate this man. Though down, he may not be out, even though it looks like he's out, even though it looks like he's a duck swimming in circles. He's come back from the dead before. He has a propensity for doing that, and so I'm not taking anything for granted. Nor should you. On the toll free line, you're on the air. Hi,
 
 [01:52:46] Caller 31:  
 Mr. Bell.
@@ -1905,7 +1905,7 @@ Well, we are having you know a very large problem with forgery of $100 bills. Th
 It's leaked out a couple of times, but in the Bekaa Valley of Lebanon, southern Lebanon, they are, and perhaps in Iran as well, it's thought, knocking out high quality forgeries of $100 bills. So we're going to have to do something.
 
 [01:56:49] Caller 32 (Richard):  
-Yeah, that's that's what he mentions too. But then he he and Ron Paul, Ron Paul is another you know former congressman from Texas who just puts out a report too, and he's been on that team for a long time. When he was in Congress, he was on the committee that had to do with the banking committee about the money, and there were well plans for new money.
+Yeah, that's what he mentions too. But then he he and Ron Paul, Ron Paul is another you know former congressman from Texas who just puts out a report too, and he's been on that team for a long time. When he was in Congress, he was on the committee that had to do with the banking committee about the money, and there were well plans for new money.
 
 [01:57:14] Art Bell:  
 Yes, well there are plans for new money. Thank you.
@@ -1937,7 +1937,7 @@ That's right, right, right. I think what what may see happening is sort of a lik
 It is going to be a very difficult two years.
 
 [01:59:58] Caller 33 (Dennis):  
-It's going to be real tough for Clinton, and he's he's really going to be so busy trying to.
+It's going to be real tough for Clinton, and he's really going to be so busy trying to.
 
 [02:00:04] Art Bell:  
 Well, maybe so, but you know, we have got to ask ourselves: What if we get him? What if one of those committees finds something that will finally cause him to resign ahead of impeachment or something like that? Then then we've got Al Gore,
@@ -2294,7 +2294,7 @@ Anyways, what I want to say is I voted all-I voted Republican pretty much all th
 Yes.
 
 [02:20:50] Caller 40 (Jason):  
-And I'm-I'm really happy with everything that you know with the way the elections went. But I heard Rush say something today and Bob Dornan say something today that that's kind of making me uncomfortable.
+And I'm really happy with everything that you know with the way the elections went. But I heard Rush say something today and Bob Dornan say something today that that's kind of making me uncomfortable.
 
 [02:20:59] Art Bell:  
 What's that?
@@ -2606,7 +2606,7 @@ Huh. Well, I'd heard about this before, but it also was brought up on the Rush L
 well, they've got a metal thread in them.
 
 [02:31:53] Caller 44:  
-Yeah, that's that's what she was, and he claimed on his show that the that Kemp or whatever had told him that they that the to go into the airport that that it could actually tell you how much these threads will actually tell how much money that you have in your pocket.
+Yeah, that's what she was, and he claimed on his show that the that Kemp or whatever had told him that they that the to go into the airport that that it could actually tell you how much these threads will actually tell how much money that you have in your pocket.
 
 [02:32:11] Art Bell:  
 How embarrassing!
@@ -3478,7 +3478,7 @@ Oh, what do you mean?
 The songs that I wanted.
 
 [03:03:33] Art Bell:  
-Well, there's only one song, sir, on Midnight Express, and that's, that's my main theme.
+Well, there's only one song, sir, on Midnight Express, and that's my main theme.
 
 [03:03:38] Caller 56 (Michael):  
 Oh, is it?
@@ -3597,7 +3597,7 @@ Yeah, well, fax, fax is coming on strong, sir. Okay, doc. Thanks for the call.
 [03:07:29] Art Bell:  
 Okay, “Art, your newfound support and admiration of Newt Gingrich is dangerous. What you forget is he's a member of the CFR. Showed his colors when he released the votes for the crime bill. Now he and Dole are assisting Clinton in shoving GATT down our collective throats. I thoroughly disagreed with your excitement, other than the fact that I agree with you about the outcome of the election. We're not out of the woods yet. I predict GATT will pass, and Dole and Newt would have helped us sell out to the new world order.”
 
-Matt in Portland. Look, Matt, I know. Don't mistake my joy over the election of Republicans, which I truly have lots of joy about that, Matt, with some newfound excitement about Gingrich. The only thing I said I enjoyed about Gingrich was that he throws verbal bombs. I've always liked that about Newt, and Bob Dornan's another one. He'll throw verbal bombs all day long. He's really good at. I like that in a politician. You know, I like people who say what they think. I don't have a problem with that. Matt, don't don't confuse that with some newfound support based on my forgetting what Newt did with those votes for the crime bill. G. Matt, you're you're impressed too easily. I'm excited, but I remember all those things.
+Matt in Portland. Look, Matt, I know. Don't mistake my joy over the election of Republicans, which I truly have lots of joy about that, Matt, with some newfound excitement about Gingrich. The only thing I said I enjoyed about Gingrich was that he throws verbal bombs. I've always liked that about Newt, and Bob Dornan's another one. He'll throw verbal bombs all day long. He's really good at. I like that in a politician. You know, I like people who say what they think. I don't have a problem with that. Matt, don't don't confuse that with some newfound support based on my forgetting what Newt did with those votes for the crime bill. G. Matt, you're impressed too easily. I'm excited, but I remember all those things.
 
 And then this: “Art, Before I became your board op here in Washington, I worked in banking, and that metal strip in certain bills is simply an anti-counterfeit device. No great mystery. Your pal Chris.”
 

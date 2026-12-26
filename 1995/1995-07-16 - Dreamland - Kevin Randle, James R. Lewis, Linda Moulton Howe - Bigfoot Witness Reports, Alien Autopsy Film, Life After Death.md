@@ -239,7 +239,7 @@ I have seen about eight or nine minutes of the film. I've seen part of the autop
 Sure, I I'd I'd like your take on first the photographs. You've seen them. Do they pretty well coincide with what you saw in the movie, or did you see a different segment?
 
 [00:13:47] Kevin Randle:  
-No, the the photographs are clearly from the the autopsy scene taken. I guess they they claim in Dallas at, you know, 30 days after after the the crash. The photographs are clearly from that segment of the film.
+No, the photographs are clearly from the autopsy scene taken. I guess they they claim in Dallas at, you know, 30 days after after the crash. The photographs are clearly from that segment of the film.
 
 [00:14:01] Art Bell:  
 Okay, good. Well, at least we have that established. Now your view of what you saw.
@@ -269,7 +269,7 @@ Well, we must have the photographer so that we can establish the provenance of t
 Okay, Kevin, that difficulty for a second aside, then your view of the film.
 
 [00:14:59] Kevin Randle:  
-The film I found intriguing in one respect. The, the shape of the head, the placement of the ears, the size of the eyes all relate to the eyewitness testimony we picked up from Roswell, but the creature is much too robust from what we've been told. The, the hands have too many digits on them. Clearly there are six digits on the hands, and, and they're very long, slender digits. And I think the the one advantage I had over a number of other people is we could stop the film go back and look at it again, we could freeze frame it, we could study it at a leisure as opposed to when the people went over to England they just showed them the autopsy, and there it was, and that's the end of it. So I got a chance to look at the film, and I was intrigued by the long fingers.
+The film I found intriguing in one respect. The shape of the head, the placement of the ears, the size of the eyes all relate to the eyewitness testimony we picked up from Roswell, but the creature is much too robust from what we've been told. The hands have too many digits on them. Clearly there are six digits on the hands, and, and they're very long, slender digits. And I think the the one advantage I had over a number of other people is we could stop the film go back and look at it again, we could freeze frame it, we could study it at a leisure as opposed to when the people went over to England they just showed them the autopsy, and there it was, and that's the end of it. So I got a chance to look at the film, and I was intrigued by the long fingers.
 
 Now, I'm not a pathologist, so the autopsy, when they showed the creature laid open on the on the slab, the internal organs didn't look human. But I saw I saw no intestines. I saw no stomach. But that only means that those organs may have been already removed, so that I didn't see them. And the organs I saw, I don't recognize. It could be gallbladders and spleens and kidneys.
 
@@ -277,7 +277,7 @@ Now, I'm not a pathologist, so the autopsy, when they showed the creature laid o
 That may be. Dr. Milroy, the pathologist who viewed the film, suggested when he saw the skull apart that he did see a brain, though blurry. It clearly did not seem to be, he said, a human brain.
 
 [00:16:18] Kevin Randle:  
-Well, the the interesting thing is I've talked to a number of doctors who've seen the stills and they've studied the stills and they said the instrumentation by the by the body is not the instrumentation you'd expect at a at an autopsy. There was a Bunsen burner in one of the photographs, and there's some test tubes, and you would think these are not things that would be there at an autopsy. The instrumentation should be different. There was no scale hanging down. The, the table didn't look like a normal autopsy table. It was - there were no drains or anything like that on it. So there's still some questions that have to be answered about this film. There's some intriguing aspects of it, but as I say, we've got it. We've got to look at it with a skeptical eye.
+Well, the interesting thing is I've talked to a number of doctors who've seen the stills and they've studied the stills and they said the instrumentation by the by the body is not the instrumentation you'd expect at a at an autopsy. There was a Bunsen burner in one of the photographs, and there's some test tubes, and you would think these are not things that would be there at an autopsy. The instrumentation should be different. There was no scale hanging down. The table didn't look like a normal autopsy table. It was - there were no drains or anything like that on it. So there's still some questions that have to be answered about this film. There's some intriguing aspects of it, but as I say, we've got it. We've got to look at it with a skeptical eye.
 
 [00:16:56] Art Bell:  
 All right, well, let's do that. I'm going to be speaking apparently with Mr. Santilli. Other than who photographed it, what else would you most like to ask Ray if you could ask him?
@@ -601,7 +601,7 @@ That's exactly what it is. Sunday evening Dreamland underway. My guest is Doctor
 That is examined evidence that would lead one to believe there is or is not afterlife. He firmly believes there is, and we were about well, sort of in the middle of a bit of a discussion of exorcism, and we'll get back to that just a moment. Right, exorcisms. Did you study any particular exorcism? And everybody remembers the movie The Exorcist and all the things that went on-the head twisting and turning, and the green pea soup, and all the rest of it. What what generally is an exorcism really like, and what what symptoms would a typically afflicted person or possessed person demonstrate?
 
 [00:39:49] James R. Lewis:  
-Well, well, the interesting thing about exorcism is that you have the phenomenon of possession, exorcism across the globe. It's not just something that confined to the West. And yeah, that's very interesting, and I really hadn't had a awareness of that until I until I really looked into it. And there's frequently some kind of struggle between the person doing the the exorcism and the spirit who's doing the possession.
+Well, well, the interesting thing about exorcism is that you have the phenomenon of possession, exorcism across the globe. It's not just something that confined to the West. And yeah, that's very interesting, and I really hadn't had a awareness of that until I until I really looked into it. And there's frequently some kind of struggle between the person doing the exorcism and the spirit who's doing the possession.
 
 [00:40:29] Art Bell:  
 Well, we all know what it would be like in our culture, say with a Catholic priest, and I know the church is very carefully investigates, very carefully investigates any case before they okay an extreme measure like an exorcism.
@@ -779,7 +779,7 @@ Well, to sound like a broken record again, the idea, basic idea of magic and a b
 Well, look together, your comments are very important. You're saying of all these things that they are a commonality.
 
 [00:56:06] James R. Lewis:  
-Yeah, yes, that this is a universal human belief, and it's only been since the the rise of a kind of a secular worldview in very recent centuries in the West that there's even a real serious possibility of doubting a lot of these traditional kinds of beliefs because traditionally people people believed in them and you know it was just natural to believe that one's consciousness would continue after death for for example.
+Yeah, yes, that this is a universal human belief, and it's only been since the rise of a kind of a secular worldview in very recent centuries in the West that there's even a real serious possibility of doubting a lot of these traditional kinds of beliefs because traditionally people people believed in them and you know it was just natural to believe that one's consciousness would continue after death for for example.
 
 [00:56:42] Art Bell:  
 Do you believe it is possible for one person to put a curse on another, in effect? And even more important question, I guess people can put curses on voodoo and so forth, but in your opinion, does it require the belief of the victim for that curse to be effective?
@@ -831,7 +831,7 @@ Well, it reminds me of a joke. What do you call five hundred lawyers at the bott
 Start. Yeah, that's right. But I mean, it does imagine a future in which many things that are not now recognized are.
 
 [01:01:38] James R. Lewis:  
-Yes. Well, it's funny you mention that right before I you called, I was watching. My wife had the television on. I was watching fighting, and there was a a law case in which a medium's testimony in a trial helped to convict somebody of murder.
+Yes. Well, it's funny you mention that right before I you called, I was watching. My wife had the television on. I was watching fighting, and there was a law case in which a medium's testimony in a trial helped to convict somebody of murder.
 
 [01:01:58] Art Bell:  
 Wow.
@@ -861,7 +861,7 @@ Well, it depends on the perspective you want you want to take on that. I mean, I
 Oh, yes.
 
 [01:03:33] James R. Lewis:  
-But when an angel does something, the people in the book say God did such and such and so and so. Even though they describe the angel as doing it, they always ascribe ascribe what the angel you know accomplishes to the Almighty, and the focus is never on the angel per se, and you know the the focus on angels is, I think, from a traditional religious point of view, kind of problematic because you're taking taking the attention away from God and you're focusing it on God's agents.
+But when an angel does something, the people in the book say God did such and such and so and so. Even though they describe the angel as doing it, they always ascribe ascribe what the angel you know accomplishes to the Almighty, and the focus is never on the angel per se, and you know the focus on angels is, I think, from a traditional religious point of view, kind of problematic because you're taking taking the attention away from God and you're focusing it on God's agents.
 
 [01:04:08] Art Bell:  
 And that is indeed what you believe. Angels are God's agents, not spirits that have once been earthbound.
@@ -1125,7 +1125,7 @@ So let's throw that out just for information.
 Where would one look up look up the particulars on that? Is there like a book?
 
 [01:22:56] Caller 4:  
-Well, I'll tell you what. I thought I'm one of the afternoon tabloid shows. Oh, copy or one of those deals. But St. Louis University has a a well-respected Catholic theology seminary there, so I might just go to the, the theology department and ask around about it.
+Well, I'll tell you what. I thought I'm one of the afternoon tabloid shows. Oh, copy or one of those deals. But St. Louis University has a well-respected Catholic theology seminary there, so I might just go to the theology department and ask around about it.
 
 [01:23:16] Art Bell:  
 Boy, that's a good start. That's something. Thank you very much, St. Louis, Missouri.
@@ -1201,7 +1201,7 @@ Fine, sir.
 [01:25:54] Caller 7:  
 Great. I want to ask you, ask the doctor. Well, actually, I want to give a story to that.
 
-One night, I'm sitting there watching TV, and it's about three o'clock in the morning, and a commercial comes on, and so I turn my head to ignore the commercial, you know, and I look out into the other room, and it was dark in the other room, and then coming past my door was a spirit, you know, and it was it was it was darker than the room was, so it had a complete outline, and it had like a Holocaust, Holocaust, cost robe on where it completely covered the head up, and you could see the face, the the facial features on it, but and you could see the robe, and then and it was floating a couple, you know, say four or five inches off the ground, and was floating just going in a straight line past the door.
+One night, I'm sitting there watching TV, and it's about three o'clock in the morning, and a commercial comes on, and so I turn my head to ignore the commercial, you know, and I look out into the other room, and it was dark in the other room, and then coming past my door was a spirit, you know, and it was it was it was darker than the room was, so it had a complete outline, and it had like a Holocaust, Holocaust, cost robe on where it completely covered the head up, and you could see the face, the facial features on it, but and you could see the robe, and then and it was floating a couple, you know, say four or five inches off the ground, and was floating just going in a straight line past the door.
 
 And then the very next day, I went over to to with this friend of mine over to this other guy's house who he introduced me to, and this guy starts telling me about this book called Urantia, and I was- I want to ask the doctor first of all, you know, he's familiar with people seeing this type of ghost. I mean, you know the Holocaust robe is kind of strange because I always picture the ghost as being a white figure floating up by the ceiling, not something you know floating on the floor, you know, darker than the room was.
 
@@ -1272,7 +1272,7 @@ By the way, ma'am, as we get the answer to your question, I'm friends with and k
 What What I was going to say is back in on her regression, where they recorded everything that she actually dwelled in another solar system besides having other earthly lives, and many of the books that she wrote were with regards to her own life,
 
 [01:30:17] Art Bell:  
-Right? And, doctor, there are a lot of people who claim in regressions that in fact they regress to a place or to a a life that was not on this earth. Yeah, have you run into that?
+Right? And, doctor, there are a lot of people who claim in regressions that in fact they regress to a place or to a life that was not on this earth. Yeah, have you run into that?
 
 [01:30:36] James R. Lewis:  
 That- it's, it's, it's not what I would call universal, but it's something that you find reasonably regularly, and you know that people say that they had an incarnation on a on another world, and

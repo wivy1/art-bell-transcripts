@@ -29,7 +29,7 @@ Well,
 You know, over the last fifteen twenty years that I've been doing this, there have been times when people have pointed a finger at me and said, "Hoagland, you're a conspiracy theorist."
 
 [00:04:51] Art Bell:  
-Well, you are. You're a paranoid. You think they're out to to get rid of you and your information and the research you and your colleagues have done.
+Well, you are. You're a paranoid. You think they're out to get rid of you and your information and the research you and your colleagues have done.
 
 [00:04:59] Richard C. Hoagland:  
 Well,
@@ -731,7 +731,7 @@ I had a feeling. All right, Doctor Vernon Howard. Yes. Every time I've had Docto
 Yes.
 
 [01:06:20] Art Bell:  
-Immediately. Number one, I guess, should we do this? Is it a wise thing for humanity to to even endeavor to do this? So, what do you say to that? Is it?
+Immediately. Number one, I guess, should we do this? Is it a wise thing for humanity to even endeavor to do this? So, what do you say to that? Is it?
 
 [01:06:34] Vernon A. Howard:  
 Well, you raise the crucial moral question, and already the economic, social, political implications of a growing population are being hotly debated among demographers and other social scientists, whether or not we shall ever defeat death. I think that point is moot. I cannot speak from a clinical point of view, but I defer to Dr. Klatz on that. However, I think it's important to note that extended longevity, as a goal, espoused by medical scientists, refers not to mere long life, but to long vigorous life in full possession of one's faculties and powers.
@@ -878,7 +878,7 @@ So smaller families mean higher quality of life. In the third world, it's just t
 Right.
 
 [01:16:07] Ronald Klatz:  
-The more there hands there are to to to work the fields or to work the streets and to raise money for the family.
+The more there hands there are to work the fields or to work the streets and to raise money for the family.
 
 [01:16:14] Art Bell:  
 Absolutely.
@@ -1264,7 +1264,7 @@ Well, certainly, many of the established religions are not. And once again, I th
 You're just stating a fact.
 
 [01:49:07] Vernon A. Howard:  
-Yes, I'm stating a fact that that there will be considerable social distress over these matters, and as well as the other matters that we have discussed, and that they have to be dealt with at least investigated to to diminish the the amount of social stress and chaos that may result.
+Yes, I'm stating a fact that that there will be considerable social distress over these matters, and as well as the other matters that we have discussed, and that they have to be dealt with at least investigated to diminish the the amount of social stress and chaos that may result.
 
 [01:49:28] Art Bell:  
 Doctor Klatz, how frequently, as you plunge forth in your research, do you stop and think about things like this?
@@ -1372,7 +1372,7 @@ I doubt that they could stay out of it. I'm no prophet, but one of the reasons t
 Sure, it is,
 
 [01:54:55] Vernon A. Howard:  
-And and and to press ahead. I think you would fully agree with me that other people with other interests, sociological, ethical, political, need to be added, brought on board to to consider the very issues which you've been raising as adjacent fields, deserving of attention in order to keep the democratic process going so that so that the knock will not come at the door in any clandestine way.
+And and and to press ahead. I think you would fully agree with me that other people with other interests, sociological, ethical, political, need to be added, brought on board to consider the very issues which you've been raising as adjacent fields, deserving of attention in order to keep the democratic process going so that so that the knock will not come at the door in any clandestine way.
 
 [01:55:25] Art Bell:  
 So, Doctor Klatz, when you have the seminars with other doctors like Doctor Howard, and you get to this part of the discussion, does your side of the table tend to go yeah, yeah, yeah?

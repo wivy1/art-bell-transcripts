@@ -88,7 +88,7 @@ Yeah. Either way, it's very very fast. The other thing that that seems to be puz
 Our military wouldn't do that. I mean, if it's a stealth aircraft and you're flying over populated areas of the U.S., albeit some of them sparsely, you wouldn't put blinding lights on the craft, would you?
 
 [00:09:58] Colm Kelleher:  
-Well, we have a problem with that. There's there really doesn't seem to be any logic if you're trying to keep a program secret to have that sort of thing. And that is that has been a consistent feature of this of of these sightings. We have this this flight path that this object was in the air for we think about nine hours on that night, and the lights were, as I said, blazing. That that does seem to be inconsistent with some secret program. Now, the interesting thing about this was when the when the media got a hold of it, we think it was an unusually objective series of reportings that happened. We had a lot of reports in the local St. Louis, Missouri area on Fox TV. It showed reports on three consecutive nights. All those reports were just matter of fact reporting it, like any other news item. Then the L.A. Times did a story on it, which was objective.
+Well, we have a problem with that. There's there really doesn't seem to be any logic if you're trying to keep a program secret to have that sort of thing. And that is that has been a consistent feature of this of of these sightings. We have this flight path that this object was in the air for we think about nine hours on that night, and the lights were, as I said, blazing. That that does seem to be inconsistent with some secret program. Now, the interesting thing about this was when the when the media got a hold of it, we think it was an unusually objective series of reportings that happened. We had a lot of reports in the local St. Louis, Missouri area on Fox TV. It showed reports on three consecutive nights. All those reports were just matter of fact reporting it, like any other news item. Then the L.A. Times did a story on it, which was objective.
 
 [00:11:00] Art Bell:  
 I understand. Even the Chicago Sun Times did one.
@@ -208,7 +208,7 @@ Well, the it's very reasonable to conclude that, especially because there's a ve
 So
 
 [00:25:49] Colm Kelleher:  
-This this event was the rancher spotted something very bright in the sky. It came down to within 50 feet of his head. It was about 6 inches long, 4 inches wide, and about one inch high.
+This event was the rancher spotted something very bright in the sky. It came down to within 50 feet of his head. It was about 6 inches long, 4 inches wide, and about one inch high.
 
 [00:26:03] Art Bell:  
 Yikes!
@@ -232,7 +232,7 @@ The rancher Decided to contact his wife so that he could get another another opi
 Right.
 
 [00:27:05] Colm Kelleher:  
-So we stood up to go into the house to yell at her. Instantly, the thing shot right up into the air, almost quicker than his eye could follow it. It was just it went vertically right up above him. It reacted to his movement almost instantaneously, and it was gone within less than a second. It had it had moved out of his view. Now, the reason I'm talking about this is because one of the people at the SETI in the SETI group, a professor called Allen Tough, has proposed that if there was ever a civilization that was monitoring us, they would use what he would call small, smart probes. And this this object, in our opinion,
+So we stood up to go into the house to yell at her. Instantly, the thing shot right up into the air, almost quicker than his eye could follow it. It was just it went vertically right up above him. It reacted to his movement almost instantaneously, and it was gone within less than a second. It had it had moved out of his view. Now, the reason I'm talking about this is because one of the people at the SETI in the SETI group, a professor called Allen Tough, has proposed that if there was ever a civilization that was monitoring us, they would use what he would call small, smart probes. And this object, in our opinion,
 
 [00:27:54] Art Bell:  
 Acted like a small, smart probe.
@@ -1059,7 +1059,7 @@ No, I did this because this is what I found.
 You cite. Let's get back to the science part. You cite as one of the reasons that, as scientific proof, there exists God part of the brain, just the brain, not a God, but part of the brain that demands God be there. Temporal lobe epilepsy. How does that fit in?
 
 [01:31:49] Matthew Alper:  
-Okay. Well, it was one of the most provocative experiments done that sort of led to even the. I mean, I had written my book before that experiment was done, but now the main body of neurophysiologists believe what they call that there is a God module in the brain. That's their word for it. And this this research was triggered by a series of experiments done by a Dr. Ramachandran, who came out with a book last year called "Phantoms in the Brain," and he was at UC San Diego. And he found that there were, while studying epileptics, that there was a there was a group, a population of epileptics whose epilepsy, whereas like some people, the epilepsy was triggered by like a flashing light, in others it was triggered by a sequence of certain musical notes or chords,
+Okay. Well, it was one of the most provocative experiments done that sort of led to even the. I mean, I had written my book before that experiment was done, but now the main body of neurophysiologists believe what they call that there is a God module in the brain. That's their word for it. And this research was triggered by a series of experiments done by a Dr. Ramachandran, who came out with a book last year called "Phantoms in the Brain," and he was at UC San Diego. And he found that there were, while studying epileptics, that there was a there was a group, a population of epileptics whose epilepsy, whereas like some people, the epilepsy was triggered by like a flashing light, in others it was triggered by a sequence of certain musical notes or chords,
 
 [01:32:44] Matthew Alper:  
 And in others it was triggered by religious icons or language. And he found that in these people, that when their brains were studied, that the neural activity was based in their temporal lobes. And not only was it religious language or icons that could trigger, that could affect an epileptic seizure in them, but furthermore, these were people who tended to be highly religious in general in their normal life, and during their seizure, came out of it, professing that they had had like a religious experience, that they felt a union with God during their seizure. And it was found that there was this neural activity in the temporal lobe, which seems to be the part of the brain from which our perceptions of some kind of higher being are located. This was this this study was further supported by research done by a doctor Michael Persinger, who created a. He's a neurophysiologist who created a helmet called a transcranial magnetic stimulator.
@@ -1311,7 +1311,7 @@ Well, I believe that what could be done is that we could we can maximize on this
 Would there be any sense of why sense of brotherhood? To hell with brotherhood! We're here until we're dirt. Get all you can. Grab.
 
 [01:54:50] Matthew Alper:  
-No, no, no, no. That's absolutely not the message. That's because I mean it comes down to you could you could look at it instead of from a biblical or divine sense, you can look at it from a selfish sense. We are a social organism. If if each of the parts of that organism are operating only for itself, the organism as a whole will fall, and that includes ourselves. So in a sense, by being selfish, by acting on your your own most primitive impulses, you're actually doing yourself harm. Because I mean, you know, the old saying, "What goes around comes around." If we had a society of everybody, basically the you know what would be considered anarchy, nobody wins.
+No, no, no, no. That's absolutely not the message. That's because I mean it comes down to you could you could look at it instead of from a biblical or divine sense, you can look at it from a selfish sense. We are a social organism. If if each of the parts of that organism are operating only for itself, the organism as a whole will fall, and that includes ourselves. So in a sense, by being selfish, by acting on your own most primitive impulses, you're actually doing yourself harm. Because I mean, you know, the old saying, "What goes around comes around." If we had a society of everybody, basically the you know what would be considered anarchy, nobody wins.
 
 [01:55:29] Art Bell:  
 Yeah, but what goes around comes around is really based on a faith in something beyond.

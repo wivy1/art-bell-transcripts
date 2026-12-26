@@ -716,7 +716,7 @@ I mean, people people may go, "That's terrible." It's really not. It's no no wor
 Exactly.
 
 [00:52:14] Art Bell:  
-In in whatever they're doing. All right. I have. Go ahead.
+In whatever they're doing. All right. I have. Go ahead.
 
 [00:52:18] Debbie Anderson:  
 I have clients who are very believing Christians, and I know that they're going they're praying the night before a trial. So do I.

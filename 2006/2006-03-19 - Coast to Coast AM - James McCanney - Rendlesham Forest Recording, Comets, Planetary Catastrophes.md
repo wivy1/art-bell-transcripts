@@ -1377,7 +1377,7 @@ They're dead
 Would roam around the lake. It's a dead lake now.
 
 [01:35:55] Art Bell:  
-Yeah. See, I've got to fall back again on on Discovery. I depend on them, and you know they had this really cool show. Maybe you saw it, and it showed what would happen if an event at Yellowstone, like one that has occurred there before, were to happen. Oh my God. Oh my God, it's like an E.L.E. almost.
+Yeah. See, I've got to fall back again on Discovery. I depend on them, and you know they had this really cool show. Maybe you saw it, and it showed what would happen if an event at Yellowstone, like one that has occurred there before, were to happen. Oh my God. Oh my God, it's like an E.L.E. almost.
 
 [01:36:16] James McCanney:  
 Great. In the there is in. I was driving through eastern Nebraska one time, and they came. I picked up a brochure, and it's this dinosaur bed that they discovered of ash, where the dinosaurs are simply buried in ash, and and there's no volcanoes in eastern Nebraska, so it took them a long time to figure out what volcano was responsible for this ash bed that buried these dinosaurs.

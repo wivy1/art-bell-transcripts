@@ -452,7 +452,7 @@ I'm
 Kind of a bumpy one.
 
 [00:18:39] Caller 2 (Robert):  
-I guess the thing that we're most surprised about, since we went to a lot of dimensions with this level of technology, is the lack of space travel that that you have done. I've I've seen other I guess I've seen other areas with the same tech level or the same technology that you have, and they have already put they already have a a colony on the moon. They've already landed people on Mars. They're towing asteroids.
+I guess the thing that we're most surprised about, since we went to a lot of dimensions with this level of technology, is the lack of space travel that that you have done. I've I've seen other I guess I've seen other areas with the same tech level or the same technology that you have, and they have already put they already have a colony on the moon. They've already landed people on Mars. They're towing asteroids.
 
 [00:19:10] Art Bell:  
 Listen here, I'm pressed by the clock. I've got to take a break. Do you want to hold on? You're really an interesting person.
@@ -1378,7 +1378,7 @@ That coupling, as soon as it before when there was just magnetism and electric f
 All right, I understand the analogy. It's a really good one. You're absolutely right about that. But I don't understand the specific thing that you have done that has allowed this.
 
 [01:11:54] David Anderson:  
-Well, the specific thing that we've done is we've we've created what we call a a general relative, you know, when you talk about dilating time, people always talk about special relativity and general relativity, meaning that you can dilate time two ways that are accepted today with very fast speeds or very heavy gravity. Our field is more along the lines of a general relativistic effect. Essentially, though, you ask about the generator, we have an antenna configuration. We introduce this rotational electromagnetic field. It's very large. It's probably about 7 meters high. The antenna configuration itself, so about 20 feet. The time warp field generator itself. We have injectors that inject a gas reagent that help us create a very large amount of energy. When we initiate a field, we require a lot of energy.
+Well, the specific thing that we've done is we've we've created what we call a general relative, you know, when you talk about dilating time, people always talk about special relativity and general relativity, meaning that you can dilate time two ways that are accepted today with very fast speeds or very heavy gravity. Our field is more along the lines of a general relativistic effect. Essentially, though, you ask about the generator, we have an antenna configuration. We introduce this rotational electromagnetic field. It's very large. It's probably about 7 meters high. The antenna configuration itself, so about 20 feet. The time warp field generator itself. We have injectors that inject a gas reagent that help us create a very large amount of energy. When we initiate a field, we require a lot of energy.
 
 [01:12:49] Art Bell:  
 And you're talking just about an electromagnetic field, right?
@@ -1396,7 +1396,7 @@ And we use those lasers to excite the reagent to create the amount of energy to 
 And so, and and then all of this is-you actually have an antenna. You load this into some sort of radiator, some sort of antenna.
 
 [01:13:39] David Anderson:  
-Yeah, actually, the antenna, the tent itself, we have sixteen elements around the around the generator that that that help create the the rotational field in a way that'll contain. I'll just say contain the energy better as we open up the field.
+Yeah, actually, the antenna, the tent itself, we have sixteen elements around the around the generator that that that help create the rotational field in a way that'll contain. I'll just say contain the energy better as we open up the field.
 
 [01:13:57] Art Bell:  
 What have you actually created? I understand you're using the rotating magnetics, you're using the lasers, and then you have created something, and you can back off the energy levels, and the creation continues. What did you just create, Doctor?
@@ -1534,7 +1534,7 @@ A time when you go across a boundary layer that has a time rate divergent diverg
 Oh my God! Really? So, in other words, at least visually, on occasion, the clock in the field to the eye disappears.
 
 [01:26:25] David Anderson:  
-That's correct. That's correct. Matter of fact, a lot of people. We started a project when we first started this. We called it Project Dark Star, and everybody thought it was a sinister weapon of mass destruction. The reason we called it Dark Star is that one of the first things that we learned when we put an object in the field and we changed the time rate in one direction, the actual visible light would be Dopplered down as it passed through the field, so the colors would start changing, and then eventually the the the light signals, the color, the visual optical image of that object passing through the field would be Dopplered down so far up so far that it would actually disappear, and the field would become black.
+That's correct. That's correct. Matter of fact, a lot of people. We started a project when we first started this. We called it Project Dark Star, and everybody thought it was a sinister weapon of mass destruction. The reason we called it Dark Star is that one of the first things that we learned when we put an object in the field and we changed the time rate in one direction, the actual visible light would be Dopplered down as it passed through the field, so the colors would start changing, and then eventually the light signals, the color, the visual optical image of that object passing through the field would be Dopplered down so far up so far that it would actually disappear, and the field would become black.
 
 [01:27:03] Art Bell:  
 And how were you able to assure yourself? Because it must have been a really big question. Somebody standing there looking at this one. Oh my God! Look at that! And then the next thing would have been you would want it immediately to know is the object still physically there. Your answer is yes. How did you find that out?
@@ -1582,7 +1582,7 @@ Well, what was interesting when we first did did our experiment with plants, you
 But in the 10%, you did not destroy. What were you able to demonstrate?
 
 [01:33:16] David Anderson:  
-We were able to clearly show, clearly show that the that we were able to alter the time rates. The species, I can't remember the name of the species, the Latin name for it, but we have consultants who help us with this. But had a very, very predictable germination cycle and life cycle. We were able to show in that the the samples inside the field versus the samples outside of the field experienced a much greater time time rate and a shorter life cycle, and vice versa.
+We were able to clearly show, clearly show that the that we were able to alter the time rates. The species, I can't remember the name of the species, the Latin name for it, but we have consultants who help us with this. But had a very, very predictable germination cycle and life cycle. We were able to show in that the samples inside the field versus the samples outside of the field experienced a much greater time time rate and a shorter life cycle, and vice versa.
 
 [01:33:45] Art Bell:  
 I take it because acceleration is easier than than the reverse. That you would accelerate them would be your best demonstration. So, in other words, a seed put in there versus the control seed outside the field would be well into germination.
@@ -1723,7 +1723,7 @@ The third, we've been we've been working with different strains of bacteria, try
 You know that's really interesting. Most there's a great deal. It's very controversial of of animal experimentation that goes on. Why are you hesitant yet to give it a try? I mean, after all, just an animal. I'm taking a position I don't believe, and I'm just throwing it at you. Why is it not irresistible for you.
 
 [01:42:46] David Anderson:  
-Well, it is. What's interesting? It is very, very tempting to us. First off, we know that we can produce performance, repeatable performance and results inside our field. We know we can do that, but we don't understand all the reasons why. Like I said, sometimes we don't understand why it requires less power than than we expected to. We also have that the risk to living organisms. We would like to understand more about why the field does what it does. Why does it? When we slow down the time rate, why does the field collapse and and kill these living living these plant seedlings? You know, why does the reason why they the reason why the plant seedlings are damaged is is because the field the the boundary of the field actually collapses. so the core of the field becomes much smaller, and any plant seedling outside of that smaller core gets cooked, or or is damaged, whichever way you want to look at it.
+Well, it is. What's interesting? It is very, very tempting to us. First off, we know that we can produce performance, repeatable performance and results inside our field. We know we can do that, but we don't understand all the reasons why. Like I said, sometimes we don't understand why it requires less power than than we expected to. We also have that the risk to living organisms. We would like to understand more about why the field does what it does. Why does it? When we slow down the time rate, why does the field collapse and and kill these living living these plant seedlings? You know, why does the reason why they the reason why the plant seedlings are damaged is is because the field the boundary of the field actually collapses. so the core of the field becomes much smaller, and any plant seedling outside of that smaller core gets cooked, or or is damaged, whichever way you want to look at it.
 
 [01:43:39] Art Bell:  
 So you don't feel you have sufficient control of it yet.
@@ -1741,7 +1741,7 @@ We we we would just be. We're already.
 But those who say you shouldn't even be investigating this area. They're full of it. What do they know?
 
 [01:44:18] David Anderson:  
-Yeah. Well, you know, the the benefit of this technology for good applications, everyday applications, is it really is staggering.
+Yeah. Well, you know, the benefit of this technology for good applications, everyday applications, is it really is staggering.
 
 [01:44:27] Art Bell:  
 Well, could this ultimately lead, in your opinion, to real time travel? And by that I mean, I hop in a chair surrounded by this field that you now have under control in some years, and I can actually go to three years away. Three years hence, I'll pop out on the other side, and I'll be three years in the future.
@@ -2326,7 +2326,7 @@ I see.
 We have measured. We have run signals back and forth in and out of the field, both optical and through conductors in and out of the field, and the results we see are very, very predictable.
 
 [02:21:47] Caller 11:  
-I see. I wondered because the the caller earlier had asked about traveling kind of through time, through time, and this this goes towards a warp like a warp drive, if you will. If you have something that that can actually encompass that that field where you get some particle off of it, it actually could go through time kind of as a warp drive almost. That's why I was wondering that.
+I see. I wondered because the caller earlier had asked about traveling kind of through time, through time, and this this goes towards a warp like a warp drive, if you will. If you have something that that can actually encompass that that field where you get some particle off of it, it actually could go through time kind of as a warp drive almost. That's why I was wondering that.
 
 [02:22:13] David Anderson:  
 Yeah, we call it a time warp field because we slightly twist time. I mean, maybe we probably shouldn't have used the word warp in hindsight, but that was 13 years ago that we put the label on it, and now it stuck. So
@@ -2359,7 +2359,7 @@ Well, what happens is you know the boundary layer of the field always has the Do
 I see. Are you familiar with how a CRT, a cathode ray tube, works? A color with a it's under vacuum, and you have three electron guns shooting through. Well, have you ever simulated or tried doing this, maybe in a vacuum or probably in zero gravity effect?
 
 [02:23:37] David Anderson:  
-No, we have not. We have not done it. We have not done it in a vacuum, and no, we have not. We have not speculated about doing it in a zero gravity effect, mainly because it's not practical due to the size of the the equipment and the the power required.
+No, we have not. We have not done it. We have not done it in a vacuum, and no, we have not. We have not speculated about doing it in a zero gravity effect, mainly because it's not practical due to the size of the equipment and the power required.
 
 [02:23:52] Caller 12:  
 One other thing is, do do you create a large enough field to actually put a video camera camcorder that and and reproduce and the field and then play it back and see what it sees.
@@ -2398,7 +2398,7 @@ Good morning.
 I have done a lot of research on the internet, and I think I may have an understanding of how gravity works. And I wonder if this may have some relation to an understanding of time. My understanding basically assumes that the fabric of space and time, the ether, does exist. That the force of this ether or zero point energy is stretching the fabric of space and time equally in all directions, except when it is in the presence of matter. This is so because matter attracts the zero point energy in towards itself, sustaining itself, and in this manner, the fabric of space and time is significantly distorted around a massive object. In a massive body system like the Earth and Moon, there is less zero-point energy pressure in between them. Basically, I believe that gravity is a large-scale Casimir effect. If this is so, Doctor Anderson, I would like to know what you think about this explanation of gravity, and if you think that this flow rate of time, or that the flow rate of time could be related to zero-point energy.
 
 [02:26:33] David Anderson:  
-Okay, there's probably three responses in there. The first one does does a mass in space distort space and time? Absolutely yes. I mean that's I accept that that's that would be part of classical physics. Absolutely yes. Does the second half of that, with regards to zero-point energy? I mean, obviously, I'm a little bit familiar with some of it, but but I am not I'm not an expert on Nikola Tesla's work in that area or other people's work in that area. It's even sad because I'm sitting here on Long Island where many of Tesla's facilities were, but I'm not familiar with that. There are many many similarities between with with regard with regards to the the mass distorting space and time around a mass in space. Absolutely, yes, I agree with the other ones. I'm probably not qualified to answer.
+Okay, there's probably three responses in there. The first one does does a mass in space distort space and time? Absolutely yes. I mean that's I accept that that's that would be part of classical physics. Absolutely yes. Does the second half of that, with regards to zero-point energy? I mean, obviously, I'm a little bit familiar with some of it, but but I am not I'm not an expert on Nikola Tesla's work in that area or other people's work in that area. It's even sad because I'm sitting here on Long Island where many of Tesla's facilities were, but I'm not familiar with that. There are many many similarities between with with regard with regards to the mass distorting space and time around a mass in space. Absolutely, yes, I agree with the other ones. I'm probably not qualified to answer.
 
 [02:27:24] Caller 13:  
 If you could look at a single atom inside your field, what would you see? How would you say that the field actually affects this atom? Is it at the stage of the parts of the atom, the I guess the sub particle parts, the gluons, muons, and so forth, or would it be on the electron? Or I mean, it's got to affect it in some way.

@@ -29,7 +29,7 @@ Quick atomic weapons,
 If necessary.
 
 [00:05:36] Art Bell:  
-Actually, I agree with you on all of that. I really do. I I was involved, thank you, in Vietnam briefly, thankfully, and I too was shocked, disgusted at the minutia planning by President Johnson of a war that he wasn't qualified to be pursuing at that level. A little bit of background for you, but I still don't understand how you get from observing what happened to Turner diaries.
+Actually, I agree with you on all of that. I really do. I was involved, thank you, in Vietnam briefly, thankfully, and I too was shocked, disgusted at the minutia planning by President Johnson of a war that he wasn't qualified to be pursuing at that level. A little bit of background for you, but I still don't understand how you get from observing what happened to Turner diaries.
 
 [00:06:12] William Pierce:  
 Well, let me continue.
@@ -38,7 +38,7 @@ Well, let me continue.
 Sure, go ahead.
 
 [00:06:15] William Pierce:  
-I was also concerned by another movement which was going on simultaneously. That was the so-called civil rights movement, in which we had all sorts of demonstrations going on, which again called into question our values, our standards, our lifestyle, and I, I really couldn't understand the significance of these things. I had to stop and back off, try to figure out now what does this mean. Here we've got people claiming that this nation is okay. We've got people claiming that it's not proper for a group of people to have self determination and to have a homogeneous society. That we have to mix it all up. We have to mix these different races, mix these different cultures together. What's going to be the implication of this for the future? This is really quite a drastic change from the way we have done things in the past. And one of the consequences of looking at what was going on in this this Vietnam War movement and also in the civil rights movement was I had to do a lot more reading of history, a lot more thinking about the significance of these things than I had ever had a chance to do before, as a as a student or as a professor, and I I began coming to some conclusions, and and I began writing.
+I was also concerned by another movement which was going on simultaneously. That was the so-called civil rights movement, in which we had all sorts of demonstrations going on, which again called into question our values, our standards, our lifestyle, and I, I really couldn't understand the significance of these things. I had to stop and back off, try to figure out now what does this mean. Here we've got people claiming that this nation is okay. We've got people claiming that it's not proper for a group of people to have self determination and to have a homogeneous society. That we have to mix it all up. We have to mix these different races, mix these different cultures together. What's going to be the implication of this for the future? This is really quite a drastic change from the way we have done things in the past. And one of the consequences of looking at what was going on in this this Vietnam War movement and also in the civil rights movement was I had to do a lot more reading of history, a lot more thinking about the significance of these things than I had ever had a chance to do before, as a as a student or as a professor, and I began coming to some conclusions, and and I began writing.
 
 My writing was editorials, essays, historical feature articles, analysis of current events. It was all nonfiction. It was all pretty serious stuff, and a friend of mine said to me-this was the late Revilo Oliver, who at that time was a professor of classics, the University of Illinois in Urbana-he said to me, " Hey, you know, people just don't read this kind of stuff that you're writing these days. People are interested in serious writing. If you want people to listen to what you have to say, if you want them to think about the ideas that you believe are important, you've got to put it in the form of recreational reading for them. You ought to try writing a novel." He gave me a few examples of novels which had been written in the past that ideas embedded in them.
 
@@ -50,7 +50,7 @@ When I started, I didn't know how it was going to finish, but over a three-year 
 You've jumped a question on me because I wanted to understand whether, in fact, from you, the Turner Diaries really was intended to be a real message carried in a somewhat entertaining form, and you have just confirmed that that is true. So it it really is it really is your message in that book.
 
 [00:10:07] William Pierce:  
-Well, yes, I I had a a very definite message in that book. The message, however, is not the details of the plot. That is, I am not trying to predict when I wrote that book in 1975 to 1978 the specifics of what would happen in the United States. But I was looking ahead in a very general sort of way as to how the trends that I could see at that time might be extrapolated to twenty years later. And one of the things I saw was the advent of serious terrorism in the United States, and that is one thing that appears to be beginning to happen.
+Well, yes, I had a a very definite message in that book. The message, however, is not the details of the plot. That is, I am not trying to predict when I wrote that book in 1975 to 1978 the specifics of what would happen in the United States. But I was looking ahead in a very general sort of way as to how the trends that I could see at that time might be extrapolated to twenty years later. And one of the things I saw was the advent of serious terrorism in the United States, and that is one thing that appears to be beginning to happen.
 
 [00:10:54] Art Bell:  
 Oh, there's no question about it. Oklahoma City was proof of that, and
@@ -156,7 +156,7 @@ Well, depends upon defensible from whom. It's a nice location. It's beautiful an
 All right. I mentioned Louis Farrakhan. I've seen him in some good interviews, in which he has suggested that, in fact, in America, the blacks, the whites, should physically, actually, go their separate ways. In his case, he would like he has suggested, some strip of appropriate land to where America's blacks might go.
 
 [00:19:36] William Pierce:  
-Yes, you know, it's a coincidence that you mention him because in prior to the the 60 Minutes interview, I asked a friend in New York to send me a video of any Wallace interview so that I could familiarize myself with his style. And my friend sent me a video of interview that Wallace had done a couple of months earlier with Louis Farrakhan. And so I I viewed that interview the day before my own interview with the Wallace.
+Yes, you know, it's a coincidence that you mention him because in prior to the the 60 Minutes interview, I asked a friend in New York to send me a video of any Wallace interview so that I could familiarize myself with his style. And my friend sent me a video of interview that Wallace had done a couple of months earlier with Louis Farrakhan. And so I viewed that interview the day before my own interview with the Wallace.
 
 [00:20:09] Art Bell:  
 Yes,
@@ -280,7 +280,7 @@ Yes, I have spoken with him. Mr. Stuart has always been a bit of a renegade in t
 Do you want the future in the Turner Diaries to come true?
 
 [00:32:39] William Pierce:  
-Well, you know, I hope that we don't have to go through all of the bloodshed and the unpleasantness that I imagined back in the 1970s when I was writing the book. I would hope that we can wake up and try to choose more prudent course before we get involved in this this all out warfare that I imagined. But if I look at history, I don't see a lot of grounds for hope. It seems like we have very seldom woken up to the to the the you know and chosen a more prudent course. It looks like we've generally done things the hard way. We've generally done things the bloody way, and I I don't have a lot of hope that that we won't end up going through a great deal of unpleasantness in the future.
+Well, you know, I hope that we don't have to go through all of the bloodshed and the unpleasantness that I imagined back in the 1970s when I was writing the book. I would hope that we can wake up and try to choose more prudent course before we get involved in this this all out warfare that I imagined. But if I look at history, I don't see a lot of grounds for hope. It seems like we have very seldom woken up to the to the the you know and chosen a more prudent course. It looks like we've generally done things the hard way. We've generally done things the bloody way, and I don't have a lot of hope that that we won't end up going through a great deal of unpleasantness in the future.
 
 [00:33:41] Art Bell:  
 Would you consider more likely a race war or civil war-that is, a war against waged against the government-or would they be concurrent?
@@ -298,7 +298,7 @@ Yes.
 Now, again, asking you, would you, in other words, your personal preference? Would you see this as inevitable, or even something that you would want to happen?
 
 [00:34:21] William Pierce:  
-Well, I've Always been a peaceful man. I've been been sort of a scholar, a nature lover. I've never really been a warrior, except you know I went to military school when I was a was a teenager. But aside from that, I've not been a warlike a person. I've never been a violent person. I I would like to see a peaceful resolution to our problems. I just don't happen to believe that we will have a peaceful resolution.
+Well, I've Always been a peaceful man. I've been been sort of a scholar, a nature lover. I've never really been a warrior, except you know I went to military school when I was a was a teenager. But aside from that, I've not been a warlike a person. I've never been a violent person. I would like to see a peaceful resolution to our problems. I just don't happen to believe that we will have a peaceful resolution.
 
 [00:34:55] Art Bell:  
 But while you suggest that about yourself, you're saying you will not practice what you in essence preach. That we must become. Hold on a second. That we must become participants in in change.
@@ -366,7 +366,7 @@ What flashed through my mind?
 Your book, that explosion. I mean, didn't at that moment when you began seeing the news coverage. What were your thoughts?
 
 [00:42:03] William Pierce:  
-Well, you know, it it took a while for me to understand what had happened there. As I think, that's the case with most other people. You know, I I watched a lot of that that early newsreel coverage of the bombing, and one of the things that struck me was that this was within, say, the first hour after the bombing.
+Well, you know, it it took a while for me to understand what had happened there. As I think, that's the case with most other people. You know, I watched a lot of that that early newsreel coverage of the bombing, and one of the things that struck me was that this was within, say, the first hour after the bombing.
 
 They were reporting that other unexploded bombs had been found in the building.
 
@@ -422,7 +422,7 @@ Yes, I did read that when it was published in the Washington Post and the New Yo
 The method of getting it published aside for a moment, even his deeds for a moment. What are your impressions of the manifesto?
 
 [00:47:21] William Pierce:  
-Well, you know, I I don't agree with a lot of the ideas that Mister Kaczynski expressed in his manifesto. He came from a left wing background. I don't share a lot of those sentiments that are common in the left wing, but I do sympathize with some of the things that apparently were were bugging him when he wrote that manifesto.
+Well, you know, I don't agree with a lot of the ideas that Mister Kaczynski expressed in his manifesto. He came from a left wing background. I don't share a lot of those sentiments that are common in the left wing, but I do sympathize with some of the things that apparently were were bugging him when he wrote that manifesto.
 
 [00:47:53] Art Bell:  
 Specifically,
@@ -434,7 +434,7 @@ Excuse me.
 Specifically, an example.
 
 [00:47:58] William Pierce:  
-Yeah, he has complained about this this overindustrialized lifestyle has has done to us as a people, what it's done to the world, and when I was studying history, I was struck by the changes that the Industrial Revolution made in the in the life and in the thinking of people. It it took people off the farms, out of the countryside, away from the villages, and urbanized them. It packed them together into factory towns, into mill towns, and I think that by and large, this was an unhealthy change. Now, I'm not a a Luddite like Mister Kaczynski. I'm a bit of a technology freak myself. I've always been interested in computers and other devices, but I do think that the way in which technology has been applied to our lives has not been well thought out. That it has had some very unfortunate consequences, and I I could see Mister Kaczynski agonizing over these things in his manifesto, and I I sympathize with a lot of what he said.
+Yeah, he has complained about this this overindustrialized lifestyle has has done to us as a people, what it's done to the world, and when I was studying history, I was struck by the changes that the Industrial Revolution made in the in the life and in the thinking of people. It took people off the farms, out of the countryside, away from the villages, and urbanized them. It packed them together into factory towns, into mill towns, and I think that by and large, this was an unhealthy change. Now, I'm not a a Luddite like Mister Kaczynski. I'm a bit of a technology freak myself. I've always been interested in computers and other devices, but I do think that the way in which technology has been applied to our lives has not been well thought out. That it has had some very unfortunate consequences, and I could see Mister Kaczynski agonizing over these things in his manifesto, and I sympathize with a lot of what he said.
 
 [00:49:17] Art Bell:  
 What about his method?
@@ -478,13 +478,13 @@ computers were in the basement of the FBI headquarters, and so that's why they p
 Actually, almost a Unabomber kind of message, really.
 
 [00:51:28] William Pierce:  
-Well, I guess it depends upon how you look at it. I I think that the Unabomber was not trying to stop any particular program or something. I think maybe he was just trying to say, "Hey, I'm here. I've got some real concerns. Listen to me." But I don't think that he hoped to stop some of these industrial programs he saw as life-threatening by killing some forestry official or some professor at a university or or what have you.
+Well, I guess it depends upon how you look at it. I think that the Unabomber was not trying to stop any particular program or something. I think maybe he was just trying to say, "Hey, I'm here. I've got some real concerns. Listen to me." But I don't think that he hoped to stop some of these industrial programs he saw as life-threatening by killing some forestry official or some professor at a university or or what have you.
 
 [00:52:00] Art Bell:  
 All right, Timothy McVeigh. For a second aside, how do you feel about the fact that your book has been embraced as sort of a bible of the extreme right? Is that upsetting to you? Pleasing to you? How do you feel about that?
 
 [00:52:17] William Pierce:  
-Well, I I don't know that I have. I don't know that I am upset by this claim or or that I am pleased by this claim. I am not sure that the claim is true. You know what you call the extreme right is a pretty heterogeneous bunch of people. There are a lot of different types of folks. There there are these Identity Christians. I understand that. That's what these people up in Montana are-the Montana Freemen. There are people with other ideas, and I doubt that the the all of the people who are opposed to the government for one reason or another could agree that the Turner Diaries is is a Bible for them. I think maybe a lot of people who are opposed to the government find certain ideas of interest in the Turner Diaries, but I don't think that, as a whole, they would they would accept it as a Bible.
+Well, I don't know that I have. I don't know that I am upset by this claim or or that I am pleased by this claim. I am not sure that the claim is true. You know what you call the extreme right is a pretty heterogeneous bunch of people. There are a lot of different types of folks. There there are these Identity Christians. I understand that. That's what these people up in Montana are-the Montana Freemen. There are people with other ideas, and I doubt that the the all of the people who are opposed to the government for one reason or another could agree that the Turner Diaries is is a Bible for them. I think maybe a lot of people who are opposed to the government find certain ideas of interest in the Turner Diaries, but I don't think that, as a whole, they would they would accept it as a Bible.
 
 [00:53:19] Art Bell:  
 Are you a religious
@@ -544,7 +544,7 @@ No, I don't think so. I think that we're headed toward a national identity card 
 And you think it's not going to be very long, correct?
 
 [00:57:03] William Pierce:  
-I don't want to try to predict with any degree of precision how long, but I I would say within a decade we will see a significant escalation.
+I don't want to try to predict with any degree of precision how long, but I would say within a decade we will see a significant escalation.
 
 [00:57:14] Art Bell:  
 All right, we'll we'll Pause at that that note. We'll be right back to you, Doctor.
@@ -650,7 +650,7 @@ Well, then, this is asking you to speculate, of course, but just out of curiosit
 Yeah,
 
 [01:07:33] William Pierce:  
-Well, you know, you're asking me a question which I can't just answer off the top of my head. If I were in a position to design a new society, I would work on that problem, but it it would be something that I would take a long time to work out. I would think about it very carefully. I would seek the advice of a lot of other people. I can't answer that off the top of my head. In general, I try to avoid hypothetical questions in these interviews because I I don't like to make snap judgments on anything.
+Well, you know, you're asking me a question which I can't just answer off the top of my head. If I were in a position to design a new society, I would work on that problem, but it would be something that I would take a long time to work out. I would think about it very carefully. I would seek the advice of a lot of other people. I can't answer that off the top of my head. In general, I try to avoid hypothetical questions in these interviews because I don't like to make snap judgments on anything.
 
 [01:08:06] Art Bell:  
 Well, it's just something that I imagined you would have thought of since you feel that that is is the only possible direction that will that will, or ultimate direction, whether we have a race war or we don't have a race war, that will cure this problem. So then, you must have occasionally imagined the differences between these governments, structures, lands, peoples.

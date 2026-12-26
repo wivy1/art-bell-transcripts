@@ -862,7 +862,7 @@ But but my point, Art, is that if the paradigm is defective, you cannot change t
 How do you know?
 
 [01:19:56] Caller 12 (Elizabeth):  
-Because technology is not necessarily bad. My my best evidence is Sir Joseph Needham's twelve-volume brilliant study of technology and science in ancient China. Ancient China, which has a completely different paradigm of nature and the environment than we have, developed a very sophisticated technology based on natural materials. For example, bamboo has the tensile strength of steel. We don't have to have this particular destructive paradigm. I mean, we're stuck because Jesus pulled up the fig tree twice. That's our problem. We're enrolled. We're enrolled in a paradigm that is not from our own classical culture, which had a very good accommodation with nature. In our culture, four new inventions were introduced each century.
+Because technology is not necessarily bad. My best evidence is Sir Joseph Needham's twelve-volume brilliant study of technology and science in ancient China. Ancient China, which has a completely different paradigm of nature and the environment than we have, developed a very sophisticated technology based on natural materials. For example, bamboo has the tensile strength of steel. We don't have to have this particular destructive paradigm. I mean, we're stuck because Jesus pulled up the fig tree twice. That's our problem. We're enrolled. We're enrolled in a paradigm that is not from our own classical culture, which had a very good accommodation with nature. In our culture, four new inventions were introduced each century.
 
 [01:20:42] Art Bell:  
 All right, Elizabeth, I've got to stop.
@@ -1789,7 +1789,7 @@ Have some reservations. I'm one of them.
 Well, not only that, but they have reservations because number one, technology can be so easily abused, and it is some of the time. But it's so. It sometimes seems so vast, and
 
 [01:57:05] Art Bell:  
-You'll find. It is. I mean, look. Take you know this this incredible technology that we have developed called Vidian. You know the two way phone.
+You'll find. It is. I mean, look. Take you know this incredible technology that we have developed called Vidian. You know the two way phone.
 
 [01:57:15] Caller 22 (D):  
 Huh.
@@ -2397,7 +2397,7 @@ And his law partner was murdered in South Africa on the same day. Another very u
 Mm-hmm.
 
 [02:21:26] Caller 31:  
-And and now this this guy who was the first story was that he was the air traffic controller, and the second story was that he was in charge of the maintenance of the radio navigation equipment. He has committed suicide. And at first we heard that there were black box found, and then we found out no, there was no black box found.
+And and now this guy who was the first story was that he was the air traffic controller, and the second story was that he was in charge of the maintenance of the radio navigation equipment. He has committed suicide. And at first we heard that there were black box found, and then we found out no, there was no black box found.
 
 [02:21:47] Art Bell:  
 I never heard that there was any black box found. From the very get go, they said this version of the 737 does a military version does not carry a black box.

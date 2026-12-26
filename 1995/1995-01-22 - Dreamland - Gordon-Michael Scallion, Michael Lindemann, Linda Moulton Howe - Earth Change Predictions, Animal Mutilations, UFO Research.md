@@ -40,10 +40,10 @@ Gordon. Gordon, you've got you. Do you prefer the term intuitive?
 Intuitive is a term that I'm comfortable with, or futurist.
 
 [00:03:55] Art Bell:  
-Okay, futurist or intuitive-they're both good. Now, there was a brief reference in, in the little thing I read, the bio at the beginning, to how all this occurred to you. Can you give us a brief history?
+Okay, futurist or intuitive-they're both good. Now, there was a brief reference in the little thing I read, the bio at the beginning, to how all this occurred to you. Can you give us a brief history?
 
 [00:04:07] Gordon-Michael Scallion:  
-In, in the ’70s, I was living in Florida, and my, my real-world job at that time was electronics. And in 1979, while I was with a client, I lost my voice. It would be like someone had turned a switch.
+In the ’70s, I was living in Florida, and my, my real-world job at that time was electronics. And in 1979, while I was with a client, I lost my voice. It would be like someone had turned a switch.
 
 [00:04:25] Art Bell:  
 You mean it just stopped?
@@ -59,7 +59,7 @@ And the client thought I was having a stroke. I didn't know what I was having, a
 
 And so that night, I was watching television and just writing some notes, just trying to pass the time and not think about it. And, and the room filled up with all forms of light, colors, and rainbows, at which time, of course, I thought that indeed there was really something terribly wrong with me, and I reached for the nurse-call button and went to grab it and pulled, and the call button ended up swinging on the end of the bed, and I couldn't reach it. And I had IVs in both of my arms, and the bottle started swinging back and forth. And so I looked up and was trying to figure out how I can disconnect these bottles and, and go out into the hallway.
 
-And then something just came over me, and I calmed down for some strange reason. And, and a person appeared, or at least the, the form of a person, and proceeded to tell me to write down some things. And I don't know if at that time if I was totally terrified or whether I remember at that time I was thinking that maybe it was something in the IVs that I was reacting to, some kind of a hallucinatory experience.
+And then something just came over me, and I calmed down for some strange reason. And, and a person appeared, or at least the form of a person, and proceeded to tell me to write down some things. And I don't know if at that time if I was totally terrified or whether I remember at that time I was thinking that maybe it was something in the IVs that I was reacting to, some kind of a hallucinatory experience.
 
 [00:06:17] Art Bell:  
 Of course.
@@ -135,13 +135,13 @@ And so over the period of the next month, I was seeing all kinds of things that 
 Gordon, you may be more of a student than, than I am, but I seem to recall that Nostradamus and others also suffered severe headaches.
 
 [00:11:22] Gordon-Michael Scallion:  
-I think my experience now, after being in this field for 15 years and meeting some very gifted intuitives and healers out there, is that that's a common trait that seems to go through it. Especially if you if you push hard trying to develop the ability, whatever level you're doing it. You know, when the body is not quite ready for it, you push too fast. These headaches, and I have observed that literally with hundreds of clients of mine and and numerous very gifted people, as I said.
+I think my experience now, after being in this field for 15 years and meeting some very gifted intuitives and healers out there, is that that's a common trait that seems to go through it. Especially if you if you push hard trying to develop the ability, whatever level you're doing it. You know, when the body is not quite ready for it, you push too fast. These headaches, and I have observed that literally with hundreds of clients of mine and numerous very gifted people, as I said.
 
 [00:11:53] Art Bell:  
 Gordon, is it your view that the gift that you have is exactly that and relatively unique to you, or do you think that you've somehow simply developed what all of us may have?
 
 [00:12:08] Gordon-Michael Scallion:  
-I think that the - I think the gift was given to all of us by our creator, and I think what happens is is that depending on how you're wired, we have to get in here to to astrology and other belief systems, but in a capsule, I can only explain my rationale from what I've been through, and it was that each of us come wired a certain way, and it's like we all have these abilities. Some of us can can do it more easily. I've met people, for example, who are what I would consider extraordinary intuitive. I mean, these people are are so gifted, and yet I know them personally, and they'll never use that that gift because there's some part of their background that just will not let them use that gift. And so I think it has to do with how we're moving through life, and I think once we recognize that that this is not a negative thing, that that this can be used for good and for service to our to our brothers and sisters, then I think it flourishes. It kind of blossoms.
+I think that the - I think the gift was given to all of us by our creator, and I think what happens is is that depending on how you're wired, we have to get in here to astrology and other belief systems, but in a capsule, I can only explain my rationale from what I've been through, and it was that each of us come wired a certain way, and it's like we all have these abilities. Some of us can can do it more easily. I've met people, for example, who are what I would consider extraordinary intuitive. I mean, these people are are so gifted, and yet I know them personally, and they'll never use that that gift because there's some part of their background that just will not let them use that gift. And so I think it has to do with how we're moving through life, and I think once we recognize that that this is not a negative thing, that that this can be used for good and for service to our to our brothers and sisters, then I think it flourishes. It kind of blossoms.
 
 [00:13:18] Art Bell:  
 When did you turn the corner from being frightened of it, which certainly would have been my reaction, to trying to mull over what was happening to you, to the point where you said, "Aha, I guess I've got a gift," and we're going to start using this positively? What? Where did you turn that corner?
@@ -163,19 +163,19 @@ And then in 1991, after doing thousands of various consultations, it stopped. I 
 Yes.
 
 [00:16:56] Gordon-Michael Scallion:  
-And and then all of a sudden, I started seeing visions of the Earth as a as a living consciousness, just like the same way I was seeing these individuals going through pain and trying to to get them back on path. I saw the same thing with the Earth. I mean, the Earth all of a sudden became a living being to me, and this was not part of my, you know, aware consciousness. My thoughts weren't environmental at all. I was in a different place, more technical is, is kind of my thought process and how it worked.
+And and then all of a sudden, I started seeing visions of the Earth as a as a living consciousness, just like the same way I was seeing these individuals going through pain and trying to get them back on path. I saw the same thing with the Earth. I mean, the Earth all of a sudden became a living being to me, and this was not part of my, you know, aware consciousness. My thoughts weren't environmental at all. I was in a different place, more technical is, is kind of my thought process and how it worked.
 
 [00:17:26] Art Bell:  
 Yes.
 
 [00:17:27] Gordon-Michael Scallion:  
-And and that's that's when I shifted my whole focus and then began to to say that people need to know about what's going to be happening so they can they can prepare or hopefully if enough people get together we can modify what's going to happen.
+And and that's that's when I shifted my whole focus and then began to say that people need to know about what's going to be happening so they can they can prepare or hopefully if enough people get together we can modify what's going to happen.
 
 [00:17:47] Art Bell:  
 We're going to move quickly into earth changes. Do you still retain the ability to, in effect, call a human condition to, to - was, was there any healing involved, Gordon, or was it just the intuitive ability to call what it was that was wrong?
 
 [00:18:05] Gordon-Michael Scallion:  
-It was it was diagnostics. I was kind of like a giant X-ray machine. I could I could diagnose what was going on and and give corrective remedies for it.
+It was it was diagnostics. I was kind of like a giant X-ray machine. I could I could diagnose what was going on and give corrective remedies for it.
 
 So some part of my super consciousness had this knowledge from some place. And but as far as the as the actual healing, that that's not something that I that I've ever done or that I'm aware of. Many people have said to me, and and I literally had hundreds of letters of people saying that you know I had I had shook their hand or something. But that is not something that that I consciously am aware of.
 
@@ -190,7 +190,7 @@ In other words, okay, good.
 
 I guess everybody out there knows that lately we have had some extreme - the Japan earthquake is just awful. I was talking to you before the show about it, and we both feel the same way. It's horrible. The death toll up now around 5,000 or over. It may be over by now, and just tremendous human misery. And so earthquakes are on many many minds out there. I have your predictions for 1995, and I must say, Gordon, this kind of scares me a little bit, and I don't scare that easily. And I guess you would say, "Don't be scared. Be prepared." So we're going to talk a little bit, if if we can, out of the bottom of the hour here, about what you believe is coming, and about how you feel about all of this.
 
-There must be a terrible, weighty feeling of responsibility to to be able to diagnose people's ills, or even more so now, being able to predict earth changes. It must be a crushing responsibility. Have you learned to deal with it?
+There must be a terrible, weighty feeling of responsibility to be able to diagnose people's ills, or even more so now, being able to predict earth changes. It must be a crushing responsibility. Have you learned to deal with it?
 
 [00:19:59] Gordon-Michael Scallion:  
 No, I haven't.
@@ -253,7 +253,7 @@ All right, that helps us judge what we're going to hear. That's incredible. That
 Right.
 
 [00:23:47] Art Bell:  
-And I'm not going to read them. I'll allow you to to go ahead and give us the highlights or the stuff that's really important to know.
+And I'm not going to read them. I'll allow you to go ahead and give us the highlights or the stuff that's really important to know.
 
 [00:23:56] Gordon-Michael Scallion:  
 Okay. Probably would be helpful is to is to get an overview, view of the year first, like a little capsule. 1995 is going to be perhaps the most dynamic year. It's obviously already started that way from a geophysical point of view, but there's a lot more dynamics coming this year.
@@ -274,9 +274,9 @@ We're also going to move to three seasons in many parts of the country in 1995 i
 Three seasons?
 
 [00:25:36] Gordon-Michael Scallion:  
-Like New England, for example, has four seasons. We're only going to have three in '95. The weather is going to change that much. The, the temperatures. One of the predictions I had made back in December 7th was that we were going to see a winter where we were going to break weather records, day after day. That it was just going to be running warmer and warmer and warmer, followed by rains, and so we're going to see that. We're going to see that in in the Northeast. We're going to see that in the, the Southeast part of the country as well.
+Like New England, for example, has four seasons. We're only going to have three in '95. The weather is going to change that much. The, the temperatures. One of the predictions I had made back in December 7th was that we were going to see a winter where we were going to break weather records, day after day. That it was just going to be running warmer and warmer and warmer, followed by rains, and so we're going to see that. We're going to see that in the Northeast. We're going to see that in the, the Southeast part of the country as well.
 
-So major weather pattern changes and the keynote, if we were to look at in 1996, looking back, and we were to say, "What was '95 like?" we would say it was the year of the wind, because all I see visions of are are constant rain, driven by by strong winds, massive tornadoes. Whatever we experienced, the total number of tornadoes and cyclones and things of that nature, and in any year in recorded history, '95 will exceed those significantly. So, so we're going to be seeing a lot of wind damage. So the the weather elements are are all going to change, and it's going to be a constant thing rather than a sporadic thing.
+So major weather pattern changes and the keynote, if we were to look at in 1996, looking back, and we were to say, "What was '95 like?" we would say it was the year of the wind, because all I see visions of are are constant rain, driven by by strong winds, massive tornadoes. Whatever we experienced, the total number of tornadoes and cyclones and things of that nature, and in any year in recorded history, '95 will exceed those significantly. So, so we're going to be seeing a lot of wind damage. So the weather elements are are all going to change, and it's going to be a constant thing rather than a sporadic thing.
 
 [00:26:56] Art Bell:  
 Those things have already begun to occur, of course, in the Northwest, in even Southern California and here in the desert where I am, it's been a very strange year, Gordon.
@@ -374,7 +374,7 @@ Sure.
 [00:34:32] Gordon-Michael Scallion:  
 And and then and so, for example, at Ground Zero, the the quake may have been greater than seven. Now in Northridge, many of the sensors and I was able to get a printout of the actual recordings off of the seismograph. It hit 9.1. So it went all the way from a low of 6.2 to a high of 9.1, and then then we came out with an average. So I believe we've already seen you know at key points a nine, but a sustained nine is what I'm talking about now. I'm talking about something where the seismographs, if we were to measure, a fifty- to a hundred-mile radius, we would see that kind of an impact.
 
-I really believe the we're not talking about the San Andreas fault now flipping. I don't see it as as that at all. What I actually see happening is the the tectonic plate itself bulging, and I think we'll have a few warning signs that people can watch for before that happens.
+I really believe the we're not talking about the San Andreas fault now flipping. I don't see it as as that at all. What I actually see happening is the tectonic plate itself bulging, and I think we'll have a few warning signs that people can watch for before that happens.
 
 [00:35:40] Art Bell:  
 For example?
@@ -402,7 +402,7 @@ There's triggers that that there's like three triggers, and the triggers that I 
 Gordon, what's the range of damage? Can you tell us about that at all? The extent range.
 
 [00:38:43] Gordon-Michael Scallion:  
-I'm not sure that I even understand what I see. I can I can only describe what the what the what the the vision that's indelibly marked in my brain because this particular quake of the prophecy in 1989 that was given to me was that there would be three quakes in California before even larger things happen. The first one, they said it would be, you know, about a six, and it would occur, you know, in the LA area, and I defined where it was, the magnitude and the epicenter. Then it said it would it would follow by a quake that would be larger in the seven range, and that would occur a few months later. And then the third one would be larger, which would be in the in the eight range, 8.3 range. Now that has not occurred yet. The first the first two quakes have occurred.
+I'm not sure that I even understand what I see. I can I can only describe what the what the what the vision that's indelibly marked in my brain because this particular quake of the prophecy in 1989 that was given to me was that there would be three quakes in California before even larger things happen. The first one, they said it would be, you know, about a six, and it would occur, you know, in the LA area, and I defined where it was, the magnitude and the epicenter. Then it said it would it would follow by a quake that would be larger in the seven range, and that would occur a few months later. And then the third one would be larger, which would be in the in the eight range, 8.3 range. Now that has not occurred yet. The first the first two quakes have occurred.
 
 So the the one that I've been watching, or this this Palm Springs area quake, rips all the way to Bakersfield, so it goes from Palm Springs to Bakersfield. If you get your map out and draw a line between those two, you'll have a pretty good idea of the terror that I'm seeing. What I saw was that it was clearly Los Angeles, and I've been there a couple of times, and so I'm familiar with the city. And the thing that disturbed me was that when I saw the vision, all I could see was this glitter everywhere, and I thought it was water at first. I thought water had come in.
 
@@ -490,9 +490,9 @@ Right.
 Circling back for a second to the New Madrid fault, can you tell us what specific areas will realize the greatest damage?
 
 [00:48:33] Gordon-Michael Scallion:  
-It'll if you were to take a a pin and put it on on Missouri, just put it in the center of Missouri, and then if you were to take every state around Missouri. Each one of those states will be hard hit as a result of it. So it isn't an isolated area.
+It'll if you were to take a pin and put it on Missouri, just put it in the center of Missouri, and then if you were to take every state around Missouri. Each one of those states will be hard hit as a result of it. So it isn't an isolated area.
 
-This is entirely the quakes that I'm predicting. The first ones occurred. I had predicted to watch for a a vertical thrust quake. I was on a program called Sightings over a year ago and more than a year ago, and I said watch for a vertical thrust quake that will occur in the Los Angeles area, and that's going to signal a change of the quake. A vertical thrust is when the land is thrust up very sharply, very quickly, rather than a rolling action where a quake kind of rolls like a wave.
+This is entirely the quakes that I'm predicting. The first ones occurred. I had predicted to watch for a vertical thrust quake. I was on a program called Sightings over a year ago and more than a year ago, and I said watch for a vertical thrust quake that will occur in the Los Angeles area, and that's going to signal a change of the quake. A vertical thrust is when the land is thrust up very sharply, very quickly, rather than a rolling action where a quake kind of rolls like a wave.
 
 What I see happening is that the that the magma of the earth, the earth core itself, is shifting its position. I believe it began its first shift in 1932, and it's accelerating it now. It's kind of sloshing around like water in a bottle that you would move around, and it's going to cause large sections of land to be distorted in one place. So some places you're going to see land thrust upwards, and another part of the world you'll see land that will actually thrust downward.
 
@@ -533,9 +533,9 @@ I just got back from Egypt, where I learned all about the Great Pyramid of the S
 What what is going to happen there?
 
 [00:52:32] Gordon-Michael Scallion:  
-There is going to be major discoveries made momentarily here. I am involved in it in a small way, but we are going to find the records that were left, like an archive, like a time capsule that was left there. And what it's going to show is that the the site there, the structure, is much older than than anybody could could imagine. And it's also going to have prophecies for our days, for the years, for the nineties, literally up to the year 1998. So we're going to have prophecies for our times.
+There is going to be major discoveries made momentarily here. I am involved in it in a small way, but we are going to find the records that were left, like an archive, like a time capsule that was left there. And what it's going to show is that the site there, the structure, is much older than than anybody could could imagine. And it's also going to have prophecies for our days, for the years, for the nineties, literally up to the year 1998. So we're going to have prophecies for our times.
 
-Plus, we're going to have a record of the people who built them, where they came from, their knowledge that they knew that the changes were going to come, that Earth changes were going to happen during that time period, and so they archived this information to be found at a later time. And this is all going to come to the surface, and it's going to completely change history, and it's going to change our understanding of who we really are. We've really been here a lot longer, and and we've gone through Earth changes before.
+Plus, we're going to have a record of the people who built them, where they came from, their knowledge that they knew that the changes were going to come, that Earth changes were going to happen during that time period, and so they archived this information to be found at a later time. And this is all going to come to the surface, and it's going to completely change history, and it's going to change our understanding of who we really are. We've really been here a lot longer, and we've gone through Earth changes before.
 
 [00:53:51] Art Bell:  
 You predict twelve volcanoes worldwide are going to go off. Twelve new
@@ -553,7 +553,7 @@ The ones that I see occur around the world. Some of them are smoldering now. Tha
 
 So we go through that, but I don't see it as a nuclear winter. But we do change our weather patterns. Some countries, we we end up having a dust bowl repeat itself here in the United States as a result of it, and so this this happens in ninety six ninety seven time frame is when the results of all this will happen. But we'll start to see the volcanoes here.
 
-The one that I've been predicting for two years to watch for to signal this beginning of this was a volcano in Mexico called Popocatépetl, and that began to to be active, seriously active, and they actually evacuated about 75,000 people there in the past month. So that's getting ready to go off, and that that will signal the start of this.
+The one that I've been predicting for two years to watch for to signal this beginning of this was a volcano in Mexico called Popocatépetl, and that began to be active, seriously active, and they actually evacuated about 75,000 people there in the past month. So that's getting ready to go off, and that that will signal the start of this.
 
 [00:56:00] Art Bell:  
 What, what advice would you have for people? And there are massive numbers of people affected by your immediate predictions. Really, all of us, but in the most affected areas, Gordon. What advice would you give them? They're listening.
@@ -565,11 +565,11 @@ The some of the things that that I'm saying are, you know, people will will hear
 I guess I'm asking, representing that group, and asking.
 
 [00:56:42] Gordon-Michael Scallion:  
-I think that the most important thing that people can do is is pretty much what your show is about. It's learning to to trust that inner part of us that has answers for all these things that is able to sort out truth from fiction and right from wrong and just guidance and direction, and I'm convinced that the only thing that I can really tell people and to encourage them to do, is to begin to really trust your intuition and begin to listen within.
+I think that the most important thing that people can do is is pretty much what your show is about. It's learning to trust that inner part of us that has answers for all these things that is able to sort out truth from fiction and right from wrong and just guidance and direction, and I'm convinced that the only thing that I can really tell people and to encourage them to do, is to begin to really trust your intuition and begin to listen within.
 
 I can tell you things like get get an emergency preparedness kit, which I think everybody should do anyways. Our family, all of our family here, we have one in each of our cars, so we have enough for three days if we got ourselves isolated. We have a lot of things put away, emergency rations, generators. You can do all of that stuff, and I've done it, and then I then I forgot about it.
 
-I did what I could do, but I know that that the possibilities are that when something happens, I might not be in my car, or I might not be in my house where I can have access to this. I might be on the road someplace, and so I know that in the end, it's going to have to be some form of inner spiritual guidance that's going to allow me to to get through these times.
+I did what I could do, but I know that that the possibilities are that when something happens, I might not be in my car, or I might not be in my house where I can have access to this. I might be on the road someplace, and so I know that in the end, it's going to have to be some form of inner spiritual guidance that's going to allow me to get through these times.
 
 [00:57:58] Art Bell:  
 What about the way man will treat man during this time, Gordon? In other words, with even minor disturbance, Los Angeles generally breaks into riots and people are doing each other harm and violence. With the kind of changes you're talking about, what will the social implications be?
@@ -584,19 +584,19 @@ Cities themselves are going to be the most difficult place to be. Rural areas ar
 [00:58:54] Gordon-Michael Scallion:  
 If you look at Manhattan themselves, And Manhattan is is going to be devastated before the end of this decade. Everything comes over a bridge or an aqueduct.
 
-You lose water, and all we have to do is just look at what's going on in Kobe. I mean, here was an earthquake preparedness country, and and they had drills and they and they really worked at this, and yet all of that, I'm convinced that the people, many of the people who who were saved, were saved from an intuitive flash, you know, to to maybe be away that day or to pay attention to your dreams that that are constantly giving us guidance.
+You lose water, and all we have to do is just look at what's going on in Kobe. I mean, here was an earthquake preparedness country, and and they had drills and they and they really worked at this, and yet all of that, I'm convinced that the people, many of the people who who were saved, were saved from an intuitive flash, you know, to maybe be away that day or to pay attention to your dreams that that are constantly giving us guidance.
 
 [00:59:29] Art Bell:  
 So much of it came to naught. The earthquake buildings that wouldn't fall down, the highways and railway trestles that wouldn't fall down. Gordon, they all fell down.
 
 [00:59:39] Gordon-Michael Scallion:  
-Yes, they did. It, you know, and the same thing is going to happen in the Bay Area of California, and it's going to happen in New York, and it's going to happen in in L.A., and it's going to happen in San Diego. These things are, these things will happen. We're talking about a whole new type of earth movement that we haven't seen before,
+Yes, they did. It, you know, and the same thing is going to happen in the Bay Area of California, and it's going to happen in New York, and it's going to happen in L.A., and it's going to happen in San Diego. These things are, these things will happen. We're talking about a whole new type of earth movement that we haven't seen before,
 
 [01:00:00] Art Bell:  
 Gordon. Short on time, you have a newsletter. All of these predictions and much more. This sort of thing is in the newsletter. Why don't you tell them how to get it?
 
 [01:00:10] Gordon-Michael Scallion:  
-The the easiest way is that you can call our eight hundred number between nine o'clock and five o'clock Eastern time, and that's one eight hundred matrix three one eight hundred six two eight seven four nine three one in a matrix three.
+The easiest way is that you can call our eight hundred number between nine o'clock and five o'clock Eastern time, and that's one eight hundred matrix three one eight hundred six two eight seven four nine three one in a matrix three.
 
 Or they can write for a free information package from our institute, and they can write to Matrix P. O. Box three three six Chesterfield, New Hampshire, oh three four four three, and either one will will get some information out your way.
 
@@ -604,19 +604,19 @@ Or they can write for a free information package from our institute, and they ca
 That is where you are, is in New Hampshire.
 
 [01:00:55] Gordon-Michael Scallion:  
-Yes, this is a one of my visions back in ninety-two, eighty-two rather, guided me to to come up to this area.
+Yes, this is a one of my visions back in ninety-two, eighty-two rather, guided me to come up to this area.
 
 [01:01:06] Art Bell:  
 Is New Hampshire through all of this that's coming, Gordon, a good place to be?
 
 [01:01:11] Gordon-Michael Scallion:  
-Parts of it are the fifty miles from where I am would not be towards the the coast. Anything anything near a coastal area or any kind of a tributary, a river, major rivers like the Saint Louis, Saint Lawrence Seaway, or the Mississippi, which which will break all the way and go down to the Gulf. So you want to be away from water. And I, and personally, I love water. So you know, given my choice, I would, I would still be down in Florida. But the place where I am is, my visions have indicated is a is a solid long term area.
+Parts of it are the fifty miles from where I am would not be towards the coast. Anything anything near a coastal area or any kind of a tributary, a river, major rivers like the Saint Louis, Saint Lawrence Seaway, or the Mississippi, which which will break all the way and go down to the Gulf. So you want to be away from water. And I, and personally, I love water. So you know, given my choice, I would, I would still be down in Florida. But the place where I am is, my visions have indicated is a is a solid long term area.
 
 [01:01:47] Art Bell:  
 Well, you mentioned Florida just before we go. You predict hundred mile an hour winds hitting the south, hitting Florida. I guess the Florida Keys, Georgia, the southeast.
 
 [01:01:59] Gordon-Michael Scallion:  
-Yeah, that that has occurred since I since I published that back in early December. But there's more. I see a lot more wind coming, and it's not just in the hurricane season, but I but I see it occurring in the spring, and and continuing like I said, ninety-five is going to be, you know, the year of the strong winds, and you're going to see that everywhere, not just just in Florida, but you're going to going to be across the country.
+Yeah, that that has occurred since I since I published that back in early December. But there's more. I see a lot more wind coming, and it's not just in the hurricane season, but I but I see it occurring in the spring, and continuing like I said, ninety-five is going to be, you know, the year of the strong winds, and you're going to see that everywhere, not just just in Florida, but you're going to going to be across the country.
 
 [01:02:27] Art Bell:  
 Gordon, it's an incredible immediate future you have drawn for us. Very sobering. I want to thank you for being here. You've agreed to come on perhaps later in the year. We desperately want to have you on again. Sorry, this is all the time we have. But boy, what a pleasure!
@@ -736,7 +736,7 @@ Well, I, of course, I was listening to my colleague and esteemed friend Linda Mo
 No doubt about it.
 
 [01:15:33] Michael Lindemann:  
-It's a fabulous place. We're very pleased with our association with America Online, and in particular the the area of America Online that we are specifically sponsored by, which is the Electronic University Network, which places us squarely in an academic framework, which is where we want to be, to position this as credible, reasonable, not jumping to conclusions, but bringing to bear upon the subject of human contact with other intelligence all of the skills of intellectual inquiry, scientific research, as well as personal experience and speculation and philosophy.
+It's a fabulous place. We're very pleased with our association with America Online, and in particular the area of America Online that we are specifically sponsored by, which is the Electronic University Network, which places us squarely in an academic framework, which is where we want to be, to position this as credible, reasonable, not jumping to conclusions, but bringing to bear upon the subject of human contact with other intelligence all of the skills of intellectual inquiry, scientific research, as well as personal experience and speculation and philosophy.
 
 All of that has a place. All of it together in this environment, which has, for anyone involved with America Online, you can visit it for free, have a look around, join in the message board, look at our public library, have a look at our bookstore, all of that for the cost of the General America Online membership, which we all half a million and half people already there.
 
@@ -762,7 +762,7 @@ All right, Michael. Good. Tell us now about 20/20. What, what is 20/20 besides a
 [01:18:30] Michael Lindemann:  
 The 2020 Group, Art, was and remains my private research and publishing company. I founded it in 1989 with not a thought, not a thought in my head about UFOs. What I wanted to do in 1989 was examine forces shaping the human future. I still want to do that today. That's exactly what I'm about as a futurist, as a social thinker.
 
-What I found out to my great surprise, and I still to this day, five and a half years later, I pinch myself every couple of days. I say, are you nuts? What is this going? What's going on here? I found out that the UFO phenomenon and the the whole constellation of phenomena associated with human claims of contact with other intelligent life is going to be one of the fundamental forces shaping the human future. I would go so far as to say it will rank among either at the top or very near the top of the most important forces shaping the 21st-century human existence. That was not something I expected to find. It was not something I wanted to find. It is still something that makes me uncomfortable.
+What I found out to my great surprise, and I still to this day, five and a half years later, I pinch myself every couple of days. I say, are you nuts? What is this going? What's going on here? I found out that the UFO phenomenon and the whole constellation of phenomena associated with human claims of contact with other intelligent life is going to be one of the fundamental forces shaping the human future. I would go so far as to say it will rank among either at the top or very near the top of the most important forces shaping the 21st-century human existence. That was not something I expected to find. It was not something I wanted to find. It is still something that makes me uncomfortable.
 
 [01:19:38] Art Bell:  
 I can imagine. Sure.
@@ -792,7 +792,7 @@ Yeah.
 And it's a risky business, don't you know? And invites a lot of ridicule, and I get it, and I let it just sort of drop off of me. I don't mind it. I'm willing to take the heat because I think this is a very very important. These are important areas to investigate. It's an important part of our humanity, and I won't turn my back on it. And I know you have not.
 
 [01:21:30] Michael Lindemann:  
-Well, I know you won't turn your back on it. I commend you totally for the the amount of attention you've given it and the platform you give people like Linda Moulton Howe and myself and others to talk about this. I mean, the reach of your program is certainly a testament not only to your own dedication but also to the fact that out there in the world there are lots of people, Art, who already have made up their mind this is important. That's the good part. That's the good sign.
+Well, I know you won't turn your back on it. I commend you totally for the amount of attention you've given it and the platform you give people like Linda Moulton Howe and myself and others to talk about this. I mean, the reach of your program is certainly a testament not only to your own dedication but also to the fact that out there in the world there are lots of people, Art, who already have made up their mind this is important. That's the good part. That's the good sign.
 
 But on the other side, there are people taking risks. More and more people taking risks, and some of them run afoul of of you know the sort of the status quo, the inertia that says this is still nonsense. Leave it alone; it'll go away. We have an example.
 
@@ -856,7 +856,7 @@ But we know that we live in a an earthquake zone that is overdue for major quake
 Yes,
 
 [01:26:14] Michael Lindemann:  
-Because of being in a weird stra-, a weird place, and an unusual kind of quake, but there should have been, according to statistics, seven quakes of seven plus magnitude during that same period of time, which means we're way the heck overdue, and we can expect it. At the same time, we see devastation in many other parts of the world, the so-called Ring of Fire, which is, which is is so named because of a tremendous amount of volcanic and and seismic activity that circles the Pacific Plate, which is is the plate which is literally crashing into the coast of California and causing the mountains and and the seismic activity that we have in this part of the world. All of that activity is definitely on the rise, and as far as that goes, straight science says Scallion's right about big quakes.
+Because of being in a weird stra-, a weird place, and an unusual kind of quake, but there should have been, according to statistics, seven quakes of seven plus magnitude during that same period of time, which means we're way the heck overdue, and we can expect it. At the same time, we see devastation in many other parts of the world, the so-called Ring of Fire, which is, which is is so named because of a tremendous amount of volcanic and seismic activity that circles the Pacific Plate, which is is the plate which is literally crashing into the coast of California and causing the mountains and and the seismic activity that we have in this part of the world. All of that activity is definitely on the rise, and as far as that goes, straight science says Scallion's right about big quakes.
 
 On the other hand, the redrawing of the map of the United States has no precedent in known history. If we look at what we think has actually happened in the way of continental drift, we see, for example, that the shape of the continent of Africa, the shape of the continent of South America, the shape of the subcontinent of India have not substantially changed in hundreds of millions of years, despite the fact that they have migrated thousands of miles across the face of the planet. In other words, it is more likely that whole land masses will move intact than it is that large pieces of that landmass will suddenly disappear into the ocean. Now this is a fact of geologic science. Okay, it is a fact that we can corroborate going back close to a billion years in terms of what we know about the apparent movement of continental landmasses, and therefore, as regards the redrawing of large portions of the landmass of the planet, I have to say science is flatly and strongly opposed to Gordon-Michael Scallion's vision.
 
@@ -898,7 +898,7 @@ Yes.
 [01:30:07] Michael Lindemann:  
 Therefore, even a moderate quake turns turns into a devastating social phenomenon very very quickly. People should not underestimate this. Even a quake substantially less than what Scallion is talking about causes devastating ripple effects, and people have to know if they're anywhere near a quake zone, you've got to do more preparation probably than you've done. You will find yourself in bad shape if you don't, and that I think is just prudent.
 
-As regards a quake of the magnitude Scallion is talking about, there is no real precedent in in modern times for the kind of devastation that could occur.
+As regards a quake of the magnitude Scallion is talking about, there is no real precedent in modern times for the kind of devastation that could occur.
 
 [01:30:51] Art Bell:  
 Well, that's why we have people in groups like the 2020 Group. If you were to project, just project based on a tragedy of that magnitude, what would you think? Let's concentrate on this country now. The Japanese, interestingly, because of their culture, I suppose, reacted in a very different way. Flashlights that cost $12 before the earthquake cost $12 after the earthquake, because people would be ashamed to do anything else. There was no looting. There was no problem. Here, you just can't imagine that, can you?
@@ -921,7 +921,7 @@ Yes,
 They discover the very first thing they find out is there is no way out of town because everyone's trying to leave at the same time, and so lots of cars are having accidents, lots of cars are running out of gas, lots of cars are overheating, and what happens is the freeways, which are half devastated to begin with, become clogged with useless vehicles, and that becomes a very big problem.
 
 [01:32:59] Art Bell:  
-All right, Michael. I'm going to ask you to comment on this. I've heard reports and rumors, and I don't know what you want to call them, that a certain degree of ability to forecast earthquakes is now present. With that as the the working hypothesis here, if the authorities were to learn, say, 12 hours or even 24 hours ahead of time that there was going to be a Scallion-sized earthquake in the Los Angeles area, would it be worth warning the people?
+All right, Michael. I'm going to ask you to comment on this. I've heard reports and rumors, and I don't know what you want to call them, that a certain degree of ability to forecast earthquakes is now present. With that as the working hypothesis here, if the authorities were to learn, say, 12 hours or even 24 hours ahead of time that there was going to be a Scallion-sized earthquake in the Los Angeles area, would it be worth warning the people?
 
 [01:33:39] Michael Lindemann:  
 Very, very hard call. I think the 12-hour time frame is right on the edge of almost not enough time. If it were 24 hours, if it were 36 hours, if they really thought they could take the risk of giving people that much warning, I think it would probably behoove some kind of organized evacuation. But nobody wants to go to the enormous trouble of that kind of an evacuation if there if there if there's a 50% chance of being wrong, of having that much egg on their face, of going to that much cost. I think that there's it's going to be a while before their confidence level is high enough.
@@ -929,7 +929,7 @@ Very, very hard call. I think the 12-hour time frame is right on the edge of alm
 Now, if there were if there was an 80% or a 90% chance that the earthquake would hit in six hours, I think it would be highly risky to try to pull off an evacuation like that, and if I were in the situation of having to make that call, it would be a very hard day. I don't know if it would make sense.
 
 [01:34:39] Art Bell:  
-So, in other words, you might actually get more people killed by trying to evacuate in in the short term than you would by just saying nothing. And I think that makes sense, Michael. And I'll bet you if they had such a prediction, they would keep their mouths shut.
+So, in other words, you might actually get more people killed by trying to evacuate in the short term than you would by just saying nothing. And I think that makes sense, Michael. And I'll bet you if they had such a prediction, they would keep their mouths shut.
 
 [01:34:57] Michael Lindemann:  
 I think that they would. I think the window of six hours or so is too short. If it starts to turn into 24 hours, it's it it becomes a possible evacuation. But you know, we have found that these very sudden high-level movements of people are just horrendously difficult. Right. We don't have any way of coordinating it. All of the civil defense training and everything that we've been through when we were kids, we find out in the aftermath. Right. It was all baloney.
@@ -964,7 +964,7 @@ That's right, and of course we, you know, there are people who will point to tha
 Yeah, I hope they're right.
 
 [01:39:12] Michael Lindemann:  
-Well, I hope they're right too. I, on the other hand, I think very rationally, we have to say we are in a time of great uncertainty. We are in a time of great upheaval. There are good signs on the horizon. There are not good signs on the horizon. You said in your in just a minute ago when you were talking about gold and so forth that the the currency calamity that is occurring today in in Mexico could have ripple effects around the world. Well, that's just straight economics. There's no magic about that. It's true.
+Well, I hope they're right too. I, on the other hand, I think very rationally, we have to say we are in a time of great uncertainty. We are in a time of great upheaval. There are good signs on the horizon. There are not good signs on the horizon. You said in your in just a minute ago when you were talking about gold and so forth that the currency calamity that is occurring today in Mexico could have ripple effects around the world. Well, that's just straight economics. There's no magic about that. It's true.
 
 We are in a time of great uncertainty in our own country. We are in a so-called recovery, but a lot of people don't feel it. We are in a time when the political system has taken a you know a very startling turn to the right because a lot of people are very - I think it's - I think that's a signal essentially that people are feeling extremely insecure and want a party that represents good, solid conservative values that says they can bring back a better time. And I'm not saying that the Republicans are liars. I think they're absolutely serious about what they mean to do. I don't think they're going to succeed, not because they're bad or stupid, but because it's a very hard nut to crack. And I think we're up against some extremely powerful forces that have nothing to do with being a Republican or a Democrat.
 
@@ -1031,7 +1031,7 @@ I'm in Kemp, Ohio.
 Okay.
 
 [01:43:54] Caller 2:  
-And I just wanted to know, basically, the the abduction theory.
+And I just wanted to know, basically, the abduction theory.
 
 [01:44:02] Michael Lindemann:  
 Yes.
@@ -1043,7 +1043,7 @@ Yes. I went to bed one night and woke up the next morning with a funny scar on m
 How much credibility he gives to these abduction things?
 
 [01:44:27] Michael Lindemann:  
-Yes. Yeah. Well, let me say, in in your particular case, sir, we would have to do a lot more talking before I could determine if there was any likelihood that you were that you experienced an abduction. Sometimes people do come up with scars overnight, which have nothing to do with abduction.
+Yes. Yeah. Well, let me say, in your particular case, sir, we would have to do a lot more talking before I could determine if there was any likelihood that you were that you experienced an abduction. Sometimes people do come up with scars overnight, which have nothing to do with abduction.
 
 But let's just say that in a general way, I have become convinced over a period of a number of years, starting very skeptical and quite ignorant of the subject. I have become convinced that there is a phenomenon, a legitimate phenomenon, which we call abduction, which seems to involve highly anomalous events in people's lives. They do not invite these events. They are perfectly rational, sane people with nothing to gain by creating this hideous distortion and distraction in their life.
 
@@ -1196,7 +1196,7 @@ Another reason is underground bases are used for the storage of sensitive materi
 Michael, a sociological question here. I had a guest last week talking about underground bases, and what he basically said was he's opposed to them. He's opposed to the secrecy surrounding them. He's opposed to the entire concept of them. And as far as he's concerned, it makes a nuclear conflict the more likely. What would be your view of that?
 
 [01:53:21] Michael Lindemann:  
-I would say that there was throughout the period of the Cold War a a fabulous conceit. Let me put it that way: that they - that, that, that an elite group of people numbering some tens of thousands would ride out any conceivable disaster, and that because they knew they could do that, they took risks which today appear to be totally insane. I do believe we have at least gotten almost out of that mentality, but there are certainly people who still believe it, and there are certainly people still preparing for it. Art, we are not out of the woods.
+I would say that there was throughout the period of the Cold War a fabulous conceit. Let me put it that way: that they - that, that, that an elite group of people numbering some tens of thousands would ride out any conceivable disaster, and that because they knew they could do that, they took risks which today appear to be totally insane. I do believe we have at least gotten almost out of that mentality, but there are certainly people who still believe it, and there are certainly people still preparing for it. Art, we are not out of the woods.
 
 [01:53:59] Art Bell:  
 All right, and we're not out of time, but we're close. East of the Rockies, you're on the air with Michael Lindemann. Hi. Hello there. No, you're not. West of the Rockies, you're on the air with Michael Lindemann. Good evening.
@@ -1247,7 +1247,7 @@ Yes, tremendous rain.
 Well, let's - you know what we have to notice is that weather in general is becoming more extreme. This has been discussed for some years now. We are seeing, for example, great wind storms of higher magnitude than we've been seeing in the past. We are seeing record rains in various parts of the world. We are also seeing record droughts in various parts of the world. All of this looking like a more extreme weather conditions than we've seen before.
 
 [01:56:25] Art Bell:  
-Okay, then okay, Michael. Then the and this is important to me. The extreme is real. I sit here as a talk host, reporting on this kind of thing all the time. I say, hey, look, the weather is stranger now. The, the, the earthquakes are more now, but I'm never sure, Michael. And I know that you do this kind of work. So, in other words, when we say it is getting more extreme, we're right?
+Okay, then okay, Michael. Then the and this is important to me. The extreme is real. I sit here as a talk host, reporting on this kind of thing all the time. I say, hey, look, the weather is stranger now. The earthquakes are more now, but I'm never sure, Michael. And I know that you do this kind of work. So, in other words, when we say it is getting more extreme, we're right?
 
 [01:56:49] Michael Lindemann:  
 Yes, you are. You are right, and we have to be very careful because, having said, we see a tendency toward more extreme. For example, we see a tendency toward higher mean global temperatures. Only a few tenths of a degree, but it is there. We have to ask ourselves: Is this within natural variation? Because there are cycles. They run a long period of time. They do not necessarily mean we're heading for you know global catastrophe. These cycles have a way of turning around. The planet is highly absorptive of these of these changes. So we don't know yet whether this really points to disaster.

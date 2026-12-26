@@ -1328,7 +1328,7 @@ Right. I'll say that for another night. I stayed up to call because I was involv
 Oh,
 
 [01:47:18] Caller 4:  
-I work here at the radio observatory, and in the early 1980s, the project was given to us for us to determine what effect it might have on radio astronomy. And we had several of our staff scientists work on it, and we just came up with a bunch of bag of worms. And I was wasn't involved in the scientific end as much as I was preparing the report. But one of the biggest concerns that they came up with is that occasionally these satellites, of course, will fall in the Earth's shadow, and when they are reilluminated by the sun, these crystrons, of course, will will heat back up, and the frequency stability will be terrible. So they'll be sweeping this energy over the entire spectrum, as well as the pointing will just randomly be searching around until the until the search or the pilot frequency comes back up. So in a sense, the fiction that Mr. Kagan is writing about is actually reality of these things were ever employed, because every time they they cool down and then warm up as they go in and out of the Earth's shadow,
+I work here at the radio observatory, and in the early 1980s, the project was given to us for us to determine what effect it might have on radio astronomy. And we had several of our staff scientists work on it, and we just came up with a bunch of bag of worms. And I was wasn't involved in the scientific end as much as I was preparing the report. But one of the biggest concerns that they came up with is that occasionally these satellites, of course, will fall in the Earth's shadow, and when they are reilluminated by the sun, these crystrons, of course, will will heat back up, and the frequency stability will be terrible. So they'll be sweeping this energy over the entire spectrum, as well as the pointing will just randomly be searching around until the until the search or the pilot frequency comes back up. So in a sense, the fiction that Mr. Kagan is writing about is actually reality of these things were ever employed, because every time they cool down and then warm up as they go in and out of the Earth's shadow,
 
 [01:48:32] Art Bell:  
 Right?
@@ -3186,7 +3186,7 @@ Okay, well, just every night.
 But I'm just saying, you know, I've never accidentally peed on the toilet seat and you know gone whoops the next morning when I woke up and realized what happened. I've never ever forgotten to put the toilet seat up. You know, I just don't understand how they can do that.
 
 [03:17:53] Art Bell:  
-I I have never fallen in. I would say that never. And and I guess it can be done if you stagger in totally asleep. I can imagine it could occur.
+I have never fallen in. I would say that never. And and I guess it can be done if you stagger in totally asleep. I can imagine it could occur.
 
 [03:18:03] Caller 26 (Mike):  
 You'd have to be pretty asleep, I imagine.

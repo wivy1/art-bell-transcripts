@@ -1019,7 +1019,7 @@ Somebody.
 Yeah, would eat you alive, I suppose. John, just before we go to the phones you have said, and this really is very different than a lot of ufologists today, that you've come to the conclusion that while you were digging in earlier years, so that the world might know, you now don't think we ought to know, or that we have a right to know, or that it would be good for us to know, or - how do you explain that and why?
 
 [01:29:26] John Lear:  
-Well, it it has to do with religion, and and no, people should not know this. This is this is something that is irritating as might be. It's none of their business. There's nothing they can do to influence or modify it in any way. It's best they just go on with their lives and pay their taxes, find something they enjoy - boating, sailing, growing lawn, or something like that - and get on with their life because there's there's no reason to know this. 
+Well, it has to do with religion, and and no, people should not know this. This is this is something that is irritating as might be. It's none of their business. There's nothing they can do to influence or modify it in any way. It's best they just go on with their lives and pay their taxes, find something they enjoy - boating, sailing, growing lawn, or something like that - and get on with their life because there's there's no reason to know this. 
 
 And if they knew the true ramifications of this, it would bother them. It would eventually, it would eventually result in the breakdown of society. So
 
@@ -1247,7 +1247,7 @@ That that sounds good.
 All right, thanks. You would die of fright. Are they able to appear to us in a form different than that which would cause us to die of fright?
 
 [01:41:28] John Lear:  
-Apparently, some of them can do that. But according to some of the abduction stories, they hide themselves. You you can't get a look. You can see their shape, but you can't see their face. And that's prevalent. If you've read John Mack's book, that's prevalent throughout all the abductions. That they cannot see the face.
+Apparently, some of them can do that. But according to some of the abduction stories, they hide themselves. You can't get a look. You can see their shape, but you can't see their face. And that's prevalent. If you've read John Mack's book, that's prevalent throughout all the abductions. That they cannot see the face.
 
 [01:41:47] Art Bell:  
 Yeah, it's true. I had John Mack on the program about three weeks ago. John.

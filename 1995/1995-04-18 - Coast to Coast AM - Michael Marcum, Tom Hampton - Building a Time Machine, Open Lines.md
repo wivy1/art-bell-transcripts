@@ -4314,7 +4314,7 @@ I'm calling from New Orleans, as a matter of fact.
 Oh, I see.
 
 [03:08:58] Caller 39 (Nan):  
-But my theory on the black helicopters is is that they they help out the local police.
+But my theory on the black helicopters is is that they help out the local police.
 
 [03:09:07] Art Bell:  
 Well, I mean, you know, traditionally, local police and wousy federal agencies like BATF don't get along real well.

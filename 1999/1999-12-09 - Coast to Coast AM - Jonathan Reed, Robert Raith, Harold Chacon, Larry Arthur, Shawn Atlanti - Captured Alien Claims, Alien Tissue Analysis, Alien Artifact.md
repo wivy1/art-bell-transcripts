@@ -137,7 +137,7 @@ So then, if you were to dream that on Wednesday next, you know, a meteor will co
 Oh, I will foretell that to the world and tell them beware, such as the effects of the upcoming nuclear catastrophe that Ed Dames so succinctly skirts around but says so much about, and I dearly enjoy listening to him.
 
 [00:36:02] Art Bell:  
-Oh well, so do I. All right, well, so much for you. Maybe everything then is preordained, and you sound like kind of a lackey to to the theory that everything is preordained. Why would you not attempt to avoid something horrid, horrible happening to even death? Well, because I got to go on the air. Well, you can't miss one day. No, with two previous clear incidences of precognition, and then an accurate accurate portrayal of those events in reality, I think I'd think three or four times. On my international line, you are on the air. Hello.
+Oh well, so do I. All right, well, so much for you. Maybe everything then is preordained, and you sound like kind of a lackey to the theory that everything is preordained. Why would you not attempt to avoid something horrid, horrible happening to even death? Well, because I got to go on the air. Well, you can't miss one day. No, with two previous clear incidences of precognition, and then an accurate accurate portrayal of those events in reality, I think I'd think three or four times. On my international line, you are on the air. Hello.
 
 [00:36:52] Caller 2 (Jeff):  
 Good evening, Art.
@@ -1144,7 +1144,7 @@ All right.
 Thank you, Larry.
 
 [01:42:00] Art Bell:  
-Right, yes, thank you very, very much, Larry. It takes some guts, you know, to to come forward in a situation like this. I'm going to try and call, if I'm able, and this may be quite a trick. Our last witness, who is, I'm going to do that as I'm speaking to you, and it's the only way I can do it. And then we're going to get to the whole story for those of you who may not have heard it. So let's see if we can get our last witness on the phone here.
+Right, yes, thank you very, very much, Larry. It takes some guts, you know, to come forward in a situation like this. I'm going to try and call, if I'm able, and this may be quite a trick. Our last witness, who is, I'm going to do that as I'm speaking to you, and it's the only way I can do it. And then we're going to get to the whole story for those of you who may not have heard it. So let's see if we can get our last witness on the phone here.
 
 [01:42:34] Shawn Atlanti:  
 Hello.
@@ -1860,7 +1860,7 @@ I had two straps from my pack. I tied it around kind of midpoint and I figured I
 Burial place.
 
 [02:29:25] Jonathan Reed:  
-Well, to to keep it from the animals, what I was thinking.
+Well, to keep it from the animals, what I was thinking.
 
 [02:29:29] Art Bell:  
 Yep, yep.
@@ -2918,7 +2918,7 @@ Okay, although that's incredibly appreciated. It's very generous.
 And again, Art, this is the kind of support we get quite often from your wonderful listeners.
 
 [03:20:13] Art Bell:  
-Well, that is amazing. I'm glad that you've taken care of it, and I am. I really am shocked to to hear that a private citizen. It's unlawful for a private citizen to have a bulletproof vest. That's amazing.
+Well, that is amazing. I'm glad that you've taken care of it, and I am. I really am shocked to hear that a private citizen. It's unlawful for a private citizen to have a bulletproof vest. That's amazing.
 
 [03:20:25] Jonathan Reed:  
 In the United States, it is a federal law.
@@ -3104,7 +3104,7 @@ Thank you.
 I do.
 
 [03:28:56] Robert Raith:  
-When I talked to to to Whitley after the first time we were on Art Bell, he had mentioned to me the hell he went through to get certain things published.
+When I talked to Whitley after the first time we were on Art Bell, he had mentioned to me the hell he went through to get certain things published.
 
 [03:29:06] Art Bell:  
 Oh, unbelievable!

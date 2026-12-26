@@ -146,7 +146,7 @@ Right? Right, and Kirlian photography, depending on When the body is made up of 
 All right. Do you have access to the internet, doctor?
 
 [00:12:18] Fred Bell:  
-Yeah, we do. We we even have paradynes even on the internet. We're on the dot com paradyne.
+Yeah, we do. We even have paradynes even on the internet. We're on the dot com paradyne.
 
 [00:12:25] Art Bell:  
 I'm sorry. W W W dot.
@@ -570,7 +570,7 @@ So everything, a whole lot of stuff goes in and nothing comes out. You follow me
 Okay. And
 
 [00:33:20] Fred Bell:  
-So what we we end up doing is we start the capacitive work. The the outside Wimshurst machine starts creating
+So what we end up doing is we start the capacitive work. The the outside Wimshurst machine starts creating
 
 [00:33:28] Art Bell:  
 Right
@@ -861,7 +861,7 @@ So what we were trying to do-the next step was create a black hole in a laborato
 I'm not so sure that would have been a good idea.
 
 [00:50:31] Fred Bell:  
-Yeah, it worked. I mean, we we did some stuff like that.
+Yeah, it worked. I mean, we did some stuff like that.
 
 [00:50:33] Art Bell:  
 Weren't you a little concerned about the effect?
@@ -1266,7 +1266,7 @@ Yeah.
 Yes. Yes.
 
 [01:13:57] Fred Bell:  
-Yeah, and we called him Zami, and he, you know, we we suspect that they found the Egyptians found some Atlantean artifacts and have changed them with Egyptian artifacts because if Atlantean artifacts are found in Egyptian pyramids, that means that Egypt's are just a bunch of baby. The Egyptians are babysitters for a previous civilization that takes away their heritage. So there's some real powerful political games going on, covering up what the world's going to find out very soon, anyway.
+Yeah, and we called him Zami, and he, you know, we suspect that they found the Egyptians found some Atlantean artifacts and have changed them with Egyptian artifacts because if Atlantean artifacts are found in Egyptian pyramids, that means that Egypt's are just a bunch of baby. The Egyptians are babysitters for a previous civilization that takes away their heritage. So there's some real powerful political games going on, covering up what the world's going to find out very soon, anyway.
 
 [01:14:26] Art Bell:  
 All right, east of the Rockies, you're on the air with Doctor Bell. Good morning.

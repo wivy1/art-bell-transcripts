@@ -1402,7 +1402,7 @@ Although keep in mind, we seem to be getting the we keep getting the new variati
 Uh huh. I mean, I flew. Everybody flies every day. We get plane after plane from Hong Kong and Tokyo and Bangkok and far eastern points, and so sure.
 
 [01:18:26] Ken Goddard:  
-Huh. Yeah, we we know that they're finding new ones in Asia, new swine flu variants, if you will, and those are ones they're trying to make what inoculations against. I see. So it's certainly something to keep us alert. Sounds like it's going to
+Huh. Yeah, we know that they're finding new ones in Asia, new swine flu variants, if you will, and those are ones they're trying to make what inoculations against. I see. So it's certainly something to keep us alert. Sounds like it's going to
 
 [01:18:44] Art Bell:  
 One of those unending things. Yeah, it does. What factors would be at work, for example, in China? Is it hygiene? Is it the number of people? China, of course, is peopled. My understanding is a close interaction

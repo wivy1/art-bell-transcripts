@@ -92,7 +92,7 @@ Yep. Now we could have started tooting horns at any time, including right at tha
 Right. Of course.
 
 [00:11:14] Roger Leir:  
-So. specimens were very carefully taken in the manner which they should be taken, which wasn't done in the O.J. case, and we we sent these sterile specimens to a very let's say world famous genetic researcher who I can't mention his name.
+So. specimens were very carefully taken in the manner which they should be taken, which wasn't done in the O.J. case, and we sent these sterile specimens to a very let's say world famous genetic researcher who I can't mention his name.
 
 [00:11:39] Art Bell:  
 That's right. Yeah, that's right.
@@ -155,7 +155,7 @@ The lip sealed, and I stopped talking about this case on television, on radio, a
 Yeah, I remember when you began to shut up about it.
 
 [00:14:34] Roger Leir:  
-Yeah, and of course you know you get all the the character assassination stuff that he's hiding something, he's burying something, something he's not going to. The usual.
+Yeah, and of course you know you get all the character assassination stuff that he's hiding something, he's burying something, something he's not going to. The usual.
 
 [00:14:45] Art Bell:  
 Well, you actually were.
@@ -167,7 +167,7 @@ Yeah, it was true for the moment, but certainly not forever.
 Right.
 
 [00:14:54] Roger Leir:  
-So anyway, we we had to do something to really push this through through you know organized science, and so I got my good friends at the National Institute for Discovery Science involved again. And as we know, they've produced some scientific investigation of this portion of phenomenology, and Bob Bigelow has become quite you know famous in the field for certainly putting up funds for these investigations. And of course, now he's branched out in other things with Bigelow Aerospace and so on.
+So anyway, we had to do something to really push this through through you know organized science, and so I got my good friends at the National Institute for Discovery Science involved again. And as we know, they've produced some scientific investigation of this portion of phenomenology, and Bob Bigelow has become quite you know famous in the field for certainly putting up funds for these investigations. And of course, now he's branched out in other things with Bigelow Aerospace and so on.
 
 [00:15:35] Art Bell:  
 Nevertheless, over the years, Bob Bigelow gets a lot of credit for you know being there with the money for the research, the real serious research when people needed it over the years. He's done a hell of a lot of that.
@@ -338,7 +338,7 @@ One of these objects turned out to be a very expensive piece of glass, not expen
 It certainly is.
 
 [00:29:26] Roger Leir:  
-And once they're out, they emit nothing, so they're obviously unplugged. Then you go look at the the biological anomalies. We find that there's no inflammatory response by the body.
+And once they're out, they emit nothing, so they're obviously unplugged. Then you go look at the biological anomalies. We find that there's no inflammatory response by the body.
 
 [00:29:38] Art Bell:  
 Can I just stop you for one second? The fact that the radiation ceases when it's removed from the body would that indicate to you that it's drawing its power from the biological entities to which it's attached, or that it's just remotely, you know, shut off?
@@ -1379,7 +1379,7 @@ Yeah, but we spend eighty-seven billion.
 There you go, my friend. Well, see, that's what I said. I said, well, we went to Iraq, and you know, maybe we did. I mean, maybe it was one or the other, and I don't know that we've got another fifty billion to spare at the moment. So, I don't know, Richard. I don't know that.
 
 [01:17:30] Richard C. Hoagland:  
-But you don't spend it all in one year, and you don't send it someplace. This is the the misimpression about spending money in space. Money spent in space is not sent into space. It's spent on the ground. It's spent employing all kinds of technicians from sea to shining sea, making things.
+But you don't spend it all in one year, and you don't send it someplace. This is the misimpression about spending money in space. Money spent in space is not sent into space. It's spent on the ground. It's spent employing all kinds of technicians from sea to shining sea, making things.
 
 [01:17:50] Art Bell:  
 Right.
@@ -1598,7 +1598,7 @@ Right. Well, here, here, like I've always come on the on the show and called mys
 Me too.
 
 [01:34:50] Michael Heiser:  
-Okay. But I think it's because again, I said how it's packaged, and let's divide that into points A and B. Part of the problem with the the need for packaging, even even bringing that up, is that people, in my estimation, have a superficial knowledge. Religious people have a superficial knowledge of theology and the Bible. I mean, they don't really read very far into it and actually think very broadly,
+Okay. But I think it's because again, I said how it's packaged, and let's divide that into points A and B. Part of the problem with the need for packaging, even even bringing that up, is that people, in my estimation, have a superficial knowledge. Religious people have a superficial knowledge of theology and the Bible. I mean, they don't really read very far into it and actually think very broadly,
 
 [01:35:15] Art Bell:  
 But we're not talking about how well you wish they were educated. We have to talk about what they do know,
@@ -1835,7 +1835,7 @@ You hit him right in the nose with, "Look, everything you believe may be incorre
 Incorrectly interpreted. That was my out. That we're not talking about there not being God, and there not being a plan. We're just talking that we're not smart enough to really have figured it out yet, and we need more data, and that data is on Mars.
 
 [01:45:32] Michael Heiser:  
-See, Art, Art, the purpose of the conference is to do just what Richard described. Okay, in front of people, it is to confront the church with, you know, what I think is good work that needs to be pursued and followed, and we all know that you know Richard's work is going to get criticized. It's been criticized; people don't like it, whatever. But it's something that I think should be looked at. And on the other hand, just as Richard's trying to you know educate, we'll just say the the lay naturalist or materialist public, even though his audience is much wider than that, as he just described. I'm what I'm saying to the church side of this is look, you know, you need to think more broadly than this because scripture.
+See, Art, Art, the purpose of the conference is to do just what Richard described. Okay, in front of people, it is to confront the church with, you know, what I think is good work that needs to be pursued and followed, and we all know that you know Richard's work is going to get criticized. It's been criticized; people don't like it, whatever. But it's something that I think should be looked at. And on the other hand, just as Richard's trying to you know educate, we'll just say the lay naturalist or materialist public, even though his audience is much wider than that, as he just described. I'm what I'm saying to the church side of this is look, you know, you need to think more broadly than this because scripture.
 
 [01:46:20] Art Bell:  
 I tell you what, Mike, I'm going to have to ask you. I'm going to have to ask you to hold on. We're here at the bottom there. We'll come back and we'll resume with God, Man, and ET. From the high desert in the middle of the night, this is Coast to Coast AM.
@@ -2066,7 +2066,7 @@ But if if if people show up and and the tapes sell out and we can get other inst
 Well, it may be the first tier, really, because until this gets settled or dealt with in some way or another, it potentially is stopping everything. Richard, missions to Mars and a lot of other things that I can think about.
 
 [02:01:16] Michael Heiser:  
-I think you know another thing we're trying to offer, just from my perspective, is that look, we're not we don't want to create the impression that Richard and I or anybody else on the panel agree in toto. We we do agree. I think in principle that hey, we want to know. We want the truth to be known. The people do have a right to know. From my side, it's I'm thinking. Look, you know this can theism can bear the weight of this. All right. It's on the one hand, you're correct, Art, that there will be a lot of people who will not bother to think. Well, welcome to the world of theology. I mean, this is this is just the way it is. You know, Richard's accustomed to uphill battles, trying to get people to think about these things. You know, in his line of
+I think you know another thing we're trying to offer, just from my perspective, is that look, we're not we don't want to create the impression that Richard and I or anybody else on the panel agree in toto. We do agree. I think in principle that hey, we want to know. We want the truth to be known. The people do have a right to know. From my side, it's I'm thinking. Look, you know this can theism can bear the weight of this. All right. It's on the one hand, you're correct, Art, that there will be a lot of people who will not bother to think. Well, welcome to the world of theology. I mean, this is this is just the way it is. You know, Richard's accustomed to uphill battles, trying to get people to think about these things. You know, in his line of
 
 [02:02:03] Richard C. Hoagland:  
 Not just the world of theology, Mike. It's the world.
@@ -2162,7 +2162,7 @@ Yes,
 minded people.
 
 [02:06:08] Art Bell:  
-It set a kind of a a policy baseline, right?
+It set a kind of a policy baseline, right?
 
 [02:06:11] Richard C. Hoagland:  
 And it recommended further studies, which we can't find. But if you look at the shape of what's happened on the Cydonia question for the last twenty, thirty years since 1976, it has all the hallmarks of a Brookings response, namely keep it covered, keep it secret, keep it dissembled, keep it deflected, don't deal with it seriously, so the culture never has to grapple with the fundamental question.
@@ -2183,7 +2183,7 @@ We're not we're not shooting for the periphery. We're shooting for the middle.
 Okay,
 
 [02:07:00] Richard C. Hoagland:  
-A small percentage. You want the mainstream. You want the Episcopalians. You want the Methodists. You want the the Baptists. You want the Catholics. You don't need the the so-called marginal groups at the edges of the bell curve.
+A small percentage. You want the mainstream. You want the Episcopalians. You want the Methodists. You want the the Baptists. You want the Catholics. You don't need the so-called marginal groups at the edges of the bell curve.
 
 [02:07:12] Art Bell:  
 Well, even small margins,
@@ -2419,7 +2419,7 @@ So we've come light years. I really agree with Mike. We are not the culture that
 But you see, I don't. Yeah, but their basic conclusions were as true today as they were then. And I can't say that. When I refer to that, I refer to the fact that society couldn't handle it any better today than it could then. I don't see what's changed that's going to allow that. Nothing's changed.
 
 [02:24:45] Richard C. Hoagland:  
-Look, I have always argued from the moment I got into this and realized that these ruins on Mars could be real, might be real, possibly could be real, that the safest way to back down from the Brookings position to educate the the middle of the bell curve was to start dealing with the most unthreatening aspect, which to me is ruins lying on another world, not guys landing on the White House lawn, but ruins, boys and girls, libraries, technology, wonders, medical advances. I mean, you talked to your friend last night, the good doctor, about anti-aging.
+Look, I have always argued from the moment I got into this and realized that these ruins on Mars could be real, might be real, possibly could be real, that the safest way to back down from the Brookings position to educate the middle of the bell curve was to start dealing with the most unthreatening aspect, which to me is ruins lying on another world, not guys landing on the White House lawn, but ruins, boys and girls, libraries, technology, wonders, medical advances. I mean, you talked to your friend last night, the good doctor, about anti-aging.
 
 [02:25:23] Art Bell:  
 Yep.
@@ -2602,7 +2602,7 @@ Out of the Silent Planet, Parallax, Out of the Silent Planet, That Hideous Stren
 Is our origin negotiable?
 
 [02:36:04] Michael Heiser:  
-Well, theism is not negotiable. Okay, as far as what God did, when He did it, how He did it, the mechanism-these are all the things that, in you know, within the scientific and the philosophical world as we know it now, you know, quantum physics, all these other different views. This is why there is diversity even within the Christian community on this issue. The non-negotiable is is theism-that that that God created the the mechanism of creation. Some Christians embrace evolution.
+Well, theism is not negotiable. Okay, as far as what God did, when He did it, how He did it, the mechanism-these are all the things that, in you know, within the scientific and the philosophical world as we know it now, you know, quantum physics, all these other different views. This is why there is diversity even within the Christian community on this issue. The non-negotiable is is theism-that that that God created the mechanism of creation. Some Christians embrace evolution.
 
 [02:36:34] Art Bell:  
 So that's more the more or less a no, right?

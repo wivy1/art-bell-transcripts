@@ -107,7 +107,7 @@ Now, I do have the details of his story, which I'll go through here. It shouldn'
 Yeah, Michael Hesemann is from Germany, Art, and has been a publisher of several books and articles concerning the crop circles and other aspects of UFO research. And he has really gotten into the investigation of this Ray Santilli film. Go ahead, George.
 
 [00:08:43] George Wingfield:  
-Michael Hesemann recently, that is, in, in July, went out to New Mexico and he did quite a lot of research, including a visit to the site, which the cameraman clearly indicated was where this crash occurred, which is, I think, approximately between 15 and 20 miles southwest of Socorro, New Mexico,
+Michael Hesemann recently, that is, in July, went out to New Mexico and he did quite a lot of research, including a visit to the site, which the cameraman clearly indicated was where this crash occurred, which is, I think, approximately between 15 and 20 miles southwest of Socorro, New Mexico,
 
 [00:09:03] Linda Moulton Howe:  
 In the plains of St. Augustine.
@@ -317,9 +317,9 @@ In what sense?
 [00:36:23] Robert Morning Sky:  
 Living in the very same sense as mankind. The, the arrogance, I believe, and I speak only for myself, but the arrogance of the civilized world and the civilized man suggests that life only is to be respected if it is similar to our own. Planet Earth, Mother Earth, is no different in its makeup than mankind. I mean, Mother Earth is neutrons, electrons, protons. I'm trying to give a scientific description here, and so is man. The difference is the way in which these minute particles are put together. Mother Earth simply has the particles constructed in a fashion that mankind simply refuses to acknowledge as life.
 
-I find man arrogant, even in the description a moment ago of the Santilli tapes and what happened to those extraterrestrials. I mean, if we are going to treat beings from another place in that fashion, and then we treat Mother Earth in the fashion that we do, I find man highly arrogant in in believing that he is the supreme being and refuses to acknowledge rocks, trees, plants, and animals as living entities.
+I find man arrogant, even in the description a moment ago of the Santilli tapes and what happened to those extraterrestrials. I mean, if we are going to treat beings from another place in that fashion, and then we treat Mother Earth in the fashion that we do, I find man highly arrogant in believing that he is the supreme being and refuses to acknowledge rocks, trees, plants, and animals as living entities.
 
-If I can explain, in, in the Hopi world, there are figures that are called kachinas. We believe that they represent the essence, the soul, the spirit of everything that which is around us. When they appear, for example, in the mesas or in the villages, they appear just as you and I do, as human beings with a slightly different face, a slightly different head.
+If I can explain, in the Hopi world, there are figures that are called kachinas. We believe that they represent the essence, the soul, the spirit of everything that which is around us. When they appear, for example, in the mesas or in the villages, they appear just as you and I do, as human beings with a slightly different face, a slightly different head.
 
 [00:38:04] Art Bell:  
 All right, Robert. I am Robert. I've got to interrupt. When we come back, I am going to read you what you are going to consider to be an extremely egotistical fax, and I want you to respond to it. So relax a few moments. We'll be right back to you. My guest is Robert Morning Sky, a Native American of the Hopi Nation, and this from the High Desert is Dreamland.
@@ -343,7 +343,7 @@ I would equate this to racial prejudice, which says that because his skin looks 
 
 I can only suggest that someday, if an intelligent essence, an intelligent being, confronts this individual, and if this intelligent being decides that he has no more intelligence and sentience than a brick, then I am sure that he would gladly accept his fate of becoming a cornerstone in the building on this individual's planet. Because another sentient being said, you do you don't have the intelligence, you don't have the essence that that makes life as we know it. I and I suggest that there is the flaw. Life as we know it is an incredible assumption.
 
-I marvel at the at this position. So, I'm not sure that even if I took this individual on a vision quest and allowed him to witness the coyote talking or the wind talking or some of the phenomena that that is in fact out there, I sincerely doubt he would ever see it. It just does not exist within his realm of existence. We in in the warrior disciplines, we say that the best way to be invisible to the enemy is to simply make him deny you even exist. And this person has already started, you know, ground one, saying that the only way that life can exist is as I perceive it. That's incredibly. My apologies to the individual, but incredibly arrogant.
+I marvel at the at this position. So, I'm not sure that even if I took this individual on a vision quest and allowed him to witness the coyote talking or the wind talking or some of the phenomena that that is in fact out there, I sincerely doubt he would ever see it. It just does not exist within his realm of existence. We in the warrior disciplines, we say that the best way to be invisible to the enemy is to simply make him deny you even exist. And this person has already started, you know, ground one, saying that the only way that life can exist is as I perceive it. That's incredibly. My apologies to the individual, but incredibly arrogant.
 
 [00:45:08] Art Bell:  
 Yes, Robert. I live in a place called Pahrump, Nevada. A lot of Americans laugh at Pahrump. It's, it is an Indian name, as a matter of fact, that I understand means big water. Now, I have come over the years to fall in love with the desert, and so I do not share this Faxer's view. A lot of people look at the American desert, and I'm in a serious part of it, and they see nothing. They see arid waste. I don't. The desert is alive all around me. I feel it. It comforts me. It's been a part of me now for many years, and I take it you must feel the very same way about the desert.
@@ -473,7 +473,7 @@ And again, my mind races back to the Faxer, and I'm sure he's not going to like 
 Well, a contemporary ism here. In order to understand the life of Mother Earth or that Mother Earth is alive, is it necessary to get in touch with, in essence, one's feminine side, or is it sexist to even say something like that?
 
 [01:12:42] Robert Morning Sky:  
-I would suggest that it is probably easier to get in in touch with a female essence if you are in touch with your own female essence. I mean, if we apply that to male female relationships within human beings, I would suggest that the man who has or is in touch with his own femininity is more likely to more quickly or more readily have a relationship with a female. Though it's not necessary, it certainly gives you an advantage.
+I would suggest that it is probably easier to get in touch with a female essence if you are in touch with your own female essence. I mean, if we apply that to male female relationships within human beings, I would suggest that the man who has or is in touch with his own femininity is more likely to more quickly or more readily have a relationship with a female. Though it's not necessary, it certainly gives you an advantage.
 
 [01:13:16] Art Bell:  
 And well, is, is femininity even the right term? Maybe just not in intuition or the intuitive ability.
@@ -497,7 +497,7 @@ And I just wanted to ask your guest there if they have anything on abductions wi
 It's a good question. Certainly, we deal with it in the modern age. Is there anything in Hopi legend about abduction?
 
 [01:14:10] Robert Morning Sky:  
-Yes. As a matter of fact, I will be in in the Seattle and Yelm area in in a couple of weeks. I would look forward to maybe elaborating more there. But there are legends about lizard people who have been taking the women and children of the southwestern tribes. Sometimes they're referred to as ant people.
+Yes. As a matter of fact, I will be in the Seattle and Yelm area in a couple of weeks. I would look forward to maybe elaborating more there. But there are legends about lizard people who have been taking the women and children of the southwestern tribes. Sometimes they're referred to as ant people.
 
 Now the lizard people, to give you a brief description, is they are are very spindly. They're very frail. Their hands look like little lizard hands, and they are best recognized for the large black eyes and the grayness of their skin. They are responsible for abducting the women and children on the reservation. I'm sure that the listener on your program knows where we are headed with this. This is a hundreds of years old story of abductions.
 
@@ -523,7 +523,7 @@ Yes, sir.
 [01:16:14] Caller 3:  
 Yeah, I want to concur with Robert in terms of the Earth being alive, and it is said, is talked about in Christianity and Taoism. And if you're aware of Don Juan, he talks about exactly the same thing, and the main thing they concur on is that man gets his feet connected on the ground and is able to pull up energy through the ground, and consequently this leads, as they say, from the mother to the father. And if you read, if you've ever heard of Edmond Bordeaux Szekely, he interpreted a number of Essene gospels, and the main thing the Christ talked about is through the mother you reach the father, and he go up and tell people to grab a tree, and consequently energy would be coming up through the body.
 
-In Taoism, it goes into very great detail as to how to get your feet on the ground to get connected to the earth, and in Carlos Castaneda talking about Don Juan, he said that the earth getting connected to it soothed his whole being and taught him freedom, and and when you talk about the earthly mother being the mother of the universe, that's not true. If you look at Taoism, they say it's Yin and Yang. Even in, in all religions, to talk about God as the unspeakable, the energy that comes forth from that is if you look at Indian religion, it's Siva and Shakti, and it's an interplay between male and female or just opposites that create creation. That is not the creator itself. That comes from the creator, and you can look at it whether it's Hinduism or Vedanta or Christianity. That's all true, and you might believe me if you just look at these things, if you talk about appreciation of the Mother Earth, it's a matter in terms of all these religions. I give you the names of the books and wherever you want to.
+In Taoism, it goes into very great detail as to how to get your feet on the ground to get connected to the earth, and in Carlos Castaneda talking about Don Juan, he said that the earth getting connected to it soothed his whole being and taught him freedom, and and when you talk about the earthly mother being the mother of the universe, that's not true. If you look at Taoism, they say it's Yin and Yang. Even in all religions, to talk about God as the unspeakable, the energy that comes forth from that is if you look at Indian religion, it's Siva and Shakti, and it's an interplay between male and female or just opposites that create creation. That is not the creator itself. That comes from the creator, and you can look at it whether it's Hinduism or Vedanta or Christianity. That's all true, and you might believe me if you just look at these things, if you talk about appreciation of the Mother Earth, it's a matter in terms of all these religions. I give you the names of the books and wherever you want to.
 
 [01:18:08] Robert Morning Sky:  
 Well, that's right.
@@ -538,7 +538,7 @@ Getting connected to the ground.
 All right, we're going to have to hold it there. I take it, Robert, you concur generally with that?
 
 [01:18:16] Robert Morning Sky:  
-Yes, and again, I do want to clarify that I do not in any way wish to portray that the creator of the universe is a female. Again, let me clarify: it is the creator of Earth and man that the Hopi say is a creator. The creator essence is given generally a masculine role, but in fact does have a female counterpart. There, there's a fine distinction in in what I did say, but I do generally concur with what you have said. Absolutely, yes, sir.
+Yes, and again, I do want to clarify that I do not in any way wish to portray that the creator of the universe is a female. Again, let me clarify: it is the creator of Earth and man that the Hopi say is a creator. The creator essence is given generally a masculine role, but in fact does have a female counterpart. There, there's a fine distinction in what I did say, but I do generally concur with what you have said. Absolutely, yes, sir.
 
 [01:18:46] Art Bell:  
 All right. Maybe we can squeeze one quick one in. You're on the air with Robert Morning Sky. Where are you calling from, please?
@@ -620,7 +620,7 @@ Well, it's not accurate because he's not been peddling his book. I'm going to ma
 [01:27:41] Robert Morning Sky:  
 I want to thank Steve for you know, presenting his thoughts and and his perceptions, and and his reality, I will simply allow his statements to stand on their own, and what I have said to stand on its own.
 
-I again do not believe that I will ever be able to show Steve what I would consider to be a truth, and I recognize that, I understand that, I choose not to participate in in either a name calling or a put down of philosophies. I'm a storyteller. I am simply presenting a story. If he chooses to reject it, then that's quite all right. I'm not going to try and persuade him. If others can look around them and see what I see, that's quite all right too.
+I again do not believe that I will ever be able to show Steve what I would consider to be a truth, and I recognize that, I understand that, I choose not to participate in either a name calling or a put down of philosophies. I'm a storyteller. I am simply presenting a story. If he chooses to reject it, then that's quite all right. I'm not going to try and persuade him. If others can look around them and see what I see, that's quite all right too.
 
 So, I would say I would allow Steve's words to stand on their own, and I would allow my own words to stand on my own, and allow the rest of the world to make their own decision.
 
@@ -720,7 +720,7 @@ Okay.
 [01:34:31] Art Bell:  
 Thank you very much for the call.
 
-Maybe we should be in, in comet T-shirts now. What would be a good slogan to put on a comet T-shirt?
+Maybe we should be in comet T-shirts now. What would be a good slogan to put on a comet T-shirt?
 
 [01:34:51] Caller 7:  
 Story that you had, at the top of the hour.
@@ -947,7 +947,7 @@ Robert, you know, we in the Western tradition have been raised with pretty much 
 [01:57:35] Robert Morning Sky:  
 Okay. Again, I do not want to speak for the Hopi nation. That is not appropriate. But again, in drawing from Hopi tradition, reincarnation as I believe most people speak of it, says that in essence, what you do in this life dictates what will occur or what your life will be like when you return to this planet in the future.
 
-The difficulty with that concept is that the Hopi do not generally believe that reincarnation reincarnation demands a return to this planet. In fact, you could end up on a far distant star. You could end up on a planet in in another galaxy, perhaps in another universe.
+The difficulty with that concept is that the Hopi do not generally believe that reincarnation reincarnation demands a return to this planet. In fact, you could end up on a far distant star. You could end up on a planet in another galaxy, perhaps in another universe.
 
 The simplest explanation of Hopi transmigration, that the changing of planes of existence, simply says that if you are a chief on this earthly plane, that in going through the door to the next existence, that you will be a chief in that plane. So, in that regard, yes, what you do here does dictate what you will do there. Whether you will be punished or elevated in essence depends on your wisdom, as opposed to an outside agency judging. I'm sorry. And the second part of the question was, what does... I'm sorry. What was it?
 

@@ -449,7 +449,7 @@ Wasn't there some mention about lots of strange things in the sky prior to that 
 Well, we shouldn't we shouldn't be afraid of it. I mean, we gotta we gotta meet it if it exists. And there was a star that that showed the wise men to Jesus when he was born. That's documented in history. so I think UFOs would be everywhere.
 
 [00:41:17] Art Bell:  
-Well, I'm sure they would be, but it would be, you know, the horsemen of the apocalypse. It would be the crumbling walls. It would be the end of everything. And and why wouldn't you want to just wait a little bit longer for all of that to to come down? It's drastic.
+Well, I'm sure they would be, but it would be, you know, the horsemen of the apocalypse. It would be the crumbling walls. It would be the end of everything. And and why wouldn't you want to just wait a little bit longer for all of that to come down? It's drastic.
 
 [00:41:34] Caller 4 (Walter):  
 You talk to any religious people.
@@ -847,7 +847,7 @@ Dark blue, and the light blue on top of it. Okay.
 Well, going to keep trying. I'll keep trying because I want to see this thing. All right, I'll just keep trying. All right, look. You attached. I guess before you built rockets, you built bombs, or did you?
 
 [01:08:25] Ky Michaelson:  
-Ah, boy, yeah. I probably shouldn't talk about that. Well, you know, I had a chemistry set. I was young. You know, nowadays you can't talk. Nowadays you can't even think pipe bombs because you know back in the fifties and the sixties, kids played with that kind of stuff, and it was no big deal. But now you have a lot of you know people out there that want to hurt people. But yeah, you know, back then it was no big deal to you know to to make things like that.
+Ah, boy, yeah. I probably shouldn't talk about that. Well, you know, I had a chemistry set. I was young. You know, nowadays you can't talk. Nowadays you can't even think pipe bombs because you know back in the fifties and the sixties, kids played with that kind of stuff, and it was no big deal. But now you have a lot of you know people out there that want to hurt people. But yeah, you know, back then it was no big deal to you know to make things like that.
 
 [01:08:53] Art Bell:  
 Well, see, I tried to build rockets, and I built bombs
@@ -1422,7 +1422,7 @@ I sat there in my living room listening to that, horrified, with everybody else 
 Yep. Yep. And we got caught with our pants down. You know, the government should be actually, you know, they should be encouraging people for like me and you in our in our group to do this because you know we you know there's always something to learn and you know why you know if I don't do it, then another country, somebody from another country, and it's going to be one more thing that wasn't done in this country just because we were suppressed by the government.
 
 [01:47:02] Art Bell:  
-Well, NASA is not the world. As proud as I am of what NASA has done, mostly past history, to to put all our eggs in one basket, NASA's just seems not like it's not American. I mean, in America, you know, we're individualistic, we're rugged. We, right? We're supposed to be able to do what we want to do. Have we made a terrible mistake by wrapping everything around NASA?
+Well, NASA is not the world. As proud as I am of what NASA has done, mostly past history, to put all our eggs in one basket, NASA's just seems not like it's not American. I mean, in America, you know, we're individualistic, we're rugged. We, right? We're supposed to be able to do what we want to do. Have we made a terrible mistake by wrapping everything around NASA?
 
 [01:47:29] Ky Michaelson:  
 Yes, you know, the way I look at it, I mean, they, you know, they developed a tremendous amount of technology and all. There's no doubt about it. But I look at it as this: there's a bunch of guys in NASA that they will not let us play with their toys. They got the toys. They won't let us play with the toys. You know, we pay for the toys, but you know, to them, it's not our toys. You know, that's the way that I look at it. And if I, you know, if a bunch of amateurs can build a rocket, put it in the space, recover it for under under $200,000,
@@ -1617,7 +1617,7 @@ My! And he just broke his leg and some internal injuries that he had. But the am
 He bled to death. I mean, from an external injury, his leg, or from some internal injury.
 
 [01:58:27] Ky Michaelson:  
-No, he was pierced, and his stump was pierced in his liver, and they they stuff some rags in there and tried to stop the bleeding, and they didn't come back. You know, they didn't come back.
+No, he was pierced, and his stump was pierced in his liver, and they stuff some rags in there and tried to stop the bleeding, and they didn't come back. You know, they didn't come back.
 
 [01:58:38] Art Bell:  
 So that's that is what you risk, right? I mean, whether it's with the what seems like a simple motorcycle stunt or just even just a cut or the
@@ -1785,7 +1785,7 @@ The next five years, I believe they'll be on the moon. And I'm just going to tel
 Would they let you put up a satellite? Now there's already a lot of stuff, junk in space. Would they actually let you put up something that would orbit?
 
 [02:06:53] Ky Michaelson:  
-Well, I mean, we have right now on the drawing board to do that, but whether the federal government, what we're going to have to go through to do that, you know, that's something that's an issue that you're going to have to to face. But we're going to try and pull it off. You know, that's not today or tomorrow. That's down the road.
+Well, I mean, we have right now on the drawing board to do that, but whether the federal government, what we're going to have to go through to do that, you know, that's something that's an issue that you're going to have to face. But we're going to try and pull it off. You know, that's not today or tomorrow. That's down the road.
 
 [02:07:09] Art Bell:  
 I mean, obviously they would be concerned that you would collide with some communication satellite or some very expensive something orbiting up there, right?
@@ -2133,7 +2133,7 @@ Something to
 See. It's going to be it's going to happen, and believe me, the civilians are going to be the ones that are
 
 [02:26:41] Art Bell:  
-Going to do it. If our government lets us, I mean, that's a pretty big if. I consider that a big if. I, you know, there's a reason I told you earlier about you know going to the moon, not going back, stopping the manned space program, except for LEO. So I'm not beyond thinking. that maybe we've been warned that we ought not be traversing large amounts of space. I mean, we want to go around the planet for certain reasons. Fine, but it's almost like we've been warned. I don't know if I certainly believe that, but I I kind of halfway believe it. I can't explain why we've quit the way we have.
+Going to do it. If our government lets us, I mean, that's a pretty big if. I consider that a big if. I, you know, there's a reason I told you earlier about you know going to the moon, not going back, stopping the manned space program, except for LEO. So I'm not beyond thinking. that maybe we've been warned that we ought not be traversing large amounts of space. I mean, we want to go around the planet for certain reasons. Fine, but it's almost like we've been warned. I don't know if I certainly believe that, but I kind of halfway believe it. I can't explain why we've quit the way we have.
 
 [02:27:20] Ky Michaelson:  
 I can't either. But you know, from another, you know, I mean, you look at I've gone to you know the space seminars and stuff like that. But the one of the interesting things is, you know, I've seen people they're actually selling tickets for $5,000 to go in space in one year, and I've seen people that are gullible enough to hand that kind of money up, and just it's not. And I'm just going, what are they doing? And you know, I've seen you know women you know that weigh two hundred and fifty pounds. I want to leave this place you know, but you stop and think about it before anybody should ever do it. Sure, going in the space and coming back would be just great. You know, just a heck of a good time. But to live in the space and be in outer space, I think I think you should go to jail for one year and sit in a cell and say, "Is this what I want to do for the rest of my life?" You know, because that's basically what it is. Yeah, I mean, you're not going to be playing no tennis up out there. I mean, you know, who knows? Maybe in a thousand years from now, but when we're someplace else. But you have to you have to look at that. But from a tourist aspect, I mean, it's a very doable thing, and a lot of people who are listening to the show are going to be able to do that in in in the near
@@ -2409,7 +2409,7 @@ From off America. Now, you know, it's all guided stuff.
 Yeah. Well, you know, we're doing this thing now where we've got programs to stop ballistic missiles. They say in flight, and they claim a couple of successes. Now, do you think it's going to be possible to actually stop a full, full-on thrust ballistic missile in flight?
 
 [02:41:54] Ky Michaelson:  
-All I'm going to say is they better spend that Star Wars program or whatever. They better spend a lot of money on it and get really serious about it because I mean we need to protect this nation and the hardworking people of this nation and I mean look at I mean the government got caught with their pants down on the nine eleven thing that's for darn sure and it just goes to show you that we're not as safe as we may think we are you know I don't want to be paranoid or anything like that but that's the realistic part of it and I'll tell you what if some of these other nations they get these nuclear warheads I mean they've got you know hey they've got missiles I'll tell you what I mean you know I don't really like to talk too much about that but you know because I don't want but anyways I I just think that we should be doing as much as we possibly can to protect this great nation.
+All I'm going to say is they better spend that Star Wars program or whatever. They better spend a lot of money on it and get really serious about it because I mean we need to protect this nation and the hardworking people of this nation and I mean look at I mean the government got caught with their pants down on the nine eleven thing that's for darn sure and it just goes to show you that we're not as safe as we may think we are you know I don't want to be paranoid or anything like that but that's the realistic part of it and I'll tell you what if some of these other nations they get these nuclear warheads I mean they've got you know hey they've got missiles I'll tell you what I mean you know I don't really like to talk too much about that but you know because I don't want but anyways I just think that we should be doing as much as we possibly can to protect this great nation.
 
 [02:42:44] Art Bell:  
 Well, my question was, do you think that we can stop a ballistic missile in mid? Again,

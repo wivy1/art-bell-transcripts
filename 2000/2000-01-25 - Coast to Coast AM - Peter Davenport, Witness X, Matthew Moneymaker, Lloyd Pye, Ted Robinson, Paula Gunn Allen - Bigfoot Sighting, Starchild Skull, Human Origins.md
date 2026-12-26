@@ -131,7 +131,7 @@ Yes.
 All right. I sure know about the desert. Anyway, so you open your door, and and you go out to get some wood, and what do you see?
 
 [00:09:38] Witness X:  
-Well, I I was going to get my wood underneath of from a fir tree. I had some wood stacked there because the fir tree kept it from getting wet. It was real wet snow coming down at the time, and I have two doors, and and I walked out my doors, and I stepped off my sidewalk to turn to go towards my tree to get wood, and right there underneath the tree on the other side of my wood pile was what looked to me like a Bigfoot.
+Well, I was going to get my wood underneath of from a fir tree. I had some wood stacked there because the fir tree kept it from getting wet. It was real wet snow coming down at the time, and I have two doors, and and I walked out my doors, and I stepped off my sidewalk to turn to go towards my tree to get wood, and right there underneath the tree on the other side of my wood pile was what looked to me like a Bigfoot.
 
 [00:10:12] Art Bell:  
 Doing what? Standing?
@@ -188,7 +188,7 @@ All right. Human features, a hair. He he
 Looked he looked felt like a big ape, you know.
 
 [00:11:22] Witness X:  
-His hair was probably three to four inches long. It was a beautiful, beautiful hair. It was grayish brown color. I I haven't seen that color on a another animal, you know, in the wild. I just.
+His hair was probably three to four inches long. It was a beautiful, beautiful hair. It was grayish brown color. I haven't seen that color on a another animal, you know, in the wild. I just.
 
 [00:11:40] Art Bell:  
 Ah, right. Is was it exactly like an ape that we would see in the zoo, or were there differences?
@@ -200,7 +200,7 @@ The hair was longer. Huh. Probably he was a little more filled out than an ape. 
 Face like an ape.
 
 [00:12:06] Witness X:  
-I I didn't get a good look at his face.
+I didn't get a good look at his face.
 
 [00:12:10] Art Bell:  
 Yeah, I hear you.
@@ -332,7 +332,7 @@ Well, I sure wouldn't want to have shot it. The only way I would have done that 
 All right, that makes sense.
 
 [00:18:36] Witness X:  
-And when I when I went back in, I I have a little handgun, and and I'll tell you, it felt real darn small. I wanted to go get a bigger weapon, but I was afraid to walk past my dining room window.
+And when I when I went back in, I have a little handgun, and and I'll tell you, it felt real darn small. I wanted to go get a bigger weapon, but I was afraid to walk past my dining room window.
 
 [00:18:55] Art Bell:  
 Yeah, you know, unless you get it just right, small caliber weapons would make something that big angry.
@@ -356,7 +356,7 @@ Oh yeah, it was right there beside me.
 I was just waiting for something to crash through the door or the window, you know.
 
 [00:19:25] Art Bell:  
-Yeah. Well, see, you did. I hate to say it, but exactly what I would have done. I would have panicked. I would not have confronted the animal. I might have thought about a camera, but I'm not so sure that I'd have had the guts to, you know, to to do it. So you really did exactly what I would have done. I want to thank you for coming out in the middle of the night in the cold to tell this story. When I know you really didn't want to tell it at all in the first place anyway, did you?
+Yeah. Well, see, you did. I hate to say it, but exactly what I would have done. I would have panicked. I would not have confronted the animal. I might have thought about a camera, but I'm not so sure that I'd have had the guts to, you know, to do it. So you really did exactly what I would have done. I want to thank you for coming out in the middle of the night in the cold to tell this story. When I know you really didn't want to tell it at all in the first place anyway, did you?
 
 [00:19:53] Witness X:  
 No, Art, I really didn't. I'm not going to be bragging about this to my friends and stuff. That's for sure.
@@ -500,7 +500,7 @@ Nor are they looking for mammals.
 Exactly. They're not. I mean, they've got better things to do. I mean, at least in their opinion, national security. In their opinion, do that. And they, you know, and that's just with the satellites. But then you say you have the helicopters and all those things. You know, the systems that are on helicopters that could be employed are you know hundred thousand dollar you know FLIR systems that you know are typically found either in military choppers, or police helicopters, and occasionally a news chopper across the country. But you know, it'd be a hard sell trying to convince a police agency to use their very expensive helicopters to go out looking for a Bigfoot.
 
 [00:34:01] Art Bell:  
-I mean, I would try. Let me give you an example. For example, in in Alaska, I was invited by the National Guard there to go for a ride in Black Hawk. And in the Black Hawk, they've got a heat signature kind of radar. It's the damnedest thing you ever saw. It can look down on an area, and if there is a heat signature above ambient temperature, it will produce an actual picture of what it is: human. It doesn't matter airplane, whatever would, you know, it kind of paints a picture based on the temperature differential. They have that ability in Black Hawk because I sat there and played with it. I know.
+I mean, I would try. Let me give you an example. For example, in Alaska, I was invited by the National Guard there to go for a ride in Black Hawk. And in the Black Hawk, they've got a heat signature kind of radar. It's the damnedest thing you ever saw. It can look down on an area, and if there is a heat signature above ambient temperature, it will produce an actual picture of what it is: human. It doesn't matter airplane, whatever would, you know, it kind of paints a picture based on the temperature differential. They have that ability in Black Hawk because I sat there and played with it. I know.
 
 [00:34:41] Matthew Moneymaker:  
 Wow.
@@ -674,7 +674,7 @@ Well, the skull had been given to them by a gentleman who had received it from t
 Right.
 
 [00:53:56] Lloyd Pye:  
-They took her there to to visit. The first thing they tell her when she hits the ground, is do not go into the caves and the mine tunnels in this area. That's taboo. We don't go there.
+They took her there to visit. The first thing they tell her when she hits the ground, is do not go into the caves and the mine tunnels in this area. That's taboo. We don't go there.
 
 [00:54:05] Art Bell:  
 How old was she?
@@ -737,7 +737,7 @@ So anyway, she she peels the dirt. She gathers her courage and she peels the dir
 So she got all, not just the skull,
 
 [00:56:21] Lloyd Pye:  
-But all the bones, put them in the basket. But she knew she had done something terribly wrong. But she felt compelled to to keep them. So she hid them behind a tree near the near the home where she was staying, in the hopes that she'd figure out a way of what to do after she could get up the nerve to talk to somebody about it. A couple days later, a torrential rainstorm came and and just drowned everything. And a couple days later, she went back to see if anything was left, and nothing was. Everything had been washed away. She went down where the rain, the gully would have gone, and everything washed away.
+But all the bones, put them in the basket. But she knew she had done something terribly wrong. But she felt compelled to keep them. So she hid them behind a tree near the near the home where she was staying, in the hopes that she'd figure out a way of what to do after she could get up the nerve to talk to somebody about it. A couple days later, a torrential rainstorm came and and just drowned everything. And a couple days later, she went back to see if anything was left, and nothing was. Everything had been washed away. She went down where the rain, the gully would have gone, and everything washed away.
 
 [00:56:56] Art Bell:  
 You mean all the bones were washed away?
@@ -1034,7 +1034,7 @@ I took it to a number of anthropologists in different aspects of cranial physiol
 I don't know. I don't know what all that is.
 
 [01:12:45] Lloyd Pye:  
-I know it's these are all genetic disorders, and I I wasn't hearing the same thing from anybody, but I was hearing great assurance from everybody that their opinion was correct. And so for the first few weeks until I could get, I was out on a road trip at that time that I got it. So until I got back to New Orleans, I was my my belief that it was unusual had been pretty battered. They were all telling me now there's nothing unusual about this. We see these all the time. Until I went into medical libraries myself and began to look it up for myself, and I found out it wasn't true. They were not telling me the truth. Either they were misleading me, or they were remembering wrong, or or whatever was the case. There was nothing like that in the books that I could find anywhere, having to do with deformity, and there are certain rules of deformity, and this thing broke all the rules. So it didn't strike me anymore that they really knew what they were talking about. That I had something here that was indeed highly unusual and had never been seen before in terms of a standard genetic type of deformity. It really didn't have a name. So that had that there are two kinds of deformities. There's genetic and there's congenital. A congenital deformity is a one-time sperm-egg misconnect. Something goes wrong. Some kind of tragic developmental mistake. And in those cases, they almost never survive when they're extensive. You can you can survive one thing going wrong with your head, possibly two things, three things, you're pretty much out of the money. This thing, all every area of it, all eight major areas, all parts of it, nothing is the same as it would be on a human. So, and yet it lived. It shouldn't have lived. It shouldn't have been kept around in those kinds of societies that long ago when something came out really badly misformed or misshapen. There was no stigma. If
+I know it's these are all genetic disorders, and I wasn't hearing the same thing from anybody, but I was hearing great assurance from everybody that their opinion was correct. And so for the first few weeks until I could get, I was out on a road trip at that time that I got it. So until I got back to New Orleans, I was my my belief that it was unusual had been pretty battered. They were all telling me now there's nothing unusual about this. We see these all the time. Until I went into medical libraries myself and began to look it up for myself, and I found out it wasn't true. They were not telling me the truth. Either they were misleading me, or they were remembering wrong, or or whatever was the case. There was nothing like that in the books that I could find anywhere, having to do with deformity, and there are certain rules of deformity, and this thing broke all the rules. So it didn't strike me anymore that they really knew what they were talking about. That I had something here that was indeed highly unusual and had never been seen before in terms of a standard genetic type of deformity. It really didn't have a name. So that had that there are two kinds of deformities. There's genetic and there's congenital. A congenital deformity is a one-time sperm-egg misconnect. Something goes wrong. Some kind of tragic developmental mistake. And in those cases, they almost never survive when they're extensive. You can you can survive one thing going wrong with your head, possibly two things, three things, you're pretty much out of the money. This thing, all every area of it, all eight major areas, all parts of it, nothing is the same as it would be on a human. So, and yet it lived. It shouldn't have lived. It shouldn't have been kept around in those kinds of societies that long ago when something came out really badly misformed or misshapen. There was no stigma. If
 
 [01:14:44] Art Bell:  
 You were to relate this thing to human ages, was there a way that the experts could tell you what the probable age of this? Ah,
@@ -1052,7 +1052,7 @@ We figured it at about five years old to six years old. Five
 Or
 
 [01:15:01] Lloyd Pye:  
-The teeth, the baby teeth, and because the suturing of the head was very good and very complete, so we know that it was well past the age of three, and it it just had the look of a five-year-old. Although, admittedly, to to those that would look at it, the area between the left rear parietal and the left rear occipital bone, this is the left side of the rear of the head, it has something called islands in there. These are various little pieces of bone that fill in when an area grows a little too quickly on one side or the other. Yes, and these were fairly extensive. They are very extensive, and so people would look at that and say, this looks like it's been around for a little longer than perhaps five or six years, but the teeth always held everybody's estimate in the five to six year range. So we're still holding with that Starchild.
+The teeth, the baby teeth, and because the suturing of the head was very good and very complete, so we know that it was well past the age of three, and it it just had the look of a five-year-old. Although, admittedly, to those that would look at it, the area between the left rear parietal and the left rear occipital bone, this is the left side of the rear of the head, it has something called islands in there. These are various little pieces of bone that fill in when an area grows a little too quickly on one side or the other. Yes, and these were fairly extensive. They are very extensive, and so people would look at that and say, this looks like it's been around for a little longer than perhaps five or six years, but the teeth always held everybody's estimate in the five to six year range. So we're still holding with that Starchild.
 
 [01:15:56] Art Bell:  
 Okay. Next thing is you would obviously attempt to do some sort of genetic testing,
@@ -1070,7 +1070,7 @@ There there was indeed, but it was not to the degree that we had hoped for. We t
 So how much money do you need to do that?
 
 [01:17:10] Lloyd Pye:  
-Well, to do the diagnostic, it would be in the range of twenty thousand dollars, probably to to do it right and to do it at the kind of lab level that we would need
+Well, to do the diagnostic, it would be in the range of twenty thousand dollars, probably to do it right and to do it at the kind of lab level that we would need
 
 [01:17:18] Art Bell:  
 Twenty grand,
@@ -1235,7 +1235,7 @@ Yeah, we've got really good good photographs. What you can see of the face is ve
 We have to add that part of the face is missing.
 
 [01:36:00] Art Bell:  
-Yeah, although in in profile you can see the face, and it's an odd one indeed.
+Yeah, although in profile you can see the face, and it's an odd one indeed.
 
 [01:36:06] Ted Robinson:  
 It is, and and there's so many things about it that you know. You asked me about human deformities, genetic defects, that sort of thing. I mean, obviously in plastic surgery we see many children who are born with chromosomal abnormalities, hydrocephalus, what is called craniosynostosis, where the suture lines between the different bones fuse prematurely, causing a very odd shape to the skull. And we know for a fact that none of these conditions fit this particular skull. You know, people have said, well, if it's got a large brain must be hydrocephalus because what happens with hydrocephalus is the cerebrospinal fluid is produced in the ventricles in the central portion of the brain and can't get out so it just expands like a balloon and does produce a very large skull but in the process of doing that it erodes the inner table of the skull and we've had now confirmation from no fewer than four radiologists who have seen the CT scans and who have confirmed that there is no erosion of the internal table or the inner table so we've definitely ruled out hydrocephalus as an explanation and in terms of cranial synostosis all of the sutures in this particular skull, are open and growing.
@@ -1268,7 +1268,7 @@ Not an explanation for the deformity.
 How many points of difference when viewing the skull or the photographs are there, and does it cause you to say this is not or was not a human skull, or do you lean in that direction? How strongly do you feel about?
 
 [01:38:15] Ted Robinson:  
-Well, there are two possibilities here. I I don't want to speculate, although I, you know, off the cuff may have my own ideas. The orbits, if you can see them on the on the photograph, are very shallow compared to a human. The optic nerve comes through very low, about halfway down the nose, which is very different from human.
+Well, there are two possibilities here. I don't want to speculate, although I, you know, off the cuff may have my own ideas. The orbits, if you can see them on the on the photograph, are very shallow compared to a human. The optic nerve comes through very low, about halfway down the nose, which is very different from human.
 
 [01:38:45] Art Bell:  
 Boy, it sure is.
@@ -1280,7 +1280,7 @@ The if you look at the skull from the top, and I don't know if you can do that, 
 I didn't know that.
 
 [01:39:34] Ted Robinson:  
-Yeah, they think that this may be why he was so intelligent when it came to mathematics and spatial concepts. And this particular skull, even though it is apparently the skull of a five-year-old, had huge temporal bossing. It's also very unusually short from front to back. One of the most striking things is the flattening. Now, this is not cradle boarding. There is flattening at an angle, which runs down from the top of the skull towards the foramen magnum, which is where the spinal cord comes through. And it it practically, it's interesting. I I belong to a surgical journal club, and I there was a neurosurgeon giving a talk one night, so I just thought I'd throw a little bit of a curveball at him, and I took the CT scans with me, and he was struck by how unusual the CT scans were. And I said to him, Andrew, I said, you know, is there room in this skull for a cerebellum? And he agreed that there didn't appear to be it. I mean, it would seem that this brain must have been wired very differently from a human brain.
+Yeah, they think that this may be why he was so intelligent when it came to mathematics and spatial concepts. And this particular skull, even though it is apparently the skull of a five-year-old, had huge temporal bossing. It's also very unusually short from front to back. One of the most striking things is the flattening. Now, this is not cradle boarding. There is flattening at an angle, which runs down from the top of the skull towards the foramen magnum, which is where the spinal cord comes through. And it it practically, it's interesting. I belong to a surgical journal club, and I there was a neurosurgeon giving a talk one night, so I just thought I'd throw a little bit of a curveball at him, and I took the CT scans with me, and he was struck by how unusual the CT scans were. And I said to him, Andrew, I said, you know, is there room in this skull for a cerebellum? And he agreed that there didn't appear to be it. I mean, it would seem that this brain must have been wired very differently from a human brain.
 
 [01:40:56] Art Bell:  
 Wow, that that sounds like a lot to me. So there are many, many points.
@@ -1469,7 +1469,7 @@ From New Mexico, and then I'm a writer and scholar, and so on. And then one of t
 What are those?
 
 [01:58:30] Paula Gunn Allen:  
-Well, there's a woman or two women, frequently sisters, and they are laying around one night and they're looking up at the stars, and they go, "Ooh, you know those are really handsome men." And then they'll choose one will choose one because she thinks he's cute, and the other one will choose another, and then they'll go to sleep, and then they'll wake up, and the stars that they chose are now standing there, and they're in the form of human men, and so they'll go off with them. Then they usually are up in the sky somewhere, and then they, the woman or she and her sister, depending, one of them has a baby, and then that's okay. There's not a lot of details, so they don't tell you about the conveyance they're in or anything like that, but it's some kind of boat, and it's way up in in the sky somewhere.
+Well, there's a woman or two women, frequently sisters, and they are laying around one night and they're looking up at the stars, and they go, "Ooh, you know those are really handsome men." And then they'll choose one will choose one because she thinks he's cute, and the other one will choose another, and then they'll go to sleep, and then they'll wake up, and the stars that they chose are now standing there, and they're in the form of human men, and so they'll go off with them. Then they usually are up in the sky somewhere, and then they, the woman or she and her sister, depending, one of them has a baby, and then that's okay. There's not a lot of details, so they don't tell you about the conveyance they're in or anything like that, but it's some kind of boat, and it's way up in the sky somewhere.
 
 [01:59:19] Art Bell:  
 Well, you know, this almost sounds like the teenage girl's vision of the charming prince,
@@ -1745,7 +1745,7 @@ Oh sure.
 That was like seeing. I mean, that was like seeing reality, wasn't it? It could be something like that. The thing is, we don't have any idea what that much brain power, more than we have, could enable us to do. But physics gives us a pretty good hit, and you have some great people on your show. That if you put together some of what they're saying with this skull and what Lloyd and the surgeon is saying, you begin.
 
 [02:21:17] Art Bell:  
-Certainly not impossible. Yeah, I I had Michio Kaku, Dr. Kaku, just last week, and he's a big advocate of string theory, and as a matter of fact, co-author of the string theory. And
+Certainly not impossible. Yeah, I had Michio Kaku, Dr. Kaku, just last week, and he's a big advocate of string theory, and as a matter of fact, co-author of the string theory. And
 
 [02:21:28] Paula Gunn Allen:  
 That's it. You're following me?
@@ -2149,7 +2149,7 @@ Their lives slow down from our perspective? Yes,
 Exactly.
 
 [02:47:50] Art Bell:  
-In in literal time, their lives do not slow down, but you know they would go out and come back, and they would we would be very old or dead, and they would still appear not to have aged.
+In literal time, their lives do not slow down, but you know they would go out and come back, and they would we would be very old or dead, and they would still appear not to have aged.
 
 [02:48:01] Caller 3 (Steve):  
 Yes, right.
@@ -2185,7 +2185,7 @@ That's right.
 And the fact is, 900 years ago, the average height was about five feet tall, as a lot of the the 13th, 14th century armor and clothing would reflect. And so, evolutionary changes can happen very rapidly with regard to changes in diet and environmental changes. I'm not saying this to refute the possibility that this skull is of some alien origin.
 
 [02:50:18] Art Bell:  
-No, no, no. I I understand what you're saying, and I I think it is true that as recently as 900 years ago, the average height was less.
+No, no, no. I understand what you're saying, and I think it is true that as recently as 900 years ago, the average height was less.
 
 [02:50:26] Caller 4:  
 Yeah, and also it was mentioned that the Neanderthal brain was the same as ours. In fact, they were larger than ours by quite a bit, by maybe 10. So just just a note

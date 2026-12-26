@@ -31,7 +31,7 @@ Let me tell you about just one more item, and that is an alleged standoff going 
 [00:20:35] Art Bell:  
 Hi, everybody. All right, I've got some news for you. Ready to turn this loose now? Talked to Richard Hoagland earlier today. He had a four-hour, I say again, four-hour meeting with Sarah McClendon. He's going back to the press club at her invitation this coming Wednesday, where he will meet with a group of reporters for an extended period of time, presenting all the evidence, but that's not it. I am now prepared to do what I promised you I would do. The photographs Richard Hoagland promised, including the Russian photographs that were not presented at the news conference, are as of this moment, according to my webmaster Keith, now up on my web page. Now, what I'm afraid of is it's going to go into absolute utter gridlock the moment I say this. But I guess that's all we can do. So, the photographs that were promised by Richard Hoagland are now on my web page. Now, how do you get to that? You go. My web page is easy to get to if you have a web browser of some sort. Just put in the name Art Bell, A R T B E L L. It'll get you there. If you must put in the entire address, put in `www.artbell.com`. Actually, you're supposed to put in the HTTP colon forward slash forward slash `www.artbell.com`. But the promised photographs are there as of about five minutes ago. They were dispensed by Richard Hoagland and have been uploaded by my webmaster, and they should be there for your downloading pleasure. Now, I have not yet seen them, so you will see them before I do. They were actually uploaded to the web page during the period of time that I sat here talking to you in the first half hour. So there you go. 
 
-And also, I want to thank the people that provided the IRC chat channel. I got a fax. It was a bit of anarchy that went up there. That's the nature of IRC. But I do want to thank them, and they did a hell of a lot of work trying to get the log of the press conference up, which they did. I might add, no other medium is able to provide the kind of live interactive forum that IRC does, and so it is it is good. It was clogged up with some people making uncalled for remarks, but that's always the case with IRC. In the meantime, ladies and gentlemen, IRC has been a big help to us. I want to thank all of those involved, and particularly Buzz up there. He calls himself Buzz, the Radio Spy. Thanks, Buzz. I appreciate all the help you gave, and as a result of that and all that went on, there will now be more from Richard Hoagland. Sarah McClendon has embraced him, and she is sort of the, I guess Sarah is the, the queen of the the news corps. Would that be fair? and so back to the press club he goes. In the meantime, the photographs you wanted are now on my web page, so go get them. `www.artbell.com`, and let me know what you think, including the Russian photographs that did not get presented at the press conference because of time. 
+And also, I want to thank the people that provided the IRC chat channel. I got a fax. It was a bit of anarchy that went up there. That's the nature of IRC. But I do want to thank them, and they did a hell of a lot of work trying to get the log of the press conference up, which they did. I might add, no other medium is able to provide the kind of live interactive forum that IRC does, and so it is it is good. It was clogged up with some people making uncalled for remarks, but that's always the case with IRC. In the meantime, ladies and gentlemen, IRC has been a big help to us. I want to thank all of those involved, and particularly Buzz up there. He calls himself Buzz, the Radio Spy. Thanks, Buzz. I appreciate all the help you gave, and as a result of that and all that went on, there will now be more from Richard Hoagland. Sarah McClendon has embraced him, and she is sort of the, I guess Sarah is the queen of the news corps. Would that be fair? and so back to the press club he goes. In the meantime, the photographs you wanted are now on my web page, so go get them. `www.artbell.com`, and let me know what you think, including the Russian photographs that did not get presented at the press conference because of time. 
 
 East of the Rockies, you are on the air. Good good morning. No, you're not. Let's instead go west of the Rockies. You're on the air. Hello.
 
@@ -72,7 +72,7 @@ Oh, good. I'm going to give you my reason why I think same-sex marriages should 
 Okay. If you were the state of Hawaii representing the state of Hawaii, and you were going to go in front of the Supreme Court there, what would you say?
 
 [00:27:32] Caller 2:  
-Well, they seem to be pretty liberal, and I would give them a a very crucial biblical answer, and I would not bat one eye of what they thought. I believe that without that, it is a religious ceremony. It was never created by man. I would go into the detail of how that the man is supposed to leave his parents.
+Well, they seem to be pretty liberal, and I would give them a very crucial biblical answer, and I would not bat one eye of what they thought. I believe that without that, it is a religious ceremony. It was never created by man. I would go into the detail of how that the man is supposed to leave his parents.
 
 [00:28:03] Art Bell:  
 May I ask you stop? Stop for a second. You say it is a religious ceremony.
@@ -189,7 +189,7 @@ Oh, that could easily be.
 He knows he can't get it this year, and I think he'll wind up backing Dole to remain a good Republican, hoping to get the Republican nomination in 2000, assuming Dole doesn't get elected this year.
 
 [00:35:24] Art Bell:  
-Well, there's lots of ways that things can develop. One is Buchanan makes a speech at the convention, but ends up backing Bob Dole, remaining in the party. Or he can leave the party, diminishing Bob Dole's chances of ever getting into the White House, taking probably about 15%, I would guess, with him, and that that would just kill Dole. The other is that Ralph Nader will run in California, well, nationally, but in California, taking California away from Clinton, giving it to Dole, and I think that if Ross Perot runs, he will take equally, but only in the single digits from both candidates. So, the the real unknowns are Buchanan, and and our friend the consumer advocate Ralph Nader.
+Well, there's lots of ways that things can develop. One is Buchanan makes a speech at the convention, but ends up backing Bob Dole, remaining in the party. Or he can leave the party, diminishing Bob Dole's chances of ever getting into the White House, taking probably about 15%, I would guess, with him, and that that would just kill Dole. The other is that Ralph Nader will run in California, well, nationally, but in California, taking California away from Clinton, giving it to Dole, and I think that if Ross Perot runs, he will take equally, but only in the single digits from both candidates. So, the real unknowns are Buchanan, and and our friend the consumer advocate Ralph Nader.
 
 [00:36:21] Caller 4 (Edward):  
 I'll be surprised if Nader shows up very much at all. I mean, that's a personal opinion, but
@@ -259,7 +259,7 @@ Good morning, everybody. I'm Art Bell, back from cat scratch fever. For those of
 [00:41:38] Art Bell:  
 That's closest I can come to the sound it makes. And I'm going to try and make friends with it slowly but surely. And I'll probably get torn up again. But you know, I've got so many so many pills and so many drugs in my body now that what can it do? We're talking.
 
-We're talking about a number of things. Number one, I want you to know once again, with regard to Richard C. Hoagland, two developments, maybe more. He had a four-hour meeting with Sarah McClendon, the Deaness Duchess, I guess, of the the press corps, and he's going back to the press club Wednesday, and there's a big meeting set up, and he will do an entire presentation. Moreover, the photographs promised went up about 30 minutes ago on my web page, including the Russian photograph. People said, " Well, he doesn't have it." Yes, he does, and now we have it, and it's up on the web page. If you want to see it, that is `www.artbell.com`. and we will also endeavor to get these photographs for our newsletter. We'll see what can be done. So there's a very great deal going on about all that. AP stories, Washington Post wrote a story blasting him, and in the same story on a separate subject, blasted Sarah McClendon. She told him he should wear it as a badge of honor. We'll see where all of this goes. At any rate, the promised photographs are up there now. So go get them, and then let me know what you think. Obviously, I have not seen them yet. They went on the web page at about 11:30, and so I would not have seen them yet. Obviously, I'm on the air. 
+We're talking about a number of things. Number one, I want you to know once again, with regard to Richard C. Hoagland, two developments, maybe more. He had a four-hour meeting with Sarah McClendon, the Deaness Duchess, I guess, of the press corps, and he's going back to the press club Wednesday, and there's a big meeting set up, and he will do an entire presentation. Moreover, the photographs promised went up about 30 minutes ago on my web page, including the Russian photograph. People said, " Well, he doesn't have it." Yes, he does, and now we have it, and it's up on the web page. If you want to see it, that is `www.artbell.com`. and we will also endeavor to get these photographs for our newsletter. We'll see what can be done. So there's a very great deal going on about all that. AP stories, Washington Post wrote a story blasting him, and in the same story on a separate subject, blasted Sarah McClendon. She told him he should wear it as a badge of honor. We'll see where all of this goes. At any rate, the promised photographs are up there now. So go get them, and then let me know what you think. Obviously, I have not seen them yet. They went on the web page at about 11:30, and so I would not have seen them yet. Obviously, I'm on the air. 
 
 We're talking about what's going on in Montana, there have been there's been an arrest of two of the so-called Freemen in Montana. The USA Radio Network reports that indeed there is now a standoff underway at a farmhouse, a Montana farmhouse. And any input anybody's got on what's going on would be appreciated. Whether this is going to turn into some sort of tragic incident or not, at this hour we don't know. But the FBI apparently is surrounding the place. There may be some special forces as well involved. They will neither confirm nor deny that. And we hardly know what's going on. But that's all I know. Two arrested, without incident, and apparently friends and compatriots of these two now holding off the feds, and we'll see what happens. 
 
@@ -312,7 +312,7 @@ Well,
 Barrel through that mess. You probably didn't see them.
 
 [00:49:03] Art Bell:  
-Well, I try and go through every fax I get. What was the the gist of it?
+Well, I try and go through every fax I get. What was the gist of it?
 
 [00:49:08] Caller 6 (Denise):  
 Ah, there was a lot of that machine gibberish on the top. It was from a researcher in Colorado and one in England.
@@ -572,7 +572,7 @@ Hi, Art Bell.
 Hello.
 
 [01:04:00] Caller 10 (Mike):  
-This is Mike over in Lynnwood, Washington, and I've been listening to you off and on for the past couple of years due to my schedule. But the Richard C. Hoagland, there were some interesting topics, and we got on the subject of ruins, or you did, I should state, and so forth. But my question is the the chaoticness, what it would bring to the people here. What if their beliefs were on oh on the well they are they're on the spirit side but what if the Bible tells us straight out about how God created us and in while His words are let us make man in our image so He's referring more to one
+This is Mike over in Lynnwood, Washington, and I've been listening to you off and on for the past couple of years due to my schedule. But the Richard C. Hoagland, there were some interesting topics, and we got on the subject of ruins, or you did, I should state, and so forth. But my question is the chaoticness, what it would bring to the people here. What if their beliefs were on oh on the well they are they're on the spirit side but what if the Bible tells us straight out about how God created us and in while His words are let us make man in our image so He's referring more to one
 
 [01:04:50] Art Bell:  
 I don't think there was the plural
@@ -949,7 +949,7 @@ I believe you should let that up, leave that up to them. I really do.
 I think Milton.
 
 [01:24:15] Caller 15 (Ryan):  
-Freedom is not about safety. Freedom is about choices, and living with the ramifications, and the the punishments and of your choices.
+Freedom is not about safety. Freedom is about choices, and living with the ramifications, and the punishments and of your choices.
 
 [01:24:29] Art Bell:  
 So a brother and sister should be allowed to get married.
@@ -1056,7 +1056,7 @@ Yeah, but who's? Wait a minute now. Now
 You're thinking morally, and I'm headed there. I'm just saying that you, it would be we would consider it sick. All of us, we would look at it and we'd go, "Oh, that's awful," because we have a genetic outlook. Now we're not in their shoes. We don't know, and the truth is, it's none of our business. All
 
 [01:27:03] Art Bell:  
-Right. So in other words, you're so in other words, hold it. In other words, and you're saying, despite the genetic problems or the the possibility of a malformation or whatever, they should be allowed to do that. In other words, yes, a brother and sister ought to be able to get married if they want to.
+Right. So in other words, you're so in other words, hold it. In other words, and you're saying, despite the genetic problems or the possibility of a malformation or whatever, they should be allowed to do that. In other words, yes, a brother and sister ought to be able to get married if they want to.
 
 [01:27:18] Caller 17 (Anson):  
 Well, in a perfect world, yeah. As long as we could all say, you know, they need help or whatever, we could say to make us feel better to realize that it doesn't hurt us. Maybe it hurts them, but it's not any of our business what they do to themselves. As long as we're happy and just kind of love each other, don't try to
@@ -1675,7 +1675,7 @@ Well, we've been there, done that. A lot of waste of money. The attorneys won. T
 Well. Yes, but you must have certain visitation rights.
 
 [01:53:16] Caller 20 (Scott):  
-On paper, I do. The thing is, the you know the the boy is is registered as being from the state of Washington, and this is where this thing was handled. They're living in Ohio under a different set of rules, and it's like
+On paper, I do. The thing is, the you know the boy is is registered as being from the state of Washington, and this is where this thing was handled. They're living in Ohio under a different set of rules, and it's like
 
 [01:53:32] Art Bell:  
 You got
@@ -1786,7 +1786,7 @@ Bakersfield. My name is Rafael.
 KZR. All right.
 
 [02:00:39] Caller 22 (Rafael):  
-Yep. The thing is that never, never, none of the people that discussed about the the effects. I mean, for instance, if in a couple of homosexuals, if one dies, the other one gets nothing, no rights. Or if one goes to the hospital, the other one doesn't have any right to visit, things like that. They never touch that. They only went for the thing about God or things like that. To start with, marriage is not a religious thing. Marriage has been with men forever. Communists to get married, Chinese to get married, and they're not Christian. Well,
+Yep. The thing is that never, never, none of the people that discussed about the effects. I mean, for instance, if in a couple of homosexuals, if one dies, the other one gets nothing, no rights. Or if one goes to the hospital, the other one doesn't have any right to visit, things like that. They never touch that. They only went for the thing about God or things like that. To start with, marriage is not a religious thing. Marriage has been with men forever. Communists to get married, Chinese to get married, and they're not Christian. Well,
 
 [02:01:24] Art Bell:  
 What about the fax that I just had that said a lot of primitive, relatively primitive, pre-technological cultures have been discovered that have extended families, multiple people involved in what appears to be a marriage, and their family values are fine.
@@ -1945,7 +1945,7 @@ Oh
 No,
 
 [02:06:02] Art Bell:  
-No, no! Take for example. I disagree. Take for example the guy who called whose mate died. Okay. All right. The the legal entanglements for them were horrible. Horrible, and the the help that would be given to a normal couple would not come because they are not married. And then if once the the partner died, the legal ramifications are horrible.
+No, no! Take for example. I disagree. Take for example the guy who called whose mate died. Okay. All right. The legal entanglements for them were horrible. Horrible, and the help that would be given to a normal couple would not come because they are not married. And then if once the partner died, the legal ramifications are horrible.
 
 [02:06:29] Caller 23 (Mitch):  
 I understand that.
@@ -2240,7 +2240,7 @@ Intellectually, legally,
 Yes.
 
 [02:19:06] Art Bell:  
-There are arguments I think that favor it, and the only argument that opposes it really is the Christian argument, the the argument laid down in the Bible.
+There are arguments I think that favor it, and the only argument that opposes it really is the Christian argument, the argument laid down in the Bible.
 
 [02:19:17] Caller 27 (Chuck):  
 Yeah, that thou shalt not spill thy seed, and et cetera, ad Nauseum.
@@ -2397,7 +2397,7 @@ In what way would such a relationship be different than a heterosexual relations
 Well, that's that's actually that's their choice if they don't want to do that. Usually, you will find as they get older, the energy, let's say that the woman is dealing with being, you know, she is her body and her mind are geared for bearing children. That usually takes a toll on them. Now, some people don't, you know, do it and they manage, but it's tough on them. It is tough. And
 
 [02:26:56] Art Bell:  
-Well, I say again, though, in what in what in what measurable way is a heterosexual relationship, other than than than moral or biblically, which decides not to have offspring, how does that differ from the the homosexual relationship where there is not going to be offspring?
+Well, I say again, though, in what in what in what measurable way is a heterosexual relationship, other than than than moral or biblically, which decides not to have offspring, how does that differ from the homosexual relationship where there is not going to be offspring?
 
 [02:27:15] Caller 29 (Mike):  
 Well, okay, if you're not going to pass on on on children, it would differ in this manner. Usually, and and and okay, let me let me back up two things. Usually, when a let's say a person comes into the office, what this this will tie in. Usually, a counselor who's been trained, you know, to spot certain things, usually finds that a homosexual, either male or female, their first tip off is not sexual preference, but emotional immaturity. Now, if someone is mature enough to relate to someone of the other sex, you know, and be able to enjoy that, and maybe not bear children, maybe they don't, for some reason, they've decided not to do that.

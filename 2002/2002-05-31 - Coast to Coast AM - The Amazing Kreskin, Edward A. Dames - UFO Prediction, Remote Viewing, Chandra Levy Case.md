@@ -74,7 +74,7 @@ Well, they can meet meet here. I'm not going to give out the location or the tim
 Okay. Do you stick by your original prediction regarding the magnitude of the event? The biggest UFO sightings ever.
 
 [00:06:18] The Amazing Kreskin:  
-The biggest or the the near biggest, and yes, and the amount, the the the amount again. And I, I please no more astronomers calling me. I understand. No, no. I'm not talking about shooting stars, Art. I'm not talking about shooting stars. I'm talking about three or four, most four. That's all. No more. No more craft.
+The biggest or the near biggest, and yes, and the amount, the the the amount again. And I, I please no more astronomers calling me. I understand. No, no. I'm not talking about shooting stars, Art. I'm not talking about shooting stars. I'm talking about three or four, most four. That's all. No more. No more craft.
 
 Correct.
 
@@ -103,9 +103,9 @@ Well, to name the day and the time, Kreskin. I got to say that takes amazing coj
 Take care, and Godspeed. Talk in a few days.
 
 [00:07:09] Art Bell:  
-All right, all right. Take care. Amazing cojones indeed. So there's going to be a a meeting, and then there's going to be, I guess, a gathering. Wow. That's kind of interesting. You got to admit, it takes cojones to nail it right down.
+All right, all right. Take care. Amazing cojones indeed. So there's going to be a meeting, and then there's going to be, I guess, a gathering. Wow. That's kind of interesting. You got to admit, it takes cojones to nail it right down.
 
-Well, the news is filled with all kinds of terrible things. Big collapse at a park in Pittsburgh. Twenty to fifty injured, one dead on a ride called the Whip. I've had one really bad experience at a a park. Nothing like that. Not a you know collapse. Oh my god. But that's you know that's I I think you all would agree. Isn't that what goes through your mind? I don't care when you know what ride you're getting on, and a lot of them are really scary. I mean, like you go right out over the edge. It feels like you're tipping over. All kinds of things. So you know the the thought of a collapse has always been in my mind. Just like when you get on an airplane, there's always at least a second or two whether you wonder whether your plane is going to get to the other place going safely, right? Just human nature. These things occur to you. I wonder if I'm going to get to see. I bet this thing is going to occur during my show. I'll bet you. He said late. He said at night. The odds are now going up incredibly that it's going to occur right during my show. Now, what will I do? Let's see. Will I have warning? Yes. Perhaps a fast blast. Will these objects be here long? I don't know.
+Well, the news is filled with all kinds of terrible things. Big collapse at a park in Pittsburgh. Twenty to fifty injured, one dead on a ride called the Whip. I've had one really bad experience at a a park. Nothing like that. Not a you know collapse. Oh my god. But that's you know that's I I think you all would agree. Isn't that what goes through your mind? I don't care when you know what ride you're getting on, and a lot of them are really scary. I mean, like you go right out over the edge. It feels like you're tipping over. All kinds of things. So you know the thought of a collapse has always been in my mind. Just like when you get on an airplane, there's always at least a second or two whether you wonder whether your plane is going to get to the other place going safely, right? Just human nature. These things occur to you. I wonder if I'm going to get to see. I bet this thing is going to occur during my show. I'll bet you. He said late. He said at night. The odds are now going up incredibly that it's going to occur right during my show. Now, what will I do? Let's see. Will I have warning? Yes. Perhaps a fast blast. Will these objects be here long? I don't know.
 
 But sounds like Kreskin is bound and determined to have a lot of people watching when when something happens, or or doesn't. Really sticking his neck out. All right. Well, the big news, of course, is India and Pakistan, and you know it looks pretty serious. Now they have suggested. I mean, there's like sixty thousand Americans in India, and they've suggested that the Americans and other nationalities, I might add, get the hell out of the region. In other words, it's only at this point a suggestion. Basically, they're saying we're suggesting that Americans should consider this serious enough to pick up sticks and go home. Now, I wonder what will happen. I suspect that you got to fly on your own nickel. Later, if it gets more serious, then of course U.S. government would probably say you are now ordered home. Report to following military aircraft. We're evacuating all Americans. When that happens, then I think you all want to, with open eyes, understand that probably nuclear war is imminent. How much can you believe of what you read in the press right now? It's going all over the place, you know. Talking about the evacuation, and a defense secretary warned that war between the Asian rivals would be, and here's a quote: " Some somewhere between terrible and catastrophic." That's kind of what I thought last night. Actually, if you recall the program last night, I kind of said that that was between what my guest was suggesting it might be and what my caller was suggesting it might be, somewhere between terrible and catastrophic. Sounds about right. So if you hear of mandatory evacuations, if you start hearing about that, then I think we're pretty close to something really happening. And in a situation, fluid war like situation of this sort, the first thing that suffers is reporting. You know, the reporting gets really lousy. So, whatever it is we're reading here is probably pretty meaningless. It could be either racing toward nuclear conflict, or it could all be some sort of overblown thing that's not going to happen. There's just no way to know. But the signs are not too good. Indeed, they're not too good. Let's see. I've got a few things on the website for you. Well, I've got a moment to mention them, with regard to Harvey Wasserman last night. You know, he talked about the Davis-Besse reactor photos and the remember the almost six inches of shielding the stuff went through. We've been provided some close-up photographs by Scott Portzline of exactly what we're talking about. That's under what's new right now, along with a number of other things. The the Sci-Fi Channel in New York City ran this video, and I haven't had it before with audio. I haven't seen it with audio. It is without question one of the more startling UFO videos you're ever going to see ever. You know, this is the one where UFO comes out from behind a building, and the photograph or the videos. And this very good copy of the videos being taken inside a helicopter, I believe. And here comes this UFO out from behind a building, and then like that, it is gone to the horizon. That fast, and it's gone to the horizon. You can see a smoke trail behind it in this curve that no conventional aircraft could ever make. It's an astounding piece of video. And then somebody, one of you out there, sent me a video of a B two bomber, which I thought was very well captured indeed. The B two, if you you know, for a lot of people in this country would not see a B two. If you saw a B two bomber, you go take a look at this video during the day as clearly as this was seen. You would think you were seeing an alien aircraft. I mean, no question about it. You would think you were seeing an alien aircraft. It is an amazing aircraft. It's a pretty good video this fellow took. And then we've got under the category of what in the world is this? I'd say right on. What in the world or out of it?
 
@@ -362,7 +362,7 @@ I just want to say something about the geological record. There's a lot of thing
 You'll catch the movie soon.
 
 [00:31:28] Caller 4 (Newbreed):  
-Right on. But there's some pretty interesting data points. I'm not sure if they're in there, amongst which having to do with the 90,000 years of cold and 10,000 years of warm cycle, you know, cycles that just repeat over and over again. They're basically tied to the trees. The trees all over the world are dying because, as a matter of fact, the minerals that they live on are ground up during the ice ages, you know, and then after about 10 years, they're all depleted, so they're all dying right now. And when they die, for example, an acre of trees produces 50 tons of carbon dioxide. You know, after about 10,000 years, the minerals are gone, and the carbon dioxide goes into the atmosphere, and that basically decreases the the temperature levels at the poles. So you know you have coastal areas being flooded and so on and so forth.
+Right on. But there's some pretty interesting data points. I'm not sure if they're in there, amongst which having to do with the 90,000 years of cold and 10,000 years of warm cycle, you know, cycles that just repeat over and over again. They're basically tied to the trees. The trees all over the world are dying because, as a matter of fact, the minerals that they live on are ground up during the ice ages, you know, and then after about 10 years, they're all depleted, so they're all dying right now. And when they die, for example, an acre of trees produces 50 tons of carbon dioxide. You know, after about 10,000 years, the minerals are gone, and the carbon dioxide goes into the atmosphere, and that basically decreases the temperature levels at the poles. So you know you have coastal areas being flooded and so on and so forth.
 
 [00:32:24] Art Bell:  
 You're saying it's about a sort of a biological cycle, really?
@@ -530,7 +530,7 @@ Reports they said it was in the area.
 They're suggesting, yeah, but sir, that park was combed and combed and combed and combed with dogs that recognize human bodies, and they didn't find it.
 
 [00:37:22] Caller 7:  
-Well, but they allege they didn't go that as far as as the the dog that that found it.
+Well, but they allege they didn't go that as far as as the dog that that found it.
 
 [00:37:27] Art Bell:  
 Well, well.
@@ -547,7 +547,7 @@ Great, thanks very much.
 [00:37:38] Art Bell:  
 See you later. Well, with world news in mind, oh, coming up at a moment is one of the most beloved and hated people on the program, Major Ed Dames, and that's the truth. The most beloved and the most hated. People just rage against this man on one hand, but on the other hand, when you schedule him for Wednesday and he doesn't appear, you get thousands and thousands of phone calls saying, " Where the hell is he?" That's he's on tonight. That's what I say. When I say one of the the most hated and beloved, or maybe I should at least give him the benefit of the doubt and say beloved and hated people on the planet, the world's foremost remote viewing teacher, Major Ed Dames, U.S. Army retired, is the creator of the creator of technical remote viewing, and the director of the Technical Remote Viewing Institute. An original member of the U.S. Army Remote Viewing Training Program, he subsequently served as the Training and Operations Officer for the Defense Intelligence Agency's Psychic Intelligence Collection Unit, and he currently serves as Executive Director for the Matrix Intelligence Agency, a private consulting group. Now, I can tell you this much. Many years ago, the bar of belief for me was passed by remote viewing. I absolutely believe remote viewing is is real. I have done probably a hundred hours of interviewing, maybe two hundred, of the various remote viewers that have been in the program, including the biggest, best, and brightest. And without a doubt, Major Dames is the most controversial of the group. He is exactly what he says he is. I can tell you that much as well. I mean, I've got a copy of his military record. I read his military record.
 
-So he is exactly what he says he is. Now he says things that tend to scare the hell out of people. I should tell you that up front. They tend to really scare the hell out of people, and and so I think that's where the hate part comes. People, some people don't like to be scared. Other people, for some reason, like it. So we're going to cover, as you can imagine, a lot of wild topics tonight. We'll begin with the Chandra Levy thing in a moment. Well, the the stock market delivers unto you many many days of rotten news, and then you have a day like today, Friday, when it gives you like what was it? How many points? It was like less than ten, wasn't it? And not much movement in the Nasdaq either. They're really low, both of them. And I wonder what next week is going to bring. World tension is as it has never been before. Obviously, at the moment, we're suggesting that Americans living in the area skedaddle and get get out, a dodge and come home because there might be a nuclear war. That's called world tension, big time. And the markets are not performing very well now. Gold, on the other hand, has I told you, and and it's all of history, so it's not much to say. But I did tell you, and I am correct, that gold is rising very quickly right now. And even in normal times, it makes sense to have a hedge for your market investments. Now it probably makes more sense than ever right now.
+So he is exactly what he says he is. Now he says things that tend to scare the hell out of people. I should tell you that up front. They tend to really scare the hell out of people, and and so I think that's where the hate part comes. People, some people don't like to be scared. Other people, for some reason, like it. So we're going to cover, as you can imagine, a lot of wild topics tonight. We'll begin with the Chandra Levy thing in a moment. Well, the stock market delivers unto you many many days of rotten news, and then you have a day like today, Friday, when it gives you like what was it? How many points? It was like less than ten, wasn't it? And not much movement in the Nasdaq either. They're really low, both of them. And I wonder what next week is going to bring. World tension is as it has never been before. Obviously, at the moment, we're suggesting that Americans living in the area skedaddle and get get out, a dodge and come home because there might be a nuclear war. That's called world tension, big time. And the markets are not performing very well now. Gold, on the other hand, has I told you, and and it's all of history, so it's not much to say. But I did tell you, and I am correct, that gold is rising very quickly right now. And even in normal times, it makes sense to have a hedge for your market investments. Now it probably makes more sense than ever right now.
 
 [00:43:19] Art Bell:  
 All right. The most beloved and the most hated. We'll use beloved word first. Here from the islands out there in the Pacific is Major Ed Dames. That is where you are, right?
@@ -565,7 +565,7 @@ Yes, I'm hand carrying our data art to Washington D.C.
 Okay, so you obviously have new data, then, right?
 
 [00:43:54] Edward A. Dames:  
-Yeah, we we had to resume this case. First of all, how are you?
+Yeah, we had to resume this case. First of all, how are you?
 
 [00:43:58] Art Bell:  
 I'm about fine. What I want to do is let's first go back. I mean, you did say she was tossed in the Potomac, or would be found in the Potomac. I think you said near bridge, is what I recall. Is that roughly accurate?
@@ -601,7 +601,7 @@ Yeah. Yes.
 Once you've got corpus delicti there, once you've got the corpse, then then you can either go for the location or for the person who who committed the crime.
 
 [00:46:08] Edward A. Dames:  
-Correct. Once we understand that that a person is dead and we know that we're dealing with a body instead of a a living person, then we did if we're if we're sticking with the case, then we have to we have to make a decision. Do we put our effort and our focus on locating the body or locating the killer or killers? Which one do we do?
+Correct. Once we understand that that a person is dead and we know that we're dealing with a body instead of a living person, then we did if we're if we're sticking with the case, then we have to we have to make a decision. Do we put our effort and our focus on locating the body or locating the killer or killers? Which one do we do?
 
 [00:46:29] Art Bell:  
 Okay.
@@ -625,7 +625,7 @@ Actually in the Potomac. Now we speculated at the time that we might be dealing 
 I'm certainly aware that the police have as one open option the possibility of serial killer in this case.
 
 [00:48:11] Edward A. Dames:  
-Well, what we're concerned with now is is nailing the the killer. So all of our focus, all of our focus is on identifying the killer.
+Well, what we're concerned with now is is nailing the killer. So all of our focus, all of our focus is on identifying the killer.
 
 [00:48:20] Art Bell:  
 So then you're declaring you're just saying it was a miss.
@@ -643,7 +643,7 @@ You, the other hand's behind you with fingers crossed, but you better darn well,
 Well that's interesting. I give you credit for that because you could have come on here and very easily talked about the police chief and the fact that the body might have been moved and you still might be right, but instead you're just declaring a miss. That's all right. Yeah,
 
 [00:49:06] Edward A. Dames:  
-Yeah, it's just a miss. Very cool. But we're not going to miss on the killer, and I'm promising you that right now. You know, that's a promise. We're not going to miss on the killer. I'm going to Washington D.C. personally. I'm flying out on Tuesday to make sure that we don't miss it. We know the killer works in a restaurant in either Georgetown or D.C. All that we have to do right now is identify the particular restaurant that he works, and actually it's kind of a bar or a lounge. It's not a restaurant, and we it's just a matter of a few more days before we nail the restaurant, and then it's a matter of sitting down with the DC police and saying that's that's the person right over there. That's why I'm going to DC to pull a recon to match up our sketches of the restaurant with the the candidates that we've already identified. Okay,
+Yeah, it's just a miss. Very cool. But we're not going to miss on the killer, and I'm promising you that right now. You know, that's a promise. We're not going to miss on the killer. I'm going to Washington D.C. personally. I'm flying out on Tuesday to make sure that we don't miss it. We know the killer works in a restaurant in either Georgetown or D.C. All that we have to do right now is identify the particular restaurant that he works, and actually it's kind of a bar or a lounge. It's not a restaurant, and we it's just a matter of a few more days before we nail the restaurant, and then it's a matter of sitting down with the DC police and saying that's that's the person right over there. That's why I'm going to DC to pull a recon to match up our sketches of the restaurant with the candidates that we've already identified. Okay,
 
 [00:49:56] Art Bell:  
 I don't know who I don't know who you go to in DC, Ed, but I I there must be somebody pretty high up in intelligence or police or whatever. And and how do they take you when you you know if you march off to Washington DC and you deliver remote viewed evidence to the police.
@@ -655,7 +655,7 @@ The next week, and then it's more it's a more difficult problem. But here's the 
 That's true.
 
 [00:51:22] Edward A. Dames:  
-And then down in Tri City, we've been looking for another missing child who we say is has was murdered. Looking for her body for quite a while. We have all the remote viewing data we can possibly get. So I have a four man. I'm leading a four man Sandman team. These are top guns. They're all except for one instructor level remote viewers, and they know what they're doing. We can remote view right on site. We don't have to sit back in an office somewhere if we if some if we need extra information. We'll be working with the police in two two towns up there, and actually to pinpoint in one case a murderer we say is a a murderer who killed two girls, and we're walking the police onto the the site where we're saying the the murderer placed the bodies. By the way, we're also going to stop in and make a courtesy visit to Premiere Networks with Alan Corbin. Spend a little bit of time with him and your
+And then down in Tri City, we've been looking for another missing child who we say is has was murdered. Looking for her body for quite a while. We have all the remote viewing data we can possibly get. So I have a four man. I'm leading a four man Sandman team. These are top guns. They're all except for one instructor level remote viewers, and they know what they're doing. We can remote view right on site. We don't have to sit back in an office somewhere if we if some if we need extra information. We'll be working with the police in two two towns up there, and actually to pinpoint in one case a murderer we say is a murderer who killed two girls, and we're walking the police onto the the site where we're saying the the murderer placed the bodies. By the way, we're also going to stop in and make a courtesy visit to Premiere Networks with Alan Corbin. Spend a little bit of time with him and your
 
 [00:52:22] Art Bell:  
 Crew. Corbeth,
@@ -667,31 +667,31 @@ Your crew up there in Medford.
 Well, good. You should certainly enjoy that. I how much difference or a degree of difficulty is there between locating a dead body and a living person?
 
 [00:52:35] Edward A. Dames:  
-Oh, the the bodies are terribly difficult. Why? For instance, if if we were involved and we are not, it's all all of our work is public service, and in the Chandler Levy case, it's public interest because our public service work is only missing and exploited and endangered children. That's it.
+Oh, the bodies are terribly difficult. Why? For instance, if if we were involved and we are not, it's all all of our work is public service, and in the Chandler Levy case, it's public interest because our public service work is only missing and exploited and endangered children. That's it.
 
 [00:52:54] Art Bell:  
 Why is it so much harder?
 
 [00:52:56] Edward A. Dames:  
-Because most of the time we're dealing with a body that is in a homogeneous terrain. Killers usually put the the bodies somewhere in water, swamp, desert, somewhere where there are very that there it's off the beaten path, far from the matting crowd, and there are very few terrain features that allow us to get a grasp on where we are. Now, when if we were in the the bounty hunting business, and let's say we go to America's Most Wanted and we take a photo of a criminal, that's a cakewalk. That is a cakewalk because it takes us just a little while to pinpoint the general location of someone, and then we can send a team on the ground, armed or not. And we have that we have a bounty hunting team that we can work with. Send them to the on the ground, and they can go to the place. Let's say, for instance, in the Chandra Levy case, we were we were looking for a criminal who has a face is on a wanted poster? We send the team to a restaurant. It's a simple matter of walking in and and and holding the wanted poster up to see if anybody in that place looks like that. In the case of John Delevy's murderer, we're going to have to sketch the face and make sure we've got the right restaurant. And then we don't have 100 proof. We've got to get the police next to us and point out who we're saying is the killer and hope that they have interviewed this person before or something like that.
+Because most of the time we're dealing with a body that is in a homogeneous terrain. Killers usually put the bodies somewhere in water, swamp, desert, somewhere where there are very that there it's off the beaten path, far from the matting crowd, and there are very few terrain features that allow us to get a grasp on where we are. Now, when if we were in the bounty hunting business, and let's say we go to America's Most Wanted and we take a photo of a criminal, that's a cakewalk. That is a cakewalk because it takes us just a little while to pinpoint the general location of someone, and then we can send a team on the ground, armed or not. And we have that we have a bounty hunting team that we can work with. Send them to the on the ground, and they can go to the place. Let's say, for instance, in the Chandra Levy case, we were we were looking for a criminal who has a face is on a wanted poster? We send the team to a restaurant. It's a simple matter of walking in and and and holding the wanted poster up to see if anybody in that place looks like that. In the case of John Delevy's murderer, we're going to have to sketch the face and make sure we've got the right restaurant. And then we don't have 100 proof. We've got to get the police next to us and point out who we're saying is the killer and hope that they have interviewed this person before or something like that.
 
 [00:54:30] Art Bell:  
 If we assume that Chandra Levy's body was and has always been exactly where they found it, there in the park, how would you get a miss that would show the Potomac and a bridge and water, as opposed to greenery and solid earth and park.
 
 [00:54:54] Edward A. Dames:  
-I think my guess, Art, is that the the killer. We were working pretty fast. We were working really fast, and I was throwing a lot at my team too fast. I take I'm going to have to take the hit on this. It's not my team members. It's a bad call, analytical call in my case. However, I have to say we we did get the Potomac River, which leads me to suspect that this guy, has this person is a man, a young man, did put somebody else in the river, and the collective unconscious may have latched on for some reason. I see. For some reason, this is speculation on my part.
+I think my guess, Art, is that the killer. We were working pretty fast. We were working really fast, and I was throwing a lot at my team too fast. I take I'm going to have to take the hit on this. It's not my team members. It's a bad call, analytical call in my case. However, I have to say we did get the Potomac River, which leads me to suspect that this guy, has this person is a man, a young man, did put somebody else in the river, and the collective unconscious may have latched on for some reason. I see. For some reason, this is speculation on my part.
 
 [00:55:35] Art Bell:  
 Yeah, and they're speculating back there now to some degree that it could be a serial killer. That there were some other, I guess, similar M O S. Then the family came out and said, " We really wish you wouldn't talk about a suspect. We actually have one, and you know, it's been an interesting ride, to be sure. But but that that's how it could happen. In other words, the same man, for example, could have killed at a prime time and put the body in the Potomac.
 
 [00:56:01] Edward A. Dames:  
-Well, that hasn't happened before in our work. That's why I'm saying, you know, it's a it appears to be a fluke. I have not run into this particular problem in my work. Usually, when we specify an individual, in this case, we're trying to leave his present location, and we're getting the water, the actual Potomac River. That then that's where she's at, and and in this case she was not there, which in my work is a fluke. So I'm going to have to suggest that it was probably something that I did, and I'd have to go back in, and I think that I was throwing targets at my team too fast. I was looking at both for both the killer, and the the body, and we do have information on how she died also, but I'm going to save that for when I sit down with the DC police. So
+Well, that hasn't happened before in our work. That's why I'm saying, you know, it's a it appears to be a fluke. I have not run into this particular problem in my work. Usually, when we specify an individual, in this case, we're trying to leave his present location, and we're getting the water, the actual Potomac River. That then that's where she's at, and and in this case she was not there, which in my work is a fluke. So I'm going to have to suggest that it was probably something that I did, and I'd have to go back in, and I think that I was throwing targets at my team too fast. I was looking at both for both the killer, and the body, and we do have information on how she died also, but I'm going to save that for when I sit down with the DC police. So
 
 [00:56:54] Art Bell:  
 Then locating a specific body or a dead body of a person doesn't require the that there has to be no soul left in there. If there is a soul, there has to be no ongoing brain activity. None of that is important. You can find a dead body as easily as you can find a gas canister in Iraq.
 
 [00:57:14] Edward A. Dames:  
-I it's the same way in the same manner. Not it's never easy. In fact, it's very very difficult. Many times, we have to, for instance, on these let's let's go for one of the children that we're after in Tri City, Oregon. She it took a long time and and a lot of detailed work, remote viewing before we're now able to go up there, you know, with a with a team and and compare our sketches with the actual location and say okay, let's dig here. But it took a long time to do that because we have to now look for the most nearby, the most recognizable terrain features. We have to look for significant man-made features that are around because killers usually stick a body far off the beaten path. And in this case, we we know exactly what kind of an old barn we're looking for. We know what kind of how far away from the barn she is, and those kinds of things. It takes a lot of work, art, a lot of work.
+I it's the same way in the same manner. Not it's never easy. In fact, it's very very difficult. Many times, we have to, for instance, on these let's let's go for one of the children that we're after in Tri City, Oregon. She it took a long time and and a lot of detailed work, remote viewing before we're now able to go up there, you know, with a with a team and and compare our sketches with the actual location and say okay, let's dig here. But it took a long time to do that because we have to now look for the most nearby, the most recognizable terrain features. We have to look for significant man-made features that are around because killers usually stick a body far off the beaten path. And in this case, we know exactly what kind of an old barn we're looking for. We know what kind of how far away from the barn she is, and those kinds of things. It takes a lot of work, art, a lot of work.
 
 [00:58:18] Art Bell:  
 Well, you constantly surprise me, Ed.
@@ -721,7 +721,7 @@ Sure.
 Let's call it hypothetical.
 
 [01:01:24] Edward A. Dames:  
-All right. All right. Do you think that America would allow a a nuclear slugfest between those two countries. All right, do you believe that we would allow that?
+All right. All right. Do you think that America would allow a nuclear slugfest between those two countries. All right, do you believe that we would allow that?
 
 [01:01:35] Art Bell:  
 Well, you know, I don't think I certainly don't think we want it. However, you would have to be the one to tell me how we would stop it.
@@ -817,7 +817,7 @@ Saying, Art, is that this is just we are just not going to
 Allow. How flat out, Ed? How sure are you we actually have that capability. Just a
 
 [01:06:01] Edward A. Dames:  
-Hypothesis, aren't? But I will tell you, you live close to a really interesting place. Things come and go out of that area a lot. At Mach 17, Mach 20, that's pretty fast. That's enough to be, you know, that's bad out of hell fast. That's enough to be someplace really quick. So that enough so that if you see something being fueled on the other side of the world, it may not reach. You know, they may not reach. They may not be able to top that baby off before it's destroyed on the ground. So by destruction, what I mean is, you know, we're not detonating the weapon in place because that would be just as stupid as us allowing a so we're destroying the the capability to detonate the weapon in situ. Now, of course, the Pakistanis, if we did that, would be very upset. Well, let me ask
+Hypothesis, aren't? But I will tell you, you live close to a really interesting place. Things come and go out of that area a lot. At Mach 17, Mach 20, that's pretty fast. That's enough to be, you know, that's bad out of hell fast. That's enough to be someplace really quick. So that enough so that if you see something being fueled on the other side of the world, it may not reach. You know, they may not reach. They may not be able to top that baby off before it's destroyed on the ground. So by destruction, what I mean is, you know, we're not detonating the weapon in place because that would be just as stupid as us allowing a so we're destroying the capability to detonate the weapon in situ. Now, of course, the Pakistanis, if we did that, would be very upset. Well, let me ask
 
 [01:06:55] Art Bell:  
 You this: look at India, look at Pakistan. Remember the United States and the Soviet Union in the standoff, the Cold War. Certainly, I think it was pretty clear that if the Russians, Soviets, excuse me, so long ago, had thought we were we were defenseless, they would have erased this country in a New York second. They would have launched on this country, and that would have been that. I mean, if they knew we were we could not fight back with nuclear weapons, so what makes you think that India wouldn't take advantage immediately of the situation, take not only Kashmir, but perhaps take over Pakistan as well?
@@ -847,7 +847,7 @@ But I. know, you think it could it could work. Put it this way: I'm pretty cocks
 Leaves me worried. I mean, I look at what's going on over there right now, and
 
 [01:08:30] Edward A. Dames:  
-All right, we're not going to allow it. It can't happen. That's just too. That's too damaging to the world, to the planet, and we have we now have the situation is very different than the Cuban crisis. Very different indeed. We now have the wherewithal, you know, to stop that from happening. To see it beginning to happen, are and and and to stop it in place. You know that we can see it happening. You know that we can see a missile being readied. Sure. The the signals intelligence, all the intelligence systems. Well, let
+All right, we're not going to allow it. It can't happen. That's just too. That's too damaging to the world, to the planet, and we have we now have the situation is very different than the Cuban crisis. Very different indeed. We now have the wherewithal, you know, to stop that from happening. To see it beginning to happen, are and and and to stop it in place. You know that we can see it happening. You know that we can see a missile being readied. Sure. The signals intelligence, all the intelligence systems. Well, let
 
 [01:09:00] Art Bell:  
 Me ask you this, Ed. What what do you think would drive the State Department and other countries, allies of ours like Great Britain, to tell their citizens to get out? I mean, how how far does it go to get to that point?
@@ -1006,7 +1006,7 @@ Back now to Major Ed Dames. Major Dames, welcome back.
 Thank you.
 
 [01:19:21] Art Bell:  
-By the way, in the first hour, I don't know whether you've listened to the program, you know, over the last week or two or whatever, but I've had Kreskin on, the amazing Kreskin, and he's made an interesting prediction that there'll be the biggest UFO sighting in this century in the Nevada desert. Of course, right above my head, no doubt. The biggest UFO sighting in the century. It will be seen by hundreds, he says. And now he's going to pin it down to the date and the time. Do you think this is a a foolish thing to attempt to predict, or do you think psychically it's possible?
+By the way, in the first hour, I don't know whether you've listened to the program, you know, over the last week or two or whatever, but I've had Kreskin on, the amazing Kreskin, and he's made an interesting prediction that there'll be the biggest UFO sighting in this century in the Nevada desert. Of course, right above my head, no doubt. The biggest UFO sighting in the century. It will be seen by hundreds, he says. And now he's going to pin it down to the date and the time. Do you think this is a foolish thing to attempt to predict, or do you think psychically it's possible?
 
 [01:20:03] Edward A. Dames:  
 I think anything is possible. I think it's foolish. Yes, I think it's foolish. huh. But, but who am I to say?
@@ -1024,7 +1024,7 @@ It's very interesting. Yeah. All right. Listen.
 But I have been listening to your program, and I I really enjoy I've enjoyed your shows lately quite a bit. And you both your guests and your callers very interesting shows.
 
 [01:20:35] Art Bell:  
-Uh huh. Thank you. On a past program, I threw out to you another assignment. One of the strangest things, one of the more inexplicable things in the entire world, other than the the pyramids, you know, at Giza, I've been in them. They're inexplicable. Even the experts in Egypt get to a point where they throw up their hands and they say we don't have the slightest idea how they were built. in Florida, there's this coral castle, and this man who built this coral castle and seemingly did the absolute impossible, and moved these giant rocks, tons and tons of giant rocks in building this coral castle, and then at one point had to move the whole damn thing and virtually did it overnight. I mean, he did things that just and and then we have this picture, Ed, of the inside the coral castle, what appears to be some sort of mechanical magnetic. It almost looks like I don't know some sort of something out of a movie, some sort of mechanical device that's got magnetism or even electromagnetism involved and a hand crank. It's a doggone thing. But I mean, all of this is history. This man really did do this, and I sort of assigned you, see what you can find out about the construction of the Coral Castle, and I'd really really love to hear what you've got to say on the subject.
+Uh huh. Thank you. On a past program, I threw out to you another assignment. One of the strangest things, one of the more inexplicable things in the entire world, other than the pyramids, you know, at Giza, I've been in them. They're inexplicable. Even the experts in Egypt get to a point where they throw up their hands and they say we don't have the slightest idea how they were built. in Florida, there's this coral castle, and this man who built this coral castle and seemingly did the absolute impossible, and moved these giant rocks, tons and tons of giant rocks in building this coral castle, and then at one point had to move the whole damn thing and virtually did it overnight. I mean, he did things that just and and then we have this picture, Ed, of the inside the coral castle, what appears to be some sort of mechanical magnetic. It almost looks like I don't know some sort of something out of a movie, some sort of mechanical device that's got magnetism or even electromagnetism involved and a hand crank. It's a doggone thing. But I mean, all of this is history. This man really did do this, and I sort of assigned you, see what you can find out about the construction of the Coral Castle, and I'd really really love to hear what you've got to say on the subject.
 
 [01:22:04] Edward A. Dames:  
 Well, we cracked it, Art.
@@ -1051,10 +1051,10 @@ Okay, I'll give it to you. the guy was an absolute genius. He was ingenious. He 
 Yes.
 
 [01:22:54] Edward A. Dames:  
-They're electric pumps. He used water as counterweights. He had oh. He used hydraulics and he used water. So when the block and tackle that he had and all of the the the gear but there are gearboxes and electric pumps. Yes. Pump water up into holding tanks to use as counterweights until he until he could lift no matter how heavy a block was until he had enough water just to move this thing. Then he positioned it, locked it, and braked it using fulcrums and locking devices to align and position it. And then he just let the water out slowly till it was in place, the place that he wanted. And he released, and then let the rest of the water go. So those are electric pumps that you see in gearboxes.
+They're electric pumps. He used water as counterweights. He had oh. He used hydraulics and he used water. So when the block and tackle that he had and all of the gear but there are gearboxes and electric pumps. Yes. Pump water up into holding tanks to use as counterweights until he until he could lift no matter how heavy a block was until he had enough water just to move this thing. Then he positioned it, locked it, and braked it using fulcrums and locking devices to align and position it. And then he just let the water out slowly till it was in place, the place that he wanted. And he released, and then let the rest of the water go. So those are electric pumps that you see in gearboxes.
 
 [01:23:46] Art Bell:  
-That's amazing. It is amazing. How do you think that relates to the way the the possibility of the way the pyramids were constructed?
+That's amazing. It is amazing. How do you think that relates to the way the possibility of the way the pyramids were constructed?
 
 [01:23:54] Edward A. Dames:  
 Well, that that it's an excellent question, Art, because when I saw in retrospect, and and you look at these, you say, of course, that's how he could do it. That's one way he could do it. But then the question is the one you just raised: where did he get the idea to do this?
@@ -1072,7 +1072,7 @@ How the pyramids were built. Yes.
 That I mean, I'm just I'm just hypothesizing again, and thinking that maybe he locked on to a construction method somewhere in the distant past, whether it was in Egypt or someplace else, where this method was actually used. Do
 
 [01:24:39] Art Bell:  
-You think Ed, the Egyptians, would have had the the technology or any sort of technological level that would have let them pump that kind of water for that purpose.
+You think Ed, the Egyptians, would have had the technology or any sort of technological level that would have let them pump that kind of water for that purpose.
 
 [01:24:51] Edward A. Dames:  
 Well, they could have used sand too, you know. Sand would have worked. It would have been a lot more, you know, a lot more. It would have been more difficult, but sand could have worked just as easily as water, especially if you're loading it with a bunch of hired help or slaves.
@@ -1111,7 +1111,7 @@ Yeah, the I had had. See, on projects like this, because because professionally 
 Right,
 
 [01:27:06] Edward A. Dames:  
-And this particular student, Brent Miller, the guy's a genius. He sketched the entire situation, the the the block and tackle, the water, and all that. And where many other students have sketched similar things, he was able to analyze his own work and say, "This is how it was done." And then I went back and double checked it before I did your show because I don't want to make any more mistakes on the Art Bell show.
+And this particular student, Brent Miller, the guy's a genius. He sketched the entire situation, the block and tackle, the water, and all that. And where many other students have sketched similar things, he was able to analyze his own work and say, "This is how it was done." And then I went back and double checked it before I did your show because I don't want to make any more mistakes on the Art Bell show.
 
 [01:27:33] Art Bell:  
 Well, that's pretty wild, Ed. That is pretty wild, and you
@@ -1123,7 +1123,7 @@ Know it is wild.
 And and you know it really does seem possible that's way it could have been done. I never thought about it.
 
 [01:27:44] Edward A. Dames:  
-If you look at those devices and the the photographs, those are a lot of those are electric pumps and gearboxes, and the guy built them himself. He was a he was a mechanical genius, and and and the method itself was ingenious. And of course, there's no water, so it reminds me of the Sherlock Holmes episode, the icicle murder, where the murder weapon was an icicle.
+If you look at those devices and the photographs, those are a lot of those are electric pumps and gearboxes, and the guy built them himself. He was a he was a mechanical genius, and and and the method itself was ingenious. And of course, there's no water, so it reminds me of the Sherlock Holmes episode, the icicle murder, where the murder weapon was an icicle.
 
 [01:28:04] Art Bell:  
 Yes,
@@ -1147,7 +1147,7 @@ I'm guessing. I'm guessing that they very well could have been, except not neces
 All right, let's jump over a couple of things. I know you've got a lot on the 12th planet, and believe me, people want to hear about that. That's big news. But let's jump for a second to the terrorism. Boy, Ed, India and Pakistan even aside, right now, after 9/11, we're getting warnings all the time. Now they're going to blow this up, that up, Statue of Liberty up. They're going to poison us. They're going to have release some biological agent, or there are nuclear weapons. It is rumored in place all over America. My God, you can read anything on the internet. But surely we are in this real serious war right now with terrorists, and I would be most interested in what you know about what might be coming to us.
 
 [01:30:11] Edward A. Dames:  
-I think I mentioned to you that I'm executive director for the Matrix Intelligence Agency, and it's a it's a think tank think tank, a private consulting group. We use Top Gun, world class remote viewers. In fact, I have in August employee evaluations coming up, and we we will kick out anybody who is not world class remote viewer. And that one, what we look at in MIA is foreign terrorists in the United States, foreign. No, I say foreign because in terms of the collective unconscious, we don't want to pick up a Timothy McVeigh.
+I think I mentioned to you that I'm executive director for the Matrix Intelligence Agency, and it's a it's a think tank think tank, a private consulting group. We use Top Gun, world class remote viewers. In fact, I have in August employee evaluations coming up, and we will kick out anybody who is not world class remote viewer. And that one, what we look at in MIA is foreign terrorists in the United States, foreign. No, I say foreign because in terms of the collective unconscious, we don't want to pick up a Timothy McVeigh.
 
 [01:30:45] Art Bell:  
 Right?
@@ -1297,7 +1297,7 @@ Well, about seven years ago, six and a half years ago, in training class and at 
 Always said this. You've always said underground.
 
 [01:39:12] Edward A. Dames:  
-Right, but this started to happen more and more frequently. Now, as of the last few months, even viewers that in certain qualified ways in which this never happened before, anybody that looks at their future in any way, shape, or form, any future that they have, and any path into the future, yes, starting to sketch themselves underground. Even young people, old people, everybody. And and we we wondered what what is causing this to happen? Why are people underground? and that's what led us to investigate what was going on. What was going on appears to be what Zecharia Sitchin has called the tenth planet, Nibiru. That the Sumerians were right. The next passage around is real. The planet is real. The next passage is imminent, and the effects are catastrophic this time around. And 2001 KX76, astronomical union's label on one of the objects is a good candidate for this. For being Nibiru.
+Right, but this started to happen more and more frequently. Now, as of the last few months, even viewers that in certain qualified ways in which this never happened before, anybody that looks at their future in any way, shape, or form, any future that they have, and any path into the future, yes, starting to sketch themselves underground. Even young people, old people, everybody. And and we wondered what what is causing this to happen? Why are people underground? and that's what led us to investigate what was going on. What was going on appears to be what Zecharia Sitchin has called the tenth planet, Nibiru. That the Sumerians were right. The next passage around is real. The planet is real. The next passage is imminent, and the effects are catastrophic this time around. And 2001 KX76, astronomical union's label on one of the objects is a good candidate for this. For being Nibiru.
 
 [01:40:19] Art Bell:  
 What What do you know the effects would be if this planet or whatever it is comes close to us on a trajectory that brings it close to us relatively to Earth? What would happen?
@@ -1324,7 +1324,7 @@ Of that magnitude actually came so close to the planet Mars that the gravitation
 Well, we now certainly know something we didn't know before. The amount of water on Mars is incredible, enough to cover the planet 1,500 feet deep all the way around. Serious amounts of water. So there was once an atmosphere there that got ripped away by something. You know, there are astronomers who say, well, there was an exploded planet or something, but it would have to be something of that magnitude. Planet X would fit the bill, huh?
 
 [01:43:24] Edward A. Dames:  
-I think so. Yeah, we all of the remote viewers from the the beginning of the military team on have always sketched something similar, something that passes by very closely. Now, in the case of the planet of the crossing, as the Sumerians called it, this next passage by is not as close apparently as it was with Mars, where the effects were really where all the atmosphere got ripped away.
+I think so. Yeah, we all of the remote viewers from the beginning of the military team on have always sketched something similar, something that passes by very closely. Now, in the case of the planet of the crossing, as the Sumerians called it, this next passage by is not as close apparently as it was with Mars, where the effects were really where all the atmosphere got ripped away.
 
 [01:43:50] Art Bell:  
 Yeah, but enough to cause winds of what magnitude would you imagine?
@@ -1366,7 +1366,7 @@ When? You know, I'm really sticking my neck out on this art.
 Well, it's not like your neck hadn't been out before.
 
 [01:45:03] Edward A. Dames:  
-No, it hasn't. I'm really sticking it out this time. Now, if if you do the calculations on theoretical Marduk or or Nemesis, it comes in like a bow at hell, swings around the sun, it's gone, and it's moving so fast you're looking at nominally three months between the time it enters the the the orbit of Pluto to the time it gets to the inner planets. So you get it's not like you don't have warning that this thing's coming. You get some warning, but you need to have a place to go. Anyway, I'm dancing around your question. As early as 2003.
+No, it hasn't. I'm really sticking it out this time. Now, if if you do the calculations on theoretical Marduk or or Nemesis, it comes in like a bow at hell, swings around the sun, it's gone, and it's moving so fast you're looking at nominally three months between the time it enters the orbit of Pluto to the time it gets to the inner planets. So you get it's not like you don't have warning that this thing's coming. You get some warning, but you need to have a place to go. Anyway, I'm dancing around your question. As early as 2003.
 
 [01:45:41] Art Bell:  
 Oh, that that is early.
@@ -1657,7 +1657,7 @@ No, it's not. All because it's a system. I. It's just like flight school or anyt
 Oh no, kidding. Now, now, do you? That's very interesting. Do you? Do you? Do you do a lot of work, Ed, for large companies? You know, corporate clients, people who can pay you for your time.
 
 [02:02:54] Edward A. Dames:  
-Not anymore. We're all. We're all. We're all of us are in training now. We we train and we teach. That's primarily how we make living, and our volunteer work is strictly volunteer.
+Not anymore. We're all. We're all. We're all of us are in training now. We train and we teach. That's primarily how we make living, and our volunteer work is strictly volunteer.
 
 [02:03:09] Art Bell:  
 But isn't that turning down an awful lot of money?
@@ -1720,7 +1720,7 @@ No, I don't. But I am familiar with kinesiology.
 Yeah, I do not know him. But isn't I was going to ask you just a couple quick questions, and I'll go because I know other people are trying to get on here. One, have you guys pinpointed a pretty close date to where you feel the actual passage is going to be?
 
 [02:05:34] Edward A. Dames:  
-We can't do it. We can't do it, Don. It's just something. Our mind is outside of time, and we don't have any any scale, any way of registering the the time. We can do it indirectly, but it's a lot of work.
+We can't do it. We can't do it, Don. It's just something. Our mind is outside of time, and we don't have any any scale, any way of registering the time. We can do it indirectly, but it's a lot of work.
 
 [02:05:45] Caller 9 (Don):  
 Yeah, you kind of kind of chase it around, right?
@@ -1738,7 +1738,7 @@ Now, Ed, would I be assuming the correct thing if I said the magnitude of it too
 It's not only the magnitude, but the places that will be most affected. It's such a large scale event. We just we we get lost in it. So it's just big, very big event.
 
 [02:06:44] Caller 9 (Don):  
-You know, I the very protocols of what remote viewing is probably is kinesiology a form of it. Certainly, I think believe in itself. And you were speaking of dreams just a few minutes ago, Ed. You know, I've had a I'm in Huntington Beach where we we sit over 3,000 feet of a water aquifer that's underneath of us.
+You know, I the very protocols of what remote viewing is probably is kinesiology a form of it. Certainly, I think believe in itself. And you were speaking of dreams just a few minutes ago, Ed. You know, I've had a I'm in Huntington Beach where we sit over 3,000 feet of a water aquifer that's underneath of us.
 
 [02:07:04] Edward A. Dames:  
 I teach in El Segundo.
@@ -1774,7 +1774,7 @@ He is. Yeah, but I'm just not that familiar with dreams.
 Well, is the I guess what I'm asking is, if there's a collective consciousness and unconsciousness, I suppose, isn't it possible that that it is, it's reaching many human beings at some level, perhaps in their dreams.
 
 [02:08:34] Edward A. Dames:  
-Oh, absolutely. The problem is that when it gets trashed, it's like a snowball. The the the seed, the original seed, that the collective unconscious in connection with one's personal mind, personal unconscious, like a snowball that starts at the top of a hill. That that original seed is correct. The unconscious will get the right information through into your brain and find a match somewhere in your memory. But by the time you wake up, it gets trashed with all the stuff you have to process in the junk of the day and that kind of stuff. Yes, and so you don't have the right answer by the time you wake up. Sometimes you do within the first 30 seconds, but it gets it doesn't go in the long term memory.
+Oh, absolutely. The problem is that when it gets trashed, it's like a snowball. The seed, the original seed, that the collective unconscious in connection with one's personal mind, personal unconscious, like a snowball that starts at the top of a hill. That that original seed is correct. The unconscious will get the right information through into your brain and find a match somewhere in your memory. But by the time you wake up, it gets trashed with all the stuff you have to process in the junk of the day and that kind of stuff. Yes, and so you don't have the right answer by the time you wake up. Sometimes you do within the first 30 seconds, but it gets it doesn't go in the long term memory.
 
 [02:09:13] Art Bell:  
 But still, if many, many, many, many, many people are experiencing the sense of impending catastrophic occurrence, that would be worth. Correct,
@@ -1825,7 +1825,7 @@ No, they're not ours. They belong to someone else. They're actually sentient mac
 Placed there by life forms.
 
 [02:13:51] Edward A. Dames:  
-Yes, it's like they're in a maintenance role, and they're really there. They're on the surface and below the surface. We know a lot about the connection with certain UFO events here on Earth. I'd like to also mention one thing and remention it because it shows years ago on your show years ago I mentioned this before. There, if you look at the cover or the the centerpiece of Richard Hoagland's book, the Monuments of Mars.
+Yes, it's like they're in a maintenance role, and they're really there. They're on the surface and below the surface. We know a lot about the connection with certain UFO events here on Earth. I'd like to also mention one thing and remention it because it shows years ago on your show years ago I mentioned this before. There, if you look at the cover or the centerpiece of Richard Hoagland's book, the Monuments of Mars.
 
 [02:14:20] Art Bell:  
 Yes.
@@ -1903,7 +1903,7 @@ End of the fourth world of the Hopis, that kind of thing.
 That's right.
 
 [02:18:06] Edward A. Dames:  
-One of my last students pointed out to me that the seventh thunder, the the the tribe that described it, it they describe the at the end of the world being underground and they do not dig. This is a tribe that does not dig, so very interesting.
+One of my last students pointed out to me that the seventh thunder, the tribe that described it, it they describe the at the end of the world being underground and they do not dig. This is a tribe that does not dig, so very interesting.
 
 [02:18:25] Art Bell:  
 That's yeah, very interesting. Wildcard line, you're on the air with Major Ed Dames. Hello.

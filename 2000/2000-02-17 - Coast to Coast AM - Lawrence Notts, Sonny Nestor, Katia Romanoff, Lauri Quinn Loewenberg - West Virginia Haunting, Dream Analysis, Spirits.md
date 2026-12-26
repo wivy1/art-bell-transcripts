@@ -170,7 +170,7 @@ Yeah.
 Something like that.
 
 [00:06:27] Lawrence Notts:  
-It didn't speak at that time. It didn't make no noises at that time. But I I got up, went through the house, and checked everything, and and everything was peaceful and quiet, as it should have been. I went back to bed, decided, well, I'll throw the other arm out on the other side of the bed and see what happened.
+It didn't speak at that time. It didn't make no noises at that time. But I got up, went through the house, and checked everything, and and everything was peaceful and quiet, as it should have been. I went back to bed, decided, well, I'll throw the other arm out on the other side of the bed and see what happened.
 
 [00:06:46] Art Bell:  
 Oh, did you now? See, now I wouldn't have done that. I'd have been scared, you know what? This, and so I wouldn't have done that. But you did that. You put the other arm out.
@@ -278,7 +278,7 @@ Well, we had taken 98 summer to ride bikes on Sundays, and I had recently went u
 Right.
 
 [00:11:07] Sonny Nestor:  
-So I I left the house, and a couple days later I went. What the heck did I do with that hat? And I left it down there for now that might be a mundane thing for some at all. You just bought a hat, you've left it there. But it, but something drew me to the house that evening. I don't know why. I left the hat. So the following Saturday, I called, and his mother answered the phone, and I said, I asked her about this thing. She said, Well, something really did happen that Sunday night, really terrible. And I said, Well, I need my hat. I said, You had ever had any experiences about this? His mother, Orpha, and she had, and she said it went into her legs and done some other things with the grandchildren and everything. And so I got kind of nervous, and I went down to the preacher down here and had a couple crosses anointed and carried them in my carried one in my pocket and left one on top of the bed just to be safe. I maybe that's overly safe, but you know if you if you believe in one spirit, you got to believe in good and bad.
+So I left the house, and a couple days later I went. What the heck did I do with that hat? And I left it down there for now that might be a mundane thing for some at all. You just bought a hat, you've left it there. But it, but something drew me to the house that evening. I don't know why. I left the hat. So the following Saturday, I called, and his mother answered the phone, and I said, I asked her about this thing. She said, Well, something really did happen that Sunday night, really terrible. And I said, Well, I need my hat. I said, You had ever had any experiences about this? His mother, Orpha, and she had, and she said it went into her legs and done some other things with the grandchildren and everything. And so I got kind of nervous, and I went down to the preacher down here and had a couple crosses anointed and carried them in my carried one in my pocket and left one on top of the bed just to be safe. I maybe that's overly safe, but you know if you if you believe in one spirit, you got to believe in good and bad.
 
 [00:12:03] Art Bell:  
 You do what you believe.
@@ -368,7 +368,7 @@ Well, by the end of it, well, of course I was surprised, but I was also very tir
 Huh.
 
 [00:14:35] Sonny Nestor:  
-Well, but the second time was most recently, probably about two months ago. I was down there, and we was watching something. I don't know. I like science fiction. I like action movies, and we was watching something, and I was sitting there, and all of a sudden, in my right nostril, I I jumped up, and Lawrence said, "What's wrong?" And I I I was trying to remove something from my nose, and I know that sounds gross, but do you know those worms? I I guess I don't know if they're in the Western United States or not. They call them a woolly worm. I don't know the scientific name for them, but they often have black on them and different stripes of brown. And they some people say can tell the length of the season.
+Well, but the second time was most recently, probably about two months ago. I was down there, and we was watching something. I don't know. I like science fiction. I like action movies, and we was watching something, and I was sitting there, and all of a sudden, in my right nostril, I jumped up, and Lawrence said, "What's wrong?" And I I I was trying to remove something from my nose, and I know that sounds gross, but do you know those worms? I guess I don't know if they're in the Western United States or not. They call them a woolly worm. I don't know the scientific name for them, but they often have black on them and different stripes of brown. And they some people say can tell the length of the season.
 
 [00:15:17] Art Bell:  
 Are you talking about these worms, all little tiny legs, or with no legs at all?
@@ -410,7 +410,7 @@ And this wasn't the normal thing, but that was the third occasion, and I, I don'
 Sounds like Lawrence has lost just about everybody close to him in his life over this thing. Is that? Well,
 
 [00:17:10] Sonny Nestor:  
-There might. I I kept trying to find out about a professor, a woman that was a professor up here at West Virginia University had died after a time that I think I might have a story wrong, but these people that were there that Sunday that I left, my hat.
+There might. I kept trying to find out about a professor, a woman that was a professor up here at West Virginia University had died after a time that I think I might have a story wrong, but these people that were there that Sunday that I left, my hat.
 
 [00:17:30] Art Bell:  
 Yes,
@@ -446,7 +446,7 @@ Okay.
 All right. I didn't know you had videotaped Lawrence. Is there a way we can get copies of those?
 
 [00:22:21] Lawrence Notts:  
-Well, probably. I I don't have nothing to copy them up with myself. But
+Well, probably. I don't have nothing to copy them up with myself. But
 
 [00:22:28] Art Bell:  
 Okay, maybe you can work it out with Sonny or somebody else because you know obviously we'd love to have copies. This is real important stuff. Now for you, I guess a horror. You lost your mom. She left. Your fiance, you said left. That's a horror in itself. Tell me something, Lawrence. Why haven't you left?
@@ -626,7 +626,7 @@ Yeah, but when it started to mess with other people, doing things to my daughter
 Pulling your hair.
 
 [00:31:17] Lawrence Notts:  
-Yeah, he had pulled my hair above my right ear, let me know he was there. That was his trademark. Before he'd start, the heavy But the thing of it is, they've got so much static electricity that I I took a compass. That girl took the one out here, said that there's a possibility I might present this much activity here that she wouldn't come back and work on it anymore because she said it caused her problems. But
+Yeah, he had pulled my hair above my right ear, let me know he was there. That was his trademark. Before he'd start, the heavy But the thing of it is, they've got so much static electricity that I took a compass. That girl took the one out here, said that there's a possibility I might present this much activity here that she wouldn't come back and work on it anymore because she said it caused her problems. But
 
 [00:31:51] Art Bell:  
 You took a compass in there like an electromagnetic compass,
@@ -689,7 +689,7 @@ Threw the dog down the hallway.
 Threw the dog, dog down the hallway, and he went and got under the couch. He wouldn't come back out.
 
 [00:35:55] Art Bell:  
-I I understand how the dog feels or felt. You say, you say your dog was killed by a car.
+I understand how the dog feels or felt. You say, you say your dog was killed by a car.
 
 [00:36:05] Lawrence Notts:  
 Yeah.
@@ -1001,7 +1001,7 @@ Everything else in the room was in perfect focus, but where that thing was at, i
 And is that essentially the same thing that you see with your eyes when you see it, or do you see more?
 
 [00:53:19] Lawrence Notts:  
-I I don't see it.
+I don't see it.
 
 [00:53:21] Art Bell:  
 Oh, you don't see it at all.
@@ -1076,7 +1076,7 @@ Yeah, he stays awake with lights, folks. We had some people join at the top of t
 Right.
 
 [00:56:52] Art Bell:  
-And if he allows darkness to occur, they they start in on him. Now, I'll tell you something, Lawrence. I I was talking to my wife, who knows something about this sort of thing, and she said you're going to have to make peace with these Native Americans, with the spirits. Somehow, she suggested that you do a planting there as a gesture. You know, plant trees. I don't know trees. Something.
+And if he allows darkness to occur, they they start in on him. Now, I'll tell you something, Lawrence. I was talking to my wife, who knows something about this sort of thing, and she said you're going to have to make peace with these Native Americans, with the spirits. Somehow, she suggested that you do a planting there as a gesture. You know, plant trees. I don't know trees. Something.
 
 [00:57:24] Lawrence Notts:  
 I did that around the graveyard.
@@ -1334,7 +1334,7 @@ Well, consciousness. Oh, what a realm that is. We have our unconscious, our subc
 Okay, but he was asking this entity questions, and it was answering by slapping him.
 
 [01:17:34] Katia Romanoff:  
-Right, right. That I think the angrier they are, and the more unfinished business that the spirit has, the more conscious it's going to be. And I know there are many that disagree and don't even believe in ghosts. They think that it's a psychological projection coming from the man's subconscious mind, and that's a very provocative theory. I I have struggled with that one for years. That ghosts are all in the mind. Having never seen a ghost, it makes us all doubters and skeptics. But hey,
+Right, right. That I think the angrier they are, and the more unfinished business that the spirit has, the more conscious it's going to be. And I know there are many that disagree and don't even believe in ghosts. They think that it's a psychological projection coming from the man's subconscious mind, and that's a very provocative theory. I have struggled with that one for years. That ghosts are all in the mind. Having never seen a ghost, it makes us all doubters and skeptics. But hey,
 
 [01:18:11] Art Bell:  
 If he's got photographs, videotape even better, and he does of the bed coming up off the floor.
@@ -1433,7 +1433,7 @@ I didn't even ask that. He is unable to sleep during nighttime hours at all. I m
 Yeah.
 
 [01:25:21] Art Bell:  
-You list five possibilities of dreams. Paranormal dreams. It says here correspondence between physical conditions such as illness or pregnancy, whatever, and dream content. Two, contact dreams, dreams in which the dead communicate with us. Three, paranormal dreams, precognitive, telepathic, clairvoyant. Four, lucid dreams, being aware that you're dreaming while in a dream. Our key to understanding the full range of consciousness, you say, and then five, past life dreams. Do our dreams show us our past lives? All fertile territory, no doubt, to talk about here on the air. But here it comes. The reason I called, in the first place, was because About a month ago, I think it's about a month ago. You know, times it gets hard. I should have kept a better record. I began to have dreams. I had dreams all my life. I know what dreams are, and sometimes they seem really very real. And but they always have involved me, and somewhere in the dream, I was in the dream. However, I began to have this series of dreams, gals, in which it's like. Here's the way I can only describe it with these words: It's like I was dropped right into the life of another person, and I wasn't me. I wasn't observing this like a third person, or like you'd read a third person description in a book or something like that. Gals, that was me. I became a different person. Now, in these dreams, I I know the places. I could go to the places. I know the people's names. I know my name. I know where I went to high school. I know what I did. I know where my locker was. It's a state that, other than a short stint in the air force, I never have set foot in. One dream, for example, in Mississippi, where I grew up. I mean, it's like I'm being dumped into somebody else's reality, And it's it completely is freaking me out. And it's not like any dream I've had in my life. Maybe it's a usual thing for other people, but oh man, not for me.
+You list five possibilities of dreams. Paranormal dreams. It says here correspondence between physical conditions such as illness or pregnancy, whatever, and dream content. Two, contact dreams, dreams in which the dead communicate with us. Three, paranormal dreams, precognitive, telepathic, clairvoyant. Four, lucid dreams, being aware that you're dreaming while in a dream. Our key to understanding the full range of consciousness, you say, and then five, past life dreams. Do our dreams show us our past lives? All fertile territory, no doubt, to talk about here on the air. But here it comes. The reason I called, in the first place, was because About a month ago, I think it's about a month ago. You know, times it gets hard. I should have kept a better record. I began to have dreams. I had dreams all my life. I know what dreams are, and sometimes they seem really very real. And but they always have involved me, and somewhere in the dream, I was in the dream. However, I began to have this series of dreams, gals, in which it's like. Here's the way I can only describe it with these words: It's like I was dropped right into the life of another person, and I wasn't me. I wasn't observing this like a third person, or like you'd read a third person description in a book or something like that. Gals, that was me. I became a different person. Now, in these dreams, I know the places. I could go to the places. I know the people's names. I know my name. I know where I went to high school. I know what I did. I know where my locker was. It's a state that, other than a short stint in the air force, I never have set foot in. One dream, for example, in Mississippi, where I grew up. I mean, it's like I'm being dumped into somebody else's reality, And it's it completely is freaking me out. And it's not like any dream I've had in my life. Maybe it's a usual thing for other people, but oh man, not for me.
 
 [01:27:59] Katia Romanoff:  
 Is it always the same?
@@ -1733,7 +1733,7 @@ But your soul, your memories, the energy that is you,
 Right?
 
 [01:47:44] Katia Romanoff:  
-Is it going to exist? I I often think that it's going to be stirred into the pool of souls. You sort of get stirred in and mixed up. So I think your dreams, your you're touching on memories of other lives, not necessarily lives that you lived, even, but yes, it could be. It could be reincarnation, but it could
+Is it going to exist? I often think that it's going to be stirred into the pool of souls. You sort of get stirred in and mixed up. So I think your dreams, your you're touching on memories of other lives, not necessarily lives that you lived, even, but yes, it could be. It could be reincarnation, but it could
 
 [01:48:07] Art Bell:  
 Be some of these lives that I've been in, or even the majority of them, have been lives that would have been parallel to my own. In other words, would have been going on when I was alive.
@@ -1763,7 +1763,7 @@ Are they still going on?
 Yes. May I ask you how many instances of what I have just described to you you've heard of before? Is it is it rare or common or what?
 
 [01:49:05] Katia Romanoff:  
-It's neither rare nor common. Somewhere in the middle there. I I hear say several cases of this per year. But now we've got many listeners, and it will be fun to see how many have experienced it. Just two weeks ago, I I had a similar report. Really? Yeah. And I thought, Wow.
+It's neither rare nor common. Somewhere in the middle there. I I hear say several cases of this per year. But now we've got many listeners, and it will be fun to see how many have experienced it. Just two weeks ago, I had a similar report. Really? Yeah. And I thought, Wow.
 
 [01:49:28] Art Bell:  
 Now, now I'm not a dream researcher, but I have never heard of this before. You know, until it happened to me, I'd not heard of it or any reports of it, or I'd never had anything about it on my show either. With people saying this was happening to them, I've never had that.
@@ -1820,7 +1820,7 @@ That's what I am a mouthpiece.
 Nightly contact with the other side with art.
 
 [01:52:05] Art Bell:  
-But but you see, not not really. I mean, well, in other words, I have been because I examine this because I have my own real honest curiosity about it. I've interviewed countless people, all kinds of areas of the paranormal, everything you can imagine in the paranormal world. I've interviewed, I've talked to these people, I've listened to them, I've listened to their stories, and. now it's getting me. I I can only presume that my mind has begun to open to these things, and so they are now coming to me, and it's pretty weird.
+But but you see, not not really. I mean, well, in other words, I have been because I examine this because I have my own real honest curiosity about it. I've interviewed countless people, all kinds of areas of the paranormal, everything you can imagine in the paranormal world. I've interviewed, I've talked to these people, I've listened to them, I've listened to their stories, and. now it's getting me. I can only presume that my mind has begun to open to these things, and so they are now coming to me, and it's pretty weird.
 
 [01:52:45] Katia Romanoff:  
 Yeah, all change is uncomfortable, but it's always a good thing. You're moving forward in your evolution, your personal evolution. We're all evolving. We're moving toward integration. That's what dreams help us do. Our dreams are the royal road to the subconscious, as Sigmund Freud said.
@@ -3068,7 +3068,7 @@ Shoot.
 You guys get to your destination, and your friend refuses to give you a gun.
 
 [03:11:54] Caller 9 (Wolfe):  
-Oh no! Well, should have. It gets worse. So I I just finished relating this whole story to him, right?
+Oh no! Well, should have. It gets worse. So I just finished relating this whole story to him, right?
 
 [03:12:01] Art Bell:  
 Yes.
@@ -3146,7 +3146,7 @@ The 18th.
 Okay. Okay. That's why, because I was at nine o'clock Pacific time. I was on the checking all the charts. I didn't see anything. Any X-ray flux. So you must be seeing it, because I know on your website you have that little solar watch panel.
 
 [03:16:36] Art Bell:  
-Yeah, it's not on that. Although it may be, I don't know. I I can only read you what in fact is reported in Space Science News for February 18th.
+Yeah, it's not on that. Although it may be, I don't know. I can only read you what in fact is reported in Space Science News for February 18th.
 
 [03:16:47] Caller 11:  
 Right, because that obviously, when that thing occurred, that X-ray flux, which is obviously the first, you know, thing the

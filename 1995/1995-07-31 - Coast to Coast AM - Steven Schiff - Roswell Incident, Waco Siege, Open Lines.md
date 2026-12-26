@@ -18,7 +18,7 @@ Good morning, Art. Thank you for having me on your program.
 Well, I think you're a good person to get up after two o'clock in the morning back there.
 
 [00:02:55] Steven Schiff:  
-Well, let me say first, I know we owe you one. I want to say to to you and to your listeners. I apologize. I was supposed to be on last evening, and a miscommunication solely on our side.
+Well, let me say first, I know we owe you one. I want to say to you and to your listeners. I apologize. I was supposed to be on last evening, and a miscommunication solely on our side.
 
 [00:03:07] Art Bell:  
 Well -
@@ -121,7 +121,7 @@ Not happy.
 Not happy at all. And, but the question is, what do you do about it? So
 
 [00:11:35] Art Bell:  
-A lot of us, by the way, that, that write to, to some of you, and this is certainly not a slam at you at all, Congressman, get very similar responses. I might add.
+A lot of us, by the way, that, that write to some of you, and this is certainly not a slam at you at all, Congressman, get very similar responses. I might add.
 
 [00:11:44] Steven Schiff:  
 Well, I hope we all of both parties try to try to serve our constituents as part of the obligation of the office. I think this this was all in about late 1993.
@@ -162,7 +162,7 @@ Oh, I imagine there was, you know, a little bit of hesitation just because the s
 Sure.
 
 [00:13:55] Steven Schiff:  
-But we talked about that, and and I made the - in fact, I've I've got to tell Art when I first got the request and decided to get into it, I took a deep breath because I know that, knew then that, that you get involved anywhere near flying saucers and little green men -
+But we talked about that, and and I made the - in fact, I've got to tell Art when I first got the request and decided to get into it, I took a deep breath because I know that, knew then that, that you get involved anywhere near flying saucers and little green men -
 
 [00:14:11] Art Bell:  
 That's right.
@@ -196,7 +196,7 @@ And go looking for this. I said, you know, if you have other requests that someo
 As you can get it done, yes.
 
 [00:15:35] Steven Schiff:  
-Exactly. And that brings us to the, I suppose, to the other end now, to, to yesterday, as a matter of fact, or Friday, excuse me, Friday. The GAO gave me their report, and under under their regulations, I had 30 days to keep it secret, essentially, while I, you know, to do whatever I wanted to do with it, and and before it became public,
+Exactly. And that brings us to the, I suppose, to the other end now, to yesterday, as a matter of fact, or Friday, excuse me, Friday. The GAO gave me their report, and under under their regulations, I had 30 days to keep it secret, essentially, while I, you know, to do whatever I wanted to do with it, and and before it became public,
 
 [00:16:00] Art Bell:  
 Right.
@@ -318,7 +318,7 @@ It could well have been. This does not mean that the people who wrote those arti
 
 In my judgment, the most potentially significant records possible were were not found, and the military can give no explanation as to as to who destroyed them or under what authority. It's my understanding the records I'm about to talk about were supposed to be permanent records, which mean not destroyed by anyone, and what I'm talking about are the outgoing messages from Roswell Army Air Field. Messages are an internal military communication system, like a telegraph.
 
-And I told the GAO that if we were going to find something, the most likely place to find something was there, because no matter what happened, there was enough national and even international interest in this that the military at Roswell would have been having to explain to to all their higher-ups what's going on.
+And I told the GAO that if we were going to find something, the most likely place to find something was there, because no matter what happened, there was enough national and even international interest in this that the military at Roswell would have been having to explain to all their higher-ups what's going on.
 
 [00:25:15] Art Bell:  
 Absolutely.
@@ -390,7 +390,7 @@ And time after time, I saw the report. They came back and said no.
 [00:29:55] Steven Schiff:  
 It's my understanding by those who've studied this incident far more than I have that, for example, the Central Intelligence Agency, which says in this report that they have no records on Roswell, was never point blank asked and responded in the past, and so that would be an accomplishment. As for example, the Federal Bureau of Investigation was asked point blank, "Do they have anything?" and and they have not. You know, they have their response, and there was essentially they say no, except that they did recognize the teletype I referred to a moment ago.
 
-I think probably the most important accomplishment was going back here to the fact that the Air Force acknowledged this wasn't a weather balloon, and it didn't take a rocket scientist, as they say, to to come to to that conclusion, but that was the first time that the military has said it wasn't what we've been saying for almost 50 years.
+I think probably the most important accomplishment was going back here to the fact that the Air Force acknowledged this wasn't a weather balloon, and it didn't take a rocket scientist, as they say, to come to to that conclusion, but that was the first time that the military has said it wasn't what we've been saying for almost 50 years.
 
 [00:30:52] Art Bell:  
 All right. Well, there is a survey out, just breaking news this morning, that about three out of four people do not trust the government. You are part of the government, so in behalf of the government, how do you respond to that? I mean, Roswell is a perfect situation that fits right into the mold, and we could go through the years and come forward to Waco today. And three out of four Americans don't trust the government. Should we believe this story, in your opinion, about the destroyed records?
@@ -472,7 +472,7 @@ If you want one, I'm going to give it to you right here. So let me just give peo
 
 Now now here is here is where to write, and I'm just reading this out of the report to order by mail. Write to the United States General Accounting Office, P.O. Box 6015, Gaithersburg, Maryland, and here's the zip code. They've got nine digits here, 20884-6015. 
 
-And this is the the the. I'm going to give the full name of the report and the document number, which is probably the most important thing here. The the document is entitled "Results of a Search for Records Concerning the 1947 Crash Near Roswell, New Mexico." And it has a an identification number as follows: GAO/NSIAD-95-187. And they say that's how you order one. We've we've had some delivered to our office in Washington, and we're sending some on to Albuquerque. And first come, first served basis, we'll hand them out to whoever whoever comes by. But that's how to get more of them.
+And this is the the the. I'm going to give the full name of the report and the document number, which is probably the most important thing here. The the document is entitled "Results of a Search for Records Concerning the 1947 Crash Near Roswell, New Mexico." And it has a an identification number as follows: GAO/NSIAD-95-187. And they say that's how you order one. We've had some delivered to our office in Washington, and we're sending some on to Albuquerque. And first come, first served basis, we'll hand them out to whoever whoever comes by. But that's how to get more of them.
 
 [00:37:40] Art Bell:  
 Excellent. All right. There is in London right now in England a man named Ray Santilli, who I had the pleasure of interviewing here not long ago. He claims to have come up with this film of the Roswell crash. Now, while the film is not out and won't be for a while yet for the general public, there are still photographs that are circulating. That, as a matter of fact, he gave me permission to publish in our newsletter, and they are fascinating.
@@ -516,7 +516,7 @@ Meaning August.
 That's right.
 
 [00:39:14] Steven Schiff:  
-So, and I know I've I've been told that Fox Broadcasting has purchased the U.S. rights.
+So, and I know I've been told that Fox Broadcasting has purchased the U.S. rights.
 
 [00:39:19] Art Bell:  
 Right.
@@ -768,7 +768,7 @@ The polite equivalent of "We're passing this on to the archive department."
 [00:57:59] Steven Schiff:  
 I don't think I don't think the memo got there necessarily. Here is the point: Secretary Bentsen is entirely correct when he says that the Treasury Department was out of responsibility, and and the Justice Department had taken it over.
 
-But this is all one government, and at the very least, what Secretary Bentsen should have done was pick up the telephone to the Attorney General and say, "My number two person has some concerns here. Perhaps he should come over and talk with you, or talk with somebody in your staff." If the attorney general had decided to proceed anyway, which which he had the authority to do, then Secretary Bentsen certainly could do nothing about that. But to but to get a warning like that and to just sit on it, I think that's that's inexplicable.
+But this is all one government, and at the very least, what Secretary Bentsen should have done was pick up the telephone to the Attorney General and say, "My number two person has some concerns here. Perhaps he should come over and talk with you, or talk with somebody in your staff." If the attorney general had decided to proceed anyway, which which he had the authority to do, then Secretary Bentsen certainly could do nothing about that. But to but to get a warning like that and to just sit on it, I think that's inexplicable.
 
 [00:58:47] Art Bell:  
 Janet Reno, shortly after the Waco incident tragedy, offered to resign. In retrospect, knowing what we now know, and maybe it's a little ahead of time since she'll be on the stand tomorrow, in effect, in front of you, should should the president have accept- you know, with regrets or whatever, accepted that resignation?
@@ -776,7 +776,7 @@ Janet Reno, shortly after the Waco incident tragedy, offered to resign. In retro
 [00:59:13] Steven Schiff:  
 Well, people are going to have to answer that for themselves. If it it it depends on what conclusions people come to. If the conclude- excuse me, if conclusions are that this was a mess and that caused by the government and Janet Reno is responsible, then I guess you could say the president should have accepted a resignation. If to turn it completely around, the government had an an impossibly difficult situation at least at the time the siege began, and all decisions were risky, and Janet Reno acted in good faith and did the best made the best possible choice, then there'd be no reason for such a resignation.
 
-Now we'll we'll all hear from the attorney general tomorrow. I want to say again that I think the crux of the attorney general's decision was what information were you given that it was based upon?
+Now we'll all hear from the attorney general tomorrow. I want to say again that I think the crux of the attorney general's decision was what information were you given that it was based upon?
 
 [01:00:03] Art Bell:  
 Right.
@@ -852,7 +852,7 @@ And just one example that demonstrates that is that they got military-type train
 That's the only reason to violate Posse Comitatus, as I understand.
 
 [01:07:03] Steven Schiff:  
-I don't know that I would say this violates the Posse Comitatus Act in training, but military policy was that this unit's purpose was this headquarters' purpose, actually called Joint Task Force Six. Its purpose was to to be involved in anti-drug efforts. The Bureau of Alcohol, Tobacco, and Firearms wanted military training for their agents, so they simply told the military, "This is a drug operation." It was never a drug operation. The search warrant and arrest warrant were always for firearms violations.
+I don't know that I would say this violates the Posse Comitatus Act in training, but military policy was that this unit's purpose was this headquarters' purpose, actually called Joint Task Force Six. Its purpose was to be involved in anti-drug efforts. The Bureau of Alcohol, Tobacco, and Firearms wanted military training for their agents, so they simply told the military, "This is a drug operation." It was never a drug operation. The search warrant and arrest warrant were always for firearms violations.
 
 Now I conclude from that that BATF misrepresented its mission to the military because it was the only way they could get this training, at least at least without having to reimburse the government for it, the military that is. And it's evidence that, by gosh, the only plan they had seriously in mind was they were going to charge up the hill and have a press conference. And that is a far graver situation, combined especially with, I think, a great deal of ineptness at the Treasury Department in its supervisory responsibility over this agency, which all goes a lot farther than whether supervisors in the field should have called it off at some point. So that's an issue too.
 
@@ -874,7 +874,7 @@ Well, I think I prefer to take a view in between.
 That's fine.
 
 [01:09:59] Steven Schiff:  
-Between that, I think one does not have to work for the present administration on the one hand, or be a member of a militia on the other to to be looking at this situation and meaning Waco and saying what's going on here. And to some extent, I think there's been been too much focus on on militias in the news media. I mean, whenever there's something said about Waco or BATF, the news media goes out of its way to bring someone from the militias up to talk about it. I'm not a member of any militia, and actually, except the one that's in the Constitution, and
+Between that, I think one does not have to work for the present administration on the one hand, or be a member of a militia on the other to be looking at this situation and meaning Waco and saying what's going on here. And to some extent, I think there's been been too much focus on militias in the news media. I mean, whenever there's something said about Waco or BATF, the news media goes out of its way to bring someone from the militias up to talk about it. I'm not a member of any militia, and actually, except the one that's in the Constitution, and
 
 [01:10:38] Art Bell:  
 You do it, you do acknowledge that one, right?
@@ -983,7 +983,7 @@ Hey, Art. Missed your show last night. We had a mix up at our at KTRH. This is K
 Houston, yes, sir.
 
 [01:18:51] Caller 4 (Kevin):  
-But I'm glad you're on tonight. I just had a general comment. I just I'm worried about the ability to trust the government on on any any large scale matters such as this or Roswell. I-
+But I'm glad you're on tonight. I just had a general comment. I just I'm worried about the ability to trust the government on any any large scale matters such as this or Roswell. I-
 
 [01:19:10] Art Bell:  
 Agree. I think that's a very important topic. With, I guess, beginning back, gee, with the Kennedy assassination or the Nixon problems, one after another of our government institutions have sort of fallen in the eyes of the American people to the degree now where three out of four people don't trust the American government, hopefully hearings like these hearings on Waco would restore some of that. Congressman, do you think it will?
@@ -1349,7 +1349,7 @@ Oh, I'm sorry, then.
 Oh, that's all right.
 
 [01:56:38] Caller 8:  
-I'm, I'm east of the Rockies.
+I'm east of the Rockies.
 
 [01:56:40] Art Bell:  
 Oh, you are. You are. All right, sir. Thank you. Give us a call back in about 17 minutes. I'm giving them 17 minutes to get through. They may not make it because of what you just heard. People I know don't. They just don't hear everything. But I'm trying. I'm trying. West of the Rockies, you're on the air. Hi. Whoops, push the button. Now you're on the air. Hi.
@@ -1422,7 +1422,7 @@ So we're kind of at that stage now.
 Yeah.
 
 [01:59:57] Art Bell:  
-But I'm, I'm being very careful. I mean, can you imagine what it's like? I got the sixteen pounder on my lap, and the little one who loves the death of just loves people, doesn't care two cents, and will come crawling over and crawl up on my neck while the big one's on my lap. That's really not. That's like a rocket ship ready to
+But I'm being very careful. I mean, can you imagine what it's like? I got the sixteen pounder on my lap, and the little one who loves the death of just loves people, doesn't care two cents, and will come crawling over and crawl up on my neck while the big one's on my lap. That's really not. That's like a rocket ship ready to
 
 [02:00:13] Caller 9 (Susan):  
 Launch. Well, I think it's really something how you found Shadow. How just came right up, you know, right on your shoulder.
@@ -1539,7 +1539,7 @@ Are they? Do they carry the whole show, or do they just?
 Well, I believe that there you'll get four hours of the show. Okay. From two to six in the morning, your time.
 
 [02:05:40] Caller 12:  
-Oh well, I'll I'll certainly try to listen. I I I goodness gracious, I don't know what to say. Well, but I am I are you you're nationwide, take it, of course? And
+Oh well, I'll certainly try to listen. I I I goodness gracious, I don't know what to say. Well, but I am I are you you're nationwide, take it, of course? And
 
 [02:05:52] Art Bell:  
 Oh yes.
@@ -1551,7 +1551,7 @@ Oh well,
 About 194 actually five or six affiliates now, something like that.
 
 [02:05:58] Caller 12:  
-Well, congratulations to to you, sir.
+Well, congratulations to you, sir.
 
 [02:06:00] Art Bell:  
 Thank you.
@@ -1789,7 +1789,7 @@ What, what would be something that we could do to remedy this?
 Well, the truth would go a long way toward that. If somehow, out of the hearings, whichever ones you want to talk about, Whitewater, if the truth came out, I mean, we were talking about this earlier. Safire was saying over the weekend, this is really serious. The president of the U.S. may have taken a bribe. That's the allegation. He may have covered it up, but if the Republicans find out that's true, they won't use it because they want him to be there so they can beat him in the elections.
 
 [02:21:51] Caller 16:  
-See, that's that's the big problem that most people don't understand. It doesn't make any difference if you're Republican or Democrat. Nobody wants to make the government seem like the whole thing's falling apart, you know, to hell in a handbasket.
+See, that's the big problem that most people don't understand. It doesn't make any difference if you're Republican or Democrat. Nobody wants to make the government seem like the whole thing's falling apart, you know, to hell in a handbasket.
 
 [02:22:04] Art Bell:  
 Exactly. I appreciate your call. Where are you?
@@ -2090,7 +2090,7 @@ No.
 Oh, okay. Words to the effect that the White House was to be kept informed throughout the course of the Waco events. It was dated March 1.
 
 [02:36:23] Art Bell:  
-Well, that's that's what the congressman that I just had on said.
+Well, that's what the congressman that I just had on said.
 
 [02:36:27] Caller 20 (Todd):  
 Yeah, evidently there's a paper trail though, if they will pursue it.
@@ -2471,7 +2471,7 @@ Yeah.
 And he mentioned a chemical called methylene chloride. Right. So I called my brother, the chemist, and the statement that Schumer was making - that he said, "Well, you know, people are accusing us of using flammable liquids in there," and he says, "As a matter of fact, methylene chloride would be a flame retardant."
 
 [02:54:38] Art Bell:  
-Well, well, only only if it's pooled on on the ground. If it's in aerosol form, in other words, a mist in the air. It's highly flammable.
+Well, well, only only if it's pooled on the ground. If it's in aerosol form, in other words, a mist in the air. It's highly flammable.
 
 [02:54:47] Caller 25:  
 Yeah, and here's the fine point of the thing. When I talked to my brother, the chemist, he said, "Well, look," he says, "anything that displaces air could be termed a flame retardant. You could have pure nitrogen in there, and of course, you would asphyxiate on that." And he says, "In certain conditions," and he says it depends on what they're using it for, "as a solvent or possibly as a carrier of the gas." But the thing, you know, but this is how they try to twist things around, you know, as far as when they try to.
@@ -2547,7 +2547,7 @@ Oh, I see. So now you're going to. Oh my! All right, thank you. So then, somehow
 
 I don't know about that. I'm willing to follow a logical train, but I don't see the train going down that particular track. I think the collision that occurred on the track we're already talking about is sufficient to be examined. Whether or not it'll be in fair detail, and the American people will perceive when it is over, they have the truth. I guess I admit I'm in doubt.
 
-God, this is all so dangerous. I worry so for this country, and you should too. It's still a great country. Do we really want to screw it up? Do we really want to break faith with the American people to to the degree that things become dangerous? Do we want to do that? I don't think so.
+God, this is all so dangerous. I worry so for this country, and you should too. It's still a great country. Do we really want to screw it up? Do we really want to break faith with the American people to the degree that things become dangerous? Do we want to do that? I don't think so.
 
 Wildcard line, you're on the air.
 
@@ -2564,7 +2564,7 @@ One thing that really bothers me, and and I haven't heard anybody really comment
 I know, but even even whether whether you're talking about allegations of child abuse or you're talking about possible weapons violations, none of it, none of it justifies all the people killed.
 
 [03:01:27] Caller 27:  
-Not a thing. That's that's the point, and I do not agree with David Koresh. I don't know him well enough to disagree. All I know is the way our government handled it was, in my opinion, very improper. They're using cop outs, very cheap cop outs that the Republicans seem to be allowing them to get away with, which I don't understand. Being a Republican myself, a moderate to conservative person, I'm very disappointed in the whole process. I don't really truly understand what's going on here. If there was no intention of ever getting to the truth, they should not have put the American people through this, allowing them to believe that the truth was going to come out. Now I listened to you prior to the hearing starting, and you were a man that sounded very excited that now America is going to know the truth. I shared that same feeling, Art. I thought it's time, but as we've watched the hearings, it's one of the largest farces I've seen pulled on the American people. And even though I am a moderate conservative Republican, I am so disappoint- disappointed in the actions of most of the Republicans involved that I don't see what hopes they have for next year, as far as another sweep such as we had in-
+Not a thing. That's the point, and I do not agree with David Koresh. I don't know him well enough to disagree. All I know is the way our government handled it was, in my opinion, very improper. They're using cop outs, very cheap cop outs that the Republicans seem to be allowing them to get away with, which I don't understand. Being a Republican myself, a moderate to conservative person, I'm very disappointed in the whole process. I don't really truly understand what's going on here. If there was no intention of ever getting to the truth, they should not have put the American people through this, allowing them to believe that the truth was going to come out. Now I listened to you prior to the hearing starting, and you were a man that sounded very excited that now America is going to know the truth. I shared that same feeling, Art. I thought it's time, but as we've watched the hearings, it's one of the largest farces I've seen pulled on the American people. And even though I am a moderate conservative Republican, I am so disappoint- disappointed in the actions of most of the Republicans involved that I don't see what hopes they have for next year, as far as another sweep such as we had in-
 
 [03:02:56] Art Bell:  
 You know, I'm starting- Thank you. I'm starting to care a lot less about them, the Republican hopes, the Democrat hopes, than I am for America. Is that a non-partisan expression for you, or what? I have hopes too, and I share a lot of conservative ideology, but I'm frankly scared to death of where we're headed right now. I really mean that. Scares the hell out of me.
@@ -2606,7 +2606,7 @@ Yes, you were surprised at Janet Reno refusing to accept any blame for this, act
 Yes, sir.
 
 [03:08:22] Caller 28:  
-That that didn't surprise me one little bit. Not I'm not saying this because of Janet Reno, because anybody who has had any experience in fighting the federal government, I mean high level bureaucrats, is going to tell you that bureaucrats have gotten to the point they think they're little gods and they never admit doing anything wrong. I mean that's just that's just their mindset. You know what they do is right because they do it because they can't do wrong. They're incapable of doing anything wrong. I'm sorry, that's that's just the way things have gotten.
+That that didn't surprise me one little bit. Not I'm not saying this because of Janet Reno, because anybody who has had any experience in fighting the federal government, I mean high level bureaucrats, is going to tell you that bureaucrats have gotten to the point they think they're little gods and they never admit doing anything wrong. I mean that's just that's just their mindset. You know what they do is right because they do it because they can't do wrong. They're incapable of doing anything wrong. I'm sorry, that's just the way things have gotten.
 
 [03:08:52] Art Bell:  
 Well, it's to a point now. I care much less about them than I do the relationship between the American people and what they perceive as their government. It's getting dangerous.
@@ -2755,7 +2755,7 @@ I- and no, I wasn't. I wasn't. In her case, you know, she mentioned that the doc
 [03:17:12] Art Bell:  
 All right, thank you. You seem to want to get that in a little too many times for my taste. Thank you very much.
 
-There's a lot of people in prison to slit your throat. You committed crime against children. You molest child. You go to prison. Your chances of getting out are not real good. They will hold Susan Smith without question in isolation. And as I said, it'll be hell on earth for however many years, unless she does commit suicide, and she may. She's she's got hell. What could be more hellish than to be behind bars for your adult life, thinking about what you did? Truly hellish.
+There's a lot of people in prison to slit your throat. You committed crime against children. You molest child. You go to prison. Your chances of getting out are not real good. They will hold Susan Smith without question in isolation. And as I said, it'll be hell on earth for however many years, unless she does commit suicide, and she may. She's got hell. What could be more hellish than to be behind bars for your adult life, thinking about what you did? Truly hellish.
 
 Wildcard line, you're on the air.
 

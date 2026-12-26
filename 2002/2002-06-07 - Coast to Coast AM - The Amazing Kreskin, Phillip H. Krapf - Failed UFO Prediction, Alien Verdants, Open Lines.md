@@ -421,7 +421,7 @@ Oh, really?
 Oh, yeah. From and I don't remember. I was talking to my publisher the other day. We were discussing this, and I said I don't remember if I put it in the book. I know I had it in my notes, but we had a discussion on this one time where they take a real, real long view of people's religions. They have great respect for people's religions, and they themselves are religious, and they do not get involved in make any judgments whatsoever on how people worship, and I think if I remember the discussion, that one of the reasons they don't interfere is that they feel that God has a plan for every species, and that they don't know what that plan is. They don't know what God's plan is. Let's say for the humans, whether we're supposed to, you know.
 
 [00:36:33] Art Bell:  
-You cannot imagine how interesting that is. You're suggesting they they believe in a creative force.
+You cannot imagine how interesting that is. You're suggesting they believe in a creative force.
 
 [00:36:39] Phillip H. Krapf:  
 Yes, they do.
@@ -436,7 +436,7 @@ We had we had discussions, and again, I don't remember if I put it in the book.
 That would be a big one to miss.
 
 [00:36:53] Phillip H. Krapf:  
-Ah, yeah. I I know, and I'm trying to think. I have to go back. I know. I remember the conversation. Quite frankly, that was that time when I was in with these aliens, when I was not, when I was kind of frozen out of the dinner meeting with the humans who were up there who didn't want me to kind of you know associate with them, and and so we had we had these discussions where I discovered their sense of humor. We discussed we discussed invisibility and reincarnation. We discussed all kinds of stuff in this kind of informal little dinner we had, and we had we had a heck of a good time.
+Ah, yeah. I know, and I'm trying to think. I have to go back. I know. I remember the conversation. Quite frankly, that was that time when I was in with these aliens, when I was not, when I was kind of frozen out of the dinner meeting with the humans who were up there who didn't want me to kind of you know associate with them, and and so we had we had these discussions where I discovered their sense of humor. We discussed we discussed invisibility and reincarnation. We discussed all kinds of stuff in this kind of informal little dinner we had, and we had we had a heck of a good time.
 
 [00:37:31] Art Bell:  
 Well, gee, you don't get into much of a conversation about reincarnation without talking about souls and creators and the nature of the universe.
@@ -532,7 +532,7 @@ Bedroom. Okay.
 Right. And I was actually thought I was there for an examination, but because that's what most people reported. that they were there for. By the way, the only difference between me, or one of the few differences between me and most other people, is that I simply happen to have written about my experiences. Most most most other people haven't written books about their experiences, so there are thousands of others also. But anyway, I was found out. I was recruited to help do a supporting role in an effort to establish diplomatic relations between aliens. That this species of aliens and us, and us, and the reason that they're doing that, they are now choosing now to do that is that this is this is the way they work. When they when a species is on the verge of going into deep space, it's at that point that they make contact and they establish diplomatic relations. If they can, if they can't, then the species doesn't go into space. They keep them isolated.
 
 [00:45:14] Art Bell:  
-Yeah, I think that's a very very very important piece of background in view of the message you know that we we just heard in the last half hour.
+Yeah, I think that's a very very very important piece of background in view of the message you know that we just heard in the last half hour.
 
 [00:45:21] Phillip H. Krapf:  
 Right.
@@ -601,7 +601,7 @@ Didn't give they didn't give me any any figures like that, but they did say I th
 Maybe quarantined would be a good word.
 
 [00:49:04] Phillip H. Krapf:  
-Yeah, quarantined. I guess. Yeah, right. Yeah, they use the word isolation. They they isolate them, but I guess quarantine is a good word too. About 200 species right now, and so you know, I don't know what. But they said also that there are a number of members in the organization who had been quarantined at one time, isolated, and who have then you know got their act together and have proved themselves worthy of being accepted, and so they have been accepted.
+Yeah, quarantined. I guess. Yeah, right. Yeah, they use the word isolation. They isolate them, but I guess quarantine is a good word too. About 200 species right now, and so you know, I don't know what. But they said also that there are a number of members in the organization who had been quarantined at one time, isolated, and who have then you know got their act together and have proved themselves worthy of being accepted, and so they have been accepted.
 
 [00:49:37] Art Bell:  
 So, in other words, they might stop back and see if anything crawled out of the ashes other than cockroaches.
@@ -1170,13 +1170,13 @@ I get a lot of flack over that.
 Yeah, and I'm sure you do. I went around and you talked to a lot of people, sir. There you go. So and it's happening everywhere.
 
 [01:25:42] Art Bell:  
-So I I agree. So I don't know how we're going to come out of this.
+So I agree. So I don't know how we're going to come out of this.
 
 [01:25:46] Caller 5:  
 I don't know. I was born in '62. So when I was born, there was something sort of like happening like this. So I don't know. It's wild.
 
 [01:25:57] Art Bell:  
-There sure was. It is wild. Thank you very much. Yeah. I I agree. I know it seems duplicitous. Probably isn't the right word. Just not not really workable. I mean, on the one side, nobody wants war. Nobody really and nobody with any sanity wants war. Oh, by the way, don't forget the insanity test on my website. I'd love to get some comments on that, either in fast blast or here on phone lines. It's really fun. You'll really enjoy this. It'll take you about one minute. It's under what's new, and it reads the insanity test. Be sure you have your computer speakers on. Take the insanity test. It comes from apparently Cornell University. If you look at the URL, it's a Cornell URL, and it's really worth the look see and the listen. The insanity test on my website now. Want to know how you make out? East of the Rockies, you're on the air. Hi. Hello.
+There sure was. It is wild. Thank you very much. Yeah. I agree. I know it seems duplicitous. Probably isn't the right word. Just not not really workable. I mean, on the one side, nobody wants war. Nobody really and nobody with any sanity wants war. Oh, by the way, don't forget the insanity test on my website. I'd love to get some comments on that, either in fast blast or here on phone lines. It's really fun. You'll really enjoy this. It'll take you about one minute. It's under what's new, and it reads the insanity test. Be sure you have your computer speakers on. Take the insanity test. It comes from apparently Cornell University. If you look at the URL, it's a Cornell URL, and it's really worth the look see and the listen. The insanity test on my website now. Want to know how you make out? East of the Rockies, you're on the air. Hi. Hello.
 
 [01:27:01] Caller 6:  
 Hello.

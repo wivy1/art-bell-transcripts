@@ -516,7 +516,7 @@ Well, we have the company PSI TECH. In addition to our training and our high-lev
 Right.
 
 [01:05:17] Edward A. Dames:  
-We we began to download data indicating that human babies would be dying, so many human babies. And so I won't get into all the technical aspects of this. But to make long story short, here it appears that we're dealing with a very immunosuppressed planet. In technological shorthand, babies will begin to die. I think because of because of this, many human babies. We, if you look at the surroundings now in terms of the biosphere, we will probably not have any frogs left on the on the planet, and
+We began to download data indicating that human babies would be dying, so many human babies. And so I won't get into all the technical aspects of this. But to make long story short, here it appears that we're dealing with a very immunosuppressed planet. In technological shorthand, babies will begin to die. I think because of because of this, many human babies. We, if you look at the surroundings now in terms of the biosphere, we will probably not have any frogs left on the on the planet, and
 
 [01:06:00] Art Bell:  
 I've seen I've seen stories about disappearing frogs.
@@ -1104,7 +1104,7 @@ Yeah, it's a hard call. There, you know, once you commit yourself, it's somethin
 Yeah.
 
 [02:10:49] Caller 15:  
-I mean, hey, we we like you out there. Hey, that 5 foot egg thing-that was a joke.
+I mean, hey, we like you out there. Hey, that 5 foot egg thing-that was a joke.
 
 [02:10:54] Art Bell:  
 Well, you've got look. You know, in a lot of ways, I I admire. I have always been myself a practical joker.

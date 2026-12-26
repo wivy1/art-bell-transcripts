@@ -1442,7 +1442,7 @@ Hard to say. Very hard to say.
 Maybe it's just one of those things that people know and they don't go out and try and prove. I don't know why.
 
 [01:59:05] Ramon E. Lopez:  
-Yeah, but I have heard of people who have who have looked at. In fact, there was some study in Moscow looking at things like suicide rates and the lunar cycle, and they found a correlation. So maybe there is something there, but what what do you mean by something is there? That's the real question. Is that what is is there cause and effect? Are there other things that are playing out that cause these two things to operate in in cycles? You know, so the sunspot number is a very good example of that. That people try to correlate that with everything from the stock market to whatever you can think of. They try to look at is there a correlation between human behavior and human behavior or whatever. The most famous correlation with the sunspot cycle was the level of lake in Tanzania, and for a couple of decades, the data were very clear. I mean, it was very closely tied to the sunspot cycle, and so the researchers published a paper saying, you know, we've got 20 some years of data, and this looks really good. And people looked at it and said, yeah, this looks really good. And shortly after that paper was published, the correlation went away. Even though for 20 years it had been in cycle, in phase, at a very high confidence level, it just went away. Something else was happening.
+Yeah, but I have heard of people who have who have looked at. In fact, there was some study in Moscow looking at things like suicide rates and the lunar cycle, and they found a correlation. So maybe there is something there, but what what do you mean by something is there? That's the real question. Is that what is is there cause and effect? Are there other things that are playing out that cause these two things to operate in cycles? You know, so the sunspot number is a very good example of that. That people try to correlate that with everything from the stock market to whatever you can think of. They try to look at is there a correlation between human behavior and human behavior or whatever. The most famous correlation with the sunspot cycle was the level of lake in Tanzania, and for a couple of decades, the data were very clear. I mean, it was very closely tied to the sunspot cycle, and so the researchers published a paper saying, you know, we've got 20 some years of data, and this looks really good. And people looked at it and said, yeah, this looks really good. And shortly after that paper was published, the correlation went away. Even though for 20 years it had been in cycle, in phase, at a very high confidence level, it just went away. Something else was happening.
 
 [02:00:35] Art Bell:  
 Well, maybe there is a relationship between the sun cycle, for example, or what the sun's doing, and the stock market. In which case, the Enron and WorldCom execs could point to the sun as
@@ -1520,7 +1520,7 @@ And and they've flown a couple of spacecraft with that, including satellites tha
 Wow.
 
 [02:04:20] Ramon E. Lopez:  
-Electricity to accelerate the gas because with normal chemical propulsion, burning stuff, you can only get about 8 kilometers per second, or so in in thrust, but with electric propulsion, in principle, you could get hundreds of kilometers per second of thrust. So a very small amount of propellant will push you a lot further. So there are all kinds of ideas for interesting and novel ways to move spacecraft around, and solar sails are one of them. I think solar sails will fly.
+Electricity to accelerate the gas because with normal chemical propulsion, burning stuff, you can only get about 8 kilometers per second, or so in thrust, but with electric propulsion, in principle, you could get hundreds of kilometers per second of thrust. So a very small amount of propellant will push you a lot further. So there are all kinds of ideas for interesting and novel ways to move spacecraft around, and solar sails are one of them. I think solar sails will fly.
 
 [02:04:52] Art Bell:  
 You do?
@@ -1664,7 +1664,7 @@ Well, I don't know very much about bees, although I have read that some bees do 
 Let's talk ozone for a second, because I have a lot of friends in Australia, New Zealand, and I'm told that the children there are required to wear head cover. They're actually required to wear head cover because, of course, toward the Antarctic, getting closer and closer, there's not as much ozone, and so radiation is just blasting through to the degree that it becomes dangerous for people on the ground. Doctor,
 
 [02:19:01] Ramon E. Lopez:  
-Yeah, anytime you're getting a lot of sunlight, actually, you you do have to be careful, and I always put on you know sunscreen when when I go to the beach and stuff like that.
+Yeah, anytime you're getting a lot of sunlight, actually, you do have to be careful, and I always put on you know sunscreen when when I go to the beach and stuff like that.
 
 [02:19:10] Art Bell:  
 Yeah, but and the ozone hole has actually made it to above you.

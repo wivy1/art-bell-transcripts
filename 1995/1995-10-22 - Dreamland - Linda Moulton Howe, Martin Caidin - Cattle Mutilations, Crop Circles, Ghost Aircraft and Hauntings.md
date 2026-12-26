@@ -574,7 +574,7 @@ They've seen things, but not one single astronaut will say flatly he's seen some
 The closest that I've heard is Neil Armstrong, who has made some very cryptic, unusual statements. Most recently at the White House, about things out there that we can barely imagine, and you know he hints at what might be there, as though he wants to tell but can't.
 
 [01:02:37] Martin Caidin:  
-It's tough to explain or to break down because even Gordon Cooper, when he was stationed in in northern Europe with NATO, reported seeing discs flying so far overhead they could not intercept them with their F-84 Thunderjet fighters. But then, not being able to explain something doesn't give us the right to extrapolate what it might be a fact?
+It's tough to explain or to break down because even Gordon Cooper, when he was stationed in northern Europe with NATO, reported seeing discs flying so far overhead they could not intercept them with their F-84 Thunderjet fighters. But then, not being able to explain something doesn't give us the right to extrapolate what it might be a fact?
 
 [01:03:00] Art Bell:  
 That's right.
@@ -1411,7 +1411,7 @@ Absolutely.
 Why do you think that would be?
 
 [02:04:55] Martin Caidin:  
-Because of the energy being expended, both in in the munitions and the movement of all these different forces. Well, you can't move an army without generating a field of electricity, without generating an energy field all about you. It's just like a small ship going through the ocean compared to the Queen Mary. One's going to raise hell as it goes through the water. All they're doing is simply going straight ahead.
+Because of the energy being expended, both in the munitions and the movement of all these different forces. Well, you can't move an army without generating a field of electricity, without generating an energy field all about you. It's just like a small ship going through the ocean compared to the Queen Mary. One's going to raise hell as it goes through the water. All they're doing is simply going straight ahead.
 
 [02:05:18] Art Bell:  
 All right. And this: take a commercial pilot today. If he sees something like a UFO, I mean, remember close encounters. Do you want to report one of those? I don't want to report one of those things. That's correct. The question is, what does a pilot face when he reports a UFO?

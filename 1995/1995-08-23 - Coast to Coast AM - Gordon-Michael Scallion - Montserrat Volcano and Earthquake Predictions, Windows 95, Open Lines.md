@@ -1402,7 +1402,7 @@ Clinton, and I'll explain that. Scallion. The reason he has such accuracy in his
 Yes. Yes.
 
 [02:12:58] Caller 26 (Doctor Democrat):  
-He can't lose. He he provides cover for every prediction he has. Now let's take a look at the West Coast prediction from Vancouver to Baja.
+He can't lose. He provides cover for every prediction he has. Now let's take a look at the West Coast prediction from Vancouver to Baja.
 
 [02:13:07] Art Bell:  
 Yes.
@@ -1458,7 +1458,7 @@ Well, the polls now are on my side.
 Oh yeah.
 
 [02:18:34] Art Bell:  
-And the campaign that he he did last also is on my side. Oh, by the way, you know, I heard the other day. I said, and everybody said, it looked like George Bush almost was uninterested in the campaign. Was not doing well. Seemed to not have his act together. There was a report that George Bush was having heart trouble during the campaign.
+And the campaign that he did last also is on my side. Oh, by the way, you know, I heard the other day. I said, and everybody said, it looked like George Bush almost was uninterested in the campaign. Was not doing well. Seemed to not have his act together. There was a report that George Bush was having heart trouble during the campaign.
 
 [02:19:00] Caller 27:  
 Yeah.
@@ -1839,7 +1839,7 @@ Mm-hmm.
 And I absolu… you know, I'm no, uh, 100% Caribbean expert either, but I don't…
 
 [02:34:59] Art Bell:  
-Well, he mentioned. He mentioned. Excuse me. He he mentioned the adjacency to Martinique, and I know exactly where Martinique is. I was there three years ago, so I promise you that's in the Caribbean.
+Well, he mentioned. He mentioned. Excuse me. He mentioned the adjacency to Martinique, and I know exactly where Martinique is. I was there three years ago, so I promise you that's in the Caribbean.
 
 [02:35:14] Caller 30 (Dan):  
 Well, I'll do a little more checking on it. Pull out my localized maps and see what I can find out.

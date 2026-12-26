@@ -247,7 +247,7 @@ Yes, they do. They show a definite object in the tail.
 Can you make estimates, Doctor, of how large this companion is?
 
 [00:12:10] Lee Shargel:  
-At this time, right now, I I have not myself, nor have my colleagues, completed an analysis to determine exactly how big it is.
+At this time, right now, I have not myself, nor have my colleagues, completed an analysis to determine exactly how big it is.
 
 [00:12:18] Art Bell:  
 Well, one thing is clear, Doctor, and that is that astronomical circles are absolutely buzzing. I mean, absolutely buzzing, but all below the surface. In other words, nobody's willing to come forward so far, with the exception of yourself.

@@ -173,7 +173,7 @@ Two days ago.
 Two days ago? Yeah. You just you went down to your safety deposit box and just said to yourself, you know, I haven't seen that piece of that UFO in a long time. I'm just going to take it out and take a look, or what?
 
 [00:13:20] James Hughes:  
-Well, no, we had a little meeting here. There was about six six people here who were interested in it, and we just haven't formed any formal group yet? But we wanted to see, and everybody we passed the piece around. Everybody looked at it and had an opinion. And as I say, my I have a theory that anti gravity gravity should have a layered structure. And when when I saw that this piece actually actually had a layered structure, I was amazed. Now the the layered structure was suggested by someone on the telephone because of the ad. Somebody on the telephone called and said, " Have Have you considered a layered structure?" And I said, " My God!" I I thought, " my God, here I am, 44 years with this thing,
+Well, no, we had a little meeting here. There was about six six people here who were interested in it, and we just haven't formed any formal group yet? But we wanted to see, and everybody we passed the piece around. Everybody looked at it and had an opinion. And as I say, my I have a theory that anti gravity gravity should have a layered structure. And when when I saw that this piece actually actually had a layered structure, I was amazed. Now the layered structure was suggested by someone on the telephone because of the ad. Somebody on the telephone called and said, " Have Have you considered a layered structure?" And I said, " My God!" I I thought, " my God, here I am, 44 years with this thing,
 
 [00:14:18] Art Bell:  
 Right?
@@ -203,7 +203,7 @@ Yes.
 What properties it has and what it's made out of?
 
 [00:15:32] James Hughes:  
-Yes, yes, I have. First of all, I did my own testing, and I found that it would not the the metal would not dissolve in concentrated nitric acid, but it turned into a white, yellowish powder. But it did not dissolve. And chemistry books say that apparently that all nitrates are soluble. But then we went to the professional testers, and I had I had Lehigh University test the piece, and they said it was made of indium antimonide.
+Yes, yes, I have. First of all, I did my own testing, and I found that it would not the metal would not dissolve in concentrated nitric acid, but it turned into a white, yellowish powder. But it did not dissolve. And chemistry books say that apparently that all nitrates are soluble. But then we went to the professional testers, and I had I had Lehigh University test the piece, and they said it was made of indium antimonide.
 
 [00:16:09] Art Bell:  
 What the heck is that?
@@ -259,7 +259,7 @@ Oh, it morphs. You said?
 Well, I mean, you said you got two reports of it being. Listen, hold on. We're at a break point. I've really got to get this straightened out in my own mind. How are you this morning, James Hughes? Is here? He wants nine million bucks. You absolutely know God is smiling on you, and He brings you people like James Hughes, who put an ad in Florida Today for anybody who wants to save America's greatness for nine million dollars, because he's got a piece. He's got the secret. It may be the secret of anti-gravity, and that that would easily, easily be worth nine million dollars, probably nine billion dollars actually. So on the one hand, sounds like a lot of money. Definitely nothing you could do this payday, right? But the other hand, if it really was or is anti-gravity, nine million dollars would be a great bargain. More in a moment. Oh, the Internal Revenue Service-they'll be interested in James if he gets his nine million. James, welcome back. You're back on the air again. Hi. Hi. Okay. So, by the way, somebody writes to me. Mark in Phoenix sends me on the computer. Art, pure antimony is very rare on Earth. It must be extracted from an ore. So, antimony would be very rare, huh?
 
 [00:19:52] James Hughes:  
-Well, I really don't know how rare it is. We were studying it, studying some of its properties, but the the commonality of it, the percentage of it, I'm not, I don't know.
+Well, I really don't know how rare it is. We were studying it, studying some of its properties, but the commonality of it, the percentage of it, I'm not, I don't know.
 
 [00:20:04] Art Bell:  
 So was there any? I don't know how much testing they did, but they can actually do all kinds of interesting tests and see if there's any sort of not just radiation, radiation coming from it, but whether it's got offworldly counts in it, I can't exactly remember what it is. But they can actually determine if something comes from Earth or elsewhere.
@@ -349,7 +349,7 @@ About three weeks.
 Three weeks. Will there come a time when when it'll have to be reduced more yet to stay in?
 
 [00:22:51] James Hughes:  
-No, well, not according to them. There will come a time when the the offer stops. But they said that they said like yesterday or day before that they had no intention of dropping the offer at that present time.
+No, well, not according to them. There will come a time when the offer stops. But they said that they said like yesterday or day before that they had no intention of dropping the offer at that present time.
 
 [00:23:05] Art Bell:  
 Yeah. Okay. Good. And now I heard. I'm sure. I'm Darn. I'm sure I heard earlier on USA Radio News that you had this for sale. They talked about your ad, and then they said... I'm sure they said. I thought they said something about you're already being offered seven million and change.
@@ -379,7 +379,7 @@ Yes.
 And so I guess you're probably regretting not having done it right on the spot, or were you insulted?
 
 [00:23:55] James Hughes:  
-No, I wanted a certified check, and he went to the bank to get a certified check. In fact, from the bank, he accidentally dialed my house, and I heard him talking to the bank. You know, right. And the the deal should have gone through then.
+No, I wanted a certified check, and he went to the bank to get a certified check. In fact, from the bank, he accidentally dialed my house, and I heard him talking to the bank. You know, right. And the deal should have gone through then.
 
 [00:24:14] Art Bell:  
 But boy, I tell you, life will give you ups and downs, huh?
@@ -511,7 +511,7 @@ Sure. As a matter of fact, if if you like the video footage that we took the day
 Right.
 
 [00:27:27] Paul:  
-What we'd like to do is retake those video shots, and I could even even send a video because really the the piece itself, the the thing that's unusual about it is that each of the sides does show different different.
+What we'd like to do is retake those video shots, and I could even even send a video because really the piece itself, the thing that's unusual about it is that each of the sides does show different different.
 
 [00:27:41] Art Bell:  
 Oh no, I'm with you all the way. You don't happen to have a digital camera of any kind? Do you?
@@ -580,10 +580,10 @@ Yeah. Actually, what I'll do is I'll send you a link too. That because last last
 Even that'd be all right. If you fire me a link, I'll get that up.
 
 [00:28:34] Paul:  
-Yeah, the the link that I'm talking about has to do with indium antimonide, and one one of the uses that I looked up yesterday on the internet talks about using it for semiconductors. But the the article that I was reading about today talks about using it in layers, and that's what caught my attention in the article was that they're talking about nanotechnology and layering to such a degree that so so micro so micro that that it's like four four atoms wide.
+Yeah, the link that I'm talking about has to do with indium antimonide, and one one of the uses that I looked up yesterday on the internet talks about using it for semiconductors. But the the article that I was reading about today talks about using it in layers, and that's what caught my attention in the article was that they're talking about nanotechnology and layering to such a degree that so so micro so micro that that it's like four four atoms wide.
 
 [00:29:10] Art Bell:  
-You know, I have a a very similar piece, is very very interesting, and I've had that for years. It is also a layered piece, and it's a whole other story. Anyway, I if you could get me some JPEGs and and get me that link, we'll get up the information on all of this.
+You know, I have a very similar piece, is very very interesting, and I've had that for years. It is also a layered piece, and it's a whole other story. Anyway, I if you could get me some JPEGs and and get me that link, we'll get up the information on all of this.
 
 [00:29:32] Paul:  
 Okay, sure, no problem. I'll put I'll put Jim back on.
@@ -595,7 +595,7 @@ Okay, very good. Okay, James.
 Yeah. Hi, Arthur.
 
 [00:29:41] Art Bell:  
-Hi there. Okay, good. Well, then he knows exactly what to send me because I'm sure that everybody would like a a look at this. Okay. For again, 44 years, a Jim. That's sure a long time. And I I did people come to you and say, look, bring it out. We're going to have a meeting. We want to see what you've got. Or, I mean, I still don't quite understand how, after all this time, and why, you decided to suddenly bring it out.
+Hi there. Okay, good. Well, then he knows exactly what to send me because I'm sure that everybody would like a look at this. Okay. For again, 44 years, a Jim. That's sure a long time. And I I did people come to you and say, look, bring it out. We're going to have a meeting. We want to see what you've got. Or, I mean, I still don't quite understand how, after all this time, and why, you decided to suddenly bring it out.
 
 [00:30:10] James Hughes:  
 Well, part of this is due to my own theory of the universe, which the establishment has never seen fit to publish a single a single word of it.
@@ -904,7 +904,7 @@ And you can send these golems because it's based on the old myth of the golem. T
 So they're only good for one day.
 
 [00:47:24] David Brin:  
-They're good for one day, and their only hope of continuing to survive is before they dissolve. At the end of the day, they come home and they download the day's memories back into you. And so, if it works right, you've essentially been two places. So and you don't care about the the death or the dissolving of the golem's body.
+They're good for one day, and their only hope of continuing to survive is before they dissolve. At the end of the day, they come home and they download the day's memories back into you. And so, if it works right, you've essentially been two places. So and you don't care about the death or the dissolving of the golem's body.
 
 [00:47:44] Art Bell:  
 So they have a they have a volatile memory then.
@@ -916,7 +916,7 @@ That's right. And at the end of the day, you simply download the golem's memory.
 Does the does the resulting short-term memory have self-awareness.
 
 [00:48:06] David Brin:  
-Oh yes, in fact, as a matter of fact, in the novel, I take the the detective. It's a it's a it's a detective story. It's it has all the rhythms of a noir murder mystery. I love those. The the detective basically makes three or four copies at the beginning of the day, and I follow several of them. And he notes wryly that a number of his dittos have been shot and killed and drowned over the years.
+Oh yes, in fact, as a matter of fact, in the novel, I take the detective. It's a it's a it's a detective story. It's it has all the rhythms of a noir murder mystery. I love those. The detective basically makes three or four copies at the beginning of the day, and I follow several of them. And he notes wryly that a number of his dittos have been shot and killed and drowned over the years.
 
 [00:48:34] Art Bell:  
 Really?
@@ -931,7 +931,7 @@ I'm able I'm able to follow the conventions of the murder mystery a little more 
 This is set then in a time where creating Kiln People is a regular thing.
 
 [00:48:59] David Brin:  
-We actually, that's a very good point, Art. One of the things that you have in an awful lot of fiction, whether it's science fiction or murder mysteries or whatever, is a tendency to go with a cliche that's really started bugging me, and that is you take whatever's different, whatever's unusual, and you give it to some conspiratorial secret cabal. You give it to some secret government agency. You give it to some dark corporation. You give it to some rich guy or some mad scientist, and that's actually getting to be a bit tedious because what it is, it's the idiot plot. It's the the most extreme example of the idiot plot is a dozen spoiled white teenagers enter a haunted house. The lights go out. Somebody screams, and then someone says, "I know. Let's split up."
+We actually, that's a very good point, Art. One of the things that you have in an awful lot of fiction, whether it's science fiction or murder mysteries or whatever, is a tendency to go with a cliche that's really started bugging me, and that is you take whatever's different, whatever's unusual, and you give it to some conspiratorial secret cabal. You give it to some secret government agency. You give it to some dark corporation. You give it to some rich guy or some mad scientist, and that's actually getting to be a bit tedious because what it is, it's the idiot plot. It's the most extreme example of the idiot plot is a dozen spoiled white teenagers enter a haunted house. The lights go out. Somebody screams, and then someone says, "I know. Let's split up."
 
 [00:49:47] Art Bell:  
 Yes.
@@ -1216,7 +1216,7 @@ The rights of a person.
 But but let's back up from that. Let's just say a rich person wants a clone of himself or herself. Do you have any problem with somebody being able to order such, you know, and pay for it?
 
 [01:09:12] David Brin:  
-Well, it all depends. I, I am in favor of any child who's born being born into a loving family, and I'm not in favor of manipulative people treating a child like chattel property. Now, if a person, if a a husband and a wife want to give birth to a to the husband's twin, which is in effect what's going on. Yeah,
+Well, it all depends. I, I am in favor of any child who's born being born into a loving family, and I'm not in favor of manipulative people treating a child like chattel property. Now, if a person, if a husband and a wife want to give birth to a to the husband's twin, which is in effect what's going on. Yeah,
 
 [01:09:41] Art Bell:  
 That's right.
@@ -1237,7 +1237,7 @@ Maybe there's none. I don't know. I was just curious how you.
 Well, I would like to make sure that that child is loved. I'd like to make sure first off that there's not a huge expectation that this is going to be a duplicate of this person because he's not. He's going to be raised differently, and that he deserves to run his own life.
 
 [01:10:14] Art Bell:  
-All right. What about the the prospect then taking another leap, and that is, it would be possible to have designer people. For example, you could you could certainly in the cloning process ensure that some functions of the brain are essentially disabled, and that this being is and would be a very nice, happy, fulfilled, willing slave.
+All right. What about the prospect then taking another leap, and that is, it would be possible to have designer people. For example, you could you could certainly in the cloning process ensure that some functions of the brain are essentially disabled, and that this being is and would be a very nice, happy, fulfilled, willing slave.
 
 [01:10:44] David Brin:  
 Well, again, we have to make decisions ourselves in ways that that well, it goes back to what we were talking about before. The ideal set of laws for Americans is law is a set of laws that lets us have our cake and eat it. In other words, we're used to trying our best to get the good and eliminate the bad, and we've been very, very good at it.
@@ -1276,7 +1276,7 @@ Well, look. We are heading into a world in which there are going to be a lot of 
 Well, there's nothing ambiguous about the fact that stem cells, which are retrieved from very early fetuses, could save your life, could prolong life, could change humanity in so many ways that we can begin only begin to even imagine them. They're so fantastic.
 
 [01:13:41] David Brin:  
-Well, I agree with you there, and the the point that I'm getting at is that the instinct, the general trend to want to protect human life, to want to protect innocent life, is a good one. But the tendency to believe that we must regulate, find some on-off switch, and say that there is where human life begins. Look, some of my science fiction deals with this issue.
+Well, I agree with you there, and the point that I'm getting at is that the instinct, the general trend to want to protect human life, to want to protect innocent life, is a good one. But the tendency to believe that we must regulate, find some on-off switch, and say that there is where human life begins. Look, some of my science fiction deals with this issue.
 
 [01:14:08] Art Bell:  
 Isn't it worthy trying to figure out when it does begin?
@@ -1288,7 +1288,7 @@ Oh, oh, it's worthy to argue the point.
 No, no, no, no. Forget arguing. Although it's fun, I was thinking, isn't it worthy to pursue the knowledge of when it actually does begin?
 
 [01:14:22] David Brin:  
-But, but we honestly don't know. There is a huge ambiguity during gestation, during the development of the fetus. For instance, two thirds of embryos that are that are created by fertilization inside a a human woman self abort. I mean, you know, if if if this was such a terrible thing, why would that be allowed to happen? It's because there's an editing process that goes on during the first three months. In any event, there's a choice that the mother makes. Well, this one's this one's not working out. I don't want this.
+But, but we honestly don't know. There is a huge ambiguity during gestation, during the development of the fetus. For instance, two thirds of embryos that are that are created by fertilization inside a human woman self abort. I mean, you know, if if if this was such a terrible thing, why would that be allowed to happen? It's because there's an editing process that goes on during the first three months. In any event, there's a choice that the mother makes. Well, this one's this one's not working out. I don't want this.
 
 [01:14:57] Art Bell:  
 Kind of a quality, natural quality control process.
@@ -1386,7 +1386,7 @@ Well, first off, while it's on my mind, say hi to Dean Koontz when he's on the a
 I sure will.
 
 [01:20:36] David Brin:  
-The the interesting thing about all of these daring things is, of course, that I'm not trained as a biologist. I simply, as a science fiction author, I get used to the notion that I can go out and make friends with people in any walk of life or any area of expertise that I that I want. And people out there listening should understand that as well. In any of these fields, it's possible to subscribe to a magazine, or get videos, or watch PBS, or learn more about any field that you like. And this didn't used to be the case. Back in the older civilizations, the priesthoods, who were the ones who said we know how the world works, we know the rules of this cosmos, they would pat the common man on the head and say you wouldn't understand. Today's high priests of knowledge, scientists, well, the very best of them. Maybe a lot of the average ones may be smug, but the very best of them compete with each other to get on PBS or to write magazine articles, to write popular books. So, whatever your interest is, there is some level at which you can find something at `Amazon.com`. You can find a magazine like Science News,
+The interesting thing about all of these daring things is, of course, that I'm not trained as a biologist. I simply, as a science fiction author, I get used to the notion that I can go out and make friends with people in any walk of life or any area of expertise that I that I want. And people out there listening should understand that as well. In any of these fields, it's possible to subscribe to a magazine, or get videos, or watch PBS, or learn more about any field that you like. And this didn't used to be the case. Back in the older civilizations, the priesthoods, who were the ones who said we know how the world works, we know the rules of this cosmos, they would pat the common man on the head and say you wouldn't understand. Today's high priests of knowledge, scientists, well, the very best of them. Maybe a lot of the average ones may be smug, but the very best of them compete with each other to get on PBS or to write magazine articles, to write popular books. So, whatever your interest is, there is some level at which you can find something at `Amazon.com`. You can find a magazine like Science News,
 
 [01:21:48] Art Bell:  
 Sure.
@@ -2015,7 +2015,7 @@ Well, thank you very much.
 As far as your comments on the UFO situation and as to whether or not we're being visited, I don't think you've considered the full mythological and cosmological evidence as folklore. For example, every religion in the world has a sense of the supernatural that can date back thousands of years, and specifically in the last, oh, I'd say 300, 400 years, we we had similar alien concepts that can be attributed to things like leprechauns and demons and things that today in the 21st century we see as aliens. And I wanted to know what your comments on the folk aspect of this and whether or not that could be another angle for you.
 
 [02:00:18] David Brin:  
-Excellent, excellent question. And it really latches onto something that my wife noticed one day when she picked up a a book, Whitley Strieber's book on aliens, and it had one of these greys on it. And she said, "Huh." When I just glanced at this out the corner of my eye, I thought it was about elves. And it suddenly occurred to me that that's exactly what they are. They fit exactly the same profile: meddlesome, long-fingered creatures that sneak in and snatch people and give them something exciting in exchange for a viscerally fearful experience. That's exactly what happened at the rim of the firelight. Only our ancestors always glimpsed these people just beyond the fire at the mouth of the cave. Then, when they had towns, it was always the the woods nearby that they warned the children not to go into. Today, Cub Scouts go running through the same woods with flashlights, and middle class Americans go up into the Himalayas screaming Yeti, Yeti. So I decided to write a story called Those Eyes, which is the one that I cribbed for my little taunting rant. And you can download it from `davidbrin.com`. And Art in particular should will get a giggle out of it because it's about a late night talk show host, and it's the notion that that every culture has these myths for a reason, and that is grandpas. Grandpas can be counted on to be curmudgeons and say that things were better when they were kids. Every previous civilization believed in the look backward notion towards a golden age that there was a golden age from which we fell because of arrogance or because of some sin or something. We're the first civilization in all of human history that has reversed the direction to which we look to a golden age, and science fiction is part of this. We tend to see a golden age as something that we will eventually, with hard work and goodwill, build for our grandchildren, or maybe that they'll build, having learned from our mistakes. It's a sea change. It's a total change in our direction.
+Excellent, excellent question. And it really latches onto something that my wife noticed one day when she picked up a book, Whitley Strieber's book on aliens, and it had one of these greys on it. And she said, "Huh." When I just glanced at this out the corner of my eye, I thought it was about elves. And it suddenly occurred to me that that's exactly what they are. They fit exactly the same profile: meddlesome, long-fingered creatures that sneak in and snatch people and give them something exciting in exchange for a viscerally fearful experience. That's exactly what happened at the rim of the firelight. Only our ancestors always glimpsed these people just beyond the fire at the mouth of the cave. Then, when they had towns, it was always the woods nearby that they warned the children not to go into. Today, Cub Scouts go running through the same woods with flashlights, and middle class Americans go up into the Himalayas screaming Yeti, Yeti. So I decided to write a story called Those Eyes, which is the one that I cribbed for my little taunting rant. And you can download it from `davidbrin.com`. And Art in particular should will get a giggle out of it because it's about a late night talk show host, and it's the notion that that every culture has these myths for a reason, and that is grandpas. Grandpas can be counted on to be curmudgeons and say that things were better when they were kids. Every previous civilization believed in the look backward notion towards a golden age that there was a golden age from which we fell because of arrogance or because of some sin or something. We're the first civilization in all of human history that has reversed the direction to which we look to a golden age, and science fiction is part of this. We tend to see a golden age as something that we will eventually, with hard work and goodwill, build for our grandchildren, or maybe that they'll build, having learned from our mistakes. It's a sea change. It's a total change in our direction.
 
 [02:02:23] Art Bell:  
 Yeah, but what that man really was asking was, why aren't you willing to consider all of this mythology over all these years as bolstering the possibility that we've been visited all along?
@@ -2261,7 +2261,7 @@ That's what we're here for.
 Okay. Did you ever consider the possibility that the dead may be waiting to be rescued by the living?
 
 [02:22:31] Art Bell:  
-Actually, that's a pretty intriguing question in a lot of ways because cloning brings with it one other possibility that we didn't discuss with David, and that is the the cloning of the dead. You thought about that one, David?
+Actually, that's a pretty intriguing question in a lot of ways because cloning brings with it one other possibility that we didn't discuss with David, and that is the cloning of the dead. You thought about that one, David?
 
 [02:22:47] David Brin:  
 Well, actually, it is. It's a fascinating notion that's been a lot in the literature lately in several different ways. For instance, a physicist, one of the best physicists in the world, named Frank Tipler, wrote a book called "The Physics of Immortality" about five years ago, in which he suggested the possibility that physics itself predicts that at the end of the universe, all the intelligent life forms would have so much energy and computing power available to them that they'd be able to take all the infrared radiation in space and use it to see the people who stood outside and radiated it from their bodies into space, and therefore know who they were and compute, simulate, bring them back. That's sort of it's a fascinating notion that is sort of very, very much in many ways parallels some of the religious notions of resurrection of the dead. Now, on a more near-term basis, there's the notion of potentially cloning, but that only brings back the body, not the mind. There are people who talk about freezing, who sign up to have their head frozen until?
@@ -2315,7 +2315,7 @@ You do.
 All sorts of possibilities.
 
 [02:26:42] Art Bell:  
-I mean, once you can download memory into something and have the the conscious, self aware being, then you don't have to limit limit it to a you know a short term volatile memory.
+I mean, once you can download memory into something and have the conscious, self aware being, then you don't have to limit limit it to a you know a short term volatile memory.
 
 [02:26:55] David Brin:  
 Well, for one thing, what about being able to download your mind into different kinds of bodies, animal bodies, dolphin bodies, dolphin bodies, the opposite sex. Boy, would we have more empathy with each other?
@@ -2369,7 +2369,7 @@ Well, I tried to limit it down to two. I won't even mention.
 Well, limit it to
 
 [02:28:14] Caller 5 (Steve):  
-Whether, as a kid, I grew up on a ranch and caught a fledgling sparrowhawk, and and since it's a falcon, tried to train it. And I always thought how wonderful it would be if it was smart enough through some surgery to be smart. and after raising a lot of pigs and hogs, one of our hogs was so intelligent he knew how to short out the electric fence to escape. And if we get to the point where we can uplift animals, and someone goes and starts uplifting produce animals like cows or hogs, what what kind of repercussions would that have for the produce industry? And also the the probability of when we actually do, or if we actually do get into space, will it be? Do you think it could be possible that it'd be more like Star Trek meets Call of Cthulhu? In other words, there'd be hideous intelligence out there that their minds are so strange and psychology so foreign that it would just short circuit our ability to comprehend them.
+Whether, as a kid, I grew up on a ranch and caught a fledgling sparrowhawk, and and since it's a falcon, tried to train it. And I always thought how wonderful it would be if it was smart enough through some surgery to be smart. and after raising a lot of pigs and hogs, one of our hogs was so intelligent he knew how to short out the electric fence to escape. And if we get to the point where we can uplift animals, and someone goes and starts uplifting produce animals like cows or hogs, what what kind of repercussions would that have for the produce industry? And also the probability of when we actually do, or if we actually do get into space, will it be? Do you think it could be possible that it'd be more like Star Trek meets Call of Cthulhu? In other words, there'd be hideous intelligence out there that their minds are so strange and psychology so foreign that it would just short circuit our ability to comprehend them.
 
 [02:29:25] David Brin:  
 Two excellent questions, boy. You have great listeners, Art.

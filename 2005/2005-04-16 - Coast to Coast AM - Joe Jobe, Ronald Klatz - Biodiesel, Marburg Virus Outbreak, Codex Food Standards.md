@@ -1113,7 +1113,7 @@ That's a good point.
 And now we're refining the technology to make it more targeted. Stem cells have been successful in reversing brain damage and stroke. Are being used experimentally in Alzheimer's disease. The results aren't quite in yet, but it looks promising. There are reports of people who have been paralyzed with spinal cord injuries, very severe transections or crush injuries of the spinal cord, who have gotten some or, in a couple of reported cases, most of their Sensation and some of their function back in their limbs.
 
 [01:45:05] Art Bell:  
-A question, doctor: Are these stem cells just raw stem cells, ununchanged stem cells that are what injected or into a human or a a dog, whatever, or what? What are we talking about here?
+A question, doctor: Are these stem cells just raw stem cells, ununchanged stem cells that are what injected or into a human or a dog, whatever, or what? What are we talking about here?
 
 [01:45:22] Ronald Klatz:  
 Well, there's many different ways of preparing stem cells. It's not just one way. If you're treating neurological injuries, you want nerve stem cells. If you're treating bone injuries, you want bone stem cells. If you're treating, if you're trying to repair the heart, you want muscle stem cells.
@@ -1164,7 +1164,7 @@ Yeah,
 Differentiating. In other words, you actually can pull out, and I can only wonder how that's done. How do you differentiate these cells?
 
 [01:47:08] Ronald Klatz:  
-The the the stem cells that you will recover from a placenta are at very early stage stem cells are almost embryonic,
+The stem cells that you will recover from a placenta are at very early stage stem cells are almost embryonic,
 
 [01:47:17] Art Bell:  
 Right?
@@ -1386,7 +1386,7 @@ Well, I wonder, I wonder, I wonder why we have to, why we can't get a straight s
 I wonder about that too.
 
 [02:01:43] Ronald Klatz:  
-Okay, I wonder why, you know, why things seem so straightforward or not so straightforward. For example, I was just on infectious disease. I was reading on a news service that AIDS could be prevented by and large if we had a a virucidal lubricant for you know to prevent irritation and the transmission of
+Okay, I wonder why, you know, why things seem so straightforward or not so straightforward. For example, I was just on infectious disease. I was reading on a news service that AIDS could be prevented by and large if we had a virucidal lubricant for you know to prevent irritation and the transmission of
 
 [02:02:09] Art Bell:  
 Yes,
@@ -1566,7 +1566,7 @@ Very important?
 What is the Codex?
 
 [02:17:36] Ronald Klatz:  
-The Codex is the Codex Alimentarius is the European code for food safety, and it's kind of like the the code for the equivalent of the European FDA.
+The Codex is the Codex Alimentarius is the European code for food safety, and it's kind of like the code for the equivalent of the European FDA.
 
 [02:17:48] Art Bell:  
 Okay.

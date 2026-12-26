@@ -437,7 +437,7 @@ It's same concept.
 Yeah, I have to confess, I didn't see Invasion. I, you know, I didn't think it would be nearly as good as Dark Skies.
 
 [00:31:22] Bryce Zabel:  
-You know, so you you just you try to to make your thing as distinctive as you can. I mean, to be honest with you, I laughed when you said I heard from his estate. The only person I've heard from is a, I guess a convicted murderer who's suing us from his cell in a California state prison. Really? Oh, charming. What is the who claims to have created dark skies? Holy! Oh,
+You know, so you you just you try to make your thing as distinctive as you can. I mean, to be honest with you, I laughed when you said I heard from his estate. The only person I've heard from is a, I guess a convicted murderer who's suing us from his cell in a California state prison. Really? Oh, charming. What is the who claims to have created dark skies? Holy! Oh,
 
 [00:31:45] Caller 3 (David):  
 No kidding. I have to confess, I'm the thing I'm going to miss is what how you're going to deal with the Star Trek fan phenomenon.
@@ -476,7 +476,7 @@ Hi.
 Hi. Yeah, this is Ed in Altadena, California. Yeah, about the Star Trek. Of course, everybody got together. Was sort of a that was the '60s, and people you know got together and protested. That's right. MIT and Caltech got together, and all kinds of people got together and wrote the network. But also, if you, I'm sure you're going to get back on someplace. But you know, Art had a fellow who supposedly flew into Fifty One. I think that would make a good show. And by the way, where did you get the name Dark Skies?
 
 [00:35:21] Bryce Zabel:  
-Dark Skies actually came out of the mouth of my partner Brent Friedman one day. Who we it just we both kind of like two word titles, and Dark Skies just seemed to to say what we were saying. That when you looked up, they were there was reason to be fearful. Ah, the Dark Skies.
+Dark Skies actually came out of the mouth of my partner Brent Friedman one day. Who we it just we both kind of like two word titles, and Dark Skies just seemed to say what we were saying. That when you looked up, they were there was reason to be fearful. Ah, the Dark Skies.
 
 [00:35:42] Caller 4 (Ed):  
 Well, we're all behind you, and you know I just started to listen to Dark Skies, and then it

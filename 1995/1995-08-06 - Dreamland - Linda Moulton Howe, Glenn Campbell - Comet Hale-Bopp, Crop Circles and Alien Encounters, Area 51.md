@@ -223,7 +223,7 @@ And the tools that I use are simply first of all to collect the open information
 Well, I take it when you moved into your trailer and you began to establish you know some sort of relationship with the locals, you would talk to people. Do they talk about it much up there, or are they very closed-mouthed about it?
 
 [00:23:15] Glenn Campbell:  
-Well, the locals there in Rachel, the vast majority don't have any connection to the base. This this town is only twenty miles from the base, but as far as they're concerned, this could be a million miles away. It's like a small town anywhere. People are concerned with their their local affairs, and it's only when the outsiders came, people from Las Vegas, came with the UFO interest, that anybody down there noticed anything.
+Well, the locals there in Rachel, the vast majority don't have any connection to the base. This town is only twenty miles from the base, but as far as they're concerned, this could be a million miles away. It's like a small town anywhere. People are concerned with their their local affairs, and it's only when the outsiders came, people from Las Vegas, came with the UFO interest, that anybody down there noticed anything.
 
 [00:23:39] Glenn Campbell:  
 I think that most most of the interest is is coming from Las Vegas. Most of the workers to this base come from Las Vegas. What you get up there is simply having access at that time to a hill where you could see the base.
@@ -276,7 +276,7 @@ Well, the most common. There are several common UFOs, but what people interpret 
 All right, that makes sense.
 
 [00:27:26] Glenn Campbell:  
-What people don't understand is that the although Area 51, this this small block of land, is strictly off limits to even to military pilots, but the land all surrounding Area 51, and this is as big as the state of Connecticut, is a major war games exercise area. Every pilot, every fighter pilot in the free world will come here at some point to test his skills in realistic combat.
+What people don't understand is that the although Area 51, this small block of land, is strictly off limits to even to military pilots, but the land all surrounding Area 51, and this is as big as the state of Connecticut, is a major war games exercise area. Every pilot, every fighter pilot in the free world will come here at some point to test his skills in realistic combat.
 
 [00:27:50] Art Bell:  
 And that's actually how it got its name, Dreamland, isn't it? In other words, they've got the newest, the latest, the best. The pilot's dream up there, and isn't that how it got the name Dreamland?
@@ -471,7 +471,7 @@ And so it doesn't exist.
 So you're not allowed to go to this particular viewing point anymore. And if you do, what happens?
 
 [00:44:57] Glenn Campbell:  
-Oh, you'd be arrested. I don't think you'd be shot, but you'd certainly get the full the full treatment. They they would not be kind, and it results generally in a $600 fine.
+Oh, you'd be arrested. I don't think you'd be shot, but you'd certainly get the full the full treatment. They would not be kind, and it results generally in a $600 fine.
 
 [00:45:08] Art Bell:  
 Six hundred.
@@ -495,7 +495,7 @@ And never seen anything aside from some big aircraft, which perhaps I wasn't was
 No, I didn't know that.
 
 [00:45:47] Glenn Campbell:  
-Oh yes, well there are a lot of different earthly projects going on at Area 51, enough to account for the number of people who go out there. The MiGs certainly, UAVs. This is unmanned aerial vehicles designed for reconnaissance. They they have been tested there. Various small weaponry might be tested there, and certainly stealth aircraft like the B-2 continue to return there for various forms of radar testing.
+Oh yes, well there are a lot of different earthly projects going on at Area 51, enough to account for the number of people who go out there. The MiGs certainly, UAVs. This is unmanned aerial vehicles designed for reconnaissance. They have been tested there. Various small weaponry might be tested there, and certainly stealth aircraft like the B-2 continue to return there for various forms of radar testing.
 
 [00:46:14] Art Bell:  
 There is another. I'm trying to give them the practical now. There is a place you can go for those who don't feel they can afford the $600. Called Tikaboo Peak. Is that correct?
@@ -537,7 +537,7 @@ Really,
 [00:50:39] Glenn Campbell:  
 The best information is that they work for a government contractor, EG&G. But they won't, will not identify themselves. They will not identify who they work, who they work for. And if you try to approach them, they'll certainly run away. It's a very curious phenomenon.
 
-However, if you stick your big toe across that line, you're suddenly going to find a whole lot of them surrounding you, and they they will not be gentle. Generally, this means face down in the dirt, and
+However, if you stick your big toe across that line, you're suddenly going to find a whole lot of them surrounding you, and they will not be gentle. Generally, this means face down in the dirt, and
 
 [00:51:06] Art Bell:  
 And
@@ -696,7 +696,7 @@ First time. This is a former government worker who I've reported on in my Desert
 Well, now this is really important. I had never heard this, and this is cooperation, then, for Lazar? Do their story? How well do their stories mesh?
 
 [01:01:21] Glenn Campbell:  
-They don't mesh exactly, but they mesh well enough to say, well, if this is real, then they they reflect upon each other. But I, I, like all these stories, I stop short of saying I it's completely real. I'm at the stage of I'm investigating something. I want to collect the facts. I want to see how the facts mesh together before I make a judgment. And I, and I think that if you collect and organize the data right, the solution will show itself. You don't have to make a decision. You don't have to force your force a belief upon it.
+They don't mesh exactly, but they mesh well enough to say, well, if this is real, then they reflect upon each other. But I, I, like all these stories, I stop short of saying I it's completely real. I'm at the stage of I'm investigating something. I want to collect the facts. I want to see how the facts mesh together before I make a judgment. And I, and I think that if you collect and organize the data right, the solution will show itself. You don't have to make a decision. You don't have to force your force a belief upon it.
 
 Anyway, I can tell you a little bit about this man's story. He claims to have worked with, to have designed certain components of a simulator, which, which, a flight simulator to train pilots to fly flying discs...
 
@@ -764,7 +764,7 @@ Now, what does that mean? Does that mean that you're not going to be able to do 
 Well, I would presume that even Glenn Campbell must wonder. Well, does that mean that Glenn Campbell is going to be used as a flashpoint to disseminate disinformation, or just to muddy the waters out there somehow, or does it mean that Glenn Campbell has been appointed to disseminate information about what's really going on?
 
 [01:05:24] Glenn Campbell:  
-Well, in either case, I don't believe that I was chosen specifically. I think I sort of stumbled upon this this person through other contacts. And but but we've we've hit it off. We get along all right. I see him every now and then.
+Well, in either case, I don't believe that I was chosen specifically. I think I sort of stumbled upon this person through other contacts. And but but we've we've hit it off. We get along all right. I see him every now and then.
 
 [01:05:38] Art Bell:  
 Is he willing to go public beyond his communication with you?
@@ -860,7 +860,7 @@ Well, I don't know. Getting down to the nitty gritty, do you think Freedom Ridge
 [01:10:01] Glenn Campbell:  
 This is always a very delicate issue. There is certainly a need for secrecy in defense. It is probably the most essential element. You don't want to tell your potential adversaries just what you have, just what your troop strength is.
 
-But there is also a need for accountability, and there is this constant push and pull, this this balance that has has to be struck. What I am saying is that there has to be another force. The military is always pushing for more secrecy. There has to be another force that is pushing for greater openness.
+But there is also a need for accountability, and there is this constant push and pull, this balance that has has to be struck. What I am saying is that there has to be another force. The military is always pushing for more secrecy. There has to be another force that is pushing for greater openness.
 
 [01:10:32] Art Bell:  
 And you, you are the openness force.
@@ -918,7 +918,7 @@ But upon this, people have have piled their whole belief systems and piled on th
 It really it really brushes up against almost for some being a religion, doesn't it? In other words, they want to believe in this so much.
 
 [01:13:37] Glenn Campbell:  
-Absolutely, this is this is no different than humans have been all through through the generations. They they want to believe certain things, and they will believe those things regardless of what the evidence is.
+Absolutely, this is this is no different than humans have been all through through the generations. They want to believe certain things, and they will believe those things regardless of what the evidence is.
 
 [01:13:49] Art Bell:  
 An article of faith, and that's just like a religion, and that's not far from a cult. Indeed. And there are some out there who say they are ufologists, who might almost be thought of as cult leaders.
@@ -1198,7 +1198,7 @@ Oh, it's a very good question. And and on the Larry King show the other night, o
 [01:25:09] Glenn Campbell:  
 Indeed, I know him. I know him fairly well. We exchange newsletters, in fact, and I find his newsletter very very interesting and very amusing. But Mr. Klass, I don't believe that he is a government agent. I believe that he is pursuing a viewpoint that he believes in, and his viewpoint excludes any human testimony, it's saying that if a human told you that he saw a light in the sky, or a human told you he was abducted by aliens, you have to discount it because humans are unreliable. That is his basic viewpoint, and it has a certain validity.
 
-You have to understand how this man thinks, and I think that intellectually you have to deal with his objections. They they are are generally well grounded.
+You have to understand how this man thinks, and I think that intellectually you have to deal with his objections. They are are generally well grounded.
 
 [01:25:54] Art Bell:  
 But what about, same category, named Carl Sagan?

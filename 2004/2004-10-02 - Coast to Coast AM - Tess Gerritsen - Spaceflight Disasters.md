@@ -1762,7 +1762,7 @@ And here's your mad cow disease.
 God.
 
 [02:06:53] Tess Gerritsen:  
-So they were eating it and and catching it from squirrels. So we know that squirrels can get it. We know that cats can get it from infected cat food.
+So they were eating it and catching it from squirrels. So we know that squirrels can get it. We know that cats can get it from infected cat food.
 
 [02:07:02] Tess Gerritsen:  
 Apparently, the only species that don't get it are anybody in the bird family. So you're pretty safe eating chicken.

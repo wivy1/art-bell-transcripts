@@ -69,7 +69,7 @@ But I must say I take a much more outrageous and robust view. I do not believe t
 Yes,
 
 [00:09:24] Larry Dossey:  
-I think that it it may well mediate those kinds of experiences, but there's much more to this than just simply what those receptor sites and chemicals in the brain happen to be doing.
+I think that it may well mediate those kinds of experiences, but there's much more to this than just simply what those receptor sites and chemicals in the brain happen to be doing.
 
 [00:09:35] Art Bell:  
 Are you familiar? You say you say you are with the research they're doing now on that part of the brain, which would seem I've heard rumors that with the proper stimulation of that part of the brain, people have what they describe as an out-of-body experience, an epiphany, a near-death experience, whatever. How much have they really done? Is that really true? That
@@ -87,7 +87,7 @@ You get right to the bottom line. They don't. They make a huge leap, and it goes
 Well, I've had one out-of-body experience, Doctor, just one. It was incredibly impressive, incredibly fast. Lying in a hotel room bed in Paris on vacation, when I was away from my normal routine, you know, I've had dreams all my life, even weird ones, believe me. And so I know when I'm dreaming, and I know the difference. And what I had, I came out of my body. I was up above Paris. I didn't really see Paris. I knew I was there. I just shot up like a rocket. I had this feeling of intense-there aren't even words-joy, peacefulness. It was ecstatic, and I was so shocked and surprised. I banged right into my body. That was it, just once. I wasn't a volunteer. There was no precursor. There was no vibration or anything else. Boom, just happened like that, and it wasn't a dream. There's no question about it. Now, sure, this could be an artifact of a living human brain. It does not necessarily prove there's any life after this one, but it proved to me that that can happen. Now, maybe they can make this happen in the lab, but I don't see how they can possibly escape the conclusion that they simply might be producing a real phenomena, a scientifically repeatable real phenomena that is non-local. How do they know it's local?
 
 [00:13:28] Larry Dossey:  
-It's an assumption, Art, and it's one of those gratuitous assumptions that simply never gets examined. Let me tell you how this operates in the mindset of ninety-nine percent of researchers in neurophysiology and medicine today. The dogma that you receive from your professors in medical schools makes it unthinkable that there could be any activity of consciousness outside the cranium. I mean, this is just heresy and blasphemy to to propose otherwise. And so the assumption is that since there cannot be, because you've learned it this way, that we just simply don't look at the evidence suggesting otherwise. I know it may sound disrespectful to people who think scientists are really smart to talk this way, but there are blind spots that are colossal in science, and I can't think of a better example than our attempts to understand the origins and destiny of consciousness. There's simply too much data that doesn't fit, and what we're in the process of is trying to piece together these days a picture or a model of consciousness that accounts not for just a piece of the data which these gentlemen have when they stimulate the brain and it does all of those sorts of things we've been talking about, but things where the consciousness can come back with information and can insert information into the world as you were talking about just a moment ago.
+It's an assumption, Art, and it's one of those gratuitous assumptions that simply never gets examined. Let me tell you how this operates in the mindset of ninety-nine percent of researchers in neurophysiology and medicine today. The dogma that you receive from your professors in medical schools makes it unthinkable that there could be any activity of consciousness outside the cranium. I mean, this is just heresy and blasphemy to propose otherwise. And so the assumption is that since there cannot be, because you've learned it this way, that we just simply don't look at the evidence suggesting otherwise. I know it may sound disrespectful to people who think scientists are really smart to talk this way, but there are blind spots that are colossal in science, and I can't think of a better example than our attempts to understand the origins and destiny of consciousness. There's simply too much data that doesn't fit, and what we're in the process of is trying to piece together these days a picture or a model of consciousness that accounts not for just a piece of the data which these gentlemen have when they stimulate the brain and it does all of those sorts of things we've been talking about, but things where the consciousness can come back with information and can insert information into the world as you were talking about just a moment ago.
 
 [00:14:58] Art Bell:  
 That's right.
@@ -445,7 +445,7 @@ Right. But she, this woman had her revenge because the radiologist was back in m
 Yes, but it doesn't really matter to the story, does it?
 
 [00:53:40] Larry Dossey:  
-That's right. The story shows how this quality of the mind can serve us, Art, and I think this is makes really good sense from an evolutionary point of view because, you know, evolutionary biologists say that if we develop a quality that has survival value, it tends to be internalized genetically and perpetuated down through the species. so it may be that this has become part of our genetic packet. This ability to to to acquire information like this that can serve us well in terms of survival.
+That's right. The story shows how this quality of the mind can serve us, Art, and I think this is makes really good sense from an evolutionary point of view because, you know, evolutionary biologists say that if we develop a quality that has survival value, it tends to be internalized genetically and perpetuated down through the species. so it may be that this has become part of our genetic packet. This ability to acquire information like this that can serve us well in terms of survival.
 
 [00:54:10] Art Bell:  
 Let me ask you this, Doctor.
@@ -1060,7 +1060,7 @@ If you have to go through like you go to college or go to school and set up a cu
 Well, that's true.
 
 [01:44:10] Caller 6 (Pamela):  
-And I think this is one of the things that we're dealing with. This is like a spiritual type thing that we have to deal with as it comes, and you can't. It's like the linear time we live in that is not real for us. It's not really real. It it kind of inhibits us.
+And I think this is one of the things that we're dealing with. This is like a spiritual type thing that we have to deal with as it comes, and you can't. It's like the linear time we live in that is not real for us. It's not really real. It kind of inhibits us.
 
 [01:44:24] Art Bell:  
 Well,
@@ -1580,7 +1580,7 @@ Then why are we praying to God?
 Well, because he also has the ability to override. It's very complicated.
 
 [02:15:03] Art Bell:  
-It really is. I mean, the scientific results, and I don't mean to really, I don't want to argue with your faith at all, but it would suggest that you don't have to believe in Christ or God as we believe in Him here in the Western world to have the same effect, to to heal, to do whatever it is.
+It really is. I mean, the scientific results, and I don't mean to really, I don't want to argue with your faith at all, but it would suggest that you don't have to believe in Christ or God as we believe in Him here in the Western world to have the same effect, to heal, to do whatever it is.
 
 [02:15:22] Caller 15:  
 Well, no, no, and I agree with you. These things can be achieved through the through the power of man. It's like you with your experiments that you've done with the weather.
@@ -1811,7 +1811,7 @@ Touch subjects that nobody else wants to mess with.
 I know.
 
 [02:25:38] Caller 19 (Christopher):  
-Wants to mess with, but your last caller about healing. I'm not a healer or anything, but I've been called to to set up this place to to do that here in Southern Colorado, and and it would be a really great thing to have, like he suggested, having a board, kind of a thing for healers. That a way you know we could we could weed them out.
+Wants to mess with, but your last caller about healing. I'm not a healer or anything, but I've been called to set up this place to do that here in Southern Colorado, and and it would be a really great thing to have, like he suggested, having a board, kind of a thing for healers. That a way you know we could we could weed them out.
 
 [02:26:09] Art Bell:  
 And well, it may come to that someday, but we're still pretty far away from that because, despite all the discussion, for example, on this show and other open-minded forums, we're still a long ways away.

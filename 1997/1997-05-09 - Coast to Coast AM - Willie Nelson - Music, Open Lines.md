@@ -532,7 +532,7 @@ Yeah, whatever.
 When you're in the bus, are you pretty much you know, everybody else has gone to Motel. I mean, you're in there alone.
 
 [00:38:18] Willie Nelson:  
-Well, right now, my sister who plays piano in the band and is is here, and she has some earphones on and she's listening to to us talk. And David Anderson, who I think emailed to your address, some information. He's here listening. And Gator has got his earphones on listening.
+Well, right now, my sister who plays piano in the band and is is here, and she has some earphones on and she's listening to us talk. And David Anderson, who I think emailed to your address, some information. He's here listening. And Gator has got his earphones on listening.
 
 [00:38:37] Art Bell:  
 I see. How does it work in such close quarters all the time? I mean, you got to be almost well. Actually, some of some people are your family, but aside from that, it's got to be almost like a family, doesn't it?
@@ -1620,7 +1620,7 @@ I believe in that one.
 You, how much gospel have you done, Willie?
 
 [01:21:39] Willie Nelson:  
-Honestly, and I'm not saying this just to to be a smart to make a smart crack, but I think all music is gospel, and I started out singing the traditional gospel, and the and since then I've just been adding different kinds of what I really believe gospel music. Blues is gospel. Bluegrass is gospel.
+Honestly, and I'm not saying this just to be a smart to make a smart crack, but I think all music is gospel, and I started out singing the traditional gospel, and the and since then I've just been adding different kinds of what I really believe gospel music. Blues is gospel. Bluegrass is gospel.
 
 [01:21:58] Art Bell:  
 Yeah,
@@ -2158,7 +2158,7 @@ RCA going to release one of their Essential series on your sides from back then.
 All right. Last question first.
 
 [01:46:30] Willie Nelson:  
-There is an album called Yesterday's Wine that came out on RCA several years ago. It's just been released on Justice Records, and you know that was good news to me because I didn't think that album really had a good shot back in those years. It was the content was a little bit early, I think, and Justice Records liked it enough to to get it and put it out again. So
+There is an album called Yesterday's Wine that came out on RCA several years ago. It's just been released on Justice Records, and you know that was good news to me because I didn't think that album really had a good shot back in those years. It was the content was a little bit early, I think, and Justice Records liked it enough to get it and put it out again. So
 
 [01:46:56] Art Bell:  
 Is ahead of your time. All right. What about this fairness and music licensing? I don't know what that is. Do you, Willie?
@@ -2664,7 +2664,7 @@ A big hug to both of you, and a warm smile.
 Thank you.
 
 [02:02:17] Caller 27:  
-Willie, I couldn't name a song that you've done. I'm not a fan of your music, but I am a fan of your soul. I started liking you when Johnny Carson, who I used to idolize, started having you on a show a lot, and and I was really glad to to know you from that.
+Willie, I couldn't name a song that you've done. I'm not a fan of your music, but I am a fan of your soul. I started liking you when Johnny Carson, who I used to idolize, started having you on a show a lot, and and I was really glad to know you from that.
 
 [02:02:38] Art Bell:  
 Yeah, you know, this caller is saying something really important, and they don't necessarily have to be a fan of your music to be a fan of your soul. And there is something about you, Willie, and and I don't know what it is, but it's like people can feel your soul. People can feel your realness. that's a big part of it. And it's not just music.

@@ -92,7 +92,7 @@ Well,
 and
 
 [00:24:00] Art Bell:  
-quarter after three. No, I don't. I'm just joking with you. Of course, I I understand what you're saying, but I I think in the beginning, to use that phrase, there was not time, there was not space, because there was nothing. The only way we can measure time is the movement of two objects. So the first time, instead of a vacuum of nothing, there were two objects. They had a relationship to each other, and they were moving. So people could say, " Ooh, look, movement!" And then they could measure that movement, and it would come back again and again and again, like the moon going around or whatever. And therefore, you could measure time.
+quarter after three. No, I don't. I'm just joking with you. Of course, I understand what you're saying, but I think in the beginning, to use that phrase, there was not time, there was not space, because there was nothing. The only way we can measure time is the movement of two objects. So the first time, instead of a vacuum of nothing, there were two objects. They had a relationship to each other, and they were moving. So people could say, " Ooh, look, movement!" And then they could measure that movement, and it would come back again and again and again, like the moon going around or whatever. And therefore, you could measure time.
 
 [00:24:44] Caller 2:  
 Well, I suppose in that context, you could say you're right, except the way I see it is the movement. You know, the universe has been the same all the time. You know, the and but mankind has figured out a way to measure.

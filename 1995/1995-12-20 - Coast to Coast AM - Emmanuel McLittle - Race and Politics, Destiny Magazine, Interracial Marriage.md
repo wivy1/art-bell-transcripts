@@ -42,7 +42,7 @@ Very large family, twelve, fourteen brothers and sisters.
 Oh my! A
 
 [00:05:58] Emmanuel McLittle:  
-Confusion. typical problems between black male and black female. In terms of my mother and father, my mother was dominant in our household. My father was less dominant and almost like one of the older brothers, in a sense. And I'm being just descriptive because later on, I will be equally as descriptive in in terms of talking about some of the dynamics that exist in black homes today, and the connection and links between that kind of environment and what we see as a continuing lagging with blacks being on the bottom rung of the ladder.
+Confusion. typical problems between black male and black female. In terms of my mother and father, my mother was dominant in our household. My father was less dominant and almost like one of the older brothers, in a sense. And I'm being just descriptive because later on, I will be equally as descriptive in terms of talking about some of the dynamics that exist in black homes today, and the connection and links between that kind of environment and what we see as a continuing lagging with blacks being on the bottom rung of the ladder.
 
 [00:06:49] Art Bell:  
 14 children, Emanuel.
@@ -1075,7 +1075,7 @@ All right, ma'am.
 Thank you. Let me let me just say one other thing. Had you married a man of your own race, you may have been forced to deal with unresolved conflicts with your dad.
 
 [01:25:22] Caller 4:  
-Oh well, okay. I disagree with you, sir. And and I just I find a tremendous amount of personal paranoia around some of the things. I mean, that's I hear a tremendous amount of paranoia in in some of your responses, and and I, you know, I was I was just questioning that. Thank you, Art. I appreciate you allowing me the time.
+Oh well, okay. I disagree with you, sir. And and I just I find a tremendous amount of personal paranoia around some of the things. I mean, that's I hear a tremendous amount of paranoia in some of your responses, and and I, you know, I was I was just questioning that. Thank you, Art. I appreciate you allowing me the time.
 
 [01:25:46] Emmanuel McLittle:  
 The best of luck to you, lady.
@@ -1270,7 +1270,7 @@ The issue that really is important here, Art, I think, is how blacks who don't v
 Mm-hmm.
 
 [01:39:08] Art Bell:  
-Yes. Well, I do agree with that. I do agree with that. I the the sidetracked areas that we've been into occur in in his views regarding interracial marriage and and that sort of thing. So I'm not sure if that's a sidetrack. I
+Yes. Well, I do agree with that. I do agree with that. I the the sidetracked areas that we've been into occur in his views regarding interracial marriage and and that sort of thing. So I'm not sure if that's a sidetrack. I
 
 [01:39:25] Caller 5:  
 Have a I have a divergent view from yours, Emanuel. I think that black, particularly black males, have a benefit. Rodney King notwithstanding, when it comes to women, particularly black women, black women are a universe of diversity, ranging from ebony, beautiful, black women to women who look like Marilyn Monroe, who are black. Were you aware of that, Art?
@@ -2508,7 +2508,7 @@ Because you're I I I'm interpreting you. Do you hear him coming from Emanuel?
 Let let let him finish.
 
 [02:52:28] Caller 22:  
-I'm interpreting this as you coming from a spiritual and a more deep inner self. You need to involve yourself in in self-reflection. There's several levels that you seem to be talking on, and one is self-reflection and doing things on your own and and taking on responsibility for your place in the world. And it seems that every everyone needs to understand that we are all connected in some way in in life. And
+I'm interpreting this as you coming from a spiritual and a more deep inner self. You need to involve yourself in self-reflection. There's several levels that you seem to be talking on, and one is self-reflection and doing things on your own and and taking on responsibility for your place in the world. And it seems that every everyone needs to understand that we are all connected in some way in life. And
 
 [02:53:03] Emmanuel McLittle:  
 One of the biggies, one of the biggies, sir, pardon me. One of the biggies is facing the pain.

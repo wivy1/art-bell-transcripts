@@ -445,7 +445,7 @@ And it's just my belief that you know, and not all. I don't mean to speak poorly
 Right.
 
 [00:37:12] Caller 7 (Jeff):  
-I just I don't like the whole structure being based on blame, and I I just I again I wish I've been a Democrat all my life. I wish that Bill Clinton had has had behaved differently on many instances. I think he sat the fence, sat on the fence with the gay issue in the military, he had an opportunity. You know, he he fired a surgeon general because they talked. She talked about masturbation. You know, I just cannot believe that either. And this file thing, you know, I have problems with that as well. I just I can't align myself with the Republican platform right now. Based mostly on the fact that I think that there's too many people within the Republican Party that are leaning away from the separation of church and state.
+I just I don't like the whole structure being based on blame, and I I just I again I wish I've been a Democrat all my life. I wish that Bill Clinton had has had behaved differently on many instances. I think he sat the fence, sat on the fence with the gay issue in the military, he had an opportunity. You know, he fired a surgeon general because they talked. She talked about masturbation. You know, I just cannot believe that either. And this file thing, you know, I have problems with that as well. I just I can't align myself with the Republican platform right now. Based mostly on the fact that I think that there's too many people within the Republican Party that are leaning away from the separation of church and state.
 
 [00:38:03] Art Bell:  
 So what you're really complaining about is Bill Clinton doesn't have the strength of his own supposed convictions.

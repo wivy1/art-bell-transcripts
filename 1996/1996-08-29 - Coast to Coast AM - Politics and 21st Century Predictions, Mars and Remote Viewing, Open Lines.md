@@ -1605,7 +1605,7 @@ Yes. Hello, Mister Bell. Hello. Yes, I have to take issue with your little trip 
 What secrets do you think I gave them?
 
 [01:56:21] Caller 37:  
-Sensitive radio production secrets regarding Harp, because you have your insiders who send you those those medals and and such, and the fact that you would insinuate that there is life on other worlds is simply an act of trying to degrade the God given status of the most sacred beings in the universe by saying that we are not unique, that we have.
+Sensitive radio production secrets regarding Harp, because you have your insiders who send you those medals and and such, and the fact that you would insinuate that there is life on other worlds is simply an act of trying to degrade the God given status of the most sacred beings in the universe by saying that we are not unique, that we have.
 
 [01:56:44] Art Bell:  
 No, wait a minute, wait a minute, wait wait a minute. It was NASA that said there was life on Mars.

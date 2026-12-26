@@ -323,7 +323,7 @@ All right, I had let me tell you, I had Alan Hale on about a week ago, I think, 
 Oh yes, and but I mean, get it all in perspective. I mean, our great great grandparents didn't ever understand, you know, expect anything like microwaves or televisions or the internet either, you know. So that's true. So it's all about perspective, really. But I mean, you look at this time that we're living in right now, and it is clear, you know, things have got to change, change, you know, in a constructive way. And if we have to go through a purification or a destructive part of this in order for us to be better, I mean, I'm willing to do that. I think most people are.
 
 [00:33:35] Lori Toye:  
-But the prophecies, they are they are frightening. There's there's no two ways about it. And and yet on the other hand, they they hold at the end of them a promise of renewal, renewal for humanity.
+But the prophecies, they are they are frightening. There's there's no two ways about it. And and yet on the other hand, they hold at the end of them a promise of renewal, renewal for humanity.
 
 [00:33:52] Art Bell:  
 But, you know, the realistic, pragmatic person says renewal, and the phoenix from the ashes, and all the rest of that. But the reality of what's going to occur is going to mean that before that change happens, millions and millions of people are going to die, and a lot of people have a really, or maybe even billions, and a lot of people have a hard time getting past that reality.
@@ -350,7 +350,7 @@ I would tend to agree with you, although I'm sure the spiritual teachers would s
 Well, I would even agree with that. But I think that would then take the form of, well, maybe we can ditch the plane and there'll be survivors. You know, if we do the right things. But it would take that kind of form. In other words, I'm saying one way or the other, we're going on to what is next.
 
 [00:36:45] Lori Toye:  
-But actually, though, just the fact that you and I are even talking about this right now, are and and reaching you know millions of people with this message that may change things. People will start becoming aware at at all other levels of just what is going on. I mean, sometimes it's small little baby steps, but maybe all those things will make a difference. You know, so I think that's why we keep on going on, particularly with this type of work. You know, not everyone you know loves to hear you know when you when you work with prophecy. Not everyone loves to hear what's all going to go wrong.
+But actually, though, just the fact that you and I are even talking about this right now, are and and reaching you know millions of people with this message that may change things. People will start becoming aware at all other levels of just what is going on. I mean, sometimes it's small little baby steps, but maybe all those things will make a difference. You know, so I think that's why we keep on going on, particularly with this type of work. You know, not everyone you know loves to hear you know when you when you work with prophecy. Not everyone loves to hear what's all going to go wrong.
 
 [00:37:20] Art Bell:  
 Oh, I know.
@@ -362,7 +362,7 @@ People would rather hear what's going to go right. And I'll tell you, it's easie
 If you don't say what's going to happen, what's going to go wrong, then you don't give people enough reason to think about why they should begin to modify.
 
 [00:37:42] Lori Toye:  
-That's right. That's right. And people, people, you know, they they have to have the opportunity to make an intelligent decision, and they're not going to be able to make that decision until they have all the information. But I think it's as obvious, you know, to me as it is to you that you know all the prophets are coming forward right now with their message.
+That's right. That's right. And people, people, you know, they have to have the opportunity to make an intelligent decision, and they're not going to be able to make that decision until they have all the information. But I think it's as obvious, you know, to me as it is to you that you know all the prophets are coming forward right now with their message.
 
 [00:38:01] Art Bell:  
 I know. And I mean, and when you look at it, it's sort of undeniable. There is an undeniable truth. Everyone knows the undeniable truth of this time.
@@ -374,7 +374,7 @@ This is one of the reasons, Lori, that I came back to you now, because to me it 
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [00:39:54] Art Bell:  
-It is. Good morning, everybody. My guest is Lori Toye. She is a prophet. She is a very serious prophet. One that bears listening to. She has a website which is totally internally hemorrhaging at the moment. I'm getting a lot of faxes. Hi, Art. For example, Lori Toye. I am America. Website is being overloaded by requesting hits at this time. Thanks, Chris in Carlsbad. So I kind of anticipated that was going to occur. It began to occur the moment we got the link up. Lori Toye is a most unusual individual. I will tell you about her in a moment and catch you up, and we'll go from there. And what we're about to do is to talk about prophecy, what's coming, which is, depending on your point of view, not good or good, in specific detail. Now, I would like to warn my audience right now that what you are about to hear may, as it does with many prophets, disturb you. If there are small children in the room, I would get them out. If you, as a small child, would be upset by hearing of horrific things that may come, then there are other radio programs to which you can turn, or of course the ever-present television. Just a gentle suggestion. So, in in a moment, Lori Toye.
+It is. Good morning, everybody. My guest is Lori Toye. She is a prophet. She is a very serious prophet. One that bears listening to. She has a website which is totally internally hemorrhaging at the moment. I'm getting a lot of faxes. Hi, Art. For example, Lori Toye. I am America. Website is being overloaded by requesting hits at this time. Thanks, Chris in Carlsbad. So I kind of anticipated that was going to occur. It began to occur the moment we got the link up. Lori Toye is a most unusual individual. I will tell you about her in a moment and catch you up, and we'll go from there. And what we're about to do is to talk about prophecy, what's coming, which is, depending on your point of view, not good or good, in specific detail. Now, I would like to warn my audience right now that what you are about to hear may, as it does with many prophets, disturb you. If there are small children in the room, I would get them out. If you, as a small child, would be upset by hearing of horrific things that may come, then there are other radio programs to which you can turn, or of course the ever-present television. Just a gentle suggestion. So, in a moment, Lori Toye.
 
 [00:41:27] Art Bell:  
 Get out a pencil or a paper, and paper if you would please. Her website is so totally overloaded right now that what we're going to do is we're going to give out an 800 number shortly, and there is an also an opportunity for you to get one free copy of Lori Toye's newsletter. She's been doing this for many years now. Believe me, I don't know if she knows what she's getting into by offering one free copy of her newsletter, but she's going to find out. At any rate, welcome back, Lori.
@@ -575,7 +575,7 @@ I think it's important that I relay some of these, just so people understand. Pl
 California goes.
 
 [00:55:24] Lori Toye:  
-California goes. I mean, it's. I think they've been hearing that for for a long time now. But that is part of the prophecies. I think that that matches a lot of other prophecies from other prophets.
+California goes. I mean, it's. I think they've been hearing that for a long time now. But that is part of the prophecies. I think that that matches a lot of other prophecies from other prophets.
 
 [00:55:34] Art Bell:  
 They've been hearing it so long; it's almost a joke. Well,
@@ -719,7 +719,7 @@ The prophecies for the East Coast are are frightening. Hurricane winds, primaril
 Any idea where?
 
 [01:04:18] Lori Toye:  
-I don't know where. They they always call it the Christ Stone in the prophecy, and I've often wondered if that was Crestone, Colorado. I've often drawn that correlation there. You're going to see North and South Carolina broken up during the times of changes, and their whole coastline becoming a series of islands. The lower tip of Florida sinks, becomes a swampland, and then sinks. So Miami is now underwater. The Maine becomes landlocked by ocean flowing glaciers and remains sort this frozen solid mass, they say, for several hundred years.
+I don't know where. They always call it the Christ Stone in the prophecy, and I've often wondered if that was Crestone, Colorado. I've often drawn that correlation there. You're going to see North and South Carolina broken up during the times of changes, and their whole coastline becoming a series of islands. The lower tip of Florida sinks, becomes a swampland, and then sinks. So Miami is now underwater. The Maine becomes landlocked by ocean flowing glaciers and remains sort this frozen solid mass, they say, for several hundred years.
 
 [01:04:57] Art Bell:  
 Well, we're always picking on California, so I'm not going to say I'm glad to hear about the East Coast problems. But everybody always picks on California as sinking, which you also suggest. But the East Coast-it sounds like they're in for about as much trouble as we are.
@@ -785,7 +785,7 @@ Very much, and and I thought it was another part of the prophecies. You know, th
 But the dark side is winning. I mean, if if it's a battle that can be defined as a winner and a loser, the good and the bad.
 
 [01:13:02] Lori Toye:  
-Well, they exist side by side. In the prophecies, they they call that balance. Prince Siddhartha called it the middle way. The Hopis call it to walk in balance. To understand that there is a middle way that we can walk when we understand that both of these realities are existing side by side, it lessens our suffering in this time.
+Well, they exist side by side. In the prophecies, they call that balance. Prince Siddhartha called it the middle way. The Hopis call it to walk in balance. To understand that there is a middle way that we can walk when we understand that both of these realities are existing side by side, it lessens our suffering in this time.
 
 [01:13:30] Art Bell:  
 But the darker it becomes, the more I personally believe that the prophecy that you have told of is now set in stone.
@@ -809,7 +809,7 @@ Well, ultimately, good will come from all of it, all all of it. But I do agree w
 Good. Let's talk about that. A lot of times, you know, I mean, we live in a practical world. You're talking to a lot of people living in Los Angeles right now, Lori. They have jobs, they have families, they have careers. They just can't pick up and move so easily. I mean, what do you say to these people?
 
 [01:15:01] Lori Toye:  
-Well, it's difficult. I mean, what what can you say if a person's not prepared to leave because of of you know those types of factors? They're not going to leave. They're just not going to art, and that's the truth of it. I always like to you know talk about the Hopis at this point because you know after they emerged, you know, into the new world after they had gone through catastrophic earth changes and and their emergence and migration stories, they always listened inside to where they were told to live by their creator, and sometimes they were not led to go live in in the nicest place that had the cushiest job or or or that you know had the nicest perks.
+Well, it's difficult. I mean, what what can you say if a person's not prepared to leave because of of you know those types of factors? They're not going to leave. They're just not going to art, and that's the truth of it. I always like to you know talk about the Hopis at this point because you know after they emerged, you know, into the new world after they had gone through catastrophic earth changes and and their emergence and migration stories, they always listened inside to where they were told to live by their creator, and sometimes they were not led to go live in the nicest place that had the cushiest job or or or that you know had the nicest perks.
 
 [01:15:41] Art Bell:  
 Sure.
@@ -857,7 +857,7 @@ I was about to ask you about that. In other words, can you imagine a scenario so
 I I say, boy, what tremendous courage that individual has to have that knowledge and to know that they're staying there. Very often they say they're staying there because they have a sense that they will survive and they want to help in some capacity, or they want to help up to a point when they may no longer be their physical form.
 
 [01:18:12] Art Bell:  
-But yeah, or in other words, they they may simply accept that that is what is coming for them.
+But yeah, or in other words, they may simply accept that that is what is coming for them.
 
 [01:18:19] Lori Toye:  
 And you know, I think the bulk of people feel that way about it. To be quite honest, I mean, I think they say, oh well.
@@ -947,7 +947,7 @@ No, we haven't. No, we haven't.
 I have a lot of listeners in Canada. What will happen there? Briefly.
 
 [01:23:28] Lori Toye:  
-Well, we're going to see the melting of the polar ice cap, which is going to cause significant changes, primarily the widening of the St. Lawrence River. You'll also see a lot of the northern lands of Canada are broken up into islands. In in the Freedom Star map, they can see that with pretty great detail of what is going to happen during the times of changes. There are also five protected areas in Canada.
+Well, we're going to see the melting of the polar ice cap, which is going to cause significant changes, primarily the widening of the St. Lawrence River. You'll also see a lot of the northern lands of Canada are broken up into islands. In the Freedom Star map, they can see that with pretty great detail of what is going to happen during the times of changes. There are also five protected areas in Canada.
 
 [01:23:58] Art Bell:  
 Well, all right. So if somebody wants to know, call and ask. Listen, I've got a question. One more question. Then I want to ask you about how to get the map. And the question comes from Hawaii. You're being heard in all of the Hawaiian islands. They want to know what's going to occur in Hawaii. Give it to them straight.
@@ -1175,7 +1175,7 @@ They never call themselves that. That's a that's an excellent question because t
 That is interesting to note. Very very interesting.
 
 [01:32:44] Lori Toye:  
-Yeah yeah, but they they do refer to themselves as a brotherhood and a sisterhood. They are indeed a fraternity of men and women who are dedicated to the universal spiritual uplifting of humanity.
+Yeah yeah, but they do refer to themselves as a brotherhood and a sisterhood. They are indeed a fraternity of men and women who are dedicated to the universal spiritual uplifting of humanity.
 
 [01:32:57] Art Bell:  
 So it's a name we glued on.
@@ -1517,7 +1517,7 @@ Well, you know what's sort of interesting about that Ascension Valley. This is j
 I am wearing Dr. Fred Bell's Palladian necklace.
 
 [01:53:54] Lori Toye:  
-Anyway, they they discovered that the same elements are contained there as the elements that David Hudson is doing his incredible research with right now.
+Anyway, they discovered that the same elements are contained there as the elements that David Hudson is doing his incredible research with right now.
 
 [01:54:07] Art Bell:  
 All right, let's move on west of the Rockies. You're on the air with Lori Toye.
@@ -1784,7 +1784,7 @@ I've heard others say that Stan Deyo and others. And here's another one from way
 The European prophecies. We're working on those right now. Of course, we've got the prophecies out in the world map. But see, we've compiled all the prophecies in three volumes of books: New World Atlas One, which is the United States and the Americas, Canada; New World Atlas Two, which is the Australian, Japanese, and the Chinese prophecies; and New World Atlas Three, which we're working on right now as we speak, has all of the prophecies for Europe. For Switzerland, exactly, I don't have anything just detailed for that. I can give an overall of the European prophecies. They're pretty horrific. In fact, I often have thought that maybe the the spiritual teachers kept those until the end to prepare us for them.
 
 [02:08:54] Art Bell:  
-Assume that, as a general rule, as bad as it may be here, the industrialized world, with its stronger buildings, with its more advanced society, will fare far better than third world nations where they've got houses, for example, in in Hong Kong, packed on hills on top of each other.
+Assume that, as a general rule, as bad as it may be here, the industrialized world, with its stronger buildings, with its more advanced society, will fare far better than third world nations where they've got houses, for example, in Hong Kong, packed on hills on top of each other.
 
 [02:09:20] Lori Toye:  
 Yeah, where where they haven't prepared for these types of changes. Interesting enough, South America and Africa are two countries that that experience less change. Wow! And it's more of the Western industrialized way of life that I see in this series of prophecies, where the changes are.
@@ -1793,7 +1793,7 @@ Yeah, where where they haven't prepared for these types of changes. Interesting 
 Well, maybe there's a message there. Here's a good question. Please ask Lori to explain how she came upon the name of her organization, specifically, I Am America.
 
 [02:09:52] Lori Toye:  
-That was a name that was chosen by the Master Teachers. In fact, they they have picked every name. The name for the the United States prophecy map. They wanted that to be called I Am America. They said that that was very important to them. That it be called that. They said that that there would actually be an energy and a vibration in that. That the people who were supposed to get that information would then be drawn through that name.
+That was a name that was chosen by the Master Teachers. In fact, they have picked every name. The name for the the United States prophecy map. They wanted that to be called I Am America. They said that that was very important to them. That it be called that. They said that that there would actually be an energy and a vibration in that. That the people who were supposed to get that information would then be drawn through that name.
 
 [02:10:20] Art Bell:  
 Well, it works.
@@ -2240,7 +2240,7 @@ All right.
 Lori, do you see new land rising in the Atlantic or Pacific off the coast?
 
 [02:34:48] Lori Toye:  
-Yes. Yes. Near Cuba and the Greater and the Lesser Antilles, all of those islands in in that area.
+Yes. Yes. Near Cuba and the Greater and the Lesser Antilles, all of those islands in that area.
 
 [02:34:56] Art Bell:  
 Really.

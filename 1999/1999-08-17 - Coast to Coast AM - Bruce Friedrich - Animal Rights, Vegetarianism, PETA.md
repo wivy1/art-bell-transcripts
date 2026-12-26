@@ -3526,7 +3526,7 @@ All right, thank you, dear.
 Bye.
 
 [03:16:05] Art Bell:  
-See you later. That's our ten. That's our ten. Yes, I listen definitely to other talk radio. I do it all all the time. I began as a talk show fan before I became a talk show host, and I finally I decided I I wanted to do something different. I really think this is just me that an awful lot of talk radio in America is just plain old boring. It's it's why should anybody be required? Hired to go on the radio and talk about any single thing for three hours. You know, like presidential politics. It's the biggie, right? And if you do a three-hour show, man, you got to talk about politics for three hours. Well, I can't stand that. Who would spend three hours a day discussing politics in real life? It simply is not reflective of real life, and it should be.
+See you later. That's our ten. That's our ten. Yes, I listen definitely to other talk radio. I do it all all the time. I began as a talk show fan before I became a talk show host, and I finally I decided I wanted to do something different. I really think this is just me that an awful lot of talk radio in America is just plain old boring. It's it's why should anybody be required? Hired to go on the radio and talk about any single thing for three hours. You know, like presidential politics. It's the biggie, right? And if you do a three-hour show, man, you got to talk about politics for three hours. Well, I can't stand that. Who would spend three hours a day discussing politics in real life? It simply is not reflective of real life, and it should be.
 
 [03:18:50] Art Bell:  
 Hey, Bruce. Bruce! This one's for you.

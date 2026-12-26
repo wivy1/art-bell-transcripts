@@ -44,7 +44,7 @@ It's not funny. It's not interesting. That's I find that very curious. I really 
 Even more than the movies with Alien, where monsters are popping out of people's bellies and all sorts of horrible things. Yes, and I think the reason is because I viewed the Exorcist as real.
 
 [00:09:43] Malachi Martin:  
-Yes, I think so, and it did touch on a chord-the existence of a demon, which could, on occasion, inhabit the body of some other human of some human being. I think that might be the element. And to set also that particular picture was set in in Washington, real lifetime Washington, you know, and you had real live-looking characters undergoing these horrible contortions and distortions. So I suppose it did. The fact is, Art, the fact is that at the back of our consciousness, at the back of our consciousness, at least in-I was going to say in the West, but then I know it's the same in India, the same in China, the same in Japan and in Latin America, at the back of our consciousness, there's always a fear of the evil one.
+Yes, I think so, and it did touch on a chord-the existence of a demon, which could, on occasion, inhabit the body of some other human of some human being. I think that might be the element. And to set also that particular picture was set in Washington, real lifetime Washington, you know, and you had real live-looking characters undergoing these horrible contortions and distortions. So I suppose it did. The fact is, Art, the fact is that at the back of our consciousness, at the back of our consciousness, at least in-I was going to say in the West, but then I know it's the same in India, the same in China, the same in Japan and in Latin America, at the back of our consciousness, there's always a fear of the evil one.
 
 [00:10:39] Art Bell:  
 Yes. Well, there may be a reason for that. The evil one. Now, let me start there by asking you: Is there a difference?
@@ -110,7 +110,7 @@ It can go on for the the the classic one in the United States was about two and 
 Two and a half years.
 
 [00:18:20] Malachi Martin:  
-Two and a half years. Yeah, yeah. It's been written up very recently by a simple reporter who simply chronicled the entire thing. But I've existed at ones which went on for oh 17 weeks. Oh my goodness! We measure it in weeks. Sometimes it's only a week. Sometimes it's only hours. It depends. It depends on the tenacity of the demon in in possession, it depends on the antecedents of the person. It depends on so many factors; you just can't predict. You go into it blind in that sense.
+Two and a half years. Yeah, yeah. It's been written up very recently by a simple reporter who simply chronicled the entire thing. But I've existed at ones which went on for oh 17 weeks. Oh my goodness! We measure it in weeks. Sometimes it's only a week. Sometimes it's only hours. It depends. It depends on the tenacity of the demon in possession, it depends on the antecedents of the person. It depends on so many factors; you just can't predict. You go into it blind in that sense.
 
 [00:18:57] Art Bell:  
 You said again, you said demons. So the majority of possessions are by demons.
@@ -670,7 +670,7 @@ And everything, all the portals are loosened. You have diarrhoea. You vomit beca
 So it's not for the weak of heart.
 
 [01:33:21] Malachi Martin:  
-No, no, no, it's not. And I'll describe in a moment exactly what is the repellent part about it. But so I was asked to assist, so I did, and apparently my I was I had a very strong constitution, still have, and and I hadn't got that effect. It had a it had a disgusting effect. It always has. That was the first time. It was a very sticky exorcism. In general, if you want to understand what an exorcism is like and what's really the essence, the difficulty, the horror, you must imagine, say, a common scene. It's a room. It's always within a room, within a house. It's in a room. There's none of walls, no nails, no pictures, nothing that can move. if the windows are there, they're barred, which shatters. You don't have glass around the place that can be shattered. All of this is prepared. All this is prepared, and we have the person in question is either violent or not. Most times, not violent to begin with, and there's either a bed, an iron bed, or a chair, or whatever. There's a you have no table, but people you have an exorcist with an assistant, and he has an assistant there. The assistant is a priest, and then he has several other people, usually men dressed in in clothes that can take a lot of hardware, and they carry everything in their hands. They have to have a candle, and they have to have holy water, and they have to have the priest's a prayer book, etc. Now, here's the point. I said before that people go and undergo a psychiatric examination, undergo a medical examination, and finally, people say, "Okay, let's try exorcism." And I said that within the first 20 minutes, you know it's a real case of possession, and then you're into it, and you can't withdraw, can't simply say, "Okay, boys, let's break up and see each other next Monday." You can't do that. Once you started, you've got to finish it,
+No, no, no, it's not. And I'll describe in a moment exactly what is the repellent part about it. But so I was asked to assist, so I did, and apparently my I was I had a very strong constitution, still have, and and I hadn't got that effect. It had a it had a disgusting effect. It always has. That was the first time. It was a very sticky exorcism. In general, if you want to understand what an exorcism is like and what's really the essence, the difficulty, the horror, you must imagine, say, a common scene. It's a room. It's always within a room, within a house. It's in a room. There's none of walls, no nails, no pictures, nothing that can move. if the windows are there, they're barred, which shatters. You don't have glass around the place that can be shattered. All of this is prepared. All this is prepared, and we have the person in question is either violent or not. Most times, not violent to begin with, and there's either a bed, an iron bed, or a chair, or whatever. There's a you have no table, but people you have an exorcist with an assistant, and he has an assistant there. The assistant is a priest, and then he has several other people, usually men dressed in clothes that can take a lot of hardware, and they carry everything in their hands. They have to have a candle, and they have to have holy water, and they have to have the priest's a prayer book, etc. Now, here's the point. I said before that people go and undergo a psychiatric examination, undergo a medical examination, and finally, people say, "Okay, let's try exorcism." And I said that within the first 20 minutes, you know it's a real case of possession, and then you're into it, and you can't withdraw, can't simply say, "Okay, boys, let's break up and see each other next Monday." You can't do that. Once you started, you've got to finish it,
 
 [01:35:31] Art Bell:  
 Or else what? Why?
@@ -1255,7 +1255,7 @@ And I was a seminarian at with the pre-mass attentions in L.A. for a while. But 
 Yes, I will briefly.
 
 [02:34:03] Caller 2:  
-And I wanted to just mention. I wanted to talk about how was a youth minister after getting out of seminary, and we were asked by the bishop to go to Ogden. We were told why the bishop wanted us to be in Ogden, and we did a retreat for 110 Hispanics, and dozens fell on the ground frothing, and I realized that I was not prepared for that, and so I fasted for about three days while we were doing that retreat, and no ills happened. But later on in in Oregon, I met somebody who was heavily involved in New Age and occult, yeah. And I got an inner word that says, "Get out of the room fast," and I was trapped. Between it was a real small room and crowded, and couldn't get out without making a scene. So I waited a couple minutes, and that night I had my first out of body experience. I was basically grabbed by a demon.
+And I wanted to just mention. I wanted to talk about how was a youth minister after getting out of seminary, and we were asked by the bishop to go to Ogden. We were told why the bishop wanted us to be in Ogden, and we did a retreat for 110 Hispanics, and dozens fell on the ground frothing, and I realized that I was not prepared for that, and so I fasted for about three days while we were doing that retreat, and no ills happened. But later on in Oregon, I met somebody who was heavily involved in New Age and occult, yeah. And I got an inner word that says, "Get out of the room fast," and I was trapped. Between it was a real small room and crowded, and couldn't get out without making a scene. So I waited a couple minutes, and that night I had my first out of body experience. I was basically grabbed by a demon.
 
 [02:35:01] Caller 2:  
 And I've had occasional out of body experiences since then, and basically they are stopped by the name of Jesus.
@@ -1330,7 +1330,7 @@ Well, he's right about that. Mother Teresa, of course, is ailing. The Pope.
 Yeah, the Pope is ailing very much, very much. In fact, within 12 months we may have a new Pope, for all we know. And Boris Yeltsin is ailing, but he's not the only one. There's something happening, and you know, in human history, if you look at it really cohesively, you'll find that no era ends with a plunk like that, and the next one starts. They always dovetail, and our past era is now dovetailing with a new era, which is a bit frightening, quite frankly.
 
 [02:38:30] Art Bell:  
-Many things are beginning to happen: volcanoes erupting, the ozone thinning, that's right. Animals beginning to mutate. It seems like all of this is increasing in in its occurrence. That's right. Increasing. It is,
+Many things are beginning to happen: volcanoes erupting, the ozone thinning, that's right. Animals beginning to mutate. It seems like all of this is increasing in its occurrence. That's right. Increasing. It is,
 
 [02:38:47] Malachi Martin:  
 And you know, Jesus said about his own generation, he said, "This generation," he said, " can tell me in the evening what tomorrow is going to be like. It reads the signs of the weather, but it cannot read the signs of the times." And we are like that. We don't read the signs of the times very well.
@@ -2263,7 +2263,7 @@ And if there is any demonic possession related to remote viewing.
 Yes, there is. There is a demonic possession related to it.
 
 [03:46:52] Art Bell:  
-In in the process of doing what these remote viewers do, do and it is very interesting, Doctor, because there was a Nightline program.
+In the process of doing what these remote viewers do, do and it is very interesting, Doctor, because there was a Nightline program.
 
 [03:47:00] Malachi Martin:  
 Yes.
@@ -2290,7 +2290,7 @@ The Nazis, the Nazis in the death camps, seeking to develop the perfect mind con
 The middle plateau.
 
 [03:49:00] Malachi Martin:  
-I mentioned that once. That middle plateau is the plateau on which evil spirits work, and they use every paranormal, a paranormal power that they can, that's latent in human beings and can be evinced, can be used, and is very dangerous and volatile. It's the natural glycerin of the soul; it can blow it up. It's a very dangerous thing because you let loose. You let loose something amongst human beings as a group that's destructive in in the extreme and oh completely immoral. There's no ethic. There's no moral. There's no rule at all.
+I mentioned that once. That middle plateau is the plateau on which evil spirits work, and they use every paranormal, a paranormal power that they can, that's latent in human beings and can be evinced, can be used, and is very dangerous and volatile. It's the natural glycerin of the soul; it can blow it up. It's a very dangerous thing because you let loose. You let loose something amongst human beings as a group that's destructive in the extreme and oh completely immoral. There's no ethic. There's no moral. There's no rule at all.
 
 [03:49:42] Art Bell:  
 No, I believe that as well. I believe that as well. But it is real, isn't it?

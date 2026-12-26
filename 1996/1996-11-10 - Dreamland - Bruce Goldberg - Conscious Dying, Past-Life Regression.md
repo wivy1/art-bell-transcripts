@@ -79,7 +79,7 @@ It's the latter. It's an actual place. It's an actual dimension, like a plane. W
 All right. A lot of people in my audience listening to this right now are probably saying to themselves, now, how in the world does this guy know all this about what happens after we die? These various planes. I mean, you're being very specific. So it's a good question. How do you know all this?
 
 [00:07:31] Bruce Goldberg:  
-Well, actually, I've done about thirty-three thousand regressions on eleven thousand different patients since 1974. So, much of this information comes from what my patients tell me from what we call the superconscious level, which is accessing their perfect part of their being, of their consciousness. However, to supplement this, this is also not in conflict with the philosophical and other literature in the field. There is some disagreement of how many planes there are. Some say there are seven level planes. Some say there are five. But the names: soul plane, the Akashic record, the causal plane, the astral plane. There's no real disagreement about those terminology on those those locations. The question is, it's like the devil are in the details, as they say.
+Well, actually, I've done about thirty-three thousand regressions on eleven thousand different patients since 1974. So, much of this information comes from what my patients tell me from what we call the superconscious level, which is accessing their perfect part of their being, of their consciousness. However, to supplement this, this is also not in conflict with the philosophical and other literature in the field. There is some disagreement of how many planes there are. Some say there are seven level planes. Some say there are five. But the names: soul plane, the Akashic record, the causal plane, the astral plane. There's no real disagreement about those terminology on those locations. The question is, it's like the devil are in the details, as they say.
 
 [00:08:12] Art Bell:  
 So it's a lot like the work of the Monroe Institute.
@@ -288,7 +288,7 @@ Right. He described the exact same, which is a very very dynamic experience of b
 Exactly now robed figures, human beings or
 
 [00:22:14] Bruce Goldberg:  
-No? These were these were these would be the equivalent of like his his guides, if you will, or spirit guides and angels, if you will. That wasn't the higher self. The cheesecloth, if you will, was blocking out the very persistent white light. Which when the cheesecloth finally he saw like an opening through it, almost like a break in the ozone layer. What he saw then, of course, was the blinding white light, which of course was his higher self. But these four entities were really his spirit guides, trying to guide him and trying to calm him down and trying to orient him. And they instructed him that he would be back. He would have to return to the body. And his only concern, this was on the show. He says, "I don't want to go to hell." That was his only concern. He thought that that was his fate was. And and they were trying to reassure him that that wasn't going to happen, of course. And and then he went right back into the body with a blinding flash of light. And
+No? These were these were these would be the equivalent of like his guides, if you will, or spirit guides and angels, if you will. That wasn't the higher self. The cheesecloth, if you will, was blocking out the very persistent white light. Which when the cheesecloth finally he saw like an opening through it, almost like a break in the ozone layer. What he saw then, of course, was the blinding white light, which of course was his higher self. But these four entities were really his spirit guides, trying to guide him and trying to calm him down and trying to orient him. And they instructed him that he would be back. He would have to return to the body. And his only concern, this was on the show. He says, "I don't want to go to hell." That was his only concern. He thought that that was his fate was. And and they were trying to reassure him that that wasn't going to happen, of course. And and then he went right back into the body with a blinding flash of light. And
 
 [00:23:01] Art Bell:  
 What are spirit guides? Are they beings who have lived previously or not?
@@ -354,7 +354,7 @@ Doctor Rawlings. Yes.
 Doctor Rawlings is a good old Southern Baptist, and he does not make any claim to the opposite that he is prejudiced by his religious opinions. In his opinion, 95% of the people describe going to hell. Nobody confirms his work.
 
 [00:27:36] Art Bell:  
-All right. All right. Let's forget Doctor Rawlings for a second, and let's talk about. You said that of the people you cited, they they say 95% are positive. Well, maybe 95% of the people, and indeed, go on to the good place. But what about the 5%?
+All right. All right. Let's forget Doctor Rawlings for a second, and let's talk about. You said that of the people you cited, they say 95% are positive. Well, maybe 95% of the people, and indeed, go on to the good place. But what about the 5%?
 
 [00:27:52] Bruce Goldberg:  
 Well, that's what we describe as the lower astral planes, not hell. See, the lower astral planes are sort of like what what you'd call real bad purgatory, you know, where people are sort of like surrounded by people who are equally traumatized and maybe have not associated with death correctly, maybe weren't very spiritually evolved, and maybe just had a lot of heavy stuff, a very troubled spirit, if you will.
@@ -381,7 +381,7 @@ Yeah.
 Near-death experiences in that group.
 
 [00:30:23] Bruce Goldberg:  
-Well, they don't. I've never read that. I mean, they don't classify. I don't. I've never seen a study where they say we only want to get a skewed sample of people who are really nasty people, comically. I mean, if anybody knows of one, please let me know because I've never seen one. The only ones you get are the people who are supposedly relatively isolated from the near-death experience by pre-knowledge or the cultural. They go by racial and cultural breakdowns, but I've never seen you know good karma versus bad karma, good guy, bad guy, the criteria for that. I've never seen that. But but I'll say I'll send a message out. I mean I'm you know I'm doing this new Collins State magazine now. I'll put a little message in there about whether that's done. My people they they read the journals, but I may not. And if anybody's doing it, I'd like to know. That might be a university project, but I've never ever heard of it. So again, I would have to say that I don't have any experience.
+Well, they don't. I've never read that. I mean, they don't classify. I don't. I've never seen a study where they say we only want to get a skewed sample of people who are really nasty people, comically. I mean, if anybody knows of one, please let me know because I've never seen one. The only ones you get are the people who are supposedly relatively isolated from the near-death experience by pre-knowledge or the cultural. They go by racial and cultural breakdowns, but I've never seen you know good karma versus bad karma, good guy, bad guy, the criteria for that. I've never seen that. But but I'll say I'll send a message out. I mean I'm you know I'm doing this new Collins State magazine now. I'll put a little message in there about whether that's done. My people they read the journals, but I may not. And if anybody's doing it, I'd like to know. That might be a university project, but I've never ever heard of it. So again, I would have to say that I don't have any experience.
 
 [00:31:11] Art Bell:  
 Well, if we want to discover whether or not there's a hell, that's a good way to find out. It is, but
@@ -420,7 +420,7 @@ Let me ask this.
 They couldn't have had an hallucination to do that.
 
 [00:32:18] Art Bell:  
-Our our brains are electrical things, right?
+Our brains are electrical things, right?
 
 [00:32:20] Bruce Goldberg:  
 Electrochemical, actually.
@@ -468,7 +468,7 @@ I'm not trying to really make fun of this. But the point of all this is, the con
 Fear
 
 [00:33:41] Bruce Goldberg:  
-The fear of fear of death, etc. But they would also like to help their loved ones. They would like to help their their families themselves. Now they would like to empower themselves. They would like to you know deal with the idea of
+The fear of fear of death, etc. But they would also like to help their loved ones. They would like to help their families themselves. Now they would like to empower themselves. They would like to you know deal with the idea of
 
 [00:33:52] Art Bell:  
 Yes, sir

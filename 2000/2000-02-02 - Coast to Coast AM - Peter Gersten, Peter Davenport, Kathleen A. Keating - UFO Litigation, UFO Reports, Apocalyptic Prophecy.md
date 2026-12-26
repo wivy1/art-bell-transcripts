@@ -149,7 +149,7 @@ Well, this is a good first indication. You never know, we might have one here.
 Yeah, this could turn out to be the sort of the linchpin of modern day ufology that starts the government reeling, in if not defeat, at least reeling in search of some adequate way to share the UFO phenomenon with the American people. Peter's really done a fantastic job. He deserves everyone's support. And those people who may have seen the triangles over Phoenix or Arizona generally on the 13th of March, 1997, I hope they're down at that courtroom. There are a lot. There dozens of names I could cite, but I know there are a lot of people there who saw those things and could give a lot of support to Peter's effort.
 
 [00:10:39] Art Bell:  
-Well, I I know it's there. I I saw it myself. My wife saw it. We both signed affidavits and sent them to Peter. Anyway, anyway, that so that's Monday, and yes, indeed, he deserves great congratulation. In the meantime, there's something going on on the ice somewhere, isn't there?
+Well, I know it's there. I saw it myself. My wife saw it. We both signed affidavits and sent them to Peter. Anyway, anyway, that so that's Monday, and yes, indeed, he deserves great congratulation. In the meantime, there's something going on on the ice somewhere, isn't there?
 
 [00:11:02] Peter Davenport:  
 There are so many things going on, Art. I don't know how I'm going to be able to compress them, even in summary fashion,
@@ -564,7 +564,7 @@ My research has shown that you're going to see the whole wall come tumbling down
 Really?
 
 [00:41:14] Kathleen A. Keating:  
-Yeah, I I really think so.
+Yeah, I really think so.
 
 [00:41:16] Art Bell:  
 Now, when did you meet Father Martin, and under what circumstances did you know him?
@@ -657,7 +657,7 @@ I heard about prophecy in school, but I was never really. You know, it was somet
 Are you a, are you a housewife? Are you a career person?
 
 [00:46:06] Kathleen A. Keating:  
-I I do this investigating and writing full time.
+I do this investigating and writing full time.
 
 [00:46:09] Art Bell:  
 Full time.
@@ -923,7 +923,7 @@ Well, we will try that.
 All right. Ah, is there anybody you can refer us to, with regard to this object, this comet, that we can follow up on this with? I mean, that's a hell of a thing to say.
 
 [01:00:19] Kathleen A. Keating:  
-It is. There are people at the observatories. I don't have this one particular person wasn't real sure he wanted to go public with this. So for the time being, I guess I I can't give you a name. I will in the future.
+It is. There are people at the observatories. I don't have this one particular person wasn't real sure he wanted to go public with this. So for the time being, I guess I can't give you a name. I will in the future.
 
 [01:00:39] Art Bell:  
 There are.
@@ -1012,7 +1012,7 @@ And then I realized who it was from a picture that I had seen, and to me right t
 Yes.
 
 [01:03:50] Kathleen A. Keating:  
-And he stared at me, and I I thought I was going to die.
+And he stared at me, and I thought I was going to die.
 
 [01:03:56] Art Bell:  
 This is this is your backyard.
@@ -1042,7 +1042,7 @@ Not dressed like that. I mean that was an anomaly in itself.
 You know I've got you. And
 
 [01:04:17] Kathleen A. Keating:  
-And I you know I I keep a cross crucifix on the doors, and I stepped behind the door not not even thinking that it was there and I I watched him and he watched me for a minute he walked back and forth.
+And I you know I keep a cross crucifix on the doors, and I stepped behind the door not not even thinking that it was there and I watched him and he watched me for a minute he walked back and forth.
 
 [01:04:30] Art Bell:  
 Yeah.
@@ -1481,7 +1481,7 @@ According to this person, yes. Now I don't know whether that's true or not, but 
 Oh yes.
 
 [01:31:22] Kathleen A. Keating:  
-Oh yes. And so I I wouldn't rule it out at all.
+Oh yes. And so I wouldn't rule it out at all.
 
 [01:31:26] Art Bell:  
 No, I don't rule out anything. I've learned not to rule out anything. Your book, The Final Warning, has the subtitle " Your Survival Guide to the New Millennium."
@@ -1499,7 +1499,7 @@ Seems kind of impossible, doesn't it?
 That's why I'm asking.
 
 [01:31:50] Kathleen A. Keating:  
-Well, that's. I I wanted to give people a sense of hope because there are things that you can do. Father Martin believed there were things that you could do. It was going to be very difficult, but there are things. As far as you know, like I said, getting right with God. Not.
+Well, that's. I wanted to give people a sense of hope because there are things that you can do. Father Martin believed there were things that you could do. It was going to be very difficult, but there are things. As far as you know, like I said, getting right with God. Not.
 
 [01:32:08] Art Bell:  
 Well, the implication of that is not physical survival. It's
@@ -1564,7 +1564,7 @@ Yes
 Yes
 
 [01:36:33] Kathleen A. Keating:  
-Is meant to become more frequent, more more catastrophic, more storms, more devastation, and the point is to put us on our knees to ask God for help. nobody's doing it. You have a handful of people here and there that, oh, thank God, I I made it through, and that's great. But we all need to turn back to God. We all need to realize that our very breath is because He allows it.
+Is meant to become more frequent, more more catastrophic, more storms, more devastation, and the point is to put us on our knees to ask God for help. nobody's doing it. You have a handful of people here and there that, oh, thank God, I made it through, and that's great. But we all need to turn back to God. We all need to realize that our very breath is because He allows it.
 
 [01:37:00] Art Bell:  
 Okay. It says there will appear a giant cross in the sky.
@@ -1706,7 +1706,7 @@ Yes and no, but it's a debate as to how many people are going to go where.
 And so your instruction is to the people who would like to end up in the better place.
 
 [01:45:13] Kathleen A. Keating:  
-Yes, and I think we all would if we knew what was waiting for us. And but we're all going to get a glimpse of that in the warning. We're all going to see what hell is like because we're going to feel an intense heat when we see our sins the way God sees us. Not with any well, I did that because of this, or I wasn't thinking when I did that, or I was young. You know, we're not going to have any excuses during the warning. We're going to see it exactly the way it is, and we're going to see what we deserve. And it's a very terrifying experience to to witness hell, but we're going to see it. But God's giving this time for us to change.
+Yes, and I think we all would if we knew what was waiting for us. And but we're all going to get a glimpse of that in the warning. We're all going to see what hell is like because we're going to feel an intense heat when we see our sins the way God sees us. Not with any well, I did that because of this, or I wasn't thinking when I did that, or I was young. You know, we're not going to have any excuses during the warning. We're going to see it exactly the way it is, and we're going to see what we deserve. And it's a very terrifying experience to witness hell, but we're going to see it. But God's giving this time for us to change.
 
 [01:45:54] Art Bell:  
 Do you have any idea or concept of what hell is?
@@ -1930,7 +1930,7 @@ As we get closer to the warning, more and more people are going to be having the
 Yeah.
 
 [02:00:39] Art Bell:  
-Tell you something, Kathleen. I I don't know how many other people will resonate with this, but I think that if I was required to judge myself right now, I would send myself to hell.
+Tell you something, Kathleen. I don't know how many other people will resonate with this, but I think that if I was required to judge myself right now, I would send myself to hell.
 
 [02:00:54] Kathleen A. Keating:  
 I think most of us would, Art.
@@ -2336,7 +2336,7 @@ You mean demonic revelation?
 No, either creative. revelation or demonic revelation. In other words, how do we separate? This was a problem that Father Malachi Martin had in trying to decide whether or not to do an exorcism.
 
 [02:21:57] Kathleen A. Keating:  
-Right. I mean, there is some sense of a physical imbalance, a chemical thing that could be going on. A lot of people believe, and I know Father Malachi did, in certain extent, that it is a demonic thing, but not in all cases. So it's very hard to tell. I think when the caller said that they have control over him, it's best to try not to to give the dark side too much credit. Don't give them that control. They can't take it unless you give it and if if it's a chemical thing, you need to be working with a physician for that.
+Right. I mean, there is some sense of a physical imbalance, a chemical thing that could be going on. A lot of people believe, and I know Father Malachi did, in certain extent, that it is a demonic thing, but not in all cases. So it's very hard to tell. I think when the caller said that they have control over him, it's best to try not to give the dark side too much credit. Don't give them that control. They can't take it unless you give it and if if it's a chemical thing, you need to be working with a physician for that.
 
 [02:22:36] Art Bell:  
 Right, that makes sense. All right. Again, going back to the rapture for a second, if you are not raptured and you're one of the ones left down here,
@@ -2715,7 +2715,7 @@ The show's kind of gone off in a slightly different direction, but earlier in th
 Sure.
 
 [02:41:11] Caller 10 (Chris):  
-First of all, I'd like to say I enjoy listening to your show, Art. But I can't help but think that there's a contradiction between the three days of darkness and God will punish all. And then about fifteen twenty minutes later in the conversation, it turned into we send ourselves to our own destiny. And am I am I just calling, knowing what kind of people might be listening, and I'm corrupted with Antichrist DNA, or I've also noticed that now it's turned to to more of an alien belief, and I'm just kind of curious.
+First of all, I'd like to say I enjoy listening to your show, Art. But I can't help but think that there's a contradiction between the three days of darkness and God will punish all. And then about fifteen twenty minutes later in the conversation, it turned into we send ourselves to our own destiny. And am I am I just calling, knowing what kind of people might be listening, and I'm corrupted with Antichrist DNA, or I've also noticed that now it's turned to more of an alien belief, and I'm just kind of curious.
 
 [02:41:51] Art Bell:  
 Okay, is a contradiction.
@@ -3047,7 +3047,7 @@ Hi, William. How are you?
 Fine, thank you. I have thought about many issues. I could take you to task on, but I'm going to boil it down to this. Considering that in the original Bible, after the time of Jesus, reincarnation was written in and removed later by man, and also through all the near-death experiences and reports of people like Dannion Brinkley, how do you reconcile that? What do you feel about reincarnation?
 
 [02:53:41] Kathleen A. Keating:  
-I do not believe in it. I know that that some Jews think that it's in the Bible. I think that the continuity is not there as far as the teachings of the church, or if you look in the in, it was messed with, as you said. It was in and out, and it was at a time when there was a lot of disturbance in the church about the writings as to whether they were apostle apostle written or not. So no, I don't believe in it. I I do think there are things that we don't understand.
+I do not believe in it. I know that that some Jews think that it's in the Bible. I think that the continuity is not there as far as the teachings of the church, or if you look in the in, it was messed with, as you said. It was in and out, and it was at a time when there was a lot of disturbance in the church about the writings as to whether they were apostle apostle written or not. So no, I don't believe in it. I do think there are things that we don't understand.
 
 [02:54:11] Caller 14 (William):  
 Well, considering all the near death experiences, are these people having demonic visions or how would you?
@@ -3116,7 +3116,7 @@ Good morning. This is Bill in Burbank again. Art, how are you?
 Okay, Bill, you're going to have to yell at us. You're not very loud.
 
 [02:56:40] Caller 16 (Bill):  
-Oh, I'm sorry. I'll talk a little bit louder. I've been listening with to this show with much interest, but I'm confused about the Antichrist and what Jesus the Christ might have had to say about him, because I I have a problem with all of the fear and and awesomeness of the whole topic tonight because I don't remember anything attributed to Jesus that was of that flavor, that tone, that left that message. If you know what I mean. In all of your years of researching this and speaking with various theologians and and biblical biblical scholars, has anyone ever brought anything to your attention that could be attributed to Jesus?
+Oh, I'm sorry. I'll talk a little bit louder. I've been listening with to this show with much interest, but I'm confused about the Antichrist and what Jesus the Christ might have had to say about him, because I have a problem with all of the fear and and awesomeness of the whole topic tonight because I don't remember anything attributed to Jesus that was of that flavor, that tone, that left that message. If you know what I mean. In all of your years of researching this and speaking with various theologians and and biblical biblical scholars, has anyone ever brought anything to your attention that could be attributed to Jesus?
 
 [02:57:24] Kathleen A. Keating:  
 Referring to the Antichrist.
@@ -3134,7 +3134,7 @@ Well, I, I don't want to seem like I'm attacking your beliefs because I've learn
 I don't take it that way at all, Bill.
 
 [02:57:57] Caller 16 (Bill):  
-But I was my first exposure to Christianity was at an early age, and and a particular variety where the Old Testament in the King James Version, as well as the New Testament, was accepted as biblical, you know, inspired truth, and and we tried to follow all of the even the Levitical laws, if you can believe that. 
+But I was my first exposure to Christianity was at an early age, and and a particular variety where the Old Testament in the King James Version, as well as the New Testament, was accepted as biblical, you know, inspired truth, and we tried to follow all of the even the Levitical laws, if you can believe that. 
 
 And I was taught in that particular form of Christianity that the Pope was the Antichrist. I'm sure this is not not new to you. I no longer have that that feeling or belief, but I'm just saying that because I think that Christianity is its own worst enemy, and that it's really not so much a separate, full-blown, standalone, no pre-history kind of a thing as it is just a heresy of Judaism. Because this God that's going to be doing all of these terrible things to people that are foolish enough to have backslidden or to have doubted or to have failed to turn on a TV and be saved, you know, that was that was the God of Abraham, who was just like the a Jewish tribal war god.
 
@@ -3142,13 +3142,13 @@ And I was taught in that particular form of Christianity that the Pope was the A
 And you think he's changed? He's a different God today?
 
 [02:59:18] Caller 16 (Bill):  
-No, I I believe that because of the fact that what we call Christianity became accepted by then the largest single empire in the world, the Roman Empire, that this one particular heretical sect gained in popularity and exposure and control and power. It had the impetus of the biggest empire in the world at that time behind it, and consequently it has spread so far and so wide that it has become a self-fulfilling prophecy. I mean, Christians deserve hell for much of what Christianity has undoubtedly and undeniably done in its own name.
+No, I believe that because of the fact that what we call Christianity became accepted by then the largest single empire in the world, the Roman Empire, that this one particular heretical sect gained in popularity and exposure and control and power. It had the impetus of the biggest empire in the world at that time behind it, and consequently it has spread so far and so wide that it has become a self-fulfilling prophecy. I mean, Christians deserve hell for much of what Christianity has undoubtedly and undeniably done in its own name.
 
 [03:00:05] Art Bell:  
 It's an interesting point of view, Kathleen.
 
 [03:00:08] Kathleen A. Keating:  
-It is. It is. I I don't think that this Pope is the Antichrist at all, but I do think that we will see the Pope, the anti-Pope usher in the Antichrist, and I do think that the Church has spread to the point and it's been infiltrated to the point that it's become convoluted and there are. It's not the true Church that it should be. Inherently it is, but there are aspects of it that have gotten way out of line.
+It is. It is. I don't think that this Pope is the Antichrist at all, but I do think that we will see the Pope, the anti-Pope usher in the Antichrist, and I do think that the Church has spread to the point and it's been infiltrated to the point that it's become convoluted and there are. It's not the true Church that it should be. Inherently it is, but there are aspects of it that have gotten way out of line.
 
 [03:00:34] Art Bell:  
 You sound so much like Father Malachi.
@@ -3388,7 +3388,7 @@ Have. So I I found myself really having a hard time dealing with aliens. And and
 That's the whole idea behind it.
 
 [03:09:18] Caller 20 (Marla):  
-And I think that's the whole exactly the whole idea behind it. And so it's kind of like, okay, now I I understand it a little bit more. I mean, my husband totally believes in this sort of thing and and reincarnation. I don't believe in reincarnation either. It doesn't square with the Catholic religion.
+And I think that's the whole exactly the whole idea behind it. And so it's kind of like, okay, now I understand it a little bit more. I mean, my husband totally believes in this sort of thing and reincarnation. I don't believe in reincarnation either. It doesn't square with the Catholic religion.
 
 [03:09:40] Art Bell:  
 And I'm sorry to have to break it off, but we are out of time, Kathleen. It has been amazing having you on tonight.

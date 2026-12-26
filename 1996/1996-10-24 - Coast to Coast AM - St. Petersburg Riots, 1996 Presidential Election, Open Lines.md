@@ -154,7 +154,7 @@ I'll look forward to it. Okay,
 Bye, bye. See you later. All right, well, I'll read it to you when we get it.
 
 [00:22:53] Art Bell:  
-Good morning, everybody. Well, I'm still not clear, but here from Florida is a fax on St. Pete and what's going on there-the St. Pete riot. Art, it seems a motorist attempted to run over the officer, who then shot him. The officer. was almost run over, then shot him. I would have a number of questions about this as well. Why would the officer, in a traffic stop, be in front of the the car? He shouldn't be. Shouldn't have been. Can't imagine why he would have been. It does clear up, though, why the guy was shot. Now, if he tried, whatever the circumstance, if this guy tried to kill a cop, then all bets are off. It's that simple. I mean, that is attempted murder, and you defend yourself with lethal force. Period. So, if this was an you know an intentional attempt to murder, then the officer did exactly what the officer was supposed to do. He drew his gun and defended his life. But it still sounds weird. The officer should not have been in front of the car, and I can only assume it's in front because the story says the car lurched forward. So this is far from clear. East of the Rockies, you're on the air. Good morning.
+Good morning, everybody. Well, I'm still not clear, but here from Florida is a fax on St. Pete and what's going on there-the St. Pete riot. Art, it seems a motorist attempted to run over the officer, who then shot him. The officer. was almost run over, then shot him. I would have a number of questions about this as well. Why would the officer, in a traffic stop, be in front of the car? He shouldn't be. Shouldn't have been. Can't imagine why he would have been. It does clear up, though, why the guy was shot. Now, if he tried, whatever the circumstance, if this guy tried to kill a cop, then all bets are off. It's that simple. I mean, that is attempted murder, and you defend yourself with lethal force. Period. So, if this was an you know an intentional attempt to murder, then the officer did exactly what the officer was supposed to do. He drew his gun and defended his life. But it still sounds weird. The officer should not have been in front of the car, and I can only assume it's in front because the story says the car lurched forward. So this is far from clear. East of the Rockies, you're on the air. Good morning.
 
 [00:24:25] Caller 3:  
 Yeah, hi, Art.
@@ -853,7 +853,7 @@ Okay, sure enough. I was just wondering if you had ever read the book, the the M
 Oh, I certainly have.
 
 [00:51:59] Caller 13 (Tom):  
-Well, in the book, it states that the there's going to be a according to the the writer, a shift in the the magnetic poles of the sun, and in the process, the radiation that comes through changes our ionosphere, and more radiation comes through, thus affecting fertility, causing mutations, and that's one of the reasons that one of the one of the reasons that the fellow said, the other said that maybe that's what happened to the Maya. That the fertility went down.
+Well, in the book, it states that the there's going to be a according to the writer, a shift in the magnetic poles of the sun, and in the process, the radiation that comes through changes our ionosphere, and more radiation comes through, thus affecting fertility, causing mutations, and that's one of the reasons that one of the one of the reasons that the fellow said, the other said that maybe that's what happened to the Maya. That the fertility went down.
 
 [00:52:31] Art Bell:  
 Do you know that there was a story about six months ago, sir, that fertility rates worldwide have fallen by half? Now, then there was another story that said, "Well, no, now they haven't." So I'm not sure what the story is, but there was that story about six months ago. We talked about it here.
@@ -1093,7 +1093,7 @@ That is.
 Also have acid rain.
 
 [01:04:11] Art Bell:  
-Well, that is true, sir. But the the fallout that was in the rain from Chernobyl affected Scandinavia.
+Well, that is true, sir. But the fallout that was in the rain from Chernobyl affected Scandinavia.
 
 [01:04:19] Caller 17:  
 Huh.
@@ -1896,7 +1896,7 @@ Okay.
 I wish I could give you more, but that's it.
 
 [01:40:44] Caller 29:  
-All right. Well, I thought I'd bring another interesting angle because you know the the runes. You know the Viking. As you know, Icelanders are very proud of their Viking heritage.
+All right. Well, I thought I'd bring another interesting angle because you know the runes. You know the Viking. As you know, Icelanders are very proud of their Viking heritage.
 
 [01:40:52] Art Bell:  
 Right.
@@ -2357,7 +2357,7 @@ All right.
 Anything else?
 
 [02:01:32] Caller 34 (Tracy):  
-Yeah, actually, I've got one other thing about the the frogs.
+Yeah, actually, I've got one other thing about the frogs.
 
 [02:01:36] Art Bell:  
 Oh yes.
@@ -2516,7 +2516,7 @@ With Joyce Riley.
 Right.
 
 [02:06:58] Caller 37 (Adrian):  
-And as I was listening, she said something about the the disease could possibly be airborne.
+And as I was listening, she said something about the disease could possibly be airborne.
 
 [02:07:05] Art Bell:  
 Yes.
@@ -2696,7 +2696,7 @@ I just want to make a comment about Charlie. I wonder how Charlie would have fel
 I don't know. Everybody would feel the same way, probably.
 
 [02:16:53] Caller 39 (Phil):  
-Angry. Yeah, because of of the race. Also, if you were to run a a recording of his conversations with with you backwards, some of the stuff would would probably come out something like this. Next break. Hurry. Need new cushion for chair. When is next raise? When is quitting time almost here?
+Angry. Yeah, because of of the race. Also, if you were to run a recording of his conversations with with you backwards, some of the stuff would would probably come out something like this. Next break. Hurry. Need new cushion for chair. When is next raise? When is quitting time almost here?
 
 [02:17:25] Art Bell:  
 I love working for the
@@ -2968,13 +2968,13 @@ Right in there. I'm calling from Anchorage, Alaska.
 Anchorage, way up north.
 
 [02:27:37] Caller 44 (Nate):  
-Yeah, yeah. This is Nate, and I just wanted to put my two cents in on the the whole thing going down in Florida.
+Yeah, yeah. This is Nate, and I just wanted to put my two cents in on the whole thing going down in Florida.
 
 [02:27:43] Art Bell:  
 Okay.
 
 [02:27:44] Caller 44 (Nate):  
-I was actually just watching a little up to the minute news on TV, and I saw a little scenario, and it looked pretty bad. I was I saw the the cop car. You're asking about how the guy got in front of the car itself.
+I was actually just watching a little up to the minute news on TV, and I saw a little scenario, and it looked pretty bad. I was I saw the cop car. You're asking about how the guy got in front of the car itself.
 
 [02:27:56] Art Bell:  
 Yes. And

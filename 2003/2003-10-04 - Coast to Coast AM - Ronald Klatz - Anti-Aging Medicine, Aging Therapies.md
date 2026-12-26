@@ -523,7 +523,7 @@ Also,
 And then your DNA unravels.
 
 [00:58:54] Ronald Klatz:  
-Also, as your DNA unravels, as your DNA starts to to reproduce and the telomeres shorten, and they start to open up little sites on the genes, which are you know these kind of like shoelaces that are intertwined, and these genes code for the production of proteins that do nasty things. That do things that we commonly regard as aging, like putting hair in your nose.
+Also, as your DNA unravels, as your DNA starts to reproduce and the telomeres shorten, and they start to open up little sites on the genes, which are you know these kind of like shoelaces that are intertwined, and these genes code for the production of proteins that do nasty things. That do things that we commonly regard as aging, like putting hair in your nose.
 
 [00:59:20] Art Bell:  
 Okay.
@@ -668,7 +668,7 @@ And would I try it? You bet.
 Well, I would presume that you might be in a position to do so if you really wish to. I don't know what your relationship with him is, but that's pretty interesting. How many people do you know? How big the test is?
 
 [01:10:30] Ronald Klatz:  
-Oh well, these are these are pretty small trials. He's he's got you know you know just a couple dozen in in several different trials. But his data is very interesting. But I mention this to point out that this is how anti-aging drugs are coming into the fore. It's not some guy in the basement working on a black box molecule out of nothing that's never been tested in animals or humans. We're really a conservative lot, but when we find something that works, believe me, we're going to try it, especially if the safety is there.
+Oh well, these are these are pretty small trials. He's he's got you know you know just a couple dozen in several different trials. But his data is very interesting. But I mention this to point out that this is how anti-aging drugs are coming into the fore. It's not some guy in the basement working on a black box molecule out of nothing that's never been tested in animals or humans. We're really a conservative lot, but when we find something that works, believe me, we're going to try it, especially if the safety is there.
 
 [01:11:02] Art Bell:  
 Well, what are the what are the possibilities? Could a magic bullet be discovered at some point? Could there be that moment of epiphany for some scientist out there? And
@@ -1050,7 +1050,7 @@ The well, there's a lot of ethical issues involved.
 I'll say
 
 [01:33:55] Ronald Klatz:  
-Certainly you don't want to grow another human body and decapitate its head, and you know that's kind of cruel and and unusual and unethical, I'm sure, and and not really in in the tradition of humanitarian medicine. So we wouldn't we wouldn't want to support that. But you could grow a body that was essentially headless, or you certainly could grow the organs.
+Certainly you don't want to grow another human body and decapitate its head, and you know that's kind of cruel and and unusual and unethical, I'm sure, and and not really in the tradition of humanitarian medicine. So we wouldn't we wouldn't want to support that. But you could grow a body that was essentially headless, or you certainly could grow the organs.
 
 [01:34:16] Art Bell:  
 You really think it would be possible to grow a body essentially headless? In other words, with the spine terminating there, and with probably just a little bud on that's the brainstem.
@@ -1091,7 +1091,7 @@ I am really. I'd bet money on it in his lifetime. Absolutely. I mean, unless som
 Wow.
 
 [01:35:34] Ronald Klatz:  
-And perhaps complete complete spinal cord injury, but certainly partial transection of the spinal cord. There are some researchers in Israel that have already made some very significant advances in in young people who have had very serious spinal cord transections, where they have feeling in their legs and they're able to move their toes and control their bladder and their bowels now, where they weren't able to before. In laboratory animals, in mice, you can take an almost complete transection of the spinal cord, and you can regrow the spinal cord such that the animal can start to walk again-not perfectly, but certainly able to ambulate in a reasonable fashion. And that's today.
+And perhaps complete complete spinal cord injury, but certainly partial transection of the spinal cord. There are some researchers in Israel that have already made some very significant advances in young people who have had very serious spinal cord transections, where they have feeling in their legs and they're able to move their toes and control their bladder and their bowels now, where they weren't able to before. In laboratory animals, in mice, you can take an almost complete transection of the spinal cord, and you can regrow the spinal cord such that the animal can start to walk again-not perfectly, but certainly able to ambulate in a reasonable fashion. And that's today.
 
 [01:36:19] Art Bell:  
 Then Christopher's expectations and prayers are not out of line. It may happen.
@@ -1903,7 +1903,7 @@ I don't buy that for a second.
 Why? Didn't figure you would. Okay,
 
 [02:24:13] Ronald Klatz:  
-And the reason why I don't is because if that were the case, then people who came up with vaccines for polio were screwing around with God's will, and people who come up with you know any cure for any disease. Okay, God doesn't want us to suffer. I just can't buy that, and if He did, He's you know then then then I'm a sinner, and I think I'm quite the opposite. I'm trying to to accomplish God's will by improving the quality and the quantity of life for every man, woman, and child alive today.
+And the reason why I don't is because if that were the case, then people who came up with vaccines for polio were screwing around with God's will, and people who come up with you know any cure for any disease. Okay, God doesn't want us to suffer. I just can't buy that, and if He did, He's you know then then then I'm a sinner, and I think I'm quite the opposite. I'm trying to accomplish God's will by improving the quality and the quantity of life for every man, woman, and child alive today.
 
 [02:24:43] Art Bell:  
 And so if immortality came to be, that would still be God's will. I mean, you'd still look at it that way.
@@ -2271,7 +2271,7 @@ Hey, Art. Just real quick, I want to say I'm glad that you're back on the air. F
 Thank you.
 
 [02:43:59] Caller 12:  
-We missed you. And second of all, my question originally was about the coral reef calcium supplement and keeping the body and with the whole acid base balance, keeping the body more alkaline than acidic, and if that helped with fighting off diseases and such, but in listening to to you talk, I wanted just to have a quick comment, and then I'll break off here about the whole growing older and everybody you know three hundred years old and all that. Imagine an Einstein that's three hundred years old. You know, all that other stuff will work itself out as far as like where we're going to put these people and where we're going to you know where the food's going to come from and all that. But I think that it boils down to survival instinct.
+We missed you. And second of all, my question originally was about the coral reef calcium supplement and keeping the body and with the whole acid base balance, keeping the body more alkaline than acidic, and if that helped with fighting off diseases and such, but in listening to you talk, I wanted just to have a quick comment, and then I'll break off here about the whole growing older and everybody you know three hundred years old and all that. Imagine an Einstein that's three hundred years old. You know, all that other stuff will work itself out as far as like where we're going to put these people and where we're going to you know where the food's going to come from and all that. But I think that it boils down to survival instinct.
 
 [02:44:39] Art Bell:  
 Okay,

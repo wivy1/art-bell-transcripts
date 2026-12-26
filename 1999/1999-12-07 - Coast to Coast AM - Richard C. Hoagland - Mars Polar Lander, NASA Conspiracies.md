@@ -902,7 +902,7 @@ The cliche we see in the Indiana Jones movies is not a cliche. It's real. They a
 I really believe I've seen quite a bit on that. I think you're right. Yeah.
 
 [01:26:22] Richard C. Hoagland:  
-So this is not a secret. What is astonishing, of course, given that we have found a pattern encompassing two key numbers in these ritual alignments: nineteen and a half degrees and thirty-three, over and over and over again. What is absolutely astonishing is to discover that out in that damn desert, in the middle of nowhere, when von Braun set up his test site, they named and and numbered their launch site for the V twos launch site thirty three. It was
+So this is not a secret. What is astonishing, of course, given that we have found a pattern encompassing two key numbers in these ritual alignments: nineteen and a half degrees and thirty-three, over and over and over again. What is absolutely astonishing is to discover that out in that damn desert, in the middle of nowhere, when von Braun set up his test site, they named and numbered their launch site for the V twos launch site thirty three. It was
 
 [01:26:54] Art Bell:  
 The only one. Even all of this, Richard, going back to the Faxon's original contention with the Europeans, the Chinese, the Japanese, others planning Mars missions, at some point, you know, it's going to fall apart. It's going to fall apart.

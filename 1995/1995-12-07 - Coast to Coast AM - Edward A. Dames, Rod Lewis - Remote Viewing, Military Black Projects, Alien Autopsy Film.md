@@ -140,7 +140,7 @@ Or you know, that's a very good question. And the honest answer is, I have no id
 What are your major major things that that you're following? I mean, we've been talking about, or you've been talking about earthquakes and geological movements lately, but more in terms of geopolitical developments.
 
 [00:26:56] Art Bell:  
-All right, fine. Let's look at that for a second. We have a government right now about to go out of business again, shut down because they cannot agree on how to balance the budget in seven years. Now, if you look at the size of the debt and what the debt is going to do in terms of the the debt service and the financial disaster that we're all headed for, that nobody even wants to talk about except Ross Perot briefly during presidential campaign. He knows what's happening. So do a lot of other people. It is inevitable, and we're sitting here and arguing about a few dollars in the year two thousand and two, one way or the other. It's absolutely ridiculous. So economically, we're headed off a cliff, and they're sitting here and arguing about virtual pennies in
+All right, fine. Let's look at that for a second. We have a government right now about to go out of business again, shut down because they cannot agree on how to balance the budget in seven years. Now, if you look at the size of the debt and what the debt is going to do in terms of the debt service and the financial disaster that we're all headed for, that nobody even wants to talk about except Ross Perot briefly during presidential campaign. He knows what's happening. So do a lot of other people. It is inevitable, and we're sitting here and arguing about a few dollars in the year two thousand and two, one way or the other. It's absolutely ridiculous. So economically, we're headed off a cliff, and they're sitting here and arguing about virtual pennies in
 
 [00:27:50] Caller 2 (Gib):  
 Years, and the public is completely consumed with things like an OJ trial.
@@ -410,7 +410,7 @@ Second point is that Stargate was not the was only the last six months to two ye
 Well, that's quite all right. You say whatever you want. First of all, how effective is remote viewing? A lot of people don't even know what remote viewing is. A lot of the audience doesn't. They probably didn't see Nightline. What is it and how effective actually is it?
 
 [00:48:41] Edward A. Dames:  
-Let me let me give you some background. The the reason that those of us in Army intelligence in the 80s could not use natural psychics was that natural psychics when they were on target they were really on the best of the best, and there were about five or six of them in the United States. But when they were off target, they were really off, and it was that lack of consistency that that disallowed them from being used on operations in support of operations where deadly force would be used or where life or death situations prevail.
+Let me let me give you some background. The reason that those of us in Army intelligence in the 80s could not use natural psychics was that natural psychics when they were on target they were really on the best of the best, and there were about five or six of them in the United States. But when they were off target, they were really off, and it was that lack of consistency that that disallowed them from being used on operations in support of operations where deadly force would be used or where life or death situations prevail.
 
 [00:49:16] Art Bell:  
 Sure, but I'm sure you had to crunch numbers, and they demanded numbers. I mean, how else do you prove it? They're right x number percent of the time and wrong some percent.
@@ -428,13 +428,13 @@ The research had to continue in order to justify the continued expenditure of fu
 Led. What has made you decide to go public about this.
 
 [00:50:23] Edward A. Dames:  
-A number of things, not the least of which is that the taxpayers spent a lot of money on on the development of this program, and I'll talk about what I mean by that. Did
+A number of things, not the least of which is that the taxpayers spent a lot of money on the development of this program, and I'll talk about what I mean by that. Did
 
 [00:50:33] Art Bell:  
 Did we waste our money?
 
 [00:50:35] Edward A. Dames:  
-No, you did not waste your money. My company is now helping federal authorities find the Unabombers, and I will be very successful at doing that. That will be proof of the pudding. But that came about from a lot of hard work on the part of U.S. Army officers. That and a brilliant discovery in 1983 by a man Ingo Swann, a natural psychic who lives in New York City, who discovered a structured way of how the unconscious mind communicates with conscious awareness. How to tap into collective unconscious, if you will, sort of like an automated database, the same way one would search out a database. How to how to allow the unconscious mind to do that and communicate the conscious awareness, detailed, very accurate information, while suppressing imagination. Being able to to train someone to distinguish between his or her imagination and the data that is associated with a target, a person, a place, a thing, or an event, and how to suppress one's propensity to analyze the data. So we're downloading from collective unconscious raw perceptual information in a very structured way, and when
+No, you did not waste your money. My company is now helping federal authorities find the Unabombers, and I will be very successful at doing that. That will be proof of the pudding. But that came about from a lot of hard work on the part of U.S. Army officers. That and a brilliant discovery in 1983 by a man Ingo Swann, a natural psychic who lives in New York City, who discovered a structured way of how the unconscious mind communicates with conscious awareness. How to tap into collective unconscious, if you will, sort of like an automated database, the same way one would search out a database. How to how to allow the unconscious mind to do that and communicate the conscious awareness, detailed, very accurate information, while suppressing imagination. Being able to train someone to distinguish between his or her imagination and the data that is associated with a target, a person, a place, a thing, or an event, and how to suppress one's propensity to analyze the data. So we're downloading from collective unconscious raw perceptual information in a very structured way, and when
 
 [00:51:51] Art Bell:  
 You say target, you mean a specific individual.
@@ -446,7 +446,7 @@ What I mean is a person, a play, information about a person, a place, a thing, a
 And that that would be interesting. How does one, if there's a way to explain it, teach somebody with these powers to delineate between their own imagination and what is being remotely viewed? That that would be quite a trick.
 
 [00:52:25] Edward A. Dames:  
-That was part and parcel of the breakthrough discovery by made by Ingo Swann, the person who was a contractor, the natural psychic who was contracted by the U.S. government, the the army in this case, that was part of his discovery at Stanford Research Institute in 1983. He had been there for a number of years and had been the guinea pig of the American Society for Parapsychological Research for many years.
+That was part and parcel of the breakthrough discovery by made by Ingo Swann, the person who was a contractor, the natural psychic who was contracted by the U.S. government, the army in this case, that was part of his discovery at Stanford Research Institute in 1983. He had been there for a number of years and had been the guinea pig of the American Society for Parapsychological Research for many years.
 
 An extremely gifted natural psychic who turned his attention on himself and said, " How am I doing this?" and was able to put together a model for how he himself, as a naturally gifted psychic, was communicating his unconscious to his conscious awareness. When he put together this model, which is a set of protocols, behavioral protocols that I teach and that he taught me, we're able to discriminate to teach ourselves how to distinguish imagination all the time from what we call the signal-that is, the data that's associated with our target.
 
@@ -482,7 +482,7 @@ The next stage, they do some is kinesthetic target contact, where they do some c
 Yes.
 
 [00:56:16] Edward A. Dames:  
-And and we and we can anyway we proceed along these using these protocols in a very structured manner, where to the point where we can do accurate, very accurate drawings, distances, directions, vectors of a target. We can do clay models of a person, a place, a facility, those kinds of things, an object. For instance, right now we're modeling for a federal agency the the next set of bombs that the Unabomber is making to use against civilians. Wow! So that kind of thing. That's what my company, Psi Tech, is doing now.
+And and we and we can anyway we proceed along these using these protocols in a very structured manner, where to the point where we can do accurate, very accurate drawings, distances, directions, vectors of a target. We can do clay models of a person, a place, a facility, those kinds of things, an object. For instance, right now we're modeling for a federal agency the next set of bombs that the Unabomber is making to use against civilians. Wow! So that kind of thing. That's what my company, Psi Tech, is doing now.
 
 [00:56:49] Art Bell:  
 In the research at Psi Tech, or in that government work you did, was there ever any research into whether the target at any point becomes aware in any way or of any change, discomfort, probing, aware in any way that he or she is a target?
@@ -524,7 +524,7 @@ Well, I've been involved in a lot of very, very deep dark black projects in my c
 I can imagine that.
 
 [01:00:29] Edward A. Dames:  
-And it was in the in the late seventies. It was associated with the occult. That gave it a bad name. No matter how good we perform, there were others that senior officers, not just army, senior civilian officials, who were scared to death by this. They did not want to hear that it was true. When the the head of the Presidential Foreign Intelligence Board, the Pythiad was briefed. He went sheet white and said, "Man should not know these things until he dies." So you can imagine what we were up against.
+And it was in the in the late seventies. It was associated with the occult. That gave it a bad name. No matter how good we perform, there were others that senior officers, not just army, senior civilian officials, who were scared to death by this. They did not want to hear that it was true. When the head of the Presidential Foreign Intelligence Board, the Pythiad was briefed. He went sheet white and said, "Man should not know these things until he dies." So you can imagine what we were up against.
 
 [01:01:02] Art Bell:  
 I really can. Major, stand by. You've got about a four-, five-minute break. Stay right there. We'll be back to you. My guest is Major Ed Dames, U.S. Army retired. Put together the team. One of the teams actually was the leader of that program that you saw on Nightline. A lot of inaccuracies there, and we will probe further in a moment.
@@ -587,7 +587,7 @@ That soldier was my former vice president, and he fabricated the complete story.
 So you've got to be very careful, don't you? And I assume you go through a tremendous screening process in trying to determine how do you, by the way, determine if somebody is genuine? If I came to you and I said, look, I can read minds, I can see what others are doing, I already have that ability. How would you test me?
 
 [01:07:26] Edward A. Dames:  
-I don't test you. I interview you. I can train anyone. What I'm looking for is someone who is going to use the skills, because I am not going to invest nine long hard days of my time, and someone who's not going to take this back and use it, and and their respective discipline, whether that's medicine, we train doctors, scientists, musicians, you name it, who we want to to go back and use this in the profession to solve their own problems and to bootstrap their own disciplines. Some of them have written books. I, if you were to come to me as a natural psychic with that kind of a talent, I would first be leery that you had a big ego. If your ego was such that you've been told how good you were for many years, I'm going to need to break that down because you have to start from square one with me. Think of if I were an NBA scout and I saw some kid in the inner city who could run rings around his peers with a basketball.
+I don't test you. I interview you. I can train anyone. What I'm looking for is someone who is going to use the skills, because I am not going to invest nine long hard days of my time, and someone who's not going to take this back and use it, and and their respective discipline, whether that's medicine, we train doctors, scientists, musicians, you name it, who we want to go back and use this in the profession to solve their own problems and to bootstrap their own disciplines. Some of them have written books. I, if you were to come to me as a natural psychic with that kind of a talent, I would first be leery that you had a big ego. If your ego was such that you've been told how good you were for many years, I'm going to need to break that down because you have to start from square one with me. Think of if I were an NBA scout and I saw some kid in the inner city who could run rings around his peers with a basketball.
 
 [01:08:27] Art Bell:  
 Yeah.
@@ -617,7 +617,7 @@ It. I prefer to call the skill than the power.
 All right,
 
 [01:10:41] Edward A. Dames:  
-I can't be the judge of that, Mr. Bell. What I'm doing is is training people to use this. Turn. Generally speaking, the more one uses it, the more. For some strange reason, the more ethical one becomes. It has a spiritualizing quality to it. I don't know why that is, but it does. But but yes, you could do that. It would be. It takes a lot of work to do that, and it would take you a number of days to to do the to pull in the right amount of information. But yes, you would be able to do that.
+I can't be the judge of that, Mr. Bell. What I'm doing is is training people to use this. Turn. Generally speaking, the more one uses it, the more. For some strange reason, the more ethical one becomes. It has a spiritualizing quality to it. I don't know why that is, but it does. But but yes, you could do that. It would be. It takes a lot of work to do that, and it would take you a number of days to do the to pull in the right amount of information. But yes, you would be able to do that.
 
 [01:11:15] Art Bell:  
 All right. Would several people with this skill be more powerful than one?
@@ -647,7 +647,7 @@ A lot of science, research, and development types of companies who are intereste
 AIDS research.
 
 [01:12:50] Edward A. Dames:  
-Yeah, some AIDS research. We actually had almost land on the project to look at the the origin of AIDS. Now, now we have to be careful when we do something like this too. AIDS is both a disease and a virus. So when you're searching the collective unconscious, the way that we do it in a very rigorous systematic manner, if we are looking for the origin of the AIDS virus, we can go back ten thousand, forty thousand years, where appeared to be a canine virus that jumped ship and became simian or monkey born. But if we look for if we just target the topical idea of AIDS, then we see a number of a couple decades ago its its beginnings as a pandemic. So we have to be very careful about what we call cueing those search terms.
+Yeah, some AIDS research. We actually had almost land on the project to look at the origin of AIDS. Now, now we have to be careful when we do something like this too. AIDS is both a disease and a virus. So when you're searching the collective unconscious, the way that we do it in a very rigorous systematic manner, if we are looking for the origin of the AIDS virus, we can go back ten thousand, forty thousand years, where appeared to be a canine virus that jumped ship and became simian or monkey born. But if we look for if we just target the topical idea of AIDS, then we see a number of a couple decades ago its its beginnings as a pandemic. So we have to be very careful about what we call cueing those search terms.
 
 [01:13:37] Art Bell:  
 All right, you keep using the term collective unconscious. Now delineate that kind of work with a specific target. How do you how do you collect information from the collective? And by that, I assume you mean the world's unconscious,
@@ -729,7 +729,7 @@ Many of my students who are scientists and doctors do subscribe to that. I'm mor
 All right. As you look into the collective unconscious, I too share that half-empty glass of water. View with you, by the way, but I'm not sure what lies upon the other side. I simply know that, like the airplane halfway across the Pacific in the old days, the little red light saying " point of no return." That's already on for humanity. We are going to go on to whatever is next. I just don't know what is next. Maybe you do.
 
 [01:19:59] Edward A. Dames:  
-I really don't. I don't think that this is necessarily the forum to to discuss that. It involves things that we perceive in the out ears, and they're fairly esoteric. And I don't want to really, as president of SciTech, talk about those things now because they are sort of off the wall, let's say.
+I really don't. I don't think that this is necessarily the forum to discuss that. It involves things that we perceive in the out ears, and they're fairly esoteric. And I don't want to really, as president of SciTech, talk about those things now because they are sort of off the wall, let's say.
 
 [01:20:29] Art Bell:  
 Off the wall.
@@ -891,7 +891,7 @@ That's right.
 So talk.
 
 [01:34:00] Dr. Rod Lewis:  
-Well, it appears that the the national security establishment, and I'm talking about all the I.A. agencies, the CIA, the DIA,
+Well, it appears that the national security establishment, and I'm talking about all the I.A. agencies, the CIA, the DIA,
 
 [01:34:09] Art Bell:  
 Right,
@@ -921,7 +921,7 @@ You had the collapse of the Berlin Wall. You had a complete change in strategic 
 And
 
 [01:35:20] Dr. Rod Lewis:  
-This was something that was promoted by James Gleick in a book called Chaos: The Making of a New Science. And this completely changed perceptions. And I think what they learned through nonlinear dynamics and chaos theory is that we are rapidly approaching a point because of our presence and our activity on Earth. I'm talking about human activity that we have upset the balance of things to such a degree that we are moving from stability to chaos. And if you follow the the theory of Gaia, Earth being sort of a conscious or a living organism that that it behaves much like an organism does, and we are sort of parasites on a larger organism, and only parasites do one of two things: they kill the host, or they exist in a symbiotic relationship. So, if you look at human beings being about the size of viral particles to the Earth, we certainly are not in a symbiotic relationship. That only leaves one conclusion, and perhaps the Earth may be having what you could call an immune reaction to our presence. So, I think that this model, this concept of Gaia, has really got the national security establishment very concerned, and they're doing everything within their power to learn more about this phenomenon. And I think that these things that we're seeing in terms of natural catastrophes, the possibility of the outbreaks of plagues, cometary impacts-they're impacts. They're just a number of things that I think they see as possible scenarios, and they're getting ready as quickly as possible. And that's where we're seeing a very radical shift in our military operations. And there's a there's much going on in terms of we hear about the patriot movement, the militias being formed,
+This was something that was promoted by James Gleick in a book called Chaos: The Making of a New Science. And this completely changed perceptions. And I think what they learned through nonlinear dynamics and chaos theory is that we are rapidly approaching a point because of our presence and our activity on Earth. I'm talking about human activity that we have upset the balance of things to such a degree that we are moving from stability to chaos. And if you follow the theory of Gaia, Earth being sort of a conscious or a living organism that that it behaves much like an organism does, and we are sort of parasites on a larger organism, and only parasites do one of two things: they kill the host, or they exist in a symbiotic relationship. So, if you look at human beings being about the size of viral particles to the Earth, we certainly are not in a symbiotic relationship. That only leaves one conclusion, and perhaps the Earth may be having what you could call an immune reaction to our presence. So, I think that this model, this concept of Gaia, has really got the national security establishment very concerned, and they're doing everything within their power to learn more about this phenomenon. And I think that these things that we're seeing in terms of natural catastrophes, the possibility of the outbreaks of plagues, cometary impacts-they're impacts. They're just a number of things that I think they see as possible scenarios, and they're getting ready as quickly as possible. And that's where we're seeing a very radical shift in our military operations. And there's a there's much going on in terms of we hear about the patriot movement, the militias being formed,
 
 [01:37:08] Art Bell:  
 And
@@ -993,7 +993,7 @@ Non symbiotic organism.
 Yeah, there you go.
 
 [01:41:33] Dr. Rod Lewis:  
-So, but yeah, it's interesting that that you should mention that because we we did we followed that story about the Nicaraguan outbreak and then they're not really sure what it is. They haven't identified it yet. But we have we have these hotspots around the world. We have the the Ebola virus and in Zaire that popped up this past summer. And there's just a lot of things I think they're really worried about, and they're telling us about it in the form of books like Laurie Garrett's book, The Coming Plague, Richard Preston's book, The Hot Zone. We saw the movie Outbreak. And by the way, we have found that this they they alluded to this Operation Clean Sweep, which if there's any area of the United States that is biologically contaminated, they basically go with a a bomb of some type. It's non-nuclear, but it's a fuel air bomb and wipe out. And that is true. We found that there there is such a thing as Operation Clean Sweep.
+So, but yeah, it's interesting that that you should mention that because we we did we followed that story about the Nicaraguan outbreak and then they're not really sure what it is. They haven't identified it yet. But we have we have these hotspots around the world. We have the the Ebola virus and in Zaire that popped up this past summer. And there's just a lot of things I think they're really worried about, and they're telling us about it in the form of books like Laurie Garrett's book, The Coming Plague, Richard Preston's book, The Hot Zone. We saw the movie Outbreak. And by the way, we have found that this they they alluded to this Operation Clean Sweep, which if there's any area of the United States that is biologically contaminated, they basically go with a bomb of some type. It's non-nuclear, but it's a fuel air bomb and wipe out. And that is true. We found that there there is such a thing as Operation Clean Sweep.
 
 [01:42:27] Art Bell:  
 There really is.
@@ -1092,10 +1092,10 @@ Well, it never has, and unfortunately, we pay a very high price for for that typ
 Mm-hmm.
 
 [01:49:03] Dr. Rod Lewis:  
-Received from two workers at Los Alamos National Laboratories, that's working on this psychotronics research, and it has to do with SciTech remote viewing and the the rest of this. He says divulging this information was the result of a moral dilemma when these two two individuals, both Christians, became alarmed at the course of their research efforts into psychotronic weapons was taking under the direction of their unnamed supervisors. They described an obsessive effort to contact and attempt to control what they referred to as non-human intelligences or NHIs, and to harness these NHIs for military and intelligence purposes.
+Received from two workers at Los Alamos National Laboratories, that's working on this psychotronics research, and it has to do with SciTech remote viewing and the rest of this. He says divulging this information was the result of a moral dilemma when these two two individuals, both Christians, became alarmed at the course of their research efforts into psychotronic weapons was taking under the direction of their unnamed supervisors. They described an obsessive effort to contact and attempt to control what they referred to as non-human intelligences or NHIs, and to harness these NHIs for military and intelligence purposes.
 
 [01:49:45] Art Bell:  
-Figures. Figures. Every every science fiction movie that one can ever see of this sort always is in that realm. In other words, they've always got the the dark colonel who is trying to take some sort of new science and apply it to a weapons system. And I guess it's the nature of the military to do that kind of thing. So whether it's a movie or real life, it does happen.
+Figures. Figures. Every every science fiction movie that one can ever see of this sort always is in that realm. In other words, they've always got the dark colonel who is trying to take some sort of new science and apply it to a weapons system. And I guess it's the nature of the military to do that kind of thing. So whether it's a movie or real life, it does happen.
 
 [01:50:09] Dr. Rod Lewis:  
 Well, that's what our organization is all about. We we work very closely with the Stephen Aftergood's Federation of American Scientists, and we're very concerned about about these new discoveries. We believe we're on the brink of some major discoveries in the area, what they generally refer to as the new physics, which will give us a very good understanding of how parapsychological phenomena work.
@@ -1248,7 +1248,7 @@ Hi, Art. This is a killer show tonight.
 Glad you're enjoying it.
 
 [01:58:40] Caller 10:  
-Hey, I just wanted to ask the doctor if there's any relationship between what we're talking about here and harp. Is it a person to to stop these changes, or to accelerate them, or what?
+Hey, I just wanted to ask the doctor if there's any relationship between what we're talking about here and harp. Is it a person to stop these changes, or to accelerate them, or what?
 
 [01:58:51] Art Bell:  
 It is a good question. Where are you? Well, we devoted a whole issue to our. Hold on a second, Doctor. Where are you, caller? Scottsdale, Arizona. All right, good. We did a whole show on harp the other night. As a matter of fact, with Doctor Nick Begich, and he wrote "Angels Don't Play This Harp." So, what do you know about harp, Doctor?
@@ -1290,7 +1290,7 @@ And I'm not sure
 Because everything is, in effect, is stabilizing, which is another word for chaos.
 
 [02:01:38] Dr. Rod Lewis:  
-Right. Exactly. We're moving from that boundary of stability to the normal. Actually, I think the normal situation is is a a sort of chaotic environment. but but the weather situation. If you go back as early as the late 1800s, we had a mini ice age in Europe. In fact, in the United States, there was the what they called the summer that never was, where we had basically no growing season. So we just may be coming upon on something that that for a long period of time we had stability for the past 50 years, and now we're just moving back into a more normal pattern of variability.
+Right. Exactly. We're moving from that boundary of stability to the normal. Actually, I think the normal situation is is a sort of chaotic environment. but but the weather situation. If you go back as early as the late 1800s, we had a mini ice age in Europe. In fact, in the United States, there was the what they called the summer that never was, where we had basically no growing season. So we just may be coming upon on something that that for a long period of time we had stability for the past 50 years, and now we're just moving back into a more normal pattern of variability.
 
 [02:02:26] Art Bell:  
 When you refer to human beings in the way you did earlier, would you think that that is or the process of acceleration we're now experiencing is a result of so many more human beings being on the planet. In other words, a function of numbers, or our behavior, or I'm reaching here trying to come up with a reason for what seems to be occurring.
@@ -1341,7 +1341,7 @@ It turned out, Art, and let me, if you wouldn't mind if I kind of dropped a bomb
 Love bombshells.
 
 [02:08:08] Dr. Rod Lewis:  
-Okay, well this this is going to be a first that anybody's heard. We were going to publish it in our next issue of the CE Chronicles, but I'll go ahead and and throw out a teaser. All these things we're hearing about aliens, especially the alien autopsy film, we have the inside information on what that's all about. But there is a concerted effort going on right now to convince the general public that extraterrestrials exist; that they're real; that they're here. The Alien Autopsy film was a production. Unfortunately, the the body is not human. That's correct, but it is not extraterrestrial and has nothing to do with Roswell. But it was designed by Ray Santilli and his Merlin Group specifically to introduce to the people, the general public, the idea that aliens do exist.
+Okay, well this this is going to be a first that anybody's heard. We were going to publish it in our next issue of the CE Chronicles, but I'll go ahead and and throw out a teaser. All these things we're hearing about aliens, especially the alien autopsy film, we have the inside information on what that's all about. But there is a concerted effort going on right now to convince the general public that extraterrestrials exist; that they're real; that they're here. The Alien Autopsy film was a production. Unfortunately, the body is not human. That's correct, but it is not extraterrestrial and has nothing to do with Roswell. But it was designed by Ray Santilli and his Merlin Group specifically to introduce to the people, the general public, the idea that aliens do exist.
 
 [02:09:04] Art Bell:  
 Ray Santilli is not a filmmaker.
@@ -1395,7 +1395,7 @@ Well, go back to the Brookings Institute study back in 1959. Basically, they sai
 Sure.
 
 [02:12:23] Dr. Rod Lewis:  
-You have a, a group of Aborigines, you go in and you show them high technology, and they think it's magic, and that way you can control and manipulate a society. You have to remember that that we have a film, a tape of a show called The Outer Limits that was done back in the 1950s.
+You have a group of Aborigines, you go in and you show them high technology, and they think it's magic, and that way you can control and manipulate a society. You have to remember that that we have a film, a tape of a show called The Outer Limits that was done back in the 1950s.
 
 [02:12:40] Art Bell:  
 I remember it.
@@ -1527,7 +1527,7 @@ Hi, this is Steve in San Diego.
 Hi, Steve.
 
 [02:17:12] Caller 12 (Steve):  
-Hi, and and I have I have a degree at UCSD in cognitive science. We study the the nature of intelligence, and I focused specifically in trying trying to simulate intelligence with computers and neural nets and things like that, and so learn about intelligence. Now. our basic perspective on the whole department came from a perspective of this, you know, telepathy and these things generally. That there there is no evidence for anything, anything that anything transmitting that couldn't be transmitted via some physical medium of some sort. You know, be it air or you know some some some sort of physical medium, and air being like sound or light with visual and all sorts of other cues. Now, my fiance is extremely perceptive, and she and she and I were getting married on New Year's Eve. By the way, she and I can we've we've gotten to be really good at telling a lot of things and basically kind of reading each other's minds, but we don't we don't call that reading each other's minds. We just call that knowing each other really well.
+Hi, and and I have I have a degree at UCSD in cognitive science. We study the nature of intelligence, and I focused specifically in trying trying to simulate intelligence with computers and neural nets and things like that, and so learn about intelligence. Now. our basic perspective on the whole department came from a perspective of this, you know, telepathy and these things generally. That there there is no evidence for anything, anything that anything transmitting that couldn't be transmitted via some physical medium of some sort. You know, be it air or you know some some some sort of physical medium, and air being like sound or light with visual and all sorts of other cues. Now, my fiance is extremely perceptive, and she and she and I were getting married on New Year's Eve. By the way, she and I can we've we've gotten to be really good at telling a lot of things and basically kind of reading each other's minds, but we don't we don't call that reading each other's minds. We just call that knowing each other really well.
 
 [02:18:34] Art Bell:  
 Right. So- excuse me, where are you going with this?
@@ -1539,7 +1539,7 @@ Well, my point is, I'm really interested in how could you. I'm very open. I'm re
 All right. Well, I'll let you answer it, Doctor.
 
 [02:19:16] Dr. Rod Lewis:  
-Well, the thing is, there's plenty of data. I mean, there there's no dearth of hard data suggesting that that this type of phenomenon exists. In fact, the the doctor who was the co-author of Stargate-I forgot her last name-it starts with the U-but she's a statistician, and she said that there's overwhelming statistical information or statistical data that that this exists, this phenomenon exists. I think it's just that there are very many people that are threatened by the idea that would put an end, a premature end, to their careers, especially all those people that are they're grounded in Newtonian physics. It's not unlike the psychiatry field, where for years and years they had the psychoanalytic view, and now we have a bio behavioral view.
+Well, the thing is, there's plenty of data. I mean, there there's no dearth of hard data suggesting that that this type of phenomenon exists. In fact, the doctor who was the co-author of Stargate-I forgot her last name-it starts with the U-but she's a statistician, and she said that there's overwhelming statistical information or statistical data that that this exists, this phenomenon exists. I think it's just that there are very many people that are threatened by the idea that would put an end, a premature end, to their careers, especially all those people that are they're grounded in Newtonian physics. It's not unlike the psychiatry field, where for years and years they had the psychoanalytic view, and now we have a bio behavioral view.
 
 [02:20:03] Art Bell:  
 I'm not so sure. I'm not threatened by it. I said that to the major. He said himself, "It's going to be a very different kind of world." Now I don't know whether it's going to be good. He said that you can train somebody or a group to be 80 or 90% accurate. Now that means they can look at somebody or into somebody's mind or through their eyes or however it is done with remote viewing. And if it's real, it is going to change the world. And I don't know whether it's going to be for the better or not.
@@ -1722,7 +1722,7 @@ Right? And if you listen to Robert Morning Sky. He is the official spokesman, I 
 I had him on the show. Okay,
 
 [02:29:09] Dr. Rod Lewis:  
-So yeah, that that's very interesting that that science should meet ancient religion at a point. We can make a lot of scientific arguments for what we think may happen in the future. Of course, this has been prophesied not only by indigenous peoples to the United States, but also in the Judeo-Christian Bible, and that's something again that the the intelligence community or the national security establishment is very very concerned about. Is this fundamentalist perception that we are entering an end time, and a lot of people are even talking about things like the mark of the beast and and things of that nature. What makes this very interesting is that just the belief, the people, if they believe it strong enough, it's almost like a self-fulfilling prophecy. Perhaps they will actually make it happen in an unwitting way, but they'll nevertheless make it happen because of their strong belief in it. And I think this is a tremendous concern. But there is a lot of anecdotal evidence that, just from a scientific standpoint, talking about ecology, that our days may be compromised, may be numbered.
+So yeah, that that's very interesting that that science should meet ancient religion at a point. We can make a lot of scientific arguments for what we think may happen in the future. Of course, this has been prophesied not only by indigenous peoples to the United States, but also in the Judeo-Christian Bible, and that's something again that the intelligence community or the national security establishment is very very concerned about. Is this fundamentalist perception that we are entering an end time, and a lot of people are even talking about things like the mark of the beast and and things of that nature. What makes this very interesting is that just the belief, the people, if they believe it strong enough, it's almost like a self-fulfilling prophecy. Perhaps they will actually make it happen in an unwitting way, but they'll nevertheless make it happen because of their strong belief in it. And I think this is a tremendous concern. But there is a lot of anecdotal evidence that, just from a scientific standpoint, talking about ecology, that our days may be compromised, may be numbered.
 
 [02:30:21] Art Bell:  
 All right, east of the Rockies, you're on the air with Dr. Rod Lewis. Hi. Hello.
@@ -1764,7 +1764,7 @@ Without warning.
 I have it on tape. It is one of the best of the genre. There's
 
 [02:31:12] Caller 16:  
-No question. Okay. Now, now the the most interesting part to that whole thing, because it mixed everything we're talking about, right? It mixed the possibility of Earth encountering asteroids. It talks about intelligently guided impactors.
+No question. Okay. Now, now the most interesting part to that whole thing, because it mixed everything we're talking about, right? It mixed the possibility of Earth encountering asteroids. It talks about intelligently guided impactors.
 
 [02:31:27] Art Bell:  
 That's right.
@@ -1917,7 +1917,7 @@ I don't know if you can answer this or not, but I was wondering if you can elabo
 Right. Well, the answer, I guess, is it's a good question, but they don't know what they're contacting, do they?
 
 [02:39:40] Dr. Rod Lewis:  
-No, they have no idea what they're dealing with. Now, of course, the the immediate speculation is they're probably dealing with some sort of something in what we call the demonic realm. Which, if you look at the word demon, that's just a Greek word for disembodied intelligence. It doesn't really connotate anything evil. It's just a disembodied intelligence. But there appears to be some things out there. We have no idea what we're dealing with, and apparently it's something that they take very seriously. And unfortunately, they're trying to use it again for military and defense purposes.
+No, they have no idea what they're dealing with. Now, of course, the immediate speculation is they're probably dealing with some sort of something in what we call the demonic realm. Which, if you look at the word demon, that's just a Greek word for disembodied intelligence. It doesn't really connotate anything evil. It's just a disembodied intelligence. But there appears to be some things out there. We have no idea what we're dealing with, and apparently it's something that they take very seriously. And unfortunately, they're trying to use it again for military and defense purposes.
 
 [02:40:16] Art Bell:  
 East of the Rockies, you're on the air with Dr. Rod Lewis. Hi.

@@ -2543,7 +2543,7 @@ That's right. Listen, hopefully for the last time about Egypt, the gentleman in 
 All right. Well, let's let it end here, Rittmeister. All right.
 
 [03:17:05] Caller 44 (Rittmeister Gerhardt):  
-Well, the the Hyksos invasions were somewhere on the mid second millennium BC, and Ramses was like mid third millennium BC, so we we just have to end it by saying that the racial composition. I mean, hey, we have the mummies. All you got to do is go and look at the mummies and see the hair on their heads, and that's all that you know that is necessary. By the way, the largest collection of Egyptian mummies in North America is, believe it or not, in Niagara Falls, Ontario.
+Well, the the Hyksos invasions were somewhere on the mid second millennium BC, and Ramses was like mid third millennium BC, so we just have to end it by saying that the racial composition. I mean, hey, we have the mummies. All you got to do is go and look at the mummies and see the hair on their heads, and that's all that you know that is necessary. By the way, the largest collection of Egyptian mummies in North America is, believe it or not, in Niagara Falls, Ontario.
 
 [03:17:40] Art Bell:  
 All right, well then maybe he or you or both of you can go there and stare at hair. East of the Rockies, you're on the air.

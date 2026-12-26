@@ -2244,7 +2244,7 @@ I probably wouldn't.
 You wouldn't?
 
 [02:13:22] Caller 27 (Juanita):  
-No, although I I do know that porcine valves are you know the closest.
+No, although I do know that porcine valves are you know the closest.
 
 [02:13:26] Art Bell:  
 Yeah, we're talking about an entire pig heart here.
@@ -2678,7 +2678,7 @@ Hi, Margie.
 Is a definition of a pagan is one that does not believe in the traditional Christian beliefs.
 
 [02:33:36] Art Bell:  
-Ah, Margie, would you yell into your phone for us? I heard that somebody who does not believe in traditional Christian beliefs. Well, I I wouldn't think of a Buddhist as a pagan,
+Ah, Margie, would you yell into your phone for us? I heard that somebody who does not believe in traditional Christian beliefs. Well, I wouldn't think of a Buddhist as a pagan,
 
 [02:33:48] Caller 31 (Margie):  
 But the Christians do.
@@ -2768,7 +2768,7 @@ Yes. Do I ever dismount?
 Can you? Can you tell me about Wicca, the Wiccan religion? Is that proper?
 
 [02:37:39] Caller 31 (Margie):  
-Well, I I don't know if you'd call it a religion.
+Well, I don't know if you'd call it a religion.
 
 [02:37:42] Art Bell:  
 What what would you call it?
@@ -2780,7 +2780,7 @@ A belief.
 Okay. Can you tell me about it?
 
 [02:37:50] Caller 31 (Margie):  
-Well, it's earth orientated, and it's well. I haven't been in it all that long to really be well versed on it, but I I feel that it's you're honoring nature and life. And have you ever heard of the threefold law?
+Well, it's earth orientated, and it's well. I haven't been in it all that long to really be well versed on it, but I feel that it's you're honoring nature and life. And have you ever heard of the threefold law?
 
 [02:38:13] Art Bell:  
 Threefold law. No, what is that?
@@ -2930,7 +2930,7 @@ Entirely possible.
 The things coming.
 
 [02:44:02] Art Bell:  
-In truth, you know, there are a lot of people who think I'm the devil himself. Well, I'm not, and I I think it is equally possible that what I call the quickening will lead to the return of. return of our Lord, and I don't rule that out. Despite what a lot of people think, I think it's as possible as any of the other things we talk about.
+In truth, you know, there are a lot of people who think I'm the devil himself. Well, I'm not, and I think it is equally possible that what I call the quickening will lead to the return of. return of our Lord, and I don't rule that out. Despite what a lot of people think, I think it's as possible as any of the other things we talk about.
 
 [02:44:24] Caller 32 (Phil):  
 Well, I believe that your program is one of the most necessary things in today's age. That the information that we're given, the subjects that are talked about.
@@ -3029,7 +3029,7 @@ Yeah.
 Good Lord, I've been trying to dial you for two hours. I've listened to you for four years, and I used to be able to get you every time.
 
 [02:47:09] Art Bell:  
-Well, I mean, there's a lot of people out there now. I I really try real hard not to think about that, you know.
+Well, I mean, there's a lot of people out there now. I really try real hard not to think about that, you know.
 
 [02:47:16] Caller 33 (Cindy):  
 Oh, hey, listen, I ordered absolutely fresh flowers for my mother for Mother's Day.
@@ -3232,7 +3232,7 @@ That's what I was going to ask you: whether it was information or disinformation
 I would say disinformation. That'd be my take on it.
 
 [02:54:19] Caller 35 (Brian):  
-I I read the article. It seemed rather apropos for this time.
+I read the article. It seemed rather apropos for this time.
 
 [02:54:24] Art Bell:  
 Yeah, but see, they've annexed more land around what we know as Area 51.
@@ -3541,7 +3541,7 @@ Well, there was a 60 Minutes piece several weeks ago, in which there was no doub
 Mm-hmm. Yeah. Yeah. I think it depends on the nature of the injury of the patient. If there's pretty much no brain functioning other than just baseline, they usually won't.
 
 [03:07:01] Art Bell:  
-Okay. Well, I I appreciate your call, but I'm not going to hold you on the line because you're just drifting away from your phone. When you call, you've got to stay right into the phone, and pretty soon we're not hearing you. Some people have a habit of doing that. They'll make a call, and the phone, as they're talking, will slowly drop down further and further until it's finally laying on their chest. You can't do that. You got to talk right into the phone. East of the Rockies, you're on the air. Hello.
+Okay. Well, I appreciate your call, but I'm not going to hold you on the line because you're just drifting away from your phone. When you call, you've got to stay right into the phone, and pretty soon we're not hearing you. Some people have a habit of doing that. They'll make a call, and the phone, as they're talking, will slowly drop down further and further until it's finally laying on their chest. You can't do that. You got to talk right into the phone. East of the Rockies, you're on the air. Hello.
 
 [03:07:25] Caller 40 (Josie):  
 Hello, Art. This is Josie from Richmond.
@@ -3568,7 +3568,7 @@ Richard said to, "Hey, everybody, call the your your national news of Ted Koppel
 Yes.
 
 [03:07:54] Caller 40 (Josie):  
-Well, I knew that the papers all copy the AP, so I called AP service and they directed me to this science writer called Guess What, Mr. Rosenthal. Yes. And so I thought you would like to know that I I believe I referred Hoagland's website. You know, they're all in a hurry. They're never able to really hear. They hear just some of the main points. And I said, "Look, NASA has decided they're not going to Europa. You know how important that was to most of us who thought there was life there, or that there's a possibility of life there." Yes. I said, "For $100 million, the cost just one fifth the cost of a bomber, we could send a."
+Well, I knew that the papers all copy the AP, so I called AP service and they directed me to this science writer called Guess What, Mr. Rosenthal. Yes. And so I thought you would like to know that I believe I referred Hoagland's website. You know, they're all in a hurry. They're never able to really hear. They hear just some of the main points. And I said, "Look, NASA has decided they're not going to Europa. You know how important that was to most of us who thought there was life there, or that there's a possibility of life there." Yes. I said, "For $100 million, the cost just one fifth the cost of a bomber, we could send a."
 
 [03:08:35] Art Bell:  
 Well, now wait a minute. Who did? Who were you actually speaking with?

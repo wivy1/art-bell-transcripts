@@ -267,7 +267,7 @@ Yes, there have been a lot of experiments on that too. I myself haven't attended
 Out of thin air. Doctor, that would that that leads us down an interesting path. The influence of chemicals on on with regard to attaining some sort of altered state. Now you mentioned alcohol. What about the what about the large group of drugs in the LSD family? That that sort of hallucinogenic type thing.
 
 [00:23:58] Dr. Brian O'Leary:  
-Well, I'm not too familiar with those experiments. I know folks like Terence McKenna and others have looked at that, but I know that that in in some instances it can elevate one's psychic abilities. And by psychic abilities, I mean any number of things like psychokinesis, teleportation, remote viewing, and all of these other phenomena that that involve the mind matter interaction.
+Well, I'm not too familiar with those experiments. I know folks like Terence McKenna and others have looked at that, but I know that that in some instances it can elevate one's psychic abilities. And by psychic abilities, I mean any number of things like psychokinesis, teleportation, remote viewing, and all of these other phenomena that that involve the mind matter interaction.
 
 [00:24:24] Art Bell:  
 Fascinating. that's a brave statement to make. A lot of people wouldn't make it. Now, would you say these things, and did you when you were on the staff of these academic facilities? Because
@@ -564,7 +564,7 @@ Hello. This is Bob in Wichita.
 In Wichita, yes, Bob.
 
 [01:02:56] Caller 2 (Bob):  
-When I was in Cal, when I was in California. Bruce Dupont was on the radio on KPFK with Roy of Hollywood, and I got to talk to Bruce. And I sent for the literature, which cost $20 at that time. And I'm fairly well versed in in reading and all that stuff, and some science. And I could not decipher what the text was supposed to mean. Do you know?
+When I was in Cal, when I was in California. Bruce Dupont was on the radio on KPFK with Roy of Hollywood, and I got to talk to Bruce. And I sent for the literature, which cost $20 at that time. And I'm fairly well versed in reading and all that stuff, and some science. And I could not decipher what the text was supposed to mean. Do you know?
 
 [01:03:35] Dr. Brian O'Leary:  
 Well, you know, part of that is, I guess, the problem of science and translating the concepts of science to the general public. Yes. I do everything I can, and I know you do too, Art, to interpret scientific information so it's understandable to the layperson.

@@ -1217,7 +1217,7 @@ Right. And see, if you go to your wife and you say to her, "What's the bluest bl
 Sure.
 
 [01:01:54] Caller 15:  
-But in in describing a dream, it's where you are and what you're doing and what's around you. So there's not a lot of real differences.
+But in describing a dream, it's where you are and what you're doing and what's around you. So there's not a lot of real differences.
 
 [01:02:01] Art Bell:  
 Interesting.
@@ -1376,7 +1376,7 @@ Hi, this is Salim from United Arab Emirates.
 Ah, from the United Arab Emirates, yes. On
 
 [01:13:44] Caller 18 (Salim):  
-Emirates, yeah. I'm, I'm, I'm a. I've been listening to you for two years in, in Denver. I'm studying in Denver. And where, where I really enjoy your show.
+Emirates, yeah. I'm, I'm, I'm a. I've been listening to you for two years in Denver. I'm studying in Denver. And where, where I really enjoy your show.
 
 [01:13:55] Art Bell:  
 Yes, sir. Where are you now? You're back now in the United Arab Emirates.

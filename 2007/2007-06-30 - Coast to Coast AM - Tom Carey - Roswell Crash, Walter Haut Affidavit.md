@@ -857,7 +857,7 @@ No, no. The only thing that we're aware of is what the one witness was able to c
 And that was it. That the creature was aware of its fate.
 
 [01:38:11] Tom Carey:  
-Yes, and he was trying to to calm, you know, to ease the concern of the, you know, the person that was out there, the city official, and he said, you know, don't worry, you know, there's nothing you can do. I accept what's happened.
+Yes, and he was trying to calm, you know, to ease the concern of the, you know, the person that was out there, the city official, and he said, you know, don't worry, you know, there's nothing you can do. I accept what's happened.
 
 [01:38:31] Art Bell:  
 And can you name this person?
@@ -1094,7 +1094,7 @@ Oh no, we in fact I don't we don't believe he did sign one unless it's in I can'
 Well, we all you know everybody in the service took an oath, and I guess he was I guess he was keeping that oath.
 
 [01:52:57] Tom Carey:  
-Yes, he was keeping the oath, and more importantly, his promise to to Blanchard because they were good friends, and Walter could have followed him to you know to Washington and To you know, maybe a star or two.
+Yes, he was keeping the oath, and more importantly, his promise to Blanchard because they were good friends, and Walter could have followed him to you know to Washington and To you know, maybe a star or two.
 
 [01:53:18] Art Bell:  
 Did Blanchard ever make any statements?

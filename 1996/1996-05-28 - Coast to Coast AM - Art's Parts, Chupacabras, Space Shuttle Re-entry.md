@@ -214,7 +214,7 @@ Ah, a splinter. They've been in a group.
 I guess it would be schism, really.
 
 [00:30:07] Caller 3 (Steve):  
-Yeah, they they have all been excommunicated. You know, we know the LDS Church or whatever spinoff they would call that, but they they believe that a woman is a woman at fourteen or at twelve, and then a man is a man at fourteen and the marrying age.
+Yeah, they have all been excommunicated. You know, we know the LDS Church or whatever spinoff they would call that, but they believe that a woman is a woman at fourteen or at twelve, and then a man is a man at fourteen and the marrying age.
 
 [00:30:29] Art Bell:  
 All right. Well, tell us what happened when you went to Montana. Were you able to get in? Were you able to see them? What did the FBI say? What happened?
@@ -256,7 +256,7 @@ Yes, and
 Didn't even make the news. Maybe it got washed away by whitewater. This is.
 
 [00:33:31] Caller 3 (Steve):  
-It did make the news. I seen it on television myself. But they they have a their own generator there on the Freeman compound, and I want to understand they got about 6,000 gallons of fuel to run it. The only thing the townspeople up there were telling me is this generator they have on the Freeman compound is probably not big enough to run their well, their pump in their well.
+It did make the news. I seen it on television myself. But they have a their own generator there on the Freeman compound, and I want to understand they got about 6,000 gallons of fuel to run it. The only thing the townspeople up there were telling me is this generator they have on the Freeman compound is probably not big enough to run their well, their pump in their well.
 
 [00:33:58] Art Bell:  
 Yeah, it's probably 220 and draws draws a lot of starting current. A real deep well or something.
@@ -2511,7 +2511,7 @@ Oh, they-they all were like they all voted for him to get him out because everyt
 I know I've heard the same thing.
 
 [02:13:48] Caller 40 (Tim):  
-You'd think Louisiana politics were are corrupt, but Arkansas has been the silent runner. They kind of, you know, taken our lead, and not saying that all Arkansas politics are corrupt, but they sure have been. I'd say a lot of shady dealings and and blatant shady dealings in in the state that a lot of my friends have pointed out to me and just said, well, you know, everybody knows, but you know.
+You'd think Louisiana politics were are corrupt, but Arkansas has been the silent runner. They kind of, you know, taken our lead, and not saying that all Arkansas politics are corrupt, but they sure have been. I'd say a lot of shady dealings and and blatant shady dealings in the state that a lot of my friends have pointed out to me and just said, well, you know, everybody knows, but you know.
 
 [02:14:23] Art Bell:  
 So would you say that Arkansas is the most corrupt state political structure?
@@ -2523,7 +2523,7 @@ No,
 No,
 
 [02:14:32] Caller 40 (Tim):  
-No, not not in in a sense. There are a lot of good people in Arkansas, and I've met a lot of.
+No, not not in a sense. There are a lot of good people in Arkansas, and I've met a lot of.
 
 [02:14:39] Art Bell:  
 What do you think is the most corrupt state politically?
@@ -2541,7 +2541,7 @@ Oh, still, yeah, we're still number one, but not for long. We got a new governor
 Well, I wish you all luck.
 
 [02:15:02] Caller 40 (Tim):  
-Yeah, I really do, and I just want to say one more thing that I think that if the framers of the Constitution were alive today, I think they would keel over and die over the misuse of the Constitution of the United States and the way all the politicians in in Washington D.C. have practically wrung it out of what it was originally designed for, which was to manage the United States and the people therein, and not used for their own personal agendas. and what they think would be the right thing.
+Yeah, I really do, and I just want to say one more thing that I think that if the framers of the Constitution were alive today, I think they would keel over and die over the misuse of the Constitution of the United States and the way all the politicians in Washington D.C. have practically wrung it out of what it was originally designed for, which was to manage the United States and the people therein, and not used for their own personal agendas. and what they think would be the right thing.
 
 [02:15:48] Art Bell:  
 I appreciate your call, sir. Thank you. Anybody else want to nominate the most politically corrupt state? Is it Louisiana? Is it Arkansas? Is it one not yet mentioned? Who knows? On our international line, you're on the air. Top of the morning. Where are you calling from, please?
@@ -2769,7 +2769,7 @@ Yeah.
 Then then you'll get there, and I'm sure she will, no matter what her skin color.
 
 [02:23:38] Caller 43:  
-Well, they they said that the neurologist said that apparently the way it was designed, the chopiness of the rhythm was a factor. That
+Well, they said that the neurologist said that apparently the way it was designed, the chopiness of the rhythm was a factor. That
 
 [02:23:49] Art Bell:  
 Well, that that depends on the fist, sir, that is delivering it. Thank you very much, but I don't buy into that for a second. That's bunk. There's plenty of black people out there have made 20 and 30 words a minute, so it just, it just isn't true. We'll be back. You're listening to the CBC Radio Network.
@@ -2877,7 +2877,7 @@ Okay, Art. This, what you said a while ago about you couldn't hold political off
 No, I said I don't want to.
 
 [02:29:08] Caller 45 (Ken):  
-Well, let me bring up a point here. Most people won't won't know. Our government, when it was set up by our forefathers, was not intended to be run by politicians. These people that were to run our government were supposed to leave their profession. They they were coopers, blacksmiths, gunsmiths, shop owners, what have you. They left their profession for two to four years, whichever office they were going to hold. And while they were gone, their son, who was their apprentice or the young man they made their apprentice, they ran the business. These men did not worry about this business while they were gone. They worried about running the country. Okay, so there you had doctors And very, probably, very few attorneys.
+Well, let me bring up a point here. Most people won't won't know. Our government, when it was set up by our forefathers, was not intended to be run by politicians. These people that were to run our government were supposed to leave their profession. They were coopers, blacksmiths, gunsmiths, shop owners, what have you. They left their profession for two to four years, whichever office they were going to hold. And while they were gone, their son, who was their apprentice or the young man they made their apprentice, they ran the business. These men did not worry about this business while they were gone. They worried about running the country. Okay, so there you had doctors And very, probably, very few attorneys.
 
 [02:30:03] Art Bell:  
 I think I've got the idea.
@@ -3569,7 +3569,7 @@ Anyways, I wanted to talk a little bit today too about the ruling in Arkansas do
 With or without the baby.
 
 [03:01:37] Caller 55 (Johnny):  
-With or without the baby, right? And I don't think that's a big deal down there in in Washington to them, anyways. Right now, I mean, that's the last on my-that would be the last of my worries about a little baby if I was running for the presidency, is trying to get me reelected. Anyways, I did want to tell you though that I was going to be going down to Mexico and I want to talk to some of my relatives out there. And well,
+With or without the baby, right? And I don't think that's a big deal down there in Washington to them, anyways. Right now, I mean, that's the last on my-that would be the last of my worries about a little baby if I was running for the presidency, is trying to get me reelected. Anyways, I did want to tell you though that I was going to be going down to Mexico and I want to talk to some of my relatives out there. And well,
 
 [03:02:01] Art Bell:  
 Call us back after you get back.
@@ -3906,7 +3906,7 @@ Do you think this in any way coincides with what a lot of Christians have though
 It could be that. It could be that. But I, you know, as an article of faith, I don't necessarily believe that. It it could be that could be what it's leading to. I don't know.
 
 [03:16:44] Caller 61 (Kevin):  
-But I'd ask you in in closing, what do you think that that you know? I'm 32 years old, and you're a lot older than I. What do you think has led us to where we are now? And if so, if is there anything we can do to change it, or are we somehow destined somehow to be participants in this one way or the other?
+But I'd ask you in closing, what do you think that that you know? I'm 32 years old, and you're a lot older than I. What do you think has led us to where we are now? And if so, if is there anything we can do to change it, or are we somehow destined somehow to be participants in this one way or the other?
 
 [03:17:06] Art Bell:  
 It's a really good question. Thank you very much. I think that we are destined to be participants in it, to experience it. And I think that we have passed the point of no return. I don't mean to sound negative, but I think that it's past the point of no return. I think what is coming is going to occur. I'm not a prophet. I don't know what it's going to be. I don't know what form it's going to take. I just believe that it is going to occur. On my shuttle line, you're on the air. Hello.

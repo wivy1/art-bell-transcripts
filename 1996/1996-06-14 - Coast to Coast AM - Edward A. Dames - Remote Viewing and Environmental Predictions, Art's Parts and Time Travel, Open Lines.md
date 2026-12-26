@@ -44,7 +44,7 @@ When you orchestrate the successful penetration of those targets, that is facili
 Of. When you say select targets, you mean you were the guy who decided where the important defense facilities were, how many megatons would be placed on it, that sort of thing.
 
 [00:06:56] Edward A. Dames:  
-No, I'm talking about intelligence targeting. Intelligence targeting. For instance, what really are the parameters of a certain ICBM? Let's say the SS-18 missile. What what does it really have inside of it, and how are we going to get information? Should we should we choose this target, or should we look at say another country's biological warfare program? Those decisions were left to me, and also the actual execution of the mission after I I organized teams and infrastructures to deal and adjudicate the problem.
+No, I'm talking about intelligence targeting. Intelligence targeting. For instance, what really are the parameters of a certain ICBM? Let's say the SS-18 missile. What what does it really have inside of it, and how are we going to get information? Should we should we choose this target, or should we look at say another country's biological warfare program? Those decisions were left to me, and also the actual execution of the mission after I organized teams and infrastructures to deal and adjudicate the problem.
 
 [00:07:37] Art Bell:  
 Did these involve on the ground, in country assets?
@@ -400,7 +400,7 @@ Okay. The parts are are actually they're land based, earth based. They're not al
 Okay.
 
 [00:46:59] Edward A. Dames:  
-And but their their story is very interesting, and I think I'll illustrate it with a with a story. Let's call the story hypothetical for the moment. Okay. A certain scientist who I might know is approached one day with some pieces similar to Art's Parts, and he is asked, " How have you gotten a hold of alien technology?" And the scientist says, " Well, I don't have alien technology. Well, we're looking at your blueprints for a specific thing that you submitted to the patent office, specific set of parts. And this happens to be the same thing that crashed in the desert about 1950, alien spacecraft. And the scientist says, " Well, no, I designed this myself. Well, Art's Parts are about 16 years young. This is from a prototype vehicle that's lived back in time. Art's Parts are from a time machine.
+And but their story is very interesting, and I think I'll illustrate it with a with a story. Let's call the story hypothetical for the moment. Okay. A certain scientist who I might know is approached one day with some pieces similar to Art's Parts, and he is asked, " How have you gotten a hold of alien technology?" And the scientist says, " Well, I don't have alien technology. Well, we're looking at your blueprints for a specific thing that you submitted to the patent office, specific set of parts. And this happens to be the same thing that crashed in the desert about 1950, alien spacecraft. And the scientist says, " Well, no, I designed this myself. Well, Art's Parts are about 16 years young. This is from a prototype vehicle that's lived back in time. Art's Parts are from a time machine.
 
 [00:48:00] Art Bell:  
 Really?
@@ -566,7 +566,7 @@ Far as we know in the company, it appears that it's an environmental problem. Th
 So you're saying that what is occurring to our upper stratosphere atmosphere is like a cancer that once begun is going to eat everything alive before it's done.
 
 [01:07:44] Edward A. Dames:  
-No, what I'm saying is that I I just use that as an analogy. There's many holes. The atmosphere is deteriorating. There are lots of holes that will begin to appear, small ones, letting not just one large ozone hole over the poles, and that has gone unnoticed so
+No, what I'm saying is that I just use that as an analogy. There's many holes. The atmosphere is deteriorating. There are lots of holes that will begin to appear, small ones, letting not just one large ozone hole over the poles, and that has gone unnoticed so
 
 [01:08:01] Art Bell:  
 Far. Well, I know that they've documented thinning of ozone across North America, for example, somewhere between trying to remember now 3 and 7%, something like that, that will account for X number more. skin cancer and so forth and so on, really quite serious. But you're talking about additional actual holes.
@@ -578,7 +578,7 @@ Yes, I'm talking about a lot of scattered shotgun, quilt work, patchwork type of
 Are we going to be able to continue to live above ground, or are we going to have to abandon above ground life?
 
 [01:09:14] Edward A. Dames:  
-Above ground structures will will have to be made. This is why research like Biosphere Two is important in those kinds of hermetically sealed units. We need, first of all, first and foremost, some type of a habitat to grow crops in a very large habitat. My company has actually sketched these kinds of habitats that we use to grow crops. That these crops will be protected by high winds and will have enough light so that food can be produced by humans, and eventually these these habitats for plants will become templates for cities, similar to biosphere two. It's important that we start these kinds of projects now, so that the technologies can mature, so that we work the bugs out. By the time we really need to migrate into these, the low ground structures and above ground structures they're going are are going to be necessary.
+Above ground structures will will have to be made. This is why research like Biosphere Two is important in those kinds of hermetically sealed units. We need, first of all, first and foremost, some type of a habitat to grow crops in a very large habitat. My company has actually sketched these kinds of habitats that we use to grow crops. That these crops will be protected by high winds and will have enough light so that food can be produced by humans, and eventually these habitats for plants will become templates for cities, similar to biosphere two. It's important that we start these kinds of projects now, so that the technologies can mature, so that we work the bugs out. By the time we really need to migrate into these, the low ground structures and above ground structures they're going are are going to be necessary.
 
 [01:10:09] Art Bell:  
 But let's talk about numbers. I can understand you could do such a thing, grow crops even under those conditions, harsh as they would be. But numbers, major you even under the best of conditions with a crash program right now, America feeds itself and a good part of the world. Oh, we
@@ -670,7 +670,7 @@ Lot of human traffic, a lot of source of bacteria. They're geographically isolat
 Yeah, I was going to say if these winds descend on the central latitudes, then there will be climate changes elsewhere as a result as as a result of that, and so areas that previously have not been able to grow food might be able to, or areas that have been arid will be wet, or what other changes will result from this?
 
 [01:17:49] Edward A. Dames:  
-Not sure. Just storms, vicious storms, and chaos. I I would not take too much of a chance in trying to predict what might change and where might change. there'll be no continuity for crop growing unless you get crops into a place where they're protected and the light is maintained and controlled.
+Not sure. Just storms, vicious storms, and chaos. I would not take too much of a chance in trying to predict what might change and where might change. there'll be no continuity for crop growing unless you get crops into a place where they're protected and the light is maintained and controlled.
 
 [01:18:10] Art Bell:  
 Key phrase is chaos. Then.
@@ -840,7 +840,7 @@ There isn't any charter, and so there's no money for that. It has to be put into
 Major. There was a 2020 program. I think it was 2020, in which they documented objects that had appeared above Soviet missile silos, and as a matter of fact, one of them activated the launch sequence for a Soviet ICBM, and they continued to document. There was this object above, and and they went into launch sequence. There's no question about it. The Russians totally freaked out, tore everything apart. I mean everything, every panel out of there after this incident. Tried to find out what had happened, and there were no answers. No answers. And there have been stories of objects hovering above our sites as well.
 
 [01:34:06] Edward A. Dames:  
-That's true, but I want to get back to the that that is correct. Those those events have happened. They are real. They are extraterrestrial in nature. I don't want to go too deeply into that now, except I want to make sure that we understand that the government isn't hiding anything, visa versa. That there's the satellite photography that can't be released is because we do not want to give away. As I didn't, I don't watch a lot of television. But if they suggested that some of these photographs can't be released because it would it would divulge the capabilities of the satellite, then that's correct. That's the reason that this is so classified. Some of those, and that's the only evidence that we have, other than art's part of allegedly alien activity.
+That's true, but I want to get back to the that that is correct. Those events have happened. They are real. They are extraterrestrial in nature. I don't want to go too deeply into that now, except I want to make sure that we understand that the government isn't hiding anything, visa versa. That there's the satellite photography that can't be released is because we do not want to give away. As I didn't, I don't watch a lot of television. But if they suggested that some of these photographs can't be released because it would it would divulge the capabilities of the satellite, then that's correct. That's the reason that this is so classified. Some of those, and that's the only evidence that we have, other than art's part of allegedly alien activity.
 
 [01:34:51] Art Bell:  
 Yes.
@@ -954,7 +954,7 @@ I don't have a lot of thoughts. It's a very difficult thing for us to do. It may
 Oh yes, it is the most extreme, the biggest question for mankind. All right, let's try this one out. Those who can look ahead and see big spikes ahead of us to the right, does such person dare look ahead to their own death?
 
 [01:43:24] Edward A. Dames:  
-You know, it's funny you should ask that. In training, we have to be careful. A lot of times, our trainees will, I will actually give them their own lives, what we call a personal trajectory, and I have to be careful that they don't go through the protocols too rapidly because they'll be perceiving their their own death, and that can be a discomforting thing. But yes, you can perceive what appears to be, with high probability, very, very prominent milestones or peaks in your trajectory, including the end of your life.
+You know, it's funny you should ask that. In training, we have to be careful. A lot of times, our trainees will, I will actually give them their own lives, what we call a personal trajectory, and I have to be careful that they don't go through the protocols too rapidly because they'll be perceiving their own death, and that can be a discomforting thing. But yes, you can perceive what appears to be, with high probability, very, very prominent milestones or peaks in your trajectory, including the end of your life.
 
 [01:44:03] Art Bell:  
 Have you looked at yours?
@@ -1206,7 +1206,7 @@ This is not very entertaining, but it's very true. And the tools that we teach-t
 The people who directed those tax dollars, if they heard this this morning, and I presume many of them did, are they really upset with you for this?
 
 [01:58:13] Edward A. Dames:  
-I think a couple may be and are already, but others like Stan Spill, Turner, former head of the CIA, would not be at all. We tend in our eleventh hour of life to change. Oftentimes, I I have a little practical exercise. I move along to the moment just before I die, and I look back along to the left, and I ask myself at that point, problematically, is there anything I regret? And if I can find something I regret, then I make sure I take note of that, so I don't let it happen. I don't have any roads not taken that I regret not taking. That's a good exercise to do.
+I think a couple may be and are already, but others like Stan Spill, Turner, former head of the CIA, would not be at all. We tend in our eleventh hour of life to change. Oftentimes, I have a little practical exercise. I move along to the moment just before I die, and I look back along to the left, and I ask myself at that point, problematically, is there anything I regret? And if I can find something I regret, then I make sure I take note of that, so I don't let it happen. I don't have any roads not taken that I regret not taking. That's a good exercise to do.
 
 [01:58:49] Art Bell:  
 So, in other words, the old saying is operative: live every day as though it was your last.
@@ -1774,7 +1774,7 @@ All right. So I think that that if I know Keith at all, there's already a link t
 Okay, I'll check it out. Anyway, what I'd like to say is one question for you. Who's got control of Lake Mead? What happens when things get pushed to shove with California?
 
 [02:29:56] Art Bell:  
-I I don't do prophecy. He does, and it's no, that's not even accurate. He doesn't do prophecy. I guess it sounds like prophecy. It's not though. Thank you. I don't know who's got control of Lake Mead. What do I know? Right now, the government. Later, who knows? East of the Rockies, you're on the air. Top of the morning.
+I don't do prophecy. He does, and it's no, that's not even accurate. He doesn't do prophecy. I guess it sounds like prophecy. It's not though. Thank you. I don't know who's got control of Lake Mead. What do I know? Right now, the government. Later, who knows? East of the Rockies, you're on the air. Top of the morning.
 
 [02:30:18] Caller 7 (Mike):  
 Morning, Art. Hi, Mike and Blair.
@@ -1947,7 +1947,7 @@ I'm sorry. Would I be willing to what?
 Defend the Constitution?
 
 [02:35:01] Art Bell:  
-Yes, of course, of course. But see, everybody says that's what I've been trying to say right along. Freeman, you know these these guys who write checks and make liens and now have a lot to answer for, Constitution. Everybody, even if it comes down to a downright fight, Americans killing Americans, a gunfire crisscrossing in the streets, tanks mushing people, everybody on both sides of any kind of conflict like that, they're all going to be waving the Constitution. Would you defend the Constitution? What kind of question? Yeah, of course I would defend the Constitution, but each side would be claiming the Constitution. We're fighting. Oh, we're killing to defend this Constitution. East of the Rockies, you're on the air. Good morning.
+Yes, of course, of course. But see, everybody says that's what I've been trying to say right along. Freeman, you know these guys who write checks and make liens and now have a lot to answer for, Constitution. Everybody, even if it comes down to a downright fight, Americans killing Americans, a gunfire crisscrossing in the streets, tanks mushing people, everybody on both sides of any kind of conflict like that, they're all going to be waving the Constitution. Would you defend the Constitution? What kind of question? Yeah, of course I would defend the Constitution, but each side would be claiming the Constitution. We're fighting. Oh, we're killing to defend this Constitution. East of the Rockies, you're on the air. Good morning.
 
 [02:35:52] Caller 10 (Andrew):  
 Yeah, Andrew, listening in Peoria, WTAZ. I'm wondering if you could ask Colonel Dames whether or not it's

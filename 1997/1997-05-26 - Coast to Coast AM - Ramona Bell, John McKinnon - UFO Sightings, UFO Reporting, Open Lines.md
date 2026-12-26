@@ -1848,7 +1848,7 @@ Yeah, it was just the point. I guess I was trying to make was apparently for whe
 I understand, and
 
 [01:54:29] Caller 27 (Floyd):  
-and and it worked. The other thing was, I just caught the tail end last night of a of a deal where the man up in in Seattle, the the Flying Saucer Reporting Bureau, said that in West Palm they had people on their knees praying about a.
+and and it worked. The other thing was, I just caught the tail end last night of a of a deal where the man up in Seattle, the the Flying Saucer Reporting Bureau, said that in West Palm they had people on their knees praying about a.
 
 [01:54:45] Art Bell:  
 Yep, and there's been a follow-up to that. I got a fax today saying that within hours of that, the West Palm Beach Sheriff's Department had to be evacuated because the Halon system went off, and they don't for absolutely no reason whatsoever, and that just doesn't happen with Halon.

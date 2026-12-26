@@ -454,7 +454,7 @@ All right, we'll do exactly that. I wanted to handle the question of James, and 
 Everybody has to meet the Waterloo, and I think Mr. Randi’s is coming.
 
 [00:48:33] Art Bell:  
-Well, a million ninety four thousand. That's that's not bad anyway, under any circumstances. All right, on to one other thing. One of the during this this videotape that I got to see, there were a whole bunch of questions, really good ones, generated. I thought some of them spewed forth in a not very friendly way, I must say, but nevertheless good questions. And one that you can settle for us right now is the following, Ed. Where is the verifiable evidence that PSI TECH can predict future geophysical events with 100% accuracy or even 20% accuracy for that matter? You've never provided us any verifiable evidence of your interviews on coast goes. In other words, a lot of people have screamed, " Give us something-an earthquake, a something or another-in the not too distant future-that you know that will help establish your credibility in that area, so you can answer that any way you want.
+Well, a million ninety four thousand. That's that's not bad anyway, under any circumstances. All right, on to one other thing. One of the during this videotape that I got to see, there were a whole bunch of questions, really good ones, generated. I thought some of them spewed forth in a not very friendly way, I must say, but nevertheless good questions. And one that you can settle for us right now is the following, Ed. Where is the verifiable evidence that PSI TECH can predict future geophysical events with 100% accuracy or even 20% accuracy for that matter? You've never provided us any verifiable evidence of your interviews on coast goes. In other words, a lot of people have screamed, " Give us something-an earthquake, a something or another-in the not too distant future-that you know that will help establish your credibility in that area, so you can answer that any way you want.
 
 [00:49:36] Edward A. Dames:  
 Let me start with a little one, a tiny one. I mentioned several of your shows ago that I've done that anything in the developmental stages that are that are in shallow water, particularly eggs, fish eggs, frog eggs, and things like that, is are mutating and dying. In fact, dying off because of increased ultraviolet levels.
@@ -808,7 +808,7 @@ The
 Beginning of it. How many years of out are we talking about before things begin to get better?
 
 [01:34:42] Edward A. Dames:  
-I don't know. We have we're running into this wall that I mentioned before. Somewhere between 1999 and 2001 is this idea of this discontinuity, this this event that happens globally, worldwide, all at once. Something very mysterious happens to people, and we're having a difficult time seeing around that.
+I don't know. We have we're running into this wall that I mentioned before. Somewhere between 1999 and 2001 is this idea of this discontinuity, this event that happens globally, worldwide, all at once. Something very mysterious happens to people, and we're having a difficult time seeing around that.
 
 [01:35:04] Art Bell:  
 You have described this discontinuity as a spiritual event, I believe, haven't you?
@@ -937,7 +937,7 @@ I'm heading that direction.
 Mm-hmm. So I. I mean, you've got your cards, as far as I can see, out on the table, and you've been awfully specific tonight. I
 
 [01:45:11] Edward A. Dames:  
-Would like. I do. Before the night is over, I really do want to inform people about this this food.
+Would like. I do. Before the night is over, I really do want to inform people about this food.
 
 [01:45:18] Art Bell:  
 Oh yes. By the way, Ed, I'm a hamburger and steak and potato kind of guy.
@@ -1237,7 +1237,7 @@ I just I can only hark back. I can only look at my own experience and and witnes
 In your training, in your remote viewing training there at PSI TECH, in with regard to the number of people that you have trained, have you turned people down?
 
 [02:10:05] Edward A. Dames:  
-Yes, we have. If if someone, if we feel that someone is not balanced mentally and emotionally balanced, then this this kind of revelatory skill is going to send them over the edge.
+Yes, we have. If if someone, if we feel that someone is not balanced mentally and emotionally balanced, then this kind of revelatory skill is going to send them over the edge.
 
 [02:10:22] Art Bell:  
 So then, how do you reconcile the tapes?
@@ -1462,7 +1462,7 @@ I think it's a midterm in terms of our in our vernacular.
 In other words, in summer of '98, the severe problems will begin somewhere around the turn of the century. Some sort of event occurs. So, middle out years is the way to put it, I guess, huh? Is that right, Ed?
 
 [02:20:08] Edward A. Dames:  
-Well, I guess you could call it that. I mean, I'm not going to quibble over over the terminology. I'll just say that we have not yet pinpointed, but we will. This this event that occurs between 99 and 2001, and it's the one-time global event that changes everything and everybody all at once.
+Well, I guess you could call it that. I mean, I'm not going to quibble over over the terminology. I'll just say that we have not yet pinpointed, but we will. This event that occurs between 99 and 2001, and it's the one-time global event that changes everything and everybody all at once.
 
 [02:20:27] Art Bell:  
 All right.
@@ -1663,9 +1663,9 @@ He sounds like a botanist. He's talking about the plants themselves, and I don't
 Okay.
 
 [02:32:05] Edward A. Dames:  
-But I wanted to talk to you about them. Again, when we're when we're looking at the survivors on barren wasteland, they have these vats full of chlorella. Chlorella is an algae, and I mentioned that this this plant pathogen that's going to spread like wildfire and sweep through continents, taking out land plants, green plants. Luckily, based upon our work, it is not going to affect plants in the sea, most of which are algae, brown, blue-green, blue and green. We're very lucky because they make up majority of the phytoplankton, the first 200 feet generally of the of the ocean that produce a great deal of the oxygen that we breathe. So we're quite lucky in that regard. But what do we do for food? Well, in these tanks, the substance of which people were eating is chlorella. Chlorella is an algae. It's been around on Earth for about two and a half billion years. It was here when the ozone layer was little or nothing. That means it loves UV. It thrives in high sun, high a lot of sunlight and high levels of ultraviolet radiation, And it Thrives under the conditions, those conditions where mammals and many other many other animals and plants will die. So that's a good thing because those are the kinds of conditions we're entering. Don't go out in the sun. But this particular algae has all of the vital amino acids that we require as human beings, and it's very healthy to boot. It tastes like something terrible. I mean, it's bland as can be, as those healthful food aficionados are already aware. I just tried the stuff to see what it would be like after having discovered that this is what people are surviving on. It is first a food supplement, and then it becomes a staple. And as as this doctor who faxed you the letter mentioned, it is extremely easy to grow. It is a fresh water algae, and it is indeed the kind of pond scum and the algae you see in your aquarium once in a while if You don't clean it.
+But I wanted to talk to you about them. Again, when we're when we're looking at the survivors on barren wasteland, they have these vats full of chlorella. Chlorella is an algae, and I mentioned that this plant pathogen that's going to spread like wildfire and sweep through continents, taking out land plants, green plants. Luckily, based upon our work, it is not going to affect plants in the sea, most of which are algae, brown, blue-green, blue and green. We're very lucky because they make up majority of the phytoplankton, the first 200 feet generally of the of the ocean that produce a great deal of the oxygen that we breathe. So we're quite lucky in that regard. But what do we do for food? Well, in these tanks, the substance of which people were eating is chlorella. Chlorella is an algae. It's been around on Earth for about two and a half billion years. It was here when the ozone layer was little or nothing. That means it loves UV. It thrives in high sun, high a lot of sunlight and high levels of ultraviolet radiation, And it Thrives under the conditions, those conditions where mammals and many other many other animals and plants will die. So that's a good thing because those are the kinds of conditions we're entering. Don't go out in the sun. But this particular algae has all of the vital amino acids that we require as human beings, and it's very healthy to boot. It tastes like something terrible. I mean, it's bland as can be, as those healthful food aficionados are already aware. I just tried the stuff to see what it would be like after having discovered that this is what people are surviving on. It is first a food supplement, and then it becomes a staple. And as as this doctor who faxed you the letter mentioned, it is extremely easy to grow. It is a fresh water algae, and it is indeed the kind of pond scum and the algae you see in your aquarium once in a while if You don't clean it.
 
-And in concentration, and when prepared and dried and and and prepared a certain way that that commercial companies prepare it now very well. I might add, when it's eaten, it can be used solely as a food source, nothing else, and it's going to be, and it'll be the thing that saves us. We'll survive only because we'll weather the storm only because this this algae will be become our food. It'll become green algae cakes. Will become the money of the future, the lingua franca, because you can't eat gold.
+And in concentration, and when prepared and dried and and and prepared a certain way that that commercial companies prepare it now very well. I might add, when it's eaten, it can be used solely as a food source, nothing else, and it's going to be, and it'll be the thing that saves us. We'll survive only because we'll weather the storm only because this algae will be become our food. It'll become green algae cakes. Will become the money of the future, the lingua franca, because you can't eat gold.
 
 [02:35:02] Art Bell:  
 No, you can't eat gold.

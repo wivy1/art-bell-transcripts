@@ -341,7 +341,7 @@ We'd have to turn it into a project to do that. Rather, in a case like that, if 
 Did you do any work before we leave bombs altogether? Did you do any work on the the Olympic Park bombing?
 
 [00:39:37] Ed Dames:  
-No, we never have. We have not done that. It's something that would be would be worth doing probably. But again, we're dealing with the bureau, and the bureau can't talk about their association with Psi Tech for two obvious reasons. One, they're loath to do it, even though we arm twist a hand receipt out of them. And two, they they really can't talk about their ongoing cases. So a Psi Tech technical remote viewing doesn't get the kind of credibility and the the boost that it needs to be in the public eye if it's not if its results are not divulged to the public.
+No, we never have. We have not done that. It's something that would be would be worth doing probably. But again, we're dealing with the bureau, and the bureau can't talk about their association with Psi Tech for two obvious reasons. One, they're loath to do it, even though we arm twist a hand receipt out of them. And two, they really can't talk about their ongoing cases. So a Psi Tech technical remote viewing doesn't get the kind of credibility and the boost that it needs to be in the public eye if it's not if its results are not divulged to the public.
 
 [00:40:15] Art Bell:  
 Well, that is true, isn't it? In other words, they're never going to admit that's how they solved the case. They're never going to admit that. So your best bet is coming on a program like this.
@@ -359,7 +359,7 @@ Call Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 ea
 It is and I'm Art Bell. My guest is Psi Tech's Major Ed Dames, and in a moment, Ed Dames on Courtney Brown. right, back now to Psi Tech's Major Ed Dames. I understand that in the remote viewing community, everybody follows what's going on very carefully, and I'm sure that Ed has followed what has gone on with Courtney Brown, and I know that all of you have. So, obviously, Ed, we would like to get your take on the whole Courtney Brown affair.
 
 [00:42:24] Ed Dames:  
-I can give you my take on that. I, I'm not going to take the the kid gloves off, but I will give you my take. I do have to let the cat out of the bag, however, on on something that's important, and I'll have more to say about it. It is it is a series, a home study course that my company has put together for the public, it took us 13 years to come up with a breakthrough to be able to teach this using videotapes, and we have now we have that available now.
+I can give you my take on that. I, I'm not going to take the kid gloves off, but I will give you my take. I do have to let the cat out of the bag, however, on something that's important, and I'll have more to say about it. It is it is a series, a home study course that my company has put together for the public, it took us 13 years to come up with a breakthrough to be able to teach this using videotapes, and we have now we have that available now.
 
 [00:42:58] Art Bell:  
 That's not the cat out of the bag. That's an explosion.
@@ -413,7 +413,7 @@ Then the same thing, the same technology that they used for evil can be turned a
 In other words.
 
 [00:46:03] Ed Dames:  
-In other words, if someone uses it to commit a crime or to discern information to commit a crime, other other remote viewers can very quickly turn the spotlight, so to speak, on on who the perpetrator of the crime was.
+In other words, if someone uses it to commit a crime or to discern information to commit a crime, other other remote viewers can very quickly turn the spotlight, so to speak, on who the perpetrator of the crime was.
 
 [00:46:17] Art Bell:  
 What if they want to use it for profit?
@@ -476,7 +476,7 @@ Young man, someone told him that this could be done. They knew people could do i
 The
 
 [00:51:34] Ed Dames:  
-Hale-Bopp fiasco what made me livid. It was the wrong way to target something. A professional team of viewers would have known immediately that something was awry. I felt so bad for the instructors at Farsight Institute. I went onto their website and instruct them how to target properly. Target that so-called companion to not assume to simply take a photograph, the one that they had to put a circle. Then this is the actually the the the very unambiguous way that we can target something. To draw a circle around the photograph of the so-called companion, and call that the target. And if if it is not a real thing, and in this case it apparently wasn't, what the remote a professional remote viewer will do is start to start to download information and write down sketches of somebody sitting in a room somewhere, hunched over a photograph or or a a light table, instead of being out in space somewhere.
+Hale-Bopp fiasco what made me livid. It was the wrong way to target something. A professional team of viewers would have known immediately that something was awry. I felt so bad for the instructors at Farsight Institute. I went onto their website and instruct them how to target properly. Target that so-called companion to not assume to simply take a photograph, the one that they had to put a circle. Then this is the actually the very unambiguous way that we can target something. To draw a circle around the photograph of the so-called companion, and call that the target. And if if it is not a real thing, and in this case it apparently wasn't, what the remote a professional remote viewer will do is start to start to download information and write down sketches of somebody sitting in a room somewhere, hunched over a photograph or or a light table, instead of being out in space somewhere.
 
 [00:52:40] Art Bell:  
 In other words, you would get the view of somebody committing a fraud
@@ -499,7 +499,7 @@ Well, I am not saying that Shramek's photograph was a fraud at all, and as a mat
 Well, it is a piece of cake for a Psi Tech team. It's just a piece of cake for Psi Tech to to or any of the people that are trained in the home study course, for goodness sake, to put a circle around a target like that, and they'll be taught how to properly target and cue in in the home study course, and to stay in technical remote viewing structure. That is to go right by the rules, right by the book, and they'll be able to discern exactly what the nature of that target is. What Courtney did was to take. It's essentially he. It's still a tantism. It would be like discovering an airliner, and using it as a snowblower or a ground taxi, never knowing what he could do or knowing how to fly it.
 
 [00:53:55] Art Bell:  
-So, with respect to the remote viewing part of it, Courtney made his error in your view because he abandoned all of the the protocols that you taught. Plain and simple.
+So, with respect to the remote viewing part of it, Courtney made his error in your view because he abandoned all of the protocols that you taught. Plain and simple.
 
 [00:54:08] Ed Dames:  
 That that's correct. And all
@@ -535,7 +535,7 @@ Of course, it would be a lot of a lot of fun.
 For you, perhaps, but somewhere down line, somebody did something awful, and you know this has, you know how the public is, Ed. Even though technically that photograph, even the hoaxing of it, had nothing to do with remote viewing, the public connects it up together in their mind.
 
 [00:56:06] Ed Dames:  
-That's why I am put in the position to defend remote viewing by default, and I'm not happy about that. And that is I've experienced a great deal of angst on the part of the the so-called Farsight Institute, and and this is this is the epitome of that, I think. Yes, we can we can hunt down the perpetrators like we do any other any other source of information or any other problem source. But I would like to go after Philip Taylor Kramer first because I think that's a lot more fun. Because we've got a we've got a person, a living breathing person that we can knock whose door we can knock on or whose remains we can dig up, and and there we have. I mean, it's not as titillating as the as the hoax, but it's more practical, I think, and more demonstrative of how powerful these skills are and how rapidly they can be employed.
+That's why I am put in the position to defend remote viewing by default, and I'm not happy about that. And that is I've experienced a great deal of angst on the part of the so-called Farsight Institute, and and this is this is the epitome of that, I think. Yes, we can we can hunt down the perpetrators like we do any other any other source of information or any other problem source. But I would like to go after Philip Taylor Kramer first because I think that's a lot more fun. Because we've got a we've got a person, a living breathing person that we can knock whose door we can knock on or whose remains we can dig up, and and there we have. I mean, it's not as titillating as the as the hoax, but it's more practical, I think, and more demonstrative of how powerful these skills are and how rapidly they can be employed.
 
 [00:57:08] Art Bell:  
 Well, either one or both would be very important, certainly to the Kramers to know what's happened to their son.
@@ -547,10 +547,10 @@ We'll take we'll take that one first.
 And and to remote viewing, and I would think you had to have some self interest there to reveal who did this thing. I want to know. I've been very angry about it, Ed, and I'm sure in your own way and for your own reasons you have as well.
 
 [00:57:35] Ed Dames:  
-Well, I think that the the damage. I I don't know what good it would do to expose someone who's already gotten away with what they got away with, but they certainly exposed the the lack of prescience and foresight at the Farsight Institute. And but nevertheless, we'll do that for you, Art.
+Well, I think that the damage. I I don't know what good it would do to expose someone who's already gotten away with what they got away with, but they certainly exposed the lack of prescience and foresight at the Farsight Institute. And but nevertheless, we'll do that for you, Art.
 
 [00:57:59] Art Bell:  
-Well, the the reason is because they hurt remote viewing. I mean, that that's enough of a reason. I
+Well, the reason is because they hurt remote viewing. I mean, that that's enough of a reason. I
 
 [00:58:05] Ed Dames:  
 I think though that it would be sort of a vindictive. I I mean, I'm not a vindictive person. The damage has already been done. We'll do it for interest purposes, but I I know I don't want it to be perceived as a vendetta or or any degree of vindictiveness. It's just another challenge.
@@ -565,7 +565,7 @@ Well, if they're if they hear if they're within earshot of our voices, they shou
 I would I would certainly think so. Psi Tech has in the past, for example, located gas canisters back during the the Iraq War. Didn't didn't you?
 
 [00:58:56] Ed Dames:  
-We not only located the the biological warfare or chemical canisters. We entered the bunker, the command bunker of Saddam Hussein, and downloaded all his battle plans. Then we went into his mind for the National Security Council and downloaded his intent. Then we went deeper and looked at his emotional state and how he got there from childhood.
+We not only located the biological warfare or chemical canisters. We entered the bunker, the command bunker of Saddam Hussein, and downloaded all his battle plans. Then we went into his mind for the National Security Council and downloaded his intent. Then we went deeper and looked at his emotional state and how he got there from childhood.
 
 [00:59:17] Art Bell:  
 Wow.
@@ -859,7 +859,7 @@ Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 eas
 It is. My guest is Psi Tech's Major Ed Dames, and I cannot stress strongly enough, if you are disturbed by visions or predictions or thoughts or remote viewing of the future, it's really grim. And I suggest you now turn off the radio and have sweet dreams, because otherwise you may not. If there are children in the room, get them out. We'll get back to Ed Dames in a moment, and we will review. All right, we have covered much. Telstar 401 decommissioned. Ed says decommissioned the word by a UFO. The Texas sphere found the one that came down the other night. A fuel cell from a satellite. Ed is going to be remote viewing. A Mr. Kramer, the subject of last night's show. That is going to be a soon project. The big news, well, it's filled with big news. Ed is turning remote viewing loose on the world. He's actually issuing videotapes, I guess he's marketing them. That will teach you how to remote view at home. Something that will really put Ed Dames himself out of business eventually. There is an 800 number for those. Glad to give it out. It's 1-800-556-0391. 1-800-556-0391. And I guess if the immediate future is as Ed says it's going to be, we'll get to that in a second. That he might as well let everybody know how to remote view themselves. How many people that are going to be able to handle a viewing or seeing what you're saying is coming?
 
 [01:25:00] Ed Dames:  
-I don't have the answer to that question. All bets are off mid next year. I mean, essentially, Psi Tech plans on having the the technology on the streets by mid next year because this is just too big for us to handle, and we need to have it. It needs to be out there. What we will have are we will be supporting the people who are learning this on our website, so we'll have technical support there. people who are internet capable, but essentially we're going to close down our operations in about a year and do some other special projects. And mostly we're mostly dealing with the medical community.
+I don't have the answer to that question. All bets are off mid next year. I mean, essentially, Psi Tech plans on having the technology on the streets by mid next year because this is just too big for us to handle, and we need to have it. It needs to be out there. What we will have are we will be supporting the people who are learning this on our website, so we'll have technical support there. people who are internet capable, but essentially we're going to close down our operations in about a year and do some other special projects. And mostly we're mostly dealing with the medical community.
 
 [01:25:46] Art Bell:  
 You know, it's interesting, Ed. All the things that you said in past shows-babies dying, the jet stream coming to the ground, the environment worsening rapidly-all of these things fit into what you're now saying, which is, check me if I'm wrong. But Comet Hale-Bopp has, in some way, attached to it a hollow sphere.
@@ -901,7 +901,7 @@ And I mean, even he or or his whole team. I would not have. I would not have ris
 Okay, no, this is nothing that Farsight or anybody in it, as far as I know, including Brown, has said. This is something that is simply, I think, by his defenders, being bandied about the internet. Another
 
 [01:29:42] Ed Dames:  
-Well, I mean that if if that had been the case, if if Psi Tech had been, we don't have photographic capability and we were too busy on other things. But if we did do something like that, Courtney could, if if that their team, if their team knew about it, and they they certainly could at least mount an effort to try to remote view the perpetrators. If they fingered his former teacher as the perpetrator, then I would not have taken down my whole institute if I were Courtney Brown and martyred everybody there to protect the to protect Ed Dames and Psi Tech. That that doesn't make a lot of sense to me.
+Well, I mean that if if that had been the case, if if Psi Tech had been, we don't have photographic capability and we were too busy on other things. But if we did do something like that, Courtney could, if if that their team, if their team knew about it, and they certainly could at least mount an effort to try to remote view the perpetrators. If they fingered his former teacher as the perpetrator, then I would not have taken down my whole institute if I were Courtney Brown and martyred everybody there to protect the to protect Ed Dames and Psi Tech. That that doesn't make a lot of sense to me.
 
 [01:30:20] Art Bell:  
 What were you when this whole Courtney Brown thing was coming down, and you were listening to it, hearing about it? What were your reactions, Ed?
@@ -913,7 +913,7 @@ You know, I already knew what would happen a year earlier, having remote viewed 
 I guess it's too early since you haven't done the work to ask you what a number of factors are asking, and that is if Courtney was set up or had knowledge. That I guess is going to take a quite a session for you to determine.
 
 [01:31:08] Ed Dames:  
-That's a little bit harder work than finding Mr. Kramer or Mr. Kramer's remains. Yes, we have to be careful there because we're in a homogeneous environment. Philip Kramer is a pinpoint target, and that's easy. It's an easy thing to do, but in this case, we have actually a problem to solve, and we have to be careful. It would be tantamount to finding someone who is stealing something from a a corporation.
+That's a little bit harder work than finding Mr. Kramer or Mr. Kramer's remains. Yes, we have to be careful there because we're in a homogeneous environment. Philip Kramer is a pinpoint target, and that's easy. It's an easy thing to do, but in this case, we have actually a problem to solve, and we have to be careful. It would be tantamount to finding someone who is stealing something from a corporation.
 
 [01:31:33] Art Bell:  
 Ed. Ed. Yeah. Not that I know the realm, but I think I should ask. Could there be a war between remote viewers? In effect, a war.
@@ -925,13 +925,13 @@ You mean in the ether, so to speak?
 Well, I mean, you guys are spooks.
 
 [01:31:53] Ed Dames:  
-Oh, I know. Here's here's what the here's the deal, Art. People can talk about the history of remote viewing. They can be part of the history of remote viewing. But but and but in terms of teaching it effectively and actually solving a problem and guaranteeing the solution, we're the only game in town. Psi Tech does not have a monopoly on on the collective unconscious information, but we do have a monopoly on precision, not prolonged. That the public's going to have those skills using these tapes. It took us 13 years to develop, but but right now we're the only ones that can guarantee. There's no one in the world that can guarantee that psychically produced data will be 100% correct, except us. So there's no one out there that can solve a problem with it. They can talk, they can talk, and they can and they can talk about history, but they can't solve real world problems. It takes rigor and experience to do that.
+Oh, I know. Here's here's what the here's the deal, Art. People can talk about the history of remote viewing. They can be part of the history of remote viewing. But but and but in terms of teaching it effectively and actually solving a problem and guaranteeing the solution, we're the only game in town. Psi Tech does not have a monopoly on the collective unconscious information, but we do have a monopoly on precision, not prolonged. That the public's going to have those skills using these tapes. It took us 13 years to develop, but but right now we're the only ones that can guarantee. There's no one in the world that can guarantee that psychically produced data will be 100% correct, except us. So there's no one out there that can solve a problem with it. They can talk, they can talk, and they can and they can talk about history, but they can't solve real world problems. It takes rigor and experience to do that.
 
 [01:32:51] Art Bell:  
 All right, here's somebody who says, wouldn't Psi Tech have a whole lot to gain by discrediting the Farsight Institute, particularly with a brand new home study course product coming out. I could answer that one. I think that you discredit Farsight. Once this is out, it seems to me the remote viewing companies, institutes, people who have done it and taught people for you know it is thousands of dollars to go through the course. And again, again, you're in effect going to put yourself out of business fairly quickly.
 
 [01:33:25] Ed Dames:  
-They they are not teaching a skill. Well, we're in another business after that. I'll mention in a moment. They're not teaching a skill. They're teaching a group experience, and they cannot go away armed with a skill from those other courses. That's different from these the training tapes that's I think putting on the streets, and it was very difficult to develop those protocols. but what what Psi Tech will be doing is we all of our in-house resources will be devoted, I'd say about 90% to working with very some of the world's best physicians and doctors on this on on medical problems. We want to save as many lives as possible, and we'll need to work with the experts on that.
+They are not teaching a skill. Well, we're in another business after that. I'll mention in a moment. They're not teaching a skill. They're teaching a group experience, and they cannot go away armed with a skill from those other courses. That's different from these the training tapes that's I think putting on the streets, and it was very difficult to develop those protocols. but what what Psi Tech will be doing is we all of our in-house resources will be devoted, I'd say about 90% to working with very some of the world's best physicians and doctors on this on on medical problems. We want to save as many lives as possible, and we'll need to work with the experts on that.
 
 [01:34:06] Art Bell:  
 All right, dear Art, I'm sorry, but it seems to me that everyone, including you in this case, are confusing the issue about Courtney Brown and the fake photo. Ed Dames implies that all of the Courtney Brown remote viewing was false because the photo he received from the alleged professor was not was false rather, but the Courtney people were not remote viewing that photo. They were viewing the Ed, actually Chuck Shramek photo, which has not been shown to be a fake. Well, there's big argument about that, but it is true that what Courtney claimed to remote view was the Shramek photograph, not the one that he used as backup, that that has now been shown to be a fraud, but the Shramek photograph. Now, let me ask you this, in all fairness to Courtney, Ed, he did find something definitely anomalous and hollow. He said, following or near Hale-Bopp, you are describing a sphere, hollow.
@@ -1108,7 +1108,7 @@ Escape from L.A. I just recently saw that.
 I didn't see it, but I know about the movie.
 
 [01:50:35] Art Bell:  
-Ah, you might want to see it. It depicts a future for L.A. that sounds not far from what you're talking. Well, it is really, but it's pretty bleak, Ed. So we've got all the first signs now: the deformed frogs, the horrible weather, the jet stream down, all of that already underway. And that's just a precursor to what's going to occur after we pass through, what's left of the the trail of Hale-Bopp, then these.
+Ah, you might want to see it. It depicts a future for L.A. that sounds not far from what you're talking. Well, it is really, but it's pretty bleak, Ed. So we've got all the first signs now: the deformed frogs, the horrible weather, the jet stream down, all of that already underway. And that's just a precursor to what's going to occur after we pass through, what's left of the trail of Hale-Bopp, then these.
 
 [01:51:09] Ed Dames:  
 Now, now Hale-Bopp itself will look very beautiful in the night sky. Don't get me wrong. The comet itself will be extraordinarily beautiful, but it is a harbinger of things. It's leaving something behind.
@@ -1285,7 +1285,7 @@ All right,
 And then mind dissipates like an electromagnetic cloud. Think of a software program in a computer. Maybe you have a neural network that and thinks it's alive. If you pull the plug on the computer, the neural network may panic. If there's a machine allegory to panic, and that's kind of like your mind, but your soul goes away because you get a new mind somewhere else.
 
 [01:59:44] Art Bell:  
-Well, while we're on the subject, Ed, I put something very interesting on my website. There was a study, a medical documented study done in 1907, that had only been to me into a lot of others, myth and rumor, but it's on my website now. The the physician who did it documented any number of human cases, and he weighed these people as they were actually dying.
+Well, while we're on the subject, Ed, I put something very interesting on my website. There was a study, a medical documented study done in 1907, that had only been to me into a lot of others, myth and rumor, but it's on my website now. The physician who did it documented any number of human cases, and he weighed these people as they were actually dying.
 
 [02:00:12] Ed Dames:  
 I'm familiar with the study.
@@ -1405,7 +1405,7 @@ That that that that's what that's what we're here for, is that our souls, in a s
 I think it's a precognitive remote viewing, but it's more like a premonition. Remote, technically remote viewing, the way we do it is extremely precise. But we would take something like a precognitive event like that, or a dream like that, and I think you'll find that when as we approach large events, that more and more people will have dreams just like that. As I'm saying, it's the dribble down effect in the collective unconscious.
 
 [02:09:45] Caller 4 (Robin):  
-I've had those like for 25 years, and I thought when Halley's Comet was coming that maybe that was it. I don't know if this was going to be it or not. This is the one. But a significant event. Do you think that the the death of human beings or or the or whatever the the eradication of the disease is going to be random or selective? Do we have a better chance of surviving if we emanate the right vibrations?
+I've had those like for 25 years, and I thought when Halley's Comet was coming that maybe that was it. I don't know if this was going to be it or not. This is the one. But a significant event. Do you think that the death of human beings or or the or whatever the eradication of the disease is going to be random or selective? Do we have a better chance of surviving if we emanate the right vibrations?
 
 [02:10:19] Ed Dames:  
 I think that if we're connected enough, if we're if we're connected spiritually, we'll be able to know what where sanctuary is, whether it's something we have to do or someplace we have to go. In my case and my family's case, and for my family, it's a place where we have to go. And for other people, it's a different it's a different place.
@@ -1522,7 +1522,7 @@ Actually, that was never anything I said. What I said was something would happen
 What do you think of his book in general?
 
 [02:15:38] Ed Dames:  
-I think the early days of the remote viewing, the history of military remote viewing. I think it was excellently researched. I think he did a good, a darn good job. He kind of rushed through the the end, but he did as far as the history of the unit and the history of U.S. psychic operations in the early days. It's excellent. It leaves a lot to be desired in the back, but it's the best thing out there so far I've seen. Thanks a lot.
+I think the early days of the remote viewing, the history of military remote viewing. I think it was excellently researched. I think he did a good, a darn good job. He kind of rushed through the end, but he did as far as the history of the unit and the history of U.S. psychic operations in the early days. It's excellent. It leaves a lot to be desired in the back, but it's the best thing out there so far I've seen. Thanks a lot.
 
 [02:16:06] Art Bell:  
 All right, thank you, thank you very much, sir, for your call and good morning. East of the Rockies, you're on the air with Major Ed Dames. Good morning. Good morning. Yes, sir. Where are you?
@@ -1891,7 +1891,7 @@ That could be a lot of people.
 Might be.
 
 [02:32:00] Art Bell:  
-The the efficacy of that, then? I mean, you must have considered it.
+The efficacy of that, then? I mean, you must have considered it.
 
 [02:32:06] Ed Dames:  
 Yes, I have. But why should that 5% stop the 95% from having survival information for themselves and their family.
@@ -2170,7 +2170,7 @@ It's 1-800-556-0391.
 Well, I've had you on the show. I don't know four, five, six times, whatever it is. People have always asked, "Can I take your course?" Your answer has always been, "No, we're full." And so this is the first time that I know of that you have ever offered anything, and it's the big one. It's a home study course,
 
 [02:48:06] Ed Dames:  
-And we have two future modules in development, and those will be advanced skills and professional scientific technical series for geologists and archaeologists and things like that. But I don't know if we're going to have time to finish all of those. The rate things are going, we're quickly being overcome by events. I need to mention my new website one more time. We have graduates, including a a brain surgeon and Joni Dourif, our vice president, in the chat rooms on that website, and that's `www.trv-psitech.com`, and Psi Tech is spelled P-S-I, T-E-C-H.
+And we have two future modules in development, and those will be advanced skills and professional scientific technical series for geologists and archaeologists and things like that. But I don't know if we're going to have time to finish all of those. The rate things are going, we're quickly being overcome by events. I need to mention my new website one more time. We have graduates, including a brain surgeon and Joni Dourif, our vice president, in the chat rooms on that website, and that's `www.trv-psitech.com`, and Psi Tech is spelled P-S-I, T-E-C-H.
 
 [02:48:54] Art Bell:  
 Okay, very good. East of the Rockies, you're on the air with Major Ed Dames.
@@ -2242,7 +2242,7 @@ Hi. Fantastic. It is such a privilege to be able to speak with you and with Majo
 All right, all right. Listen, you've got your radio on in the background.
 
 [02:52:38] Caller 21:  
-Oh, sorry, I am so sorry. I should know better. I listen to you religiously, and I again thank you for you because you're a medium that is is we're dependent on this, I believe, for our survival. And again, I thank you. I also wanted to ask Major Dames if he was familiar with what is happening with our meat suppliers and with the as one caller had mentioned, or either it was you, about the condition of our food source and how that was part of Clinton's campaign this this past one, where he said because we are the most advanced country in the world, that it's only a right that we should have a a means of inspecting our meat sources more conducive to the the level that we we live at. You know, instead of technically, and this is technically speaking, the method that the government has prescribed and only method prescribed for examination of our meat is called touch and smell.
+Oh, sorry, I am so sorry. I should know better. I listen to you religiously, and I again thank you for you because you're a medium that is is we're dependent on this, I believe, for our survival. And again, I thank you. I also wanted to ask Major Dames if he was familiar with what is happening with our meat suppliers and with the as one caller had mentioned, or either it was you, about the condition of our food source and how that was part of Clinton's campaign this this past one, where he said because we are the most advanced country in the world, that it's only a right that we should have a a means of inspecting our meat sources more conducive to the level that we we live at. You know, instead of technically, and this is technically speaking, the method that the government has prescribed and only method prescribed for examination of our meat is called touch and smell.
 
 [02:53:41] Art Bell:  
 Yeah.
@@ -2251,7 +2251,7 @@ Yeah.
 And this is without any type of tissue sampling being done. This is without anything other than that, which is so absurd considering where we have gone, technologically speaking, on a medical level and the advancements that we've been able to, the things that we are consuming in our body. All we have to do is look at it, you know, push it around a little bit and sniff it. It's amazing. Anyway, one of the main reasons that I'm calling, other than what I've just mentioned, is that I had a dealing with the federal government, and it was very, very scary. And it was involving these parasites. I have two twins that are diabetic from infancy, and it is non-congenital. This also goes along with what Major Dames has said in regards to the milk supply. We believe that there was a crossing over in my milk of which they absorbed a chemical that led to the breakdown of the, I was the Langerhans cells in the pancreas, which is basically the symptoms of diabetes. The one child that readily breastfed, he succumbed to the to the disease 13 months prior to the other child. That when just like an animal, when I would put him to the breast and he was extremely hungry, he would look up at me. This is from small infancy, very angry, and he would refuse the breast even though he was very hungry. He sensed something in the milk. Now he didn't succumb to the disease for another year, although he did breastfeed. I was able to. I have a Baoshan little microscope in my home, and without going in getting very verbose because I know time is of the essence. Make a long story short, I detected in the pork supply now sixty minutes, and one of the other nationwide news programs has chastised the meat manufacturing industry in Northern California.
 
 [02:55:22] Art Bell:  
-All right, well let's let's hold it right there. Ed, has it begun this business with the the milk and the babies?
+All right, well let's let's hold it right there. Ed, has it begun this business with the milk and the babies?
 
 [02:55:30] Ed Dames:  
 Art, I personally think that if you eat meat, you're crazy. If it's meat and poultry, are pumped so full of it's not just the outside, the bacteria on the outside of meat, but what what is in the meat in terms of chemicals. If you if you care to look, you won't eat meat again.
@@ -2263,7 +2263,7 @@ Well, she really is right. You know about the inspection process. For the most p
 There's there's quite the technology is available. As a former biophysics guy, and I'll tell you, it's quite easy to make detectors these days to sample, but it's expensive and it's time time-consuming. It eats up a lot of time in the packaging process, and therefore it's not used. It would up the price of the product by at least five times.
 
 [02:56:22] Art Bell:  
-The the baby's dying, though, Ed. When will we begin to significantly see that start to occur?
+The baby's dying, though, Ed. When will we begin to significantly see that start to occur?
 
 [02:56:31] Ed Dames:  
 I think you're going to see it in Africa real fast within the next year. Massive in North America, for other reasons, Art. In North America, it's because of food products and the kinds of things that that this poor woman was talking, alluding to. But in other countries, it's simply because of starvation and hunger suppresses the immune system. Diseases are going to take off like wildfire.
@@ -2470,7 +2470,7 @@ Thank you, Art. Thank you, Ed.
 All right, thank you.
 
 [03:09:28] Ed Dames:  
-And there's a lot of there are a lot of robotic or android types out there too. There's technologies, as you might guess, that are not human, but they they look human. But when you remote view them, you perceive immediately that you're not dealing with you're dealing with a sentient machine that does not have a soul.
+And there's a lot of there are a lot of robotic or android types out there too. There's technologies, as you might guess, that are not human, but they look human. But when you remote view them, you perceive immediately that you're not dealing with you're dealing with a sentient machine that does not have a soul.
 
 [03:09:49] Art Bell:  
 All right, Ed. With respect to what you said earlier about the plant pathogen, ah, gosh, particularly with this late news. If all of this would come to pass, Ed, 85% to pass on, 15% to linger
@@ -2647,7 +2647,7 @@ And good morning, Major.
 Good morning.
 
 [03:19:27] Caller 28:  
-I was, you know, someone brought up the Kennedy assassination earlier, and I don't know if this is a question that maybe I should ask or not. But I was seven years old when that took place, and you know, just a kid, and I always thought, you know, at that time, that Oswald was the one did it and all that stuff. But I have different views now that I've gotten older, and I've often wondered, you know, they they say that Marilyn Monroe was linked with JFK and Robert and what have you. And I've often wondered, maybe if she knew too much or something, and maybe they somebody might have had just maybe they have something to do with her death.
+I was, you know, someone brought up the Kennedy assassination earlier, and I don't know if this is a question that maybe I should ask or not. But I was seven years old when that took place, and you know, just a kid, and I always thought, you know, at that time, that Oswald was the one did it and all that stuff. But I have different views now that I've gotten older, and I've often wondered, you know, they say that Marilyn Monroe was linked with JFK and Robert and what have you. And I've often wondered, maybe if she knew too much or something, and maybe they somebody might have had just maybe they have something to do with her death.
 
 [03:20:09] Art Bell:  
 In other words, was Marilyn Monroe murdered?

@@ -71,7 +71,7 @@ Virtually no detection.
 We wouldn't even know about.
 
 [00:10:18] Philip Hoag:  
-That's correct. Now there is good detection equipment for chemical warfare threats, but we talked about this earlier and we ought to probably clarify it to the listening audience. Chemical threat is not as serious as the biological and nuclear threat, because chemical weapons are deployed in small geographical areas. They they disperse very quickly with wind, and you cannot blanket a large area with chemical agents.
+That's correct. Now there is good detection equipment for chemical warfare threats, but we talked about this earlier and we ought to probably clarify it to the listening audience. Chemical threat is not as serious as the biological and nuclear threat, because chemical weapons are deployed in small geographical areas. They disperse very quickly with wind, and you cannot blanket a large area with chemical agents.
 
 [00:10:49] Art Bell:  
 Perhaps a good battlefield weapon, but not correct. Yeah, I understand. In other words, localized effect. Then it disperses; it's gone.

@@ -542,7 +542,7 @@ Yes.
 But the majority are very soft, and it seems like it. They have to expel a lot of energy just to affect our tapes.
 
 [00:48:14] Art Bell:  
-Mm-hmm. Ah, some of them are really troubling. I agree with Barbara that the the voice of children, which seems so common in what you do, that's incredibly troubling. I mean, children die. So then, does all this mean when we hear the voice of a child that if you die as a child, you are a child forever after? If you're an adult, you're an adult forever after. If you're a decrepit old person, You're a decrepit old person forever after. I mean,
+Mm-hmm. Ah, some of them are really troubling. I agree with Barbara that the voice of children, which seems so common in what you do, that's incredibly troubling. I mean, children die. So then, does all this mean when we hear the voice of a child that if you die as a child, you are a child forever after? If you're an adult, you're an adult forever after. If you're a decrepit old person, You're a decrepit old person forever after. I mean,
 
 [00:48:48] Barbara McBeath:  
 Well, it's theory. You know, there's no, there's, there's no sure answer on many of the questions that we get.
@@ -1265,7 +1265,7 @@ It has worked.
 It has worked. All right. When you hear, it may be one thing to go home and sit down and intellectually play back a tape and catch something eerie and freaky as that is, but to hear it in the graveyard, on the spot, at the time, that's got to set you back a little.
 
 [01:24:32] Brendan Cook:  
-Well, I'll tell you, the first really, really strong, clear EVP that we recorded with the real time recorder was, and it's a voice that will be on the show tonight, and the voice says, "I feel so bad," and it was referring, we assume, was referring to a lady that was here talking about her friend's mother that had passed away with cancer. And when I had the the headphones on, and when I heard that voice, it shocked me, and I immediately turned to Barry, who was sitting right next to me, and I asked him, you know, did you just say anything? And he, of course, was sitting kind of slunch or slump back in his seat, not moving like he had just said anything. I mean, his body language wasn't congruent with somebody who had just spoke.
+Well, I'll tell you, the first really, really strong, clear EVP that we recorded with the real time recorder was, and it's a voice that will be on the show tonight, and the voice says, "I feel so bad," and it was referring, we assume, was referring to a lady that was here talking about her friend's mother that had passed away with cancer. And when I had the headphones on, and when I heard that voice, it shocked me, and I immediately turned to Barry, who was sitting right next to me, and I asked him, you know, did you just say anything? And he, of course, was sitting kind of slunch or slump back in his seat, not moving like he had just said anything. I mean, his body language wasn't congruent with somebody who had just spoke.
 
 [01:25:22] Art Bell:  
 Understand? Yes.
@@ -1757,7 +1757,7 @@ And there was no interactive aspect to it.
 No, there was no talking at the time.
 
 [01:47:50] Art Bell:  
-Now, here's what you would expect to hear in a prison: something like "Get me out of here," and that you. All right, let's see. God, I hear it all right. There's no question. Get me out of here. Now you'd expect to hear that in a prison, wouldn't you? One more time. Listen very carefully, folks. Well, there it is. And I assume that you all believe the the context of that to be clearly what it obviously is, and that is someone's in prison. They want to get the hell out of there, and they're still not out of there. Right?
+Now, here's what you would expect to hear in a prison: something like "Get me out of here," and that you. All right, let's see. God, I hear it all right. There's no question. Get me out of here. Now you'd expect to hear that in a prison, wouldn't you? One more time. Listen very carefully, folks. Well, there it is. And I assume that you all believe the context of that to be clearly what it obviously is, and that is someone's in prison. They want to get the hell out of there, and they're still not out of there. Right?
 
 [01:48:38] Barbara McBeath:  
 Still not out of there.

@@ -131,7 +131,7 @@ Well, Hiroshima Nagasaki, there's different varying opinions, but let's just say
 I would guess pretty much. How do you kill more people with a surface burst or an airburst?
 
 [00:15:09] Stephen Quayle:  
-Probably in in the density of population, the way it is, you know, either one's going to accomplish it because you're talking about some of these cities are so densely populated. It really won't make any difference.
+Probably in the density of population, the way it is, you know, either one's going to accomplish it because you're talking about some of these cities are so densely populated. It really won't make any difference.
 
 [00:15:21] Art Bell:  
 Wouldn't it be lower tech to have a surface burst? In other words, go off when you hit the ground.
@@ -185,7 +185,7 @@ And from there it heats up, and we get to our 72 hours. Now the other thing is, 
 No.
 
 [00:18:43] Stephen Quayle:  
-And so, you know, that's what's scary. By the way, it's interesting. Sixty-five hundred years ago, in the Indians' writings in the Mahabharata, they talk about a nuclear war. And so it's kind of interesting, isn't it? If that was one of the places in in in prehistory, even Dr. Oppenheimer of the famous Manhattan Project, the guy that brought us the atom bomb, he believed that the Indians were the first ones to actually experience ancient atomic warfare. Now people may say, well, that's really far out. But that guy was no slouch. And here we are, right now, sixty-five hundred years later, in the same battlefield, and they're ready to turn the seat of glass.
+And so, you know, that's what's scary. By the way, it's interesting. Sixty-five hundred years ago, in the Indians' writings in the Mahabharata, they talk about a nuclear war. And so it's kind of interesting, isn't it? If that was one of the places in prehistory, even Dr. Oppenheimer of the famous Manhattan Project, the guy that brought us the atom bomb, he believed that the Indians were the first ones to actually experience ancient atomic warfare. Now people may say, well, that's really far out. But that guy was no slouch. And here we are, right now, sixty-five hundred years later, in the same battlefield, and they're ready to turn the seat of glass.
 
 [00:19:22] Art Bell:  
 And you're thinking the odds are pretty heavily in favor of this is going to happen, huh?
@@ -413,7 +413,7 @@ And my approach to that was to learn how to find and communicate with deceased p
 Communicate with the dead. That's good. Through what means, Bruce?
 
 [00:40:52] Bruce Moen:  
-Well, in the beginning, it was well. I can't say the beginning, but in in my early approach to it, it was using techniques that were taught, as you mentioned in the introduction, at a place called the Monroe Institute, and in a program called Lifeline.
+Well, in the beginning, it was well. I can't say the beginning, but in my early approach to it, it was using techniques that were taught, as you mentioned in the introduction, at a place called the Monroe Institute, and in a program called Lifeline.
 
 [00:41:11] Art Bell:  
 Well, I know about the Monroe Institute. I interviewed Mr. Monroe before he passed. Ah, fascinating, fascinating man, isn't he? I was going to say wasn't he, but I shouldn't keep him in the present tense, huh?
@@ -641,7 +641,7 @@ And play along in this conversation.
 All right. At this juncture, that's really interesting stuff, Bruce. That really is interesting. I'll give you that. Now, a lot of people are going to say, "Brother, you don't know what you're letting yourself in for." When you put yourself in that state and you invite the dead to have a conversation with you, you are opening a door through which something might come that you will not be happy with. Many people will say that, and to how do you answer that?
 
 [00:57:35] Bruce Moen:  
-I would say that in in the 10 years I've been doing this, I've certainly encountered dead people, or perhaps a better way of saying is non-physical people.
+I would say that in the 10 years I've been doing this, I've certainly encountered dead people, or perhaps a better way of saying is non-physical people.
 
 [00:57:46] Art Bell:  
 Yeah,
@@ -785,7 +785,7 @@ Well, Lutherans, as other religions, preach about a place they call hell. Hell. 
 All right then. So you're basically it boils down to you go where you think you're going to go. What you believe.
 
 [01:11:45] Bruce Moen:  
-Yes, in in many cases, certainly not all.
+Yes, in many cases, certainly not all.
 
 [01:11:50] Art Bell:  
 Certainly not all.
@@ -950,7 +950,7 @@ And then began he could he could see a little light beginning to approach, and a
 So where is he now?
 
 [01:20:16] Bruce Moen:  
-Ah, I'm glad you asked, Art, because the fellow who encountered him said you have some choices to make. He said you can choose to go back into your hell if you like. He said you can choose to incarnate again in in physical reality if you like, or you could choose to come and work at this place that I work called the Rehabilitation Center in Focus 27, the third major area of our afterlife, which is the choice he made, and it turned out that this Focus 27 place has something called a Rehabilitation Center. This is a place where people who have either through their own efforts escaped their hell, or have been offered a back door out of hell that I've just described by a helper, a place where these people go and learn how to become helpers, learn how to become someone who can go back into a hell.
+Ah, I'm glad you asked, Art, because the fellow who encountered him said you have some choices to make. He said you can choose to go back into your hell if you like. He said you can choose to incarnate again in physical reality if you like, or you could choose to come and work at this place that I work called the Rehabilitation Center in Focus 27, the third major area of our afterlife, which is the choice he made, and it turned out that this Focus 27 place has something called a Rehabilitation Center. This is a place where people who have either through their own efforts escaped their hell, or have been offered a back door out of hell that I've just described by a helper, a place where these people go and learn how to become helpers, learn how to become someone who can go back into a hell.
 
 [01:21:12] Art Bell:  
 So he became who met him. He became okay.
@@ -986,7 +986,7 @@ Straight down, well.
 Well, I'm metaphors, okay?
 
 [01:22:08] Bruce Moen:  
-Yeah. As a matter of fact, in another of these partnered exploration sessions that a friend of mine and I did, we asked that very question, and and I encountered and communicated with a man who claimed that he had been in in what he called a hollow heaven, not not the real one. He explained that he had been a minister in a very small fundamentalist Christian sect. He said fewer than 10,000 people physically living now in it, and that all of his life he had preached about this heaven that that we go to, and then when he arrived, it was just as he expected. He got to meet the old venerated preachers of the line, and
+Yeah. As a matter of fact, in another of these partnered exploration sessions that a friend of mine and I did, we asked that very question, and and I encountered and communicated with a man who claimed that he had been in what he called a hollow heaven, not not the real one. He explained that he had been a minister in a very small fundamentalist Christian sect. He said fewer than 10,000 people physically living now in it, and that all of his life he had preached about this heaven that that we go to, and then when he arrived, it was just as he expected. He got to meet the old venerated preachers of the line, and
 
 [01:22:51] Art Bell:  
 Right.
@@ -1106,7 +1106,7 @@ Yes, that's entirely possible.
 Oh, I hope there's a few people out there tonight listening to that.
 
 [01:30:48] Bruce Moen:  
-And let me say that this retrieval process we talked about earlier is a process in which someone who learns the art of retrieval may encounter an atheist stuck in focus twenty three, and may be able to assist that atheist in in accepting that perhaps there are other possibilities, perhaps there are other places to be in the afterlife, and that this person who's learned the art of retrieval may be able to help that atheist move from this desperate place they found themselves in to a much better place. That's what retrieval is for.
+And let me say that this retrieval process we talked about earlier is a process in which someone who learns the art of retrieval may encounter an atheist stuck in focus twenty three, and may be able to assist that atheist in accepting that perhaps there are other possibilities, perhaps there are other places to be in the afterlife, and that this person who's learned the art of retrieval may be able to help that atheist move from this desperate place they found themselves in to a much better place. That's what retrieval is for.
 
 [01:31:24] Art Bell:  
 Do you think there are angels and demons? That is to say, entities that either were from God or are from God, that are separate from human souls, living or dead.
@@ -1160,7 +1160,7 @@ Yes, and it's a belief held by many, by many people. In fact, some people who wh
 Right.
 
 [01:33:56] Bruce Moen:  
-One in particular was a woman who who held that belief, and unfortunately, or fortunately, her own perception had opened somewhat. And every time she laid down to go to sleep, she encountered these dark demons. And in the workshop, probably the the one exercise I teach that it was the only one I could teach was one that she learned. One in which you do something to cause yourself to feel love, and then project that love. And in in that exercise, as she closed her eyes to begin the exercise, she immediately perceived these demons she had always seen, and as she began to cause herself to feel love, realized there was a squirt gun in her hand, a non-physical squirt gun with a little tube connected to her heart, and so she took the little squirt gun and gave each one of them a shot, and they all disappeared.
+One in particular was a woman who who held that belief, and unfortunately, or fortunately, her own perception had opened somewhat. And every time she laid down to go to sleep, she encountered these dark demons. And in the workshop, probably the the one exercise I teach that it was the only one I could teach was one that she learned. One in which you do something to cause yourself to feel love, and then project that love. And in that exercise, as she closed her eyes to begin the exercise, she immediately perceived these demons she had always seen, and as she began to cause herself to feel love, realized there was a squirt gun in her hand, a non-physical squirt gun with a little tube connected to her heart, and so she took the little squirt gun and gave each one of them a shot, and they all disappeared.
 
 [01:34:52] Bruce Moen:  
 But yeah, Art, it's it's. I'm not here to change anyone's beliefs about anything, and if you choose to believe that there are demons out there, I would say that it's in some ways very similar to choosing to believe that the earth is flat, and that if you sail too far from the shore, you'll fall into the great abyss.
@@ -1241,10 +1241,10 @@ Yes,
 You have. If anybody would try and reach back and have a conversation, it would certainly be Robert.
 
 [01:41:12] Bruce Moen:  
-Yes, he's certainly one of the people that I would say is still interested and active in in his own way.
+Yes, he's certainly one of the people that I would say is still interested and active in his own way.
 
 [01:41:22] Art Bell:  
-He would be, and that brings up another topic. Is it? Are there some people who pass into the next life, hither or yon, up or down, who will not communicate with the living, who you cannot call up in in the process that you described earlier?
+He would be, and that brings up another topic. Is it? Are there some people who pass into the next life, hither or yon, up or down, who will not communicate with the living, who you cannot call up in the process that you described earlier?
 
 [01:41:39] Bruce Moen:  
 In my experience, that does happen.
@@ -1283,7 +1283,7 @@ Yes, she was.
 Go to the air force. You're in processing for a while. You don't talk to anybody.
 
 [01:42:35] Bruce Moen:  
-And in in her specific case, she had carried along with her some of the habits of her physical life, namely some of the habits of disease and discomfort, pain that she had in her physical life, and a lot of what she was dealing with was sort of unlearning those habits.
+And in her specific case, she had carried along with her some of the habits of her physical life, namely some of the habits of disease and discomfort, pain that she had in her physical life, and a lot of what she was dealing with was sort of unlearning those habits.
 
 [01:42:53] Art Bell:  
 Gotcha.
@@ -1355,7 +1355,7 @@ In my view, yes. And you know, when I was a little kid, I tried to get a handle 
 Right.
 
 [01:49:48] Bruce Moen:  
-And at that point, I knew there was this thing called the universe that was very large. And so, in in my child's way of understanding, I decided that that God must be like a big brain that's slightly larger than the universe, and that everything in the universe is just a thought in the mind of God. And I can't really say I've improved on that much. And and yes, I would say that both heavens and hells are. part of God.
+And at that point, I knew there was this thing called the universe that was very large. And so, in my child's way of understanding, I decided that that God must be like a big brain that's slightly larger than the universe, and that everything in the universe is just a thought in the mind of God. And I can't really say I've improved on that much. And and yes, I would say that both heavens and hells are. part of God.
 
 [01:50:20] Art Bell:  
 That's fascinating. Are you ready to speak with the public?
@@ -1571,7 +1571,7 @@ All right, I want you to hold it right there, and I have to take a break. I have
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [02:06:14] Art Bell:  
-It certainly is. Good morning, Bruce Moen is my guest, and we've got a young lady on the line who has followed, actually been to his seminars and done as he has suggested can be done. And in in terms of talking to the dead, she has done it. She has done a retrieval. We don't quite have all of the details yet, but it sounds to me like she's suggesting to us that absolutely works. We'll get the rest of the story in a moment.
+It certainly is. Good morning, Bruce Moen is my guest, and we've got a young lady on the line who has followed, actually been to his seminars and done as he has suggested can be done. And in terms of talking to the dead, she has done it. She has done a retrieval. We don't quite have all of the details yet, but it sounds to me like she's suggesting to us that absolutely works. We'll get the rest of the story in a moment.
 
 [02:06:44] Art Bell:  
 All right. Once again, back to my guest Bruce Moen and this young lady. And young lady, if you would please, you say you went back, and so by all means, please continue.
@@ -1658,7 +1658,7 @@ And they're obviously just as deeply in love with this other person. Now, when a
 How does this play out in heaven? How does it play out in heaven? Yeah.
 
 [02:13:40] Bruce Moen:  
-Well, in in a little bit of experience I have with such things, I would say that that they will be reunited in that in the afterlife. The original couple will certainly be able to meet with each other, communicate with each other, and and perhaps this idea that we can only love one person is a physical world thing that we've taken on as a belief. And if these are truly loving people, I would have to surmise that that the three of them will be able to exist in a way that that's beneficial for all. And then I don't mean necessarily married again or anything like that.
+Well, in a little bit of experience I have with such things, I would say that that they will be reunited in that in the afterlife. The original couple will certainly be able to meet with each other, communicate with each other, and and perhaps this idea that we can only love one person is a physical world thing that we've taken on as a belief. And if these are truly loving people, I would have to surmise that that the three of them will be able to exist in a way that that's beneficial for all. And then I don't mean necessarily married again or anything like that.
 
 [02:14:28] Art Bell:  
 Sounds a little communal.
@@ -1688,7 +1688,7 @@ Art, this is the best show in America. Number one.
 Glad you appreciate it. Thank you.
 
 [02:15:17] Caller 3:  
-And Bruce, I'm looking forward to reading your books, and I'm very, very interested in, in finding out more about this. This has to tie in with the unconditional love. I've contacted, and I do, without a doubt in my mind, believe that there is life after death, eternal life. And and and I'm very interested in finding out more about that, in reading your books, Bruce, in '79 I sailed across the Gulf and I'm going to go as fast as I can so that you can get this story. This this was a true story that really happened. I sailed across the Gulf from Galveston, Texas. I ended up in on an island west of Key West called the Dry Tortugas. The maintenance man knew the gentleman I sailed over there with. They had met before. He asked him to take me up to Mudd's cell. And Dr. Mudd, I don't know if you remember, he was the one who helped John Wilkes Booth save his life, who assassinated Lincoln. And anyways, he was sentenced to life in prison at the Dry Tortugas at Fort Jefferson. So we go up to this cell, where he was held prisoner, and we go in this first room, and it was very warm, and in woman's perfume was as strong as it could be all over this place, like somebody had spilt a bottle of woman's perfume down on the floor. And me and Mark looked at each other, and we just kind of-it was fairly dark. We went into the next room. There were only two rooms in the cell. This room was very cool. No woman's perfume, nothing strange about it, just but a very peaceful feeling in this place. To think, you know, this was a prison cell, and we come back into the room that we had just come out of, that we, you know, had entered, where we smelled the perfume-no woman's perfume at all, none, none whatsoever, and the room was the same temperature as the one we had just left. Well, I couldn't explain it, and I've come in contact with the dead since I was seven years old. My grandmother was a psychic, and I mean, I don't want to go into all that, but at any rate, anyway,
+And Bruce, I'm looking forward to reading your books, and I'm very, very interested in finding out more about this. This has to tie in with the unconditional love. I've contacted, and I do, without a doubt in my mind, believe that there is life after death, eternal life. And and and I'm very interested in finding out more about that, in reading your books, Bruce, in '79 I sailed across the Gulf and I'm going to go as fast as I can so that you can get this story. This this was a true story that really happened. I sailed across the Gulf from Galveston, Texas. I ended up in on an island west of Key West called the Dry Tortugas. The maintenance man knew the gentleman I sailed over there with. They had met before. He asked him to take me up to Mudd's cell. And Dr. Mudd, I don't know if you remember, he was the one who helped John Wilkes Booth save his life, who assassinated Lincoln. And anyways, he was sentenced to life in prison at the Dry Tortugas at Fort Jefferson. So we go up to this cell, where he was held prisoner, and we go in this first room, and it was very warm, and in woman's perfume was as strong as it could be all over this place, like somebody had spilt a bottle of woman's perfume down on the floor. And me and Mark looked at each other, and we just kind of-it was fairly dark. We went into the next room. There were only two rooms in the cell. This room was very cool. No woman's perfume, nothing strange about it, just but a very peaceful feeling in this place. To think, you know, this was a prison cell, and we come back into the room that we had just come out of, that we, you know, had entered, where we smelled the perfume-no woman's perfume at all, none, none whatsoever, and the room was the same temperature as the one we had just left. Well, I couldn't explain it, and I've come in contact with the dead since I was seven years old. My grandmother was a psychic, and I mean, I don't want to go into all that, but at any rate, anyway,
 
 [02:17:32] Art Bell:  
 Do you have a question specifically,

@@ -1260,7 +1260,7 @@ Seminars.
 I know.
 
 [02:07:52] Caller 13 (Mark):  
-You you get to know who's there. Now it's not who's in the audience that they were they were saying. It's who was sponsoring the event and who he was, who else was on the platform in the same evening or afternoon that he was there. Now, I don't think that that has anything to do with Pat Buchanan.
+You get to know who's there. Now it's not who's in the audience that they were they were saying. It's who was sponsoring the event and who he was, who else was on the platform in the same evening or afternoon that he was there. Now, I don't think that that has anything to do with Pat Buchanan.
 
 [02:08:09] Art Bell:  
 I don't either.
@@ -1272,7 +1272,7 @@ And I also-
 I don't even think that necessarily casts a negative shadow on Mr. Pratt.
 
 [02:08:18] Caller 13 (Mark):  
-No, I don't either. But so so we understand and accept that this is something that the press is doing. However, I also have to say, just because I'm in public life publicly myself in politics, you you pay a consequence when you do decide to share, you know, a podium platform these podiums. Yeah,
+No, I don't either. But so so we understand and accept that this is something that the press is doing. However, I also have to say, just because I'm in public life publicly myself in politics, you pay a consequence when you do decide to share, you know, a podium platform these podiums. Yeah,
 
 [02:08:41] Art Bell:  
 Yeah,

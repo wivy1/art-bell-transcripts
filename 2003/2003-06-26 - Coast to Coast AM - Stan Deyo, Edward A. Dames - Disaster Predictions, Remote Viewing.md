@@ -331,7 +331,7 @@ Well, I agree. This, as I say, this guy coming up to us in a store, just cold li
 Stan, assuming that all of this is correct, and just for the sake of conversation, that our government became aware of this coming catastrophic worldwide event, what do you think a government, the most powerful government on the face of the globe, ours, the U.S. government, would do? Would they issue warnings, Stan?
 
 [00:39:53] Stan Deyo:  
-I think they will at a certain point, and they've already apparently a lot of the things that we think are prison camps, they say are going to be survival camps that they're going to have the fences up to protect the people from you know other looters or whatever coming. But they they say that the government they they maintain that the government will stay here and not go to Europe, and that if enough of government is left to govern like that.
+I think they will at a certain point, and they've already apparently a lot of the things that we think are prison camps, they say are going to be survival camps that they're going to have the fences up to protect the people from you know other looters or whatever coming. But they say that the government they they maintain that the government will stay here and not go to Europe, and that if enough of government is left to govern like that.
 
 [00:40:19] Art Bell:  
 But I've heard a lot of reports, Stan, of what some people call concentration camps, and reports that pilots have seen them from the air. And frankly, I thought it was a bunch of ultra-right-wing claptrap.
@@ -442,7 +442,7 @@ No, I didn't, and not clear enough. If you would go back and listen to the inter
 Well, I mean, you've said that for years. Well, North Korea would be the first, I believe, to use a nuke in anger.
 
 [00:51:33] Edward A. Dames:  
-Oh, that's that stand, and they're going to use one. They are going to use one of those nukes. They they have two. They have two mounted on warheads, which is additional information. In the four months ago, I did not think that they were mounted, but they are actually on missiles.
+Oh, that's that stand, and they're going to use one. They are going to use one of those nukes. They have two. They have two mounted on warheads, which is additional information. In the four months ago, I did not think that they were mounted, but they are actually on missiles.
 
 [00:51:52] Art Bell:  
 All right. Well, so then to reiterate what you said, you're now saying you said as your opinion, not as something you had remote viewed. And I would have to go back and review the program because I did not hear it. And so apparently this was just your opinion of what might occur with the onset of the war, I guess.

@@ -910,7 +910,7 @@ Well, your updated forecast tonight of what you think might happen is what I've 
 That's right. They're going to be dealing with it.
 
 [01:15:24] Caller 8 (Larry):  
-The minute that they do date computations, there will be a problem. I know. One little tip I found, and I don't have the dates right here, is this. Everyone says, well, you might be able to buy some time by backing things up to 19. I believe it was 72. And as you and I both know, that very few computers will go back that far. But there are closer dates. I believe, and I'm not sure this. I think it's 1996 or 1994 that you could use up until February 28th. That'll give you the same day of the week. February 29th is a no go. There's nothing in in going back to 72 that has that same day of the week. But beginning but beginning on March the 1st, you can then again use another date that that's just a few years back. Now what that would do is buy you some time and give you the correct day of the week. It will not give you date computations between years.
+The minute that they do date computations, there will be a problem. I know. One little tip I found, and I don't have the dates right here, is this. Everyone says, well, you might be able to buy some time by backing things up to 19. I believe it was 72. And as you and I both know, that very few computers will go back that far. But there are closer dates. I believe, and I'm not sure this. I think it's 1996 or 1994 that you could use up until February 28th. That'll give you the same day of the week. February 29th is a no go. There's nothing in going back to 72 that has that same day of the week. But beginning but beginning on March the 1st, you can then again use another date that that's just a few years back. Now what that would do is buy you some time and give you the correct day of the week. It will not give you date computations between years.
 
 [01:16:16] Art Bell:  
 Okay, that worries me, and the fact that power companies are waiting to see what is going to happen with regard to the embedded chip problem.
@@ -1480,7 +1480,7 @@ That's not bad.
 No,
 
 [01:50:32] George Carlin:  
-I just think it's stimulating to, to entertain these possibilities, and I really don't understand people who run around wringing their hands and saying, oh, wouldn't it be awful? Oh, this is terrible. I think, hey, you're here for the ride. This is an adventure. I call it my entertainment. The file in my computer on all of this stuff is called my entertainment. Philosophers have said for I don't know millennia they've said why are we here? And I'll tell you why I'm here. I'm here for the show. I want to see a good show while I'm here, and if it includes giving my life for the sake of entertainment, I'll go. I'll go. This is such you know it's such a short term deal.
+I just think it's stimulating to entertain these possibilities, and I really don't understand people who run around wringing their hands and saying, oh, wouldn't it be awful? Oh, this is terrible. I think, hey, you're here for the ride. This is an adventure. I call it my entertainment. The file in my computer on all of this stuff is called my entertainment. Philosophers have said for I don't know millennia they've said why are we here? And I'll tell you why I'm here. I'm here for the show. I want to see a good show while I'm here, and if it includes giving my life for the sake of entertainment, I'll go. I'll go. This is such you know it's such a short term deal.
 
 [01:51:11] Art Bell:  
 Well, then you're about to be really happy, a happy camper, because I think between now and the spring of 2000,
@@ -1498,7 +1498,7 @@ All right, now now let me let me ask you to clarify. But first, let me tell you 
 Oh, I don't know about that.
 
 [01:51:32] George Carlin:  
-Well, I have a smattering of information and speculation from people who have have agendas. You know, my feeling is that that probably a lot of the larger major systems, at least in this country, have been that the correction will take, or they will have fairly simple corrections to come down the line. But I think there would be a lot of random, you know, like the like the sewers will back up in in one place, and the power will go out in another place, and this will overflow there, and that will go out here, and it'll be randomized checkerboard pattern.
+Well, I have a smattering of information and speculation from people who have have agendas. You know, my feeling is that that probably a lot of the larger major systems, at least in this country, have been that the correction will take, or they will have fairly simple corrections to come down the line. But I think there would be a lot of random, you know, like the like the sewers will back up in one place, and the power will go out in another place, and this will overflow there, and that will go out here, and it'll be randomized checkerboard pattern.
 
 [01:52:05] Art Bell:  
 That's right.
@@ -1513,7 +1513,7 @@ Well, I'll tell you where. If it would happen. Now, I don't know that it's going
 Yeah, I know.
 
 [01:52:28] Art Bell:  
-Embedded chips in in power companies across America.
+Embedded chips in power companies across America.
 
 [01:52:31] George Carlin:  
 Right.
@@ -1642,7 +1642,7 @@ Well, I drive home from here every time I leave here, and I leave here four or f
 Have you ever seen anything in that great sky that you cannot explain?
 
 [01:57:32] George Carlin:  
-No, you know, I'm a little disappointed in in what we'll call the world of the paranormal or or the extra normal or whatever is a proper way to phrase it. I kind of root for and I wish for a sighting, a visitation, an experience of a of a ghost or an afterlife or a previous life or something. I've never had any of them. I have a fairly good intellect and I'm very open to these things. I have my skepticism. I have that part. I do respect science and and you know, repeatable scientific experiments.
+No, you know, I'm a little disappointed in what we'll call the world of the paranormal or or the extra normal or whatever is a proper way to phrase it. I kind of root for and I wish for a sighting, a visitation, an experience of a of a ghost or an afterlife or a previous life or something. I've never had any of them. I have a fairly good intellect and I'm very open to these things. I have my skepticism. I have that part. I do respect science and and you know, repeatable scientific experiments.
 
 [01:58:06] Art Bell:  
 Are you really open to these things, though, or, or are you more of a control freak?
@@ -1702,7 +1702,7 @@ But they were they were sufficient that with penalties and interest, I had a lie
 So you're telling me you really couldn't quit right now?
 
 [02:04:00] George Carlin:  
-Well, I could quit, but I wouldn't live the way I do now. It'll take me another two or three years, maybe or five years, to to do that, you know, and say okay, everything's working for me. Well,
+Well, I could quit, but I wouldn't live the way I do now. It'll take me another two or three years, maybe or five years, to do that, you know, and say okay, everything's working for me. Well,
 
 [02:04:11] Art Bell:  
 That's consumerism, George. George, hold on. We'll be right back. This should fit right in. You gotta listen to the words here, folks. Bigger and bigger ones.
@@ -1927,7 +1927,7 @@ Have
 Shot you a long time ago.
 
 [02:23:58] George Carlin:  
-Listen, this is the best thing we've come up with. I admit that. It's a grudging admittance because I like having my little attitudes, you know. But I'm not dishonest, and this is the best we've done. The best we've come up with. I just wish that that the ability to refine it and to make it better were more viable. Were more available to us. It seems as though there are a lot of, and a lot of it is that money, that that political money, the interests that control things, and that's the way it is. You know, when they talk about conspiracies, and and one of the things I enjoy on your show is when people talk about the government, and I'm talking about your guests who talk about whether or not the government and certain agencies and certain aspects of government have have covered things up. And I always, I have thought for a long time, not always obviously, but that you know they've tried to, to make it so that the belief in the conspiracy makes you somehow outside the norm, that that you're a kook, that you're a conspiracy buff. They say he's a conspiracy buff.
+Listen, this is the best thing we've come up with. I admit that. It's a grudging admittance because I like having my little attitudes, you know. But I'm not dishonest, and this is the best we've done. The best we've come up with. I just wish that that the ability to refine it and to make it better were more viable. Were more available to us. It seems as though there are a lot of, and a lot of it is that money, that that political money, the interests that control things, and that's the way it is. You know, when they talk about conspiracies, and and one of the things I enjoy on your show is when people talk about the government, and I'm talking about your guests who talk about whether or not the government and certain agencies and certain aspects of government have have covered things up. And I always, I have thought for a long time, not always obviously, but that you know they've tried to make it so that the belief in the conspiracy makes you somehow outside the norm, that that you're a kook, that you're a conspiracy buff. They say he's a conspiracy buff.
 
 [02:25:04] Art Bell:  
 George, they lie their asses off.
@@ -2269,7 +2269,7 @@ Pretty good.
 Yeah, I figured I'd call in and ask you what you thought about all the basically the horrors in U.S. history, blue laws, everything that restricts personal liberty, the government killing people-basically, the bad side of U.S. history-that's never really exposed to a great deal to the mass public.
 
 [02:39:03] George Carlin:  
-Well, I'm sympathetic to what you're saying, and my own knowledge of it goes so far as maybe to have read some Howard Zinn and to to read some of that part of history. I've often said when they talk about, you know, there are people who say that we've had a loss of civility in this country, that there's been this breakdown in manners and civility. And I say, well, what civility would that be? Would that be the genocide of the Indians? Would that be slavery? Would that be the Hiroshima or the Nagasaki civility? Which civility do we mean? I think this country has a lot to answer for. A lot to answer for.
+Well, I'm sympathetic to what you're saying, and my own knowledge of it goes so far as maybe to have read some Howard Zinn and to read some of that part of history. I've often said when they talk about, you know, there are people who say that we've had a loss of civility in this country, that there's been this breakdown in manners and civility. And I say, well, what civility would that be? Would that be the genocide of the Indians? Would that be slavery? Would that be the Hiroshima or the Nagasaki civility? Which civility do we mean? I think this country has a lot to answer for. A lot to answer for.
 
 [02:39:43] Art Bell:  
 Tuskegee.
@@ -2425,7 +2425,7 @@ Yeah.
 Even doing stuff for kids. You do some stuff for kids, don't you?
 
 [02:46:29] George Carlin:  
-No, I did a show on H - I'm sorry, on PBS. I did 45 episodes. I followed - I took the place of Ringo Starr. In that respect, I'm kind of the anti-Pete Best. A very inside rock joke. I'm the anti-Pete Best, but I played a character called Mr. Conductor, and it was a sweet, sweet, well-produced and well-written children's show. It was not a kind of a garbage show, and I took a lot of pride in that. I did it because it gave me a chance to act a little in in a manner where other people might not see that side of me, you know. This thing I do is all about self-expression, you know, kind of like exposing yourself to people and showing who you are. And this gave me a chance to show that I have another side, that I have another quality to me that perhaps they didn't they didn't think about.
+No, I did a show on H - I'm sorry, on PBS. I did 45 episodes. I followed - I took the place of Ringo Starr. In that respect, I'm kind of the anti-Pete Best. A very inside rock joke. I'm the anti-Pete Best, but I played a character called Mr. Conductor, and it was a sweet, sweet, well-produced and well-written children's show. It was not a kind of a garbage show, and I took a lot of pride in that. I did it because it gave me a chance to act a little in a manner where other people might not see that side of me, you know. This thing I do is all about self-expression, you know, kind of like exposing yourself to people and showing who you are. And this gave me a chance to show that I have another side, that I have another quality to me that perhaps they didn't they didn't think about.
 
 [02:47:20] Art Bell:  
 Oh, you obviously do.
@@ -2530,7 +2530,7 @@ Exactly.
 Of course, what they're testing. I mean, who knows? But what what was the mandate, the mission of Griffith Force One?
 
 [02:55:54] Caller 14:  
-To to become available during rapid for rapid assistance, for the most part, I really wasn't the brains of the group. A lot of times, I wasn't even told what we were doing.
+To become available during rapid for rapid assistance, for the most part, I really wasn't the brains of the group. A lot of times, I wasn't even told what we were doing.
 
 [02:56:07] Art Bell:  
 Were you a grunt?

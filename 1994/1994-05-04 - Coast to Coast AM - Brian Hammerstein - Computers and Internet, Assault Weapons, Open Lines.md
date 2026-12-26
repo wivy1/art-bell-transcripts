@@ -40,7 +40,7 @@ Certainly.
 All right. I read your. I read this all about you. Are you are you really a hardware or a software man?
 
 [00:05:55] Brian Hammerstein:  
-Well, I suppose I'm a software person, Art. I I haven't designed computers, but I've written some software for them, and people really shouldn't be afraid of either. Those just getting started. There are lots of organizations of people that are very interested in computers that are very willing to share their experience. Something that marks people who use computers is that tremendous enthusiasm and eagerness to socialize in groups that discuss them. So, if someone doesn't have a computer today and would like to consider getting a hold of one to use, a good start is to find out how to get in touch with the local PC users group, and those often meet in colleges and universities. Some of them meet in corporations that allow them to use space.
+Well, I suppose I'm a software person, Art. I haven't designed computers, but I've written some software for them, and people really shouldn't be afraid of either. Those just getting started. There are lots of organizations of people that are very interested in computers that are very willing to share their experience. Something that marks people who use computers is that tremendous enthusiasm and eagerness to socialize in groups that discuss them. So, if someone doesn't have a computer today and would like to consider getting a hold of one to use, a good start is to find out how to get in touch with the local PC users group, and those often meet in colleges and universities. Some of them meet in corporations that allow them to use space.
 
 [00:06:52] Art Bell:  
 Why? Let's back up a little bit, Brian. Let's say I didn't have a computer. Why should I have a computer? What can a computer do for me? Aside from the business that I gave you about job growth, which is obvious, why otherwise should I want to own a computer?
@@ -55,7 +55,7 @@ Right?
 And I went to the radio broadcasting section, thinking I might be able to learn something that would would help me in tonight's enterprise. And I found a message from a person who was asking if anyone could recommend a late-night talk show to put on his radio station, and I, of course, indicated that the Art Bell program might be something he should consider. But the point is, of course, the point is that someone like yourself, who would benefit from that contact, really should be on the internet, and that goes really for every other area of endeavor. Whether you are a banker, a lawyer, a doctor, just an average person, salesman, garbage man, teacher, homemaker-does it matter? Because there's so much opportunity to exchange information and advice with other people. one of these twenty-five million people on this network will probably have something that could benefit or interest you.
 
 [00:09:05] Art Bell:  
-Oh, I I have found I'm on internet now. I'm on I've joined America Online.
+Oh, I have found I'm on internet now. I'm on I've joined America Online.
 
 [00:09:10] Brian Hammerstein:  
 Right.
@@ -178,7 +178,7 @@ Yes.
 All right. Well, I have a lot of friends into computers more heavily than I am. I like Windows, Brian. I like Windows, but a lot of my friends into computers stick up their nose at Windows, and it's as though they are beyond Windows. That why you don't work in DOS, you work in Windows. What a wimp! And so Windows has this strange kind of reputation of being scoffed at. You familiar with that?
 
 [00:19:52] Brian Hammerstein:  
-Well, all right, that's a rather religious issue. I don't know if I want to get in the middle of it. I I would like to say though that
+Well, all right, that's a rather religious issue. I don't know if I want to get in the middle of it. I would like to say though that
 
 [00:19:58] Art Bell:  
 That's what we deal here. With we deal with religious issues here.
@@ -187,7 +187,7 @@ That's what we deal here. With we deal with religious issues here.
 The new version of Windows that's coming out next year is really spectacular. I had a chance to see some of it while I was still at the company, and I think people will be very pleasantly surprised by the quality of the product.
 
 [00:20:15] Art Bell:  
-Well, I hope it shuts them up, Brian. I hope it shuts them up. It really it drives me nuts. They, you you know they do. They scoff at it as though why? What a wimp to work in Windows. I I really love it. I find it handy, and I think most people getting into computers for the first time would be well advised to work with Windows. Would you agree with that?
+Well, I hope it shuts them up, Brian. I hope it shuts them up. It really it drives me nuts. They, you you know they do. They scoff at it as though why? What a wimp to work in Windows. I really love it. I find it handy, and I think most people getting into computers for the first time would be well advised to work with Windows. Would you agree with that?
 
 [00:20:36] Brian Hammerstein:  
 Well, it is the most popular operating environment, and so many companies and institutions have standardized on it. If you do learn it, then it can be very comfortable for you to go into a company that's already standardized on it.
@@ -325,7 +325,7 @@ And he asked about again about modems. When I first got into computers, and I ha
 If you get a PC, you're really lucky because you can get those fourteen point four super fast modems. I've seen them for $150 on a card that you just slip into the back of the machine.
 
 [00:29:25] Art Bell:  
-How did all this happen? I mean, I I paid that much or more maybe for a three hundred baud modem way back when, and now, I guess that's just technology, huh?
+How did all this happen? I mean, I paid that much or more maybe for a three hundred baud modem way back when, and now, I guess that's just technology, huh?
 
 [00:29:34] Brian Hammerstein:  
 Well, that's an interesting question, Art. The reason why the prices keep coming down is because when you buy a piece of hardware, you're not really paying for the materials because all you hold in your hand when you take that printed circuit card in your hand, you're just holding some some metal, some plastic, and some sand for the silicon. What you're paying for is the cost of the engineers of the human capital that was used to design that piece of hardware. Yeah, the know-how that's amortized over a period of time. So once the product has been out for three years, all of its design costs have been paid for by all the sales, and and therefore it can be sold very cheaply.
@@ -340,7 +340,7 @@ Well, there are a lot of businesses that revolve around the use of computers. Th
 Brian, we along this information superhighway, we seem to have road agents, people who hack, and it you know we have a lot of crime in America, and right now it seems as though a great deal of it, or at least a portion of it, is turning to this information superhighway for crime, and it looks as though it's very lucrative so far. Is there a lot of that out there?
 
 [00:31:38] Brian Hammerstein:  
-Well, I I don't know how much there is out there. I I would say that the security of the international networks that you and I tie into is really not that complete. And I would not send a charge card number, for example, over the internet. I would be very wary of doing that. If you saw a classified ad from someone on a network and they said, "I have this to sell," I would call them on the telephone and give them your number rather than emailing it.
+Well, I don't know how much there is out there. I would say that the security of the international networks that you and I tie into is really not that complete. And I would not send a charge card number, for example, over the internet. I would be very wary of doing that. If you saw a classified ad from someone on a network and they said, "I have this to sell," I would call them on the telephone and give them your number rather than emailing it.
 
 [00:32:07] Art Bell:  
 Because the kind of people that would get hold of your number are the kind of people that would be on computers in there looking around for it.
@@ -514,7 +514,7 @@ All right.
 Yes, I think that's just starting up. I think that there is at least one academic institution that is offering college credit over the phone, and the kind of computer that I'd recommend you get is one of those new subnotebooks that are under 4 pounds, and that would be very convenient for you being in the service. You could take it anywhere.
 
 [00:39:49] Art Bell:  
-I I don't know what those are. Sub note. I know what a laptop is, Brian. What's a sub notebook?
+I don't know what those are. Sub note. I know what a laptop is, Brian. What's a sub notebook?
 
 [00:39:55] Brian Hammerstein:  
 Well, as as the portable computers have decreased in size, the manufacturers have had to invent new names to differentiate the new smaller ones from the the previous the older ones. First, we had the luggable. Then we had the laptop. Then we had the notebook, and now we have the sub notebook.
@@ -770,7 +770,7 @@ I don't know. I've never heard of where you would call to get one. Where are you
 I'm in Ogden, Utah.
 
 [01:03:06] Art Bell:  
-Ah, Zone Five. No, sir. I I really don't know. I'm terribly sorry. I wish I could help you out. And it may well be that you've asked in the right place. Somebody will know, and they will call.
+Ah, Zone Five. No, sir. I really don't know. I'm terribly sorry. I wish I could help you out. And it may well be that you've asked in the right place. Somebody will know, and they will call.
 
 [01:03:19] Caller 9:  
 I hope so.
@@ -1196,7 +1196,7 @@ Yes.
 That's scary. You know.
 
 [01:19:20] Art Bell:  
-I agree, sir. I've got to run. Thank you. I I think the 48 Hours program was the most was the most frightening television program I've seen in a very, very, very long time, because it really could happen. It really almost did happen, and inevitably it will happen. And one big question is: Are we well? Are we prepared for it? No, of course we're not prepared for it. How can you prepare for something like that? They said it on the program. What are you going to do? Throw a big net over the United States? You can't do that. We are as subject to disease. We can protect against missiles, but not disease. Hi there, on the toll-free line, you're on the air.
+I agree, sir. I've got to run. Thank you. I think the 48 Hours program was the most was the most frightening television program I've seen in a very, very, very long time, because it really could happen. It really almost did happen, and inevitably it will happen. And one big question is: Are we well? Are we prepared for it? No, of course we're not prepared for it. How can you prepare for something like that? They said it on the program. What are you going to do? Throw a big net over the United States? You can't do that. We are as subject to disease. We can protect against missiles, but not disease. Hi there, on the toll-free line, you're on the air.
 
 [01:20:07] Caller 14:  
 Hi, Art KOH in Reno.
@@ -1208,7 +1208,7 @@ Yes, sir.
 I gotta fully agree with you that I think if Clinton stays in office much longer, some countries will try to take advantage of you, and then pretty soon your back is against the wall, where you do have to slug your way out.
 
 [01:20:21] Art Bell:  
-Yeah, that's right. He he will make an error of either not doing enough or overreacting, and it's really the overreaction that you've got to worry about.
+Yeah, that's right. He will make an error of either not doing enough or overreacting, and it's really the overreaction that you've got to worry about.
 
 [01:20:31] Caller 14:  
 That's entirely correct. You asked about the polls later. I just got back from overseas. I've been in the Orient. I just got off the plane about an hour ago. But I think they-I was in the Pacific, but I think they sometimes take the poll by direction and told to do so. They take it in a certain area or certain town where people are very much against guns.
@@ -1435,7 +1435,7 @@ I think it. I think it will end up passing.
 Well, all of a sudden, it's got. You know, it's rolling along like a snowball downhill. And yesterday, Ronald Reagan, to my chagrin, helped it out by signing a letter endorsing it. Can you believe it?
 
 [01:32:15] Caller 16 (Clint):  
-Yeah, I I didn't expect that from President Reagan, but
+Yeah, I didn't expect that from President Reagan, but
 
 [01:32:20] Art Bell:  
 Seven out of ten Americans believe it will cut down on help with crime.
@@ -2055,7 +2055,7 @@ I see. And you're convinced the assault ban is a good idea.
 Well, I wouldn't say a good idea.
 
 [01:56:19] Art Bell:  
-All right. Well, then you. Thanks for the call, sir. But you can't argue. Look, I I want people who passionately believe. In order to have a discussion here, I mean, you can call me, of course. But in order to have a discussion, which I'm trying to do right now, you'll see what it's all about in just a moment. We've got to have people who passionately believe one position or the other. All right. Hello there. Do you believe in the assault ban?
+All right. Well, then you. Thanks for the call, sir. But you can't argue. Look, I want people who passionately believe. In order to have a discussion here, I mean, you can call me, of course. But in order to have a discussion, which I'm trying to do right now, you'll see what it's all about in just a moment. We've got to have people who passionately believe one position or the other. All right. Hello there. Do you believe in the assault ban?
 
 [01:56:42] Caller 24:  
 Ah, no.
@@ -2127,7 +2127,7 @@ Why not, huh?
 This is Leonard.
 
 [01:58:19] Art Bell:  
-Oh, Leonard. Ah, Leonard. I I appreciate your call, but I don't think you'd be a good one on the other side here.
+Oh, Leonard. Ah, Leonard. I appreciate your call, but I don't think you'd be a good one on the other side here.
 
 [01:58:27] Caller 27 (Leonard):  
 I'll sure do my best.
@@ -2465,7 +2465,7 @@ It is true, so it could be true.
 Yeah, that's the thing that I think is it's like that poll that they did with Clinton's popularity here a few months back, where he was 54 or something. Right. And I would love to see the demographics on that because you know they had to bend off Capitol Hill.
 
 [02:10:22] Art Bell:  
-I agree. All right, sir. I appreciate the call. Thank you. Yeah, the polls. I I don't know what to say about that. The polls. they seem cockeyed, but but there really is a scientific basis to the way they do it. You don't want to believe that, or you want to believe they're cheating, or you want to believe something or another. But I I think that I believe that the poll is roughly accurate. Sorry to say. Sad, isn't it? You imagine that seven out of ten people in this country think there will be a big difference in crime if they ban assault weapons. Let that sink in. On the first time caller line, you're on the air.
+I agree. All right, sir. I appreciate the call. Thank you. Yeah, the polls. I don't know what to say about that. The polls. they seem cockeyed, but but there really is a scientific basis to the way they do it. You don't want to believe that, or you want to believe they're cheating, or you want to believe something or another. But I think that I believe that the poll is roughly accurate. Sorry to say. Sad, isn't it? You imagine that seven out of ten people in this country think there will be a big difference in crime if they ban assault weapons. Let that sink in. On the first time caller line, you're on the air.
 
 [02:11:01] Caller 29:  
 Hi, I just called from Columbia. This that would have been my first time for calling, but I just had to jump into that debate. I'm listening on KFRU.
@@ -2729,7 +2729,7 @@ Yeah, that's all it is. It's so frustrating. It's so frustrating. But I've alrea
 [02:21:48] Art Bell:  
 All right. Thanks. Thanks very much for the call. That's my inclination to go and buy another gun. Go and buy another assault rifle. Just to have it, just because they're going to pass the ban.
 
-Well, you know what's going to happen. They're all going to be gone. Later today, everybody's going to be going out. I I know it. You know it. If it passes, I wonder how much time there's going to be between when they pass the amendment to the crime bill and the president puts his. I will not say John Hancock makes his X mark down at the bottom of the document. How about that one? I think it's going to pass.
+Well, you know what's going to happen. They're all going to be gone. Later today, everybody's going to be going out. I know it. You know it. If it passes, I wonder how much time there's going to be between when they pass the amendment to the crime bill and the president puts his. I will not say John Hancock makes his X mark down at the bottom of the document. How about that one? I think it's going to pass.
 
 I hope not, but the now see the administration yesterday was kind of generating a bit of spin control, I think, and they're saying why, you know, momentum is on our side, the big M, right? Maybe it's not. That's something they say they still may not have the votes. I think there were they had to get about 15 votes, didn't they? Wonder how many bridges and dams are going to be given away to get this one through at the last minute.
 
@@ -2998,7 +2998,7 @@ I don't think that's a good idea.
 I mean that that's pretty stupid. I mean, you know, and how? So, because and also, another thing I like to point out is I don't know how many people she's going to get involved in her march. If seven out of ten people actually do think that this ban is a good idea,
 
 [02:33:09] Art Bell:  
-It apparently is so, and I'm scratching my head over it. Well, listen, I've got to scoot, but I I appreciate your call, sir.
+It apparently is so, and I'm scratching my head over it. Well, listen, I've got to scoot, but I appreciate your call, sir.
 
 [02:33:15] Caller 38 (Paul):  
 Okay, thank you.
@@ -3091,7 +3091,7 @@ And just the way that they have it, and the way that it's worded, I can't help b
 Well, look, the real truth here is that these guns are no different than hunting guns that can have big clips in them as well, so there you can say they're banning militia weapons, but they're not really because they would have to ban many many hundreds of additional guns to do that, because any of these guns would be good militia guns. So what they're doing is just stupid feel good legislation. That's all it is.
 
 [02:36:17] Caller 40 (Kevin):  
-Yes, I I do understand that. I also understand too that in a portion of I think it's in the crime bill. I may be mistaken. In the last page, there's a paragraph that states that with through the present legislative stuff that they're working on, that they do have the ability to at that point say that they were going to go for, for instance, all the hunting rifles, the rimfire, which would include the twenty two s and so forth. So, I think anybody that's been paying attention to what's actually going on, they can see what's coming down the road, and they they themselves have make it has made it perfectly clear through the handgun with Sarah Brady, her little organization of criminals, that they plan to disarm America to accomplish their agenda. I mean, that's really what it boils down to.
+Yes, I do understand that. I also understand too that in a portion of I think it's in the crime bill. I may be mistaken. In the last page, there's a paragraph that states that with through the present legislative stuff that they're working on, that they do have the ability to at that point say that they were going to go for, for instance, all the hunting rifles, the rimfire, which would include the twenty two s and so forth. So, I think anybody that's been paying attention to what's actually going on, they can see what's coming down the road, and they they themselves have make it has made it perfectly clear through the handgun with Sarah Brady, her little organization of criminals, that they plan to disarm America to accomplish their agenda. I mean, that's really what it boils down to.
 
 [02:37:13] Art Bell:  
 That has to it has to be their agenda.
@@ -3230,7 +3230,7 @@ Yeah.
 Okay. Well, drugs have a lot to do with this, and they're making it look bad to all the people. Okay. And what they're doing is in the perfect American's eyes, they're they're making it look real bad, and then the guy that sits home and watches television every night and sees how bad the system really is is is the one who's going to vote against this, and they're they're just that's how they're doing it. I mean,
 
 [02:43:10] Art Bell:  
-All right, sir, I don't quite read it the same way. Hawaii, Hawaii, beautiful place. I don't read it the same way at all. I I don't see the government as putting the guns out there for the people. As I was being a little facetious, of course, but if that's what they were doing, then I really missed the boat because I had to pay good hard-earned money for mine. On the toll-free line, you're on the air.
+All right, sir, I don't quite read it the same way. Hawaii, Hawaii, beautiful place. I don't read it the same way at all. I don't see the government as putting the guns out there for the people. As I was being a little facetious, of course, but if that's what they were doing, then I really missed the boat because I had to pay good hard-earned money for mine. On the toll-free line, you're on the air.
 
 [02:43:35] Caller 44 (Bill):  
 Hi, Art. This is Bill. Listen to KPNW.
@@ -3353,7 +3353,7 @@ I'd try at eleven. I tried at twelve, and you were on all kinds of different tim
 Huh.
 
 [02:46:39] Caller 46 (Vita):  
-So I'm very happy, and I I don't believe that Linda Thompson is going to do a very good thing if that's what she's planning.
+So I'm very happy, and I don't believe that Linda Thompson is going to do a very good thing if that's what she's planning.
 
 [02:46:47] Art Bell:  
 I don't either, dear. I've got to go. I've got news right here at the top of the hour.

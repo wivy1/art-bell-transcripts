@@ -457,7 +457,7 @@ Yeah. My abductions. Different times in my life, I either had. I had them. I wen
 What do you know about what they want with you?
 
 [00:32:33] Michelle LaVigne:  
-Well, that's a really difficult question because there seems to be an awful lot. One side of the abduction phenomenon that very few people touch on and that you seldom ever see in the media is that there is a part of the abduction phenomenon that is beyond the medical testing. There is actually a community set up in the ET environment where abductees interact with other abductees in in sometimes their classes lectures.
+Well, that's a really difficult question because there seems to be an awful lot. One side of the abduction phenomenon that very few people touch on and that you seldom ever see in the media is that there is a part of the abduction phenomenon that is beyond the medical testing. There is actually a community set up in the ET environment where abductees interact with other abductees in sometimes their classes lectures.
 
 [00:33:04] Art Bell:  
 Mean like abductee support groups.
@@ -610,7 +610,7 @@ Okay. So and then the next thing you have to do is you have to first you have to
 Sure.
 
 [00:42:33] Michelle LaVigne:  
-You have to try to take control of your fear in the times when you're fearful, so that in the times when your fear, because these things run in cycles, the times when you're not feeling as anxious, you can you can do yourself some good. You can. That's the time when you start to work on things. And this sounds. This might sound silly to some, but you have to resolve in your mind that you're going to talk to the alien, okay, or to the whatever they are. I hate to use the word alien in in the pure sense of the word, because who knows if they're extraterrestrial, extra extra temporal, or whatever.
+You have to try to take control of your fear in the times when you're fearful, so that in the times when your fear, because these things run in cycles, the times when you're not feeling as anxious, you can you can do yourself some good. You can. That's the time when you start to work on things. And this sounds. This might sound silly to some, but you have to resolve in your mind that you're going to talk to the alien, okay, or to the whatever they are. I hate to use the word alien in the pure sense of the word, because who knows if they're extraterrestrial, extra extra temporal, or whatever.
 
 [00:43:06] Art Bell:  
 You want to use the word beings. It doesn't matter.
@@ -970,7 +970,7 @@ Yes. And I take it that you are teaching them the basics of what's in your book.
 In some cases, yes. The idea is behind coping with their abduction experiences, between getting control of their fear, getting control of their anger, how to maintain the the sense of control, how to relieve the stress and things like that. Yeah, I do teach that. Another thing that I seem to teach a lot about.
 
 [01:05:19] Art Bell:  
-You know, Michelle, don't you? I'm sorry to interrupt, but don't you don't you worry that you're a tool of them, and that having seen them lie once, I always worry when somebody lies to me once. I never trust them again, and don't you worry that you are a tool for them in calming people, in in getting people to accept this abduction. Have you ever given that any thought?
+You know, Michelle, don't you? I'm sorry to interrupt, but don't you don't you worry that you're a tool of them, and that having seen them lie once, I always worry when somebody lies to me once. I never trust them again, and don't you worry that you are a tool for them in calming people, in getting people to accept this abduction. Have you ever given that any thought?
 
 [01:05:45] Michelle LaVigne:  
 You know, I have thought about that in the past, but you know what I've noticed is that if if this was something that were bad for people,
@@ -1132,7 +1132,7 @@ It would really appear to be that. Comparing it to my normal full term pregnanci
 I understand. Caller? Yes, and also, was there anything in the vicinity of your belly button? No,
 
 [01:15:08] Michelle LaVigne:  
-I actually I know that a lot of women do have the needle marks in in and around their belly button. I don't seem to get
+I actually I know that a lot of women do have the needle marks in and around their belly button. I don't seem to get
 
 [01:15:17] Art Bell:  
 Those. good. I wouldn't want those, and that would make the experience very unpleasant. East of the Rockies, you're on the air with Michelle LaVigne. Where are you calling from, please?
@@ -1276,7 +1276,7 @@ Mhm.
 With a foreword by Marc Davenport and all the rest of it. It's very nice. It's got drawings in it. and one of them, as a matter of fact, is going to make me ask a question here in a moment. But how do they get your book?
 
 [01:23:52] Michelle LaVigne:  
-Well, it is available in in bookstores. It can be ordered, but the quickest and most direct way to get it is to order it directly from the publisher, that's Wild Flower Press, and they have an 800 number which is 1-800-366-0264, or you can get it off the internet from Wild Flower Press at Blue Water Publishing or Blue Water P, which is Blue Water Publishing, all one word, B L U E W A T E R P. dot com backslash what do they call that thing a tilde a tilde a little crazy thing I'll
+Well, it is available in bookstores. It can be ordered, but the quickest and most direct way to get it is to order it directly from the publisher, that's Wild Flower Press, and they have an 800 number which is 1-800-366-0264, or you can get it off the internet from Wild Flower Press at Blue Water Publishing or Blue Water P, which is Blue Water Publishing, all one word, B L U E W A T E R P. dot com backslash what do they call that thing a tilde a tilde a little crazy thing I'll
 
 [01:24:36] Art Bell:  
 Tell you you're better off not doing this, dear.
@@ -1498,7 +1498,7 @@ Oh, that was a great one. Yes, of course I do. In other words, Michelle, are we 
 Well, if you believe what they're telling you, if you believe what they're telling a lot of abductees, then the answer to that would be yes. Basically, the way it was laid out to me is that only things that are eternal are real, and I don't mean just linearly in time eternal, but I mean things that are that are well. Basically, if it has even even linear sense, if it has an ending in any direction, then it has a beginning in that same direction.
 
 [01:32:14] Michelle LaVigne:  
-It isn't real. Meaning our physical lives here on Earth aren't really part of reality, and we're sort of like a node in in a physical existence that was created to be worked for for reality to work some some sort of problem out, so like a clockwork Earth type of thing. And it gets actually really complicated from there.
+It isn't real. Meaning our physical lives here on Earth aren't really part of reality, and we're sort of like a node in a physical existence that was created to be worked for for reality to work some some sort of problem out, so like a clockwork Earth type of thing. And it gets actually really complicated from there.
 
 [01:32:41] Art Bell:  
 Gee, that was complicated enough for me. Hold on one second, Michelle. We'll be right back to you. My guest is Michelle LaVigne, and all mannequins should now listen carefully. Betty Andreasson Luca said the alien abduction survival guide may be an aid to help one through the journey and psychological maze created by a UFO experience. I heartily recommend reading this book. That's pretty good, pretty good testimonial, I should say. And it's from Wild Flower Press. And I'm going to let you give the number one more time. What what is the number, Michelle?

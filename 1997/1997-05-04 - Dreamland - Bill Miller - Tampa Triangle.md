@@ -1019,7 +1019,7 @@ Yeah, I have friends. I used to work for the Department of Transportation, and t
 Good heavens! So I guess I guess Captain, a lot of people down there apparently know about this.
 
 [01:08:18] Bill Miller:  
-Yes, the fellow that he he rode the bridge down when the when the bridge collapsed. He rode the bridge down. He rode the bridge down in his little pickup truck. He's the only only survivor of the people that went. He went out there every year on the anniversary and left white carnations for the victims. And when he passed away a couple of years ago from cancer, he was cremated and his ashes were scattered out there.
+Yes, the fellow that he rode the bridge down when the when the bridge collapsed. He rode the bridge down. He rode the bridge down in his little pickup truck. He's the only only survivor of the people that went. He went out there every year on the anniversary and left white carnations for the victims. And when he passed away a couple of years ago from cancer, he was cremated and his ashes were scattered out there.
 
 [01:08:40] Art Bell:  
 Wow,
@@ -1049,7 +1049,7 @@ About 10 or 15 minutes ago, someone called in about these five or six saboteurs 
 Yes.
 
 [01:09:02] Caller 8:  
-And well, he he has it all wrong. They were just young kids, most of them American citizens that had been born in the United States, or they had been born in Germany but grew up in the United States.
+And well, he has it all wrong. They were just young kids, most of them American citizens that had been born in the United States, or they had been born in Germany but grew up in the United States.
 
 [01:09:19] Art Bell:  
 Yes.

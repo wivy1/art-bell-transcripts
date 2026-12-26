@@ -336,7 +336,7 @@ Two years.
 Is it over now?
 
 [00:27:59] Sherry:  
-No, I I hope it is. We've we're Christians and we've been going to church and we've had people praying for us and we moved into this house which has it's a brand new home and nobody's lived here. And our first night here by ourselves, I was just rolling over to put my arm around Ken and this horrible laugh, like it was in a tunnel, but it was right up above us and it was
+No, I hope it is. We've we're Christians and we've been going to church and we've had people praying for us and we moved into this house which has it's a brand new home and nobody's lived here. And our first night here by ourselves, I was just rolling over to put my arm around Ken and this horrible laugh, like it was in a tunnel, but it was right up above us and it was
 
 [00:28:26] Art Bell:  
 Really whatever this is, it has followed you.
@@ -483,7 +483,7 @@ For you.
 It was a prison to me. It was really horrible.
 
 [00:33:07] Art Bell:  
-Okay, well, I I may ask you to come back. I I don't know, but I I just I wanted to hear your words, and and I just have. You can remember as plainly as day that radio blaring out.
+Okay, well, I may ask you to come back. I don't know, but I I just I wanted to hear your words, and and I just have. You can remember as plainly as day that radio blaring out.
 
 [00:33:20] Sherry:  
 I can remember everything just as if I'm standing there. Yep, everything is very clear.
@@ -1270,7 +1270,7 @@ Well, well, it just looked like they. Well, I thought, all right, it looked like
 Okay.
 
 [01:11:06] Caller 1 (Doug):  
-So I sit up in my bed and I look at them. They looked at each other, then they looked back at me. I I jump out of bed. I run in my hallway. I'm heading for my living room, and I look to my left, and there's two more of these things in my other bedroom. Didn't look at me. They're looking around at my stuff in my bedroom.
+So I sit up in my bed and I look at them. They looked at each other, then they looked back at me. I jump out of bed. I run in my hallway. I'm heading for my living room, and I look to my left, and there's two more of these things in my other bedroom. Didn't look at me. They're looking around at my stuff in my bedroom.
 
 [01:11:29] Art Bell:  
 Holy moly!
@@ -1397,7 +1397,7 @@ Yeah, they're meatballs. These are chunks of walrus meat, and it's wrapped up in
 How are you able to tell the age? How do you determine?
 
 [01:18:08] Caller 2 (Chuck):  
-Well, the way we can tell, and I got a video of all this. You know, I I took a video camera and I videoed the guy pulling this out of the hole. We went the village, like I say, is two thousand years old, and we went to the oldest. This came out of one of the oldest sites of the village where these people hadn't lived or anybody had anything to do with it for you know like 500 years. And the ground is, as you know, up here is permanently frozen.
+Well, the way we can tell, and I got a video of all this. You know, I took a video camera and I videoed the guy pulling this out of the hole. We went the village, like I say, is two thousand years old, and we went to the oldest. This came out of one of the oldest sites of the village where these people hadn't lived or anybody had anything to do with it for you know like 500 years. And the ground is, as you know, up here is permanently frozen.
 
 [01:18:32] Art Bell:  
 Yes.
@@ -1409,7 +1409,7 @@ And it they just work all summer, like chipping concrete, to get these artifacts
 So you think you dug up this ancient meat to be reproduced?
 
 [01:18:53] Caller 2 (Chuck):  
-Well, I I called the lady when I when I got back. I sent I FedEx this. I put it on dry ice and I sent it to this the guy that's doing the research. I'm not going to mention his name.
+Well, I called the lady when I when I got back. I sent I FedEx this. I put it on dry ice and I sent it to this the guy that's doing the research. I'm not going to mention his name.
 
 [01:19:05] Art Bell:  
 No, please don't.
@@ -1445,7 +1445,7 @@ And
 I knew this kind of stuff was going on in labs privately around the world. I knew, right?
 
 [01:20:04] Caller 2 (Chuck):  
-And this this guy, you know, I I talked to his secretary, and he's a professor, and and really what he's involved in his-he's a real bigwig professor, and he-it doesn't sound like this is something he's doing on the side. Like you say, it's-it's not a-he's not a full-time researcher. It evidently this guy and his brother involved in it.
+And this this guy, you know, I talked to his secretary, and he's a professor, and and really what he's involved in his-he's a real bigwig professor, and he-it doesn't sound like this is something he's doing on the side. Like you say, it's-it's not a-he's not a full-time researcher. It evidently this guy and his brother involved in it.
 
 [01:20:28] Art Bell:  
 So this this was a good money-making venture for you.
@@ -1553,7 +1553,7 @@ Well, no, but she was jerked backwards. She was running at a full tilt, and some
 Oh my God!
 
 [01:25:40] Caller 2 (Chuck):  
-And and I I honestly believe, like you say, Art, that things are happening at a breakneck pace. My, I mean, we're my wife says she sees these shadow people in her house. My daughter says she sees the same thing. I've never even thought or heard anything like that. It's just happened with her within the last year. There's something going on.
+And and I honestly believe, like you say, Art, that things are happening at a breakneck pace. My, I mean, we're my wife says she sees these shadow people in her house. My daughter says she sees the same thing. I've never even thought or heard anything like that. It's just happened with her within the last year. There's something going on.
 
 [01:25:59] Art Bell:  
 There is something going on. Yeah, something's breaking down. And what happened to your daughter? That was clearly a miracle.
@@ -2340,7 +2340,7 @@ Last night I heard you talking about the Mothman, and I heard you make mention o
 It certainly did happen. Yes.
 
 [02:00:36] Caller 10 (David):  
-Okay, I have something similar that happened. Our family, well, the last three generations have in one house, and I'm 51 now. In 1996, my well, in 1995, my mother became ill, and she became so ill that my younger brother and I moved in with her to care for her. In September of 96, on my daughter's 16th birthday, my mother passed away. Sorry. Thank you. About a month later, sometime in October, I worked nights, and my brother worked early in the morning. I came home from work, and I went into the house. My mother had been dead for about month, and my brother was in the kitchen making coffee. And I said hi to him, went upstairs, turned the hall light on, and went upstairs. And down the hall, on the left is was my bedroom, and on the right was her old bedroom. Both bedroom doors were open. The hall light was shining into both. I turned right into my bedroom, clicked on the light, changed into my house clothes, and came out into the hall. I clicked off my bedroom light, came out of the hall, and as I passed by my mother's open bedroom doorway, my shadow went past my shadow went past her bed, but it was not in sync with my body. It seemed to move either slower or faster. I can't remember which now. I thought, wow, that's odd. And I I took a step back, and the hall light, you know, was shining on, you know, behind me, kind of going into her room,
+Okay, I have something similar that happened. Our family, well, the last three generations have in one house, and I'm 51 now. In 1996, my well, in 1995, my mother became ill, and she became so ill that my younger brother and I moved in with her to care for her. In September of 96, on my daughter's 16th birthday, my mother passed away. Sorry. Thank you. About a month later, sometime in October, I worked nights, and my brother worked early in the morning. I came home from work, and I went into the house. My mother had been dead for about month, and my brother was in the kitchen making coffee. And I said hi to him, went upstairs, turned the hall light on, and went upstairs. And down the hall, on the left is was my bedroom, and on the right was her old bedroom. Both bedroom doors were open. The hall light was shining into both. I turned right into my bedroom, clicked on the light, changed into my house clothes, and came out into the hall. I clicked off my bedroom light, came out of the hall, and as I passed by my mother's open bedroom doorway, my shadow went past my shadow went past her bed, but it was not in sync with my body. It seemed to move either slower or faster. I can't remember which now. I thought, wow, that's odd. And I took a step back, and the hall light, you know, was shining on, you know, behind me, kind of going into her room,
 
 [02:02:25] Art Bell:  
 Sort of testing your own shadow again.
@@ -2378,7 +2378,7 @@ Don't-I don't know if it would be a connection or or not. I, you know, who knows
 My father, as you probably know, had cancer and was in the final stages of that cancer. And I had booked a flight to be leaving that day. As a matter of fact, to go be with him. I don't know if you all knew this or not. And I was I was booked on a flight that day, and I got a call in the middle of the night saying my father had had passed away. He'd had a heart attack, and they thought it was quite merciful, as opposed to going through the end stages, the very end stages of cancer. You know, he just had a heart attack and suddenly passed away. And that morning, that same morning, something really, really, really strange happened. I mean, it just doesn't happen. It's never happened before nor since. We went out to the porch, and there on our porch was a bat. This is in the summer here in the desert. Here was a bat on our porch, just sitting there. We thought it was dead, but it wasn't dead. We thought it was sick, but it wasn't even apparently sick. So my wife scooped up the bat, and we took the bat into the causeway, where there was shade because you know it gets very hot here in the summer, the desert, very hot. And the bat just remained in the causeway, and when we got up much later, after dark, the bat was just gone. That bat stayed here all day. It just stayed the day. It was odd. It was really odd. East of the Rockies, you're on the air. Hello.
 
 [02:06:18] Caller 11:  
-Yeah. First, I was over at my friend's house about two years ago. I was about 15 then. He is petrified going in the woods behind his house after dark. Now I know for good reason. We were going back there, right? I I like hiking. I like especially going out during the night.
+Yeah. First, I was over at my friend's house about two years ago. I was about 15 then. He is petrified going in the woods behind his house after dark. Now I know for good reason. We were going back there, right? I like hiking. I like especially going out during the night.
 
 [02:06:37] Art Bell:  
 Right.

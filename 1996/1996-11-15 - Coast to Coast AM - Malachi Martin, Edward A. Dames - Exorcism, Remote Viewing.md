@@ -523,7 +523,7 @@ And personally, only personally, Father. Of course, I know. I know what you're s
 No, not not exception. I don't it. I have no sort of horror or sudden say, oh my God! I have no reaction like that. I'm just fascinated by it all for the moment.
 
 [00:45:54] Edward A. Dames:  
-Well, and and some other experiences. Individuals who feel presences around them, or with or ostensibly within them. Yes. What these techniques can do, and they are difficult to to work. It takes approximately 45 minutes of pen on paper with a disciplined remote viewer to gain any information whatsoever, and it takes many more hours to gain a good pattern of what we are dealing with. But its patterns are accurate. We're able to take that information and determine if, if for instance, a presence is angelic, demonic, or somewhere in between, something like a diva or an elemental, all the various sort and sundries of both religious realities or created beings, and material or semi-material beings, and they're intense, and and that is a very very useful tool for a modern age where there are so many so much obfuscations. It can make life complex, interesting, and and but in certain regards quite simple.
+Well, and and some other experiences. Individuals who feel presences around them, or with or ostensibly within them. Yes. What these techniques can do, and they are difficult to work. It takes approximately 45 minutes of pen on paper with a disciplined remote viewer to gain any information whatsoever, and it takes many more hours to gain a good pattern of what we are dealing with. But its patterns are accurate. We're able to take that information and determine if, if for instance, a presence is angelic, demonic, or somewhere in between, something like a diva or an elemental, all the various sort and sundries of both religious realities or created beings, and material or semi-material beings, and they're intense, and and that is a very very useful tool for a modern age where there are so many so much obfuscations. It can make life complex, interesting, and and but in certain regards quite simple.
 
 [00:46:57] Malachi Martin:  
 And can't it also solve a lot of problems that people go with which people go to psychiatrists and psychologists?
@@ -547,13 +547,13 @@ As Paul would call them.
 What did Saint Paul said that Lucifer can transform himself into an angel of light in order to deceive the believer?
 
 [00:48:43] Edward A. Dames:  
-I see, and with the angel of light. In fact, when in the early days when I researched many ways that we could use occult, formerly here for the Appalachian was the occult, occult techniques as intelligence collection tools. When I looked directly into the eyes of someone who was channeling something, you could see certain things, and I could see that I was being lied to. I could see that I was being told everything I wanted to be told. And in subsequent years, it was so accurate. Yes, and in subsequent years, after learning these techniques, I was able to really gain a complete appreciation for what these attachments were, the nature of them, and that became quite fascinating, and they are desperate to maintain that attachment, as you already know. Absolutely, absolutely. I found that out as attempting to to research them, research these phenomena, various occult phenomena, as intelligence collection tools of all things.
+I see, and with the angel of light. In fact, when in the early days when I researched many ways that we could use occult, formerly here for the Appalachian was the occult, occult techniques as intelligence collection tools. When I looked directly into the eyes of someone who was channeling something, you could see certain things, and I could see that I was being lied to. I could see that I was being told everything I wanted to be told. And in subsequent years, it was so accurate. Yes, and in subsequent years, after learning these techniques, I was able to really gain a complete appreciation for what these attachments were, the nature of them, and that became quite fascinating, and they are desperate to maintain that attachment, as you already know. Absolutely, absolutely. I found that out as attempting to research them, research these phenomena, various occult phenomena, as intelligence collection tools of all things.
 
 [00:49:49] Malachi Martin:  
 No, no, no. The connection is an obvious one to make. I can see it immediately. It's useful in the field of intelligence.
 
 [00:49:58] Edward A. Dames:  
-It. We did not know. We had to. We had to look at that. But that exposure, that exposure to to the knowledge, to the light of truth and awareness, it essentially drives away many of these shadowy forces, and it when people who have been I'll say plagued all their life by fear that there's something following me or something around me. Sometimes what we have found, what I have found in my work, is that thing that so-called shadowy agent that has been tailing a person throughout his or her life may sometimes be angelic in nature and not demonic. And someone I'm afraid.
+It. We did not know. We had to. We had to look at that. But that exposure, that exposure to the knowledge, to the light of truth and awareness, it essentially drives away many of these shadowy forces, and it when people who have been I'll say plagued all their life by fear that there's something following me or something around me. Sometimes what we have found, what I have found in my work, is that thing that so-called shadowy agent that has been tailing a person throughout his or her life may sometimes be angelic in nature and not demonic. And someone I'm afraid.
 
 [00:50:42] Malachi Martin:  
 What did you say? Yes,
@@ -571,7 +571,7 @@ But that what I wanted also to say is the connection with God does not go away d
 Further, ultimately.
 
 [00:52:25] Edward A. Dames:  
-But Father, it has been the downfall of a number of people. I've seen it myself. Oh, I know it has. And and yet it's given me it's given me more than I could possibly. It's giving me answers to to many different things, and it's allowed me most of all when I wanted to give back the gift. When when I wanted to serve, I prayed for about six months to make sure that I knew I couldn't return the gift that I had been given. Of course not. Answers to all questions. Of course not. Well, I was too naive to know that. By the time I tried to return a gift, I had received dump trucks of gifts back. So I changed my strategy and just asked to serve. And I, and what this tool allowed me to do, was to precisely determine. Well, it took about six months actually to make sure I was correct. How how to serve, and how to serve my God, and that's what this tool gave me-the precise details of what to do, how to serve, rather than just a general sense. And that's why one of the reasons I'm so grateful to to to Ingo Swann.
+But Father, it has been the downfall of a number of people. I've seen it myself. Oh, I know it has. And and yet it's given me it's given me more than I could possibly. It's giving me answers to many different things, and it's allowed me most of all when I wanted to give back the gift. When when I wanted to serve, I prayed for about six months to make sure that I knew I couldn't return the gift that I had been given. Of course not. Answers to all questions. Of course not. Well, I was too naive to know that. By the time I tried to return a gift, I had received dump trucks of gifts back. So I changed my strategy and just asked to serve. And I, and what this tool allowed me to do, was to precisely determine. Well, it took about six months actually to make sure I was correct. How how to serve, and how to serve my God, and that's what this tool gave me-the precise details of what to do, how to serve, rather than just a general sense. And that's why one of the reasons I'm so grateful to Ingo Swann.
 
 [00:53:34] Malachi Martin:  
 And indeed, let me add in: we all should be grateful that such a thing, because in theological terms, Ed, what you're talking about is a charism. It really is. It's a gift. It's an ability given you. And I still don't want to interrupt you because you have a lot more to say on this matter. I just want to add this one thing or say this one thing, and. it's this: that this is a very precise, well-intentioned, nobly-intentioned effort on your part or performance. You're not doing it for self-glorification, and you're not doing it for self-advantage. You primarily you use the word " serve" s e r v e, which is very angelic, by the
@@ -619,7 +619,7 @@ And that is is the essence of channeling. But technical remote viewing is is ess
 Yes.
 
 [01:03:05] Edward A. Dames:  
-An officer to a remote location, there were instances where in navigating that middle plateau, where these people were subject to to to great angst because they ran into other entities, so to speak, on the way. huh. And because and this caused a tremendous amount of grief. We we we actually had two individuals have heart attacks. You and employing these techniques. Not surprising. It's very it was very nonplussing to to.
+An officer to a remote location, there were instances where in navigating that middle plateau, where these people were subject to great angst because they ran into other entities, so to speak, on the way. huh. And because and this caused a tremendous amount of grief. We we we actually had two individuals have heart attacks. You and employing these techniques. Not surprising. It's very it was very nonplussing to to.
 
 [01:03:44] Malachi Martin:  
 I would say
@@ -685,7 +685,7 @@ It's not as much a profile as a as an art, not as much a science as a feeling.
 And and it's art. What what would be a red flag to you for somebody that you wouldn't want to deal with?
 
 [01:07:59] Edward A. Dames:  
-Frenetic behavior is one. That is that is one red flag. The the individual. Another thing that we see if an individual just cannot get away from, for instance, conspiracy theories. They just conspiracy, conspiracy, conspiracy. We we sometimes that is an indication that someone is perhaps a paranoid schizophrenic, and that's the worst case. We would absolutely never want to to touch a paranoid schizophrenic.
+Frenetic behavior is one. That is that is one red flag. The the individual. Another thing that we see if an individual just cannot get away from, for instance, conspiracy theories. They just conspiracy, conspiracy, conspiracy. We we sometimes that is an indication that someone is perhaps a paranoid schizophrenic, and that's the worst case. We would absolutely never want to touch a paranoid schizophrenic.
 
 [01:08:29] Art Bell:  
 Father, with what you've heard about remote viewing, those types of personalities aside, would there be a relatively safe way to do what Ed does?
@@ -1236,7 +1236,7 @@ We have to adapt it for the female body, and this applies to the whole gamut of 
 No, it really, it really is true. If you look at the budgets allocated for study of problems, disproportionately they're allocated to men.
 
 [01:55:14] Malachi Martin:  
-You're right there, and then there's now a big push to to get a study of breast cancer, and but it's mainly women pushing it. It wasn't done by the academic community, so there has been injustice there. And then there's no doubt about it in finance and in industry, and in the armed forces, and in general in public life, women were given second place in that sense. They were considered to be the weaker vessel, and just their proper place was at home, having babies and cooking and taking care of the house and the family. Now, there's nothing wrong with all that. The only thing was that the time came when women were needed in the workforce, and when women felt they should go into the workforce. There's a different force blowing today, and it has also entered into the church. And there's the difficulty. Now, there are some women, just a few, very highly placed in the Vatican as regards decision making, and between you and me and the Holy Spirit, I ask if I want something from John Paul II, and at times I've wanted something for other people. Obviously,
+You're right there, and then there's now a big push to get a study of breast cancer, and but it's mainly women pushing it. It wasn't done by the academic community, so there has been injustice there. And then there's no doubt about it in finance and in industry, and in the armed forces, and in general in public life, women were given second place in that sense. They were considered to be the weaker vessel, and just their proper place was at home, having babies and cooking and taking care of the house and the family. Now, there's nothing wrong with all that. The only thing was that the time came when women were needed in the workforce, and when women felt they should go into the workforce. There's a different force blowing today, and it has also entered into the church. And there's the difficulty. Now, there are some women, just a few, very highly placed in the Vatican as regards decision making, and between you and me and the Holy Spirit, I ask if I want something from John Paul II, and at times I've wanted something for other people. Obviously,
 
 [01:56:22] Art Bell:  
 Yes.
@@ -1272,7 +1272,7 @@ That's a different question completely. I must say, it's a trap into which I've 
 You
 
 [01:57:07] Malachi Martin:  
-Know, it comes down to that, because you ask them why. There was one man to give you an example of the difficulty, and it does illustrate for our listeners. There was one bishop who was very adamant, but he's an Anglican bishop, but a very celibate man and a very good bishop, by the way. He's in Canada, and he finally was blatteringly reduced to saying that no, unless you're male, you can't be a priest, and that determines your ability to become a priest. Of course, which is a dreadful conclusion, because then reduces the whole question of priesthood to to physical things. And there's nothing wrong with the physical things, except one would have thought it was a higher reason that you became
+Know, it comes down to that, because you ask them why. There was one man to give you an example of the difficulty, and it does illustrate for our listeners. There was one bishop who was very adamant, but he's an Anglican bishop, but a very celibate man and a very good bishop, by the way. He's in Canada, and he finally was blatteringly reduced to saying that no, unless you're male, you can't be a priest, and that determines your ability to become a priest. Of course, which is a dreadful conclusion, because then reduces the whole question of priesthood to physical things. And there's nothing wrong with the physical things, except one would have thought it was a higher reason that you became
 
 [01:57:45] Art Bell:  
 Well, what is the higher reason? In other words, why may a woman not be a priest?
@@ -1470,7 +1470,7 @@ Yes.
 Was disapproved by Rome. Is this a sign of what you were talking about?
 
 [02:08:47] Malachi Martin:  
-Well, you see, what happened was that the translators of the new catech of the new version of the Psalms decided to to to be inclusiveist, and therefore they wiped out any his or or her, his his or him, right? That's ridiculous. It goes to extraordinary lengths, and the use of the word man was ruled out.
+Well, you see, what happened was that the translators of the new catech of the new version of the Psalms decided to be inclusiveist, and therefore they wiped out any his or or her, his his or him, right? That's ridiculous. It goes to extraordinary lengths, and the use of the word man was ruled out.
 
 [02:09:10] Caller 1:  
 I
@@ -1749,7 +1749,7 @@ Well, so that's why I'd like to ask you a question about you know choosing a rel
 Yes.
 
 [02:21:21] Caller 4 (Tim):  
-Someone like me, I've never really been able to to do that because there's so many different religions that that claim to be the one way.
+Someone like me, I've never really been able to do that because there's so many different religions that that claim to be the one way.
 
 [02:21:30] Malachi Martin:  
 I know.
@@ -2020,7 +2020,7 @@ Well,
 All right, here we go. Back to Father Martin. A question for you, Father, and then we'll go back to Shone. Is it true, this is a fact, that the greatest collection of astrology manuals are at the Vatican, and why?
 
 [02:29:28] Malachi Martin:  
-Well, it is because the formation of the Vatican Library was started very early on, before most other libraries were begun in Europe and in the world. And the popes were avid collectors, collectors of everything. Number one, and number two, when books on astrology, on astrology, were published in countries in Europe mainly, the local bishops sent copies of them to to to Rome to be vetted.
+Well, it is because the formation of the Vatican Library was started very early on, before most other libraries were begun in Europe and in the world. And the popes were avid collectors, collectors of everything. Number one, and number two, when books on astrology, on astrology, were published in countries in Europe mainly, the local bishops sent copies of them to Rome to be vetted.
 
 [02:29:55] Art Bell:  
 Ah.
@@ -2469,7 +2469,7 @@ The sign of Satan is the serpent.
 Okay.
 
 [02:43:38] Malachi Martin:  
-That's the distinction. But we know, as in exorcisms, there are two very distinct beings. Very distinct beings. In fact, every demon is distinct from every other demon, but it's by their functions. So Lucifer sent his sidekick to to to bring the apple to Eve. Yes, he did. I directed all
+That's the distinction. But we know, as in exorcisms, there are two very distinct beings. Very distinct beings. In fact, every demon is distinct from every other demon, but it's by their functions. So Lucifer sent his sidekick to bring the apple to Eve. Yes, he did. I directed all
 
 [02:43:56] Art Bell:  
 That. First time caller line. You're on the air with Dr. Martin. Hi.

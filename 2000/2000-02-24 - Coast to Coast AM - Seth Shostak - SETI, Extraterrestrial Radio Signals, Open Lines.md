@@ -608,7 +608,7 @@ Is that right?
 So we'll just hope that you know maybe you can do a reset on that end. Maybe your internet provider is currently bleeding out.
 
 [00:48:38] Seth Shostak:  
-I I don't know. We have you know this is done from a series of computers back at the SETI Institute, which is located in California, of course, and unfortunately, it's about 11 o'clock at night there, so I, I don't know what's going to happen. But as you say, it's a good test.
+I don't know. We have you know this is done from a series of computers back at the SETI Institute, which is located in California, of course, and unfortunately, it's about 11 o'clock at night there, so I, I don't know what's going to happen. But as you say, it's a good test.
 
 [00:48:53] Art Bell:  
 So, in other words, we might have destroyed what what's in California. Well, it was great for about 10 minutes. I'll tell you that.
@@ -698,7 +698,7 @@ But it's this telescope has been continually upgraded, and in fact, the dish now
 Yep. Yep. That's almost impossible for me to comprehend. 18 acres. I really want to come to Puerto Rico and see it. I want to stand where Jodie did up there and look down. Is that possible?
 
 [00:52:57] Seth Shostak:  
-Well, you should definitely do that. Actually, I I recommend to anybody who comes to Puerto Rico. Of course, given our experience here with a with the SETI Cam, maybe we shouldn't invite the listeners to do too much here. But the next the next time they they that anybody comes to Puerto Rico, they should take the hour and a half drive that's required to come on up here, they have a wonderful visitor center, and you know it's an impressive thing. But I have to say, Art, curiously enough, when you sit up here in the control room, we have a view of the antenna, but it just doesn't look that impressive when when you're up here. You have to walk down to the edge of the dish, and then you look over this thing. You know, it's 26 football fields in size, more or less, and then you really get some sense of how mammoth this antenna really is.
+Well, you should definitely do that. Actually, I recommend to anybody who comes to Puerto Rico. Of course, given our experience here with a with the SETI Cam, maybe we shouldn't invite the listeners to do too much here. But the next the next time they they that anybody comes to Puerto Rico, they should take the hour and a half drive that's required to come on up here, they have a wonderful visitor center, and you know it's an impressive thing. But I have to say, Art, curiously enough, when you sit up here in the control room, we have a view of the antenna, but it just doesn't look that impressive when when you're up here. You have to walk down to the edge of the dish, and then you look over this thing. You know, it's 26 football fields in size, more or less, and then you really get some sense of how mammoth this antenna really is.
 
 [00:53:44] Art Bell:  
 Can I ask you a sort of a technical question?
@@ -986,7 +986,7 @@ So
 This is one of the many arguments they have in the book.
 
 [01:11:15] Art Bell:  
-Okay, so yeah, there are many arguments. It would be personally for me really sad to start to buy into that argument and imagine that we are all that is. I I don't know why I'd be sad, but I would be very sad if I thought that was true. So you read the book?
+Okay, so yeah, there are many arguments. It would be personally for me really sad to start to buy into that argument and imagine that we are all that is. I don't know why I'd be sad, but I would be very sad if I thought that was true. So you read the book?
 
 [01:11:34] Seth Shostak:  
 I haven't got the book yet. No, we we all everybody at the institute ordered it en masse, I think.
@@ -1157,7 +1157,7 @@ Million watt. and by the way, when you combine that with the gain of this antenn
 Ten trillion watts. Yeah,
 
 [01:25:41] Seth Shostak:  
-It's you know it's a lot of power. I I hope no birds were flying over the telescope when this thing was on because
+It's you know it's a lot of power. I hope no birds were flying over the telescope when this thing was on because
 
 [01:25:48] Art Bell:  
 You'd roast them.
@@ -1685,7 +1685,7 @@ Well, that's true. That may be. But the thing is to see that the problem is only
 Yes.
 
 [01:55:44] Seth Shostak:  
-This may be very naive, of course. I admit it. It may be very naive, but it's hard to tell whether we see any evidence of really, really big astroengineering projects, which is the kind of thing you're talking about, we we tend always to interpret things we see as natural phenomena first, and only when that fails do we consider that it might be something else.
+This may be very naive, of course. I admit it. It may be very naive, but it's hard to tell whether we see any evidence of really, really big astroengineering projects, which is the kind of thing you're talking about, we tend always to interpret things we see as natural phenomena first, and only when that fails do we consider that it might be something else.
 
 [01:56:09] Art Bell:  
 Occam's razor.
@@ -1823,7 +1823,7 @@ Well, okay, since you challenge me to do that, there are two lines of reasoning 
 Okay, fine. So then maybe England, maybe Australia, but not Beijing or Moscow.
 
 [02:06:54] Seth Shostak:  
-Quite right. But suppose we we call up our buddies in Australia. We say, look, we're picking up this signal here, and would you mind turning your instrument in the following direction? We give them a couple of coordinates from the sky and say, look, here's a range of frequencies. We're not going to tell you the exact frequency because we don't want to bias you. We'll just give you a range and see if you find it the same spot we do.
+Quite right. But suppose we call up our buddies in Australia. We say, look, we're picking up this signal here, and would you mind turning your instrument in the following direction? We give them a couple of coordinates from the sky and say, look, here's a range of frequencies. We're not going to tell you the exact frequency because we don't want to bias you. We'll just give you a range and see if you find it the same spot we do.
 
 [02:07:16] Art Bell:  
 Uh huh.
@@ -2225,7 +2225,7 @@ Yes, I can hear you.
 Okay, great. Well, I'm right in the middle of a thunderstorm here, so before I have a Dannion Brinkley experience here, and I'll just say to the gentleman, unless you have ever seen one of those large, black, very quiet, huge things beside you or above you, You will be a believer. You won't know where it's from, but you will definitely believe that it's there, and it's very real.
 
 [02:30:32] Art Bell:  
-All right. Well, listen. I'll back that up. I I have seen what she's talking about, Seth. 150 feet above me, defying gravity, floating, massive, blotting out the stars and the moon. I saw that, Seth, personally. Along with my wife, we both stood stood there and watched the damn thing float right above us. Now, could it be our own? Of course, it could be. But if it is, that means that we have technology that, by your by your definition, couldn't be kept secret. I mean, we would have anti-gravitic technology, and I don't see how we could keep that secret.
+All right. Well, listen. I'll back that up. I have seen what she's talking about, Seth. 150 feet above me, defying gravity, floating, massive, blotting out the stars and the moon. I saw that, Seth, personally. Along with my wife, we both stood stood there and watched the damn thing float right above us. Now, could it be our own? Of course, it could be. But if it is, that means that we have technology that, by your by your definition, couldn't be kept secret. I mean, we would have anti-gravitic technology, and I don't see how we could keep that secret.
 
 [02:31:16] Seth Shostak:  
 Yeah, well, I don't think you'd want to keep it secret. I mean, something like that-you, you, you'd want to let it loose on as many experts as you could, of course.
@@ -2327,7 +2327,7 @@ Sure.
 So, you know, they say it's worth a little bit of money. The government isn't funding this, and so they make donations to the SETI Institute to help us do this experiment.
 
 [02:38:01] Art Bell:  
-Seth, I think it's worth a lot of money, and I I think that if we can talk anybody out there into leaving you their estate, or just sending you ten bucks or whatever it is, I really really really would like to get an address where people could make a donation.
+Seth, I think it's worth a lot of money, and I think that if we can talk anybody out there into leaving you their estate, or just sending you ten bucks or whatever it is, I really really really would like to get an address where people could make a donation.
 
 [02:38:16] Seth Shostak:  
 Well, I would recommend first off, of course, they can go to our website and find out, you know, a lot about us, and also how they can join up with our team SETI group if they want to do that, or if they just want to send a donation. But I'll give you the address. I mean, it's not such a big deal.
@@ -2483,7 +2483,7 @@ Okay. And people with backyard satellite dishes and the ability to build a trans
 That's right.
 
 [02:50:32] Seth Shostak:  
-they would you know I'm sure they would start sending their personal philosophies to these, this, this alien planet, wherever it was. But then what? Well, what would happen is that probably we would start building a very much larger instrument to go back and try and find the message because the message might be very hard to to get with this kind of a setup that we have here because it's going to be a faint signal and that means that you have to sort of average it over long periods of time in order to just see it
+they would you know I'm sure they would start sending their personal philosophies to these, this, this alien planet, wherever it was. But then what? Well, what would happen is that probably we would start building a very much larger instrument to go back and try and find the message because the message might be very hard to get with this kind of a setup that we have here because it's going to be a faint signal and that means that you have to sort of average it over long periods of time in order to just see it
 
 [02:51:02] Art Bell:  
 Right.

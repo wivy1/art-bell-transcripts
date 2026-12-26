@@ -314,31 +314,31 @@ And you know.
 The Japanese tried it. I mean, some of the best have tried it. They can't do it. Yeah. No, we know that. That's true. You said you intrigued me to bend time. Toward what end? Why were they doing that?
 
 [00:41:36] Gordon-Michael Scallion:  
-It was a time. It was a time of a spiritual high. Atlantis was was being destroyed. The last time it was destroyed, it was destroyed because the the plate that supported the last remaining island, and that island would have been perhaps the size of maybe twice the size of and and it was on kind of a shelf, and there was an upheaval in the earth that caused it to be a huge sinkhole.
+It was a time. It was a time of a spiritual high. Atlantis was was being destroyed. The last time it was destroyed, it was destroyed because the plate that supported the last remaining island, and that island would have been perhaps the size of maybe twice the size of and and it was on kind of a shelf, and there was an upheaval in the earth that caused it to be a huge sinkhole.
 
 [00:42:10] Art Bell:  
 They saw this coming.
 
 [00:42:12] Gordon-Michael Scallion:  
-They they knew it was coming. They didn't know when, but they knew it was coming. And migrations had already started going out to other lands. And Spain was one of the areas they went to. The Yucatan was another area they went to. United States was another area they went to. And Egypt was another area. So so migrations, slow migrations, had started. But the people who left were people who wanted to have a different lifestyle. Atlantis had become very corrupt, and there was two two factions there. There was there was those who were following a spiritual path, and the other were following a material world, not too much different than what we find today.
+They knew it was coming. They didn't know when, but they knew it was coming. And migrations had already started going out to other lands. And Spain was one of the areas they went to. The Yucatan was another area they went to. United States was another area they went to. And Egypt was another area. So so migrations, slow migrations, had started. But the people who left were people who wanted to have a different lifestyle. Atlantis had become very corrupt, and there was two two factions there. There was there was those who were following a spiritual path, and the other were following a material world, not too much different than what we find today.
 
 [00:42:56] Art Bell:  
 That's what I was about to say.
 
 [00:42:59] Gordon-Michael Scallion:  
-And so they they wanted to construct a this temple of initiation where individuals could come and through training learn how to develop their what we would call today our higher intuitive skills. The device itself would enable communications with other worlds, not only other physical worlds such as in the Sirius sun system or the Pleiades, but other worlds in the in the Earth, and so an initiate would be one who would who have perfected these seven levels of consciousness. And so there were various schools of training, various temples of training, and then when you were ready, you would go with one of the priests and you would enter into this chamber. And the chamber was not in the king's chamber or the queen's chamber; those were the operating rooms where the controls were, functions and and the and the the ascending and descending passageways and the grand hall. All of those were part of the machinery that was in there. But beneath the Great Pyramid were the control rooms for the operators, and when the machine functioned, and this would function at certain key times, as recorded in the Queen's Chamber. The Queen's Chamber has a has a niche in the wall, which they have not been able to figure out what it's all about. It's a it's a it's carved into the wall, and looks like it was sawed into it. It's one of those enigmas. What was this for? What it was for was to indicate the times when communications was possible. So the machine was charged with a gas, and the gas would would fill these chambers, the instrument and the Grand hall would function and tune itself, and it would then connect somebody down below, underneath the pyramid. And if you were able to achieve the right vibration, right meditative state, you would be able to enter in this time stream. And in the time stream, you would be able to know who you really were, who you were in the past life, glimpses of the future. so that was one mode of this. There were several other modes that it was used for as well. One of those was was what Carl Jung calls the collective consciousness, the universal mind.
+And so they wanted to construct a this temple of initiation where individuals could come and through training learn how to develop their what we would call today our higher intuitive skills. The device itself would enable communications with other worlds, not only other physical worlds such as in the Sirius sun system or the Pleiades, but other worlds in the in the Earth, and so an initiate would be one who would who have perfected these seven levels of consciousness. And so there were various schools of training, various temples of training, and then when you were ready, you would go with one of the priests and you would enter into this chamber. And the chamber was not in the king's chamber or the queen's chamber; those were the operating rooms where the controls were, functions and and the and the ascending and descending passageways and the grand hall. All of those were part of the machinery that was in there. But beneath the Great Pyramid were the control rooms for the operators, and when the machine functioned, and this would function at certain key times, as recorded in the Queen's Chamber. The Queen's Chamber has a has a niche in the wall, which they have not been able to figure out what it's all about. It's a it's a it's carved into the wall, and looks like it was sawed into it. It's one of those enigmas. What was this for? What it was for was to indicate the times when communications was possible. So the machine was charged with a gas, and the gas would would fill these chambers, the instrument and the Grand hall would function and tune itself, and it would then connect somebody down below, underneath the pyramid. And if you were able to achieve the right vibration, right meditative state, you would be able to enter in this time stream. And in the time stream, you would be able to know who you really were, who you were in the past life, glimpses of the future. so that was one mode of this. There were several other modes that it was used for as well. One of those was was what Carl Jung calls the collective consciousness, the universal mind.
 
 [00:45:40] Art Bell:  
 Your impression, though, is that all of this was created by beings, I guess the word is indigenous to Earth without outside help, or was there outside help?
 
 [00:45:51] Gordon-Michael Scallion:  
-The the outside help that came came before the the technology, which was being able to facet crystals in such a fashion, and to focus it in such a fashion, and align it in such a way that it would create incredible amounts of energy. Now that was given to them some thirty five thousand years ago by visitors who came from the Pleiades. So you know this reads like a UFO science fiction novel, but I just pass the information through as I receive it, and and in time eventually will you know will lead to whether there's any fact to this. But many of the things that I receive from those sessions have proven out so far. As more and more discoveries are coming to the surface, we begin to see it. You
+The outside help that came came before the technology, which was being able to facet crystals in such a fashion, and to focus it in such a fashion, and align it in such a way that it would create incredible amounts of energy. Now that was given to them some thirty five thousand years ago by visitors who came from the Pleiades. So you know this reads like a UFO science fiction novel, but I just pass the information through as I receive it, and and in time eventually will you know will lead to whether there's any fact to this. But many of the things that I receive from those sessions have proven out so far. As more and more discoveries are coming to the surface, we begin to see it. You
 
 [00:46:51] Art Bell:  
 Know. So then, are you suggesting, apparently, that what they either have already found and haven't told us about, or will find shortly, will be these control rooms?
 
 [00:47:03] Gordon-Michael Scallion:  
-The the they're not. I don't believe they're into the control rooms yet. I believe where they are, however, is into the the chambers of science and mathematics. and history. I believe they have gained access to those. So in those hallways, those hallways lead to these archives. It's no different than what we're doing right now. We're burying time capsules all over the planet.
+The the they're not. I don't believe they're into the control rooms yet. I believe where they are, however, is into the chambers of science and mathematics. and history. I believe they have gained access to those. So in those hallways, those hallways lead to these archives. It's no different than what we're doing right now. We're burying time capsules all over the planet.
 
 [00:47:30] Art Bell:  
 Yes, we are.
@@ -430,7 +430,7 @@ It is part of it. It's according to the American Red Cross. This is the 1999 was
 They've had a lot of work lately.
 
 [01:03:35] Gordon-Michael Scallion:  
-Well, I mean, look at the you know we've got we've got the the unbelievable floods that just occurred Venezuela. and and we have a count of you know twenty thirty thousand souls, and then if we look back, shortly after the time of the eclipse, we see the Turkey quake and and cyclones, and you know, and then the floods we had in North Carolina, and and even in your state. One of the things that I said last time I was on your show is that we would see water in Nevada, and and so you had you had those conditions in North Carolina. So we're seeing all of this. The and of course if you look if you look at you know what the media would tend to say is that well it was an El Nino and then it was a La Nina.
+Well, I mean, look at the you know we've got we've got the unbelievable floods that just occurred Venezuela. and and we have a count of you know twenty thirty thousand souls, and then if we look back, shortly after the time of the eclipse, we see the Turkey quake and and cyclones, and you know, and then the floods we had in North Carolina, and and even in your state. One of the things that I said last time I was on your show is that we would see water in Nevada, and and so you had you had those conditions in North Carolina. So we're seeing all of this. The and of course if you look if you look at you know what the media would tend to say is that well it was an El Nino and then it was a La Nina.
 
 [01:04:30] Art Bell:  
 I know,
@@ -451,7 +451,7 @@ Really,
 You're seeing it in New England?
 
 [01:04:52] Gordon-Michael Scallion:  
-Yeah, it's not a very big one, but I was listening earlier on two meters, and I can hear that. Everyone familiar with that sound, that Russian white noise sound. Sure. And I said, "Oh, there's an aurora someplace." So we had, you know, somewhere we had something in the solar wind, a flare, something happened. Maybe not a big one. This wasn't a very well-developed one, but the key thing is that the the cause of this, and this ties into the to the pyramids in Egypt as well as well as Earth changes, is the sun. The sun is the crucial instrument for all of this. When we were when I was on your show in February, we were talking about sunspots, and one of the things that I had said on that show was that I read the exact quote from: "This year we will see numbers that might hit three hundred, four hundred, or five hundred, not one hundred and fifty or two hundred as we recently experienced." And as you know, we've been tracking sunspots for 400 years.
+Yeah, it's not a very big one, but I was listening earlier on two meters, and I can hear that. Everyone familiar with that sound, that Russian white noise sound. Sure. And I said, "Oh, there's an aurora someplace." So we had, you know, somewhere we had something in the solar wind, a flare, something happened. Maybe not a big one. This wasn't a very well-developed one, but the key thing is that the cause of this, and this ties into the to the pyramids in Egypt as well as well as Earth changes, is the sun. The sun is the crucial instrument for all of this. When we were when I was on your show in February, we were talking about sunspots, and one of the things that I had said on that show was that I read the exact quote from: "This year we will see numbers that might hit three hundred, four hundred, or five hundred, not one hundred and fifty or two hundred as we recently experienced." And as you know, we've been tracking sunspots for 400 years.
 
 [01:06:02] Art Bell:  
 Yes.
@@ -505,7 +505,7 @@ Which for the past 50 years has been, and when it gets to that point, it's at th
 The star track equivalent of shields down.
 
 [01:09:22] Gordon-Michael Scallion:  
-Yeah, yeah. But in that pyramid, if you look out, that there's a there's an ascending passageway and a descending passageway, and those passageways were used to calibrate, if you will, the the pyramid. It would line up on a specific star, and therefore, once they had an alignment, they could then plot. They can finish building the device, but the first thing they do is they they dig this long passageway into the into the limestone surface, going down hundreds of feet. So it's almost like a telescope, and then they can sight exactly. And then once they have that, they can continue building the structure. But they also knew that by studying a that by studying a fixed star that they can tell if there was going to be a variation in the Earth's orbit. So they could tell very accurately when changes would come about, and so they left that there, And the actual angle of it is very important. Another mystery of the pyramid was why do they build these ascending and descending passageways with the with the same angle? It's a 26 degree angle, and the reason that I believe it is is because it indicates the the offset of the Earth's axis. The Earth currently has a has an axis of 23 and a half degrees, and that varies throughout time. But if it ever reaches 26 degrees, that's the critical point. That's the point when we would see a
+Yeah, yeah. But in that pyramid, if you look out, that there's a there's an ascending passageway and a descending passageway, and those passageways were used to calibrate, if you will, the pyramid. It would line up on a specific star, and therefore, once they had an alignment, they could then plot. They can finish building the device, but the first thing they do is they dig this long passageway into the into the limestone surface, going down hundreds of feet. So it's almost like a telescope, and then they can sight exactly. And then once they have that, they can continue building the structure. But they also knew that by studying a that by studying a fixed star that they can tell if there was going to be a variation in the Earth's orbit. So they could tell very accurately when changes would come about, and so they left that there, And the actual angle of it is very important. Another mystery of the pyramid was why do they build these ascending and descending passageways with the with the same angle? It's a 26 degree angle, and the reason that I believe it is is because it indicates the offset of the Earth's axis. The Earth currently has a has an axis of 23 and a half degrees, and that varies throughout time. But if it ever reaches 26 degrees, that's the critical point. That's the point when we would see a
 
 [01:11:07] Art Bell:  
 Sudden flip.
@@ -634,7 +634,7 @@ Mhm.
 And that's been going on in the last couple of years.
 
 [01:23:06] Gordon-Michael Scallion:  
-Yeah, in my in my map, future map of the world, I said things to look for is that we would have these magnetic shifts of about seven, seven to eight degrees, and there would be a series of three of these things that would occur. What that means is is that should that occur, should we have a major, a significant shift? There's two kinds of shift. One is a magnetic shift where the the pole shifts, and we have lots of scientific evidence that that's occurred hundreds, if not thousands, of times in the past. We know that through core samples that we that they've drilled deep in the earth, studying magnetite, and they can tell the direction of the magnetic field. So we know it has shifted. We have no evidence whatsoever that the Earth itself has has tumbled in space, which would be a geophysical shift where the whole Earth itself kind of shifts over. So, my information is kind of focused on the on the magnetic shifts being being triggered by solar activity. So that's been a constant in my information. What it means is that we would immediately change weather patterns in a matter of hours. Hours.
+Yeah, in my in my map, future map of the world, I said things to look for is that we would have these magnetic shifts of about seven, seven to eight degrees, and there would be a series of three of these things that would occur. What that means is is that should that occur, should we have a major, a significant shift? There's two kinds of shift. One is a magnetic shift where the pole shifts, and we have lots of scientific evidence that that's occurred hundreds, if not thousands, of times in the past. We know that through core samples that we that they've drilled deep in the earth, studying magnetite, and they can tell the direction of the magnetic field. So we know it has shifted. We have no evidence whatsoever that the Earth itself has has tumbled in space, which would be a geophysical shift where the whole Earth itself kind of shifts over. So, my information is kind of focused on the on the magnetic shifts being being triggered by solar activity. So that's been a constant in my information. What it means is that we would immediately change weather patterns in a matter of hours. Hours.
 
 [01:24:23] Gordon-Michael Scallion:  
 We could see a shifting of seasons, for example. It could be that severe.
@@ -649,7 +649,7 @@ Well, it depends on what what scientific group is studying it. There is no conse
 Well, except that it's not all that stable right now. And as you look at the current signs that we know about and can document, what's your feeling with regard to where we are? I mean, here we are moving along with all these signs we all can see. Where are we with respect to the shift?
 
 [01:27:11] Gordon-Michael Scallion:  
-Well, the the window that I that I published in ninety one and wrote about it extensively in my book was that there would be two time periods where we really had to watch out for the triggers. A visionary or a futurist can see can see things very clearly, but to put a date on things becomes very difficult for any intuitive. You have to either have a dream where you actually see a newspaper that gives you a date, or you have to study the signs that you're seeing. You know, is it spring? Is it summer? Is it snow in the ground? Can you see license plates? You know, you have to look for things that give you a clue.
+Well, the window that I that I published in ninety one and wrote about it extensively in my book was that there would be two time periods where we really had to watch out for the triggers. A visionary or a futurist can see can see things very clearly, but to put a date on things becomes very difficult for any intuitive. You have to either have a dream where you actually see a newspaper that gives you a date, or you have to study the signs that you're seeing. You know, is it spring? Is it summer? Is it snow in the ground? Can you see license plates? You know, you have to look for things that give you a clue.
 
 [01:27:56] Art Bell:  
 Sure.
@@ -721,7 +721,7 @@ You know, which is a good thing. I think it's still active, but you know, the th
 I see for 2000. Boy, I hate to say this, but what you're saying now coincides with what a lot of other intuitives have said, particularly particularly about the sun, and about the current weather changes.
 
 [01:33:00] Gordon-Michael Scallion:  
-Yeah, as we get as you get closer to an event, you can get a roomful of intuitives, and and you can talk about it, and they may, you know, unanimously agree on a particular event. And then when you start to look for the date of that event, it can vary from you know months, weeks, years, decades. But as you get closer to an event, it seems like the the psychic strength of the of the event gets stronger, and more people begin to see it. So you know somebody might see something 20 years out, you know a visionary like H. G. Wells or somebody see something, and everybody else says you know you're crazy, and then all of a sudden, as you get closer to that event, other people start getting the same idea. So it's depends on the training of the of the intuitive, of how far off they can see that event.
+Yeah, as we get as you get closer to an event, you can get a roomful of intuitives, and and you can talk about it, and they may, you know, unanimously agree on a particular event. And then when you start to look for the date of that event, it can vary from you know months, weeks, years, decades. But as you get closer to an event, it seems like the psychic strength of the of the event gets stronger, and more people begin to see it. So you know somebody might see something 20 years out, you know a visionary like H. G. Wells or somebody see something, and everybody else says you know you're crazy, and then all of a sudden, as you get closer to that event, other people start getting the same idea. So it's depends on the training of the of the intuitive, of how far off they can see that event.
 
 [01:33:55] Art Bell:  
 Well, that's an interesting possible close in future for us. The next question everybody asks is: So what do I do if I think this scenario is one that will play out? Do I protect myself? Do I go out and say, "Whatever happens, happens"? Take me, Lord, or do I do you leave it to everybody's gut feeling? What do you
@@ -756,7 +756,7 @@ It's done. I'm ready, and yeah, I've done what I can do.
 Right.
 
 [01:36:55] Gordon-Michael Scallion:  
-And then what I do is I make sure I spend my time trying to be centered and listen to those little urges inside that say you know don't do this or do this, and sometimes it just says don't do anything now. That's the hardest part. You know, listening to the fact of do nothing, wait for the next cycle to come along. You know, for your next guidance. So you know, it's the the final clue is that you have to you have to really go deep within, and you have to learn to trust what you're getting. And if you're following that, and you're following your path, whatever you need, financially or healthwise or safety, you know, it'll be it'll be provided.
+And then what I do is I make sure I spend my time trying to be centered and listen to those little urges inside that say you know don't do this or do this, and sometimes it just says don't do anything now. That's the hardest part. You know, listening to the fact of do nothing, wait for the next cycle to come along. You know, for your next guidance. So you know, it's the final clue is that you have to you have to really go deep within, and you have to learn to trust what you're getting. And if you're following that, and you're following your path, whatever you need, financially or healthwise or safety, you know, it'll be it'll be provided.
 
 [01:37:40] Art Bell:  
 Is your guidance about these events becoming more or less urgent than it was, say, a year or two years ago?
@@ -837,13 +837,13 @@ Right, and now they're delivering. I'm on the list for one myself. I expect have
 What are the claims? What does it? What will it do?
 
 [01:50:58] Gordon-Michael Scallion:  
-It's there's several companies. PowerPlug is one of the largest ones. They're in there, and basically, it's large. It's the size of perhaps twice the size of a refrigerator. Currently, and basically, what it will do is it will produce up to 10 kilowatt of power using it's a hydrogen based system. So you know they they put it they they have a container that they load you up with, and you have your own little power plant. Now the the next evolution of this is it will have a heat reclaimer. So not only will it give you power, but it'll also give you heating and cooling.
+It's there's several companies. PowerPlug is one of the largest ones. They're in there, and basically, it's large. It's the size of perhaps twice the size of a refrigerator. Currently, and basically, what it will do is it will produce up to 10 kilowatt of power using it's a hydrogen based system. So you know they they put it they they have a container that they load you up with, and you have your own little power plant. Now the next evolution of this is it will have a heat reclaimer. So not only will it give you power, but it'll also give you heating and cooling.
 
 [01:51:46] Art Bell:  
 Why not? Otherwise, it goes to waste. So
 
 [01:51:49] Gordon-Michael Scallion:  
-By the time you know they roll out the first units, and and they're claiming delivery in 2000. By the time they roll that out, you know engineering is already pretty much along the way for the second evolution, which will be half the size of the unit. So fuel cells and and that technology being transferred to cars. As long as gasoline and as long as oil is cheap, as long as it's cheap, and here in the states, you know it's really cheap. You go to Europe, it's a whole different ballgame. Who
+By the time you know they roll out the first units, and they're claiming delivery in 2000. By the time they roll that out, you know engineering is already pretty much along the way for the second evolution, which will be half the size of the unit. So fuel cells and and that technology being transferred to cars. As long as gasoline and as long as oil is cheap, as long as it's cheap, and here in the states, you know it's really cheap. You go to Europe, it's a whole different ballgame. Who
 
 [01:52:27] Art Bell:  
 All say?
@@ -963,7 +963,7 @@ I see, I see some some major problems. There's a couple of things that are just,
 Did you see-
 
 [02:01:36] Gordon-Michael Scallion:  
-The internet with all of its its wonderfulness? Also, it's like anything; it has both both sides of the coin. And you know, it's very possible that that it contributes somewhat, not exclusively by any means, but it sets up at least the conditions for people to lose sight of things. That the family unit is in trouble has been in trouble. Socially, I see I see the the speed up of the earth driving changes in social behaviors and patterns. Now, we also can look the family unit. We can look to the fact that you know, if we go back to when you and I were growing up, you know, we were playing with ham radio. We had a family. Things were different today. You know, both parents are working. Daycare is part of life. It's very busy. It's very competitive. Everything is running very very fast.
+The internet with all of its its wonderfulness? Also, it's like anything; it has both both sides of the coin. And you know, it's very possible that that it contributes somewhat, not exclusively by any means, but it sets up at least the conditions for people to lose sight of things. That the family unit is in trouble has been in trouble. Socially, I see I see the speed up of the earth driving changes in social behaviors and patterns. Now, we also can look the family unit. We can look to the fact that you know, if we go back to when you and I were growing up, you know, we were playing with ham radio. We had a family. Things were different today. You know, both parents are working. Daycare is part of life. It's very busy. It's very competitive. Everything is running very very fast.
 
 [02:02:38] Art Bell:  
 Everybody's on the internet. Ham radio is dying. As a matter of fact, by the way, they just restructured ham radio. The big announcement from the FCC, and they've reduced the code speed for any class of license down to five words per minute. Gordon, did you know that?
@@ -1014,7 +1014,7 @@ It is true. And last year when I was on, all the stores, the Barnes and Nobles, 
 Want to give out that number?
 
 [02:09:47] Gordon-Michael Scallion:  
-Sure. This is a Monday through Friday, nine to five Eastern. The office will be closed until Monday, and it's six zero three three six three four one six four. And the the royalties from this book goes to charities. My prime one is American Red Cross.
+Sure. This is a Monday through Friday, nine to five Eastern. The office will be closed until Monday, and it's six zero three three six three four one six four. And the royalties from this book goes to charities. My prime one is American Red Cross.
 
 [02:10:09] Art Bell:  
 The American Red Cross. Notes from the Cosmos. Area code six zero three three six three four one six four. Or in bookstores, no doubt across America. All right, to the phones we go. First time caller line, you're on the air with Gordon Michael Scallion. Happy New Year.
@@ -1073,7 +1073,7 @@ It is. It's another sub race of a people, and the changes of the race are due to
 Well, we already have children in Australia who are required to wear headgear when they're outside going to school, whatever, because of the thinning of the ozone. And is that the kind of thing that produces an evolutionary change?
 
 [02:15:08] Gordon-Michael Scallion:  
-That's one of the things that would do it. And if the atmosphere was changed drastically, where we were bringing more solar radiation in, that would do it. I think the thing that I think what happens is that the sun changes, and and therefore the Earth changes, and then the the vibration of the Earth, the resonance of the Earth is actually going to change, I believe, and that's going to modify our DNA. And I think this is what brings about the change.
+That's one of the things that would do it. And if the atmosphere was changed drastically, where we were bringing more solar radiation in, that would do it. I think the thing that I think what happens is that the sun changes, and and therefore the Earth changes, and then the vibration of the Earth, the resonance of the Earth is actually going to change, I believe, and that's going to modify our DNA. And I think this is what brings about the change.
 
 [02:15:36] Art Bell:  
 Yes, that would do it. That would do it. All right, Wildcard Line, you're on the air with Gordon Michael Scallion in New Hampshire. Hello.
@@ -1100,7 +1100,7 @@ I don't think we will go backwards. I think it's a natural process. One of the t
 Yes.
 
 [02:17:01] Gordon-Michael Scallion:  
-And not only you know computers that they can do you know young people can master computers at young ages five six seven you know it's more than that they they have an understanding. There's a lot of prophecies if we look at biblical, Native American, almost any culture talks about this millennium of peace that's coming, which we have just entered, and you will in another hour or two. This period of time is-it's like the Earth gets bathed, if you will, in this spiritual matrix. And what it does is it it floods you with this incredible energy, and then you have a choice: you can take the energy, take it in, and work with it, or you can deny it. And of course, this is true with anything in life. But the vibration of this Earth and the Sun and everything that's going on now is happening so fast. I mean, the changes that I've seen in the speed in the past two years is is is unbelievable, and if I look back ten years, you know, or twenty years, I can just see we're like this freight train that's pulled out of the Clown, Saturday Night Deloitte, RNT. It's in the middle part of the country station, and now we're starting to really roll. What we have to do as once you become aware of something, there's various phases we go through. We can we can go through denial, we can go through anger, you know. Eventually, depending on our path, we we come to acceptance. And there's only one thing that I have found that that we can really do as a society, and that is that we have to be constantly taking some time every day to kind of go inside and ask those questions that are important to us, and trust that there is a greater universe of intelligence. There is a God, and regardless of your race, your belief system, it's this universal force. And the window for communications with this force is opening up wide. And for a thousand years, we're going to have this wide open window, where it is going to be easy for everybody to be a visionary, if we choose to take the time to listen. And that means that we can't one day say, "I'm too busy. I've got to do this." You have to make the time. It doesn't have to be much. I suggest in my courses, I tell my students take seven minutes a day, and in that seven minutes, get a notebook. Write down whatever questions. If your question, Karen, was that, you know, how can I be of service during these times to my family, to friends, to neighbors, and and you do the seven minute exercise, and you do it every day faithfully at the same time, it sets up a window of communications with spiritual forces. Those forces are within you and without you. It's a uniform energy system, and when you start hearing things at first, you'll be amazed, and you write them in your journal. And I find that if people do it for twenty one consecutive days without missing a day or a time, That their intuition levels are off the charts. It's almost scary. I get letters from students saying, you know, I did this and now I'm really nervous, and and that's when you really have to trust. You have to keep it going. If you miss a day in the 21 days, then you need to start all over again from day one.
+And not only you know computers that they can do you know young people can master computers at young ages five six seven you know it's more than that they have an understanding. There's a lot of prophecies if we look at biblical, Native American, almost any culture talks about this millennium of peace that's coming, which we have just entered, and you will in another hour or two. This period of time is-it's like the Earth gets bathed, if you will, in this spiritual matrix. And what it does is it it floods you with this incredible energy, and then you have a choice: you can take the energy, take it in, and work with it, or you can deny it. And of course, this is true with anything in life. But the vibration of this Earth and the Sun and everything that's going on now is happening so fast. I mean, the changes that I've seen in the speed in the past two years is is is unbelievable, and if I look back ten years, you know, or twenty years, I can just see we're like this freight train that's pulled out of the Clown, Saturday Night Deloitte, RNT. It's in the middle part of the country station, and now we're starting to really roll. What we have to do as once you become aware of something, there's various phases we go through. We can we can go through denial, we can go through anger, you know. Eventually, depending on our path, we come to acceptance. And there's only one thing that I have found that that we can really do as a society, and that is that we have to be constantly taking some time every day to kind of go inside and ask those questions that are important to us, and trust that there is a greater universe of intelligence. There is a God, and regardless of your race, your belief system, it's this universal force. And the window for communications with this force is opening up wide. And for a thousand years, we're going to have this wide open window, where it is going to be easy for everybody to be a visionary, if we choose to take the time to listen. And that means that we can't one day say, "I'm too busy. I've got to do this." You have to make the time. It doesn't have to be much. I suggest in my courses, I tell my students take seven minutes a day, and in that seven minutes, get a notebook. Write down whatever questions. If your question, Karen, was that, you know, how can I be of service during these times to my family, to friends, to neighbors, and and you do the seven minute exercise, and you do it every day faithfully at the same time, it sets up a window of communications with spiritual forces. Those forces are within you and without you. It's a uniform energy system, and when you start hearing things at first, you'll be amazed, and you write them in your journal. And I find that if people do it for twenty one consecutive days without missing a day or a time, That their intuition levels are off the charts. It's almost scary. I get letters from students saying, you know, I did this and now I'm really nervous, and and that's when you really have to trust. You have to keep it going. If you miss a day in the 21 days, then you need to start all over again from day one.
 
 [02:20:34] Caller 2 (Karen):  
 Well, I understand what you mean by trust because I do trust that a grand creator does not make mistakes. So everything must be in place, and so I feel like if we can really draw on that, then we will be following the right lead.
@@ -1157,7 +1157,7 @@ Something has tweaked my interest in Queensland near Cooktown. I wondered if you
 One of the very in 1979, one of the first series of visions I got was from space, looking down on the Earth, was Australia. And in fact, for the first probably a month or so, all I saw was the was the South Pole, and and Australia, and so every time my vision would come up, I would write write it down, and then I had a series of dreams that told me why I was seeing New Zealand and Australia, and it was because that in the future, New Zealand in particular, was going to be a major communications hub of the world. It was going to disseminate information of a of a spiritual nature, not religious nature, and that areas such as Queensland were going to be come almost like sacred spaces, places.
 
 [02:23:01] Caller 3 (John):  
-So there's speaking of sacred spaces, that's the reason why I called you. My name is John, by the way. There is an an enigmatic pile in Queenstown called Black Mountain. It's a pile of boulders, a thousand feet high and several miles long, which has strange significance to the aborigines there. There's no way to account for a half billion ton pile of boulders, and I just wanted to know if you had heard anything about that, or if that affected you perhaps the same way as the Great Pyramid of Giza might
+So there's speaking of sacred spaces, that's the reason why I called you. My name is John, by the way. There is an enigmatic pile in Queenstown called Black Mountain. It's a pile of boulders, a thousand feet high and several miles long, which has strange significance to the aborigines there. There's no way to account for a half billion ton pile of boulders, and I just wanted to know if you had heard anything about that, or if that affected you perhaps the same way as the Great Pyramid of Giza might
 
 [02:23:31] Gordon-Michael Scallion:  
 Have. Ah, Ears Rock did. Ears Rock, the Red Rock, had a great effect on me. The pile that you're speaking of, I did have a whole series of visions about that part of the world, and what I saw was this great deluge that took and took and moved huge boulders and stones and just packed it into canyons and then and then and if it was like open plains, it would just dump it wherever the water would end. And I'm quite certain that what you're talking about is that area.
@@ -1169,10 +1169,10 @@ Because, well, given its proximity to the coast of Australia, it's only about 50
 I believe so. All right. Thank you very much.
 
 [02:24:27] Art Bell:  
-Okay, Cola. Thank you. We don't have a whole lot of time left, Gordon. We could take calls for a million years here, or at least another a thousand. But let me do it one more time. Your book is Notes from the Cosmos, and it's available in bookstores. We we think nationwide, certainly `Amazon.com` and you may make a phone call and get a copy on the way. It's area code six zero three three six three four one six four. And with that, is there anything else you'd like to tell everybody? I mean, it is a fairly momentous. The new millennium is about to crash over the the Midwest time zone in a few moments. Anything you want to tell everybody?
+Okay, Cola. Thank you. We don't have a whole lot of time left, Gordon. We could take calls for a million years here, or at least another a thousand. But let me do it one more time. Your book is Notes from the Cosmos, and it's available in bookstores. We think nationwide, certainly `Amazon.com` and you may make a phone call and get a copy on the way. It's area code six zero three three six three four one six four. And with that, is there anything else you'd like to tell everybody? I mean, it is a fairly momentous. The new millennium is about to crash over the the Midwest time zone in a few moments. Anything you want to tell everybody?
 
 [02:25:11] Gordon-Michael Scallion:  
-I'm very, you know, especially tonight watching CNN go through the different time zones and seeing that you know for these moments there's kind of an international unity, you know, that that goes beyond politics and religion. It's a universal celebration, and so I'm very hopeful about things that I'm seeing. I do know that we are going to make great spiritual strides in the next year. Amazingly so, and it does not mean that everything will stop because it's the end of the cycles that we're going to see challenges and difficulties, but the the potential for personal growth will be greater than it's ever been in our lifetime.
+I'm very, you know, especially tonight watching CNN go through the different time zones and seeing that you know for these moments there's kind of an international unity, you know, that that goes beyond politics and religion. It's a universal celebration, and so I'm very hopeful about things that I'm seeing. I do know that we are going to make great spiritual strides in the next year. Amazingly so, and it does not mean that everything will stop because it's the end of the cycles that we're going to see challenges and difficulties, but the potential for personal growth will be greater than it's ever been in our lifetime.
 
 [02:25:58] Art Bell:  
 So in other words, there is more than just a date change.
@@ -1649,7 +1649,7 @@ If you go to our website, Enterprise Mission, or you go through Arts, you know, 
 It was really awesome.
 
 [03:02:33] Richard C. Hoagland:  
-I mean, I've got video. They've been doing kind of tests the last couple of days, and the Fox had some really good close-ups. And these things are spinning their little hearts out. And of course, the whole thing is called the Seven Rays Star of Hope. Well, as we say in the web piece, which if you go to it, it's the you know official hyperdimensional New Year New Post we have up there at the top. There's no doubt in anybody's mind. There can be no doubt that whoever planned these ceremonies is totally plugged in to this whole idea of the hyperdimensional tetrahedral, you know, Sirius celebration. Because the star was meant to represent the star Sirius. And if you look at the tarot, you know anybody who's a tarot expert out there in the audience, go to a go to a pack of tarot cards, and you will see that there is a tarot deck, which has the star as a seven-rayed star of hope, and it's called Thoth, T H O T H, which was the you know Egyptian god of wisdom and writing and academics and knowledge and all that, supposed to have built and constructed the Great Pyramid as part of the Egyptian mythos. So, even though we didn't have the the crowning of the Great Pyramid with the the capstone, you know, of Zahi's skull capstone.
+I mean, I've got video. They've been doing kind of tests the last couple of days, and the Fox had some really good close-ups. And these things are spinning their little hearts out. And of course, the whole thing is called the Seven Rays Star of Hope. Well, as we say in the web piece, which if you go to it, it's the you know official hyperdimensional New Year New Post we have up there at the top. There's no doubt in anybody's mind. There can be no doubt that whoever planned these ceremonies is totally plugged in to this whole idea of the hyperdimensional tetrahedral, you know, Sirius celebration. Because the star was meant to represent the star Sirius. And if you look at the tarot, you know anybody who's a tarot expert out there in the audience, go to a go to a pack of tarot cards, and you will see that there is a tarot deck, which has the star as a seven-rayed star of hope, and it's called Thoth, T H O T H, which was the you know Egyptian god of wisdom and writing and academics and knowledge and all that, supposed to have built and constructed the Great Pyramid as part of the Egyptian mythos. So, even though we didn't have the crowning of the Great Pyramid with the capstone, you know, of Zahi's skull capstone.
 
 [03:03:57] Art Bell:  
 You know, earlier tonight, Richard, I heard an explanation about why they wouldn't let him do that, and they said, and I don't believe that they were afraid they would damage the pyramid.
@@ -1999,7 +1999,7 @@ Well, just how everything is going right now, man. Just look at it. China, us gi
 All this,
 
 [03:24:02] Art Bell:  
-Man. Well, the Panama Canal, wrenching as it was to give it up, it went smoothly. China is going to have some sort of contract to run it. I don't much like that. I'm a little concerned about Mr. Yeltsin, you know, chucking it in right at the the millennium. So, all right, I'll put you down. That's clear. World War Three. On the international line, you're on the air. Hello.
+Man. Well, the Panama Canal, wrenching as it was to give it up, it went smoothly. China is going to have some sort of contract to run it. I don't much like that. I'm a little concerned about Mr. Yeltsin, you know, chucking it in right at the millennium. So, all right, I'll put you down. That's clear. World War Three. On the international line, you're on the air. Hello.
 
 [03:24:26] Caller 10:  
 Hello, Art.
@@ -2212,7 +2212,7 @@ Yes, this is Art. Where are you calling from?
 I'm calling from Melbourne, Australia.
 
 [03:29:30] Art Bell:  
-Melbourne, Australia. Well, well, well, well. The the new millennium has been in place down in Melbourne for quite a while now.
+Melbourne, Australia. Well, well, well, well. The new millennium has been in place down in Melbourne for quite a while now.
 
 [03:29:40] Caller 13:  
 It is quarter past six in the evening.
@@ -2296,7 +2296,7 @@ No, no, no. But the power has come back on, so they fixed whatever it...
 Whatever whatever it was. They either worked around it or whatever. I wonder how many other areas of the country had sort of failures like that.
 
 [03:31:54] Caller 14 (Mitch):  
-I don't know, but they they got it back on. It was on for about an hour, then it went off for a couple minutes, and then they got it back on again.
+I don't know, but they got it back on. It was on for about an hour, then it went off for a couple minutes, and then they got it back on again.
 
 [03:32:03] Art Bell:  
 Huh.
@@ -2871,7 +2871,7 @@ Just after, just after midnight.
 Sometime. Have the local authorities said it is not
 
 [03:58:07] Caller 21 (Dave):  
-I, I haven't heard. I'm, I'm just checking on the the local news here, see if I can see anything.
+I, I haven't heard. I'm, I'm just checking on the local news here, see if I can see anything.
 
 [03:58:14] Art Bell:  
 We'll see if they say it is not Y2K related.
@@ -2880,13 +2880,13 @@ We'll see if they say it is not Y2K related.
 Yeah.
 
 [03:58:19] Art Bell:  
-That seems to be the the general comment tonight on most of the outages so far.
+That seems to be the general comment tonight on most of the outages so far.
 
 [03:58:23] Caller 21 (Dave):  
 Okay.
 
 [03:58:24] Art Bell:  
-All right. Thank you very much for the call. Well, that would be a Woodstock, Ontario. Oh, we just had a pretty good glitch here too. That's interesting. Well, it may be that the the grid is doing a little adjusting and so forth. Wildcard line, you are on the air.
+All right. Thank you very much for the call. Well, that would be a Woodstock, Ontario. Oh, we just had a pretty good glitch here too. That's interesting. Well, it may be that the grid is doing a little adjusting and so forth. Wildcard line, you are on the air.
 
 [03:58:46] Caller 22 (Todd):  
 Hello.
@@ -2943,7 +2943,7 @@ Oh, no, no. We we we love truck drivers. I live I live out here in the middle of
 Well, I mean, there's, you know, just like there's a few bad truck drivers. There's, you know, you only hear the words of the ones that are...
 
 [04:00:03] Art Bell:  
-The only bad truck drivers are the truck drivers that, when there's only two lanes, there's two trucks and they they go side by side. Those are bad truck drivers. With about a million cars behind them, and I know that they're talking on the CB, going. You've never done that, have you?
+The only bad truck drivers are the truck drivers that, when there's only two lanes, there's two trucks and they go side by side. Those are bad truck drivers. With about a million cars behind them, and I know that they're talking on the CB, going. You've never done that, have you?
 
 [04:00:23] Caller 22 (Todd):  
 Ah. Yeah. I can't really tell you if I have or not.
@@ -3234,7 +3234,7 @@ Well, I would say he's going to make about ninety six to ninety eight to next ye
 In Other words, you agree with what you Heard?
 
 [04:14:26] Caller 25 (Doug):  
-Yes, sir. We've been listening to you since the the minute you came on. We do. My wife and I listen to you every night.
+Yes, sir. We've been listening to you since the minute you came on. We do. My wife and I listen to you every night.
 
 [04:14:32] Art Bell:  
 This is going to Be my first eight hour programs. I used to do six hour programs as a matter of course for about 10 years.
@@ -4479,7 +4479,7 @@ Okay, thank you for the report, sir.
 All right, thank you.
 
 [04:44:57] Art Bell:  
-Take care. You know, of all the the major cities that have gone by without a problem, to have a problem like that in Anchorage is amazing to me. Because Anchorage is a pretty, well, of course it's changed since I was there, but it's generally a pretty closed community. Now, what do I mean by closed? Well, not really closed, but I mean close, a close community, or at least it was. Now, I guess Anchorage is now really a big city, and so I guess you can expect it like anywhere else. But I'm sorry to hear that. West of the Rockies, you're on the air.
+Take care. You know, of all the major cities that have gone by without a problem, to have a problem like that in Anchorage is amazing to me. Because Anchorage is a pretty, well, of course it's changed since I was there, but it's generally a pretty closed community. Now, what do I mean by closed? Well, not really closed, but I mean close, a close community, or at least it was. Now, I guess Anchorage is now really a big city, and so I guess you can expect it like anywhere else. But I'm sorry to hear that. West of the Rockies, you're on the air.
 
 [04:45:34] Caller 38:  
 Hello, Art.
@@ -5832,7 +5832,7 @@ As as to you living in the desert, she assumed that you had like dunebuggies and
 She laughed. She she quite frankly laughed a lot about the fact that you were going to send this Daryl guy from the TV station home. That's what she was telling all her friends. She says he could kick a toolbox clear across the floor, and he was going to send this guy home.
 
 [05:53:10] Art Bell:  
-And all right, sir, I've got a scoot. As a matter of fact, I didn't do a break, and I either catch up here, or they they send somebody to get me. So let me take care of it.
+And all right, sir, I've got a scoot. As a matter of fact, I didn't do a break, and I either catch up here, or they send somebody to get me. So let me take care of it.
 
 [05:55:31] Art Bell:  
 You know that reminds me. We just had a commercial by Larry King, the first one I've ever had. I was on Larry's show, and he promised me he would come on my program. A promise he has not kept yet. So any of you with connections to Larry King, email him, write him, remind him he promised to come on my program, and he's been back trying to get me back on his program again. And I sent a message back to the producer, now a new person, and said Larry promised to come on mine. So if you have any sway with Larry, remind him he promised to come on my program, and I promised to play this record. So here it is. Couldn't let the night go without it. I'm Art Bell.
@@ -5883,7 +5883,7 @@ A couple of different things. First, I'd like to convey a hope for the new mille
 Oh, I think the people of the U.S. have long now realized that. Or at least, I don't know about necessity. I'm not sure that's the right word. I well, maybe it is. Maybe it is necessary to revisit the whole question of marijuana. The trouble is, we came up with a president who, had that stupid remark that he made that blew any chance. Of I thought the first Democrat that came along would legalize marijuana, and then Clinton comes along says, "Oh, didn't inhale." Yeah,
 
 [06:00:58] Caller 51 (Chris):  
-Yeah, I see where you're coming from. Just from a a medicinal standpoint, I believe that marijuana should should at least be legalized from that point of view. Well, of course, there have been ballots, ballot initiatives, as you know. Sure.
+Yeah, I see where you're coming from. Just from a medicinal standpoint, I believe that marijuana should should at least be legalized from that point of view. Well, of course, there have been ballots, ballot initiatives, as you know. Sure.
 
 [06:01:17] Art Bell:  
 And there probably is going to be more of that. I mean, eventually it's going to move that way.
@@ -5922,7 +5922,7 @@ Of people consider that to be a big benefit. I mean, you do if you need a liver,
 Sure,
 
 [06:02:21] Art Bell:  
-Sure. But the clone is its own individual person, even though it's identical. It will have, because of environmental considerations and everything else, it'll be a a human being.
+Sure. But the clone is its own individual person, even though it's identical. It will have, because of environmental considerations and everything else, it'll be a human being.
 
 [06:02:39] Caller 51 (Chris):  
 True.
@@ -6003,7 +6003,7 @@ Well, Ramona might certainly do something like that, but when it comes to me and
 Well, so would I if I didn't have my.
 
 [06:05:58] Art Bell:  
-Well, that's an an interesting prediction. It's number seventy-five, by the way.
+Well, that's an interesting prediction. It's number seventy-five, by the way.
 
 [06:06:02] Caller 53 (Barney):  
 Oh, thank you. All right.
@@ -6357,7 +6357,7 @@ Well, thank you, Art, and it's great it's great talking to you, and keep it up.
 Well, listen, tell everybody from the middle of nowhere. Good night, because
 
 [06:18:01] Caller 59 (Ron):  
-The show. Well, you know we we were going to have a big New Year's party tonight, but everybody had to cancel because it was too cold for the snow machines and the dog sleds tonight. So, that's true. We were going to have a log cabin party about 15 miles from here, and my friends Bill and Cheryl canceled out.
+The show. Well, you know we were going to have a big New Year's party tonight, but everybody had to cancel because it was too cold for the snow machines and the dog sleds tonight. So, that's true. We were going to have a log cabin party about 15 miles from here, and my friends Bill and Cheryl canceled out.
 
 [06:18:16] Art Bell:  
 Well, tell them good night.

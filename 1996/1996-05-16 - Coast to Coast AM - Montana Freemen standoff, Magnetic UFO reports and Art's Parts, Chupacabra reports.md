@@ -64,7 +64,7 @@ No,
 The federal
 
 [00:23:47] Caller 1 (Harold):  
-Government is threatening the gunfire there, and they're threatening to to arrest
+Government is threatening the gunfire there, and they're threatening to arrest
 
 [00:23:51] Art Bell:  
 Them. All right, all right, all right. Look, if federal officers
@@ -784,7 +784,7 @@ I have absolutely no problem with that. But it is my understanding that their te
 Well, I've seen them on TV meeting this afternoon. Now somebody should could sure hand them a telephone and let them talk to you.
 
 [01:03:53] Art Bell:  
-All right. Well, look, I'm open to it. Yeah, look, I'm open to it. Now, let me see. How can I do this? You know me. I'll interview anybody. Sure, I'd inter. Of course, I'd interview them. And I would interview the FBI as well, or the BATF, or any of the officers that are on watch out there, or anybody from Justice, the Justice Department, or anybody else. I guess I'm just asking. I asked her why should they have more of a right than she would have or I would have to a forum to be heard or to have some point of law that I would like ruled on, ruled on before I give up and put my gun down and don't kill. Why should they have more of a right? Her answer was basically yes. It's time for an armed revolution. That's why, because our constitutional rights are gone. And she's correct. I I don't agree with her. Eroded, yes. Every time the government faces a greater threat: drugs, crime, juvenile crime, senseless murder, gang warfare. In order to do something about it, it's going to compress your rights under the Constitution, or somebody's rights. That's true statement. So, I don't think it's time to pick up guns and change our form of government because it is not our form of government that is the problem, and that's where everybody's going wrong. It is us. We are the problem, and if our constitutional rights are evaporating and being compressed. we're the ones doing it. Don't you get it? A lot of people don't get it. To a lot of people, it is them, the government, taking the rights from us. Well, no, it isn't either. No, damn it, it is not. I'm not saying they might not take advantage and go farther than they ought in some cases, but basically, most of what's occurring is a response to what we are doing. A hundred thousand more police on on the streets. Why? Well, because we've got a lot of indiscriminate crime going on out there. That's why. A war on drugs. Why? Because it's destroying America. That's why. Now, in fighting that war, certain liberties are taken. Both meanings apply. Certain liberties are taken, and this will continue to be the case as we become greater in population, as we continue to centralize that population, as that population continues to misbehave and break the law. It will be tougher on everybody. East of the Rockies, you're on the air. Hi.
+All right. Well, look, I'm open to it. Yeah, look, I'm open to it. Now, let me see. How can I do this? You know me. I'll interview anybody. Sure, I'd inter. Of course, I'd interview them. And I would interview the FBI as well, or the BATF, or any of the officers that are on watch out there, or anybody from Justice, the Justice Department, or anybody else. I guess I'm just asking. I asked her why should they have more of a right than she would have or I would have to a forum to be heard or to have some point of law that I would like ruled on, ruled on before I give up and put my gun down and don't kill. Why should they have more of a right? Her answer was basically yes. It's time for an armed revolution. That's why, because our constitutional rights are gone. And she's correct. I I don't agree with her. Eroded, yes. Every time the government faces a greater threat: drugs, crime, juvenile crime, senseless murder, gang warfare. In order to do something about it, it's going to compress your rights under the Constitution, or somebody's rights. That's true statement. So, I don't think it's time to pick up guns and change our form of government because it is not our form of government that is the problem, and that's where everybody's going wrong. It is us. We are the problem, and if our constitutional rights are evaporating and being compressed. we're the ones doing it. Don't you get it? A lot of people don't get it. To a lot of people, it is them, the government, taking the rights from us. Well, no, it isn't either. No, damn it, it is not. I'm not saying they might not take advantage and go farther than they ought in some cases, but basically, most of what's occurring is a response to what we are doing. A hundred thousand more police on the streets. Why? Well, because we've got a lot of indiscriminate crime going on out there. That's why. A war on drugs. Why? Because it's destroying America. That's why. Now, in fighting that war, certain liberties are taken. Both meanings apply. Certain liberties are taken, and this will continue to be the case as we become greater in population, as we continue to centralize that population, as that population continues to misbehave and break the law. It will be tougher on everybody. East of the Rockies, you're on the air. Hi.
 
 [01:07:19] Caller 14:  
 Yes.
@@ -838,7 +838,7 @@ How do I talk to them? I would love to. Sure.
 Yeah. but you know, might give me your call numbers or whatever, and see if you hear from him.
 
 [01:08:19] Art Bell:  
-All right, thank you. Look, I well understand we are heard there, at the compound. I understand the FBI, BATF, all listen. We're all across Montana. We hit Montana from a million different directions. Believe me. Now, if anybody can help, here is one thing that you could do. You can fax me if you have an idea of how I can get hold of them. You can fax me. I'll give my fax number on the air right now. It is area code 702-727-8499. While I try and think of another way to get this done, that is one way. If you have a phone number, or if you have a contact, somebody you can put me in contact with them. Sure, I'll publicize it. I would like to hear what they think their points of law are. I would like to hear whether, in fact, this is even true, that they want the State Department to rule on this or that. I don't know. I've got this from what seems to be a reliable fax source, but who knows? So yes, you know me. I'm open to it. Based on what I know so far, I don't at all agree with what these so-called freemen have done, but I have an open mind and I have an open microphone, and I am of course willing to do anything I can to prevent or forestall violence. And if getting their points on the air would do that, I'd be more than happy to to air it. Of course. So I think an initial way to begin is by facts. If you have a way of my contacting these folks, or they want to contact me, I would presume they could call out on cellular or get a message out by ham radio or some other method and get somebody to fax me with a way to contact them, and sure, I'll put them on the air. You bet.
+All right, thank you. Look, I well understand we are heard there, at the compound. I understand the FBI, BATF, all listen. We're all across Montana. We hit Montana from a million different directions. Believe me. Now, if anybody can help, here is one thing that you could do. You can fax me if you have an idea of how I can get hold of them. You can fax me. I'll give my fax number on the air right now. It is area code 702-727-8499. While I try and think of another way to get this done, that is one way. If you have a phone number, or if you have a contact, somebody you can put me in contact with them. Sure, I'll publicize it. I would like to hear what they think their points of law are. I would like to hear whether, in fact, this is even true, that they want the State Department to rule on this or that. I don't know. I've got this from what seems to be a reliable fax source, but who knows? So yes, you know me. I'm open to it. Based on what I know so far, I don't at all agree with what these so-called freemen have done, but I have an open mind and I have an open microphone, and I am of course willing to do anything I can to prevent or forestall violence. And if getting their points on the air would do that, I'd be more than happy to air it. Of course. So I think an initial way to begin is by facts. If you have a way of my contacting these folks, or they want to contact me, I would presume they could call out on cellular or get a message out by ham radio or some other method and get somebody to fax me with a way to contact them, and sure, I'll put them on the air. You bet.
 
 [01:10:27] Art Bell:  
 All right, back now to the lines and all of you west of the Rockies. You're on the air. Good morning.
@@ -892,7 +892,7 @@ Hi, Art. Nonpartisan Tim in San Diego here.
 Hi, Jim. How are you?
 
 [01:12:38] Caller 16 (Tim):  
-Pretty good. I've said it before. I'll say it again. I think it's everybody's personal decision when the government has gone too far and it's time to take it back. We were given the right to do that. Thomas Jefferson wrote that, you know, when a government-I don't know the exact word-but when when a government no longer represents the people, when it becomes a tyranny, we have the right to to overthrow it. And of course, not everybody is going to agree at the same time when that that point has been reached.
+Pretty good. I've said it before. I'll say it again. I think it's everybody's personal decision when the government has gone too far and it's time to take it back. We were given the right to do that. Thomas Jefferson wrote that, you know, when a government-I don't know the exact word-but when when a government no longer represents the people, when it becomes a tyranny, we have the right to overthrow it. And of course, not everybody is going to agree at the same time when that that point has been reached.
 
 [01:13:15] Art Bell:  
 And you think that point has been reached?
@@ -907,7 +907,7 @@ You don't.
 But I do believe that the freemen have, you know, they nobody can sit here and tell them that that point hasn't been reached. If they feel that it has, then they're going to take the appropriate action.
 
 [01:13:34] Art Bell:  
-Well, if a lot of people felt that point had been reached, then I would think the militias, which consider themselves, I'm sure, the point guys in in the watchfulness over the government, would have been rushing in, and they're not.
+Well, if a lot of people felt that point had been reached, then I would think the militias, which consider themselves, I'm sure, the point guys in the watchfulness over the government, would have been rushing in, and they're not.
 
 [01:13:48] Caller 16 (Tim):  
 Well, it's not it's not for them to decide when the point has been reached. It's for each. I believe it's for each individual person has to decide for himself.
@@ -922,7 +922,7 @@ Right, you're right, and and because they haven't, that shows you that most most
 And if they haven't, we're behind them. I'm sure in making that decision. So if if the militia has not made that decision, then what should be done? Should these men then be brought to just justice as you would be or I would be?
 
 [01:14:35] Caller 16 (Tim):  
-Yeah, I think they should, and I think they will be. And as far as what gives them the right to have their say before they are brought to justice, I think if you look at it from their point of view, they're about to be railroaded. Now, I don't believe they are. You don't. We both. I think we both agree that they should be in jail, or at least be in court in front of a jury. But from their point of view, they're about to get railroaded. So they want to get they want to make public whatever it is they want to say before they are, you know, shelved, put away. And I think that's what gives them the right to to take their stand and have their say before they before they are put away.
+Yeah, I think they should, and I think they will be. And as far as what gives them the right to have their say before they are brought to justice, I think if you look at it from their point of view, they're about to be railroaded. Now, I don't believe they are. You don't. We both. I think we both agree that they should be in jail, or at least be in court in front of a jury. But from their point of view, they're about to get railroaded. So they want to get they want to make public whatever it is they want to say before they are, you know, shelved, put away. And I think that's what gives them the right to take their stand and have their say before they before they are put away.
 
 [01:15:24] Art Bell:  
 Well, well, all right. Then, what do you, what do you have to say about this? That then other people, groups, or individuals, at the point of a gun or the threat of a bomb or whatever it is, will demand their various little demands before they are taken in front of a court for judgment. You think that's okay? That that would begin to happen generally?
@@ -996,7 +996,7 @@ And maybe somebody can call you with more information than I do, but this is jus
 That's the United Unified Product Code, or whatever it is.
 
 [01:25:03] Caller 17 (Thad):  
-Exactly. And I remember hearing this actually in high school, which wasn't too long ago for me. On on those UPC symbols, the if you look on the right, far right side, and the far left side, and in the center, there's two lines on each side. So there's two lines on the right, two lines in the center, and two lines on the left.
+Exactly. And I remember hearing this actually in high school, which wasn't too long ago for me. On those UPC symbols, the if you look on the right, far right side, and the far left side, and in the center, there's two lines on each side. So there's two lines on the right, two lines in the center, and two lines on the left.
 
 [01:25:29] Art Bell:  
 Mm-hmm.
@@ -2114,7 +2114,7 @@ And we keep coming back until we learn all our lessons. And evidently there was 
 kind of like kind of like flunking in school.
 
 [02:31:32] Caller 38 (Sierra):  
-What that or almost like a computer glitch? I don't know. I don't know. But I just remember I was really sad at having to go, and then my next memory was being in my mother's womb before I was born, and I remember the safeness, the security. Like the other lady that briefly spoke about the light. It was a pinkish color. I don't remember hearing anything when I when I was there in the womb, but but I remember the delivery. I remember the bright lights. I even remember them wheeling me out beside my mother in the hospital in in the particular room because I'm 47 now, so it's quite a few years ago. But I can tell you what the bed was like. In fact, I me and my mother went back about five years ago. My mother and I, I should say, and we went to the hospital where I was born. And I knew exactly, exactly the room we were in, the room number, and this isn't anything my mother discussed with me. It's
+What that or almost like a computer glitch? I don't know. I don't know. But I just remember I was really sad at having to go, and then my next memory was being in my mother's womb before I was born, and I remember the safeness, the security. Like the other lady that briefly spoke about the light. It was a pinkish color. I don't remember hearing anything when I when I was there in the womb, but but I remember the delivery. I remember the bright lights. I even remember them wheeling me out beside my mother in the hospital in the particular room because I'm 47 now, so it's quite a few years ago. But I can tell you what the bed was like. In fact, I me and my mother went back about five years ago. My mother and I, I should say, and we went to the hospital where I was born. And I knew exactly, exactly the room we were in, the room number, and this isn't anything my mother discussed with me. It's
 
 [02:32:37] Art Bell:  
 Amazing.
@@ -2123,7 +2123,7 @@ Amazing.
 and it's just something I've lived with since I was just a toddler and was able to reason and think.
 
 [02:32:44] Art Bell:  
-That I would, I would think, I would think such knowledge. Thank you. Would shape your entire life if you had memories of yourself prior to conception. Can you imagine how that would shape your whole view of life and your time on Earth? That's a remarkable story. I don't know what to say about that. Can any of the rest of you actually remember a time prior to birth, prior to conception? Yikes! In in a soul hotel with windows, a rounded top, beautiful lights below, sort of a pre-soul place. No, not a pre-soul place. That is a soul pre-birth place, pre-conception location, waiting room, whatever. We'll be back.
+That I would, I would think, I would think such knowledge. Thank you. Would shape your entire life if you had memories of yourself prior to conception. Can you imagine how that would shape your whole view of life and your time on Earth? That's a remarkable story. I don't know what to say about that. Can any of the rest of you actually remember a time prior to birth, prior to conception? Yikes! In a soul hotel with windows, a rounded top, beautiful lights below, sort of a pre-soul place. No, not a pre-soul place. That is a soul pre-birth place, pre-conception location, waiting room, whatever. We'll be back.
 
 [02:34:10] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
@@ -2294,7 +2294,7 @@ Big deal. If they're in the right, if they are truly Abiding by the law, if they
 Mm-hmm.
 
 [02:43:05] Caller 40 (Matt):  
-Give themselves up to the law of the land. Go to court and prove themselves right. Prove that they're doing nothing wrong. Do you think it's possible? Just by the fact that they are refusing to to come to talk to the FBI, to talk to ATF, to talk to every government agency that is there, it's admitting guilt. It's the same thing as OJ Simpson saying, "Oh, I'm innocent," but yet going down I five at forty five miles an hour, with a fake beard and mustache, with a forty-five pointed to his head, going, "Please don't, please don't arrest me." He was guilty. These people are guilty. If they're truly innocent, then let them come out and prove that they're innocent.
+Give themselves up to the law of the land. Go to court and prove themselves right. Prove that they're doing nothing wrong. Do you think it's possible? Just by the fact that they are refusing to come to talk to the FBI, to talk to ATF, to talk to every government agency that is there, it's admitting guilt. It's the same thing as OJ Simpson saying, "Oh, I'm innocent," but yet going down I five at forty five miles an hour, with a fake beard and mustache, with a forty-five pointed to his head, going, "Please don't, please don't arrest me." He was guilty. These people are guilty. If they're truly innocent, then let them come out and prove that they're innocent.
 
 [02:43:48] Caller 39 (Kevin):  
 Okay, so I'm really glad you brought up OJ. Do you think that the other probably hundreds of poor black and white people that do what OJ do every year would be acquitted, or would have been found guilty?
@@ -2387,7 +2387,7 @@ Well, they are a bunch of bad guys.
 How do you know that?
 
 [02:48:43] Caller 40 (Matt):  
-Just look at their actions. I mean, I you know I will I'll grant you, it's one thing to believe in in the right to bear arms, it's one thing to believe against gun control, but when you take such actions as to go to the extreme, you know, if these guys really were innocent, they wouldn't have been unwilling to talk to anybody. They wouldn't have been so unwilling to to make contact with representatives of the United States government for 54 days. Now would they?
+Just look at their actions. I mean, I you know I will I'll grant you, it's one thing to believe in the right to bear arms, it's one thing to believe against gun control, but when you take such actions as to go to the extreme, you know, if these guys really were innocent, they wouldn't have been unwilling to talk to anybody. They wouldn't have been so unwilling to make contact with representatives of the United States government for 54 days. Now would they?
 
 [02:49:18] Caller 39 (Kevin):  
 How do you know they didn't want to make contact?
@@ -2605,7 +2605,7 @@ I don't know how in the world I'd get that, but it's a it's a pretty interesting
 It is indeed.
 
 [03:09:20] Caller 44 (Joe):  
-And I wanted to say one other thing. I was listening to to Charlie tonight, and on the one hand, I was gratified by some of the things he said because it kind of brought back the old Charlie. He's been way too nice the last few times I've heard him, and I thought something really bad might be wrong with him.
+And I wanted to say one other thing. I was listening to Charlie tonight, and on the one hand, I was gratified by some of the things he said because it kind of brought back the old Charlie. He's been way too nice the last few times I've heard him, and I thought something really bad might be wrong with him.
 
 [03:09:39] Art Bell:  
 Really?

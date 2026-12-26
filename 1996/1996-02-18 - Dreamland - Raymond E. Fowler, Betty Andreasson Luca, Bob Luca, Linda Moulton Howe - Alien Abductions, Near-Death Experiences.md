@@ -217,7 +217,7 @@ I know Raymond Fowler was in Boston. Where are you?
 We're in Virginia right now.
 
 [00:38:07] Art Bell:  
-In Virginia. All right. Well, you certainly are the subject of many, many, many pages and books now by Ray Fowler, and so I guess we would ask you to first describe, as best you can, your own words, the the latter experience, the big experience that you consciously remember, without the aid of hypnosis.
+In Virginia. All right. Well, you certainly are the subject of many, many, many pages and books now by Ray Fowler, and so I guess we would ask you to first describe, as best you can, your own words, the latter experience, the big experience that you consciously remember, without the aid of hypnosis.
 
 [00:38:33] Betty Andreasson Luca:  
 Well, the very first conscious memory I had was of the 1967 encounter, and I was at home with my seven children. My mother and father were there with me, and suddenly the lights went out, and there was a reddish orange pulsating light in the backyard. It was coming through the pantry window, and as I said, there was silence, and beings entered my home, and from there we went into the living room, and there was an exchange of books. That was my first conscious recall of a UFO encounter.

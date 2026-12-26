@@ -125,7 +125,7 @@ Oh, isn't it? I love it. You know, not enough people understand it. I advertise 
 What I do basically is, for example, you know, I have to admit, I sound like a total geek saying this, but the first night I got it, a bunch of my friends came over and we played radio. We just find a bunch of old records and CDs.
 
 [00:25:04] Art Bell:  
-No, that's cool. That's one of the things to get it for. In my in my case, I hook it up to my audio output here on the board, so my mother, in this case, in her bedroom, my wife, in hers, can listen to the program throughout the house. But there's a million uses. For example, people in metal buildings, you know, they can't receive AM radio; gets blocked out by the metal. So what you do is you go over to a window and you hook up an AM radio to the FX Wave, and it transmits it throughout the metal building on on beautiful FM.
+No, that's cool. That's one of the things to get it for. In my in my case, I hook it up to my audio output here on the board, so my mother, in this case, in her bedroom, my wife, in hers, can listen to the program throughout the house. But there's a million uses. For example, people in metal buildings, you know, they can't receive AM radio; gets blocked out by the metal. So what you do is you go over to a window and you hook up an AM radio to the FX Wave, and it transmits it throughout the metal building on beautiful FM.
 
 [00:25:37] Caller 2 (Frigid Jimmy):  
 Well, sometimes what I do too is I've got a high-fidelity VCR, and I make big long six-hour music tapes.
@@ -1460,7 +1460,7 @@ Koppel was trying to say, “Oh, what do you know about Bosnia? What do you know
 Sure,
 
 [01:24:39] Caller 15 (Tony):  
-You know, and so he has an idea of what's going on, just you know, beside money. You know, and I don't like the idea of the way they're attacking him because he's a rich person. This is a capitalist country. You know, everybody has a right to, to earn as much as they can and go with it. And it's not right for for.
+You know, and so he has an idea of what's going on, just you know, beside money. You know, and I don't like the idea of the way they're attacking him because he's a rich person. This is a capitalist country. You know, everybody has a right to earn as much as they can and go with it. And it's not right for for.
 
 [01:24:58] Art Bell:  
 But there is there is it. Yes, wait, wait, wait, wait, wait, wait, wait, wait, wait. There is a valid question to be asked, and I'm dealing with it myself, trying to.
@@ -1491,7 +1491,7 @@ Well, yeah, that's true.
 [01:25:59] Art Bell:  
 All right. Well, I appreciate the call. Thank you. I look. I do. I think he should be able to spend his own money. And this is the land of the free, home of the brave, and the rich. And if they want to spend their money on ads, they can do it.
 
-Phil Gramm has got a gigantic war chest. You could argue it doesn't seem to have helped him. He's down in the single digits, so it's not just the money. I don't think it's just the money. Steve Forbes has a personality. He's got a vision. He's got a message. He seems to to exhibit leadership, and that's part of it. It's not just the money. Can a lot of money distort the democratic process? Yes, perhaps. But are we the land of the free? Yes. Should you be allowed to spend your money if you want to? Probably. First-time caller line. You're on the air. Hi.
+Phil Gramm has got a gigantic war chest. You could argue it doesn't seem to have helped him. He's down in the single digits, so it's not just the money. I don't think it's just the money. Steve Forbes has a personality. He's got a vision. He's got a message. He seems to exhibit leadership, and that's part of it. It's not just the money. Can a lot of money distort the democratic process? Yes, perhaps. But are we the land of the free? Yes. Should you be allowed to spend your money if you want to? Probably. First-time caller line. You're on the air. Hi.
 
 [01:27:01] Caller 16 (Roy):  
 Hi. This is Roy from Idaho.
@@ -3571,7 +3571,7 @@ How you doing tonight?
 Okay.
 
 [02:56:28] Caller 37 (Mark):  
-I think you know most everybody I've talked to on the net and through the IRC and other places with the internet. They they pretty much feel that way as well. You know, I think the argument about distribution of pornography to minors has to do with a lot of them think that you know there should be more parental input into it, and there is there is software available that can lock out any place within the internet to you know minors. You know, I think that's totally agreed upon. But I was reading a really interesting article in one of the magazines the other day about the Electronic Freedom Foundation.
+I think you know most everybody I've talked to on the net and through the IRC and other places with the internet. They pretty much feel that way as well. You know, I think the argument about distribution of pornography to minors has to do with a lot of them think that you know there should be more parental input into it, and there is there is software available that can lock out any place within the internet to you know minors. You know, I think that's totally agreed upon. But I was reading a really interesting article in one of the magazines the other day about the Electronic Freedom Foundation.
 
 [02:57:11] Art Bell:  
 That would require some kind of identification. If you can use pseudonyms and handles, how can you identify a minor from an adult?
@@ -3595,7 +3595,7 @@ Yeah, the parent, you know, the and and there are some kids. I mean, like kids l
 Exactly. All right. Why do we have a movie rating system? Why do we not allow children to go into X-rated movies?
 
 [02:57:56] Caller 37 (Mark):  
-Well, it's the same reason why we wouldn't want them getting passed on either either arbitrarily going into one of the areas on the net that that has it. So if they know how to to download it, exactly, it just comes up arbitrarily. Or the other problem that they're having, which I have a real problem with as well is people who distribute it knowingly on the net.
+Well, it's the same reason why we wouldn't want them getting passed on either either arbitrarily going into one of the areas on the net that that has it. So if they know how to download it, exactly, it just comes up arbitrarily. Or the other problem that they're having, which I have a real problem with as well is people who distribute it knowingly on the net.
 
 [02:58:19] Art Bell:  
 Right.
@@ -3643,7 +3643,7 @@ And and so
 What they do that on telephone now.
 
 [03:00:16] Caller 37 (Mark):  
-Well, I know I heard you talking about that the other day. It's true. The thing about it is is that most of the people on the net what they they really look at this as is is a further erosion of privacy, and and for not really a good reason because like there's only been in the last 10 years something like about eighty five successfully prosecuted cases against people who've actually been surveil had surveillance on them through
+Well, I know I heard you talking about that the other day. It's true. The thing about it is is that most of the people on the net what they really look at this as is is a further erosion of privacy, and and for not really a good reason because like there's only been in the last 10 years something like about eighty five successfully prosecuted cases against people who've actually been surveil had surveillance on them through
 
 [03:00:49] Art Bell:  
 Wiretaps

@@ -368,7 +368,7 @@ Many of you helped. We gave out phone numbers for C. Crane. You know, it's a bra
 
 But here's the deal. Here's the deal. You write them a letter or a postcard. Simply request a catalog, and for your trouble, you will get a free catalog, and you will get a free little coupon worth $3.20 toward the purchase of anything at all in the catalog, and they'll include that just for your asking. So send a postcard or a letter or something to the Crane Company, C-R-A-N-E, Crane Company, Fortuna, California, F-O-R-T-U-N-A, F-O-R-T-U-N-A, Fortuna, California, zip code 95540-2350. That's the Crane Company, Fortuna, California, zip code 95540-2350.
 
-And they've got the DL telephone right now in stock and almost out of stock. It is the digital portable telephone. It's all digital. It it sounds as good as anybody's regular plug-in telephone. It's- I guess it's the best telephone on the market right now. We've really gone to a lot of trouble to test them all, and I don't know how I could live without mine. That's the Trope telephone. If you want one, call the C. Crane Company early in the morning at 7:30 at 1-800-522-8863. Beginning at 7:30 in the morning at 1-800-522-8863.
+And they've got the DL telephone right now in stock and almost out of stock. It is the digital portable telephone. It's all digital. It sounds as good as anybody's regular plug-in telephone. It's- I guess it's the best telephone on the market right now. We've really gone to a lot of trouble to test them all, and I don't know how I could live without mine. That's the Trope telephone. If you want one, call the C. Crane Company early in the morning at 7:30 at 1-800-522-8863. Beginning at 7:30 in the morning at 1-800-522-8863.
 
 All right, George. A few minutes here before the top of the hour. I guess we're going to jump around a lot. There, you say there's a lot of information out of Russia. How do you think this will be received here? In other words, a lot of that information must kind of chop away at whatever government cover-up is going on here.
 
@@ -511,7 +511,7 @@ And he began to get a hum at night that was vibrating his entire house. That was
 [00:49:28] George Knapp:  
 I sure have. I think the most famous one is in the Taos, New Mexico region. It's been going on for a couple of years. Some residents can't hear it, and they think the other ones who are hearing it are crazy. But it's been detected using scientific equipment, and the military, of course, denies having any knowledge of what's causing it. But it keeps going on, and it drives people crazy.
 
-The same thing was occurring at the same time in the southern Utah area when I went up there to do these recent reports about the mystery booms. Some people were not hearing the booms, but they were hearing this underground hum, and it it kept them awake at night. They couldn't sleep. And and your area is the third one I've been hearing it about.
+The same thing was occurring at the same time in the southern Utah area when I went up there to do these recent reports about the mystery booms. Some people were not hearing the booms, but they were hearing this underground hum, and it kept them awake at night. They couldn't sleep. And and your area is the third one I've been hearing it about.
 
 [00:50:07] Art Bell:  
 So then, what do you think? Something- the hum, something underground, obviously, or-

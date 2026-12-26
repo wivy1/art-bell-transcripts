@@ -416,7 +416,7 @@ They'll see a couple of pages about me and my methods in there.
 Oh, no kidding!
 
 [00:27:06] Jim Berkland:  
-Yeah, it's quite surprising to look in there and see oh, seismic windows, and they have identified them for each month. Huh. And for example, in in May, it was quite an ordinary month tide wise. The moon and the perigee were some four days apart, and so the tides reached no higher than seven point three feet at the Golden Gate-the difference between a high and a low on a single day.
+Yeah, it's quite surprising to look in there and see oh, seismic windows, and they have identified them for each month. Huh. And for example, in May, it was quite an ordinary month tide wise. The moon and the perigee were some four days apart, and so the tides reached no higher than seven point three feet at the Golden Gate-the difference between a high and a low on a single day.
 
 [00:27:30] Art Bell:  
 Right.
@@ -2156,7 +2156,7 @@ Yes. Good morning, Art and Jim. This is John from Portland, Oregon.
 Right, John.
 
 [02:20:22] Caller 14 (John):  
-A couple of very quick comments, and then two questions. First of all, Art, you were really surprised a while ago when Jim spoke of the seismic activity in in Hawaii.
+A couple of very quick comments, and then two questions. First of all, Art, you were really surprised a while ago when Jim spoke of the seismic activity in Hawaii.
 
 [02:20:37] Jim Berkland:  
 Yes.
@@ -2336,7 +2336,7 @@ Oh, yeah.
 Epicenters, yes.
 
 [02:30:27] Jim Berkland:  
-Yes, and not until the Japanese got pictures of them were high scientists willing to accept that they do know that in in the laboratory when you take a column of rock and start to squeeze it and squeeze it, just before failure, often little droplets of, like lightning, ball lightning, come out.
+Yes, and not until the Japanese got pictures of them were high scientists willing to accept that they do know that in the laboratory when you take a column of rock and start to squeeze it and squeeze it, just before failure, often little droplets of, like lightning, ball lightning, come out.
 
 [02:30:46] Art Bell:  
 Really?
@@ -2668,7 +2668,7 @@ Yeah, he talked me into going back to Wyoming to the Cody Conference a couple ye
 Huh.
 
 [02:45:21] Jim Berkland:  
-And I, about 90% convinced, it's not natural. It's about the size and shape of Earth's Ayers Rock in in Australia, and in the forties there was a Japanese architect who suggested we make a giant face staring up for extraterrestrials to have a look. You know, somebody here,
+And I, about 90% convinced, it's not natural. It's about the size and shape of Earth's Ayers Rock in Australia, and in the forties there was a Japanese architect who suggested we make a giant face staring up for extraterrestrials to have a look. You know, somebody here,
 
 [02:45:40] Art Bell:  
 Yes,
@@ -3176,7 +3176,7 @@ Yes.
 And, but it's really just logical. I really think that if the federal government could effectively predict earthquakes, they would be doing it.
 
 [03:10:25] Art Bell:  
-Would they? Yeah, but would they really? I mean, let's say the federal government had, through whatever resource, Jim Berkland or anybody else, had knowledge that was going to be an eight-point quake in in Los Angeles area. I think it's a big toss-up. I'm not so sure they'd tell people at all.
+Would they? Yeah, but would they really? I mean, let's say the federal government had, through whatever resource, Jim Berkland or anybody else, had knowledge that was going to be an eight-point quake in Los Angeles area. I think it's a big toss-up. I'm not so sure they'd tell people at all.
 
 [03:10:45] Jim Berkland:  
 Well, they at least tell the government. They'd say cancel the leaves. Yeah. The elective surgeries, postpone those.
@@ -3308,7 +3308,7 @@ Yeah.
 Cool.
 
 [03:15:37] Jim Berkland:  
-That is something. Yeah. And a jeweler in in Tokyo had a big magnet hanging in his window with steel pieces to attract the public to look in and you know come on in.
+That is something. Yeah. And a jeweler in Tokyo had a big magnet hanging in his window with steel pieces to attract the public to look in and you know come on in.
 
 [03:15:49] Art Bell:  
 Yes.

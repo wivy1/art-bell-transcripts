@@ -262,7 +262,7 @@ Well, but it's a matter of degree. Who do we dislike the most?
 Well, right now it seems like we're focusing our attention on Iran.
 
 [00:18:45] Art Bell:  
-In other words, where do you cross the the war threshold of just like Iran?
+In other words, where do you cross the war threshold of just like Iran?
 
 [00:18:50] Caller 3 (Jeff):  
 No, I know no one really wants war, but what's better, trying to prevent the spread of these weapons or allowing the spread of these weapons where they may eventually be used one day?
@@ -910,7 +910,7 @@ There's a whole subset of ufology which we could get into about the flight safet
 I've heard the same stuff, Nick. Out of Mexico, that Mexican authorities have talked about not only near misses, but maybe even one collision with a civilian airliner in Mexico. I mean, just you know, not a fatal collision, but with some damage. And I mean, so this stuff is incredible.
 
 [00:51:30] Nick Pope:  
-Yes, there was a case from 1995. A passenger airliner was coming into Manchester Airport here in England, and a UFO suddenly, effectively, crossed the the front of the aircraft and the pilot instinctively grabbed for the control stick.
+Yes, there was a case from 1995. A passenger airliner was coming into Manchester Airport here in England, and a UFO suddenly, effectively, crossed the front of the aircraft and the pilot instinctively grabbed for the control stick.
 
 [00:51:52] Art Bell:  
 Of course.
@@ -1239,7 +1239,7 @@ Well, it's almost as strange as suggesting that the Rendlesham Forest UFO was a 
 Yes, and it's those kind of responses by government agencies that make us all so suspicious that they do have knowledge because that's just stupid. I mean, it's just ignorant. It's an ignorant response, Nick. It's embarrassingly ignorant.
 
 [01:14:25] Nick Pope:  
-I'd better not comment on the specific, but what I can tell you is that I've been trying in Britain to raise awareness of these issues, not just with the public and the media, but within government and the military. And I just had an article published in the Ministry of Defence's magazine called Focus about the UFO project and about the the Rendlesham Forest UFO. And one of the things we did is we got published the sketches of the Rendlesham UFO that Jim Penniston made, really to nail the lie that this was lights. It wasn't lights. It was a craft. You know the drawing from the official United States Air Force witness statement makes it quite clear this is a a craft right down to symbols seen on the side of it.
+I'd better not comment on the specific, but what I can tell you is that I've been trying in Britain to raise awareness of these issues, not just with the public and the media, but within government and the military. And I just had an article published in the Ministry of Defence's magazine called Focus about the UFO project and about the the Rendlesham Forest UFO. And one of the things we did is we got published the sketches of the Rendlesham UFO that Jim Penniston made, really to nail the lie that this was lights. It wasn't lights. It was a craft. You know the drawing from the official United States Air Force witness statement makes it quite clear this is a craft right down to symbols seen on the side of it.
 
 [01:15:17] Art Bell:  
 Oh no kidding!
@@ -1517,7 +1517,7 @@ So if they're that far ahead of us and they don't want to be seen on radar, they
 That's the only thing I can come to.
 
 [01:32:58] Nick Pope:  
-I would agree with you on that, and it's interesting. Again, talking, looking back at some of the things we've spoken about in the earlier part of the show. Of course, the Belgium UFO from 1990 that was tracked on radar, and of course, the fact that it was tracked on radar is what caused them to launch the two F-16 fighter interceptors. The 1993 sightings that I spoke about weren't tracked on radar. Although, when I really dug down into it, I did find one or two inconclusive returns. I actually looked at the the radar data myself, together with an air force officer for that.
+I would agree with you on that, and it's interesting. Again, talking, looking back at some of the things we've spoken about in the earlier part of the show. Of course, the Belgium UFO from 1990 that was tracked on radar, and of course, the fact that it was tracked on radar is what caused them to launch the two F-16 fighter interceptors. The 1993 sightings that I spoke about weren't tracked on radar. Although, when I really dug down into it, I did find one or two inconclusive returns. I actually looked at the radar data myself, together with an air force officer for that.
 
 [01:33:38] Art Bell:  
 Oh, kidding!
@@ -1553,7 +1553,7 @@ Think that. But also, just just on a you know on a wider basis than that, we sho
 Well, I wouldn't for a second disagree with you. It's just that the military, I mean, that's what they do. They shoot, and they particularly shoot things that they think might be a threat. And I'm convinced that well, when they're over military bases or, or for example, missile silos here in this country or in the old Soviet Union, I would think the shoot the you know the urge to shoot would be absolutely irresistible, and that the military probably would do that. At the same time, though, I follow your line of reasoning that it would be stupid. I just don't think that would stop them.
 
 [01:37:31] Nick Pope:  
-You may be right. I think it would come down almost to an individual decision from the the chain of command, and and rules of engagement is a whole area which I'd better not get into. Just generically, rules of engagement. I'm not talking about any special rules of engagement with UFOs. I just mean sort of judgmental shoot don't shoot situations. Yes. Yes. It's a difficult area. It's a very difficult area. But my view is that if if any of these UFOs really are craft belonging to extraterrestrial civilizations, we should be reaching out with the hand of friendship and trying to establish a dialogue, and let's see what we can learn from each other.
+You may be right. I think it would come down almost to an individual decision from the chain of command, and and rules of engagement is a whole area which I'd better not get into. Just generically, rules of engagement. I'm not talking about any special rules of engagement with UFOs. I just mean sort of judgmental shoot don't shoot situations. Yes. Yes. It's a difficult area. It's a very difficult area. But my view is that if if any of these UFOs really are craft belonging to extraterrestrial civilizations, we should be reaching out with the hand of friendship and trying to establish a dialogue, and let's see what we can learn from each other.
 
 [01:38:20] Art Bell:  
 Nick, out of curiosity, if you were in charge of doing exactly that, reaching out with a hand of friendship-something very unmilitary-like-but nevertheless, you were in charge of trying to do that. How would you go about it?
@@ -2170,7 +2170,7 @@ Yes. Two answers to your question. Firstly, at least one person has been caught 
 Good.
 
 [02:20:26] Nick Pope:  
-The the second answer is is as to why the people engaged in really complex patterns wouldn't come out and say so. I think it would be like you know killing the goose that laid the golden egg. Part of part of their motivation is to keep the mystery going.
+The second answer is is as to why the people engaged in really complex patterns wouldn't come out and say so. I think it would be like you know killing the goose that laid the golden egg. Part of part of their motivation is to keep the mystery going.
 
 [02:20:45] Art Bell:  
 Well, they're doing a damn good job of it. For the most part,
@@ -2200,7 +2200,7 @@ Good morning, gentlemen. I'm interested to know what information you can share w
 Okay, war gaming. Has there been any interference or any observation made at war games?
 
 [02:22:57] Nick Pope:  
-Not as well. No. Hang on. Let me correct that. Yes, of course. There's been a a long history of close association between UFO sightings and military bases. In terms of military exercises, yes. I guess the story of Operation Mainbrace in the fifties is fairly well known. That UFOs were detected in a big NATO exercise, and I'm aware of a case more recently involving a British Navy ship, HMS Manchester, which was again on a NATO exercise up, I think, with the Norwegians and some other nations on what's called a JMC, a Joint Maritime Course, the regular naval exercise that NATO does. And again, there were sightings of UFOs there. As to any interference, I'm not aware of that. And as for an actual war zone, of course, I've seen reports in the literature, but I haven't seen any official reports relating to Iraq or the Falklands or anything like that. I mean, I guess the point I would make is, of course, there are an awful lot of things flying around, everything from aircraft to missiles, triple A. So there's kind of a lot of a lot of things in the sky, anyway.
+Not as well. No. Hang on. Let me correct that. Yes, of course. There's been a long history of close association between UFO sightings and military bases. In terms of military exercises, yes. I guess the story of Operation Mainbrace in the fifties is fairly well known. That UFOs were detected in a big NATO exercise, and I'm aware of a case more recently involving a British Navy ship, HMS Manchester, which was again on a NATO exercise up, I think, with the Norwegians and some other nations on what's called a JMC, a Joint Maritime Course, the regular naval exercise that NATO does. And again, there were sightings of UFOs there. As to any interference, I'm not aware of that. And as for an actual war zone, of course, I've seen reports in the literature, but I haven't seen any official reports relating to Iraq or the Falklands or anything like that. I mean, I guess the point I would make is, of course, there are an awful lot of things flying around, everything from aircraft to missiles, triple A. So there's kind of a lot of a lot of things in the sky, anyway.
 
 [02:24:24] Art Bell:  
 All right, good enough. Wildcard line, you're on the air with Nick Pope. Good morning.

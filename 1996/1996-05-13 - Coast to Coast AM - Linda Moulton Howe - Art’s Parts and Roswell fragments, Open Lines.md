@@ -389,7 +389,7 @@ That's right. Well, he would veto it.
 Well, that... I'm sorry. Yeah, about a veto it. And that kind of tells me that they've all got their own agenda, regardless of what we want or not.
 
 [00:38:08] Art Bell:  
-Well, look, look, look, sir, what the the reason that the assault rifle ban came up is that it was going to come up months earlier, but in order to avoid the fight, they put it off, and they had a promise to the NRA that that it would be brought up. So to keep that promise, whether or not it was voted on positively, they had to bring it up, and they were simply fulfilling a promise to the NRA.
+Well, look, look, look, sir, what the reason that the assault rifle ban came up is that it was going to come up months earlier, but in order to avoid the fight, they put it off, and they had a promise to the NRA that that it would be brought up. So to keep that promise, whether or not it was voted on positively, they had to bring it up, and they were simply fulfilling a promise to the NRA.
 
 [00:38:36] Caller 9 (David):  
 Mm.
@@ -398,7 +398,7 @@ Mm.
 Everybody knew it wouldn't pass.
 
 [00:38:39] Caller 9 (David):  
-Well, okay, that was just an example. Maybe it wasn't a very good one or not, but I just kind of tend to think that the people who, you know, the the small group of families with the most money are kind of controlling what's going on, and that they control the Senate, they control the White House, and and who gets in there and so forth. You know that's just an opinion, but
+Well, okay, that was just an example. Maybe it wasn't a very good one or not, but I just kind of tend to think that the people who, you know, the small group of families with the most money are kind of controlling what's going on, and that they control the Senate, they control the White House, and and who gets in there and so forth. You know that's just an opinion, but
 
 [00:39:04] Art Bell:  
 Will this keep you from voting?
@@ -407,7 +407,7 @@ Will this keep you from voting?
 No, but I'm not really sure that who to vote for. I probably vote Libertarian just to avoid either one of the parties because I feel the Republicans and Democrats. You know, we pretty much get the same thing. You know.
 
 [00:39:20] Art Bell:  
-I wish I had a good argument against that. I mean, Bob Dole is arguably different than Bill Clinton, but in the final, the true, really at the end of the the road, I'm not sure there is a gigantic difference or that there would be. So I have the same feelings, and the American people just sort of seem disenchanted, as if, oh well, what can I do?
+I wish I had a good argument against that. I mean, Bob Dole is arguably different than Bill Clinton, but in the final, the true, really at the end of the road, I'm not sure there is a gigantic difference or that there would be. So I have the same feelings, and the American people just sort of seem disenchanted, as if, oh well, what can I do?
 
 [00:39:44] Caller 9 (David):  
 Yeah, you know, and and when Bill Clinton he first took office, he was promising to give us a bunch of jobs, you know, sort of like a a new new deal, rebuilding our infrastructure, and and I never heard anything about that after he got elected, and there were all kinds of promises made during his campaign, you know, and I was kind of excited about that whole thing, and it just it just fizzled out, you know.
@@ -605,7 +605,7 @@ I got a question you might pose to him tomorrow that I saw on hard copy the othe
 No.
 
 [00:54:23] Caller 15:  
-Well, it's either it's either Avery on the moon or Avery Scotland. Is Scotland where they found the? What am I thinking of the? I don't know. Anyways, what happened? They took a picture of those circles on the moon next to the man and the the face on the moon.
+Well, it's either it's either Avery on the moon or Avery Scotland. Is Scotland where they found the? What am I thinking of the? I don't know. Anyways, what happened? They took a picture of those circles on the moon next to the man and the face on the moon.
 
 [00:54:39] Art Bell:  
 The faces on Mars, sir.
@@ -635,13 +635,13 @@ That sounds like an advertisement for the new Jack Kevorkian Jado assist suicide
 All right, thanks. By the way, that that story about the Chevy with the Jado attached to it is now up on the internet on my web page. And by the way, the Report on the materials from Roswell. I intend replay. We had it on Dreamland Sunday, and Linda Moulton Howe gave us a detailed preliminary report on the materials, and I'm going to replay that at the top of this next hour. That I've got a second letter from the man who sent the materials. That letter is also now on my web page. There's a lot of stuff up there on my web page. If you want to go take a look, it is `www.artbell.com`. The cat scream is up there now as a wave file, and so you can do as I do and have that cat scream when you come and go from Windows if you use a computer. And I'm telling you, drive the cats in your house absolutely crackers. First time caller line, you're on the air. Hello.
 
 [00:56:28] Caller 16 (Chris):  
-Hello. Yes. Yes, I'd like to talk about the the issue of the the presidential race. To borrow an analogy from a book called by called Ishmael, I believe it's kind of like a the first air air machine. My name is Chris from Portland, by the way. The first air machine going down. The way the government is being run right now, just we need to bail. Not it's not a matter of who's in who's who's president. It's matter of a totally new system. Suppose sort of a revolutionary approach, but I think that the system kind of sucks in a way, and we just sort of have to.
+Hello. Yes. Yes, I'd like to talk about the issue of the presidential race. To borrow an analogy from a book called by called Ishmael, I believe it's kind of like a the first air air machine. My name is Chris from Portland, by the way. The first air machine going down. The way the government is being run right now, just we need to bail. Not it's not a matter of who's in who's who's president. It's matter of a totally new system. Suppose sort of a revolutionary approach, but I think that the system kind of sucks in a way, and we just sort of have to.
 
 [00:57:07] Art Bell:  
 Well, slow down. Slow down. Yeah, yeah, yeah. Slow down. The system kind of sucks, and we need to create a whole new system. What do you have in mind?
 
 [00:57:16] Caller 16 (Chris):  
-Unfortunately, I don't have the right. I don't. I don't have the the right ideas to change it. But I think that's a lot of why people are are kind of
+Unfortunately, I don't have the right. I don't. I don't have the right ideas to change it. But I think that's a lot of why people are are kind of
 
 [00:57:27] Art Bell:  
 Apathetic,
@@ -707,7 +707,7 @@ Well, no, communism isn't that. That's what liberalism is.
 Well, I know, but both profess to give people that and to make everything even and sort of heaven on earth. But it and its purest form, it might work if it really worked, but it never does ever.
 
 [00:59:45] Caller 17 (David):  
-Well, I think it worked the the earlier part of our country. I mean, after all, Jefferson was a liberal.
+Well, I think it worked the earlier part of our country. I mean, after all, Jefferson was a liberal.
 
 [00:59:51] Art Bell:  
 Ah, yeah. But do you mean liberal or do you mean communist? There is a difference.
@@ -719,7 +719,7 @@ Well, what I'm saying is that the communists basically use this word in order to
 All of that is absolutely true, sir. And yet it's prevailing. How do you account for it?
 
 [01:01:09] Art Bell:  
-Dear Art, do you think this nation could go through another four years of William Clinton without armed conflict? I don't think so. I've been a firearms dealer for 12 years and have seen the change in attitude of gun buyers since Clinton came to power. The same guys that were buying bolt-action hunting rifles turned to buying high-capacity semi-automatics. I have sold weapons to people who I had previous gun control arguments with. These people did not buy them for sport. The quickening is a good term. I'm afraid. Love the show, Greg, radical gun dealer, and he gives his last name in Alaska. I won't give it. Then this. I doubt if Dr. Mitchell will just mop the floor with Mr. Hoagland. It will be more like a public exhibition of cannibalism. Dr. Mitchell will chew him up so fine there'll be nothing left to spit out. From Ivan in Pullman, Washington. Well, I don't know, Ivan. You're underestimating Richard Hoagland. I make no predictions myself about the the outcome. or even for sure if it will occur, I believe it will. They have both accepted, but it seems an unlikely debate, and yet a good one. As someone said earlier, one that you wouldn't, for all the tea in China, miss. It'll occur tomorrow morning at 1 a.m. Assuming all things are equal, which of course they sometimes are not, it will be fascinating. I make no predictions. Ten seconds, thirty seconds, five minutes-it's hard to tell. You're on the air, coast to coast, AM with Art Bell. Good morning. Let me try it here. Are you there?
+Dear Art, do you think this nation could go through another four years of William Clinton without armed conflict? I don't think so. I've been a firearms dealer for 12 years and have seen the change in attitude of gun buyers since Clinton came to power. The same guys that were buying bolt-action hunting rifles turned to buying high-capacity semi-automatics. I have sold weapons to people who I had previous gun control arguments with. These people did not buy them for sport. The quickening is a good term. I'm afraid. Love the show, Greg, radical gun dealer, and he gives his last name in Alaska. I won't give it. Then this. I doubt if Dr. Mitchell will just mop the floor with Mr. Hoagland. It will be more like a public exhibition of cannibalism. Dr. Mitchell will chew him up so fine there'll be nothing left to spit out. From Ivan in Pullman, Washington. Well, I don't know, Ivan. You're underestimating Richard Hoagland. I make no predictions myself about the outcome. or even for sure if it will occur, I believe it will. They have both accepted, but it seems an unlikely debate, and yet a good one. As someone said earlier, one that you wouldn't, for all the tea in China, miss. It'll occur tomorrow morning at 1 a.m. Assuming all things are equal, which of course they sometimes are not, it will be fascinating. I make no predictions. Ten seconds, thirty seconds, five minutes-it's hard to tell. You're on the air, coast to coast, AM with Art Bell. Good morning. Let me try it here. Are you there?
 
 [01:02:51] Caller 18 (Doc Democrat):  
 Yeah, I'm here, Art. Can you hear me?
@@ -830,7 +830,7 @@ Hi, Art. Calling from Edmonton, Alberta, Canada.
 Yes, sir.
 
 [01:06:25] Caller 20:  
-Yeah, you know the the pessimism about the political process is obviously international, especially here in Canada. I think it relates to the pressure group warfare we're in the midst of. We see all these battling pressure groups, and they really fund and push these political campaigns, and we're leaving a choice, basically two of the same principle, and I think the first solution is stop the mandatory funding of we have it here in Canada to gay rights groups, foreign aid, national endowment for the arts, and all that stuff. If we can make all that funding voluntary through private contributions, that'll lighten up the scene a bit. What do you say?
+Yeah, you know the pessimism about the political process is obviously international, especially here in Canada. I think it relates to the pressure group warfare we're in the midst of. We see all these battling pressure groups, and they really fund and push these political campaigns, and we're leaving a choice, basically two of the same principle, and I think the first solution is stop the mandatory funding of we have it here in Canada to gay rights groups, foreign aid, national endowment for the arts, and all that stuff. If we can make all that funding voluntary through private contributions, that'll lighten up the scene a bit. What do you say?
 
 [01:07:06] Art Bell:  
 Well, I say yes. It's an issue, but it's not a big one right now. I guess foreign aid is fairly substantial as an issue, but I think funding of the arts, that sort of thing, very minor, very small money compared to what the issues ought to be.
@@ -1115,7 +1115,7 @@ All right, take care.
 Listen to you all the time. Bye-bye.
 
 [01:20:28] Art Bell:  
-Thank you. Bye. It's true. It's true. I lived in Alaska, and when summer comes, ooh, the the mosquitoes up in Alaska are really big. I mean, they're really big. Some of them, you wonder how they can even get airborne. The bloated little. Well, I'm gonna watch my language. All right, coming up after the top of the hour, this hour, we're going to give you a full detailed report on the findings with regard to the Roswell material that I have in my possession. Further, no doubt, complicating my life and leaving lots of open questions. Of course, exactly as I anticipated. But if you want to know what it is, that report comes next.
+Thank you. Bye. It's true. It's true. I lived in Alaska, and when summer comes, ooh, the mosquitoes up in Alaska are really big. I mean, they're really big. Some of them, you wonder how they can even get airborne. The bloated little. Well, I'm gonna watch my language. All right, coming up after the top of the hour, this hour, we're going to give you a full detailed report on the findings with regard to the Roswell material that I have in my possession. Further, no doubt, complicating my life and leaving lots of open questions. Of course, exactly as I anticipated. But if you want to know what it is, that report comes next.
 
 [01:22:04] Art Bell:  
 Tomorrow night at this time, at this time, if all goes well, Richard C. Hoagland and Apollo 14 astronaut Dr. Edgar Mitchell will be here in debate. It is not to be missed. I make no promises about it. I have no idea how it's going to turn out. But following my usual manner of allowing freeform radio, I'm going to allow them to have a discussion with each other as much as possible, it should be very informative. Now, in a moment, I am going to replay Linda Moulton Howe's report on the scientist who is testing the materials that I received. That's coming up here in just a moment. I want to. I want to tell you I got a call from Keith Rowland, who cares from a web page, is the master of disaster on the web page there, and he tells me that as of this moment, a couple of things are available for you. One is the photographs that Richard Hoagland sent to Dr. Mitchell are now on Richard C. Hoagland's webpage, you get there by going to mine and jumping across to the Hoagland webpage. Now there are two photographs I'm told that are up there that you have not seen before. For that matter, I have not seen them because they just got there. So these are the photographs Richard C. Hoagland FedExed late today, and I hope he gets them in time to Dr. Mitchell. If you would like to see those photographs and get them before the debate tomorrow night, so you too will be on the page thereon, you can download them now from my website. There you are, actually from Richard's website. You jump over. My website is, and there's one other item. What you're about to hear, in fact, all of Linda's report regarding the chupacabras, regarding the the five foot egg, and the real story there, and the report you're about to hear from Linda Moulton Howe on Art's Parts, I call them. All of that is available in real audio form as of tonight on my web page as well. So there is a wealth of information up on my web page. It is www.artbell. No space in there. A-R-T-B-E-L-L dot com. That's www.artbell.com. All right, folks, here it comes. Linda Moulton Howe, yesterday on Dreamland, with regard to the materials she's acted as an intermediary for that claim or alleged to be from the Roswell crash. Here is the preliminary report.
@@ -1598,7 +1598,7 @@ Puerto Rico.
 Puerto Rico, yeah. But as fast as it's grown, I think it's more hysteria than anything.
 
 [01:56:08] Art Bell:  
-Yeah, but I have seen, sir. Look, before I doubt with you. All right, I doubt many things until I know them for sure. It is proper, I think, that people do that, or at least that I do it. I am very cautious. However, I watched a two-hour report on Mexican television. I don't speak Spanish. I don't speak it, but I watched a oh, almost two hours the other day. And even without the language, with the language barrier, they showed literally hundreds of animals with puncture marks in their neck. What the hell does that? And with the blood sucked from their bodies, I saw these animals. I saw the the postmortems that they were doing on the animals, and this is not a myth. It's real. I guarantee you, these animals have been violated, killed, had the blood taken from their bodies, with two distinctive marks in their neck. This is not some urban myth. I saw hundreds of animals. So you can say what you want about it, but there is something obviously to it all. East of the Rockies, you're on the air. Hi.
+Yeah, but I have seen, sir. Look, before I doubt with you. All right, I doubt many things until I know them for sure. It is proper, I think, that people do that, or at least that I do it. I am very cautious. However, I watched a two-hour report on Mexican television. I don't speak Spanish. I don't speak it, but I watched a oh, almost two hours the other day. And even without the language, with the language barrier, they showed literally hundreds of animals with puncture marks in their neck. What the hell does that? And with the blood sucked from their bodies, I saw these animals. I saw the postmortems that they were doing on the animals, and this is not a myth. It's real. I guarantee you, these animals have been violated, killed, had the blood taken from their bodies, with two distinctive marks in their neck. This is not some urban myth. I saw hundreds of animals. So you can say what you want about it, but there is something obviously to it all. East of the Rockies, you're on the air. Hi.
 
 [01:57:47] Caller 36 (Kevin):  
 Hi, Art. This is Kevin from Oklahoma City.
@@ -2307,7 +2307,7 @@ Uh huh. Well, I'm looking forward to that, and I'm also filling out my visa now 
 Moscow is very interesting, and I would recommend going in through Petersburg. But it's much much easier to come in through Petersburg than Moscow.
 
 [02:30:51] Art Bell:  
-Ah, exactly, and that's what we're going to do. We'll pull in the the ship. I'm going to be on. Is going to pull into St. Petersburg, and we're going to take a flight to Moscow from there.
+Ah, exactly, and that's what we're going to do. We'll pull in the ship. I'm going to be on. Is going to pull into St. Petersburg, and we're going to take a flight to Moscow from there.
 
 [02:31:00] Caller 49:  
 Oh, wonderful. You'll love it.
@@ -2496,7 +2496,7 @@ And I wanted to say something about Mr. Clinton.
 Yes, sir.
 
 [02:37:43] Caller 52 (Reuben):  
-I there's this scene about that Mr. Clinton was well about how he didn't want to go to Vietnam, correct? But what what I say is that there's there's many many Americans who who legally avoided Vietnam. Also, he was not the only one. Now the the argument is, well, then then the other Americans should not shouldn't be running for any political office. But but how many members of our Congress avoided legally avoided serving in any war for that matter?
+I there's this scene about that Mr. Clinton was well about how he didn't want to go to Vietnam, correct? But what what I say is that there's there's many many Americans who who legally avoided Vietnam. Also, he was not the only one. Now the argument is, well, then then the other Americans should not shouldn't be running for any political office. But but how many members of our Congress avoided legally avoided serving in any war for that matter?
 
 [02:38:22] Art Bell:  
 Probably many.

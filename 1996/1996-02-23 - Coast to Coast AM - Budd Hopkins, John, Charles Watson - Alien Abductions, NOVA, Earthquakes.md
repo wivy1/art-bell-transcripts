@@ -132,7 +132,7 @@ Great. Well, I think that John could start by talking about how he happened to c
 Yeah, absolutely. Up until two years ago, I was pretty skeptical myself about the whole abduction phenomenon. Although I really didn't know that much about it, I was very skeptical. My wife bought me a book. It happened to be Budd's book, Intruders. And as I was reading into the book, I was getting more. I became more and more disturbed because in the accounts of the abductees, I was recognizing, I mean, a whole laundry list of memories and experiences that I've had in my life, and here it was in front of me in a book, you know, that my own personal life experiences fit this pattern, and that that pattern was connected to UFOs and aliens, and it just blew me out of the water. I think I put the book down at three thirty in the morning and knocked the letter out to Budd right away. And what I did was describe what I thought was a horrible, vivid nightmare I had had some years before. And when I mailed the letter, I didn't. First of all, I never expected to hear back from Budd, and if I did hear back from him, I fully expected him to, you know, bash off a little note saying, "Oh, don't worry about it. This has nothing to do with anything." Instead, what we ended up doing was arranging an interview, and the more I talked, the more I realized how much material was there, and it became very frightening for me initially.
 
 [00:24:09] Art Bell:  
-All right, John, let me stop you there and ask Budd. Budd, I know because I get hundreds of letters, I get email I can't ever answer. Right, you get probably many times that, and so what was it in John's letter that inspired you to to write back to respond?
+All right, John, let me stop you there and ask Budd. Budd, I know because I get hundreds of letters, I get email I can't ever answer. Right, you get probably many times that, and so what was it in John's letter that inspired you to write back to respond?
 
 [00:24:25] Budd Hopkins:  
 Well, to tell you the truth, I don't remember exactly in the letter because I get so many letters. Because what happens is, of course, I read the letter. We sent off the form letter response, and when John came in, then of course I did an extensive interview, and many different incidents then surfaced in the interview, and it's very hard for me to sort out what came in the letter.
@@ -210,7 +210,7 @@ So, you know, just in regard to this NOVA business, you know, I don't expect to 
 John, John, how did Nova find out about you?
 
 [00:33:12] John Velez:  
-Well, actually, I guess they had asked Budd to to offer you know some cases of people that were willing to publicly come forward. Denise DiIanni reviewed one of those. Budd, with my permission, Budd called me and asked me if it was okay to show these people my regression tapes and share my case with them. And I said, sure, fine, go ahead, Budd. And Denise DiIanni reviewed my hypnotic regressions and I guess whatever other information Budd gave her verbally or showed her in writing. I think the selection was made that way.
+Well, actually, I guess they had asked Budd to offer you know some cases of people that were willing to publicly come forward. Denise DiIanni reviewed one of those. Budd, with my permission, Budd called me and asked me if it was okay to show these people my regression tapes and share my case with them. And I said, sure, fine, go ahead, Budd. And Denise DiIanni reviewed my hypnotic regressions and I guess whatever other information Budd gave her verbally or showed her in writing. I think the selection was made that way.
 
 [00:33:47] Art Bell:  
 What did they Ask of you? I know that you volunteered to do certain things for them, and I'd like to know what those certain things were and their reaction to those efforts.
@@ -785,7 +785,7 @@ Yeah, yeah. I feel like the well, the you know, I'm beginning to become a believ
 Well, how does a geologist come to seismic windows? That's the working lingo of Gordon Michael and Company.
 
 [01:30:05] Charles Watson:  
-Well, seismic windows has been around for a long time, and but it's a as a scientist, I look at these and and I've looked at and well, they give about a 50% chance that an earthquake might occur. But when you put all the factors together, and there are about twenty five to thirty physical factors which can influence an earthquake, the percentage actually increases. And Gordon uses not only those but his own perceptive abilities and others to to do this and and in order to to kind of alert people. And I in Gordon's in many of the conversations I've had with Gordon, it's really a sincere. We need to to help people. We need to. I know. We need to really tell them that that things like this could happen.
+Well, seismic windows has been around for a long time, and but it's a as a scientist, I look at these and and I've looked at and well, they give about a 50% chance that an earthquake might occur. But when you put all the factors together, and there are about twenty five to thirty physical factors which can influence an earthquake, the percentage actually increases. And Gordon uses not only those but his own perceptive abilities and others to do this and and in order to kind of alert people. And I in Gordon's in many of the conversations I've had with Gordon, it's really a sincere. We need to help people. We need to. I know. We need to really tell them that that things like this could happen.
 
 [01:30:54] Art Bell:  
 I try to tell my audience, Charles, that I you know I too I'm a friend of Gordon's, and I've had as many off air conversations with the man as I have on, and he's no different off the air than he is on. His sincerity, the reason he's doing this, the level of feeling that he has, his record of accuracy, all of this comes crashing through to me in a private conversation with him, and a lot of people I keep feeling the need to say that to people who hear him on the air because I have no way of knowing whether people can perceive earthquakes, but if anybody can, he can. And if anybody is sincere, it's Gordon Michael.
@@ -1164,7 +1164,7 @@ Yeah, I spent hours, literally hours, talking Gordon about possibilities. I did 
 Is that within the realm of possibility? I mean, none of us I guess really knows.
 
 [01:58:43] Charles Watson:  
-Yeah, that's why I've mentioned the Lydian site just because it is a it's a mystery. It's a different kind of animal. The scientists don't understand quite the mechanism that made it happen. And so, can something like that happen under North America? It's entirely possible, but it may be so remote that it could not happen, or it could happen. You know, who knows? I don't try. I don't do predictions. Okay, I'm just trying to put it out there so everybody else can can make up their mind on on what the information tells them.
+Yeah, that's why I've mentioned the Lydian site just because it is a it's a mystery. It's a different kind of animal. The scientists don't understand quite the mechanism that made it happen. And so, can something like that happen under North America? It's entirely possible, but it may be so remote that it could not happen, or it could happen. You know, who knows? I don't try. I don't do predictions. Okay, I'm just trying to put it out there so everybody else can can make up their mind on what the information tells them.
 
 [01:59:16] Art Bell:  
 All right. Well, Gordon has predicted that you're familiar. I know with his earthquake scenario.
@@ -1282,7 +1282,7 @@ Well, I understand water, food, cooking bags, all that. But when Michael Scallio
 All right, all right. Yeah, that's fine. What is the Ring of Fire, first of all?
 
 [02:06:42] Charles Watson:  
-The Ring of Fire is just the, if you take the Pacific, it's just the margin of the Pacific. Okay, so you'd look at Japan and Philippines and New Guinea and so on and so forth on on the west and then on the east would be North America and South America and that's basically what they call the Ring of Fire. Then
+The Ring of Fire is just the, if you take the Pacific, it's just the margin of the Pacific. Okay, so you'd look at Japan and Philippines and New Guinea and so on and so forth on the west and then on the east would be North America and South America and that's basically what they call the Ring of Fire. Then
 
 [02:06:56] Art Bell:  
 On up to Alaska.
@@ -1294,7 +1294,7 @@ Yeah, Alaska and Seattle. Right. And it goes all the way around.
 All right. What,
 
 [02:07:03] Charles Watson:  
-As far as we know, what I could suggest-that's right. I mean, the preparedness is that. I don't know if you're if you're under one of these eight point five. I'm not sure exactly what you can do, and we might want to call the people down there in New Guinea and ask them how it felt. But I think that the idea would be to to just have as much preparedness products as you can have. You know, like flashlights, food and water for a number of days.
+As far as we know, what I could suggest-that's right. I mean, the preparedness is that. I don't know if you're if you're under one of these eight point five. I'm not sure exactly what you can do, and we might want to call the people down there in New Guinea and ask them how it felt. But I think that the idea would be to just have as much preparedness products as you can have. You know, like flashlights, food and water for a number of days.
 
 [02:07:32] Art Bell:  
 But if you're roughly near the epicenter of an 8.5, it's

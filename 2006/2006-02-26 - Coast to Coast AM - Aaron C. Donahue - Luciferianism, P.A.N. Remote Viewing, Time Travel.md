@@ -26,7 +26,7 @@ I'm calling from Harrisburg, Pennsylvania.
 Okay, what's up?
 
 [00:15:35] Caller 1:  
-Well, I love the show. I've been listening for years, and I I love it. It's great. But I've got to disagree with your guest. You're going to have one tonight.
+Well, I love the show. I've been listening for years, and I love it. It's great. But I've got to disagree with your guest. You're going to have one tonight.
 
 [00:15:47] Art Bell:  
 Oh, he hasn't even gotten on yet. So
@@ -290,7 +290,7 @@ Well, they've been here since the night of the storm. Before the storm, we had
 Maybe they blew. Maybe they blew in.
 
 [00:25:06] Caller 4:  
-I I wish I could have been hearing your show after the storm. On anything else that other people might have seen.
+I wish I could have been hearing your show after the storm. On anything else that other people might have seen.
 
 [00:25:16] Art Bell:  
 Well, let's ask. You know, we've got we've got people listening all over that area, sir. So let's throw it out. Anybody else in the path of that horrible storm begin to see anything unusual after its passage? East of the Rockies, you're on the air.
@@ -335,7 +335,7 @@ I see lots and lots of methane.
 Yeah, and if we include well, there were high civilizations in Asia, which took a toll on the elephant population there. We'll say 50 million.
 
 [00:26:43] Art Bell:  
-Even so, sir, I don't think it compares to the commercial farming that we're doing now in the world. The mass commercial farming that we're doing, and I I have heard that the amount of methane from cows is not talked about, not estimated, not put into these global warming equations, and that indeed what he had to say last night was really quite quite on the mark. Now I'm not a scientist, so I don't know that for sure, but I've heard it from many sources, and I also believe that what I suggested last night to my guest might be true. My second guest, that, or was that my first guest, or both? That there is a substantial amount of methane trapped in the ocean, and that there are certain conditions that could release such material into the atmosphere, and that would be catastrophic. West of the Rockies, you're on the air. Hello.
+Even so, sir, I don't think it compares to the commercial farming that we're doing now in the world. The mass commercial farming that we're doing, and I have heard that the amount of methane from cows is not talked about, not estimated, not put into these global warming equations, and that indeed what he had to say last night was really quite quite on the mark. Now I'm not a scientist, so I don't know that for sure, but I've heard it from many sources, and I also believe that what I suggested last night to my guest might be true. My second guest, that, or was that my first guest, or both? That there is a substantial amount of methane trapped in the ocean, and that there are certain conditions that could release such material into the atmosphere, and that would be catastrophic. West of the Rockies, you're on the air. Hello.
 
 [00:27:43] Caller 6 (Daniel):  
 Hi, Art. Daniel in Los Angeles.
@@ -398,7 +398,7 @@ Hi, Art.
 Hi.
 
 [00:34:39] Caller 8:  
-My goodness, you know, I'm 85 years old, and I and I have had an experience, and I shouldn't say an experience. I had a long experience with UFOs. It sounds really crazy. That's why I'm talking to a believer, and I hope you'll. I I I just have to tell you that it's a long story. It wasn't that I just saw a UFO for a second. It was a long, extended period of time. They were here a long time, almost a year, and at the end of the year, or at the end, I should say, the last time I saw one, I it was one of those things where I just got up for some reason or other, went to the window, and I saw these things. And I don't know how to start to tell you because all these years that I've been keeping this without telling people, because most of the times I would be, you know, just made a fool of, and it wasn't believed.
+My goodness, you know, I'm 85 years old, and I and I have had an experience, and I shouldn't say an experience. I had a long experience with UFOs. It sounds really crazy. That's why I'm talking to a believer, and I hope you'll. I just have to tell you that it's a long story. It wasn't that I just saw a UFO for a second. It was a long, extended period of time. They were here a long time, almost a year, and at the end of the year, or at the end, I should say, the last time I saw one, I it was one of those things where I just got up for some reason or other, went to the window, and I saw these things. And I don't know how to start to tell you because all these years that I've been keeping this without telling people, because most of the times I would be, you know, just made a fool of, and it wasn't believed.
 
 [00:35:40] Art Bell:  
 Okay, you said you were eighty-five.
@@ -434,7 +434,7 @@ That night, middle of the night, I was alone with my dog, and it happened three 
 Well, then you probably were abducted.
 
 [00:36:29] Caller 8:  
-I wonder because I can't remember anything after that. But then the following week, I I saw this huge orange ball coming down out of the sky and just sitting sort of in the faraway trees, and I watched that for hours and finally called the police. And the cop came and he looked at. I'm rushing because there's so much to say.
+I wonder because I can't remember anything after that. But then the following week, I saw this huge orange ball coming down out of the sky and just sitting sort of in the faraway trees, and I watched that for hours and finally called the police. And the cop came and he looked at. I'm rushing because there's so much to say.
 
 [00:36:54] Art Bell:  
 That's all right. The officer saw it.
@@ -833,7 +833,7 @@ I agree. These little aspects are very very important because they're all clues.
 All right.
 
 [01:05:44] Aaron C. Donahue:  
-You have to think of life as being this mixed up puzzle box, and you have all these clues, and you put this piece together here and there, and they add up to something grand. So these are little pieces of a grand clue about where we come from, what we need to do, why we're here. Now, Quetzalcoatl was told his people to travel, and to stay and live in this Four Corners area, and to live from the earth as it is dry as it would be in the future, to teach mankind how to survive in a hostile land, and that they had to connect with the earth to grow blue corn. If they didn't connect with the earth, they would die. Now I tell you, the life of a Hopi in Third Mesa is rather miraculous. They're very magical and spiritual people, even to this day, even though they're now driving cars and stuff, eating meat. But I can tell you that there's still some spirituality there, and what they know about Fatima would shock you. They're not going to tell archaeologists this because they don't trust the archaeologists. All the people writing books about the Hopi, uh huh. The Hopi are jokesters. They pulled pranks on all these archaeologists. How do I know? I spoke with the Hopi. I was with the Two-Armed Priest for a long time, and he told me things I I had no idea he knew about South America, about alien contact, about Quetzalcoatl, and the story by which the the Pahana would be there and prove who he was. Let's take you back real quick. My first session, my very first session with Ed Dames, way back in SciTech years ago. SciTech isn't isn't anymore.
+You have to think of life as being this mixed up puzzle box, and you have all these clues, and you put this piece together here and there, and they add up to something grand. So these are little pieces of a grand clue about where we come from, what we need to do, why we're here. Now, Quetzalcoatl was told his people to travel, and to stay and live in this Four Corners area, and to live from the earth as it is dry as it would be in the future, to teach mankind how to survive in a hostile land, and that they had to connect with the earth to grow blue corn. If they didn't connect with the earth, they would die. Now I tell you, the life of a Hopi in Third Mesa is rather miraculous. They're very magical and spiritual people, even to this day, even though they're now driving cars and stuff, eating meat. But I can tell you that there's still some spirituality there, and what they know about Fatima would shock you. They're not going to tell archaeologists this because they don't trust the archaeologists. All the people writing books about the Hopi, uh huh. The Hopi are jokesters. They pulled pranks on all these archaeologists. How do I know? I spoke with the Hopi. I was with the Two-Armed Priest for a long time, and he told me things I had no idea he knew about South America, about alien contact, about Quetzalcoatl, and the story by which the the Pahana would be there and prove who he was. Let's take you back real quick. My first session, my very first session with Ed Dames, way back in SciTech years ago. SciTech isn't isn't anymore.
 
 [01:07:22] Art Bell:  
 Right.
@@ -1115,7 +1115,7 @@ All right.
 So it's over.
 
 [01:27:24] Art Bell:  
-Well, I I didn't think there was a curse on me in the first place.
+Well, I didn't think there was a curse on me in the first place.
 
 [01:27:27] Aaron C. Donahue:  
 It was never supposed to be. It was never supposed to be that way. You know, life is funny. You have all this irony, and and you know, in my in my last show with a pinion, and the thing is, I'm here to make sure Christianity goes away. Not here. I don't want Christianity to be on the planet.
@@ -1289,7 +1289,7 @@ Yeah, I was the I brought his attention. I brought the attention to it. I was th
 Well, I'm telling you, you guys are less than six degrees apart. Definitely, you ought to be friends. It seems to me.
 
 [01:40:49] Aaron C. Donahue:  
-I I have been asking myself the same question. Why does he not just give up his ego and join me together? Ed and I could do amazing things. I brought him to the silver screen. I don't want to be the guy out front. He is supposed to be the spokesman for Lucifer. Now I'm doing it.
+I have been asking myself the same question. Why does he not just give up his ego and join me together? Ed and I could do amazing things. I brought him to the silver screen. I don't want to be the guy out front. He is supposed to be the spokesman for Lucifer. Now I'm doing it.
 
 [01:41:05] Art Bell:  
 By the way, by the way, by by the way, you may recall Ed said that he remote remote viewed Lucifer, and it is my considered opinion that Ed has never quite been the same since.
@@ -1307,7 +1307,7 @@ Ed knows that he turned his back on the father of the human race. He just doesn'
 No, I would think not.
 
 [01:41:47] Aaron C. Donahue:  
-I'm reserving for Ed Dames because I love the guy. I have an open door policy. You can only you can only turn your back from me, and you know Ed is allowed to come back in, and I'll give him his position. I'll give him his fame and his fortune and his is. I'll give him respect. I'll give him the data. I you realize that I used I offered Ed Dames the Social Security number. By the way, I can get SSI numbers. That's historical data, numerical, easy, smeezy for me. I can do it. I I offered the Social Security number of the BTK killer before he was found, and Ed refused it, knowing that I have this technology and can do it and have proven it.
+I'm reserving for Ed Dames because I love the guy. I have an open door policy. You can only you can only turn your back from me, and you know Ed is allowed to come back in, and I'll give him his position. I'll give him his fame and his fortune and his is. I'll give him respect. I'll give him the data. I you realize that I used I offered Ed Dames the Social Security number. By the way, I can get SSI numbers. That's historical data, numerical, easy, smeezy for me. I can do it. I offered the Social Security number of the BTK killer before he was found, and Ed refused it, knowing that I have this technology and can do it and have proven it.
 
 [01:42:29] Art Bell:  
 So you you two do at times communicate somehow.
@@ -1637,7 +1637,7 @@ My name is Steve. I'm in Northern California.
 All right.
 
 [02:03:10] Caller 12 (Steve):  
-I'm so happy that you've gotten over your animosity towards people called Steve. My question for Aaron. Aaron, I I feel that you have a lot better ideas than the people who are involved with any other religion with which I'm familiar I myself have no belief system I simply seek the truth and always have sir
+I'm so happy that you've gotten over your animosity towards people called Steve. My question for Aaron. Aaron, I feel that you have a lot better ideas than the people who are involved with any other religion with which I'm familiar I myself have no belief system I simply seek the truth and always have sir
 
 [02:03:39] Aaron C. Donahue:  
 We're on the same page there. I'm also a seeker.
@@ -1943,7 +1943,7 @@ For her, that may be real. To me, it's symbolic. Now, I was a Satanist. I mean, 
 Well, that's that. There's something to that.
 
 [02:18:40] Aaron C. Donahue:  
-Yeah. So, I mean, she she has developed her own mythology, and Satanists do that all the time. Yeah. Wonderful people. They really are harmless, wonderful people.
+Yeah. So, I mean, she has developed her own mythology, and Satanists do that all the time. Yeah. Wonderful people. They really are harmless, wonderful people.
 
 [02:18:48] Art Bell:  
 Certainly got put a chill down my spine. I mean, you could hear the absolute conviction with which she said it, as much as any Christian praising God
@@ -2087,7 +2087,7 @@ I'll take that as a yes.
 Well, that is a hell of a story, though. If it is, there something to that, Aaron? Without going into
 
 [02:23:00] Aaron C. Donahue:  
-No, there there is nothing to that. To take that literally, it's wrong. I love my parents and I respect them deeply, and I I wouldn't say anything negative about them here before millions of people. So I I realize the question is very interesting. There's some there's an aspect to this that has nothing to do with my parents, but rather the type of environment that I'd been thrown into that did not appreciate my spiritual knowledge. I was born with my spiritual eye wide open.
+No, there there is nothing to that. To take that literally, it's wrong. I love my parents and I respect them deeply, and I wouldn't say anything negative about them here before millions of people. So I realize the question is very interesting. There's some there's an aspect to this that has nothing to do with my parents, but rather the type of environment that I'd been thrown into that did not appreciate my spiritual knowledge. I was born with my spiritual eye wide open.
 
 [02:23:24] Art Bell:  
 So it's metaphorical.

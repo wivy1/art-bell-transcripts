@@ -561,7 +561,7 @@ All right, these are the kinds of things that start to get my palms sweaty and r
 
 Last night on UFO Report, and I really found that program enlightening, John. At one and I've never seen this before.
 
-At one point, they showed on camera quite a clear shot of an implant that was removed from a man's body. You you saw that, didn't you? What what was that, John? It was I forget what they said that it was made of. Trace metals, I remember that, and the main makeup was what?
+At one point, they showed on camera quite a clear shot of an implant that was removed from a man's body. You saw that, didn't you? What what was that, John? It was I forget what they said that it was made of. Trace metals, I remember that, and the main makeup was what?
 
 [00:58:42] John Lear:  
 Silica, sand.
@@ -1079,7 +1079,7 @@ That sounds good.
 All right, thanks. You would die of fright. Are they able to appear to us in a form different than that which would cause us to die of fright?
 
 [01:29:31] John Lear:  
-Apparently, some of them can do that. But according to some of the abduction stories, they hide themselves. You you can't get a look. You can see their shape, but you can't see their face. And that's prevalent.
+Apparently, some of them can do that. But according to some of the abduction stories, they hide themselves. You can't get a look. You can see their shape, but you can't see their face. And that's prevalent.
 
 If you read John Mack's book, that's prevalent throughout all the abductions. Is they cannot see the face.
 
@@ -1741,7 +1741,7 @@ And this is a concept that Thorne has been preaching for about 10 years, and I, 
 Supposedly every galaxy has its own black hole, and as far as wormholes, I don't think that's how it works. But go ahead.
 
 [01:55:16] Caller 24:  
-Well, it it has to do with the space-time continuum. And listen to Thorne. Of course, Thorne's an old an old an old buddy of mine.
+Well, it has to do with the space-time continuum. And listen to Thorne. Of course, Thorne's an old an old an old buddy of mine.
 
 And at first, it's inconceivable. If you look at the spacetime continuum, it is a viable concept.
 

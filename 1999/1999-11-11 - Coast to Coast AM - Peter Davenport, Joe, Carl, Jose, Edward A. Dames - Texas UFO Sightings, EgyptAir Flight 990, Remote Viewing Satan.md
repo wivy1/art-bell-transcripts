@@ -11,10 +11,10 @@ From the high desert and the Great American Southwest, I bid you all good evenin
 Thank you, Art. Greetings from Seattle once again. Boy, am I looking forward to this program tonight. This is the type of I know we've done a lot of programs together, but I think this is going to be a very, very interesting one for our listeners. You know, as I was sitting here during the first part of the program listening, it occurred to me that if we're not careful, there's going to be a rating system imposed on radio programs before we know it.
 
 [00:05:19] Art Bell:  
-I I know I've thought that about my program Peter for a long time now. They're going to get me. It's just a matter of time. But that's all right. Until then, I'll have fun.
+I know I've thought that about my program Peter for a long time now. They're going to get me. It's just a matter of time. But that's all right. Until then, I'll have fun.
 
 [00:05:27] Peter Davenport:  
-I I have similar concerns every once in a while, but it occurs to me that we we may have a few listeners who to get through these UFO programs may need a a sedative or two, whether prescribed by their physician or their favorite bartender. I don't know, but tonight's program, if if they're going to sit through this one, they might want to make sure they have a refill on that prescription and a designated driver, because I think we've got we put together a pretty good program. And
+I have similar concerns every once in a while, but it occurs to me that we may have a few listeners who to get through these UFO programs may need a a sedative or two, whether prescribed by their physician or their favorite bartender. I don't know, but tonight's program, if if they're going to sit through this one, they might want to make sure they have a refill on that prescription and a designated driver, because I think we've got we put together a pretty good program. And
 
 [00:05:56] Art Bell:  
 Yeah, we're going to be talking ultimately to two major airline pilots, well, pilot and I think co-pilot, who saw the same thing. I mean, this is really serious. Close encounters of the third kind. You want to report one of those things? No, not me. Or whatever it was they said. Well, tonight we're actually having the pilots, the FAA controller, who are going to report one of these things. I don't think it's ever been done before. So, at any rate, Peter, before we get to all of that, you have some even closer in breaking news, right?
@@ -867,7 +867,7 @@ Well, I'm not so sure it was irresponsible. I mean, you know, the military does 
 Over Dallas.
 
 [01:00:47] Captain Carl:  
-It wouldn't happen over Dallas, Texas, right? It would be over the Adriatic, you know, to deal with the Bosnian operation or something like that. You know, we we would refuel out there and and and turn things off. But well,
+It wouldn't happen over Dallas, Texas, right? It would be over the Adriatic, you know, to deal with the Bosnian operation or something like that. You know, we would refuel out there and and and turn things off. But well,
 
 [01:01:00] Art Bell:  
 Irresponsible, I guess, is a strong word. But in very busy airspace up at the altitude where you guys fly, it it is sort of it is sort of irresponsible, it seems to me. So as you point out, they'd probably be somewhere else. You seemed very anxious to have this reported. We talked to Joe, the air traffic controller, and he said you seemed very anxious to have this reported to somebody.
@@ -882,7 +882,7 @@ At all. Captain, how do you feel about reporting? Both of you feel about reporti
 I do not. Personally, I do not.
 
 [01:02:49] Captain Carl:  
-Yeah. Doesn't bother me. We we all saw something. We all have a pretty consistent view as to what it was. existed or it didn't exist? And say what you will, but we saw the objects, and nobody knows what they were, and nobody has anything on radar.
+Yeah. Doesn't bother me. We all saw something. We all have a pretty consistent view as to what it was. existed or it didn't exist? And say what you will, but we saw the objects, and nobody knows what they were, and nobody has anything on radar.
 
 [01:03:13] Art Bell:  
 In your years of flying, have you seen anything like it before?
@@ -999,7 +999,7 @@ Both saw something similar to what you saw go shooting by them and shook them up
 Go for it, Carl.
 
 [01:08:28] Captain Carl:  
-No, I I would like to hear more from air traffic control, just to just to know how exhaustive or how thorough a a after action investigation they conducted, just to see if anybody had any kind of traffic in any other sectors. May the only other explanation I could come up with for what we saw, for for were not three transport category aircraft, Would be. I'm not sure if this is really possible, and it doesn't seem to be possible on a night like the night we had the other night. But perhaps it was some kind of reflection of actual aircraft that were much much further away than than than they appeared, off of some layer in the atmosphere that that I'm not aware of. I'm not even sure that's possible. I've heard like a reverse mirage effect or something like
+No, I would like to hear more from air traffic control, just to just to know how exhaustive or how thorough a a after action investigation they conducted, just to see if anybody had any kind of traffic in any other sectors. May the only other explanation I could come up with for what we saw, for for were not three transport category aircraft, Would be. I'm not sure if this is really possible, and it doesn't seem to be possible on a night like the night we had the other night. But perhaps it was some kind of reflection of actual aircraft that were much much further away than than than they appeared, off of some layer in the atmosphere that that I'm not aware of. I'm not even sure that's possible. I've heard like a reverse mirage effect or something like
 
 [01:09:27] Jose:  
 That.
@@ -1007,7 +1007,7 @@ That.
 Well, that's kind of interesting hearing that. You know, I think it'd be kind of kind of difficult at that time.
 
 [01:09:36] Captain Carl:  
-Well, the only reason I I I just discount that theory. I mean, I brought it up because I'm just looking for possibilities. But the reason I discount that theory is because. a nice, clear, cold night like that, I don't think any kind of inversion layer would exist, and the upper altitude winds would certainly destroy it. But I just have absolutely no other explanation. And again, the thing that still lingers to pique my curiosity is the fact that we all saw it. The lights were very bright. They should have been very close, and there was nothing on radar at all. Exactly.
+Well, the only reason I just discount that theory. I mean, I brought it up because I'm just looking for possibilities. But the reason I discount that theory is because. a nice, clear, cold night like that, I don't think any kind of inversion layer would exist, and the upper altitude winds would certainly destroy it. But I just have absolutely no other explanation. And again, the thing that still lingers to pique my curiosity is the fact that we all saw it. The lights were very bright. They should have been very close, and there was nothing on radar at all. Exactly.
 
 [01:10:12] Jose:  
 I would go the same way and think with that whole situation. It does awaken me a little bit more. I never thought I would see anything like that whatsoever. I've heard people say things, and you're very skeptic about what they say and what you see, and what they would do, but you just never know. And now you fly with a different perspective. You really do. You have a lot of fun. Actually, look up out there at night, especially at night now.
@@ -1363,7 +1363,7 @@ Well, and other enigma.
 Enigma. Yeah, that's right.
 
 [01:46:46] Edward A. Dames:  
-Well, anom anomalies. We we have to remember that as humans, you know, thinking for ourselves as as a sensory system, we're really we're bandwidth limited in terms of our eyesight. We can only see so far, just a little bit into the ultraviolet, a little bit into the infrared. If we're lucky, sometimes.
+Well, anom anomalies. We have to remember that as humans, you know, thinking for ourselves as as a sensory system, we're really we're bandwidth limited in terms of our eyesight. We can only see so far, just a little bit into the ultraviolet, a little bit into the infrared. If we're lucky, sometimes.
 
 [01:47:07] Art Bell:  
 That's true.
@@ -1504,7 +1504,7 @@ It is indeed. I am Art Bell. Ed Dames is my guest, Major Ed Dames, PsiTech's Ed 
 Good morning, and when I say take action, I mean if it bothers you, turn it off. If it bothers your children, then it certainly might. Get them out of the room. This is adult time. After one o'clock, after one o'clock here on the West Coast, and even later than that on the East Coast. So, more of Ed Dames in a moment. We're going to talk about Last Christmas.
 
 [02:00:18] Art Bell:  
-I would like to mention, by the way, that tomorrow night Barbara Simpson is going to be here. She'll be filling in tomorrow night, and her guest is going to be James Redfield, author of The Celestine Prophecy. That's going to be a good one. That's tomorrow night, right here with Barbara Simpson. KSFO's Barbara Simpson. That's where she. That's the alma mater, KSFO in San Francisco, our affiliate in San Francisco, and I think you're going to like Barbara. So if you haven't heard her, tomorrow night would be a good night to catch her. James Redfield, author of The Celestine Prophecy. Now. Now back to Major Ed Dames. Ed, it was last Christmas you did something that I didn't think you should do. You remote viewed Satan. Was it about Christmas time? I think actually, and I I guess I had a talk with you, and I I cautioned you and warned you and worried about you and I thought, boy, I don't know. Remote viewing, Satan, maybe not such a cool idea. And I remember asking you as we talked about the results of that remote viewing, whether the entity or the whatever it is you want to call it that you encountered was aware that you were looking. And I recall you saying yes. And am I on track so far? Is this all right?
+I would like to mention, by the way, that tomorrow night Barbara Simpson is going to be here. She'll be filling in tomorrow night, and her guest is going to be James Redfield, author of The Celestine Prophecy. That's going to be a good one. That's tomorrow night, right here with Barbara Simpson. KSFO's Barbara Simpson. That's where she. That's the alma mater, KSFO in San Francisco, our affiliate in San Francisco, and I think you're going to like Barbara. So if you haven't heard her, tomorrow night would be a good night to catch her. James Redfield, author of The Celestine Prophecy. Now. Now back to Major Ed Dames. Ed, it was last Christmas you did something that I didn't think you should do. You remote viewed Satan. Was it about Christmas time? I think actually, and I guess I had a talk with you, and I cautioned you and warned you and worried about you and I thought, boy, I don't know. Remote viewing, Satan, maybe not such a cool idea. And I remember asking you as we talked about the results of that remote viewing, whether the entity or the whatever it is you want to call it that you encountered was aware that you were looking. And I recall you saying yes. And am I on track so far? Is this all right?
 
 [02:02:06] Edward A. Dames:  
 Well, as a professional remote viewer, I conducted what I call a topical search. What's called a topical search, we do not take the existence of something that may be apocryphal as a given. There may not be a Satan; it may only exist in the minds of man, or culturally, or something like that. So we conduct a series of technically probing probes when we don't know if the question is correct to see what we are dealing with, and based upon what falls out of six or seven TRV probes, we then have an idea what we're dealing with.
@@ -1668,7 +1668,7 @@ No.
 What?
 
 [02:12:19] Edward A. Dames:  
-No, no. I I just wanted to allegorically stand at that point and look back in time at my life.
+No, no. I just wanted to allegorically stand at that point and look back in time at my life.
 
 [02:12:27] Art Bell:  
 Yes.
@@ -1799,7 +1799,7 @@ Yes.
 All right. Correct. All right. Here are the numbers. Three numbers, 1-888-878-0333. That's 1-888-878-0333, or 1-877-878-1777. And I really do personally recommend them to you, particularly the the first one. Now, GRV is not for everybody, is it, Ed?
 
 [02:22:19] Edward A. Dames:  
-No, it requires dedication and commitment to master the intermediate skills, skills that would essentially allow you to solve the problem of what brought like 990 down, or what that object was that your pilots earlier reported, that will require at least four months of instruction. It's 10 hours of instruction on both the tapes. We we are offering $70 off the the price last year's price of those tapes to as an incentive to buyers. So we want we've sold about 12,000 copies of tapes. So we have a lot of people out there who are on the same sheet of music. This is a standardized procedure. It's not a close your eyes, lay lay down, relax, and tell me what you see type of thing. It's very rigorous. Your eyes are open.
+No, it requires dedication and commitment to master the intermediate skills, skills that would essentially allow you to solve the problem of what brought like 990 down, or what that object was that your pilots earlier reported, that will require at least four months of instruction. It's 10 hours of instruction on both the tapes. We are offering $70 off the the price last year's price of those tapes to as an incentive to buyers. So we want we've sold about 12,000 copies of tapes. So we have a lot of people out there who are on the same sheet of music. This is a standardized procedure. It's not a close your eyes, lay lay down, relax, and tell me what you see type of thing. It's very rigorous. Your eyes are open.
 
 [02:23:04] Art Bell:  
 With 12,000 people now, Ed, remote viewing. Have you at any point noticed any sort of sea change in what you're able to do or what you encounter as a result of that many people being out there?
@@ -1982,7 +1982,7 @@ Where did you hear that, Art? Where did you pick up that term?
 Let me ask you a question.
 
 [02:34:33] Art Bell:  
-I have my sources. I I can tell you're shocked at the question.
+I have my sources. I can tell you're shocked at the question.
 
 [02:34:38] Edward A. Dames:  
 Yes, I am. It's rather personal. I was five of MJ5. There were you were I I think I I've heard of MJ5 before. Yes.
@@ -2030,7 +2030,7 @@ We were actually at one point. There was a. You know how you buzz someone with a
 Well, you remember you and I were discussing the ranch that Nids sponsors and what it would take to get one to land, and you remember you mentioned a mother and a child.
 
 [02:37:35] Edward A. Dames:  
-As the years went by, we began to realize that we we were being dealt with like not only as children but almost monkeys, as a very primitive race. And so, using technical remote viewing, we could get behind the agendas of these visitors. Let's call them.
+As the years went by, we began to realize that we were being dealt with like not only as children but almost monkeys, as a very primitive race. And so, using technical remote viewing, we could get behind the agendas of these visitors. Let's call them.
 
 [02:37:52] Art Bell:  
 But you said a mother and an infant. The love between them would bring this contact about. That's the essence of what you said.
@@ -2138,7 +2138,7 @@ Relatively safe.
 Okay. And are there many others like it?
 
 [02:46:50] Edward A. Dames:  
-I don't. I I have not perceived many others, but a number of other places in the world that I know would be safe. And one of the largest criteria is fresh water. I mentioned that before.
+I don't. I have not perceived many others, but a number of other places in the world that I know would be safe. And one of the largest criteria is fresh water. I mentioned that before.
 
 [02:47:02] Art Bell:  
 Yes.
@@ -2182,7 +2182,7 @@ It's a good advanced target because it deals with physics, and I can present the
 Were to see a gigantic spike there, I'd be concerned. If you
 
 [02:49:55] Edward A. Dames:  
-Well, I would wouldn't not be perceiving it, of course, as a spike. Only allegorically, I would be perceiving the actual physicality. Yes. The of the event, what is happening at both the the atomic cloud level, all the way up to the macrocosmic world in the laboratory itself, or hopefully, it's confined to the laboratory and to whatever they're using, linear accelerator or what, and be able to describe it somewhat, and then relook relook the experiment for the details, describe it in a general fashion, then use more technical remote viewing sessions to go back in and explore each aspect of what I might find.
+Well, I would wouldn't not be perceiving it, of course, as a spike. Only allegorically, I would be perceiving the actual physicality. Yes. The of the event, what is happening at both the atomic cloud level, all the way up to the macrocosmic world in the laboratory itself, or hopefully, it's confined to the laboratory and to whatever they're using, linear accelerator or what, and be able to describe it somewhat, and then relook relook the experiment for the details, describe it in a general fashion, then use more technical remote viewing sessions to go back in and explore each aspect of what I might find.
 
 [02:50:36] Art Bell:  
 Okay, put it on your list.
@@ -2218,13 +2218,13 @@ Yes, we're looking at. In fact, the ocean levels are rising now, as you know. Th
 Right.
 
 [02:53:57] Edward A. Dames:  
-They're losing two of their atolls now. population has actually had to move off the the atolls. The atolls are being inundated, literally. They they're three they're three to six feet above the waterline, and they're about to become submerged. They're becoming submerged. So the water levels are rising faster. They will not be islands. They'll be hazards to shipping.
+They're losing two of their atolls now. population has actually had to move off the atolls. The atolls are being inundated, literally. They they're three they're three to six feet above the waterline, and they're about to become submerged. They're becoming submerged. So the water levels are rising faster. They will not be islands. They'll be hazards to shipping.
 
 [02:54:20] Edward A. Dames:  
 Yes. Speed bumps.
 
 [02:54:24] Art Bell:  
-Speed bumps. Can you? I I know timelines are hard, but if you're pressed, these changes with our sun and with our weather, they're so important and will affect so many. How close is it getting? Is there any? What's your best best estimate?
+Speed bumps. Can you? I know timelines are hard, but if you're pressed, these changes with our sun and with our weather, they're so important and will affect so many. How close is it getting? Is there any? What's your best best estimate?
 
 [02:54:48] Edward A. Dames:  
 Yeah, it's happening now. It's happening right now. If you look at India, the super cyclones. Oh, I know.
@@ -2269,7 +2269,7 @@ Is not an inoculation. It is not a polyvalent vaccine. It is nothing biological 
 Yes, a very
 
 [03:03:03] Edward A. Dames:  
-Cavalier approach during the McCarthy era, the dark, dark age of America culture. But that does not happen any longer. It happens in totalitarian dictatorships, but not here. That is not what is going on up there. I mentioned that one of one of the sets of uses of the of the chemtrails is an experiment, and I think for the first time on your show, I I I mentioned that I could not tell you what that is.
+Cavalier approach during the McCarthy era, the dark, dark age of America culture. But that does not happen any longer. It happens in totalitarian dictatorships, but not here. That is not what is going on up there. I mentioned that one of one of the sets of uses of the of the chemtrails is an experiment, and I think for the first time on your show, I mentioned that I could not tell you what that is.
 
 [03:03:36] Art Bell:  
 Yes, you did
@@ -2299,7 +2299,7 @@ He did make that prediction, actually.
 Yeah, he said there were going to be plagues in Africa by the end of last year that would kill maybe millions a week.
 
 [03:05:08] Art Bell:  
-No, actually, what he said, what I recall, he said was that there would be a a fungus that would begin in Africa, that would begin to kill green things. And you know there was a story about a fungus in Africa that I read that you might have heard, caller, because I read it several times. That is doing exactly that.
+No, actually, what he said, what I recall, he said was that there would be a fungus that would begin in Africa, that would begin to kill green things. And you know there was a story about a fungus in Africa that I read that you might have heard, caller, because I read it several times. That is doing exactly that.
 
 [03:05:27] Caller 1 (Scott):  
 It's now in Texas.
@@ -2491,7 +2491,7 @@ On the on the JFK assassination.
 Sure.
 
 [03:13:56] Edward A. Dames:  
-There was a device inside of the car. It was not a handheld device. It was built into the front, the car itself, the dashboard. It was fired remotely. I'm not going to say how far away, but it was fired remotely. The flechette that penetrated JFK's Adam's apple was fired from that device. A flechette is a small rocket-like aluminum or titanium or hard metallic rocket, and it doesn't expand like a bullet and just goes straight. And it went through his Adam's apple, out the back of his neck. That particular thing was fired from inside the car. The high-velocity, heavy-caliber rounds, of course, were fired from outside, but the coup de grace was meant to be delivered from inside the car. So it was set up. And you know, I'm not big on conspiracies, but and I did, I was not prepared to accept the technical remote viewing results of this. I didn't want to believe it, but when you do this, when you engage in DRV, you've got to you've got to accept the the data whether you like it or not, and this happened to be the data.
+There was a device inside of the car. It was not a handheld device. It was built into the front, the car itself, the dashboard. It was fired remotely. I'm not going to say how far away, but it was fired remotely. The flechette that penetrated JFK's Adam's apple was fired from that device. A flechette is a small rocket-like aluminum or titanium or hard metallic rocket, and it doesn't expand like a bullet and just goes straight. And it went through his Adam's apple, out the back of his neck. That particular thing was fired from inside the car. The high-velocity, heavy-caliber rounds, of course, were fired from outside, but the coup de grace was meant to be delivered from inside the car. So it was set up. And you know, I'm not big on conspiracies, but and I did, I was not prepared to accept the technical remote viewing results of this. I didn't want to believe it, but when you do this, when you engage in DRV, you've got to you've got to accept the data whether you like it or not, and this happened to be the data.
 
 [03:15:08] Art Bell:  
 Speaking of data,
@@ -2500,7 +2500,7 @@ Speaking of data,
 Military team did this, by the way.
 
 [03:15:10] Art Bell:  
-Yeah, the the data that you've most recently uncovered that actually has you thinking about retiring. Is that is is that something that you know is going to occur now, Ed?
+Yeah, the data that you've most recently uncovered that actually has you thinking about retiring. Is that is is that something that you know is going to occur now, Ed?
 
 [03:15:27] Edward A. Dames:  
 In other words, no, no, it deals with me personally, or it deals. Oh, I read.

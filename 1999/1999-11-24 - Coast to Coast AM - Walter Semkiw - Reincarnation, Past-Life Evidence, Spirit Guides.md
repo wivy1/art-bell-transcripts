@@ -856,7 +856,7 @@ Sure.
 You said in the beginning we don't really have an ego, and we and that's right. We're babies and we're children and we're innocent and we haven't really built the ego yet. It's a slow, ongoing, continuous process through adulthood. But also at the end of life, we tend to sublimate the ego. So it kind of comes and then goes.
 
 [01:14:46] Walter Semkiw:  
-Right. No, I think you know, and it's an interesting thing in principle in embryology is that I think the term is phylogeny follows ontogeny. That the development of the embryo follows the development of the species. and in the same way, I think that the evolution of a soul over many, many lifetimes is sort of reflected in the individual lifetime of one person. Where, as children, we're all kind of helpless and powerless, and the first thing we have to do is is learn to survive and become powerful. And in in the process, a lot of times we do dumb things, and and and you know, people who are most likely to hurt other people are are males between the age of like twenty and thirty.
+Right. No, I think you know, and it's an interesting thing in principle in embryology is that I think the term is phylogeny follows ontogeny. That the development of the embryo follows the development of the species. and in the same way, I think that the evolution of a soul over many, many lifetimes is sort of reflected in the individual lifetime of one person. Where, as children, we're all kind of helpless and powerless, and the first thing we have to do is is learn to survive and become powerful. And in the process, a lot of times we do dumb things, and and and you know, people who are most likely to hurt other people are are males between the age of like twenty and thirty.
 
 [01:15:35] Art Bell:  
 Yeah, I had my, you know, I did that. I hurt people. Yeah,
@@ -871,7 +871,7 @@ That's right. And
 And I think basically that's that's the whole process of incarnating into Earth in a nutshell.
 
 [01:16:05] Art Bell:  
-I know, but where is the progression? That's what is missing for me in in the concept of reincarnation. In other words, we still have to begin as babies without an ego, without spirituality specifically, and we progress. We get an ego. We begin to mellow as we age. We become more spiritual until the end, when our ego sort of leaves, and we tend to take earthly possessions and say, "The hell with this! Who needs them?"
+I know, but where is the progression? That's what is missing for me in the concept of reincarnation. In other words, we still have to begin as babies without an ego, without spirituality specifically, and we progress. We get an ego. We begin to mellow as we age. We become more spiritual until the end, when our ego sort of leaves, and we tend to take earthly possessions and say, "The hell with this! Who needs them?"
 
 [01:16:35] Walter Semkiw:  
 Well, there definitely is a progression, and people. One thing that's also very obvious to me in doing this research, past life research, is people bring in their level of spiritual progression from before. And the reason that I'm talking you to you today, and the reason that I've done all this research and have pursued it, is because I worked on all this stuff before, and I brought it with me. And I remember in another life.
@@ -880,13 +880,13 @@ Well, there definitely is a progression, and people. One thing that's also very 
 In another life, is that what you mean?
 
 [01:17:08] Walter Semkiw:  
-Yeah, yeah. Oh, yeah. You you definitely a person's level of spiritual awareness. Pretty much, you you start off where you left off, and I remember I was a very philosophical metaphysical kind of person before, and basically I'm picking up where I left off before.
+Yeah, yeah. Oh, yeah. You you definitely a person's level of spiritual awareness. Pretty much, you start off where you left off, and I remember I was a very philosophical metaphysical kind of person before, and basically I'm picking up where I left off before.
 
 [01:17:26] Art Bell:  
 Well, why would a very philosophical metaphysical person become a very hands-on kind of profession like you have, becoming a doctor a physician? Why why wouldn't you gravitate toward I don't know being in a seminary or visiting the Dalai Lama or whatever?
 
 [01:17:48] Walter Semkiw:  
-Well, I think there's several reasons for it. One, I think that and and another thing that I want to explain again based on this kind of research that I've done and seeing how these karmic connections that I've had have come into my life over time, it's very clear to me that we all have a predestined life path, and in in the book I call it your itinerary. And before you're ever born, you plan out what you have to do based on shared karma that you have with people and emotional attachments, as well as goals.
+Well, I think there's several reasons for it. One, I think that and and another thing that I want to explain again based on this kind of research that I've done and seeing how these karmic connections that I've had have come into my life over time, it's very clear to me that we all have a predestined life path, and in the book I call it your itinerary. And before you're ever born, you plan out what you have to do based on shared karma that you have with people and emotional attachments, as well as goals.
 
 [01:18:25] Art Bell:  
 Are we like marionettes?
@@ -909,7 +909,7 @@ Progress or regress.
 Right.
 
 [01:19:51] Art Bell:  
-All right. I've heard a lot of people talk about reincarnation, as you are now speaking of it. But I have never heard anybody put forth the theory or the I'm sure you would say fact that not only do we reincarnate, but we reincarnate physically. In other words, we always imagine a spirit, a spiritual soul that we have that that may reincarnate, but that it might come down in an entirely different body that has no physical likeness whatsoever to the prior physical body occupied. But you're saying that the proof lies in in the fact that that actually we come back looking much like our prior life.
+All right. I've heard a lot of people talk about reincarnation, as you are now speaking of it. But I have never heard anybody put forth the theory or the I'm sure you would say fact that not only do we reincarnate, but we reincarnate physically. In other words, we always imagine a spirit, a spiritual soul that we have that that may reincarnate, but that it might come down in an entirely different body that has no physical likeness whatsoever to the prior physical body occupied. But you're saying that the proof lies in the fact that that actually we come back looking much like our prior life.
 
 [01:20:40] Walter Semkiw:  
 Yeah, it seems like there's like a spiritual genetic code, and there's like a imprint or fingerprint that our spirits kind of have. And then when a spirit puts down another body, it has the same traits, and and actually and personality traits are the same too, you know, and it doesn't mean that you're always going to do the same thing and or do the same work. Though there is a tendency towards that, but the way that you approach things
@@ -957,7 +957,7 @@ Well, let me give you the specific example of what's happened in my life, and it
 I know.
 
 [01:24:29] Walter Semkiw:  
-You you just connect with the person, and there's no logical reason why it should happen the way it did.
+You just connect with the person, and there's no logical reason why it should happen the way it did.
 
 [01:24:34] Art Bell:  
 And you know instantly. Right. There, there. It really, it's not one of those slow building things that happened to me with my current wife, Ramona. That we knew we we looked into each other's eyes at the moment we met, and within days we knew beyond any shadow of any doubt this was it. Period.
@@ -1059,7 +1059,7 @@ And has come up, doctor, with actual facts that he has gone and checked out in d
 That'd be great.
 
 [01:35:59] Art Bell:  
-And so I'm kind of a believer in all of this, but I am curious about the process, which of course, as you said, would call for speculation. I thought perhaps, since you've tracked one life to the next, that you you might lean toward a conclusion based on your evidence that there is a span of time that passes between incarnations, or perhaps not. Perhaps after all, what would account, for example, for children that are here for a very short span of time? What would account for aborted children? What would account for the four-year-old that dies of cancer? Maybe these spans of time are in that arena, or maybe there's a kind of a staging area?
+And so I'm kind of a believer in all of this, but I am curious about the process, which of course, as you said, would call for speculation. I thought perhaps, since you've tracked one life to the next, that you might lean toward a conclusion based on your evidence that there is a span of time that passes between incarnations, or perhaps not. Perhaps after all, what would account, for example, for children that are here for a very short span of time? What would account for aborted children? What would account for the four-year-old that dies of cancer? Maybe these spans of time are in that arena, or maybe there's a kind of a staging area?
 
 [01:36:49] Walter Semkiw:  
 Yeah, I really don't know. You know, I don't know the specifics. I have my own personal intuitions on how it works, but one thing you know, I do really want to do is kind of separate what I know based on evidence and what speculation. Fair
@@ -1636,7 +1636,7 @@ Hi. How are you? My name is Robert. I'm an amateur radio operator. I'm not going
 I would have to do that because I would need your address.
 
 [02:20:57] Caller 8 (Robert):  
-Okay, I have a liberal arts degree and a theater degree from a community college, and I'm working on a psychology degree. And I wanted to ask him about the biological process involved in in in reincarnation. Now I've experienced things where I've actually had a woman come up to me and tell me that she has been searching for me her whole life that I was her. That she came to America just to find me.
+Okay, I have a liberal arts degree and a theater degree from a community college, and I'm working on a psychology degree. And I wanted to ask him about the biological process involved in reincarnation. Now I've experienced things where I've actually had a woman come up to me and tell me that she has been searching for me her whole life that I was her. That she came to America just to find me.
 
 [02:21:26] Art Bell:  
 Oh, my.
@@ -2083,7 +2083,7 @@ And the same to you.
 And that's about it for tonight.
 
 [02:43:05] Art Bell:  
-All right. All righty. All right. The Northeast is absolutely short-spoken this morning. Happy Thanksgiving. Well, the very same to all of you out there, whether you plan to indulge in that foul turkiness or not. Actually, in in our home, we have a choice: turkey and roast, and for me it's the roast, and I watch the others imbibe the turkey. East of the Rockies, you're on the air. Hello.
+All right. All righty. All right. The Northeast is absolutely short-spoken this morning. Happy Thanksgiving. Well, the very same to all of you out there, whether you plan to indulge in that foul turkiness or not. Actually, in our home, we have a choice: turkey and roast, and for me it's the roast, and I watch the others imbibe the turkey. East of the Rockies, you're on the air. Hello.
 
 [02:43:41] Caller 16:  
 Hey Art, how you doing?

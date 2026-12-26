@@ -320,7 +320,7 @@ Let me stop you there, Ed.
 Okay. Let me
 
 [00:36:04] Richard C. Hoagland:  
-Stop you there. The two pieces of data I can absolutely attest to tonight: the single frame photo AS14-66-9301, which you have. All right, that's the that's the single Hasselblad showing you putting up the camera underneath some of this stuff, looking north, and then the mosaic we have that Shepard took, which has another frame of you taken a few seconds later, which are two separate pictures. We see an optical parallax. We see a physical movement of this stuff west of you on the horizon between the two pictures. Shepard stepped back. He took one. He took that picture right at the base of the ladder. Then he stepped back a few feet and began this this mosaic. The stuff on the horizon physically moves relative to you between these two pictures.
+Stop you there. The two pieces of data I can absolutely attest to tonight: the single frame photo AS14-66-9301, which you have. All right, that's the that's the single Hasselblad showing you putting up the camera underneath some of this stuff, looking north, and then the mosaic we have that Shepard took, which has another frame of you taken a few seconds later, which are two separate pictures. We see an optical parallax. We see a physical movement of this stuff west of you on the horizon between the two pictures. Shepard stepped back. He took one. He took that picture right at the base of the ladder. Then he stepped back a few feet and began this mosaic. The stuff on the horizon physically moves relative to you between these two pictures.
 
 [00:37:00] Art Bell:  
 All right,
@@ -380,7 +380,7 @@ Well, it's consistent with proposed models, but the models were created to expla
 Okay, and the moon also has no liquid on it to speak of. It has a very tiny core. It's virtually a solid substance.
 
 [00:46:24] Richard C. Hoagland:  
-Yep, and the explanation, the conventional explanation was that you have this regolith, this this mass of debris going down hundreds of meters, if not maybe a kilometer, which without water in a vacuum did not provide the attenuation that you get on Earth, and so the seismic waves, the sound waves, the ringing would persist.
+Yep, and the explanation, the conventional explanation was that you have this regolith, this mass of debris going down hundreds of meters, if not maybe a kilometer, which without water in a vacuum did not provide the attenuation that you get on Earth, and so the seismic waves, the sound waves, the ringing would persist.
 
 [00:46:49] Unknown Speaker 1:  
 Okay,
@@ -431,7 +431,7 @@ Okay, there were two, there were two scientists who were looking at the tracking
 Edge of the moon. All right, this is actual 16 millimeter Dac motion picture film showing Earthrise tangentially seen from the command from the lunar module, as it was doing that that precursor test for Apollo 11, looking at the Earth over Mare Smyth, and as it rises, the Earth is so incredibly distorted that the only conclusion is there's some optical medium extending above Mare Smyth, like the remains of a shattered dome. And I will send you this, and I want you to go through it frame by frame by frame, because what happens with the DAC cameras is they would turn them off. You would turn them off in the windows, and the and the film would run down through inertia for several more frames, in effect increasing the exposure length. At the end of the rundown, when the when the film is going through the gate very slowly and the effective exposure is ten times longer than for the normal framing rate, you can actually physically see the remains of the dome structure in on these frames. And this has been shown now to a number of engineers on Apollo, a number of people in Houston, people like Johnson and others. And universally, everyone is dumbfounded by what is visible on this motion picture film. And we're now looking for more motion picture film shot on other missions of similar Earthrise anomalies.
 
 [00:51:34] Edgar Mitchell:  
-Richard, I hear what you're saying. I will agree that there may be anomalies that we need to look at. But you're pushing it when you're really talking about dome structures on the moon, there must be other explanations of it. I'm sure there are other explanations of the anomalies you're looking at, because there are just too many things that legislate. You're stuck on this this theory, and it's just not going to hold water. Well,
+Richard, I hear what you're saying. I will agree that there may be anomalies that we need to look at. But you're pushing it when you're really talking about dome structures on the moon, there must be other explanations of it. I'm sure there are other explanations of the anomalies you're looking at, because there are just too many things that legislate. You're stuck on this theory, and it's just not going to hold water. Well,
 
 [00:52:01] Richard C. Hoagland:  
 All right,
@@ -656,7 +656,7 @@ Was the guy. Yeah. Okay. Sure.
 Sure.
 
 [01:14:56] Richard C. Hoagland:  
-The strobe photography and on the cover of Coronet magazine, there used to be this this frozen image of a droplet of milk.
+The strobe photography and on the cover of Coronet magazine, there used to be this frozen image of a droplet of milk.
 
 [01:15:06] Edgar Mitchell:  
 Exactly,

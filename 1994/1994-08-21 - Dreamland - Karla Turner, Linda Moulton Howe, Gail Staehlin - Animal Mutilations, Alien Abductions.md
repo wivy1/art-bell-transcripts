@@ -250,7 +250,7 @@ He was-he saw it while he was driving home from the grocery store, and he drove 
 Wow.
 
 [00:15:51] Karla Turner:  
-The-the object was hanging above the courthouse, stationary. There was no movement, no sound. It was not glowing with lights, but it was a burnished metallic color, coppery colored. It seemed to be a total sphere, complete sphere. And it was fairly large, given that it was that close, if it was as close as it appeared to be, which was right over the center of town.
+The object was hanging above the courthouse, stationary. There was no movement, no sound. It was not glowing with lights, but it was a burnished metallic color, coppery colored. It seemed to be a total sphere, complete sphere. And it was fairly large, given that it was that close, if it was as close as it appeared to be, which was right over the center of town.
 
 And he watched it, trying to figure out what the object might be-a weather balloon or even a movie prop, as I mentioned in the book. We lived in an area near Dallas where movies were often made on location, and it really, that was all he thought he was seeing, but he watched it for what he consciously perceived to be less than 10 minutes. And when he turned around to walk back down the hill, because he'd given up on figuring it out, a significant amount of time had apparently passed he hadn't been aware of, and it was almost dark, whereas it had been quite daylight when he had gone up the hill.
 
@@ -416,7 +416,7 @@ Well, you had. I can give you a personal opinion. I can't give you a statement b
 Uh-huh.
 
 [00:31:03] Karla Turner:  
-In fact, I jokingly or half-jokingly, talking with another person who's involved in this field a couple of days ago, I said, "You know, maybe abductees isn't the correct term, really, for what we're going through." I said sometimes it does seem like perhaps everyone has had these experiences and always have. Maybe it's just that something is triggering the the species to begin waking up to how to perceive that this is going on, and the waking up process hits individually one at time, and maybe we're seeing a massive movement toward that.
+In fact, I jokingly or half-jokingly, talking with another person who's involved in this field a couple of days ago, I said, "You know, maybe abductees isn't the correct term, really, for what we're going through." I said sometimes it does seem like perhaps everyone has had these experiences and always have. Maybe it's just that something is triggering the species to begin waking up to how to perceive that this is going on, and the waking up process hits individually one at time, and maybe we're seeing a massive movement toward that.
 
 [00:31:32] Art Bell:  
 All right. How are you to know, or how can you be sure, or assure us that the experiences that you became aware of- your- of your own, and of your husband's- were not part of this great false memory syndrome that everybody's talking about?
@@ -828,7 +828,7 @@ And then this being what they propose to do, the purpose of this, it inevitably 
 
 And if that were the case, and you knew that your cows were waking up in this manner, wouldn't it be one of the things you would want them to very much believe? Something you would want to instill in them very deeply to de-emphasize the value of their physical nature and physical existence. Wouldn't, if this is a product you are using in some way, wouldn't you want it to not have placing, be placing a great emphasis on its physical nature?
 
-And one of the things that they very often do tell abductees and contactees is that the, the body is of no importance; it is just a container. Don't worry about it. You know, free yourself from it. They downplay our physical existence very greatly in part of their programming, and I think I can see a reason why they might be doing that.
+And one of the things that they very often do tell abductees and contactees is that the body is of no importance; it is just a container. Don't worry about it. You know, free yourself from it. They downplay our physical existence very greatly in part of their programming, and I think I can see a reason why they might be doing that.
 
 [01:02:48] Art Bell:  
 If they regarded us as we might regard cows who are slowly awakening, yes.
@@ -943,7 +943,7 @@ First of all, I had a question for you. I just was curious. I listened to the la
 
 And as for your guest, Doctor Turner, what exactly are we talking about as far as the numbers go for this kind of this phenomenon? And is it happening worldwide? I mean, outside the country, and is there research being done in other countries?
 
-And also, I had a couple of theories that I wanted to run by you. The- the implant thing, being of organic materials that aren't otherworldly, wouldn't that- isn't the best? I mean, I buy into the theory that that's just simply so they're not detected.
+And also, I had a couple of theories that I wanted to run by you. The implant thing, being of organic materials that aren't otherworldly, wouldn't that- isn't the best? I mean, I buy into the theory that that's just simply so they're not detected.
 
 [01:08:05] Karla Turner:  
 I think that it works that way very often.
@@ -1700,7 +1700,7 @@ Hi, Dr. Turner. I wanted to talk about an off the wall possibility, and that's t
 Well, that's a theory that I've heard expressed before. I mean, maybe it is off the wall. I, I think that we would have to then redefine what we call bringing into being because these things are photographed, videotaped, leave landing traces, permanent ones are on radar. They have a real physicality. If we're creating that, then we might as well call ourselves gods.
 
 [01:56:01] Caller 19 (Mark):  
-I wanted to ask a question about what you said. You said that you thought the beings were more concerned with the physical rather than the the spiritual or mental. Could you explain that in more detail?
+I wanted to ask a question about what you said. You said that you thought the beings were more concerned with the physical rather than the spiritual or mental. Could you explain that in more detail?
 
 [01:56:13] Karla Turner:  
 Right. I think their agenda, unfortunately, is not a primarily spiritual program as they would have us think sometimes, and as we would ourselves like to believe sometimes, that they are here simply, far say, assisting us through an inevitable transition phase of some catastrophe, are assisting us to make the transition psychically and spiritually to the next dimension or level. Things like this are reported very frequently. I don't think that explanation is covered by or covers the data in the very physical procedures that are as much a part of this as anything else that these beings do.

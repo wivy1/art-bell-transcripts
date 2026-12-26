@@ -1128,7 +1128,7 @@ I work in- for the military. I'm in the Navy. I'm a cryptologist. I work with se
 You bet.
 
 [01:16:08] Caller 15:  
-I've been looking for years for evidence in in the realms of of, you know, classified areas and stuff for, you know, a conspiracy or whatever that the government is trying to do.
+I've been looking for years for evidence in the realms of of, you know, classified areas and stuff for, you know, a conspiracy or whatever that the government is trying to do.
 
 [01:16:19] Peter Davenport:  
 Yes.
@@ -1375,7 +1375,7 @@ Good to talk to you again. Hello, Peter.
 Good evening.
 
 [01:32:09] Caller 18 (Steve):  
-Well, my comment, my question is that it doesn't matter what you turn on the TV today, cartoons, regular programming, commercials for tacos. We're just inundated with images of, you know, flying saucers. They're being portrayed in, in good, bad, just comical situations. I mean, everything.
+Well, my comment, my question is that it doesn't matter what you turn on the TV today, cartoons, regular programming, commercials for tacos. We're just inundated with images of, you know, flying saucers. They're being portrayed in good, bad, just comical situations. I mean, everything.
 
 [01:32:34] Peter Davenport:  
 I've noticed the same. I, I like your observation.

@@ -370,7 +370,7 @@ Dan in the U District.
 You can do it, Dan. How you doing?
 
 [00:36:59] Caller 7 (Dan):  
-Good. I never get tired of these updates on on the cats. I'm a huge animal lover, and I and I'm really glad that Comet is starting to come around. And and I was wondering if have you tried holding food out to him to see if he'll come to or eat out of your hand or anything yet?
+Good. I never get tired of these updates on the cats. I'm a huge animal lover, and I and I'm really glad that Comet is starting to come around. And and I was wondering if have you tried holding food out to him to see if he'll come to or eat out of your hand or anything yet?
 
 [00:37:16] Art Bell:  
 Did you say fruit?
@@ -813,7 +813,7 @@ Sure,
 And practice, and at first you're hitting all the wrong notes, and then slowly you start to be able to play, you know, Mary had a little lamb or something, and it takes a long time to become a you know.
 
 [01:03:44] Art Bell:  
-No, that's a very very good analogy. I I just wonder if one who is particularly gifted or adept, one who could play in front of a gigantic audience in New York, you know, at a major something or another, if that level of player might be able to affect the thinking of another.
+No, that's a very very good analogy. I just wonder if one who is particularly gifted or adept, one who could play in front of a gigantic audience in New York, you know, at a major something or another, if that level of player might be able to affect the thinking of another.
 
 [01:04:06] Caller 13:  
 I will tell you that I've that I've discussed it with people. I've heard that that has been tried and in some cases has been effective. I can't tell you from a personal experience that. I can tell you that from my experience, I was about as psychic as a stone before I tried this. But I'm a very curious person, and I'm just a normal person, you know.
@@ -867,7 +867,7 @@ You don't have to give me proof. I know it's true.
 Okay, well, for the people that don't know,
 
 [01:07:56] Art Bell:  
-Well, no, they know because I say so. I mean, I I really do know it's true, sir. They don't back it up with anything, but they assume that when you get the letter,
+Well, no, they know because I say so. I mean, I really do know it's true, sir. They don't back it up with anything, but they assume that when you get the letter,
 
 [01:08:03] Caller 14 (Dan the Man):  
 Yeah,
@@ -2340,7 +2340,7 @@ I was thinking that part part of the reason that reason that you're being called
 Possibly. I mean, what do I know?
 
 [02:26:58] Caller 41 (Roy):  
-Well, I don't know. I just thought that was interesting, and I I called you a few years ago and I'm chronically mentally ill and I didn't know how to answer when you said referring to the Mensa article about offing, so to speak, the mentally ill to preserve the gene pool. I didn't know how to answer that, but what I I have an answer for it, and what I think is that you would Mensa or whoever would do would have to off 30% of the country.
+Well, I don't know. I just thought that was interesting, and I called you a few years ago and I'm chronically mentally ill and I didn't know how to answer when you said referring to the Mensa article about offing, so to speak, the mentally ill to preserve the gene pool. I didn't know how to answer that, but what I I have an answer for it, and what I think is that you would Mensa or whoever would do would have to off 30% of the country.
 
 [02:27:34] Art Bell:  
 That's exactly correct. According to the psychiatric association, it is, I believe, one in four at least who are considered to have some degree of mental illness. I remember the discussion of the Mensa article. Yes, I recall that. So, be a lot of people gone. First time caller line, you're on the air. Hello.
@@ -3090,7 +3090,7 @@ Like that, that's true.
 I mean, it's for me, it's like for me instead of for me. It's like listening to Americans. Like you get somebody talking a newscaster and he sounds like a Canadian, but then you get somebody from Louisiana or Kentucky phone in that got the accent, and then somebody from California phones and they may or may not have a different accent. It's the same in Canada. You get.
 
 [03:06:21] Art Bell:  
-I I do have one question actually for you.
+I do have one question actually for you.
 
 [03:06:24] Caller 53 (Brian):  
 Shoot.
@@ -3177,7 +3177,7 @@ Yes. David Duke will appear.
 How about somebody? How about somebody actually from? I mean, he's only a former Ku Klux Klan guy. Why not get a current Ku Klux Klan grand dragon?
 
 [03:09:56] Caller 54:  
-Why not? Absolutely. Yes. Excellent idea. But David Duke is more popular, so I I mention him.
+Why not? Absolutely. Yes. Excellent idea. But David Duke is more popular, so I mention him.
 
 [03:10:03] Art Bell:  
 How about a Nazi?

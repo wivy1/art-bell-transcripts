@@ -449,7 +449,7 @@ It is, and the psychologists who brought that around have written it up recently
 That implies that their motivation was not pure; that they were just doing this as a test to see if they could destroy their faith.
 
 [00:40:48] Malachi Martin:  
-That's right. That's right. It does. It does say that these psychologists are very repentant now. They say we destroyed an entire school system. We destroyed an entire way of life, religious way of life, which produced saints and zealous people that did an awful lot of good. So many families, Catholic and non-Catholic, and we didn't know what we were doing. We were experimenting with the human, what they call the human potential. Their their arguments was none was you must you must fulfill your total potential, and fulfilling that total potential meant that they laid aside their religious habit and they got married or had dates,
+That's right. That's right. It does. It does say that these psychologists are very repentant now. They say we destroyed an entire school system. We destroyed an entire way of life, religious way of life, which produced saints and zealous people that did an awful lot of good. So many families, Catholic and non-Catholic, and we didn't know what we were doing. We were experimenting with the human, what they call the human potential. Their arguments was none was you must you must fulfill your total potential, and fulfilling that total potential meant that they laid aside their religious habit and they got married or had dates,
 
 [00:41:27] Art Bell:  
 Sure,
@@ -575,7 +575,7 @@ That's right. That's right.
 That's the kind of thing you see.
 
 [00:52:17] Malachi Martin:  
-They endeavour to to demonstrate that on the silver screen is very difficult because it's the look taking a typical passage from that particular exorcism, which would never forget. The demon again asserts himself and is right. You have established his name, the name he wants to be called by, or it wants to be called by. We always say he because that's a general pronoun in English, which means anything, he she or it.
+They endeavour to demonstrate that on the silver screen is very difficult because it's the look taking a typical passage from that particular exorcism, which would never forget. The demon again asserts himself and is right. You have established his name, the name he wants to be called by, or it wants to be called by. We always say he because that's a general pronoun in English, which means anything, he she or it.
 
 [00:52:55] Art Bell:  
 Yes.
@@ -587,7 +587,7 @@ And you know the name, and he said, "Well, then, why are you torturing this youn
 Yes.
 
 [00:53:14] Malachi Martin:  
-As such, but the idea was that well, he has become an instrument of real degradation for physical love and for the love of his parents and and the love of his his brothers.
+As such, but the idea was that well, he has become an instrument of real degradation for physical love and for the love of his parents and and the love of his brothers.
 
 [00:53:30] Art Bell:  
 Father, how would a psychiatrist delineate between and I certainly understand what you're saying about what the symptoms this man had between a true psychological difficulty and something that goes a step beyond that that required that you be called in.
@@ -1205,7 +1205,7 @@ Because they have failed to act spiritually. That's why, because they failed in 
 So the church then itself has become political.
 
 [01:42:44] Malachi Martin:  
-The churchmen have the churchmen, because I I still believe that there is a mystical entity called the church, and it is what in Paul calls the body of Christ without spot or wrinkle, which he treats as his bride. It is served by men, men like me, men like you, and women like your like your wife. And but they are church people. We are church men. I think there's a failure of the organization of church men. There's the difficulty, and they have failed, and therefore they have resorted to other means, and it doesn't work because man is a free animal. And so I I am with you there. I dislike any intrusion of the government in my private life,
+The churchmen have the churchmen, because I still believe that there is a mystical entity called the church, and it is what in Paul calls the body of Christ without spot or wrinkle, which he treats as his bride. It is served by men, men like me, men like you, and women like your like your wife. And but they are church people. We are church men. I think there's a failure of the organization of church men. There's the difficulty, and they have failed, and therefore they have resorted to other means, and it doesn't work because man is a free animal. And so I am with you there. I dislike any intrusion of the government in my private life,
 
 [01:43:30] Art Bell:  
 All right.
@@ -1742,7 +1742,7 @@ Oh, Milingo.
 Milingo
 
 [02:33:30] Malachi Martin:  
-Emmanuel Milingo. He's an African bishop, and he's been he's engaged at the present moment in a verbal dispute with people in the Vatican because Milingo is a very honest man. and he calls a spade a spade. Sometimes he calls it a bloody shovel, but that's just his his manner. He's almost Irish in that sense, although he's a native African. And he objects to something Art referred to a short while ago, and one of our one of our speakers, one of our people, call one of our callers referred to, namely the practice of Satanism or Luciferianism amongst Vatican people. And there's no doubt about it. Does Malingo has emphasised this because he's run up against it.
+Emmanuel Milingo. He's an African bishop, and he's been he's engaged at the present moment in a verbal dispute with people in the Vatican because Milingo is a very honest man. and he calls a spade a spade. Sometimes he calls it a bloody shovel, but that's just his manner. He's almost Irish in that sense, although he's a native African. And he objects to something Art referred to a short while ago, and one of our one of our speakers, one of our people, call one of our callers referred to, namely the practice of Satanism or Luciferianism amongst Vatican people. And there's no doubt about it. Does Malingo has emphasised this because he's run up against it.
 
 [02:34:21] Malachi Martin:  
 Because the behaviour of Vatican Church men in Africa and in Rwanda has not been exemplary, Milingo was attacking that. He's a very honest man, man.
@@ -1847,7 +1847,7 @@ But they utilize the gift according to the will of God. I know other people with
 Yes. Oh yes, Father.
 
 [02:39:19] Malachi Martin:  
-So I I think there's a question of what use you make of them, and are you submissive to God?
+So I think there's a question of what use you make of them, and are you submissive to God?
 
 [02:39:26] Art Bell:  
 How will we know? How will you know? If the church is literally taken over and that thousand years begins, how will we know?
@@ -1952,7 +1952,7 @@ Crisis that would make us welcome him.
 Yes, and we say, My God, you are our Savior. You are God. You must be God.
 
 [02:47:22] Art Bell:  
-Yes, indeed. I am. Indeed. Well, I I don't know what to say about that, except that I'm. I guess I'm concerned that it will occur in our lifetimes.
+Yes, indeed. I am. Indeed. Well, I don't know what to say about that, except that I'm. I guess I'm concerned that it will occur in our lifetimes.
 
 [02:47:34] Malachi Martin:  
 I wish I could say yea or nay to that, Art. I can't.
@@ -2141,7 +2141,7 @@ And he goes through a great deal of responsibility. He is such a good heart.
 That's right.
 
 [02:54:26] Caller 9 (Robert):  
-And I, if there can be a private consultation with you and Art, I I wish that for he and Mrs. Bell, because he has so many battles to fight, sir.
+And I, if there can be a private consultation with you and Art, I wish that for he and Mrs. Bell, because he has so many battles to fight, sir.
 
 [02:54:38] Malachi Martin:  
 I know he has. I know he has.
@@ -2249,7 +2249,7 @@ Question number one. Let me form a question. I have a second question. I'll ask 
 All right, all right. Number two. No, no, no. Hold up for number one. One at a time.
 
 [03:00:24] Malachi Martin:  
-Well, number the the answer to number one is this. My comment on it is this: that we say that not because we're interpreting, but because this is the doctrine of Jesus. This is what he taught, and we follow his revelation. You can choose not to, and that's fine and dandy. I'll defend your right to to not follow him and not be persecuted for it, but we followed. We we give that interpretation because that was the interpretation Jesus gave.
+Well, number the the answer to number one is this. My comment on it is this: that we say that not because we're interpreting, but because this is the doctrine of Jesus. This is what he taught, and we follow his revelation. You can choose not to, and that's fine and dandy. I'll defend your right to not follow him and not be persecuted for it, but we followed. We we give that interpretation because that was the interpretation Jesus gave.
 
 [03:00:52] Caller 10 (Bill):  
 Okay, I would say I'll give you question number two in one second. I would just say that that theology that what what Jesus said came from human beings. So my...
@@ -2777,7 +2777,7 @@ Yes, I think he did. I think he did. I've scoured the magazines, on the papers, 
 Yes, I do.
 
 [03:19:57] Malachi Martin:  
-So I don't find the middle plateau gifts. Perhaps he had them. He had a great gift of persuasion. Everybody says that he could he could talk you into anything, you know. But he seems to have been a very troubled individual, passing from heterosexuality to to castration,
+So I don't find the middle plateau gifts. Perhaps he had them. He had a great gift of persuasion. Everybody says that he could he could talk you into anything, you know. But he seems to have been a very troubled individual, passing from heterosexuality to castration,
 
 [03:20:17] Art Bell:  
 Yes,

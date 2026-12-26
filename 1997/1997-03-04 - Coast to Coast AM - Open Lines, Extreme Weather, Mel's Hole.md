@@ -915,7 +915,7 @@ That bad? Is it that bad?
 Yeah. In other words, is it that bad out here that so many people are turning to drugs? That that's kind of a commentary on the state of society or civilization.
 
 [00:44:03] Caller 10:  
-Apparently it is because there are so many people using drugs that we have to fight this big war on drugs and ruin people's lives on a daily basis. But the most important thing that this has really, really bothered me is that it's infinitely easier for me to believe that aliens gave us religion to guide us and and possibly more than to believe in God as men in the Bible. And really, as an added bonus, how easy is it to conquer a world that believes in seeing angels, holographic projections maybe, to make Christians kill non-Christians, thus leaving only faithful slaves? Pretty cunning plan. I I can believe that, and I can believe in aliens a lot more than I can believe in the concept of a God as in the Bible. And
+Apparently it is because there are so many people using drugs that we have to fight this big war on drugs and ruin people's lives on a daily basis. But the most important thing that this has really, really bothered me is that it's infinitely easier for me to believe that aliens gave us religion to guide us and and possibly more than to believe in God as men in the Bible. And really, as an added bonus, how easy is it to conquer a world that believes in seeing angels, holographic projections maybe, to make Christians kill non-Christians, thus leaving only faithful slaves? Pretty cunning plan. I can believe that, and I can believe in aliens a lot more than I can believe in the concept of a God as in the Bible. And
 
 [00:44:48] Art Bell:  
 All right, all right. Well, that makes sense to me. That's clear. All right. Thank you. I don't agree with you. I think there is substantial reason to believe in the God of the Bible. I don't think that I necessarily believe every word in the Bible is absolutely as we as was originally said that it was recorded totally faithfully. I don't believe that, but I believe there is substantial reason to believe in the God of the Bible, as much reason or more than there is to believe that a flying saucer crashed at Roswell. I don't dismiss either possibility, and I am suspicious of people who do. There is good reason to believe the God of the Bible. Good reason, documentation. records, lots of them. More frankly than we have to sub- I'll say it substantiate an alien crash at Roswell. First time caller line, you're on the air.
@@ -1869,7 +1869,7 @@ And I went and met them and saw several different ships. I'm very nervous talkin
 I can understand, sure. And so you went and met them and saw ships.
 
 [01:38:57] Caller 29 (Nancy):  
-Yes, and at one point I was taken aboard. and I I was not abducted. I went voluntarily.
+Yes, and at one point I was taken aboard. and I was not abducted. I went voluntarily.
 
 [01:39:06] Art Bell:  
 Really.
@@ -5072,7 +5072,7 @@ Thank you.
 So go ahead.
 
 [03:18:38] Caller 71 (Ron):  
-Yeah, all right. I had a question. I'm actually it took me a long time to get through to you, but my question is that earlier you referred to the or you implied that you had some information on possible depopulationist movement. You know, I I I think that there's probably a lot of people who'd be interested in something like that, and I understand the danger of exposing a truth like that to an individual. But being that you have such a wide audience, you know, it seems like something that that you might be able to come out with to a mass of people. Were
+Yeah, all right. I had a question. I'm actually it took me a long time to get through to you, but my question is that earlier you referred to the or you implied that you had some information on possible depopulationist movement. You know, I think that there's probably a lot of people who'd be interested in something like that, and I understand the danger of exposing a truth like that to an individual. But being that you have such a wide audience, you know, it seems like something that that you might be able to come out with to a mass of people. Were
 
 [03:19:10] Art Bell:  
 You not able to discern by the tone of my voice that I was kidding?
@@ -5108,7 +5108,7 @@ Well, no, no. I mean, I agree.
 I'm also associated with the CIA and
 
 [03:20:18] Caller 71 (Ron):  
-The FBI and the DEA. If you don't have any information on it, yeah, that's fine. I I understand the fact that that you're saying that you don't have any information.
+The FBI and the DEA. If you don't have any information on it, yeah, that's fine. I understand the fact that that you're saying that you don't have any information.
 
 [03:20:28] Art Bell:  
 I give up. I I appreciate that. Goodbye. I give up. Get a new phone. East of the Rockies, you're on the air. Hello.
@@ -5284,7 +5284,7 @@ Well, they come in different components and stuff, and we assemble them.
 Oh, I see. I see. I see. I see. Yes. Yes. Yes. Interesting job.
 
 [03:26:02] Caller 74 (Heavy Barrel):  
-Yeah, I I enjoy it. I miss calling you and talking to you every once in a while.
+Yeah, I enjoy it. I miss calling you and talking to you every once in a while.
 
 [03:26:07] Art Bell:  
 Well, how do you like? What are your impressions of Korea in general? I mean, it's a pretty big culture shock from Arizona to Korea.
@@ -5329,7 +5329,7 @@ So it's a good career.
 Absolutely, I highly recommend it.
 
 [03:27:17] Art Bell:  
-Well, listen, I I would hope that you would call us from time to time, and particularly if something begins to come down in Korea. I am not convinced. You know, it's one of the world's hot spots, and so if something happens, we're going to depend on you to call and report.
+Well, listen, I would hope that you would call us from time to time, and particularly if something begins to come down in Korea. I am not convinced. You know, it's one of the world's hot spots, and so if something happens, we're going to depend on you to call and report.
 
 [03:27:34] Caller 74 (Heavy Barrel):  
 Well, you know, I can't compromise anything though. I can I can give you the company line. That's about it.

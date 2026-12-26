@@ -343,7 +343,7 @@ Yeah, if you've got
 Actually, actually, it was brighter and much more of a pinpoint with the telescope, more like a star, frankly. With and then, of course, I could see the coma, but I was right in the middle of it. So, you're correct about that.
 
 [00:27:23] Alan Hale:  
-Yeah, in fact, if you if you you might have also seen there's a lot of jets going off in that comet, incredible amount of activity going on.
+Yeah, in fact, if you if you might have also seen there's a lot of jets going off in that comet, incredible amount of activity going on.
 
 [00:27:31] Art Bell:  
 As a matter of fact, Doctor, the recent space shuttle mission, there was radio commentary, and others have said that they see two tails. Can that be?
@@ -838,7 +838,7 @@ Oh, really?
 That's something. Once you identify an object and you calculate its orbit, you can compute its orbit for an indefinite period of time to the future.
 
 [01:05:14] Art Bell:  
-All right. I've never been shot with a bullet, but I am told that when you are, you you never hear the rifle shot from the bullet that hits you, and and and the asteroids might be a little bit like that ones that are headed directly for you. Are they harder to see?
+All right. I've never been shot with a bullet, but I am told that when you are, you never hear the rifle shot from the bullet that hits you, and and and the asteroids might be a little bit like that ones that are headed directly for you. Are they harder to see?
 
 [01:05:29] Alan Hale:  
 If the if something is coming directly towards you, yes, it would be pretty difficult to see, simply because the way we detect asteroids is we detect their motion against the background stars. If there's something coming directly at you, it's kind of hard to see that.
@@ -3600,7 +3600,7 @@ Yes,
 A friend of mine had a personal encounter with one of those down by a little town called Valley Mines, and it seemed to have tried to break into his neighbor's house.
 
 [03:12:11] Art Bell:  
-So then you you kind of buy the idea that he could have had a photograph.
+So then you kind of buy the idea that he could have had a photograph.
 
 [03:12:15] Caller 37 (Mike):  
 Yeah, there's a lot of wilderness type area down in there, and lots of old mine shafts and other places where things like that could possibly hang out.

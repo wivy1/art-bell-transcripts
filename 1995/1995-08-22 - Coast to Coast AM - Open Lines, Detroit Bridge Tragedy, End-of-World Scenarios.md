@@ -199,7 +199,7 @@ Okay. Anyway, about the story in Detroit, it I was absolutely flabbergasted when
 Well, do you think people who cheered this on should somehow, somehow face some legal penalty?
 
 [00:32:32] Caller 3:  
-Well, I don't know what to charge them with, Art, because it's like they are almost cheering on the murderer. I mean, they according to yesterday's account, even though I got straightened out today, one of the accounts had the woman hanging on the railing for dear life, and the attacker was beating her on on the fingers with a crowbar until she let go and dropped into the river. That was the other account, which I was more killing account, and I just assumed that was probably what happened, along with the cheering and the clapping and the laughing. And one bystander tried to get someone with a cell phone to call 911, and they refused while this was going on.
+Well, I don't know what to charge them with, Art, because it's like they are almost cheering on the murderer. I mean, they according to yesterday's account, even though I got straightened out today, one of the accounts had the woman hanging on the railing for dear life, and the attacker was beating her on the fingers with a crowbar until she let go and dropped into the river. That was the other account, which I was more killing account, and I just assumed that was probably what happened, along with the cheering and the clapping and the laughing. And one bystander tried to get someone with a cell phone to call 911, and they refused while this was going on.
 
 [00:33:16] Art Bell:  
 Hey, sir.
@@ -1434,7 +1434,7 @@ KOGO. Right. And you're talking about the person that was jumping off the bridge
 Yes.
 
 [01:42:35] Caller 19:  
-And the main head fellow who's on the radio every day, who hires at the station, he was very in favor of the person jumping to, to ease the traffic. He was very cold about it. He calls himself insensitive, and but that's what he was doing. He was saying he wants the person to jump just to clear the traffic. They don't have the right to do it, and I disagree with that. But but anyway,
+And the main head fellow who's on the radio every day, who hires at the station, he was very in favor of the person jumping to ease the traffic. He was very cold about it. He calls himself insensitive, and but that's what he was doing. He was saying he wants the person to jump just to clear the traffic. They don't have the right to do it, and I disagree with that. But but anyway,
 
 [01:42:59] Art Bell:  
 I find that hard to believe.
@@ -1655,7 +1655,7 @@ No, he's yeah, he but he cracks me up. Hey, that Noah's Ark story quite interest
 Ah, that's why I let that call go on for a bit. That was a good call.
 
 [02:00:30] Caller 23 (Radio Free America):  
-Oh yeah, Art. You know, I'm kind of going to kind of lobby here. You know, I've really wanted you to to do that on on either this show or on on Dreamland to have that guy that's doing the research.
+Oh yeah, Art. You know, I'm kind of going to kind of lobby here. You know, I've really wanted you to do that on either this show or on Dreamland to have that guy that's doing the research.
 
 [02:00:42] Art Bell:  
 I'd love to.
@@ -1673,7 +1673,7 @@ That's really fascinating because what do you think would happen if they had lit
 Well, I think first of all there would be a certain percentage of the population that absolutely would not accept it, no matter what. You know, no matter what. I don't, I don't care what kind of scientific proof there would be; they would not accept it because it would spoil everything they believe. I think that a lot of other people would turn to religion. That a lot of people, percentage-wise, maybe even the majority, would turn to religion.
 
 [02:01:30] Caller 23 (Radio Free America):  
-Don't you think it would be a huge threat for the powers that be, so to speak, to to make that that you know apparent?
+Don't you think it would be a huge threat for the powers that be, so to speak, to make that that you know apparent?
 
 [02:01:40] Art Bell:  
 Yes.
@@ -1896,7 +1896,7 @@ Yep.
 Oh God, it's true.
 
 [02:15:45] Caller 26 (Dusty):  
-Yeah. I don't know. You you just can't tell with some of these people.
+Yeah. I don't know. You just can't tell with some of these people.
 
 [02:15:50] Art Bell:  
 It's nearing the end, sir.
@@ -2770,7 +2770,7 @@ No.
 Thank you. Maybe they figured they were doing you a favor.
 
 [02:55:40] Caller 40 (Bill):  
-They did. They did all around. Believe me. On, on this subject about that, that poor gal that in that that bridge incident, I've been in towing for years, and I tell you, if if you can put a ring and a curtain around an accident scene of whatever magnitude, you could get more money out of it than the Tyson fight. I tell you, the people out there are sick with this. And I've been to dozens and dozens of fatalities, and I've seen more accidents from the rubbernecks going the other way.
+They did. They did all around. Believe me. On this subject about that, that poor gal that in that that bridge incident, I've been in towing for years, and I tell you, if if you can put a ring and a curtain around an accident scene of whatever magnitude, you could get more money out of it than the Tyson fight. I tell you, the people out there are sick with this. And I've been to dozens and dozens of fatalities, and I've seen more accidents from the rubbernecks going the other way.
 
 [02:56:15] Art Bell:  
 Yeah.
@@ -2829,7 +2829,7 @@ Yes, this is Aaron, the atheist, calling from Fairhaven, Washington.
 Atheist, huh?
 
 [03:01:59] Caller 41 (Aaron):  
-Yeah. Okay. Not afraid to, to admit it.
+Yeah. Okay. Not afraid to admit it.
 
 [03:02:02] Art Bell:  
 No God. Is that right?
@@ -2994,7 +2994,7 @@ Okay, I can do that.
 I respect your position, though, that you're interested in the great mysteries of life.
 
 [03:06:52] Art Bell:  
-Well, should we not be, in other words, isn't investigation or continuing and striving to to reach that threshold of proof that you and I would both like, isn't that important?
+Well, should we not be, in other words, isn't investigation or continuing and striving to reach that threshold of proof that you and I would both like, isn't that important?
 
 [03:07:08] Caller 41 (Aaron):  
 Absolutely, I would even go so far as to call myself a God seeker. I just have not as yet found anything.

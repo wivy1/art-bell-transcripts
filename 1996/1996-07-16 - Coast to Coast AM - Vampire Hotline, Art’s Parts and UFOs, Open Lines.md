@@ -244,7 +244,7 @@ I have a question for you. I know you're a ham radio operator.
 I am.
 
 [00:38:23] Caller 5 (Scott):  
-And I'm wondering if you ever listened on five megahertz, and if you ever heard heard these these stations out of Mexico, number broadcasters. And I'm wondering if you know anything of what they're doing. They just sit and read numbers off onto the air.
+And I'm wondering if you ever listened on five megahertz, and if you ever heard heard these stations out of Mexico, number broadcasters. And I'm wondering if you know anything of what they're doing. They just sit and read numbers off onto the air.
 
 [00:38:40] Art Bell:  
 Well, of course, five megahertz is WWV. Well, it's right
@@ -289,7 +289,7 @@ There's a lot of weird stuff up there, boy. There's a lot
 Of weird stuff everywhere, Art.
 
 [00:39:38] Art Bell:  
-Yes, sir. Thank you very much. He's he's making a very good, but short wave is really really neat, and you really need to get into it. If you're not listening to shortwave, you need to. You you can hear these weird little political stations down in Central America, and they transmit horrendously libelous stuff. Of course, they do it from the sanctity of hiding. They string up antennas and do their transmitting, and then scurry away later, and they go to different locations. And so it's kind of fun to listen to. There's a lot of pirates up there and stuff like that. Then international broadcasting itself is very interesting. Shortwave is a blast. East of the Rockies, you're on the air. Hello.
+Yes, sir. Thank you very much. He's he's making a very good, but short wave is really really neat, and you really need to get into it. If you're not listening to shortwave, you need to. You can hear these weird little political stations down in Central America, and they transmit horrendously libelous stuff. Of course, they do it from the sanctity of hiding. They string up antennas and do their transmitting, and then scurry away later, and they go to different locations. And so it's kind of fun to listen to. There's a lot of pirates up there and stuff like that. Then international broadcasting itself is very interesting. Shortwave is a blast. East of the Rockies, you're on the air. Hello.
 
 [00:40:22] Caller 6 (Steve):  
 Hi, Art. Steve from South Dakota. Hi,
@@ -715,7 +715,7 @@ Well, what what we're asking here, obviously, is and and I appreciate that defin
 Absolutely, 100%. You can actually feed on this energy. It is a massive energy. It affects computer systems. It affects electrical circuitry. It affects the photoelectric cells in streetlights. It affects psychological behavior in humans.
 
 [01:11:57] Art Bell:  
-Do you regard yourself as evil, you you mentioned darkness, the darkness, evil.
+Do you regard yourself as evil, you mentioned darkness, the darkness, evil.
 
 [01:12:10] Caller 12:  
 If you walk out into a dark pasture and you don't feel afraid, yes, does that make you evil because you're surrounded by darkness and you feel comfortable?
@@ -1009,7 +1009,7 @@ Many? All right, let me stop you there. there's a lot of jokes about guys who go
 Well, there's like a mutual attraction, or on some level, you can see who's you can sense who's into that.
 
 [01:22:18] Art Bell:  
-So then there is there is an element. You you say not seduction, but
+So then there is there is an element. You say not seduction, but
 
 [01:22:24] Caller 15:  
 It's not. It has nothing to do with that.
@@ -1561,7 +1561,7 @@ Worthy.
 Yeah. Some some aren't.
 
 [01:44:07] Art Bell:  
-What What would make a person worthy of receiving this this gift from your perspective?
+What What would make a person worthy of receiving this gift from your perspective?
 
 [01:44:14] Caller 18 (Peter):  
 I'll give you an example. We had one that we brought across, and eventually his conscience got to him. Okay.
@@ -3208,7 +3208,7 @@ I am an independent voter. I voted Republican. I voted Independent, and I voted 
 That requires. I'm not really sure I have the answer to that.
 
 [02:52:22] Caller 42 (Mark):  
-You you would think that they would they would find some flashy flashy young guy with
+You would think that they would they would find some flashy flashy young guy with
 
 [02:52:27] Art Bell:  
 Yeah yeah why do we have Bob Dole
@@ -3589,10 +3589,10 @@ And
 Concentrate on. If you're a listener, on the unknown.
 
 [03:12:33] Caller 49:  
-Well, if you're a listener, you know that. Well, no, I'm. I'm. You know, I'm. This is really my second night listening, but I've been familiar with you from certain people. Number one, word of mouth. Okay, number one, this this vampire stuff. A lot of this stuff. I'm sure you're a smart enough guy to understand that all of these people are full of crap. I don't understand that at all. Well, okay then. You you must You must be able to understand patterns in people's voice and actions. For instance, look at the you
+Well, if you're a listener, you know that. Well, no, I'm. I'm. You know, I'm. This is really my second night listening, but I've been familiar with you from certain people. Number one, word of mouth. Okay, number one, this vampire stuff. A lot of this stuff. I'm sure you're a smart enough guy to understand that all of these people are full of crap. I don't understand that at all. Well, okay then. You you must You must be able to understand patterns in people's voice and actions. For instance, look at the you
 
 [03:13:06] Art Bell:  
-You can understand that. In other words, that's well, it all depends. I mean, you you understand that the smarter the person is, the easier it is to recognize pattern.
+You can understand that. In other words, that's well, it all depends. I mean, you understand that the smarter the person is, the easier it is to recognize pattern.
 
 In other words, that's your opinion, and that's fine. You can have yours. Don't tell me what mine must be.
 

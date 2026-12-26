@@ -193,7 +193,7 @@ Yeah, it can happen.
 If you're in pain, they say that technically, I mean, while you're physically dependent on it, the psychological addiction isn't there, and that's why I think what's happened is he wasn't adequately medicated by a physician.
 
 [00:32:18] Art Bell:  
-Yeah, I I could not agree more. Thank you. I couldn't agree more. People in pain in America have been woefully undermedicated for real pain, and the reason for that is the DEA, and of course they've got a job, and they've got the drug war, right? They've got the drug war, and as part of the drug war, they watch what physicians do, and physicians who prescribe too much pain medication get in trouble. So you just it's just you can't imagine, really, honestly, you can't imagine how awful it is. Now, for the new listeners at WABC, that's great for you, newbies in New York, to the program since its return about an hour ago. I my back is significantly better. I opted not to have back surgery because, frankly, the doctor sat down and told me, man, man, that was about a fifty-fifty chance of success. You'll notice in the story about Rush, it said unsuccessful back surgery. Well, in my case, they said about a 50% chance that it would not turn out well. And the downside of not well would be being crippled for the rest of your life, not being able to walk. And so when you balance that in your head, like you do Las Vegas odds about various things, right? You think, well, horrid, intractable pain on this side, and maybe crippled for the rest of my life on this side. I think I'll wait for this surgery, and that's what I did. But then you require pain management of some sort because it is pretty horrible. So you know, he's a human. You can understand how that kind of thing would happen, how people would get hooked. That's just how it is. But I mean, it's really an intractable, horrible pain that people have had it. Know what the others don't and just can't. West of the Rockies, you're on the air. Hi.
+Yeah, I could not agree more. Thank you. I couldn't agree more. People in pain in America have been woefully undermedicated for real pain, and the reason for that is the DEA, and of course they've got a job, and they've got the drug war, right? They've got the drug war, and as part of the drug war, they watch what physicians do, and physicians who prescribe too much pain medication get in trouble. So you just it's just you can't imagine, really, honestly, you can't imagine how awful it is. Now, for the new listeners at WABC, that's great for you, newbies in New York, to the program since its return about an hour ago. I my back is significantly better. I opted not to have back surgery because, frankly, the doctor sat down and told me, man, man, that was about a fifty-fifty chance of success. You'll notice in the story about Rush, it said unsuccessful back surgery. Well, in my case, they said about a 50% chance that it would not turn out well. And the downside of not well would be being crippled for the rest of your life, not being able to walk. And so when you balance that in your head, like you do Las Vegas odds about various things, right? You think, well, horrid, intractable pain on this side, and maybe crippled for the rest of my life on this side. I think I'll wait for this surgery, and that's what I did. But then you require pain management of some sort because it is pretty horrible. So you know, he's a human. You can understand how that kind of thing would happen, how people would get hooked. That's just how it is. But I mean, it's really an intractable, horrible pain that people have had it. Know what the others don't and just can't. West of the Rockies, you're on the air. Hi.
 
 [00:34:12] Caller 3 (Walter):  
 Hello.
@@ -214,7 +214,7 @@ And yeah, and I believe this this month, 13th to this month, is the anniversary 
 Yes,
 
 [00:34:30] Caller 3 (Walter):  
-And or the spirit of Mary, and I, I believe that Mary's been appearing to me over the last couple of years now, and telling me to to help get the word out about the miracle there and and the power that Jesus and the saints and...
+And or the spirit of Mary, and I, I believe that Mary's been appearing to me over the last couple of years now, and telling me to help get the word out about the miracle there and and the power that Jesus and the saints and...
 
 [00:34:47] Art Bell:  
 So you think Mary has appeared to you?
@@ -256,7 +256,7 @@ But I hear I hear you well.
 Okay, good.
 
 [00:37:14] Caller 4 (Joe):  
-Okay, so I I enjoyed that last with our listener on that Fatima, because I was thinking you're back on Columbus weekend in the 13th of Fatima. Hey, Mary appeared. 70,000 people saw that miracle over there.
+Okay, so I enjoyed that last with our listener on that Fatima, because I was thinking you're back on Columbus weekend in the 13th of Fatima. Hey, Mary appeared. 70,000 people saw that miracle over there.
 
 [00:37:28] Art Bell:  
 Oh, with regard to the third secret of Fatima, as you know, I did many interviews with Father Malachi Martin.
@@ -606,7 +606,7 @@ But this was like building from like one ten to two twenty to four forty to the 
 Got it.
 
 [00:57:31] Robert D. Miles:  
-With her being in in my proximity and me being in her presence.
+With her being in my proximity and me being in her presence.
 
 [00:57:36] Art Bell:  
 Okay. Again, a question: If there was going to be a manifestation in front of somebody like this, the beginning of an experience. Think, folks. What do you think would relax the person more-to see some gray thing with weird eyes pop suddenly in front of you, some little typical gray alien, or a beautiful woman? Answer's easy, right? Beautiful woman every time.
@@ -669,7 +669,7 @@ Okay. Did you ask any more questions, or did you just say okay onto the briefing
 Well, I said, I said okay. You know, first of all, there was no reluctance on my part. I didn't have any fear art. I didn't feel any sort of intimidation. It was not frightening.
 
 [01:00:18] Art Bell:  
-But but even though you've got a beautiful woman on your hands, people don't have colors and energy almost beyond description, and beautiful women popping up out of thin air every day. So, are you sure that you were in? I I don't know your right state of mind. I mean, to accept this calmly, as you just finished telling me, is not necessarily logical.
+But but even though you've got a beautiful woman on your hands, people don't have colors and energy almost beyond description, and beautiful women popping up out of thin air every day. So, are you sure that you were in? I don't know your right state of mind. I mean, to accept this calmly, as you just finished telling me, is not necessarily logical.
 
 [01:00:41] Robert D. Miles:  
 Well, and I don't think a lot of what we're going to be talking about is logical. and you know, over the years, I've tried to logically figure it out. And the more I think that I try to put logic to it, although there has been some developments in science and in quantum physics and other things, but you know, I think that some of this defies what we as a class zero society accept as logic.
@@ -678,7 +678,7 @@ Well, and I don't think a lot of what we're going to be talking about is logical
 When you say there've been developments in physics and other sciences and areas, did you mean to say that confirm things that you learned?
 
 [01:01:18] Robert D. Miles:  
-Exactly. Yeah, things that I've learned and things that that were told to me, and things that you know people are experiencing out there. Things that to a to a primitive level society, and I I would call Earth that because we haven't even yet reached the point where we can contain and control the energies of our own natural resources, let alone the sun. And these people are are from a class three civilization, which has the power to harness billions of suns.
+Exactly. Yeah, things that I've learned and things that that were told to me, and things that you know people are experiencing out there. Things that to a to a primitive level society, and I would call Earth that because we haven't even yet reached the point where we can contain and control the energies of our own natural resources, let alone the sun. And these people are are from a class three civilization, which has the power to harness billions of suns.
 
 [01:01:53] Art Bell:  
 Now, the the class zero to class three civilization thing, as you're well aware, is from Dr. Michio Kaku, who I'm going to have, by the way, back on the 19th, I think. But I'm sure that's where you're drawing this general generality.
@@ -690,7 +690,7 @@ Yeah, and and it's as you're absolutely right that there that he has talked abou
 So how did you come to the conclusion you were dealing with what he would call a class three civilization, which is a civilization that has learned to harness the power of the universe, the power of many multitudes of suns, more power than we can imagine. How did you know you were dealing with something on that level?
 
 [01:02:29] Robert D. Miles:  
-Well, at the time, I absolutely didn't. Since that time, you know, in an attempt to to use logic and to figure out the experience, you know, I've read and researched and pursued, you know, every avenue that I could.
+Well, at the time, I absolutely didn't. Since that time, you know, in an attempt to use logic and to figure out the experience, you know, I've read and researched and pursued, you know, every avenue that I could.
 
 [01:02:44] Art Bell:  
 Sure.
@@ -786,13 +786,13 @@ Where did you pop out?
 LaGuardia Airport.
 
 [01:08:00] Art Bell:  
-LaGuardia. LaGuardia. Interesting. What do you need an airport for? All right, so you imagined New York, and there you are at LaGuardia. Do you remember anything of the process of this, I guess, teleportation? I I don't know what else to call it.
+LaGuardia. LaGuardia. Interesting. What do you need an airport for? All right, so you imagined New York, and there you are at LaGuardia. Do you remember anything of the process of this, I guess, teleportation? I don't know what else to call it.
 
 [01:08:23] Robert D. Miles:  
 Well, that's what that's what I call it because I remember a sensation, but it was almost you know instantaneous. There was there actually was a sense.
 
 [01:08:36] Art Bell:  
-What what kind of sense? Now sensations can be described. I I once had the honor of being able to fly faster than the speed of sound between the United States and Paris, France. And as you pass the speed of sound, Robert, there is a kind of a all I can I can describe it this way: your body feels like it goes forward a little and then back, you know, like there's acceleration. So you go forward a little bit, which is sort of like dipping through the barrier, and then back again with the acceleration. It's kind of a weird, little subtle feeling, but that's what it feels like when you break the sound barrier. When when you teleported, is there any similar feeling you can describe?
+What what kind of sense? Now sensations can be described. I once had the honor of being able to fly faster than the speed of sound between the United States and Paris, France. And as you pass the speed of sound, Robert, there is a kind of a all I can I can describe it this way: your body feels like it goes forward a little and then back, you know, like there's acceleration. So you go forward a little bit, which is sort of like dipping through the barrier, and then back again with the acceleration. It's kind of a weird, little subtle feeling, but that's what it feels like when you break the sound barrier. When when you teleported, is there any similar feeling you can describe?
 
 [01:09:22] Robert D. Miles:  
 Well, it felt like a rush, you know. It just felt like I was just propelled, but it's so instantaneous. It was awesome.
@@ -915,7 +915,7 @@ Yeah.
 Taken care of, all right.
 
 [01:13:20] Robert D. Miles:  
-And I then went over. I I took a short, very short ride on a maybe three floors on an elevator. Stepped out into a walkway, which led into a large circular craft. Although it was more, I
+And I then went over. I took a short, very short ride on a maybe three floors on an elevator. Stepped out into a walkway, which led into a large circular craft. Although it was more, I
 
 [01:13:41] Art Bell:  
 Wasn't. No, wait a minute. So you go in LaGuardia, you go to a boarding ramp. Is that accurate?
@@ -1008,7 +1008,7 @@ Yeah.
 Oh. And and how much of the craft did the three of you, as passengers, occupy? I'm trying to get a sense of the size.
 
 [01:15:44] Robert D. Miles:  
-Probably, I I would think that the craft in in actual size was maybe a hundred feet in diameter,
+Probably, I would think that the craft in actual size was maybe a hundred feet in diameter,
 
 [01:15:51] Art Bell:  
 And so it could have probably held how many?
@@ -1182,7 +1182,7 @@ Absolutely, I think there's an experiential difference in time. There's there's 
 Right. What do do you know what the digital displays were indicating? Were they a measure of time, distance, speed? Do you have any idea at all what they meant?
 
 [01:23:33] Robert D. Miles:  
-I I believe that they meant Earth time, Jupiter time, and one other time. But I don't know what the other time was. But I didn't look at them, and and you know just gaze at them and understand them. I you know I was so caught up in what was happening.
+I believe that they meant Earth time, Jupiter time, and one other time. But I don't know what the other time was. But I didn't look at them, and and you know just gaze at them and understand them. I you know I was so caught up in what was happening.
 
 [01:23:51] Art Bell:  
 Yeah. Yeah.
@@ -1296,7 +1296,7 @@ I was at an actual, what would probably be described as a spaceport, and it had 
 Buildings like our buildings,
 
 [01:33:28] Robert D. Miles:  
-Very architecturally. I would say they were interesting, but not unusual in terms of things that someone would call you know a way out, far out, space scape like you see in in a lot of the science fiction stuff.
+Very architecturally. I would say they were interesting, but not unusual in terms of things that someone would call you know a way out, far out, space scape like you see in a lot of the science fiction stuff.
 
 [01:33:52] Art Bell:  
 Right. Okay.
@@ -1326,7 +1326,7 @@ Yeah, yeah.
 Men and women.
 
 [01:34:34] Robert D. Miles:  
-Okay. And conducted into what I would consider to be like, kind of like an auditorium area, and told to to have a seat, and was then introduced to the individuals that would brief me. And what there were also other people there, Art, in in at the briefing, and I would estimate that there were probably another fifty individuals, and I would think that many of those individuals were from planet Earth. and appeared to be other other other individuals like myself. Therefore, the briefing.
+Okay. And conducted into what I would consider to be like, kind of like an auditorium area, and told to have a seat, and was then introduced to the individuals that would brief me. And what there were also other people there, Art, in in at the briefing, and I would estimate that there were probably another fifty individuals, and I would think that many of those individuals were from planet Earth. and appeared to be other other other individuals like myself. Therefore, the briefing.
 
 [01:35:23] Art Bell:  
 Okay.
@@ -1434,7 +1434,7 @@ All of the other planets spin out of control, and that's exactly what happens wi
 Yeah,
 
 [01:40:08] Robert D. Miles:  
-Then everybody else goes home to to do something else.
+Then everybody else goes home to do something else.
 
 [01:40:11] Art Bell:  
 Yep, cut off the cut off the head of the snake.
@@ -1521,7 +1521,7 @@ Oh, okay.
 No question about that.
 
 [01:45:58] Art Bell:  
-All right, I do too. All right, this is a this is quite some story. I I don't know. It's like a cross between Star Trek and well, no, it is Star Trek, sort of. However, the concept of a federation isn't so far-fetched actually, since that's how everything politically develops everywhere. Then why not in the larger worlds that are out there? You'll have to decide for yourself as you listen to Robert, but this is quite some story. From the high desert in the middle of the night, you're listening to Coast to Coast AM.
+All right, I do too. All right, this is a this is quite some story. I don't know. It's like a cross between Star Trek and well, no, it is Star Trek, sort of. However, the concept of a federation isn't so far-fetched actually, since that's how everything politically develops everywhere. Then why not in the larger worlds that are out there? You'll have to decide for yourself as you listen to Robert, but this is quite some story. From the high desert in the middle of the night, you're listening to Coast to Coast AM.
 
 [01:47:55] Ross Mitchell (recording):  
 Want to take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
@@ -1698,7 +1698,7 @@ Absolutely. Not only considered the possible possibility, but I've you know I've
 Why?
 
 [02:01:33] Robert D. Miles:  
-Because I I felt like I needed to understand the process of what these these things that we were going to do as a society we would have to go through, and you know I I firmly believe that we first of all there is no shortage of food on the planet. Bucky Fuller in the World Game clear back in the 60s created the model that showed that there was adequate resources and even at that time adequate technology to be able to feed and house and clothe the population of the planet.
+Because I I felt like I needed to understand the process of what these things that we were going to do as a society we would have to go through, and you know I firmly believe that we first of all there is no shortage of food on the planet. Bucky Fuller in the World Game clear back in the 60s created the model that showed that there was adequate resources and even at that time adequate technology to be able to feed and house and clothe the population of the planet.
 
 [02:02:15] Art Bell:  
 Where is that technology?
@@ -1722,7 +1722,7 @@ And his the minute that he had developed the World Game model in Lincoln, Nebras
 Now you see, I didn't know about that. I mean, other than Bucky Ball Soup or something, I don't know what what he did that leaves us with evidence that all of this technology to improve everything existed then or now or ever. How do we know that?
 
 [02:02:48] Robert D. Miles:  
-Well, basically, I would invite you to study a little bit about Bucky Fuller. You know, the geodesic dome was just one of his structures, but he he went on to to say that the basic cause of the shortages and those kind of things was the transportation and and collection centers that were put in. You know, I mean, just look at the what our government does on the whole food supply thing with in regard to paying for not planting and for you know creation of you know how many tons of oranges do they dispose of every year to keep the price levels and and all those different things. But really, there's a there's a much greater issue here.
+Well, basically, I would invite you to study a little bit about Bucky Fuller. You know, the geodesic dome was just one of his structures, but he went on to say that the basic cause of the shortages and those kind of things was the transportation and and collection centers that were put in. You know, I mean, just look at the what our government does on the whole food supply thing with in regard to paying for not planting and for you know creation of you know how many tons of oranges do they dispose of every year to keep the price levels and and all those different things. But really, there's a there's a much greater issue here.
 
 [02:03:34] Art Bell:  
 And that is?
@@ -1806,7 +1806,7 @@ And not only to build it, but during the process of building it, to communicate 
 The worst,
 
 [02:06:31] Robert D. Miles:  
-The worst, but they can also prepare for the better. I mean, what people out there have a feeling that there's more to to being on this planet, art, And to being a part of something greater, there's like a resonant chord that reverberates when we're told truth, and when we're given hope, and we're given the opportunity to employ our skills and our worth to be to do something that's valuable. And throughout the world, people know that this is not the way it's supposed to be. There's got to be answers, not just problems. You know, we just can't continue as a civilization to rehash the same old problems over and over. There are answers, and the answers are out there.
+The worst, but they can also prepare for the better. I mean, what people out there have a feeling that there's more to being on this planet, art, And to being a part of something greater, there's like a resonant chord that reverberates when we're told truth, and when we're given hope, and we're given the opportunity to employ our skills and our worth to be to do something that's valuable. And throughout the world, people know that this is not the way it's supposed to be. There's got to be answers, not just problems. You know, we just can't continue as a civilization to rehash the same old problems over and over. There are answers, and the answers are out there.
 
 [02:07:26] Art Bell:  
 Well, maybe, Maybe you have not yet convinced me that you have the answers. You sort of like a politician, Robert, who I don't know has it's like you know the promises, a chicken in every basket, and it sounds so good. The world will get together and we'll all live together and make you know food that is grown in just the right way and eat right and do all the rest of this sort of stuff. But I don't know. I just don't know. We'll be back.
@@ -1979,13 +1979,13 @@ That's correct. Yes, I worked with Peter Guber and Douglas Trumbull, who did 200
 Right. That's pretty heavy heavy stuff, I would say, Columbia. And so there are those who will say you wrote this book and did the I'm sorry, short story, and now the book and and the motion picture and all the rest of it. It's just something you're doing to sell books or whatever. People say that. I mean, they are saying that. They're on my screen here. What? How do you answer that?
 
 [02:20:36] Robert D. Miles:  
-Well, first of all, I I came back very very much filled with my mission, which was to take this information. It was like I was to be you know the herald or the messenger to put the information out. And the most I published a short story manuscript, and after the first thousand run, one landed in the hand of a producer, which sold the story idea to Columbia, and I worked for two years with them. And unfortunately, the Regent Varce, who actually the mission is to save the planet, ends up being a villain. And fortunately, the whole thing never went into production. So the mission is not fulfilled with the with the writing of the *SafeSpace* story, and with the establishment of the network, the digital network that's out there now. I think that the time is right, and I think that you know the truth. People, when they read it, they'll either sense that it has truth in it, or they won't.
+Well, first of all, I came back very very much filled with my mission, which was to take this information. It was like I was to be you know the herald or the messenger to put the information out. And the most I published a short story manuscript, and after the first thousand run, one landed in the hand of a producer, which sold the story idea to Columbia, and I worked for two years with them. And unfortunately, the Regent Varce, who actually the mission is to save the planet, ends up being a villain. And fortunately, the whole thing never went into production. So the mission is not fulfilled with the with the writing of the *SafeSpace* story, and with the establishment of the network, the digital network that's out there now. I think that the time is right, and I think that you know the truth. People, when they read it, they'll either sense that it has truth in it, or they won't.
 
 [02:21:44] Art Bell:  
 Yes,
 
 [02:21:44] Robert D. Miles:  
-And you know I I really believe that we're all seekers, you know, for those answers and for that truth, and we find it, you know, wherever we can, and in whatever form is real to us. But there is no question in my mind that there's hope for this planet.
+And you know I really believe that we're all seekers, you know, for those answers and for that truth, and we find it, you know, wherever we can, and in whatever form is real to us. But there is no question in my mind that there's hope for this planet.
 
 [02:22:03] Art Bell:  
 Well, here's something I would really like to know, and I don't know if you gleaned any knowledge of this through all you went through, but and it's an obvious question: Were we in fact, Robert, created by beings other than that being that we regard as God? Do you have any depth of knowledge in that sort of area at all? Did you glean any greater knowledge about all of that?
@@ -2066,7 +2066,7 @@ Yes.
 I mean, look at the miracles that occur every day, and you know those are you know those are the things that we need to hear about, and those are the things we need to experience personally in our own personal lives, of course.
 
 [02:27:21] Art Bell:  
-I I don't know if I see miracles every day, Robert. Point one out to me.
+I don't know if I see miracles every day, Robert. Point one out to me.
 
 [02:27:26] Robert D. Miles:  
 Well, I think that all around us are miracles, and I think.
@@ -2075,7 +2075,7 @@ Well, I think that all around us are miracles, and I think.
 Well, point one out.
 
 [02:27:31] Robert D. Miles:  
-Well, to me, just the miracle of being able to to communicate to your listening audience that that a fifty years ago wouldn't even be possible. The miracle of the computer, and you know, they may seem you know they seem miraculous.
+Well, to me, just the miracle of being able to communicate to your listening audience that that a fifty years ago wouldn't even be possible. The miracle of the computer, and you know, they may seem you know they seem miraculous.
 
 [02:27:53] Art Bell:  
 That was a pretty good answer, actually. That was but not a bad answer.
@@ -2171,7 +2171,7 @@ Yeah, yeah, yeah. And none of that. All no, all of that. Just hold it right ther
 Well, there's certainly a valid position there, and I understand that. You know, sitting back here now after all these years, looking back on it. But what I would invite you to do is to have a similar experience, to be in the presence of this kind of energy and these kind of beings.
 
 [02:35:14] Art Bell:  
-That's a fair answer. In other words, you're saying, but but see, you said that you were so fully conscious. Well, maybe in a way you were, but you had to have been, in order for you to not have the natural curiosity that he was talking about and I I talk about too, you'd have to be under the influence, which I guess you were in a way of this energy. So were you?
+That's a fair answer. In other words, you're saying, but but see, you said that you were so fully conscious. Well, maybe in a way you were, but you had to have been, in order for you to not have the natural curiosity that he was talking about and I talk about too, you'd have to be under the influence, which I guess you were in a way of this energy. So were you?
 
 [02:35:38] Robert D. Miles:  
 Well, I would have to say I was almost in a rapture. I mean, the entire experience was was so beyond anything that I could imagine.
@@ -2231,7 +2231,7 @@ Well, I would say it was a cooperative society,
 Well,
 
 [02:36:46] Robert D. Miles:  
-In in the sense of, if you mean socialism in the sense that everybody puts puts all their collective energy and takes back from the collective,
+In the sense of, if you mean socialism in the sense that everybody puts puts all their collective energy and takes back from the collective,
 
 [02:37:00] Art Bell:  
 Yeah, that way,
@@ -2315,7 +2315,7 @@ Yes, sir. Eugene, Oregon.
 Yeah, yeah. Hey, yeah, Robert. If I could, real fast, I had done some recently remote viewing under Major Ed Dames. I've been doing that about six and a half years, and I picked up a little bit on some different items as far as stuff coming up, and as far as what can you see as far as with your ships, supposedly. Is that anything that you know, as far as conventional that you see building them, or how will that work?
 
 [02:39:47] Robert D. Miles:  
-Yeah, actually, I I see a lot of ships, but I see the safe space one being physically dimensionally 255 feet long and 153 feet wide.
+Yeah, actually, I see a lot of ships, but I see the safe space one being physically dimensionally 255 feet long and 153 feet wide.
 
 [02:39:58] Art Bell:  
 Well, you've got that down.
@@ -2345,7 +2345,7 @@ All right. One of the things that by selling my book and hopefully the productio
 So clearly, right now, you're saying that all of the capital from the book and from the movie-should there be one-you're saying publicly right now, all of that would go into the building of the ship.
 
 [02:41:13] Robert D. Miles:  
-Well, probably not all of it because you know it takes money for to live on and expenses and operations and all those those kind of things. But
+Well, probably not all of it because you know it takes money for to live on and expenses and operations and all those kind of things. But
 
 [02:41:21] Art Bell:  
 After the basics,
@@ -2452,7 +2452,7 @@ Well, only that during the time I was working on the motion picture,
 Yes,
 
 [02:44:03] Robert D. Miles:  
-I I felt like it was it was not understandable to me why the script could not be developed, why the why the main characters and the driving force behind the movie, instead of being a story of hope, turned into be a story of control and the assassination of the leaders on the planet.
+I felt like it was it was not understandable to me why the script could not be developed, why the why the main characters and the driving force behind the movie, instead of being a story of hope, turned into be a story of control and the assassination of the leaders on the planet.
 
 [02:44:25] Art Bell:  
 Well, that's simple. That's because that's what Hollywood would want. That's what they would want. What do you think sells?
@@ -2575,7 +2575,7 @@ That's right. But anyway, I met him in San Diego, and I was living on a boat. I'
 Well, he is. That is what he does. He gives visions of hope, and he's a very positive person. A whole lot more positive than I am.
 
 [02:48:54] Caller 13 (Bruce):  
-Okay, right. I I got that from your comments, and it kind of reminded me of the the Pay It Forward movie, and it actually changed my life to the extent that I became more or less cynical, and have been more positive in my approach to to society, and maybe that little bit of influence is what he's talking about with his changing of the world.
+Okay, right. I I got that from your comments, and it kind of reminded me of the the Pay It Forward movie, and it actually changed my life to the extent that I became more or less cynical, and have been more positive in my approach to society, and maybe that little bit of influence is what he's talking about with his changing of the world.
 
 [02:49:27] Art Bell:  
 Maybe. Well, there you have it. A virtual testimonial for you, Robert.

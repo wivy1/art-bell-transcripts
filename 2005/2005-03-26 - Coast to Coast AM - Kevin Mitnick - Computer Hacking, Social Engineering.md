@@ -260,7 +260,7 @@ Yes.
 Is so so so important to him, and yet his marital vows are obviously of little or no -
 
 [00:37:49] Art Bell:  
-In that he's living with another woman and - all right, you know, I - God, I know. I don't know what to say about all this except that it's been just incredibly traumatic. I don't think since the fiery days of Roe versus Wade that we've had it this rough. And this is precedent-setting. It is precedent-setting. I mean, in a way, that caller was right. Right, right. If if some disease came along that essentially mentally disabled people, to some certain degree, would this case then have precedent, and would we start start starving people to death? And then there's one last thing. Again, with all of these internet things that are floating around, and I I certainly don't know what to give credence to, but there is a lot. Shouldn't the courts be reviewing some of these statements and stuff if they really are true from the nurses and all that? And what's the rush? Yeah, I know, all these years, but now all of this because of the national brouhaha. All of this stuff ought to be examined by somebody, shouldn't it? Shouldn't some judge actually look at it? I mean, they're to the stage where they're rejecting even looking at the evidence. You don't want to see it. Don't show us. We've made our rulings. That's it. But if she's really brain dead, like they say, then waiting a little while longer to investigate this stuff-who's it going to hurt? Who's it going to hurt? To examine some of the allegations that have been made might take-I don't know how much of a court's time-but in terms of the significance to America and the precedent setting that's going on here, why would it hurt to wait a little bit? If she's really brain dead, it's not going to hurt her at all, right? But I mean, what if there is something to some of this stuff? Wouldn't hurt to wait. First-time caller line, you're on the air with a lot of noise there. Hello.
+In that he's living with another woman and - all right, you know, I - God, I know. I don't know what to say about all this except that it's been just incredibly traumatic. I don't think since the fiery days of Roe versus Wade that we've had it this rough. And this is precedent-setting. It is precedent-setting. I mean, in a way, that caller was right. Right, right. If if some disease came along that essentially mentally disabled people, to some certain degree, would this case then have precedent, and would we start start starving people to death? And then there's one last thing. Again, with all of these internet things that are floating around, and I certainly don't know what to give credence to, but there is a lot. Shouldn't the courts be reviewing some of these statements and stuff if they really are true from the nurses and all that? And what's the rush? Yeah, I know, all these years, but now all of this because of the national brouhaha. All of this stuff ought to be examined by somebody, shouldn't it? Shouldn't some judge actually look at it? I mean, they're to the stage where they're rejecting even looking at the evidence. You don't want to see it. Don't show us. We've made our rulings. That's it. But if she's really brain dead, like they say, then waiting a little while longer to investigate this stuff-who's it going to hurt? Who's it going to hurt? To examine some of the allegations that have been made might take-I don't know how much of a court's time-but in terms of the significance to America and the precedent setting that's going on here, why would it hurt to wait a little bit? If she's really brain dead, it's not going to hurt her at all, right? But I mean, what if there is something to some of this stuff? Wouldn't hurt to wait. First-time caller line, you're on the air with a lot of noise there. Hello.
 
 [00:39:56] Caller 5 (Terry):  
 Hello, Art. How are you tonight?
@@ -392,7 +392,7 @@ Oh, I know. I'm sure someone else did. Anyway, Roy from North Little Rock, Arkan
 Huh? Yes. Well, so celebrated. You, you, you would probably not have used that term. I mean, you don't get off an airplane with adoring crowds going, "Kevin, Kevin, Kevin," right?
 
 [00:47:48] Kevin Mitnick:  
-No, but but I do. I do get recognized a lot, and it's by people that look to me in a favorable way. I was just in New York. I I just actually flew in from New York yesterday, and I was actually walking in Manhattan and this guy walked by me. Goes, oh hey Mitnick, and I and like I took a double take. I go, huh? I go, and he goes, yeah, I know all about you. Blah blah blah blah blah. And it was like kind of strange, you know, being recognized right on the street, especially in Manhattan.
+No, but but I do. I do get recognized a lot, and it's by people that look to me in a favorable way. I was just in New York. I just actually flew in from New York yesterday, and I was actually walking in Manhattan and this guy walked by me. Goes, oh hey Mitnick, and I and like I took a double take. I go, huh? I go, and he goes, yeah, I know all about you. Blah blah blah blah blah. And it was like kind of strange, you know, being recognized right on the street, especially in Manhattan.
 
 [00:48:15] Art Bell:  
 Well, there's a book now, right? The Art of Intrusion, Kevin Mitnick. Oh, it's a good looking cover too, all black and red and very shocky.
@@ -434,7 +434,7 @@ I remember it was kind of interesting because when I was in North Carolina, I wa
 Yeah, we should be clear. The audience should be clear on what you did and how you got arrested. So yeah, you've told it a million times, but a lot of people, you know, tonight will not have heard. So let's tell it.
 
 [00:50:13] Kevin Mitnick:  
-Sure. Well, since I was a young kid, I was fascinated with CB radios, and then went into amateur radio. Then, then I got into a hobby called phone phreaking, which was kind of like hacking the phone system. It was like exploring the telephone network. You heard of things called blue boxes. I didn't actually directly work with blue boxes. My interest was learning about switching and and stuff like this. And then when the phone company went computerized, because at the time I started this, it was electromatic electromechanical switching. When they went to ESS, that's when I you know became interested in computers. And I took a class in high school. And one of the first programs that you learned to write, or one of the first assignments, was finding the first you know hundred Fibonacci numbers. But I was I was really a prankster as a kid. I I love magic and I love fooling my friends,
+Sure. Well, since I was a young kid, I was fascinated with CB radios, and then went into amateur radio. Then, then I got into a hobby called phone phreaking, which was kind of like hacking the phone system. It was like exploring the telephone network. You heard of things called blue boxes. I didn't actually directly work with blue boxes. My interest was learning about switching and and stuff like this. And then when the phone company went computerized, because at the time I started this, it was electromatic electromechanical switching. When they went to ESS, that's when I you know became interested in computers. And I took a class in high school. And one of the first programs that you learned to write, or one of the first assignments, was finding the first you know hundred Fibonacci numbers. But I was I was really a prankster as a kid. I love magic and I love fooling my friends,
 
 [00:51:03] Art Bell:  
 Family. Stop. Stop. The the first what numbers?
@@ -557,7 +557,7 @@ And I moved to Raleigh, North Carolina. And, uh, uh-
 What's it like, uh, being I mean, knowing the FBI is after you, knowing that you blow your cover and you're going to prison, and for three years like that, what's that like?
 
 [00:55:29] Kevin Mitnick:  
-Well, I treated it as that as I was running from the law. I I had a in my mindset in my mind. I I treated it as if I was as if I was living an adventure, or as if I was just like an undercover covert type agent, you know, living living a cover under a cover identity.
+Well, I treated it as that as I was running from the law. I I had a in my mindset in my mind. I treated it as if I was as if I was living an adventure, or as if I was just like an undercover covert type agent, you know, living living a cover under a cover identity.
 
 [00:55:48] Art Bell:  
 And how old were you at the time?
@@ -755,7 +755,7 @@ Them. Yeah, and and today that's a big market. I mean, in today there's a lot of
 Yeah,
 
 [01:09:33] Art Bell:  
-Well, otherwise known as hackers that have come into the main world. Listen, ID theft-that is a big concern to me, and I I know a fair amount about my computers. I've got I don't know too many of them, about thirteen or fourteen, for my business and so forth. But so I know a fair amount. But I know enough to know how much I don't know, and so only somebody like you can tell me how much danger I'm really in.
+Well, otherwise known as hackers that have come into the main world. Listen, ID theft-that is a big concern to me, and I know a fair amount about my computers. I've got I don't know too many of them, about thirteen or fourteen, for my business and so forth. But so I know a fair amount. But I know enough to know how much I don't know, and so only somebody like you can tell me how much danger I'm really in.
 
 [01:10:00] Kevin Mitnick:  
 Well, usually with respect to identity theft, if your computer is vulnerable and a bad guy breaks in, of course he might have certain data on there that might help them. But usually, the people you have to be concerned about are looking for many pieces of information on many different people, so they're going to target databases. Like for example, in the recent news, I don't know if you heard about this, Art. ChoicePoint, which is a company that sells non-public personal identifying information was essentially hacked. LexisNexis apparently had some problems too, and this is where the bad guys get hundreds, thousands, tens of thousands of social security numbers matched with names, with addresses, dates of birth, and so on. And this is where this is where the serious problem exists. And because in America our system is broken, to essentially become somebody else, all you need to know is certain key pieces of information to get a birth certificate, to get a certified copy of a birth certificate. All the requester has to know is the person's full name, date of birth, place of birth, mother's name, father's name. Then the bad guy gets a copy of the birth certificate, and they can essentially become you. I mean, it's a real simple process, and that's because of how the system with identity works here in America.
@@ -998,10 +998,10 @@ Well, grifting is more- No, grifting. When you look at grifting, Art, it's more 
 Well, hey, baby, what you just described ends up in the same place. It's a modern grift. That's what it is.
 
 [01:23:30] Kevin Mitnick:  
-Well, I I think the definitions are different. This social engineering is where the bad guy or the hacker is getting access to company information or company resources by manipulate by influencing people and using and exploiting technical vulnerability.
+Well, I think the definitions are different. This social engineering is where the bad guy or the hacker is getting access to company information or company resources by manipulate by influencing people and using and exploiting technical vulnerability.
 
 [01:23:47] Art Bell:  
-A rose by any other name, it's still a grift. All right. So anyway, I I get the picture. I get how it's done, and that's pretty awful.
+A rose by any other name, it's still a grift. All right. So anyway, I get the picture. I get how it's done, and that's pretty awful.
 
 [01:23:57] Kevin Mitnick:  
 I mean, you know, a quick other story is imagine you're at a Premiere Radio Networks in Sherman Oaks, and that's a quite a a building
@@ -1112,7 +1112,7 @@ Amateur radio operators.
 I shall not name any names, but but war driving. Let's explain a little bit what he means by that. Which, please, what is sure, sure?
 
 [01:31:40] Kevin Mitnick:  
-Well, I I mean with the ubiquitous wireless connectivity these days, especially with 802.11, which is 802.11b. That's like the protocol that's used like at Starbucks if you're using T-Mobile. Well, most of these most consumers these days are going to their local electronics shop and they're installing wireless access points at their homes. Businesses are doing the same. And what war driving does? It's simply driving around the neighborhood. And in some types, in some cases, it's called ward walking, where you walk with your laptop, like if you're in Manhattan, and you identify businesses and people that have open wireless networks. There are
+Well, I mean with the ubiquitous wireless connectivity these days, especially with 802.11, which is 802.11b. That's like the protocol that's used like at Starbucks if you're using T-Mobile. Well, most of these most consumers these days are going to their local electronics shop and they're installing wireless access points at their homes. Businesses are doing the same. And what war driving does? It's simply driving around the neighborhood. And in some types, in some cases, it's called ward walking, where you walk with your laptop, like if you're in Manhattan, and you identify businesses and people that have open wireless networks. There are
 
 [01:32:24] Art Bell:  
 There are literally tens of thousands, hundreds of thousands, millions. What
@@ -1307,7 +1307,7 @@ And
 What's most interesting is that these kids were willing to do it.
 
 [01:44:04] Art Bell:  
-Yeah. Well, I don't know if that's as much of a wow as the possibility of the whole thing being a sting. Now you know in this modern day and age, I I would say that our you know our CIA and FBI. I have to be as good as or better than the hackers that are out there. This is a full blown war, isn't it?
+Yeah. Well, I don't know if that's as much of a wow as the possibility of the whole thing being a sting. Now you know in this modern day and age, I would say that our you know our CIA and FBI. I have to be as good as or better than the hackers that are out there. This is a full blown war, isn't it?
 
 [01:44:24] Kevin Mitnick:  
 You're talking about cyber warfare.
@@ -1388,7 +1388,7 @@ No, certainly not.
 Not, huh?
 
 [01:52:07] Kevin Mitnick:  
-But there's, you know, I I look towards the future. I'm not. I I don't really try to stay into the past. And fortunately, I've been very successful at basically taking my background, my experience, and knowledge, and helping businesses, government agencies, and universities protect themselves against the threats out there. So, I believe I'm more. I'm extremely fortunate that I've been able to make lemonade out of lemons.
+But there's, you know, I look towards the future. I'm not. I don't really try to stay into the past. And fortunately, I've been very successful at basically taking my background, my experience, and knowledge, and helping businesses, government agencies, and universities protect themselves against the threats out there. So, I believe I'm more. I'm extremely fortunate that I've been able to make lemonade out of lemons.
 
 [01:52:31] Art Bell:  
 But you wouldn't be here if you hadn't been there, right? Right. I mean, you really wouldn't. You wouldn't be here if you hadn't been there. That was the genesis that led now to your, I you know your infamy as a hacker is what caused people to employ you.
@@ -1520,7 +1520,7 @@ Yeah, you basically, you know, you can basically, you know, if you have the timi
 So they actually have not disabled pulse. How much longer is pulse going to be part of the system? They'll eradicate it at some point, won't they?
 
 [01:58:05] Kevin Mitnick:  
-You think so? I mean, I I know pulse exists because you know I've been traveling a lot in some of these hotels. Oh,
+You think so? I mean, I know pulse exists because you know I've been traveling a lot in some of these hotels. Oh,
 
 [01:58:10] Art Bell:  
 I know
@@ -1688,7 +1688,7 @@ P. And now that's like like after the fact checking. What it does is it scans th
 Better later than never,
 
 [02:05:17] Kevin Mitnick:  
-Right? But then there's another utility that I I kind of liked. I've done limited testing with it, but I thought it was quite quite informative. Was one called PestPatrol, and that does real time checking. So if if some known hacker program or utility is running in memory on your computer, it will flag it for you and say, "Hey, you know something's going on here."
+Right? But then there's another utility that I kind of liked. I've done limited testing with it, but I thought it was quite quite informative. Was one called PestPatrol, and that does real time checking. So if if some known hacker program or utility is running in memory on your computer, it will flag it for you and say, "Hey, you know something's going on here."
 
 [02:05:41] Art Bell:  
 And one obvious giant sign to any user would be that their computer starts sort of getting sluggish and slower and slower and slower, and you might not even notice it as these data miners dig in and they're using more and more packets. And even if it's all fairly benign and is being used for ad marketing or whatever. It still slows down your computer,
@@ -2294,7 +2294,7 @@ Your VPN into the premiere.
 What I actually said was I was using a different protocol than B, not B.
 
 [02:31:43] Kevin Mitnick:  
-Right, but I mean, okay, we could guess with the other. It's the same, probably. So anyway, not the same as B, but the same idea. I I don't think it's Bluetooth. Right. So
+Right, but I mean, okay, we could guess with the other. It's the same, probably. So anyway, not the same as B, but the same idea. I don't think it's Bluetooth. Right. So
 
 [02:31:57] Art Bell:  
 I'm not saying.
@@ -2501,7 +2501,7 @@ And that's a way to do. It's a little. There's some more detail to this, but tha
 Okay. Again, so that people aren't unnecessarily frightened, is it generally true that if you take precautions, just general precautions, making sure you're on a secured server when you're ordering something, as long as you go that far, you're basically as safe doing this on your home home computer as you are taking a card to a store somewhere and having them swipe it to buy something.
 
 [02:45:58] Kevin Mitnick:  
-Yeah, I think it's the same. You know, it's there's there's different risks for those transactions, but I I think about it equals out. I mean, I look at I always look at at the end of the day, am I going to have to pay money in either transaction? And at the end of the day, the answer is no, because the bank takes the takes the risk of any type of fraud, not you.
+Yeah, I think it's the same. You know, it's there's there's different risks for those transactions, but I think about it equals out. I mean, I look at I always look at at the end of the day, am I going to have to pay money in either transaction? And at the end of the day, the answer is no, because the bank takes the takes the risk of any type of fraud, not you.
 
 [02:46:20] Art Bell:  
 How do you, how do you see the future of the internet? Period, Kevin.

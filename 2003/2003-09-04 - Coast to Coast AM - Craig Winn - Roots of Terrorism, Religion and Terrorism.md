@@ -93,7 +93,7 @@ I don't know how that goes to Con Ed though. I mean, that's not their energy sou
 Right, but this is a local Phoenix problem. It's a broken pipeline. But anyway, the only solution he had for this was to declare that gasoline should be brought in under the utilities. That it should be made a utility, and the whole thing ties in together. If you simply mention Halliburton to come in and handle rebuilding the entire infrastructure of the utility grid. for hundreds and hundreds of trillions of dollars of kickbacks.
 
 [00:28:35] Art Bell:  
-Okay, well, I I don't know that I can make that case, or that that anybody can. I appreciate your attempt, but I don't see the connection, frankly, at all. However, that is not to say that I don't see conspiracies in the energy field because I do. They will raise the price of gasoline just for any cause at all, sometimes no cause whatsoever. They'll just raise the price of gas. If a holiday is coming, it's automatic. They raise the price of gas. If they get up in the morning on the wrong side of the bed, they raise the price of gas, and we are at their mercy. Everybody always talks about let's boycott them. How are you going to do that? You got to get to work, right? You might cut out a little excess driving in order to put a little pressure on, but that's all it's going to be is a little bit of pressure. Bottom line, you still have to get work, right? First time caller line, you're on the air. Cheerio.
+Okay, well, I don't know that I can make that case, or that that anybody can. I appreciate your attempt, but I don't see the connection, frankly, at all. However, that is not to say that I don't see conspiracies in the energy field because I do. They will raise the price of gasoline just for any cause at all, sometimes no cause whatsoever. They'll just raise the price of gas. If a holiday is coming, it's automatic. They raise the price of gas. If they get up in the morning on the wrong side of the bed, they raise the price of gas, and we are at their mercy. Everybody always talks about let's boycott them. How are you going to do that? You got to get to work, right? You might cut out a little excess driving in order to put a little pressure on, but that's all it's going to be is a little bit of pressure. Bottom line, you still have to get work, right? First time caller line, you're on the air. Cheerio.
 
 [00:29:29] Caller 2:  
 Hello. Hi. I was going to talk to you about the plane that went down in Pennsylvania after the nine and eleven attacks, or during the 9/11 attacks.
@@ -282,7 +282,7 @@ I'm great.
 Turn your radio.
 
 [00:39:50] Caller 6:  
-I just did. I just did. I hit it off, and I I want to tell you I'm invalid. I've been in a wheelchair for 10 years. I used to work at the Billy Mine in Death Valley.
+I just did. I just did. I hit it off, and I want to tell you I'm invalid. I've been in a wheelchair for 10 years. I used to work at the Billy Mine in Death Valley.
 
 [00:40:04] Art Bell:  
 You did?
@@ -398,13 +398,13 @@ It's gotten progressively worse, and the interrelationship between the accountan
 Now is this a view that you held prior to your Vapor billion, or did this come to you after the slide?
 
 [00:51:50] Craig Winn:  
-I. It is a view that I held prior. Really. And in fact, one of the the reasons that I'm in a position to do what I'm doing now on this link between Islam and and terror that you hinted at earlier in your introduction is that having been in a position where I was an outspoken person on behalf of what I thought was the corruption within the business world, the business world did not take kindly to that. I I have been raped publicly, if you will. Truth is not a popular thing.
+I. It is a view that I held prior. Really. And in fact, one of the the reasons that I'm in a position to do what I'm doing now on this link between Islam and and terror that you hinted at earlier in your introduction is that having been in a position where I was an outspoken person on behalf of what I thought was the corruption within the business world, the business world did not take kindly to that. I have been raped publicly, if you will. Truth is not a popular thing.
 
 [00:52:27] Art Bell:  
 No,
 
 [00:52:28] Craig Winn:  
-I know. Particularly among people who have a vested interest in the in the game of deceit, and so I I have been an outspoken person on behalf of what's wrong with corporate America and corporate America, particularly the media that that supports it, has not taken kindly to that.
+I know. Particularly among people who have a vested interest in the in the game of deceit, and so I have been an outspoken person on behalf of what's wrong with corporate America and corporate America, particularly the media that that supports it, has not taken kindly to that.
 
 [00:52:48] Art Bell:  
 Well, I mean, what do you think is going to happen to America? We are certainly in the middle of a you know a great global change. The Chinese are rising quickly. The Chinese are doing now to the Japanese what the Japanese did to us. I mean, looking at the economic picture around the world right now, just before we get on off into this other subject, where do you think we're headed?
@@ -428,7 +428,7 @@ I believe we're looking at an outside window of two decades.
 Two decades. That's not very long. All right. Now, for some reason, you developed an interest in terrorists in Al Qaeda after 9/11. This all occurred after post 9/11,
 
 [00:54:37] Craig Winn:  
-Or oh yes, I was like the average American watching the events of 9/11 unfold in horror. difference was that I had retired from business, so I had some free time, and I was was quite well connected in the political sense, so I had the context to do something about it. And having been, you know, the been on the cover of national magazines and in the news so much, I recognized that apart from talk radio, which is really the last bastion of intelligent, I think, discourse in America, the mainstream media is wrong on almost everything it says. So I was I was convinced that our politicians and the mainstream media would miscommunicate what is really happening and why these terrorists are killing us. We wouldn't know who they are, and we would not know why they kill, and then we, as a nation, I thought would, would have a knee-jerk reaction to go after an enemy that we do not understand. And I wanted to, to learn as much as I could to see if I could help prevent that from occurring.
+Or oh yes, I was like the average American watching the events of 9/11 unfold in horror. difference was that I had retired from business, so I had some free time, and I was was quite well connected in the political sense, so I had the context to do something about it. And having been, you know, the been on the cover of national magazines and in the news so much, I recognized that apart from talk radio, which is really the last bastion of intelligent, I think, discourse in America, the mainstream media is wrong on almost everything it says. So I was I was convinced that our politicians and the mainstream media would miscommunicate what is really happening and why these terrorists are killing us. We wouldn't know who they are, and we would not know why they kill, and then we, as a nation, I thought would, would have a knee-jerk reaction to go after an enemy that we do not understand. And I wanted to learn as much as I could to see if I could help prevent that from occurring.
 
 [00:55:45] Art Bell:  
 You actually met with Al Qaeda.
@@ -446,7 +446,7 @@ Unfortunately, I was not the one holding the gun.
 I very much would like to hear how how this occurred. How did you arrange this meeting, and how did it come to pass?
 
 [00:56:01] Craig Winn:  
-I the morning of nine eleven, the first thing I tried to do is arrange a meeting with George Bush, and I know George Bush, and I was unable to to pull it off before he had his speech where he stated his position that he was going to go to war against an enemy he didn't understand. So I did the next best thing I could do. I went to Ground Zero for suicide bombers worldwide. That's all 9/11 was was a giant suicide bomb that happens to be Israel. And there I arranged meetings with the Palestinian Authority ministers, with Knesset ministers, with the Mossad, which is the Israeli CIA.
+I the morning of nine eleven, the first thing I tried to do is arrange a meeting with George Bush, and I know George Bush, and I was unable to pull it off before he had his speech where he stated his position that he was going to go to war against an enemy he didn't understand. So I did the next best thing I could do. I went to Ground Zero for suicide bombers worldwide. That's all 9/11 was was a giant suicide bomb that happens to be Israel. And there I arranged meetings with the Palestinian Authority ministers, with Knesset ministers, with the Mossad, which is the Israeli CIA.
 
 [00:56:39] Art Bell:  
 All of that I could understand. In other words, that would be for somebody with a little political clout. That would be possible. I don't see how you get to Al Qaeda.
@@ -476,7 +476,7 @@ What happened was that the Palestinian Authority introduced me to a member of Fo
 Well, now were you ostensibly part of the media, or I mean, how were you representing yourself?
 
 [00:58:21] Craig Winn:  
-I represented myself as a as an author who wanted to tell the story about this this conflict of international terrorism, and to understand the grievances from the perspective of those who were perpetrating the terror. So I told them the truth. Now I'm sure they didn't hear it that way. They probably heard, "Oh, here's another media guy, and I get a chance to tell my story." And Art, it's not difficult. It's not easy, but it's not impossible to meet with these guys. The difficult part is actually surviving the meeting. They,
+I represented myself as a as an author who wanted to tell the story about this conflict of international terrorism, and to understand the grievances from the perspective of those who were perpetrating the terror. So I told them the truth. Now I'm sure they didn't hear it that way. They probably heard, "Oh, here's another media guy, and I get a chance to tell my story." And Art, it's not difficult. It's not easy, but it's not impossible to meet with these guys. The difficult part is actually surviving the meeting. They,
 
 [00:58:59] Art Bell:  
 I was going to, attempt to
@@ -500,7 +500,7 @@ In fact, the last words that the Mossad agent, who I came to really respect a gr
 Huh. And so you didn't like make a decision to stay in the car. I mean, someone says you're a dead man, and somebody from the Mossad says you're a dead man, and most people would stay in the car and say, "Well, okay, I get your point."
 
 [00:59:48] Craig Winn:  
-Well, unless you really thought that you were called to do it. I felt that I was being called to do it, and so I I recognized that if Yahweh, who's the name of the God of the Bible, if if he genuinely wanted me to do this, he was not going to allow me to get killed before I had a chance to report back to the American people what I had learned. And if I was wrong, then so be it. I was willing to take that risk. Somebody doesn't take that kind of a risk. How are we ever going to know?
+Well, unless you really thought that you were called to do it. I felt that I was being called to do it, and so I recognized that if Yahweh, who's the name of the God of the Bible, if if he genuinely wanted me to do this, he was not going to allow me to get killed before I had a chance to report back to the American people what I had learned. And if I was wrong, then so be it. I was willing to take that risk. Somebody doesn't take that kind of a risk. How are we ever going to know?
 
 [01:00:15] Art Bell:  
 Well, that's right. So you're out of the vehicle. Now what?
@@ -548,7 +548,7 @@ No. They said, you know, if if you're convinced that you were you want to do thi
 So, going through town, people pointing guns. Yeah,
 
 [01:01:57] Craig Winn:  
-Some of them were just so bizarre because to to have an adult point an automatic weapon at you is a strange feeling. But to have someone that is eight, nine, and ten years old in a group of three or four walk up to the window of your car and chamber a round in a pistol, nine or ten millimeter pistol, and point that at your head and let it scrape the window as it goes by.
+Some of them were just so bizarre because to have an adult point an automatic weapon at you is a strange feeling. But to have someone that is eight, nine, and ten years old in a group of three or four walk up to the window of your car and chamber a round in a pistol, nine or ten millimeter pistol, and point that at your head and let it scrape the window as it goes by.
 
 [01:02:22] Craig Winn:  
 That's an entirely different experience. You know, the trigger doesn't know that that's a child holding it.
@@ -593,7 +593,7 @@ Yes.
 And that reminds me of this. I mean, that that seems that way. They just want us dead. Well, how come?
 
 [01:07:22] Craig Winn:  
-Yes, and there's there are two very different answers depending on which group you ask. And since we're going to migrate to a discussion of Iraq. I'd like to to express the difference depending if they are a religious terrorist or a political terrorist, and they are, they are different.
+Yes, and there's there are two very different answers depending on which group you ask. And since we're going to migrate to a discussion of Iraq. I'd like to express the difference depending if they are a religious terrorist or a political terrorist, and they are, they are different.
 
 [01:07:40] Art Bell:  
 Okay.
@@ -785,13 +785,13 @@ Yeah, that's a real interesting thing. In Islam, there is there are two forms of
 Gee, I shouldn't laugh, but I had no idea there were such provisions for buying oneself out of the necessity. Believe that's crazy. You know, I guess just about every war we really ever fight, or the reason we kill each other mostly is over religion, isn't it?
 
 [01:22:34] Craig Winn:  
-Well, you know, when I when I studied this, I I came to the conclusion that that religion is poison.
+Well, you know, when I when I studied this, I came to the conclusion that that religion is poison.
 
 [01:22:39] Art Bell:  
 Now,
 
 [01:22:40] Craig Winn:  
-Interestingly enough, if you're a Christian or a Jew listening to to this, neither Judaism nor Christianity were founded as religions. As a matter of fact, the word religion is not in the Old Testament at all.
+Interestingly enough, if you're a Christian or a Jew listening to this, neither Judaism nor Christianity were founded as religions. As a matter of fact, the word religion is not in the Old Testament at all.
 
 [01:22:50] Art Bell:  
 Nevertheless, with that line, you still managed to offend everybody across the board.
@@ -947,7 +947,7 @@ I would, and what I would make certain is that 100% of the money for that oil go
 Well, then, are you proposing we invade Saudi Arabia, for example?
 
 [01:39:02] Craig Winn:  
-Well, invade is a very different thing when you're talking about oil facilities versus countries. What we did in Iraq, I believe, was was totally wrong for a hundred important reasons. And occupying a country is a very wrong thing to do. To to surround, to take over, and and control the the most important points of contact in terms of oil production and shipment is an extremely easy thing to do by comparison to trying to occupy a country. So I don't want us to occupy these countries. All I want us to do is to use our forces to surround the largest of the oil distribution facilities, so that we can assure.
+Well, invade is a very different thing when you're talking about oil facilities versus countries. What we did in Iraq, I believe, was was totally wrong for a hundred important reasons. And occupying a country is a very wrong thing to do. To surround, to take over, and and control the the most important points of contact in terms of oil production and shipment is an extremely easy thing to do by comparison to trying to occupy a country. So I don't want us to occupy these countries. All I want us to do is to use our forces to surround the largest of the oil distribution facilities, so that we can assure.
 
 [01:39:47] Art Bell:  
 Well, yeah, but they're going to regard that as an act of war now.
@@ -980,7 +980,7 @@ They're mercenaries. They're doing it for the money.
 Yes,
 
 [01:40:26] Craig Winn:  
-And the same thing is true with all these jihadists that have gone into Iraq to take shots at our men, but the reason that we are so vulnerable there is we've got our men walking down the streets of Baghdad and other cities, and you know you might as well put a target on and say shoot me. Now to surround a facility that's out in the middle of the desert versus trying trying to to walk through the streets and to and to enter people's homes is you know is a millionfold different in terms of vulnerability and difficulty.
+And the same thing is true with all these jihadists that have gone into Iraq to take shots at our men, but the reason that we are so vulnerable there is we've got our men walking down the streets of Baghdad and other cities, and you know you might as well put a target on and say shoot me. Now to surround a facility that's out in the middle of the desert versus trying trying to walk through the streets and to and to enter people's homes is you know is a millionfold different in terms of vulnerability and difficulty.
 
 [01:40:57] Art Bell:  
 All right, but I guarantee you, we're we're not going to go marching into Saudi Arabia and surround the oil fields and take them without a fight, or Syria, or I don't know Iran or any anywhere you want to talk about.
@@ -1001,7 +1001,7 @@ Yeah, but nobody wants to talk about that, do they? I notice that hardly even ge
 You know what's amazing is the 28 pages that came out of the report that we paid for as taxpayers, that was funded by by Congress, on what really happened in nine eleven. The 28 pages that explain that it was the Saudis was classified and Americans can't even read it. That's what's on those 28 pages.
 
 [01:41:55] Art Bell:  
-Well, then let's see what you're saying about this war. I I never did properly understand the reason for the war because, well, we still don't have the weapons of mass destruction but that aside, you'd have to prove that they intended to use them on us before I would think you'd risk American lives so that couldn't be the reason
+Well, then let's see what you're saying about this war. I never did properly understand the reason for the war because, well, we still don't have the weapons of mass destruction but that aside, you'd have to prove that they intended to use them on us before I would think you'd risk American lives so that couldn't be the reason
 
 [01:42:12] Craig Winn:  
 Correct.
@@ -1010,7 +1010,7 @@ Correct.
 Gee, what could be the reason? Well, maybe you just stated it you just you think we did the right thing and did it the wrong way or something no no no yeah but we do have control of the oil fields there right
 
 [01:42:25] Craig Winn:  
-We we do and and unfortunately we are not redirecting the money intelligently no I I think what we did in in Iran was Iraq was was totally wrong in fact a lot of the reason I wrote *Tea with Terrorists* is I was convinced that we would behave this way in fact everything that I predicted that would go wrong in *Tea with Terrorists*, in Afghanistan, in Iraq, is going wrong. And I, I wanted to, to write a book and then speak out on why we shouldn't do this before we did it. You know, it's one thing to come out now and say we shouldn't be there because we're they're killing us and it's a Vietnam no-win scenario. It's an entirely different thing to explain the half a dozen reasons why this was a no-win game before we did it. And yes, I believe that we should not have gone. And it's not because I'm not pro-military. I think that the military is a very fine institution.
+We we do and and unfortunately we are not redirecting the money intelligently no I I think what we did in in Iran was Iraq was was totally wrong in fact a lot of the reason I wrote *Tea with Terrorists* is I was convinced that we would behave this way in fact everything that I predicted that would go wrong in *Tea with Terrorists*, in Afghanistan, in Iraq, is going wrong. And I, I wanted to write a book and then speak out on why we shouldn't do this before we did it. You know, it's one thing to come out now and say we shouldn't be there because we're they're killing us and it's a Vietnam no-win scenario. It's an entirely different thing to explain the half a dozen reasons why this was a no-win game before we did it. And yes, I believe that we should not have gone. And it's not because I'm not pro-military. I think that the military is a very fine institution.
 
 [01:43:19] Art Bell:  
 It is,
@@ -1403,7 +1403,7 @@ Pleasure. Can you hear me?
 Oh, just fine.
 
 [02:12:37] Caller 8:  
-Okay, I just want to do a quick recap by mail. I'll take as little time as possible to to explain to you why we're in Iraq, we need to go back to Operation Northwoods. Are you familiar with Operation Northwoods?
+Okay, I just want to do a quick recap by mail. I'll take as little time as possible to explain to you why we're in Iraq, we need to go back to Operation Northwoods. Are you familiar with Operation Northwoods?
 
 [02:12:53] Art Bell:  
 Correct.
@@ -1520,7 +1520,7 @@ Yeah,
 That's an interesting idea which I've actually considered before. It really is an interesting idea. But when you have a religion which basically says all others of not of our religion are are not to be met with and accommodated, but killed. Now, when you have one group with that sort of attitude, that prevents the kind of summit that you'd like to put on.
 
 [02:18:28] Caller 9 (Michael):  
-No, actually, I I am convinced from my own contact with radical fundamentalists that you can entice them into a debate forum on the pride that they have in their God an Elijah-type situation where he challenged the prophets of Baal, they will come to such a reasonable forum of debate and discussion to let the God who is God prove it and show that He is so.
+No, actually, I am convinced from my own contact with radical fundamentalists that you can entice them into a debate forum on the pride that they have in their God an Elijah-type situation where he challenged the prophets of Baal, they will come to such a reasonable forum of debate and discussion to let the God who is God prove it and show that He is so.
 
 [02:19:06] Art Bell:  
 But since when do you negotiate with infidels?
@@ -1547,7 +1547,7 @@ Well, look.
 Well, that's important, caller. I mean, come on, that's important. You're suggesting something which I thought was interesting, but these people don't negotiate; they they kill.
 
 [02:19:27] Caller 9 (Michael):  
-They do negotiate. I I know friends who negotiate with them in this manner. Christian friends who do it this way, women who will not even wear sleeves on their dresses for their own husbands in the United States will go into Palestine dressing the way their women dress in order to be able to make a statement for peace for their Christian peace movement.
+They do negotiate. I know friends who negotiate with them in this manner. Christian friends who do it this way, women who will not even wear sleeves on their dresses for their own husbands in the United States will go into Palestine dressing the way their women dress in order to be able to make a statement for peace for their Christian peace movement.
 
 [02:19:57] Art Bell:  
 But what does that have to do with the price of tea in Palestine?
@@ -1571,7 +1571,7 @@ Were more concerned about how our women dress than anything else.
 Okay, well, all right. Thank you very much. How about that, Craig?
 
 [02:20:45] Craig Winn:  
-Let me let me speak to several of those things. First is I am also an enemy of religion. I I believe that religions are man-made constructs and that they do and encourage people to go off into war. And that said, Christianity nor is Judaism neither are religions. the The fact of the matter is that the Quran orders Muslims to wipe the non-Muslims out to the last, and therefore it is impossible to negotiate. Also, the greatest example in the Quran and what all Muslims use when they negotiate with non-Muslims is the Treaty of Hudaybiyyah. That's where Muhammad went to Mecca two years before his death. He signed a ten-year peace treaty with them that said that I will not attack you. The following year, he came down with ten thousand troops and conquered the town. And so the Quran says that any treaty between a Muslim and a non-Muslim is not binding on the Muslim, and it sets the example that Muslims should use negotiations to weaken non-Muslims so that they can conquer them. that's the reality of of of Islam. Now,
+Let me let me speak to several of those things. First is I am also an enemy of religion. I believe that religions are man-made constructs and that they do and encourage people to go off into war. And that said, Christianity nor is Judaism neither are religions. the The fact of the matter is that the Quran orders Muslims to wipe the non-Muslims out to the last, and therefore it is impossible to negotiate. Also, the greatest example in the Quran and what all Muslims use when they negotiate with non-Muslims is the Treaty of Hudaybiyyah. That's where Muhammad went to Mecca two years before his death. He signed a ten-year peace treaty with them that said that I will not attack you. The following year, he came down with ten thousand troops and conquered the town. And so the Quran says that any treaty between a Muslim and a non-Muslim is not binding on the Muslim, and it sets the example that Muslims should use negotiations to weaken non-Muslims so that they can conquer them. that's the reality of of of Islam. Now,
 
 [02:21:49] Art Bell:  
 A curious reminiscent of the Cold War and what was said about communism, isn't it?
@@ -1607,7 +1607,7 @@ West of the Rockies?
 Yeah, it's you.
 
 [02:22:49] Caller 10:  
-Yeah, Craig. Last time I heard your interview, it was it was sobering and also courageous as a to go through this. I I have a couple quick points. You know, I don't think that you know, I think you're kind of hard on George Bush. I don't think that he could have said anything about their religion without alienating the whole world and not allowing us to to to go in there in the first place, he
+Yeah, Craig. Last time I heard your interview, it was it was sobering and also courageous as a to go through this. I have a couple quick points. You know, I don't think that you know, I think you're kind of hard on George Bush. I don't think that he could have said anything about their religion without alienating the whole world and not allowing us to go in there in the first place, he
 
 [02:23:16] Art Bell:  
 Does have a point there.
@@ -1637,7 +1637,7 @@ Well, it is, but it's all about oil for only one reason, not for the reasons the
 Too far. You know, Saddam Hussein supported terrorists in Palestine. You said they're all part of the same group. Okay, I think they got problems. Obviously, they're not getting enough because they need to get it after they die. I mean, they can be re-educated somehow. Your solution, I appreciate. It's not going to work, unfortunately, but I appreciate what you're doing. Thank you.
 
 [02:24:52] Craig Winn:  
-Yeah. By the way, I agree. It's not what I'm suggesting. America doesn't have the courage to to do. But understand that what we put ourselves in is a situation that if we continue to to send a billion dollars over there a day, we are only paying for our own funeral, and so we have some very hard choices to make. And if we if we don't at least stop that billion dollars a day, then the future, the likelihood of America losing a major city is in the 99 percentile. And so I think that consequences...
+Yeah. By the way, I agree. It's not what I'm suggesting. America doesn't have the courage to do. But understand that what we put ourselves in is a situation that if we continue to send a billion dollars over there a day, we are only paying for our own funeral, and so we have some very hard choices to make. And if we if we don't at least stop that billion dollars a day, then the future, the likelihood of America losing a major city is in the 99 percentile. And so I think that consequences...
 
 [02:25:24] Art Bell:  
 Well, then move that up to an inevitability. In other words...
@@ -1694,7 +1694,7 @@ Well, so then what did he said that he said that? Yeah, I agree. Then how's it a
 Well, there's a lot. Well, our eyes deceive our ears and our mouths. No, there are three different divisions.
 
 [02:26:48] Art Bell:  
-No, I I don't know. You said he John
+No, I don't know. You said he John
 
 [02:26:51] Caller 11:  
 Wayne.
@@ -1835,7 +1835,7 @@ And if they take my life, they're going to hurry me on to heaven. I am. I am. He
 So you do believe in heaven then?
 
 [02:38:24] Craig Winn:  
-Yes. Oh, I I work for Yahweh. Yahweh is the God of the Bible. I went on this mission because He asked me to. I volunteered because He asked me. It would have taken more courage not to go than to go.
+Yes. Oh, I work for Yahweh. Yahweh is the God of the Bible. I went on this mission because He asked me to. I volunteered because He asked me. It would have taken more courage not to go than to go.
 
 [02:38:37] Art Bell:  
 Well, now that that must be a story in itself.
@@ -1985,7 +1985,7 @@ There was a real reason we went. Number four. You want to reiterate, Craig?
 Yeah. Yes. The fourth reason that any country goes to war is because it serves the politician's interest. And in this particular case, being a wartime president made George Bush very popular. I took his approval ratings up to 90%, and and Karl Rove knew that he could regain control of the Senate if he had a wartime president, and he did exactly that.
 
 [02:46:29] Art Bell:  
-All right. I want to give you a chance because we're at the end of the program to to go ahead and you know if somebody were to start out with Craig Winn, fascinated by what they heard tonight, wanting to know the truth, willing to read one of your books, which one ought to be first?
+All right. I want to give you a chance because we're at the end of the program to go ahead and you know if somebody were to start out with Craig Winn, fascinated by what they heard tonight, wanting to know the truth, willing to read one of your books, which one ought to be first?
 
 [02:46:45] Craig Winn:  
 Well, I would I would read *Tea with Terrorists* because the most pressing issue is this this threat that that we face as a nation and as a world. And they can buy *Tea with Terrorists* at `Amazon.com`. It'd probably be the best place to go. And if they wish to contact me, they can contact me at `www.teawithterrorists.com`. And there's a lot on the book there. I think *In the Company of Good and Evil* would be an interesting read if people want to understand what's going wrong with corporate America. And *Prophet of Doom* won't be out for another probably six weeks, but when it is, that's for people who are very serious, who who are willing to sit down and say, " I'm not going to trivialize this thing. I want to know everything. I want to know everything their scriptures say from creation all the way through terror. I want it put in order. I want all five books brought together. I really want to understand what what this doctrine itself teaches, and that'll be profitable when it's out here in about six weeks.
@@ -2000,7 +2000,7 @@ All right, what I did is I wrote it so that it
 Is an objective. It is. Is it an? Would you declare it an objective presentation?
 
 [02:47:54] Craig Winn:  
-Half of the book is is their scriptures, and and I don't just footnote their scriptures. I say this is from al-Tabari. This is from Bukhari. This is the Quran. I give you the page number that it comes from in each of these these five books, and then I put their quotation in in a bold text, so you get to read their their quotation. And then to make it easier for folks, I do a running commentary, but I do mine in a in a different font, so you can distinguish between them. That tries to walk the reader through this like we were just having a conversation on the radio. That's the role the narrator plays.
+Half of the book is is their scriptures, and and I don't just footnote their scriptures. I say this is from al-Tabari. This is from Bukhari. This is the Quran. I give you the page number that it comes from in each of these five books, and then I put their quotation in in a bold text, so you get to read their quotation. And then to make it easier for folks, I do a running commentary, but I do mine in a in a different font, so you can distinguish between them. That tries to walk the reader through this like we were just having a conversation on the radio. That's the role the narrator plays.
 
 [02:48:28] Art Bell:  
 I got you, Craig. Thank you for being here.

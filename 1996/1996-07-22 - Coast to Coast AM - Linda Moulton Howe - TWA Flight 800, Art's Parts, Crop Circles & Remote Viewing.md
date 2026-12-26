@@ -910,7 +910,7 @@ Yes, sir.
 What if it was a symbol symbolizing planets and moons, and someone is leaving a symbol?
 
 [01:06:15] Art Bell:  
-Could be. I mean, your guess is as good as any. I I have no idea what it means. What if it means you now have two months to either get your act together or else? What if it means that?
+Could be. I mean, your guess is as good as any. I have no idea what it means. What if it means you now have two months to either get your act together or else? What if it means that?
 
 [01:06:29] Caller 11:  
 It just it it kind of looks like maybe a another extended map of the universe.
@@ -964,7 +964,7 @@ So who the hell knows what they are? But I'll tell you this: I can tell you what
 No. Well, what about the troopa cabra?
 
 [01:08:18] Art Bell:  
-Well, that's always possible. I I like the guy last hour who said, "You remember when Ross Perot talked about the giant sucking sound from the south?" All right,
+Well, that's always possible. I like the guy last hour who said, "You remember when Ross Perot talked about the giant sucking sound from the south?" All right,
 
 [01:08:30] Caller 12 (Eric):  
 Nice talking to you, Art.
@@ -1129,7 +1129,7 @@ Oh, really?
 Oh yeah. Oh. Yeah. The last involved a guy who put a jetpack on on the back of his Impala, I believe it was, and impacted the side of a mountain doing several hundred miles an hour.
 
 [01:13:56] Art Bell:  
-It's called the Darwin Award, and I I think that you should be nominated for four teeth, huh?
+It's called the Darwin Award, and I think that you should be nominated for four teeth, huh?
 
 [01:14:01] Caller 15 (Ralph):  
 Right. It took about four years to grow up, grow back.
@@ -1207,7 +1207,7 @@ About. I just you know if you if you want to think conspiracy, think the reason 
 Yeah. Well, I'm not trying to think of a conspiracy. I think it just seems almost the more obvious.
 
 [01:15:48] Art Bell:  
-I I appreciate your call, ma'am, and it is a possibility. Though you would think that had we fired a missile, a the missile would no longer be there, and somebody would say, "Gee, look, a missing missile." Now, we have to investigate that. On the other hand, maybe not. I I wouldn't think that the Navy or the military on Long Island would be firing missiles at all. But I could be wrong about that too. What do I know? Others have speculated about a submarine. Could have been a submarine. Could have been a terrorist in a rowboat. Could have been a bomb on board. At this point, we don't know. What I am objecting to is the apparent confusion of information regarding the investigation itself. Now that ticks me off. We ought to know the truth. And why don't we? First time caller line, you're on the air. Hi.
+I appreciate your call, ma'am, and it is a possibility. Though you would think that had we fired a missile, a the missile would no longer be there, and somebody would say, "Gee, look, a missing missile." Now, we have to investigate that. On the other hand, maybe not. I wouldn't think that the Navy or the military on Long Island would be firing missiles at all. But I could be wrong about that too. What do I know? Others have speculated about a submarine. Could have been a submarine. Could have been a terrorist in a rowboat. Could have been a bomb on board. At this point, we don't know. What I am objecting to is the apparent confusion of information regarding the investigation itself. Now that ticks me off. We ought to know the truth. And why don't we? First time caller line, you're on the air. Hi.
 
 [01:16:49] Caller 17:  
 Hi, Art. How you doing today? I'm calling from Reno.
@@ -1344,7 +1344,7 @@ It didn't. It didn't. And good aliens. They brought me to like to a table, and t
 And see now, why would you do that? I mean, you know that aliens do stuff to people who get on tables.
 
 [01:25:42] Caller 18:  
-I I had no fear.
+I had no fear.
 
 [01:25:44] Art Bell:  
 All right.
@@ -1356,7 +1356,7 @@ I had no fear. I was. It was very peaceful, and they were very kind to me. It se
 What do you think they did?
 
 [01:26:17] Caller 18:  
-Well, that I I remember I would put when people would come in or somebody and I would go to greet somebody or if I get uptight, I remember I used to put my legs very tight together and come standing erect, and I would keep my hands and my arms straight down to my body, but I would spread my hands out and sort of bow. And I remember my daughter saying, "Why are you doing that?" I said, "Doing what?" I hadn't I had no recall of why I was doing it then.
+Well, that I remember I would put when people would come in or somebody and I would go to greet somebody or if I get uptight, I remember I used to put my legs very tight together and come standing erect, and I would keep my hands and my arms straight down to my body, but I would spread my hands out and sort of bow. And I remember my daughter saying, "Why are you doing that?" I said, "Doing what?" I hadn't I had no recall of why I was doing it then.
 
 [01:26:45] Art Bell:  
 So then, why?
@@ -1392,7 +1392,7 @@ Yes, sir.
 Okay.
 
 [01:27:42] Caller 19:  
-And I wanted to. I want to put my name in the hat for when you take your vacation. Of course, you know because I I like your show so much. I wish to emulate you, or fill in for you, whichever is.
+And I wanted to. I want to put my name in the hat for when you take your vacation. Of course, you know because I like your show so much. I wish to emulate you, or fill in for you, whichever is.
 
 [01:27:54] Art Bell:  
 Well, that's kind. We did that last time. This time, we are going to do the best of. We are going to just we took all the best interviews that have occurred over the last many months or even years.
@@ -1580,7 +1580,7 @@ Well,
 I know.
 
 [01:32:10] Art Bell:  
-I I deny it.
+I deny it.
 
 [01:32:12] Caller 21:  
 Me too. I'm like, ew! I don't want to be that. don't want to be that. That's what I wanted. I couldn't get through last night. I wanted to ask that guy if you are unintentional psychic vampire. How do you stop?
@@ -1670,7 +1670,7 @@ If they had that, they'd have been showing it over and over and over again.
 I would think so too, but I haven't seen it again. And and I just thought when you brought it up, I said, "Well, I saw that on TV myself, and why haven't they reshown that?"
 
 [01:34:02] Art Bell:  
-All right, sir. I I appreciate the call, but I think you're wrong. I really do. If they had a picture of the explosion of that airliner, I guarantee by now you would have seen it until you thought your head would explode. No, I I don't believe so. The photograph they did have might because it was dark in the background. You might have thought that you were seeing something in the air, but indeed it was burning debris on the ground. Now, if I'm wrong about that, fine. Somebody come on along and tell me so. But I'm-I believe that's correct. You're on the air, coast to coast, am with Art Bell. Good morning.
+All right, sir. I appreciate the call, but I think you're wrong. I really do. If they had a picture of the explosion of that airliner, I guarantee by now you would have seen it until you thought your head would explode. No, I don't believe so. The photograph they did have might because it was dark in the background. You might have thought that you were seeing something in the air, but indeed it was burning debris on the ground. Now, if I'm wrong about that, fine. Somebody come on along and tell me so. But I'm-I believe that's correct. You're on the air, coast to coast, am with Art Bell. Good morning.
 
 [01:34:38] Caller 23 (Ken):  
 Good morning, Art. Hi. How in the world are you?
@@ -2488,7 +2488,7 @@ And I think he did a lot of positive things in supporting the families, but but 
 The real, as a matter of fact, about 25% of those on that aircraft were TWA employees.
 
 [02:06:45] Caller 33:  
-Yeah, sure. That way, absolutely. And and you know, I I think it would be easy for him to say, well, I was doing it because I was trying to pressure them pressure them into releasing the list further. But even after they released the list, he just he just wouldn't let it go. And you know, an airline, you know, like TWA made a good point. We haven't had a crash in a long time. We're not used to dealing with these things, and you can train and train, but until you're in that situation, and you don't want to screw up, you don't want to release a name.
+Yeah, sure. That way, absolutely. And and you know, I think it would be easy for him to say, well, I was doing it because I was trying to pressure them pressure them into releasing the list further. But even after they released the list, he just he just wouldn't let it go. And you know, an airline, you know, like TWA made a good point. We haven't had a crash in a long time. We're not used to dealing with these things, and you can train and train, but until you're in that situation, and you don't want to screw up, you don't want to release a name.
 
 [02:07:16] Art Bell:  
 Yeah, can you imagine what would happen if they released a name of someone who was on the plane who was not?
@@ -2565,16 +2565,16 @@ Well, everybody's warning me against it. You know, everybody's saying, "Don't do
 It's not. It. I felt safe. I there was never a time where I felt afraid. You know, and and there, as long as you're careful, everything goes fine.
 
 [02:09:58] Art Bell:  
-Well, I I plan to be careful.
+Well, I plan to be careful.
 
 [02:10:01] Caller 34 (Joe):  
-I I wasn't followed by the KGB or or whatever. And my are you going to be staying at a hotel or something?
+I wasn't followed by the KGB or or whatever. And my are you going to be staying at a hotel or something?
 
 [02:10:10] Art Bell:  
 No, I'm going to spend just a day in Moscow. I'm going to spend most of the time in St. Petersburg.
 
 [02:10:16] Caller 34 (Joe):  
-I I took a hiatus up there. It was very nice. I've been to the Hermitage and took the tour bus, which was I I recommend against it. I recommend against it. Well,
+I took a hiatus up there. It was very nice. I've been to the Hermitage and took the tour bus, which was I I recommend against it. I recommend against it. Well,
 
 [02:10:29] Art Bell:  
 I'm not going to take tour bus. I'm going to get a car.
@@ -2595,7 +2595,7 @@ You got it.
 All right,
 
 [02:10:49] Art Bell:  
-I sure will. Thank you, St. Louis. I will be coming in on flight 844 TWA. See, I think they're a fine airline, actually. And so, on the second, I'll be in St. Louis at 12:14 p.m. How about that? Leaving here at about seven in the morning. Seven in the morning, and of course I've got about. Oh, by the way, on the last day I'm going to be live. I I didn't have to be, but I'm going to be because, what's the point of not being? Does that make sense to you? I'm going to be live until three o'clock in the morning. At three o'clock in the morning, we're going to shut down and go into repeat. And I'm going to be out of here. I'm going to have family members who are going to be house sitting for me. And and I'm going to be out of here. I've got to be out of here by about three, but I will stay live until that very moment. Then that's the second, August second, and then out we will go, out. And to the airport, and we'll be in St. Louis for about an hour. And I don't know whether I can see anybody or not. I I would imagine it's possible. But I'm not sure. From about twelve fourteen to one fifteen, so an hour and one minute, we'll be in St. Louis. And by the way, when I get, I'll be leaving on a seven forty seven from New York, but coming back on a triple seven, a seven seven seven, and I'm really looking forward to that. Have you seen those men? Those are incredible airplanes, a triple seven. So, that's how we're coming back, and I'll be landing in Washington D.C. West of the Rockies. You're on the air. Hi.
+I sure will. Thank you, St. Louis. I will be coming in on flight 844 TWA. See, I think they're a fine airline, actually. And so, on the second, I'll be in St. Louis at 12:14 p.m. How about that? Leaving here at about seven in the morning. Seven in the morning, and of course I've got about. Oh, by the way, on the last day I'm going to be live. I didn't have to be, but I'm going to be because, what's the point of not being? Does that make sense to you? I'm going to be live until three o'clock in the morning. At three o'clock in the morning, we're going to shut down and go into repeat. And I'm going to be out of here. I'm going to have family members who are going to be house sitting for me. And and I'm going to be out of here. I've got to be out of here by about three, but I will stay live until that very moment. Then that's the second, August second, and then out we will go, out. And to the airport, and we'll be in St. Louis for about an hour. And I don't know whether I can see anybody or not. I would imagine it's possible. But I'm not sure. From about twelve fourteen to one fifteen, so an hour and one minute, we'll be in St. Louis. And by the way, when I get, I'll be leaving on a seven forty seven from New York, but coming back on a triple seven, a seven seven seven, and I'm really looking forward to that. Have you seen those men? Those are incredible airplanes, a triple seven. So, that's how we're coming back, and I'll be landing in Washington D.C. West of the Rockies. You're on the air. Hi.
 
 [02:12:36] Caller 35 (Don the Raven):  
 All right. Yes. Don the Raven, KPNW, Eugene, Oregon.
@@ -2631,7 +2631,7 @@ Really.
 I have the old time radio shows, and right on there is the commercials, and it says four out of five doctors recommend Camel cigarettes.
 
 [02:13:31] Art Bell:  
-I remember that. Where are they today? it's really hard to say. Plus, I'm not sure they ever really produced the exact survey, or on the other hand, maybe they did. I I don't know. But it's a it's a good point. Thank you very much. Four out of five doctors recommend. Yeah. That was a taste test thing, though. I guess it wasn't actually a medical recommendation. First time caller line, you're on the air.
+I remember that. Where are they today? it's really hard to say. Plus, I'm not sure they ever really produced the exact survey, or on the other hand, maybe they did. I don't know. But it's a it's a good point. Thank you very much. Four out of five doctors recommend. Yeah. That was a taste test thing, though. I guess it wasn't actually a medical recommendation. First time caller line, you're on the air.
 
 [02:14:00] Caller 36:  
 Oh, Mr. Bell.
@@ -2805,7 +2805,7 @@ Yeah. Good. I did.
 Good. There you were.
 
 [02:20:16] Art Bell:  
-We're on F one transponder five, five point eight wideband audio. Yeah. And then WWTN in Nashville also has us up on C five, but I I forget where.
+We're on F one transponder five, five point eight wideband audio. Yeah. And then WWTN in Nashville also has us up on C five, but I forget where.
 
 [02:20:27] Caller 39 (Kay):  
 Mm-hmm.
@@ -2829,7 +2829,7 @@ Uh-huh.
 And I still cannot find their number.
 
 [02:20:43] Art Bell:  
-You know, I have about a gazillion things that I would have to look through to find it. Yeah. Doggone it. And I never, I I keep saying I'll do that. I will do it. I promise.
+You know, I have about a gazillion things that I would have to look through to find it. Yeah. Doggone it. And I never, I keep saying I'll do that. I will do it. I promise.
 
 [02:20:53] Caller 39 (Kay):  
 Well, would it be a problem if somebody knows what it is if they could, you know, tell you or?
@@ -2898,7 +2898,7 @@ And I am very impressed.
 Oh my God, do they put out a product?
 
 [02:21:52] Caller 40 (Matt):  
-And they sent me about eight eight pages. I I don't know exactly if eight or not. I'm not kind of count them, but I've got several pages of products with full color pictures,
+And they sent me about eight eight pages. I don't know exactly if eight or not. I'm not kind of count them, but I've got several pages of products with full color pictures,
 
 [02:22:02] Art Bell:  
 Huh,
@@ -3186,7 +3186,7 @@ However, if you look at that history more carefully, sir, you will find that at 
 Yeah, that is that is an interesting widening of the fact, but it just it caught me by surprise actually, because being I'm 23 now and just really myself getting into politics, and I I didn't I wasn't aware of the the.
 
 [02:34:11] Art Bell:  
-In my heart, I I I do not think Bob Dole is going to be our next president, sir.
+In my heart, I do not think Bob Dole is going to be our next president, sir.
 
 [02:34:15] Caller 44 (Joe):  
 Well, you know there he has such a a obstacle to surmount, and that is that is liberalism, and I don't I don't mean to say it as a bad word, but it's just so popular.
@@ -3237,7 +3237,7 @@ I gotta see him. I think they're coming back to Caesars Palace and they're gonna
 Oh.
 
 [02:38:58] Art Bell:  
-Ah well. I just I love it. What can I tell you? Gets me going. Here's somebody who writes, dear Art. Could you please tell tell us why you like the song " Flowers on the Wall"? I don't know. He goes on. Somehow, I can visualize you laying awake in a motel along I-40 in Amarillo, counting flowers on the wall and agonizing about the lost love of a beautiful Texas girl. If it makes you feel any better, I've been there and done that. Motel Six, Amarillo. Her name was Cheryl. I figured there were about 40 flowers per square foot on the wall. That's Greg in Oklahoma City. Greg, I don't. I don't. Yes, I do have an answer for you, Greg. I I like it. No, I don't have an answer. I I really don't. It just sort of expresses my feeling of life, somehow. And by the way, I have been there and done that. And they were they were twins. Their names were Linda and Glenda. In Amarillo, Linda and Glenda. There's another secret from my past.
+Ah well. I just I love it. What can I tell you? Gets me going. Here's somebody who writes, dear Art. Could you please tell tell us why you like the song " Flowers on the Wall"? I don't know. He goes on. Somehow, I can visualize you laying awake in a motel along I-40 in Amarillo, counting flowers on the wall and agonizing about the lost love of a beautiful Texas girl. If it makes you feel any better, I've been there and done that. Motel Six, Amarillo. Her name was Cheryl. I figured there were about 40 flowers per square foot on the wall. That's Greg in Oklahoma City. Greg, I don't. I don't. Yes, I do have an answer for you, Greg. I like it. No, I don't have an answer. I really don't. It just sort of expresses my feeling of life, somehow. And by the way, I have been there and done that. And they were they were twins. Their names were Linda and Glenda. In Amarillo, Linda and Glenda. There's another secret from my past.
 
 [02:40:21] Art Bell:  
 I have no idea why I like that. West of the Rockies, you're on the air. Hello.
@@ -3306,7 +3306,7 @@ I'm in Olympia, Washington.
 Okay.
 
 [02:42:18] Caller 46:  
-I think your show is great. I I really liked it. Courtney Brown interview on Friday.
+I think your show is great. I really liked it. Courtney Brown interview on Friday.
 
 [02:42:27] Art Bell:  
 Yes, that was good stuff.
@@ -3345,7 +3345,7 @@ Oh yeah, I and I've got the book.
 Okay, there you go.
 
 [02:43:35] Caller 46:  
-Is it a good book? I I just bought it, but my wife's read it and said it's really good.
+Is it a good book? I just bought it, but my wife's read it and said it's really good.
 
 [02:43:42] Art Bell:  
 All right.
@@ -3743,7 +3743,7 @@ Yes,
 Ask them how you get out of the real time timeline, and and get get so you can look back or forward. I can do it in real time sometimes.
 
 [03:00:19] Art Bell:  
-Well, apparently it's a deeper, you know, it's a it's thing you've got to be taught. But I will ask about that. the the The image is even fainter yet. So I I don't know the discipline in doing that, but I it would be good to ask.
+Well, apparently it's a deeper, you know, it's a it's thing you've got to be taught. But I will ask about that. the the The image is even fainter yet. So I don't know the discipline in doing that, but I it would be good to ask.
 
 [03:00:35] Caller 51:  
 Okay, because if if I choose the target real careful, I can I can make the jump, but I haven't been able to figure out how to do it outside of real time.
@@ -3878,7 +3878,7 @@ I understand.
 Okay.
 
 [03:05:14] Art Bell:  
-All right. Thank you. As you know, I don't do TV. I don't do television, but I am going to do a newspaper interview today. The R.J. Review Journal is coming out to interview me today, and I sort of enjoy that. I I enjoy newspaper interviews. I don't know why, and I don't know why I don't like TV. Yes, I do. Yes, I do. So I do an occasional newspaper interview, and they are the local newspaper here. So that will be coming out. You all can watch for that. Those of you who get the Las Vegas Review-Journal, they're coming. It's been what about a year, year and a half, something like that. So they will come back out and re-interview me. East of the Rockies, you're on the air. Hello.
+All right. Thank you. As you know, I don't do TV. I don't do television, but I am going to do a newspaper interview today. The R.J. Review Journal is coming out to interview me today, and I sort of enjoy that. I enjoy newspaper interviews. I don't know why, and I don't know why I don't like TV. Yes, I do. Yes, I do. So I do an occasional newspaper interview, and they are the local newspaper here. So that will be coming out. You all can watch for that. Those of you who get the Las Vegas Review-Journal, they're coming. It's been what about a year, year and a half, something like that. So they will come back out and re-interview me. East of the Rockies, you're on the air. Hello.
 
 [03:06:02] Caller 54 (Adam):  
 Good morning, Art. This is Adam calling from Illinois.

@@ -112,9 +112,9 @@ So, it got to the point after like a few minutes where he did pick up the phone 
 You were probably having a panic attack as well. What's known as you know increased heart rate, and clammy, sweating, other symptoms. It would have scared the hell out of me, and so that would have been, I'm sure, my response.
 
 [00:07:37] Gordon-Michael Scallion:  
-I don't recall all the symptoms of the time. I I remember the panic at this stage, and I remember the fact that the thoughts in my mind was, "Is this a stroke?" I mean, I had no no physical problems while I was there, so it wasn't like I had a any kind of a known condition in the past. It was totally unknown to me.
+I don't recall all the symptoms of the time. I remember the panic at this stage, and I remember the fact that the thoughts in my mind was, "Is this a stroke?" I mean, I had no no physical problems while I was there, so it wasn't like I had a any kind of a known condition in the past. It was totally unknown to me.
 
- So I went into the hospital, and by this time, maybe an hour had gone by, and I was still in the same state. And they immediately had a doctor come in. An intern came in first, and a doctor came in, and they he did the eyes, ears, nose, and throat examination, and looked at me, and did some other kind of measurements, the normal workup that they do, and and he would talk to me, and then I would write on a on a pad, you know, answers to his questions.
+ So I went into the hospital, and by this time, maybe an hour had gone by, and I was still in the same state. And they immediately had a doctor come in. An intern came in first, and a doctor came in, and they he did the eyes, ears, nose, and throat examination, and looked at me, and did some other kind of measurements, the normal workup that they do, and he would talk to me, and then I would write on a on a pad, you know, answers to his questions.
 
  And he said at the time, he said, "We're going to have to do some some studies on you." He says, "I, I don't see anything at this stage," he says, "that indicates anything." I believe they did an EKG and some other other kind of monitoring work.
 
@@ -154,7 +154,7 @@ So I would have to say no.
 All right. So, so then they begin asking you questions. They're trying to figure out what's wrong, ranging from the physical to the mental. Nothing seems to be showing up. I mean, there you are. You're in the hospital, and there's no found cause.
 
 [00:11:50] Gordon-Michael Scallion:  
-And at this time, everybody has has left, so I'm in this room by myself. You know, they've done all the the questions. They've left, and in the morning they're going to do a series of tests. They're going to do whatever, and I have absolutely no idea what they're going to do. Other than he said they're going to do a lot of tests, and he mentions a couple of doctors' names that he'll call in that I'll meet. Still not knowing who these people are or what they're going to do.
+And at this time, everybody has has left, so I'm in this room by myself. You know, they've done all the questions. They've left, and in the morning they're going to do a series of tests. They're going to do whatever, and I have absolutely no idea what they're going to do. Other than he said they're going to do a lot of tests, and he mentions a couple of doctors' names that he'll call in that I'll meet. Still not knowing who these people are or what they're going to do.
 
 [00:12:16] Art Bell:  
 Sure.
@@ -196,20 +196,20 @@ Sure.
 Especially, you know, in strong electrical storms, I've seen stuff hit my mast and come down my spreaders. I've seen that, and it was very similar to that. And I said, I said, you know, I couldn't figure out how it could be, but that's where my mindset was.
 
 [00:14:59] Art Bell:  
-Maybe from a- you know, something the hospital was doing. I I could imagine that you could imagine that. Sure.
+Maybe from a- you know, something the hospital was doing. I could imagine that you could imagine that. Sure.
 
 [00:15:07] Gordon-Michael Scallion:  
-Yeah. The a few minutes passed by and I just kind of was observing it. At this stage, I I was nervous. But I wasn't panicky. But I was nervous. It was just the amount of mist.
+Yeah. The a few minutes passed by and I just kind of was observing it. At this stage, I was nervous. But I wasn't panicky. But I was nervous. It was just the amount of mist.
 
 The next thing that happened is that where the mist had been created in the room, all of a sudden symbols seemed to float. It was like would be like balloons floating in the air, and on these balloons would be would be symbols, and some of these symbols were were symbols of like pyramids, and some of these were were really strange a strange language, similar to hieroglyphic, but but much different. And they were they were just floating.
 
-And then a series of shafts of light seemed to disappear beneath the floor and go up through the ceiling. And at this time, I began to to lose it. I really began to-
+And then a series of shafts of light seemed to disappear beneath the floor and go up through the ceiling. And at this time, I began to lose it. I really began to-
 
 [00:16:04] Art Bell:  
 I was about to say, I'd freak out at that point.
 
 [00:16:07] Gordon-Michael Scallion:  
-At this stage, I'm remembering why he's asking me these questions, and I'm thinking these doctors he wants me to see tomorrow. You know, are, are psychiatrists, and, and they're going to commit me, and and I really start to lose it. And I back up into into the bed, I dig my heels in, and I can remember, I I move so abruptly that the the two IV bottles that were in my arms began to sway back and forth, and so I reached to grab one so it didn't fall on the floor.
+At this stage, I'm remembering why he's asking me these questions, and I'm thinking these doctors he wants me to see tomorrow. You know, are, are psychiatrists, and, and they're going to commit me, and and I really start to lose it. And I back up into into the bed, I dig my heels in, and I can remember, I move so abruptly that the the two IV bottles that were in my arms began to sway back and forth, and so I reached to grab one so it didn't fall on the floor.
 
 It was just like a reaction, and I'm still, you know, my head is swinging around looking because it's a kaleidoscope of colors and images and symbols and rainbows of colors. And as I move to grab one IV bottle, the other one starts to swing, and they're pulling at my arm. And then I reach down for the nurse call button that was clipped on the edge of the bed.
 
@@ -228,10 +228,10 @@ You, you remember all this, Gordon, in such remarkable detail. Did you have to s
 Yeah, I think if any experience in my life, this is the one that I have recalled so many times. It was it was it was like it was the closest thing that I've ever experienced to actually shock. And and I realized that later, you know, that the next day, the greatest thing I was fearful of is that that it wasn't phenomena. It wasn't that I was seeing phenomena that was bothering me as much as I felt that that my God, I really have lost it. This is this is what mental illness is like.
 
 [00:18:13] Art Bell:  
-No, all this seems so logical, and I I would think exactly the same things. Sure, I'd think I was losing it, and after all, you'd lost your voice. They were asking you questions that meant they considered there was a psychological problem of some sort there, and so this would just add to that. Plus, it would it would frighten you terribly. So, there are the symbols.
+No, all this seems so logical, and I would think exactly the same things. Sure, I'd think I was losing it, and after all, you'd lost your voice. They were asking you questions that meant they considered there was a psychological problem of some sort there, and so this would just add to that. Plus, it would it would frighten you terribly. So, there are the symbols.
 
 [00:18:37] Art Bell:  
-All right, it's still going on. I I didn't mean to stop your story. It's just that you had it in such great detail that I was wondering how that happened, whether you remembered later or it just was there?
+All right, it's still going on. I didn't mean to stop your story. It's just that you had it in such great detail that I was wondering how that happened, whether you remembered later or it just was there?
 
 [00:18:48] Gordon-Michael Scallion:  
 It was there, and it's like an instant recall. I can place myself back there.
@@ -267,7 +267,7 @@ And, and then once again, I really you know I really dug in. I dug my heels in, 
 I think a kid would have gone under the covers. Something happened like that to me. I'd pull the covers over me. The-
 
 [00:21:36] Gordon-Michael Scallion:  
-And then inside of the sphere, a a figure started started to appear, and then for some strange reason, and I can remember this part probably more so than any other part of it, is that a calmness came over me. I can just remember that there was a calmness coming over me, and I can remember that there was a thought in my head at that time because right after this experience, I wrote down some notes of what I was experiencing because I figured I'm going to see the doctor in the morning. I've got to, and maybe it'll help him fix me. I tell him you know what I was experiencing.
+And then inside of the sphere, a figure started started to appear, and then for some strange reason, and I can remember this part probably more so than any other part of it, is that a calmness came over me. I can just remember that there was a calmness coming over me, and I can remember that there was a thought in my head at that time because right after this experience, I wrote down some notes of what I was experiencing because I figured I'm going to see the doctor in the morning. I've got to, and maybe it'll help him fix me. I tell him you know what I was experiencing.
 
 But I had this calmness, and I saw a woman's face begin to appear in the sphere, and I said, I know what this is. I said I I've got it. It's these IV bottles, the two IVs. I'm having some kind of a of a drug reaction.
 
@@ -299,13 +299,13 @@ To this date, I have beaten that horse to a pulp.
 I'm sure.
 
 [00:25:24] Gordon-Michael Scallion:  
-I still do not know. My, my current theory is that it was something that I created in my in my subconscious or superconscious mind to open me up or to to just get my attention. You know...
+I still do not know. My, my current theory is that it was something that I created in my in my subconscious or superconscious mind to open me up or to just get my attention. You know...
 
 [00:25:41] Art Bell:  
 Maybe to throw some kind of switch.
 
 [00:25:44] Gordon-Michael Scallion:  
-Yeah, but I I don't know. You know, I I thought, is this a, this kind of spirit that came to guide me? Is this somebody who came to warn me about something? But the things that she was saying really scared me. I mean, the things she was showing me and telling me really really disturbed me. And
+Yeah, but I don't know. You know, I I thought, is this a, this kind of spirit that came to guide me? Is this somebody who came to warn me about something? But the things that she was saying really scared me. I mean, the things she was showing me and telling me really really disturbed me. And
 
 [00:26:03] Art Bell:  
 Well, are, are these things that you likely would have conjured up yourself under any other circumstance, Michael?
@@ -361,16 +361,16 @@ I just don't know.
 Okay, the progression then was to healing, and if you would again tell that story, you know, I guess that's is that the first thing, other than the initial visions that were shown to you, that began to manifest itself after all of this, this ability seemingly to diagnose or heal.
 
 [00:29:50] Gordon-Michael Scallion:  
-Yeah, for for the the very next day was probably my first experience with healing, though I didn't know it for several months, and that's when I left the hospital. I saw a man who was going into the hospital, obviously for some kind of treatment, and and a man was was standing outside who had a a dog. I remember was an Irish setter dog, and I remember seeing colors around the man that that were very muted colors, very very muted, and not a lot of life around these guys. And yet the dog was full of bright colors, and his owner, I remember, was full of bright colors. And I said, "My God, I lost my voice. Now I'm losing my vision."
+Yeah, for for the very next day was probably my first experience with healing, though I didn't know it for several months, and that's when I left the hospital. I saw a man who was going into the hospital, obviously for some kind of treatment, and and a man was was standing outside who had a dog. I remember was an Irish setter dog, and I remember seeing colors around the man that that were very muted colors, very very muted, and not a lot of life around these guys. And yet the dog was full of bright colors, and his owner, I remember, was full of bright colors. And I said, "My God, I lost my voice. Now I'm losing my vision."
 
 [00:30:33] Gordon-Michael Scallion:  
-So that was the first first kind of you know thing that indicated to me that there was something else. And I learned a couple years later that when that that ability was was there all the time, it wasn't there now and then. Like the visions would come and go, but the but the ability to see auras happened at that time and just stayed. And after a period of time, I I learned what that was about, and that my very first experience with all of the phenomena that was going on was with healing.
+So that was the first first kind of you know thing that indicated to me that there was something else. And I learned a couple years later that when that that ability was was there all the time, it wasn't there now and then. Like the visions would come and go, but the but the ability to see auras happened at that time and just stayed. And after a period of time, I learned what that was about, and that my very first experience with all of the phenomena that was going on was with healing.
 
 [00:31:03] Art Bell:  
 How did you begin to relate auras that you would see or things that you were able to diagnose? In other words, that ability that now apparently existed in you. How other than what you know at the hospital? How did you start to put it all together?
 
 [00:31:19] Gordon-Michael Scallion:  
-It took about two years for me to to really begin to to explore it because up to that time, I was spending most of my time with therapists trying to figure out what was wrong with me, and I wasn't. And and in most therapy tends to keep you going for a long time period.
+It took about two years for me to really begin to explore it because up to that time, I was spending most of my time with therapists trying to figure out what was wrong with me, and I wasn't. And and in most therapy tends to keep you going for a long time period.
 
 [00:31:37] Art Bell:  
 Oh yes.
@@ -384,7 +384,7 @@ But I did. I did observe the differences in the colors, and I I was I went into 
 Of course.
 
 [00:32:07] Gordon-Michael Scallion:  
-Eventually, what happened is that that someone appeared at my doorstep. Said that he had been, they had been sent to see me, and that they heard that, that I had the ability to see the life force in people, and that I had the ability to to heal, and and that they needed some help. These were, these were gentlemen. They were they were elderly gentlemen, but they were dressed in suits, and you know they and and I kept asking, you know, well, who who told you this, you know, because I at this stage I hadn't told anybody. In fact, it wasn't until the past couple of years that I really was willing to go public with any of this.
+Eventually, what happened is that that someone appeared at my doorstep. Said that he had been, they had been sent to see me, and that they heard that, that I had the ability to see the life force in people, and that I had the ability to heal, and and that they needed some help. These were, these were gentlemen. They were they were elderly gentlemen, but they were dressed in suits, and you know they and and I kept asking, you know, well, who who told you this, you know, because I at this stage I hadn't told anybody. In fact, it wasn't until the past couple of years that I really was willing to go public with any of this.
 
 As it turns out, while they were there with me, I was able to, by a prodding from him, I was able to diagnose problem, and I don't know how I did it. I just, it just kind of- He said, "Well, just tell me what's wrong. We know you could do it." And I remember saying what the problem was, and and then after you know asking me more questions about it, and he said, "Just share whatever comes to you." He just kept saying, " Just share whatever comes to you." And finally, I just turned to these gentlemen. I said, "Look, I said, you you know you don't need somebody like me. What you really you need a you need a doctor. You need somebody who knows what they're doing." And one of the gentlemen looked at me and smiled, and he said, "I am a doctor." And as it turns out, these they were one was doctor and one was his friend, his lifelong friend, and he he was he couldn't help his friend who was dying. And it turned out to be a mercury poisoning problem that was affecting some parts of the system.
 
@@ -395,7 +395,7 @@ And and you told him that?
 And I told him that, and then I also described how it happened. And and he says, "That's true. I worked in a in a dental laboratory for 30 years." And, and then we you know with some pride and I said this is the things I see, and then he went. Okay,
 
 [00:34:11] Art Bell:  
-Ivan. Just one sec. Let me stop you and ask you. That's something pretty specific to see that somebody is dying of mercury poisoning and the the circumstances that brought it on. And so my question is, in what manner did that come to you? Was that a vision? Was that just a mental, you know, sort of a mental conclusion? You thought about it for a moment?
+Ivan. Just one sec. Let me stop you and ask you. That's something pretty specific to see that somebody is dying of mercury poisoning and the circumstances that brought it on. And so my question is, in what manner did that come to you? Was that a vision? Was that just a mental, you know, sort of a mental conclusion? You thought about it for a moment?
 
 [00:34:34] Gordon-Michael Scallion:  
 No, it was it was that as as he pressed hard with me, visions started to- And it was very similar to the visions that I, I mean, I was seeing visions since the night I lost my voice. The visions would would occur once a week, once a day. I never knew when they were going to occur.
@@ -426,7 +426,7 @@ And it also was helping me because what it was saying is that this thing that I 
 Had positive applications. Yeah, and so
 
 [00:37:14] Gordon-Michael Scallion:  
-I immediately changed a lot of my religious thoughts and beliefs about about negativity. Just kind of vanished because we we literally saw thousands of people, thousands of them, and perhaps two-thirds of them we were able to to help and improve their life, and, and some actually not only prolonged their lives, but probably saved their lives. And about a third were not successful, or for one reason or another. I have some viewpoints on why that that was, but, so anyways, it changed.
+I immediately changed a lot of my religious thoughts and beliefs about about negativity. Just kind of vanished because we we literally saw thousands of people, thousands of them, and perhaps two-thirds of them we were able to help and improve their life, and, and some actually not only prolonged their lives, but probably saved their lives. And about a third were not successful, or for one reason or another. I have some viewpoints on why that that was, but, so anyways, it changed.
 
 I then started looking at things and saying, "This is not a curse. That this this is this maybe can be a blessing, and and I just need to develop it. I need to learn how to work with it."
 
@@ -440,7 +440,7 @@ This went through to '91, and then everything changed in 1991.
 Everything Everything changed in 1991. All right, we're very nearly at the top of the hour, and it's a it's we've just managed to cover the right amount of territory in this first hour. Very very necessary for people to hear this, so that they might understand what they are yet to hear. Gordon, a quick question: There are a lot of prophets in this country, or people who would be prophets, and yet you are easily the most highly regarded, the modern-day Edgar Cayce. Why? Why do you think that's true?
 
 [00:38:56] Gordon-Michael Scallion:  
-I think that first of all, I believe that there are there are many highly qualified senses and intuitives out there, and business people in particular just naturally have high level of ESP and intuition. I think that because of the experience that I had, it was so traumatic in my life, and in what I saw, I think I was I I reached a place a point and place in my life where I was willing to to risk and put it on the line. I've received literally hundreds if not thousands of letters from other futurists and and geologists.
+I think that first of all, I believe that there are there are many highly qualified senses and intuitives out there, and business people in particular just naturally have high level of ESP and intuition. I think that because of the experience that I had, it was so traumatic in my life, and in what I saw, I think I was I I reached a place a point and place in my life where I was willing to risk and put it on the line. I've received literally hundreds if not thousands of letters from other futurists and and geologists.
 
 [00:39:38] Art Bell:  
 All right, we've got to hold it there. We'll be right back. Gordon-Michael Scallion is my guest.
@@ -486,7 +486,7 @@ Do you think
 Have to be very exact
 
 [00:43:32] Art Bell:  
-Without reference to what has given you this power? Do you think that the the time that you could diagnose people by reading in effect auras and having some visions was training so that you could be in effect switched over and begin to look at the earth as you looked at people, a sort of a way to bring you into it so you could understand it?
+Without reference to what has given you this power? Do you think that the time that you could diagnose people by reading in effect auras and having some visions was training so that you could be in effect switched over and begin to look at the earth as you looked at people, a sort of a way to bring you into it so you could understand it?
 
 [00:43:54] Gordon-Michael Scallion:  
 I believe that that's exactly what I have been preparing for. Never knew it. Never. The whole journey was like an E ride at the at Disney World, and and so each each day was a new experience, and it continues to be. And so I never was really able to project where it was going.
@@ -517,7 +517,7 @@ And then I learned that if visions repeated themselves, it was it was because th
 Until you got it. You once described to me, I think in the last interview, that your visions are you could almost describe it as three video presentations at one time, with one of the video presentations being more clearly defined than the others. Is that use your words?
 
 [00:46:18] Gordon-Michael Scallion:  
-That that it the there'll be three different screens. Usually, typically, the Earth was- in '91, the Earth was being shown in three screens, and then about a month or two ago, it only I only now see two screens of when I look at the Earth, but the the brightest and most colorful screen. And I learned what that meant was that that was the probable reality. This is probably what's going to happen. It was like very strong that it would happen.
+That that it the there'll be three different screens. Usually, typically, the Earth was- in '91, the Earth was being shown in three screens, and then about a month or two ago, it only I only now see two screens of when I look at the Earth, but the brightest and most colorful screen. And I learned what that meant was that that was the probable reality. This is probably what's going to happen. It was like very strong that it would happen.
 
 The the second vision would be have would have colors, but it would be somewhat muted, and and the it'd be the same scene, but the scene would look different. One scene, for example, might show a tree blossoming, and then and the second scene might show that that tree being hit by lightning, and then the third scene might show that same ground, but it'd be all barren.
 
@@ -541,7 +541,7 @@ Yes.
 [00:48:28] Gordon-Michael Scallion:  
 And if I saw that person six months later, the amazing thing to me was that the the whatever I whatever discussion we had six months before would would be instant recall, and I would look at the screens again.
 
-And and many times the screens would change. In other words, the screen that was the most probable one, which indicated that somebody was going to, you know, be disabled, all of a sudden changed, and that one became a gray screen, and then their vitality was healthy. So I I watched the screens change, and so that told me that that there's no such thing as that everything is going to happen. That there is there is always that possibility of free will that that we can change our destiny, change our path if we choose.
+And and many times the screens would change. In other words, the screen that was the most probable one, which indicated that somebody was going to, you know, be disabled, all of a sudden changed, and that one became a gray screen, and then their vitality was healthy. So I watched the screens change, and so that told me that that there's no such thing as that everything is going to happen. That there is there is always that possibility of free will that that we can change our destiny, change our path if we choose.
 
 [00:49:13] Art Bell:  
 Well, just as a matter of curiosity, at what percentage of the time would you say that what you consider to be the most probable reality, based on what you were seeing, changed to something else? I mean, was it more often than not, or-
@@ -594,9 +594,9 @@ Having said that, can you can you relate those golden aura areas to changes in t
 [00:53:24] Gordon-Michael Scallion:  
 They, I believe that that they are. There's a variable in the map of about fifty to a hundred miles of where these lines draw, and I never could figure out you know what that variable was.
 
-And I realized more recently that it has to do with with consciousness, how things are are happening. There are many people who who write me and say that these things aren't going to happen, or we can change all these things. And and I I would like to to truly believe that, but I have also learned to be a true futurist that I really need to share what I see and not candy-coat it or modify it in any way, but simply to put it out, what I see and let time and history be a judge of its value.
+And I realized more recently that it has to do with with consciousness, how things are are happening. There are many people who who write me and say that these things aren't going to happen, or we can change all these things. And and I would like to to truly believe that, but I have also learned to be a true futurist that I really need to share what I see and not candy-coat it or modify it in any way, but simply to put it out, what I see and let time and history be a judge of its value.
 
-It's a tough thing to do because my tendency is to want to to heal everything and make everything right. Yet, what I am seeing currently is that these changes are set in motion, and that these little auras I see can modify these changes somewhat. And I do believe that we will see modifications of the map. What I would love to see is the whole map be totally modified. It would require such an incredible act now for that to happen. Would love nothing better than to wake up in the morning and see a vision where all of a sudden I see I see two screens again. Currently, that's not the case. Another-
+It's a tough thing to do because my tendency is to want to heal everything and make everything right. Yet, what I am seeing currently is that these changes are set in motion, and that these little auras I see can modify these changes somewhat. And I do believe that we will see modifications of the map. What I would love to see is the whole map be totally modified. It would require such an incredible act now for that to happen. Would love nothing better than to wake up in the morning and see a vision where all of a sudden I see I see two screens again. Currently, that's not the case. Another-
 
 [00:54:54] Art Bell:  
 Has that ever happened? By the way, in other words, in your visions, have you ever had what is narrowed to one screen and something that is definitely going to occur split back into two?
@@ -672,7 +672,7 @@ Yeah, this is this is saddening because it it the China and the Texas events. We
 Right?
 
 [01:01:31] Gordon-Michael Scallion:  
-But weather is going to be ongoing. And what's happened is that the the mechanism that's driving all of these changes is due to a change internal to the Earth. The the Earth's core itself, I believe, is shifting its position, and it's modifying weather patterns.
+But weather is going to be ongoing. And what's happened is that the mechanism that's driving all of these changes is due to a change internal to the Earth. The the Earth's core itself, I believe, is shifting its position, and it's modifying weather patterns.
 
 I did a report several years ago that I believe that in the Pacific, especially around Easter Island, a large area of volcanism is occurring, and I believe that that's also what creates El Niños. And I believe it. Then that's one place in the world. There's another place in the in the Indian Ocean where I believe it's also occurring, not too far from Sri Lanka, in fact. And I think that that those mechanisms are altering weather patterns. We're also seeing fluctuations in the magnetic field. We know that it's not stable.
 
@@ -691,10 +691,10 @@ Sure.
 You know, you can understand that. But when you're seeing large large sections of landmass actually breaking off and and seeing glaciers on the move and we're seeing that the hailstorms that you're speaking of these things are are just way out of the normal. And what's happening of course is that what's out of the normal continues to become normal now yes moving more towards that
 
 [01:03:40] Art Bell:  
-Yes. And this is going to turn to the social aspect for a second. But I've been using a term, Gordon. I watch the news very carefully. I talk about it every night here on the air, and we'll get to some contemporary news here shortly. But I feel, Gordon, a quickening, a quickening of everything, of our social deterioration, of the the events like the weather stuff we were just talking about. Almost in every aspect of human life, there's a kind of a quickening going on, and things are beginning to occur at a faster pace.
+Yes. And this is going to turn to the social aspect for a second. But I've been using a term, Gordon. I watch the news very carefully. I talk about it every night here on the air, and we'll get to some contemporary news here shortly. But I feel, Gordon, a quickening, a quickening of everything, of our social deterioration, of the events like the weather stuff we were just talking about. Almost in every aspect of human life, there's a kind of a quickening going on, and things are beginning to occur at a faster pace.
 
 [01:04:23] Gordon-Michael Scallion:  
-It's an exponential thing. As my prophecies were that in 1990, that it would begin the cycle. Actually, '89 would begin the cycle. That each year there would be about a magnitude 10 increase on on various, which I would call energy dynamics. That the the reaction of the Earth, which it's like a train pulling out of a station. It has a lot of weight to pull, and it chugs along, and it and it gets moving, and as it gets moving, it gets faster and faster and faster.
+It's an exponential thing. As my prophecies were that in 1990, that it would begin the cycle. Actually, '89 would begin the cycle. That each year there would be about a magnitude 10 increase on on various, which I would call energy dynamics. That the reaction of the Earth, which it's like a train pulling out of a station. It has a lot of weight to pull, and it chugs along, and it and it gets moving, and as it gets moving, it gets faster and faster and faster.
 
 So what you are referring to as the quickening, I referred to as a as a planetary energy release that's going on. And this release, you you can't do anything in the physical Earth without an effect in all of us. We're we're so we're so tied into it.
 
@@ -710,7 +710,7 @@ And we can see so many correlations. The oceans, at many times, are very similar
 You know, there you are. It's easier for me to say the quickening. Now I want to get down to a few specifics, and then we'll get back to the general stuff because I've got a lot to ask. Palm Springs, where are we in the four quake scenario? There was a recent seven and then six point quake, I believe, in the Philippines, and we're all trying to. And there was another one previous to that in Japan, or off the coast. I'm sorry, of Japan, and so where are we in this cycle? And it will culminate, you feel, in Palm Springs, correct?
 
 [01:06:32] Gordon-Michael Scallion:  
-Correct. The, the scenario for people who are first-time listeners is that four quakes would occur in a scenario. In a scenario, what I try to look for is early warning signs, things that we can, rather than say that this is going to happen in a date, I try to back up and look for other things that would warn us about these things. And and what I find is that, what I forecast earlier this year was that, in January, February a cycle would begin, and it would start in Japan, and then they would be followed by a quake within weeks rather than months in the Indian Ocean [unclear: of] South Pacific, and then within weeks rather than months again by another one in South America, and finally on the west coast of America. And the first cycle was that they would be magnitude 6.5, and the first cycle did occur, and it did complete itself. Last quake was six point five in Eureka, off Eureka.
+Correct. The scenario for people who are first-time listeners is that four quakes would occur in a scenario. In a scenario, what I try to look for is early warning signs, things that we can, rather than say that this is going to happen in a date, I try to back up and look for other things that would warn us about these things. And and what I find is that, what I forecast earlier this year was that, in January, February a cycle would begin, and it would start in Japan, and then they would be followed by a quake within weeks rather than months in the Indian Ocean [unclear: of] South Pacific, and then within weeks rather than months again by another one in South America, and finally on the west coast of America. And the first cycle was that they would be magnitude 6.5, and the first cycle did occur, and it did complete itself. Last quake was six point five in Eureka, off Eureka.
 
 [01:07:26] Art Bell:  
 Yes, sir.
@@ -725,7 +725,7 @@ Almost constantly.
 Yeah, and so it is. It while this is not, it doesn't fulfill the prediction because it doesn't have the right magnitude, which is that all the quakes would be greater than seven. However, that scenario is running right now, even though they're lower in magnitude, some of them got up to seven. But the Japan quake did not get up to seven; it was, I think, a little over six. But I still would caution on it, in which case, within a couple of weeks, we may very well see see a quake in the West Coast. But I do want to state that the the major four-quake scenario has not begun because we have not had a quake greater than seven in Japan.
 
 [01:08:39] Art Bell:  
-Let us discuss then when the major cycle quakes of seven plus begin. What then will come when it when it comes around and gets to the the fourth event in California?
+Let us discuss then when the major cycle quakes of seven plus begin. What then will come when it when it comes around and gets to the fourth event in California?
 
 [01:08:53] Gordon-Michael Scallion:  
 If if it completes itself, if all four aspects of the quake, let's say that there is a quake in the next 60 days in Japan that is greater than seven, and it completes itself, and then it comes to the west coast. Then in Southern California is where I see the the event occurring, and when it when it does occur, it would be a a major quake. In fact, the quake would be it would be it would be reported as the big one that everybody's been waiting for.
@@ -798,7 +798,7 @@ All right.
 [01:12:43] Gordon-Michael Scallion:  
 The first thing, first thing that I see that happens is that it's a vertical thrust quake, very similar to Northridge. It runs or it tears the land for miles, miles and miles.
 
-The first impact that I that I I can actually hear and see in the vision is that I saw a shuddering. It was almost like a shuddering, a calmness, and then I noticed that there was glitter in the streets, and I realized that it was glass that was totally covering automobiles that were parked in the city of Los Angeles. And we realized what had happened is that the glass windows had popped out of the skyscrapers and came crashing down, and it literally filled the street.
+The first impact that I that I can actually hear and see in the vision is that I saw a shuddering. It was almost like a shuddering, a calmness, and then I noticed that there was glitter in the streets, and I realized that it was glass that was totally covering automobiles that were parked in the city of Los Angeles. And we realized what had happened is that the glass windows had popped out of the skyscrapers and came crashing down, and it literally filled the street.
 
 I then noticed that the that the portions of the Imperial Valley literally were flooded. That water had come in. That the landmass had shifted so significantly and cracked. The elevations had changed and literally detoured water places around. There wasn't- I'm not sure if it was a secondary quake that happened later or after, but I observed- In fact, I observed the up in San Francisco. I observed the the Golden Gate that being damaged, and again I wasn't sure from this vision whether it was as a result of this quake or whether there was one that followed it.
 
@@ -821,7 +821,7 @@ And then the interesting thing is that I I was out in California before the firs
 
 The the interesting thing is that in that same vision, I saw myself out California, right after that quake. I think it had been more than a month after, learned that that's a prophetic part of my life. I usually see visions about what what I'm going to be doing, so I know that right after that happens, that I'm going to be out there.
 
-And the time period was very difficult to tell. I didn't know whether whether it was the winter months in California or whether it was the the summer. You know, I had no no reference on time. That was the thing I've been trying to wrestle with, try to see if I can nail down a time. I do have the sequences down. I'm quite confident. I have the magnitudes and damage levels.
+And the time period was very difficult to tell. I didn't know whether whether it was the winter months in California or whether it was the summer. You know, I had no no reference on time. That was the thing I've been trying to wrestle with, try to see if I can nail down a time. I do have the sequences down. I'm quite confident. I have the magnitudes and damage levels.
 
 [01:16:21] Art Bell:  
 There are times when you can actually see newspaper headlines, aren't there?
@@ -845,7 +845,7 @@ It can be because-
 I mean, these are coming so close together, Gordon, that I can almost imagine the damage visually for you as you visualize it would mix together, and it would be very hard to delineate which quake had done what.
 
 [01:17:32] Gordon-Michael Scallion:  
-It is hard, like some of the the hurricanes of last year, where I broke it down as two events, but as it turned out, it was really one event. I thought they were two separate events, but the storm changed its direction, and I said, "Well, it's got to be two events. It can't be just one event." You know, the storm just doesn't do this, then reverse course, then ending up for, for Hat- for Cape Hatteras in those areas, and it really was one event.
+It is hard, like some of the hurricanes of last year, where I broke it down as two events, but as it turned out, it was really one event. I thought they were two separate events, but the storm changed its direction, and I said, "Well, it's got to be two events. It can't be just one event." You know, the storm just doesn't do this, then reverse course, then ending up for, for Hat- for Cape Hatteras in those areas, and it really was one event.
 
 It's possible that this this can be one event. There will be, however, multiple quakes in California in the next two years. So, so whether this is one that that encompasses the whole state or whether there are others, more will come. And I see- These are only, these are only the warning signs. This quake will only fulfill the first part of the prediction, which is three quakes begin the scenario in California.
 
@@ -877,9 +877,9 @@ Since the first one has ran its course and went through all four stages, it indi
 Have you seen more? Have you seen you've seen the results? You've seen the glass on the ground from the skyscrapers. But what about the social effect? You told me something that I'll never forget. You told me where I am here in southern Nevada will be through the first event a place that people will flee to, along with no doubt many others. And there will be a movement of refugees or victims or the walking wounded from California that will move en masse toward my area. Is that correct?
 
 [01:23:11] Gordon-Michael Scallion:  
-That's what the visions indicate. The the first waves create tent cities along the California-Nevada border, and literally that they house literally millions of people. And it's a military operation. And then, as changes increase between '95 and '98, they then move further into Nevada, and so the movement obviously is going to be eastward and north. Those are the two two areas of movement that I that I see.
+That's what the visions indicate. The first waves create tent cities along the California-Nevada border, and literally that they house literally millions of people. And it's a military operation. And then, as changes increase between '95 and '98, they then move further into Nevada, and so the movement obviously is going to be eastward and north. Those are the two two areas of movement that I that I see.
 
-One of the visions I had showed, and it was a nighttime scene where I saw cars that were somehow who had made it east of San Bernardino. They made it that far, and also further up, you know, towards east of Fresno, that area. Somehow they were cars that were bumper to bumper, just just winding over the mountain into Nevada and into into Phoenix, heading towards Phoenix. Thousands upon thousands of cars. It looked like a an amusement kind of a ride. Was just as far as I could see. I could just see the headlights and taillights of cars. Everybody trying to to get out that could get out. Most were unable to, and literally found themselves, you know, ended up in these in these what I call tent cities. And in '91, I we talked about this this occurring by '97, and of course with Hurricane Andrew, we actually got a chance to see tent cities, the- what they really are like.
+One of the visions I had showed, and it was a nighttime scene where I saw cars that were somehow who had made it east of San Bernardino. They made it that far, and also further up, you know, towards east of Fresno, that area. Somehow they were cars that were bumper to bumper, just just winding over the mountain into Nevada and into into Phoenix, heading towards Phoenix. Thousands upon thousands of cars. It looked like a an amusement kind of a ride. Was just as far as I could see. I could just see the headlights and taillights of cars. Everybody trying to get out that could get out. Most were unable to, and literally found themselves, you know, ended up in these in these what I call tent cities. And in '91, I we talked about this this occurring by '97, and of course with Hurricane Andrew, we actually got a chance to see tent cities, the- what they really are like.
 
 [01:24:54] Art Bell:  
 Do you do you see numbers of dead? Do you know numbers of dead? Do you know what kind of human price is going to be paid if if and when this occurs?
@@ -887,7 +887,7 @@ Do you do you see numbers of dead? Do you know numbers of dead? Do you know what
 [01:25:06] Gordon-Michael Scallion:  
 I do not know specific numbers, and and I think that there's so many variables. The only thing that keeps me going, doing what I'm doing, was that when I when I when I produced this map in '82 and it was rejected by by friends and peers and others, and then I reemerged it in '91 again because the visions were just so clear, and I knew initially that it would be it would be a hard thing to present that that myself and my family would go through a lot of of negativity as a result of it.
 
-But I felt that here was a snapshot of at least what one person's visions were, and whether it was entirely accurate or not, I don't think it was as important. That even if a part of it was accurate, even if one, 1% of it was accurate, it could be valid and it could act as an early warning sign. And so I felt that that from that that point of view, it would be a valuable thing to to create this this Future Map of the United States, and and to that end, I'm beginning to see those kind of things happening. I'm seeing I'm seeing more people who are willing to look at it and say, "Well, I could see this. This might possibly be."
+But I felt that here was a snapshot of at least what one person's visions were, and whether it was entirely accurate or not, I don't think it was as important. That even if a part of it was accurate, even if one, 1% of it was accurate, it could be valid and it could act as an early warning sign. And so I felt that that from that that point of view, it would be a valuable thing to create this this Future Map of the United States, and and to that end, I'm beginning to see those kind of things happening. I'm seeing I'm seeing more people who are willing to look at it and say, "Well, I could see this. This might possibly be."
 
 [01:26:19] Art Bell:  
 Yes. You also predict a 6.7 earthquake for Southwest Nevada. I mention that since I'm in Southwest Nevada, plus or minus 0.5, and then a big one on the New Madrid Fault somewhere between '95 and '96. In other words, a little bit later, possibly, but 9.0 earthquake.
@@ -911,7 +911,7 @@ Well, there, there is no, there is no, no top of the scale. For the long- for th
 Not what you're saying is going to happen.
 
 [01:28:17] Gordon-Michael Scallion:  
-Right. So there is no theoretical limit to the the amount of release. As you increase each point or each fractional point, the amount of energy released is phenomenal.
+Right. So there is no theoretical limit to the amount of release. As you increase each point or each fractional point, the amount of energy released is phenomenal.
 
 [01:28:30] Art Bell:  
 Yes,
@@ -925,7 +925,7 @@ So, and we know there was cataclysms that occurred 10,000 years ago. We know in 
 Quickening. Thank you. Well, all right. So these catastrophic quakes will occur, and then you say the country will sort of begin to pull itself back together again and start recovering from all of this. And I can imagine human beings are very elastic. We would begin recovering, but then comes another series, doesn't it?
 
 [01:29:38] Gordon-Michael Scallion:  
-The the series becomes, you know, the the talk, of course, for you know, for years and years have been, you know, California will break off and fall into the sea sometime. And
+The series becomes, you know, the talk, of course, for you know, for years and years have been, you know, California will break off and fall into the sea sometime. And
 
 [01:29:47] Art Bell:  
 Yes.
@@ -939,13 +939,13 @@ The first phase fractures California from Eureka. If you draw a line from Eureka
 Right.
 
 [01:30:51] Gordon-Michael Scallion:  
-Through your state to the middle of your state of Nevada, down to to Phoenix, another fracture occurs there, and that then becomes the second West Coast.
+Through your state to the middle of your state of Nevada, down to Phoenix, another fracture occurs there, and that then becomes the second West Coast.
 
 [01:31:03] Art Bell:  
 My God.
 
 [01:31:04] Gordon-Michael Scallion:  
-Then by '98 to 2001, it happens again for the third time, and this time you'd have to draw a line up further north of Newport. You'd have to you'd have to look at that area there, and then in Salt Lake City area, just just north of Salt Lake City, for example, becomes a part of a coastline, and east of Cheyenne into the just into the the southwest portion of Nebraska becomes a part of a coastline.
+Then by '98 to 2001, it happens again for the third time, and this time you'd have to draw a line up further north of Newport. You'd have to you'd have to look at that area there, and then in Salt Lake City area, just just north of Salt Lake City, for example, becomes a part of a coastline, and east of Cheyenne into the just into the southwest portion of Nebraska becomes a part of a coastline.
 
 [01:31:35] Art Bell:  
 So literally, about the western third, or not quite, but near third, breaks off.
@@ -957,7 +957,7 @@ In three stages, as as I have been shown in these visions, yeah. And and this wh
 Not much time. Well, there would be millions and millions and millions of people dead.
 
 [01:32:12] Gordon-Michael Scallion:  
-Ah, there can be, and it can be reduced. I think- if- I think as things begin to happen, there's another magical thing going on now that I observe. At the same time that this Earth is doing doing its its changes, I'm noticing a major shift in consciousness. I'm noticing because that's all I do all the time is work with vision and with other people who see vision, is that people are coming more intuitive every day, and and a larger number of people are listening within. They're starting to to listen, and and they're just a lot of people. I've had so many letters of people who said, you know, something told me to to move here or move there, and I didn't know why.
+Ah, there can be, and it can be reduced. I think- if- I think as things begin to happen, there's another magical thing going on now that I observe. At the same time that this Earth is doing doing its its changes, I'm noticing a major shift in consciousness. I'm noticing because that's all I do all the time is work with vision and with other people who see vision, is that people are coming more intuitive every day, and and a larger number of people are listening within. They're starting to listen, and and they're just a lot of people. I've had so many letters of people who said, you know, something told me to move here or move there, and I didn't know why.
 
 [01:32:54] Art Bell:  
 Yes.
@@ -977,7 +977,7 @@ Is it like a return to Native American beliefs? In other words, this consciousne
 [01:33:16] Gordon-Michael Scallion:  
 I believe so, and I believe that what we're seeing is the Native American tradition, and we'd have to look in other countries too - the Aborigines and the Maya - and what we're seeing is that that many of them are teachers. They're establishing some groundwork, some structure that we can follow. Their tradition, and it's been preserved through their prophecies, and that's emerging right now.
 
-We're seeing- I'm seeing personally a lot of that, and and more and more people are coming. And we, if we look at it, we look at the recycling movement, and we look at the the people who are are trying to clean up the environment. There's a large movement out there,
+We're seeing- I'm seeing personally a lot of that, and and more and more people are coming. And we, if we look at it, we look at the recycling movement, and we look at the people who are are trying to clean up the environment. There's a large movement out there,
 
 [01:33:57] Art Bell:  
 Yes.
@@ -1029,7 +1029,7 @@ I've seen an extensive series of visions dealing with the the infrastructure and
 Yes, it's right down here.
 
 [01:38:18] Gordon-Michael Scallion:  
-Yeah, the- I do not see civil war based on on a revolt or the Constitution. That hasn't been part of my vision. I have, however, seen the United States completely changing its political structure and becoming a series of colonies. This is a real old prophecy of mine, going back to the early '90s. But-
+Yeah, the- I do not see civil war based on a revolt or the Constitution. That hasn't been part of my vision. I have, however, seen the United States completely changing its political structure and becoming a series of colonies. This is a real old prophecy of mine, going back to the early '90s. But-
 
 [01:38:43] Art Bell:  
 Would this follow the major Earth changes we've just covered? So, in other words, we would form as as colonies again, literally.
@@ -1085,10 +1085,10 @@ But we're in a cycle.
 But we are definitely in a cycle. It's clearly in a cycle. So I am- I, I would say that if it completes its pattern, then within weeks we're gonna we're gonna see something that's gonna probably be in the six range at least in the West Coast. It could be larger. So I think we're in the window window for that, and it's like a window within a window.
 
 [01:43:08] Art Bell:  
-Now, Gordon, I I want to do something that I didn't do last time, even though because of the obvious massive changes coming that you've seen to the West Coast. Let's talk a little bit about the Central and East Coast, and then for ever- for whatever you do, don't let me forget to ask about Alaska and Hawaii. But right now, Central and East, what's going happen when all of this change occurs on the West Coast, and then people begin fleeing, the survivors anyway? Then what?
+Now, Gordon, I want to do something that I didn't do last time, even though because of the obvious massive changes coming that you've seen to the West Coast. Let's talk a little bit about the Central and East Coast, and then for ever- for whatever you do, don't let me forget to ask about Alaska and Hawaii. But right now, Central and East, what's going happen when all of this change occurs on the West Coast, and then people begin fleeing, the survivors anyway? Then what?
 
 [01:43:42] Gordon-Michael Scallion:  
-Well, there's a there's a time delay between the, the West Coast- West Coast occurs first, and then it will move to the to the central portion of the country, and then the east portion of the country. And what will happen is that people who are who have displaced- most of Californians are not native Californians. A lot of people who who moved there during the high tech times, especially in the '80s, a lot of those have family on the East Coast and and other parts. So those people who have family will will go there. The the thing that's going to drive these changes is a actual shift in the North American plate. That's actually what's I see occurring. I've actually watched the thing in slow motion in multiple visions, and I-
+Well, there's a there's a time delay between the, the West Coast- West Coast occurs first, and then it will move to the to the central portion of the country, and then the east portion of the country. And what will happen is that people who are who have displaced- most of Californians are not native Californians. A lot of people who who moved there during the high tech times, especially in the '80s, a lot of those have family on the East Coast and and other parts. So those people who have family will will go there. The thing that's going to drive these changes is a actual shift in the North American plate. That's actually what's I see occurring. I've actually watched the thing in slow motion in multiple visions, and I-
 
 [01:44:24] Art Bell:  
 You've seen it happen. What I've-
@@ -1102,7 +1102,7 @@ The Earth actually buckles in the central portion of the United States, but it f
 I have a I have a mother who lives out on the very tip of Long Island. Toward those final changes, where would Long Island be?
 
 [01:45:17] Gordon-Michael Scallion:  
-We have a daughter who went to school in Long Island and was thinking of staying, and and I got her to to leave Long Island, so that probably will tell you. I do not see Long Island or good portions of any of the islands, Martha's Vineyard or any of the islands surviving at all. I don't see any part of it, in fact.
+We have a daughter who went to school in Long Island and was thinking of staying, and and I got her to leave Long Island, so that probably will tell you. I do not see Long Island or good portions of any of the islands, Martha's Vineyard or any of the islands surviving at all. I don't see any part of it, in fact.
 
 [01:45:39] Art Bell:  
 All right, the final series of changes will then occur to the East Coast.
@@ -1117,7 +1117,7 @@ Yes, please.
 What what I see occurring is that the weather pattern changes are going to become, as they are as we speak, more drastic. But we're going to see a major shift in climate, major shift this year, and these these are going to be they're going to last. They're not going to be something that's going to happen for short time period. We're going to pretty much go to a three-season country. Three season. And what we're going to see is a significant melt-off is going to occur, and we're going to see rising water. Part of the reason for the rising water tables is some land is going to sink and some land is going to actually rise.
 
 [01:46:27] Art Bell:  
-Oh, Gordon, let me stop you. I have two reports that I'd like to run by you. One is that the the level of water wells around the Palm Springs area has been increasing. I also have another report from a larger scientific source that says the level of the oceans is now beginning to rise. Have you read any of that?
+Oh, Gordon, let me stop you. I have two reports that I'd like to run by you. One is that the level of water wells around the Palm Springs area has been increasing. I also have another report from a larger scientific source that says the level of the oceans is now beginning to rise. Have you read any of that?
 
 [01:46:50] Gordon-Michael Scallion:  
 Both of those things have we have watched it. We've seen it significantly or measurably in Greece, for example, in the harbors there. We know that there there are shifts, and what's actually happening is that the contour of the Earth is actually shifting. We're seeing a bulging. This magma displacement, the core displacement, is actually pushing land masses, and it's displacing water. So we I have been aware of that, but it's going to occur slowly at first.
@@ -1171,7 +1171,7 @@ That's right.
 [01:50:56] Gordon-Michael Scallion:  
 So herein is where is where we have massive movements of people. A lot of these changes are going to give advance warnings because we're going to watch these things unfold. One of the things about our technological marvels today is it's like your show tonight is is being broadcast through satellite. It's traveling around the world, and people instantly are in communication. Fax machines tell us what's going on. Video cameras show us what's going on. We watched Kobe. We watched Oklahoma. We all participate in that in some emotional and spiritual ways. And these things, I think, are going to actually aid us in many ways.
 
-And so the variable that I see is even though these landmasses are occurring, they're still. I think it's still out for judgment how we play it out, and and a lot of people may very well be saved because of our technology today, and because more and more people are beginning to listen within. You know, I I tell people don't listen to what I say, watch and and track what I say, and then if if it makes some sense to you and it can and it can help you, then then it's a valuable thing. If not, then just put it away for another day.
+And so the variable that I see is even though these landmasses are occurring, they're still. I think it's still out for judgment how we play it out, and a lot of people may very well be saved because of our technology today, and because more and more people are beginning to listen within. You know, I tell people don't listen to what I say, watch and and track what I say, and then if if it makes some sense to you and it can and it can help you, then then it's a valuable thing. If not, then just put it away for another day.
 
 [01:52:11] Art Bell:  
 Gordon, you said that you see the future world as some sort of peaceful place. Assuming all this occurs, and I'm not here, and a lot of other people aren't going to be here, is it going to be a good world? This next world after all of this,
@@ -1183,13 +1183,13 @@ The one saving thing of- for me personally. Living with this every day is is dif
 Yes,
 
 [01:52:52] Gordon-Michael Scallion:  
-It truly is what I see. And I remember from my religious training, you know about the you know the the coming and and the next millennium of peace and things of this nature. And I never really understood it, but I actually see it now, and I see it clearly. It's more rural, especially in the in the in the southeast part of country,
+It truly is what I see. And I remember from my religious training, you know about the you know the coming and and the next millennium of peace and things of this nature. And I never really understood it, but I actually see it now, and I see it clearly. It's more rural, especially in the in the in the southeast part of country,
 
 [01:53:16] Art Bell:  
 I could imagine a new respect for Mother Earth, a new understand Mother Earth after events of those magnitudes.
 
 [01:53:24] Gordon-Michael Scallion:  
-It's different. The whole weather patterns have changed, so everything is is a very temperate climate, and and so the the weather is totally different, and the and the sky is different. The colors are totally different. It would be like you. It would be like you went to another world.
+It's different. The whole weather patterns have changed, so everything is is a very temperate climate, and and so the weather is totally different, and the and the sky is different. The colors are totally different. It would be like you. It would be like you went to another world.
 
 There's obviously the the population is clearly less, but I don't know how much less. But I do know that people are living 200 to 300 years, and I know that people at birth have high psychic spiritual abilities that are just natural. I know there's If you look in the sky, there's two suns and not one. The second one is not as large.
 
@@ -1209,7 +1209,7 @@ Yeah.
 Gordon, I've got to do this. Hawaii. What do you see for the islands?
 
 [01:54:38] Gordon-Michael Scallion:  
-A a lot of volcanism, which is is it's natural for that part of the world. Correct. But I see clearly at least 25% of that landmass giving way to the sea. The biggest problem I see there is the huge tsunamis that I have seen being being hit multiple times. I think six to seven times, if I remember correctly.
+A lot of volcanism, which is is it's natural for that part of the world. Correct. But I see clearly at least 25% of that landmass giving way to the sea. The biggest problem I see there is the huge tsunamis that I have seen being being hit multiple times. I think six to seven times, if I remember correctly.
 
 [01:55:07] Art Bell:  
 In other words, as these West Coast changes occur, obviously,
@@ -1243,7 +1243,7 @@ When your call is answered, please turn your radio down. Each caller will be all
 All right, back down to Gordon-Michael Scallion. Gordon, this news is beginning to freak me out a little. This is a building story down in Texas. Softball-sized hail is gigantic hail. It's not as big as the 33-pound stuff in China, but there's beginning to be too much of this, and it does appear to be the beginning of something new.
 
 [02:00:19] Gordon-Michael Scallion:  
-Yeah, it's the pattern. You know, we've seen it begin with the floods, you know, the Mississippi floods. We've watched the the hurricanes. This year is going to be devastating with hurricanes and tornadoes, just devastating. And and Texas is getting hit very hard, and has been this year, and and yet more is to come. At least with wind.
+Yeah, it's the pattern. You know, we've seen it begin with the floods, you know, the Mississippi floods. We've watched the hurricanes. This year is going to be devastating with hurricanes and tornadoes, just devastating. And and Texas is getting hit very hard, and has been this year, and yet more is to come. At least with wind.
 
 It is another indication. It's another part of that prophecy that that so many futurists out there have been stating for years that that when weather pattern changes become erratic and dynamic, that would indicate that we're into the final you know the final days when greater changes will will follow with the earth upheaval, and so you know we've entered that stage and we can just you know we will learn to expect that this will be happening on an ongoing basis.
 
@@ -1292,15 +1292,15 @@ Well, now there's a very good question. You've given us a map of our country, Go
 [02:03:25] Gordon-Michael Scallion:  
 Yeah, that's probably the one of the top three questions that's asked to me. What I have been doing is producing tapes on each continent as I as I get enough information. I'm assuming that because I live in the United States and and in traveling here that that I get the deepest clarity. I have- I wait until I see a vision occur so many times that I that I'm sure that it's a stable vision. I'm very cautious before I release any information. And in many places in the world, I have not seen that kind of specific vision.
 
-I have, I have done audio tapes on on the world. They're available. And to do the do the map, the first map took took so many years. And I find that my schedule is such now that I'm working 18 hours a day, seven days a week. It's hard to put that together. I have no plans at this stage to do it. My first emphasis right now is to focus on on what I can do for this country, and I'm trusting that other futurists and other countries will will be somehow guided to to do what they have to do.
+I have, I have done audio tapes on the world. They're available. And to do the do the map, the first map took took so many years. And I find that my schedule is such now that I'm working 18 hours a day, seven days a week. It's hard to put that together. I have no plans at this stage to do it. My first emphasis right now is to focus on what I can do for this country, and I'm trusting that other futurists and other countries will will be somehow guided to do what they have to do.
 
 [02:04:39] Art Bell:  
 All right, Gordon, if you could snap- this is probably a hard question, but if you could snap your fingers right now and make all of this, all of the visions stop, would you?
 
 [02:04:53] Gordon-Michael Scallion:  
-At at this at this stage, I have never thought of that, but I would say that I I would do it if I felt that there was nothing further that I was going to see that would be helpful, and then I would say yes.
+At at this at this stage, I have never thought of that, but I would say that I would do it if I felt that there was nothing further that I was going to see that would be helpful, and then I would say yes.
 
-Every day that goes by, I I actually almost say a prayer that says, you know, "I don't want to see any more visions. Stop this." And then after a few hours go by, or I wake up in the morning after having said that before I went to bed,
+Every day that goes by, I actually almost say a prayer that says, you know, "I don't want to see any more visions. Stop this." And then after a few hours go by, or I wake up in the morning after having said that before I went to bed,
 
 [02:05:19] Art Bell:  
 Yes,
@@ -1318,13 +1318,13 @@ Hello. Hello. This is Daniel in KOGOland.
 Yes. So that that would be San Diego.
 
 [02:05:50] Caller 3 (Daniel):  
-Yes. I was wondering. I've read the the account that George Washington had his vision recorded in the Library of Congress about the where he foresaw the destruction of America by by foreign armies, and I was wondering if you've envisioned any invasions by- you know, America being invaded.
+Yes. I was wondering. I've read the account that George Washington had his vision recorded in the Library of Congress about the where he foresaw the destruction of America by by foreign armies, and I was wondering if you've envisioned any invasions by- you know, America being invaded.
 
 [02:06:15] Art Bell:  
 Interesting question.
 
 [02:06:16] Gordon-Michael Scallion:  
-I've seen extensive visions on on the United States, as I said earlier, on the the geopolitical structure, and and I have I've never seen a vision- most of the chaos and and the disruption that I have seen comes from within our country, and not from without our country.
+I've seen extensive visions on the United States, as I said earlier, on the geopolitical structure, and and I have I've never seen a vision- most of the chaos and and the disruption that I have seen comes from within our country, and not from without our country.
 
 The rest of the world is going to have problems much more severe than we are, even though the changes I'm speaking of is obviously unbelievable and and dramatic, cataclysmic. The rest of the world actually has a much harder time. So they're going to be dealing with their own their own the war that that I believe has begun in Europe, which will then spread to the Middle East and throughout Africa. So I don't see that. I have never seen a vision where there were foreign troops in here, but I do see crisis in our own country and divisions in our country. I do see that.
 
@@ -1334,7 +1334,7 @@ That may be starting now, Gordon. Because of your accuracy record, because of th
 [02:07:41] Gordon-Michael Scallion:  
 Yeah, it was. It was something that I would, on a conscious level, I would have, I would have never done this. There are too many other things that I would have liked to have done, and still have those feelings. Other things, but it was.
 
-You know, what happens is that when you start to see these visions and you see how it disrupts people's lives. I mean, Oklahoma was a classic case for me. I mean, the empathy that that Cynthia and I felt, and just watching that thing unfold, and then also seeing the the outpouring and the the compassion and the the psychic link that went on with the millions of people who were tuning in, or probably billions of people in the world tuning in, I see I see more of that occurring. I see more of those kind of connections, and it's that those kinds of connections that I see that that tells me that as difficult as it may be, that there there's still some some really positive things that that come out of anytime there's a crisis or a relationship falls apart or you lose a job, you know, it gives you an opportunity, and I think we're going to be faced with those same kinds of opportunities. Lots,
+You know, what happens is that when you start to see these visions and you see how it disrupts people's lives. I mean, Oklahoma was a classic case for me. I mean, the empathy that that Cynthia and I felt, and just watching that thing unfold, and then also seeing the outpouring and the compassion and the psychic link that went on with the millions of people who were tuning in, or probably billions of people in the world tuning in, I see I see more of that occurring. I see more of those kind of connections, and it's that those kinds of connections that I see that that tells me that as difficult as it may be, that there there's still some some really positive things that that come out of anytime there's a crisis or a relationship falls apart or you lose a job, you know, it gives you an opportunity, and I think we're going to be faced with those same kinds of opportunities. Lots,
 
 [02:08:55] Art Bell:  
 Lots of opportunities. That's a positive way to look at it. East of the Rockies, you're on the air with Gordon-Michael Scallion. Where are you, please?
@@ -1361,7 +1361,7 @@ Do you know someone named DeAnna Emerson? And I don't know where I'm going with 
 Or and let me add to that a little bit. Thanks for the call, sir. Have you ever been able to decipher, or has anybody, the symbols that you saw?
 
 [02:09:49] Gordon-Michael Scallion:  
-I have been able to to figure some of them out. This year in January, I was- visions told me that I needed to clear my calendar and go to Egypt. And when I went to Egypt, I saw the symbols. Some of the symbols that I actually saw.
+I have been able to figure some of them out. This year in January, I was- visions told me that I needed to clear my calendar and go to Egypt. And when I went to Egypt, I saw the symbols. Some of the symbols that I actually saw.
 
 [02:10:05] Art Bell:  
 Really?
@@ -1370,10 +1370,10 @@ Really?
 When I was in the Great Pyramid and internal to it, I had all kinds of incredible experiences. In fact, it was probably next to losing my voice. That was the next most dynamic thing that ever happened to me in my life.
 
 [02:10:17] Art Bell:  
-Can you tell us some about the pyramids? I'm fascinated. Many people are fascinated by them, and and I didn't realize you'd had that experience. So tell us.
+Can you tell us some about the pyramids? I'm fascinated. Many people are fascinated by them, and I didn't realize you'd had that experience. So tell us.
 
 [02:10:26] Gordon-Michael Scallion:  
-The one the the Great Pyramid is the is the is one of the oldest structures, and it- when I was there, I actually had a chance to to watch it in a vision. Instead of vision being a few seconds like it normally is, I watched a vision that lasted for probably 15 minutes at a time, and I actually watched the construction. I watched the the whole land and-
+The one the the Great Pyramid is the is the is one of the oldest structures, and it- when I was there, I actually had a chance to watch it in a vision. Instead of vision being a few seconds like it normally is, I watched a vision that lasted for probably 15 minutes at a time, and I actually watched the construction. I watched the the whole land and-
 
 [02:10:52] Art Bell:  
 You watched the construction?
@@ -1397,13 +1397,13 @@ And the next thing I knew was that I was inside the vision. I no longer was watc
 Part of it.
 
 [02:11:15] Gordon-Michael Scallion:  
-Physically there, and I could hear the people, and I could hear the the chanting that was going on. I could see these prehistoric birds that were flying in the air.
+Physically there, and I could hear the people, and I could hear the chanting that was going on. I could see these prehistoric birds that were flying in the air.
 
 [02:11:23] Art Bell:  
 Wow!
 
 [02:11:24] Gordon-Michael Scallion:  
-It last three. In fact, it was such a dynamic thing that the last three issues of the Earth Changes Report, I I share that whole experience so that that I felt that other people might recall it through their subconscious mind.
+It last three. In fact, it was such a dynamic thing that the last three issues of the Earth Changes Report, I share that whole experience so that that I felt that other people might recall it through their subconscious mind.
 
 But it was it was a structure that was built, and it was built over over 12,000 years ago, and it was built as a form of a time machine. It was a large machine. Now that's much different than the other pyramids that were built as tombs. This one wasn't. Has
 
@@ -1417,7 +1417,7 @@ And then, and and the cataclysm occurred, a major cataclysm similar to what we'r
 Huh. And so then there is power in pyramids.
 
 [02:12:20] Gordon-Michael Scallion:  
-There is power in specific pyramids. I, my experience, just my auric vision of looking at a pyramid hat and things of this nature, I have not seen the emanations of energy that I see when I look at a physical pyramid. That the the physical pyramid shapes definitely emit all forms of energy inside and out.
+There is power in specific pyramids. I, my experience, just my auric vision of looking at a pyramid hat and things of this nature, I have not seen the emanations of energy that I see when I look at a physical pyramid. That the physical pyramid shapes definitely emit all forms of energy inside and out.
 
 [02:12:42] Art Bell:  
 This may sound silly, but they recently built a casino in Las Vegas that is the biggest pyramid I've ever seen. Now I've not been to Egypt, but it is definitely pyramidal, and a lot of things occurred during its construction that were very odd. Quite a number of people died, and a lot of people had a lot of things to say about. I mean, what is what is the power of a pyramid?
@@ -1425,13 +1425,13 @@ This may sound silly, but they recently built a casino in Las Vegas that is the 
 [02:13:11] Gordon-Michael Scallion:  
 I'm not sure. I'm not aware of what happened in Nevada, but I can only speak about what happened with my experience in Egypt at the Giza Plateau. The pyramid, the specific pyramid, the Giza pyramid, or also called Cheops, is 2,300,000 blocks, and each block weighing almost as much as an automobile, and and they're manufactured with the precision, jeweler's precision, incredible structure.
 
-And it does two things that I observe with my vision. One is it it structures magnetic fields. I actually watch the fields themselves contour in. It actually extends it. The second thing I observed is it's a collector. It collects energy from it, and and I can see the energy just emanating. So I would call it a cosmic energy. It's life force, prana force, whatever we want to call it.
+And it does two things that I observe with my vision. One is it it structures magnetic fields. I actually watch the fields themselves contour in. It actually extends it. The second thing I observed is it's a collector. It collects energy from it, and I can see the energy just emanating. So I would call it a cosmic energy. It's life force, prana force, whatever we want to call it.
 
 [02:14:12] Art Bell:  
 Is that energy what is manifesting the change in the magnetic field?
 
 [02:14:17] Gordon-Michael Scallion:  
-No, I think that it's a separate thing that goes on. I think the piezoelectric effect of all of the the pressure of all of the granite stones and the limestone stones does creates the the basic structure of it, and then I think the shape of it and its orientation adds to it. It's a combination of forces.
+No, I think that it's a separate thing that goes on. I think the piezoelectric effect of all of the pressure of all of the granite stones and the limestone stones does creates the basic structure of it, and then I think the shape of it and its orientation adds to it. It's a combination of forces.
 
 Any one force by itself would not would not function properly. You could build a pyramid out of something else, and you would not get the same shape. You would have some effect, but not the effect designers wanted for that one.
 
@@ -1439,7 +1439,7 @@ Any one force by itself would not would not function properly. You could build a
 You say you saw its construction. It seems impossible that human beings could have constructed that particular pyramid. I've heard that again and again. So if you saw how it was done, how was it done?
 
 [02:15:03] Gordon-Michael Scallion:  
-The the stones themselves were quarried on site. Many of them. If you would remove the pyramid from its base, what you would find is is the center of it is a passageways that descend down four hundred or five hundred feet deep. So underneath the pyramid, there's all kinds of cutting that was done, not only there but in and around the plateau. So a lot of the limestone came right from that side.
+The stones themselves were quarried on site. Many of them. If you would remove the pyramid from its base, what you would find is is the center of it is a passageways that descend down four hundred or five hundred feet deep. So underneath the pyramid, there's all kinds of cutting that was done, not only there but in and around the plateau. So a lot of the limestone came right from that side.
 
 I was watching them cut holes, and they and they used a form of a laser. Is the only way I could describe it because it was a loud humming sound and a very sharp a light that would occur at the stone, but between the instrument and the stone, I didn't observe any light. But when it hit the stone, it was a light. So they actually cut these stones from from using a laser technology.
 
@@ -1498,10 +1498,10 @@ Our whole system is breaking down. Our immune systems are breaking down. Many of
 Yes.
 
 [02:21:50] Gordon-Michael Scallion:  
-I mean, the difference is that there's very little life force in it. So it's amazing that we're able to even sustain ourselves. And yet we're in it. We're in a society that we, if we live in a city, we can't very well go and have big garden plots to serve our whole family. There are things that we can do, though. But in any case, I see I see the changing in the the earth itself, the magnetic forces, all the chemicals we've pumped into the air, the pollution, the the heavy positive ionization of the atmosphere.
+I mean, the difference is that there's very little life force in it. So it's amazing that we're able to even sustain ourselves. And yet we're in it. We're in a society that we, if we live in a city, we can't very well go and have big garden plots to serve our whole family. There are things that we can do, though. But in any case, I see I see the changing in the earth itself, the magnetic forces, all the chemicals we've pumped into the air, the pollution, the heavy positive ionization of the atmosphere.
 
 [02:22:19] Gordon-Michael Scallion:  
-I see all of that as having broken our systems down. And and I'm here just speaking about the the physical body. Now, if I look and start talking about the subtle bodies that I see, the things that that I see that science doesn't accept yet, I see those bodies in much worse shape. When the physical body finally breaks down, it's happens at other levels first. Happens at the mental level and the subtle bodies first. And so it's so if you're a healer and you tend to, if you want to see where the cause is coming from and you want to see the stages of it, you look at the subtle bodies. It's going to continue, and these and these diseases and plagues will continue. And there's going to be seven that that I forecast in '91 that we would see in the '90s. There'll be seven seven plagues that will occur.
+I see all of that as having broken our systems down. And I'm here just speaking about the physical body. Now, if I look and start talking about the subtle bodies that I see, the things that that I see that science doesn't accept yet, I see those bodies in much worse shape. When the physical body finally breaks down, it's happens at other levels first. Happens at the mental level and the subtle bodies first. And so it's so if you're a healer and you tend to, if you want to see where the cause is coming from and you want to see the stages of it, you look at the subtle bodies. It's going to continue, and these and these diseases and plagues will continue. And there's going to be seven that that I forecast in '91 that we would see in the '90s. There'll be seven seven plagues that will occur.
 
 The the positive side of this, side of this, if there can be, is that at the turn of the century in the year 2002, when I looked there, most of the diseases that we had are gone. Like AIDS is totally gone, and it goes away in a snap. And it's a result of the of the changing magnetic field of the Earth. Its frequency and its and its density changes, and it simply eradicates most of the diseases. It creates new new difficulties for us, of course, as we would imagine. But the but but AIDS in particular just simply vanishes.
 
@@ -1521,10 +1521,10 @@ Yes. Hi. This is Neil from Springfield, Illinois.
 Yes, sir.
 
 [02:24:23] Caller 5 (Neil):  
-I was wondering, Gordon, do you see any extraterrestrials visiting the the planet within the next 50 years? And when do you think the that great calm is going to occur?
+I was wondering, Gordon, do you see any extraterrestrials visiting the planet within the next 50 years? And when do you think the that great calm is going to occur?
 
 [02:24:35] Art Bell:  
-All right. Many people have questions about that. Things that are seen in the sky, UFOs. That is part of the the same quickening. There's more and more of that going on down in Mexico. Hundreds of thousands of people have been having sightings. Gordon, do you have any comment on all of that?
+All right. Many people have questions about that. Things that are seen in the sky, UFOs. That is part of the same quickening. There's more and more of that going on down in Mexico. Hundreds of thousands of people have been having sightings. Gordon, do you have any comment on all of that?
 
 [02:24:54] Gordon-Michael Scallion:  
 I believe before this year is out, we will see broadcast, and we will have knowledge of the existence of other life. And it will no longer be a question.
@@ -1541,7 +1541,7 @@ Oh, to prove what you just said, the bombing in Oklahoma City. There's a there's
 [02:25:33] Gordon-Michael Scallion:  
 I did not specifically see the Oklahoma in a vision. We did, but it was interesting that several weeks before I did have a vision that Cynthia and I talked about, and I didn't understand it. But what it was is it was a large explosion, and then I saw a clock, and the clock ticked away, and when it got to the ten-second mark, there was a second explosion, and then immediately I saw this image play itself again. The first time, the first explosion, and then I saw it was an echo wave that came back down, and it made no sense, and so we didn't report it on our hotline because unless I have the specifics of it, I just I just don't do it.
 
-And then after Oklahoma, as soon as I heard about Oklahoma, immediately that vision snapped back, and I said, I think this is this is what may have occurred. This is what may be with the second, because there was there was there was two two seismic recordings that occurred spaced about, I think it was, 10 seconds apart, but it was due to to a single explosion, and and and the visions that I have seen since then indicate to me that that it clearly was a terrorist act.
+And then after Oklahoma, as soon as I heard about Oklahoma, immediately that vision snapped back, and I said, I think this is this is what may have occurred. This is what may be with the second, because there was there was there was two two seismic recordings that occurred spaced about, I think it was, 10 seconds apart, but it was due to a single explosion, and and and the visions that I have seen since then indicate to me that that it clearly was a terrorist act.
 
 [02:26:50] Art Bell:  
 Well, yes, but my point was that as you were pointing out, a lot of people. I mean, you've made an incredible statement that by the end of the year, their presence will be known, and a lot of people will think it is the government, as they have thought it's the government in Oklahoma City. Right, that's remarkable. East of the Rockies, you're on the air with Gordon-Michael Scallion. Where are you calling from, please?
@@ -1562,9 +1562,9 @@ Yeah, ground zero. You're on the air, sir. Go ahead.
 Yeah, I was wondering if you foresee this quake being. Could you correlate the damage to the one that happened in the early 1800s here? You know, the river ran backwards. There were temporary falls on it. I think whole towns disappeared.
 
 [02:27:38] Gordon-Michael Scallion:  
-Yeah, we'll see many of the similar things. The thing, of course, is difference is is that the the industrialization and the population base is so different than it was back then. What is what I see causing this quake is different.
+Yeah, we'll see many of the similar things. The thing, of course, is difference is is that the industrialization and the population base is so different than it was back then. What is what I see causing this quake is different.
 
-I see a buckling in the middle of the country. Anytime we see activity in the Indian Ocean region, we can expect that we'll see activity, significant activity in Indian Ocean. We'll see significant activity in the in the the middle to the western part of the United States. There's a cycle there that I've seen in my vision, and we will see we'll actually see some water supplies totally just disappear.
+I see a buckling in the middle of the country. Anytime we see activity in the Indian Ocean region, we can expect that we'll see activity, significant activity in Indian Ocean. We'll see significant activity in the in the middle to the western part of the United States. There's a cycle there that I've seen in my vision, and we will see we'll actually see some water supplies totally just disappear.
 
 I've seen in that vision they just dry away, and I've actually seen land masses in some areas being shifted up where elevations will shift several hundreds of feet in some areas, some hills will actually come down, others will come up. So this is a this is a major land bulge or displacement. It rises. It's like boiling water when you see a bubble come up. It rises up out of the ground and then it just collapses back down on itself.
 
@@ -1596,7 +1596,7 @@ What we're seeing is that there are many people who who are now receiving inform
 And
 
 [02:29:55] Gordon-Michael Scallion:  
-There's correlations. I've had people send me. I currently have about ten different maps from ten different people who don't know each other, and I didn't know these people. But they're from around the world - Russia, New Zealand - and they've sent me copies of their work. And unbeknownst to to me or each other, there's similarities. And what what we see is that the cookie cutter is very similar. If we look at is it a cookie cutter, we're seeing similar events. We may vary where we see the exact lines go. And what I what I see is that it's the it's the pattern that we're all seeing. We're all we're all kind of talking from the same script now.
+There's correlations. I've had people send me. I currently have about ten different maps from ten different people who don't know each other, and I didn't know these people. But they're from around the world - Russia, New Zealand - and they've sent me copies of their work. And unbeknownst to me or each other, there's similarities. And what what we see is that the cookie cutter is very similar. If we look at is it a cookie cutter, we're seeing similar events. We may vary where we see the exact lines go. And what I what I see is that it's the it's the pattern that we're all seeing. We're all we're all kind of talking from the same script now.
 
 [02:30:35] Art Bell:  
 We really are. It's true. Yeah,

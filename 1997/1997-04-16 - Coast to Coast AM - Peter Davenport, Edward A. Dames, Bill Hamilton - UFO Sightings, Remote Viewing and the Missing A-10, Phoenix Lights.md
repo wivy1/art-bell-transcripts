@@ -56,7 +56,7 @@ I don't know. Perhaps some of our callers can call in. I think that is the layer
 I'm sure somebody will help us. Yes,
 
 [00:10:40] Peter Davenport:  
-They have done an infrared analysis of the object, and it is warmer than the surrounding environment. I almost hesitate to commit this to our audience, or to to reveal to them how large the object appears to be. But you have seen the object. It's on your website as it is on ours. It appears to be on the order of twenty or twenty five miles on a side. On a side. On a side. And the individual who with whom I talked at length this afternoon reported to me that their analysis suggests that the top surface, that is the surface that the satellite was looking down on, appears to have visible detail on it. Another interesting fact about this object is that this was a morning shot apparently, and the illuminated side, if we can call it that, of the object that was photographed is on the western edge. Now, if it were merely a reflection, the illuminated side would be, of course, on the eastern edge, facing the rising sun.
+They have done an infrared analysis of the object, and it is warmer than the surrounding environment. I almost hesitate to commit this to our audience, or to reveal to them how large the object appears to be. But you have seen the object. It's on your website as it is on ours. It appears to be on the order of twenty or twenty five miles on a side. On a side. On a side. And the individual who with whom I talked at length this afternoon reported to me that their analysis suggests that the top surface, that is the surface that the satellite was looking down on, appears to have visible detail on it. Another interesting fact about this object is that this was a morning shot apparently, and the illuminated side, if we can call it that, of the object that was photographed is on the western edge. Now, if it were merely a reflection, the illuminated side would be, of course, on the eastern edge, facing the rising sun.
 
 [00:11:53] Art Bell:  
 Would have been about 8:30, I think, in the morning.
@@ -329,7 +329,7 @@ Albuquerque, New Mexico.
 Okay, go ahead.
 
 [00:37:36] Caller 3:  
-Last night, about eight twenty-five, I was out looking at Hale-Bopp when I noticed a like a star coming from the direction of it, heading southeast, and it was moving at a tremendous amount of speed. At first, I thought it was a satellite, but I got my wife. We both started looking at it, and it was moving so fast. By by the time it got to us, it was straight above us, and then it started pulsating. It was putting out a very very bright light, and we watched it till it went over the horizon. Huh? It moved so fast that I never seen nothing as fast as that.
+Last night, about eight twenty-five, I was out looking at Hale-Bopp when I noticed a like a star coming from the direction of it, heading southeast, and it was moving at a tremendous amount of speed. At first, I thought it was a satellite, but I got my wife. We both started looking at it, and it was moving so fast. By the time it got to us, it was straight above us, and then it started pulsating. It was putting out a very very bright light, and we watched it till it went over the horizon. Huh? It moved so fast that I never seen nothing as fast as that.
 
 [00:38:23] Peter Davenport:  
 If I might comment on that, Art, I'm pleased by the caller's report. We have taken many reports here on the hotline in Seattle, very similar to his. Objects streaking at very fast speeds going from horizon to horizon? I would again cite this case over Reno reported last Friday to us. It's one of just many. We hope to have them on the website sometime soon, so people may see with their own eyes what's being reported to us.
@@ -1154,7 +1154,7 @@ I took a look at it earlier this evening.
 Ah. We have these military photographs, these Goznein photographs, of something apparently very large. I mean, there it is in infrared and analog. Any thoughts?
 
 [01:28:41] Edward A. Dames:  
-Well, this is one time, as you know, as a former scientific and technical intelligence officer at at the Office of Secretary of Defense levels, very high levels. My job during wartime was to leave the continental United States and be by the theater commanders, a force, a four-star commander, during during combat operations. In case there was something surprising on either the tactical or the strategic battlefield, and in that case, it would be my responsibility to to discern to use operations research and systems analysis techniques combined with prior intelligence to identify what was killing our systems or our soldiers and airmen on the battlefield. So I've seen many things that are very, very classified, and I actually, this is the one time I think on your show where I cannot discuss what that may be, if it is what it may be, if it is generating all of this activity at NORAD, then we're we have a very, very serious situation. Now I'll I will I will at least append that statement with the following. What might you guess would be the biggest threat to this country militarily?
+Well, this is one time, as you know, as a former scientific and technical intelligence officer at the Office of Secretary of Defense levels, very high levels. My job during wartime was to leave the continental United States and be by the theater commanders, a force, a four-star commander, during during combat operations. In case there was something surprising on either the tactical or the strategic battlefield, and in that case, it would be my responsibility to discern to use operations research and systems analysis techniques combined with prior intelligence to identify what was killing our systems or our soldiers and airmen on the battlefield. So I've seen many things that are very, very classified, and I actually, this is the one time I think on your show where I cannot discuss what that may be, if it is what it may be, if it is generating all of this activity at NORAD, then we're we have a very, very serious situation. Now I'll I will I will at least append that statement with the following. What might you guess would be the biggest threat to this country militarily?
 
 [01:30:11] Art Bell:  
 That's a question, not an appendment to a statement. Yeah, that's the
@@ -1214,7 +1214,7 @@ And we have said that it's either in or out or here. So, but just keep that in m
 All right. In behalf of some people who have ordered your PSI TECH training tapes, I think there was a glitch in the delivery time, and I've had a few messages. So can you update anybody out there on for those who have ordered when they will receive their tapes?
 
 [01:34:24] Edward A. Dames:  
-Yes, certainly. They are about three and a half weeks behind schedule because of some editing glitches, and we're working fast and furious on those now to to fix that. So my apologies for the tardiness of the delivery.
+Yes, certainly. They are about three and a half weeks behind schedule because of some editing glitches, and we're working fast and furious on those now to fix that. So my apologies for the tardiness of the delivery.
 
 [01:34:37] Art Bell:  
 All right. So the answer is they're going out about three and one half weeks from now, or you're just three.
@@ -1259,7 +1259,7 @@ There's a number of reasons for that, Art.
 Yeah. Okay.
 
 [01:36:11] Edward A. Dames:  
-And all national security, of course. But for for instance, let me give you a minimum reason. One reason would be that we - there would have to be detailed information about what we are responding to if in fact we're responding to a real threat, and that detailed information would represent what we know about a potential threat country, an enemy, a potential enemy, and that might be very very classified information and that simply would not be given away.
+And all national security, of course. But for instance, let me give you a minimum reason. One reason would be that we - there would have to be detailed information about what we are responding to if in fact we're responding to a real threat, and that detailed information would represent what we know about a potential threat country, an enemy, a potential enemy, and that might be very very classified information and that simply would not be given away.
 
 [01:36:41] Art Bell:  
 Mm-hmm.

@@ -650,7 +650,7 @@ Huh. Yeah. Exactly. I got it. That's my philosophy on that. Some would say that 
 And and getting a little metaphysical, I was wondering if a global consciousness might be the one thing that could save us.
 
 [00:58:19] Art Bell:  
-Maybe push away Planet X. You know, a mass consciousness experiment to to top them all and just push on Planet X until it finally begins to change orbit, and saves Earth. Well, there's a scenario for you. How about that? First, first time callers, area code 775-727-1222. John, I'm going to have to bleep you out. You're only allowed to give your first name on the air. So, let us begin anew. Your first name is John. And where are you?
+Maybe push away Planet X. You know, a mass consciousness experiment to top them all and just push on Planet X until it finally begins to change orbit, and saves Earth. Well, there's a scenario for you. How about that? First, first time callers, area code 775-727-1222. John, I'm going to have to bleep you out. You're only allowed to give your first name on the air. So, let us begin anew. Your first name is John. And where are you?
 
 [00:58:54] Caller 11 (John):  
 I'm in a little town called Onalaska, Texas.
@@ -2783,7 +2783,7 @@ Me too. But two years later, Russia fell. Okay, well.
 Oh yeah, I know where you're going exactly, and I support what you're saying. I mean, it's part of this collective consciousness thing we're working on.
 
 [02:34:57] Caller 37:  
-Right, and the phrases that I would like us to to do this, and you with 23 million listeners, to hold hands, to convert hatred to love, and greed to generosity.
+Right, and the phrases that I would like us to do this, and you with 23 million listeners, to hold hands, to convert hatred to love, and greed to generosity.
 
 [02:35:12] Art Bell:  
 That'll have to take a lot of hands.

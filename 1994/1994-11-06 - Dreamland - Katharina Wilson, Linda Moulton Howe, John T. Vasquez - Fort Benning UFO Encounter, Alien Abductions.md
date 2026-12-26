@@ -242,7 +242,7 @@ Yes.
 [00:23:03] Katharina Wilson:  
 That's kind of how it started for me, and then I had throughout my childhood and adolescence, I had occurrences of missing time and unusual memories again, and I don't know. I guess you know you you just learn how to how to deal with that and adapt, and you put it on the back burner because you've got other things in life you need to deal with.
 
-And I think for me, what happened was I I had so many conscious memories that after a certain amount of time, there was nowhere else to go with it. I could, you know, you can only bury so much in your life, and pretty soon it just starts to bubble up, and that started happening.
+And I think for me, what happened was I had so many conscious memories that after a certain amount of time, there was nowhere else to go with it. I could, you know, you can only bury so much in your life, and pretty soon it just starts to bubble up, and that started happening.
 
 [00:23:46] Art Bell:  
 Kind of like the Vasquez story that Linda told about. Yes, at some point in your life, even though it's perfectly hidden, it seems to start bubbling up many times with kind of dire consequences psychologically.
@@ -379,7 +379,7 @@ Well, yeah. What happened was my memory told me that there was a doctor, vague-l
 
 And the next day, I had this little scab on my arm, and it healed just very quickly. And there was like what I described to Budd Hopkins my scars. He said, "You have any unusual scars?" And I described mine as looking like craters on the moon. And I said, "Well, I have these little scars, but mine look like little craters on the moon." And this is what, you know, the the one on my arm looks like. It's in the photograph and in the book.
 
-And what I did the next day, of course, was I wanted to show my mother. And I I went up to my mother and said, "Oh, look, look, look, look! Isn't this neat?" And I want you to see this little hole in my arm. And she wouldn't even look at it. She she became almost hysterical, you know, from my point of view, and refused to look at it. Kind of threw her arms up and just got away from me as fast as she could.
+And what I did the next day, of course, was I wanted to show my mother. And I went up to my mother and said, "Oh, look, look, look, look! Isn't this neat?" And I want you to see this little hole in my arm. And she wouldn't even look at it. She she became almost hysterical, you know, from my point of view, and refused to look at it. Kind of threw her arms up and just got away from me as fast as she could.
 
 [00:35:20] Art Bell:  
 Wow, how odd!
@@ -403,7 +403,7 @@ She is still reading my book, which she's finding quite interesting, and so we'r
 Okay, how many- how many of your memories, Katharina, are now vivid?
 
 [00:36:20] Katharina Wilson:  
-All of them, all the ones that I I talk about and write about.
+All of them, all the ones that I talk about and write about.
 
 [00:36:24] Art Bell:  
 Yes.
@@ -609,7 +609,7 @@ I've had a complete psychological evaluation with a psychologist that did not be
 Yeah, and for the sake of the discussion, his conclusions are perhaps more interesting. The one who did not believe.
 
 [00:56:58] Katharina Wilson:  
-The one who did not believe. He told me that. Well, I did at my last meeting with him. I asked him if he believed in UFOs. This wasn't something we really discussed. But at the end, he he knew that I believed in them because I'd had that sighting and everything. But this was prior to the UFO investigation.
+The one who did not believe. He told me that. Well, I did at my last meeting with him. I asked him if he believed in UFOs. This wasn't something we really discussed. But at the end, he knew that I believed in them because I'd had that sighting and everything. But this was prior to the UFO investigation.
 
 [00:57:21] Art Bell:  
 Right.
@@ -770,7 +770,7 @@ Yeah, I don't know. I ask that question a lot too. I myself, I've had an experie
 Where was this?
 
 [01:07:43] Katharina Wilson:  
-This was on a ship, and behind a glass wall. I was on one side of the glass wall. They were on the other side of the glass wall. And after the life force went into the child, the child, kind of, they were sitting down. He he stood up, and then he teleported himself. I mean, with thought. I knew that with thought he was floating himself, and he went into this little playroom, and he was floating. And I thought, "My God, these beings are telekinetic." I mean, you know, they can teleport themselves, and it was just phenomenal to see this.
+This was on a ship, and behind a glass wall. I was on one side of the glass wall. They were on the other side of the glass wall. And after the life force went into the child, the child, kind of, they were sitting down. He stood up, and then he teleported himself. I mean, with thought. I knew that with thought he was floating himself, and he went into this little playroom, and he was floating. And I thought, "My God, these beings are telekinetic." I mean, you know, they can teleport themselves, and it was just phenomenal to see this.
 
 But I also felt, you know, from my point of view, I felt a great sadness because the life force left the gray alien. I mean, he died, and I felt really sad. But then, in another way, I think that maybe I just didn't understand.
 
@@ -778,13 +778,13 @@ But I also felt, you know, from my point of view, I felt a great sadness because
 Was the - well, I need to understand more about this. Was the young boy human?
 
 [01:08:39] Katharina Wilson:  
-The young boy was, I would say, humanoid. I don't know if he was. Well, certainly wasn't human because he he could float. I mean, you know, at will, float himself around, teleport himself.
+The young boy was, I would say, humanoid. I don't know if he was. Well, certainly wasn't human because he could float. I mean, you know, at will, float himself around, teleport himself.
 
 [01:08:48] Art Bell:  
 Well, I meant physically in appearance.
 
 [01:08:50] Katharina Wilson:  
-Physically in appearance, he he looked human, with the exception that he had a very muscular upper body. He was about five years old, and he had a muscular upper body.
+Physically in appearance, he looked human, with the exception that he had a very muscular upper body. He was about five years old, and he had a muscular upper body.
 
 [01:09:03] Art Bell:  
 And you saw the life force of the alien, the gray, leave that gray's body and go into the young five-year-old boy.
@@ -796,7 +796,7 @@ Right.
 That's a little frightening, Katharina.
 
 [01:09:14] Katharina Wilson:  
-Well, it was very sad for me. I I felt great sadness during the experience and the following couple of days. And I just hope that it was, you know, a volunteer thing. You know, for the for the gray. I thought, "I hope he volunteered to do that and was not forced."
+Well, it was very sad for me. I felt great sadness during the experience and the following couple of days. And I just hope that it was, you know, a volunteer thing. You know, for the for the gray. I thought, "I hope he volunteered to do that and was not forced."
 
 [01:09:32] Art Bell:  
 Well, I guess it occurs to me, wrong way, but if that was a human boy, Katharina, he in effect is now possessed.
@@ -835,7 +835,7 @@ Yeah.
 Yeah. I've always wondered: is it possible, if you haven't ever met any of these alien peoples or anything like that, is it possible for you, if you have a desire to get in contact with them, to contact them without them contacting you?
 
 [01:11:06] Katharina Wilson:  
-Well, I certainly have had my moments where I wanted to relay information to them, and I I explained in my book, and I I know other abductees have explained that they can sense when the beings are nearby. Sometimes they don't get visited, but they know they're nearby, and there might be tuning into them, watching them, listening, or some kind of mental mental tuning into the abductee, like to maybe check on them.
+Well, I certainly have had my moments where I wanted to relay information to them, and I explained in my book, and I know other abductees have explained that they can sense when the beings are nearby. Sometimes they don't get visited, but they know they're nearby, and there might be tuning into them, watching them, listening, or some kind of mental mental tuning into the abductee, like to maybe check on them.
 
 So they're not physically abducted, but in those instances, when you sense that, or when I have sensed that, I have given them messages, and I tried to relay my thoughts or my you know what you know my message was or my information or my question.
 
@@ -861,7 +861,7 @@ I don't think any of us, when we were six years old or five years old, said, "Ge
 Well, I'm sure there are some people, Katharina, who listen to this and think, "Oh, how romantic! Oh, it'd be great! Boy, what a story I'd have to tell! I'd be a unique individual if this happened to me." I mean, there are people who, for their own reasons, maybe even self-esteem, Katharina would like to have this happen.
 
 [01:12:56] Katharina Wilson:  
-Well, I would say that we are all unique. You don't have to have this in your life to be special. I don't think I'm special at all. You know, I'm simply a normal person who happens to be involved. You know, or they happen to be involved with me. But I don't. You know, I I would feel a little sad for somebody that would want that would really want this in their life.
+Well, I would say that we are all unique. You don't have to have this in your life to be special. I don't think I'm special at all. You know, I'm simply a normal person who happens to be involved. You know, or they happen to be involved with me. But I don't. You know, I would feel a little sad for somebody that would want that would really want this in their life.
 
 It is a wondrous story, you know. But when you look at the whole picture, it's mind-boggling, you know. It's the biggest story that you know the biggest event that that humankind has ever had to look at.
 
@@ -980,9 +980,9 @@ I would ask for the truth.
 About what they're doing? The truth about- yeah.
 
 [01:20:08] Katharina Wilson:  
-I would like the truth about them, regardless of what that answer is. If we're- you know, if the whole planet going to die tomorrow, or whether it's, you know, it's a wondrous thing, I would- I want the truth, and I I do ask them that.
+I would like the truth about them, regardless of what that answer is. If we're- you know, if the whole planet going to die tomorrow, or whether it's, you know, it's a wondrous thing, I would- I want the truth, and I do ask them that.
 
-You know, I I do sense their presence before visit, and I try to orient myself. You know, my mind, and I try to relax, and I I try to just concentrate on the question, and and it's nine times out of ten, it's "Tell me the truth about why you're here and why you're doing this." And I've asked that question a lot.
+You know, I do sense their presence before visit, and I try to orient myself. You know, my mind, and I try to relax, and I I try to just concentrate on the question, and and it's nine times out of ten, it's "Tell me the truth about why you're here and why you're doing this." And I've asked that question a lot.
 
 [01:20:44] Art Bell:  
 And you and you do. What do you get? A big silence, or-?
@@ -1573,13 +1573,13 @@ Yeah. Yeah.
 How frequent is it?
 
 [01:58:32] Katharina Wilson:  
-Oh, I I would say once a month, sometimes more. Maybe two or three months without something, and then you know abductions aren't always. I mean, they're not regular. You can have an abduction every night for four days, five five nights, or something, and then you may not have one for three months or a year. I don't go as long as as a year. I think the longest I've gone is is, you know, since 1987, is about four months.
+Oh, I would say once a month, sometimes more. Maybe two or three months without something, and then you know abductions aren't always. I mean, they're not regular. You can have an abduction every night for four days, five five nights, or something, and then you may not have one for three months or a year. I don't go as long as as a year. I think the longest I've gone is is, you know, since 1987, is about four months.
 
 [01:59:01] Art Bell:  
 What have you tried to do to prevent it?
 
 [01:59:04] Katharina Wilson:  
-I have. I pray every day, which is not something I did prior to 1987. I believe in a God force, and when I feel low and I feel down, or I'm just tired of it, you know, I pray, and I I focus on the creative force, and you know, although I want the truth, and I know that the truth might be painful, there there are times when I'm tired of the deception, and I know I have free will, and I don't give them permission.
+I have. I pray every day, which is not something I did prior to 1987. I believe in a God force, and when I feel low and I feel down, or I'm just tired of it, you know, I pray, and I focus on the creative force, and you know, although I want the truth, and I know that the truth might be painful, there there are times when I'm tired of the deception, and I know I have free will, and I don't give them permission.
 
 You know, I don't lie in bed at night and say, "Okay, come get me. I'm in the mood." I don't do that. You know, that's not how it works. And I do want the truth, and you know, I don't know in the end what is really going to take place.
 

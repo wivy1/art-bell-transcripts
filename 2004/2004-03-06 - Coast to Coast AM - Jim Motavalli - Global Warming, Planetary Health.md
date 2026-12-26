@@ -505,7 +505,7 @@ It's already begun. It's underway. There's there are massive signs of it in ever
 A lot of people don't understand how global warming. In fact, they laugh at it, and you know, they use this to dismiss it. Well, and it's getting so warm. Then how come it's so damn cold? You know, very typical.
 
 [00:48:51] Jim Motavalli:  
-Well, right. Well, it's one of the reasons I say that we should talk about climate change as opposed to global warming because there are many different effects associated with it. Warming is probably the main one, but we're also talking about cooling. Because we're talking about Europe changes to the Gulf Stream that will cause massive cooling in in Western Europe. But we're also talking about escalation in storms around the world, droughts, flooding, changes in ice pack and rain availability, river levels. All these things will be changed by this phenomenon, and it's certainly major changes to animal and plant species.
+Well, right. Well, it's one of the reasons I say that we should talk about climate change as opposed to global warming because there are many different effects associated with it. Warming is probably the main one, but we're also talking about cooling. Because we're talking about Europe changes to the Gulf Stream that will cause massive cooling in Western Europe. But we're also talking about escalation in storms around the world, droughts, flooding, changes in ice pack and rain availability, river levels. All these things will be changed by this phenomenon, and it's certainly major changes to animal and plant species.
 
 [00:49:31] Art Bell:  
 Jim, even the insurance companies are getting worried. First hour, I read a report from the second-largest insurance company in the world in Switzerland, and they're saying a man-made catastrophe is on the way, and it may drive them out of business.
@@ -586,7 +586,7 @@ Just before we began the show, a gentleman from New Orleans called, and he said 
 They're below sea level.
 
 [00:55:42] Art Bell:  
-Well, yeah, and any rise in in sea level would put New Orleans, you know, kind of underwater.
+Well, yeah, and any rise in sea level would put New Orleans, you know, kind of underwater.
 
 [00:55:49] Jim Motavalli:  
 It's a similar situation to much of Holland, which we reported on in Feeling the Heat, that they've had to they've had to deal with rising tide for quite a long time, and Holland is probably better prepared for global warming than other parts of the world because it's already been on their agenda for a long time.
@@ -736,7 +736,7 @@ Yes,
 It said there could be by that time catastrophic shortages of water and energy supply, which would be harder to overcome and plunge the planet into war. And they do warn of a possibility of nuclear war erupting over this. And as you note, we've long feared that the fight over remaining oil supplies could escalate. And I think that's definitely a fear.
 
 [01:08:42] Art Bell:  
-Now, I'm not here to say that we went to war with Iraq because of oil, but we haven't found the weapons of mass destruction as of yet. And it certainly, it's a strategic and good location to have U.S. bases in in the middle of the Middle East. There, but there is oil.
+Now, I'm not here to say that we went to war with Iraq because of oil, but we haven't found the weapons of mass destruction as of yet. And it certainly, it's a strategic and good location to have U.S. bases in the middle of the Middle East. There, but there is oil.
 
 [01:09:02] Jim Motavalli:  
 Well, couldn't you say, Art, that in one sense we have found the weapons of mass destruction, and those are the Iraqi oil fields. If you look at it in the light of this report, you could say that oil is the engine of our destruction.
@@ -987,7 +987,7 @@ Ninety eight.
 98%. 98%.
 
 [01:23:29] Jim Motavalli:  
-I wouldn't say will. I say does because you can buy them in in six states.
+I wouldn't say will. I say does because you can buy them in six states.
 
 [01:23:36] Jim Motavalli:  
 And you know, I even talked to environmental audiences, people who are very savvy environmentally, and they know all about hybrid cars. They know all about electric cars. They don't know anything about PZEVs.
@@ -1672,7 +1672,7 @@ Ionosphere,
 D layer, and that's been forecasted as as far as a hundred years into the future. Just how you know your reliability of the you know ten-meter band. You know, there's a book you can buy a hundred years into the future, and so it on that anyway. That that that's just one thing.
 
 [02:19:11] Jim Motavalli:  
-Well, let me just give you another example. I saw a book recently that predicted the price structure for Barbie dolls fifty years in in the future. We don't know what the price structure of that will be in fifty years. We don't. We couldn't begin to know that.
+Well, let me just give you another example. I saw a book recently that predicted the price structure for Barbie dolls fifty years in the future. We don't know what the price structure of that will be in fifty years. We don't. We couldn't begin to know that.
 
 [02:19:28] Caller 11:  
 Yeah. Well, the other thing I wanted to ask you, Jim, is have you ever heard of a top secret project called the Halo Project or Halo Project, in which satellite beams can be trained and concentrated in order to manipulate temperatures, melt ice.
@@ -1735,7 +1735,7 @@ Yes. Well, you what you can have, and one of the I reported on this in relation 
 Yes.
 
 [02:25:04] Jim Motavalli:  
-In in the Gobi Desert, and it'll blow all the way to the United States.
+In the Gobi Desert, and it'll blow all the way to the United States.
 
 [02:25:07] Art Bell:  
 That's exactly what it was, Jim. It's exact, and it was so bizarre.

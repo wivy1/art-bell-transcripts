@@ -446,7 +446,7 @@ And yes, I don't think there's any doubt that that's what that's the way to to d
 Is there any way at all, either one of you, to recognize these hybrids? Are there any differences from the normal human at all that would make you turn around and look again?
 
 [00:51:29] David Jacobs:  
-Well, I think for my part that that when when you're talking about hybridization, you're talking actually about a spectrum of beings. Some look quite human. Some look quite alien. Most look in the middle. The ones I think that can deal with us on Earth for extended periods of time are what I call late stage hybrids, and that is to say they really look human, and you would not be able to tell the difference unless you were looking in for specific anatomical differences in in ways that you wouldn't just do casually.
+Well, I think for my part that that when when you're talking about hybridization, you're talking actually about a spectrum of beings. Some look quite human. Some look quite alien. Most look in the middle. The ones I think that can deal with us on Earth for extended periods of time are what I call late stage hybrids, and that is to say they really look human, and you would not be able to tell the difference unless you were looking in for specific anatomical differences in ways that you wouldn't just do casually.
 
 [00:52:02] Art Bell:  
 Did either were either one of you able to hear my gray alien description and analysis done by Bill Hamilton prior to this hour?
@@ -488,7 +488,7 @@ I I everybody has doubts. You can't be human and not have doubts. And but I thin
 Yeah, Art, I've been asked about that same that same question a number of times, and I realized that it's with some regret that I realize that I no longer have the luxury of disbelief about this. It's such a difficult thing to accept. It's so crazy, and it's so outside what we want to be true, and the realm of the possible is was always imagined. It's outside that, and so to have to accept it is somehow a disadvantage.
 
 [00:57:19] Art Bell:  
-I really do actually agree with that. Prior to the hour, I said, you know, the bar has been kind of passed on the fact that it's occurring for me. That bar is passed, and I'm up to asking and really wanting to know why and what this is all about. So that that one bar is passed for me. It does seem to be happening. So I, I guess I'm sold on that one. The next obvious question is, what's happening to us? Why are they doing it? And hybrids would be a good place to start. I mean, why produce half human, half alien beings, and and what purpose would they serve here on Earth? Would they assist in in continuing or or fostering new abductions, or what?
+I really do actually agree with that. Prior to the hour, I said, you know, the bar has been kind of passed on the fact that it's occurring for me. That bar is passed, and I'm up to asking and really wanting to know why and what this is all about. So that that one bar is passed for me. It does seem to be happening. So I, I guess I'm sold on that one. The next obvious question is, what's happening to us? Why are they doing it? And hybrids would be a good place to start. I mean, why produce half human, half alien beings, and and what purpose would they serve here on Earth? Would they assist in continuing or or fostering new abductions, or what?
 
 [00:58:02] David Jacobs:  
 But once again, you
@@ -500,7 +500,7 @@ Well, I I think Dave, I think that's such so much the subject of both your books
 Hey, look back, back during the days when we were getting the little warm and fuzzy ET, Dave Dave was the only guy stepping forward, saying, "Hey, one moment, please." But perhaps so. But these may not be friends of ours, and everybody ought to just sort of slow up here a little bit. And I found that pretty brave at the time.
 
 [00:58:44] David Jacobs:  
-Well, or foolhardy, one of the two. But but the fact is that that I wish I could get evidence of touchy feely benevolent beings. That that would make my life a lot easier. I'll tell you that, and and I could I could sleep a lot easier at night too. But in fact, I just don't get that, and and I and and and I never have to tell you the truth. Not not in the way that that other people do anyway, and and so I my evidence has been has been very very strictly controlled. That is to say, I'm extremely careful in in how I gather my evidence, and I'm very careful in my questioning, and I'm very conservative, and I don't accept at face value what people say automatically, whether it's good, bad, or indifferent. And I'm always waiting for verification from others. And I've been managed to get some controls together, so that when people do tell me what's going on with them, I can have a certain amount of assurance that that that they're they're that they're on the right track, and that and that there's a certain amount of believability in them. Now, having said that, the question is, you know, what's the what's the deal with hybrids? well, you know, Budd, I remember, Budd. If I may, if I may talk about you in the third person, even though you're right there, you called me up in 1984, I think it was, or maybe it was 85, and you told me you had this most amazing case, most amazing case that you'd ever heard. How they, this woman was abducted, and they showed her a bizarre looking baby, and the baby sort of looked half human and and half alien, and they and they wanted her to feed the baby, put the baby up to her breast, and I and I remember thinking I have never heard anything so off the wall and so bizarre in my life, and to even mention the word baby in the context of UFOs and abductions just didn't make any sense whatsoever, and I think that was sort of the beginning, the early parts of your discovery of the of this reproductive aspect of the of the abduction phenomenon.
+Well, or foolhardy, one of the two. But but the fact is that that I wish I could get evidence of touchy feely benevolent beings. That that would make my life a lot easier. I'll tell you that, and and I could I could sleep a lot easier at night too. But in fact, I just don't get that, and and I and and and I never have to tell you the truth. Not not in the way that that other people do anyway, and and so I my evidence has been has been very very strictly controlled. That is to say, I'm extremely careful in how I gather my evidence, and I'm very careful in my questioning, and I'm very conservative, and I don't accept at face value what people say automatically, whether it's good, bad, or indifferent. And I'm always waiting for verification from others. And I've been managed to get some controls together, so that when people do tell me what's going on with them, I can have a certain amount of assurance that that that they're they're that they're on the right track, and that and that there's a certain amount of believability in them. Now, having said that, the question is, you know, what's the what's the deal with hybrids? well, you know, Budd, I remember, Budd. If I may, if I may talk about you in the third person, even though you're right there, you called me up in 1984, I think it was, or maybe it was 85, and you told me you had this most amazing case, most amazing case that you'd ever heard. How they, this woman was abducted, and they showed her a bizarre looking baby, and the baby sort of looked half human and and half alien, and they and they wanted her to feed the baby, put the baby up to her breast, and I and I remember thinking I have never heard anything so off the wall and so bizarre in my life, and to even mention the word baby in the context of UFOs and abductions just didn't make any sense whatsoever, and I think that was sort of the beginning, the early parts of your discovery of the of this reproductive aspect of the of the abduction phenomenon.
 
 [01:00:59] Art Bell:  
 Maybe maybe it would be worthwhile asking Budd to re-relate that story.
@@ -539,7 +539,7 @@ I tell you what, right? We're right at a break. You two, hold on, hold on a sec.
 Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network,
 
 [01:06:02] Art Bell:  
-It is here tonight on Abductions. Two of the real greats, Doctor David Jacobs, and of course Budd Hopkins, who's got a brand new book out. We'll be back to both of them in just a moment. Stay right where you are. Once again, Doctor David Jacobs and Budd Hopkins, two of the greats, with us. And we were talking about pregnancy, and I was trying to imagine how anybody could get pregnant. I mean, there's usually a nine month period in there, but you sort of answered that, saying that perhaps these babies were raised, Budd, in in some sort of chamber.
+It is here tonight on Abductions. Two of the real greats, Doctor David Jacobs, and of course Budd Hopkins, who's got a brand new book out. We'll be back to both of them in just a moment. Stay right where you are. Once again, Doctor David Jacobs and Budd Hopkins, two of the greats, with us. And we were talking about pregnancy, and I was trying to imagine how anybody could get pregnant. I mean, there's usually a nine month period in there, but you sort of answered that, saying that perhaps these babies were raised, Budd, in some sort of chamber.
 
 [01:06:41] Budd Hopkins:  
 Yes.
@@ -817,7 +817,7 @@ Right. What we find is that is that because this is a clandestine phenomenon, an
 Does it suddenly become darker when you do hypnosis? Do you find?
 
 [01:31:10] David Jacobs:  
-Yeah, sometimes no, sometimes yes, but but but for sure it becomes different. And so and the problem then is that when people stake everything on their conscious memories, there they might be a little bit on on thin ice, and they and I just advise people just to be real careful because what you remember is one thing, but if we do, you know, with competent hypnosis, it might turn out not to be exactly as you remember it, and in fact, it might turn out to be a lot stranger, which it usually does.
+Yeah, sometimes no, sometimes yes, but but but for sure it becomes different. And so and the problem then is that when people stake everything on their conscious memories, there they might be a little bit on thin ice, and they and I just advise people just to be real careful because what you remember is one thing, but if we do, you know, with competent hypnosis, it might turn out not to be exactly as you remember it, and in fact, it might turn out to be a lot stranger, which it usually does.
 
 [01:31:40] Art Bell:  
 Well, with the technological level that human beings have right now, we know enough about genetics to know where that science is going. So then, if your model is that the people that are taking, doing these abductions are far ahead of us in these sciences, which by extension they would be, then the things that they could do with bodily fluids and the other things that are taken, the reproductive organs that are studied, well, there's no limit, is there?
@@ -943,7 +943,7 @@ But the point is this: now, supposing this happens to you when you're a nine-yea
 I'd have said yes.
 
 [01:44:02] David Jacobs:  
-Right, and and a lot of this kind of effect comes out in in people saying, you know, I've known aliens all my life, and and they're just wonderful, and I just love them, and they love
+Right, and and a lot of this kind of effect comes out in people saying, you know, I've known aliens all my life, and and they're just wonderful, and I just love them, and they love
 
 [01:44:14] Art Bell:  
 You're right, you're absolutely right. I've had more of those than I can tell you about, and they seem so totally far out. And I've had women on the program talking about-I swear to you-sex with aliens and real serious about it.
@@ -1081,7 +1081,7 @@ And but still, it's obviously very sketchy. But we see, I've seen hybrids in fai
 Suppose somebody were to conclude, Doctor, that what's going on now with the abductions is just perhaps modifying or righting some wrong with regard to the original creation.
 
 [01:56:16] David Jacobs:  
-Well, it's possible, you know, if we could get into their minds more, with that, it might be true. Maybe they're just genetically changing us to become, you know, more like them in some way, so that they we would be more perfect in their eyes. This is all their agenda. Once again, it's not ours. But you know what I think is happening, which which is also disturbing to me, is that if this in fact is an integration program, the point is is that these beings have have abilities and skills that that we do not have, and they have abilities to do things with their minds and and and with their technology that that we just can't do, and that automatically makes us into second-class citizens, and there's a built-in inequality that I I I don't I don't look forward to, to tell you the truth. And so it's not just integrating into the society, it's integrating into the society on their terms. And when when when Budd Hopkins was and I were talking, we were sort of talking about how how they're physically interested in in people, and they do this procedure and that procedure, and some of the things they don't do. And one of the interesting things that I found over the years is that they appear to have no interest whatsoever in anything that is political or economic or social, or religious, or anything like that. There's nothing, no interest in human institutions, no interest in how humans lead their lives on an intellectual level.
+Well, it's possible, you know, if we could get into their minds more, with that, it might be true. Maybe they're just genetically changing us to become, you know, more like them in some way, so that they we would be more perfect in their eyes. This is all their agenda. Once again, it's not ours. But you know what I think is happening, which which is also disturbing to me, is that if this in fact is an integration program, the point is is that these beings have have abilities and skills that that we do not have, and they have abilities to do things with their minds and and and with their technology that that we just can't do, and that automatically makes us into second-class citizens, and there's a built-in inequality that I I I don't I don't look forward to, to tell you the truth. And so it's not just integrating into the society, it's integrating into the society on their terms. And when when when Budd Hopkins was and I were talking, we were sort of talking about how how they're physically interested in people, and they do this procedure and that procedure, and some of the things they don't do. And one of the interesting things that I found over the years is that they appear to have no interest whatsoever in anything that is political or economic or social, or religious, or anything like that. There's nothing, no interest in human institutions, no interest in how humans lead their lives on an intellectual level.
 
 [01:57:55] Art Bell:  
 That's fascinating. So if they have no interest in any of that, what do they have an interest in?
@@ -1249,7 +1249,7 @@ Right?
 I would think though that the name would imply that they'd be objectively looking at abductions and taking care of those who have experienced them, that sort of thing.
 
 [02:13:50] David Jacobs:  
-The problem is this: everything boils down to financing. I know that the Center for UFO Studies has had trouble in recent years with money, and the Mutual UFO Organization has, and membership has been falling off. And people, I think, have have become saturated, perhaps a little bit, with the subject. And what we need is is really a huge infusion of money and a large people, a large number of people to study this, and and and the people follow the money. If we could, in some way, get a benefactor or the National Institute of Health or or National Science Foundation, whatever it is, to begin to give money in in the millions as they do for other public health phenomena, then suddenly you're going to get a lot of interest in the subject by a lot of people in the scientific community, regardless of the...
+The problem is this: everything boils down to financing. I know that the Center for UFO Studies has had trouble in recent years with money, and the Mutual UFO Organization has, and membership has been falling off. And people, I think, have have become saturated, perhaps a little bit, with the subject. And what we need is is really a huge infusion of money and a large people, a large number of people to study this, and and and the people follow the money. If we could, in some way, get a benefactor or the National Institute of Health or or National Science Foundation, whatever it is, to begin to give money in the millions as they do for other public health phenomena, then suddenly you're going to get a lot of interest in the subject by a lot of people in the scientific community, regardless of the...
 
 [02:14:39] Art Bell:  
 What do you think might come of such a large scale investigation? What do you think? What kind of conclusions do you think they might come to?
@@ -1309,13 +1309,13 @@ Well, I, to tell you the truth, I think it is, and it's the reason is I think it
 Oh, I'm so glad you said that because another person fast blasted: "Look, Art, as these hybrids get older, as they mature, some of them are going to get ill. Some of them, for various reasons, are going to go to a doctor. Aren't doctors going to begin to notice a physical change that they can't explain?"
 
 [02:21:25] David Jacobs:  
-Well, that that would happen if they're here on a fairly large scale, and I don't think that anybody would say that quite yet. The most of the time when I've seen hybrids in my own research, it's been as sort of as Budd has indicated a little bit, although he has other cases that indicate differently. But it's been primarily to abduct people, and and I've had, I've had fairly complex hybrid activity here, but still surrounding the abduction of a person, taking a person from her car, having having them, having her follow them, taking them to an abandoned base outside of a military base, for example, outside Washington D.C. Yes. And and and with another hybrid and and and taking a couple of people and and abducting them there and so forth, and and I've had these things, and I've had more complex events happen with hybrids as well, but but I have yet to have a case. Well, I've yet to have more than one case. Let's put it this way: of a person who is obviously living here and working here. But we should have, if there were, if there were the case, we we should have like many, many, many, many of these cases already, and and they're still relatively rare, rare enough so that I don't I don't run across them so much, although Budd might. But that's still that's still a rare event.
+Well, that that would happen if they're here on a fairly large scale, and I don't think that anybody would say that quite yet. The most of the time when I've seen hybrids in my own research, it's been as sort of as Budd has indicated a little bit, although he has other cases that indicate differently. But it's been primarily to abduct people, and and I've had, I've had fairly complex hybrid activity here, but still surrounding the abduction of a person, taking a person from her car, having having them, having her follow them, taking them to an abandoned base outside of a military base, for example, outside Washington D.C. Yes. And and and with another hybrid and and and taking a couple of people and and abducting them there and so forth, and and I've had these things, and I've had more complex events happen with hybrids as well, but but I have yet to have a case. Well, I've yet to have more than one case. Let's put it this way: of a person who is obviously living here and working here. But we should have, if there were, if there were the case, we should have like many, many, many, many of these cases already, and and they're still relatively rare, rare enough so that I don't I don't run across them so much, although Budd might. But that's still that's still a rare event.
 
 [02:22:55] Art Bell:  
 I wonder if there's any kind of difference or development in the medical community that's been observed, but not necessarily reported on, or anything like that.
 
 [02:23:06] David Jacobs:  
-Right, and that's an excellent question. And what you're dealing with here primarily is is doctors who see anomalies in patients that they have never seen before. If I had a nickel for every time I heard the phrase, you know, I've never seen like this before. It's the first time I've ever seen this. That an abductee that they told, and I was like, "Hey, I could have retired from Temple years ago." But the fact is, though, that they don't take it in context. All they know is they're looking at the strangest kind of scarring, for example, or a scar pattern that exists on both shoulders of a of a man in in a certain kind of circular pattern with dots forming a design on both sides of his shoulders.
+Right, and that's an excellent question. And what you're dealing with here primarily is is doctors who see anomalies in patients that they have never seen before. If I had a nickel for every time I heard the phrase, you know, I've never seen like this before. It's the first time I've ever seen this. That an abductee that they told, and I was like, "Hey, I could have retired from Temple years ago." But the fact is, though, that they don't take it in context. All they know is they're looking at the strangest kind of scarring, for example, or a scar pattern that exists on both shoulders of a of a man in a certain kind of circular pattern with dots forming a design on both sides of his shoulders.
 
 [02:23:53] Art Bell:  
 But trained trained trained very carefully to think in a certain way, they would dismiss any oddity of the pattern. They wouldn't be concerned with that. They'd be concerned with patching it up. I mean,
@@ -1345,7 +1345,7 @@ And the numbers were slightly different, but it still showed that there was one 
 Do you remember? Do you remember the percentage?
 
 [02:27:18] David Jacobs:  
-Well, Budd and I, we we did not ask the question, "Have you ever been abducted?" Because that question people will say no to automatically. Because what they've done is they've taken odd things that have happened in their lives and they've slotted them into seeing religious figures or traveling on the astral plane.
+Well, Budd and I, we did not ask the question, "Have you ever been abducted?" Because that question people will say no to automatically. Because what they've done is they've taken odd things that have happened in their lives and they've slotted them into seeing religious figures or traveling on the astral plane.
 
 [02:27:35] Art Bell:  
 Oh yes, yes, yes, sure.
@@ -1453,7 +1453,7 @@ No.
 Have you ever considered going to somebody like Dr. Jacobs and being regressed with hypnosis to really find out. Do you want to know what happened to you?
 
 [02:34:33] Caller 1 (Peggy):  
-Yeah, I have thought about that, but I'm not anywhere near a place where I can do that. You know, and it's you know one of the things in my mind. But I do have a memory of something that happened. I'm sure it was aboard an alien craft. In this particular instance, I woke up in in a place that looked like my bedroom. Apparently, they had tried to recreate my bedroom in my apartment.
+Yeah, I have thought about that, but I'm not anywhere near a place where I can do that. You know, and it's you know one of the things in my mind. But I do have a memory of something that happened. I'm sure it was aboard an alien craft. In this particular instance, I woke up in a place that looked like my bedroom. Apparently, they had tried to recreate my bedroom in my apartment.
 
 [02:35:01] Art Bell:  
 And how did you know it wasn't your bedroom?
@@ -1597,7 +1597,7 @@ Yes, and supposedly a lot of the debris from the Roswell incident was taken to C
 That may well be. How does this fit fit in with a possible abduction of yourself?
 
 [02:39:14] Caller 2 (Mary):  
-In in Fort Worth, Texas. Well, it's it started with my mother. And she said that little people came down the hallway and came into her bedroom.
+In Fort Worth, Texas. Well, it's it started with my mother. And she said that little people came down the hallway and came into her bedroom.
 
 [02:39:29] Art Bell:  
 She told you this.
@@ -1609,7 +1609,7 @@ Yes.
 Mm hmm.
 
 [02:39:33] Caller 2 (Mary):  
-And and so what we did was we we took the dogs that we kept in the garage and started putting them in the house when Dad was gone on flights.
+And and so what we did was we took the dogs that we kept in the garage and started putting them in the house when Dad was gone on flights.
 
 [02:39:44] Art Bell:  
 Mm then your abduction-you were abducted,
@@ -1651,7 +1651,7 @@ Well, it's like I've programmed. I've been programmed that if I share it, that t
 But but but you did say there's a lot, or I guess I read between the lines. Obviously, there was a lot you didn't want to talk about, or couldn't talk about still.
 
 [02:41:06] Caller 2 (Mary):  
-Well, I come from a very political family in in Texas.
+Well, I come from a very political family in Texas.
 
 [02:41:11] Art Bell:  
 Yeah.
@@ -1801,7 +1801,7 @@ And we we go to scripture. we
 Got to go to scripture. We clearly understand that you do. That's
 
 [02:47:19] Caller 2 (Mary):  
-That's, and we look we look for what the saints in the past have have brought forth on on how to deal with certain situations. And one of the ways that you do is you come to the tradition is is to do a lot of research on this.
+That's, and we look we look for what the saints in the past have have brought forth on how to deal with certain situations. And one of the ways that you do is you come to the tradition is is to do a lot of research on this.
 
 [02:47:35] Art Bell:  
 So in the end, though, it's just

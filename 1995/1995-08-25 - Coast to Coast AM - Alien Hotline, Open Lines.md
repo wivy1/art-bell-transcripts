@@ -2268,7 +2268,7 @@ I think it shows you why human beings are sick. First of all, to me, and it's
 Well. Do you honestly consider that to be an abnormal reaction on her part?
 
 [01:42:46] Caller 26 (Charlie Liberal):  
-No, that's what the problem is. It's not abnormal. It's part of human nature to to seek revenge. It's part. Actually, it has something to do with a part of our brain called the R X, the part that the center of aggression. But certainly, if wrong, if it's wrong to torture someone, certainly it would be wrong to torture someone in any light, wouldn't it?
+No, that's what the problem is. It's not abnormal. It's part of human nature to seek revenge. It's part. Actually, it has something to do with a part of our brain called the R X, the part that the center of aggression. But certainly, if wrong, if it's wrong to torture someone, certainly it would be wrong to torture someone in any light, wouldn't it?
 
 [01:43:08] Art Bell:  
 Yes, I think so, Charlie. I actually agree with that. But, but on the other hand, I, I understand. What about that part of the brain that deals with justice? Huh?
@@ -3303,7 +3303,7 @@ The light itself was like a blue-white light, like a flash cube going off. But e
 Wow!
 
 [02:29:10] Caller 38 (Ron):  
-And the tail and the meteor itself, to, to me, where I was viewing it from, it was purely- you could see a red fireball. I didn't see any green or blue to it at all.
+And the tail and the meteor itself, to me, where I was viewing it from, it was purely- you could see a red fireball. I didn't see any green or blue to it at all.
 
 [02:29:29] Art Bell:  
 I wonder how much- how, what size object it, it takes to produce something that spectacular.

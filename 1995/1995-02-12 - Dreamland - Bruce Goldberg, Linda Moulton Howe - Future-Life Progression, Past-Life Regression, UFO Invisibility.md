@@ -321,7 +321,7 @@ Now the question is, again, did he tell his wife about the thing? As a matter of
 I'm sure.
 
 [00:34:35] Bruce Goldberg:  
-She she just despises so. She just rejected everything. So it wasn't a great conversation that he had with her. But at the same time, on the principle here is that believe me, I don't wish anybody's death. But remember, everybody chooses their own death. His wife literally chose to have that happen. She he was she was informed about the situation and just ignored him. And as it turned out, his progression was extraordinarily accurate. And and that's what happened. She's no longer in this on the earth plane on this frequency anyway. But what is on earth? You see,
+She she just despises so. She just rejected everything. So it wasn't a great conversation that he had with her. But at the same time, on the principle here is that believe me, I don't wish anybody's death. But remember, everybody chooses their own death. His wife literally chose to have that happen. She he was she was informed about the situation and just ignored him. And as it turned out, his progression was extraordinarily accurate. And that's what happened. She's no longer in this on the earth plane on this frequency anyway. But what is on earth? You see,
 
 [00:35:02] Art Bell:  
 I understand. What would the implications be of having changed that? Do you think if he'd have said, oh well, of course I don't want my wife to die. Absolutely not. Allowed her to go out on any of those nights and had changed it.

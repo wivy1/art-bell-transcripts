@@ -95,7 +95,7 @@ You don't think that's what did it to you, do you?
 No, I doubt that. I, I think it's My brother, I think he turned me all bad because my brother he's younger than me. But one time he just made me so mad and so angry that I literally shouted out and screamed so loud to where the whole neighbor could hear could hear me.
 
 [00:11:16] Art Bell:  
-Well, I I have no idea. Well, I guess you should see an exorcist, Joseph. If you really think you may be possessed, that's not a good thing. You'd want to.
+Well, I have no idea. Well, I guess you should see an exorcist, Joseph. If you really think you may be possessed, that's not a good thing. You'd want to.
 
 [00:11:27] Caller 1 (Joseph):  
 Yeah.
@@ -200,7 +200,7 @@ All right. This all and and I did speak to some people about this, but listening
 Dark energy, yes.
 
 [00:16:31] Caller 2 (Russ):  
-Okay, dark energy. But I did know, and and I did know about, you know, the energy that exists around us. But I had no one to talk to about it. I I wish I could speak to Professor Kaku. But anyhow, let me explain a couple of things. Our our gravity. I hear on your show that they're talking about the universe expanding, and this is how it happens. The matter that's in space. All right, take for example a couple of things that we do know.
+Okay, dark energy. But I did know, and and I did know about, you know, the energy that exists around us. But I had no one to talk to about it. I wish I could speak to Professor Kaku. But anyhow, let me explain a couple of things. Our our gravity. I hear on your show that they're talking about the universe expanding, and this is how it happens. The matter that's in space. All right, take for example a couple of things that we do know.
 
 [00:17:08] Art Bell:  
 We have very little time here. Okay,
@@ -521,7 +521,7 @@ Because even the cat, huh? Well, I mean, they finally get fed up. It's like, hey
 But she always sleeps on my feet.
 
 [00:31:47] Art Bell:  
-I see. Well, one of these times you're liable to propel her to the ceiling. All right. Well, listen, I really don't know what to tell you, and I I don't know how to be of help to you. except I don't know, maybe you should wear gloves at night or something.
+I see. Well, one of these times you're liable to propel her to the ceiling. All right. Well, listen, I really don't know what to tell you, and I don't know how to be of help to you. except I don't know, maybe you should wear gloves at night or something.
 
 [00:32:02] Caller 7:  
 Well, boxing gloves.
@@ -581,7 +581,7 @@ All right, Max.
 Okay. You know, I was just going to say that the show's been great. You know, I was listening to the callers. The one that was just calling that would actually be a great show to have somebody that does dream interpretation on.
 
 [00:33:19] Art Bell:  
-Well, you know, it would. I I have some reservations about the dream interpretation business, if it is one. I have some reservations about it. I I don't know if anybody can really interpret your dreams. I I know they say most times they mean opposite of what you think they mean and stuff like that. But I still don't know if that means I understand really what your dream was about, but yeah, well, I've done it. We'll do it again.
+Well, you know, it would. I have some reservations about the dream interpretation business, if it is one. I have some reservations about it. I don't know if anybody can really interpret your dreams. I know they say most times they mean opposite of what you think they mean and stuff like that. But I still don't know if that means I understand really what your dream was about, but yeah, well, I've done it. We'll do it again.
 
 [00:33:48] Caller 8 (Max):  
 Like another thing, I was going to say, you know, I was the last person probably to ever access your website last year.
@@ -776,7 +776,7 @@ Hello. Hello. Yes. Hi. I had this is something completely different. this is mor
 Very quickly. Okay,
 
 [00:39:09] Caller 11:  
-I I always have this feeling like when I'm taking a shower, like there's this my closets in my house, and like whenever anything's dark, I have to leave a TV on or a light in my house at all times.
+I always have this feeling like when I'm taking a shower, like there's this my closets in my house, and like whenever anything's dark, I have to leave a TV on or a light in my house at all times.
 
 [00:39:25] Art Bell:  
 Everybody knows monsters are in closets.
@@ -1115,7 +1115,7 @@ That was really in June. Some things started changing.
 June of 2001, by the way.
 
 [01:01:25] Art Bell:  
-All right, that's a good place to hold it right there. You two. Okay, I I get it. You see, see folks, where we're headed here is is down the Princeton Road. We're talking about, as reflected in the web and collected by the bots that these gentlemen send out on the web, lots and lots of information from, I guess, the mass consciousness, because that's what it's all about-emotions, right?
+All right, that's a good place to hold it right there. You two. Okay, I get it. You see, see folks, where we're headed here is is down the Princeton Road. We're talking about, as reflected in the web and collected by the bots that these gentlemen send out on the web, lots and lots of information from, I guess, the mass consciousness, because that's what it's all about-emotions, right?
 
 [01:02:36] Graeme Edge (recording):  
 Scent of the sand or the strength of an oak roots deep in the ground. The wonder of flowers to be covered and then to burst up through tarmac to the sun again, or to fly to the sun without burning a wing. To lie in a meadow and hear the grass sing. Have all these things in our memories, or and they use them to help us
@@ -1319,7 +1319,7 @@ That was the goal.
 So, have either one of you become rich in the market using predictions made with that software yet?
 
 [01:21:41] George Ure:  
-Only because in my own case, I I bought gold like crazy at two sixty.
+Only because in my own case, I bought gold like crazy at two sixty.
 
 [01:21:46] Art Bell:  
 Oh,
@@ -1370,7 +1370,7 @@ On the other hand, I just sent you a an email, so you can actually see the times
 Oh,
 
 [01:27:08] George Ure:  
-And and I I forwarded to you a timestamp copy of of which which was sent back to me at my request by some friends in the military, and I forwarded that to you. Please don't use their name or or which unit and and so forth. But it documents that we forecast what seemed like well appears to have been the northeast power outage 45 days before it took place. The timestamp that you have is July two at 1:50 p.m.
+And and I forwarded to you a timestamp copy of of which which was sent back to me at my request by some friends in the military, and I forwarded that to you. Please don't use their name or or which unit and and so forth. But it documents that we forecast what seemed like well appears to have been the northeast power outage 45 days before it took place. The timestamp that you have is July two at 1:50 p.m.
 
 [01:27:41] Art Bell:  
 What did you at that time say was going to happen. You looked at all the information and concluded that there was going to be a power outage.
@@ -1745,7 +1745,7 @@ I'm sure it is
 Noting the changes.
 
 [01:49:24] Art Bell:  
-Yeah, I'm sure it is. But you're doing so in a already far more disciplined manner. so as you refine this, I I really do see it taking over the job of a psychic.
+Yeah, I'm sure it is. But you're doing so in a already far more disciplined manner. so as you refine this, I really do see it taking over the job of a psychic.
 
 [01:49:36] George Ure:  
 There is a problem with it, Art, and the problem with it is that by their nature, web bots only pick up, unfortunately, large scale negative emotions so far.

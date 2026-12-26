@@ -211,7 +211,7 @@ Like Madman Markham, yes.
 And they were using energy forces to do it.
 
 [00:21:13] Art Bell:  
-They were using magnetic fields, extremely strong magnetic and rotating RF fields, to to affect this, yes. And
+They were using magnetic fields, extremely strong magnetic and rotating RF fields, to affect this, yes. And
 
 [00:21:25] Caller 2:  
 And the last question is like, what was the end result, supposedly?
@@ -621,7 +621,7 @@ Corrected him. I said he is not a doctor. Richard Hoagland indeed is not a docto
 Well, yeah, I can understand that, but
 
 [00:33:19] Art Bell:  
-Well, where do you see rudeness in in that?
+Well, where do you see rudeness in that?
 
 [00:33:22] Caller 8:  
 Well, I don't think there was a case for putting the guy down.
@@ -1476,7 +1476,7 @@ Anyway, I just thought I'd mention since people are in a in an election coming u
 And so you blame yourself then. That's right. Well, I guess under those circumstances, there would be nobody else you could blame.
 
 [01:06:55] Caller 21 (Al):  
-That's right. Another comment I'd like to make: I, I just might be crazy enough to, to reserve myself the penthouse suite on your up and coming trip, Art.
+That's right. Another comment I'd like to make: I, I just might be crazy enough to reserve myself the penthouse suite on your up and coming trip, Art.
 
 [01:07:08] Art Bell:  
 Oh, you would be crazy. I would love to be in that penthouse. Have you seen pictures of the penthouse on that ship?
@@ -3258,7 +3258,7 @@ Well, my cat spot kisses me all the time, and you know you tell people about tha
 Well, these are people who don't matter.
 
 [02:20:10] Caller 46 (Roberta):  
-That that's true. A few weeks ago, I sent you a letter about a UFO sighting at our local high school here. I don't know if you had occasion to to get it yet or not.
+That that's true. A few weeks ago, I sent you a letter about a UFO sighting at our local high school here. I don't know if you had occasion to get it yet or not.
 
 [02:20:24] Art Bell:  
 I think I do recall it at a local high school. Yes, I do recall it.
@@ -3306,7 +3306,7 @@ Absolutely. That's the thing I'm hoping for. That at least if Clinton is reelect
 Realist, and I do believe he is going to be reelected. I'm not here to be a cheerleader. I'm reading the tea leaves the way I think they're dropping, and so I my feeling now is to concentrate on keeping the checks and the balances in place.
 
 [02:22:17] Caller 46 (Roberta):  
-Absolutely. I would be interested in in people you know commenting if they have heard anything about these particular treaties. I've been trying to you know get more information on them myself, but when you delve into them and find out what they really say, you know they're going to take the sovereignty of the United States completely away.
+Absolutely. I would be interested in people you know commenting if they have heard anything about these particular treaties. I've been trying to you know get more information on them myself, but when you delve into them and find out what they really say, you know they're going to take the sovereignty of the United States completely away.
 
 [02:22:44] Art Bell:  
 All right. Well, let's see what we can find out from the audience. All right.

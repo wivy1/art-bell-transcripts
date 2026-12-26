@@ -1114,7 +1114,7 @@ Big time, sir.
 So how is it that he does it a second time?
 
 [01:18:27] Caller 11 (Tom):  
-There we go with a documented point. I mean, we got video and cameras everywhere. It'd be amazing to to really sit back and look at the video and see when he actually appeared. I mean, it's got to be a bump right then and there.
+There we go with a documented point. I mean, we got video and cameras everywhere. It'd be amazing to really sit back and look at the video and see when he actually appeared. I mean, it's got to be a bump right then and there.
 
 [01:18:41] Art Bell:  
 That's incredible. That's incredible. That's right. I had forgotten entirely about that story, and I sort of laughed it off at the time. But he said that that he was he could make himself invisible.
@@ -1452,7 +1452,7 @@ My phone was missing, and my alarm clock was missing, and I was so scared.
 In other words, all the things, all the modern things were gone,
 
 [01:40:34] Caller 20 (Lisa):  
-And she had slipped back into time, and she didn't know how to get out of that that little loop she was in, and so she just got back under the covers and cried herself back to sleep, and and then she woke up a couple of times, still heard it, and then the third time she woke up, the noises were the ambient noise was different, and so she right away reached up and the phone was there, and she grabbed it and she called me. Now this happened one other time with her. Oh, that's incredible! And so I said, "You've got to get out of the old house. You're slipping back into that timeline, and you mustn't do that. You've got to get into a new house where there are there's nothing there, no doors to open." And she knew about the doors and that because we had talked about there's an elderly Indian friend of ours, relative that is keeper of some doors up here in this area, and has had to shut a few because every once in a while some people fooling around with mirrors and stuff they open a door, and then these other dimensional things can come out and they mess with the other elementals that are supposed to be where they are like the little people and that so he has to get them back and shut the door so she knew about stuff like that and she did move and didn't have the problem again and and so
+And she had slipped back into time, and she didn't know how to get out of that that little loop she was in, and so she just got back under the covers and cried herself back to sleep, and then she woke up a couple of times, still heard it, and then the third time she woke up, the noises were the ambient noise was different, and so she right away reached up and the phone was there, and she grabbed it and she called me. Now this happened one other time with her. Oh, that's incredible! And so I said, "You've got to get out of the old house. You're slipping back into that timeline, and you mustn't do that. You've got to get into a new house where there are there's nothing there, no doors to open." And she knew about the doors and that because we had talked about there's an elderly Indian friend of ours, relative that is keeper of some doors up here in this area, and has had to shut a few because every once in a while some people fooling around with mirrors and stuff they open a door, and then these other dimensional things can come out and they mess with the other elementals that are supposed to be where they are like the little people and that so he has to get them back and shut the door so she knew about stuff like that and she did move and didn't have the problem again and and so
 
 [01:41:51] Art Bell:  
 So I suppose somebody of that level a medicine man probably has a lot of disdain for people who toy around with this kind of thing
@@ -1518,7 +1518,7 @@ Well, I tried desperately to call in that night. I listened to you every night. 
 Are you telling me you've done this, or you know somebody who does?
 
 [01:44:22] Caller 21:  
-I I do. I don't do it on purpose. It just seems to happen. It's like a real. I get real dizzy and and everything's real hazy.
+I I do. I don't do it on purpose. It just seems to happen. It's like a real. I get real dizzy and everything's real hazy.
 
 [01:44:35] Art Bell:  
 And you can stop.
@@ -2145,7 +2145,7 @@ We can see each other change, as we said, across from each other, about three fo
 Boy, is that odd.
 
 [02:19:32] Caller 26:  
-Watch the faces change. So I'm not so sure about the mirror being the key to to going into the infinite reality.
+Watch the faces change. So I'm not so sure about the mirror being the key to going into the infinite reality.
 
 [02:19:41] Art Bell:  
 Well, I hate to use this analogy because people will jump all over it, but maybe it's like the Ouija board. In other words, the Ouija board is not in it of itself any special magic key to communication with the other side. However, the intent that you place behind what you're doing when you play with Ouija board may be.
@@ -2955,7 +2955,7 @@ Just under a mile and a half, right?
 A mile and a half down, and you located this craft, which was a triangular in shape, and you were seeing the back portion of it.
 
 [03:01:50] Caller 31 (Mark):  
-Right at this at this point, we we'd come over almost what you I would best describe as broadside to to the craft. The nose, what I would determine is the nose end was submerged in mud.
+Right at this at this point, we we'd come over almost what you I would best describe as broadside to the craft. The nose, what I would determine is the nose end was submerged in mud.
 
 [03:02:07] Art Bell:  
 And what were you? What was your ship? What were you in?
@@ -2979,7 +2979,7 @@ We have a we have a lot of visitation and traffic, and on this protector dive, w
 Right.
 
 [03:02:49] Caller 31 (Mark):  
-If it was something we were going to rig to recover, or you know, we'd have to get authorization to to destroy. Essentially, if it was something that was too hot to recover.
+If it was something we were going to rig to recover, or you know, we'd have to get authorization to destroy. Essentially, if it was something that was too hot to recover.
 
 [03:02:59] Art Bell:  
 Yes.
@@ -3123,7 +3123,7 @@ That? Well, I know firsthand of that because what we were instructed to do again
 Right.
 
 [03:13:50] Caller 31 (Mark):  
-And the best we could do was go on size and approximate it to to the closest known aircraft, which which basically this thing was close to our own F-14. If you want to get a physical dimension of what this thing size wise. So what we rigged it for was enough lift to get that weight. We had thrusted away a lot of the silt mud from the from the vehicle still had a section, probably about eight foot, that was trapped or under a depth. It was more of an angle to it. So when we rigged it to bring it up rear first, use the best language I can. We were going to try to lift the rear end up and bring this thing up on an angle and try to keep everything intact and go.
+And the best we could do was go on size and approximate it to the closest known aircraft, which which basically this thing was close to our own F-14. If you want to get a physical dimension of what this thing size wise. So what we rigged it for was enough lift to get that weight. We had thrusted away a lot of the silt mud from the from the vehicle still had a section, probably about eight foot, that was trapped or under a depth. It was more of an angle to it. So when we rigged it to bring it up rear first, use the best language I can. We were going to try to lift the rear end up and bring this thing up on an angle and try to keep everything intact and go.
 
 [03:14:38] Art Bell:  
 Yes, sir.
@@ -3159,7 +3159,7 @@ Our whole our whole mission, the whole we did things, brought up aircraft that d
 When you got this vehicle up, was it obvious in any way? I mean, was it was it obvious that it was not of this earth, or at least nothing that you all you you had wonderful records of everything that was, or at least known of at that time,
 
 [03:16:32] Caller 31 (Mark):  
-Right? There, there would be nothing cataloged as of ninety one. That I would say as of ninety one, and still as of two thousand and one. Being familiar with current aircraft, that that it is even vaguely familiar with. There's not a cockpit to the to the vessel. It was a solid metallic form. When that part was removed from below the mud itself, and finally got to to see, we trailed it as it you know as it ascended. We trailed up to follow the vessel, make sure we didn't lose any equipment in route, and have to do another recovery of the vessel because that happens on occasion. We will lose it,
+Right? There, there would be nothing cataloged as of ninety one. That I would say as of ninety one, and still as of two thousand and one. Being familiar with current aircraft, that that it is even vaguely familiar with. There's not a cockpit to the to the vessel. It was a solid metallic form. When that part was removed from below the mud itself, and finally got to see, we trailed it as it you know as it ascended. We trailed up to follow the vessel, make sure we didn't lose any equipment in route, and have to do another recovery of the vessel because that happens on occasion. We will lose it,
 
 [03:17:11] Art Bell:  
 Sure,

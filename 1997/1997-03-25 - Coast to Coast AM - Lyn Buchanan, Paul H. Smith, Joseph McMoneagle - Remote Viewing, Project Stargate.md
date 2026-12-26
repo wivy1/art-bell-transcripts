@@ -29,13 +29,13 @@ Generally not violated. All three of you have gone from the military Stargate pr
 This is Lyn. Let me answer that. When I was in the service working there as database manager, the Ingo Swann technique is largely intuitive, and in several spots it's not at all logical. And as a result, I've seen many, many times when people will improve on it, and watching the database each time, I've seen the results go down. I have kept as strictly as possible to the Ingo Swann technology. Now I've added a few things that take the information. and and expound upon it. But as far as the, excuse me, as far as the basic technology itself, I wouldn't change it for the world.
 
 [00:11:29] Paul H. Smith:  
-This is Paul. It might be useful to to clarify something here. We're actually dealing with a couple of different approaches to remote viewing. Joe uses one approach. Lyn and I use another. We learned ours essentially from Ingo Swann. It's called controlled remote viewing. It used to be called coordinate remote viewing. Joe uses another technique, which I don't know what he calls it. We tended to call it back in the unit ERV or extended remote viewing. The goal of both approaches is to essentially control the process. In fact, I I call it essentially remote viewing, in a very kind of flip way. Saying is is disciplined clairvoyance in a way. You have a set of protocols, as as Joe has expressed, which help exclude mental noise, help direct or focus your attention, so that you you have a far better chance than you would otherwise of getting specific information that is related to the target you're trying to address.
+This is Paul. It might be useful to clarify something here. We're actually dealing with a couple of different approaches to remote viewing. Joe uses one approach. Lyn and I use another. We learned ours essentially from Ingo Swann. It's called controlled remote viewing. It used to be called coordinate remote viewing. Joe uses another technique, which I don't know what he calls it. We tended to call it back in the unit ERV or extended remote viewing. The goal of both approaches is to essentially control the process. In fact, I call it essentially remote viewing, in a very kind of flip way. Saying is is disciplined clairvoyance in a way. You have a set of protocols, as as Joe has expressed, which help exclude mental noise, help direct or focus your attention, so that you you have a far better chance than you would otherwise of getting specific information that is related to the target you're trying to address.
 
 [00:12:37] Art Bell:  
 All right, I take it in Stargate, all the targets were of a military or national security nature.
 
 [00:12:45] Lyn Buchanan:  
-All of the real. This is Lyn. All of the real world targets and the tasked targets were. Now we also had practice targets that we used just to keep up proficiency and to to try out new things and make sure that we didn't get rusty.
+All of the real. This is Lyn. All of the real world targets and the tasked targets were. Now we also had practice targets that we used just to keep up proficiency and to try out new things and make sure that we didn't get rusty.
 
 [00:13:07] Art Bell:  
 Okay, kind of kind of like the military out flying out following seven twenty sevens or seven forty sevens over the Atlantic.
@@ -50,7 +50,7 @@ So practice. All right.
 Sure. Just
 
 [00:13:34] Joseph McMoneagle:  
-Practice. One of the things. This is Joe. I I wanted to add something, so that there's no confusion in the listener's mind. When we were discussing, or when Paul and Lyn and I were explaining what it is we do, ERV, CRV, or whatever whatever you want to call it. Those are the methodologies that each one of us uses to process the information, which may may be different. The thing I want to underscore is the fact that for any of those methodologies to be considered valid for remote viewing, they have to be done within the specified protocol, which is is different from the methodologies that are used.
+Practice. One of the things. This is Joe. I wanted to add something, so that there's no confusion in the listener's mind. When we were discussing, or when Paul and Lyn and I were explaining what it is we do, ERV, CRV, or whatever whatever you want to call it. Those are the methodologies that each one of us uses to process the information, which may may be different. The thing I want to underscore is the fact that for any of those methodologies to be considered valid for remote viewing, they have to be done within the specified protocol, which is is different from the methodologies that are used.
 
 [00:14:12] Paul H. Smith:  
 Right. In fact, this is Paul again. You almost might make the analogy with different email programs. You can use Eudora, you can use Pegasus to download your email. They're just different ways of organizing the data, so to speak. But the email is the same, no matter you know the content is the same, no matter which particular program you use to sort it out with.
@@ -86,7 +86,7 @@ Maybe I can add something here that will clarify. This is Joe. One of the things
 Would the three of you agree that it is the end of secrets as we have known them?
 
 [00:17:34] Paul H. Smith:  
-Paul, here, I I wouldn't say it quite so precisely. One of the factors. Let's let's go back to the mind reading thing. One of the things you have to recall is how confusing everyone's thoughts are. Anyway, I mean we can we can think about one thing while we end up doing something else altogether. If we were reading Saddam Hussein's mind, you know, again not literally like that, but if we were doing that, we might pick up in the morning when he's in a bad mood and he intends to invade Kuwait tomorrow. And then later on the afternoon, he's already changed his mind and decided to do it some other time. You know, so and so it's never never quite that precise.
+Paul, here, I wouldn't say it quite so precisely. One of the factors. Let's let's go back to the mind reading thing. One of the things you have to recall is how confusing everyone's thoughts are. Anyway, I mean we can we can think about one thing while we end up doing something else altogether. If we were reading Saddam Hussein's mind, you know, again not literally like that, but if we were doing that, we might pick up in the morning when he's in a bad mood and he intends to invade Kuwait tomorrow. And then later on the afternoon, he's already changed his mind and decided to do it some other time. You know, so and so it's never never quite that precise.
 
 [00:18:13] Art Bell:  
 Oh boy, that that would be it. Must be very difficult for the remote viewer when you're dealing with a human target, which would, as you point out, change its mind.
@@ -125,7 +125,7 @@ And and also when you when people ask for accuracy, they have noted many times t
 Oh well, if you if you compare your accuracy, let us say we take a white or a black piece of something and put it in an envelope, right? And compare your accuracy doing remote viewing compared to the average Joe's guess. How do you do?
 
 [00:20:28] Lyn Buchanan:  
-I I'm glad you ask it that way because I've been doing an extended experiment on this here lately with red and black cards.
+I'm glad you ask it that way because I've been doing an extended experiment on this here lately with red and black cards.
 
 [00:20:37] Art Bell:  
 Ah.
@@ -179,7 +179,7 @@ There was one instance in the database where he got 100% correct.
 So it can be done.
 
 [00:24:56] Joseph McMoneagle:  
-One one. This is Joe. I I'd like to say something about the accuracy. I I've been working for over 13 years with the cognitive sciences lab in California. That that's the original founders of the original research in remote viewing, and we we have collected statistics on dozens of remote viewers, what I would call world class remote viewers. Generally speaking, on an average, a very good remote viewer can be expected to make contact with a target site about 60 to 65% of the time, and out of the information they provide, the accuracy of the information will run anywhere from 35 to 88%. Now, there there are times when a good remote viewer will get 100% or near 100% quality remote viewing, but those are extremely rare. And when someone establishes their sort of history over a long period of time, say 10 to 19 years, that that's the kind of percentages you can expect.
+One one. This is Joe. I I'd like to say something about the accuracy. I've been working for over 13 years with the cognitive sciences lab in California. That that's the original founders of the original research in remote viewing, and we have collected statistics on dozens of remote viewers, what I would call world class remote viewers. Generally speaking, on an average, a very good remote viewer can be expected to make contact with a target site about 60 to 65% of the time, and out of the information they provide, the accuracy of the information will run anywhere from 35 to 88%. Now, there there are times when a good remote viewer will get 100% or near 100% quality remote viewing, but those are extremely rare. And when someone establishes their sort of history over a long period of time, say 10 to 19 years, that that's the kind of percentages you can expect.
 
 [00:25:59] Art Bell:  
 Are those percentages increased with a team?
@@ -191,7 +191,7 @@ No, from a research standpoint, everything that we have in the database that we'
 The eight won't be. All right. Our government, at least according to the Nightline program that ran, financed Stargate over 20 years with $20 million or something like that. At the end of which they more or less declared it to be a failure and stopped the program. So all three were in it. Was it a failure? This
 
 [00:26:52] Paul H. Smith:  
-Is Paul. No, it was far from being a failure. In fact, I back while I was still on active duty, I wrote a review of the CIA report on that, which I discussed many of the problems with that report. It, you know, it's hard to say for sure, but it almost looked like it was consciously intended to, to prove that the program was faulty, and yet they did not consider anywhere near all of the evidence available to to make that determination. From my own experience, and I think the other two will agree, while there were times when we fell flat on our faces, there, there were times when we were unbelievably successful as well. That kind of holds true of any of the various intelligence disciplines. None of them are 100%. None of them are even close to 100%. Sometimes they're very successful, and sometimes they're not. So I would I would say we were at least as successful as any of the other intelligence disciplines, and sometimes perhaps more so.
+Is Paul. No, it was far from being a failure. In fact, I back while I was still on active duty, I wrote a review of the CIA report on that, which I discussed many of the problems with that report. It, you know, it's hard to say for sure, but it almost looked like it was consciously intended to prove that the program was faulty, and yet they did not consider anywhere near all of the evidence available to make that determination. From my own experience, and I think the other two will agree, while there were times when we fell flat on our faces, there, there were times when we were unbelievably successful as well. That kind of holds true of any of the various intelligence disciplines. None of them are 100%. None of them are even close to 100%. Sometimes they're very successful, and sometimes they're not. So I would I would say we were at least as successful as any of the other intelligence disciplines, and sometimes perhaps more so.
 
 [00:27:55] Art Bell:  
 Well, if that's true, then the declaration that it was a failure was was an intentional piece of disinformation, or otherwise known as a lie.
@@ -203,13 +203,13 @@ Well, perhaps you could say it that way. You have to remember, there's a lot mor
 Yeah, most of the military people, for example, I was in the Air Force, and I can imagine what the attitude toward what you gentlemen did was, and I'm sure it was not fully positive in the ranks.
 
 [00:28:54] Joseph McMoneagle:  
-This is Joe. One of the a very very good example of that, since you brought up the military, there there are multi billion dollar programs which are dependent upon, in in essence, plans or constructs that may be very vulnerable to functioning that may be very targetable, and if if some performances develop that shows a vulnerability based on psychic applications, then that can be very very damaging to getting an approval for a multi-billion dollar plan. So that gives you an idea of sort of the politics that might become involved.
+This is Joe. One of the a very very good example of that, since you brought up the military, there there are multi billion dollar programs which are dependent upon, in essence, plans or constructs that may be very vulnerable to functioning that may be very targetable, and if if some performances develop that shows a vulnerability based on psychic applications, then that can be very very damaging to getting an approval for a multi-billion dollar plan. So that gives you an idea of sort of the politics that might become involved.
 
 [00:29:40] Art Bell:  
 Well, at least publicly. Now they suggested they stopped the remote viewing program altogether, and Stargate indeed has been disbanded. However, do all of you agree that the government is now doing absolutely no remote viewing work whatsoever? What do you believe?
 
 [00:30:02] Joseph McMoneagle:  
-This is Joe. I would agree with that. I have no knowledge whatsoever of anything that the government is now doing, either from a research or a collection standpoint, and and that's okay. I I happen to think that this belongs in the private sector or belongs in the in the in the public sector where many labs and many individuals can be participating in the research. Only I I would have to add that I think if any of that research is being done publicly, then it needs to be open to peer review and evaluation, criticism, discussion, that sort of
+This is Joe. I would agree with that. I have no knowledge whatsoever of anything that the government is now doing, either from a research or a collection standpoint, and and that's okay. I happen to think that this belongs in the private sector or belongs in the in the in the public sector where many labs and many individuals can be participating in the research. Only I I would have to add that I think if any of that research is being done publicly, then it needs to be open to peer review and evaluation, criticism, discussion, that sort of
 
 [00:30:39] Art Bell:  
 Thing. Can you, Joe, tell me whether the stock market's going to go up or down tomorrow?
@@ -221,7 +221,7 @@ With about the same percentage of accuracy that I discussed earlier, yes.
 My, my, my! I've got a fax here from a listener. Please ask these gentlemen to speak about the episode they experienced when they were still active within their military unit. The episode involved eight objects entering the U.S. airspace, followed by one more type of an open airship. This story is both amazing and amusing. Gone in Peoria, Illinois.
 
 [00:31:16] Lyn Buchanan:  
-This was called the the Great Christmas Attack. At one point, we got a someone called up to DIA, and had DIA call tasking to us. Ed Dames was the monitor on this, and one by one we remote viewed. Everyone was in on this except Ted, who is is very prone to lead the viewers, and we were we were sort of doing it just just to to you know show what can happen. The first viewer went in. We got all of this on tape, by the way. The first viewer went in and started giving just simple, you know, there are are live beings here. There are eight objects in in front of a an open aired vehicle and so forth. By the last viewer, by the time of the last viewer, which was me, I was describing runners instead of wheels and drawing a thing, you know, drawing the sleigh runners. I was describing bells jingling and that the pilot's uniform was red with white fuzzy trim. And when I went into the session and sat down, Ed told me that you know all the viewers supposed to get his numbers. He told me that we are experiencing an attack from over the North Pole with open aired helicopters, which are coming down over the northern Canadian border. And what we're trying to do here is to find out their exact location and exactly what their targets are, and so forth. And finally, at one point, I just said something about the pilot is speaking into his radio, saying " ho ho ho," and that's about the time. I think when I said that, everyone else who was in the monitor room where the TV monitor was laughed so loud that you could hear them through the walls, and that's about the time that Ed caught on to, to the to the Great Christmas Attack.
+This was called the the Great Christmas Attack. At one point, we got a someone called up to DIA, and had DIA call tasking to us. Ed Dames was the monitor on this, and one by one we remote viewed. Everyone was in on this except Ted, who is is very prone to lead the viewers, and we were we were sort of doing it just just to to you know show what can happen. The first viewer went in. We got all of this on tape, by the way. The first viewer went in and started giving just simple, you know, there are are live beings here. There are eight objects in front of a an open aired vehicle and so forth. By the last viewer, by the time of the last viewer, which was me, I was describing runners instead of wheels and drawing a thing, you know, drawing the sleigh runners. I was describing bells jingling and that the pilot's uniform was red with white fuzzy trim. And when I went into the session and sat down, Ed told me that you know all the viewers supposed to get his numbers. He told me that we are experiencing an attack from over the North Pole with open aired helicopters, which are coming down over the northern Canadian border. And what we're trying to do here is to find out their exact location and exactly what their targets are, and so forth. And finally, at one point, I just said something about the pilot is speaking into his radio, saying " ho ho ho," and that's about the time. I think when I said that, everyone else who was in the monitor room where the TV monitor was laughed so loud that you could hear them through the walls, and that's about the time that Ed caught on to, to the to the Great Christmas Attack.
 
 [00:33:59] Art Bell:  
 So all moments in Stargate were not serious, dire moments. You guys had some fun.
@@ -443,7 +443,7 @@ This is Joe. I'd like to comment on my comment. All an exact quote for what I sa
 All right.
 
 [00:51:05] Joseph McMoneagle:  
-The claim was made that by Ed Dames that that he was the only person who who was qualified to train or or teach other people remote view, and that he was the most accurate remote viewer in in the project, and the only one who was a responsible viewer. And my comment was that his primary job while he was with the unit was to to act as a monitor and interface with the viewer in terms of handling or setting up remote viewings, and that he was not a primary trainer. He may have trained in the sense that he ran practice sessions and that sort of thing, and that's okay. Everybody had specific jobs within the unit, and everyone performed as they were required. And I suspected he performed, you know, righteously and did the job very, very well.
+The claim was made that by Ed Dames that that he was the only person who who was qualified to train or or teach other people remote view, and that he was the most accurate remote viewer in the project, and the only one who was a responsible viewer. And my comment was that his primary job while he was with the unit was to act as a monitor and interface with the viewer in terms of handling or setting up remote viewings, and that he was not a primary trainer. He may have trained in the sense that he ran practice sessions and that sort of thing, and that's okay. Everybody had specific jobs within the unit, and everyone performed as they were required. And I suspected he performed, you know, righteously and did the job very, very well.
 
 [00:52:01] Art Bell:  
 Okay.
@@ -479,10 +479,10 @@ As it stands, he's basically a magician, a sleight of hand and sleight of mind. 
 So forth. Okay, but if yes, but if if the controls were set up independently from Mr. Randi, then he wouldn't participate. That's and so that's why he wouldn't come on the program.
 
 [00:55:35] Joseph McMoneagle:  
-Sure, right. This is Joe. I'd like to to say something about that. He doesn't accept the current scientific controls that have been verified, proven, and used across nine to eleven labs in the world, and so he's not hardly going to come on your show, Art, and and establish a valid or reasonable protocol and allow someone to attempt to do the remote viewing. So I have to support Ed in in in this because he really hasn't been proffered the opportunity to demonstrate under an appropriate protocol.
+Sure, right. This is Joe. I'd like to say something about that. He doesn't accept the current scientific controls that have been verified, proven, and used across nine to eleven labs in the world, and so he's not hardly going to come on your show, Art, and and establish a valid or reasonable protocol and allow someone to attempt to do the remote viewing. So I have to support Ed in this because he really hasn't been proffered the opportunity to demonstrate under an appropriate protocol.
 
 [00:56:11] Art Bell:  
-Well, basically, the Amazing Randi wrote back to me and said, "I won't come on your program because I can't be in the studio with you." Well, either is Ed Dames. He's on the phone. He said further, CNN has made yourself and myself an offer to do a weekly program. It is true. CNN has approached me and has approached Randi to do a kind of point-counterpoint program, and I feel it would it would water down that program, and so I don't want to come on your show. All reasons that I considered unreasonable in terms of trying to set something up to to really meet this challenge.
+Well, basically, the Amazing Randi wrote back to me and said, "I won't come on your program because I can't be in the studio with you." Well, either is Ed Dames. He's on the phone. He said further, CNN has made yourself and myself an offer to do a weekly program. It is true. CNN has approached me and has approached Randi to do a kind of point-counterpoint program, and I feel it would it would water down that program, and so I don't want to come on your show. All reasons that I considered unreasonable in terms of trying to set something up to really meet this challenge.
 
 [00:56:45] Joseph McMoneagle:  
 I agree. Where this is Joe, where where he essentially wants to hold all the marbles and make all the rules. That's in itself a invalidation of a truly scientific test. These things have to be open for discussion and bantering argument, and they are so within normal science. So he's actually violating the very rules that he says he has established.
@@ -569,16 +569,16 @@ Wow, it's very significant. So, you established that there was such a person. Wo
 Oh yes.
 
 [01:11:43] Joseph McMoneagle:  
-I this is Joe. I I would support what Lyn just said. I I have had the experience of, if you could call Jesus a target. Yeah. I have had the experience of doing some information in that regard, and likewise, I have also had the experience with the other great prophets as well, Muhammad, Buddha, some of the other great religious leaders, and there's a great deal of similarity in most of them, and a great deal of similarity in the original, the original constructs that they delivered. I do find that over history, however, my information has shown that mankind has altered considerably some of those messages.
+I this is Joe. I would support what Lyn just said. I I have had the experience of, if you could call Jesus a target. Yeah. I have had the experience of doing some information in that regard, and likewise, I have also had the experience with the other great prophets as well, Muhammad, Buddha, some of the other great religious leaders, and there's a great deal of similarity in most of them, and a great deal of similarity in the original, the original constructs that they delivered. I do find that over history, however, my information has shown that mankind has altered considerably some of those messages.
 
 [01:12:32] Art Bell:  
 Do you see all of the ones that you mentioned as being from the same creative source?
 
 [01:12:38] Joseph McMoneagle:  
-Absolutely. This is Joe. I I would say absolutely. There, if you could refer to refer to this being as being as an energy. You would have to say it all comes from the same source, the same as man comes from the same source.
+Absolutely. This is Joe. I would say absolutely. There, if you could refer to refer to this being as being as an energy. You would have to say it all comes from the same source, the same as man comes from the same source.
 
 [01:12:54] Lyn Buchanan:  
-This is Lyn. People quite often ask me if, in in doing the remote viewing, I have changed my, you know, have become disenchanted with religion. And my answer is always no. If anything, I have become more religious and more dedicated to the spiritual side. My views have changed against the church, about the church.
+This is Lyn. People quite often ask me if, in doing the remote viewing, I have changed my, you know, have become disenchanted with religion. And my answer is always no. If anything, I have become more religious and more dedicated to the spiritual side. My views have changed against the church, about the church.
 
 [01:13:23] Art Bell:  
 I understand.
@@ -596,7 +596,7 @@ Absolutely. This this is Joe. I would have to underscore what Lyn said and agree
 Paul,
 
 [01:13:38] Paul H. Smith:  
-Yeah, I I'm actually a Mormon, and some people ask, well, has this affected your beliefs, you know, negatively? And in fact, it's done just the opposite. It's strengthened my beliefs and a lot of the principles that I've learned growing up, and it's amazing how it all dovetails with things that you've learned and or always knew somehow,
+Yeah, I'm actually a Mormon, and some people ask, well, has this affected your beliefs, you know, negatively? And in fact, it's done just the opposite. It's strengthened my beliefs and a lot of the principles that I've learned growing up, and it's amazing how it all dovetails with things that you've learned and or always knew somehow,
 
 [01:14:05] Art Bell:  
 You know. It's eerie listening to the three of you agree like this. All right,
@@ -659,7 +659,7 @@ Actually, there was a science. This is Paul again. A science fiction novel writt
 That's what I thought. All right.
 
 [01:16:34] Joseph McMoneagle:  
-This is Joe. Can I just throw in a comment? I I don't want you know people read detail out of this, and a lot of misconceptions grow from it. I I was a member of the project until its termination in November. Albeit, I was working on the science and research side of it.
+This is Joe. Can I just throw in a comment? I don't want you know people read detail out of this, and a lot of misconceptions grow from it. I I was a member of the project until its termination in November. Albeit, I was working on the science and research side of it.
 
 [01:16:54] Art Bell:  
 Were you surprised at its termination?
@@ -695,13 +695,13 @@ Okay, Lyn, you say there are. Anybody else?
 Well, this is Paul. I, I am convinced there are myself, and based on remote viewing. To the degree, extent, what their involvement is with the human race, I'm not even going to venture opinions on that. I think there are too many opinions already as far as all that's concerned. But I am convinced that there are what we would call aliens, and that what we call extraterrestrial conveyances, you know, UFOs, so to speak.
 
 [01:19:53] Joseph McMoneagle:  
-This is Joe. In in my response, I'm going to be probably a little bit more specific. All right. I one of the problems I have is the definition for alien, and there's a lot of constructs that immediately jump to mind when someone brings that subject up. I believe, based on my remote viewing and my experiences, that that UFOs are real. Let me say that up front. I have not seen any evidence that there are aliens associated with UFO phenomena. I've not seen direct proof of that. However, within the context of aliens, I would have to say that also based on my experiences, I believe that there are entities that people would perhaps call alien, but that doesn't guarantee that they're extraterrestrial. They could be essentially time travelers, extra-dimensional projections. They could be almost anything. Sure. And I don't think we possess sufficient proof to say one way or the other yet what they might be. Good answer, Joe.
+This is Joe. In my response, I'm going to be probably a little bit more specific. All right. I one of the problems I have is the definition for alien, and there's a lot of constructs that immediately jump to mind when someone brings that subject up. I believe, based on my remote viewing and my experiences, that that UFOs are real. Let me say that up front. I have not seen any evidence that there are aliens associated with UFO phenomena. I've not seen direct proof of that. However, within the context of aliens, I would have to say that also based on my experiences, I believe that there are entities that people would perhaps call alien, but that doesn't guarantee that they're extraterrestrial. They could be essentially time travelers, extra-dimensional projections. They could be almost anything. Sure. And I don't think we possess sufficient proof to say one way or the other yet what they might be. Good answer, Joe.
 
 [01:20:55] Art Bell:  
 Yes. Very. However, all of you agree there is certainly something out there other than us.
 
 [01:21:02] Joseph McMoneagle:  
-Well, this is Joe again. this isn't a new issue. Art. This is. This has been around for 2,000 years that we know of, and it will continue to be around because those are simply experiences that that people are having. And while we may not be able to say specific, very much specifically about it, other than they are experiences, doesn't mean that it should not be properly investigated or looked at. What happens, unfortunately, is that a lot of the data is is mixed with disinformation, or it's collected improperly or poorly, and and we wind up with some very interesting concepts about it, but we we don't get any closer to the truth.
+Well, this is Joe again. this isn't a new issue. Art. This is. This has been around for 2,000 years that we know of, and it will continue to be around because those are simply experiences that that people are having. And while we may not be able to say specific, very much specifically about it, other than they are experiences, doesn't mean that it should not be properly investigated or looked at. What happens, unfortunately, is that a lot of the data is is mixed with disinformation, or it's collected improperly or poorly, and and we wind up with some very interesting concepts about it, but we don't get any closer to the truth.
 
 [01:21:45] Art Bell:  
 All right. Are there are there aspects of Stargate that the three of you are still unable to discuss publicly.
@@ -761,7 +761,7 @@ Anybody have comments on it?
 I really, I think he was, I think he was set up for a trap and fell into it.
 
 [01:26:40] Joseph McMoneagle:  
-I, uh, this is Joe. I, you know, I really enjoyed his book, Cosmic Voyage. I, I think it was a wonderful book. I, I guess one of my problems is whenever someone needs to use remote viewing to, to validate their perceptions in, in a way that that creates possible, possible irresponsible panic or problems with the listening viewers. Then, then I think they're possibly playing with some ethical boundaries that need to be need to be underscored or looked at.
+I, uh, this is Joe. I, you know, I really enjoyed his book, Cosmic Voyage. I, I think it was a wonderful book. I, I guess one of my problems is whenever someone needs to use remote viewing to validate their perceptions in a way that that creates possible, possible irresponsible panic or problems with the listening viewers. Then, then I think they're possibly playing with some ethical boundaries that need to be need to be underscored or looked at.
 
 [01:27:20] Art Bell:  
 All right, Ed Dames has complained bitterly that Courtney Brown modified the original protocols that you all suggest you have maintained fairly closely the military protocols. And I would like to ask if there's any basis to that. But look, guys, we're at the Look, guys, we're at the top of the hour. Anybody here have to bail out or can you stick around a little bit?
@@ -815,7 +815,7 @@ Slash r v i e w e r r viewer and then it ends with
 A slash. Can any of you remote view the day when these damn worldwide web addresses will get shorter and easier? All right, we will get those up. Now, before we leave the subject of aliens or dimensional beings or whatever it is that you all sense and agree would be out there, one obvious target in this area would have been the Roswell episode. And I've got a person faxing me from Los Angeles saying somebody must have tackled that one. Has anybody looked at Roswell? And if so, what have you determined?
 
 [01:34:37] Joseph McMoneagle:  
-I can I can respond to that first. I guess this is Joe. Okay, Joe. I I had a private client who actually targeted me against Roswell, and at the time, I of course was totally blind to the actual target. And what I produced was essentially a very accurate description of the location that was being targeted in Roswell, which is the believed crash site. There were some indications that there probably was an incident there, but it did not involve an alien craft. It involved a possible midair collision between some earth earthbound traffic, and probably involved some materials that were sensitive.
+I can I can respond to that first. I guess this is Joe. Okay, Joe. I had a private client who actually targeted me against Roswell, and at the time, I of course was totally blind to the actual target. And what I produced was essentially a very accurate description of the location that was being targeted in Roswell, which is the believed crash site. There were some indications that there probably was an incident there, but it did not involve an alien craft. It involved a possible midair collision between some earth earthbound traffic, and probably involved some materials that were sensitive.
 
 [01:35:25] Art Bell:  
 And hence, then of course, the story about the weather balloon.
@@ -827,19 +827,19 @@ Yes, the data I had did not specifically match a weather balloon, but it did ind
 All right, Joe. A fax for you from Orange County: "Art, in reading Joseph's book *Mind Trek*, which, by the way, I thought was a great book, He talks about a stage in which he sees creatures or ghosts or spirits..." And the person wants to know: "Does everybody who remote views eventually get there?"
 
 [01:36:04] Joseph McMoneagle:  
-In in regard to what what they're referencing, are some chapters in there where I was discussing my interaction with what you might call entities? That this took place essentially as an experience outside of remote viewing. I want to make that very clear. While these these may have been a personal experience that I think is valid, they were not. This information was not obtained. These are the remote viewing. I believe it's my personal belief, based on 19 years of participation in the project and in the remote viewing that I've done. It's my personal belief that that we are by nature essentially existing in two worlds: one foot physical and one foot in the spiritual. And to ignore the experiences from a spiritual side would be tantamount to cutting off the left leg, so to speak.
+In regard to what what they're referencing, are some chapters in there where I was discussing my interaction with what you might call entities? That this took place essentially as an experience outside of remote viewing. I want to make that very clear. While these these may have been a personal experience that I think is valid, they were not. This information was not obtained. These are the remote viewing. I believe it's my personal belief, based on 19 years of participation in the project and in the remote viewing that I've done. It's my personal belief that that we are by nature essentially existing in two worlds: one foot physical and one foot in the spiritual. And to ignore the experiences from a spiritual side would be tantamount to cutting off the left leg, so to speak.
 
 [01:37:03] Art Bell:  
-All right. Ah, here. Well, then here's another good question. Other than the remote viewing of Christ, can any of you or do any of you, aside from your personal religious beliefs, in in in the context of remote viewing, is it possible to confirm the fact that there is life beyond the physical?
+All right. Ah, here. Well, then here's another good question. Other than the remote viewing of Christ, can any of you or do any of you, aside from your personal religious beliefs, in the context of remote viewing, is it possible to confirm the fact that there is life beyond the physical?
 
 [01:37:30] Joseph McMoneagle:  
-I I will answer that. This is Joe again. In my opinion, yes, but it's not life as we know it, the physical. It's obviously something else.
+I will answer that. This is Joe again. In my opinion, yes, but it's not life as we know it, the physical. It's obviously something else.
 
 [01:37:42] Art Bell:  
 Right.
 
 [01:37:42] Joseph McMoneagle:  
-And I I believe that we do have frequent interactions with what might be termed as entities or spiritual beings, and that they have profound impact on us as spiritual spiritual beings ourselves. In that those types of experiences are have the because of the profound impact of them have exactly the same effect as if you were run over by a Mack truck in the physical world. So they should be paid attention to, and that's up to each individual as to what they do with that.
+And I believe that we do have frequent interactions with what might be termed as entities or spiritual beings, and that they have profound impact on us as spiritual spiritual beings ourselves. In that those types of experiences are have the because of the profound impact of them have exactly the same effect as if you were run over by a Mack truck in the physical world. So they should be paid attention to, and that's up to each individual as to what they do with that.
 
 [01:38:15] Art Bell:  
 All right. This is for all three of you. In the process of learning, or in the process of remote viewing, is there any danger to the remote viewer?
@@ -854,7 +854,7 @@ Well, dangerous to the psyche of the remote viewer. In other words, that you mig
 This is Lyn. Can I jump in here for a second? Yes. For each person, when you establish a sort of contact between your conscious and subconscious mind, sometimes there are things that your subconscious and conscious have been waiting for 20 years to say to each other. And there's a period of time, generally, when a person gets very sensitive, very reactive to things, fly off the handle easily, and so forth. But that gets over with. Any real danger that comes to a person, I think, is basically caused by the fact that the subconscious is harboring a danger that is then let loose. I have never had any, or even actually known any person who has had a remote viewing session where the session itself or the target itself had a had a danger to the viewer. I think what you carry into the learning process for remote viewing may be a danger to you, but that danger has been there all along anyway.
 
 [01:40:20] Joseph McMoneagle:  
-I I'd like to add something to that, Lyn. I I this is Joe. I I agree with what Lyn and Paula both said. I've never had a bad experience in remote viewing, but I would like to underscore the fact that this is a very interesting experience: remote viewing or being psychic. And there are a lot of people that that are on the edge to start with, and when they're exposed to the changes, the rather radical changes in their beliefs or their constructs, it can be very undermining or damaging to the psyche. And there is evidence that a lot of people do sort of step off the edge and lose touch with reality. In other words, they become pretty much involved or are caught up in the irrationality of it, or the they lose their stability or their ability to deal skeptically with the material and
+I'd like to add something to that, Lyn. I I this is Joe. I agree with what Lyn and Paula both said. I've never had a bad experience in remote viewing, but I would like to underscore the fact that this is a very interesting experience: remote viewing or being psychic. And there are a lot of people that that are on the edge to start with, and when they're exposed to the changes, the rather radical changes in their beliefs or their constructs, it can be very undermining or damaging to the psyche. And there is evidence that a lot of people do sort of step off the edge and lose touch with reality. In other words, they become pretty much involved or are caught up in the irrationality of it, or the they lose their stability or their ability to deal skeptically with the material and
 
 [01:41:18] Art Bell:  
 What's going on. Have any of you, while remote viewing any target, ever sensed or felt or understood there was another remote viewer in the area, so to speak? In other words, met another remote viewer.
@@ -878,7 +878,7 @@ Oh, this is this is Joe. I can respond to that. I can say most emphatically that
 Be used for. Then, for that reason, above all the others I've heard so far, it again-it's so hard to imagine that our own government would not do it, knowing there are others out there doing it. So, if I had to make a guess, I'd say we're still doing it. But you guys say no.
 
 [01:43:16] Paul H. Smith:  
-Well, this is Paul. Of course, anything is possible. You know, there's quite an extensive security secrecy infrastructure in the government, and it is, of course, feasible that maybe there is still somewhere very deep inside Langley or someplace a program. I also, like Joe, I I've actually made inquiries of some contacts I have fairly deep in the system, and as far as they've been able to determine, there's nothing going on, and I can actually believe that. Just knowing the attitude of many of the very influential people out there in the government who disapproved heartily of the program, I can believe that that that has been written off, not because it didn't work, but because they were not comfortable with it.
+Well, this is Paul. Of course, anything is possible. You know, there's quite an extensive security secrecy infrastructure in the government, and it is, of course, feasible that maybe there is still somewhere very deep inside Langley or someplace a program. I also, like Joe, I've actually made inquiries of some contacts I have fairly deep in the system, and as far as they've been able to determine, there's nothing going on, and I can actually believe that. Just knowing the attitude of many of the very influential people out there in the government who disapproved heartily of the program, I can believe that that that has been written off, not because it didn't work, but because they were not comfortable with it.
 
 [01:44:06] Art Bell:  
 Well, then this is a very serious national security question. If China and Russia and Hungary and other countries are doing this, shouldn't we be? Absolutely.
@@ -911,7 +911,7 @@ Right. Well, then
 I. That that helps.
 
 [01:45:28] Paul H. Smith:  
-Yeah. It's And of course our answers might be different otherwise as well. I don't know exactly how I'd respond to to it, maybe no comment or something. But you know, we certainly wouldn't reveal it, particularly because we know how important it could be. We wouldn't want to jeopardize it.
+Yeah. It's And of course our answers might be different otherwise as well. I don't know exactly how I'd respond to it, maybe no comment or something. But you know, we certainly wouldn't reveal it, particularly because we know how important it could be. We wouldn't want to jeopardize it.
 
 [01:45:44] Lyn Buchanan:  
 That's right.
@@ -935,7 +935,7 @@ Langley's not the approval authority. Let me also ask a question here: Are you a
 I guess I am. I guess I am.
 
 [01:46:54] Lyn Buchanan:  
-Yes, I I think it might not be the first time it's happened.
+Yes, I think it might not be the first time it's happened.
 
 [01:47:00] Art Bell:  
 All right. Look, we talked a little while ago about remote influencing. To the average person, that's really frightening. The ability to influence another's thoughts or actions at a distance. So, an obvious follow-up question to that is: Would there be a defense against an attempt to remotely influence?
@@ -977,7 +977,7 @@ Back now to my guests and gentlemen. I have a fax here from Ed Dames' secretary 
 I would ask if this exonerates Ed Dames. I mean, does this mean that he didn't do what he did?
 
 [01:53:32] Joseph McMoneagle:  
-I I will add to that. This is Joe. One one of the one of the normal procedures for finding something out is to to claim that someone else has already told you, and then it's just a matter of validating the information by getting it from someone else, this is a pretty common ploy, and it's used by media representatives many times in newspaper articles and things of that nature. Because someone else said it doesn't make it true, and it certainly is no valid reason for violating a the oath that an officer makes or the security oath that someone is committed to. In Ed Dames' case, I would rather not comment directly on him, but I don't see it as a valid reason for what he may or may not have done.
+I will add to that. This is Joe. One one of the one of the normal procedures for finding something out is to claim that someone else has already told you, and then it's just a matter of validating the information by getting it from someone else, this is a pretty common ploy, and it's used by media representatives many times in newspaper articles and things of that nature. Because someone else said it doesn't make it true, and it certainly is no valid reason for violating a the oath that an officer makes or the security oath that someone is committed to. In Ed Dames' case, I would rather not comment directly on him, but I don't see it as a valid reason for what he may or may not have done.
 
 [01:54:24] Paul H. Smith:  
 Yeah, I'd like to kind of weigh in a little bit on Ed's defense here. I think treason is too strong a term here. Treason implies that you're providing Damaging information to a known enemy. Ed didn't do that. He was, you know, in the various venues in which he released whatever information he did. He was, and perhaps you know, I don't know what his motivation was, but he didn't intend for that information necessarily to be used by an enemy or or or someone who wished to harm the United States. You know, of course, by releasing it publicly, you lose control of that information, and you don't know what use it will be put to. But that still doesn't constitute treason.
@@ -992,7 +992,7 @@ Oh, let me ask you something. Do you know of any country in the world that doesn
 Right. And and your and and the point I made was once you've said it, you don't know who's going to hear it. But intent is part of the the definition of treason. If you intend to release information to a known enemy, that's treason. If you're just spewing it out, maybe that's stupidity or maybe that's lack of care or something else, but it's not treason. All
 
 [01:55:50] Art Bell:  
-Right. And to be clear, none of you used the word treason. Treason was the word used in in the facts. Perhaps a reasonable interpretation or not reasonable of of the allegation of release of classified materials. So we'll leave that there. On with this now, Art. Please ask Paul Smith if he's ever RV'd to find out where the 116 lost pages went. For your information, it's a Mormon thing. Yeah, that's from Ron in Birmingham, Alabama.
+Right. And to be clear, none of you used the word treason. Treason was the word used in the facts. Perhaps a reasonable interpretation or not reasonable of of the allegation of release of classified materials. So we'll leave that there. On with this now, Art. Please ask Paul Smith if he's ever RV'd to find out where the 116 lost pages went. For your information, it's a Mormon thing. Yeah, that's from Ron in Birmingham, Alabama.
 
 [01:56:24] Paul H. Smith:  
 And as a matter of fact, no, I haven't. Part of the problem with remote viewing is you can't task yourself. If you do, then you're already asking for trouble. Ah. You know, you you know what the target is, and you already have preconceived ideas about the target. If you say, Oh, I'm going to go remote view X, then you're very likely to find that X what you expected to find, whether or not it's really there. Even if I were interested in, you know, going into these historical things and looking at all the past historical events dealing with, you know, my religion or any other religion. If I were to task myself, the information wouldn't be valid.
@@ -1040,7 +1040,7 @@ I, as far as this is Lyn, as far as learning to connect, to get a conscious conn
 Space. All right, you all have moved from the military program to the civilian program, and I've not really asked you about specifics that you have targets that you have done as civilians. So let me ask about a couple. Has anybody remote viewed Flight Eight Hundred?
 
 [02:02:08] Paul H. Smith:  
-Well, this is Paul. I have, in fact, I did it did that in support of a project that Ed Dames had. I've done some freelance remote viewing for SciTech, and in fact, the drawings that I forget what program Ed was on, but the ones he showed to the camera were were sketches that I had made in in the course of my sessions.
+Well, this is Paul. I have, in fact, I did it did that in support of a project that Ed Dames had. I've done some freelance remote viewing for SciTech, and in fact, the drawings that I forget what program Ed was on, but the ones he showed to the camera were were sketches that I had made in the course of my sessions.
 
 [02:02:31] Art Bell:  
 Oh, they were. Oh, that was of the the. I think it was a fuel pump assembly or some
@@ -1157,7 +1157,7 @@ We, we of course at CSL Lab are the kind of the sciences lab have never endorsed
 Do you guys ever scare yourselves? Sometimes
 
 [02:09:15] Lyn Buchanan:  
-Joe scares me, but no. I I am no longer surprised at this science, but I'll never quit being amazed by it.
+Joe scares me, but no. I am no longer surprised at this science, but I'll never quit being amazed by it.
 
 [02:09:30] Joseph McMoneagle:  
 I would agree with that,
@@ -1190,7 +1190,7 @@ This is Joe. Can I? I just want to add one thing before I get off here. I would 
 Well, you know, somebody might likely say, and we've only got a few seconds. All right, I want an instant demonstration. You know, Art's holding up something. Tell us what it is. That is not the kind of thing that remote viewing lends itself toward, is it?
 
 [02:11:40] Joseph McMoneagle:  
-That's that's correct. This is Joe. I I've actually done six live remote viewings on camera for national national television in England and America, and one of the requirements has been that they establish and follow very closely the protocols, and those performances have have been open to review and criticism.
+That's that's correct. This is Joe. I've actually done six live remote viewings on camera for national national television in England and America, and one of the requirements has been that they establish and follow very closely the protocols, and those performances have have been open to review and criticism.
 
 [02:12:02] Art Bell:  
 All right, Joe, we're out of time. Joe and Paul, thank you both. We'll continue with Lyn Buchanan. Good night, gentlemen.
@@ -1694,7 +1694,7 @@ Oh no, I haven't. The I think
 or the mechanical, the mechanics of it, rather than going and watching. Say, if you go to the future, say 300 years from now, and just watch a guy do something, that would be one thing.
 
 [02:40:15] Lyn Buchanan:  
-Well, I I said no, but in actual fact, I think the answer is yes because there was a one project that I worked for a Canadian company that was dealing with alternative fuels and there were several viewers who worked this, by the way. And we actually went to the molecular level, or in the sessions that the company kept sending to me, went into the molecular level to to actually see what was going on, and to to solve the problem.
+Well, I said no, but in actual fact, I think the answer is yes because there was a one project that I worked for a Canadian company that was dealing with alternative fuels and there were several viewers who worked this, by the way. And we actually went to the molecular level, or in the sessions that the company kept sending to me, went into the molecular level to actually see what was going on, and to solve the problem.
 
 [02:40:53] Caller 6 (Kate):  
 And so you could do that for cancer research too.
@@ -2092,13 +2092,13 @@ I'm in Paso Robles, California. KPRL.
 All right.
 
 [03:10:20] Caller 13:  
-Question there, Mr. Buchanan. Yeah. First of all, are we evolving and learning to use our gray matter in our in our upper part of our brains now? Are we are we actually learning how to to use the part that this that they don't understand that that's that's being utilized? From what I gather, the gray matter in front of your mind is the part that they have no knowledge of what it does. Are we starting to evolve to use this now?
+Question there, Mr. Buchanan. Yeah. First of all, are we evolving and learning to use our gray matter in our in our upper part of our brains now? Are we are we actually learning how to use the part that this that they don't understand that that's that's being utilized? From what I gather, the gray matter in front of your mind is the part that they have no knowledge of what it does. Are we starting to evolve to use this now?
 
 [03:10:56] Art Bell:  
 Or I will add, are we devolving? I've wondered about that.
 
 [03:11:00] Lyn Buchanan:  
-I don't think we're devolving. Up until the beginning of this year, I would have answered the question with " I don't know, but I hope so." An event happened at the beginning of this year. I had always been adamantly against group teaching because this is such an individualized thing. But I started. I taught one group class mainly to to get people to shut up. You know, trying to get me to to teach it. I just wanted to prove that it wouldn't work. And the response of the students, picked up on this so quickly. One of my previous students was there in the class, you know, just to come and talk about his experiences. And at the end of the the two days of group training, he came up to me and he said, " He said, ' What's happening here? It took me seven months to get to this point.' I think I believe in the well, I believe in the Sheldrake effect that the more people who learn to do this, the easier it gets to do it. And
+I don't think we're devolving. Up until the beginning of this year, I would have answered the question with " I don't know, but I hope so." An event happened at the beginning of this year. I had always been adamantly against group teaching because this is such an individualized thing. But I started. I taught one group class mainly to get people to shut up. You know, trying to get me to teach it. I just wanted to prove that it wouldn't work. And the response of the students, picked up on this so quickly. One of my previous students was there in the class, you know, just to come and talk about his experiences. And at the end of the the two days of group training, he came up to me and he said, " He said, ' What's happening here? It took me seven months to get to this point.' I think I believe in the well, I believe in the Sheldrake effect that the more people who learn to do this, the easier it gets to do it. And
 
 [03:12:23] Art Bell:  
 That implies some sort of mass consciousness, doesn't it?
@@ -2218,7 +2218,7 @@ No, I have not. Intentionally, in fact.
 Really?
 
 [03:20:53] Lyn Buchanan:  
-Yes. There are some things that people always ask about. You know, have you remote viewed Marilyn Monroe's death, the Kennedy assassination, O.J. Simpson? I generally stay away from these simply because you know I can get an answer through remote viewing. But what would the purpose be? I couldn't change it, and the only purpose would be to to beat beat on my chest and say, you know, I've remote viewed this, and here's what I found, found, and I don't do that. I keep low key.
+Yes. There are some things that people always ask about. You know, have you remote viewed Marilyn Monroe's death, the Kennedy assassination, O.J. Simpson? I generally stay away from these simply because you know I can get an answer through remote viewing. But what would the purpose be? I couldn't change it, and the only purpose would be to beat beat on my chest and say, you know, I've remote viewed this, and here's what I found, found, and I don't do that. I keep low key.
 
 [03:21:31] Art Bell:  
 Personally, I think there'd be a lot more joy in remote viewing Marilyn Monroe's life. Right.
