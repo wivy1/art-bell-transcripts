@@ -93,7 +93,7 @@ I know. If every single one of those guys would have been on TV, the thing proba
 Not really. I mean, they can still limit a debate to one minute or whatever they want.
 
 [00:30:11] Caller 2 (Tim):  
-Well, they could, but they wouldn't. They can't even take a. They couldn't take a vote to wipe their behind right now.
+Well, they could, but they wouldn't. They can't even take a- they couldn't take a vote to wipe their behind right now.
 
 [00:30:16] Art Bell:  
 Well, if they can't do it in four and a half hour sessions, if they can do it secretly in four and a half hour sessions, then what is it we don't understand about the American political system that they can't do it in public?

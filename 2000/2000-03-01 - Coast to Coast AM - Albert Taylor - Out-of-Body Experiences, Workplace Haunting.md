@@ -2658,7 +2658,7 @@ But you know, she has not just ceased to exist.
 Right.
 
 [02:41:26] Albert Taylor:  
-Right. Okay. And you will not cease to exist. That's what the. That's what's wonderful about the out-of-body experience. It gives you a glimpse of your immortality.
+Right. Okay. And you will not cease to exist. That's what the- that's what's wonderful about the out-of-body experience. It gives you a glimpse of your immortality.
 
 [02:41:36] Caller 8:  
 Oh wow. Okay. Well, thank you very much.

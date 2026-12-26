@@ -1092,7 +1092,7 @@ Well, you know, remember all the cartoons that we grew up with the bearded, robe
 That's right. Sure.
 
 [01:31:33] Edward A. Dames:  
-It has. He's just walked out of the. He just walked out of the cartoon into reality, into the real world. Of course, many people would call your program not the real world.
+It has. He's just walked out of the- he just walked out of the cartoon into reality, into the real world. Of course, many people would call your program not the real world.
 
 [01:31:44] Art Bell:  
 I know.

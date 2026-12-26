@@ -2240,7 +2240,7 @@ And the answer is both?
 Both. Yes. I was involved in several programs, and one of them was.
 
 [02:19:44] Caller 19 (Mike):  
-Well, the reason I was wondering was on the first show when you had mentioned that you couldn't mention. I got a. I've had many precognitive and telepathic type experiences in my life, and I got a crystal-clear answer of what I think is the answer to, what the fourth type is and what it is for. So I'm.
+Well, the reason I was wondering was on the first show when you had mentioned that you couldn't mention. I got a- I've had many precognitive and telepathic type experiences in my life, and I got a crystal-clear answer of what I think is the answer to, what the fourth type is and what it is for. So I'm.
 
 [02:20:07] Art Bell:  
 Well, if you were to say it right now, sir, he wouldn't be able to confirm it or deny it.

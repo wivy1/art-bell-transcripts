@@ -2693,7 +2693,7 @@ It's playing very good, and you were talking about Las Vegas. That's where I wen
 How is it?
 
 [03:01:35] Caller 21 (Elizabeth):  
-And when you said about the stop the lights, I definitely experienced that. But I did have a. This is kind of my question. I had a car accident when I was in graduate school.
+And when you said about the stop the lights, I definitely experienced that. But I did have a- this is kind of my question. I had a car accident when I was in graduate school.
 
 [03:01:44] Art Bell:  
 Right.

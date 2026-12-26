@@ -1523,7 +1523,7 @@ Oh, okay. Okay, I understand.
 I mean, there was simply nothing special about the moment. I wasn't okay in any sort of altered state. I wasn't concentrating in any way. I couldn't stop it. It just, it you know, it was overwhelming.
 
 [02:09:03] Dale Graff:  
-Well, then it just one of those things. All I can say is it just happened. But it, I think, tips the. It shows the tip of the iceberg on how you could probably draw onto that type of intuitive sensing at any time. You just have to put it aside and not be afraid of it. And this is what I'm trying to say in my book. And this is why I open it up to the dreaming or dreaming mind, this is why I opened it up to synchronicities, which I view as a very dynamic form of intuition. We don't really know why we go here or there, but all of a sudden there's the thing we're looking for. So we are subconsciously driven, and we don't know why.
+Well, then it just one of those things. All I can say is it just happened. But it, I think, tips the- it shows the tip of the iceberg on how you could probably draw onto that type of intuitive sensing at any time. You just have to put it aside and not be afraid of it. And this is what I'm trying to say in my book. And this is why I open it up to the dreaming or dreaming mind, this is why I opened it up to synchronicities, which I view as a very dynamic form of intuition. We don't really know why we go here or there, but all of a sudden there's the thing we're looking for. So we are subconsciously driven, and we don't know why.
 
 [02:09:38] Art Bell:  
 What do you mean by synchronicity?

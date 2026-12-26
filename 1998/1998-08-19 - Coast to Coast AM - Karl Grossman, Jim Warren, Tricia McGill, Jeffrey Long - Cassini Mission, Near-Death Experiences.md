@@ -2033,7 +2033,7 @@ What you described is exactly right. Right. When I was in the Air Force in Amari
 Okay.
 
 [02:31:06] Art Bell:  
-And so I went in and I saw the doctor. He said, "Oh boy, it's a big lump. We're going to have to operate." And so they did, and it was a big, long, protracted, horrible operation. And they took this out. It was just nothing but a. It turned out to be nothing but a fatty tumor. In those days, they had to send. I was at Amarillo Air Force Base, and I think they sent the tumor. I can't remember. I think the Lackland or not Lackland, some other base, you know, for a biopsy.
+And so I went in and I saw the doctor. He said, "Oh boy, it's a big lump. We're going to have to operate." And so they did, and it was a big, long, protracted, horrible operation. And they took this out. It was just nothing but a- it turned out to be nothing but a fatty tumor. In those days, they had to send. I was at Amarillo Air Force Base, and I think they sent the tumor. I can't remember. I think the Lackland or not Lackland, some other base, you know, for a biopsy.
 
 [02:31:39] Jeffrey Long:  
 Uh-huh.

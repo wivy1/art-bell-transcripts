@@ -1732,7 +1732,7 @@ Well, actually, I mean, at the time, I was doing a sci-fi show on the internet c
 I remember it.
 
 [01:35:53] Caller 10 (Scott Nourse):  
-Yeah, it was a. It was a website that was basically about. The idea was hacking into a NASA website and getting information that you weren't supposed to be getting about information being piped back from another planet, another galaxy. Were you familiar with it?
+Yeah, it was a- it was a website that was basically about. The idea was hacking into a NASA website and getting information that you weren't supposed to be getting about information being piped back from another planet, another galaxy. Were you familiar with it?
 
 [01:36:08] Bruce Rux:  
 I'm not.

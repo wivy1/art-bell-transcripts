@@ -1058,7 +1058,7 @@ Well, no. Wait a minute. No. Wait a minute. No. If you invented the fidget, how 
 No, it's another different type of toy. It's a little color changing plastic disc. It's a different, you know, with the oil in there, and you press on it changes color.
 
 [01:22:49] Art Bell:  
-So you're not going to be able to legally call it a fidget. Well, you're going to have to call it a. You're going to call it a gadget.
+So you're not going to be able to legally call it a fidget. Well, you're going to have to call it a- you're going to call it a gadget.
 
 [01:22:55] Caller 12 (Mr. Fidget):  
 Here's what I call it. I included also a comic book for you of the history of how the invention of the fidget happened. Okay. And I prefer you didn't put that on the internet unless we discuss it. But it says pretty much what happened there. And all of the aliens in this whole comic book that you'll see there are fictitious to the best of my nature or knowledge. There are aliens that like serve as the mentor explaining the fidget, like we're on a guided tour. Because surely, if there's a more intelligent life in the universe, they have to understand fidgets, you know, I mean, because they're made out of certain.

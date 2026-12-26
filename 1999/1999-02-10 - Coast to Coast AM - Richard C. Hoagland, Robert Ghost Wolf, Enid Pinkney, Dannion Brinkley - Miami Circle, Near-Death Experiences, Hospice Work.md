@@ -2040,7 +2040,7 @@ that'll pin it down. Yeah, I hear you.
 Yeah, I don't want to.
 
 [02:28:35] Art Bell:  
-You're saying one of the. You're talking about one of the shuttle missions.
+You're saying one of the- you're talking about one of the shuttle missions.
 
 [02:28:38] Dannion Brinkley:  
 Oh well, yeah, that and one as far back as 1969. I mean, these men were in their. A couple of them were in their 70s, and they had gone on after this and had rich lives, and they looked like they were trying to clear the air.

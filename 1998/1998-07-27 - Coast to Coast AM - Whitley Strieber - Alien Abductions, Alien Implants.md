@@ -1396,7 +1396,7 @@ Well, I'm going to try to talk about it later tonight. It happened on June the 6
 June six.
 
 [01:17:56] Whitley Strieber:  
-And it was the. It was really the ultimate encounter. I mean, it was. I was totally, completely conscious and awake when it happened.
+And it was the- it was really the ultimate encounter. I mean, it was. I was totally, completely conscious and awake when it happened.
 
 [01:18:06] Art Bell:  
 The ultimate encounter. Oh, in that sense.

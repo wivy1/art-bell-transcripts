@@ -1916,7 +1916,7 @@ Well, yes. I would say that it's almost virtually impossible that we would have 
 Okay, I tend to agree with you there. But my theory lies in that Mars has recently been found to have had living organisms. Is that right or wrong?
 
 [03:08:10] Lloyd Pye:  
-They are suspected to be. They look very much like a. There is a picture that looks very much like a typical prokaryotic chain of life on Earth. It's possible there are those who look at it and see a prokaryotic chain. There are those who look at it and see just a conglomeration of little specks like around it that look make it look that way. So the jury's still out.
+They are suspected to be. They look very much like a- there is a picture that looks very much like a typical prokaryotic chain of life on Earth. It's possible there are those who look at it and see a prokaryotic chain. There are those who look at it and see just a conglomeration of little specks like around it that look make it look that way. So the jury's still out.
 
 [03:08:32] Caller 20:  
 Well, to me that tells me that if there's no, but that those and it's all been theorized, or I don't know if it's been proven, but those living organisms have come from a meteor or a comet of some type impacting Mars, leaving the bacterial debris. Right. I believe, and maybe, and I think this is this against what you believe. That if that's the case with Mars, then the same could have happened with the Earth.

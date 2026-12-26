@@ -1969,7 +1969,7 @@ Well, I'm not there yet. Maybe you are.
 No, but okay. But this is tying into what the doctors I believe are talking about, and I don't even know if they've even gotten it to this point. I have never seen a UFO. I've
 
 [02:36:56] Art Bell:  
-Well, I'm not sure of the. I'm not grasping the nature of your question.
+Well, I'm not sure of the- I'm not grasping the nature of your question.
 
 [02:36:59] Caller 11:  
 Well, are the doctors-

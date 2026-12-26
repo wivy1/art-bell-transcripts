@@ -526,7 +526,7 @@ The reason why I'm calling is I'm a pirate. I guess use the word properly.
 Yeah, I mean let's not. I don't like dandy around. If you're a pirate, you're a pirate. Where are you? Roughly,
 
 [00:27:43] Caller 3:  
-I'm in the. I'm close to New Jersey. Let's put it that way.
+I'm in the- I'm close to New Jersey. Let's put it that way.
 
 [00:27:46] Art Bell:  
 Close to New Deal, boy. You're in a very populated area.

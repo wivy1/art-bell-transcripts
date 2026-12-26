@@ -806,7 +806,7 @@ And over a period of time, the interest that was generated in Europe was a great
 Huh. And so this has been going on since the end of the Second World War in Europe.
 
 [01:04:53] Mark Macy:  
-Yeah. Voice experimenting has now. There's a. There are two types of technical spirit communication. One is EVP or electronic voice phenomenon, which is just the use of a tape recorder to capture very short, faint voices on tape.
+Yeah. Voice experimenting has now. There's a- there are two types of technical spirit communication. One is EVP or electronic voice phenomenon, which is just the use of a tape recorder to capture very short, faint voices on tape.
 
 [01:05:07] Art Bell:  
 Yes.

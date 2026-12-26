@@ -704,7 +704,7 @@ No, no,
 You don't. Really?
 
 [00:50:23] Phillip H. Krapf:  
-No, I always subscribe to the. I've been a subscriber to the Times since my first time out here in 1952. My parents actually were the original subscribers, but then I, of course, when I got my own household, I've been a subscriber for 45, 46 years.
+No, I always subscribe to the- I've been a subscriber to the Times since my first time out here in 1952. My parents actually were the original subscribers, but then I, of course, when I got my own household, I've been a subscriber for 45, 46 years.
 
 [00:50:40] Art Bell:  
 Well, the reason I said all that is because I was going to suggest why you could have looked at the date on the Times and how many newspapers were stacked up to know exactly how long you had been gone.

@@ -1901,7 +1901,7 @@ Oh, I've got four boys. I hope to carry on a good family line going on there.
 You will. There's another thing. I think we have to be like Art made such a good point about being prudent, but I don't think we should have a lemming run either.
 
 [02:13:45] Caller 18 (Michelle):  
-Yeah. I am really. I feel that I'm on a. I'm an old soul and on a spiritual quest myself. How do I get a hold? Get in touch with my spiritual guide?
+Yeah. I am really. I feel that I'm on a- I'm an old soul and on a spiritual quest myself. How do I get a hold? Get in touch with my spiritual guide?
 
 [02:13:58] Sylvia Browne:  
 All you have to do. It sounds so simple. In fact, it's so simplistic. It's the same thing as people say. How do I heal? I say just do the laying on of hands and ask God's energy to come through. It's just knowing that you're on a spiritual track, and it's. And I think it's very much like our Lord said. It's if you're like a child, you'd understand it. You know, I mean, it's not that difficult. It's just living a good life, trying to do good, do the best you can.

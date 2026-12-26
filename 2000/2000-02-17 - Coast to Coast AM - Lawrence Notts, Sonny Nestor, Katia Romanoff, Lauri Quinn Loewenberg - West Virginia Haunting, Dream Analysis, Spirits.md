@@ -1376,7 +1376,7 @@ He sounded so sincere.
 Yeah, I don't think I. I'm. I'm almost personally ruling that out. Just.
 
 [01:18:50] Katia Romanoff:  
-But you know what the skeptics will say, Art. They'll look at that video. They'll go over it with a fine tooth comb. But in a way, that's good. You're a. You're a healthy skeptic yourself. And that's that. Your skepticism helps you keep in touch, keep a little down to earth. Well. You filter things that come your way. You filter stories. You put it. You put it through your. I've. I've listened to you many times. And that's good, but you. You don't go as far as being a naysayer. You are open to these possibilities.
+But you know what the skeptics will say, Art. They'll look at that video. They'll go over it with a fine tooth comb. But in a way, that's good. You're a- you're a healthy skeptic yourself. And that's that. Your skepticism helps you keep in touch, keep a little down to earth. Well. You filter things that come your way. You filter stories. You put it. You put it through your. I've. I've listened to you many times. And that's good, but you. You don't go as far as being a naysayer. You are open to these possibilities.
 
 [01:19:22] Art Bell:  
 Oh yes. Well, look. When these things have happened to you. Your life changes. I mean, when you see certain things and certain things occur to you, which they have to me in my life. If you ignore them, you're an idiot.

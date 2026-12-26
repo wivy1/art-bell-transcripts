@@ -265,7 +265,7 @@ Hi, Art. Glad to be on with you this evening.
 Happy to have you. And we've got a lot to talk to you about, Mr. Donaldson. I skipped over your resume and did not include a very great deal of the detail of some of the jobs you've had. But basically, since about 1958, you've been in aviation one way or the other.
 
 [00:47:06] William S. Donaldson:  
-Oh yeah, I've. In fact, I'm a. I'm an Air Force brat. My father. I mean, I grew up with Air Force fighter pilots before I ever even joined the Navy. So, probably 50 years of my life has been pretty totally immersed in tactical aviation.
+Oh yeah, I've. In fact, I'm a- I'm an Air Force brat. My father. I mean, I grew up with Air Force fighter pilots before I ever even joined the Navy. So, probably 50 years of my life has been pretty totally immersed in tactical aviation.
 
 [00:47:23] Art Bell:  
 Okay, we're going to have a lot of detail from you about the Flight 800 business, but I think we should lead the show with two people who actually saw what happened, and I've got them on the line, and I'm going to see if we can bring them up right now. They are Richard Goss and Major Fred Meyer. Major Meyer, are you there? Hello, Major Myers. Okay, I can barely hear you for some reason. Richard Goss, are you there?

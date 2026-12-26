@@ -1574,7 +1574,7 @@ He's been. I'm. I'm saying that he's not the first. This has been going on for t
 Yeah, I got that. I got that. But you're saying he is one of those.
 
 [02:27:58] Caller 11:  
-Well, there's going to be a. There's going to be an automatic denial. So I'm. I expect.
+Well, there's going to be a- there's going to be an automatic denial. So I'm. I expect.
 
 [02:28:04] Art Bell:  
 Well, allow him. Allow him to make it. You make the accusation. Let him make the denial. All right.

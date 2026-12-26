@@ -71,7 +71,7 @@ It's the it's quite specifically it means that the moon takes about 28 sometimes
 Okay, for the sake of the audience and me, how do we know at any given moment where the moon is? Is there a way the average person can check and understand when we're getting into this wobble period?
 
 [00:10:59] Sean David Morton:  
-Yeah, any astrological calendar that's sold by Llewellyn's or Maynard, any ephemeris. You know, it's very easy. You just buy yourself a. You just buy yourself an astrological calendar that will actually, or actually, an astronomical calendar even that will simply tell you when the void of course moon is.
+Yeah, any astrological calendar that's sold by Llewellyn's or Maynard, any ephemeris. You know, it's very easy. You just buy yourself a- you just buy yourself an astrological calendar that will actually, or actually, an astronomical calendar even that will simply tell you when the void of course moon is.
 
 [00:11:15] Art Bell:  
 May I bring one other little thing up to you?

@@ -1544,7 +1544,7 @@ I've been getting emails, man. There's rods in his very first Cosmos episode. Ma
 You're kidding.
 
 [01:39:04] Jose Escamilla:  
-Yeah, and there's a shot, and it's on DVD, it's on video cassette, where a rod flies right over the mouth of a well, and it's a distinct rod, man. I'm serious. It's one of the. It's just as good a shot as you see here with the close-up. It's that kind of rod shot.
+Yeah, and there's a shot, and it's on DVD, it's on video cassette, where a rod flies right over the mouth of a well, and it's a distinct rod, man. I'm serious. It's one of the- it's just as good a shot as you see here with the close-up. It's that kind of rod shot.
 
 [01:39:23] Art Bell:  
 Yeah, the close-up image of a cave rod is incredible, folks. You've got to see that one. You've got to see it. It's undeniable. It's there. This is absolutely undeniable. I mean, I think you have conclusively proven your case that they're here. How did you hook up with James Peters?

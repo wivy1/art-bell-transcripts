@@ -1886,13 +1886,13 @@ Yeah, it's no wonder. Steve said I was a lit in a test and I turned pink. Actual
 Well, listen, I wasn't privy to how all of the testimony. I know that you and many others testified in Washington behind closed doors. Right. What was the net effect of that? Do you think?
 
 [02:03:03] David Adair:  
-You know, it was a. It was the reason I went was that Dr. Greer said there's possibility that they may do a two-way disclosure, and I thought, you know, for 26 years I've been quiet about this story. It wasn't until March of this year I talked about it. My wife, for 15 years, I never said a word to her about this. So I've been totally quiet, and I thought I just may get a chance to hear the rest of the story from the other side. And if I've been invited, if I don't go, I will kick myself for the rest of my life.
+You know, it was a- it was the reason I went was that Dr. Greer said there's possibility that they may do a two-way disclosure, and I thought, you know, for 26 years I've been quiet about this story. It wasn't until March of this year I talked about it. My wife, for 15 years, I never said a word to her about this. So I've been totally quiet, and I thought I just may get a chance to hear the rest of the story from the other side. And if I've been invited, if I don't go, I will kick myself for the rest of my life.
 
 [02:03:34] Art Bell:  
 Now, when you left Area 51, before you left, they must have said something like, "Son, you keep your lips buttoned."
 
 [02:03:41] David Adair:  
-Oh well, there was a. There was more in the story when we went upstairs, there was a real problem we had. We ran into multiple problems. First is they now know I'm not cooperative, cause they're more ticked about this. Next thing is that I realize what they're trying to do and what it is. They're trying to get reverse technology on this thing.
+Oh well, there was a- there was more in the story when we went upstairs, there was a real problem we had. We ran into multiple problems. First is they now know I'm not cooperative, cause they're more ticked about this. Next thing is that I realize what they're trying to do and what it is. They're trying to get reverse technology on this thing.
 
 [02:04:04] Art Bell:  
 Of course, back engineer it.

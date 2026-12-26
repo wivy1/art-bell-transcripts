@@ -187,7 +187,7 @@ Gone and made queries and basically told to, you know, go away.
 Stephen, you work with the government that we have elected. That's what you do. Do you agree or disagree that there is another government pulling strings, one that we have not elected?
 
 [00:32:46] Stephen Bassett:  
-Well, I think you always have to be careful of the power of metaphors. Two governments. It's a nice thing. It rolls well off the tongue, but of course, it's not two governments. It is in fact a. It's really a it's a second agenda embedded in a government, and the agenda has enough form and function.
+Well, I think you always have to be careful of the power of metaphors. Two governments. It's a nice thing. It rolls well off the tongue, but of course, it's not two governments. It is in fact a- it's really a it's a second agenda embedded in a government, and the agenda has enough form and function.
 
 [00:33:06] Richard C. Hoagland:  
 Well, Stephen, let me stop you there. We do not know if the National Security Council and all the other apparatus of the National Security State really set in concrete, a la 1947, when President Truman signed the legislation, which among other things established the CIA. If we ever got a chance to look at those documents, but judge after judge, even on the UFO question, has deemed that certain documents cannot even be reviewed, let alone declassified. So we don't know whether it's a second government in law established under the Constitution because of with a perception of a huge national crisis, a la who's out there and what's out there. We don't know, and we need to know.

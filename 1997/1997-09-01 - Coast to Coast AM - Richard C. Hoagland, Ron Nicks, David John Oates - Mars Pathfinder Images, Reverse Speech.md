@@ -359,7 +359,7 @@ I mean, there whatever that is, I think that's the most phenomenal I have heard.
 Well, maybe I'm jumping. I'm not sure that it is anti gravity. It's anti gravity in the same sense that the levitron is able to suspend in mid air.
 
 [00:43:01] Caller 6:  
-Right, but it's not the. It's not a magnetic material. I mean that.
+Right, but it's not the- it's not a magnetic material. I mean that.
 
 [00:43:04] Art Bell:  
 No, but it's a matter of scale, and they used magnetic fields that were incredibly strong, taking advantage, I believe, of some sort of infinitesimal magnetic. Yeah. Amount in an organic matter, yeah. Hiding in the blood, something, whatever, something like that, yeah.

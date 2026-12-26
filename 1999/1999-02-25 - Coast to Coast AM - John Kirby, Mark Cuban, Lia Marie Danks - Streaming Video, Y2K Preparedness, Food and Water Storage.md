@@ -2985,7 +2985,7 @@ In Toronto, Canada.
 Toronto. All right.
 
 [02:29:31] Caller 15:  
-Yes, and I wanted to mention about the. There's a terrible ice storm last year in Quebec. Maybe you remember about hearing about that. There were two months without power.
+Yes, and I wanted to mention about the- there's a terrible ice storm last year in Quebec. Maybe you remember about hearing about that. There were two months without power.
 
 [02:29:40] Art Bell:  
 Of course, I remember. Yes.

@@ -215,7 +215,7 @@ I was just wondering if you saw the report that came down that life on Earth is 
 No. Where do you see that?
 
 [00:27:24] Caller 3:  
-It's on the. It's out of Reuters, and the study comes from Cornell University.
+It's on the- it's out of Reuters, and the study comes from Cornell University.
 
 [00:27:30] Art Bell:  
 That 40- Let me get this straight. 40% of the deaths on Earth are directly attributable to pollution?

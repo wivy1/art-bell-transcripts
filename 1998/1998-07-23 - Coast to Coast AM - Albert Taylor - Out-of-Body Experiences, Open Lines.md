@@ -1439,7 +1439,7 @@ It's a great show. Doctor Taylor.
 Yes.
 
 [01:46:30] Caller 18 (Sam):  
-I had. I'm a person that I never dream, or at least I don't remember. And I had a. I'm 32 years old, and I had a really bad. I guess you'd call it nightmare when I was about. Oh, I'd say 10 or 12 years old, and that's. I guess the closest I've ever come to. Out of body. It seems so real. I don't know what it was, but it was. I would call it a nightmare. But how? How do you go about? I guess this is in your book. How do you? Condition yourself, or is it meditation to go about having these experiences?
+I had. I'm a person that I never dream, or at least I don't remember. And I had a- I'm 32 years old, and I had a really bad. I guess you'd call it nightmare when I was about. Oh, I'd say 10 or 12 years old, and that's. I guess the closest I've ever come to. Out of body. It seems so real. I don't know what it was, but it was. I would call it a nightmare. But how? How do you go about? I guess this is in your book. How do you? Condition yourself, or is it meditation to go about having these experiences?
 
 [01:47:08] Albert Taylor:  
 Well, for me, I'm not a good meditator. I tried that. This doesn't work for me, but a lot of people have done. The thing that I can say is the easiest way that I found, and most people have experiences like this, is through the sleep process. The best thing that I, the number one thing that I recommend, I list about five different techniques in my book. But the number one...

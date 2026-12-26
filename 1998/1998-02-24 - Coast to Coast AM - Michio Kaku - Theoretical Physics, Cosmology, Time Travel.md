@@ -635,7 +635,7 @@ Famous Tunguska.
 Oh, oh, they're different.
 
 [00:49:01] Michio Kaku:  
-Yeah, hit Siberia, and it gouged out a. It actually pushed an enormous amount of forest, pushed over the trees, just like a gigantic hand came down and pushed trees. And there's no crater, by the way, because we think that it probably disintegrated in the atmosphere and caused a airburst rather than a surface burst.
+Yeah, hit Siberia, and it gouged out a- it actually pushed an enormous amount of forest, pushed over the trees, just like a gigantic hand came down and pushed trees. And there's no crater, by the way, because we think that it probably disintegrated in the atmosphere and caused a airburst rather than a surface burst.
 
 [00:49:24] Art Bell:  
 An airburst.

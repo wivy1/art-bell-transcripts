@@ -2609,7 +2609,7 @@ This is the truth.
 Right.
 
 [02:36:13] Caller 9 (Julia):  
-I got in my car with my ex-husband, and he and I started riding up the road. And I counted 42 triangular craft, and they did have a. There was a central light on underneath it. It looked Well, you would think of jet propulsion, actually, but it was totally silent. There was not a sound. Right. 
+I got in my car with my ex-husband, and he and I started riding up the road. And I counted 42 triangular craft, and they did have a- there was a central light on underneath it. It looked Well, you would think of jet propulsion, actually, but it was totally silent. There was not a sound. Right. 
 
 Well, right after that, I was in my bedroom at about 3 o'clock in the morning, and this pink light came through the window, and it went over me. Well, it startled me. I opened my eyes, apparently seeing some form of light. It was in the corner of the room. It only went over me, and I-I mean, I was terrified. I threw my blankets over my head, and something suddenly told me just be peaceful. I and I-I stayed there for I could not tell you how long, and it drifted out of the window. Well, out of the window there was a circular-I-I-I couldn't tell you the circumference, but underneath there was a pink light. It was hitting the earth, and there were figures underneath it. Okay, nothing happened. 
 

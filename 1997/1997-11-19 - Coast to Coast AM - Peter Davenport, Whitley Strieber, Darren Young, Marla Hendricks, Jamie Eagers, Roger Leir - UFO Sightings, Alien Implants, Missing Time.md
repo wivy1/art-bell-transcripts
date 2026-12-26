@@ -1820,7 +1820,7 @@ Yes. Yes.
 Okay, before we answer that question, you have to tell us why you asked it.
 
 [03:23:38] Caller 3:  
-Okay. Well, first of all, I'm in my 40s, and when I was seven or eight years old, I had a. It was either a dream or something I saw on TV where I went into the ground. I know this is going to sound strange, but I go into the ground, and I can't remember a lot of it except I'm still there, and that's really all I remember. And about 20 years ago, when I had my youngest child, I went in to have a typical laparoscope to make a small incision. You're totally sedated, and when they went in, they found that I had one fallopian tube, one ovary, one ureter, and one kidney.
+Okay. Well, first of all, I'm in my 40s, and when I was seven or eight years old, I had a- it was either a dream or something I saw on TV where I went into the ground. I know this is going to sound strange, but I go into the ground, and I can't remember a lot of it except I'm still there, and that's really all I remember. And about 20 years ago, when I had my youngest child, I went in to have a typical laparoscope to make a small incision. You're totally sedated, and when they went in, they found that I had one fallopian tube, one ovary, one ureter, and one kidney.
 
 [03:24:14] Art Bell:  
 My God!
