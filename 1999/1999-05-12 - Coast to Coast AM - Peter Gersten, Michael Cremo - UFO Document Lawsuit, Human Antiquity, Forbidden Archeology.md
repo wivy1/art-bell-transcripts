@@ -283,7 +283,7 @@ Yeah. Well, what we're doing now is because I've been told-I don't know if this 
 Oh, I'm sure that's true.
 
 [00:28:10] Peter Gersten:  
-That's millions of people that CAUS is not reaching. So what we're going to be doing now is putting out a newsletter, an offline newsletter called CAUS and Effect. And we're going to send those newsletters out once a month, and it's going to contain the highlights of the CAUS updates that we send out every day, so that there is nobody that can miss what's going on, evidence of this contact, personal contact experiences that we share, commentaries, sighting reports, updates about what we're doing in CAUS. Everybody should be made aware of this. But since it is offline and since there are costs involved, we have to charge a nominal fee, and that fee basically is $15, a little over a dollar a month.
+That's millions of people that CAUS is not reaching. So what we're going to be doing now is putting out a newsletter, an offline newsletter called CAUS and Effect. And we're going to send those newsletters out once a month, and it's going to contain the highlights of the CAUS updates that we send out every day, so that there is nobody that can miss what's going on, evidence of this contact, personal contact experiences that we share, commentaries, sighting reports, updates about what we're doing in CAUS. Everybody should be made aware of this. But since it is offline and since there are costs involved, we have to charge a nominal fee, and that fee basically is $15, a little over $1 a month.
 
 [00:28:51] Art Bell:  
 $15 a year?

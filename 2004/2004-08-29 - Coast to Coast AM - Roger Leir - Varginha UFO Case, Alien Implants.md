@@ -1364,7 +1364,7 @@ Two six one three.
 Two six one three.
 
 [01:51:43] Roger Leir:  
-And if it's a toll call and they're a coast listener, we'll reduce the shipping and handling to one dollar.
+And if it's a toll call and they're a coast listener, we'll reduce the shipping and handling to $1.
 
 [01:51:52] Art Bell:  
 Okay. How much is the book?

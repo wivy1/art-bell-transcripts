@@ -2492,7 +2492,7 @@ It's yeah. It's called The Messenger, and it'll be $14.95, and you can jump from
 All right. You need to give that address again. Nobody ever gets it first time.
 
 [02:30:42] Kathleen Keating:  
-That's true. It's The Messenger, at Post Office Box 23856, Post Office Box 23856, in Columbus, Ohio, 43222, and that's $14.95, and it's a little over a dollar a copy.
+That's true. It's The Messenger, at Post Office Box 23856, Post Office Box 23856, in Columbus, Ohio, 43222, and that's $14.95, and it's a little over $1 a copy.
 
 [02:31:00] Art Bell:  
 All right, The Messenger.

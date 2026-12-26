@@ -1331,7 +1331,7 @@ I may have misspoken. I meant billion with a B. A million won't get you very far
 Okay.
 
 [01:53:39] Donald Wulfinghoff:  
-And yeah, I think there's merit. Now, a billion dollars is one power plant.
+And yeah, I think there's merit. Now, $1 billion is one power plant.
 
 [01:53:44] Art Bell:  
 Yeah, I know. It's not that much.

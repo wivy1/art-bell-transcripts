@@ -1531,7 +1531,7 @@ Well, if they go to any bookstore, you'll find it probably in the New Age sectio
 All right.
 
 [02:10:08] Chuck Missler:  
-It's normally fourteen ninety five in the bookstores, but we will offer it to anyone that calls the number here at eleven ninety five, and we'll also add to it at no charge what, in effect, is a twenty-dollar premium, because we'll give them a year subscription to our forty page monthly intelligence update. We publish a forty page newsletter news journal.
+It's normally fourteen ninety five in the bookstores, but we will offer it to anyone that calls the number here at eleven ninety five, and we'll also add to it at no charge what, in effect, is a $20 premium, because we'll give them a year subscription to our forty page monthly intelligence update. We publish a forty page newsletter news journal.
 
 [02:10:30] Art Bell:  
 All right.

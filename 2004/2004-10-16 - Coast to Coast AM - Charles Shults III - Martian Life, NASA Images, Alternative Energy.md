@@ -850,7 +850,7 @@ Okay.
 So if we, I'll give you an example. Present estimates say that to make one gram of antimatter in the form, let's say, of hydrogen, anti-hydrogen, would cost about $1 billion.
 
 [01:37:35] Art Bell:  
-A billion dollars.
+$1 billion.
 
 [01:37:37] Charles Shults III:  
 On the other hand, if you look at the energy it took to launch the Apollo moonships, 5 grams of antimatter would launch all that hardware very easily, and it would be cost competitive at the cost that it took to make the launches at that time.

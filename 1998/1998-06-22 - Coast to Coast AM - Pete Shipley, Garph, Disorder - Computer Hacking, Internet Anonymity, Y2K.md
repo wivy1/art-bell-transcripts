@@ -674,7 +674,7 @@ Things like krypton, chlorine, radium, carbon, cesium, plus a couple of guns, bl
 The thermometer hit 100, and damages topped 100 million as wildfires continued to burn across North and Central Florida. Agriculture Commissioner Bob Crawford says the two-month drought is costing farmers dearly.
 
 [00:55:33] Bob Crawford:  
-Of the 242 million-dollar crop in this region, a third of that has already been lost.
+Of the $242 million crop in this region, a third of that has already been lost.
 
 [00:55:39] Rick Flagg:  
 The president has already declared an emergency, and Governor Lawton Chiles says Florida can use every able-bodied firefighter.

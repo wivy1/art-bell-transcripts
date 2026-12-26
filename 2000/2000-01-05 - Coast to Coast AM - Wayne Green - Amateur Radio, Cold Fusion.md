@@ -185,7 +185,7 @@ Number two. Not a single member of the Bush family will spend any time in a peni
 No. Well, this is not going to be a joke, is it?
 
 [00:28:22] Caller 2:  
-No, it's not. Two nights ago on KOGO here in San Diego on the Rick Roberts show, Rick Roberts had Larry Flynt on his show, and Larry claims to have spent a million dollars in an investigation on George W. And he said that he's not really concerned about people's private lives unless they're running for public office and their public statements conflict directly with their private behavior. Then he says he thinks they're fair game. He claims that after a million dollars spent on this investigation, he has damning evidence, photographs of George W. In let us say compromising positions, and that this is sexual in nature, and that he's going to release this somewhere around August during the Republican National Convention. And I'll close now with again maybe a prophetic words from the late Frank Zappa. Maybe it will actually someday in the near future be good night, Austin, Texas, wherever you are.
+No, it's not. Two nights ago on KOGO here in San Diego on the Rick Roberts show, Rick Roberts had Larry Flynt on his show, and Larry claims to have spent $1 million in an investigation on George W. And he said that he's not really concerned about people's private lives unless they're running for public office and their public statements conflict directly with their private behavior. Then he says he thinks they're fair game. He claims that after $1 million spent on this investigation, he has damning evidence, photographs of George W. In let us say compromising positions, and that this is sexual in nature, and that he's going to release this somewhere around August during the Republican National Convention. And I'll close now with again maybe a prophetic words from the late Frank Zappa. Maybe it will actually someday in the near future be good night, Austin, Texas, wherever you are.
 
 [00:29:23] Art Bell:  
 Well, I don't know until you see the photographs. I don't know, and then the other question is, really, I mean, really, is somebody's private sexual life anybody's damn business? As long as they do their job, and I make this a general reference now to George Bush with those allegations unspecified, and of course President Clinton and many, many others. People aren't perfect. People are not perfect, and as long as they're doing the job that they've been elected to do, then I really do wonder if it is an issue, even for an elected official. I really don't think so. I mean, if it affects the job they're doing, then it's one thing. If it doesn't, then I really think we've gone too far. I really think we've gone too far. I mean, think of yourself. What have you ever done, huh? What have you done behind the bleachers in the back seat of some kind of car, you know. Hell, I did a lot of that. Drive-in theaters. Huh? Remember drive-in theaters? So we've all done a lot of stuff, and so I don't know about that. Austin, Texas, huh? On the international line, you are on the air. Hello.
@@ -1145,10 +1145,10 @@ That's right. It that surprised them. And when the mini computer came out, the m
 Yeah. But that's not happening with cold fusion.
 
 [01:33:07] Wayne Green:  
-No, with cold fusion, again, the research dollars have blown away. So they're so close. I think just you know maybe a hundred thousand dollars or so would make it so that they would have a breadbox-sized unit that would heat a home.
+No, with cold fusion, again, the research dollars have blown away. So they're so close. I think just you know maybe $100,000 or so would make it so that they would have a breadbox-sized unit that would heat a home.
 
 [01:33:32] Art Bell:  
-You see how sad that is, folks-a breadbox-sized unit that would heat a home for a hundred thousand dollars in research money.
+You see how sad that is, folks-a breadbox-sized unit that would heat a home for $100,000 in research money.
 
 [01:33:40] Wayne Green:  
 Right.

@@ -1837,7 +1837,7 @@ My mother died in March of '96, and my first the birthday afterwards of mine. Yo
 Right.
 
 [03:08:21] Caller 21 (Carrie):  
-And so the night before my birthday, I was kind of sad, and I was like, "Come on, mom, just something, show me that you're still around." And the next day, I, you know, went about my day, and you know, wasn't thinking a whole lot about it. And I went to a bookstore, and I was looking through the used books, and there was a book there that I had been wanting for quite a while for like five dollars, and I'm like, "Oh, how neat!" And went to another section and found another book that I wanted, very cheap, and bought them. And off I went to my sister's house, and I'm thumbing through this book, and something flies out of it, you know, like a paper or something.
+And so the night before my birthday, I was kind of sad, and I was like, "Come on, mom, just something, show me that you're still around." And the next day, I, you know, went about my day, and you know, wasn't thinking a whole lot about it. And I went to a bookstore, and I was looking through the used books, and there was a book there that I had been wanting for quite a while for like $5, and I'm like, "Oh, how neat!" And went to another section and found another book that I wanted, very cheap, and bought them. And off I went to my sister's house, and I'm thumbing through this book, and something flies out of it, you know, like a paper or something.
 
 [03:09:03] Art Bell:  
 Right.

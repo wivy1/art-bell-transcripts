@@ -1169,7 +1169,7 @@ Well, because of what's going on with the economy, those people who are smart ar
 But that would indicate then that a lot of people agree with you with regard to the future, the immediate future of the economy. When people start moving to metals, it's because they're scared,
 
 [01:11:41] Evelyn Paglini:  
-And rightfully so. And gold and platinum and silver will be continued to climb in a good investment. However, I would like people to take a look at palladium. This is going to be going well over the thousand-dollar mark. It is still low, so they can get into it and make money.
+And rightfully so. And gold and platinum and silver will be continued to climb in a good investment. However, I would like people to take a look at palladium. This is going to be going well over the $1,000 mark. It is still low, so they can get into it and make money.
 
 [01:12:01] Art Bell:  
 Why palladium?

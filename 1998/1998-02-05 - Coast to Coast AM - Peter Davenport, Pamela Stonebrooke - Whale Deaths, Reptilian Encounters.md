@@ -1382,7 +1382,7 @@ Only absolutely fresh insects. That was such a funny ad that that guy wrote. I r
 Absolutely.
 
 [01:40:20] Pamela Stonebrooke:  
-You know, there's one thing I would like to talk about, and that is the wonderful people that contacted me afterwards after your last show. In fact, I think I remember telling you that I was about to press a CD, and I asked for you know donations of a dollar.
+You know, there's one thing I would like to talk about, and that is the wonderful people that contacted me afterwards after your last show. In fact, I think I remember telling you that I was about to press a CD, and I asked for you know donations of $1.
 
 [01:40:40] Art Bell:  
 I remember that.

@@ -965,13 +965,13 @@ Briefcase. You know, immaculate hairstyle. You know, typical, the trappings of a
 Yes.
 
 [01:21:19] Kevin Mitnick:  
-Hands the receptionist the five dollar bill and says, "Excuse me, miss, I found this. I found this money was on the floor over there, and I just wanted to turn it in." And you know, the receptionist is very surprised and says, "Okay, well, thank you so much." And then about person sits down. 15 or 20 minutes later, the person goes back up to the same receptionist and says, "Listen, I just got an important you know SMS message or phone call. I need to get something off my computer. I need to be able to sit down somewhere. Is it possible I could just use the conference room behind you, just for 10 or 15 minutes? If anybody comes in, I won't bother you. I'd really, really appreciate it because I need to get this taken care of.
+Hands the receptionist the $5 bill and says, "Excuse me, miss, I found this. I found this money was on the floor over there, and I just wanted to turn it in." And you know, the receptionist is very surprised and says, "Okay, well, thank you so much." And then about person sits down. 15 or 20 minutes later, the person goes back up to the same receptionist and says, "Listen, I just got an important you know SMS message or phone call. I need to get something off my computer. I need to be able to sit down somewhere. Is it possible I could just use the conference room behind you, just for 10 or 15 minutes? If anybody comes in, I won't bother you. I'd really, really appreciate it because I need to get this taken care of.
 
 [01:21:59] Art Bell:  
 Yes.
 
 [01:22:00] Kevin Mitnick:  
-The receptionist knows that only employees are supposed to be in that conference room, but she thinks, well, you know, she's attributed, she's given a positive attribution of trust to this person based on the person turning in the five dollar bill that they found on the floor. So she's thinking about it, and she goes, "Well, sure, I can trust this person." So he lets the guy into the conference room. The guy plugs in the laptop into their into an Ethernet jack in the conference room because most companies have their network connectivity for conferences, of course.
+The receptionist knows that only employees are supposed to be in that conference room, but she thinks, well, you know, she's attributed, she's given a positive attribution of trust to this person based on the person turning in the $5 bill that they found on the floor. So she's thinking about it, and she goes, "Well, sure, I can trust this person." So he lets the guy into the conference room. The guy plugs in the laptop into their into an Ethernet jack in the conference room because most companies have their network connectivity for conferences, of course.
 
 [01:22:33] Art Bell:  
 Sure.

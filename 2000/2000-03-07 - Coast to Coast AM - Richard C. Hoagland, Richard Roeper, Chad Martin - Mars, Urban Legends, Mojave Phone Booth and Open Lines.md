@@ -78,7 +78,7 @@ And beginning Sunday night, my source has been giving me a kind of a running com
 Weird world of Disney.
 
 [00:07:26] Richard C. Hoagland:  
-Because Brian De Palma, who has been for two years now shepherding this 120 million dollar mega project, ranking up there with some of the most expensive films of all time.
+Because Brian De Palma, who has been for two years now shepherding this $120 million mega project, ranking up there with some of the most expensive films of all time.
 
 [00:07:37] Art Bell:  
 Of all time, yeah. This is basically a movie about a mission to Mars and then losing contact with it, and a second rescue mission going to Mars to get the first guys and find out what the hell's going on. Basically, that's right, right?

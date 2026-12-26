@@ -416,7 +416,7 @@ No, this is probably an all-time high in terms of individual investors. The adve
 Is there any way that you can conceive, and if this atmosphere continues, that gold will either remain low or go lower?
 
 [00:49:25] Andrew Gause:  
-I see maybe another eight dollars on the downside, and that would be only as a result of central bank selling, but once we reach $295, then we've lost the cost of production. So that means that many of the mines will close down, leading to a supply problem. So no, I really don't see anything that would cause a protracted fall in the price of gold. In fact, I see quite the opposite.
+I see maybe another $8 on the downside, and that would be only as a result of central bank selling, but once we reach $295, then we've lost the cost of production. So that means that many of the mines will close down, leading to a supply problem. So no, I really don't see anything that would cause a protracted fall in the price of gold. In fact, I see quite the opposite.
 
 [00:49:46] Art Bell:  
 All right, the grand cycle east of the Rockies. You're on the air with Andrew Gause. Good evening or morning, actually. Where are you, please?

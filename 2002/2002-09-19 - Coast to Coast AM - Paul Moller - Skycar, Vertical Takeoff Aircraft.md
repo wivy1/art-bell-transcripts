@@ -1814,7 +1814,7 @@ Well, we certainly are looking at the anti-icing issue. We've got a lot of onboa
 Right.
 
 [02:44:56] Paul Moller:  
-Regarding the Eclipse aircraft, I think that's marvelous. I mean, that's a major breakthrough. Where you're going to have these small jet airplanes that'll carry six or seven passengers. That for and the planes can be purchased for under a million dollars. I think it's another form of transportation that complements what we're doing in a very favorable way.
+Regarding the Eclipse aircraft, I think that's marvelous. I mean, that's a major breakthrough. Where you're going to have these small jet airplanes that'll carry six or seven passengers. That for and the planes can be purchased for under $1 million. I think it's another form of transportation that complements what we're doing in a very favorable way.
 
 [02:45:16] Caller 16:  
 Yeah, that's wonderful. All right. Well, thank you very much.

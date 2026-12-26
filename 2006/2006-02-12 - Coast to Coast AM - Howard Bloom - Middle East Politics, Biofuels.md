@@ -408,7 +408,7 @@ And he tried to sell it to the government, demonstrated it, emptied a tank.
 I'm sure that somebody killed him, right?
 
 [00:32:39] Caller 7 (George):  
-No, he said he wanted a million dollars for it.
+No, he said he wanted $1 million for it.
 
 [00:32:42] Art Bell:  
 That's not much.

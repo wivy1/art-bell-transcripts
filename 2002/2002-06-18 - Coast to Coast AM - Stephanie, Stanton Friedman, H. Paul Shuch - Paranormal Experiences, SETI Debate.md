@@ -2162,7 +2162,7 @@ Can I give my post office box address for anybody who wants free information?
 People love free information, Stan.
 
 [02:29:36] Stanton Friedman:  
-Yeah, they do. Stan Friedman, post office box nine five eight, Houlton, H O U L T O N, Maine, M E, O four seven three zero dash O nine five eight. Send a self-addressed stamped envelope. You'll get free information, a list of my papers and stuff like that. We even have a thirty dollars special: two books and a CD-ROM. Send checks. Don't can't take credit cards now.
+Yeah, they do. Stan Friedman, post office box nine five eight, Houlton, H O U L T O N, Maine, M E, O four seven three zero dash O nine five eight. Send a self-addressed stamped envelope. You'll get free information, a list of my papers and stuff like that. We even have a $30 special: two books and a CD-ROM. Send checks. Don't can't take credit cards now.
 
 [02:30:06] Art Bell:  
 All right, give give the address again. Nobody ever gets it first time.

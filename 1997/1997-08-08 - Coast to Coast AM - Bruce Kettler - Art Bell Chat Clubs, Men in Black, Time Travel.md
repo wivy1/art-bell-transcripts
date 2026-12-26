@@ -1446,10 +1446,10 @@ How much is your machine?
 Well, I have distributed 60,000 of these machines, one at a time, over the planet in the last six years, ranging at a cost of from a hundred to free.
 
 [01:11:48] Art Bell:  
-A hundred, a hundred dollars.
+A hundred, $100.
 
 [01:11:49] Caller 9:  
-A hundred dollars for the biggest, most intricate, and free for some of the smaller ones. I am creating a foundation.
+$100 for the biggest, most intricate, and free for some of the smaller ones. I am creating a foundation.
 
 [01:11:59] Art Bell:  
 What kind of time machine could you get for free?
@@ -1566,7 +1566,7 @@ Well, all right. What the fidget then is actually the device that allows this to
 Absolutely. It's the first cyclical process technology object that will not break, fail, or wear out in a given lifetime.
 
 [01:18:27] Art Bell:  
-Fine. Then what is a hundred dollar fidget? I mean, I can now understand why a fidget would be basically inexpensive. Is your hundred dollar fidget gold plated or something or what?
+Fine. Then what is a $100 fidget? I mean, I can now understand why a fidget would be basically inexpensive. Is your $100 fidget gold plated or something or what?
 
 [01:18:38] Caller 9:  
 Well, picture a flexible structure that can lay flat, can curl up into a ball, yes, can change into any form or shape at will as the commander commands the thing to do as you manipulate it with your hands, and then as you look at the object and as you receive the light impulses that come off of them, it's quite soothing to your mind. You're able to relax and lose track of time, which enables you to get out of the painful time and move into hopefully a pleasurable time.
@@ -1590,16 +1590,16 @@ Labor intensive.
 It is the amount of work that I have to put into it. A little fidget, I can make 60 of them an hour. It's changed my whole economic picture. All right, I walk into a bike store. Fine, but
 
 [01:19:24] Art Bell:  
-I want to know what is the difference between a free fidget and a hundred dollar fidget?
+I want to know what is the difference between a free fidget and a $100 fidget?
 
 [01:19:32] Caller 9:  
-Well, the hundred dollar fidget, specifically that I was thinking of when I said that.
+Well, the $100 fidget, specifically that I was thinking of when I said that.
 
 [01:19:36] Art Bell:  
 Yes.
 
 [01:19:36] Caller 9:  
-Took me 12 hours to build. The one dollar fidget took me 15 seconds.
+Took me 12 hours to build. The $1 fidget took me 15 seconds.
 
 [01:19:43] Art Bell:  
 All right, that clears it up for me. I appreciate your call, and I'm going to now listen for others who are fidget holders. And who can confirm or deny your story? I mean, you said I will hear from many, many people who have these fidgets, and we'll see. What a night! All right, we're going to break here. I've been asked to play this by so many people. I love this thing. You know what it is, don't you? The theme from the movie Top Gun. Listen to the reference to a secret place in time. Fits right in, doesn't it?

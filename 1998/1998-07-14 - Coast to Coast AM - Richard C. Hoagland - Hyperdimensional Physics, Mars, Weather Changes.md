@@ -1057,13 +1057,13 @@ We have a lot of listeners all over the country, even in New York, they're still
 Oh yeah.
 
 [01:13:23] Richard C. Hoagland:  
-You could fly in. This would be a real show of support. And for folks who can't be there, you know, if you just sent one dollar to the Barwood campaign,
+You could fly in. This would be a real show of support. And for folks who can't be there, you know, if you just sent $1 to the Barwood campaign,
 
 [01:13:33] Art Bell:  
 I know she's like literally down to $1,000 of campaign money.
 
 [01:13:37] Richard C. Hoagland:  
-She is down to a thousand bucks, but if you just sent a dollar,
+She is down to a thousand bucks, but if you just sent $1,
 
 [01:13:39] Art Bell:  
 It's hardly gas money.
@@ -1141,7 +1141,7 @@ And you can send more than a dollar, guys. In fact, you can send up to what? $72
 Yeah, but even if that's all you sent was a. Oh my God!
 
 [01:17:29] Richard C. Hoagland:  
-If just the people listening were to send one dollar, say this is for God, country, and honesty.
+If just the people listening were to send $1, say this is for God, country, and honesty.
 
 [01:17:35] Art Bell:  
 Yep.
@@ -1498,7 +1498,7 @@ Yeah, Knoxville, a little further east.
 Anyway, go ahead, ma'am.
 
 [01:38:34] Caller 1 (Jeannie):  
-Okay. I would like to ask Richard. I intend to send a dollar to Frances to help her, and like you said, if everybody would just do that, it wouldn't hurt anybody, and it would really help her. Could we do the same thing for you to help with whatever you're doing?
+Okay. I would like to ask Richard. I intend to send $1 to Frances to help her, and like you said, if everybody would just do that, it wouldn't hurt anybody, and it would really help her. Could we do the same thing for you to help with whatever you're doing?
 
 [01:38:49] Richard C. Hoagland:  
 That's awfully nice. Actually, we checked with our attorneys, and yes, you may certainly do that.

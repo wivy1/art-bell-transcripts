@@ -484,7 +484,7 @@ We moved to Hutchinson, Kansas. My father rented a house until we could find som
 Yes.
 
 [00:31:56] Caller 12 (Beth):  
-And my sister and I lived with our folks. We went. We decided we wanted to go to the movie one evening. So our folks drove us there, gave us some money, and we got the hour the theater would the movie would be over. Told them they said we'll be back to pick you up. He gave us about a dollar each. We went up to buy the ticket and decided we'd seen the movie, so we went next door and bought a limeade and teen magazine and a comic book. Got a cab and came back home.
+And my sister and I lived with our folks. We went. We decided we wanted to go to the movie one evening. So our folks drove us there, gave us some money, and we got the hour the theater would the movie would be over. Told them they said we'll be back to pick you up. He gave us about $1 each. We went up to buy the ticket and decided we'd seen the movie, so we went next door and bought a limeade and teen magazine and a comic book. Got a cab and came back home.
 
 [00:32:32] Art Bell:  
 Right.

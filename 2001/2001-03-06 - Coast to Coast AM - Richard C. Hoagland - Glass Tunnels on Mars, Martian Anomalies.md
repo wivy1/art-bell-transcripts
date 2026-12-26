@@ -724,7 +724,7 @@ And obviously, all of us who have been laboring in these vineyards for all these
 Sure.
 
 [00:40:36] Richard C. Hoagland:  
-And the thing that struck me and has struck other observers is, in his projected budget, the president has set aside something like a trillion dollars for contingencies. Now, what would you think a manned mission to Mars would fall under?
+And the thing that struck me and has struck other observers is, in his projected budget, the president has set aside something like $1 trillion for contingencies. Now, what would you think a manned mission to Mars would fall under?
 
 [00:40:57] Art Bell:  
 Well, I don't know. I guess that might be a connection. At a time when they're actually cutting funds for earthquake assistance.

@@ -965,7 +965,7 @@ Well, in the past, I've done that, and you know what? I found it to be rather la
 Okay.
 
 [02:02:00] Mark McCandlish:  
-I do have, however, I am willing to put together a reading list of the many technical papers that are available, because believe me, the people who have received the information that I've sent them in the past have indicated that it is extremely advanced, highly technical, and it's over the head of most of the people who've asked for it. So, what I can do is, you know, if they want to send me an envelope, a self-addressed envelope, and a dollar for my time, I'll Xerox a reading list off for them, send it back to them. The address would be Mark McCandlish, M-A-R-K, M-C, capital C, A-N-D, L-I-S-H, and the address is 2205 Hilltop Drive, number 158, and that's in Redding, California, and the zip code here is 96002. I can repeat that if you like.
+I do have, however, I am willing to put together a reading list of the many technical papers that are available, because believe me, the people who have received the information that I've sent them in the past have indicated that it is extremely advanced, highly technical, and it's over the head of most of the people who've asked for it. So, what I can do is, you know, if they want to send me an envelope, a self-addressed envelope, and $1 for my time, I'll Xerox a reading list off for them, send it back to them. The address would be Mark McCandlish, M-A-R-K, M-C, capital C, A-N-D, L-I-S-H, and the address is 2205 Hilltop Drive, number 158, and that's in Redding, California, and the zip code here is 96002. I can repeat that if you like.
 
 [02:02:55] Art Bell:  
 Please.

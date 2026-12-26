@@ -1163,7 +1163,7 @@ Oh yeah, it's good the quakes also. There's something about the structure of a d
 Yeah, goes down like matchsticks, basically, in a big quake. Yeah. A dome, a dome. So some people are getting really serious about this, is what you're telling me.
 
 [01:22:59] Mark Hazlewood:  
-Yeah. In fact, just in the last three weeks, I've run across a website that you, if someone could ask about, because I can't rattle off the top of my head, where people are building rammed earth dome homes for just a thousand dollars. I mean, they're just taking earth. They're putting in sandbags. They're putting barbed wire to hold it together, and then finishing it off. And they look like beautiful little hobbits, you know. And not spending much money doing it. That's the point here, because not everyone.
+Yeah. In fact, just in the last three weeks, I've run across a website that you, if someone could ask about, because I can't rattle off the top of my head, where people are building rammed earth dome homes for just $1,000. I mean, they're just taking earth. They're putting in sandbags. They're putting barbed wire to hold it together, and then finishing it off. And they look like beautiful little hobbits, you know. And not spending much money doing it. That's the point here, because not everyone.
 
 [01:23:29] Art Bell:  
 I've seen some new domes here in Pahrump, where I live. They're building some dome houses. It's kind of neat. And gee, I wonder if this is why they're doing it.

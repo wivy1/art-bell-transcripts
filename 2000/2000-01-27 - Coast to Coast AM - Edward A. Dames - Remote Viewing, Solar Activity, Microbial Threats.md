@@ -1210,7 +1210,7 @@ What, forty nine bucks or something?
 Yes.
 
 [01:40:55] Art Bell:  
-All right. And then there's the full course, six video training session tapes with over 10 hours of instruction in how to do all this, and they're presently offering a seventy dollar discount on the full set of the training tapes. Now, now these tapes will get you to what level of proficiency, Ed, if you follow them as you should.
+All right. And then there's the full course, six video training session tapes with over 10 hours of instruction in how to do all this, and they're presently offering a $70 discount on the full set of the training tapes. Now, now these tapes will get you to what level of proficiency, Ed, if you follow them as you should.
 
 [01:41:26] Edward A. Dames:  
 Intermediate TRV skills in four months. That means an hour a day or an hour every other day for four to six months of training. The way the tapes instruct you to train.
@@ -1973,7 +1973,7 @@ $249.95.
 $249.95. Now this is a course that, when taught in person, used to cost. I don't know what was the years ago when we began? It was
 
 [02:36:01] Edward A. Dames:  
-Forty-five hundred dollars.
+$4,500.
 
 [02:36:02] Art Bell:  
 Forty-five hundred?

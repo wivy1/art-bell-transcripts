@@ -524,7 +524,7 @@ So they got more sense than a Star Trek movie. But anyhow, they got out on a lim
 Sure,
 
 [00:45:54] David Adair:  
-General space, commercial space. So here's a scenario how it works. Let's say you're Ted Turner, and you just called me the director of space program, and you have crawled up my pants. You are so upset because we're already almost a year behind our flight schedule. Well, guess what? You just paid for a 500 million dollar satellite sitting in a hangar going nowhere, and that's bad enough for you, but it's worse. You're losing millions of dollars, tens of millions of dollars a week due to lost subscriptions, due to lost pay-per-view channels, due to the commercials,
+General space, commercial space. So here's a scenario how it works. Let's say you're Ted Turner, and you just called me the director of space program, and you have crawled up my pants. You are so upset because we're already almost a year behind our flight schedule. Well, guess what? You just paid for a $500 million satellite sitting in a hangar going nowhere, and that's bad enough for you, but it's worse. You're losing millions of dollars, tens of millions of dollars a week due to lost subscriptions, due to lost pay-per-view channels, due to the commercials,
 
 [00:46:34] Art Bell:  
 Sure,

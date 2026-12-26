@@ -1314,7 +1314,7 @@ J. Peter Grace.
 And the Great Grace ignored report.
 
 [01:53:49] Jack Anderson:  
-But let me tell you something. We have saved five billion nine hundred million dollars.
+But let me tell you something. We have saved $5.9 billion.
 
 [01:53:59] Art Bell:  
 And could have saved a lot more too.

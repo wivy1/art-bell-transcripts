@@ -1079,7 +1079,7 @@ There there was indeed, but it was not to the degree that we had hoped for. We t
 So how much money do you need to do that?
 
 [01:17:10] Lloyd Pye:  
-Well, to do the diagnostic, it would be in the range of twenty thousand dollars, probably to do it right and to do it at the kind of lab level that we would need
+Well, to do the diagnostic, it would be in the range of $20,000, probably to do it right and to do it at the kind of lab level that we would need
 
 [01:17:18] Art Bell:  
 Twenty grand,
@@ -1094,7 +1094,7 @@ All right,
 We did it. We did the forensic, and it was about seven grand,
 
 [01:17:24] Art Bell:  
-Seven thousand dollars. What does forensic testing tell you?
+$7,000. What does forensic testing tell you?
 
 [01:17:28] Lloyd Pye:  
 Well, what forensic testing can tell you is things like male, female, just general terms, nothing in great detail. But we were hoping that the forensic testing would give us enough of a lead so that we could then make a pitch for the money. As you know, we've got it this far. Go further, take it the rest of the way.
@@ -1838,7 +1838,7 @@ You give out then? Go ahead and give out.
 Sure. Anybody that would like to contribute, it's to the Starchild Project, care of the Truth Seeker Foundation. There's a one eight hundred number 1-800-551-5328, or you can just send a contribution, however small, whatever size, to Box Two Eight Five Five Zero, Two Eight Five Five Zero, San Diego, California Nine Two One Nine Eight. So that would be a check made out or any donation, no cash, please check to the Starchild Project, care of the Truth Seeker Foundation, Box Twenty Eight Five Five Zero, Two Eight Five Five Zero, San Diego Nine Two One Nine Eight. Or you can call 1-800-551-5328.
 
 [02:26:07] Art Bell:  
-All right, I know a bunch of people with a lot of money. Twenty thousand dollars on the one hand is a lot of money. On the other hand, not.
+All right, I know a bunch of people with a lot of money. $20,000 on the one hand is a lot of money. On the other hand, not.
 
 [02:26:16] Lloyd Pye:  
 Well, I've been thinking that for a long time, Art, and it just hasn't it hasn't manifested. So, well,

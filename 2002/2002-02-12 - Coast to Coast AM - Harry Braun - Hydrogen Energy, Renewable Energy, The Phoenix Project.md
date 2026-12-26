@@ -1541,7 +1541,7 @@ I'm just saying that if you're
 On your side, I'm just.
 
 [01:33:48] Harry Braun:  
-If you translate those medical costs into the price of gasoline, it wouldn't be a dollar a gallon. It's we subsidize gasoline, and that's why we're addicted to it because our tax policy.
+If you translate those medical costs into the price of gasoline, it wouldn't be $1 a gallon. It's we subsidize gasoline, and that's why we're addicted to it because our tax policy.
 
 [01:34:01] Art Bell:  
 Okay, let's try this question, Harry.

@@ -2267,7 +2267,7 @@ Like, and also into another realm or dimension or another dimension of conscious
 Well, I've not only heard of that, but I've heard of psychic vampires and a lot more, Neil.
 
 [02:36:47] Neil Slade:  
-Yeah, that reminds me of some things that Carlos Castaneda used to write about, and when he talked about shifting. And one thing I've noticed that people, when they click into their frontal lobes, the world looks different. You see, you pick up things that everybody else is missing. A friend of mine, she clicked into her frontal lobes one day, and she's walking through the campus of Metropolitan State College of Denver, and there were dozens of people there, and she spotted a twenty. I don't know where it came from. She spotted a twenty dollar bill just sitting on the sidewalk. She picked it up. She says, "Who does this belong to?" Nobody, nobody claimed it. No one else saw it.
+Yeah, that reminds me of some things that Carlos Castaneda used to write about, and when he talked about shifting. And one thing I've noticed that people, when they click into their frontal lobes, the world looks different. You see, you pick up things that everybody else is missing. A friend of mine, she clicked into her frontal lobes one day, and she's walking through the campus of Metropolitan State College of Denver, and there were dozens of people there, and she spotted a twenty. I don't know where it came from. She spotted a $20 bill just sitting on the sidewalk. She picked it up. She says, "Who does this belong to?" Nobody, nobody claimed it. No one else saw it.
 
 [02:37:34] Art Bell:  
 Now, there is a miracle.

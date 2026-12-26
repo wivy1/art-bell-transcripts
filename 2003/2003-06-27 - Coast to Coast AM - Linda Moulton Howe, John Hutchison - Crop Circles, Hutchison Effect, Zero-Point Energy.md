@@ -2754,7 +2754,7 @@ Well, I've had U.S. Congressman come right here and talk to me.
 The result of which was
 
 [02:38:37] John Hutchison:  
-How much would it cost to build a unit to power a house? And I gave the estimate of five million dollars research.
+How much would it cost to build a unit to power a house? And I gave the estimate of $5 million research.
 
 [02:38:43] Art Bell:  
 Five million to develop a prototype, you mean?

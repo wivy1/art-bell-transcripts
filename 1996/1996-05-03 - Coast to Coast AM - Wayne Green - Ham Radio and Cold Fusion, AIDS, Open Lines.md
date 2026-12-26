@@ -2756,7 +2756,7 @@ Is is that booklet about money? Should I like send you a couple bucks or-
 Send five.
 
 [02:11:10] Art Bell:  
-Five dollars.
+$5.
 
 [02:11:10] Wayne Green:  
 Right.

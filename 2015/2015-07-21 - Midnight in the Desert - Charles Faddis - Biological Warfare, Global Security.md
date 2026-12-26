@@ -632,7 +632,7 @@ So you left ISIS because it was too depressing. You sure you want to talk about 
 No, I'm good. Let's head right over here. Okay.
 
 [01:13:23] Charles Faddis:  
-No, it's not a good deal. It's a terrible deal. It's a really terrible idea. You know, it's anytime we talk weapons of mass destruction, which for good or for worse, I've worked with for a lot of years. We could get lost in a lot of technical stuff, but just to break this down, I mean, first of all, even if it was effective, even if they actually intended to abide by this, handing them what is it, a hundred billion dollars in frozen assets that they're going to get, opening them up to trade, allowing them to now import the most advanced weapons they want from all over the world, and they'll be flush with cash to buy it.
+No, it's not a good deal. It's a terrible deal. It's a really terrible idea. You know, it's anytime we talk weapons of mass destruction, which for good or for worse, I've worked with for a lot of years. We could get lost in a lot of technical stuff, but just to break this down, I mean, first of all, even if it was effective, even if they actually intended to abide by this, handing them what is it, $100 billion in frozen assets that they're going to get, opening them up to trade, allowing them to now import the most advanced weapons they want from all over the world, and they'll be flush with cash to buy it.
 
 [01:14:04] Art Bell:  
 Right.

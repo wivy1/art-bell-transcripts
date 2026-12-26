@@ -1739,7 +1739,7 @@ Right.
 Okay.
 
 [02:16:50] Caller 12:  
-Now, here's what I can possibly do. You send me a three-dollar priority stamp. I can tape it this Saturday, and send it to you.
+Now, here's what I can possibly do. You send me a $3 priority stamp. I can tape it this Saturday, and send it to you.
 
 [02:17:01] Art Bell:  
 You mean the program?
@@ -1811,7 +1811,7 @@ right? And they, I mean, they talk about him the whole hour. So yes, there is so
 All right, well, if God turns out to be a black man in a tribe in southern Nigeria, it's going to upset a lot of people. I'll tell you right now.
 
 [02:19:23] Caller 12:  
-Well, like I said, you send me a three dollar priority stamp, I will tape it this Saturday and send it to you.
+Well, like I said, you send me a $3 priority stamp, I will tape it this Saturday and send it to you.
 
 [02:19:30] Art Bell:  
 Well, I can probably do it that way. Well, look, I'll contact the cable company.

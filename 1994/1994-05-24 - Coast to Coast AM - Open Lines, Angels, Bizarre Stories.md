@@ -6,9 +6,9 @@
 [00:00:21] Art Bell:  
 From the High Desert and the Great American Southwest. I bid you good evening, good morning in some areas, and welcome to that first and or last hour of Coast to Coast AM PM. which is what I guess I have to call it at this hour. There's not really much choice, is there? Well, good evening, everybody, or good morning. There's a lot of news to talk about. I've got a little bit of station keeping to do first, though, and I think you'll enjoy this. Coming up this Friday night, Saturday morning, will be a man whose name is Preston Nichols, and he will take up the story where Al Bielek left off. Preston Nichols authored a book with Al Bielek entitled The Montauk Project, and he will be here at 11 p.m. on Saturday morning, Friday night, Saturday morning's program. So I guess it would be the Philadelphia Experiment two for us, but it'll be a new angle on it. Preston Nichols, who also was involved in the Philadelphia Experiment, that'll be Friday night, Saturday morning, and I know a lot of you are going to look forward to that.
 
-Well, I see that former Surgeon General Bearded One, Doctor Koop, and President Carter, are calling on the president to initiate begin a two dollar per pack tax on cigarettes. Great guys, great, and they're going to try and pressure the president to go for the two dollar per pack tax, maybe one of them or both will go on a hunger strike once again, establishing more U.S. policy.
+Well, I see that former Surgeon General Bearded One, Doctor Koop, and President Carter, are calling on the president to initiate begin a $2 per pack tax on cigarettes. Great guys, great, and they're going to try and pressure the president to go for the $2 per pack tax, maybe one of them or both will go on a hunger strike once again, establishing more U.S. policy.
 
-And here's a little note from Seattle, Washington, that I thought was appropriate under the circumstances. Art, I hear you on KVI, Hot Talk Seattle. Love it. Call, but can't get through. Thought they can have my cigarettes when they pry them from my cold, dead lips. Keep it up, says Mike Number Eleven. Mike Number Eleven in Seattle. At any rate, there it is. Koop and Carter, the C brothers, want us to have a two dollar per pack tax on cigarettes.
+And here's a little note from Seattle, Washington, that I thought was appropriate under the circumstances. Art, I hear you on KVI, Hot Talk Seattle. Love it. Call, but can't get through. Thought they can have my cigarettes when they pry them from my cold, dead lips. Keep it up, says Mike Number Eleven. Mike Number Eleven in Seattle. At any rate, there it is. Koop and Carter, the C brothers, want us to have a $2 per pack tax on cigarettes.
 
 Also, down in Phoenix, Doc Berry, longtime caller, talk radio pro, I guess you'd call him, Doc Berry, quite liberal, but we've always had a lot of fun sparring back and forth. And I know he can hear me down in Phoenix now on KFYI. Sent me a little box with two rolls of fax paper included, which I thought was very nice of Doc Berry to do. Thank you, Doc. And it says, "Hope the enclosed fax paper fits your machine." Yes, Doc, it does. P.S. If not, please donate to the NRA. Doc, it fits, so I won't do that. But thanks for the paper.
 
@@ -875,7 +875,7 @@ Thank you. I wanted to. Am I on the air now?
 Yes.
 
 [01:04:26] Caller 10 (Marie):  
-Oh, okay. I wanted to make a comment on one of the cigarettes. Don't worry about the two dollar tax because this is going to be a boon for the black market. They can go to all the Indian reservations and other places and just get them for tax free. So I'm sure they'll deliver some to you.
+Oh, okay. I wanted to make a comment on one of the cigarettes. Don't worry about the $2 tax because this is going to be a boon for the black market. They can go to all the Indian reservations and other places and just get them for tax free. So I'm sure they'll deliver some to you.
 
 [01:04:44] Art Bell:  
 Well, maybe, but you know, if they do this, I'm sure they're going to have to figure a way to stop the black market from the reservations, aren't they?

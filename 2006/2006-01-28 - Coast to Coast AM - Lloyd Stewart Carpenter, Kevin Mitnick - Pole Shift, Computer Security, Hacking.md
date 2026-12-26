@@ -2054,7 +2054,7 @@ Oh yeah, that's
 For damn sure. I mean, it's going to
 
 [02:21:42] Kevin Mitnick:  
-Yeah, it's going to be yeah. Well, again, that's with cellular. Remember, the cellular rates were a dollar a minute, you know, 10 years ago.
+Yeah, it's going to be yeah. Well, again, that's with cellular. Remember, the cellular rates were $1 a minute, you know, 10 years ago.
 
 [02:21:50] Art Bell:  
 Right.

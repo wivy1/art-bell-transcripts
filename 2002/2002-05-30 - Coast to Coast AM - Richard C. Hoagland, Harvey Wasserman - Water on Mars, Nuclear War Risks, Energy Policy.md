@@ -2435,7 +2435,7 @@ Well, you're right about that. In 1957, when the Congress wanted private utiliti
 So there you go, Harvey. In a way, you're arguing against yourself. In other words, you're making crushingly important points that argue against the plausibility of what you suggest should occur.
 
 [02:30:37] Harvey Wasserman:  
-Of what? Shutting down a reactor? Shutting down reactors? Well, the point is that they've you know assembled a nine billion dollar fund to insure against an accident that we now know could cost trillions of dollars. I mean, nine billion dollars would be a drop in the bucket. Nobody, there is no private insurance.
+Of what? Shutting down a reactor? Shutting down reactors? Well, the point is that they've you know assembled a $9 billion fund to insure against an accident that we now know could cost trillions of dollars. I mean, $9 billion would be a drop in the bucket. Nobody, there is no private insurance.
 
 [02:30:53] Art Bell:  
 I know, but the movement of government and legislation is to do the exact opposite of what you're suggesting ought to be done.

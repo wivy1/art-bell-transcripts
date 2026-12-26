@@ -1476,7 +1476,7 @@ I see. So they're taking actually from the school lunch program so they can enri
 No. What they're doing is they're taking from the school lunch program to pay for their tax cuts. And you look at the majority of their tax cut. Who are they going for? People who make two hundred more than two hundred thousand dollars a year. They're not going to better the country. Bettering the country would be to do something about the debt. So, so they're not even doing anything about the debt. They're just basically taking for the poor and giving to the rich. And where have we heard that before? Every single time the Republicans get into office, that's their main thing. It doesn't have a damn thing to do with deficit reduction.
 
 [02:22:57] Art Bell:  
-Just about every pundit that I've heard, Charles, says that the president's budget is weak. The president could have done a great deal about the deficit, but he's projected two hundred billion dollar deficits, as they say, far as the eye can see. Why is the president not doing more, Charles?
+Just about every pundit that I've heard, Charles, says that the president's budget is weak. The president could have done a great deal about the deficit, but he's projected $200 billion deficits, as they say, far as the eye can see. Why is the president not doing more, Charles?
 
 [02:23:15] Caller 13 (Charlie):  
 The president has done as has has done as much as any president in the last 20 years, and you know it. It's time for the Republicans to do something.

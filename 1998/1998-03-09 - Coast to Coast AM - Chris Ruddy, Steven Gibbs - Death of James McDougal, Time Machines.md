@@ -560,7 +560,7 @@ When I first had you on, you told me you had a time travel catalog, and I though
 Oh God, I can't even number it. Oh geez, it must have been over three thousand.
 
 [00:41:08] Art Bell:  
-Three thousand. You offer this time travel catalog for what? Dollars still. One dollar. It is still one dollar. So inflation has not hit time. No. All right. I took in this time travel catalog. You of course go into a great explanation about what it is, blah blah blah. But you also have a drawing. I would call it a drawing. It's not exactly a schematic. It's more of a drawing of this. Like a typewriter.
+Three thousand. You offer this time travel catalog for what? Dollars still. $1. It is still $1. So inflation has not hit time. No. All right. I took in this time travel catalog. You of course go into a great explanation about what it is, blah blah blah. But you also have a drawing. I would call it a drawing. It's not exactly a schematic. It's more of a drawing of this. Like a typewriter.
 
 [00:41:40] Steven Gibbs:  
 Yeah, yeah. I would have had a photocopy done of the machine, but that was simpler.
@@ -1553,7 +1553,7 @@ I see. All right.
 Got one of these cheapies.
 
 [01:33:14] Art Bell:  
-All right. I almost don't know what to say to you anymore. Oh, yes, I do. The one cool thing that I have, whether people want to get your machine or not, eventually, is you do have your catalog, Time Travel. Oh yeah. Now, if people want it, it's all of one dollar.
+All right. I almost don't know what to say to you anymore. Oh, yes, I do. The one cool thing that I have, whether people want to get your machine or not, eventually, is you do have your catalog, Time Travel. Oh yeah. Now, if people want it, it's all of $1.
 
 [01:33:27] Steven Gibbs:  
 Yeah.
@@ -1562,7 +1562,7 @@ Yeah.
 For the catalog, I've got one in my hands. How did they get it?
 
 [01:33:31] Steven Gibbs:  
-Oh, they just send one dollar to Steven Gibbs, RR 1, Box 79, Clearwater. That's spelled C L W A T E R, yeah, and then Nebraska, that's abbreviated as NE, right, and then the zip is 68726, and my time machine sells for $360.
+Oh, they just send $1 to Steven Gibbs, RR 1, Box 79, Clearwater. That's spelled C L W A T E R, yeah, and then Nebraska, that's abbreviated as NE, right, and then the zip is 68726, and my time machine sells for $360.
 
 [01:33:59] Art Bell:  
 Ooh, that's pretty pricey.
@@ -1988,7 +1988,7 @@ But wouldn't you become one with the Lord, because you would be omnipresent, and
 Oh, well, I think that a lot hinges on the aspect of faith. You know, this ain't this unit is no substitute for faith. Faith has to come from within.
 
 [01:58:57] Art Bell:  
-Oh, that's a good place for us to end it, Steven. Listen, I'm going to give out your address, folks. You can get a time travel catalog, which I guarantee is great to have on your coffee table, even if you never get a machine, by writing to, sending one dollar to Steven Gibbs. What, G-I-B-B-S?
+Oh, that's a good place for us to end it, Steven. Listen, I'm going to give out your address, folks. You can get a time travel catalog, which I guarantee is great to have on your coffee table, even if you never get a machine, by writing to, sending $1 to Steven Gibbs. What, G-I-B-B-S?
 
 [01:59:15] Steven Gibbs:  
 Yeah, yeah, Steven. Yeah, G-I-B-B-S. That's

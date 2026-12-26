@@ -659,7 +659,7 @@ All right. So the advice you would both give your union is go ahead and let ther
 Correct.
 
 [00:52:33] Caller 6:  
-Also, let me point out one thing on this new contract, and that is that UPS, in sort of a roundabout way, on a part timer they're offering them a dollar an hour raise plus a $1,500 bonus. Okay. And when you're a part timer and you're going to school, $1,500 is a lot of money. You bet. So if you know it's I'm not saying this is what they're doing, but it's almost like buying a vote. You know, if you think about it. I mean, in sort of a roundabout way, it is. But I still think it would be defeated if it was put out for a vote. Well, rather it be that way than let Bill Clinton.
+Also, let me point out one thing on this new contract, and that is that UPS, in sort of a roundabout way, on a part timer they're offering them $1 an hour raise plus a $1,500 bonus. Okay. And when you're a part timer and you're going to school, $1,500 is a lot of money. You bet. So if you know it's I'm not saying this is what they're doing, but it's almost like buying a vote. You know, if you think about it. I mean, in sort of a roundabout way, it is. But I still think it would be defeated if it was put out for a vote. Well, rather it be that way than let Bill Clinton.
 
 [00:53:09] Art Bell:  
 I would think that the longer time goes by.

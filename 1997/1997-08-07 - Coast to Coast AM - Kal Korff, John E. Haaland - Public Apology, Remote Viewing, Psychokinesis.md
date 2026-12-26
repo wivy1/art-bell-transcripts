@@ -440,7 +440,7 @@ I'm Larry up in Minneapolis, Minnesota.
 Yes, sir.
 
 [00:31:37] Caller 6 (Larry):  
-And I heard on the radio today that there are fish dead. I believe it's either in the Mississippi or in the Minnesota River. They do not know what was caused by it, but they're checking into it. If they had 2 mile stretch and like a hundred fifty thousand dollar fishery program totally wiped out, that was one thing. So we don't know yet, but we'll see what happens. Another thing is on these crop circles.
+And I heard on the radio today that there are fish dead. I believe it's either in the Mississippi or in the Minnesota River. They do not know what was caused by it, but they're checking into it. If they had 2 mile stretch and like a $150,000 fishery program totally wiped out, that was one thing. So we don't know yet, but we'll see what happens. Another thing is on these crop circles.
 
 [00:32:01] Art Bell:  
 Yes.
@@ -2126,7 +2126,7 @@ How are you guys tonight? I was so excited hearing you talk about Castroville. I
 I think everybody lived there once. Well, then you know the giant artichoke, right?
 
 [02:56:23] Caller 18 (Lynn):  
-Oh, I know, and I love them so much that just they're very expensive over here, and I used to get them by old bagful for a dollar. Really upsetting. Anyway, I am so excited about Dr. Haaland's talk tonight because I have actually lived this way most of my life, in that my the things that you think about, you create or you create the space for them to occur, has been a running thought that has guided me for years. And so to hear someone actually put it into words and be able to somehow prove that is just wonderful. Thank you very much, Doctor Haaland.
+Oh, I know, and I love them so much that just they're very expensive over here, and I used to get them by old bagful for $1. Really upsetting. Anyway, I am so excited about Dr. Haaland's talk tonight because I have actually lived this way most of my life, in that my the things that you think about, you create or you create the space for them to occur, has been a running thought that has guided me for years. And so to hear someone actually put it into words and be able to somehow prove that is just wonderful. Thank you very much, Doctor Haaland.
 
 [02:57:06] John E. Haaland:  
 Well, thank you. I really think I appreciate your deep understanding of it.

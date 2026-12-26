@@ -652,7 +652,7 @@ They can call any time. It's a toll free, 24-hour number.
 1-800-777-3454. Is that right?
 
 [01:09:13] Frank Joseph:  
-That's correct. And if they do call from the show, then we're going to give them a two dollar discount if they buy a set.
+That's correct. And if they do call from the show, then we're going to give them a $2 discount if they buy a set.
 
 [01:09:20] Art Bell:  
 All right.
@@ -1012,7 +1012,7 @@ Well, I'm used to that. I'm a nightcrawler by nature.
 You're a nightcrawler. Well, we crawl in the night. I'll tell you that. All right. Very good. I want also to give you another opportunity to plug your book. So plug them.
 
 [01:39:04] Frank Joseph:  
-Thank you. Well, if anybody is interested in either Atlantis in Wisconsin or the Lost Pyramids of Rock Lake, these are two volumes discussing the same things we've been talking about here. They can order them from Galde Press. Here's the number: it's 1-800-777-3454. You get a free catalog, and anybody calling in from this show gets a two dollar discount if they buy the two as a set.
+Thank you. Well, if anybody is interested in either Atlantis in Wisconsin or the Lost Pyramids of Rock Lake, these are two volumes discussing the same things we've been talking about here. They can order them from Galde Press. Here's the number: it's 1-800-777-3454. You get a free catalog, and anybody calling in from this show gets a $2 discount if they buy the two as a set.
 
 [01:39:32] Art Bell:  
 That's an awfully good deal. Give the number one more time.

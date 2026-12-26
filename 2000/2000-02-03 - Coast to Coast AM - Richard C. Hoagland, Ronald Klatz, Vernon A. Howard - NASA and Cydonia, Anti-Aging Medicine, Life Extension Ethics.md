@@ -140,7 +140,7 @@ At the end of this promo, lo and behold, a face on Mars emerges from the reddene
 Now,
 
 [00:09:35] Richard C. Hoagland:  
-So there's no doubt, unequivocally, boys and girls, this is a movie, a hundred and twenty million dollar movie, which by the way is very tetrahedral, about Cydonia, except no one picked up the phone and said to those of us who've labored in the vineyards, "What do you think we ought to stick in this thing?" Since it's, of course, only fiction.
+So there's no doubt, unequivocally, boys and girls, this is a movie, a $120 million movie, which by the way is very tetrahedral, about Cydonia, except no one picked up the phone and said to those of us who've labored in the vineyards, "What do you think we ought to stick in this thing?" Since it's, of course, only fiction.
 
 [00:09:56] Art Bell:  
 Well, look, I can understand they might make a movie without consulting you. I understand that, but I can't understand once the movie is made that those who are putting down links and references to people with respect to Cydonia and Mars, in particular, and Cydonia specifically, there's no way they could overlook your name unless they did so intentionally.
@@ -1702,7 +1702,7 @@ Oh yes. But what's the alternative? A closed debate or a technology without crit
 Probably a closed debate. You know, I think that's probably what's going to happen. Gentlemen, hold on. We'll be right back. This seems like an appropriate piece of bumper music. In a democracy, close to that anyway. A democracy, right? Republic. A lot of free will out there.
 
 [02:21:40] Art Bell:  
-Was so relevant that I really had to do it twice. Coming out as well. Good morning, everybody. Dr. Ronald Klatz is here. He's probably the world's authority on anti-aging, and with him, on the other side of the table, but in discussion, is Dr. Vernon Howard, addressing the ethical, moral dilemmas that are going to come very quickly with this. No question about it. Anyway, it seemed appropriate. Okay, I'm getting a lot of inquiries, so let me do this. One of our guests, Dr. Ronald Klatz, a president and founder of the American Academy of Anti-Aging Medicine, has made an offer, and that is a package of information for you, probably worth about twenty-five dollars. He says, "Free, no charge." He's going to be able to do that for about the first five hundred to one thousand people. He says, "I bet they're coming fast." Here's the number in case you missed it earlier. It's a free number too. It's 877-477-9577. Boy, is it going to be busy? That's 1-877-477-9577. Once again, Doctor Klatz and Doctor Howard, gentlemen, welcome back.
+Was so relevant that I really had to do it twice. Coming out as well. Good morning, everybody. Dr. Ronald Klatz is here. He's probably the world's authority on anti-aging, and with him, on the other side of the table, but in discussion, is Dr. Vernon Howard, addressing the ethical, moral dilemmas that are going to come very quickly with this. No question about it. Anyway, it seemed appropriate. Okay, I'm getting a lot of inquiries, so let me do this. One of our guests, Dr. Ronald Klatz, a president and founder of the American Academy of Anti-Aging Medicine, has made an offer, and that is a package of information for you, probably worth about $25. He says, "Free, no charge." He's going to be able to do that for about the first five hundred to one thousand people. He says, "I bet they're coming fast." Here's the number in case you missed it earlier. It's a free number too. It's 877-477-9577. Boy, is it going to be busy? That's 1-877-477-9577. Once again, Doctor Klatz and Doctor Howard, gentlemen, welcome back.
 
 [02:23:39] Vernon A. Howard:  
 Thank you.
@@ -2470,7 +2470,7 @@ We do it all the time. I have patients who are on this program who are in their 
 All right, listen. This program is ending. We're flat out of time. So, a final word.
 
 [03:22:34] Ronald Klatz:  
-Give that last number again, or could you give that number again so people can call? Of course, for that free twenty-five dollar package, huh?
+Give that last number again, or could you give that number again so people can call? Of course, for that free $25 package, huh?
 
 [03:22:40] Art Bell:  
 1-877-477-9577. And, uh, Dr. Howard, any final words?
