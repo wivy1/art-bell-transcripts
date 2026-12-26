@@ -1386,16 +1386,34 @@ I know, but if it just kept beeping and beeping and beeping,
 It can only do that for a maximum of about two hours here because the Arecibo telescope is so big.
 
 [01:54:44] Art Bell:  
-People should understand the Arecibo telescope does not move. Right. So they're sitting there wondering, well, then how do you move on and off a star if you're dependent on just sort of pointing where the Earth is going?
+People should understand the Arecibo telescope does not move.
+
+[01:54:50] Seth Shostak:  
+Right.
+
+[01:54:50] Art Bell:  
+So they're sitting there wondering, well, then how do you move on and off a star if you're dependent on just sort of pointing where the Earth is going?
 
 [01:54:57] Seth Shostak:  
-Yeah, exactly. I mean, it looks like it's just aiming straight up,
+Yeah, exactly. I mean, it looks like it's just aiming straight up, which wouldn't be very interesting.
 
 [01:54:59] Art Bell:  
-Which would be very interesting. The answer to that is
+And so the answer to that is?
 
 [01:55:02] Seth Shostak:  
-The answer to that is that the receiver, which is sort of hung above the telescope, does move. It's on the tracks. It's on tracks, so we can move that receiver around, and that, of course, changes where you're looking in the sky. Not by a whole lot, by about a maximum of 20 degrees one way or 20 degrees the other way. Okay, which is kind of you know the size of a couple of constellations. But what that means then is if you're looking at a star, you know, you got to catch it when it's more or less overhead, and you only get a couple of hours before you can't point in its direction anymore. So we'd get excited for a couple of hours, and then we'd have to wait till the morrow get it again.
+The answer to that is that the receiver, which is sort of hung above the telescope, does move. It's on the tracks. It's on tracks, so we can move that receiver around, and that, of course, changes where you're looking in the sky. Not by a whole lot, by about a maximum of 20 degrees one way or 20 degrees the other way.
+
+[01:55:22] Art Bell:  
+Mm-hmm.
+
+[01:55:23] Seth Shostak:  
+Okay, which is kind of you know the size of a couple of constellations. But what that means then is if you're looking at a star, you know, you got to catch it when it's more or less overhead, and you only get a couple of hours before you can't point in its direction anymore.
+
+[01:55:37] Art Bell:  
+Mm-hmm.
+
+[01:55:37] Seth Shostak:  
+So we'd get excited for a couple of hours, and then we'd have to wait till tomorrow and get it again.
 
 [01:55:41] Art Bell:  
 I see. All right, I want to hit you with some massive questions here. You are familiar with the name Zecharia Sitchin, right?

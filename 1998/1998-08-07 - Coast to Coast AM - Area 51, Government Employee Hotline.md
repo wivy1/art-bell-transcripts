@@ -688,34 +688,70 @@ And you have flown in them?
 Yeah. You're aware of that stuff.
 
 [00:30:26] Art Bell:  
-What was it? Of course I am.
+What was it? Of course I am. What was it?
 
 [00:30:27] Caller 5:  
-What was? Well, I'll tell you.
+We- Well, I'll tell you, give you an example.
 
 [00:30:29] Art Bell:  
-Give me an example.
+Wha-
 
 [00:30:29] Caller 5:  
-It happened in the summer of '90. Okay. 1990. We were taking off from Palmdale. Okay. Yes. We had two F-15s on our wingtips, and the tower cleared the two F-15s to take off. They couldn't see us, and when we were airborne, we were joined by something else and something else, and
+It happened in the summer of '90.
+
+[00:30:32] Art Bell:  
+Okay.
+
+[00:30:33] Caller 5:  
+1990. We were taking off from Palmdale. Okay?
+
+[00:30:38] Art Bell:  
+Yes.
+
+[00:30:39] Caller 5:  
+We had two F-15s on our wingtips, and the tower cleared the two F-15s to take off. They couldn't see us, and when we were airborne, we were joined by something else and something else, and-
 
 [00:30:56] Art Bell:  
-Something else and something else and something else. Hehehe, undescribed,
+Something else and something else.
+
+[00:30:57] Caller 5:  
+And something else.
+
+[00:30:58] Art Bell:  
+Hehehe, undescribed?
 
 [00:31:00] Caller 5:  
-Undescribed. And we headed out over the Pacific. Okay, okay. We got 200 miles off. Russian aircraft met us because they knew we were coming.
+Undescribed.
+
+[00:31:01] Art Bell:  
+All right.
+
+[00:31:01] Caller 5:  
+And we headed out over the Pacific. Okay?
+
+[00:31:05] Art Bell:  
+Okay.
+
+[00:31:05] Caller 5:  
+We got 200 miles off. Russian aircraft met us because they knew we were coming.
 
 [00:31:10] Art Bell:  
 Russian aircraft.
 
 [00:31:11] Caller 5:  
-Russian aircraft knew we were coming.
+Russian aircraft knew we were coming. Okay?
 
 [00:31:14] Art Bell:  
-Okay. Now that implies wait a minute. That's 1990. That that implies cooperation between the U.S. and Russia.
+Now that implies-
+
+[00:31:15] Caller 5:  
+And-
+
+[00:31:15] Art Bell:  
+Wait a minute. That's 1990. That that implies cooperation between the U.S. and Russia, the Soviet-
 
 [00:31:24] Caller 5:  
-The so there was no cooperation. They were just dogging us to see what we were flying.
+There was no cooperation. They were just dogging us to see what we were flying.
 
 [00:31:28] Art Bell:  
 Ah.

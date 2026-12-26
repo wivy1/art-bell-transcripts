@@ -1163,10 +1163,22 @@ That's right.
 And you've got to go into in a situation, even if you're going to do that, where where the outcome is is clearly going to be.
 
 [01:53:05] Art Bell:  
-All correct, Craig. Now, we did this by ourselves. We did more or less. I mean, we mixed a few in, but we did it by ourselves. We did it for the
+All correct, Craig.
 
-[01:53:13] Craig Winn:  
-We did it for the fourth reason, which is the only other reason that any nation ever goes to war,
+[01:53:06] Craig Winn:  
+Okay. Now, the fourth- fourth reason-
+
+[01:53:06] Art Bell:  
+But we did this by ourselves.
+
+[01:53:09] Craig Winn:  
+We did.
+
+[01:53:10] Art Bell:  
+More or less. I mean, we mixed a few in, but we did it by ourselves, basically.
+
+[01:53:12] Craig Winn:  
+We did it for the- we did it for the fourth reason, which is the only other reason that any nation ever goes to war,
 
 [01:53:16] Art Bell:  
 And that would be

@@ -1247,10 +1247,16 @@ We could have every car, every aircraft, every train, every ship, all running on
 All right. What about the oil companies?
 
 [01:19:40] Harry Braun:  
-The oil companies will be leading the charge. They already are. They're running full-page ads in major news magazines, including the New York Times, et cetera, promoting hydrogen. They're gonna. In other words, the oil
+The oil companies will be leading the charge. They already are. They're running full-page ads in major news magazines, including the New York Times, et cetera, promoting hydrogen.
 
-[01:19:56] Art Bell:  
-In other words, the oil companies are going to be able to make the conversion and be the producers of hydrogen. Is that correct?
+[01:19:52] Art Bell:  
+Mm-hmm.
+
+[01:19:54] Harry Braun:  
+They're gonna- they're- nothing's gonna happen to them.
+
+[01:19:55] Art Bell:  
+In other words, the oil- in other words, the oil companies are going to be able to make the conversion and be the producers of hydrogen. Is that correct?
 
 [01:20:08] Harry Braun:  
 That is correct. They will become hydrogen companies.

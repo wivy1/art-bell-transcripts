@@ -1127,10 +1127,10 @@ Oh, I agree, and I'm in the same fix now with the handy talkies and so forth.
 Of course, we all are. We all are. So how do we take? How do we take a youngster and bring them up so that they can not only understand but participate in current technology?
 
 [00:56:28] Wayne Green:  
-Well, we do have some kits that are awfully good and a lot of fun. MFJ has some great ones. Ramsey has some great ones, and so forth. But we can't go down to the corner store like we used to be able to. And they don't even have
+Well, we do have some kits that are awfully good and a lot of fun. MFJ has some great ones. Ramsey has some great ones, and so forth. But we can't go down to the corner store like we used to be able to, and find-
 
 [00:56:43] Art Bell:  
-They don't even have parts anymore.
+They don't even have- they don't even have parts anymore.
 
 [00:56:45] Wayne Green:  
 Exactly. And there's a good reason for this. They don't use parts for making radio equipment anymore. They have modules.
@@ -1142,7 +1142,13 @@ Yep.
 So there aren't any parts.
 
 [00:56:55] Art Bell:  
-Even in the military, when people go through military tech schools, I can tell you right now, they're module replacers, is what they are.
+Even in the military,
+
+[00:56:57] Wayne Green:  
+Right.
+
+[00:56:57] Art Bell:  
+When people go through military tech schools, I can tell you right now, they're module replacers, is what they are.
 
 [00:57:03] Wayne Green:  
 Exactly. No, the electronic technician that we knew 50 years ago is gone.

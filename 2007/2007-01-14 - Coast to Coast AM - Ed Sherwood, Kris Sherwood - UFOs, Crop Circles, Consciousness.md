@@ -613,13 +613,22 @@ More people to do the same.
 I know, I understand that, and it works. My question, Ed and Kris, is why, if these are very advanced beings, either from our future or from some other world, some other star system, why toy around with appearing to people like Ed and Kris Sherwood and others, well-meaning people? What's the point of doing this as opposed to real contact? Contact with our government leaders, contact with our civilization, official contact. What are they doing?
 
 [01:09:46] Ed Sherwood:  
-Well, there's all kinds of contact going on. Plus, multiple extraterrestrial civilizations have been testing our sociological response for decades with sightings over major centers of population. In many cases, they can see how we are. I mean, we're a very aggressive species, and we're full of unresolved issues of our own. I mean, the issue of the subject of contact is an extremely delicate thing. I think, from their perspective, especially since if you're really advanced, then you do not want to offend free will. You do not want to just arrive and start revealing how it all is, or how it is for you, and in such a way that it would make us feel very insignificant. I think that they have demonstrated now for decades, and this is something that's accelerating, increasing, and I think that we are all heading towards a global mass externalization of UFOs in our near future. I don't know when; I'm not putting any time on that. But just watching what is happening and looking at what's happened over the last few decades, seeing that UFOs are an increasing phenomenon, increasing over centuries of population, too. I mean, they obviously want to be seen. Some of these intelligences. I mean, how can they do some of the things we would like them to do if we cannot even acknowledge they exist? I mean, you and I and many of the listeners to this show acknowledge they exist, but
+Well, there's all kinds of contact going on. Plus, multiple extraterrestrial civilizations have been testing our sociological response for decades with sightings over major centers of population. In many cases, they can see how we are. I mean, we're a very aggressive species, and we're full of unresolved issues of our own. I mean, the issue of the subject of contact is an extremely delicate thing. I think, from their perspective, especially since if you're really advanced, then you do not want to offend free will. You do not want to just arrive and start revealing how it all is, or how it is for you, and in such a way that it would make us feel very insignificant. I think that they have demonstrated now for decades, and this is something that's accelerating, increasing, and I think that we are all heading towards a global mass externalization of UFOs in our near future. I don't know when; I'm not putting any time on that. But just watching what is happening and looking at what's happened over the last few decades, seeing that UFOs are an increasing phenomenon, increasing over centers of population, too. I mean, they obviously want to be seen. Some of these intelligences. I mean, how can they do some of the things we would like them to do if we cannot even acknowledge they exist? I mean, you and I and many of the listeners to this show acknowledge they exist, but
 
 [01:11:33] Art Bell:  
 Well, one of the reasons it's hard to acknowledge they exist is because we get fuzzy little pictures, or even even some pretty good video. And I acknowledge that you've got some pretty good video, but that's it's not enough in the modern world, and you and I both know it. People don't accept what they cannot prove, and we have not yet proven it.
 
+[01:11:56] Ed Sherwood:  
+Well-
+
 [01:11:56] Kris Sherwood:  
-Well, well, we all know also that the evidence most likely exists in vast quantities. It's just not being given to us. Well, it's not being
+Well, we all know also that the evidence most likely exists in vast quantities. It's just not being given to us.
+
+[01:12:02] Ed Sherwood:  
+Oh, it does! Well, it-
+
+[01:12:03] Kris Sherwood:  
+It's not being given to the public.
 
 [01:12:04] Ed Sherwood:  
 It's not being presented on mainstream television, but it definitely exists. I mean,
@@ -1012,10 +1021,10 @@ Yes, Mister.
 Your entire life is an insultation.
 
 [02:03:57] Caller 13 (J.C.):  
-Well, you had that man on earlier that was claiming to be one of my disciples was not one of my disciples. He was a liar, a Canadian operative, and he was just trying to discredit me. Let me tell you that all of my disciples are well and accounted for, except for Edna, who has been taken away from me by pornography. And that people are talking about talking to plants. That sounds actually, I thought it was a
+Well, you had that man on earlier that was claiming to be one of my disciples was not one of my disciples. He was a liar, a Canadian operative, and he was just trying to discredit me. Let me tell you that all of my disciples are well and accounted for, except for Edna, who has been taken away from me by pornography. And that people are talking about talking to plants. That sounds to me like they're all smoking reefer!
 
-[02:04:19] Art Bell:  
-I thought it was a motorcycle that took her away.
+[02:04:17] Art Bell:  
+Actually, I thought it was a- I thought it was a motorcycle that took her away.
 
 [02:04:21] Caller 13 (J.C.):  
 That's right, that's right. A dirty, filthy, flea bitten biker mongrel, no good. That was was part of your. It was all part of your.

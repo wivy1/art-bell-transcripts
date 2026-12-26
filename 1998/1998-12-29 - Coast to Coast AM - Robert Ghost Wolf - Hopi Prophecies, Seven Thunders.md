@@ -1389,13 +1389,19 @@ And just below that, we have another enhancement, which shows that this is obvio
 All right, Keith, if you could retrieve the animated GIF for us, and also you said the following image.
 
 [01:47:46] Robert Ghost Wolf:  
-Just below that. Just below that on the same page, which is page 4, and what he has is another enhancement of it, a larger enhancement, where we try to correct the pixelization.
+Just below that. Just below that on the same page, which is page 4, and what he has
+
+[01:47:51] Art Bell:  
+Mm-hmm.
+
+[01:47:52] Robert Ghost Wolf:  
+Is another enhancement of it, a larger enhancement, where we try to correct the pixelization.
 
 [01:47:57] Art Bell:  
-Okay, and so what you're saying is, whatever this is, it's
+Okay, and so what you're saying is, whatever this is, it's, um-
 
-[01:48:01] Robert Ghost Wolf:  
-Whatever this is. It's not behaving like a planet. At one point, we were told that they were registration marks. I don't believe registration marks dance.
+[01:48:04] Robert Ghost Wolf:  
+Whatever this is, it's not behaving like a planet. At one point, we were told that they were registration marks. I don't believe registration marks dance.
 
 [01:48:15] Art Bell:  
 Dance? Well, I'll look forward to seeing that animated GIF. Hold on, Robert. We'll see what we can do. We'll see if Keith has it. Because if he doesn't, he's not going to be able to get it. The site is already swamped. And I must admit, the first SOHO photo-if you look at it-you know that thing looks like a lot of stuff, but not Mars. I'm Art Bell. This is Coast to Coast AM.

@@ -2102,10 +2102,10 @@ Well, that's part of it. Okay. It also has to do with the fact that the only way
 Well, the problem is there is no capstone. There's a missing.
 
 [02:46:36] Caller 9:  
-Well, the capstone actually was found. It was found buried in a socket next to the Great Pyramid. It was. It was taken, and there's a, it's actually in the Museum of Cairo, but it's not on display. There's a mock-up of it on display. Okay.
+Well, the capstone actually was found. It was found buried in a socket next to the Great Pyramid. It was. It was taken, and there's a, it's actually in the Museum of Cairo, but it's not on display. There's a mock-up of it on display. And-
 
 [02:46:58] Richard C. Hoagland:  
-Now the point of it being older is
+Okay, now, now the point of it being older is?
 
 [02:47:00] Caller 9:  
 The point of it being older is that the entire system that's been constructed around Orion, Osiris, Isis, Horus, Orion, and so forth.

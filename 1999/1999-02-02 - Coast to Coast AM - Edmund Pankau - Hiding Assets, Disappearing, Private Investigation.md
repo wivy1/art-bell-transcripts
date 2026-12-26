@@ -1324,13 +1324,19 @@ I would say at least that, yes.
 At least that. And so, what might be your mission in such a case?
 
 [01:15:25] Edmund Pankau:  
-Well, my mission in such a case is to document that this person created the steps for their bankruptcy with the knowledge and intent to avoid the debts of their creditors. In other words, if you can prove
+Well, my mission in such a case is to document that this person created the steps for their bankruptcy with the knowledge and intent to avoid the debts of their creditors. In other words-
 
-[01:15:44] Art Bell:  
-If you can prove that and go to a judge, then you can have the bankruptcy invalidated, and they got to pay off.
+[01:15:42] Art Bell:  
+And if you can prove- if you can prove that and go to a judge, then you can have the bankruptcy invalidated, and they got to pay off?
 
 [01:15:49] Edmund Pankau:  
-Yes, yes, they will strike the bankruptcy, and even if they go through bankruptcy, the debt will not be voided. Any debt that is found to be related to fraud cannot be discharged through bankruptcy.
+Yes, yes, they will strike the bankruptcy, and even if they go through bankruptcy,
+
+[01:15:55] Art Bell:  
+Mm-hmm.
+
+[01:15:55] Edmund Pankau:  
+The debt will not be voided. Any debt that is found to be related to fraud cannot be discharged through bankruptcy.
 
 [01:16:03] Art Bell:  
 Fascinating. So, at that point, you've created a client who needs to come to you to disappear, probably, right?

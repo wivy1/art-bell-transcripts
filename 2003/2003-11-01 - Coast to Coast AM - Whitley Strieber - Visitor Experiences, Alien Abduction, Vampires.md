@@ -1052,10 +1052,10 @@ To Dreamland, to my radio, to my website.
 Yes, yes, yes.
 
 [01:15:42] Whitley Strieber:  
-Well, if you want to, please do.
+Well, if you want to, please do. I mean, I can't think-
 
 [01:15:43] Art Bell:  
-I mean, I can't. No, meant you.
+No, no, I meant you, you.
 
 [01:15:46] Whitley Strieber:  
 I am.
@@ -1070,10 +1070,16 @@ Well, I could, but I don't need to. I already know what the interview says.
 All right.
 
 [01:15:54] Whitley Strieber:  
-Anyway, this is a very, very strong case because it's indistinguishable from a real event because it was a real event
+Anyway, this is a very, very strong case because it's indistinguishable from a real event because it was a real event.
 
 [01:16:01] Art Bell:  
-Because it was a real event. Of course it was. All right. Well, since you are yourself an abductee.
+Because it was a real event, yeah.
+
+[01:16:02] Whitley Strieber:  
+Of course it was.
+
+[01:16:03] Art Bell:  
+All right. Well, any- since you're- you are yourself an abductee.
 
 [01:16:10] Whitley Strieber:  
 Now what happened in my case is is I'll let me tell you.
