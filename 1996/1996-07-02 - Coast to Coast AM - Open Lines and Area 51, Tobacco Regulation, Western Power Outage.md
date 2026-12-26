@@ -1765,7 +1765,7 @@ I agree.
 Okay, thanks a lot.
 
 [01:52:59] Art Bell:  
-Thank you, and I wish I could be, I would feel different about it, but I don't. Maybe that's why I just don't talk about politics that much. Although in the last few days I have been, it's unavoidable. When when something like the Couric interview occurs, it's unavoidable. It underscores again to me the relative hopelessness of the situation, and I'm just not happy about it. Not going to pretend with you. I'm not happy about it. First time caller line, you're on the air. Hi.
+Thank you, and I wish I could be, I would feel different about it, but I don't. Maybe that's why I just don't talk about politics that much. Although in the last few days I have been, it's unavoidable. When something like the Couric interview occurs, it's unavoidable. It underscores again to me the relative hopelessness of the situation, and I'm just not happy about it. Not going to pretend with you. I'm not happy about it. First time caller line, you're on the air. Hi.
 
 [01:53:40] Caller 33 (Cliff):  
 Art Bell.

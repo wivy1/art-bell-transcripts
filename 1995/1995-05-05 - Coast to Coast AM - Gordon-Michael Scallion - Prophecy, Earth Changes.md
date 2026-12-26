@@ -1694,7 +1694,7 @@ The two things that I see that are going to make a difference for people to get 
 In other words, listen to yourself.
 
 [02:36:10] Gordon-Michael Scallion:  
-Listen to yourself, and the other thing is, is learn to become part of your community. Community is going to what's going to make the difference when when difficult times come.
+Listen to yourself, and the other thing is, is learn to become part of your community. Community is going to what's going to make the difference when difficult times come.
 
 [02:36:21] Art Bell:  
 Gordon, I appreciate the world record interview. As always, you're great to interview. This has been a classic, Gordon. Thank you.

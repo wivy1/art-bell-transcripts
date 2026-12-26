@@ -356,7 +356,7 @@ The military's response on that is essentially that other records were destroyed
 What authority would it normally take to destroy, to order a destruction?
 
 [00:27:04] Steven Schiff:  
-Actually, if if these are permanent records, there is no such authority.
+Actually, if these are permanent records, there is no such authority.
 
 [00:27:07] Art Bell:  
 There is no.

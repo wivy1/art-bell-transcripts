@@ -2093,7 +2093,7 @@ All right, hold it right there. I, I, I would only say to you, ma'am, that if, i
 I agree.
 
 [01:59:51] Art Bell:  
-That's just me and cats. You know me and cats. If, if one of my cats hates somebody, I don't want that person around. Now, what can you tell us about cats, Evelyn?
+That's just me and cats. You know me and cats. If one of my cats hates somebody, I don't want that person around. Now, what can you tell us about cats, Evelyn?
 
 [02:00:00] Evelyn Paglini:  
 Cats are highly intuitive, highly sensitive, and apparently this cat of hers is trying to protect her and warn her that the individual whose presence there is is one of negativity and possibly wants to do this woman harm. So I would suggest she listen to the cat and not get too close to the person.

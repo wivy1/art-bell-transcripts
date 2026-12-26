@@ -1049,7 +1049,7 @@ Well, we're all for that anyway. Okay. Thank you and good night, gentlemen. Than
 Boy, what a report that was.
 
 [01:13:08] Art Bell:  
-Yeah. Yeah. What a report that was. And if if you listen carefully to Captain Carl, he sounded like he did not want to believe what he saw and was reaching out. This is my interpretation. And was reaching out for any other explanation that that might that just might explain it.
+Yeah. Yeah. What a report that was. And if you listen carefully to Captain Carl, he sounded like he did not want to believe what he saw and was reaching out. This is my interpretation. And was reaching out for any other explanation that that might that just might explain it.
 
 [01:13:27] Peter Davenport:  
 Yeah. And I think properly so, because we do not know what that object was. We don't know what those three lights were. Anomalous? Yes, they were anomalous, but that doesn't mean that they necessarily came from somewhere other than this planet. I suspect there are a lot of things that our military and our intelligence agencies are working on that I guess conceivably could explain that. But it comes back to the points that both those gentlemen made, and that is why would they do it over Dallas? Why would they be flying in commercial air lanes and not be talking to the air traffic control system? Why would they not show up on radar? Why did they not have a transponder? Right. Why are their lights anomalous? Why did they not have standard lighting systems to alert other aircraft. I mean, if because of any one of those anomalies, if they bump into somebody up there and cause a disaster, then the people who put it there are on the hook for liability.

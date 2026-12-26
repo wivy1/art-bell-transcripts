@@ -1885,7 +1885,7 @@ Yeah, it would be great a great symbol, you know. And I love the Watergate and a
 There are people who take me constantly the wrong way. You've got to listen to me. I've got a very dry kind of weird, weird sense of humor. I appreciate your call. All right, all right. We're coming up on the hour, and I'm going to go see. I'm going to take another stab at my fax machine. You're listening to the best in live overnight spontaneous talk radio from Octopus Central. We'll be right back.
 
 [02:12:11] Art Bell:  
-Good morning, everybody. I'm Art Bell, and this is Open Line, unscreened talk radio. I have very mixed feelings about machines. Maybe somebody was right when when they were talking about it being from the devil. I'll have a new attitude in the morning, I'm sure, or a new machine. East of the Rockies, you're on the air. Hello.
+Good morning, everybody. I'm Art Bell, and this is Open Line, unscreened talk radio. I have very mixed feelings about machines. Maybe somebody was right when they were talking about it being from the devil. I'll have a new attitude in the morning, I'm sure, or a new machine. East of the Rockies, you're on the air. Hello.
 
 [02:12:34] Caller 26:  
 Yes, Art. I was wanting to maybe speak to you about the O.J. Simpson trial.

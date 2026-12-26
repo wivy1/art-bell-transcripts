@@ -288,7 +288,7 @@ NBC got it all right. I think they did a really fantastic job with the story. Th
 Yeah, I'm really not. Legally, you know, I'm not an attorney, and and
 
 [00:48:19] Patrick Combs:  
-I'm not either. But but let me tell you what I you know they did. I got a cashier's check when when they insisted that it had legally become mine. A teller did, you know, but it was you know they said by law the check can no longer come back because it's been your in your account so long. Huh. So I got a cashier's check. Well, then I began to wonder, you know, maybe the teller didn't know the law. So I ended up in a law library reading law books for the first time on bank checks. And I was reading the definitive law book, and it was in there that I learned I have a legal right to the money three different ways.
+I'm not either. But but let me tell you what I you know they did. I got a cashier's check when they insisted that it had legally become mine. A teller did, you know, but it was you know they said by law the check can no longer come back because it's been your in your account so long. Huh. So I got a cashier's check. Well, then I began to wonder, you know, maybe the teller didn't know the law. So I ended up in a law library reading law books for the first time on bank checks. And I was reading the definitive law book, and it was in there that I learned I have a legal right to the money three different ways.
 
 [00:48:54] Art Bell:  
 Are you going to get a lawyer?

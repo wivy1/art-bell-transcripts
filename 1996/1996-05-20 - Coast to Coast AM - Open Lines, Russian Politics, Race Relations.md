@@ -2760,7 +2760,7 @@ And half black, half Puerto Rican. So I can take it from Hispanic side and the b
 All right.
 
 [02:34:03] Caller 43 (Wesley):  
-I get kind of. I'm not really too surprised about the attitude that everybody has because I run into it a lot, and it just shows. Because to me, it just shows that a lot of people are ignorant and they just haven't picked up book to really educate themselves. To say that one race owns the country and everybody else, we all come from different areas, and we all deserve to be here. That's what makes America, you know, the great country it is. And to me, economics has a lot to do with the situation. It seems like when when people run out of work or the jobs are hard to find, they tend to blame other races for the problems that they have.
+I get kind of. I'm not really too surprised about the attitude that everybody has because I run into it a lot, and it just shows. Because to me, it just shows that a lot of people are ignorant and they just haven't picked up book to really educate themselves. To say that one race owns the country and everybody else, we all come from different areas, and we all deserve to be here. That's what makes America, you know, the great country it is. And to me, economics has a lot to do with the situation. It seems like when people run out of work or the jobs are hard to find, they tend to blame other races for the problems that they have.
 
 [02:34:47] Art Bell:  
 Oh, we're good in America. We blame everybody else for everything.

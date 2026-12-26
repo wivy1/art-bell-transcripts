@@ -2601,7 +2601,7 @@ Oh God, you did it too.
 Yeah,
 
 [02:07:25] Art Bell:  
-That's see, that's the danger. If if ratings are taken away from stations, there's going to be a fight. If income is taken away, there's going to be a war. So you have rulemaking. What is your rulemaking proposal, Rodger?
+That's see, that's the danger. If ratings are taken away from stations, there's going to be a fight. If income is taken away, there's going to be a war. So you have rulemaking. What is your rulemaking proposal, Rodger?
 
 [02:07:40] Rodger Skinner:  
 Well, I've been studying this issue for years. I've been working on the rulemaking petition for about two years, and finally got it on file and got very quick action. Within two weeks, the FCC assigned it a rulemaking number. Basically, my petition will answer, I hope, several questions. I bring the technical issues to bear. I have an engineering consulting firm. I understand the technical issues involved, so that it won't cause interference. I've worked in radio for many years. I understand the business end of it. I've sold advertising. I've been on the air. You know, sort of like you had done it, done it all, and what I hope to do is solve several problems.

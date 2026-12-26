@@ -1100,7 +1100,7 @@ Elaine, I actually have a background of about 20 plus years researching these an
 Yeah. Well, it kind of surprised me because my little boy said, "Wow, what was that?" You know, and you could see the hair down below the shirt, and he was tall. I mean, and then the blue shirt-I thought, "Wow, I just remember the blue flannel shirt." He must have took it off somebody's clothesline.
 
 [01:29:56] Caller 7 (Max):  
-Sure. Yeah. Yeah. You find that stuff in the ditches and out in the brush all the time. I did have a couple questions for you, if if you don't mind.
+Sure. Yeah. Yeah. You find that stuff in the ditches and out in the brush all the time. I did have a couple questions for you, if you don't mind.
 
 [01:30:03] Elaine:  
 Sure.

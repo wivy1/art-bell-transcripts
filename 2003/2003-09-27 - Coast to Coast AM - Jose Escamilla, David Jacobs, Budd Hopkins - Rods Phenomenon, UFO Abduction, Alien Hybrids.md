@@ -419,7 +419,7 @@ Well, I think that that they are in in especially in related to the abduction ph
 Huh. I suppose to conduct a successful abduction, one has to know something about the target, right?
 
 [00:49:26] David Jacobs:  
-Well, yes, and and of course, people are abducted throughout the course of their lives from infancy on, as Budd actually first discovered many years ago, and so therefore when when hybrids deal with them, they deal with them for long periods of time.
+Well, yes, and and of course, people are abducted throughout the course of their lives from infancy on, as Budd actually first discovered many years ago, and so therefore when hybrids deal with them, they deal with them for long periods of time.
 
 [00:49:47] Art Bell:  
 A hybrid. Let's define a hybrid. When you two say hybrids, what do you mean? Either one of you.

@@ -748,7 +748,7 @@ Yeah. It- yeah, it gives us a scale.
 [01:04:26] John Zajac:  
 Yeah. Another example, you could take all the masonry required to build a highway lane from San Francisco to New York, 8 feet wide and 6 inches thick, and put it inside the Great Pyramid.
 
-In fact, when, when we look at New York with all its tall skyscrapers, we're reminded that it's built on Manhattan Island because Manhattan is rock, and we needed a good base, if you will, to hold up the weight of those large structures. But when you consider that even the Twin Tower is only 4 feet 10 inches tall next to the Great Pyramid, you gotta wonder what's under the Great Pyramid.
+In fact, when we look at New York with all its tall skyscrapers, we're reminded that it's built on Manhattan Island because Manhattan is rock, and we needed a good base, if you will, to hold up the weight of those large structures. But when you consider that even the Twin Tower is only 4 feet 10 inches tall next to the Great Pyramid, you gotta wonder what's under the Great Pyramid.
 
 Well, the first coincidence, and I'm very willing to accept it as a coincidence, is that only a few places on Earth could hold the Great Pyramid, and the Great Pyramid just happens to be built on a flat granite mountain, the height of which is the same height as the sand, so that the pyramid could be built on top of it at what we would call ground level, and that that would represent the foundation of the Great Pyramid.
 

@@ -1179,7 +1179,7 @@ Sold, and
 These things are a million miles away from the people that are doing these things, Marianne.
 
 [02:29:10] Caller 27 (Marianne):  
-Well, it does require us to pray for them. That is why we believe in redemptive suffering. My suffering, like your mass consciousness shows, also speak to that. That if if I am willing to take on my suffering for the sake of someone else's soul, then I can offer that up, and that is part of the redemptive suffering of salvation. The work of salvation.
+Well, it does require us to pray for them. That is why we believe in redemptive suffering. My suffering, like your mass consciousness shows, also speak to that. That if I am willing to take on my suffering for the sake of someone else's soul, then I can offer that up, and that is part of the redemptive suffering of salvation. The work of salvation.
 
 [02:29:42] Art Bell:  
 Okay, well maybe Marianne, maybe that's how we propagate the opposite of evil. It may be that prayer and what Marianne was talking about is the way you propagate the opposite or counter it. I don't know. The reason we may be seeing more of all of this is that one is propagating more than the other? I don't know. I'm, you know, I'm sort of tossing ideas around myself. I don't know. I don't want to come off as knowing or thinking I know more than anybody else does about all of this. Wildcard line four, Roz in Minnesota.

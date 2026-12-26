@@ -385,7 +385,7 @@ I am right now in commute between Nashville and Knoxville, Tennessee.
 All right, glad to have you.
 
 [00:41:23] Caller 3 (Corey):  
-My name is Corey, and I have a couple for you if if I have time.
+My name is Corey, and I have a couple for you if I have time.
 
 [00:41:26] Art Bell:  
 Well, give me your best shot first.

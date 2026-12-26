@@ -1674,7 +1674,7 @@ Oh, well, there are several kinds of aliens often described. The most commonly d
 Do these beings exist? Well, I would say the answer is I don't know. But the reports are very, very frequent. And so, if these people who are reporting them aren't crazy, then we have to assume it's possible that they could exist.
 
 [02:09:12] Art Bell:  
-They would be my least favorite. If, if you're talking about ones to meet up with, I'm not wild about reptiles anyway.
+They would be my least favorite. If you're talking about ones to meet up with, I'm not wild about reptiles anyway.
 
 On the toll-free line, you're on the air with Michael Lindemann. Hello.
 

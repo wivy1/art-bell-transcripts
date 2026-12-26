@@ -11,7 +11,7 @@ From the high desert and the great American Southwest, I bid you all good evenin
 Nice to be with you again, Art.
 
 [00:03:59] Art Bell:  
-Great to have you. We're going to have to treat this, though. I know the claw has been under investigation for a long time. Really, this is going to be more the story of how things are investigated the real way. When when something anomalous shows up, it doesn't happen frequently enough. You know, they go in drawers and closets, and they're forgotten, and they're never investigated properly. So let's tell the story of the claw.
+Great to have you. We're going to have to treat this, though. I know the claw has been under investigation for a long time. Really, this is going to be more the story of how things are investigated the real way. When something anomalous shows up, it doesn't happen frequently enough. You know, they go in drawers and closets, and they're forgotten, and they're never investigated properly. So let's tell the story of the claw.
 
 [00:04:24] Roger Leir:  
 Well, Art, this is a non implant case that we've been investigating for some years now, and as far as abduction cases go, it probably has more physical evidence than any case in the books that are on record, and that's why I got interested in it. And I don't mind to say the name because people will recognize it if they've been following so long. So this we're talking about the Gary Lowrey case.

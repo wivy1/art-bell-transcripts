@@ -236,7 +236,7 @@ In fact, perhaps even more of the time, precisely because deeply buried in acade
 Yes.
 
 [00:39:18] Art Bell:  
-Your discipline. Now, now I'm sure a little bell went off in your head when when you heard that the most fertile area for taking some of this for cloning would be in that area of great growth. Does that intrigue you with regard to cancer research?
+Your discipline. Now, now I'm sure a little bell went off in your head when you heard that the most fertile area for taking some of this for cloning would be in that area of great growth. Does that intrigue you with regard to cancer research?
 
 [00:39:34] Kevin FitzGerald:  
 Oh, tremendously. This could be a fascinating animal model for looking into that very thing, because the amazing thing is, since this was an adult animal.
