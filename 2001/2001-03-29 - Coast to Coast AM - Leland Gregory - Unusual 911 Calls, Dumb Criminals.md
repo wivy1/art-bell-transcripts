@@ -4694,16 +4694,25 @@ Okay, thanks. I'm waiting over here. All right?
 Okay.
 
 [02:14:00] Unknown Speaker 67 (recording):  
-Okay, thanks. Bye.
+Okay, thank you.
 
 [02:14:01] Unknown Speaker 66 (recording):  
-Bye-bye.
+Thanks. Bye-bye.
+
+[02:14:02] Unknown Speaker 67 (recording):  
+Bye.
 
 [02:14:02] Unknown Speaker 24 (recording):  
 Eight five, code six, one oh five North Avenue fifty-two.
 
 [02:14:07] Art Bell:  
-And so he couldn't tell whether it was an elephant or a little deer.
+And so they couldn't tell whether it was an- he couldn't tell whether it was an elephant or a-
+
+[02:14:10] Leland Gregory:  
+Elephant or a little deer.
+
+[02:14:11] Art Bell:  
+Or a little deer.
 
 [02:14:12] Leland Gregory:  
 I always wanted to put that one right in front of Joe versus the Deer.
