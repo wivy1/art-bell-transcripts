@@ -2522,10 +2522,16 @@ Well, good morning, Art. This is Bill from Portland. I haven't talked to you in 
 Hi, Bill.
 
 [02:58:12] Caller 2 (Bill):  
-You know, since you changed your hours, cut off at 3 o'clock, I used to get a whole.
+You know, since you changed your hours, cut off at 3 o'clock, I used to get a hold of you be- after 3, and-
 
 [02:58:17] Art Bell:  
-You'd be after three, and well, that's true. I'm off. I'm off then. Yeah, three o'clock.
+Well, that's true. I'm off. I'm off then.
+
+[02:58:21] Caller 2 (Bill):  
+Yeah.
+
+[02:58:22] Art Bell:  
+3 o'clock.
 
 [02:58:22] Caller 2 (Bill):  
 Hey, a good question for you. You know, you're keen on radio and all that.
@@ -2534,13 +2540,19 @@ Hey, a good question for you. You know, you're keen on radio and all that.
 I'm keen on radio.
 
 [02:58:29] Caller 2 (Bill):  
-Why is it some of the stations, you know, I'm in Portland. We have KEX.
+Why is it that some of the stations, you know, I'm in Portland. We have KEX.
 
 [02:58:33] Art Bell:  
-Yeah, listening on that, right?
+Yes.
+
+[02:58:34] Caller 2 (Bill):  
+I listen to you on that.
+
+[02:58:35] Art Bell:  
+Right.
 
 [02:58:35] Caller 2 (Bill):  
-How does that handle with three letters, KEX, versus the four letters of whatever K something something something?
+How does that handle with three letters, KEX, versus the four letters of whatever K something something something something?
 
 [02:58:43] Art Bell:  
 All right, I'd be glad to answer that for you. Not always, but generally, a three letter call like KEX or WLS in Chicago, for example, would denote radio stations that are very old, long in the tooth, have been around a long time, original licensees. In other words, in the beginning, they only needed three letters. Actually, in the beginning, people used initials, but then it moved into three letters. And of course, as the number of radio stations grew, the three letters would no longer do because they simply didn't have enough of them. So they moved to four, and then divided it roughly or generally, but not completely, at the Mississippi. W's on one side, K's on the other. But the answer to your question is that, of generally, it would tell you it's a very old, venerable radio station. East of the Rockies, you're on the air.

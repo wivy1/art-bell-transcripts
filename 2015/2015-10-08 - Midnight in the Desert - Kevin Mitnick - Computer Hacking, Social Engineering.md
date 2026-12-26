@@ -2045,7 +2045,16 @@ Yeah. No, I agree with you.
 All right. Hello there. You're on the air with Kevin Mitnick.
 
 [02:21:27] Caller 12:  
-Hello, Art, and hello, Kevin. Kevin, could you talk about the fun times you used to have on four three five? It was a radio repeater. Your ham radio days. You used to shut up. How you used to shut up, Art? Have you ever heard of four three five?
+Hello, Art, and hello, Kevin. Kevin, could you talk about the fun times you used to have on four three five? It was a radio repeater. Your ham radio days.
+
+[02:21:35] Kevin Mitnick:  
+Oh yeah.
+
+[02:21:36] Caller 12:  
+And how you used to shut off our- how you used to shut off people's-
+
+[02:21:39] Kevin Mitnick:  
+Hey, hey, Art, have you ever heard of four three five?
 
 [02:21:41] Art Bell:  
 Yeah, I know all about four three five, Southern California. Yes.
@@ -2060,13 +2069,19 @@ Is it still raging, caller?
 Yes, it is. It's in Southern California, obviously. You know that, and we always have fun on the air. But Kevin, you should tell people about people used to dare you to shut their home phones off. Oh yeah, Richard Burton would shut off. Yeah.
 
 [02:22:12] Kevin Mitnick:  
-Have you ever heard of Richard Burton, Art? I mean, he was a pretty. He was the only one that I think was prosecuted by the FCC.
+Have you ever heard of Richard Burton, Art?
+
+[02:22:14] Art Bell:  
+Oh yeah.
+
+[02:22:14] Kevin Mitnick:  
+I mean, he was a pretty- you know, he was the only one that I think was prosecuted by the FCC.
 
 [02:22:19] Art Bell:  
-Anyway,
+Um.
 
 [02:22:20] Kevin Mitnick:  
-Anyway, when I was during my younger years, me and Burton used to go at it, and I think at one time I turned off his phone or something when I was like fifteen. But anyway, that's a longer story.
+Anyway. Anyway, when I was during my younger years, me and Burton used to go at it, and I think at one time I turned off his phone or something when I was like fifteen. But anyway, that's a longer story.
 
 [02:22:32] Art Bell:  
 Yes, you know the FCC is beginning to shut down a bunch of field offices. A lot of people are not all that happy about that fact, and then of course there's others in Southern California that are happy.

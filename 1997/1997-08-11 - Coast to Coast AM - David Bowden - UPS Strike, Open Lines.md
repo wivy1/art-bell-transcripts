@@ -1133,10 +1133,28 @@ Yeah,
 I believe it started out at about $11, $11.30 an hour, and then I reached top pay in two years.
 
 [01:11:07] Caller 8 (Byron P. Moore):  
-See what the guy was talking about? What that some of the part timers have been there like 17 years who have like $16 an hour, and what he was talking about is they would go back down, starting from $11 an hour. That's what he was talking about.
+See what the guy was talking about? What that some of the part timers have been there like 17 years who have like $16 an hour.
+
+[01:11:14] Caller 12:  
+Okay.
+
+[01:11:14] Caller 8 (Byron P. Moore):  
+And what he was talking about is they would go back down, starting from $11 an hour. That's what he was talking about.
 
 [01:11:21] Caller 12:  
-Okay, well, yeah, but that's still their choice. You know, I mean, there's a lot of there's a lot of part timers out there that want to be part timers. Okay, there's a lot of guys that are going to school and UPS pays them good money and they got great benefits, and that's what they want to do. You know, now I just particularly I got lucky. I was in the right place at the right time, and I got hired to full time in three years. So I was well, I was the exception to the rule.
+Okay, well-
+
+[01:11:21] Caller 8 (Byron P. Moore):  
+See what I'm getting at?
+
+[01:11:22] Caller 12:  
+Yeah, but that's still their choice. You know, I mean-
+
+[01:11:24] Caller 8 (Byron P. Moore):  
+That's true. This is true.
+
+[01:11:25] Caller 12:  
+There's a lot of- there's a lot of part timers out there that want to be part timers. Okay, there's a lot of guys that are going to school and UPS pays them good money and they got great benefits, and that's what they want to do. You know, now I just particularly I got lucky. I was in the right place at the right time, and I got hired to full time in three years. So I was well, I was the exception to the rule.
 
 [01:11:43] Caller 8 (Byron P. Moore):  
 Okay,

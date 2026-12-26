@@ -2038,13 +2038,13 @@ At first I thought it was my friend messing around.
 Well, usually it's somebody trying to sell me something. I mean, how do you know?
 
 [02:02:39] Caller 18 (Brian):  
-At four in the morning.
+At 4 in the morning?
 
 [02:02:41] Art Bell:  
-Oh, they'll call. Well, not two, not. Or in the morning,
+Oh, they'll call. Well, not two, not-
 
-[02:02:44] Caller 18 (Brian):  
-And not only that, we checked the caller ID. It happened three times that night, right after where my friend had gotten up, walked out in the other room. He thought I was messing around. I'm like, no, and I thought he was messing around. No, the phone wasn't in their room. The phone wasn't nowhere. In the morning, the phone ended up being found in the bathroom. So that's weird, right there. We checked the caller ID. There was no recollection of a call coming in at that point in time in the morning or anything. And having three times a very weird voice. I guess like also the my friend's girlfriend that lives here said the ghost is like she's seen it before. A hag, old lady.
+[02:02:43] Caller 18 (Brian):  
+4 in the morning. And not only that, we checked the caller ID. It happened three times that night, right after where my friend had gotten up, walked out in the other room. He thought I was messing around. I'm like, no, and I thought he was messing around. No, the phone wasn't in their room. The phone wasn't nowhere. In the morning, the phone ended up being found in the bathroom. So that's weird, right there. We checked the caller ID. There was no recollection of a call coming in at that point in time in the morning or anything. And having three times a very weird voice. I guess like also the my friend's girlfriend that lives here said the ghost is like she's seen it before. A hag, old lady.
 
 [02:03:29] Art Bell:  
 A hag? Did you say a hag?
