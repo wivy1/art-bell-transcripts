@@ -1405,7 +1405,7 @@ Right. On a t- well, we call tally book.
 Right. Well, you're talking an honest election, sir, and it's the only way it is.
 
 [01:16:15] Caller 8:  
-My election is honest and the rest of these are ill not honest
+Well, how come my election is honest and the rest of these are ill- not honest?
 
 [01:16:19] James Collier:  
 Correct. You, you are what we want to go back to.
@@ -1420,7 +1420,7 @@ Oh, well-
 Well, I don't know about that.
 
 [01:16:28] Caller 8:  
-You're making money off of it, and elections are honest. The people are honest. There's too many people in the line of chain counting these ballots for one honest person to say, "Whoa, wait a minute! There's something wrong here."
+You wrote the book, you're making money off of it, and elections are honest. The people are honest. There's too many people in the line of chain counting these ballots for one honest person to say, "Whoa, wait a minute! There's something wrong here."
 
 [01:16:43] James Collier:  
 I appreciate what you're saying, but you are India, Israel, and and Great Britain all are democracies that use paper ballots only, just like you do. But the rest of this country uses computers. So to say all people are honest, I appreciate your godliness, sir, but they're not.
@@ -1516,10 +1516,16 @@ So I didn't conspire with anybody. It's all true, and if you read the book, you'
 Well, sir, I don't read. I don't believe everything I read.
 
 [01:19:15] James Collier:  
-Well, then I mean, I read a great deal, and
+Well, then I-
+
+[01:19:16] Caller 9:  
+I mean, I read a great deal-
+
+[01:19:17] James Collier:  
+I can't deal with you, but there's no-
 
 [01:19:17] Caller 9:  
-There's no way that I can believe everything.
+And I- and there's no way that I can believe everything that I read.
 
 [01:19:20] James Collier:  
 Well, then go out and investigate how the votes counted.
@@ -3321,16 +3327,16 @@ They have secret friends in Hollywood.
 Okay, and how do people of my stature, who has no secret friends, get to see these movies? Like these people who get-
 
 [02:43:09] Art Bell:  
-They pay anywhere from $5 to $10 and go into the theater and see them. That
+They pay anywhere from $5 to $10 and go into the theater and see them. That doesn't-
 
 [02:43:13] Caller 34:  
-Doesn't. I'm talking about that doesn't
+I'm talking about-
 
 [02:43:14] Art Bell:  
-Include the babysitter at
+That doesn't include the babysitter.
 
 [02:43:16] Caller 34:  
-The same time of the at the same time the critics are watching them because they they get to watch them before everyone else does.
+At the same time of the- at the same time the critics are watching them, because they get- they get to watch them before everyone else does.
 
 [02:43:23] Art Bell:  
 Well, that's true. You mean the premieres,
