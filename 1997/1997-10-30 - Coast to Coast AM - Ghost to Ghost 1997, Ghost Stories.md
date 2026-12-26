@@ -316,13 +316,23 @@ Prosecutor Gerard Leone.
 We are obviously pleased and satisfied with the verdict. I just like to underscore one point, and that is this: that my concern remains the same as it was the first day I took this case over, and that is with Debbie, Sunny, and Brendan Eappen, that they are able to recover from all of this.
 
 [00:56:54] Jason Walker:  
-A jury has been selected for the trial of Oklahoma City bombing suspect Terry Nichols. On that panel, seven women and five men. Opening statements get underway Monday. A gag order in the Paula Jones sexual harassment suits against President Clinton. A judge has ordered attorneys from both sides to stop discussing the case outside the courtroom. This is USA Radio News. Congress being warned that much of America can expect a rather abnormally dangerous weather conditions this winter because of the weather system in the Pacific known as El Nino. Of the National Oceanic and Atmospheric Administration says there's still much to be learned about this weather phenomenon.
+A jury has been selected for the trial of Oklahoma City bombing suspect Terry Nichols. On that panel, seven women and five men. Opening statements get underway Monday. A gag order in the Paula Jones sexual harassment suits against President Clinton. A judge has ordered attorneys from both sides to stop discussing the case outside the courtroom. This is USA Radio News. Congress being warned that much of America can expect a rather abnormally dangerous weather conditions this winter because of the weather system in the Pacific known as El Nino. Dr. Elbert Friday of the National Oceanic and Atmospheric Administration says there's still much to be learned about this weather phenomenon.
 
 [00:58:38] Elbert W. Friday (recording):  
 The El Nino situation that exists today is indeed being blamed for everything, and yet we have to be very careful that we don't overattribute meteorological and hydrological events to this particular pattern.
 
 [00:58:51] Jason Walker:  
-President Clinton is stepping up his efforts to win special authority to negotiate trade deals in preparation for votes in Congress next week on the legislation. Mr. Clinton will argue for fast track trade negotiation authority in a speech later Friday in Florida. Ford is recalling more than a million vehicles for safety reasons, including F Series full size pickups, Expeditions, and Navigators. This is USA Radio News. Representatives of the Chinese government joined Secretary of Commerce William Daley on Capitol Hill Thursday to sign a deal in which Beijing will purchase at least 50 jetliners from Boeing. We want all Americans to know that trade and trade with China means a better and more prosperous future, not only for Boeing, but for all of our suppliers that are based in every state of this country. That's Boeing CEO Phil Condit. On Wall Street Thursday, Dow Industrials lost 125 points. Very heavy trading. The Nasdaq, meanwhile, was down 32 points. Be wary of those scanners in some stores in California. Consumer group says people in that state are being overcharged $250 million annually because of mistakes by the checkout scanners. Jason Walker with news on the USA Radio Network.
+President Clinton is stepping up his efforts to win special authority to negotiate trade deals in preparation for votes in Congress next week on the legislation. Mr. Clinton will argue for fast track trade negotiation authority in a speech later Friday in Florida. Ford is recalling more than a million vehicles for safety reasons, including F Series full size pickups, Expeditions, and Navigators. This is USA Radio News. Representatives of the Chinese government joined Secretary of Commerce William Daley on Capitol Hill Thursday to sign a deal in which Beijing will purchase at least 50 jetliners from Boeing.
+
+
+
+[01:00:02] Phil Condit (recording):  
+We want all Americans to know that trade and trade with China means a better and more prosperous future, not only for Boeing, but for all of our suppliers that are based in every state of this country.
+
+
+
+[01:00:21] Jason Walker:  
+That's Boeing CEO Phil Condit. On Wall Street Thursday, Dow Industrials lost 125 points. Very heavy trading. The Nasdaq, meanwhile, was down 32 points. Be wary of those scanners in some stores in California. Consumer group says people in that state are being overcharged $250 million annually because of mistakes by the checkout scanners. Jason Walker with news on the USA Radio Network.
 
 [01:00:56] Unknown Speaker 1 (recording):  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
