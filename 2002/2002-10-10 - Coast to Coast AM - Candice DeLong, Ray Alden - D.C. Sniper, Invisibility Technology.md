@@ -1045,7 +1045,7 @@ Right. When you get into articulated components, and you need to tell one compon
 That's moving faster than the eye can essentially.
 
 [01:17:15] Ray Alden:  
-That gets you into problems of speed now.
+Right. That gets you into problems of speed now.
 
 [01:17:17] Art Bell:  
 Uh huh.

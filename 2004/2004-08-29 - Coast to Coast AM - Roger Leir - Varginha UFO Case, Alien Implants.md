@@ -923,7 +923,7 @@ But good Lord, Doctor, if all you're telling me is true, this should be headline
 Well, I think you're right, and I get asked this all the time. But you know, what do you read in the newspapers? Kerry's war record.
 
 [01:15:00] Art Bell:  
-I know. I know.
+Yeah, I know. I know.
 
 [01:15:02] Roger Leir:  
 I haven't finished. They really intrigue you when we do X-ray diffraction on the naturally the object contains iron because of its you know magnetic properties. You would expect that. So when we do X-ray diffraction on the iron, we find that the iron is amorphous.
@@ -2081,13 +2081,25 @@ Yes.
 Yes, I am. Can I ask you a question?
 
 [02:47:44] Art Bell:  
-Turn off your radio, please. That's number one. And then I've got a guest. So do you have a question for my guest?
+Turn off your radio, please. That's number one.
+
+[02:47:46] Caller 13:  
+Yes.
+
+[02:47:47] Art Bell:  
+And then I've got a guest. So do you have a question for my guest?
 
 [02:47:51] Caller 13:  
 No, I had a question from last weekend.
 
 [02:47:53] Art Bell:  
-Okay, well that's right. I appreciate it, but that's not appropriate at the moment. Wildcard line, you're on the air with Dr. Roger Leir. Hello. Very short on time here.
+Okay, well that's-
+
+[02:47:54] Caller 13:  
+Lightning strikes.
+
+[02:47:55] Art Bell:  
+Right. I appreciate it, but that's not appropriate at the moment. Wildcard line, you're on the air with Dr. Roger Leir. Hello. Very short on time here.
 
 [02:48:02] Caller 14:  
 Hey, Dr. Leir and Art.

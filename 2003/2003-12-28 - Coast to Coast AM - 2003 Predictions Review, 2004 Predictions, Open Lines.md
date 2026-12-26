@@ -550,7 +550,7 @@ Well, one reason it would change the way everybody thinks would be that there ha
 Well, you know, 2012. It could be the next time. It sure seems like there's a lot of evidence pointing that way.
 
 [00:28:30] Art Bell:  
-Six, it shall be, sir. Thank you.
+Number six, it shall be, sir. Thank you.
 
 [00:28:32] Caller 6 (AJ):  
 Thank you.
@@ -973,13 +973,19 @@ Okay.
 I think Saddam Hussein will be murdered or attempted when they try to take him to trial.
 
 [00:49:12] Art Bell:  
-You know something? I'm really I am still surprised and shocked that we got Saddam alive. Yeah. I mean, I am just shocked. I said
+You know something? I'm really I am still surprised and shocked that we got Saddam alive.
+
+[00:49:22] Caller 12 (Jolene):  
+Yeah.
+
+[00:49:22] Art Bell:  
+I mean, I am just shocked. I-
 
 [00:49:24] Caller 12 (Jolene):  
-To him to not go down without a fight, and he was just down in the hole cowering.
+I said to him to not go down without a fight, and he was just down in the hole cowering.
 
 [00:49:30] Art Bell:  
-I know the whole thing is pretty weird, but even so, and I know I shouldn't say this because we are the United States and we don't kill rulers of other countries. But I thought surely when we found him, there would be some sort of standing secret order that he should trip, you know, and probably hit the wall or some metal object real hard.
+Yeah. I know the whole thing is pretty weird, but even so, and I know I shouldn't say this because we are the United States and we don't kill rulers of other countries. But I thought surely when we found him, there would be some sort of standing secret order that he should trip, you know, and probably hit the wall or some metal object real hard.
 
 [00:49:50] Caller 12 (Jolene):  
 Yeah.

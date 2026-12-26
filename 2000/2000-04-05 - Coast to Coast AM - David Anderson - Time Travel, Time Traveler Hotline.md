@@ -242,7 +242,7 @@ It basically it went away. He had what was called the Lafosse Plan, which slaves
 So, boy, in your dimension, we have a lot more land. I mean, we swallowed Canada in one quick bite, and then a lot of Mexico as well, huh?
 
 [00:16:01] Caller 1 (Robert):  
-Well, the Confederate States took Mexico. We took Mexico, and then what you call the United States took Canada. Yes.
+Well, the Confederate States took Mexico. We took Mexico, and then what you call the United States took Canada. Yes, sir.
 
 [00:16:09] Art Bell:  
 So you all were rebels with a real cause.
@@ -260,7 +260,13 @@ Well, that was quite a while ago.
 I know that's what they say here too. So, what is the future for this dimension? Is it a rosy one or
 
 [00:16:31] Caller 1 (Robert):  
-I don't know. I'm kind of a booby one. I guess the thing that we're most surprised about, since we've went to a lot of dimensions with this level of technology, is the lack of space travel that you have done. I've seen other, I guess, I've seen other areas with the same tech level or the same technology that you have, and they have already put. They already have a colony on the moon. They've already landed people at Mars. They're towing asteroids.
+I don't know.
+
+[00:16:31] Art Bell:  
+Some kind of a poopy one?
+
+[00:16:33] Caller 1 (Robert):  
+I guess the thing that we're most surprised about, since we've went to a lot of dimensions with this level of technology, is the lack of space travel that you have done. I've seen other, I guess, I've seen other areas with the same tech level or the same technology that you have, and they have already put. They already have a colony on the moon. They've already landed people at Mars. They're towing asteroids.
 
 [00:17:04] Art Bell:  
 Listen here, I'm pressed by the clock. I've got to take a break. Do you want to hold on? You're really an interesting person.

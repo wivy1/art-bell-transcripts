@@ -137,7 +137,7 @@ Oh, you did.
 Yeah.
 
 [00:17:30] Art Bell:  
-I'll hold that email. We're at the bottom of the hour. That's a good place to hang everybody up, which I love doing. Peter Gersten is here, so Bob Bigelow shot an email off to Peter on this subject. This is really really interesting. What do you think R.J. Reynolds is doing by doing something like this? I mean, what are they trying to accomplish? Certainly not selling cigarettes, unless they came up with some sort of percentage of abductees who are smokers, it's a complete puzzle. We will be right back. Sorry.
+I'll hold that email. We're at the bottom of the hour. That's a good place to hang everybody up, which I love doing. Peter Gersten is here, so Bob Bigelow shot an email off to Peter on this subject. This is really really interesting. What do you think R.J. Reynolds is doing by doing something like this? I mean, what are they trying to accomplish? Certainly not selling cigarettes, right? Unless they came up with some sort of percentage of abductees who are smokers, it's a complete puzzle. We will be right back. Sorry.
 
 [00:18:42] Art Bell:  
 Once again, we have the R.J. Reynolds Tobacco Company in some markets taking out an ad in newspapers, in which they state, "If aliens are smart enough to travel through space, why do they keep abducting the dumbest people on Earth?" End quote. Peter Gersten is here talking with us about this. He is our nation's only real full-time UFO attorney, maybe the only one. Period, as far as I know. Peter, you say you heard from the man, Bob Bigelow, Robert Bigelow.
@@ -2733,6 +2733,9 @@ Here I am. Yeah. Yeah, I quite like your show. At least some of the shows that I
 
 [02:26:59] Art Bell:  
 Dr. Kaku has a unique way of making things at least within the range of most people to try and understand or begin to grasp. It's a very difficult thing. I mean, talking about the things he talks about.
+
+[02:27:11] Caller 15 (Bruce):  
+Yeah.
 
 [02:27:12] Art Bell:  
 String theory. Try to explain string theory.

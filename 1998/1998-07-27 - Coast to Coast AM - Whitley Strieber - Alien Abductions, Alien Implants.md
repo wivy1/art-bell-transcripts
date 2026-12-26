@@ -1222,10 +1222,16 @@ Well, what befell them, and why there was at the end of the Permian the most int
 So then, do you theorize we have been through many extinction cycles?
 
 [01:05:21] Whitley Strieber:  
-Oh, sure we have.
+Oh, sure we have. But-
 
 [01:05:22] Art Bell:  
-Remember a recent movie that talked about an extinction-level event? You think they occur on some sort of regular cyclical schedule?
+You remember a recent movie that talked about an extinction-level event?
+
+[01:05:27] Whitley Strieber:  
+Yes.
+
+[01:05:27] Art Bell:  
+Uh-huh. You think they occur on some sort of regular cyclical schedule?
 
 [01:05:32] Whitley Strieber:  
 Well, I don't know how, whether or not it's regular and cyclical. But what I do know is that what's recently been discovered is apparently what happened then was a result of the kind of climactic discontinuity that we're at the beginning stages of right now.

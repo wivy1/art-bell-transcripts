@@ -43,7 +43,13 @@ You know, touching her body and this that and the other.
 I think I get the picture.
 
 [00:21:35] Caller 1:  
-Okay, and I looked across to the one at me, and she sat on my legs, and then as soon as she touched my body, you know, with her rear. You know, she sat on me on my legs, and as soon as she touched my body, she jumped up in the air, spun around, and just and disappeared in my chest. And at that very moment, I woke up.
+Okay, and I looked across to the one at me, and she sat on my legs, and then as soon as she touched my body, you know, with her rear. You know, she sat on me.
+
+[00:21:47] Art Bell:  
+Yes.
+
+[00:21:47] Caller 1:  
+On my legs, and as soon as she touched my body, she jumped up in the air, spun around, and just and disappeared in my chest. And at that very moment, I woke up.
 
 [00:21:57] Art Bell:  
 Wait, what? Disappeared into your chest? Is that what you said? Disappeared into your chest?
@@ -1972,7 +1978,13 @@ Right, and they both had trench coats on, raincoats. The man was tall, tallish, 
 Were they aware that you recognized them?
 
 [01:48:59] Caller 22:  
-Well, they looked right at me, and I looked right at them.
+Well, they looked right at me.
+
+[01:49:01] Art Bell:  
+Okay.
+
+[01:49:01] Caller 22:  
+And I looked right at them.
 
 [01:49:03] Art Bell:  
 Yes.
@@ -2518,25 +2530,43 @@ Yeah.
 What sort of experiment?
 
 [02:08:19] Caller 26:  
-Oh, I can tell you what I know because it's kind of public knowledge. Other people saw it, so it's not like it's a big secret. Please do. It was part of something that was going on from South America all the way up to Alaska, and I was working up around northern, on the border of Canada, yeah, in logging country.
+Oh, I can tell you what I know because it's kind of public knowledge. Other people saw it, so it's not like it's a big secret.
+
+[02:08:26] Art Bell:  
+Please do.
+
+[02:08:27] Caller 26:  
+It was part of something that was going on from South America all the way up to Alaska, and I was working up around northern, on the border of Canada, yeah, in logging country.
 
 [02:08:37] Art Bell:  
 Yeah.
 
 [02:08:37] Caller 26:  
-And our job first was to pick up all these little white boxes and install them in various places in high towers in various places. That was stage one. What? Really? And I don't really know what they were, except that when I first got it, I was looking inside it, you know, and this right out of the movies. This guy was a total egghead with the glasses, the whole deal.
+And our job first was to pick up all these little white boxes and install them in various places in high towers in various places. That was stage one.
+
+[02:08:48] Art Bell:  
+What? Really?
+
+[02:08:49] Caller 26:  
+And I don't really know what they were, except that when I first got it, I was looking inside it, you know, and this right out of the movies. This guy was a total egghead with the glasses, the whole deal.
 
 [02:09:00] Art Bell:  
-Were your specific orders?
+What were your specific orders?
 
 [02:09:02] Caller 26:  
-Okay, my orders were just to take this box and install it, and these various towers on top of mountains and all kinds of other.
+Okay, my orders were just to take this box and install it, and these various towers on top of mountains and all kinds of other places.
 
 [02:09:09] Art Bell:  
 And these boxes were going to just simply be littered about, or what?
 
 [02:09:13] Caller 26:  
-Ah, they're-I don't know what they were. When I was looking at the egghead that was that I was working with, said I wouldn't stare at that if I was you, and I said why? Well, you'd fry your retinas. I'm like, oh great, I've been looking at for 15 minutes, you know.
+Ah, they're-I don't know what they were. When I was looking at the egghead that was that I was working with, said I wouldn't stare at that if I was you, and I said, "Why?"
+
+[02:09:20] Art Bell:  
+Oh.
+
+[02:09:20] Caller 26:  
+He said, "Well, you'll fry your retinas." I'm like, oh great, I've been looking at it for 15 minutes, you know.
 
 [02:09:25] Art Bell:  
 Wait. When did this occur?

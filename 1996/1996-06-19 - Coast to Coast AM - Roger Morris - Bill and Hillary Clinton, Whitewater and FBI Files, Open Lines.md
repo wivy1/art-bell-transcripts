@@ -495,7 +495,7 @@ And I just got back into town, and I've been enjoying your show. I just had a co
 Well, please go ahead and get to it.
 
 [01:04:30] Caller 7 (Ian):  
-The American public is not indifferent about the election, and I believe that the individual needs, of course, monetarily. You know, we are. Well, in my position,
+Okay. The American public is not indifferent about the election, and I believe that the individual needs, of course, monetarily. You know, we are. Well, in my position,
 
 [01:04:45] Art Bell:  
 They're not indifferent, sir. They're just like the American public always is-basically self-centered. They care about their own wallet and the general health of the economy.
@@ -1825,7 +1825,7 @@ Well, I understand that that didn't the research that actually set this thing up
 Well, yeah, but so what? I was a medic in the Air Force. If I had, as they were trying to get me to be, become a doctor's assistant when I got out of the Air Force, I got training in the Air Force, and I applied that then to a civilian position. There's nothing wrong with that.
 
 [02:06:03] Caller 27 (Dale):  
-Well, that's true, but I think that, that I think that you know, knowledge is not just power, but I think it's also responsibility. If he does know more than what he's letting us know, he he should, you know, I think he should help.
+Well, that's true, but I think that, that I think that you know, knowledge is not just power, but I think it's also responsibility. If he does know more than what he's letting us know, he should, you know, I think he should help us.
 
 [02:06:18] Art Bell:  
 Well, he told you what you need to know. I mean, how do you figure you're going to make out in of all places, Bradenton, Florida?

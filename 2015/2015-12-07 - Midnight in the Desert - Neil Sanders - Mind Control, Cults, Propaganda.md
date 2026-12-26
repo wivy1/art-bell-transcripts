@@ -628,13 +628,25 @@ Okay, fine. Why is this is the point? You know, there are certain cultural thing
 I guess. I guess that's true. So, Advertising. Tell me, just moving backward a little bit. What is your assessment of the Assad regime? I thought I heard something there.
 
 [01:07:43] Neil Sanders:  
-Well, I don't really know. Again, I don't imagine it's nearly as bad as we're painting it because we seem to be rather heavy-handedly propagandizing it. There are certain bloggers and activists and stuff that are sending like videos from inside Syria that paint a very different a scenario to what's being painted of him. No doubt, he's grimy. He's a dictator. What? He's curious about that I find curious is that if there are these definite reasons to depose him, why do we need to go around the bushes with it? Why do we need to hire proxy armies and create situations whereby you're trying to create uprisings and such like that?
+Well, I don't really know. Again, I don't imagine it's nearly as bad as we're painting it because we seem to be rather heavy-handedly propagandizing it. There are certain bloggers and activists and stuff that are sending like videos from inside Syria that paint a very different a scenario to what's being painted of him. No doubt, he's grimy. He's a dictator. What is curious about it, that I find curious, is that if there are all these definite reasons to depose him, why do we need to go around the bushes with it?
+
+[01:08:24] Art Bell:  
+Yeah.
+
+[01:08:24] Neil Sanders:  
+Why do we need to
+
+[01:08:25] Art Bell:  
+Yeah.
+
+[01:08:25] Neil Sanders:  
+Hire proxy armies and create situations whereby you're trying to create uprisings and such like that?
 
 [01:08:33] Art Bell:  
-Right. Well, I mean, you can kind of make the same case for Saddam Hussein that he held that country together in a way that nobody else certainly has demonstrated they're capable of doing, including the full U.S. Again, it's complicated because Saddam was a monster.
+All right. Well, I mean, you can kind of make the same case for Saddam Hussein that he held that country together in a way that nobody else certainly has demonstrated they're capable of doing, including the full U.S.
 
 [01:08:47] Neil Sanders:  
-There's no doubting that he was an absolute monster.
+Again, it's complicated because Saddam was a monster. There's no doubting that he was an absolute monster.
 
 [01:08:52] Art Bell:  
 And Assad on the monster scale, where's Assad?
@@ -1153,10 +1165,16 @@ Yeah,
 Lay that on me. How's that happening?
 
 [02:01:10] Caller 3 (Mark):  
-The military actually pays the NFL to include overt patriotism and things like that. Okay, war is a different.
+The military actually pays the NFL to include overt patriotism and things like that. Okay, war is a different thing.
 
 [02:01:23] Art Bell:  
-Oh come on, come on! Baseball games do the same thing. Baseball games, you know, we have the national anthem there too. That's overt.
+Oh come on, come on!
+
+[02:01:25] Caller 3 (Mark):  
+I see that.
+
+[02:01:26] Art Bell:  
+Baseball games do the same thing. Baseball games, you know, we have the national anthem there too. That's overt.
 
 [02:01:33] Caller 3 (Mark):  
 One thing. Okay, the last thing I'm going to say about this is that basically, when you are when you're addicted to something, especially like excitement, especially like a football game or intense competition or even gladiators, probably in the past.

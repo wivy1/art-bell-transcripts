@@ -325,13 +325,19 @@ And and Darden should have pointed this out to this jury. It would have been an 
 All right. Look, we're near the top of the hour, but I want to ask you very quickly. Once the trial got underway, was there juror targeting?
 
 [00:42:09] Vincent Bugliosi:  
-That I can't tell you. I mean, I don't know that. No, no. When you say juror
+That I can't tell you. I mean, I don't know that. No, no. When you say juror targeting-
 
 [00:42:13] Art Bell:  
-Targeting, targeting-I mean, targeting by both sides. Were they both were they both playing games and pulling jurors off they didn't think were favorable to their.
+Targeting, I mean, targeting by both sides. Were they both were they both playing games and pulling jurors off they didn't think were favorable to their side?
 
 [00:42:21] Vincent Bugliosi:  
-Oh, that. Oh, yeah. Of course, that's done in every trial. It's called a peremptory challenge where you don't have to give any reason whatsoever. If you don't like the way someone looks at you, the color of their tie.
+Oh, that. Oh, yeah. Of course.
+
+[00:42:23] Art Bell:  
+Yes.
+
+[00:42:23] Vincent Bugliosi:  
+That's done in every trial. It's called a peremptory challenge where you don't have to give any reason whatsoever. If you don't like the way someone looks at you, the color of their tie.
 
 [00:42:31] Art Bell:  
 No, no. I'm talking about once the trial was underway.
@@ -3002,10 +3008,16 @@ No. How about drugs?
 No, I'm a grandmother.
 
 [03:21:17] Art Bell:  
-No. How about magic mushrooms? No, honestly.
+No. How about magic mushrooms?
 
 [03:21:19] Caller 38 (Ann):  
-No magic. I heard this last night on ABC.
+No, honestly.
+
+[03:21:20] Art Bell:  
+No magic mushrooms?
+
+[03:21:21] Caller 38 (Ann):  
+I heard this last night on ABC News.
 
 [03:21:22] Art Bell:  
 Well, it may be that you misheard it somehow because B-52s weren't around that long ago, for starters.
@@ -3104,16 +3116,22 @@ Well, hello there.
 Listen, the lady that called you know a minute ago about the B-52.
 
 [03:25:15] Art Bell:  
-Yes,
+Yes.
 
 [03:25:15] Caller 40:  
-That's who I heard it.
+That's true. I heard it.
 
 [03:25:17] Art Bell:  
 Same.
 
 [03:25:17] Caller 40:  
-I heard it on national news. They found a plane that went down during World War II, and the crew was still on it with their dog tags.
+I heard it on national news. They found a plane that went down during World War II,
+
+[03:25:24] Art Bell:  
+Yeah, but-
+
+[03:25:24] Caller 40:  
+And the crew was still on it with their dog tags.
 
 [03:25:26] Art Bell:  
 But not a B-52.
@@ -3122,13 +3140,13 @@ But not a B-52.
 It was a B-52.
 
 [03:25:29] Art Bell:  
-I'm wrong, but I don't think a B-52 existed then.
+Maybe I'm wrong, but I don't think a B-52 existed then.
 
 [03:25:35] Caller 40:  
-Really? Well, it could be they were wrong,
+Really? Well, it could be they were wrong, but that's what we heard.
 
 [03:25:37] Art Bell:  
-But that's okay. Are you sure about the plane type?
+Are you sure about the plane type?
 
 [03:25:40] Caller 40:  
 No, I really can't be sure because, like I said, they're not sure what it was. But it was a plane with the crew and their dog tags, just as the lady stated.

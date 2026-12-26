@@ -1541,10 +1541,10 @@ But you see, most of the American people, the people who fund NASA, because of t
 Indeed, what is so critical is to get pictures with the right lighting and the right perspective of the face. I think that will go a long way toward convincing just about everyone who looks at it that the face is artificial when they can actually see an overhead view, see the full face in its normal symmetry with the shadows the way the builders intended them to be cast.
 
 [02:09:42] Art Bell:  
-Let me ask you both a question. We're screaming for good, sharp, clear images at the proper angle of Cydonia. Do you think that they already have these photographs, Richard?
+Let me ask you both a question. We're screaming for good, sharp, clear images at the proper angle of Cydonia. Do you think that they already have these photographs, Richard? Tom?
 
 [02:09:57] Tom Van Flandern:  
-I personally doubt it because there have only been a limited number of opportunities for overflights, and Malin it really is adamant against taking these pictures, and he's kind of in charge.
+I personally doubt it because there have only been a limited number of opportunities for overflights, and Malin really is adamant against taking these pictures, and he's kind of in charge.
 
 [02:10:08] Richard C. Hoagland:  
 Well, I differ with Tom because Tom is willing to ascribe ignorance and stupidity to where I see malice and careful connivance and conspiracy.

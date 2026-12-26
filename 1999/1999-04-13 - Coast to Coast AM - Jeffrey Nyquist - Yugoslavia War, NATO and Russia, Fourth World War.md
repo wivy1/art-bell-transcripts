@@ -108,7 +108,13 @@ I know.
 The assumption that they will sell out their Serb brothers is an insult to them, and they feel that insult very strongly.
 
 [00:13:19] Art Bell:  
-What are Russia's capabilities, Jeff? Let's talk hard. You know, you want to talk about two things: capabilities and then intentions. What are Russia's capabilities now? A lot of people are under the impression, Jeff, that Russia's military is decimated, morale is down, they haven't been paid, people are deserting, military hardware is rotting.
+What are Russia's capabilities, Jeff? Let's talk hard. You know, you want to talk about two things: capabilities and then intentions.
+
+[00:13:29] Jeffrey Nyquist:  
+Yes.
+
+[00:13:29] Art Bell:  
+What are Russia's capabilities? Now, a lot of people are under the impression, Jeff, that Russia's military is decimated, morale is down, they haven't been paid, people are deserting, military hardware is rotting.
 
 [00:13:45] Jeffrey Nyquist:  
 Sounds like our military.

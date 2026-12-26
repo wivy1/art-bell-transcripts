@@ -305,7 +305,13 @@ All right. Well, look, we can also look back as you mentioned El Paso, a big eve
 Certainly, and boy, I for one hope not. If the one that this lady described tonight was truly the size of a full moon and seen for four minutes, God help us if it hit somewhere. And I'm sure we would have known about it by now if we would have felt it if it came down somewhere you know around here or if it was that big, we wouldn't be talking on the radio. I don't believe.
 
 [00:31:29] Peter Davenport:  
-I'd like to jump in here for a second. You asked our opinions are earlier on what it is we're dealing with. I'd like to preface by saying everything is preliminary at this point. From my experience, I'm sure Michael is the same way. It sometimes takes days, weeks, or months to get to the bottom of an event like this. So everything we say is preliminary. But as Michael pointed out, the object was coming from the wrong direction. It was coming for it to have been a likely meteorite. Since the Earth is moving, I think it's about 60 miles a second as it rotates around the sun. Most of the meteorites come from the leading edge of the Earth. This object was coming from the other direction. The color is another issue. Yes, meteorites, even space junk to a degree, can be blue, but as I pointed out, I think early in the program, they are apt to change color. Traditionally, not always, I presume.
+I'd like to jump in here for a second. You asked our opinions are earlier on what it is we're dealing with. I'd like to preface by saying everything is preliminary at this point. From my experience, I'm sure Michael is the same way. It sometimes takes days, weeks, or months to get to the bottom of an event like this. So everything we say is preliminary. But as Michael pointed out, the object was coming from the wrong direction. It was coming for it to have been a likely meteorite. Since the Earth is moving, I think it's about 60 miles a second as it rotates around the sun. Most of the meteorites come from the leading edge of the Earth.
+
+[00:32:07] Art Bell:  
+Sure.
+
+[00:32:07] Peter Davenport:  
+This object was coming from the other direction. The color is another issue. Yes, meteorites, even space junk to a degree, can be blue, but as I pointed out, I think early in the program, they are apt to change color. Traditionally, not always, I presume.
 
 [00:32:24] Art Bell:  
 Well, usually, the space junk or even a meteorite or bolide would be made of different materials, and as it burned, it would change color because you burn one material, you get orange; you burn another, you get blue, and so forth.

@@ -358,7 +358,19 @@ And I was further assigned to a place we called SHOC, the Supreme Headquarters O
 Oh boy!
 
 [00:16:12] Robert O. Dean:  
-From the northern tip of Norway to the southern tip of Turkey. And to work in that war room, you had to have a cosmic level access. Now, cosmic was and still is the highest level of security access that NATO has. And my top secret was upgraded in 1963 to COSMIC, and I was assigned in the War Room, and I worked there for oh, better part of three years before we actually began moving the headquarters from Paris up to where it is now today in Brussels.
+From the northern tip of Norway to the southern tip of Turkey. And to work in that war room, you had to have a cosmic level access. Now, cosmic was and still is the highest level of security access that NATO has. And my top secret was upgraded in 1963 to COSMIC.
+
+[00:16:30] Art Bell:  
+Right.
+
+[00:16:30] Robert O. Dean:  
+And I was assigned in the War Room.
+
+[00:16:32] Art Bell:  
+Right.
+
+[00:16:33] Robert O. Dean:  
+And I worked there for oh, better part of three years before we actually began moving the headquarters from Paris up to where it is now today in Brussels.
 
 [00:16:43] Art Bell:  
 Can I ask you a question about it?
@@ -2265,10 +2277,16 @@ Yeah, listen. It's funny you should talk about all the flu and stuff because for
 I'm not surprised.
 
 [02:11:52] Caller 11 (John):  
-And oh, at last year was the same thing, but it was in Ottawa, our national capital. Now it's down there.
+And oh, last year was the same thing, but it was in Ottawa, our national capital. Now it's down there.
 
 [02:11:58] Art Bell:  
-But it's getting really weird this year. I know. I mean, really weird. Anyway, do you have a question for my guest?
+Yeah, but it's getting really weird this year.
+
+[02:12:01] Caller 11 (John):  
+I know.
+
+[02:12:01] Art Bell:  
+I mean, really weird. Anyway, do you have a question for my guest?
 
 [02:12:04] Caller 11 (John):  
 Yeah, I just wanted to know if he ever read The Gods of Eden by William Bramley.
@@ -2277,7 +2295,13 @@ Yeah, I just wanted to know if he ever read The Gods of Eden by William Bramley.
 Okay.
 
 [02:12:13] Robert O. Dean:  
-Yes, John, it's one of my favorite books. Yeah, I wrote to him and he wrote me back. It's one of the books on my recommended reading list that I will be more than happy to send you if you want to buy that tape. I think it's an important book. I've talked to Bramley a few times, and I don't agree necessarily with everything he says, but he's done his homework, and there's some pretty frightening things in there, which indicates that we have been involved in one way or another with extraterrestrial intelligence for one hell of a long time. Now whether it's all benevolent or whether there might be some aspects to it that are not, I guess we're going to have to wait and see.
+Yes, John, it's one of my favorite books.
+
+[02:12:15] Caller 11 (John):  
+Yeah, I wrote to him and he wrote me back. Yeah.
+
+[02:12:18] Robert O. Dean:  
+It's one of the books on my recommended reading list that I will be more than happy to send you if you want to buy that tape. I think it's an important book. I've talked to Bramley a few times, and I don't agree necessarily with everything he says, but he's done his homework, and there's some pretty frightening things in there, which indicates that we have been involved in one way or another with extraterrestrial intelligence for one hell of a long time. Now whether it's all benevolent or whether there might be some aspects to it that are not, I guess we're going to have to wait and see.
 
 [02:12:58] Art Bell:  
 Pretty important question.
