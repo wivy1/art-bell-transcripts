@@ -1995,7 +1995,7 @@ Yeah, the last two chapters.
 Yeah.
 
 [02:24:50] Dannion Brinkley:  
-You know, it. I'm down to the last two chapters. I think it's supposed to come out at the end of August or September, because they're working on a television show to go along with it. You know, a special. Because if it's true, what shall we do? And what it's about is I take a look at religion. I take a look at everything that where we are, and what I believe to be middle middle aged, and baby boomers' questions, and I look at a lot of issues that that we all deal with. I mean, look, I look at taxes. I look at religions. I look at things that I've learned about, and I try to explore a way to prepare and look at for the millennium. I deal with the Y2K.
+You know, it. I'm down to the last two chapters. I think it's supposed to come out at the end of August or September, because they're working on a television show to go along with it. You know, a special. Because if it's true, what shall we do? And what it's about is I take a look at religion. I take a look at everything that where we are, and what I believe to be middle middle aged, and baby boomers' questions, and I look at a lot of issues that we all deal with. I mean, look, I look at taxes. I look at religions. I look at things that I've learned about, and I try to explore a way to prepare and look at for the millennium. I deal with the Y2K.
 
 [02:25:33] Art Bell:  
 Boy, I just can't wait to see your views on taxes in print. You know, that's a whole ’nother show, huh, Dan?

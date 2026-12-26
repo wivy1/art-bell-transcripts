@@ -122,7 +122,7 @@ All right, now you're going to stay relatively secluded. You're going to begin t
 Yeah.
 
 [00:12:13] Art Bell:  
-Tell us, if you would, what was the information that that you were in possession of that you think led to this warning?
+Tell us, if you would, what was the information that you were in possession of that you think led to this warning?
 
 [00:12:28] Robert Morning Sky:  
 Okay. Not too long ago, at the end of May, I received a package in the mail from an individual in Europe who publishes a magazine and said, "Listen, Robert, would you please take a look at this material?" My my passion in the research that we have been doing has always been linguistics, and he said, "Would you please take a look at the linguistics? Look at this new information, this new data." And I will go so far as to say that it was from France. The information was, and it was in regards to the Templar Knights, and I have always been intrigued with the Templar Knights.
@@ -967,7 +967,7 @@ Well,
 I'd put you on the record. I mean, everybody should know. I said if I were sleeping your side and opening your belly and telling you to embrace Christ as Christians believe Christ to be, or you know, we're going to yank out your intestines. That was the context of your very controversial remarks.
 
 [01:24:10] Caller 11 (Joe):  
-Well, please, please understand, I am a Christian man, and I remain so even after night after night of listening to Art Bell, having people on to you know to convince me that we probably descended from star creatures, and that the area that I live in is soon probably going to all be underwater, and you know, there's just a whole lot of really terrible things that could just knock my faith all to hell, so to speak. But I'm still kind of hanging on to it, and I do find the things that you're saying very, very interesting, especially the way that that you seem to be able to tie it into to so many of the other prophecies and various religions. I and who knows you know what I believe may be completely wrong.
+Well, please, please understand, I am a Christian man, and I remain so even after night after night of listening to Art Bell, having people on to you know to convince me that we probably descended from star creatures, and that the area that I live in is soon probably going to all be underwater, and you know, there's just a whole lot of really terrible things that could just knock my faith all to hell, so to speak. But I'm still kind of hanging on to it, and I do find the things that you're saying very, very interesting, especially the way that you seem to be able to tie it into to so many of the other prophecies and various religions. I and who knows you know what I believe may be completely wrong.
 
 [01:24:57] Art Bell:  
 I appreciate your call, sir.
@@ -1272,7 +1272,7 @@ And my first question was, since the nearest star system we know of is 4.3 light
 All right, the old speed of light question, Robert. Care to comment?
 
 [01:51:42] Robert Morning Sky:  
-All right, simple question. My very quick response is that obviously the speed of light and the technology that that we deem to be appropriate to the universe is all based on earthly physics and earthly observations. I would simply suggest that the rules which we believe apply to the universe are very, very narrow and the perspective is inaccurate and the speed of light can be exceeded whether one calls it time warp.
+All right, simple question. My very quick response is that obviously the speed of light and the technology that we deem to be appropriate to the universe is all based on earthly physics and earthly observations. I would simply suggest that the rules which we believe apply to the universe are very, very narrow and the perspective is inaccurate and the speed of light can be exceeded whether one calls it time warp.
 
 [01:52:15] Art Bell:  
 You're suggesting that the rules may be localized.

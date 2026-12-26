@@ -1786,7 +1786,7 @@ It would not apply because I'm not their doctor, so I am free to call the police
 And you would?
 
 [02:12:08] Tess Gerritsen:  
-Above all, I consider myself a good citizen, and I certainly would, you know that's in fact that was one of the first things that that I did when I got my first idea for a medical thriller, which was way back with Harvest. And I had been talking to a cop who had heard rumors in Russia that there were children being kidnapped from the streets and sent to the Middle East as organ donors.
+Above all, I consider myself a good citizen, and I certainly would, you know that's in fact that was one of the first things that I did when I got my first idea for a medical thriller, which was way back with Harvest. And I had been talking to a cop who had heard rumors in Russia that there were children being kidnapped from the streets and sent to the Middle East as organ donors.
 
 [02:12:30] Art Bell:  
 Yes.

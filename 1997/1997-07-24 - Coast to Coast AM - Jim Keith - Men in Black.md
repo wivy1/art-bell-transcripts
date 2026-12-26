@@ -140,7 +140,7 @@ Sure, you know us fearless UFO researchers and researchers into conspiracy. You 
 Well, I think I know how I'd react. I caved big time, assuming I lived through the experience. That that would say to you, "Stop now, or you're not going to live to do any sort of further investigation whatsoever. You're simply going to die. Yeah, yeah. That seems to be the message. All right. Well, that was a fascinating case. What else have you for us?
 
 [00:18:54] Jim Keith:  
-Well, you know, really any number of things. But one aspect that that I would like to talk about is is sort of UFOs created by government, and I think there are a lot of reasons to believe that the U.S. and maybe other governments have been, in fact, since the early 1950s, testing these kind of exotic aircraft that the Men in Black might want to shut people up about. And
+Well, you know, really any number of things. But one aspect that I would like to talk about is is sort of UFOs created by government, and I think there are a lot of reasons to believe that the U.S. and maybe other governments have been, in fact, since the early 1950s, testing these kind of exotic aircraft that the Men in Black might want to shut people up about. And
 
 [00:19:19] Art Bell:  
 All right, here's a mystery for you, Jim. You've seen, I'm sure, coverage of the recent lights over.

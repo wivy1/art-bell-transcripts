@@ -3178,7 +3178,7 @@ I'm in North Hollywood, California.
 Okay.
 
 [02:37:28] Caller 30:  
-Sorry to get in on the call of the person before me, but being that I've been skeptical about things, the only thing that that I recall is that the other caller brought the mirror.
+Sorry to get in on the call of the person before me, but being that I've been skeptical about things, the only thing that I recall is that the other caller brought the mirror.
 
 [02:37:41] Art Bell:  
 Oh, the mirror.

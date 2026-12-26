@@ -177,7 +177,7 @@ We're going to move quickly into earth changes. Do you still retain the ability 
 [00:18:05] Gordon-Michael Scallion:  
 It was it was diagnostics. I was kind of like a giant X-ray machine. I could diagnose what was going on and give corrective remedies for it.
 
-So some part of my super consciousness had this knowledge from some place. And but as far as the actual healing, that's not something that I've ever done or that I'm aware of. Many people have said to me, and and I literally had hundreds of letters of people saying that you know I had shook their hand or something. But that is not something that that I consciously am aware of.
+So some part of my super consciousness had this knowledge from some place. And but as far as the actual healing, that's not something that I've ever done or that I'm aware of. Many people have said to me, and and I literally had hundreds of letters of people saying that you know I had shook their hand or something. But that is not something that I consciously am aware of.
 
 [00:18:41] Art Bell:  
 Yes. So you don't claim it?
@@ -955,7 +955,7 @@ I hear it time and again that the abductees are being warned, they are being sho
 Is this symbolic? We don't because we don't understand what abduction truly is. I am not ready to say that abduction is literally what it appears to be, though I can say with absolute certainty that something profound is happening to people, no doubt. Why are they being visited by these visions? That is a real mystery.
 
 [01:38:18] Art Bell:  
-Yes, I've talked to a number of abductees who tell terribly similar stories to Mr. Scallion's. So, from that avenue and from every avenue available, psychic avenue, we seem to be getting roughly the same story, and it's not a very pretty one. It's of earth changes, political changes, social changes, exactly the sort of thing that that your group studies.
+Yes, I've talked to a number of abductees who tell terribly similar stories to Mr. Scallion's. So, from that avenue and from every avenue available, psychic avenue, we seem to be getting roughly the same story, and it's not a very pretty one. It's of earth changes, political changes, social changes, exactly the sort of thing that your group studies.
 
 [01:38:42] Michael Lindemann:  
 That's right, and of course we, you know, there are people who will point to that, Art, and say this is exactly what is meant by so-called millennial fever, that we are approaching the millennium, that people get a little unhinged at the millennium, for reasons that can, you know, the trace back to the collective unconscious, or the Jungian archetypes, or whatever you like, and that it really doesn't amount to a hill of beans. We're going to survive. We're going to coast on through, and we'll look back on it and say, 'Wasn't that all a bunch of silly business?'

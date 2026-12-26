@@ -1805,7 +1805,7 @@ Wrote a book called *Prophet of Doom* that I'll release here in probably another
 There was another guy who did something just like this, you know, and he got put on a list, a hit list, actually. Aren't you all concerned about that?
 
 [02:34:18] Craig Winn:  
-Well, that was Salman Rushdie. What Salman Rushdie wrote was *Satanic Verses*. Now, Satanic Verses happens to be a very important part of the Islamic hadith. Hadith speaks about Satanic Verses. It speaks about Muhammad giving a Quran verse that was from Satan, and the Quran itself speaks about the satanic verses. The reason that that they put the fatwa on him was twofold. One is Muslims don't want the truth about their scriptures exposed, because as I've said, if people actually read the truth about what Muhammad did and said, as it's reported in their scripture, there wouldn't be any Muslims left.
+Well, that was Salman Rushdie. What Salman Rushdie wrote was *Satanic Verses*. Now, Satanic Verses happens to be a very important part of the Islamic hadith. Hadith speaks about Satanic Verses. It speaks about Muhammad giving a Quran verse that was from Satan, and the Quran itself speaks about the satanic verses. The reason that they put the fatwa on him was twofold. One is Muslims don't want the truth about their scriptures exposed, because as I've said, if people actually read the truth about what Muhammad did and said, as it's reported in their scripture, there wouldn't be any Muslims left.
 
 [02:34:52] Craig Winn:  
 Well, my second thing is that Salman Rushdie was a Muslim, and so they Muslims are ordered in the Quran that any Muslim who rejects his faith must be killed.

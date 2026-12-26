@@ -602,7 +602,7 @@ Yeah, I think that that that there's something to that because I do think that t
 But for most American people to imagine a future in which we're part of a hive and happy by, I guess, their standards, not ours, that's you know, that's what you have wars and die for.
 
 [01:08:34] David M. Jacobs:  
-Exactly right, and you know, I just don't like hearing those things. And this is not, and as I said, it's not a position I've adopted because I just think it's some sort of a wonderful triumph or something like that. In fact, in hypnosis now, I've picked up my train of thought. What I've done is I've tried to instill in people to see what will happen the idea that they shouldn't tell me anything bad, and I've taken at times for some people to say to have that said, I'll say I don't want you to tell me anything bad, as the last thing I say before we do a regression session to see if it affects anything that that they will say later on.
+Exactly right, and you know, I just don't like hearing those things. And this is not, and as I said, it's not a position I've adopted because I just think it's some sort of a wonderful triumph or something like that. In fact, in hypnosis now, I've picked up my train of thought. What I've done is I've tried to instill in people to see what will happen the idea that they shouldn't tell me anything bad, and I've taken at times for some people to say to have that said, I'll say I don't want you to tell me anything bad, as the last thing I say before we do a regression session to see if it affects anything that they will say later on.
 
 [01:09:16] Art Bell:  
 Really?

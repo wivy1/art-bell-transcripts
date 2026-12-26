@@ -1152,7 +1152,7 @@ You're absolutely, I agree with you wholeheartedly on all of it, Stephen. And to
 Yeah.
 
 [02:07:41] Art Bell:  
-I appreciate the call, Stephen, from Canada. There's something this is totally off course from where we've been going, but I want to ask it for the sake of the audience. Many, many, many of us sat here on the ground and watched Comet Hale-Bopp, one of the most spectacular things that that I've ever seen in my whole life. I live out here in the desert. We get we had a very clear view, but I can only imagine what that comet must have been like at what are typical altitudes that you fly at?
+I appreciate the call, Stephen, from Canada. There's something this is totally off course from where we've been going, but I want to ask it for the sake of the audience. Many, many, many of us sat here on the ground and watched Comet Hale-Bopp, one of the most spectacular things that I've ever seen in my whole life. I live out here in the desert. We get we had a very clear view, but I can only imagine what that comet must have been like at what are typical altitudes that you fly at?
 
 [02:08:15] Doug Ruby:  
 Well, the highest we go is 42,000.

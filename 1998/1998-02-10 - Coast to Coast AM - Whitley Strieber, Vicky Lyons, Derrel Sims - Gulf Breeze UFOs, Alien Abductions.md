@@ -1010,7 +1010,7 @@ So when I install the post-hypnotic suggestion of information that I felt, and l
 Sure.
 
 [01:32:51] Derrel Sims:  
-Since I was in intelligence community, there are two things that that you did in the intelligence community. One is to the intelligence community's job is to have secrets, and the second reason for them having secrets is is not to ever have them exposed because if because you become vulnerable.
+Since I was in intelligence community, there are two things that you did in the intelligence community. One is to the intelligence community's job is to have secrets, and the second reason for them having secrets is is not to ever have them exposed because if because you become vulnerable.
 
 [01:33:07] Art Bell:  
 Of course.

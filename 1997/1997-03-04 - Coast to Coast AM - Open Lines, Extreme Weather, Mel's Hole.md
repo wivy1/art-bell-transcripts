@@ -5188,7 +5188,7 @@ Thank you.
 So go ahead.
 
 [03:18:38] Caller 72 (Ron):  
-Yeah, all right. I had a question. I'm actually it took me a long time to get through to you, but my question is that earlier you referred to the or you implied that you had some information on possible depopulationist movement. You know, I think that there's probably a lot of people who'd be interested in something like that, and I understand the danger of exposing a truth like that to an individual. But being that you have such a wide audience, you know, it seems like something that that you might be able to come out with to a mass of people.
+Yeah, all right. I had a question. I'm actually it took me a long time to get through to you, but my question is that earlier you referred to the or you implied that you had some information on possible depopulationist movement. You know, I think that there's probably a lot of people who'd be interested in something like that, and I understand the danger of exposing a truth like that to an individual. But being that you have such a wide audience, you know, it seems like something that you might be able to come out with to a mass of people.
 
 [03:19:10] Art Bell:  
 Were you not able to discern by the tone of my voice that I was kidding?

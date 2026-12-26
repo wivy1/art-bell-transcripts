@@ -1025,7 +1025,7 @@ It's the area of fear. I just received a fax from our call center, and they're r
 Without scaring people
 
 [01:55:49] Gordon-Michael Scallion:  
-Without, you know, it's like offering an alternative, you know what do you do how do you fix something like this, I tried my best to do that and by putting down all of my experiences, what I see happening, and what these options are, I've made that available with absolutely no profit to our company or me whatsoever. It's simply something that that I want to make available for people, and with your permission, I'd like to mention it.
+Without, you know, it's like offering an alternative, you know what do you do how do you fix something like this, I tried my best to do that and by putting down all of my experiences, what I see happening, and what these options are, I've made that available with absolutely no profit to our company or me whatsoever. It's simply something that I want to make available for people, and with your permission, I'd like to mention it.
 
 [01:56:18] Art Bell:  
 Absolutely.

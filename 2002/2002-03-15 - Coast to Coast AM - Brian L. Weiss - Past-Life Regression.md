@@ -161,7 +161,7 @@ Yeah. Yeah. It would have.
 Yeah.
 
 [00:32:56] Caller 3 (Alan):  
-It was something that that we've never seen before. We've done quite a bit of reading and have read previous reports about dematerialization of alien craft in clouds and.
+It was something that we've never seen before. We've done quite a bit of reading and have read previous reports about dematerialization of alien craft in clouds and.
 
 [00:33:12] Art Bell:  
 You're pretty sure this wasn't a missile launch or an interception?

@@ -299,7 +299,7 @@ Yeah, right. And so, I have again my personal opinion. I have a problem. I belie
 Well, of course that requires a lot of capital, and it's something they didn't have.
 
 [00:30:09] Robert Morning Sky:  
-So I guess that's the sadness. That is again, without dwelling on it very for a long time. That is one of the reasons that that the circuit tour that I am doing will be ending. It's costly. It's very difficult to maintain the pace and to continue. And funding is just. I'm sure everybody that's listening understands that funding is very difficult, and so we do the best with what we can. I just I wish that the response of the civilized world, the powers that be, would be just a little bit kinder to Native peoples.
+So I guess that's the sadness. That is again, without dwelling on it very for a long time. That is one of the reasons that the circuit tour that I am doing will be ending. It's costly. It's very difficult to maintain the pace and to continue. And funding is just. I'm sure everybody that's listening understands that funding is very difficult, and so we do the best with what we can. I just I wish that the response of the civilized world, the powers that be, would be just a little bit kinder to Native peoples.
 
 [00:30:47] Art Bell:  
 Do you think it will change the nature of reservations in a negative way? You know, aside from the positive aspect of more money floating around, will it subvert the culture?

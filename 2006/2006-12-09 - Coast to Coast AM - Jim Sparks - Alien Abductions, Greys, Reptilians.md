@@ -196,7 +196,7 @@ Yes. How you doing?
 I'm doing okay.
 
 [00:31:18] Caller 3 (Melvin):  
-All right. Well, the reason I was calling was I was hearing what you were saying about the them going to the moon, and how it's been a long time since we've been there. And the thing with me is at the time that that we went the first time, the technology was not anywhere near where it is now. And I'm like, I just don't understand how we could have went to the moon. I don't believe we did.
+All right. Well, the reason I was calling was I was hearing what you were saying about the them going to the moon, and how it's been a long time since we've been there. And the thing with me is at the time that we went the first time, the technology was not anywhere near where it is now. And I'm like, I just don't understand how we could have went to the moon. I don't believe we did.
 
 [00:31:40] Art Bell:  
 Oh.

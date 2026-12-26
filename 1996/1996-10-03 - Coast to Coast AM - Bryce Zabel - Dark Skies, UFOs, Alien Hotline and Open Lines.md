@@ -953,7 +953,7 @@ Sure,
 Does your budget go up?
 
 [01:09:20] Bryce Zabel:  
-Hopefully, a little bit. Right now, we're having trouble meeting our exact budget, and we're going out a little high. And let's face it, success is the best thing that that you can have going. I've talked to some people who are on successful shows, and basically they'll tell you off the record. Well, basically, there is no budget. We write the script, and and they go try to shoot it, and that is clearly not what's happening with us right now. We have a healthy budget for a one-hour drama, but we are hardly unlimited. And you know, once you get on the air, people are. I mean, we have an accountant who's literally got an office in our building, and his job is to worry to worry about things.
+Hopefully, a little bit. Right now, we're having trouble meeting our exact budget, and we're going out a little high. And let's face it, success is the best thing that you can have going. I've talked to some people who are on successful shows, and basically they'll tell you off the record. Well, basically, there is no budget. We write the script, and and they go try to shoot it, and that is clearly not what's happening with us right now. We have a healthy budget for a one-hour drama, but we are hardly unlimited. And you know, once you get on the air, people are. I mean, we have an accountant who's literally got an office in our building, and his job is to worry to worry about things.
 
 [01:10:02] Art Bell:  
 Hey, listen. You mentioned you worked on the Superman thing. Sure. Any reaction to the recent news that Superman is marrying Lois Lane? Is that a mistake?

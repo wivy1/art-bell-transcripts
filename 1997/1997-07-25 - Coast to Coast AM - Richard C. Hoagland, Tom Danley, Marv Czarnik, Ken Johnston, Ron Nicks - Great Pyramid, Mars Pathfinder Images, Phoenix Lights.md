@@ -188,7 +188,7 @@ Well, that's a new one on me. I appreciate you explaining that.
 Well, they're very tiny things. I mean, we're talking a few grams, a few ounces, right?
 
 [00:24:33] Tom Danley:  
-Yes, it has to do partly with the frequency that you use. The larger the object, the lower it is, and certainly the more difficult it is for a person to be around it then, but we levitated, let's say, a quarter inch square stone. That was about the largest thing that that I was able to levitate for Boris and the crew.
+Yes, it has to do partly with the frequency that you use. The larger the object, the lower it is, and certainly the more difficult it is for a person to be around it then, but we levitated, let's say, a quarter inch square stone. That was about the largest thing that I was able to levitate for Boris and the crew.
 
 [00:24:57] Art Bell:  
 All right, well that's remarkable enough. You consulted NASA on what in what capacity?

@@ -447,7 +447,7 @@ This is CBC.
 From the Kingdom of Nye, you're hearing Coast to Coast AM with Art Bell. Much more than just a talk show. To participate in the program, call toll free 1-800-618-8255. That's 1-800-618-8255. This is the CBC Radio Network.
 
 [00:44:27] Art Bell:  
-It absolutely is in the middle of yet another one, everybody, and it kind of caps off the week, I guess, the way it ought to go. My guest is Sean Morton, and he is a literal dictionary encyclopedia of all sorts of things that relate to stuff that we find interesting. Area 51, we've spent about the last hour on Area 51. He has co-authored a book with the guest that we had on a couple of days ago, the military gentleman who took off from Germany, Awal, because of something that that he and five of his military colleagues discovered when they played with a Ouija board. So we're going to talk about predictions as well with Sean Morton. That'll be coming up in just a moment. Now back to Sean Morton. Sean, you there?
+It absolutely is in the middle of yet another one, everybody, and it kind of caps off the week, I guess, the way it ought to go. My guest is Sean Morton, and he is a literal dictionary encyclopedia of all sorts of things that relate to stuff that we find interesting. Area 51, we've spent about the last hour on Area 51. He has co-authored a book with the guest that we had on a couple of days ago, the military gentleman who took off from Germany, Awal, because of something that he and five of his military colleagues discovered when they played with a Ouija board. So we're going to talk about predictions as well with Sean Morton. That'll be coming up in just a moment. Now back to Sean Morton. Sean, you there?
 
 [00:45:23] Sean David Morton:  
 Yes, I am.

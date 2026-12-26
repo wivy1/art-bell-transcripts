@@ -2654,7 +2654,7 @@ Mm-hmm. Yeah. Well, good and evil are typically are exclusively human terms. We 
 It may well be that Neil or the good in Neil could not imagine this to be used for anything evil.
 
 [03:06:25] Caller 19 (Mike):  
-That's certainly the way that that he would feel naturally. But well, when you become enlightened, you discover that good and evil are more than just the or are simply man's concepts, and that basically nature the good in nature is the fact that it does things naturally and if you become enlightened, you tend not to care about doing evil things. You won't necessarily care about doing good things. You just care about doing enlightened things. The only ways that you could use this power for evil is if you were became enlightened through the pursuit of, say, evil, like a magician or a witch or something like that.
+That's certainly the way that he would feel naturally. But well, when you become enlightened, you discover that good and evil are more than just the or are simply man's concepts, and that basically nature the good in nature is the fact that it does things naturally and if you become enlightened, you tend not to care about doing evil things. You won't necessarily care about doing good things. You just care about doing enlightened things. The only ways that you could use this power for evil is if you were became enlightened through the pursuit of, say, evil, like a magician or a witch or something like that.
 
 [03:07:08] Art Bell:  
 Sure.

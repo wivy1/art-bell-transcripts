@@ -1095,7 +1095,7 @@ All right.
 Well, Art, can you tell me any of your personal experience with what is publicly unknown? Because I want to know what makes you want to have this show. Because I personally have never run into anything unusual.
 
 [01:27:01] Art Bell:  
-Well, it's- I guess, well, that's a little off topic here, but I like exploring areas that that I've not previously explored and things that I don't know about, and that's what makes me have this program and that's what has me seeking Mr. Maxwell on the air as well as others. The unknown ideas that are new to you, many of you. It's the idea. Expose yourself to new things.
+Well, it's- I guess, well, that's a little off topic here, but I like exploring areas that I've not previously explored and things that I don't know about, and that's what makes me have this program and that's what has me seeking Mr. Maxwell on the air as well as others. The unknown ideas that are new to you, many of you. It's the idea. Expose yourself to new things.
 
 First-time caller line. You're on the air with Jordan Maxwell.
 

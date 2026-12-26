@@ -926,7 +926,7 @@ And yeah, I mean, if people start to include PCP or ketamine. You know, these ar
 Yeah,
 
 [01:33:11] Peter Gorman:  
-And look for enlightenment in that. Well, there is no enlightenment in that. It just can't be, as opposed to communing with the natural world by eating a mushroom or two. Given it's the right set, the right setting, that you're mentally prepared, that you're with the right person, and I don't know that you actually get enlightenment from any of them, but I think you can glimpse some things that you can then, without the influence of any substance, work towards, and I think glimpsing something that that you can then work towards is a very healthy thing for expanding your own your presence here on the planet in a gentle and meaningful way.
+And look for enlightenment in that. Well, there is no enlightenment in that. It just can't be, as opposed to communing with the natural world by eating a mushroom or two. Given it's the right set, the right setting, that you're mentally prepared, that you're with the right person, and I don't know that you actually get enlightenment from any of them, but I think you can glimpse some things that you can then, without the influence of any substance, work towards, and I think glimpsing something that you can then work towards is a very healthy thing for expanding your own your presence here on the planet in a gentle and meaningful way.
 
 [01:33:53] Art Bell:  
 All right, first-time caller line, you're on the air with Peter Gorman. Hi.

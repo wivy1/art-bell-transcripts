@@ -1977,7 +1977,7 @@ Yeah,
 He sure was.
 
 [01:57:46] David Brin:  
-But the thing that that he absolutely nailed was the basic, basic decency and the basic moral heart of what I was trying to say. He didn't catch capture very much of the intelligence of the book, but it's visually a gorgeous movie, just almost as beautiful visually as Dances with Wolves, and I think it should have been treated better.
+But the thing that he absolutely nailed was the basic, basic decency and the basic moral heart of what I was trying to say. He didn't catch capture very much of the intelligence of the book, but it's visually a gorgeous movie, just almost as beautiful visually as Dances with Wolves, and I think it should have been treated better.
 
 [01:58:08] Art Bell:  
 Were you present while it was unfolded?

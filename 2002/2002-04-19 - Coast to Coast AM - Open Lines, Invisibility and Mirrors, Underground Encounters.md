@@ -2683,7 +2683,7 @@ I have a theory about that too. I think I mean all our planets are in alignment.
 Yes.
 
 [02:42:30] Caller 30:  
-And and we're in troubled times. And I the bottom line for me, if there's nothing else to know about this phenomena of leaving the body, of leaving time and space, of going backwards or forwards, of disappearing, it's really the bottom line to me is that the body is material, but it's not who we are. And I'm not a religious person. I don't take drugs or drink or anything. But it's whatever. I mean, we are we we are infinite, but not in the mirror sense. I mean, I know the image that that you're talking about, but that is the same image that's just repeated over and over and over. In fact, in our spirit form, we are we are we have so many variables,
+And and we're in troubled times. And I the bottom line for me, if there's nothing else to know about this phenomena of leaving the body, of leaving time and space, of going backwards or forwards, of disappearing, it's really the bottom line to me is that the body is material, but it's not who we are. And I'm not a religious person. I don't take drugs or drink or anything. But it's whatever. I mean, we are we we are infinite, but not in the mirror sense. I mean, I know the image that you're talking about, but that is the same image that's just repeated over and over and over. In fact, in our spirit form, we are we are we have so many variables,
 
 [02:43:13] Art Bell:  
 But you know, and

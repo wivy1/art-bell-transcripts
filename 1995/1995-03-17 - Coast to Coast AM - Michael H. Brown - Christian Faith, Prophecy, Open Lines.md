@@ -1069,7 +1069,7 @@ It's correct. Absolutely.
 All right, that's what he means.
 
 [01:38:41] Michael H. Brown:  
-Well, you know, there's so many references in the Bible to vessel. I just, while you were talking, quickly punched into my computer, and I think you can find the word vessel in 20 books. It says here, and - but I don't know. When it comes to, when it comes to evil, I think that's a choice. I don't think that God creates evil. I think that that's something that that we create ourselves or that we hook into. I shouldn't say we create because it was here before we ever existed, as Christ said that he saw Satan fall like lightning.
+Well, you know, there's so many references in the Bible to vessel. I just, while you were talking, quickly punched into my computer, and I think you can find the word vessel in 20 books. It says here, and - but I don't know. When it comes to, when it comes to evil, I think that's a choice. I don't think that God creates evil. I think that that's something that we create ourselves or that we hook into. I shouldn't say we create because it was here before we ever existed, as Christ said that he saw Satan fall like lightning.
 
 [01:39:17] Art Bell:  
 All right, Michael, we've got to pause here. It's the bottom of the hour. Michael Brown is my guest. He is the journalist that broke the Love Canal story. From a Christian perspective, he's talking about his new book now, The Final Hour, the century of good versus evil. And there is more. And we'll tell you, by the way, in just a moment, how to get this book. We'll be right back.

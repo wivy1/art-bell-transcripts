@@ -2282,7 +2282,7 @@ Yeah, hi, Art. This is a very interesting show. Dan, I am also a Bible believing
 I think the name rings a bell in the first.
 
 [03:07:07] Caller 24:  
-Well, anyway, the reason I'm asking is, is he also obviously is a Bible believing Christian, but he also believes in UFOs and abductions and that sort of thing. And he has a new book out called Alien Encounters, and I really think you should read it because a lot of the stuff that that you're bringing up is is very well documented in this book and explanation is pretty much. I'm not sure if you're familiar with the Nephilim.
+Well, anyway, the reason I'm asking is, is he also obviously is a Bible believing Christian, but he also believes in UFOs and abductions and that sort of thing. And he has a new book out called Alien Encounters, and I really think you should read it because a lot of the stuff that you're bringing up is is very well documented in this book and explanation is pretty much. I'm not sure if you're familiar with the Nephilim.
 
 [03:07:37] Dan Sherman:  
 I've heard that too.

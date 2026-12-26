@@ -2177,7 +2177,7 @@ Yeah, and one thing that's going to have to do. This is a problem I think that w
 Boy that's an awfully enlightened view Marcus how many people in your community that you talk to or interact with share your view
 
 [02:26:05] Caller 32 (Marcus):  
-Well you know I have a lot of friends and we all think the same way but the problem with thinking like this is a lot of African Americans would hear me and think that I'm an Uncle Tom or an uppity, and it's not that. It's just that I care about my community. I want my kids to have the same sense of pride about being a black person that I feel. I want them to be able to have to hold their heads up and be proud of the heritage that they have because it's a good heritage. It's something that that they should be proud of. And the way it's going now, they won't have much to be proud of.
+Well you know I have a lot of friends and we all think the same way but the problem with thinking like this is a lot of African Americans would hear me and think that I'm an Uncle Tom or an uppity, and it's not that. It's just that I care about my community. I want my kids to have the same sense of pride about being a black person that I feel. I want them to be able to have to hold their heads up and be proud of the heritage that they have because it's a good heritage. It's something that they should be proud of. And the way it's going now, they won't have much to be proud of.
 
 [02:26:38] Art Bell:  
 Marcus, I've got a good friend, white guy, for your reference, lives in Sacramento. Not one of the better areas in Sacramento. He tells me he hears gunfire every night.

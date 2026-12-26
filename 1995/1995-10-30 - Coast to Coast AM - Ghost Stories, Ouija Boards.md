@@ -1187,7 +1187,7 @@ With not not even a budge. It was just like she could have used her pinky.
 Yeah.
 
 [01:31:10] Caller 12:  
-And in there were a bunch of personal artifacts and pictures. And the first thing that that they pulled out was a letter that he had written to his little sister in case something had ever happened to her.
+And in there were a bunch of personal artifacts and pictures. And the first thing that they pulled out was a letter that he had written to his little sister in case something had ever happened to her.
 
 [01:31:22] Art Bell:  
 Oh my God.

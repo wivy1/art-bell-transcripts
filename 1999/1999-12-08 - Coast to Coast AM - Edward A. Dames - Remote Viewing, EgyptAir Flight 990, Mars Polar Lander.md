@@ -773,7 +773,7 @@ I have said I cannot talk about this.
 I know.
 
 [01:06:07] Edward A. Dames:  
-Every other instance on Aurora, advanced deep space propulsion projects, electrogravitational vehicles, those kinds of things, I was able to say I got this through remote viewing. But in this case, it is something that that I was part and parcel of in terms of intelligence collection while I worked at the levels of Office of Secretary of Defense as a scientific and technical intelligence collection officer.
+Every other instance on Aurora, advanced deep space propulsion projects, electrogravitational vehicles, those kinds of things, I was able to say I got this through remote viewing. But in this case, it is something that I was part and parcel of in terms of intelligence collection while I worked at the levels of Office of Secretary of Defense as a scientific and technical intelligence collection officer.
 
 [01:06:32] Art Bell:  
 Enough said.

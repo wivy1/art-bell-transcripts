@@ -1459,7 +1459,7 @@ The Fonz in New York City.
 New York City, all right.
 
 [02:04:32] Caller 13 (The Fonz):  
-I hope you don't mind my saying this, but that doctor's name is Teplitsky. I'm pretty sure, the one that you did the ad for. But the question that that I wanted to ask, Doctor Day, is I had read some books, and there's been a lot of information on the glycemic index, and a lot of doctors have said that juices are very high on the glycemic index compared to the whole fruit, and that especially carrots are even higher than fruit. I was wondering if you might comment on that.
+I hope you don't mind my saying this, but that doctor's name is Teplitsky. I'm pretty sure, the one that you did the ad for. But the question that I wanted to ask, Doctor Day, is I had read some books, and there's been a lot of information on the glycemic index, and a lot of doctors have said that juices are very high on the glycemic index compared to the whole fruit, and that especially carrots are even higher than fruit. I was wondering if you might comment on that.
 
 [02:05:14] Art Bell:  
 In other words, boiled down to English, you're saying it's better to eat them than it is to juice them.

@@ -692,7 +692,7 @@ Then there is the more down to earth, if we can call it that, end of this resear
 See, that's where I begin to get nervous. If that's true, it's a manifestation of the living, and then that leads one more toward the conclusion that there is nothing after death,
 
 [01:18:01] Barry Taff:  
-And but see, like the first chapter of my book, you know, Aliens Above, Ghosts Below. The first chapter is called A Haunting Thought, and what I try to do is basically break down these different categories. And what I my conclusion is, is that this phenomena is no more than the product of a unstable personality. It is indeed a haunting thought. That I think there is a small part of this phenomena, ghosts, hauntings, poltergeists, that clearly suggests and implies survival of consciousness. But the majority of cases that that I've investigated and that I know other researchers have suggest that it's the product of a living human mind.
+And but see, like the first chapter of my book, you know, Aliens Above, Ghosts Below. The first chapter is called A Haunting Thought, and what I try to do is basically break down these different categories. And what I my conclusion is, is that this phenomena is no more than the product of a unstable personality. It is indeed a haunting thought. That I think there is a small part of this phenomena, ghosts, hauntings, poltergeists, that clearly suggests and implies survival of consciousness. But the majority of cases that I've investigated and that I know other researchers have suggest that it's the product of a living human mind.
 
 [01:18:41] Art Bell:  
 That manifestation of a human mind.

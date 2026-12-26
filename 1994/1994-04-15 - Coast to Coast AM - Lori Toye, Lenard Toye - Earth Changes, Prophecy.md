@@ -1785,7 +1785,7 @@ He wants a date.
 Well, well,
 
 [01:48:46] Lori Toye:  
-Okay. I think, in terms of the information that that I have received, that we're looking at something in the summer in up in the Pacific Northwest, some sort of earthquake activity.
+Okay. I think, in terms of the information that I have received, that we're looking at something in the summer in up in the Pacific Northwest, some sort of earthquake activity.
 
 [01:49:02] Art Bell:  
 Oh, this summer. This summer. This summer.

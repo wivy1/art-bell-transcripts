@@ -287,7 +287,7 @@ That's the first time I've heard.
 Ah.
 
 [00:26:57] Scott Corrales:  
-Certainly, I'd never heard that it had an endurance record or speed record either. Most of the cases that that I've read about, the cases that I had the pleasure of assisting Jorge Martín with when I was in Puerto Rico, seem to just involve the creature appeared, was either heard in the night emitting these horrifying screams.
+Certainly, I'd never heard that it had an endurance record or speed record either. Most of the cases that I've read about, the cases that I had the pleasure of assisting Jorge Martín with when I was in Puerto Rico, seem to just involve the creature appeared, was either heard in the night emitting these horrifying screams.
 
 [00:27:20] Art Bell:  
 Screams.

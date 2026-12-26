@@ -1757,7 +1757,7 @@ It no longer has the physical expression, and the field of energy, just to give 
 Non-local energy,
 
 [02:20:11] Gregg Braden:  
-Or the non-local quantum hologram. Edgar Mitchell, the Apollo astronaut, I just had the honor of sharing the stage with him at a conference last weekend. This is the thrust of his work. We've got hot links to his website. Michio Kaku, the superstring theorist from Columbia University, one of the leading theorists developing the superstring theories. I'm not saying that they're agreeing with everything we say here tonight, and they are laying down the foundation for the physics that allows for the kinds of things that that we're speaking about here this evening.
+Or the non-local quantum hologram. Edgar Mitchell, the Apollo astronaut, I just had the honor of sharing the stage with him at a conference last weekend. This is the thrust of his work. We've got hot links to his website. Michio Kaku, the superstring theorist from Columbia University, one of the leading theorists developing the superstring theories. I'm not saying that they're agreeing with everything we say here tonight, and they are laying down the foundation for the physics that allows for the kinds of things that we're speaking about here this evening.
 
 [02:20:45] Art Bell:  
 All right, somebody wanted you to comment on something we did skip, and that was the Shroud face picture.

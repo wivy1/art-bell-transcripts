@@ -989,7 +989,7 @@ In our belly.
 In our bellies.
 
 [01:28:34] Neil Slade:  
-That's right. And it also ties in with other information that that I've gathered from other people who have shown extraordinary controls of mind body. Okay.
+That's right. And it also ties in with other information that I've gathered from other people who have shown extraordinary controls of mind body. Okay.
 
 [01:28:50] Art Bell:  
 Well, scientists have extensively x-rayed, MRI'd, and otherwise looked at our bellies, and as far as I know, they haven't seen anything that looks like brain stuff down there.
@@ -1265,7 +1265,7 @@ in people?
 Yes. Yes.
 
 [01:55:40] Neil Slade:  
-One analogy that I like to draw is is the way that that the mind and brain is used. Let's say we have this current in our brain, and it's the current is capable of doing work for us, whether it be intellectual work or whether it be physical work. And if you might envision a sprinkler head that you water your lawn with,
+One analogy that I like to draw is is the way that the mind and brain is used. Let's say we have this current in our brain, and it's the current is capable of doing work for us, whether it be intellectual work or whether it be physical work. And if you might envision a sprinkler head that you water your lawn with,
 
 [01:56:11] Art Bell:  
 Right?

@@ -2234,7 +2234,7 @@ All right, but I mean, what are you suggesting should have occurred?
 I think a profound change, a sea change in those men's hearts. A kind of philosophical bent would have occurred. They would have talked about that experience. They would have talked about it to us. They would have told us what it was like. Something would have happened when the door of the spacecraft closed and the LM went down. The command pilot module, pilot thing up there would have changed. All right, he would have changed.
 
 [02:48:45] James McCanney:  
-I think many of these things that that we're talking about would be, you know, become more topics of conversation if we knew for a fact they didn't go.
+I think many of these things that we're talking about would be, you know, become more topics of conversation if we knew for a fact they didn't go.
 
 [02:48:55] Art Bell:  
 Look, I want. We're coming to an end here, and I want you to have a chance to promote your book. You've been wonderful tonight. What would you like people to read from you? As a first, I'm going to go read about. I want to read some James McCanney. What do you suggest?

@@ -2290,7 +2290,7 @@ Yeah, this is Scott out of Marshall, North Carolina.
 Hello, Scott.
 
 [03:04:27] Caller 1 (Scott):  
-Hey, I started listening to you about a year ago, Major Dames, and on the Art Bell show, I bought a copy of the audio tape there too, so I could get the details out of it. And the main thing that that I perceive about your predictions and all is that you've been wrong about every major prediction you've made.
+Hey, I started listening to you about a year ago, Major Dames, and on the Art Bell show, I bought a copy of the audio tape there too, so I could get the details out of it. And the main thing that I perceive about your predictions and all is that you've been wrong about every major prediction you've made.
 
 [03:04:47] Edward A. Dames:  
 The timelines are wrong, but the predictions aren't wrong, especially in terms of the sun, in terms of the largest tornado that would hit the United States.

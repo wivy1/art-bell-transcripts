@@ -3238,7 +3238,7 @@ I've never attended a meeting, but I'm familiar with Madame Blavatsky's work and
 Yeah, yeah, and you're doing a very, very good job of it. I would like to ask this: Where, I mean, we've had William Monroe, a great man, many others who have done the research in this field. Now, William, where is the leading research and where is it going from here?
 
 [02:42:49] William Buhlman:  
-I tell you the truth, I don't see a lot of research out there right now. I really don't. Not anything that that I'm aware of. It may be, but I'm not currently aware of.
+I tell you the truth, I don't see a lot of research out there right now. I really don't. Not anything that I'm aware of. It may be, but I'm not currently aware of.
 
 [02:43:01] Art Bell:  
 But that doesn't make sense. I mean, if this is an increasing revelation to a lot of people, and it certainly is. I mean, look at the response. It's crazy here. Then why wouldn't there be a ton of research in this area?

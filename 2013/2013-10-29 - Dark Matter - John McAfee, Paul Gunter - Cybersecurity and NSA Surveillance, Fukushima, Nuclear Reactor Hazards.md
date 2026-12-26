@@ -463,7 +463,7 @@ Well, I don't think it remains civil for long, and I think the incivility would 
 Mostly, we produce information.
 
 [00:49:00] John McAfee:  
-That's it, information. Well, information you can't eat it, and it won't drive you to the store, and it will not keep the rain off your head, which is what life ultimately boils down to when the shit hits the fan. If excuse my vernacular, so right, we do produce information, but the real production, the building of goods, the manufacturing of things that that we need, it's done elsewhere.
+That's it, information. Well, information you can't eat it, and it won't drive you to the store, and it will not keep the rain off your head, which is what life ultimately boils down to when the shit hits the fan. If excuse my vernacular, so right, we do produce information, but the real production, the building of goods, the manufacturing of things that we need, it's done elsewhere.
 
 [00:49:29] Art Bell:  
 I wonder how Americans are going to take it when they begin seeing the headlines that China is now number one in this and number one in that and so forth and so on. I think not well.

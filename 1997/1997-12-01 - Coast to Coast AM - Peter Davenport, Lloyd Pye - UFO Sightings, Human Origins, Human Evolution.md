@@ -2096,7 +2096,7 @@ Thank you.
 My questions are number one: Is your how's your work different from that of Arthur Horn? And number two: How did the humanoids living on Nibiru survive with so little sunlight due to their planet far from the sun?
 
 [03:27:01] Lloyd Pye:  
-That's the question that always comes up. As far as Dr. Horn, I my work differs from him in that I don't believe in really the lizard people. That he is, you know, he doesn't necessarily believe in the Anunnaki as described by the Sumerians. I don't really believe in the lizard people that that he talks about. I think that's you know just beyond what I'm able to accept. Now the as far as the excuse me, the second part of your question again was
+That's the question that always comes up. As far as Dr. Horn, I my work differs from him in that I don't believe in really the lizard people. That he is, you know, he doesn't necessarily believe in the Anunnaki as described by the Sumerians. I don't really believe in the lizard people that he talks about. I think that's you know just beyond what I'm able to accept. Now the as far as the excuse me, the second part of your question again was
 
 [03:27:29] Caller 25 (Jeff):  
 The planet being so far out.

@@ -1253,7 +1253,7 @@ Well, first of all, we we could we saw in the last Persian Gulf War in the last 
 Let me tell you what I would do if I were Saddam. Okay. Okay. I would. I would begin to commission a lot of terrorism. I would begin to put into the hands of those who would use them in a dastardly way, missiles that could shoot down airplanes. I'd begin to send human bombs all over the place. I might attack Israel with some scuds. I'd generally stir things up and escalate things until until you, Mr. President, would have to end up sending another half million troops back into that same theater again, or I'd bring down airplanes. I'd do all kinds of awful things.
 
 [01:50:55] Caller 12:  
-Well, terrorism is something that that we always risk any time we go after an aggressor.
+Well, terrorism is something that we always risk any time we go after an aggressor.
 
 [01:51:01] Art Bell:  
 That's true.

@@ -593,7 +593,7 @@ I think it's possible. Yeah, I think it's probable. Probable. Probable. Yeah. Af
 I've seen three, four different types of beings that I would classify as greys, very short, three-foot-tall, floating gray skin being to a seven-foot-tall gray being with the big head and the big round black eyes.
 
 [00:55:00] Katharina Wilson:  
-You know, they're the gray. A gray is not a gray- is a gray. There are different types of greys, and that's something that that I thought was very important to put out. And so I have the four different illustrations of those beings in the book.
+You know, they're the gray. A gray is not a gray- is a gray. There are different types of greys, and that's something that I thought was very important to put out. And so I have the four different illustrations of those beings in the book.
 
 And oh, probably the most unusual looking being was the praying mantis. Something I call a praying-mantis-type being with ebony skin, kind of a oh maybe an exoskeleton, but when she walked, she she kind of oh I guess her back was at about a 45-degree angle, and her she would kind of rock back and forth as her legs would move, and that was probably the most unusual type of being I saw.
 

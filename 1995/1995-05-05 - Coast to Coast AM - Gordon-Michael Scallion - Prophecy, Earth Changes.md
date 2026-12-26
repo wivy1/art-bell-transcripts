@@ -142,7 +142,7 @@ No.
 Was there anything in your earlier life?
 
 [00:11:26] Gordon-Michael Scallion:  
-No, I haven't, and not that you know, not that I'm aware of. I mean, it wasn't anything that that I was consciously aware of.
+No, I haven't, and not that you know, not that I'm aware of. I mean, it wasn't anything that I was consciously aware of.
 
 [00:11:33] Art Bell:  
 Okay.
@@ -556,7 +556,7 @@ And many times the screens would change. In other words, the screen that was the
 Well, just as a matter of curiosity, at what percentage of the time would you say that what you consider to be the most probable reality, based on what you were seeing, changed to something else? I mean, was it more often than not, or-
 
 [00:49:27] Gordon-Michael Scallion:  
-About two-thirds of the cases that that we worked on, we saw improvement, and in about a third of the cases, we saw absolutely nothing at all.
+About two-thirds of the cases that we worked on, we saw improvement, and in about a third of the cases, we saw absolutely nothing at all.
 
 [00:49:42] Art Bell:  
 I mean, in other words, what you had seen as the worst case scenario manifested.
@@ -1137,7 +1137,7 @@ Oh, Gordon, let me stop you. I have two reports that I'd like to run by you. One
 [01:46:50] Gordon-Michael Scallion:  
 Both of those things have we have watched it. We've seen it significantly or measurably in Greece, for example, in the harbors there. We know that there there are shifts, and what's actually happening is that the contour of the Earth is actually shifting. We're seeing a bulging. This magma displacement, the core displacement, is actually pushing land masses, and it's displacing water. So we I have been aware of that, but it's going to occur slowly at first.
 
-We're going to see, you know, this year we're going to see massive winds and massive flooding. Those are two things that that we predicted for the year in January. A lot of wind, incredible amounts of wind and tornadoes, record-breaking this year, and those winds will will be, you know, throughout the eastern seaboard and out in the southwest, and we're seeing indications of that already.
+We're going to see, you know, this year we're going to see massive winds and massive flooding. Those are two things that we predicted for the year in January. A lot of wind, incredible amounts of wind and tornadoes, record-breaking this year, and those winds will will be, you know, throughout the eastern seaboard and out in the southwest, and we're seeing indications of that already.
 
 We're going to see, as, as this- the St. Lawrence is going to become a major seaway, and this is this again occurs before the end of the century, so within the next five years, and perhaps earlier rather than later, and we're going to see the Great Lakes expanding significantly, so so that it forces water down through the Mississippi, and it will actually divide the United States between east and west. So-
 
@@ -1485,7 +1485,7 @@ Gordon, stand by. God, this is fascinating stuff. A lot of new stuff. If you wou
 Question. Gordon. Please ask Gordon: After the geologic fall of the West Coast and then really the rest of the country, what will be the major military world power? Will there be one? And also, and this is very important. Contamination. We've got stockpiles of chemical, biological, and nuclear weapons. Other countries do as well. What will happen to all of this stuff?
 
 [02:18:17] Gordon-Michael Scallion:  
-Unfortunately, the things that that we've done to the earth and the things that we have misused are going to come back to haunt us. On the nuclear issue, first, I do do see some. I see. I've been forecasting another tragedy, nuclear disaster in this country, in within the next couple of years.
+Unfortunately, the things that we've done to the earth and the things that we have misused are going to come back to haunt us. On the nuclear issue, first, I do do see some. I see. I've been forecasting another tragedy, nuclear disaster in this country, in within the next couple of years.
 
 [02:18:40] Art Bell:  
 Do you? Can you? Can excuse me. Can you tell us where?

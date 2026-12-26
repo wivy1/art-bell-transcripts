@@ -1182,7 +1182,7 @@ They were like just moving.
 So then it may two to three minutes of what you consider to be our time, linear time. A lot could have happened in that two to three minutes.
 
 [01:22:55] Robert D. Miles:  
-Absolutely, I think there's an experiential difference in time. There's there's a there's some kind of a time dilation or or warp. You know, I don't want to use the word warp, but I don't know what else to use. It's definitely a compressed. There's a whole change in time thing that that we can talk about. We talk about how long the experience actually took.
+Absolutely, I think there's an experiential difference in time. There's there's a there's some kind of a time dilation or or warp. You know, I don't want to use the word warp, but I don't know what else to use. It's definitely a compressed. There's a whole change in time thing that we can talk about. We talk about how long the experience actually took.
 
 [01:23:22] Art Bell:  
 Right. What do do you know what the digital displays were indicating? Were they a measure of time, distance, speed? Do you have any idea at all what they meant?

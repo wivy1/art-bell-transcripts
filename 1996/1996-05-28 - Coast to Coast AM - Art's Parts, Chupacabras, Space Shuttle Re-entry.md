@@ -2220,7 +2220,7 @@ Hi. This is Art.
 Yes.
 
 [01:59:55] Caller 36 (Art):  
-Hey, Art. Listen, I'm fed up with politics too. I am totally disgusted with the way that that the Republican Party has disintegrated within itself.
+Hey, Art. Listen, I'm fed up with politics too. I am totally disgusted with the way that the Republican Party has disintegrated within itself.
 
 [02:00:12] Art Bell:  
 I know.

@@ -1489,7 +1489,7 @@ That's correct.
 Okay.
 
 [02:12:54] George Zeiler:  
-Oh. You know he's really right that one of the things that, that we've seen is the crop circles, and ancient geometry. There's some symmetry to that, and you have to be open to viewpoints of everybody to really find the solution. You know, I don't think any of us have all the answers, and we're open to taking information from everywhere.
+Oh. You know he's really right that one of the things that we've seen is the crop circles, and ancient geometry. There's some symmetry to that, and you have to be open to viewpoints of everybody to really find the solution. You know, I don't think any of us have all the answers, and we're open to taking information from everywhere.
 
 [02:13:24] Art Bell:  
 Okay. Wildcard line, you're on the air with George Zeiler. Hi.

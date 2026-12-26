@@ -1692,7 +1692,7 @@ Yeah, I wish I could have got through when your guest was on because I had one o
 Well, what what would you have asked?
 
 [02:56:27] Caller 10 (Chris):  
-Well, the first one was: It seems to me that if there was a bigger planet that Mars was a moon of, wouldn't there have been some sort of orbital anomaly or something that that they could have determined that way?
+Well, the first one was: It seems to me that if there was a bigger planet that Mars was a moon of, wouldn't there have been some sort of orbital anomaly or something that they could have determined that way?
 
 [02:56:40] Art Bell:  
 I don't know what you mean. If you consider the Earth, right?

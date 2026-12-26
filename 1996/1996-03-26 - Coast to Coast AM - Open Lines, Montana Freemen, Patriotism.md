@@ -1418,7 +1418,7 @@ Yes, a local.
 Well, then, before all right, before you get going, I really do want to ask a question, and that that is, the militia of Montana and the Freemen. I understand has not exactly been a lot of love lost between them, or am I wrong? And is there a lot of support for them in the militia of Montana?
 
 [01:42:40] Caller 19:  
-The only unit I can speak for is the local people that that I went to emergency meeting with yesterday, and these people are not necessarily pushing for the Freeman, but they are very concerned about their safety. And the thing that they're also concerned about is if the Freeman gets taken down, then are the militias next? And so that's the natural concern.
+The only unit I can speak for is the local people that I went to emergency meeting with yesterday, and these people are not necessarily pushing for the Freeman, but they are very concerned about their safety. And the thing that they're also concerned about is if the Freeman gets taken down, then are the militias next? And so that's the natural concern.
 
 [01:43:03] Art Bell:  
 Why- why would it be a natural concern? In other words, the Freemen-

@@ -1082,7 +1082,7 @@ Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at
 No need to fear the ride. It's one we're all going to take. My guest is Dr. Allan Botkin. He is taking patients, many, many, many, through ADCs, communications with the dead. More in a moment. Dr. Botkin, for your own edification, have you ever attempted to acquire what would pass as proof that these communications are going on? Any sort of piece of contemporary information or anything that would set you on the trail of knowing this for sure?
 
 [01:27:41] Allan L. Botkin:  
-No, I don't think I have anything like that. I think something like some kind of proof is possible. Let me tell you a few things about that. First of all, after having done you know a couple thousand of these, there are many times that a person receives information that that the patient didn't know, and each time we were able to verify that we found out that that information was indeed true. Now, but that those are just kind of anecdotal kinds of stories.
+No, I don't think I have anything like that. I think something like some kind of proof is possible. Let me tell you a few things about that. First of all, after having done you know a couple thousand of these, there are many times that a person receives information that the patient didn't know, and each time we were able to verify that we found out that that information was indeed true. Now, but that those are just kind of anecdotal kinds of stories.
 
 [01:28:20] Art Bell:  
 Well, perhaps so, but that's what I meant.

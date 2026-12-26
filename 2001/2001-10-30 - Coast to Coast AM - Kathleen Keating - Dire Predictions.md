@@ -1565,7 +1565,7 @@ In the past year and a half that I've been dealing with it, yes. Maybe people ha
 That's a remarkable hit rate.
 
 [01:28:47] Kathleen Keating:  
-Yeah, it is. And maybe those other 10% are in there with an in-law or a spouse or something that that I haven't been able to find.
+Yeah, it is. And maybe those other 10% are in there with an in-law or a spouse or something that I haven't been able to find.
 
 [01:29:00] Art Bell:  
 But again, so I'm clear. You're saying you find 10%, or you find 90%?

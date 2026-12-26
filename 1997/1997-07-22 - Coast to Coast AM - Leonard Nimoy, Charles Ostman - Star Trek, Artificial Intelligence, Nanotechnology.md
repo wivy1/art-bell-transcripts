@@ -23,7 +23,7 @@ Okay, go.
 All right. The character Mr. Spock came along at a time in our country of peace, love, Woodstock, sex, drugs, rock and roll, let it all hang out-that kind of time-and yet Spock was the picture of the very essence of self-control, self-denial, self-governance. How could that character have become such a hero in such an uncontrolled atmosphere?
 
 [00:03:30] Leonard Nimoy:  
-Well, it's a great question. I think, for one thing, that the time was one where so many people were becoming cynical about government and authority figures. It was clear that the that bureaucracy was not responding to the individual, and the war in Vietnam was ongoing, in spite of the fact that more and more people every day believed that it was wrong. We all believed in supporting our country, but we believed that we shouldn't be in that war. And here came a character who had dignity and integrity and intelligence. I think the sense was that this was a person that that you could believe and count on, that wouldn't be involved with hypocrisy, duplicity.
+Well, it's a great question. I think, for one thing, that the time was one where so many people were becoming cynical about government and authority figures. It was clear that the that bureaucracy was not responding to the individual, and the war in Vietnam was ongoing, in spite of the fact that more and more people every day believed that it was wrong. We all believed in supporting our country, but we believed that we shouldn't be in that war. And here came a character who had dignity and integrity and intelligence. I think the sense was that this was a person that you could believe and count on, that wouldn't be involved with hypocrisy, duplicity.
 
 [00:04:18] Art Bell:  
 There was a hunger then?

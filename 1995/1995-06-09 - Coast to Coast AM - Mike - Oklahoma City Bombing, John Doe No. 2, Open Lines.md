@@ -1029,7 +1029,7 @@ Right
 Now. What, what it does is it cuts down the volume that we manage to get on the air, and it's a little marginal anyway. So that'll help a lot if you hang that other one up. In other words, did, to your knowledge, has the FBI taken the photograph of the person you believe is John Doe No. 2 into the rental agency?
 
 [01:15:24] Mike:  
-I, to my knowledge, I do not know. I know that they have taken photographs and done photo lineups, whether there be ones that that we have, you know, provided them or ones from surveillance tapes. I do not know, but I know they have done photo lineups.
+I, to my knowledge, I do not know. I know that they have taken photographs and done photo lineups, whether there be ones that we have, you know, provided them or ones from surveillance tapes. I do not know, but I know they have done photo lineups.
 
 [01:15:40] Art Bell:  
 All right, Wild Card Line, you're on the air with Mike. Good, good morning.

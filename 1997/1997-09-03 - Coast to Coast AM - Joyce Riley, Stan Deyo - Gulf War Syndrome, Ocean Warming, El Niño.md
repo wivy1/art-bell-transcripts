@@ -587,7 +587,7 @@ Well, we were talking about Hillary Clinton's involvement in the possible tradin
 Is it possible that Hillary Clinton was on that board, and was not aware of what was going on?
 
 [01:04:36] Joyce Riley:  
-Well, I think given the fact of the information that that I've been told about how she got on the board and that kind of thing, there's more to the story than just the fact she was sitting on the board of this corporation. I do think that she would have had to have known. That's my own personal opinion. Can we prove it? No. But I think the issue is the fact that board members are held responsible for their corporations.
+Well, I think given the fact of the information that I've been told about how she got on the board and that kind of thing, there's more to the story than just the fact she was sitting on the board of this corporation. I do think that she would have had to have known. That's my own personal opinion. Can we prove it? No. But I think the issue is the fact that board members are held responsible for their corporations.
 
 [01:04:57] Art Bell:  
 You bet.

@@ -1356,7 +1356,7 @@ So then, from your point of view, then, Doctor, if there are reports of abductio
 Well, I really have not had time. You can see, I've lived a very busy life. I have not had time to give that area serious consideration.
 
 [01:59:25] Art Bell:  
-Well, I know, but there is no other answer according to what you just explained to me. In other words, if there's any life that's anywhere else, period, it came from here or got or was seeded from here or something or another. So then, therefore, any saucers or alien life or abductions or all any of the stuff that that you hear about and that people will tell you stories about and even present evidence of would have to be demons because there is no other intelligent life. So it would have to be some sort of demon or something like that.
+Well, I know, but there is no other answer according to what you just explained to me. In other words, if there's any life that's anywhere else, period, it came from here or got or was seeded from here or something or another. So then, therefore, any saucers or alien life or abductions or all any of the stuff that you hear about and that people will tell you stories about and even present evidence of would have to be demons because there is no other intelligent life. So it would have to be some sort of demon or something like that.
 
 [01:59:58] Carl Edward Baugh:  
 Well, again, I really have not looked at the evidence. Perhaps if I have, if I can extend my life. Predicted by working in the biosphere. I'll have time to look at the data. I'd rather give you an honest, forthright answer based on observation, and I don't have that information, so I'll just have to leave that question.

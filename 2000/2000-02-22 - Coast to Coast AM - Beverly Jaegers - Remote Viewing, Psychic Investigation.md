@@ -2085,7 +2085,7 @@ Yes.
 No, no, we there is no possible way that we could look at everything later on this year. Perhaps it will come up as a question, but it, as I said, we're not omniscient, we're not omnipotent.
 
 [01:53:05] Art Bell:  
-I know people have a habit of asking exactly the kinds of questions that that you just got. They can't resist. I understand. Even I fall into that trap. West of the Rockies, you are on the air with Beverly Jaegers. Hi.
+I know people have a habit of asking exactly the kinds of questions that you just got. They can't resist. I understand. Even I fall into that trap. West of the Rockies, you are on the air with Beverly Jaegers. Hi.
 
 [01:53:19] Caller 8 (Donald):  
 Hello, my name is Donald. I am from Anacortes.

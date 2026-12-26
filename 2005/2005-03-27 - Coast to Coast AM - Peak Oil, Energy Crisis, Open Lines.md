@@ -637,7 +637,7 @@ This is Kevin from Wilkes-Barre, Pennsylvania.
 Yes, Kevin.
 
 [00:55:41] Caller 8 (Kevin):  
-Yeah. You know, I just like to point out something that that I think is real obvious and how pathetic we are as a society these days. We've been around in existence as a human society for thousands of years. We've only depended on oil for 100 years. And why there's a crisis and why people would kill or steal or whatever because we can't find we can't be look be more futuristic and look into other opportunities is pathetic. Well, okay. It shows how pathetic we are.
+Yeah. You know, I just like to point out something that I think is real obvious and how pathetic we are as a society these days. We've been around in existence as a human society for thousands of years. We've only depended on oil for 100 years. And why there's a crisis and why people would kill or steal or whatever because we can't find we can't be look be more futuristic and look into other opportunities is pathetic. Well, okay. It shows how pathetic we are.
 
 [00:56:15] Art Bell:  
 That's pretty general. Be more specific. We are dependent on oil now, look around you, sir. Your yeah,

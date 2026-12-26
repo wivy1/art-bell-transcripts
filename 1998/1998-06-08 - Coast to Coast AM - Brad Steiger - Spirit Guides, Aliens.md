@@ -1183,7 +1183,7 @@ Right.
 But here's the gentleman who said past fifty. I mean, he's had this, and now it's beginning to diminish.
 
 [01:47:31] Brad Steiger:  
-I would think it might be something that that your own individual quest is telling you to emphasize. And of course, not knowing, you know, the details of your life, I couldn't be more specific.
+I would think it might be something that your own individual quest is telling you to emphasize. And of course, not knowing, you know, the details of your life, I couldn't be more specific.
 
 [01:47:44] Art Bell:  
 But to ask questions like, "Do you do drugs? Do you drink?" I think these things probably get in the way.

@@ -118,7 +118,7 @@ That's correct, and the idea is obviously to set up a series of databases, and w
 Now, what will happen to the information? In other words, for example, will the people who report this to you or provide evidence to you be privy to the final results of the investigation should one occur?
 
 [00:16:59] Colm Kelleher:  
-Yes, they will, and obviously any information that that they tell us will be kept confidential. In terms of names, if they don't want to be publicized, they won't be publicized.
+Yes, they will, and obviously any information that they tell us will be kept confidential. In terms of names, if they don't want to be publicized, they won't be publicized.
 
 [00:17:11] Art Bell:  
 That's very important, Colm. I hate to say it, but you and I both know it is. If there's a pilot out there who has evidence, he's not about to risk his job with a major airline, a major career, by reporting one of those.

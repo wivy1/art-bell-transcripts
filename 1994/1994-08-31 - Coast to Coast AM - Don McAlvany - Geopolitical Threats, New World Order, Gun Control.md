@@ -834,7 +834,7 @@ So I think we know that the between the National Guard and various areas of the 
 Here's a good follow-up question. Or after all this, to ask you this question is good. Would your guest advise faxes somebody staying in the United States or moving offshore somewhere?
 
 [01:38:45] Don McAlvany:  
-Okay, that's a real personal thing, and I do believe that one of the things that that you need to have in this in the whole upcoming scenario is we all need to listen to God and get His guidance and direction, and you know, for most people, I think staying here in America and supporting our Constitution, our traditional way of life, is going to be the way to go.
+Okay, that's a real personal thing, and I do believe that one of the things that you need to have in this in the whole upcoming scenario is we all need to listen to God and get His guidance and direction, and you know, for most people, I think staying here in America and supporting our Constitution, our traditional way of life, is going to be the way to go.
 
 I do know people. I will tell you this: there have been more people have left the United States and left with their money, their families, their businesses in the last 18 months than in the last 25 years put together. People understand what's coming. There are not everybody's asleep. Not everybody just fell off the turnip truck, and so you have tens, if not hundreds of thousands. I think 250,000 Americans either moved their families, their businesses, or their assets out of the United States in the last 12 months, and that was actually an article, "Flight from America," that I think was in Money Magazine here a month or two ago.
 

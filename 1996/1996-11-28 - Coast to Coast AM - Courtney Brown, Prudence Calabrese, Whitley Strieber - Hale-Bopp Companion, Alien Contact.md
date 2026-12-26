@@ -1306,7 +1306,7 @@ Stock market?
 Yeah, in other words, economics, human activity, that sort of thing. Prudence, again, you're not a social scientist; you're not here to comment on that. But
 
 [01:49:49] Prudence Calabrese:  
-Right, well, just my personal feeling is that that's one of the main reasons that that our government hasn't come forward and admitted that they have evidence of extraterrestrial life yet. With all the body of evidence, so many UFO sightings, hard evidence, alleged crashes, the millions of people who have undergone visitor experiences, in our government still denies the existence of extraterrestrial life. And they're
+Right, well, just my personal feeling is that that's one of the main reasons that our government hasn't come forward and admitted that they have evidence of extraterrestrial life yet. With all the body of evidence, so many UFO sightings, hard evidence, alleged crashes, the millions of people who have undergone visitor experiences, in our government still denies the existence of extraterrestrial life. And they're
 
 [01:50:17] Art Bell:  
 Concerned about social disruption. I
