@@ -2026,7 +2026,13 @@ See that light is coming out, and I just stop, and I was like, for some reason, 
 Same, same woman.
 
 [02:04:57] Caller 27:  
-The same face. Then I told my friend, "Okay, I'm not delusional. Do you see that?" And he's like, "No, I don't." So we get out of the car, we go to the house, we knock on the door to make sure that I'm not crazy. And this old gentleman enters the door. I mean, we wake him up at 3 in the morning. Of course, he's mad, upset. What the hell are you on, son? Yeah, pretty much. And you know, I told him, I said, "Hey, there's- you know, we saw this red light coming out of your second-story house. We just wanted to make sure everything was okay. We didn't want to think we're crazy." And he's like, "What are you talking about?" And we said, "Upstairs, you know, is there someone here?" Or he goes, "No, I live alone." "Do you have a darkroom or something?" "Well, no, I don't have a darkroom." I go, "Well, what's upstairs?" He's like, "Nothing really, just, you know, some old keepsakes or something, whatever." And we told him that there was a light on upstairs or this or that. Well, he went upstairs and he said, well, nothing's on or this or that. So we said, okay. Well, as we're walking back to the car, we look into the orchard, which is behind his house, and there's a light on in the orchard.
+The same face. Then I told my friend, "Okay, I'm not delusional. Do you see that?" And he's like, "No, I don't." So we get out of the car, we go to the house, we knock on the door to make sure that I'm not crazy. And this old gentleman enters the door. I mean, we wake him up at 3 in the morning. Of course, he's mad, upset.
+
+[02:05:14] Art Bell:  
+What the hell are you on, son?
+
+[02:05:16] Caller 27:  
+Yeah, pretty much. And you know, I told him, I said, "Hey, there's- you know, we saw this red light coming out of your second-story house. We just wanted to make sure everything was okay. We didn't want to think we're crazy." And he's like, "What are you talking about?" And we said, "Upstairs, you know, is there someone here?" Or he goes, "No, I live alone." "Do you have a darkroom or something?" "Well, no, I don't have a darkroom." I go, "Well, what's upstairs?" He's like, "Nothing really, just, you know, some old keepsakes or something, whatever." And we told him that there was a light on upstairs or this or that. Well, he went upstairs and he said, well, nothing's on or this or that. So we said, okay. Well, as we're walking back to the car, we look into the orchard, which is behind his house, and there's a light on in the orchard.
 
 [02:05:57] Art Bell:  
 And?
@@ -2038,7 +2044,13 @@ And I go, "Let's go check it out." So we go walking over to this light, and we k
 You only got a few seconds.
 
 [02:06:08] Caller 27:  
-Okay, and so my friend goes, "Hey, there's a note." So he picks it up, and he puts it in his pocket. And just as he looked up, he goes, "I hear something. Do you?" And then he- I said, "No." So we got back in the car, real quick, and we're taking off down the street. And I almost hit that woman with the face. And when I got home, we pulled out the note, and it said, "Nice to meet you."
+Okay, and so my friend goes, "Hey, there's a note." So he picks it up, and he puts it in his pocket. And just as he looked up, he goes, "I hear something. Do you?" And then he- I said, "No." So we got back in the car.
+
+[02:06:18] Art Bell:  
+Real quick!
+
+[02:06:19] Caller 27:  
+And we're taking off down the street. And I almost hit that woman with the face. And when I got home, we pulled out the note, and it said, "Nice to meet you."
 
 [02:06:25] Art Bell:  
 The young and the stupid.

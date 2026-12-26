@@ -1100,19 +1100,31 @@ That's right. And what does this? What does this number? The director of the Fer
 Well, why not, sir? You asked him, so let us ask you, what does it mean?
 
 [01:49:20] Caller 10:  
-Okay, it is. Well,
+Okay, it is, um... Well...
 
 [01:49:25] Art Bell:  
-Yes,
+Yes?
 
 [01:49:27] Caller 10:  
-137
+137 is the, uh...
+
+[01:49:33] Art Bell:  
+Yes?
+
+[01:49:36] Caller 10:  
+Um...
 
 [01:49:37] Art Bell:  
 Thanks for the call, sir. Have a good morning. First-time caller line, you're on the air with Professor Dixon.
 
 [01:49:42] Caller 11:  
-Hello. Hello. Hey, how are you?
+Hello?
+
+[01:49:43] Art Bell:  
+Hello.
+
+[01:49:43] Caller 11:  
+Hey, how are you?
 
 [01:49:44] Art Bell:  
 Fine, sir.
