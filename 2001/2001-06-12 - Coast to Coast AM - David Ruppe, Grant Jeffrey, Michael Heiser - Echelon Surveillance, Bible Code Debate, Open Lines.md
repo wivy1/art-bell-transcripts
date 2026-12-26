@@ -1870,7 +1870,13 @@ Right,
 And nothing more. And it can be you know you can learn from it in that way. I think.
 
 [03:39:41] Art Bell:  
-Yeah, but again, the God part of my brain is really cooking. No problem there. I appreciate your call. Thank you. Take care. Yes, we had a incredible trip to the Orient: Japan, Hong Kong, up into communist China, down into Thailand. It was really something. First time caller line, you're on the air. Hello.
+Yeah, but again, the God part of my brain is really cooking. No problem there. I appreciate your call.
+
+[03:39:50] Caller 5 (Robert):  
+Thank you.
+
+[03:39:51] Art Bell:  
+Take care. Yes, we had a incredible trip to the Orient: Japan, Hong Kong, up into communist China, down into Thailand. It was really something. First time caller line, you're on the air. Hello.
 
 [03:40:06] Caller 6:  
 I'm not exactly a first time caller.
