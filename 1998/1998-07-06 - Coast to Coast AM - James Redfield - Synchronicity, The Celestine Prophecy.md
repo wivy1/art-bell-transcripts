@@ -89,10 +89,16 @@ The Terminator gene.
 First-time callers, area 702-727-1222.
 
 [00:22:42] Caller 2 (Alan):  
-Variant that allows the plant to not pollinate, and what it does.
+Variant that allows the plant to not pollinate, and what it does-
 
 [00:22:48] Art Bell:  
-Oh, I now I know what you're talking about. Yeah, it is something that is being produced to cause plants not to go to seed.
+Oh, I- now I know what you're talking about.
+
+[00:22:51] Caller 2 (Alan):  
+Yeah, it's-
+
+[00:22:52] Art Bell:  
+It is something that is being produced to cause plants not to go to seed.
 
 [00:22:59] Caller 2 (Alan):  
 Right,
@@ -2000,10 +2006,16 @@ So that was who again?
 Doctor Michio Kaku.
 
 [02:38:46] Caller 21 (Mark):  
-Michio Kaku. Okay.
+Michio Kaku.
 
 [02:38:47] Art Bell:  
-Okay. That'd be it. So when you find that, you have struck gold.
+Okay?
+
+[02:38:47] Caller 21 (Mark):  
+Okay.
+
+[02:38:48] Art Bell:  
+That'd be it. So when you find that, you have struck gold.
 
 [02:38:52] Unknown Speaker 1 (recording):  
 Call toll free 1-800-618-8255.

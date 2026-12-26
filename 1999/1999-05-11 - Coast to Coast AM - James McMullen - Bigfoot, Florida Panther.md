@@ -438,11 +438,23 @@ Okay, one more. How long do you think before Curtis gets back the hour?
 [00:22:29] Art Bell:  
 Well, I don't know. Ask Curtis when he thinks hell is going to freeze over and-
 
-[00:22:33] Ross Mitchell (recording):  
+[00:22:33] Unknown Speaker 1 (recording):  
 Do the wild thing at 775-727-1295.
 
 [00:22:40] Art Bell:  
-Okay, Andy, I just had to bleep you out. We don't - yes, we don't allow- Andy, I thought you knew that we didn't allow last names. We don't allow last names on the air, so never give me your last name.
+Okay, Andy, I just had to bleep you out. We don't-
+
+[00:22:42] Caller 8 (Andy):  
+Oh, you did?
+
+[00:22:43] Art Bell:  
+Yes, we don't allow- Andy, I thought you knew that we didn't allow last names.
+
+[00:22:46] Caller 8 (Andy):  
+Yeah, I forgot. I forgot.
+
+[00:22:47] Art Bell:  
+We don't allow last names on the air, so never give me your last name.
 
 [00:22:50] Caller 8 (Andy):  
 Okay.
@@ -555,14 +567,14 @@ What did he say?
 [00:26:23] Caller 10 (Paul):  
 Well-
 
-[00:26:24] Ross Mitchell (recording):  
+[00:26:24] Unknown Speaker 1 (recording):  
 West of the Rockies, call toll free 1-800-618-8255.
 
 [00:26:30] Caller 10 (Paul):  
 And I was just so shocked, and nothing ever came out, nothing was ever said about it.
 
 [00:26:34] Art Bell:  
-Well, you'll have to excuse me, but I wouldn't think for one second that Bill Cosby would say such a thing. I took it out because I just don't believe for a second that he would say that, and I'm not going to repeat obviously what was said, but I don't believe it. West of the Rockies, you're on the air. Hi.
+Mm-hmm. Well, you'll have to excuse me, but I wouldn't think for one second that Bill Cosby would say such a thing. I took it out because I just don't believe for a second that he would say that, and I'm not going to repeat obviously what was said, but I don't believe it. West of the Rockies, you're on the air. Hi.
 
 [00:26:57] Caller 11 (Paul):  
 Yeah, hi, Art. This is Paul from Green Bay.
