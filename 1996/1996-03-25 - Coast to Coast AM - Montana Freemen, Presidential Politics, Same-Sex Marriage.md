@@ -242,19 +242,25 @@ Well, have you heard the things that she said on the Michael Jackson show?
 No, I haven't heard the things she said on the Michael Jackson show. What did she say?
 
 [00:39:01] Caller 5 (Jerry):  
-Well, she used to say all kinds of things about Ronald Reagan and about basically she was a conservative basher with all kinds of conspiracy theories, none of which ever
+Well, she used to say all kinds of things about Ronald Reagan and about- basically, she was a conservative basher with all kinds of conspiracy theories, none of which ever-
 
 [00:39:11] Art Bell:  
-Like
+Like- like what?
 
 [00:39:12] Caller 5 (Jerry):  
-Like one lick of truth.
+showed one lick of truth.
 
 [00:39:13] Art Bell:  
 Like what?
 
 [00:39:14] Caller 5 (Jerry):  
-Well, I can't give you the specifics, but I do remember every time she'd be on, it would be something totally outrageous. It would be followed up, and there would be no truth to anything that she would allege.
+Well, I cannot give you the specifics,
+
+[00:39:16] Art Bell:  
+Oh, darn.
+
+[00:39:16] Caller 5 (Jerry):  
+but I do remember every time she'd be on, it would be something totally outrageous. It would be followed up, and there would be no truth to anything that she would allege.
 
 [00:39:23] Art Bell:  
 Well, that's a pretty broad stroke. Without being able to give me one specific, my understanding of Sarah McClendon is that she's respected worldwide. That she's thought of very well in the press corps, and so I don't know. I think that her voice added to that of Richard C. Hoagland's, if that's what it turns out to be, is going to be a force. We'll see. We'll see. Anyway, as I said, the new photographs are on my web page now. You want them? Go get them. Web page is www.artbell.com. It's going to jam up pretty quickly. We'll be right back.
@@ -572,16 +578,22 @@ Hi, Art Bell.
 Hello.
 
 [01:04:00] Caller 10 (Mike):  
-This is Mike over in Lynnwood, Washington, and I've been listening to you off and on for the past couple of years due to my schedule. But the Richard C. Hoagland, there were some interesting topics, and we got on the subject of ruins, or you did, I should state, and so forth. But my question is the chaoticness, what it would bring to the people here. What if their beliefs were on oh on the well they are they're on the spirit side but what if the Bible tells us straight out about how God created us and in while His words are let us make man in our image so He's referring more to one
+This is Mike over in Lynnwood, Washington,
+
+[01:04:03] Art Bell:  
+Hi, Mike.
+
+[01:04:03] Caller 10 (Mike):  
+and I've been listening to you off and on for the past couple of years due to my schedule. But the Richard Hoagland, there were some interesting topics, and we got on the subject of ruins, or you did, I should state, and so forth. But my question is the chaoticness, what it would bring to the people here. What if their beliefs were on- oh, on the- well, they are. They're on the spirit side, but what if the Bible tells us straight out about how God created us? And in- well, His words are, "Let us make man in our image." So He's referring more to one.
 
 [01:04:50] Art Bell:  
-I don't think there was the plural
+I don't think there was the plural.
 
 [01:04:53] Caller 10 (Mike):  
-Okay what I'm trying to state is there has to be more than just us here I mean it's if we use religious I'm not a religious religious fanatic but what if through generations and generations we're being taught wrong and what it is is
+Okay, what I'm trying to state is there has to be more than just us here. I mean, it's- if we use religious- I'm not a religious, religious fanatic, but what if through generations and generations we're being taught wrong? And what it is is-
 
 [01:05:11] Art Bell:  
-Well it's entirely possible sir I I appreciate your call Look, here's the facts on the subject. Previous civilizations. As a Christian myself, evidence of such phenomenon doesn't bother me. In chapter six of Genesis, it tells about the sons of God coming unto the daughters of man, and the product were giants, great men of old, men of great renown. And that was before the time of Noah. In other words, things were here before the written word. I believe that may well be so, and I think there is mounting evidence of previous civilizations. I simply choose to believe, and I do believe, based on talking with many of you, that such knowledge would be disruptive, dangerous to the current paradigm-the religious and scientific paradigm that's here right now-and in other words, I agree with the report that Richard C. Hoagland disagrees with. I agree with the report that says it would just it would cause terrible disruption, and I happen to believe that. 
+Well, it's entirely possible, sir. I appreciate your call. Look, here's the facts on the subject. Previous civilizations. As a Christian myself, evidence of such phenomenon doesn't bother me. In chapter six of Genesis, it tells about the sons of God coming unto the daughters of man, and the product were giants, great men of old, men of great renown. And that was before the time of Noah. In other words, things were here before the written word. I believe that may well be so, and I think there is mounting evidence of previous civilizations. I simply choose to believe, and I do believe, based on talking with many of you, that such knowledge would be disruptive, dangerous to the current paradigm-the religious and scientific paradigm that's here right now-and in other words, I agree with the report that Richard C. Hoagland disagrees with. I agree with the report that says it would just it would cause terrible disruption, and I happen to believe that. 
 
 Then he goes on: gay marriages. As a Christian, I have to leave it to between God and them to say to other Christians, "Get over it. It's going to happen. Nothing you can do about it." In order to live in this country free, we've got to tolerate other beliefs with love, just as I tolerate on July 4th when my church will salute the flag during worship and say the Pledge of Allegiance. I consider it a breach of church and state, and I don't believe in doing that sort of thing, and I don't do it. But I tolerate it and just keep loving. Where were you this weekend in St. Louis? They ran encore broadcasts. I was afraid the mad cat disease got you. Well, it did. And lastly, about Comet's growling, my friend's cat did that to me for a whole month, and I just growled back. Now it loves me. That's Bruce in St. Louis.
 
@@ -1044,19 +1056,31 @@ All right, fine. All right, let's go from there then. What about somebody wants 
 Well, there's a problem genetically. I think that there's a genetic, we have like a genetic disposition.
 
 [01:26:45] Art Bell:  
-Yeah, but who's? Wait a minute now. Now
+Yeah, but who's- who- wait a minute now.
 
 [01:26:47] Caller 17 (Anson):  
-You're thinking morally, and I'm headed there. I'm just saying that you, it would be we would consider it sick. All of us, we would look at it and we'd go, "Oh, that's awful," because we have a genetic outlook. Now we're not in their shoes. We don't know, and the truth is, it's none of our business. All
+Now you're thinking morally, and I'm headed there. I'm just saying that you- it would be- we would consider it sick. All of us, we would look at it and we'd go, "Oh, that's awful," because we have a genetic outlook. Now we're not in their shoes. We don't know, and the truth is, it's none of our business.
 
 [01:27:03] Art Bell:  
-Right. So in other words, you're so in other words, hold it. In other words, and you're saying, despite the genetic problems or the possibility of a malformation or whatever, they should be allowed to do that. In other words, yes, a brother and sister ought to be able to get married if they want to.
+All right.
+
+[01:27:03] Caller 17 (Anson):  
+We can think it's sick, but it doesn't hurt us.
+
+[01:27:03] Art Bell:  
+So in other words, you're- so in other words- no, hold it. In other words, then you're saying, despite the genetic problems or the possibility of a malformation or whatever,
+
+[01:27:12] Caller 17 (Anson):  
+Right.
+
+[01:27:14] Art Bell:  
+they should be allowed to do that. In other words, yes, a brother and sister ought to be able to get married if they want to.
 
 [01:27:18] Caller 17 (Anson):  
-Well, in a perfect world, yeah. As long as we could all say, you know, they need help or whatever, we could say to make us feel better to realize that it doesn't hurt us. Maybe it hurts them, but it's not any of our business what they do to themselves. As long as we're happy and just kind of love each other, don't try to
+Well, in a perfect world, yeah. As long as we could all say, you know, they need help or whatever, we could say to make us feel better to realize that it doesn't hurt us. Maybe it hurts them, but it's not any of our business what they do to themselves. As long as we're happy and just kind of love each other, don't try to-
 
 [01:27:36] Art Bell:  
-Love each other. All right. Well, what about the product of this marriage that has to be taken care of by society because they can't afford it?
+Well, just gonna love each other. All right. Well, what about the product of this marriage that has to be taken care of by society because they can't afford it?
 
 [01:27:43] Caller 17 (Anson):  
 Yeah, you start. I I don't know. You know, I the incest issue. That's I I just don't know. I don't have that answer. I, I-
@@ -1266,37 +1290,43 @@ I was okay.
 Go ahead.
 
 [01:36:27] Caller 18 (Alice):  
-Well, I kind of forgot what you left.
+Well, I kind of forgot what you last said.
 
 [01:36:29] Caller 17 (Anson):  
-Well, I was just-I was making the point that-that I guess I was getting angry, but in a roundabout way, I was getting to the idea that that God's going to judge us on our life, and that when we, you know, I'm trying to relate to what you believe, you know, to the Bible, to his teachings. I grew up in it very heavily, and I've come to get a very different outlook on it now. And if you choose to live your life trying to tell others how to live and trying to judge them, you're wasting your time. That's not your job. You're just here to live. And
+Well, I was just-I was making the point that-that I guess I was getting angry, but in a roundabout way, I was getting to the idea that that God's going to judge us on our life, and that when we, you know, I'm trying to relate to what you believe, you know, to the Bible, to his teachings. I grew up in it very heavily, and I've come to get a very different outlook on it now. And if you choose to- if you choose to live your life trying to tell others how to live and trying to judge them, you're wasting your time. That's not your job. You're just here to live. And-
 
 [01:37:03] Caller 18 (Alice):  
-Wait a minute, Anson. Just a minute, please. I am not trying to tell anybody. I'm calling just to specifically give my viewpoint on this.
+Oh, wait a minute, Anson.
+
+[01:37:05] Caller 17 (Anson):  
+Mm-hmm.
+
+[01:37:05] Caller 18 (Alice):  
+Just a minute, please. I am not trying to tell anybody. I'm calling just to specifically give my viewpoint on this
 
 [01:37:13] Caller 17 (Anson):  
-Because you
+Because you just disagree with it.
 
 [01:37:13] Caller 18 (Alice):  
-Just
-
-[01:37:13] Caller 17 (Anson):  
-Disagree with it.
+subject.
 
 [01:37:15] Caller 18 (Alice):  
 Okay.
 
 [01:37:15] Caller 17 (Anson):  
-You
+You just disagree with it, right?
 
 [01:37:15] Caller 18 (Alice):  
-Just
-
-[01:37:15] Caller 17 (Anson):  
-Disagree with it, right?
+I do-
 
 [01:37:16] Caller 18 (Alice):  
-No, I do not. I do not think it's right. I think it's against God's will. And so they should be able to have marriage. And Anson, it does say so in the Bible. So help me. One night, as I was reading it, I found it. I found where he said it, and you know I regret it because I did not write down where I found it.
+No, I do not. I do not think it's right. I think it's against God's will.
+
+[01:37:23] Caller 17 (Anson):  
+And so they shouldn't be able to have marriage?
+
+[01:37:23] Caller 18 (Alice):  
+And it says in- and Anson, it does say so in the Bible. So help me. One night, as I was reading it, I found it. I found where he said it, and you know I regret it because I did not write down where I found it.
 
 [01:37:38] Caller 17 (Anson):  
 I know it's there too, ma'am. You don't have to worry about. I know it's there too. You don't have to tell me where you found. You don't have to quote to me. What I'm trying to tell you, okay, is that there are that's your belief. You found that in the Bible, so okay, there. That's your belief. And sure, there's a large amount of people in America who believe that way. But you know what? We don't all believe that way. We have the freedom of religion and choice. You can no for you can't force that belief on me, Alice.
@@ -1690,31 +1720,61 @@ All right. I'm in a situation here as a divorced noncustodial parent, I'm here i
 Right.
 
 [01:51:40] Caller 20 (Scott):  
-You know, it's been funny listening to people who talk a lot about God, but they don't really know God at all because they just don't believe in Christianity. And in the other half, they really do. And
+You know, it's been funny listening to people who talk a lot about God, but they don't really know God at all because they just don't believe in Christianity. And in the other half, they really do. And-
 
 [01:51:51] Art Bell:  
-Well, I thought the last debate was interesting. The man, the man was making the case that Christianity is on its last legs. To survive, he said, it's going to have to embrace all that it does not embrace.
+Well, I thought the last debate was interesting. The man-
+
+[01:51:54] Caller 20 (Scott):  
+Oh, I did too.
+
+[01:51:54] Art Bell:  
+The man was making the case
+
+[01:51:56] Caller 20 (Scott):  
+Yeah.
+
+[01:51:56] Art Bell:  
+that Christianity is on its last legs. To survive, he said, it's going to have to embrace all that it does not embrace.
 
 [01:52:03] Caller 20 (Scott):  
-That's right. And I, except for a few minutes there at the break, I heard most of everything that he said. When it comes to communicating, I need to ask your advice on how to do this with a mother of two kids who doesn't believe fathers have any rights. She doesn't believe that if if right now I'm negotiating with her for getting my son for the summer, I don't get my daughter until summer of 97, she left while I was at work. She left Spokane here in the dead of winter back in '94, and it's just every time I call to talk to the kids, it's a fight. Every time I go back there to actually visit them, either for a birthday or for Christmas, I get my daughter for maybe thirty minutes or an hour at a time. Well, yeah, your
+That's right. And I, except for a few minutes there at the break, I heard most of everything that he said. When it comes to communicating, I need to ask your advice on how to do this with a mother of two kids who doesn't believe fathers have any rights. She doesn't believe that if- if- right now I'm negotiating with her for getting my son for the summer. I don't get my daughter until summer of '97. She left while I was at work. She left Spokane here in the dead of winter back in '94, and it's just every time I call to talk to the kids, it's a fight. Every time I go back there
+
+[01:52:46] Art Bell:  
+Mm.
+
+[01:52:46] Caller 20 (Scott):  
+to actually visit them, either for a birthday or for Christmas, I get my daughter for maybe thirty minutes or an hour at a time.
+
+[01:52:54] Art Bell:  
+Well-
+
+[01:52:54] Caller 20 (Scott):  
+And it's a snatch and grab.
 
 [01:52:56] Art Bell:  
-Redress. Obviously, I could give you things to say to her, but she doesn't sound like she can be reasoned with. So go to court.
+Yeah, your redress- obviously, I could give you things to say to her, but she doesn't sound like she can be reasoned with. So go to court.
 
 [01:53:03] Caller 20 (Scott):  
-Well, we've been there, done that. A lot of waste of money. The attorneys won. They got the money out of us, and we're
+Well, we've been there, done that. A lot of waste of money. The attorneys won. They got the money out of us, and we're-
 
 [01:53:12] Art Bell:  
 Well. Yes, but you must have certain visitation rights.
 
 [01:53:16] Caller 20 (Scott):  
-On paper, I do. The thing is, the you know the boy is registered as being from the state of Washington, and this is where this thing was handled. They're living in Ohio under a different set of rules, and it's like
+On paper, I do. The thing is, the- you know, the boy is registered as being from the state of Washington, and this is where this thing was handled.
+
+[01:53:27] Art Bell:  
+Mm.
+
+[01:53:28] Caller 20 (Scott):  
+They're living in Ohio under a different set of rules, and it's like-
 
 [01:53:32] Art Bell:  
 I hear you.
 
 [01:53:33] Caller 20 (Scott):  
-You got to buy attorneys back there, you got buy
+You got to buy attorneys back there. You got buy-
 
 [01:53:35] Art Bell:  
 I know.

@@ -722,16 +722,28 @@ Okay.
 Sure.
 
 [01:34:08] Edward A. Dames:  
-But so so these are the kinds of things that I was looking at, and it's really business as usual for me in some regards because, for instance, I was one of the first to penetrate a very high-level foreign decision-making body, a military body that was considered a threat to our country, and I use remote viewing to do it. This is similar, but this time the target knows you're looking at them, and the and in the case of men, it didn't. And this target is different because their minds are brilliant. For instance, when I and my colleagues would attempt to overthrow a foreign regime, okay, on behalf of our country, your tax dollars at work. We were like the Keystone Cops. I mean, we barely ever pulled this off. But that's not so with the devil and his assistant. These minds can calculate the potentials. They can look at the flash points. Their timing is impeccable, and I'm going to tell you how they actually pull off what they do and what they're doing now. In fact, by the end of your show, I may have a price on my head as a result of that. So
+But so so these are the kinds of things that I was looking at, and it's really business as usual for me in some regards because, for instance, I was one of the first to penetrate a very high-level foreign decision-making body, a military body that was considered a threat to our country, and I use remote viewing to do it. This is similar, but this time the target knows you're looking at them, and the- and in the case of men, it didn't. And this target is different because their minds are brilliant. For instance, when I and my colleagues would attempt to overthrow a foreign regime,
+
+[01:34:54] Art Bell:  
+Mm.
+
+[01:34:55] Edward A. Dames:  
+okay, on behalf of our country. Your tax dollars at work.
+
+[01:35:00] Art Bell:  
+How-
+
+[01:35:00] Edward A. Dames:  
+We were like the Keystone Cops. I mean, we barely ever pulled this off. But that's not so with the devil and his assistant. These minds can calculate the potentials. They can look at the flash points. Their timing is impeccable, and I'm going to tell you how they actually pull off what they do and what they're doing now. In fact, by the end of your show, I may have a price on my head as a result of that. So-
 
 [01:35:26] Art Bell:  
-Maybe a higher price.
+Maybe, maybe a higher price.
 
 [01:35:29] Edward A. Dames:  
-I don't know, but
+I don't know. But- but-
 
 [01:35:31] Art Bell:  
-I'm just trying to keep a little of it. This is so serious and so dark that I'm trying to lighten it up a little bit here. Yeah, you may. I kind of figured you might not come out of this at all. I mean, I really thought about that, Ed. I really thought.
+I'm just trying to keep a little of the- this is so serious and so dark that I'm trying to lighten it up a little bit here. Yeah, you may. I kind of figured you might not come out of this at all. I mean, I really thought about that, Ed. I really thought.
 
 [01:35:48] Edward A. Dames:  
 Well, this is not something that you're. This is not something that that the people that we train, our tape trainees, are far better than the trainee the scientists and doctors that I used to train because they can take their time and learn this. This is not something that you're going to want to tackle until you're you have about a year worth of remote viewing training, and that's about every other day, you know, working and practicing. This is not something that you can tackle without a degree of expertise and experience. That's why I did it myself.
@@ -785,16 +797,22 @@ And that one is how much?
 That is $49.95, but it's we provided free when people buy the whole package now plus another tape, background on the company.
 
 [01:37:39] Art Bell:  
-All right, and if they go on to the full package, then it's a it's so that everybody gets this in perspective. It was once true that you could only attend remote viewing classes with Ed or any of the other major remote viewers who do them over a period of time. You had to physically go there, and very
+All right, and if they go on to the full package, then it's a- it's- so that everybody gets this in perspective, it was once true that you could only attend remote viewing classes with Ed or any of the other major remote viewers who do them over a period of time. You had to physically go there, and very-
 
 [01:38:03] Edward A. Dames:  
-Charged about $5,000,
+Yeah, we charged about $5,000 a head.
 
 [01:38:05] Art Bell:  
-About 5,000 bucks. Yeah, I know, and there was such a long waiting list you couldn't get in anyway, and so Ed about a year ago dropped the bomb by releasing these tapes, which will teach you to remote view
+About 5,000 bucks. Yeah, I know.
+
+[01:38:06] Edward A. Dames:  
+Mm-hmm.
+
+[01:38:06] Art Bell:  
+And- and- and there was such a long waiting list you couldn't get in anyway, and so Ed about a year ago dropped the bomb by releasing these tapes, which will teach you to remote view-
 
 [01:38:20] Edward A. Dames:  
-More effectively than the intensive course because there was so much to learn in the intensive course. It was information overload. It was only 10 days, and the tapes that we recommend that that both module one and two people take four months to absorb to work. Then and that's how long you can spread the training out. So our tape trainees, ironically, have become better than our intensive course graduates.
+More effectively than the intensive course because there was so much to learn in the intensive course. It was information overload. It was only 10 days, and the tapes that we recommend that- that both module one and two, people take four months to absorb, to work then, and that's how long you can spread the training out. So our tape trainees, ironically, have become better than our intensive course graduates.
 
 [01:38:45] Art Bell:  
 And we're going to talk a little bit about what it's like to have that many remote viewers out there. Now there are quite a few. What is the phone number people can call for the?
@@ -830,7 +848,13 @@ Loreena McKennitt, and of course, it's phased.
 Right, back now to Ed Dames in the wilds of Hawaii, where he's been remote viewing Satan. Hey, Ed, welcome back.
 
 [01:50:01] Edward A. Dames:  
-I'm still here. It's wild, but it's pretty beautiful, aren't?
+I'm still here. It's wild,
+
+[01:50:03] Art Bell:  
+Yeah, that's good.
+
+[01:50:03] Edward A. Dames:  
+but it's pretty beautiful, Art.
 
 [01:50:05] Art Bell:  
 Really?
@@ -839,7 +863,7 @@ Really?
 Yeah, it's really beautiful here.
 
 [01:50:08] Art Bell:  
-I know. I you know the only thing about paradise is that I lived on Maui Ed for a while worked up on Haleakala the side of Haleakala radio station up there used to have to play Hawaiian music it was really something anyway paradise can after a while get to you I mean day after day of soft trade winds and beautiful flowers blooming everywhere and beaches and it's a tough job but somebody's got to do it somebody's got to do it right all right so so
+I know. I- you know, the only thing about paradise is that- I lived on Maui, Ed, for a while. Worked up on Haleakala, the side of Haleakala. Radio station up there. I used to have to play half Hawaiian music. It was really something. Anyway, paradise- paradise can, after a while, get to you. I mean day after day of soft trade winds and beautiful flowers blooming everywhere and beaches and it's a tough job but somebody's got to do it somebody's got to do it right all right so so
 
 [01:50:50] Edward A. Dames:  
 Tell you about the failures of these entities because that's an important thing They essentially think of penetrating their war room, sitting down and watching these discussions. And we're not going to stop them. Even exposure is not going to stop them. But we can see what they're doing using technical remote viewing. Their key failures. This is important. Has been through the ages, faith on the part of the believers among mankind. This is a particularly sour defeat because it was it appears that it was their own loss of faith in the existence, both the existence and the omnipotence of God, that led to their own downfall. Downfall being cut off from you know from the rest of the cosmos, and misery loves company.
@@ -1775,34 +1799,94 @@ Absolutely, of course, because my mind is a far weaker mind than an angel of tha
 Interesting, you would acknowledge that west of the Rockies. You're on the air with Major Ed Dames. Hi.
 
 [03:35:17] Caller 4:  
-Hi. I don't know if I understand technical remote viewing very well, but it seems to me that it's not as specific as I was expecting it to be. From listening to your show for at least two years, it seems like he was saying a lot of things that I've heard on your show before, and anybody with half of an insight, it seems like that they know these things are coming. But it seems like if he can go to these different places or view these places, why isn't it more specific? Well,
+Hi. I don't know if I understand technical remote viewing very well, but it seems to me that it's not as specific as I was expecting it to be. From listening to your show for at least two years, it seems like he was saying a lot of things that I've heard on your show before, and anybody with half of an insight, it seems like that they know these things are coming. But it seems like if he can go to these different places or view these places, why isn't it more specific?
 
 [03:36:05] Edward A. Dames:  
-Let me give you an example. There's a question earlier tonight about the mass death of blackbirds in Louisiana. That question, the cause of the death,
+Well, let me give you an example. There's a question earlier tonight about the mass death of blackbirds in Louisiana.
+
+[03:36:13] Caller 4:  
+Uh-huh.
+
+[03:36:13] Edward A. Dames:  
+That question, the cause of the death,
 
 [03:36:16] Caller 4:  
 Right,
 
 [03:36:16] Edward A. Dames:  
-Is unanswered. That's a specific question, and that's something that we can do quite well in technical remote viewing. What we're talking about tonight in terms of satanic dark forces are topical searches. There, they can only be done by expert remote viewers searching topics, and the topics are generally general terms. And there's a lot of information associated with them, as opposed to a discrete, specific question of why those blackbirds fell out of the air, which may result in a number of different causes rather than just one. We don't know that yet.
+Is unanswered. That's a specific question, and that's something that we can do quite well in technical remote viewing. What we're talking about tonight in terms of satanic dark forces are topical searches. There, they can only be done by expert remote viewers searching topics, and the topics are generally general terms.
+
+[03:36:38] Caller 4:  
+Mm-hmm.
+
+[03:36:38] Edward A. Dames:  
+And there's a lot of information associated with them, as opposed to a discrete, specific question of why those blackbirds fell out of the air, which may result in a number of different causes rather than just one. We don't know that yet.
 
 [03:36:57] Caller 4:  
-Okay, so there's just so many other entities around that you can't actually pinpoint. Or I don't know. Maybe I'm just being dense tonight or something. But I just don't. I don't understand it. I don't grasp it. I guess. The whole, the. I mean, I feel what you're saying, and I do agree with everything you're saying. In other words, let me
+Okay, so there's just so many- so many other entities around that you can't actually pinpoint? Or I- see, I don't know. Maybe I'm just being dense tonight or something, but I just don't- I don't understand it. I don't grasp it, I guess. The- the whole- the- I mean, I feel what you're saying,
+
+[03:37:18] Art Bell:  
+The whole- the whole con-
+
+[03:37:18] Caller 4:  
+and I do agree with everything you're saying.
+
+[03:37:19] Edward A. Dames:  
+Let me-
+
+[03:37:20] Art Bell:  
+In other words, the whole-
 
 [03:37:21] Edward A. Dames:  
-Back. Let me back up to why I did this. Good as a remote viewer, as a military-trained remote viewer, my threshold for wondering whether or not there was something at an esoteric, metaphysical, or supernatural, and the natural bleeds into the supernatural. My action threshold was children killing children. Recent events in the United States of many children killing other children, evil, which was unprecedented, and I felt that there's something at work that I cannot see, and this, and I assumed the existence of an unseen element, an idea or a force, which led me to speculate that perhaps it was evil, and that perhaps there was intelligence behind it. So I began a research project to look into what might be going on, and using that as an action threshold. So it was actually a research project, and not a specific set
+Let me back- let me back up
+
+[03:37:22] Art Bell:  
+Oh- good.
+
+[03:37:22] Edward A. Dames:  
+to why I did this.
+
+[03:37:24] Art Bell:  
+Good.
+
+[03:37:24] Edward A. Dames:  
+As a- as a remote viewer,
+
+[03:37:26] Caller 4:  
+Uh-huh.
+
+[03:37:26] Art Bell:  
+All right.
+
+[03:37:26] Edward A. Dames:  
+as a military-trained remote viewer, my threshold for wondering whether or not there was something at an esoteric, metaphysical, or supernatural, and the natural bleeds into the supernatural. My action threshold was children killing children. Recent events in the United States of many children killing other children, evil, which was unprecedented, and I felt that there's something at work that I cannot see, and this- and I assumed the existence of an unseen element, an idea or a force,
+
+[03:38:06] Art Bell:  
+Mm.
+
+[03:38:06] Edward A. Dames:  
+which led me to speculate that perhaps it was evil, and that perhaps there was intelligence behind it. So I began a research project to look into what might be going on, and using that as an action threshold. So it was actually a research project, and not a specific set
 
 [03:38:27] Caller 4:  
-Of targets.
+Okay.
 
-[03:38:28] Edward A. Dames:  
+[03:38:27] Edward A. Dames:  
+of targets.
+
+[03:38:28] Art Bell:  
 Does that help you?
 
 [03:38:29] Caller 4:  
 Yeah, that helps me a lot.
 
+[03:38:31] Art Bell:  
+All right.
+
+[03:38:31] Caller 4:  
+Thanks a lot.
+
 [03:38:31] Edward A. Dames:  
-All right. So, for instance, if you had a if your child or husband were possessed, you felt they were possessed by an entity, then technical remote viewing could get to the cause of why that person is behaving that way. It would not assume possession, even though you might feel subjectively that the person was possessed. We would go in and look at the cause, where that individual behaving in a way that you describe as possession, but we just attribute to abnormal behavior. We go and look at the cause.
+So, for instance, if you had a if your child or husband were possessed, you felt they were possessed by an entity, then technical remote viewing could get to the cause of why that person is behaving that way. It would not assume possession, even though you might feel subjectively that the person was possessed. We would go in and look at the cause, where that individual behaving in a way that you describe as possession, but we just attribute to abnormal behavior. We go and look at the cause.
 
 [03:39:08] Art Bell:  
 All right, hold it right there, Ed. You know I'm still stuck with a cold, a bright, blindingly white, cold light. Let there be light. Now

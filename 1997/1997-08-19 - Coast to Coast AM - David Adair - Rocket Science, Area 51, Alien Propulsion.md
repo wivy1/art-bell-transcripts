@@ -68,37 +68,61 @@ Liquid hydrogen, liquid oxygen.
 Oh, you had it all.
 
 [00:13:18] David Adair:  
-Oh, it was all there, and I'd work during the day and help my dad, and I would. By time I was twelve, I could overhaul a four twenty six Chrysler Hemi by myself in about three and a half hours. Pretty fast.
+Oh, it was all there, and I'd work during the day and help my dad, and I would. By time I was twelve, I could overhaul a four twenty six Chrysler Hemi by myself in about three and a half hours. That's pretty fast, but-
 
 [00:13:31] Art Bell:  
-Yes,
+Yes.
 
 [00:13:32] David Adair:  
-I got really good at that, and then during the night, the basement bomber was turned loose there, and that there was everything I needed-all the machinery, the tools, everything. So I started putting rockets together, and the first one I built was a liquid fuel drive type engine, where I used liquid hydrogen and kerosene, which is very similar to the Saturn V fuels. In the moon day scene, where the rocket left out of the backyard, and it left at about 3,500 miles an hour, and the way we could clock that was I built a calorimetry device where I could get altitude and altimeter. So by being 500 feet away from the pad, cosine of tangent of one on the trigonometry table, I could multiply the altitude. Was a little protractor. You ever seen a protractor that you know? Oh sure. Okay, you glue that to a board, and then screw a little stick through there that has little eyelets, and you look through the eyelets like rifle sights, and you track the rocket and look at the where it stops at the apogee curve, and it would tell you
+I got really good at that, and then during the night, the basement bomber was turned loose there, and-
+
+[00:13:40] Art Bell:  
+Yeah.
+
+[00:13:40] David Adair:  
+and that- there was everything I needed-all the machinery, the tools, everything. So I started putting rockets together, and the first one I built was a liquid fuel drive type engine, where I used liquid hydrogen and kerosene,
+
+[00:13:55] Art Bell:  
+Wow.
+
+[00:13:55] David Adair:  
+which is very similar to the Saturn V fuels
+
+[00:13:59] Art Bell:  
+Huh.
+
+[00:14:00] David Adair:  
+in the moon days. Anyway, the rocket left out of the backyard, and it left at about 3,500 miles an hour, and the way we could clock that was I built a calorimetry device where I could get altitude and altimeter. So by being 500 feet away from the pad, cosine of tangent of one on the trigonometry table, I could multiply the altitude, and it was a little protractor. You ever seen a protractor that, you know?
+
+[00:14:26] Art Bell:  
+Oh, sure.
+
+[00:14:27] David Adair:  
+Okay, you glue that to a board, and then screw a little stick through there that has little eyelets, and you look through the eyelets like rifle sights, and you track the rocket and look at the where it stops at the apogee curve, and it would tell you-
 
 [00:14:42] Art Bell:  
-How fast it got to right.
+How fast it got to where it was going.
 
 [00:14:44] David Adair:  
-Well, yeah, that you backtrack, you find out the you get the degree off of the protractor, then go to tangent book and the trigonometry table, and backtrack that. Use a stopwatch and get that out to a certain time, and that's how I could tell how fast it's going. So I drove about a about eighty thousand feet on the first flight, which is a little bit on eighty
+Right. Well, yeah, that- you backtrack, you find out the- you get the degree off of the protractor, then go to tangent book and the trigonometry table, and backtrack that. Use a stopwatch and get that out to a certain time, and that's how I could tell how fast it's going. So I drove about a- about eighty thou- about eighty thousand feet on the first flight, which is a little bit high.
 
 [00:15:07] Art Bell:  
-Thousand feet.
+Eighty thousand feet?
 
 [00:15:09] David Adair:  
-Oh yeah, and I had a beeper transponder that I had in there, so I could track the thing. And
+Oh yeah, and I had a beeper transponder that I had in there, so I could track the thing. And-
 
 [00:15:15] Art Bell:  
-Wow,
+Wow.
 
 [00:15:16] David Adair:  
-It came back within about a half-mile radius of where I launched it. But the first place I launched was kind of at the very end of the yard, which was toward a cow field, and I incinerated the yard about you know about size about quarter size of a football field. It was burnt to the crisp, right down to the roots of the grass. And
+It came back within about a half-mile radius of where I launched it. But the first place I launched was kind of at the very end of the yard, which was toward a cow field, and I incinerated the yard about, you know, about size- about quarter size of a football field. It was burnt to the crisp, right down to the roots of the grass. And-
 
 [00:15:36] Art Bell:  
-Oh,
+Oh.
 
 [00:15:37] David Adair:  
-I turned around and looked at my friends, fellow 12-year-old friends, and we weren't really allowed to play with matches. And here I just threw a fireball about the size of a schoolyard, and I turned around and they were gone. They were just dust where they were standing. And
+I turned around and looked at my friends, fellow 12-year-old friends, and we weren't really allowed to play with matches. And here I just threw a fireball about the size of a schoolyard, and I turned around and they were gone. They were just dust where they were standing. And-
 
 [00:15:51] Art Bell:  
 Eighty thousand feet-that's a hazard to all navigation.
@@ -1388,28 +1412,46 @@ I've never seen an alien. I've never seen a gray. I have never seen a UFO. You k
 Have you heard the name Bob? Of course you have, Bob Lazar.
 
 [01:58:36] David Adair:  
-Yeah, and I tell you what, that guy he's the best articulator of physics I have ever heard. And
+Yeah, and I tell you what, that guy, he's the best articulator of physics I have ever heard. And-
 
 [01:58:43] Art Bell:  
 You buy a story?
 
 [01:58:45] David Adair:  
-I would really cut him some slack, and I would because of his ability to understand physics and articulate it. He really knows this stuff. And I hadn't got all of his story, but I've heard some really interesting stuff and little cute things like he called a sports model and
+I would really cut him some slack, and I would because of his ability to understand physics and articulate it. He really knows this stuff. And I hadn't got all of his story, but I've heard some really interesting stuff and little cute things like he called a sports model and that kind-
 
 [01:59:01] Art Bell:  
-Sport model of Sao Paulo.
+Sport model of saucer, yeah.
 
 [01:59:02] David Adair:  
-Yeah, all in the same place you were in. Right, you know I'm sitting there. I am not going to be throwing any rocks at anybody. If you live in a glass house, you don't throw rocks. So I don't know Whatever he'd say, from what I've seen, man's probably telling you the truth. But I do know he's no dummy. He really knows his physics. The only crime I see he's committed is he's not a physics teacher somewhere. Boy, he can really do a good job on that.
+Yeah.
+
+[01:59:04] Art Bell:  
+All in the
+
+[01:59:04] David Adair:  
+I don't know.
+
+[01:59:04] Art Bell:  
+same place you were in.
+
+[01:59:06] David Adair:  
+Right, you know, I'm sitting there. I am not going to be throwing any rocks at anybody. If you live in a glass house, you don't throw rocks. So, I don't know. I- if- whatever he'd say, from what I've seen, man's probably telling you the truth. But I do know he's no dummy. He really knows his physics. The only crime I see he's committed is he's not a physics teacher somewhere. Boy, he can really
+
+[01:59:27] Art Bell:  
+I know.
+
+[01:59:28] David Adair:  
+do a good job on that.
 
 [01:59:29] Art Bell:  
 I know.
 
 [01:59:29] David Adair:  
-And I wish he'd become a teacher. He is a good one. But no, I would lead to believe everything Bob is saying at this moment. You know,
+And I wish he'd become a teacher. He is a good one. But no, I would lead to believe everything Bob is saying at this moment. You know, and-
 
 [01:59:41] Art Bell:  
-And so you think there is an entirely second level space program, all black.
+So you think there is an entirely second level space program, all black.
 
 [01:59:49] David Adair:  
 You know that's really difficult for me to buy. But then I look back and want to stumble across, and I don't know what to think anymore. In order for them to do that, they can't use any conventional engines. You can't be using liquid fuel, solid. You see these things; my guy, you know, two states away, you can see a plume of these rockets taking off out of the cape. So if they are going to come in and go in, they got to be having an entirely different type of technology. It's very possible they back engineered this thing. I looked at it long enough. You understand? They've had 27 years to work on it. They could very well have developed engines like that. And boy, that really hurts. If it's like I'm working with sticks and stones out here, and you got a big state-of-the-art machine shop, you know that's the way would be happening. The rest of us are fumbling around with liquid fuel technology engines, and here they've got stuff light speed capable engines. I mean, that's really not right.

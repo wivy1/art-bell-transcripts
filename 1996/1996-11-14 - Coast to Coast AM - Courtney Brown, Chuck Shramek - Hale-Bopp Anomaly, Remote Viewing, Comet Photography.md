@@ -44,19 +44,37 @@ That's the Defense Intelligence Agency, not the CIA.
 Right.
 
 [00:14:23] Courtney Brown:  
-Everyone thinks the CIA is the spies. Every governmental agency has their own spies. Even the IRS has their own spies. The DIA, the Defense Intelligence Agency, they funded remote viewing research at Stanford Research Institute, now called, formerly part of Stanford University, now now called SRI International. It broke off from Stanford University, and during the Vietnam War days, and for $20 million, they developed remote viewing procedures that were used for espionage purposes. Now, when you have a regular physical spy, only certain percent of the information that obtained by the U.S. military is accurate from physical spies because physical spies get discovered, and when you catch a physical spy, you don't kill the person, you leave the person alone and feed that person disinformation. So, a certain percentage of information that's coming across from physical spies is inaccurate. Now, remote viewing, with a better than 85% accuracy rate, as it was developed at Stanford Research Institute, that was spectacular. That was very, very good. Now, scientific remote viewing is the modernized version that we teach here at the Farsight, F-A-R-S-I-G-H-T, Institute here in Atlanta, and it's a full-fledged institute with facilities, staff. We've got nine teachers, a director of instruction, myself, full-time secretary manager, the whole thing, offices, and we teach for the public, for scholars, lots of medical doctors, PhDs, regular ordinary people from truck drivers to everyone else. Take our course and learn how to do this literally this scientific remote viewing, which is the modernized version. For those people who want to get more background on it, on this procedure, the procedures that we use, what we talk about, we have a website which is one of the most modern advanced websites anywhere. And
+Everyone thinks the CIA is the spies. Every governmental agency has their own spies. Even the IRS has their own spies. The DIA, the Defense Intelligence Agency, they funded remote viewing research at Stanford Research Institute, now called, formerly part of Stanford University, now now called SRI International. It broke off from Stanford University, and during the Vietnam War days, and for $20 million, they developed remote viewing procedures that were used for espionage purposes. Now, when you have a regular physical spy, only certain percent of the information that obtained by the U.S. military is accurate from physical spies because physical spies get discovered, and when you catch a physical spy, you don't kill the person, you leave the person alone and feed that person disinformation. So, a certain percentage of information that's coming across from physical spies is inaccurate. Now, remote viewing, with a better than 85% accuracy rate, as it was developed at Stanford Research Institute, that was spectacular. That was very, very good. Now, scientific remote viewing, the- is- is the modernized version that we teach here at the Farsight, F-A-R-S-I-G-H-T, Institute here in Atlanta, and it's a full-fledged institute with facilities, staff. We've got nine teachers, a director of instruction, myself, full-time secretary manager, the whole thing, offices, and we teach for the public, for scholars, lots of medical doctors, PhDs, regular ordinary people from truck drivers to everyone else, take our course and learn how to do this- literally this scientific remote viewing, which is the modernized version. For those people who want to get more background on it, on this procedure, the procedures that we use, what we talk about, we have a website which is one of the most modern advanced websites anywhere. And-
 
 [00:16:24] Art Bell:  
-Doctor, let me just stop you long enough to say that we have your link right up on top on our webpage. So anybody who's used to going, they're going to be headed up there to get the picture of Hale-Bopp and so forth tonight by the zillions. So all right, right at the very top, you will see a link to the good doctor's website. Otherwise, the website address is
+Doctor, let me just stop you long enough to say that we have your link right up on top on our webpage. So anybody who's used to going- they're going to be headed up there to get the picture of Hale-Bopp and so forth tonight by the zillions. So-
+
+[00:16:37] Courtney Brown:  
+All right.
+
+[00:16:38] Art Bell:  
+Right at the very top, you will see a link to the good doctor's website.
+
+[00:16:44] Courtney Brown:  
+For those-
+
+[00:16:45] Art Bell:  
+Otherwise, the website address is?
 
 [00:16:49] Courtney Brown:  
-www.farsight, F-A-R-S-I-G-H-T, like seeing far, dot org, O-R-G. `www.farsight.org`. And I should add that the original remote viewing procedures, as they were developed by the U.S. military, were developed invented by Ingo Swann. He's an artist in New York, and he worked at Stanford Research Institute. The Defense Intelligence Agency worked with him, and he was the inventor. He was the one who actually developed it. And I've always said in every is it doctor
+www.farsight, F-A-R-S-I-G-H-T, like seeing far, dot org, O-R-G. `www.farsight.org`. And I should add that the original remote viewing procedures, as they were developed by the U.S. military, were developed- invented by Ingo Swann. He's an artist in New York, and he worked at Stanford Research Institute. The Defense Intelligence Agency worked with him, and he was the inventor. He was the one who actually developed it. And I've always said in every public presentation-
+
+[00:17:23] Art Bell:  
+Is it- Doctor?
+
+[00:17:24] Courtney Brown:  
+Yes.
 
 [00:17:24] Art Bell:  
-Doctor is Ingo Swann now in New York or is he in Las Vegas?
+Doctor, is Ingo Swann now in New York or is he in Las Vegas?
 
 [00:17:29] Courtney Brown:  
-I don't have any personal contact with him. I did not study under Ingo Swann. I've only talked to him on the phone a few times. I don't even know. As last I heard, he's in New York. He's still in New York, but I'm not the one asked to find out about that. But I do want to give respect for him because he was the one who developed the procedures and
+I don't have any personal contact with him. I did not study under Ingo Swann. I've only talked to him on the phone a few times. I don't even know. As last I heard, he's in New York. He's still in New York, but I'm not the one to ask to find out about that. But I do want to give respect for him because he was the one who developed the procedures, and-
 
 [00:17:50] Art Bell:  
 The father of remote viewing.
@@ -656,7 +674,19 @@ Of this thing and not going into the-
 Again, let me stop you very, very briefly. Something this massive, this unknown, is going to produce fear. It is going to be viewed by our government, and it is the way governments react to these kinds of things as a national security threat. And if we respond to it incorrectly or fail to receive the message, then I assume there is danger.
 
 [01:07:14] Courtney Brown:  
-Yes, because people will panic and they can get out of hand. But now, look-you are actually bringing up the very next page. The viewer is picking up the concept that there's going to be there's an event that there are events that are coming. Military and the government and power is being used. And then he says, "They are not seeing what they think they are. They have not properly decoded the messages. And then the viewer was given a movement exercise to move to the target object and describe. And it is holistic, he says, in a multi-dimensional sense. The purpose must be discovered by those who intend to or have used it. The object is not made by materials known by us, and he actually went on to say that it is sentient to the origination, somehow aware of itself with regard to its point of origin. Now, the guidance system of the object. Now, remember, this person, this viewer, was never told anything but a couple random numbers, and now he's immediately picking up that there was a that the that there's a guidance system for this object. It's a composite of materials and organic material, of minerals. I'm sorry. The guidance system for this object is a composite of minerals and organic material in a matrix of thought. It is intended as a device for vibrational instruction. Some have looked at it and not decoded the unlocking or keying mechanism properly. When he keeps, and it can be a danger to those as a result, probably because of the
+Yes, because people will panic and they can get out of hand. But now, look-you are actually bringing up the very next page. The viewer is picking up the concept that there's going to be an- there's an event- that there are events that are coming. Military and the government and power is being used. And then he says, "They are not seeing what they think they are. They have not properly decoded the messages." And then the move- the viewer was given a movement exercise to move to the target object and describe. And it is holistic, he says, in a multi-dimensional sense. The purpose must be discovered by those who intend to or have used it. The object is not made by materials known by us, and he actually went on to say that it is sentient to the origination,
+
+[01:08:01] Art Bell:  
+Sentient.
+
+[01:08:01] Courtney Brown:  
+meaning it's somehow aware of itself with regard to its point of origin. Now,
+
+[01:08:07] Art Bell:  
+Holy moly.
+
+[01:08:07] Courtney Brown:  
+the guidance system of the object. Now, remember, this person, this viewer, was never told anything but a couple random numbers, and now he's immediately picking up that there was a that the that there's a guidance system for this object. It's a composite of materials and organic material, of minerals. I'm sorry. The guidance system for this object is a composite of minerals and organic material in a matrix of thought. It is intended as a device for vibrational instruction. Some have looked at it and not decoded the unlocking or keying mechanism properly. When he keeps, and it can be a danger to those as a result, probably because of the
 
 [01:08:48] Art Bell:  
 When he keeps saying when he keeps saying they or some have. Is he referring to
@@ -665,10 +695,22 @@ When he keeps saying when he keeps saying they or some have. Is he referring to
 Our government?
 
 [01:08:54] Art Bell:  
-Our government. All right, I'm. Yeah,
+Our government. All right, I'm-
 
 [01:08:55] Courtney Brown:  
-Actually, he doesn't know that. That's my interpretation of this because it's quite clear. It's quite clear. That's what an analyst does with this data afterwards.
+Yeah. Actually, he's- he doesn't know that. That's my interpretation of this because it's quite clear.
+
+[01:08:59] Art Bell:  
+It seems clear.
+
+[01:09:00] Courtney Brown:  
+That's what an analyst does with this data
+
+[01:09:01] Art Bell:  
+Yeah.
+
+[01:09:01] Courtney Brown:  
+afterwards.
 
 [01:09:02] Art Bell:  
 Yep, yep. It seems clear.
@@ -1139,19 +1181,61 @@ Yeah. Now those are the two announcements that we put up.
 As a matter of fact, Doctor, it seems to me as though it all begins tonight.
 
 [01:54:08] Courtney Brown:  
-Yes, it seems like this, and we were sort of caught off guard. The E.T.s very happily keep surprises in store for us, and we know that we have an educational role to play. We're not to choose sides. Humans have free will; they can choose whatever they want to do. But the point is, we have an educational role as remote viewers, as far seers, to explain what's going on. And this is why it's so important that the E.T.s we think really want us to play this educational role, because the big stumbling block on our human interaction with the rest of the galaxy has always been on the level of consciousness. It's never been on the level of physical technological devices. It's
+Yes, it seems like this, and we were sort of caught off guard. The E.T.s very happily keep surprises in store for us, and we know that we have an educational role to play. We're not to choose sides. Humans have free will; they can choose whatever they want to do. But the point is, we have an educational role as remote viewers, as far seers, to explain what's going on. And this is why it's so important that the E.T.s we think really want us to play this educational role, because the big stumbling block on our human interaction with the rest of the galaxy has always been on the level of consciousness. It's never been on the level of physical technological devices.
 
 [01:54:45] Art Bell:  
-Fear. There's going to be a lot of fear out there. There already is tonight as a result of what we've said and what we've presented so far. Fear. I understand. A big object like this headed in is going to produce fear. Now, on the part of our government, that's the part that I really want to bore in on, because you're saying they don't see this the way it should be seen. They're seeing this as a fearful thing. They're seeing it possibly as a weapon.
+It's fear.
+
+[01:54:45] Courtney Brown:  
+You know-
+
+[01:54:46] Art Bell:  
+Doctor, it's fear. There's going to be a lot of fear out there. There already is tonight as a result of what we've said and what we've presented so far. Fear.
+
+[01:54:55] Courtney Brown:  
+I understand, Art, but-
+
+[01:54:56] Art Bell:  
+A big object like this headed in is going to produce fear. Now, on the part of our government, that's the part that I really want to bore in on,
+
+[01:55:02] Courtney Brown:  
+Mm-hmm.
+
+[01:55:03] Art Bell:  
+because you're saying they don't see this the way it should be seen. They're seeing this
+
+[01:55:07] Courtney Brown:  
+Right.
+
+[01:55:08] Art Bell:  
+as a fearful thing. They're seeing it
+
+[01:55:09] Courtney Brown:  
+Well-
+
+[01:55:09] Art Bell:  
+possibly as a weapon.
 
 [01:55:11] Courtney Brown:  
-They're just like everybody else. They're physical humans, and our three, and our genetic structure right now is oriented. There's a reason why we have this genetic structure. It produces something good, but it has some limitations. It really emphasizes the five senses: taste, touch, hearing, sight, smell. It's so loud that we don't realize that we're even that we hardly anybody except natural some natural psychics or remote viewers realize or people who meditate most people don't even realize that they have a soul until they die and the point is that the whole galaxy out there is aware of this composite nature of life art listen how long are you a professional I mean really you go through most of your of your life either being young as a child and then going to college and working yourself up by the time you become forty you're really active in your career
+They're just like everybody else. They're physical humans, and our three- and our genetic structure right now is oriented- There's a reason why we have this genetic structure. It produces something good, but it has some limitations. It really emphasizes the five senses: taste, touch, hearing, sight, smell. It's so loud that we don't realize that we're even- that we- hardly anybody except natural- some natural psychics or remote viewers realize- or people who meditate. Most people don't even realize that they have a soul until they die. And the point
+
+[01:55:42] Art Bell:  
+Mm.
+
+[01:55:42] Courtney Brown:  
+is that the whole galaxy out there is aware of this composite nature of life. Art, listen. How long are you a professional? I mean, really, you go through most of your- of your life either being young as a child and then going to college and working yourself up. By the time you become forty, you're really active in your career.
 
 [01:56:00] Art Bell:  
-Right
+Right.
 
 [01:56:01] Courtney Brown:  
-By the time you're fifty five you start thinking about backing out right by the time you're sixty or sixty five you're out of there you cannot run a galaxy with a professional lifespan of 15 to 20 years the government of the galaxy is on the other side of existence. It's not on the physical side only. Most of it's on the other side where you don't die.
+By the time you're fifty-five, you start thinking about backing out.
+
+[01:56:04] Art Bell:  
+Right.
+
+[01:56:04] Courtney Brown:  
+By the time you're sixty or sixty-five, you're out of there. You cannot run a galaxy with a professional lifespan of 15 to 20 years. The government of the galaxy is on the other side of existence. It's not on the physical side only. Most of it's on the other side where you don't die.
 
 [01:56:22] Art Bell:  
 Even if you look at the physical, doctor, have you ever seen a map showing where we are now and where the real action is? We're way out in the suburbs. The Earth is in our system is is way out. I mean, we're really rural. Listen, hold on, doctor. We're going to come back to you. Professor Courtney Brown is my guest, and there are some real Earth-shattering events occurring this morning. So stick with us if you're able. You're listening to the American CBC Radio Network.
@@ -1750,22 +1834,28 @@ No, no, no. I am nobody, but I'm the same as you. I'm just a person that happene
 There's nothing that prohibits us from asking what is the physics of spirituality, and this was one one experience that perhaps related to that level.
 
 [02:59:23] Caller 1:  
-Well, I I have I had never been religious, and once I heard you explain that to me, I was flooded with so many emotions for
+Well, I I have I had never been religious, and once I heard you explain that to me, I was flooded with so many emotions for-
 
 [02:59:31] Art Bell:  
-I know you know caller 24
+I know. You know, caller, it-
 
-[02:59:33] Caller 1:  
-Hours
+[02:59:32] Caller 1:  
+24 hours.
 
 [02:59:33] Art Bell:  
 It hit me the same way.
 
 [02:59:35] Caller 1:  
-Yeah, I laughed, I cried, I sat out in the rain, and just
+Yeah, I laughed, I cried, I sat out in the rain, and just-
 
 [02:59:38] Courtney Brown:  
-You know it's interesting that I had never heard of that before when I had that experience when that remote viewing experience, and afterwards when the book came out, people came to me and said Courtney, do you know that that's exactly what's described in many of the most ancient religious texts, like many of the Vedic traditions describe exactly that. in Sanskrit, of the creation process. Now, I had never heard of that before, but
+You know, it's interesting that I had never heard of that before when I had that experience, when that remote viewing experience, and afterwards, when the book came out, people came to me and said, "Courtney, do you know that that's exactly what's described in many of the most ancient"
+
+[02:59:55] Art Bell:  
+Mm.
+
+[02:59:55] Courtney Brown:  
+"religious texts?" Like many of the Vedic traditions describe exactly that in Sanskrit, of the creation process. Now, I had never heard of that before, but it's-
 
 [03:00:07] Art Bell:  
 It was a very elegant description of the creation process. Wildcard line, you're on the air with Dr. Courtney Brown. Hi.

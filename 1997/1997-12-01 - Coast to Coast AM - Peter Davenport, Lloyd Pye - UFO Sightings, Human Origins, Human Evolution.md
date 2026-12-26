@@ -2153,13 +2153,13 @@ Hi, this is Tom in Columbia, Missouri.
 Hi, Tom.
 
 [03:31:40] Caller 27 (Tom):  
-And I just want to say real quick before I tag your guest that to me the Center for Scientific Study of Investigation of the Paranormal is a misnomer for unscientific and biased investigations or attempts to debunk stuff. But anyway, to get to this subject, I think there's plenty of evidence for gradualism, and I put a few examples and facts I sent earlier tonight. There's all kinds of systems like nervous systems and visual systems and segmentation and things that indicate a gradualism, but and there's all kinds of theories like information theories and chaos theories that indicate that punctuated equilibrium can occur. And just one example is that with entropy that we're finding that systems that are in open systems that are thermodynamically that they will spontaneously produce more complexity to try and increase the amount of entropy. But my question for your guest is that
+And I just want to say real quick before I tag your guest that to me the Center for Scientific Study of Investigation of the Paranormal is a misnomer for unscientific and biased investigations or attempts to debunk stuff. But anyway, to get to this subject, I think there's plenty of evidence for gradualism, and I put a few examples in the fax I sent earlier tonight. There's all kinds of systems like nervous systems and visual systems and segmentation and things that indicate a gradualism, but- and there's all kinds of theories like information theories and chaos theories that indicate that punctuated equilibrium can occur. And just one example is that with entropy, that we're finding that systems that are in open systems, that are thermodynamically- that they will spontaneously produce more complexity to try and increase the amount of entropy. But my question for your guest is that-
 
 [03:32:51] Art Bell:  
-Very quickly we're almost
+Very quickly, we're almost out of time.
 
 [03:32:53] Caller 27 (Tom):  
-Okay. Are the same beings responsible for all the radiations after extinctions as the ones that affected the human race are these? Is there just different beings that are dumping on the earth?
+Okay. Are the same beings responsible for all the radiations after extinctions as the ones that affected the human race? Are these- is there just different beings that are dumping on the earth?
 
 [03:33:08] Lloyd Pye:  
 Don't know. The time frame between the two is so vast. If you know the last of the extinctions was 65 million years ago, and as far as we know, the Anunnaki appeared around 430,000 years ago. So it could be that what was dumping the cosmic, you know, controlling the cosmic dump trucks again, if that is the way it happened, would could possibly have completely seeded and developed the planet Nibiru, including the Anunnaki. So we they could be as developed as we are at another level. I don't really know. All I'm saying is there is a mechanism out there at work, and we just simply do not understand it. We don't have a handle on it, and with people standing up there saying that we do, I think it's wrong. I don't believe that that Darwinism or gradualism, or anything else that's part of the establishment at this moment, will in time pan out to be even remotely correct.
