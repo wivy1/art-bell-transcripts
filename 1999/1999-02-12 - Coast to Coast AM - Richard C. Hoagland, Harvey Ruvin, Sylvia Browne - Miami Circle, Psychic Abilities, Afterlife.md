@@ -585,7 +585,7 @@ Hello, Art Bell.
 [00:50:38] Art Bell:  
 That's me.
 
-[00:50:40] Ross Mitchell (recording):  
+[00:50:40] Unknown Speaker 4 (recording):  
 Call us toll free at 1-800-618-8255.
 
 [00:50:45] Art Bell:  
@@ -645,14 +645,11 @@ Excuse me, but you said it about a month ago, and I have called at least a half 
 [00:52:21] Art Bell:  
 Well, it's your only solution, my dear. So I suggest you keep at it, and if they can do it, they will. From the High Desert, this is Coast to Coast AM. Sylvia Browne next.
 
-[00:54:34] Unknown Speaker 4 (recording):  
+[00:54:34] Unknown Speaker 5 (recording):  
 The news now from KOMO News Talk 1000, KOMO, Seattle's news, traffic and weather station, and the home of the Huskies.
 
-[00:54:44] Unknown Speaker 5:  
-From ABC News.
-
-[00:54:47] Gil Fox:  
-I'm Gil Fox, and what are we gonna do now?
+[00:54:44] Gil Fox:  
+From ABC News, I'm Gil Fox, and what are we gonna do now?
 
 [00:54:51] John Warner (recording):  
 We gotta forget about President Clinton and think about the country and the job we've got to do.
@@ -681,7 +678,7 @@ Best news in the morning. Best talk all day. KOMO News Talk 1000.
 [00:56:50] Jeff French:  
 At 11:02, I'm Jeff French with our top local story. A few thousand gallons of additional oil spilled from the wreck of the New Carissa when it broke apart last night. Cleanup crews are now spread out along the Oregon coast north of Coos Bay, trying to scoop up the oil as it washes onto beaches. In the meantime, fuel aboard the split freighter continues to burn. The KOMO 24-hour traffic network reports a blocking accident southbound I-5 just south of Roanoke, tying up your left lane.   The KOMO Weather Center forecast rain overnight, turning to showers tomorrow. The high Saturday near 50. Art Bell comes up in a moment on KOMO News Talk 1000.
 
-[00:59:45] Unknown Speaker 6:  
+[00:59:45] Unknown Speaker 6 (recording):  
 Your used car, van, or pickup will help. Your used RV will help also, and so will your boat or motorcycle. Your donation to Seattle Emergency Housing Service will make life better for families with children who are homeless and who need a clean, affordable, and safe place to live until they can get back on their feet again. They'll turn your donated car, RV, boat, pickup, or motorcycle into cash to help them provide housing for families in need. With your donation, they'll keep families with children from being homeless, provide meaningful activities for youth, and help people secure permanent and affordable housing. And your sharing and caring will help to make our community a better place for everyone. Donate your used car, boat, RV, van, truck, or motorcycle to Seattle Emergency Housing Service. They'll take it whether it runs or not. There's no cost to you because they'll pay for the towing. You can even get a tax break for the fair market value of your vehicle. Call Seattle Emergency Housing Service today to make arrangements at 206-461-3660. 206-461-3660. Seattle Emergency Housing Service.
 
 [01:00:40] Unknown Speaker 3 (recording):  
@@ -1175,14 +1172,11 @@ Well, I believe with all my heart that if a person believes it's true, we do kno
 [01:50:45] Art Bell:  
 All right, that's one level. But then there are those who claim that power can be exerted whether or not the person, the target of that power, positive or negative, wishes for it to be so. Now that would mean that somebody is projecting some real power. Hold on, Sylvia. We'll be right back.
 
-[01:53:28] Unknown Speaker 4 (recording):  
+[01:53:28] Unknown Speaker 5 (recording):  
 The top stories now from KOMO News Talk 1000, KOMO, Seattle's news, traffic, and weather station.
 
-[01:53:37] Unknown Speaker 5:  
-From ABC News.
-
-[01:53:43] Gil Fox:  
-I'm Gil Fox. He's been judged not guilty, but President Clinton says he is sorry for what he did.
+[01:53:37] Gil Fox:  
+From ABC News, I'm Gil Fox. He's been judged not guilty, but President Clinton says he is sorry for what he did.
 
 [01:53:50] Bill Clinton (recording):  
 I want to say again to the American people how profoundly sorry I am for what I said and did to trigger these events and the great burden they have imposed on the Congress and on the American people.
@@ -1196,8 +1190,8 @@ Mr. Clinton's presidency is certainly weakened. Democrats and Republicans say th
 [01:54:35] Gil Fox:  
 Part of what is on the president's mind is peace for Kosovo. There are peace talks underway between Serbs and Albanians now in France, and the president is allegedly thinking of sending U.S. troops along with a NATO force to police a peace, if one is negotiated. If not, there may be U.S. forces going with NATO to attack both sides in Kosovo. NATO's threat of military action still stands. A judge in Dallas may rule this morning, deciding if the pilots' union is in contempt of an order to return to their jobs at American Airlines. In the meantime, thousands of canceled flights have stranded hundreds of thousands of Americans around the nation, and they are not happy.
 
-[01:55:09] Unknown Speaker 7:  
-I see a pilot. I don't know. I feel sort of like scratching their eyes out.
+[01:55:09] Unknown Speaker 7 (recording):  
+If I see a pilot... I don't know. I feel sort of like scratching their eyes out.
 
 [01:55:16] Gil Fox:  
 It's estimated that 25% of American's pilots called in sick in their pay dispute with the company. For the first time in nearly 200 years, there is no law against sodomy in Louisiana. It was a felony that could have gotten someone five years in jail, but the law was struck down by a state appeals court this week in a three-to-nothing ruling. It said the government has no business in the bedroom of consenting adults. You're listening to ABC News.
@@ -1958,14 +1952,11 @@ Well, I think we have to always remember too that God still has the guardianship
 [02:49:19] Art Bell:  
 Some very pure motivation for doing something of that magnitude. All right, you too. Thank you very much, Sylvia. Hold on, we'll be right back from the High Desert. This is Coast to Coast AM with Sylvia C. Browne.
 
-[02:51:34] Unknown Speaker 4 (recording):  
+[02:51:34] Unknown Speaker 5 (recording):  
 First, fast, now, KOMO News Talk 1000, K-O-M-O, Seattle's news, traffic, and weather station.
 
-[02:51:44] Unknown Speaker 5:  
-From ABC News.
-
-[02:51:49] Gil Fox:  
-I'm Gil Fox. Americans universally welcomed an end to the Clinton impeachment trial, and ABC's Vic Ratner says both the lawmakers in Congress and Americans in general want to move on.
+[02:51:44] Gil Fox:  
+From ABC News, I'm Gil Fox. Americans universally welcomed an end to the Clinton impeachment trial, and ABC's Vic Ratner says both the lawmakers in Congress and Americans in general want to move on.
 
 [02:52:00] Vic Ratner:  
 Senators in both parties are desperate to talk about something other than impeachment, and both parties plan events in the next few weeks to talk about their legislative priorities. Democrats want to talk about saving Social Security and Medicare. Republicans want to focus on tax cuts, improving education, and beefing up the military. In fact, the first piece of legislation the Senate will consider when lawmakers get back to town is a pay hike and benefits increase for the men and women of the armed forces. Vic Ratner, ABC News, at the Capitol.
@@ -1979,8 +1970,8 @@ The Republicans didn't even draw a simple majority on the impeachment articles, 
 [02:53:10] Gil Fox:  
 They were headed here, there, and everywhere, but in the end, they were going nowhere.
 
-[02:53:16] Unknown Speaker 8:  
-Going down to let Grandma see the baby, and we bend backwards and everything to get in here for bad experience.
+[02:53:16] Unknown Speaker 8 (recording):  
+Going down to, to let Grandma see the, the baby. And it just... We bend backwards and everything to get in here for bad experience.
 
 [02:53:26] Gil Fox:  
 That woman and hundreds of other people have been stranded around the country as American Airlines canceled thousands of flights over the past week or so. In Miami, they nearly had a riot when American canceled flights, and cruise lines in Florida say they had trouble with passengers not arriving or not having flights home. The pilots are in the midst of a pay dispute with American. You're listening to ABC News.
@@ -2893,14 +2884,11 @@ All right.
 [03:47:47] Art Bell:  
 All right. Stay right there, Sylvia Browne, who I think just about everybody knows is my guest, and she will be here. Therefore, this will be a four-hour program. I repeat, a four-hour program. To get a copy of this program, you may call 24 hours a day, 1-800-917-4278. That's 1-800-917-4278. This is Coast to Coast AM.
 
-[03:50:25] Unknown Speaker 4 (recording):  
+[03:50:25] Unknown Speaker 5 (recording):  
 The news now from KOMO News Talk 1000, KOMO, Seattle's news, traffic, and weather station, and the home of the Huskies.
 
-[03:50:38] Unknown Speaker 5:  
-From ABC News.
-
-[03:50:39] Gil Fox:  
-I'm Gil Fox. Glad it's over. That's what most in Congress say, and polls show Americans are happy the impeachment trial's at an end as well. But ABC's Jon Bascom says it has changed things for a few people in Washington.
+[03:50:38] Gil Fox:  
+From ABC News, I'm Gil Fox. Glad it's over. That's what most in Congress say, and polls show Americans are happy the impeachment trial's at an end as well. But ABC's Jon Bascom says it has changed things for a few people in Washington.
 
 [03:50:50] Jon Bascom:  
 A lot of people have been affected by this scandal of the last 13 months. Not the least of which is Illinois Congressman Henry Hyde, who led the unsuccessful House impeachment effort. He said this has been a downer from A to Z. He said he used to enjoy getting up and going to work every day, and now he doesn't.
@@ -3087,7 +3075,7 @@ Oh, absolutely, and elevating your soul to perfect and get as close to God as we
 [04:09:32] Art Bell:  
 Okay, thank you very much. That one is one I buy off on as well, Sylvia. I think that that is what's happening. Wildcard line, you're on the air with Sylvia.
 
-[04:09:43] Ross Mitchell (recording):  
+[04:09:43] Unknown Speaker 4 (recording):  
 First-time callers, area 702-727-1222.
 
 [04:09:49] Art Bell:  
