@@ -1678,7 +1678,7 @@ And so now they've got their own show.
 Now they finally gave them their own shows. All right. And they love you, Art. And if you ever tune in on 10 p.m. Friday nights, and it's the shortwave dial 7.415. Okay,
 
 [02:36:14] Art Bell:  
-That'd be that'd be 7 o'clock here, right? You're quoting East Coast times.
+That'd be 7 o'clock here, right? You're quoting East Coast times.
 
 [02:36:18] Caller 26:  
 I'm talking Eastern time.

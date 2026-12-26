@@ -386,7 +386,7 @@ I understand that. All right. The National UFO Reporting Center does not operate
 Well, I'm terribly, terribly grateful to you for your support, Art. We have gotten a lot of contributions, and it has raised morale here tremendously. Knowing that I'm not having to dip into my savings to pay our long-distance bill.
 
 [00:37:35] Art Bell:  
-All right. Well, I say send more money this time and buy a tape machine without that damn beep in it. All right. So what's the what's the address?
+All right. Well, I say send more money this time and buy a tape machine without that damn beep in it. All right. So what's the address?
 
 [00:37:43] Peter Davenport:  
 Yeah, you're right. Our address in Seattle is the following, Art. It is Post Office Box 45623, University Station, Seattle, Washington, and the zip code is 98145. That address again is P.O. Box 45623, University Station, Seattle, Washington, and the zip is 98145, and let me, if I may, please give out our website address again.

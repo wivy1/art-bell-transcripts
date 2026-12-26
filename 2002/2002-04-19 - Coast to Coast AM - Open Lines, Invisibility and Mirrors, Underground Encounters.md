@@ -1060,7 +1060,7 @@ Yeah, well, it would be a dozer.
 Yeah, so
 
 [01:16:05] Art Bell:  
-No question. I appreciate the call, sir. Thank you. Very interesting. But again, think about it. How would modern society react to a biblical or biblically prophesized event literally coming true? Huh? A giant hole beginning to spew locusts all over the world, which then were got big and attacked people. There'd be there'd be a human locust war. The United Nations would convene. We would talk about the use of nuclear weapons and all sorts of things. That would be the modern response. You know, back in old biblical times, there'd be no defense, right? People just locusts would carry them away. Today, we've got nukes. East of the Rockies, you're on the air. Hello.
+No question. I appreciate the call, sir. Thank you. Very interesting. But again, think about it. How would modern society react to a biblical or biblically prophesized event literally coming true? Huh? A giant hole beginning to spew locusts all over the world, which then were got big and attacked people. There'd be a human locust war. The United Nations would convene. We would talk about the use of nuclear weapons and all sorts of things. That would be the modern response. You know, back in old biblical times, there'd be no defense, right? People just locusts would carry them away. Today, we've got nukes. East of the Rockies, you're on the air. Hello.
 
 [01:16:53] Caller 11 (Tom):  
 Hi, Art.

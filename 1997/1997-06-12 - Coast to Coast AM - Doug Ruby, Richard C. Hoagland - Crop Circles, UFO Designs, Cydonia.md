@@ -478,7 +478,7 @@ You didn't?
 I did not. These things happened right along the way, that I hardly went to work, and I had nothing to do with it. But I was just day and night doing this.
 
 [00:59:30] Art Bell:  
-Now you, now you didn't go to work specifically because this was hitting you?
+Now you didn't go to work specifically because this was hitting you?
 
 [00:59:34] Doug Ruby:  
 No, it just happened. It just happened. I was on what they call reserve at the time. I was bidding that, and they just didn't call me. I had a little vacation in there, had one few day trip, and they said, and they just never called me again. It just happened. It wasn't that I was ignoring my job at all. And it was during that.

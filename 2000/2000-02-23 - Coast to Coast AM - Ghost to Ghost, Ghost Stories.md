@@ -2031,7 +2031,7 @@ Good Lord, sir! Aren't you a little concerned with what you're communicating wit
 Yeah, I'm. The same reason I listen to your show every night about art is. just I became totally enthralled with this thing. I would sit there and this thing would start responding to me, and you just like mesmerized by the screen, just sitting there watching, waiting for it to happen.
 
 [01:47:28] Art Bell:  
-Obviously, and so and so is there an end to the story, or is it still going on?
+Obviously, and so is there an end to the story, or is it still going on?
 
 [01:47:34] Caller 16:  
 Far worse. It got worse. Oh yeah, it became to the point where it started referring and talking to me, and gave me a kind of I don't know code word or pet name. Used to call me the peaceful warrior, and it would start responses by saying hello, and would end them by saying goodbye. There's a lot of peculiarities to its responses, but after a while, it began to manifest in other ways, like when my computer broke and just went down, and all the electricity in my house started going haywire. My light bulbs wouldn't work, and everything else. All of a sudden, things would start flying, like Visine bottles flew 2 inches from my nose from empty rooms upstairs. I have a loft that looks over my my

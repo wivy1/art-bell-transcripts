@@ -1170,7 +1170,7 @@ Yeah, she eats it up. I mean, she, and that's interesting too. So I mean, it's l
 Sure.
 
 [01:42:35] Walter Semkiw:  
-And she actually has a lot of intuition and kind of psychic abilities herself. And yeah, so it's like that's why that's why I think it's a good thing. It's like we're totally on the same wavelength. Whereas before, my even though my ex-wife and I fell in love originally, we never really were on the same wavelength.
+And she actually has a lot of intuition and kind of psychic abilities herself. And yeah, so it's like that's why I think it's a good thing. It's like we're totally on the same wavelength. Whereas before, my even though my ex-wife and I fell in love originally, we never really were on the same wavelength.
 
 [01:42:56] Art Bell:  
 Many other religions, Doctor, embrace reincarnation. I have heard that reincarnation was originally in the Bible. It is in the Bible. That that it was reincarnation was actually voted out by men.

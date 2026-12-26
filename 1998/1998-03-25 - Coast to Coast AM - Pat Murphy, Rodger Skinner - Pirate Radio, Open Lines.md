@@ -1828,7 +1828,7 @@ It's a good question. The very nature of piracy suggests they are not interested
 You know, from the time you have the idea until the thing goes on the air.
 
 [01:26:12] Pat Murphy:  
-We just built a station here, a twenty thousand watt station, where we started from scratch. We cleared the land, we built the towers, right from right from the ground up, and it's cost about $850,000. And well, I haven't seen the lawyer's bill for last week.
+We just built a station here, a twenty thousand watt station, where we started from scratch. We cleared the land, we built the towers, right from the ground up, and it's cost about $850,000. And well, I haven't seen the lawyer's bill for last week.
 
 [01:26:30] Art Bell:  
 There you are. So that really is one gigantic factor.

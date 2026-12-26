@@ -702,7 +702,7 @@ Would the two of you been able to see each other?
 I could see him. He would have to look backwards to see me.
 
 [00:49:56] Art Bell:  
-I see. And again, Captain Carl, you said left turn. So it either faded out, or made a left turn, or sort of started left and then and then faded.
+I see. And again, Captain Carl, you said left turn. So it either faded out, or made a left turn, or sort of started left and then faded.
 
 [00:50:08] Captain Carl:  
 Or your my impression was they appear to be what I would characterize as as tankers or transport category aircraft,

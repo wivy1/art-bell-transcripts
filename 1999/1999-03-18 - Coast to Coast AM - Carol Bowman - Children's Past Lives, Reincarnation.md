@@ -2420,7 +2420,7 @@ Well, now that you've broadcasted to all the Yanks, I suppose you can look for o
 Well, do you think it'd be worthwhile for anyone who's interested to send us an email, and we can automatically put them on the you know half-hour update that we get in every half hour?
 
 [03:20:52] Art Bell:  
-Sure. What's your what's your address?
+Sure. What's your address?
 
 [03:20:55] Caller 23 (Ross):  
 Well, you can email I p p o z or z at I p p o z at hotmail.com.

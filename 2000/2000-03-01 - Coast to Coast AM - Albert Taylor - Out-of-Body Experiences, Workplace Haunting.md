@@ -1462,7 +1462,7 @@ It uses-it's nothing really that odd. It has nozzles and things like that. And m
 Sure.
 
 [01:27:51] Albert Taylor:  
-That's what it sounds like. Except it's definitely controlled in each one of the nozzles, which point out in all different directions, so that it's capable of moving three dimensionally, fire depending on what the system is telling it to do. And all all three of the nozzles are nozzles are throttleable. It's really fascinating. I can't remember the name of the vehicle though. But you know, I know you love this stuff, and I have tons and tons of stuff. So I'm just going to go through, and I'm going to get you a little care package, and I'm going to send it to you. Art. It's going to be some really nice stuff to look at.
+That's what it sounds like. Except it's definitely controlled in each one of the nozzles, which point out in all different directions, so that it's capable of moving three dimensionally, fire depending on what the system is telling it to do. And all all three of the nozzles are throttleable. It's really fascinating. I can't remember the name of the vehicle though. But you know, I know you love this stuff, and I have tons and tons of stuff. So I'm just going to go through, and I'm going to get you a little care package, and I'm going to send it to you. Art. It's going to be some really nice stuff to look at.
 
 [01:28:24] Art Bell:  
 I'm worried enough with all the stuff I have around here, you know. And my guest last hour, she's not even there. Her answering machine isn't there.

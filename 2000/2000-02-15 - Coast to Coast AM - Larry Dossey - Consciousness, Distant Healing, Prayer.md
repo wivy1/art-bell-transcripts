@@ -1105,7 +1105,7 @@ And I think this is one of the things that we're dealing with. This is like a sp
 Well,
 
 [01:44:25] Art Bell:  
-Let me let me pose a question based on what you just said. That is, Doctor, how long do you suppose it might be? And I know it's just a wild guess before alternative methods, the kind of thing we're talking about tonight, would be included in any school curriculum.
+Let me pose a question based on what you just said. That is, Doctor, how long do you suppose it might be? And I know it's just a wild guess before alternative methods, the kind of thing we're talking about tonight, would be included in any school curriculum.
 
 [01:44:45] Larry Dossey:  
 Let me give you the data.

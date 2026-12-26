@@ -29,7 +29,7 @@ The 27th of May.
 May 27th.
 
 [00:06:43] Richard C. Hoagland:  
-Yeah, PAX apparently had three weeks of other programming that normally they would rerun the, rerun the two days following the broadcast, but they can't do it for three weeks. So on the 27th of May, the special will be rebroadcast on Mars. It's called "What Is Really on Mars?" We have a section of the website at the top of the Enterprise page. If you go to our main page, there's a link there to where people can actually get the tape. There's about four to six weeks for delivery, I understand. Even the PAX people are having trouble fulfilling orders. So just, you know. Now, a number of my friends, unlike you, did not see it. They slept through it. They marked it on the wrong date on the calendar. They were out walking the dog.
+Yeah, PAX apparently had three weeks of other programming that normally they would rerun the two days following the broadcast, but they can't do it for three weeks. So on the 27th of May, the special will be rebroadcast on Mars. It's called "What Is Really on Mars?" We have a section of the website at the top of the Enterprise page. If you go to our main page, there's a link there to where people can actually get the tape. There's about four to six weeks for delivery, I understand. Even the PAX people are having trouble fulfilling orders. So just, you know. Now, a number of my friends, unlike you, did not see it. They slept through it. They marked it on the wrong date on the calendar. They were out walking the dog.
 
 [00:07:23] Art Bell:  
 Ah, boy.

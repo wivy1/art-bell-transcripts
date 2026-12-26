@@ -754,7 +754,7 @@ It's done. I'm ready, and yeah, I've done what I can do.
 Right.
 
 [01:36:55] Gordon-Michael Scallion:  
-And then what I do is I make sure I spend my time trying to be centered and listen to those little urges inside that say you know don't do this or do this, and sometimes it just says don't do anything now. That's the hardest part. You know, listening to the fact of do nothing, wait for the next cycle to come along. You know, for your next guidance. So you know, it's the final clue is that you have to really go deep within, and you have to learn to trust what you're getting. And if you're following that, and you're following your path, whatever you need, financially or healthwise or safety, you know, it'll be it'll be provided.
+And then what I do is I make sure I spend my time trying to be centered and listen to those little urges inside that say you know don't do this or do this, and sometimes it just says don't do anything now. That's the hardest part. You know, listening to the fact of do nothing, wait for the next cycle to come along. You know, for your next guidance. So you know, it's the final clue is that you have to really go deep within, and you have to learn to trust what you're getting. And if you're following that, and you're following your path, whatever you need, financially or healthwise or safety, you know, it'll be provided.
 
 [01:37:40] Art Bell:  
 Is your guidance about these events becoming more or less urgent than it was, say, a year or two years ago?
@@ -3938,7 +3938,7 @@ It's here, everybody. Year 2000 has arrived. How do you feel? Do you feel any di
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [04:29:19] Art Bell:  
-You know, it occurs to me that I've got all these oldies, and I think I've got $100 for anybody who can name every single oldie on any one of my CDs. For example, the CD I've got right here, and this gives you a lead because it's on right now. But anybody who wants to call and thinks they want to take the hundred dollar challenge, I can afford 100 bucks for just naming every song when I play a few bars of it. Now, you miss one, that's it. I'll let a couple of people try that. I'll put a put a $100 bill at risk. If you think you're really good, and I mean you'd have to be really good, you let me know, and I'll let you take the Art Bell Year Two Thousand Hundred Dollar Challenge. To make this commercial more believable.
+You know, it occurs to me that I've got all these oldies, and I think I've got $100 for anybody who can name every single oldie on any one of my CDs. For example, the CD I've got right here, and this gives you a lead because it's on right now. But anybody who wants to call and thinks they want to take the hundred dollar challenge, I can afford 100 bucks for just naming every song when I play a few bars of it. Now, you miss one, that's it. I'll let a couple of people try that. I'll put a $100 bill at risk. If you think you're really good, and I mean you'd have to be really good, you let me know, and I'll let you take the Art Bell Year Two Thousand Hundred Dollar Challenge. To make this commercial more believable.
 
 [04:30:22] Art Bell:  
 Well, I'm
@@ -5357,7 +5357,7 @@ And still did not let anyone in the building.
 Oh. Well, at least nothing actually happened, right?
 
 [05:17:13] Caller 45 (Bill):  
-No, nothing did. Just a just a prank. Evidently a prank call is still being investigated, and if they catch the culprit, he will be prosecuted to the fullest.
+No, nothing did. Just a prank. Evidently a prank call is still being investigated, and if they catch the culprit, he will be prosecuted to the fullest.
 
 [05:17:23] Art Bell:  
 Yeah, unusual to have that happen. I said earlier that Anchorage is kind of a close community.

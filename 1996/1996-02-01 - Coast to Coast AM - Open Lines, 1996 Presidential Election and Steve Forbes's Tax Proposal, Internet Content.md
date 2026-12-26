@@ -2458,7 +2458,7 @@ And so, as far as I'm concerned, in every other place but here, it's immoral, an
 You know I don't know why, but I like this. Kind of country, but kind of good.
 
 [01:51:32] Art Bell:  
-Statler Brothers. Ah, good morning, everybody. I've got a, I've got a fax here, very anti-flat tax, and I will read it and challenge you to answer.
+Statler Brothers. Ah, good morning, everybody. I've got a fax here, very anti-flat tax, and I will read it and challenge you to answer.
 
 “Dear Art, under the Forbes flat tax, I would lose $1,900. Millions of Americans in low-income brackets will be very big losers. Under the Forbes plan, all deductions are eliminated. So are all credits. I am totally disabled. My wife of 20 plus years lost her job last year due to plant cutbacks, and I've got three children at home. Now wait a minute. The loss I refer to is the loss of the Earned Income Credit. Ah, for low-income families. I agree, it's not fair to other taxpayers to give someone more money back in the form of a refund than they actually paid into the federal government in taxes. But the fact remains that many will lose this credit. This will translate into a real tax loss for those that need it. David.”
 

@@ -782,7 +782,7 @@ Okay. Well, don't worry about that. That will we will learn that in due time. It
 So you're basically talking about purgatory as Catholic religion.
 
 [00:53:37] Wendy Lockwood:  
-Purgatory is sort of a soup of some of the inner earth mythologies and some of the Eastern philosophies. Because remember that Marco Polo went through went through China and Tibet and so forth. He brought a lot of those teachings back to the Catholic religion. The Catholic religion religion itself is a soup of many religions put together.
+Purgatory is sort of a soup of some of the inner earth mythologies and some of the Eastern philosophies. Because remember that Marco Polo went through China and Tibet and so forth. He brought a lot of those teachings back to the Catholic religion. The Catholic religion religion itself is a soup of many religions put together.
 
 [00:54:06] Caller 4 (Mickey):  
 Yes, one of my beliefs is that all religions are stepping stones to one God.

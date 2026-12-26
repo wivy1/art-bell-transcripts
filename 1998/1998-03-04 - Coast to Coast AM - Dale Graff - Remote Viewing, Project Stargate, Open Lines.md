@@ -1760,7 +1760,7 @@ It does sound like that.
 In the craft, what you send out negatively comes back to you times three times ten. I forget what it is. And what we're talking about is being called remote influencing.
 
 [02:27:10] Dale Graff:  
-Yeah, again, with a positive twist, I can see why you can get some influence. But what is it you're influencing? You're influencing something very subtle. It's not going to impact on the person's overall state of health or well-being or actions-it may be something that they might sense and move on. You know, look how look how you're influenced when you watch television.
+Yeah, again, with a positive twist, I can see why you can get some influence. But what is it you're influencing? You're influencing something very subtle. It's not going to impact on the person's overall state of health or well-being or actions-it may be something that they might sense and move on. You know, look how you're influenced when you watch television.
 
 [02:27:31] Art Bell:  
 What about remotely influencing the president to walk out unexpectedly, stand in front of the mics, and tell the whole story of Monica Lewinsky? How about that?

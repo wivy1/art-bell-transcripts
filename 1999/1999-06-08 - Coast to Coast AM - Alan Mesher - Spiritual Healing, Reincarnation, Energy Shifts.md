@@ -958,7 +958,7 @@ that meditation. So I said, "Wow, there's really something to this. Maybe I can 
 All right. All right. Let's talk about this healing for a second. I've got—I've got an Electronic Telegraph story in front of me. Ah, that just cleared the wires, and it's entitled "Doctors Put Faith in the Healing Touch." Healers are increasingly working alongside conventional practitioners with positive results, and they talk about Doctor Craig Brown in Sussex, who actually now employs healing in his own practice. But you know what he says about the power? He says, "Energy colon the therapist does not heal; he is a facilitator who allows energy to flow and to be used by patients to repair themselves." Would you argue with that?
 
 [01:34:41] Alan Mesher:  
-I think that's fairly accurate, but I don't think it's completely accurate because what it's also saying is that the that the healer is just a conduit of the energy and nothing more, and that whatever is going on with the client has little to do with any skill in the healer.
+I think that's fairly accurate, but I don't think it's completely accurate because what it's also saying is that the healer is just a conduit of the energy and nothing more, and that whatever is going on with the client has little to do with any skill in the healer.
 
 [01:34:56] Art Bell:  
 In the healer. That's exactly right. That's what it says.

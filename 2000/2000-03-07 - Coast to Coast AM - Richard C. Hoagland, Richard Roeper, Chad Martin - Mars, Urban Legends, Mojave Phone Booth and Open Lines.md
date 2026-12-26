@@ -3066,7 +3066,7 @@ It's hard to read.
 All right, I'll fax those two over.
 
 [02:52:16] Art Bell:  
-It's at it's at Cornell though, huh?
+It's at Cornell though, huh?
 
 [02:52:18] Caller 14 (Dave):  
 Yeah, exactly. So it's a real story. I mean, a lot of people just wouldn't believe this.

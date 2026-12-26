@@ -2885,7 +2885,7 @@ Missoula, Montana.
 Yes.
 
 [02:31:08] Caller 36 (Craig):  
-And I wanted to ask you. I've been listening for a number of years, and there were a couple of things that came up. One, the guy who just called from Washington State, I wanted to bring up the fact that in Montana we passed a similar law about no new initiatives without a popular vote a couple years ago, and then the legislature turned legislature turned around and made it unconstitutional, called it unconstitutional, and threw it out. So I don't want to dampen his parade, but the same thing may happen over in Washington.
+And I wanted to ask you. I've been listening for a number of years, and there were a couple of things that came up. One, the guy who just called from Washington State, I wanted to bring up the fact that in Montana we passed a similar law about no new initiatives without a popular vote a couple years ago, and then the legislature turned around and made it unconstitutional, called it unconstitutional, and threw it out. So I don't want to dampen his parade, but the same thing may happen over in Washington.
 
 [02:31:35] Art Bell:  
 Well, either that, or unfortunately, typically courts also overrule initiatives.

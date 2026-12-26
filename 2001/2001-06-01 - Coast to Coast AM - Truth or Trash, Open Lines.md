@@ -3553,7 +3553,7 @@ From New York.
 All right, from New York. Okay, Jeannie.
 
 [02:18:40] Caller 75 (Jeannie):  
-Okay. A trucker was going down a country road about 55 miles an hour, and I don't know if you realize that. Well, apparently, a guy in a Harley pulled in front of him. He hit the hit the guy.
+Okay. A trucker was going down a country road about 55 miles an hour, and I don't know if you realize that. Well, apparently, a guy in a Harley pulled in front of him. He hit the guy.
 
 [02:18:56] Art Bell:  
 Oh boy.
