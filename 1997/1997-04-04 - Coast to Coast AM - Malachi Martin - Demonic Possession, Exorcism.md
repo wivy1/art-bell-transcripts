@@ -1382,10 +1382,22 @@ Well, again, it said, "We shall. No man shall know the time." But, but I've got 
 There's no doubt about that. The quickening. I'm going to not steal, but adopt your phrase immediately. We're in the quickening. There's no doubt about that.
 
 [02:14:12] Art Bell:  
-All right, Father, I would like to open the lines and let you talk to some folks out there. Okay, whatever you choose. All right, let us do some of that then. East of the Rockies, you're on the air with Father Malachi Martin.
+All right, Father, I would like to open the lines and let you talk to some folks out there.
+
+[02:14:16] Malachi Martin:  
+Okay, whatever you choose.
+
+[02:14:17] Art Bell:  
+All right, let us do some of that then. East of the Rockies, you're on the air with Father Malachi Martin.
 
 [02:14:23] Caller 1 (Suzanne):  
-Hi, Father. This is Suzanne calling you. I was really interested. I talked to my or tried to talk to the priest in my parish about this, and I was interested in your thoughts and your teachings about the scriptures' warnings of false prophets.
+Hi, Father.
+
+[02:14:24] Malachi Martin:  
+Yes.
+
+[02:14:25] Caller 1 (Suzanne):  
+This is Suzanne calling you. I was really interested. I talked to my or tried to talk to the priest in my parish about this, and I was interested in your thoughts and your teachings about the scriptures' warnings of false prophets.
 
 [02:14:39] Unknown Speaker 3:  
 Yes.
@@ -1748,7 +1760,13 @@ Emmanuel Milingo. He's an African bishop, and he's been he's engaged at the pres
 Because the behaviour of Vatican Church men in Africa and in Rwanda has not been exemplary, Milingo was attacking that. He's a very honest man, man.
 
 [02:34:34] Caller 5:  
-Okay. Also, I was wondering if now I'm kind of a well, a last Catholic, I guess. Yeah. I am also curious to know, and I'm kind of ignorant when it comes to this, but something to do with a secret that something to do with Fatima and the secret
+Okay. Also, I was wondering if now I'm kind of a well, a lapsed Catholic, I guess.
+
+[02:34:40] Malachi Martin:  
+Yeah.
+
+[02:34:41] Caller 5:  
+I am also curious to know, and I'm kind of ignorant when it comes to this, but something to do with a secret that something to do with Fatima and the secret
 
 [02:34:52] Malachi Martin:  
 A secret debt?
@@ -1898,13 +1916,31 @@ West of the Rockies, you're on the air with Father Malachi Martin. Hello.
 Hi, this is Jack in Seattle.
 
 [02:43:39] Caller 7 (Jack):  
-It's good to talk to you, Father Martin. Thank you. I happen to be a member of a different faith, but I've always been fascinated when you've been on the show. My question is, I'm 40 years old, and there's been so much talk, even in my own faith, of this being the last days and the second coming being just around the corner.
+It's good to talk to you, Father Martin.
+
+[02:43:41] Malachi Martin:  
+Thank you.
+
+[02:43:42] Caller 7 (Jack):  
+I happen to be a member of a different faith, but I've always been fascinated when you've been on the show. My question is, I'm 40 years old, and there's been so much talk, even in my own faith, of this being the last days and the second coming being just around the corner.
 
 [02:43:57] Unknown Speaker 5:  
 Yeah.
 
 [02:43:57] Caller 7 (Jack):  
-And I find I have a really hard time preparing for the future when I think about things like retirement. Of course. I think that the world is not going to be the same when it's time for me to retire. I have hard time. I want to prepare spiritually, but when I think about preparing financially in the way that most people do, it's hard for me. Do you think it's really that close?
+And I find I have a really hard time preparing for the future when I think about things like
+
+[02:44:03] Malachi Martin:  
+Of course.
+
+[02:44:03] Caller 7 (Jack):  
+Retirement. I think that
+
+[02:44:04] Malachi Martin:  
+Of course.
+
+[02:44:04] Caller 7 (Jack):  
+The world is not going to be the same when it's time for me to retire. I have hard time. I want to prepare spiritually, but when I think about preparing financially in the way that most people do, it's hard for me. Do you think it's really that close?
 
 [02:44:18] Malachi Martin:  
 No, I'll tell you what I do think, sir. Honestly, and you're asking for my personal opinion, but I'll also give you what normal church doctrine would be. For instance, you will know if it's the second coming because the antichrist will have come, and you will know the antichrist has come by two things, chief things. First of all, he will be a human figure, and secondly, he can solve all our problems. He will have human wisdom, and thirdly, the last note, which is the most important, he we will adore him as God, or at least a lot of people will, and he will accept to be adored as God. Once that happens, you know the antichrist has come, and he's in power, and he's solving our problems, not in a godly way, but solving them. And after that, then comes the second coming. Well, that's one thing that will blow him away at the breath of his mouth. So, sorry.
@@ -2314,8 +2350,17 @@ It demonstrates to me scientifically.
 [03:03:00] Caller 10 (Bill):  
 Okay, say for the sake of argument that the universe is pretty much teeming with life, intelligent life, different forms of intelligent life.
 
+[03:03:05] Malachi Martin:  
+Oh, what sort of life? Intelligent life?
+
 [03:03:07] Caller 10 (Bill):  
-Okay, my point is, then that would show that the Earth is not special. Even assuming that is true.
+Okay, my point is-
+
+[03:03:08] Malachi Martin:  
+I can't assume that.
+
+[03:03:09] Caller 10 (Bill):  
+Then that would show that the Earth is not special. Even assuming that is true.
 
 [03:03:14] Malachi Martin:  
 I know if we knew that, but we don't know it scientifically.
@@ -2351,10 +2396,10 @@ No,
 No, it would. It would produce a greater wonder at me at his marvelous workmanship.
 
 [03:03:57] Art Bell:  
-All right,
+All right. That-
 
 [03:03:58] Malachi Martin:  
-That creativity.
+His creativity.
 
 [03:03:59] Art Bell:  
 Right, that that stops a lot of arguments. Okay, west of the Rockies, you're on the air with Father Malachi Martin. Yes, sir.

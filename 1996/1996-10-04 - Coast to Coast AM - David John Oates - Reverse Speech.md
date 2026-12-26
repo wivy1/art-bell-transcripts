@@ -277,7 +277,7 @@ All right, let me get this question out of the way because otherwise a lot of fa
 Correct. That is quite correct. It does occur across the board, and no matter what language is being spoken in. I'm currently training a student from Germany, and she's flown out from Germany just to take my course. And and when and the what what it appears to be is the language in which we are thinking in at the time of speaking is where the reversals occur. So if she's speaking in English but thinking in German and translating in her mind,
 
 [00:26:01] Art Bell:  
-You get a German reversal.
+You get a German reversal?
 
 [00:26:02] David John Oates:  
 You get a German reversal.
@@ -285,11 +285,14 @@ You get a German reversal.
 [00:26:04] Art Bell:  
 Oh my!
 
-[00:26:04] Unknown Speaker 1:  
+[00:26:04] David John Oates:  
 Yeah.
 
+[00:26:06] Art Bell:  
+Oh my!
+
 [00:26:06] David John Oates:  
-And it gets even more complex too, because sometimes with split languages, you'll get it half in English and half in German.
+And it gets even, even more complex too, because sometimes with split languages, you'll get it half in English and half in German.
 
 [00:26:16] David John Oates:  
 So she's over in Germany lecturing right now with and just getting overwhelming interest. And she actually tells me that the German reversals on German-speaking people are actually clearer than the forward speech, which is quite fascinating. And I'm waiting for her to come back so I can look at the tapes that she's gathered.
@@ -417,11 +420,14 @@ Oh, it was. Oh God. Give it to me again if you would at regular speed backwards.
 [00:33:19] David John Oates:  
 Sure. Here we go.
 
-[00:33:20] Unknown Speaker 2:  
-Oh
-
 [00:33:28] Art Bell:  
-Man, that's eerie. Spooky stuff. That is. It's actually ethereal sounding. It's almost ghost-like, David.
+Oh man, that's eerie.
+
+[00:33:30] David John Oates:  
+Spooky stuff.
+
+[00:33:31] Art Bell:  
+That is. It's actually ethereal sounding. It's almost ghost-like, David.
 
 [00:33:37] David John Oates:  
 Right. It does have that sense to it. It really does, especially when you look at normal, just regular conversations. I've been playing a lot of political stuff on the air, and that's being processed sound, so you lose the real magic of the way reversal sound in regular conversation. And yeah, they've got this ghost-like quality to it, which is why it's been given this satanic, occultic label to it. And it's just a different sound, and it almost sounds like an echo sometimes.
@@ -447,26 +453,35 @@ That that is really odd sounding. All right, any, any other questions?
 [00:35:10] David John Oates:  
 Well, actually, yeah, let's look at another kid one. This is a little bit older. This is in an Aussie accent. This is that so maybe a little bit difficult to hear forward. This is at three years of age and they're two kids playing and one notices that the other one has an inoculation mark on her arm.
 
-[00:35:33] Unknown Speaker 3:  
+[00:35:33] Art Bell:  
 Right.
 
 [00:35:33] David John Oates:  
 And she says, do you have an injection? Okay, which is Aussie for I think to use that term here. So here we go forward.
 
-[00:35:43] Unknown Speaker 2 (recording):  
-Do you have an injection? What do you mean? Make you better.
+[00:35:43] Unknown Speaker 1 (recording):  
+Do you have an injection?
+
+[00:35:45] Unknown Speaker 2 (recording):  
+What do you mean?
+
+[00:35:49] Unknown Speaker 1 (recording):  
+Make you better.
 
 [00:35:50] David John Oates:  
 She says, do you have an injection? What do you mean to make you better? And backwards it says, I hated them.
 
-[00:35:55] Unknown Speaker 2 (reversed recording):  
-I hated them.
-
-[00:36:02] Unknown Speaker 2:  
-I hear them. I hear them.
+[00:35:55] Unknown Speaker 1 (reversed recording):  
+I hated them. I hated them. I hated them.
 
 [00:36:04] David John Oates:  
-Absolutely, what you what? That's exactly what you would expect a child to say. Did you notice that echoy type sound to it?
+Absolutely, what you what? That's exactly what you would expect a child to say.
+
+[00:36:10] Art Bell:  
+Of course.
+
+[00:36:10] David John Oates:  
+And did you notice that echoy type sound to it?
 
 [00:36:13] Art Bell:  
 I absolutely did. An ethereal sort of sound. It was really that that these particular ones, the children really do stand my hair on end because this is before. Well, not in this case, but the earlier case was before forward speech.
@@ -573,7 +588,7 @@ Correct. This one is a really this is a very interesting example. One of the thi
 [00:45:04] David John Oates (recording):  
 I was following you and watching you. I was hiding behind the car, watching what you were doing.
 
-[00:45:09] Unknown Speaker 2 (recording):  
+[00:45:09] Unknown Speaker 1 (recording):  
 Were you? I never knew that.
 
 [00:45:15] David John Oates (recording):  
@@ -592,13 +607,16 @@ Yeah, and so backwards she says, Daddy never knew. In other words, I didn't know
 All right.
 
 [00:45:50] David John Oates:  
-So here we go. Daddy never knew at three speeds. Daddy
+So here we go. Daddy never knew at three speeds.
 
-[00:45:56] Unknown Speaker 2:  
-Never knew. Wow. Daddy never knew. Daddy never
+[00:45:56] Unknown Speaker 1 (reversed recording):  
+Daddy never knew.
 
-[00:46:08] David John Oates:  
-Knew.
+[00:45:59] Art Bell:  
+Wow.
+
+[00:46:00] Unknown Speaker 1 (reversed recording):  
+Daddy never knew. Daddy never knew.
 
 [00:46:08] Art Bell:  
 Oh my word.
@@ -610,10 +628,13 @@ Yeah. So now I'll run it forwards, backwards, forwards, backwards.
 All right. Yes, please.
 
 [00:46:14] David John Oates:  
-You'll hear this peculiar mirror image effect, very common in reverse speech. All right.
+You'll hear this peculiar mirror image effect, very common in reverse speech.
 
-[00:46:22] Unknown Speaker 2 (forward and reversed recording):  
-I never knew that. Daddy never knew.
+[00:46:20] Art Bell:  
+All right.
+
+[00:46:22] Unknown Speaker 1 (forward and reversed recording):  
+I never knew that. Daddy never knew. I never knew that. Daddy never knew.
 
 [00:46:34] David John Oates:  
 So there we have a true mirror image.
@@ -675,11 +696,23 @@ Secretary Christopher has talked with Prime Minister Netanyahu more than once, a
 [00:49:28] David John Oates:  
 Now the reverse, I'll play the reversal three speeds. Think carefully about the implications of this reversal. What is he really saying? Reversal says the loan behind them. The loan behind them.
 
-[00:49:42] Unknown Speaker 4:  
+[00:49:42] Art Bell:  
 Oh.
 
-[00:49:42] Unknown Speaker 5:  
-The loan behind them. Oh yes. The loan behind them. Yes. The loan behind them.
+[00:49:42] Bill Clinton (reversed recording):  
+The loan behind them.
+
+[00:49:44] Art Bell:  
+Oh yes.
+
+[00:49:44] Bill Clinton (reversed recording):  
+The loan behind them.
+
+[00:49:46] Art Bell:  
+Yes.
+
+[00:49:46] Bill Clinton (reversed recording):  
+The loan behind them.
 
 [00:49:48] Art Bell:  
 Ah, very clear.
@@ -816,8 +849,14 @@ There still has not been a single solitary shred of evidence of anything dishone
 [00:55:46] David John Oates:  
 And backwards he says, denied the habits, and I said, damn you. Denied the habits, and I said, damn you.
 
-[00:55:56] Unknown Speaker 5:  
-Denied the habits, and I said, damn you. Who? Denied the habits, and I said, damn you. Denied the habits, and I said, damn you.
+[00:55:56] Bill Clinton (reversed recording):  
+Denied the habits, and I said, damn you.
+
+[00:55:59] Art Bell:  
+Woo!
+
+[00:55:59] Bill Clinton (reversed recording):  
+Denied the habits, and I said, damn you. Denied the habits, and I said, damn you.
 
 [00:56:05] David John Oates:  
 And that one's relatively clear.
@@ -936,11 +975,8 @@ Sure.
 [00:59:25] Wendell Ford (recording):  
 Today our nation bids a gracious goodbye to an outgoing administration and warmly welcomes in a new one as William Jefferson Clinton takes office as the forty-second president of the United States.
 
-[00:59:48] Unknown Speaker 6:  
-Okay.
-
-[00:59:49] David John Oates:  
-Just want to run one small clip of that forward again. Listen to the nice, eloquent way he's saying goodbye to George Bush.
+[00:59:48] David John Oates:  
+Okay, just want to run one small clip of that forward again. Listen to the nice, eloquent way he's saying goodbye to George Bush.
 
 [00:59:57] Wendell Ford (recording):  
 A gracious goodbye to an outgoing administration.
@@ -1235,11 +1271,17 @@ And what? Wait a minute. What is it he says again?
 [01:09:20] Bob Dole (reversed recording):  
 I just shut down the system. The jerks are sitting out, sounding down here. The jerks are sitting out, sounding down. It's good, but it's nasty. I'm sensitive.
 
-[01:09:30] Unknown Speaker 4:  
+[01:09:30] David John Oates:  
 Okay.
 
 [01:09:30] Art Bell:  
-Oh no, that was very clear. I caught it very easily.
+Oh no, that, that was very clear.
+
+[01:09:32] David John Oates:  
+Yeah.
+
+[01:09:32] Art Bell:  
+I caught it very easily.
 
 [01:09:33] David John Oates:  
 Yeah. And yeah, I keep on saying, time and time again, I'm amazed people haven't found this stuff before. And if you let me run that backwards again, and notice the slight pause in the gibberish. There, there's a break in the gibberish just before the reversal occurs. There's a break after, and you'll hear how the gibberish has this monotone, tense sound, and then the reversal has this completely different tone.
@@ -1317,17 +1359,20 @@ Bill Clinton says that he and his party, and I use a quote. He said, "We are una
 [01:12:57] David John Oates:  
 Okay, that was he said. He needs his lesson real good.
 
-[01:13:02] Unknown Speaker 2:  
+[01:13:02] Art Bell:  
 Ah.
 
-[01:13:11] Art Bell:  
-He needs his lesson real good. He needs his lesson real good.
+[01:13:03] Bob Dole (reversed recording):  
+He needs his lesson real good. He needs his lesson real good. He needs his lesson real good.
 
-[01:13:13] Art Bell:  
+[01:13:11] David John Oates:  
 There we go.
 
-[01:13:13] David John Oates:  
-He needs his lesson real good. See, doesn't reverse speech add a whole different field to politics? It really does, you know. For the first time ever, the people now have a way to find out what our politicians are really thinking. No need for expensive lie detectors anymore that we don't have access to. It's just simply a matter of running a tape backwards.
+[01:13:11] Art Bell:  
+He needs his lesson real good.
+
+[01:13:15] David John Oates:  
+See, doesn't reverse speech add a whole different field to politics? It really does, you know. For the first time ever, the people now have a way to find out what our politicians are really thinking. No need for expensive lie detectors anymore that we don't have access to. It's just simply a matter of running a tape backwards.
 
 [01:13:40] Art Bell:  
 David, David. Yes. There are some people that can beat lie detectors because they are congenital liars. In other words, they almost, they probably believe their own lies. Yeah. There now, Bill Clinton has been accused of being that kind of a person, or the kind of a person who will say to the people exactly what they want to hear, and at the moment he says it, he believes it.
@@ -1425,11 +1470,23 @@ Okay.
 [01:18:22] David John Oates:  
 Let's Look At One more on O J. One of the implications of reverse speech is that everything that is contained with the within the unconscious mind has the ability to appear in reverse. And so when you are relaying an event that happened to you in the past, and if you relay this event in a false manner, in other words, you say something different happened than what actually did happen.
 
-[01:18:48] Unknown Speaker 2:  
-Right,
+[01:18:48] Art Bell:  
+Right.
 
 [01:18:49] David John Oates:  
-The reversal will correct your story. Okay, so in light of that, OJ is talking forwards about he's claiming he's a very understanding, compassionate man. Okay, here we go forwards.
+The reversal will correct your story.
+
+[01:18:51] Art Bell:  
+Mm.
+
+[01:18:51] David John Oates:  
+Okay?
+
+[01:18:52] Art Bell:  
+Hmm.
+
+[01:18:52] David John Oates:  
+So in light of that, OJ is talking forwards about he's claiming he's a very understanding, compassionate man. Okay, here we go forwards.
 
 [01:19:02] O. J. Simpson (recording):  
 Turn a tape recorder on the next time…
@@ -1441,16 +1498,16 @@ I'm sorry, wrong one.
 Okay, when she had some very emotional issues with the men that she was involved with, she came to me. I don't think a woman would do that if she felt that this person was insensitive or abusive, and certainly not jealous or or possessive.
 
 [01:19:22] David John Oates:  
-And backwards we hear what he really said to her, which is "Damn your lust, never see lovers." And once again, notice the tone of the reversal has that peculiar sing-song sound to it. Daniel lust never see lovers.
+And backwards we hear what he really said to her, which is "Damn your lust, never see lovers." And once again, notice the tone of the reversal has that peculiar sing-song sound to it. Damn your lust, never see lovers.
 
-[01:19:37] Unknown Speaker 5:  
-Daniel lust never see lovers. God, that's clear. Daniel lust never see lovers. Daniel
+[01:19:37] O. J. Simpson (reversed recording):  
+Damn your lust, never see lovers.
 
-[01:19:47] Unknown Speaker 7:  
-Lust
+[01:19:40] Art Bell:  
+God, that's clear.
 
-[01:19:47] Art Bell:  
-Never see lovers.
+[01:19:40] O. J. Simpson (reversed recording):  
+Damn your lust, never see lovers. Damn your lust, never see lovers.
 
 [01:19:48] David John Oates:  
 There we go.
@@ -1500,8 +1557,8 @@ And and just give us examples of whatever you've got.
 [01:21:12] David John Oates:  
 Well, there's hundreds of them, thousands. Let's move on to Robert Tilton. I've had this one queued up three or four times to play, and we've moved away from it. Robert Tilton were very well known TV evangelists. I've got to tell you, televangelists do not come off very well in reverse speech.
 
-[01:21:31] Unknown Speaker 5:  
-No.
+[01:21:31] Art Bell:  
+No, huh?
 
 [01:21:32] David John Oates:  
 They really don't. And reverse speech has got a big message to say to the whole religious community. And this also addresses your question about if someone really believes what they're saying, will the reversals confirm that? That will they lie? And no, they will not. No matter how fervently you believe in something forward, the backwards is always the truth. So I've got two reversals on Robert Tilton. Here he is, forwards first.
@@ -1551,7 +1608,7 @@ Okay.
 [01:22:45] Robert Tilton (recording):  
 We're just going to keep on going bigger and bigger and bigger, not to be big, but just to help and reach more people.
 
-[01:22:51] Unknown Speaker 4 (recording):  
+[01:22:51] Unknown Speaker 3 (recording):  
 JC, is the bank and the FBI investigating that employee?
 
 [01:22:56] David John Oates:  
@@ -1641,7 +1698,7 @@ Gotcha.
 [01:26:28] David John Oates:  
 Okay, so here's another client talking about Wolf, and this is all in the same file, so I'm playing it two together. And this man has finished session work with me. He's gone through all the trances, and he's talked about a new direction he has in his life. So I'll run it forward first.
 
-[01:26:47] Unknown Speaker 8 (recording):  
+[01:26:47] Unknown Speaker 4 (recording):  
 Just to implement the program that I've got in my mind. I mean, I can see it. I can actually see it working. You know, and all the things that I read say that it deserves the people.
 
 [01:27:01] David John Oates:  
@@ -1735,19 +1792,37 @@ Yes, well he's busy now. He's going back to court again.
 Yeah.
 
 [01:29:34] David John Oates:  
-Okay, so there we have a little quick chat, and I want to play a small snippet on me again, sir. My fondest dreams is to see OJ face to face and play him these speech reversals. Okay, and backwards I say, gives him the ultimate. I'm actually talking to myself. I'm actually using myself in a third person, but gives him the ultimate. That is my fondest dream. Okay. All right. Here it is. It gives me the alphabet.
+Okay, so there we have a little quick chat, and I want to play a small snippet on me again, sir. My fondest dreams is to see OJ face to face and play him these speech reversals. Okay, and backwards I say, gives him the ultimate. I'm actually talking to myself. I'm actually using myself in a third person, but gives him the ultimate. That is my fondest dream. Okay?
 
-[01:30:05] Unknown Speaker 1 (recording):  
-Oh. It gives me the alphabet. It gives me the alphabet.
+[01:30:01] Art Bell:  
+All right.
+
+[01:30:02] David John Oates:  
+Here it is.
+
+[01:30:03] David John Oates (reversed recording):  
+It gives me the alphabet.
+
+[01:30:05] Art Bell:  
+Oh!
+
+[01:30:05] David John Oates (reversed recording):  
+It gives me the alphabet. It gives me the alphabet.
 
 [01:30:10] Art Bell:  
 Oh.
 
 [01:30:11] David John Oates:  
-And that's very.
+And that's fairly-
 
 [01:30:11] Art Bell:  
-Oh, that that was very clear. Yeah. No, that was very clear.
+Oh, that that was very clear.
+
+[01:30:13] David John Oates:  
+Yeah.
+
+[01:30:13] Art Bell:  
+No, that was very clear.
 
 [01:30:14] David John Oates:  
 Okay. And and here's you commenting on OJ. Here's the next forward track on you. Well, he's busy now. He's going back to court again. Yeah. And when you say he's going back to court again, you say backwards may get off.
@@ -1824,13 +1899,13 @@ Here we go.
 [01:33:22] David John Oates (recording):  
 How long have you been smoking?
 
-[01:33:23] Unknown Speaker 9 (recording):  
+[01:33:23] Unknown Speaker 5 (recording):  
 Since I was seventeen.
 
 [01:33:25] David John Oates (recording):  
 And you're, uh...
 
-[01:33:27] Unknown Speaker 9 (recording):  
+[01:33:27] Unknown Speaker 5 (recording):  
 I'm forty-seven.
 
 [01:33:30] David John Oates:  
@@ -1842,13 +1917,19 @@ It certainly is.
 [01:33:35] David John Oates:  
 It explains the whole communication aspect of reverse speech. Here's another one of a very simple nature. I just like to lead into these slowly. I mean, this is such a complex technology. You can't even begin to imagine how far this this goes. It explains so many aspects of human intuition, ESP, extrasensory perception. On its deepest levels, it actually describes how ESP occurs over long periods, where someone in England can hear what someone is thinking in the United States. Because reverse speech contains the totality of the collective unconscious. All secrets, all human talents, all human abilities are buried down in the deep unconscious mind. And reverse speech explains all of these functions, how they all work. it it will literally it the implications on society are just vast. I know. But let's go to a simple one. We'll start slowly. This is this is another one like like how old. This is an interview on Australian television, and it's a man who is suspected of sending his wife a threatening letter. Here we go forward.
 
-[01:34:53] Unknown Speaker 10 (recording):  
+[01:34:53] Unknown Speaker 6 (recording):  
 Well, she says it was in your handwriting.
 
-[01:34:55] Unknown Speaker 11 (recording):  
+[01:34:55] Unknown Speaker 7 (recording):  
 Well, then she should produce that letter. And let's, let's have a look.
 
-Have you seen the letter? Yes, I have. Do you want to see it? Yes.
+Have you seen the letter?
+
+[01:35:00] Unknown Speaker 6 (recording):  
+Yes, I have. Do you want to see it?
+
+[01:35:02] Unknown Speaker 7 (recording):  
+Yes.
 
 [01:35:03] David John Oates:  
 Okay. Well, then she should produce that letter. Do you want to see it?
@@ -1871,16 +1952,26 @@ Quite clear.
 [01:35:28] David John Oates:  
 And once again, we'll run the conversations forwards with the reversal superimposed, and you'll actually hear how the reporter responds to what he said backwards rather than what he said forward.
 
-[01:35:41] Unknown Speaker 10 (overlaid reversal):  
+[01:35:41] Unknown Speaker 6 (overlaid reversal):  
 Well, she says it was in your handwriting.
 
-[01:35:45] Unknown Speaker 11 (overlaid reversal):  
-Well then, she should produce that letter. Have you seen the letter? Yes, I have.
+[01:35:45] Unknown Speaker 7 (overlaid reversal):  
+Well then, she should produce that letter. And let's, let's have a look. Have you seen the letter?
 
-Do you see it? Yes.
+[01:35:50] Unknown Speaker 6 (overlaid reversal):  
+Yes, I have. Do you want to see it?
+
+[01:35:52] Unknown Speaker 7 (overlaid reversal):  
+Yes.
 
 [01:35:53] David John Oates:  
-And you can see what happens there. Yes, quite clearly. Yeah, she responds to the letter, and I'm sure you've had many occasions happen to you where you've been about to say something or you're thinking something, and before you have a chance to say it, the response comes. The response comes, and they are receiving and responding to the speech reversals. Just an incredible phenomenon, you know. I'm, you know, I'm constantly amazed that the world hasn't beaten the path to my door yet.
+And you can see what happens there.
+
+[01:35:55] Art Bell:  
+Yes, quite clearly.
+
+[01:35:56] David John Oates:  
+Yeah, she responds to the letter, and I'm sure you've had many occasions happen to you where you've been about to say something or you're thinking something, and before you have a chance to say it, the response comes. The response comes, and they are receiving and responding to the speech reversals. Just an incredible phenomenon, you know. I'm, you know, I'm constantly amazed that the world hasn't beaten the path to my door yet.
 
 [01:36:25] Art Bell:  
 Well, it is now going to.

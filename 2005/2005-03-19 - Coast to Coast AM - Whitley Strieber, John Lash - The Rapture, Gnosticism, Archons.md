@@ -886,7 +886,13 @@ They were not your creators, but they are in the solar system with you, and you 
 How do you think their relationship with these beings was versus ours now?
 
 [01:25:20] John Lash:  
-Well, their relationship is also something that one doesn't have to speculate about. There are plenty of concrete clues to it in the codices. The Gnostics felt that the Archons had to be kept in their place. One of the problems they said they have with that the Archons have is that they don't observe their correct boundaries. They intrude, and life on Earth as we know it, life in the biosphere where we live, depends on observing boundaries. You know, if ants go out of their boundaries and we get ants in our clothes and ants in our food, we have problems. But if ants stay in their proper boundaries, they are our friends.
+Well, their relationship is also something that one doesn't have to speculate about. There are plenty of concrete clues to it in the codices. The Gnostics felt that the Archons had to be kept in their place. One of the problems they said they have with that the Archons have is that they don't observe their correct boundaries. They intrude.
+
+[01:25:43] Art Bell:  
+Mm-hmm.
+
+[01:25:44] John Lash:  
+And life on Earth as we know it, life in the biosphere where we live, depends on observing boundaries. You know, if ants go out of their boundaries and we get ants in our clothes and ants in our food, we have problems. But if ants stay in their proper boundaries, they are our friends.
 
 [01:26:01] Art Bell:  
 Right.
@@ -1093,7 +1099,7 @@ Right.
 Yes, we're proceeding.
 
 [01:45:38] John Lash:  
-So we know what that is. Imagine that there is another species who can do that, and it ain't crude.
+Well, so we know what that is. Imagine that there is another species who can do that, and it ain't crude.
 
 [01:45:45] John Lash:  
 This is how -
@@ -1567,10 +1573,16 @@ Yes.
 Are you there?
 
 [02:23:15] Art Bell:  
-Yes. Yes. Waiting for the question.
+Yes.
+
+[02:23:15] John Lash:  
+Yeah.
+
+[02:23:15] Art Bell:  
+Yes. Waiting for the question.
 
 [02:23:16] Caller 3 (Al):  
-All right, I didn't hear you. All right, I have a question. I was wondering if you think the aliens are could be fallen angels or other angels. My other question is, I remember a previous show when one of the guests said that when the aliens are abducting people, that the people would say, "Help me, Jesus!" and the people and the aliens would scream and yell and they'd leave. I'm wondering if that has any connection between the aliens and being the same thing as demons and them being afraid of Christ's name.
+Okay, sorry. All right, I didn't hear you. All right, I have a question. I was wondering if you think the aliens are could be fallen angels or other angels. My other question is, I remember a previous show when one of the guests said that when the aliens are abducting people, that the people would say, "Help me, Jesus!" and the people and the aliens would scream and yell and they'd leave. I'm wondering if that has any connection between the aliens and being the same thing as demons and them being afraid of Christ's name.
 
 [02:23:44] Art Bell:  
 All right, are they angels? We sort of covered that already.

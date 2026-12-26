@@ -1473,13 +1473,13 @@ Okay, the main questions I have for Doctor Goldberg. Doctor Goldberg, hey, how's
 It's going fine. And by the way, John Lear is also an engineer, so it's nice to have scientists comment on this rather than some of the people that tend to comment on this.
 
 [02:01:44] Caller 17 (Jim):  
-Yes, right. I totally- I totally respect John Lear, and hearing him talk, I think I believe I may be one of the minority, but I believe totally that he seems to- he knows something that the rest of us don't know. But although I know that a lot of people think he's a total total quack.
+Yes, right. I totally- I totally respect John Lear, and hearing him talk, I think I believe I may be one of the minority, but I believe totally that he seems to- he knows something that the rest of us don't know. But although I know that a lot of people think he's a total total quack. Anyway, my question's for you-
 
 [02:02:03] Bruce Goldberg:  
-Do you have a question for me? Yeah. Yeah.
+Do you have a question for me yet?
 
 [02:02:05] Art Bell:  
-Do you have a question?
+Yeah, do you have a question?
 
 [02:02:06] Caller 17 (Jim):  
 Yes, sir. I do.

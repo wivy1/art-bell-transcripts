@@ -898,7 +898,7 @@ Uh huh. They're little. They're little germ carriers, Elizabeth. All right, stay
 [01:25:10] Art Bell:  
 It is a rare opportunity indeed. My guest is Elizabeth Clare Prophet. She's got a bit of a cold, but if you'll sit and listen with an open mind, you actually might hear something. I know there's a lot of seething going on out there because I know how people react to ideas that they do not agree with, but it is healthy, folks, to listen. Very healthy. All right, back now to a very rare opportunity to speak with Elizabeth Clare Prophet. Just a couple of more questions.
 
-[01:25:50] Unknown Speaker 1:  
+[01:25:50] Elizabeth Clare Prophet:  
 Okay.
 
 [01:25:50] Art Bell:  
@@ -908,7 +908,13 @@ I know you're starting to run out of gas, and I don't blame you. It's getting la
 Yes.
 
 [01:25:58] Art Bell:  
-Quite extensively. Mm-hmm. What about? Here's a really hard question. What about the other way around? In other words, when somebody has murdered, taken life in a premeditated manner, our society takes their life. How do you look at that?
+Quite extensively.
+
+[01:26:00] Elizabeth Clare Prophet:  
+Mm-hmm.
+
+[01:26:01] Art Bell:  
+What about? Here's a really hard question. What about the other way around? In other words, when somebody has murdered, taken life in a premeditated manner, our society takes their life. How do you look at that?
 
 [01:26:20] Elizabeth Clare Prophet:  
 I look at it in two ways. Sometimes it's necessary to be in jail, to be in a penitentiary for a long time, for life, let's say.
@@ -932,19 +938,28 @@ Oh, that's very interesting. So, in other words, somebody who has been, say, ele
 Well, he's not a suicide because he,
 
 [01:27:45] Art Bell:  
-Right,
+Right.
 
 [01:27:45] Elizabeth Clare Prophet:  
+He, you know, he was put-
+
+[01:27:46] Art Bell:  
 Is not willingly going.
 
 [01:27:47] Elizabeth Clare Prophet:  
 He was put in the electric chair.
 
 [01:27:49] Art Bell:  
-Exactly. Oh, very very interesting. To
+Exactly. Oh,
+
+[01:27:49] Elizabeth Clare Prophet:  
+Yes.
+
+[01:27:50] Art Bell:  
+Very very interesting.
 
 [01:27:51] Elizabeth Clare Prophet:  
-Me, you see, to let people rot away in jail, to finally, finally pass on in their late years, then finally get to be born again, you're talking about maybe 50 years of a person's life and of institutions having to support people, whereas these people are going nowhere and they get into a lot of troubles in jail. In any case,
+So to me, you see, to let people rot away in jail, to finally, finally pass on in their late years, then finally get to be born again, you're talking about maybe 50 years of a person's life and of institutions having to support people, whereas these people are going nowhere and they get into a lot of troubles in jail. In any case,
 
 [01:28:14] Art Bell:  
 They absolutely do and learn to be better criminals in my cases.
@@ -994,7 +1009,7 @@ Right.
 [01:32:05] Elizabeth Clare Prophet:  
 They want to be able to protect their families and their homes, and they live all up and down the Paradise Valley in a long stretch of mileage, and most people in Montana, you will find, hunt.
 
-[01:32:19] Unknown Speaker 2:  
+[01:32:19] Art Bell:  
 You bet.
 
 [01:32:20] Elizabeth Clare Prophet:  

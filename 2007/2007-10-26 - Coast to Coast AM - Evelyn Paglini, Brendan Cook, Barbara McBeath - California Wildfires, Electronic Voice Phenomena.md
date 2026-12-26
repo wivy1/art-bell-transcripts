@@ -2523,7 +2523,13 @@ Which one was that, folks? Broken neck. Anybody know?
 Number 10.
 
 [02:20:26] Art Bell:  
-Number 10. Yep. All right. While we've got this caller on the line, let's hit it very quickly. Here we go.
+Number 10?
+
+[02:20:27] Brendan Cook:  
+Yep.
+
+[02:20:27] Art Bell:  
+All right. While we've got this caller on the line, let's hit it very quickly. Here we go.
 
 [02:20:32] Brendan Cook (recording):  
 Oh, that can't be good.
@@ -2781,7 +2787,7 @@ Oh, there is. Yeah, definitely. I know we talked about this earlier. We have Ger
 Okay, the Germans and the French, the other GIS recording people that you've been in touch with, do they also get the same relatively short, usually short, sometimes relevant, sometimes not relevant? In other words, does it follow you know the same pattern that we have here?
 
 [02:32:02] Brendan Cook:  
-Oh yeah,
+Oh yeah, yeah.
 
 [02:32:02] Barbara McBeath:  
 The majority of them are very short, maybe one word.

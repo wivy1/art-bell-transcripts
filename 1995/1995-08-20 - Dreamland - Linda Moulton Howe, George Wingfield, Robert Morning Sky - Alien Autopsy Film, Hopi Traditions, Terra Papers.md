@@ -140,16 +140,25 @@ These poor creatures. If we believe this account, these poor creatures have trav
 Two autopsies were done in a military hospital in Fort Worth or Dallas in July. The first three days of July of 1947, and a further autopsy was done in May 1949, which seems to indicate that at least one of these creatures lived on for nearly 2 years, he says. The craft and the debris were eventually put onto a flatbed truck and moved, moved away and taken to Wright-Patterson or Wright Field, as it was then known.
 
 [00:16:00] Art Bell:  
-All right, listen. I want to.
+All right, listen. I want to-
+
+[00:16:01] George Wingfield:  
+It's an extraordinary story.
 
 [00:16:01] Art Bell:  
 I want to stop you both right now, and I want to... I'm going to put you on hold for a moment. This is too important to leave. I have some things I must get done.
 
-[00:16:09] Unknown Speaker 1:  
+[00:16:09] Linda Moulton Howe:  
 Okay.
 
 [00:16:10] Art Bell:  
-So please, everybody, just wait where you are, and we'll be back to you. Great. All right. Good. You're listening to Dreamland.
+So please, everybody, just wait where you are, and we'll be back to you.
+
+[00:16:15] Linda Moulton Howe:  
+Great.
+
+[00:16:15] Art Bell:  
+All right. Good. You're listening to Dreamland.
 
 Big news coming from England. Linda Moulton Howe, George Wingfield, are our present guests, and it's all about the Roswell autopsy, or more accurately, I guess, not the Roswell autopsy, but the New Mexico-I'll call it autopsy-and we're getting a lot of new information here. So stay right where you are. England. So we're going to get it in a moment. All right, we're going to pause here at the bottom of the hour, and we're going to come back and ask a couple of other very critical questions regarding this breaking news.
 
@@ -324,7 +333,7 @@ If I can explain, in the Hopi world, there are figures that are called kachinas.
 [00:38:04] Art Bell:  
 All right, Robert. I am Robert. I've got to interrupt. When we come back, I am going to read you what you are going to consider to be an extremely egotistical fax, and I want you to respond to it. So relax a few moments. We'll be right back to you. My guest is Robert Morning Sky, a Native American of the Hopi Nation, and this from the High Desert is Dreamland.
 
-[00:38:35] Unknown Speaker 2:  
+[00:38:35] Unknown Speaker 1:  
 This is Talk 102, WTAZ, Morton-Peoria.
 
 [00:38:41] Art Bell:  
@@ -403,7 +412,7 @@ I marvel here. I mean, I had not heard that story, and I think you're being very
 [00:56:55] Art Bell:  
 Nor can I. Madness, kindness. You're right. All right, stay right there. My guest is Robert Morning Sky, a Native American of the Hopi Nation. And when we come back, something I know you're going to want to hear. We're going to be talking about the newly discovered Hale-Bopp comet and the Blue Star Kachina. Somehow they just may go together. So if you've been waiting for that, a big question and I'm sure a big answer coming up next on Dreamland. To order a copy of this program, and I bet you want one, call 1-800-917-4278. This is CBC.
 
-[00:57:55] Unknown Speaker 3 (recording):  
+[00:57:55] Unknown Speaker 2 (recording):  
 Issues and ideals, conversation and controversy, you have it all on Talk One and Two.
 
 [00:59:01] Ross Mitchell (recording):  
@@ -807,7 +816,7 @@ What DNA does is encodes for certain proteins that have specific biological effe
 [01:52:09] Jim Metzner:  
 Professor Robbins's technique would raise the level of these proteins in arthritic joints by inserting DNA that continuously produces the proteins, thus eliminating the need for drug therapy. Pulse of the Planet is presented by DuPont to recognize the role of research and technology in our daily lives,
 
-[01:52:35] Unknown Speaker 4:  
+[01:52:35] Unknown Speaker 3:  
 Mike and Diane were living the American dream, enjoying family life until unexpectedly Diane died. Since she had paid Social Security, her children now get monthly benefits. While nothing can replace their mother, Social Security can help replace her income. To find out more about how Social Security is helping three million kids pursue their dreams, call 1-800-772-1213. Ask for the booklet Basic Facts about Social Security for the times that count. Count on Social Security.
 
 [01:53:09] Robert Morning Sky:  
@@ -972,7 +981,7 @@ And perhaps at some point, the only way that we can understand peace or wisdom o
 [02:04:30] Art Bell:  
 Well, the taste is certainly strong in my mouth. Hold on, just one moment, Robert Morning Sky. We are honored to have him as a guest, a Native American of the Hopi Nation. We'll take more calls in a moment. Many…
 
-[02:04:46] Unknown Speaker 5:  
+[02:04:46] Unknown Speaker 4:  
 Here's the Talk 102 forecast for Central Illinois. Partly…
 
 [02:04:50] Art Bell:  
