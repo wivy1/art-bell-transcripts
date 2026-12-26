@@ -440,7 +440,7 @@ I'm Larry up in Minneapolis, Minnesota.
 Yes, sir.
 
 [00:31:37] Caller 6 (Larry):  
-And I heard on the radio today that there are fish dead. I believe it's either in the Mississippi or in the Minnesota River. They do not know what was caused by it, but they're checking into it. If they had 2 mile stretch and like a $150,000 fishery program totally wiped out, that was one thing. So we don't know yet, but we'll see what happens. Another thing is on these crop circles.
+And I heard on the radio today that there are fish dead. I believe it's either in the Mississippi or in the Minnesota River. They do not know what was caused by it, but they're checking into it. If they had 2-mile stretch and like a $150,000 fishery program totally wiped out, that was one thing. So we don't know yet, but we'll see what happens. Another thing is on these crop circles.
 
 [00:32:01] Art Bell:  
 Yes.

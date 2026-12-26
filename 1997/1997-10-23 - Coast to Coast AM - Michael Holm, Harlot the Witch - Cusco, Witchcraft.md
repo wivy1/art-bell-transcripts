@@ -1862,7 +1862,7 @@ Well, maybe that's the parent's fault, not that child. A five-year-old. You were
 Ma'am, I did.
 
 [02:50:11] Caller 15 (Naomi):  
-If I saw a five-year-old, if my five year old was running around, I would snatch the knife away and paddle her honey, or put her in the corner, and she wouldn't have a knife. Any five-year-old with a knife that shouldn't be alive.
+If I saw a five-year-old, if my five-year-old was running around, I would snatch the knife away and paddle her honey, or put her in the corner, and she wouldn't have a knife. Any five-year-old with a knife, that shouldn't be allowed.
 
 [02:50:22] Harlot the Witch:  
 Well, that's not my problem. That was the parents' problem, and you know that's not my problem how people raise their children. Well, I

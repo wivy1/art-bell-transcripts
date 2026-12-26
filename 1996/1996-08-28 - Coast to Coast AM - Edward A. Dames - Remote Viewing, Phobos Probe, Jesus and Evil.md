@@ -392,7 +392,7 @@ All right, Major, hold tight, relax. We'll be right back to you. Major Ed Dames 
 This is the CBC Radio Network.
 
 [00:38:39] Art Bell:  
-All right, let's do it. Back now to Major Ed Dames. Major, if I came to PSI TECH, if I was somebody or another in the government, and I realized what had been going on with the probe sent to Mars, and I said, "Look, Major, we're about to launch so and so, and we would like PSI TECH to ride herd on it and prevent anything from occurring. could you do that, or would you have to sit and watch what occurred?
+All right, let's do it. Back now to Major Ed Dames. Major, if I came to PSI TECH, if I was somebody or another in the government, and I realized what had been going on with the probe sent to Mars, and I said, "Look, Major, we're about to launch so and so, and we would like PSI TECH to ride herd on it and prevent anything from occurring," could you do that, or would you have to sit and watch what occurred?
 
 [00:39:03] Edward A. Dames:  
 I'm not certain I follow you.
