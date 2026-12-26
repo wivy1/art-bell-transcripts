@@ -56,7 +56,7 @@ You had an opportunity to see a lot of advanced design aircraft, and I've always
 Well, the general estimate that I've heard from a number of my sources indicates that some of the programs that are now in development or in progress or actually in deployment can be as much as 30 years ahead of what is acknowledged as current technology.
 
 [00:17:06] Art Bell:  
-Thirty years. Yeah. 30 years. I can barely imagine, in my wildest imagination, what 30 years would do aircraft design. Maybe you can't imagine. Maybe you know.
+30 years. Yeah. 30 years. I can barely imagine, in my wildest imagination, what 30 years would do aircraft design. Maybe you can't imagine. Maybe you know.
 
 [00:17:19] Mark McCandlish:  
 Well, you know, you have to understand that there are a lot of compartmentalizations that occur within the Defense Department. Different companies, different programs, different experiments, and when you get various committees that come together and say, "Gee, you know, we've got this great project over here that's yielded 50% more lift out of the same kind of wing as we were using on an F-106 in 1973, and it reduces the drag on the aircraft by 20%.

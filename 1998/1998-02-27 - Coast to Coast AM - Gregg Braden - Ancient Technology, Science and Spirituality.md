@@ -332,7 +332,7 @@ He is a creationist, and as a matter of fact, I think they're going to repeat th
 No, I'm not familiar with his work.
 
 [00:29:20] Art Bell:  
-He thinks that we are 6,000 years old, not a year older. Six thousand years.
+He thinks that we are 6,000 years old, not a year older. 6,000 years.
 
 [00:29:27] Gregg Braden:  
 You know, this is a synchronicity again, Art. I was just going to say those exact words because you add the implications. There are some belief systems that believe Earth is exactly 6,000 years old. And then we look at the Aboriginal oral traditions that go back many thousands of years. We look at their DNA that goes back 35,000 years. We look at the implications in our own history, and we believe that we're pretty liberal here in the West in some respects. And we look at what happened with John West and Robert Schoch trying to date the Sphinx at only 8,000 years old, and we're talking about now dating that pre ice age. The implications. I believe this is the generation where all this changes. That this is the generation where we are living the past paradigm, and we're developing a new one. And what's happening in the presence of one another in this generation, next generation, it'll be a little easier because the new ideas now have been offered. This is the generation. I think history will look back at this generation, Art, and they're going to say this is where the choices were made to embrace the inner technology rather than giving our power away to the machines that we've built. This is the generation that chose to really embrace the history and the heritage that that we have behind us and carry it forward.

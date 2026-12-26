@@ -920,7 +920,7 @@ I think that they might have to go through a review committee, but I'm pretty su
 They'd have to reconcile the House and Senate version.
 
 [00:32:53] Caller 5 (Tawasi):  
-I'm pretty sure it went through the Senate already. I'm not. I'm not sure on the specifics on it, but man. It's pretty alarming. The whole twenty-year plan for one power plant a week every week for 20 years.
+I'm pretty sure it went through the Senate already. I'm not. I'm not sure on the specifics on it, but man. It's pretty alarming. The whole 20-year plan for one power plant a week every week for 20 years.
 
 [00:33:08] Art Bell:  
 Yeah, I'm not happy with it. Well, you know, I'm not happy with the direction that his planning is taking us. I think that it's we're at a critical juncture where we still need gas, we need oil. I'm a realist, but we also had better get busy on alternative sources, or we're dead meat.

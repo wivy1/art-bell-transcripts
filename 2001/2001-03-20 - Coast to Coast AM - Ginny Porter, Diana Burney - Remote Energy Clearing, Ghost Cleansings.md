@@ -2726,7 +2726,7 @@ And my brother had mentioned that there's a campground not too far from Dayton. 
 Yeah, but a wagon wheel.
 
 [02:37:19] Caller 20:  
-I, you know, God only knows. Like I said, I'm a touch it, feel it kind of guy. My brother said that he had seen that, and this was probably about ten years ago, ten or twelve years ago. I was quite younger, and I asked him. First thing I asked him was, "Were you drinking? Were you on drugs?" Sure. You know, of course not. Middle of the night, and he had mentioned different colors, and so I don't know if he said wagon wheel, but when that caller said wagon wheel, that just that really rang a bell.
+I, you know, God only knows. Like I said, I'm a touch it, feel it kind of guy. My brother said that he had seen that, and this was probably about 10 years ago, 10 or 12 years ago. I was quite younger, and I asked him. First thing I asked him was, "Were you drinking? Were you on drugs?" Sure. You know, of course not. Middle of the night, and he had mentioned different colors, and so I don't know if he said wagon wheel, but when that caller said wagon wheel, that just that really rang a bell.
 
 [02:37:47] Art Bell:  
 Well, hopefully the caller will send these photographs to me, and I'll get it on. It'd be interesting. Yeah, I appreciate your cooperation. Thank you.

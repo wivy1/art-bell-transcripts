@@ -1387,7 +1387,7 @@ Namely, finding God or finding the reality of a civilization out there which som
 Our origins.
 
 [01:33:37] Richard C. Hoagland:  
-Our origins and that it's intricately linked with this Egyptian cosmology, which has come down to us over the last hundred years, in book after book after book after book, all you have to do is read. That's the model. Here comes the aha. Okay.
+Our origins and that it's intricately linked with this Egyptian cosmology, which has come down to us over the last 100 years, in book after book after book after book, all you have to do is read. That's the model. Here comes the aha. Okay.
 
 [01:33:51] Art Bell:  
 Okay.

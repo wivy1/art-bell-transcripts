@@ -551,7 +551,7 @@ Yes absolutely I mean realize that average life expectancy in the United States 
 Yes
 
 [00:47:01] Ronald Klatz:  
-Was only 46 47 years of age today at 77 years of age so we've gained about 30 years of life expectancy in just the last hundred years
+Was only 46 47 years of age today at 77 years of age so we've gained about 30 years of life expectancy in just the last 100 years
 
 [00:47:11] Art Bell:  
 Have we made an equivalent gain or a parallel gain in the quality of life.
@@ -605,7 +605,7 @@ Well, we're certainly catabolic by the age of 25, and in some cases we're catabo
 That's it.
 
 [00:52:30] Ronald Klatz:  
-We're not far away. Maybe twenty, twenty-five years, thirty-five years, fifty years-the absolute outside. The American Academy of Anti-Aging Medicine is predicting, and this prediction has been mirrored by the World Health Organization, that 50% of the baby boomers who are alive and healthy today will see their hundredth birthday and beyond. In the laboratory right now, it is no big deal at all to extend the healthy, youthful lifespans of laboratory animals with simple interventions, as simple as antioxidant supplements or vitamin supplements, by as much as 30%, which would equate to a life expectancy for people of about 120 to 160 years.
+We're not far away. Maybe 20, 25 years, 35 years, 50 years-the absolute outside. The American Academy of Anti-Aging Medicine is predicting, and this prediction has been mirrored by the World Health Organization, that 50% of the baby boomers who are alive and healthy today will see their hundredth birthday and beyond. In the laboratory right now, it is no big deal at all to extend the healthy, youthful lifespans of laboratory animals with simple interventions, as simple as antioxidant supplements or vitamin supplements, by as much as 30%, which would equate to a life expectancy for people of about 120 to 160 years.
 
 [00:53:16] Art Bell:  
 Tell us about telomeres.

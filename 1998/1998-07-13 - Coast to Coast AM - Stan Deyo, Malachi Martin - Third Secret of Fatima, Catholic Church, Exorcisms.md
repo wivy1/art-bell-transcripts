@@ -281,7 +281,7 @@ Yep. So the prognosis is bad from the point of view of socio-political presence 
 And that's really the purpose of Windswept House as a book to expose all of that.
 
 [00:39:57] Malachi Martin:  
-That's right, Windswept House, and it took place in the twenty years, chiefly in the twenty years of Pope John Paul II, whom many people describe as a conservative, a traditionalist.
+That's right, Windswept House, and it took place in the 20 years, chiefly in the 20 years of Pope John Paul II, whom many people describe as a conservative, a traditionalist.
 
 [00:40:16] Art Bell:  
 I understand that Windswept House is available nationwide in bookstores, or it ought to be, and it

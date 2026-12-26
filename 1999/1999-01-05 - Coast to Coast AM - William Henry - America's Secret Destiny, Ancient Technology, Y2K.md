@@ -1497,7 +1497,7 @@ Let's set
 To set up what's about to happen.
 
 [01:51:55] William Henry:  
-Exactly, because in the world of prophecy, these beings operate on massive timescales. Of course, thirty years, forty years to them is nothing. In fact, FDR was operating off the prophecies of Nostradamus at the request of Winston Churchill. He knew that if he recovered something in Mongolia pertaining to Jesus, it would not be used until July 1999.
+Exactly, because in the world of prophecy, these beings operate on massive timescales. Of course, 30 years, 40 years to them is nothing. In fact, FDR was operating off the prophecies of Nostradamus at the request of Winston Churchill. He knew that if he recovered something in Mongolia pertaining to Jesus, it would not be used until July 1999.
 
 [01:52:18] Art Bell:  
 Where are the records of FDR's doing this?

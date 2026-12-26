@@ -143,7 +143,7 @@ And when do you think it'll be done?
 At the rate we are being funded, like Congress, I will have retired.
 
 [00:28:48] Linda Moulton Howe (recording):  
-Well, if it is one quarter done after ten years, it will be about 40 years.
+Well, if it is one quarter done after 10 years, it will be about 40 years.
 
 [00:28:51] John Heckscher (recording):  
 That's right.

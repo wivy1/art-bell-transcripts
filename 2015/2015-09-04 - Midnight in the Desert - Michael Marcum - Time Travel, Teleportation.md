@@ -236,7 +236,7 @@ Was that's right. But not rich.
 No, not by a long shot. Not
 
 [00:19:56] Art Bell:  
-By. Okay. So at some point, your twenty-one-year-old brain said, "Transformer, Transformer, Where can I get a transformer or two?" And that's that's. I guess when you came up with the idea of looking around for a spare power company transformer.
+By. Okay. So at some point, your 21-year-old brain said, "Transformer, Transformer, Where can I get a transformer or two?" And that's that's. I guess when you came up with the idea of looking around for a spare power company transformer.
 
 [00:20:18] Michael Marcum:  
 Yeah, I mean basically it's like, well, I need more kVA. It's like, oh, a pole, a pole transformer. Those, those are powerful enough.

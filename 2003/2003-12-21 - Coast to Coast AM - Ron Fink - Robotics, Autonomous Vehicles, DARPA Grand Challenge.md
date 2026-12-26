@@ -914,7 +914,7 @@ Yeah, well, this thing was octagon though. It was actually octagon. I could see 
 How would you? Yeah. How would you describe its movements, or was it flying, or was it floating?
 
 [00:40:11] Caller 8:  
-You know, the thing is, there was no sound at all, and it was just like it was just sitting up there for the longest time. I had a forty-minute show, literally a 40-minute show, and it was sitting there mostly in one spot,
+You know, the thing is, there was no sound at all, and it was just like it was just sitting up there for the longest time. I had a 40-minute show, literally a 40-minute show, and it was sitting there mostly in one spot,
 
 [00:40:22] Art Bell:  
 Hovering.

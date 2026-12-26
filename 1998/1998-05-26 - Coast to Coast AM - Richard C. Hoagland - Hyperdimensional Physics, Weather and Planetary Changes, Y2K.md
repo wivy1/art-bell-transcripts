@@ -1385,7 +1385,7 @@ Well, it probably is on this long-term cyclic basis of the physics that I've bee
 Right?
 
 [01:37:16] Richard C. Hoagland:  
-Twenty-four-hour period,
+24-hour period,
 
 [01:37:17] Art Bell:  
 Right?

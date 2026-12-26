@@ -1289,7 +1289,7 @@ Everybody ran outside.
 Got it.
 
 [01:10:14] Caller 12 (Tony):  
-And there was this twelve or thirteen year old girl who was just about the same size as it was, and she was standing right near where it was, and I you could see a path in the grass, you could actually see where it had gone through in the grass.
+And there was this 12 or 13 year old girl who was just about the same size as it was, and she was standing right near where it was, and I you could see a path in the grass, you could actually see where it had gone through in the grass.
 
 [01:10:34] Art Bell:  
 Right.

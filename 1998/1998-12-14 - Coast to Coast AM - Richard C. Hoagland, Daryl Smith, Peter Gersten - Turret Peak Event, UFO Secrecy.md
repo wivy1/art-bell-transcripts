@@ -1920,7 +1920,7 @@ Hello, Art. It's Kathy from Woodbridge, New Jersey.
 Hi.
 
 [02:08:34] Caller 3 (Kathy):  
-Hello, Peter. There was a show 10 days ago, and if any of you missed it, you must get it and see this show. It was a To Boldly Know, and it was basically a very high information show done around the new Star Trek movie, Insurrection. I have never, in a matter of ten years, seen or heard so much information. They either leave you a at a dull end, where you don't hear anything about technology, or they give it to you all in one night. I heard things about solar propulsion, rapid protocol typing, where you turn your dreams into reality in a matter of hours. Laser tracing. I heard things on, let's put it this way, interferometry, where someone puts mirrors up in space. Does that ring a bell, Art?
+Hello, Peter. There was a show 10 days ago, and if any of you missed it, you must get it and see this show. It was a To Boldly Know, and it was basically a very high information show done around the new Star Trek movie, Insurrection. I have never, in a matter of 10 years, seen or heard so much information. They either leave you a at a dull end, where you don't hear anything about technology, or they give it to you all in one night. I heard things about solar propulsion, rapid protocol typing, where you turn your dreams into reality in a matter of hours. Laser tracing. I heard things on, let's put it this way, interferometry, where someone puts mirrors up in space. Does that ring a bell, Art?
 
 [02:09:25] Art Bell:  
 Yes.

@@ -590,7 +590,7 @@ That's correct.
 That's correct. Fascinating. Well, listen, Art. I'm glad you're back, and it's nice talking to you again.
 
 [00:32:51] Art Bell:  
-Good talking to you. Thank you very much. Exactly. So his story has remained very constant, and when you listen to Bob, he's a very, very credible individual. That has always been my assessment. I interviewed him as long as what, ten years ago, twelve years ago. East of the Rockies, you're on air. Hi.
+Good talking to you. Thank you very much. Exactly. So his story has remained very constant, and when you listen to Bob, he's a very, very credible individual. That has always been my assessment. I interviewed him as long as what, 10 years ago, 12 years ago. East of the Rockies, you're on air. Hi.
 
 [00:33:15] Caller 10 (Dave):  
 Hello, Art.

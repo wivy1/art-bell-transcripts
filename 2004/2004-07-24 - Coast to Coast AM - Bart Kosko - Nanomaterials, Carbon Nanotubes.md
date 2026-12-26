@@ -1124,7 +1124,7 @@ Maybe, maybe that would work. Actually, give an example. If you made them what a
 Yes.
 
 [01:59:21] Bart Kosko:  
-So under Article One, Congress has the power to appoint on say a ten or twelve year basis, like with the bankruptcy judges and other judges and administrative law agencies, to appoint interim or science judges or committees or bodies like that. As I said, the Ninth Circuit is looking at this right now.
+So under Article One, Congress has the power to appoint on say a 10 or 12 year basis, like with the bankruptcy judges and other judges and administrative law agencies, to appoint interim or science judges or committees or bodies like that. As I said, the Ninth Circuit is looking at this right now.
 
 [01:59:38] Art Bell:  
 That's incredible. Well, I didn't know any of that. All right. Let's see if I can't get you in a little bit of trouble here. You criticize faith as an unwarranted belief. That's quite a position to take. Faith is an unwarranted belief, and from I guess a strictly scientific point of view, faith is what it's the belief in something you can't prove.

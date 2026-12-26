@@ -77,7 +77,7 @@ Yeah, I don't think the Earth is necessarily sentient. So much so is that you kn
 Sylvia, describe if you can your psychic abilities. In other words, are you able to, in effect, see into our collective future as well as into- I know you do a lot of individual readings and that kind of thing, but are you able to also look into the collective future?
 
 [00:09:11] Sylvia Browne:  
-Mm-hmm. Oh yeah. And in many ways, some of it can be a little bit frightening. I mean, the fact that we're going to have some skirmishes and you know upsurges, but I have never ever, and I've really let's say plumbed the depths. I've never seen a big you know like a third world war or the ending of mankind as we know it. I the only thing that when I was writing my book is that and it was funny because Montel asked me a very interesting question. He said, "Okay," and we went through the whole hundred years. And he said, "Okay, now what do you see at 2100?"
+Mm-hmm. Oh yeah. And in many ways, some of it can be a little bit frightening. I mean, the fact that we're going to have some skirmishes and you know upsurges, but I have never ever, and I've really let's say plumbed the depths. I've never seen a big you know like a third world war or the ending of mankind as we know it. I the only thing that when I was writing my book is that and it was funny because Montel asked me a very interesting question. He said, "Okay," and we went through the whole 100 years. And he said, "Okay, now what do you see at 2100?"
 
 [00:09:51] Art Bell:  
 Yes.

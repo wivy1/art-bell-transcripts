@@ -264,7 +264,7 @@ And apparently talked about the creation of two endings for Mission to Mars. Tha
 Two endings.
 
 [00:16:49] Richard C. Hoagland:  
-Two endings. And the other thing that we can confirm on the record from Giammarco this afternoon, because he has been pursuing the Disney folks to try to get to the bottom of this, going up the ladder, you know, higher and higher executives to try to find out why De Palma won't talk to anybody, particularly people who are sympathetic, that are not going to pan the film but want to talk about all the neat points in the film. He confirmed this afternoon, according to the public relations people, who put the budgets together for these promos, these trailers, that the attack NASA campaign, you know, like attack McCain or attack Gore or whatever, the attack NASA campaign accusing the government of a cover up for twenty years to be solved by this movie is only about two weeks old.
+Two endings. And the other thing that we can confirm on the record from Giammarco this afternoon, because he has been pursuing the Disney folks to try to get to the bottom of this, going up the ladder, you know, higher and higher executives to try to find out why De Palma won't talk to anybody, particularly people who are sympathetic, that are not going to pan the film but want to talk about all the neat points in the film. He confirmed this afternoon, according to the public relations people, who put the budgets together for these promos, these trailers, that the attack NASA campaign, you know, like attack McCain or attack Gore or whatever, the attack NASA campaign accusing the government of a cover up for 20 years to be solved by this movie is only about two weeks old.
 
 [00:17:32] Art Bell:  
 Now,

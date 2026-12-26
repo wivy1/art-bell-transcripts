@@ -2438,7 +2438,7 @@ Your spirit guide?
 Yes, sir.
 
 [02:38:58] Art Bell:  
-What, God's one thousand years to our day?
+What, God's 1,000 years to our day?
 
 [02:39:01] Caller 16 (Matt):  
 No, one day to a thousand years to us.
@@ -2741,7 +2741,7 @@ I'll look at that. Whitley, I have was sent here about 4 years ago. I was raised
 Yes.
 
 [03:00:55] Caller 19 (Queen):  
-Well, the in the creative process where it says that it took God seven days. Well, we know that that's seven thousand years to create the Earth, and it said on the seventh day He rested. And a lot of people, like Art, a few minutes ago, said, "Why are all these terrible things happening to people like the children in Jonesboro, which happened here, you know, not too long ago?" Well, we are in God's rest, and if God is resting, that means that He does not intervene into the world activities, and we are, or we have been left on our own. And I believe that we have created the reality that we're living in at this time.
+Well, the in the creative process where it says that it took God seven days. Well, we know that that's 7,000 years to create the Earth, and it said on the seventh day He rested. And a lot of people, like Art, a few minutes ago, said, "Why are all these terrible things happening to people like the children in Jonesboro, which happened here, you know, not too long ago?" Well, we are in God's rest, and if God is resting, that means that He does not intervene into the world activities, and we are, or we have been left on our own. And I believe that we have created the reality that we're living in at this time.
 
 But the way out of all of this mess that we have created is these 24 angels, personal guides that we have all been assigned. And what has happened? The gift that I was given, I was told to tell people that the way to access these angels is that you must ask them their names, and when you ask the name, just get in a quiet place in a meditative state and ask, "Are my holy angels here?" and they will answer, usually telepathically. I've had some of my people to tell me that they have materialized and the angels they have seen the angels after they have asked their names, but my angels have never come in a material body. I have four attendant spirit guides: Archangel Michael, Archangel Metatron, Archangel Uriel, and Gabriel, and at all times. And so this is people's way find their way back to the Creator, but they must know that the Creator. Since we are creatures of free will, we are allowed to make a choice. We hear, but a lot of times we don't pay attention. So we are guided away from tragedy if we listen to that first voice that we get, and the older people usually tell us, "Follow your first mind." And I believe that that is God speaking to us. And what I wanted to ask you, and I wanted to give you a little background on myself first, is
 

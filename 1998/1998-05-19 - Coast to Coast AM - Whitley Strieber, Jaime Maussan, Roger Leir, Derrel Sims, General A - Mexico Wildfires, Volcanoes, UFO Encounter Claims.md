@@ -942,7 +942,7 @@ What I'm giving you is knowledge on a very, very slow basis. If you were to impa
 All right. Well, there we go. Now, about 30 years ago, it's a subject brought up many times on this program. There was a study done for the government called the Brookings Report, which basically suggested that exactly that the public could never, never, never handle it.
 
 [01:53:55] General A:  
-I would say 95% of the- I'd say higher, maybe as much as 98% of the public would never believe it. First of all, the stealth bomber, that was fifty years ago. When I saw the stealth bomber about thirty, thirty-five years ago, I said, "Oh my God!" And they were still flying. They were still flying the planes, the jets we have. We have nuclear-powered vehicles now.
+I would say 95% of the- I'd say higher, maybe as much as 98% of the public would never believe it. First of all, the stealth bomber, that was 50 years ago. When I saw the stealth bomber about 30, 35 years ago, I said, "Oh my God!" And they were still flying. They were still flying the planes, the jets we have. We have nuclear-powered vehicles now.
 
 [01:54:20] Art Bell:  
 We do.
@@ -951,7 +951,7 @@ We do.
 Nuclear-powered vehicles that could go from here to New York, which I have been, and not recently. I'm talking about 10 years ago, and I got there in less than one hour. My friend said, "Oh no, no!" I said, "Well, why'd you call me back?" They called me back. I was in Long Island in less than one hour.
 
 [01:54:40] Art Bell:  
-Ten years ago, General.
+10 years ago, General.
 
 [01:54:41] General A:  
 Over 10 years ago, the vehicles they have now I wouldn't even attempt to define you. Be you couldn't comprehend what's going on. The vehicles, the weapons that the United States has right now, we just reveal to our enemies, so to say, if there are any left in the world, the type of what can I say, type of armament we have. That's why. That's why all of a sudden the world has been so quiet and peaceful.

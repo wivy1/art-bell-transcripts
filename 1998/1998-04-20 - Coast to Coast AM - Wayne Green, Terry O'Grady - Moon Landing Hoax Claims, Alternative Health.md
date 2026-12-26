@@ -59,7 +59,7 @@ One twenty-something, right? Yeah. But even she was poisoning herself. She smoke
 I know. I take great solace in that fact.
 
 [00:07:24] Wayne Green:  
-By the way, well, my father smoked until he was about sixty-five and died twenty years later, at eighty-five, at eighty-seven,
+By the way, well, my father smoked until he was about sixty-five and died 20 years later, at eighty-five, at eighty-seven,
 
 [00:07:33] Art Bell:  
 Eighty-seven. All right, that's a pretty damn good life.

@@ -2537,7 +2537,7 @@ Yeah, I can't speak to that. The I just don't think anyone would really sit down
 Okay, and that's today's intelligence agencies versus
 
 [03:21:20] Dale Graff:  
-Yeah. Twenty years ago, thirty years ago, it was another issue.
+Yeah. 20 years ago, 30 years ago, it was another issue.
 
 [03:21:26] Art Bell:  
 All right. Wildcard line. You're on the air with Dale Graff and Art Bell. Good morning.

@@ -511,7 +511,7 @@ Well, hopefully, just because of private enterprise, you know, outside of govern
 And if we increase the temperature on the planet by 6 degrees centigrade?
 
 [01:03:51] Michio Kaku:  
-Well, yeah, there's the wild card, right? The wild card is that we never reach 2100, 2200 because of the fact that we dump so much carbon dioxide into the atmosphere. You know, hundred year storms. We used to have hundred year storms once every hundred years. Now we have hundred year forest fires, hundred year floods, hundred year droughts every few years.
+Well, yeah, there's the wild card, right? The wild card is that we never reach 2100, 2200 because of the fact that we dump so much carbon dioxide into the atmosphere. You know, 100 year storms. We used to have 100 year storms once every 100 years. Now we have 100 year forest fires, 100 year floods, 100 year droughts every few years.
 
 [01:04:16] Art Bell:  
 Yes.

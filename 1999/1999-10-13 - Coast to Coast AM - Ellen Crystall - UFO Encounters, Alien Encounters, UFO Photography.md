@@ -4340,7 +4340,7 @@ Well, it just seems like a heck of a shame that people want to give up this figh
 I don't think in the long term. I think in the long term it is going to be lost. But fortunately, that will really be after you and I are gone.
 
 [04:44:20] Caller 25 (John):  
-Well, I remember a few, well, it was ten years or so back in California. We had a thing called Proposition 15, and they were trying to take away Second Amendment freedoms, and they tagged something else on there that really ticked off a bunch of motorcycle people. And enough people got upset about it, and they actually kept it from going through.
+Well, I remember a few, well, it was 10 years or so back in California. We had a thing called Proposition 15, and they were trying to take away Second Amendment freedoms, and they tagged something else on there that really ticked off a bunch of motorcycle people. And enough people got upset about it, and they actually kept it from going through.
 
 [04:44:42] Art Bell:  
 Now, the thing about propositions in California is that they are proposed, they are voted on, frequently voted for, and then they immediately go to the courts, where there's where the will of the people is immediately struck down.

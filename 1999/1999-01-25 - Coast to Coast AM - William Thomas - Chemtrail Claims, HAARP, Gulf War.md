@@ -164,7 +164,7 @@ It could be. So it's making people very ill indeed. I'll simply close this line 
 God, William, you understand what you're saying, right?
 
 [00:22:06] William Thomas:  
-Well, we have President Clinton coming out warning Americans against bio attack. Art, we have a report out of London that genetic weapons targeting ethnic groups, specific populations, ethnic bombs are a reality in ten years or less.
+Well, we have President Clinton coming out warning Americans against bio attack. Art, we have a report out of London that genetic weapons targeting ethnic groups, specific populations, ethnic bombs are a reality in 10 years or less.
 
 [00:22:22] Art Bell:  
 Well, maybe less, maybe now. Ethnic bombs-they're called. Yeah. No, all of this is sadly true, and all the gazillions of reports of contrails making people sick are also see or seem to be true. I've had masses of them, and I just I can't decide whether what I'm hearing is some new urban legend, or whether there is enough substance to this, and how we even proceed from here to decide what the hell's being done.

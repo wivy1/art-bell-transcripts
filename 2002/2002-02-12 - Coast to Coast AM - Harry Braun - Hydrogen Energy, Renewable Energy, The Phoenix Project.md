@@ -1831,7 +1831,7 @@ They're all old. All the major discoveries are old. There are no big new discove
 Okay, well, with what we know about that's in the ground, Harry, how much longer can we continue pulling it out of the ground and using it? That's the question.
 
 [01:51:50] Harry Braun:  
-Well, I certainly think it's something that will be happening over the next twenty-five, thirty-year period. The oil isn't going to suddenly run out, but what it is going to do is go up in price sharply, exponentially, at some point.
+Well, I certainly think it's something that will be happening over the next 25, 30-year period. The oil isn't going to suddenly run out, but what it is going to do is go up in price sharply, exponentially, at some point.
 
 [01:52:03] Art Bell:  
 Yes.

@@ -1073,7 +1073,7 @@ That's certainly believable. Yes.
 So you have a cascading series of events that trigger mass starvation, death from exposure, death from disease, or death from your neighbors. Let me just quickly throw in: a couple weeks back, my fiance and I decided to do a simulated weekend of getting some of our emergency food out, relying on a backup solar generator. We got about 24 hours into it, and we're finally staring at each other. And a rather funny moment, I went and took a nap, and I came out about an hour later, and I said, "I smell Fritos on your breath." Yeah, I hear you. You've been cheating. You've been cheating on me. You're eating Fritos, and but it led to a very serious conversation that the emergency rations we had was Cadillac-type food compared to people a mile away would be killing each other over a can of peaches, sure, or a can of dog food,
 
 [01:37:59] Art Bell:  
-Right? And we all need to understand that these big eighteen-wheeler trucks, along with the trains, long haul, bring us food that needs to be renewed every few days, and then after that, the store shelves go empty very, very quickly, so my thinking along those lines is twenty year type storeable food.
+Right? And we all need to understand that these big eighteen-wheeler trucks, along with the trains, long haul, bring us food that needs to be renewed every few days, and then after that, the store shelves go empty very, very quickly, so my thinking along those lines is 20 year type storeable food.
 
 [01:38:23] William R. Forstchen:  
 Yes.

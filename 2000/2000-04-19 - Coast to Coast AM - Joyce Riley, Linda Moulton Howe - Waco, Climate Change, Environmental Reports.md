@@ -273,7 +273,7 @@ Thursday marks the first anniversary of the Columbine massacre. Some residents o
 A former Secretary of State says he's disappointed that presidential candidates today are not talking more about foreign policy. Henry Kissinger also says the Clinton administration quote gets started on a lot of projects but doesn't bring them to conclusion. A setback for researchers. Two new studies find that eating low-fat, high-fiber diet will not lower the risk of colon cancer. However, Dr. Arthur Schatzkin of the National Cancer Institute says additional research may be needed.
 
 [00:51:56] Arthur Schatzkin (recording):  
-Cancer is a long process, and the studies like ours only look at a part of that process. Kind of like looking at a twenty-second film clip of a mile run.
+Cancer is a long process, and the studies like ours only look at a part of that process. Kind of like looking at a 20-second film clip of a mile run.
 
 [00:52:08] Jason Walker:  
 Dr. Schatzkin also says a low-fat, high-fiber diet is still great for battling obesity and heart disease. On Wall Street Wednesday, the Dow lost 92 points. The Nasdaq was off 87 for the day. Jason Walker with News on the USA Radio Network.

@@ -359,7 +359,7 @@ I know it'd be a great vacation planet, except we won't be able to go back home.
 Like tell us what the hell is going on?
 
 [00:45:46] Caller 5 (Richard):  
-Petition, right? Yeah, like that. You know how that if the eighteen-year-old, nineteen-year-old kid can, you know, a grown-up or whatever can get the information from the government. What I wonder what the hell an entire like army of like mad people who are tired of being suppressed could do. I'm not talking about you know I'm not talking about taking over the government, but I mean I don't know. I think that we'd that would have to FBI's like I don't know. I'm really nervous, but
+Petition, right? Yeah, like that. You know how that if the 18-year-old, 19-year-old kid can, you know, a grown-up or whatever can get the information from the government. What I wonder what the hell an entire like army of like mad people who are tired of being suppressed could do. I'm not talking about you know I'm not talking about taking over the government, but I mean I don't know. I think that we'd that would have to FBI's like I don't know. I'm really nervous, but
 
 [00:46:18] Art Bell:  
 That's all right. Nerves cause you to stall.

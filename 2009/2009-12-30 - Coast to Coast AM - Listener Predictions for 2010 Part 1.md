@@ -921,7 +921,7 @@ Yeah,
 Yeah, it's entirely possible.
 
 [01:07:36] Caller 18 (Bill):  
-They say that an event like that could- it's possible that it could happen every hundred years or so, a hundred-year storm. But you never know.
+They say that an event like that could- it's possible that it could happen every 100 years or so, a 100-year storm. But you never know.
 
 [01:07:46] Art Bell:  
 Well, I sure hope not, but it's entirely possible. Okay, bud, thanks for the call and the prediction. It is recorded as number 17. That would be actually, I guess, the most modern recording of big tornadoes in history. So, hope not, but that real that one really is in the realm of possibility. All right, let's go to a wild card line. Say hi. You're on the air.
@@ -2261,7 +2261,7 @@ My name is Pete, and I'm from Denver, North Carolina.
 Okay, Pete. What do you think is going to happen in 2010?
 
 [02:19:08] Caller 49 (Pete):  
-Well, my prediction in 2010 will be a great year, and the stock market will get to a new ten-year high of 1,450.
+Well, my prediction in 2010 will be a great year, and the stock market will get to a new 10-year high of 1,450.
 
 [02:19:14] Art Bell:  
 Wow. 14,500?

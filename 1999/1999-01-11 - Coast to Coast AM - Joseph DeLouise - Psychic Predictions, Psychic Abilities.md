@@ -1855,7 +1855,7 @@ Oh, let me just say one thing about. Was it about was six seven months ago? I di
 I see. Really?
 
 [02:00:31] Joseph DeLouise:  
-And you know the mathematical odds are picking three numbers is five hundred to one, and if you box them, but about twelve years ago, or maybe fourteen years ago, when Reagan was the president,
+And you know the mathematical odds are picking three numbers is five hundred to one, and if you box them, but about 12 years ago, or maybe 14 years ago, when Reagan was the president,
 
 [02:00:43] Art Bell:  
 Uh huh, oh yes, I remember.

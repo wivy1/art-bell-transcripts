@@ -2123,7 +2123,7 @@ I'm calling you from Louisville, Kentucky. I'm listening here on WHAS.
 Big, big one, yes.
 
 [02:45:01] Caller 17:  
-I was just going to say that in my short lifetime of thirty one, I've seen both extremes of weather here in Kentucky, which would just support pretty much you know the radical change of weather. In '94 or '95, we had a 22 below, the lowest ever recorded here, and then in '99, in a very hot summer, we had 104. And then the floods that he talked about earlier, they said it was like a one hundred year type thing, and then like two years later, we had the same kind of rain again.
+I was just going to say that in my short lifetime of thirty one, I've seen both extremes of weather here in Kentucky, which would just support pretty much you know the radical change of weather. In '94 or '95, we had a 22 below, the lowest ever recorded here, and then in '99, in a very hot summer, we had 104. And then the floods that he talked about earlier, they said it was like a 100 year type thing, and then like two years later, we had the same kind of rain again.
 
 [02:45:36] Art Bell:  
 I know, I know, it's been incredible.

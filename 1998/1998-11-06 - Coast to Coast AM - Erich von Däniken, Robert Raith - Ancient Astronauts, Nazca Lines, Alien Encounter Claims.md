@@ -480,7 +480,7 @@ Yeah, well, political and economics are linked together in this case.
 Do you think that, as many think, as was depicted in 2001, that when we do get to a certain point, there will be an obelisk, or there will be something that will signal those who put us here that we have evolved?
 
 [00:32:28] Erich von Däniken:  
-It would make sense. The first thing I would expect is some sort of thousand-year-old satellite somewhere in our solar system, running around and waiting to be detected. And then we have theoretically a small possibility that we find something on the moon, something artificial. I mean, and later on Mars. Now we have already been on the moon, and the surface of the moon was photographed very perfectly. To my knowledge, they found nothing extraordinary, so maybe the proof is out there on Mars.
+It would make sense. The first thing I would expect is some sort of 1,000-year-old satellite somewhere in our solar system, running around and waiting to be detected. And then we have theoretically a small possibility that we find something on the moon, something artificial. I mean, and later on Mars. Now we have already been on the moon, and the surface of the moon was photographed very perfectly. To my knowledge, they found nothing extraordinary, so maybe the proof is out there on Mars.
 
 [00:33:05] Art Bell:  
 Or as in 2001, it may lay below the surface of the Moon.

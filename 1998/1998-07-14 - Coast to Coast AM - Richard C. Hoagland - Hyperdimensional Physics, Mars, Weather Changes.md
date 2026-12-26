@@ -404,7 +404,7 @@ He called me up, and he said, first of all, he says I need page twelve. I'm miss
 Yeah, I've got to say that that's the response I've been getting too. I've had a lot of emails and texts, Richard, from people who say a very cogent presentation there, and you know while they previously have not understood altogether what you were saying, they do now. So, quite well written, I guess.
 
 [00:32:27] Richard C. Hoagland:  
-Thank you, thank you. And again, what I'm looking for are both technical feedback from physicists and astronomers, astrophysicists, and others who will know the minutia of what we're referring to, and who will be able to read some of the links, like Whittaker's papers, that for the first time in almost 100 years, except for Tom Bearden's publishing of them, have seen the light of day. These are papers that literally almost hundred years ago united gravity and electromagnetism in a way that everybody thought Einstein did, but he was not the first. Maxwell and then later Whittaker were actually the first to really do this, and many other technical aspects of this. I want technical feedback.
+Thank you, thank you. And again, what I'm looking for are both technical feedback from physicists and astronomers, astrophysicists, and others who will know the minutia of what we're referring to, and who will be able to read some of the links, like Whittaker's papers, that for the first time in almost 100 years, except for Tom Bearden's publishing of them, have seen the light of day. These are papers that literally almost 100 years ago united gravity and electromagnetism in a way that everybody thought Einstein did, but he was not the first. Maxwell and then later Whittaker were actually the first to really do this, and many other technical aspects of this. I want technical feedback.
 
 [00:33:07] Art Bell:  
 Okay. Well, listen. But for the layman, when we begin to see all this volcanism and there's a lot of it going on around the world right now.
@@ -452,7 +452,7 @@ In fact, it will be a book. This is going to be a good chunk of the next book, t
 Okay.
 
 [00:36:54] Richard C. Hoagland:  
-It'll be a spare time, with a lot more references, a lot more data. For the last ten years or so, there have been two major drilling projects going on, both in the northern climates, the northern polar regions, in the Greenland ice cap, and down at the South Pole. We have been doing drilling, and the Russians have been doing drilling, and they've gone down deep enough, you know, a mile or two, to where they've got about 200,000 years of data.
+It'll be a spare time, with a lot more references, a lot more data. For the last 10 years or so, there have been two major drilling projects going on, both in the northern climates, the northern polar regions, in the Greenland ice cap, and down at the South Pole. We have been doing drilling, and the Russians have been doing drilling, and they've gone down deep enough, you know, a mile or two, to where they've got about 200,000 years of data.
 
 [00:37:21] Art Bell:  
 They pull up cores.

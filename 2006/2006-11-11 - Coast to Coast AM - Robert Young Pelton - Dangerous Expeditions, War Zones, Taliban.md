@@ -951,7 +951,7 @@ What about India and Pakistan?
 Well, they go at it about every 15, 20 years. I don't know why, because Pakistan loses every time, but they seem to use it as a tool to take attention away from their own problems, much like we did in this country, where when somebody tries to overthrow the government of Pakistan, they say, "Oh, look, India! Look, they're coming to get us. Let's go attack them." And everybody goes, "Oh, yes, that's a much bigger problem." I don't ever see India wanting to occupy Pakistan. I don't know what Pakistan would do with India if it did win.
 
 [01:51:36] Art Bell:  
-Nor do I. But they have much more dangerous weapons when the next twenty or thirty-year cycle comes around.
+Nor do I. But they have much more dangerous weapons when the next 20 or 30-year cycle comes around.
 
 [01:51:42] Robert Young Pelton:  
 Well, this is something that has never been done. I mean, the only people that have unleashed nuclear weapons have been the Americans, and on Hiroshima and Nagasaki. I don't ever see people getting into a nuclear war because it is a zero sum game.

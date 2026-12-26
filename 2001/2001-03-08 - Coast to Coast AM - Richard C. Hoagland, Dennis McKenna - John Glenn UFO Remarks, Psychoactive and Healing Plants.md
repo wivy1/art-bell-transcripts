@@ -413,7 +413,7 @@ It was something like 700, 800, 900 years, wasn't it?
 Right.
 
 [00:38:34] Art Bell:  
-All right. Well, no, I think the Bible is rather specific, and I think the Bible said that humans did live that long, have that kind of lifespan, and then the idiot bit into the apple, and you know here we are with seventy years, eighty years, whatever. First-time caller line, you're on the air.
+All right. Well, no, I think the Bible is rather specific, and I think the Bible said that humans did live that long, have that kind of lifespan, and then the idiot bit into the apple, and you know here we are with 70 years, 80 years, whatever. First-time caller line, you're on the air.
 
 [00:38:50] Caller 4:  
 Good morning, afternoon, and whatever, Mr. Bell.

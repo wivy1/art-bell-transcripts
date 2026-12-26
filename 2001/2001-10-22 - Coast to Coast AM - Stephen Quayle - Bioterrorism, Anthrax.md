@@ -71,7 +71,7 @@ Hi, Art. Good evening. Hello from KSFO 560 in San Francisco. That's a way to do 
 You bet.
 
 [00:18:51] Caller 2:  
-You know, in regards to the anthrax, I can't help but wonder if perhaps some things are being kept from us. For instance, I don't know how many people remember about a week or so ago a report of a seventeen-month-old baby supposedly having gotten anthrax.
+You know, in regards to the anthrax, I can't help but wonder if perhaps some things are being kept from us. For instance, I don't know how many people remember about a week or so ago a report of a 17-month-old baby supposedly having gotten anthrax.
 
 [00:19:09] Art Bell:  
 That is correct. At the studios of ABC, yes.

@@ -1685,7 +1685,7 @@ Okay, well then that wouldn't have been part of your job, I guess.
 Well, exactly right. That's what I'm saying. That's the difference. I followed orders, but those orders never came down intentionally ordering me to lie to somebody.
 
 [01:40:27] Richard Doty:  
-Well, no, I didn't. I didn't. I do feel the way you do now, Art. I do. I really do. Then I didn't. I mean, I didn't. I was twenty-eight, twenty-nine year old. I didn't think of it that way. I was. It was an order. It was an order, and it was an operation, and we were doing what we were told to do.
+Well, no, I didn't. I didn't. I do feel the way you do now, Art. I do. I really do. Then I didn't. I mean, I didn't. I was 28, 29 year old. I didn't think of it that way. I was. It was an order. It was an order, and it was an operation, and we were doing what we were told to do.
 
 [01:40:41] Art Bell:  
 Yeah, I'm not passing judgment on you. I'm just trying to understand all of what you did and how it might relate to what's going on today. I mean, the whole question of ufology. You did you see the ABC special the other night?

@@ -233,7 +233,7 @@ Was 30 years.
 30 years.
 
 [00:15:33] Richard C. Hoagland:  
-What happened across this weekend to cut it down to ten? You don't suppose that the ending of the De Palma film is telling us what Goldin and company are going to drop on American people, as a way to spur the Congress to appropriate the money to do a John Kennedy within the ten-year time frame, which of course from this year would be 2010.
+What happened across this weekend to cut it down to ten? You don't suppose that the ending of the De Palma film is telling us what Goldin and company are going to drop on American people, as a way to spur the Congress to appropriate the money to do a John Kennedy within the 10-year time frame, which of course from this year would be 2010.
 
 [00:15:54] Art Bell:  
 Okay, Richard, I saw the movie Sunday, and we've had my take is that it was not a very good movie. I disagree with you. However, there were spectacular messages in the movie. Not only that, but most of all, Cydonia. We'll talk about that. But there were other things that need to be discussed about this movie. Things that were all wrong. And so we'll get to those. And Mr. Giammarco coming up. We're going to check all this out. I'm Art Bell.

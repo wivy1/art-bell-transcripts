@@ -1598,7 +1598,7 @@ So you can't. And the name of the game is to step forward and go bug off, you kn
 You know. I have a question for you. You're in America now, where the Art Bell program thrives, and this kind of information flows. And The X-Files is a big hit, and all of this is going on, and we're having all of these sightings, and you know people are just sort of into all of this now because it's happening. But what about the more reserved British?
 
 [02:28:41] Stuart Wilde:  
-Now, it's not so open there because you know first of all the talk shows there are there's fewer shows and there's less of it. But then again the British have had this like thousand year history of believing in the fairy kingdoms the druids they believe in UFOs. We've had our own sort of Roswell type incidents there, and then there's this massive underground network in England in and around the Crop Circle. So the average person in England they're not as aware as the Americans, and then the other people that are aware are very aware.
+Now, it's not so open there because you know first of all the talk shows there are there's fewer shows and there's less of it. But then again the British have had this like 1,000 year history of believing in the fairy kingdoms the druids they believe in UFOs. We've had our own sort of Roswell type incidents there, and then there's this massive underground network in England in and around the Crop Circle. So the average person in England they're not as aware as the Americans, and then the other people that are aware are very aware.
 
 [02:29:11] Art Bell:  
 What do you think would happen if this program were aired in Britain?

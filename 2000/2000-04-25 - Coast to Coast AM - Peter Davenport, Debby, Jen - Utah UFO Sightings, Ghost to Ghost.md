@@ -1259,7 +1259,7 @@ It was, and it was something I'd never heard of. And when you looked at it from 
 Inside a mountain.
 
 [01:08:04] Caller 7 (Dean):  
-Inside a mountain, and well, the train trip alone was amazing. Just going through a you know twenty, it was like a twenty-minute trip to go actually inside of it, and then once you got out, you got off the train. There was a military hospital, what looked like kind of an airbase building, kind of like one of those old military buildings.
+Inside a mountain, and well, the train trip alone was amazing. Just going through a you know twenty, it was like a 20-minute trip to go actually inside of it, and then once you got out, you got off the train. There was a military hospital, what looked like kind of an airbase building, kind of like one of those old military buildings.
 
 [01:08:21] Art Bell:  
 Sure.

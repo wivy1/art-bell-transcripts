@@ -1415,7 +1415,7 @@ Exactly, and drive it for you know on average 25 miles. So the thing is, is we'v
 All right,
 
 [01:53:15] Matt Savinar:  
-We're a lot like a- if you gave a teenage boy, eighteen-year-old boy, guy, a million dollars, and then you know he'd probably blow himself up with it. He'd do all sorts of bad things.
+We're a lot like a- if you gave a teenage boy, 18-year-old boy, guy, a million dollars, and then you know he'd probably blow himself up with it. He'd do all sorts of bad things.
 
 [01:53:24] Art Bell:  
 Yeah.
