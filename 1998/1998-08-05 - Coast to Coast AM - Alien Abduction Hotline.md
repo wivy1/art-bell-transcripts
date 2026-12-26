@@ -844,7 +844,7 @@ Yeah, and the really odd thing is that I've read,
 I've heard the story.
 
 [01:10:30] Caller 7:  
-Yeah, I mean we can't beat the grays even if we tried. I mean, and I've heard that there are other types of aliens. Like there's the reptiles, the.
+Yeah, I mean we can't beat the grays even if we tried. I mean, and I've heard that there are other types of aliens. Like there's the reptiles, the-
 
 [01:10:41] Art Bell:  
 Yeah, I don't want anything to do with them.

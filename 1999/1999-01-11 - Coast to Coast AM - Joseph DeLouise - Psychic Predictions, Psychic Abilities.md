@@ -3001,7 +3001,7 @@ Yeah, it's not that. It's you know how you know when you know.
 How do you know?
 
 [02:52:05] Caller 20:  
-When you know, your inner self just knows when you know. Just like when you know you have a.
+When you know, your inner self just knows when you know. Just like when you know you have a-
 
 [02:52:09] Joseph DeLouise:  
 Oh, okay. That means you're wired to be able to see things that other people can't see.

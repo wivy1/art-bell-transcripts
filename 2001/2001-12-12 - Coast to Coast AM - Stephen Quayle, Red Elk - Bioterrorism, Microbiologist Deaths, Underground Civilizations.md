@@ -29,7 +29,7 @@ What did you say? 140 quarantine bases.
 Yes.
 
 [00:04:30] Art Bell:  
-Which means you collect people up and you put them what in some sort of a.
+Which means you collect people up and you put them what in some sort of a-
 
 [00:04:34] Stephen Quayle:  
 Well, they've got to basically segregate the people. Listen, Ebola is a level four biohazard, and when you're encountering that, you need basically full-scale pressurized suits. And we're seeing what I believe is a trial run in Afghanistan. Bin Laden is known to have acquired Ebola from some Kazakh arms traders.

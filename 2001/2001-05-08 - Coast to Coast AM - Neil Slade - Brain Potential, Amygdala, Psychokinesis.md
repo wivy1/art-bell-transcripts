@@ -2444,7 +2444,7 @@ Oh no, I agree with that completely.
 Okay, so so I was wondering too if Neil, if the if that clicking and turning off, if that would help with any know, abilities a person has, that has to have to do with the brain.
 
 [03:17:19] Neil Slade:  
-Well, there's a.
+Well, there's a-
 
 [03:17:22] Caller 17:  
 No, it's the same thing you just answered, kind of.

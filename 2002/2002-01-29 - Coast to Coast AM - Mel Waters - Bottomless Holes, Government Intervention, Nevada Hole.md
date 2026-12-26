@@ -2315,7 +2315,7 @@ Well, well, first of all, you know, my curiosity was is that I wanted to know it
 Okay.
 
 [01:50:13] Mel Waters:  
-So we basically waited for the ice to melt about halfway on the surface, and we would hoist up the.
+So we basically waited for the ice to melt about halfway on the surface, and we would hoist up the-
 
 [01:50:18] Art Bell:  
 I see. So your ice, you had test ice on the surface.

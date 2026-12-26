@@ -595,7 +595,7 @@ And the thing that's usually happened there is if you look in the past and see w
 The vast majority of the people of the world miss Jesus.
 
 [01:01:05] John Hogue:  
-The people of his own nation, Israel, were expecting because of certain popular interpretations of the Book of Daniel that they were living in the times when the Messiah would come. But what they were expecting was a warrior, kind of a Jewish Alexander the Great, who would come and kick Roman butt and get them back to being established as the.
+The people of his own nation, Israel, were expecting because of certain popular interpretations of the Book of Daniel that they were living in the times when the Messiah would come. But what they were expecting was a warrior, kind of a Jewish Alexander the Great, who would come and kick Roman butt and get them back to being established as the-
 
 [01:01:28] Art Bell:  
 Oh, Roman butt did get kicked. The Jews. Well, I mean, by the Savior.

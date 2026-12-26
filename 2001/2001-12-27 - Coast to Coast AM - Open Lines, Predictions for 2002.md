@@ -1894,7 +1894,7 @@ And caught in a security glitch on November 24th at the SeaTac Airport.
 You were.
 
 [02:06:35] Caller 29 (Sam):  
-Yeah, yeah. It was a.
+Yeah, yeah. It was a-
 
 [02:06:36] Art Bell:  
 You mean like they suspected you of something?

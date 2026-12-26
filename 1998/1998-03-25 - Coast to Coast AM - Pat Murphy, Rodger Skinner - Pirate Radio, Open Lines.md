@@ -1040,7 +1040,7 @@ Definitely that was it. Yeah. Yep. We used to get KOMA for a long time back ther
 Oklahoma City, of course, 1520.
 
 [00:49:31] Caller 8 (Ed):  
-But then all of a sudden, later years, it sort of faded out. I don't know if they decreased their.
+But then all of a sudden, later years, it sort of faded out. I don't know if they decreased their-
 
 [00:49:37] Art Bell:  
 Well, I can still get KOMA here just fine. As a matter of fact, KOMA has heard out into the Hawaiian Islands where it used to be. Now, what's happening is I just gave a little dissertation there on 50,000 watt clears. There are not exactly clears anymore. There are one A's which are pretty well protected, and there are let's see, are there actually any clears left? There really aren't, that I know of. But that's how it was done. I mean, there was virtually nobody else on the frequency, and so through the years they've licensed local things, and it messes things up. All right,

@@ -608,7 +608,7 @@ At the right pulse rate, yes, you can.
 Heart failure. Okay, if an autopsy was done on somebody who had been remotely killed with microwave heart failure, what would that autopsy likely show?
 
 [01:32:50] Nick Begich:  
-Well, if it was done well, it would show the symptoms of a heart attack that wouldn't be. You really couldn't determine a natural from a.
+Well, if it was done well, it would show the symptoms of a heart attack that wouldn't be. You really couldn't determine a natural from a-
 
 [01:32:58] Art Bell:  
 You mean we wouldn't know? We wouldn't say, "Wow, look at this! This guy really got hit by a microwave beam, huh?" You wouldn't say that.

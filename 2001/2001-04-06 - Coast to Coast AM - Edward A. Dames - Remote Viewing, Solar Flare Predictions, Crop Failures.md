@@ -950,7 +950,7 @@ Now wait a minute. That's not an email. That's. Is that a web address or what?
 That's. You can- you can find my email address there.
 
 [01:08:45] Art Bell:  
-Well, yeah, but that wouldn't be a.
+Well, yeah, but that wouldn't be a-
 
 [01:08:46] Edward A. Dames:  
 Okay. You want it? Here it is. `eddames@psispymaster.com`.

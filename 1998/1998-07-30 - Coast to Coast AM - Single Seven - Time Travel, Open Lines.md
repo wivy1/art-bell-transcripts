@@ -1117,7 +1117,7 @@ Okay.
 One is right now in our time the big scare right now that everybody's talking about, they're in movies and stuff are asteroids and comets, and I was just wondering if in your time if we run into any problems with them. And second, my second question.
 
 [00:55:49] Art Bell:  
-Well, hold on, one at a time. Pause. Asteroids and comets are a concern. We have a lot of Earth-crossing asteroids, just big old nasty rocks out there. Should they impact the Earth, would take away a great deal of life and cause a.
+Well, hold on, one at a time. Pause. Asteroids and comets are a concern. We have a lot of Earth-crossing asteroids, just big old nasty rocks out there. Should they impact the Earth, would take away a great deal of life and cause a-
 
 [00:56:05] Single Seven:  
 Oh yeah, from I'm going back to my science classes now. From that, what I remember, I mean, there is nothing that's impacted from the time I'm from, but what I remember is that Jupiter is pretty much what saves Earth and most of the inner planets because it's so big and it tends to be a magnet, and that's what keeps the rocks from hitting Earth.

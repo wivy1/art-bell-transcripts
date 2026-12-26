@@ -1354,7 +1354,7 @@ I will tell you this, caller. I don't necessarily agree with channeling because 
 Well, you just like lay yourself open to whatever comes along. If you say come on in, well, whatever. I get a real impression. I mean, I don't want to digress too far from what we're talking about, but or what you guys are talking about. But I found that that what I could tell, and I actually met a guy who is another Charlie there that who is really into that for some time until he got himself spiritually in trouble with it. By his own admission, he said he accepted a sin, which like got him in like really big trouble. But there are spirits, good, bad, and
 
 [01:20:17] Art Bell:  
-All right, caller. We don't have a lot of time, so you have a.
+All right, caller. We don't have a lot of time, so you have a-
 
 [01:20:19] Caller 1:  
 I don't want to digress too much, but there was you can't count on what's on the other end.

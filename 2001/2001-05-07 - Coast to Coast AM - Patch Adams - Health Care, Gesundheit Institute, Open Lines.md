@@ -3164,7 +3164,7 @@ Tell me about that, but you know what?
 What?
 
 [03:17:40] Caller 32:  
-I have a mutual friend of ours that invented something that I've been wanting to tell you about. His name is John T. Draper, and he invented a.
+I have a mutual friend of ours that invented something that I've been wanting to tell you about. His name is John T. Draper, and he invented a-
 
 [03:17:49] Art Bell:  
 Oh, I know John.
@@ -3380,7 +3380,7 @@ No. The bird. My mother went back in the house because it was raining, and I sto
 Yes.
 
 [03:24:48] Caller 34:  
-And I reached up to it, and I it wouldn't touch me. But I kept praying and asking the bird to show me something. So I sat down in a lawn chair that we had in this little garden, and the bird kept pacing the.
+And I reached up to it, and I it wouldn't touch me. But I kept praying and asking the bird to show me something. So I sat down in a lawn chair that we had in this little garden, and the bird kept pacing the-
 
 [03:25:04] Art Bell:  
 All right, we only got about 10 seconds.

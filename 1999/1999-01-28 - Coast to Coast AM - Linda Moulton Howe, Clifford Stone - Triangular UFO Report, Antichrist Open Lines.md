@@ -2506,7 +2506,7 @@ No, I didn't say that.
 Tell me where.
 
 [02:05:59] Caller 19:  
-Hypothetically, if I was given that opportunity to become one, I mean, I don't. I'm not a religious person. I guess. I guess it was just my little way of voicing my.
+Hypothetically, if I was given that opportunity to become one, I mean, I don't. I'm not a religious person. I guess. I guess it was just my little way of voicing my-
 
 [02:06:14] Art Bell:  
 Yeah, let me ask you again. I mean, what would you do?

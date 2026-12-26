@@ -2548,7 +2548,7 @@ But there's one that talks about making graven images of things.
 Yeah,
 
 [01:36:07] Caller 21:  
-And that would be even things that are under the earth. And then there's a.
+And that would be even things that are under the earth. And then there's a-
 
 [01:36:11] Art Bell:  
 Well, what are you driving at, though?

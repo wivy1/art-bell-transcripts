@@ -1451,7 +1451,7 @@ And they cool your body down, and in that process, the heart you reach a certain
 Just of its own.
 
 [01:09:08] Pamela Reynolds:  
-Yes, and then the blood is drained, and they get to a point where they can safely go in, use the brain saw, and go in and open the.
+Yes, and then the blood is drained, and they get to a point where they can safely go in, use the brain saw, and go in and open the-
 
 [01:09:18] Art Bell:  
 Well, here's a strange question for you: How can they drain your blood without your heart pumping it?

@@ -1177,7 +1177,7 @@ Yeah, Art Bell. That's me. Yeah, I'm the archaeologist who slipped into Area 51 
 You're the archaeologist who?
 
 [00:50:24] Caller 9:  
-Yes. I mean, maybe I don't quite meet the criteria. I'm not a.
+Yes. I mean, maybe I don't quite meet the criteria. I'm not a-
 
 [00:50:29] Art Bell:  
 Oh yes, you do. If you slipped into Area 51, you definitely meet the criteria.

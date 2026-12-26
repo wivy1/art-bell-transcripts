@@ -1723,7 +1723,7 @@ That's it. It's the true message of the true Antichrist.
 Because you know what that wouldn't be all that bad. You know, so you probably think you're putting the fear of something or another into us. No, no. I personally, I don't, I don't think it would be that bad. Sleep is a nice thing. When you're asleep, it's kind of nice. Yeah. Really? Sure. So you know, if it's the big blackness, then well, then so be it. You know, came from, went back to.
 
 [01:27:45] Caller 13:  
-And I have something else about the bloodline of the.
+And I have something else about the bloodline of the-
 
 [01:27:47] Art Bell:  
 Oh, you're going to shake me up with that, didn't you? All right. So, what about the bloodline?

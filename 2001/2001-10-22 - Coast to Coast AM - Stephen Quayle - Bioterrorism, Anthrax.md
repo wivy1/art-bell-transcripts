@@ -584,7 +584,7 @@ Atta. You know, the point is that is they're going to local pharmacies to see if
 Well, I thought they were inoculating the military
 
 [01:00:40] Stephen Quayle:  
-That they were several years ago, but guess what? They had a little bit of hanky-panky. They were given in excess of $100 million and still can't produce one vial of anthrax vaccine, and so now we've got a real problem because they're the.
+That they were several years ago, but guess what? They had a little bit of hanky-panky. They were given in excess of $100 million and still can't produce one vial of anthrax vaccine, and so now we've got a real problem because they're the-
 
 [01:00:54] Art Bell:  
 Well, then, what shots were they giving to our military?

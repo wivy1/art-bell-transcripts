@@ -5530,7 +5530,7 @@ Okay. Well, I'll leave ignorant in that case. One last thing I wanted to mention
 Oh.
 
 [03:29:56] Caller 102:  
-Yeah. Well, so they got a.
+Yeah. Well, so they got a-
 
 [03:30:00] Art Bell:  
 I don't know who Slashdot is.

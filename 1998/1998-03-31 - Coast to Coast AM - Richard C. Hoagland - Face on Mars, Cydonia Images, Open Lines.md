@@ -713,7 +713,7 @@ You know. Yeah, that's right. Purposely scientifically suppressed any evidence o
 In charge.
 
 [01:16:57] Art Bell:  
-Directed by Roddy McDowall. Yeah, he was in charge of suppressing the.
+Directed by Roddy McDowall. Yeah, he was in charge of suppressing the-
 
 [01:17:03] Richard C. Hoagland:  
 No, that was McDowall's boss.

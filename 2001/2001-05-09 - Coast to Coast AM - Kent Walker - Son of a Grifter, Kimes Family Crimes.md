@@ -1481,7 +1481,7 @@ A hose. The hose was by the front door. She picked up the end of the hose and be
 You said your mom looked like Elizabeth Taylor, huh?
 
 [01:45:27] Kent Walker:  
-I'll tell you how much. And it was the late '70s, and Mom and I were sitting in a.
+I'll tell you how much. And it was the late '70s, and Mom and I were sitting in a-
 
 [01:45:33] Art Bell:  
 Well, I'll tell you what. We're at the bottom of the hour. Let's pick up on this when we return. Looked like Elizabeth Taylor. This is some story, isn't it? Son of a Grifter is the book, and we'll talk about how you can get it. Coming to bookstores nationwide, of course.

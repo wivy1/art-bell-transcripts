@@ -496,7 +496,7 @@ I see. Okay. Just real quick, then, since we got that one out of the way, I saw 
 Oh, no kidding!
 
 [00:38:21] Caller 11:  
-Yes, it was. It was the first time that I'd actually seen the movie, and I was wondering if you had any comments actually about the movie or the.
+Yes, it was. It was the first time that I'd actually seen the movie, and I was wondering if you had any comments actually about the movie or the-
 
 [00:38:29] Art Bell:  
 Oh, I have comments about the reality, sir. I interviewed Travis Walton.

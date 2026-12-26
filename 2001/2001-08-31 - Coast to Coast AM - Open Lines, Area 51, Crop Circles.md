@@ -1486,7 +1486,7 @@ But I'm not going to be like you know gullible about all this stuff because thro
 Well, now, what kind of insect did it look like? If you had to, what would be the closest?
 
 [01:19:51] Caller 21 (Rose):  
-Well, they call it an insect, but it's actually the tall gray, about five foot six, you know, with a very large eyes and a.
+Well, they call it an insect, but it's actually the tall gray, about five foot six, you know, with a very large eyes and a-
 
 [01:20:02] Art Bell:  
 All right, and because of time constraints, I'm going to have to rush you through this. But what did they do to you? I mean, what was the purpose of your abduction?
@@ -2242,7 +2242,7 @@ I have never seen that there.
 You can't confirm that.
 
 [01:48:25] Caller 31 (John):  
-No. I will also say that the.
+No. I will also say that the-
 
 [01:48:29] Art Bell:  
 Well, what kind of work were you doing?

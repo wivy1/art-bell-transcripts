@@ -1708,7 +1708,7 @@ And not if they're not there.
 Well, theoretically, something that you can't see isn't there, but if it's there in the ultraviolet, it's there. You just can't see it.
 
 [02:21:38] James Oberg:  
-Well, they're not observing the ice in the ultraviolet; they're observing a water cloud. That's the.
+Well, they're not observing the ice in the ultraviolet; they're observing a water cloud. That's the-
 
 [02:21:43] David B. Sereda:  
 Well, he doesn't. He deducts water based on atomic scattering of oxygen. He doesn't know for certain. He's hypothetically saying that are water and water clouds. I have all of his data right down to the kilorayleighs, the measurements on the light, everything. I've read all of it, and he doesn't. He's not 100% arrogant in saying these are definitely water. He just believes they probably-

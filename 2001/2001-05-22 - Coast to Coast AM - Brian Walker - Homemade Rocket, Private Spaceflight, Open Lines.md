@@ -683,7 +683,7 @@ Okay. There's these four eight-inch diameter barrels. They're 20 feet long, the 
 So like a straw with one end off, you blow it,
 
 [00:58:30] Brian Walker:  
-And exactly the same thing. Except I've got four of these around the fuel tank, so it's you know it's going to have the proper. Oh, what's where I'm thinking of? It's going to you know it's going to launch the thing evenly, and what happens at about 50 pounds per square inch of air pressure, which is relatively a small amount of air. It's not high pressure, but there's 200 square inches of surface area in those four tubes, so that right there gives a 10,000-pound kick in the pants, which makes it a lot easier for the rocket motor to over, you know, to add to the.
+And exactly the same thing. Except I've got four of these around the fuel tank, so it's you know it's going to have the proper. Oh, what's where I'm thinking of? It's going to you know it's going to launch the thing evenly, and what happens at about 50 pounds per square inch of air pressure, which is relatively a small amount of air. It's not high pressure, but there's 200 square inches of surface area in those four tubes, so that right there gives a 10,000-pound kick in the pants, which makes it a lot easier for the rocket motor to over, you know, to add to the-
 
 [00:59:07] Art Bell:  
 How big is your rocket? How tall is your rocket going to be?
@@ -995,7 +995,7 @@ Yeah, well, for the form. You got to remember, I build everything in a solid for
 But will bondo actually hold up? I mean, bondos were put on car holes, right?
 
 [01:17:54] Brian Walker:  
-Right. But remember now, the bondo is only part of the.
+Right. But remember now, the bondo is only part of the-
 
 [01:17:58] Art Bell:  
 No, I understand. But I mean, it is the bondo we're talking about.
@@ -1307,7 +1307,7 @@ Well, I say that not. I said that's a little bit tongue in cheek. In other words
 Going to lose it.
 
 [01:33:07] Brian Walker:  
-Yeah, exactly. I, you know, I don't mean that quite in the.
+Yeah, exactly. I, you know, I don't mean that quite in the-
 
 [01:33:11] Art Bell:  
 Okay, I've got you. So then, what have we here?
@@ -2633,7 +2633,7 @@ Mach two on free fall.
 Oh sure, because when I begin to drop, there is effectively no air, and I just begin to accelerate at you know 32 feet per second per second until the air begins to cause a problem. So, but that's good because you don't want to linger. You want to get down.
 
 [02:36:50] Art Bell:  
-Now you're not coming back fast enough to have the reentry heat problems that require the shields on the.
+Now you're not coming back fast enough to have the reentry heat problems that require the shields on the-
 
 [02:36:59] Brian Walker:  
 No, no. See, the space shuttle and most craft returning from space, they've been traveling at 17,500 miles an hour.

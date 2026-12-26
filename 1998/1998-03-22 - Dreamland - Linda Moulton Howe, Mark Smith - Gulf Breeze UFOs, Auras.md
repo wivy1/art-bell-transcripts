@@ -449,7 +449,7 @@ And I knew that she would be dead within the day. And I had just come back from 
 All right. So you were able to actually observe that in transition. And then, so the answer would be, with respect to a dead body, there would be no aura.
 
 [00:37:12] Mark Smith:  
-Well, everything, even inanimate objects, has an energy field around them. It's that the human energy field is so vibrant and so complex and so multifaceted. I think due to this indwelling spirit that when it leaves, when the spirit departs. What you have is the same level of aura that you get off of your kitchen table. In other words, you know it's for all intents and purposes an inanimate. You know it's a it's just a.
+Well, everything, even inanimate objects, has an energy field around them. It's that the human energy field is so vibrant and so complex and so multifaceted. I think due to this indwelling spirit that when it leaves, when the spirit departs. What you have is the same level of aura that you get off of your kitchen table. In other words, you know it's for all intents and purposes an inanimate. You know it's a it's just a-
 
 [00:37:44] Art Bell:  
 But there is no question about the fact that there is a change.

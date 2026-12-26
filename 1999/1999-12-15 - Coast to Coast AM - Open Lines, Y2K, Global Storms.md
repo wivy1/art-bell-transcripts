@@ -1422,7 +1422,7 @@ Well, you're not supposed to, but if you say hi, there's not much I can do about
 Okay, I wanted to say hi to Willie and Bobby and Gator and all the gang.
 
 [01:52:13] Art Bell:  
-So it wasn't just like one person; it was a.
+So it wasn't just like one person; it was a-
 
 [01:52:15] Caller 17 (Lynn):  
 Well, Willie Nelson and his gang.

@@ -410,7 +410,7 @@ An ice cube in Hell.
 That's how much chance and this is nothing, as you put it, it's nothing short of a miracle. It means something for all of us. I mean it means something literally for the spiritual side of every single one of us in America. We have made a choice and we have made a good choice, for a change.
 
 [00:32:31] Richard C. Hoagland:  
-The critical part to me is this was not a top-down decision. This was not a.
+The critical part to me is this was not a top-down decision. This was not a-
 
 [00:32:37] Art Bell:  
 No, it was a bottom-up decision.

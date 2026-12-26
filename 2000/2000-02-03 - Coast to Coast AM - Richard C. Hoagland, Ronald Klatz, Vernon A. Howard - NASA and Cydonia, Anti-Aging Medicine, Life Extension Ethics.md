@@ -1771,7 +1771,7 @@ Well, something may get you, but I think Dr. Klatz would say whether it will be 
 as middle age.
 
 [02:30:56] Vernon A. Howard:  
-As as middle age, and there are definite rewards so long as we stay youthful, for and healthy and focus through the successive phases of life. But I think the expectation that we would spend the entire interval of a greatly expanded lifespan in a state of perpetual youth is perhaps a bit Pollyannish. But then I don't want to overstep the.
+As as middle age, and there are definite rewards so long as we stay youthful, for and healthy and focus through the successive phases of life. But I think the expectation that we would spend the entire interval of a greatly expanded lifespan in a state of perpetual youth is perhaps a bit Pollyannish. But then I don't want to overstep the-
 
 [02:31:27] Art Bell:  
 No, no, no, no, no. That's a very, very good point. Dr. Klatz, isn't it likely that in the initial phases of life extension, there will be an elongation of those latter years, where perhaps life is not as idyllic as you might imagine?

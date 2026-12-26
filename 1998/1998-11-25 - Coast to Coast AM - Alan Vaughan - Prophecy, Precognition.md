@@ -643,7 +643,7 @@ Really?
 And we just had a subway strike there in New York, and she asked me, "Well, what's the next thing that's going to hit New York?" And the message that came on the board was a blizzard, and then it gave the exact dates for the beginning and end of the blizzard, which came a few months later, and was the worst blizzard in 80 years.
 
 [00:51:26] Art Bell:  
-At this point, you were not recording your.
+At this point, you were not recording your-
 
 [00:51:28] Alan Vaughan:  
 No, no, I was just astonished. I thought, "How on earth is that possible?" And then I began to research the topic and was introduced to Eileen Garrett, who was a medium and the founder of the Parapsychology Foundation in New York. She invited me to use her library, and I did. And then one day she invited me to lunch and said, "Well, how are you doing?" And I said, "Well, I've run out of books. I've got to find people now who can do this." And so she gave me a grant to go to Europe to consult with mediums, particularly to see if they could predict the future. And also, I studied in Germany about prophetic dreams.
@@ -2260,7 +2260,7 @@ All right. Good luck to you.
 It's a pity you can't start a service for hurricane control or something, but that might be a little hard to handle.
 
 [02:52:08] Art Bell:  
-Do you encourage people to experiment? You early in the interview mentioned Ouija board, and I had a.
+Do you encourage people to experiment? You early in the interview mentioned Ouija board, and I had a-
 
 [02:52:16] Alan Vaughan:  
 Oh well, I burned that Ouija board. I do not urge. I urge people not to touch them. It can be really dangerous.

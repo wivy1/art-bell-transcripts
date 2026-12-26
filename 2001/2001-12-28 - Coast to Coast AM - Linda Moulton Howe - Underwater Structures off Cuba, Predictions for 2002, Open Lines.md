@@ -1681,7 +1681,7 @@ Yes, I'm on the northern part, which we got it continuously for about all three 
 It's really true that there are parts of Buffalo under 7 feet of snow.
 
 [01:47:02] Caller 17 (Carol):  
-Right. Yes, because it's been cumulative, but that's mostly in like South Buffalo and down around the southern suburbs, West Seneca, Lackawanna, where there's a.
+Right. Yes, because it's been cumulative, but that's mostly in like South Buffalo and down around the southern suburbs, West Seneca, Lackawanna, where there's a-
 
 [01:47:10] Art Bell:  
 What in the world are people doing?
@@ -2923,7 +2923,7 @@ I can understand.
 You've got to remember the predictions that you. And so, what about your prediction?
 
 [02:32:03] Caller 34 (Dean):  
-Well, yes, sir. Why? So this is. I have two predictions for the.
+Well, yes, sir. Why? So this is. I have two predictions for the-
 
 [02:32:06] Art Bell:  
 No, you're not allowed. You're not allowed to make two.

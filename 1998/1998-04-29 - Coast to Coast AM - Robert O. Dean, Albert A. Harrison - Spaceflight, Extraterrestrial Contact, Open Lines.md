@@ -44,7 +44,7 @@ Yeah, it was kind of interesting.
 On what program?
 
 [00:13:13] Caller 1 (Ken):  
-It was Fox Channel 30. I don't know their.
+It was Fox Channel 30. I don't know their-
 
 [00:13:17] Art Bell:  
 I mean, was it a news program or a?

@@ -2321,7 +2321,7 @@ Well, right now, it's in the news. I mean, they was-I heard a.
 Actually, it was on TV last night.
 
 [03:00:35] Caller 21 (Bill):  
-Yeah, they was talking about the a group getting ready to file suit against the.
+Yeah, they was talking about the a group getting ready to file suit against the-
 
 [03:00:41] Art Bell:  
 Well, that's the man I had on the first hour, sir. We got to run. We're at the top of the hour, bottom of the hour, actually.

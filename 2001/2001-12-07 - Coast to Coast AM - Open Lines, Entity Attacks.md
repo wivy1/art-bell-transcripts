@@ -3031,7 +3031,7 @@ Yes, because that's been happening to me for about 18 years.
 18 years.
 
 [02:28:22] Caller 28 (Anne):  
-Yes, and it started happening when I got born again. And I should mention that I'm from a.
+Yes, and it started happening when I got born again. And I should mention that I'm from a-
 
 [02:28:29] Art Bell:  
 You mean when you became a born again Christian?

@@ -639,7 +639,7 @@ It was embarrassing. They were so inept that my kids outspied the CIA.
 Now that was a CIA report, right? That's a CIA report. You actually got it in your hands.
 
 [01:11:37] Jack Anderson:  
-Oh yeah. Oh yeah. In my hand, I couldn't hold them all. I had about a.
+Oh yeah. Oh yeah. In my hand, I couldn't hold them all. I had about a-
 
 [01:11:43] Art Bell:  
 But you just pointed out yourself, Jack. It's not legal.

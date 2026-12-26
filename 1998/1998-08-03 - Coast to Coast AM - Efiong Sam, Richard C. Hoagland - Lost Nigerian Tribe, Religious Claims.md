@@ -1145,7 +1145,7 @@ Yes.
 Normally, to be honest with you, I even I would have blown this off, but there was something about this man's demeanor. His very, very, very serious demeanor.
 
 [01:37:46] Richard C. Hoagland:  
-Well, now keep in mind that Nigeria, according to the expertise that I've been drawing upon, is the heart and soul of more con games on the Western world than any other place in our.
+Well, now keep in mind that Nigeria, according to the expertise that I've been drawing upon, is the heart and soul of more con games on the Western world than any other place in our-
 
 [01:37:56] Art Bell:  
 No question about it. There are faxes that come from Nigeria. They try to con all kinds of things in Nigeria,
@@ -1934,7 +1934,7 @@ Spear of Destiny?
 No, no.
 
 [02:23:55] Caller 14 (Alex):  
-Okay, these were supposed weapons that a soldier named by the name of Longinus pierced Christ with. They're being held now in Germany, someplace. There's actually a.
+Okay, these were supposed weapons that a soldier named by the name of Longinus pierced Christ with. They're being held now in Germany, someplace. There's actually a-
 
 [02:24:06] Art Bell:  
 Did you have your radio on?

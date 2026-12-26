@@ -71,7 +71,7 @@ Yes.
 This ad about asking if you pay $9 million for a piece of a UFO drive mechanism. Okay. Where did you get what you think is maybe a piece of a UFO drive mechanism? That'd be my first question.
 
 [00:08:37] James Hughes:  
-Okay. 44 years ago, a friend of mine was down at a New Jersey dump on his motorcycle, and he saw a cigar-shaped UFO come in and hover over the dump. Then a door opened in the side, and he could hear a banging as if on radiator pipes. Then the.
+Okay. 44 years ago, a friend of mine was down at a New Jersey dump on his motorcycle, and he saw a cigar-shaped UFO come in and hover over the dump. Then a door opened in the side, and he could hear a banging as if on radiator pipes. Then the-
 
 [00:09:00] Art Bell:  
 You mean like the UFO then was making a deposit at the dump, sort of.
@@ -802,7 +802,7 @@ I answer personally.
 Personally. All right. Area code 321-504-3089. Now, suppose somebody calls you and says, "Look, I might have the money or part of the money for you, at least some millions, if you're willing to allow me to do this test or that test on it, you know, before I buy."
 
 [00:37:45] James Hughes:  
-Well, what we want to do is having a good relation with this potential buyer. I will go, or maybe Paul will go, and we will kind of safeguard the.
+Well, what we want to do is having a good relation with this potential buyer. I will go, or maybe Paul will go, and we will kind of safeguard the-
 
 [00:38:01] Art Bell:  
 But you're willing. You are willing, though, even though.

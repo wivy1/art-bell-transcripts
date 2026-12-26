@@ -579,7 +579,7 @@ You haven't.
 I don't think so.
 
 [00:53:41] Art Bell:  
-You really need to see it, Nick. Shows what appears to be a plasma. Actually, it's the STS 50 shuttle mission, and the ground controller had control of a camera on the outside of the.
+You really need to see it, Nick. Shows what appears to be a plasma. Actually, it's the STS 50 shuttle mission, and the ground controller had control of a camera on the outside of the-
 
 [00:53:54] Nicholas J. Begich:  
 Okay, I know which what you're talking about.

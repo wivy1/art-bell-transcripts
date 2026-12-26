@@ -1334,7 +1334,7 @@ Could I inject something here?
 You may.
 
 [01:34:08] Phillip H. Krapf:  
-This is regarding the book. I didn't even read the book after I got it because I read it so many times on proof and everything else. And I was reading it recently, and I discovered an error in there that I'm going to catch on that I'm going to fix on the next printing, in which I caught a minor error that I was talking about the radius of the universe at 15 billion light years, and I think pretty. The I refer to it as the diameter, and the diameter is actually I think twice that, which is about 30 billion light years. And we're going to correct that on the.
+This is regarding the book. I didn't even read the book after I got it because I read it so many times on proof and everything else. And I was reading it recently, and I discovered an error in there that I'm going to catch on that I'm going to fix on the next printing, in which I caught a minor error that I was talking about the radius of the universe at 15 billion light years, and I think pretty. The I refer to it as the diameter, and the diameter is actually I think twice that, which is about 30 billion light years. And we're going to correct that on the-
 
 [01:34:42] Art Bell:  
 Do you believe the universe, in effect, is a circular thing that you would eventually double back?

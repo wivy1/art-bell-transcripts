@@ -476,7 +476,7 @@ Yeah.
 You can actually concentrate on some clouds in your sky and cause them to do what you wish. Now, maybe it's crazy. Maybe it's not. I don't know.
 
 [00:43:43] Caller 7 (Santos):  
-That that's all based on like the.
+That that's all based on like the-
 
 [00:43:45] Art Bell:  
 But if one person could do that, what do you think would happen if millions of people concentrated on changing the weather?

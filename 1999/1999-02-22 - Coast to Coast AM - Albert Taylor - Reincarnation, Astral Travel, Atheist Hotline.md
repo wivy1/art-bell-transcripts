@@ -2080,7 +2080,7 @@ Right.
 But you know, but I don't think we are as separate as we think we are from things that aren't human.
 
 [01:50:18] Caller 7 (John):  
-Right, they've got to be there though, I'm sure, because they have a personality. They might not be able to reason or talk, but you can tell that there's something in there, you know, especially when they give you those certain kinds of looks, like my cat does. It makes me think like there's a.
+Right, they've got to be there though, I'm sure, because they have a personality. They might not be able to reason or talk, but you can tell that there's something in there, you know, especially when they give you those certain kinds of looks, like my cat does. It makes me think like there's a-
 
 [01:50:32] Art Bell:  
 Yeah, either that or we are attaching emotions and reactions to these animals that we should not be doing, and it's a human thing to do.

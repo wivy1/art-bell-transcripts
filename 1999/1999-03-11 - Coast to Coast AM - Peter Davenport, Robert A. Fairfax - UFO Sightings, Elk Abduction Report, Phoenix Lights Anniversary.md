@@ -2019,7 +2019,7 @@ There's some things that I'd like to let our audiences know.
 Spit them out.
 
 [02:16:47] Caller 10 (Tim):  
-Okay. For one thing, the reason that we have physical life is to grow our spirits, and it's interesting that there's not one person on the planet that's going to take one cent with them when they die, and it just blows my mind that people are so focused on that inwardness when there's the other end of the spectrum of the outwardness. Considering you look in the Egyptian pyramids of the drawings are showing the thousands of people with stars above their head; those are people that emit their energies. You know, they're focusing their lives in the.
+Okay. For one thing, the reason that we have physical life is to grow our spirits, and it's interesting that there's not one person on the planet that's going to take one cent with them when they die, and it just blows my mind that people are so focused on that inwardness when there's the other end of the spectrum of the outwardness. Considering you look in the Egyptian pyramids of the drawings are showing the thousands of people with stars above their head; those are people that emit their energies. You know, they're focusing their lives in the-
 
 [02:17:22] Art Bell:  
 Well, you know what? I'm fed up with the whole thing, and I think that we should work on being able to take some of it with us when we go.
@@ -3176,7 +3176,7 @@ Oh, now what was that in the background that I just heard?
 When now?
 
 [03:08:07] Art Bell:  
-Yeah, that was like your wife or your.
+Yeah, that was like your wife or your-
 
 [03:08:09] Caller 24 (Greg):  
 Oh, that's my wife. Yeah.

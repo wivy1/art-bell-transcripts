@@ -1025,7 +1025,7 @@ Ah, hi. This is Stephen from Los Angeles. I did an interview with Bob Larson a f
 You mean the so-called abductees by UFOs?
 
 [01:30:00] Caller 6 (Stephen):  
-I don't like to call myself an abductee. I like to call myself experienced something along those lines because it's never been a.
+I don't like to call myself an abductee. I like to call myself experienced something along those lines because it's never been a-
 
 [01:30:07] Art Bell:  
 Yeah, but a rose by any other name was probably still taken up and probed. So

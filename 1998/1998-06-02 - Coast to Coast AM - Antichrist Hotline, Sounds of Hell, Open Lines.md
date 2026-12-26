@@ -5065,7 +5065,7 @@ I know who the Antichrist is in the form of a female. In this case, it's a group
 The Spice Girls.
 
 [03:19:54] Caller 54:  
-Yes. If you look at their.
+Yes. If you look at their-
 
 [03:19:57] Art Bell:  
 Well, the Spice Girls are no longer whole.

@@ -3465,7 +3465,7 @@ No,
 I have been back to Amarillo, and it's really odd. The red and white towers are still there, but the base is gone. Oh boy, it's really eerie. I appreciate the call, sir. Thank you. Wildcard line, you're on the air. Hi.
 
 [03:15:24] Caller 26:  
-Let me turn on my radio. Hi, I'd like to get your opinion on The Quickening. Do you think that this economic volatility that we're seeing is part of the whole thing? You know, I just got off the.
+Let me turn on my radio. Hi, I'd like to get your opinion on The Quickening. Do you think that this economic volatility that we're seeing is part of the whole thing? You know, I just got off the-
 
 [03:15:36] Art Bell:  
 Yes, I do.
@@ -3717,7 +3717,7 @@ Okay?
 Why in the hell after I took a flu shot did I get the flu?
 
 [03:24:27] Caller 30:  
-Well, because that's what a vaccine is. A vaccine is a minuscule dose of the.
+Well, because that's what a vaccine is. A vaccine is a minuscule dose of the-
 
 [03:24:33] Art Bell:  
 I know, but no. See, it said I read the literature when I got the shot. It said you will not get the flu from this because all of the flu virus that you're getting in this shot is dead. It cannot give you the flu. It guaranteed me in a little paper there.

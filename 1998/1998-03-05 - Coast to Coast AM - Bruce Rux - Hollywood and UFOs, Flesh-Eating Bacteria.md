@@ -2583,7 +2583,7 @@ Which is exactly what that Parallax Corporation was supposed to represent. They 
 All right, and to the caller, I'm sorry. I don't allow people to give out World Wide Web addresses because I, too many times, have sent gazillions of people to porn sites by mistake by letting somebody give out an address that did not turn out to be what it was supposed to be. So until I confirm them, I don't do that. East of the Rockies, you're on the air with Bruce Rux. Hi.
 
 [02:16:52] Caller 22:  
-Hello. Hi. I just had one question. During one of the breaks, I heard my local station do an ABC report on the Democrats and Republicans presently going through a pre-adolescent debate on, you know, did not, did too, did not, did too with the.
+Hello. Hi. I just had one question. During one of the breaks, I heard my local station do an ABC report on the Democrats and Republicans presently going through a pre-adolescent debate on, you know, did not, did too, did not, did too with the-
 
 [02:17:11] Art Bell:  
 Well, that's all it is.

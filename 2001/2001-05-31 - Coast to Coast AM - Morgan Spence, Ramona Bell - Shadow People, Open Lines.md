@@ -1994,7 +1994,7 @@ Yeah, it does occur, and the other fact that I want to bring out: we're talking 
 A sort of a religious person might refer to that that center area as a kind of purgatory, huh?
 
 [02:49:48] Caller 12 (Don):  
-No, it's not a purgatory. It's a.
+No, it's not a purgatory. It's a-
 
 [02:49:51] Art Bell:  
 No, I said a religious person might refer to it in that manner.

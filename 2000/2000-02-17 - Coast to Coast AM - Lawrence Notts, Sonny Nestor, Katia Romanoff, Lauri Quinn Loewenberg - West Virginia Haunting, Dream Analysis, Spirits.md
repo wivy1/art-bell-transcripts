@@ -3266,7 +3266,7 @@ Yeah, that thing must have just jumped. You know, you do you remember when the y
 It almost stopped cold, actually.
 
 [03:17:08] Caller 11:  
-I remember seeing that; that was phenomenal. You had a caller the very next day at the top of the hour, unfortunately, and he was saying that that if that did in fact occur, because he never saw the article, he was saying that all those particles that are normally supposed to be flowing out of the sun, if they got trapped in the you know in the sun due to some gravitational anomaly, that that those particles would be cooking and cooking until some major event would release it, and then he was right at the top of the hour. He was going to go into the.
+I remember seeing that; that was phenomenal. You had a caller the very next day at the top of the hour, unfortunately, and he was saying that that if that did in fact occur, because he never saw the article, he was saying that all those particles that are normally supposed to be flowing out of the sun, if they got trapped in the you know in the sun due to some gravitational anomaly, that that those particles would be cooking and cooking until some major event would release it, and then he was right at the top of the hour. He was going to go into the-
 
 [03:17:38] Art Bell:  
 Yeah, we're really off in conjecture territory. You know, the scientists really don't understand all of this. And

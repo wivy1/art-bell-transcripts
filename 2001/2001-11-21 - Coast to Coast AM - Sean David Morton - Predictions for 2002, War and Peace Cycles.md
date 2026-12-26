@@ -53,7 +53,7 @@ Another thing we're doing is we're, you may have noticed, there's a lot of stati
 Hey, I can handle that. I sure appreciate you turning on here.
 
 [00:16:03] Art Bell:  
-Okay, I presume it's good and clear there near the.
+Okay, I presume it's good and clear there near the-
 
 [00:16:05] Caller 1 (Bill):  
 Absolutely, yeah. Matter of fact, my dial's saying 95.0. See, my catch a little better than the one on it, so for some reason.

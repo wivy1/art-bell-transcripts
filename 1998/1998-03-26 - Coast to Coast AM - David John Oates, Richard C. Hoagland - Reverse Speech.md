@@ -1264,7 +1264,7 @@ Yes.
 In the Egyptian hieroglyphs, and this has been known since Champollion, you know, deciphered them, there is a throne symbol. The throne symbol stands for the goddess Isis, and all Egyptologists to this day can't understand why this powerful goddess, one of the central figures of the whole Egyptian pantheon is replicated or depicted as a throne, as a seat, as a chair. All right. Now I think this gets very close to David and his interpretation because the throne of goddesshood is the throne of power, of might, of dispensation of all favors, that kind of thing.
 
 [01:23:38] David John Oates:  
-There is far more behind this Mars mission than merely a scientific expedition. All the reversals that I have analyzed on this describe an undercurrent of a spiritual quest, a coming back home, so to speak. And let me play a.
+There is far more behind this Mars mission than merely a scientific expedition. All the reversals that I have analyzed on this describe an undercurrent of a spiritual quest, a coming back home, so to speak. And let me play a-
 
 [01:23:55] Art Bell:  
 Wait a minute, David. So she then or her is a goddess? Is that correct, Richard?

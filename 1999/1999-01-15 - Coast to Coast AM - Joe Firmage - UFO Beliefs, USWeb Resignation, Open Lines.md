@@ -855,7 +855,7 @@ Sure.
 In building up to be able to say those types of things, as you pursue a study of physics and particularly study the nature of gravity, you figure out pretty quickly that physicists really don't understand gravity all that well. What Einstein did was come up with an equation and some arithmetic and a theoretical vision of how the numbers transformed themselves into geometry to explain how the cosmos works. And he did it with remarkable vision and his theory has held up to this day, very well. However, what it didn't really explain is how it works. It explained what we observe, but not how it comes together.
 
 [01:35:29] Art Bell:  
-Gravity appears to be a function of mass, but we don't really know the.
+Gravity appears to be a function of mass, but we don't really know the-
 
 [01:35:33] Joe Firmage:  
 What is mass?

@@ -912,7 +912,7 @@ Brave man, you are.
 It scared the hell out of me. I mean, I have never in my. We were the seats in Aeroflot aircraft, for example. My wife was laughing about something, and she pounded the seat in front of her, and the person in front of her collapsed because the seat just went forward. You know, they go either way; they just flop back and forth. And when you went into the bathroom on the aircraft, it was all it was sticky. You know, your shoes were sticking to the floor, and the way the pilot flew the. Oh yeah, and then I got off the aircraft, and I looked at the tires, and they had holes in them. I could see the tread inside. I took pictures of it, as a matter of fact, put it above on my website, I have never taken a scarier flight in my life.
 
 [01:12:05] Paul Stonehill:  
-I imagine, you know, it's very easy to buy off the aircraft inspector. Everybody takes bribes in Russia, so you were a brave man to take an.
+I imagine, you know, it's very easy to buy off the aircraft inspector. Everybody takes bribes in Russia, so you were a brave man to take an-
 
 [01:12:19] Art Bell:  
 No, I was an uninformed man, and when I finally got off the aircraft in Moscow and I looked around, then I was not brave. I was just plain scared because I was thinking about having to fly back. Yeah. Anyway, so much for all of that. We have, you know, I'm here in the desert. I'm a 65 miles west of Las Vegas, Nevada, and just over the mountain from me, we have Area 51. And I'm sure you know all about Area 51, or at least its reputation. I would assume that in the former Soviet Union, they have the equivalent of our Area 51, or perhaps many of them. I don't know. What do you know?

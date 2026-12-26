@@ -47,7 +47,7 @@ Well, no, you see, we've got the Tenth Amendment. You know, states' rights in th
 Oh, that's one of the things he just signed.
 
 [00:04:19] Art Bell:  
-No, no, you can't, modify the Constitution with presidential signature, my friend. You didn't know that? Well, takes a lot to modify the.
+No, no, you can't, modify the Constitution with presidential signature, my friend. You didn't know that? Well, takes a lot to modify the-
 
 [00:04:30] Caller 1 (Scott):  
 I know. I just got this email today, and I think I sent it your way. And another thing, Gary North is talking about have a lot of cash on hand. Yeah. Now, after all this goes down, I would imagine the computers will go down. Wouldn't that also kill our monetary system?

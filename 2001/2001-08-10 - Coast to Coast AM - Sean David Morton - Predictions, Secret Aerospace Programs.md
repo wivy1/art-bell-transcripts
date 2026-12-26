@@ -320,7 +320,7 @@ But again, my question is, and I wonder if you have any answer to it at all. Wha
 Well, that McVeigh toed the that number one, they needed a patsy. Number two, they needed a lone gunman, an Oswald, if you will. Number three, he toed the government line, even lying all the way down the line. There were certain things that he said, and even his first attorney, the first man who represented him, a guy named I think it was Stephen Taylor, is the gentleman's name. The man who first represented him said that McVeigh is lying, that he's either protecting a large conspiracy or another group of people, but that I am not going to that that McVeigh complex series of lies. That these series of lies make no sense in the face of the actual physical evidence. For example, two bombs within the building, the actual seismic footprint that was reported by.
 
 [01:09:13] Art Bell:  
-Oh yeah, I'm sure everybody's heard all the.
+Oh yeah, I'm sure everybody's heard all the-
 
 [01:09:15] Sean David Morton:  
 No, like I said, I don't want to get into this whole thing because it's a whole nother.

@@ -666,7 +666,7 @@ Well, I didn't say darker. I wouldn't say anything like that about them. Healing
 What did you say then? It wasn't darker. Would you say?
 
 [00:48:40] Caller 4:  
-I said there was a side to them that didn't meet the eye. You know, there's a.
+I said there was a side to them that didn't meet the eye. You know, there's a-
 
 [00:48:45] Art Bell:  
 Oh, I guess I just jumped on the negative side. Yeah. But you're saying it's positive.
@@ -3425,7 +3425,7 @@ It is a well-written, thought-provoking piece of literature.
 Thank you. And if people sit down and read it today. It's going to seem prophetic.
 
 [02:30:48] Caller 24 (Mike):  
-It's going to be scary, is what it is. Yeah. It's going to, you know, it's going to happen sooner or later, right? As I recall, you were down in Vancouver. You on a ship? Like you went on a.
+It's going to be scary, is what it is. Yeah. It's going to, you know, it's going to happen sooner or later, right? As I recall, you were down in Vancouver. You on a ship? Like you went on a-
 
 [02:31:02] Art Bell:  
 Well, actually, I've been in Vancouver on a number of occasions. But yes, one of them was a tour up through the up along the coast of Alaska. Yes.

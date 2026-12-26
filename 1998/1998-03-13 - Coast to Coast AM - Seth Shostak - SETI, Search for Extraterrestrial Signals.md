@@ -875,7 +875,7 @@ Right. And I got a call from my boss at the institute at about 10 o'clock at nig
 That's right.
 
 [01:02:13] Seth Shostak:  
-But in this case, he said, "Look, you know the Australians are reporting something here, and it was interesting." My reaction was that I couldn't sit down; I just kept pacing around, kept pacing the.
+But in this case, he said, "Look, you know the Australians are reporting something here, and it was interesting." My reaction was that I couldn't sit down; I just kept pacing around, kept pacing the-
 
 [01:02:24] Art Bell:  
 I understand. In fact, if I didn't have the job I have now, I would like to have yours. What a great job you've got! I love it. Anyway, so you were that excited?

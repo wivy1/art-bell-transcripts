@@ -2063,7 +2063,7 @@ Yeah, generally when women are serial killers, it's for profit. You get you marr
 But it can't just be for money because they do it again and again. So there's another there's some other element there, right?
 
 [01:58:33] Candice DeLong:  
-Yeah, yeah, but it's not a. There's no sexual component to it. There's no sadistic component to their personality. It's not like the Ted Bundy type of serial killings that we see. Well, stalking, the luring, the.
+Yeah, yeah, but it's not a. There's no sexual component to it. There's no sadistic component to their personality. It's not like the Ted Bundy type of serial killings that we see. Well, stalking, the luring, the-
 
 [01:58:51] Art Bell:  
 How? What percentage of the time in serial killer cases is part of the crime or the gratification for the crime sexual?

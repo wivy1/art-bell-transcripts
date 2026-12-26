@@ -409,7 +409,7 @@ Yeah, yeah.
 So they'd have they'd constantly be on the move, and they'd probably every now and then have to virtually establish an entire new identity in life.
 
 [00:40:51] Caller 5:  
-Yeah, I just thought it was really strange. This person, I actually kind of was, you know, kind of feared actually because everybody knew the things he went through, and you know, everybody was kind of scared of this guy because they thought he was, you know, there's no point in you know getting in a fight with this guy because you're not going to hurt him. You know, that was kind of the.
+Yeah, I just thought it was really strange. This person, I actually kind of was, you know, kind of feared actually because everybody knew the things he went through, and you know, everybody was kind of scared of this guy because they thought he was, you know, there's no point in you know getting in a fight with this guy because you're not going to hurt him. You know, that was kind of the-
 
 [00:41:08] Art Bell:  
 No, he's probably going to hurt you. The train thing-that's over the top.

@@ -263,7 +263,7 @@ So you wait a minute. You brought it. You got it out of the woods and brought it
 We winched it, on a snowmobile trailer. Last night, and we put a tarp over it so no one can see it, and we put it in the fallout shelter.
 
 [00:07:21] Art Bell:  
-What is your wife? And so now you've got this creature sitting in a fallout shelter in your on your front lawn or your.
+What is your wife? And so now you've got this creature sitting in a fallout shelter in your on your front lawn or your-
 
 [00:07:27] Caller 1 (Rob):  
 No, it's underground. It's underground, Art.
@@ -1793,7 +1793,7 @@ And to learn a little bit more about how that relates to all of this, and we mig
 Oh, all right. It's a very, very good test. It's a random number generator is what it is, and when you bring up the program, I've got it right here, so I'm bringing it up as we speak. When you bring up the program, it has several, one, two, three, four, five, six, seven, eight pictures, and one is of the Earth as taken probably from on the way back from the moon. One is of a you know a nice lake, a serene lake, and on and on, just very picturesque type stuff. And one is random noise, and so as an example, you can put the Earth in one square, and then you can choose the random noise for another square, and then you just hit run. And your job is to sit there. Let me type in my name. Is to sit there and make the random noise your choice, either disappear or appear. In other words, it'll start going back and forth. The random noise will start covering up the Earth, then the Earth will appear, and your job is to either go to completely random noise, force it with your mind, or clear up the picture of the Earth, and it's all timed. You have so long to do it. Now, here's what I've done. I thought it was kind of scary when I first got the program. Both my wife and I extensively experimented with this over and over and over again. And here's what I did to test it. I would set up the program to run, and I would walk out of the room and just let it run to its conclusion. It would come back with a typically 17, 18, 20, 22, 26 at the most percentile, a very, very low percentile. Then the next time, I would sit here and actively try and force the Earth to appear and the random noise to disappear. My scores were in the high 80s and high 90s every single time.
 
 [01:29:14] Marilyn Schlitz:  
-All right, we got our new subject for the next round of experiments. Okay, we've heard everybody has heard you commit now to your.
+All right, we got our new subject for the next round of experiments. Okay, we've heard everybody has heard you commit now to your-
 
 [01:29:21] Art Bell:  
 Well, no, no, they heard the results of my experiment. They didn't hear me commit to anything.

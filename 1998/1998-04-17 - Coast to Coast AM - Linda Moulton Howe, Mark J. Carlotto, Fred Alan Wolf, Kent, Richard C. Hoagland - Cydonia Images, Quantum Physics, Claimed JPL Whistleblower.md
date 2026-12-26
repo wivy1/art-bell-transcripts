@@ -1240,7 +1240,7 @@ Nine photographs. Two were of masks, and others were of structures.
 When you say a mask, what do you mean?
 
 [01:48:36] Kent:  
-Well, it was a full it was a full aerial shot of a face. And the.
+Well, it was a full it was a full aerial shot of a face. And the-
 
 [01:48:43] Art Bell:  
 Excuse me. Excuse me, Kent. The face on Mars.

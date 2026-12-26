@@ -79,7 +79,7 @@ I-it was like one of those things where you go through your wallet and it's like
 How, pray tell? How did you break that to her? And how did she take it?
 
 [00:18:29] Caller 1 (Steve):  
-She was a trooper. Jumped back in Dad's Chevelle, raced back to the house, got the tickets, came back, missed the opening act. You know, it ended up pretty good, but the whole point I'm making is a date from hell doesn't necessarily mean that the.
+She was a trooper. Jumped back in Dad's Chevelle, raced back to the house, got the tickets, came back, missed the opening act. You know, it ended up pretty good, but the whole point I'm making is a date from hell doesn't necessarily mean that the-
 
 [00:18:47] Art Bell:  
 Well, you know what it really means. It means that hell, even the one down there with the fire and all that, is probably of our own making. I gotta run.

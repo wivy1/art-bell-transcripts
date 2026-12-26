@@ -1787,7 +1787,7 @@ And also they can write to me at Paglini.
 Oh, let me get this down. Paglini. That's P-A-G-L-I-N-I.
 
 [02:06:18] Evelyn Paglini:  
-Correct. Uh huh. P.O. Box 57932. Sherman Oaks, California 91413. Also, I have a.
+Correct. Uh huh. P.O. Box 57932. Sherman Oaks, California 91413. Also, I have a-
 
 [02:06:39] Art Bell:  
 Wait a minute! Wait a minute! I'm not going to pass. Give me the zip code again. Nine.

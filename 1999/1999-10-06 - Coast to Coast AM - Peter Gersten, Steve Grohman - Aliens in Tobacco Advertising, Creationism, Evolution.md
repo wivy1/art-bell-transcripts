@@ -203,7 +203,7 @@ Oh yeah, definitely. It's right. And other than the warnings, other than the fou
 Well, that's what I've been sitting here wondering. And it suggests that aliens are real. In other words, if you just read the first part, it appears to be a statement. If aliens are smart enough to travel through space, if you stop there, that would appear to validate the entire concept of aliens here. It really would. Think about it. If there's if aliens are smart enough to travel through space, would seem to suggest that they believe that is so. And then they go on with the slam. Why do they keep abducting the dumbest people on Earth? So the first part in itself is intriguing. Do you think R.J. Reynolds has concluded that in fact they are here?
 
 [00:24:53] Peter Gersten:  
-I have no idea what R.J. Reynolds has concluded, but there's been a.
+I have no idea what R.J. Reynolds has concluded, but there's been a-
 
 [00:24:58] Art Bell:  
 Do you think it's possible that with shrinking U.S. markets, R.J. Reynolds is contemplating galactic infestation?
@@ -785,7 +785,7 @@ And in fact, just last week we kind of let her out at the church when we were do
 Doesn't that bother the congregation to set a dinosaur loose in its midst?
 
 [00:55:41] Steve Grohman:  
-Oh no, absolutely not. They love. In fact, they always want us to set them loose. You know. But then another one. We have a bearded dragon, and we have a.
+Oh no, absolutely not. They love. In fact, they always want us to set them loose. You know. But then another one. We have a bearded dragon, and we have a-
 
 [00:55:49] Art Bell:  
 Oh wait a minute. Let's do these very carefully. A bearded dragon.
@@ -953,7 +953,7 @@ Yes, and it wouldn't certainly be the first time that not necessarily in that is
 But I was giving you an example that I would think would please you. In other words, well, one small mistake. God may have created not just this world, but all that is, and that may mean other intelligent life who received God's word just the way we did. Isn't that possible for you to contemplate?
 
 [01:09:35] Steve Grohman:  
-Oh, I suppose it's always possible, but once again, it's a purely hypothetical thing at this point, and there's so much evidence that is concrete and that is solid, you know that verifies what the Bible says. That I just don't see that's really a.
+Oh, I suppose it's always possible, but once again, it's a purely hypothetical thing at this point, and there's so much evidence that is concrete and that is solid, you know that verifies what the Bible says. That I just don't see that's really a-
 
 [01:09:52] Art Bell:  
 Did you all right? Did you see the movie Contact?
@@ -2909,7 +2909,7 @@ Well, I'm not saying it's without problems. It does have some problems. A lot of
 And you know why you're having cutbacks? Because your system is going broke.
 
 [02:33:52] Caller 15 (Bruce):  
-It's not going broke. It's having some short-term problems that are. You're getting a lot of propaganda about that in the United States from your HMOs and your.
+It's not going broke. It's having some short-term problems that are. You're getting a lot of propaganda about that in the United States from your HMOs and your-
 
 [02:34:02] Art Bell:  
 Well, I'm not going to defend the HMOs either.

@@ -818,7 +818,7 @@ It was all interconnected because I was going back and forth to Point Pleasant f
 Now you'd be implicated or something.
 
 [01:19:50] John A. Keel:  
-Well, I would have started a lot of rumors. That's what would have happened, and the.
+Well, I would have started a lot of rumors. That's what would have happened, and the-
 
 [01:19:57] Art Bell:  
 Now, if you successfully predicted a chemical plant blowing up, believe me, you'd be a suspect.

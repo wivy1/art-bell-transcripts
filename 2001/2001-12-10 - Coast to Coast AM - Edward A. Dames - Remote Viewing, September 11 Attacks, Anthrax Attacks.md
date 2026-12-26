@@ -587,7 +587,7 @@ Couldn't do that, right?
 Right.
 
 [01:16:18] Edward A. Dames:  
-That's because skiing is a skill and remote viewing is a skill as well. And my students are taught to make sure that every time they put that pen on the paper, they remain objective for at least 45 minutes, regardless of what they did in the.
+That's because skiing is a skill and remote viewing is a skill as well. And my students are taught to make sure that every time they put that pen on the paper, they remain objective for at least 45 minutes, regardless of what they did in the-
 
 [01:16:31] Art Bell:  
 But I don't understand how you can get yourself into that absolutely objective state, or maybe it doesn't. It is not absolutely objective. You could not possibly ignore a consideration of your first session. You just couldn't ignore it. It would be there in your mind.

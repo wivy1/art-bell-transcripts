@@ -2336,7 +2336,7 @@ I would say about my guess is from 20 to 40 years from now, when we have this en
 All right, wildcard line. You're on the air with Major Ed Dames. Hi.
 
 [02:28:33] Caller 21 (Tim):  
-Ah yes, Art Bell, Ed Dames. Ah yes, this is Tim in a big truck crossing America here, and I got a two-part question for you. The first part, I was wanting to know what pertains to the biblical sense as the like the.
+Ah yes, Art Bell, Ed Dames. Ah yes, this is Tim in a big truck crossing America here, and I got a two-part question for you. The first part, I was wanting to know what pertains to the biblical sense as the like the-
 
 [02:28:49] Art Bell:  
 Okay, you're listening to your radio-

@@ -1676,7 +1676,7 @@ Yeah, here's one final statistic: nearly 100% of near-death experiencers believe
 All right, it's going to have to come through a controlled experiment.
 
 [02:10:38] Jeffrey Long:  
-Absolutely, I think that would be the only credible source. And I would preface the.
+Absolutely, I think that would be the only credible source. And I would preface the-
 
 [02:10:43] Art Bell:  
 All right, but you would like to do this study, wouldn't you?
