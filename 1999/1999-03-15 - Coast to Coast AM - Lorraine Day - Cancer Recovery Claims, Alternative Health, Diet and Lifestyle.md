@@ -797,7 +797,7 @@ No, I would say that most of them would go with traditional therapy because they
 Read me the list. If you've got cancer and you want to get rid of it, you mentioned vegetables, but there's got to be a lot more to it than that. What change in lifestyle? Change in diet? From what to what?
 
 [01:08:30] Lorraine Day:  
-Well, just let me give you an idea of the average American now eats in his lifetime, 15 cows, 24 hogs, 12 sheep, 900 chickens, and a thousand pounds of assorted other animals that walk, swim, and fly. All right.
+Well, just let me give you an idea of the average American now eats in his lifetime, 15 cows, 24 hogs, 12 sheep, 900 chickens, and 1,000 pounds of assorted other animals that walk, swim, and fly. All right.
 
 [01:08:45] Art Bell:  
 Right.

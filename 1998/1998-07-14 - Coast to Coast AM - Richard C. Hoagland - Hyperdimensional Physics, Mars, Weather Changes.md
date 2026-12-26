@@ -364,7 +364,7 @@ Okay,
 Even with the great highways and so forth they have in L.A., they would probably compute, depending on how big the object was, that there would be more people killed in the panic trying to get out than might be killed by the object.
 
 [00:26:38] Richard C. Hoagland:  
-Well, given that a small object, you know, a few tens of feet across, would be the equivalent of a thirty to fifty megaton airburst,
+Well, given that a small object, you know, a few tens of feet across, would be the equivalent of a 30 to 50 megaton airburst,
 
 [00:26:46] Art Bell:  
 And

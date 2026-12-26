@@ -826,7 +826,7 @@ I'm going to keep doing it until I get it right.
 I wonder how many thousands of watts or more you've consumed. I mean, if you actually added up the light bulbs by wattage.
 
 [01:13:31] Todd Robbins:  
-Yeah, that's true. It's usually a sixty or seventy five watt bulb, so I can make the joke about I like eating hundred watt bulbs when I'm on a diet. You know,
+Yeah, that's true. It's usually a 60 or 75 watt bulb, so I can make the joke about I like eating hundred watt bulbs when I'm on a diet. You know,
 
 [01:13:41] Art Bell:  
 Is there any difference, by the way, in the wattage of light bulbs?

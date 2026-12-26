@@ -2408,7 +2408,7 @@ Search and rescue crews were busy once again on Mount Rainier yesterday and loca
 It struck me that that was unfair. It violates the Consumer Protection Act, and these airlines shouldn't get away with this.
 
 [03:43:58] Eric Kirschner:  
-He's filed a class action lawsuit against Alaska Airlines. Alaska defends its restrictions as a way to provide lower fares and says the suit is groundless. Back with traffic and weather after this on KOMO News Talk 1000. Checking the KOMO 24-hour traffic network. State Patrol says a wide open road for you this morning.  In the exclusive KOMO Weather Center forecast, look for a chance of showers and the high sixty to sixty-five. Cloudy skies and fifty-five degrees in downtown Seattle at KOMO News Talk 1000.
+He's filed a class action lawsuit against Alaska Airlines. Alaska defends its restrictions as a way to provide lower fares and says the suit is groundless. Back with traffic and weather after this on KOMO News Talk 1000. Checking the KOMO 24-hour traffic network. State Patrol says a wide open road for you this morning.  In the exclusive KOMO Weather Center forecast, look for a chance of showers and the high sixty to sixty-five. Cloudy skies and 55 degrees in downtown Seattle at KOMO News Talk 1000.
 
 [03:45:35] Unknown Speaker 1 (recording):  
 Entertaining, stimulating, provocative. It's Coast to Coast with Art Bell on KOMO News Talk 1000.

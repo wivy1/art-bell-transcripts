@@ -1858,7 +1858,7 @@ This is John, [unclear] John from [unclear: Goodland], Minnesota.
 Hi, John.
 
 [01:55:55] Caller 27 (John):  
-What's really not a speculation or an illusion is the change in the weather that's really been frightening me. I'm a hunter up here in northern Minnesota, and I'm 52 years old, and I've been watching the weather pretty closely for a number of decades now. It is changing. In November, the high is normally about 36 degrees, and the low is about oh fifteen sixteen degrees or so. Right. What we normally do is shoot a deer and hang it up in a tree, and when we ever we get around to it, we'll coat up, you know, three days later or who knows when. But the first half of November up here was fifty and sixty degree temperatures for the first full half of November.
+What's really not a speculation or an illusion is the change in the weather that's really been frightening me. I'm a hunter up here in northern Minnesota, and I'm 52 years old, and I've been watching the weather pretty closely for a number of decades now. It is changing. In November, the high is normally about 36 degrees, and the low is about oh fifteen sixteen degrees or so. Right. What we normally do is shoot a deer and hang it up in a tree, and when we ever we get around to it, we'll coat up, you know, three days later or who knows when. But the first half of November up here was 50 and 60 degree temperatures for the first full half of November.
 
 [01:56:31] Art Bell:  
 Right.

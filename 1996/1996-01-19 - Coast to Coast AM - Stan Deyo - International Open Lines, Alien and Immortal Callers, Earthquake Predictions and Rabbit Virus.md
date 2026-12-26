@@ -1655,7 +1655,7 @@ That papyrus raft that he sailed from the Mediterranean towards South America, a
 And again, I want to remind people: you can either do that sort of thing and visit museums, or you can do what the Cranes and the Bells have done, and that's go find trouble. Entertainment, anyway. Yeah. Okay. So Norway, Oslo,
 
 [01:47:19] Paul Niskanen:  
-Norway, and then we have a day at sea to relax. We've been kind of going nonstop for a number of days, so we'll be sailing down the North Sea and towards the English Channel, bound for London. But a full day at sea, and the following morning, the ship sails up the Thames River towards London to a port called Tilbury. That's about forty-five to fifty minutes from downtown London, and the trip will conclude there. And some of the folks will fly right home from that point, and then others will extend their trip, which is quite possible to stay on in
+Norway, and then we have a day at sea to relax. We've been kind of going nonstop for a number of days, so we'll be sailing down the North Sea and towards the English Channel, bound for London. But a full day at sea, and the following morning, the ship sails up the Thames River towards London to a port called Tilbury. That's about 45 to 50 minutes from downtown London, and the trip will conclude there. And some of the folks will fly right home from that point, and then others will extend their trip, which is quite possible to stay on in
 
 [01:47:57] Art Bell:  
 London

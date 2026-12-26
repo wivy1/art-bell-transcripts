@@ -830,7 +830,7 @@ But they tend to be older people. I mean, I've seen the actuarial data that if w
 Oh, Michael! Michael, I read a story the other day about a mouse, and I bet you read the story too. And I, it's, wouldn't exactly come to me, but the mouse was already celebrating some incredible number in human years. I mean, it had already lived-I don't know-three or four hundred percent longer than it should have. Did you read that?
 
 [01:20:31] Michael Fumento:  
-I haven't heard about that one, but there was a famous mouse called the Methuselah mouse. It's amazing how many creatures now have been named Methuselah this and Methuselah that after the person in Genesis thought to live over nine hundred years. And I haven't seen that kind of life extension, but I've seen that which would essentially be the equivalent of human beings living to be about one hundred and fifty years old.
+I haven't heard about that one, but there was a famous mouse called the Methuselah mouse. It's amazing how many creatures now have been named Methuselah this and Methuselah that after the person in Genesis thought to live over nine hundred years. And I haven't seen that kind of life extension, but I've seen that which would essentially be the equivalent of human beings living to be about 150 years old.
 
 [01:20:59] Art Bell:  
 Well, that's impressive by itself, but I think this went past that, and so I mean, Michael. Eventually, they are going to find the key. They're going to find the right gene to bend, or whatever they do to it, or they're going to find a way these to stop these telomeres, this ticking clock, from doing its in. It seems like we're getting very close to some discovery like that.

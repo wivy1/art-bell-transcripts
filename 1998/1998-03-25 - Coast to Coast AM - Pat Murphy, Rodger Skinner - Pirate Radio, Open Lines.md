@@ -2130,7 +2130,7 @@ Well, look. Let's say that ten watts is what they decide on.
 Right?
 
 [01:43:08] Art Bell:  
-Even 10 watts in your town of Norfolk, you get an antenna at a half-decent height, and ten watts, and you'll cover Norfolk.
+Even 10 watts in your town of Norfolk, you get an antenna at a half-decent height, and 10 watts, and you'll cover Norfolk.
 
 [01:43:17] Pat Murphy:  
 No, not no. I would disagree with that. I'd have to have it up at least 100 feet. And how many people in this kind of a hobby type of situation, which it is at this point are going to be able to get an antenna up 100 feet. I think they could cover probably 10 miles maximum with 50 watts and getting it up 50 feet, 60 feet, something like that.

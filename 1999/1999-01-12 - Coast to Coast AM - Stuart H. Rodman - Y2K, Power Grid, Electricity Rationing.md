@@ -2087,7 +2087,7 @@ Yes.
 Because you're about the fourth person now to say that.
 
 [01:57:24] Caller 10:  
-Well, it's rather interesting. I live in a rural community outside the municipality that I work in, and I have a shallow well and a septic tank. But even to run a one and a half horse motor, I have to have a six kW generator. I see a lot of people buying three thousand watt or four thousand watt at the hardware stores, and they're even on back order now. So really, becoming quite a problem.
+Well, it's rather interesting. I live in a rural community outside the municipality that I work in, and I have a shallow well and a septic tank. But even to run a one and a half horse motor, I have to have a six kW generator. I see a lot of people buying 3,000 watt or 4,000 watt at the hardware stores, and they're even on back order now. So really, becoming quite a problem.
 
 [01:57:54] Art Bell:  
 Really, and so you're telling me you work for a power company, and you're saying the same thing these other callers have said.

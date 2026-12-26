@@ -2105,7 +2105,7 @@ Bye. Bye bye. All right. That's it. We'll do one more segment, and I don't think
 Oh, obviously you weren't drinking it. Henry was.
 
 [01:53:58] Caller 18:  
-Oh, it gets even better. We had this one huge native guy with us. We all call him Chubs. Oh, six eight and three hundred and fifty pounds of pure muscle. Not scared of nothing, and he didn't believe it. And this Henry took a liking to the one guy's girlfriend, and the guy, we'll save his name because of the embarrassment, kept getting pinches. Because every time he go and hug his girlfriend, he get a pinch.
+Oh, it gets even better. We had this one huge native guy with us. We all call him Chubs. Oh, six eight and 350 pounds of pure muscle. Not scared of nothing, and he didn't believe it. And this Henry took a liking to the one guy's girlfriend, and the guy, we'll save his name because of the embarrassment, kept getting pinches. Because every time he go and hug his girlfriend, he get a pinch.
 
 [01:54:21] Art Bell:  
 Yeah.

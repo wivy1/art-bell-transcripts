@@ -1061,7 +1061,7 @@ But we don't have as a power.
 That's right. The fundamental problem is gasoline. It takes energy to power the machine. So even if you build this time machine, there's a problem. You have to have an engine. You have to have gasoline for it. And the gasoline, like I said before, is either going to be star, or it's going to be this new form of matter. It's called exotic matter, negative matter. It goes by different names. Basically, it's matter which falls up rather than down. It's antimatter, and so far I've never seen any. But these are the engines, the gasoline that would power the engine of such a time machine.
 
 [01:51:18] Art Bell:  
-Yes, but not very long ago, just years ago, we started with a spark transmitter. Then we used vacuum tubes, which required immense amounts of energy to achieve what we can now achieve with, you know, a hundred or two hundred milliamps, with solid-state devices. So, could there not be a quantum leap that would allow what you're thinking would require a great amount of energy with a much smaller amount of energy?
+Yes, but not very long ago, just years ago, we started with a spark transmitter. Then we used vacuum tubes, which required immense amounts of energy to achieve what we can now achieve with, you know, 100 or 200 milliamps, with solid-state devices. So, could there not be a quantum leap that would allow what you're thinking would require a great amount of energy with a much smaller amount of energy?
 
 [01:51:46] Michio Kaku:  
 That's right. There's some speculation about this. You know, we physicists wanted to build a super collider outside Dallas, Texas.

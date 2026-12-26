@@ -286,7 +286,7 @@ How much? How much? Excuse me. How much did they weigh?
 I think it was 13 to 14 pounds.
 
 [00:27:31] Art Bell:  
-Thirteen to fourteen pounds. It's impossible to even comprehend how any atmosphere could sustain something of that weight long enough to create it.
+13 to 14 pounds. It's impossible to even comprehend how any atmosphere could sustain something of that weight long enough to create it.
 
 [00:27:40] Whitley Strieber:  
 That's the problem. No one was able to figure it out, and finally just became a scientific mystery and disappeared into the past. But now, in the Spanish part of Morocco, in northern Melilla, in northern Morocco, they had the following thing happen in the last week of July. The temperature rose 30 degrees Fahrenheit from 75 to 105 in 15 minutes. 15 minutes with no for no apparent reason. There was no weather front. There was no blast of wind coming up from North Africa. No one knows why it happened, and then it just went down again. And it's some kind of a warning, but what is happening in India right now is even weirder. In Kerala state in India, and we have incidentally, I think one of the stories on Unknown Country right now is this story. It's a really interesting story to read. In Kerala state, there was a red rain that fell, followed by a plague of black insects that nobody could recognize. Unfortunately, I'd love to get a sample of some of those insects, but

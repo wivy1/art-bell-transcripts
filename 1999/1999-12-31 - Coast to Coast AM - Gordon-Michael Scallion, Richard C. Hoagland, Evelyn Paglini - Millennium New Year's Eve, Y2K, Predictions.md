@@ -614,7 +614,7 @@ A special marathon New Year's Eve edition. We're about 25 minutes now from the a
 Well,
 
 [01:22:05] Art Bell:  
-I guess what I should be asking here is, we can all see the signs with regard to the weather. There's hardly any argument left among the average person about the weather changes we're now undergoing, and we know what's coming pretty much with the sun, although not to the scale described by Gordon. But if this occurs, and if there is a shift anywhere from ninety to one hundred and eighty degrees. Most people want to know what that really is going to mean for us, I think.
+I guess what I should be asking here is, we can all see the signs with regard to the weather. There's hardly any argument left among the average person about the weather changes we're now undergoing, and we know what's coming pretty much with the sun, although not to the scale described by Gordon. But if this occurs, and if there is a shift anywhere from 90 to 180 degrees. Most people want to know what that really is going to mean for us, I think.
 
 [01:22:37] Gordon-Michael Scallion:  
 It may be it may be much less than that. It may be a matter of a series of. Of, I've seen a series of seven to eight degree shifts.

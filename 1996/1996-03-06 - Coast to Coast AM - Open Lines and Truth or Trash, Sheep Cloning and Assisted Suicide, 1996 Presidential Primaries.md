@@ -1939,7 +1939,7 @@ Are typed and they carried it out. They took all then three of my children away.
 They took your children.
 
 [01:55:53] Caller 43 (Dolores):  
-Yes. And we were not allowed to see them for a hundred and ten days.
+Yes. And we were not allowed to see them for 110 days.
 
 [01:55:59] Art Bell:  
 A hundred and ten. Wait a minute! Wait a minute! Wait a minute! This requires a little explanation, Dolores. On what basis did they say they were taking your children?

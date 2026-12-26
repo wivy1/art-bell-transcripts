@@ -1021,7 +1021,7 @@ Yeah, can you hear me now?
 Oh, much better. Yeah,
 
 [01:44:55] Caller 3 (Troy):  
-Awesome, Art. So glad to be talking to you. Big fan since I was a kid. Kevin, same with you. I remember reading your book, UFO Cases, when I was like ten or thirteen years old. Anyway, I have a question for you guys.
+Awesome, Art. So glad to be talking to you. Big fan since I was a kid. Kevin, same with you. I remember reading your book, UFO Cases, when I was like 10 or 13 years old. Anyway, I have a question for you guys.
 
 [01:45:05] Kevin D. Randle:  
 Oh, I don't want to hear that. It makes me feel so old.

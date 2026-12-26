@@ -541,7 +541,7 @@ I wrote it. I wrote it up.
 Oh, you did.
 
 [00:26:02] Caller 5:  
-I do. Of course, I knew I'd be ridiculed for it, also, but I wasn't, and I never heard a thing about it. But I said I heard the noise. It was loud, and it was very loud. It sounded like something ten or twelve pounds being dropped right on the floor.
+I do. Of course, I knew I'd be ridiculed for it, also, but I wasn't, and I never heard a thing about it. But I said I heard the noise. It was loud, and it was very loud. It sounded like something 10 or 12 pounds being dropped right on the floor.
 
 [00:26:19] Art Bell:  
 And well, let me ask you this: I have had endless emails from law officers all over the country about these kinds of things. Inevitably, of course, they don't want their names used, but a disproportionate number of people in law enforcement seem, you know, to run into this now, you know, or something like it. Really, really a lot of you.

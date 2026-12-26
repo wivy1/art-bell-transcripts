@@ -1123,7 +1123,7 @@ Yeah, I think it is. It's a simple, accurate word. It's kind of like we're being
 Well, that is help then.
 
 [01:42:49] Michael Horn:  
-There is help because when I went on the internet to look at the temperatures, we were still working in the low in the seven hundred to and slightly above Fahrenheit range. We were not yet. When I looked last, anywhere near twelve hundred to seventeen hundred Fahrenheit.
+There is help because when I went on the internet to look at the temperatures, we were still working in the low in the seven hundred to and slightly above Fahrenheit range. We were not yet. When I looked last, anywhere near 1,200 to 1,700 Fahrenheit.
 
 [01:43:03] Art Bell:  
 All right, interesting. Very interesting.

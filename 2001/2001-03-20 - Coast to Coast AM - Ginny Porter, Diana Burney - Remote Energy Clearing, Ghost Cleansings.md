@@ -1901,7 +1901,7 @@ Ah, now see, this goes to a very interesting area. We were talking within the la
 Not that's like a soul fragment too.
 
 [01:53:49] Art Bell:  
-Is it? In other words, people have been found to be creaking around on upper floors, opening doors, slamming cabinets, all the poltergeist kind of things that you would think about, but you know what it turns out to be? It turns out to be a living ghost. In other words, even though that person is gone, they were there for ten or twenty or thirty years, and something of them is left in that house, haunting it as a ghost would. You've heard of that?
+Is it? In other words, people have been found to be creaking around on upper floors, opening doors, slamming cabinets, all the poltergeist kind of things that you would think about, but you know what it turns out to be? It turns out to be a living ghost. In other words, even though that person is gone, they were there for 10 or 20 or 30 years, and something of them is left in that house, haunting it as a ghost would. You've heard of that?
 
 [01:54:21] Diana Burney:  
 Well, we call that soul fragment, but a living ghost would probably be.

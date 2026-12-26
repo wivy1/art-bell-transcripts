@@ -2586,7 +2586,7 @@ Thank you. And this happened back in 1988, and I had been very, very close to my
 All right.
 
 [03:48:49] Caller 28 (Francis):  
-And but anyway, I did what my friend suggested, and this sounds gruesome, but it was not frightening at all. I knew it was a message from her. I was sitting on a dusty porch, and it was a real dusty dirt road in front of me. And out of the sky, this little fifty or sixty pound creature fell in the middle of the road, and it was not quite a skeleton, which I assumed was dead.
+And but anyway, I did what my friend suggested, and this sounds gruesome, but it was not frightening at all. I knew it was a message from her. I was sitting on a dusty porch, and it was a real dusty dirt road in front of me. And out of the sky, this little 50 or 60 pound creature fell in the middle of the road, and it was not quite a skeleton, which I assumed was dead.
 
 [03:49:24] Art Bell:  
 Yes.

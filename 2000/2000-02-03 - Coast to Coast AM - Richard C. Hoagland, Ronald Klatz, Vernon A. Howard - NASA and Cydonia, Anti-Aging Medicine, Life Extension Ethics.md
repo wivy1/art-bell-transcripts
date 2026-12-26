@@ -605,7 +605,7 @@ Well, we're certainly catabolic by the age of 25, and in some cases we're catabo
 That's it.
 
 [00:52:30] Ronald Klatz:  
-We're not far away. Maybe twenty, twenty-five years, thirty-five years, fifty years-the absolute outside. The American Academy of Anti-Aging Medicine is predicting, and this prediction has been mirrored by the World Health Organization, that 50% of the baby boomers who are alive and healthy today will see their hundredth birthday and beyond. In the laboratory right now, it is no big deal at all to extend the healthy, youthful lifespans of laboratory animals with simple interventions, as simple as antioxidant supplements or vitamin supplements, by as much as 30%, which would equate to a life expectancy for people of about one hundred and twenty to one hundred and sixty years.
+We're not far away. Maybe twenty, twenty-five years, thirty-five years, fifty years-the absolute outside. The American Academy of Anti-Aging Medicine is predicting, and this prediction has been mirrored by the World Health Organization, that 50% of the baby boomers who are alive and healthy today will see their hundredth birthday and beyond. In the laboratory right now, it is no big deal at all to extend the healthy, youthful lifespans of laboratory animals with simple interventions, as simple as antioxidant supplements or vitamin supplements, by as much as 30%, which would equate to a life expectancy for people of about 120 to 160 years.
 
 [00:53:16] Art Bell:  
 Tell us about telomeres.
@@ -1762,7 +1762,7 @@ Sure.
 I think what this means, practically speaking, is is not perpetual youth. I think I'm not disagreeing here directly with Dr. Klatz. I'm sounding a signal against youth worship, a kind of ageism, because in effect, whatever the extended span, the successive phases of life-youth, middle, and old age-will all be greatly protracted. And I think these are very different phases. Otherwise, I agree with Dr. Klatz entirely that people's careers will be vastly different from what they are now, and people's expectations. And we may not rush at life with such desperation in order to grab the gusto before we, here, here, you know, cash out. But I still do think that old age is going to be real, and that people will eventually die.
 
 [02:29:52] Art Bell:  
-Yes, it's a very good point, Doctor. Let's say, just for the sake of the discussion, that we extend lives to one hundred and fifty years on average.
+Yes, it's a very good point, Doctor. Let's say, just for the sake of the discussion, that we extend lives to 150 years on average.
 
 [02:29:58] Vernon A. Howard:  
 Yeah.
@@ -1977,7 +1977,7 @@ Oh yes, and he went strong until age 16.
 Until when finally got him?
 
 [02:51:19] Ronald Klatz:  
-Well, he ended up with a stroke, and I rehabilitated him from the stroke. But the quality of his life had gone down. He wasn't the happy young puppy that he was just six months earlier. And after the stroke, he started having these these these minor infections. And as soon as the quality of his life was gone, I wasn't although I could have kept him going. I believe for another year at least, maybe two. I wasn't going to put him through that issue because that's not what anti aging medicine is about. It's not about living a long life. It's living a high quality life. That's what it's all about. Is high-quality, productive, youthful life, and so I put him down at age sixteen and a half, and that's the equivalent of about one hundred and sixteen years.
+Well, he ended up with a stroke, and I rehabilitated him from the stroke. But the quality of his life had gone down. He wasn't the happy young puppy that he was just six months earlier. And after the stroke, he started having these these these minor infections. And as soon as the quality of his life was gone, I wasn't although I could have kept him going. I believe for another year at least, maybe two. I wasn't going to put him through that issue because that's not what anti aging medicine is about. It's not about living a long life. It's living a high quality life. That's what it's all about. Is high-quality, productive, youthful life, and so I put him down at age sixteen and a half, and that's the equivalent of about 116 years.
 
 [02:52:07] Art Bell:  
 Okay, but doesn't that kind of beg the question that we were discussing earlier about the quality of life in the latter years? We don't put down people, look, not yet anyway.

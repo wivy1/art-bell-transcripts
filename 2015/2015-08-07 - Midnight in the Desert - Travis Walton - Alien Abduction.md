@@ -1840,7 +1840,7 @@ Yeah, good question. I've heard it before. Obviously, it's been a lot of years. 
 But they would have tested you for dehydration, of course.
 
 [02:33:57] Travis Walton:  
-Yeah, and there was considerable dehydration. So they were either underestimating my fluid requirements or had another reason to minimize that as part of my treatment or something. But other than being somewhat dehydrated, and the evidence for that was the ten or eleven pound weight loss.
+Yeah, and there was considerable dehydration. So they were either underestimating my fluid requirements or had another reason to minimize that as part of my treatment or something. But other than being somewhat dehydrated, and the evidence for that was the 10 or 11 pound weight loss.
 
 [02:34:18] Art Bell:  
 Wow!

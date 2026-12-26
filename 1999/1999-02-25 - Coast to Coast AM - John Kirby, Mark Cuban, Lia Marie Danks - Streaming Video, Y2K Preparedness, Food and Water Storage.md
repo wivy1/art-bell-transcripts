@@ -1684,7 +1684,7 @@ It's probably Lia like mine. I've got a well out back. It's down about 160 feet,
 Yeah, I would talk to somebody who's an expert on wells, and you should be easily able to find one if you live in a rural area, and see what they say. But I, you possibly could do that. You can also pump water into a large holding tank, you know, five hundred to a thousand gallons. We've done that, and it works fine.
 
 [01:28:04] Art Bell:  
-My plan was, I've got an eleven and a half kilowatt generator. I'm fortunate that runs on propane, and so my thought was, well, supply two hundred and twenty volts to the pump, let it pump into the pressure tank,
+My plan was, I've got an eleven and a half kilowatt generator. I'm fortunate that runs on propane, and so my thought was, well, supply 220 volts to the pump, let it pump into the pressure tank,
 
 [01:28:18] Lia Marie Danks:  
 Right,

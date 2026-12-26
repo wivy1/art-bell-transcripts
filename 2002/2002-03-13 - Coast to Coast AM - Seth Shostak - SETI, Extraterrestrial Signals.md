@@ -1383,7 +1383,7 @@ Yeah, exactly. I mean, it looks like it's just aiming straight up,
 Which would be very interesting. The answer to that is
 
 [01:55:02] Seth Shostak:  
-The answer to that is that the receiver, which is sort of hung above the telescope, does move. It's on the tracks. It's on tracks, so we can move that receiver around, and that, of course, changes where you're looking in the sky. Not by a whole lot, by about a maximum of twenty degrees one way or twenty degrees the other way. Okay, which is kind of you know the size of a couple of constellations. But what that means then is if you're looking at a star, you know, you got to catch it when it's more or less overhead, and you only get a couple of hours before you can't point in its direction anymore. So we'd get excited for a couple of hours, and then we'd have to wait till the morrow get it again.
+The answer to that is that the receiver, which is sort of hung above the telescope, does move. It's on the tracks. It's on tracks, so we can move that receiver around, and that, of course, changes where you're looking in the sky. Not by a whole lot, by about a maximum of 20 degrees one way or 20 degrees the other way. Okay, which is kind of you know the size of a couple of constellations. But what that means then is if you're looking at a star, you know, you got to catch it when it's more or less overhead, and you only get a couple of hours before you can't point in its direction anymore. So we'd get excited for a couple of hours, and then we'd have to wait till the morrow get it again.
 
 [01:55:41] Art Bell:  
 I see. All right, I want to hit you with some massive questions here. You are familiar with the name Zecharia Sitchin, right?

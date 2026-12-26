@@ -2241,7 +2241,7 @@ Because it's been known for a long time that Zen masters and meditators and sham
 Right.
 
 [02:27:16] Hank Wesselman:  
-This guru was going out to forty hertz, and he was generating between forty and fifty microvolts of amplitude.
+This guru was going out to forty hertz, and he was generating between 40 and 50 microvolts of amplitude.
 
 [02:27:23] Art Bell:  
 Holy mackerel!
@@ -2298,7 +2298,7 @@ He said, "Can you do it again?" The guru could only do it twice. So over the nex
 Wow!
 
 [02:31:12] Hank Wesselman:  
-Generating between fifty and sixty microvolts of amplitude. Wow! And interestingly, it was focused mostly in the frontal and prefrontal lobes of the brain, not in the temporal lobes.
+Generating between 50 and 60 microvolts of amplitude. Wow! And interestingly, it was focused mostly in the frontal and prefrontal lobes of the brain, not in the temporal lobes.
 
 [02:31:24] Art Bell:  
 But the frontal lobes.

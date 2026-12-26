@@ -829,7 +829,7 @@ Well, you know, after months and months of this and the police responding, one o
 Really?
 
 [00:45:47] Caller 8 (Peggy):  
-Because he had responded on numerous occasions with this situation. Well, I told my husband, I said, "Look, it's either me or the house." We bought a home the next day and moved out. The entire three years that we were there, it would be a hundred and ten degrees in the middle of summer, and my living room-ooh, I get goosebumps and the hair raises on my arms.
+Because he had responded on numerous occasions with this situation. Well, I told my husband, I said, "Look, it's either me or the house." We bought a home the next day and moved out. The entire three years that we were there, it would be 110 degrees in the middle of summer, and my living room-ooh, I get goosebumps and the hair raises on my arms.
 
 [00:46:12] Art Bell:  
 So you were driven from the house.

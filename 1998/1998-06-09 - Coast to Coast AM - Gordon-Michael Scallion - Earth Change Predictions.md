@@ -382,7 +382,7 @@ And is this a cycle? Now we know, for example, by taking ice core samples and ju
 A pole reversal.
 
 [00:56:18] Gordon-Michael Scallion:  
-A pole, a magnetic pole reversal, which can be one hundred and eighty degrees magnetically. So your compass would just, you know, by today's standards would just spin around the opposite direction.
+A pole, a magnetic pole reversal, which can be 180 degrees magnetically. So your compass would just, you know, by today's standards would just spin around the opposite direction.
 
 [00:56:30] Art Bell:  
 Mm-hmm.

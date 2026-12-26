@@ -2191,7 +2191,7 @@ And we don't know.
 We have not done the work.
 
 [02:40:25] Caller 7 (Jerry):  
-But I mean, which direction of the degrees? Like, if the globe is three hundred and sixty degrees around. Which direction would the globe tilt?
+But I mean, which direction of the degrees? Like, if the globe is 360 degrees around. Which direction would the globe tilt?
 
 [02:40:32] Edward A. Dames:  
 What does it matter?

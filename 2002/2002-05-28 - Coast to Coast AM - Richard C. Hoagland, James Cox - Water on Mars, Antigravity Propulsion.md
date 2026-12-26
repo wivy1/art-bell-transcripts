@@ -968,13 +968,13 @@ Yes.
 Wow. Can you tell me a little bit about what you think at 3,000 RPM? The rough effects would be. I mean, would you go straight up? Would you begin floating? In what way would you? I understand that you could come off the ground. How fast would you go up? Extremely high, if you wanted to. Would it make any difference? Could you move forward? How could you navigate? How do you imagine you might navigate?
 
 [00:47:47] James Cox:  
-Basically, in a practical application, the thing is pulsating in force. The thrust is not continuous. The thrust actually only lasts for about 60 degrees of rotation. Okay, and actually I have two rotors that are opposed to one another. Each one produces 60 degrees, so the combined duration of thrust is one hundred and twenty degrees, or about one third of a cycle.
+Basically, in a practical application, the thing is pulsating in force. The thrust is not continuous. The thrust actually only lasts for about 60 degrees of rotation. Okay, and actually I have two rotors that are opposed to one another. Each one produces 60 degrees, so the combined duration of thrust is 120 degrees, or about one third of a cycle.
 
 [00:48:15] Art Bell:  
 That's
 
 [00:48:15] James Cox:  
-Still being three hundred and sixty degrees.
+Still being 360 degrees.
 
 [00:48:17] Art Bell:  
 That's still pretty good.
@@ -2609,7 +2609,7 @@ Well, thank you very much. At least there's one person out there.
 Oh no. Well, there's actually three now.
 
 [02:09:39] Caller 3:  
-There's many more. They just can't all get through. One thing about your idea is, have you thought maybe a three hundred and sixty degree design, a spherical design, yeah, rather than just two spinning, you know, side by side or whatever, rather make it like a tetrahedron?
+There's many more. They just can't all get through. One thing about your idea is, have you thought maybe a 360 degree design, a spherical design, yeah, rather than just two spinning, you know, side by side or whatever, rather make it like a tetrahedron?
 
 [02:10:05] James Cox:  
 Yeah, which would fit nicely into a flying saucer.

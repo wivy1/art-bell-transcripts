@@ -84,7 +84,7 @@ And it dealt with the Mayan calendar, and it on the premise that the Mayan calen
 All right. Why is it based on fifty-two? In other words, what science is behind that?
 
 [00:17:58] Krsanna Duran:  
-Okay. Well, this is what the whole key to the whole subject is. Okay. The Mayan calendar basically, it has a sacred calendar and a civil calendar. The sacred calendar is a two hundred and sixty-day calendar, and the civil calendar is a three hundred and sixty-day calendar, and the Maya depicted these two calendars like two cogs that were running together, simultaneously, parallel running, and then they synchronized with the same dates every 52 years. So, so if you take if you if you take your 52 as your base number, which it is, then a 52-day cycle is one 365th of a 52-year cycle. So a 52 days is the equivalent of one year in the 52-year cycle. So the calendar is based on the number 52, and there's been a lot of discussions. There's been a lot of debates. Why, why this number fifty-two? What's so important about this number fifty-two?
+Okay. Well, this is what the whole key to the whole subject is. Okay. The Mayan calendar basically, it has a sacred calendar and a civil calendar. The sacred calendar is a 260-day calendar, and the civil calendar is a 360-day calendar, and the Maya depicted these two calendars like two cogs that were running together, simultaneously, parallel running, and then they synchronized with the same dates every 52 years. So, so if you take if you if you take your 52 as your base number, which it is, then a 52-day cycle is one 365th of a 52-year cycle. So a 52 days is the equivalent of one year in the 52-year cycle. So the calendar is based on the number 52, and there's been a lot of discussions. There's been a lot of debates. Why, why this number fifty-two? What's so important about this number fifty-two?
 
 [00:19:13] Art Bell:  
 Well, I would like to tell you that I now understand, but I don't. So-
@@ -417,7 +417,7 @@ At the beginning.
 Yes.
 
 [00:35:38] Krsanna Duran:  
-Now through, five thousand one hundred and twenty-five years, which was the entire duration of the calendar, at these it's it these different numbers have been constantly in change through all these years. Well, in 2012, they zero out again, and all the numbers read zero, zero, zero, zero, zero again.
+Now through, 5,125 years, which was the entire duration of the calendar, at these it's it these different numbers have been constantly in change through all these years. Well, in 2012, they zero out again, and all the numbers read zero, zero, zero, zero, zero again.
 
 [00:35:58] Art Bell:  
 So the calendar then begins again.

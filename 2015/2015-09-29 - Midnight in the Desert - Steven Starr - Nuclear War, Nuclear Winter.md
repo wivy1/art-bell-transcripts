@@ -470,7 +470,7 @@ Yeah, I mean, traditionally that's what war is all about. You know, you want to 
 Yes.
 
 [00:59:36] Steven Starr:  
-The B sixty one bomb that the U S is actually it's actually a new nuclear weapon that we're creating. It has a they call a dial a yield a variable yield where it goes from three hundred tons or zero point three kilotons of TNT up to fifty thousand tons. There's different mods or models. There's some that actually go up to one hundred and seventy thousand tons.
+The B sixty one bomb that the U S is actually it's actually a new nuclear weapon that we're creating. It has a they call a dial a yield a variable yield where it goes from three hundred tons or zero point three kilotons of TNT up to fifty thousand tons. There's different mods or models. There's some that actually go up to 170,000 tons.
 
 [00:59:56] Art Bell:  
 Wow.

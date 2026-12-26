@@ -578,7 +578,7 @@ The current limits.
 Look, what you could measure with the test you just described for me would be hardly detect. You could barely detect it.
 
 [00:34:42] Caller 7:  
-You'll get somewhere between twenty and a hundred millivolts. Okay, depending on you know how thick the rust is, actually.
+You'll get somewhere between 20 and 100 millivolts. Okay, depending on you know how thick the rust is, actually.
 
 [00:34:50] Art Bell:  
 But twenty and a hundred millivolts. Now, all right, thank you. That the high side of that you just named, a hundred millivolts, would be what? It would be a tenth of a volt, right? A tenth of a volt. So interesting, but bonk. Correct in what you suggested with regard to the experiment. Wrong with any sort of application, even the smaller one that I mentioned regarding the house. Was no, no, no. First-time caller line. Your turn. You're on the air. Hi.
@@ -1130,7 +1130,7 @@ Yes, it could be as small as 2 megawatts, and they start blacking out different 
 And a typical large power plant of the kind you talked about puts out how much power?
 
 [01:15:06] Richard Perez:  
-Oh, anywhere from fifty to a hundred megawatts.
+Oh, anywhere from 50 to 100 megawatts.
 
 [01:15:11] Art Bell:  
 Uh-huh. So this helps give people an idea of the scale we're talking about here. So all of this, to solve all of this, is literally within our grasp, really, right now, isn't it?

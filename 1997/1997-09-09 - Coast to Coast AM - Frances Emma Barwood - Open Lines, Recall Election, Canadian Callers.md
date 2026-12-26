@@ -2852,7 +2852,7 @@ Well, there's been this controversy about did we land on the moon or did we not?
 Right.
 
 [02:39:23] Caller 32:  
-And one of the questions that's being, you know, debated is is the temperature. Can the film withstand two hundred and fifty degrees Fahrenheit, and that sort of thing?
+And one of the questions that's being, you know, debated is is the temperature. Can the film withstand 250 degrees Fahrenheit, and that sort of thing?
 
 [02:39:35] Art Bell:  
 Well, if I remember Richard, he said they designed a special film, and and that that film was in a camera, and that yes, indeed. But then I think when Richard was pressed, he as I'm trying to remember, I don't think he could. He said that film really doesn't exist today.
