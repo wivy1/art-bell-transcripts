@@ -2502,7 +2502,7 @@ And I wanted to say something about Mr. Clinton.
 Yes, sir.
 
 [02:37:43] Caller 52 (Reuben):  
-I there's this scene about that Mr. Clinton was well about how he didn't want to go to Vietnam, correct? But what I say is that there's many many Americans who who legally avoided Vietnam. Also, he was not the only one. Now the argument is, well, then then the other Americans should not shouldn't be running for any political office. But how many members of our Congress avoided legally avoided serving in any war for that matter?
+I there's this scene about that Mr. Clinton was well about how he didn't want to go to Vietnam, correct? But what I say is that there's many, many Americans who who legally avoided Vietnam. Also, he was not the only one. Now the argument is, well, then then the other Americans should not shouldn't be running for any political office. But how many members of our Congress avoided legally avoided serving in any war for that matter?
 
 [02:38:22] Art Bell:  
 Probably many.
