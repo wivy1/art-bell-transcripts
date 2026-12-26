@@ -684,16 +684,17 @@ And thank you, Art.
 [00:50:58] Art Bell:  
 Good night to both of you. All right, there you have it, folks. Linda Moulton Howe and you heard what they saw. And of course, John Anthony West and Egypt.
 
-[00:51:51] Art Bell:  
-Weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Grays at New Mexico military bases, lizard people under the Denver airport, green children, robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get 2 free issues, 14 for the price of 12. The number to subscribe is 1-888-727-5505. Or log on artbell.com, hit the library link to the secure server to order. Call now 1-888-727-5505.
+[00:51:51] Art Bell (recording):  
+Military weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Grays at New Mexico military bases, lizard people under the Denver airport, green children, robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get 2 free issues, 14 for the price of 12. The number to subscribe is 1-888-727-5505. Or log on artbell.com, hit the library link to the secure server to order. Call now 1-888-727-5505.
 
+[00:52:49] Unknown Speaker 5 (recording):  
 One thing's for certain, anything can happen on Coast to Coast AM. No ands, ifs, or buts about it.
 
 [00:52:57] Caller 4 (recording):  
-I'm with the society, but it's not the Masons. It's an offshoot called the Mystical Order of the Declawed Gerbil.
+I'm with a society. It's not the Masons. It's an offshoot called the Mystical Order of the Declawed Gerbil. And, uh-
 
-[00:53:05] Art Bell (recording):  
-And you lying sucker! The Mystical Order of the Declawed Gerbil, my eye! I don't believe it for a second.
+[00:53:07] Art Bell (recording):  
+You lying sucker! The Mystical Order of the Declawed Gerbil, my eye! I don't believe it for a second.
 
 [00:53:13] Caller 4 (recording):  
 Oh really?
@@ -705,7 +706,7 @@ Declawed gerbil. Declawed gerbil. There's no such thing.
 Oh yeah, we. It's a rigorous process to get in.
 
 [00:53:22] Art Bell (recording):  
-Yeah, I'm sure it is, and I'm sure a lot of your members end up in the hospital too. Goodbye, you're out of here. This quarter, the declawed gerbil, my butt. That I should
+Yeah, I'm sure it is, and I'm sure a lot of your members end up in the hospital too. Goodbye, you're out of here. Mystical Order of the Declawed Gerbil, my butt. That I should have said.
 
 [00:54:03] Jason Walker:  
 USA Radio Network News. I'm Jason Walker. The Justice Department coming down on airport workers who have allegedly used false documents to gain access to secure areas. We have more on that story from USA's Connie Lawn.
@@ -716,7 +717,7 @@ USA Radio Network News. I'm Jason Walker. The Justice Department coming down on 
 [00:54:48] Jason Walker:  
 Still no official word on what caused two trains to be on the same track Tuesday near Los Angeles. That collision between the commuter and freight train killed two people and hurt as many as 250. This eyewitness says he and several others immediately began to help the injured.
 
-[00:55:03] Unknown Speaker 5:  
+[00:55:03] Unknown Speaker 6:  
 We tried to get people off as quickly as we could. We commandeered a ladder and put that up. They started taking people off because I was afraid there was going to be a fire. And within a couple of minutes, the emergency units started responding.
 
 [00:55:17] Jason Walker:  
@@ -876,7 +877,7 @@ All right, that's the first cut, and that's about the Jersey Devil, and this one
 [01:16:48] Laura Leuter (recording):  
 There's just the immense curiosity that builds up behind this legend. How can it be a hoax when all of this stuff has happened? How could all of these people have seen it? Is it really the Thirteenth Child? Is it a biological creature we haven't found yet? What is it?
 
-[01:17:05] Unknown Speaker 6 (recording):  
+[01:17:05] Unknown Speaker 7 (recording):  
 The Jersey Devil has been called the official state demon of the state of New Jersey. All states have state birds, butterflies, fish, but New Jersey is the only one with a demon.
 
 [01:17:16] James McCloy (recording):  
@@ -885,7 +886,7 @@ The Jersey Devil has a number of forms. Quite a few monsters just have maybe one
 [01:17:38] Art Bell:  
 And then finally, on the scream of the Jersey Devil.
 
-[01:17:43] Unknown Speaker 7 (recording):  
+[01:17:43] Unknown Speaker 8 (recording):  
 Yeah, we're all in. Yeah, I'm good. All right, let's keep going.
 
 [01:17:47] Shawn Vogel (recording):  
@@ -894,7 +895,7 @@ All right, Laura, you hear something?
 [01:17:51] Laura Leuter (recording):  
 Yeah, I do.
 
-[01:17:53] Unknown Speaker 8 (recording):  
+[01:17:53] Unknown Speaker 9 (recording):  
 We we've come across the Jersey Devil screech a couple times collectively, the people in the group, and it sounded like machinery and a woman and an animal all combined.
 
 It sent chills up my spine.
@@ -984,7 +985,7 @@ On the international line, you're on the air. Where are you, please?
 [01:24:14] Caller 8 (George) (recording):  
 Oslo, Norway.
 
-[01:24:15] Unknown Speaker 9 (recording):  
+[01:24:15] Unknown Speaker 10 (recording):  
 Coast to Coast AM with Art Bell. Coast to Coast and worldwide.
 
 [01:25:27] Caller 9 (Kayla) (recording):  
@@ -1062,7 +1063,7 @@ No. You did order one, anchovies, right?
 [01:26:43] Caller 11 (recording):  
 No, no anchovies. I can't stand anchovies.
 
-[01:26:46] Unknown Speaker 10 (recording):  
+[01:26:46] Unknown Speaker 11 (recording):  
 Coast to Coast AM with Art Bell. Be sure to turn your radio off. Know who you're calling and know who you are.
 
 [01:26:52] Art Bell (recording):  
@@ -1184,7 +1185,7 @@ All right, let's play that segment. Here on the chupacabra, here is Bob Buck.
 [01:44:18] Bob Buck (recording):  
 Not an animal I think you'd really want to upset. Anything can kill a healthy 1,500 pound bull. Run it down and kill it. I don't think most people would really want to come face to face with it.
 
-[01:44:33] Unknown Speaker 11 (recording):  
+[01:44:33] Unknown Speaker 12 (recording):  
 And one night, we can hear rattling noises. Cages were bent in. Some of them just the wounds were in the neck. The ones that were laid on the floor, but the ones that were still in their cages, it seems like whatever it was was pulling the rabbits out of the cages.
 
 [01:44:49] Art Bell:  
@@ -1196,7 +1197,7 @@ I personally do not believe or disbelieve on the chupacabra. I take it that the 
 [01:45:16] Art Bell:  
 Okay, let's move back one more time to the actual eyewitness accounts.
 
-[01:45:21] Unknown Speaker 11 (recording):  
+[01:45:21] Unknown Speaker 12 (recording):  
 And one night, we could hear rattling noises. Cages were bent in. Some of them just the wounds were in the neck. The ones that were laid on the floor, but the ones that were still in their cages, it seems like whatever it was was pulling the rabbits out of the cages.
 
 [01:45:41] Art Bell:  
@@ -2034,7 +2035,7 @@ Okay, then we'll consider that a done deal. Stay right where you are. When we ge
 [02:51:51] Art Bell (recording):  
 Now to reserve your copy of the April issue of the one and only After Dark newsletter. Don't miss out on important information about Planet X. Could it be the harbinger of massive Earth changes in 2003? Is the Earth hollow? Why did Admiral Byrd call for military backup at the North Pole? What is going on beneath the new Denver airport? It's all in the April issue of After Dark. Call now 1-888-727-5505 and you'll get 14 issues for the price of 12. That's 2 free, free. The number again 1-888-727-5505 or subscribe online at artbell.com. Just hit the yellow library link on the left menu, the secure server where you can order the one and only After Dark newsletter. Call right now, toll free 1-888-727-5505.
 
-[02:52:47] Unknown Speaker 12 (recording):  
+[02:52:47] Unknown Speaker 13 (recording):  
 Coast to Coast AM with Art Bell. If it's important to you, it's important to him.
 
 [02:52:51] Art Bell (recording):  
@@ -2044,19 +2045,31 @@ You must really like enclosed spaces.
 Well, some. I was thinking if you could build your own coffin and get used to it.
 
 [02:53:00] Art Bell (recording):  
-People, they don't think about these things, but yeah, you could go out and buy a coffin and just sort of try to get used to it.
+People, they don't think about these things, but yeah, you could go out and buy a coffin-
 
-[02:53:05] Caller 12 (recording):  
+[02:53:04] Caller 12 (recording):  
+And just sort of-
+
+[02:53:04] Art Bell (recording):  
+And try to get used to it.
+
+[02:53:06] Caller 12 (recording):  
 Sleeping.
 
 [02:53:06] Art Bell (recording):  
-Oh, that's right. You know, spend a little recreational time in your coffin.
+You know, yeah. Oh, that's right.
+
+[02:53:08] Caller 12 (recording):  
+You know.
+
+[02:53:08] Art Bell (recording):  
+Spend a little recreational time in your coffin.
 
 [02:53:10] Caller 12 (recording):  
 Put the door down.
 
 [02:53:10] Art Bell (recording):  
-You know, when you have the urge. Every now.
+You know, when you had the urge. Every now and then.
 
 [02:53:12] Caller 12 (recording):  
 Yeah, but see, I want sound in there.
@@ -2076,14 +2089,20 @@ You mean like the sizzle, like the frying?
 [02:53:26] Art Bell (recording):  
 Like listen.
 
-[02:53:27] Caller 12 (recording):  
-I don't know if I like that sound.
+[02:53:31] Caller 12 (recording):  
+Yep. I don't know if I like that sound.
 
 [02:53:34] Art Bell (recording):  
-Well, well, you'll find out. I guess it'll last.
+Well-
 
-[02:53:38] Caller 12 (recording):  
-Look, you know how they cook you for several hours. I might get used to it
+[02:53:34] Caller 12 (recording):  
+Oh.
+
+[02:53:35] Art Bell (recording):  
+Well, you'll find out.
+
+[02:53:37] Caller 12 (recording):  
+I guess it'll last. You know how they cook you for several hours. I might get used to it and like it.
 
 [02:54:03] Jason Walker:  
 USA Radio Network News. I'm Jason Walker. Nearly 100 airport workers in Washington have been arrested, charged with falsifying security applications. Attorney General John Ashcroft.
@@ -2495,7 +2514,7 @@ Yes, and check your local listings. And June 25th at ten o'clock.
 [03:23:17] Art Bell:  
 All right. See if you can email that to me, and we'll get those times on again for the show, and we'll be right back with Peter.
 
-[03:23:59] Unknown Speaker 13 (recording):  
+[03:23:59] Unknown Speaker 14 (recording):  
 Art and special guest George Carlin.
 
 [03:24:03] George Carlin (recording):  
@@ -2507,7 +2526,7 @@ George, a twenty-five would turn entire continents over.
 [03:24:23] George Carlin (recording):  
 Ah, now you're talking, Art.
 
-[03:24:27] Unknown Speaker 13 (recording):  
+[03:24:27] Unknown Speaker 14 (recording):  
 Coast to Coast AM with Art Bell, weeknights on this station.
 
 [03:25:31] Art Bell (recording):  
@@ -2534,7 +2553,7 @@ On the international line, you're on the air. Where are you, please?
 [03:25:46] Caller 8 (George) (recording):  
 Oslo, Norway.
 
-[03:25:47] Unknown Speaker 9 (recording):  
+[03:25:47] Unknown Speaker 10 (recording):  
 Coast to Coast AM with Art Bell. Coast to Coast and worldwide.
 
 [03:25:58] Art Bell (recording):  
@@ -2603,7 +2622,7 @@ You did order one, anchovies, right?
 [03:26:41] Caller 11 (recording):  
 No, no anchovies. I can't stand anchovies.
 
-[03:26:45] Unknown Speaker 10 (recording):  
+[03:26:45] Unknown Speaker 11 (recording):  
 Coast to Coast AM with Art Bell. Be sure to turn your radio off. Know who you're calling and know who you are.
 
 [03:26:51] Art Bell (recording):  

@@ -1698,55 +1698,67 @@ Coast to coast AM with Art Bell. If it's important to you, it's important to him
 You must really like enclosed spaces.
 
 [01:52:54] Caller 12 (recording):  
-Well, Sam, I was thinking if you could build your own coffin and get used to it.
+Well, some. I was thinking if you could build your own coffin and get used to it.
 
 [01:53:00] Art Bell (recording):  
-People, they don't think about these things, but yeah, you could go out and buy a coffin
+People, they don't think about these things, but yeah, you could go out and buy a coffin-
 
 [01:53:04] Caller 12 (recording):  
-And just
+And just sort of-
 
 [01:53:04] Art Bell (recording):  
-Sort of and try to get used to.
+And try to get used to it.
 
 [01:53:06] Caller 12 (recording):  
 Sleeping.
 
 [01:53:06] Art Bell (recording):  
-Oh, that's right. You know, spend a little recreational time in your coffin.
+You know, yeah. Oh, that's right.
+
+[01:53:08] Caller 12 (recording):  
+You know.
+
+[01:53:08] Art Bell (recording):  
+Spend a little recreational time in your coffin.
 
 [01:53:10] Caller 12 (recording):  
 Put the door down.
 
 [01:53:10] Art Bell (recording):  
-You know, when you had the urge. Every now. Yeah,
+You know, when you had the urge. Every now and then.
 
 [01:53:13] Caller 12 (recording):  
-But see, I want sound in there.
+Yeah, but see, I want sound in there.
 
 [01:53:14] Art Bell (recording):  
-Coffins are generally quiet. Well,
+Coffins are generally quiet.
 
 [01:53:17] Caller 12 (recording):  
-But that doesn't go together, so I decided to be cremated instead, because it's too quiet.
+Well, but that doesn't go together, so I decided to be cremated instead, because it's too quiet.
 
 [01:53:22] Art Bell (recording):  
-Well, there's a kind of sound with cremation
+Well, there's a kind of sound with cremation too.
 
 [01:53:24] Caller 12 (recording):  
-Too. You mean like the sizzle, like the cry?
+You mean like the sizzle, like the frying?
 
 [01:53:26] Art Bell (recording):  
 Like listen.
 
-[01:53:28] Caller 12 (recording):  
-Yes. I don't know if I like that sound.
+[01:53:31] Caller 12 (recording):  
+Yep. I don't know if I like that sound.
 
 [01:53:34] Art Bell (recording):  
-Well, well, you'll find out. I guess it'll
+Well-
 
-[01:53:38] Caller 12 (recording):  
-It'll last. You know how they cook you for several hours, and I get used to it and like
+[01:53:34] Caller 12 (recording):  
+Oh.
+
+[01:53:35] Art Bell (recording):  
+Well, you'll find out.
+
+[01:53:37] Caller 12 (recording):  
+I guess it'll last. You know how they cook you for several hours. I might get used to it and like it.
 
 [01:54:03] Jason Walker:  
 USA Radio Network News. I'm Jason Walker. Former Israeli Prime Minister Benjamin Netanyahu speaking out, saying democracy must be pushed in the Arab world.
@@ -3628,25 +3640,22 @@ Military weather control, the Indiana Hum, Planet X, Earth changes, underground 
 One thing's for certain, anything can happen on Coast to Coast AM. No ands, ifs, or buts about it.
 
 [03:52:57] Caller 27 (recording):  
-I'm with the society that it's not the Masons. It's an offshoot called the Mystical Order of the Declawed Gerbil.
+I'm with a society. It's not the Masons. It's an offshoot called the Mystical Order of the Declawed Gerbil. And, uh-
 
-[03:53:05] Art Bell (recording):  
-And you lying sucker, the Mystical Order of the Declawed Gerbil, my eye! I don't believe it for a second.
+[03:53:07] Art Bell (recording):  
+You lying sucker, the Mystical Order of the Declawed Gerbil, my eye! I don't believe it for a second.
 
 [03:53:13] Caller 27 (recording):  
 Oh really?
 
 [03:53:15] Art Bell (recording):  
-Gerbil. Declawed gerbil. There's no such thing.
+Declawed gerbil. Declawed gerbil. There's no such thing.
 
 [03:53:18] Caller 27 (recording):  
 Oh yeah, we. It's a it's a rigorous process to get in.
 
 [03:53:22] Art Bell (recording):  
-Yeah, I'm sure it is, and I'm sure a lot of your members end up in the hospital too. Goodbye. You're out of here. This order of the declawed gerbil, my butt.
-
-[03:53:34] Art Bell (recording):  
-That. That I
+Yeah, I'm sure it is, and I'm sure a lot of your members end up in the hospital too. Goodbye. You're out of here. Mystical Order of the Declawed Gerbil, my butt. That I should have said.
 
 [03:54:03] Jason Walker:  
 USA Radio Network News. I'm Jason Walker. Cleanup efforts underway in Illinois following Sunday's devastating tornado. Wayne County Deputy Sheriff J.D. Fletcher.

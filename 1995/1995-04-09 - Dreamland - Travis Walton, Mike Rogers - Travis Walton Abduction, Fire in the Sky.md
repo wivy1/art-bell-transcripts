@@ -321,7 +321,7 @@ Total panic.
 It wasn't. I don't even know if it was showed in the movie two or three seconds before I hit the gas. I think I hit the gas more
 
 [00:13:17] Art Bell:  
-More-
+More or less-
 
 [00:13:17] Mike Rogers:  
 Immediately seeing him hit the ground.
@@ -504,7 +504,7 @@ Right.
 [00:23:31] Mike Rogers:  
 And so, you know, you couldn't have seen a depression from that distance. But we, you know, we- there was a slash pile, a pile of logging debris there in the middle of this clearing which Travis had been standing next to when when he'd gotten hit. And so we used that as kind of a locating device, and he wasn't anywhere in that clearing that we could see.
 
-[00:23:55] Art Bell:  
+[00:23:57] Art Bell:  
 Brother.
 
 [00:23:58] Mike Rogers:  

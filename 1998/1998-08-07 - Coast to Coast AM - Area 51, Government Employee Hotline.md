@@ -1066,10 +1066,10 @@ Ent is a military base in buried in the mountains in Colorado, and it's a nuclea
 Yes.
 
 [00:47:56] Caller 8:  
-In, I'm not sure.
+In, I'm not sure. Probably-
 
-[00:47:58] Art Bell:  
-Probably a hardened site.
+[00:47:59] Art Bell:  
+A hardened site.
 
 [00:48:01] Caller 8:  
 Yes. In 1960, early '60s, maybe 61, 62, I was a young boy, nine, ten years old, and my dad came home from work with a book on flying saucers.
@@ -1087,12 +1087,18 @@ And your dad brought it home.
 And my dad brought one home.
 
 [00:48:33] Art Bell:  
-Not supposed to do that,
+Not supposed to do that, you know.
 
 [00:48:35] Caller 8:  
-You know. And I thumbed through this thing for months, fascinated at the hundreds and hundreds of official or before.
+And I thumbed through this thing for months, fascinated at the hundreds and hundreds of official spaceship or-
 
 [00:48:47] Art Bell:  
+Reports.
+
+[00:48:47] Caller 8:  
+UFO shots.
+
+[00:48:48] Art Bell:  
 So, what have you done with all of this documentation?
 
 [00:48:52] Caller 8:  
@@ -1111,19 +1117,19 @@ Why don't you go to him and ask him?
 You're doggone right. Yeah.
 
 [00:49:20] Art Bell:  
-And if he still has that book, you and I need to talk privately. You think you could arrange
+And if he still has that book, you and I need to talk privately. You think you could arrange that?
 
 [00:49:30] Caller 8:  
-Will. I will call him and ask him if.
+I will. I will call him and ask him if.
 
 [00:49:32] Art Bell:  
-All right. If you can lay your hands on it, you either fax me or write me, or email me or get to me somehow privately, and we'll set something up.
+All right. If you can lay your hands on it, you either fax me or write me, or email me or get to me somehow privately, and we'll set something up. All right?
 
 [00:49:43] Caller 8:  
-All right.
+Okay.
 
 [00:49:44] Art Bell:  
-Okay. All right. Thank you, my friend. You take care. Ooh, I'd like to lay my hands on that. Wouldn't that be neat? We're going to take a break here at the bottom of the hour. Once again, come back and do. I have no idea what. Now don't touch that dial.
+All right. Thank you, my friend. You take care. Ooh, I'd like to lay my hands on that. Wouldn't that be neat? We're going to take a break here at the bottom of the hour. Once again, come back and do. I have no idea what. Now don't touch that dial.
 
 [00:50:02] Art Bell:  
 And by the way, I don't know about the earlier ones. They were pretty good, but this last guy, I'll bet you, he was a real thing. That's just my own call. First time caller line. You're on the air. Hi. Hello.
@@ -1393,13 +1399,31 @@ Yes.
 All right.
 
 [01:01:44] Caller 10:  
-I've got something for your consideration. Okay. In the past, you have shared with us listeners, and you and I discussed this one night over the air. If some really big catastrophe should happen, say coming in from outer space, yes, that you do a small Harvey and make a travel mic and go out and.
+I've got something for your consideration.
+
+[01:01:46] Art Bell:  
+Okay.
+
+[01:01:47] Caller 10:  
+In the past, you have shared with us listeners, and you and I discussed this one night over the air. If some really big catastrophe should happen, say coming in from outer space-
+
+[01:02:00] Art Bell:  
+Yes.
+
+[01:02:01] Caller 10:  
+That you'd do as Paul Harvey and make a traveling mic and go out and talk it in.
 
 [01:02:05] Art Bell:  
 I absolutely would. As a matter of fact, I should tell you that I now have the microphone to do that. I've got a permanent outside microphone that I'm about to mount. It was sent to me by some very nice listener, very professional outfit, but yes, in other words, if an asteroid was coming in or something, sure, what the hell? I'd go outside, take the microphone, and talk that sucker in. Why not?
 
-[01:02:29] Caller 10:  
-Well, here's something for you to consider. Next Wednesday night, Thursday morning, the moon is going to occult Saturn.
+[01:02:24] Caller 10:  
+Well, here's something for you to consider.
+
+[01:02:26] Art Bell:  
+Mm.
+
+[01:02:26] Caller 10:  
+Next Wednesday night, Thursday morning, the moon is going to occult Saturn.
 
 [01:02:32] Art Bell:  
 Which means?
@@ -1408,43 +1432,67 @@ Which means?
 Which means it's going to pass in front of Saturn.
 
 [01:02:35] Art Bell:  
-Okay. So. So far, that's not catastrophic.
+Okay.
+
+[01:02:36] Caller 10:  
+So-
+
+[01:02:37] Art Bell:  
+So far, that's not catastrophic.
 
 [01:02:39] Caller 10:  
-No, no, no, no. I hope. Say, a tune-up. Check your system out. It is quite an impression.
+No, no, no, no.
+
+[01:02:40] Art Bell:  
+I hope.
+
+[01:02:41] Caller 10:  
+Say, a tune-up. Check your system out. It is quite an impressive sight.
 
 [01:02:43] Art Bell:  
 Oh, you suggest that I would go out? Oh, how impressive! Those Saturn. I mean, you've got to have a good telescope to see that.
 
 [01:02:52] Caller 10:  
-No, no, no. You can see it through binoculars. It doesn't now when the moon occults a star, the star like winks out. I mean, it just.
+No, no, no. You can see it through binoculars.
+
+[01:02:55] Art Bell:  
+Really?
+
+[01:02:55] Caller 10:  
+It doesn't- Now when the moon occults a star, the star like winks out. I mean, it just.
 
 [01:03:00] Art Bell:  
 Yeah, I'm. I'm not sure that's dramatic enough to justify going outside. You know.
 
 [01:03:05] Caller 10:  
-Well, take a look at it anyway. Might be good practice now.
+Well, it's- Take a look at it anyway. Pretty impressive sight.
 
-[01:03:10] Art Bell:  
-If we had a big rock, say about 6 miles wide, bearing down on us. Now you're talking. Good reason for a remote. End of the world broadcast.
+[01:03:08] Art Bell:  
+Might be good practice. Now, if we had a big rock, say about 6 miles wide, bearing down on us. Now you're talking. Good reason for a remote. End of the world broadcast.
 
 [01:03:20] Caller 10:  
 Well, yeah. I think this is a tune-up.
 
 [01:03:23] Art Bell:  
-How's it tune-up? All right. Well, I'll mull that over in my mind. Thank you. On my Area 51 line, you're on the air.
+As a tune-up. All right. Well, I'll mull that over in my mind. Thank you. On my Area 51 line, you're on the air. Hello.
 
 [01:03:30] Caller 11:  
-Hello. Hello, Art. Yes. Hi. I don't have a whole lot of time.
+Hello, Art.
+
+[01:03:31] Art Bell:  
+Yes.
+
+[01:03:32] Caller 11:  
+Hi. I don't have a whole lot of time.
 
 [01:03:38] Art Bell:  
 Well, look. Let's begin by finding out whether you're using this line properly or not.
 
 [01:03:43] Caller 11:  
-Area 51. Yeah, that's-
+Area 51.
 
-[01:03:45] Art Bell:  
-Were you an employee, or are you now?
+[01:03:44] Art Bell:  
+Yeah, that's right. Were you an employee, or are you now?
 
 [01:03:47] Caller 11:  
 I a former employee.
@@ -1456,46 +1504,64 @@ Former employee.
 I was let go on a medical discharge about a week ago, and I've kind of been running across the country. Man, I don't know where to start. They're gonna they'll triangulate on this position really really soon.
 
 [01:04:09] Art Bell:  
-So you can't spend a lot of time on the phone. So give us something quick. Okay.
+So you can't spend a lot of time on the phone. So give us something quick.
 
-[01:04:16] Caller 11:  
-Okay. What we're thinking of as aliens are they're extra-dimensional beings that an earlier precursor of the space program made contact with. They are not what they claim to be. They have infiltrated a lot of aspects of the military establishment, particularly the Area 51. The disasters that are coming, they the military. I'm sorry, the government knows about them, and there's a lot of safe areas in this world that they could begin moving the population to now. Art,
+[01:04:13] Caller 11:  
+Okay. Okay. What we're thinking of as aliens are they're extra-dimensional beings that an earlier precursor of the space program made contact with. They are not what they claim to be. They have infiltrated a lot of aspects of the military establishment, particularly the Area 51. The disasters that are coming, they the military. I'm sorry, the government knows about them, and there's a lot of safe areas in this world that they could begin moving the population to now. Art,
 
 [01:05:09] Art Bell:  
 But they're not doing. They're not doing anything.
 
 [01:05:11] Caller 11:  
-They are not. They want the major population centers will be more easily controllable.
+They are not. They want the major population centers wiped out, so that the few that are left will be more easily controllable.
 
-[01:05:33] Art Bell:  
-Discharge.
+[01:05:27] Art Bell:  
+Discharged.
 
 [01:05:36] Caller 11:  
 I started getting.
 
 [01:06:00] Art Bell:  
-Well, this was certainly interesting. We are now on a backup system, everybody. A backup system, and that one caller that I had on the air. I guess we were about in the middle of his transmission, his telephone call, which was one of the strangest ones I've ever had, and the entire transmitting system by satellite went down here, and we were notified we were off the air, and it would appear to be from this end, and some sort of massive transmit failure. So we are now using a backup system to be on the air, and not that I would normally believe this kind of thing, mind you, but I can't help but wonder if somebody zapped us in some way. We'll find out. East of the Rockies, you're on the air. Hello, hello.
+Well, this was certainly interesting. We are now on a backup system, everybody. A backup system, and that one caller that I had on the air. I guess we were about in the middle of his transmission, his telephone call, which was one of the strangest ones I've ever had, and the entire transmitting system by satellite went down here, and we were notified we were off the air, and it would appear to be from this end, and some sort of massive transmit failure. So we are now using a backup system to be on the air, and not that I would normally believe this kind of thing, mind you, but I can't help but wonder if somebody zapped us in some way. We'll find out. East of the Rockies, you're on the air. Hello.
+
+[01:07:16] Caller 12:  
+Art Bell?
+
+[01:07:16] Art Bell:  
+Yes.
 
 [01:07:17] Caller 12:  
-Yes. What just happened there with the transmission?
+What just happened there with the transmission?
 
 [01:07:20] Art Bell:  
 Oh well, what happened is the transmitter here blew its cookies in some way. Something knocked us off the air, and we're on a backup system now.
 
 [01:07:30] Caller 12:  
-It's the government, or I don't know.
+It's the government, or-
 
 [01:07:34] Art Bell:  
-Has to be something though. Well, did you hear? Now you tell me because you were listening.
+I don't know!
+
+[01:07:35] Caller 12:  
+Has to be something though.
+
+[01:07:36] Art Bell:  
+Well, did you hear? Now you tell me because you were listening.
 
 [01:07:39] Caller 12:  
-That was awful strange. There was a really weird guy on the air when it went off.
+That was awful strange.
 
-[01:07:44] Art Bell:  
-Yeah.
+[01:07:41] Art Bell:  
+There was a really weird guy on the air when it went off?
 
-[01:07:45] Caller 12:  
-Real weird out. Like going, sort of sounding paranoid, schizophrenic, like crying and everything.
+[01:07:44] Caller 12:  
+Yeah. Real weirded out.
+
+[01:07:47] Art Bell:  
+Like going, sort of sounding paranoid, schizophrenic?
+
+[01:07:51] Caller 12:  
+Yeah. Like crying and everything.
 
 [01:07:53] Art Bell:  
 Yeah, yeah, yeah. And how far into the conversation was it when it went off?
@@ -1507,10 +1573,10 @@ Just a couple, about fifteen, twenty seconds, I'd say.
 Oh, you guys missed you really missed a call then, and I've got a feeling somebody didn't want you to hear it.
 
 [01:08:08] Caller 12:  
-Yeah. Because it was really strange. All of a sudden, I'm hearing Mark Fuhrman.
+Yeah. Because it was really strange. All of a sudden, I'm hearing Mark Fuhrman, and when I went out-
 
 [01:08:13] Art Bell:  
-And when I went out, well, the network, of course, went immediately to a backup tape while we tried to figure out what blew up here.
+That's right. Well, the network, of course, went immediately to a backup tape while we tried to figure out what blew up here.
 
 [01:08:20] Caller 12:  
 Uh huh.
@@ -1534,13 +1600,19 @@ To be on the air at all right now, so. Why I'm telling you.
 Am I on the air right now?
 
 [01:08:32] Art Bell:  
-You're on the air right now. Well, you better be.
+You're on the air right now.
 
-[01:08:34] Caller 12:  
-Yes.
+[01:08:33] Caller 12:  
+All right.
 
-[01:08:35] Art Bell:  
-And where are you, by the way?
+[01:08:33] Art Bell:  
+Well, you better be. Yes.
+
+[01:08:35] Caller 12:  
+And, uh-
+
+[01:08:36] Art Bell:  
+Where are you, by the way?
 
 [01:08:37] Caller 12:  
 I'm in Michigan.
@@ -1549,7 +1621,25 @@ I'm in Michigan.
 Michigan.
 
 [01:08:38] Caller 12:  
-Yeah, I called the other night, and I wanted to ask two things. Real quick. I wanted to say one thing, and I wanted to ask another. Real quick. I wanted to ask if you could play that remote viewing one when you were in while you go to Egypt. Yes. And also, I wanted to know all this stuff about like Area 51, if it's like the government's trying to put it out there like that, so like some other places aren't being watched as much.
+Yeah, I called the other night, and I wanted to ask two things.
+
+[01:08:43] Art Bell:  
+Real quick.
+
+[01:08:43] Caller 12:  
+Well, I wanted to say one thing, and I wanted to ask another.
+
+[01:08:46] Art Bell:  
+Real quick.
+
+[01:08:46] Caller 12:  
+I wanted to ask if you could play that remote viewing one when you were in while you go to Egypt.
+
+[01:08:53] Art Bell:  
+Yes.
+
+[01:08:54] Caller 12:  
+And also, I wanted to know all this stuff about like Area 51, if it's like the government's trying to put it out there like that, so like some other places aren't being watched as much.
 
 [01:09:09] Art Bell:  
 In other words, it's a big decoy. I see what you're saying. All right, thank you very much. Apparently, we are back on the air, and apparently, we'll be back after the news. I think.

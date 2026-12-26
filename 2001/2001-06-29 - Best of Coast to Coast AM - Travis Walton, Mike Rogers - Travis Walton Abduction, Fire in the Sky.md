@@ -37,8 +37,12 @@ What was that to do?
 Well, we had to thin out the trees that were damaged and diseased and whatnot after a logging operation, and pile the debris. Basically, it's just kind of an ecological program that cleans up the forest after logging and makes the trees grow better.
 
 [00:02:17] Art Bell:  
-All right, and you were the crew chief for that, right?
+All right, and you were the crew chief for that?
 
+[00:02:19] Mike Rogers:  
+Right.
+
+[00:02:20] Art Bell:  
 How big a project was it? How long were you going to be up there?
 
 [00:02:23] Mike Rogers:  
@@ -201,7 +205,13 @@ Well, I was kind of given to impulsive behavior back in those days. That certain
 They were yelling at you to come back to the truck.
 
 [00:09:56] Travis Walton:  
-Yeah, they were, you know, and getting pretty excited about that. So, you know, that kind of egged me on. So, okay, but I was having serious misgivings because as I got closer to it, it didn't take off.
+Yeah, they were, you know, and getting pretty excited about that. So, you know, that kind of egged me on. So-
+
+[00:10:03] Art Bell:  
+Okay.
+
+[00:10:04] Travis Walton:  
+But I was having serious misgivings because as I got closer to it, it didn't take off.
 
 [00:10:08] Art Bell:  
 I understand. Was there any noise?
@@ -213,10 +223,10 @@ Yeah, it was a very strange sort of a sound, a kind of a high-pitched, cyclic so
 Would you describe it? Would you describe it as real loud or just there?
 
 [00:10:31] Travis Walton:  
-Well, it was just there. Wasn't tremendously loud at first, but then when I got closer, and it suddenly got louder and started to move, and it rose up a little bit, and that really scared me. And they're
+Well, it was just there. Wasn't tremendously loud at first, but then when I got closer, and it suddenly got louder and started to move, and it rose up a little bit, and that really scared me. And-
 
 [00:10:47] Art Bell:  
-Still yelling at you, Mike. I'm sure you're still yelling at them from the truck, right?
+They're still yelling at you. Mike, I'm sure you're still yelling at them from the truck, right?
 
 [00:10:51] Mike Rogers:  
 Oh yeah.
@@ -273,7 +283,13 @@ Now that the movie depicted that real well, right there is almost identical to w
 Total panic.
 
 [00:13:38] Mike Rogers:  
-It wasn't. I don't even know if it showed in the movie two or three seconds before I hit the gas. I think I hit the gas more more immediately, seeing him hit the ground.
+It wasn't. I don't even know if it showed in the movie two or three seconds before I hit the gas. I think I hit the gas more
+
+[00:13:46] Art Bell:  
+More or less-
+
+[00:13:46] Mike Rogers:  
+Immediately, seeing him hit the ground.
 
 [00:13:48] Art Bell:  
 You thought he was dead.
@@ -368,7 +384,13 @@ Yeah, dark again.
 Right, and we're yeah we're standing there in the dark, and it was even the moonless light. There was a sliver of a moon just about to go down on the horizon, just a sliver, and it was really getting quite dark there. And so after a little bit of a hectic discussion, a wild and crazy attempt to explain what had happened to each other, just there was no sense going on there at all really. The only sensible thing was that Travis is still back there, and we don't know what happened to him. We don't know what's happening to him. We need to go back. It wasn't very brave of us to leave, and we need to go back. And finally, we just made the decision. At least Ken Peterson and I made the decision that we had to go back. Unlike the movie, where in the movie, They had the guys stand there by the road. That's one difference there. In reality, everybody elected to get back in the truck and go back rather than stand there in the dark.
 
 [00:19:03] Art Bell:  
-Oh, that's a pretty big difference. Yeah. And as a matter of fact, I would think the other guys would resent the way the movie portrayed them.
+Oh, that's a pretty big difference.
+
+[00:19:06] Mike Rogers:  
+Yeah.
+
+[00:19:06] Art Bell:  
+And as a matter of fact, I would think the other guys would resent the way the movie portrayed them.
 
 [00:19:12] Mike Rogers:  
 Well, yeah, there has been a little of that. Well, for all of us, I guess there's been the good and the bad as far as the way we looked at the movie. But this was one particular difference that made a lot of difference to me because it made it look like I was the only one that went back at all and had any, you know, know, look-see, when in reality everybody went back.
@@ -433,7 +455,13 @@ This was 90 to 100 feet away where he fell, 90 to 100 feet from the road.
 Right.
 
 [00:24:39] Mike Rogers:  
-And so, you know, you couldn't have seen a depression from that distance. But we, you know, we... there was a slash pile, a pile of logging debris there in the middle of this clearing, which Travis had been standing next to when when he'd gotten hit, and so we used that as kind of a locating device, and he wasn't anywhere in that clearing that we could see. Brother. So we just shone the light around for a while, still being very cautious, very timid, frightened, completely mentally overwrought. Just you know, emotions were at a high point.
+And so, you know, you couldn't have seen a depression from that distance. But we, you know, we... there was a slash pile, a pile of logging debris there in the middle of this clearing, which Travis had been standing next to when when he'd gotten hit, and so we used that as kind of a locating device, and he wasn't anywhere in that clearing that we could see.
+
+[00:25:04] Art Bell:  
+Brother.
+
+[00:25:05] Mike Rogers:  
+So we just shone the light around for a while, still being very cautious, very timid, frightened, completely mentally overwrought. Just you know, emotions were at a high point.
 
 [00:25:24] Art Bell:  
 You were probably in a state of shock.
