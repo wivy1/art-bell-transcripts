@@ -239,13 +239,19 @@ Well, I know. I think it's really important that a lot of this stuff gets, you k
 Persecution is a fair word.
 
 [00:32:48] Caller 2:  
-It's a fair word. So I'm just, I'm happy that you have so many listeners and that you've brought your program forward. Well, I want to say thank you, and I have will be joining the cruise on May the 5th.
+It's a fair word. So I'm just, I'm happy that you have so many listeners and that you've brought your program forward.
+
+[00:32:56] Art Bell:  
+Well-
+
+[00:32:56] Caller 2:  
+And I want to say thank you, and I have- will be joining the cruise on May the 10th.
 
 [00:33:02] Art Bell:  
-Oh, it's going to be an interesting one. Yes,
+Oh, it's going to be an interesting one.
 
 [00:33:05] Caller 2:  
-I'm really looking forward to it.
+Yes, I'm really looking forward to it.
 
 [00:33:07] Art Bell:  
 All right, I'll see you there.
@@ -812,7 +818,7 @@ Well, that's the last one at 65 million years ago, the Cretaceous extinction tha
 What are those?
 
 [01:18:53] Lloyd Pye:  
-Any well, one of them is called the Triassic. That was the first big one, the Permian at 225, wiped out most, like 90, 95. But the point is, at the end of each time, here's what you get in the fossil record: you have a few thousand years where nothing happens. It's just sort of nothing going on. Earth is allowed to sort of restabilize itself, and then suddenly species begin to appear like popcorn, just like they did in the first time they came, which was the Cambrian explosion. And Darwin has really have to dance around the Cambrian explosion and all these other things, because what happens is this: suddenly, in a very, very short time, the ecological niches are being refilled by fully formed, ready to go males, females, predators, prey, armor, fangs, whatever. At every level, they come whole cloth, ready to go, ready to reproduce. And what I call it in the book, what I say, and I know that this is going to make it a chuckle out of you. I say it's like cosmic dump trucks are out there, and they get the word that hey, life needs a new batch of. I mean, Earth needs a new batch of life.
+Any well, one of them is called the Triassic. That was the first big one, the Permian at 225, wiped out most, like 90, 95%. But the point is, at the end of each time, here's what you get in the fossil record: you have a few thousand years where nothing happens. It's just sort of nothing going on. Earth is allowed to sort of restabilize itself, and then suddenly species begin to appear like popcorn, just like they did in the first time they came, which was the Cambrian explosion. And Darwin has really have to dance around the Cambrian explosion and all these other things, because what happens is this: suddenly, in a very, very short time, the ecological niches are being refilled by fully formed, ready to go males, females, predators, prey, armor, fangs, whatever. At every level, they come whole cloth, ready to go, ready to reproduce. And what I call it in the book, what I say, and I know that this is going to make it a chuckle out of you. I say it's like cosmic dump trucks are out there, and they get the word that hey, life needs a new batch of. I mean, Earth needs a new batch of life.
 
 [01:20:03] Art Bell:  
 Now you're back to creationism.

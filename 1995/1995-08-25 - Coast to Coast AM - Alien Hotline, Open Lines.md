@@ -89,13 +89,13 @@ Anyway, I called about Bob Packwood.
 Yeah, and that's something.
 
 [00:23:14] Caller 1 (Owen):  
-No, I think you're 100 right about this, but I could really care less if he gets the boot.
+No, I think you're 100% right about this, but I could really care less if he gets the boot.
 
 [00:23:20] Art Bell:  
 Really?
 
 [00:23:20] Caller 1 (Owen):  
-What I'm saying.
+Know what I'm saying?
 
 [00:23:21] Art Bell:  
 Well, I again, what I did say is I simply think it is a smart move on his part. And besides, I admit to curiosity. I mean, what did Packwood do? He stole an occasional kiss, or was this real sexual molestation of some sort? Did he rub shoulders? Did he? What did he really do? I don't really know. I've just heard allegations of kissing. You know, I'm not sure a man's career ought to be buried on a kiss.

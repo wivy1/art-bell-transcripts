@@ -361,10 +361,10 @@ If you ever want to come down, there's a big event that's going on September 4th
 Well, you know what some of the rep of regular wrestling was. I mean, so
 
 [00:30:33] Joe Rogan:  
-Of course, regular wrestling is entertainment. It's a choreographed entertainment show, no different than a play. And a lot of people love it. It's not my cup of tea, but a lot of people really enjoy it because it's fun and it's crazy and it's wild. The UFC is very different. It's a much more primal experience and it is absolutely 100 non-scripted and real.
+Of course, regular wrestling is entertainment. It's a choreographed entertainment show, no different than a play. And a lot of people love it. It's not my cup of tea, but a lot of people really enjoy it because it's fun and it's crazy and it's wild. The UFC is very different. It's a much more primal experience and it is absolutely 100% non-scripted and real.
 
 [00:30:55] Art Bell:  
-So, kind of like Fear Factor. Some ways.
+So, kind of like Fear Factor. Some ways, I guess.
 
 [00:30:59] Joe Rogan:  
 Fear Factor was scripted in the sense of we knew what the stunts would be, but as far as the reactions, yes, exactly.

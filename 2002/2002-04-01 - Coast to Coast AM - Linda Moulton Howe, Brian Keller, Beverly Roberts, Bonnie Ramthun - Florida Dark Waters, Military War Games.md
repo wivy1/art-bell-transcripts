@@ -188,13 +188,25 @@ Holy smokes!
 Yeah, nobody had expected that anything like that would happen, and in fact, half of the drinking water for New York City comes from these three reservoirs in the Delaware River watershed, and all three right now on April 1 have less than half their normal water levels. Now, this means that we're just starting into what's going to be five months of increasing temperatures. What is going to happen in Manhattan? Well, the mayor last week declared a drought emergency. That is the most severe that the mayor or a governor can declare. The governor of Pennsylvania in February declared 17 counties here in drought emergencies from Maine and New Hampshire. People have been spending huge amounts of money trying to drill new wells to find water because the ground table water has lowered so much that wells have been drying up. They're estimating that over 1,000 wells in Maine alone are now dry. We've got all the specific data that is coming in. That apparently an El Nino is brewing, and when an El Nino kicks in, which would be over the next 6 to 12 months if it really takes hold, one of the things that almost always happens is that the East Coast gets drier and warmer, while the Southeast and Texas get wetter. And already that pattern seems to have been developing. And I talked. If you want to hear, it's very brief. But I talked with Bill Douglas. He's an executive director in the Upper Delaware Council up in New York about what is happening with the reservoirs and how serious this could get?
 
 [00:36:46] Art Bell:  
-Oh yes, by all means, Linda. Go ahead. We go. Yeah, Bill Douglas. Yeah.
+Oh yes, by all means, Linda. Go ahead.
+
+[00:36:48] Linda Moulton Howe:  
+Here we go.
+
+[00:36:48] Art Bell:  
+We're short on time, but let her rip.
+
+[00:36:49] Linda Moulton Howe:  
+Yeah, Bill Douglas.
+
+[00:36:50] Art Bell:  
+Yeah.
 
 [00:36:55] Bill Douglas (recording):  
 These reservoirs have gone to extremely low capacities over the past several months. As a matter of fact, back in probably December, the one reservoir was down to approximately 3% of its capacity.
 
 [00:37:12] Linda Moulton Howe (recording):  
-Only three.
+Only 3%?
 
 [00:37:12] Bill Douglas (recording):  
 Only 3%. Yes, that's the Cannonsville Reservoir.
@@ -203,7 +215,7 @@ Only 3%. Yes, that's the Cannonsville Reservoir.
 That would mean you were seeing mud a lot in the bottom.
 
 [00:37:18] Bill Douglas (recording):  
-Oh, definitely, definitely. I think the lowest I'd ever heard it go down to in the past was approximately 17%. Typically, there'd be a couple feet of snow up in the Cascade Mountains, and that would come out, you know, in the spring rains of March and April and May. But right now, there's little to no snowpack in the mountains.
+Oh, definitely, definitely. I think the lowest I'd ever heard it go down to in the past was approximately 17%. Typically, there'd be a couple feet of snow up in the Catskill Mountains, and that would come out, you know, in the spring rains of March and April and May. But right now, there's little to no snowpack in the mountains.
 
 [00:37:47] Linda Moulton Howe (recording):  
 Now, what is the demand for water in the New York City area?

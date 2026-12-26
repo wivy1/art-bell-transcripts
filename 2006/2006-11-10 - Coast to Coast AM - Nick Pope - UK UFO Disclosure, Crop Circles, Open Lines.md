@@ -1275,22 +1275,19 @@ Yeah, like I see decades.
 You could be correct. Yeah, you could be correct.
 
 [02:26:56] Caller 13 (Reverend Chuck Roast):  
-I see Canada in Afghanistan, and I think the troops are great. I support them 100. But what they're doing there, I don't know. I mean, it's a civilization that was based on warlords from day one, and just to bring in democracy and say, this is what you want right now, it's a hard sell.
+I see Canada in Afghanistan, and I think the troops are great. I support them 100%. But what they're doing there, I don't know. I mean, it's a civilization that was based on warlords from day one, and just to bring in democracy and say, this is what you want right now, it's a hard sell.
 
 [02:27:17] Art Bell:  
-I agree with you.
+I agree with you. It's a hard sell, and it may not be the thing that ultimately-
 
 [02:27:18] Caller 13 (Reverend Chuck Roast):  
-It's a hard sell, and it may not be the thing that ultimately.
-
-[02:27:22] Caller 13 (Reverend Chuck Roast):  
-I'm listening on the big 640 Toronto AM, and everybody who listens on it, call in because they need to know we're there.
+Anyway, thanks for taking my call, Art, and I'm listening on the big 640 Toronto AM, and everybody who listens on it, call in because they need to know we're there.
 
 [02:27:30] Art Bell:  
-Okay,
+Okay, buddy.
 
 [02:27:30] Caller 13 (Reverend Chuck Roast):  
-We don't do ratings in Toronto at night.
+Because we don't do ratings in Toronto at night.
 
 [02:27:33] Art Bell:  
 Oh, okay. All right, everybody who listens, by all means, then call in. No, it's not going to be quick, and the American people are not in the mood, nor have we ever been for things that are slow. That's really what happened in Vietnam, you know. Television every night, we watched what happened every night, and eventually we ran out of patience. And you know, clearly you can see the American people are running out of patience with Iraq. Question is, what's going to happen if we do leave? If we just decide to throw up our hands, lay down our arms, and leave, what is that going to mean for the future of America? It's a doggone good question. Maybe that's what we ought to be debating. If we do leave, where are we? What's going to happen? On the international line from Alberta, Alan, You're on the air.

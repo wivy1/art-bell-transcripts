@@ -36,22 +36,28 @@ Oh, yes.
 I'm wondering. First of all, let's assume they're what they profess to be. They're not staged or anything.
 
 [00:12:59] Art Bell:  
-I looked very closely at them. They appear real to me. Yeah. What do you think?
+I looked very closely at them. They appear real to me.
+
+[00:13:03] Caller 1 (Raymond):  
+Yeah, I-
+
+[00:13:03] Art Bell:  
+What do you think?
 
 [00:13:04] Caller 1 (Raymond):  
-Oh, yeah, 100. I think they're what they say they are.
+Oh, yeah, 100%. I think they're what they say they are.
 
 [00:13:08] Art Bell:  
 Yeah.
 
 [00:13:08] Caller 1 (Raymond):  
-Are people now going to look at those and say?
+Are people now going to look at those and say-
 
 [00:13:11] Art Bell:  
 I don't know.
 
 [00:13:12] Caller 1 (Raymond):  
-They're being mistreated.
+They're being mistreated?
 
 [00:13:12] Art Bell:  
 Yeah, I don't know.

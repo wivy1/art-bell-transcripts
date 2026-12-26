@@ -53,7 +53,13 @@ Oh.
 That's the death wish.
 
 [00:09:30] Art Bell:  
-Yeah, that is a death wish, kind of, isn't it? Because any any that means any natural thing that comes along. Oh, like the bird flu, for example, which has what about a 75 mortality rate? They would feel what that it would be wrong to try and stop it because it might be part of this rapture,
+Yeah, that is a death wish, kind of, isn't it? Because-
+
+[00:09:32] Whitley Strieber:  
+It is.
+
+[00:09:32] Art Bell:  
+Any, any, that means any natural thing that comes along. Oh, like the bird flu, for example, which has, what, about a 75% mortality rate? They would feel what that it would be wrong to try and stop it because it might be part of this rapture,
 
 [00:09:48] Whitley Strieber:  
 Exactly part of the end times.

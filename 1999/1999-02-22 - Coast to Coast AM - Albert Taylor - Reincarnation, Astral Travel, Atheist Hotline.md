@@ -3109,7 +3109,7 @@ Well, you know what's amazing? You know, if you look at a lot of things, Art, es
 Yep. Yep.
 
 [02:41:25] Albert Taylor:  
-Well, it wasn't until in the last maybe two or three decades that people have been coming forward and talking about near-death experiences. And in the near-death experience, they've been talking about the panoramic past life review. So it's just it's still not 100, but all of these stories about this type of thing and being able to put it together, no matter what the people believe, tends to point towards something going on. Whether we can define it or identify it, you know, remains to be seen.
+Well, it wasn't until in the last maybe two or three decades that people have been coming forward and talking about near-death experiences. And in the near-death experience, they've been talking about the panoramic past life review. So it's just- it's still not 100%, but all of these stories about this type of thing and being able to put it together, no matter what the people believe, tends to point towards something going on. Whether we can define it or identify it, you know, remains to be seen.
 
 [02:41:55] Art Bell:  
 You and I have only one really major area of disagreement.

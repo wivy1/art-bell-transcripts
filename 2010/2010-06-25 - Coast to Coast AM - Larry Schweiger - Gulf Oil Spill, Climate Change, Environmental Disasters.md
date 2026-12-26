@@ -476,10 +476,10 @@ Well, if you go back to the time you just talked about, when the levels were tha
 Well, you know, I'm not sure about you, but I'm not a big fan of eating ferns and that sort of thing. I prefer other crops and other food sources, and I you know, in ancient times, the number of plant species were limited because the amount of light available was greatly diminished. Today, we have plant species that can tolerate and, in fact, thrive in the in different climatic conditions. So, you know, I think the important thing is that we're you know we're moving out of the paradigm that has made all that we know possible, and we're moving into an unknown future paradigm of warmer Earth and much more robust storm activities, and certainly we're going to be going into a period where we continue to melt ice from the mountain tops and from places like Greenland and Antarctica, and where we lose the floating ice that we once had in the Arctic region. So, you know these are fundamental changes to the planet and-
 
 [01:34:51] Art Bell:  
-Very fundamental. Yeah, if you look at pictures of the Arctic from I don't know 40 years ago and look at them now, it's like 40 or better of the ice is gone.
+Very fundamental. Yeah, if you look at pictures of the Arctic from I don't know 40 years ago and look at them now, it's like 40% or better of the ice is gone.
 
 [01:35:02] Larry Schweiger:  
-Yep.
+Yeah. Yep.
 
 [01:35:03] Art Bell:  
 It's really shocking. People don't want to see that sort of thing anyway. Let's go ahead and tackle a really tough one just before the big Copenhagen conference, we all know there was a break-in to the data center at the University of East Anglia, releasing what 1,000 emails or something from various climate scientists, 3,000 other climate-related documents. The well-timed break-in, carefully parsed communications documents, and well-crafted attack messages presented a picture of climate change was a big scientific hoax. Now, was this a well-planned and executed cyber attack? Could it be part of a larger effort to avoid addressing an international climate treaty? Did this, did it in fact, disrupt the climate conference as apparently intended? Did it disrupt it?
