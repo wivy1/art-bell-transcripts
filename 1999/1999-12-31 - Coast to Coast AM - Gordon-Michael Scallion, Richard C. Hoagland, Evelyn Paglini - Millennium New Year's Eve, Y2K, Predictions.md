@@ -2199,7 +2199,13 @@ Correct. And Bernard Shaw, I think that's his name.
 Yes, yes, Bernard Shaw.
 
 [03:26:49] Caller 11:  
-Who's who's on the CNN, asked the reporter from the Pentagon, "Don't you think it's rather odd for this sort of thing to appear?" And they couldn't give any response. But I just wanted to warn you to let you know that that just happened right now. They didn't specify what was going on, but Bernard, do that. It's strange that this is happening tonight, and given last night with our President Yeltsin resigning, coincidentally, and now this strange report.
+Who's who's on the CNN, asked the reporter from the Pentagon, "Don't you think it's rather odd for this sort of thing to appear?" And they couldn't give any response. But I just wanted to warn you to let you know that that just happened right now. They didn't specify what was going on, but Bernard, do that. It's strange that this is happening tonight, and given last night with our President Yeltsin resigning, coincidentally, and now-
+
+[03:27:11] Art Bell:  
+Yeah, yeah, yeah.
+
+[03:27:11] Caller 11:  
+this strange report.
 
 [03:27:12] Art Bell:  
 Yeah.
@@ -3359,7 +3365,7 @@ We're I work night I work nights. I'm a heavy equipment operator. I work nights,
 Well, thank her for me, please.
 
 [04:15:07] Caller 25 (Doug):  
-Well, she's listening on the other radio, on the other end of the house. She's just dead.
+Well, she's listening on the other radio, on the other end of the house. You just did.
 
 [04:15:12] Art Bell:  
 What's her first name?
@@ -3368,7 +3374,19 @@ What's her first name?
 Benny.
 
 [04:15:14] Art Bell:  
-Benny. All right. Well, you just said hi to her. Okay. Thank you. Thank you, sir. And a happy New Year to you. Well, now Hawaii and our Alaskan friends await. I understand that finally, it is so cold in some parts of Alaska with ice fog that they're not going to be able to fire off the fireworks. Is that true? Remember, on our international line, if you would like to reach us from somewhere else in the world, simply get hold of the AT&T operator, and have her call 800-893-0903. And on the first-time caller line, you're on the air.
+Benny. All right. Well, you just said hi to her.
+
+[04:15:17] Caller 25 (Doug):  
+Okay.
+
+[04:15:17] Art Bell:  
+Thank you.
+
+[04:15:18] Caller 25 (Doug):  
+Thank you, sir.
+
+[04:15:18] Art Bell:  
+And a happy New Year to you. Well, now Hawaii and our Alaskan friends await. I understand that finally, it is so cold in some parts of Alaska with ice fog that they're not going to be able to fire off the fireworks. Is that true? Remember, on our international line, if you would like to reach us from somewhere else in the world, simply get hold of the AT&T operator, and have her call 800-893-0903. And on the first-time caller line, you're on the air.
 
 [04:15:56] Caller 26 (Chris):  
 Hi. Hi, Art.
@@ -3746,16 +3764,22 @@ Well, it's a sure bet, all right.
 Okay. I wish you and all of yours the best. I enjoy your shows so much. You're a breath of fresh air in this world.
 
 [04:24:18] Art Bell:  
-Well, I'm here anyway. Thank you. Take care. Wildcard line, you're on the air. Hello.
+Well, I'm air anyway. Thank you. Take care. Wildcard line, you're on the air. Hello.
 
 [04:24:23] Caller 30 (Damien):  
 Hello, Art Bell.
 
 [04:24:24] Art Bell:  
-Yes. Happy New Year.
+Yes.
+
+[04:24:25] Caller 30 (Damien):  
+Happy New Year.
+
+[04:24:26] Art Bell:  
+Same to you.
 
 [04:24:27] Caller 30 (Damien):  
-Same to you. This is Damien calling you from the east.
+This is Damien calling you from the east.
 
 [04:24:29] Art Bell:  
 Ah, Damien, the evil one.
@@ -3989,13 +4013,25 @@ Yeah?
 Yeah, they would. You're right. You want to make a prediction?
 
 [04:32:22] Caller 31 (Jessica):  
-I can't really think of anything. I think that there's something going to go on with Russia within the next 90 days, but I don't know what it's going to be.
+I can't really think of anything. I think that there's something going to go on with Russia within the next 90 days, but I don't know what-
+
+[04:32:30] Art Bell:  
+Yeah.
+
+[04:32:30] Caller 31 (Jessica):  
+it's going to be.
 
 [04:32:31] Art Bell:  
-Well, probably nothing very good. All right. Thanks for the call. Take care. Wildcard line, you're on the air, hon.
+Well, probably nothing very good. All right. Thanks for the call.
+
+[04:32:36] Caller 31 (Jessica):  
+Bye.
+
+[04:32:36] Art Bell:  
+Take care. Wildcard line, you're on the air. Hi.
 
 [04:32:38] Caller 32:  
-Hi. I just wanted to take the challenge.
+Hi. I just wanted to take your challenge.
 
 [04:32:42] Art Bell:  
 You really think you could do it?
@@ -4003,8 +4039,11 @@ You really think you could do it?
 [04:32:43] Caller 32:  
 No.
 
+[04:32:45] Art Bell:  
+Well then, I mean-
+
 [04:32:45] Caller 32:  
-Well then. But I would try.
+But I would try.
 
 [04:32:47] Art Bell:  
 Are you good?
@@ -5174,13 +5213,31 @@ That's right. That's uh, that's one. Oh, you're playing older stuff now. Okay, y
 If you had kept on with the '60s stuff, it would have been no, no problem.
 
 [05:07:54] Art Bell:  
-Well, I know, but I was beginning to see my hundred fluttering away. No. Yeah. I'll see you later. All right, bye. All right, bye. First-time caller line, you're on the air. Hello.
+Well, I know, but I was beginning to see my hundred fluttering away.
+
+[05:07:57] Caller 43:  
+No. Yeah.
+
+[05:07:59] Art Bell:  
+I'll see you later.
+
+[05:08:00] Caller 43:  
+All right, bye.
+
+[05:08:00] Art Bell:  
+All right, bye. First-time caller line, you're on the air. Hello.
 
 [05:08:04] Caller 44:  
 Hi, Art.
 
 [05:08:05] Art Bell:  
-Hi. Happy New Year. Happy New Year to you as well.
+Hi.
+
+[05:08:05] Caller 44:  
+Happy New Year.
+
+[05:08:06] Art Bell:  
+Happy New Year to you as well.
 
 [05:08:06] Caller 44:  
 I have some news and a prediction.
@@ -5510,7 +5567,7 @@ Yeah, I was wondering if you ever got around to playing those back to back.
 Well, sure, probably I will.
 
 [05:24:21] Caller 46 (Tom):  
-Okay, Art. Listen, you're gonna want to have a good new year and best of luck.
+Okay, Art. Listen, you and Ramona have a good new year and best of luck.
 
 [05:24:23] Art Bell:  
 Thank you so much. Same to you. West of the Rockies, you're on the air. Hello.
@@ -6083,13 +6140,31 @@ This kind of we had a Chinook last week. They got up to thirty-four. I
 Got heard that everybody actually was complaining.
 
 [05:49:59] Caller 49 (Chris):  
-Yeah, well, they got up to fifty above in North Pole. A friend of mine likes
+Yeah, well, they got up to fifty above in North Pole. A friend of mine likes fifty below, so he was kind of upset.
 
-[05:50:03] Art Bell:  
-Fifty below, so he was kind of actually fifty above at North Pole is pretty scary. Yeah, I appreciate your call, sir. All right, thank you. Thank you, and that was prediction number seventy-one. East of the Rockies, you're on the air. Hi.
+[05:50:05] Art Bell:  
+Actually, fifty above at North Pole is pretty scary.
+
+[05:50:08] Caller 49 (Chris):  
+Yeah.
+
+[05:50:09] Art Bell:  
+I appreciate your call, sir.
+
+[05:50:10] Caller 49 (Chris):  
+All right, thank you.
+
+[05:50:11] Art Bell:  
+Thank you, and that was prediction number seventy-one. East of the Rockies, you're on the air. Hi.
 
 [05:50:17] Caller 50:  
-Who are? Hello. How are you?
+'Lo, Art.
+
+[05:50:18] Art Bell:  
+Hello.
+
+[05:50:18] Caller 50:  
+How are you?
 
 [05:50:19] Art Bell:  
 Oh, quite well.
@@ -6302,13 +6377,79 @@ No kidding. Uh, welcome. Proceed.
 I predict for the population of Pahrump to increase thirty thousand more.
 
 [06:04:00] Art Bell:  
-Thirty thousand in one year? Double. Oh man. You could be right. The freeway. Yeah. Freeway is why. Yeah, I know. Population of Pahrump doubles in one year. That would be too much.
+Thirty thousand in one year?
 
-[06:04:19] Art Bell:  
+[06:04:03] Caller 52 (Dave):  
+Double.
+
+[06:04:05] Art Bell:  
+Oh man. You could be right.
+
+[06:04:09] Caller 52 (Dave):  
+The freeway.
+
+[06:04:11] Art Bell:  
+Yeah.
+
+[06:04:11] Caller 52 (Dave):  
+Freeway is why.
+
+[06:04:12] Art Bell:  
+Yeah, I know. Population of Pahrump doubles in one year. That would be too much.
+
+[06:04:21] Caller 52 (Dave):  
 Yeah.
 
 [06:04:21] Art Bell:  
-You could be right. Yeah, looks like it's going that way. Me? You know what I want? Where the hell is our Walmart? If we had a Walmart out here, life would be complete. It's supposed to be on its way a couple of times. I know, I know. I've heard all the rumors, but I don't see any ground moving around for a Walmart yet. I think that's where the population, when it comes in, that's what'll come with it. I appreciate your call, sir. Thank you, thank you. Oh, by the way, that's number seventy-four. Okay, and maybe we can get that pizza punch. Marketed for next year. We'll see what we can do. Okay. All right. Take care. East of the Rockies, you're on the air. Hi. Ooh. Now that did not sound good at all. What the hell was that? West of the Rockies, you're on the air.
+But you could be right.
+
+[06:04:23] Caller 52 (Dave):  
+Yeah, looks like it's going that way.
+
+[06:04:25] Art Bell:  
+Me? You know what I want?
+
+[06:04:27] Caller 52 (Dave):  
+That?
+
+[06:04:28] Art Bell:  
+Walmart. Where the hell is our Walmart? If we had a Walmart out here, life would be complete.
+
+[06:04:37] Caller 52 (Dave):  
+It's supposed to have been on its way a couple of times.
+
+[06:04:39] Art Bell:  
+Yeah, I know, I know. I've heard all the rumors, but I don't see any ground moving around for a Walmart yet.
+
+[06:04:46] Caller 52 (Dave):  
+Well, I think that's where the population, when it comes in, that's what'll come with it.
+
+[06:04:51] Art Bell:  
+I appreciate your call, sir.
+
+[06:04:52] Caller 52 (Dave):  
+Thank you.
+
+[06:04:52] Art Bell:  
+Thank you. Oh, by the way, that's number seventy-four. All right?
+
+[06:04:56] Caller 52 (Dave):  
+Okay, and maybe you can get that pizza punch-
+
+[06:05:02] Art Bell:  
+Pizza punch, yeah.
+
+[06:05:02] Caller 52 (Dave):  
+marketed for next year.
+
+[06:05:04] Art Bell:  
+We'll see what we can do.
+
+[06:05:05] Caller 52 (Dave):  
+Okay.
+
+[06:05:05] Art Bell:  
+All right. Take care. East of the Rockies, you're on the air. Hi. Ooh. Now that did not sound good at all. What the hell was that? West of the Rockies, you're on the air.
 
 [06:05:18] Caller 53 (Barney):  
 Yeah, Happy New Year, Art.
@@ -6533,28 +6674,58 @@ Well, a lot of these things are done when there's something else taking up all t
 Well, it did. You're right, but in a way, it also it scared the hell out of me. I mean, here I was the night before, and the millennium was just breaking when Yeltsin went on TV and resigned, and do you think he resigned or was resigned?
 
 [06:12:53] Caller 57 (Olan):  
-Well, I think that he was resigned because they need to win that war in Chechnya and get those oil fields. And if if we're going to have a new world order next year, we need a younger, more energetic leader of the Soviet Union. I mean, we're not going to have a new world order.
+Well, I think that he was resigned because they need to win that war in Chechnya and get those oil fields. And if if we're going to have a new world order next year, we need a younger, more energetic leader of the Soviet Union. I mean, Russia.
 
-[06:13:11] Art Bell:  
-Well, I hope not. I think you're right about Chechnya, but I don't think you're right about the new world order. Well, thank you very much for. Nevertheless, your prediction is registered number seventy-eight.
+[06:13:09] Art Bell:  
+We're not going to have a new world order.
+
+[06:13:11] Caller 57 (Olan):  
+Well, I hope not.
+
+[06:13:12] Art Bell:  
+Nah. I think you're right about Chechnya, but I don't think you're right about the new world order.
+
+[06:13:18] Caller 57 (Olan):  
+Well, thank you very much for-
+
+[06:13:22] Art Bell:  
+Nevertheless, your prediction is registered number seventy-eight.
 
 [06:13:25] Caller 57 (Olan):  
 Oh, good.
 
 [06:13:26] Art Bell:  
-All right, thank you. You bet. International line, you're on the air. Hello.
+All right?
+
+[06:13:27] Caller 57 (Olan):  
+Thank you.
+
+[06:13:27] Art Bell:  
+You bet. International line, you're on the air. Hello.
 
 [06:13:30] Caller 58:  
-Oh, hi, Eric.
+Oh, hi, Art.
 
 [06:13:32] Art Bell:  
-Hi. Calling from Canada. Yes, sir. Vancouver Island. Okay.
+Hi.
+
+[06:13:32] Caller 58:  
+Calling from Canada.
+
+[06:13:33] Art Bell:  
+Yes, sir.
+
+[06:13:34] Caller 58:  
+Vancouver Island.
+
+[06:13:35] Art Bell:  
+Okay.
 
 [06:13:36] Caller 58:  
 Has anybody mentioned the royal family tonight?
 
 [06:13:39] Art Bell:  
-I know.
+Uh, no.
 
 [06:13:40] Caller 58:  
 Okay. Well, I'm going to say that Prince Charles becomes king this year.
@@ -6734,19 +6905,25 @@ I hear you. Well, listen, now you qualify, I think, as my most remote caller of 
 Well, thank you, Art, and it's great it's great talking to you, and keep it up.
 
 [06:17:57] Art Bell:  
-Well, listen, tell everybody from the middle of nowhere. Good night, because
+Well, listen, tell everybody from the middle of nowhere. Good night, because the show-
 
 [06:18:01] Caller 59 (Ron):  
-The show. Well, you know we were going to have a big New Year's party tonight, but everybody had to cancel because it was too cold for the snow machines and the dog sleds tonight. So, that's true. We were going to have a log cabin party about 15 miles from here, and my friends Bill and Cheryl canceled out.
+Well, you know we were going to have a big New Year's party tonight, but everybody had to cancel because it was too cold for the snow machines and the dog sleds tonight. So-
+
+[06:18:10] Art Bell:  
+That's cold.
+
+[06:18:11] Caller 59 (Ron):  
+We were going to have a log cabin party about 15 miles from here, and my friends Bill and Cheryl canceled out.
 
 [06:18:16] Art Bell:  
 Well, tell them good night.
 
 [06:18:18] Caller 59 (Ron):  
-Okay, Art. Good night. Good night.
+Okay, Art. Good night.
 
-[06:18:21] Art Bell:  
-That's it, folks. That's eight hours in a row.
+[06:18:19] Art Bell:  
+Good night. That's it, folks. That's eight hours in a row.
 
 [06:18:23] Ramona Bell:  
 Boy, long haul.

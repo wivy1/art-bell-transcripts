@@ -277,13 +277,25 @@ Well, if I told you that, there'd be no mystery at all, would there?
 How about Pavel? Why don't you ask Pavel?
 
 [00:36:26] Art Bell:  
-Ask Pavel. That's it, Pavel. Yeah, that's it. It's Pavel.
+Ask Pavel. That's it, Pavel.
+
+[00:36:28] Caller 5 (the Anarchist):  
+Yeah, that's it.
+
+[00:36:29] Art Bell:  
+There you go. It's Pavel.
 
 [00:36:29] Caller 5 (the Anarchist):  
 Where's Art Bell? I want Art Bell back.
 
 [00:36:31] Art Bell:  
-He's in Beijing. And he bet he is. Bye. Goodbye. East of the Rockies, you're on the air. Good morning.
+He's in Beijing.
+
+[00:36:32] Caller 5 (the Anarchist):  
+And you bet he is. Bye.
+
+[00:36:34] Art Bell:  
+Goodbye. East of the Rockies, you're on the air. Good morning.
 
 [00:36:38] Caller 6 (Joe):  
 Yes, Joe in Wichita Falls, Texas.
@@ -3040,13 +3052,31 @@ Oh, so you went to like a junior college and received a A?
 University of Maryland.
 
 [03:07:27] Caller 50 (Ken):  
-Oh, really? I was always curious about that. Okay, Art. Well, you have a good morning.
+Oh, really?
+
+[03:07:28] Art Bell:  
+Mm-hmm.
+
+[03:07:29] Caller 50 (Ken):  
+I was always curious about that. Okay, Art. Well, you have a good morning.
 
 [03:07:32] Art Bell:  
-Thank you. Thank you. See you later. Let's see. Going here west of the Rockies. You're on the air. Good morning.
+Thank you.
+
+[03:07:33] Caller 50 (Ken):  
+Thank you.
+
+[03:07:34] Art Bell:  
+See you later. Let's see. Going here west of the Rockies. You're on the air. Good morning.
 
 [03:07:44] Caller 51:  
-Good morning. Hello. I'm calling from KENI up here in Anchorage,
+Good morning.
+
+[03:07:44] Art Bell:  
+Hello.
+
+[03:07:45] Caller 51:  
+I'm calling from KENI up here in Anchorage,
 
 [03:07:47] Art Bell:  
 Anchorage, Alaska.
