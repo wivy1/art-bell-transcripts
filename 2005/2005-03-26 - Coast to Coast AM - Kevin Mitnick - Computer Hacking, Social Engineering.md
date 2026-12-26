@@ -1283,7 +1283,7 @@ No, no, no. I mean,
 Why would they
 
 [01:39:30] Kevin Mitnick:  
-Let you? Not working for them, actually. You know, being able to use technology and computers-they were they-they weren't concerned about the "quote unquote" threat I posed, as they were concerned about their the how the their image in the in the court of public opinion.
+Let you? Not working for them, actually. You know, being able to use technology and computers-they were they-they weren't concerned about the "quote unquote" threat I posed, as they were concerned about their the how the their image in the court of public opinion.
 
 [01:39:46] Art Bell:  
 Yeah.
@@ -2681,7 +2681,7 @@ Mean there's no what
 Happens.
 
 [02:51:51] Kevin Mitnick:  
-I know exactly what you're talking about, and you're absolutely right. I have a colleague I had an office here in Los- in Los Angeles, and it's an office space, you know, for for tech for tech companies, and they share the same network. And when one of those companies gets hit, it drags down the network for everyone, and usually it's because of the same thing, you know, of the peer to peer networks. In businesses, you basically just restrict it by blocking out the firewall, but at the consumer level, like you know, it's running products, I guess, like PestPatrol, hopefully, and you know, and running AV software. But the problem is, is when if if a user of a peer-to-peer network, you know, runs executable code, you know, a lot of these peer-to-peer networks are not only sharing movies and music, but they're sharing software.
+I know exactly what you're talking about, and you're absolutely right. I have a colleague I had an office here in Los Angeles, and it's an office space, you know, for for tech for tech companies, and they share the same network. And when one of those companies gets hit, it drags down the network for everyone, and usually it's because of the same thing, you know, of the peer to peer networks. In businesses, you basically just restrict it by blocking out the firewall, but at the consumer level, like you know, it's running products, I guess, like PestPatrol, hopefully, and you know, and running AV software. But the problem is, is when if if a user of a peer-to-peer network, you know, runs executable code, you know, a lot of these peer-to-peer networks are not only sharing movies and music, but they're sharing software.
 
 [02:52:41] Art Bell:  
 Mm-hmm.
