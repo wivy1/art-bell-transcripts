@@ -197,7 +197,7 @@ Yes.
 I mean, what do you think it's doing to human consciousness? You know, we kind of depend on, you know, kind of the magnetism ourselves, don't we?
 
 [00:33:26] Art Bell:  
-Ah, you bet we do, sir. There is magnetite in the human brain, as there is in other mammals, and that's how birds navigate. And so human beings could also be suddenly confused. We could become something else altogether. There could be a. That's why I said there could be a shift in consciousness. It could be true.
+Ah, you bet we do, sir. There is magnetite in the human brain, as there is in other mammals, and that's how birds navigate. And so human beings could also be suddenly confused. We could become something else altogether. There could be a- that's why I said there could be a shift in consciousness. It could be true.
 
 [00:33:46] Caller 4:  
 Well, yeah. Cayce brought that up. I mean, you know, no telling.

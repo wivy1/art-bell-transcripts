@@ -810,7 +810,7 @@ Unconscious goes right; it solves the problem every time. So now we know where w
 So, well, first of all, backtracking a little, you're saying there is no question Chandra Levy is dead.
 
 [01:03:36] Edward A. Dames:  
-Correct. Her body is in the Potomac River, right, right near, right now, right near the Arlington Memorial Bridge. She's still underwater, but they'll probably pop up there on one on the bank on the. Let's see, it'll be the western bank.
+Correct. Her body is in the Potomac River, right, right near, right now, right near the Arlington Memorial Bridge. She's still underwater, but they'll probably pop up there on one on the bank on the- let's see, it'll be the western bank.
 
 [01:03:52] Art Bell:  
 Her body is in the Potomac River near the Arlington Memorial.

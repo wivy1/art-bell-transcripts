@@ -2672,7 +2672,7 @@ No, wait, wait, wait. One second. Because a lot of these aren't really shadow ty
 Yes, of course.
 
 [02:33:22] Barbara McBeath:  
-We had two members visually see. It looked like a. They said that it almost looked like Darth Vader type of a shadow. They had walked down the road of a cemetery, and they came kind of hustling back to where I had the camera set up on a tripod, and they said that it was quite large, and it was going diagonal across the cemetery. It kind of shook them up seeing it.
+We had two members visually see. It looked like a- they said that it almost looked like Darth Vader type of a shadow. They had walked down the road of a cemetery, and they came kind of hustling back to where I had the camera set up on a tripod, and they said that it was quite large, and it was going diagonal across the cemetery. It kind of shook them up seeing it.
 
 [02:33:54] Art Bell:  
 Yeah, I can imagine. All right, East of the Rockies, you're on the air with the GIS group. Good morning.

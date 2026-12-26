@@ -1591,7 +1591,7 @@ I said, step on the brakes. I said, and make it come to a complete stop. He did 
 Oh, you were really testing this, weren't you?
 
 [01:31:13] Caller 17 (John):  
-He pushed over the. They pushed over the truck, and it went sliding to a slope to the side. And there was four guys in the back. I had four friends in the back. There was three people inside the truck. Girl in the middle, my friend Donald, Angel driving the truck, four of us in the back, and
+He pushed over the- they pushed over the truck, and it went sliding to a slope to the side. And there was four guys in the back. I had four friends in the back. There was three people inside the truck. Girl in the middle, my friend Donald, Angel driving the truck, four of us in the back, and
 
 [01:31:27] Art Bell:  
 And you all witnessed.

@@ -1934,7 +1934,7 @@ There was any foul play going on. But I’m wondering...
 Sir, where do you get that?
 
 [02:18:49] Caller 34 (Patrick):  
-That was on a. Let's see, was on one of the networks' nation, nationwide news this morning. No, excuse me, this evening. I think that was the Paramount Network.
+That was on a- let's see, was on one of the networks' nation, nationwide news this morning. No, excuse me, this evening. I think that was the Paramount Network.
 
 [02:19:05] Art Bell:  
 Okay.

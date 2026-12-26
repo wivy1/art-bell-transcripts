@@ -245,7 +245,7 @@ You know, I think what's going to drive up the cost of stamps is the fact that n
 Yeah, well maybe if they changed the procedure, far as no more drop boxes, everybody has to get a fingerprint instead of a stamp, you know, and then they'd be able to trace the, you know, a fingerprint on the letter.
 
 [00:24:18] Art Bell:  
-That's one of. I'll tell you something. That's one of the type things that we're going to be talking about tonight with Nick Begich. This whole privacy thing.
+That's one of- I'll tell you something. That's one of the type things that we're going to be talking about tonight with Nick Begich. This whole privacy thing.
 
 [00:24:27] Caller 6 (Eric):  
 You know, with the 9/11, when they, when 9/11 happened, and everybody was blaming the government for not seeing this terrorist attack coming. I think that's why you have the every now and then this is the third disclosure, where they're saying, "America, be careful, because something is going to happen." Yes, like a disclaimer now.

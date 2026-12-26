@@ -648,7 +648,7 @@ Yes, an event that deals with human decisions, where only a small number of huma
 So it's got quite a bit of application in medicine.
 
 [01:14:56] Edward A. Dames:  
-Oh, tremendous! We've saved many lives in our careers as professional remote viewers, many. By, I've taught two of the world's leading doctors. I taught the. They were my students. The world's leading orthopedic surgeon and the world's leading ear doctor were students of mine. In class, I tell them, "Here's what I want you to do, doc. I want you to bring me as a practicum, your most intractable case in your history, the ones that you could not diagnose or cure." And what we do is use that as a practicum in remote viewing to show what could have been done with the patient or what can be done if the patient is still alive.
+Oh, tremendous! We've saved many lives in our careers as professional remote viewers, many. By, I've taught two of the world's leading doctors. I taught the- they were my students. The world's leading orthopedic surgeon and the world's leading ear doctor were students of mine. In class, I tell them, "Here's what I want you to do, doc. I want you to bring me as a practicum, your most intractable case in your history, the ones that you could not diagnose or cure." And what we do is use that as a practicum in remote viewing to show what could have been done with the patient or what can be done if the patient is still alive.
 
 [01:15:33] Art Bell:  
 You had tend not to highlight your successes. It's very hard to get you to talk about your successes. And as a result of that, I think people tend to focus, and they do that anyway on those failures you've had.

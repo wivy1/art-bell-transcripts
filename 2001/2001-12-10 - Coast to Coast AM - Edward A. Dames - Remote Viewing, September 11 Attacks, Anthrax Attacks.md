@@ -1346,7 +1346,7 @@ That qualifies as personal gain.
 Yeah, I kind of hate to talk about it.
 
 [02:46:37] Art Bell:  
-No, that's okay. No, no, no, no. That's all right because that's one of the possible uses of remote viewing. Period. And Mindazzle is your product, and you absolutely have every right, if not an obligation, to plug it while you're on the show. Mindazzle. I've got Mindazzle, and it's really cool. It is exceptionally, like everything you've done, exceptionally professionally produced, really well done. Mindazzle is a kind of a. It's a. I'll say kit, a remote viewing kit, and it's got how many sealed envelopes?
+No, that's okay. No, no, no, no. That's all right because that's one of the possible uses of remote viewing. Period. And Mindazzle is your product, and you absolutely have every right, if not an obligation, to plug it while you're on the show. Mindazzle. I've got Mindazzle, and it's really cool. It is exceptionally, like everything you've done, exceptionally professionally produced, really well done. Mindazzle is a kind of a- it's a- I'll say kit, a remote viewing kit, and it's got how many sealed envelopes?
 
 [02:47:11] Edward A. Dames:  
 It's got let's see, 180 sealed envelopes. It's actually endorsed by Russell Targ. You had on your show renowned remote viewing researcher.

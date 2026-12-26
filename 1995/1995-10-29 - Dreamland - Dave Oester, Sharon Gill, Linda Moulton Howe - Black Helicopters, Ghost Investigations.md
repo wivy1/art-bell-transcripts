@@ -1027,7 +1027,7 @@ They hid the fact. Besides the fault line, we'll talk about that. But they excav
 That nuclear facility is no longer online. It was plagued from the day one that it was built with problems, substandard material. It just had nothing but problems. It only ran for a couple years before it was finally, you know, I mean, it was always the offline more than it was online, and you know, I never given it much thought to your question there. Perhaps by being built on the sacred burial grounds, there's a lot of restless spirits who really resented what was being done. I mean, you never can tell.
 
 [01:17:08] Art Bell:  
-Well, it would seem a poor idea to me. And again, I'm going back to Poltergeist or Poltergeist II. I can't recall, but it was awful. I remember the. You remember that one scene in the swimming pool.
+Well, it would seem a poor idea to me. And again, I'm going back to Poltergeist or Poltergeist II. I can't recall, but it was awful. I remember the- you remember that one scene in the swimming pool.
 
 [01:17:20] Dave Oester:  
 Yeah.

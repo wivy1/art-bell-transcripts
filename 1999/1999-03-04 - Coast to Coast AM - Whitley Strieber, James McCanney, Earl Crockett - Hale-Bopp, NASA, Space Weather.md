@@ -974,7 +974,7 @@ That's right, Art. And we've got two things. There's a new article on the Millen
 You're kidding. Because they, in other words, they just lied massively. What was their purpose, to drive people crazy or what?
 
 [00:49:21] Art Bell:  
-No, this is more than a. It's more than a lie because Professor Hainaut at the University of Hawaii came up with a photograph of clearly minus the companion, which was an identical photograph.
+No, this is more than a- it's more than a lie because Professor Hainaut at the University of Hawaii came up with a photograph of clearly minus the companion, which was an identical photograph.
 
 [00:49:38] Earl Crockett:  
 The thing about that is is that outside here, looking in at that whole operation, the photo's released. It gets posted on the Enigma page by Neff. The next morning, an astronomer calls, says it's a fake, and in an instant, every major newspaper in the nation had an article about Hale-Bopp being the fake. When in six months prior, they hadn't run one article.

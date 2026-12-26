@@ -553,7 +553,7 @@ So then, Mr. Cayce, a lot of the things that your father said as he took reading
 Yes, other people. That's psoriasis, Martha. That's psoriasis. A good example. In fact, there's a doctor up in Pennsylvania, I believe, that has treated a number of people by putting together a lot of the readings that Edgar Cayce gave on people with psoriasis and making up a sort of regimen of treatment, and he's had great success in, as you say, curing people who have psoriasis.
 
 [00:50:22] Art Bell:  
-There was a. You told us there was a phone number that you had that people could call.
+There was a- you told us there was a phone number that you had that people could call.
 
 [00:50:29] Edgar Evans Cayce:  
 There is an eight hundred number. If anybody's interested in knowing more about the readings, the Association for Research and Enlightenment in Virginia Beach does have a record of them. The number is 1-800-333-4499, and they can either call that number or they can write the Association of Edgar Cayce Foundation at 67th and Atlantic Avenue, Virginia Beach 23451.

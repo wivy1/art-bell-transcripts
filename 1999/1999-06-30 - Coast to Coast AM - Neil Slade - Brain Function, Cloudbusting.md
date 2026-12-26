@@ -1765,7 +1765,7 @@ The frontal lobe is the front part. The parietal lobe is towards the back and th
 Right,
 
 [01:34:32] Neil Slade:  
-And there is usually a. It looks like a canyon. It's a deep crevice that separates each part of the brain. They found in Einstein's brain there was not the parietal lobe was not separated from the front part of the brain. So they believe normally there's a big crevice there that separates the frontal lobes from the parietal lobe.
+And there is usually a- it looks like a canyon. It's a deep crevice that separates each part of the brain. They found in Einstein's brain there was not the parietal lobe was not separated from the front part of the brain. So they believe normally there's a big crevice there that separates the frontal lobes from the parietal lobe.
 
 [01:34:52] Art Bell:  
 So he had connections that we don't have.

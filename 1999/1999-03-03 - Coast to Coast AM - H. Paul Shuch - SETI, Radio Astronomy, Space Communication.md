@@ -874,7 +874,7 @@ All right, here I've got my 3.8-meter dish, my lovely, beloved 3.8 in the backya
 I call these things big ugly dishes, and I don't know why, because I think they're beautiful.
 
 [01:33:34] Art Bell:  
-They are beautiful. They are absolutely. There's. They are things of beauty, and of course, I guess you've got to be a technical person to admire. Mine is a. It's fiberglass with a solid center, and you know it's not mesh inside. This is a good dish, and so what do I do, Doctor? How do I help? How do I convert it?
+They are beautiful. They are absolutely. There's. They are things of beauty, and of course, I guess you've got to be a technical person to admire. Mine is a- it's fiberglass with a solid center, and you know it's not mesh inside. This is a good dish, and so what do I do, Doctor? How do I help? How do I convert it?
 
 [01:33:55] H. Paul Shuch:  
 Well, you have a slight dilemma, Art, because you see the optical astronomers have it easy. Even in my little sleepy town of Cogan Station, Pennsylvania, I can walk into a shop and buy an optical telescope off the shelf. I can give them my credit card and walk home with something that I might just discover a comet with.

@@ -1457,7 +1457,7 @@ Time in physics is the distance between two events that happen at the same place
 It would, wouldn't it?
 
 [02:27:50] Russell Targ:  
-What our wristwatch does is simply record the. It counts up the ticks you have, and measures the number of ticks that occur. We call the number of ticks that occur that are equally spaced out. We call that a measurement of time. But all of the measurements of time we have are simply sequences that occur periodically.
+What our wristwatch does is simply record the- it counts up the ticks you have, and measures the number of ticks that occur. We call the number of ticks that occur that are equally spaced out. We call that a measurement of time. But all of the measurements of time we have are simply sequences that occur periodically.
 
 [02:28:23] Art Bell:  
 Is it probable that there was, as we understand it, no such thing as time prior to the Big Bang?

@@ -595,7 +595,7 @@ And I've got a feeling we're approaching too late pretty soon. Well, thank you f
 Thank you. It's great to hear you again.
 
 [00:48:27] Art Bell:  
-Take care. All right. So this is a test tonight. I want to keep reminding everybody. I'm going to take off and just start doing a show here pretty quick, if I haven't already started doing that. But it's a test night, so we want to know how everything sounds to you in general. Let's go to the. Let's see. Let's go to a domestic Skype call and say hello, Joseph. You're on midnight.
+Take care. All right. So this is a test tonight. I want to keep reminding everybody. I'm going to take off and just start doing a show here pretty quick, if I haven't already started doing that. But it's a test night, so we want to know how everything sounds to you in general. Let's go to the- let's see. Let's go to a domestic Skype call and say hello, Joseph. You're on midnight.
 
 [00:48:55] Caller 6 (Joseph):  
 How you doing tonight, Art?

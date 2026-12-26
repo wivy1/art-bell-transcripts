@@ -95,7 +95,7 @@ Okay.
 Do you know that June 17th is Gemini almost into Cancer?
 
 [00:11:31] Sean David Morton:  
-Yes, it's right on the. You're right on the cusp.
+Yes, it's right on the- you're right on the cusp.
 
 [00:11:35] Art Bell:  
 Is that the particular period of time we're talking about here?

@@ -1955,7 +1955,7 @@ Oh, hi, Art.
 Hi.
 
 [02:10:34] Caller 28 (Camintosh):  
-Hey, it's Camintosh calling from Seattle, and I want to talk a little bit about some drone technology and physics concept I've got. But first, just to get out of the way, I think Trump is as frightening as he is exciting right now. But he's more like a. It seems more like a pro wrestler on TV or something. Like the harder you hit him, the stronger he gets.
+Hey, it's Camintosh calling from Seattle, and I want to talk a little bit about some drone technology and physics concept I've got. But first, just to get out of the way, I think Trump is as frightening as he is exciting right now. But he's more like a- it seems more like a pro wrestler on TV or something. Like the harder you hit him, the stronger he gets.
 
 [02:10:57] Art Bell:  
 Well, that certainly is true. If nominated, then if elected, the big question is: Is there another Donald Trump in there? Is there somebody who, once he is in office, wouldn't scare the hell out of us?

@@ -2872,7 +2872,7 @@ It's been a while since we've talked on the phone. Back from the HamFanz days an
 Yep, long time ago.
 
 [01:58:44] Caller 32 (M J P):  
-Ah, actually, I'm wondering for Halloween, you're going to do a. You should do a whole week of open lines, different topics, all night.
+Ah, actually, I'm wondering for Halloween, you're going to do a- you should do a whole week of open lines, different topics, all night.
 
 [01:58:52] Art Bell:  
 Well, I'm. You know, I'm thinking it over. What Halloween is going to be on the air? It's going to be something special. That's for darn sure.

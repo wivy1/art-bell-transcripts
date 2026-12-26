@@ -430,7 +430,7 @@ But I'm coming to New York.
 Yes, you are.
 
 [00:38:59] Art Bell:  
-I'll be doing a. I'm going to be on the NBC Today Show on the 11th, and then on the 12th, I am going to be in New York City at Barnes and Noble, Rockefeller Center, at 12:30 in the afternoon, signing books along with Whitley Strieber.
+I'll be doing a- I'm going to be on the NBC Today Show on the 11th, and then on the 12th, I am going to be in New York City at Barnes and Noble, Rockefeller Center, at 12:30 in the afternoon, signing books along with Whitley Strieber.
 
 [00:39:16] Caller 4:  
 Yeah, unfortunately, I will not be able to be there. But I do want you to read my letter. All right. I'd like to say that I don't know if you're aware that Kurtzleben and Steve Moore were given awards, and I was shocked to find out that you weren't.

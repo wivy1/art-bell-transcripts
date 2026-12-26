@@ -2639,7 +2639,7 @@ Would be a random affair completely. There wouldn't be interaction.
 Exactly.
 
 [02:50:21] Art Bell:  
-Well, it's a good place to leave everybody, kind of not having all the. We're never going to answer all the questions, or maybe I'm wrong, and one day we will. In the meantime, we've got you all, and I cannot tell you how I appreciate your coming on the air and doing this again without profit motive. And if this doesn't cause people to think I just have no idea what in the world would, so you will continue on the quest.
+Well, it's a good place to leave everybody, kind of not having all the- we're never going to answer all the questions, or maybe I'm wrong, and one day we will. In the meantime, we've got you all, and I cannot tell you how I appreciate your coming on the air and doing this again without profit motive. And if this doesn't cause people to think I just have no idea what in the world would, so you will continue on the quest.
 
 [02:50:49] Barbara McBeath:  
 Oh yes, of course. It's a new adventure every time.

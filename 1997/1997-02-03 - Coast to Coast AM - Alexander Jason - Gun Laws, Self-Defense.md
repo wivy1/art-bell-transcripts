@@ -1429,7 +1429,7 @@ Or I also wanted to mention if I can mention my phone number again.
 Of course you can. You've got describe your videotapes if you would one more time.
 
 [01:58:30] Alexander Jason:  
-Okay, I've got the. There's three basic tapes: deadly weapons, firearms, and firepower, which shows machine guns and silencers and shooting through engine blocks and windows and all sorts of things. Is a basic training to show what guns will do and what they won't do. One thing I do in there is I let someone shoot me with a 308 rifle while I'm wearing a bulletproof vest and standing on one leg to really to dispel the myth that a bullet will knock you down. Bullets do not knock people down. Really, complete nonsense.
+Okay, I've got the- there's three basic tapes: deadly weapons, firearms, and firepower, which shows machine guns and silencers and shooting through engine blocks and windows and all sorts of things. Is a basic training to show what guns will do and what they won't do. One thing I do in there is I let someone shoot me with a 308 rifle while I'm wearing a bulletproof vest and standing on one leg to really to dispel the myth that a bullet will knock you down. Bullets do not knock people down. Really, complete nonsense.
 
 [01:59:00] Art Bell:  
 You that's a you had a lot of confidence, I take it, in that projection.

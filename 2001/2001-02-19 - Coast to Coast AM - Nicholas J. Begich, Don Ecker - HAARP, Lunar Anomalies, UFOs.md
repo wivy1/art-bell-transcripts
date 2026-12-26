@@ -484,7 +484,7 @@ You're going to see what, to me, beyond any doubt, looks like the rear end of a 
 Wait a minute here. I'm. Oh, it does. It does. Are you sure, Don? That we're just not. It does actually look like the rear end of a satellite dish.
 
 [00:57:06] Don Ecker:  
-Exactly. Now, at the upper left part of that photograph, you'll see a white arrow, Art, that's pointing down at two structures that are sitting in the shade. There's obviously there's a wall behind it, and when you look at it very closely, you'll see what appears to be two in the one structure, two lit windows in what to me looks like a. It's styled like an old army Quonset hut. That's what it looks like to me. I'm not saying that's what it is.
+Exactly. Now, at the upper left part of that photograph, you'll see a white arrow, Art, that's pointing down at two structures that are sitting in the shade. There's obviously there's a wall behind it, and when you look at it very closely, you'll see what appears to be two in the one structure, two lit windows in what to me looks like a- it's styled like an old army Quonset hut. That's what it looks like to me. I'm not saying that's what it is.
 
 [00:57:41] Art Bell:  
 I'm not with you here. I see the two white arrows above it.

@@ -470,7 +470,7 @@ It would have known to get the hell out of Dodge and.
 Well, the next Dodge, the next Dodge would be us.
 
 [00:17:55] Richard C. Hoagland:  
-Of course. Let me go to the. I'm glad you segued here. Let's go to the next picture. All right.
+Of course. Let me go to the- I'm glad you segued here. Let's go to the next picture. All right.
 
 [00:18:01] Art Bell:  
 All right.

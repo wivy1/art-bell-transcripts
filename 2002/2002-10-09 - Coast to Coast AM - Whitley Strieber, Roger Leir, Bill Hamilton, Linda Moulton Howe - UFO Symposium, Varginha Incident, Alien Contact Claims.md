@@ -794,7 +794,7 @@ Uh huh. Okay.
 That's it.
 
 [01:08:28] Art Bell:  
-All right. Yeah. Fine. Let's. As incredible as that is, everybody's going to have to decide for themselves. Let us move on to the. Let us move on, if we can, now to the whatever occurred in Brazil. I. This is another one. It just went right past me. What happened in Brazil, Doctor? Oh, we just lost him. We lost him. Yeah, we lost him. I hope we're not having a repeat here.
+All right. Yeah. Fine. Let's. As incredible as that is, everybody's going to have to decide for themselves. Let us move on to the- let us move on, if we can, now to the whatever occurred in Brazil. I. This is another one. It just went right past me. What happened in Brazil, Doctor? Oh, we just lost him. We lost him. Yeah, we lost him. I hope we're not having a repeat here.
 
 [01:08:53] Whitley Strieber:  
 Oh, that disaster with the phone.

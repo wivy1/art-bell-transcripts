@@ -1346,7 +1346,7 @@ No, I understand that, but you can actually take part in this for me.
 Well, I don't know about that. Yes.
 
 [01:55:15] Caller 18 (Stewart):  
-Well, I have a son who is a. He's in a band out of Athens, Georgia.
+Well, I have a son who is a- he's in a band out of Athens, Georgia.
 
 [01:55:20] Art Bell:  
 Yes.

@@ -1760,7 +1760,7 @@ It happens. I think it happens all the time, and I think that people have manage
 Do you think that 12 minds would have a power equal to twelve million minds
 
 [02:27:01] Sean David Morton:  
-Depends on the. It depends on the focus, as I said. Not. It depends on the twelve minds focused directly. Depending on that focus, act like an acupuncture needle in the body, if you will. If you're at the center of a vortex, for example, where the ley lines all come together, where you're at the proper place on the planet, very much like a properly placed acupuncture needle, yes. Then, then yes, that it can equal that.
+Depends on the- it depends on the focus, as I said. Not. It depends on the twelve minds focused directly. Depending on that focus, act like an acupuncture needle in the body, if you will. If you're at the center of a vortex, for example, where the ley lines all come together, where you're at the proper place on the planet, very much like a properly placed acupuncture needle, yes. Then, then yes, that it can equal that.
 
 [02:27:23] Art Bell:  
 But nevertheless, my question, the genesis of my question is about whether twelve million minds would have more power concentrated than twelve.

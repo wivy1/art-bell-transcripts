@@ -1253,7 +1253,7 @@ Not that many. Not that many. There are a few, but it's there in a decade ago. T
 All right, east of the Rockies, you're on the air with John Mankins. Hello,
 
 [02:16:40] Caller 10 (Vinny):  
-Hi, Vinny from Avon Lake. You pretty much answered my launching laser question, so I have an alternative question. It's a caller called in. I don't know, a couple years ago about raising a small satellite up with a balloon to the. It floated to the top of the atmosphere. He claimed, and then he kicked it out with a small explosive. I was wondering if anything to do with a balloon would be feasible.
+Hi, Vinny from Avon Lake. You pretty much answered my launching laser question, so I have an alternative question. It's a caller called in. I don't know, a couple years ago about raising a small satellite up with a balloon to the- it floated to the top of the atmosphere. He claimed, and then he kicked it out with a small explosive. I was wondering if anything to do with a balloon would be feasible.
 
 [02:17:08] Art Bell:  
 Actually, it's a very good question. If you could get out of the majority of the atmosphere, I imagine you've got quite a boost. It's kind of what you've been talking about, right, John?

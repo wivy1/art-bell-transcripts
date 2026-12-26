@@ -620,7 +620,7 @@ And he accomplished nothing. He didn't get Saddam Hussein, and the only thing th
 Well, let me stop you in the interest of brevity here, and just ask you what you would do. In other words, if you were president and thousands of Americans had just been killed, as has is the case, and the buildings destroyed, the Pentagon certainly hundreds, a couple hundred there at the Pentagon dead. What would you do as president?
 
 [00:35:38] Caller 6:  
-Well, obviously we have to do something because of the fact that there's so many stupid Americans who don't know what we did there that they're going to be waiting for President Bush to do something. So we'll have to go in and clean out the Taliban. But when we go over and kill more Iraqis, and when we go into, if we have to kill any Pakistani on the border Afghans on the border, who are innocent people, then it's going to show America for what it is, and I think a lot of countries are going to turn the. It's going to turn 180 degrees against us because they know that.
+Well, obviously we have to do something because of the fact that there's so many stupid Americans who don't know what we did there that they're going to be waiting for President Bush to do something. So we'll have to go in and clean out the Taliban. But when we go over and kill more Iraqis, and when we go into, if we have to kill any Pakistani on the border Afghans on the border, who are innocent people, then it's going to show America for what it is, and I think a lot of countries are going to turn the- it's going to turn 180 degrees against us because they know that.
 
 [00:36:12] Art Bell:  
 Well, you're telling me what George Bush is going to have to do. What I'm asking you is, if you were in that position, what would you do?

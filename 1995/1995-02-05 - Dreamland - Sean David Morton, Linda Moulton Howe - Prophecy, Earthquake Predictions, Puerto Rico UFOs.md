@@ -669,7 +669,7 @@ Okay.
 [01:02:04] Linda Moulton Howe:  
 So that is a typical description of what people, for at least the last 10 or 15 years, throughout the island at in various places, have said that they have encountered, and it raises the interesting question that we're all trying to understand. This is an island that is made out of coral and limestone, with a lot of caverns underneath. Is it possible that there is some kind of a non-human creature based or living under or in the caverns below the surface island of Puerto Rico? And could it explain why there seems to be such a frequency of sightings of both lights, discs, and in several cases encounters with beings, just as this woman has described? And that's what we're all trying to figure out.
 
-Now, jumping from an eyewitness conscious encounter about a non-human creature, which there appears to be a pattern of such descriptions. There, you and I have discussed a videotape that we received concerning a possible mysterious Puerto Rican creature. And while I was there, I went to a library in a place called Lajas near the ocean, and the librarian had a book about the. It's called the Devil's Face or the Devil's Claw, and in it were several photographs of an alleged creature. In a book that Salvador Freixedo from Spain had put together in the '70s concerning, and with a question mark, is this an extraterrestrial creature in Puerto Rico.
+Now, jumping from an eyewitness conscious encounter about a non-human creature, which there appears to be a pattern of such descriptions. There, you and I have discussed a videotape that we received concerning a possible mysterious Puerto Rican creature. And while I was there, I went to a library in a place called Lajas near the ocean, and the librarian had a book about the- it's called the Devil's Face or the Devil's Claw, and in it were several photographs of an alleged creature. In a book that Salvador Freixedo from Spain had put together in the '70s concerning, and with a question mark, is this an extraterrestrial creature in Puerto Rico.
 
 Indeed, I took the book to an ichthyologist who is one of the world's foremost ichthyologists (means a scientist who studies a variety of fish), at the University of Puerto Rico. As soon as he saw it, he said, "Well, that's a dried up ray, stingray." And he got out one of his large ichthyology books and turned to the drawings of what rays look like on top and on the bottom. And we looked at an X ray of the alleged extraterrestrial. The X ray was even almost more clear than the color photograph.
 
@@ -774,7 +774,7 @@ I don't think she was talking about the same photograph. I mean, what I'll do, A
 All right.
 
 [01:12:15] Sean David Morton:  
-I'd be happy to send any of your listeners copies of the. It's about a thirty-page report. You know, basically, if they want to send me 10 bucks, that just covers my that just covers postage and handling and copying the report. And later on tonight, I'll actually fax you a copy of the a fax you a photograph of it.
+I'd be happy to send any of your listeners copies of the- it's about a thirty-page report. You know, basically, if they want to send me 10 bucks, that just covers my that just covers postage and handling and copying the report. And later on tonight, I'll actually fax you a copy of the a fax you a photograph of it.
 
 [01:12:34] Art Bell:  
 All right. I'll be able to-

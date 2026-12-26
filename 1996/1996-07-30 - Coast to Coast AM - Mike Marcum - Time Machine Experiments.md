@@ -3415,7 +3415,7 @@ Oh yeah.
 Okay. And do you need any help? You need a big capacitor, right?
 
 [02:00:55] Mike Marcum:  
-Yeah, I need a. Let's see. The main thing I need right now is for the output of the cascade multiplier. I need like a really big capacitor to take down the ripple of the output.
+Yeah, I need a- let's see. The main thing I need right now is for the output of the cascade multiplier. I need like a really big capacitor to take down the ripple of the output.
 
 [02:01:08] Art Bell:  
 How big?

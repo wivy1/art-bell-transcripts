@@ -2187,7 +2187,7 @@ He has been getting a consistent refrain of hiding, of duplicity, of lying, of d
 Themselves. All right, may I ask this of you, Richard or Ron, both of you really, because it's a good question for both of you, and it is the following: If you disregard all of the information that you two have, and you simply looked at what NASA has shown us or told us they have we found anything on Mars that is an eye popper, a jaw dropper? In other words, other than what you gentlemen have, has NASA announced anything that's a jaw dropper, or have they found rocks?
 
 [03:02:12] Ron Nicks:  
-Well, I don't know how far to go in disregarding everything we have. But just let's go back to the. Let's go back to one of the first analyses that surprised them.
+Well, I don't know how far to go in disregarding everything we have. But just let's go back to the- let's go back to one of the first analyses that surprised them.
 
 [03:02:25] Art Bell:  
 So, well, I mean, just for a second, disregard what you've got for the sake of the conversation. I have not heard them really announce anything amazing, other than Scooby Doo rock and this rock and that rock. Nothing unusual about the rocks. I haven't heard them.

@@ -1081,7 +1081,7 @@ It's inhabited, and you probably lose contact with the towns and cities there. I
 Well, yeah, but my point is, so in other words, you might not know if the event occurred and we lost touch with the Canaries. There, that's bad enough. But you don't know for certain the size of the tsunami, do you? And or is there a way that you can know? Are there buoys? Do ships disappear? I mean, satellites. How do you know? Oh, here it comes.
 
 [02:08:38] Ted Bryant:  
-Well, you would pick up. You generally would wait till it hits the first tide gauge, and the first tide gauge would be along the coast of Europe, and you would definitely get a signature there before you got one in North America, and it's not a. There's no warning system in the Atlantic for a tsunami. There's a Pacific warning system, and it's part of the enigma of our tsunami perception and growth of awareness. In the Pacific Ocean, we've got a very good system, and if something happens, well, almost anywhere, we've got the maps that say the tsunami will take this long to get there. There's no such system in the Atlantic.
+Well, you would pick up. You generally would wait till it hits the first tide gauge, and the first tide gauge would be along the coast of Europe, and you would definitely get a signature there before you got one in North America, and it's not a- there's no warning system in the Atlantic for a tsunami. There's a Pacific warning system, and it's part of the enigma of our tsunami perception and growth of awareness. In the Pacific Ocean, we've got a very good system, and if something happens, well, almost anywhere, we've got the maps that say the tsunami will take this long to get there. There's no such system in the Atlantic.
 
 [02:09:22] Art Bell:  
 Might I ask why not?

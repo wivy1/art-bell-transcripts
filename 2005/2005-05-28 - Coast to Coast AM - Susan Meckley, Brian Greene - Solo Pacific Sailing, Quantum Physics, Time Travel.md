@@ -1722,7 +1722,7 @@ It sounds strange, and again, I don't know anything about it, and I wouldn't eve
 At least not a primary source in that sense. Yeah. First-time caller line, you're on the air with Professor Brian Greene. Good morning.
 
 [02:36:23] Caller 14:  
-Good morning, Professor. I wanted to know about the. You're talking about the time travel and the timeline, and you were saying something about the three different the past, present, and future. All three being both independent of themselves, but also functioning at the same time. Would that not also create, in a sense, a way where no matter what you did, you could not affect the future, and no matter what you did in the past couldn't affect the future, and no matter what you were doing in the present, it was already predetermined by what your future already has in store?
+Good morning, Professor. I wanted to know about the- you're talking about the time travel and the timeline, and you were saying something about the three different the past, present, and future. All three being both independent of themselves, but also functioning at the same time. Would that not also create, in a sense, a way where no matter what you did, you could not affect the future, and no matter what you did in the past couldn't affect the future, and no matter what you were doing in the present, it was already predetermined by what your future already has in store?
 
 [02:37:02] Art Bell:  
 Boy, that's a pathetic thing if true. I mean, that means we're all virtual little marionettes, unknowingly dancing to the strings, perhaps superstrings, holding us up. I don't know, Professor.
