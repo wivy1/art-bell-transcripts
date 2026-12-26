@@ -2960,83 +2960,89 @@ This is CBC.
 [03:07:45] Art Bell:  
 I guess that's how you get stuck on country, huh? East of the Rockies, you're on the air. Good morning.
 
-[03:07:50] Caller 44 (Chris in Nashville):  
+[03:07:50] Caller 44 (Chris):  
 Good morning, Art.
 
 [03:07:51] Art Bell:  
 How are you?
 
-[03:07:52] Caller 44 (Chris in Nashville):  
+[03:07:52] Caller 44 (Chris):  
 Chris in Nashville.
 
 [03:07:53] Art Bell:  
-Well, Nashville,
+Well, Nashville! Nashville!
 
-[03:07:54] Caller 44 (Chris in Nashville):  
-Nashville.
+[03:07:55] Caller 44 (Chris):  
+Yeah.
 
 [03:07:56] Art Bell:  
 All right.
 
-[03:07:57] Caller 44 (Chris in Nashville):  
-WWTN Statler Brothers Country and all that.
+[03:07:57] Caller 44 (Chris):  
+WWTN, Statler Brothers Country and all that stuff.
 
 [03:08:00] Art Bell:  
 That's it. All right. Welcome to the show, sir.
 
-[03:08:03] Caller 44 (Chris in Nashville):  
+[03:08:03] Caller 44 (Chris):  
 I have a suggestion for the seeds, when and if they do ever arrive.
 
 [03:08:07] Art Bell:  
 The demon seeds.
 
-[03:08:09] Caller 44 (Chris in Nashville):  
+[03:08:09] Caller 44 (Chris):  
 Do the smart thing.
 
 [03:08:10] Art Bell:  
 Yes, sir.
 
-[03:08:11] Caller 44 (Chris in Nashville):  
+[03:08:11] Caller 44 (Chris):  
 Send them to an expert, a botanist, or at one of the universities, and let them identify them. And you know, like you did the parts.
 
 [03:08:20] Art Bell:  
 Why not
 
-[03:08:20] Caller 44 (Chris in Nashville):  
+[03:08:20] Caller 44 (Chris):  
 with Art’s Parts?
 
 [03:08:21] Art Bell:  
 Well, yeah, I guess I could do that, or I could just take them out into the backyard and plant them.
 
-[03:08:28] Caller 44 (Chris in Nashville):  
+[03:08:28] Caller 44 (Chris):  
 Now I think you'd be better off sending them to an expert and letting them identify them.
 
 [03:08:32] Art Bell:  
 Are you an expert?
 
-[03:08:33] Caller 44 (Chris in Nashville):  
+[03:08:33] Caller 44 (Chris):  
 No, I am not. It just seems like the logical thing to do, though. You did that with the Art’s Parts, and everybody speculated and speculated.
 
 [03:08:41] Art Bell:  
 Yeah,
 
-[03:08:41] Caller 44 (Chris in Nashville):  
+[03:08:41] Caller 44 (Chris):  
 Do that with the seeds too.
 
 [03:08:42] Art Bell:  
 Well, I might, I might. I don't know why. I wish they weren't on the way. Is what I wish.
 
-[03:08:48] Caller 44 (Chris in Nashville):  
+[03:08:48] Caller 44 (Chris):  
 I can understand that.
 
 [03:08:49] Art Bell:  
 Everybody has to send me everything, and one of these days something horrible is going to show up. I just know it. But I'll consider your advice. Believe me.
 
-[03:09:02] Caller 44 (Chris in Nashville):  
+[03:09:02] Caller 44 (Chris):  
 Well, you have you a good day, Mister Bell, and I really enjoy your show.
 
 [03:09:05] Art Bell:  
-Thank you, my friend. Take care. That's from Nashville. Yeah, maybe we'll send them off to a botanist or something, and he'll probably plant them. West of the Rockies, you're on the air. Hello.
+Thank you, my friend. Take care.
+
+[03:09:06] Caller 44 (Chris):  
+Goodbye.
+
+[03:09:07] Art Bell:  
+That's from Nashville. Yeah, maybe we'll send them off to a botanist or something, and he'll probably plant them. West of the Rockies, you're on the air. Hello.
 
 [03:09:17] Caller 45 (Chris in Dawson Creek):  
 Good morning. This is Chris from Dawson Creek calling.

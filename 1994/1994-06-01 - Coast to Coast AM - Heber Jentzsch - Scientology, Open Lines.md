@@ -3007,49 +3007,49 @@ Do you believe what the government's saying about this?
 
 Little clusters of this disease-it's always been around. They've had this before. It's no big deal. The old eating human flesh, whatever it is, no big deal. Be calm. Be safe. Our government will take care of us. Boy, on the toll-free line, you're on the air. Good morning. Hello. Going once. Going twice. Three times. On the wild card line, you are on the air. Good morning.
 
-[03:01:40] Caller 39 (Bronx Prophet):  
+[03:01:40] Caller 39:  
 Good morning, Art. How you doing?
 
 [03:01:41] Art Bell:  
 Just fine.
 
-[03:01:42] Caller 39 (Bronx Prophet):  
+[03:01:42] Caller 39:  
 Good. Very good. Very strange disease. This thing.
 
 [03:01:46] Art Bell:  
 Yes, indeed.
 
-[03:01:47] Caller 39 (Bronx Prophet):  
+[03:01:47] Caller 39:  
 Yes, indeed. I just want to let you know that you're our favorite radio friend here at KPNW.
 
 [03:01:51] Art Bell:  
 Thank you.
 
-[03:01:52] Caller 39 (Bronx Prophet):  
+[03:01:52] Caller 39:  
 And I had a sort of a dreamland story for you, but it's not dreamland.
 
 [03:01:56] Art Bell:  
 All right.
 
-[03:01:57] Caller 39 (Bronx Prophet):  
+[03:01:57] Caller 39:  
 It's a very weird incident. It's the weirdest thing that happened to me last year.
 
 [03:02:00] Art Bell:  
 Okay.
 
-[03:02:00] Caller 39 (Bronx Prophet):  
+[03:02:00] Caller 39:  
 I had a dream. Me and my sister. In my dream, me and my sister are traveling from New Jersey to Eugene, Oregon, on a bus, on a Greyhound bus. We stop like in Laramie, Wyoming, right?
 
 [03:02:10] Art Bell:  
 Right.
 
-[03:02:11] Caller 39 (Bronx Prophet):  
+[03:02:11] Caller 39:  
 And my sister has an apartment in Laramie, but it's in Eugene on a street down by the university, and we go there and suddenly I realize I forgot my backpack. I'm fretting over this. Everything I have in this world is in this backpack. I am so stressed out. We got to get back to the Greyhound station.
 
 [03:02:28] Art Bell:  
 Yes.
 
-[03:02:29] Caller 39 (Bronx Prophet):  
+[03:02:29] Caller 39:  
 We're running down the street. A helicopter knocks over a bunch of power lines. We can't cross the street. We got to go a mile out of our way. I'm just my backpack. My did I leave it on the bus? Did I leave it in the Greyhound station? Did someone pick it up? Did someone steal it? Did they turn it in? Get back to the Greyhound station. I'm looking for my backpack.
 
 I wake up, so that it's a dream, right? I go down to my mailbox get my mail. I get a package from my sister.
@@ -3059,47 +3059,47 @@ I open it up and it's a birthday present. I open up. There's some cards in there
 [03:03:02] Art Bell:  
 Wow!
 
-[03:03:03] Caller 39 (Bronx Prophet):  
+[03:03:03] Caller 39:  
 And she didn't tell me nothing about it, Art. Nothing.
 
 [03:03:06] Art Bell:  
 Well,
 
-[03:03:07] Caller 39 (Bronx Prophet):  
-I didn't even know there was a package coming from her. It was about it. It came about a week after my birthday.
+[03:03:07] Caller 39:  
+I didn't even know there was a package coming from her. It came about a week after my birthday.
 
 [03:03:13] Art Bell:  
 Well, maybe maybe you're a prophet.
 
-[03:03:15] Caller 39 (Bronx Prophet):  
+[03:03:15] Caller 39:  
 No, I just think that you know we all are touched by dreams sometimes. You know, precognition or precognition things like that.
 
 [03:03:23] Art Bell:  
 The prophet.
 
-[03:03:24] Caller 39 (Bronx Prophet):  
+[03:03:24] Caller 39:  
 This was one of those for me. One of those moments for me. You know.
 
 [03:03:27] Art Bell:  
 We'll call you the Bronx Prophet.
 
-[03:03:28] Caller 39 (Bronx Prophet):  
+[03:03:28] Caller 39:  
 Yeah. Okay. Well, maybe you know the microchip guy. I don't know. You know, whatever.
 
 [03:03:34] Art Bell:  
 All right. Listen,
 
-[03:03:35] Caller 39 (Bronx Prophet):  
-I was just listening to my Gold Rush Tune Radio. It sounded great.
+[03:03:35] Caller 39:  
+I was just listening to my Gold Rose tuner radio. It sounded great.
 
 [03:03:38] Art Bell:  
 Well, of course it did.
 
-[03:03:39] Caller 39 (Bronx Prophet):  
+[03:03:39] Caller 39:  
 It sounded more wonderful than ever.
 
 [03:03:41] Art Bell:  
-All right, sir. Thank you. That's our Bronx Prophet. has dreams. Keep us up to date on the dreams, please. On the wild card line, you are on the air. Good morning.
+All right, sir. Thank you. That's our Bronx Prophet. Has dreams. Keep us up to date on the dreams, please. On the wild card line, you are on the air. Good morning.
 
 [03:03:52] Caller 40:  
 Good morning, Art from KVI Country.

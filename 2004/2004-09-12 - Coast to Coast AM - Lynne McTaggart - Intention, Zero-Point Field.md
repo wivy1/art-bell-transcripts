@@ -7,85 +7,97 @@
 [00:00:30] Art Bell:  
 From the high desert and the great American Southwest, I bid you all good evening, good morning, good afternoon, wherever you may be in the world's 25 or better time zones, all covered like a blanket by this program, Coast to Coast AM. I'm Art Bell, and it's an honor and a pleasure to be with you throughout the weekend. Tonight should be most interesting. Lynne McTaggart is going to be with us in the next hour. This hour will be open lines. After I have a couple of things to say to you now, to give you some idea of what last night was like here, I've taken a photograph that a friend of mine, Paul, took. Paul, who lives in town and manages a company called Air Internet that supplies the internet that I use. Anyway, he went out. I called him. He went out and said, "Wow!" He said, "Let me get out a camera and took a photograph." And this was taken last night as I went on the air, and that's on my webcam right now. Take a good look at those cloud formations, and you'll have some idea of why I was a little hesitant to clamp on the headphones last night and dive in, but like the mail, Coast to Coast AM has to go through. I just I thought you might like to see what it was that was going on as we went on the air last night. So go to the web page coasttocoastam dot com and click on Art's Webcam, and there it will be. That was last night, just as I went on the air. And speaking of bad weather, Ivan, Cayman Islands, Hurricane Ivan battered the Cayman Islands with ferocious 150 mile an hour winds Sunday, flooding homes, ripping off roofs, as you might expect, toppling trees three stories tall as the eye passed just offshore. Ivan now has killed at least 65 people across the Caribbean, and was expected to strike Western Cuba, where residents now have dubbed the storm Ivan the Terrible. That was predictable. On Monday, more than 1 million Cubans were evacuated from their homes. By the way, the latest on Ivan, just prior to airtime here, was that it has regained apparent Cat Five status. It's back up to one hundred and sixty miles an hour, and it may pass between the Mexican Peninsula and Cuba. That would keep the eye over water, probably the worst case, headed into the Gulf. So this is one. This is one everybody had better keep a very, very close eye on.
 
-The only whooshing sound that Hurricane Ivan stirred in the Keys and the populace in South Florida on Sunday was a great big whoosh of relief from residents no longer fearful that this giant storm would make a direct hit. But even as Ivan veered west on a course, it would take it away from that island chain and Florida's east coast. Forecasters are warning that the state, already slammed by two powerful hurricanes in a month, was not out of the woods yet. Certainly not. And as it comes north, despite the computer models and what the forecasters say, it could do damn near anything, as the last hurricane proved. So it could suddenly swing one way or the other. This is a bad, bad storm. Bad things going on in Iraq as usual. Insurgents hammered central Baghdad on Sunday with one of their most intense mortar and rocket barrages ever, right in the heart of the capital, heralding a day of violence that killed nearly 60 nationwide as security appeared to spiral out of control. At least 37 were killed in Baghdad alone. Many of them died when a U.S. helicopter fired on a disabled U.S. Bradley fighting vehicle as Iraqis swarmed around it, cheering, throwing stones, and waving the black and yellow sunburst banner of Iraq's most feared terror organization. Such a welcome we have, huh? As we free the Iraqi people. Well, a huge mushroom cloud that reportedly billowed up from North Korea was not caused by a nuclear explosion, South Korean and U.S. officials said Sunday. But they said the cause is a mystery. Secretary of State Colin Powell confirmed that unusual activity had recently been detected at some of North Korea's atomic sites, but said there was no concrete evidence that North's the North Secret Communist regime was preparing for its first nuclear test explosion. And I received a lot of mail on this subject, like this from Bill in Fort Lauderdale. Art, don't you smell a BS story here? An explosion big enough to be detected by a satellite, a mysterious mushroom cloud two and a half miles in diameter, and they don't think it's nuclear. A big hole in the ground, but it's not nuclear. They can't say what kind of event it was, though. Something, something's funny here. How can they say what it isn't if they can't say what it was? Good point, Bill. So I don't know. You have to wonder if this explosion in North Korea does not fit what Major Ed Dames has said. You know, I mean, it really does. A giant mushroom cloud. He said he envisioned that, and that's, of course, exactly what we had nuclear or not, it certainly could have been what he saw, couldn't it? Are you ready for synthetic urine? Yes, a company is making synthetic urine, which sounds something more likely to get snickers and sales, but it's turning into a small success for a Kansas company, Dynatech Industries, a company bought by Kevin Dykes and his wife Sandra five years ago, has developed synthetic urine for the research industry. Now, how much call and for what reason would a person say, well, quick, let's get on the internet and order some synthetic urine? Golly, I suppose it might have application for drug testing, and I don't know. Anyway, this off `unknowncountry.com`, Whitley’s website headline: Animals acting strangely. We've written recently about animals that are missing or turning up in the wrong places due to global warming and the pole shift. A recent bug splat test in the UK found many fewer insects than expected, and all over the world, scientists are finding hyperactive fish, stupid frogs, fearless mice, and seagulls that fall over. All they think due to pollution. How can you tell if there are fewer insects around? In BBC `News.com`, Alex Kirby writes that the Royal Society for the Protection of Birds asked volunteers to use a splatometer, or would that be a splatometer, a cardboard grid developed by the RSPB to see how many insects crashed into their license plates. Forty thousand people volunteered for the big bug count, and a number of bugs. The number was much lower than expected, only about one insect for every five miles. Fewer bugs means less food for birds. And bugs exposed to too much pesticide can cause birds to act very bizarrely. Indeed, in one study, male starlings exposed to an insecticide decreased their singing by 50%, meaning they're unlikely to attract females or produce many young. Newts exposed to low levels of the pesticide found it harder to sniff out mates. If this type of pollution continues unchecked, some animal species may suddenly just disappear. Pollution expert John McCartney says, "It seems to me this body of evidence was pushed to the background while most environmental scientists and regulators focused on human mortality and cancer rates." So, there you have it. It just goes on and on and on. Here's another one. Yahoo News: Scientists Stumped by Dead Croakers. Thousands of croakers have washed ashore at beaches along the Atlantic coast in recent days. The latest mass deaths of the popular sport fish, researchers have so far been unable to explain why only Atlantic croakers have been struck along the coast south to Florida. Theories, that's what they are, include a virus of some kind or perhaps cold water upwellings that shock weakened croakers as they swim along the coast. A team of scientists from Virginia, Maryland, Delaware, and Florida is rapidly searching for answers. The croakers are apparently suffocating; their gills left bleeding. In some cases, they've been swimming near the water's surface. Odd behavior for bottom feeders, a favored prize among anglers and watermen. The Atlantic croaker is known for its tough fight on a rod and reel, and its pink belly that often bellows a croaking noise when pulled into a boat or under some kind of stress. So they've got uncountable numbers of dead croakers, and I'm still following the SETI story. It's a really weird story. In other words, SETI has detected a signal from a thousand light years away, but in the story of the detection, they seem to go way out of their way to suggest it could be a fraud. It's fishy. It's puzzling, but it might be aliens. So I don't know. I'm just going to follow this as closely as I can, and I want to repeat a story that I gave you last night, and then we'll fly to the phones here. Man plans to drop absorbent material into storm. A South Florida businessman says he's going to try to reduce the strength of Hurricane Ivan. That's what's interesting about this. He's going to take a Boeing 747 right to the very edge of the hurricane and begin dumping thousands of pounds of an absorbent material into it. Peter Cordani of Jupiter, Florida, plans to try and knock the storm down by one or two categories by dropping tons of powder that absorbs anywhere between 3,000 and 4,000 times its own weight. Cordani is chief operating officer of Dyn-O-Mat, a company that sells environmental absorbent products like mats for mechanics. He believes his product SK 1000, he calls it, would cause a shearing action and a 15-degree cooling of that storm. Cordani has been working on his plan for five years now. He's assembled a team of experts, including two former astronauts, Moonwalker Edgar Mitchell, and another who tested the lunar module. Cordani is in contract talks to lease a 747 tanker from Evergreen Aviation in McMinnville, Oregon. So he's going to fill it up with this stuff he has, this SK 1000, and dump it into the storm. I wish him luck, and I wish luck to anybody in the path of Ivan the Terrible, as it is appropriately now dubbed. First-time caller line, you are on the air. Hello. Yes.
+The only whooshing sound that Hurricane Ivan stirred in the Keys and the populace in South Florida on Sunday was a great big whoosh of relief from residents no longer fearful that this giant storm would make a direct hit. But even as Ivan veered west on a course, it would take it away from that island chain and Florida's east coast. Forecasters are warning that the state, already slammed by two powerful hurricanes in a month, was not out of the woods yet. Certainly not. And as it comes north, despite the computer models and what the forecasters say, it could do damn near anything, as the last hurricane proved. So it could suddenly swing one way or the other. This is a bad, bad storm. Bad things going on in Iraq as usual. Insurgents hammered central Baghdad on Sunday with one of their most intense mortar and rocket barrages ever, right in the heart of the capital, heralding a day of violence that killed nearly 60 nationwide as security appeared to spiral out of control. At least 37 were killed in Baghdad alone. Many of them died when a U.S. helicopter fired on a disabled U.S. Bradley fighting vehicle as Iraqis swarmed around it, cheering, throwing stones, and waving the black and yellow sunburst banner of Iraq's most feared terror organization. Such a welcome we have, huh? As we free the Iraqi people. Well, a huge mushroom cloud that reportedly billowed up from North Korea was not caused by a nuclear explosion, South Korean and U.S. officials said Sunday. But they said the cause is a mystery. Secretary of State Colin Powell confirmed that unusual activity had recently been detected at some of North Korea's atomic sites, but said there was no concrete evidence that North's the North Secret Communist regime was preparing for its first nuclear test explosion. And I received a lot of mail on this subject, like this from Bill in Fort Lauderdale. Art, don't you smell a BS story here? An explosion big enough to be detected by a satellite, a mysterious mushroom cloud two and a half miles in diameter, and they don't think it's nuclear. A big hole in the ground, but it's not nuclear. They can't say what kind of event it was, though. Something, something's funny here. How can they say what it isn't if they can't say what it was? Good point, Bill. So I don't know. You have to wonder if this explosion in North Korea does not fit what Major Ed Dames has said. You know, I mean, it really does. A giant mushroom cloud. He said he envisioned that, and that's, of course, exactly what we had nuclear or not, it certainly could have been what he saw, couldn't it? Are you ready for synthetic urine? Yes, a company is making synthetic urine, which sounds something more likely to get snickers and sales, but it's turning into a small success for a Kansas company, Dynatech Industries, a company bought by Kevin Dykes and his wife Sandra five years ago, has developed synthetic urine for the research industry. Now, how much call and for what reason would a person say, well, quick, let's get on the internet and order some synthetic urine? Golly, I suppose it might have application for drug testing, and I don't know. Anyway, this off `unknowncountry.com`, Whitley’s website headline: Animals acting strangely. We've written recently about animals that are missing or turning up in the wrong places due to global warming and the pole shift. A recent bug splat test in the UK found many fewer insects than expected, and all over the world, scientists are finding hyperactive fish, stupid frogs, fearless mice, and seagulls that fall over. All they think due to pollution. How can you tell if there are fewer insects around? In BBC `News.com`, Alex Kirby writes that the Royal Society for the Protection of Birds asked volunteers to use a splatometer, or would that be a splatometer, a cardboard grid developed by the RSPB to see how many insects crashed into their license plates. Forty thousand people volunteered for the big bug count, and a number of bugs. The number was much lower than expected, only about one insect for every five miles. Fewer bugs means less food for birds. And bugs exposed to too much pesticide can cause birds to act very bizarrely. Indeed, in one study, male starlings exposed to an insecticide decreased their singing by 50%, meaning they're unlikely to attract females or produce many young. Newts exposed to low levels of the pesticide found it harder to sniff out mates. If this type of pollution continues unchecked, some animal species may suddenly just disappear. Pollution expert John McCartney says, "It seems to me this body of evidence was pushed to the background while most environmental scientists and regulators focused on human mortality and cancer rates." So, there you have it. It just goes on and on and on. Here's another one. Yahoo News: Scientists Stumped by Dead Croakers. Thousands of croakers have washed ashore at beaches along the Atlantic coast in recent days. The latest mass deaths of the popular sport fish, researchers have so far been unable to explain why only Atlantic croakers have been struck along the coast south to Florida. Theories, that's what they are, include a virus of some kind or perhaps cold water upwellings that shock weakened croakers as they swim along the coast. A team of scientists from Virginia, Maryland, Delaware, and Florida is rapidly searching for answers. The croakers are apparently suffocating; their gills left bleeding. In some cases, they've been swimming near the water's surface. Odd behavior for bottom feeders, a favored prize among anglers and watermen. The Atlantic croaker is known for its tough fight on a rod and reel, and its pink belly that often bellows a croaking noise when pulled into a boat or under some kind of stress. So they've got uncountable numbers of dead croakers, and I'm still following the SETI story. It's a really weird story. In other words, SETI has detected a signal from a thousand light years away, but in the story of the detection, they seem to go way out of their way to suggest it could be a fraud. It's fishy. It's puzzling, but it might be aliens. So I don't know. I'm just going to follow this as closely as I can, and I want to repeat a story that I gave you last night, and then we'll fly to the phones here. Man plans to drop absorbent material into storm. A South Florida businessman says he's going to try to reduce the strength of Hurricane Ivan. That's what's interesting about this. He's going to take a Boeing 747 right to the very edge of the hurricane and begin dumping thousands of pounds of an absorbent material into it. Peter Cordani of Jupiter, Florida, plans to try and knock the storm down by one or two categories by dropping tons of powder that absorbs anywhere between 3,000 and 4,000 times its own weight. Cordani is chief operating officer of Dyn-O-Mat, a company that sells environmental absorbent products like mats for mechanics. He believes his product SK 1000, he calls it, would cause a shearing action and a 15-degree cooling of that storm. Cordani has been working on his plan for five years now. He's assembled a team of experts, including two former astronauts, Moonwalker Edgar Mitchell, and another who tested the lunar module. Cordani is in contract talks to lease a 747 tanker from Evergreen Aviation in McMinnville, Oregon. So he's going to fill it up with this stuff he has, this SK 1000, and dump it into the storm. I wish him luck, and I wish luck to anybody in the path of Ivan the Terrible, as it is appropriately now dubbed. First-time caller line, you are on the air. Hello.
 
-[00:12:18] Caller 1 (Mr. X):  
-I know the truth about the UFOs, sir.
+[00:12:16] Caller 1:  
+Art?
+
+[00:12:17] Art Bell:  
+Yes.
+
+[00:12:18] Caller 1:  
+I know the truth about the UFO stuff.
 
 [00:12:20] Art Bell:  
 I beg your pardon.
 
-[00:12:22] Caller 1 (Mr. X):  
+[00:12:22] Caller 1:  
 Then I know the truth about the UFOs and stuff.
 
 [00:12:24] Art Bell:  
 You have the truth.
 
-[00:12:26] Caller 1 (Mr. X):  
+[00:12:26] Caller 1:  
 Yes.
 
 [00:12:26] Art Bell:  
 You do. Where are you calling from?
 
-[00:12:31] Caller 1 (Mr. X):  
+[00:12:31] Caller 1:  
 Can I be anonymous?
 
 [00:12:32] Art Bell:  
 Where?
 
-[00:12:33] Caller 1 (Mr. X):  
+[00:12:33] Caller 1:  
 Can I be anonymous?
 
 [00:12:35] Art Bell:  
 Can you be anonymous?
 
-[00:12:36] Caller 1 (Mr. X):  
+[00:12:36] Caller 1:  
 Yes.
 
 [00:12:36] Art Bell:  
 Yes, we'll call you Mr. X. So, Mr. X, what is the truth about UFOs?
 
-[00:12:46] Caller 1 (Mr. X):  
+[00:12:46] Caller 1:  
 Okay, truth is they're here disguised as us.
 
 [00:12:50] Art Bell:  
 They're here. In other words, we are them.
 
-[00:12:52] Caller 1 (Mr. X):  
+[00:12:52] Caller 1:  
 Well, now they're disguised as us as angelic.
 
 [00:12:57] Art Bell:  
 So, in other words, as we walk around the streets, many of those we pass are alien.
 
-[00:13:04] Caller 1 (Mr. X):  
+[00:13:04] Caller 1:  
 Yes. Well, kind of, kind of more like demons, like
 
 [00:13:09] Art Bell:  
 Demons.
 
-[00:13:09] Caller 1 (Mr. X):  
+[00:13:09] Caller 1:  
 Angelic, they're angelic beings.
 
 [00:13:13] Art Bell:  
 And how do you know this to be true?
 
-[00:13:15] Caller 1 (Mr. X):  
+[00:13:15] Caller 1:  
 Because well, I've talked to some of them.
 
 [00:13:19] Art Bell:  
 Because of what?
 
-[00:13:22] Caller 1 (Mr. X):  
-I have talked to some of them.
+[00:13:22] Caller 1:  
+'Cause I have talked to some of them.
 
 [00:13:23] Art Bell:  
-You talked to some of them, and they just you know like admitted to you that that's it, they're alien. Yes. Well,
+You talked to some of them.
 
-[00:13:31] Caller 1 (Mr. X):  
-See you from another dimension.
+[00:13:24] Caller 1:  
+Yeah.
+
+[00:13:24] Art Bell:  
+And they just you know like admitted to you that that's it, they're alien?
+
+[00:13:30] Caller 1:  
+Yes. Well, see you from another dimension.
 
 [00:13:34] Art Bell:  
-All right. Well, I guess it could be. Actually, that would be a pretty good way to really invade a planet, wouldn't it? To look just like human beings, and sort of mix in. I guess. Well, there's a theory. Wildcard line, you're on the air. Hello.
+All right. Well, I guess. I guess it could be. Actually, that would be a pretty good way to really invade a planet, wouldn't it? To look just like human beings, and sort of mix in. I guess. Well, there's a theory. Wildcard line, you're on the air. Hello.
 
 [00:13:56] Caller 2:  
 Yes. Hi, Art.

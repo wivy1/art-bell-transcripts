@@ -106,37 +106,43 @@ Okay.
 [00:24:56] Art Bell:  
 Nope. All right. Thank you. So I hope that answers your question. Obviously, there could be taps. I've always you know what I don't care as long as they don't bug me. I don't care. Let them listen. Whoever they are, let them listen. Who cares? I say nothing that I should be concerned about. On my international line, you're on the air. Good morning. Where are you, please?
 
-[00:25:20] Caller 3 (Doctor from cyberspace):  
+[00:25:20] Caller 3 (Doctor):  
 I'm in London.
 
 [00:25:21] Art Bell:  
 London.
 
-[00:25:22] Caller 3 (Doctor from cyberspace):  
-Well, really, I'm on the internet. I'm. This is Doctor from cyberspace. Really,
+[00:25:22] Caller 3 (Doctor):  
+Well, really, I'm on the internet. This is Doctor from cyberspace, really.
 
 [00:25:26] Art Bell:  
 Doctor from cyberspace, all the way over in London, England. Well, how are we coming through on the internet in London?
 
-[00:25:32] Caller 3 (Doctor from cyberspace):  
+[00:25:32] Caller 3 (Doctor):  
 We're coming through great.
 
 [00:25:34] Art Bell:  
 Good.
 
-[00:25:34] Caller 3 (Doctor from cyberspace):  
+[00:25:34] Caller 3 (Doctor):  
 I just wanted to share with you. I got that crazy anti-gravity levitator thing, and it's the best thing I've ever seen in my life.
 
 [00:25:44] Art Bell:  
 It's called the Levitron.
 
-[00:25:46] Caller 3 (Doctor from cyberspace):  
-It is just really, really cool, and I wanted to share that with you and your listeners. I just I'm astounded by it. I looked at it on the web page, and when I got it and I tried it out, I just I think it's great.
+[00:25:46] Caller 3 (Doctor):  
+It is just really, really cool.
+
+[00:25:48] Art Bell:  
+Yes.
+
+[00:25:48] Caller 3 (Doctor):  
+And I wanted to share that with you and your listeners. I just I'm astounded by it. I looked at it on the web page, and when I got it and I tried it out, I just I think it's great.
 
 [00:25:57] Art Bell:  
 It is indeed.
 
-[00:25:58] Caller 3 (Doctor from cyberspace):  
+[00:25:58] Caller 3 (Doctor):  
 All right, thanks, Art.
 
 [00:25:59] Art Bell:  
