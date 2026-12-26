@@ -110,10 +110,10 @@ And
 Then after I was done the Deadly Innocence investigation, I finally curiosity got the better of me. I went back into Harvard's Countway Library where I did most of my postdoctoral research, and I began to dig. And what I did in my latest book, Emerging Viruses, AIDS, and Ebola, is I tracked that money. I tracked that document. That document is legitimate. I show you exactly where, out of the congressional record, it was pulled and made it made classified. I then show you where the money went. The money went to Litton Biometrics Research Laboratories, a subsidiary of the mega military weapons contracting firm Litton Industries. And I show you exactly what they did to take these this money and create numerous AIDS-like and Ebola-like viruses. I show you who did this, when they did it, how they did it, virtually every step of the way. And because most people can't imagine it, I literally reprinted the government contracts under which these types of viruses were developed, including how much the bioengineers were paid.
 
 [00:10:35] Art Bell:  
-Doctor, backtracking for just one second, I've never heard. How did Doctor Acker get infected? He
+Doctor, backtracking for just one second, I've never heard. How did Doctor Acker get infected?
 
 [00:10:42] Leonard G. Horowitz:  
-Got infected. I believe 1985. He was had a sex partner who was HIV positive, and that sex partner, after the affair, called Doctor Acker, told him that he was HIV positive and that Doctor Acker should get tested. And Doctor Acker lived. That's one of his traits: in denial, and so he never did get tested until it was December 18, October 8, 1987, was when he first really realized. He waited 2 years at least.
+He got infected. I believe 1985. He was had a sex partner who was HIV positive, and that sex partner, after the affair, called Doctor Acker, told him that he was HIV positive and that Doctor Acker should get tested. And Doctor Acker lived. That's one of his traits: in denial, and so he never did get tested until it was December 18, October 8, 1987, was when he first really realized. He waited 2 years at least.
 
 [00:11:14] Art Bell:  
 I see. Fascinating. Let's backtrack before we begin talking about the origin a little bit. I've got a piece of material on you here, and it says, "Sure, AIDS came from African monkeys, but what they don't tell you is what they did to the monkeys." And I was curious what that meant.
@@ -161,10 +161,10 @@ And then not only that, they were looking for vaccines to cure cancer,
 Sure,
 
 [00:14:46] Leonard G. Horowitz:  
-And early diagnostic screening methods to find cancer viruses in tissues, in a hopeful effort that once you found it, you could eliminate it, and then prevent cancer. I've
+And early diagnostic screening methods to find cancer viruses in tissues, in a hopeful effort that once you found it, you could eliminate it, and then prevent cancer.
 
 [00:14:58] Art Bell:  
-Got it. All right. So that's what they were looking for. However, they ended up creating, you believe, the AIDS virus.
+I've got it. All right. So that's what they were looking for. However, they ended up creating, you believe, the AIDS virus.
 
 [00:15:10] Leonard G. Horowitz:  
 There's no doubt in my mind. As a matter of fact, I was privileged to be the first investigator in the history of the esteemed International AIDS Conference on July 10th of this year to present the first scientific paper saying that these are undoubtedly laboratory creations. And as I said, I go into who made them, when they made them, how they made them, and show you the contracts under which they were made. So they created numerous AIDS-like and Ebola-like viruses.
@@ -223,7 +223,7 @@ Wow. There have been a number of things I want to ask you about recent supposed 
 [00:19:41] Leonard G. Horowitz:  
 Most of what most people have heard is propaganda. It's garbage. It was just the same type of hype that was given to us about AZT. The fact that they're still giving us hype, our wonderful AZT, is now for pregnant mothers to prevent the babies getting this virus from their mothers. I mean, all of this is literally hocus pocus. It's garbage. It's smoke and mirrors.
 
-[00:20:02] Unknown Speaker 1:  
+[00:20:02] Art Bell:  
 Really?
 
 [00:20:02] Leonard G. Horowitz:  
@@ -284,19 +284,16 @@ Before they dropped a fuel air bomb on a community, yes.
 Right, indeed. And so they found this monkey. The monkey lived because it had developed antibodies, and that was the monkey that was required to develop the vaccine. And though that movie was basically mostly true, it's all based on fact, except the Hollywood ending, where they find this monkey and it's 48 hours to develop a vaccine to save the United States, that was shows you what they do with the monkeys that live these experiments. They send them to the vaccine production facilities, and that's exactly where the first Ebola-like virus broke out. The Mar Marburg was entitled Marburg. It broke out simultaneously in three vaccine production facilities in 1967 in Belgrade, Yugoslavia, Frankfurt, Germany, and Marburg, Germany, where it got its name.
 
 [00:25:10] Art Bell:  
-Wow. Let me ask you about that movie before we leave. That the contention was that if something like Ebola got loose, and I've often I've wondered about that, if it did in a community about that size somewhere in the United States, and it was getting loose just about the way it was in that movie. In real life, I suspect that that last-minute cure would not have been found, and that they would have been facing the choice that I thought they were facing, and that is to destroy that community and those American citizens. What would happen, do you suppose, Doctor, in modern America if a community began to come down with Ebola? They
+Wow. Let me ask you about that movie before we leave. That the contention was that if something like Ebola got loose, and I've often I've wondered about that, if it did in a community about that size somewhere in the United States, and it was getting loose just about the way it was in that movie. In real life, I suspect that that last-minute cure would not have been found, and that they would have been facing the choice that I thought they were facing, and that is to destroy that community and those American citizens. What would happen, do you suppose, Doctor, in modern America if a community began to come down with Ebola?
 
 [00:25:56] Leonard G. Horowitz:  
-Would do probably what they did in that movie. They would cordon it off militarily, and they would seriously consider bombing the place, firebombing the place. They would burn the bodies. They wouldn't touch the bodies.
+They would do probably what they did in that movie. They would cordon it off militarily, and they would seriously consider bombing the place, firebombing the place. They would burn the bodies. They wouldn't touch the bodies.
 
 [00:26:10] Art Bell:  
 Would that be effective?
 
-[00:26:11] Unknown Speaker 2:  
-Yes,
-
-[00:26:12] Leonard G. Horowitz:  
-It would for Ebola. Now, now you know something worse than that, aren't?
+[00:26:11] Leonard G. Horowitz:  
+Yes, it would for Ebola. Now, now you know something worse than that, Art?
 
 [00:26:18] Art Bell:  
 What?
@@ -356,12 +353,9 @@ Okay. Now, starting in January, I was already predicting to healthcare professio
 Yes.
 
 [00:28:09] Leonard G. Horowitz:  
-You had the book The Hot Zone, number one on the New York Times bestseller
+You had the book The Hot Zone, number one on the New York Times bestseller list.
 
-[00:28:12] Art Bell:  
-List.
-
-[00:28:13] Unknown Speaker 3:  
+[00:28:13] Art Bell:  
 Absolutely.
 
 [00:28:13] Leonard G. Horowitz:  
@@ -395,10 +389,10 @@ Well, again, Ebola is fairly rapidly brought under control through the use of un
 What about airborne?
 
 [00:31:19] Leonard G. Horowitz:  
-Well, that's the issue. I'll show you in Emerging Viruses: Agent Ebola. I show you the viruses even that they cause to be airborne. How would you like to have an airborne leukemia virus? I
+Well, that's the issue. I'll show you in Emerging Viruses: Agent Ebola. I show you the viruses even that they cause to be airborne. How would you like to have an airborne leukemia virus?
 
 [00:31:33] Art Bell:  
-Wouldn't like that. It's not that outrageous because the Reston Virginia case, though it was not infectious to humans, damn well was airborne.
+I wouldn't like that. It's not that outrageous because the Reston Virginia case, though it was not infectious to humans, damn well was airborne.
 
 [00:31:41] Leonard G. Horowitz:  
 Right. See, I show you that Landon and Bionetics Research Laboratory researchers, including Dr. Robert Gallo, created a combination of influenza and parainfluenza viruses with acute human leukemia viruses. They recombined everything. Yeah. You know, a couple weeks ago, that movie Pandora's Clock.
@@ -488,10 +482,7 @@ But it might take a city with it.
 There's no doubt.
 
 [00:36:28] Art Bell:  
-All right, doctor, hold tight. We'll be back to you after the top of the hour. Doctor Leonard Horowitz is my guest. More on
-
-[00:36:38] Unknown Speaker 4:  
-The way.
+All right, doctor, hold tight. We'll be back to you after the top of the hour. Doctor Len Horowitz is my guest. More on the way.
 
 [00:36:42] Art Bell:  
 Dr. Leonard Horowitz is a Harvard graduate. He's here talking to us about viruses, and I asked about Ebola prior to the hour, top of the hour. He said, "Well, if Ebola became airborne and got loose in one of our cities, it would quickly burn out after taking one of our cities." And I suppose then there'd be even more funding, wouldn't there, Doctor?
@@ -1176,19 +1167,37 @@ I am from K A R V in Russellville, Arkansas.
 Russellville, Arkansas. All right.
 
 [01:33:56] Caller 6:  
-And I agree 100 with everything the doctor's saying because I am a victim. I took the same shot his sister-in-law took, and I now suffer from rheumatoid arthritis. And it just kind of amazes you when you take an inoculation trying to prevent a disease, and then you end up with a disease much worse. Horrifying. You're trying
+And I agree 100 with everything the doctor's saying because I am a victim. I took the same shot his sister-in-law took, and I now suffer from rheumatoid arthritis. And it just kind of amazes you when you take an inoculation trying to prevent a disease, and then you end up with a disease much worse-
+
+[01:34:16] Leonard G. Horowitz:  
+Horrifying.
+
+[01:34:16] Caller 6:  
+You're trying to prevent.
 
 [01:34:17] Art Bell:  
-To prevent. So you took a shot to prevent.
+So you took a shot to prevent-
 
 [01:34:19] Caller 6:  
-The hepatitis B. The hepatitis B shot for work. Yes. And ended up with rheumatoid arthritis. And so, like I say, you take something because you think you're going to prevent getting something and end up with something much worse.
+The H-
+
+[01:34:20] Leonard G. Horowitz:  
+Hepatitis B.
+
+[01:34:21] Caller 6:  
+The hepatitis B shot for work. Yes. And ended up with rheumatoid arthritis. And so, like I say, you take something because you think you're going to prevent getting something and end up with something much worse.
 
 [01:34:34] Leonard G. Horowitz:  
 Yep.
 
 [01:34:34] Caller 6:  
-In some ways, you know what I'm saying? Absolutely. You wonder if you're risking just to go on and take it. May I ask you one question?
+In some ways, you know what I'm saying?
+
+[01:34:36] Leonard G. Horowitz:  
+Absolutely.
+
+[01:34:36] Caller 6:  
+You wonder if you're risking just to go on and take it. May I ask you one question?
 
 [01:34:41] Leonard G. Horowitz:  
 Sure. Go ahead. I
@@ -1331,16 +1340,19 @@ Hi, Art. Hi, Dr. Horowitz.
 Hi.
 
 [01:42:48] Caller 8:  
-I have a couple of things to say. First of all, I'd like to find out how the little people of the country can do anything about this, if there's anything they can do. To be done. There's a
+I have a couple of things to say. First of all, I'd like to find out how the little people of the country can do anything about this, if there's anything they can do.
+
+[01:43:02] Art Bell:  
+To be done, yeah.
 
 [01:43:02] Leonard G. Horowitz:  
-Lot you can do. I'll be happy to tell you what you can do.
+There's a lot you can do. I'll be happy to tell you what you can do.
 
 [01:43:06] Caller 8:  
-Okay. Okay.
+Okay.
 
 [01:43:08] Leonard G. Horowitz:  
-Well, first of all, you can connect to the website. It's right through Art's website to our website, right? And then go to the our resource links, and you will then be placed connected to all the people and all the organizations who are making a difference in this field, and the field being chronic fatigue, AIDS, immunizations, immune dysfunction. Everyone from people who are doing political action to people who are doing clinical research, and as well as patient care.
+Okay. Well, first of all, you can connect to the website. It's right through Art's website to our website, right? And then go to the our resource links, and you will then be placed connected to all the people and all the organizations who are making a difference in this field, and the field being chronic fatigue, AIDS, immunizations, immune dysfunction. Everyone from people who are doing political action to people who are doing clinical research, and as well as patient care.
 
 [01:43:42] Caller 8:  
 Okay. I've been a nurse for 30 years, and I've just been diagnosed with fibromyalgia in the last five years. And I've been diabetic since I was 15. I have hypothyroidism, herpes. I think that's about it.
@@ -1427,10 +1439,19 @@ Good morning, Doctor Horowitz.
 Good morning.
 
 [01:47:04] Caller 9:  
-I started to say I've enjoyed this show, but that's kind of the wrong phrase. Yeah, the wrong phrase. I mean, it's been very enlightening, but some of the most horrifying, I guess, news that I've heard as long as I can remember. I was diagnosed in 1986 with Epstein-Barr virus. I suffered for probably about 6 years with so many kinds of symptoms. I mean, it is too long to go into. I was retested in 1994. Still showed symptoms of chronic mononucleosis, Epstein-Barr, and back in 86 when I was first diagnosed. I guess they didn't really know as much as they do now. It was back before it was called chronic fatigue. To my knowledge, I mean, I you know when I asked the doctor how I contracted this, he was like, "You know, well, this germ is, or this virus is present in water. It's everywhere. You know, your immune system must have just been at a low, and and it hit you." Yeah, it's
+I started to say I've enjoyed this show, but that's kind of-
+
+[01:47:10] Art Bell:  
+The wrong phrase.
+
+[01:47:11] Caller 9:  
+Yeah, the wrong phrase. I mean, it's been very enlightening, but some of the most horrifying, I guess, news that I've heard as long as I can remember. I was diagnosed in 1986 with Epstein-Barr virus. I suffered for probably about 6 years with so many kinds of symptoms. I mean, it is too long to go into. I was retested in 1994. Still showed symptoms of chronic mononucleosis, Epstein-Barr, and back in 86 when I was first diagnosed. I guess they didn't really know as much as they do now. It was back before it was called chronic fatigue. To my knowledge, I mean, I you know when I asked the doctor how I contracted this, he was like, "You know, well, this germ is, or this virus is present in water. It's everywhere. You know, your immune system must have just been at a low, and and it hit you."
 
 [01:48:11] Leonard G. Horowitz:  
-Garbage.
+Yeah, it's garbage.
+
+[01:48:11] Art Bell:  
+Mm.
 
 [01:48:12] Caller 9:  
 Yeah, well, I didn't take any kind of hepatitis vaccinations. I really have no idea how I contracted this. All I can say is, you know, in the last 10 years, I mean, it is wreaked havoc. I'm I've lost two marriages basically because of the debilitating effects of the virus. I was unable to work for probably a seven or eight year period. It was.
@@ -1615,16 +1636,16 @@ And that's where my wife would get up there and do her channeling. But we had a 
 Okay.
 
 [02:00:35] Rodney:  
-Trying to block off any exit. Well, that didn't work," she said. "That he exited through a upper corner of the room.
+Trying to block off any exit. Well, that didn't work. She said that he exited through a upper corner of the room.
 
 [02:00:44] Art Bell:  
 In other words, you didn't have it all covered,
 
 [02:00:45] Rodney:  
-Right? We flipped the switch, and she said he exited in same same manner, but up in the upper left hand corner of
+Right? We flipped the switch, and she said he exited in same same manner, but up in the upper left hand corner of the room.
 
 [02:00:52] Art Bell:  
-The. All right, so this is like a before we get to how you sealed it off. This is like something that you leave off. You lure the spirit in,
+All right, so this is like a- Before we get to how you sealed it off. This is like something that you leave off. You lure the spirit in,
 
 [02:01:01] Rodney:  
 Right?
@@ -1720,19 +1741,37 @@ Wow, wow! And that it's been that way since you trapped this entity, and that's 
 Been a little over 30 hours now.
 
 [02:03:50] Art Bell:  
-30 hours. Aren't you concerned having an entity like this trapped that something terrible might happen? Well,
+30 hours. Aren't you concerned having an entity like this trapped that something terrible might happen?
 
 [02:03:58] Rodney:  
-It's hard to sleep. It's hard to sleep in the same house with it. What I'm working on now is a way to transport it, and I have to go from AC to DC. You
+Well, it's hard to sleep. It's hard to sleep in the same house with it. What I'm working on now is a way to transport it, and I have to go from AC to DC.
 
 [02:04:06] Art Bell:  
-Mean like a portable unit?
+You mean like a portable unit?
 
 [02:04:08] Rodney:  
 Right. And by the way, I've never seen Ghostbusters. I rented Independence Day tonight, and didn't think about it until after I'd rented it that I should have got Ghostbusters. But I've never seen that.
 
 [02:04:17] Art Bell:  
-Well, yes, they kept entities in a magnetic magnetically controlled field, and you're keeping the entity controlled with ultrasonic. I think it's ultrasonic. Right, right, right. And it just doesn't like them, or do you think it has more of an ability than even that? In other words, even though it wouldn't like these sounds, you would think to get free, it would just burst through if it had to. So there must be some greater factor controlling it.
+Well, yes, they kept entities in a magnetic magnetically controlled field.
+
+[02:04:24] Rodney:  
+Uh-huh.
+
+[02:04:24] Art Bell:  
+And you're keeping the entity controlled with ultrasonic. I think it's ultrasonic.
+
+[02:04:30] Rodney:  
+Right, right.
+
+[02:04:30] Art Bell:  
+Right?
+
+[02:04:31] Rodney:  
+Uh-huh.
+
+[02:04:31] Art Bell:  
+And it just doesn't like them, or do you think it has more of an ability than even that? In other words, even though it wouldn't like these sounds, you would think to get free, it would just burst through if it had to. So there must be some greater factor controlling it.
 
 [02:04:48] Rodney:  
 Well, I'll tell you what. In the email that I sent you, I told you three things that it has communicated to my wife. But it's done two more things since that. One of the things is that it said that it's not trapped; that it can leave on its own free will; that we could turn off the units. And I don't want to believe that.
@@ -1741,10 +1780,10 @@ Well, I'll tell you what. In the email that I sent you, I told you three things 
 Well, has one ever stuck around like that before? Before you put in your units?
 
 [02:05:16] Rodney:  
-No, not not not after she was done communicating
+No, not not not after she was done communicating with-
 
 [02:05:19] Art Bell:  
-With. So it could be lying to you.
+So it could be lying to you.
 
 [02:05:21] Rodney:  
 Right, she's not even in the house now, and it's still reading the same.
@@ -1804,16 +1843,16 @@ Mm-hmm. Any other physical documentation of the presence of Everett, other than 
 Well, I'll tell you what. This morning, about six thirty, I put my cat in there.
 
 [02:06:56] Art Bell:  
-You did.
+You did?
 
 [02:06:57] Rodney:  
-I put my cat in there. You
+I put my cat in there.
 
 [02:06:58] Art Bell:  
-Put your cat in
+You put your cat in there?
 
 [02:06:59] Rodney:  
-There, and it it hunched all up and hissed for about five minutes straight. It wouldn't move. I finally went out and got my fishing net out of the garage, and it's got a handle on it, and I stuck it in there and pulled it out, and I haven't seen the cat since.
+And it it hunched all up and hissed for about five minutes straight. It wouldn't move. I finally went out and got my fishing net out of the garage, and it's got a handle on it, and I stuck it in there and pulled it out, and I haven't seen the cat since.
 
 [02:07:11] Art Bell:  
 You had to capture your cat with a net,
@@ -1834,13 +1873,19 @@ Didn't it just what sat there, sort of all hunkered down?
 No, no, no. It was on all four feet with his back hunked way up in air.
 
 [02:07:28] Art Bell:  
-I imagine like that. Yeah, yeah. All right. I
+I imagine. Like that, huh?
+
+[02:07:31] Rodney:  
+Yeah.
+
+[02:07:31] Art Bell:  
+Yeah. All right.
 
 [02:07:32] Rodney:  
-Haven't seen her since.
+I haven't seen her since.
 
 [02:07:33] Art Bell:  
-Hey, I haven't seen her since. So I don't blame her. I'd have run away too. So she's probably run away.
+Hey, you haven't seen her since. So I don't blame her. I'd have run away too. So she's probably run away.
 
 [02:07:39] Rodney:  
 Right.
@@ -1876,7 +1921,7 @@ That's very serious. Just an instant of loss of power, and and Everett's gone.
 Right.
 
 [02:08:40] Art Bell:  
-So you don't believe Everett with regard to hey, no problem, turn turn it off. I'm going to stay.
+So you don't believe Everett with regard to "Hey, no problem, turn on- turn it off, I'm going to stay"?
 
 [02:08:45] Rodney:  
 Not a bit.
@@ -1885,10 +1930,10 @@ Not a bit.
 Not a bit.
 
 [02:08:47] Rodney:  
-Not a
+Not a bit.
 
 [02:08:47] Art Bell:  
-Bit. Well then, if Everett's lying about that, then Everett could be lying about other information given to you.
+Well then, if Everett's lying about that, then Everett could be lying about other information given to you.
 
 [02:08:55] Rodney:  
 That's right. That's right. But I do find it odd that we did have that plane crash tonight. The C-130.
@@ -1930,22 +1975,25 @@ Probably right, Rodney. And what I'm going to do is open the lines during the ne
 Right. No. There's no way.
 
 [02:10:29] Art Bell:  
-Okay. I'm not
+Okay.
 
 [02:10:29] Rodney:  
-Going to step in that thing.
+I'm not going to step in that thing.
 
 [02:10:30] Art Bell:  
-I don't blame you a bit. Stay right there, Rodney. This is CBC. This is
+I don't blame you a bit. Stay right there, Rodney. This is CBC.
 
-[02:10:35] Ross Mitchell:  
-The CBC Radio Network. Rodney, are you still there?
+[02:10:50] Ross Mitchell (recording):  
+This is the CBC Radio Network.
+
+[02:10:53] Art Bell:  
+Rodney, are you still there?
 
 [02:10:54] Rodney:  
-Yes, I
+Yes, I am.
 
 [02:10:56] Art Bell:  
-Am. Good. All right. We've got a bunch of people who want to talk to you. I thought I could unnerv you a little bit. Apparently not. Man of steel. I would not have trapped Everett in the first place. I mean, it took guts to do that.
+Good. All right. We've got a bunch of people who want to talk to you. I thought I could unnerve you a little bit. Apparently not. Man of steel. I would not have trapped Everett in the first place. I mean, it took guts to do that.
 
 [02:11:07] Rodney:  
 Right.
@@ -1969,19 +2017,19 @@ What do they have to say about this? Aren't they worried, Daddy's got a ghost?
 They don't really know what's going on.
 
 [02:11:32] Art Bell:  
-So you're sparing them. You're really not telling
+So you're sparing them. You're really not telling them.
 
 [02:11:35] Rodney:  
-Them. Right, right. I
+Right, right.
 
 [02:11:35] Art Bell:  
-Don't blame you. And and you've really got a constant since you put the thermometer in there. It's been eight, what 8 degrees colder?
+I don't blame you. And and you've really got a constant since you put the thermometer in there. It's been eight, what 8 degrees colder?
 
 [02:11:43] Rodney:  
-Right, seven
+Right, seven to eight.
 
 [02:11:44] Art Bell:  
-To eight. 7 to 8 degrees colder constantly.
+7 to 8 degrees colder constantly.
 
 [02:11:46] Rodney:  
 Yes, either seven or eight. It hasn't been off 7 or 8 degrees difference since we first put it in. It hasn't been six, it hasn't been nine.
@@ -2055,17 +2103,32 @@ Facing away.
 [02:12:48] Rodney:  
 Right. That it's like a drop light cover, like a dome shape, and it's facing the walls.
 
-[02:12:55] Unknown Speaker 5:  
+[02:12:55] Caller 10 (Fritz):  
 Uh huh.
 
 [02:12:56] Rodney:  
-He really has no place to go unless he does go through that. huh. I say he it. Huh. Okay.
+He really has no place to go unless he does go through that.
+
+[02:13:00] Caller 10 (Fritz):  
+Uh-huh. Interes-
+
+[02:13:01] Rodney:  
+I say he- it.
+
+[02:13:03] Caller 10 (Fritz):  
+Huh. Okay.
 
 [02:13:04] Art Bell:  
-All right. Well, thank you very much for the call. So it I guess we had a really called it it what do you know what it was before no no
+All right. Well, thank you very much for the call. So, it- I guess we ought to really call it "it." What- Do you know what it was before?
+
+[02:13:15] Rodney:  
+No, no.
+
+[02:13:15] Art Bell:  
+No?
 
 [02:13:16] Rodney:  
-We haven't we haven't asked that at all she can she can see it she said it it's not closed no hair don't have what we would call genitals.
+We haven't we haven't asked that at all. She can she can see it. She said it- it's not clothed, no hair. It don't have what we would call genitals.
 
 [02:13:27] Art Bell:  
 Really,
@@ -2203,24 +2266,43 @@ I've been listening to you for a while, and well, there's a couple things I want
 Please, yes, we have we have a guest here, so
 
 [02:16:54] Caller 12 (Dan):  
-Yeah, yes. I do want to say that I appreciate those Malachi Martin interviews, though. That was really good. He might be able to help in this matter, but I wanted, okay, Mister Rodney. You
+Yeah, yes. I do want to say that I appreciate those Malachi Martin interviews, though. That was really good. He might be able to help in this matter, but I wanted, okay, Mister Rodney?
 
 [02:17:03] Art Bell:  
-Know, it's a good. I wonder what he would say about this. He would probably say, Rodney, you have no idea what you're into here, and you know you're going to wake up in the middle of the night with a bed spring through your chest.
+You know, it's a good- I wonder what he would say about this. He would probably say, Rodney, you have no idea what you're into here, and you know you're going to wake up in the middle of the night with a bed spring through your chest.
 
 [02:17:14] Caller 12 (Dan):  
-Well, I could ask a couple questions. Yeah, go ahead, ask your question, Rodney.
+Well-
 
-My name is Dan, incidentally, and I'm in St. Louis, Missouri. I wanted to ask you first of all, just I want to make sure that I understand where you're coming from, and just under penalty of perjury, so to speak, are you or are you not pulling our leg?
+[02:17:16] Art Bell:  
+Or something.
+
+[02:17:16] Caller 12 (Dan):  
+If I could ask a couple questions-
+
+[02:17:17] Rodney:  
+Now I'm not going to sleep at all.
+
+[02:17:18] Art Bell:  
+Yeah, go ahead, ask your question.
+
+[02:17:19] Caller 12 (Dan):  
+To Rodney. My name is Dan, incidentally,
+
+[02:17:22] Rodney:  
+Uh-huh.
+
+[02:17:22] Caller 12 (Dan):  
+And I'm in St. Louis, Missouri. I wanted to ask you first of all, just I want to make sure that I understand where you're coming from, and just under penalty of perjury, so to speak, are you or are you not pulling our leg?
 
 [02:17:35] Rodney:  
 No, sir.
 
 [02:17:35] Caller 12 (Dan):  
-Okay, then I'll take your word for it. And another, I have some something to say. This, I'm not, I'm no expert on this or anything, but I'm just going by my conscience. And if this thing, was it harassing anybody when you trapped it? Was it like you know, like in Ghostbusters, they trapped a demon or something that was not at
+Okay, then I'll take your word for it. And another, I have some something to say. This, I'm not, I'm no expert on this or anything, but I'm just going by my conscience. And if this thing, was it harassing anybody when you trapped it? Was it like you know, like in Ghostbusters, they trapped a demon or something that was-
 
 [02:17:51] Rodney:  
-All.
+No, not at all.
 
 [02:17:52] Caller 12 (Dan):  
 Okay, so if it wasn't harassing anybody,
@@ -2514,7 +2596,19 @@ Yeah.
 Funny thing happened to me. I was sitting here thinking it sounds to me like it might not really be a ghost. It might just be some old guy who's been sitting out trying to astrally. Asterly project, and he was just running around.
 
 [02:27:43] Art Bell:  
-I never thought of that. I never. In other words, somebody who went through sleep paralysis left his body. It could be Ed Dames. And got and got trapped in Rodney's little trap. Yep. And so there's somewhere there's a body sitting there waiting for it to be snapped back, and nothing snapping back.
+I never thought of that. I never. In other words, somebody who went through sleep paralysis left his body-
+
+[02:27:48] Rodney:  
+It could be Ed Dames.
+
+[02:27:50] Art Bell:  
+And got and got trapped in Rodney's little trap.
+
+[02:27:54] Caller 16 (Chuck):  
+Yep.
+
+[02:27:55] Art Bell:  
+And so there's somewhere there's a body sitting there waiting for it to be snapped back, and nothing snapping back.
 
 [02:28:01] Caller 16 (Chuck):  
 I can imagine that poor soul.
@@ -2522,14 +2616,17 @@ I can imagine that poor soul.
 [02:28:04] Art Bell:  
 Yeah, they'd be lucky if they don't bury the guy.
 
-[02:28:06] Unknown Speaker 6:  
-Yep. Okay, thank
-
-[02:28:08] Caller 16 (Chuck):  
-You.
+[02:28:06] Caller 16 (Chuck):  
+Yep. Okay, thank you.
 
 [02:28:09] Art Bell:  
-It is a thought, Rodney. Yes, thank you, sir. It is a thought, Rodney. Right. We don't know the nature of the spirit, do we?
+It is a thought, Rodney. Yes, thank you, sir. It is a thought, Rodney.
+
+[02:28:13] Rodney:  
+Right.
+
+[02:28:14] Art Bell:  
+We don't know the nature of the spirit, do we?
 
 [02:28:16] Rodney:  
 We sure don't. And
@@ -2571,10 +2668,10 @@ Okay.
 Why? Do you have a camera?
 
 [02:29:44] Rodney:  
-Yeah, I
+Yeah, I do.
 
 [02:29:44] Art Bell:  
-Do. You do. Why don't you, at the very least, take a photograph of the whole lashup that you've got there right now, while it's running, while Everett is still trapped,
+You do. Why don't you, at the very least, take a photograph of the whole lashup that you've got there right now, while it's running, while Everett is still trapped,
 
 [02:29:54] Rodney:  
 Right,
@@ -2823,10 +2920,13 @@ Right? And also, don't set it free without them, right? And another thing you do
 Because it may have a lot of pent up anger,
 
 [02:35:04] Caller 18 (Randy):  
-Right? especially with children. It may burn the house. And the other thing, get then take your wife to
+Right? especially with children. It may burn the house. And the other thing, get then take your wife to them.
+
+[02:35:12] Rodney:  
+Uh-huh.
 
 [02:35:12] Art Bell:  
-Them, and have her exorcised too, huh?
+And have her exorcised too, huh?
 
 [02:35:15] Caller 18 (Randy):  
 Right. Anyway, that's as best advice I can do. But I have actually seen petite women talking men's voices in some of these Pentecostal churches.
@@ -2964,7 +3064,25 @@ Okay.
 Because that might get you blown off the air. It'd be better if that happened at the end.
 
 [02:39:10] Caller 20 (Glenn):  
-Okay. I don't necessarily believe in ghosts, but I do believe in demons and angels, things like that. And from what he said so far, I would have to believe that. since Rodney said that that he'd stay if he he would stay even after he turns it off, I have to I'd have to guess that the ghost is probably, or the demon or whatever it is, is probably lying to him. Yeah. And if he's lying to him, that's what I think. Then it's not necessarily a good spirit. Mm-hmm. And if it's a bad spirit, then he's going to be in trouble when he turns it off.
+Okay. I don't necessarily believe in ghosts, but I do believe in demons and angels, things like that. And from what he said so far, I would have to believe that. since Rodney said that that he'd stay if he he would stay even after he turns it off, I have to I'd have to guess that the ghost is probably, or the demon or whatever it is, is probably lying to him.
+
+[02:39:41] Art Bell:  
+Yeah.
+
+[02:39:41] Caller 20 (Glenn):  
+And if he's lying to him-
+
+[02:39:43] Art Bell:  
+That's what I think.
+
+[02:39:43] Caller 20 (Glenn):  
+Then it's not necessarily a good spirit.
+
+[02:39:46] Art Bell:  
+Mm-hmm.
+
+[02:39:47] Caller 20 (Glenn):  
+And if it's a bad spirit, then he's going to be in trouble when he turns it off.
 
 [02:39:51] Art Bell:  
 That's an awfully good point. That's an awfully good point.
@@ -2978,8 +3096,8 @@ Can you imagine how much bottled up anger this thing must have?
 [02:40:02] Caller 20 (Glenn):  
 Yes, I wouldn't necessarily turn that off unless I had the father that was there with me.
 
-[02:40:08] Unknown Speaker 7:  
-Huh.
+[02:40:08] Rodney:  
+Uh-huh.
 
 [02:40:09] Art Bell:  
 It's a that's a very good point, Rodney. I really think it's a good point. This thing, I know if I was Everett, I'd be really ticked off at you.
@@ -3042,22 +3160,40 @@ Exactly. Right. So do that. And again, it's very important that you get a photog
 I sure will.
 
 [02:41:43] Art Bell:  
-All right. All right. Wildcard line, you're on the air with Rodney in Arkansas. How
+All right. All right. Wildcard line, you're on the air with Rodney in Arkansas.
 
 [02:41:46] Caller 22:  
-You doing, Art? Rodney, I got a couple quick things for Rodney. One is, don't be too. Some of these people are trying to scare you. Don't don't be too mad if he's if he's angry at you. Just turn your red pest back on him again. He'll run. I mean, you got the weapon right there. I sure
+How you doing, Art? Rodney?
+
+[02:41:48] Rodney:  
+Hi.
+
+[02:41:49] Caller 22:  
+I got a couple quick things for Rodney. One is, don't be too. Some of these people are trying to scare you. Don't don't be too mad if he's if he's angry at you. Just turn your red pest back on him again. He'll run. I mean, you got the weapon right there.
 
 [02:42:01] Rodney:  
-Do.
+I sure do.
 
 [02:42:01] Caller 22:  
-If he gets nasty, just turn it on him again. Uh huh. And if he said he's not trapped, well, don't feel bad. He said he's not trapped. Huh. But I you may even want to consider pulling out the old Weezy boy red button now and using that as kind of a telephone. Or you might want to just put a four sale sign out in front of the house and while your wife's gone, pack up and better know by phone.
+If he gets nasty, just turn it on him again.
+
+[02:42:04] Rodney:  
+Uh huh.
+
+[02:42:04] Caller 22:  
+And if he said he's not trapped, well, don't feel bad. He said he's not trapped.
+
+[02:42:08] Rodney:  
+Uh-huh.
+
+[02:42:09] Caller 22:  
+But I- you may even want to consider pulling out the old Ouija board right about now and using that as kind of a telephone. Or you might want to just put a for sale sign out in front of the house and while your wife's gone, pack up and let her know by phone.
 
 [02:42:21] Rodney:  
-Leave her in
+Leave her in Tulsa-
 
 [02:42:22] Caller 22:  
-Total bondage. Get the heck out of there. Don't take him too seriously, Rodney. You didn't mean any harm.
+And get the heck out of there. Don't take him too serious though, Rodney. You didn't mean him any harm.
 
 [02:42:28] Rodney:  
 Right.
@@ -3482,25 +3618,34 @@ No, I'll just put it up close. Now, is that what the caller was asking?
 I guess so. I guess so. I don't know if you'd have to cross the barrier or not.
 
 [02:58:46] Rodney:  
-Well, I'm not going to do
+Well, I'm not going to do that.
 
 [02:58:48] Art Bell:  
-That. I don't blame you. So you're not going to actually throw the cordless phone in as you did the cat.
+I don't blame you. So you're not going to actually throw the cordless phone in as you did the cat.
 
 [02:58:52] Rodney:  
 No.
 
-[02:58:53] Unknown Speaker 8:  
+[02:58:53] Art Bell:  
 All right.
 
+[02:58:54] Rodney:  
+Well-
+
 [02:58:54] Art Bell:  
-Yeah. Cool. There's
+Yeah. Cool.
 
 [02:58:54] Rodney:  
-An idea. I'll get my wife to retrieve it when she gets back.
+There's an idea. I'll get my wife to retrieve it when she gets back.
 
 [02:58:57] Art Bell:  
-Yeah, but wait. Now, now wait. It'll be on when you throw it in. Right. Right. So. Go ahead and get your cordless. Let's let's find this way. Okay, this is worth a try. If we can get close, I don't know if I'm going to have him throw it in there or not, because then his line would be busy. Suppose he could turn the base unit off after that. That'd be a way. Find out where the base unit is. Are you are you there?
+Yeah, but wait. Now, now wait. It'll be on when you throw it in.
+
+[02:59:04] Rodney:  
+Right.
+
+[02:59:04] Art Bell:  
+Right? So. Go ahead and get your cordless. Let's let's find this way. Okay, this is worth a try. If we can get close, I don't know if I'm going to have him throw it in there or not, because then his line would be busy. Suppose he could turn the base unit off after that. That'd be a way. Find out where the base unit is. Are you are you there?
 
 [02:59:30] Rodney:  
 I'm there.
@@ -3580,14 +3725,14 @@ Right.
 [03:00:57] Art Bell:  
 All right. So go ahead and throw the cordless in.
 
-[03:01:02] Rodney:  
+[03:01:10] Rodney:  
 All right. It's there.
 
 [03:01:11] Art Bell:  
 It's there.
 
-[03:01:11] Unknown Speaker 9:  
-Huh.
+[03:01:11] Rodney:  
+Uh-huh.
 
 [03:01:12] Art Bell:  
 And operating inside the field.
@@ -3641,28 +3786,40 @@ Arkansas.
 All right. Oh, Arkansas.
 
 [03:01:54] Caller 29 (Ken):  
-Yeah, I'm in El Dorado. Oh. How you doing, Rodney? Just fine,
+Yeah, I'm in El Dorado.
+
+[03:01:56] Art Bell:  
+Oh.
+
+[03:01:56] Caller 29 (Ken):  
+How you doing, Rodney?
 
 [03:01:57] Rodney:  
-Ken.
+Just fine, Ken.
 
 [03:01:58] Caller 29 (Ken):  
-You holding up? All right. Hey, I do have one suggestion, and that is this: because of the creative power that we have in us? In other words, there's a direct connection with God in your being. Pretty much, whatever you believe about this being, whether good, evil, whatever, it's going to react to you the same way. It'll respond to you the same way. In other words, you can make a connection, and it's either good or evil, depending on your state of being. Does that make sense?
+You holding up? All right. Hey, I do have one suggestion, and that is this: because of the creative power that we have in us? In other words, there's a direct connection with God in your being. Pretty much, whatever you believe about this being, whether good, evil, whatever, it's going to react to you the same way. It'll respond to you the same way. In other words, you can make a connection, and it's either good or evil, depending on your state of being.
+
+[03:02:32] Rodney:  
+Uh-huh.
+
+[03:02:33] Caller 29 (Ken):  
+Does that make sense?
 
 [03:02:33] Rodney:  
-Yeah,
+Yeah, it does.
 
 [03:02:34] Caller 29 (Ken):  
-It does. So there's really nothing to fear except yourself.
+So there's really nothing to fear except yourself.
 
 [03:02:38] Rodney:  
 Right.
 
 [03:02:39] Caller 29 (Ken):  
-Okay. There's always the
+Okay. I appreciate-
 
 [03:02:41] Rodney:  
-Unknown. Fear of the unknown.
+There's always the unknown. Fear of the unknown.
 
 [03:02:43] Caller 29 (Ken):  
 Yeah, that's exactly right. All right. Well, it's just a manifestation that is similar to you. You're a spirit being.
@@ -3727,6 +3884,9 @@ Well, I really believe if you let him go, say in about a day or two, he really, 
 [03:04:31] Art Bell:  
 Mm.
 
+[03:04:31] Rodney:  
+Right.
+
 [03:04:31] Caller 30:  
 But Art, I used to hear, I listen to you in Cleveland, and I enjoy out here in Vegas.
 
@@ -3734,7 +3894,13 @@ But Art, I used to hear, I listen to you in Cleveland, and I enjoy out here in V
 All right, my friend, thank you very much for the call. Have a good morning, Wild Card Line. You're on the air with Rodney in Arkansas.
 
 [03:04:41] Caller 31 (Ron):  
-Good morning, Art, and good morning, Rodney. Good morning, Rodney. I think what you've done is super fantastic, and if you're joking with all of us out here in the world, have fun.
+Good morning, Art, and good morning, Rodney.
+
+[03:04:44] Rodney:  
+Good morning.
+
+[03:04:45] Caller 31 (Ron):  
+Rodney, I think what you've done is super fantastic, and if you're joking with all of us out here in the world, have fun.
 
 [03:04:53] Art Bell:  
 I don't think he is.

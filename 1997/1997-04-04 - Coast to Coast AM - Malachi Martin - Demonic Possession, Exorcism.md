@@ -743,10 +743,10 @@ An agony.
 Yes, there's something departing, as it were, to die. Of course, it doesn't die; it merely departs and has lost its foothold. And here, there's a funny thing which we should go into later on, but it's a fine refinement of the whole question. It's this: what happens them when you expel them, and why don't they want to leave, and why did they come in the first place?
 
 [01:05:36] Art Bell:  
-Yeah. Oh, yes. That's
+Yeah. Oh, yes.
 
 [01:05:37] Malachi Martin:  
-A. But get back to answer your question directly. It's the transformation in the possessed person that takes place. Sometimes, suddenly, not sometimes, suddenly at that moment. When and by the way, you never know. You've got to keep at it until you reach the point. Suddenly, it's as it were, a giant, invisible, torturing claw lets go of them. They suddenly relax.
+That's a- But get back to answer your question directly. It's the transformation in the possessed person that takes place. Sometimes, suddenly, not sometimes, suddenly at that moment. When and by the way, you never know. You've got to keep at it until you reach the point. Suddenly, it's as it were, a giant, invisible, torturing claw lets go of them. They suddenly relax.
 
 [01:06:05] Art Bell:  
 So it is like this giant battle. It's looking for your weaknesses. You're looking for its weaknesses.
@@ -2000,13 +2000,19 @@ Right. I can't. And no man shall know. All right, Father, stand by. We'll get ri
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:49:06] Art Bell:  
-Once again, here I am. Good morning, everybody. My guest is Father Malachi Martin, and we'll get back to him in a moment. Are you making too many trips to the bathroom at night? All right, back now to Father Malachi Martin in Manhattan, where I suspect the sun is beginning to slowly yes announce itself.
+Once again, here I am. Good morning, everybody. My guest is Father Malachi Martin, and we'll get back to him in a moment. Are you making too many trips to the bathroom at night? All right, back now to Father Malachi Martin in Manhattan, where I suspect the sun is beginning to slowly-
+
+[02:49:29] Malachi Martin:  
+Yes.
+
+[02:49:30] Art Bell:  
+Announce itself.
 
 [02:49:31] Malachi Martin:  
-It's already opening up everything. Our
+It's already opening up everything. Our heart.
 
 [02:49:34] Art Bell:  
-Heart. All right.
+All right.
 
 [02:49:35] Malachi Martin:  
 So beautiful.
@@ -2453,13 +2459,10 @@ Like, how would they know it before? Like, would it be just all of a sudden they
 Oh no, these are good questions. I'm curious too.
 
 [03:05:16] Caller 11 (Gordon):  
-It could be Wayne Green if he's just somebody helping out.
+It could be Wayne Green if he's just somebody helping out. I'm kid- Sorry, Art. I was-
 
-[03:05:18] Art Bell:  
-I'm
-
-[03:05:18] Caller 11 (Gordon):  
-Sorry, please.
+[03:05:20] Art Bell:  
+Please.
 
 [03:05:21] Malachi Martin:  
 No, the nature of Antichrist is such that he will he does know he will know he does know completely who he is, who he comes from, and what he's supposed to do.
@@ -2774,19 +2777,13 @@ You guys were talking about Luciferians before, and I got something I clipped ou
 Heaven's Gate?
 
 [03:16:52] Caller 15 (Mike):  
-Yeah. But they're called something else. I was going to send this to you, Art, if I could get your fax.
+Yeah. But they're called something else. I was going to send this to you, Art, if I could get your fax number.
 
 [03:16:59] Art Bell:  
 Area code? Sure. Seven zero two.
 
 [03:17:02] Caller 15 (Mike):  
-Okay.
-
-[03:17:02] Art Bell:  
-Hang
-
-[03:17:02] Caller 15 (Mike):  
-On.
+Okay, hang on.
 
 [03:17:02] Art Bell:  
 Seven two seven eight four nine nine.
@@ -2842,11 +2839,8 @@ It's just what they used to say.
 [03:18:37] Art Bell:  
 That's right. Do you have any comment on that whole Heaven's Gate business?
 
-[03:18:44] Unknown Speaker 9:  
-That.
-
 [03:18:44] Malachi Martin:  
-The general comment I have is that it really art, you know, in my opinion, it was a Christian heresy. It's a it was distortion of Christianity. The day, the timing was made coincide made to coincide with the resurrection, the central feast day of Christianity. They denied completely the normal Christian teaching about the body and the soul.
+The general comment I have is that it really, Art, you know, in my opinion, it was a Christian heresy. It's a it was distortion of Christianity. The day, the timing was made coincide made to coincide with the resurrection, the central feast day of Christianity. They denied completely the normal Christian teaching about the body and the soul.
 
 [03:19:22] Art Bell:  
 Yes.

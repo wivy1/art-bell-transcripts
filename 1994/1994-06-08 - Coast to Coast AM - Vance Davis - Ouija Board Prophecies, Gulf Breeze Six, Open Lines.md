@@ -1485,10 +1485,22 @@ You had some good entities coming through.
 Yeah, we weren't tired at all.
 
 [01:00:41] Art Bell:  
-All right, ma'am. Thank you. Yeah, it's just that I think a lot of people who are Christians would say, "You being a Christian, why would you dabble with this in the first place? What were you doing? I mean, you should have known better." All the rest of that's
+All right, ma'am. Thank you. Yeah, it's just that I think a lot of people who are Christians would say, "You being a Christian-"
+
+[01:00:50] Vance Davis:  
+Mm-hmm.
+
+[01:00:51] Art Bell:  
+"Why would you dabble with this in the first place? What were you doing? I mean, you should have known better."
+
+[01:00:55] Vance Davis:  
+Yeah.
+
+[01:00:56] Art Bell:  
+And all the rest of that.
 
 [01:00:56] Vance Davis:  
-An interest to find out how, you know, how fake it is or whatever. But also to the point, Art, that I believe both sides can probably use these devices. And if we were supposed to listen and wake up, what thing that God wouldn't use that to make us wake up?
+It's an interest to find out how, you know, how fake it is or whatever. But also to the point, Art, that I believe both sides can probably use these devices. And if we were supposed to listen and wake up, what's saying that God wouldn't use that to make us wake up?
 
 [01:01:16] Art Bell:  
 Well, I'll give you something to think about, Vance.

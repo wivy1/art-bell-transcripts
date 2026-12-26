@@ -282,16 +282,22 @@ Yeah, but I was thinking if somebody's pulling a prank or something, it'd have t
 Yeah, that's a very good point. It's hard to imagine how much breakage was there.
 
 [00:19:07] Caller 3:  
-It's just a long crack, like it goes straight along with the pool, probably about 4 feet. That's a pretty
+It's just a long crack, like it goes straight along with the pool, probably about 4 feet.
 
 [00:19:14] Art Bell:  
-Serious crack.
+That's a pretty serious crack.
 
 [00:19:15] Caller 3:  
 Yeah. I was thinking if you knew anybody that would trade like the meteor for like one of those Tickle Me Elmo dolls.
 
 [00:19:23] Art Bell:  
-You want a Tickle Me Elmo? Yeah, that seems like a very cheap trade to me, sir. You're selling out cheap. I mean, NASA says if we find the big green meteorite, you get $5,000, and you could tickle yourself to death for 5 grand. So, I don't know. You decide. Tickle Me Elmo doll. From the high desert, this is CBC.
+You want a Tickle Me Elmo?
+
+[00:19:25] Caller 3:  
+Yeah.
+
+[00:19:25] Art Bell:  
+That seems like a very cheap trade to me, sir. You're selling out cheap. I mean, NASA says if we find the big green meteorite, you get $5,000, and you could tickle yourself to death for 5 grand. So, I don't know. You decide. Tickle Me Elmo doll. From the high desert, this is CBC.
 
 [00:19:57] Unknown Speaker 1 (recording):  
 This is TRN and CBC, Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
@@ -345,13 +351,13 @@ Right.
 And maybe that simply is not true. Maybe there is another dimension out beyond the speed of light. The only way one could know for sure would be to get right on up there near the speed of light and turn on your headlights.
 
 [00:23:08] Caller 4 (Mark):  
-That's an odd. That's an odd thought. But
+That's an odd. That's an odd thought, but-
 
 [00:23:11] Art Bell:  
-Anyway,
+Yes, well-
 
 [00:23:12] Caller 4 (Mark):  
-I thought that was kind of an interesting coincidence the speed of light would be there, and that it would happen to just be the guys off in the east where the light comes in first.
+Anyway, I thought that was kind of an interesting coincidence the speed of light would be there, and that it would happen to just be the guys off in the east where the light comes in first.
 
 [00:23:21] Art Bell:  
 Hey, it's worthy of consideration.
@@ -2067,25 +2073,43 @@ Okay. All I want to say is you're going to find out that you're going to be losi
 Not me. Not not me. Not me. I'm part of the Trilateral Commission. I'm taking freedom, sir. I'll get more freedom.
 
 [01:44:29] Caller 31:  
-You're part of the new world order. No, it's you that will be losing your freedom. You're going to find out. Just hear me out. You're the one, sir. You're the one that's going to be losing your freedom. They're going to tell you what to do, and they're doing it right now.
+You sold out to the new world order.
+
+[01:44:30] Art Bell:  
+No, it's you that will be losing your freedom.
+
+[01:44:31] Caller 31:  
+That's what's going to happen. You're going to find out. Just hear me out.
+
+[01:44:33] Art Bell:  
+You're the one, sir. You're the one that's going to be losing your freedom.
+
+[01:44:33] Caller 31:  
+You're going to find out that you aren't free. They're going to tell you what to do, and they're doing it right now.
+
+[01:44:38] Art Bell:  
+Nah.
 
 [01:44:38] Caller 31:  
 You're not sincere on the air anymore.
 
-[01:44:40] Caller 31:  
-All
+[01:44:40] Art Bell:  
+Nah, that's not true.
 
 [01:44:41] Caller 31:  
-The other American people are going to see it. All the other
+And all the other American people are going to see it.
+
+[01:44:42] Art Bell:  
+It's not true.
 
 [01:44:43] Caller 31:  
-American people see it right
+All the other American people see it right now.
 
 [01:44:44] Art Bell:  
-Now. I'm going to be part of the new world
+I'm going to be part of the-
 
 [01:44:46] Caller 31:  
-Order.
+You sold out to the new world order.
 
 [01:44:47] Art Bell:  
 Yes, I'm going to be part of the ruling class. Thank you. Oh my God. We'll be right back. This is CBC.
@@ -2280,10 +2304,22 @@ Okay.
 All right.
 
 [01:53:31] Caller 34 (Ben):  
-Okay. I have seen some crazy stuff out there, and had weird feelings, but not like that other driver talked about. In my whole life, I've seen two UFOs. One was in San Diego, and and the other, many of them, was in New Mexico. And but what I called about is the cloning business. Yeah. That cloning has been around for a while. A friend of mine is in jail over over his clone. He made a clone. He did. Yes, of
+Okay. I have seen some crazy stuff out there, and had weird feelings, but not like that other driver talked about. In my whole life, I've seen two UFOs. One was in San Diego, and and the other, many of them, was in New Mexico. And but what I called about is the cloning business.
+
+[01:53:52] Art Bell:  
+Yes.
+
+[01:53:52] Caller 34 (Ben):  
+That cloning has been around for a while. A friend of mine is in jail over over his clone. He made a clone.
+
+[01:53:59] Art Bell:  
+He did?
+
+[01:54:00] Caller 34 (Ben):  
+Yes.
 
 [01:54:00] Art Bell:  
-Himself.
+Of himself?
 
 [01:54:01] Caller 34 (Ben):  
 Of himself, but the personality of the clone took his bad side, and and the language was just terrible, cursing all the time.
@@ -3084,10 +3120,10 @@ So, well, one thing you you mentioned,
 Yes,
 
 [02:19:05] Caller 45:  
-That about cloning a, you could clone an individual without a brain, for organ transplants, and I figure, well, I thought that would be a good idea, but it would have to
+That about cloning a, you could clone an individual without a brain, for organ transplants, and I figure, well, I thought that would be a good idea, but-
 
 [02:19:16] Art Bell:  
-Have a little bitty brain enough to keep the bodily functions going, right?
+It would have to have a little bitty brain enough to keep the bodily functions going, right?
 
 [02:19:20] Caller 45:  
 Well, sure enough, but
