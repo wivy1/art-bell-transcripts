@@ -684,7 +684,25 @@ Well, that's the irony because they clearly they have a story to tell about grea
 That is an irony, isn't it? So weak and getting weaker, and it's it. You're suggesting it's under a constant assault, and it's and so then what we're going to see infertility? Will it have any other measurable genetic effects on offspring as time goes on?
 
 [01:17:02] Bryan Sykes:  
-That's big enough, isn't it? Well, it is. Yes, of course. Let me tell you. Let me say something about why this is. Why the reason, not to confuse the terminology, the reason that the Y chromosome is so particularly fragile. Well, there are two reasons. The first is that, unlike all our other chromosomes, and we have 23 other chromosomes in our body, unlike all of those, it doesn't actually exchange DNA with other chromosomes at each generation. And that's something that all the other chromosomes do. And the process of exchanging DNA, swapping it around, actually heals mutations. So the Y chromosome can't heal its mutations anywhere near as effectively as the other chromosomes. And also, it actually mutates at a faster rate than the other chromosomes for an interesting but actually logical reason, and that's the following: that because it's because the Y chromosome is passed from father to son, it's passed, of course, through sperm, and the Y chromosome, your Y chromosome, well, passed it has you got it from your father, who got it from his father, and from his father, always in sperm, and therefore it spends its entire life from generation to generation, over dozens, hundreds of generations, always in the germ line of males, that's to say, the cells are going to produce sperm. Those are a very unhealthy place for DNA to be, because mutations happen when cells divide, and cells divide at a very, very fast rate in the testes. In order that men can produce you know a hundred million sperm a day, something like that.
+That's big enough, isn't it?
+
+[01:17:03] Art Bell:  
+Well, it is. Yes.
+
+[01:17:04] Bryan Sykes:  
+Yes.
+
+[01:17:05] Art Bell:  
+Of course.
+
+[01:17:05] Bryan Sykes:  
+Let me tell you. Let me say something about why this is. Not why, the reason, not to confuse the terminology, the reason that the Y chromosome-
+
+[01:17:15] Art Bell:  
+Yes.
+
+[01:17:16] Bryan Sykes:  
+Is so particularly fragile. Well, there are two reasons. The first is that, unlike all our other chromosomes, and we have 23 other chromosomes in our body, unlike all of those, it doesn't actually exchange DNA with other chromosomes at each generation. And that's something that all the other chromosomes do. And the process of exchanging DNA, swapping it around, actually heals mutations. So the Y chromosome can't heal its mutations anywhere near as effectively as the other chromosomes. And also, it actually mutates at a faster rate than the other chromosomes for an interesting but actually logical reason, and that's the following: that because it's because the Y chromosome is passed from father to son, it's passed, of course, through sperm, and the Y chromosome, your Y chromosome, well, passed it has you got it from your father, who got it from his father, and from his father, always in sperm, and therefore it spends its entire life from generation to generation, over dozens, hundreds of generations, always in the germ line of males, that's to say, the cells are going to produce sperm. Those are a very unhealthy place for DNA to be, because mutations happen when cells divide, and cells divide at a very, very fast rate in the testes. In order that men can produce you know a hundred million sperm a day, something like that.
 
 [01:19:12] Art Bell:  
 Sure. Sure.

@@ -3900,7 +3900,7 @@ Okay, I'll agree with that distinction. All I'm saying is that if this bill that
 House and Senate,
 
 [02:41:40] Caller 50:  
-Both the House and the Senate, then if a filibuster doesn't work or if Jack Brooks is able to stop this in committee, it will become law. And if you count on if they reclassified and you
+Both the House and the Senate, then if a filibuster doesn't work or if Jack Brooks isn't able to stop this in committee, it will become law. And if you can't own- if they reclassify it and you-
 
 [02:41:57] Art Bell:  
 Well, if yes, if yes, if yes, that's right. Thank you very much for the call. If that happens, if the leaked supposed memo is true, and if they really go out and take guns, then we have a different situation, surely. But the if is an important part. On the first time caller line, you're on the air.

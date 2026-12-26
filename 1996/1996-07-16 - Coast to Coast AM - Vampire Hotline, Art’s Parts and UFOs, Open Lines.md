@@ -268,10 +268,16 @@ Tres,
 Cuatro. Yes. Ah, it's all yes, it's all code. Usually meaning something like meet you at Mina at four. No, I I don't know what they are. I have no idea.
 
 [00:39:05] Caller 5 (Scott):  
-I was just twinning around and I heard them in there, and I wonder if Art wouldn't know what the heck these things are.
+I was just tuning around and I heard them in there, and I wonder if Art would know what the heck these things are.
 
 [00:39:10] Art Bell:  
-E T A Mina four A M. There you go. No, something like that. I mean, who knows? No, I I know of what you speak. It's probably a code. It probably is related to drug traffic.
+E T A Mina four A M.
+
+[00:39:13] Caller 5 (Scott):  
+There you go.
+
+[00:39:14] Art Bell:  
+Yeah. No, something like that. I mean, who knows? No, I I know of what you speak. It's probably a code. It probably is related to drug traffic.
 
 [00:39:22] Caller 5 (Scott):  
 Yeah, that's what I was thinking too. If it's some drug traffickers or some nuts out there like that, but it just seemed real weird to me. I come across that, and I'm like, what in the world is this?
@@ -1501,10 +1507,10 @@ Yeah.
 You get so many people. You know, what is good and evil? Just because you're not like me, you're good.
 
 [01:43:05] Art Bell:  
-No, it was a question, not a statement. With
+No, it was a question, not a statement. With regard-
 
 [01:43:07] Caller 18 (Peter):  
-Regard, well, no, no. Well, here's what. Here's what I'm trying to get at. Good. Doesn't a normal man kill for his food?
+Well, no, no. Well, here's what. Here's what I'm trying to get at. Good. Doesn't a normal man kill for his food?
 
 [01:43:18] Art Bell:  
 Yes.
@@ -1519,43 +1525,73 @@ Yes.
 So what's evil?
 
 [01:43:25] Art Bell:  
-Well, you
+Well,
 
 [01:43:26] Caller 18 (Peter):  
-See, as black and white,
+You see it as black and white.
 
 [01:43:28] Art Bell:  
-Possibly the surrendering of one soul. is an evil thing. I I don't know that for sure. I'm asking. I I kind of feel it is. Well,
+Possibly the surrendering of one's soul is an evil thing. I I don't know that for sure. I'm asking. I I kind of feel it is.
 
 [01:43:38] Caller 18 (Peter):  
-That's that's one interpretation of it. I guess you can say that. Okay, if I am evil, I'm evil. Subjective. Yes, exactly. Now among among my brethren, we don't see anything evil about it.
+Well, that's that's one interpretation of it. I guess you can say that. Okay, if I am evil, I'm evil.
+
+[01:43:44] Art Bell:  
+Subjective.
+
+[01:43:45] Caller 18 (Peter):  
+Yes, exactly.
+
+[01:43:46] Art Bell:  
+Yeah.
+
+[01:43:47] Caller 18 (Peter):  
+Now among among my brethren, we don't see anything evil about it.
 
 [01:43:54] Art Bell:  
 I understand. Have you brought others into this same situation?
 
 [01:44:02] Caller 18 (Peter):  
-A few. Some that I feel are worthy. Worthy. Yeah. Some some aren't.
+A few. Some that I feel are worthy.
+
+[01:44:05] Art Bell:  
+Worthy.
+
+[01:44:06] Caller 18 (Peter):  
+Yeah. Some some aren't.
 
 [01:44:07] Art Bell:  
-What What would make a person worthy of receiving this this gift from your?
+What What would make a person worthy of receiving this this gift from your perspective?
 
 [01:44:14] Caller 18 (Peter):  
-I'll give you an example. We had one that we brought across, and eventually his conscience got to him.
+I'll give you an example. We had one that we brought across, and eventually his conscience got to him. Okay.
 
 [01:44:23] Art Bell:  
-Okay.
+Yeah.
 
 [01:44:23] Caller 18 (Peter):  
-Yeah. That's a mistake. We can't have that. Once you decide to come across, you have to abandon everything.
+That's a mistake. We can't have that. Once you decide to come across, you have to abandon everything.
 
 [01:44:32] Art Bell:  
-Are there? Are there many like you?
+Are there-
+
+[01:44:32] Caller 18 (Peter):  
+Everything.
+
+[01:44:32] Art Bell:  
+Are there many like you?
 
 [01:44:34] Caller 18 (Peter):  
-There's. It's more than you you would believe. They could be your next door neighbor. They could be a cop driving a police car. I appreciate your
+There's. It's more than you you would believe. They could be your next door neighbor. They could be a cop driving a police car.
 
 [01:44:47] Art Bell:  
-Call, Peter. Okay. Thank you. That's kind of chilling.
+I appreciate your call, Peter.
+
+[01:44:49] Caller 18 (Peter):  
+Okay.
+
+[01:44:50] Art Bell:  
+Thank you. That's kind of chilling.
 
 [01:46:23] Art Bell:  
 All right, east of the Rockies, you're on the air. Hi.

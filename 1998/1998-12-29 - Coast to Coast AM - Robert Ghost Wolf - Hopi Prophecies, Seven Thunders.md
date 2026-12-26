@@ -464,7 +464,13 @@ And apparently, we only want him limping. We don't want him really mortally woun
 Well, King Arthur didn't either, but he eventually just plain had to, in disgust, ride off and leave him sit there. And you know, I don't know. I don't think anybody.
 
 [00:33:46] Art Bell:  
-No, the only difference is that King Arthur would his expectation would be when he just rode off and left him there. He would not begin with whatever limbs he had left, concocting poison gas, little germs that could wipe out the world, and nuclear weapons.
+No, the only difference is that King Arthur wouldn't- his expectation would be when he just rode off and left him there,
+
+[00:33:55] Caller 8 (Mike):  
+Mm-hmm.
+
+[00:33:56] Art Bell:  
+He would not begin with whatever limbs he had left, concocting poison gas, little germs that could wipe out the world, and nuclear weapons.
 
 [00:34:06] Caller 8 (Mike):  
 Well, exactly. My point is that the knight just plain he was defiant. The Black Knight he wouldn't give up, and I think that's what you've got with the Iraq. And even there will always be somebody there, somebody in the background, some group, terrorist or otherwise. It's just about no matter what you do with them. I think that someone is going to- that resentment is going to continue, and it's going to be another thousand, two thousand year problem, as many of the problems are in that. You know, I mean, look at Yugoslavia, the Serbs, and you know the tribal warfare. I don't know. I don't know that there's an answer, and other than just playing to an occupation force, and that's a nightmare. The thought of that. So, you know, I don't know. I guess it's just one of those problems that'll either have to resolve itself, or you know, what are you going to do?

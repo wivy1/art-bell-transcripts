@@ -236,10 +236,10 @@ Kamikazes too.
 There's a very strong accusation. So hit me with some proof.
 
 [00:32:47] Caller 3:  
-Well, I think that if you take a look at the fact that NORAD responded to over 60, you know, hijack or you know, basically you know situations in 2000 and sent up planes to go intercept, you know, derelict objects and you know, in planes that went off course. Why is it that on 9/11, that NORAD, which had done it done fine in the past in sending up interceptors to planes,
+Well, I think that if you take a look at the fact that NORAD responded to over 60, you know, hijack or you know, basically you know situations in 2000 and sent up planes to go intercept, you know, derelict objects and you know, in planes that went off course. Why is it that on 9/11, that NORAD, which had done it done fine in the past in sending up interceptors to planes, didn't manage to do that?
 
 [00:33:13] Art Bell:  
-Well, because sir, these were unidentified airplanes. They were not unidentified.
+Well, because sir, these weren't unidentified airplanes. They were not unidentified.
 
 [00:33:18] Caller 3:  
 Well, no, they turned off their transponders, right? I mean,

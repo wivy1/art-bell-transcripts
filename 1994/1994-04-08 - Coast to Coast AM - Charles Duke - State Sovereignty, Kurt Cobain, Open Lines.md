@@ -1498,19 +1498,40 @@ Well, just be careful.
 And if they're going to send me to jail for upholding the Constitution of the United States, then I think they have fired the fatal shot.
 
 [02:00:42] Caller 20:  
-Well, remember the troopers with what's her name? Who were framed with insurance fraud? Uh huh. Just that kind of stuff.
+Well, remember the troopers with what's her name?
+
+[02:00:46] Charles Duke:  
+Yeah.
+
+[02:00:46] Caller 20:  
+Who were framed with insurance fraud?
+
+[02:00:49] Charles Duke:  
+Uh huh.
+
+[02:00:50] Caller 20:  
+Just that kind of stuff.
 
 [02:00:52] Art Bell:  
 Yeah. Be careful. I say.
 
-[02:00:53] Caller 20:  
-Well, I I really appreciate your. Please discuss the term specifically, though, if you would. I'll hang up.
+[02:00:53] Charles Duke:  
+Well, I really appreciate your caution.
+
+[02:00:56] Caller 20:  
+Please discuss the term specifically, though, if you would, and I'll hang up.
 
 [02:00:59] Art Bell:  
 All right. Thank you. The term specifically.
 
 [02:01:04] Charles Duke:  
-Specifically, I would assume he means specifically enumerated. That's correct. I use the word enumerated because I was told that that word was sufficient. When you say it is enumerated, it means there is a finite list. There is not this other list that people tend to want to place in there, and I was told that the word enumerated was sufficient to cover that. but I'll certainly take your caution under advisement, and I'll ask again: Do we need to add that word? I presume that that's you're talking about the powers granted to the federal government, and I would assume that that's the powers you're talking about. And I was told enumerated took care of that, but I'll have them consider it again.
+Specifically, I would assume he means specifically enumerated.
+
+[02:01:07] Art Bell:  
+That's correct.
+
+[02:01:08] Charles Duke:  
+I use the word enumerated because I was told that that word was sufficient. When you say it is enumerated, it means there is a finite list. There is not this other list that people tend to want to place in there, and I was told that the word enumerated was sufficient to cover that. but I'll certainly take your caution under advisement, and I'll ask again: Do we need to add that word? I presume that that's you're talking about the powers granted to the federal government, and I would assume that that's the powers you're talking about. And I was told enumerated took care of that, but I'll have them consider it again.
 
 [02:01:49] Art Bell:  
 Representative Duke in Colorado, with his, in my opinion, neck out a mile, but doing a very, a very brave and patriotic thing, and obviously a lot of people are very much behind him. Let's squeeze in a couple of more calls if we can on our toll-free line. You're on the air with Representative Duke. Hello. Hello there. No, you're not. Make that the first-time caller line. Then you're on the air with Representative Duke. Hello.

@@ -2521,8 +2521,11 @@ The dead speak.
 [02:21:16] Art Bell:  
 Yeah, you're right. It could have easily been that, but that would mean they were reading the back of your shirt.
 
+[02:21:24] Barbara McBeath:  
+That's right.
+
 [02:21:24] Brendan Cook:  
-That's right. And I believe some of them probably can't read.
+You know, and I believe some of them probably can read.
 
 [02:21:29] Art Bell:  
 Some on this side too. Okay. By the bottom of the hour, I want to clear out these last three. That should be easy because I really want to get to some phone calls. I, you know, the lines are going nuts here, of course. So on to number 18 with some trepidation.

@@ -305,7 +305,7 @@ Well, Stan, I, I, you know, I live out here in a fairly isolated area, but I do 
 Well, that's the reason you like you said, they would scare you, didn't you?
 
 [00:20:15] Art Bell:  
-Well, yeah, something.
+Well, yeah, something seven feet tall-
 
 [00:20:16] Stan Johnson:  
 That's what we're trying to do: get people to realize there's nothing to be scared about. They've never harmed a person in their lives.

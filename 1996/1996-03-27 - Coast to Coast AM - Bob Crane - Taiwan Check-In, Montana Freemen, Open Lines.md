@@ -2184,13 +2184,31 @@ Wait a minute.
 They cannot enforce any law.
 
 [02:40:09] Caller 18 (Charlie Liberal):  
-According to your philosophy, maybe Lee Harvey Oswald should have been arrested because he thought that the U.S. government had gotten out of control. He thought maybe if I killed killed John F. Kennedy, everything will be cool and dandy. Maybe maybe Lee Harvey Oswald should have been arrested.
+According to your philosophy, maybe Lee Harvey Oswald shouldn't have been arrested because he thought that the U.S. government had gotten out of control. He thought maybe if I killed killed John F. Kennedy, everything will be cool and dandy. Maybe maybe Lee Harvey Oswald shouldn't have been arrested.
 
 [02:40:23] Caller 19 (David):  
-But there's a difference between Lee Harvey Oswald and the Freeman up here. The difference is that those Freemen took these people to court. And if the government wants to say that's not right, then the government should have appealed their decision to a higher court to begin with. No, no, no, no, no. You're telling me that every
+But there's a difference between Lee Harvey Oswald and the Freeman up here.
+
+[02:40:26] Caller 18 (Charlie Liberal):  
+And what's the difference?
+
+[02:40:26] Caller 19 (David):  
+The difference is that those Freemen took these people to court.
+
+[02:40:30] Caller 18 (Charlie Liberal):  
+No, no, no.
+
+[02:40:30] Caller 19 (David):  
+And if the government wants to say that's not right, then the government should have appealed their decision to a higher court to begin with.
+
+[02:40:38] Caller 18 (Charlie Liberal):  
+No, no, no, no, no. You're telling me that every-
+
+[02:40:38] Caller 19 (David):  
+Not send federal forces down there.
 
 [02:40:40] Caller 18 (Charlie Liberal):  
-Down there. You're telling me that when some group goes out and threatens and threatens public officials that the only thing that we can do is take them to court.
+You're telling me that when some group goes out and threatens and threatens public officials that the only thing that we can do is take them to court.
 
 [02:40:49] Caller 19 (David):  
 What threat did they issue?

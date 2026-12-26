@@ -1067,7 +1067,7 @@ I listened to you on KNCO radio.
 Right.
 
 [02:13:05] Mark McCandlish:  
-That's not too far from Beale Air Force Base, is it?
+That's not too far from Beale Air Force Base, isn't it?
 
 [02:13:06] Caller 6 (Kurt):  
 I was just going to comment on that. I overlook Beale Air Force Base. I'm approximately ten miles from it. It's probably about five air miles. And noticed all kinds of weird crafts throughout the years. I've lived here for almost 25 years. I've followed the SR-71, the stealth bomber, and so forth. And last night, I happened to see this last night that that shot across the sky stopped somewhat in the vicinity of Beale Air Force Base and then took off like a bat out of hell again.

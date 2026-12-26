@@ -85,7 +85,7 @@ All right, go ahead.
 Why there's an unveiling going on is that Revelations 8:8 says that a third of the waters would be dead, as well as a third of the fish. Now, when those bellies start coming up, and they will be coming up this year, remember that we're in the middle of the trumpets of Revelations 8.
 
 [00:31:46] Art Bell:  
-All right, I appreciate the call. I don't have not heard them myself, but maybe I'm not listening carefully enough. Hitchhikers keep talking about them. People take people into their cars, and the stories proliferate of hitchhikers saying Gabriel's blowing the horn, or about to blow the horn, and then these people reportedly disappear. It's happening out here in the West, and I doubted it, and I got a lot of reports from police departments. It is occurring west of the Rockies. You're on the air. Good morning.
+All right, I appreciate the call. I don't- I have not heard them myself, but maybe I'm not listening carefully enough. Hitchhikers keep talking about them. People take people into their cars, and the stories proliferate of hitchhikers saying Gabriel's blowing the horn, or about to blow the horn, and then these people reportedly disappear. It's happening out here in the West, and I doubted it, and I got a lot of reports from police departments. It is occurring west of the Rockies. You're on the air. Good morning.
 
 [00:32:22] Caller 2 (Matt):  
 Hello, Art.

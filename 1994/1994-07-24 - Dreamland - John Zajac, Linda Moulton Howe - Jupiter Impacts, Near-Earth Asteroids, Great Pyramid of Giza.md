@@ -614,7 +614,13 @@ And I have a cousin who, when, when being presented the information, says, "Well
 
 And I'm just dumbfounded by that because the Great Pyramid is the oldest structure on Earth. It is 4,614 years old. And as I think of this, I ask him, well, you know, I can't understand Shakespeare, and he spoke, quote-unquote, English just 300-plus years ago, and I can't understand that very well.
 
-If we want to put it on tape, what kind of tape should we put it on? Should it be on VHS, Super VHS, should it be Betamax? Is it on quarter-inch tape, three-eighth-inch tape, half-inch tape, one-inch tape? At what speed is the tape running? Do you know that the average life expectancy of a piece of plastic tape is 7 years? Sure. Is it 50 years for a piece of metal tape?
+If we want to put it on tape, what kind of tape should we put it on? Should it be on VHS, Super VHS, should it be Betamax? Is it on quarter-inch tape, three-eighth-inch tape, half-inch tape, one-inch tape? At what speed is the tape running? Do you know that the average life expectancy of a piece of plastic tape is 7 years?
+
+[00:56:57] Art Bell:  
+Sure.
+
+[00:56:57] John Zajac:  
+It's 50 years for a piece of metal tape.
 
 How many lines to the inch are we talking about here? Are we talking standard television broadcast, 330 lines? Are we talking home broadcast, which is 220 lines, where we seem to lose resolution? Are we talking online super VHS, 440 lines? Are we talking super-high density? All of this took place in the last 10 years.
 

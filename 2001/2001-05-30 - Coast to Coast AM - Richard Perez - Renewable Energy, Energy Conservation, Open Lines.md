@@ -2642,7 +2642,7 @@ Well, I'm not really you know feeling much like talking about what I talked abou
 You know, after listening to your last two calls, sir, I agree with you, and you should continue to take everything that you say and think with a grain of salt, if not a large boulder. East of the Rockies, you're on the air.
 
 [02:50:55] Caller 24:  
-You are.
+Hey, Art.
 
 [02:50:56] Art Bell:  
 Hello. Turn your radio off, please.
@@ -2660,7 +2660,13 @@ Hydrogen. I heard stuff a long time ago. I even read in Popular Science, Popular
 Hydrogen fuel cells.
 
 [02:51:11] Caller 24:  
-Fuel cells that they could shoot armor-piercing bullets and stuff through. They would explode anything, and MIT had a little car running around on hydrogen gas. And what happened to that?
+Fuel cells that they-
+
+[02:51:13] Art Bell:  
+Yes.
+
+[02:51:13] Caller 24:  
+Could shoot armor-piercing bullets and stuff through. They wouldn't explode anything, and MIT had a little car running around on hydrogen gas. And what happened to that?
 
 [02:51:26] Art Bell:  
 I don't know. What I'm going to do for you and for everybody else is to investigate hydrogen fuel cells. They are on the horizon, and why they're not moving faster, and why we're not hearing more about them, I don't know. But we will endeavor to find out. West of the Rockies, you're on the air. Hello,

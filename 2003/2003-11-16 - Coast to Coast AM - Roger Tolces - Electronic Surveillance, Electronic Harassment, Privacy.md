@@ -2427,7 +2427,7 @@ Thank you
 To get somebody like Roger Tolces, and there was a man who wrote a book called "How to Hide Your Assets and Disappear," and of course, like you, Roger, he's a high tech type of person that can virtually erase who you are, create a new you, and it's not that tough, is it?
 
 [02:48:09] Roger Tolces:  
-You know, I'm not. I don't have expertise in that area, but I can't tell you technically that if you're going to bury gold, you better put it 12 feet down.
+You know, I'm not. I don't have expertise in that area, but I can tell you technically that if you're going to bury gold, you better put it 12 feet down.
 
 [02:48:17] Art Bell:  
 I'm now saying I didn't know that.
@@ -2439,7 +2439,7 @@ Yeah,
 12 feet, huh?
 
 [02:48:20] Roger Tolces:  
-Yeah, these they get metal detectors now that will do. You know, that will pick up a metal under that depth of soil. So that much I can't tell you.
+Yeah, these they get metal detectors now that will do. You know, that will pick up a metal under that depth of soil. So that much I can tell you.
 
 [02:48:28] Art Bell:  
 Well, there's a spiffy piece of information.

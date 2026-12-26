@@ -140,7 +140,19 @@ It would worry me, but not surprise me, because when they originally started thi
 Really?
 
 [00:16:44] Nicholas J. Begich:  
-And it created all kinds of problems. And in fact, it created arcing so powerful that a four-inch thick lightning arrestor was vaporized. I mean, just gone. And it was because the thing was configured incorrectly and it was off. And given my knowledge of government projects of this magnitude, the idea of that being repeated is pretty likely. Okay, so it would surprise me.
+And it created all kinds of problems. And in fact, it created arcing so powerful that a four-inch thick lightning arrestor was vaporized. I mean, just gone. And it was because the thing was configured incorrectly and it was off. And given my knowledge of government projects of this magnitude,
+
+[00:17:04] Art Bell:  
+Mm-hmm.
+
+[00:17:04] Nicholas J. Begich:  
+The idea of that being repeated is pretty likely. Okay, so-
+
+[00:17:08] Art Bell:  
+Let me tell you-
+
+[00:17:08] Nicholas J. Begich:  
+It wouldn't surprise me.
 
 [00:17:09] Art Bell:  
 Let me tell you what I know. All right, I have a friend also in Alaska who works at a rocket range there.
@@ -482,7 +494,13 @@ No.
 Well, they find fossil cockroaches that are 18 inches long.
 
 [00:44:00] Art Bell:  
-Oh, that's a big cockroach. Foot and a half. Oh.
+Oh, that's a big cockroach. Foot and a half.
+
+[00:44:02] Kent Hovind:  
+Yeah.
+
+[00:44:02] Art Bell:  
+Oh, my God.
 
 [00:44:03] Kent Hovind:  
 We've got some here. We raise it for our museum that are, you know, Madagascar African hissing cockroaches. Maybe two and a half inches.
