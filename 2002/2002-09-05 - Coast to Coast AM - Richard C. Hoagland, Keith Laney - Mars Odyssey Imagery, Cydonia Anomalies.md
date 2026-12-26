@@ -1277,13 +1277,31 @@ Yes.
 It's all proportional. There's nothing here that is untoward in terms of the model that we're looking at some relatives of the human species. Remember, I always said we.
 
 [00:51:00] Art Bell:  
-You know, for the first time, Richard, I'm willing to look at this and I'm willing to say clearly: if this is real, then this is architecture. This could not possibly be artificial. This is not a bunch of rocks like I'm usually seeing. What I'm looking at here is architectural. It's not natural. It's a gosh darn city. That's what number two is. It's a city, and there's no question. Look, let's get Keith Laney.
+You know, for the first time, Richard, I'm willing to look at this and I'm willing to say clearly: if this is real,
+
+[00:51:06] Richard C. Hoagland:  
+Yeah.
+
+[00:51:06] Art Bell:  
+Then this is architecture. This-
+
+[00:51:08] Richard C. Hoagland:  
+Yeah.
+
+[00:51:08] Art Bell:  
+Could not possibly be artificial. This is not a bunch of rocks like I'm usually seeing. What I'm looking at here is architectural. It's not natural. It's a gosh darn city. That's what number two is. It's a city, and there's no question. Look, let's get Keith Laney on here.
 
 [00:51:33] Richard C. Hoagland:  
 Well, let me make one more point.
 
 [00:51:34] Art Bell:  
-But he's waiting. Okay, go ahead, Richard.
+But he's waiting.
+
+[00:51:36] Richard C. Hoagland:  
+Let me-
+
+[00:51:36] Art Bell:  
+Okay, go ahead, Richard.
 
 [00:51:37] Richard C. Hoagland:  
 We've all waited a month here. Let me make this point, please. If you look at the fort, you'll see that to the south of it, there's a bunch of architectural-looking things,

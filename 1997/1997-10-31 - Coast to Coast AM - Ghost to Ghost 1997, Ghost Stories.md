@@ -2461,7 +2461,10 @@ Ah, thank you for that, my dear.
 Thank you.
 
 [04:04:00] Art Bell:  
-They told us that when we were in Alaska. It's a fine tale indeed, and might be true. Back now to our ghost stories and our callers. First-time caller line, you're on the air. Hi.
+They told us that when we were in Alaska. It's a fine tale indeed, and might be true.
+
+[04:09:20] Art Bell:  
+Back now to our ghost stories and our callers. First-time caller line, you're on the air. Hi.
 
 [04:09:27] Caller 29:  
 All right.
@@ -2473,22 +2476,28 @@ Where are you?
 I'm in Kentucky.
 
 [04:09:30] Art Bell:  
-All right. Turn your radio off there in Kentucky and.
+All right. Turn your radio off there in Kentucky and-
 
 [04:09:34] Caller 29:  
-Leaving the room. Is that okay?
+I'm leaving the room. Is that okay?
 
 [04:09:37] Art Bell:  
 Well, I guess it's an option. Sure.
 
 [04:09:40] Caller 29:  
-All right.
+Okay.
 
 [04:09:40] Art Bell:  
-So anyway, what have you for us?
+All right. So anyway, what have you for us?
 
 [04:09:43] Caller 29:  
-Well, I was hoping you can help me with some. When I was seventeen, right before I went to military, I went to visit my grandfather, say goodbye, and I was asleep in my uncle's room. It was pitch black because he's on the mountain side, and he had windows boarded up from the rocks sliding down through it. And I woke up tingling all over; had a tingling sensation.
+Well, I was hoping you can help me with something. When I was seventeen, right before I went in the military,
+
+[04:09:49] Art Bell:  
+Uh-huh.
+
+[04:09:50] Caller 29:  
+I went to visit my grandfather, say goodbye, and I was asleep in my uncle's room. It was pitch black because he's on the mountain side, and he had windows boarded up from the rocks sliding down through it. And I woke up tingling all over; had a tingling sensation.
 
 [04:10:09] Art Bell:  
 Yes.

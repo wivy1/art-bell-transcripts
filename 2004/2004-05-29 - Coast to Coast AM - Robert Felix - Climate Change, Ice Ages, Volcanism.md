@@ -1997,7 +1997,13 @@ No.
 Huh? Secret society blasting the Antarctic. Oh my! Wildcard line, you're on the air with Robert Felix.
 
 [02:38:41] Caller 14:  
-Yeah, hi, Art, Mr. Felix. All right, hi. How are you? Well, you know, if this ice age were to happen, oh, I haven't seen your film yet, Art, but I'm looking forward to trying to get to see it. But if this ice age were in fact to occur, and we did in fact have sufficient warning. I think there might be things that we could do to minimize some of the calamitous effects of it, and one of them might possibly be to construct an array of nuclear reactors on the moon and essentially hook them up to a mess of giant grow lights, as it were, and point them towards the Earth and maybe warm up the Earth a couple of degrees. Also, on that same note, the same sort of principle could be applied to-
+Yeah, hi, Art, Mr. Felix?
+
+[02:38:45] Robert Felix:  
+All right.
+
+[02:38:46] Caller 14:  
+Hi. How are you? Well, you know, if this ice age were to happen, oh, I haven't seen your film yet, Art, but I'm looking forward to trying to get to see it. But if this ice age were in fact to occur, and we did in fact have sufficient warning. I think there might be things that we could do to minimize some of the calamitous effects of it, and one of them might possibly be to construct an array of nuclear reactors on the moon and essentially hook them up to a mess of giant grow lights, as it were, and point them towards the Earth and maybe warm up the Earth a couple of degrees. Also, on that same note, the same sort of principle could be applied to-
 
 [02:39:33] Art Bell:  
 You would point-

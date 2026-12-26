@@ -1223,10 +1223,22 @@ I don't have a dog moaning tonight because I'm actually on station. I just I'm g
 Wait a minute. Now, as I recall, last night you were wishing for far out.
 
 [01:04:04] Caller 2:  
-I was, and I got it, Art. I'm absolutely astounded that I got it tonight. All right. Most of your guests, even on the far out side, offer some proffer of proof, and I'm not saying that this one is not. But you know, she said that she has other things other than photographs. Then what are they? I don't have any problem believing something or even considering something, if you can offer something, but a photograph, the dark side of the moon. I mean, we all know that vegetation must have sunlight to grow.
+I was, and I got it, Art. I'm absolutely astounded that I got it tonight.
+
+[01:04:09] Art Bell:  
+All right.
+
+[01:04:10] Caller 2:  
+Most of your guests, even on the far out side,
+
+[01:04:15] Art Bell:  
+Uh-huh.
+
+[01:04:15] Caller 2:  
+Offer some proffer of proof, and I'm not saying that this one is not. But you know, she said that she has other things other than photographs. Then what are they? I don't have any problem believing something or even considering something, if you can offer something, but a photograph, the dark side of the moon. I mean, we all know that vegetation must have sunlight to grow. How do-
 
 [01:04:40] Cynthia L. Turnage:  
-Well, this says the dark side of the moon doesn't ever, never gets any sunlight.
+Well, who says the dark side of the moon doesn't ever, never gets any sunlight?
 
 [01:04:45] Caller 2:  
 Then why is it the dark side of the moon?

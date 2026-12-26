@@ -2035,7 +2035,13 @@ It is impossible.
 He would try to cure you.
 
 [01:51:29] Caller 17:  
-Yeah, that seems to be the psychiatrist's way of things to put people back into a dysfunctional society,
+Yeah, that seems to be the psychiatrist's way of things to-
+
+[01:51:33] Art Bell:  
+Mm-hmm.
+
+[01:51:33] Caller 17:  
+Put people back into a dysfunctional society,
 
 [01:51:36] Art Bell:  
 Mm-hmm.
