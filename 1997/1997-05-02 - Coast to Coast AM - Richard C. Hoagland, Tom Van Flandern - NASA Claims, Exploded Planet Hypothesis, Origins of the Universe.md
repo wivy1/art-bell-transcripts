@@ -1069,7 +1069,13 @@ And so the atmosphere just keeps escaping and is blown back by the light pressur
 Isn't there one other thing that's possible, gentlemen, and that is that both models are correct, that some comets are singular while other comets may have pieces orbiting each other. Aren't both possible?
 
 [01:37:16] Richard C. Hoagland:  
-Well, the short answer is, of course, but it's more interesting. If you if you look at Halley's orbit, Tom, jump in any time here because you're the expert on the celestial mechanics. Halley's orbit now is a short period. 75 years, right? Yes. That means it's made many, many, many, many, many trips around the sun in the inner solar system before we, the human species, arrived to see it, to photograph it, to send spacecraft to it. It's an old, old, old, very changed object by virtue of this very brief period. Hale-Bopp, for example, had a period of 4,200 years, and we know it's now been changed to 2,400 by the recent pass through the inner solar system. Hyakutake had a period of 63,000 years when it tracked by the Earth last year. Kohoutek, I believe, if my numbers serve me, had a period of a million and a half years, give or take a few million. So Halley, while it was a wonderful historical object in terms of being an average representative of the class of comets that Tom and I are most interested in, which is the ones that have not been changed, it is a very poor representative of the class. First of all, anything I've said you would disagree with, Tom?
+Well, the short answer is, of course, but it's more interesting. If you if you look at Halley's orbit, Tom, jump in any time here because you're the expert on the celestial mechanics. Halley's orbit now is a short period. It's 75 years, right?
+
+[01:37:32] Tom Van Flandern:  
+Yes.
+
+[01:37:33] Richard C. Hoagland:  
+That means it's made many, many, many, many, many trips around the sun in the inner solar system before we, the human species, arrived to see it, to photograph it, to send spacecraft to it. It's an old, old, old, very changed object by virtue of this very brief period. Hale-Bopp, for example, had a period of 4,200 years, and we know it's now been changed to 2,400 by the recent pass through the inner solar system. Hyakutake had a period of 63,000 years when it tracked by the Earth last year. Kohoutek, I believe, if my numbers serve me, had a period of a million and a half years, give or take a few million. So Halley, while it was a wonderful historical object in terms of being an average representative of the class of comets that Tom and I are most interested in, which is the ones that have not been changed, it is a very poor representative of the class. First of all, anything I've said you would disagree with, Tom?
 
 [01:38:43] Tom Van Flandern:  
 No, but but on the other hand, just talking about the satellite model, I think I don't have too much doubt that there are satellites in orbit around the nucleus of Halley. On the positive side, for example, I thought thought when you mentioned period, I thought you were going to talk about the period of rotation.
@@ -1194,16 +1200,28 @@ Well, if Hale-Bopp was supposed to be twenty-five miles across, it means that ev
 What you really need is a realistic model of how the satellites are orbiting the nucleus or the the biggest chunk. And what Tom and I have really had an interesting set of convergences on is that the idea that you have a a a solid lump like a peanut, orbited by other little separate lumps, and you kind of look at them and you see one frozen snapshot of one big guy and a bunch of small guys. Wrong picture. A much better picture is one big guy or a number of big guys together, orbited by a cloud of smaller pieces in a in a lenticular flattened nebula, very similar to the forming solar system, or very similar to photographs of galaxies-a spiral kind of flat plate-like object. All right. and that could have been overwhelmingly photographed by Hubble. In fact, there's some occultation data that was acquired in what March of last year, Tom.
 
 [01:45:21] Tom Van Flandern:  
-Well, yes. Which Which
+Well, yes. Which, which are you thinking of?
 
 [01:45:23] Richard C. Hoagland:  
-Are you thinking of? I'm thinking of the March where they put six teams, seven teams out in northern Oregon. Oh yes, uh huh. To measure, they Don Yeomans at JPL had calculated that Hale-Bopp would cross a fairly bright star, that the nucleus where they thought it was would actually occult, you know, eclipse a background star.
+I'm thinking of the March where they put six teams, seven teams out in northern Oregon.
+
+[01:45:27] Tom Van Flandern:  
+Oh yes, uh huh.
+
+[01:45:28] Richard C. Hoagland:  
+To measure, they Don Yeomans at JPL had calculated that Hale-Bopp would cross a fairly bright star, that the nucleus where they thought it was would actually occult, you know, eclipse a background star.
 
 [01:45:43] Tom Van Flandern:  
-Mm-hmm. And
+Mm-hmm.
 
 [01:45:44] Richard C. Hoagland:  
-Since asteroid satellites have been detected from Earth by that technique long before Galileo photographed Ida and Dactyl, there were some people looking to see whether they could actually measure the size of the nucleus by this occultation technique. Years before the rings of of Neptune were spotted from from a group, I believe what at Smithsonian was it? Huh? Yes. Using the same technique. Anyway, they field a team, and all of the team except one was clouded out. And the one team that got good data, they don't believe their data. The reason is that the occultation went on for 10 seconds. Now this was when Hubble Hale-Bopp was supposed to be not far inside the orbit of Jupiter, right?
+And since asteroid satellites have been detected from Earth by that technique long before Galileo photographed Ida and Dactyl, there were some people looking to see whether they could actually measure the size of the nucleus by this occultation technique. Years before the rings of of Neptune were spotted from from a group, I believe what at Smithsonian, was it? Tom?
+
+[01:46:09] Tom Van Flandern:  
+Mm-hmm. Yes.
+
+[01:46:10] Richard C. Hoagland:  
+Using the same technique. Anyway, they field a team, and all of the team except one was clouded out. And the one team that got good data, they don't believe their data. The reason is that the occultation went on for 10 seconds. Now this was when Hubble Hale-Bopp was supposed to be not far inside the orbit of Jupiter, right?
 
 [01:46:32] Art Bell:  
 In other words, not repeatable, not documentable.
@@ -1552,7 +1570,13 @@ If there's life attached to it, and that's the pattern. And remember, science be
 Sure.
 
 [02:10:47] Richard C. Hoagland:  
-NASA's Origins Program. Dan Goldin is sitting on every television show and in front of every congressional committee, saying, "Oh, we're going to build huge, neat telescopes to find planets like the Earth around other stars." Well, how about finding a planet like the Earth right in our own backyard called Europa and going? Yeah. Right. Or they'll send a mission to Mars, and inevitably in the press release they'll talk about you know a place in the solar system where life could have originated and we might find fossils, or they'll look for meteorites in the Antarctic, and they'll look inside and they'll say, "Oh, look what we got! Nice, safely dead, three and a half billion year old little microorganism."
+NASA's Origins Program. Dan Goldin is sitting on every television show and in front of every congressional committee, saying, "Oh, we're going to build huge, neat telescopes to find planets like the Earth around other stars." Well, how about finding a planet like the Earth right in our own backyard called Europa and going?
+
+[02:11:02] Art Bell:  
+Yeah.
+
+[02:11:02] Richard C. Hoagland:  
+Right. Or they'll send a mission to Mars, and inevitably in the press release they'll talk about you know a place in the solar system where life could have originated and we might find fossils, or they'll look for meteorites in the Antarctic, and they'll look inside and they'll say, "Oh, look what we got! Nice, safely dead, three and a half billion year old little microorganism."
 
 [02:11:20] Art Bell:  
 Oh, you're exactly right, Richard. And Doctor, hold on, we'll be right back to you. Bottom of the hour once again from the High Desert. I think we now have a reason to have a reasoned, adult scientific debate between the gentlemen you're hearing now and anybody else from NASA about what the priorities ought to be. What do you think, folks? I'm Art Bell. This is CBC.

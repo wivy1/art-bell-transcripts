@@ -277,7 +277,13 @@ I was going up, and all of a sudden, I was there. I was there, and then after it
 Tantalizing but very frustrating.
 
 [00:32:14] Caller 2 (Max):  
-Yeah, it is, and the only thing that I can really say is, and it's not ominous at all, but it did take me many years to deal with the fear behind it. I mean, I went to psychiatrists and I was on tranquilizers for a while, and finally, and really, nothing will ground you out in reality like a shrink will, right? Right. And I just now, really, within the last few years, started to really come to grips with it.
+Yeah, it is, and the only thing that I can really say is, and it's not ominous at all, but it did take me many years to deal with the fear behind it. I mean, I went to psychiatrists and I was on tranquilizers for a while, and finally, and really, nothing will ground you out in reality like a shrink will, right?
+
+[00:32:34] Art Bell:  
+Right.
+
+[00:32:35] Caller 2 (Max):  
+And I just now, really, within the last few years, started to really come to grips with it.
 
 [00:32:42] Art Bell:  
 And well, what originally did these psychiatrists say to you or diagnose you with?

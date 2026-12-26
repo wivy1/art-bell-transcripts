@@ -548,7 +548,13 @@ All right. Okay, you were saying something about the excuse that one guy gave yo
 There was a song. I don't like Mondays.
 
 [00:38:00] Caller 7 (David):  
-Okay. There's this guy that went into a school, public school down in Florida, back in 1978, and he shot up the school. And they asked him what, why he why they did it or why did he do it? Yes. And he said, "I hate Mondays."
+Okay. There's this guy that went into a school, public school down in Florida, back in 1978, and he shot up the school. And they asked him what, why he why they did it or why did he do it?
+
+[00:38:16] Art Bell:  
+Yes.
+
+[00:38:17] Caller 7 (David):  
+And he said, "I hate Mondays."
 
 [00:38:18] Art Bell:  
 Yeah. Well, I think he was playing off the song of the same name. Wildcard line, you're on the air. Hello. Hello. Going once, going twice, gone. East of the Rockies, you're on the air. Hello.
@@ -2231,7 +2237,19 @@ The concept that would be really scary for me is that, say you're starting from 
 That's a real chain smoker.
 
 [01:59:59] Caller 24 (Noon):  
-Yeah, and it's hard to keep them lit too. But now you've got the light coming off the, you know, here still going with the analogy here, Yeah, you got the heat coming off the one cigarette, and the other cigarette's lit, so they're both lit now, right? Yeah. You still have the original light going on your first cigarette. That's right. So I'm afraid that if they took, if they downloaded like your consciousness, it still stays inside your head. Now you got two of you running around.
+Yeah, and it's hard to keep them lit too. But now you've got the light coming off the, you know, here still going with the analogy here, Yeah, you got the heat coming off the one cigarette, and the other cigarette's lit, so they're both lit now, right?
+
+[02:00:14] Art Bell:  
+Yeah.
+
+[02:00:14] Caller 24 (Noon):  
+You still have the original light going on your first cigarette.
+
+[02:00:18] Art Bell:  
+That's right.
+
+[02:00:18] Caller 24 (Noon):  
+So I'm afraid that if they took, if they downloaded like your consciousness, it still stays inside your head. Now you got two of you running around.
 
 [02:00:26] Art Bell:  
 Well, that essentially would be correct, and yes, sure, that'd be correct, and so the interesting question is which one would have the soul?
@@ -3500,7 +3518,13 @@ Okay.
 Sign up for the newsletter, please.
 
 [02:50:49] Art Bell:  
-All right, I'll see what I can do. You watch the website, okay? Okay. See you later. Cheers. It seems very discriminatory not to allow people in Europe to order my newsletter. So we'll see what we can find out. Okay, Germany, Hong Kong, and now Liverpool, England. Not bad. We'll continue to test the international line for the final hour. It's eight hundred eight nine three zero nine zero three.
+All right, I'll see what I can do. You watch the website, okay?
+
+[02:50:52] Caller 33 (Gary):  
+Okay. Thanks a lot. Cheers.
+
+[02:50:54] Art Bell:  
+Cheers. It seems very discriminatory not to allow people in Europe to order my newsletter. So we'll see what we can find out. Okay, Germany, Hong Kong, and now Liverpool, England. Not bad. We'll continue to test the international line for the final hour. It's eight hundred eight nine three zero nine zero three.
 
 [02:53:01] Art Bell:  
 It is indeed, and let me again stress the international line. So far, we've heard from Germany, Hong Kong, and England—not bad. So, if you're anywhere out there in the world, this is the night we're testing our international line, and we need you to help us out. Number one, try and call us, and if you can get through, fine—we'll put you on the air, and you can say hello to the rest of the world. If not, then Send me an email and let me know that you tried to get through. Now, no matter where you are in the world, give it a shot right now. Call the AT&T operator. You can also try direct dialing. I mean, in some countries, I guess you can. I don't know. You get hold of the AT&T operator and tell her you want to call 800-893-0903. 800-893-0903. See if you can get through. If you cannot get through, email me at artbell at mindspring dot com. Let me know what country you're in and the fact that you could not get through, even after getting the AT&T operator's attention, you could not get through, and we will have that situation rectified. So this is sort of the night of the great test, if you will. All right, back we go as we continue our international line experiment. One more time, if you're out there in the world somewhere, I don't care where, get hold of the AT&T operator and have her call eight hundred eight nine three zero nine zero three. West of the Rockies, you're on the air. Hi.

@@ -707,7 +707,13 @@ Hi, WKXY Sarasota. Sarasota, Florida. Let me say, let's throw Mike from Las Vega
 Really?
 
 [00:28:05] Caller 7:  
-Yeah. Okay, you know he's the cat. Okay, I do have a question for Mel. You're a fisherman, right? Yeah. Okay, have you ever felt a tug on the line, and if you did, what would you do?
+Yeah. Okay, you know he's the cat. Okay, I do have a question for Mel. You're a fisherman, right?
+
+[00:28:11] Mel Waters:  
+Yeah.
+
+[00:28:12] Caller 7:  
+Okay, have you ever felt a tug on the line, and if you did, what would you do?
 
 [00:28:16] Mel Waters:  
 Well, I don't have a hook on it. There's just a large. There's a 1-pound weight.
@@ -3131,7 +3137,13 @@ Well, we're down there for a 24-hour tour.
 So we take turns with rest, you know, sleeping, but we'd have to be awake. One of us would have to be awake for a 24-hour period.
 
 [02:47:32] Art Bell:  
-But what the other could sleep, huh? Right. All right. Again, we are getting some interference, Robert, from your portable phone. It's making some noise or something. Maybe you could get a little closer to the base.
+But what the other could sleep, huh?
+
+[02:47:34] Robert Salas:  
+Right. Uh-huh.
+
+[02:47:35] Art Bell:  
+All right. Again, we are getting some interference, Robert, from your portable phone. It's making some noise or something. Maybe you could get a little closer to the base.
 
 [02:47:44] Robert Salas:  
 Okay,

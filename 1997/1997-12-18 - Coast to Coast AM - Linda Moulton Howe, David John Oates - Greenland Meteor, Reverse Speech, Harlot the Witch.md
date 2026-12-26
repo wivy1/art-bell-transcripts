@@ -1628,7 +1628,19 @@ No, that's the only one that I can recall finding. I didn't look at very closely
 All right, caller.
 
 [02:03:16] Caller 4:  
-Yeah, can I just add one thing for you on the topic of this El Nino? Yes. I'm calling from Winnipeg, Manitoba, Canada. Usually when we this is like just right above Fargo, basically usually at this time of year we're under about 3 feet of snow. Well, we had rain yesterday and you can still see the grass.
+Yeah, can I just add one thing for you on the topic of this El Nino?
+
+[02:03:22] Art Bell:  
+Yes.
+
+[02:03:22] Caller 4:  
+I'm calling from Winnipeg, Manitoba, Canada.
+
+[02:03:24] Art Bell:  
+Oh!
+
+[02:03:24] Caller 4:  
+Usually when we this is like just right above Fargo, basically usually at this time of year we're under about 3 feet of snow. Well, we had rain yesterday and you can still see the grass.
 
 [02:03:37] Art Bell:  
 You've got to be kidding.
@@ -2030,7 +2042,19 @@ Hi. This is Sam up in Seattle.
 Yes, Sam.
 
 [02:23:03] Caller 14 (Sam):  
-I was wondering the other day you had a call. I mean, you had a program on a natural phenomenon and people who witnessed as such, and there was one guy who called and said he reported seeing satanic artifacts in a graveyard, et cetera, right? Yes. And then, God, maybe an hour later, somebody else called and warned that that that first individual, hey, don't be talking about that too much. You never know who's involved in this kind of thing. That's right. And then he said, people high up in politics and people high up in other professions, right? That what that might have been involved in the satanic worship. And I was wondering if anything in Harlot's I tuned in late. I wonder if anything in Harlot's backwards speech might have revealed any more about that, about people in prominent places, and
+I was wondering the other day you had a call. I mean, you had a program on a natural phenomenon and people who witnessed as such, and there was one guy who called and said he reported seeing satanic artifacts in a graveyard, et cetera, right?
+
+[02:23:20] Art Bell:  
+Yes.
+
+[02:23:21] Caller 14 (Sam):  
+And then, God, maybe an hour later, somebody else called and warned that that that first individual, hey, don't be talking about that too much. You never know who's involved in this kind of thing.
+
+[02:23:33] Art Bell:  
+That's right.
+
+[02:23:34] Caller 14 (Sam):  
+And then he said, people high up in politics and people high up in other professions, right? That what that might have been involved in the satanic worship. And I was wondering if anything in Harlot's I tuned in late. I wonder if anything in Harlot's backwards speech might have revealed any more about that, about people in prominent places, and
 
 [02:24:00] Art Bell:  
 Well, David, I think unless you held something back, I think we've heard pretty much what she said, right, David?

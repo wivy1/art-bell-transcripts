@@ -32,7 +32,13 @@ And that's right. Perhaps the greatest movement in theoretical physics in the la
 Including me. So let me stop you right away and ask you: You're talking about ten dimensions. I know of three. I can see three or experience three, and I can't even imagine what the fourth is, much less the tenth.
 
 [00:13:38] Michio Kaku:  
-Yeah, if you think of the fourth dimension being time, Einstein gave us a four-dimensional way in which we can visualize the universe, right? Right. However, we realize that Einstein didn't go far enough, and he spent the last 30 years of his life beating his head against the wall at Princeton, trying to find a theory that would explain galaxies, the stars, the Big Bang, as well as the lilies of the field and chemistry, and perhaps even love. However, he failed because he didn't go far enough. We think now that if you had dimensions higher than four, up to ten dimensions, then you can include all the forces of the universe. Now let me explain. When I was a child growing up in San Francisco, I used to go to the Japanese tea garden, and as you know, there are fish, carp, that swim just beneath the lily pads in a very shallow pond.
+Yeah, if you think of the fourth dimension being time, Einstein gave us a four-dimensional way in which we can visualize the universe, right?
+
+[00:13:47] Art Bell:  
+Right.
+
+[00:13:47] Michio Kaku:  
+However, we realize that Einstein didn't go far enough, and he spent the last 30 years of his life beating his head against the wall at Princeton, trying to find a theory that would explain galaxies, the stars, the Big Bang, as well as the lilies of the field and chemistry, and perhaps even love. However, he failed because he didn't go far enough. We think now that if you had dimensions higher than four, up to ten dimensions, then you can include all the forces of the universe. Now let me explain. When I was a child growing up in San Francisco, I used to go to the Japanese tea garden, and as you know, there are fish, carp, that swim just beneath the lily pads in a very shallow pond.
 
 [00:14:27] Art Bell:  
 Yes.
@@ -467,16 +473,40 @@ Okay.
 In that other soap bubble, your father is dead, and you will not exist as a young kid.
 
 [00:59:28] Art Bell:  
-This is going to take me a moment to absorb. We're at the bottom of the hour. Relax. I've got to absorb this and come back and ask about it again. So you could kill your father. You could kill your father. We'll get back to this in a moment. I'm Art Bell. A good Friday night, Saturday morning to you. Dr. Michio Kaku is my guest, and here he is again. And we're talking about this paradox problem. So, if you could travel in time, and you postulate, indeed you can, or it would be possible, and you went back and killed your father, I'll stick. Or you're born. Right. You would remain where you are. You would not wink out. He would be gone. How is that possible?
+This is going to take me a moment to absorb. We're at the bottom of the hour. Relax. I've got to absorb this and come back and ask about it again. So you could kill your father. You could kill your father. We'll get back to this in a moment. I'm Art Bell. A good Friday night, Saturday morning to you. Dr. Michio Kaku is my guest, and here he is again. And we're talking about this paradox problem. So, if you could travel in time, and you postulate, indeed you can, or it would be possible, and you went back and killed your father, I'll stick
+
+[01:00:15] Michio Kaku:  
+Before you're born.
+
+[01:00:17] Art Bell:  
+Right. You would remain where you are. You would not wink out. He would be gone. How is that possible?
 
 [01:00:29] Michio Kaku:  
-Yeah, see, in a lot of science fiction stories they get it upside down and backwards. A big game hunter goes back to hunt dinosaurs, accidentally steps on a small rodent who happens to be his great grandmother a few million times removed, and then boom, he disappears.
+Yeah, see, in a lot of science fiction stories they get it upside down and backwards. A big game hunter goes back to hunt dinosaurs, accidentally steps on a small rodent who happens to be his great grandmother
+
+[01:00:41] Art Bell:  
+Yeah.
+
+[01:00:41] Michio Kaku:  
+A few million times removed,
+
+[01:00:42] Art Bell:  
+Right.
+
+[01:00:42] Michio Kaku:  
+And then boom, he disappears.
 
 [01:00:44] Art Bell:  
 Right.
 
 [01:00:44] Michio Kaku:  
-Right. Because how could he be born if he just stepped on his great grandmother a million times removed? Right. Well, that's silly, because the quantum theory resolves everything. Just like electrons in an atom can exist simultaneously in many shells, which of course gives us modern chemistry. Right. The universe, if you quantize the universe, can exist in many parallel states. So, in other words, when you go backwards in time and save Abraham Lincoln from being killed in the Ford Theater, you've saved somebody else's Abraham Lincoln. Your Abraham Lincoln did, in fact, die, was assassinated at the Ford Theater. Nothing can change that in your universe. But you've taken a wormhole. You've taken a wormhole from your universe where Abraham Lincoln did die into another bubble, another universe, where you meet Abraham Lincoln and you save him from being killed by John Wilkes Booth at the Ford Theater.
+Right. Because how could he be born if he just stepped on his great grandmother a million times removed?
+
+[01:00:49] Art Bell:  
+Right.
+
+[01:00:49] Michio Kaku:  
+Right. Well, that's silly, because the quantum theory resolves everything. Just like electrons in an atom can exist simultaneously in many shells, which of course gives us modern chemistry. Right. The universe, if you quantize the universe, can exist in many parallel states. So, in other words, when you go backwards in time and save Abraham Lincoln from being killed in the Ford Theater, you've saved somebody else's Abraham Lincoln. Your Abraham Lincoln did, in fact, die, was assassinated at the Ford Theater. Nothing can change that in your universe. But you've taken a wormhole. You've taken a wormhole from your universe where Abraham Lincoln did die into another bubble, another universe, where you meet Abraham Lincoln and you save him from being killed by John Wilkes Booth at the Ford Theater.
 
 [01:01:37] Art Bell:  
 So you cannot affect your own future, only that in another dimension.
@@ -679,7 +709,25 @@ And he made it very mysterious as a consequence. But you see, his whole movie 20
 Are we interesting?
 
 [01:28:12] Michio Kaku:  
-Well, possibly. You know, we have discovered now 11 planets outside our solar system. When we were growing up, we learned there were nine planets, right? Yes. Had to memorize Mercury, Earth, Venus, Mars. Yes. Now there are more planets outside our solar system than inside our solar system, and that's the beginning. In a few more years, we're going to be launching what is called Kepler and other satellites, which will photograph perhaps thousands of planets in outer space. So, which perhaps maybe 200 may be Earth-like. Okay. And so, I think we're going to come for a shock by the year 2010. If these NASA plans go through, we may find perhaps several hundred Earth-like planets within maybe 200 light years of the planet Earth, and we'll come to realize that we're not alone. That there are other planets with perhaps liquid water on them. You know, liquid water is a universal solvent. It dissolves hydrocarbon chemicals and makes DNA possible. So, there could be a lot of intelligent life forms out there in the universe.
+Well, possibly. You know, we have discovered now 11 planets outside our solar system. When we were growing up, we learned there were nine planets, right?
+
+[01:28:21] Art Bell:  
+Yes.
+
+[01:28:21] Michio Kaku:  
+Had to memorize Mercury, Earth, Venus,
+
+[01:28:23] Art Bell:  
+Yes.
+
+[01:28:23] Michio Kaku:  
+Mars. Now there are more planets outside our solar system than inside our solar system, and that's the beginning. In a few more years, we're going to be launching what is called Kepler and other satellites, which will photograph perhaps thousands of planets in outer space. So, which perhaps maybe 200 may be Earth-like. Okay.
+
+[01:28:44] Art Bell:  
+Mm-hmm.
+
+[01:28:44] Michio Kaku:  
+And so, I think we're going to come for a shock by the year 2010. If these NASA plans go through, we may find perhaps several hundred Earth-like planets within maybe 200 light years of the planet Earth, and we'll come to realize that we're not alone. That there are other planets with perhaps liquid water on them. You know, liquid water is a universal solvent. It dissolves hydrocarbon chemicals and makes DNA possible. So, there could be a lot of intelligent life forms out there in the universe.
 
 [01:29:17] Art Bell:  
 Did you hear the newscast that ran at the top of the hour? That little bit toward the end.

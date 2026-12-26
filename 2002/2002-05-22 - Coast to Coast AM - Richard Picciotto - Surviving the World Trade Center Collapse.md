@@ -1433,7 +1433,13 @@ I don't think it was as bad as the air outside. For whatever reason, you know, e
 Well, there's a reason. You were sealed off in a void.
 
 [01:55:22] Richard Picciotto:  
-You're sealed, right? Yeah. Then what happened? You know, hours later, as we're laying there in the darkness. I'm laying on my back. It was almost like a funnel-shaped area we were in, but the guys that were above us had more room, and down where we were, it was more compacted. There was more debris fell down. I'm laying on my back, just on this debris, and I'm looking up, and there was no stairs on top of me. This one section was like clear to like the top of the cave, or whatever you want to call it. And I'm slowly noticing in the blackness, like a little bit of gray, and then it's getting a little bit brighter and a little bit brighter. And I thought it was a hallucination. You know, I'm seeing things, and I just kept on staring at it, and it's getting a little bit brighter and a little bit brighter. And then I called up to the guys above me. I said, "Jay, do you see that?" And he says, "Yeah. What is?" I said, "I don't know." So we're just all looking further up at the top of this cave area, and all of a sudden, it's like a shaft of light is coming through.
+You're sealed, right?
+
+[01:55:23] Art Bell:  
+Yeah.
+
+[01:55:25] Richard Picciotto:  
+Then what happened? You know, hours later, as we're laying there in the darkness. I'm laying on my back. It was almost like a funnel-shaped area we were in, but the guys that were above us had more room, and down where we were, it was more compacted. There was more debris fell down. I'm laying on my back, just on this debris, and I'm looking up, and there was no stairs on top of me. This one section was like clear to like the top of the cave, or whatever you want to call it. And I'm slowly noticing in the blackness, like a little bit of gray, and then it's getting a little bit brighter and a little bit brighter. And I thought it was a hallucination. You know, I'm seeing things, and I just kept on staring at it, and it's getting a little bit brighter and a little bit brighter. And then I called up to the guys above me. I said, "Jay, do you see that?" And he says, "Yeah. What is?" I said, "I don't know." So we're just all looking further up at the top of this cave area, and all of a sudden, it's like a shaft of light is coming through.
 
 [01:56:29] Art Bell:  
 Oh wow!
@@ -1676,7 +1682,13 @@ Yeah, and I want to ask you about that too in more detail. What is what's the Ne
 Well, it's tough. We're still we're basically working down there. We're finishing up. You know, we'll probably finish up. You know, within I think they said May 30th would be the last. You know, it'll be over. The official recovery will be over. We still, you know, we haven't recovered more than half of our members, so that's tough. You know, guys, you know, we're still grieving. We lost 343 members.
 
 [02:15:56] Art Bell:  
-Were people? You know, that's something that a lot of people have asked about. You said, you know, the mortar and the brick vaporized a lot of it. You didn't see a lot; it was metal. So, you have to presume that human beings were vaporized. They were virtually vaporized. There's nothing to find.
+Were people? You know, that's something that a lot of people have asked about. You said, you know, the mortar and the brick vaporized a lot of it. You didn't see a lot; it was metal. So, you have to presume that human beings were vaporized.
+
+[02:16:13] Richard Picciotto:  
+Same thing happened. Yeah.
+
+[02:16:14] Art Bell:  
+They were virtually vaporized. There's nothing to find.
 
 [02:16:17] Richard Picciotto:  
 Right? Yeah. And basically, I mean, you know, that's what we've been doing down there for the last eight months, looking, and you know, found some, didn't find a lot. You know, most we found nothing.

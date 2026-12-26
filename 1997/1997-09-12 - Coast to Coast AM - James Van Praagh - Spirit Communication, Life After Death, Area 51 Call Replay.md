@@ -1602,13 +1602,25 @@ There were prayers said for this man after he passed over, and he was very, very
 No, Jewish.
 
 [01:40:07] James Van Praagh:  
-Jewish. Oh, was there some kind of a religious? Can you keep on showing me something gold, like a religious emblem? Yeah. I know it was like a Jewish star or a chai or something like this.
+Jewish. Oh, was there some kind of a religious? Can you keep on showing me something gold,
+
+[01:40:12] Caller 4 (Sherry):  
+Yeah.
+
+[01:40:12] James Van Praagh:  
+Like a religious emblem?
+
+[01:40:13] Caller 4 (Sherry):  
+Yeah.
+
+[01:40:14] James Van Praagh:  
+I know it was like a Jewish star or a chai or something like this.
 
 [01:40:17] Caller 4 (Sherry):  
-I'm not sure if it was. Okay.
+I'm not sure if it was there.
 
 [01:40:18] James Van Praagh:  
-Who has his Jewish star or the Jewish emblem?
+Okay. Who has his Jewish star or the Jewish emblem?
 
 [01:40:21] Caller 4 (Sherry):  
 Pardon me.
@@ -1626,7 +1638,13 @@ Okay, but I'm talking about the actual symbol of the Hebrew symbol or the religi
 Yes.
 
 [01:40:42] James Van Praagh:  
-Would you please ask the son if he has like a Jewish star or a chai or something like this? Okay. Because your dad is talking about that.
+Would you please ask the son if he has like a Jewish star or a chai or something like this?
+
+[01:40:49] Caller 4 (Sherry):  
+Okay.
+
+[01:40:49] James Van Praagh:  
+Because your dad is talking about that.
 
 [01:40:51] Caller 4 (Sherry):  
 Okay.
@@ -2250,7 +2268,13 @@ Great.
 Okay, who's Jim?
 
 [01:59:22] Caller 7 (Fred):  
-Jim? Yeah. I got a grandpa named Jim, but he's still alive.
+Jim?
+
+[01:59:23] James Van Praagh:  
+Yeah.
+
+[01:59:25] Caller 7 (Fred):  
+I got a grandpa named Jim, but he's still alive.
 
 [01:59:27] James Van Praagh:  
 I see. Are you around him at all?
@@ -2412,7 +2436,13 @@ Okay. And I don't know if there were two procedures talked about.
 Yes.
 
 [02:03:17] James Van Praagh:  
-You understand? This is what she's mentioning to me. And one of them didn't go on. She's telling me. And she, your mom, is very sad in some ways because your mom is going on about now. She's getting very emotional. She's telling me that she didn't know how to love herself. Understand? Yeah. She didn't know how to love herself, and she didn't treat herself good. It was almost like self-hate. No, she wasn't. She wasn't happy with herself.
+You understand? This is what she's mentioning to me. And one of them didn't go on. She's telling me. And she, your mom, is very sad in some ways because your mom is going on about now. She's getting very emotional. She's telling me that she didn't know how to love herself. Understand?
+
+[02:03:34] Caller 9 (Laura):  
+Yeah.
+
+[02:03:35] James Van Praagh:  
+She didn't know how to love herself, and she didn't treat herself good. It was almost like self-hate. No, she wasn't. She wasn't happy with herself.
 
 [02:03:43] Caller 9 (Laura):  
 What about dad?
@@ -2457,10 +2487,16 @@ What about murder?
 Oh, that's no question to ask when we're going to a break. James, are you able to hold?
 
 [02:04:35] James Van Praagh:  
-Yes, I will be for a bit.
+Yes, I will be for a little bit.
 
 [02:04:36] Art Bell:  
-All right, a little bit more. Ma'am, are you able to hold? Yes. All right. Well, then we'll bring you back after the break. Stand by, please. Okay. I hope we were able to hold on to her. This is Coast to Coast AM. I'm Art Bell. My guest is James Van Praagh. Stay right where you are.
+All right, a little bit more. Ma'am, are you able to hold?
+
+[02:04:39] Caller 9 (Laura):  
+Yes.
+
+[02:04:39] Art Bell:  
+All right. Well, then we'll bring you back after the break. Stand by, please. Okay. I hope we were able to hold on to her. This is Coast to Coast AM. I'm Art Bell. My guest is James Van Praagh. Stay right where you are.
 
 [02:06:45] Art Bell:  
 Here I am. James Van Praagh is here, and he'll be here till the bottom of the hour. Then we'll go to open lines. And I'm going to be very thoughtful for a long time about what I'm hearing tonight. All right, James Van Praagh has written a book. Not out. It's about to be out. It's called Talking to Heaven. Where can you get it? I guess once it's out, anywhere, any bookstore in America, correct?

@@ -77,10 +77,16 @@ In other words, at times you freak yourself out.
 The prophecies do, because they are just so good, and I have to credit my my my family a great deal for assisting me in you know picking these little pieces to and putting them together. But I have to thank you, sir, because I really do believe that we are about to see some extraordinary phenomenon in the sky. I take no credit in regards to the blue star and the white star. These these two bodies that are appearing, I didn't psychically attune to or channel. This this was hard work.
 
 [00:17:01] Art Bell:  
-All right, let me stop you and tell you two things that are happening. One, you may or may not know him, Father Malachi Martin, who did not make an appearance last week is going to make one this week. I we I'm going to be talking to his secretary, scheduling it in the morning. He is an advisor to two popes, and he wants to come on and talk about what is going to be seen in our skies this spring. And so there you have Father Malachi Martin, very high in the Catholic Church, also saying something is about to happen. And then we've got I interviewed Alan Hale, a pragmatic scientist who would say when he would listen to what you're saying right now, essentially politely, I'm sure, bah humbug. Come on, folks, a comet is one of the oldest things in our universe. It goes back to the beginning of everything, it has no meaning beyond the scientific origin. You know, the interest it is interesting, of course, because of its scientific origins. But meaning for humanity, a sign
+All right, let me stop you and tell you two things that are happening. One, you may or may not know him, Father Malachi Martin, who did not make an appearance last week is going to make one this week. I we I'm going to be talking to his secretary, scheduling it in the morning. He is an advisor to two popes, and he wants to come on and talk about what is going to be seen in our skies this spring. And so there you have Father Malachi Martin, very high in the Catholic Church, also saying something is about to happen. And then we've got I interviewed Alan Hale, a pragmatic scientist who would say when he would listen to what you're saying right now, essentially politely, I'm sure, bah humbug. Come on, folks, a comet is one of the oldest things in our universe. It goes back to the beginning of everything, it has no meaning beyond the scientific origin. You know, the interest it is interesting, of course, because of its scientific origins. But meaning for humanity? A sign? Come on.
 
 [00:18:16] Robert Morning Sky:  
-Gone. Well, actually, actually, you know, I agree with Doctor Hale. Doctor Hale, correct? Yes. I agree. I have to tell you. I'm a very big skeptic myself. I didn't want to jump on Hale-Bopp. I really have tried not to to lead myself astray here. However, I do not believe that prophecy is entirely an exercise in psychic ability, and and I'll thank you. I'll explain that in a moment. This paper that we just released in Zurich, I I am sitting here I'm flabbergasted. The paper that we released in Zurich, which I was waiting to see the kind of response that we got in Europe before we intended to release it here. But one of the topics that we pursued in Europe, because they I've got to tell you here, I I was using my Native American essence, my presence. I danced, I performed, I told stories. I tried to open the door and soften it because what I wanted to talk about were not just the Hopi prophecies, but the biblical prophecies. In other words, what revelations and some of the other Bible prophecies are suggesting. And in fact, one of the most enigmatic of all the biblical characters and one which has seen its way onto your program, a character, a figure known as Wormwood.
+Well, actually, actually, you know, I agree with Doctor Hale. Doctor Hale, correct?
+
+[00:18:23] Art Bell:  
+Yes.
+
+[00:18:23] Robert Morning Sky:  
+I agree. I have to tell you. I'm a very big skeptic myself. I didn't want to jump on Hale-Bopp. I really have tried not to to lead myself astray here. However, I do not believe that prophecy is entirely an exercise in psychic ability, and and I'll thank you. I'll explain that in a moment. This paper that we just released in Zurich, I I am sitting here I'm flabbergasted. The paper that we released in Zurich, which I was waiting to see the kind of response that we got in Europe before we intended to release it here. But one of the topics that we pursued in Europe, because they I've got to tell you here, I I was using my Native American essence, my presence. I danced, I performed, I told stories. I tried to open the door and soften it because what I wanted to talk about were not just the Hopi prophecies, but the biblical prophecies. In other words, what revelations and some of the other Bible prophecies are suggesting. And in fact, one of the most enigmatic of all the biblical characters and one which has seen its way onto your program, a character, a figure known as Wormwood.
 
 [00:19:37] Art Bell:  
 Yes.
@@ -2266,7 +2272,25 @@ Yes, and it's their approach to it has been very serious and quite interesting. 
 Okay,
 
 [03:12:25] Caller 34 (Mike):  
-And that's about the speed of light. And if you were moving in a vehicle moving near the speed of light and turned on the headlights, what would happen? Yeah. Well, according to Einstein in his theory of relativity, relative to you being in the vehicle, light moves away from you at the same speed it would anywhere else. So you would see the light moving away at the speed of light, even though you're moving at the speed of light.
+And that's about the speed of light. And if you were moving in a vehicle moving near the speed of light
+
+[03:12:31] Art Bell:  
+Yes.
+
+[03:12:32] Caller 34 (Mike):  
+And turned on the headlights,
+
+[03:12:33] Art Bell:  
+Yes.
+
+[03:12:34] Caller 34 (Mike):  
+What would happen?
+
+[03:12:35] Art Bell:  
+Yeah.
+
+[03:12:35] Caller 34 (Mike):  
+Well, according to Einstein in his theory of relativity, relative to you being in the vehicle, light moves away from you at the same speed it would anywhere else. So you would see the light moving away at the speed of light, even though you're moving at the speed of light.
 
 [03:12:57] Art Bell:  
 Yes, yeah. But Einstein's theory also suggests that when you attain the speed of light, you become finite.

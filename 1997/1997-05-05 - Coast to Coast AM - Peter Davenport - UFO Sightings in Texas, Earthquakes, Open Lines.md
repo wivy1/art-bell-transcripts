@@ -334,13 +334,13 @@ Was this Channel Four in Los Angeles?
 It certainly is.
 
 [00:32:05] Art Bell:  
-NBC, right?
+KNBC, right?
 
 [00:32:06] Caller 5:  
-KNBC,
+It's NBC, Art.
 
 [00:32:07] Art Bell:  
-Right? Right. I understand. And so they found. When did they do this operation?
+Right. I understand. And so they found. When did they do this operation?
 
 [00:32:12] Caller 5:  
 Evidently, it was quite recently because it came on the news, and his name is Dr. L-E-I-R. And then the doctor says, "Well, I can't explain it. It's not up to me to explain it. It's up to the scientist." And he said, "Well," and he kind of he said, "Well, maybe it was entry of metal years ago, and it calcified." And
@@ -433,16 +433,28 @@ Yeah, yeah. This is Max up in Rochester, New York.
 Hi there.
 
 [00:36:37] Caller 8 (Max):  
-How's it going? Hey, I'm just several things. The first of which is thought that was real interesting about that A10. What really brought it down? Okay. The second thing is, have you ever heard about something? Wait,
+How's it going? Hey, I'm just several things. The first of which is thought that was real interesting about that A10. What really brought it down? Okay. The second thing is, have you ever heard about something?
 
 [00:36:49] Art Bell:  
-Wait a minute. What about the A ten? What do you mean? What really brought it down?
+Wait, wait a minute. What about the A ten? What do you mean? What really brought it down?
 
 [00:36:52] Caller 8 (Max):  
-Well, I'm saying, you know, the guy broke formation left. Oh,
+Well, I'm saying, you know, the guy broke formation left.
 
 [00:36:57] Art Bell:  
-We have no idea what brought it down. We have no idea what caused him to break formation. We don't know any of that.
+Oh,
+
+[00:36:57] Caller 8 (Max):  
+You know,
+
+[00:36:57] Art Bell:  
+We have no idea what brought it down. We have no idea what
+
+[00:37:00] Caller 8 (Max):  
+Okay.
+
+[00:37:00] Art Bell:  
+Caused him to break formation. We don't know any of that.
 
 [00:37:02] Caller 8 (Max):  
 Right, right, Art. Let me go on to this next thing real quick. I don't want to stick too long on that. I think if you heard of something, I saw this in Time magazine and an article about it in the local newspaper. The U.S. government, when they want, I'm sure you can appreciate this, when they want to use the HF bands, supposedly they have something that they can ionize, ionize, ah, make the ionosphere hard.
@@ -460,13 +472,73 @@ Morning, sir.
 Hey, how about that budget with two hundred odd billion dollars just showing up like the financial records from the world's law office? Poof.
 
 [00:38:45] Art Bell:  
-You mean? Are you talking about the budget agreement they reached? Yeah. Well, Look, if you believe that this is going to result in a balanced budget in five years, then I have a bridge for you. Oh yeah. Maybe two. Maybe three.
+You mean? Are you talking about the budget agreement they reached?
+
+[00:38:49] Caller 9:  
+Yeah.
+
+[00:38:50] Art Bell:  
+Well, look, if you believe that this is going to result in a balanced budget in five years, then I have a bridge for you.
+
+[00:38:58] Caller 9:  
+Oh yeah.
+
+[00:38:58] Art Bell:  
+Maybe two. Maybe three.
 
 [00:38:59] Caller 9:  
-Swampland too. Yeah, legal drugs and open borders are looking better every day, aren't they?
+Some prime swampland too.
+
+[00:39:01] Art Bell:  
+Yeah.
+
+[00:39:02] Caller 9:  
+Legal drugs and open borders are looking better every day, aren't they?
 
 [00:39:07] Art Bell:  
-Well, even even if you assume that what they say is correct, and we were to reach a balanced budget in five years, what they don't tell you is we have a $5 trillion debt. And if they managed to reach a balanced budget in five years, that would simply mean at that point they had stopped adding to the debt. But you know, to the debt, everybody gets the deficit, which is the yearly amount and the debt mixed up. That's right, and the unfunded social security that that we're all going to so when they sit there and they say they thank you, they've reached some sort of agreement. It's ludicrous to even listen to it and imagine that it means anything real. They have not, will not, in five years, in my opinion, have reduced the budget to zero. And even if magically they did, that is not going to change what lies ahead because of the size of the the debt, the $5 trillion debt. Now, if interest rates go up, there is no way on God's green earth that we're going to be able to afford to pay the amount of interest that we're going to owe on that $5 trillion debt, as long as interest rates remain low, and things keep going along okay, it's going to be all right. But if interest rates should rise, even several points, we are in sudden, big, deep doo doo. East of the Rockies, you're on the air. Hi.
+Well, even even if you assume that what they say is correct, and we were to reach a balanced budget in five years, what they don't tell you is we have a $5 trillion debt. And if they managed to reach a balanced budget in five years, that would simply mean at that point they had stopped adding
+
+[00:39:29] Caller 9:  
+To the deficit.
+
+[00:39:29] Art Bell:  
+To the debt.
+
+[00:39:30] Caller 9:  
+That's right.
+
+[00:39:30] Art Bell:  
+But, to- no, to the debt.
+
+[00:39:32] Caller 9:  
+Mm-hmm.
+
+[00:39:32] Art Bell:  
+Everybody gets the deficit, which is the yearly
+
+[00:39:35] Caller 9:  
+Right.
+
+[00:39:35] Art Bell:  
+Amount.
+
+[00:39:36] Caller 9:  
+And the debt mixed up.
+
+[00:39:37] Art Bell:  
+That's right.
+
+[00:39:38] Caller 9:  
+And the unfunded Social Security
+
+[00:39:41] Art Bell:  
+Yep.
+
+[00:39:42] Caller 9:  
+That that we're all going to
+
+[00:39:44] Art Bell:  
+So when they sit there and they say they thank you, they've reached some sort of agreement. It's ludicrous to even listen to it and imagine that it means anything real. They have not, will not, in five years, in my opinion, have reduced the budget to zero. And even if magically they did, that is not going to change what lies ahead because of the size of the the debt, the $5 trillion debt. Now, if interest rates go up, there is no way on God's green earth that we're going to be able to afford to pay the amount of interest that we're going to owe on that $5 trillion debt, as long as interest rates remain low, and things keep going along okay, it's going to be all right. But if interest rates should rise, even several points, we are in sudden, big, deep doo doo. East of the Rockies, you're on the air. Hi.
 
 [00:40:49] Caller 10:  
 Hey, how you doing?
@@ -904,13 +976,25 @@ A young man, he was asthmatic.
 Yes.
 
 [01:03:44] Caller 18:  
-Okay. The CIA operator never had a problem with it. What?
+Okay. The CIA operator never had a problem with it.
 
 [01:03:50] Art Bell:  
-Huh?
+What?
 
-[01:03:52] Caller 18:  
-What? What? What? Okay. What are you talking about? Okay, the spook that wrote the book.
+[01:03:50] Caller 18:  
+Okay.
+
+[01:03:51] Art Bell:  
+Huh? What? What? What?
+
+[01:03:53] Caller 18:  
+Okay.
+
+[01:03:53] Art Bell:  
+What are you talking about?
+
+[01:03:54] Caller 18:  
+Okay, the spook that wrote the book.
 
 [01:03:56] Art Bell:  
 Oh.
@@ -1069,16 +1153,22 @@ Yes, sir.
 And I, I just wanted you to know what I go through to get to you every night.
 
 [01:12:54] Art Bell:  
-Well, I appreciate that,
-
-[01:12:55] Caller 22 (Brian):  
-But I,
-
-[01:12:56] Art Bell:  
-You know, I'm holding this line open.
+Well, I appreciate that, but I, you know, I'm holding this line open for
 
 [01:12:58] Caller 22 (Brian):  
-Twelve ten, right? Yeah. I'm listening to you on twelve ten in Michigan. I sure am. I leave work at usually three thirty. I left early tonight, and I get you for about 10 miles on FNT out of Flint, and then I play with eleven eighty and eleven hundred all the way to Saginaw, and then from Saginaw across over to Harrison.
+Twelve ten, right?
+
+[01:12:59] Art Bell:  
+Yeah.
+
+[01:12:59] Caller 22 (Brian):  
+I'm listening to you on twelve ten.
+
+[01:13:01] Art Bell:  
+In Michigan?
+
+[01:13:01] Caller 22 (Brian):  
+I sure am. I leave work at usually three thirty. I left early tonight, and I get you for about 10 miles on FNT out of Flint, and then I play with eleven eighty and eleven hundred all the way to Saginaw, and then from Saginaw across over to Harrison.
 
 [01:13:17] Art Bell:  
 Uh huh.

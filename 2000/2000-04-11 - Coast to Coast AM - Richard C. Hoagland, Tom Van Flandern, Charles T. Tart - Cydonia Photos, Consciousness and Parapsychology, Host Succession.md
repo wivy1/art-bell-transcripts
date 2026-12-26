@@ -1622,7 +1622,25 @@ I because I really don't agree with of spirituality in the sense you know if you
 Well, what about the biblical concept of heaven and hell, though? That's pretty straight stuff in the Bible.
 
 [02:28:33] Charles T. Tart:  
-Yeah, but to me, the Bible is a record of people's attempts to make some sense out of spiritual experiences and often doing it in times when we weren't very sophisticated. Okay, I can tell you this: heaven is real as a psychological condition, hell is real as a psychological condition, and it really is important to learn to live a life so you spend more time in the heaven direction than in the hell direction, and that can be done. To then say those are external places, I don't know. I have trouble with. I'll tell you. Do you? I'll tell you a funny story that illustrates this. Well, I was raised as a Lutheran, had to go to Sunday school with all those things. Where are you? Yeah. So I remember when they were teaching us the Ten Commandments, and they said God is a vengeful God, and He not only punishes the sinner, He punishes the sinner's children and children's children down to the seventh generation. And that blew my mind. I thought that Jehovah, He really carries a grudge.
+Yeah, but to me, the Bible is a record of people's attempts to make some sense out of spiritual experiences and often doing it in times when we weren't very sophisticated. Okay, I can tell you this: heaven is real as a psychological condition, hell is real as a psychological condition, and it really is important to learn to live a life so you spend more time in the heaven direction than in the hell direction, and that can be done. To then say those are external places, I don't know. I have trouble with. I'll tell you a funny-
+
+[02:29:03] Art Bell:  
+Do you?
+
+[02:29:04] Charles T. Tart:  
+I'll tell you a funny story that illustrates this. Well, I was raised as a Lutheran, had to go to Sunday school, was taught all those things.
+
+[02:29:09] Art Bell:  
+So was I, actually.
+
+[02:29:10] Charles T. Tart:  
+Were you?
+
+[02:29:11] Art Bell:  
+Yeah.
+
+[02:29:11] Charles T. Tart:  
+So I remember when they were teaching us the Ten Commandments, and they said God is a vengeful God, and He not only punishes the sinner, He punishes the sinner's children and children's children down to the seventh generation. And that blew my mind. I thought that Jehovah, He really carries a grudge.
 
 [02:29:28] Art Bell:  
 Yeah.

@@ -482,16 +482,22 @@ I've just been wanting to bring that up to you ever since you mentioned it.
 All right, I appreciate it. Thank you. East of the Rockies, you might have a little time. Hello.
 
 [00:36:10] Caller 7:  
-Hi, Art. first time caller. Wondering about whether or not Major Ed Dames has been contacted with respect to Chandra Levy's issue. And and his prediction that
+Hi, Art. first time caller. Wondering about whether or not Major Ed Dames has been contacted with respect to Chandra Levy's issue. And and his prediction that she
 
 [00:36:22] Art Bell:  
-Wait wait wait wait wait Major Dames is coming on in like 10 minutes.
+Wait, wait, wait, whoa, whoa, whoa. Major Dames is coming on in like 10 minutes.
 
 [00:36:26] Caller 7:  
-Was that right? Yeah. Good.
+Oh, is that right?
+
+[00:36:27] Art Bell:  
+Yeah.
+
+[00:36:27] Caller 7:  
+Oh, good.
 
 [00:36:28] Art Bell:  
-Oh, you you didn't listen, huh?
+Oh, you didn't, you didn't listen, huh?
 
 [00:36:30] Caller 7:  
 Well, I've been in and out. Sorry.
@@ -503,7 +509,13 @@ Oh, okay.
 Want to know whether or not he has anything to say about the discovery of her body and his prediction, which was sort of different.
 
 [00:36:40] Art Bell:  
-Well, when when it was first discovered, I said, Hey, look at this. Major Dames is flat wrong. Right, but then the chief of police there started talking about, well, how did the body get here? And he he suggested himself the possibility that the body had been moved because they just couldn't miss it. That many times going over it with dogs that look for human remains, it just isn't probable that they missed it.
+Well, when when it was first discovered, I said, Hey, look at this. Major Dames is flat wrong.
+
+[00:36:45] Caller 7:  
+Right.
+
+[00:36:46] Art Bell:  
+But then the chief of police there started talking about, well, how did the body get here? And he he suggested himself the possibility that the body had been moved because they just couldn't miss it. That many times going over it with dogs that look for human remains, it just isn't probable that they missed it.
 
 [00:37:06] Caller 7:  
 But later they suggested that it was moved. It was not moved.
@@ -919,10 +931,22 @@ Until it happens, and then we, of course, the world will know what happened.
 Would Pakistan? Would we tell the world, or would Pakistan tell the world?
 
 [01:15:08] Edward A. Dames:  
-It would be. Everybody would know. The President Bush, of course, if this scenario played out, would would tell the rest of the world what he did. Oh, what? Yeah. Oh. And he'd be a hero. The U.S. would be a hero.
+It would be. Everybody would know. The President Bush, of course, if this scenario played out, would would tell the rest of the world what he did.
+
+[01:15:17] Art Bell:  
+Oh.
+
+[01:15:17] Edward A. Dames:  
+What the- Yeah.
+
+[01:15:18] Art Bell:  
+Oh.
+
+[01:15:18] Edward A. Dames:  
+And he'd be a hero. The U.S. would be a hero.
 
 [01:15:23] Art Bell:  
-Well,
+Well, you know,
 
 [01:15:24] Edward A. Dames:  
 Pakistanis would be mad as hell, but

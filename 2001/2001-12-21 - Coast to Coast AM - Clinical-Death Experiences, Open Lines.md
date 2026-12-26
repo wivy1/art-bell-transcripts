@@ -439,7 +439,19 @@ Oh.
 And blood clot went to my heart and lungs, which I didn't know it then, but I was clinically dead.
 
 [01:09:17] Art Bell:  
-Yeah, that's usually fatal, isn't it? Yeah. Uh huh. An embolism, and so you, your heart stopped.
+Yeah, that's usually fatal, isn't it?
+
+[01:09:19] Caller 6 (Maury):  
+Yeah.
+
+[01:09:20] Art Bell:  
+Mm-hmm.
+
+[01:09:20] Caller 6 (Maury):  
+Uh huh.
+
+[01:09:20] Art Bell:  
+An embolism, and so you, your heart stopped.
 
 [01:09:25] Caller 6 (Maury):  
 Yes. Yes. It stopped. I was dead, and I was up. What I remember was I was in ER. I wasn't when it happened.
@@ -1828,7 +1840,13 @@ But I did find that cigar in a bag. You know, and I found it in school, so I tho
 You smoked the cigar.
 
 [02:50:17] Caller 20:  
-Yeah, big cigar, and then that was my first time I ever smoked anything, you know, my first time. Next thing you know, I went in my house and my family was there and we were watching television, but all of a sudden, you know, this something started happening to me. I just became really scared. I could see myself, you know, really looking at myself like a mirror, and I was, I feel it seemed like I was in air, and I was a really small person myself, you know how I look, but I was a small person looking at myself, and I was really scared because I could see myself and I could see, you know, I could see myself really small, and I never seen that. You know, it's really scary. So I just started, you know, shaking, and then like my family put a blanket on me. I said, I don't, I want to be in the dark. You know, I'm really scared. You know, and they put a blanket over me, and they didn't know what was going on, right? Right. And so my family called an ambulance, and I went in an ambulance to the hospital, and 'cause they don't know what's going on with me. And so I was in the hospital the next day, and then, you know, they asked me, "What happened? Why? Why is it that you know, you're almost gonna die? You know, almost near death? What is what happened to you?" And then I told them, you know, that I had taken.
+Yeah, big cigar, and then that was my first time I ever smoked anything, you know, my first time. Next thing you know, I went in my house and my family was there and we were watching television, but all of a sudden, you know, this something started happening to me. I just became really scared. I could see myself, you know, really looking at myself like a mirror, and I was, I feel it seemed like I was in air, and I was a really small person myself, you know how I look, but I was a small person looking at myself, and I was really scared because I could see myself and I could see, you know, I could see myself really small, and I never seen that. You know, it's really scary. So I just started, you know, shaking, and then like my family put a blanket on me. I said, I don't, I want to be in the dark. You know, I'm really scared. You know, and they put a blanket over me, and they didn't know what was going on, right?
+
+[02:51:18] Art Bell:  
+Right.
+
+[02:51:18] Caller 20:  
+And so my family called an ambulance, and I went in an ambulance to the hospital, and 'cause they don't know what's going on with me. And so I was in the hospital the next day, and then, you know, they asked me, "What happened? Why? Why is it that you know, you're almost gonna die? You know, almost near death? What is what happened to you?" And then I told them, you know, that I had taken.
 
 [02:51:39] Art Bell:  
 That you had smoked this.
