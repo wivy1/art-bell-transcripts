@@ -87,13 +87,19 @@ Okay.
 Okay. Now, if you can get something to cause that current density to go up past a certain limit, which we'll call that Alfvén-Lawson limit, then the current vector rotates, and as soon as it rotates, then the magnetic field of the Earth shuts down. In fact, it actually collapses toward the core of the planet, and we get a very strong current vector that goes from the north pole of the planet to the south, so to speak.
 
 [00:10:40] Art Bell:  
-So for a period of time, there is no magnetic field as we know it now.
+So for a period of-
+
+[00:10:41] Charles Cagle:  
+Core.
+
+[00:10:42] Art Bell:  
+For a period of time, there is no magnetic field as we know it now.
 
 [00:10:47] Charles Cagle:  
-That's right,
+That's right. But there's-
 
 [00:10:47] Art Bell:  
-But there actually is one, but it is collapsed, and we don't have a north or a south.
+There actually is one, but it is collapsed, and we don't have a north or a south.
 
 [00:10:52] Charles Cagle:  
 That's right. In fact, the magnetic field actually goes around the Earth, and in other words, it goes like east and west instead of north and south, and it no longer diverges or converges to a pole, and consequently, it is not even actually measurable at that time.

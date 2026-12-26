@@ -1253,10 +1253,10 @@ Okay,
 You almost got to stay right on there and touch it. It's just one of those things.
 
 [01:33:01] Seth Shostak:  
-I'm about to swallow it.
+I'm about to swallow it, Art.
 
 [01:33:02] Art Bell:  
-All right, that's good. All right, so it's not a lot of money, and you know there are going to be a lot of people, no doubt, calling like this man, who thinks that they're already here and that we ought to be listening to signals here on our own planet.
+That's good. All right, so it's not a lot of money, and you know there are going to be a lot of people, no doubt, calling like this man, who thinks that they're already here and that we ought to be listening to signals here on our own planet.
 
 [01:33:18] Seth Shostak:  
 Right. Well, I mean, I've already said that I don't think they are here, and I think perhaps more to the point, the people that are supporting SETI kind of concur with that, and so you know they're voting with their checkbooks, as it were. They think that this is a better bet, but you know there are other people who believe that. Gosh, you know, we just have to look in the backyard or someplace like that, and they're free to do their thing as well, of course.
@@ -1640,13 +1640,25 @@ Okay,
 But I spent a lot of time talking to some regional friends of mine on 75 meters, and I've got a big antenna, Seth, like 175 feet out each side of the desert, you know, way above the desert floor here. So I've got a lot of wire out there, and I run a kilowatt, and so it's pretty big signal on 75. And there have been a half dozen times since I've been a ham on 75 meters, an unlikely frequency for this, when you know when you'll say something and you let up on the microphone, and I'm telling you, Seth, I have heard my last syllable, and the key click come back at me like ten and twenty over nine. Absolutely incredible! How can that? How can that be?
 
 [01:57:12] Seth Shostak:  
-Well, I think that's you know that at those frequencies the ionosphere, the upper atmosphere is reflective.
+Well, I think that's you know that at those frequencies the ionosphere, the upper atmosphere here-
 
-[01:57:20] Art Bell:  
-Yeah,
+[01:57:19] Art Bell:  
+Is reflective, yeah.
 
 [01:57:20] Seth Shostak:  
-That's right, like a mirror. So your signal. I understand. I mean, the listeners can consider this: the signal sort of bouncing between the ground and this mirror in the sky, right? And it bounces around the Earth a couple of times, and it can be delayed by you know a fraction of a second or even a second if it bounces around the Earth.
+That's right. It's like a mirror. So your signal-
+
+[01:57:22] Art Bell:  
+I understand.
+
+[01:57:22] Seth Shostak:  
+I mean, the listeners can consider this: the signal sort of bouncing between the ground and this mirror in the sky.
+
+[01:57:28] Art Bell:  
+Right.
+
+[01:57:28] Seth Shostak:  
+And it bounces around the Earth a couple of times, and it can be delayed by you know a fraction of a second or even a second if it bounces around the Earth.
 
 [01:57:35] Art Bell:  
 Pretty unusual conditions in the 3.8 megahertz range.

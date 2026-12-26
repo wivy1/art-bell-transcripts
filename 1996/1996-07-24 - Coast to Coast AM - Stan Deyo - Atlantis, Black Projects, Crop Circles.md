@@ -3204,16 +3204,34 @@ Right.
 Accidental misfire of a air to air missile, and therefore, see if it was a Stinger, it would be a heat seeking missile, and it would take out the engines, but the plane itself wouldn't have blown up like that.
 
 [02:51:24] Art Bell:  
-Well, that depends. It would depend on many things. Once you've taken out an engine, pieces and parts are going to fly all over the place. You've got an explosion that could ignite the fuel. Uh huh. So, the reports I heard say a streak of light, followed by a white explosion, which would mean high explosive, followed by a ball of orange flame, which would indicate fuel. Uh huh. So, I don't know. Who knows?
+Well, that depends. It would depend on many things. Once you've taken out an engine, pieces and parts are going to fly all over the place.
+
+[02:51:32] Caller 47:  
+Uh-huh.
+
+[02:51:32] Art Bell:  
+You've got an explosion that could ignite the fuel.
+
+[02:51:35] Caller 47:  
+Uh-huh.
+
+[02:51:35] Art Bell:  
+So, the reports I heard say a streak of light, followed by a white explosion, which would mean high explosive, followed by a ball of orange flame, which would indicate fuel.
+
+[02:51:49] Caller 47:  
+Uh-huh.
+
+[02:51:50] Art Bell:  
+So, I don't know. Who knows?
 
 [02:51:52] Caller 47:  
 Yeah, and then the reason the Navy is the one conducting the complete underwater search, and maybe that's why the black boxes stopped pinging for the two days.
 
 [02:52:05] Art Bell:  
-Yeah,
+Yeah, that- that, that-
 
 [02:52:05] Caller 47:  
-That all of a sudden they find them again.
+And all of a sudden they find them again.
 
 [02:52:07] Art Bell:  
 Yeah, that occurred to me too, sir.

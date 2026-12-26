@@ -1472,10 +1472,16 @@ And you feel as if you're such a lack of what to do, or if you can do anything.
 That's like taking and putting a loaded gun into a hand of a child.
 
 [02:27:27] Caller 9:  
-Yeah,
+Yeah.
 
 [02:27:27] Evelyn Paglini:  
-You do not do that because the child, even though it has seen its power in action, will not be able to resist firing it itself.
+You do not do that-
+
+[02:27:29] Caller 9:  
+Yeah.
+
+[02:27:29] Evelyn Paglini:  
+Because the child, even though it has seen its power in action, will not be able to resist firing it itself.
 
 [02:27:40] Caller 9:  
 Yeah,

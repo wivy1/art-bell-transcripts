@@ -32,25 +32,43 @@ You bet, and that is, I guess, one of the two great questions that we could have
 Mm-hmm. I think, again, I've just had a real education as I've traveled around investigating from coast to coast and overseas as well. I began pretty solidly intellectual about the approach to the unknown. I really felt that so much of it was people's misinterpretations, their own deceptions, misinterpretations of the hot water pipes bumping and thumping, and certainly there could not be such a thing as an actual spirit that hung on. And of course, I came also. You have to remember, I came from an evangelistic Christian background in which these sort of things were anathema as well. So once I had expanded from that base, I still kept a very, very solid approach to it. Except I had to balance it with my own experiences growing up in a haunted house. Our farm was originally a stagecoach stop, so again, all sorts of drama had gone on there. I suppose, and the sounds that we would hear in the middle of the night, and it seemed primarily my mother, my sister, and myself would be up in the middle of the night. You know, what was that? Did you hear that? Doors opening and closing, footsteps walking around, and strange sounds outside. My dad was the kind of person that if you couldn't see it, touch it, it didn't exist. He was also a very strongly orthodox religious man, but he never laughed. He never made fun because he knew that we were genuinely experiencing something. And I think he just could not have seen when the salt shakers lifted and the door was closed. I think he chose not to.
 
 [00:06:16] Art Bell:  
-All of that was really going on.
+All of that was really going on?
 
 [00:06:17] Brad Steiger:  
-Oh yes,
+Oh yes.
 
 [00:06:18] Art Bell:  
-Salt shakers lifting.
+Salt-
+
+[00:06:18] Brad Steiger:  
+I-
+
+[00:06:18] Art Bell:  
+Shakers lifting.
 
 [00:06:20] Brad Steiger:  
 I think he chose not to, Art, because people can do that.
 
 [00:06:24] Art Bell:  
-Oh, I know, I know. They can sort of blank it out if it absolutely violates their belief system.
+Oh, I know, I know. They can sort of blank it out if it-
 
-[00:06:31] Brad Steiger:  
-They can blank it out. The telephone receiver, you know, lifting off the hook and dropping out in front of everybody when no one's near it.
+[00:06:27] Brad Steiger:  
+Yeah.
+
+[00:06:28] Art Bell:  
+If it absolutely-
+
+[00:06:28] Brad Steiger:  
+Yeah.
+
+[00:06:28] Art Bell:  
+Violates their belief system. They can blank it out.
+
+[00:06:33] Brad Steiger:  
+The telephone receiver, you know, lifting off the hook and dropping out in front of everybody when no one's near it.
 
 [00:06:39] Art Bell:  
-Really.
+Hmm. Really?
 
 [00:06:40] Brad Steiger:  
 Footsteps thumping and bumping, the doors slamming shut. And again, these types of things, and then my mother's own paranormal abilities. I had to. I guess I had a balance there.
@@ -518,13 +536,19 @@ Mm-hmm. Mm-hmm. Let me just put some of channeling into a little different persp
 Well, of course, I want to believe, for probably egotistical reasons, that what's in that book came from me.
 
 [01:11:29] Brad Steiger:  
-Sure,
+Sure.
 
 [01:11:29] Art Bell:  
-And I'm trying to cling to that.
+And I'm trying to cling to that, you know.
 
 [01:11:31] Brad Steiger:  
-You know, it came through you. But however you want to say it, whether it was your muse, whether it was channeling, whether it was your brain, it came through you, and all the impressions that you have had as a sensitive observer, as a journalist, it all came together and just flowed when you find it. I mean, you talked about writing that book. You know, first started you.
+Came- it came through you.
+
+[01:11:32] Art Bell:  
+But-
+
+[01:11:33] Brad Steiger:  
+However you want to say it, whether it was your muse, whether it was channeling, whether it was your brain, it came through you, and all the impressions that you have had as a sensitive observer, as a journalist, it all came together and just flowed when you find it. I mean, you talked about writing that book. You know, first started you.
 
 [01:11:55] Art Bell:  
 That's right. No, that's exactly right. But it was later. It was when I looked back on it and even reread it, and I sort of said, "Hmm, I kind of wonder if all of this sort of formed up elsewhere, and God forbid the word channeled through me." And I don't really believe that, and I don't want to believe that, but I have some suspicions about it.

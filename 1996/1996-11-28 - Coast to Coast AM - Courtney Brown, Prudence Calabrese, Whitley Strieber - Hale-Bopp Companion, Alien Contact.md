@@ -206,13 +206,25 @@ What is more important, the reason that they became a scientist in the first pla
 All right, doctor. Let us clarify for a second. We've got the photographs from this astronomer from this university.
 
 [00:27:58] Courtney Brown:  
-Yeah,
+Yeah, I kn-
 
 [00:27:58] Art Bell:  
-I know. That's one part of the equation, but separate from that, radio telescopes have received an intelligent signal.
+That's one part of the equation, but-
+
+[00:28:00] Courtney Brown:  
+Yes.
+
+[00:28:00] Art Bell:  
+Separate from that, radio telescopes have received an intelligent signal.
 
 [00:28:09] Courtney Brown:  
-That's true. From this object. That's true. Now, Prudence will be, you know, she's the she at the Farsight Institute. She is the director. Her title is director of planetary education, and basically that means she is responsible in our department for putting all the information that we get from our remote viewing studies up on the internet for people to see all over the world free of charge, we are educating the entire planet with regard to this new science and the results we're getting from it. The results that we have on Hale-Bopp are also now up on our internet, and people can go to them. Actually, if you don't mind, Art, I can give the URL one more time.
+That's true.
+
+[00:28:10] Art Bell:  
+From this object.
+
+[00:28:11] Courtney Brown:  
+That's true. Now, Prudence will be, you know, she's the she at the Farsight Institute. She is the director. Her title is director of planetary education, and basically that means she is responsible in our department for putting all the information that we get from our remote viewing studies up on the internet for people to see all over the world free of charge, we are educating the entire planet with regard to this new science and the results we're getting from it. The results that we have on Hale-Bopp are also now up on our internet, and people can go to them. Actually, if you don't mind, Art, I can give the URL one more time.
 
 [00:28:46] Art Bell:  
 Sure, go right ahead.

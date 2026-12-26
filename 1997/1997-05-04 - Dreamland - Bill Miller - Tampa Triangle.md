@@ -210,16 +210,22 @@ Yes, and it came back shortly after it disappeared. So I don't know. It was like
 Well, fog I've seen. Green fog I've never seen.
 
 [00:12:18] Bill Miller:  
-Right,
+Right.
 
 [00:12:18] Art Bell:  
-And I don't particularly care to see. As a matter of fact.
+And don't-
+
+[00:12:18] Bill Miller:  
+I see- yeah.
+
+[00:12:19] Art Bell:  
+Don't particularly care to see, as a matter of fact.
 
 [00:12:21] Bill Miller:  
 Right, and I see fog all the time. I know the difference.
 
 [00:12:24] Art Bell:  
-Huh. All right. Well, we've moved a little bit away from what we really wanted to talk about, and that is Tampa. We know about the Bermuda Triangle. What is the Tampa Triangle? And then and then further, what? Your book is actually called Tampa Triangle Dead Zone. That's pretty ominous. What do you mean, dead zone?
+Uh-huh. All right. Well, we've moved a little bit away from what we really wanted to talk about, and that is Tampa. We know about the Bermuda Triangle. What is the Tampa Triangle? And then and then further, what? Your book is actually called Tampa Triangle Dead Zone. That's pretty ominous. What do you mean, dead zone?
 
 [00:12:46] Bill Miller:  
 Okay, well, Tampa Triangle is the describes the atmosphere of paranormal activity in the Tampa Bay area, and the dead zone is an actual stretch of shipping channel in the Tampa Bay shipping the Tampa Bay shipping channel is 48 miles long, and yet one small stretch of channel, four miles long, there's been over three major maritime disasters with a loss of over 58 lives. And when you consider, a lot of people say, well, you know, gosh, there's shipwrecks all the time. Well, I'm up here in New York Harbor. There's tons of bridges. There's all kinds of ships coming and going like crazy, and yet they don't have anything like the shipwrecks we've had in this short little benign stretch of shipping channel in southern lazy southern Tampa Bay, Florida.

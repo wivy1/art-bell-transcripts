@@ -1298,10 +1298,10 @@ And that would take the equivalent energy of like a million times what our the e
 Well, you're saying on the one hand that that travel would be possible given a certain amount of energy.
 
 [00:57:10] Caller 7:  
-Yeah,
+Yeah, theoretically it is, yeah.
 
 [00:57:12] Art Bell:  
-Theoretically it is. Yeah. Theoretically.
+Theoretically.
 
 [00:57:13] Caller 7:  
 Yeah.

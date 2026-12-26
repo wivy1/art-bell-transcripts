@@ -2965,13 +2965,13 @@ Oh, immensely! But they got to prove what it was first.
 Well...
 
 [02:50:26] Caller 47 (Chris):  
-Hey, they could have had a propane tank explosion in there. We wouldn't know.
+Hey, they could have had a propane tank explosion in there. We wouldn't know. Yes-
 
 [02:50:30] Art Bell:  
-All right,
+All right.
 
 [02:50:30] Caller 47 (Chris):  
-Government can say anything they wanted.
+Government could say anything they wanted.
 
 [02:50:32] Art Bell:  
 All right, sir. You should be immediately employed by Janet Reno.

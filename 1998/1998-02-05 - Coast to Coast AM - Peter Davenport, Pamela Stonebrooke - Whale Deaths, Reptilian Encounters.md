@@ -2681,19 +2681,37 @@ Well, would we even know? Because our embryos look like a pig embryo, a reptile 
 I understand. All right, West of the Rockies, you're on the air with Pamela.
 
 [02:27:57] Caller 13:  
-Hi, Pamela and Art. Hi. Okay, this is first time I call, but I got a real kind of interesting question.
+Hi, Pamela and Art.
+
+[02:27:58] Art Bell:  
+Hi.
+
+[02:27:59] Caller 13:  
+Okay, this is first time I call, but I got a real kind of interesting question.
 
 [02:28:03] Art Bell:  
-All right,
+All right.
 
 [02:28:03] Caller 13:  
-Video that she made. Is there like the alien and stuff in it?
+The video that she made, is there like the alien and stuff in it?
 
 [02:28:08] Art Bell:  
-I don't think she made. Did you make a video?
+I don't think she made- did you make a video?
 
 [02:28:10] Pamela Stonebrooke:  
-Well, I did the regression video, and I've done a couple videos on the hybrids and stuff like that.
+Well, I did the regression-
+
+[02:28:12] Art Bell:  
+Yeah.
+
+[02:28:12] Pamela Stonebrooke:  
+Video.
+
+[02:28:13] Caller 13:  
+Okay, and-
+
+[02:28:13] Pamela Stonebrooke:  
+And I've done a couple videos on the hybrids and stuff like that.
 
 [02:28:17] Art Bell:  
 So, in other words, are the graphic details in the video of the regression?
@@ -2701,8 +2719,11 @@ So, in other words, are the graphic details in the video of the regression?
 [02:28:22] Pamela Stonebrooke:  
 Only the only graphic details are the things that I talked about. Yeah.
 
+[02:28:26] Art Bell:  
+Okay.
+
 [02:28:26] Caller 13:  
-Okay. Because this night I saw my rounds because I'm a security guard at this one place. Somebody was watching a video. Either I don't know if it was a tape, but it was on you know the TV screen, a large TV screen. He got really paranoid when I walked in on him. And it was of a female, dark-haired female, with a reptilian who was green. Now this was
+Because this night I saw on my rounds because I'm a security guard at this one place. Somebody was watching a video. Either I don't know if it was a tape, but it was on you know the TV screen, a large TV screen. He got really paranoid when I walked in on him. And it was of a female, dark-haired female, with a reptilian who was green. Now this was
 
 [02:28:50] Pamela Stonebrooke:  
 A film that a friend of yours had?

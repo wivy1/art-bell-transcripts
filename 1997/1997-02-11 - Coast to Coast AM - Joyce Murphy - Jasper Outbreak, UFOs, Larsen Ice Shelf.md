@@ -3998,16 +3998,16 @@ Rose in El Paso.
 Right. I sent you a postcard about my cat Barty, who saved me from a burglar. Anyhow, I was wondering what the station is in San Juan, Puerto Rico?
 
 [03:16:13] Art Bell:  
-Well, the station is not yet. Not yet.
+Well, the station is not yet. But it's-
 
-[03:16:16] Caller 48 (Rose):  
-Okay,
+[03:16:15] Caller 48 (Rose):  
+Not yet. Okay, I heard-
 
 [03:16:16] Art Bell:  
-I'll give you a hint. It's going to be a 10,000-watter in San Juan.
+It's- I- I'll give you a hint. It's going to be a 10,000-watter in San Juan.
 
 [03:16:21] Caller 48 (Rose):  
-Okay. Well, I see. I have friends there, and I want to let them know because.
+Okay. Well, I see. I have friends there, and I want to let them know because, uh-
 
 [03:16:27] Art Bell:  
 Well, tell them we're coming.

@@ -2240,13 +2240,31 @@ Do you know if HAARP is really planning on powering up their system on this week
 That's what I hear. As a matter of fact, tonight really is what I've heard. Friday night, HAARP should be underway.
 
 [02:53:05] Caller 22 (Brian):  
-I got an uneducated warning for Leonard and all those other Select-A-Tenna users out there. Dialing in on your antenna this weekend might be hazardous to
+I got an uneducated warning for Leonard and all those other Select-A-Tenna users out there. Dialing in on your antenna this weekend might be hazardous to your health.
 
 [02:53:14] Art Bell:  
-Your health. Nah, they don't have to worry about it. Okay, it's in the broadcast band now. Okay, that did bring up a very interesting subject, and that was you could build a Select-A-Tenna for those very low frequencies. Granted, it would be gigantic, but you could do it, and it would be interesting to fool with an inductive coupler for the brain.
+Nah, they don't have to worry about it. Okay.
+
+[02:53:16] Caller 22 (Brian):  
+Okay.
+
+[02:53:16] Art Bell:  
+It's in the broadcast band. Now-
+
+[02:53:17] Caller 22 (Brian):  
+Okay, uh-
+
+[02:53:18] Art Bell:  
+That did bring up a very interesting subject, and that was you could build a Select-A-Tenna for those very low frequencies. Granted, it would be gigantic, but you could do it, and it would be interesting to fool with an inductive coupler-
+
+[02:53:34] Caller 22 (Brian):  
+Right.
+
+[02:53:34] Art Bell:  
+For the brain.
 
 [02:53:35] Caller 22 (Brian):  
-Right,
+Right.
 
 [02:53:36] Art Bell:  
 Might be dangerous. You might cook yourself, but it might work the other way around. Maybe it would amplify your brainwaves, and you could win the next presidential election or something.

@@ -2279,19 +2279,22 @@ Well, absolutely. But there were caught. There was like headlights way in the di
 
 And there were one of the really quick thing is my mother grew up in the hills of Virginia, and she told me lots of stories. She had many sisters, you know, and seven sisters. Anyway, they were coming home one night, and their mother through the woods, if you can imagine coming home through the woods at night, but they did it all the time then. And at any rate, they came in and they were supposed to get home before dark, and they didn't.
 
-And there was a little creek-like thing that they had to jump over, and it was small enough to jump over. But when they jumped over, it was dark, and they were afraid of getting wet and getting in trouble. And as they jumped over, a match lit underneath of them out of the middle of the water.
+And there was a little creek-like thing that they had to jump over, and it was small enough to jump over. But when they jumped over, it was dark, and they were afraid of getting wet and getting in trouble.
 
-[02:28:09] Art Bell:  
-Yeah,
+[02:28:05] Art Bell:  
+Sure.
+
+[02:28:05] Caller 23:  
+And as they jumped over, a match lit underneath of them out of the middle of the water.
 
 [02:28:09] Caller 23:  
-There are many stories like that from them.
+Yeah, there are many stories like that from them.
 
 [02:28:12] Art Bell:  
-All right, thank you.
+All right, thank you. I, I-
 
 [02:28:13] Caller 23:  
-Thank you very much.
+But- thank you very much.
 
 [02:28:14] Art Bell:  
 All right, take care. The one about the road, Seventeen is a rough highway. It's like Highway One in a lot of ways, though inland. And then there's Blood Alley up in San Jose. Roads where a lot of people have been killed tend to be roads that are haunted. It's not really a reach to understand why. People died there. Spirits, energy linger on those roads. It's just the way it is. You don't believe? That's fine. But it is true, you know.

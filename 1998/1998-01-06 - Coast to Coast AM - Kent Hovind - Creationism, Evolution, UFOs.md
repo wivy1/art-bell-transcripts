@@ -716,19 +716,25 @@ Oh yes, and that's. I think you'll find. I don't think you'll find anybody at NA
 Well, they did say that they had a press conference, and as a matter of fact, they have defended. There have been a couple of universities that took big shots at them, and they stand by their original press conference disclosure that it is life.
 
 [01:01:25] Kent Hovind:  
-You better call them back because all the press releases and things I've seen
+You better call them back because all the press releases and things I've seen are saying-
 
 [01:01:28] Art Bell:  
-Are the mind, huh?
+Changed their mind, huh?
 
 [01:01:30] Kent Hovind:  
-Well, the wiggly line they saw in this rock that they thought might be evidence of a bacteria, you know, reproducing or something.
+Well, the wiggly line they saw in this rock that they thought might be evidence of a bacteria, you know, reproducing or something-
 
 [01:01:40] Art Bell:  
-Yes,
+Yes.
 
 [01:01:40] Kent Hovind:  
-Is also the same exact wiggly line you get from a chemical reaction. I forget which chemicals it is, but two chemicals react and it produces this phenomena. And so, no, it was not evidence of life on Mars. They may have some people there at NASA may have originally thought that it was, but I think there was also definitely a political motive. Hey, we got to get our money out of Congress somehow.
+Is also the same exact wiggly line you get from a chemical reaction. I forget which chemicals it is, but two chemicals react and it produces this phenomena.
+
+[01:01:48] Art Bell:  
+Mm-hmm.
+
+[01:01:48] Kent Hovind:  
+And so, no, it was not evidence of life on Mars. They may have some people there at NASA may have originally thought that it was, but I think there was also definitely a political motive. Hey, we got to get our money out of Congress somehow.
 
 [01:02:00] Art Bell:  
 Okay, when we come back, I want to talk a little bit about dinosaurs, and then I want to get the lines open. How would that be?

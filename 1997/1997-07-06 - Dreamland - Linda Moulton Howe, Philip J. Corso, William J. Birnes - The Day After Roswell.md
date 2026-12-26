@@ -1061,19 +1061,25 @@ First thing, when he explained, I had an oath with a gentleman, an honorable, ho
 Huh.
 
 [02:19:10] Philip J. Corso:  
-I'm criticized by my own son. Family said, 35 years you didn't tell us. Should I tell you I had an oath? Then one day my grandchildren asked me. Said, Grandpa, what'd you do during the war? I figured I better start putting this on paper and at least leave them a legacy. From that, as writing my experiences, it evolved to what we have now, and that's how it came about, and that's really a story, a very simple story. But this isn't. Didn't go through any agony or anything. No one has ever told me not to talk.
+I'm criticized by my own son. Family said, 35 years you didn't tell us. Should I tell you I had an oath? Then one day my grandchildren asked me. Said, Grandpa, what'd you do during the war? I figured I better start putting this on paper and at least leave them a legacy. From that, as writing my experiences, it evolved to what we have now, and that's how it came about, and that's really a story, a very simple story.
+
+[02:19:35] Art Bell:  
+But this is-
+
+[02:19:36] Philip J. Corso:  
+Didn't go through any agony or anything. No one has ever told me not to talk.
 
 [02:19:40] Art Bell:  
 I understand, but this is such incredible information that surely you must have at least considered the impact on society.
 
 [02:19:47] Philip J. Corso:  
-Yes, the little people told me one day, Phil. You and I go from one development to the other, and we take it as a matter of course in our daily work.
+Yes. General Trudeau told me one day, "Phil, you and I go from one development to the other, and we take it as a matter of course in our daily work."
 
 [02:19:55] Art Bell:  
-Yes,
+Yes.
 
 [02:19:55] Philip J. Corso:  
-And we think nothing of it. Yes, some of these things are earth shaking. These were general through those words, so we had to learn to live with that type of a, of thinking, and it was the same as almost like thinking in combat. You had to live with it. I told people, I can tell you what it was like, but I can't tell you how it felt. You had to be there yourself.
+"And we think nothing of it. Yes, some of these things are earth shaking." These were General Trudeau's words, so we had to learn to live with that type of a, of thinking, and it was the same as almost like thinking in combat. You had to live with it. I told people, I can tell you what it was like, but I can't tell you how it felt. You had to be there yourself.
 
 [02:20:15] Art Bell:  
 How much of the material, Colonel, that was in those file cabinets, was developed into products we use today, percentage-wise, versus how much we couldn't-it was in there that we simply couldn't do anything with?

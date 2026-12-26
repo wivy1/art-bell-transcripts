@@ -1054,25 +1054,25 @@ Outstanding. Listen, I've been listening to you for a long time, and I'm getting
 Huh,
 
 [01:19:31] Caller 17:  
-And I just want people to know in general. I was a kid. I graduated from high school there. I speak two dialects, Arabic. I've served 13 years in the military. Can't get a job here in the states doing what I did in the military. So I'm going to go work in the oil oil fields.
+And I just want people to know in general. I was a kid. I graduated from high school there. I speak two dialects, Arabic. I've served 13 years in the military. Can't get a job here in the states doing what I did in the military. So I'm going to go work in the oil- oil fields.
 
 [01:19:46] Art Bell:  
-Right,
+Right.
 
 [01:19:47] Caller 17:  
-But
+But, um-
 
 [01:19:47] Art Bell:  
 Big bucks.
 
 [01:19:49] Caller 17:  
-Well, and it's tax free to the first 70,000.
+Well, and it's tax free to the first 70K.
 
 [01:19:51] Art Bell:  
-Yeah,
+Yeah.
 
 [01:19:51] Caller 17:  
-But the safety thing that everybody's looking at, having gone to a Saudi school with the Saudis, not an American school, the way that the Saudis have believed for years is that ever since the Ottoman Turks and the Brits, everybody's been interposing on their lifestyle.
+But, um, the safety thing that everybody's looking at, having gone to a Saudi school with the Saudis, not an American school, the way that the Saudis have believed for years is that ever since the Ottoman Turks and the Brits, everybody's been interposing on their lifestyle.
 
 [01:20:11] Art Bell:  
 Yeah, and we're doing that now.

@@ -959,13 +959,28 @@ Yeah, and they introduced me.
 I see.
 
 [01:31:09] Bob Lazar:  
-But in fact, someone called. I don't remember the people involved there, but when they were talking about the movie, the making of the movie, so on and so forth, the lab technician there-I don't remember his name in the movie-but who wore the white lab coat? They called the Bob Lazar guy.
+But in fact, someone called. I don't remember the people involved there, but when they were talking about the movie, the making of the movie, so on and so forth, the lab technician there-I don't remember his name in the movie-but who wore the white lab coat, they called-
+
+[01:31:32] Art Bell:  
+Huh.
+
+[01:31:32] Bob Lazar:  
+The Bob Lazar guy.
+
+[01:31:33] Gene Huff:  
+Right.
 
 [01:31:34] Art Bell:  
-Yeah,
+Yeah.
 
-[01:31:34] Bob Lazar:  
-Dean Devlin was the writer. Ah, I don't remember the other people that were there, but I thought that was pretty funny. But as they said, they had taken the for the movie. They had taken much of the UFO lore stories and everything that had been circulating around for years, and you know, threw together the script in a short time and you know, produced it. So that wasn't, of course, it looked nothing like that, by the way. But you know, the idea was the same.
+[01:31:34] Gene Huff:  
+Dean Devlin was the writer.
+
+[01:31:36] Art Bell:  
+Ah.
+
+[01:31:36] Bob Lazar:  
+I don't remember the other people that were there, but I thought that was pretty funny. But as they said, they had taken the for the movie. They had taken much of the UFO lore stories and everything that had been circulating around for years, and you know, threw together the script in a short time and you know, produced it. So that wasn't, of course, it looked nothing like that, by the way. But you know, the idea was the same.
 
 [01:32:04] Art Bell:  
 Same right, same idea. All right, well, we're at an interesting juncture here, and the real fun is about to begin. Were you told that you were going to be working on one specific area of back engineering, or were you going only, really only power and propulsion system, and everything else was essentially off limits? Meaning you couldn't even touch it?

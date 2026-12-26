@@ -968,13 +968,25 @@ All right.
 I had a disturbing lucid dream where I was helping my brother, 15 miles south southeast of Las Vegas, to remove or to remodel a former RV dealership building. And in the latter evening, the sky turned a brilliant lavender pink. Shortly thereafter, an unusual dust storm was kicking up several miles north of Pahrump, that causing the unusual color in the sky. About an hour later, there appeared about 45. Get this, Art. 45 tornado-like deals all in a row that looked like they went all the way up into the top of the atmosphere, kind of like a hybrid tornado, due to the collapsing of the atmosphere. They anyway, they came, they maimed, and Las Vegas was destroyed. And I want to ask Pat and Jim, do you think there's any substance at all to my dream? And then I'll listen off the air, and I appreciate you taking my call.
 
 [01:49:02] Art Bell:  
-All right, Tony. Thank you. Las Vegas always is destroyed in motion pictures. It's always a first. Go on. It's a lot of wishful thinking, I think. Anyway, what do you two think?
+All right, Tony. Thank you. Las Vegas always is destroyed in motion pictures. It's always a first to go. I'm, I'm sick of it.
+
+[01:49:08] Jim Fregia:  
+It's a lot of wishful thinking, I think.
+
+[01:49:10] Art Bell:  
+Anyway, what do you two think?
 
 [01:49:13] Pat Fregia:  
-First of all, we have to see if this had anything to do with his brother and his brother's business being destroyed, or going under, or having a lot of turbulence around the personalities that deal with the business. That's the practical level. The secondary level, because he's not involved in the business, he was just viewing this situation. Yeah, I think there's a possibility he might be given a message, and if it is a message, maybe the number 43, I believe it was 42 or 43.
+First of all, we'd have to see if this had anything to do with his brother and his brother's business being destroyed, or going under, or having a lot of turbulence around the personalities that deal with the business. That's the practical level. On the secondary level, because he's not involved in the business, he was just viewing this situation. Yeah, I think there's a possibility he might be given a message, and if it is a message, maybe the number 43, I believe it was?
 
-[01:49:46] Art Bell:  
-Yes,
+[01:49:45] Art Bell:  
+Mm-hmm.
+
+[01:49:45] Pat Fregia:  
+42 or 43.
+
+[01:49:46] Jim Fregia:  
+Yes.
 
 [01:49:46] Pat Fregia:  
 The 43 would be significant because see, numbers are symbols. So when you get a number in a dream, you have to look at them, and that's a seven. You break it down like that. If it is significant to him for some prophetic reason, the pink sky, the turbulence, the whole scenario is one of total disruption. Then what is the message for him personally? He has to look. What is the message for him personally?
@@ -1160,43 +1172,73 @@ The fact that you're meeting him in an underground temple is probably an indicat
 Yes, onward,
 
 [02:14:03] Pat Fregia:  
-Onward, Christian soldiers. Well, that makes sense. And he knew that he was saying that this is time for us to become spiritually armed, so to speak.
+Onward, Christian soldiers. And-
+
+[02:14:06] Caller 5:  
+Well, that makes sense.
+
+[02:14:07] Pat Fregia:  
+And he knew that he was saying that this is time for us to become spiritually armed, so to speak.
 
 [02:14:14] Caller 5:  
 Yeah, I had a teacher.
 
 [02:14:15] Pat Fregia:  
-Yeah,
+As we prepare.
 
 [02:14:16] Caller 5:  
-I had a teacher in when I lived in New York named Hilda Charlton, who was with Sai Baba during the '60s for many years, and she her main teaching was about preparing for the changes.
+Yeah, I had a teacher in- when I lived in New York named Hilda Charlton, who was with Sai Baba during the '60s for many years, and she her main teaching was about preparing for the changes.
 
 [02:14:30] Pat Fregia:  
 Right.
 
 [02:14:30] Caller 5:  
-And she would have us stand in a tube of light in our meditations in her classes, visualizing the tube going up all the way up to space brothers, heavenly brothers, and
+And she would have us stand in a tube of light in our meditations in her classes, visualizing the tube going up all the way up to space brothers, heavenly brothers-
+
+[02:14:43] Jim Fregia:  
+Yes.
+
+[02:14:44] Caller 5:  
+And, um-
 
 [02:14:45] Pat Fregia:  
-Teachers
+Teachers and guides.
 
 [02:14:45] Caller 5:  
-And guides. Yeah, teachers and guides, and also to, in a sense, strengthen us so that we can you know upgrade our energy level. And I found that my dreams lately have been a just a sea of unconscious imagery, especially about second chakra issues, you know, sexual issues that are coming up now, and that's why you're receiving the shame as you're dealing with this brother.
+Yeah, teachers and guides, and also to, in a sense, strengthen us so that we can you know upgrade our energy level. And I found that my dreams lately have been a just a sea of unconscious imagery, especially about second chakra issues, you know, sexual issues that are coming up now.
+
+[02:15:05] Pat Fregia:  
+And that's why you're receiving the shame as you're dealing with this brother.
 
 [02:15:09] Art Bell:  
-All right. Do you said that men tend to have more sexually oriented dreams than women?
+All right. Do- you said that men tend to have more sexually oriented dreams than women?
 
 [02:15:16] Pat Fregia:  
 Did I say that?
 
 [02:15:17] Art Bell:  
-Did I thought somebody said that?
+Did- I thought somebody said that.
 
 [02:15:20] Jim Fregia:  
-I don't know that's necessarily true. Huh. Women have sex dreams also. Huh. And I don't know if anybody has ever compiling the statistics to see who has the most.
+I don't know that that's necessarily true.
+
+[02:15:23] Art Bell:  
+Uh-huh.
+
+[02:15:23] Jim Fregia:  
+Women have sex dreams also.
+
+[02:15:25] Art Bell:  
+Uh-huh.
+
+[02:15:26] Jim Fregia:  
+And I don't know if anybody's ever compiled any statistics to see who has the most.
+
+[02:15:30] Art Bell:  
+Well-
 
 [02:15:30] Pat Fregia:  
-Well, I think they differ, Art. Women tend to have more romantic type of dreams, where men tend to have more physically descriptive type of dreams. Can we put it that way?
+I think they differ, Art. Women tend to have more romantic type of dreams, where men tend to have more physically descriptive type of dreams. Can we put it that way?
 
 [02:15:41] Art Bell:  
 Yes, we may. In fact, if we look at the popular marketplaces of the media, movies, books. Most frequently, women are sold romantic novels, and men go for the penthouse. That's exactly right. By the way, I'm going to have Bob Guccione on my show on Tuesday. Now that you mention it, Wildcard Line, you're on the air with the Dream Team. Hello.

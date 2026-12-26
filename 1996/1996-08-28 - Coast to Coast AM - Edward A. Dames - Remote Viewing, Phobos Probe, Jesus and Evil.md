@@ -194,16 +194,16 @@ Oh, he was.
 Yes, Courtney was trained by me.
 
 [00:15:51] Art Bell:  
-He has a lot to say about what lies below the surface of Mars, and a lot of it seems to agree with what you are suggesting right now. And sure enough, if there could be a meteorite that shows us there was billions of years ago rudimentary life on Mars, a shocking revelation, then it is reasonable to conclude that more advanced forms of life could easily have followed. And you are suggesting they did. You don't say there is Martians down there now, but there are at the very least, I guess, what's left of that the technology was developed.
+He has a lot to say about what lies below the surface of Mars, and a lot of it seems to agree with what you are suggesting right now. And sure enough, if there could be a meteorite that shows us there was billions of years ago rudimentary life on Mars, a shocking revelation, then it is reasonable to conclude that more advanced forms of life could easily have followed. And you are suggesting they did. You don't say there is Martians down there now, but there are at the very least, I guess, what's left of that- the technology that was developed?
 
 [00:16:31] Edward A. Dames:  
 Art, there is something that appears to be living below the surface. My company has yet to finger that. We're going to have to devote another project to it. Right now, we're interested in hardware.
 
 [00:16:46] Art Bell:  
-All right,
+All right, uh-
 
 [00:16:47] Edward A. Dames:  
-We're technological types of guys.
+We're- we're technological types of guys.
 
 [00:16:49] Art Bell:  
 Major, hold tight. We'll be right back. This is CBC. Back now to Major Ed Dames. A major. What do we know about this intelligence? I'm not going to say biological or machine. Do we know whether it is friendly or not so friendly?
