@@ -2588,7 +2588,7 @@ Well, they're not like in Nevada. The Nevada ones, you know, your 98 mile an hou
 Yes.
 
 [02:48:48] Richard C. Hoagland:  
-The atmosphere on Mars is one hundredth of the density of the air that you and I are breathing.
+The atmosphere on Mars is one-hundredth of the density of the air that you and I are breathing.
 
 [02:48:54] Art Bell:  
 Yeah, but they seem to get enough dust in the air to show up very handily even on home telescopes. So

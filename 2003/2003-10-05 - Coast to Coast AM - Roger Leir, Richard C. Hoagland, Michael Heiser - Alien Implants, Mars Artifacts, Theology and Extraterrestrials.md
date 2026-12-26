@@ -647,7 +647,7 @@ And there's one little line that says phase angle, which is the angle between th
 So the sun then that would put sun then just below
 
 [00:51:20] Richard C. Hoagland:  
-Below the horizon, three tenths of a degree below the horizon.
+Below the horizon, three-tenths of a degree below the horizon.
 
 [00:51:24] Art Bell:  
 All right, so then what in the hell is the story with this picture? I mean, obviously the entire eastern side of the face is lit up like it's made out of damned aluminum foil. I mean, it's impossible, or not? I guess. Has anybody toyed with this photograph in any way or so? In what way?

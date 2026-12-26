@@ -725,7 +725,7 @@ And if anybody who's bought gas within the last month knows exactly.
 Can you, Sir Charles? Can you give me any technical details regarding how you would accomplish that? The collection aspect, certainly, I understand. Wow, you can get giant collection of energy in space. You can send it by microwave, I believe, and that's where I start to want some technical details about how you get giant amounts of power down through the atmosphere to a receiving station.
 
 [01:02:20] Charles Shults III:  
-Well, that actually is not as difficult as many have led us to believe. And over the last couple of years, in fact, investigations have led to the conclusion that it may be more feasible technically right now to use infrared laser light rather than microwave transmission. Now, either one could be used, and microwave is a wonderful venue because it's low tech and it's easy to do. But we may end up using infrared lasers instead. And as long as our collectors are aligned in such a way that it cannot blaze until it's aimed at the collector, then you've got an absolutely safe system. And the moving of the focus of your beam does not become an issue at that point. So if you make it so that your receiver on the ground is one half of the circuit, then you can't just aim the other half somewhere because it won't work. Half the hardware is gone.
+Well, that actually is not as difficult as many have led us to believe. And over the last couple of years, in fact, investigations have led to the conclusion that it may be more feasible technically right now to use infrared laser light rather than microwave transmission. Now, either one could be used, and microwave is a wonderful venue because it's low tech and it's easy to do. But we may end up using infrared lasers instead. And as long as our collectors are aligned in such a way that it cannot blaze until it's aimed at the collector, then you've got an absolutely safe system. And the moving of the focus of your beam does not become an issue at that point. So if you make it so that your receiver on the ground is one-half of the circuit, then you can't just aim the other half somewhere because it won't work. Half the hardware is gone.
 
 [01:03:10] Art Bell:  
 Right.
@@ -2031,7 +2031,7 @@ Hey, Jim.
 Hi, Sir Charles. Quick question for you. The infrared laser that you're talking about transferring energy to a receiving station. How would that affect our atmosphere? That much energy heading into our air, how would that affect?
 
 [02:48:24] Charles Shults III:  
-That's an excellent question. The answer is, we would select a frequency of light that passes easily through our atmosphere to minimize the interaction. So that overall, let me give you an example. Did you know that the light reflected from the full moon, which is sunlight, raises the temperature of the atmosphere about one hundredth of one degree centigrade?
+That's an excellent question. The answer is, we would select a frequency of light that passes easily through our atmosphere to minimize the interaction. So that overall, let me give you an example. Did you know that the light reflected from the full moon, which is sunlight, raises the temperature of the atmosphere about one-hundredth of one degree centigrade?
 
 [02:48:45] Art Bell:  
 No, I didn't know that.

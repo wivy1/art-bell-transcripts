@@ -215,7 +215,7 @@ I believe so.
 All right. What happened to you, Rod?
 
 [00:26:50] Caller 2 (Rod):  
-Well, this particular time, I was 19. I'm a long-time abductee. I was water skiing. I lived up in Oregon, and I was water skiing. Had a real bad accident. Hit the water. Got water into my sinuses. Blowing my nose real heavily. All of a sudden, this little silicone thing comes out of my sinuses. Flawless. Perfectly cut. About the size of a pencil in diameter. Probably about three quarters of an inch long.
+Well, this particular time, I was 19. I'm a long-time abductee. I was water skiing. I lived up in Oregon, and I was water skiing. Had a real bad accident. Hit the water. Got water into my sinuses. Blowing my nose real heavily. All of a sudden, this little silicone thing comes out of my sinuses. Flawless. Perfectly cut. About the size of a pencil in diameter. Probably about three-quarters of an inch long.
 
 [00:27:30] Art Bell:  
 And you noticed this along with everything else that well came out.

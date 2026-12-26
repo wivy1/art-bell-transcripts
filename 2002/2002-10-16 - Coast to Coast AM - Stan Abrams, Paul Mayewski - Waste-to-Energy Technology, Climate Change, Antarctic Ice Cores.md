@@ -341,7 +341,7 @@ We have a process that has been around now for probably 20 years. That they sepa
 Wow!
 
 [00:28:30] Stan Abrams:  
-And the rest, and the best part of that is, there's about 30% of it is recyclable, and then another 15% or 20% is inert. It's dirt, concrete, things that won't hurt anybody that can go into a landfill. And, Art, I don't know if you know this or not, but in the last 20 years, we've lost almost two thirds of our landfills in this country.
+And the rest, and the best part of that is, there's about 30% of it is recyclable, and then another 15% or 20% is inert. It's dirt, concrete, things that won't hurt anybody that can go into a landfill. And, Art, I don't know if you know this or not, but in the last 20 years, we've lost almost two-thirds of our landfills in this country.
 
 [00:28:52] Art Bell:  
 Yeah, I know we've got a problem there. I and you're telling me over half of the garbage they pick up from my house could be combusted and turned into electricity.

@@ -887,7 +887,7 @@ And if you want, you can also use it for past lives, and this will help you not 
 Why do mirrors have all these properties? Do you know?
 
 [01:15:48] Evelyn Paglini:  
-Because what it does is it is able to fix the mind and the mind, the untapped ability of the mind is unfathomable. We only use one tenth of 1% of our brain capacity. The greatest frontier is the mind. It's not space. Yes, and once we have tapped the abilities that we have within our mind, it is awesome.
+Because what it does is it is able to fix the mind and the mind, the untapped ability of the mind is unfathomable. We only use one-tenth of 1% of our brain capacity. The greatest frontier is the mind. It's not space. Yes, and once we have tapped the abilities that we have within our mind, it is awesome.
 
 [01:16:17] Art Bell:  
 And so, on a personal level, somehow or another, the mirror unlocks a part of the mind that we're now not using consciously, or what?

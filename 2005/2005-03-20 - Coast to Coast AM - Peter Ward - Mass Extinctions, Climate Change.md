@@ -773,7 +773,7 @@ Yeah, but there was something that was making carbon dioxide just in almost the 
 Remember to stay close to that phone for me. The biggest volcanic event. So, which one do you know offhand?
 
 [00:54:54] Peter Ward:  
-Yeah, about one quarter of Siberia is covered with lava, and it came out of a number of very large fissures a quarter billion years ago. And the extrusion of all that lava created an enormous amount of carbon dioxide in the atmosphere. The planet warmed probably 10 degrees centigrade, or about 15, 16 degrees Fahrenheit. And with all that warming, there was a at the same time a drop in oxygen. So we got hotter and we had less oxygen. The two combined to create.
+Yeah, about one-quarter of Siberia is covered with lava, and it came out of a number of very large fissures a quarter billion years ago. And the extrusion of all that lava created an enormous amount of carbon dioxide in the atmosphere. The planet warmed probably 10 degrees centigrade, or about 15, 16 degrees Fahrenheit. And with all that warming, there was a at the same time a drop in oxygen. So we got hotter and we had less oxygen. The two combined to create.
 
 [00:55:22] Art Bell:  
 Out of curiosity, do scientists know? Do you know how much oxygen left the atmosphere?

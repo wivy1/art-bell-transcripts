@@ -849,7 +849,7 @@ Candles, kerosene lights. I hauled our water by hand.
 I see. And when did that change?
 
 [00:53:37] Richard Perez:  
-Oh, about six or seven years into the process, I decided that hey, it was time to join the 20th century because 1880s life is just too damn tough. Mm-hmm. It's hauling water gets very, very old. But even though I'm 6 miles from the end of the nearest you know 120-volt light socket, I have a high voltage line running three quarters of a mile from my house.
+Oh, about six or seven years into the process, I decided that hey, it was time to join the 20th century because 1880s life is just too damn tough. Mm-hmm. It's hauling water gets very, very old. But even though I'm 6 miles from the end of the nearest you know 120-volt light socket, I have a high voltage line running three-quarters of a mile from my house.
 
 [00:54:02] Art Bell:  
 All right. Oh, really?

@@ -842,7 +842,7 @@ Well, we can get nailed again any time, Mark. We are wrapped up in our own littl
 Oh, I know.
 
 [01:22:21] John Cogan:  
-75,000 miles away, one third of the way to the moon.
+75,000 miles away, one-third of the way to the moon.
 
 [01:22:24] Art Bell:  
 Yeah, actually, they didn't even know about it until I think it was one or two days afterward.
@@ -1627,7 +1627,7 @@ Okay. And oh yeah, it would be there for sure. As far as I know now, that crater
 Well again an impactor of again the size you're talking, some 6 miles traveling at you know thousands of miles would make it would create again create a crater like over well again if it was like Chicxulub, you're looking at like some 180-kilometer crater.
 
 [02:16:59] John Cogan:  
-Well, and again, divide that by you know six tenths of that, and you've got miles, and so you're talking about 100 miles crater. And the crater that is on the bathymetric maps out there in the Atlantic is almost that. It is 24,000 feet deep. It's
+Well, and again, divide that by you know six-tenths of that, and you've got miles, and so you're talking about 100 miles crater. And the crater that is on the bathymetric maps out there in the Atlantic is almost that. It is 24,000 feet deep. It's
 
 [02:17:18] Caller 12:  
 Well, not according to the seafloor topography maps that I have from National Geographic.
@@ -1936,7 +1936,7 @@ One thing that you never took into account was the fact that a windshield doesn'
 Yeah, it would. I think what the gentleman's saying is that boy, it'd have to be a tremendous force to chip off a piece of the Earth or something like that.
 
 [02:40:06] Art Bell:  
-Yes, that's not exactly what you're suggesting occurred. You're suggesting, yeah, this thing crashed into the sea, which is quite likely. Anybody would have to admit, as you point out, two thirds of the Earth is water, so it's going to more likely hit water than it is land. Two out of three, right?
+Yes, that's not exactly what you're suggesting occurred. You're suggesting, yeah, this thing crashed into the sea, which is quite likely. Anybody would have to admit, as you point out, two-thirds of the Earth is water, so it's going to more likely hit water than it is land. Two out of three, right?
 
 [02:40:22] John Cogan:  
 Right.

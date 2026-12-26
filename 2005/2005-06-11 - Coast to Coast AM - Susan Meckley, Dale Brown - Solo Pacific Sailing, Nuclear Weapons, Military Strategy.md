@@ -236,7 +236,7 @@ The radio conditions are much quieter than high desert in Nevada.
 Oh, I can imagine that. I just finished listening to all the static we're putting up with yet again tonight. All the Midwest thunderstorms are raging away. Believe me, Susan. Did you have any serious, real serious moments on the voyage to Hawaii?
 
 [00:12:28] Susan Meckley:  
-Yes, I did. Because somewhere out there, I forget exactly where. I think about three quarters of the way across. I did an accidental jibe with the boat, and the boom swung across with such force that it actually ripped components right off of the boat, and I had no choice. Even though it's bouncing around, I had to climb up there and repair things and make jury rig so that I could continue going. That did get to me.
+Yes, I did. Because somewhere out there, I forget exactly where. I think about three-quarters of the way across. I did an accidental jibe with the boat, and the boom swung across with such force that it actually ripped components right off of the boat, and I had no choice. Even though it's bouncing around, I had to climb up there and repair things and make jury rig so that I could continue going. That did get to me.
 
 [00:12:58] Art Bell:  
 I can well imagine, sure. But you're not deterred. You're going to keep going.

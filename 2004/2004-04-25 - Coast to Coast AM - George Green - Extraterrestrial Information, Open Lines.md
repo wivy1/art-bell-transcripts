@@ -539,7 +539,7 @@ Yes, indeed, we are. I sent George Noory a set of three audio tapes. If you can 
 But why would I want to talk to the Antichrist?
 
 [00:39:21] Caller 8 (Carl):  
-Because I am going to save at least one third of the life on this planet.
+Because I am going to save at least one-third of the life on this planet.
 
 [00:39:27] Art Bell:  
 That doesn't sound like an Antichristy sort of thing.

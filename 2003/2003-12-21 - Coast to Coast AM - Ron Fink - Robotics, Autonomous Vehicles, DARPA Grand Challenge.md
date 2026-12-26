@@ -1074,7 +1074,7 @@ Well, DARPA has been funding research into autonomous vehicles since about 1990.
 Figures.
 
 [00:51:39] Ron Fink:  
-They've been mandated by Congress to have one third of all ground supply line vehicles, be autonomous by the year 2015. And so, they started letting out projects and research grants and so forth. And almost $2 billion into it, they don't have results yet. And so Congress authorized them to issue.
+They've been mandated by Congress to have one-third of all ground supply line vehicles, be autonomous by the year 2015. And so, they started letting out projects and research grants and so forth. And almost $2 billion into it, they don't have results yet. And so Congress authorized them to issue.
 
 [00:52:10] Art Bell:  
 What exactly is it they want again, please?

@@ -1679,7 +1679,7 @@ Well, now wait a minute. I now see that's kind of a you took off right at the ve
 No, it's a little bit more complex than that. Is it? There is. In other words, the event that's coming is basically if we here how we say do what's necessary in ourselves to prepare for the coming. Yes. Then the outworking will actually be beneficial. I think Mark alluded to that.
 
 [01:59:04] Art Bell:  
-He did. Yes, but that's at the other side of nevertheless two thirds of the population going.
+He did. Yes, but that's at the other side of nevertheless two-thirds of the population going.
 
 [01:59:11] Caller 6 (Michael):  
 Well, we put it mildly. That's our problem. You see. We, for instance, you asked before about the Bible. I mean, in the year 1600 BC, approximately 3,600 years ago, the strongest country on earth at that time was Egypt, greatest army, and it was completely destroyed by the last visit of this planet. We call it the Ten Plagues. You know, we read it all the time, but we never really recognize that there was something manifest at that time. And yet, you see what happened. And what I meant is, the people were slaves. Then millions of people weren't slaves. They're out in the desert, and at that point, they had an opportunity to do something. Which, and this is a whole story. They didn't do, and they didn't prepare themselves. And now here comes this planet again.
@@ -1799,7 +1799,7 @@ The majority of the elder population? Well, I mean that might be cruel advice to
 Well, from my standpoint, you know, I happen to you know have a belief in reincarnation. I don't think it's cruel. I mean, why would anyone you know in the latter part of their life want to pull up their roots and try to start anew? I mean, it has to be very difficult.
 
 [02:06:37] Art Bell:  
-Well, even with reincarnation, if two thirds of us are suddenly gone, it's going to be like a long waiting line at the reincarnation counter.
+Well, even with reincarnation, if two-thirds of us are suddenly gone, it's going to be like a long waiting line at the reincarnation counter.
 
 [02:06:47] Mark Hazlewood:  
 Well, I don't know anything about that. I mean, there may be other planets, other existences, other types of you know entities to reincarnate, and I don't know. I mean, this is all speculation.
@@ -1823,7 +1823,7 @@ Right. Right.
 And he, you know, he mentioned a couple of possibilities. The best one I thought was if the Earth passed through a cloud of really heavily charged, electrically charged gas, if the charge was high enough, the iron core of the Earth might flip, you know, abruptly. And I thought that was, you know, it just kind of a light bulb went off my head. It's like, wow, yeah, that kind of would work, wouldn't it? You know, but this, if it's a big, huge, heavy with a lot of gravity, I suppose it'd do the same thing. And I was reading in there where he talked about all these caves in different places in the world that are just filled with thousands on thousands of skeletons of animals that were just like crushed and packed in there as if they'd got caught in this giant wave and just crushed down into the earth, you know, all at once. And there's like places in Siberia and there's places in Alaska that are like that. And
 
 [02:08:35] Art Bell:  
-Just think, two thirds of us then would be future petroleum reserves.
+Just think, two-thirds of us then would be future petroleum reserves.
 
 [02:08:42] Caller 8 (Mark):  
 Yeah, I suppose so.

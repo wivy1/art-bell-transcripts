@@ -638,7 +638,7 @@ It's like
 Even though we do have a string of them, pretty much from the east to the west coast of Canada, you're a very spread out country. You're like we are.
 
 [00:34:37] Caller 8 (Max):  
-Yeah, it's like the other thing is like when you guys lost KOMO, that really cut out like three quarters of BC, is which where I am as well.
+Yeah, it's like the other thing is like when you guys lost KOMO, that really cut out like three-quarters of BC, is which where I am as well.
 
 [00:34:44] Art Bell:  
 Yes.

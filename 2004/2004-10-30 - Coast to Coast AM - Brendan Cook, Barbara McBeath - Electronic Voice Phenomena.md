@@ -1462,7 +1462,7 @@ Yeah, five. All right. When you go into a big place like a prison, for example, 
 Yeah, we have walkie talkies to keep in touch with each other, keep in contact with one another.
 
 [01:34:59] Brendan Cook:  
-Uh huh. I mean, in a place that's this massive and this huge, you have to do that. I mean, you can't have all five people sitting in maximum security when you've got you know a good three fourths of the prison that's still empty that nobody's covering.
+Uh huh. I mean, in a place that's this massive and this huge, you have to do that. I mean, you can't have all five people sitting in maximum security when you've got you know a good three-fourths of the prison that's still empty that nobody's covering.
 
 [01:35:13] Art Bell:  
 Uh huh.

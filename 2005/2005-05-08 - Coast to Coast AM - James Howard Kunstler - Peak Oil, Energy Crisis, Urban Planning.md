@@ -792,7 +792,7 @@ The Iraq War was an attempt to set up a police station, an American police stati
 And we're desperate to stabilize it because?
 
 [01:14:20] James Howard Kunstler:  
-Well, because the Middle East is where two thirds of the remaining oil in the world is.
+Well, because the Middle East is where two-thirds of the remaining oil in the world is.
 
 [01:14:26] Art Bell:  
 Bingo! I believe every American president of recent vintage, historically, has said we would, if necessary, go to war, meaning even nuclear conflict, to protect the access to and from the Persian Gulf. Right.

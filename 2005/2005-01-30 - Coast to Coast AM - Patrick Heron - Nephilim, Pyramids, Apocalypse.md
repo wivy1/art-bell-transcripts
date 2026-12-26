@@ -677,7 +677,7 @@ It's just that the stories have been distorted somewhere as they've come down th
 And where is that in Ireland?
 
 [01:03:21] Patrick Heron:  
-It's just about 30 miles from Dublin. It's just three quarters of an hour away from where I live here. And not just Newgrange, there's hundreds of other dolmens, souterrains, cairns, huge stones on top of one another, other stone configurations all over this country. And invariably, in them, they'll find ashes and bones of humans because invariably these guys were involved in them sacrifices, blood sacrifices to druids and stuff like that, and we'll come to that in due course. Because that's all part of what's going on with these Nephilim, the fallen angels.
+It's just about 30 miles from Dublin. It's just three-quarters of an hour away from where I live here. And not just Newgrange, there's hundreds of other dolmens, souterrains, cairns, huge stones on top of one another, other stone configurations all over this country. And invariably, in them, they'll find ashes and bones of humans because invariably these guys were involved in them sacrifices, blood sacrifices to druids and stuff like that, and we'll come to that in due course. Because that's all part of what's going on with these Nephilim, the fallen angels.
 
 [01:03:56] Art Bell:  
 Well, then, what have we got in Egypt when you walk among the burial ground? Is it those who were pressed into service in conjunction with Nephilim, or was -

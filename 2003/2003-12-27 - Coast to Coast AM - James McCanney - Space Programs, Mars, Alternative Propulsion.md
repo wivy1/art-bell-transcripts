@@ -1718,7 +1718,7 @@ Hi, Vinny.
 Yeah, I'm. I'm thrilled to talk. Now, a couple of my friends are real UFO guys. I'm not, but their big gripe is that we're sort of like being kept down on the reservation, as it were, vis-a-vis the moon. And my question is, if we really were interested in the moon, why didn't we ever put a satellite in orbit around it, a permanently or more or less permanent one?
 
 [02:15:19] Art Bell:  
-Well, that's kind of an interesting question, actually. Would is there sufficient gravity on the moon, being one sixth of ours, to support a satellite? I would suppose there would be at some particular distance from the moon. Surely you could orbit the moon, couldn't you?
+Well, that's kind of an interesting question, actually. Would is there sufficient gravity on the moon, being one-sixth of ours, to support a satellite? I would suppose there would be at some particular distance from the moon. Surely you could orbit the moon, couldn't you?
 
 [02:15:39] James McCanney:  
 Oh, absolutely, and it actually would be easier than orbiting Earth because it does not have the atmospheric drag problem we have here.

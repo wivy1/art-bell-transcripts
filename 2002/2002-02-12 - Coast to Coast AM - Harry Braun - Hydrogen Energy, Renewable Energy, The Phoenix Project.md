@@ -877,7 +877,7 @@ That's right.
 Economically, this is going to drive them right over the cliff.
 
 [01:03:01] Harry Braun:  
-Well, and it's just not a viable option, of course. But if you talk about something as simple and elegant as a state-of-the-art wind machine, that have the most successful renewable energy technologies are wind machines. They've been around actually for centuries, but the ones in service today produce power competitively with anything else, with coal plants, nuclear plants. And the thing about a wind machine is that the reason they don't make much of a contribution to our energy needs is because the wind is intermittent, which simply means it doesn't blow all the time. Even at a very good site, it may only blow one third of the time, and the rest of the time, well, it may be blowing in the middle of the night when you don't need the power, and so that lack of dispatchability is why utilities don't have wind units, for example, making most of our power. But if you make hydrogen with that wind machine, then the intermittency issue goes away. So if the wind's blowing in the middle of the night, it doesn't matter. You're making hydrogen with it, and you can make enough hydrogen to run the entire United States. All of our energy needs in this country, we consume 95 quads. That's a quadrillion BTUs.
+Well, and it's just not a viable option, of course. But if you talk about something as simple and elegant as a state-of-the-art wind machine, that have the most successful renewable energy technologies are wind machines. They've been around actually for centuries, but the ones in service today produce power competitively with anything else, with coal plants, nuclear plants. And the thing about a wind machine is that the reason they don't make much of a contribution to our energy needs is because the wind is intermittent, which simply means it doesn't blow all the time. Even at a very good site, it may only blow one-third of the time, and the rest of the time, well, it may be blowing in the middle of the night when you don't need the power, and so that lack of dispatchability is why utilities don't have wind units, for example, making most of our power. But if you make hydrogen with that wind machine, then the intermittency issue goes away. So if the wind's blowing in the middle of the night, it doesn't matter. You're making hydrogen with it, and you can make enough hydrogen to run the entire United States. All of our energy needs in this country, we consume 95 quads. That's a quadrillion BTUs.
 
 [01:04:15] Art Bell:  
 My God.
@@ -1277,7 +1277,7 @@ Well, relatively speaking, Art. Let's talk about the Hindenburg for one second h
 Oh, okie dokey.
 
 [01:20:51] Harry Braun:  
-The Hindenburg. Most people don't realize that two thirds of the passengers and crew lived. They didn't die, and of the 35 people who actually died in the Hindenburg accident, 33 of them died because they jumped out of the Hindenburg when it was more than 100 feet in the air, and they died from the fall.
+The Hindenburg. Most people don't realize that two-thirds of the passengers and crew lived. They didn't die, and of the 35 people who actually died in the Hindenburg accident, 33 of them died because they jumped out of the Hindenburg when it was more than 100 feet in the air, and they died from the fall.
 
 [01:21:12] Art Bell:  
 Really?

@@ -26,7 +26,7 @@ And it knocked out communications. It knocked out some of the power supply. It f
 Well, there has been- I- and I had to use the word curse, but it's been like a curse regarding everybody's attempt to get to Mars.
 
 [00:08:39] Richard C. Hoagland:  
-About two thirds of all the crafts sent from Earth to Mars since the beginning of the space age have not made it, and that is an astonishing statistical anomaly compared to every other.
+About two-thirds of all the crafts sent from Earth to Mars since the beginning of the space age have not made it, and that is an astonishing statistical anomaly compared to every other.
 
 [00:08:53] Art Bell:  
 Well, out of curiosity, Richard, even though I know the Moon is closer and not as complex a mission, obviously, is going to Mars. How many of our moon probes fail, percentage-wise, or launches, or low Earth orbit endeavors? You know, how does this compare to other areas?
@@ -104,7 +104,7 @@ Appearances can be deceiving. That's why you have science. That's why you have n
 Fine.
 
 [00:11:01] Richard C. Hoagland:  
-Anyway, back to the central nugget here: two thirds of all Mars-bound craft have disappeared in a variety of weird ways. Now there are only two possible explanations, given the getting to Mars is really no more difficult than getting to any other place in the solar system. In fact, it's less difficult than going to the outer solar system: Jupiter, Saturn, Uranus, Neptune.
+Anyway, back to the central nugget here: two-thirds of all Mars-bound craft have disappeared in a variety of weird ways. Now there are only two possible explanations, given the getting to Mars is really no more difficult than getting to any other place in the solar system. In fact, it's less difficult than going to the outer solar system: Jupiter, Saturn, Uranus, Neptune.
 
 [00:11:25] Art Bell:  
 Okay, then why are we having such

@@ -1403,7 +1403,7 @@ And he would. I said, could you at least, if Congress will not fund this themsel
 Yes,
 
 [01:09:47] David B. Sereda:  
-Nearly one third of all revenue in the world is in oil. I mean, is in energy, and another third are devices that are co-dependent on energy.
+Nearly one-third of all revenue in the world is in oil. I mean, is in energy, and another third are devices that are co-dependent on energy.
 
 [01:09:56] Art Bell:  
 Sure.

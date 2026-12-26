@@ -1147,7 +1147,7 @@ So we have started a investment club using psychic abilities. And we're looking 
 Well, I was going to ask, has it been going on long enough to establish any sort of even small track record yet?
 
 [01:53:50] Russell Targ:  
-What we find is that in applied remote viewing, we're right about two thirds of the time, whether we're forecasting the market or looking for missing heiress.
+What we find is that in applied remote viewing, we're right about two-thirds of the time, whether we're forecasting the market or looking for missing heiress.
 
 [01:54:01] Art Bell:  
 All right. Well, my question-

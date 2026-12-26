@@ -1561,7 +1561,7 @@ They are concerned about their own budgets, and I'm a threat to their credibilit
 Boy, they missed big on Parkfield.
 
 [02:00:58] Jim Berkland:  
-And you know when it actually occurred last September 26 was the day of the full moon. I thought that was most ironic, but it was about six years late. And they lost one third of their geologists and almost lost their West Coast headquarters, which would have been a really crime. I really think the USGS is the finest scientific body in the world.
+And you know when it actually occurred last September 26 was the day of the full moon. I thought that was most ironic, but it was about six years late. And they lost one-third of their geologists and almost lost their West Coast headquarters, which would have been a really crime. I really think the USGS is the finest scientific body in the world.
 
 [02:01:21] Art Bell:  
 Why don't they think your body's so great?

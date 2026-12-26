@@ -2643,7 +2643,7 @@ Well, I did ask about that, and she did say she'd have a gun. And it seems like 
 I'd have at least what I already own.
 
 [02:22:19] Art Bell:  
-I see. There you are. So it seems like one one truth that's coming out of tonight seems to be, even despite the nice attitude of that one girl, that if nine tenths of the people were to die in a tragedy of that sort, the tenth left would mostly kill each other. Now, what does that say about us?
+I see. There you are. So it seems like one one truth that's coming out of tonight seems to be, even despite the nice attitude of that one girl, that if nine-tenths of the people were to die in a tragedy of that sort, the tenth left would mostly kill each other. Now, what does that say about us?
 
 [02:22:42] Caller 34 (Ray):  
 Oh, it kind of brings to mind that scene from Terminator Two where the kids are playing with guns, and they're pow pow pow, and the young star, the young John Connor, says, "We're not going to make it, are we?"

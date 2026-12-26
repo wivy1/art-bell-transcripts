@@ -1348,7 +1348,7 @@ Right.
 Okay. So -
 
 [01:57:23] Peter Novak:  
-And so, if one half of your mind is rejecting the other half of your mind while you're alive, then when you die, it does not surprise me if those two halves of the mind completely divide apart from each other. If, on the other hand, over the course of your life,
+And so, if one-half of your mind is rejecting the other half of your mind while you're alive, then when you die, it does not surprise me if those two halves of the mind completely divide apart from each other. If, on the other hand, over the course of your life,
 
 [01:57:39] Art Bell:  
 Oh.

@@ -916,7 +916,7 @@ That's an excellent question. What a good question. A complete answer would take
 Sure.
 
 [01:08:41] Dean Radin:  
-We consider how many people make it into the Olympics out of the pool of possible people, and we're probably dealing with something like one thousandth of a percent of the population have the physical qualities and probably the mental qualities to be able to do Olympic level sports. So somewhere at that level, there are people who can do who have mental capabilities that are way beyond other people. And in fact, if you look in history at people who are able to repeatedly do what we call macroscopic movements, moving things that you know you can see moving, you don't need statistics in order to see it.
+We consider how many people make it into the Olympics out of the pool of possible people, and we're probably dealing with something like one-thousandth of a percent of the population have the physical qualities and probably the mental qualities to be able to do Olympic level sports. So somewhere at that level, there are people who can do who have mental capabilities that are way beyond other people. And in fact, if you look in history at people who are able to repeatedly do what we call macroscopic movements, moving things that you know you can see moving, you don't need statistics in order to see it.
 
 [01:09:22] Art Bell:  
 Yes.

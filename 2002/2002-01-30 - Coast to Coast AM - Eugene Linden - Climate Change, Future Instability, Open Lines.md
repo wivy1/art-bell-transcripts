@@ -155,7 +155,7 @@ I've got to think about this really hard.
 Like a salon or something where people go to get like manicures and pedicures and all that good stuff.
 
 [00:24:39] Art Bell:  
-One third of my life, hon.
+One-third of my life, hon.
 
 [00:24:41] Caller 1 (Brandy):  
 Yeah, and see what all they pull out of your ear.
@@ -1180,7 +1180,7 @@ I've seen polling data that suggested that Texans, as a result of this, had the 
 In what way do you think?
 
 [01:34:06] Eugene Linden:  
-I think one, it is going to be people raising a ruckus with their elected officials. Second, I think it'll be at some point it may have some effect on the way people spend money, and that has the biggest effect of all because consumer spending is two thirds of the economy.
+I think one, it is going to be people raising a ruckus with their elected officials. Second, I think it'll be at some point it may have some effect on the way people spend money, and that has the biggest effect of all because consumer spending is two-thirds of the economy.
 
 [01:34:24] Art Bell:  
 That's right.

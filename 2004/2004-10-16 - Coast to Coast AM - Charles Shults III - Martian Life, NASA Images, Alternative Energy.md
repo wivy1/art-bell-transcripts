@@ -1354,7 +1354,7 @@ On the ground, at the very best, you're going to get with the sun at noon direct
 Oh my God!
 
 [02:15:53] Charles Shults III:  
-But the most important thing is, on the ground, it's dark half the time. And if you factor out your average over the course of a day where there is light, you only get about one sixth of the power that you can get from the same system in orbit.
+But the most important thing is, on the ground, it's dark half the time. And if you factor out your average over the course of a day where there is light, you only get about one-sixth of the power that you can get from the same system in orbit.
 
 [02:16:07] Art Bell:  
 Wow!

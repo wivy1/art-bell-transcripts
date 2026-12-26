@@ -770,7 +770,7 @@ I mean, basically, the total output power of this system is less than one microw
 Got it.
 
 [00:47:39] William A. Tiller:  
-One millionth of a watt.
+One-millionth of a watt.
 
 [00:47:40] Art Bell:  
 Got it.

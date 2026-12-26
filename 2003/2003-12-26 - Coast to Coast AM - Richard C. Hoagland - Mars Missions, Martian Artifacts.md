@@ -128,7 +128,7 @@ Galactic Ghoul. The Great Galactic Ghoul. And what they described to me was that
 No.
 
 [00:13:39] Richard C. Hoagland:  
-Because when two thirds of the very expensive hardware you send to one place goes poof, you gotta wonder what's going on. Now, in our last conversation, you said you were voting for aliens.
+Because when two-thirds of the very expensive hardware you send to one place goes poof, you gotta wonder what's going on. Now, in our last conversation, you said you were voting for aliens.
 
 [00:13:52] Art Bell:  
 Yeah, yeah. Given a choice between that and what else?
