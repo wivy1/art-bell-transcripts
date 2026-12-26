@@ -2153,22 +2153,40 @@ Maybe. Oh yeah.
 Maybe they're Scientologists. I mean, who knows?
 
 [02:33:35] Caller 24:  
-Who knows? But anyhow, a lot of these things are happening.
+Who knows? But anyhow-
+
+[02:33:38] Art Bell:  
+Maybe-
+
+[02:33:38] Caller 24:  
+A lot of these things are happening.
 
 [02:33:40] Art Bell:  
 Maybe they're Lutherans.
 
 [02:33:41] Caller 24:  
-Mm-hmm. Lutherans. Well, you do talk talk about the quickening.
+Mm-hmm. Lutherans. Well, you do talk about the quickening.
 
 [02:33:45] Art Bell:  
 I do.
 
 [02:33:46] Caller 24:  
-Mm-hmm. And that's what we talk about a lot too, about the quickening. Mm-hmm. The quickening of mankind. Mm-hmm. Ponderous, deep subjects. Well, have yourself a nice evening.
+Mm-hmm. And that's what we talk about a lot too, about the quickening.
+
+[02:33:51] Art Bell:  
+Mm-hmm.
+
+[02:33:52] Caller 24:  
+The quickening of mankind.
+
+[02:33:54] Art Bell:  
+Mm-hmm.
+
+[02:33:54] Caller 24:  
+Ponderous, deep subjects. Well, have yourself a nice evening.
 
 [02:34:01] Art Bell:  
-Does it?
+That's it?
 
 [02:34:02] Caller 24:  
 Well, there's nothing more to say, I guess, unless you want to talk about something else.

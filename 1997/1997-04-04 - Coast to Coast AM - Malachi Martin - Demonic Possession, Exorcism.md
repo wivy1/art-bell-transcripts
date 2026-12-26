@@ -1825,7 +1825,10 @@ All right, we'll leave it right there, and the audience can read where they want
 [02:37:26] Caller 6:  
 Hello, Mr. Bell. Father Martin.
 
-[02:37:28] Art Bell:  
+[02:37:27] Art Bell:  
+Hi.
+
+[02:37:28] Malachi Martin:  
 Hello there. What's on your mind?
 
 [02:37:30] Caller 6:  
@@ -1835,7 +1838,13 @@ For one thing, making a long story short, I've had a deep inner knowledge, much 
 Yes.
 
 [02:37:42] Caller 6:  
-That the Antichrist would rise up through the Catholic Church.
+That the Antichrist-
+
+[02:37:45] Malachi Martin:  
+Yes.
+
+[02:37:45] Caller 6:  
+Would rise up through the Catholic Church.
 
 [02:37:49] Malachi Martin:  
 Yes.
@@ -1846,14 +1855,47 @@ And the whole purpose of it is to turn over the church to Lucifer.
 [02:37:56] Malachi Martin:  
 Yes.
 
+[02:37:56] Art Bell:  
+Mm.
+
 [02:37:57] Caller 6:  
 Also, that the Antichrist may not necessarily be male.
 
+[02:38:03] Malachi Martin:  
+Uh-huh.
+
 [02:38:03] Caller 6:  
-Huh. But may be female. Uh huh. In addition, I've had a number of what you would call preternatural experiences most of my life, and I discovered when I was 16 That under certain conditions, I seem to be able to control weather. Uh huh. And I wonder. I mean, why does the church always say the things that if you know powers like this, they always come from the devil? Well, never that they come from God.
+But may be female.
+
+[02:38:04] Malachi Martin:  
+Uh-huh.
+
+[02:38:05] Caller 6:  
+In addition, I've had a number of what you would call preternatural experiences most of my life, and I discovered when I was 16 that under certain conditions, I seem to be able to control weather.
+
+[02:38:20] Art Bell:  
+Hmm.
+
+[02:38:20] Malachi Martin:  
+Uh-huh.
+
+[02:38:22] Caller 6:  
+And I wonder- well, I mean, why does the church always say the things that if, you know, powers like this, they always come from the devil?
+
+[02:38:33] Malachi Martin:  
+Well-
+
+[02:38:33] Caller 6:  
+Never that they come from God.
 
 [02:38:34] Malachi Martin:  
-Yeah. No, it's not so much that properly instructed judgment would not say that to you, sir. What they would say is that the use of it must be governed by the godly principles. You can have a gift like Edmund Casey had a gift. I know people with extraordinary gifts.
+Yeah. No, it's not so much that properly instructed judgment would not say that to you, sir. What they would say is that the use of it must be governed by the godly principles. You can have a gift like Edmund Casey had a gift.
+
+[02:38:49] Art Bell:  
+Yes.
+
+[02:38:49] Malachi Martin:  
+I know people with extraordinary gifts.
 
 [02:38:51] Art Bell:  
 Oh yes.

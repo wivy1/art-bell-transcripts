@@ -51,17 +51,17 @@ Well, I explained it on the air, Andy, and I don't want to have to explain it al
 [00:22:37] Art Bell:  
 Morning, everybody. Great to be here. We're post Y2K. Post, how do you feel, by the way, in the new millennium? Do you feel refreshed, new, happy, sad? How many of you out there are sad that something big and nasty didn't happen? I believe there are some people who are sad something didn't happen. I'm glad. It's the last thing we wanted to have happen, was for some sort of infrastructure collapse to take place here or worldwide or anywhere. And so far, it looks like we really are okay. And again, I'm very, very happy about that. And you should be too. And those of you who prepared, stay prepared. Don't go off eating up all your food and getting rid of whatever you may have done to get ready, because the way the weather's looking right now, you're definitely going to need it. Back to the lines we go. Again, at the top of the hour, John Hogue. Not only did we not have any Y2K problems of significance yet, but we didn't have any terrorism of significance yet. And the man who has talked a great deal about that with respect to prophecy has been John Hogue, one of the world's great experts on Nostradamus. And so I thought it appropriate to have him on this night. First-time caller line, you're on the air. Hello.
 
-[00:24:28] Caller 2:  
+[00:24:27] Caller 2:  
 Yes. Can you give me your fax number, please?
 
-[00:24:29] Art Bell:  
+[00:24:30] Art Bell:  
 Well, I could. Are you going to fax me something good?
 
 [00:24:34] Caller 2:  
 You will be interested in it. Yes, indeed.
 
 [00:24:36] Art Bell:  
-I will. Huh? That's guaranteed.
+I will, huh? That's guaranteed?
 
 [00:24:38] Caller 2:  
 Oh, it's a guarantee.
@@ -69,20 +69,44 @@ Oh, it's a guarantee.
 [00:24:39] Art Bell:  
 All right then. You got a pencil and paper?
 
-[00:24:42] Caller 2:  
-I got pencil and paper here. I'll give you a little story when I get done.
+[00:24:41] Caller 2:  
+I got pencil, paper right here. I'll give you a little-
 
-[00:24:43] Art Bell:  
-All right. It's area code 775, 775
+[00:24:42] Art Bell:  
+Okay.
+
+[00:24:43] Caller 2:  
+Story when I get done.
+
+[00:24:44] Art Bell:  
+All right. It's area code 775.
+
+[00:24:47] Caller 2:  
+775\.
+
+[00:24:48] Art Bell:  
+727\.
 
 [00:24:49] Caller 2:  
-727, 727.
+727\.
 
 [00:24:50] Art Bell:  
-8499\.
+84\.
+
+[00:24:51] Caller 2:  
+Oh-
+
+[00:24:51] Art Bell:  
+99\.
 
 [00:24:52] Caller 2:  
-8499\. Right. Okay. Is this Art?
+8499\.
+
+[00:24:53] Art Bell:  
+Right.
+
+[00:24:54] Caller 2:  
+Okay. Is this Art?
 
 [00:24:56] Art Bell:  
 Yes.

@@ -3021,18 +3021,48 @@ I live in Sioux Falls, South Dakota. My name's Cheryl.
 Okay, Cheryl.
 
 [03:37:59] Caller 14 (Cheryl):  
-And I know what she's talking about. And what's really odd is I've looked into Pine Bush. I've had things happening for about three years, and I'm at the same is it latitude as Pine Bush?
+And I know what she's talking about. And what's really odd is I've looked into Pine Bush. I've had things happening for about three years, and I'm at the same (is it latitude?) as Pine Bush?
 
-[03:38:14] Art Bell:  
-Okay. I guess it would be roughly the same. Yes.
+[03:38:14] Ellen Crystall:  
+Okay.
+
+[03:38:15] Art Bell:  
+I guess it would be roughly the same. Yes.
 
 [03:38:17] Caller 14 (Cheryl):  
-It's almost exact. Uh huh. And I'm seeing the same type of lights that I've seen pictures of from Pine Bush. Uh huh. And I've taken hundreds of pictures myself. Uh huh. And this is ongoing. Uh huh. And there's been a lot of other things going on too.
+It's almost exact.
+
+[03:38:19] Ellen Crystall:  
+Uh-huh.
+
+[03:38:20] Caller 14 (Cheryl):  
+And I'm seeing the same type of lights that I've seen pictures of from Pine Bush.
+
+[03:38:28] Ellen Crystall:  
+Uh-huh.
+
+[03:38:29] Caller 14 (Cheryl):  
+And I've taken hundreds of pictures myself.
+
+[03:38:34] Ellen Crystall:  
+Uh-huh.
+
+[03:38:34] Caller 14 (Cheryl):  
+And this is ongoing.
+
+[03:38:36] Ellen Crystall:  
+Uh-huh.
+
+[03:38:36] Caller 14 (Cheryl):  
+And there's been a lot of other things going on too.
 
 [03:38:39] Art Bell:  
-Well, maybe you should be sharing some pictures with Ellen. Maybe.
+Well, maybe you should be sharing some pictures with Ellen.
 
-[03:38:43] Ellen Crystall:  
+[03:38:43] Caller 14 (Cheryl):  
+Maybe.
+
+[03:38:44] Ellen Crystall:  
 Yeah. Well. Yeah. If you'd like to send me, you know, some copies so I can look at them.
 
 [03:38:50] Caller 14 (Cheryl):  
