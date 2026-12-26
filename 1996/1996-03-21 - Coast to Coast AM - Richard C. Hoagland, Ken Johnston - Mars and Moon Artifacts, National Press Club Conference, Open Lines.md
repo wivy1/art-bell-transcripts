@@ -2678,7 +2678,19 @@ This is Keith from Nashville.
 Yes, Keith. WWTN.
 
 [03:14:37] Caller 28 (Keith):  
-Yes, sir. Ah, my personal opinion, and I've got other ideals, and I don't know if I got enough time to explain into it. But religion has nothing to do with the only logical reason why NASA would want to attempt to cover up the possibility of existing life forms outside of our own solar system or within it. All got to do with who's in control of NASA and who's getting the bucks in the project itself. huh. To to subsequent the fact to give us a desire to reach beyond means we're going to have to grow, and it means we're going to have to grow beyond the means of those people who are in control of the system itself, and they don't want to let go. All comes down to like I don't know how far Peru is from Henderson, but I was stationed at Nellis in '82 when the plant that creates the propane fuel for the space shuttle program went boom.
+Yes, sir. Ah, my personal opinion, and I've got other ideals, and I don't know if I got enough time to explain into it. But religion has nothing to do with the only logical reason why NASA would want to attempt to cover up the possibility of existing life forms outside of our own solar system or within it.
+
+[03:14:57] Art Bell:  
+Okay.
+
+[03:14:57] Caller 28 (Keith):  
+It's all got to do with who's in control of NASA and who's getting the bucks in the project itself.
+
+[03:15:03] Art Bell:  
+Uh-huh.
+
+[03:15:04] Caller 28 (Keith):  
+To to subsequent the fact to give us a desire to reach beyond means we're going to have to grow, and it means we're going to have to grow beyond the means of those people who are in control of the system itself, and they don't want to let go. All comes down to like I don't know how far Pahrump is from Henderson, but I was stationed at Nellis in '82 when the plant that creates the propane fuel for the space shuttle program went boom.
 
 [03:15:32] Art Bell:  
 I was in Las Vegas. I was there when the boom went off.

@@ -1325,10 +1325,10 @@ That's correct. We're involved as you know. We do all our own software. We devel
 That's remarkable. Wildcard line, you're on the air with Dr. Moller. Hi.
 
 [01:57:35] Caller 12 (Gordy):  
-Hi. This is Gordy in Peru.
+Hi. This is Gordy in Pahrump.
 
 [01:57:38] Art Bell:  
-Yes. Oh, in Peru. Huh.
+Yes. Oh, in Pahrump. Huh.
 
 [01:57:40] Caller 12 (Gordy):  
 Right.
@@ -1337,7 +1337,19 @@ Right.
 Uh huh.
 
 [01:57:41] Caller 12 (Gordy):  
-And I had a question regarding your traffic control system. Our air traffic control system is, well, goodness, they still use tube-type stuff in some cases. Can they really be ready in 10 years?
+And I had a question regarding your traffic control system. Our air traffic control system is, well, goodness, they still use tube-type stuff
+
+[01:57:51] Paul Moller:  
+Oh, yeah.
+
+[01:57:51] Caller 12 (Gordy):  
+in some cases.
+
+[01:57:52] Paul Moller:  
+Absolutely.
+
+[01:57:53] Caller 12 (Gordy):  
+Can they really be ready in 10 years?
 
 [01:57:56] Art Bell:  
 Uh huh. Very good question.

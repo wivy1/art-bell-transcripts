@@ -852,19 +852,34 @@ And get real close.
 Okay, it's an iMac. Can you hear me now?
 
 [01:30:21] Art Bell:  
-Oh yes. Oh, I hear you. Okay.
+Oh yes.
+
+[01:30:21] Dennis McKenna:  
+Yeah.
+
+[01:30:21] Art Bell:  
+Oh, I hear you.
 
 [01:30:22] Dennis McKenna:  
 Quite clear.
 
+[01:30:22] Art Bell:  
+Thanks.
+
 [01:30:23] Caller 2 (Michelle):  
 Okay, Clear. Okay. I was in Peru and I did an ayahuasca retreat, and I actually I ran into Peter Gorm on the boardwalk down there in Iquitos in Peru, and I think Art knows Peter Gorm. He's had him on his show.
+
+[01:30:39] Art Bell:  
+Mm-hmm.
 
 [01:30:39] Dennis McKenna:  
 Peter Gorman.
 
+[01:30:40] Caller 2 (Michelle):  
+Because, uh-
+
 [01:30:41] Art Bell:  
-Gorman.
+Yes. Gorman.
 
 [01:30:41] Dennis McKenna:  
 Gorman. Yeah.

@@ -2333,7 +2333,7 @@ Let's see. I'm somewhere on I-75, running down to Florida, in Georgia.
 All right, got it.
 
 [02:20:01] Caller 3:  
-But hey, I was over by Peru the other day.
+But hey, I was over by Pahrump the other day.
 
 [02:20:03] Art Bell:  
 Yes, sir.

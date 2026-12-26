@@ -349,8 +349,11 @@ Yeah.
 [00:24:35] Art Bell:  
 We only had one.
 
+[00:24:36] Caller 5 (Brian):  
+Well, we-
+
 [00:24:37] Art Bell:  
-Well, where's the other one?
+Where's the other one?
 
 [00:24:38] Caller 5 (Brian):  
 Yeah, we got the one there by the Pahrump Nugget. The other one's up the street at Basin.
@@ -368,25 +371,79 @@ Are you in favor of or opposed to a third stoplight, sir? And the location I pro
 372 and what would that be?
 
 [00:24:58] Art Bell:  
-Well, right there by right at the corner as you would turn to go to bowling alley. Oh, oh. I am so sick of sitting in traffic. Yes, we now have traffic in Pahrump. Snowbirds are coming and it's getting Pahrump Valley Boulevard and 372. Yeah, Pahrump Valley Boulevard. Okay, yeah. Are you in favor of or opposed to that?
+Well, right there by right at the corner as you would turn to go to the bowling alley.
+
+[00:25:03] Caller 5 (Brian):  
+Oh, oh.
+
+[00:25:05] Art Bell:  
+I am so sick of sitting in traffic. Yes,
+
+[00:25:08] Caller 5 (Brian):  
+Yeah.
+
+[00:25:08] Art Bell:  
+we now have traffic in Pahrump. Snowbirds are coming and it's getting-
+
+[00:25:11] Unknown Speaker 1:  
+Pahrump Valley Boulevard.
+
+[00:25:12] Art Bell:  
+Pahrump Valley Boulevard and 372.
+
+[00:25:14] Caller 5 (Brian):  
+Yeah, Pahrump Valley Boulevard. Okay, yeah.
+
+[00:25:16] Art Bell:  
+Are you in favor of or opposed to that?
 
 [00:25:19] Caller 5 (Brian):  
-Well, I would have to say that I'm opposed. Nah. But I would understand if they do put one up.
+Well, I would have to say that I'm opposed to it.
+
+[00:25:22] Art Bell:  
+Nah.
+
+[00:25:24] Caller 5 (Brian):  
+But I would understand if they do put one up.
 
 [00:25:27] Art Bell:  
-Okay. Well, listen. I appreciate your call. I got it scooted, but I appreciate your call and your opinion. Thank you. All right, take care. These are the things that worry us in Pahrump. Do we or don't? Third light. Gosh, I only thought we had one. Now we have two. Now we have maybe three. We need another one. On my Pahrump line, you're on the air. Hello.
+Okay. Well, listen. I appreciate your call. I gotta scoot, but I-
+
+[00:25:29] Caller 5 (Brian):  
+Thank you.
+
+[00:25:30] Art Bell:  
+I appreciate your call and your opinion. Thank you.
+
+[00:25:31] Caller 5 (Brian):  
+Thank you, Art.
+
+[00:25:32] Art Bell:  
+Right, take care. These are the things that worry us in Pahrump. Do we or don't? Third light. Gosh, I only thought we had one. Now we have two. Now we have maybe three. We need another one. On my Pahrump line, you're on the air. Hello.
 
 [00:25:49] Caller 6:  
 Hello, Art.
 
 [00:25:49] Art Bell:  
-Yes, sir. Where are you? Well, what part of town?
+Yes, sir. Where are you?
+
+[00:25:51] Caller 6:  
+Uh, on, uh-
+
+[00:25:53] Art Bell:  
+Well, what part of town?
 
 [00:25:54] Caller 6:  
 Above the dome house on the north side.
 
 [00:25:56] Art Bell:  
-Above the dome house. See how we can identify things, folks. Above the dome house. Oh yeah, I know where you are. That's Peru. Good to have you.
+Above the dome house. See how we can identify things, folks. Above the dome house. Oh yeah, I know where you are.
+
+[00:26:04] Caller 6:  
+Yeah.
+
+[00:26:04] Art Bell:  
+That's Pahrump. Good to have you.
 
 [00:26:06] Caller 6:  
 Yeah. The first gentleman that called you, complaining about his radio. I complained about mine too. I don't know how many radios I've went through in this town to keep you on the air.
@@ -1090,7 +1147,7 @@ Well, let me say this to you. Look, what they're saying is that it was wake turb
 [01:09:53] Sean David Morton:  
 All they have to do. Well, then your instincts are right. If it smells funny and it looks funny, it is funny. And I think that they don't want people to know that on the one hand you have to be an American citizen now, and of course they're talking about now federalizing security employees, but they're not talking about anybody that has to do with actually maintaining these aircraft. You know, do they have to be an American citizen? Do they have to pass what kind of security checks are they passing? And who has access to the planes actually on the ground? Because what I think happened is that there were things that were loosened in the craft, and of course all they would have to do as investigators is look at the tail fin of the ship and see if the actual bolts that literally hold the tail of the plane on are elongated, from the tail actually beginning to shake and shimmy, which would look exactly like some sort of jet wash turbulence, with the tail then sort of popping off this plane. You know, then again, these are Airbuses and they're you know they're primarily assembled.
 
-[01:10:50] Unknown Speaker 1 (recording):  
+[01:10:50] Unknown Speaker 2 (recording):  
 First-time callers, area code 775-727-1222.
 
 [01:10:55] Sean David Morton:  
