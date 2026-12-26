@@ -1475,9 +1475,7 @@ Oh yeah. Oh yeah.
 Where are you?
 
 [01:40:15] Caller 12 (Tony Kinney):  
-I'm in I'm Tony Kinney.
-
-I'm in Maplewood, Minnesota.
+I'm in I'm Tony Kinney. I'm in Maplewood, Minnesota.
 
 [01:40:20] Art Bell:  
 Okay. And do you have a question?

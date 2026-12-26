@@ -693,9 +693,7 @@ Oh, I'm surprised I got through. Your phone lines really screwed up tonight.
 Oh, they're really screwed up. I know. Where are you?
 
 [00:58:10] Caller 12:  
-Ah,
-
-Omaha.
+Ah, Omaha.
 
 [00:58:11] Art Bell:  
 Omaha. All right.

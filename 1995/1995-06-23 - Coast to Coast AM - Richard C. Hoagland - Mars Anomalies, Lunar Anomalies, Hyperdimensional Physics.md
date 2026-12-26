@@ -3652,9 +3652,7 @@ Yes, sir.
 Yeah.
 
 [03:06:22] Caller 4:  
-I've been rather incredulous that it's not gone anywhere.
-
-I haven't heard anything in a year or two, and I was curious.
+I've been rather incredulous that it's not gone anywhere. I haven't heard anything in a year or two, and I was curious.
 
 [03:06:30] Richard C. Hoagland:  
 Yeah. Well, a friend of mine is going to be hobnobbing with Pete Conrad in the next few days down in Las Cruces, and one of the things I'm going to have him ask Conrad is what the hell is going on with the Delta Clipper. This is a single-stage-to-orbit vehicle which can go into orbit and come back down and land on its tail fins on a rocket, and can land on a runway as opposed to landing in the ocean like Apollo.
