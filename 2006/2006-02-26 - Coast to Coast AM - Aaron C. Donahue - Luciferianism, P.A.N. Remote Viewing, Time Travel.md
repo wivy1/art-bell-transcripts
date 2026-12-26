@@ -1535,7 +1535,7 @@ Hi. Did did did you just hear me before?
 Yes. Yes. You said you got very excited
 
 [01:56:27] Caller 10 (Fargo):  
-About Ed Dames and the whole possibility of being able to remote view. And as time went on, and it seemed like much of what he was saying wasn't panning out, and you know, being off by a thousand miles and calling it hits. And I, you know, I then heard you interviewing Aaron, and I thought, hmm, maybe there's something a bit better. So Aaron, now that you've gotten me and probably a bunch of other people excited about this PAN, I go to your website and it's really unclear. Are you actually about teaching it? Is there some way that we can actually learn this from you?
+About Ed Dames and the whole possibility of being able to remote view. And as time went on, and it seemed like much of what he was saying wasn't panning out, and you know, being off by a thousand miles and calling it hits. And I, you know, I then heard you interviewing Aaron, and I thought, hmm, maybe there's something a bit better. So, Aaron, now that you've gotten me and probably a bunch of other people excited about this PAN, I go to your website and it's really unclear. Are you actually about teaching it? Is there some way that we can actually learn this from you?
 
 [01:57:05] Aaron C. Donahue:  
 You bet. My sister Jennifer Sharp is actually teaching online, and if you go through my website, you'll see where you can sign up to learn lessons. And we give you the base program, remote viewing. There's no one in the world who knows more about remote viewing than my sister. She's a certified remote viewing instructor. She too was trained for by Ed Dames and myself, and she knows PAN.

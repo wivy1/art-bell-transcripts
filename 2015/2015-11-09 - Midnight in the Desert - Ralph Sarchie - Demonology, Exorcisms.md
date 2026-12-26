@@ -1559,7 +1559,7 @@ You're on the air with Ralph Sarchie. Hi.
 Hi, Midnight Rider Joe here for Art and Ralph. Yes. Hi. I'm wondering if all the demons that you've encountered have been are they Catholic demons? Are all demons responsive to the your Catholicism?
 
 [02:23:36] Art Bell:  
-Catholic demons, oh Ralph.
+Catholic demons, oh, Ralph.
 
 [02:23:39] Ralph Sarchie:  
 Well, demonic spirits respond to the name of Jesus Christ, and they respond to the Blessed Mother, and they respond to the saints, and they respond to the sacramentals that we utilize. So, well, you know, Protestants have authority over the devil also in Jesus' name, as long as they have a relationship with Jesus and they're treating their neighbor kindly. Those are the two things that God asks. Jesus asks us to do is to love God and love one another. If you do that, you pretty much got it, you know, down pat.

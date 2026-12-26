@@ -1469,7 +1469,7 @@ Hello, Art. How are you doing?
 Fine.
 
 [02:27:11] Caller 13 (Kevin):  
-Yes. First of all, I got a question for Mr. Strieber, and then Art, I got to tell you why I was inspired by Coast to Coast AM.
+Yes. First of all, I got a question for Mr. Strieber, and then, Art, I got to tell you why I was inspired by Coast to Coast AM.
 
 [02:27:17] Art Bell:  
 Sure.

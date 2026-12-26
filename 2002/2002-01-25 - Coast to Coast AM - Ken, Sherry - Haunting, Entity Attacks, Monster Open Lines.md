@@ -264,7 +264,7 @@ By a completely unseen force of some kind.
 Exactly. You know, couldn't see it, but could feel it.
 
 [00:26:14] Art Bell:  
-All right, now Ken, it's not that I doubt what you're saying,
+All right, now, Ken, it's not that I doubt what you're saying,
 
 [00:26:17] Ken:  
 Right?

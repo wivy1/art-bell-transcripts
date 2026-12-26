@@ -164,7 +164,7 @@ No way.
 Your way. Serious? Yeah, I'm serious. Heathkit folks, they built kid, you know, kits for ham operators, kids, everybody, so you could learn about electronics. And many of us have been mourning the passing of Heathkit now for a long, long time. Heathkit is back in business. So if you want to get your kid a kit and start them down the road toward electronics, and then of course illicit hacking like Kevin has done. Not really, getting them into electronics. Get a Heathkit, really seriously. Free advertising for Heathkit, but there you go. They announced it today.
 
 [00:17:32] Kevin Mitnick:  
-Hey, you know Art, I built my first two meter handheld, two meter radio handheld. It was a Heathkit.
+Hey, you know, Art, I built my first two meter handheld, two meter radio handheld. It was a Heathkit.
 
 [00:17:36] Art Bell:  
 There you go.

@@ -425,7 +425,7 @@ It's you check the book; it's in there, Jim. If you haven't read it, don't inter
 Then Bruce and I will talk about that because Bruce has agreed to do a peer review on my processes. Kal, I award you on your approach to all of this, but I just need the data that you claim is so essential and so important in all this.
 
 [00:41:40] Kal Korff:  
-Then Jim, why don't you get the book and start? Then why don't you start by looking at what I've published? You haven't done it. So until you do, you're not in a position to try to tear it down, Jim.
+Then, Jim, why don't you get the book and start? Then why don't you start by looking at what I've published? You haven't done it. So until you do, you're not in a position to try to tear it down, Jim.
 
 [00:41:52] Jim Dilettoso:  
 Yes, I am because you have made allegations, including slanderous, against me, and I just want to know if you're for real,
@@ -2111,7 +2111,7 @@ Jim, you interrupted me.
 All right, Jim, let him respond.
 
 [02:30:35] Kal Korff:  
-Okay, hey Jim, I'm not the one under media scrutiny for claiming that I can get spectral data off of video like you have with your RGB analysis of the Phoenix Lights. Well, there are others who will debate whether or not you think that's correct. Jim, Jim, let me finish, please. Okay. Yeah. I'm also not the one who endorses photographs that later on are admitted to be fakes by the people who took them. In other words, no, Jim, Jim, Jim, let me finish, please.
+Okay, hey, Jim, I'm not the one under media scrutiny for claiming that I can get spectral data off of video like you have with your RGB analysis of the Phoenix Lights. Well, there are others who will debate whether or not you think that's correct. Jim, Jim, let me finish, please. Okay. Yeah. I'm also not the one who endorses photographs that later on are admitted to be fakes by the people who took them. In other words, no, Jim, Jim, Jim, let me finish, please.
 
 [02:31:06] Art Bell:  
 Jim. Okay. Okay. That's an interesting point, Kal. You said photographs that later are shown to be fraudulent. What specific photographs?

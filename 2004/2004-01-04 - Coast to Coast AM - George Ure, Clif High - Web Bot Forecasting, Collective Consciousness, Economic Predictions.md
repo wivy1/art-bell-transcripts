@@ -902,7 +902,7 @@ That's interesting. George was in what used to be in Washington, and now you are
 Correct.
 
 [00:48:00] Art Bell:  
-Okay, so Clif, what in first of all, Clif, you're not using your last name. Is there a reason for that?
+Okay, so, Clif, what in first of all, Clif, you're not using your last name. Is there a reason for that?
 
 [00:48:09] Clif High:  
 It has less to do with anything other than the personality issue, but it's more of a security thing. Ever since I've been involved with the web bots, I find that my machine is continually under attacks or from cracking attacks. Yeah, less information I give out, the better, just in reducing the amount of time I spend defending against those.

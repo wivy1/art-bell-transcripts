@@ -377,7 +377,7 @@ Okay.
 And the last year or two, we've been keeping up with our old contacts and some new contacts. So it's sort of been a lifelong work, actually.
 
 [00:31:17] Art Bell:  
-Ah, so then Sheila, you're the one who speaks Russian.
+Ah, so then, Sheila, you're the one who speaks Russian.
 
 [00:31:21] Sheila Ostrander:  
 Uh huh. Yeah.

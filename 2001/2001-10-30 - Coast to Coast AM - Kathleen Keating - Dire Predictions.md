@@ -2561,7 +2561,7 @@ Oh well, then I guess I won't give it away to you because it's awfully, awfully 
 That must mean we're running out of time.
 
 [02:12:11] Art Bell:  
-Well, in the movie it meant exactly that, actually. All right, listen, Kathleen, hold on. We're at the bottom of the hour. When we get back, we'll give you that book offer deal again for Kathleen Keating, who's got a brand new book called The Gates of Hell. The gates of hell seems like they're wide open right now, doesn't it? Rolling and riding Once again, Kathleen Keating and your calls. So Kathleen, you ready?
+Well, in the movie it meant exactly that, actually. All right, listen, Kathleen, hold on. We're at the bottom of the hour. When we get back, we'll give you that book offer deal again for Kathleen Keating, who's got a brand new book called The Gates of Hell. The gates of hell seems like they're wide open right now, doesn't it? Rolling and riding Once again, Kathleen Keating and your calls. So, Kathleen, you ready?
 
 [02:13:15] Kathleen Keating:  
 Yeah, I am. Artist, I may. That was an 866 number.

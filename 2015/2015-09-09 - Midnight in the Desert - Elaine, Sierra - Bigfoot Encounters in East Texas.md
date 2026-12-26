@@ -998,7 +998,7 @@ MonsterQuest, okay. So they came on your property.
 Yeah, but I'll tell you something about Bigfoot. He knows who's in my house.
 
 [01:22:41] Art Bell:  
-Well, the way I heard it, now Elaine, the way I heard it, you kicked these people out. Is that right?
+Well, the way I heard it, now, Elaine, the way I heard it, you kicked these people out. Is that right?
 
 [01:22:48] Elaine:  
 No, I just no, I didn't kick them out. I just don't have anything to do anymore with any of these research people because I don't know what they're I don't know what they're what they want first of all, and why they're here. And they always say they're going to help me. Well, they can't help me.

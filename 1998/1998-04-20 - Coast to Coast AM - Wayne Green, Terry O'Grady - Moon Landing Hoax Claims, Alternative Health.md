@@ -440,7 +440,7 @@ Yes.
 And the camera moves to follow them. Now, how do they do that?
 
 [00:25:59] Art Bell:  
-Well, I'm trying to remember who is behind the camera. I think it was a. At times, I don't know Wayne. Now there, I have no answer to that one.
+Well, I'm trying to remember who is behind the camera. I think it was a. At times, I don't know, Wayne. Now there, I have no answer to that one.
 
 [00:26:11] Wayne Green:  
 Also, there's a visor photograph. You can see reflections in the visor.

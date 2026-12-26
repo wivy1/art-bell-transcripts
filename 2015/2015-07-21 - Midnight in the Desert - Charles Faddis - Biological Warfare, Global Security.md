@@ -869,7 +869,7 @@ All right, Charles. Hold on. We're going to take a break. We will be back. We wi
 Midnight matters are best handled by those that understand how to move in the darkness, like Art Bell. To call the show, please dial 1-952-CALL-ART. That's 1-952-225-5278.
 
 [01:46:51] Art Bell:  
-Imagine Charles Faddis also knows how to move in the dark. Probably one of the things they teach at Langley. He's retired CIA, an operative actually, and he's also got a big announcement coming up. And so Charles, I guess, would you like to make it yourself?
+Imagine Charles Faddis also knows how to move in the dark. Probably one of the things they teach at Langley. He's retired CIA, an operative actually, and he's also got a big announcement coming up. And so, Charles, I guess, would you like to make it yourself?
 
 [01:47:13] Charles Faddis:  
 We're talking about the campaign now.

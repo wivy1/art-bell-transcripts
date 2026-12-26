@@ -713,7 +713,7 @@ Right.
 And then they turn it over to the Air Force for testing. So that more, you know, the last couple days before that, I'd been working on all the well, the B-58, for instance, at that time, the F-107, and a few other secret pieces of equipment that we just don't have.
 
 [00:48:23] Art Bell:  
-So you had so then George, you had the clearance to be in an area of that kind.
+So you had so then, George, you had the clearance to be in an area of that kind.
 
 [00:48:28] George Green:  
 Yeah, I had top secret clearance.

@@ -793,7 +793,7 @@ But you're willing. You are willing, though, even though.
 Yeah. Yes, but but you know what you can do.
 
 [00:38:06] Art Bell:  
-Listen, listen. We're ending up without any more time. I've got to go. So James, I'm going to say thank you and wish you well. And listen, when you sell it, call me. Will you?
+Listen, listen. We're ending up without any more time. I've got to go. So, James, I'm going to say thank you and wish you well. And listen, when you sell it, call me. Will you?
 
 [00:38:15] James Hughes:  
 Yes.

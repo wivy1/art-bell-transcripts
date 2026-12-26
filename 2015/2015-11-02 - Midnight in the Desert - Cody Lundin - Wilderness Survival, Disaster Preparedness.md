@@ -1837,7 +1837,7 @@ Okay. Clothing. Have the right clothing. Sleeping bags are cheap. Get a couple s
 Got it. All right. Real quick, Stockton, California. You've been waiting. Thank you. You're on the air.
 
 [02:23:16] Caller 5:  
-Hey Cody. Great show. I just have one quick question. Are you big into hunting? Oh, and also, what is like your diet when whether or not you're outdoors or in the bush, or not?
+Hey, Cody. Great show. I just have one quick question. Are you big into hunting? Oh, and also, what is like your diet when whether or not you're outdoors or in the bush, or not?
 
 [02:23:27] Art Bell:  
 Okay.

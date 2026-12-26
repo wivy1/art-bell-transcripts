@@ -2417,7 +2417,7 @@ Well, I'm just. I have a question about antennas. All right. I live in apartment
 I think this is a prime candidate for an April issue.
 
 [02:29:31] Art Bell:  
-Well, you know Wayne, there really are some weird things that occur. There are underground antennas. The military did a lot of experiments on underground antennas. Mm-hmm. It can be done now. Driving a rod into the ground is more like a traditional ground.
+Well, you know, Wayne, there really are some weird things that occur. There are underground antennas. The military did a lot of experiments on underground antennas. Mm-hmm. It can be done now. Driving a rod into the ground is more like a traditional ground.
 
 [02:29:47] Wayne Green:  
 That's right.

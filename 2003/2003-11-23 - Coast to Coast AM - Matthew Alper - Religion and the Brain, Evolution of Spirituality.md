@@ -1690,7 +1690,7 @@ Oh, actually, Matthew, I think it was one of my own previous programs. Maybe eve
 I do not believe that the reason that the statistics that we have on that are based on one individual from over 150 years ago, as opposed to something that can be validated today, because we don't like weighing dead people. So you have we carve them up and take out their body parts to put into other people. There's no reverence for a dead body.
 
 [02:35:44] Art Bell:  
-You have though Matthew, hold on. You have seen that story, right?
+You have though, Matthew, hold on. You have seen that story, right?
 
 [02:35:50] Matthew Alper:  
 I know that there was some scientist like in the 1800s who came up with that conclusion, but I've yet to see again the American Medical Association's take on it. I get to see them.

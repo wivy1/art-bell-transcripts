@@ -808,7 +808,7 @@ Well, there are lies, and then there's damn lies, and then there's government li
 In your opinion, George, why is our government keeping their knowledge of this phenomenon a secret? Why do you think they are?
 
 [01:19:29] George Zeiler:  
-Well, you know, I think Art, I can answer that in a couple of different ways. If you go back historically to 1947, 1948 through maybe 1953, '54, we just came out of a world war. We just detonated this explosive device that, you know, destroyed a couple of cities. There was fear of the Russians gaining and having access to the same access to the German scientists that we had, and we didn't know how far along they were with their technology,
+Well, you know, I think, Art, I can answer that in a couple of different ways. If you go back historically to 1947, 1948 through maybe 1953, '54, we just came out of a world war. We just detonated this explosive device that, you know, destroyed a couple of cities. There was fear of the Russians gaining and having access to the same access to the German scientists that we had, and we didn't know how far along they were with their technology,
 
 [01:20:16] Art Bell:  
 Right?
@@ -1795,7 +1795,7 @@ Not at all. Go right ahead.
 Okay, it's area code 303-932-7709, and that is also our hotline for any reports of UFO sightings.
 
 [02:39:01] Art Bell:  
-All right, let's give that out again. Area code 303-932-7709. So that's a hotline. So George, if you should come upon breaking information, if a flap should suddenly occur, would you be willing to contact my network and because I can get you on the air, El Pronto?
+All right, let's give that out again. Area code 303-932-7709. So that's a hotline. So, George, if you should come upon breaking information, if a flap should suddenly occur, would you be willing to contact my network and because I can get you on the air, El Pronto?
 
 [02:39:21] George Zeiler:  
 Absolutely. Or you know we get continuous reports in all the time and you know that we'd be happy to supply that information for you.

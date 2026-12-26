@@ -323,7 +323,7 @@ Now you're describing it as a room, but again, I want to suggest it probably was
 Yep. Yeah, it's certainly not hewn out with the precision of most of the other places I went in. You know, where they bother to make square corners and stuff like that. This is basically just carved out and much, much bigger than the tunnel was to begin with.
 
 [00:33:02] Richard C. Hoagland:  
-Now Tom, this is all done by hand. Describe the conditions under which you found yourself.
+Now, Tom, this is all done by hand. Describe the conditions under which you found yourself.
 
 [00:33:09] Tom Danley:  
 Well, it's this would have been really hard to do. Just crawling through there once raises a big cloud of dust, and these guys would have had to have worked for I would guess quite a long time in these you know choking dust conditions. And with the miner's light on, it's crawling out. That was it was kind of cool because it was like a laser beam because it was so dusty cutting through the.
@@ -2033,7 +2033,7 @@ All right, so the high res photo then is not an enhanced photo. It is as it is.
 That's right.
 
 [02:41:53] Art Bell:  
-Okay, it is strikingly anomalous, and I think Ron, are you suspicious that they yanked that photo? As interesting as it is,
+Okay, it is strikingly anomalous, and I think, Ron, are you suspicious that they yanked that photo? As interesting as it is,
 
 [02:42:05] Ron Nicks:  
 Yeah, I'm amazed at it. Like I said, I've only had about 24 hours to look at the whole thing, and all I've looked at is what your listeners can look at. It's on the websites. That's all I've seen, and that's all I've been able to interpret. I don't even have a good Photoshop program to go any farther than that. Frankly, that didn't bother me because I wanted to see what listeners are going to see, and I see enough there in those things as I believe you have in looking at the edges of them. And it's like it's suspicious-looking stuff. It's natural.

@@ -545,7 +545,7 @@ Brian, Brian, this is your chance. Pepper me with questions.
 I'm not. I'm not skilled in the ways of.
 
 [00:37:47] Art Bell:  
-Right. Well, see what I do, Brian. Is I test my time travelers, and if a person is a real time traveler, they're going to have pretty snappy answers, right? And if they do, I keep going. That's my policy. But if I detect, if my BS detector goes off, then so do they. That's how it works, Brian. Cruel, mean, but nobody ever said it was a fair world. And so you've got to. If you're going to say you're from the future, you've got to come on in a pretty snappy way. And if you do, then Brian, you will notice that you hang around for quite a while. Wildcard line, you're on the air. Hello.
+Right. Well, see what I do, Brian. Is I test my time travelers, and if a person is a real time traveler, they're going to have pretty snappy answers, right? And if they do, I keep going. That's my policy. But if I detect, if my BS detector goes off, then so do they. That's how it works, Brian. Cruel, mean, but nobody ever said it was a fair world. And so you've got to. If you're going to say you're from the future, you've got to come on in a pretty snappy way. And if you do, then, Brian, you will notice that you hang around for quite a while. Wildcard line, you're on the air. Hello.
 
 [00:38:28] Caller 13:  
 Hey, Art Bell.

@@ -346,7 +346,7 @@ Ed?
 Yeah, perfectly logical. All
 
 [00:33:59] Art Bell:  
-Right, then Kathy, I think that as far as you know, the public end of this goes, we've said as much as we should say. Do you agree?
+Right, then, Kathy, I think that as far as you know, the public end of this goes, we've said as much as we should say. Do you agree?
 
 [00:34:11] Kathy Kramer:  
 Yeah.

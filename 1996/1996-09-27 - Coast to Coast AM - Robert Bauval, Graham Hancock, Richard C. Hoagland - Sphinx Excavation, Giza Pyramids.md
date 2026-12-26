@@ -188,7 +188,7 @@ Personality extraordinary personality problems, occasioned because of both indiv
 Yeah,
 
 [00:27:53] Richard C. Hoagland:  
-But the fact you are aware, I've shown you the document. The fact is that when that Rubicon was crossed, when John West, for whatever reason, and I know Robert, you urged him not to do that. You counselled him to be far more diplomatic. When he took those steps, he basically, you know, cut himself off by his own choice and own action, because the reaction on the other side, where opinions and and attitudes and emotions are very strongly held in the Middle East, was violent and flung back in his face, so to speak.
+But the fact you are aware, I've shown you the document. The fact is that when that Rubicon was crossed, when John West, for whatever reason, and I know, Robert, you urged him not to do that. You counselled him to be far more diplomatic. When he took those steps, he basically, you know, cut himself off by his own choice and own action, because the reaction on the other side, where opinions and and attitudes and emotions are very strongly held in the Middle East, was violent and flung back in his face, so to speak.
 
 [00:28:28] Robert Bauval:  
 What I urged him not to do was to take a position that would cause a confrontation with Joe Schor at the time. But

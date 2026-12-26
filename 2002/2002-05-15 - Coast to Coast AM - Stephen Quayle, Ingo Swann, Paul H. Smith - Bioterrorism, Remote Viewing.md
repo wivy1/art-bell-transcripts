@@ -305,7 +305,7 @@ Wow!
 And he says that really got my attention.
 
 [00:51:24] Art Bell:  
-Mm-hmm. That will get my attention too. Now this discipline, remote viewing, was I guess Ingo, you're a natural psychic, aren't you?
+Mm-hmm. That will get my attention too. Now this discipline, remote viewing, was I guess, Ingo, you're a natural psychic, aren't you?
 
 [00:51:38] Ingo Swann:  
 I started out that way.

@@ -1004,7 +1004,7 @@ Now let me ask a very important question. All right, which is if Ed is sincere. 
 Richard, in his defense, he is now running a private company, and the information gleaned has been since he's out of the military and in PSI TECH. In fact, that's I've asked him about it. He says that's why he left the military because he began to get this kind of information as part of the remote viewing program, and he wanted to move into the world and investigate all of this. So he's found this out as a civilian, not he rarely talks about intel from when he was in the military.
 
 [01:00:22] Vance Davis:  
-And I watch very carefully how I step around that when I was in, also Art, as we did on your show a few years ago, because there's things I will not discuss that I worked on within that community from 1984 to 1990.
+And I watch very carefully how I step around that when I was in, also, Art, as we did on your show a few years ago, because there's things I will not discuss that I worked on within that community from 1984 to 1990.
 
 [01:00:38] Art Bell:  
 Well,

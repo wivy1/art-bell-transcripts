@@ -1012,7 +1012,7 @@ Yes.
 And in the process, they reveal themselves as liars, and that's what Colorado and the other states that have legalized marijuana are in the process of proving that all of those horror stories and all those horror predictions that were supposed to come out when marijuana was legalized turn out to be myths, and that actually crime falls.
 
 [02:08:05] Art Bell:  
-Go Graham, go.
+Go, Graham, go.
 
 [02:08:08] Graham Hancock:  
 Useful projects. You know, the criminal gangs are put out of business, and all of it comes from respecting the right of adults to make decisions about their own consciousness, a right that should never have been taken away from us in the first place.

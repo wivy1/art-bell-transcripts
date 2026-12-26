@@ -1310,7 +1310,7 @@ Krsanna, we are out of time.
 Okay.
 
 [01:22:03] Art Bell:  
-So Krsanna, I want to thank you. You have underscored what so many others have said on this program.
+So, Krsanna, I want to thank you. You have underscored what so many others have said on this program.
 
 [01:22:30] Krsanna Duran:  
 It was a pleasure.

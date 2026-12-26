@@ -156,7 +156,7 @@ So, I watched you, Jennifer. I watched you cry.
 Yes, I was known as the crier.
 
 [00:10:03] Art Bell:  
-In fact, I can remember Jennifer, a scene in the caves, and I'm sure you'll never forget that.
+In fact, I can remember, Jennifer, a scene in the caves, and I'm sure you'll never forget that.
 
 [00:10:11] Jennifer LaVoie:  
 I will never forget that.

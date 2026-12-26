@@ -951,7 +951,7 @@ Truth. Wow. And Patrick.
 I'll say truth because of the curtsy detail.
 
 [00:38:13] Art Bell:  
-Yeah, that was kind of a cute little detail. All right, all right. So Sandra, now you got to own up. Is that story true or trash? Truth or trash? Sandra,
+Yeah, that was kind of a cute little detail. All right, all right. So, Sandra, now you got to own up. Is that story true or trash? Truth or trash? Sandra,
 
 [00:38:27] Caller 17 (Sandra):  
 There's nothing I could make up about it.
@@ -2070,13 +2070,13 @@ Thank you very much. We'll be right back.
 You're raging into the night with Midnight in the Desert. To be part of the show, please call 1-952-CALL-ART. That's 1-952-225-5278.
 
 [01:14:22] Art Bell:  
-Well, all right. Welcome back, everybody. This is hard. It's really hard because I had in mind to do it a whole different way, but in fact, we're going to do it. Don't worry. Let me be sure of my jury. I know Sharon, you're there, right?
+Well, all right. Welcome back, everybody. This is hard. It's really hard because I had in mind to do it a whole different way, but in fact, we're going to do it. Don't worry. Let me be sure of my jury. I know, Sharon, you're there, right?
 
 [01:14:39] Caller 21 (Sharon):  
 Yes, sir.
 
 [01:14:39] Art Bell:  
-And I think Lewis, you're there.
+And I think, Lewis, you're there.
 
 [01:14:41] Caller 23 (Lewis):  
 Yeah, I'm here. Hey, Art.

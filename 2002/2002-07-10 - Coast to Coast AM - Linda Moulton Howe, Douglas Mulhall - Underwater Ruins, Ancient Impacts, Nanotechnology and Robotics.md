@@ -293,7 +293,7 @@ It's called Signs.
 Yeah, with Mel Gibson, and it'll be a Friday night flick, and it will have a background of fear. And it seems to me just ironic and odd that the phenomena itself seems extraordinarily beautiful and very complex this year, and in some ways doesn't deserve to be a backdrop for fear.
 
 [00:40:18] Art Bell:  
-I know Linda, but you know, have you ever watched a hydrogen bomb explode like the Bikini to to to a little bok perhaps? It's a it's beautiful in a horrific way.
+I know, Linda, but you know, have you ever watched a hydrogen bomb explode like the Bikini to to to a little bok perhaps? It's a it's beautiful in a horrific way.
 
 [00:40:32] Linda Moulton Howe:  
 See, this phenomena is beautiful in a genuine way, and I think it's trying to provoke something that is profound. And for people like Charles and others who have been going out into the fields, and today, after a series that have been in England, that have been sort of remarkable, a few have been remarkable this year. Talking with Andreas Müller, down in Baden-Württemberg, one of the three hotspots in Germany now. Baden-Württemberg is in the southwest. Kassel is in sort of the north central, and a very mysterious place called the Isle of Rügen, off of the northeastern coast of Germany, the largest island in Germany. They all three have very interesting Neolithic past, as well as tied into very ancient. We'll call it hermetic knowledge, having to do with sacred geometries. These are three areas that are rich with that kind of knowledge and rich with burial mounds. And what also do these three areas in Germany have in common? Like England, lots of limestone. The Isle of Rügen, like England, is almost solid limestone and has these great white cliffs. What is it about perhaps magnetic field lines and interaction with something like limestone that perhaps sets up some sort of confluence of energies that are making it possible, or are why this phenomena is focusing over and over and over again in some of the same areas in these countries.
@@ -1328,7 +1328,7 @@ Is it the kind of thing the average person can read and understand?
 I wrote this book for everybody. I did not write this book for technologists. It is designed for the layperson, and I can't overemphasize that enough.
 
 [02:53:31] Art Bell:  
-That's really important, and I think based on that, a lot of people will go and take a look, see, because that certainly looks like our future. All right, well Douglas, it has been an absolute pleasure to have you on the program. This is one of my favorite topics, and we'll have you back again.
+That's really important, and I think based on that, a lot of people will go and take a look, see, because that certainly looks like our future. All right, well, Douglas, it has been an absolute pleasure to have you on the program. This is one of my favorite topics, and we'll have you back again.
 
 [02:53:49] Douglas Mulhall:  
 Let's do it again, Art. There's lots more to talk about.

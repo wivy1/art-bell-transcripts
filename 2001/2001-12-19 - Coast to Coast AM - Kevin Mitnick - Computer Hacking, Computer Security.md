@@ -923,7 +923,7 @@ Yeah, I know, but the opposite of that is the FBI said they have the authority t
 So, what happens if you have somebody that is very computer literate that detects this Trojan and then simply modifies it and they have it? They wiretap the government, let's say, and then they're monitoring the government using their own tool.
 
 [01:35:52] Art Bell:  
-Well, then Kevin, like you, they go to jail.
+Well, then, Kevin, like you, they go to jail.
 
 [01:35:56] Kevin Mitnick:  
 Well, what happens if it's a foreign adversary's weapons? You know. You know. I mean, this is a stretch. The Taliban. You know that. You know. I don't think they're. You know, technologically able. You know. I guess. You know, money can buy talent. So depending on their resources, but what this? You know, the problem is there's a high potential for abuse. This Trojan horse, if you will, could simply be discovered, modified slightly, and it could be used by common folk to you know install computer wiretaps on anyone.
@@ -1589,7 +1589,7 @@ Hello there.
 Hello, this is Garf.
 
 [02:17:14] Art Bell:  
-Garf. Oh Garf, I did another show. How long ago was it, Garf?
+Garf. Oh, Garf, I did another show. How long ago was it, Garf?
 
 [02:17:19] Caller 9 (Garf):  
 It must have been three, maybe four years ago.

@@ -1215,7 +1215,7 @@ You know, I'm like I said earlier on this program. I'm neither a scientist. I'm 
 But when you don't know the answer to a question, just better to say you don't know. Terry in Wisconsin, you're on with Tom Horn.
 
 [02:14:39] Caller 18 (Terry):  
-Hi Tom, I want to refer you back to that experience I guess your sister had with an encounter with some other life intelligence or intelligence intelligent life rather. You mentioned that she was terrified by it, but did she have recurring encounters? And if she had, she must have developed an opinion about what these creatures wanted from her or were going to do with her. And I'd be interested to hear what you have to say about that.
+Hi, Tom, I want to refer you back to that experience I guess your sister had with an encounter with some other life intelligence or intelligence intelligent life rather. You mentioned that she was terrified by it, but did she have recurring encounters? And if she had, she must have developed an opinion about what these creatures wanted from her or were going to do with her. And I'd be interested to hear what you have to say about that.
 
 [02:15:20] Art Bell:  
 Okay, did the encounters recur, Tom?

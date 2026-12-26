@@ -1520,7 +1520,7 @@ Yes,
 And we don't yet know. I mean, I'm very honest. I don't yet know. I have suspicions, but I don't know. And part of what we're trying to do is be responsible. So I'm not going to say what we don't know. I'm going to admit what we don't know. That's why we need more help. There are people in NASA listening to me tonight at the Manned Spacecraft Center, at Goddard, at headquarters, all over because we know we know they listen. It's time to get to the truth here. It's time to fess up. It's time that we moved on. We grew up. The founding fathers did not imagine a society where you had a small priesthood that used public money to carry out secret ceremonies, billions and billions of dollars, without some connect between the leaders and the population whose pockets they pick to do it, and that's nothing more, nothing less than what's been going on here. Now, I do not believe that that's what originally was intended. I think that Kennedy's idea, in consonance with the founding fathers, was to go and find this stuff and bring it home, and then let everybody know after an appropriate, decent interval, after they knew what they had. But something happened. He died, and then, as with all power,
 
 [01:47:42] Art Bell:  
-No Richard, no Richard, he wouldn't, no, Richard, he was killed.
+No, Richard, no, Richard, he wouldn't, no, Richard, he was killed.
 
 [01:47:46] Richard C. Hoagland:  
 Well, he was killed.

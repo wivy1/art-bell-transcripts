@@ -1672,7 +1672,7 @@ Hey, how's it going?
 It's going okay, Ryan.
 
 [02:07:44] Caller 19 (Ryan):  
-Hey, so Art, I have a question for you.
+Hey, so, Art, I have a question for you.
 
 [02:07:46] Art Bell:  
 Okay,

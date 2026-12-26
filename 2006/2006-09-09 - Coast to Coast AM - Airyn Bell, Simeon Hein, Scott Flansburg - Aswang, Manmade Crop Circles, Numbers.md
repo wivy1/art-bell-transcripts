@@ -446,7 +446,7 @@ Good afternoon, indeed. And Scott Flansburg, the human calculator, are you there
 I am.
 
 [00:42:32] Art Bell:  
-All right, we've got you both. Wonderful. Now, I guess Simeon, we only have you for an hour. Is that correct?
+All right, we've got you both. Wonderful. Now, I guess, Simeon, we only have you for an hour. Is that correct?
 
 [00:42:38] Simeon Hein:  
 Well, we can go longer if it's going to work out that way.
@@ -1321,7 +1321,7 @@ So, caller, you're relating this to the earlier discussion of the anomalous effe
 Affirmative.
 
 [02:20:52] Art Bell:  
-Yeah, I guess Scott, you agree with that, right?
+Yeah, I guess, Scott, you agree with that, right?
 
 [02:20:55] Scott Flansburg:  
 Well, I do, Art, and you know, energy is once again measured in numbers, everything is. There's nothing that's not. And so, I don't know the impact that this in particular thing will have, the Math Magical Matrix, or the zero through nine, and how that's developed now over the past several hundred years. And we're really just coming around to it now. It's just taken that long to get the message around, and only this really our generation has it been our ability to communicate with each other on such a high level. And so it's time for it.

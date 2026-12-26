@@ -1430,7 +1430,7 @@ All right. So, did you leave these two poor, stricken Wiccan practitioners with 
 I advise them to start researching what Wiccan is, not the new, not the new age stuff, but older books.
 
 [01:44:32] Brendan Cook:  
-Well, and I'm sure Art, you remember. In fact, we were talking about this tonight. I'm sure you remember Harlot the Witch and all that. Of course, I think that's a lot of what these people don't understand.
+Well, and I'm sure, Art, you remember. In fact, we were talking about this tonight. I'm sure you remember Harlot the Witch and all that. Of course, I think that's a lot of what these people don't understand.
 
 [01:44:43] Art Bell:  
 But now, wait just a moment. A lot of people are going to be very upset. Harlot the Witch, actually the Satanist by her own description, was it wasn't just Wiccan. Now Wiccan, a lot of people are going to write emails and be very upset because most Wiccans view themselves as -

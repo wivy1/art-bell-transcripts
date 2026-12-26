@@ -3439,7 +3439,7 @@ Well, I think a 38-year-old woman should have known better. After
 Yeah, but
 
 [02:30:47] Caller 37 (Kathy):  
-Would you Art? Would you have got back in that car with him after the restaurant?
+Would you, Art? Would you have got back in that car with him after the restaurant?
 
 [02:30:51] Art Bell:  
 After the restaurant? No, no, no. But Kathy, there is there's a certain law that applies here. It's the very same law that sends every woman in a low cut dress down to the basement where the evil noise is coming from. That's where they always go.

@@ -1533,7 +1533,7 @@ Little boy, you bet. Listen, I have my granddaughter here, staying up, who is 12
 That we would have universal knowledge, right?
 
 [01:21:03] Caller 27 (Troy):  
-Yes, but now Art, I was wondering if you could do me a favor, huge favor.
+Yes, but now, Art, I was wondering if you could do me a favor, huge favor.
 
 [01:21:10] Art Bell:  
 Possible.

@@ -659,7 +659,7 @@ All right, there you are. All right, so the answer is yes. It is the most import
 Hello.
 
 [00:58:53] Art Bell:  
-Hi. Okay. I guess Tricia, for now, if you would. You had a couple of other really prime examples. You gave me one wonderful example of an NDE, where there appears to be absolute proof that the person really was where they said they were. What other kind of examples like that. Do you have?
+Hi. Okay. I guess, Tricia, for now, if you would. You had a couple of other really prime examples. You gave me one wonderful example of an NDE, where there appears to be absolute proof that the person really was where they said they were. What other kind of examples like that. Do you have?
 
 [00:59:19] Tricia McGill:  
 Well, a doctor Ritchie, who was the psychiatrist that first alerted Doctor Moody to the fact that there was such a phenomenon, actually went to a place he'd never been before while he was out of the body. Now, when he was revived, he knew exactly what this place looked like, down to every last detail, and he went there and confirmed it. Now, this man would not lie about these kinds of things. He's very credible individual. So that's another example.

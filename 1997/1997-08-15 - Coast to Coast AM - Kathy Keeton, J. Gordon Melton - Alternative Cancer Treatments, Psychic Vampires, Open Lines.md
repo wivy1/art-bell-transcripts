@@ -2440,7 +2440,7 @@ Do you think you are, as a result of this, immortal?
 Not as a result of that, no.
 
 [02:08:42] Art Bell:  
-If not for immortality, then Claude, why do you do it?
+If not for immortality, then, Claude, why do you do it?
 
 [02:08:47] Caller 23 (Claude):  
 It's similar to a driving need.

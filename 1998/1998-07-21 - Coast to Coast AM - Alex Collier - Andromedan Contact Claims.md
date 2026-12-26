@@ -2485,7 +2485,7 @@ All right. On that note, we're going to have to leave you both, and we'll be rig
 Certainly is. This is Coast to Coast AM. We'll be right back.
 
 [03:07:12] Art Bell:  
-All right, back now to Alex Collier, and I know Alex, we have not had an opportunity to get out even a substantial portion of the information that you would want to get out. You just do the best you can with the time you're given, but we'll have another opportunity one day to do another program.
+All right, back now to Alex Collier, and I know, Alex, we have not had an opportunity to get out even a substantial portion of the information that you would want to get out. You just do the best you can with the time you're given, but we'll have another opportunity one day to do another program.
 
 [03:07:30] Alex Collier:  
 All right, sir.

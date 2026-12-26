@@ -1253,7 +1253,7 @@ Huh. It's strange, and there's a parallel, Doctor, to Sarah's. Sarah, perhaps, h
 Yeah, that's very true. The you know the concept, several different hellish realms. The confusion has been described in a number of other NDEs, and then the actual hellish realms where there's, you know, well, more hellish imagery. You know, certainly well known in NDEs, and that's just like Sarah. That's correct.
 
 [01:31:40] Art Bell:  
-Yeah. Ah, so Vicki, did you have a sense of time at all? A lot of us wonder about that, whether in another realm or on the other side, or whatever words we want to attach to it. There is time as we feel it and understand here, a literal, you know, linear sense of time happening.
+Yeah. Ah, so, Vicki, did you have a sense of time at all? A lot of us wonder about that, whether in another realm or on the other side, or whatever words we want to attach to it. There is time as we feel it and understand here, a literal, you know, linear sense of time happening.
 
 [01:32:02] Vicki Noratuk:  
 It was slowed down. It was like a whole lot happened, and I was told that this was four minutes during which all of this transpired. But I had done some tape recording of this whole incident, and they have like I guess five and a half hours of transcripts from this experience through International Association of Near Death Studies, and they wanted me to describe this in detail. But I'm trying to encapsulate it the best I can.

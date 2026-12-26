@@ -1892,7 +1892,7 @@ Are you there?
 I'm here. I'm wondering if you regard it as an honor or?
 
 [02:38:49] Caller 30:  
-Oh, I do regard it as an honor because Doc Democrat is so wrong, and also Art, you are following the wrong line, right here because Bob Dole knows exactly what he's doing. He's playing the high road right now, and then because what is it right now? Today is you know this is June. Yes, it is. When's the election? November. Yes, it is. There are several months to go.
+Oh, I do regard it as an honor because Doc Democrat is so wrong, and also, Art, you are following the wrong line, right here because Bob Dole knows exactly what he's doing. He's playing the high road right now, and then because what is it right now? Today is you know this is June. Yes, it is. When's the election? November. Yes, it is. There are several months to go.
 
 [02:39:12] Art Bell:  
 Yes, there are.

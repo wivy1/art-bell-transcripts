@@ -1486,7 +1486,7 @@ And what do you think that means?
 It's just strange that that had happened, you know, because like I said, I lived here my whole life. I've seen the World Trade Center actually being built as a kid, and from where I live, and it was just strange that that particular night that both towers were black, and it was just strange to me when he said that it just clicked, and I had just had to call up and just you know tell him that.
 
 [02:03:20] Art Bell:  
-All right, so Joel, what does that mean to you? That-
+All right, so, Joel, what does that mean to you? That-
 
 [02:03:23] Joel Skousen:  
 That's actually been documented that the tower was closed off for access to everyone, supposedly for special type of maintenance, and I think that's when the-

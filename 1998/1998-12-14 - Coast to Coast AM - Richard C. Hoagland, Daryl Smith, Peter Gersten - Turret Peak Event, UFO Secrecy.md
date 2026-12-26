@@ -689,7 +689,7 @@ So those who don't know you are now actually meeting you. So
 I like that phrase. I'm going to put it on a sweatshirt.
 
 [00:42:58] Art Bell:  
-Those of you who have never heard Peter Gersten would be substantial in number. So Peter, tell them a little bit about yourself.
+Those of you who have never heard Peter Gersten would be substantial in number. So, Peter, tell them a little bit about yourself.
 
 [00:43:05] Peter Gersten:  
 A little bit about myself. I'm a double Pisces. My sun and moon are in Pisces. I have Sag rising.

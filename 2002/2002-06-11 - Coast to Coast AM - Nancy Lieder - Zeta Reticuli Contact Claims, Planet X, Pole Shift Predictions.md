@@ -1721,7 +1721,7 @@ Okay, if you know about this, and our government is aware, then what are their p
 Yes, they definitely know about it. And people at Kokomo, Indiana, will tell you that the Kokomo Hum is related because they're burrowing in there, making an underground. Mount Weather used to be the place of choice, but it's too close to the coast.
 
 [02:17:16] Art Bell:  
-So Nancy, you're telling me the Kokomo hum is the government burrowing in, and maybe even the Taos hum.
+So, Nancy, you're telling me the Kokomo hum is the government burrowing in, and maybe even the Taos hum.
 
 [02:17:25] Nancy Lieder:  
 Yep, yes, indeed, and they do mean to move inland away from the coast and have what they call a carry-on government.

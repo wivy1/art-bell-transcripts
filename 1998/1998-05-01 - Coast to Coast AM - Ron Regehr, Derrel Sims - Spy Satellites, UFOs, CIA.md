@@ -2916,7 +2916,7 @@ I heard a rumor about that.
 Is that really? Is that a true story? It's kind of an island legend. Of course, it could have happened, but now out there, with all of the surveillance gear that we had aimed at the sky, they there had to have been things that they saw. I mean, this thing is, I don't know if you're familiar with the Kwajalein Atoll, but it's the largest coral atoll in the world. It has a lagoon that's 30 by 60 miles, and what they would do is they'd fire ICBMs from Vandenberg, and then the dummy warheads would land in the lagoon. They go out and recover the things, and of course you have all the telemetry and tracking and all this sort of thing going on. And I'm sure that the as clear as the skies were out there, they had to have seen some things.
 
 [02:57:19] Art Bell:  
-Well, okay, that really does bring up a good question, gentlemen. I guess Ron, mainly for you, all of these photographs and all of this evidence that they must have. Any idea where it might be? How we might ever get to it or get it pried open?
+Well, okay, that really does bring up a good question, gentlemen. I guess, Ron, mainly for you, all of these photographs and all of this evidence that they must have. Any idea where it might be? How we might ever get to it or get it pried open?
 
 [02:57:38] Ron Regehr:  
 Remember the No Such Agency or NSA?

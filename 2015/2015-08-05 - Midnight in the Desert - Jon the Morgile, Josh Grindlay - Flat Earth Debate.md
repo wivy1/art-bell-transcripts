@@ -1403,7 +1403,7 @@ All right, doctor, thank you so very much.
 Yep. You're very welcome.
 
 [01:21:18] Art Bell:  
-All right, so Jon, we've still got you and time for a final statement from you, Jon.
+All right, so, Jon, we've still got you and time for a final statement from you, Jon.
 
 [01:21:26] Jon the Morgile:  
 Sure, and you know I appreciate you having me on, Art. It's been a real honor. I'm flattered. I disagree with the doctor, you know, and I think he's certainly a very smart, intelligent person, but I really have looked at this. I've thought about it. I wouldn't be out here shouting from the rooftops that I believe that we live on a flat, you know, stationary plane, unless I had scrutinized it, verified it, and unfortunately, the even the scientific people of the world are simply unable to even just hypothesize that we live on anything but a globe. And in fact, if you do look at the evidence and scrutinize it, and in certain things we can verify and prove, the globe Earth model, the heliocentric model, is indeed wrong.

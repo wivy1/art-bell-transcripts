@@ -1315,7 +1315,7 @@ Yes, yeah, Art
 Interacted on a physical level with Earth women.
 
 [01:49:41] Chuck Missler:  
-Yes, certainly so, and I think Art, you're right on track. I think that's one of the reasons so many people, Christians, have difficulties with Genesis six and subsequent passages. I think the abduction phenomenon, as seems to be well documented by people like John Mack, we might beg the question of exactly what does the abduction really involve physically? Is it just some kind of impression? Is it a pseudo reality of some kind? Those are other issues, but there have been abductions that have left physical lesions, and I encountered one of these since we published the book. And I want to speak delicately here because I have advised the parties involved to keep their experience quiet for their own personal sakes. A woman who had a UFO encounter some 28 years ago and didn't realize really what was going on. It was just an incident.
+Yes, certainly so, and I think, Art, you're right on track. I think that's one of the reasons so many people, Christians, have difficulties with Genesis six and subsequent passages. I think the abduction phenomenon, as seems to be well documented by people like John Mack, we might beg the question of exactly what does the abduction really involve physically? Is it just some kind of impression? Is it a pseudo reality of some kind? Those are other issues, but there have been abductions that have left physical lesions, and I encountered one of these since we published the book. And I want to speak delicately here because I have advised the parties involved to keep their experience quiet for their own personal sakes. A woman who had a UFO encounter some 28 years ago and didn't realize really what was going on. It was just an incident.
 
 [01:50:37] Art Bell:  
 Yeah.
@@ -2269,7 +2269,7 @@ It sure is.
 And I was thinking about the life is in the blood, and when you're talking about the nephilim and so forth, and the genetic code, and so all that ties together, I'd say.
 
 [03:04:01] Chuck Missler:  
-Yeah, I think Roger, I think you're right. I think most people who studied them and also studied the UFOs tend to link them together. There are some ranchers that feel that the government's screwing around or something, but I think there's a lot of evidence. There's a lot of blood gone. That and they're dropped from great heights. Some of them have the backbones. And there's a number of aspects that seem to characterize the cattle mutilations that certainly are suggestive of some kind of high technology hanky panky.
+Yeah, I think, Roger, I think you're right. I think most people who studied them and also studied the UFOs tend to link them together. There are some ranchers that feel that the government's screwing around or something, but I think there's a lot of evidence. There's a lot of blood gone. That and they're dropped from great heights. Some of them have the backbones. And there's a number of aspects that seem to characterize the cattle mutilations that certainly are suggestive of some kind of high technology hanky panky.
 
 [03:04:29] Caller 15 (Roger):  
 Yeah, no, no, that wasn't my question, by the way. I'd heard this theory about seven, eight years ago by a guy named John Loeffler, who I know you're familiar with.

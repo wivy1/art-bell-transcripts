@@ -2662,7 +2662,7 @@ Talk to affiliates.
 Okay, they're probably listening, right?
 
 [02:19:27] Art Bell:  
-They probably are. That's right. All right, so Milo, you've got a story for us.
+They probably are. That's right. All right, so, Milo, you've got a story for us.
 
 [02:19:31] Caller 64 (Milo):  
 Yeah, I've got a story. In 1952, I was four years old, and I lived in a little island called Okinawa with my father, who was in the service. And I lived on top of the mountain, or on top of the island, the ridge of the island, in a little neighborhood called Awasi. And on the right out my backyard was a tall growth of bamboo, which served as a fence for most thoughtful people.

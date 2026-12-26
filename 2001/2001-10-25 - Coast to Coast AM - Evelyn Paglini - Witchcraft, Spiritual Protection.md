@@ -1910,7 +1910,7 @@ Yes, Miss Evelyn. I was molested as a child, and I was abandoned. And then, I me
 But well, first of all, if you've been in a negative cycle for an immense amount of time, meaning many, many, many years, then I would suggest that you do a cleansing. A cleansing will remove all negativity, whether it has been sent to you, or whether you have been accumulating a negative cycle that is now feeding on itself. Once you do a cleansing, then you put a shield of protection on you, so that this way, if there is someone who has intent to do you harm, it will not penetrate.
 
 [01:52:56] Art Bell:  
-So Evelyn, you can really, if you've just had what you're going to call a string of really really bad luck, you can assume some force is at work and go after and cure it generally, right?
+So, Evelyn, you can really, if you've just had what you're going to call a string of really really bad luck, you can assume some force is at work and go after and cure it generally, right?
 
 [01:53:08] Evelyn Paglini:  
 Yes, you can absolutely.

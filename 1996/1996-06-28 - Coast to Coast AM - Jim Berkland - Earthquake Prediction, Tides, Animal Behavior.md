@@ -3161,7 +3161,7 @@ Hi, Melissa. Another fascinating, a very interesting guest, Art. Thank you. As a
 Really?
 
 [03:09:27] Caller 22 (Melissa):  
-Yes, and it's involving, I guess, huge foreign troops that have been flying in all week into Miramar Naval Air Station and Brown Field. I don't know much about these, you know, military exercises. I think Art, you mentioned you were in the military at one time. I
+Yes, and it's involving, I guess, huge foreign troops that have been flying in all week into Miramar Naval Air Station and Brown Field. I don't know much about these, you know, military exercises. I think, Art, you mentioned you were in the military at one time. I
 
 [03:09:43] Art Bell:  
 Was in the Air Force, yes.

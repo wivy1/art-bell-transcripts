@@ -2042,7 +2042,7 @@ And keep going, yeah.
 So and there were a couple times when it was a real struggle to just mentally keep going to Kathy's mom's house and not stop and check on my stuff.
 
 [02:14:26] Art Bell:  
-So George, why didn't you go back? What stopped you?
+So, George, why didn't you go back? What stopped you?
 
 [02:14:34] George Lutz:  
 I went back once with another psychic. That's his name is Doctor Heffernan. He said that he cleared the house. He said that we would. Kathy didn't come with me. It was a Sunday afternoon. He had a little girl with him. He went into trance. He had someone else with him as well, and he said we would smell violets and know that the house was cleared. I didn't smell them. I wasn't convinced, and that was the last time I was there. So when Laura DiDio found the Warrens and got them to come down, she had wanted to get Hans Holzer to come, and he was busy. At the time, he went to the house later. I met with them, gave them the key, but I would not go in the house.
@@ -2444,7 +2444,7 @@ So there's really no part of all this that has not affected your life, is there?
 Yeah, I guess you could say that.
 
 [02:46:23] Art Bell:  
-Even through your cold and all that, you've still got a good sense of humor, George. Listen, we're out of time. I really don't know how to thank you for coming and giving me this interview toward the end of my time on the air permanently anyway. And so George, thank you.
+Even through your cold and all that, you've still got a good sense of humor, George. Listen, we're out of time. I really don't know how to thank you for coming and giving me this interview toward the end of my time on the air permanently anyway. And so, George, thank you.
 
 [02:46:38] George Lutz:  
 Art, thank you for having me on. And anyone that's interested in any more that they would like to find out about this, the Lou Gentile Show, `lougentile.com` has an archive up for a whole Amityville week that we did earlier this year. So that might help also.

@@ -401,7 +401,7 @@ Most people don't know that.
 Mr. Diesel.
 
 [00:39:40] Joe Jobe:  
-Mr. Diesel himself, which there, you know, I know Art, You are never one to turn down a mysterious story. But Doctor Diesel was found floating in the English Channel. Is how he died.
+Mr. Diesel himself, which there, you know, I know, Art, You are never one to turn down a mysterious story. But Doctor Diesel was found floating in the English Channel. Is how he died.
 
 [00:39:55] Art Bell:  
 I'm not surprised.

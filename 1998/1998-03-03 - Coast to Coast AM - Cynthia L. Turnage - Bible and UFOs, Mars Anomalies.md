@@ -2561,7 +2561,7 @@ I know. I know. Listen, listen. I've got a message here that says you've got a w
 Well, now, my website, all it has on there is my book, and it has well it has the face on Mars down there, and oh yeah it does have the covers of some of my books that have UFOs on them.
 
 [02:08:25] Art Bell:  
-Oh Cynthia, why didn't you tell me about this hours ago?
+Oh, Cynthia, why didn't you tell me about this hours ago?
 
 [02:08:29] Cynthia L. Turnage:  
 We can give it out now and people can look.

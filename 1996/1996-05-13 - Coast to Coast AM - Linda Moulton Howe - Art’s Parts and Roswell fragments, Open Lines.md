@@ -455,7 +455,7 @@ Yeah.
 Or I don't care. Vote for Bill Clinton. There's a good bumper sticker. If you don't care, vote for Bill Clinton. Oh boy, presidential race, yes. The American public is very apathetic. They're tired of politics, as usual, which would continue whichever candidate wins. And again, as usual, they feel they have no real voice in the selection of candidates. Furthermore, there is a general distrust of our present political system and its officials. Yeah, yeah. I. It's just where everybody is right now. Politics is not the issue it was a year ago at this time. Two years ago, it's just gone. They're going to have to do something to get the American people engaged, or it's going to be a vote for. I just don't care, and so Bill Clinton gets back in west of the Rockies. You're on the air,
 
 [00:46:34] Caller 11:  
-Yo Art,
+Yo, Art,
 
 [00:46:35] Art Bell:  
 Yo sir.

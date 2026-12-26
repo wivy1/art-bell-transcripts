@@ -497,7 +497,7 @@ Only a dummy like that would say no, right? Everybody wants to feel younger. Wha
 Good evening. Good evening, Art.
 
 [01:05:46] Art Bell:  
-Okay, I thought that we'd start out with Grant, and I don't know why I think this, except that I don't know a lot about either one of your professional endeavors, gentlemen. I don't know a lot about the Bible Code, and so Grant, it made sense to me that we would start with you, if that's all right.
+Okay, I thought that we'd start out with Grant, and I don't know why I think this, except that I don't know a lot about either one of your professional endeavors, gentlemen. I don't know a lot about the Bible Code, and so, Grant, it made sense to me that we would start with you, if that's all right.
 
 [01:06:03] Grant Jeffrey:  
 Certainly.

@@ -1088,7 +1088,7 @@ I live out in the country, and I'm a big dog lover. No offense, Art. I don't own
 Oh,
 
 [01:13:35] Caller 7:  
-Including a black lab, a sheltie, and one of our neighbors who has a husky. And we have come to refer to this dog as the wolf dog, especially at night when we're out in the yard sitting many evenings. This husky will just appear out of nowhere. He'll honor us with his presence for a few minutes, and then more often than not, as quickly as he appears, he's gone. I have yet to ever hear this dog bark. He yelps, and he's quite a howler, too. And he will lie on his stomach with his front legs spread apart and leap into the air. And what I wonder Teresa, would it be reasonable to say that of all the dog breeds, maybe a husky would most closely resemble in mannerisms and physical appearance a wolf?
+Including a black lab, a sheltie, and one of our neighbors who has a husky. And we have come to refer to this dog as the wolf dog, especially at night when we're out in the yard sitting many evenings. This husky will just appear out of nowhere. He'll honor us with his presence for a few minutes, and then more often than not, as quickly as he appears, he's gone. I have yet to ever hear this dog bark. He yelps, and he's quite a howler, too. And he will lie on his stomach with his front legs spread apart and leap into the air. And what I wonder, Teresa, would it be reasonable to say that of all the dog breeds, maybe a husky would most closely resemble in mannerisms and physical appearance a wolf?
 
 [01:14:38] Teresa Martino:  
 Resemble in a rough way. The mannerisms, I don't think so because the purebred wolves are extremely shy. They really are shy, and most you know northern dogs I've met have not been really that shy.
@@ -1376,7 +1376,7 @@ And he filled this lunch table between the plates and the cups and the saucers a
 Oh, good for him!
 
 [01:44:57] Richard C. Hoagland:  
-Larry Hunter lives with a number of cats. In fact, I think Art, If you ask him really kindly, we can get him to proffer one of his cats into the cat box.
+Larry Hunter lives with a number of cats. In fact, I think, Art, If you ask him really kindly, we can get him to proffer one of his cats into the cat box.
 
 [01:45:06] Art Bell:  
 All right, the cat box is an area of the website where we put cat pictures. And one of the links here is that us cat people seem to be more than casually interested in Egypt. I just throw that out there for whatever it's worth.
@@ -1715,7 +1715,7 @@ Richard, a piece that intrigues me is that they already know what's on the other
 All right, let me have you pause there. When Larry came back and reported this to me, my first question, as it would have been yours, Art, is, well, did you get the guard on tape? And Larry said, no.
 
 [02:17:06] Larry Hunter:  
-Or the policeman either. Yes, but I got their stories and I cross referenced it with other people that are following this from the Egyptian side. So I had what I felt was enough information to give to Richard because he couldn't get the video of the little room. I used the modern village pyramid workers' eyes to tell me what was in there, and I think Richard, on one of your broadcasts there on the Art Bell show, referred to the little black statue with the Ankh looking up through the hole out into the to the universe. And then we both discovered about the same time that Edwards had described the same thing, unbeknownst to me, and I found that ironic. And since then, I have keyed backwards to the approximate time that even before when I discovered this room, that the Egyptian authorities were already aware of it.
+Or the policeman either. Yes, but I got their stories and I cross referenced it with other people that are following this from the Egyptian side. So I had what I felt was enough information to give to Richard because he couldn't get the video of the little room. I used the modern village pyramid workers' eyes to tell me what was in there, and I think, Richard, on one of your broadcasts there on the Art Bell show, referred to the little black statue with the Ankh looking up through the hole out into the to the universe. And then we both discovered about the same time that Edwards had described the same thing, unbeknownst to me, and I found that ironic. And since then, I have keyed backwards to the approximate time that even before when I discovered this room, that the Egyptian authorities were already aware of it.
 
 [02:17:50] Art Bell:  
 All right, gentlemen, we've got a pause right there. When we come back, the big news. This has been leading up to what we're about to tell you is going on inside the pyramid, with nobody's knowledge, has secretly been going on for some time. So brace yourself. I promise you that coming up in this next half hour, because I realize we'll lose many of you at the end of this half hour. So it's all coming together. Stay right where you are. This is CBC.
@@ -2210,7 +2210,7 @@ Of which the room is over 250 feet from ground to ceiling, and he's coming in on
 God, what could be driving Hawass that hard to get to it and risk everything?
 
 [02:50:55] Richard C. Hoagland:  
-All right, now Larry, you have to talk about the artifacts ostensibly removed, looted might be an interesting term.
+All right, now, Larry, you have to talk about the artifacts ostensibly removed, looted might be an interesting term.
 
 [02:51:04] Larry Hunter:  
 Over 203 items were taken out by my sources.

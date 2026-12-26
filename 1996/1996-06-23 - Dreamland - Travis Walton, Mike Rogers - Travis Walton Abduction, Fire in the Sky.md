@@ -107,7 +107,7 @@ Sure, sure.
 Exactly. But
 
 [00:04:22] Art Bell:  
-All right. So Travis, here's where you come in. Might I ask you, Travis, what made you get out of that truck?
+All right. So, Travis, here's where you come in. Might I ask you, Travis, what made you get out of that truck?
 
 [00:04:29] Travis Walton:  
 Well, you know, Allen Dalis said later that he thought that it looked like I was just drawn to this thing, like I was just being compelled. You know that you know that I was transfixed in some way. But you know, my own feeling was that I was just going to miss a chance to see this thing up close, and that it'd be gone before I even got up there. And I was kind of scared about what I was doing. But you know, this was really alarming the guys, and they were yelling at me to get away from there. And at the time, I was kind of getting a kick out of that at first.

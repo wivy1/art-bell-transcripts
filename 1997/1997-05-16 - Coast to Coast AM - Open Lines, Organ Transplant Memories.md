@@ -1572,7 +1572,7 @@ Well, I guess you're in the right place. I mean, what I would say then, I mean, 
 My first name is Randy.
 
 [01:35:15] Art Bell:  
-Randy. Not as in the amazing, just Randy. So, so Randy, I'm going to have to remember your name because one day when it's way up in the lights, I'll know why. We'll all know why.
+Randy. Not as in the amazing, just Randy. So, so, Randy, I'm going to have to remember your name because one day when it's way up in the lights, I'll know why. We'll all know why.
 
 [01:35:32] Caller 20 (Randy):  
 Wow. Well, if anyone has experienced that out of body, or something that they could, some tip that they could give me on how I would go about, can you actually ask these people for it when you're out there like that?

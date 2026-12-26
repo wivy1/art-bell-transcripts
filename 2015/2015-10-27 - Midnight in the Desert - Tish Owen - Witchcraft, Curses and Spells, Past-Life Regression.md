@@ -453,7 +453,7 @@ So you believe in God?
 I believe that there's a God. Of course I do. There has to be. Well, I think there has to be. But the because we can't imagine this force, this energy, we have to have something practical to hang our deity on. And so we have Jesus and Buddha, and have Muhammad, and pagans have lots and lots. We have Thor, and we have Odin, and we have Zeus, and we have Poseidon. It's awesome.
 
 [00:35:04] Art Bell:  
-All right. Yeah, I know you got all those guys. All right. So Tish, here's a question for you. You believe in God? You said that, right?
+All right. Yeah, I know you got all those guys. All right. So, Tish, here's a question for you. You believe in God? You said that, right?
 
 [00:35:13] Tish Owen:  
 Yes.
@@ -1217,7 +1217,7 @@ Dark Matter Network News. This is Amy Martin. Police in Russia's Far East stoppe
 A Salem, Massachusetts woman who calls herself witch priestess is taking a self-proclaimed warlock to court over accusations of harassment. Lori Sforza, who runs a Salem witchcraft shop and leads a pagan church, filed for court-ordered protection against harassment from Christian Day, whose website calls him "quote the world's best known warlock." Sforza accused Day of harassing her online and over the phone for three whole years. The two will meet in court on Wednesday, and a lawyer representing Day declined to comment. Day owns an occult shop in Salem and New Orleans, according to his website. His lawyer said he lives in Louisiana. The 75-year-old Sforza accuses Day, 45, of repeatedly calling her late at night from a private number and swearing at her. Sforza, who goes by the business name Lori Bruno, also alleges Day made malicious posts about her on social media. Sforza and Day were also apparently once business associates in Salem. They made headlines together in 2011 when they cast spells to try to heal actor Charlie Sheen, who called himself a quote Vatican assassin warlock during an interview on national television. Salem's Festival of the Dead, which culminates in the official Salem Witches' Halloween Ball on Halloween night, was created by Day in 2003 and has expanded to include a psychic and witchcraft fair and a séance. Have a strange story or a news tip? Email `Amy@artbell.com`. This has been Amy Martin for Dark Matter Network News.
 
 [01:16:36] Art Bell:  
-All right, so Tish, as we gather people for you, there's a well. Let me first go over here. I get messages, you know, as we're on the air by computer through something called the wormhole, and I would like to ask a few of these if that'd be all right.
+All right, so, Tish, as we gather people for you, there's a well. Let me first go over here. I get messages, you know, as we're on the air by computer through something called the wormhole, and I would like to ask a few of these if that'd be all right.
 
 [01:16:53] Tish Owen:  
 Sure, it'd be great.

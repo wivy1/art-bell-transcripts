@@ -2574,7 +2574,7 @@ I'm doing okay. Where are you?
 I didn't know this was overseas. I'm
 
 [02:05:14] Art Bell:  
-And actually, oh Ryan, you're on the wrong line. Thank you, and have a good night. Sorry, those are the rules. And actually, I passed up other overseas callers because I had Ryan holding. So to whoever was trying to get in, give it another try, those folks, and I'll get you on. You know, as we're making rules, once again, in the Skype world, to get hold of this show, MITD51 for North America, and MITD55 for the rest of the world. Those rules are really important. Let us go to Jesse. Hi, Jesse.
+And actually, oh, Ryan, you're on the wrong line. Thank you, and have a good night. Sorry, those are the rules. And actually, I passed up other overseas callers because I had Ryan holding. So to whoever was trying to get in, give it another try, those folks, and I'll get you on. You know, as we're making rules, once again, in the Skype world, to get hold of this show, MITD51 for North America, and MITD55 for the rest of the world. Those rules are really important. Let us go to Jesse. Hi, Jesse.
 
 [02:05:57] Caller 34 (Jesse):  
 Hi. Oh my gosh, I've been listening to you for so long.

@@ -1295,7 +1295,7 @@ No, you're right. You're absolutely correct. I mean, my attitude about it is muc
 What time factor are we talking about in the next? You know, time on the continuum is a real iffy thing.
 
 [01:49:27] Art Bell:  
-You bet. It's a fair question, and so Lori, what do you say? Time wise?
+You bet. It's a fair question, and so, Lori, what do you say? Time wise?
 
 [01:49:32] Lori Toye:  
 Time wise, the masters say that we are in the times of changes now.

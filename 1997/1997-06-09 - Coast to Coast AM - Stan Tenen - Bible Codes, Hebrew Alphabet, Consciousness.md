@@ -831,7 +831,7 @@ By the way, I hope Art will let you talk about your introductory video, Geometri
 Right. Well, my first video. We actually have a short sampler that's only a half hour.
 
 [01:34:48] Art Bell:  
-Okay. Well, we're going to get to that right now, as a matter of fact. So Stan, this is a good time. You have a video, and apparently you have a website which we are linked to, and an email address.
+Okay. Well, we're going to get to that right now, as a matter of fact. So, Stan, this is a good time. You have a video, and apparently you have a website which we are linked to, and an email address.
 
 [01:35:02] Stan Tenen:  
 Let's give people the information. We I work full time for a nonprofit educational foundation. We're a 501(c)(3), right? So people can get tax deductions if they qualify. Right. Our full address for people to write and get a packet of information, introductory material, is Meru Foundation. That's M-E-R-U, Post Office Box 503, and that's in Sharon, S-H-A-R-O-N, Massachusetts, MA, 02067. We're actually about halfway between Boston and Providence.

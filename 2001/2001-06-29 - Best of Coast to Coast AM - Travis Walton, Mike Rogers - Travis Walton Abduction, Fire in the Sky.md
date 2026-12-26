@@ -350,7 +350,7 @@ Yeah, did stop the truck a quarter mile down the road. Just hit the brakes and s
 [00:16:27] Art Bell:  
 All right, both of you, hold on one second. We'll be right back to you. My guests are Mike Rogers and Travis Walton.
 
-Back now to Travis Walton and Mike Rogers. I'll try to give them equal top billing here as we go along. Back with you again. So Mike, the truck stops, and you say what?
+Back now to Travis Walton and Mike Rogers. I'll try to give them equal top billing here as we go along. Back with you again. So, Mike, the truck stops, and you say what?
 
 [00:16:51] Mike Rogers:  
 Well, Ken and I looked at each other, and nobody said anything for a moment.
@@ -1843,7 +1843,7 @@ Sure, sure.
 Exactly. But
 
 [01:49:48] Art Bell:  
-All right, so Travis, here's where you come in. Might I ask you, Travis, what made you get out of that truck?
+All right, so, Travis, here's where you come in. Might I ask you, Travis, what made you get out of that truck?
 
 [01:49:54] Travis Walton:  
 Well, you know, Allen Dalis said later that he thought that it looked like I was just drawn to this thing, like I was just being compelled, you know, that you know that I was transfixed in some way. But you know, my own feeling was that I was just going to miss a chance to see this thing up close, and and that it'd be gone before I even got up there. And I was kind of scared about what I was doing, but you know this was really alarming the guys, and they were yelling at me to get away from there. And at the time, I was kind of getting a kick out of that. First,

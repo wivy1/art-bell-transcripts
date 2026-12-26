@@ -1973,7 +1973,7 @@ Of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-82
 You know, when John Lennon sang this, a lot of people said he was a communist. John Lennon wasn't a communist. He may have been an anarchist though. If you listen to what the Johns are saying or singing in this case, then I think you're dealing with not a communist, but an idealist. Somebody who has an idea. It's not practical, but it's an idea. I don't. I do think John was a dreamer, and this John too is a dreamer. And I think it's an impossible dream.
 
 [03:32:48] Art Bell:  
-All right. Just like with John Lennon, was a dreamer. He sang it himself. He was a dreamer, and I think John, you're probably a dreamer too. Pretty much of the same school, you think?
+All right. Just like with John Lennon, was a dreamer. He sang it himself. He was a dreamer, and I think, John, you're probably a dreamer too. Pretty much of the same school, you think?
 
 [03:33:05] John Zerzan:  
 Well, that's a lovely lyric. That's very much the case, and I think one question though is the dreaming. If are aren't we dreaming? If we if we're thinking that this or not thinking to allow the present trajectory just to go on, and given what it's producing more and more, I mean that's kind of

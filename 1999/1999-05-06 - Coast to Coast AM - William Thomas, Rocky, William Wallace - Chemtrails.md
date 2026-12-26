@@ -682,7 +682,7 @@ The jet fuel is JP-8. The tested component is ethylene dibromide, a known carcin
 Yeah, JP-8 is not a fuel I'm familiar with. We typically use JP-4, right? That's more of a kerosene type. Is a standard fuel that's used. They're fairly clean-burning fuel.
 
 [01:05:26] Art Bell:  
-So Rocky, there's no way, in your view, that anything could be going on that you wouldn't be aware of?
+So, Rocky, there's no way, in your view, that anything could be going on that you wouldn't be aware of?
 
 [01:05:32] Rocky:  
 Not that I'm aware of at all. And I've been flying in flight test for the last 10 years, and the trails that I understand and the trails that I've seen all over, and I see a lot of them, are just standard. And I've looked at some of the pictures that have been on the websites, and they all appear to me as just standard old vapor trails, and really pretty to look at and watch them twirl around in the sky.

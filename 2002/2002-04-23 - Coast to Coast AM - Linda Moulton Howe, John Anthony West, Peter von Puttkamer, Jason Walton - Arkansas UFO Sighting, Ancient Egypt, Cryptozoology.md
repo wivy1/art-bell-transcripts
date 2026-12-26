@@ -2311,7 +2311,7 @@ Ah, I'll grant you, there's an awful lot about places we don't know, and even he
 That's truth. That's truth. I've been up in those mountains. He's absolutely right. So, even in the places that we consider the most urban of all, nearby there are areas, as he points out, Santa Cruz Mountains are a really good example, that are just absolute, total, for the most part, untouched wilderness. Places where man has never put his foot. Peter.
 
 [03:17:45] Peter von Puttkamer:  
-I yeah, the pterodactyl thing is fascinating to me, especially because tonight someone actually emailed me a an image, and I'm sure Art, you've probably seen this one. I had only ever seen sketches of this. It appears to be some Civil War soldiers with what look like a downed pterodactyl lying on the ground in front of them.
+I yeah, the pterodactyl thing is fascinating to me, especially because tonight someone actually emailed me a an image, and I'm sure, Art, you've probably seen this one. I had only ever seen sketches of this. It appears to be some Civil War soldiers with what look like a downed pterodactyl lying on the ground in front of them.
 
 [03:18:10] Art Bell:  
 You know, I don't think I have seen that. I know your wife is with you during the show tonight, isn't she?

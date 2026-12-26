@@ -2123,7 +2123,7 @@ So then, whatever the nature of this wave is, you could imagine it like microwav
 Right, but if it's just a basic wave, you know, you could just set up a high frequency oscillator, and then as you slowly increase the frequency, you get different effects. You know, you get microwave, you get, and it's all part of the electromagnetic spectrum, and you get X-rays and whatever. You should just run into gravity at some point, but you don't. So there's something else there. But they were so concerned about the actual application of it, they weren't really concerned about you know the research into the basics of it, which you know, probably if it would have been done that way when I was there, I at least I think it would have given us a clue, at least a better clue, of how to use it and how to duplicate it.
 
 [02:23:27] Art Bell:  
-But again, you think Bob, don't you, that they're now still if they haven't done it, they're certainly pursuing it. You wouldn't give up on something like that, would you?
+But again, you think, Bob, don't you, that they're now still if they haven't done it, they're certainly pursuing it. You wouldn't give up on something like that, would you?
 
 [02:23:36] Bob Lazar:  
 Are you kidding? Not a chance.

@@ -2596,7 +2596,7 @@ Well, we've got- look, we've had his full name on the air for one thing.
 Yeah, I noticed.
 
 [01:45:15] Art Bell:  
-All right, so Mel, what do you think the odds are that somebody'll- I mean, obviously, as a result of the first broadcast, look what's happened. So, the media may descend on you, Mel.
+All right, so, Mel, what do you think the odds are that somebody'll- I mean, obviously, as a result of the first broadcast, look what's happened. So, the media may descend on you, Mel.
 
 [01:45:27] Mel Waters:  
 They very well could, and as the guy said at the road here, says we already know where you're at.

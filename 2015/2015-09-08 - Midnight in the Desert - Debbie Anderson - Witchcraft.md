@@ -335,7 +335,7 @@ Well, what leapt out at me right away was Debbie. When you say that you asked fo
 Okay, well, let's get an answer to your question. Ask protection from who? Who?
 
 [00:23:34] Debbie Anderson:  
-First of all, hi Sharon, and thank you for calling.
+First of all, hi, Sharon, and thank you for calling.
 
 [00:23:38] Art Bell:  
 Very very short time. We're going to a break.
@@ -2308,7 +2308,7 @@ I'm sorry to do this. My show is ending. It's ending.
 You know what? And also, I have a black cat. Her name is Wanda the witch. Oh, rescue from the SPCA. So your princess will be happy. I took care of a cat. You do art because you love animals.
 
 [02:18:49] Art Bell:  
-All right, bless your heart, hon. Thanks. I've got to go. The show is ending now. Listen, so Debbie, you're going to be back on the show because you're so good. Now,
+All right, bless your heart, hon. Thanks. I've got to go. The show is ending now. Listen, so, Debbie, you're going to be back on the show because you're so good. Now,
 
 [02:18:58] Debbie Anderson:  
 Thank you.

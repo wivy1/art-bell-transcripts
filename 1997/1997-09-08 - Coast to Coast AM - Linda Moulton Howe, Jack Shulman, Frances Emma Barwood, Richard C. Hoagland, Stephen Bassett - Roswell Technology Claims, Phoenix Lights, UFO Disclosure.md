@@ -767,7 +767,7 @@ No, this morning. It was this morning.
 It was this morning. He's got some additional confirmatory evidence that the most interesting things we have suspected, in fact, out of their own mouths, these NASA personnel that we've been watching on television, out of their own mouths, we will find out the truth, and we will lay that out on Thursday night. Again, when we held our event in Phoenix, you know, we invited Frances and she came. That's the neat thing about a politician who is a representative of the people. When the people ask, they respond. That's why the city should not turn her out tomorrow.
 
 [01:52:03] Art Bell:  
-Well, actually, today in the time zone here. I don't think that. When Frances, will we begin to get news of the results of this recall election?
+Well, actually, today in the time zone here. I don't think that. When, Frances, will we begin to get news of the results of this recall election?
 
 [01:52:15] Frances Emma Barwood:  
 It will be tomorrow night, about seven o'clock. The polls will be closed. They start the counting because we have what's called early voting here, and people don't need to have any excuse to vote early. There's been quite a bunch that have voted, and they started checking those ballots last Friday, which is kind of interesting since today is election day. Yeah. But they're not tallying them till today, so we'll see exactly what happens.

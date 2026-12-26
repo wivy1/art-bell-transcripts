@@ -1489,7 +1489,7 @@ And so, from that, what do you conclude?
 It ain't from here.
 
 [02:25:25] Art Bell:  
-If it ain't from here, and it did what you said, then Dave, you gotta believe.
+If it ain't from here, and it did what you said, then, Dave, you gotta believe.
 
 [02:25:32] Caller 17 (Dave):  
 Yeah, I do now.

@@ -4292,7 +4292,7 @@ Yes, Todd.
 I'm a little bit of a skeptic here. I'm sure.
 
 [02:39:59] Art Bell:  
-No, oh Todd, no. You don't buy all of this.
+No, oh, Todd, no. You don't buy all of this.
 
 [02:40:04] Caller 20 (Todd):  
 Well, if there would be a hole in the top of the earth, you would think that we would see it from satellite.

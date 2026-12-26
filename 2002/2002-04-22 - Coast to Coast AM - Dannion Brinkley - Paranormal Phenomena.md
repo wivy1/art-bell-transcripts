@@ -3565,7 +3565,7 @@ And so I research it every which way. What I've really learned to enjoy, Ed, is 
 I know.
 
 [03:48:23] Dannion Brinkley:  
-I will go and find it and sit down and set up as a stricter protocol and study as I can to watch me. And I have seen the benefit, the side effects of the Coumadin be reduced because of these drops I put under my tongue. And this has been one probably the most amazing thing that I have seen in the last 12 years on this side of earth, so Ed, you, I understand about being careful. Did you have a question about Coumadin or?
+I will go and find it and sit down and set up as a stricter protocol and study as I can to watch me. And I have seen the benefit, the side effects of the Coumadin be reduced because of these drops I put under my tongue. And this has been one probably the most amazing thing that I have seen in the last 12 years on this side of earth, so, Ed, you, I understand about being careful. Did you have a question about Coumadin or?
 
 [03:48:50] Caller 26 (Ed):  
 No, I just wonder. You know, they won't even give it to my wife anymore because they were giving her as small as she could and as they could, and she was hemorrhaging internally. She like to died.

@@ -779,7 +779,7 @@ Right, it doesn't eliminate it, and I think that thinking in terms of the one tr
 Right.
 
 [00:57:26] Richard Tarnas:  
-And it's the same way with the planets. The planets seem to be. I think it's more. That's a kind of outmoded way of looking at it. That the planets are causing the patterns of human experience that we notice coincide with the planetary movements. Rather, they I believe are signs of them. They are symbols of what's happening. Now, to think in terms of the planets, the planetary influences. Let's call them. I think the actually the influences are coming from a kind of archetypal level of the deep consciousness and unconscious. What Jung called the collective unconscious. And I think Art, when you say does free will trump the planets?
+And it's the same way with the planets. The planets seem to be. I think it's more. That's a kind of outmoded way of looking at it. That the planets are causing the patterns of human experience that we notice coincide with the planetary movements. Rather, they I believe are signs of them. They are symbols of what's happening. Now, to think in terms of the planets, the planetary influences. Let's call them. I think the actually the influences are coming from a kind of archetypal level of the deep consciousness and unconscious. What Jung called the collective unconscious. And I think, Art, when you say does free will trump the planets?
 
 [00:58:17] Art Bell:  
 Yes.

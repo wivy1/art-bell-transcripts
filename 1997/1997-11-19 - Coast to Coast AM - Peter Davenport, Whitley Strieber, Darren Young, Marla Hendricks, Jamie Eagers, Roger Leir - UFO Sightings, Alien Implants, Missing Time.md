@@ -77,7 +77,7 @@ Yeah, well, it's very exciting. Last Friday night, and I think you've got some r
 Well, it's gotten even more interesting, and I'm absolutely delighted to be back this soon because a lot of water has crossed the dam since our first report from up here on Friday night. And a lot of emails.
 
 [00:08:12] Art Bell:  
-I've been getting nothing but email after email, Peter. Wanting an update on what the hell happened this past Friday. Absolutely. We, okay. Hold on, just one sec here. Okay, go ahead. There you go, Peter. I think no. Let me do this a different way. I'm going to have to do this a different way. Let's see. We'll do that and we'll do this, and there you are. I think Peter, you should be there.
+I've been getting nothing but email after email, Peter. Wanting an update on what the hell happened this past Friday. Absolutely. We, okay. Hold on, just one sec here. Okay, go ahead. There you go, Peter. I think no. Let me do this a different way. I'm going to have to do this a different way. Let's see. We'll do that and we'll do this, and there you are. I think, Peter, you should be there.
 
 [00:08:38] Peter Davenport:  
 Sounds good to me.
@@ -122,7 +122,7 @@ Right.
 The officer told me yesterday that that booster had been launched out of Russia, to the best of his knowledge, on the 12th of November. I've recently received data suggesting that the Proton booster, and I may err on this point, people I understand can get information about it off the website off the internet is an older rocket. We're going to do some work on this and try to find out exactly when that booster was launched, where it was launched from, what time it was launched, what the launch criteria were, what direction it went, all of those data points that we need to establish. We feel whether the story coming out of NORAD is in point of fact accurate.
 
 [00:13:10] Art Bell:  
-So Peter, you're telling me, if I'm hearing this correctly, that you've got to go to the Russians to get information that you're not getting from NORAD.
+So, Peter, you're telling me, if I'm hearing this correctly, that you've got to go to the Russians to get information that you're not getting from NORAD.
 
 [00:13:21] Peter Davenport:  
 That's what we're doing. It's not that we're not getting information from NORAD, although this officer did apprise me of the fact. I can almost quote him, Art. He said he was a little uncomfortable sharing this data with somebody in the civilian sector.
@@ -1124,7 +1124,7 @@ All right, 1-800.
 In a few minutes, it'll be free.
 
 [01:55:02] Art Bell:  
-All right, 1-800-350-4639. First time Whitley has ever done this. So there you are, folks. Now Whitley, if you would quickly, this thing in your ear, tell us.
+All right, 1-800-350-4639. First time Whitley has ever done this. So there you are, folks. Now, Whitley, if you would quickly, this thing in your ear, tell us.
 
 [01:55:14] Whitley Strieber:  
 Let me tell you the story. It's a very simple and a strange story. The night of December, I mean, of May the 24th, 1995, asleep in a cabin in upstate New York, on in floor, under the windows, is a gravel driveway. I was awakened by the sound of crunching of gravel. In other words, tires moving in that driveway. And we were behind a locked gate. We were also about five or six miles from the nearest house, and so it woke me right up. That sound. The windows were open. It was a nice night, and I was frightened because there should not have been a vehicle out there, and it couldn't be anybody up to anything good. I rose up in the bed, and as I began moving, I distinctly heard a human voice in the backyard say, "Condition red." Clearly. I then saw in the doorway of the bedroom, which was at the foot of the bed, a woman and a man behind her. I could identify these people easily. I saw their faces clearly. There was a lot of LEDs from the alarm system, which was on and armed and not going off.

@@ -1004,7 +1004,7 @@ Well, that sounds like fun.
 But I don't believe that everyone is a ghost. A ghost is really a person that lived and died and is stuck still in our realm. Although I don't think that the spirit world is that far from us anyway. But I think the realm that the ghosts are in is not to where they should be.
 
 [00:58:38] Art Bell:  
-So Barbara, in other words, you're saying they haven't made the whole journey. They're in some sort of netherland.
+So, Barbara, in other words, you're saying they haven't made the whole journey. They're in some sort of netherland.
 
 [00:58:44] Barbara McBeath:  
 Right, and they're able somehow and to still communicate with us.

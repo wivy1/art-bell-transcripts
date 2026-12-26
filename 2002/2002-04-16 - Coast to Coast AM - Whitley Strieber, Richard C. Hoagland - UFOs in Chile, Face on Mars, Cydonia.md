@@ -1307,7 +1307,7 @@ Somebody named Alexander Witz.
 Uppermost in a lot of people's minds for a very long time since the Apollo missions and the space station. You know, when they talk about factors of two, you got to have a baseline. You got to know what your original number is, and the original number is about equivalent to one X ray. You get more radiation, Art. You know, if you're a let's say a Concorde pilot.
 
 [01:36:22] Art Bell:  
-Okay, so Richard, I don't disagree with you for one second. You know, I mean, two X rays worth of a radiation on the you know to get to Mars, pui, no big deal, nothing at all. I mean, not even a consideration.
+Okay, so, Richard, I don't disagree with you for one second. You know, I mean, two X rays worth of a radiation on the you know to get to Mars, pui, no big deal, nothing at all. I mean, not even a consideration.
 
 [01:36:36] Richard C. Hoagland:  
 So that's the background.
@@ -3059,7 +3059,7 @@ Richard, my preface is this: I work in a magnetic resonance lab, and it's nice t
 Well, there's also the national security questions of the United States, and you know the global situation. This is not trivial information. If you think that what's going on in the Middle East is big news between you know Arabs fighting Jews over who's really God, just bring Martians into the mix and stir well.
 
 [03:22:20] Art Bell:  
-Yeah, yeah, oh, yeah. I you know Richard, you're so right about that. That's usually my argument. Bring in Martians and stir well. Bring in any news that says it didn't go the way the creationists are certain it did. And gosh, you know.
+Yeah, yeah, oh, yeah. I you know, Richard, you're so right about that. That's usually my argument. Bring in Martians and stir well. Bring in any news that says it didn't go the way the creationists are certain it did. And gosh, you know.
 
 [03:22:39] Richard C. Hoagland:  
 This is why I think we're seeing even on the rooster's part a lot of tiptoeing through the minefield.

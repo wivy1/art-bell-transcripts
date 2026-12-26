@@ -874,7 +874,7 @@ On that, and
 They're starting to call already.
 
 [01:34:51] Art Bell:  
-That's right. Just let them go to town. So Charles, hold on. We'll be right back to you after the news. Charles Watson, who produces Seismo-Watch, a consulting geologist, back after the news.
+That's right. Just let them go to town. So, Charles, hold on. We'll be right back to you after the news. Charles Watson, who produces Seismo-Watch, a consulting geologist, back after the news.
 
 [01:35:02] Ross Mitchell (recording):  
 Five. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.

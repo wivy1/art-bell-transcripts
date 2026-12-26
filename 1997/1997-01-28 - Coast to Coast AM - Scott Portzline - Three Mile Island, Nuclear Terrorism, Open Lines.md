@@ -940,7 +940,7 @@ Hi, Doctor Scott.
 Hi, Art. Not, not Doctor, just Scott Portzline.
 
 [01:24:51] Caller 7:  
-Okay, Scott, I'm calling from Central Florida. I think Art, your dad lives down here, doesn't he?
+Okay, Scott, I'm calling from Central Florida. I think, Art, your dad lives down here, doesn't he?
 
 [01:24:57] Art Bell:  
 Ah, close. Yes.

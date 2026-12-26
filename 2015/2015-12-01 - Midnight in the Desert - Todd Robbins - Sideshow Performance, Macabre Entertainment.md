@@ -1641,7 +1641,7 @@ It's their computer.
 They actually own it until you pay up. It's horrible, absolutely horrible, and people fall for it every day. Hello there, you're on the air with Todd Robbins.
 
 [02:08:00] Caller 7:  
-Hey Todd, how are you doing? Have you ever come across anything like this? I've seen like videos on demonic magic where I don't know if you've seen Xendrius videos on YouTube where these guys are doing magic that just can't be explained.
+Hey, Todd, how are you doing? Have you ever come across anything like this? I've seen like videos on demonic magic where I don't know if you've seen Xendrius videos on YouTube where these guys are doing magic that just can't be explained.
 
 [02:08:17] Art Bell:  
 Demonic magic?

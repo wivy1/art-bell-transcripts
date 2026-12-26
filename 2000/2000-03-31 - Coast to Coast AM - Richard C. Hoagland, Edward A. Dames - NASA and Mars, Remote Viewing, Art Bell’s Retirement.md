@@ -445,7 +445,7 @@ Yeah, June 17th. I'll be fifty-five and entitled to discounts in some places.
 Oh well, I passed that threshold slightly before you do. Okay. So anyway, June 17th and then September 13th, and this comes from our celestial mechanics expert, Doctor Thomas Van Flandern. So you can take that to the bank.
 
 [00:32:23] Art Bell:  
-All right. Then Richard, let me give out the numbers. Let me say thank you for being here and stirring the pot wonderfully for us. And I will give out these numbers again and make damn sure we get the faxes out. All right.
+All right. Then, Richard, let me give out the numbers. Let me say thank you for being here and stirring the pot wonderfully for us. And I will give out these numbers again and make damn sure we get the faxes out. All right.
 
 [00:32:35] Richard C. Hoagland:  
 Excellent. Excellent.

@@ -1985,7 +1985,7 @@ Things to other, not just not just him, but to every padrino that's locally arou
 You know that sounds like the beginning of a legal defense to me. It's me, but it's not me.
 
 [02:03:48] Caller 20 (Dan):  
-Exactly, exactly. So Art, when I tell you this, I mean this wholeheartedly.
+Exactly, exactly. So, Art, when I tell you this, I mean this wholeheartedly.
 
 [02:03:53] Art Bell:  
 You can tell Art Bell this, but you know when you tell the detectives this, you're going to have a problem.

@@ -134,7 +134,7 @@ It's rocky. Yeah.
 I mean, is that safe? I, you know, where's safe? We have to go invest in the Philippines, but I mean, you know, emerging markets are always tricky as well. You know, we don't know enough about them. So one person might know about one country, but you know, we're they're far away. So it's harder to even think where how we could you know invest anything we have.
 
 [00:39:28] Art Bell:  
-Well, listen, I want to thank you for coming on. I guess Yalman, we have to hope that they're not nuts enough to do this, and I trust they're not, but I'm worried, and that's why I wanted you on tonight. I. I surely do appreciate your coming on. If you've got anything else you want to get on now, if you want another plug-in for your book, I'd love you to do that. Especially anything that's called Zombie Banks.
+Well, listen, I want to thank you for coming on. I guess, Yalman, we have to hope that they're not nuts enough to do this, and I trust they're not, but I'm worried, and that's why I wanted you on tonight. I. I surely do appreciate your coming on. If you've got anything else you want to get on now, if you want another plug-in for your book, I'd love you to do that. Especially anything that's called Zombie Banks.
 
 [00:39:57] Yalman Onaran:  
 Well, yes, and I hope the next book that I need to write isn't going to be zombie economies or zombie nations. If we end up doing what we did to our banks to ourselves as a nation, as a government, as a country, you know, I hope I hope I don't have to write that follow-up book.

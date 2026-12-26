@@ -787,7 +787,7 @@ Well, something was fishy in orbit. I'll tell you that the amount of electricity
 Well, I'm hoping that in you know X years' time, when someone does a little Freedom of Information Act digging, they might finally get to the root of it. There is a lot out there, as you know and document on the show, that happens that we just in the military sphere, of course, that we as yet have only skimmed the surface of. And even doing what I do, which is you know working as a correspondent on the very edges of a massive sprawling defense industry, there are umpteen things which I come across which I know are rooted in heavy, heavy secrecy, and which I'm just skimming across the surface of. It's intriguing, and it's frustrating at the same time.
 
 [01:04:39] Art Bell:  
-Ah, so Nick, are you convinced that freedom of information requests always yield the truth?
+Ah, so, Nick, are you convinced that freedom of information requests always yield the truth?
 
 [01:04:45] Nick Cook:  
 Oh no!

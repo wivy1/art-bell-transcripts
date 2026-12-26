@@ -391,7 +391,7 @@ Yeah, did stop the truck a quarter mile down the road. Just hit the brakes and s
 All right, both of you, hold on one second. We'll be right back to you. My guests are Mike Rogers and Travis Walton.
 
 [00:16:05] Art Bell:  
-Back now to Travis Walton and Mike Rogers. I'll try to give them equal top billing here as we go along. Back with you again. So Mike, the truck stops, and you say what?
+Back now to Travis Walton and Mike Rogers. I'll try to give them equal top billing here as we go along. Back with you again. So, Mike, the truck stops, and you say what?
 
 [00:16:32] Mike Rogers:  
 Well, Ken and I looked at each other, and nobody said anything for a moment.

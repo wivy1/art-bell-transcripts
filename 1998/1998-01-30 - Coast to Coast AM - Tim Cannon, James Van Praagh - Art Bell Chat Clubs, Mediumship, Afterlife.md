@@ -2171,7 +2171,7 @@ Yeah, they might think something's a little strange.
 They might. Wildcard line, you're on the air with James Van Praagh. Hello.
 
 [01:57:56] Caller 13:  
-Hi James, I have a question for you. You were earlier mentioning the seven vibrations or
+Hi, James, I have a question for you. You were earlier mentioning the seven vibrations or
 
 [01:58:05] Art Bell:  
 Seven bodies.

@@ -212,7 +212,7 @@ Well, yeah, you can believe it. All right, turn off-
 Sorry.
 
 [00:26:56] Art Bell:  
-Extinguish your. Oh yes. All right. I see. We have a break. So Paul, you hold on, extinguish your device, please, and we'll be back.
+Extinguish your. Oh yes. All right. I see. We have a break. So, Paul, you hold on, extinguish your device, please, and we'll be back.
 
 [00:27:39] Ross Mitchell (recording):  
 Wanna take a ride? Exclusively on the Dark Matter Digital Network. This is Midnight in the Desert with your host Art Bell. To call Art, please dial 1-952-225-5278. That's 1-952-CALL-ART.

@@ -1391,7 +1391,7 @@ Yes, but many people have six fingers.
 In that package. Yes, I understand that.
 
 [01:41:55] Art Bell:  
-All right. Well, obviously, it's going to take too long to go into here. Okay. So I don't know maybe you never know Dolores.
+All right. Well, obviously, it's going to take too long to go into here. Okay. So I don't know maybe you never know, Dolores.
 
 [01:42:04] Dolores Cannon:  
 Yes, I know I get letters and calls from these from people that say the same things. So you're not alone, sir. Anyway.

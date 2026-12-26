@@ -1938,7 +1938,7 @@ Right.
 Then a secret group or groups speak of this because knowledge is power, and remember we're dealing, as we discussed tonight, with something bigger than the A-bomb. It stands to reason that if we're not the first, if history is cyclic, if the planet goes through episodes, if civilization and consciousness have risen and fallen, risen and fallen. Then you know it explains everything, going all the way back to what we see on Mars. It's this idea, the Victorian idea, that we're the first on the runway. We've never done this or gone this way before. That is at fault, and that's why this has such enormous potential. You know that and the Mars story have the potential to turn this into an extraordinary year's ending on an extraordinarily uplifting note.
 
 [02:55:10] Art Bell:  
-Oh, you know Richard, I expect an extraordinary end to this year. I don't doubt it.
+Oh, you know, Richard, I expect an extraordinary end to this year. I don't doubt it.
 
 [02:55:14] Richard C. Hoagland:  
 I do too.

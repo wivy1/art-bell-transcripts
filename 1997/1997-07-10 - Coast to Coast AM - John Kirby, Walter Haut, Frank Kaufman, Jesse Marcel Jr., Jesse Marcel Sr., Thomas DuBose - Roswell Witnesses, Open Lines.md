@@ -1046,7 +1046,7 @@ John, after all of this and all of the investigation you've done with Kevin Rand
 You know, Art, I think if you took it to a court, a criminal court, where you said beyond all reasonable doubt, I don't think you'd get a conviction and say that this thing was really a craft of extraterrestrial origin, but if you were to look at the preponderance of evidence, means that it was kind of tipped ever so slightly. I think there's a compelling case to say that it very well could have been, but I won't be convinced until I actually see a piece of it or see the government announce it. But it's so compelling that I'm still investigating it after all these years.
 
 [01:26:37] Art Bell:  
-Well, it was certainly good to hear from the principals, and the fact of the matter is, because of their age, they're not going to be around that much longer. Those who were actually there, those like Colonel Corso, who I interviewed, and of course many are already gone. So John, I want to thank you for bringing all of this to us this morning. It's kind of an appropriate wrap to the whole Roswell thing for the 50th anniversary. You're very
+Well, it was certainly good to hear from the principals, and the fact of the matter is, because of their age, they're not going to be around that much longer. Those who were actually there, those like Colonel Corso, who I interviewed, and of course many are already gone. So, John, I want to thank you for bringing all of this to us this morning. It's kind of an appropriate wrap to the whole Roswell thing for the 50th anniversary. You're very
 
 [01:27:04] John Kirby:  
 Welcome, Art. Nice to be here.

@@ -24,7 +24,7 @@ Absolutely. I think we have something on the schedule already, and I should just
 Okay. All right. In that case, I want you to stay right where you are, and we're going to take our normal quick break. And we're going to come back, and we're going to talk about what's out there, I guess.
 
 [00:08:55] Art Bell:  
-Here comes Jim Elvidge, introduced to you a moment ago, and so Jim, you, I'm sure you've had time to at least absorb the Washington Post article and whatever else you could scrounge up. This story began as nothing but breaking news here last night, and then when it seems like it's now viral.
+Here comes Jim Elvidge, introduced to you a moment ago, and so, Jim, you, I'm sure you've had time to at least absorb the Washington Post article and whatever else you could scrounge up. This story began as nothing but breaking news here last night, and then when it seems like it's now viral.
 
 [00:09:14] Jim Elvidge:  
 Yeah, absolutely. I noticed that yesterday. Art, I sent the article to a number of my friends, and you know, kind of wanted to investigate a little bit more. But what a lot of the media outlets seem to be doing is kind of repeating, regurgitating a lot of the same information. So it's hard to kind of dig through and find some new ideas here. But you definitely can do that if you dig enough.

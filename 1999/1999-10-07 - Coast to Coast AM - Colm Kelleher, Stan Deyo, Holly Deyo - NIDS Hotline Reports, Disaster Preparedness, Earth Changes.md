@@ -521,7 +521,7 @@ I understand. So I guess we're just all going to have to wait and see what happe
 No, the most important resource next to God Himself. That's water. Life just doesn't happen without it. Well, even when we moved to this place here, that was our prime concern was being sure we could get a hold of good groundwater here.
 
 [00:50:46] Art Bell:  
-I understand. And so Holly, in your book, what do you recommend to people about water, particularly, say, an apartment dweller in a big city?
+I understand. And so, Holly, in your book, what do you recommend to people about water, particularly, say, an apartment dweller in a big city?
 
 [00:50:57] Holly Deyo:  
 Are you speaking for in general or for Y2K?
@@ -1500,7 +1500,7 @@ No, no, no. Plastic.
 Yeah. Those don't last.
 
 [02:18:15] Caller 2 (Jessica):  
-That, that. Then he was right. He was absolutely right. Okay. One last question. I think Art, you might have to clarify this for me. I think it was last night. The minister Stan, somebody came on.
+That, that. Then he was right. He was absolutely right. Okay. One last question. I think, Art, you might have to clarify this for me. I think it was last night. The minister Stan, somebody came on.
 
 [02:18:27] Art Bell:  
 Yes.

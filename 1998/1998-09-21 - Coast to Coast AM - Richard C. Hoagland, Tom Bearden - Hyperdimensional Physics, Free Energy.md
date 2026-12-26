@@ -1009,7 +1009,7 @@ Gets better or worse?
 Longitudinal waves don't interact a great deal with mass. They integrate, or interact fairly weakly, but they do interact. But because they interact so weakly, they'll go great distances through mass. In other words, you can pass longitudinal waves right through the ocean, right through the earth, and you can interfere them on the other side.
 
 [01:01:28] Art Bell:  
-So Tom, let me be clear. You're saying the Russians are, and for a long time, have been doing this?
+So, Tom, let me be clear. You're saying the Russians are, and for a long time, have been doing this?
 
 [01:01:36] Tom Bearden:  
 Yes, they deployed the first major weapons, not the first research test, but the first major weapons was deployed in April 1963. And the first test they used was to kill the USS Thresher, atomic submarine, underneath the water off the East Coast of the United States.

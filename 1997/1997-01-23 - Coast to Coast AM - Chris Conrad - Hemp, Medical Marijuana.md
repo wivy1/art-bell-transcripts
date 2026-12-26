@@ -1137,7 +1137,7 @@ No,
 We still need fiber for that. We're not energy self-sufficient, as far as I know.
 
 [01:57:13] Art Bell:  
-I have a question, law enforcement point of view. While we've got him on the line, sure. I think Chris, you would agree, we don't want people out driving cars stoned, right?
+I have a question, law enforcement point of view. While we've got him on the line, sure. I think, Chris, you would agree, we don't want people out driving cars stoned, right?
 
 [01:57:22] Chris Conrad:  
 Sure.

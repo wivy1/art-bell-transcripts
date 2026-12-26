@@ -2462,7 +2462,7 @@ That's clear. That's clear. You're giving your book away, so.
 Well, I mean, in a way, you know, if you just look at it from a selfish perspective, giving the book away will probably get me more money than if I tried to sell it. If that was really my interest.
 
 [02:24:14] Art Bell:  
-Well, I think Jim, when we finally get millionaire people like you, then we'll really be there. In the meantime, you're like starving artists.
+Well, I think, Jim, when we finally get millionaire people like you, then we'll really be there. In the meantime, you're like starving artists.
 
 [02:24:24] Jim Bell:  
 Well, I'm not starving at all. Matter of fact, I got a little bit of a break.

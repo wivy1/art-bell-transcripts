@@ -785,7 +785,7 @@ Can I ask you an off the wall question, John?
 Yes.
 
 [01:16:41] Art Bell:  
-Okay. If there are certain factors and history that fits into predictive capability, then John, have you ever wondered whether an accurately written computer software program, given the right question, might be able to review all of its stored history and whatever all factors you put into it, and actually make a prediction?
+Okay. If there are certain factors and history that fits into predictive capability, then, John, have you ever wondered whether an accurately written computer software program, given the right question, might be able to review all of its stored history and whatever all factors you put into it, and actually make a prediction?
 
 [01:17:10] John Hogue:  
 It is doesn't need to be even a computer. If you understand, if you, I will pose to you that if you have a intuition into the ways people are programmed to repeat the past and call it the future, it doesn't take a lot of clairvoyance to predict a lot of things. For instance, like the note I sent you for this show concerning this strange echo, karmic echo, 40-year cycle of events that happened back in the '60s. It seemed to be coming back again.

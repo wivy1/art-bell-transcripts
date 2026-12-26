@@ -1631,7 +1631,7 @@ All right, gotta go. Hold on.
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell on the CBC Radio Network. Now, once again, here's Art.
 
 [01:37:51] Art Bell:  
-Here I am, and here once again, well, in just a moment, is Richard C. Hoagland, Richard C. Hoagland. And now it gets a little more intriguing, and we're hearing something we've never heard before about a murder surrounding the Hubble Telescope, a computer operator. Well, okay, so Richard, you think that this man was killed for his knowledge or what he did?
+Here I am, and here once again, well, in just a moment, is Richard C. Hoagland, Richard C. Hoagland. And now it gets a little more intriguing, and we're hearing something we've never heard before about a murder surrounding the Hubble Telescope, a computer operator. Well, okay, so, Richard, you think that this man was killed for his knowledge or what he did?
 
 [01:38:15] Richard C. Hoagland:  
 Well, let me just tell you the facts, and you can draw your own conclusions.

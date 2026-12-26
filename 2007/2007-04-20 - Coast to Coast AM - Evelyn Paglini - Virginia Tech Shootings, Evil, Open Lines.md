@@ -80,7 +80,7 @@ Boy, that's Coast all the way.
 It is total classic Coast, so that'll be coming up tomorrow on Coast to Coast Live before Coast to Coast AM with you.
 
 [00:23:36] Art Bell:  
-There you have it. So if your affiliate doesn't have it yet, and you're going to miss what you just heard. So Ian, thank you, buddy.
+There you have it. So if your affiliate doesn't have it yet, and you're going to miss what you just heard. So, Ian, thank you, buddy.
 
 [00:23:44] Ian Punnett:  
 We'll always Streamlink it too. But thanks, Art, and I look forward to your show tomorrow too.

@@ -434,7 +434,7 @@ My God! We're gonna have a good time with Zahi, or what? Well, I wouldn't have t
 He'd probably find his way out.
 
 [00:24:30] Art Bell:  
-Yeah, he'd probably or he'd rise once again as he's been known to do. Yeah, it's terrible. So Robert, you've been holding this secret all this time since springtime.
+Yeah, he'd probably or he'd rise once again as he's been known to do. Yeah, it's terrible. So, Robert, you've been holding this secret all this time since springtime.
 
 [00:24:44] Robert Ghost Wolf:  
 We've been doing extensive research at the site and correlating the information, sending the information out so that we could get interpretations of what it was saying. And that takes a tremendous amount of time. It takes a long time to do the translations and the writings. The writings are Greek, from what we can tell, Greek from the period of between 500 to 200, 500 BC to 200 AD.

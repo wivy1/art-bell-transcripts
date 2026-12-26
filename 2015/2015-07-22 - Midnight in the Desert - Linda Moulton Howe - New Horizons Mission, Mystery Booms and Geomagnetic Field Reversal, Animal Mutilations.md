@@ -183,7 +183,7 @@ And we're going to get really good pictures.
 And if it's not close enough to have a small enough pixel definition in that first week of August, it begins to spiral down again. And in December, our Dawn spacecraft will be 235 miles above the surface of Ceres, the strange dwarf planet with a one single three-mile mountain. One.
 
 [00:39:45] Art Bell:  
-Okay. Well, you know Linda, that's close enough for our military satellites to read license plates. So
+Okay. Well, you know, Linda, that's close enough for our military satellites to read license plates. So
 
 [00:39:52] Linda Moulton Howe:  
 Lower than the ISS.

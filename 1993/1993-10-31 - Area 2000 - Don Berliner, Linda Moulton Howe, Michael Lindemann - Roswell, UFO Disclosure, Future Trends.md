@@ -1486,7 +1486,7 @@ All right, Don. It has been a very good interview, and again, I enjoy your cauti
 Well, if people want to contact the FUFOR if they're interested in what we're up to and like to participate in any way, they're welcome to write to us at post office box 277 Mount Rainier, Maryland. That's R A I N I E R, Maryland. 20712, and we'll send you information, and go from there.
 
 [01:46:38] Art Bell:  
-All right, lots of people left on the lines, but not lots of time. So Don, I'm going to simply say thank you. Thank you very much for the interview, and I'm not going to have a chance to get your fax number off the air here. Somebody else steps right in, but I will contact you, Don, and get your fax number. I'd be glad to send you this Associated Press story.
+All right, lots of people left on the lines, but not lots of time. So, Don, I'm going to simply say thank you. Thank you very much for the interview, and I'm not going to have a chance to get your fax number off the air here. Somebody else steps right in, but I will contact you, Don, and get your fax number. I'd be glad to send you this Associated Press story.
 
 [01:46:59] Don Berliner:  
 Okay, if it doesn't run in tomorrow's Washington Post.

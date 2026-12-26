@@ -1913,7 +1913,7 @@ Well, there's always somebody whose boss has a boss. You always got a boss, some
 Yeah, that's right.
 
 [02:14:00] Art Bell:  
-You do know Robert, don't you? How this sounds to everyone?
+You do know, Robert, don't you? How this sounds to everyone?
 
 [02:14:05] Robert D. Miles:  
 Well, I don't think it sounds that way to everybody.

@@ -2691,7 +2691,7 @@ Yeah.
 Well, you know, and I also would like to comment. I mean, he did send two emails to my public email address and he you know accused us of faking everything, which is whenever I hear this, it really makes me laugh because I mean we don't have time to fake anything and we don't have to. I mean there's so many things so many projects we'd like to work on that we don't have time for. That is really silly.
 
 [02:06:11] Art Bell:  
-Well Michael, didn't it bother you a little, Michael, that he said he agreed with every word of what I read at the opening of the segment that he agreed that weather control was going on but that Richard was a pathological liar with regard to the evidence that he put on the website?
+Well, Michael, didn't it bother you a little, Michael, that he said he agreed with every word of what I read at the opening of the segment that he agreed that weather control was going on but that Richard was a pathological liar with regard to the evidence that he put on the website?
 
 [02:06:28] Michael Bara:  
 Well yeah but I just want to say first of all I'm talking about Paul Dore there.

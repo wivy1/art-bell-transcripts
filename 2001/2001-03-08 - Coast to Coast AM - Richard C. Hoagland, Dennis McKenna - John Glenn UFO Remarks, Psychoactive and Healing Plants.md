@@ -1358,7 +1358,7 @@ Good morning, Art. Good morning, Dennis. Morning. God, I'm having a flashback.
 I bet.
 
 [02:24:39] Caller 7:  
-I was a runaway flower child in 1964. Became an electric acid test flower child Ken Kesey style, wound up in 1967 living on a hippie houseboat in the three boats down from Alan Watts. And everybody I knew who used psychedelic drugs were very brilliant, very intelligent, very creative people. Okay, I have over the years. I mean, in those days, I was a teenager, in my early 20s. I used lots and lots of psychedelics of all kinds: ayahuasca, psilocybin mushrooms, mescaline, peyote buttons, DMT, and DET. Which I'm sure Dennis, you know what DET is.
+I was a runaway flower child in 1964. Became an electric acid test flower child Ken Kesey style, wound up in 1967 living on a hippie houseboat in the three boats down from Alan Watts. And everybody I knew who used psychedelic drugs were very brilliant, very intelligent, very creative people. Okay, I have over the years. I mean, in those days, I was a teenager, in my early 20s. I used lots and lots of psychedelics of all kinds: ayahuasca, psilocybin mushrooms, mescaline, peyote buttons, DMT, and DET. Which I'm sure, Dennis, you know what DET is.
 
 [02:25:20] Dennis McKenna:  
 Mm-hmm. Diethyltryptamine.

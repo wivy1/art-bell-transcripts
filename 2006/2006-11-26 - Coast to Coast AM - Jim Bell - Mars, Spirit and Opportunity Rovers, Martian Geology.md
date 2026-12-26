@@ -1145,7 +1145,7 @@ Hi. Hi, Art Bell. How are you? Hi, hi, Professor Bell.
 Hey there, Steve.
 
 [02:22:51] Caller 11 (Steve):  
-I'm sure Art, you've gotten plenty of my fast blast messages. It is very hard to get you on the phone.
+I'm sure, Art, you've gotten plenty of my fast blast messages. It is very hard to get you on the phone.
 
 [02:22:59] Art Bell:  
 Well, here you are.

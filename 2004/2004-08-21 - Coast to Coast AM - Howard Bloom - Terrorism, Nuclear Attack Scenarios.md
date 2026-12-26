@@ -1610,7 +1610,7 @@ And I'm an expert in mass emotion, and this is definitely war, and a crusade of 
 Well, I hope we're doing that work. Wildcard line, you're on the air with Howard Bloom. Hi,
 
 [02:37:56] Caller 11 (Dave):  
-Hi, hi, Art, hi Howard. This is Dave in Christopher. As far as how angry would us Americans get? Well, I can tell you, sir, that as one angry American, if these people pulled this shot and started nuking our cities, not only do I believe that Pakistan should be retaliated upon, but when it comes right down to it, people that have been blundering through history for at least the past 300 years and have told us point blank, "We'll sell whatever we want to whomever we want," they should glow in the dark. I suggest we have a large order of French toast on the day that we're hit.
+Hi, hi, Art, hi, Howard. This is Dave in Christopher. As far as how angry would us Americans get? Well, I can tell you, sir, that as one angry American, if these people pulled this shot and started nuking our cities, not only do I believe that Pakistan should be retaliated upon, but when it comes right down to it, people that have been blundering through history for at least the past 300 years and have told us point blank, "We'll sell whatever we want to whomever we want," they should glow in the dark. I suggest we have a large order of French toast on the day that we're hit.
 
 [02:38:35] Art Bell:  
 Well, see, now you'll get that from a lot of people, but I'm not sure that you don't end up with some sort of complete Holocaust out of it. I mean, China's involvement, maybe what's left of the Soviet Union to some degree. God knows what could happen once they begin to fly. There's a lot of war-gamed scenarios, and most of them end about the same way, you know.

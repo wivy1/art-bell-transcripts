@@ -920,7 +920,7 @@ Okay, and that's what we know about. Imagine what we don't know about yet that m
 I have one other.
 
 [01:38:41] Leonard Horowitz:  
-I think Frank, your point is so beautifully taken. Why is it's only in the Buffalo News? Why don't we see it on ABC, CBS, NBC, CNN, and New York Times, Washington Post, and LA Times? This is incredible. Here we have a president of the United States willing to go solo and take our country into war that may, in fact, create entire war over the Middle East, and if not the entire world,
+I think, Frank, your point is so beautifully taken. Why is it's only in the Buffalo News? Why don't we see it on ABC, CBS, NBC, CNN, and New York Times, Washington Post, and LA Times? This is incredible. Here we have a president of the United States willing to go solo and take our country into war that may, in fact, create entire war over the Middle East, and if not the entire world,
 
 [01:39:06] Art Bell:  
 It may.

@@ -1069,7 +1069,7 @@ Well, my answer to that is that I also have experience in Masonry, though I am n
 Aha!
 
 [01:25:49] Art Bell:  
-So Jordan, you are genetically a Mason.
+So, Jordan, you are genetically a Mason.
 
 [01:25:52] Jordan Maxwell:  
 Yeah. Well, I've been connected to it for a long time. I've been connecting- I have been connected to it in that many members of my family have been Masons. I have ministers or priests in my family. I'm Italian background, so my like I said, my mother's uncle worked in the Vatican.

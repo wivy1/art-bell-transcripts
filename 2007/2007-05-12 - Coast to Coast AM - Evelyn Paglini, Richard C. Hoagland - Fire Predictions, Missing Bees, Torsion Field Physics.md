@@ -1491,7 +1491,7 @@ So you're suggesting that somebody at 19.5 wouldn't have the problem?
 Depending upon whether they're commercial or natural hives and the size of the comb and the resonant frequencies. I mean, this whole model goal fits together. It's testable. I'm not trying to prove this tonight. I'm trying to put an idea out there so others can help prove it.
 
 [02:08:59] Art Bell:  
-Right. No, I'm you there. All right, so Pat, you have a lot of bees.
+Right. No, I'm you there. All right, so, Pat, you have a lot of bees.
 
 [02:09:03] Caller 7 (Pat):  
 And they're so nice.
