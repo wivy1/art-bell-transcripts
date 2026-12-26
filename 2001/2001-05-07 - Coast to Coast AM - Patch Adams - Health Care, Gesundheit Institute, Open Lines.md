@@ -494,28 +494,34 @@ That kind of stuff.
 The thing is, though, see, if greed weren't there, even the transplants wouldn't cost that much. See, it's the greed that makes everything cost so much. Everyone wants their piece of the greed. If you know, if this really were a democracy, and if our tax dollars did not support multinational corporations and actually cared about people, then why doesn't this nation have a generic pharmaceutical company? First of all, if they just took the generics, if the government just took the generics, they could go down to say Angola prison, where there's 6,000 lifers, and create a beautiful place there to instead of making license plates, they could make generics and drop the bottom out of the pharmaceutical industry. They could then why don't they in fact create ten? We could call them complexes where they had biochemists and physiologists and geneticists, and they got together, and whatever they produced was for the people.
 
 [00:39:09] Art Bell:  
-Well, let me play the devil.
+Well, let me play the devil's-
 
 [00:39:10] Patch Adams:  
-Instead of
+Instead of-
 
 [00:39:10] Art Bell:  
-Let me play the devil's advocate with you for a second, all right? The argument would be, oh, but these wonderful drugs that we get, state of the art drugs that are developed, come because the pharmaceutical companies have all this money to do all this R&D to find them. That would be the argument.
+Let me play the devil's advocate with you for a second, all right? The argument would be, "Oh, but these wonderful drugs that we get, state-of-the-art drugs that are developed, come because the pharmaceutical companies have all this money to do all this R&D to find them." That would be the argument.
 
 [00:39:34] Patch Adams:  
-Well, if people actually went behind the scenes and looked at the politics and economics of pharmaceutical companies, They would hate what they see. We don't need these pharmaceutical companies. Again, if we decided to turn our society
+Well, if people actually went behind the scenes and looked at the politics and economics of pharmaceutical companies-
+
+[00:39:44] Art Bell:  
+Hmm.
+
+[00:39:45] Patch Adams:  
+They would hate what they see. We don't need- we don't need these pharmaceutical companies. Again, if we decided to turn our society-
 
 [00:39:55] Art Bell:  
-Yes
+Yes.
 
 [00:39:56] Patch Adams:  
-Towards one of compassion and generosity instead of power over and money
+Towards one of compassion and generosity instead of power over and money-
 
 [00:40:01] Art Bell:  
-Yes
+Yes.
 
 [00:40:01] Patch Adams:  
-Which now rules the world, in that world, we would be bragging about how little we made. We would be saying how no one in this town has seen violence in 50 years.
+Which now rules the world, in that world, we would- we would be bragging about how little we made. We would be saying how- how no one in this town has seen violence in 50 years.
 
 [00:40:17] Art Bell:  
 And do you think we would still brag as a nation that we come up with the best new drugs for whatever?

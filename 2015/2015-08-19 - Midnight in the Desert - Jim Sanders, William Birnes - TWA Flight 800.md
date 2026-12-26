@@ -470,22 +470,34 @@ Struggling,
 Very badly.
 
 [00:55:12] Art Bell:  
-Okay, there is a pix. You know, it pixelizes. Those are yeah pixelized squares. It doesn't take.
+Okay, there is a pix- you know, it pixelizes. Those are-
+
+[00:55:15] William Birnes:  
+Yeah.
+
+[00:55:15] Art Bell:  
+Pixelized squares. It doesn't take-
 
 [00:55:18] Jim Sanders:  
-We went to the stills that we lifted off of.
+Yeah, that's why we went to the stills that we lifted off of there, because-
 
 [00:55:20] Art Bell:  
-Well, that's right. It doesn't take anything away from it. You can still clearly see what's going on. I just was curious because this is a gotcha video. It's
+Well, that's right. It doesn't take anything away from it. You can still clearly see what's going on. I just was curious because this is a gotcha video. It's a gotcha video.
 
 [00:55:30] Jim Sanders:  
-Gotcha video, so right and there is I can of course I couldn't back in 1997 I couldn't figure out what the government was going to say on the red residue and they obviously couldn't either because it took them about 72 hours before they go well we can't lose it we don't have anything better you know and they ran with it my belief is they were softening up the dominant media to take that line of nonsense but that's just me
+Very, very much so. Right. And there is- I cannot- of course I couldn't- back in 1997 I couldn't figure out what the government was going to say on the red residue, and they obviously couldn't either, because it took them about 72 hours before they go, "Well, we can't lose it. We don't have anything better," you know, and they ran with it. My belief is, is they were softening up the dominant media to take that line of nonsense. But that's just me.
 
 [00:56:00] Art Bell:  
-Yeah so we're probably headed for trouble here huh
+Yeah, so we're probably headed for trouble here, huh?
 
 [00:56:04] Jim Sanders:  
-Yeah well it'll be interesting at least you'll see your tax money at work and hopefully they'll come up with something really, really clever but since they can't produce any document out of because they ask for you if I've got the documents saying from the FBI in New York, from the TWA 800 investigation, we want an analysis of what this is. Yeah, and so it came. The analysis came back. I can prove it came back because I've got the documentation proving it came back. I just don't have the document documentation itself, and I asked specifically for it. And they closed out my request. When you close out a request, it means that's all there is. There ain't no more. And that's when I filed the appeal. And they have till the end of October to either produce it, say they aren't going to give it to me, or they can't find it.
+Yeah well it'll be interesting at least you'll see your tax money at work and hopefully they'll come up with something really, really clever but since they can't produce any document out of because they ask for you if I've got the documents saying from the FBI in New York, from the TWA 800 investigation, we want an analysis of what this is. Yeah, and so it came. The analysis came back. I can prove it came back because I've got the documentation proving it came back. I just don't have the document documentation itself, and I asked specifically for it. And they closed out my request. When you close out a request, it means that's all there is. There ain't no more. And that's when I filed the appeal.
+
+[00:56:51] Art Bell:  
+Mm.
+
+[00:56:52] Jim Sanders:  
+And they have till the end of October to either produce it, say they aren't going to give it to me, or they can't find it.
 
 [00:56:59] Art Bell:  
 Okay. Have you had this? Has this film been privately analyzed?
@@ -548,13 +560,49 @@ Yeah, two National Guard pilots, Bauer and I can't remember the guy, Myers, Frit
 Oh my God! Do either of you recall that Pierre Salinger held a press conference, apparently or allegedly, to reveal evidence that it had been shot down by a U.S. missile, and that was within this? Karen from Toronto thinks it was a day or so after.
 
 [01:02:52] William Birnes:  
-Yes, and boy, do we, because here's the backstory on that. Pierre Salinger basically had radar; he had satellite imagery that showed the plane had been shot down, and his son was a producer at HBO. So as the book is coming out, Pierre Salinger's son, this is incredible what the FBI did. Pierre Salinger's son contacts us, and I actually set up a deal for an HBO movie with the producer who purchased the rights to Day After Roswell. So it was that company that was going to make this motion picture. Wow. With Pierre Salinger and Jim Sanders. Well, the FBI, because it was seizing material from Jim's mailbox, gets a hold of the contract that was FedExed out from HBO. So what they do is they subpoena a motion picture producer. Now this is a major guy at a major law firm in Century City. So they so so they basically sit this guy down, read him the Riot Act, and I had to walk into his office the next day. This guy is like furious with rage. I never want to have to go through what I went through with the FBI again. This deal is dead. You and Pierre Salinger can go anywhere else you want
+Yes.
+
+[01:02:52] Jim Sanders:  
+Yeah, I-
+
+[01:02:52] William Birnes:  
+And boy, do we-
+
+[01:02:53] Jim Sanders:  
+Yeah.
+
+[01:02:53] William Birnes:  
+Because here's the backstory on that. Pierre Salinger basically had radar; he had satellite imagery that showed the plane had been shot down, and his son was a producer at HBO.
+
+[01:03:07] Art Bell:  
+Huh.
+
+[01:03:07] William Birnes:  
+So as the book is coming out, Pierre Salinger's son- this is incredible what the FBI did. Pierre Salinger's son contacts us, and I actually set up a deal for an HBO movie with the producer who'd purchased the rights to Day After Roswell. So it was that company that was going to make this motion picture-
+
+[01:03:32] Art Bell:  
+Wow.
+
+[01:03:32] William Birnes:  
+With Pierre Salinger and Jim Sanders. Well, the FBI, because it was seizing material from Jim's mailbox, gets a hold of the contract that was FedExed out from HBO. So what they do is they subpoena a motion picture producer. Now this is a major guy at a major law firm in Century City.
+
+[01:03:58] Art Bell:  
+Right.
+
+[01:03:58] William Birnes:  
+So they- so they basically sit this guy down, read him the Riot Act, and I had to walk into his office the next day. This guy is like furious with rage. "I never want to have to go through what I went through with the FBI again. This deal is dead. You and Pierre Salinger can go anywhere else you want to."
 
 [01:04:19] Art Bell:  
-To. Yeah, I get that reaction. I
+Yeah, I get that reaction. I understand.
 
 [01:04:21] Jim Sanders:  
-Understand. Yeah, that that that movie guy called me up that day and said, Sanders, I'm in the entertainment business, not the confrontation business. I'm sending you a letter canceling all of our contracts. So there went hundreds and hundreds of thousands of dollars that I desperately needed at that time to keep my fight going against the feds. But they muscled in there, and the guy backed out as was reasonable. I can't say anything bad about him for doing that. But I got to say, I got to know Pierre fairly well for a period of time after all the dust settled on this, and he is now deceased. So I can tell you something that he told me then, but that I couldn't tell you while he was alive.
+Yeah, that movie guy called me up that day and said, "Sanders, I'm in the entertainment business, not the confrontation business.
+
+[01:04:31] Art Bell:  
+Mm.
+
+[01:04:31] Jim Sanders:  
+I'm sending you a letter canceling all of our contracts." So there went hundreds and hundreds of thousands of dollars that I desperately needed at that time to keep my fight going against the feds. But they muscled in there, and the guy backed out as was reasonable. I can't say anything bad about him for doing that. But I got to say, I got to know Pierre fairly well for a period of time after all the dust settled on this, and he is now deceased. So I can tell you something that he told me then, but that I couldn't tell you while he was alive.
 
 [01:05:04] Art Bell:  
 Okay.
@@ -863,7 +911,13 @@ All right, hello.
 Hello.
 
 [01:28:28] Caller 6 (Kurt):  
-Hey. Good evening. Which one of you mentioned was this another email server scam? Are you blaming the Clintons for doing this? How could you do that on the air? Just throw that out there like that, and you watch Fox News are the worst program on the news. They lie like dogs. And who the heck do you think you are blaming the Clinton? Is this another email server problem? You
+Hey.
+
+[01:28:28] Jim Sanders:  
+Good evening.
+
+[01:28:29] Caller 6 (Kurt):  
+Which one of you mentioned, "Was this another email server scam?" Are you blaming the Clintons for doing this? How could you do that on the air? Just throw that out there like that, and you watch Fox News are the worst program on the news. They lie like dogs. And who the heck do you think you are blaming the Clinton? Is this another email server problem? You-
 
 [01:28:51] Art Bell:  
 Are you just making a fool of yourself, or do you actually have something to say? I think it's the former.
@@ -1178,7 +1232,13 @@ Digitals, some digitals will enhance the light, even if there's a little bit of 
 What you look well, I've seen the whole video, all the 20 minutes of it, as well as obviously as well as this. And what you're seeing is this pastiche of this guy swinging the camera back and forth. And believe me, we saw some videos on UFO hunters that you would fall on your face laughing because the person actually didn't even know which end of the camera to look into when he was shooting the video. And that's what consumer grade hand cameras do.
 
 [01:52:24] Jim Sanders:  
-This is a CD-ROM from 1996, too. You got to remember this. This wasn't a professional camera. It wasn't a professional cameraman. It was amateur work and an old technology. That again, whether it was the original or number eleven that they had copied, that I got a copy of. It's the original to us that you're seeing something that the outfit here in Las Vegas thought and I thought was a good idea to get something that kind of shows a summary of what the
+This is a CD-ROM from 1996, too. You got to remember this. This wasn't a professional camera. It wasn't a professional cameraman. It was amateur work and an old technology that- again, whether it was the original or- or number eleven that they had copied that I got a copy of, it's the original to us, that you're seeing something that the outfit here in Las Vegas thought and I thought was a good idea to get something that kind of shows a summary of what-
+
+[01:52:53] Caller 15:  
+Yeah.
+
+[01:52:54] Jim Sanders:  
+What the-
 
 [01:52:54] Caller 15:  
 It just kind of looked funny because when you're watching that video, like I said, it looks like the end is the beginning because still you have the blue skies, you still have all that, and the end, the beginning on from the video is the end.

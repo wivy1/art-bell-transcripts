@@ -566,22 +566,22 @@ Yeah. I didn't know if I could say that or not.
 Oh, sure you can say it. Sure you can.
 
 [00:33:06] Hank Cohen:  
-Yeah, sorry if we weren't supposed to, but we did it. We're doing a big tie-in. It starts. I think it starts next month or next week on with MTV and Gavin because music has become such an important part of this show and and
+Yeah, sorry if we weren't supposed to, but we did a- we're doing a big tie-in. It starts- I think it starts next month, or next week, on- with MTV and Gavin, because music has become such an important part of this show, and-
 
 [00:33:19] Art Bell:  
 It is.
 
 [00:33:20] Hank Cohen:  
-All that credit goes to well John Masius, our executive producer, of course, but Stewart Copeland who writes this wonderfully imaginative music in a program that music really does sometimes help shape the mood for what
+All that credit goes to, well, John Masius, our executive producer, of course, but Stewart Copeland, who writes this wonderfully imaginative music in a program that music really does sometimes help shape- shape the mood for what-
 
 [00:33:34] Art Bell:  
-Boy does it ever
+Boy, does it ever.
 
 [00:33:34] Hank Cohen:  
-The actors are doing
+What the actors are doing.
 
 [00:33:35] Art Bell:  
-Does it ever
+Does it ever.
 
 [00:33:37] Ellen Muth:  
 You know I'm sure everyone who's listening has seen the making of a film and they show the rough cut where you don't hear the music. And it really does affect you emotionally because you find if you take the music away, the scene is completely different. I mean, I've seen director's cut and producer's cut of the show, which is before the special effects and before the music, and you just don't feel as much as you do if there's music in the background.
@@ -1663,13 +1663,49 @@ Well, figure out how to capture it. I mean, isn't that going to be the key?
 That's one of the goals. But figuring out what it is and where it's coming from is like ahead of everything for me. I want to know where it's coming from.
 
 [01:39:40] Caller 8 (Jason):  
-Absolutely. I'm just like you. I would too. Art, thanks for updating me on that. Let me just say that I felt blue and sad all day long, and you know, like my mind kept going back to 9/11, and it really, really did have an impact, and I truly believe that there's a group psychological aspect to the whole country
+Absolutely. I'm just like you. I would too. Art, thanks for updating me on that. Let me just say that I felt blue and sad all day long, and-
+
+[01:39:48] Art Bell:  
+Yeah.
+
+[01:39:48] Caller 8 (Jason):  
+And, you know, like my mind kept going back to 9/11, and it really, really did have an impact, and I truly believe that there's a group psychological aspect to the whole country feeling the same thing.
 
 [01:39:59] Art Bell:  
-Feeling. There's something about it. I but I when I watched the coverage and the airplanes going into the buildings on CNN earlier today, I it's like I could only take about a minute of it, and I can't take it. I said, you know, this is too much, and so I'm just curious whether other people feel that way. Kind of like it's so emotional that when you see it, it's like
+And there's something about it. I- but I- when I watched the coverage and the airplanes going into the buildings on CNN earlier today, I- it's like I could only take about a minute of it, and I-
+
+[01:40:07] Caller 8 (Jason):  
+I can't take it either.
+
+[01:40:08] Art Bell:  
+I said, you know, "This is too much." And so I'm just curious whether other people feel that way. Kind of like it's so emotional that when you see it, it's like-
 
 [01:40:18] Caller 8 (Jason):  
-Art. I haven't watched anything. I was only listening to the radio because I was working, but even that was it's too evocative of. I just keep going back to that day, that morning when I heard about it from a call from a girlfriend of mine, and it was horrifying. She was horrified, and it just set me into it. And I saw it when the second plane went in, and it was just it's terrible. I mean, it's a terrible, terrible thing, and it's a very, very sad day to pass through it. But maybe it'll make us stronger by going through it every day, one step forward in the future.
+Art, I haven't watched anything. I was only listening to the radio because I was working, but even that was- it's too evocative of- I just keep going back to that day-
+
+[01:40:26] Art Bell:  
+Yeah.
+
+[01:40:26] Caller 8 (Jason):  
+That morning when-
+
+[01:40:27] Art Bell:  
+Yeah.
+
+[01:40:27] Caller 8 (Jason):  
+I heard about it-
+
+[01:40:28] Art Bell:  
+Yeah.
+
+[01:40:28] Caller 8 (Jason):  
+From a call from a girlfriend of mine. And I-
+
+[01:40:29] Art Bell:  
+I know.
+
+[01:40:30] Caller 8 (Jason):  
+And- and it was, you know, it was horrifying. She was horrified, and it just set me into it. And I saw it when the second plane went in, and it was just it's terrible. I mean, it's a terrible, terrible thing, and it's a very, very sad day to pass through it. But maybe it'll make us stronger by going through it every day, one step forward in the future.
 
 [01:40:47] Art Bell:  
 I very much appreciate your call.
@@ -1678,7 +1714,7 @@ I very much appreciate your call.
 Thank you very much for taking me.
 
 [01:40:49] Art Bell:  
-And you know, we should talk. Perhaps we should talk about the current political situation. In a sense, to me, it looks like Kerry's campaigning is campaign is imploding. I wonder if you have that same sense, and he's campaigning on these war records and all the rest of it. When you know we were in a discussion last night about this, and he's kind of imploding because he doesn't have much of a message. Kerry doesn't seem to have much of a message anyway, one that seems to be resonating with the people. And I wonder why he's not doing more of an anti-war campaign. I wonder why he's not challenging the president in that specific arena instead of arguing about old military records, which I don't think is going to move the American people one way or the other in the end. You've got to wonder why he hasn't made it about the war, unless he's supportive of the war. Anyway, watching the whole campaign unfold in front of our eyes is kind of interesting, and watching what's going on right now is kind of interesting. I'm very much interested in politics, but not particularly interested in either one of the candidates to be not on fire about either one of the candidates. I love political elections where I can really be on fire about a candidate, but in this particular election, I'm just not on fire either way. I'm sort of sitting back and watching it in a kind of a detached way. International line, you're on the air. Hello.
+Thank you. And you know, we should talk. Perhaps we should talk about the current political situation. In a sense, to me, it looks like Kerry's campaigning is campaign is imploding. I wonder if you have that same sense, and he's campaigning on these war records and all the rest of it. When you know we were in a discussion last night about this, and he's kind of imploding because he doesn't have much of a message. Kerry doesn't seem to have much of a message anyway, one that seems to be resonating with the people. And I wonder why he's not doing more of an anti-war campaign. I wonder why he's not challenging the president in that specific arena instead of arguing about old military records, which I don't think is going to move the American people one way or the other in the end. You've got to wonder why he hasn't made it about the war, unless he's supportive of the war. Anyway, watching the whole campaign unfold in front of our eyes is kind of interesting, and watching what's going on right now is kind of interesting. I'm very much interested in politics, but not particularly interested in either one of the candidates to be not on fire about either one of the candidates. I love political elections where I can really be on fire about a candidate, but in this particular election, I'm just not on fire either way. I'm sort of sitting back and watching it in a kind of a detached way. International line, you're on the air. Hello.
 
 [01:42:31] Caller 9:  
 Hello, Art. How are you?

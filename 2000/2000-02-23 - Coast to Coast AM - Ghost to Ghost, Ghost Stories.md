@@ -2349,22 +2349,28 @@ Right.
 And I was freaking out. And I said, "Okay, get a hold of yourself." And I had gone into certain studies to deal with this sensitivity that I had, and I said confront it because that which you can't confront can own you.
 
 [02:00:10] Art Bell:  
-And so
+Mm.
 
 [02:00:11] Caller 19:  
-I did, and I said, "Who are you, and what are you doing here?"
+And so I did, and I said, "Who are you, and what are you doing here?"
 
 [02:00:16] Art Bell:  
-And
+And?
 
 [02:00:18] Caller 19:  
-Now I didn't hear a voice, but it was concepts that came at me, and I found out who it was and why they were
+Now, I didn't hear a voice, but it was concepts that came at me.
+
+[02:00:23] Art Bell:  
+Mm-hmm.
+
+[02:00:23] Caller 19:  
+And I found out who it was and why they were there.
 
 [02:00:26] Art Bell:  
-There. And
+And?
 
 [02:00:27] Caller 19:  
-And there was nothing to be afraid of. It was
+And there was nothing to be afraid of. It was-
 
 [02:00:30] Art Bell:  
 Well, who was it and why were they there?

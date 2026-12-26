@@ -545,22 +545,40 @@ So, do these hybrids? Do you believe either one of you these hybrids know what t
 Well, well, just in terms of some of the material covered in the book, that's a very good question to know exactly what they know about their own origin and physical makeup. We don't really know that, but there is some reason to believe that they're a little bit conflicted on that issue as to exactly who or what they are.
 
 [01:07:19] Art Bell:  
-Do you do have either one of you interviewed anybody who claims to be a hybrid or that you suspect of being a hybrid?
+Do you- have either one of you interviewed anybody who claims to be a hybrid or that you suspect of being a hybrid?
 
 [01:07:27] David Jacobs:  
-I have not. I've had people call me up and tell me that they think that their roommate is a hybrid, you know. And and one time I had a woman call me up who actually was a professor at a major university and told me her roommate was a hybrid, and and she made a really good case, I must say. In
+I have not. I've had people call me up and tell me that they think that their roommate is a hybrid, you know. And one time I had a woman call me up who actually was a professor at a major university-
+
+[01:07:39] Art Bell:  
+Mm-hmm.
+
+[01:07:40] David Jacobs:  
+And told me her roommate was a hybrid, and- and she made a really good case, I must say.
 
 [01:07:45] Art Bell:  
-In what way? How?
+In- in what way? How?
 
 [01:07:46] David Jacobs:  
-Well, her her her she was very very strange person and who didn't know certain basic things about normal life and and was just you know just was very very it was very odd. But but this was just on the phone and I didn't you know was it was thousands of miles away and I couldn't just go out there and start investigating it. And but I've had other people who say that they have seen hybrids that they have that they have had relationships with hybrids who actually held down jobs and that sort of thing and these people are solid citizens who are not prone to fantasy or to lying and and and so you know there there there is a situation in which hybrids you know can kind of live these sort of normal lives but but ultimately I guess the question is is what's the purpose of this why are these hybrids you know being produced in a sense
+Well, her- her- she was this very, very strange person, and who didn't know certain basic things about normal life and- and was just, you know, just was very, very- it was very odd. But- but this was just on the phone, and I didn't, you know, was- it was thousands of miles away, and I couldn't just go out there and start investigating it. And- but I've had other people who say that they have seen hybrids, that they have- that they have had relationships with hybrids who actually held down jobs and that sort of thing, and-
+
+[01:08:18] Art Bell:  
+Mm-hmm.
+
+[01:08:19] David Jacobs:  
+And these people are solid citizens who are not prone to fantasy or to lying. And- and so, you know, there- there is a situation in which hybrids, you know, can kind of live these sort of normal lives. But- but ultimately, I guess the question is, is what's the purpose of this? Why are these hybrids, you know, being produced-
 
 [01:08:46] Art Bell:  
-Yes
+Yes.
+
+[01:08:46] David Jacobs:  
+In a sense?
+
+[01:08:46] Art Bell:  
+Yes.
 
 [01:08:47] David Jacobs:  
-And my own research has led to the conclusion that what we're going to be seeing is is a lot more of what Budd has described and and that this ultimately might be a program of integration into the society by the hybrids and not necessarily by the aliens, but almost certainly by the hybrid. So at least that's that's where the evidence seems to.
+And my own research has led to the conclusion that what we're going to be seeing is is a lot more of what Budd has described and and that this ultimately might be a program of integration into the society by the hybrids and not necessarily by the aliens, but almost certainly by the hybrids. At least that's where the evidence seems to lead.
 
 [01:09:15] Art Bell:  
 But they would they would be serving... Wouldn't it be logical to presume they would be serving the aliens' purpose, whatever that might be?
@@ -832,16 +850,22 @@ All right, give me an example from any abduction case you care to call back to m
 Well, you know, I'll go back to this call that that Hopkins gave me back in 1983 when he told me this amazing story about how they had this this woman saw this strange baby and they had her put this baby up to the baby's breast. And this was one of my favorite stories because at that time in 1983 or 84, whenever was, I mean, this this was we were just beginning to learn about this subject and we really didn't know much about it at all, and I remember thinking this is the just the strangest most bizarre thing I ever I ever heard in my life and I I said about I said you know did she tell them that when they told her to put the baby up to her breast to feed the baby that this this can't be done she's not pregnant she's not lactating she just can't feed the baby that's not how human beings work, and he said well yes she did she said that she couldn't feed the baby but they forced her to put the baby up to her breast anyway
 
 [01:34:18] Art Bell:  
-Yeah
+Yeah.
 
 [01:34:19] David Jacobs:  
-And I thought to myself gosh that's that's that is so bizarre that we will never if this is true we will never be able to communicate with these beings because they value form over function, the form is putting the baby up to the breast, and the function is feeding the baby. But there is no way to feed the baby, and therefore their style of thinking is very, very different than ours.
+And I thought to myself, "Gosh, that's- that's- that is so bizarre that we will never- if this is true, we will never be able to communicate with these beings because they value form over function." The form is putting the baby up to the breast, and the function is feeding the baby. But there is no way to feed the baby, and therefore their style of thinking is very, very different than ours.
 
 [01:34:45] Art Bell:  
-Well, what do you conclude from that? I mean, what is it, symbology or
+Well, what do you conclude from that? I mean, what-
+
+[01:34:47] David Jacobs:  
+Well-
+
+[01:34:48] Art Bell:  
+Is it symbology, or-
 
 [01:34:50] David Jacobs:  
-No? It was nothing of the sort. It was just that we didn't know. What we learned later on is that there's a procedure that takes place on the table or early on in the abduction phenomenon, which stimulates lactation, and whether a woman knows it or not, she is in fact lactating, and the baby will feed.
+No. It was nothing of the sort. It was just that we didn't know. What we learned later on is that there's a procedure that takes place on the table or early on in the abduction phenomenon, which stimulates lactation, and whether a woman knows it or not, she is in fact lactating, and the baby will feed.
 
 [01:35:04] Art Bell:  
 Do you think for the simple traditional reason? I mean, humans have always thought that breastfeeding has all kinds of advantages for a child, a breastfed child has advantages over a non-breastfed child. Certain nutrients and protections against viruses and blah blah blah. I don't know. There's supposed to be advantages. We've certainly always thought that. Any any reason to believe that it was any any different with them? In quotes,

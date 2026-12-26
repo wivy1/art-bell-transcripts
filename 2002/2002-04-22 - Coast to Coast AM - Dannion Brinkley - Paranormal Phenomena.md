@@ -627,22 +627,40 @@ No, that's really interesting
 Because everything is connected in an energy field, like we float in this.
 
 [00:38:59] Art Bell:  
-Okay, did you at that point have the kind of consciousness that would allow you to say to yourself, "Wow, look at me, look at them. I'm lying there, and look at them. And what's happened? I mean, were you thinking at that? Did you have that kind of rational thought process at that time? Or you were no, just sort of detached, not even thinking about it, watching?
+Okay, did you at that point have the kind of consciousness that would allow you to say to yourself, "Wow, look at me, look at them. I'm lying there, and look at them. And what's happened?" I mean, were you thinking at that- did you have that kind of rational-
+
+[00:39:18] Dannion Brinkley:  
+No.
+
+[00:39:18] Art Bell:  
+Thought process at that time? Or you were-
+
+[00:39:20] Dannion Brinkley:  
+No.
+
+[00:39:20] Art Bell:  
+No? Just sort of detached-
+
+[00:39:22] Dannion Brinkley:  
+Detached.
+
+[00:39:22] Art Bell:  
+Not even thinking about it, watching?
 
 [00:39:23] Dannion Brinkley:  
-Just detached observation. Where I was, where I was comfortable and safe. And remember, my mindset-if I wasn't on fire and burning
+Just detached observation. Where I was, where I was comfortable and safe. And remember, my mindset- if I wasn't on fire and burning-
 
 [00:39:31] Art Bell:  
-And in pain, yeah-and
+And in pain, yeah.
 
 [00:39:32] Dannion Brinkley:  
-I'm in a place where I can see all
+And I'm in a place where I can see all this stuff-
 
 [00:39:34] Art Bell:  
-This. It's a better place to be.
+That's a better place to be.
 
 [00:39:35] Dannion Brinkley:  
-Yeah. Who cares? I didn't even think about. I was dead until I got to the panoramic life review. I never knew I was dead. I had no background. This experience. I mean, I was a reality-based person. I'm that today.
+Yeah. Who cares? I didn't even think about I was dead until I got to the panoramic life review. I never knew I was dead. I had no background. This experience. I mean, I was a reality-based person. I'm that today.
 
 [00:39:47] Art Bell:  
 All right. So, did you remain there until the emergency crew arrived, or what?
@@ -1581,28 +1599,34 @@ I started to build dannion dot com because I took these predictions and had them
 How many predictions, roughly?
 
 [01:43:01] Dannion Brinkley:  
-117. There were about 321, but 117 major things that I had to you know what Art I had to remember these things and how I could structure and see it. I said that I saw the Syrians and the Chinese building rockets of biological waste and technology and I mean biological warfare and technology and and you know that sounds pretty pretty weird. Well,
+117. There were about 321, but 117 major things that I had to- you know what, Art? I had to remember these things and how I could structure and see it. I said that I saw the Syrians and the Chinese building rockets of biological waste and technology and- I mean, biological warfare and technology. And, you know, that sounds pretty, pretty weird.
 
 [01:43:28] Art Bell:  
-But
+Well, all right.
 
 [01:43:29] Dannion Brinkley:  
-In 1993 the Golan Heights, where they were manufacturing an airplane for the Chinese, an agreement was signed between the Chinese and the Israelis. But the factory was near the Golan Heights, so I may have missed it because I said it was Syrians in 1993 because it was the Golan Heights. And I don't even count those art. I don't count those. I just count the ones, and if it's cross-reference, it's about an 84 or 85% accuracy without me rationalizing anything. And I'm going to publish them and create a whole website about that because I need to get that out. But that's not the most important. The most important was that these were things that were guidelines that would tell me where I was in the course of what I didn't realize they were going to dump off on me to come back and to take these the two first two near death experiences were really about the centers, you know they weren't really they weren't really interested in Dannion Brinkley, they were interested in
+But in 1993, in the Golan Heights, where they were manufacturing an airplane for the Chinese, an agreement was signed between the Chinese and the Israelis. But the factory was near the Golan Heights, so I may have missed it because I said it was Syrians in 1993 because it was the Golan Heights. And I don't even count those, Art. I don't count those. I just count the ones, and if it's cross-reference, it's about an 84 or 85% accuracy without me rationalizing anything. And I'm going to publish them and create a whole website about that because I need to get that out. But that's not the most important. The most important was that these were things that were guidelines that would tell me where I was in the course of what I didn't realize they were going to dump off on me to come back and to take these- the two- first two near-death experiences were really about the centers. You know, they weren't really- they weren't really interested in Dannion Brinkley. They were interested in-
 
 [01:44:30] Art Bell:  
-No Dan you know it had obviously already been decided that you were coming back and and that's obvious yeah but sure 20/20 vision from here with your story obviously you were going back and they were preparing you and giving you information for a reason
+No, Dan, you know, it had obviously already been decided that you were coming back, and that's-
+
+[01:44:39] Dannion Brinkley:  
+I didn't know that.
+
+[01:44:40] Art Bell:  
+And that's obvious. Yeah, but sure, 20/20 vision from here, with your story, obviously you were going back, and they were preparing you and giving you information for a reason.
 
 [01:44:50] Dannion Brinkley:  
-Exactly
+Exactly.
 
 [01:44:51] Art Bell:  
-And that reason wasn't to go on up it was to come back
+And that reason wasn't to go on up. It was to come back-
 
 [01:44:55] Dannion Brinkley:  
-Exactly
+Exactly.
 
 [01:44:56] Art Bell:  
-To what you were viewing or had viewed
+To what you were viewing or had viewed.
 
 [01:44:58] Dannion Brinkley:  
 And to know the time frame when things would unfold, either to give me confidence and security, because it just happened to me, Art. I didn't have to ever tell anybody. You know how many people had this same experience that's out there that just that well can't tell it because how crazy everybody will think they are. Well, I don't mind people thinking I'm crazy. I've been through this three times, and I've watched this and I've watched three near-death experiences, three panoramic life reviews, and I've also watched me grow. You know, like us. You know, the relationship. I'm growing too because I reach out to try to understand this stuff like everybody else out there. And if we don't understand death, we can't help our moms and dads and friends. So we got to understand it.
@@ -2064,10 +2088,16 @@ Absolutely, Art. I could move objects in those early years. I mean, there are le
 Is it continuing to fade?
 
 [02:20:07] Dannion Brinkley:  
-Well, to a certain point, thank God. Now I only know 90% of everybody's business, you know, but I don't have the power of the mind skills that I had when I could move objects and I could you know affect electricity. These are things in the first two years, like seventy six and seventy seven, I could do. I could change and put my hand over watches and like LED watches, not like you know like making watches stop or start. It have to be electronic. But those things have subsided. But the intuitive thing is, since I focus so much in end of life care, I believe that I can teach people how to do what I do. That's what Dannion dot com is about, and that's what you allow me to talk about. I because
+Well, to a certain point, thank God. Now I only know 90% of everybody's business, you know, but I don't have the power of the mind skills that I had when I could move objects and I could, you know, affect electricity. These are things in the first two years, like seventy-six and seventy-seven-
+
+[02:20:27] Art Bell:  
+Yeah.
+
+[02:20:27] Dannion Brinkley:  
+I could do. I could change and put my hand over watches and, like, LED watches, not like, you know, like making watches stop or start. It'd have to be electronic. But those things have subsided. But the intuitive thing is, since I focus so much in end of life care, I believe that I can teach people how to do what I do. That's what Dannion dot com is about, and that's what you allow me to talk about. I- because it-
 
 [02:20:51] Art Bell:  
-How do you think that you can really teach people to do what you do without them having had the profound experience that you
+How do you think that you can really teach people to do what you do without them having had the profound experience that you-
 
 [02:21:01] Dannion Brinkley:  
 Compassion in action. I mean, you know, just the foundation and the trainings. They really are the mat. They disguise. I want everybody to be Harry Potter. I want everybody to have and feel that place.
