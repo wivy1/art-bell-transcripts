@@ -555,11 +555,17 @@ That's right.
 [00:43:51] Brendan Cook:  
 Oh, it is easily over half. I mean the amount. I can't count the number of emails we get from people saying at first, you know, I just don't buy this.
 
-[00:44:01] Unknown Speaker 1:  
+[00:44:01] Art Bell:  
 Yeah.
 
 [00:44:01] Brendan Cook:  
-You know this is nuts. Yeah. And I'll email back and say, all we're saying is if you don't believe it, go try it for yourself and see what happens.
+You know this is nuts.
+
+[00:44:03] Art Bell:  
+Yeah.
+
+[00:44:03] Brendan Cook:  
+And I'll email back and say, all we're saying is if you don't believe it, go try it for yourself and see what happens.
 
 [00:44:10] Art Bell:  
 Well said. Well, very well said. Listen, let me do my break before I forget it, which I'm famous for doing. So stay right there, and we'll be right back.
@@ -876,7 +882,7 @@ What?
 [00:58:38] Roger McBeath (recording):  
 I'll show you something freaky.
 
-[00:58:40] Unknown Speaker 2 (recording):  
+[00:58:46] Art Bell:  
 Huh.
 
 [00:58:52] Art Bell:  
@@ -914,6 +920,9 @@ What?
 
 [00:59:27] Roger McBeath (recording):  
 I'll show you something freaky.
+
+[00:59:38] Art Bell:  
+Yeah.
 
 [00:59:40] Art Bell:  
 Yeah, that's the best I'd be able to do. That too is I'm getting big. Interesting.
@@ -976,9 +985,24 @@ Right?
 And it almost sounds like the same voice as before, but this time she says, "I'm really warm."
 
 [01:01:12] Art Bell:  
-Huh. All right. Here we go. Listen carefully. You're you're trying to hear. I'm really warm at the end. We'll talk a little bit about that. About trying to hear something. Yeah. War. I'm getting warm. No question about that. I think that was quite clear. Even though the echo was definitely there, that's really weird. The fact that the echo is there is really weird. That does almost nail it down, doesn't it? That it's an actual audible imprint that we're getting. Now they've gone to condenser mics, which are famously more sensitive than other types they have used in the past. So you will hear again. I think they're right. I'm getting warm. Now there is always the question of whether they heard I'm really warm. And you know they just told you essentially what to hear, and so that's what you hear. Your brain, of course, tries to make sense out of something that apparently does not make sense. That's what we do with it. Our brains do that. If I were to show you a picture of some random clouds, if you sat there and looked at it long enough, you would say, "Well, gee, that looks like a rabbit," or " It looks like..." Well, it works the same way with audio. If it is suggested to you that you will hear something, you hear it. Again, see if you hear. I'm getting, or rather, I'm really warm. Listen carefully.
+Huh. All right. Here we go. Listen carefully. You're you're trying to hear. I'm really warm at the end. We'll talk a little bit about that. About trying to hear something.
 
-[01:02:59] Unknown Speaker 3 (recording):  
+[01:01:23] Barbara McBeath (recording):  
+Does anyone want to say anything to us or talk to us?
+
+[01:01:30] Art Bell:  
+Huh.
+
+[01:01:35] Art Bell:  
+Yeah.
+
+[01:01:37] Art Bell:  
+Yeah. War. I'm getting warm. No question about that. I think that was quite clear. Even though the echo was definitely there, that's really weird. The fact that the echo is there is really weird. That does almost nail it down, doesn't it? That it's an actual audible imprint that we're getting. Now they've gone to condenser mics, which are famously more sensitive than other types they have used in the past. So you will hear again. I think they're right. I'm getting warm. Now there is always the question of whether they heard I'm really warm. And you know they just told you essentially what to hear, and so that's what you hear. Your brain, of course, tries to make sense out of something that apparently does not make sense. That's what we do with it. Our brains do that. If I were to show you a picture of some random clouds, if you sat there and looked at it long enough, you would say, "Well, gee, that looks like a rabbit," or " It looks like..." Well, it works the same way with audio. If it is suggested to you that you will hear something, you hear it. Again, see if you hear. I'm getting, or rather, I'm really warm. Listen carefully.
+
+[01:02:54] Barbara McBeath (recording):  
+Does anyone want to say anything to us or talk to us?
+
+[01:03:06] Art Bell:  
 Yeah.
 
 [01:03:08] Art Bell:  
@@ -1452,7 +1476,7 @@ All right, here we go.
 [01:24:55] Brendan Cook (recording):  
 See, mainly what I'm doing with the photographs now is just photographs to document the way the place looks.
 
-[01:25:01] Unknown Speaker 4 (recording):  
+[01:25:01] Unknown Speaker 1 (recording):  
 Yeah.
 
 [01:25:03] Art Bell:  
@@ -1467,7 +1491,7 @@ All right, that in mind, here it is again.
 [01:25:36] Brendan Cook (recording):  
 See, mainly what I'm doing with the photographs now is just photographs to document the way the place looks.
 
-[01:25:44] Unknown Speaker 4 (recording):  
+[01:25:44] Unknown Speaker 1 (recording):  
 Yeah.
 
 [01:25:51] Art Bell:  
@@ -1752,7 +1776,7 @@ It's a child that it sounds like a child, and he says either he cut my face or h
 [01:39:58] Art Bell:  
 So what you're going to hear is not a looped thing, which we do for clarity, so you can hear it several times normally. But it's going to be just repeated six times.
 
-[01:40:07] Unknown Speaker 5:  
+[01:40:07] Barbara McBeath:  
 Yes.
 
 [01:40:08] Art Bell:  
@@ -1791,7 +1815,10 @@ All right, what I'll do is set this down in here. We'll move it.
 [01:44:11] Brendan Cook (recording):  
 Actually, before we do this, let's stop this, save the file, and start all over again.
 
-[01:44:15] Unknown Speaker 6 (recording):  
+[01:44:14] Unknown Speaker 1 (recording):  
+Okay.
+
+[01:44:21] Art Bell:  
 Wow.
 
 [01:44:25] Art Bell:  
@@ -1806,14 +1833,20 @@ All right. What I'll do is set this down here. We'll move it.
 [01:44:45] Brendan Cook (recording):  
 Actually, before we do this, let's stop this, save the file, and start all over again.
 
-[01:44:48] Unknown Speaker 6 (recording):  
-Okay. Ah, I'll
+[01:44:49] Unknown Speaker 1 (recording):  
+Okay.
 
-[01:44:54] Art Bell:  
-Say the word lover. Ah,
+[01:44:52] Unknown Speaker 2 (recording):  
+[unclear: Ah, I'll say the word lover.]
+
+[01:44:55] Art Bell:  
+Ah.
 
 [01:44:58] Art Bell:  
-I'll say the word lover. Listen. What do you think?
+All right, I'll say the word lover. Listen.
+
+[01:45:04] Art Bell:  
+What do you think?
 
 [01:45:05] Barbara McBeath:  
 I do think it says every lover.
@@ -2106,13 +2139,13 @@ And then I say, "Well, probably not," and then you're going to hear a woman in t
 [01:57:39] Art Bell:  
 Here we go.
 
-[01:57:46] Unknown Speaker 6 (recording):  
-Oh.
+[01:57:47] Brendan Cook (recording):  
+Okay.
 
-[01:57:47] Unknown Speaker 4 (recording):  
+[01:57:47] Unknown Speaker 1 (recording):  
 I don't think you can do it while you're still recording that, do you?
 
-[01:57:55] Brendan Cook (recording):  
+[01:57:50] Brendan Cook (recording):  
 Probably not.
 
 [01:58:04] Art Bell:  
@@ -2179,7 +2212,7 @@ And it's mentioned twice.
 Mm-hmm. Yeah, like two parts of a single conversation or thought pattern. All right, all right. Number sixteen.
 
 [02:00:23] Brendan Cook:  
-All right. Now this one is me saying, "Is anybody here?" Hello. And then afterwards, it sounds like a very, very young child, almost so young that he can't pronounce his words correctly.
+All right. Now this one is me saying, "Is anybody here? Hello." And then afterwards, it sounds like a very, very young child, almost so young that he can't pronounce his words correctly.
 
 [02:00:33] Art Bell:  
 Yes.
@@ -2193,8 +2226,14 @@ All right, let's try it.
 [02:00:47] Brendan Cook (recording):  
 Is anybody here?
 
-[02:00:48] Unknown Speaker 7 (recording):  
+[02:00:48] Brendan Cook (recording):  
 Hello.
+
+[02:00:50] Unknown Speaker 3 (recording):  
+Hello.
+
+[02:00:51] Art Bell:  
+Hmm.
 
 [02:01:13] Art Bell:  
 I agree completely. That sounds like a very young child, which is very troubling. In fact, tonight has been chock full, as Barbara said it would be, with children's voices. The last number, I'll tell you, I'm. I'm not going to be getting over. What was it? That young child a little while ago, or maybe even this one for a while is just almost too much.
@@ -2202,7 +2241,10 @@ I agree completely. That sounds like a very young child, which is very troubling
 [02:01:43] Brendan Cook (recording):  
 Is anybody here?
 
-[02:01:45] Unknown Speaker 7 (recording):  
+[02:01:45] Brendan Cook (recording):  
+Hello.
+
+[02:01:47] Unknown Speaker 3 (recording):  
 Hello.
 
 [02:02:11] Art Bell:  
@@ -2235,13 +2277,13 @@ You're going to die. Really? Does it really say you're going to die?
 [02:04:47] Brendan Cook (recording):  
 Is your thing recording?
 
-[02:04:50] Unknown Speaker 4 (recording):  
+[02:04:50] Unknown Speaker 1 (recording):  
 Not yet.
 
 [02:04:53] Brendan Cook (recording):  
 Oh, okay.
 
-[02:04:53] Unknown Speaker 8 (recording):  
+[02:04:53] Unknown Speaker 4 (recording):  
 You
 
 [02:04:59] Art Bell:  
@@ -2262,13 +2304,13 @@ Yeah, Barb. Yeah, I know we're all going to die, but most of us not expecting to
 [02:05:35] Brendan Cook (recording):  
 Is your thing recording?
 
-[02:05:36] Unknown Speaker 4 (recording):  
+[02:05:36] Unknown Speaker 1 (recording):  
 Not yet.
 
 [02:05:37] Brendan Cook (recording):  
 Oh, okay.
 
-[02:05:38] Unknown Speaker 8 (recording):  
+[02:05:38] Unknown Speaker 4 (recording):  
 Oh
 
 [02:05:47] Art Bell:  
@@ -2295,16 +2337,16 @@ All right, now this one, you're going to hear me say, "Okay, this is our second 
 [02:06:45] Brendan Cook (recording):  
 Okay, this is our second recording from the building. We are now getting ready to leave.
 
-[02:06:53] Unknown Speaker 9 (recording):  
+[02:06:53] Unknown Speaker 5 (recording):  
 It's dead.
 
 [02:06:55] Art Bell:  
 Oh boy.
 
-[02:06:57] Unknown Speaker 9 (recording):  
+[02:06:57] Unknown Speaker 5 (recording):  
 It's dead.
 
-[02:07:01] Unknown Speaker 9 (recording):  
+[02:07:01] Unknown Speaker 5 (recording):  
 It's dead.
 
 [02:07:02] Art Bell:  
@@ -2313,13 +2355,13 @@ Second retirement one. This is bad. It's dead. In sort of a... I don't know. The
 [02:07:14] Brendan Cook (recording):  
 Okay, this is our second recording from the building. We are now getting ready to leave.
 
-[02:07:22] Unknown Speaker 9 (recording):  
+[02:07:22] Unknown Speaker 5 (recording):  
 It's dead.
 
-[02:07:26] Unknown Speaker 9 (recording):  
+[02:07:26] Unknown Speaker 5 (recording):  
 It's dead.
 
-[02:07:30] Unknown Speaker 9 (recording):  
+[02:07:30] Unknown Speaker 5 (recording):  
 It's dead.
 
 [02:07:31] Art Bell:  
@@ -2427,7 +2469,7 @@ That allowed the voices to more easily modulate.
 [02:12:08] Brendan Cook:  
 And that's it. And we've never really gone to that point, I guess really because we've got such great results not doing it.
 
-[02:12:16] Unknown Speaker 10:  
+[02:12:16] Art Bell:  
 Yeah.
 
 [02:12:17] Art Bell:  
@@ -2442,11 +2484,17 @@ Okay, sir.
 [02:12:23] Caller 13:  
 Hey, I wanted to ask them, have they ever, like, thought about putting, you know, taking the voices and interpreting them really interesting, like, to the concept of the information that was gathered about a certain place, like the children's voices? That was all in one spot, right?
 
-[02:12:41] Unknown Speaker 11:  
-Yeah.
+[02:12:41] Barbara McBeath:  
+Yes.
 
 [02:12:42] Caller 13:  
-I mean that was all concepted to the prostitution, and that was one. That was my question. And for a comment, the one about love, I kind of heard about the sound that sounded like that. My husband's the best lover, something that effect. No,
+I mean that was
+
+[02:12:43] Barbara McBeath:  
+In the same building.
+
+[02:12:44] Caller 13:  
+All concepted to the prostitution, and that was one. That was my question. And for a comment, the one about love, I kind of heard about the sound that sounded like that. My husband's the best lover, something that effect. No,
 
 [02:13:03] Brendan Cook:  
 Now that's interesting that you say that because the first time I heard it, that's what I thought. I thought I heard something husband lover.
@@ -2458,7 +2506,13 @@ Yeah, that's what kind of caught me with the H consonant and husband and somethi
 Hey caller, what do you think we're hearing here?
 
 [02:13:24] Caller 13:  
-Well, really, I'm not really quite sure what it is. I mean, I believe in it and stuff. I believe in the other side. Now, to me, it sounds like, in my perspective, that these voices are being recorded at a level that we can't hear it, but the electronics will hear it. Yeah. And it's communication saying, "Hey, please help me." You know, like an unrested soul. You know, they're like a haunting. You know, once their soul is rested, you know, you find out who killed them or why they died or something like that, and their soul can rest and cross to the other side. Now, you know, kind of a general idea perspective about it. That, but that's just my perception on it.
+Well, really, I'm not really quite sure what it is. I mean, I believe in it and stuff. I believe in the other side. Now, to me, it sounds like, in my perspective, that these voices are being recorded at a level that we can't hear it, but the electronics will hear it.
+
+[02:13:42] Art Bell:  
+Yeah.
+
+[02:13:43] Caller 13:  
+And it's communication saying, "Hey, please help me." You know, like an unrested soul. You know, they're like a haunting. You know, once their soul is rested, you know, you find out who killed them or why they died or something like that, and their soul can rest and cross to the other side. Now, you know, kind of a general idea perspective about it. That, but that's just my perception on it.
 
 [02:14:02] Art Bell:  
 All right, very good. Thank you. You two, do you ever get voices of people who have, in your opinion, committed suicide?

@@ -430,7 +430,7 @@ Yes, well, the most most of the hauntings that we have investigated are not evil
 [00:42:30] Art Bell:  
 Well, I've heard you say many times in the past that you believe that people who die and then are ghosts or spirits exhibit the same kind of tendencies they did in life. You know, if you're a happy go lucky person, then you're a happy go lucky prankster kind of ghost, I guess.
 
-[00:42:46] Unknown Speaker 1:  
+[00:42:46] Barbara McBeath:  
 Right.
 
 [00:42:47] Art Bell:  
@@ -751,10 +751,10 @@ Oh, by an old woman yet, huh? All right, here we go.
 [00:59:57] Jenny Nielsen (recording):  
 Can we go [unclear: look for that grave]?
 
-[00:59:59] Unknown Speaker 2 (recording):  
+[00:59:59] Unknown Speaker 1 (recording):  
 Yeah.
 
-[01:00:02] Unknown Speaker 3 (recording):  
+[01:00:02] Unknown Speaker 2 (recording):  
 [unclear] [unclear] [unclear]
 
 [01:00:07] Art Bell:  
@@ -763,10 +763,10 @@ Oh God, that does sound like a decrepit old voice. I'm doing these twice. They'r
 [01:00:18] Jenny Nielsen (recording):  
 Can we go [unclear: look for that grave]?
 
-[01:00:20] Unknown Speaker 2 (recording):  
+[01:00:20] Unknown Speaker 1 (recording):  
 Yeah.
 
-[01:00:22] Unknown Speaker 3 (recording):  
+[01:00:22] Unknown Speaker 2 (recording):  
 [unclear] [unclear] [unclear]
 
 [01:00:27] Art Bell:  
@@ -838,7 +838,7 @@ Oh, that's an interesting side note. Referring to a mosquito that flew into an e
 [01:02:44] Jenny Nielsen (recording):  
 Says, "Let me live in there. It's warm in there."
 
-[01:02:47] Unknown Speaker 4 (recording):  
+[01:02:47] Unknown Speaker 3 (recording):  
 This is my life. This is my life. This is my life.
 
 [01:02:54] Art Bell:  
@@ -847,7 +847,7 @@ Oh, without question, "End of my life" is what I'm hearing. Oh, that's weird. Le
 [01:03:01] Jenny Nielsen (recording):  
 Let me live in there. It's warm in there.
 
-[01:03:03] Unknown Speaker 4 (recording):  
+[01:03:03] Unknown Speaker 3 (recording):  
 This is my life. This is my life. This is my life.
 
 [01:03:10] Art Bell:  
@@ -904,7 +904,7 @@ Did you just pull down the blanket?
 [01:05:36] Barbara McBeath (recording):  
 No,
 
-[01:05:36] Unknown Speaker 5 (recording):  
+[01:05:36] Unknown Speaker 4 (recording):  
 I did.
 
 [01:05:39] Jenny Nielsen (recording):  
@@ -913,7 +913,7 @@ Did you feel like a tug?
 [01:05:40] Barbara McBeath (recording):  
 No.
 
-[01:05:45] Unknown Speaker 5 (recording):  
+[01:05:45] Unknown Speaker 4 (recording):  
 I did. I did.
 
 [01:05:56] Art Bell:  
@@ -925,7 +925,7 @@ Did you just pull down the blanket?
 [01:06:07] Barbara McBeath (recording):  
 No.
 
-[01:06:08] Unknown Speaker 5 (recording):  
+[01:06:08] Unknown Speaker 4 (recording):  
 I did.
 
 [01:06:09] Jenny Nielsen (recording):  
@@ -934,7 +934,7 @@ Did you feel like a tug?
 [01:06:13] Barbara McBeath (recording):  
 No.
 
-[01:06:15] Unknown Speaker 5 (recording):  
+[01:06:15] Unknown Speaker 4 (recording):  
 I did. I did.
 
 [01:06:20] Art Bell:  
@@ -1006,19 +1006,28 @@ Okay, here it comes.
 [01:09:16] Jenny Nielsen (recording):  
 Do you see light?
 
-[01:09:21] Unknown Speaker 2 (recording):  
-Yeah. Yeah.
+[01:09:17] Roger McBeath (recording):  
+What? Oh, no.
 
-[01:09:27] Unknown Speaker 6 (recording):  
-Yeah. Yeah. Yeah. Wow. Yeah. Yeah.
+[01:09:20] Unknown Speaker 5 (recording):  
+Yeah. Yeah. Yeah. Yeah.
 
-[01:09:30] Unknown Speaker 2 (recording):  
-Yeah.
+[01:09:23] Brendan Cook (recording):  
+Wow.
 
-[01:09:31] Unknown Speaker 7 (recording):  
-Yeah. Wow. Yeah. Yeah. Yeah. Yeah.
+[01:09:24] Jenny Nielsen (recording):  
+What? [unclear: Did you see it?]
 
-[01:09:32] Brendan Cook (recording):  
+[01:09:27] Unknown Speaker 5 (recording):  
+Yeah. Yeah. Yeah. Yeah.
+
+[01:09:30] Brendan Cook (recording):  
+Wow.
+
+[01:09:32] Unknown Speaker 5 (recording):  
+Yeah. Yeah. Yeah. Yeah.
+
+[01:09:35] Brendan Cook (recording):  
 Wow.
 
 [01:09:37] Art Bell:  
@@ -1108,7 +1117,7 @@ Yes, it does.
 [01:13:22] Art Bell:  
 And I don't know. I don't know if that's my idea of the way it ought to be. Of course, who am I? It is. I guess it's going to be whatever it's going to be, and I'm not going to have a thing to say about it. Or maybe, maybe I will. Maybe everybody gets what they think they're going to get over on the other side.
 
-[01:13:42] Unknown Speaker 8:  
+[01:13:42] Art Bell:  
 I don't know.
 
 [01:13:43] Barbara McBeath:  
@@ -1324,16 +1333,28 @@ And these voices, these two, these two voices-the no and the yes-they sound like
 [01:26:53] Art Bell:  
 Really? Maybe it's a debate. All right, hold on. Let's let's see if we hear it. No, and then yes.
 
-[01:26:59] Unknown Speaker 9 (recording):  
-No. Yeah. If I give anyone any responsibility. No. Yeah. No. Yeah.
+[01:26:59] Unknown Speaker 6 (recording):  
+No. Yeah.
+
+[01:27:01] Roger McBeath (recording):  
+We invite anyone here to talk with us.
+
+[01:27:05] Unknown Speaker 6 (recording):  
+No. Yeah. No. Yeah.
 
 [01:27:10] Art Bell:  
 Kind of sounds like a domestic squabble or something. Listen one more time.
 
-[01:27:15] Unknown Speaker 9 (recording):  
-No. Yeah. If I give anyone any responsibility. No. Yeah. No. Yeah.
+[01:27:15] Unknown Speaker 6 (recording):  
+No. Yeah.
 
-[01:27:22] Art Bell:  
+[01:27:17] Roger McBeath (recording):  
+We invite anyone here to talk with us.
+
+[01:27:21] Unknown Speaker 6 (recording):  
+No. Yeah. No. Yeah.
+
+[01:27:25] Art Bell:  
 It sounds like a man and a wife. So you know, in that case, you could be just sort of tapping in on whatever it is that's going on on the other side, right?
 
 [01:27:41] Brendan Cook:  
@@ -1393,13 +1414,13 @@ Oh, one step in the light. Let's see.
 [01:30:40] Brendan Cook (recording):  
 If anyone's here, I'll ask you to speak to me. I'm willing to listen to anything you have to say.
 
-[01:30:48] Unknown Speaker 10 (recording):  
+[01:30:48] Unknown Speaker 7 (recording):  
 Okay. Stay alive.
 
 [01:30:51] Brendan Cook (recording):  
 Just got really cold. I don't know if that's because of you guys or not.
 
-[01:30:58] Unknown Speaker 10 (recording):  
+[01:30:58] Unknown Speaker 7 (recording):  
 Okay. Stay alive.
 
 [01:31:05] Art Bell:  
@@ -1408,13 +1429,13 @@ Oh man, is that freaky? That is so freaky. One more time.
 [01:31:10] Brendan Cook (recording):  
 If anyone's here, I asked you to speak to me. I'm willing to listen to anything you have to say.
 
-[01:31:16] Unknown Speaker 10 (recording):  
+[01:31:16] Unknown Speaker 7 (recording):  
 Okay. Stay alive.
 
 [01:31:21] Brendan Cook (recording):  
 Just got really cold. I don't know if that's because of you guys or not.
 
-[01:31:29] Unknown Speaker 10 (recording):  
+[01:31:29] Unknown Speaker 7 (recording):  
 Okay. Stay
 
 [01:31:34] Art Bell:  
@@ -1457,33 +1478,42 @@ In this clip, you're going to hear GIS member Roger say, "Can you give us a name
 Hazel. And and you're sure that's an EVP voice, right?
 
 [01:34:02] Brendan Cook:  
-Oh yeah.
+Oh yes.
 
-[01:34:02] Caller 8:  
-Yeah.
+[01:34:03] Barbara McBeath:  
+Yes.
 
 [01:34:03] Art Bell:  
 All right. Here we go.
 
-[01:34:08] Roger McBeath (recording):  
+[01:34:05] Roger McBeath (recording):  
 Can you give us a name?
+
+[01:34:09] Roger McBeath (recording):  
+Kids?
+
+[01:34:10] Unknown Speaker 8 (recording):  
+[unclear: Hazel] [unclear: Hazel] [unclear: Hazel]
 
 [01:34:18] Art Bell:  
-Yes. Yeah. That that definitely sounds like Hazel to me.
+Yeah. That that definitely sounds like Hazel to me.
 
-[01:34:24] Roger McBeath (recording):  
+[01:34:21] Roger McBeath (recording):  
 Can you give us a name?
 
-[01:34:29] Unknown Speaker 11 (recording):  
-Yes.
+[01:34:25] Roger McBeath (recording):  
+Kids?
+
+[01:34:26] Unknown Speaker 8 (recording):  
+[unclear: Hazel] [unclear: Hazel] [unclear: Hazel]
 
 [01:34:34] Art Bell:  
-Wonder, you two. I wonder what percentage of prisoners die in prison. You ever wonder about that?
+I wonder, you two. I wonder what percentage of prisoners die in prison. You ever wonder about that?
 
 [01:34:42] Barbara McBeath:  
 Yes, this particular one. They used this prison more as a rehabilitation prison than a punishment prison. It was only open for about 35 years, I believe.
 
-[01:34:56] Caller 8:  
+[01:34:56] Art Bell:  
 Okay.
 
 [01:34:57] Barbara McBeath:  
@@ -1787,42 +1817,57 @@ And did you get anything?
 Yeah. In fact, we played one of the voices on your show a few shows back that says, "So is the dead."
 
 [01:49:24] Art Bell:  
-So is the dead. All right. Look, what I'm going to do is break here at the bottom of the hour, and when we come back, I'd like to allow the audience to ask you questions about all they've heard tonight. Okay? Alrighty. All right. Stand by, please. And that's exactly what's coming up. Your turn. You have questions about this. If you heard all this and you don't have questions, then you better check yourself for a pulse, because you may be trying to reach us from the other side. Otherwise, I expect you have questions. Coming up next, I'm Art Bell from the High Desert. This is Coast.
+So is the dead. All right. Look, what I'm going to do is break here at the bottom of the hour, and when we come back, I'd like to allow the audience to ask you questions about all they've heard tonight. Okay?
+
+[01:49:33] Brendan Cook:  
+Alrighty.
+
+[01:49:34] Art Bell:  
+All right. Stand by, please. And that's exactly what's coming up. Your turn. You have questions about this. If you heard all this and you don't have questions, then you better check yourself for a pulse, because you may be trying to reach us from the other side. Otherwise, I expect you have questions. Coming up next, I'm Art Bell from the High Desert. This is Coast.
 
 [01:50:28] Art Bell:  
-All right, so reminding you of that horrific little Montana story that I read you a little while ago, an hour ago or so, is finally going to get up on the website here in the next five or ten minutes, very, very shortly, and it'll be there for the remainder, well, through tomorrow night, well, through tomorrow. And by the way, tomorrow will be a repeat. I'll be off tomorrow, attending to the fireworks celebration here in Pahrump, and I hope those of you close enough to come and bring sound trucks or whatever are able to do so, or just make it out here to the desert where there's going to be the biggest bang in the whole state. Oh my, it's going to be something. For the moment, we're going to go back now to the GIS folks and begin to open the lines and let you ask questions. So, are you two ready for questions from the great public? Oh yeah. Okay. Well, then here it comes. First time caller line. You're on the air with the GIS. Hello.
+All right, so reminding you of that horrific little Montana story that I read you a little while ago, an hour ago or so, is finally going to get up on the website here in the next five or ten minutes, very, very shortly, and it'll be there for the remainder, well, through tomorrow night, well, through tomorrow. And by the way, tomorrow will be a repeat. I'll be off tomorrow, attending to the fireworks celebration here in Pahrump, and I hope those of you close enough to come and bring sound trucks or whatever are able to do so, or just make it out here to the desert where there's going to be the biggest bang in the whole state. Oh my, it's going to be something. For the moment, we're going to go back now to the GIS folks and begin to open the lines and let you ask questions. So, are you two ready for questions from the great public?
 
-[01:51:21] Caller 9:  
+[01:51:16] Brendan Cook:  
+Oh yes.
+
+[01:51:16] Barbara McBeath:  
+Yes.
+
+[01:51:16] Art Bell:  
+Okay. Well, then here it comes. First time caller line. You're on the air with the GIS. Hello.
+
+[01:51:21] Caller 8:  
 Hello, Art.
 
 [01:51:22] Art Bell:  
 Yes.
 
-[01:51:23] Caller 9:  
+[01:51:23] Caller 8:  
 How are you?
 
 [01:51:24] Art Bell:  
 Okay, sir.
 
-[01:51:25] Caller 9:  
+[01:51:25] Caller 8:  
 Well, just have a few questions, actually. Oh, and just for you, I'm listening to your show, WWNC in Asheville, North Carolina.
 
 [01:51:33] Art Bell:  
 Yes, sir.
 
-[01:51:33] Caller 9:  
+[01:51:33] Caller 8:  
 On a 37 tube AM radio.
 
 [01:51:36] Art Bell:  
 Oh, really? Oh,
 
-[01:51:37] Caller 9:  
+[01:51:37] Caller 8:  
 Yeah. Big, huge floor model. Great radio.
 
 [01:51:38] Art Bell:  
 Good. Good.
 
-[01:51:39] Caller 9:  
+[01:51:39] Caller 8:  
 My questions were: one, have they tried to utilize all the technology to isolate these voices? For example, I mean, I'm a musician, and I'm aware of some technology which uses notch filtering to isolate particular frequencies, so that you can get rid of any kind of background frequency and just isolate those frequencies that you want.
 
 [01:52:04] Art Bell:  
@@ -1834,43 +1879,43 @@ It is actually a good question, and that's something we were going to bring up e
 [01:52:24] Art Bell:  
 Like, there's DSP, for example.
 
-[01:52:26] Caller 9:  
+[01:52:26] Caller 8:  
 Yeah. Well, I mean, there's a lot of technology out there, but the cheapest available is like well, really it may sound stupid, but there are karaoke machines which you can put your tape in and erase the voice, and what he uses is a notch filter to do it.
 
 [01:52:41] Art Bell:  
-Yep,
+Yep, yep, yep.
 
-[01:52:42] Caller 9:  
-Yep, yep. Where you could
+[01:52:42] Caller 8:  
+Where you could
 
 [01:52:42] Art Bell:  
 No, you're right. I mean, the police, for example, can eliminate all kinds of background sounds and bring one voice out of many voices.
 
-[01:52:50] Caller 9:  
+[01:52:50] Caller 8:  
 Oh yeah.
 
 [01:52:51] Art Bell:  
 They have that ability. So if they had that level of technology, we might be getting much clearer EVPs.
 
-[01:52:57] Caller 9:  
+[01:52:57] Caller 8:  
 Yeah, I mean, there's probably technology out there for the computer which is far beyond anything that I've seen in a rack mount piece.
 
 [01:53:02] Art Bell:  
 I agree,
 
-[01:53:03] Caller 9:  
+[01:53:03] Caller 8:  
 And I mean, I guess I'm really I'm a born skeptic because I'm sorta I think I'm open minded, but I've never really had a paranormal experience myself.
 
 [01:53:13] Art Bell:  
 All right, well, based on what you've heard tonight, I mean, these are coming off clean tapes, brand new, never opened, just out of the box, and recorded. Boom, there it is. Skeptical as you may be, what do you think this is?
 
-[01:53:26] Caller 9:  
+[01:53:26] Caller 8:  
 Well, I think, I mean, just in my opinion, of course, I think that it's when you have, I mean, I've heard EVPs before with different programs, including your own, and it's really hard to discount that information because you don't just it random sound, at least from my experience as a musician, even stuff that I've recorded, you don't random sound doesn't generate itself in the patterns that I think they've been able to put on tape, and it just, I mean, I believe the only reason I say I'm a skeptic is just because I haven't experienced it myself, and maybe that makes me wrong. I'm not sure, but
 
 [01:54:06] Art Bell:  
 Well, when you hear it, sir, like tonight, what do you think you're hearing?
 
-[01:54:10] Caller 9:  
+[01:54:10] Caller 8:  
 Oh, it sounds a lot of it sounds very much like voices. They've had several programs, I think, on the Learning Channel where they've dealt with some EVP before.
 
 [01:54:20] Art Bell:  
@@ -1912,124 +1957,124 @@ Yes.
 [01:56:15] Art Bell:  
 All right. All right. By the way, the Montana Horror, whatever the hell that thing is, is on the website right now, folks. Wildcard line, you're on the air.
 
-[01:56:25] Caller 10 (Greg):  
+[01:56:25] Caller 9 (Greg):  
 Hey, Art, it's me, Greg.
 
 [01:56:26] Art Bell:  
 Yes, Greg.
 
-[01:56:27] Caller 10 (Greg):  
+[01:56:27] Caller 9 (Greg):  
 From the monster in Pacific Northwest, KOMO.
 
 [01:56:32] Art Bell:  
 KOMO, yes, sir. 1000, Seattle.
 
-[01:56:34] Caller 10 (Greg):  
+[01:56:34] Caller 9 (Greg):  
 Oh yeah, the big bad boy. So, two questions. One, does this ever freak you out while you're out there?
 
-[01:56:43] Unknown Speaker 12:  
+[01:56:43] Art Bell:  
 Yeah.
 
-[01:56:43] Caller 10 (Greg):  
-You're in a, you know, come on, bunch of graves, and does it ever really freak you out while you're out there?
+[01:56:43] Caller 9 (Greg):  
+And you're in a, you know, come on, bunch of graves, and does it ever really freak you out while you're out there?
 
 [01:56:51] Brendan Cook:  
 We're actually more scared of the living. We're afraid in some of the places that we go, which are quite run down and abandoned, that there might be a transient or somebody that might attack us.
 
-[01:57:03] Caller 10 (Greg):  
+[01:57:03] Caller 9 (Greg):  
 Yeah.
 
-[01:57:04] Art Bell:  
+[01:57:04] Caller 9 (Greg):  
 Okay.
 
-[01:57:06] Caller 10 (Greg):  
+[01:57:06] Caller 9 (Greg):  
 That makes sense. Yeah. So another question, and it kind of relates to what the previous caller was. I listened to Art on a 1932 Philco radio that I rebuilt. Oh, it's a beauty! I love this thing.
 
 [01:57:20] Art Bell:  
 Good for you.
 
-[01:57:21] Caller 10 (Greg):  
-Believe me, they are so hard to rebuild.
+[01:57:21] Caller 9 (Greg):  
+And believe me, they are so hard to rebuild.
 
 [01:57:24] Art Bell:  
 Ah, they are.
 
-[01:57:25] Caller 10 (Greg):  
+[01:57:25] Caller 9 (Greg):  
 They are.
 
 [01:57:26] Art Bell:  
 Yeah. Sure. Try to go find tubes. There are some antique suppliers, but it's hard.
 
-[01:57:30] Caller 10 (Greg):  
+[01:57:30] Caller 9 (Greg):  
 It is so hard. But I can, like tonight, I can listen to things, and they come through so clear, and I can hear them just beautifully. And I hear them the first time through.
 
 [01:57:44] Art Bell:  
 Well, congratulations, sir, and good luck on restoring old radios is a blast, and to listen to something like this coming out of an old radio, old Philco speaker, middle of the night, ay ay ay. East of the Rockies, you're on the air with the GIS group. Hello.
 
-[01:58:00] Caller 11 (Eric):  
+[01:58:00] Caller 10 (Eric):  
 Finally, yay.
 
 [01:58:02] Art Bell:  
 Yes, yeah, yes.
 
-[01:58:03] Caller 11 (Eric):  
+[01:58:03] Caller 10 (Eric):  
 Hi, hi, Art.
 
 [01:58:03] Art Bell:  
 Where are you?
 
-[01:58:04] Caller 11 (Eric):  
+[01:58:04] Caller 10 (Eric):  
 I'm. My name is Eric. I'm calling from Peabody, Mass.
 
 [01:58:07] Art Bell:  
 Okay.
 
-[01:58:07] Caller 11 (Eric):  
+[01:58:07] Caller 10 (Eric):  
 And I listen to WRKO.
 
 [01:58:09] Art Bell:  
 Yes, sir.
 
-[01:58:10] Caller 11 (Eric):  
+[01:58:10] Caller 10 (Eric):  
 And I have just two points to make, and then I'll hang up and listen off offline.
 
 [01:58:14] Art Bell:  
 Sure.
 
-[01:58:15] Caller 11 (Eric):  
+[01:58:15] Caller 10 (Eric):  
 One is, I think when the one that was out on the south side, it also could have sounded like out by the stop sign. If you listen to it again, it looked pretty clear to me.
 
 [01:58:23] Brendan Cook:  
 Out by the stop sign.
 
-[01:58:24] Caller 11 (Eric):  
+[01:58:24] Caller 10 (Eric):  
 I know.
 
 [01:58:25] Barbara McBeath:  
 Well, they lived on a corner, and there was a stop sign on that corner.
 
-[01:58:29] Caller 11 (Eric):  
+[01:58:29] Caller 10 (Eric):  
 Maybe there was an accident of some kind out there. Who knows? And, um-
 
 [01:58:31] Barbara McBeath:  
 Oh, that's interesting. Yeah.
 
-[01:58:33] Caller 11 (Eric):  
+[01:58:33] Caller 10 (Eric):  
 Now, what would really quench this for me is if you went to a foreign country like Spain or Holland, and these voices started speaking Spanish, French, or Dutch.
 
 [01:58:40] Brendan Cook:  
 Now that's it's really interesting that you bring that up. I was just sent an article today by a man named Joseph Buhlman about a researcher in Italy that has been doing some wonderful EVP research, and all of his voices are in Italian. And as we've mentioned, we've been to cemeteries where there's quite a mixed population from people or of people from other countries, and have recorded German and Spanish and things like that.
 
 [01:59:11] Barbara McBeath:  
-And some are not sure what the language is, but we know it's not English. Right.
+And some are not sure what the language is, but we know it's not English.
 
-[01:59:15] Caller 11 (Eric):  
-And one last point. I wonder if it has to do with the researchers. Like if they're if they speak English, if the voices will manifest as English, or if maybe you send someone out who speaks Spanish or another language, if maybe they will hear somehow on the tape magically, I don't know, it'll appear in a different language.
+[01:59:15] Caller 10 (Eric):  
+Right. And one last point. I wonder if it has to do with the researchers. Like if they're if they speak English, if the voices will manifest as English, or if maybe you send someone out who speaks Spanish or another language, if maybe they will hear somehow on the tape magically, I don't know, it'll appear in a different language.
 
 [01:59:32] Brendan Cook:  
 That is a really good point. I don't think we've ever thought of that before.
 
-[01:59:36] Caller 11 (Eric):  
+[01:59:36] Caller 10 (Eric):  
 And I'll listen off the air now. Thank you.
 
 [01:59:42] Art Bell:  
@@ -2062,26 +2107,32 @@ And I can imagine a lot of the prisoners probably pass their time singing.
 [02:00:23] Art Bell:  
 Yeah, so can I actually? West of the Rockies, you're on the air with the EVP Kings and Queens. Hello. Now push the button, Arthur. Now you're on the air. Sorry about that, caller.
 
-[02:00:37] Caller 12 (Anthony):  
+[02:00:37] Caller 11 (Anthony):  
 Hello, this is Anthony in Fairbanks,
 
 [02:00:40] Art Bell:  
 Fairbanks, Alaska, way up north. Yes.
 
-[02:00:42] Caller 12 (Anthony):  
+[02:00:42] Caller 11 (Anthony):  
 And I've got two questions. The first one: Has any member of the GIS team ever gone to a pet cemetery and recorded animal sounds?
 
 [02:00:52] Barbara McBeath:  
 Ah. We've gone to a pet cemetery, but we have not recorded animal sounds there. We have recorded animal sounds at other locations, but not at the pet cemetery.
 
-[02:01:06] Caller 12 (Anthony):  
+[02:01:06] Caller 11 (Anthony):  
 Okay, and then my other question: Most people seem to think that, from a ghost's point of view, on the other side, time would be different. So, have you ever heard an EVP that refers to something that you're about to say on the tape?
 
 [02:01:19] Art Bell:  
 Ah.
 
 [02:01:20] Brendan Cook:  
-Yeah. Really? Actually, in fact, the example that we played tonight-the one where it says no, yes-and then Roger asked if anybody will speak with us.
+Yeah.
+
+[02:01:21] Art Bell:  
+Really?
+
+[02:01:21] Brendan Cook:  
+Actually, in fact, the example that we played tonight-the one where it says no, yes-and then Roger asked if anybody will speak with us.
 
 [02:01:29] Art Bell:  
 Uh huh.
@@ -2095,19 +2146,19 @@ We've had occurrences where it seems like they've answered a question. Sometimes
 [02:01:55] Art Bell:  
 Boy, this is strange stuff. First time caller line. You're on the air with the GIS Group. Hello.
 
-[02:02:01] Caller 13:  
+[02:02:01] Caller 12:  
 Hello.
 
 [02:02:02] Art Bell:  
 Yes, sir.
 
-[02:02:02] Caller 13:  
+[02:02:02] Caller 12:  
 Yes. On recording number 16, I have a question also. But recording number 16, what I got when I listened to that was my friend is still outside. My friend is still outside.
 
 [02:02:17] Brendan Cook:  
 Now that's interesting because the first time I heard that, I heard I'm still outside.
 
-[02:02:23] Caller 13:  
+[02:02:23] Caller 12:  
 Oh, okay. Because I got my friend is still outside when I heard that over and over.
 
 [02:02:28] Art Bell:  
@@ -2125,64 +2176,76 @@ The reason is it's just so clear and loud. Okay. But then again, that goes back 
 [02:02:43] Art Bell:  
 Yeah. Let's all listen again, number sixteen. And actually, number sixteen, they think, and I thought too, was very clear, and I thought it said out by the south side. Listen.
 
-[02:02:53] Unknown Speaker 13 (recording):  
+[02:02:53] Unknown Speaker 9 (recording):  
 Out by the south side. Out by the south side. Out by the south side.
 
 [02:02:59] Art Bell:  
 And you still hear the same thing, caller?
 
-[02:03:01] Caller 13:  
+[02:03:01] Caller 12:  
 I still hear the same thing. My friend is still outside.
 
 [02:03:04] Barbara McBeath:  
 Now I'm hearing out by the south side.
 
-[02:03:06] Caller 13:  
+[02:03:06] Art Bell:  
 I'm going to listen and try to hear my friend.
 
-[02:03:09] Art Bell:  
-Caller,
+[02:03:09] Unknown Speaker 9 (recording):  
+Out by the south side. Out by the south side. Out by the south side.
 
-[02:03:11] Caller 13:  
-I still got same thing.
+[02:03:15] Art Bell:  
+Caller, I still got same thing.
 
-[02:03:16] Art Bell:  
-Don't hear friend. Yeah, I don't either. But I appreciate the call.
+[02:03:16] Barbara McBeath:  
+I don't hear friend.
 
-[02:03:19] Caller 13:  
-Thank you. Okay. Also, I do have a question. How would a person get into something like this?
+[02:03:17] Art Bell:  
+Yeah, I don't either. But I appreciate the call. Thank you.
+
+[02:03:19] Caller 12:  
+Okay. Also, I do have a question. How would a person get into something like this?
 
 [02:03:24] Art Bell:  
 Very carefully.
 
-[02:03:26] Caller 13:  
+[02:03:26] Caller 12:  
 Very carefully.
 
 [02:03:27] Brendan Cook:  
-It's extremely easy. As I've mentioned, I started out as a skeptic. I didn't. I mean, I believed in ghosts, but I did not believe in the EVP phenomenon. And it really all it took was me taking a little $10 tape recorder out with a brand new tape and trying it. And it probably took me three times until I received a voice, and ever since then I've just been fascinated. Okay,
+It's extremely easy. As I've mentioned, I started out as a skeptic. I didn't. I mean, I believed in ghosts, but I did not believe in the EVP phenomenon. And it really all it took was me taking a little $10 tape recorder out with a brand new tape and trying it. And it probably took me three times until I received a voice, and ever since then I've just been fascinated.
+
+[02:03:50] Caller 12:  
+Hmm. Okay.
 
 [02:03:52] Barbara McBeath:  
-It really doesn't matter whether it's an expensive recorder or a cheap one. Oh, okay. You can record EVP on any tape recorder.
+It really doesn't matter whether it's an expensive recorder or a cheap one.
 
-[02:04:02] Caller 13:  
+[02:04:00] Caller 12:  
+Oh, okay.
+
+[02:04:00] Barbara McBeath:  
+You can record EVP on any tape recorder.
+
+[02:04:02] Caller 12:  
 On any tape, then. Okay. Oh, thank you. I think I'll give that a whirl.
 
 [02:04:07] Art Bell:  
 Would you report back to me, please, on how you do, sir?
 
-[02:04:10] Caller 13:  
+[02:04:10] Caller 12:  
 Sure, I will.
 
 [02:04:11] Art Bell:  
 All right, I'll look forward to that. Thank you. All right. Wildcard line, you're on the air with the GIS group. Hello.
 
-[02:04:18] Caller 14:  
+[02:04:18] Caller 13:  
 Hello.
 
 [02:04:18] Art Bell:  
 Yes, sir. Hello.
 
-[02:04:20] Caller 14:  
+[02:04:20] Caller 13:  
 Yeah, I was wondering, have they ever decided to go into like a place where they had like a famous battle or somewhere in American history and try to contact, Well, not necessarily contact, but
 
 [02:04:31] Art Bell:  
@@ -2206,31 +2269,31 @@ General EVP, just the. I mean, generally what we've played. There have been time
 [02:05:08] Art Bell:  
 A residual gunshot. That's really interesting. We were talking earlier about there are people now who believe that the Vatican has what they're calling a kind of time machine, and the theory is that sound and light, literally, last forever, linger forever. Once created, never die. Light, of course, is energy, and sound is too. And so it could easily be east of the Rockies. You're on the air with the GIS group. Hello.
 
-[02:05:35] Caller 15 (Randy):  
+[02:05:35] Caller 14 (Randy):  
 Hello.
 
 [02:05:35] Art Bell:  
 Yes, sir.
 
-[02:05:36] Caller 15 (Randy):  
+[02:05:36] Caller 14 (Randy):  
 Yeah, a couple of questions, real quick. Have y'all ever recorded voices in the normal octave of people that y'all didn't hear at the time? You know, like normal speaking voices?
 
 [02:05:52] Brendan Cook:  
 Yeah, we have. And that's interesting because a lot of this doesn't is not audible at the time. There are times when we do hear it at the time, but that's extremely rare. But yes, we have recorded them in the regular human speech sound.
 
-[02:06:10] Caller 15 (Randy):  
+[02:06:10] Caller 14 (Randy):  
 Okay. And what what type of software do y'all use for for pulling the EVPs out?
 
 [02:06:16] Art Bell:  
 What type of what, sir?
 
-[02:06:18] Caller 15 (Randy):  
+[02:06:18] Caller 14 (Randy):  
 Of software, what what are y'all using to? Because I know it gets muddled down in the. It's below the normal octave of hearing, and it gets muddled in the noise in the background noise. And I'm wondering how are how do you pull that out? Well, if we're interested in recording, recording some stuff, and
 
 [02:06:39] Art Bell:  
 Well, I think the truth is with a lot of EVPs, even though they're hard to hear, you won't have to pull it out of anything, it will just be there.
 
-[02:06:48] Caller 15 (Randy):  
+[02:06:48] Caller 14 (Randy):  
 Okay.
 
 [02:06:49] Art Bell:  
@@ -2254,46 +2317,52 @@ Cool Edit.
 [02:07:16] Art Bell:  
 Yeah.
 
-[02:07:18] Caller 15 (Randy):  
+[02:07:18] Caller 14 (Randy):  
 Okay. Thank you.
 
 [02:07:19] Art Bell:  
 Are you gonna try it, caller?
 
-[02:07:21] Caller 15 (Randy):  
+[02:07:21] Caller 14 (Randy):  
 Yes, I am. I've actually had a voice say, "Help me, Randy, help me."
 
-[02:07:28] Art Bell:  
-And literally that came over what?
+[02:07:28] Caller 14 (Randy):  
+And literally
 
-[02:07:31] Caller 15 (Randy):  
+[02:07:28] Art Bell:  
+That came over what?
+
+[02:07:31] Caller 14 (Randy):  
 It came from everywhere.
 
-[02:07:34] Caller 15 (Randy):  
+[02:07:34] Art Bell:  
+Oh.
+
+[02:07:34] Caller 14 (Randy):  
 It was in my garage, and it was the most incredible Dolby surround sound I've ever heard.
 
 [02:07:41] Art Bell:  
 Huh?
 
-[02:07:42] Caller 15 (Randy):  
+[02:07:42] Caller 14 (Randy):  
 I literally was frozen with fear. It blew me away.
 
 [02:07:45] Art Bell:  
 Is your name Randy?
 
-[02:07:47] Caller 15 (Randy):  
+[02:07:47] Caller 14 (Randy):  
 Yes, it is.
 
 [02:07:49] Barbara McBeath:  
 That's one thing that I've noticed when we've when we have audibly heard them. It sounds like it comes from nowhere. I mean, you can't pinpoint where this where it's coming from. It sounds like it's all around you.
 
-[02:08:01] Caller 15 (Randy):  
+[02:08:01] Caller 14 (Randy):  
 Yeah, it totally encompassed me. Yeah, it was from everywhere and from in my head, and it literally froze me with fear.
 
 [02:08:11] Art Bell:  
 As you said, Dolby sound, huh?
 
-[02:08:13] Caller 15 (Randy):  
+[02:08:13] Caller 14 (Randy):  
 Oh, it, it, THX and all has nothing on it. It was amazing.
 
 [02:08:18] Barbara McBeath:  
@@ -2302,13 +2371,13 @@ Well, your recorder and go out into your garage again.
 [02:08:21] Brendan Cook:  
 And we'd definitely be interested in hearing any results that you might get from it.
 
-[02:08:26] Caller 15 (Randy):  
+[02:08:26] Caller 14 (Randy):  
 I will definitely am going to do that. And you said it's Cool Edit?
 
 [02:08:31] Art Bell:  
 Yes, Cool Edit.
 
-[02:08:32] Caller 15 (Randy):  
+[02:08:32] Caller 14 (Randy):  
 Okay, well, I appreciate it.
 
 [02:08:34] Art Bell:  
