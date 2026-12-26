@@ -2354,7 +2354,10 @@ All right. Here they come. First time caller line. You're on the air with the gr
 Well, hi. I guess I'll just make this a group question.
 
 [02:38:31] Garph:  
-Can you speak up a little bit? Yeah.
+Can you speak up a little bit?
+
+[02:38:33] Art Bell:  
+Yeah.
 
 [02:38:34] Caller 10:  
 Sure. What I'm doing is, I was just wondering that if a person has a home computer and they use basically the same phone line for conversation or for the computer, whether the computer is, let's say, on or off, can somebody dial when you're not at home and access your computer if it's on a switchable, let's say, two line. Whether you can cut off the second line or not.

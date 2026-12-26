@@ -794,7 +794,13 @@ And that's why I think that's why I resent when we get feedback from the White H
 Yeah, was going to actually be my next question. You recall the movie on the beach, right? Of course.
 
 [01:42:18] Steven Starr:  
-Yes. Actually, I spoke in Melbourne.
+Yes.
+
+[01:42:19] Art Bell:  
+Okay, so-
+
+[01:42:19] Steven Starr:  
+Actually, I spoke in Melbourne.
 
 [01:42:21] Art Bell:  
 Really

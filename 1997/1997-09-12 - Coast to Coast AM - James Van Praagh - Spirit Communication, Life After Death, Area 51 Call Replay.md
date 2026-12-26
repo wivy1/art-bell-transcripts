@@ -1530,19 +1530,31 @@ I will tell you right now that this Roman person, I don't get him around you. I'
 How about Jack? My father.
 
 [01:38:14] James Van Praagh:  
-I do get the sense that the person with this, your father, there's a lot of vibration around you. But I will tell you also what I pick up. I pick up that he is with a lot of people. I have a big family here around you in spirit. Your father is with a lot of people. I don't know if he had several brothers or there were some men in the family. Are you aware of that yet? Yeah.
+I do get the sense that the person with this, your father, there's a lot of vibration around you. But I will tell you also what I pick up. I pick up that he is with a lot of people. I have a big family here around you in spirit. Your father is with a lot of people. I don't know if he had several brothers or there were some men in the family. Are you aware of that yet?
 
 [01:38:34] Caller 4 (Sherry):  
-Well, he had three brothers. One of them's alive.
+Yeah.
+
+[01:38:34] James Van Praagh:  
+You know that?
+
+[01:38:34] Caller 4 (Sherry):  
+Well, he had three brothers.
+
+[01:38:36] James Van Praagh:  
+Three brothers?
+
+[01:38:37] Caller 4 (Sherry):  
+One of them's alive.
 
 [01:38:38] James Van Praagh:  
-Okay, but there are many men in the family.
+Okay, but there are many men in the family, so-
 
 [01:38:41] Caller 4 (Sherry):  
-Four brothers. I'm sorry. Okay,
+Four brothers. I'm sorry.
 
 [01:38:43] James Van Praagh:  
-And I feel like maybe even his father had brothers. It seems like a lot of men in that side of the family.
+Okay. And I feel like maybe even his father had brothers. It seems like a lot of men in that side of the family.
 
 [01:38:47] Caller 4 (Sherry):  
 Right.

@@ -1619,10 +1619,10 @@ All right, and Albert, did Albert ever relate to you in any way, where he was, a
 Good, another good question. No, but I had a sense, and you know, he didn't. There wasn't a specific thing said. I had a sense that that one night that he was at peace and that he wasn't alone. But no, not at all.
 
 [02:15:00] Art Bell:  
-A lot of people feel that God, as such, doesn't render up some judgment. You know, after you die and you go on to whatever is next, that in effect you judge yourself, and probably if you really think about it, if you really were forced to look at the mirror of your life as it really was, not as you have glossed over it or conveniently forgotten it, then you would be a very harsh judge of yourself indeed. Seem logical to you? Yep.
+A lot of people feel that God, as such, doesn't render up some judgment. You know, after you die and you go on to whatever is next, that in effect you judge yourself, and probably if you really think about it, if you really were forced to look at the mirror of your life as it really was, not as you have glossed over it or conveniently forgotten it, then you would be a very harsh judge of yourself indeed. Seem logical to you?
 
 [02:15:31] Joel Rothschild:  
-Absolutely.
+Yep. Absolutely.
 
 [02:15:32] Art Bell:  
 West of the Rockies, you're on the air with Joel Rothschild. Hi.

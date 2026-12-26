@@ -1018,13 +1018,25 @@ No, I'm not all that up on the weather tech, and there is a fault I know that go
 All right, here's a technical question for you. You may not be able to answer this, but you indicated that there were ground signals that were controlling satellites that are accomplishing this weather modification, correct?
 
 [00:51:04] Single Seven:  
-Correct. The Trav-T groups, of course. Do you? They have to control the satellites first.
+Correct. The Trav-T groups, of course.
+
+[00:51:06] Art Bell:  
+Do you-
+
+[00:51:07] Single Seven:  
+They have to control the satellites
 
 [00:51:09] Art Bell:  
-Yes. Do you know, offhand, what frequencies we could listen to? Yeah.
+Yes.
+
+[00:51:09] Single Seven:  
+first.
+
+[00:51:09] Art Bell:  
+Yes. Do you know, offhand, what frequencies we could listen to?
 
 [00:51:17] Single Seven:  
-You know, there is a manual for it, and I don't have it, and I do apologize for it. And there's many, many frequencies.
+Yeah. You know, there is a manual for it, and I don't have it, and I do apologize for it. And there's many, many frequencies.
 
 [00:51:28] Art Bell:  
 How would you advise somebody who's trying to find these transmissions to look?

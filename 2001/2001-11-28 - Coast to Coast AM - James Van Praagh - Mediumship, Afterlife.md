@@ -17,19 +17,31 @@ Hi.
 How you doing?
 
 [00:11:20] Art Bell:  
-Okay, sir. Yeah,
+Okay, sir.
 
 [00:11:21] Caller 1:  
-Yeah. Is this Art?
+Yeah. Yeah. Is this Art?
 
 [00:11:23] Art Bell:  
 I'm the only one here.
 
 [00:11:24] Caller 1:  
-I guess the only one in the other room. I have to turn it off, okay?
+I guess-
+
+[00:11:25] Art Bell:  
+It's the only-
+
+[00:11:25] Caller 1:  
+the radio on in the other room. I have to turn it off, okay?
 
 [00:11:27] Art Bell:  
-Yes, please. Yes, go right ahead. I'll wait. See this white? Yes, sir.
+Yes, please. Yes, go right ahead. I'll wait. See, this is why I told-
+
+[00:11:34] Caller 1:  
+Hello?
+
+[00:11:34] Art Bell:  
+Yes, sir.
 
 [00:11:35] Caller 1:  
 Yeah, can't believe I got through. First time ever tried.

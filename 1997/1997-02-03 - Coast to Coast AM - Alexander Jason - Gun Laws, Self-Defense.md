@@ -1184,10 +1184,10 @@ Oh gosh, Art, it's a big question. I don't know. I'm just like you. I'm sort of 
 Well, I guess I was asking for just sort of a more of a prediction or an opinion. Is it going the wrong way?
 
 [01:46:28] Alexander Jason:  
-Well, one thing is encouraging. It's going the wrong way in some ways, but one thing is encouraging is that was it 23 states now have concealed carry laws? That's right.
+Well, one thing is encouraging. It's going the wrong way in some ways, but one thing is encouraging is that was it 23 states now have concealed carry laws? I'm not sure of the number.
 
 [01:46:36] Art Bell:  
-That's right.
+That's right. That's right.
 
 [01:46:37] Alexander Jason:  
 And that that you wouldn't predict that happening, but it's happening and seem to be successful. So I know that there's a lot of laws against assault weapons and these silly things that they define as assault weapons. So in one sense, it's growing that way, but we're also getting right to carry a gun. So I don't know. I'm confused, and we can go either way, and that's one reason it's important to vote for the right people.

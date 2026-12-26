@@ -1649,7 +1649,13 @@ I guess you would be a target, wouldn't you? I mean, you're a big name in the ha
 Yeah, I mean, my main concern is I do so much international travel, doing public speaking, that somebody you know, I get searched at the metal detector or whatever because I get you know I get the unlucky number, and then somebody steals my laptop, and I have my clients' information to protect, which is you know very proprietary and confidential, and so I have to exercise you know due diligence to protect their information and my own.
 
 [02:01:12] Art Bell:  
-Got it. All right. East of the Rockies, you're on the air with Kevin Mitnick. Good morning. Hello. Going on? Yes.
+Got it. All right. East of the Rockies, you're on the air with Kevin Mitnick. Good morning. Hello. Going on-
+
+[02:01:20] Caller 2:  
+Hello?
+
+[02:01:20] Art Bell:  
+Yes.
 
 [02:01:21] Caller 2:  
 Yes, Kevin, I'm certain that you are aware of it, but maybe a lot of people aren't. One of the large internet providers that offers the free all the virus, McAfee, and everything. But if you use that, then if you happen to have a song or some a friend or somebody sends you a small like shooting Saddam or something, but you have to buy it. You know, you should buy it. You should go to the site and buy it. So when you go to use their security checkup and everything, it knows exactly everything that's on your computer, and they have no scruples about it.

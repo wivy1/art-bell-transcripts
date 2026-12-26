@@ -1928,10 +1928,16 @@ What if you're wrong?
 I know I'm not, and I know because I know because I know because I know.
 
 [01:33:28] Art Bell:  
-Well, so it's a knowing. I mean, we can't question you beyond that. It's like an article of faith with you, right? Right.
+Well, so it's a knowing. I mean, we can't question you beyond that. It's like an article
+
+[01:33:32] Dallas Thompson:  
+Right.
+
+[01:33:32] Art Bell:  
+of faith with you, right?
 
 [01:33:33] Dallas Thompson:  
-Well, you know, people say, you know, how can you prove this or that? Well, how can you prove angels? How can you prove it? Ghosts, you know, they're there.
+Right. Well, you know, people say, you know, how can you prove this or that? Well, how can you prove angels? How can you prove it? Ghosts, you know, they're there.
 
 [01:33:41] Art Bell:  
 But these are the things that you just know about the inner Earth,

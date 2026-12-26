@@ -1746,25 +1746,43 @@ From Edwardsville, Illinois.
 And now, Oswald. What about him?
 
 [02:30:42] Caller 16:  
-Yeah. What if Oswald was in the theater when Kennedy was assassinated? In other words, he was set up. Two. Wasn't there a movie called released not this Halloween, but last Halloween called Without Warning, where three asteroids coming down? Yes.
+Yeah. What if Oswald was in the theater when Kennedy was assassinated? In other words, he was set up. Two. Wasn't there a movie called released not this Halloween, but last Halloween called Without Warning, where three asteroids coming down
+
+[02:30:59] Art Bell:  
+Yes.
+
+[02:30:59] Caller 16:  
+strike major cities?
 
 [02:30:59] Art Bell:  
 Yes. I'm glad. I'd rather tackle the second question.
 
 [02:31:02] Caller 16:  
-Yeah. That was the one of the best I've ever seen. That was one of the things I was trying to think of. Without
+Yeah. That was the-
+
+[02:31:05] Art Bell:  
+One of the best I've ever seen.
+
+[02:31:05] Caller 16:  
+That was one of the things I was trying to think of.
 
 [02:31:08] Art Bell:  
-Warning.
+Without Warning.
 
 [02:31:08] Caller 16:  
 Without warning.
 
 [02:31:09] Art Bell:  
-I have it on tape. It is one of the best of the genre. There's
+I have it on tape. It is one of
+
+[02:31:11] Caller 16:  
+Okay.
+
+[02:31:11] Art Bell:  
+the best of the genre. There's no question.
 
 [02:31:12] Caller 16:  
-No question. Okay. Now, now the most interesting part to that whole thing, because it mixed everything we're talking about, right? It mixed the possibility of Earth encountering asteroids. It talks about intelligently guided impactors.
+Okay. Now, now the most interesting part to that whole thing, because it mixed everything we're talking about, Art. It mixed the possibility of Earth encountering asteroids. It talks about intelligently guided impactors.
 
 [02:31:27] Art Bell:  
 That's right.
@@ -2157,10 +2175,22 @@ Well, we can sure find out. Believe me, we've got truckers out there.
 That's what I thought.
 
 [02:49:56] Art Bell:  
-All right, you watched? Yes.
+All right, you watched?
 
 [02:49:57] Caller 23 (Susan):  
-Also, remote viewing. huh. Dowsers are the same group. They use the remote viewing in their dowsing system.
+Also-
+
+[02:49:57] Art Bell:  
+Yes?
+
+[02:49:57] Caller 23 (Susan):  
+Also, remote viewing.
+
+[02:49:59] Art Bell:  
+Uh-huh.
+
+[02:50:00] Caller 23 (Susan):  
+Dowsers are the same group. They use the remote viewing in their dowsing system.
 
 [02:50:06] Art Bell:  
 Well, I'm sure it's all connected.

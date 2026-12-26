@@ -370,16 +370,28 @@ What would be on?
 A UFO with proof, with videotape, proof of a UFO landing. That's just what they said on the promo.
 
 [00:27:21] Art Bell:  
-Did they say anything about the president? No, I didn't hear anything about the president. So then that had to be like inside information she had, right? That's all I heard. You really saw this?
+Did they say anything about the president?
+
+[00:27:24] Caller 4:  
+No, I didn't hear anything about the president.
+
+[00:27:26] Art Bell:  
+So then that had to be like inside information she had.
+
+[00:27:29] Caller 4:  
+Right. That's all I heard.
+
+[00:27:32] Art Bell:  
+You really saw this?
 
 [00:27:33] Caller 4:  
 Yeah. No, I heard it on a promo.
 
 [00:27:36] Art Bell:  
-I understand. Well, it was TV though, right? Right.
+I understand. Well, it was TV though, right?
 
 [00:27:38] Caller 4:  
-It was TV. You know how they cut in on a commercial?
+Right. It was TV. You know how they cut in on a commercial?
 
 [00:27:41] Art Bell:  
 Yeah, I do.
@@ -397,7 +409,13 @@ Art, while I have you,
 Yes.
 
 [00:27:53] Caller 4:  
-A little thought to ponder. Yeah. A time machine. Your Geo Metro is one of the finest time machines there are. When you're driving it, you're looking through the windshield into the future.
+A little thought to ponder.
+
+[00:27:55] Art Bell:  
+Yeah.
+
+[00:27:55] Caller 4:  
+About a time machine. Your Geo Metro is one of the finest time machines there are. When you're driving it, you're looking through the windshield into the future.
 
 [00:28:05] Art Bell:  
 Yeah.

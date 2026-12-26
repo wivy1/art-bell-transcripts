@@ -1506,7 +1506,7 @@ Well, in fact, I'm going to say this. This is beaming out.
 No, go ahead.
 
 [01:32:00] David Brin:  
-All right, all right. Listen, you aren't. These guys are pretty smart, aren't they? Right.
+All right, all right. Listen, you- Art, these guys are pretty smart, aren't they? Right.
 
 [01:32:07] Art Bell:  
 Right.

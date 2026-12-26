@@ -1051,13 +1051,16 @@ I don't recall that offhand. It's been some time since I've read his books. I ha
 Well, then let's let him help us both out. I don't know what it is either. Is that the 12th planet?
 
 [01:40:48] Frank Joseph:  
-Well, that's that. I know that that is a mythological term. Which Sitchin uses to define? Yes.
+Well, that's that. I know that that is a mythological term which Sitchin uses to define, yes, a planet.
 
 [01:40:53] Art Bell:  
-Yeah. No, I'm asking the caller, Frank. Is that the 12th planet?
+Yeah. No, I'm asking the caller, Frank. Is that-
 
 [01:40:57] Frank Joseph:  
-I'm sorry.
+Oh, I'm sorry.
+
+[01:40:57] Art Bell:  
+Caller, is-
 
 [01:40:57] Caller 9 (Mark):  
 Yes, sir.

@@ -2147,7 +2147,19 @@ Oh, she's gone. She's listening.
 Okay, good. What I would like her to do, and people can do this, they write "I love you" with their name. Okay, you put that on a mirror in the bathroom. You say it three times in the morning and three times at night when you're washing your face, brushing your teeth. Okay, what happens is the word "love," like I said earlier, is the fastest vibrational word we have. When you say that over and over again, it will start changing the energy field around you to one of the higher vibration of love, and you will begin. I've had people do this after like two or three weeks. You begin to feel very, very, very different, very self-confident, and it makes a major, major, profound change in one's life. How they feel about themselves.
 
 [01:57:38] Art Bell:  
-Just one thing, James. When you do that, when you write on the mirror, for example, you must be sure to tell your partner in life what you're doing, right? Yeah.
+Just one thing, James. When you do that, when you write on the mirror, for example,
+
+[01:57:42] James Van Praagh:  
+Uh-huh. Uh-huh.
+
+[01:57:43] Art Bell:  
+you must be sure to tell your partner in life what you're doing-
+
+[01:57:47] James Van Praagh:  
+Right.
+
+[01:57:48] Art Bell:  
+Yeah.
 
 [01:57:48] James Van Praagh:  
 Yeah, they might think something's a little strange.

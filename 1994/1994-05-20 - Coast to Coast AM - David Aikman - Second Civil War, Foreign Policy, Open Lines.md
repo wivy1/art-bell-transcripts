@@ -1658,7 +1658,13 @@ Yeah, right. I'll really look forward to that.
 And for Mr. Aikman, I'd like. I missed most of the first hour, so I don't know if he discussed Mr. Nichols. I was wondering if he had anything to say about him and whether he thought the guy was making money off this or whether he's for real or.
 
 [01:51:55] Art Bell:  
-Sure, sure. It's a good question, Larry. Larry is the person we're talking about here, Larry Nichols, and I guess you know a little bit of his history, David. But he's one of the people making the most serious allegations against Bill Clinton. Literally, it would seem, of murder. Right. And so, you want to comment on that? Go ahead.
+Sure, sure. It's a good question, Larry. Larry is the person we're talking about here, Larry Nichols, and I guess you know a little bit of his history, David. But he's one of the people making the most serious allegations against Bill Clinton. Literally, it would seem, of murder.
+
+[01:52:13] David Aikman:  
+Right.
+
+[01:52:13] Art Bell:  
+And so, you want to comment on that? Go ahead.
 
 [01:52:16] David Aikman:  
 Well, yeah. I mean, the problem is that it's so difficult to separate sort of where fantasy begins and where reality ends, particularly with a president who, you know, comes from a small state where I don't want to insult people in Arkansas, but some of the ways of doing business are a little bit more informal, perhaps than maybe that's a better thing. I don't know, but certainly where the connections and the relationships and the way business is conducted in the statehouse is much less tightly scrutinized, or it's more liberally looked at than in other more populous states. And under those circumstances, of course, people build up some kind of history of connections and relationships, and some of them are not very savory. My question is, well,

@@ -1253,19 +1253,31 @@ One of the functions apparently of the orgasmic response was a cleansing out of 
 So we may have unbelievable powers if we care to develop them, they're there now, they're latent. They only need to be developed through the proper mental techniques. Yes.
 
 [01:54:54] Neil Slade:  
-This is yes, yes. This is what this is the miracle of the dormant brain. As Nobel laureate Sir John Eccles said, the potential of the brain is infinite. And if one were to say, well, we're using a 5% or 10% of our brain, it's too generous an estimate because any percentage of infinity is an infinitely small percentage. We were talking a little bit before about well, how you know if you know how do we get such a big charge out of what normally is seems to be an insignificant charge,
+This is yes, yes. This is what this is the miracle of the dormant brain. As Nobel laureate Sir John Eccles said, the potential of the brain is infinite. And if one were to say, well, we're using a 5% or 10% of our brain, it's too generous an estimate because any percentage of infinity is an infinitely small percentage. We were talking a little bit before about well, how you know if you know how do we get such a big charge out of what normally is seems to be an insignificant charge
 
 [01:55:38] Art Bell:  
-Right? That's right.
+Right. That's correct.
 
-[01:55:39] Neil Slade:  
-Yes. One analogy that I like to draw is is the way that that the mind and brain is used. Let's say we have this current in our brain, and it's the current is capable of doing work for us, whether it be intellectual work or whether it be physical work. And if you might envision a sprinkler head that you water your lawn with,
+[01:55:38] Neil Slade:  
+in people?
+
+[01:55:39] Art Bell:  
+Yes. Yes.
+
+[01:55:40] Neil Slade:  
+One analogy that I like to draw is is the way that that the mind and brain is used. Let's say we have this current in our brain, and it's the current is capable of doing work for us, whether it be intellectual work or whether it be physical work. And if you might envision a sprinkler head that you water your lawn with,
 
 [01:56:11] Art Bell:  
 Right?
 
 [01:56:12] Neil Slade:  
-Okay. Sure. Now the sprinkler head
+Okay.
+
+[01:56:12] Art Bell:  
+Sure.
+
+[01:56:13] Neil Slade:  
+Now the sprinkler head
 
 [01:56:13] Art Bell:  
 Is this the kind that goes all around or goes.

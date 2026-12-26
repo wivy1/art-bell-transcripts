@@ -1710,16 +1710,28 @@ Yeah, yeah, I know. But actually, I have a question on one of your previous broa
 Oh yes.
 
 [02:33:33] Caller 7:  
-To do with suppose of the two bodies there. I was just wondering what was going on with that.
+To do with suppose of the two bodies there.
+
+[02:33:36] Art Bell:  
+Yes, Bugs.
+
+[02:33:36] Caller 7:  
+I was just wondering what was going on with that.
 
 [02:33:38] Art Bell:  
-You're talking about Bugs, right? Yes.
+You're talking about Bugs, right?
 
 [02:33:40] Caller 7:  
-Yes.
+Yes. Yes.
 
 [02:33:41] Art Bell:  
-What's going on is Bugs. After I gave him about I think a week and a half, two weeks to think about it. Yeah, I called Bugs back, and he said his wife would not let him move forward.
+What's going on is Bugs. After I gave him about I think a week and a half, two weeks to think about it.
+
+[02:33:47] Caller 7:  
+Yeah.
+
+[02:33:48] Art Bell:  
+I called Bugs back, and he said his wife would not let him move forward.
 
 [02:33:52] Caller 7:  
 Really?

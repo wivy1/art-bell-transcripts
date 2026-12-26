@@ -379,10 +379,16 @@ In that case you must be upset with him? Then you, J.C., slow down. You must be 
 I'd be upset with him if he's turning tail and running from the truth of his original words.
 
 [00:34:35] Art Bell:  
-Well, how else would you? How else would you? How else would you interpret -
+Well, how else would you?
 
-[00:34:40] Caller 8 (J.C. Webster III):  
-Canadian -
+[00:34:36] Caller 8 (J.C. Webster III):  
+We all know who controls the media.
+
+[00:34:37] Art Bell:  
+How else would you? How else would you interpret -
+
+[00:34:39] Caller 8 (J.C. Webster III):  
+In collusion with the Canadian -
 
 [00:34:40] Art Bell:  
 J.C.
@@ -493,10 +499,10 @@ But no, wait a minute. The Lord's money.
 Yes.
 
 [00:37:28] Art Bell:  
-I it sounds a lot like you're claiming.
+I- it sounds a lot like you're claiming-
 
 [00:37:31] Caller 8 (J.C. Webster III):  
-No, we work together.
+Well, the Lord and I, we work together.
 
 [00:37:33] Art Bell:  
 The Lord and you work together.
