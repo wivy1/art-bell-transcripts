@@ -755,22 +755,46 @@ About a tenth. When will the first model be built?
 That I don't know. I guessed a year ago that we'd have it by now, and we certainly should. So I don't know how long that's going to take. You know, when the first microcomputer came out, they said, "Well, how long before we have some practical units?" And I said, "Gee, we ought to have them in a year." Well, it took two and a half years.
 
 [00:52:29] Art Bell:  
-Yeah, let's go back to computers for a second. I was discussing my love-hate relationship with them, and part of my hate relationship is, you buy a computer. I mean, seventy-five megahertz, hundred megahertz. Boy, that was hot stuff for a while.
+Yeah, let's go back to computers for a second. I was discussing my love-hate relationship with them, and part of my hate relationship is, you buy a computer. I mean, 75 megahertz,
+
+[00:52:42] Wayne Green:  
+Mm-hmm.
+
+[00:52:42] Art Bell:  
+100 megahertz. Boy, that was hot stuff for a while.
 
 [00:52:45] Wayne Green:  
 Right.
 
 [00:52:45] Art Bell:  
-But then the next month's magazine.
+But then the next month's magazine comes out.
 
 [00:52:48] Wayne Green:  
-The first one was one megahertz.
+The first ones were one megahertz.
 
 [00:52:49] Art Bell:  
-And that's right. And you get another magazine, and now you can get 133 megahertz. Right. Then the next magazine comes out, and oh my God, 200 megahertz. And now there's 233 megahertz. And it's like-
+And you- That's right. And you get another magazine, and now you can get 133 megahertz.
+
+[00:52:55] Wayne Green:  
+Right.
+
+[00:52:55] Art Bell:  
+Then the next magazine comes out, and oh my God, 200 megahertz.
+
+[00:52:59] Wayne Green:  
+Right.
+
+[00:52:59] Art Bell:  
+And now there's 233 megahertz.
+
+[00:53:01] Wayne Green:  
+Right.
+
+[00:53:01] Art Bell:  
+And it's like-
 
 [00:53:02] Wayne Green:  
-That means you don't have to wait so long after you push the key.
+Well, that means you don't have to wait so long after you push the key.
 
 [00:53:06] Art Bell:  
 Well, I know that, but what I'm saying is,

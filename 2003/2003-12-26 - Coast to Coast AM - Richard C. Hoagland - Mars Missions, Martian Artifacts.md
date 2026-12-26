@@ -1160,19 +1160,25 @@ Well, we don't know. We've been calling it a mesa all these years, but in fact, 
 Do we know, Richard, a couple of things? What angle was the sun at in this?
 
 [01:10:55] Richard C. Hoagland:  
-Ninety point three degrees.
+90.3 degrees.
 
 [01:10:57] Art Bell:  
-Which would mean it's not over the horizon. No, ninety degrees
+Which-
 
-[01:11:01] Richard C. Hoagland:  
-Is beyond the horizon.
+[01:10:58] Richard C. Hoagland:  
+Three tenths of a degree.
+
+[01:10:58] Art Bell:  
+Which would mean it's not over the horizon yet. Is that correct?
+
+[01:11:00] Richard C. Hoagland:  
+No, 90 degrees would be on the horizon.
 
 [01:11:02] Art Bell:  
 Okay.
 
 [01:11:02] Richard C. Hoagland:  
-Ninety point three is below the horizon.
+90.3 is below the horizon.
 
 [01:11:05] Art Bell:  
 Is below the horizon. Okay. Do we know the relative altitude of that side of the face and this other glowing object? Reference the other objects in the frame.

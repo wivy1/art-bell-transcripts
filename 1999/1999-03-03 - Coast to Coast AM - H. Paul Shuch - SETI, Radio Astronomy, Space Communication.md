@@ -1213,7 +1213,13 @@ Well, listen, if you're with us tonight and saying, "Gee, this is kind of techni
 By the way, when I get off the air tonight, in about an hour, two hours and twenty minutes, I think it is, twenty one minutes, two hours and twenty one minutes. I tried it last night, and the band was so noisy. I'm going to crank up the rig, the kilowatt here on 38 - 3.830, way down in the 75-meter band, and talk to any of you who happen to be awake at that hour. That would be 6 a.m. Eastern time, or about I don't know, five minutes after three here on the West Coast. So I'm going to do that again. I tried it last night, but oh my, the band was noisy. I am a very, very active ham, doctor, and I'm going to be doing all of this. Now let us continue. We've got an analog to digital computer converter in our Sound Blaster. That's exciting. So I'm not spending any money there. A lot of hams wouldn't be. Then we get the software, and I've got about a million questions about that. Once I get the software installed, and it's listening. Does the software listen across that spectrum, or is it listening to specific frequencies?
 
 [01:54:09] H. Paul Shuch:  
-Right now, Art, the software is set up to scan the audio spectrum coming out of your receiver. Depending on what kind of a two-meter receiver you're using after your converter, you may only have about three kilohertz of bandwidth, or as much as twenty-two kilohertz. So you'll be scanning an audio band.
+Right now, Art, the software is set up to scan the audio spectrum coming out of your receiver. Depending on what kind of a two-meter receiver you're using after your converter,
+
+[01:54:18] Art Bell:  
+Okay.
+
+[01:54:19] H. Paul Shuch:  
+you may only have about 3 kilohertz of bandwidth, or as much as 22 kilohertz. So you'll be scanning an audio band.
 
 [01:54:26] Art Bell:  
 Right.

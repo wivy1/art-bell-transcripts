@@ -1784,13 +1784,25 @@ Wow! Let's roll over this again. You said a solar cell. You build a solar cell o
 Round shape, perfectly balanced.
 
 [02:13:22] Art Bell:  
-Right. It would have to be at that with that kind of revolution at thirty-six,
+Right. It would have to
+
+[02:13:23] Caller 38 (Spirit Walker):  
+And you have to-
+
+[02:13:24] Art Bell:  
+be at that- with that kind of revolution at thirty-six- How fast?
 
 [02:13:27] Caller 38 (Spirit Walker):  
-Thirty-six thousand RPMs. That's about the same speed as a router motor. You know, when you if you're using a router,
+36,000 RPMs.
+
+[02:13:29] Art Bell:  
+Wow.
+
+[02:13:29] Caller 38 (Spirit Walker):  
+That's about the same speed as a router motor. You know, when you- if you're using a router,
 
 [02:13:35] Art Bell:  
-Right?
+Right.
 
 [02:13:36] Caller 38 (Spirit Walker):  
 And you have to gear that up. And once you gear that up, the other half of that now that will begin to suck the energy in to the cell. This will replace all the reactors. And then I don't know if you know. Okay, the dark matter.

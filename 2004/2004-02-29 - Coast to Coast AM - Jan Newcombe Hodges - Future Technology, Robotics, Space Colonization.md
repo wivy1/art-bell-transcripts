@@ -2586,7 +2586,13 @@ Yeah, yeah. He was talking about the brain waves and finding transmission. Unfor
 And they are playing with bowling balls. By the way, they're playing with something called HAARP, which is a big bowling ball in that area and in those frequencies. And they're playing with some interesting ways to magnify and produce harmonics. I presume you've studied HAARP a little bit.
 
 [02:23:41] Jan Newcombe Hodges:  
-Yeah, the HAARP on. I think it's a thirty cycle they're playing with in the communication with submarines and stuff. When you're down around that range, what you're doing? We have LF and UHF. Basically, it's what we're dealing with in today's world. On the U on the LF range, that's some major bass.
+Yeah, the HAARP on- I think it's a thirty cycle they're playing with
+
+[02:23:45] Art Bell:  
+Mm-hmm.
+
+[02:23:46] Jan Newcombe Hodges:  
+in the communication with submarines and stuff. When you're down around that range, what you're doing- We have LF and UHF. Basically, it's what we're dealing with in today's world. On the U- on the LF range, that's bass. That's some major bass.
 
 [02:24:01] Art Bell:  
 You probably meant

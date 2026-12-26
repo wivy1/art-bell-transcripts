@@ -1000,7 +1000,19 @@ It's right there on the Coast to Coast homepage.
 Oh my God! It's right in front of me.
 
 [01:02:12] Edward A. Dames:  
-That big red mark over there, point five degrees south of the equator.
+That big red mark over there,
+
+[01:02:13] Art Bell:  
+Yep.
+
+[01:02:13] Edward A. Dames:  
+a half-
+
+[01:02:15] Art Bell:  
+I see it.
+
+[01:02:15] Edward A. Dames:  
+0.5 degrees south of the equator.
 
 [01:02:17] Art Bell:  
 I see it.

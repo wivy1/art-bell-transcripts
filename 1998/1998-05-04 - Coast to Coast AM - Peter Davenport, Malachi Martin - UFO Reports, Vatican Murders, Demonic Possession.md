@@ -1457,19 +1457,19 @@ I know. I know. I agree with you.
 These seem to be signs pointing towards something.
 
 [01:48:19] Malachi Martin:  
-Of course they are, and the behavior of what we call El Nino is part and parcel of it all, and the earthquake in Japan, seven point something is seven point
+Of course they are, and the behavior of what we call El Nino is part and parcel of it all, and the earthquake in Japan, seven point something, is a sign.
 
 [01:48:28] Art Bell:  
-Seven. Father,
+7.7, Father.
 
 [01:48:30] Malachi Martin:  
 What's that?
 
 [01:48:30] Art Bell:  
-Seven point seven.
+7.7.
 
 [01:48:32] Malachi Martin:  
-Seven point seven. Yes, I consider that to be a part of the signs. But we, as usual, we're going to wait until it hits over the head.
+7.7, yes, I consider that to be a part of the signs. But we, as usual, we're going to wait until it hits over the head.
 
 [01:48:42] Art Bell:  
 Father, would you be surprised to know that I have a very good friend in Australia who watches the U.S. naval satellite maps of ocean temperatures very carefully? And six months, or even better, before this El Nino began to build, he told us it was coming. Now the El Nino has just started to lessen, and I just spoke with him, and he said, "Guess what?" There's off the coast of Japan now, even bigger heating going on, indicating to him that there may be a larger El Nino building for this coming year.
