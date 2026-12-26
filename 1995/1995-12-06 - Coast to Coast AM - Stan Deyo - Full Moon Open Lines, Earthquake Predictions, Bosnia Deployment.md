@@ -626,7 +626,7 @@ I really appreciate your information on what's going on. We need to know. I thin
 Mm-hmm.
 
 [01:04:47] Caller 11 (Roxanne):  
-We're still here. And you know, there was an argument in the 70s about the uniformists believed that everything happened over a slow period of time. Then there is the catastrophic believers, and they thought, well, things happen quickly. Volcanoes went off, all the earthquakes hit up and down the coast around the Ring of Fire, and I kind of go with the second, the catastrophic. And when Michael is talking about his visions and everything. I can understand that too because I've had dreams, and it's. I think everybody's starting to get a little bit of edge right now.
+We're still here. And you know, there was an argument in the '70s about the uniformists believed that everything happened over a slow period of time. Then there is the catastrophic believers, and they thought, well, things happen quickly. Volcanoes went off, all the earthquakes hit up and down the coast around the Ring of Fire, and I kind of go with the second, the catastrophic. And when Michael is talking about his visions and everything. I can understand that too because I've had dreams, and it's. I think everybody's starting to get a little bit of edge right now.
 
 [01:05:25] Art Bell:  
 I know, I know.

@@ -1861,7 +1861,7 @@ So that that kind of faded in '76, '77, and along came HBO, and I had another me
 How did you feel about the cross from doing albums to television? That's a big jump.
 
 [02:19:31] George Carlin:  
-Well, all during my album career, and before that, when I had an earlier surge of popularity as a straight kind of a stand-up, you know, suit and tie, short hair, I had a wonderful career in the 60s of being what you'd call a mainstream comedian. I did all the big variety shows. I did 25 Merv Griffin's and about 30 Mike Douglas's and 11 Ed Sullivan's. So I had a career before my hair got long and I got more personal with my comedy. But I, I always did television, and all, all I ever wanted from TV. There are two ways I do television. One is to go on Letterman or go on the Leno show, and in exchange for my coming on, just like any movie star or any you know kind of a actress or a band leader, I come on and I give them a little marquee value, and they give me a chance to plug whatever I'm plugging. So that's one way of doing television. And in those cases, I don't try to change their rules. I'm not there to be controversial. I'm there for a commercial bargain I'm striking.
+Well, all during my album career, and before that, when I had an earlier surge of popularity as a straight kind of a stand-up, you know, suit and tie, short hair, I had a wonderful career in the '60s of being what you'd call a mainstream comedian. I did all the big variety shows. I did 25 Merv Griffin's and about 30 Mike Douglas's and 11 Ed Sullivan's. So I had a career before my hair got long and I got more personal with my comedy. But I, I always did television, and all, all I ever wanted from TV. There are two ways I do television. One is to go on Letterman or go on the Leno show, and in exchange for my coming on, just like any movie star or any you know kind of a actress or a band leader, I come on and I give them a little marquee value, and they give me a chance to plug whatever I'm plugging. So that's one way of doing television. And in those cases, I don't try to change their rules. I'm not there to be controversial. I'm there for a commercial bargain I'm striking.
 
 [02:20:29] Art Bell:  
 So you save the controversy for the albums or the HBOs.
@@ -1885,7 +1885,7 @@ Forty years
 All your own stuff?
 
 [02:21:15] George Carlin:  
-Only time I ever had anything written was when I would be on a variety show in the sixties, and they would write a sketch that I was in. Anything I ever uttered as my own has always been written by me. That's my pride.
+Only time I ever had anything written was when I would be on a variety show in the '60s, and they would write a sketch that I was in. Anything I ever uttered as my own has always been written by me. That's my pride.
 
 [02:21:26] Art Bell:  
 Oh yeah.
@@ -1999,7 +1999,7 @@ Yes. Now this is the box set. The albums I talked about earlier from the 1970s. 
 Oh my God.
 
 [02:29:31] George Carlin:  
-And not many comedians have a box set. I'm happy to say. This is all six albums from the 70s plus a bonus album. Got to have a bonus, right?
+And not many comedians have a box set. I'm happy to say. This is all six albums from the '70s plus a bonus album. Got to have a bonus, right?
 
 [02:29:41] Art Bell:  
 Sure.

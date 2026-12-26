@@ -392,7 +392,7 @@ Well, enjoy it while it lasts, Art, because I think you've got a taste of things
 What made you even decide to look into the subject of noise?
 
 [00:43:09] Bart Kosko:  
-That's a good question. It's a natural follow on to fuzz. It's looking at one of those garbage bin technologies that scientists and engineers have, I think, treated the wrong way and often in the past. There's been a long standing war on noise, and the other reason, Art, is in the course of researching fuzzy systems and especially neural networks, how brains work, how neurons work. A lot of us kept finding in the early to mid 80s that a little bit of noise helped the system. That was really an intriguing process. And meanwhile, while teaching at USC and places like that, I and others, you know, did the usual routine of how do we fight noise, how do we filter it, cancel it, which is an important thing to do. But there was a sense that we hadn't done enough of it. Another way to think about it is that so much of our mathematical view of the world is linear, and to compensate for the fact that we've got a nonlinear world, we add a noise term, and that really means the real structure of the world is in that noise term, at least in the way we model it. And so over the years, it took increasing work until I finally was able to make a contribution, and contrary to expectation, find that in some important cases noise really helped, all the way down to the nanotechnology level.
+That's a good question. It's a natural follow on to fuzz. It's looking at one of those garbage bin technologies that scientists and engineers have, I think, treated the wrong way and often in the past. There's been a long standing war on noise, and the other reason, Art, is in the course of researching fuzzy systems and especially neural networks, how brains work, how neurons work. A lot of us kept finding in the early to mid '80s that a little bit of noise helped the system. That was really an intriguing process. And meanwhile, while teaching at USC and places like that, I and others, you know, did the usual routine of how do we fight noise, how do we filter it, cancel it, which is an important thing to do. But there was a sense that we hadn't done enough of it. Another way to think about it is that so much of our mathematical view of the world is linear, and to compensate for the fact that we've got a nonlinear world, we add a noise term, and that really means the real structure of the world is in that noise term, at least in the way we model it. And so over the years, it took increasing work until I finally was able to make a contribution, and contrary to expectation, find that in some important cases noise really helped, all the way down to the nanotechnology level.
 
 [00:44:24] Bart Kosko:  
 But the other reason, Art, is I hate noise.
@@ -455,7 +455,7 @@ Yeah, just just from blasting so much energy directly into the ear canal. That w
 Well, let me ask this: Is American society getting louder?
 
 [00:49:53] Bart Kosko:  
-Yes, in almost every measure. There are some cases where it's not. For example, airplanes are quieter than they used to be. There's a lot of litigation about that. They're about as half as noisy as they were, say, in the 1960s and 70s. On the other hand, there's more of them, so that's a trade-off. There've been cases like that where there's been real efforts to improve soundproofing or the sound industrial sounds. But what is louder and harder to measure, Art, is what you talked about. Just everybody in their daily life using more cell phones, more gadgets. There's you know millions of car alarms. There's millions of leaf blowers and things like that, which are only increasing in frequency and again in power. So it is noisier on that.
+Yes, in almost every measure. There are some cases where it's not. For example, airplanes are quieter than they used to be. There's a lot of litigation about that. They're about as half as noisy as they were, say, in the 1960s and '70s. On the other hand, there's more of them, so that's a trade-off. There've been cases like that where there's been real efforts to improve soundproofing or the sound industrial sounds. But what is louder and harder to measure, Art, is what you talked about. Just everybody in their daily life using more cell phones, more gadgets. There's you know millions of car alarms. There's millions of leaf blowers and things like that, which are only increasing in frequency and again in power. So it is noisier on that.
 
 [00:50:33] Art Bell:  
 All right. Interestingly, right now you and I have, and I don't know that the average person can hear it, but there's a little bit of hum on the line. Can you hear that?
@@ -1225,13 +1225,13 @@ Hello, Art. I love your show.
 Thank you.
 
 [02:10:59] Caller 2 (Ray):  
-I believe I've been listening since the 90s.
+I believe I've been listening since the '90s.
 
 [02:11:02] Art Bell:  
 Yes, sir.
 
 [02:11:02] Caller 2 (Ray):  
-Late 90s. I have a question about privacy. Not so much law, but let's say in families, you had maybe cheated, maybe you were planning writing someone out of a will, and let's say a whole family was uploaded onto a computer, a nano computer, and you didn't want these things to be found out, but because they can be scanned, they can be found. How would you keep like family members from finding these things out from whatever techs or IT people or whoever would be running these computers?
+Late '90s. I have a question about privacy. Not so much law, but let's say in families, you had maybe cheated, maybe you were planning writing someone out of a will, and let's say a whole family was uploaded onto a computer, a nano computer, and you didn't want these things to be found out, but because they can be scanned, they can be found. How would you keep like family members from finding these things out from whatever techs or IT people or whoever would be running these computers?
 
 [02:11:40] Bart Kosko:  
 That's a good question in general. Simply, how do you protect your private information? Privacy, it looks like, will be a a will be lost in large part in that world. It'd be very difficult if you try to use some kind of encryption scheme. By the time you could upload a brain, you almost certainly would have quantum computers that could break that encryption. Maybe there's some counter counter scheme that could save that, but that would be tough. I'll say one thing: as a cryonist, Art, related to this, we talk about in the distant prospect, as improbable though it may now be, may be different in the future, of actually coming back from cryonics is the massive loss of privacy. I mean, people bringing you back would be able to see every dirty little thing you ever did at the 53rd day of your life, or the millionth day of your second of your life, or whatever it happened to be. So anybody could scan all that with your most intimate thoughts that you yourself have almost surely forgotten would be there on display and perhaps put up on the equivalent of the web.
@@ -1279,7 +1279,7 @@ It's been a few years since I've talked to you, sir. I've listened to you for th
 Thank you.
 
 [02:16:35] Caller 4 (Bob):  
-And my two quick questions: I've helped many people through the years in the manufacturing of their products, and what I wanted to ask you, gentlemen, if you would comment on that there was a time with protectionism back in the 1930s, which worsened the global depression in the 30s, and what led to the belief that helping local communities, city and states and so forth, we gave up the thought of value for protectionism and because of this, I'm just wondering how people feel today. Isn't it better for us to think of value instead of protectionism?
+And my two quick questions: I've helped many people through the years in the manufacturing of their products, and what I wanted to ask you, gentlemen, if you would comment on that there was a time with protectionism back in the 1930s, which worsened the global depression in the '30s, and what led to the belief that helping local communities, city and states and so forth, we gave up the thought of value for protectionism and because of this, I'm just wondering how people feel today. Isn't it better for us to think of value instead of protectionism?
 
 [02:17:26] Art Bell:  
 All right, Bart. Any comments?

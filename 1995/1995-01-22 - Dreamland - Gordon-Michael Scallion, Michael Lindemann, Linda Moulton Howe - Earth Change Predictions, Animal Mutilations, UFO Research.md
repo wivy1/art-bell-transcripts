@@ -533,7 +533,7 @@ I just got back from Egypt, where I learned all about the Great Pyramid of the S
 What what is going to happen there?
 
 [00:52:32] Gordon-Michael Scallion:  
-There is going to be major discoveries made momentarily here. I am involved in it in a small way, but we are going to find the records that were left, like an archive, like a time capsule that was left there. And what it's going to show is that the site there, the structure, is much older than than anybody could imagine. And it's also going to have prophecies for our days, for the years, for the nineties, literally up to the year 1998. So we're going to have prophecies for our times.
+There is going to be major discoveries made momentarily here. I am involved in it in a small way, but we are going to find the records that were left, like an archive, like a time capsule that was left there. And what it's going to show is that the site there, the structure, is much older than than anybody could imagine. And it's also going to have prophecies for our days, for the years, for the '90s, literally up to the year 1998. So we're going to have prophecies for our times.
 
 Plus, we're going to have a record of the people who built them, where they came from, their knowledge that they knew that the changes were going to come, that Earth changes were going to happen during that time period, and so they archived this information to be found at a later time. And this is all going to come to the surface, and it's going to completely change history, and it's going to change our understanding of who we really are. We've really been here a lot longer, and we've gone through Earth changes before.
 

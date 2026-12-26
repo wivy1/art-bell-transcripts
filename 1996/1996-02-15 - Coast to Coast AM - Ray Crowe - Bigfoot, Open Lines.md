@@ -2231,7 +2231,7 @@ But Taiwan could respond in
 Kind. I'm not so sure about that. When was
 
 [02:53:11] Caller 27 (Lee):  
-Last they do have a missile technology that we gave them in the late 60s and early 70s, which I'm sure they have worked on since that time.
+Last they do have a missile technology that we gave them in the late '60s and early '70s, which I'm sure they have worked on since that time.
 
 [02:53:22] Art Bell:  
 Well, either way, all I'm saying is it would be bloody. It certainly would be bloody, and it even might be likely if this election elects a president and decides to a mandate independence. I think China will strike out one way or the other, and if it begins, it's going to be awful, and we're going to have a choice to make, not an easy one.

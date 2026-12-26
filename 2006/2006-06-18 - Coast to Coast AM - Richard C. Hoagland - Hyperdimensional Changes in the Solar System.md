@@ -121,7 +121,7 @@ And it will become a perfect storm on Jupiter.
 [00:33:49] Richard C. Hoagland:  
 The perfect storm on Jupiter, exactly.
 
-Then you look at Saturn. You see Saturn doing amazingly interesting things that it hasn't done before. We have an X-ray telescope up in space called Chandra, that NASA launched, I think, in the mid-nineties, and they've turned it on Saturn, and they're finding that Saturn is now emitting X-rays from a region on the planet under the rings, which is very exotic, very high energy, completely unpredicted by any of the models, and not seen by any of the earlier X-ray telescopes that took cursory looks at Saturn in years past. If you go out to Pluto -
+Then you look at Saturn. You see Saturn doing amazingly interesting things that it hasn't done before. We have an X-ray telescope up in space called Chandra, that NASA launched, I think, in the mid-'90s, and they've turned it on Saturn, and they're finding that Saturn is now emitting X-rays from a region on the planet under the rings, which is very exotic, very high energy, completely unpredicted by any of the models, and not seen by any of the earlier X-ray telescopes that took cursory looks at Saturn in years past. If you go out to Pluto -
 
 [00:34:29] Art Bell:  
 Richard. Okay, Richard. I, you know, all of it -

@@ -692,7 +692,7 @@ Greatest work, his unified field theory was unfinished. Everyone was talking abo
 The theory of everything, it's called, right?
 
 [00:47:44] Michio Kaku:  
-The theory of everything, right? And then people forgot about it because it was such a grand quest. He was so far ahead of his time that it would take another 40 years before people begin to retrace the steps laid out by Einstein back in the forties and fifties.
+The theory of everything, right? And then people forgot about it because it was such a grand quest. He was so far ahead of his time that it would take another 40 years before people begin to retrace the steps laid out by Einstein back in the '40s and '50s.
 
 [00:48:00] Art Bell:  
 Do you have any idea what separated Einstein from the rest of us? Any idea at all?

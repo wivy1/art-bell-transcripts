@@ -530,7 +530,7 @@ Yeah, it was appealed to the Second Circuit, and amazingly, Judge Sotomayor, bef
 What?
 
 [01:00:13] Jim Sanders:  
-In their opinion, otherwise they would have had to let Liz go. So they altered it so they didn't have to. So it was sent up to the Supreme Court, and a beautifully worded piece by the reporters' committee attorneys was put in there. And of course, the Supreme Court said no. The Supreme Court in the seventies literally destroyed freedom of the press, and they weren't about to do anything to undestroy it in the late 1990s, so but yeah, no, she the current that was probably her reward for doing it. Sotomayor, they literally altered the transcripts, and our attorneys, of course, wrote them politely because attorneys that have to keep making a living up there,
+In their opinion, otherwise they would have had to let Liz go. So they altered it so they didn't have to. So it was sent up to the Supreme Court, and a beautifully worded piece by the reporters' committee attorneys was put in there. And of course, the Supreme Court said no. The Supreme Court in the '70s literally destroyed freedom of the press, and they weren't about to do anything to undestroy it in the late 1990s, so but yeah, no, she the current that was probably her reward for doing it. Sotomayor, they literally altered the transcripts, and our attorneys, of course, wrote them politely because attorneys that have to keep making a living up there,
 
 [01:01:02] Art Bell:  
 Oh yes,

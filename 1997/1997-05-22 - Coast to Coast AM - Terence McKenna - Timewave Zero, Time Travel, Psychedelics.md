@@ -353,7 +353,7 @@ I lived. I grew up in Western Colorado, and I had my children and my marriage an
 Uh-huh. You knew Timothy Leary, yes?
 
 [00:38:39] Terence McKenna:  
-I knew him. We appeared in public, mostly in Europe, together a few times, and he certainly was a huge influence on me. I only came to know him in the past seven or eight years, but as a kid growing up in the sixties, he was an enormous influence on me.
+I knew him. We appeared in public, mostly in Europe, together a few times, and he certainly was a huge influence on me. I only came to know him in the past seven or eight years, but as a kid growing up in the '60s, he was an enormous influence on me.
 
 [00:39:00] Art Bell:  
 You are now being called by many his heir apparent, his heir now, I guess.

@@ -1432,7 +1432,7 @@ Well, we didn't. I mean, they were the secrets were pirated out and given to the
 We're talking about much later. I'm talking about during the discovery and construction phase.
 
 [01:47:38] Michael Shermer:  
-That's what it was. But no, even there, no, even there, they were sneaking stuff out, even in still in the 40s.
+That's what it was. But no, even there, no, even there, they were sneaking stuff out, even in still in the '40s.
 
 [01:47:45] Art Bell:  
 Back during the construction phase of the atomic bomb.
@@ -1633,7 +1633,7 @@ You mean global warming in general? Is that my guess? Yes. Yes. I think there's 
 Now we're starting to see these suggestions that there's a kind of a break point and an acceleration at this break point that occurs. It gets past a certain point and it becomes run away. And many or not many, but some are now starting to say that switch has now been thrown, and the process of the acceleration into what you just talked about is is actually underway now.
 
 [02:02:49] Michael Shermer:  
-Maybe I'll tell you one thing that kind of put me off in a lot of the extreme environmentalism movement that began in the 70s when I was in college was I believed all those doomsday claims that were being made by, like Paul Ehrlich, for example, about population bomb and by the 1980s there'd be no more oil, no more rainforest, and so on. And none of that happened, and so that kind of turned me off on some of that. I thought, you know, these extremists on the environmental movement-they were really wrong.
+Maybe I'll tell you one thing that kind of put me off in a lot of the extreme environmentalism movement that began in the '70s when I was in college was I believed all those doomsday claims that were being made by, like Paul Ehrlich, for example, about population bomb and by the 1980s there'd be no more oil, no more rainforest, and so on. And none of that happened, and so that kind of turned me off on some of that. I thought, you know, these extremists on the environmental movement-they were really wrong.
 
 [02:03:18] Art Bell:  
 But a lot of it did happen. A lot of rainforest was burned.

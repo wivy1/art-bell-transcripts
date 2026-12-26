@@ -3137,7 +3137,7 @@ It's a kind of a vampire-like creature where, at night, leaves the lower half of
 Right.
 
 [02:29:39] Caller 27:  
-Anyway, I heard about this down at language school in psychological operations for the army, and they talked about how the CIA back I don't know I think it was in the 70s used to do they used to grab people, the rebels. They grab one of the guys and take him off and kill him, drain out his blood and leave him. That's kind of a psychological type thing. So I don't know how much truth there is to it, but it's kind of an interesting story.
+Anyway, I heard about this down at language school in psychological operations for the army, and they talked about how the CIA back I don't know I think it was in the '70s used to do they used to grab people, the rebels. They grab one of the guys and take him off and kill him, drain out his blood and leave him. That's kind of a psychological type thing. So I don't know how much truth there is to it, but it's kind of an interesting story.
 
 [02:30:03] Art Bell:  
 It's an interesting folklore, and as you said, there's always a well. I would like for all of this to stay folklore. The problem is, at the moment, it's not.

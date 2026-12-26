@@ -743,7 +743,7 @@ Well, you know, come on,
 Do me a favor, will you? I've had that. I heard that tune yesterday. Sing me a new one.
 
 [00:52:14] Caller 16:  
-Well, okay, I'll try to mention something. Can I mention the fact that the Taliban and Bin Laden were considered by our American government and the American media as great noble freedom fighters when we were sending billions of dollars to them to perpetrate exactly the same kinds of terrorism in Afghanistan back in the 80s during the Reagan Bush administration when they were blowing up civilian and Afghan and Soviet airliners and Afghan markets. So the I think the fact that at that time when they were serving the purpose of doing this kind of dirty work and the media was depicting them as noble heroes, ought to give us a little pause right now.
+Well, okay, I'll try to mention something. Can I mention the fact that the Taliban and Bin Laden were considered by our American government and the American media as great noble freedom fighters when we were sending billions of dollars to them to perpetrate exactly the same kinds of terrorism in Afghanistan back in the '80s during the Reagan Bush administration when they were blowing up civilian and Afghan and Soviet airliners and Afghan markets. So the I think the fact that at that time when they were serving the purpose of doing this kind of dirty work and the media was depicting them as noble heroes, ought to give us a little pause right now.
 
 [00:52:55] Art Bell:  
 Yeah, I won't argue with you, but Bin Laden and company were not the only ones that were part of that struggle. Part of them, and we were not just solely arming Bin Laden. We were arming the entire resistance movement at that time. That's composed of a lot more than Bin Laden and company.

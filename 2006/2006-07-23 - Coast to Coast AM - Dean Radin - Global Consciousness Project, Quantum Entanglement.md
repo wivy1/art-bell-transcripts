@@ -979,7 +979,7 @@ All right. Let's go to the phones and see what people have to say. Wildcard line
 [02:03:39] Caller 6 (BD):  
 Hi. Hey, greetings from Las Vegas, Nevada. Art, it's BD from LV. Hey, you know, as far as Dean goes, man, it's like from what he's saying, you know, with this project fifty one hits, it seems like that we're transmitting something from our brains, which may potentially lead us to believe that the mind brain system can act as a transmitter receiver, a particular waveforms, and affect these random number generators. 
 
-And you know, it goes back to the pineal gland, the Hindus, and you know, you know, the pineal gland started producing DMT at forty eight days, forty eight days, three thousand years ago. Stated that the that's when the reincarnation started taking place, and you know we're starting to verify all these things here in the 90s. I mean, are we getting to a tipping point? I guess is my question.
+And you know, it goes back to the pineal gland, the Hindus, and you know, you know, the pineal gland started producing DMT at forty eight days, forty eight days, three thousand years ago. Stated that the that's when the reincarnation started taking place, and you know we're starting to verify all these things here in the '90s. I mean, are we getting to a tipping point? I guess is my question.
 
 [02:04:38] Art Bell:  
 Okay, a tipping point. Are we at some kind of tipping point, Dean?

@@ -664,7 +664,7 @@ You know there are so many puzzles in my life that I'm searching for the answers
 We all are.
 
 [01:04:32] Uri Geller:  
-We all are. You know, Art. We all are looking for something that that bigger thing around the corner, true meaning of life. But I can tell you one thing, that throughout my career, I've influenced millions of people positively. Yes, in the early 70s, I was on an ego trip. I abandoned my friends. I was after fame and fortune. I was earning millions because you know I diverted my powers to finding oil and gold, and then I started writing my books, and I became an addict. I was actually addicted to bulimia. I would walk into a restaurant, devour everything, and then vomit, and it became an addiction. And I managed to stop it with again with the willpower, with the mind power, and this is why I can afford today to write books like Mind Medicine, which will basically help people change their lives for the better. Because I've been there, and I'm also in a position that you know I don't have to accumulate money anymore. Like you said, I have enough. I'm not a super millionaire, but you know I have just enough to live comfortably. Therefore, many of the royalties that I earn today from my books and my columns go to children's hospitals. You know, mentioning my columns, Art, just a few months ago, I actually wrote a column about you. I
+We all are. You know, Art. We all are looking for something that that bigger thing around the corner, true meaning of life. But I can tell you one thing, that throughout my career, I've influenced millions of people positively. Yes, in the early '70s, I was on an ego trip. I abandoned my friends. I was after fame and fortune. I was earning millions because you know I diverted my powers to finding oil and gold, and then I started writing my books, and I became an addict. I was actually addicted to bulimia. I would walk into a restaurant, devour everything, and then vomit, and it became an addiction. And I managed to stop it with again with the willpower, with the mind power, and this is why I can afford today to write books like Mind Medicine, which will basically help people change their lives for the better. Because I've been there, and I'm also in a position that you know I don't have to accumulate money anymore. Like you said, I have enough. I'm not a super millionaire, but you know I have just enough to live comfortably. Therefore, many of the royalties that I earn today from my books and my columns go to children's hospitals. You know, mentioning my columns, Art, just a few months ago, I actually wrote a column about you. I
 
 [01:05:58] Art Bell:  
 You did?
@@ -1654,7 +1654,7 @@ Uri, or better said, Mister Ambassador, it is such a pleasure to hear you on coa
 Thank you.
 
 [02:11:39] Caller 6 (Fritz):  
-And you have single-handedly raised the consciousness of this planet by a few notches back in the seventies when you made your appearances all over the planet. But you are now reaching a new generation, and that that generation has very little knowledge with your connection with the visitors. So please tell us a little bit about Spectra, your experience in the desert.
+And you have single-handedly raised the consciousness of this planet by a few notches back in the '70s when you made your appearances all over the planet. But you are now reaching a new generation, and that that generation has very little knowledge with your connection with the visitors. So please tell us a little bit about Spectra, your experience in the desert.
 
 [02:12:00] Uri Geller:  
 Art. In 1972, when Dr. Andrija Puharich came to test me in Israel, the American Defense Department sent him through Edgar Mitchell and Hal Puthoff, Russell Targ. It was all paid by the government. The test, and he watched me. I mean, at that time in 1972, I was finished in Israel. I was a superstar from 69 to 71, but because I'm not a magician, Art, I couldn't change my act, and I found myself in 1972 performing in nightclubs. It was awful. I was finished. I was destroyed, and Puharich was sitting there looking at me, and he then he called me to his table, and he said to me, "Look, Uri, what I've seen you do-any magician can do with tricks-but I want you to demonstrate this under my controlled conditions." And I liked Andrija. He was-he looked like an Einstein. And during the tests with Puharich, the most incredible phenomenon happened. He would put a tape recorder, a new tape. He-he brought his own Sony tape recorder from the United States. Yes. With brand new tapes that that were covered with sellotape paper, he would peel it open, put the tape in the recorder to tape me, and instead, suddenly, in front of our eyes-and there were some Mossad agents there too who witnessed this-the buttons of the tape recorder would be pressed almost like an invisible hand pushed the button, and a very strange voice would come out.
@@ -1756,7 +1756,7 @@ And I did have the pleasure of working with you on stage once at one of your per
 Really?
 
 [02:18:33] Caller 7:  
-And we did some levitation together back in the 70s.
+And we did some levitation together back in the '70s.
 
 [02:18:36] Uri Geller:  
 My goodness. And were you how old were you then?

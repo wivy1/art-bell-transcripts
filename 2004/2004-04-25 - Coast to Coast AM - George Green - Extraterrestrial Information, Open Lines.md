@@ -1787,7 +1787,7 @@ I was also having read the Vancouver Sun. I read the stuff that Margaret Trudeau
 Ah.
 
 [01:44:00] Caller 16 (Tremaine):  
-I would not be surprised. Well, that was the seventies, and people were into all that stuff. You know.
+I would not be surprised. Well, that was the '70s, and people were into all that stuff. You know.
 
 [01:44:05] Art Bell:  
 Still and all, you know, I just the way the man's story unraveled unnerved me completely. I just I didn't see coherency in the way it was coming across. That's the thing,

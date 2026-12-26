@@ -479,7 +479,7 @@ Right.
 How many people that you have interviewed experienced something similar, perhaps to a lesser degree, but a psychic ability they did not previously have?
 
 [00:57:01] J. Timothy Green:  
-It's very common, and I can say there were two. Actually, there were three very good studies in the early seventies. One by Bruce Greyson, one by a man named Kohr, one by Kenneth Ring. All of which showed that you are significantly more likely to have psychic abilities such as Dannion has, following a near-death experience. So it's
+It's very common, and I can say there were two. Actually, there were three very good studies in the early '70s. One by Bruce Greyson, one by a man named Kohr, one by Kenneth Ring. All of which showed that you are significantly more likely to have psychic abilities such as Dannion has, following a near-death experience. So it's
 
 [00:57:24] Art Bell:  
 Any physiological explanation for that? Are there are they able to do CAT scans or something or another and determine that: “Oh my, look, activity in a part of the brain we haven't seen before”? Is there any explanation?

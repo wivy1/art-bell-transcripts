@@ -539,7 +539,7 @@ And they scraped up several vials of this to analyze. Then they sprayed the lumi
 Right.
 
 [00:46:32] Sue Kovach:  
-And this was really new then. This was in the early 80s, and they came up with a 99.99% match to the victim.
+And this was really new then. This was in the early '80s, and they came up with a 99.99% match to the victim.
 
 [00:46:40] Art Bell:  
 Holy mackerel! DNA testing now, of course, has gone wild, and there is an interesting report. This is kind of a sidelight to what you're saying. According to the FBI, since DNA testing has come into its own, fully 25%. Check this out. 25% of all those tested are exonerated, rather than convicted. Isn't that amazing?

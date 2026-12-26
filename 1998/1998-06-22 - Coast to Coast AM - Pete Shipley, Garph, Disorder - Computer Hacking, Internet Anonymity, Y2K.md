@@ -1277,7 +1277,7 @@ The fear of hackers. Well, yeah.
 Yes. You should be afraid of hackers.
 
 [01:37:54] Garph:  
-Old B movies from like the fifties about the mad scientist who invented this horrible laser that would destroy the world.
+Old B movies from like the '50s about the mad scientist who invented this horrible laser that would destroy the world.
 
 [01:38:02] Art Bell:  
 Yeah.

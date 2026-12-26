@@ -1097,7 +1097,7 @@ Yeah. In long wave economics, this is kind of a weird one. I'm sure to listen to
 Right.
 
 [01:00:17] George Ure:  
-When you have a big depression like the 30s, you repudiate a lot of debt, and since the 30s we've been compounding debt, and at some point debt has to roll over.
+When you have a big depression like the '30s, you repudiate a lot of debt, and since the '30s we've been compounding debt, and at some point debt has to roll over.
 
 [01:00:28] Art Bell:  
 Yes.

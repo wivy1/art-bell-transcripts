@@ -1155,7 +1155,7 @@ It is not.
 Well,
 
 [01:09:11] Richard C. Hoagland:  
-But in the fifties, when academia and science still meant something, when scientists were valued as people looking for truth first and maybe money second, and that really we did go through that era.
+But in the '50s, when academia and science still meant something, when scientists were valued as people looking for truth first and maybe money second, and that really we did go through that era.
 
 All right, when these academics made their recommendations to NASA, and there wasn't any money in it because basically it was almost a labor of love. They were serving God and country, and you know a new administration coming in, the Kennedy administration. When they made these recommendations, the policy people, the bureaucrats, the politicos really listened, and I think frankly that their recommendations scared some people to death. They really thought, because they respected the academics as knowing more than they did. All right, that this would destroy civilization, and what you have now, I believe, is a perpetuating myth, which has been used and abused and manipulated for the benefit of a few. And whenever anybody inside maybe says, "Well, maybe we ought to tell them," somebody else will say, "Remember Brookings? You know." And they don't really believe Brookings anymore because, of course, they've seen Star Trek and they they know that we're much more sophisticated.
 

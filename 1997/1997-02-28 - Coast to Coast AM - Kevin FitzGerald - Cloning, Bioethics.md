@@ -341,7 +341,7 @@ Yeah.
 And we're told that great progress is being made, and yet I see statistics indicating that cancer in men, for example, there was a story indicating non-smoking related cancer. That's a very key phrase. Is up since World War II, some incredible amount, like three hundred percent. And so, are we making progress, or is there more cancer?
 
 [00:52:30] Kevin FitzGerald:  
-Well, I mean, in one sense, there's more cancer because there's more people living longer, and the longer you live, the more chance you have of developing cancer. So we're moving from a period of time where people died of infections, and people died earlier on of just age-related, sort of wearing out kinds of things, but not going as long as they could, to a time when people are living longer, maybe you know, 10, 20 years longer, therefore giving their bodies more time to develop these cancers, especially the cancers that come in late in life. So in one sense, yes, there is more cancer, but in another sense, we are much better at understanding what is causing cancer, much better at treating it than than certainly in the 40s and 50s.
+Well, I mean, in one sense, there's more cancer because there's more people living longer, and the longer you live, the more chance you have of developing cancer. So we're moving from a period of time where people died of infections, and people died earlier on of just age-related, sort of wearing out kinds of things, but not going as long as they could, to a time when people are living longer, maybe you know, 10, 20 years longer, therefore giving their bodies more time to develop these cancers, especially the cancers that come in late in life. So in one sense, yes, there is more cancer, but in another sense, we are much better at understanding what is causing cancer, much better at treating it than than certainly in the '40s and '50s.
 
 [00:53:28] Art Bell:  
 How much of the human genome have we mapped?
@@ -696,7 +696,7 @@ Exactly. Remember now that this is a very complex mechanism we're talking about,
 All right. Then if we achieved the technical capability, for the sake of the discussion, to stop the aging and or even dying process, short of you know massive accidents, would we have gone at that point, in your opinion, as a Jesuit priest, too far, or can we go too far?
 
 [01:26:42] Kevin FitzGerald:  
-Oh well, we can we can most definitely go too far. I mean, we we that's what we the tension that that we lived with in the 60s and 70s, having these incredible weapons of destruction, we could actually literally wipe ourselves out.
+Oh well, we can we can most definitely go too far. I mean, we we that's what we the tension that that we lived with in the '60s and '70s, having these incredible weapons of destruction, we could actually literally wipe ourselves out.
 
 [01:27:00] Art Bell:  
 Oh yes, so certainly in that sense. But I mean, genetically, if if we is there a point where the religious person within you, you know what? I've got to ask this question after the top of the hour. Okay. At the top of the hour, so relax. You've got plenty of time. We'll be back to you, my guest from Loyola University, is Dr. Kevin FitzGerald.

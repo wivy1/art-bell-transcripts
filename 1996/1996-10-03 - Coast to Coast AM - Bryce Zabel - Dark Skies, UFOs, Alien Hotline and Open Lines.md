@@ -26,7 +26,7 @@ Well, mostly it's the concept that to get on the air these days, you know, you h
 All right, if there is a vision, that vision thing that Bob Dole has so much trouble about, with respect to Dark Skies, what is the vision?
 
 [00:06:07] Bryce Zabel:  
-Well, our vision was simply to, you know, when my my co-creator on Dark Skies is Brent Friedman, and I met Brent, and I think it was late 1994, and we started kicking around UFO ideas. He had some pretty interesting true stories to tell me, and I'd done a lot of reading, and we started, you know, talking about what we knew, and the paradigm shift that we call that goes with Dark Skies was simply that instead of doing a science fiction show that might take place in the present or the future, near or far future, we would set it in the past. And once we made the decision to go back to the 60s to start our series. I think that was, you know, really what the vision was all about. And then we kind of expanded from there to say, let's try to do a TV series that's all about the unification theory of UFO. You can call it mythology or theology or actuality, whatever you want. But try to make sense of crop circles and animal mutilations and sky sightings and abductions, and try to come up with one theory that would tie it all together.
+Well, our vision was simply to, you know, when my my co-creator on Dark Skies is Brent Friedman, and I met Brent, and I think it was late 1994, and we started kicking around UFO ideas. He had some pretty interesting true stories to tell me, and I'd done a lot of reading, and we started, you know, talking about what we knew, and the paradigm shift that we call that goes with Dark Skies was simply that instead of doing a science fiction show that might take place in the present or the future, near or far future, we would set it in the past. And once we made the decision to go back to the '60s to start our series. I think that was, you know, really what the vision was all about. And then we kind of expanded from there to say, let's try to do a TV series that's all about the unification theory of UFO. You can call it mythology or theology or actuality, whatever you want. But try to make sense of crop circles and animal mutilations and sky sightings and abductions, and try to come up with one theory that would tie it all together.
 
 [00:07:10] Art Bell:  
 So it is going to deal with all of those things. Well, it's already really dealt with crop circles.
@@ -104,7 +104,7 @@ Well, you know, in the you know not not episode by episode and beat by beat, but
 Chronology.
 
 [00:13:56] Bryce Zabel:  
-Yeah, the chronology was pretty strong because you know beneath Dark Skies is also a very I think unusual concept which is that we plan to let our characters grow old and we plan to let the series move forward. So we're starting in the 60s, but our intention is by New Year's Eve 1999 to have caught up with New Year's Eve, 1999, in real time.
+Yeah, the chronology was pretty strong because you know beneath Dark Skies is also a very I think unusual concept which is that we plan to let our characters grow old and we plan to let the series move forward. So we're starting in the '60s, but our intention is by New Year's Eve 1999 to have caught up with New Year's Eve, 1999, in real time.
 
 [00:14:17] Art Bell:  
 Wow!
@@ -377,7 +377,7 @@ We, well, for both Brent and I, we looked at the sort of the situation and said 
 Indeed.
 
 [00:34:44] Bryce Zabel:  
-And we happened to also believe that it's a factual event. So our take was, if that really happened, then all kinds of other things have happened that maybe you didn't exactly hear the truth about as they would have you believe it. We decided to start in the 60s, though, as opposed to right after Roswell, simply because we felt that. Well, we did that for two reasons. One, that we felt the 60s represented a time when UFOs kind of got a little more respect. We stopped talking about flying saucers and we started talking about unidentified flying objects.
+And we happened to also believe that it's a factual event. So our take was, if that really happened, then all kinds of other things have happened that maybe you didn't exactly hear the truth about as they would have you believe it. We decided to start in the '60s, though, as opposed to right after Roswell, simply because we felt that. Well, we did that for two reasons. One, that we felt the '60s represented a time when UFOs kind of got a little more respect. We stopped talking about flying saucers and we started talking about unidentified flying objects.
 
 [00:35:17] Art Bell:  
 Sure,
@@ -761,7 +761,7 @@ Thank you very much.
 And second of all, I like the JFK movie feel, the faction type of feel that the show has. And third of all, try not to get out of the '60s too fast. I enjoy the '60s area, and also when you get into the '70s, I hope you can work in the UFO influence on disco music.
 
 [00:56:48] Bryce Zabel:  
-You know, you are not the first person, my friend, to bring up the disco connection. So we could hardly miss that out. Well, you know, you're right about the '60s. We are not going. We're moving on a collision course with New Year's Eve, 1999, for what will amount to, let's see, if this is we're coming up on New Year's of ninety six. So, and three years from now, we'll be arriving there. So that's our time frame. We plan to spend this season in sixty four, sixty five, and potentially getting into sixty six, and then next season we we plan to do basically the late sixties through the end of Watergate.
+You know, you are not the first person, my friend, to bring up the disco connection. So we could hardly miss that out. Well, you know, you're right about the '60s. We are not going. We're moving on a collision course with New Year's Eve, 1999, for what will amount to, let's see, if this is we're coming up on New Year's of ninety six. So, and three years from now, we'll be arriving there. So that's our time frame. We plan to spend this season in sixty four, sixty five, and potentially getting into sixty six, and then next season we we plan to do basically the late '60s through the end of Watergate.
 
 [00:57:29] Caller 5 (Tim):  
 Terrific. Well, and I know unfortunately ratings has a great deal to do with the success. So I hope that everyone that's listening who hasn't tuned in will take advantage and watch the show, and if they like it, make some kind of public comment about it, so the thing stays on the air.
@@ -1022,7 +1022,7 @@ Yes, she was a very well-known journalist at the time.
 And I would love to. I don't know what happened to the manuscript of the book that she was working on. It never got out.
 
 [01:13:21] Caller 7 (Pat):  
-Yeah, but she was. She had indeed reported in one of her columns at one point. This was in Britain. A rumor that she had heard from someone in British top brass about the British military having inspected a crashed saucer, and that was as early as the early fifties. And very few people have have attempted to tie that together or wondered about the possible connection with Jack Ruby. But it's good to know that you're going to be going in that direction.
+Yeah, but she was. She had indeed reported in one of her columns at one point. This was in Britain. A rumor that she had heard from someone in British top brass about the British military having inspected a crashed saucer, and that was as early as the early '50s. And very few people have have attempted to tie that together or wondered about the possible connection with Jack Ruby. But it's good to know that you're going to be going in that direction.
 
 [01:13:51] Bryce Zabel:  
 You know what happens is that when you start to you know develop one episode after another and characters that work come back, or for example, you cast a particularly terrific actor and you want to use him more. So, for example, a year ago, I probably wouldn't have told you that Jack Ruby was going to become the main character that he's becoming. But not only have we found so many interesting connections for the guy, but we also love the actor that plays him, and we'll be using the entire Jack Ruby storyline. And it's fascinating. I mean, he tried to kill himself in prison. He was killed mysteriously in prison.
@@ -1331,7 +1331,7 @@ So that's how much we to start with, you know, the best material for the fans.
 What about a general comment, Bryce? In I've been doing this sort of thing for many, many, many years. This show for about thirteen, dealing with these kinds of topics. But in the last two years, it has absolutely gone nuts! Absolutely gone nuts! Not just Dark Skies, but so many other series and reports, and the whole genre has exploded. And here you are at just the right time with Dark Skies. Do you agree with that?
 
 [01:32:05] Bryce Zabel:  
-Well, I do think that the time is is certainly right for it. I think a couple of trends are kind of cresting right now. We are harvesting in the nineties a distrust of the government that that was begun, basically going back even before the Kennedy assassination to you know the fact that there were LSD experiments the CIA was doing to the fact that
+Well, I do think that the time is is certainly right for it. I think a couple of trends are kind of cresting right now. We are harvesting in the '90s a distrust of the government that that was begun, basically going back even before the Kennedy assassination to you know the fact that there were LSD experiments the CIA was doing to the fact that
 
 [01:32:29] Art Bell:  
 Look they were feeding plutonium to people they
@@ -1598,7 +1598,7 @@ Yes, but when you get to the '70s, Bryce, they did a Ted Koppel did a Nightline 
 We can definitely get into that.
 
 [01:45:49] Art Bell:  
-You could sure hit it in the seventies.
+You could sure hit it in the '70s.
 
 [01:45:51] Bryce Zabel:  
 Well, I, you know, and in fact, one of the things that we're saying is, okay, well, maybe you think it happened in the seventies, but it really happened in the sixties.

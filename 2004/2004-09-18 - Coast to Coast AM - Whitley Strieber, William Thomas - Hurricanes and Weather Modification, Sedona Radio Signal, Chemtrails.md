@@ -29,7 +29,7 @@ It's really. You don't no longer think about it.
 Yeah, it's very weird, Whitley. Weird indeed. We've had it here where it's like a yellow gook descended on you, and it takes two or three days, and then our weather forecast people locally figure out what's happened, and it's come from that away. They also from China, yeah. Yeah, they showed deserts going marching right up to the very edge of towns in China where there had never before been deserts.
 
 [00:08:06] Whitley Strieber:  
-The Chinese are, if you can believe this, they have a plan in place to move Beijing if necessary if they are unable to stop the deserts, and the desert started during the great, this particular desert started during the crazy agricultural lunacy of the Great Leap Forward, back in the fifties and sixties. In the once the desert got underway, it was just there was just never any way to stop it, and it's basically a man-made phenomenon built out of an idiotic ideology and not a lot of science.
+The Chinese are, if you can believe this, they have a plan in place to move Beijing if necessary if they are unable to stop the deserts, and the desert started during the great, this particular desert started during the crazy agricultural lunacy of the Great Leap Forward, back in the '50s and '60s. In the once the desert got underway, it was just there was just never any way to stop it, and it's basically a man-made phenomenon built out of an idiotic ideology and not a lot of science.
 
 [00:08:41] Art Bell:  
 You're telling me they have a plan to move the city of Beijing?
@@ -543,7 +543,7 @@ No, but but it's pretty strong. We have seven times provincial safety limits of 
 Highly reflective quartz. So, what would be the theory there? Perhaps reflecting sunlight or reflecting something?
 
 [01:10:51] William Thomas:  
-Well, that's exactly right. We have the Hughes patent in the early nineties. The actual blueprint for the reduction of global warming by spreading sunlight reflectant materials in the upper atmosphere. They were talking about aluminum, actually aluminum oxide, and of course quartz is also highly reflective. So it matched our criteria for the patent.
+Well, that's exactly right. We have the Hughes patent in the early '90s. The actual blueprint for the reduction of global warming by spreading sunlight reflectant materials in the upper atmosphere. They were talking about aluminum, actually aluminum oxide, and of course quartz is also highly reflective. So it matched our criteria for the patent.
 
 [01:11:14] Art Bell:  
 All

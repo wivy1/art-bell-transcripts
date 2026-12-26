@@ -1484,7 +1484,7 @@ In concrete terms, two things happen because this world was shattered, and I say
 Right.
 
 [02:19:24] Richard C. Hoagland:  
-And it was called a sane policy, but it was called MAD, Mutual Assured Destruction. Now that's only with H-bombs. Those same people, with the same mentality, in the 50s and early 60s, you know the generals like, and I'm trying to remember the Curtis LeMay.
+And it was called a sane policy, but it was called MAD, Mutual Assured Destruction. Now that's only with H-bombs. Those same people, with the same mentality, in the '50s and early '60s, you know the generals like, and I'm trying to remember the Curtis LeMay.
 
 [02:19:40] Art Bell:  
 Yes.

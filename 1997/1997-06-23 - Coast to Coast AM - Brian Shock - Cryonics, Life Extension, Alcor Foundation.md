@@ -509,7 +509,7 @@ There's
 May I ask you technically, in your opinion, Brian, how much difference would it make in terms of the probability of being able to eventually reanimate if you're able to prepare and do it prior to actual physical death. How much difference in your chances would there be?
 
 [01:01:40] Brian Shock:  
-Well, I don't know. I could just pull a figure out of the air and say it probably would double your chances at least. I again, I don't know. I don't base that on anything but personal intuition. I was going to mention a case we actually had a few years ago, back in 1990 and 1991, where one of our members really did want us to do that for him. His name was Dr. Thomas Donaldson. He was a mathematician. He still is a mathematician, and he discovered in the late 80s that he had a brain tumor.
+Well, I don't know. I could just pull a figure out of the air and say it probably would double your chances at least. I again, I don't know. I don't base that on anything but personal intuition. I was going to mention a case we actually had a few years ago, back in 1990 and 1991, where one of our members really did want us to do that for him. His name was Dr. Thomas Donaldson. He was a mathematician. He still is a mathematician, and he discovered in the late '80s that he had a brain tumor.
 
 [01:02:16] Art Bell:  
 I remember that story. That made national news.

@@ -214,7 +214,7 @@ Yeah, no, I just wanted to keep the attention on the subject. You know,
 Not to mention the eyewitnesses who saw solid craft. Leslie,
 
 [00:24:23] Leslie Kean:  
-Absolutely. I mean, and that was well covered by Hilkevitch. I was trying to sort of add to that, and I also did an interview with John Callahan, who was very high level in the FAA in the eighties, you may be familiar with him.
+Absolutely. I mean, and that was well covered by Hilkevitch. I was trying to sort of add to that, and I also did an interview with John Callahan, who was very high level in the FAA in the '80s, you may be familiar with him.
 
 [00:24:34] Art Bell:  
 Oh yes.

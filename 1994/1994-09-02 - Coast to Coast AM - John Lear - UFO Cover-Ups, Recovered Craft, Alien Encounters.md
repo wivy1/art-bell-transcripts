@@ -1945,7 +1945,7 @@ Gurdjieff. Man named Gurdjieff. He has groups that are working.
 Say the name slowly, Bob.
 
 [02:15:02] Caller 19 (Bob):  
-Gurdjieff, G-U-R-D-J-I-E double F. George Ivanovich Gurdjieff, and he wrote the book way back in the forties, called All and Everything. And as I said, then subsequently, when I was with this couple in London, and I don't remember their name, but I remember going to several groups, and this was back in the fifties.
+Gurdjieff, G-U-R-D-J-I-E double F. George Ivanovich Gurdjieff, and he wrote the book way back in the '40s, called All and Everything. And as I said, then subsequently, when I was with this couple in London, and I don't remember their name, but I remember going to several groups, and this was back in the '50s.
 
 [02:15:21] John Lear:  
 I vaguely remember that book, but I don't know enough about it to make any comment on it.

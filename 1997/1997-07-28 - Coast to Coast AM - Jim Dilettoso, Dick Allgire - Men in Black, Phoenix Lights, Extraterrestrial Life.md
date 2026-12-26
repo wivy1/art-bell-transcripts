@@ -1595,7 +1595,7 @@ Both places have been noted throughout their history, each in their own industry
 Wow, I didn't know that.
 
 [01:31:22] Jim Dilettoso:  
-And Computer Graphics Lab, we were the innovators in flight simulator and classroom engine maintenance simulators for DARPA and movie colorization technologies that we developed and supercomputer installations and design technologies and we work a lot in the aerospace industry. So with those two families of tools available since the late 70s, I've been interested in and participated in the testing of many pieces of evidence that seem to be part of the paranormal.
+And Computer Graphics Lab, we were the innovators in flight simulator and classroom engine maintenance simulators for DARPA and movie colorization technologies that we developed and supercomputer installations and design technologies and we work a lot in the aerospace industry. So with those two families of tools available since the late '70s, I've been interested in and participated in the testing of many pieces of evidence that seem to be part of the paranormal.
 
 [01:31:59] Art Bell:  
 Okay, and in that regard, you got an opportunity to get your hands on the footage of the now famous or infamous lights over Phoenix on March 13th.

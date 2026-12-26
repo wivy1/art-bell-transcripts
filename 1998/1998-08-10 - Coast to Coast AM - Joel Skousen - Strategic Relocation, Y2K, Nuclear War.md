@@ -23,7 +23,7 @@ All of my professional career after I got out of the military service, I spent t
 Oh, you did. Were you actually in Vietnam?
 
 [00:01:52] Joel Skousen:  
-No, I was actually in one of the staging squadrons in Hawaii, just as the war was winding down in the early 70s.
+No, I was actually in one of the staging squadrons in Hawaii, just as the war was winding down in the early '70s.
 
 [00:02:00] Art Bell:  
 I see.

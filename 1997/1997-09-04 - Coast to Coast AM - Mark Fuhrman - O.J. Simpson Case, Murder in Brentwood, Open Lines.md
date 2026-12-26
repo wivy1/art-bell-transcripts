@@ -212,7 +212,7 @@ It's why? Why is it making a comeback?
 You know, it's a good question. Do you have that answer?
 
 [00:19:21] Mark Fuhrman:  
-We ignored it. I can remember in the seventies, we used to go down every day. We're working uniform. We grab a hype, a heroin addict, take him to the station, see if he's under the influence. Get information from him. Write search warrants. Do a dope pad or do a burglar's pad or something. Well, now they ignore heroin because they made it a misdemeanor.
+We ignored it. I can remember in the '70s, we used to go down every day. We're working uniform. We grab a hype, a heroin addict, take him to the station, see if he's under the influence. Get information from him. Write search warrants. Do a dope pad or do a burglar's pad or something. Well, now they ignore heroin because they made it a misdemeanor.
 
 [00:19:43] Art Bell:  
 Heroin is a misdemeanor.
@@ -2036,7 +2036,7 @@ Okay.
 And it was pretty interesting because I had never lived in the real deep South before. Even though I was born in North Carolina, I've been more or less all over the country, but never in the real deep South, and that was my first experience. And I remember answering the request lines down there, and people would ask me to play songs, and I couldn't understand a word they were saying. I mean their accents. I was so unused to their accents, I couldn't understand a word they were saying.
 
 [03:40:22] Caller 13:  
-Well, that was what back in the fifties.
+Well, that was what back in the '50s.
 
 [03:40:24] Art Bell:  
 Yeah, that was a long time ago.
@@ -2294,7 +2294,7 @@ Yeah. Of course, we use the term, we call each other faggots.
 All right, I'm a white person. I don't ever hear white people calling each other "hey whitey" or "hey honky" or " hey white trash" or you know some derogatory term that would be attached to a white person. I don't ever hear that.
 
 [03:49:46] Caller 16:  
-In the seventies, I used honky. We did hear that. I'm in the Washington area.
+In the '70s, I used honky. We did hear that. I'm in the Washington area.
 
 [03:49:53] Art Bell:  
 From another from white people to white people?

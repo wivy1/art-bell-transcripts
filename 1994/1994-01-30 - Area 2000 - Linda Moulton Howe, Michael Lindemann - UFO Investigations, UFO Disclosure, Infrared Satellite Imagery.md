@@ -449,7 +449,7 @@ Everybody gets freaked out, and it's really very serious.
 
 Now, this kind of thing doesn't happen very often, but Thomas Kuhn, in this brilliant little book which has become an absolute classic, it's not a very big book. Heck, I think you can read it in about two hours. It's brilliant little book called The Structure of Scientific Revolutions.
 
-He wrote it back in the fifties, and basically what he said was, when this happens, most the job of the established authorities is to resist it with all their might. They resist it with all their might, and it is almost as if they are genetically wired to defend the consensus against the hordes of heathen who are going to overturn everything we call real.
+He wrote it back in the '50s, and basically what he said was, when this happens, most the job of the established authorities is to resist it with all their might. They resist it with all their might, and it is almost as if they are genetically wired to defend the consensus against the hordes of heathen who are going to overturn everything we call real.
 
 [00:37:12] Art Bell:  
 I'm curious, Michael. Has there ever been an experiment where they have taken people and convinced them that the aliens have landed or the aliens are here, other than George Orwell's radio presentation? Has there been a modern apparent parallel to that, in which we've had an opportunity to observe exactly how a small body of people might react?
@@ -689,7 +689,7 @@ And be absolutely unaware that there was anything to this subject. Shocked the d
 Who do you think knows the truth? Does President Clinton, every time he stands up in front of us, know what's going on? Does he know all this is happening? I mean, who knows?
 
 [00:58:20] Michael Lindemann:  
-We have indications that every president since Truman has been briefed to an extent, but I have no reason to believe that Clinton is particularly well briefed, I would imagine, and this is only a supposition, that President Bush was much better briefed because there are indications he was in on the secret from very early on, from the early to mid fifties, perhaps, and particularly because he served briefly as director of the CIA and had other strong connections to the intelligence community.
+We have indications that every president since Truman has been briefed to an extent, but I have no reason to believe that Clinton is particularly well briefed, I would imagine, and this is only a supposition, that President Bush was much better briefed because there are indications he was in on the secret from very early on, from the early to mid '50s, perhaps, and particularly because he served briefly as director of the CIA and had other strong connections to the intelligence community.
 
 He would have that kind.
 

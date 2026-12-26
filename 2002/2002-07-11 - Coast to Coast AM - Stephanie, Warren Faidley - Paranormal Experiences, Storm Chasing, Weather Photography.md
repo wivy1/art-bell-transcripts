@@ -1172,7 +1172,7 @@ As a matter of fact, the scientists were near there, near the same tornado with 
 That actually, our atmosphere is only capable they think of supporting a certain wind speed under any condition. Isn't that true?
 
 [00:55:54] Warren Faidley:  
-Well, yeah. If you look at the physics, you know, in weather is one of the things that fascinates me is the physics involved. You know, if you're talking about a softball size hailstone falling at 100 miles per hour, if you're talking about the wind speed, the damage from tornadoes, there's no doubt that there have been tornadoes with winds that have exceeded the 318 ranges. Some of the damage is incredible. There's one wonderful story. The old timers in Nebraska like to tell about a tornado back. I believe it was in the 40s or 50s that hit and carried away farm machinery that they've never found.
+Well, yeah. If you look at the physics, you know, in weather is one of the things that fascinates me is the physics involved. You know, if you're talking about a softball size hailstone falling at 100 miles per hour, if you're talking about the wind speed, the damage from tornadoes, there's no doubt that there have been tornadoes with winds that have exceeded the 318 ranges. Some of the damage is incredible. There's one wonderful story. The old timers in Nebraska like to tell about a tornado back. I believe it was in the '40s or 50s that hit and carried away farm machinery that they've never found.
 
 [00:56:26] Art Bell:  
 They've never found.
@@ -1352,7 +1352,7 @@ A dust devil is more of a thermal feature, which is which results from the therm
 They can approach some pretty good winds.
 
 [01:07:08] Warren Faidley:  
-They can, as a matter of fact, here in Tucson, back I believe it was in the 40s or 50s, a military cargo plane crashed after it flew into one. So they can be strong. I've heard winds that can reach 40, 50, maybe 60 miles per hour. I'm sure there's exceptions that have gone even higher than that.
+They can, as a matter of fact, here in Tucson, back I believe it was in the '40s or 50s, a military cargo plane crashed after it flew into one. So they can be strong. I've heard winds that can reach 40, 50, maybe 60 miles per hour. I'm sure there's exceptions that have gone even higher than that.
 
 [01:07:27] Art Bell:  
 Yes, and you go from dead still to 60 miles an hour, boom, like that, and it just passes over. I just have five zillion questions.

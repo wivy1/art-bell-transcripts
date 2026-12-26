@@ -2087,7 +2087,7 @@ Two galaxies away.
 Yes, and I've been stranded here since 1966. Your time.
 
 [02:11:51] Art Bell:  
-Must have been an odd time to come here. The 60s, they were pretty freewheeling. So it must have been quite a culture shock from two galaxies. I'm kind of curious. Why are you here? You're stranded, you say.
+Must have been an odd time to come here. The '60s, they were pretty freewheeling. So it must have been quite a culture shock from two galaxies. I'm kind of curious. Why are you here? You're stranded, you say.
 
 [02:12:05] Caller 16:  
 I'm a scientist and what you would refer to as a doctor here.
@@ -3464,7 +3464,7 @@ I don't, but she is a beautiful girl, isn't she?
 Oh gosh. Yes.
 
 [02:56:08] Caller 32 (Gabriella):  
-Maybe I'll tell you my story, and maybe you can help me figure it out. I was a just a common actual prostitute in the twenties, and I was
+Maybe I'll tell you my story, and maybe you can help me figure it out. I was a just a common actual prostitute in the '20s, and I was
 
 [02:56:21] Art Bell:  
 In the Roaring Twenties.
@@ -3920,7 +3920,7 @@ That would work. And of course, your shoes might have to be a little larger, wid
 Yeah, they have to special order my shoes.
 
 [03:12:16] Art Bell:  
-I see, and so you sound young. I mean, the crash, of course, was back in the forties. So
+I see, and so you sound young. I mean, the crash, of course, was back in the '40s. So
 
 [03:12:25] Caller 35:  
 Well, I had to alter my voice to sound more like human.

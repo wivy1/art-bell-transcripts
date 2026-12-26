@@ -3488,7 +3488,7 @@ Hi, Art. There's a movie that I would suggest you watch. I recorded it last nigh
 Really?
 
 [02:57:20] Caller 41:  
-And it's a comedy. I'm sort of screening it now again for the fourth time in two nights, but it is so funny. It is so funny. It's a sort of a spoof on the Falklands War in the 80s.
+And it's a comedy. I'm sort of screening it now again for the fourth time in two nights, but it is so funny. It is so funny. It's a sort of a spoof on the Falklands War in the '80s.
 
 [02:57:35] Art Bell:  
 Yes, I recall.

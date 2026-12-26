@@ -712,7 +712,7 @@ Hi, my name is Jerry. I'm calling from New Mexico.
 Hello, Jerry.
 
 [01:03:54] Caller 5 (Jerry):  
-Hi. I have an explanation for my abduction that I came upon. I don't know if you have heard about it. It's a book written by Carl Jung, the famous psychologist. Yes. If you remember, he was wrote a lot of. He died in '58. He wrote a lot of stuff on flying saucers because he was very interested them in the thirties.
+Hi. I have an explanation for my abduction that I came upon. I don't know if you have heard about it. It's a book written by Carl Jung, the famous psychologist. Yes. If you remember, he was wrote a lot of. He died in '58. He wrote a lot of stuff on flying saucers because he was very interested them in the '30s.
 
 [01:04:18] Art Bell:  
 When were you abducted?

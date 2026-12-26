@@ -1336,7 +1336,7 @@ Well, as I said before, I think the best thing to remember, the essential thing 
 Here in America, wouldn't the closest thing to it be perhaps Native American thought? Well, I believe that in the late in the 1800s, a lot of people breaching the new West and pat, you know, killing as they went. American natives referred to them as dirt worshippers.
 
 [02:07:45] John Lash:  
-Right. Well, the pagans were dirt worshippers. You know, you're again. It's an almost telepathic remark there, Art. In my book, The Gnostic Legacy, which will be coming out from Chelsea Green in the fall, I open the book with a reference to Dee Brown's book, Bury My Heart at Wounded Knee, and which came out in the 70s. And I use this term Native Americans. Now, you know, everyone now knows what Native Americans are, thanks to Dee Brown and other writers, and they also know what was done to Native Americans.
+Right. Well, the pagans were dirt worshippers. You know, you're again. It's an almost telepathic remark there, Art. In my book, The Gnostic Legacy, which will be coming out from Chelsea Green in the fall, I open the book with a reference to Dee Brown's book, Bury My Heart at Wounded Knee, and which came out in the '70s. And I use this term Native Americans. Now, you know, everyone now knows what Native Americans are, thanks to Dee Brown and other writers, and they also know what was done to Native Americans.
 
 [02:08:20] Art Bell:  
 Yes.

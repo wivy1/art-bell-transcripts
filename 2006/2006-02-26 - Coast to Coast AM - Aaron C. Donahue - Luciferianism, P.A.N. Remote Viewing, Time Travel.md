@@ -410,7 +410,7 @@ I am eighty-five.
 Eighty-five, and how long ago did this occur?
 
 [00:35:45] Caller 8:  
-About the middle of the seventies.
+About the middle of the '70s.
 
 [00:35:47] Art Bell:  
 And

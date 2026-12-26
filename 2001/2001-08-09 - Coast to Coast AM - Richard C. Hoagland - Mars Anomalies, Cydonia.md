@@ -1490,7 +1490,7 @@ Yes, just a little bit, not a lot.
 They won't do anything.
 
 [01:18:01] Richard C. Hoagland:  
-That's not. Don't even go there. All right, that's not a real problem. The pro the point is that technology in space works extraordinarily well. We've had Pioneer spacecraft that were sent to Venus, back in the 60s that are still alive, 20, 30 years after they were launched.
+That's not. Don't even go there. All right, that's not a real problem. The pro the point is that technology in space works extraordinarily well. We've had Pioneer spacecraft that were sent to Venus, back in the '60s that are still alive, 20, 30 years after they were launched.
 
 [01:18:18] Art Bell:  
 That's true.

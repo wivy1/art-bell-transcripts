@@ -4067,7 +4067,7 @@ So we keep real close tabs on everything that's going on over there, and I read 
 How long How long have you been there in Great Britain?
 
 [03:19:14] Caller 39:  
-This time I've been here nine months. My husband's been here a year, but I lived here for 10 years back in the seventies and eighties.
+This time I've been here nine months. My husband's been here a year, but I lived here for 10 years back in the '70s and '80s.
 
 [03:19:22] Art Bell:  
 Well, as a matter of curiosity, what do you do with regard to beef there? Do you eat it or avoid it?
@@ -4223,7 +4223,7 @@ Well, I people listen. He's fine. I think it should be a rule. The first caller 
 That isn't the way the universe works.
 
 [03:25:05] Caller 40:  
-I know. I know. On a serious note, yes. You know, I hear you and many of your people, your guests, talk about the study that was done back in the fifties that said that people would run screaming into the streets if they ever thought there were aliens, especially Christians.
+I know. I know. On a serious note, yes. You know, I hear you and many of your people, your guests, talk about the study that was done back in the '50s that said that people would run screaming into the streets if they ever thought there were aliens, especially Christians.
 
 [03:25:20] Art Bell:  
 The Brookings report. Yes, the

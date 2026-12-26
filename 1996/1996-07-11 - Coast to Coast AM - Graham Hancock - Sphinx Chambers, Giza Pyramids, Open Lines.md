@@ -1714,7 +1714,7 @@ Friend of mine came across some QSL cards, you know, ham radio.
 Yes, sir.
 
 [02:35:56] Caller 26 (Greg):  
-From a flea market or someplace, and I wonder. I know people collect them who listen to, you know, they hear a station and they have somebody send a card to. But I wonder if anybody collects them that isn't you know in the ham radio or they collect old. They're from the fifties.
+From a flea market or someplace, and I wonder. I know people collect them who listen to, you know, they hear a station and they have somebody send a card to. But I wonder if anybody collects them that isn't you know in the ham radio or they collect old. They're from the '50s.
 
 [02:36:15] Art Bell:  
 Well, there are different sorts of QSL cards. In other words, you can many times send a signal report to a distant AM broadcast station. You know, regular commercial broadcast.

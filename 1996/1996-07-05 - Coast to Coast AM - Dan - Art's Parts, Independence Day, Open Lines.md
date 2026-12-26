@@ -665,7 +665,7 @@ Okay. Well, I think it might be better for me to just go at least today with my 
 All right.
 
 [00:57:48] Dan:  
-Because I'm doing some hard and careful considerations. I've put together about a 20 page letter that fully describes everything that I was involved in in this area back in the 70s. That will be mailed out to you if it hasn't already been mailed, so that you have a copy of it by the end of the weekend.
+Because I'm doing some hard and careful considerations. I've put together about a 20 page letter that fully describes everything that I was involved in in this area back in the '70s. That will be mailed out to you if it hasn't already been mailed, so that you have a copy of it by the end of the weekend.
 
 [00:58:08] Art Bell:  
 Okay. My advice to you would be to get that letter off quickly, and I will hope that it makes it here. I at times I've not had a lot of luck with the U.S. mail, so you might pick some sort of carrier, you know, some sort of private carrier. That's just a bit of advice, Dan. Hold on. We're at the bottom of the hour. We'll come right back to you. All right. All right. My guest is somebody we'll call Dan, and not give the rest of his name right now. He is a scientist, a physicist, and he knows a lot more than he's told so far about what we call Art's Parts. We'll be back to Dan in a moment. Remember, the new photograph of whatever that airplane is is up on my web page now. That's `www.artbell.com`. Please go take a look.
@@ -688,7 +688,7 @@ Bismuth is it shows some very interesting characteristics, specifically in the a
 Sure.
 
 [01:02:40] Dan:  
-Diamagnetic material will basically not do that, and it won't work like a piece of iron in the way iron works with a compass. It has a completely different effect. Almost, you could almost consider, in some tests that have been run, primarily back in the 50s, 60s, and 70s, that the magnetic characteristics of bismuth repel magnetic fields. It tends to push them away.
+Diamagnetic material will basically not do that, and it won't work like a piece of iron in the way iron works with a compass. It has a completely different effect. Almost, you could almost consider, in some tests that have been run, primarily back in the '50s, 60s, and '70s, that the magnetic characteristics of bismuth repel magnetic fields. It tends to push them away.
 
 [01:03:13] Art Bell:  
 What could you imagine the purpose of layering it with magnesium?
@@ -724,7 +724,7 @@ Theoretically, it might be possible. Now, Einstein says that can't be done. In a
 Right.
 
 [01:06:24] Dan:  
-And so all of his work also considered the fact that gravity is a constant. Well, if it was found that gravity was in fact not necessarily constant, so that you could make it scalable or scalar a scalar type value, then that opens up the whole world to do some calculations and to rewrite virtually all the work that's taken place since the 20s forward, or actually since Newton's time forward.
+And so all of his work also considered the fact that gravity is a constant. Well, if it was found that gravity was in fact not necessarily constant, so that you could make it scalable or scalar a scalar type value, then that opens up the whole world to do some calculations and to rewrite virtually all the work that's taken place since the '20s forward, or actually since Newton's time forward.
 
 [01:06:47] Art Bell:  
 So when you saw this material or the cross sections of it, the electronic scanning microscope cross sections, it was a jolt to you.
@@ -2139,7 +2139,7 @@ Just outside of Osaka.
 Osaka. And what pray tell are you doing in Japan?
 
 [02:17:42] Caller 28:  
-I'm on business over here, but I had heard your show the other night on voter fraud, and I had a couple of firsthand experiences to see how it was done a number of years ago. And there's only one way I think you could really intimidate and stop voter fraud, and that would be for to impound a grand jury before the election, with the express purpose and notice to the public that the ballot boxes would be subpoenaed and the programmers for the computers would be subpoenaed and they would be questioned, and I would put a cold shoulder on it. But I can give you a couple of concrete examples that I have firsthand knowledge of. Early in the 1960s or 70s, when I just got out of the Navy, I was down working out of college, and I had the summer down in Southern California, and I was going with a girl who was in the soap operas, the showbox serials in the afternoon. 14 years my senior, and she was a close friend of the editor of the LA paper. The night after the election, at the first time that Alan Cranston got elected, he told us at dinner, her and I, that he had watched the Republican opponent get voted out or counted out. That's the first time I heard the phrase. And what they were doing was taking the ballots from his stack. And the last four months, Cranston upped it to $1,000, and he said he needed the money because he brought a new house.
+I'm on business over here, but I had heard your show the other night on voter fraud, and I had a couple of firsthand experiences to see how it was done a number of years ago. And there's only one way I think you could really intimidate and stop voter fraud, and that would be for to impound a grand jury before the election, with the express purpose and notice to the public that the ballot boxes would be subpoenaed and the programmers for the computers would be subpoenaed and they would be questioned, and I would put a cold shoulder on it. But I can give you a couple of concrete examples that I have firsthand knowledge of. Early in the 1960s or '70s, when I just got out of the Navy, I was down working out of college, and I had the summer down in Southern California, and I was going with a girl who was in the soap operas, the showbox serials in the afternoon. 14 years my senior, and she was a close friend of the editor of the LA paper. The night after the election, at the first time that Alan Cranston got elected, he told us at dinner, her and I, that he had watched the Republican opponent get voted out or counted out. That's the first time I heard the phrase. And what they were doing was taking the ballots from his stack. And the last four months, Cranston upped it to $1,000, and he said he needed the money because he brought a new house.
 
 [02:19:07] Art Bell:  
 Well, that's more of the same kind of stuff we've been hearing. Are you still there?
@@ -2285,7 +2285,7 @@ You certainly may.
 As a tiger flick, that's going to be awful hard to compete with.
 
 [02:24:49] Caller 30 (Dave):  
-It was exciting, a little bit disappointing in a couple areas. One is the references to Roswell said it happened in the mid fifties, and we all know it was July 7th, 1947.
+It was exciting, a little bit disappointing in a couple areas. One is the references to Roswell said it happened in the mid '50s, and we all know it was July 7th, 1947.
 
 [02:25:01] Art Bell:  
 Yeah, we do.

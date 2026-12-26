@@ -1505,10 +1505,10 @@ So for as long as we've been doing video and television, there have been rods?
 I've seen, yeah. You know, recent you know films that have come out have rods in them. We've got one flying right over Mel Gibson, for example. And this was shot back in, guess what, was it '95, '96 when he was in Scotland doing Braveheart. There's a rod that flies right over him. So, you know, and there's other movies too that other people...
 
 [01:38:07] Art Bell:  
-But still, that's fairly recent, though contemporary. Yeah. I mean, could you go back to the thirties or the forties and look at some motion pictures or whatever, and find rods. Then I'm trying to determine are they relatively new or have they always been here?
+But still, that's fairly recent, though contemporary. Yeah. I mean, could you go back to the '30s or the '40s and look at some motion pictures or whatever, and find rods. Then I'm trying to determine are they relatively new or have they always been here?
 
 [01:38:22] Jose Escamilla:  
-No, they've been here. They've definitely been here. I haven't seen any footage from the 40s or 50s, you know, aside from Trevor James Constable's infrared photographs of rods, you know. But I've had other people that said, Hey, Jose, there's this movie with John Wayne where they open up the bomb thing that drops the bombs, and we see our rod fly right through before they drop the bombs, you know. And this was an old John Wayne movie, so I haven't seen the footage myself, but you know, I get reports, so you know, there's people out there.
+No, they've been here. They've definitely been here. I haven't seen any footage from the '40s or '50s, you know, aside from Trevor James Constable's infrared photographs of rods, you know. But I've had other people that said, Hey, Jose, there's this movie with John Wayne where they open up the bomb thing that drops the bombs, and we see our rod fly right through before they drop the bombs, you know. And this was an old John Wayne movie, so I haven't seen the footage myself, but you know, I get reports, so you know, there's people out there.
 
 [01:38:50] Art Bell:  
 So then, whatever these things are.
@@ -1526,7 +1526,7 @@ Carl Sagan's Cosmos.
 Yes.
 
 [01:38:57] Jose Escamilla:  
-I've been getting emails, man. There's rods in his very first Cosmos episode. Man, that was in the seventies, wasn't it?
+I've been getting emails, man. There's rods in his very first Cosmos episode. Man, that was in the '70s, wasn't it?
 
 [01:39:04] Art Bell:  
 You're kidding.
@@ -2333,7 +2333,7 @@ But those have been basically of the same size and stature. But you know, you co
 Well, 4 feet is pretty big.
 
 [02:27:11] James A. Peters:  
-4 feet is huge. I mean, that's to me that's you're reaching at the very limits of credibility there. You know, when you start talking about something that big, that fast, and moving it, but again, that might be one thing about the cave is that it's such a remote environment. Until just very recently, only the local natives. I mean, it was wasn't discovered until the early 60s by scientists, and so it's left undisturbed. And maybe that's one place where the larger rods are allowed to.
+4 feet is huge. I mean, that's to me that's you're reaching at the very limits of credibility there. You know, when you start talking about something that big, that fast, and moving it, but again, that might be one thing about the cave is that it's such a remote environment. Until just very recently, only the local natives. I mean, it was wasn't discovered until the early '60s by scientists, and so it's left undisturbed. And maybe that's one place where the larger rods are allowed to.
 
 [02:27:39] Art Bell:  
 Like you grow big fish in certain areas.

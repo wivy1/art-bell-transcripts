@@ -1052,7 +1052,7 @@ You know, one in Vegas.
 Actually, you know, I think that NASA had the original idea. If I recall this original story, it was one of those things that came from NASA, and you went, "Oh, come on," wasn't it? Wasn't it their original idea?
 
 [01:28:11] Charles Proser:  
-Well, actually, it was the Russians who came up with the original idea way back when. But that was Tsiolkovsky was a visionary Russian who came up with a lot of the ideas that we now have, and then Artsutanov in the 30s and 40s brought it into the modern age, and then Arthur C. Clarke wrote a book, a fictional book, and then NASA apparently, as happens sometimes in science fiction, takes it seriously, and started developing it. And I believe it was the NASA Advanced Concepts.
+Well, actually, it was the Russians who came up with the original idea way back when. But that was Tsiolkovsky was a visionary Russian who came up with a lot of the ideas that we now have, and then Artsutanov in the '30s and '40s brought it into the modern age, and then Arthur C. Clarke wrote a book, a fictional book, and then NASA apparently, as happens sometimes in science fiction, takes it seriously, and started developing it. And I believe it was the NASA Advanced Concepts.
 
 [01:28:49] Art Bell:  
 Yeah, just a very few years ago, it was one of those articles that they use as a tag to a newscast or something for a good laugh at the end. Ha ha ha! Right, space elevator. Well, that was a very few years ago, and now all of a sudden we're getting very serious about it.

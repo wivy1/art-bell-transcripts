@@ -868,7 +868,7 @@ I've been where you are, but that's not why I called. I'd like the doctor's opin
 Telepathic.
 
 [02:09:16] Caller 11:  
-Telepathically, yeah, telepathically. And what was going on was that people were in her space, and she was waiting for her husband to die. And when I told them to move, everything was fine because she had been making noises. Everything was fine, and he passed on without any problem after that. I don't quite understand what I witnessed. Well, this was a long time ago. This was in the early seventies.
+Telepathically, yeah, telepathically. And what was going on was that people were in her space, and she was waiting for her husband to die. And when I told them to move, everything was fine because she had been making noises. Everything was fine, and he passed on without any problem after that. I don't quite understand what I witnessed. Well, this was a long time ago. This was in the early '70s.
 
 [02:09:57] Jon Klimo:  
 Well, did you know the person?

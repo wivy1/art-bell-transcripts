@@ -353,7 +353,7 @@ Yeah, the needle was tested for anything unusual, and nothing unusual was found.
 Well, that in itself is kind of unusual, isn't it?
 
 [00:38:20] Colm Kelleher:  
-Yeah. Well, it did have blood in it, and it did have it. It didn't have anything unusual beyond the usual blood, and it was lying directly under a mutilated animal. It was the kind of large gauge needle that you would use if you were going to empty an animal or at least take a lot of blood from an animal. But that's the kind of indirect evidence I've been talking about. We've talked a lot to law enforcement people who insist around the country during the seventies and lately even, who insists that there are helicopters associated with animal?
+Yeah. Well, it did have blood in it, and it did have it. It didn't have anything unusual beyond the usual blood, and it was lying directly under a mutilated animal. It was the kind of large gauge needle that you would use if you were going to empty an animal or at least take a lot of blood from an animal. But that's the kind of indirect evidence I've been talking about. We've talked a lot to law enforcement people who insist around the country during the '70s and lately even, who insists that there are helicopters associated with animal?
 
 [00:39:03] Art Bell:  
 I'm aware. This lead on oxindole, you say it's being followed. I don't know how much you can talk about it, but I would. How? Let me ask this. How anxious would you say law enforcement is in Montana and the other areas where these things have occurred to get to the bottom of it?

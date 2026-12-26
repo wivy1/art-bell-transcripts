@@ -1816,7 +1816,7 @@ I got 1188 on my CC, but God bless Coast to Coast and God bless C. Crane for all
 Thank you.
 
 [02:28:31] John Cogan:  
-Robert, I must say, I really haven't. I don't know. I missed the program, I guess, and I just can't say I did. Muck, the fellow who I mentioned, wrote in 1965, and I think it was translated into English. He wrote in German. It was translated about the early 70s, 75 or so. So that'd be too old. You wouldn't be referring to him, and he didn't say anything like that. So.
+Robert, I must say, I really haven't. I don't know. I missed the program, I guess, and I just can't say I did. Muck, the fellow who I mentioned, wrote in 1965, and I think it was translated into English. He wrote in German. It was translated about the early '70s, 75 or so. So that'd be too old. You wouldn't be referring to him, and he didn't say anything like that. So.
 
 [02:28:58] Art Bell:  
 What about this theory, John? That most of the large rocks that would possibly do the kind of damage we're talking about, you say, was done 10,500 years ago. Most of those, I mean, a lot of time has passed since creation, and the ones that are going to hit, for the most part, have hit. So the odds of getting hit by something big are much lower because most of it's gone. In other words, most of it, most of those that would hit or would be in orbits that might hit, already hit over the millions of years closer to creation than now. What about that?

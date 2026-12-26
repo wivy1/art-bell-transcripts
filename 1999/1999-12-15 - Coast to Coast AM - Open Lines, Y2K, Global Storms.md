@@ -160,16 +160,16 @@ Yeah, this is a record company that caters to South Carolina beach music.
 Is that what it is? South Carolina beach music.
 
 [00:38:19] Caller 3 (Barry):  
-Actually, the funny thing about is is I think that I've figured this thing out really from a long time ago. It's way back from the fifties and sixties when people didn't like R&B music when it was R&B music, so they called it beach music, so their parents wouldn't know they were dancing to that nasty rhythm and blues and Motown music.
+Actually, the funny thing about is is I think that I've figured this thing out really from a long time ago. It's way back from the '50s and '60s when people didn't like R&B music when it was R&B music, so they called it beach music, so their parents wouldn't know they were dancing to that nasty rhythm and blues and Motown music.
 
 [00:38:41] Art Bell:  
-Well, here's let me tell you something I've noticed, and I now challenge you to pay attention. Okay. If you watch sporting events like the NFL football games or whatever, yes. You will notice that every time something cool happens or there's a little break in the action in the stadium, they will play something from the 50s or the 60s. Never anything new, and there's a reason for that.
+Well, here's let me tell you something I've noticed, and I now challenge you to pay attention. Okay. If you watch sporting events like the NFL football games or whatever, yes. You will notice that every time something cool happens or there's a little break in the action in the stadium, they will play something from the '50s or the 60s. Never anything new, and there's a reason for that.
 
 [00:39:08] Caller 3 (Barry):  
 Why?
 
 [00:39:09] Art Bell:  
-Because in the 50s, 60s, early 70s, they actually had tunes. They actually had music.
+Because in the '50s, 60s, early '70s, they actually had tunes. They actually had music.
 
 [00:39:16] Caller 3 (Barry):  
 Oh yeah.

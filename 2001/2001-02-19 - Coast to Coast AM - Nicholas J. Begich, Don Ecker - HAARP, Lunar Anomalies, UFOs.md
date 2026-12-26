@@ -912,7 +912,7 @@ While McDaniel was preparing a critique of NASA in reference with the Cydonia qu
 Sure.
 
 [01:35:18] Don Ecker:  
-And they asked me if I would look if I could locate a document that they thought had been prepared for the then brand new NASA back in the early 60s that dealt with the peaceful pursuit of exploration of outer space. I found the document. It was a document prepared for the then brand new NASA by the Brookings Institute. And in this document, among some of the people that assisted in writing this, and it's several hundred pages in length, was Margaret Mead. Now that's a very very famous name in anthropology.
+And they asked me if I would look if I could locate a document that they thought had been prepared for the then brand new NASA back in the early '60s that dealt with the peaceful pursuit of exploration of outer space. I found the document. It was a document prepared for the then brand new NASA by the Brookings Institute. And in this document, among some of the people that assisted in writing this, and it's several hundred pages in length, was Margaret Mead. Now that's a very very famous name in anthropology.
 
 [01:35:57] Art Bell:  
 Okay. Yes.

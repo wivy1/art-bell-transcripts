@@ -415,7 +415,7 @@ Yes, Joe.
 And I had a couple things maybe everybody'd want to discuss, and wanted to know what we might call the first decade of the 21st century. The aughts or the zips or the preteens.
 
 [00:35:06] Art Bell:  
-You're right. We've got the 90s, the 80s, the 70s, 60s, 50s. What do you call the first decade? The aughts? That sounds awful.
+You're right. We've got the '90s, the '80s, the '70s, '60s, '50s. What do you call the first decade? The aughts? That sounds awful.
 
 [00:35:19] Caller 8 (Joe):  
 It does. It sounds awful to me.

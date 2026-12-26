@@ -1619,7 +1619,7 @@ And could it be that it's above the 20k limit that humans hear, and they're able
 Of course, that could be true, sure.
 
 [02:04:38] Caller 16 (Aaron):  
-And another thing that I want to you know, wish I hadn't have gave my name now, but anyway, I want I want I won't mention the name of the other person that was involved in this. But back during the 90s, when I was in high school, me and a friend of mine, we used to go out coon hunting in the Trinity River bottom, and we would hear that exact sound that was on her recording. We would hear that sound behind us as we followed our tracking dogs. This one this went on all one all one season when we were hunting
+And another thing that I want to you know, wish I hadn't have gave my name now, but anyway, I want I want I won't mention the name of the other person that was involved in this. But back during the '90s, when I was in high school, me and a friend of mine, we used to go out coon hunting in the Trinity River bottom, and we would hear that exact sound that was on her recording. We would hear that sound behind us as we followed our tracking dogs. This one this went on all one all one season when we were hunting
 
 [02:05:13] Art Bell:  
 Behind us, any direction for me. If I heard that sound, I'd be running the other direction.

@@ -946,7 +946,7 @@ Rochester, New York.
 Rochester, okay.
 
 [01:03:02] Caller 18:  
-The other thing I wanted to mention was you have to help me out with pronunciation here. Is a communist guerrilla back in the sixties, Che Guevara.
+The other thing I wanted to mention was you have to help me out with pronunciation here. Is a communist guerrilla back in the '60s, Che Guevara.
 
 [01:03:12] Art Bell:  
 Che Guevara.

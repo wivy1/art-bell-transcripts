@@ -3680,7 +3680,7 @@ Shortly after he had been abducted, and he had, I believe, he had moved to Ontar
 Yes,
 
 [03:27:51] Paul Coulbeck:  
-by automobile, and this is in the late seventies,
+by automobile, and this is in the late '70s,
 
 [03:27:56] Art Bell:  
 regular terrestrial automobile,
@@ -3692,7 +3692,7 @@ a 1950s style. Huh,
 good taste.
 
 [03:28:04] Paul Coulbeck:  
-Mm-hmm. And they were dressed in like 1950s garb. Into the 70s.
+Mm-hmm. And they were dressed in like 1950s garb. Into the '70s.
 
 [03:28:11] Art Bell:  
 Now that with that,

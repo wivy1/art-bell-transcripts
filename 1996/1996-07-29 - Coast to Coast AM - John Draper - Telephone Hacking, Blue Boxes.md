@@ -1486,7 +1486,7 @@ Well, the phone company, of course, was using a flawed system to begin with.
 Correct.
 
 [01:09:52] John Draper:  
-And their whole system was was using this in-band signaling technique. Back in the 50s, when they were bragging about how they were using the same wire pair for talking as signaling, they thought it was quite clever and economic.
+And their whole system was was using this in-band signaling technique. Back in the '50s, when they were bragging about how they were using the same wire pair for talking as signaling, they thought it was quite clever and economic.
 
 [01:10:06] Art Bell:  
 Yeah,
@@ -1498,7 +1498,7 @@ But it turned out to be a very, very major security flaw.
 Achilles' heel.
 
 [01:10:12] John Draper:  
-Yeah. So slowly, in the mid 70s, early I'd say mid to late 70s, the phone company started to replace their old in-band signaling system to an out-of-band CCIS CCIS signaling system used a separate data path to actually send this information back.
+Yeah. So slowly, in the mid '70s, early I'd say mid to late '70s, the phone company started to replace their old in-band signaling system to an out-of-band CCIS CCIS signaling system used a separate data path to actually send this information back.
 
 [01:10:38] Art Bell:  
 Well, you're talking you're talking over some heads. What that meant is, the
@@ -3261,7 +3261,7 @@ I wonder if the captain was in L.A. or knows of the old party line before the 97
 I heard something about that.
 
 [02:09:10] Caller 17:  
-That was, yeah. They had like a busy signal going on, but everybody was calling and trying to talk to each other. This was early 80s, I guess.
+That was, yeah. They had like a busy signal going on, but everybody was calling and trying to talk to each other. This was early '80s, I guess.
 
 [02:09:17] Art Bell:  
 Was this like where they talked over the busy signal?

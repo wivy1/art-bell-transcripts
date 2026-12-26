@@ -2853,7 +2853,7 @@ Hi.
 Hi.
 
 [02:40:01] Caller 27:  
-All right. Yes. Am I correct? When I was in Anchorage, I seem to remember you were broadcasting from KENI many years ago, back in the nineties.
+All right. Yes. Am I correct? When I was in Anchorage, I seem to remember you were broadcasting from KENI many years ago, back in the '90s.
 
 [02:40:08] Art Bell:  
 Oh, you're absolutely correct.

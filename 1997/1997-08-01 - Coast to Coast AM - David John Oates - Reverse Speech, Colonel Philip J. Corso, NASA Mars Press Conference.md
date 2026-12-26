@@ -83,7 +83,7 @@ It's well over 80%.
 Well over 80%. Yeah,
 
 [00:10:12] David John Oates:  
-Well, between seventy-it's hard to tell-but well over, yeah, I would say at least 80%. I've never actually, many years ago, I sat down and worked out the percentage, and I back in the mid-eighties when I was correlating all my notes, I chalked it down at 70%, which is what I've been stating for some time, but I believe it's I believe it to be higher than that.
+Well, between seventy-it's hard to tell-but well over, yeah, I would say at least 80%. I've never actually, many years ago, I sat down and worked out the percentage, and I back in the mid-'80s when I was correlating all my notes, I chalked it down at 70%, which is what I've been stating for some time, but I believe it's I believe it to be higher than that.
 
 [00:10:34] Art Bell:  
 All right. Well, look, that's astronomical. In other words, if reverse speech was not a real phenomenon, the times that the reverse whatever it is should be congruent with what's being said forward would probably be less than 1%.

@@ -29,10 +29,10 @@ He did. All right. Well, I found his website and I know. Well, I did make it on.
 It was led by George Meek and a man named William O'Neil, and actually, this was this research was done from 1980 to 1982.
 
 [00:05:41] Art Bell:  
-Actually, some of it back in the 70s, I think, if I remember.
+Actually, some of it back in the '70s, I think, if I remember.
 
 [00:05:42] Brendan Cook:  
-Yeah, it did start in the 70s, but the actual machine was pretty much built and fully functioning in the 80s.
+Yeah, it did start in the '70s, but the actual machine was pretty much built and fully functioning in the '80s.
 
 [00:05:48] Art Bell:  
 And there are schematics, pictorials, the whole business up there of the equipment used. By the way, this whole thing eventually, apparently, became a book, a very famous book called "The Ghost of Twenty Nine Megahertz." It's based on experiments by John G. Fuller. And so, what you're about to hear, at first when you listen to it, the very first part of the recording, you're going to go, "Ah, what a bunch of baloney!" It's very hard to hear, but stick with it. Trust me on this. After the little commercial break we do here, get a recorder if you can, turn your radio up, and pay strict attention to what you're about to hear because I think it is, well, for Halloween, if this one doesn't stand the hair on the back of your head up, nothing will. What do you think, Brendan?
@@ -293,7 +293,7 @@ Well, I certainly believe that, and I did want to share a entity attack that hap
 All right, proceed anyway with the story, and I'll look up the photograph.
 
 [01:01:44] Caller 1 (Gene):  
-Okay. Well, this started happening when I was about four years old. We lived in a house there in Needles that was built in the late 1800s. In fact, it was built before electric wiring. About the 30s, it got actually wired, and it had the old silver wiring on it across the walls of the turn switches.
+Okay. Well, this started happening when I was about four years old. We lived in a house there in Needles that was built in the late 1800s. In fact, it was built before electric wiring. About the '30s, it got actually wired, and it had the old silver wiring on it across the walls of the turn switches.
 
 [01:02:00] Art Bell:  
 Oh yes.
@@ -869,7 +869,7 @@ The story that I have, I've got to say that there was maybe minimal physical con
 Okay.
 
 [01:38:08] Caller 9 (Dean):  
-In the early 40s, my mother and father had just been married, and he was going on vacation, and my dad's boss said to him, "If you're going down to Cape Cod, how would you like to stay in the summer house?" So my father said that was great, and he said, "Well, it's been closed up for years. You're going to have to open the shutters and probably sweep it out. It's just a summer house."
+In the early '40s, my mother and father had just been married, and he was going on vacation, and my dad's boss said to him, "If you're going down to Cape Cod, how would you like to stay in the summer house?" So my father said that was great, and he said, "Well, it's been closed up for years. You're going to have to open the shutters and probably sweep it out. It's just a summer house."
 
 [01:38:36] Art Bell:  
 Got it.
@@ -1052,7 +1052,7 @@ Yes.
 Okay, you know what? I got an idea there, and I hope somebody can work on that and maybe bring that a little bit better.
 
 [01:45:03] Art Bell:  
-Well, you know what you heard, sir, was historical. It was sort of a culmination of the work that began with Tesla, and came forward through the seventies and the eighties, where it kind of stopped. Thank God they archived everything, including the equipment used, the diagrams, the whole mess. It's got to be continued.
+Well, you know what you heard, sir, was historical. It was sort of a culmination of the work that began with Tesla, and came forward through the '70s and the '80s, where it kind of stopped. Thank God they archived everything, including the equipment used, the diagrams, the whole mess. It's got to be continued.
 
 [01:45:25] Caller 12 (Gismo):  
 Well, you know one of the things. Have you ever heard of a book? It's called Voices of Eternity. I can't remember the author.

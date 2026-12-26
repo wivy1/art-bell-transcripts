@@ -668,7 +668,7 @@ Ah,
 So we see a lot of things.
 
 [00:55:33] Jerry Pournelle:  
-We've been flying this DC-X at White Sands for a long time. Now that ship was essentially designed in my living room. The story is fairly well known that in the last part of the eighties, Dan Quayle, the vice president, was the chairman of the National Space Council. Clinton abolished the National Space Council, and thus Mr. Gore does not have that job. But under Bush, the chairman of the Space Council was the vice president of the United States and General Daniel Graham and an engineer named Max Hunter and I went to the White House and talked Dan Quayle into building this reusable spaceship, this little DC-X that you see on television. And oh, by the way, they're flying the A model of it on the 17th of this month.
+We've been flying this DC-X at White Sands for a long time. Now that ship was essentially designed in my living room. The story is fairly well known that in the last part of the '80s, Dan Quayle, the vice president, was the chairman of the National Space Council. Clinton abolished the National Space Council, and thus Mr. Gore does not have that job. But under Bush, the chairman of the Space Council was the vice president of the United States and General Daniel Graham and an engineer named Max Hunter and I went to the White House and talked Dan Quayle into building this reusable spaceship, this little DC-X that you see on television. And oh, by the way, they're flying the A model of it on the 17th of this month.
 
 [00:56:30] Art Bell:  
 What are the capabilities of the DCX?

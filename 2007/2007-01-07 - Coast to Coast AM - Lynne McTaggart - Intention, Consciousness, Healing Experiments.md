@@ -421,7 +421,7 @@ Oh, great! You remember?
 I do.
 
 [00:35:13] Caller 7 (John):  
-Well, sir, as of recently, a couple months ago, I received another amazing letter from Army Times in Fort Meade, and this has to do with a website that has everything about UFOs. There are about nine hundred, nine no nine million eight hundred thousand reports on UFOs, and some are old, some are new, and some are classified. And the old ones date back to the forties and the fifties.
+Well, sir, as of recently, a couple months ago, I received another amazing letter from Army Times in Fort Meade, and this has to do with a website that has everything about UFOs. There are about nine hundred, nine no nine million eight hundred thousand reports on UFOs, and some are old, some are new, and some are classified. And the old ones date back to the '40s and the '50s.
 
 [00:35:42] Art Bell:  
 All right, John. Well, here's what I would say. I would say sit down, fire the address off to me, and for the rest of you, anybody who would like to send me an email, you're welcome to. I am Art Bell at mindspring dot com. That's the main address. A R T B E L L at mindspring dot com. M I N D S P R I N G dot com, or ArtBell at AOL dot com. The MindSpring address holds a little more, so I'd sort of recommend that one. Let's see. Let's go to Richard in Houston, Texas. You're on the air.
@@ -730,7 +730,7 @@ Well, remember too, there have been a lot of prayer studies that have shown that
 Isn't that interesting? All right. There's another thing about the quantum world. It really doesn't respect time necessarily. So in the book, you I guess offer some evidence that people can pray for yesterday. In other words, go back and change the past. Is there actually evidence for this?
 
 [01:25:48] Lynne McTaggart:  
-This was the most mind-boggling part of the research, Art. I was amazed by this one study. It was a prayer study, and it was done in Israel of with a bunch of patients who have had blood infection sepsis, and the they were carefully divided into two groups, and these were all patients in the hospital, and one half of the you know one group was prayed for to see if they could get better, quit more quickly, and the other half wasn't. And the people who were prayed for were better in every way. They got they were they got better quicker than the other ones. And the only catch of it was the people who were prayed for had been in the hospital in the early nineties, and the the when the prayers were carried out in the year two thousand. And now the guy who did this actually wanted to prove that alternative medicine doesn't work. He was a skeptic.
+This was the most mind-boggling part of the research, Art. I was amazed by this one study. It was a prayer study, and it was done in Israel of with a bunch of patients who have had blood infection sepsis, and the they were carefully divided into two groups, and these were all patients in the hospital, and one half of the you know one group was prayed for to see if they could get better, quit more quickly, and the other half wasn't. And the people who were prayed for were better in every way. They got they were they got better quicker than the other ones. And the only catch of it was the people who were prayed for had been in the hospital in the early '90s, and the the when the prayers were carried out in the year two thousand. And now the guy who did this actually wanted to prove that alternative medicine doesn't work. He was a skeptic.
 
 [01:26:52] Art Bell:  
 Oh no, kidding!

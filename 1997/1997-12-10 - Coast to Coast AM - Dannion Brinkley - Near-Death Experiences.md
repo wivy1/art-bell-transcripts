@@ -52,7 +52,7 @@ Oh, born a complete jerk, raised in South Carolina. I'm 47 years old. I was born
 And one time you told me you were a killer.
 
 [00:06:16] Dannion Brinkley:  
-Oh, absolutely. I mean, it's that this country went through certain events that because of what we now call the secret governments or the covert world that we lived in that came out of the 50s, that a lot of us there's a lot of Dannion Brinkleys out there who in what we thought defending this country, yes, sure. I mean, I grew up in the 60s and the 70s, and I was in the Marine Corps, and then after that I worked all these projects. So I'm not-I'm the furthest thing from a person who looks at spirituality from any perspective.
+Oh, absolutely. I mean, it's that this country went through certain events that because of what we now call the secret governments or the covert world that we lived in that came out of the '50s, that a lot of us there's a lot of Dannion Brinkleys out there who in what we thought defending this country, yes, sure. I mean, I grew up in the '60s and the '70s, and I was in the Marine Corps, and then after that I worked all these projects. So I'm not-I'm the furthest thing from a person who looks at spirituality from any perspective.
 
 [00:06:53] Art Bell:  
 Sure, you were an assassin, Dannion. Do you think before we move on that there are still people doing Dannion Brinkley early kind of work for our government?

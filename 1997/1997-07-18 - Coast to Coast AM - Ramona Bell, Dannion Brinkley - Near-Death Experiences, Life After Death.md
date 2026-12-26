@@ -191,7 +191,7 @@ It's doing that now.
 Of course.
 
 [00:14:10] Dannion Brinkley:  
-I mean, that's what's going to happen. It's one thing that I really love about the Art Bell is the more informed a person is, regardless of whether it's lunacy to complete sanity, the more informed that we are, the better we're able to make informed decisions, and that's what'll stop the war. I mean, that's what'll keep it contained in a place where we don't commit. We have to keep a spiritual focus in guarding the world, but we have to be very careful about what we waste human life for. And here it comes again. I mean, it's like the twenties have recreated themselves and are molding into a where Bosnian all those issues are that molds itself in a that's Christians killing Muslims.
+I mean, that's what's going to happen. It's one thing that I really love about the Art Bell is the more informed a person is, regardless of whether it's lunacy to complete sanity, the more informed that we are, the better we're able to make informed decisions, and that's what'll stop the war. I mean, that's what'll keep it contained in a place where we don't commit. We have to keep a spiritual focus in guarding the world, but we have to be very careful about what we waste human life for. And here it comes again. I mean, it's like the '20s have recreated themselves and are molding into a where Bosnian all those issues are that molds itself in a that's Christians killing Muslims.
 
 [00:14:53] Art Bell:  
 Well, I don't like to seem negative, but hard as Vietnam was, in a lot of ways, in this country now, socially, life, human life, is worth less in the coin of the realm than it ever was.
@@ -1537,7 +1537,7 @@ Oh, yeah, the Fischbachs in Germany. I've heard of these people, and I've been t
 Absolutely fascinating. It seems that much like remote viewing, there's some very solid, you know, scientific ground that they're actually.
 
 [03:19:25] Dannion Brinkley:  
-There's a worldwide organization that that has done this and recorded this. I was watching one of the Fischbachs' most famous cases of some guy talking to them from a house he was living in the 13th century, and yet this house was in the 80s.
+There's a worldwide organization that that has done this and recorded this. I was watching one of the Fischbachs' most famous cases of some guy talking to them from a house he was living in the 13th century, and yet this house was in the '80s.
 
 [03:19:41] Art Bell:  
 Wow!
@@ -2227,7 +2227,7 @@ That's a possibility, because you know there's a lot of influence that that affe
 Yes.
 
 [04:45:52] Dannion Brinkley:  
-From outside pressure from other Arab countries in the Arab League, the United States, and the needs. You know, you have to remember that there are a lot more things at work than the Egyptians trying to hide one of the greatest treasures. It will leak out. There is too much that goes on. There are too many people who know this is not the twenties or the thirties. I can call and ask. I mean, I trust Zahi Hawass because I know this man and I watch him and I see how hard he works and I've been in his office and I've been with him in dinner and I've talked to him over the years. This is a good man. There's no question in my.
+From outside pressure from other Arab countries in the Arab League, the United States, and the needs. You know, you have to remember that there are a lot more things at work than the Egyptians trying to hide one of the greatest treasures. It will leak out. There is too much that goes on. There are too many people who know this is not the '20s or the '30s. I can call and ask. I mean, I trust Zahi Hawass because I know this man and I watch him and I see how hard he works and I've been in his office and I've been with him in dinner and I've talked to him over the years. This is a good man. There's no question in my.
 
 [04:46:31] Art Bell:  
 So you know Zahi was well enough that if you were laying down a story for you, you'd know it.

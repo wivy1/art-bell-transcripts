@@ -2700,7 +2700,7 @@ You know it's the Army's electronic proving ground.
 Okay.
 
 [02:55:44] Caller 18 (Les):  
-And they have had an electronic corridor from Fort Huachuca to San Diego since clearly back in the fifties.
+And they have had an electronic corridor from Fort Huachuca to San Diego since clearly back in the '50s.
 
 [02:55:51] Art Bell:  
 Meaning what?

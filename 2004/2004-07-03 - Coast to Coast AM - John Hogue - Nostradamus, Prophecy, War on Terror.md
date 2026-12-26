@@ -910,7 +910,7 @@ Twenty-seven years. The war of the third Antichrist, it's called in Nostradamus.
 Huh? And who do you think this is?
 
 [01:30:54] John Hogue:  
-There are a number of people I've been looking at as candidates since 1986. The current candidates of interest-some of them come, some of them go. It depends on events. For a long, long time, you know, we talked through the 90s about Saddam Hussein as being one of the key figures that could be this person. Then the rise of Osama bin Laden came, and Osama bin Laden also spells out the name Mabus. You take the B from Bin. You have M-A-U-S. Replace the redundant A with a B. You have Mabus. Classic anagramming.
+There are a number of people I've been looking at as candidates since 1986. The current candidates of interest-some of them come, some of them go. It depends on events. For a long, long time, you know, we talked through the '90s about Saddam Hussein as being one of the key figures that could be this person. Then the rise of Osama bin Laden came, and Osama bin Laden also spells out the name Mabus. You take the B from Bin. You have M-A-U-S. Replace the redundant A with a B. You have Mabus. Classic anagramming.
 
 [01:31:40] Art Bell:  
 So that puts him how high on your list?
@@ -1312,7 +1312,7 @@ Not really. I don't think so because we haven't. Like you know, if we wanted to,
 John,
 
 [02:14:29] John Hogue:  
-Well, actually, if you look, let's look at the history about that. We, as we enter more and more deeper into the into beyond the Hitlerian ideas, things become more subtle. America has been able to get sympathetic leaders. For instance, the Prime Minister or President of Iran, back in the fifties, who was also the third largest oil field, when he basically wanted to nationalize the oil fields from Shell, and in his elected democracy, he was deposed by the Americans who put back the Shah of Iran to run Iran and assure that our oil resources would flow there, among other things. Because Iran was also the Shah was also a strong. I mean, we have a policy of even Saddam Hussein was.
+Well, actually, if you look, let's look at the history about that. We, as we enter more and more deeper into the into beyond the Hitlerian ideas, things become more subtle. America has been able to get sympathetic leaders. For instance, the Prime Minister or President of Iran, back in the '50s, who was also the third largest oil field, when he basically wanted to nationalize the oil fields from Shell, and in his elected democracy, he was deposed by the Americans who put back the Shah of Iran to run Iran and assure that our oil resources would flow there, among other things. Because Iran was also the Shah was also a strong. I mean, we have a policy of even Saddam Hussein was.
 
 [02:15:23] Art Bell:  
 All right, John. Here's a question for you:

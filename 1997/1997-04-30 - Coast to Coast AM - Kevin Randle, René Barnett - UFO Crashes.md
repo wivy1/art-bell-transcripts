@@ -757,7 +757,7 @@ Hello. Yes, my name's Jeff. I'm calling from Cape Girardeau, Missouri.
 Hi, Jeff.
 
 [01:13:44] Caller 2 (Jeff):  
-I have to agree with your thoughts on you on the big brotherism. I lived here in Southeast Missouri for since 1972, and we were having a lot of sightings in the early and mid 70s around a small town called Piedmont, Missouri. I don't know if you're familiar with that or not, and we had a lot of cattle mutilations there. And we had several people from the university here in Cape Girardeau. One physics professor, in particular, that had went and did an investigation on these, you know, out in the field every night, taking photographs and doing, you know, some kind of electronic and magnetic measurements. And he wrote a small book on it. And he was so severely slapped down from that, he had to resign his position at the university. Boy. And and you know, he made an honest effort in trying to measure the phenomenon. And something was going on because I had seen them myself one summer up around that area. And back in the '76 election when Jimmy Carter was running,
+I have to agree with your thoughts on you on the big brotherism. I lived here in Southeast Missouri for since 1972, and we were having a lot of sightings in the early and mid '70s around a small town called Piedmont, Missouri. I don't know if you're familiar with that or not, and we had a lot of cattle mutilations there. And we had several people from the university here in Cape Girardeau. One physics professor, in particular, that had went and did an investigation on these, you know, out in the field every night, taking photographs and doing, you know, some kind of electronic and magnetic measurements. And he wrote a small book on it. And he was so severely slapped down from that, he had to resign his position at the university. Boy. And and you know, he made an honest effort in trying to measure the phenomenon. And something was going on because I had seen them myself one summer up around that area. And back in the '76 election when Jimmy Carter was running,
 
 [01:14:51] Art Bell:  
 Oh yes,
@@ -1282,7 +1282,7 @@ I think he'd be a great guest.
 All right. Who is Major Keyhoe?
 
 [01:49:29] Caller 11:  
-He was he was ahead of the Project Blue Book. He was assigned there either in late fifties or early...
+He was he was ahead of the Project Blue Book. He was assigned there either in late '50s or early...
 
 [01:49:35] Kevin Randle:  
 Oh, he was not the head of Blue Book. He was the head of NICAP, the National Investigations Committee on Aerial Phenomena.

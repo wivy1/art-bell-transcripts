@@ -850,7 +850,7 @@ I wonder what that would mean, though, what an explosion would mean. I mean, I k
 Well, flares are kind of explosions. However, I will tell you this. Oh my God, I'm looking at the index, the solar index, right now, and it's two- Holy mackerel! It's 275. That's astounding. Two hundred. Holy mackerel!
 
 [01:09:08] Caller 15 (Stephen):  
-You know, when I was in the Navy in the late seventies, we-I was a Morse code operator, but we also had satellite systems. And whenever there was a solar flare, we had what was called scintillation, and it completely knocked out our satellite systems. And I was wondering how come that doesn't happen anymore. I mean, I don't ever hear anything about satellite systems really being.
+You know, when I was in the Navy in the late '70s, we-I was a Morse code operator, but we also had satellite systems. And whenever there was a solar flare, we had what was called scintillation, and it completely knocked out our satellite systems. And I was wondering how come that doesn't happen anymore. I mean, I don't ever hear anything about satellite systems really being.
 
 [01:09:29] Art Bell:  
 Well, the main-it could still happen with a mega flare, and we did have one mega flare. Thank God it didn't hit Earth.

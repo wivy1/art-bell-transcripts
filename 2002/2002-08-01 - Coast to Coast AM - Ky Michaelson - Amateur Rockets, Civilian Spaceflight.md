@@ -856,7 +856,7 @@ Dark blue, and the light blue on top of it.
 Okay, well, going to keep trying. I'll keep trying because I want to see this thing. All right, I'll just keep trying. All right, look. You attached. I guess before you built rockets, you built bombs, or did you?
 
 [01:08:25] Ky Michaelson:  
-Ah, boy, yeah. I probably shouldn't talk about that. Well, you know, I had a chemistry set. I was young. You know, nowadays you can't talk. Nowadays you can't even think pipe bombs because you know back in the fifties and the sixties, kids played with that kind of stuff, and it was no big deal. But now you have a lot of you know people out there that want to hurt people. But yeah, you know, back then it was no big deal to you know to make things like that.
+Ah, boy, yeah. I probably shouldn't talk about that. Well, you know, I had a chemistry set. I was young. You know, nowadays you can't talk. Nowadays you can't even think pipe bombs because you know back in the '50s and the '60s, kids played with that kind of stuff, and it was no big deal. But now you have a lot of you know people out there that want to hurt people. But yeah, you know, back then it was no big deal to you know to make things like that.
 
 [01:08:53] Art Bell:  
 Well, see, I tried to build rockets, and I built bombs
@@ -1353,7 +1353,7 @@ Know, I'll tell you-it goes all the way back when I was a young boy when I went 
 So you were dyslexic, and they-yeah, yeah-and they thought so. They thought you were just simply not intelligent,
 
 [01:41:10] Ky Michaelson:  
-Right? And they didn't know that back in the 50s, they didn't know what it was, and they just thought that I copped an attitude, or I was dumb, or stupid, or whatever. You know, I flunked first grade. I went to summer school all the time. I went through all that, and you know, plus what the teachers said to me. It was hard on me when I was a young boy.
+Right? And they didn't know that back in the '50s, they didn't know what it was, and they just thought that I copped an attitude, or I was dumb, or stupid, or whatever. You know, I flunked first grade. I went to summer school all the time. I went through all that, and you know, plus what the teachers said to me. It was hard on me when I was a young boy.
 
 [01:41:26] Art Bell:  
 Well, somebody with that background, and obviously that was a big disadvantage. I mean, even if the teachers thought if you flunked first grade, nobody flunks first grade. You flunked first grade. So how did somebody like that get from there to rockets?

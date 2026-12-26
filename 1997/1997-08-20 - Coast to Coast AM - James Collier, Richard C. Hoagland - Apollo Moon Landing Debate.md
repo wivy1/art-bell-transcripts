@@ -493,7 +493,7 @@ Charlie's own records are separate from Kodak. All right. Now let me leap ahead 
 So you can lead him then to the proof.
 
 [00:53:20] Richard C. Hoagland:  
-Now here's where things get really interesting because I was privy to almost on a daily basis the soap opera, and I'm not overstating the case between Charlie and NASA in terms of developing a lunar film. What Charlie did was to develop a color film that the astronauts could take to the moon that literally was able to record what's called a straight line latitude, meaning the brightest and the darkest object in the same frame that can be exposed and still both be visible, ten thousand to one in brightness. Now to give you some basis of comparison: a normal television. If you point a TV camera, the old tube-type TV cameras in a studio, the maximum range you could have was about ten to one between the brightest and the darkest shadow. Brightest light, darkest shadow. Before either the light was overexposed or the shadow was underexposed, you would see no detail. Color film, color slide film, the Kodak was putting out in the mid to late 60s when NASA was going to go to the moon, had about the same straight line latitude. In other words, if you didn't get the exposure almost exactly right, the shadows would turn out too dark, or the highlights would turn out to be overexposed and washed out. And everybody who's ever taken pictures on a picnic or in the mountains or on a vacation knows that you had to be incredibly persnickety about the exposure settings and the camera settings and the light values. Otherwise, you didn't get any decent pictures. It's because color film had lousy latitude. Charlie was approached by NASA to develop a stunning breakthrough film that would literally be ten thousand times better than existing color film.
+Now here's where things get really interesting because I was privy to almost on a daily basis the soap opera, and I'm not overstating the case between Charlie and NASA in terms of developing a lunar film. What Charlie did was to develop a color film that the astronauts could take to the moon that literally was able to record what's called a straight line latitude, meaning the brightest and the darkest object in the same frame that can be exposed and still both be visible, ten thousand to one in brightness. Now to give you some basis of comparison: a normal television. If you point a TV camera, the old tube-type TV cameras in a studio, the maximum range you could have was about ten to one between the brightest and the darkest shadow. Brightest light, darkest shadow. Before either the light was overexposed or the shadow was underexposed, you would see no detail. Color film, color slide film, the Kodak was putting out in the mid to late '60s when NASA was going to go to the moon, had about the same straight line latitude. In other words, if you didn't get the exposure almost exactly right, the shadows would turn out too dark, or the highlights would turn out to be overexposed and washed out. And everybody who's ever taken pictures on a picnic or in the mountains or on a vacation knows that you had to be incredibly persnickety about the exposure settings and the camera settings and the light values. Otherwise, you didn't get any decent pictures. It's because color film had lousy latitude. Charlie was approached by NASA to develop a stunning breakthrough film that would literally be ten thousand times better than existing color film.
 
 [00:55:08] Art Bell:  
 All right, somebody's got a radio on or something. We're gonna have to get that off. Okay, some kind of radio.
@@ -748,7 +748,7 @@ No, no, that I said that's one explanation.
 And what's the other?
 
 [01:07:46] Richard C. Hoagland:  
-The other explanation is that because this was in the late sixties and early seventies, 30 years before the rise of computer technology, if you wanted to fake a picture, if you basically wanted to hide something so obvious that you couldn't do it in a computer because the computer didn't exist yet to do it, you'd have to fake it photographically. So some of the photographs that I think James has looked at that show remarkable anomalies are in fact studio
+The other explanation is that because this was in the late '60s and early '70s, 30 years before the rise of computer technology, if you wanted to fake a picture, if you basically wanted to hide something so obvious that you couldn't do it in a computer because the computer didn't exist yet to do it, you'd have to fake it photographically. So some of the photographs that I think James has looked at that show remarkable anomalies are in fact studio
 
 [01:08:15] James Collier:  
 I agree.
@@ -1851,7 +1851,7 @@ Well, I know that they are doughnut-shaped. I know that they're trapped by the E
 But how from where? How high above the Earth does it start, and how far out does it go?
 
 [02:02:31] Richard C. Hoagland:  
-Well, the inner belt. I mean, this is back in the fifties when we measured these. The inner belt starts oh, maybe 500 to 600 miles up and extends outwards to 10,000, 15,000 miles, something like that.
+Well, the inner belt. I mean, this is back in the '50s when we measured these. The inner belt starts oh, maybe 500 to 600 miles up and extends outwards to 10,000, 15,000 miles, something like that.
 
 [02:02:43] James Collier:  
 Okay.

@@ -1139,7 +1139,7 @@ Well, I think they initially started with the Navy way back when, so you'd have 
 So you think the Navy and the Air Force are both aware?
 
 [02:23:43] Desiree Hurtak:  
-Yeah. In the very beginning, it was the Navy. Strange enough, in the 40s and 50s, it was before the Air Force, and then the Air Force got involved, and then of course you have you know Pentagon, and you have in some cases administration levels. We don't think that the normal you know House of Representatives, senators, those people are for the most part, unless they're on special committees, are aware. The UN certainly does not have, at this point, any divisions. There was a time, as Dr. Jack mentioned with Kurt Waldheim, that they had tried to establish a committee, but they were never able to do that.
+Yeah. In the very beginning, it was the Navy. Strange enough, in the '40s and 50s, it was before the Air Force, and then the Air Force got involved, and then of course you have you know Pentagon, and you have in some cases administration levels. We don't think that the normal you know House of Representatives, senators, those people are for the most part, unless they're on special committees, are aware. The UN certainly does not have, at this point, any divisions. There was a time, as Dr. Jack mentioned with Kurt Waldheim, that they had tried to establish a committee, but they were never able to do that.
 
 [02:24:17] J. J. Hurtak:  
 So what we're saying is, in a practical way, there's been some independent work behind the scenes, where certain sound ranges, usually in the subharmonic areas, has been done to demodulate the signals. I'm not permitted to go into this extensively, other than the fact that we know through our personal research, the Argentinian military force did pick up musical signals coming from a craft that did come down in one location.
@@ -1229,10 +1229,10 @@ Officially.
 Okay. Do you think we're on the verge of that? Is the research going to get close to the point where you will call attention to the top of some major organizations? Either one of you.
 
 [02:30:40] Desiree Hurtak:  
-Well, I think if you take the powers that be with HAARP, I think you brought that up. That's a critical factor. They are starting to understand the power of the mind, the power of certain sound signals. We worked with ELF back in the 70s, so some of these things are coming about, and it all ties into extraterrestrial intelligence as well, because there has been levels of communications the government is aware of, and some of these things are happening through different frequencies, not just through the audible.
+Well, I think if you take the powers that be with HAARP, I think you brought that up. That's a critical factor. They are starting to understand the power of the mind, the power of certain sound signals. We worked with ELF back in the '70s, so some of these things are coming about, and it all ties into extraterrestrial intelligence as well, because there has been levels of communications the government is aware of, and some of these things are happening through different frequencies, not just through the audible.
 
 [02:31:08] J. J. Hurtak:  
-I think most researchers out there recognize there are musical and acoustical resonance patterns that do affect the mind, and some of these areas that were used back in the 30s and the 40s and 50s for purposes of the study of how the mind reacts.
+I think most researchers out there recognize there are musical and acoustical resonance patterns that do affect the mind, and some of these areas that were used back in the '30s and the 40s and '50s for purposes of the study of how the mind reacts.
 
 [02:31:24] Art Bell:  
 All right, Doctor, hold tight. We're at the bottom of the hour. We'll be right back from the high desert in the middle of the night. It's your call, folks. You've received an awful lot of information this night. I'm Art Bell. If you have questions for the Hurtaks, they're here for another 30 minutes in the darkness with us all.

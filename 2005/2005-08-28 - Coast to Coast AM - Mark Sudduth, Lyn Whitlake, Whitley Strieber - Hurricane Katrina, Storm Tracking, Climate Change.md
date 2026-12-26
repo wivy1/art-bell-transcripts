@@ -764,7 +764,7 @@ Exactly, exactly. You know, it's something you don't even want to think about. J
 Lyn, you study the weather. You really study the weather very closely. Are there any serious experiments being done anywhere in the world that you know of to alter the course of hurricanes, to affect hurricanes in any way at all?
 
 [01:13:58] Lyn Whitlake:  
-I haven't heard anything since those old silver iodide experiments they did back way what was it the fifties? You know, seeding the clouds and all this.
+I haven't heard anything since those old silver iodide experiments they did back way what was it the '50s? You know, seeding the clouds and all this.
 
 [01:14:05] Art Bell:  
 Yes, oh yes, of course.
@@ -1355,7 +1355,7 @@ No, no, it's not true. The first thing you need to see, you need to figure out w
 We're not long term planners. We're not good. Americans are not good at long term planning. We never have been. We seem to operate by, I don't know, the emergency of the moment, and then we act. But we don't plan long term. People are only here on Earth so long, and I guess that has a little to do with their thinking. Whitley, in other words, I'm going to be here so long, and after that, hey, we can't think like that anymore.
 
 [02:06:20] Whitley Strieber:  
-You know, when the British began working on the mouth of the Thames to protect London from inundations from the from ocean going inundations from the ocean, back in the '60s. Back in the '60s, now if there is an enormous storm surge in that area. London will probably not be flooded because of the work that they did and have been doing. This is work. This is work that we should have started on. The planning should have started in the 70s, and the work should have been completed in the 80s. Instead, we sit here tonight, just ready, having to pray, hoping we won't lose a major American city.
+You know, when the British began working on the mouth of the Thames to protect London from inundations from the from ocean going inundations from the ocean, back in the '60s. Back in the '60s, now if there is an enormous storm surge in that area. London will probably not be flooded because of the work that they did and have been doing. This is work. This is work that we should have started on. The planning should have started in the '70s, and the work should have been completed in the '80s. Instead, we sit here tonight, just ready, having to pray, hoping we won't lose a major American city.
 
 [02:07:10] Art Bell:  
 Yeah.

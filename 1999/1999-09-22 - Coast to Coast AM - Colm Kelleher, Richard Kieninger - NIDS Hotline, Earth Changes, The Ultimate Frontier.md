@@ -426,7 +426,7 @@ Yes, I think. Then they changed it to higher as they measured the actual effects
 Oh, it was horrid, horrid, horrid, horrid. And I guess my question to you is: With all the changes, the weather changes that we all know we're going through right now, and the earthquakes and the rest of it, is this sort of like a rattlesnake's warning that we're getting now, or is it an ongoing process that is going to build and then culminate? You think on May 5th of 2000, or what?
 
 [00:49:37] Richard Kieninger:  
-Well, I'm not an actual prediction business myself. Most of this information is things that are being passed along by me from people who I call my teachers. I mean, a number of gentlemen who've shown up at different times in my life and kind of passed along this information to me. I would say that we are beginning to see some hints. The number of earthquakes worldwide has about doubled every decade since the 50s, and we haven't seen too much in the way of these very, very large earthquakes. And that, I think, is what we're going to be starting to see more of.
+Well, I'm not an actual prediction business myself. Most of this information is things that are being passed along by me from people who I call my teachers. I mean, a number of gentlemen who've shown up at different times in my life and kind of passed along this information to me. I would say that we are beginning to see some hints. The number of earthquakes worldwide has about doubled every decade since the '50s, and we haven't seen too much in the way of these very, very large earthquakes. And that, I think, is what we're going to be starting to see more of.
 
 [00:50:21] Art Bell:  
 Will it be—you… You expect a pole reversal, I am told. Is that—

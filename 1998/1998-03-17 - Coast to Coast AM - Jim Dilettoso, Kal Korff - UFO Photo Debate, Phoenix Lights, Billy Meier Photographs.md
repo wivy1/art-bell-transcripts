@@ -38,7 +38,7 @@ Yes, and what they are purported to be, they are pristine and stellar photograph
 All right, to cut to the chase, Jim. Yeah. I think everybody would acknowledge that you are a photographic, but you do, after all, do that work. That is what you do. Now, what I do. In your opinion, are the Meier photos legitimate?
 
 [00:09:32] Jim Dilettoso:  
-The pictures that we tested by taking them to many different in the late seventies and early eighties. None, not one of the experts that we went to found any evidence of a hoax. In fact, those people in facilities that we quote penetrated, each with a different mechanism, ranging from Jet Propulsion Laboratory to manufacturers of equipment, all felt that was legitimate.
+The pictures that we tested by taking them to many different in the late '70s and early '80s. None, not one of the experts that we went to found any evidence of a hoax. In fact, those people in facilities that we quote penetrated, each with a different mechanism, ranging from Jet Propulsion Laboratory to manufacturers of equipment, all felt that was legitimate.
 
 [00:10:05] Art Bell:  
 Now, what do you mean by penetrated?
@@ -110,7 +110,7 @@ Well, the book is not something that I have the time. Nor have you sent me a com
 I'm not under any obligation to send you a complimentary copy.
 
 [00:13:44] Jim Dilettoso:  
-You know, I have to say that this whole thing has been very interesting to me. We went into the Meier case investigation, and I was a second and third tier person in the investigation. Everyone that I had the scope of the work, whether it was the colorful Wendell Stevens or the involved investigation, as a junior member, as a rookie member of that team in the late seventies, I only observed people that everything that they told me they were going to do they did whether it was everything were true and honorable and I developed a sense of trust in these people that they wanted the truth and that what they wanted me to do was to assist them in finding the absolute best places. No one said let's find government contractors that we can pull a fast one on and then get them to say something we can take out of context and sell a book. That was not the intent at the time, as has been alleged in Kal Korff's book, et cetera. These who were willing to look the other way, or were willing to part with photographs and other evidence that was very compelling?
+You know, I have to say that this whole thing has been very interesting to me. We went into the Meier case investigation, and I was a second and third tier person in the investigation. Everyone that I had the scope of the work, whether it was the colorful Wendell Stevens or the involved investigation, as a junior member, as a rookie member of that team in the late '70s, I only observed people that everything that they told me they were going to do they did whether it was everything were true and honorable and I developed a sense of trust in these people that they wanted the truth and that what they wanted me to do was to assist them in finding the absolute best places. No one said let's find government contractors that we can pull a fast one on and then get them to say something we can take out of context and sell a book. That was not the intent at the time, as has been alleged in Kal Korff's book, et cetera. These who were willing to look the other way, or were willing to part with photographs and other evidence that was very compelling?
 
 [00:15:09] Art Bell:  
 All right, we'll hold it there. Kal Korff responds when we get back, and we're going to let this be as interactive as we can get it. I suggest it will get that way as time goes on. We're discussing the Billy Meier case. Kal Korff thinks the early photographs, even the early ones, were a blatant hoax. He'll tell us how he determined that. Jim Dilettoso thinks they're legit. We'll be right back.
@@ -911,7 +911,7 @@ Are we going to address the other issue, Art?
 We can get to it indeed, but let's take them one at a time. Did you say that?
 
 [01:26:44] Kal Korff:  
-I said that that I felt they were more objective. I did say that, and that is my personal opinion because what I have seen in the UFO field, Art, which does bother me, is that it used to be in the seventies that nobody had a problem with most UFO reports remaining unidentified. Okay, or rather, most UFO reports being honest, simple mistakes. What I've seen a lot of researchers now do is tend to defer to the UFO explanation as the default. When we have to be very careful. I don't have a problem with 5 or 10% of the reports being unexplained or worthy of scientific study. Most people make honest mistakes, report honestly what they think they saw, but not every UFO report is an extraterrestrial spacecraft. That the debris that was Russian rocket debris decaying. When he was convinced that those were UFO reports, well, I had a problem with that, and it did bother me that that position was taken, and I expressed that.
+I said that that I felt they were more objective. I did say that, and that is my personal opinion because what I have seen in the UFO field, Art, which does bother me, is that it used to be in the '70s that nobody had a problem with most UFO reports remaining unidentified. Okay, or rather, most UFO reports being honest, simple mistakes. What I've seen a lot of researchers now do is tend to defer to the UFO explanation as the default. When we have to be very careful. I don't have a problem with 5 or 10% of the reports being unexplained or worthy of scientific study. Most people make honest mistakes, report honestly what they think they saw, but not every UFO report is an extraterrestrial spacecraft. That the debris that was Russian rocket debris decaying. When he was convinced that those were UFO reports, well, I had a problem with that, and it did bother me that that position was taken, and I expressed that.
 
 [01:27:42] Peter Davenport:  
 But I'm calling on another matter, and that was a matter less than five minutes ago. I heard you, Kal, state that you had talked to me. You had reported such and such to me and so on. I immediately went to the telephone. Let me finish my point, if you would please.
@@ -1913,7 +1913,7 @@ Yeah.
 Unless you might as well just let it go.
 
 [02:19:16] Jim Dilettoso:  
-It's the best untruth. Let me go back to the very beginning of that. I have never, in my activities as those labs, computer graphics lab, or as a teacher for five years at Arizona State University stated that I have a PhD. There is only one single set of circumstances where that happened, and it is in my infiltration of laboratories with Wendell Stevens starting in the late seventies. And on a radio show. Well, in that one radio show, yes, where to all right succinctly set it aside, I reacted to it as best I could.
+It's the best untruth. Let me go back to the very beginning of that. I have never, in my activities as those labs, computer graphics lab, or as a teacher for five years at Arizona State University stated that I have a PhD. There is only one single set of circumstances where that happened, and it is in my infiltration of laboratories with Wendell Stevens starting in the late '70s. And on a radio show. Well, in that one radio show, yes, where to all right succinctly set it aside, I reacted to it as best I could.
 
 [02:20:01] Art Bell:  
 But all right, look, instead of belaboring this, you have admitted you misrepresented that, Kal. As you made a mistake and admitted it, Jim's now saying the same thing that he misrepresented, made a mistake and has now corrected it. Do you accept that?
@@ -1961,7 +1961,7 @@ I apologize for that, but I did not write that.
 Okay, but that's yet. But who told them that information? Because again, I've been as guest at that symposium, and you know the people have to supply their own bio for the promoter to write it up. So that's now another instance where that happened, Jim. So how many times have you done it?
 
 [02:22:07] Jim Dilettoso:  
-Back in the late seventies, when I was part of the Moody Blues brothers, I was Captain Toso. I was Doctor Dolittle Toso, and I apologize for that.
+Back in the late '70s, when I was part of the Moody Blues brothers, I was Captain Toso. I was Doctor Dolittle Toso, and I apologize for that.
 
 [02:22:17] Kal Korff:  
 But Jim, that
@@ -1979,10 +1979,10 @@ Yeah.
 How many times have you misrepresented yourself that way, and why do you do it? And then you wonder why people say you're a con artist. Tell me the logic here, so I can be enlightened.
 
 [02:22:50] Jim Dilettoso:  
-Because that was a difficult time. I mean, when we had to in the late seventies go into facilities and sustain ourselves there for quite some time, and I was introduced as Dr. Dilettoso. I would, or Dr. James Tosso, or Dr. James Toast, I would participate.
+Because that was a difficult time. I mean, when we had to in the late '70s go into facilities and sustain ourselves there for quite some time, and I was introduced as Dr. Dilettoso. I would, or Dr. James Tosso, or Dr. James Toast, I would participate.
 
 [02:23:07] Kal Korff:  
-But Jim, these statements are from 1981. They're not the seventies, okay? And another was made March 12.
+But Jim, these statements are from 1981. They're not the '70s, okay? And another was made March 12.
 
 [02:23:16] Jim Dilettoso:  
 Yeah, I was surprised by that when at an SPIE Society of Photo Optical Instrumentation Engineers, we ran into people. Wendelle and I ran into people we had seen at JPL in the hotel lounge, and they introduced me as Dr. Dilettoso, and it was oh darn.
@@ -2030,7 +2030,7 @@ Kal, Kal, in response to your call on that program, he's or he has now admitted 
 Okay, but I still don't know why he did it. He's okay.
 
 [02:24:31] Jim Dilettoso:  
-All right, fine. Let us say it's a complex set of affairs in the late seventies.
+All right, fine. Let us say it's a complex set of affairs in the late '70s.
 
 [02:24:37] Art Bell:  
 But why? All right, I understand Kal's question, Jim. Let me put it to you.
@@ -2150,7 +2150,7 @@ Yes.
 First off, what year did you quit working for NASA?
 
 [02:32:20] Jim Dilettoso:  
-In the late eighties.
+In the late '80s.
 
 [02:32:22] Kal Korff:  
 Okay. Well, this report is dated October 19, 1991, written by you on NASA letterhead. It is a not a NASA document. Yeah. Yet you use NASA.

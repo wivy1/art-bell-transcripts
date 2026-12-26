@@ -520,7 +520,7 @@ Yes.
 How far into this intelligence do we get before we reach? I mean, would you define that if reached as sentient or not quite? There's a big weak point there someplace.
 
 [00:55:02] Charles Ostman:  
-Well, if you want to design an emotional cognition system, you can go as far back as the early 80s. One of the great minds that I bow before, and if I ever had a chance to talk with the gentleman, I would be just in awe beyond speech, because it's hard to imagine, because I've blogged way so much. His name is Stephen Grossberg, and he wrote a very well-known book that anyone who's taken your basic AI courses have known about. Called Neural Networks and Natural Intelligence. Buried back in the last 12, you know, 13 chapters in, he stumble into a really really interesting compelling model. He's got his version of an emotional cognition image, and it's one of several I've studied, by the way, which back in his day would have been very difficult to implement, and it certainly would go far beyond the computational capacity of quote unquote traditional computers and or traditional computing languages.
+Well, if you want to design an emotional cognition system, you can go as far back as the early '80s. One of the great minds that I bow before, and if I ever had a chance to talk with the gentleman, I would be just in awe beyond speech, because it's hard to imagine, because I've blogged way so much. His name is Stephen Grossberg, and he wrote a very well-known book that anyone who's taken your basic AI courses have known about. Called Neural Networks and Natural Intelligence. Buried back in the last 12, you know, 13 chapters in, he stumble into a really really interesting compelling model. He's got his version of an emotional cognition image, and it's one of several I've studied, by the way, which back in his day would have been very difficult to implement, and it certainly would go far beyond the computational capacity of quote unquote traditional computers and or traditional computing languages.
 
 [00:55:52] Art Bell:  
 Ah,
@@ -613,7 +613,7 @@ Correct.
 My answer was, well, if we could go to superconductivity, all of a sudden you've just bought yourself an order of magnitude or better. The problem is, how do you make superconductors? Semiconductors sounds like a mouthful, but that's what it means. Well, by current-day solution-based chemistry standards. You're not going to now the most recent discoveries, and they were kind of almost like alchemy in the sense that there's something that I'm asking to say, and I don't want to detract from Dr. Chu and Dr. Stanford Ovshinsky and the others who had theorized about these non-crystalline semiconductor materials that could be superconducting. That's a whole long story in itself, but it's kind of a strange and meandering path where finally it sort of worked, but it wasn't exactly the direct result of what sort of worked.
 
 [01:02:48] Charles Ostman:  
-Okay, Stanford Ovshinsky many years ago. This goes back to early 70s. Talked about something called the glass diode. It was an organic substrate that could have super. I'm sorry, semi-conductive properties, and everybody laughed and thought he was wrong, and he was rejected very strongly by the government. He tried to get funding from DOE, they wouldn't listen to him. He went to Monsanto, et cetera, they wouldn't listen to him. Ended up in Japan. This year, by the way, I forget the company, but it's in Japan. They're going online with a, it's like a paint almost. You can spray it or paint it onto any surface. Spray using mylar, for instance. It rolls up like like like saran wrap or something. You can put this material on any surface, and it acts as a very effective solar collector, very inexpensive, less than a tenth of the cost of its silicon counterpart.
+Okay, Stanford Ovshinsky many years ago. This goes back to early '70s. Talked about something called the glass diode. It was an organic substrate that could have super. I'm sorry, semi-conductive properties, and everybody laughed and thought he was wrong, and he was rejected very strongly by the government. He tried to get funding from DOE, they wouldn't listen to him. He went to Monsanto, et cetera, they wouldn't listen to him. Ended up in Japan. This year, by the way, I forget the company, but it's in Japan. They're going online with a, it's like a paint almost. You can spray it or paint it onto any surface. Spray using mylar, for instance. It rolls up like like like saran wrap or something. You can put this material on any surface, and it acts as a very effective solar collector, very inexpensive, less than a tenth of the cost of its silicon counterpart.
 
 [01:03:36] Art Bell:  
 You paint on a solar collector?
@@ -1909,7 +1909,7 @@ Ah, yes, and I can tell you specifically that one of my stints in the national l
 Department of Energy.
 
 [02:25:08] Charles Ostman:  
-Yeah. Back in the late 70s, we had been playing around with a material called nitinol. It's a shape-changing alloy.
+Yeah. Back in the late '70s, we had been playing around with a material called nitinol. It's a shape-changing alloy.
 
 [02:25:15] Art Bell:  
 What does that do?

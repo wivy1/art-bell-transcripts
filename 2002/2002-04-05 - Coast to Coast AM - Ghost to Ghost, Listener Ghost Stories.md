@@ -2320,7 +2320,7 @@ And we slow down, and you know, we see one guy standing there, and we're both th
 Right.
 
 [03:34:28] Caller 23:  
-And his head's blocking the view of the guy standing there, and I look at him. His eyes are bugged out, and he's not talking to me. And I move forward to look around his head, and I swear to God, there's a guy standing there looking in the direction that we were heading, just frozen there. And I could see he's wearing clothes from the forties in a sort of transparent. I'm not kidding. It was bluish color, and I can see what scared me is I can see this damn tree through him. I'm like, oh my god!
+And his head's blocking the view of the guy standing there, and I look at him. His eyes are bugged out, and he's not talking to me. And I move forward to look around his head, and I swear to God, there's a guy standing there looking in the direction that we were heading, just frozen there. And I could see he's wearing clothes from the '40s in a sort of transparent. I'm not kidding. It was bluish color, and I can see what scared me is I can see this damn tree through him. I'm like, oh my god!
 
 [03:34:51] Art Bell:  
 You could see a tree through this.
@@ -2338,7 +2338,7 @@ But you could see the definition of his clothes. I used to look at Sears catalog
 Yes, yes.
 
 [03:35:06] Caller 23:  
-I love looking at that. I know the clothes style, and he was wearing clothes from like the late forties, and he was standing there. He was about five foot four, and I and it didn't really. I didn't really freak out at a haziness and how the fuzziness was. But the thing, when I saw the tree branches through him, I went- I freaked out. You could see the detail-the short collar and him standing there.
+I love looking at that. I know the clothes style, and he was wearing clothes from like the late '40s, and he was standing there. He was about five foot four, and I and it didn't really. I didn't really freak out at a haziness and how the fuzziness was. But the thing, when I saw the tree branches through him, I went- I freaked out. You could see the detail-the short collar and him standing there.
 
 [03:35:24] Art Bell:  
 I agree, sir. I would too. I mean, that would totally tear it for me.

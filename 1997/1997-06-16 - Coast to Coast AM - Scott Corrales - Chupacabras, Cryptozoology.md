@@ -338,10 +338,10 @@ Well, I guess cloning-you know-to digress here would be probably a good way of s
 That's correct.
 
 [00:30:49] Art Bell:  
-In the 50s.
+In the '50s.
 
 [00:30:49] Scott Corrales:  
-In the 50s, the gentleman claims that he was a military policeman, and that these creatures had actually been part of the "quote unquote" cargo manifest of a crashed UFO, and
+In the '50s, the gentleman claims that he was a military policeman, and that these creatures had actually been part of the "quote unquote" cargo manifest of a crashed UFO, and
 
 [00:31:03] Art Bell:  
 See, here we go again. Now, you're kind of jumping around here with regard to the UFO connection.
@@ -407,7 +407,7 @@ Yes, indeed, simply because of the way that the creature, as with other paranorm
 Right.
 
 [00:36:48] Scott Corrales:  
-They seem to run a course of 12 months to 18 months. They appear, they kill animals, they create a sensation, then the sightings either end abruptly, or they peter out, before being well ignored by the media and ignored by the peasantry. Actually, wild. And this is exactly what happened to West Virginia's Mothman back in the 60s. It appeared for exactly 13 months before disappearing. Was never seen again in the area.
+They seem to run a course of 12 months to 18 months. They appear, they kill animals, they create a sensation, then the sightings either end abruptly, or they peter out, before being well ignored by the media and ignored by the peasantry. Actually, wild. And this is exactly what happened to West Virginia's Mothman back in the '60s. It appeared for exactly 13 months before disappearing. Was never seen again in the area.
 
 [00:37:18] Art Bell:  
 So then, might these creatures be? Here's another explanation: dimensional.
@@ -527,7 +527,7 @@ No, not at all.
 So again, then, the paranormal or UFOs.
 
 [00:49:41] Scott Corrales:  
-But in Puerto Rico, you have your, it has the almost unpronounceable name of Comecogollos, which means the eater of soft banana plants. I was seen back in the eighties, and then seen again on and off, and it appears to be only interested in it. Push you into a little vegetarian habit. It's never really gone around killing any animals.
+But in Puerto Rico, you have your, it has the almost unpronounceable name of Comecogollos, which means the eater of soft banana plants. I was seen back in the '80s, and then seen again on and off, and it appears to be only interested in it. Push you into a little vegetarian habit. It's never really gone around killing any animals.
 
 [00:50:05] Art Bell:  
 Vegetarians, they're fine.
@@ -587,7 +587,7 @@ It certainly is. It also has apparently a little refractory period of its own.
 Exactly, and one can only imagine that it sits there and it waits for some contact by humans, or it becomes active in its own way at a certain point. We have no way of knowing about Ebola and why it comes and why it goes any more than we do the chyphocabra.
 
 [00:54:41] Scott Corrales:  
-And I think you can also it does point to the cyclical nature. I said, we go back to the Moca Vampire, how it appeared, how then it disappeared. We have Chupacabras now in the mid 90s. Perhaps in the 2016s or thereabouts, we're going to get another major outbreak of sightings. If it does seem to follow this pattern, it certainly animal mutilations at large. I know that Linda Moulton Howe has written about this at length. Do follow a cyclical pattern over the decades, outbursts throughout the world, repeating themselves in different countries, as if following a rotation of some sort.
+And I think you can also it does point to the cyclical nature. I said, we go back to the Moca Vampire, how it appeared, how then it disappeared. We have Chupacabras now in the mid '90s. Perhaps in the 2016s or thereabouts, we're going to get another major outbreak of sightings. If it does seem to follow this pattern, it certainly animal mutilations at large. I know that Linda Moulton Howe has written about this at length. Do follow a cyclical pattern over the decades, outbursts throughout the world, repeating themselves in different countries, as if following a rotation of some sort.
 
 [00:55:21] Art Bell:  
 Well, there is Santeria. Now, a lot of people say you can attribute these mutilations to devil worship of one sort or another, what do you say?
@@ -740,7 +740,7 @@ Yes, we certainly do. In fact, one of the chapters of Chupacabras and Other Myst
 What is that? How do they describe it?
 
 [01:14:04] Scott Corrales:  
-They describe it as an a simian, eight foot tall, hairy creature. It's also the mythology of the area. People feel that it's a gentle giant, just as specific people in the northwest feel about Bigfoot. And certainly, there has been evidence gathered by zoologists over the years that such a creature does exist at the higher reaches of the Andes. If you move into Amazonia in Brazil, you start getting reports of gigantic simians or humanoids, pre-human creatures, which could also be part of the Bigfoot tradition. Puerto Rico, as I said, has had reports of the Comecogollos since the 80s, or out of the 70s, actually. Mexico has also had. This interesting about Mexico is that it's two mountain chains: the Sierra Madre, both on the east and the west, are very poorly explored mountains, and people are quite proud of the fact. Actually, that these mountains have never been explored.
+They describe it as an a simian, eight foot tall, hairy creature. It's also the mythology of the area. People feel that it's a gentle giant, just as specific people in the northwest feel about Bigfoot. And certainly, there has been evidence gathered by zoologists over the years that such a creature does exist at the higher reaches of the Andes. If you move into Amazonia in Brazil, you start getting reports of gigantic simians or humanoids, pre-human creatures, which could also be part of the Bigfoot tradition. Puerto Rico, as I said, has had reports of the Comecogollos since the '80s, or out of the '70s, actually. Mexico has also had. This interesting about Mexico is that it's two mountain chains: the Sierra Madre, both on the east and the west, are very poorly explored mountains, and people are quite proud of the fact. Actually, that these mountains have never been explored.
 
 [01:15:12] Art Bell:  
 In other words, there are areas you're telling me where man really has never gone in Mexico.
@@ -1034,7 +1034,7 @@ You could say that yes, as we mentioned earlier in the show, that there is a gre
 Well, we know that that UFO sightings are so common in Mexico City that people have begun to take them for granted. And just sort of going, oh, there's another one.
 
 [01:35:18] Scott Corrales:  
-See, that that was a case when I lived there in the 70s. We had a, I guess, our own equivalent down there of the 1973 year of the humanoids we were having in the states, and it got to the point where UFOs were simply a matter of curiosity more than anything, a matter of admiration. People stopped paying attention. They said, "Well, yes, these things are real, and they may be from another planet, from another dimension, and you'll know."
+See, that that was a case when I lived there in the '70s. We had a, I guess, our own equivalent down there of the 1973 year of the humanoids we were having in the states, and it got to the point where UFOs were simply a matter of curiosity more than anything, a matter of admiration. People stopped paying attention. They said, "Well, yes, these things are real, and they may be from another planet, from another dimension, and you'll know."
 
 [01:35:42] Art Bell:  
 All right, wild card line. You're on the air with Scott Corrales. Hi.
@@ -1064,7 +1064,7 @@ Sure is.
 Yeah, I was wondering. St. Louis is a place that's building out, and as our community kind of branches out into what used to be wooded areas, have there been any reports of a Bigfoot like wandering through a subdivision?
 
 [01:36:13] Scott Corrales:  
-I recall back in the seventies, there were you know I did stories in Florida.
+I recall back in the '70s, there were you know I did stories in Florida.
 
 [01:36:18] Caller 6:  
 Oh, really?
@@ -1109,7 +1109,7 @@ Yeah. First, I had a couple questions and then one short comment. But I was just
 Good question.
 
 [01:38:31] Scott Corrales:  
-Ah, the chupacabras is a recent phenomenon in the incarnation to which it's been come. Which it's been known. It's from 1995. If you go back to the 70s, you'll see similar activity, but there was no creature associated with it.
+Ah, the chupacabras is a recent phenomenon in the incarnation to which it's been come. Which it's been known. It's from 1995. If you go back to the '70s, you'll see similar activity, but there was no creature associated with it.
 
 [01:38:47] Caller 7 (Chris):  
 Because I was wondering, as far as reproduction, because I get the impression that that when the Sasquatch and the chupacabra is being talked about, it's talked about singly, like a chupacabra or a sasquatch, and I was wondering, they must be reproducing, or at some point, what would their lifespan be? I mean, they would either have to die off, like anything.
@@ -1337,7 +1337,7 @@ Hi. I'm so excited to get on. Hi, Scott. Hi. How are you doing? Hi. I'm research
 Actually, very few people know about the Camuy cave systems, but 40 kilometers long.
 
 [01:56:37] Caller 11:  
-Yes, I swam through a couple of those myself, and I know that it could be anything out there. And I'm sure that these farmers are not killing off their goats. They're very expensive on the island. They wouldn't just be killing off their goats for no reason. Another thing is the UFO connection. There are Sebo's satellites sending out messages to aliens. You know, waiting for an answer. Maybe we got one. And there's also a experimentation place there, a military animal experimentation place, and a lot of the people feel that there might be a connection there, some kind of genetic. Some people, you know, have described it as a monkey, and but I don't think we have blood sucking monkeys that I know of. But you know, it's just, and the animals don't get rigor mortis after they're dead. They do not get rigor mortis. I mean, that's what I heard on the television over in Puerto Rico when I was there. And what's interesting is that you know I went there and I came back. I took a Greyhound bus from Florida back all through the southern part of the country up to, and I live near Oregon now. This thing is like following me or something. It's kind of funny. Yeah. My kids love the story. They, my son, has written a book about it, and it's great mythology to know. But it's also very, very old. In the 70s and in the 50s, there were stories of you know vampire creatures on the island, and it's part of the culture, really, a mythology. And it's really possible that these things could have come up from the center of the earth, with so many caves that have not been explored there, and the military thing and the alien thing. You know, there's the Arecibo.
+Yes, I swam through a couple of those myself, and I know that it could be anything out there. And I'm sure that these farmers are not killing off their goats. They're very expensive on the island. They wouldn't just be killing off their goats for no reason. Another thing is the UFO connection. There are Sebo's satellites sending out messages to aliens. You know, waiting for an answer. Maybe we got one. And there's also a experimentation place there, a military animal experimentation place, and a lot of the people feel that there might be a connection there, some kind of genetic. Some people, you know, have described it as a monkey, and but I don't think we have blood sucking monkeys that I know of. But you know, it's just, and the animals don't get rigor mortis after they're dead. They do not get rigor mortis. I mean, that's what I heard on the television over in Puerto Rico when I was there. And what's interesting is that you know I went there and I came back. I took a Greyhound bus from Florida back all through the southern part of the country up to, and I live near Oregon now. This thing is like following me or something. It's kind of funny. Yeah. My kids love the story. They, my son, has written a book about it, and it's great mythology to know. But it's also very, very old. In the '70s and in the 50s, there were stories of you know vampire creatures on the island, and it's part of the culture, really, a mythology. And it's really possible that these things could have come up from the center of the earth, with so many caves that have not been explored there, and the military thing and the alien thing. You know, there's the Arecibo.
 
 [01:58:15] Art Bell:  
 Well, it seems as though everybody, thank you, agrees they exist, and nobody agrees on where they come from, because we just don't know.
@@ -1379,7 +1379,7 @@ And the United States and Great Britain, Germany, Japan, Russia are all involved
 Of course,
 
 [02:00:11] Caller 12:  
-They have done experimentation off of the East Coast that I'm aware of in the early 50s, and since then, you know the alligators and crocodiles down in Florida area they've lost their ability to reproduce. There's been sea animals and so forth all over on both coasts that have shown up dead. There's birds showing up dead. Inland.
+They have done experimentation off of the East Coast that I'm aware of in the early '50s, and since then, you know the alligators and crocodiles down in Florida area they've lost their ability to reproduce. There's been sea animals and so forth all over on both coasts that have shown up dead. There's birds showing up dead. Inland.
 
 [02:00:41] Art Bell:  
 I know these are all environmental difficulties that are plaguing us, but I just had a thought, Scott. Let's say that something like the chupacabra is created in a laboratory. Right. If that's the case, it may be that we have created a new animal genetically. Maybe we have created something that has no natural way to live on this planet. In other words, it has no natural prey, it has no natural food, it has no natural way to reproduce. So it escapes from a lab, it does a lot of damage, and then it dies. Possible?
@@ -1578,7 +1578,7 @@ All right. I watch a zombie movies, Italian zombie movies, and.
 You watch Italian zombie movies?
 
 [02:18:58] Caller 16:  
-Yeah, from the 70s, and I was wondering if, like, say there was a contagion or a disease now that was infecting people, killing them, and they, the bodies, I don't know, they still had the disease when they were buried, and do you think that there's a possibility that any disease that was coming forth right now would maybe be, I don't know, in some kind of state of limbo or maybe just I'm just wondering if there's a possibility that maybe these diseases could revive the person to come out of the ground.
+Yeah, from the '70s, and I was wondering if, like, say there was a contagion or a disease now that was infecting people, killing them, and they, the bodies, I don't know, they still had the disease when they were buried, and do you think that there's a possibility that any disease that was coming forth right now would maybe be, I don't know, in some kind of state of limbo or maybe just I'm just wondering if there's a possibility that maybe these diseases could revive the person to come out of the ground.
 
 [02:19:37] Art Bell:  
 Well, I would hope not. That would be the last thing I would want to see. Remember the Night of the Living Dead?

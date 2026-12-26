@@ -584,7 +584,7 @@ Hey, Dr. Darling. How you doing? Hi, Art. Glad- good to have you back.
 Thank you.
 
 [01:22:43] Caller 4:  
-I got a question for you. I've been following what's been going on well for a long time now, since like the early 80s, 1983, where they put the IRAS up and the money. I say always follow the money. They've been spending trillions of dollars building these underground bases, seed vaults. The Vatican built, you know, the telescope over there in Arizona. They've built them down there in the Antarctic and in Australia, and they all seem to be looking for something. And I know you guys don't believe in Planet X, from what I'm listening. You mentioned that if something was going to hit us, that that's all the things that you would do. And it just seems like that's what they're doing, and that's what they've done. So-
+I got a question for you. I've been following what's been going on well for a long time now, since like the early '80s, 1983, where they put the IRAS up and the money. I say always follow the money. They've been spending trillions of dollars building these underground bases, seed vaults. The Vatican built, you know, the telescope over there in Arizona. They've built them down there in the Antarctic and in Australia, and they all seem to be looking for something. And I know you guys don't believe in Planet X, from what I'm listening. You mentioned that if something was going to hit us, that that's all the things that you would do. And it just seems like that's what they're doing, and that's what they've done. So-
 
 [01:23:34] Art Bell:  
 Is that, sir? Is that I'm really curious. Are you a Planet Xer?

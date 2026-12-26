@@ -277,7 +277,7 @@ Or in this lifetime, you know, Jesus was quoted as saying to the woman at the we
 Yes. All right. I want to hopscotch around a little bit. I see here you've done some research on ESP?
 
 [00:28:08] Leo Sprinkle:  
-Yes. Back in the 60s, when I was at the University of North Dakota, I assisted a doctoral student with his, or a master's student. He later went on for a doctorate with his study, and done a few studies of various kinds, laboratory studies.
+Yes. Back in the '60s, when I was at the University of North Dakota, I assisted a doctoral student with his, or a master's student. He later went on for a doctorate with his study, and done a few studies of various kinds, laboratory studies.
 
 But the primary interest has been in the application of these experiences to people's lives.
 
@@ -497,7 +497,7 @@ I think you're right.
 I've done a lot of programs of this sort, Doctor, and enough of the people that will call when commenting on a subject like this will say exactly that-that they would regard them as angels or devils, more likely devils-and would fill them full of lead. So, what about the greater consequences, social consequences of contact? Would there be, in your estimation, panic, acceptance? What effect would it have, for example, on our modern society?
 
 [00:50:50] Leo Sprinkle:  
-There's a nice little book by Lindemann on this, and also some studies back in the thirties and forties, which would suggest at that time that we would panic, and I think we have. I think we've panicked at a slow, slow, slow level.
+There's a nice little book by Lindemann on this, and also some studies back in the '30s and '40s, which would suggest at that time that we would panic, and I think we have. I think we've panicked at a slow, slow, slow level.
 
 I think that the World War, I mean the Cold War, after World War II, was our subconscious recognition that ETs are here, and so that way we could blame communists or fascists. We could blame KGB or CIA or the devil or whoever our favorite bad guy is, for why things were going so badly. But I think underneath we recognize that World War II ET presence was already being felt.
 
@@ -664,7 +664,7 @@ And he smiled, and I said, "But I also think that people don't see what they don
 A lot of people, a lot of researchers now in these fields, tell me that they have turned to abduction research as the most meaningful way to proceed with whatever turns out to be the next step, or they think it's going to be the most productive of the areas, and I wonder what you have looked into with regard to abductions.
 
 [01:02:20] Leo Sprinkle:  
-Well, that's what I used to think too. Back in the '60s, I was involved along with Dr. Jim Harder with the Aerial Phenomena Research Organization. We were talking to people in the '60s and 70s, and of course now, Dr. Jim Harder is interested in the statements by various people who mentally contact what seem to be ETs about
+Well, that's what I used to think too. Back in the '60s, I was involved along with Dr. Jim Harder with the Aerial Phenomena Research Organization. We were talking to people in the '60s and '70s, and of course now, Dr. Jim Harder is interested in the statements by various people who mentally contact what seem to be ETs about
 
 [01:02:45] Art Bell:  
 Exactly

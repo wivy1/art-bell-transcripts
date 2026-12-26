@@ -479,7 +479,7 @@ You and I worked there together.
 We did.
 
 [00:53:11] Caller 8 (Hank Mann):  
-In the seventies, I was the general manager.
+In the '70s, I was the general manager.
 
 [00:53:13] Art Bell:  
 This would be Hank Mann.
@@ -797,7 +797,7 @@ We shouldn't have computers.
 What kind of heresy is that?
 
 [01:11:01] Caller 12:  
-It was an accident. I'd say sometime in the forties.
+It was an accident. I'd say sometime in the '40s.
 
 [01:11:06] Art Bell:  
 Alien technology.

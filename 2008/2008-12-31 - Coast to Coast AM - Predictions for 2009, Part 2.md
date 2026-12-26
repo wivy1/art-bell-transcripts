@@ -103,7 +103,7 @@ It's scary.
 Yeah, it is.
 
 [00:09:39] Caller 2 (Richard):  
-It's scary. So that's my prediction, and I realize the consequences of the possibility of it, but when Bill Clinton accepted April Gatsby's declaration of it that she was going to give to George Bush without even changing anything, I knew we were doomed. Then, just like the bank problem, the bank you know that bill from that law from the thirties. I forgot the name of it. Where a bank has to be just a bank.
+It's scary. So that's my prediction, and I realize the consequences of the possibility of it, but when Bill Clinton accepted April Gatsby's declaration of it that she was going to give to George Bush without even changing anything, I knew we were doomed. Then, just like the bank problem, the bank you know that bill from that law from the '30s. I forgot the name of it. Where a bank has to be just a bank.
 
 [00:10:24] Art Bell:  
 Where a bank has to be just a bank. I'm not sure what law that was. In view of you know some of the investment firms that just teetered and some went over. But anyway, all right. Listen, thank you very, very much for the call, and have a great New Year, huh?

@@ -257,7 +257,7 @@ Yeah, and they would probably do it quietly, you know, because they wouldn't wan
 Correct.
 
 [00:37:25] Michio Kaku:  
-You see, with hyperspace, with this new theory that we're talking about, ten to the nineteen billion electron volts, which is the energy necessary to build a time machine or to open up a hole in space. It's child's play for these people, okay? And they wouldn't even need flying saucers. You know, flying saucers is something out of the imagination of the fifties. They would simply open up a gate. You saw the movie Stargate, right?
+You see, with hyperspace, with this new theory that we're talking about, ten to the nineteen billion electron volts, which is the energy necessary to build a time machine or to open up a hole in space. It's child's play for these people, okay? And they wouldn't even need flying saucers. You know, flying saucers is something out of the imagination of the '50s. They would simply open up a gate. You saw the movie Stargate, right?
 
 [00:37:49] Art Bell:  
 You bet.
@@ -793,7 +793,7 @@ Yeah, in some sense. Yeah, my mentor was Edward Teller, and many of my friends d
 Yes,
 
 [01:33:09] Michio Kaku:  
-Whole villages wiped out in nuclear accidents that were hushed up by Stalin, and tremendous problems with managing their nuclear infrastructure, right? And they deeply regret the fact that they went into this whole nuclear game, you know, with all these polluted cities and reactors that are just lying there rusting, and you know we're maybe a little bit better off, but not much better off because we too have you know seventeen nuclear weapons plants that are rotting, and you know it just was released a month ago that iodine one thirty one was in a lot of kids' drinking water back in the 50s and 60s. The government finally owned up to that after you know 40 years, right? So the point I draw in my book Visions is that we are headed for Type Two status. We're very close to it now. After you know 10,000 years since the ice age ended,
+Whole villages wiped out in nuclear accidents that were hushed up by Stalin, and tremendous problems with managing their nuclear infrastructure, right? And they deeply regret the fact that they went into this whole nuclear game, you know, with all these polluted cities and reactors that are just lying there rusting, and you know we're maybe a little bit better off, but not much better off because we too have you know seventeen nuclear weapons plants that are rotting, and you know it just was released a month ago that iodine one thirty one was in a lot of kids' drinking water back in the '50s and 60s. The government finally owned up to that after you know 40 years, right? So the point I draw in my book Visions is that we are headed for Type Two status. We're very close to it now. After you know 10,000 years since the ice age ended,
 
 [01:34:03] Art Bell:  
 You must mean Type One.

@@ -556,7 +556,7 @@ Well, the protocols are simply, if you will, a code of good practice. It sounds 
 It does.
 
 [00:46:01] Seth Shostak:  
-Yeah, I mean, there's no force of law, and there have been protocols. They were set up during the NASA SETI days, so even back, you know, in the early 90s, these things had been drafted.
+Yeah, I mean, there's no force of law, and there have been protocols. They were set up during the NASA SETI days, so even back, you know, in the early '90s, these things had been drafted.
 
 [00:46:12] Art Bell:  
 Sounds like something you'd for an outline for a sitcom or something. I'm going to sort of semi-open the phone lines, even though we've got a lot to talk about with Seth. Here is Seth Shostak once again. All right, well, so we've got to face at least the possibility, Seth, that we are all alone. Although we did recently, I saw this amazing photograph. In fact, it was too amazing to be true. They called it Earth Two. I guess you probably saw that headline somewhere. There's this planet they found, but it's really far away. I think, and they call it Earth Two. Did you see that headline?

@@ -1484,7 +1484,7 @@ Right.
 They go, you know, QTH or something, and turn off their transmitter for a while. Well, we're never going to find transmitters like that. It's sort of like flash bulbs popping off all around the galaxy. The chances that you're looking in the direction of a flash bulb when it fires are pretty darn small.
 
 [01:44:11] Art Bell:  
-Well, that tells you and everybody else how much of a chance our great big three-minute transmission in the seventies has.
+Well, that tells you and everybody else how much of a chance our great big three-minute transmission in the '70s has.
 
 [01:44:17] Seth Shostak:  
 Well, that's right, exactly right. So what you have to hope is that there are some transmitters out there that are on long periods of time. Now that's not so unreasonable. I mean, our television transmitters, for example, and our radio stations are on 24 hours a day, 365 days a year. But nonetheless, this has only been going on for a few decades, or you know, maybe 50 years.

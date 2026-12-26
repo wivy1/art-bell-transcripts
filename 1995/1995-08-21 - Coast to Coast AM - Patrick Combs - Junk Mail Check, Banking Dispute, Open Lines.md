@@ -209,7 +209,7 @@ Okay. What I wanted to tell you is I learned something that was so interesting t
 Yes.
 
 [00:40:19] Caller 5 (Janae):  
-But I found out that they were begun in the thirties, late thirties, because of the depression. FDR wanted people to have something to focus on and distract them from their troubles and help them be creative.
+But I found out that they were begun in the '30s, late thirties, because of the depression. FDR wanted people to have something to focus on and distract them from their troubles and help them be creative.
 
 [00:40:33] Art Bell:  
 Do you watch soaps?

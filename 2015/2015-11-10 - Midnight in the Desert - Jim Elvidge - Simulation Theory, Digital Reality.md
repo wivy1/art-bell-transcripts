@@ -1355,7 +1355,7 @@ Go for the most important one first.
 Okay, I was calling to ask if it's possible that our universe is like an atom in a much larger universe.
 
 [02:16:17] Jim Elvidge:  
-Yeah, so that reminds me of what was that movie back in the 80s? Oh, I forget the name, but anyway, yeah. I mean, I think this was a question that somebody asked before about you know the layers of consciousness or the layers of reality.
+Yeah, so that reminds me of what was that movie back in the '80s? Oh, I forget the name, but anyway, yeah. I mean, I think this was a question that somebody asked before about you know the layers of consciousness or the layers of reality.
 
 [02:16:35] Art Bell:  
 That's right,

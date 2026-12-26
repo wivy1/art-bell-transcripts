@@ -1775,7 +1775,7 @@ All right. May I ask one other thing?
 One other thing.
 
 [02:28:23] Caller 12 (Robert):  
-With all this interest with the Titanic, yes. Thinking of the Titanic. Well, the other day, May the 7th was the day of 1915 when the German U-boat sank the Lusitania, and 1,200 people were lost. Do you remember in the 80s where a crew went down and found the Lusitania, and the British Admiralty told them to close it up and get out of there?
+With all this interest with the Titanic, yes. Thinking of the Titanic. Well, the other day, May the 7th was the day of 1915 when the German U-boat sank the Lusitania, and 1,200 people were lost. Do you remember in the '80s where a crew went down and found the Lusitania, and the British Admiralty told them to close it up and get out of there?
 
 [02:28:48] Art Bell:  
 I do recall. Yes.

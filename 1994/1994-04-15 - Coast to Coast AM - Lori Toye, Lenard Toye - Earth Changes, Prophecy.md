@@ -172,7 +172,7 @@ Who would not think that? So, after I got the first thousand copies of this map 
 Lori, are you sure that that wasn't just a protective action of your own brain? In other words,
 
 [00:14:42] Lori Toye:  
-No, I'm positive it was not because it happened too frequently. Anyway, what what happened what happened for me is that I began to understand what prophecy is. That that of course we were dealing with Earth changes material, but that this was a work of prophecy. And so I looked up the word prophecy and what prophecy means. And for anyone listening out there, if you really want to grow and take on a transformational journey, get yourself a very good dictionary, even dated past the 30s. Start looking up the meaning of words and what they say because the spoken word is really powerful. So I looked at the word prophecy, and I'm going to give you the noun.
+No, I'm positive it was not because it happened too frequently. Anyway, what what happened what happened for me is that I began to understand what prophecy is. That that of course we were dealing with Earth changes material, but that this was a work of prophecy. And so I looked up the word prophecy and what prophecy means. And for anyone listening out there, if you really want to grow and take on a transformational journey, get yourself a very good dictionary, even dated past the '30s. Start looking up the meaning of words and what they say because the spoken word is really powerful. So I looked at the word prophecy, and I'm going to give you the noun.
 
 [00:15:32] Art Bell:  
 All right.
@@ -1389,7 +1389,7 @@ Morning, Lori.
 Morning.
 
 [01:27:12] Caller 14:  
-Shortly after I got out of service back in the forties, I first become aware of people who make predictions like you are. In this one particular case, this leader of this group had about 250 families in his church or whatever we call it. They all sold their property because he predicted that the world was coming to an end, and he took them up to the top of Mount Wilson where they waited and waited and waited for this to happen. Well, being this is 1994, pretty long wait.
+Shortly after I got out of service back in the '40s, I first become aware of people who make predictions like you are. In this one particular case, this leader of this group had about 250 families in his church or whatever we call it. They all sold their property because he predicted that the world was coming to an end, and he took them up to the top of Mount Wilson where they waited and waited and waited for this to happen. Well, being this is 1994, pretty long wait.
 
 In any event, you mentioned that you believe that the scriptures are divinely inspired, and I would say that if you say that sincerely, I don't know whether it's as a Lutheran background or what, you have to take certain conclusions from that statement that there is something that God is trying to communicate.
 

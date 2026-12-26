@@ -881,7 +881,7 @@ Yes, I believe that. Stan, a lot of people mistake what Mr. Scallion said and di
 Yep, yep.
 
 [01:41:30] Art Bell:  
-Now, what would you say to people with regard to the El Niño? What seemed to be a moderately strong El Niño is now being touted as probably much bigger than the one in the early 80s that did so much damage. How big is this thing beginning to really get?
+Now, what would you say to people with regard to the El Niño? What seemed to be a moderately strong El Niño is now being touted as probably much bigger than the one in the early '80s that did so much damage. How big is this thing beginning to really get?
 
 [01:41:50] Stan Deyo:  
 Ah, boy. Well, looking at the El Niño forecast at NASA, NOAA, and things like that, the. Forecast show, I think, around January, February, that it should start tapering off and easing up. They're using experimental forecast models, and it would appear that going back six months, when they used the same mathematical model, they forecast it would be starting to dissipate and wane by October this year. And of course, it's still gaining. So, you know, I grant you, it's experimental. They tell you it's it is experimental. It does not. I don't have confidence at this point. I think we're going to see this get a lot worse. And the, in fact, if you look over on the other side, over on the Atlantic side, there is a long finger of heat building up on that ridge? Well, it's north of Montserrat. It's coming off of the east coast, where around DC area, somewhere I think, heading over toward North Africa and Europe. And Europe is on fire with heat at the moment. I mean, up in the northern areas, they're just way above temperature. And we have a ring forming over there, like the one we've got off our west coast.

@@ -2606,7 +2606,7 @@ Yes.
 [02:27:47] Caller 30:  
 And I saw deprived children. And here in Seattle, we have a tendency, I think, so more so than most communities in the United States of America, to take care of the disadvantaged, but we are losing our touch in the United States of serving the needs of our people, children.
 
-When I my children were when I was in the United States Air Force, Armed Forces Radio and Television Service back in the fifties in Europe, I was living in England. I was certainly covered, you know, by the health plan that we had in the military. But as an alien, we were also covered by the British health service. And Art, it opened up my eyes. It was a delight to have the milkman deliver Cordial Royal milk and things that we just don't do in the United States of America.
+When I my children were when I was in the United States Air Force, Armed Forces Radio and Television Service back in the '50s in Europe, I was living in England. I was certainly covered, you know, by the health plan that we had in the military. But as an alien, we were also covered by the British health service. And Art, it opened up my eyes. It was a delight to have the milkman deliver Cordial Royal milk and things that we just don't do in the United States of America.
 
 I've lived in Germany. I've lived in Sweden. I've worked, you know, for all of the.
 

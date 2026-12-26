@@ -2033,7 +2033,7 @@ You need to do some research then into the scalar technology.
 Now, well, we're talking masses- massive amounts of energy.
 
 [02:20:15] Scott Stevens:  
-Yeah, we are talking chimneys venting this energy in Siberia, and the chimneys-I mean-you leave the trail, the condensation trail to vent this power that run 90 miles long. And this weaponry has been in progress in development since the forties. They the basically the Russians have been-they have spent the equivalent of seven Manhattan Projects developing this program in concurrent or concurrently with the nuclear program that we've run and they matched as well.
+Yeah, we are talking chimneys venting this energy in Siberia, and the chimneys-I mean-you leave the trail, the condensation trail to vent this power that run 90 miles long. And this weaponry has been in progress in development since the '40s. They the basically the Russians have been-they have spent the equivalent of seven Manhattan Projects developing this program in concurrent or concurrently with the nuclear program that we've run and they matched as well.
 
 [02:20:49] Art Bell:  
 Okay, I first of all agree that these squares and oblongs we see these totally unnatural slams in weather or effects in weather. It would seem to me that unless there's seeding going on, and you know that was well pointed out, that could produce, I suppose, that kind of effect. But we know that seeding wasn't going on in these particular cases, or at least not publicly announced seeding.

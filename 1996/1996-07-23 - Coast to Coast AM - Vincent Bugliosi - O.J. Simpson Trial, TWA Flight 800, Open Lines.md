@@ -1473,7 +1473,7 @@ Most likely being Delta Force.
 Okay.
 
 [02:02:03] Caller 17:  
-They'd have a squadron of about 24 Marine aircraft there, flying around. Everybody without squadron insignia or rank or ID, you issue the FBI card. In case there be an accident, or in case you get picked up by the police, you just hand that card. You say nothing else. Also, the Grumman test facility out there, that was there before they sold. You had Harrier tests in the 70s with Harrier jets flying over roads, and people, of course, didn't know what a Harrier was, and were you know thought they were UFOs. Then you had the USS Guam prior to the.
+They'd have a squadron of about 24 Marine aircraft there, flying around. Everybody without squadron insignia or rank or ID, you issue the FBI card. In case there be an accident, or in case you get picked up by the police, you just hand that card. You say nothing else. Also, the Grumman test facility out there, that was there before they sold. You had Harrier tests in the '70s with Harrier jets flying over roads, and people, of course, didn't know what a Harrier was, and were you know thought they were UFOs. Then you had the USS Guam prior to the.
 
 [02:02:46] Art Bell:  
 No, these are a lot of facts. What do you? These are a lot of facts. So what are you saying that we shot down our own plane?

@@ -1918,9 +1918,9 @@ That's right.
 [01:23:31] Preston Nichols:  
 And we're still finding emanations in the same frequency range to this day.
 
-I first got excited thinking I was picking up the signal out of time from the 70s and the 80s, but I came to realize no, this is this is generated today.
+I first got excited thinking I was picking up the signal out of time from the '70s and the 80s, but I came to realize no, this is this is generated today.
 
-If they're doing something like this today, fitting the specs, sending out a very strong ELF signal that I picked up on coils as pulses without a carrier and the carrier. If they're still sending out, that means the equipment I'm describing is there to this day, producing signal, and it probably was there in the 70s and the 80s, and they probably were playing back then.
+If they're doing something like this today, fitting the specs, sending out a very strong ELF signal that I picked up on coils as pulses without a carrier and the carrier. If they're still sending out, that means the equipment I'm describing is there to this day, producing signal, and it probably was there in the '70s and the 80s, and they probably were playing back then.
 
 [01:24:09] Art Bell:  
 Well, it also raises an awful lot of questions.

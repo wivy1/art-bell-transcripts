@@ -2735,7 +2735,7 @@ No, no, the lights. They don't know what they are. They're just...
 I was joking.
 
 [02:30:31] Caller 63 (Roger):  
-Oh well, yeah, of course. You know, everything out there, probably drug runners. You know, you never know what's going on out there. Having grown up there all my life, I've heard a lot of stories about it. Supposedly, there was an air force base out there that they. that that closed down after the 40s, and my father remembers this. And but they say that supposedly Hitler looking for something around there.
+Oh well, yeah, of course. You know, everything out there, probably drug runners. You know, you never know what's going on out there. Having grown up there all my life, I've heard a lot of stories about it. Supposedly, there was an air force base out there that they. that that closed down after the '40s, and my father remembers this. And but they say that supposedly Hitler looking for something around there.
 
 [02:30:56] Art Bell:  
 Well, that's just a rumor.

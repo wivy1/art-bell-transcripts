@@ -1172,7 +1172,7 @@ By the way, there was not one word of news on NBC anyway last night about the ta
 Well, you know, and I agree with you 100%. And I guess I have to agree with you on a lot of things that you were discussing. In particular, the veil of secrecy that our government is not informing us, or that they don't want us to know what's going on. And then, in particular, with what Stan Deyo had said regarding the, I may have gotten this just a little bit off, but he was talking about the anti-grav, or that was the thing that that technology was there. Yes,
 
 [01:18:21] Art Bell:  
-Back in the fifties.
+Back in the '50s.
 
 [01:18:22] Caller 14 (Jeff):  
 Yes, yes. Anyways, I just find it all just totally, totally 100 fascinating, and I think that the argument is there for me to convince my wife that it's finally in time to get a computer so that we can get involved and get on the internet and and and start. Well,

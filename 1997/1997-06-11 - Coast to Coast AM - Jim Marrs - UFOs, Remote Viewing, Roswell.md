@@ -23,7 +23,7 @@ Hey, I'm born, raised in Fort Worth.
 All right. How in the world did you get started in the whole UFO field? It's like you came out of nowhere. It's not that I don't know you, Jim, but I had never heard of you before, and all of a sudden you've got this gigantic hit book.
 
 [00:10:53] Jim Marrs:  
-Well, actually, in fact, I wanted to correct something you said earlier. That yeah, I've spent the past two years working on my new book, Alien Agenda. But I've been interested in keeping up with the UFO phenomenon since the fifties, since I was a kid. The thing that actually prompted me to—well, two things prompted me to write this book. One was with the success of my last book, Crossfire, which had to do with the Kennedy assassination and subsequent government coverup. I asked people all over the place. I said, "Well, what do you think is the next big, deep, dark secret government coverup?" And you know, it was almost unanimous. All they said, UFOs.
+Well, actually, in fact, I wanted to correct something you said earlier. That yeah, I've spent the past two years working on my new book, Alien Agenda. But I've been interested in keeping up with the UFO phenomenon since the '50s, since I was a kid. The thing that actually prompted me to—well, two things prompted me to write this book. One was with the success of my last book, Crossfire, which had to do with the Kennedy assassination and subsequent government coverup. I asked people all over the place. I said, "Well, what do you think is the next big, deep, dark secret government coverup?" And you know, it was almost unanimous. All they said, UFOs.
 
 [00:11:37] Art Bell:  
 Oh yeah.
@@ -59,7 +59,7 @@ Right.
 They were encountering it, according to Adams and others. They were encountering beings they just simply could not explain. In fact, some of them got so disturbed they got blown out of the program. Was it?
 
 [00:14:08] Jim Marrs:  
-That's right. And some of their superiors said, "I don't want to hear about this." Yeah. It was very disturbing to them too. And again, there now we're bumping up against the mindset situation. And it's not in the book, Art, but I heard a great story just a week or two ago that to me defines mindset. It seems that back in the fifties, a plane load of army officers were flying along, and they encountered a huge, glowing orange, cylindrical UFO, which circled around their plane, flew alongside for a while, and finally shot straight up and went out of sight. And after they landed, one of these army officers, who happened to be a psychiatrist, was asked, "Did you see the UFO?" And his reply was, "Yes, but I turned my head because I don't believe in those things." Now that's mindset.
+That's right. And some of their superiors said, "I don't want to hear about this." Yeah. It was very disturbing to them too. And again, there now we're bumping up against the mindset situation. And it's not in the book, Art, but I heard a great story just a week or two ago that to me defines mindset. It seems that back in the '50s, a plane load of army officers were flying along, and they encountered a huge, glowing orange, cylindrical UFO, which circled around their plane, flew alongside for a while, and finally shot straight up and went out of sight. And after they landed, one of these army officers, who happened to be a psychiatrist, was asked, "Did you see the UFO?" And his reply was, "Yes, but I turned my head because I don't believe in those things." Now that's mindset.
 
 [00:14:58] Art Bell:  
 Actually, it's kind of like my wife. I'm serious. We have seen two, Jim, and she does not want to see those things. She doesn't like to talk about them, and because of the nature of the material that I deal with in the last three years, we have four years. We've seen two, and I made her come on the air both times reluctantly to back me up.
@@ -470,7 +470,7 @@ It is. What goes around comes around.
 I guess so.
 
 [00:59:23] Jim Marrs:  
-But yes, and I think that has a lot to do with the perception of aliens. Is that and that's all changed, you know? In the fifties, they were bug-eyed monsters, and then the seventies, they were ET. You know, in Close Encounters, and now we're kind of back to let's attack the world again.
+But yes, and I think that has a lot to do with the perception of aliens. Is that and that's all changed, you know? In the '50s, they were bug-eyed monsters, and then the '70s, they were ET. You know, in Close Encounters, and now we're kind of back to let's attack the world again.
 
 [00:59:43] Art Bell:  
 What do you think we really know about the pyramids? If you had to guess, I'm going in October to Egypt and to Giza, and I hope to get out of there alive for a number of reasons. But I want to visit the pyramids. There's something very special about the pyramids.
@@ -686,7 +686,7 @@ No, I am thinking seriously about getting into all that, but my big problem is I
 Well, you can get somebody who's good, and they can put together a good website for you. Believe me, it can be done. All right, underground. Now, I've interviewed a number of people about underground bases and tunnels and all sorts of things. What do you believe exists underground? What investigation have you done in that area?
 
 [01:22:47] Jim Marrs:  
-I don't know. That's intriguing. There is absolutely no question that beginning in the fifties and through the sixties and seventies that the government participated in an extraordinary amount of underground construction. They have things that you know that facilities that some people aren't even aware of. Plus, there are large corporations that have built huge underground facilities. And really, yeah, and it's really interesting. I really think that what happened here was back in the '50s, they their big fear was a nuclear war and nuclear fallout. You know, you probably were you're about my age. You remember in school when you go out and put the newspaper over your head, right?
+I don't know. That's intriguing. There is absolutely no question that beginning in the '50s and through the '60s and seventies that the government participated in an extraordinary amount of underground construction. They have things that you know that facilities that some people aren't even aware of. Plus, there are large corporations that have built huge underground facilities. And really, yeah, and it's really interesting. I really think that what happened here was back in the '50s, they their big fear was a nuclear war and nuclear fallout. You know, you probably were you're about my age. You remember in school when you go out and put the newspaper over your head, right?
 
 [01:23:29] Art Bell:  
 Duck and cover
@@ -1484,7 +1484,7 @@ Right?
 For some reason.
 
 [02:29:37] Jim Marrs:  
-Right. Well, there's plenty to suggest that. I began noticing this in the late seventies, even before I left the newspaper where that I worked for a good number of years. You would see the you would we get the new again. This has to do with control of the media. You have the stories about like at the first this year, I think PrimeStar put up four or five or maybe more communication satellites, and you know they just fired them up there and they're in orbit. And now they got 120 channels, you know, or 200 channels.
+Right. Well, there's plenty to suggest that. I began noticing this in the late '70s, even before I left the newspaper where that I worked for a good number of years. You would see the you would we get the new again. This has to do with control of the media. You have the stories about like at the first this year, I think PrimeStar put up four or five or maybe more communication satellites, and you know they just fired them up there and they're in orbit. And now they got 120 channels, you know, or 200 channels.
 
 [02:30:10] Art Bell:  
 You bet,
@@ -1856,7 +1856,7 @@ Yes, and I think this will continue and increase, and that's going to be kind of
 Well, we've been treated to a sort of a recent rash of news. I mean, a rock from Mars, microbial life. Right? How interesting. Right? Did you see the thing about the guy I had it right here. Water on the moon.
 
 [02:50:48] Jim Marrs:  
-The guy who back in the late eighties theorized that meteor that comets coming in from space disintegrated in the atmosphere, and of course comets are mostly made up of ice.
+The guy who back in the late '80s theorized that meteor that comets coming in from space disintegrated in the atmosphere, and of course comets are mostly made up of ice.
 
 [02:50:59] Art Bell:  
 I hope to be interviewing him. Yes.

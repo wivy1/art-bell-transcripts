@@ -672,7 +672,7 @@ On the passenger side.
 There are many, sir, that have died on that road.
 
 [00:54:55] Caller 6 (Erin):  
-Yes, very. It was. There was a lot of fatal accidents back in the fifties, and earlier on, and later on, also. And as he got up to speed, he started really stepping on. He was frightened now. By this time, he was really frightened. He was going, you know, tipping the car out to, I guess, 70, 75 miles an hour is what he said.
+Yes, very. It was. There was a lot of fatal accidents back in the '50s, and earlier on, and later on, also. And as he got up to speed, he started really stepping on. He was frightened now. By this time, he was really frightened. He was going, you know, tipping the car out to, I guess, 70, 75 miles an hour is what he said.
 
 [00:55:14] Art Bell:  
 That'd be my reaction.
@@ -935,7 +935,7 @@ Yeah, I got a quick one for you.
 All right.
 
 [01:12:03] Caller 9:  
-Back in the fifties, my mom was seeing a gentleman in her school. She was a junior in high school. They were, I guess, they were really in love with each other. This, that, and the other thing. And one night, she was sleeping and she just kind of stirred in bed and she woke up and saw him standing in the room, her bedroom. "What are you doing here?" And he just kind of faded away. No. And the next day, she found out he was killed in a car accident.
+Back in the '50s, my mom was seeing a gentleman in her school. She was a junior in high school. They were, I guess, they were really in love with each other. This, that, and the other thing. And one night, she was sleeping and she just kind of stirred in bed and she woke up and saw him standing in the room, her bedroom. "What are you doing here?" And he just kind of faded away. No. And the next day, she found out he was killed in a car accident.
 
 [01:12:32] Art Bell:  
 So. Oh, there's a lot of stories like that. There's a lot of stories. Thank you very much. Now, you see, I believe we had Brad Steiger on a couple of weeks ago, and actually, we've been kind of doing the warm-up to Halloween for some time now. But there are many, many stories like that. It seems when many die, the energy that is us, the energy that may be our soul, our essence, whatever it is you want to call it, you give your own name to it, has something that it must say to somebody that it has left behind. It must say it, and somehow that energy, either still here on Earth or from elsewhere, finds its way back long enough to assure the person that it loves, or to pass a message that must be passed, information that a loved one must have, and somehow the energy makes it back. Don't ask me. I just do talk shows.
@@ -2447,7 +2447,7 @@ Yeah. Now I've got to tell you my quick, short story. I have a lot of stories. I
 Oh, you did.
 
 [02:32:18] Caller 25:  
-Yes, but that's a long story. But I got a short one. When I was in high school, late fifties, I had an old '49 Ford, and I was driving down one of the Reno streets with my girlfriend, and we were talking, but now we're quiet, and this beautiful classical music came on, and it was very loud. It was too loud, and I looked at her. "Could you turn down the radio?" And she says, "Yeah, that's loud." And she reached over and she said, "You don't have a radio."
+Yes, but that's a long story. But I got a short one. When I was in high school, late '50s, I had an old '49 Ford, and I was driving down one of the Reno streets with my girlfriend, and we were talking, but now we're quiet, and this beautiful classical music came on, and it was very loud. It was too loud, and I looked at her. "Could you turn down the radio?" And she says, "Yeah, that's loud." And she reached over and she said, "You don't have a radio."
 
 [02:32:45] Art Bell:  
 No.

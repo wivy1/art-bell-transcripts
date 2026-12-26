@@ -417,7 +417,7 @@ Second point is that Stargate was not the was only the last six months to two ye
 Well, that's quite all right. You say whatever you want. First of all, how effective is remote viewing? A lot of people don't even know what remote viewing is. A lot of the audience doesn't. They probably didn't see Nightline. What is it and how effective actually is it?
 
 [00:48:41] Edward A. Dames:  
-Let me give you some background. The reason that those of us in Army intelligence in the 80s could not use natural psychics was that natural psychics when they were on target they were really on the best of the best, and there were about five or six of them in the United States. But when they were off target, they were really off, and it was that lack of consistency that that disallowed them from being used on operations in support of operations where deadly force would be used or where life or death situations prevail.
+Let me give you some background. The reason that those of us in Army intelligence in the '80s could not use natural psychics was that natural psychics when they were on target they were really on the best of the best, and there were about five or six of them in the United States. But when they were off target, they were really off, and it was that lack of consistency that that disallowed them from being used on operations in support of operations where deadly force would be used or where life or death situations prevail.
 
 [00:49:16] Art Bell:  
 Sure, but I'm sure you had to crunch numbers, and they demanded numbers. I mean, how else do you prove it? They're right x number percent of the time and wrong some percent.
@@ -531,7 +531,7 @@ Well, I've been involved in a lot of very, very deep dark black projects in my c
 I can imagine that.
 
 [01:00:29] Edward A. Dames:  
-And it was in the late seventies. It was associated with the occult. That gave it a bad name. No matter how good we perform, there were others that senior officers, not just army, senior civilian officials, who were scared to death by this. They did not want to hear that it was true. When the head of the Presidential Foreign Intelligence Board, the Pythiad was briefed. He went sheet white and said, "Man should not know these things until he dies." So you can imagine what we were up against.
+And it was in the late '70s. It was associated with the occult. That gave it a bad name. No matter how good we perform, there were others that senior officers, not just army, senior civilian officials, who were scared to death by this. They did not want to hear that it was true. When the head of the Presidential Foreign Intelligence Board, the Pythiad was briefed. He went sheet white and said, "Man should not know these things until he dies." So you can imagine what we were up against.
 
 [01:01:02] Art Bell:  
 I really can. Major, stand by. You've got about a four-, five-minute break. Stay right there. We'll be back to you. My guest is Major Ed Dames, U.S. Army retired. Put together the team. One of the teams actually was the leader of that program that you saw on Nightline. A lot of inaccuracies there, and we will probe further in a moment.
@@ -856,7 +856,7 @@ That's correct.
 All right, let's begin by defining Stargate. What is Stargate? Besides a very intriguing name that reminds me of the movie I saw by the same name.
 
 [01:29:44] Dr. Rod Lewis:  
-Well, I find that very odd that that they did name it Stargate because this was something, of course that that the movie didn't come out until two years ago or a year and a half ago, and this was a project that was started back in the seventies. This remote viewing project, but essentially Stargate was the military, the DoD Department of Defense's version of what Mr. Dames has taken and is doing privately now, which is using psychics, natural psychics, and then training them to perform remote viewing. And originally, all the applications were of a military nature. However, while they were performing the remote viewing exercises, they claimed that they were being blocked by external agents. I'm not sure exactly what that means, but they alluded to something to do with UFOs.
+Well, I find that very odd that that they did name it Stargate because this was something, of course that that the movie didn't come out until two years ago or a year and a half ago, and this was a project that was started back in the '70s. This remote viewing project, but essentially Stargate was the military, the DoD Department of Defense's version of what Mr. Dames has taken and is doing privately now, which is using psychics, natural psychics, and then training them to perform remote viewing. And originally, all the applications were of a military nature. However, while they were performing the remote viewing exercises, they claimed that they were being blocked by external agents. I'm not sure exactly what that means, but they alluded to something to do with UFOs.
 
 [01:30:37] Art Bell:  
 Oh, that was not mentioned by the major.
@@ -1552,7 +1552,7 @@ Well, the thing is, there's plenty of data. I mean, there there's no dearth of h
 I'm not so sure. I'm not threatened by it. I said that to the major. He said himself, "It's going to be a very different kind of world." Now I don't know whether it's going to be good. He said that you can train somebody or a group to be 80 or 90% accurate. Now that means they can look at somebody or into somebody's mind or through their eyes or however it is done with remote viewing. And if it's real, it is going to change the world. And I don't know whether it's going to be for the better or not.
 
 [02:20:34] Dr. Rod Lewis:  
-Well, go back and look at a movie. Again, this was back in the fifties. It was called Forbidden Planet.
+Well, go back and look at a movie. Again, this was back in the '50s. It was called Forbidden Planet.
 
 [02:20:39] Art Bell:  
 I saw it.
@@ -1894,7 +1894,7 @@ Certainly, kids today have a very nihilistic view of the world. It's almost it's
 I agree, Doctor. Here's a good example. I've used this on the air, and it's so true. There was a time in America, earlier, even in my life, when there was a sort of honor among thieves. In other words, a guy would go into a convenience store or a liquor store, and he'd hold up a gun, say, "Give me your cash." The guy would give him the cash, and the guy would leave. These days, in 1995, he goes in with a gun, says, "Give me your cash." The guy gives him the cash. The guy with gun shoots the guy behind the counter, just for the hell of it.
 
 [02:38:35] Dr. Rod Lewis:  
-Exactly, exactly. And you know, another thing too is sometimes sit down. I think what's very telling about our society or the state of mind we're in is watch kids' cartoons. Now, I remember, I don't know how old you are, but I grew up in the 50s, and I can remember things like Howdy Doody and, uh-
+Exactly, exactly. And you know, another thing too is sometimes sit down. I think what's very telling about our society or the state of mind we're in is watch kids' cartoons. Now, I remember, I don't know how old you are, but I grew up in the '50s, and I can remember things like Howdy Doody and, uh-
 
 [02:38:50] Art Bell:  
 Oh, me too. I'm fifty.

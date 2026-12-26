@@ -2195,7 +2195,7 @@ Yes, I've got one question as to what is the zip code again? Or Holton, or is it
 No, Houlton. H-O-U-L-T-O-N, and the zip code is 0470-0958.
 
 [03:25:37] Caller 28:  
-Okay, now I have no familiarity or love or hate for Bob Lazar, but in some of the comments that I've heard tonight, I look at a situation that I have been in, and I see some question marks that pop up very regularly. I used to work in government security on the East Coast in the early fifties. I transferred out to the West Coast on my own, went to work for a major multinational corporation, and ended up with clearance and ability to get into the San Francisco Mint, the AEC offices in Berkeley, yep, and the Livermore Radiation Labs.
+Okay, now I have no familiarity or love or hate for Bob Lazar, but in some of the comments that I've heard tonight, I look at a situation that I have been in, and I see some question marks that pop up very regularly. I used to work in government security on the East Coast in the early '50s. I transferred out to the West Coast on my own, went to work for a major multinational corporation, and ended up with clearance and ability to get into the San Francisco Mint, the AEC offices in Berkeley, yep, and the Livermore Radiation Labs.
 
 [03:26:30] Art Bell:  
 Oh yeah. Okay, not a lot of time, sir.

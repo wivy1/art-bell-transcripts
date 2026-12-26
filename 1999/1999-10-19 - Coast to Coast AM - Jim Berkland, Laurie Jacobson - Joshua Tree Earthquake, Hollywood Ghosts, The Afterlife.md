@@ -1185,7 +1185,7 @@ Yes, that is just wild. Well, the first time I “saw” a ghost, and I have quo
 What did you see exactly?
 
 [01:37:54] Laurie Jacobson:  
-I was at the famous Grauman's Chinese Theatre. Early one morning, with about five other historians, we were getting a tour of the theater, and I was allowed to go backstage behind the movie screen. There was at one time a very large backstage area, and live actors would entertain before the films in the twenties. So I went back there. It was all storage now, nothing exciting. I climbed down off the stage. I joined my friends in the middle of the auditorium, and without speaking, all of us were compelled to turn back toward the stage. And something standing on the stage, a person standing on the stage, had grasped the floor-to-ceiling velvet drape. We could see the impressions that 10 fingers were making in the velvet. We could see that that edge of the curtain, and only that edge, had been lifted up off the floor, and was being shaken very angrily.
+I was at the famous Grauman's Chinese Theatre. Early one morning, with about five other historians, we were getting a tour of the theater, and I was allowed to go backstage behind the movie screen. There was at one time a very large backstage area, and live actors would entertain before the films in the '20s. So I went back there. It was all storage now, nothing exciting. I climbed down off the stage. I joined my friends in the middle of the auditorium, and without speaking, all of us were compelled to turn back toward the stage. And something standing on the stage, a person standing on the stage, had grasped the floor-to-ceiling velvet drape. We could see the impressions that 10 fingers were making in the velvet. We could see that that edge of the curtain, and only that edge, had been lifted up off the floor, and was being shaken very angrily.
 
 [01:39:01] Art Bell:  
 Angrily.
@@ -1371,7 +1371,7 @@ Yeah, and then later on, she gave him more, and then she laid down next to him a
 Well, that part I really buy because people who die violently tend to produce some sort of ghostly appearance. People who die with a great love, an unrequited great love, tend to remain. People who die with something very much undone, unfinished, tend to somehow hang around. All of this seems to the way you die does seem to affect whether you transition easily or in a very very troubled way. And you mentioned the drugs, and that might be a very troubled way, or maybe conversely, it made it a very easy way. I don't know. What do you say?
 
 [01:56:46] Laurie Jacobson:  
-He believed he had experimented with LSD. He believed it was a very spiritual drug. He didn't take it casually the way we think of in the 60s. It was, you know, a highly treasured experience for him.
+He believed he had experimented with LSD. He believed it was a very spiritual drug. He didn't take it casually the way we think of in the '60s. It was, you know, a highly treasured experience for him.
 
 [01:57:05] Art Bell:  
 Yes.
@@ -1806,7 +1806,7 @@ And so odd now they're auctioning off all her personal items.
 So I've heard, yes.
 
 [02:32:22] Laurie Jacobson:  
-Yeah, Marilyn. You know, Marilyn was a true child of Hollywood, and she loved to stay at the Hollywood Roosevelt Hotel. And she stayed there so often. She had a beautiful full-length antique mirror installed in her favorite suite. When she died, they took the mirror out. They stored it downstairs. It stayed there for 25 years. Its history was forgotten. The hotel underwent a major renovation in the mid 80s. They found the mirror. They thought it was pretty. They installed it in the lower lobby. And on the night of the grand reopening, a cocktail waitress was walking by the mirror and she decided to polish it. She's cleaning it. She sees a blonde woman in the mirror. She turns around. There's no one there. She turns back to the mirror. The image is still there. And when she looks closely at it, it's Marilyn Monroe, looking in the mirror, primping with her makeup, fixing her hair, as she must have done hundreds of times before. She got a very warm, happy feeling from the image that she saw. Now, is that a ghost, or is that, as your previous caller said, trapped energy,
+Yeah, Marilyn. You know, Marilyn was a true child of Hollywood, and she loved to stay at the Hollywood Roosevelt Hotel. And she stayed there so often. She had a beautiful full-length antique mirror installed in her favorite suite. When she died, they took the mirror out. They stored it downstairs. It stayed there for 25 years. Its history was forgotten. The hotel underwent a major renovation in the mid '80s. They found the mirror. They thought it was pretty. They installed it in the lower lobby. And on the night of the grand reopening, a cocktail waitress was walking by the mirror and she decided to polish it. She's cleaning it. She sees a blonde woman in the mirror. She turns around. There's no one there. She turns back to the mirror. The image is still there. And when she looks closely at it, it's Marilyn Monroe, looking in the mirror, primping with her makeup, fixing her hair, as she must have done hundreds of times before. She got a very warm, happy feeling from the image that she saw. Now, is that a ghost, or is that, as your previous caller said, trapped energy,
 
 [02:33:49] Art Bell:  
 Or an echo?

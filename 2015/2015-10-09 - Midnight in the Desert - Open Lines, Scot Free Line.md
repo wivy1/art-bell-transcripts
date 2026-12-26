@@ -851,7 +851,7 @@ Oh, I'm doing great. Hey, I just want to say you do such a great job with all th
 Well, thank you. Fridays, I just lay back and have fun.
 
 [00:56:26] Caller 11:  
-Oh, sounds like a great job. Hey, you know, years ago, my dad got stuck out at my Ash Meadows. You know, he was getting a load of hay back in the seventies. You know.
+Oh, sounds like a great job. Hey, you know, years ago, my dad got stuck out at my Ash Meadows. You know, he was getting a load of hay back in the '70s. You know.
 
 [00:56:38] Art Bell:  
 Yes.

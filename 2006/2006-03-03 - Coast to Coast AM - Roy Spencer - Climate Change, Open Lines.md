@@ -889,13 +889,13 @@ But I have to take issue with Dr. Spencer.
 Okay,
 
 [01:19:26] Caller 1:  
-I was, I am a meteorologist. I'm an under, was an undergraduate student at Oregon State University back in the 70s, and everything I learned back then about radiation physics contradicts what these people are saying today. And nobody can answer my questions whenever I ask them. And well,
+I was, I am a meteorologist. I'm an under, was an undergraduate student at Oregon State University back in the '70s, and everything I learned back then about radiation physics contradicts what these people are saying today. And nobody can answer my questions whenever I ask them. And well,
 
 [01:19:47] Art Bell:  
 Instead of asking questions, why don't you try and define what you say is contradictory, or you feel they're wrong about, and you know about?
 
 [01:19:57] Caller 1:  
-Well, first of all, I'm not going to argue that climate change doesn't occur; it does. The issue I have with Spencer is he's blaming carbon dioxide, and what I learned back in the 70s is that the quantum physics derived from the great physics people back then, which still exist and are the greatest today. Come from Albert Einstein, Max Planck, all the people that derive the radiation of physics we use in atmospheric science.
+Well, first of all, I'm not going to argue that climate change doesn't occur; it does. The issue I have with Spencer is he's blaming carbon dioxide, and what I learned back in the '70s is that the quantum physics derived from the great physics people back then, which still exist and are the greatest today. Come from Albert Einstein, Max Planck, all the people that derive the radiation of physics we use in atmospheric science.
 
 [01:20:22] Art Bell:  
 Well, but quantum physics, sir, is just-it's sort of an imaginary, almost science. We're not even really there yet.
@@ -1893,7 +1893,7 @@ Am I on the air?
 Well, that's the best guess, young man.
 
 [02:12:39] Caller 20:  
-Oh, you have no idea what a fantastic honor this is. I've been listening to you since the early nineties and calling from Ottawa,
+Oh, you have no idea what a fantastic honor this is. I've been listening to you since the early '90s and calling from Ottawa,
 
 [02:12:47] Art Bell:  
 Ottawa, yeah,

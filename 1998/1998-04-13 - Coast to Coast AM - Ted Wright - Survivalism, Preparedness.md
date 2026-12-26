@@ -3848,7 +3848,7 @@ After the program on the wildcard line or your other line?
 Yes. Well, on the wildcard line.
 
 [03:17:08] Caller 41:  
-Okay, because chupacabras have existed for years and years and years, and they were proved, as a matter of fact, to be doing all the cattle mutilations around the country. UCLA and University Irvine did a study, and as a matter of fact, they had Kodak develop some special film for them at $8,000 a roll. Clear back in the early seventies, in order to take pictures of them.
+Okay, because chupacabras have existed for years and years and years, and they were proved, as a matter of fact, to be doing all the cattle mutilations around the country. UCLA and University Irvine did a study, and as a matter of fact, they had Kodak develop some special film for them at $8,000 a roll. Clear back in the early '70s, in order to take pictures of them.
 
 [03:17:31] Art Bell:  
 And where, pray tell, are these photographs now?

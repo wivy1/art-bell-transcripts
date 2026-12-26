@@ -500,7 +500,7 @@ He really is at the mercy of the controllers. So I think you'll have the traffic
 Have you really spent that hundreds of millions of?
 
 [00:52:33] Paul Moller:  
-I've spent it over a period, of course, of a long time. So that's in today's dollars. We've actually spent about $75 million. But remember, we started spending back in the sixties.
+I've spent it over a period, of course, of a long time. So that's in today's dollars. We've actually spent about $75 million. But remember, we started spending back in the '60s.
 
 [00:52:44] Art Bell:  
 Still.
@@ -572,7 +572,7 @@ Lots of warnings. Yes, we've got warnings that measure the quality and the quant
 How reliable are the engines themselves in testing?
 
 [00:58:15] Paul Moller:  
-Well, the rotary engine, and this is a hard thing for people to believe. I mean, you used an RX-7, and remember that engine was really developed in the 70s, so it's a it's it was a baby relative to the technologies already out there.
+Well, the rotary engine, and this is a hard thing for people to believe. I mean, you used an RX-7, and remember that engine was really developed in the '70s, so it's a it's it was a baby relative to the technologies already out there.
 
 [00:58:27] Art Bell:  
 Oh yes,
@@ -584,7 +584,7 @@ And yet it's still after they solved the initial seal problems, was a very relia
 Do you think that the seals seal problems that the early Wankel had were the reason? Was that the reason that it didn't take off in commercial development as it should have?
 
 [00:59:09] Paul Moller:  
-Well, it was that, and it was also not very good manage sports car. You may not have noticed that because you maybe weren't paying attention to it, but it did get about 20, 25% less mileage, which was significant to a lot of people, particularly in the 70s when it was introduced. Of course, it was a very bad timing in the middle of the 70s, coming out with an engine that was getting 25% pure, you know, poor mileage, was a really downside because people were standing in line to get gasoline. That's different today. We don't pay as much attention to gasoline, and also the mileage is very much increased. So I think the RX-8 is going to be a real big winner, and I think it's great. It's coming along right at this time to provide credibility for the engine.
+Well, it was that, and it was also not very good manage sports car. You may not have noticed that because you maybe weren't paying attention to it, but it did get about 20, 25% less mileage, which was significant to a lot of people, particularly in the '70s when it was introduced. Of course, it was a very bad timing in the middle of the '70s, coming out with an engine that was getting 25% pure, you know, poor mileage, was a really downside because people were standing in line to get gasoline. That's different today. We don't pay as much attention to gasoline, and also the mileage is very much increased. So I think the RX-8 is going to be a real big winner, and I think it's great. It's coming along right at this time to provide credibility for the engine.
 
 [00:59:55] Art Bell:  
 Good, because I'm sure commercial development of that engine is got to be a good thing for you, one way or the other, right?
@@ -722,7 +722,7 @@ But with us, we can nose right up to that building. We've got a model all laid o
 Well, the reason I wonder why this has not happened yet is in every good science fiction movie you see, it depicts exactly what you're talking about: an organized sky, computers in control, just get into the aircraft, punch her up, and away you go. I mean, that's in movie after movie after movie. It's not like it's nothing man has dreamed of. It's just that man isn't, except for you, working on it very hard.
 
 [01:12:08] Paul Moller:  
-No, it's a tough problem, and actually interesting enough. The government did spend a lot of money on vertical takeoff in the fifties and the sixties. They spent a great deal of capital on the part of NASA and other organizations, and they did lose a few pilots as you always do in any new program like that, which was worrisome to the aircraft companies because their test pilots are the most important people. But most of these vehicles were single engines, single rotors, or single something or other. And when that failed, that was the end of the vehicle and the aircraft. And then when 1970 came along and aerospace became the dominant thing. Then there was no additional effort spent in it. And right now in today's world, it's just something waiting to catch fire, and it's going to happen. We're, you know, we're we know it's going to happen. We know it's very close at hand. It takes the money, and the money is there. It just needs to be directed this direction. And I don't mean directly towards us. I mean towards this technology in general. We'll have we'll see a tremendous change in the way we get around in the next 10 years.
+No, it's a tough problem, and actually interesting enough. The government did spend a lot of money on vertical takeoff in the '50s and the sixties. They spent a great deal of capital on the part of NASA and other organizations, and they did lose a few pilots as you always do in any new program like that, which was worrisome to the aircraft companies because their test pilots are the most important people. But most of these vehicles were single engines, single rotors, or single something or other. And when that failed, that was the end of the vehicle and the aircraft. And then when 1970 came along and aerospace became the dominant thing. Then there was no additional effort spent in it. And right now in today's world, it's just something waiting to catch fire, and it's going to happen. We're, you know, we're we know it's going to happen. We know it's very close at hand. It takes the money, and the money is there. It just needs to be directed this direction. And I don't mean directly towards us. I mean towards this technology in general. We'll have we'll see a tremendous change in the way we get around in the next 10 years.
 
 [01:13:18] Art Bell:  
 Well, that's what I was going to ask. Realistically, if things go well for you and the whole concept, how many years might it be before? What should I ask? The first ones are used in some regular way versus the public having access to them. In other words, I'm trying to get a concept of timelines here. When the first ones, I mean, you'll be testing in the spring, and we'll see it on TV, and then there'll be a period, and then there'll be some models made, and so.

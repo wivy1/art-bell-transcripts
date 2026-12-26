@@ -1365,9 +1365,9 @@ Say the name slowly, Bob.
 [01:41:00] Caller 16 (Bob):  
 Gurdjieff, G-U-R-D-J-I-E-double-F, Georgy Ivanovich Gurdjieff,
 
-and he wrote the book way back in the 40s called All and Everything.
+and he wrote the book way back in the '40s called All and Everything.
 
-And as I said, then subsequently when I was with this couple in London, and I don't remember their name, but I remember going to several groups, and this was back in the fifties.
+And as I said, then subsequently when I was with this couple in London, and I don't remember their name, but I remember going to several groups, and this was back in the '50s.
 
 [01:41:19] John Lear:  
 I vaguely remember that book, but I don't know enough about it to make any comment on it.
@@ -1546,7 +1546,7 @@ Well, I sometimes wonder if you know if they're saying that there's less action 
 Well, could be either there or Holloman.
 
 [01:48:43] Caller 21:  
-I've also got two acquaintances. They don't know each other, but they have told me that they were involved. One worked for the contractor, and the other worked for somebody in the architectural design firm that built all these underground bunkers back in the early 80s out there.
+I've also got two acquaintances. They don't know each other, but they have told me that they were involved. One worked for the contractor, and the other worked for somebody in the architectural design firm that built all these underground bunkers back in the early '80s out there.
 
 And they said that these bunkers were as big as football fields, solid concrete. They're huge, and of course nobody knew what they were being built for.
 

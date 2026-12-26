@@ -942,7 +942,7 @@ Well, I control myself mostly.
 Thank you.
 
 [01:10:35] Caller 15 (Todd):  
-But, but then, what's gonna happen though? Like for the world, it's like everyone's gonna be free at one time. You know, whoever wants to be free is gonna be free. And then, like back in the 60s, there was like the hippies with the radicals and stuff. But this time around, it's gonna be Mother Earth who's gonna do the fighting. You know what I'm saying?
+But, but then, what's gonna happen though? Like for the world, it's like everyone's gonna be free at one time. You know, whoever wants to be free is gonna be free. And then, like back in the '60s, there was like the hippies with the radicals and stuff. But this time around, it's gonna be Mother Earth who's gonna do the fighting. You know what I'm saying?
 
 [01:10:55] Art Bell:  
 I hear you.
@@ -3039,7 +3039,7 @@ Gulf of Alaska. Yeah. Well, I think I know a little bit about what makes you tic
 You do.
 
 [03:03:29] Caller 53 (Brian):  
-Well, when I was a teenager back in the sixties, I used to tinker with electronics, radio. My dad was in the Air Force, so I used to really get into it with ham radio operators. Now, and I used to argue with them about transistors taking over everything, and they all know power tubes will ever be replaced for the high power end. Look what happened.
+Well, when I was a teenager back in the '60s, I used to tinker with electronics, radio. My dad was in the Air Force, so I used to really get into it with ham radio operators. Now, and I used to argue with them about transistors taking over everything, and they all know power tubes will ever be replaced for the high power end. Look what happened.
 
 [03:03:50] Art Bell:  
 Well, I've resisted myself. I still have tubes.

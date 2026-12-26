@@ -164,7 +164,7 @@ Yeah I can hear that right at the end. Yeah. Yep yep yep it's there. And that's 
 David, it's almost like something coming from beyond the grave, right?
 
 [00:16:50] David John Oates:  
-And I think that's why it's got the satanic label many many years ago. I mean, this first came to the forefront back well actually really really right back in the late sixties with the Beatles, but the fundamentalists picked up the bandwagon in the mid seventies and early eighties.
+And I think that's why it's got the satanic label many many years ago. I mean, this first came to the forefront back well actually really really right back in the late '60s with the Beatles, but the fundamentalists picked up the bandwagon in the mid '70s and early '80s.
 
 [00:17:07] Art Bell:  
 Yeah, but everybody out there needs to understand that was backwards masking. It was done intentionally and has nothing to do with what we're talking about now, reverse speech.

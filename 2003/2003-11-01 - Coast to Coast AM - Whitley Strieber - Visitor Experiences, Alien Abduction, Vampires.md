@@ -581,7 +581,7 @@ Anyway, you remember Betty Andreasson Luca?
 Ah, yes, I do. Of course, yes.
 
 [00:47:01] Whitley Strieber:  
-She had a series of close encounters back in the seventies, and she was studied for many years by a fine UFO investigator, Raymond Fowler.
+She had a series of close encounters back in the '70s, and she was studied for many years by a fine UFO investigator, Raymond Fowler.
 
 [00:47:12] Art Bell:  
 Uh huh. Oh yes, I know Raymond.

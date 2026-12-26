@@ -464,7 +464,7 @@ Oh, this went on for decades.
 But with regard to the colonel's involvement,
 
 [00:40:57] John B. Alexander:  
-Well, he was in the White House in the fifties when we had lost some of them.
+Well, he was in the White House in the '50s when we had lost some of them.
 
 [00:41:04] Philip J. Corso:  
 Also, our we had a hundred inch camera, which was highly classified at the time. From northeast part of Korea, it could photograph Vladivostok.
@@ -614,7 +614,7 @@ And then the South Americans had one of the best anti-aircraft units at the time
 All right, that's the
 
 [00:50:45] Philip J. Corso:  
-Book is Project Horizon, very important. We were going to put a military colony on the moon in the early 60s.
+Book is Project Horizon, very important. We were going to put a military colony on the moon in the early '60s.
 
 [00:50:53] Art Bell:  
 We were going to put a military. In other words, there were plans. Project Horizon.
@@ -626,7 +626,7 @@ Uh-huh. There's 50 pages are in the book, but the project itself was 310 pages. 
 John, have Dr. Alexander, John, have you looked into this aspect of the Colonel's story that we had a whole plan to put a base on the moon?
 
 [00:51:21] John B. Alexander:  
-Oh, that absolutely exists. I he's given me a copy, and one of the things that's not very well known is that now you referred to the Germans before. Remember that was Operation Paperclip, where at the end of the war we had selected a number of scientists, Werner von Braun and Oberth and others, and brought them in, and they were working for the army, and so the army had developed this plan. And then, when NASA was formed, the plans went over to NASA. So basically, the plans on and they were very detailed on how to get from here to there, and not just travel, but actually to establish bases and fight in space was being thought about in the fifties.
+Oh, that absolutely exists. I he's given me a copy, and one of the things that's not very well known is that now you referred to the Germans before. Remember that was Operation Paperclip, where at the end of the war we had selected a number of scientists, Werner von Braun and Oberth and others, and brought them in, and they were working for the army, and so the army had developed this plan. And then, when NASA was formed, the plans went over to NASA. So basically, the plans on and they were very detailed on how to get from here to there, and not just travel, but actually to establish bases and fight in space was being thought about in the '50s.
 
 [00:52:10] Art Bell:  
 All right, so this was sort of an ongoing. We've got to get there before they do. Kind of plan.
@@ -2803,7 +2803,7 @@ Wait, wait, wait! Stop, stop, slow. Forget titanium. We don't. We didn't have, a
 Well, we well we're getting awful close to it, and that's because some of that is being allowed to trickle down to us.
 
 [03:17:18] Art Bell:  
-Even if we're getting close, you're trying to suggest we had that in the 40s.
+Even if we're getting close, you're trying to suggest we had that in the '40s.
 
 [03:17:24] Caller 20:  
 It's already been done several thousand years ago.

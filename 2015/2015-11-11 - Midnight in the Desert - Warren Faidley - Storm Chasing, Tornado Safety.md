@@ -965,7 +965,7 @@ Can you go in on your infamous phone call?
 Beg pardon?
 
 [01:48:38] Caller 8 (Mario):  
-Can you give some details on that infamous phone call you received in the nineties?
+Can you give some details on that infamous phone call you received in the '90s?
 
 [01:48:45] Art Bell:  
 On what call?

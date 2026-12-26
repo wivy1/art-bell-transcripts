@@ -44,7 +44,7 @@ Yes, they should, but it should be done in accordance with established constitut
 But but if we had a nuclear attack, Harry, isn't the Constitution temporarily out the window?
 
 [00:09:32] Harry Helms:  
-The plans that could be made to accommodate it could be made in accordance with the Constitution, and the problem is that some of these powers could be activated for some very dubious national emergency. For example, you might remember President Nixon imposed wage and price controls in the seventies and declared a national emergency. The problem is that it is the president who decides what is and what is not a national emergency. So the president could, by signing the appropriate executive order, in effect rule like a czar for, say, a period of up to six months before Congress could overrule him.
+The plans that could be made to accommodate it could be made in accordance with the Constitution, and the problem is that some of these powers could be activated for some very dubious national emergency. For example, you might remember President Nixon imposed wage and price controls in the '70s and declared a national emergency. The problem is that it is the president who decides what is and what is not a national emergency. So the president could, by signing the appropriate executive order, in effect rule like a czar for, say, a period of up to six months before Congress could overrule him.
 
 [00:10:17] Art Bell:  
 Do you think that this power? Well, you have no way of knowing, of course, whether it will be used inappropriately. But that's obviously your concern.
@@ -480,7 +480,7 @@ Kilohertz higher low with six nine two five, the second most popular frequency, 
 And what sort of broadcasting are they doing?
 
 [00:30:27] Harry Helms:  
-Well, one station currently active is called Shadow Radio, and its programming consists entirely of old radio dramas, principally the the Shadow program from the thirties and forties.
+Well, one station currently active is called Shadow Radio, and its programming consists entirely of old radio dramas, principally the the Shadow program from the '30s and '40s.
 
 [00:30:41] Art Bell:  
 No kidding.

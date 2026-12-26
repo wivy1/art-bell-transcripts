@@ -169,7 +169,7 @@ No,
 No,
 
 [00:14:31] Lia Marie Danks:  
-And they. So I realized that there was a demand for this kind of information. And the thing that really got me going on it was about this time last year. Actually, I started looking for some of the resources I knew from back in the seventies and the eighties when I was doing a lot of simple living, and I couldn't find them. You know, they just sort of atrophied over the years. And as we got into the nineties, a lot of that back to the land movement just went by the wayside.
+And they. So I realized that there was a demand for this kind of information. And the thing that really got me going on it was about this time last year. Actually, I started looking for some of the resources I knew from back in the '70s and the '80s when I was doing a lot of simple living, and I couldn't find them. You know, they just sort of atrophied over the years. And as we got into the '90s, a lot of that back to the land movement just went by the wayside.
 
 [00:14:57] Art Bell:  
 Well, like what?

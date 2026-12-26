@@ -1642,7 +1642,7 @@ Well, why do we have laws against drugs? Now, why do we have them?
 Are you asking me?
 
 [02:11:10] Caller 24 (BJ):  
-The decision was made incorrectly. I think it began back in the 30s when we decided that we were going to regulate that which hadn't been regulated, nor had the lack of regulation.
+The decision was made incorrectly. I think it began back in the '30s when we decided that we were going to regulate that which hadn't been regulated, nor had the lack of regulation.
 
 [02:11:24] Art Bell:  
 Well, I mean, we did that for a reason, though, right?
@@ -1660,7 +1660,7 @@ I wasn't alive then, were you?
 Well, no, I was born in 1945, but I know that the regulation was begun because there was rampant abuse going on. Rampant abuse. Yeah, you could walk into a drugstore and you could buy cocaine, and it was beginning to get abused terribly, and it was causing lots of societal problems.
 
 [02:11:50] Caller 24 (BJ):  
-Actually, by the 30s, much like our experience in the 80s, the history of drugs in this country, the rampant use occurred at the turn of the century, in what they called the Gay Nineties, and the first decade of this century, by the thirties, drug use had had curtailed to back to the period of you know the 1870s, 1880s.
+Actually, by the '30s, much like our experience in the '80s, the history of drugs in this country, the rampant use occurred at the turn of the century, in what they called the Gay Nineties, and the first decade of this century, by the '30s, drug use had had curtailed to back to the period of you know the 1870s, 1880s.
 
 [02:12:15] Art Bell:  
 Look, wherever you look in the world, not just this country, look at China's experiment, look at other countries that have allowed drug use. Inevitably, in every single case, they've had to turn around and go the other way and become terribly harsh, turn into a virtual police state with terrible penalties in order to get control of it again. Name one place where it's worked. Holland. What works in Holland?

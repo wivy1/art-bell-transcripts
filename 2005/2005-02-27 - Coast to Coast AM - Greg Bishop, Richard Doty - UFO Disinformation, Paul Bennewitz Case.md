@@ -1748,19 +1748,19 @@ And HBO had bought into it based on that and your representations to Linda, and 
 Well, there was another part of this that was occurring within HBO by some other people. You know, another part of that operation was some intelligence people were talking to HBO, and they were doing something different through HBO. So it all- and the final outcome, they dropped it because of this of the footage that we promised her.
 
 [01:43:35] Greg Bishop:  
-And they had done this before to Robert Emenegger in the late seventies when they were doing a documentary.
+And they had done this before to Robert Emenegger in the late '70s when they were doing a documentary.
 
 [01:43:42] Richard Doty:  
-Yes, early seventies.
+Yes, early '70s.
 
 [01:43:44] Greg Bishop:  
-Early seventies. Early seventies. I'm sorry. Not. This was before Richard was in the Air Force.
+Early '70s. Early seventies. I'm sorry. Not. This was before Richard was in the Air Force.
 
 [01:43:48] Art Bell:  
 Yeah.
 
 [01:43:49] Greg Bishop:  
-And strangely enough, to Walt Disney, I think in the fifties.
+And strangely enough, to Walt Disney, I think in the '50s.
 
 [01:43:52] Art Bell:  
 Oh, really?
@@ -2045,7 +2045,7 @@ In the early '80s. Yeah.
 Are there a lot of times when I'll have a guest on and they'll say something, and you'll say, "I know where that came from"?
 
 [02:05:08] Richard Doty:  
-Exactly. I absolutely many, many, many, many times. And I hear awful information from some of your guests that was and probably still is highly highly classified, especially some of these reverse engineering operations that are the antimatter ones that started back in the seventies and eighties that I was involved with trying to protect, and some of these other high tech information operations that I hear on your show that I'm saying, wow, this stuff is still classified, I thought, but these people know about it.
+Exactly. I absolutely many, many, many, many times. And I hear awful information from some of your guests that was and probably still is highly highly classified, especially some of these reverse engineering operations that are the antimatter ones that started back in the '70s and '80s that I was involved with trying to protect, and some of these other high tech information operations that I hear on your show that I'm saying, wow, this stuff is still classified, I thought, but these people know about it.
 
 [02:05:49] Greg Bishop:  
 Do you think that's dangerous?

@@ -385,7 +385,7 @@ Oh, it's a pleasure to talk to you, sir. I've been listening to you for about se
 Yes, sir.
 
 [00:30:11] Caller 6:  
-And he told me a great many things about the aliens. He was stationed down at White Sands Air Force Base down in the forties.
+And he told me a great many things about the aliens. He was stationed down at White Sands Air Force Base down in the '40s.
 
 [00:30:21] Art Bell:  
 Would you turn your radio off, please?
@@ -421,7 +421,7 @@ He was stationed down at White Sands Air Force Base.
 Right.
 
 [00:31:21] Caller 6:  
-In the forties.
+In the '40s.
 
 [00:31:22] Art Bell:  
 Right, and worked with this sort of thing, apparently.
@@ -463,7 +463,7 @@ No, he was stationed at White Sands Air Force Base.
 Okay. Where did this happen?
 
 [00:32:25] Caller 6:  
-He said he was called out to secure an unsecure location, probably around, you know, 1947. That's what I gather, or 1947, because he was in there in the 40s. And he told me that the aliens are real.
+He said he was called out to secure an unsecure location, probably around, you know, 1947. That's what I gather, or 1947, because he was in there in the '40s. And he told me that the aliens are real.
 
 [00:32:46] Art Bell:  
 All right, sir.
@@ -781,7 +781,7 @@ Okay.
 David, you are and have been an astronomer. Obviously, pretty impeccable credentials. For how long?
 
 [00:46:55] David Darling:  
-Well, I qualified in astronomy back in the 70s and did some research. And for the past almost 30 years now, I've been actually writing on astronomy, so combining the two of a freelance writer and working astronomy itself.
+Well, I qualified in astronomy back in the '70s and did some research. And for the past almost 30 years now, I've been actually writing on astronomy, so combining the two of a freelance writer and working astronomy itself.
 
 [00:47:12] Art Bell:  
 When you say working astronomy, you mean behind a telescope, right?
@@ -943,7 +943,7 @@ There were one or two. There were one or two scientists who really kicked up a f
 Kick our butts.
 
 [00:56:30] David Darling:  
-Seems far fetched to me, you know. But and in any case, they're going to know, they're going to find our way here soon enough, you know, whether we broadcast or not. So I don't take that line of argument very seriously, and I don't think it's the reason that we have stopped broadcasting. This, you know, the one you were talking about with Arecibo was Carl Sagan and Frank Drake, and that was back in the seventies. And
+Seems far fetched to me, you know. But and in any case, they're going to know, they're going to find our way here soon enough, you know, whether we broadcast or not. So I don't take that line of argument very seriously, and I don't think it's the reason that we have stopped broadcasting. This, you know, the one you were talking about with Arecibo was Carl Sagan and Frank Drake, and that was back in the '70s. And
 
 [00:56:51] Art Bell:  
 That's right.
@@ -1120,7 +1120,7 @@ Professor. Hold on. We'll be right back. David Darling, an astronomer, a British
 Talk with Art Bell, call the Wild Card Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033, from west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:06:24] Art Bell:  
-Indeed, so David Darling, who is a British astronomer, and does actually think they might be out there. I mean, most astronomers, after all, go. It's the Art Bell show, right? And his merry band of alien followers, but not this astronomer. He tackles this one straight on. We'll be right back. If you have a computer and if you're on our website and you're so inclined, you can send a fast blast to me, which is a question, hopefully one relevant to the guest I have on right now. And Roger in Post Falls, Idaho, has done so with a very good, I think, question because we've discussed this so much on this radio program, Professor. Many people have noted the similarity of the timeline between when the United States began exploding atomic bombs and when U.S. citizens began seeing UFOs on a very regular basis, and and the exact question from Roger is, can you ask, please, how far radiation signals have traveled from the nuclear bomb tests of the forties? In other words, would setting off a nuclear weapon in any way be something that would be particularly detectable from afar?
+Indeed, so David Darling, who is a British astronomer, and does actually think they might be out there. I mean, most astronomers, after all, go. It's the Art Bell show, right? And his merry band of alien followers, but not this astronomer. He tackles this one straight on. We'll be right back. If you have a computer and if you're on our website and you're so inclined, you can send a fast blast to me, which is a question, hopefully one relevant to the guest I have on right now. And Roger in Post Falls, Idaho, has done so with a very good, I think, question because we've discussed this so much on this radio program, Professor. Many people have noted the similarity of the timeline between when the United States began exploding atomic bombs and when U.S. citizens began seeing UFOs on a very regular basis, and and the exact question from Roger is, can you ask, please, how far radiation signals have traveled from the nuclear bomb tests of the '40s? In other words, would setting off a nuclear weapon in any way be something that would be particularly detectable from afar?
 
 [01:08:03] David Darling:  
 That's a good question. I haven't thought of that one before. I guess the thing that would be the main get you wouldn't get any radioactivity, you know, from the explosion spreading outside the atmosphere, even, but what you would get is some gamma radiation, which is the really, really short wavelength,
@@ -1192,7 +1192,7 @@ Exactly. And those sort of changes will be easily detectable over great distance
 You think they could then be in our backyard, which raises the question. I mean, virtually in our backyard. So that raises the question: Why are we searching everywhere but?
 
 [01:11:54] David Darling:  
-Yeah, well, it you know, there's no really good reason for that. It's just that that's the way we started out, and you know, the early SETI search for extraterrestrial intelligence people that started out back in the 60s. They were radio astronomers, you know, and you know, and they were communications engineers, and we. This was the era when we first built giant radio telescopes, so we had the capability for listening for signals at that period. And so we started doing it, and it just became the paradigm, you know. It just became the thing, the way SETI went, you know. It we it this whole field was inhabited by people who were brought up on you know ham radio, and they just like listening for signals from afar, and that's what they did, and it just became centre stage, and we ignored our own backyard. And the other reason, I think, that scientists have tended to look away from our own solar system for evidence of alien presence. Is the very fact of UFOs, you know, and the way you know UFOs have been, you know, elevated in some ways in the popular mind.
+Yeah, well, it you know, there's no really good reason for that. It's just that that's the way we started out, and you know, the early SETI search for extraterrestrial intelligence people that started out back in the '60s. They were radio astronomers, you know, and you know, and they were communications engineers, and we. This was the era when we first built giant radio telescopes, so we had the capability for listening for signals at that period. And so we started doing it, and it just became the paradigm, you know. It just became the thing, the way SETI went, you know. It we it this whole field was inhabited by people who were brought up on you know ham radio, and they just like listening for signals from afar, and that's what they did, and it just became centre stage, and we ignored our own backyard. And the other reason, I think, that scientists have tended to look away from our own solar system for evidence of alien presence. Is the very fact of UFOs, you know, and the way you know UFOs have been, you know, elevated in some ways in the popular mind.
 
 [01:13:01] Art Bell:  
 Well, most astronomers huff and puff. Yeah,

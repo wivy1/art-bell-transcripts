@@ -365,7 +365,7 @@ Well, and you know we've got common sense. They can't say to us the airlines are
 I agree. As a matter of fact, there was an incident today in an aircraft, and the aircraft was an airline passenger. Apparently, a crazy tried to enter a cockpit, and the plane was escorted to its landing place after the pilot gave an alert by two F-16s. So, yeah, they're real serious. But we're just. I think this fear of an economic dive is keeping our government from telling us the full truth. I just I don't appreciate it when we're sort of fed pablum, in my opinion, on 60 Minutes, and we're sort of lulled into a false security. That's the wrong way to approach this.
 
 [00:56:23] Christopher Ruddy:  
-Well, I believe that that the syndrome of lies and deceit that we're getting from the government didn't start recently. It's been a long process happening over decades, and perhaps reached its height in the 90s, where we were deceived and lulled about a lot of things, including our security.
+Well, I believe that that the syndrome of lies and deceit that we're getting from the government didn't start recently. It's been a long process happening over decades, and perhaps reached its height in the '90s, where we were deceived and lulled about a lot of things, including our security.
 
 [00:56:38] Art Bell:  
 But hell, we're at war. I can understand that. I'm still going to function as a human being and a member of society. I'm still going to buy stuff, my needs, and so forth and so on. But we're at war. I understand that we're all, to some degree, at risk. So I don't need to be fed pablum.

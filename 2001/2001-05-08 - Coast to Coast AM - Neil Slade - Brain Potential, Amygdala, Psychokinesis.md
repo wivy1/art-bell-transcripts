@@ -362,7 +362,7 @@ This is a video produced by Lawrence and Lorne Blair. It's not a video. It's act
 Okay.
 
 [00:50:50] Neil Slade:  
-And they spent 10 years back in the eighties sailing on boats from island to island, and they went to all the Indonesian islands, and discovered all kinds of interesting, you know, ways that people live. They went into the deep woods of rainforest of Borneo, where white man had never been before. They went to Java. They went to Bali. All the little islands, and they, you know, their film is about their travels. This particular film, in one segment of this film, they
+And they spent 10 years back in the '80s sailing on boats from island to island, and they went to all the Indonesian islands, and discovered all kinds of interesting, you know, ways that people live. They went into the deep woods of rainforest of Borneo, where white man had never been before. They went to Java. They went to Bali. All the little islands, and they, you know, their film is about their travels. This particular film, in one segment of this film, they
 
 [00:51:31] Art Bell:  
 They went before Mister Burnett and Survivor.

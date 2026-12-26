@@ -1154,7 +1154,7 @@ Well, what I had told him was by a Jesuit priest who was apparently privy to thi
 I believe once previously you sort of expounded on this a little bit, and then I had Father Malachi Martin on, and somebody asked him if your description of the third secret was accurate, and he said, and the father had seen the third secret. He was adviser to two popes. He'd actually seen it himself. He said, what you said sounded correct. That's why I'm bringing this up.
 
 [01:47:34] Stan Deyo:  
-Well, part of it was when the pope it opened. It was in the late 50s, as I recall. That the priest said to me when he opened it, he fell to the floor in a dead faint after he read what the third secret said.
+Well, part of it was when the pope it opened. It was in the late '50s, as I recall. That the priest said to me when he opened it, he fell to the floor in a dead faint after he read what the third secret said.
 
 [01:47:51] Art Bell:  
 Right.

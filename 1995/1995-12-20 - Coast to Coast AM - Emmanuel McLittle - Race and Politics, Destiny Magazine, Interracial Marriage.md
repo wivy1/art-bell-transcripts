@@ -1255,7 +1255,7 @@ No.
 Doggone! I'm having a hard. I guess I'm just not getting it.
 
 [01:35:13] Emmanuel McLittle:  
-We have been living in the time of wise men, wise men would have told us in the early 60s that to mix white and black children together does not necessarily ensure proper education. That proper education can occur in an all-black classroom, in an all-white classroom,
+We have been living in the time of wise men, wise men would have told us in the early '60s that to mix white and black children together does not necessarily ensure proper education. That proper education can occur in an all-black classroom, in an all-white classroom,
 
 [01:35:35] Art Bell:  
 Right.

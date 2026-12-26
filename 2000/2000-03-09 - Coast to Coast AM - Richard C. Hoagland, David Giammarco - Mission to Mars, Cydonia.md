@@ -119,7 +119,7 @@ But they kept saying they were hearing a lot of wild stories and a lot of wild r
 Which was a major bomb.
 
 [00:07:38] David Giammarco:  
-Exactly, and was one of the you know worst films you know of the early nineties. There, and yet
+Exactly, and was one of the you know worst films you know of the early '90s. There, and yet
 
 [00:07:44] Richard C. Hoagland:  
 He's Bruce Willis, sorry,
@@ -179,7 +179,7 @@ Oh yes,
 Disney did a series of films with Wernher von Braun and the early von Braun, Peenemünde, Paperclip NASA scientists or Nazi scientists that were brought over, in excruciating detail on missions to Mars, how to go to the moon, the creation of the huge rockets. There has been a very strong, overwhelming connection between the foundations of NASA and Walt Disney and the Disney Corporation for literally almost 50 years, which makes this even more unbelievable.
 
 [00:10:12] David Giammarco:  
-Even in the early sixties, you know, further to what Richard's talking about, Walt Disney was shut down by J. Edgar Hoover because J. Edgar Hoover didn't approve of a film, a comedy in the early sixties that he felt the FBI agents portrayed in the film were bungling or bumbling, I should say, and asked for them to change the agents from FBI to just generic government agents.
+Even in the early '60s, you know, further to what Richard's talking about, Walt Disney was shut down by J. Edgar Hoover because J. Edgar Hoover didn't approve of a film, a comedy in the early '60s that he felt the FBI agents portrayed in the film were bungling or bumbling, I should say, and asked for them to change the agents from FBI to just generic government agents.
 
 [00:10:36] Art Bell:  
 Did they?

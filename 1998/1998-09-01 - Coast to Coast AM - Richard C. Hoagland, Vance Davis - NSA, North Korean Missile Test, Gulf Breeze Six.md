@@ -725,7 +725,7 @@ I know. I have exactly the same problem when somebody tells me something. I just
 Yep, and it's a policy that has gone on since Johnson. Do not inform the president of what's really going on within the internal government processes.
 
 [00:40:41] Art Bell:  
-All right, look, Vance. In the interest of time, then I am going to say, all right, we've got your story, your period in the NSA. Now I want to get to this missile firing by North Korea. And the first thing I want to ask you is, the information that you relayed to Richard, and you're his NSA source, was this information you gathered back in the '80s or early 90s while you were in the NSA, or is it current information?
+All right, look, Vance. In the interest of time, then I am going to say, all right, we've got your story, your period in the NSA. Now I want to get to this missile firing by North Korea. And the first thing I want to ask you is, the information that you relayed to Richard, and you're his NSA source, was this information you gathered back in the '80s or early '90s while you were in the NSA, or is it current information?
 
 [00:41:16] Vance Davis:  
 It is current.

@@ -83,7 +83,7 @@ They show the lights. They seem to see the lights going out slowly and some move
 Sure.
 
 [00:04:42] Lynn Schroeder:  
-Sure. Well, what's sort of extraordinary about this, and this they wrote this up for years and years in the 30s. This is exactly paralleled with the near death experiences reports now, and there're 18 million or so of those or something. And but in the 30s nobody was talking about near death experiences. They weren't that many. There's probably a few, but they didn't have the instruments to see people alive, so they hadn't. So it's very interesting. It's kind of out of left field confirmation of what a lot of the near death experiences are now saying.
+Sure. Well, what's sort of extraordinary about this, and this they wrote this up for years and years in the '30s. This is exactly paralleled with the near death experiences reports now, and there're 18 million or so of those or something. And but in the '30s nobody was talking about near death experiences. They weren't that many. There's probably a few, but they didn't have the instruments to see people alive, so they hadn't. So it's very interesting. It's kind of out of left field confirmation of what a lot of the near death experiences are now saying.
 
 [00:05:13] Art Bell:  
 All right. There are so many areas for us to touch on. I want to ask you a little bit about. I cover a lot about UFOs, and boy, do we have a flap going on down in Phoenix. I'm sure you've seen all about it. And so, our astronaut reports of UFOs seem very restricted, shielded, protected, put under wraps. What do we know about what cosmonauts have seen?

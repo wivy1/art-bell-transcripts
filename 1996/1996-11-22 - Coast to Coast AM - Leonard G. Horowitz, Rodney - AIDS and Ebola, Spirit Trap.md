@@ -667,7 +667,7 @@ Yes, and you know, praise the Lord. This past week, if your listeners simply go 
 How does it get in there?
 
 [00:49:21] Leonard G. Horowitz:  
-Because the manufacturer, the vaccine is manufactured as it was in the 50s in monkey kidney tissues that are fully contaminated with simian virus forty, simian cytomegaloviruses, herpes viruses, Epstein-Barr viruses, all in the monkeys.
+Because the manufacturer, the vaccine is manufactured as it was in the '50s in monkey kidney tissues that are fully contaminated with simian virus forty, simian cytomegaloviruses, herpes viruses, Epstein-Barr viruses, all in the monkeys.
 
 [00:49:37] Art Bell:  
 Good Lord, and and we're injecting this into our children.
@@ -747,7 +747,7 @@ Now they set up the. They initially set up one of the first major departments fo
 Sure.
 
 [00:58:12] Leonard G. Horowitz:  
-Sure. In other words, your listeners probably can't remember this, but in the 20s and early 30s, in some states in the South, you couldn't intermarry. It was against the law. You'd be arrested. That's
+Sure. In other words, your listeners probably can't remember this, but in the '20s and early '30s, in some states in the South, you couldn't intermarry. It was against the law. You'd be arrested. That's
 
 [00:58:21] Art Bell:  
 Right.
@@ -771,7 +771,7 @@ Well, no. Here's where I'm going with this. You see, what I'm saying is that the
 Yes,
 
 [01:01:20] Leonard G. Horowitz:  
-They have literally determined every gene sequence in a human being. They've mapped it all out. They know every amino acid sequence, every DNA sequence, that and every disease predisposition in every race of people. This is what started in the twenties, advanced in Hitler's regime, continued by Rockefeller funding and other funding at Cold Springs Harbor under the eugenics program and the Human Genome Project just completed. Now, what you're reading in your newspapers every day is gene for Parkinson's disease discovered.
+They have literally determined every gene sequence in a human being. They've mapped it all out. They know every amino acid sequence, every DNA sequence, that and every disease predisposition in every race of people. This is what started in the '20s, advanced in Hitler's regime, continued by Rockefeller funding and other funding at Cold Springs Harbor under the eugenics program and the Human Genome Project just completed. Now, what you're reading in your newspapers every day is gene for Parkinson's disease discovered.
 
 [01:01:56] Art Bell:  
 Absolutely.
@@ -813,7 +813,7 @@ That is the alarm that I sound in emerging viruses, AIDS, and Ebola, and I lay o
 How much possibility is there that one of these things that either develops, emerges, or is let loose-any of the above-will get us? And when I say get us, I mean go racing around and kill millions, even billions of people.
 
 [01:04:47] Leonard G. Horowitz:  
-Art, it is getting us. We are dying. As I go around the country and do my seminars, I ask for raise of hands of how many people know people who have died of leukemia, specific types of leukemia that weren't even present-you know, that didn't even exist until the 1970s, 80s. I show you graphs of how the specific cancers and what cancers have been going off the roof: prostate cancer, breast cancer.
+Art, it is getting us. We are dying. As I go around the country and do my seminars, I ask for raise of hands of how many people know people who have died of leukemia, specific types of leukemia that weren't even present-you know, that didn't even exist until the 1970s, '80s. I show you graphs of how the specific cancers and what cancers have been going off the roof: prostate cancer, breast cancer.
 
 [01:05:15] Art Bell:  
 Yes, may I ask you about that? I heard a statistic that still blows my mind to this day. It was released-I don't know-as much as a year ago. In a recent study, they said that men, that cancer for men not related to smoking, very important line, since World War II has increased by 300%.
@@ -1146,7 +1146,7 @@ Well, I think the listener is definitely on the right track. I think that the si
 Yes,
 
 [01:29:57] Leonard G. Horowitz:  
-And he talks about he published last year finding this was published in the Journal of Virology finding simian African green monkey gene sequences in a patient suffering from encephalopathy in a child suffering from encephalopathy and we also look back at the polio vaccines and compare what used to be called polio in many cases now is called meningitis and when I do my seminars it's extraordinary how many people have had meningitis people knew others of people that have had meningitis and this was relatively new only since they're like the 60s after the polio vaccines were administered so again I think your caller I think the caller is extremely on the right track. I mean, it's a horrifying reality. As I said, my mother died of this. My, I have a sister-in-law who was a beautiful, and still is a beautiful woman, but she developed chronic rheumatoid arthritis following a hepatitis B inoculation just some four years ago. And this was, she can barely hold her baby right now.
+And he talks about he published last year finding this was published in the Journal of Virology finding simian African green monkey gene sequences in a patient suffering from encephalopathy in a child suffering from encephalopathy and we also look back at the polio vaccines and compare what used to be called polio in many cases now is called meningitis and when I do my seminars it's extraordinary how many people have had meningitis people knew others of people that have had meningitis and this was relatively new only since they're like the '60s after the polio vaccines were administered so again I think your caller I think the caller is extremely on the right track. I mean, it's a horrifying reality. As I said, my mother died of this. My, I have a sister-in-law who was a beautiful, and still is a beautiful woman, but she developed chronic rheumatoid arthritis following a hepatitis B inoculation just some four years ago. And this was, she can barely hold her baby right now.
 
 [01:31:05] Art Bell:  
 Let me quickly ask you: You've written the book about emerging diseases. What do you expect in the next several years to be emerging? What should we look forward to? What's coming?
@@ -1316,7 +1316,7 @@ Sounds like a part of a chronic fatigue picture, which is associated with Epstei
 Right. I know I did some research on that as far as that goes. Do they have any information on whether Epstein Barr virus is present, the actual virus present before someone is diagnosed with the lymphoma?
 
 [01:42:27] Leonard G. Horowitz:  
-Yes, that is. That's what their theory was as early as the late 50s already, and I think that that has been the association that's written up in all all the medical textbooks.
+Yes, that is. That's what their theory was as early as the late '50s already, and I think that that has been the association that's written up in all all the medical textbooks.
 
 [01:42:40] Caller 7:  
 Okay.

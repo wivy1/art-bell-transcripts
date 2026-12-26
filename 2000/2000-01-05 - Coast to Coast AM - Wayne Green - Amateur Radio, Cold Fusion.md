@@ -2795,7 +2795,7 @@ Ham related magazines.
 Yes, of course.
 
 [02:46:54] Caller 19 (Ken):  
-And Wayne Green, who I wish I could have gotten in a few minutes earlier. Back in the olden days in the seventies, I read his magazine, and Wayne's articles were always a little I don't know left field. And we still see
+And Wayne Green, who I wish I could have gotten in a few minutes earlier. Back in the olden days in the '70s, I read his magazine, and Wayne's articles were always a little I don't know left field. And we still see
 
 [02:47:09] Art Bell:  
 That they still are. He hasn't changed.

@@ -46,7 +46,7 @@ Okay, a hundred to one,
 Fighting for time.
 
 [00:10:38] Michio Kaku:  
-That's right. And stage two took place in the 80s when we had the PC. We had one person, one computer, and then Microsoft and Intel dominate stage two. But we're now entering stage three, and Microsoft is fighting for its life. In fact, and in stage three, we're going to have one human, one million computer chips distributed throughout the environment. By 2020, computer chips will cost one penny. That's the cost of bubble gum wrappers. That's the cost of scrap paper. A penny for each computer chip, which means we'll have them in our clothes, our glasses. We'll have them in the walls. We'll have wall screens. Next time you want to download a movie, you'll simply talk to your glasses and download Casablanca in your glasses.
+That's right. And stage two took place in the '80s when we had the PC. We had one person, one computer, and then Microsoft and Intel dominate stage two. But we're now entering stage three, and Microsoft is fighting for its life. In fact, and in stage three, we're going to have one human, one million computer chips distributed throughout the environment. By 2020, computer chips will cost one penny. That's the cost of bubble gum wrappers. That's the cost of scrap paper. A penny for each computer chip, which means we'll have them in our clothes, our glasses. We'll have them in the walls. We'll have wall screens. Next time you want to download a movie, you'll simply talk to your glasses and download Casablanca in your glasses.
 
 [00:11:25] Art Bell:  
 It. They actually have prototypes now, don't they?
@@ -562,7 +562,7 @@ Tragic, and their skin looks very leathery, and they die of a heart attack by th
 Which means we might be able to do the opposite. Doctor, hold on. We'll be right back, and we'll talk about that when we do get back. Doctor Michio Kaku is here. And if you're listening carefully, you should feel it too. It's in the wind.
 
 [00:43:03] Art Bell:  
-That's what we dreamed about in the fifties and sixties, right? Today we've got parents without partners, and I wonder how long it's going to be until we have sex without partners. In other words, the complete experience would be available to you in cyberspace, and I mean the complete experience.
+That's what we dreamed about in the '50s and '60s, right? Today we've got parents without partners, and I wonder how long it's going to be until we have sex without partners. In other words, the complete experience would be available to you in cyberspace, and I mean the complete experience.
 
 [00:43:32] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.

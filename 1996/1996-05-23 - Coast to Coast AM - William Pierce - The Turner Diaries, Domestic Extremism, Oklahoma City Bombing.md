@@ -68,7 +68,7 @@ All of this these these three episodes have have happened almost simultaneously.
 Was your book prophetic or educational?
 
 [00:11:20] William Pierce:  
-Well, it's turning out, I think, to be prophetic, and I think that is what has been responsible to a large extent for the interest shown by the public in it. A lot of people are very concerned by the breakdown of American society, and they've heard that hey, you know, this guy back in the 1970s he predicted this was going to happen, so they want to run out and get the book and read for themselves. They want to understand, just as I wanted to understand back in the seventies.
+Well, it's turning out, I think, to be prophetic, and I think that is what has been responsible to a large extent for the interest shown by the public in it. A lot of people are very concerned by the breakdown of American society, and they've heard that hey, you know, this guy back in the 1970s he predicted this was going to happen, so they want to run out and get the book and read for themselves. They want to understand, just as I wanted to understand back in the '70s.
 
 [00:11:53] Art Bell:  
 What is it that you think you understood? Backing up again for a second about the civil rights movement, what was it all about?

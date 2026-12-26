@@ -743,7 +743,7 @@ Well, it gets weirder. In 1955, with 1955, I think it was. Yeah, 3 years later, 
 Right,
 
 [01:14:11] Jeremy Meador:  
-And land on a runway like a normal airplane could. Well, once project once the X fifteen spy plane, they stopped doing that. They started using these bases to monitor UFOs and UFO tracking activity, supposedly, because I guess from workers that worked there in the seventies, they were saying that the government, what they saw in the military, was if a UFO had crashed here in the past, maybe they would come back in the future. Was their way of thinking at the time?
+And land on a runway like a normal airplane could. Well, once project once the X fifteen spy plane, they stopped doing that. They started using these bases to monitor UFOs and UFO tracking activity, supposedly, because I guess from workers that worked there in the '70s, they were saying that the government, what they saw in the military, was if a UFO had crashed here in the past, maybe they would come back in the future. Was their way of thinking at the time?
 
 [01:14:40] Art Bell:  
 Isn't that interesting?
@@ -779,7 +779,7 @@ Well, it says two of the emails went through, so you should have two of those ri
 Okay. It'll take a few minutes for Keith to get them up there, but anyway, go ahead. You're going to tell us about Men in Black.
 
 [01:17:33] Jeremy Meador:  
-Yeah, I will. So, anyway, so went up to this base on top of this mountain, and there are a couple of trailers still up there with now with modern day radar dishes on top of them. They're not huge things, but they're still there, and you can hear the hum of electronics coming from the trailers. Like they still use it for something. I don't know what, but these were supposedly the trailers that these men were working in to track UFOs. The same exact one. You could tell the trailers are from the 1950s or 60s, judging by the style of the trailers. So I have some of those pictures of the trailers in the email I sent to you.
+Yeah, I will. So, anyway, so went up to this base on top of this mountain, and there are a couple of trailers still up there with now with modern day radar dishes on top of them. They're not huge things, but they're still there, and you can hear the hum of electronics coming from the trailers. Like they still use it for something. I don't know what, but these were supposedly the trailers that these men were working in to track UFOs. The same exact one. You could tell the trailers are from the 1950s or '60s, judging by the style of the trailers. So I have some of those pictures of the trailers in the email I sent to you.
 
 [01:18:06] Art Bell:  
 Okay.
@@ -2294,7 +2294,7 @@ Oh, that's wonderful. Let me take out my gum. I almost swallowed it there. So ex
 Oh, it'll get better.
 
 [03:14:19] Caller 22:  
-Okay, okay. Here's one for you. It's not a UFO story, but it's an absolutely true story that happened about 22 years ago. Back in the late fifties, early sixties, I was a youngster back east, and I had a great aunt who I spent a lot of time with. We were very close, and then about the mid sixties, when I was about ten, she and my parents had a falling out, and I wasn't allowed to see her anymore.
+Okay, okay. Here's one for you. It's not a UFO story, but it's an absolutely true story that happened about 22 years ago. Back in the late '50s, early '60s, I was a youngster back east, and I had a great aunt who I spent a lot of time with. We were very close, and then about the mid '60s, when I was about ten, she and my parents had a falling out, and I wasn't allowed to see her anymore.
 
 [03:14:50] Art Bell:  
 Right.

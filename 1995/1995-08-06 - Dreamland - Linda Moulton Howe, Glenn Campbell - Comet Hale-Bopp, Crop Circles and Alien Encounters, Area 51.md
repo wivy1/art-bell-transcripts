@@ -826,7 +826,7 @@ Oh, you're talking about the Aurora.
 Yeah. All right, that's a good one. What about it? Is the Aurora real?
 
 [01:07:19] Glenn Campbell:  
-Ah, there's another big UFO story. I don't know if it's real. What we're talking about is a hypersonic aircraft, presumably the fastest the world. Mach, anywhere from Mach 4 to Mach 7. That was supposedly under development by the Air Force to replace the SR-71, which was mysteriously retired earlier in the nineties.
+Ah, there's another big UFO story. I don't know if it's real. What we're talking about is a hypersonic aircraft, presumably the fastest the world. Mach, anywhere from Mach 4 to Mach 7. That was supposedly under development by the Air Force to replace the SR-71, which was mysteriously retired earlier in the '90s.
 
 The question is, does the government have such a plane? And to this day, I do not know. There was certainly a project in the works to build such a plane. Whether it got off the ground, whether it was flown at Groom Lake, I just don't know.
 

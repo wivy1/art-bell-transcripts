@@ -1195,7 +1195,7 @@ Yes. What you've got is that you've got a place down in the Southwest where one,
 No, it really wouldn't.
 
 [02:44:05] Robert Ghost Wolf:  
-And we're dealing with an area in the Southwest also where for the longest time it was unpopulated. I mean, it's really only been since the turn of the century the population has moved out there, and it's really only happened after the 30s.
+And we're dealing with an area in the Southwest also where for the longest time it was unpopulated. I mean, it's really only been since the turn of the century the population has moved out there, and it's really only happened after the '30s.
 
 [02:44:21] Art Bell:  
 That's true.

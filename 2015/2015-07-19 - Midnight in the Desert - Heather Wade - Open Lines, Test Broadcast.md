@@ -64,7 +64,7 @@ Jim.
 Okay, Jim. How long have you been a listener of mine?
 
 [00:21:12] Caller 1 (Jim):  
-Oh, good lord! Since the nineties. I used to listen to you from the garage at night, and I would work like two, three in the morning and do listen to you interview John Lear, and it was delightfully creepy. But it was one of those things where, you know, it's one of those formative memories where it's one of my favorite things I ever did was just kind of Zen and the Art of Motorcycle Maintenance and listening to Art Bell late at night.
+Oh, good lord! Since the '90s. I used to listen to you from the garage at night, and I would work like two, three in the morning and do listen to you interview John Lear, and it was delightfully creepy. But it was one of those things where, you know, it's one of those formative memories where it's one of my favorite things I ever did was just kind of Zen and the Art of Motorcycle Maintenance and listening to Art Bell late at night.
 
 [00:21:37] Art Bell:  
 Do you know what the creepiest thing John Lear ever said was?

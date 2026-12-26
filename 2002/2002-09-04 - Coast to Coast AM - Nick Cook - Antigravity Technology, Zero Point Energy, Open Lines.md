@@ -569,7 +569,7 @@ Well, when I finally decided to sit down and write "Hunt for Zero Point," it was
 Yes.
 
 [01:22:45] Nick Cook:  
-The thing that actually set me going was somebody placed on my desk an article taken from a mid-fifties popular science magazine, quoting numerous individuals from recognisable aerospace companies of the day, saying that they were on the verge then of breaking this gravity taboo, and they were going to, with a little bit of money, a bit of support from the government, within four or five years, they would crack it.
+The thing that actually set me going was somebody placed on my desk an article taken from a mid-'50s popular science magazine, quoting numerous individuals from recognisable aerospace companies of the day, saying that they were on the verge then of breaking this gravity taboo, and they were going to, with a little bit of money, a bit of support from the government, within four or five years, they would crack it.
 
 [01:23:17] Art Bell:  
 That was now that was in the 1950s, right?

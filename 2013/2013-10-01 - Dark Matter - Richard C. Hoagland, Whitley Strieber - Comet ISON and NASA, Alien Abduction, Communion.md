@@ -293,7 +293,7 @@ It gets shiny. Oh, absolutely! You know, just go to any desert and look at old b
 That's that's.
 
 [00:30:18] Richard C. Hoagland:  
-So this is this looks like a corroded ancient artifact. Parts of it sandblasted by Martian dust storms. Very, very, very, very old. Even if it was, let's say, let's assume this this was part of a secret program. Remember Bill, what's his name? Oh, who was the Navy intel guy that got gunned down in Arizona? Bill Cooper, William Cooper. Remember how he claimed there was a secret space program going back to the sixties went to Mars.
+So this is this looks like a corroded ancient artifact. Parts of it sandblasted by Martian dust storms. Very, very, very, very old. Even if it was, let's say, let's assume this this was part of a secret program. Remember Bill, what's his name? Oh, who was the Navy intel guy that got gunned down in Arizona? Bill Cooper, William Cooper. Remember how he claimed there was a secret space program going back to the '60s went to Mars.
 
 [00:30:46] Art Bell:  
 Yes.

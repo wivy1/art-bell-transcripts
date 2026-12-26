@@ -108,7 +108,7 @@ No, I don't. It was after Roswell.
 What?
 
 [00:26:54] Art Bell:  
-Yes, it was. I think it was in the fifties, actually.
+Yes, it was. I think it was in the '50s, actually.
 
 [00:26:58] Caller 1 (Jim):  
 Okay, I'm just wondering, what if they had a warning that that we took them took some of their people, aliens, captive, and if the truth be known, that they would retaliate, and that's why the government is not putting that out.

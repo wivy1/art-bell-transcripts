@@ -1656,7 +1656,7 @@ You know, again, there's meditative techniques and so forth you can do. If they 
 Do you remember the movie Mr. Templar, Forbidden Planet?
 
 [01:34:19] James S. Templar:  
-Ah, vaguely yes, out of the fifties invasion.
+Ah, vaguely yes, out of the '50s invasion.
 
 [01:34:21] Art Bell:  
 That's right. It was an older movie, very well done for its time, though. It had Robby the Robot in it, that may help you recall.

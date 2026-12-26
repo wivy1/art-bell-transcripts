@@ -31,7 +31,7 @@ Well, all right. Most aircraft have to race down a runway until they can get the
 Oh my God! Can you tell us where this research took place?
 
 [00:13:20] Stan Deyo:  
-Well, what I was doing was in my own private lab at home. A lot of mathematics and some electronics tests. I never really figured out how they knew exactly what I was doing, but Teller and Maxwell's people from Lawrence Livermore approached me privately and knew everything I was doing. They had been there and done that in the mid fifties, a long time before me. So,
+Well, what I was doing was in my own private lab at home. A lot of mathematics and some electronics tests. I never really figured out how they knew exactly what I was doing, but Teller and Maxwell's people from Lawrence Livermore approached me privately and knew everything I was doing. They had been there and done that in the mid '50s, a long time before me. So,
 
 [00:13:44] Art Bell:  
 All right. How did that? As they approached you, on what basis did they take you way down to Australia?
@@ -40,7 +40,7 @@ All right. How did that? As they approached you, on what basis did they take you
 Well, Maxfield, Doctor Maxfield's exact words were something to the effect of, " My boy, don't ask now. Just understand that Australia is the place for you to finish your research. Not here. We're going to make everything available for you there and send you down there,” which they did do.
 
 [00:14:09] Stan Deyo:  
-Look, they had had over 50 projects like this since the mid fifties in the United States, at least started there. Some had moved offshore down to the South Pole and into Australia, apparently in near the center of Australia. I did not know about those until they told me. I didn't even know they existed until these guys, you know, collared me. I still don't to this day know how they found out what I was doing.
+Look, they had had over 50 projects like this since the mid '50s in the United States, at least started there. Some had moved offshore down to the South Pole and into Australia, apparently in near the center of Australia. I did not know about those until they told me. I didn't even know they existed until these guys, you know, collared me. I still don't to this day know how they found out what I was doing.
 
 [00:14:31] Art Bell:  
 You say here I was not at Roswell. I've never seen an alien, to my knowledge. Now, yep. The craft that you're describing, that you say that we have, are exactly the craft that are being seen all over the world and are being called, frankly, flying saucers. Is would it be your contention or belief that most, if not all, of these belong to us?

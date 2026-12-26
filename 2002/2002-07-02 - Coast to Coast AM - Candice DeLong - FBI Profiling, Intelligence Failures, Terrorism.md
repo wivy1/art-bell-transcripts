@@ -350,7 +350,7 @@ Well, you had a lot to do with that.
 Well, thank you. I hope so. I hope it helped, and apparently something did it. So, for those who did not hear our first program, just give everybody sort of the one-on-one on your life in the FBI.
 
 [00:49:52] Candice DeLong:  
-Well, I have been a psychiatric nurse for 10 years, and then when I was in my late twenties, I met an FBI agent, and he suggested that I try to be one. At the time, I didn't even know they took women. This is back in the late seventies, and so I applied and I got in, and I spent the next 20 years doing some pretty exciting and interesting things.
+Well, I have been a psychiatric nurse for 10 years, and then when I was in my late twenties, I met an FBI agent, and he suggested that I try to be one. At the time, I didn't even know they took women. This is back in the late '70s, and so I applied and I got in, and I spent the next 20 years doing some pretty exciting and interesting things.
 
 [00:50:16] Art Bell:  
 A lot of the movies I've seen about women in the FBI, of course, they they you know they do a lot of comedy on that subject. But the women really have kind of a tough way to go. Was that true when you got in?

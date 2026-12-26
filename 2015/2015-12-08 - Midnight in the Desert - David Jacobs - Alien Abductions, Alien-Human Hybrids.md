@@ -133,7 +133,7 @@ At O'Hare Airport, or the sighting in Stephenville, Texas, that sometimes will m
 That's right.
 
 [00:20:00] David Jacobs:  
-They just refer them to local organizations, and they will accept UFO reports from their own pilots because you know they think maybe they're going to be an intruder of some sort to Russians or whatever you know. And so, but other than that, the UFO phenomenon seems to have peaked in the nineties in terms of news attention and in terms of television attention, and picked up a little bit in the thousands when cable became you know huge, and there and the number of stations suddenly became in the hundreds, and they had to fill the time, and now it's sort of dying down again.
+They just refer them to local organizations, and they will accept UFO reports from their own pilots because you know they think maybe they're going to be an intruder of some sort to Russians or whatever you know. And so, but other than that, the UFO phenomenon seems to have peaked in the '90s in terms of news attention and in terms of television attention, and picked up a little bit in the thousands when cable became you know huge, and there and the number of stations suddenly became in the hundreds, and they had to fill the time, and now it's sort of dying down again.
 
 [00:20:49] Art Bell:  
 Yes.

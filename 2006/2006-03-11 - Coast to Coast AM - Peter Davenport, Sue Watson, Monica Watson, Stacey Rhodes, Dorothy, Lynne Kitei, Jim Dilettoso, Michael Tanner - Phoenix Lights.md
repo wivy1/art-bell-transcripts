@@ -1442,7 +1442,7 @@ Well, the basis of it had to do with a simple term, spectrum analysis, and it mu
 All right, maybe I should ask then with your current understanding of the data, what is it that you've documented?
 
 [01:42:51] Jim Dilettoso:  
-Well, I have a database of knowns that I've collected since the late seventies. Special effects mistakes in film, airplane lights, flares, etc. Sure. Like doing fingerprint analysis or blood work, you have a database of knowns. You extract the data out of the unknown, compare it, so you can get a match or not. If we don't get a match, it's an unknown, and then we can compare all the unknowns later. Well, these lights, under all conditions, Fourier transforms and spectrum analysis, for those of you interested, and computer testing for those of you that are just wanting to know what we did, cannot possibly be flares. There are logistical reasons why we don't believe it's flares, but scientifically, if you go through the steps and measure it, and it's repeatable by anyone that wants to do it, can't possibly be flares. So we know what it isn't. I'm not sure I'm in a position to say I know what it is, but I know it isn't flares, airplane lights, Hale-Bopp. Can't be those,
+Well, I have a database of knowns that I've collected since the late '70s. Special effects mistakes in film, airplane lights, flares, etc. Sure. Like doing fingerprint analysis or blood work, you have a database of knowns. You extract the data out of the unknown, compare it, so you can get a match or not. If we don't get a match, it's an unknown, and then we can compare all the unknowns later. Well, these lights, under all conditions, Fourier transforms and spectrum analysis, for those of you interested, and computer testing for those of you that are just wanting to know what we did, cannot possibly be flares. There are logistical reasons why we don't believe it's flares, but scientifically, if you go through the steps and measure it, and it's repeatable by anyone that wants to do it, can't possibly be flares. So we know what it isn't. I'm not sure I'm in a position to say I know what it is, but I know it isn't flares, airplane lights, Hale-Bopp. Can't be those,
 
 [01:43:55] Art Bell:  
 Right? In any of the examinations you did, Jim, were you able to determine form and substance beyond lights? I know that's very difficult in photography, but I'm sure you were trying.
@@ -1610,7 +1610,7 @@ Well, thank you, and I need to clarify the degree part, I've just recently resum
 Oh, okay.
 
 [01:52:45] Michael Tanner:  
-So physics and math at the present course of study. But in any event, I left the technology of the testing of the physical evidence to Jim as the expert. We've been on cases off and on for many years, starting with the Meier case in Switzerland in the late 70s, the Tim Edwards case, the famous video taken over Salida, Colorado. But I approached this as really doing the field work, narrowing down to the close encounter cases, the reports that Peter supplied us, and
+So physics and math at the present course of study. But in any event, I left the technology of the testing of the physical evidence to Jim as the expert. We've been on cases off and on for many years, starting with the Meier case in Switzerland in the late '70s, the Tim Edwards case, the famous video taken over Salida, Colorado. But I approached this as really doing the field work, narrowing down to the close encounter cases, the reports that Peter supplied us, and
 
 [01:53:24] Art Bell:  
 How many people did you interview?
@@ -1771,7 +1771,7 @@ With you all the way, my friend. But clearly a risk.
 Back for a second to Gilliland. I don't want to get away without having you answer that. You know, he makes incredible claims. He's got some incredible photographs and evidence, and I did interview him not long ago. And he apparently has invited you many times, and so why not?
 
 [02:11:11] Peter Davenport:  
-Well, I've been invited down there. There have been many times in the late 90s. I was serving as executor for a late aunt's estate back in New Jersey. You may remember I actually did a program or two from New Jersey. I was very busy back then.
+Well, I've been invited down there. There have been many times in the late '90s. I was serving as executor for a late aunt's estate back in New Jersey. You may remember I actually did a program or two from New Jersey. I was very busy back then.
 
 [02:11:29] Art Bell:  
 I recall,

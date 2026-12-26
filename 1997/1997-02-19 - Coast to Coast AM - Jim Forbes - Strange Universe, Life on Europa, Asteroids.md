@@ -2497,7 +2497,7 @@ Hi, Art. I was wondering if you ever are you familiar with or ever interviewed D
 No, I don't think so.
 
 [02:37:26] Caller 31:  
-I have a tape I'd like to send you. He was interviewed a few years ago. He was an associate professor of history at Temple University, and he kept track of alien encounters with various people who have been, you know, abducted and all. And during the course of the interview that I have on tape, it was with a renowned psychiatrist who's now passed on, but he was very behind this particular doctor. One of the calls came in from somebody who said during the seventies, General Electric at one point was experimenting with levitation or doing levitation with lasers.
+I have a tape I'd like to send you. He was interviewed a few years ago. He was an associate professor of history at Temple University, and he kept track of alien encounters with various people who have been, you know, abducted and all. And during the course of the interview that I have on tape, it was with a renowned psychiatrist who's now passed on, but he was very behind this particular doctor. One of the calls came in from somebody who said during the '70s, General Electric at one point was experimenting with levitation or doing levitation with lasers.
 
 [02:38:06] Art Bell:  
 Really?

@@ -950,7 +950,7 @@ That could-that's certainly an interesting and plausible scenario. I think that 
 You said that you got fascinated with all of this way back with the Roswell reported crash in 1947.
 
 [01:47:38] Albert A. Harrison:  
-With the original sightings, I'm not sure that I recall the Roswell crash, but I certainly do recall as a child the discussions of UFOs and the many sightings in the late 40s and early 50s.
+With the original sightings, I'm not sure that I recall the Roswell crash, but I certainly do recall as a child the discussions of UFOs and the many sightings in the late '40s and early '50s.
 
 [01:47:53] Art Bell:  
 Oh yes.

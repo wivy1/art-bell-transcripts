@@ -20,13 +20,13 @@ Well, I guess you know everything starts from the beginning, and I guess it was 
 Huh.
 
 [00:05:07] Arnold Leibovit:  
-And I had done a project early on back in the late seventies, and I took it to George, and you know I got to meet my hero, my matinee hero, film hero. And
+And I had done a project early on back in the late '70s, and I took it to George, and you know I got to meet my hero, my matinee hero, film hero. And
 
 [00:05:23] Art Bell:  
 So you were pitching the idea.
 
 [00:05:25] Arnold Leibovit:  
-Yeah, I was pitching this idea, which oddly enough was influenced by George himself. It was a story about a subterranean land creature, sort of a throwback to the movie monsters of the fifties.
+Yeah, I was pitching this idea, which oddly enough was influenced by George himself. It was a story about a subterranean land creature, sort of a throwback to the movie monsters of the '50s.
 
 [00:05:37] Art Bell:  
 Oh yes.

@@ -1447,7 +1447,7 @@ Not too many, a little over four. The liftoff is really relatively light. It's t
 What is human endurance for g's roughly?
 
 [01:38:01] Edgar Mitchell:  
-Depends on how you're taking it. Transverse g's through the body, like we were taking it, you're going to start to black out above sixteen if you sustain it too long. Well, you can take a jerk or short impulses higher than that. You may tear a few blood vessels, but you'll survive it. I don't really know what the absolute limit is? They tested that out in the White Sands by Colonel Harold Stapp tested out in the White Sands back in the sixties with rocket sleds that he brought to a screeching halt up to twenty or thirty g's, as I recall.
+Depends on how you're taking it. Transverse g's through the body, like we were taking it, you're going to start to black out above sixteen if you sustain it too long. Well, you can take a jerk or short impulses higher than that. You may tear a few blood vessels, but you'll survive it. I don't really know what the absolute limit is? They tested that out in the White Sands by Colonel Harold Stapp tested out in the White Sands back in the '60s with rocket sleds that he brought to a screeching halt up to twenty or thirty g's, as I recall.
 
 [01:38:42] Art Bell:  
 Wow!
@@ -1501,7 +1501,7 @@ Absolutely untrue.
 Absolutely untrue.
 
 [01:42:15] Edgar Mitchell:  
-No, I. If you recall, back in the early seventies, I did work with at Stanford Research Institute with Harold Puthoff and Russell Targ and Uri Geller and all that, and I was invited to brief the CIA on our results, which I did.
+No, I. If you recall, back in the early '70s, I did work with at Stanford Research Institute with Harold Puthoff and Russell Targ and Uri Geller and all that, and I was invited to brief the CIA on our results, which I did.
 
 George Bush was head of the CIA at that time, and subsequently, a great deal of work was done by CIA on psychic work, and very successfully, because the Soviets were doing it at that time as well in the Brezhnev era, very successfully, as a matter of fact, much of that work has just been declassified and released to the public within the last few months.
 

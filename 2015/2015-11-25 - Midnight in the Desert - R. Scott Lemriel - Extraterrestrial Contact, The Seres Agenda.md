@@ -2009,7 +2009,7 @@ Is that me?
 That's you.
 
 [02:22:30] Caller 9:  
-All right, Art Bell. I've listened to you for a very, very long time. I'm a scientist who ran a physics laboratory, and my father was in the space program since probably 1957. Anyway, in the 60s, he told me very hush hush about Roswell and the things that happened there, but he never talked about that again. And I read everything there was to read, and never could come up with anything. And then people said I should listen to your show much later. And then, of course, you brought on the people who broke that story wide open.
+All right, Art Bell. I've listened to you for a very, very long time. I'm a scientist who ran a physics laboratory, and my father was in the space program since probably 1957. Anyway, in the '60s, he told me very hush hush about Roswell and the things that happened there, but he never talked about that again. And I read everything there was to read, and never could come up with anything. And then people said I should listen to your show much later. And then, of course, you brought on the people who broke that story wide open.
 
 [02:23:09] Art Bell:  
 All right. Well, listen, our show is ending, so if you have a question, real quick.

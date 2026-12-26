@@ -365,7 +365,7 @@ Well, the biggest hole that we've had, you know, we've been doing this for 20 ye
 Yeah.
 
 [00:29:32] Stan Abrams:  
-And the biggest problem is education with the public. The problem is going back to 1970s and 80s when the mass burners were in production in the East Coast, and they were really bad. They were incinerators that had to be shut down, and we're very careful in calling ourselves a combustor, and not an incinerator. And the reason is because those were burning at very low temperatures, and they were causing a lot of grief. They were putting out the carcinogens.
+And the biggest problem is education with the public. The problem is going back to 1970s and '80s when the mass burners were in production in the East Coast, and they were really bad. They were incinerators that had to be shut down, and we're very careful in calling ourselves a combustor, and not an incinerator. And the reason is because those were burning at very low temperatures, and they were causing a lot of grief. They were putting out the carcinogens.
 
 [00:29:58] Art Bell:  
 Really, really ugly stuff. That's why that was my first question to you, of course.

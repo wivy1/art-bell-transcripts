@@ -1252,7 +1252,7 @@ Well, Somewhere in Time was produced in 1979 and came out in October of 1980.
 Okey-doke.
 
 [01:45:01] Stephen Simon:  
-Heaven's Gate. Now, when was that? Heaven's Gate was right around that time, but I think it was a little bit. Was Heaven's Gate a little bit before that? It was in the late seventies, I think, but I'm not 100% sure.
+Heaven's Gate. Now, when was that? Heaven's Gate was right around that time, but I think it was a little bit. Was Heaven's Gate a little bit before that? It was in the late '70s, I think, but I'm not 100% sure.
 
 [01:45:15] Caller 6:  
 Okey-doke, and where can I find these movies at?

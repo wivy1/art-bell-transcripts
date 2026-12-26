@@ -1730,7 +1730,7 @@ That's true.
 And that you know, killing the ocean, we are killing ourselves, shooting ourselves in the foot as it is, and that was just one comment. The other was, do you see any correlations between the Roaring Twenties and the way people were kicking it up and living it big, and to now, where it seems like everybody is very carefree, times are very good, the stock market fluctuates extremely. Do you see any correlations there?
 
 [01:28:55] Alex Heard:  
-Well, that's an interesting thought. I guess the only the big major difference I would point out is that the people in the twenties were coming out of World War I and having survived that, it seemed like they had a pretty good excuse to live a little, and we've been doing it. You know, the '80s to me are very similar to the '90s. There was a lot of growth and boom, and that collapsed pretty well in '87. But then it's come right back. I guess maybe you're suggesting we're heading for a big fall.
+Well, that's an interesting thought. I guess the only the big major difference I would point out is that the people in the '20s were coming out of World War I and having survived that, it seemed like they had a pretty good excuse to live a little, and we've been doing it. You know, the '80s to me are very similar to the '90s. There was a lot of growth and boom, and that collapsed pretty well in '87. But then it's come right back. I guess maybe you're suggesting we're heading for a big fall.
 
 [01:29:30] Caller 2 (Michelle):  
 Yeah. Yeah, it could be. Yeah, it seems like there's a lot of correlations.

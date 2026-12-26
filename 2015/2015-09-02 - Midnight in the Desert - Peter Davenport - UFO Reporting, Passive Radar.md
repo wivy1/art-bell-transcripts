@@ -1001,7 +1001,7 @@ Yeah, he sure does. I'll talk to him tomorrow. I'll share with you, Art, what I 
 That's right.
 
 [02:07:40] Peter Davenport:  
-Call them UFOs, and I argue that the U.S. government, that space surveillance system was started in the late 50s, after Sputnik went up in what was it, October 57, I believe, October 4th, and we realized that we're going to have to protect our airspace. So they built the U.S. Navy space surveillance system, and they operated it until October of 2013. They're now building a much more sophisticated replacement out in the Pacific, and why there, I don't know. Why they didn't just upgrade the system here in the United States is a mystery to me.
+Call them UFOs, and I argue that the U.S. government, that space surveillance system was started in the late '50s, after Sputnik went up in what was it, October 57, I believe, October 4th, and we realized that we're going to have to protect our airspace. So they built the U.S. Navy space surveillance system, and they operated it until October of 2013. They're now building a much more sophisticated replacement out in the Pacific, and why there, I don't know. Why they didn't just upgrade the system here in the United States is a mystery to me.
 
 [02:08:18] Art Bell:  
 Well, it's heartening to me that callers can follow what you're saying. Yeah. Winter Haven, Florida. Hi, Peter Davenport.

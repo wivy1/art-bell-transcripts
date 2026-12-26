@@ -294,7 +294,7 @@ That's right.
 And all these people that are buying these huge SUVs and Hummers that live in a huge city, I don't think they require those kind of vehicles, and I get a little bit upset. I know it's a stigma that okay, great, you've got tons of money. Do it in a better way. Donate some money.
 
 [00:38:06] Art Bell:  
-Well, something really weird happened to us. I mean, back in the seventies, the old boat anchors that were getting no mileage to speak of at all-they all went up on the market when gas got short, along with people's tempers. I might add, I lived through that time. Then they were fighting at gas stations. Fist fights were breaking out. It was terrible.
+Well, something really weird happened to us. I mean, back in the '70s, the old boat anchors that were getting no mileage to speak of at all-they all went up on the market when gas got short, along with people's tempers. I might add, I lived through that time. Then they were fighting at gas stations. Fist fights were breaking out. It was terrible.
 
 [00:38:24] Caller 5:  
 It really was.
@@ -505,7 +505,7 @@ Yeah. Well, yeah. We can go to the five questions. I forget if one of the questi
 You know, in a way, it does. In other words, do you believe the crisis is real? What was described in the article I read is that all is that stuff mostly real? Are we running out of oil?
 
 [00:50:35] Caller 7 (Jim):  
-Well, two quick comments. You know, one, I think the crisis is real. I think what's completely discounted in all the discussions is the technology that we don't know about yet. You know, a lot of these past in the seventies, they said we were going to run out of food, and in the mid nineties, it didn't happen because of maybe because of genetic engineering. But you know, some of these things don't turn out to be true because of technological changes. As far as conspiracies, you know, I think it'd be more of a conspiracy as to why every real estate sale in California goes for 6%? You know that's, you know that there's. I mean, there's so many markets we can point to that are so much more tightly controlled than oil. So you know, my comment on that is, you know, people forget how the dollar has slid on the world markets. I mean,
+Well, two quick comments. You know, one, I think the crisis is real. I think what's completely discounted in all the discussions is the technology that we don't know about yet. You know, a lot of these past in the '70s, they said we were going to run out of food, and in the mid '90s, it didn't happen because of maybe because of genetic engineering. But you know, some of these things don't turn out to be true because of technological changes. As far as conspiracies, you know, I think it'd be more of a conspiracy as to why every real estate sale in California goes for 6%? You know that's, you know that there's. I mean, there's so many markets we can point to that are so much more tightly controlled than oil. So you know, my comment on that is, you know, people forget how the dollar has slid on the world markets. I mean,
 
 [00:51:12] Art Bell:  
 Seriously.
@@ -1051,7 +1051,7 @@ And I would like to say that I'm a supporter of the U.S. troops and think that t
 Well, let's qualify what you're saying. I don't think too many Canadians think the U.S. troops are doing a bad job. I think some Canadians don't think the U.S. policy is right. Big difference.
 
 [01:20:15] Caller 15:  
-And I'd like to also comment on the oil crisis. I do believe it is an oil crisis. I believe in the seventies we had an oil crisis.
+And I'd like to also comment on the oil crisis. I do believe it is an oil crisis. I believe in the '70s we had an oil crisis.
 
 [01:20:23] Art Bell:  
 You're going to have to speak up good and loud. So you don't think that it's real, or you do?
@@ -2504,7 +2504,7 @@ Absolutely.
 So it's going to get real expensive, and this is going to bring on certain changes.
 
 [02:37:08] Caller 30:  
-You have some very you have some logistical problems in America. Yes. And the logistical problems I'd like to refer to are the whole infrastructure that was set up around the car and the automobile, as you know, starting in the fifties and the sixties. You have freeways. You have an infrastructure that is basically designed around the automobile.
+You have some very you have some logistical problems in America. Yes. And the logistical problems I'd like to refer to are the whole infrastructure that was set up around the car and the automobile, as you know, starting in the '50s and the '60s. You have freeways. You have an infrastructure that is basically designed around the automobile.
 
 [02:37:29] Art Bell:  
 It's fact.
@@ -2654,7 +2654,7 @@ And solar getting down to under a buck a watt.
 Ah, oh yes, and the solar paint and all the rest of it. I suppose there's a bit of a race on. I mean, technology could save us, but we almost have to, you know, proceed here as though it won't, even though it might. Then again, it might not, and so a prudent, careful, conservative person proceeds as though there might not be a miracle.
 
 [02:44:56] Caller 32 (Jim):  
-No, I would agree, and I've been acting along those lines personally, I was a little kid during the two oil shocks in the seventies, and I didn't like the way things were. I mean, just
+No, I would agree, and I've been acting along those lines personally, I was a little kid during the two oil shocks in the '70s, and I didn't like the way things were. I mean, just
 
 [02:45:10] Art Bell:  
 Man, it was awful. I mean, people were not at all civilized with each other. They were fighting. They were short tempered. They it was pretty bad. And it seems to me that society since then has become less tolerant, less civil, right?

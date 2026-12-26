@@ -62,7 +62,7 @@ And I want to tell you what I think is the problem with the rats in Chile. What?
 Well, rats are the last thing you want to find in Chile. I usually have crackers.
 
 [00:23:51] Caller 2:  
-Well, I think back in the seventies, they discovered that birth control pills were good for houseplants. So the women-
+Well, I think back in the '70s, they discovered that birth control pills were good for houseplants. So the women-
 
 [00:24:03] Art Bell:  
 What?

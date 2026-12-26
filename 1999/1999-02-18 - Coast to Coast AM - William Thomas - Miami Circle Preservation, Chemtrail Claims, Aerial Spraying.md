@@ -665,7 +665,7 @@ All kinds of things I can't even pronounce.
 I don't even know what that stuff is that you did pronounce.
 
 [01:04:35] William Thomas:  
-It's nasty stuff. And it's been going on since the 1950s, Art. And yesterday in England, the Ministry of Defense had to come clean and admit, in the 60s and 70s, and since the 80s, that government has been spraying germs which mimic bioweapons agents such as anthrax over heavily populated parts of the country, resulting in pneumonia and lung infections. Sound familiar? Has particularly affected the elderly and the children. This is on British news. This is on the BBC.
+It's nasty stuff. And it's been going on since the 1950s, Art. And yesterday in England, the Ministry of Defense had to come clean and admit, in the '60s and 70s, and since the '80s, that government has been spraying germs which mimic bioweapons agents such as anthrax over heavily populated parts of the country, resulting in pneumonia and lung infections. Sound familiar? Has particularly affected the elderly and the children. This is on British news. This is on the BBC.
 
 [01:05:12] Art Bell:  
 On the BBC. Look, if half of what you're saying is true, William, where's NBC, CBS, ABC, CNN on this story? Where are they?
@@ -1928,7 +1928,7 @@ Mm hmm. And is that the ethylene dibromide is the one that goes back the most ye
 Oh, that's right. 1994. They switched. 1991. Excuse me. They switched over from JP-4 to JP-8. It was banned in the late '80s.
 
 [02:41:55] Caller 16:  
-Could they have been using it as far back as the 70s?
+Could they have been using it as far back as the '70s?
 
 [02:42:02] William Thomas:  
 Not officially, but other additives may have been used. I have no hard information on that. The official changeover was '91.
@@ -1937,7 +1937,7 @@ Not officially, but other additives may have been used. I have no hard informati
 Ah. And do you have a list of those 239 cities on your website?
 
 [02:42:18] William Thomas:  
-No, I don't. The information tonight isn't on my website, but it will be. And I think I've got about a dozen cities listed in this report. But again, the 239 was a stretch of years in the 1960s, sir, and it does not include the 80s, or the 70s, or the 50s. So if we did that, we'd go to a much higher number. Again, this is from U.S. Senate investigations.
+No, I don't. The information tonight isn't on my website, but it will be. And I think I've got about a dozen cities listed in this report. But again, the 239 was a stretch of years in the 1960s, sir, and it does not include the '80s, or the 70s, or the '50s. So if we did that, we'd go to a much higher number. Again, this is from U.S. Senate investigations.
 
 [02:42:46] Art Bell:  
 All right, caller.

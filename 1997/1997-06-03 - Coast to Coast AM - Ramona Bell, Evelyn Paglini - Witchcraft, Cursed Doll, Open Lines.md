@@ -122,7 +122,7 @@ Well, I was. You know, it's one of those touchy subjects. Really didn't have too
 Yes.
 
 [00:28:29] Caller 1 (Jim):  
-In the 60s and 70s.
+In the '60s and '70s.
 
 [00:28:31] Art Bell:  
 Uh huh.

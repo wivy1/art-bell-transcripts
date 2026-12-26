@@ -461,7 +461,7 @@ I always felt the tension, but it's also all that I knew. You know, I knew thing
 The maids were there. So you were living a pretty significant lifestyle.
 
 [00:51:19] Kent Walker:  
-Well, one thing that's interesting with my mother, there really wasn't a lot of money around until she met my stepfather, which was you know they got married in the early seventies. But even if we lived in an apartment, there was a maid as long as I can remember. I never remember any time with my mother where there wasn't a maid of some sort in the house.
+Well, one thing that's interesting with my mother, there really wasn't a lot of money around until she met my stepfather, which was you know they got married in the early '70s. But even if we lived in an apartment, there was a maid as long as I can remember. I never remember any time with my mother where there wasn't a maid of some sort in the house.
 
 [00:51:37] Art Bell:  
 No kidding.
@@ -1952,7 +1952,7 @@ Hello. This is Rick out in Honolulu.
 Yes, Rick.
 
 [02:21:00] Caller 8 (Rick):  
-Hi. I have a question for Kent. Kent, do you recall a time frame for your mother's presence in Hawaii in the early seventies?
+Hi. I have a question for Kent. Kent, do you recall a time frame for your mother's presence in Hawaii in the early '70s?
 
 [02:21:12] Kent Walker:  
 Yes, I went to high school in Hawaii. In fact, we covered that in the book deeply.

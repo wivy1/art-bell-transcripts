@@ -2614,7 +2614,7 @@ Hello, Art, and hello, Doctor Reed.
 Hello.
 
 [03:20:40] Caller 16:  
-I was my default position, having grown up around the nation's capital, is to be skeptical. But about 22 years ago, I had an experience. It was not UFO related. It was metaphysical, but it knocked my socks off. And one night, I'll call and tell you about it, Art, but here's my question for you. I missed the first part of the interview, and I kind of pieced together that you were a doctor having to do with psychology, and I think this happened in the state of Washington in the 90s.
+I was my default position, having grown up around the nation's capital, is to be skeptical. But about 22 years ago, I had an experience. It was not UFO related. It was metaphysical, but it knocked my socks off. And one night, I'll call and tell you about it, Art, but here's my question for you. I missed the first part of the interview, and I kind of pieced together that you were a doctor having to do with psychology, and I think this happened in the state of Washington in the '90s.
 
 [03:21:19] Jonathan Reed:  
 Correct.

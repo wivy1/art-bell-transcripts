@@ -23,7 +23,7 @@ Well, it just turned out that way. I'm not saying that I sought out any of those
 True.
 
 [00:05:11] Jim Dilettoso:  
-Which we did for many years under my direction of a company that I ran in the seventies through the mid eighties.
+Which we did for many years under my direction of a company that I ran in the '70s through the mid '80s.
 
 [00:05:19] Art Bell:  
 So then I guess then that kind of technological background fits into NASA in the imaging area.
@@ -209,7 +209,7 @@ Well, some of the stories that did go to the networks were locally produced or l
 I think you were the principal investigator in the Billy Meier case, weren't you?
 
 [00:25:15] Jim Dilettoso:  
-I was the coordinating scientist in the Billy Meier case, and carefully found laboratories that would empirically test the data, and then, much to my surprise, watched the UFO organizations. Viciously attacked the case, and we withdrew. I mean, the laboratories that we had gone to test the evidence, not one ever said that there was any indication of a hoax. We went into it wide-eyed and bushy-tailed. This was in the late seventies. Carefully tested all the evidence with no expectations, and then we watched two things happen. The Pleiadians became a household word.
+I was the coordinating scientist in the Billy Meier case, and carefully found laboratories that would empirically test the data, and then, much to my surprise, watched the UFO organizations. Viciously attacked the case, and we withdrew. I mean, the laboratories that we had gone to test the evidence, not one ever said that there was any indication of a hoax. We went into it wide-eyed and bushy-tailed. This was in the late '70s. Carefully tested all the evidence with no expectations, and then we watched two things happen. The Pleiadians became a household word.
 
 [00:26:03] Art Bell:  
 Oh yes,
@@ -221,7 +221,7 @@ In ufology, representing the humanoid good guys, and at the same time, the UFO c
 In. Well, what was your conclusion with regard to the Billy Meier case, and what is it today?
 
 [00:27:24] Jim Dilettoso:  
-Well, my conclusion back then was that the pictures that Billy Meier took in the seventies are absolutely without fail a large object over twenty feet in diameter. I believe that as the years went on and the organization of East German patriots grew up around Billy, that they began to create their own evidence to tell the story, the legend of Billy Meier, who has really become a recluse in his own home. But the materials, the real materials in the Billy Meier case, have never reached the public or the UFO community. By 1979, we withdrew. No more evidence out to the
+Well, my conclusion back then was that the pictures that Billy Meier took in the '70s are absolutely without fail a large object over twenty feet in diameter. I believe that as the years went on and the organization of East German patriots grew up around Billy, that they began to create their own evidence to tell the story, the legend of Billy Meier, who has really become a recluse in his own home. But the materials, the real materials in the Billy Meier case, have never reached the public or the UFO community. By 1979, we withdrew. No more evidence out to the
 
 [00:28:14] Art Bell:  
 UFO. Right, right. To sum up, if I understand what you just said. You said the original materials, the original evidence, you feel was real and valid, and that only as the cult around Billy Meier built up did the evidence become convoluted and a lot of it false?

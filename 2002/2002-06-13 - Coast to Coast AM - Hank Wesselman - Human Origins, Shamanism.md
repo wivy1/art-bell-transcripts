@@ -2223,7 +2223,7 @@ And California is covered with rainforest. This man is essentially living on the
 Yes,
 
 [02:25:45] Hank Wesselman:  
-It was a letter from a psychiatrist, a man who's in the Department of Psychiatry. He's also co-director of the Brain Function Lab. His name is Norman Don. Norman Don wrote to me, and he said, "You know, I just read your book, Spiritwalker, and you might be interested to know. I think I know what it is that you're doing." He went on to describe the research of a French investigator named Henri Gastaut back in the 50s. This man Gastaut was the world's foremost investigator of temporal lobe epilepsy at that time, so he had impeccable credentials.
+It was a letter from a psychiatrist, a man who's in the Department of Psychiatry. He's also co-director of the Brain Function Lab. His name is Norman Don. Norman Don wrote to me, and he said, "You know, I just read your book, Spiritwalker, and you might be interested to know. I think I know what it is that you're doing." He went on to describe the research of a French investigator named Henri Gastaut back in the '50s. This man Gastaut was the world's foremost investigator of temporal lobe epilepsy at that time, so he had impeccable credentials.
 
 [02:26:20] Art Bell:  
 Ah yes.
@@ -2253,7 +2253,7 @@ Ten to fifteen is normal. Ten to fifteen is normal in beta waves.
 Right.
 
 [02:27:29] Hank Wesselman:  
-And Gastaut published this back in the fifties in a French publication, a peer-reviewed journal, and the paper had been widely cited for the last 40 years, but it had never been challenged because we simply didn't have a model of consciousness in which to fit these rather extraordinary brainwave states.
+And Gastaut published this back in the '50s in a French publication, a peer-reviewed journal, and the paper had been widely cited for the last 40 years, but it had never been challenged because we simply didn't have a model of consciousness in which to fit these rather extraordinary brainwave states.
 
 [02:27:48] Art Bell:  
 Well, why not? I mean, science is repetition. Why not try to repeat it at least?

@@ -364,7 +364,7 @@ One of the things that concerns me over the last year is I've seen more phony ba
 
 One of the perpetrators, if you will, of some of the phony baloney stuff is a guy who has gone by at least four different names. The one he was on the movie with was Guy Kirkwood. Supposedly, he's a handsome looking, looks like a fighter pilot. He's close on the sixty now, I guess. And the guy supposedly was an Air Force captain, flying jets F-86s, chasing UFOs, taking pictures of them in the early 1950s. That was his job. And he comes across. He goes to conferences, and he's been at this since the '60s, mate, telling this story. And he was on the Fox Network first show of the season. George and I were both on the same show.
 
-Kirkwood was never an Air Force pilot. He admitted that in the late sixties, when confronted. We got a recent letter from the Air Force. His story was total baloney. He was not a captain in the Air Force, and he wasn't a pilot in the Air Force. And he elaborated. Linda Moulton Howe was with me at the time, with eight other people, that he flew DC-8s for United, and he'd get us a copy of his DD-214 discharge paper. That is-
+Kirkwood was never an Air Force pilot. He admitted that in the late '60s, when confronted. We got a recent letter from the Air Force. His story was total baloney. He was not a captain in the Air Force, and he wasn't a pilot in the Air Force. And he elaborated. Linda Moulton Howe was with me at the time, with eight other people, that he flew DC-8s for United, and he'd get us a copy of his DD-214 discharge paper. That is-
 
 [00:42:52] Art Bell:  
 Right.
@@ -849,7 +849,7 @@ Stan, talk to you later.
 All right, take care, George. So there you go, Stan. Again, it seems as though both of you agree that the records are missing. You simply come to different conclusions about what it means. Let's keep moving. Wildcard line three. You're on the air in Las Vegas with Stanton Friedman. Good evening.
 
 [01:24:59] Caller 4 (Tony):  
-Ah yes, good. I hope you can clear this up. In the 60s on television, I heard an ad lib conversation between Ed McMahon and Johnny Carson. And he, Ed McMahon, said he was stationed at that base and that he was in a bus going on leave with all the other fellows. And they came upon this confusion. And I've forgotten whether he said he saw what had taken place. I'm sure he didn't say that.
+Ah yes, good. I hope you can clear this up. In the '60s on television, I heard an ad lib conversation between Ed McMahon and Johnny Carson. And he, Ed McMahon, said he was stationed at that base and that he was in a bus going on leave with all the other fellows. And they came upon this confusion. And I've forgotten whether he said he saw what had taken place. I'm sure he didn't say that.
 
 [01:25:34] Stanton Friedman:  
 What base was this?
@@ -869,7 +869,7 @@ Now he wasn't joking, and it was just a conversation between guests coming on, a
 Well, did he use the term flying saucer or UFO?
 
 [01:26:28] Caller 4 (Tony):  
-He- they were talking about that subject. I understand that in the 60s, that's the first I'd ever heard of such a thing. And they were talking about flying saucers. Apparently, I've forgotten how the whole thing started. Even it was so long ago. But he did say, yes, I was stationed there, and we came upon this in the bus and so on. And then they went back the next day, and there was a giant crater in the earth.
+He- they were talking about that subject. I understand that in the '60s, that's the first I'd ever heard of such a thing. And they were talking about flying saucers. Apparently, I've forgotten how the whole thing started. Even it was so long ago. But he did say, yes, I was stationed there, and we came upon this in the bus and so on. And then they went back the next day, and there was a giant crater in the earth.
 
 [01:26:57] Art Bell:  
 Tony, where are you now?

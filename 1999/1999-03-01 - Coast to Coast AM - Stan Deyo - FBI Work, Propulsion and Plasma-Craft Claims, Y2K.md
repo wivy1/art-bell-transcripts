@@ -496,7 +496,7 @@ The period of that thing that Strieber and a few other people are looking at wou
 Right.
 
 [01:10:42] Stan Deyo:  
-Okay. Before that, going back to the 60s, the average peak was around 27 to 27 and a half days. In other words, something is shortening the sunspot period, and I don't know whether it's actually the core spinning faster or what. If it's the core spinning faster, then it's probably because something inside the sun is shrinking, and we do know that the sun has been shrinking. That's been measured.
+Okay. Before that, going back to the '60s, the average peak was around 27 to 27 and a half days. In other words, something is shortening the sunspot period, and I don't know whether it's actually the core spinning faster or what. If it's the core spinning faster, then it's probably because something inside the sun is shrinking, and we do know that the sun has been shrinking. That's been measured.
 
 [01:11:09] Art Bell:  
 Yeah, but not that fast.

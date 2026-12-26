@@ -2190,7 +2190,7 @@ It's a possibility, and I've made an entire list tonight for you of things that 
 Yes.
 
 [03:07:54] Howard Bloom:  
-There's something you probably don't know. Alfred Kroeber, who was an extraordinary anthropologist back in the 20s, 30s, and 40s, Alfred Kroeber did a bunch of research into things that were synchronists in societies that were utterly and completely separated from each other and could not possibly, to the best of our knowledge today, have had any intercultural transmission? They couldn't have had any communication. Right. Those are the societies of the Americas, the Toltec, the Olmec, the Aztec, which had no way of making contact with the societies of Japan, China, India, or the United States, and not the United States. Sorry, or of Europe.
+There's something you probably don't know. Alfred Kroeber, who was an extraordinary anthropologist back in the '20s, '30s, and '40s, Alfred Kroeber did a bunch of research into things that were synchronists in societies that were utterly and completely separated from each other and could not possibly, to the best of our knowledge today, have had any intercultural transmission? They couldn't have had any communication. Right. Those are the societies of the Americas, the Toltec, the Olmec, the Aztec, which had no way of making contact with the societies of Japan, China, India, or the United States, and not the United States. Sorry, or of Europe.
 
 [03:08:34] Art Bell:  
 We got about one minute.

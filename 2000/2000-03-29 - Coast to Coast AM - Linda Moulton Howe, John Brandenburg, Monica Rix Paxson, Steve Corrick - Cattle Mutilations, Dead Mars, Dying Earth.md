@@ -818,7 +818,7 @@ Yes, it is, and yet it is still a question.
 I'm sure there's bacteria, living bacteria.
 
 [01:11:18] Monica Rix Paxson:  
-We recall this story of the lander that took life experiments aboard it in the 70s. That it did three experiments. Two of them gave a positive reading, very unusual reading. And they did when before they even went, they decided that if we got two out of three, we'll make a call for life. And yet, when they got the readings, they were so anomalous that they brought in a fourth test, which gave a negative reading. And in that case, it was two for two against, and they made a decision against life. So it's still an open question, really.
+We recall this story of the lander that took life experiments aboard it in the '70s. That it did three experiments. Two of them gave a positive reading, very unusual reading. And they did when before they even went, they decided that if we got two out of three, we'll make a call for life. And yet, when they got the readings, they were so anomalous that they brought in a fourth test, which gave a negative reading. And in that case, it was two for two against, and they made a decision against life. So it's still an open question, really.
 
 [01:12:04] Art Bell:  
 Well, what would lead you to believe there could be life at the microbial level there now?

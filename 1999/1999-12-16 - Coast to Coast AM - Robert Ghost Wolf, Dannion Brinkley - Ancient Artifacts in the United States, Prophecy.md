@@ -1328,7 +1328,7 @@ Hi, this is William in Great Falls, Montana.
 Yes, William.
 
 [01:36:04] Caller 4 (William):  
-I've been a student of this sort of thing since early fifties when I had a professor in college that put me into evidence and of Medallion of Evil-Merodach, son of Nebuchadnezzar between Hopi places in Mexico City, and I believe that the Quetzalcoatl is no other person than Nebuchadnezzar, king of Babylon of the Chaldeans himself. My question here is, are you familiar with Barry Fell, marine biologist at Harvard? He used to be anyway. I remember you. I used to have a book by him, America B.C., and he goes into the ships of Tarsus, the ships of the he translated some Ogham of the Celts, the ships of the Celts, the tall ships with the sails.
+I've been a student of this sort of thing since early '50s when I had a professor in college that put me into evidence and of Medallion of Evil-Merodach, son of Nebuchadnezzar between Hopi places in Mexico City, and I believe that the Quetzalcoatl is no other person than Nebuchadnezzar, king of Babylon of the Chaldeans himself. My question here is, are you familiar with Barry Fell, marine biologist at Harvard? He used to be anyway. I remember you. I used to have a book by him, America B.C., and he goes into the ships of Tarsus, the ships of the he translated some Ogham of the Celts, the ships of the Celts, the tall ships with the sails.
 
 [01:36:53] Robert Ghost Wolf:  
 There's a lot of that in America.

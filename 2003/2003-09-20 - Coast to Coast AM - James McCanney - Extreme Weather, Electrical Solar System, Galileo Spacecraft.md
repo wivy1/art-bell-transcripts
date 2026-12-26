@@ -923,7 +923,7 @@ Well, Art, I have.
 You have?
 
 [01:32:17] James McCanney:  
-Back in the nineties, yes. I presented that to them and the Air Force. And in fact, with the Air Force, we had a method of taking B-52s up over the... flying them up over and through the eye, basically, and dropping another type of tether. Basically, it's a weighted tether.
+Back in the '90s, yes. I presented that to them and the Air Force. And in fact, with the Air Force, we had a method of taking B-52s up over the... flying them up over and through the eye, basically, and dropping another type of tether. Basically, it's a weighted tether.
 
 [01:32:38] Art Bell:  
 Right?
@@ -1112,7 +1112,7 @@ That's the weather report. But definitely, the sun is much more active, and here
 And science has recently confirmed that for you.
 
 [01:43:08] James McCanney:  
-Yes, yes, it has, it has, and the the Russians did a very interesting experiment in the mid 90s where they scanned across the sun with an X-ray detector, and as they scanned in from the edge, they would subtract off what they knew was coming from the outer regions, and as they scanned and got deeper into the solar atmosphere, the X-rays got cooler, not hotter. Which basically, and they said they even found at a certain level there was a cool core. In other words, there was some kind of a planetary core to the sun, and literally the fusion was up in the atmosphere, which right there confirmed everything I said.
+Yes, yes, it has, it has, and the the Russians did a very interesting experiment in the mid '90s where they scanned across the sun with an X-ray detector, and as they scanned in from the edge, they would subtract off what they knew was coming from the outer regions, and as they scanned and got deeper into the solar atmosphere, the X-rays got cooler, not hotter. Which basically, and they said they even found at a certain level there was a cool core. In other words, there was some kind of a planetary core to the sun, and literally the fusion was up in the atmosphere, which right there confirmed everything I said.
 
 [01:43:50] Art Bell:  
 Very near the end of the disk or the edge of the disk, all the way around.
@@ -1187,7 +1187,7 @@ That's right. And comets. In '99, we had a small comet called Comet Lee come thr
 Then, just sort of staying on this path for a moment with the planets, what do you suppose is going to happen when NASA slams all of this plutonium onto Jupiter? Now, I wanted to ask you about that and get your potential opinion on it.
 
 [01:52:58] James McCanney:  
-Well, the situation with Jupiter is that first of all, it's a small star with its own proton wind. That's one thing Voyager very distinctly saw when it looked down and flew by Jupiter back in the early 80s or whenever that was. And so anyway, Jupiter creates its own capacitor, as does Saturn. And so when Comet Shoemaker-Levy 9 came down and hit, basically, the explosions were immense, and it came out in X-rays and everything else. And originally, NASA said we're not even going to look at it. Those little ice balls are just going to penetrate into the atmosphere, and by the time Jupiter turns around, you're not going to see anything. And the Russians had their instruments trained on it. The amount of X-ray, X-rays, and ultraviolet light reflecting off the moons. This is what they were measuring at Earth.
+Well, the situation with Jupiter is that first of all, it's a small star with its own proton wind. That's one thing Voyager very distinctly saw when it looked down and flew by Jupiter back in the early '80s or whenever that was. And so anyway, Jupiter creates its own capacitor, as does Saturn. And so when Comet Shoemaker-Levy 9 came down and hit, basically, the explosions were immense, and it came out in X-rays and everything else. And originally, NASA said we're not even going to look at it. Those little ice balls are just going to penetrate into the atmosphere, and by the time Jupiter turns around, you're not going to see anything. And the Russians had their instruments trained on it. The amount of X-ray, X-rays, and ultraviolet light reflecting off the moons. This is what they were measuring at Earth.
 
 [01:53:57] Art Bell:  
 Right.

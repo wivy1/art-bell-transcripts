@@ -2822,7 +2822,7 @@ Well, I can say that if anything did happen to a warhead, it didn't happen on th
 Well, I know at some point we had single warheads that were converted to multiple reentry warheads, and I don't know when that conversion occurred.
 
 [03:16:15] Caller 13 (Bill):  
-Well, that was mid 70s, I think. But in '81, they were all multi-warhead systems.
+Well, that was mid '70s, I think. But in '81, they were all multi-warhead systems.
 
 [03:16:24] Art Bell:  
 They were.

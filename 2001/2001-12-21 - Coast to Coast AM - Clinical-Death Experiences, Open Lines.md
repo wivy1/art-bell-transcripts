@@ -1651,7 +1651,7 @@ Well, art has been a great blessing and a privilege, and so yes, I do have a rea
 Still, it would have been kind of annoying. I mean, if you were aware in any way, either in or out of your body, and you saw them stab you with a scalpel. Be hey,
 
 [02:39:04] Caller 17:  
-Well, you know, back then I was so tiny. I had never, of course, heard of a near death back in the fifties. I don't know if it was even discussed.
+Well, you know, back then I was so tiny. I had never, of course, heard of a near death back in the '50s. I don't know if it was even discussed.
 
 [02:39:15] Art Bell:  
 Well, what happened to you? I mean, what?

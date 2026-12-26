@@ -1310,7 +1310,7 @@ Oh, I see. Okay, good, good one. Actually, I don't know the answer to it, Father
 Yeah, Bill would I guess say what I say. He either fell down steps or was pushed from steps. He either fell off a ladder or was pushed from the ladder. That's the problem. We don't really know because nobody was apparently in that apartment except his lady friend and himself that day, and there was nothing inappropriate about that. And he was looking for a book on a high shelf. Now, did he go off a ladder? Did he go down the stairs? I have heard both versions. It's one or the other. And do I believe that he was working or in you know in league or somehow connected to the government and looking for material for them? Sure, I have no doubt about that at all. That's the other part of it. I don't question that for a moment. Not after talking to him and not after the things I've researched. But as far as his death is concerned, we'll never. Unfortunately, we will never know. I know he is greatly missed.
 
 [01:48:45] Caller 1 (Eric):  
-Living in Canada. We have a doctor Hamilton that used to live in Winnipeg back in the twenties and thirties, and they did a lot of paranormal research. And in Winnipeg, it's a really big thing out there. And then in Toronto, there was also to the Philip Experiment, two really cool stories in Canadian history
+Living in Canada. We have a doctor Hamilton that used to live in Winnipeg back in the '20s and '30s, and they did a lot of paranormal research. And in Winnipeg, it's a really big thing out there. And then in Toronto, there was also to the Philip Experiment, two really cool stories in Canadian history
 
 [01:49:03] Joel Martin:  
 About the Philip Experiment. I know a lot about that. I know the man who set up the Philip Experiment. I worked for him for several years until his death. Hey.
@@ -1427,7 +1427,7 @@ Oh yeah, sure, that's right. Yeah, I actually interviewed him, and I he made tha
 Yeah, he did. Yeah. So it's not unheard of, you know. It's I don't even know why it should shock us anymore, but it does.
 
 [01:53:01] Caller 4:  
-Well, I have some distant relatives who were involved in the OSS back in the forties, and which got me involved only because of my relations with them. So you know, one thing leads to another. It's sort of like you know when you belong to a certain union, they hand down from generation to generation. So you get passed on some stories, and you can either believe them or not believe them. But I just want to, Art, You're, I'm just saying, I'm just one more figure. And before I get coordinated, which I'm sure they already triangulated me, I'm going to go let you guys do your thing. Thank you.
+Well, I have some distant relatives who were involved in the OSS back in the '40s, and which got me involved only because of my relations with them. So you know, one thing leads to another. It's sort of like you know when you belong to a certain union, they hand down from generation to generation. So you get passed on some stories, and you can either believe them or not believe them. But I just want to, Art, You're, I'm just saying, I'm just one more figure. And before I get coordinated, which I'm sure they already triangulated me, I'm going to go let you guys do your thing. Thank you.
 
 [01:53:39] Art Bell:  
 All right. Thank you very much for the call. Before we go to another call, this one catches my interest a little bit. You guys have both apparently researched what Edison did, and I think one of the last things he did was invent the spirit phone. Right.

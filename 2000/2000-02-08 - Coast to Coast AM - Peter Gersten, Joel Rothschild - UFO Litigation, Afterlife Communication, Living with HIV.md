@@ -524,7 +524,7 @@ Absolutely.
 All right.
 
 [00:53:50] Joel Rothschild:  
-Now I'm going to tell you we had another pact that got violated, and that has to do with the first signal from beyond. At this time in the early 90s, there was no hope for people with AIDS.
+Now I'm going to tell you we had another pact that got violated, and that has to do with the first signal from beyond. At this time in the early '90s, there was no hope for people with AIDS.
 
 [00:54:03] Art Bell:  
 That's right.
@@ -2150,7 +2150,7 @@ I have an employee who works for me who divulged this to me, and I said, "You're
 And she received them ostensibly from where?
 
 [02:55:27] Caller 19:  
-Through her deceased husband, who was going, who was an investigator for the military in the eighties. There was some danger involved with these. That's why I want to do this privately.
+Through her deceased husband, who was going, who was an investigator for the military in the '80s. There was some danger involved with these. That's why I want to do this privately.
 
 [02:55:39] Art Bell:  
 Yes.

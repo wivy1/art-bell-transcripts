@@ -2337,7 +2337,7 @@ I'm a little nervous, so please bear with me. Anyway, in Nova Scotia, Canada, an
 Different time.
 
 [03:22:50] Caller 36 (Mike):  
-Yeah, exactly. So basically, how the story went that I heard was that just because of the fact that they were black, and you know, they were doing all right for themselves, some of the white settlers came and hung them. Basically, you know, and the house was abandoned for years, and people fixed it up over time. My parents are actually expats. They came up here in the late seventies, and you know, rebuilt this house, and you know it's work in progress kind of thing, but hobby farm kind of idea. Anyway, yeah, yeah, like I said, we've gotten more verification over the years. We got some information from the deed office that verified their name. It was names were actually
+Yeah, exactly. So basically, how the story went that I heard was that just because of the fact that they were black, and you know, they were doing all right for themselves, some of the white settlers came and hung them. Basically, you know, and the house was abandoned for years, and people fixed it up over time. My parents are actually expats. They came up here in the late '70s, and you know, rebuilt this house, and you know it's work in progress kind of thing, but hobby farm kind of idea. Anyway, yeah, yeah, like I said, we've gotten more verification over the years. We got some information from the deed office that verified their name. It was names were actually
 
 [03:23:33] Art Bell:  
 Okay. Well, I don't need the name, but it is.

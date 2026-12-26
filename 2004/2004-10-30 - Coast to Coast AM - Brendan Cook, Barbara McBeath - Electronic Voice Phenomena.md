@@ -168,7 +168,7 @@ Awesome. Hey, the daylight savings time is a whole ball of wax. But those tones 
 Yes.
 
 [00:19:41] Caller 5:  
-In the 70s and 80s, that first tone you played was a test line that we would call, and it would measure the distance of the loop that you're in.
+In the '70s and '80s, that first tone you played was a test line that we would call, and it would measure the distance of the loop that you're in.
 
 [00:19:50] Art Bell:  
 Yeah, I've heard that too. It does sound similar to that. So I'm wondering if they're just
@@ -1441,7 +1441,7 @@ I mean, literally.
 Oh my God! I mean, that's how most horror movies start, you know? Let's go spend the night. Let's go spend the night in the house down the block that we all know about. Come on, right? And we all know what happens. You guys made it out alive, obviously. However, you guys never freak out when you're doing this kind of thing. I mean, in a prison closed up all yours all night long, where there are reportedly ghosts. No, no fear, huh?
 
 [01:33:45] Brendan Cook:  
-Not so much fear, but there was definitely an atmosphere, and I think this has a lot to do with it being a prison, and you know, especially before we started this investigation, the prison had hired a. It was actually one of the ex-guards for the prison when it was actually active in the 60s, and he gave us a tour of the prison during the day. Yeah, during the day.
+Not so much fear, but there was definitely an atmosphere, and I think this has a lot to do with it being a prison, and you know, especially before we started this investigation, the prison had hired a. It was actually one of the ex-guards for the prison when it was actually active in the '60s, and he gave us a tour of the prison during the day. Yeah, during the day.
 
 [01:34:13] Art Bell:  
 Yes.

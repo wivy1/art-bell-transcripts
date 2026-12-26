@@ -1027,7 +1027,7 @@ Yeah, I just want to mention something about Ray Bradbury. He called a local sho
 Oh, yes.
 
 [01:14:26] Caller 16 (Max):  
-And he said back in the early seventies, he went to the the Tut the Tutankhamen exhibit, and he said on a break from one of his plays that was playing here, and he said, "When I looked into I don't know the words for it, but you know that common picture of the the Tutankhamen thing, so to speak, he said, ' I saw, I saw Mars.'" He said it on the air. He just kind of said that extemporaneously off the cuff.
+And he said back in the early '70s, he went to the the Tut the Tutankhamen exhibit, and he said on a break from one of his plays that was playing here, and he said, "When I looked into I don't know the words for it, but you know that common picture of the the Tutankhamen thing, so to speak, he said, ' I saw, I saw Mars.'" He said it on the air. He just kind of said that extemporaneously off the cuff.
 
 [01:14:49] Art Bell:  
 I sure, I sure would like to interview Ray Bradbury, as a matter of fact. Yeah.

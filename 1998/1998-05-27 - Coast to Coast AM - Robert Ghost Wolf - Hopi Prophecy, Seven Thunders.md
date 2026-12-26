@@ -2120,7 +2120,7 @@ I'd like to thank you for getting your wife, Laurie, to communicate with me. Tha
 Yes, I most certainly do.
 
 [02:52:57] Caller 14 (Dr. Singh):  
-I'm looking from the Sanskrit text in India. Yes. And it prophecies to in connection to what is happening out here. They speak about similar things, catastrophic things back in the fifties, they started releasing this information, and in a lot of the prophecies, they speak about similar changes in the around the world. Right. Now, what I wanted to ask you about is if you looked at any of the Eastern religions.
+I'm looking from the Sanskrit text in India. Yes. And it prophecies to in connection to what is happening out here. They speak about similar things, catastrophic things back in the '50s, they started releasing this information, and in a lot of the prophecies, they speak about similar changes in the around the world. Right. Now, what I wanted to ask you about is if you looked at any of the Eastern religions.
 
 [02:53:39] Art Bell:  
 All right, I, you know, I suppose it's a valid question, but you're not a biblical scholar. You're an expert on Native American prophecy, and have you looked at Eastern religions?

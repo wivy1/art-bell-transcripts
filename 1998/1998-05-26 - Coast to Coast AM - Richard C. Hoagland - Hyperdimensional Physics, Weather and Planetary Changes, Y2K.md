@@ -1301,7 +1301,7 @@ Cycles per second. Well, I went and looked up the fundamental physics of what th
 Yes,
 
 [01:33:21] Richard C. Hoagland:  
-That would mean that the speed of light had to have changed by a substantial fraction. The model can rule that out. I have papers in the literature by Michelson back in the twenties. Remember Michelson and Michelson-Morley.
+That would mean that the speed of light had to have changed by a substantial fraction. The model can rule that out. I have papers in the literature by Michelson back in the '20s. Remember Michelson and Michelson-Morley.
 
 [01:33:34] Art Bell:  
 Yes,
@@ -1877,7 +1877,7 @@ Yeah, I sent you faxes a couple of times, and it was during the daytime when you
 Vaguely.
 
 [02:09:21] Caller 2 (Tim):  
-Yes, yes, yes. Okay, okay. What, what, what? Well, there's two photographs from the Mariner 9 mission from the early seventies, and I remember hearing something about you know pictures from Mariner that showed some anomalies of Mars, and I've never heard them referenced. And the only time I'd ever actually seen them was in Carl Sagan's book, and he cryptically just includes them in the text without any further reference in the actual copy or in the actual TV series. And it shows two places outside of Cydonia that have some anomalous markings. For instance, there's one from the Tharsis Plateau that shows like a thirty perfect twenty five degree angle of what looks like I don't know it looks like a double line no crossing zone marking from the highway and also it's got three sided pyramids from a part of Mars called Elysium and I've never heard any follow up I don't know if these photographs are some tucked away in a dusty old file nobody
+Yes, yes, yes. Okay, okay. What, what, what? Well, there's two photographs from the Mariner 9 mission from the early '70s, and I remember hearing something about you know pictures from Mariner that showed some anomalies of Mars, and I've never heard them referenced. And the only time I'd ever actually seen them was in Carl Sagan's book, and he cryptically just includes them in the text without any further reference in the actual copy or in the actual TV series. And it shows two places outside of Cydonia that have some anomalous markings. For instance, there's one from the Tharsis Plateau that shows like a thirty perfect twenty five degree angle of what looks like I don't know it looks like a double line no crossing zone marking from the highway and also it's got three sided pyramids from a part of Mars called Elysium and I've never heard any follow up I don't know if these photographs are some tucked away in a dusty old file nobody
 
 [02:10:22] Art Bell:  
 All right, well, let's see if Richard can comment on it. Do you know about this, Richard?

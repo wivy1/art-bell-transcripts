@@ -722,7 +722,7 @@ Right. So again, you know, it's we come back to Chamberlain's problem. How do we
 No, you're the president. Okay, and we have a no-fly zone because you decreed it. So now the Russians just violated the no-fly zone. What do you do, Mr. President?
 
 [01:09:29] Caller 8 (Dutch):  
-Well, if there are American lives at danger, all right. If there's a real situation where American lives are danger, you react one way. But if you take a look at the missile Cuban crisis, our planes. Our planes took damage. Our planes took bullets from the Cubans, but the pilots were ordered to not get shot. And by being ordered not to get shot, in essence, they didn't report being shot. Then they prevented a huge crisis in Cuba back in the 60s.
+Well, if there are American lives at danger, all right. If there's a real situation where American lives are danger, you react one way. But if you take a look at the missile Cuban crisis, our planes. Our planes took damage. Our planes took bullets from the Cubans, but the pilots were ordered to not get shot. And by being ordered not to get shot, in essence, they didn't report being shot. Then they prevented a huge crisis in Cuba back in the '60s.
 
 [01:10:05] Art Bell:  
 All right, and so then how would you move that thinking into a situation, Mr. President, where your no fly zone has just been violated? Russia's flying jets like crazy, like they are right now. So what do we do?
@@ -833,7 +833,7 @@ Well, the first thing I would do is I would have to get the people of this count
 And
 
 [01:21:11] Caller 9 (John):  
-If you have a suspicion that somebody may be carrying something, there are many mornings because I get up at five a.m., so I'm out early with the crowds. There are many mornings where I'll go to work and I'll see something because I take buses and trains to get to work in Lower Manhattan. If I'm not doing field work, so I'll see something on the subway. I mean, one one one day I had I saw boxes of metal stuff underneath the benches they have in the subway system. Other people just walk by it like nothing's going on. I'll stop. I'll call it in. I'll let the motorman know. I'll say, look, get PD down here. I'll call 911 myself. Have them come down and shut the station down and let the bomb squad come in. This is stuff where people are not used to doing. I mean, they're not aware of their surroundings. They don't pay close enough attention to it. That's part of the problem you have, and people don't like to live like that. And I understand it. It's a factor of life that I mean, it's changed a lot since when I was a kid growing up in the 60s and 70s. You know, 70s pretty much. You know, I was a kid growing up. Things were different back then. You know, you had your little things going on, but not to this extent. No. Now, what's changed that brought all this on? That's another thing you have to look at.
+If you have a suspicion that somebody may be carrying something, there are many mornings because I get up at five a.m., so I'm out early with the crowds. There are many mornings where I'll go to work and I'll see something because I take buses and trains to get to work in Lower Manhattan. If I'm not doing field work, so I'll see something on the subway. I mean, one one one day I had I saw boxes of metal stuff underneath the benches they have in the subway system. Other people just walk by it like nothing's going on. I'll stop. I'll call it in. I'll let the motorman know. I'll say, look, get PD down here. I'll call 911 myself. Have them come down and shut the station down and let the bomb squad come in. This is stuff where people are not used to doing. I mean, they're not aware of their surroundings. They don't pay close enough attention to it. That's part of the problem you have, and people don't like to live like that. And I understand it. It's a factor of life that I mean, it's changed a lot since when I was a kid growing up in the '60s and 70s. You know, 70s pretty much. You know, I was a kid growing up. Things were different back then. You know, you had your little things going on, but not to this extent. No. Now, what's changed that brought all this on? That's another thing you have to look at.
 
 [01:22:24] Art Bell:  
 And I want to look at that. I mean, you're right. So you're saying, look, get ready for it. Life is going to change in ways you may not like. It's going to have to.
@@ -995,7 +995,7 @@ Yeah.
 Yeah. There's not much that going on, doctor, and I wonder why in that you know it's 94 million people or more now, so it's a big sample. Why don't they have it, and we have so much of it? Any thoughts?
 
 [01:37:04] John Liebert:  
-Well, you know, if you're looking at it from the perspective of transcultural psychiatry, comparing one society and culture to another, you know, you can dial back to the Society Islands back in the. There's a literature out of there back in the 70s during the Vietnam War when we were again during that period of time, we were interested in violence because.
+Well, you know, if you're looking at it from the perspective of transcultural psychiatry, comparing one society and culture to another, you know, you can dial back to the Society Islands back in the. There's a literature out of there back in the '70s during the Vietnam War when we were again during that period of time, we were interested in violence because.
 
 [01:37:35] Art Bell:  
 Doctor, I'm sorry, we have a very short break. 2 minutes.
@@ -1076,7 +1076,7 @@ Almost zero, actually. But don't get me wrong. You can get your pocket picked. Y
 Well, that yeah, that's a. But there's a purpose in that. It's you know, it's robbery, and that's very different than what we're talking about.
 
 [01:44:36] Art Bell:  
-It is all right. Then let me ask you this: In the eighties, President Ronald Reagan more or less emptied out the psychiatric hospitals.
+It is all right. Then let me ask you this: In the '80s, President Ronald Reagan more or less emptied out the psychiatric hospitals.
 
 [01:44:49] John Liebert:  
 Well, that's a whole different issue.
@@ -1463,7 +1463,7 @@ It's okay. It's an honor to talk to you. I have an opinion about what to do abou
 Oh yes,
 
 [02:13:45] Caller 16:  
-Beheading Christians and then just killing Americans, you know, in different countries, tourists, that type thing. I think we need to get with the people that are with America. The other countries are allies, and maybe close all of our borders just temporarily, and get together and go over here and put boots to asses like we would have back, you know, in the seventies, sixties, and 70s, and just try to eradicate it because it's a disease. These Muslim extremists. That's just my opinion, and people may, everybody may not agree with that.
+Beheading Christians and then just killing Americans, you know, in different countries, tourists, that type thing. I think we need to get with the people that are with America. The other countries are allies, and maybe close all of our borders just temporarily, and get together and go over here and put boots to asses like we would have back, you know, in the '70s, sixties, and '70s, and just try to eradicate it because it's a disease. These Muslim extremists. That's just my opinion, and people may, everybody may not agree with that.
 
 [02:14:26] Art Bell:  
 Well, everybody may not, but that's what we're here for-to let you voice it.

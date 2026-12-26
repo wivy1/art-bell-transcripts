@@ -1499,7 +1499,7 @@ Hello, Art. This is KOGO and also LA. Yes, sir. In LA. That situation in Detroit
 Reminds me of the story in New York where the woman was stabbed while everybody watched.
 
 [01:49:35] Caller 20:  
-Yeah, that was back in the 60s.
+Yeah, that was back in the '60s.
 
 [01:49:37] Art Bell:  
 Yeah.
@@ -3046,7 +3046,7 @@ Hi, how you doing? You've had a really interesting show tonight, and you're abso
 Thank you for calling and verifying that. Yeah,
 
 [03:08:25] Caller 42 (Mark):  
-I wanted to also say that if you know, like with Santilli's upcoming release and all that kind of stuff, if people really got on to the fact, if it was so, not saying it is, but if it was so, and say maybe there was just a mass landing so that everybody in the world could really see that there were was other intelligent life in the universe and we weren't the only ones created in God's image. My goodness, I think a whole lot of people would be back to the 20s stock crash. lot of people will be running around, very, very numb.
+I wanted to also say that if you know, like with Santilli's upcoming release and all that kind of stuff, if people really got on to the fact, if it was so, not saying it is, but if it was so, and say maybe there was just a mass landing so that everybody in the world could really see that there were was other intelligent life in the universe and we weren't the only ones created in God's image. My goodness, I think a whole lot of people would be back to the '20s stock crash. lot of people will be running around, very, very numb.
 
 [03:09:06] Art Bell:  
 All right. Let me present you with an alternative idea. Suppose somehow these people did have really good transportation, and so they made it here. But when they came down off the ramp, they were like dumb and dumber.

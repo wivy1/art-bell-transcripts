@@ -1175,7 +1175,7 @@ Have you ever spoken with a vampire, Father?
 Yes, I have. I have. There was a school of vampirology. That's what it's called in Long Island,
 
 [01:44:13] Caller 4:  
-I knew the members of it in the 70s. I've lost track of all of them. That school's been shut down. It is moved.
+I knew the members of it in the '70s. I've lost track of all of them. That school's been shut down. It is moved.
 
 [01:44:19] Malachi Martin:  
 Really?
@@ -1325,7 +1325,7 @@ Yes, sir. Good morning. You know the man who calls about the vampirism and all t
 Yeah, he called a little while ago. Yes.
 
 [01:52:20] Caller 6:  
-Back in the 70s, I used to take a lot of hallucinogenic acid.
+Back in the '70s, I used to take a lot of hallucinogenic acid.
 
 [01:52:25] Art Bell:  
 Yep.
@@ -2408,7 +2408,7 @@ Good morning, my friends. Father, I had a question.
 Yes.
 
 [02:53:11] Caller 14 (Garrett):  
-I think today, I think a lot of our trouble is we forget who we are and what we're striving towards. I wondered if you had heard, if had any comment on the thirty-something volumes the Vatican has recently released and has held back since the 30s from Luisa Piccarreta, called the Books of Heaven.
+I think today, I think a lot of our trouble is we forget who we are and what we're striving towards. I wondered if you had heard, if had any comment on the thirty-something volumes the Vatican has recently released and has held back since the '30s from Luisa Piccarreta, called the Books of Heaven.
 
 [02:53:38] Malachi Martin:  
 Yes, I haven't read them all. I've read a lot of Luisa Piccarreta.

@@ -346,7 +346,7 @@ This is James calling from near Atlanta, Georgia. Listen to you on 640 AM 105.7 
 That's the way to do a promo.
 
 [00:31:23] Caller 5 (James):  
-Yes, I just so happened. Well, before I get to my point, I'm just having to pull out my old Grease album from the 70s I got for my birthday, and I've got the complete soundtrack album.
+Yes, I just so happened. Well, before I get to my point, I'm just having to pull out my old Grease album from the '70s I got for my birthday, and I've got the complete soundtrack album.
 
 [00:31:33] Art Bell:  
 Yes, so do I.

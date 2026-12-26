@@ -1775,7 +1775,7 @@ No good deal.
 Yeah, you listen. I just wanted to ask you. You know, when I was a kid, I used to watch the Jetsons, and Ego George would be going along in his little guy they're you know flying around. How about is it feasible to have cars with little, small nuclear power cells that would be you know because we're going to run out of these fossil fuels eventually. I'm just wondering if that would be something that we could do in the future.
 
 [02:25:47] Andrew Karam:  
-Now, believe it or not, they built a nuclear airplane back in the 60s.
+Now, believe it or not, they built a nuclear airplane back in the '60s.
 
 [02:25:51] Art Bell:  
 Is it car?

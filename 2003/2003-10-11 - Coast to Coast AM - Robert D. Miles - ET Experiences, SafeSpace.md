@@ -280,7 +280,7 @@ I agree with you. Did you do you know about Mary appearing in Egypt? They saw he
 No, that's one I hadn't heard of.
 
 [00:38:01] Caller 4 (Joe):  
-Photographed. Oh, millions saw her in Egypt back in the sixties, and it did stop the war between the Christians and the Muslims. And it's amazing. It's on websites somewhere.
+Photographed. Oh, millions saw her in Egypt back in the '60s, and it did stop the war between the Christians and the Muslims. And it's amazing. It's on websites somewhere.
 
 [00:38:12] Art Bell:  
 Well, if you have any information on that event at all? I would heartily appreciate an email if you can email me any links on that. That's really. So I wonder if that's true that Mary appeared on television in Israel and in some Arab nations. Is that what occurred? Huh? How could news of that magnitude not be apparent in the rest of the world? A wild card line. You're on the air. Hello.
@@ -1698,7 +1698,7 @@ Absolutely. Not only considered the possible possibility, but I've you know I've
 Why?
 
 [02:01:33] Robert D. Miles:  
-Because I I felt like I needed to understand the process of what these things that we were going to do as a society we would have to go through, and you know I firmly believe that we first of all there is no shortage of food on the planet. Bucky Fuller in the World Game clear back in the 60s created the model that showed that there was adequate resources and even at that time adequate technology to be able to feed and house and clothe the population of the planet.
+Because I I felt like I needed to understand the process of what these things that we were going to do as a society we would have to go through, and you know I firmly believe that we first of all there is no shortage of food on the planet. Bucky Fuller in the World Game clear back in the '60s created the model that showed that there was adequate resources and even at that time adequate technology to be able to feed and house and clothe the population of the planet.
 
 [02:02:15] Art Bell:  
 Where is that technology?

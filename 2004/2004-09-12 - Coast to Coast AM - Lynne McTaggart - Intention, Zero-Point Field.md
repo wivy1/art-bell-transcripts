@@ -829,7 +829,7 @@ They you know, they monitored and found that there was a big shift right before 
 I know. I wonder if governments, particularly our government here in America, has begun to take an interest yet. You would certainly think in this day and age of you know terrorist awareness and all that that we would begin to take an interest in something like that once it's crossed some certain threshold of proof.
 
 [00:59:46] Lynne McTaggart:  
-Well, I mean you would think so, and the big problem is they probably do. Just as they have been interested in UFOs for years, and they were interested in psychic spying in the seventies. The problem is the rank and file, like us, don't find out about that. That these are probably black projects where they're you know looking into things like this. But the official party line, of course, is that they're not interested, and this is a lot of hooey.
+Well, I mean you would think so, and the big problem is they probably do. Just as they have been interested in UFOs for years, and they were interested in psychic spying in the '70s. The problem is the rank and file, like us, don't find out about that. That these are probably black projects where they're you know looking into things like this. But the official party line, of course, is that they're not interested, and this is a lot of hooey.
 
 [01:00:15] Art Bell:  
 I take it you don't believe that at all.
@@ -853,7 +853,7 @@ Well, I think it would verify a lot of people's beliefs in one sense, and then I
 Well, that's a pretty good question by itself. This apparently initially occurred back in February of two thousand and three, and we're just now hearing about it. Now, I've been told by SETI and have interviewed many people in SETI that we would be told right away if they got some kind of signal. Now, I don't know that I'm buying that. How about you?
 
 [01:03:17] Lynne McTaggart:  
-I don't buy it at all. I mean, it's just as I say, like the Stargate psychic spying program. I mean, that took it. Still, we still haven't got all of the information about that. Only a tiny bit of it has been declassified, and here was extremely good, solid evidence that remote viewing works. That you know that we can actually spy on the Russians as they did in the seventies and spy on other countries through remotely, just through thought, and that way, you know, it was hidden. And despite the fact that everybody knows about it now, they still hide the, you know, the data about it. They still haven't declassified all the information.
+I don't buy it at all. I mean, it's just as I say, like the Stargate psychic spying program. I mean, that took it. Still, we still haven't got all of the information about that. Only a tiny bit of it has been declassified, and here was extremely good, solid evidence that remote viewing works. That you know that we can actually spy on the Russians as they did in the '70s and spy on other countries through remotely, just through thought, and that way, you know, it was hidden. And despite the fact that everybody knows about it now, they still hide the, you know, the data about it. They still haven't declassified all the information.
 
 [01:04:02] Art Bell:  
 Well, that's right.
@@ -1330,7 +1330,7 @@ Yeah, I'm turning it. I'm turning it off. I'm sorry, I didn't know about these.
 Okay, well, we'll wait until your radio's off. Okay.
 
 [02:22:26] Caller 17:  
-There was an experiment done at a Midwestern University back in the 70s, and it was grant money in reference to the possibility of a mind experiment, if you will, in reference to taking and just concentrating on the construction of a barn. And university students stood around in a circle, concentrated on all of the construction elements, be it the bolts and the
+There was an experiment done at a Midwestern University back in the '70s, and it was grant money in reference to the possibility of a mind experiment, if you will, in reference to taking and just concentrating on the construction of a barn. And university students stood around in a circle, concentrated on all of the construction elements, be it the bolts and the
 
 [02:22:59] Art Bell:  
 In the old days they used to take a hammer and nails and help build it. Now you're saying they stand around and instructed to get.
@@ -1360,7 +1360,7 @@ Mind over matter.
 Yeah. As we said earlier, these things seem to happen at the margins of what we can measure. Meaning, computers spitting out random numbers, we can cause it to start going non random. But that's a very light feather touch in the physical world, right, Lynne?
 
 [02:24:02] Lynne McTaggart:  
-Well, yeah. I mean, there is some work with you know psychokinesis, you know, which is the real big mind over matter effects, and there's work with you know about poltergeists. But it's been hard to study people like Uri Geller, for instance, who was you know a lot of the scientists working on with him in the seventies said he wasn't a fake. I mean, he was really bending spoons. But every time they tried to actually put him in a lab and put a video camera on him, they couldn't get him. He couldn't do it. So it was some sort of zone he got into where he just couldn't be observed in it. I mean, they would see him doing it, but on an informal basis, but not in a lab.
+Well, yeah. I mean, there is some work with you know psychokinesis, you know, which is the real big mind over matter effects, and there's work with you know about poltergeists. But it's been hard to study people like Uri Geller, for instance, who was you know a lot of the scientists working on with him in the '70s said he wasn't a fake. I mean, he was really bending spoons. But every time they tried to actually put him in a lab and put a video camera on him, they couldn't get him. He couldn't do it. So it was some sort of zone he got into where he just couldn't be observed in it. I mean, they would see him doing it, but on an informal basis, but not in a lab.
 
 [02:24:44] Art Bell:  
 And you believe that firmly. You know, a skeptic, for example, would say, "Would say, sorry, case made. He can't do it in front of the scientists. Therefore, it ain't."
@@ -1390,7 +1390,7 @@ And he said those kinds of things happened all the time with Geller.
 I've interviewed Edgar Mitchell, and never once has he told me this story. That's amazing.
 
 [02:26:11] Lynne McTaggart:  
-Yeah, it's a really interesting story, but he said it was happening all the time with Uri, because of course he was working with some of the scientists in the seventies, trying to get funding for things like studies of Uri Geller. He was, you know, very interested in consciousness, as you well know. But that was one of the most interesting things that happened to him. There, there, the pin came out in his mouth. So it was, you know, things like that he said were happening all the time. So there's definitely a, you know, an energy around people like that, and in many cases, the as I say, the young seem to be able to have. They seem to be much easier at, you know, much better at bending spoons and automatic at it than people like us.
+Yeah, it's a really interesting story, but he said it was happening all the time with Uri, because of course he was working with some of the scientists in the '70s, trying to get funding for things like studies of Uri Geller. He was, you know, very interested in consciousness, as you well know. But that was one of the most interesting things that happened to him. There, there, the pin came out in his mouth. So it was, you know, things like that he said were happening all the time. So there's definitely a, you know, an energy around people like that, and in many cases, the as I say, the young seem to be able to have. They seem to be much easier at, you know, much better at bending spoons and automatic at it than people like us.
 
 [02:26:52] Art Bell:  
 Certainly, a lot of people I've interviewed, Lynne, about ghosts and about hauntings and about poltergeist kind of activity-that's all come, or even the majority of it, from young teenage girls.
@@ -1558,7 +1558,7 @@ That is a great question.
 Yeah.
 
 [02:41:38] Lynne McTaggart:  
-Well, again, it's creating a you know a field of intent that many people would say is you know is very much affecting us in Britain and in America about being terribly fearful about and needlessly fearful about terrorist attacks. Not to say we shouldn't be vigilant, etc. But certainly that kind of idea is. I think many ideas are an infection that take hold, and they affect the energy field. And certainly, you know, one could argue that a similar situation happened in Germany in the forties with Hitler, in the thirties and forties with Hitler. And there's, you know, possibly some truth to that. And I suppose now it's important for us to all send a positive intention for our president, current president and future president, whoever that is, to handle this wisely.
+Well, again, it's creating a you know a field of intent that many people would say is you know is very much affecting us in Britain and in America about being terribly fearful about and needlessly fearful about terrorist attacks. Not to say we shouldn't be vigilant, etc. But certainly that kind of idea is. I think many ideas are an infection that take hold, and they affect the energy field. And certainly, you know, one could argue that a similar situation happened in Germany in the '40s with Hitler, in the '30s and '40s with Hitler. And there's, you know, possibly some truth to that. And I suppose now it's important for us to all send a positive intention for our president, current president and future president, whoever that is, to handle this wisely.
 
 [02:42:31] Art Bell:  
 Lynne, you know, I would like to believe that positive intent is stronger than negative intent. That positive intent is more likely going to be successful than negative intent. But I've got to be honest with you. I don't believe that. I don't. I think it is just a neutral power. It seems to me a neutral power that can be, you know, perhaps affected or driven equally by positive or negative intent.

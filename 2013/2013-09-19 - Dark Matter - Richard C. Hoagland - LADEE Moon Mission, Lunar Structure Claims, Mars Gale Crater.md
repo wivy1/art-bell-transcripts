@@ -630,7 +630,7 @@ Well,
 They're very different,
 
 [00:38:34] Richard C. Hoagland:  
-But there's two different processings. One, remember, back in the 60s, we didn't have digital. Everything was dark rooms, photographs. Remember film, guys. Remember Tri-X and Ektachrome and all those things.
+But there's two different processings. One, remember, back in the '60s, we didn't have digital. Everything was dark rooms, photographs. Remember film, guys. Remember Tri-X and Ektachrome and all those things.
 
 [00:38:49] Art Bell:  
 Sure, sure, sure.
@@ -1215,7 +1215,7 @@ Well, the face on Mars is real. There's an ancient city around it. There's been 
 And that's probably thanks to you.
 
 [01:14:50] Richard C. Hoagland:  
-Well, no, it's thanks to NASA people inside really wanting to know and lying through their teeth to everybody else. But the data says they are really interested, despite what they say. If it's just a pile of rocks, why do you spend billions of dollars over 30 years from the 70s taking pictures of a place?
+Well, no, it's thanks to NASA people inside really wanting to know and lying through their teeth to everybody else. But the data says they are really interested, despite what they say. If it's just a pile of rocks, why do you spend billions of dollars over 30 years from the '70s taking pictures of a place?
 
 [01:15:15] Art Bell:  
 Well,
@@ -1545,7 +1545,7 @@ The American people were so tired, so sick to death of endless endless war. They
 Okay, but Richard, my question is: Are we ready?
 
 [01:42:51] Richard C. Hoagland:  
-Yes, we'll never be more ready. Like as Greer said the other night, it would have been a lot easier, I think, 50 years ago, because the fifties we were all expecting there was somebody out there. Now the movies had them all being really, really bad guys, right?
+Yes, we'll never be more ready. Like as Greer said the other night, it would have been a lot easier, I think, 50 years ago, because the '50s we were all expecting there was somebody out there. Now the movies had them all being really, really bad guys, right?
 
 [01:43:09] Art Bell:  
 That's right.
@@ -2541,7 +2541,7 @@ Yeah, of course.
 What if it's not junk?
 
 [02:38:33] Richard C. Hoagland:  
-Exactly, but our evidence is not having to do with the junk DNA. It has to do with something even more interesting that proves a fraction of the current human. And this is mainstream studies, and the folks doing the studies, which have gone back to the fifties, they didn't know what they got, so again, they just published it, not knowing they should have kept it secret. And the cover-up crowd, who are actually not very smart, you know, they're basically operating on some kind of manual. You know they let lots of stuff through either by design, the long education process the Brookings called for, where you turn up the water slowly on our poor little frog, or it's because they simply don't know what to keep secret because they don't know any more than we do, and they don't know the key things that will allow someone to put the puzzle together and make the big picture.
+Exactly, but our evidence is not having to do with the junk DNA. It has to do with something even more interesting that proves a fraction of the current human. And this is mainstream studies, and the folks doing the studies, which have gone back to the '50s, they didn't know what they got, so again, they just published it, not knowing they should have kept it secret. And the cover-up crowd, who are actually not very smart, you know, they're basically operating on some kind of manual. You know they let lots of stuff through either by design, the long education process the Brookings called for, where you turn up the water slowly on our poor little frog, or it's because they simply don't know what to keep secret because they don't know any more than we do, and they don't know the key things that will allow someone to put the puzzle together and make the big picture.
 
 [02:39:25] Art Bell:  
 Well, either that or they've you've really annoyed them, Richard, and they're trying to drive you completely insane. You're on the air with Richard C. Hoagland on Dark Matter. Hello.
@@ -2613,7 +2613,7 @@ Terrible phone.
 I'm sorry. There was a probe sent to Mars a few years back that was apparently destroyed by a laser from Mars. Did that actually happen?
 
 [02:42:38] Richard C. Hoagland:  
-No. the probe you're talking about is a Mars Observer. They were putting it into orbit, and they suddenly lost communication. And of course, I was on CNN with a press conference that very afternoon, and I said on the record that this is the way you take the mission black. And with the sophistication of computers, even back in the early nineties, what used to take hundreds of people sitting in a mission control, you could run with five guys in a basement and a few laptops. So I always felt Mars Observer disappeared, so that again they could look at what they were going to see and make the political decision: do we tell them or do we wait?
+No. the probe you're talking about is a Mars Observer. They were putting it into orbit, and they suddenly lost communication. And of course, I was on CNN with a press conference that very afternoon, and I said on the record that this is the way you take the mission black. And with the sophistication of computers, even back in the early '90s, what used to take hundreds of people sitting in a mission control, you could run with five guys in a basement and a few laptops. So I always felt Mars Observer disappeared, so that again they could look at what they were going to see and make the political decision: do we tell them or do we wait?
 
 [02:43:25] Art Bell:  
 Okay, I've got a question, Richard.
@@ -2949,7 +2949,7 @@ And the first part of the 20th century?
 Yes.
 
 [02:59:00] Richard C. Hoagland:  
-Well, he didn't. And a lot of experimentation has proven there is an ether. Obviously, in two minutes, I don't have time to go through the experiments. But the Russians, the British, the Australians, there's a huge cadre of physicists who have been publishing for years experiments proving there is an ether, there is a medium, a matrix, a plenum between everything, out of which matter and light and energy that we understand derives from. What I did, based on the geometry and the physics models that seem to be laid out on the ground at Cydonia, in those recurring specific geometric numbers and geometries, is I created a technology which can actually measure the changes in the torsion field in the ether here on Earth. And it's portable. It's digitized. It's built around the inertial properties of a tuning fork in an Accutron Bulova commercial watch, which was a huge rage back in the 60s when Bulova first brought it out. And NASA zapped it into everything they could think of: spacecraft, astronauts, you know, control systems. And then they quietly took them all out. And why did they do that? Because they're responding to changes in the torsion field, and they're lousy under certain circumstances at keeping time. Because they don't keep time; they change the frequency depending upon what the field is doing.
+Well, he didn't. And a lot of experimentation has proven there is an ether. Obviously, in two minutes, I don't have time to go through the experiments. But the Russians, the British, the Australians, there's a huge cadre of physicists who have been publishing for years experiments proving there is an ether, there is a medium, a matrix, a plenum between everything, out of which matter and light and energy that we understand derives from. What I did, based on the geometry and the physics models that seem to be laid out on the ground at Cydonia, in those recurring specific geometric numbers and geometries, is I created a technology which can actually measure the changes in the torsion field in the ether here on Earth. And it's portable. It's digitized. It's built around the inertial properties of a tuning fork in an Accutron Bulova commercial watch, which was a huge rage back in the '60s when Bulova first brought it out. And NASA zapped it into everything they could think of: spacecraft, astronauts, you know, control systems. And then they quietly took them all out. And why did they do that? Because they're responding to changes in the torsion field, and they're lousy under certain circumstances at keeping time. Because they don't keep time; they change the frequency depending upon what the field is doing.
 
 So what we've done over the last 10 years, since 2004, is we've taken this instrumentation and gone to various places to measure astronomical events, alignments like the transit of Venus across the surface of the Sun in 2004, and then again in 2012, and eclipses like the one in May of last year in 2012, and the one that occurred in Hawaii. I'm sorry, a few months ago. Okay. We've also taken it to various archaeological sites built by Mayans, built by Native Americans, built by. We haven't been to Egypt yet. That's one of the places I'm going to go. You know, current problems there notwithstanding. And what we've discovered is that the ancient cultures, when they were building these man-made mountains, pyramids, actually were building a solid-state amplifier of the background torsion field that allows me to measure changes both in the field and the really amazing part that we measured at Chichen Itza before the solstice last year. You can actually measure in that field the changing impressions of consciousness on the readings of the field.
 
@@ -3263,7 +3263,7 @@ And I found literally a few hours ago in one of my favorite magazines, which is 
 Wow!
 
 [03:15:32] Richard C. Hoagland:  
-And I've got to go look. I've got to call the guy up. I've got to connect him with Paul, and maybe you'll talk to him. He writes really good English, but he has photographs in the magazine this month's issue of this device that was built in the forties and it's been running in this museum since the 1940s.
+And I've got to go look. I've got to call the guy up. I've got to connect him with Paul, and maybe you'll talk to him. He writes really good English, but he has photographs in the magazine this month's issue of this device that was built in the '40s and it's been running in this museum since the 1940s.
 
 [03:15:53] Art Bell:  
 All right, another show. You're on the air with Richard C. Hoagland, Dark Matter. Hi.

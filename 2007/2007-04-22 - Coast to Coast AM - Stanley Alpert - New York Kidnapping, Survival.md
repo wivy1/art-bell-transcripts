@@ -1204,7 +1204,7 @@ You know, and you know what? The funny thing is, I talked. Actually, you know wh
 Oh my god!
 
 [01:52:32] Stanley Alpert:  
-And you know, literally six of them. You know, let's set these guys on fire because New York was kind of the Wild West in the seventies. And you know, I ended up getting a cop to catch all of them. And my friend said we better not go to court. And I said, screw that, we're going to court. I'm going to get these guys. People can't do that to people. I think it's real important. I know people. I know people are a little afraid at times, but I think it's real important that people make the justice system work. You have a moral obligation to the next person who's going to get victimized. And the other thing, of course, is once the FBI and the NYPD are interviewing me, you know, if I lie, it's a criminal violation.
+And you know, literally six of them. You know, let's set these guys on fire because New York was kind of the Wild West in the '70s. And you know, I ended up getting a cop to catch all of them. And my friend said we better not go to court. And I said, screw that, we're going to court. I'm going to get these guys. People can't do that to people. I think it's real important. I know people. I know people are a little afraid at times, but I think it's real important that people make the justice system work. You have a moral obligation to the next person who's going to get victimized. And the other thing, of course, is once the FBI and the NYPD are interviewing me, you know, if I lie, it's a criminal violation.
 
 [01:53:13] Art Bell:  
 Well, that's of course true, but now going back for a moment, before they released you, did they issue any threats about what would happen if you talked?

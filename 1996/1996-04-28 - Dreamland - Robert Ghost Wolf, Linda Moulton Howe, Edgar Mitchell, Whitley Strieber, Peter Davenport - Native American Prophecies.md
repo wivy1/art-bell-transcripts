@@ -260,7 +260,7 @@ Thank you. Good to be here.
 When did this change take place? When did you dump Wall Street and dump all these other careers that you've had and go to a simpler life?
 
 [00:24:17] Robert Ghost Wolf:  
-I dumped the American dream sometime in the mid eighties, Art.
+I dumped the American dream sometime in the mid '80s, Art.
 
 [00:24:21] Art Bell:  
 The American dream.

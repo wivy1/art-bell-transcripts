@@ -2218,7 +2218,7 @@ Right. I have personally done this by myself twice, and I've done it with a frie
 Could you share with us what your friend taught you to do?
 
 [02:50:54] Caller 11 (Vince):  
-Basically, this was back in the old hippie days. Back in the end of the sixties, early seventies, naturally, and we started out disappearing clouds together.
+Basically, this was back in the old hippie days. Back in the end of the '60s, early '70s, naturally, and we started out disappearing clouds together.
 
 [02:51:08] Alan Vaughan:  
 Oh, I see.

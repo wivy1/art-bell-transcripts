@@ -622,7 +622,7 @@ Crew chief. Crew chief.
 You didn't crew Francis Gary Powers' airplane.
 
 [00:50:51] Albert Taylor:  
-Oh God! All right, I'm not that old. I worked Francis Gary Powers. He flew in an A model U-2. An A model. I worked on the R models, which is a lot later generation, and the C models, which was we. I didn't. I did that in the late seventies.
+Oh God! All right, I'm not that old. I worked Francis Gary Powers. He flew in an A model U-2. An A model. I worked on the R models, which is a lot later generation, and the C models, which was we. I didn't. I did that in the late '70s.
 
 [00:51:06] Art Bell:  
 Okay.
@@ -634,7 +634,7 @@ And my experience with the U-2s, I quit. I got out. Of course, I went to college
 Skunk Works.
 
 [00:51:21] Albert Taylor:  
-That was a wonderful experience. That was back in the late seventies. I couldn't tell anybody about it.
+That was a wonderful experience. That was back in the late '70s. I couldn't tell anybody about it.
 
 [00:51:27] Art Bell:  
 And you were working on the F-117.
@@ -703,10 +703,10 @@ Well.
 So anyway.
 
 [00:53:33] Art Bell:  
-So well, no, let's stay here for a second. So you did that work in the seventies, right? Yes,
+So well, no, let's stay here for a second. So you did that work in the '70s, right? Yes,
 
 [00:53:39] Albert Taylor:  
-late seventies, and yeah, late seventies.
+late '70s, and yeah, late '70s.
 
 [00:53:41] Art Bell:  
 Well, if they were doing that then, then what do you think they're doing now?
@@ -868,7 +868,7 @@ Oh yeah, definitely, definitely. That was so much fun. It was so great working o
 Well, then again, then again, I mean, my whole audience would like to know, obviously, if we could do that, then what are we doing now?
 
 [00:59:54] Albert Taylor:  
-And that's you know the sky's the limit now. I mean that's very true because I worked on SDI back in the late eighties or in the mid eighties.
+And that's you know the sky's the limit now. I mean that's very true because I worked on SDI back in the late '80s or in the mid '80s.
 
 [01:00:05] Art Bell:  
 Yes, I know.
@@ -979,7 +979,7 @@ Okay, well—
 ... to be here.
 
 [01:05:39] Art Bell:  
-Well, particle beam weapons, huh? We had those then. This is in the eighties now. Definitely,
+Well, particle beam weapons, huh? We had those then. This is in the '80s now. Definitely,
 
 [01:05:48] Albert Taylor:  
 and not just had them; art they were developed. I mean, we weren't in the testing phase.

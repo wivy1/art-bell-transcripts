@@ -1254,7 +1254,7 @@ Would you? Hell yes. They tried to get me to sing when I was a political prisone
 No, no, no. Now what do you mean you were a political prisoner?
 
 [01:16:24] Caller 15 (Antonio):  
-Well, I was a political prisoner back in the 60s.
+Well, I was a political prisoner back in the '60s.
 
 [01:16:27] Art Bell:  
 Charged with what?
@@ -1299,13 +1299,13 @@ They did. They planted it. Why? To set me up.
 For because of what?
 
 [01:16:45] Caller 15 (Antonio):  
-They wanted to take us down back in the seventies. The people in the cartel.
+They wanted to take us down back in the '70s. The people in the cartel.
 
 [01:16:49] Art Bell:  
-I thought you said it was the sixties.
+I thought you said it was the '60s.
 
 [01:16:51] Caller 15 (Antonio):  
-Well, this is late sixties, early seventies.
+Well, this is late '60s, early seventies.
 
 [01:16:54] Art Bell:  
 All right. Well, thank you. But I don't think she's a political prisoner, and I'm sorry, but you can hear stories dumb doesn't like yours in the jailhouse. You know, everybody's innocent. They planted. They framed me. They framed me. Well, maybe they did, but for some nefarious reason. Mm. not saying that it doesn't happen. People do get framed, but not as frequently as you would imagine. Wildcard line, you're on the air. Hello.

@@ -351,7 +351,7 @@ You know, we have so many hundreds of triangles on our website. I'll be signing 
 That's right.
 
 [00:23:59] Peter Davenport:  
-You know, it's somewhat reminiscent of that classic, classic UFO film from the early fifties. I think fifty-one. You, I was raised on it. You probably remember it well. Entitled The Thing.
+You know, it's somewhat reminiscent of that classic, classic UFO film from the early '50s. I think fifty-one. You, I was raised on it. You probably remember it well. Entitled The Thing.
 
 [00:24:10] Art Bell:  
 I have seen The Thing so many times. I, I like the latter version of The Thing. They really did a very, very good job.

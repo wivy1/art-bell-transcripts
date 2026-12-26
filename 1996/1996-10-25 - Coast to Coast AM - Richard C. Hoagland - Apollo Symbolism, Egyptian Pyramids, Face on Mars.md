@@ -926,7 +926,7 @@ Well, of course, we're now older and sadder and somewhat wiser. One of the thing
 What was that?
 
 [01:12:57] Richard C. Hoagland:  
-Well, remember back in the 60s, we were in this all-out race with the Russians. We were supposed to be racing for the prize of putting men first on the moon, and seizing the high ground of, you know, philosophical and geopolitical thought, the hearts and minds of the uncommitted third world, et cetera, et cetera, fulfilling John Kennedy's vision. All of that, right?
+Well, remember back in the '60s, we were in this all-out race with the Russians. We were supposed to be racing for the prize of putting men first on the moon, and seizing the high ground of, you know, philosophical and geopolitical thought, the hearts and minds of the uncommitted third world, et cetera, et cetera, fulfilling John Kennedy's vision. All of that, right?
 
 [01:13:21] Art Bell:  
 Yes.

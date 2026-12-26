@@ -105,7 +105,7 @@ Let's let's talk about MUFON a little bit. You probably know Peter Davenport. I 
 Yes. I look at his site on a regular basis.
 
 [00:17:23] Art Bell:  
-National UFO Reporting Center. He and I had a discussion about the number of UFO reports compared with, I don't know, from the what the mid 40s on, and whether it's actually dropped in recent years. Do you think it has?
+National UFO Reporting Center. He and I had a discussion about the number of UFO reports compared with, I don't know, from the what the mid '40s on, and whether it's actually dropped in recent years. Do you think it has?
 
 [00:17:46] David Pares:  
 You know, our records indicate that the sightings at least in Nebraska have gone up.
@@ -669,7 +669,7 @@ The well, it is proprietary. You know, we do have a patent pending, but we are n
 You're not.
 
 [01:10:32] David Pares:  
-No, because the problem is in the early 50s, the Congress passed the law saying that they had the exclusive right to go into the patent office and take whatever they wanted and deem it national security or whatever.
+No, because the problem is in the early '50s, the Congress passed the law saying that they had the exclusive right to go into the patent office and take whatever they wanted and deem it national security or whatever.
 
 [01:10:47] Art Bell:  
 Yeah, they can also walk into your office and take whatever they want. So be careful.

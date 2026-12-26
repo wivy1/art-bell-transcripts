@@ -272,7 +272,7 @@ Well, maybe we've so. In other words, put simply, we've got a lot more people ma
 That's right. Or put, you know, from the half full, half empty image, we've got a very, very active Lucifer and Satan, because they are distinct demons, by the way. But that's something else, another story completely. But we have a very, very active demonic presence in our present in the present configuration of American society. I'm only speaking about America. Although I'm told, for instance, that there are eight active exorcists working in Rome and Milan, because Milan, Turin, and Rome are afflicted with an awful lot of possessed people and exorcizable people.
 
 [00:26:59] Art Bell:  
-All right. Let's go back to basics, please, please, please. Somebody says, ask Father Martin if the Exorcist movie is not, in fact, based on incidents that occurred at Saint Louis University, a Jesuit school in the early 70s. I'm a graduate of that school, and the folklore has it that there is an abandoned room at the top of Dubourg Hall, which was the site of an exorcism, which ultimately culminated at St. Francis Xavier Church. Georgetown U, the home of the protagonist from the Exorcist, also happens to be a Jesuit school. Please ask him if there is any tie-in and if he has seen the room at Dubourg Hall at SLU.
+All right. Let's go back to basics, please, please, please. Somebody says, ask Father Martin if the Exorcist movie is not, in fact, based on incidents that occurred at Saint Louis University, a Jesuit school in the early '70s. I'm a graduate of that school, and the folklore has it that there is an abandoned room at the top of Dubourg Hall, which was the site of an exorcism, which ultimately culminated at St. Francis Xavier Church. Georgetown U, the home of the protagonist from the Exorcist, also happens to be a Jesuit school. Please ask him if there is any tie-in and if he has seen the room at Dubourg Hall at SLU.
 
 [00:27:44] Malachi Martin:  
 Yes, you're asking me that.
@@ -1703,7 +1703,7 @@ That's a big question.
 Yes, it is,
 
 [02:30:07] Malachi Martin:  
-Chief. I'll tell you something, Arthur. I'm sure you can echo this. I had a very good father and mother. There were nine children, by the way, and of course they taught us our Catholic. Some of we were taught by the nuns and taught by the fathers and taught by the teachers in the school in Ireland. This was in rural Ireland in the 1920s and 30s. Okay, they taught us formal religion, but all I really learned about virtue and religion, I learned from watching my father and mother. I didn't know I was watching. I didn't know I was learning, but I was learning.
+Chief. I'll tell you something, Arthur. I'm sure you can echo this. I had a very good father and mother. There were nine children, by the way, and of course they taught us our Catholic. Some of we were taught by the nuns and taught by the fathers and taught by the teachers in the school in Ireland. This was in rural Ireland in the 1920s and '30s. Okay, they taught us formal religion, but all I really learned about virtue and religion, I learned from watching my father and mother. I didn't know I was watching. I didn't know I was learning, but I was learning.
 
 [02:30:39] Art Bell:  
 Sure.
@@ -1775,7 +1775,7 @@ Oh,
 Oh,
 
 [02:35:01] Malachi Martin:  
-Oh, the Fatima secret. Yes, yes, the Fatima secret is something that was written down by the person who received the secret information back in the 1930s, And the twenties, and the person who wrote it down is still alive. Her name is Lucia, and she's a nun in Spain, in Coimbra. She's a Carmelite nun, and it's called the Third Secret. And it was sent over to the Pope, and according to the instructions that Lucia got, Sister Lucia got from the Blessed Virgin Mary, she says and claims, and we all accept it. It was the Pope of 1960 who was supposed to reveal the secret and do and follow out the instructions, do what it said. The Pope of 1960 was the Good Pope John, the 23rd. He refused to do that. He refused to obey Our Lady. He refused the mandate of heaven. He refused to publish the secrets, and he refused to do what it said. And consequently, consequently, we're in trouble. That's roughly the third secret. Now, what's the third secret? It's rather a dire document, ma'am. It's not pleasant reading at all. I'm under oath not to reveal the actual details of it because I read it.
+Oh, the Fatima secret. Yes, yes, the Fatima secret is something that was written down by the person who received the secret information back in the 1930s, And the '20s, and the person who wrote it down is still alive. Her name is Lucia, and she's a nun in Spain, in Coimbra. She's a Carmelite nun, and it's called the Third Secret. And it was sent over to the Pope, and according to the instructions that Lucia got, Sister Lucia got from the Blessed Virgin Mary, she says and claims, and we all accept it. It was the Pope of 1960 who was supposed to reveal the secret and do and follow out the instructions, do what it said. The Pope of 1960 was the Good Pope John, the 23rd. He refused to do that. He refused to obey Our Lady. He refused the mandate of heaven. He refused to publish the secrets, and he refused to do what it said. And consequently, consequently, we're in trouble. That's roughly the third secret. Now, what's the third secret? It's rather a dire document, ma'am. It's not pleasant reading at all. I'm under oath not to reveal the actual details of it because I read it.
 
 [02:36:30] Art Bell:  
 You read it.
@@ -2525,7 +2525,7 @@ Hello. Yes, my name is Shane, and I'm calling from Minneapolis.
 All right, Shane.
 
 [03:12:08] Caller 13 (Shane):  
-And excuse me, I have a question. First, Father, I think you're a great man, and God bless you for what you're doing. Thank you. Just Just one thing. I was told that Lucifer can appear as an angel of light. That's right. Saint Paul says so. Yeah, and and what's the story with I'm excuse me. I'm a countryman from Ireland. Ah, what part? I'm from Galway. God help us, save us. All my family comes from Galway. No kidding. Yep. Well, I was told that Lucifer can appear as an angel of light. I'm just wondering what your what your thoughts on the life of Knock and the oh, I firmly believe in the 1879 revelation of Knock. I firmly believe in it. Yes. And what about all the later ones in the 80s with the Cork and Dublin? Well, that's something else.
+And excuse me, I have a question. First, Father, I think you're a great man, and God bless you for what you're doing. Thank you. Just Just one thing. I was told that Lucifer can appear as an angel of light. That's right. Saint Paul says so. Yeah, and and what's the story with I'm excuse me. I'm a countryman from Ireland. Ah, what part? I'm from Galway. God help us, save us. All my family comes from Galway. No kidding. Yep. Well, I was told that Lucifer can appear as an angel of light. I'm just wondering what your what your thoughts on the life of Knock and the oh, I firmly believe in the 1879 revelation of Knock. I firmly believe in it. Yes. And what about all the later ones in the '80s with the Cork and Dublin? Well, that's something else.
 
 [03:13:07] Malachi Martin:  
 I the Church has not spoken on that, Shane.
@@ -2549,7 +2549,7 @@ Yeah.
 And at the present moment, they're trying to make up their minds about Christine Gallagher.
 
 [03:13:28] Caller 13 (Shane):  
-Okay. Yeah. Well, I remember when I was living back in Ireland in the eighties. I mean, people were were flocking like sheep. I don't.
+Okay. Yeah. Well, I remember when I was living back in Ireland in the '80s. I mean, people were were flocking like sheep. I don't.
 
 [03:13:41] Malachi Martin:  
 I would think they were, but have patience, Shane. People are funny.

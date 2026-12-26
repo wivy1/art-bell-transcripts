@@ -481,7 +481,7 @@ Good evening. This is Fritz from Phoenix calling.
 Yes, Fritz.
 
 [00:49:08] Caller 7 (Fritz):  
-Mine is more like a statement. In the early 40s, Doctor Wilhelm Reich, a scientist way ahead of its time, was researching cosmic energy. He was finding an energy field he called orgone energy.
+Mine is more like a statement. In the early '40s, Doctor Wilhelm Reich, a scientist way ahead of its time, was researching cosmic energy. He was finding an energy field he called orgone energy.
 
 [00:49:19] Caller 7 (Fritz):  
 Now the government destroyed his life work, put the books away, put him in prison where Doctor Reich mysteriously died. Now today, with a global shrinking constantly, the information is exchanged faster than ever. We are on a higher level of understanding. Now, Doctor Mack, the ball is in your court. Run with it. The reward will be unimaginable. Do what Doctor Reich couldn't do.

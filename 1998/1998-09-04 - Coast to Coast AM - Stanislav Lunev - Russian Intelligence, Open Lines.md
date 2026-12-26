@@ -2048,7 +2048,7 @@ Right. Well, it's something that kind of I don't know. It's hard to explain. It 
 What do you mean already be done?
 
 [03:05:46] Caller 16:  
-Well, I mean we've had underground bases since about the seventies.
+Well, I mean we've had underground bases since about the '70s.
 
 [03:05:51] Art Bell:  
 Yeah, that's right.

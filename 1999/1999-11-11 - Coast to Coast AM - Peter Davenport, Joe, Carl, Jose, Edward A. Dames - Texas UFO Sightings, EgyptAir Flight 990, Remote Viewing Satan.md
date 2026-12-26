@@ -2075,7 +2075,7 @@ Dreaming and hoping.
 Well, he was a dreamer.
 
 [02:43:55] Edward A. Dames:  
-The songs of the 60s. Remember, they were about people and love, and and that was a decade that was pretty unique.
+The songs of the '60s. Remember, they were about people and love, and and that was a decade that was pretty unique.
 
 [02:44:03] Art Bell:  
 But not what lies ahead for us.

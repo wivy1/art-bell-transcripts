@@ -479,7 +479,7 @@ Well, they're not going to change, but something is going to awaken that's deepe
 It's going to take something really big to do that.
 
 [00:48:34] John Hogue:  
-Well, yes, and there's several things on the front. One of them being the potential of a widening of the war in the Middle East, as far as that goes, and how that relates to the center of most of our fossil fuel resources, and there's also the definite quickening of ecological and climatic changes. Which, as far back as the early 90s in my books, I was saying that the scientists are being too cautious. That what's coming is far sooner than what they project. The three to seven foot rise in the oceans back then they thought would happen in 2100s, and now it's more looking like the mid 21st century. Now some people are saying perhaps even sooner.
+Well, yes, and there's several things on the front. One of them being the potential of a widening of the war in the Middle East, as far as that goes, and how that relates to the center of most of our fossil fuel resources, and there's also the definite quickening of ecological and climatic changes. Which, as far back as the early '90s in my books, I was saying that the scientists are being too cautious. That what's coming is far sooner than what they project. The three to seven foot rise in the oceans back then they thought would happen in 2100s, and now it's more looking like the mid 21st century. Now some people are saying perhaps even sooner.
 
 [00:49:21] Art Bell:  
 So all those climate model critics were correct.

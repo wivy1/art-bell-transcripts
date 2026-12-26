@@ -620,7 +620,7 @@ Remember, the targets that were going to be hit are also moving in Earth orbit a
 Well, you know, this first story I read tonight that may definitely get the program on the move again. If we really think there's somebody else out there, Professor, I think that just might fire up the American people to the point that they say, you know what, we better do it, and we better do it first.
 
 [01:02:58] William R. Forstchen:  
-Recall in the fifties with all the talk about flying saucers and everything else, and then the Russians putting up Sputnik. That was a major drive for people to be looking up and saying, you know, we got to get up there too. Yes. And when Apollo shut down, I was such a fan of the movie 2001. We're talking about looking 30 years in the future because of the movie Back to the Future and State Today. But back when 2001 came out, I assumed, hey, by the time I get to be 50, that's what we're going to be doing. We're going to be on the moon. We're going to be going as far as Saturn.
+Recall in the '50s with all the talk about flying saucers and everything else, and then the Russians putting up Sputnik. That was a major drive for people to be looking up and saying, you know, we got to get up there too. Yes. And when Apollo shut down, I was such a fan of the movie 2001. We're talking about looking 30 years in the future because of the movie Back to the Future and State Today. But back when 2001 came out, I assumed, hey, by the time I get to be 50, that's what we're going to be doing. We're going to be on the moon. We're going to be going as far as Saturn.
 
 [01:03:33] Art Bell:  
 Oh, I thought that too. I thought that too. I'm so disappointed.
@@ -698,7 +698,7 @@ Yes. That for me, researching it, figuring it out, talking to people at NASA, an
 Have you had any discussions with anybody from NASA about this whole idea?
 
 [01:06:59] William R. Forstchen:  
-That was the beauty of the project. My publisher, W. Tor. Forge, I think one of the greatest publishers out there, Tom Doherty, had been talking with NASA for years, and his premise was brilliant. In that, back in the fifties and the sixties, NASA had a whole legion of cheerleaders, guys like Asimov, Clarke, Heinlein, Bradbury. Right. Today, everything is almost dystopic, and yes, I do that too. I've written quite a few dystopic novels, so when my publisher called me and said, "How would you like to write a positive story about the space program?" I was count me in. So I had a lot of fun working with the folks with Goddard on this one.
+That was the beauty of the project. My publisher, W. Tor. Forge, I think one of the greatest publishers out there, Tom Doherty, had been talking with NASA for years, and his premise was brilliant. In that, back in the '50s and the '60s, NASA had a whole legion of cheerleaders, guys like Asimov, Clarke, Heinlein, Bradbury. Right. Today, everything is almost dystopic, and yes, I do that too. I've written quite a few dystopic novels, so when my publisher called me and said, "How would you like to write a positive story about the space program?" I was count me in. So I had a lot of fun working with the folks with Goddard on this one.
 
 [01:07:43] Art Bell:  
 In the book, how do you deal with the trash problem?
@@ -950,7 +950,7 @@ Oh no, sir, I'm admiring that you're carrying on.
 Yes. So anyway, I'm monitoring texts that I'm getting on the event on a regular basis here. So, you think that there would be nations capable of this kind of attack, specifically, say, North Korea? You know, there was a wonderful. The old days were wonderful when there was us, there was a Soviet Union, there was mutual assured destruction, and that kept us all safe and alive and well, right?
 
 [01:26:22] William R. Forstchen:  
-One of the greatest acronyms ever: mutual assured destruction. Mad. If you nuke us, we nuke you. Nobody wins, so why bother? But we're facing opponents today that have an apocalyptic vision. If we EMP you, even if we trigger a global war, we will have fulfilled prophecies that we believe in, that will bring about the end times, the return of the Twelfth Imam, or in the case of ISIS, bizarrely their belief that Jesus Christ will appear on their side for the final battle, or a psychotic nut job running a third-rate country, North Korea, who might do it for the hell of it simply because he can have boasting rights, I took America down. That's a bizarre world to be in compared to the face-off with the Soviets in the 50s, 60s, and 70s and 80s.
+One of the greatest acronyms ever: mutual assured destruction. Mad. If you nuke us, we nuke you. Nobody wins, so why bother? But we're facing opponents today that have an apocalyptic vision. If we EMP you, even if we trigger a global war, we will have fulfilled prophecies that we believe in, that will bring about the end times, the return of the Twelfth Imam, or in the case of ISIS, bizarrely their belief that Jesus Christ will appear on their side for the final battle, or a psychotic nut job running a third-rate country, North Korea, who might do it for the hell of it simply because he can have boasting rights, I took America down. That's a bizarre world to be in compared to the face-off with the Soviets in the '50s, 60s, and '70s and 80s.
 
 [01:27:19] Art Bell:  
 Professor, I'm going to have to ask you to stand by for a moment again. I'm really sorry about this.
@@ -1646,7 +1646,7 @@ I don't have the answer for that. And
 Maybe the Soviets, excuse me, the Russians.
 
 [02:16:20] William R. Forstchen:  
-Well, do I don't see conspiracy in this at all. Just coincidence that we and the Soviets in the early 60s started detonating weapons in space, became aware of the potential of EMP, but then only a year or two later, we had the Test Ban Treaty of 1963, which prevented that. So we're just working off computer simulation models since. So we're not sure.
+Well, do I don't see conspiracy in this at all. Just coincidence that we and the Soviets in the early '60s started detonating weapons in space, became aware of the potential of EMP, but then only a year or two later, we had the Test Ban Treaty of 1963, which prevented that. So we're just working off computer simulation models since. So we're not sure.
 
 [02:16:45] Art Bell:  
 An interesting open question, to be sure. Boy, there are so many threats, aren't there, Professor? In the world. Listen, I don't know how to thank you for being here. Your latest book is Pillar to the Sky, and your other books are called One Second After, and then I believe we didn't even get to it.

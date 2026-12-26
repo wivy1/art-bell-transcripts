@@ -1580,7 +1580,7 @@ And I turned around, and the same thing. My uncle and my aunt were together, and
 Well, there you are.
 
 [01:29:48] Caller 10 (Elizabeth):  
-Time they wore when they were young nurses, you know, in the 40s, 30s.
+Time they wore when they were young nurses, you know, in the '40s, 30s.
 
 [01:29:51] Art Bell:  
 So they were there to show you they were together and happy.
@@ -2687,7 +2687,7 @@ A haunted hotel. This thing is about the building's about. It was built in the 1
 What kind of haunting?
 
 [02:45:56] Caller 22 (Trevor):  
-You name it. I got thumps. I got. I've had. I'll give you an example of the history of the place first. Be the best way to describe it. Going about from the 40s all the way to almost present day, except for about six years ago when the company that I work with, Teco, took over the place. This building sat like dead for five years. But before that, in the pool area and the old theater area, which is about three stories high, like huge pool area, it's old big water slide, that used to be a double layer bar, and that place had hippies, bikers, natives, every class. So you can just imagine the fights. I guess the police used to keep the paddy wagon back there, toss the drunks and those who were fighting into the back, drive it over to the police station, and come back.
+You name it. I got thumps. I got. I've had. I'll give you an example of the history of the place first. Be the best way to describe it. Going about from the '40s all the way to almost present day, except for about six years ago when the company that I work with, Teco, took over the place. This building sat like dead for five years. But before that, in the pool area and the old theater area, which is about three stories high, like huge pool area, it's old big water slide, that used to be a double layer bar, and that place had hippies, bikers, natives, every class. So you can just imagine the fights. I guess the police used to keep the paddy wagon back there, toss the drunks and those who were fighting into the back, drive it over to the police station, and come back.
 
 [02:46:45] Art Bell:  
 Sure.
@@ -2741,7 +2741,7 @@ Oh yeah, they're actually quite. The ones that we got are all nice ghosts. Like 
 Well, all right. So what do you think that says about the nature of our souls and what happens to us when we physically die, I mean, what does that say?
 
 [02:49:32] Caller 22 (Trevor):  
-I think what it is is a psychic impression of the place, except for maybe a couple of them who just don't realize they're dead, like or they've done something so awful they're forced to repeat it over and over and over again. Like upstairs on the roof, we found that there was a in the twenties and thirties, a couple people who took a couple headers off the roof and killed themselves. We were up there watching a concert one night, and we're looking down, and I got great balance, Art, and I'm sitting there and I'm in the I'm crouched down, and I'm looking at this and I'm looking watching this concert, and next thing I know, all of a sudden I can't I'm falling off the damn I'm being pushed, I'm reeling, and I called my partner over, and he comes running over, and all of a sudden I get pulled backwards, and Ken's still about ten, fifteen feet away from me.
+I think what it is is a psychic impression of the place, except for maybe a couple of them who just don't realize they're dead, like or they've done something so awful they're forced to repeat it over and over and over again. Like upstairs on the roof, we found that there was a in the '20s and '30s, a couple people who took a couple headers off the roof and killed themselves. We were up there watching a concert one night, and we're looking down, and I got great balance, Art, and I'm sitting there and I'm in the I'm crouched down, and I'm looking at this and I'm looking watching this concert, and next thing I know, all of a sudden I can't I'm falling off the damn I'm being pushed, I'm reeling, and I called my partner over, and he comes running over, and all of a sudden I get pulled backwards, and Ken's still about ten, fifteen feet away from me.
 
 [02:50:22] Art Bell:  
 That was

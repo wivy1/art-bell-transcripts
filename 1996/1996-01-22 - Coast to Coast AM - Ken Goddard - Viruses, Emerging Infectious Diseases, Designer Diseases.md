@@ -642,7 +642,7 @@ Hi, I'm a little nervous. I've never called into a show. Oh, don't.
 I'm very easy to talk. You can ask anything you wish.
 
 [00:26:56] Caller 8 (Lynn):  
-Okay. I got to give you a little background first. The early eighties, I was a street person in Phoenix, and since then I've kind of changed my life around. I'm doing very well, living here in Omaha. And during the time that I was in Phoenix, I did plasma donation. And at one point during this time, the people around the place asked us if anyone was willing to take an injection for $40, and they said it was sponsored by the United States government.
+Okay. I got to give you a little background first. The early '80s, I was a street person in Phoenix, and since then I've kind of changed my life around. I'm doing very well, living here in Omaha. And during the time that I was in Phoenix, I did plasma donation. And at one point during this time, the people around the place asked us if anyone was willing to take an injection for $40, and they said it was sponsored by the United States government.
 
 [00:27:34] Art Bell:  
 Of what?

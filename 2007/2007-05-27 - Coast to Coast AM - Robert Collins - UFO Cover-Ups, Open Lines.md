@@ -501,7 +501,7 @@ And the other little incident. Well,
 Let's stick with that one for just a moment. If you were to fire a salvo of missiles, whatever he had at the time, into a a UFO, was it a disc? Typical disc shape.
 
 [00:44:42] Robert Collins:  
-Typical. You're right. Typical oval, oval-looking shape, disc-shaped kind of object, right? And these things used to back in the 50s, especially around Misawa, I understand that they used to just sit there and come in and just sit for hours and hours and just hover above the base.
+Typical. You're right. Typical oval, oval-looking shape, disc-shaped kind of object, right? And these things used to back in the '50s, especially around Misawa, I understand that they used to just sit there and come in and just sit for hours and hours and just hover above the base.
 
 [00:44:58] Art Bell:  
 My God, you know that's kind of like taking a high-powered pistol and pumping six shots into somebody in front of you and having them smile at you. Yeah. Oh, oh, oh. I mean, what, what, Robert? If you know, was the authorizing rationale to fire at something like this in the first place? Many of us have wondered about this. I mean, presumably something oval-shaped, defying gravity, having come light years to get here, probably wouldn't be something you want to shoot at. Mostly.
@@ -522,7 +522,7 @@ Right.
 So there was another incident, and then you tried to confirm these, and I'll be very interested in what you did. So, what is the other one?
 
 [00:46:13] Robert Collins:  
-Well, according to what he said, there is a compound on Sandia Base that back in the early 60s that was used to do chemical testing on animals, and it's right across the street from where Lovelace is today. If you go down to Sandia Base, if you get on the base, on the south end of the base, there's an this called the Lovelace Institute, and they do they do testing on animals. You can hear the dogs barking in the back of the compound, so they test on dogs too. The back in '64, they were doing testing on horses and monkeys and other exotic or different types. I don't remember all the different types of animals, but Ernie and his friend Bob was in this compound, and according to what he told me, they were doing chemical testing on alien body parts, radiation testing.
+Well, according to what he said, there is a compound on Sandia Base that back in the early '60s that was used to do chemical testing on animals, and it's right across the street from where Lovelace is today. If you go down to Sandia Base, if you get on the base, on the south end of the base, there's an this called the Lovelace Institute, and they do they do testing on animals. You can hear the dogs barking in the back of the compound, so they test on dogs too. The back in '64, they were doing testing on horses and monkeys and other exotic or different types. I don't remember all the different types of animals, but Ernie and his friend Bob was in this compound, and according to what he told me, they were doing chemical testing on alien body parts, radiation testing.
 
 [00:47:08] Art Bell:  
 My God!
@@ -1116,7 +1116,7 @@ No, I haven't, but friends of mine have. I haven't spoken to anyone. But Rick Do
 All right, you claim to know, apparently, from one of the questions here, how the anti-grav systems, anti-gravity systems, work on reverse-engineered UFOs, which you believe, I guess, were flying, right?
 
 [01:16:06] Robert Collins:  
-They again back to what the sources say. They had they've been flying these since what the early sixties, and according to what the sources say, they've crashed a lot in the Gulf of Mexico. The Cash-Landrum case was an example of that, where in that case that object Texas got in trouble and is surrounded by helicopters. And of course, Betty and Betty and
+They again back to what the sources say. They had they've been flying these since what the early '60s, and according to what the sources say, they've crashed a lot in the Gulf of Mexico. The Cash-Landrum case was an example of that, where in that case that object Texas got in trouble and is surrounded by helicopters. And of course, Betty and Betty and
 
 [01:16:36] Art Bell:  
 Barney Hill.

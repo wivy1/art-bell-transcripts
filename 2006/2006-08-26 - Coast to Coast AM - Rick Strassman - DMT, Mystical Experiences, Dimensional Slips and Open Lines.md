@@ -1208,7 +1208,7 @@ This is Joe calling from Austin. Listening to you on KLBJ-AM, 590 AM.
 Yes, sir.
 
 [02:02:08] Caller 24 (Joe):  
-I had a couple comments. First of all, on non-drug-related altered states of consciousness, specifically Dr. John Lilly. He began the isolation tank work in the fifties. As a Ph.D. scientist using LSD and legally, and moved beyond that by the sixties and seventies. And his research - if anyone's looking into this -
+I had a couple comments. First of all, on non-drug-related altered states of consciousness, specifically Dr. John Lilly. He began the isolation tank work in the '50s. As a Ph.D. scientist using LSD and legally, and moved beyond that by the '60s and '70s. And his research - if anyone's looking into this -
 
 [02:02:36] Art Bell:  
 You're talking about deprivation tanks, right?

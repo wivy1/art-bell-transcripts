@@ -239,7 +239,7 @@ I want to tell you something, Doctor, and you're the one that I think it would b
 Yeah,
 
 [00:31:32] Art Bell:  
-I've been dreaming all my life. I've had dreams, good ones, bad ones, nightmares, dreams about all kinds of things. And when I wake up, I know they're dreams. I know I've been dreaming. However, this is really a cruncher. In the last couple of months, I mentioned this on the air the other night to my audience. The last couple of months, I have been having. The only way I can describe this is it's like I've been picked up and dumped into somebody else's life. Now, here's the way it goes. For example, it's the mid 50s or even 40s, and I'm in school in a little town in Mississippi that I can name with friends that I can research and see are real people. It's like I'm being consistently dumped into another person's life. It's more than a dream because the dream, a dream, you can normally imagine or find some reference to something that has happened in your life recently, whether it's on your mind, even subconsciously, some reference that will tell you why you had the dream you had. I'm having dreams and living other people's lives in the last couple of months.
+I've been dreaming all my life. I've had dreams, good ones, bad ones, nightmares, dreams about all kinds of things. And when I wake up, I know they're dreams. I know I've been dreaming. However, this is really a cruncher. In the last couple of months, I mentioned this on the air the other night to my audience. The last couple of months, I have been having. The only way I can describe this is it's like I've been picked up and dumped into somebody else's life. Now, here's the way it goes. For example, it's the mid '50s or even 40s, and I'm in school in a little town in Mississippi that I can name with friends that I can research and see are real people. It's like I'm being consistently dumped into another person's life. It's more than a dream because the dream, a dream, you can normally imagine or find some reference to something that has happened in your life recently, whether it's on your mind, even subconsciously, some reference that will tell you why you had the dream you had. I'm having dreams and living other people's lives in the last couple of months.
 
 [00:32:50] R. Leo Sprinkle:  
 Fascinating.
@@ -583,7 +583,7 @@ Yes, Aron and Aron's book, *The Maharishi Effect*, shows the results of studies 
 Yes,
 
 [01:10:53] R. Leo Sprinkle:  
-I don't know whether humanity is any worse or any better, but at least Hawkins' work would suggest that our level of consciousness rose from what he calls 190 level to 204 during the 80s when the harmonic convergence was occurring. So I'm hopeful that the Y2K time period, where everybody was poised mentally to find out what would happen, might have been a moment when a lot of minds were concentrating and hoping for the better.
+I don't know whether humanity is any worse or any better, but at least Hawkins' work would suggest that our level of consciousness rose from what he calls 190 level to 204 during the '80s when the harmonic convergence was occurring. So I'm hopeful that the Y2K time period, where everybody was poised mentally to find out what would happen, might have been a moment when a lot of minds were concentrating and hoping for the better.
 
 [01:11:30] Art Bell:  
 Well, that's an interesting view of it.
@@ -1278,7 +1278,7 @@ Yeah.
 Shame on you.
 
 [02:03:43] Caller 7 (Rob):  
-Really. Yeah. Was originally Hollywoodland. Interesting. Oh yeah, that's right. I remember the sign used to be longer. I saw in the twenties the footages. Yes, it Hollywood and then Land on them. Yeah, that's right. Oh God, that was so long ago. Wow. So it's open lines right now, right? Yep. Okay. Well, anyway, your guess was real interesting there.
+Really. Yeah. Was originally Hollywoodland. Interesting. Oh yeah, that's right. I remember the sign used to be longer. I saw in the '20s the footages. Yes, it Hollywood and then Land on them. Yeah, that's right. Oh God, that was so long ago. Wow. So it's open lines right now, right? Yep. Okay. Well, anyway, your guess was real interesting there.
 
 [02:04:03] Art Bell:  
 Yes, he was.

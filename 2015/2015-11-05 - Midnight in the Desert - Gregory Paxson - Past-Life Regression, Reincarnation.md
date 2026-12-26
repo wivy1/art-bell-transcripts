@@ -40,7 +40,7 @@ Okay. Nothing wrong with Chicago. It's a great place.
 Are you kidding? It's a great place. I mean, emphasis on the great.
 
 [00:10:55] Art Bell:  
-Ah yes, been there. Enjoyed Chicago. All right. So we're here to talk about. I mean, I don't even know where to start with you. 38 years of research, and I at first thought you had done no media at all. My producer told me just before airtime that many years ago, I guess in the eighties, you were on with Oprah. Is that correct?
+Ah yes, been there. Enjoyed Chicago. All right. So we're here to talk about. I mean, I don't even know where to start with you. 38 years of research, and I at first thought you had done no media at all. My producer told me just before airtime that many years ago, I guess in the '80s, you were on with Oprah. Is that correct?
 
 [00:11:21] Gregory Paxson:  
 Oh, that's true.
@@ -79,7 +79,7 @@ And somebody starts describing a scene that's taking place clearly in some other
 Okay.
 
 [00:13:52] Gregory Paxson:  
-Published back in the seventies, Morris Netherton, another early past life regression therapist, and any number of other authors who describe that phenomena. Almost as though the fact that there are doctors in the first place, they didn't believe in it in the second place, and they happened to do this by accident in the third place, makes the story credible, and I suppose that's all true.
+Published back in the '70s, Morris Netherton, another early past life regression therapist, and any number of other authors who describe that phenomena. Almost as though the fact that there are doctors in the first place, they didn't believe in it in the second place, and they happened to do this by accident in the third place, makes the story credible, and I suppose that's all true.
 
 [00:14:20] Art Bell:  
 All right, can you really talk about past life regression without bumping into reincarnation? You really can't, right?
@@ -1262,7 +1262,7 @@ That does happen, but it's extremely rare.
 Huh.
 
 [01:20:42] Gregory Paxson:  
-I belonged for years to what was then called the Association for Past Life Research and Therapy, which was a group started back in the very early 80s by a group of psychologists and psychiatrists in California as a sort of support group for each other because they were having the experience you started our conversation with of taking a patient back to the source of a problem and finding them describing a previous life, and fortunately they were open to people like me who are not specifically psychotherapists or psychiatrists or psychologists, but might be doing this kind of work. And it provided the opportunity, especially as the membership grew to toward 1,000 people all over the world who do regressions, that somebody did a study, and what they found was by inquiring of all these regressionists that someone will speak a language they don't know in this lifetime in about six out of ten thousand sessions.
+I belonged for years to what was then called the Association for Past Life Research and Therapy, which was a group started back in the very early '80s by a group of psychologists and psychiatrists in California as a sort of support group for each other because they were having the experience you started our conversation with of taking a patient back to the source of a problem and finding them describing a previous life, and fortunately they were open to people like me who are not specifically psychotherapists or psychiatrists or psychologists, but might be doing this kind of work. And it provided the opportunity, especially as the membership grew to toward 1,000 people all over the world who do regressions, that somebody did a study, and what they found was by inquiring of all these regressionists that someone will speak a language they don't know in this lifetime in about six out of ten thousand sessions.
 
 [01:21:40] Art Bell:  
 Wow!

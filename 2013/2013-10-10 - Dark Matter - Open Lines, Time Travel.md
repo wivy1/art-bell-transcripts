@@ -304,7 +304,7 @@ But yet, right? Indoors, because every time I hear your show and I hear these so
 It's actually like time travel, right?
 
 [00:27:38] Caller 6 (Anne Marie):  
-It is because now some of those people that I was fond of in that time, particularly the seventies, are now gone. God rest their souls. If people believe in God, but I thought I'd just bring that up to you because I am fond of that period of music, that period in the seventies and sixties too, because I remember the sixties very well.
+It is because now some of those people that I was fond of in that time, particularly the '70s, are now gone. God rest their souls. If people believe in God, but I thought I'd just bring that up to you because I am fond of that period of music, that period in the '70s and sixties too, because I remember the '60s very well.
 
 [00:28:02] Art Bell:  
 Quick question for you. I have a quick question for you. If you could time travel and you could go any time, where would you go? When would you go? What would you what to? What year would you go?

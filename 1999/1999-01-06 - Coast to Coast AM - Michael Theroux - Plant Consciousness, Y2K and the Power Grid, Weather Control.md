@@ -686,7 +686,7 @@ I really don't know. Occasionally, one of the you know big TV channels runs the 
 Huh. All right. How much do you know? First of all, is it in- prop- Is it not proper to talk about consciousness when you're referring to plants? I mean, that seems kind of a stretch. Consciousness, my God, that implies to me awareness of self. Yes?
 
 [00:51:35] Michael Theroux:  
-Well, yeah, you know, plants are very interesting in that respect. When you use the term consciousness, you know, there's a lot more involved than just simple reactions on a chart recorder. When you hook, you know, for instance, when you go through the experiment and you hook the plant up to the electronics and look at what's happening with the plant on the chart recorder, there's a lot of electrical explanations for that. But when you give the plant a certain stimulus or you give a plant some kind of emotion or something like that and see the reactions that it has at certain times, I mean, what else can you say is going on with that plant? I mean, we did about a four-year study with basically what we were doing was recreating Cleve Backster's original experiments from the 60s, and you know what he did was he was a polygraph specialist and he had you know at one point decided well what if I hook a plant up to my polygraph and see what happens and then he went on from there. Well, we recreated a lot of those experiments to see you know if there was anything to it and
+Well, yeah, you know, plants are very interesting in that respect. When you use the term consciousness, you know, there's a lot more involved than just simple reactions on a chart recorder. When you hook, you know, for instance, when you go through the experiment and you hook the plant up to the electronics and look at what's happening with the plant on the chart recorder, there's a lot of electrical explanations for that. But when you give the plant a certain stimulus or you give a plant some kind of emotion or something like that and see the reactions that it has at certain times, I mean, what else can you say is going on with that plant? I mean, we did about a four-year study with basically what we were doing was recreating Cleve Backster's original experiments from the '60s, and you know what he did was he was a polygraph specialist and he had you know at one point decided well what if I hook a plant up to my polygraph and see what happens and then he went on from there. Well, we recreated a lot of those experiments to see you know if there was anything to it and
 
 [00:52:46] Art Bell:  
 And you found what?
@@ -821,7 +821,7 @@ I would think so. I think they have. You know, when you talk about consciousness
 How, if you had to make your best guess about how a plant would remember a mean scientist who cut a lettuce, chopped a lettuce in half, what would you call it?
 
 [01:00:31] Michael Theroux:  
-It's really hard to say. I could say I have no idea. I have read the many books by a doctor Jagadish Chandra Bose, who in the 20s did a number of experiments with plants. He, you know, plant response things like this, and he felt that the plant had a nervous system of some sort. Of course, it was unlike humans, but that the nervous system of the plants was not only its nervous system, but its brain. You know, he had his ideas about that.
+It's really hard to say. I could say I have no idea. I have read the many books by a doctor Jagadish Chandra Bose, who in the '20s did a number of experiments with plants. He, you know, plant response things like this, and he felt that the plant had a nervous system of some sort. Of course, it was unlike humans, but that the nervous system of the plants was not only its nervous system, but its brain. You know, he had his ideas about that.
 
 [01:01:01] Art Bell:  
 Well, the questions are then, you know, here comes the scientist back in the room. This time, without chopping up anything, the plant reacts wildly, which means that somehow the plant understood it. It had a scent, or it had a memory. I mean, this all sounds so crazy, but it has to be true. Do you suppose it's something as simple as a sensing of danger or a I mean memory are we going to be? It is memory of a sort, right?
@@ -1334,7 +1334,7 @@ No, it's not at all. Whether the modification of weather has been something that
 In other words, you could use it to create a paradise, perhaps at the expense of a paradise somewhere else, or you could use it as a weapon. And anything you can use as a weapon, governments are really interested in that kind of thing.
 
 [01:44:04] Michael Theroux:  
-Well, yeah, any they certainly are. If they see any potential for you know some kind of technology being a weapon, they will latch onto it. No question about it. I have- For instance, we've published a number of articles on what we call etheric weather engineering. This is a technique that was actually developed by Wilhelm Reich in the 50s,
+Well, yeah, any they certainly are. If they see any potential for you know some kind of technology being a weapon, they will latch onto it. No question about it. I have- For instance, we've published a number of articles on what we call etheric weather engineering. This is a technique that was actually developed by Wilhelm Reich in the '50s,
 
 [01:44:30] Art Bell:  
 Exactly
@@ -1346,7 +1346,7 @@ With the cloudbuster.
 Yep,
 
 [01:44:33] Michael Theroux:  
-And it's evolved into. As a matter of fact, in the 50s, another researcher came along named Trevor James Constable, who we published a number of his books. One of them called Loom of the Future, which is all about weather engineering. He has done probably 30 years of research into weather engineering using modifications of Reich's techniques, utilizing the etheric science of Rudolf Steiner to explain how the weather system functions as an organism. Very interesting material.
+And it's evolved into. As a matter of fact, in the '50s, another researcher came along named Trevor James Constable, who we published a number of his books. One of them called Loom of the Future, which is all about weather engineering. He has done probably 30 years of research into weather engineering using modifications of Reich's techniques, utilizing the etheric science of Rudolf Steiner to explain how the weather system functions as an organism. Very interesting material.
 
 [01:45:07] Art Bell:  
 Even Tesla.
@@ -1358,7 +1358,7 @@ He doesn't get so much into Tesla. No, when we're looking at Tesla, that's a dif
 Well, but some of what I guess where I was going was some of Tesla's technology. If we believe what we are to hear, and a lot of it may be myth, but some Tesla technology could be applied toward the effort to affect weather, couldn't it?
 
 [01:45:31] Michael Theroux:  
-I imagine some of it could. I don't recall seeing anything that that was specific to that, specific to engineering the weather. He made some statements in some interviews, and you know, he made a lot of statements and interviews that were really interesting. Some of them were just completely wrong. Most of these interviews actually came out sometime after he, you know, really wasn't active in research anymore. Sometime after the twenties, after the Electrical Experimenter magazine by Hugo Gernsback stopped running his articles, the last things that he ran, and this was long after the Wardenclyffe experiment, were things about the inefficiency of Hertzian propagation concerning radio and his wireless power system.
+I imagine some of it could. I don't recall seeing anything that that was specific to that, specific to engineering the weather. He made some statements in some interviews, and you know, he made a lot of statements and interviews that were really interesting. Some of them were just completely wrong. Most of these interviews actually came out sometime after he, you know, really wasn't active in research anymore. Sometime after the '20s, after the Electrical Experimenter magazine by Hugo Gernsback stopped running his articles, the last things that he ran, and this was long after the Wardenclyffe experiment, were things about the inefficiency of Hertzian propagation concerning radio and his wireless power system.
 
 [01:46:25] Art Bell:  
 Do you think that he really had a wireless power system?
@@ -1424,7 +1424,7 @@ Well, yes. This he gets into that later on. He quits working for the defense ind
 Would anybody care to account? Would you like to try to even guess how that could be?
 
 [01:51:07] Michael Theroux:  
-Well, you know there actually was quite a bit of research done in this area in the 20s and 30s. There was a Russian histologist named Alexander Gurwitsch, who initiated these kinds of experiments with. He was using cells of actually he was using onion cells and he was he created an onion ray gun is what he called it.
+Well, you know there actually was quite a bit of research done in this area in the '20s and '30s. There was a Russian histologist named Alexander Gurwitsch, who initiated these kinds of experiments with. He was using cells of actually he was using onion cells and he was he created an onion ray gun is what he called it.
 
 [01:51:30] Art Bell:  
 An onion ray gun?
@@ -1513,7 +1513,7 @@ Well, infrasound has been considered a choice for a weapon system.
 Yeah, indeed.
 
 [02:01:30] Michael Theroux:  
-For some time, as a matter of fact, I have in my possession some material from the '60s from the military, you know, different reports that show that they were doing infrasound research, you know, at that time, back as far back as the early 60s, and they were seriously looking into it. There was also a researcher in France named Gavreau, who did a lot of research with an infrasound weapon. He found that he couldn't really shield he couldn't shield the sound from the people operating the instrument. The thing was so dangerous that you know he couldn't do anything with it. There's another thing out there right now that should be of concern too, and it's called low frequency acoustic sonar. I don't know if you're familiar with that or not.
+For some time, as a matter of fact, I have in my possession some material from the '60s from the military, you know, different reports that show that they were doing infrasound research, you know, at that time, back as far back as the early '60s, and they were seriously looking into it. There was also a researcher in France named Gavreau, who did a lot of research with an infrasound weapon. He found that he couldn't really shield he couldn't shield the sound from the people operating the instrument. The thing was so dangerous that you know he couldn't do anything with it. There's another thing out there right now that should be of concern too, and it's called low frequency acoustic sonar. I don't know if you're familiar with that or not.
 
 [02:02:24] Art Bell:  
 Well, are you talking about some of the experiments they've been doing off the island of Hawaii that Greenpeace was really raising all kinds of hell about?
@@ -1591,7 +1591,7 @@ They're all over the place.
 Right.
 
 [02:10:29] Michael Theroux:  
-And there's a lot of money going into this so-called ionospheric research at this time, and with total disregard as you know, I mean, we know that late 50s, early 60s, they were detonating nuclear weapons in the ionosphere to see what would happen. And what kind of sense does that? No, there's, I have, you know, nothing good to say about HAARP in that respect. There's, and I, but I think people really need to focus. When, for instance, Bernard Eastland's patent, if they create that, and everyone says, well, HAARP is, you know, directly related to Bernard Eastland's patent, and it is to some extent, except that it's so small, it doesn't compare to the vision of Bernard Eastland. If they do create what he envisioned, Then we really have something to worry about.
+And there's a lot of money going into this so-called ionospheric research at this time, and with total disregard as you know, I mean, we know that late '50s, early 60s, they were detonating nuclear weapons in the ionosphere to see what would happen. And what kind of sense does that? No, there's, I have, you know, nothing good to say about HAARP in that respect. There's, and I, but I think people really need to focus. When, for instance, Bernard Eastland's patent, if they create that, and everyone says, well, HAARP is, you know, directly related to Bernard Eastland's patent, and it is to some extent, except that it's so small, it doesn't compare to the vision of Bernard Eastland. If they do create what he envisioned, Then we really have something to worry about.
 
 [02:11:28] Art Bell:  
 Yeah. So who's you know, who's watching over these people? And the answer really seems to be nobody. You know, if it might have military application, well, let's rock and roll. Let's go and see what happens. It's like it's the equivalent of Art Bell finding this, you know, the famous spaceship that crashed in '47 intact, walking inside and just starting to push buttons to see what happens.
@@ -1732,7 +1732,7 @@ And I am fully aware that their computers are not Y2K compliant, and all of our 
 All right, you say you're a computer programmer for the state of Texas, and you're involved in the penal area there. I, you know, I've actually heard people say that jail doors are going to pop open or lock shut, or all kinds of weird things are going to happen. Do you really-
 
 [02:23:57] Caller 8:  
-Possible. Yeah, because it's all computerized. I mean, and all of TDCJ ID's computer systems are from the 70s and 80s. I mean, they haven't been updated. They haven't been. None of the software or computers have been updated.
+Possible. Yeah, because it's all computerized. I mean, and all of TDCJ ID's computer systems are from the '70s and '80s. I mean, they haven't been updated. They haven't been. None of the software or computers have been updated.
 
 [02:24:14] Art Bell:  
 How Y2K compliant are they not? I mean, how much work would it get? It would it take since you're in a position to know to make them compliant?
@@ -2236,7 +2236,7 @@ Joe.
 And you are calling from?
 
 [02:55:17] Caller 14 (Joe):  
-I'm calling from Opa-locka. It was founded by an aviator way back in the 20s, and it's just north of Miami. It's called Opa-locka.
+I'm calling from Opa-locka. It was founded by an aviator way back in the '20s, and it's just north of Miami. It's called Opa-locka.
 
 [02:55:27] Art Bell:  
 Okay.

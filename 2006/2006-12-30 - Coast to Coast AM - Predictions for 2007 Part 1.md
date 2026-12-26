@@ -1717,7 +1717,7 @@ Exactly.
 That's very interesting. That's a very interesting prediction.
 
 [02:06:29] Caller 38 (Jack):  
-Well, it happened in the early 50s and 60s. Silver got more valuable than the content of the coin. You know.
+Well, it happened in the early '50s and '60s. Silver got more valuable than the content of the coin. You know.
 
 [02:06:42] Art Bell:  
 Yeah.

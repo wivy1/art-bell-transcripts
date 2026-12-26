@@ -1385,13 +1385,13 @@ Yeah, right. Hey, my hair is turning back again. It's growing in, and it's dark.
 Yes. Yes.
 
 [02:19:01] Caller 2 (Christopher):  
-Okay. He was. He built the cloudbuster, and apparently did some testing here in the Hawaiian Islands, and was able to generate storms and do all sorts of things back in the 50s.
+Okay. He was. He built the cloudbuster, and apparently did some testing here in the Hawaiian Islands, and was able to generate storms and do all sorts of things back in the '50s.
 
 [02:19:12] Art Bell:  
 So it is that.
 
 [02:19:13] Caller 2 (Christopher):  
-And well, you know, he was locked up in prison. The government confiscated his equipment, and they've had possession of it ever since. I'm wondering if they've been experimenting with it all this time, and it got out of their control. They lost control of it somewhere in the 70s or so, and they're desperately trying to reestablish control over a system that they were experimenting with this thing for so long, and now they're trying desperately to undo what they've done.
+And well, you know, he was locked up in prison. The government confiscated his equipment, and they've had possession of it ever since. I'm wondering if they've been experimenting with it all this time, and it got out of their control. They lost control of it somewhere in the '70s or so, and they're desperately trying to reestablish control over a system that they were experimenting with this thing for so long, and now they're trying desperately to undo what they've done.
 
 [02:19:40] Art Bell:  
 Now there is an interesting that's an interesting theory actually, because there's not much. You just can't close your eyes and imagine a reason why they'd screw with our weather to this degree.

@@ -558,7 +558,7 @@ I shouldn't have done that.
 Well, no, that's quite all right. That's what we're here for, and I don't mind you doing that. Just that it's going to be distracting because it's going to be going on in the background all the time, and I'm not prepared to let you go. So we've got new $100 bills now. Ostensibly, our government is telling us that they are printing these bills. foil the counterfeiters, and in fact, in the Bekaa Valley in Lebanon, it's my understanding that Iran and others are quickly printing up counterfeit U.S. dollars with what I heard were actual plates they got hold of somehow. What do you know about that?
 
 [00:38:19] Andrew Gause:  
-Well, actually, what happened was the East German secret service Stasi back in the eighties got the engravers to do the plates, and our own Bureau of Engraving and Printing sold the Shah of Iran a printing press.
+Well, actually, what happened was the East German secret service Stasi back in the '80s got the engravers to do the plates, and our own Bureau of Engraving and Printing sold the Shah of Iran a printing press.
 
 [00:38:34] Art Bell:  
 What?
@@ -1001,7 +1001,7 @@ I'm calling from Los Angeles.
 All right.
 
 [01:03:57] Caller 6:  
-My question is that I have been aware of predictions of economic collapse for a long period of time, including people who are advocating purchasing gold as a hedge against it. And I'm thinking back in particular to the early 80s and a fellow called Howard Ruff, who I used to pay some attention to. It seems to me they've just kept on rolling, rolling over the debt and making it bigger and bigger. What is to say that they cannot continue to do that? What is to say we will not continue to be amazed by the way in which the debt grows and continues to maintain itself? Let's say.
+My question is that I have been aware of predictions of economic collapse for a long period of time, including people who are advocating purchasing gold as a hedge against it. And I'm thinking back in particular to the early '80s and a fellow called Howard Ruff, who I used to pay some attention to. It seems to me they've just kept on rolling, rolling over the debt and making it bigger and bigger. What is to say that they cannot continue to do that? What is to say we will not continue to be amazed by the way in which the debt grows and continues to maintain itself? Let's say.
 
 [01:04:26] Art Bell:  
 All right, it's a good question. I asked you that earlier, and you said you thought the end of the line was months, not years away.
@@ -1025,7 +1025,7 @@ Right?
 Wheelbarrow money.
 
 [01:07:26] Andrew Gause:  
-Yeah. Before you see a collapse, you will see inflation. That's the thing I think most economists missed: Ravi Batra, Howard Ruff, and others, is that you must have an inflationary cycle before a collapse. All of those writers predicted inflation in the early eighties. They never expected that the government of the United States would allow us to go this far before inflating the currency.
+Yeah. Before you see a collapse, you will see inflation. That's the thing I think most economists missed: Ravi Batra, Howard Ruff, and others, is that you must have an inflationary cycle before a collapse. All of those writers predicted inflation in the early '80s. They never expected that the government of the United States would allow us to go this far before inflating the currency.
 
 [01:07:48] Art Bell:  
 All right, west of the Rockies, you're on the air with Andrew Gause. Hi.
@@ -1418,7 +1418,7 @@ All right, thank you very much, caller.
 Dear Art, your guest says inflation precedes collapse. What happened in 1929? The market was hitting daily new highs. Inflation low. Confidence at the time was high. I predict the haves will become the have-nots within 12 months. The parasailing beautiful people will meet reality head-on. That's a crack at me. I went parasailing, so I guess I'm a beautiful prisoner. So, how do you react to that? In other words,
 
 [01:31:23] Andrew Gause:  
-That's a pretty accurate assessment. The Roaring Twenties were named that because of all of the hot money that was created to finance World War One, and as it filtered back into the economy throughout the twenties, the similar situation to what we're looking at now. Although the reason was different, it was a war. The reason is different from the current reason, but the effect is the same. You had a lot of money going into the stock market, pushing prices ever higher, pushing real estate prices ever higher, and ultimately, that inflation was followed by a collapse, which we're all familiar with-the Great Depression. So, I think the caller is essentially right, and his timetable pretty much agrees with mine. Within the next 12 months, there will be some drastic shifts in the monetary values in the United States. Then he's right. The people that have money are the ones that will suffer the most. The average wage earner and the debtor-he's probably going to make out the best because he's going to be repaying his loan with dollars that are worth less than the ones he borrowed.
+That's a pretty accurate assessment. The Roaring Twenties were named that because of all of the hot money that was created to finance World War One, and as it filtered back into the economy throughout the '20s, the similar situation to what we're looking at now. Although the reason was different, it was a war. The reason is different from the current reason, but the effect is the same. You had a lot of money going into the stock market, pushing prices ever higher, pushing real estate prices ever higher, and ultimately, that inflation was followed by a collapse, which we're all familiar with-the Great Depression. So, I think the caller is essentially right, and his timetable pretty much agrees with mine. Within the next 12 months, there will be some drastic shifts in the monetary values in the United States. Then he's right. The people that have money are the ones that will suffer the most. The average wage earner and the debtor-he's probably going to make out the best because he's going to be repaying his loan with dollars that are worth less than the ones he borrowed.
 
 [01:32:18] Art Bell:  
 West of the Rockies, you're on the air with Andrew Gause. Where are you coming from, please?

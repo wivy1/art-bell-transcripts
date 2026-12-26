@@ -575,7 +575,7 @@ And to send messages around the Earth.
 Right.
 
 [00:26:50] Richard C. Hoagland:  
-In the 1920s and 30s.
+In the 1920s and '30s.
 
 [00:26:52] Art Bell:  
 Right. I'm a ham. I'm shortwave all the time. This will crush the shortwave band for a while. Yeah.

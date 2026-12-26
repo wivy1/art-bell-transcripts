@@ -185,7 +185,7 @@ Yeah, I have dabbled with music in my time. Where are you going with this?
 Well, I just wanted to ask whether there's more coming. Not too many people know that you dabbled with music, do they?
 
 [00:18:18] Leonard Nimoy:  
-Well, music has always been a love of mine, and when we were doing the Star Trek series, I had the opportunity to do some recording, which I did. I think I must have done about six albums. I also did a lot of musical theater. I toured the country in various musical shows in the seventies. I did Fiddler on the Roof, My Fair Lady, King and I, Camelot. Had a great time. I loved doing it.
+Well, music has always been a love of mine, and when we were doing the Star Trek series, I had the opportunity to do some recording, which I did. I think I must have done about six albums. I also did a lot of musical theater. I toured the country in various musical shows in the '70s. I did Fiddler on the Roof, My Fair Lady, King and I, Camelot. Had a great time. I loved doing it.
 
 [00:18:40] Art Bell:  
 And then a question I asked you just before the program, the one I did ask you is, how do you get a life? I mean, how do you? You're so busy, so many demands on your time, and I'm one of them right now. How do you make time for a life?

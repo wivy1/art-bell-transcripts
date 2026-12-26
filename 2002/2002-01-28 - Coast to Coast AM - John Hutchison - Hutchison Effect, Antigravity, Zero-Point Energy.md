@@ -41,7 +41,7 @@ And the information at that time period is very vague. Actually,
 It still is. Yeah. A lot of what Tesla did, we don't know. They scooped it, you know, all his work up.
 
 [00:03:52] John Hutchison:  
-I know. But in the seventies, I got this great inspiration with a machine shop to reproduce 18th century standards. A lot of the equipment, high frequency converters and generators, all that neat stuff.
+I know. But in the '70s, I got this great inspiration with a machine shop to reproduce 18th century standards. A lot of the equipment, high frequency converters and generators, all that neat stuff.
 
 [00:04:07] Art Bell:  
 Yeah, I can see it.
@@ -269,7 +269,7 @@ And they just go into the another storage bin next to that storage area, there t
 Yeah, no, not pretty impressive. It's really, really, really, really impressive. You were and you were using that same setup, or what were you using to cause what we're seeing here?
 
 [00:13:48] John Hutchison:  
-I was using a lot more equipment than I was back in the early eighties. But
+I was using a lot more equipment than I was back in the early '80s. But
 
 [00:13:53] Art Bell:  
 But can you describe specifically what you were doing, or do you not wish to?
@@ -1510,7 +1510,7 @@ No, Oliver North. Yes, yes, he wrote me a letter.
 He wrote you a letter?
 
 [01:20:59] John Hutchison:  
-Yes, he's wanting some help and funding and stuff. And yes, I was back in the eighties. I got all sorts of strange mail. I got mail from the Shah of Iran, I think. I have never deciphered his card.
+Yes, he's wanting some help and funding and stuff. And yes, I was back in the '80s. I got all sorts of strange mail. I got mail from the Shah of Iran, I think. I have never deciphered his card.
 
 [01:21:13] Art Bell:  
 The Shah of Iran.

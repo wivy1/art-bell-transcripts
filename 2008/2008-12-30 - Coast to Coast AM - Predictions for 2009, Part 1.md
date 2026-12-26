@@ -58,7 +58,7 @@ Don't know. I have no idea.
 How did this come to you?
 
 [00:16:58] Caller 1:  
-Actually, it was a prediction that the late Jeane Dixon made in the seventies, and apparently, it's a long story. You don't have the time for me to tell you, but the late Jeane Dixon did come to Memphis in about 1970, and she made a prediction, and apparently, I'm part of the prophecy.
+Actually, it was a prediction that the late Jeane Dixon made in the '70s, and apparently, it's a long story. You don't have the time for me to tell you, but the late Jeane Dixon did come to Memphis in about 1970, and she made a prediction, and apparently, I'm part of the prophecy.
 
 [00:17:15] Art Bell:  
 I see.
@@ -1442,7 +1442,7 @@ They're getting everybody to put their money into gold, just like before the sto
 Right.
 
 [01:28:26] Caller 25:  
-They're gonna confiscate the gold just like they did back in the twenties or thirties,
+They're gonna confiscate the gold just like they did back in the '20s or '30s,
 
 [01:28:32] Art Bell:  
 So it'd be like a knock on the door, and be a government guy with a bag,

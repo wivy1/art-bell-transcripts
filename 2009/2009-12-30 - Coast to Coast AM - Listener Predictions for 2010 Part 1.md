@@ -133,7 +133,7 @@ Yes,
 Down to smaller kind of thing you're talking about, subway attacks, maybe individual aircraft, that kind of thing.
 
 [00:23:23] Caller 2:  
-Yes, that's right. Remember in Japan in the early nineties when this terrorist man, I cannot remember his name, made a move on the Tokyo subway. It's going to be a typical to the same thing, and I would urge the United States and Homeland Security to tighten up those forces because it's going to be planned. If it's not, you know, protected and guarded heavily, it's going to take a strong toll of human casualties.
+Yes, that's right. Remember in Japan in the early '90s when this terrorist man, I cannot remember his name, made a move on the Tokyo subway. It's going to be a typical to the same thing, and I would urge the United States and Homeland Security to tighten up those forces because it's going to be planned. If it's not, you know, protected and guarded heavily, it's going to take a strong toll of human casualties.
 
 [00:23:47] Art Bell:  
 All right. Well, I really appreciate the prediction, and it is number 2. Thank you.

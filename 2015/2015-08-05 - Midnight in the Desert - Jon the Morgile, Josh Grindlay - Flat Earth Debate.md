@@ -860,7 +860,7 @@ Are you familiar with Nikola?
 If your theory were right, if you're living on this distorted flat plane, GPS wouldn't work. Nothing would work.
 
 [00:52:05] Jon the Morgile:  
-Are you familiar with Nikola Tesla's towers that he invented? I think it was like what in the 20s or 30s or whatever, where it was basically wireless communication.
+Are you familiar with Nikola Tesla's towers that he invented? I think it was like what in the '20s or 30s or whatever, where it was basically wireless communication.
 
 [00:52:13] Art Bell:  
 Jon, you're doing it again. A question.
@@ -1555,7 +1555,7 @@ But instead, I think I'll thank you very much for having Preston Dennett on last
 Oh my!
 
 [01:42:01] Caller 3:  
-Yeah, and I figure it was the 30s, maybe the late 20s, or in the 30s, or possibly the 1940s.
+Yeah, and I figure it was the '30s, maybe the late '20s, or in the '30s, or possibly the 1940s.
 
 [01:42:08] Art Bell:  
 What had you done?

@@ -557,7 +557,7 @@ Well, I have maintained silence for 30 years. Oh. Under the agreements that I ma
 All right. What does this? What is this in reference to? Go ahead. Spill your guts.
 
 [00:40:09] Caller 7 (Diogenes):  
-Well, I want you to think back to the mid-sixties when there was a plethora of sheep which were killed called Dugway, Utah.
+Well, I want you to think back to the mid-'60s when there was a plethora of sheep which were killed called Dugway, Utah.
 
 [00:40:22] Art Bell:  
 I recall.
@@ -1811,7 +1811,7 @@ Yeah, but that was back in the '60s, before all this-
 That's- Remember, that's what he just said.
 
 [02:31:53] Dale Graff:  
-Yeah, right. I'm not saying it didn't happen. It probably did. I just don't know about it, and I really don't think anything like that would have continued much into the 70s, if even that far.
+Yeah, right. I'm not saying it didn't happen. It probably did. I just don't know about it, and I really don't think anything like that would have continued much into the '70s, if even that far.
 
 [02:32:01] Art Bell:  
 Good enough. All right, Dale. Hold on. We are at the bottom of the hour. Time is definitely flying. My guest is Dale Graff. He is the man who coined the term Operation Stargate. He's got a book, and we'll tell you about it again. It's called Tracks in the Psychic Wilderness. It is available nationwide. You're going to see it at your bookstore. If not, we are going to get a phone number for you. So just hang in there.
@@ -2135,7 +2135,7 @@ Well, the whole thing is, I've read Psychic Warrior, and the name Stargate was, 
 That we can answer, I suppose. Where did Morehouse come in?
 
 [02:50:53] Dale Graff:  
-Yes, he was in the unit before I was assigned to that in the late eighties. However, I had direct dealings with the unit while he was there, so I definitely did know of him and all the other colleagues at that time. However, I would like to comment on the book. I have not read it, but all the colleagues that I've had and that worked with him at the time have cautioned me about the book, that there are inaccuracies in there, and that there are misstatements about the project. I need to go back and take a careful look at that. And I've been staying away from this because I did not want to get into anything of a personal nature. I'm just passing on what what other people have said, and why they are not favorably impressed with the Morehouse book. Not my opinion.
+Yes, he was in the unit before I was assigned to that in the late '80s. However, I had direct dealings with the unit while he was there, so I definitely did know of him and all the other colleagues at that time. However, I would like to comment on the book. I have not read it, but all the colleagues that I've had and that worked with him at the time have cautioned me about the book, that there are inaccuracies in there, and that there are misstatements about the project. I need to go back and take a careful look at that. And I've been staying away from this because I did not want to get into anything of a personal nature. I'm just passing on what what other people have said, and why they are not favorably impressed with the Morehouse book. Not my opinion.
 
 [02:51:39] Art Bell:  
 Dale, is would it be true that a remote viewer viewing a target or trying to sense a target would become aware of another remote viewer

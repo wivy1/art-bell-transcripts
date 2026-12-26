@@ -264,7 +264,7 @@ All right, let's go back to Stan. There you go, Stan. A couple of quick reports 
 Yeah. Hey, listen. By the way, I have to concur. The Filipino people are very friendly. My brother David married a girl, Sylvia, from Luzon, when he was in the Navy there. So,
 
 [00:27:04] Art Bell:  
-Friendliest people in the world, Stan. They're just incredible. The people here are just amazing. Yeah, they still have something that we lost some time ago. You know, we're all business, and here in the Philippines, business is not done as quickly. But friendship and family is well, I don't know. You could go back to the forties, I think, and compare it. It's just astounding. Anyway, listen, you apparently forecast the Richter nine Sumatran earthquake, right?
+Friendliest people in the world, Stan. They're just incredible. The people here are just amazing. Yeah, they still have something that we lost some time ago. You know, we're all business, and here in the Philippines, business is not done as quickly. But friendship and family is well, I don't know. You could go back to the '40s, I think, and compare it. It's just astounding. Anyway, listen, you apparently forecast the Richter nine Sumatran earthquake, right?
 
 [00:27:36] Stan Deyo:  
 Yeah, about two days before, maybe three.

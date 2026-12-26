@@ -853,7 +853,7 @@ Yeah, yeah. We did, and it's off of hundred
 Playing what?
 
 [01:00:02] Sean David Morton:  
-Playing roulette specifically. What we do is that we actually used a and this was this kind of this is from way back in the starting back in the 70s and in the 80s we went up to Reno. This is gosh when was this? I was actually dating Elizabeth Targ, who was Russell Targ's daughter at the time.
+Playing roulette specifically. What we do is that we actually used a and this was this kind of this is from way back in the starting back in the '70s and in the '80s we went up to Reno. This is gosh when was this? I was actually dating Elizabeth Targ, who was Russell Targ's daughter at the time.
 
 [01:00:20] Art Bell:  
 Oh, yes.
@@ -1562,7 +1562,7 @@ Entire sunken civilizations in 2,200 feet of water.
 Yeah, it's like scientists are just coming to realize this. It's kind of weird.
 
 [02:08:59] Sean David Morton:  
-Well, it was. I mean, this was something I came to the conclusions of in the 60s, and the military was afraid of letting this information out. And then there were a whole series of magazine articles in Life and Look magazine that were done on it. And people were like, eh, I mean, it's too big a concept for people to get. But the biggest thing was is that in the 60s, when they did this, they said that at the rate polar wander is occurring, that when geomagnetic north and geographic north actually strike one another, that we would see a polar flip, and that their prediction was that this would happen between the years 2012 and 2014. And as far as an actual direct threat to the planet and civilizations, we know it. I think that is the single most dangerous thing because as the magnetic pole moves towards the actual geographic North Pole, you're seeing the polar wander will create all of these gigantic storms, hurricanes, bizarre, freak weather, and it's all happening right in front of us, exactly like you talked about. And
+Well, it was. I mean, this was something I came to the conclusions of in the '60s, and the military was afraid of letting this information out. And then there were a whole series of magazine articles in Life and Look magazine that were done on it. And people were like, eh, I mean, it's too big a concept for people to get. But the biggest thing was is that in the '60s, when they did this, they said that at the rate polar wander is occurring, that when geomagnetic north and geographic north actually strike one another, that we would see a polar flip, and that their prediction was that this would happen between the years 2012 and 2014. And as far as an actual direct threat to the planet and civilizations, we know it. I think that is the single most dangerous thing because as the magnetic pole moves towards the actual geographic North Pole, you're seeing the polar wander will create all of these gigantic storms, hurricanes, bizarre, freak weather, and it's all happening right in front of us, exactly like you talked about. And
 
 [02:09:56] Art Bell:  
 Yes,

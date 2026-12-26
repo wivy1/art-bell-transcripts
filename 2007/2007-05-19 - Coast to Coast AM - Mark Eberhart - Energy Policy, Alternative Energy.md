@@ -1244,7 +1244,7 @@ Well, not quite. Dinosaurs don't make up much of the petroleum. But there are a 
 Gee, that's discouraging. It's also upsetting that it wasn't dinosaurs. I really, I believe, I bet you about 80% of the people or better believe that our oil has come from dead dinosaurs. Not true, huh?
 
 [01:37:20] Mark Eberhart:  
-Not true. And in fact, there was the very nice Sinclair commercial where they showed this was I don't remember in the seventies where they showed the dinosaur actually.
+Not true. And in fact, there was the very nice Sinclair commercial where they showed this was I don't remember in the '70s where they showed the dinosaur actually.
 
 [01:37:30] Art Bell:  
 I remember that.

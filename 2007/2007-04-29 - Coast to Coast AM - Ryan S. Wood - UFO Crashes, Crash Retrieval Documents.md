@@ -280,10 +280,10 @@ Yeah, well, it's the Majestic Documents have come from seven different sources f
 Wow, you believe these to be authentic?
 
 [00:46:17] Ryan S. Wood:  
-This particular manual, I you know, I would go to 99, you know, 9%, and my dad would probably say 96.7% or something. You know, we've studied it every which way to Sunday from every word to every nuance to type to other documents inside the archives. And every place we look we have not found showstoppers or real problems, and we've verified all sorts of subtleties of the hot lead printing press and interviewed people that were in the Government Printing Office that looked at this. The one guy who wrote the style manual for the Special Operations Manual flipped through the originals and said, "Wow, I think this is real." Well, the Z's are raised off the line which is an artifact of the Monotype Modern hot lead printing press that was in use back in the fifties, and just some really obscure subtleties that say, yeah, I think this is totally real.
+This particular manual, I you know, I would go to 99, you know, 9%, and my dad would probably say 96.7% or something. You know, we've studied it every which way to Sunday from every word to every nuance to type to other documents inside the archives. And every place we look we have not found showstoppers or real problems, and we've verified all sorts of subtleties of the hot lead printing press and interviewed people that were in the Government Printing Office that looked at this. The one guy who wrote the style manual for the Special Operations Manual flipped through the originals and said, "Wow, I think this is real." Well, the Z's are raised off the line which is an artifact of the Monotype Modern hot lead printing press that was in use back in the '50s, and just some really obscure subtleties that say, yeah, I think this is totally real.
 
 [00:47:24] Art Bell:  
-All right. Even if something can be authenticated as having been produced or copied in the fifties, doesn't make it authentic. So, what else do you look for? I mean, you look for.
+All right. Even if something can be authenticated as having been produced or copied in the '50s, doesn't make it authentic. So, what else do you look for? I mean, you look for.
 
 [00:47:35] Ryan S. Wood:  
 Well, yeah, I mean, can you unequivocally say that none of this is faked? I mean, could the CIA, KGB, et cetera, fake this stuff? And the answer is, yeah, they could. They'd have to spend a lot of time and money, and effort, and sophistication. But then you realize, well, why do this program of fakery for, you know, close to thirty years, thirty two or three years, with so many mixed purposes and messages, all to sort of say to the Soviets or the Red Chinese, "Don't mess with us. We got ET technology, and or we'll fry your tail." It seems you know when I interview experts in psychological warfare, graduates of the JFK Special Warfare Center down by Fort Bragg, who spent their whole life in military psyops, and they look at this stuff and say, "Wow, this is like really rotten stuff for psychological warfare." There's so many different messages.
@@ -766,7 +766,7 @@ I never got that sense from him, but then of course I've never been to one of hi
 Yeah,
 
 [01:46:05] Art Bell:  
-Yeah. And one thing he's done that I thought is worthy. You know, if you look at when all this began in the mid forties or so, forty whatever, mid forties. The people involved, the people who would have been involved since that time, are now probably approaching retirement age. They're getting on up there. And one thing he's done is to call for these people to, despite what they might have signed, what agreements they might have made, you know, for the cause of mankind and the state of the world right now, to come forward, and I think that's a very, very good idea, and I would love to see Congress pass some sort of legislation that would give them some protection.
+Yeah. And one thing he's done that I thought is worthy. You know, if you look at when all this began in the mid '40s or so, forty whatever, mid '40s. The people involved, the people who would have been involved since that time, are now probably approaching retirement age. They're getting on up there. And one thing he's done is to call for these people to, despite what they might have signed, what agreements they might have made, you know, for the cause of mankind and the state of the world right now, to come forward, and I think that's a very, very good idea, and I would love to see Congress pass some sort of legislation that would give them some protection.
 
 [01:46:53] Ryan S. Wood:  
 Oh yes, that would do a wonderful job to get more witnesses out. And his whole Disclosure book has all been scanned and OCR'd into UFOdex, and the focus on witnesses is very good, and it needs to be done endlessly. And I'm looking forward to the witnesses that are going to call in in the next hour, potentially, who know something and want to talk about their firsthand experience with this phenomenon and the military cover-up of it.
@@ -952,7 +952,7 @@ Always, always.
 Did you get any answers?
 
 [02:03:28] Caller 8 (Randy):  
-No, but the cockpit was the same cockpit that was used on the X-plane that we did build and it flew in the eighties. It was
+No, but the cockpit was the same cockpit that was used on the X-plane that we did build and it flew in the '80s. It was
 
 [02:03:38] Ryan S. Wood:  
 A single seat or two seats or

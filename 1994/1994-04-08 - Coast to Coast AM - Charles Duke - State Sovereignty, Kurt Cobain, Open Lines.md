@@ -2205,7 +2205,7 @@ The grunge movement is more around isolation and depression and feelings of hope
 Yeah. NBC was covering it last night, and they mentioned the declining expectations of this generation,
 
 [02:33:46] Caller 30 (Henry):  
-Right, right, and I don't know if it's so much as a identification if it's going in that direction, or I think it's just the people in that generation have produced this music, and another characteristic of the music that reflects how these people feel is that, unlike hippie music of the sixties, it's not light and happy.
+Right, right, and I don't know if it's so much as a identification if it's going in that direction, or I think it's just the people in that generation have produced this music, and another characteristic of the music that reflects how these people feel is that, unlike hippie music of the '60s, it's not light and happy.
 
 It makes you want to smile. It's heavy guitars, loud, violent, basically. It's a reflection of the violence.
 
@@ -3232,7 +3232,7 @@ Yeah, I was just calling about Kurt Cobain.
 Yes.
 
 [03:19:48] Caller 50:  
-I'm 24. I've been listening to that music ever since it started back in the 80s, and they've been around a while, you know. And I don't think anybody can really speculate on that guy just because nobody knew him personally other than his friends anymore.
+I'm 24. I've been listening to that music ever since it started back in the '80s, and they've been around a while, you know. And I don't think anybody can really speculate on that guy just because nobody knew him personally other than his friends anymore.
 
 [03:20:01] Art Bell:  
 That's true. All you can do is kind of comment generally about you know his having had so much and giving up so early.
@@ -3396,7 +3396,7 @@ I was. I'm so glad that I got on before you go off the air. I want to talk about
 Yes.
 
 [03:26:20] Caller 55:  
-Ah, no, none of his lyrics, as far as I know, really ever reflected any type of suicidal message. I do have to say that when their first commercial success album came out, it played kind of an important role in my life. Although it sounds strange, but you know how, Art, when you were growing up, and songs from say the fifties and the sixties just kind of are in the back of your mind. When you hear them again, they bring back a really pleasurable thought.
+Ah, no, none of his lyrics, as far as I know, really ever reflected any type of suicidal message. I do have to say that when their first commercial success album came out, it played kind of an important role in my life. Although it sounds strange, but you know how, Art, when you were growing up, and songs from say the '50s and the '60s just kind of are in the back of your mind. When you hear them again, they bring back a really pleasurable thought.
 
 [03:26:48] Art Bell:  
 Absolutely.

@@ -116,7 +116,7 @@ Well, it's sort of like the rest of the- what we call paranormal phenomena. When
 Okay.
 
 [00:17:46] Barry Taff:  
-And you have to be able to objectively verify the information you're perceiving. So when the government got all caught up with this in the 70s, if they conduct these when they conducted these experiments, you have to go out and verify this information to make sure that it correlates to events in the real world. Otherwise, it's fantasy and you know confabulation.
+And you have to be able to objectively verify the information you're perceiving. So when the government got all caught up with this in the '70s, if they conduct these when they conducted these experiments, you have to go out and verify this information to make sure that it correlates to events in the real world. Otherwise, it's fantasy and you know confabulation.
 
 [00:18:08] Art Bell:  
 All right, here's what I've heard about the process of remote viewing: that a target is assigned, not by name, for example, but with a random number. I've never quite understood how that worked, but it is given to many, as many say, as eight remote viewers, completely separated from each other, and then they come back and many times will give exactly the same, either written description or photograph or you know whatever the target was. They'll come back with the same information.

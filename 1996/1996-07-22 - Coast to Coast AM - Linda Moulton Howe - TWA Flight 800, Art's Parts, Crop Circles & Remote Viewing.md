@@ -493,7 +493,7 @@ Because I see the way the country is today, and I think
 You mean you consider it to be a cohesive, together country.
 
 [00:36:11] Caller 7 (Tim):  
-I think no. I think that back in the sixties and seventies, we actually were bringing the country together. We were desperately trying to bring it together. The young people, especially, they saw what was going wrong, and it was like their last great stand. And then they just kind of gave up and turned into the baby boomer generation.
+I think no. I think that back in the '60s and '70s, we actually were bringing the country together. We were desperately trying to bring it together. The young people, especially, they saw what was going wrong, and it was like their last great stand. And then they just kind of gave up and turned into the baby boomer generation.
 
 [00:36:33] Art Bell:  
 Well, yeah. As compared to today, it was together then, even with all the protest. It was together. There were causes worth fighting for. Today, we seem. aimlessly lost, without major goals, except to get Friday and have a good weekend. And I don't know. Maybe it's my age showing.
@@ -3138,7 +3138,7 @@ Right.
 And the forefront of that area is a Mr. William Johnson from England, and he's written extensively over the years of manufacturing alloys.
 
 [02:30:11] Art Bell:  
-There were a few patents that apparently were received and papers published in the late 70s with regard to bismuth magnesium.
+There were a few patents that apparently were received and papers published in the late '70s with regard to bismuth magnesium.
 
 [02:30:23] Caller 43:  
 Yeah.

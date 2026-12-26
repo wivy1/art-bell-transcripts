@@ -356,7 +356,7 @@ All right. I have a story that might shock you because I know it shocked me when
 All right.
 
 [00:52:27] Caller 7:  
-I've never heard of it before. In the eighties, my husband, ah, suffered a massive heart attack.
+I've never heard of it before. In the '80s, my husband, ah, suffered a massive heart attack.
 
 [00:52:38] Art Bell:  
 I'm sorry.
@@ -2337,7 +2337,7 @@ Well, it's just a little diagram. You'll probably recognize it when you see it. 
 The Billings report?
 
 [02:18:56] Caller 30 (John):  
-I think that was the name of it. About the UFO guidelines from the late fifties or something.
+I think that was the name of it. About the UFO guidelines from the late '50s or something.
 
 [02:19:03] Art Bell:  
 Anyways, the statement. You certainly got me confused. I don't know what you're talking about.
@@ -2744,7 +2744,7 @@ Thank you. I do believe that. Just open lines and whatever happens, happens.
 Yeah,
 
 [02:38:16] Art Bell:  
-Yeah. Well, that's the name of my book, sir. So I appreciate that. But we're going to keep it coast to coast. AM. It's been that for all these years. So we'll leave it alone. It became that it used to be long, long ago. It used to be called West Coast AM, and the moment we syndicated and went national, we renamed it. And that's going to be the only renaming. Art, a short comment concerning Korea. I have two friends that were in the army. One in the 70s, the other the 80s, assigned to the nuclear howitzer division in Germany and Korea. Have you ever wondered why a million-man army is deterred by 15,000 Americans? There are only two main passes that cross the DMZ that the North Koreans would invade. My friends tell me that in the event, unlikely, of an all-out invasion, nuclear weapons are our first option. Three nuclear howitzer battalions are always on a highest state of readiness, about 19 miles from the DMZ. One kiloton cannon shells are stored at a military base south of Seoul. They'd require about an hour to fly them north to the howitzer battalions. There, the nukes would wait 100 yards back in an all-terrain cargo vehicle. The battalion commander radios, " I have an authorization. The nukes are driven up and loaded. The next hellish hours would consist of cannons firing nukes, blowing up about a square mile at a time, as North Korean tanks pour into the DMZ. Don't think big. These are probably very small and relatively clean. P.S. The nuclear howitzer division in Germany was transferred to Saudi Arabia before the Persian Gulf War. Rich in San Francisco. First-time caller line. You're on the air.
+Yeah. Well, that's the name of my book, sir. So I appreciate that. But we're going to keep it coast to coast. AM. It's been that for all these years. So we'll leave it alone. It became that it used to be long, long ago. It used to be called West Coast AM, and the moment we syndicated and went national, we renamed it. And that's going to be the only renaming. Art, a short comment concerning Korea. I have two friends that were in the army. One in the '70s, the other the '80s, assigned to the nuclear howitzer division in Germany and Korea. Have you ever wondered why a million-man army is deterred by 15,000 Americans? There are only two main passes that cross the DMZ that the North Koreans would invade. My friends tell me that in the event, unlikely, of an all-out invasion, nuclear weapons are our first option. Three nuclear howitzer battalions are always on a highest state of readiness, about 19 miles from the DMZ. One kiloton cannon shells are stored at a military base south of Seoul. They'd require about an hour to fly them north to the howitzer battalions. There, the nukes would wait 100 yards back in an all-terrain cargo vehicle. The battalion commander radios, " I have an authorization. The nukes are driven up and loaded. The next hellish hours would consist of cannons firing nukes, blowing up about a square mile at a time, as North Korean tanks pour into the DMZ. Don't think big. These are probably very small and relatively clean. P.S. The nuclear howitzer division in Germany was transferred to Saudi Arabia before the Persian Gulf War. Rich in San Francisco. First-time caller line. You're on the air.
 
 [02:40:15] Caller 37 (Rita):  
 Hi, Art. This is Rita. I'm calling you from Eastern Oregon.

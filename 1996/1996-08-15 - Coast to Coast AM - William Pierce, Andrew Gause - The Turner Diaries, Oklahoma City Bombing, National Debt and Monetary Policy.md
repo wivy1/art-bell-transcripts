@@ -80,7 +80,7 @@ Well, not just Oklahoma City. The World Trade Center bombing, the series of bomb
 Was your book prophetic or educational?
 
 [00:12:54] William Pierce:  
-Well, it's turning out, I think, to be prophetic, and I think that is what has been responsible to a large extent for the interest shown by the public in it. A lot of people are very concerned by the breakdown of American society, and they've heard that hey, you know, this guy back in the 1970s he predicted this was going to happen, so they want to run out and get the book and read for themselves. They want to understand just as I wanted to understand back in the 70s.
+Well, it's turning out, I think, to be prophetic, and I think that is what has been responsible to a large extent for the interest shown by the public in it. A lot of people are very concerned by the breakdown of American society, and they've heard that hey, you know, this guy back in the 1970s he predicted this was going to happen, so they want to run out and get the book and read for themselves. They want to understand just as I wanted to understand back in the '70s.
 
 [00:13:27] Art Bell:  
 What is it that you think you understood? Backing up again for a second about the civil rights movement, what was it all about?
@@ -1292,7 +1292,7 @@ I shouldn't have done that.
 Well, no, that's quite all right. That's what we're here for, and I don't mind you doing that. It's just that it's going to be distracting because it's going to be going on in the background all the time, and I'm not prepared to let you go. So we've got new $100 bills now. Ostensibly, our government is telling us that they are printing these bills to foil the counterfeiters. And in fact, in the Bekaa Valley in Lebanon, it's my understanding that Iran and others are quickly printing up counterfeit U.S. dollars with what I heard were actual plates they got hold of somehow. What do you know about that?
 
 [01:58:31] Andrew Gause:  
-Well, actually, what happened was the East German secret service Stasi, back in the eighties, got the engravers to do the plates, and our own Bureau of Engraving and Printing sold the Shah of Iran a printing press.
+Well, actually, what happened was the East German secret service Stasi, back in the '80s, got the engravers to do the plates, and our own Bureau of Engraving and Printing sold the Shah of Iran a printing press.
 
 [01:58:47] Art Bell:  
 What?
@@ -1475,7 +1475,7 @@ Yes, it makes perfect sense because many people don't have money to invest outsi
 All right, thank you very much, caller. Dear Art, your guest says inflation precedes collapse. What happened in 1929? The market was hitting daily new highs. Inflation low. Confidence at the time was high. I predict the haves will become the have-nots within 12 months. The parasailing beautiful people will meet reality head-on. That's a crack at me. I went parasailing, so I guess I'm a beautiful prisoner. So, how do you react to that? In other words,
 
 [02:10:27] Andrew Gause:  
-That's a pretty accurate assessment. The Roaring Twenties were named that because of all of the hot money that was created to finance World War One, and as it filtered back into the economy throughout the twenties, the similar situation to what we're looking at now. Although the reason was different, it was a war. The reason is different from the current reason, but the effect is the same. You had a lot of money going into the stock market, pushing prices ever higher, pushing real estate prices ever higher, and ultimately, that inflation was followed by a collapse, which we're all familiar with-the Great Depression. So, I think the caller is essentially right, and his timetable pretty much agrees with mine. Within the next 12 months, there will be some drastic shifts in the monetary values in the United States. Then he's right; the people that have money are the ones that will suffer the most. The average wage earner and the debtor, he's probably going to make out the best because he's going to be repaying his loan with dollars that are worth less than the ones he borrowed.
+That's a pretty accurate assessment. The Roaring Twenties were named that because of all of the hot money that was created to finance World War One, and as it filtered back into the economy throughout the '20s, the similar situation to what we're looking at now. Although the reason was different, it was a war. The reason is different from the current reason, but the effect is the same. You had a lot of money going into the stock market, pushing prices ever higher, pushing real estate prices ever higher, and ultimately, that inflation was followed by a collapse, which we're all familiar with-the Great Depression. So, I think the caller is essentially right, and his timetable pretty much agrees with mine. Within the next 12 months, there will be some drastic shifts in the monetary values in the United States. Then he's right; the people that have money are the ones that will suffer the most. The average wage earner and the debtor, he's probably going to make out the best because he's going to be repaying his loan with dollars that are worth less than the ones he borrowed.
 
 [02:11:22] Art Bell:  
 West of the Rockies, you're on the air with Andrew Gause. Where are you coming from, please?

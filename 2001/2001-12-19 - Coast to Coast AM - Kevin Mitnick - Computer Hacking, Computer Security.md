@@ -1946,7 +1946,7 @@ Well, I think a big problem, you know. Well, I guess you're talking about you kn
 Well, I see how all this happened to you, man.
 
 [02:32:37] Kevin Mitnick:  
-Yeah. So it just it was encouraged. It was okay. And then what happened is society changed around. We were you know computer this type of behavior became immoral and illegal. And back in the days, the late seventies and early eighties, I mean, think about with Stephen Steve Jobs and Steve Wozniak with the blue boxes. You know they built the Apple empire, starting with experimenting with the blue box.
+Yeah. So it just it was encouraged. It was okay. And then what happened is society changed around. We were you know computer this type of behavior became immoral and illegal. And back in the days, the late '70s and early '80s, I mean, think about with Stephen Steve Jobs and Steve Wozniak with the blue boxes. You know they built the Apple empire, starting with experimenting with the blue box.
 
 [02:33:05] Art Bell:  
 By the way, the eternal question: Would you be a Mac or an IBM type person?
@@ -2147,7 +2147,7 @@ Yeah, I can use, but I still want to have my own phone, you know, under my name.
 What did you do?
 
 [02:44:26] Caller 15 (Joe):  
-I did whistling. I did phone phreaking like you did in the eighties for blue box.
+I did whistling. I did phone phreaking like you did in the '80s for blue box.
 
 [02:44:31] Kevin Mitnick:  
 Well, I got to tell you something, Art. I
@@ -2156,7 +2156,7 @@ Well, I got to tell you something, Art. I
 Is this stupid, isn't it, Kevin? Huh?
 
 [02:44:34] Kevin Mitnick:  
-Well, back in my phone phreaking days, back in the early eighties, the phone company was so perturbed that they actually and don't forget, I was living with my mom. You know, she was you know raising young kid. I was like 16 years old. The phone company actually removed the service for our home for a year.
+Well, back in my phone phreaking days, back in the early '80s, the phone company was so perturbed that they actually and don't forget, I was living with my mom. You know, she was you know raising young kid. I was like 16 years old. The phone company actually removed the service for our home for a year.
 
 [02:44:52] Art Bell:  
 What?

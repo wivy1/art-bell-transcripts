@@ -1899,7 +1899,7 @@ Yes, sir, I do.
 Good.
 
 [01:36:56] Caller 20:  
-And the reason I hate you is because since the early nineties, I have been absolutely addicted to your show and lost sleep over it all the time. I stay up all night long and listen to your radio show. So I just wanted to say that.
+And the reason I hate you is because since the early '90s, I have been absolutely addicted to your show and lost sleep over it all the time. I stay up all night long and listen to your radio show. So I just wanted to say that.
 
 [01:37:12] Art Bell:  
 Yes, thank you.

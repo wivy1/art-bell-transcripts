@@ -2674,7 +2674,7 @@ Yeah. Yeah. You know, speaking of the kilos.
 Yes.
 
 [02:22:16] Caller 35 (Jim):  
-You remember? Do you remember the guy that first publicly announced that back in the seventies?
+You remember? Do you remember the guy that first publicly announced that back in the '70s?
 
 [02:22:25] Art Bell:  
 What guy?

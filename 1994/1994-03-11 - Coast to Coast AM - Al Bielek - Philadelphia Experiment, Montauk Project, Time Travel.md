@@ -720,7 +720,7 @@ Totally, as Edward Cameron, and as the original Duncan Cameron, also. All the hi
 
 Going to the lengths of going to try to trace birth certificates under my original name, we had no response even from the state of New York after nine months, and the only one who knows anything at all about the earlier family history is a historian, a family, actually a town historian, in Bayshore, Long Island, who I finally was able to track down. This is well over a year ago, and he knew a great deal about the early family history, but no place in that record does anything show up about Duncan Cameron or Edward Cameron having been born in 1916 and 17.
 
-Yet, as a virtually complete history of father, he knew that he had been involved in the navy. He knew he, in fact, he knew he would get out on December 31st, 1929, and the reasons. And a lot of pictures of father during that period doing racing, racing sloops and the Long Island regattas all through the period of the thirties.
+Yet, as a virtually complete history of father, he knew that he had been involved in the navy. He knew he, in fact, he knew he would get out on December 31st, 1929, and the reasons. And a lot of pictures of father during that period doing racing, racing sloops and the Long Island regattas all through the period of the '30s.
 
 [00:47:15] Art Bell:  
 Well, how did you first find out, Al, that you were not the person you thought you were?
@@ -1604,7 +1604,7 @@ Yes, and he did.
 And he did.
 
 [02:02:15] Al Bielek:  
-Yes, and he sent me back to the project in the eighties, eighty two, eighty three, and more than once. I brought back eventually proof of the fact that I had been there and that he had been there or was to be there in terms of 1943.
+Yes, and he sent me back to the project in the '80s, eighty two, eighty three, and more than once. I brought back eventually proof of the fact that I had been there and that he had been there or was to be there in terms of 1943.
 
 [02:02:32] Al Bielek:  
 And eventually was satisfied, and he then went on to other projects. In October of forty three, he became involved with the Los Alamos bomb project. And in summer of forty four, in July forty four, at his request and the Navy's very happy agreement, I was shipped with family because by that time I was married and had a baby son. I was up to Los Alamos and helped work on the project along with von Neumann, who was actually not resident there, but a consultant and a visitor.
@@ -1661,7 +1661,7 @@ After several decades, they came up with some workable systems and finally were 
 What about Einstein? Surely they would have taken him back.
 
 [02:06:32] Al Bielek:  
-The equipment was not functional at that time. He died in 1955, and the research was not completed to a workable state until the late 60s or early 70s.
+The equipment was not functional at that time. He died in 1955, and the research was not completed to a workable state until the late '60s or early '70s.
 
 [02:06:42] Art Bell:  
 Good point. Good point. Okay.
@@ -1678,7 +1678,7 @@ Because no matter what techniques are used to remove memory, other than brain su
 The story, by now, becomes very difficult to believe. And nevertheless, things go on in the government which the average person has not the slightest cognizance of.
 
 [02:07:51] Art Bell:  
-Well, what what about the technology, Al? If they surely in the 80s they had pretty well perfected time travel itself, then where is it today in the 90s?
+Well, what what about the technology, Al? If they surely in the '80s they had pretty well perfected time travel itself, then where is it today in the '90s?
 
 [02:08:03] Al Bielek:  
 In use.
@@ -1687,7 +1687,7 @@ In use.
 You're saying it's in use.
 
 [02:08:07] Al Bielek:  
-It's been in use since earlier than the 80s. The project at Montauk. I will get into that shortly. The project at Montauk was a special case of advanced time travel. Time travel per se was discovered and actually functional in 1944, both in the United States and in Germany. The Germans had a system earlier than 44, which they were using, and there is some documentation on that, but not very much.
+It's been in use since earlier than the '80s. The project at Montauk. I will get into that shortly. The project at Montauk was a special case of advanced time travel. Time travel per se was discovered and actually functional in 1944, both in the United States and in Germany. The Germans had a system earlier than 44, which they were using, and there is some documentation on that, but not very much.
 
 But they were working on it also, and I might also add, they were working on their own project, Invisibility, involving submarines, and they had one disaster after another, and they abandoned it also. And that essentially was the story of Project Invisibility at that time.
 
@@ -1707,7 +1707,7 @@ That was a test was attempted by I understand the Navy itself in 1973, and they 
 Yes,
 
 [02:09:29] Al Bielek:  
-And they did. I understand go back and extinguish the life of that gentleman before he married, but nothing happened to the son in the present era. Present era, speaking of the 70s.
+And they did. I understand go back and extinguish the life of that gentleman before he married, but nothing happened to the son in the present era. Present era, speaking of the '70s.
 
 [02:09:40] Art Bell:  
 Huh?
@@ -1769,7 +1769,7 @@ Well, we're just about to get underway with your calls, actually, to Al Bielek. 
 Yes, I am.
 
 [02:16:31] Art Bell:  
-All right. Here's one quick one for you, Al. It is my understanding, from reading both books on the Montauk Project, that in order to get to a certain place in time, it took a psychic sitting in the Montauk chair, concentrating on the desired place in time. How did Dr. von Neumann target the Montauk Project and send you there with the early 40s technology, assuming that he wasn't already using the technology described in the Montauk books? Thanks. That's Michael in Seattle.
+All right. Here's one quick one for you, Al. It is my understanding, from reading both books on the Montauk Project, that in order to get to a certain place in time, it took a psychic sitting in the Montauk chair, concentrating on the desired place in time. How did Dr. von Neumann target the Montauk Project and send you there with the early '40s technology, assuming that he wasn't already using the technology described in the Montauk books? Thanks. That's Michael in Seattle.
 
 [02:16:59] Al Bielek:  
 That's a very good question. I can't answer that fully because I certainly was not von Neumann myself. But he developed the time machine. It was used, and whatever the means was, he did get me reconnected with Montauk. Could be there was an automatic attraction. Can only assume that. I don't know the exact mechanics, but I did go back to Montauk more than once, and he was satisfied. And that project was discontinued, and he went on, of course, with the Los Alamos project as well as other projects he was working on during the war years. I do not know exactly why I wound up back there, but I did.
@@ -1810,7 +1810,7 @@ I'm making up the stories? It's your opinion, if you wish. That's your opinion, 
 All right. Here's a question from Las Vegas by fax, Al. Please ask Al Bielek about the nuclear bomb which was sent into the future and detonated. Does Al know what time frame it ended up in?
 
 [02:20:39] Al Bielek:  
-That is a new one on me. A nuclear bomb sent into the future. Of course, we had nuclear weapons in the that time period of the 40s onward, 45 onward, and it could have been one sent through the Montauk project. I do not know if one ever was. I have no knowledge of this, so I can't really answer the question.
+That is a new one on me. A nuclear bomb sent into the future. Of course, we had nuclear weapons in the that time period of the '40s onward, 45 onward, and it could have been one sent through the Montauk project. I do not know if one ever was. I have no knowledge of this, so I can't really answer the question.
 
 [02:21:01] Art Bell:  
 All right, fair enough. On our toll-free line, top of the morning, you're on the air with Al Bielek. Hello there.
@@ -1850,7 +1850,7 @@ Okay.
 Time travel has always fascinated me, probably more than any other subject. And here's the question: if I were to come to you, Al, and I were to say, " Look, I have nearly unlimited resources. Certainly enough to be able to try and duplicate the project you've talked about. I want to experiment with time travel. Do you have enough technical knowledge to assist in building the equipment that it would take to do it again?
 
 [02:23:12] Al Bielek:  
-I would not be able to do that fully at this time? No, because much of that technical expertise that I knew well in the 40s, as Ed Cameron has not all come back. The basic theory I understand. The more precise mathematics, the more fine details, the finesse, if you will, of how to build that equipment is largely lost.
+I would not be able to do that fully at this time? No, because much of that technical expertise that I knew well in the '40s, as Ed Cameron has not all come back. The basic theory I understand. The more precise mathematics, the more fine details, the finesse, if you will, of how to build that equipment is largely lost.
 
 [02:23:37] Art Bell:  
 All right, and this is speculative. Then, Al, if we had somebody who could put together the technical aspect of it, and there was enough money to do it, and you had an opportunity to be part of it, would you run away from it or run to it? In other words, would you become involved again or not?
@@ -1886,7 +1886,7 @@ Yes, I was not part of that directly, but I have read considerable amount of mat
 Okay. Well, here's another question for you. This one from Tri Cities, Washington. Did Al go back to the Phoenix Project in 1983 After reliving the preceding years, and if not, why? If so, what did he find himself? Question mark. That's from let me see, Sean in Tri Cities, Washington.
 
 [02:25:43] Al Bielek:  
-Okay, I became part of the Phoenix Project Montauk, if you want to call it that, sometime in the 60s or the 70s, because it was part of an ongoing project which started in 1947 under the umbrella entitled Project Phoenix. I became involved sometime in that period of the 60s and 70s, and directly in the Montauk operation about 1975, as far as I can now estimate. And I was there as Al Bielek, and was used as an engineer because I have been an electronic engineer for many years. Though even though retired, my expertise was apparently used in some phases there, particularly power supply design. Other people I know were involved, but that's not the question was asked.
+Okay, I became part of the Phoenix Project Montauk, if you want to call it that, sometime in the '60s or the 70s, because it was part of an ongoing project which started in 1947 under the umbrella entitled Project Phoenix. I became involved sometime in that period of the '60s and 70s, and directly in the Montauk operation about 1975, as far as I can now estimate. And I was there as Al Bielek, and was used as an engineer because I have been an electronic engineer for many years. Though even though retired, my expertise was apparently used in some phases there, particularly power supply design. Other people I know were involved, but that's not the question was asked.
 
 Now I went there in 1983 at the last day with Duncan as Edward Cameron and Duncan Cameron because of the Eldridge incident.
 
@@ -1896,7 +1896,7 @@ And at the time of the last two days, three days of the project before it crashe
 [02:27:18] Al Bielek:  
 The project has been revived since. In fact, as we have found out in recent months, it never really died. They just left it dead on the surface and let it appear to be dead while they spent four years rebuilding and redesigning the project underground and added two more levels to the underground. There were six levels originally. There are now eight levels underground at Montauk Point, and the bottom two levels extend for miles.
 
-They did resurrect the project and went back online in 1987 for apparently new usages and purposes. We don't yet know the whole story, and the power output was up and fantastically from the levels which they were using in the 80s.
+They did resurrect the project and went back online in 1987 for apparently new usages and purposes. We don't yet know the whole story, and the power output was up and fantastically from the levels which they were using in the '80s.
 
 [02:27:57] Art Bell:  
 What do you think they're presently utilizing time travel for, Al?
@@ -2386,7 +2386,7 @@ My question for you is simply this: In 1947, if you were aged regressed to the a
 No, I was sent to 1927.
 
 [02:48:26] Caller 17:  
-Oh, 1927. Excuse me. Well, my question was in the 40s when you were in the Navy.
+Oh, 1927. Excuse me. Well, my question was in the '40s when you were in the Navy.
 
 [02:48:32] Al Bielek:  
 Yep.
@@ -2698,7 +2698,7 @@ All right, thank you.
 [03:05:59] Al Bielek:  
 Very important. It's a good point you brought that up. The problem of why the two projects locked up took us many years of research to find the answer to, and we finally did find it. The human body has biorhythms, three of them.
 
-But we found that the and the scientists found this eventually in the mid to late 80s that the Earth has its own biorhythms, four of them, and they all peak out, all four of them at one you might say massive peak point once every 20 years, and that date happens to be the 12th of August, 1923, 43, 63, 83, whatever.
+But we found that the and the scientists found this eventually in the mid to late '80s that the Earth has its own biorhythms, four of them, and they all peak out, all four of them at one you might say massive peak point once every 20 years, and that date happens to be the 12th of August, 1923, 43, 63, 83, whatever.
 
 [03:06:36] Art Bell:  
 Uh huh.

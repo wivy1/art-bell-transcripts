@@ -342,7 +342,7 @@ It's a time of great change, and I get to travel more than most. And most people
 Oh, that's for sure.
 
 [00:28:41] Caller 6 (Chuck):  
-And I take trips, and we've got just a fascinating culture and just wonderful people. We have almost 300 villages, and most of them at one time were 80% subsistence, and they moved around a lot. And when they built the schools in the fifties, they all settled in, and they required more government help. And there's all different degrees of problems, but I trace it all back to the demoralizing effects of socialism, where you give people something and help them out, and they don't have to do anything for it.
+And I take trips, and we've got just a fascinating culture and just wonderful people. We have almost 300 villages, and most of them at one time were 80% subsistence, and they moved around a lot. And when they built the schools in the '50s, they all settled in, and they required more government help. And there's all different degrees of problems, but I trace it all back to the demoralizing effects of socialism, where you give people something and help them out, and they don't have to do anything for it.
 
 [00:29:15] Art Bell:  
 It just never works. It never, never, ever works. And it's even worse. The givers, whoever they are, are inevitably hated eventually for their act.

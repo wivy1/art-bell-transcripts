@@ -43,7 +43,7 @@ Now, in the metaphysical arena, who's the granddaddy of earthquake, I mean of ea
 Ah, Edgar Cayce, yes.
 
 [00:19:13] Caller 1 (Fritz):  
-And then of course there were all kinds of channelers in the sixties and seventies and eighties, and of course the visitors have also predicted earth changes. But on your show, you had the self-styled prophet Sean Morton, and then you have Ed Dames, and I totally dismissed those two guys because they're too improvising, too much fact and fiction. You know what though?
+And then of course there were all kinds of channelers in the '60s and '70s and '80s, and of course the visitors have also predicted earth changes. But on your show, you had the self-styled prophet Sean Morton, and then you have Ed Dames, and I totally dismissed those two guys because they're too improvising, too much fact and fiction. You know what though?
 
 [00:19:38] Art Bell:  
 Ed Dames has had about three or four hits lately. I've been reading about them as I've been getting them. No, he's had like three or four.
@@ -2056,7 +2056,7 @@ Oh yes.
 In that area.
 
 [03:08:29] John Hogue:  
-Oh yes, and I tend to basically cut off from the people that actually write about it. The most recent, really, from the 1980s. The people from the 90s, I'm still looking at.
+Oh yes, and I tend to basically cut off from the people that actually write about it. The most recent, really, from the 1980s. The people from the '90s, I'm still looking at.
 
 [03:08:48] Art Bell:  
 Right, west of the Rockies. You're on the air with John Hogue. Hello. Hello. Oh, I didn't push the button. Sorry. Now you're on the air, west of the Rockies.
@@ -2290,7 +2290,7 @@ A lot of fear, a lot of hunger, and it's really that's another very important fl
 Yep.
 
 [03:22:22] John Hogue:  
-And it's like I keep seeing these things coming, and I kind of hold my breath when I see them, think, "Wow, we're going to miss the bullet again," and I kind of hope that maybe we'll just keep. You know, early ninety-two, ninety-one was another window of danger, and we just squeaked by there by having. It could have very easily been a nuclear attack from Israel on Iraq, which could have caused Armageddon to start in the early nineties. We missed the bullet there, and we were on a show just a few days before another crisis. Art, remember when Kofi Annan was off to Baghdad?
+And it's like I keep seeing these things coming, and I kind of hold my breath when I see them, think, "Wow, we're going to miss the bullet again," and I kind of hope that maybe we'll just keep. You know, early ninety-two, ninety-one was another window of danger, and we just squeaked by there by having. It could have very easily been a nuclear attack from Israel on Iraq, which could have caused Armageddon to start in the early '90s. We missed the bullet there, and we were on a show just a few days before another crisis. Art, remember when Kofi Annan was off to Baghdad?
 
 [03:22:56] Art Bell:  
 Yes,

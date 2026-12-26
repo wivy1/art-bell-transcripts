@@ -319,7 +319,7 @@ Wow. So, so I guess then he's because I know something was someone was looking f
 That's correct.
 
 [00:28:01] Caller 5:  
-He was trying to live in the fifties or something like that.
+He was trying to live in the '50s or something like that.
 
 [00:28:03] Art Bell:  
 Yep.

@@ -1724,7 +1724,7 @@ It's time travel to the past. It's retarding time. Time travel to the past. That
 By what method?
 
 [01:45:16] David Anderson:  
-Well, in this case, it was a theoretical funding that started back in the 80s by the U.S. government. I was funding of theoretical research, and this continues go on in the former Soviet Union. There were a number of projects in place. Those have kind of faded, mostly due to funding. There's still a few scientists there holding on. Doctor Novikov, who's the other person?
+Well, in this case, it was a theoretical funding that started back in the '80s by the U.S. government. I was funding of theoretical research, and this continues go on in the former Soviet Union. There were a number of projects in place. Those have kind of faded, mostly due to funding. There's still a few scientists there holding on. Doctor Novikov, who's the other person?
 
 [01:45:39] Art Bell:  
 Yeah, they're pretty broke.

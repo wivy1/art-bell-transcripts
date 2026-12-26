@@ -317,7 +317,7 @@ Well, it's supposed to work exactly like an intelligence agency, you know, just 
 So they actually have a.
 
 [00:44:48] David Ruppe:  
-But they admit, you know, or at least U.S. government officials have admitted that yeah, this sort of illegal activity or improper activity was occurring back in the seventies. But then, you know, these committees, these investigations, prompted Congress to set up these oversight committees and develop, you know, some pretty elaborate regulations to try to control the agents.
+But they admit, you know, or at least U.S. government officials have admitted that yeah, this sort of illegal activity or improper activity was occurring back in the '70s. But then, you know, these committees, these investigations, prompted Congress to set up these oversight committees and develop, you know, some pretty elaborate regulations to try to control the agents.
 
 [00:45:12] Art Bell:  
 So basically, they're saying we did it then, but we're not doing it now.

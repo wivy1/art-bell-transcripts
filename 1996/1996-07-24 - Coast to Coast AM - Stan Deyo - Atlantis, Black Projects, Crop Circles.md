@@ -476,7 +476,7 @@ Well, I suppose so. I must correct the caller here that the the the black techno
 Yes.
 
 [00:43:33] Stan Deyo:  
-And he used to work with Dr. Teller openly at the Lawrence Livermore Radiation Labs. Now, I was sent to Dr. Maxfield, and just one on one, I went into his office, and he explained a lot of things to me about what they had done. He and Maxfield and the various other projects they had sponsored or overseen to build flying saucer-type crafts since the mid 50s. I emphasized that this does not explain away UFOs, flying saucers, et cetera. Before that time, this is only at that time that they were talking about making our own to copy something that other people had seen.
+And he used to work with Dr. Teller openly at the Lawrence Livermore Radiation Labs. Now, I was sent to Dr. Maxfield, and just one on one, I went into his office, and he explained a lot of things to me about what they had done. He and Maxfield and the various other projects they had sponsored or overseen to build flying saucer-type crafts since the mid '50s. I emphasized that this does not explain away UFOs, flying saucers, et cetera. Before that time, this is only at that time that they were talking about making our own to copy something that other people had seen.
 
 [00:44:11] Art Bell:  
 Right.

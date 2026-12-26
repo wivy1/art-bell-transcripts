@@ -563,7 +563,7 @@ No, but I've been following it from another point of view. The Northern Ocean, a
 All right. Well, I'm you know I'm just a layman here, Peter. I really am. And here would be my question: I understand that CO2 is trapped in these waters. Is there any anything that could come along and suddenly cause these oceans to release what they have? Cause these carbon sinks to let go, as it were.
 
 [00:43:14] Peter Ward:  
-Yeah, absolutely. And it's funny that in Science Magazine this past week, for the first time ever, investigators looking at the ice core records from Antarctica discovered that three times during the Pleistocene, the ice ages, huge amounts of carbon dioxide came right out of solution as big bubbles, just as you're describing. And this has been theorized for a long time, but here is the first time there's proof that it happened out of an ocean. We know it's happened out of a lake. Art, do you remember that horrible situation in Africa, Lake Nyos, in the eighties?
+Yeah, absolutely. And it's funny that in Science Magazine this past week, for the first time ever, investigators looking at the ice core records from Antarctica discovered that three times during the Pleistocene, the ice ages, huge amounts of carbon dioxide came right out of solution as big bubbles, just as you're describing. And this has been theorized for a long time, but here is the first time there's proof that it happened out of an ocean. We know it's happened out of a lake. Art, do you remember that horrible situation in Africa, Lake Nyos, in the '80s?
 
 [00:43:47] Art Bell:  
 I certainly do.
@@ -1175,7 +1175,7 @@ Thank you, Art. Sir, I have all the respect for you, but I'm worried because whe
 Well, you make a lot more money on the SUVs than you do on smaller cars. I'm not sure about that one, but
 
 [01:42:24] Peter Ward:  
-Yeah, that's a good point about the global warming on Mars. We should touch on that because yeah, let's. That is an interesting story that people are using to say that see, it's caused by the sun that's warmed up everything. If Mars warmed up at the same time the Earth is warming up, well, that must show that it's the sun. But some of my NASA buddies have gone back and really taken a good hard look at those data, and they're not standing up to scrutiny. I mean, your comments about carbon dioxide and perhaps it's this whole thing is being led by some big business or governmental group trying to make money. I come from the 60s. I'm paranoid as anybody, but even now the evidence to me suggests that's probably not the case. That this thing really is real.
+Yeah, that's a good point about the global warming on Mars. We should touch on that because yeah, let's. That is an interesting story that people are using to say that see, it's caused by the sun that's warmed up everything. If Mars warmed up at the same time the Earth is warming up, well, that must show that it's the sun. But some of my NASA buddies have gone back and really taken a good hard look at those data, and they're not standing up to scrutiny. I mean, your comments about carbon dioxide and perhaps it's this whole thing is being led by some big business or governmental group trying to make money. I come from the '60s. I'm paranoid as anybody, but even now the evidence to me suggests that's probably not the case. That this thing really is real.
 
 [01:43:09] Art Bell:  
 Okay, let's move to Costa Mesa, California, and Steve, you're on the air with Professor Ward.

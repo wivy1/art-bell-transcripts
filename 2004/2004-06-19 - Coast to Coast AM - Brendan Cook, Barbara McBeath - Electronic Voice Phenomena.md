@@ -324,7 +324,7 @@ I three incidents happened, and they're all similar, but they all happened years
 What kind of incidents?
 
 [00:41:00] Caller 7 (Mitch):  
-First one was back in the early 70s.
+First one was back in the early '70s.
 
 [00:41:05] Art Bell:  
 We've got about a minute, so.

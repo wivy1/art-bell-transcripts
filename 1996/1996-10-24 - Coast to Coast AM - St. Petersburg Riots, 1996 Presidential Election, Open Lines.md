@@ -1959,7 +1959,7 @@ But I came across something very interesting in a are you familiar with the Man 
 Esoteric and mystical. Yes, I have seen it. Yes. Okay.
 
 [01:41:22] Caller 29:  
-Well, I just found this really interesting thing where this particular, during the twenties, when the Germans were intensely seeking for identity, this particular person by the last name of Kummer, K-U-M-M-E-R, came up with an interesting runic yoga in which the person
+Well, I just found this really interesting thing where this particular, during the '20s, when the Germans were intensely seeking for identity, this particular person by the last name of Kummer, K-U-M-M-E-R, came up with an interesting runic yoga in which the person
 
 [01:41:41] Art Bell:  
 Would yoga.
@@ -2887,7 +2887,7 @@ My girlfriend's father, he lived in Los Alamos when they were developing the A b
 Yes.
 
 [02:24:44] Caller 42 (Chris):  
-And when he has asthma really bad, and back in the 40s they told him to drink kerosene, to fix it.
+And when he has asthma really bad, and back in the '40s they told him to drink kerosene, to fix it.
 
 [02:24:53] Art Bell:  
 Really?

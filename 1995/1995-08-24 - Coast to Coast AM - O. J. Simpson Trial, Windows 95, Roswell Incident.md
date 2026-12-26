@@ -1705,7 +1705,7 @@ Okay. One other thing.
 Yes.
 
 [02:05:20] Caller 23:  
-Back in the 70s, when I used to do drugs, and I don't do them anymore, we used to call the drugs sunshine, paradise, that type of thing.
+Back in the '70s, when I used to do drugs, and I don't do them anymore, we used to call the drugs sunshine, paradise, that type of thing.
 
 [02:05:27] Art Bell:  
 It's really amazing how it's changed.

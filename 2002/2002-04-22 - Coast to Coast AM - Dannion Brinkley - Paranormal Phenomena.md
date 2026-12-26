@@ -2621,7 +2621,7 @@ President Bush observing the 32nd anniversary of Earth Day in upstate New York,
 And our duties as Americans to do everything we can to promote the spirit of Earth Day. We have a duty in our country to make sure our land is preserved, our air is clean, our water is pure, our parks are accessible and open and well preserved.
 
 [02:55:06] Jason Walker:  
-Linda Boreman has died from injuries suffered in a car accident earlier in the month in Denver. In the early 70s, she was known as Linda Lovelace and starred in the porn movie Deep Throat. She later became one of the loudest voices against the adult entertainment industry and all porn movies. Linda Boreman was 53. This is USA Radio News.
+Linda Boreman has died from injuries suffered in a car accident earlier in the month in Denver. In the early '70s, she was known as Linda Lovelace and starred in the porn movie Deep Throat. She later became one of the loudest voices against the adult entertainment industry and all porn movies. Linda Boreman was 53. This is USA Radio News.
 
 [02:56:30] Jason Walker:  
 The top cop in L.A. is stepping down.
@@ -3670,7 +3670,7 @@ A not guilty plea from actor Robert Blake. He's accused of murdering his wife ne
 Don't forget that one could say that the O.J. Simpson case cost Gil Garcetti, the district attorney of Los Angeles, his job. It may have cost others their jobs. And one of the arguments that they had against the prosecution in the Simpson case was that they focused on Simpson, they didn't look at anybody else, and it was a rush to judgment.
 
 [03:57:06] Jason Walker:  
-In the early 70s, she was pornography's biggest star. Years later, she became a very strong voice against the adult entertainment industry. Linda Boreman, known on the screen as Linda Lovelace, has died from injuries she received in a car accident in Colorado earlier this month. Linda Lovelace was 53. This is USA Radio News.
+In the early '70s, she was pornography's biggest star. Years later, she became a very strong voice against the adult entertainment industry. Linda Boreman, known on the screen as Linda Lovelace, has died from injuries she received in a car accident in Colorado earlier this month. Linda Lovelace was 53. This is USA Radio News.
 
 [03:58:00] Jason Walker:  
 Some fine tuning on a key issue on Capitol Hill.

@@ -921,7 +921,7 @@ Mm-hmm.
 No emotion, ten perfect serenity. Just I know, and knowingness. I guess is what I might call it. What would you think?
 
 [02:05:47] John Jay Harper:  
-Yes, I mean it's more important what you think. You have the experience. However, I can tell you that as a young child growing up in the fifties, I always asked myself how old I would be at a certain period of time, and it was about this time frame, and I always knew there was something for me to share with others, and that's why I've made an extra effort to do this. It has nothing to do with selling a book. It has nothing to do with John enjoying these late evening hours. It has to do with the fact that I feel like I need to do what I can do when I can do it, and because there will come a time when I may not be able to communicate in this fashion.
+Yes, I mean it's more important what you think. You have the experience. However, I can tell you that as a young child growing up in the '50s, I always asked myself how old I would be at a certain period of time, and it was about this time frame, and I always knew there was something for me to share with others, and that's why I've made an extra effort to do this. It has nothing to do with selling a book. It has nothing to do with John enjoying these late evening hours. It has to do with the fact that I feel like I need to do what I can do when I can do it, and because there will come a time when I may not be able to communicate in this fashion.
 
 [02:06:23] Art Bell:  
 There may come that time for me as well. Mike in Clearwater, Florida, you're on with John.

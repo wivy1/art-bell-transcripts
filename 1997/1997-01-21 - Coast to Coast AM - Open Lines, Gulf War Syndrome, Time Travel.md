@@ -2688,7 +2688,7 @@ All right. I appreciate it.
 Thanks.
 
 [01:46:41] Art Bell:  
-All right. Thank you. Would I try it? An interesting question. I'm pretty much pleased with when I am. In other words, I like the present. However, as a tourist, I sure wouldn't mind visiting. You know, I probably pick the mid fifties. There are some things growing up, and I was born in 1945, June the 17th, 1945. And there are some things that I know now that, if I were in that year, I could apply then to great advantage. And I will not detail it beyond that. Wildcard line, you're on the air. Hello.
+All right. Thank you. Would I try it? An interesting question. I'm pretty much pleased with when I am. In other words, I like the present. However, as a tourist, I sure wouldn't mind visiting. You know, I probably pick the mid '50s. There are some things growing up, and I was born in 1945, June the 17th, 1945. And there are some things that I know now that, if I were in that year, I could apply then to great advantage. And I will not detail it beyond that. Wildcard line, you're on the air. Hello.
 
 [01:47:39] Caller 39 (Dave):  
 Hello, Art Bell.
@@ -3168,7 +3168,7 @@ Yeah, you had a caller a little while ago who was talking about exploding tornad
 Yes.
 
 [02:07:24] Caller 46 (Stu):  
-Yum. I want to tell you a story I heard when I was in the service. I don't know how much truth there is to it, but somebody out there may know more about it or be able to confirm it. But I once heard that in the late fifties or early sixties, the Air Force actually used a flight of delta-wing fighters at supersonic speed to kill a tornado.
+Yum. I want to tell you a story I heard when I was in the service. I don't know how much truth there is to it, but somebody out there may know more about it or be able to confirm it. But I once heard that in the late '50s or early '60s, the Air Force actually used a flight of delta-wing fighters at supersonic speed to kill a tornado.
 
 [02:07:49] Art Bell:  
 Cool.

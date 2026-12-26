@@ -2213,7 +2213,7 @@ Okay, I got like an SW101 or something from like 1959, all tube radio. I got it 
 Yes,
 
 [02:36:55] Caller 28 (Rod):  
-And I got a realistic DX one hundred and twenty, which is old. Well, it's like the seventies.
+And I got a realistic DX one hundred and twenty, which is old. Well, it's like the '70s.
 
 [02:37:02] Art Bell:  
 What I recommend is this: if you live in an apartment building,

@@ -734,7 +734,7 @@ And this is what it does. I'm looking. What I'm saying is that during the next b
 Well, send it to Keith so everybody can see it. Now Keith is in Northern California at the moment, but he always has access to a computer, so. Is it just Keith? Well, send it to webmaster at `artbell.com`.
 
 [01:15:05] Sean David Morton:  
-Okay, webmaster at artbell. Okay, you'll have it by the next break, and I'll be able to just put it up there, and you'll be able to see the, you know, because this book goes back a ways, and in essence, what it was saying is that when the book was actually printed, the North Pole specifically was in the Canadian Basin, and electromagnetic North was sorry. The report is actually from the 60s. The book was published in 92. As of 1992, the electromagnetic pole was at Borden, between Borden and Meagan, Canada, near Cape St. Walworth.
+Okay, webmaster at artbell. Okay, you'll have it by the next break, and I'll be able to just put it up there, and you'll be able to see the, you know, because this book goes back a ways, and in essence, what it was saying is that when the book was actually printed, the North Pole specifically was in the Canadian Basin, and electromagnetic North was sorry. The report is actually from the '60s. The book was published in 92. As of 1992, the electromagnetic pole was at Borden, between Borden and Meagan, Canada, near Cape St. Walworth.
 
 [01:15:36] Art Bell:  
 That's right.

@@ -1353,7 +1353,7 @@ Yes, it was a man and a woman, and we also had something else, which apparently 
 Do you know the history of the house?
 
 [01:34:01] Caller 5 (Bob):  
-The house was built in the early 1900s, around 1910 or 1911, and before my father purchased it. No, I had not checked that out. I still have not checked that out to see who owned it, but it could have been something to do with the influenza epidemic in the 20s. A child maybe died of it, and it all had to do with the second floor middle room and the hall adjacent to that. And the cats that we had, and I remember you saying not too long ago that you had experience with cats seeing things that you didn't see.
+The house was built in the early 1900s, around 1910 or 1911, and before my father purchased it. No, I had not checked that out. I still have not checked that out to see who owned it, but it could have been something to do with the influenza epidemic in the '20s. A child maybe died of it, and it all had to do with the second floor middle room and the hall adjacent to that. And the cats that we had, and I remember you saying not too long ago that you had experience with cats seeing things that you didn't see.
 
 [01:34:38] Art Bell:  
 No, quite all the time, sure.
@@ -1401,7 +1401,7 @@ Oh, hi. I'm sorry. This is Melissa from Van Nuys, California.
 Hello, Melissa.
 
 [01:38:56] Caller 6 (Melissa):  
-I have a little ghost story, I guess, to tell you. I went to a friend of a friend's home in December for a little arts and crafts meeting with about five women. Right. I've never been in the house. I pull up, and it's a beautiful, very large house built in the early 20s. I walk in, and it's kind of got an interesting feeling about it, just as old houses do. But I don't think anything about that. All of the other women go to the library to sit, and I go to the kitchen to get a drink. And the kitchen is in three parts, kind of a U shape. You have to go through the pantry, the kitchen, into another third room to the refrigerator.
+I have a little ghost story, I guess, to tell you. I went to a friend of a friend's home in December for a little arts and crafts meeting with about five women. Right. I've never been in the house. I pull up, and it's a beautiful, very large house built in the early '20s. I walk in, and it's kind of got an interesting feeling about it, just as old houses do. But I don't think anything about that. All of the other women go to the library to sit, and I go to the kitchen to get a drink. And the kitchen is in three parts, kind of a U shape. You have to go through the pantry, the kitchen, into another third room to the refrigerator.
 
 [01:39:38] Art Bell:  
 Gotcha.

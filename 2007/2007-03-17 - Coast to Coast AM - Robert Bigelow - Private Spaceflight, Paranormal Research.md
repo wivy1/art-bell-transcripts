@@ -964,7 +964,7 @@ Yes.
 I wonder if you can give us any late updates on the Skinwalker Ranch. Things we've been kind of going through a UFO flap over the last months since the O'Hare Airport incident, and it's been pretty wild, Bob. Do you have any comments on that? And any update on the ranch?
 
 [01:54:01] Robert Bigelow:  
-Oh well, you know, we I've been I still am involved in investigations, not in the of the intensity that I was in the 1990s and the in the late 80s, and you know, prior to when I just had to jump in on the space subject, but well, well, okay, going to the ranch, yeah, we had a period of time where there was a lull in that ranch and activity, and that lasted for oh gosh, perhaps a year and a half or two years. I don't recall exactly how long it was, but there was a time there when it, where you know, and in this subject, it kind of ebbs and flows, as you know.
+Oh well, you know, we I've been I still am involved in investigations, not in the of the intensity that I was in the 1990s and the in the late '80s, and you know, prior to when I just had to jump in on the space subject, but well, well, okay, going to the ranch, yeah, we had a period of time where there was a lull in that ranch and activity, and that lasted for oh gosh, perhaps a year and a half or two years. I don't recall exactly how long it was, but there was a time there when it, where you know, and in this subject, it kind of ebbs and flows, as you know.
 
 [01:54:56] Art Bell:  
 Sure.

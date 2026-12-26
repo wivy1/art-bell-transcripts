@@ -1062,13 +1062,13 @@ Yes. Let me go back to the map for a second. In my book, I do describe the kind 
 Okay.
 
 [02:12:36] Gordon-Michael Scallion:  
-The changes I've seen in people in 1988, I did a paper and distributed it, and actually published it about these children that I saw that were coming in to the world that were different. I described them as children of the Blu-ray. And these children somehow had these very special, unique gifts. They were a lot of them wouldn't eat meat, for example. Just at birth, they just they wouldn't idiot. They couldn't handle meat. They were very bright, highly intuitive. They they tended to almost you know and now of course it's been you know several several decades later where I meet parents now and they remind me that that back in the 80s. So you're
+The changes I've seen in people in 1988, I did a paper and distributed it, and actually published it about these children that I saw that were coming in to the world that were different. I described them as children of the Blu-ray. And these children somehow had these very special, unique gifts. They were a lot of them wouldn't eat meat, for example. Just at birth, they just they wouldn't idiot. They couldn't handle meat. They were very bright, highly intuitive. They they tended to almost you know and now of course it's been you know several several decades later where I meet parents now and they remind me that that back in the '80s. So you're
 
 [02:13:31] Art Bell:  
 You're talking about an evolutionary change.
 
 [02:13:33] Gordon-Michael Scallion:  
-It is. It's another sub race of a people, and the changes of the race are due to the changes in our solar activity, position of our Earth relative to the Sun, the axis angle is going to change, and all that is going to create, bring about changes, just like a tree will go through changes, or an animal, for example, in the winter will get thicker fur as part of its natural cycle. If it's warm all the time, then the animal will change. It'll adapt, just as we will. And so these children, these these Blu-ray children, are are what I saw occurring in the the 90s, and then as we get into the year 2012, 2015, we see these the people who were born, not the people who are born now, but the people who are born at those years. If you looked at them, they would look different. That the the almost the pigmentation is is different in their skin. Whether whether you were you know black or white or red makes no difference. The pigmentation of the skin would give it almost a cast of a very very you know very ever so faint blue. But that but this is like the new generations, if you will, the new millennium children.
+It is. It's another sub race of a people, and the changes of the race are due to the changes in our solar activity, position of our Earth relative to the Sun, the axis angle is going to change, and all that is going to create, bring about changes, just like a tree will go through changes, or an animal, for example, in the winter will get thicker fur as part of its natural cycle. If it's warm all the time, then the animal will change. It'll adapt, just as we will. And so these children, these these Blu-ray children, are are what I saw occurring in the the '90s, and then as we get into the year 2012, 2015, we see these the people who were born, not the people who are born now, but the people who are born at those years. If you looked at them, they would look different. That the the almost the pigmentation is is different in their skin. Whether whether you were you know black or white or red makes no difference. The pigmentation of the skin would give it almost a cast of a very very you know very ever so faint blue. But that but this is like the new generations, if you will, the new millennium children.
 
 [02:14:53] Art Bell:  
 Well, we already have children in Australia who are required to wear headgear when they're outside going to school, whatever, because of the thinning of the ozone. And is that the kind of thing that produces an evolutionary change?
@@ -4390,7 +4390,7 @@ No, that's okay.
 I'm going to start you with the balance of this CD.
 
 [04:40:49] Caller 36:  
-Just don't hit me with anything from the early fifties. I'm good after fifty-eight.
+Just don't hit me with anything from the early '50s. I'm good after fifty-eight.
 
 [04:40:53] Art Bell:  
 Yeah, you get hit with what you get hit with. All right, here we go. You ready?

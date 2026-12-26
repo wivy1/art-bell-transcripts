@@ -3032,7 +3032,7 @@ You can't do that.
 Okay. No, I'm not telling you. I have also heard it from more sources than you have, but obviously it's not something for air yet.
 
 [02:39:52] Caller 16:  
-Yeah. Oh, well, just onto something lighter then. Sure. You're a movie buff, and I was just wondering, there is a movie that I saw, I think may have been a made for TV thing back in the 70s, and it had Elizabeth Montgomery in it, and it was about a woman who was pregnant and had been impregnated by a spaceship or a beam from a spaceship, and it's the most amazing movie, especially when I think back to the times that I saw it in. It was very advanced for those times, and I can't remember the name of the thing. I haven't seen it in the stores, and I was wondering if it rings a bell to
+Yeah. Oh, well, just onto something lighter then. Sure. You're a movie buff, and I was just wondering, there is a movie that I saw, I think may have been a made for TV thing back in the '70s, and it had Elizabeth Montgomery in it, and it was about a woman who was pregnant and had been impregnated by a spaceship or a beam from a spaceship, and it's the most amazing movie, especially when I think back to the times that I saw it in. It was very advanced for those times, and I can't remember the name of the thing. I haven't seen it in the stores, and I was wondering if it rings a bell to
 
 [02:40:32] Art Bell:  
 In this movie, was the young lady impregnated by a machine?

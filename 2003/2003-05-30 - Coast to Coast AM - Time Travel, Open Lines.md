@@ -1877,7 +1877,7 @@ All right.
 Okay.
 
 [01:56:53] Art Bell:  
-All right. I'm going to look for that, and we. I will find a way. I can assure you to get it to the website. This is really intriguing to me. As I described earlier in the show, all of these deep questions that we ponder-how it all began, whether there was a big bang, whether it's a steady state or expanding or contracting universe-who knows? But I think there's every possibility it may be, in essence, never ending. And that process can definitely-an oscillation. That process can be proven. You can prove it to yourself. You've just got to imagine you have endless definition by pointing a camera connected to a computer, or connected to a monitor. At, you know, just point the camera at the monitor and look at the swirling, changing. Of course, as you move, it will change and swirl, but it, in essence, it's looking into infinity. It's a feedback loop. Now, if he really toyed with that for an extended number of hours, and really grabbed a picture from, I don't know, the 1930s or 40s or something like that, then he might really have done it. He might really have done it. He might have grabbed a little bit of the past, and maybe that's a way to do it. And that's a pretty exciting thought when you mull it over a little bit. Pretty exciting that in those swirls, if you're able to stop and pluck a little bit of something from it, you might come up with essentially a portrait of the past right there. Wouldn't that be something for our ghost GIS type people to investigate?
+All right. I'm going to look for that, and we. I will find a way. I can assure you to get it to the website. This is really intriguing to me. As I described earlier in the show, all of these deep questions that we ponder-how it all began, whether there was a big bang, whether it's a steady state or expanding or contracting universe-who knows? But I think there's every possibility it may be, in essence, never ending. And that process can definitely-an oscillation. That process can be proven. You can prove it to yourself. You've just got to imagine you have endless definition by pointing a camera connected to a computer, or connected to a monitor. At, you know, just point the camera at the monitor and look at the swirling, changing. Of course, as you move, it will change and swirl, but it, in essence, it's looking into infinity. It's a feedback loop. Now, if he really toyed with that for an extended number of hours, and really grabbed a picture from, I don't know, the 1930s or '40s or something like that, then he might really have done it. He might really have done it. He might have grabbed a little bit of the past, and maybe that's a way to do it. And that's a pretty exciting thought when you mull it over a little bit. Pretty exciting that in those swirls, if you're able to stop and pluck a little bit of something from it, you might come up with essentially a portrait of the past right there. Wouldn't that be something for our ghost GIS type people to investigate?
 
 [01:58:35] Art Bell:  
 East of the Rockies, you're on the air. Hello.
@@ -2630,7 +2630,7 @@ Wanted to ask about mass déjà vu.
 Mass déjà vu.
 
 [02:34:10] Caller 26 (Kathleen):  
-Mass déjà vu. Back in the early seventies, I was in Tallahassee at a horseback riding clinic. My sister and I were both there.
+Mass déjà vu. Back in the early '70s, I was in Tallahassee at a horseback riding clinic. My sister and I were both there.
 
 [02:34:17] Art Bell:  
 Yes.

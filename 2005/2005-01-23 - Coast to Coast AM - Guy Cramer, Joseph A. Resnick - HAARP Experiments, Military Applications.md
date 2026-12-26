@@ -458,7 +458,7 @@ I tried, sir. It was a wonderful program, and again, I really wish to thank you 
 How can you not? It's an obvious concern if they ever were to launch this sort of thing, and here they go.
 
 [00:42:17] David Kagan:  
-Yes, if I have one second left, I'd just like to tell you that the Japanese in the early eighties they actually deployed a solar power satellite successfully in a very low Earth orbit. It did for a few minutes beam down space solar power to the Earth and was converted into AC electricity.
+Yes, if I have one second left, I'd just like to tell you that the Japanese in the early '80s they actually deployed a solar power satellite successfully in a very low Earth orbit. It did for a few minutes beam down space solar power to the Earth and was converted into AC electricity.
 
 [00:42:37] Art Bell:  
 Really, only a few minutes.
@@ -844,7 +844,7 @@ Is that correct? You see, I have a device exactly like that in my house. I've ha
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:07:28] Art Bell:  
-I play this in honor of Billy Goodman. Billy Goodman used this as a theme song back in the eighties, you know, a couple decades ago. When I was doing a show in Las Vegas about exactly this kind of topic, Billy was doing a very similar show right across town. And I just recently located Billy after all these years and had a chat with him. He's in New England, and one of the one of these days we'll have him on the show and let him say hi. I was so happy to find him after a couple of decades. Well, my guests, a couple of heavyweights, Guy Cramer and Dr. Joseph Resnick, and they're here basically about the HAARP project, and that's where we're going in a moment. I guess I would like to understand, with respect to both my guests, what their expertise is in the area of the HAARP project. By the way, everybody, it's High Frequency Active Auroral Research Program-that's the name. H
+I play this in honor of Billy Goodman. Billy Goodman used this as a theme song back in the '80s, you know, a couple decades ago. When I was doing a show in Las Vegas about exactly this kind of topic, Billy was doing a very similar show right across town. And I just recently located Billy after all these years and had a chat with him. He's in New England, and one of the one of these days we'll have him on the show and let him say hi. I was so happy to find him after a couple of decades. Well, my guests, a couple of heavyweights, Guy Cramer and Dr. Joseph Resnick, and they're here basically about the HAARP project, and that's where we're going in a moment. I guess I would like to understand, with respect to both my guests, what their expertise is in the area of the HAARP project. By the way, everybody, it's High Frequency Active Auroral Research Program-that's the name. H
 
 [01:08:40] Joseph A. Resnick:  
 Yes.

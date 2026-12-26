@@ -2279,7 +2279,7 @@ No.
 So for all practical purposes, in the '70s, she didn't exist.
 
 [02:34:42] Joel Martin:  
-For all practical purposes, there was a girl who looked like that, but in terms of the story she tells, no, I never heard that story in the seventies. I never heard that story until much, much more recently. But you know, I recall the face, but that doesn't necessarily suggest that what she says is you know exactly what happened.
+For all practical purposes, there was a girl who looked like that, but in terms of the story she tells, no, I never heard that story in the '70s. I never heard that story until much, much more recently. But you know, I recall the face, but that doesn't necessarily suggest that what she says is you know exactly what happened.
 
 [02:35:00] Art Bell:  
 Oh, Joel, you've obviously followed this story for all these years.

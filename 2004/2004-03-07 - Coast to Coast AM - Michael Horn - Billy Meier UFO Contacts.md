@@ -880,7 +880,7 @@ Okay, I mean, it
 Was pretty good. Not okay, pretty good.
 
 [01:19:47] Michael Horn:  
-We're moving up. In 1978, Meier writes that a comet would be discovered in the late 80s or early 90s. It would be named Toutatis, and that it would come close, possibly threatening the Earth in September of 2004. In 1989, French astronomers discovered this comet, or as some call it, an asteroid, and they named it Toutatis. It's predicted to come closest to Earth September 29, 2004.
+We're moving up. In 1978, Meier writes that a comet would be discovered in the late '80s or early '90s. It would be named Toutatis, and that it would come close, possibly threatening the Earth in September of 2004. In 1989, French astronomers discovered this comet, or as some call it, an asteroid, and they named it Toutatis. It's predicted to come closest to Earth September 29, 2004.
 
 [01:20:17] Art Bell:  
 That's pretty impressive, I would say. That that is pretty impressive.
@@ -1083,7 +1083,7 @@ Of course, but here's some. Here's where things are a little. Let me read some o
 Yes, that that is well worth remembering as you listen to this. When the time frame that it came from, an awful lot's happened since.
 
 [01:42:59] Michael Horn:  
-Well, you know, in this same document, as I say, this is many pages long. In this document and in the original version where they didn't talk about the World Trade Center in this part, they mentioned, for instance, they said, in the future, there's a danger of India and Pakistan entering into a nuclear conflict with each other if they're misled into this action. Now, back in the 80s, they didn't even have nuclear weapons. But in October of 2003, we may all remember.
+Well, you know, in this same document, as I say, this is many pages long. In this document and in the original version where they didn't talk about the World Trade Center in this part, they mentioned, for instance, they said, in the future, there's a danger of India and Pakistan entering into a nuclear conflict with each other if they're misled into this action. Now, back in the '80s, they didn't even have nuclear weapons. But in October of 2003, we may all remember.
 
 [01:43:27] Art Bell:  
 Well, right now, though, Michael, the actions that I see that we have taken, I see as still self-defensive. We were attacked. We didn't run over and attack any Islamic country or any training camps. Just be well. We did hit a few of those in Afghanistan a long time ago. But I mean, as more or less, we took no major act of war against the Islamic fundamentalists. They certainly did come after us. So,

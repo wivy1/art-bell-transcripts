@@ -105,7 +105,7 @@ Yes, indeed.
 Have you heard the latest hot air about UFOs from the CIA?
 
 [00:14:58] Art Bell:  
-Oh yeah, sure. The CIA has said that during the 50s and 60s, roughly half at least of the sightings were due to U2s and a black Blackbird aircraft. Yes, I've heard it.
+Oh yeah, sure. The CIA has said that during the '50s and 60s, roughly half at least of the sightings were due to U2s and a black Blackbird aircraft. Yes, I've heard it.
 
 [00:15:12] Caller 1:  
 Yeah, I heard that and sort of chuckled.

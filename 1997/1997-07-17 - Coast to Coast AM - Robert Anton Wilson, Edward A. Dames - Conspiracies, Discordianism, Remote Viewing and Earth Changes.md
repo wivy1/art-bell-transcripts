@@ -14,7 +14,7 @@ Nice to be on your show, Art.
 Glad to have you. Over the months and even the last couple of years, Robert, everybody kept emailing me and sending me messages and faxes saying you've got to have Robert Anton Wilson on. And so finally, somebody gave me a phone number, and I got in contact with you. And here you are. Tell us a little bit about yourself. 31 books-that's a bunch. Who are you, and what's your background?
 
 [00:03:29] Robert Anton Wilson:  
-Well, back in the sixties, I was associate editor of Playboy for about five and a half years.
+Well, back in the '60s, I was associate editor of Playboy for about five and a half years.
 
 [00:03:36] Art Bell:  
 Oh, really?
@@ -86,7 +86,7 @@ Well, you know they may be right. I've read, you know, Phil Dick was a great sci
 The really sad thing is we're getting enough technology to where that actually soon, if not now, may be possible.
 
 [00:11:06] Robert Anton Wilson:  
-Well, there was a chap back in the 80s. I don't know if he's still doing. Is still putting it out. He used to have a conspiracy newsletter. A fellow named Peter Beater of all things, and he claimed the Soviet Union, who was still the number one enemy in those days, they were killing American politicians one by one and replacing them with androids. And the I can all I can say about that is if my name was Peter Beater, I'd probably be a little weird by the time I got out of high school.
+Well, there was a chap back in the '80s. I don't know if he's still doing. Is still putting it out. He used to have a conspiracy newsletter. A fellow named Peter Beater of all things, and he claimed the Soviet Union, who was still the number one enemy in those days, they were killing American politicians one by one and replacing them with androids. And the I can all I can say about that is if my name was Peter Beater, I'd probably be a little weird by the time I got out of high school.
 
 [00:11:35] Art Bell:  
 Well, as I look at the political scene today, I'm not sure I might not grasp onto that one, glom onto that one myself.
@@ -200,7 +200,7 @@ Well, Discordia is the Roman name for the Greek goddess Eris, who's the goddess 
 In other words, present American domestic and foreign policy.
 
 [00:21:56] Robert Anton Wilson:  
-Yes, I am a Discordian Pope. There are about 10 million Discordian Popes now. We set out in the late 60s to make every man, woman, and child on the planet a Pope, and we're still working on it. And I'd like to take one giant step forward since you've got a very huge audience. I now appoint everybody listening in. They are they're all Discordian Popes now. Well, spectacles, testicles, brandies, cigars-they're all Popes.
+Yes, I am a Discordian Pope. There are about 10 million Discordian Popes now. We set out in the late '60s to make every man, woman, and child on the planet a Pope, and we're still working on it. And I'd like to take one giant step forward since you've got a very huge audience. I now appoint everybody listening in. They are they're all Discordian Popes now. Well, spectacles, testicles, brandies, cigars-they're all Popes.
 
 [00:22:25] Art Bell:  
 Well, thank you. There's also a fellow out there somewhere who has just dubbed himself Master of the Universe, and I believe that he's selling plots on Mars and cleaning up quite well. So,
@@ -1040,7 +1040,7 @@ Well, I don't know anything about that, but I'll look. I'll start hunting for it
 I have a frequent guest, Richard Hoagland, who speaks about the face on Mars that you referred to earlier, and he is convinced that masonry and ancient rituals connected to Egypt are driving our entire space program.
 
 [01:12:56] Robert Anton Wilson:  
-Yeah, I first encountered that theory from a guy named Downard back in the seventies. He had a complicated theory where the assassinations of John, Bobby Kennedy, and Martin Luther King were all connected with the first moon launch and with the thirty-third degree of parallel and the thirty-third degree of masonry, and all sorts of things like that. Well, this Downard was on that long before Hoagland. It's a very complicated theory. It's so complicated that I can't take it seriously.
+Yeah, I first encountered that theory from a guy named Downard back in the '70s. He had a complicated theory where the assassinations of John, Bobby Kennedy, and Martin Luther King were all connected with the first moon launch and with the thirty-third degree of parallel and the thirty-third degree of masonry, and all sorts of things like that. Well, this Downard was on that long before Hoagland. It's a very complicated theory. It's so complicated that I can't take it seriously.
 
 [01:13:26] Art Bell:  
 Except that an awful lot of it does work, and you've got to wonder whether there are dates put together, cobbled together, to make it work, ignoring certain other ones, or whether it's a reality. It's probably ultimately right down your alley. West of the Rockies, you're on the air with Robert Anton Wilson. Hi.
@@ -2775,7 +2775,7 @@ The fellow they called the time traveler from 2012.
 Yes.
 
 [03:10:48] Caller 30 (Robert):  
-He sounds pretty credible, or he's just a damn good actor. But if he's listening, I'd like to suggest that just so he understands, I know what I'm talking about. Back in the 70s, it's no longer top secret, but there was an analytical program which, through computers, was called PROS with the United States Army and TRW. Well, the funding wasn't there. The Army discontinued it, but the program would have basically represented mathematically the problem solving, which would normally take about eight teams of mathematic mathematicians many many weeks, like eight to twelve weeks, to solve one problem.
+He sounds pretty credible, or he's just a damn good actor. But if he's listening, I'd like to suggest that just so he understands, I know what I'm talking about. Back in the '70s, it's no longer top secret, but there was an analytical program which, through computers, was called PROS with the United States Army and TRW. Well, the funding wasn't there. The Army discontinued it, but the program would have basically represented mathematically the problem solving, which would normally take about eight teams of mathematic mathematicians many many weeks, like eight to twelve weeks, to solve one problem.
 
 [03:11:28] Art Bell:  
 Right.

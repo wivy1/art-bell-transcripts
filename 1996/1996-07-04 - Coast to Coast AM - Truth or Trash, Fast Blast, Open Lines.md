@@ -740,7 +740,7 @@ Happy Independence Day.
 Yes, sir. Do you have a Truth or Trash story?
 
 [00:39:20] Caller 19 (Greg):  
-Yes, sir. Okay. It was back in the seventies. I was living living with my girlfriend.
+Yes, sir. Okay. It was back in the '70s. I was living living with my girlfriend.
 
 Her father come stay with us for a while. About the first to the third of every month, he used to get a check from the government. Well, he used to go on a drinking binge. Well, one of these drinking binges, he had been gone for about two or three days, and my girlfriend was getting worried. We hadn't seen him.
 

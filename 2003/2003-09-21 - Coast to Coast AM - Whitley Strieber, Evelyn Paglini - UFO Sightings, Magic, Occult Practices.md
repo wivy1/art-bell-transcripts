@@ -53,7 +53,7 @@ That's certainly a possibility.
 Well, you just gave me more information already than I had about Telstar, so that's interesting. Anyway, in the world of UFOs.
 
 [00:04:50] Whitley Strieber:  
-Well, in the world of UFOs, a very interesting thing happened last October. In my journal on my website, I asked the question: Would 2003 be the year of the alien? And it has turned out to be quite a year. The reason I asked the question was simple. Back in the 60s, Jacques Vallée, the great UFO researcher, discovered what he called the Mars effect, and that is that UFOs increase in intensity activity intensity when Mars is closest to the Earth.
+Well, in the world of UFOs, a very interesting thing happened last October. In my journal on my website, I asked the question: Would 2003 be the year of the alien? And it has turned out to be quite a year. The reason I asked the question was simple. Back in the '60s, Jacques Vallée, the great UFO researcher, discovered what he called the Mars effect, and that is that UFOs increase in intensity activity intensity when Mars is closest to the Earth.
 
 [00:05:27] Art Bell:  
 And I can imagine an alternative explanation for that. Every night, all the people I talk to, my friends on ham radio, they're all running outside saying, "Whoa, look at Mars! Look at Mars!" You know, and we're dragging telescopes out and looking at Mars. My point is, we were all looking at the sky at night.

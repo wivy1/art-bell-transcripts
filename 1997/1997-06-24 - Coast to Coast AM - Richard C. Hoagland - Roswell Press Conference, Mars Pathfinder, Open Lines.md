@@ -3585,7 +3585,7 @@ Anyway, another thing, just real quick, you mentioned earlier WABC New York.
 Yes.
 
 [03:27:25] Caller 55 (Bob):  
-Yeah, I remember back in the fifties listening to Alan Freed.
+Yeah, I remember back in the '50s listening to Alan Freed.
 
 [03:27:29] Art Bell:  
 Oh yes.

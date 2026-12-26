@@ -896,7 +896,7 @@ The Seventh Sign, yeah.
 Yes.
 
 [01:08:34] Hal Lindsey:  
-It was very interesting because that whole series started as a result of one of my books called "Satan's Alive and Well on Planet Earth." That was my second book that I wrote back way back there in the seventies.
+It was very interesting because that whole series started as a result of one of my books called "Satan's Alive and Well on Planet Earth." That was my second book that I wrote back way back there in the '70s.
 
 [01:08:45] Art Bell:  
 And you think that inspired this?
@@ -1307,7 +1307,7 @@ Well, what I see in this, I mean, if there is a great disruption, I see a kind o
 To pull our fat out of the fire.
 
 [01:34:17] Hal Lindsey:  
-That's it. You know, just look at when great dictators have come on the scene. It's always been in a time of great chaos and great danger and suffering. Germany in the twenties. Look at Russia right now. Russia is absolutely where Germany was in the twenties.
+That's it. You know, just look at when great dictators have come on the scene. It's always been in a time of great chaos and great danger and suffering. Germany in the '20s. Look at Russia right now. Russia is absolutely where Germany was in the '20s.
 
 [01:34:36] Art Bell:  
 And we now have this wonderfully new stable European Union, financially, which by the way, just happens to be the location where you think the Antichrist may come from.
@@ -1319,7 +1319,7 @@ Yes, they're going to be the powerhouse. See, the United States, as far as I see
 That's right.
 
 [01:35:00] Hal Lindsey:  
-But according to prophecy, we're not going to be the leaders. It's very elaborate in its prediction of the leader of the West, and that's going to be this ten nation consortium that'll come out of Europe. So and be ruled out of Rome. So I believe the coming together of this eurodollar on January 1st was the last chain to bind them together into a union. You know, in the 70s, I was called a false prophet because I said the Bible says that Europe's going to unite. And had a Catholic, I think it was a cardinal, that he was in Italy. He wrote a book against me and said I was a false prophet. And the main reason is because he said Europe will never unite.
+But according to prophecy, we're not going to be the leaders. It's very elaborate in its prediction of the leader of the West, and that's going to be this ten nation consortium that'll come out of Europe. So and be ruled out of Rome. So I believe the coming together of this eurodollar on January 1st was the last chain to bind them together into a union. You know, in the '70s, I was called a false prophet because I said the Bible says that Europe's going to unite. And had a Catholic, I think it was a cardinal, that he was in Italy. He wrote a book against me and said I was a false prophet. And the main reason is because he said Europe will never unite.
 
 [01:35:50] Art Bell:  
 Have you? You've done a lot of world travel, of course.

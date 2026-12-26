@@ -877,7 +877,7 @@ Okay, here's Bill.
 All right.
 
 [00:36:39] Caller 11 (Bill):  
-All right. This is distinctly three things I've never experienced, and I was guided missile research development in Mugu Missile Air Station in the fifties. It came at us like a jet. I were used to that. Just like my wife, I turned around, tried to find it. Suddenly, it switched from a just subsonic sound to something more. I have to say, it was a rocket. It was not a prop-driven. That flashed my mind for a second, maybe a firefighting plane. It was not that. It was no longer a jet, but a rocket.
+All right. This is distinctly three things I've never experienced, and I was guided missile research development in Mugu Missile Air Station in the '50s. It came at us like a jet. I were used to that. Just like my wife, I turned around, tried to find it. Suddenly, it switched from a just subsonic sound to something more. I have to say, it was a rocket. It was not a prop-driven. That flashed my mind for a second, maybe a firefighting plane. It was not that. It was no longer a jet, but a rocket.
 
 [00:37:13] Art Bell:  
 A rocket. You would have seen coming over the horizon, going up.
@@ -1480,7 +1480,7 @@ They sent him home to recuperate. Now the thing was, is he was never the same. N
 How could he be sent home? How could you possibly be sent home with a hunk of your brain severed?
 
 [01:18:34] Neil Slade:  
-Well, that's why they were able to get away with these frontal lobotomies during the 40s and the 50s because you can sever this connection from the brain and it affects behavior without completely destroying the ability for a human being to function. So when they observed Phineas Gage, what they found was that he lost the ability to concentrate. He lost his ability to plan. He lost his ability to put two and two together. In other words, he could function, but he only functioned in a moment-to-moment type of existence.
+Well, that's why they were able to get away with these frontal lobotomies during the '40s and the '50s because you can sever this connection from the brain and it affects behavior without completely destroying the ability for a human being to function. So when they observed Phineas Gage, what they found was that he lost the ability to concentrate. He lost his ability to plan. He lost his ability to put two and two together. In other words, he could function, but he only functioned in a moment-to-moment type of existence.
 
 [01:19:11] Art Bell:  
 Could he say?
@@ -1540,7 +1540,7 @@ Yes. Yes.
 Some sort of malfunction there. Instead of fight or flight, you just got fight.
 
 [01:22:07] Neil Slade:  
-Yes. And you know, pharmaceutical drugs were then developed, beginning to be really developed and explored in the 50s, and they found that they could much more effectively focus on the types of behaviors that they wanted to eliminate through the use of pharmaceutical drugs. So it was just it was a short lived experiment. But what we did is we learned what happens what when you lose your frontal lobes? And it was very, you know, out of the mistakes that we made, we learn quite a bit about brain and behavior.
+Yes. And you know, pharmaceutical drugs were then developed, beginning to be really developed and explored in the '50s, and they found that they could much more effectively focus on the types of behaviors that they wanted to eliminate through the use of pharmaceutical drugs. So it was just it was a short lived experiment. But what we did is we learned what happens what when you lose your frontal lobes? And it was very, you know, out of the mistakes that we made, we learn quite a bit about brain and behavior.
 
 [01:22:42] Art Bell:  
 So, the paranormal experiences we have, the ability to control the weather we have, or a cloud formation, or even control the weather to a greater degree, something we're going to talk about this morning, which I'm very, very interested in. As you know, all of this and more is possible because of this frontal lobe area. And you have told us that there is a way to virtually concentrate and turn on a switch or two switches, which will click forward this amygdala you call it?
@@ -1657,7 +1657,7 @@ Well, the thing is, in order to have that experience, then you have to be comput
 Is it really? I just happened to pick the most dramatic example, huh? Yeah, I think so. Hours of orgasm.
 
 [01:32:02] Neil Slade:  
-Yeah, and you know, and T.D. Lingo actually had written about this in the early seventies, and he stumbled upon this. Now we know that there has been a lot of more ancient literature, like the Kama Sutra, which is a very old text.
+Yeah, and you know, and T.D. Lingo actually had written about this in the early '70s, and he stumbled upon this. Now we know that there has been a lot of more ancient literature, like the Kama Sutra, which is a very old text.
 
 [01:32:23] Art Bell:  
 Well, that's true.

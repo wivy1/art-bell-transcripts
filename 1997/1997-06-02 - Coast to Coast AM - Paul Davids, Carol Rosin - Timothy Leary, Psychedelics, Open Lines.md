@@ -1139,7 +1139,7 @@ I've not met him, but I certainly know of his work, his writings, True Hallucina
 Yes. I asked Terence about a rumor that there are perhaps tens of thousands of hits of acid that Tim, the rumor is, hid away someplace, dropping certain clues about the whereabouts. Do you are you familiar with this story?
 
 [01:48:48] Paul Davids:  
-You know the story as I know it is that back in those days of the early sixties, the intelligence establishment had a tremendous interest in LSD.
+You know the story as I know it is that back in those days of the early '60s, the intelligence establishment had a tremendous interest in LSD.
 
 [01:48:56] Art Bell:  
 Oh yes.

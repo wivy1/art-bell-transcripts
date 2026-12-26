@@ -357,7 +357,7 @@ Oh, I certainly agree that they're 50 years beyond any of the technology that we
 So wouldn't it make sense that they would?
 
 [00:22:14] Caller 7 (Michelle):  
-Wouldn't it make sense instead of spending these vast amount of resources years in advance to do this big military exercise when you know that this earth this asteroid or whatever is coming wouldn't make sense to channel all your funds to just getting off or getting you know even if it's just like a small group you know one of those what was that you're looking at documentary in the seventies when the BBC the the fake one
+Wouldn't it make sense instead of spending these vast amount of resources years in advance to do this big military exercise when you know that this earth this asteroid or whatever is coming wouldn't make sense to channel all your funds to just getting off or getting you know even if it's just like a small group you know one of those what was that you're looking at documentary in the '70s when the BBC the the fake one
 
 [00:22:40] Art Bell:  
 Okay one at a time Ronald what was that

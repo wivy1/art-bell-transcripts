@@ -1193,7 +1193,7 @@ No, I didn't yell at them at that point. Took me a few years to get up the nerve
 So, in other words, you actually began to conduct tours.
 
 [01:39:11] Ellen Crystall:  
-Well, I conducted tours in the late 80s. Early on, I actually wanted colleagues and people just to be friendly with whoever.
+Well, I conducted tours in the late '80s. Early on, I actually wanted colleagues and people just to be friendly with whoever.
 
 [01:39:21] Art Bell:  
 Now, I'm sort of curious. When you would get the group of people together, 20 or 30 people, however many.
@@ -1223,7 +1223,7 @@ So I, just told people that that were, and the thing is, once I started advertis
 Did you tell them to leave their guns home?
 
 [01:40:41] Ellen Crystall:  
-Well, you know that issue never came up until the late 80s when I realized that people worked actually on police forces and had guns in cars.
+Well, you know that issue never came up until the late '80s when I realized that people worked actually on police forces and had guns in cars.
 
 [01:40:51] Art Bell:  
 Oh yes.
@@ -1996,7 +1996,7 @@ Well, yeah. I mean, I even when I. I always say this. Even when I'm standing the
 Hasn't it occurred to you that with the kind of encounters you've had, you are a likely abductee?
 
 [02:33:14] Ellen Crystall:  
-I tend to doubt it. I don't know. Well, you know, up until the early 80s, I guess when Budd's first book, Budd Hopkins' first book, Missing Time came out, nobody, you know, you don't keep track of time except in the most general sense. And as soon as he started in with this missing time stuff, boy, we checked the minute-by-minute accounts, you know. But we, I had already been doing it.
+I tend to doubt it. I don't know. Well, you know, up until the early '80s, I guess when Budd's first book, Budd Hopkins' first book, Missing Time came out, nobody, you know, you don't keep track of time except in the most general sense. And as soon as he started in with this missing time stuff, boy, we checked the minute-by-minute accounts, you know. But we, I had already been doing it.
 
 [02:33:44] Art Bell:  
 And all your minutes were accounted for.

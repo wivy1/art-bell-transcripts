@@ -3772,7 +3772,7 @@ Reason I ask is he mentioned Tesla. Tesla died in 1943, and he was in a decline 
 Well, that's the year that first occurred to me was 43.
 
 [03:17:54] Caller 55 (Lou):  
-Right. So, and he probably didn't do anything since the 30s or so. So I was wondering how Tesla could have.
+Right. So, and he probably didn't do anything since the '30s or so. So I was wondering how Tesla could have.
 
 [03:18:01] Art Bell:  
 I don't know. I may have been wrong about the year. It's may have been earlier 40s. I don't know.
@@ -3781,7 +3781,7 @@ I don't know. I may have been wrong about the year. It's may have been earlier 4
 Okay, well I'll look into it on myself and have a good morning.
 
 [03:18:08] Art Bell:  
-All right, take care. I should remember, but so many things occurred in the 40s. Allegedly, first time caller line, you're on the air. No wild card line, you're on the air. Hi.
+All right, take care. I should remember, but so many things occurred in the '40s. Allegedly, first time caller line, you're on the air. No wild card line, you're on the air. Hi.
 
 [03:18:20] Caller 56 (Scott):  
 Hello.

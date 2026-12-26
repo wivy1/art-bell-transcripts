@@ -404,7 +404,7 @@ Correct.
 What do you think you saw?
 
 [00:31:18] Caller 3:  
-You know, now, like I said, this was the late seventies. And even today, none of us could think of any type of technology man had available to them that would allow that to occur. I mean, yes, we did have spacecraft. These shuttles were just beginning to fly, if they were at that time. And that was-
+You know, now, like I said, this was the late '70s. And even today, none of us could think of any type of technology man had available to them that would allow that to occur. I mean, yes, we did have spacecraft. These shuttles were just beginning to fly, if they were at that time. And that was-
 
 [00:31:44] Art Bell:  
 Was it your impression that what you saw was occurring outside the atmosphere?

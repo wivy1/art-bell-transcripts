@@ -149,7 +149,7 @@ You use your smarts and you stay safe till then, because you know things can hap
 Then your life support systems have got to be really good ones, and I'm sure very redundant. What kind of buildings are you in?
 
 [00:11:33] Mike:  
-We're actually in buildings that remind me of a military base, or you know, I was born and raised in Pennsylvania, and it looks to me often like a kind of a Pennsylvania mining town. Just very very plain buildings, very functional. It was largely built in the 50s by the U.S. Navy. It was originally a U.S. Naval station, so it's that government look. It's got some Quonset huts, some dormitory-looking buildings.
+We're actually in buildings that remind me of a military base, or you know, I was born and raised in Pennsylvania, and it looks to me often like a kind of a Pennsylvania mining town. Just very very plain buildings, very functional. It was largely built in the '50s by the U.S. Navy. It was originally a U.S. Naval station, so it's that government look. It's got some Quonset huts, some dormitory-looking buildings.
 
 [00:12:04] Art Bell:  
 Do they retain the heat pretty well?
@@ -1646,7 +1646,7 @@ I'm in Wisconsin.
 Okay.
 
 [02:13:22] Caller 2:  
-Okay, and a lot of the things that you're talking about, I have read in books written in the 1970s. Okay, there was a lady named Jane Roberts who actually had classes in New York in the 1970s, where the class actually had astral projections all at the same time. It was fascinating to read about, and this lady died in the 80s, by the way. And they never encountered any oh evil bad things about this at all.
+Okay, and a lot of the things that you're talking about, I have read in books written in the 1970s. Okay, there was a lady named Jane Roberts who actually had classes in New York in the 1970s, where the class actually had astral projections all at the same time. It was fascinating to read about, and this lady died in the '80s, by the way. And they never encountered any oh evil bad things about this at all.
 
 [02:14:00] Art Bell:  
 I know. Listen, everybody I interview about astral projection says it's safer than flying.

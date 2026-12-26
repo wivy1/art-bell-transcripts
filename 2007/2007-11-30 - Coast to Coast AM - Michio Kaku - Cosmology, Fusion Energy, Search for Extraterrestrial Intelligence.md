@@ -656,7 +656,7 @@ Oh, sure.
 Do you think that if one of those airplanes had indeed been targeted on Indian Point, that it would have breached the containment?
 
 [01:05:40] Michio Kaku:  
-Ah, that's a sixty four thousand dollar question. If you take a look at the original design specifications for design basis accident at a nuclear power plant, they said that only a small seven o seven jet plane it would have to withstand an attack from a seven o seven without jet fuel, okay, and this of course was back in the seventies when these estimates were done. Now nobody flies seven hundred and seven s, and everybody knows that they're fully laden with fuel, especially on takeoff, and that's an enormous amount of fuselage and engine parts and metal, with a tremendous amount of fuel plowing into a building. And I really doubt that the Indian Point nuclear power plant containment would have handled anything close to a seven forty seven, let's say jumbo jet, fully laden. It would have breached the containment, and would have caused an evacuation of the plant. Well,
+Ah, that's a sixty four thousand dollar question. If you take a look at the original design specifications for design basis accident at a nuclear power plant, they said that only a small seven o seven jet plane it would have to withstand an attack from a seven o seven without jet fuel, okay, and this of course was back in the '70s when these estimates were done. Now nobody flies seven hundred and seven s, and everybody knows that they're fully laden with fuel, especially on takeoff, and that's an enormous amount of fuselage and engine parts and metal, with a tremendous amount of fuel plowing into a building. And I really doubt that the Indian Point nuclear power plant containment would have handled anything close to a seven forty seven, let's say jumbo jet, fully laden. It would have breached the containment, and would have caused an evacuation of the plant. Well,
 
 [01:06:40] Art Bell:  
 Okay, then why, professor, do you think they did not do it.
@@ -1397,7 +1397,7 @@ Well, okay. See, the tokamak design, which is the design that came out of Russia
 I think I've heard of a polygon of solenoids too that did that around in a race track.
 
 [02:19:39] Michio Kaku:  
-Yeah, well, believe me, a lot of designs were tried. Even the threads of a baseball, believe it or not, in the 60s, people actually tried to make a plasma machine out of the threads, the threads of a baseball.
+Yeah, well, believe me, a lot of designs were tried. Even the threads of a baseball, believe it or not, in the '60s, people actually tried to make a plasma machine out of the threads, the threads of a baseball.
 
 [02:19:52] Caller 8 (Charles):  
 Okay. Yeah, that that makes some sense.
@@ -1460,7 +1460,7 @@ There's going to be a lot of pain, right? But again, every year solar hydrogen b
 Sure,
 
 [02:24:14] Michio Kaku:  
-Nuclear energy would not be economical unless the taxpayer had had funded research in nuclear energy back in the fifties.
+Nuclear energy would not be economical unless the taxpayer had had funded research in nuclear energy back in the '50s.
 
 [02:24:22] Art Bell:  
 Here's another taxpayer, Harry in Texas. You're on with Dr. Kaku.

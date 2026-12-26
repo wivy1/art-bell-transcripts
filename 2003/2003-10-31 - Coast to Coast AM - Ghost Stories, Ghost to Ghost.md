@@ -769,7 +769,7 @@ And he calls me over and he says, "Look at this."
 Yes.
 
 [00:46:46] Caller 6 (Cindy):  
-And it was just an old magazine that you know I keep in the classroom, probably from the seventies, eighties kind of thing that the kids can cut up. And here was that same promotional car that my sister had driven by on the way to the funeral.
+And it was just an old magazine that you know I keep in the classroom, probably from the '70s, eighties kind of thing that the kids can cut up. And here was that same promotional car that my sister had driven by on the way to the funeral.
 
 [00:46:58] Art Bell:  
 That's a little much.

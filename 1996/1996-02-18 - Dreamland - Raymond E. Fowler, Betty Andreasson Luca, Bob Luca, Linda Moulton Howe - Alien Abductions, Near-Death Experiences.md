@@ -692,7 +692,7 @@ Yes, I talked with Dr. Carlos Soto on Friday at great length. He has had several
 Right,
 
 [01:25:26] Linda Moulton Howe:  
-And it was on the breast of the guinea hen, and this was interesting. When he opened up the bird in necropsy, he said, in the chest, separate from the three triangular punches, there were four holes that did not seem to correspond with any surface trauma where the bird feathers or skin were. He couldn't find bruises or punctures, and he still doesn't know how these four holes were made. He also clarified that on the bird that he has examined, the puncture holes have gone right through the feathers, the skin, the muscle tissue, and in some cases even down deeper into bone. This was exactly the description. It is Canary Islands off the coast of Africa back in the 70s.
+And it was on the breast of the guinea hen, and this was interesting. When he opened up the bird in necropsy, he said, in the chest, separate from the three triangular punches, there were four holes that did not seem to correspond with any surface trauma where the bird feathers or skin were. He couldn't find bruises or punctures, and he still doesn't know how these four holes were made. He also clarified that on the bird that he has examined, the puncture holes have gone right through the feathers, the skin, the muscle tissue, and in some cases even down deeper into bone. This was exactly the description. It is Canary Islands off the coast of Africa back in the '70s.
 
 [01:26:16] Art Bell:  
 Any chemical analysis or anything odd found there?
@@ -855,7 +855,7 @@ Now the man who worked with the sheriff's office told me tonight, and this is a 
 Oh brother!
 
 [01:42:34] Linda Moulton Howe:  
-Yeah, are they related to the Bigfoot phenomenon? One of our listeners this year. I have never done this interview yet, and he was an elderly gentleman who sent me a drawing, also from the 70s, and said that he had been out hunting and that he saw a sort of hairy, big primate-looking creature carrying a deer in its arms and watched it put the deer over a branch on a tree.
+Yeah, are they related to the Bigfoot phenomenon? One of our listeners this year. I have never done this interview yet, and he was an elderly gentleman who sent me a drawing, also from the '70s, and said that he had been out hunting and that he saw a sort of hairy, big primate-looking creature carrying a deer in its arms and watched it put the deer over a branch on a tree.
 
 [01:43:07] Art Bell:  
 Oh my goodness.

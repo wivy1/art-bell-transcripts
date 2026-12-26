@@ -2800,7 +2800,7 @@ Yes, art. I wanted to tell about something that I had seen from Inglewood, Calif
 Yes, ma'am.
 
 [02:29:05] Caller 14:  
-The only reason I'm saying this, you never know, somebody might be listening who saw this, but it's pretty heavily traveled, and I was going. There's a place right, just as you start going eastbound, where it goes down and then comes back up, almost like a roller coaster. Well, there was a youngish black couple that were standing, leaning against the fender of a car, maybe like a late 60s or early 70s car.
+The only reason I'm saying this, you never know, somebody might be listening who saw this, but it's pretty heavily traveled, and I was going. There's a place right, just as you start going eastbound, where it goes down and then comes back up, almost like a roller coaster. Well, there was a youngish black couple that were standing, leaning against the fender of a car, maybe like a late '60s or early '70s car.
 
 [02:29:31] Art Bell:  
 Right.

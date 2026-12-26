@@ -740,7 +740,7 @@ Well, let me. I've been sitting here patiently for the last five hours listening
 Fire.
 
 [02:14:02] Peter Gersten:  
-Now I have great respect for Stephen Bassett, and I admire his enthusiasm, his aggressiveness, and it's a breath of fresh air, and I welcome it. But unfortunately, I haven't heard anything new over the last how many hours? Three, four hours. I've been involved with the UFO controversy to the 70s. I brought two lawsuits, and I've heard this since the 70s. You cannot work within the government that has created the secrecy. You cannot ask Congress to release information that that is beyond their understanding, beyond their need to know. We've heard that there are two governments: a secret government and the elected government. So why petition the elected government? It's the secret government we have to look to. I think we're losing track of the big picture. What I've heard, let me just ask Stephen. Steve, I've listened to Dr. Greer and I admire his work, but what I heard this evening was that Dr. Greer is is in contact with ETs or interdimensional beings or some other form of intelligence. I've heard that he has over 150 people, military officials, waiting to come forward with information. I've been hearing this for the last year. I hear that he briefed for the first time tonight the director of the CIA.
+Now I have great respect for Stephen Bassett, and I admire his enthusiasm, his aggressiveness, and it's a breath of fresh air, and I welcome it. But unfortunately, I haven't heard anything new over the last how many hours? Three, four hours. I've been involved with the UFO controversy to the '70s. I brought two lawsuits, and I've heard this since the '70s. You cannot work within the government that has created the secrecy. You cannot ask Congress to release information that that is beyond their understanding, beyond their need to know. We've heard that there are two governments: a secret government and the elected government. So why petition the elected government? It's the secret government we have to look to. I think we're losing track of the big picture. What I've heard, let me just ask Stephen. Steve, I've listened to Dr. Greer and I admire his work, but what I heard this evening was that Dr. Greer is is in contact with ETs or interdimensional beings or some other form of intelligence. I've heard that he has over 150 people, military officials, waiting to come forward with information. I've been hearing this for the last year. I hear that he briefed for the first time tonight the director of the CIA.
 
 [02:15:39] Art Bell:  
 Well, that's new.
@@ -752,7 +752,7 @@ Okay, that is new. But that the story odd is not that he had this meeting. The s
 Peter, it is interesting that you, who has been so pursuing our elected government with the FOIA lawsuits, would take the position that it's useless to do so.
 
 [02:16:28] Peter Gersten:  
-In the 70s and 80s, that was the thing to do. We've gone past that. I can prove in a court of law beyond a reasonable doubt that we are in contact with another form of intelligence. People are in contact with another form of intelligence now.
+In the '70s and '80s, that was the thing to do. We've gone past that. I can prove in a court of law beyond a reasonable doubt that we are in contact with another form of intelligence. People are in contact with another form of intelligence now.
 
 [02:16:41] Art Bell:  
 You can prove that.

@@ -479,7 +479,7 @@ I've been in them, I know. And you're telling me that somebody was knocking on y
 That's what I've had to contend with for a while. I thought about it, and I just don't think it was possible. But I'm knocking back and forth on this window with this, you know, it would mimic my every knock. And I finally decided, well, I, you know, this is something really neat, and I've got to show Mom this, so I got her attention, and I said, watch, and I knocked on the window a couple times, and it at this point did not mimic what I did. It knocked back three sets of three, exactly the way Whitley had described it, knocking on his house.
 
 [01:00:09] Whitley Strieber:  
-Right. In '85. And this was this must have been back in the seventies.
+Right. In '85. And this was this must have been back in the '70s.
 
 [01:00:14] Darren Young:  
 Yeah.

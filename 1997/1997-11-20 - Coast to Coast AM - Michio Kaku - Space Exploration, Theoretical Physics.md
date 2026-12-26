@@ -464,7 +464,7 @@ And once again, let me invoke the Nikolai Kardashev system of classifications of
 Please do. Yes.
 
 [00:50:15] Michio Kaku:  
-We have again for the listeners who didn't hear it before. Nikolai Kardashev was a Russian astrophysicist who, back in the 60s, gave the first classification of advanced civilizations that may be thousands of years ahead of ours from the point of view of physics. Now, in physics, we know that there are three basic energy sources in the galaxy: there are planets, there are stars, and there are galaxies. That's all there is out there. So, a Type One civilization is a truly planetary civilization. They can, for example, control the weather. They can mine the oceans. They can control earthquakes. They can get energy from the inside of their planet. Truly planetary in scope and power.
+We have again for the listeners who didn't hear it before. Nikolai Kardashev was a Russian astrophysicist who, back in the '60s, gave the first classification of advanced civilizations that may be thousands of years ahead of ours from the point of view of physics. Now, in physics, we know that there are three basic energy sources in the galaxy: there are planets, there are stars, and there are galaxies. That's all there is out there. So, a Type One civilization is a truly planetary civilization. They can, for example, control the weather. They can mine the oceans. They can control earthquakes. They can get energy from the inside of their planet. Truly planetary in scope and power.
 
 [00:50:58] Art Bell:  
 Okay, that's a number one.
@@ -1763,7 +1763,7 @@ Well, the laws of physics on this question may be incomplete. The laws of physic
 Yes.
 
 [03:14:13] Michio Kaku:  
-Tells us that we need enormous quantities of energy on the scale of a star, really, to do this. However, it's conceivable that perhaps intelligent life in outer space that have already attained this capability can manipulate it like at will, and perhaps maybe even allow humans to go through such devices. Okay, in which case, by thinking about it, you may be able to access this kind of power. But it would have to come from the outside. It would have to be, I think, aided by an intelligence outside the Earth to make that possible. In that movie, Peggy Sue Got Married, Peggy Sue, I guess, falls asleep and she imagines she's back in the 50s again.
+Tells us that we need enormous quantities of energy on the scale of a star, really, to do this. However, it's conceivable that perhaps intelligent life in outer space that have already attained this capability can manipulate it like at will, and perhaps maybe even allow humans to go through such devices. Okay, in which case, by thinking about it, you may be able to access this kind of power. But it would have to come from the outside. It would have to be, I think, aided by an intelligence outside the Earth to make that possible. In that movie, Peggy Sue Got Married, Peggy Sue, I guess, falls asleep and she imagines she's back in the '50s again.
 
 [03:14:59] Art Bell:  
 Oh yes, I recall that. Well, that's another movie.

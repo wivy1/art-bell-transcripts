@@ -792,7 +792,7 @@ I'm just fine, thank you. about the racism, and you feel it's a different type t
 Oh, I do.
 
 [01:01:30] Caller 13:  
-Well, in the twenties, there seemed to be a parallel with now times. Now, a bunch of Republican presidents, people, certain group people, Republicans got richer and richer and richer, just like now we're Republicans getting richer and richer and richer.
+Well, in the '20s, there seemed to be a parallel with now times. Now, a bunch of Republican presidents, people, certain group people, Republicans got richer and richer and richer, just like now we're Republicans getting richer and richer and richer.
 
 [01:01:44] Art Bell:  
 The rich have always become richer.

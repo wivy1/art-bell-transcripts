@@ -1065,7 +1065,7 @@ I think I might have a picture of one.
 Oh, I want it! I want it!
 
 [00:49:44] Caller 14 (Dorothy):  
-Well, let me finish. It was dug up in Mexico back in the forties.
+Well, let me finish. It was dug up in Mexico back in the '40s.
 
 [00:49:50] Art Bell:  
 Wow.

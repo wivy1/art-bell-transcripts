@@ -933,7 +933,7 @@ Yes, he will be standing on the plateau with a cell phone, talking to us in Wash
 Well, that ought to get people's attention.
 
 [01:10:51] Richard C. Hoagland:  
-Now, the reason that we're doing it this way, and Graham loved it. He says, ' Boy,' he says, in this esteemed British accent, he says, ' Dick, this is going to be a very good show.' The reason we're doing it this way is because I want to make a point to both the press and everyone else who may have forgotten that the world we now inhabit in the 1990s is not the world of the paranoid people of the 1950s and 60s. It is now possible to have a reporter standing a quarter of the way around the world on a plateau on a sand dune, holding a gadget that looks like a Star Trek communicator, and talking live to a worldwide audience.
+Now, the reason that we're doing it this way, and Graham loved it. He says, ' Boy,' he says, in this esteemed British accent, he says, ' Dick, this is going to be a very good show.' The reason we're doing it this way is because I want to make a point to both the press and everyone else who may have forgotten that the world we now inhabit in the 1990s is not the world of the paranoid people of the 1950s and '60s. It is now possible to have a reporter standing a quarter of the way around the world on a plateau on a sand dune, holding a gadget that looks like a Star Trek communicator, and talking live to a worldwide audience.
 
 [01:11:28] Art Bell:  
 That's true.

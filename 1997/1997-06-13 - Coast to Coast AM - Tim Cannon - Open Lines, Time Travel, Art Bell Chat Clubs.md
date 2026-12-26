@@ -225,7 +225,7 @@ Okay, when I went, okay, I stepped through the door. I was in a. I was in an ope
 Yes.
 
 [00:24:56] Caller 2 (Joyce):  
-But where I was at never existed in our hospital on that floor and on that wing. But the first thing I noticed was that across from me there was operating room and there were doctors operating on someone and the doors were open. I could see in and it looked to me to be like I was in late thirties or early forties. I looked down the hall, and there was a man and a woman and two sons. As I was, I looked to my right down the hall, and the man would walk over and look through a window. So I thought, down at that end, there must be something going on where he could look through the window, and the boys were dressed pretty much the way my brothers dressed in the early forties, in those little suits and sport suits.
+But where I was at never existed in our hospital on that floor and on that wing. But the first thing I noticed was that across from me there was operating room and there were doctors operating on someone and the doors were open. I could see in and it looked to me to be like I was in late thirties or early forties. I looked down the hall, and there was a man and a woman and two sons. As I was, I looked to my right down the hall, and the man would walk over and look through a window. So I thought, down at that end, there must be something going on where he could look through the window, and the boys were dressed pretty much the way my brothers dressed in the early '40s, in those little suits and sport suits.
 
 [00:25:59] Art Bell:  
 Oh yeah,

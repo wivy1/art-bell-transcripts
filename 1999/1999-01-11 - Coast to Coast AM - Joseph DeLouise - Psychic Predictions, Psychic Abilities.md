@@ -1783,7 +1783,7 @@ Yeah, yeah. They're fickle.
 Now it seems to me if what you just said is true, then you could go take the somewhat less than amazing Randi's million dollars away from him. You know he.
 
 [01:58:22] Joseph DeLouise:  
-Well, Randi's a genius. Do you know who is following? Houdini. Houdini did the same thing in the thirties. He challenged everybody.
+Well, Randi's a genius. Do you know who is following? Houdini. Houdini did the same thing in the '30s. He challenged everybody.
 
 [01:58:31] Art Bell:  
 Yeah.
@@ -2506,7 +2506,7 @@ Well, it has to do with Ouija boards, and I think that and tape recorders. I thi
 All right.
 
 [02:30:47] Caller 15 (Bill):  
-I was very active in the metaphysical community in New York City for 25 years, and something became faddish in the 70s. Dealing with tape recorders, I don't want to say what it's because I don't want your listeners to try. It's dangerous, but it's in the same line of Ouija boards, where under certain circumstances voices would appear, and the more people did it, the more demonic.
+I was very active in the metaphysical community in New York City for 25 years, and something became faddish in the '70s. Dealing with tape recorders, I don't want to say what it's because I don't want your listeners to try. It's dangerous, but it's in the same line of Ouija boards, where under certain circumstances voices would appear, and the more people did it, the more demonic.
 
 [02:31:08] Art Bell:  
 Oh, I know what you're talking about. You're talking about people who record the voices of the dead.

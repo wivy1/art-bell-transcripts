@@ -1190,7 +1190,7 @@ There's one other interesting aspect to all of this, and that is the possible us
 No, it makes all the sense in the world. Once you know where the target is, then with a gimbaled camera, it goes right to it and tracks for as long as you're able to track the trajectory of that object. No, it makes all the sense in the world.
 
 [02:25:51] Peter Davenport:  
-Yep, that's what they did with missiles back in the fifties and sixties. We've all seen those cameras that tilt back very rapidly when the missile is launched from its launch pad.
+Yep, that's what they did with missiles back in the '50s and '60s. We've all seen those cameras that tilt back very rapidly when the missile is launched from its launch pad.
 
 [02:26:01] Art Bell:  
 Now where's— you know, I mean, this is going to take some money as well as organization. And where is that coming from?

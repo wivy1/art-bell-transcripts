@@ -382,7 +382,7 @@ For the first time in history, we really have a chance for world peace. These tw
 It was certainly a step for mankind, no question. The wall came down. Yeah, the number of nuclear weapons is being reduced. It looked pretty good.
 
 [00:32:30] Phillip H. Krapf:  
-Right, and and they really felt that we were if we weren't going to be transformed, we weren't going to go through a transformation. But we certainly probably would be marching to the beat of a different drummer going into the new millennium. And then suddenly, you know, all of a sudden, all these old ethnic and religious hatreds started spilling up again, and and you know, and and they just became. I mean, wars breaking out all over, and killings, and all kinds of stuff going on. The nineties was really very, very violent, and you know, if anything, it looks like we were marching towards the, you know, Armageddon rather than, you know, marching towards peace. You know, rehabilitation.
+Right, and and they really felt that we were if we weren't going to be transformed, we weren't going to go through a transformation. But we certainly probably would be marching to the beat of a different drummer going into the new millennium. And then suddenly, you know, all of a sudden, all these old ethnic and religious hatreds started spilling up again, and and you know, and and they just became. I mean, wars breaking out all over, and killings, and all kinds of stuff going on. The '90s was really very, very violent, and you know, if anything, it looks like we were marching towards the, you know, Armageddon rather than, you know, marching towards peace. You know, rehabilitation.
 
 [00:33:20] Art Bell:  
 It looks that way.

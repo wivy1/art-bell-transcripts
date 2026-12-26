@@ -156,7 +156,7 @@ Art, the clarity of that transmission was really marvelous.
 Well, under the conditions we have these raging thunderstorms going on out west here right now, crackling up the radio. But otherwise, yes, I mean for 40 watts, same as little 40-watt light bulb. That's really something
 
 [00:28:15] Caller 2:  
-Amazing. Now, to the point of my call in the early nineties, how I discovered this fellow, a chemist and a metallurgist whose name you probably don't want me to disclose. However, he got onto some research that led him to develop an electrolysis unit, and he even came to Michigan. I spoke with him prior to going to see.
+Amazing. Now, to the point of my call in the early '90s, how I discovered this fellow, a chemist and a metallurgist whose name you probably don't want me to disclose. However, he got onto some research that led him to develop an electrolysis unit, and he even came to Michigan. I spoke with him prior to going to see.
 
 [00:28:41] Art Bell:  
 Define electrolysis unit to do what?
@@ -573,7 +573,7 @@ No, he was asking questions. In fact, on his deathbed. On his deathbed, he was s
 Do you think that, given enough years, in addition to the life he had, that he might have found that for us?
 
 [00:52:03] Brian Greene:  
-You know, it's hard to say. There was much about the universe that we simply didn't know by, say, the 1950s. We didn't understand the forces that hold the nucleus of an atom together. We didn't understand a tremendous amount about the force that allows radioactive processes to take place, and all of these things that we have really gained insight into since his passing have aided the search for this unified theory. And I think we are hot on the trail today. But I think you know to hope that Einstein would have been able to do that in the fifties, or even if he lived until the sixties, I think even that would have been too much for him.
+You know, it's hard to say. There was much about the universe that we simply didn't know by, say, the 1950s. We didn't understand the forces that hold the nucleus of an atom together. We didn't understand a tremendous amount about the force that allows radioactive processes to take place, and all of these things that we have really gained insight into since his passing have aided the search for this unified theory. And I think we are hot on the trail today. But I think you know to hope that Einstein would have been able to do that in the '50s, or even if he lived until the '60s, I think even that would have been too much for him.
 
 [00:52:41] Art Bell:  
 All right, maybe you can get this to us in a way that a layman would understand. But here's the question: if somebody tomorrow were to discover this equation, perhaps no bigger than your thumb, that would unify everything-the theory of everything. I think it's called.
@@ -1356,7 +1356,7 @@ Yeah, exactly right. Because that's how we determine how things are made of. It 
 Right?
 
 [02:02:17] Brian Greene:  
-That was partially completed, but then shut down in the early nineties.
+That was partially completed, but then shut down in the early '90s.
 
 [02:02:22] Art Bell:  
 How big a mistake was that not to build that?

@@ -1986,7 +1986,7 @@ That's right. But we have added tremendously to the amount of radiation in the a
 What's this?
 
 [02:07:44] Harvey Wasserman:  
-We have added tremendously to the amount of radiation in the atmosphere, starting with Hiroshima and Nagasaki, going through the nuclear tests of the 50s and early 60s, and now with commercial atomic power and the accidents there.
+We have added tremendously to the amount of radiation in the atmosphere, starting with Hiroshima and Nagasaki, going through the nuclear tests of the '50s and early '60s, and now with commercial atomic power and the accidents there.
 
 [02:07:56] Caller 1 (Brian):  
 All right, you tell me then. You tell me, of the 300 millirem that we get on average anywhere on the planet. What what portion of that 300 millirems comes from old weapons testing material?
@@ -2091,7 +2091,7 @@ The end of the world for some people. Let me tell
 You. For some people, it certainly would. Yes,
 
 [02:12:03] Harvey Wasserman:  
-And let me say one thing. We went through this debate in 1950s and 60s when when the U.S. and USSR were testing weapons in the atmosphere. There was a tremendous movement that came up in the scientific community, actually among the people who designed the atomic bombs, in particular, Linus Pauling in the United States and Andre Sakharov in the Soviet Union, and they led a scientific movement that turned into a popular movement that demanded that nuclear weapons testing be put underground.
+And let me say one thing. We went through this debate in 1950s and '60s when when the U.S. and USSR were testing weapons in the atmosphere. There was a tremendous movement that came up in the scientific community, actually among the people who designed the atomic bombs, in particular, Linus Pauling in the United States and Andre Sakharov in the Soviet Union, and they led a scientific movement that turned into a popular movement that demanded that nuclear weapons testing be put underground.
 
 [02:12:34] Art Bell:  
 That's right.

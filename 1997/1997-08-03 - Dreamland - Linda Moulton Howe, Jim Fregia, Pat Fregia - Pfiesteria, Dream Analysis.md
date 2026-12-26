@@ -395,7 +395,7 @@ I don't think there's any question about it. I think a lot of people dream the s
 We've had experiences of this. In fact, we tend to title this a cosmic, where you come into it this cosmic awareness and at universal time. Carl Jung calls it the universal unconscious, but you can have this cosmic awareness simultaneously.
 
 [00:48:17] Jim Fregia:  
-I don't know if you remember or not, but here a while back, oh, I think it was back in the 30s. It was there was a mountain of slag in Wales fell out on a school and destroyed, killed a bunch of children.
+I don't know if you remember or not, but here a while back, oh, I think it was back in the '30s. It was there was a mountain of slag in Wales fell out on a school and destroyed, killed a bunch of children.
 
 [00:48:29] Art Bell:  
 Yes.
@@ -1097,7 +1097,7 @@ Yeah, I had a teacher.
 Yeah,
 
 [02:14:16] Caller 5:  
-I had a teacher in when I lived in New York named Hilda Charlton, who was with Sai Baba during the 60s for many years, and she her main teaching was about preparing for the changes.
+I had a teacher in when I lived in New York named Hilda Charlton, who was with Sai Baba during the '60s for many years, and she her main teaching was about preparing for the changes.
 
 [02:14:30] Pat Fregia:  
 Right.
@@ -1331,7 +1331,7 @@ Welcome to the show, and I appreciate you know.
 Yeah, welcome to the show.
 
 [02:33:38] Caller 9:  
-Yeah, got a question about a dream I've had more than once, probably over a period of two or three years. I'm 27, be 27, and the dream takes place in the 30s. I don't see myself in the dream, but it starts out with a white house in the winter time. I can feel the cold as I'm walking up to the White House, and I remember an old car on the street corner. And as I walked in the front door, I know I went to the left-hand side, and there was the living room. And in the living room was about, I don't know, I'd say five or six people whom I don't know, who may have, you know, I just don't know who they are, but they waved to me like they knew me, like I was a family member coming home. There was no TV, but there was a radio in the room, so I figured this was probably the 30s, early 40s. And when I said when I waved to them and went up the top of the stairs, I could, you know, hear the creaking of the boards as I was walking up to the top of the steps, and when I got to the door and would go to open it up, I would wake up, and that's you know this is my dream of maybe a previous life or you know what could it be?
+Yeah, got a question about a dream I've had more than once, probably over a period of two or three years. I'm 27, be 27, and the dream takes place in the '30s. I don't see myself in the dream, but it starts out with a white house in the winter time. I can feel the cold as I'm walking up to the White House, and I remember an old car on the street corner. And as I walked in the front door, I know I went to the left-hand side, and there was the living room. And in the living room was about, I don't know, I'd say five or six people whom I don't know, who may have, you know, I just don't know who they are, but they waved to me like they knew me, like I was a family member coming home. There was no TV, but there was a radio in the room, so I figured this was probably the '30s, early '40s. And when I said when I waved to them and went up the top of the stairs, I could, you know, hear the creaking of the boards as I was walking up to the top of the steps, and when I got to the door and would go to open it up, I would wake up, and that's you know this is my dream of maybe a previous life or you know what could it be?
 
 [02:34:40] Pat Fregia:  
 More than likely, this is what it is, especially if you see yourself in period clothes, clothes that are not necessarily from that you would be.

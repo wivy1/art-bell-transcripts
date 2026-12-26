@@ -154,7 +154,7 @@ That's correct. I think you serve a useful purpose, and I think that there are g
 Doctor, if these are relatively benign beings, then why are we shooting at their craft?
 
 [00:33:52] Steven M. Greer:  
-You know, I asked back in back in the early nineties. I asked a Navy intelligence guy who had personally witnessed one of these events, and I asked him why are we doing that. He says, " Well, you know how dogs go around and pee on the corners of your property and mark their territory." He says, " It's just that simple. It's that stupid and that arrogant and that simple." And I said, " Are you got to be kidding?" He says, " No. I mean, you know, a lot of this. I mean, people get too grand in their in their thinking. Imagine this: we have, for example, witnesses who were on your show when you're back without the gentleman George Noory
+You know, I asked back in back in the early '90s. I asked a Navy intelligence guy who had personally witnessed one of these events, and I asked him why are we doing that. He says, " Well, you know how dogs go around and pee on the corners of your property and mark their territory." He says, " It's just that simple. It's that stupid and that arrogant and that simple." And I said, " Are you got to be kidding?" He says, " No. I mean, you know, a lot of this. I mean, people get too grand in their in their thinking. Imagine this: we have, for example, witnesses who were on your show when you're back without the gentleman George Noory
 
 [00:34:26] Steven M. Greer:  
 Noory hosted us, who who corroborated the these objects hovering over ICBMs and taking sixteen to twenty of them offline on a single evening. Oh

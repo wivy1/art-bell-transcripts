@@ -989,7 +989,7 @@ Since grade school, Art, I had a terrible physical illness, classical migraine h
 Oh my!
 
 [01:40:16] Larry Dossey:  
-I tried to drop out of medical school because this was an ethical issue for me, and my advisor wouldn't let me. This persisted and got worse even when I went into medical practice. And in the early seventies, biofeedback was discovered accidentally at the Menninger Foundation in Topeka, to be helpful for people who suffered from migraine. I chased all over the country doing, learning how to do biofeedback as a patient, and for the very first time in my life, I found tremendous, almost miraculous relief.
+I tried to drop out of medical school because this was an ethical issue for me, and my advisor wouldn't let me. This persisted and got worse even when I went into medical practice. And in the early '70s, biofeedback was discovered accidentally at the Menninger Foundation in Topeka, to be helpful for people who suffered from migraine. I chased all over the country doing, learning how to do biofeedback as a patient, and for the very first time in my life, I found tremendous, almost miraculous relief.
 
 This opened up a huge area of interest for me in terms of the effects of consciousness on the body. I was really an obsessive Type A individual in those days, and I didn't even know I had a mind-body connection. But it taught me how to relax. It taught me how to use imagery and visualization. It led to my participation in meditation, and my interest in the farther reaches of consciousness actually had their roots with my experience in biofeedback. So I owe biofeedback a tremendous debt.
 

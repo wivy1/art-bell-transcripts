@@ -320,11 +320,11 @@ That's AIDS.
 [00:37:39] Heber Jentzsch:  
 That's AIDS to me, and I heard that back in before I'd ever heard of AIDS, by the way. And she was trying to get the government to give her restitution for his death, and they just said it was job related. Yeah, well, that's interesting. I never saw that lady again, but it has always stuck in my mind. Where did it come from? And that one little anecdote, that one remembrance, has bothered me.
 
-On top of that, when I have seen the CIA in the fifties developing special biological weapons, which would kill ethnic minorities, as they did with black children, using a whooping cough virus in the 50s down in Palmetto, Florida.
+On top of that, when I have seen the CIA in the '50s developing special biological weapons, which would kill ethnic minorities, as they did with black children, using a whooping cough virus in the '50s down in Palmetto, Florida.
 
 We went through 10,000 documents the CIA gave us under the Freedom of Information Act, and slowly, meticulously pieced together a mosaic of horror, where the CIA had run this operation and killed. Well, 12 kids died. 11 were black. 400 came down with it. Was a it was a really major epidemic, but it was engineered by CIA agents going down there to see if they could develop biological weapons which would attack certain groups and certain minorities.
 
-Now we both know that if you allow that to happen, that a lot of destruction can occur. And also, if allowing that to happen, and the fact that it occurred that long ago in the 50s, they have continued to develop weapons of magnitude.
+Now we both know that if you allow that to happen, that a lot of destruction can occur. And also, if allowing that to happen, and the fact that it occurred that long ago in the '50s, they have continued to develop weapons of magnitude.
 
 Where are they now? And is I mean, the question does have to be asked. And I think that again, under the Freedom of Information Act, those folks want to know: Is AIDS a biologic that got loose?
 

@@ -1653,13 +1653,13 @@ And I heard the father refer a previous caller to literature by the Blue Army.
 Yeah.
 
 [02:27:36] Caller 11:  
-I was wondering if he is aware that the Blue Army was on a lecture circuit in the mid 70s, revealing the third secret of Fatima. And if he is aware of that, if that is accurate,
+I was wondering if he is aware that the Blue Army was on a lecture circuit in the mid '70s, revealing the third secret of Fatima. And if he is aware of that, if that is accurate,
 
 [02:27:50] Malachi Martin:  
 Yes, Father Gruner and his organization never revealed the actual text. The actual text.
 
 [02:27:57] Caller 11:  
-I attended a lecture in the mid seventies, and I remember. I don't remember it all. Unfortunately, I think most of it was so frightening I just actually couldn't comprehend it. The only two things I remember that he said it referred to a lot of civil unrest, and that children would be disobedient to their parents, and they would be tattooing their bodies and piercing their bodies, and let's see, children would be killing children.
+I attended a lecture in the mid '70s, and I remember. I don't remember it all. Unfortunately, I think most of it was so frightening I just actually couldn't comprehend it. The only two things I remember that he said it referred to a lot of civil unrest, and that children would be disobedient to their parents, and they would be tattooing their bodies and piercing their bodies, and let's see, children would be killing children.
 
 [02:28:32] Malachi Martin:  
 Yes,

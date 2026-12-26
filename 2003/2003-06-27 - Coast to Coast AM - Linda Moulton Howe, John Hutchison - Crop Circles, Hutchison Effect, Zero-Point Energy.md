@@ -338,7 +338,7 @@ It's antigravity.
 Whatever it is, I don't know.
 
 [00:48:31] John Hutchison:  
-Time distortion, metal gelifications. But the lucky part about all this stuff was that a good team, way back in the early 80s, Hathaway and Pezarro, there they sort of launched me into the scientific community. And one of my first main contacts was Colonel Lieutenant Colonel John B. Alexander, whom
+Time distortion, metal gelifications. But the lucky part about all this stuff was that a good team, way back in the early '80s, Hathaway and Pezarro, there they sort of launched me into the scientific community. And one of my first main contacts was Colonel Lieutenant Colonel John B. Alexander, whom
 
 [00:48:49] Art Bell:  
 I know Colonel Alexander very well, a very credible person.
@@ -2452,7 +2452,7 @@ Just maybe using. a beam of light through a colored glass or something like that
 So color in the equation somehow.
 
 [02:23:27] John Hutchison:  
-Well, a red laser. We tried to do a bit of influencing and testing to see if it bends a laser light. That's the only thing that we ever did back in the eighties.
+Well, a red laser. We tried to do a bit of influencing and testing to see if it bends a laser light. That's the only thing that we ever did back in the '80s.
 
 [02:23:36] Art Bell:  
 And you I take it you did not bend it.
@@ -2628,7 +2628,7 @@ Yes, Jeff.
 Hi. I I was wondering actually if John had anything that he might know about. Well, actually, quite a lot of companies now that are dealing in anti-gravity. There's American Antigravity, TransDimensional Technologies, Jean-Louis Naudin Labs. They're doing a lot on lifter technology. Then there's ones that were just taken out the X Prize. They were trying to get in. They're Hungary-based. I think they were funded by Joe Firmage or something, but they have a company called Gravity Control Technologies. Even British Aerospace is in on the act with Project Greenglow. But the one that most interests me is a Dr. Ning Li. She used to be working under a NASA grant in Huntsville, Alabama, and she was progressing Eugene Podkletnov's research that he was doing in Finland. And apparently, the equipment that they've made was able to do a bit of levitation. So I was just wondering if you had any comments on those.
 
 [02:33:33] John Hutchison:  
-Oh, the LiftTech. I used to do that. That's been around since dawn of time, actually, from the 20s. Got some actually neat video footage of it. It's high voltage DC applied to a very light frame, and I used to actually do that just for fun in my other labs there with the high voltage. So I don't know if it has any merits because it's kind of like what you do in a, like a Van de Graaff generator experiment kind of thing or a high voltage ion driven thing thingy. T. Townsend Brown actually did a lot of research in that area himself.
+Oh, the LiftTech. I used to do that. That's been around since dawn of time, actually, from the '20s. Got some actually neat video footage of it. It's high voltage DC applied to a very light frame, and I used to actually do that just for fun in my other labs there with the high voltage. So I don't know if it has any merits because it's kind of like what you do in a, like a Van de Graaff generator experiment kind of thing or a high voltage ion driven thing thingy. T. Townsend Brown actually did a lot of research in that area himself.
 
 [02:34:10] Art Bell:  
 So he's suggesting that there are others progressing with this elsewhere in the world. Does that concern you?
@@ -2733,7 +2733,7 @@ And so you're just talking about. You're not even going further with a new lab a
 It's more been in the '90s. More of invitations to Japan and other countries to go on lecture tours, and there was a huge, huge in Hiroshima City a huge Tesla lab set up there for me. But it just seemed to be, I call it the Roaring Nineties of doing. The
 
 [02:37:46] Art Bell:  
-Nineties were roaring for you. You did the work in the eighties. It got noticed and to some degree funded in the nineties. But now, not not so much. Is that true?
+Nineties were roaring for you. You did the work in the '80s. It got noticed and to some degree funded in the '90s. But now, not not so much. Is that true?
 
 [02:37:57] John Hutchison:  
 Well, it seems to be more media people are coming here, and more people, especially with Nick's book that just was released too. Lockheed Martin has a technology kind of thing. Things are rolling faster. I mean, in regards to interest around the world, I guess it's because it's spread all over the world.
@@ -2898,7 +2898,7 @@ That's.
 But you've got to imagine one or two things are true, John. One that he's piled a dust on the floor right now when he tried to walk through, and all he did was electrocute himself and fry himself, but good. Or he now is at another time. He's left this time frame, and he's in another time. Nobody really knows, but it's been years, and we haven't heard from him, and that was the last, and that story as it was. But he was dealing with a lot of things that sounded very much like what you're talking about, John.
 
 [02:48:04] John Hutchison:  
-Well, Art, I remember another story I think was brought up by George Noory about some time traveler that went back in time and in a cylinder, and he was crushed, and there would appear to be old photographs from the 30s or something like that.
+Well, Art, I remember another story I think was brought up by George Noory about some time traveler that went back in time and in a cylinder, and he was crushed, and there would appear to be old photographs from the '30s or something like that.
 
 [02:48:17] Art Bell:  
 A lot of weird stories. Another one floating around about a guy who made zillions of dollars in the market, and the authorities at the Securities and Exchange Commission were investigating him, and he said he was a time traveler. All kinds of weird stories. Listen, my friend, we are out of time already.

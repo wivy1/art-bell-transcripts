@@ -1074,7 +1074,7 @@ Yes, absolutely. Because if you have the ability to move to pick and place indiv
 So nanotechnology then may just be a sort of a pavement on the route to the real magic.
 
 [01:43:56] Wil McCarthy:  
-Well, I see the technologies as being complementary, and one of the things that's interesting. There have been a lot of books written about nanotechnology since the idea was first proposed in the late 80s. It has really caught on, and a lot of people have thought about it, have thought hard about what it's good for, what the perils are, and things like that. And I think that's all good. When you start talking about programmable matter, though, this is a very new idea. Quantum dots have only been around since the early 90s, and primarily they're only used. Their main uses today are in computing, and to a more limited extent in optics. The larger material science implications of quantum dots have not really been explored. I think that's the real killer app. I think that's what quantum dots ultimately are going to be used for. But this is a very new idea.
+Well, I see the technologies as being complementary, and one of the things that's interesting. There have been a lot of books written about nanotechnology since the idea was first proposed in the late '80s. It has really caught on, and a lot of people have thought about it, have thought hard about what it's good for, what the perils are, and things like that. And I think that's all good. When you start talking about programmable matter, though, this is a very new idea. Quantum dots have only been around since the early '90s, and primarily they're only used. Their main uses today are in computing, and to a more limited extent in optics. The larger material science implications of quantum dots have not really been explored. I think that's the real killer app. I think that's what quantum dots ultimately are going to be used for. But this is a very new idea.
 
 [01:44:47] Art Bell:  
 Well, again, how separated in time do you envision the two technologies being? Is one are we going to be in the middle of an nanotechnological revolution in 20 years, and then are we going to be in the middle of a manipulation of atoms? 10 years or 20 years after that, or how do you see it?
@@ -1254,7 +1254,7 @@ I'm an engineer. As an aerospace engineer, I'm very interested in new materials.
 And what was *The Collapsium* about?
 
 [02:01:05] Wil McCarthy:  
-Well, *The Collapsium* is kind of a fairy tale that's set in the future. Arthur C. Clarke, back in the 60s, stated that any sufficiently advanced technology is indistinguishable from magic. And this is something that a lot of science fiction writers have taken to heart. But I the more I thought about that, the more I thought, well, if you have enough technology kicking around that really starts to look like magic, then the world that this technology brings about ought to look a lot like a fairy tale. So, I decided I was going to write a fairy tale that was set in the future, that relied not on magic but on very advanced technology, on this sort of almost but not quite outlandish technology.
+Well, *The Collapsium* is kind of a fairy tale that's set in the future. Arthur C. Clarke, back in the '60s, stated that any sufficiently advanced technology is indistinguishable from magic. And this is something that a lot of science fiction writers have taken to heart. But I the more I thought about that, the more I thought, well, if you have enough technology kicking around that really starts to look like magic, then the world that this technology brings about ought to look a lot like a fairy tale. So, I decided I was going to write a fairy tale that was set in the future, that relied not on magic but on very advanced technology, on this sort of almost but not quite outlandish technology.
 
 [02:01:49] Art Bell:  
 So you ought to be able to tell me a lot of what that world would be like because you envisioned it. You were forced to in writing the book, right?
@@ -1466,7 +1466,7 @@ Well, I've got a question for your caller. It's kind of coming down a notch from
 All right, growing things in space is more than possible. They're now doing this glass work in space that'll absolutely blow your mind. You've got to read some of the latest stories. Pieces of glass so long in outer space that you couldn't see them, that they wouldn't even be visible to the human eye, but yet they would be connected. Amazing things that apparently can be done in space. Wil?
 
 [02:14:34] Wil McCarthy:  
-Yeah, actually, back in the seventies, there was a guy named Gerard K. O'Neill who studied pretty extensively the idea of mining the moon for resources to build very large solar collectors in Earth orbit, and then gathering that solar energy and beaming it to the Earth in the form of microwaves.
+Yeah, actually, back in the '70s, there was a guy named Gerard K. O'Neill who studied pretty extensively the idea of mining the moon for resources to build very large solar collectors in Earth orbit, and then gathering that solar energy and beaming it to the Earth in the form of microwaves.
 
 [02:14:55] Art Bell:  
 That's right.

@@ -29,7 +29,7 @@ Well, with good reason, because it's looking more and more like. And I don't wan
 Monday, yes, Michael.
 
 [00:03:39] Richard C. Hoagland:  
-Yeah, Michael is one of the veterans of Crop Circle research, along with people like Colin Andrews and others. I had a very long, interesting, very interesting discussion with Michael. And the bottom line is that the seasoned veterans, the guys who have been at this for decades since the mid seventies when this whole phenomenon in modern times started, are pretty convinced that this is absolutely for real. And we've got evidence to present tonight. But-
+Yeah, Michael is one of the veterans of Crop Circle research, along with people like Colin Andrews and others. I had a very long, interesting, very interesting discussion with Michael. And the bottom line is that the seasoned veterans, the guys who have been at this for decades since the mid '70s when this whole phenomenon in modern times started, are pretty convinced that this is absolutely for real. And we've got evidence to present tonight. But-
 
 [00:04:08] Art Bell:  
 All right, but yeah, let us back up. And I know a lot of people since it's the weekend are here who have just sort of heard rumors about something big going on. What is it? Go to my website `artbell.com` so you can follow along with what you're about to hear. Just recap briefly, Richard.

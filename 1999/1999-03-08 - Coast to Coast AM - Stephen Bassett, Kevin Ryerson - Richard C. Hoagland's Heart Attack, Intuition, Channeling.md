@@ -261,7 +261,7 @@ It is because this, in particular, goes into the Edgar Cayce prophecies, and eve
 Every now and then.
 
 [00:54:19] Kevin Ryerson:  
-And the bottom line is that I wish humanity had started acting on it, taking it a lot seriously. Even for instance, even as Edgar Cayce began to speak about it, because we had identified trends in pollution as far as early as the 50s, for instance, when the formal studies on smog began. And one of the keys is that people, for instance, who in Los Angeles were prepared when some of these wildfires and when the earthquakes hit, and people in particular, say have religious values such as the Mormons, with the enormous stores of food and preparedness they had, that when they did go off the grid system, which is a more common phenomenon than we acknowledge,
+And the bottom line is that I wish humanity had started acting on it, taking it a lot seriously. Even for instance, even as Edgar Cayce began to speak about it, because we had identified trends in pollution as far as early as the '50s, for instance, when the formal studies on smog began. And one of the keys is that people, for instance, who in Los Angeles were prepared when some of these wildfires and when the earthquakes hit, and people in particular, say have religious values such as the Mormons, with the enormous stores of food and preparedness they had, that when they did go off the grid system, which is a more common phenomenon than we acknowledge,
 
 [00:54:59] Art Bell:  
 Yes,

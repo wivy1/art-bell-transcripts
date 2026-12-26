@@ -916,7 +916,7 @@ Well, not particularly read minds. I can actually, you know, I have a sense of w
 I just read a book that I've recommended to my listeners, and I recommend to you called "The Miracle Strain." Boy, was that a good book! And you sort of fit into perhaps a category that was almost described in that book. I don't want to give anything away, but
 
 [01:04:44] Caller 9:  
-Well, I do recall way back, you know, in the late fifties, early sixties, of being tested genetically, you know, at some point when I was extremely young, and the genetic testing that they did of some sort, they injected something into my right hip, and you know, it came back as an extremely strong whatever it was.
+Well, I do recall way back, you know, in the late '50s, early '60s, of being tested genetically, you know, at some point when I was extremely young, and the genetic testing that they did of some sort, they injected something into my right hip, and you know, it came back as an extremely strong whatever it was.
 
 [01:05:06] Art Bell:  
 Now, do you hear? I am suffering from a cold right now. Do you get colds?
@@ -952,7 +952,7 @@ Well, that's possible, but you know the thing of it is
 We need to get you on a table and slice and dice a bit.
 
 [01:05:45] Caller 9:  
-Do you remember a movie? I mean, a television series back in the say early seventies, late sixties, maybe even mid 70s, regarding a person that had an extremely rare blood type that government agents were chasing this person all over the place, and he would donate blood.
+Do you remember a movie? I mean, a television series back in the say early '70s, late sixties, maybe even mid '70s, regarding a person that had an extremely rare blood type that government agents were chasing this person all over the place, and he would donate blood.
 
 [01:06:04] Art Bell:  
 You know, I vaguely do recall that. Yes.
@@ -964,7 +964,7 @@ Yeah, and he would donate blood to cure people and stuff like that.
 Yes.
 
 [01:06:11] Caller 9:  
-That that is basically the scenario behind the mapping of the human genome project, and the human genome has been completely mapped as you know, like I say, in the 50s. And there, the story behind the human clone that was actually cloned and successfully in 1975, the doctor that cloned this individual that was naturally sponsored by the military for military purposes, and the military gave orders to this doctor to do away with this clone because the clone refused to kill a dog. You know, actually physically kill a dog; it wouldn't kill on command.
+That that is basically the scenario behind the mapping of the human genome project, and the human genome has been completely mapped as you know, like I say, in the '50s. And there, the story behind the human clone that was actually cloned and successfully in 1975, the doctor that cloned this individual that was naturally sponsored by the military for military purposes, and the military gave orders to this doctor to do away with this clone because the clone refused to kill a dog. You know, actually physically kill a dog; it wouldn't kill on command.
 
 [01:07:00] Art Bell:  
 Well, so that wouldn't be any good for the military.
@@ -3127,7 +3127,7 @@ You bet,
 A feeling that that you are really, really going fast, and they need to get out of your
 
 [02:31:33] Caller 26:  
-Way. Absolutely. And the thing is, I stopped doing this, and these your L.A. listeners will be able to verify this. For the last four or five years, I lived in Los Angeles, which is in the late seventies and early eighties, there was eight shootings on the four hundred five.
+Way. Absolutely. And the thing is, I stopped doing this, and these your L.A. listeners will be able to verify this. For the last four or five years, I lived in Los Angeles, which is in the late '70s and early '80s, there was eight shootings on the four hundred five.
 
 [02:31:51] Art Bell:  
 You don't think you were responsible, do you?

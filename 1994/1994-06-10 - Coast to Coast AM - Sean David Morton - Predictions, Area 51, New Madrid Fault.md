@@ -192,7 +192,7 @@ Good, good. Tell us.
 [00:18:30] Sean David Morton:  
 As far as my investigations go, and I'm-you'll see an article on this in UFO Library Magazine this next month. As far as my investigations go, during the 1950s, 51 has sort of changed hands a lot of different times.
 
-My father was an experimental test pilot, and he tested prototypes for the SR-71 Blackbird and the U-2 spy plane and what have you. I mean, way back in the fifties.
+My father was an experimental test pilot, and he tested prototypes for the SR-71 Blackbird and the U-2 spy plane and what have you. I mean, way back in the '50s.
 
 [00:18:53] Art Bell:  
 Right.

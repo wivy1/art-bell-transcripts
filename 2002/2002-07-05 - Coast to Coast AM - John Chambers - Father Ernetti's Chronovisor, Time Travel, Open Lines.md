@@ -146,7 +146,7 @@ That seems to be what Ernetti claimed. Yeah, you know, we used to talk a lot in 
 All right. Do you know in what way these things were manifested? I mean, what year was it again that Father Ernetti claimed he did this?
 
 [00:33:28] John Chambers:  
-Well, he this is the mid in the mid fifties that he claimed that he did this. Yeah.
+Well, he this is the mid in the mid '50s that he claimed that he did this. Yeah.
 
 [00:33:32] Art Bell:  
 All right. Well, that was gee whiz. Television was a fledgling thing at that point, wasn't it?
@@ -465,7 +465,7 @@ In a tube. And now, didn't madman used to say he went into a tube or something w
 No, no, not a tube. Oh, I know now what you're referring to. No, he had sort of a gate, a gate like device that was creating this field that he claimed. He first made a small model and threw a little bolt, you know, a little bolt, a metal bolt through it, and the metal bolt disappeared as it went through the device, and then reappeared on the other side. Now, Madman was going to expand and build a large model. That was just a scale model, and he was going to build a large model. And I could not discourage him. He was going to walk through this field that he created. So not so much a tube.
 
 [01:01:00] Caller 1 (Marianne):  
-Well, the man said in the article stated that a man was found crushed to death in a tube, and the clothing was not from the 30s. They did you know they didn't understand what the clothing was from, but the gentleman said there was something that was found with the body, which the police of course did not recognize.
+Well, the man said in the article stated that a man was found crushed to death in a tube, and the clothing was not from the '30s. They did you know they didn't understand what the clothing was from, but the gentleman said there was something that was found with the body, which the police of course did not recognize.
 
 [01:01:18] Art Bell:  
 Yes.
@@ -1008,7 +1008,7 @@ I'll look into it.
 Thank you, thank you, Arthur. Bye.
 
 [01:29:08] Art Bell:  
-All right, very welcome. Take care. No, look, I'll no, absolutely, I'll look into it, and I nor do I dismiss either path, I simply tend to concentrate when I hear the word time when I hear the words time machine I go berserk and I want technical details I want to understand the technical aspects of how this is done it may well be that this ability this ability to travel dimensionally or within time or within space or however whatever words we care to put to all this it may be that that's where the metaphysical and science collide and I believe that eventually the metaphysical and science absolutely are going to collide and so it may be that in this realm one can in some technical manner, either view or travel, and it may be that physicists back in the 50s, as we've been discussing tonight in two parallel cases, did in fact find a way to look back and or ahead in time. And it may also be that Native Americans and others who practice various aspects of altered states are able to travel themselves into the same area, into the same time, into the same new space or whatever. So down the road, that may be exactly where the scientists, the physicists, and the metaphysical folks are going to meet, and all of a sudden one is going to explain the other, or maybe it'll be that one will, in in an essence, in essence, verify the other. What a world, huh? I'm Art Bell.
+All right, very welcome. Take care. No, look, I'll no, absolutely, I'll look into it, and I nor do I dismiss either path, I simply tend to concentrate when I hear the word time when I hear the words time machine I go berserk and I want technical details I want to understand the technical aspects of how this is done it may well be that this ability this ability to travel dimensionally or within time or within space or however whatever words we care to put to all this it may be that that's where the metaphysical and science collide and I believe that eventually the metaphysical and science absolutely are going to collide and so it may be that in this realm one can in some technical manner, either view or travel, and it may be that physicists back in the '50s, as we've been discussing tonight in two parallel cases, did in fact find a way to look back and or ahead in time. And it may also be that Native Americans and others who practice various aspects of altered states are able to travel themselves into the same area, into the same time, into the same new space or whatever. So down the road, that may be exactly where the scientists, the physicists, and the metaphysical folks are going to meet, and all of a sudden one is going to explain the other, or maybe it'll be that one will, in in an essence, in essence, verify the other. What a world, huh? I'm Art Bell.
 
 [01:31:35] Art Bell:  
 Into the night once again. Open lines. We are talking about mainly time travel, but it's kind of wandering all over the place. So anything you want to talk about is fair game. There is a new picture of a new crop circle that just appeared in England. We've got it up on the website right this minute. Trust me when I tell you, you want to see it. First item under what's new at `artbell.com`. First time caller line. You're on the air. Hi.
@@ -1404,7 +1404,7 @@ Two three times a week, and I tried to explain it to a few people. And the only 
 And you explained that you told him about that.
 
 [01:48:20] Caller 12 (Gilbert):  
-Well, and I did. And he said, "Did you have migraines after this?" And I said, "Always, always within a day or so." And he said, "That was some type of premonition that you're having a migraine." I don't know to understand that doesn't make any sense to me. But I would always have migraines sometime within a 24 hour period after that. And I tell you, I'm shaking right now talking about this. But it stopped when I was. It stopped when I was about twelve or thirteen years old. Thank God and thank Jesus, you know, for whatever stopped it, because I probably would have lost it in today's world as fast things are moving today. You know, you know, it was a rather slow world in the sixties and seventies. Yeah, it's already like compared to today.
+Well, and I did. And he said, "Did you have migraines after this?" And I said, "Always, always within a day or so." And he said, "That was some type of premonition that you're having a migraine." I don't know to understand that doesn't make any sense to me. But I would always have migraines sometime within a 24 hour period after that. And I tell you, I'm shaking right now talking about this. But it stopped when I was. It stopped when I was about twelve or thirteen years old. Thank God and thank Jesus, you know, for whatever stopped it, because I probably would have lost it in today's world as fast things are moving today. You know, you know, it was a rather slow world in the '60s and '70s. Yeah, it's already like compared to today.
 
 [01:49:03] Art Bell:  
 That's right. It's like fast forward today.

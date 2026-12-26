@@ -734,7 +734,7 @@ It's interesting. That would be Mars time, actually.
 Pretty close to it, yes.
 
 [00:54:08] Aaron C. Donahue:  
-The French case studies in the 80s had demonstrated that.
+The French case studies in the '80s had demonstrated that.
 
 [00:54:11] Art Bell:  
 All right. Can I take you to a lesser thing before we jump in, because I want to understand about the numbers and how you know what they mean? But it says here that you have won the lottery, and over the years, with regard to remote viewers, I've always had these emails. Well, if they can do it, well, let them go win a lottery. You know, that'll prove it to us. And you really won?

@@ -4987,7 +4987,7 @@ And the implications are remarkable with motors and generators and some of these
 I was about to say another inch.
 
 [03:14:04] Caller 70 (Pat):  
-Listen, I have one last really great thing. I have some pictures here that nobody's ever seen before. They're from the 70s when my aunts and I were playing with cameras and and taking pictures and stuff, and I never really showed it to anybody except customers when I went from place to place repairing stuff.
+Listen, I have one last really great thing. I have some pictures here that nobody's ever seen before. They're from the '70s when my aunts and I were playing with cameras and and taking pictures and stuff, and I never really showed it to anybody except customers when I went from place to place repairing stuff.
 
 [03:14:21] Art Bell:  
 Yes.

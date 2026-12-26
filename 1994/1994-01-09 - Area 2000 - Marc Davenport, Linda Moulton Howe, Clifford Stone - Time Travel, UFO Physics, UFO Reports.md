@@ -1049,7 +1049,7 @@ Good evening. Good evening, Marc. I was wondering if it's been said that or fore
 All right. Thank you.
 
 [01:38:39] Marc Davenport:  
-I've heard all sorts of dates since the 60s. I've been hearing dates when they're supposed to do this or they're supposed to do that, and almost universally they don't. I think there may be a lot of reasons for this.
+I've heard all sorts of dates since the '60s. I've been hearing dates when they're supposed to do this or they're supposed to do that, and almost universally they don't. I think there may be a lot of reasons for this.
 
 For one thing, most of these dates come; they're channeled information, and usually all this information is subject to the interpretation of the channel, so that the information is not coming. For instance, it's not coming to us in English. It's coming in thoughts, and we have to interpret whatever it is that we're receiving. And even assuming that the information is correct, the interpretation may be wrong.
 

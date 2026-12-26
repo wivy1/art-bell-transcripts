@@ -684,7 +684,7 @@ Right, right. Well, the for example, if in this type of pie machine, I plan to b
 Well, it sounds a lot like your experiment, even though fairly sophisticated, was was still kind of a blunderbuss approach compared to, perhaps, what it ought to be.
 
 [00:39:14] Fred Bell:  
-Oh, hey, I agree 100%. And this is back in the eighties when I did this. I've learned a whole lot more since then. I've conditioned myself through holistic practices, keeping my system clear. To the DNA is definitely affected. I've done a tremendous work with human DNA on this stuff, and it's definitely affected. And you know, it really affects. Are you familiar with how the Philadelphia experiment originally started?
+Oh, hey, I agree 100%. And this is back in the '80s when I did this. I've learned a whole lot more since then. I've conditioned myself through holistic practices, keeping my system clear. To the DNA is definitely affected. I've done a tremendous work with human DNA on this stuff, and it's definitely affected. And you know, it really affects. Are you familiar with how the Philadelphia experiment originally started?
 
 [00:39:43] Art Bell:  
 Well, that's the next thing we're going to talk about. I presume. I was going to reflect onto this.
@@ -1134,7 +1134,7 @@ Well, yeah, yeah. The the Grateful Dead people. Mhm. Yeah, yeah. I've met a few 
 I see. But you never you never did any work with those, as far as you know. You were talking about musical instruments and the various places they can take you.
 
 [01:05:03] Fred Bell:  
-Yeah, I've done a lot of work with that. I have a recording studio here in my house, even. I see, and I have several different albums that I've released. You know, instrumentals. I've even did a solo tour in Europe in the eighties,
+Yeah, I've done a lot of work with that. I have a recording studio here in my house, even. I see, and I have several different albums that I've released. You know, instrumentals. I've even did a solo tour in Europe in the '80s,
 
 [01:05:15] Art Bell:  
 Doctor. What did you do with the Moody Blues?
@@ -1200,7 +1200,7 @@ It's a higher intensity so it's more energy more souls more ideas, more idea mac
 Did you know Dr. Timothy Leary?
 
 [01:08:33] Fred Bell:  
-Yeah, I knew Timmy. Yeah, he was used to live here in Laguna. Yeah, I didn't know him the very early days, but I met him in the seventies, who I did a lot of lectures with the Whole Life Expo, and he'd always be there. You know, he also traveled with the Moody Blues too in the very beginning days. knew him knew him quite well.
+Yeah, I knew Timmy. Yeah, he was used to live here in Laguna. Yeah, I didn't know him the very early days, but I met him in the '70s, who I did a lot of lectures with the Whole Life Expo, and he'd always be there. You know, he also traveled with the Moody Blues too in the very beginning days. knew him knew him quite well.
 
 [01:08:51] Art Bell:  
 All right, east of the Rockies, you're on the air with Dr. Bell. Good morning.

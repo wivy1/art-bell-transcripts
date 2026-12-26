@@ -1047,7 +1047,7 @@ But second of all, immediately they start to discharge the solar capacitor and t
 Well, what if we found one that was headed more or less toward us? And of course, that would be the hardest to see, I suppose. You know, headed more or less right at us.
 
 [01:12:25] James McCanney:  
-Right, and in fact, it actually happened in the 90s. You remember Hale-Bopp?
+Right, and in fact, it actually happened in the '90s. You remember Hale-Bopp?
 
 [01:12:31] Art Bell:  
 Oh, yes, of course. Yeah, but I'm talking about Hale-Bopp is big, but I'm talking about something humongous.
@@ -1971,7 +1971,7 @@ Well, no, it wouldn't deflect anything particularly in that sense. And if an obj
 Mm-hmm. So big that you think we might not have done it.
 
 [02:06:42] James McCanney:  
-Well, there is some problems when NASA went to the moon. The moon, the Apollo program in the late 60s, early 70s. The only radiation they were aware of at the time were alpha and beta beta particles, which are actual particles that might hit somebody in their detectors, their badges that they wore. Actually, that NASA symbol on their chest was also a radiation detector. They had no X-ray detection of any kind at the time. And there are there's an example when they first had the shuttle. They brought it up to about a 500-mile orbit, and the astronauts' eyes began to glow, or their eyelids and or I mean their eyebrows began to fluoresce, etc. And so they brought them back down very quickly.
+Well, there is some problems when NASA went to the moon. The moon, the Apollo program in the late '60s, early '70s. The only radiation they were aware of at the time were alpha and beta beta particles, which are actual particles that might hit somebody in their detectors, their badges that they wore. Actually, that NASA symbol on their chest was also a radiation detector. They had no X-ray detection of any kind at the time. And there are there's an example when they first had the shuttle. They brought it up to about a 500-mile orbit, and the astronauts' eyes began to glow, or their eyelids and or I mean their eyebrows began to fluoresce, etc. And so they brought them back down very quickly.
 
 [02:07:31] Art Bell:  
 Really?
