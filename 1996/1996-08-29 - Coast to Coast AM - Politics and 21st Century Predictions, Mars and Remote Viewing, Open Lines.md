@@ -4,10 +4,10 @@
 **Topics:** Politics and 21st Century Predictions, Mars and Remote Viewing, Open Lines
 
 [00:00:31] Art Bell:  
-From the High Desert and the Great American Southwest. I bid you all good evening, good morning, and welcome to the best in live overnight talk radio from the High Desert. the Hawaiian, Tahitian island chains in the west, eastward to the threatened Caribbean in the U.S. Virgin Islands, south into South America, north to the pole, and worldwide on the internet. This is Coast to Coast AM, and I'm Art Bell, and it's good to be here. Well, he has been crowned. President Clinton gave his speech tonight. We'll talk a little bit about that. The president accepted renomination for the White House Thursday night. He did that right away. Said, " I don't know how to do this really, so I just will say I accept." Urged Americans to let him lead them into the 21st century with an agenda that disdains the quote old politics of Washington end quote. In an address to delegates at the Democratic National Convention in Chicago, and millions watching on TV, Clinton promised to balance the budget, but portrayed himself as a bulwark against excessive Republican efforts to shrink government. Also blasted Republican presidential candidate Bob Dole's plan for a $548 billion across-the-board tax cut, proposed a plan instead that would spare most home sellers from capital gains taxes. Now, all of this may have been somewhat overshadowed by the the Morris quit. As you know, the president's top political strategist, Dick Morris, has resigned. In a written statement, Morris neither confirms nor denies an allegation that he engaged in a year-long this ought to be in quotes love affair with a prostitute. The allegation made in an article in a supermarket tabloid newspaper, The Star, Morris says quote, "I will not subject my wife, family, nor friends to the sadistic vitriol of yellow journalism. I will not dignify such journalism with a reply or an answer. I never will." End quote. But he did resign. Bill Clinton basically only saying in a statement that Dick Morris is my friend and a superb political strategist. So there you are. The delegates were all surprised by the scandal, a little afraid of it, not knowing what it would do to the president's big speech tonight. Now the theme of the speech, and I watched it in its entirety, was building a bridge to the 21st century. Our president said, " Quote: Where our children are not killing other children anymore, where children's lives are not shattered by violence at home or in the schoolyard, where a generation of young people are not left to raise themselves on the streets. Where crime is a shocking exception and not business as usual. So the president's theme clearly was a bridge to the 21st century. The president clearly had decided to, in effect, respond to Bob Dole, who said he remembered a better day, and was didn't say it, but was in effect a bridge to the past, where the way America was. Mr. Clinton is going to portray himself as a bridge to the future. Now, building this bridge will be any number of programs, 23 of them specifically proposed. Not so much new money to be used, he says, but rather a manipulation of the tax code as an instrument of social policy. In other words, he will use the tax code to provide monies for these various proposals. He said, " Crime is down and drug use is up. Crime is down and drug use is up. That's interesting. How can that be? If drug use is." absolutely connected to crime, and the only way to get crime down is to legalize drugs. Then how can we have crime down and drug use up? I don't get it. Does that make sense to you? Bridging to the 21st century with family values. Talked a lot about family values, and a lot of that talk, as you well know, came from the mind of Roger Morris. And the president stopped, looked lovingly at his wife, and said, " Of course, it takes a village." And apparently, the village working girl as well. So obviously it's going to be a night to allow you to render your opinion with respect to what the president had to say. It was no doubt a well delivered speech. Mr. Clinton does that; he gives good speech. Always has. It is what he does well, and you can't take it away from him. He gives a good speech. The crowd liked it, and if you were casually listening around the edges, it sounded good. That's what he does well. I mean, I just I can't and won't take that away from him. He is a superb politician. I don't know how much of a compliment that is, but he is that. Now I've got some responses ahead of time from some of you, and here they are. Art, while all the media and the general public were asking how can we afford the proposed dole tax cut of 15%, I've not heard anyone in the media challenge the president and the Democrats on how they can pay for the billions of dollars in new government programs that Clinton promised. I thought the era of big government was over. I guess it is the beginning of the era of the big village. That's from Hank in Kansas City. Mike in L.A. says Art, watching Clinton tonight reminded me of one of those people that call your house frequently, offering free vacations, cars, and sometimes cash. Chris in Farmington, Missouri. All right. The phrase that comes to mind with Clinton's speech is " vintage Clinton." Race baiting, dividing, playing to both sides for political gain. One thing that really sticks out is he mentioned the swastikas painted on the doors of black special forces members. I'm not shocked he mentioned that, and I'm not completely shocked he failed to mention the fact they were painted by a black man. Clinton also showed his true colors. He really showed himself as a liberal Democrat, wanting more and more government intrusion into our lives. Dave in Visalia, California says, " I quote Clinton: I believe in free speech. Say what? Get those responsible for painting those swastikas. Give me the V chip. Get me more wiretaps. And arrest that woman for calling me a hypocrite." That's Dave in Visalia. For this high art tonight, with a high degree of curiosity, I listened to the hour-plus long speech given by our seated and newly nominated Democrat president. Aside from my feelings of consternation regarding his socialist verbiage, I heard him make numerous proposals that followed the Republican agenda found his remarks regarding the removal of crime, safety to walk the streets, workfare, and the like inspiring. The speech seemed to be a speech that would be made by someone who was looking forward to a first term. Man's been in office for a period of four years, two with a Democrat and two with a Republican Congress. Since his non-socialist proposals are endorsed by both political parties, why have his proposals not been submitted to Congress during the last four years? As an added comment, at the start of his speech, he called for a moratorium on personal attacks, and would do everything in his power to prevent them. I listened to the Democrat convention in its entirety, and was put off by the personal attacks that were voiced. Where was his control when they were going on? I feel this country needs something more than words. With someone who's a leader, we would have had some action instead of just words, and and so forth and so on. And I'll give you just a little more here. It is worth commenting on. One last, dear Art, some notes on tonight's performance. Did anybody notice that Clinton was having a hard time suppressing a smile when he began talking about how terrible drugs are. Go back and look at your videotape. You'll see him having a hard time initially suppressing it. Two, I've always thought that Bill Clinton was performing a huge service to the American people by presenting them with such a clear example of sociopathic behavior. Unfortunately, a large portion of the population wants desperately to be lied to. As long as it sounds like they're getting something for nothing, I fear three generations of TV viewing has made separating fantasy from reality difficult for many. Tonight he repeated a plethora of button pushing irrelevances, and lies, and sadly enough, many are going to eat it up. His long-winded, pointless recounting of ethnic and racial struggles around the world was met with applause, just because Bill said, " That's not a nice way for folks to act." Yes, Bill, I guess it is true. As Bosnian Muslims could not defend themselves, will tell you. The media response afterward on the major networks was as bad as one could expect, ranging from praise as the greatest campaigner of modern times to analysis as hard-hitting as he showed himself to be at the sensible middle. Peter Jennings was effusive. and after commenting that Bob Dole would be sorry that he ever made reference to being a link to a better past because the president was going to beat him up by describing himself as a link or bridge, if you will, to the future, rudely cut off by David Brinkley when he began to explain that the Democrats had twisted Dole's statement and that Dole was referring to a gentler America with less crime, social problems, better education, etc. Peter cut David off in mid-sentence because he had more important things to do, like thanking his cameraman. It could not have been more blatant, and the look of displeasure on Jennings' face was plainly obvious. Among Jennings and ABC's White House Correspondents' comments were those about how, with the type of scandal that broke today, many others would have been shaken, but ah, not Clinton. Of course not. One of the traits of a sociopath is incredible confidence, in the sense that nothing can hurt them. They consider being detected a great great challenge and derive their thrills from the game. The closer to danger they get, the greater the high. Finally, I've got a comment on the biggest lie in Al Gore's speech yesterday. No, not the deception about his sister's death, a ploy that sickened me. No, it was the one about Gingrich and Dolan knowing the measure of this man. Of course they did. It was in Paula Jones' deposition. So, that kind of summarizes the president's speech. Whatever else you want to say about it, it was a good speech. It was well delivered, and it no doubt is going to get him points. Presidential rating points. We'll see what kind of bounce he manages to get out out of all this. Norwegian authorities say a Russian airliner carrying coal miners to the remote Arctic islands slammed into a snow-capped mountain as it came into land. One hundred and forty-one dead. Reminds me, I recently flew on a Russian airliner. The Atlantic is an amazing sight to see. Lined up from the coast, literally the coast of Africa, all the way to a few hundred miles now from the American coast. Hurricane, hurricane, storm, storm, storm! Literally lined up from Africa to near America, one increasing in strength storm after another. It is an amazing sight. They said it was not going to be a season like we had last year, with storms literally lined up from the African coast to America. But here we've got it once again, surprising the people who try to predict the weather ahead of time. Something on dinosaurs. The scientific debate over whether dinosaurs were warm-blooded like mammals and birds, or cold-blooded like reptiles, is simmering again. Several scientists claim that they found the first fossilized evidence that at least some dinosaurs were cold-blooded. They say CAT scans of quote superbly preserved specimens end quote of dinosaurs from the Cretaceous period showed they had nasal anatomy similar to that of such cold-blooded modern animals as crocodiles and other lizards. The scanned specimens included a Trionysaurus rex and many others. Several experts say the research does not close the debate over whether the extinct creatures were cold-blooded or warm-blooded. So, there you've got it. I have got what I think is probably the facts that Ray Briem read the other day on TWA Flight 800. Oh, by the way, while we're on the subject of 800 and the photograph up on the web page, reporting to be the alleged missile that brought it down, or one that might brought it down, there is trouble on the web, and there are some large servers and such that went down. And depending on the routing that your service takes, you may or may not be able to get certain websites, including mine. So this great tangled web or net, if you will, is suffering a sort of a brownout right now. Some of you will make it without problem. Others will have a problem. If you have not yet seen that photograph, you need to see it. It is on my website, along with so much more. And by the way, as I said yesterday late in the show, there is a new photograph of me up there, taken about three weeks ago. So if you want to see what I look like, a good recent photograph is up there, taken by my friend Bob Crane, I was on the back of the ship on vacation. He snapped a photograph of me, and so I put that one up there for you to see. A recent photograph, and that's that's first thing to load up as you load the web page. That is, if you can weave your way through the apparent brownout going on right now, web wide. So tonight is going to be open lines. Tomorrow night, Dr. Hurtak is going to be here, and I think you're going to enjoy that very much. And obviously, with the political developments of the day here in the village, I thought open lines would be most appropriate tonight, followed by Dr. Hurtak tomorrow night, and then the holiday weekend begins. Well, all right. Tonight will be completely open lines. You are not tied to talking about any one thing at all. Anything you would like to talk about is fair game. Just because I mentioned something in the opening does not tie you to having to comment on it. And if you want to take the program in a completely different direction, that is your prerogative. In fact, I enjoy that. I enjoy the unexpected aspect of talk radio, and even though I spend a great deal of time every night preparing to do a show on whatever I think is the top of the news. If that is not the direction you decide to go as an audience, that's fine, and I will just take that research I have done and file it away for future reference. So, first-time callers at area code 702-727-1222. Wildcard line folks at area code 702-727-1295. West of the Rockies 1-800-618-8255. And if you're east of the Great Rocky Mound, your number is 1-800-825-5033. So, buckle in and get ready for the unexpected.
+From the High Desert and the Great American Southwest. I bid you all good evening, good morning, and welcome to the best in live overnight talk radio from the High Desert to the Hawaiian, Tahitian island chains in the west, eastward to the threatened Caribbean in the U.S. Virgin Islands, south into South America, north to the pole, and worldwide on the internet. This is Coast to Coast AM, and I'm Art Bell, and it's good to be here. Well, he has been crowned. President Clinton gave his speech tonight. We'll talk a little bit about that. The president accepted renomination for the White House Thursday night. He did that right away. Said, " I don't know how to do this really, so I just will say I accept." Urged Americans to let him lead them into the 21st century with an agenda that disdains the quote old politics of Washington end quote. In an address to delegates at the Democratic National Convention in Chicago, and millions watching on TV, Clinton promised to balance the budget, but portrayed himself as a bulwark against excessive Republican efforts to shrink government. Also blasted Republican presidential candidate Bob Dole's plan for a $548 billion across-the-board tax cut, proposed a plan instead that would spare most home sellers from capital gains taxes. Now, all of this may have been somewhat overshadowed by the the Morris quit. As you know, the president's top political strategist, Dick Morris, has resigned. In a written statement, Morris neither confirms nor denies an allegation that he engaged in a year-long this ought to be in quotes love affair with a prostitute. The allegation made in an article in a supermarket tabloid newspaper, The Star, Morris says quote, "I will not subject my wife, family, nor friends to the sadistic vitriol of yellow journalism. I will not dignify such journalism with a reply or an answer. I never will." End quote. But he did resign. Bill Clinton basically only saying in a statement that Dick Morris is my friend and a superb political strategist. So there you are. The delegates were all surprised by the scandal, a little afraid of it, not knowing what it would do to the president's big speech tonight. Now the theme of the speech, and I watched it in its entirety, was building a bridge to the 21st century. Our president said, " Quote: Where our children are not killing other children anymore, where children's lives are not shattered by violence at home or in the schoolyard, where a generation of young people are not left to raise themselves on the streets. Where crime is a shocking exception and not business as usual. So the president's theme clearly was a bridge to the 21st century. The president clearly had decided to, in effect, respond to Bob Dole, who said he remembered a better day, and was didn't say it, but was in effect a bridge to the past, where the way America was. Mr. Clinton is going to portray himself as a bridge to the future. Now, building this bridge will be any number of programs, 23 of them specifically proposed. Not so much new money to be used, he says, but rather a manipulation of the tax code as an instrument of social policy. In other words, he will use the tax code to provide monies for these various proposals. He said, " Crime is down and drug use is up. Crime is down and drug use is up. That's interesting. How can that be? If drug use is." absolutely connected to crime, and the only way to get crime down is to legalize drugs. Then how can we have crime down and drug use up? I don't get it. Does that make sense to you? Bridging to the 21st century with family values. Talked a lot about family values, and a lot of that talk, as you well know, came from the mind of Roger Morris. And the president stopped, looked lovingly at his wife, and said, " Of course, it takes a village." And apparently, the village working girl as well. So obviously it's going to be a night to allow you to render your opinion with respect to what the president had to say. It was no doubt a well delivered speech. Mr. Clinton does that; he gives good speech. Always has. It is what he does well, and you can't take it away from him. He gives a good speech. The crowd liked it, and if you were casually listening around the edges, it sounded good. That's what he does well. I mean, I just I can't and won't take that away from him. He is a superb politician. I don't know how much of a compliment that is, but he is that. Now I've got some responses ahead of time from some of you, and here they are. Art, while all the media and the general public were asking how can we afford the proposed dole tax cut of 15%, I've not heard anyone in the media challenge the president and the Democrats on how they can pay for the billions of dollars in new government programs that Clinton promised. I thought the era of big government was over. I guess it is the beginning of the era of the big village. That's from Hank in Kansas City. Mike in L.A. says Art, watching Clinton tonight reminded me of one of those people that call your house frequently, offering free vacations, cars, and sometimes cash. Chris in Farmington, Missouri. All right. The phrase that comes to mind with Clinton's speech is " vintage Clinton." Race baiting, dividing, playing to both sides for political gain. One thing that really sticks out is he mentioned the swastikas painted on the doors of black special forces members. I'm not shocked he mentioned that, and I'm not completely shocked he failed to mention the fact they were painted by a black man. Clinton also showed his true colors. He really showed himself as a liberal Democrat, wanting more and more government intrusion into our lives. Dave in Visalia, California says, " I quote Clinton: I believe in free speech. Say what? Get those responsible for painting those swastikas. Give me the V chip. Get me more wiretaps. And arrest that woman for calling me a hypocrite." That's Dave in Visalia. For this high art tonight, with a high degree of curiosity, I listened to the hour-plus long speech given by our seated and newly nominated Democrat president. Aside from my feelings of consternation regarding his socialist verbiage, I heard him make numerous proposals that followed the Republican agenda found his remarks regarding the removal of crime, safety to walk the streets, workfare, and the like inspiring. The speech seemed to be a speech that would be made by someone who was looking forward to a first term. Man's been in office for a period of four years, two with a Democrat and two with a Republican Congress. Since his non-socialist proposals are endorsed by both political parties, why have his proposals not been submitted to Congress during the last four years? As an added comment, at the start of his speech, he called for a moratorium on personal attacks, and would do everything in his power to prevent them. I listened to the Democrat convention in its entirety, and was put off by the personal attacks that were voiced. Where was his control when they were going on? I feel this country needs something more than words. With someone who's a leader, we would have had some action instead of just words, and and so forth and so on. And I'll give you just a little more here. It is worth commenting on. One last, dear Art, some notes on tonight's performance. Did anybody notice that Clinton was having a hard time suppressing a smile when he began talking about how terrible drugs are. Go back and look at your videotape. You'll see him having a hard time initially suppressing it. Two, I've always thought that Bill Clinton was performing a huge service to the American people by presenting them with such a clear example of sociopathic behavior. Unfortunately, a large portion of the population wants desperately to be lied to. As long as it sounds like they're getting something for nothing, I fear three generations of TV viewing has made separating fantasy from reality difficult for many. Tonight he repeated a plethora of button pushing irrelevances, and lies, and sadly enough, many are going to eat it up. His long-winded, pointless recounting of ethnic and racial struggles around the world was met with applause, just because Bill said, " That's not a nice way for folks to act." Yes, Bill, I guess it is true. As Bosnian Muslims could not defend themselves, will tell you. The media response afterward on the major networks was as bad as one could expect, ranging from praise as the greatest campaigner of modern times to analysis as hard-hitting as he showed himself to be at the sensible middle. Peter Jennings was effusive. and after commenting that Bob Dole would be sorry that he ever made reference to being a link to a better past because the president was going to beat him up by describing himself as a link or bridge, if you will, to the future, rudely cut off by David Brinkley when he began to explain that the Democrats had twisted Dole's statement and that Dole was referring to a gentler America with less crime, social problems, better education, etc. Peter cut David off in mid-sentence because he had more important things to do, like thanking his cameraman. It could not have been more blatant, and the look of displeasure on Jennings' face was plainly obvious. Among Jennings and ABC's White House Correspondents' comments were those about how, with the type of scandal that broke today, many others would have been shaken, but ah, not Clinton. Of course not. One of the traits of a sociopath is incredible confidence, in the sense that nothing can hurt them. They consider being detected a great great challenge and derive their thrills from the game. The closer to danger they get, the greater the high. Finally, I've got a comment on the biggest lie in Al Gore's speech yesterday. No, not the deception about his sister's death, a ploy that sickened me. No, it was the one about Gingrich and Dolan knowing the measure of this man. Of course they did. It was in Paula Jones' deposition. So, that kind of summarizes the president's speech. Whatever else you want to say about it, it was a good speech. It was well delivered, and it no doubt is going to get him points. Presidential rating points. We'll see what kind of bounce he manages to get out out of all this. Norwegian authorities say a Russian airliner carrying coal miners to the remote Arctic islands slammed into a snow-capped mountain as it came into land. One hundred and forty-one dead. Reminds me, I recently flew on a Russian airliner. The Atlantic is an amazing sight to see. Lined up from the coast, literally the coast of Africa, all the way to a few hundred miles now from the American coast. Hurricane, hurricane, storm, storm, storm! Literally lined up from Africa to near America, one increasing in strength storm after another. It is an amazing sight. They said it was not going to be a season like we had last year, with storms literally lined up from the African coast to America. But here we've got it once again, surprising the people who try to predict the weather ahead of time. Something on dinosaurs. The scientific debate over whether dinosaurs were warm-blooded like mammals and birds, or cold-blooded like reptiles, is simmering again. Several scientists claim that they found the first fossilized evidence that at least some dinosaurs were cold-blooded. They say CAT scans of quote superbly preserved specimens end quote of dinosaurs from the Cretaceous period showed they had nasal anatomy similar to that of such cold-blooded modern animals as crocodiles and other lizards. The scanned specimens included a Trionysaurus rex and many others. Several experts say the research does not close the debate over whether the extinct creatures were cold-blooded or warm-blooded. So, there you've got it. I have got what I think is probably the facts that Ray Briem read the other day on TWA Flight 800. Oh, by the way, while we're on the subject of 800 and the photograph up on the web page, reporting to be the alleged missile that brought it down, or one that might brought it down, there is trouble on the web, and there are some large servers and such that went down. And depending on the routing that your service takes, you may or may not be able to get certain websites, including mine. So this great tangled web or net, if you will, is suffering a sort of a brownout right now. Some of you will make it without problem. Others will have a problem. If you have not yet seen that photograph, you need to see it. It is on my website, along with so much more. And by the way, as I said yesterday late in the show, there is a new photograph of me up there, taken about three weeks ago. So if you want to see what I look like, a good recent photograph is up there, taken by my friend Bob Crane, I was on the back of the ship on vacation. He snapped a photograph of me, and so I put that one up there for you to see. A recent photograph, and that's that's first thing to load up as you load the web page. That is, if you can weave your way through the apparent brownout going on right now, web wide. So tonight is going to be open lines. Tomorrow night, Dr. Hurtak is going to be here, and I think you're going to enjoy that very much. And obviously, with the political developments of the day here in the village, I thought open lines would be most appropriate tonight, followed by Dr. Hurtak tomorrow night, and then the holiday weekend begins. Well, all right. Tonight will be completely open lines. You are not tied to talking about any one thing at all. Anything you would like to talk about is fair game. Just because I mentioned something in the opening does not tie you to having to comment on it. And if you want to take the program in a completely different direction, that is your prerogative. In fact, I enjoy that. I enjoy the unexpected aspect of talk radio, and even though I spend a great deal of time every night preparing to do a show on whatever I think is the top of the news. If that is not the direction you decide to go as an audience, that's fine, and I will just take that research I have done and file it away for future reference. So, first-time callers at area code 702-727-1222. Wildcard line folks at area code 702-727-1295. West of the Rockies 1-800-618-8255. And if you're east of the Great Rocky Mound, your number is 1-800-825-5033. So, buckle in and get ready for the unexpected.
 
 [00:21:17] Art Bell:  
-Pally Ho! And again, the president said crime is down and drug use is up. Now, how can that be? How can that be? I mean, if crime is tied to drug use, if drug use is up, crime ought to be up, right? Or if crime is down, then drug use ought to be down, but it's not. It's up. In other words, what's up is down, and what's down is up. Should be down. Then the other thing is this bridge to the 21st century, which clearly was the president's theme for his whole speech, and I thought that worth asking you about. He wants to extend the Brady Bill. Oh yeah, domestic violence offenders, no more guns. You don't get your Second Amendment rights anymore. Cop killer bullets, which really haven't been invented yet. I don't know what they are. But what do you see across the bridge in the 21st century, socially, economically, politically, environmentally, whatever category you want to choose, pick a category. What do you see in the 21st century? Are things going to improve socially? Young people will stop killing each other, the president said. Economically, more people will get higher-paying jobs, and women will be able to go back to the home again, take care of the kids. Politically, our politicians will stop lying to us, pandering to us. Think that'll happen in the 21st century? Environmentally, do you think our rivers and air will be cleaner, the ozone thicker, the frogs more prolific? What do you see across the bridge to the 21st century? West of the Rockies, you're upon the air. Hello.
+Tally ho! And again, the president said crime is down and drug use is up. Now, how can that be? How can that be? I mean, if crime is tied to drug use, if drug use is up, crime ought to be up, right? Or if crime is down, then drug use ought to be down, but it's not. It's up. In other words, what's up is down, and what's down is up. Should be down. Then the other thing is this bridge to the 21st century, which clearly was the president's theme for his whole speech, and I thought that worth asking you about. He wants to extend the Brady Bill. Oh yeah, domestic violence offenders, no more guns. You don't get your Second Amendment rights anymore. Cop killer bullets, which really haven't been invented yet. I don't know what they are. But what do you see across the bridge in the 21st century, socially, economically, politically, environmentally, whatever category you want to choose, pick a category. What do you see in the 21st century? Are things going to improve socially? Young people will stop killing each other, the president said. Economically, more people will get higher-paying jobs, and women will be able to go back to the home again, take care of the kids. Politically, our politicians will stop lying to us, pandering to us. Think that'll happen in the 21st century? Environmentally, do you think our rivers and air will be cleaner, the ozone thicker, the frogs more prolific? What do you see across the bridge to the 21st century? West of the Rockies, you're upon the air. Hello.
 
 [00:23:15] Caller 1:  
 Good evening, Art. How are you?
@@ -124,13 +124,16 @@ Can we talk about the Hollow Earth theory? Is it truth in it then that there mig
 I Have no idea. I mean, do you?
 
 [00:27:12] Caller 3:  
-No, that's why I tried to call yesterday.
-
-[00:27:15] Unknown Speaker 1:  
-Your.
+No, that's why I tried to call yesterday. Your...
 
 [00:27:15] Art Bell:  
-I mean, do you know that there's life under the earth? No, intelligent.
+I mean, do you know that there's life under the earth?
+
+[00:27:18] Caller 3:  
+No, just...
+
+[00:27:18] Art Bell:  
+Intelligent...
 
 [00:27:19] Caller 3:  
 You had theory, like you had another time an interesting theory that there might be life under earth.
@@ -501,17 +504,17 @@ Well, what I would suggest to be done was number one, get him out of office.
 [00:47:35] Art Bell:  
 How's that going to change the nuclear construction in Cuba?
 
-[00:47:39] Unknown Speaker 2:  
-Okay.
-
 [00:47:39] Caller 12 (Larry):  
-Well, like Kennedy, and I was in that thing during Cuba, the Cuban crisis. We need a president with some coolions. I'm Italian, so I hope you would understand what coolions are. To say no, you're not going to do this. Well,
+Okay. Well, like Kennedy, and I was in that thing during Cuba, the Cuban crisis.
 
-[00:47:57] Unknown Speaker 3:  
-No,
+[00:47:46] Art Bell:  
+Mm-hmm.
+
+[00:47:47] Caller 12 (Larry):  
+We need a president with some coolions. I'm Italian, so I hope you would understand what coolions are. To say, "No, you're not going to do this."
 
 [00:47:57] Art Bell:  
-Wait, wait, just one moment. We have had trouble with Cuba. It has been a thorn in our closing behind. for many years, as you pointed out, and I might add, through the Reagan and Bush administrations.
+Well, no, wait, wait, just one moment. We have had trouble with Cuba. It has been a thorn in our closing behind. for many years, as you pointed out, and I might add, through the Reagan and Bush administrations.
 
 [00:48:12] Caller 12 (Larry):  
 Okay.
@@ -722,9 +725,6 @@ Well, it's about you know it may only be it's about a hundred yards long, but it
 
 [00:59:13] Art Bell:  
 Huh. Well, I mean, still enough explosive, and you just close that little puppy off, and that'll be, you know, they'll have to come up somewhere else if they're down there. As I said, if they've got to come up and steal sheep and farm animals, then it couldn't be too cool down there. But of course, we know it's not too cool down there, don't we?
-
-[01:00:03] Unknown Speaker 4:  
-Heya, heyo, heya, heyo. Now
 
 [01:00:28] Art Bell:  
 Welcome to the program, those of you who join at this hour. Anything is possible tonight, anything at all. Who knows? But then again, that's kind of the way I like it. All right, listen. Here's what's coming tonight. We're going to have open lines, as we're having tomorrow night. Dr. Hurtak will be here. A lot of people have been waiting for that interview. And Sunday coming up on Dreamland is Dr. Steven Greer, founder and director of the Center for the Study of Extraterrestrial Intelligence, or CSETI. That's going to be Sunday. CSETI coming up this Sunday on Dreamland. Dr. Hurtak tomorrow night. Tonight, it's all yours. West of the Rockies, you're on the air. Hi.
@@ -1115,8 +1115,14 @@ Yep. Absolutely excellent, sir. Thank you very much for the call. A bridge to th
 [01:19:35] Art Bell:  
 Tell me something. If you had a time machine, you could press the lever forward or go in reverse. Which way would you go? Stay put. We'll be right back.
 
+[01:20:33] Ross Mitchell:  
+Call Art Bell toll free. West of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
+
 [01:20:55] Art Bell:  
-The unabridged edition. We're talking bridges tonight. What kind of bridge is it the president was talking about? That central theme of his speech, talking about a bridge to the 21st century, is it a bridge over troubled waters, a bridge from democracy to socialism, a bridge too far? What kind of bridge exactly is it, and will it be in good repair, and will it hold up? So many bridges these days are coming down. We're talking about the president's speech. He features a bridge to a land where children love each other instead of killing each other, a a bridge where children are not terrorized by violence, home or at school, where they are not left to raise themselves, latchkey style. Where crime is a shocking exception and not the usual. So we're talking about bridges. Is it a bridge too far? Kind of bridges.
+The unabridged edition. We're talking bridges tonight. What kind of bridge is it the president was talking about? That central theme of his speech, talking about a bridge to the 21st century, is it a bridge over troubled waters, a bridge from democracy to socialism, a bridge too far? What kind of bridge exactly is it, and will it be in good repair, and will it hold up? So many bridges these days are coming down. We're talking about the president's speech. He features a bridge to a land where children love each other instead of killing each other, a a bridge where children are not terrorized by violence, home or at school, where they are not left to raise themselves, latchkey style. Where crime is a shocking exception and not the usual. So we're talking about bridges. Is it a bridge too far? Kind of bridge is it?
+
+[01:22:08] Art Bell:  
+First-time caller line, you're on the air. Hi.
 
 [01:22:10] Caller 25 (Forrest):  
 Oh, hi, Art.
@@ -1229,7 +1235,7 @@ Hey, hi, Art. How you doing?
 I'm okay. Where are you?
 
 [01:28:22] Caller 27 (Jason):  
-Jason in Peru.
+Jason in Pahrump.
 
 [01:28:24] Art Bell:  
 Yes, sir.
@@ -1241,22 +1247,34 @@ Yeah, just calling to a lot of people. Welcome you back. I wanted to welcome you
 Oh, it's good to be here.
 
 [01:28:29] Caller 27 (Jason):  
-Yeah, I bet it's great to be here myself. I was just kind of wondering if you felt a two or anybody else that lately on the quickening type stuff, you feel it's kind of real quiet.
+Yeah, I bet. It's great to be here myself. I was just kind of wondering if you felt it too or anybody else that lately on the quickening type stuff, you feel it's kind of real quiet?
 
 [01:28:41] Art Bell:  
-No, no, no. And if you listen to the president tonight, he was talking about many of those items that I call the quickening. You know, the drug problem, the problem with our children and violence, and all the rest of it, and talking about a future when it would not be, and trying to talk talk about erecting a bridge to get to that point.
+No.
+
+[01:28:43] Caller 27 (Jason):  
+No?
+
+[01:28:43] Art Bell:  
+No. And if you listen to the president tonight, he was talking about many of those items that I call the quickening. You know, the drug problem, the problem with our children and violence, and all the rest of it, and talking about a future when it would not be, and trying to talk talk about erecting a bridge to get to that point.
 
 [01:29:04] Caller 27 (Jason):  
-Right. I don't. I don't know. I'm kind of up in here about that. I would say the quickening is less apparent where we live here in Peru.
+Right. I don't. I don't know. I'm kind of up in the air about that.
 
-[01:29:15] Unknown Speaker 5:  
+[01:29:12] Art Bell:  
+I would say the quickening is less apparent where we live here in Pahrump.
+
+[01:29:15] Caller 27 (Jason):  
 Mm-hmm.
 
-[01:29:16] Caller 27 (Jason):  
-But even here, fast food, big. Big, big supermarkets, and all the rest of it is on the way. Right, it's coming. You bet.
+[01:29:16] Art Bell:  
+But even here, fast food, big, big supermarkets, and all the rest of it is on the way.
+
+[01:29:27] Caller 27 (Jason):  
+Right, it's coming. You bet.
 
 [01:29:28] Art Bell:  
-All right, thank you very much. It all began with an innocent stoplight. I mean, we didn't even have a stoplight in Pahrump. Now we're about the fastest building city in the country, or close. Nevada is the fastest growing nation, state in the nation, and Pahrump has the highest growth rate in Nevada. So, if we are not the fastest growing, we are close to it. We there's just construction going on everywhere wild card line, you're on the air. Hi.
+Ha ha. All right, thank you very much. It all began with an innocent stoplight. I mean, we didn't even have a stoplight in Pahrump. Now we're about the fastest building city in the country, or close. Nevada is the fastest growing nation, state in the nation, and Pahrump has the highest growth rate in Nevada. So, if we are not the fastest growing, we are close to it. We there's just construction going on everywhere wild card line, you're on the air. Hi.
 
 [01:30:08] Caller 28 (Sandy):  
 Hi. Oh, wrong way on the radio. Hi, Art. This is Sandy from Phoenix. Yes. Yeah, I was listening to President's speech about this bridge he's going to build to the village.
@@ -1370,10 +1388,25 @@ Well, accidental fire, it'd be a better phrase. Thank you very much, Saskatoon. 
 Boom! There goes your garage. And if things go as usual, you probably just bought a brand new car, and you go out, and there is a missile which has penetrated the roof of your garage and the roof of your brand new car, probably going right through the driver's seat or something. Absolutely would ruin your day. No, I have not heard that report. That is very interesting. That missiles can be loosed by accident by the military is an amazing thing to contemplate. You would think there'd be enough checks that that simply couldn't happen. I can imagine one going off course, but I mean, set loose accidentally-that's really something. All right, we're going to break here at the bottom of the hour. Who knows what comes next? Open lines all night tonight.
 
 [01:37:53] Art Bell:  
-How many of you know that this coming Sunday is Grandparents Day? Actually, I didn't know that. It is. It's Grandparents Day. Be a good time to think about your grandparents, wouldn't Back to the phones west of the Rockies, you're on the air.
+How many of you know that this coming Sunday is Grandparents Day? Actually, I didn't know that. It is. It's Grandparents Day. Be a good time to think about your grandparents, wouldn't it?
+
+[01:38:29] Art Bell:  
+Back to the phones. West of the Rockies, you're on the air.
 
 [01:38:31] Caller 30 (Pete):  
-Hi, Art. This is Pete in Portland. Hello, Pete on KEX. Yes. Hey, do you remember a couple of years ago, or last year, the U.S. Navy and the Turkish Navy were having a military exercise in the Mediterranean or the Bosporus, and one of our Sea Sparrow anti-aircraft missile launchers locked onto a Turkish ship, launched, and killed the captain and some of his crew.
+Hi, Art. This is Pete in Portland, listening
+
+[01:38:34] Art Bell:  
+Hello, Pete.
+
+[01:38:34] Caller 30 (Pete):  
+To you on KEX.
+
+[01:38:35] Art Bell:  
+Yes.
+
+[01:38:37] Caller 30 (Pete):  
+Hey, do you remember a couple of years ago, or last year, the U.S. Navy and the Turkish Navy were having a military exercise in the Mediterranean or the Bosporus, and one of our Sea Sparrow anti-aircraft missile launchers locked onto a Turkish ship, launched, and killed the captain and some of his crew.
 
 [01:38:57] Art Bell:  
 I do recall the incident. Yes, Pete.
@@ -1610,16 +1643,43 @@ Well, that remains to be seen. I I think that's also not going to be a culinary 
 Seattle, Washington.
 
 [01:51:21] Art Bell:  
-Seattle, Washington. Yeah. All right. Your radio is on, isn't it?
+Seattle, Washington?
+
+[01:51:23] Caller 35 (Edwin):  
+Yeah.
+
+[01:51:24] Art Bell:  
+All right. Your radio is on, isn't it?
 
 [01:51:27] Caller 35 (Edwin):  
 Yes, it is.
 
 [01:51:28] Art Bell:  
-Turn that sucker off. Okay. Those are the rules. Get that radio off. Not down, but off. Okay. Call us toll free at 1-800-618-8255. Now, see, you're going to blow it right away. You're not allowed to use your last name on there.
+Turn that...
+
+[01:51:28] Caller 35 (Edwin):  
+Turn it off?
+
+[01:51:29] Art Bell:  
+Turn that sucker off.
+
+[01:51:31] Caller 35 (Edwin):  
+Okay.
+
+[01:51:31] Art Bell:  
+Those are the rules. Get that radio off. Not down, but off.
+
+[01:51:35] Caller 35 (Edwin):  
+Okay.
+
+[01:51:36] Unknown Speaker 1:  
+Call us toll free at 1-800-618-8255.
+
+[01:51:41] Art Bell:  
+Now, see, you're going to blow it right away. You're not allowed to use your last name on the air.
 
 [01:51:44] Caller 35 (Edwin):  
-Oh, okay. My name's Edwin. Then.
+Oh, okay. My name's Edwin, then.
 
 [01:51:47] Art Bell:  
 Edwin. All right. We'll call you just Edwin. That's good.
@@ -1754,8 +1814,11 @@ Selling out our- If you like it so much over there, why don't you just stay?
 [01:57:48] Art Bell:  
 Well, I thought about it. That's it. That's it. We gotta go. Too bad. I would have enjoyed spending more time with the guy who thinks I'm the devil's toe jam.
 
-[01:59:14] Art Bell:  
-Speaking with the director, the directorship of all of Russian radio. There's no telling what I might have told him. We had a meeting; it's documented. We've got photographs; they're on the web. No, I couldn't have stayed. You know why? It's the bathrooms in Russia. Just couldn't handle. You know, this may seem silly, but I have always wondered. I saw a movie that I talked to you about the other day, called Executive Decision. I think it was that. I keep getting the title messed up. It was about the hijacking of a 747, and they used a stealth aircraft. I won't go into the whole thing, but it was really an action adventure movie of a hijacking of a 747. Really, really an exciting movie. And I'll bet you they never show those movies. Can you imagine if they would show those movies in flight? I'm sure they avoid them. I wonder who the airline censor is. There were several movies of that genre. I can't recall the title of one that was out about a year ago. But you never see them in flight, do you? They wouldn't dare show something like that in flight, would they? Or would they? I don't think so. So that means somewhere in the airlines, there has got to be a censor. Somebody who censors out all airline disaster movies. You imagine sitting down with your little airline meal, plugging in, and watching a story about a seven forty seven in trouble. I don't think so. I'm sure they censor them. Just a random thought. First-time caller line, you're on the air.
+[01:58:49] Ross Mitchell:  
+Call Art Bell toll free. West of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
+
+[01:59:11] Art Bell:  
+Oh, if my last caller only knew that I was over there speaking with the director, the directorship of all of Russian radio. There's no telling what I might have told him. We had a meeting; it's documented. We've got photographs; they're on the web. No, I couldn't have stayed. You know why? It's the bathrooms in Russia. Just couldn't handle. You know, this may seem silly, but I have always wondered. I saw a movie that I talked to you about the other day, called Executive Decision. I think it was that. I keep getting the title messed up. It was about the hijacking of a 747, and they used a stealth aircraft. I won't go into the whole thing, but it was really an action adventure movie of a hijacking of a 747. Really, really an exciting movie. And I'll bet you they never show those movies. Can you imagine if they would show those movies in flight? I'm sure they avoid them. I wonder who the airline censor is. There were several movies of that genre. I can't recall the title of one that was out about a year ago. But you never see them in flight, do you? They wouldn't dare show something like that in flight, would they? Or would they? I don't think so. So that means somewhere in the airlines, there has got to be a censor. Somebody who censors out all airline disaster movies. You imagine sitting down with your little airline meal, plugging in, and watching a story about a seven forty seven in trouble. I don't think so. I'm sure they censor them. Just a random thought. First-time caller line, you're on the air.
 
 [02:01:11] Caller 38:  
 Yes, sir. I'm calling about the flight eight hundred.
@@ -1991,6 +2054,9 @@ You understand what I'm saying?
 [02:15:51] Art Bell:  
 All right, listen on the air. But even 12 people that would expand. But even 12 people who would sit there and agree to cover up the fact that Americans had been killed by accident or worse yet, intentionally by some faction in the military. Well, I'll tell you that takes one active imagination.
 
+[02:16:42] Ross Mitchell:  
+Art Bell is taking calls on the wildcard line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
+
 [02:17:06] Art Bell:  
 Once again, here I am. Well, go figure. I'm always inevitably going to be wrong. I said they wouldn't show movies like this in flight. Here I am wrong. “Art, in response to your random thought, I think the other movie you were talking about was Wesley Snipes' Passenger 57.” Yup, that was it. All right. He goes on. “I thought it was amusing. You brought out the thought of playing it as an in-flight movie because my cousin came to visit us, saw it on their way up. She commented, said it wasn't exactly the kind of thing you want to be watching while you're on a plane.” I'll be a son of a gun. I, I would have bet Executive Decision, for example, or Passenger 57. Now, you just wouldn't want to see that when you're on an airplane, and I would have thought for sure that airline censors would have prevented it as an in-flight movie, but I guess not. Be like showing the Poseidon Adventure on a cruise ship experience.
 
@@ -2130,10 +2196,7 @@ Really, I you know I just fish that one out of nowhere just because I'm beginnin
 No, I would think just just spark would be you know probably enough. And if you had something as large as a you know know, number six or number eight blasting cap, or whatever the military would use, that that ought to do it. Other than trying to reconcile it with the eyewitness accounts, I think it's a darn good theory.
 
 [02:25:31] Art Bell:  
-I appreciate your call, sir. Thank you. I what I would like to do is hear from somebody in aviation about my theory. It's just one more to pile on to the piles that are out there already, and it's sort of a theory of desperation because they haven't found anything. They say. I mean, if it was a missile, it entirely possible is a missile. There should be impact evidence, much more impact evidence, and with a warhead ranging from five pounds on up, there should be plenty of explosive residue evidence as well, other than trace PETN or even trace nitroglycerin. So this is your non-expert theory. This is your talk show host theory. First-time caller line, you're on the air. Hello.
-
-[02:26:25] Art Bell:  
-Hello.
+I appreciate your call, sir. Thank you. I what I would like to do is hear from somebody in aviation about my theory. It's just one more to pile on to the piles that are out there already, and it's sort of a theory of desperation because they haven't found anything. They say. I mean, if it was a missile, it entirely possible is a missile. There should be impact evidence, much more impact evidence, and with a warhead ranging from five pounds on up, there should be plenty of explosive residue evidence as well, other than trace PETN or even trace nitroglycerin. So this is your non-expert theory. This is your talk show host theory. Mm-hmm. First-time caller line, you're on the air. Hello.
 
 [02:26:26] Caller 45 (Kevin):  
 Yes, Art.
@@ -2372,14 +2435,17 @@ That's an easy one. You would come toward me, my area, and then Area 51 up on th
 [02:35:12] Art Bell:  
 You know these new coins? Every state is going to be able to put whatever they want on them. I think here in Nevada, we should have a saucer on one side. The saucer coin from Nevada.
 
+[02:36:08] Ross Mitchell:  
+We continue with your calls to the Kingdom of Nye and Coast to Coast AM with Art Bell. Now here again is Art.
+
 [02:36:18] Art Bell:  
 I once knew a girl named Bright, who used to travel at the speed of light. She went out one day, in a relative way, and returned the previous night.
 
-[02:37:21] Art Bell:  
-Ah,
+[02:36:49] Unknown Speaker 2:  
+Come on, Dick. Tell me more about the B-2, Dick. Gets me hot, Dick. Tell me about the B-2. Tell me more about his speech, Dick. I want to know! Tell me all the secrets of the village, Dick. Come on, I want to know! Yes, yes, yes!
 
-[02:37:32] Art Bell:  
-The Pointer Sisters. It is exciting, isn't it? Both ways. Anyway, they are good, good girls. I'm Art Bell, and this is Coast to Coast AM. On the first-time caller line, you're on the air. Hello.
+[02:37:30] Art Bell:  
+Ha ha. Ah, the Pointer Sisters. It is exciting, isn't it? Both ways. Anyway, they are good, good girls. I'm Art Bell, and this is Coast to Coast AM. On the first-time caller line, you're on the air. Hello.
 
 [02:37:55] Caller 48:  
 Hey, Art, how you doing?
@@ -3088,26 +3154,62 @@ Cool.
 [03:04:59] Caller 56 (Keith):  
 The what I was wanting to ask you something I've been bothering myself and thought thinking of for several months now. A couple years ago, they did a survey here in Tennessee that said the public sector took home better pay.
 
-[03:05:15] Art Bell:  
+[03:05:16] Unknown Speaker 1:  
 First time callers, area 702-727-1222.
 
 [03:05:21] Caller 56 (Keith):  
-Here, that might change a little bit with all the million dollar jocks, but me and how every time Charlie calls you, he's paying for the line.
+Here, that might change a little bit with all them million dollar jocks, but being how every time Charlie calls you, he's paying for the line?
 
 [03:05:30] Art Bell:  
-No, every time Charlie calls, we're paying for the call because he uses the government phone.
+No, every time Charlie calls, we're...
+
+[03:05:33] Caller 56 (Keith):  
+He's on the wildcard line.
+
+[03:05:34] Art Bell:  
+We're paying for the call because he uses the government phone.
 
 [03:05:37] Caller 56 (Keith):  
-That's right. That's what. Yeah, that's the point. So you know, oh, you think he's using the government phone at work? Hell yes. Instead of Comal. That's because I guess that's not going to do me any good because he works.
+That's right. That's what. Yeah, that's the point. So you know, oh, you think he's using the government phone at work?
+
+[03:05:45] Art Bell:  
+Hell yes.
+
+[03:05:46] Caller 56 (Keith):  
+Instead of ca- Well...
+
+[03:05:47] Art Bell:  
+That's because he...
+
+[03:05:48] Caller 56 (Keith):  
+Then I guess that's not going to do me any good, because...
 
 [03:05:50] Art Bell:  
-He works, sir, for the U.S. Customs Service, and he's awake at this hour because he's working. So that tells you he's. You don't think he's running out to a phone booth, dude?
+He works.
+
+[03:05:50] Caller 56 (Keith):  
+I was just kind of...
+
+[03:05:51] Art Bell:  
+He works, sir, for the U.S. Customs Service, and...
+
+[03:05:54] Caller 56 (Keith):  
+Yeah.
+
+[03:05:54] Art Bell:  
+He's awake at this hour because he's working. So that tells you he's... You don't think he's running out to a phone booth, do you?
 
 [03:05:59] Caller 56 (Keith):  
-Fraud. Then we need to trace that and get this fool busted.
+Oh, that's fraud, then. We need to trace that and get this fool busted.
 
-[03:06:03] Art Bell:  
-He's breaking the law. Yeah. Look, by now they should have. If they were going to catch him, they should have caught him already.
+[03:06:04] Art Bell:  
+Ah...
+
+[03:06:04] Caller 56 (Keith):  
+He's breaking the law!
+
+[03:06:06] Art Bell:  
+Yeah. Look, by now they should have. If they were going to catch him, they should have caught him already.
 
 [03:06:10] Caller 56 (Keith):  
 Yeah, because they should be getting the bill, and they should be wondering where all this cost is going to.
@@ -3116,7 +3218,13 @@ Yeah, because they should be getting the bill, and they should be wondering wher
 Well, maybe you ought to be asking yourself why he hasn't been caught. The answer might be because he makes such pro-government calls.
 
 [03:06:24] Caller 56 (Keith):  
-For real, Darpa. If he was paying for it out of his own pocket, I'd be wanting to know who his long-distance carrier is so I can invest in him and get some of my money back.
+For real. But if he was paying for it out of his own pocket, I'd be wanting to know who his long-distance carrier is so I can
+
+[03:06:32] Art Bell:  
+Ha!
+
+[03:06:33] Caller 56 (Keith):  
+Invest in him and get some of my money back.
 
 [03:06:34] Art Bell:  
 I see.
@@ -3275,13 +3383,25 @@ That's about it. One more thing, because my show's ending.
 Okay, I'd like to say hello to my friend Scott, who's one of your most faithful fans. He's in the hospital. Get well soon.
 
 [03:11:51] Art Bell:  
-Get well soon, Scott. All right, I'm going to give you the honors, and we don't get them from Hawaii all the time. So tell them, well, you know what to tell him.
+Get well soon, Scott. All right, I'm going to give you the honors, and we don't get them from Hawaii all the time. So tell them, well, you know what to tell them.
 
 [03:11:59] Caller 58 (Vicky):  
 Good night, America.
 
 [03:12:02] Art Bell:  
-From from Hawaii. Good night, Hawaii. Yeah, that's right. Well, all right. Thank you. Take care.
+From from Hawaii. Good night, America.
+
+[03:12:04] Caller 58 (Vicky):  
+From Hawaii.
+
+[03:12:05] Art Bell:  
+Yeah, that's right. Well, all right.
+
+[03:12:06] Caller 58 (Vicky):  
+Thank you.
+
+[03:12:07] Art Bell:  
+Take care.
 
 [03:12:07] Caller 58 (Vicky):  
 Okay, you too, Art.
