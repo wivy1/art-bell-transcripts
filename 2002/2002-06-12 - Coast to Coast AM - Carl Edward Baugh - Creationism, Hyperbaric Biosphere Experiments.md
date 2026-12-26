@@ -49,10 +49,22 @@ I was listening to your program yesterday, and very interesting as usual.
 Nancy Lieder, Planet X.
 
 [00:24:39] Caller 1 (John):  
-Isn't that something? Yeah. You know, I was wondering. I heard about the effects and everything coming for our planet here, and what could happen to us and all, but was there anything mentioned about what might happen to our moon or, or maybe Mercury or Venus? Boy,
+Isn't that something?
+
+[00:24:40] Art Bell:  
+Yeah.
+
+[00:24:40] Caller 1 (John):  
+You know, I was wondering. I heard about the effects and everything coming for our planet here, and what could happen to us and all, but was there anything mentioned about what might happen to our moon or, or maybe Mercury or Venus?
 
 [00:24:53] Art Bell:  
-That's really you know, especially our moon. Now there's a really good question. It'll be millions of miles away, but between the sun and the Earth, yeah, yeah. Planet X coming in, so yeah, I didn't, I forgot, I didn't ask her about the moon. That's a pretty interesting question. Boy, what if it took the moon away? Then on top of all our other troubles, we wouldn't have any more tides,
+Boy, that's really you know, especially our moon. Now there's a really good question. It'll be millions of miles away, but between the sun and the Earth,
+
+[00:25:02] Caller 1 (John):  
+Yeah, yeah.
+
+[00:25:02] Art Bell:  
+Planet X coming in, so yeah, I didn't, I forgot, I didn't ask her about the moon. That's a pretty interesting question. Boy, what if it took the moon away? Then on top of all our other troubles, we wouldn't have any more tides,
 
 [00:25:13] Caller 1 (John):  
 Or even deflect the moon towards us. I mean, you know, that could cause some kind of pretty big collision.

@@ -359,7 +359,13 @@ Oh yeah, yeah.
 Now you can imagine a million things. You can imagine a dimensional portal of some sort. You can imagine time travelers. You can imagine I suppose even aliens. You can imagine a million different things, but you can't explain these things.
 
 [00:52:44] Brad Steiger:  
-Art, I'm going to take you back to 1939. I'm going to take you back to Hollywood. I'm going to take you off to see the wizard. And when Glinda appears, every time there is that big shiny ball, right? Okay. You see that ball. You see it coming closer, and then she touches blink.
+Art, I'm going to take you back to 1939. I'm going to take you back to Hollywood. I'm going to take you off to see the wizard. And when Glinda appears, every time there is that big shiny ball, right?
+
+[00:52:58] Art Bell:  
+Okay. Oh, yes.
+
+[00:52:58] Brad Steiger:  
+You just see that ball. You see it coming closer, and then she touches blink.
 
 [00:53:02] Art Bell:  
 That's right.
@@ -458,7 +464,13 @@ Maybe.
 Now when they, I did not the first night this entity appeared. I woke up in the middle of the night and here it is leaning over, waving its arms. All I see now. If someone in my field wakes up in the middle of the night and you see something in a robe moving its hands, you know you think a lot of things. So again, I should have you know metaphysical researcher or whatever, and I should have thought it was an angel. I should have thought it was a guy. But what I did was saying my home is invaded.
 
 [01:01:28] Art Bell:  
-Maybe we should just back up a little bit. You awoke to actually see the creature in a ball or not? No. Or how did this?
+Maybe we should just back up a little bit. You awoke to actually see the creature in a ball or not?
+
+[01:01:34] Brad Steiger:  
+No.
+
+[01:01:35] Art Bell:  
+Or how did this?
 
 [01:01:36] Brad Steiger:  
 Okay. I gotta see first. I had two visitations in a row, two nights, and the first night I jumped up and I arched back to just punch this entity as hard as I could, but this my blow was never delivered. I was like a balloon. I was suddenly all the energy was out of me, and at that time, you know, I'm pumping iron every day. I mean, I'm in really good shape. But this time of my life,
@@ -533,7 +545,13 @@ And what was the book supposed to be about?
 What the contemporary revelatory experience: how they or whomever, how a higher intelligence is trying to convey certain messages to it. I say it's been one of my best-selling books. It's the book that wherever I go, even today, it came out in '72 or '73. People still come up and say it changed their life. It gave them comfort. It gave them inspiration.
 
 [01:10:41] Art Bell:  
-Well, all right, give me some of it. I mean, what exactly? What are the motivations for not appearing, you know, in the famous White House lawn on the famous White House South Lawn or whatever, but conveying the information rather in the manner in which it is apparently conveyed? Yeah. You know. So what? Why?
+Well, all right, give me some of it. I mean, what exactly? What are the motivations for not appearing, you know, in the famous White House lawn on the famous White House South Lawn or whatever, but conveying the information rather in the manner in which it is apparently conveyed?
+
+[01:11:00] Brad Steiger:  
+Yeah.
+
+[01:11:01] Art Bell:  
+You know. So what? Why?
 
 [01:11:03] Brad Steiger:  
 Well, okay. This has a snapper ending to it.
@@ -1376,19 +1394,52 @@ Hello, Lee.
 Hi, Lee.
 
 [02:11:09] Caller 2 (Lee):  
-I'm in Indianapolis, and I've been listening a long time, but I had to call because recently I've been hearing a lot about the spheres or the ball.
+I'm in Indianapolis, and I've been listening a long time, but I had to call because recently I've been hearing a lot about the spheres or the
+
+[02:11:18] Art Bell:  
+Yes.
+
+[02:11:18] Caller 2 (Lee):  
+Ball.
 
 [02:11:19] Art Bell:  
-Yes. Yes.
+Yes.
+
+[02:11:19] Brad Steiger:  
+Mm-hmm.
 
 [02:11:19] Caller 2 (Lee):  
-Okay. About 10 years ago, when I was living in Washington D.C., right on Sixteenth Street, about twenty-four blocks from the White House, I was, I had my back to the wall that divides the kitchen from the living area, and my neighbor from down the hall and my 18-year-old daughter, we were all standing there in like a little conversation circle. In the middle of the conversation, we were talking about finding a bigger apartment, and all of a sudden, this ball at eye level, traveling, oh, I don't know, I guess you'd say about maybe 10 miles an hour. It's kind of hard to judge that, but it's moving, right? It comes from the direction of the window. When we first spotted it, it was coming from that direction. I didn't see it actually come through that window because I didn't spot it till it was actually in the room. You see what I'm saying? Right. My back was to it. Right. Okay. It comes around, goes between us. My daughter and the neighbor lady were across from me in our conversation. We were only a few feet apart, and I'm on one side. It's like it circled around me and then went out the kitchen window. And as we were talking, we all just stopped talking, kind of looked at it, looked at each other, and followed it with our eyes as it went out the kitchen window and said, "What was that?" I mean, it was like, but it didn't give us fear or anything. I didn't notice anything bluish, and I didn't see any monkeys in it. I saw an energy of light, a ball of energy and light.
+Okay. About 10 years ago, when I was living in Washington D.C., right on Sixteenth Street, about twenty-four blocks from the White House, I was, I had my back to the wall that divides the kitchen from the living area, and my neighbor from down the hall and my 18-year-old daughter, we were all standing there in like a little conversation circle. In the middle of the conversation, we were talking about finding a bigger apartment, and all of a sudden, this ball at eye level, traveling, oh, I don't know, I guess you'd say about maybe 10 miles an hour. It's kind of hard to judge that, but it's moving, right?
+
+[02:12:02] Brad Steiger:  
+Mm-hmm.
+
+[02:12:02] Caller 2 (Lee):  
+It comes from the direction of the window. When we first spotted it, it was coming from that direction. I didn't see it actually come through that window because I didn't spot it till it was actually in the room. You see what I'm saying?
+
+[02:12:16] Brad Steiger:  
+Right.
+
+[02:12:16] Caller 2 (Lee):  
+My back was to it.
+
+[02:12:17] Brad Steiger:  
+Right.
+
+[02:12:18] Caller 2 (Lee):  
+Okay. It comes around, goes between us. My daughter and the neighbor lady were across from me in our conversation. We were only a few feet apart, and I'm on one side. It's like it circled around me and then went out the kitchen window. And as we were talking, we all just stopped talking, kind of looked at it, looked at each other, and followed it with our eyes as it went out the kitchen window and said, "What was that?" I mean, it was like, but it didn't give us fear or anything. I didn't notice anything bluish, and I didn't see any monkeys in it. I saw an energy of light, a ball of energy and light.
 
 [02:13:00] Brad Steiger:  
 What color?
 
 [02:13:02] Caller 2 (Lee):  
-I just light. If anything, I'd say white or yellow. Okay. No blue, but you know what I attributed to at the time. I had to come back from California a few weeks before that and left my pet dog with a friend in California to keep as their pet. But they had to go to China, and so they had the dog boarded out with a friend of theirs. And when they came back, they told me the dog had escaped. Well, I went crazy calling all the dog pounds, humane society, everything I think of to try to locate my dog. Well, only no, he was never. She was never found. So I thought it just. I just it came to me like, well, maybe it was the spirit of my dog. You know, that's what I thought it was until I started listening to your show, and now everybody's seeing these balls. And you know, the funny thing is, not funny, haha, but
+I just light. If anything, I'd say white or yellow.
+
+[02:13:05] Brad Steiger:  
+Okay.
+
+[02:13:05] Caller 2 (Lee):  
+No blue, but you know what I attributed to at the time. I had to come back from California a few weeks before that and left my pet dog with a friend in California to keep as their pet. But they had to go to China, and so they had the dog boarded out with a friend of theirs. And when they came back, they told me the dog had escaped. Well, I went crazy calling all the dog pounds, humane society, everything I think of to try to locate my dog. Well, only no, he was never. She was never found. So I thought it just. I just it came to me like, well, maybe it was the spirit of my dog. You know, that's what I thought it was until I started listening to your show, and now everybody's seeing these balls. And you know, the funny thing is, not funny, haha, but
 
 [02:14:00] Brad Steiger:  
 Funny, strange.

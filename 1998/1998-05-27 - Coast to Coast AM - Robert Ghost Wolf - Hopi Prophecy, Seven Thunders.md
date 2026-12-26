@@ -2183,7 +2183,13 @@ And I have a quick comment and a question.
 Fire away.
 
 [02:55:28] Caller 16 (Peter):  
-Fire away. Mister Ghost Wolf. I have sort of an idea of clairvoyant, this sort of prophecies, more along the lines of four or five dimensional kinds of thinking. Have you ever heard that idea? Yes. And then the other comment was, have you ever heard of the author Alan Alford?
+Fire away. Mister Ghost Wolf. I have sort of an idea of clairvoyant, this sort of prophecies, more along the lines of four or five dimensional kinds of thinking. Have you ever heard that idea?
+
+[02:55:44] Robert Ghost Wolf:  
+Yes.
+
+[02:55:45] Caller 16 (Peter):  
+And then the other comment was, have you ever heard of the author Alan Alford?
 
 [02:55:50] Robert Ghost Wolf:  
 No, I'm not familiar.

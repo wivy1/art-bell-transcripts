@@ -85,7 +85,13 @@ Okay. Well -
 Anyway, a couple days later, I had to go get an MRI because they had this thing called hydrocephalus, fluid on the brain. So one night I woke up screaming, which means that the beings were there again, the extraterrestrials were back, and they took the implant out because I was scheduled, as I said, for an MRI. So of course it didn't show up on the MRI because they had taken it out. But I got one more quick thing, if I can.
 
 [00:25:15] Art Bell:  
-Well, I'm not sure you're finished. I mean, is that the end of the story? It's just there. Does it do anything? Does it cause you problems? Does it? No. What?
+Well, I'm not sure you're finished. I mean, is that the end of the story? It's just there. Does it do anything? Does it cause you problems? Does it?
+
+[00:25:22] Caller 1 (Dave):  
+No. No.
+
+[00:25:23] Art Bell:  
+What?
 
 [00:25:23] Caller 1 (Dave):  
 Nope, didn't do a thing. And I don't know how long it was there. You know, I only found out from the X-ray from my dentist. I mean, it could have been there for a long time, and I didn't know about it.
@@ -1295,7 +1301,13 @@ Yeah, I have a chemistry question to ask. Something's bothered me ever since I g
 Right.
 
 [02:31:29] Caller 26:  
-And you get end up you hook up your wires and then you get oh, what two inches of gas in one tube and one in the other, and they say you got two times hydrogen, one part oxygen, right? Okay. Okay, now hydrogen atoms are so much smaller than oxygen atoms. You know they got double. I don’t know what I want to say right now.
+And you get end up you hook up your wires and then you get oh, what two inches of gas in one tube and one in the other, and they say you got two times hydrogen, one part oxygen, right?
+
+[02:31:43] Art Bell:  
+Okay.
+
+[02:31:44] Caller 26:  
+Okay, now hydrogen atoms are so much smaller than oxygen atoms. You know they got double. I don’t know what I want to say right now.
 
 [02:31:56] Art Bell:  
 Why don't we try your question? What actually is your question?

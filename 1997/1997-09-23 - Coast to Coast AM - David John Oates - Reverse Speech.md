@@ -152,19 +152,55 @@ Yeah, I mean, it's just that was the very first two reversals off of him on this
 And I expect the Nevada State Athletic Commission to hand down a severe penalty, and I am here today to say I will not fight it. I only ask that it's not a penalty for life.
 
 [00:12:21] David John Oates:  
-And moving on from the rubber duck reversal, he says, "Yes, I'm not brave." Using that move. Oh. Using that move. Using that move.
+And moving on from the rubber duck reversal, he says, "Yes, I'm not brave."
+
+[00:12:26] Mike Tyson (recording):  
+Using that move.
+
+[00:12:28] Art Bell:  
+Oh.
+
+[00:12:29] Mike Tyson (recording):  
+Using that move. Using that move.
 
 [00:12:32] Art Bell:  
 Yeah, that was very clear.
 
 [00:12:33] David John Oates:  
-Right, and then he says straight after that, "Maybe I'll find the way." It helps find the way. It helps find the way. It helps find the way. Can you hear that? Underway. Can you hear that one? Okay.
+Right, and then he says straight after that, "Maybe I'll find the way."
+
+[00:12:39] Mike Tyson (recording):  
+It helps find the way. It helps find the way. It helps find the way.
+
+[00:12:45] David John Oates:  
+Can you hear that one okay?
 
 [00:12:46] Art Bell:  
 Yes.
 
 [00:12:47] David John Oates:  
-Yeah. Okay. And what I want to do now is run the whole lot backwards, and you'll hear those two reversals embedded amongst the gibberish. Yes, I'm not brave. Maybe I'll find the way. Right. Yep, underway. Yes, it's the same man. Isn't that bizarre? I'm now finishing with that. Did you hear those? Yes. Yeah. And see, that's how reverse speech occurs. You've got these quite short, sharp, incredible, quite short, sharp phrases in reverse. That is embedded amongst the backwards run tape, and that's literally how reverse speech works. Once every 10 or 15 seconds, you get these very clear and precise reversals mixed in amongst the backwards tapes. That is my claim is a reflection of what the person is thinking and feeling at the time of speaking. And let's run just two more on Mike Tyson to see how genuine his apology is.
+Yeah. Okay. And what I want to do now is run the whole lot backwards, and you'll hear those two reversals embedded amongst the gibberish. Yes, I'm not brave.
+
+[00:12:58] Art Bell:  
+Right.
+
+[00:12:58] David John Oates:  
+Maybe I'll find the way.
+
+[00:13:00] Art Bell:  
+All right.
+
+[00:13:01] Mike Tyson (recording):  
+Yep, underway. Yes, it's the same man. Isn't that bizarre? I'm now finishing with that.
+
+[00:13:11] David John Oates:  
+Did you hear those?
+
+[00:13:12] Art Bell:  
+Yes.
+
+[00:13:13] David John Oates:  
+Yeah. And see, that's how reverse speech occurs. You've got these quite short, sharp, incredible, quite short, sharp phrases in reverse. That is embedded amongst the backwards run tape, and that's literally how reverse speech works. Once every 10 or 15 seconds, you get these very clear and precise reversals mixed in amongst the backwards tapes. That is my claim is a reflection of what the person is thinking and feeling at the time of speaking. And let's run just two more on Mike Tyson to see how genuine his apology is.
 
 [00:13:46] Mike Tyson (recording):  
 To those of you who say I should never fight again, I can only say that I'm 31 years old in the prime of my career, and I have made it this far because I had no other way.
@@ -665,13 +701,19 @@ Okay. So here we have Brother Theron when he first came under your program.
 I am Brother Theron Ali. I am a member of the Nation of Islam.
 
 [00:44:13] David John Oates:  
-Okay. Speaking with fairly with some confidence forward, but in reverse he says, "I'll sit in shame." I'll sit in shame.
+Okay. Speaking with fairly with some confidence forward, but in reverse he says, "I'll sit in shame."
 
-[00:44:26] Art Bell:  
+[00:44:21] Brother Theron (recording):  
+I'll sit in shame. I'll sit in shame. I'll sit in shame.
+
+[00:44:26] David John Oates:  
+You hear that one okay?
+
+[00:44:27] Art Bell:  
 I'll sit in shame.
 
-[00:44:28] David John Oates:  
-I'll sit in shame. You hear that one? Okay. I'll sit in shame. Exactly. Now, why would he sit in shame? Well, because of let's look at his next reversal. I want to play, and that may answer some of this.
+[00:44:29] David John Oates:  
+Exactly. Now, why would he sit in shame? Well, because of let's look at his next reversal. I want to play, and that may answer some of this.
 
 [00:44:39] Art Bell:  
 All right.
@@ -1112,7 +1154,37 @@ Sure.
 Kids that maybe weren't great students or didn't have a great home life, or they were criminals already.
 
 [01:11:26] David John Oates:  
-And she, he, she says in reverse, "Dear demented girls." Dear demented girls. Oh, dear demented girls. Hear that one? Okay. Sure. Demented girls. And let me run that whole track backwards, and you'll hear the reversal amongst the gibberish. Yeah, listen to that, Mary. Yeah, hear that reversal amongst the gibberish. Dear demented girls, and do it. Yep. Did you hear that?
+And she, he, she says in reverse, "Dear demented girls."
+
+[01:11:30] Mark Fuhrman (recording):  
+Dear demented girls.
+
+[01:11:32] Art Bell:  
+Oh.
+
+[01:11:33] Mark Fuhrman (recording):  
+Dear demented girls.
+
+[01:11:34] David John Oates:  
+Hear that one okay?
+
+[01:11:35] Art Bell:  
+Sure.
+
+[01:11:35] Mark Fuhrman (recording):  
+Demented girls.
+
+[01:11:37] David John Oates:  
+And let me run that whole track backwards, and you'll hear the reversal amongst the gibberish.
+
+[01:11:41] Mark Fuhrman (recording):  
+Yeah, listen to that, Mary. Yeah, hear that reversal amongst the gibberish. Dear demented girls, and do it.
+
+[01:11:50] Art Bell:  
+Yep.
+
+[01:11:50] David John Oates:  
+Did you hear that?
 
 [01:11:51] Art Bell:  
 Oh, oh, yes, very clearly.
@@ -1928,10 +2000,37 @@ And you know, I mean, I still got more on Fuhrman to play. It depends on how you
 Well, you know what, Art? I think you're more prophetic than what you realize.
 
 [01:56:18] Art Bell (recording):  
-Prophetic? Yeah. If you say pathetic or prophetic.
+Prophetic?
 
-[01:56:22] David John Oates:  
-Prophetic. Yeah. And you're laughing, and backwards you say, "Broke us up, get us off." Broke us off, get us off. Broke us up. Broke us off, get us off. Broke us off, get us off. I think it refers. I don't know what refers to. You're laughing. You know, you're breaking up laughing, or whether you're still reflecting on the whole night that happened.
+[01:56:19] Lady of Knik (recording):  
+Because he... Yeah, because it says...
+
+[01:56:19] Art Bell (recording):  
+Did you say pathetic? Pathetic or prophetic?
+
+[01:56:22] Lady of Knik (recording):  
+Prophetic. Yeah.
+
+[01:56:25] David John Oates:  
+And you're laughing, and backwards you say, "Broke us up, get us off."
+
+[01:56:30] Art Bell (recording):  
+Broke us off, get us off.
+
+[01:56:32] David John Oates:  
+Broken us up.
+
+[01:56:33] Art Bell (recording):  
+Broke us off, get us off.
+
+[01:56:35] Art Bell:  
+Broken us...
+
+[01:56:36] Art Bell (recording):  
+Broke us off, get us off.
+
+[01:56:38] David John Oates:  
+I think it refers. I don't know what refers to. You're laughing. You know, you're breaking up laughing, or whether you're still reflecting on the whole night that happened.
 
 [01:56:47] Art Bell:  
 Yeah, I'm not sure either, but it was very clear.
@@ -2228,7 +2327,16 @@ Sorry.
 I was just laughing. The Mir is- I keep calling it an experiment in mortal terror.
 
 [02:19:00] David John Oates:  
-Oh really? Yes. And the reversal says shows this old bucket. Michelle wished to fly. Michelle wished to fly. Michelle wished to fly.
+Oh really?
+
+[02:19:01] Art Bell:  
+Yes.
+
+[02:19:01] David John Oates:  
+And the reversal says shows this old bucket.
+
+[02:19:04] Don Savage (recording):  
+Michelle wished to fly. Michelle wished to fly. Michelle wished to fly.
 
 [02:19:10] Art Bell:  
 They are presently trying to make up their mind whether they're going to risk another American on Mir or not, and there is no decision as of yet.

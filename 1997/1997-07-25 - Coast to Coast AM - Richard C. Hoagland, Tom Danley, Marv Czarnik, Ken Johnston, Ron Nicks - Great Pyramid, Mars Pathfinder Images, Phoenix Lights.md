@@ -149,7 +149,13 @@ Don't everybody speak twice. Well. Do you want to? Do you want to? We only have 
 Yes, I. In the process of doing the measurements, was in all of the chambers, and there is a tunnel that goes, oh gosh, I would guess about fifty feet at the time that I was there. And it's interesting that you bring up the possibility of a ceremony or something, because in two places in that tunnel, it is expanded out to be something like, well, a small room enough to get perhaps ten or twelve people in.
 
 [00:19:52] Art Bell:  
-Really? Yeah. You didn't note any artifacts of a celebration, did you?
+Really?
+
+[00:19:52] Tom Danley:  
+Yeah.
+
+[00:19:53] Art Bell:  
+You didn't note any artifacts of a celebration, did you?
 
 [00:19:57] Tom Danley:  
 No, no. At the time, it was strictly rough hewn stone.
@@ -1301,19 +1307,37 @@ In other words, you prefer raw data.
 Oh, yes, I prefer to look at the. There are enough questions to be asked by just looking at that photo alone. First of all, if we're in a catastrophic floodplain, we have
 
 [01:55:53] Richard C. Hoagland:  
-Wait, wait, wait, Ron. Yes, you mean the wide-angle color view.
+Wait, wait, wait, Ron.
+
+[01:55:54] Ron Nicks:  
+Yes.
+
+[01:55:54] Richard C. Hoagland:  
+You mean the wide-angle color view?
 
 [01:55:56] Ron Nicks:  
-Wide-angle colored view.
+Wide-angle colored view. Yes.
 
 [01:55:57] Art Bell:  
-Yes. Yes. All right, I'm looking at it as we speak.
+Yes. All right, I'm looking at it as we speak.
 
 [01:56:00] Ron Nicks:  
 All right. If you're in a catastrophic floodplain or a floodplain as huge as this one appears to be, first of all, it's kind of anomalous that you'd have two little bumps sticking up. That's not totally impossible, but from the natural standpoint, but I'm not sure exactly how that would occur. We'll have to make some assumptions. Assumptions are always up for debate. I recognize that, but I would assume that they very likely are the same material, if you will, if they're natural materials, they're probably the same material. If that is the case, then why is it that one is so pointed and one is so flat? If they've experienced the same catastrophe and they are so close together, that's kind of hard to explain.
 
 [01:56:39] Art Bell:  
-All right, I'm not a geologist. Yes. You are, but suppose one was very much larger than the other prior to the flood. Huh. Would that explain it?
+All right, I'm not a geologist.
+
+[01:56:41] Ron Nicks:  
+Yes.
+
+[01:56:42] Art Bell:  
+You are, but suppose one was very much larger than the other prior to the flood.
+
+[01:56:49] Ron Nicks:  
+Uh-huh.
+
+[01:56:49] Art Bell:  
+Would that explain it?
 
 [01:56:50] Ron Nicks:  
 Of course. It could be. There are. I've got another explanation. Perhaps the one that's flatter or appears to have more subdued edges, if edges, if you will, even though on closer inspection it really doesn't. But at first glance, it looks like it may have more subdued edges. It's more like a mesa as opposed to a peak.
@@ -1328,10 +1352,58 @@ You might say, as a geologist, well maybe that one's older. Maybe that one is, y
 It really does.
 
 [01:57:49] Ron Nicks:  
-And I said the one on the left. If you really look at it carefully, there's some fascinating things to see because again I look for anomalies and discontinuities. Come down the slope of the left side of the left peak, and you'll see a break in slope. Now that break in slope is very typical of the sorts of things you have in arid terrains with alluvial fans. I'm very familiar with those. Spent almost a decade in the Las Vegas Valley around Frenchman's Sunrise, the Bird Spring Range, and all the rest of them mapping details in alluvial fans. Gosh, who do we know that lives there? Yes. Well, anyhow, if you take a look at that break in slope, continue on down at the angle of the hill. Don't follow the break and slope. You can see that the line continues straight on down below what is the horizon there. Yes. Now that portion that is makes up the horizon right at that break and slope. Kind of remember that. Go take a look now at the map view of the lander site. All right. If you look at the map view, you will notice some dark coloration, kind of around. Let's look at the Twin Peaks area around to the left and around underneath the Twin Peaks and then kind of off into the upper right. A sort of a slightly darker streak in that photo. Yes. You see that? I do. That then if you consider well, now that probably is debris, if you will, splashed up onto there from this catastrophic flood. You can then go back and say, oh well, I can see now in the go back up to the color photo and look at the left edge. You can see how yes, it looks like this stuff is plastered up against what would be like the back side of the a pyramid, more like a Giza pyramid, the upstream side, yeah, right. It's more pointed, very much like a Giza pyramid would be, and that angle is just as straight as it can be, and it continues on down below the horizon.
+And I said the one on the left. If you really look at it carefully, there's some fascinating things to see because again I look for anomalies and discontinuities. Come down the slope of the left side of the left peak, and you'll see a break in slope. Now that break in slope is very typical of the sorts of things you have in arid terrains with alluvial fans. I'm very familiar with those. Spent almost a decade in the Las Vegas Valley around Frenchman's Sunrise, the Bird Spring Range, and all the rest of them mapping details in alluvial fans.
+
+[01:58:21] Richard C. Hoagland:  
+Gosh, who do we know that lives there?
+
+[01:58:23] Ron Nicks:  
+Yes. Well, anyhow, if you take a look at that break in slope, continue on down at the angle of the hill. Don't follow the break and slope. You can see that the line continues straight on down below what is the horizon there.
+
+[01:58:39] Art Bell:  
+Yes.
+
+[01:58:40] Ron Nicks:  
+Now that portion that is makes up the horizon right at that break and slope. Kind of remember that. Go take a look now at the map view of the lander site.
+
+[01:58:52] Art Bell:  
+All right.
+
+[01:58:53] Ron Nicks:  
+If you look at the map view, you will notice some dark coloration, kind of around. Let's look at the Twin Peaks area around to the left and around underneath the Twin Peaks and then kind of off into the upper right. A sort of a slightly darker streak in that photo.
+
+[01:59:10] Art Bell:  
+Yes.
+
+[01:59:11] Ron Nicks:  
+You see that?
+
+[01:59:11] Art Bell:  
+I do.
+
+[01:59:12] Ron Nicks:  
+That then if you consider well, now that probably is debris, if you will, splashed up onto there from this catastrophic flood. You can then go back and say, oh well, I can see now in the go back up to the color photo and look at the left edge. You can see how yes, it looks like this stuff is plastered up against what would be like the back side of the a pyramid, more like a Giza pyramid.
+
+[01:59:40] Richard C. Hoagland:  
+The upstream side.
+
+[01:59:41] Ron Nicks:  
+The upstream side, yeah.
+
+[01:59:43] Art Bell:  
+Right.
+
+[01:59:43] Ron Nicks:  
+It's more pointed, very much like a Giza pyramid would be, and that angle is just as straight as it can be, and it continues on down below the horizon.
 
 [01:59:50] Art Bell:  
-You are correct. It looks exactly. I can see it now.
+You are correct.
+
+[01:59:52] Ron Nicks:  
+Yes.
+
+[01:59:52] Art Bell:  
+It looks exactly. I can see it now.
 
 [01:59:54] Ron Nicks:  
 That's right. As does the one on the right side of the right pyramid. It continues below the horizon also.

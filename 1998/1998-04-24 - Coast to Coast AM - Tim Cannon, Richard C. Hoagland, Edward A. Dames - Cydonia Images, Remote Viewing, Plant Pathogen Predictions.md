@@ -1115,25 +1115,61 @@ That's right. We used the frame that it appeared that from frame to frame that t
 I'm ready.
 
 [02:05:19] Edward A. Dames:  
-Okay, this is what we got. The you're familiar with an Etch A Sketch, the toy,
+Okay, this is what we got. The you're familiar with an Etch A Sketch, the toy, an Etch A Sketch?
 
 [02:05:28] Art Bell:  
-An Etch A Sketch? No, I'm not.
+No, I'm not.
 
 [02:05:29] Edward A. Dames:  
 We use
 
 [02:05:30] Art Bell:  
-Oh yes, I yes
+Oh yes, I... yes, I am.
 
 [02:05:32] Edward A. Dames:  
-I two little knobs. Yes, the line is drawn.
+Turn the two little knobs and
+
+[02:05:33] Art Bell:  
+Yes. Yes.
+
+[02:05:34] Edward A. Dames:  
+The line is drawn.
 
 [02:05:34] Art Bell:  
 I recall.
 
 [02:05:35] Edward A. Dames:  
-Okay, it's a two dimensional type of a pictographic toy. Think of a television set does the same thing. There's an electron gun and it scans and raps back and forth. You think that you're seeing a moving picture, but all you're seeing are these lines that are moving very rapidly back and forth, creating the illusion of a flat moving picture, right? Right. Okay. Now I want you to think of a three-dimensional Etch A Sketch or a three-dimensional television, very much like an electron cloud around an atom. Yes. The electron orbits the atom, but it actually takes on the idea of a cloud, an electron cloud, and it moves so fast it gives us the illusion in an electron microscope of being just a cloud. Well, that's what your UFO was. It really was. Cloud. It really was an alien object, but it took on the appearance of a saucer. In fact, it was created by the same tool that is used to construct the crop circles: a small sphere about a foot and a half in diameter, moving very, very rapidly, very so rapidly that it create and in an Etch A Sketch fashion to etch out in the air this idea of a saucer in three dimensions.
+Okay, it's a two dimensional type of a pictographic toy. Think of a television set does the same thing. There's an electron gun and it scans and raps back and forth. You think that you're seeing a moving picture, but all you're seeing are these lines that are moving very rapidly back and forth, creating the illusion of a flat moving picture, right?
+
+[02:06:01] Art Bell:  
+Right.
+
+[02:06:02] Edward A. Dames:  
+Okay. Now I want you to think of a three-dimensional Etch A Sketch or a three-dimensional television,
+
+[02:06:09] Art Bell:  
+Okay.
+
+[02:06:09] Edward A. Dames:  
+Very much like an electron cloud
+
+[02:06:12] Art Bell:  
+Okay.
+
+[02:06:12] Edward A. Dames:  
+Around an atom.
+
+[02:06:13] Art Bell:  
+Yes.
+
+[02:06:14] Edward A. Dames:  
+The electron orbits the atom, but it actually takes on the idea of a cloud, an electron cloud, and it moves so fast it gives us the illusion in an electron microscope of being just a cloud. Well, that's what your UFO was. It really was.
+
+[02:06:30] Art Bell:  
+Cloud.
+
+[02:06:31] Edward A. Dames:  
+It really was an alien object, but it took on the appearance of a saucer. In fact, it was created by the same tool that is used to construct the crop circles: a small sphere about a foot and a half in diameter, moving very, very rapidly, very so rapidly that it create and in an Etch A Sketch fashion to etch out in the air this idea of a saucer in three dimensions.
 
 [02:07:04] Art Bell:  
 Oh wow, that's remarkable.

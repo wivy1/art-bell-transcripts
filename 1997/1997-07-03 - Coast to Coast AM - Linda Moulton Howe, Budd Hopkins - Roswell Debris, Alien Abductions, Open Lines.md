@@ -135,7 +135,13 @@ Time compression.
 That's right.
 
 [00:26:28] Linda Moulton Howe:  
-Now I understand, and that it's a sorry state, isn't it? Yes. When the military has to reach for those kinds of phrases to try to explain what is their third effort to explain something in which they are actually admitting there were bodies. That's another irony of all this.
+Now I understand, and that it's a sorry state, isn't it?
+
+[00:26:33] Art Bell:  
+Yes.
+
+[00:26:33] Linda Moulton Howe:  
+When the military has to reach for those kinds of phrases to try to explain what is their third effort to explain something in which they are actually admitting there were bodies. That's another irony of all this.
 
 [00:26:44] Art Bell:  
 Well, time compression probably came straight from military intelligence.
@@ -474,10 +480,22 @@ Yeah. They're out of business. All right, Budd, hold on. We're at the bottom of 
 Ah, stick around. I guarantee we will take your breath away. There's no question about it. Right now, with me is Budd Hopkins. He'll be back in a moment. His latest book is *Witnessed*, and we're going to roll over that one more time. I mean, the story he's telling in that book that'll take your breath away, all right. Oh gosh, how that could have occurred and that information have been gathered and not have become public before now is incredible. Anyway, very quickly, let me note for my audience that my book, The Quickening, the one I talked about a little while ago with Budd, is going to be generally available in stores in late August and early September nationwide. And we are now at the final, and I mean the final opportunity for you to get a signed first edition copy of the book. What's going to happen is now through Dreamland this coming Sunday with, by the way, Colonel Philip Corso, you can get a signed first edition copy. After that, forget it. I'm done signing. I'm done. I'm done. I'm done. So if you want one, you've got to order between now and Sunday. That's the cutoff time. Then there may be a period of time when the book will not be available at all because it'll be basically sold out. They'll go into another printing and it will be available nationwide. And so I just wanted to get all that out.
 
 [01:09:02] Art Bell:  
-Back now to Roswell, where there is a gathering of the Eagles, and one of them is Budd Hopkins, whose name you should know very well. Indeed, wrote Intruders, Missing Time, and now this incredible new book called Witnessed. Budd, from Salt Lake City, I've got a fax here, begging you, and I have to recall a lot of the audience is younger, asks, "What is a foo fighter?"
+Back now to Roswell, where there is a gathering of the Eagles, and one of them is Budd Hopkins, whose name you should know very well. Indeed, wrote Intruders, Missing Time, and now this incredible new book called Witnessed. Budd, from Salt Lake City, I've got a fax here, begging you, and I have to recall a lot of the audience is younger,
+
+[01:09:22] Budd Hopkins:  
+Mm-hmm.
+
+[01:09:23] Art Bell:  
+Asks, "What is a foo fighter?"
 
 [01:09:26] Budd Hopkins:  
-What is a foo fighter? Okay. Well, during World War II, both in the Pacific Theater and the European Theater, American pilots reported these objects coming up near their planes that ranged in size and being quite small, maybe a you know a foot or two across all the way up to very very large discs. Sometimes they seem to be light. Sometimes they seem to be solid objects, especially at daytime. These things would almost attach themselves to the wing tips of the planes and fly along and then zoom away. And there was a comic strip at the time called Smokey Stover. And one of the sayings in the comic strip was, "Where there's smoke, there's foo," which F E U, the French word for fire. So these things were somehow called foo fighters, and that was spelled F O, usually instead of the French spelling.
+What is a foo fighter?
+
+[01:09:28] Art Bell:  
+Uh-huh.
+
+[01:09:28] Budd Hopkins:  
+Okay. Well, during World War II, both in the Pacific Theater and the European Theater, American pilots reported these objects coming up near their planes that ranged in size and being quite small, maybe a you know a foot or two across all the way up to very very large discs. Sometimes they seem to be light. Sometimes they seem to be solid objects, especially at daytime. These things would almost attach themselves to the wing tips of the planes and fly along and then zoom away. And there was a comic strip at the time called Smokey Stover. And one of the sayings in the comic strip was, "Where there's smoke, there's foo," which F E U, the French word for fire. So these things were somehow called foo fighters, and that was spelled F O, usually instead of the French spelling.
 
 [01:10:23] Art Bell:  
 So that was the explanation for flying discs then.
@@ -1085,7 +1103,13 @@ Well, that may be it, and that's as good a thinking as anybody else's. In other 
 All right, I want to remind the audience I am holding one line open exclusively for anybody in Roswell. And I kind of get want to get a feel. I've already begun to do that a little bit with some of the callers for how it's going in Roswell, how it feels, the anticipation, all the rest of it. Any of the investigators down there, east of the Rockies, you're on the air. Hi.
 
 [01:58:47] Caller 10:  
-Hello, Art. How are you, sir? Okay. Let me just change the. Not that you have a specific topic.
+Hello, Art. How are you, sir?
+
+[01:58:49] Art Bell:  
+Okay.
+
+[01:58:50] Caller 10:  
+Let me just change the. Not that you have a specific topic.
 
 [01:58:53] Art Bell:  
 No, I don't. Whatever you want to talk about.
@@ -1097,16 +1121,40 @@ Have you seen the movie appropriately titled Strange Days?
 Ah, you know it's funny that you should mention that. I just saw it.
 
 [01:59:05] Caller 10:  
-And what did you think? I really enjoyed it. It was really good, wasn't it? Yes. Of course, we can't go on about it for all the listeners who haven't seen it, but we obviously recommend it.
+And what did you think?
+
+[01:59:07] Art Bell:  
+I really enjoyed it.
+
+[01:59:08] Caller 10:  
+It was really good, wasn't it?
+
+[01:59:10] Art Bell:  
+Yes.
+
+[01:59:10] Caller 10:  
+Of course, we can't go on about it for all the listeners who haven't seen it, but we obviously recommend it.
 
 [01:59:15] Art Bell:  
-Right. Yes, I do, and we should not go on about it. I hate people who ruin movies. I'm not one of them.
+Right. Yes, I do, and we should not go on about it. I hate people who ruin movies.
 
 [01:59:21] Caller 10:  
 I'm not one of them.
 
+[01:59:22] Art Bell:  
+Uh-huh.
+
+[01:59:22] Caller 10:  
+I'm not one of them.
+
 [01:59:23] Art Bell:  
-There are people who compulsively ruin movies. I've got. I mean, they cannot resist ruining movies, and I have thrown such people out of rooms. In fact, out of my house.
+There are people who compulsively ruin movies.
+
+[01:59:26] Caller 10:  
+I've got...
+
+[01:59:26] Art Bell:  
+I mean, they cannot resist ruining movies, and I have thrown such people out of rooms. In fact, out of my house.
 
 [01:59:34] Caller 10:  
 I would put Strange Days and Seven in the same category as. I don't know how to describe it, but does that make sense putting those two?

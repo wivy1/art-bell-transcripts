@@ -254,16 +254,28 @@ I tried calling you, and you had your special line about people being attacked.
 Right, I understand. Very busy. What did it feel like when this happened?
 
 [00:30:59] Caller 4:  
-The only way I can describe this, and this is going to sound kind of corny, okay, but take your most pleasurable intimate experience, right, and multiply it by ten.
+The only way I can describe this, and this is going to sound kind of corny, okay, but take your most pleasurable intimate experience,
+
+[00:31:11] Art Bell:  
+Right.
+
+[00:31:12] Caller 4:  
+And multiply it by ten.
 
 [00:31:14] Art Bell:  
-Really? Okay.
+Really?
 
 [00:31:15] Caller 4:  
-And it was just like, oh my god! And the minute I felt like it went completely through me, the cat took off and went upstairs. Okay. Well, we were we've been in here now.
+Okay. And it was just like, oh my god! And the minute I felt like it went completely through me, the cat took off and went upstairs. Okay. Well, we were we've been in here now.
 
 [00:31:26] Art Bell:  
-Well, I mean, you think about it. Sex is being real close to somebody, right? Yeah. But somebody actually going all the way through you-that's got to be really intimate.
+Well, I mean, you think about it. Sex is being real close to somebody, right?
+
+[00:31:29] Caller 4:  
+Yeah.
+
+[00:31:30] Art Bell:  
+But somebody actually going all the way through you-that's got to be really intimate.
 
 [00:31:35] Caller 4:  
 It was just-I mean, it-it was awesome. Okay, and we've been in here now almost 10 years, and unfortunately, Canasta passed away about two years ago.
@@ -1748,7 +1760,13 @@ Yeah,
 I'm going to ask how you're supporting yourself now. The FBI or the federal government does not stop you from doing this kind of work.
 
 [02:24:57] Kevin Mitnick:  
-Well, actually, I have a get this. I have a condition of release that says I can't act as an advisor or a consultant to anyone that uses a computer. What? Yes. Yeah. Without getting permission from the government. So essentially, I can't do any type of employment or engage in any type of employment opportunity without permission of the government. In fact, it really became an issue a year ago when I was being offered positions, writing articles, and doing a lot of public speaking on computer security issues, and the government, the probation department interpreted my condition of supervised release, meaning I can't speak about or write about technology that it's prohibited.
+Well, actually, I have a get this. I have a condition of release that says I can't act as an advisor or a consultant to anyone that uses a computer.
+
+[02:25:05] Art Bell:  
+What?
+
+[02:25:06] Kevin Mitnick:  
+Yes. Yeah. Without getting permission from the government. So essentially, I can't do any type of employment or engage in any type of employment opportunity without permission of the government. In fact, it really became an issue a year ago when I was being offered positions, writing articles, and doing a lot of public speaking on computer security issues, and the government, the probation department interpreted my condition of supervised release, meaning I can't speak about or write about technology that it's prohibited.
 
 [02:25:40] Art Bell:  
 Good Lord!

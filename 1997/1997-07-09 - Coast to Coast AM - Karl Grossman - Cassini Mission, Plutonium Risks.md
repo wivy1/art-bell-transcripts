@@ -1772,7 +1772,13 @@ This is Dale from Lake Stevens, Washington.
 That's better.
 
 [02:08:46] Caller 18 (Dale):  
-I'm right here near Tulalip. Where that lady called from? Yes. And my lights did go out. Strange thing was.
+I'm right here near Tulalip, where that lady called from.
+
+[02:08:51] Art Bell:  
+Yes.
+
+[02:08:52] Caller 18 (Dale):  
+And my lights did go out. Strange thing was.
 
 [02:08:55] Art Bell:  
 Your lights went out too.

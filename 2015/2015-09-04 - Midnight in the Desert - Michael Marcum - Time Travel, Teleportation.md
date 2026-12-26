@@ -611,7 +611,13 @@ Yeah, so so the power company gets their transformers back. You go away for sixt
 Yeah, my former employer thought I contaminated his plant with PCBs, so that's I don't think he wanted me to come back after that. So...
 
 [00:42:31] Art Bell:  
-All right, so that's the early Madman story, and I of course I thought, and I called you Madman because I was convinced you were going to absolutely fry yourself alive and turn into a French fry. There are other people who have been involved in time travel, Mike, that I've had on the show, and honest to God, Mike, they're gone. I don't know where they are, whether it's Titor or Anderson, others that we've had on the show, they're gone. I mean, they're gone. Can't find them. Anyway, so we need to come up to date from the story back then. I know that after I did the show with you, you gave out your phone number and address and stuff on the air, right? Yeah. And by the way, that was you. You volun you volunteered to do that. Remember?
+All right, so that's the early Madman story, and I of course I thought, and I called you Madman because I was convinced you were going to absolutely fry yourself alive and turn into a French fry. There are other people who have been involved in time travel, Mike, that I've had on the show, and honest to God, Mike, they're gone. I don't know where they are, whether it's Titor or Anderson, others that we've had on the show, they're gone. I mean, they're gone. Can't find them. Anyway, so we need to come up to date from the story back then. I know that after I did the show with you, you gave out your phone number and address and stuff on the air, right?
+
+[00:43:19] Michael Marcum:  
+Yeah.
+
+[00:43:20] Art Bell:  
+And by the way, that was you. You volunteered to do that. Remember?
 
 [00:43:24] Michael Marcum:  
 Yeah. Yeah.

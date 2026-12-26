@@ -679,13 +679,25 @@ Or the scripts were completed before the strike started.
 I see. All right. All right. Let's get to the two hours in question now. I'd really like to know what went on during those two hours.
 
 [01:03:42] Whitley Strieber:  
-Okay. Well, we were in a in Santa Monica where we have we borrow an apartment in Santa Monica from friends when we're living when we're here and or there. I'm not there now, but when we are there, and we went to bed about 11:30, and the first thing that happened was I had an urge to read something from The Key, and which was unusual because I really don't pick up The Key very often. I you know I was I'm aware of what's in The Key. Obviously, I've read it and written it and been having involved in my life for years, but I read this material and I had almost immediately afterwards I had an intense desire to meditate. That was quite similar to what, although it didn't occur to me until afterwards. But it used to be, I would literally be called by the visitors to meditate and to go into the meditation room I had when we had our cabin in upstate New York nightly, sometimes three or four times a night. And I didn't realize this was the same thing, but I went and I meditated for a while, and it was a perfectly nice, it was a very powerful meditation. It was a very physical, strong meditation. And then I went back to bed. I woke up quite agitated at about two o'clock in the morning. I couldn't sleep. I at two. I was writing business emails at 2:17 because I. The next morning, I looked on the emails I had written and I saw the time. I was sitting in there writing these business emails at 2:17.
+Okay. Well, we were in a in Santa Monica where we have we borrow an apartment in Santa Monica from friends when we're living when we're here and or there. I'm not there now, but when we are there, and we went to bed about 11:30, and the first thing that happened was I had an urge to read something from The Key, and which was unusual because I really don't pick up The Key very often. I you know I was I'm aware of what's in The Key. Obviously, I've read it and written it and been having involved in my life for years, but I read this material and I had almost immediately afterwards I had an intense desire to meditate. That was quite similar to what, although it didn't occur to me until afterwards. But it used to be, I would literally be called by the visitors to meditate and to go into the meditation room I had when we had our cabin in upstate New York nightly, sometimes three or four times a night. And I didn't realize this was the same thing, but I went and I meditated for a while, and it was a perfectly nice, it was a very powerful meditation. It was a very physical, strong meditation. And then I went back to bed. I woke up quite agitated at about two o'clock in the morning. I couldn't sleep. I at two. I was writing business emails at 2:17 because I. The next morning, I looked on the emails I had written and I saw the time.
+
+[01:05:26] Art Bell:  
+Okay.
+
+[01:05:26] Whitley Strieber:  
+I was sitting in there writing these business emails at 2:17.
 
 [01:05:28] Art Bell:  
-All right, so we know you weren't asleep then,
+All right, so we know you weren't asleep then.
 
 [01:05:30] Whitley Strieber:  
-Right? Okay. Then I had a got into bed, and I had a. It was like it was not the bed I had been lying in a few moments before. Like as if I had gotten into another bed, and was there, but we had dogs. We don't have any dogs, and there were dogs there. And what the hell could this have been? I wasn't asleep, and there were dogs, and it scared the Dickens out of me because you know there's not supposed to be any dogs in here at all. Nobody has dogs in this place.
+Right.
+
+[01:05:31] Art Bell:  
+All right.
+
+[01:05:31] Whitley Strieber:  
+Okay. Then I had a got into bed, and I had a. It was like it was not the bed I had been lying in a few moments before. Like as if I had gotten into another bed, and was there, but we had dogs. We don't have any dogs, and there were dogs there. And what the hell could this have been? I wasn't asleep, and there were dogs, and it scared the Dickens out of me because you know there's not supposed to be any dogs in here at all. Nobody has dogs in this place.
 
 [01:06:14] Art Bell:  
 Was this more or less immediately?

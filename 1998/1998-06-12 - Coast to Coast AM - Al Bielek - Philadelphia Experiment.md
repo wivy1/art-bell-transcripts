@@ -1013,7 +1013,19 @@ If I wanted to run about another half hour, we could do that.
 Sounds good to me. Just about exactly right. In fact, all right, stay right where you are. My guest is Al Bielek, a survivor of the Philadelphia Experiment. Now, once Al is gone, in fact, we'll ask when we come back. I don't think there will be anybody else to tell the story you're hearing tonight. To get a copy of this tape, you can call 1-800-917-4278. That's 1-800-917-4278. Die? Who will be left to tell this story?
 
 [01:17:44] Al Bielek:  
-That's a very good question. I know specifically of one other person who was on board the Eldridge at that time. He was one of the officers who was below deck. He is still alive, but his memory is starting to fail. He's in his mid 80s, and you also speaking of age. You had a question you wanted me to answer about how could I have been on the others if I'm only 71? Of course. Well, the answer is I am not just 71. I was not born in 1927, as my birth certificate as Al Bielek says. There was a lot of research. No, she says to me very clearly, there was an Al Bielek, but that Al Bielek is not me. I was born in 1916, 4th of August. Consequently, I would be 81 today, which would put it in the right category.
+That's a very good question. I know specifically of one other person who was on board the Eldridge at that time. He was one of the officers who was below deck. He is still alive, but his memory is starting to fail. He's in his mid 80s, and you also speaking of age. You had a question you wanted me to answer about
+
+[01:18:09] Art Bell:  
+That's right.
+
+[01:18:10] Al Bielek:  
+How could I have been on the Eldridge if I'm only 71?
+
+[01:18:12] Art Bell:  
+Of course.
+
+[01:18:13] Al Bielek:  
+Well, the answer is I am not just 71. I was not born in 1927, as my birth certificate as Al Bielek says. There was a lot of research. No, she says to me very clearly, there was an Al Bielek, but that Al Bielek is not me. I was born in 1916, 4th of August. Consequently, I would be 81 today, which would put it in the right category.
 
 [01:18:38] Art Bell:  
 Yeah, that's right.
@@ -1022,7 +1034,13 @@ Yeah, that's right.
 Because I would have been 27 at the time of the test, and Brother Duncan was born Experiment. Duncan was born there, 1917. About seven months later, same father, two different mothers, and it is a very. I'll have to give a very brief synopsis of what happened. After the experiment failed, I was eventually transferred at the request of John von Neumann. I was working on the bomb project at Los Alamos to Los Alamos myself with my family. I had a wife and a young son at that point, and I was there from July '44 to July '47. And through the fact that I had full access to the black wall, as they called it, quite legally, to write a classified report on the development of the atomic bomb, I also found some other things in there referring to other projects which had nothing to do with the bomb or the Philadelphia Experiment, and I started talking about it, even though it was within classified personnel circles. I raised a lot of nasty questions, and finally the axe descended, and I was removed from Los Alamos on the Fourth of July, 1947. Transferred to Washington, expecting a court martial, did not have it. Was transferred from that point to Port Hueneme, a new assignment. There's a Navy base there, which is quite true. It was a Navy base, it's still there, but I do not know if it's active today. And terms at the end of World War II submarine pen entrances. And there I was again reactivated, shall we say, by Montauk, by no way to find people. I was pulled up into 1983, and very cheerful von Neumann told me what they were going to do to me. He says they want to eliminate you as apparently a threat to someone, so they're going to strip you of your life memories. They said camera and they're going to age regress you down to the size of a young infant, plug you into another family in the past with another name, and hope that you never remember any part of it. Of course, the idea was if I did remember any part of it, I would probably be considered a little bit on the another side because nothing would fit. Well, I grew up as Al Bielek, not knowing any better. And in 1988, my memories were recovered when I saw the Philadelphia Experiment movie for the first time, and I was in that Saturday night in January of '88. I may have been around, but I did not see it when it was in the movie houses in 1984. I saw it as a video on HBO one Saturday night.
 
 [01:21:05] Art Bell:  
-All right, I've got some people that would like to talk to you, but I've got also one pretty harsh question. I mean, there are a lot of skeptics about this. You know that, Al? Yes. Here's one from Sunnyvale, California, named Bruce, who says, "You know, maybe I've watched too many X-Files movies series. Maybe I'm too cynical. But could Al's memory be the result of hallucinations brought on by drugs or other artificial influence, unknowingly given to him?
+All right, I've got some people that would like to talk to you, but I've got also one pretty harsh question. I mean, there are a lot of skeptics about this. You know that, Al?
+
+[01:21:13] Al Bielek:  
+Yes.
+
+[01:21:14] Art Bell:  
+Here's one from Sunnyvale, California, named Bruce, who says, "You know, maybe I've watched too many X-Files movies series. Maybe I'm too cynical. But could Al's memory be the result of hallucinations brought on by drugs or other artificial influence, unknowingly given to him?
 
 [01:21:35] Al Bielek:  
 Well, it's a good question and a fair question. The answer to that is no. A, I've never been on drugs, the booze, and the tar, isn't that sort of thing? Number two, a number of people have identified me as Ed Cameron. One was, I said, the same Mister Allen Bachelor, who, on a conference call quite some years ago in '91, never having met him personally, on a conference call because he knew a lot about the Philadelphia Experiment and Preston Nichols set it up, he identified me eventually as Ed Cameron from my voice.
@@ -1280,10 +1298,34 @@ Listening to you on KTRH 740 AM.
 Yes, sir.
 
 [01:37:07] Caller 9 (Eric):  
-Very frustrating hour for me. I was the one who called earlier about Carl Allen. Carl Allen. The strangest thing, Art. You're not going to believe this, but you put me on hold the first time, and I heard a click, and then another click, and then I heard a ringtone. Really? Yeah. And then all of a sudden the operator comes on saying, "If you like it, if you like it, know what? And then you put me on hold again, and then it happened again.
+Very frustrating hour for me. I was the one who called earlier about Carl Allen.
+
+[01:37:12] Art Bell:  
+Carl Allen.
+
+[01:37:14] Caller 9 (Eric):  
+The strangest thing, Art. You're not going to believe this, but you put me on hold the first time, and I heard a click, and then another click, and then I heard a ringtone.
+
+[01:37:24] Art Bell:  
+Really?
+
+[01:37:25] Caller 9 (Eric):  
+Yeah. And then all of a sudden the operator comes on saying, "If you like it, if you like it..."
+
+[01:37:31] Art Bell:  
+You know what? This...
+
+[01:37:32] Caller 9 (Eric):  
+And then you put me on hold again, and then it happened again.
 
 [01:37:34] Art Bell:  
-This is not unusual. Okay. I'm not getting lately. My phones. Last night was a really good example, and we've had lots of other examples. Have been totally weird. These phones have been totally weird.
+This is not unusual.
+
+[01:37:36] Caller 9 (Eric):  
+Okay.
+
+[01:37:37] Art Bell:  
+I'm not kidding. Lately, my phones... Last night was a really good example, and we've had lots of other examples. Have been totally weird. These phones have been totally weird.
 
 [01:37:50] Caller 9 (Eric):  
 Yeah. The only thing I was, and I wanted to ask Mr. Bielek, and maybe someone attending tomorrow can ask him, or some later date.
@@ -2048,16 +2090,55 @@ The next cut I'd like to play is about a minute long, from a gentleman who resid
 And what did you see, please?
 
 [02:19:44] Unknown Speaker 3 (recording):  
-On April 22nd, 9:25, around at night, I was out in the back. I noticed that facing west in Auburn, Washington, that there's green light up in the sky that by the color of a stoplight, and it a green traffic signal. Yeah, green traffic signal light. You know about that kind of a glow to it. Color-wise, and it was headed to the southwest, and I just got a glimpse of it for about two, maybe three seconds.
+On April 22nd, 9:25, around at night, I was out in the back. I noticed that facing west in Auburn, Washington, that there's green light up in the sky that by the color of a stoplight, and it...
+
+[02:20:08] Peter Davenport (recording):  
+A green traffic signal?
+
+[02:20:10] Unknown Speaker 3 (recording):  
+Yeah, green traffic signal light.
+
+[02:20:12] Peter Davenport (recording):  
+Mm-hmm.
+
+[02:20:12] Unknown Speaker 3 (recording):  
+You know about that kind of a glow to it.
+
+[02:20:14] Peter Davenport (recording):  
+Mm-hmm.
+
+[02:20:15] Unknown Speaker 3 (recording):  
+And color-wise, and it was headed to the southwest, and I just got a glimpse of it for about two, maybe three seconds.
 
 [02:20:25] Peter Davenport (recording):  
 And what was its size relative to a full moon, would you say, please?
 
 [02:20:30] Unknown Speaker 3 (recording):  
-Oh, smaller than half, but this was, it was going a lot faster than the air traffic, I think a heck of a lot faster and a heck of a lot slower than what a shooting star or a meteor? No. No.
+Oh, smaller than half, but this was, it was going a lot faster than the air traffic, a heck of a lot faster and
+
+[02:20:41] Peter Davenport (recording):  
+Mm-hmm.
+
+[02:20:41] Unknown Speaker 3 (recording):  
+A heck of a lot slower than what a shooting star would be. There was no
+
+[02:20:46] Peter Davenport (recording):  
+So you don't think...
+
+[02:20:46] Unknown Speaker 3 (recording):  
+Sparks. I'm sorry?
+
+[02:20:47] Peter Davenport (recording):  
+You don't think it was a shooting star or a meteor, then?
+
+[02:20:49] Unknown Speaker 3 (recording):  
+Well, no. No.
+
+[02:20:51] Peter Davenport (recording):  
+Okay.
 
 [02:20:54] Peter Davenport:  
-Okay. That's what he had to report. And the color green always a situation like this as being a potential meteorite. There are meteors or meteorites out there that have a lot of copper in them. Consequently, when they fly into the Earth's atmosphere and they heat up, they give off a characteristic blue or blue green. Some people describe it as turquoise color. But meteorites rarely stop.
+That's what he had to report. And the color green always a situation like this as being a potential meteorite. There are meteors or meteorites out there that have a lot of copper in them. Consequently, when they fly into the Earth's atmosphere and they heat up, they give off a characteristic blue or blue green. Some people describe it as turquoise color. But meteorites rarely stop.
 
 [02:21:22] Art Bell:  
 That's correct.
