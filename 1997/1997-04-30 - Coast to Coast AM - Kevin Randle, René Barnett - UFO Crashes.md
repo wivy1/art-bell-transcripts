@@ -1545,7 +1545,13 @@ And let's say we could see beyond that to to twenty billion light years. Well, d
 Ah, indeed, mine included. East of the Rockies, you're on the air with Kevin Randle.
 
 [02:05:11] Caller 15:  
-Hi. Yes, I got two things. Number one, this morning between five minutes and six minutes past one on CBS Radio.
+Yes.
+
+[02:05:12] Art Bell:  
+Hi.
+
+[02:05:12] Caller 15:  
+Yes, I got two things. Number one, this morning between five minutes and six minutes past one on CBS Radio.
 
 [02:05:19] Art Bell:  
 Yes.
@@ -1565,11 +1571,12 @@ Yeah, a balloon train they call it.
 [02:05:33] Caller 15:  
 Yeah, it was actually actually the balloon itself was not top secret. The project that it was assigned to was top secret. What the government and the Air Force has done very carefully is suggest there was something special about these balloons when in fact there weren't. They were regular weather balloons and Raywind targets, easily identifiable. In fact, they were of such little intelligence value that two days after the Roswell event was announced in the newspaper in Roswell, newspapers around the country carried pictures of one of those balloon trains and a ladder. In one of the pictures, Charles Moore, who was one of the project members, told me that they bought that ladder from Petty Cash, so it was of such little intelligence value. We got photographs published in the newspapers two days after the event. I've got one other thing, and I'll let you go.
 
-Surely, there was a radio talk show I was listening to in 1979 on WLWL in Cincinnati. Was an open forum,
+Surely, there was a radio talk show I was listening to in 1979 on WLWL in Cincinnati. Was an open forum.
+
+[02:06:26] Art Bell:  
+Right.
 
 [02:06:26] Caller 15:  
-Right?
-
 And a gentleman called in said in the early 1970s at a drive-in theater. I don't know if this was on a Friday or Saturday night, but there was approximately 200 people there, and this flying saucer just all of a sudden appeared out of nowhere and was flying all over the place like it'd go down a block and it'd fly back and then it go back down two blocks and fly back. But 30 minutes. Was you ever aware of this incident?
 
 [02:06:51] Kevin Randle:  

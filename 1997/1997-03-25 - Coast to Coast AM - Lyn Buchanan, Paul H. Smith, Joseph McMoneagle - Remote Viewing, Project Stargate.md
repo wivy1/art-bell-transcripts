@@ -197,10 +197,10 @@ One one. This is Joe. I I'd like to say something about the accuracy. I've been 
 Are those percentages increased with a team?
 
 [00:26:04] Joseph McMoneagle:  
-No, from a research standpoint, everything that we have in the database that we've looked at at the cognitive sciences lab would indicate that if had ten very expert remote viewers all looking at the same target, as an example, and in eight say one thing and two say another, that it's just as likely that the two will be correct and
+No, from a research standpoint, everything that we have in the database that we've looked at at the cognitive sciences lab would indicate that if you had 10 very expert remote viewers all looking at the same target, as an example, and eight say one thing and two say another, that it's just as likely that the two will be correct and the eight won't be.
 
 [00:26:30] Art Bell:  
-The eight won't be. All right. Our government, at least according to the Nightline program that ran, financed Stargate over 20 years with $20 million or something like that. At the end of which they more or less declared it to be a failure and stopped the program. So all three were in it. Was it a failure? This
+All right. Our government, at least according to the Nightline program that ran, financed Stargate over 20 years with $20 million or something like that. At the end of which they more or less declared it to be a failure and stopped the program. So all three were in it. Was it a failure? This
 
 [00:26:52] Paul H. Smith:  
 Is Paul. No, it was far from being a failure. In fact, I back while I was still on active duty, I wrote a review of the CIA report on that, which I discussed many of the problems with that report. It, you know, it's hard to say for sure, but it almost looked like it was consciously intended to prove that the program was faulty, and yet they did not consider anywhere near all of the evidence available to make that determination. From my own experience, and I think the other two will agree, while there were times when we fell flat on our faces, there, there were times when we were unbelievably successful as well. That kind of holds true of any of the various intelligence disciplines. None of them are 100%. None of them are even close to 100%. Sometimes they're very successful, and sometimes they're not. So I would say we were at least as successful as any of the other intelligence disciplines, and sometimes perhaps more so.

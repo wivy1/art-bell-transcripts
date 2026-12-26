@@ -1322,8 +1322,11 @@ Oh no, that's no different than the French. But the interesting part is that at 
 [01:17:39] John A. Nolan:  
 And what are they collecting?
 
-[01:17:43] John A. Nolan:  
-I don't know. They're collecting economic and personal information now.
+[01:17:43] Art Bell:  
+Um, I don't know.
+
+[01:17:44] John A. Nolan:  
+They're collecting economic and personal information now.
 
 [01:17:48] Art Bell:  
 But the funny part is-
