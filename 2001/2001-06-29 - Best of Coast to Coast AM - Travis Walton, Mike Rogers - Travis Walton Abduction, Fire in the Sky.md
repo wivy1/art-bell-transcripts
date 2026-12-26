@@ -1027,7 +1027,7 @@ You know that that's something that really bothered me because you know the time
 Sure.
 
 [00:59:04] Travis Walton:  
-Couldn't have been, couldn't have been, more than an hour or so at the most, probably less than an hour, In this span of time, even though I was missing for five days and six hours, I don't know where in there this conscious period occurred. Whether I was- this coming to was soon after I was taken on board or, or, or later on.
+Couldn't have been, couldn't have been, more than an hour or so at the most, probably less than an hour. And in the, in this, this span of time, even though I was missing for five days and six hours, I don't know where in there this conscious period occurred. Whether I was- this coming to was soon after I was taken on board or, or, or later on.
 
 [00:59:32] Art Bell:  
 Well, how much? If you have to guess, how much total conscious time can you remember spending in that craft? There were five days in real time that went by. How- to you, how much time went by?

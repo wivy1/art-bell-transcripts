@@ -2787,10 +2787,10 @@ For the sake of the conversation, that little factory we're talking about that m
 Well, I, I think I know where you're leading with this.
 
 [03:02:41] Art Bell:  
-Oh, no, it's a fair question.
+Oh, no, it's a fair question. No, I mean-
 
 [03:02:43] Caller 33 (Mike):  
-No, I mean, it's a fair question, and I think you can't do anything. I think that, you know, you can't just prohibit a factory from moving.
+Yeah, it's a fair question, and I think you can't do anything. I think that, you know, you can't just prohibit a factory from moving.
 
 [03:02:50] Art Bell:  
 That's right.

@@ -1547,10 +1547,10 @@ Montana. All right. Quickly, your question.
 My question was, did Tesla do experiments on mind reading, detecting another person's thoughts?
 
 [01:49:18] Art Bell:  
-Uh-huh. Instead of affecting them, Mr. McGinnis? Well,
+Uh-huh. Instead of affecting them, Mr. McGinnis?
 
 [01:49:21] J.W. McGinnis:  
-He did feel that we were all connected one way or another mentally worldwide. All species are connected, and if I don't feel good, you don't feel good. Or if you, you know, compose enough negative activities, it's going to have an effect on everybody. So it wasn't really mind reading as much as coupling, getting on to a level where everybody is striving to make life more tolerable for everybody else.
+Well, he did feel that we were all connected one way or another mentally worldwide. All species are connected, and if I don't feel good, you don't feel good. Or if you, you know, compose enough negative activities, it's going to have an effect on everybody. So it wasn't really mind reading as much as coupling, getting on to a level where everybody is striving to make life more tolerable for everybody else.
 
 [01:49:48] Art Bell:  
 All right, we're way out of time here. Let me give you an opportunity once more to give out your telephone number and address and what you've got there. Okay. So go ahead.
