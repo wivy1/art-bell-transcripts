@@ -626,7 +626,7 @@ Thank you. Say hi to Whitley.
 I. I will indeed. All right. Now, watch this transition. Whitley Strieber is the author of Communion. It's all about Communion. I'm sure you've read it. So many of you had to have read it. It's about his close encounter of the third kind, and among the best-selling books in history, he's co-author with me of Superstorm, that then became the movie The Day After Tomorrow. He is the author of more than 20 other books, including the spiritual classic The Key and the largest-selling book on the Roswell incident, Majestic. Most recently, he has published Alien Hunter, in the first of his series of novels about alien and human police working together to catch alien criminals on Earth. His current nonfiction is Solving the Communion Enigma, which describes new breakthroughs that could solve the close encounter mystery once and for all. His website is `unknowncountry.com`, providing daily news of the edge. It is also the home of the radio program called Dreamland, founded by Art and Ramona Bell, and continued by Whitley, to this very day. So here, ladies and gentlemen, is Whitley Strieber. Hey, buddy.
 
 [00:56:28] Whitley Strieber:  
-The air art.
+The air, Art.
 
 [00:56:29] Art Bell:  
 Welcome to Satellite Radio.
@@ -635,7 +635,7 @@ Welcome to Satellite Radio.
 Yes, sir. It's so such an extraordinary pleasure to be talking to you again. I think I was among your first guests, and here I am again among your first guests in the new program. And I wish you all the best with it, for sure.
 
 [00:56:48] Art Bell:  
-Thank you. It's really cool. We have so much freedom, so much time. When you actually count up the radio show time versus everything else, we were way ahead here. Anyway, it's good to have you, and it's hard always to know where to start. What?
+Thank you. It's really cool. We have so much freedom, so much time. When you actually count up the radio show time versus everything else, we were way ahead here. Anyway, it's good to have you, and it's hard always to know where to start, but-
 
 [00:57:09] Whitley Strieber:  
 Well, there's a lot of places to start, and maybe the thing to do is to start with a quick retelling.
@@ -1707,22 +1707,40 @@ Uh, mostly, when they came, they just came. Now, I spent many years meditating. 
 And how important is that? If you want this to happen, God forbid, I don't know why anybody would want this to happen, but if you do, is meditation one direction to go?
 
 [02:54:33] Whitley Strieber:  
-I think meditation is important. I mean, there are people out there who will make you pay a lot of money to go out and shoot laser beams, laser pointers at the sky and stuff. But I think it's a much more personal and deeper experience. And now I meditated for what thirty years, twenty five years, twenty years. I guess I've been meditating eighty five, seventy five. I've been meditating for about 20 years before this happened in my life, and I wasn't looking for it when it did. I was open, though, and I guess they sensed that, or were aware of it, or saw it in some way. But then, subsequently, when I was learning to communicate with them, meditation was absolutely essential. And in the last three years of our time at the cabin, I meditated nightly with a group of someone's, I don't know what they were exactly, but they.
+I think meditation is important. I mean, there are people out there who will make you pay a lot of money to go out and shoot laser beams, laser pointers at the sky and stuff. But I think it's a much more personal and deeper experience. And now I meditated for what thirty years, twenty five years, twenty years. I guess I've been meditating eighty five, seventy five. I've been meditating for about 20 years before this happened in my life, and I wasn't looking for it when it did. I was open, though, and I guess they sensed that, or were aware of it, or saw it in some way. But then, subsequently, when I was learning to communicate with them, meditation was absolutely essential. And in the last three years of our time at the cabin, I meditated nightly with a group of someone's, I don't know what they were exactly, but they came.
 
 [02:55:35] Art Bell:  
-But when they consider what you've said tonight, you-you got raped. Yeah. You had an implant put in your ear. You've had experiences that I don't think anybody would want to have. Why would anybody want this?
+But Whitley, consider what you've said tonight: you-you got raped.
+
+[02:55:40] Whitley Strieber:  
+Yeah.
+
+[02:55:40] Art Bell:  
+You've had an implant put in your ear. You've had experiences that I don't think anybody would want to have. Why would anybody want this?
 
 [02:55:48] Whitley Strieber:  
-And I keep going toward it, and Art, the answer to that question is very hard for me, also. Why didn't I immediately sell the cabin or burn the damn thing down and never go back? I don't know why I am compelled to do this, except that. I just sense, and I can't get away from this. That it's about the truth, and it's terribly important. And I won't quit. I keep hoping that at some time in the future, maybe long after I'm gone, it's like Budd Hopkins used to hope that this will come into focus in some way, and that all of the effort that I have expended, and that others, so many others, have expended, and that the struggles that the close encounter witnesses have had in their lives will all turn out to be worth it. That we will turn out to have created a foundation that the future can build on. That's.
+And I keep going toward it, and Art, the answer to that question is very hard for me, also. Why didn't I immediately sell the cabin or burn the damn thing down and never go back?
+
+[02:56:03] Art Bell:  
+Mm. Mm.
+
+[02:56:04] Whitley Strieber:  
+Uh... I don't know why I am compelled to do this, except that I... I just sense, and I can't get away from this, that it's about the truth, and it's terribly important. And I won't quit. I keep hoping that at some time in the future, maybe long after I'm gone, it's like Budd Hopkins used to hope that this will come into focus in some way, and that all of the effort that I have expended, and that others, so many others, have expended, and that the struggles that the close encounter witnesses have had in their lives will all turn out to be worth it. That we will turn out to have created a foundation that the future can build on. That's.
 
 [02:57:02] Art Bell:  
-I hope you're right, Len.
+I hope you're right, Whitley.
 
 [02:57:03] Whitley Strieber:  
+I hope I-
+
+[02:57:04] Art Bell:  
+I-
+
+[02:57:04] Whitley Strieber:  
 I hope I am.
 
 [02:57:05] Art Bell:  
-I really hope you're right. All right, hold tight. We'll take a break here. It's hard to even understand why somebody would be compelled to continue to seek this out after everything he described. Beyond my ability to digest, this is Dark Matter.
+Yeah. I really hope you're right. All right, hold tight. We'll take a break here. It's hard to even understand why somebody would be compelled to continue to seek this out after everything he described. Beyond my ability to digest, this is Dark Matter.
 
 [02:59:25] Ross Mitchell (recording):  
 To be part of Dark Matter this night, please direct your finger digits to dial 1-855-REAL-UFO. That's 1-855-732-5836.

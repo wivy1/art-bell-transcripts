@@ -958,7 +958,13 @@ Right.
 What they discovered surprised the researchers. It was published in lay journals. Actually, the study was carried out by the Aaron Diamond AIDS Research Center in New York City. Okay. It was published in the Science journal, Science News, Science, Nature, things like that. What they discovered was that at least 1%. Now that's not a large percentage, and it means that it happened. At least 1% of our global population that was tested had DNA that had mutated to the point where it was highly resistant to the HIV virus. They wouldn't use the word immune, although the resistance was measured up to 3,000 times the resistance of the average human against the HIV virus.
 
 [01:05:48] Art Bell:  
-All right. Now, may I stop you and sure. I am very well aware that there are, for example, in Africa, there are prostitutes that are virtually immune to the AIDS virus. They have proven this,
+All right. Now, may I stop you and-
+
+[01:05:50] Gregg Braden:  
+Sure.
+
+[01:05:52] Art Bell:  
+I am very well aware that there are, for example, in Africa, there are prostitutes that are virtually immune to the AIDS virus. They have proven this,
 
 [01:06:04] Gregg Braden:  
 Right.
@@ -1945,13 +1951,19 @@ Oh, thank you.
 All right, first-time caller line. You're on the air with Gregg Braden. Hi.
 
 [02:16:50] Caller 8:  
-You're so art. It's so refreshing to hear a guest just tonight who is so positive about the future, and spare me from the Dames of the world who can only spread fear. And you know that emotion that that emotion does to our
+Yes, hello, Art. It's so refreshing to hear a guest such as tonight who is so positive about the future, and spare me from the Dames of the world who can only spread fear. And you know that emotion- that that emotion does to our well-being.
 
 [02:17:08] Art Bell:  
 Well, I'm kind of against attacking people who are not here to defend themselves.
 
 [02:17:14] Caller 8:  
-Well, I definitely agree with everything your guests are saying tonight. That's positive, and certainly it's been shown in the laboratory by many writers, like Deepak Chopra, talks about emotions release a substance called neuropeptides throughout our body, and they can either strengthen or weaken our immune system. The positive emotions, like love, compassion, send positive neuropeptides to our immune system.
+Well, I definitely agree with everything your guest is saying tonight.
+
+[02:17:18] Art Bell:  
+That's positive.
+
+[02:17:20] Caller 8:  
+And certainly it's been shown in the laboratory by many writers, like Deepak Chopra, talks about emotions release a substance called neuropeptides throughout our body, and they can either strengthen or weaken our immune system. The positive emotions, like love, compassion, send positive neuropeptides to our immune system.
 
 [02:17:41] Art Bell:  
 Oh, I don't think anybody would disagree with that. The bigger question, though, is whether we can actually modify our gene structure through those sort of mental and emotional actions.

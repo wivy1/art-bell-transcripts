@@ -605,13 +605,19 @@ It takes that much to kill the prion.
 Yeah.
 
 [01:00:53] Art Bell:  
-So then these farmers in Europe that have burned carcasses are doing nothing but putting prions in the air.
+So then these farmers in Europe that have burned carcasses are doing nothing but putting prions in the air? And-
 
 [01:00:59] Linda Moulton Howe:  
-Nobody knows really. It is a strange question. I've seen those issues on the internet. I don't know anybody medically who would say that because I think right now Linda, you're going to but Art, just to close this out, I think that the current medical thinking is that you have to an animal or a human has to ingest the prions in contaminated tissue, which is largely the spinal cord and the brain. That's what they think.
+Nobody knows really. It is a strange question. I've seen those issues on the internet. I don't know anybody medically who would say that because I think right now-
+
+[01:01:13] Art Bell:  
+Linda, you're going to have to hold-
+
+[01:01:14] Linda Moulton Howe:  
+But Art, just to close this out, I think that the current medical thinking is that you have to- an animal or a human has to ingest the prions in contaminated tissue, which is largely the spinal cord and the brain.
 
 [01:01:28] Art Bell:  
-All right, hold on, Linda. Wonderful. Absolutely wonderful. I'm Art Bell. We'll be right back.
+That's what they think. All right, hold on, Linda. Wonderful. Absolutely wonderful. I'm Art Bell. We'll be right back.
 
 [01:02:42] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach us on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.

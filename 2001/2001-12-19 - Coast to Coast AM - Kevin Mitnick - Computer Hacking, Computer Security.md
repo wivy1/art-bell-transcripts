@@ -23,16 +23,16 @@ All right, Pat.
 Now I'm going to tell you something that I'm very upset about.
 
 [00:17:42] Art Bell:  
-Oh.
+Uh-oh.
 
 [00:17:44] Caller 1 (Pat):  
 I live in a low-income high-rise. I'm on the 11th floor.
 
 [00:17:50] Art Bell:  
-Okay. And
+Okay.
 
 [00:17:51] Caller 1 (Pat):  
-I had two cats. I had Lady, who used to watch Animal Planet with me, and then I had Murdoch. Murdoch was twenty-two. Lady was eighteen.
+And I had... I had two cats. I had Lady, who used to watch Animal Planet with me, and then I had Murdoch. Murdoch was twenty-two. Lady was eighteen.
 
 [00:18:08] Art Bell:  
 Those are both pretty good age for cats.
@@ -44,7 +44,13 @@ Yeah, but, Art.
 What happened?
 
 [00:18:13] Caller 1 (Pat):  
-They sprayed the building with some kind of insecticide or some kind of pesticide or something, and Lady died Saturday after Thanksgiving, and I had to have Marie put down because they were. I'm sorry, they were so sick.
+They sprayed the building with some kind of insecticide or some kind of pesticide or something, and Lady died Saturday after Thanksgiving, and I had to have-
+
+[00:18:29] Art Bell:  
+Oh.
+
+[00:18:30] Caller 1 (Pat):  
+Murray put down because they were- I'm sorry, they were so sick.
 
 [00:18:35] Art Bell:  
 So how do you know it was the insecticide that did it?
@@ -2105,13 +2111,37 @@ Well, I got to tell you a little story. I was in Washington D.C. a couple weeks 
 Sure.
 
 [02:41:43] Kevin Mitnick:  
-So I went to the press club, and lo and behold, Mr. Clarke dropped out at the last minute, and guess who substituted in for Mr. Clarke, Art? Couldn't guess. My prosecutor. See, so I'm sure the look on his face and the look on my face must have been, you know, a Kodak moment.
+So I went to the press club, and lo and behold, Mr. Clarke dropped out at the last minute, and guess who substituted in for Mr. Clarke, Art?
+
+[02:41:54] Art Bell:  
+Couldn't guess.
+
+[02:41:55] Kevin Mitnick:  
+My prosecutor. See, so I'm sure the look on his face and the look on my face must have been, you know, a Kodak moment.
 
 [02:42:03] Art Bell:  
 It must have been,
 
 [02:42:05] Kevin Mitnick:  
-And it was kind of awkward for me because I went up to him and I, you know, my attitude was, you know, let's bygones be bygones. They're done with the case. You know, the case is prosecuted. Yes, I'm on supervised release, but you know, we can like put our swords down and just move on. Do you sense? Do you sense what they have to do, and I can work on my career.
+And it was kind of awkward for me because I went up to him and I, you know, my attitude was, you know, let's bygones be bygones. They're done with the case. You know, the case is prosecuted. Yes, I'm on supervised release, but you know, we can like put our swords down and just move on.
+
+[02:42:22] Art Bell:  
+Do you sense-
+
+[02:42:22] Kevin Mitnick:  
+You know, they can-
+
+[02:42:23] Art Bell:  
+Do you sense-
+
+[02:42:23] Kevin Mitnick:  
+They can do what they have to do, and I can-
+
+[02:42:24] Art Bell:  
+Yeah, yeah, yeah.
+
+[02:42:25] Kevin Mitnick:  
+Work on my career.
 
 [02:42:25] Art Bell:  
 Do you sense the same attitude coming back?
@@ -2123,7 +2153,13 @@ I sense skepticism. I extended my hand out to this particular person, and they w
 That's a message.
 
 [02:42:39] Kevin Mitnick:  
-Yeah, so that's a message. We don't trust you when we don't like you. So, but what can I do? I could only try to you know be the best person that I can be.
+Yeah, so that's a message. We don't trust you when we don't like you. So-
+
+[02:42:44] Art Bell:  
+Mm.
+
+[02:42:44] Kevin Mitnick:  
+But what can I do? I could only try to you know be the best person that I can be.
 
 [02:42:48] Art Bell:  
 That's what I'm saying. So if you were able to talk to them, which you are right now, because they're listening to you, what would you say to them?
