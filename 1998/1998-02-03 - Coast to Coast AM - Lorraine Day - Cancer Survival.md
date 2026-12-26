@@ -220,7 +220,7 @@ Sunlight?
 [00:21:08] Lorraine Day:  
 Sunlight. That's right. Sunlight does all sorts of things. Sunlight lowers your cholesterol. You know how it does that. Your cholesterol comes out of your blood, goes into your skin. Cholesterol is a precursor of vitamin D. When the sun hits the cholesterol in your skin, it turns it into vitamin D. You use it up, and then more cholesterol comes out of your blood. Sunlight reduces anxiety. That's one reason you fall asleep in the sun, and it does it for a physiologic reason. Things like coffee and other stimulants and stress increase a compound in your cells called cyclic AMP. When the sun hits your skin, warms your body. It reduces the amount of cyclic AMP in your cells and causes you to relax. You know, people say, "Well, doctors are telling patients all the time, don't get out in the sun because sun causes skin cancer.' " Well, that's not really true.
 
-Let me tell you, they did a big study at Baylor University where they took two groups of experimental animals. One group of experimental animals, they gave the standard American diet, which is too much sugar, too much fat, and too much protein, and not enough vitamins and minerals. On the other group of experimental animals, they gave them a highly nutritious diet. They exposed both groups to the ultraviolet rays of the sun. In the group on the standard American diet, 25 got skin cancer. In the group on the nutritious diet, not one animal got skin cancer. It is what we're eating-the bad stuff we're putting in the body. All Americans are malnourished. They're suffering from malnutrition. They're not suffering from too few calories, but they're suffering from malnutrition. In fact, the major cause of all disease are malnutrition and dehydration. Our bodies lose ten glasses of water a day just by living-not even in the heat. Just by living, we lose it not only from perspiration. We lose a couple glasses a day from breathing. Our breath is moist. We'll fog up a mirror.
+Let me tell you, they did a big study at Baylor University where they took two groups of experimental animals. One group of experimental animals, they gave the standard American diet, which is too much sugar, too much fat, and too much protein, and not enough vitamins and minerals. On the other group of experimental animals, they gave them a highly nutritious diet. They exposed both groups to the ultraviolet rays of the sun. In the group on the standard American diet, 25% got skin cancer. In the group on the nutritious diet, not one animal got skin cancer. It is what we're eating-the bad stuff we're putting in the body. All Americans are malnourished. They're suffering from malnutrition. They're not suffering from too few calories, but they're suffering from malnutrition. In fact, the major cause of all disease are malnutrition and dehydration. Our bodies lose ten glasses of water a day just by living-not even in the heat. Just by living, we lose it not only from perspiration. We lose a couple glasses a day from breathing. Our breath is moist. We'll fog up a mirror.
 
 [00:23:05] Art Bell:  
 Sure.
@@ -712,7 +712,19 @@ Who was it that said- Oliver Wendell Holmes- that said, "If all the materia medi
 Well, that's right. You know that the only time in the last 100 years that the health of the American people has improved, it's continually gone downhill, except during one period of time, and that was during World War II, when the sugar was in short supply, meat was in short supply, and people had to live out of their victory gardens in the backyard.
 
 [00:56:53] Art Bell:  
-You know, Doctor Day, there is a statistic out showing that men, since World War II, are experiencing about 300 more non-smoking related cancer. Yeah, that's a remarkable statistic. 300%.
+You know, Doctor Day, there is a statistic out showing that men, since World War II, are experiencing about 300% more non-smoking related cancer.
+
+[00:57:07] Lorraine Day:  
+Yes.
+
+[00:57:07] Art Bell:  
+That's a remarkable statistic.
+
+[00:57:08] Lorraine Day:  
+That's right.
+
+[00:57:09] Art Bell:  
+300%.
 
 [00:57:09] Lorraine Day:  
 Well, that's right, and the cancer rate has gone up dramatically since the introduction of the fast food restaurants, and now children are getting cancer at a record rate. In fact, I think cancer is the second leading cause of death in children, right behind accidents. And so, this something is radically wrong. Cancer was virtually unheard of in America at the turn of the century, and yet now it is epidemic. As I said, the one out of two people, it's estimated, will get cancer sometime in their lifetime by the year 2000. So, I mean, we are in terrible trouble, and every but no one is looking at the end of their fork or at the way they're living their life with all the stress. You have to find peace. I was able to find peace. Now at the beginning, I started looking for peace through meditation and visualization. That did not work for me. I had some pretty horrible experiences that took all the peace away that I was trying to get. I finally had to look in the Bible with a Bible study and prayer, and that's what brought me peace. I was able to get rid of my stress. I changed my lifestyle, and I got well.

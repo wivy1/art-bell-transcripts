@@ -847,16 +847,22 @@ Really?
 I mean, you know, you get a man that says, "I'll deposit $50 million in your banks if you let me stay here a while." Meyer Lansky, the great international financial criminal, he did this back in the early 1970s. He donated $10 million to a university in Israel. And-
 
 [01:02:10] Art Bell:  
-You're talking about one of the founding fathers now of the city, very close to me. So
+You're talking about one of the founding fathers now of the city, very close to me. So-
 
 [01:02:13] Edmund Pankau:  
-Oh yeah, oh yes.
+Oh yeah.
+
+[01:02:14] Art Bell:  
+Be careful.
+
+[01:02:14] Edmund Pankau:  
+Oh yes.
 
 [01:02:15] Art Bell:  
 Meyer.
 
 [01:02:16] Edmund Pankau:  
-Good old Uncle Meyer offered to deposit $100 billion in banks if they would let him stay in Israel.
+But good old Uncle Meyer offered to deposit $100 million in banks if they would let him stay in Israel. And for-
 
 [01:02:23] Art Bell:  
 You mean to say bankers are like that, Ed?

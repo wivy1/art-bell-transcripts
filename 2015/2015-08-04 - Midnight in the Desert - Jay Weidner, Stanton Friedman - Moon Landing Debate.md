@@ -1381,28 +1381,40 @@ I am very well aware of that, and it bothers the heck out of me.
 Me too. I'm sick.
 
 [02:19:02] Stanton Friedman:  
-Let me give you another example. I worked on nuclear rockets, and people think, oh, that's science fiction stuff. Well, Westinghouse Astronuclear Lab, Aerojet-General, and Los Alamos each operated a fission nuclear rocket reactor propulsion system on the ground back in the '60s, mind you. The Los Alamos one operated at a power level of 4 megawatts. That's twice the power of Hoover Dam, incidentally. And we had our great test. It was my high point in my career. And they canceled the damn program. In other words,
+Let me give you another example. I worked on nuclear rockets, and people think, oh, that's science fiction stuff. Well, Westinghouse Astronuclear Lab, Aerojet-General, and Los Alamos each operated a fission nuclear rocket reactor propulsion system on the ground back in the '60s, mind you. The Los Alamos one operated at a power level of 4,000 megawatts. That's twice the power of Hoover Dam, incidentally. And we had our great test. It was my high point in my career. And they canceled the damn program. In other words,
 
 [02:19:45] Jay Weidner:  
-Did they take it dark?
-
-[02:19:47] Art Bell:  
 Or did they take it dark?
+
+[02:19:45] Stanton Friedman:  
+If you want to go to-
+
+[02:19:47] Jay Weidner:  
+Or did they take it dark?
+
+[02:19:47] Stanton Friedman:  
+Well, that's a good question.
 
 [02:19:49] Jay Weidner:  
 Yeah, that's what I'm contending.
 
 [02:19:50] Stanton Friedman:  
-I don't know.
+I don't know. Well, the picture here is-
 
 [02:19:52] Jay Weidner:  
-Well, I'm contending that they're taking.
+I'm contending that they're taking-
 
 [02:19:55] Art Bell:  
 You're contending what? One at a time.
 
 [02:19:57] Jay Weidner:  
-Well, you know, Paul LaViolette, a good friend of mine, and he worked in the patent office for a few years, and he kept noticing that he would approve a patent, and then that it would not. People above him would stop it, and then he would notice that the kind of the patent would go dark. And I'm contending to you that every time one of these inventions comes up, it makes a brief flurry in the news, and then it goes dark. Everything seems to be happening like this, and I'm contending to you that that's exactly what's going on. They're going dark, and they're contributing to this overall mission of creating this kind of breakaway civilization, as Richard Dolan puts it, where they're 60, 70 years ahead of us, and that means a lot. Think about technology 70 years ago and now, and you know there were no transistors, no computers, and so if they are that far ahead, and the reports I get from my insiders are, is that this is the correct view that they are that far ahead, and that they're really advanced, and they have all sorts of incredible gizmos that, including a box the size of a shoebox that apparently can create energy out of nothing and run you know huge machines and they have free energy and they have all these things and they're hiding it and I think it's time for this stuff to be released. I think the Earth we don't need any more Fukushimas. We don't need any more oil burning. We can if they really have this technology. I think we have to really start kind of forcing the issue. And that's one of the reasons I'm doing this whole thing about the moon and Stanley Kubrick is I'm trying to get these issues forced out into the open because my insiders tell me they have amazing technologies.
+Well, you know, Paul LaViolette,
+
+[02:20:00] Art Bell:  
+Yes.
+
+[02:20:01] Jay Weidner:  
+A good friend of mine, and he worked in the patent office for a few years, and he kept noticing that he would approve a patent, and then that it would not. People above him would stop it, and then he would notice that the kind of the patent would go dark. And I'm contending to you that every time one of these inventions comes up, it makes a brief flurry in the news, and then it goes dark. Everything seems to be happening like this, and I'm contending to you that that's exactly what's going on. They're going dark, and they're contributing to this overall mission of creating this kind of breakaway civilization, as Richard Dolan puts it, where they're 60, 70 years ahead of us, and that means a lot. Think about technology 70 years ago and now, and you know there were no transistors, no computers, and so if they are that far ahead, and the reports I get from my insiders are, is that this is the correct view that they are that far ahead, and that they're really advanced, and they have all sorts of incredible gizmos that, including a box the size of a shoebox that apparently can create energy out of nothing and run you know huge machines and they have free energy and they have all these things and they're hiding it and I think it's time for this stuff to be released. I think the Earth we don't need any more Fukushimas. We don't need any more oil burning. We can if they really have this technology. I think we have to really start kind of forcing the issue. And that's one of the reasons I'm doing this whole thing about the moon and Stanley Kubrick is I'm trying to get these issues forced out into the open because my insiders tell me they have amazing technologies.
 
 [02:21:38] Art Bell:  
 All right, we're supposed to be at the phones, Kokomo, Indiana. Hello.

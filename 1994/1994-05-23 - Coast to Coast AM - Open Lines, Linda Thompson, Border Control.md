@@ -2365,10 +2365,16 @@ Ah, yesterday on the CNN Gallup poll.
 Last time I saw Doc, more people than not did not believe the president. They also didn't believe Paula Jones.
 
 [01:44:04] Caller 31 (Doctor Democrat):  
-No, well, the latest poll came out yesterday. I'm a news junkie like you, and it said 57 believe Bill Clinton, and 27% believe Paula Jones. Now that 27% is your conservative base, so that makes a lot of sense that the conservatives would want to believe Paula Jones.
+No, well, the latest poll came out yesterday. I'm a news junkie like you, and it said 57% believe Bill Clinton, and 27% believe Paula Jones. Now that 27% is your conservative base.
+
+[01:44:17] Art Bell:  
+Mm-hmm.
+
+[01:44:18] Caller 31 (Doctor Democrat):  
+So that makes a lot of sense that the conservatives would want to believe Paula Jones.
 
 [01:44:23] Art Bell:  
-All right, thanks, Doc. Well, I don't know who I believe. I think it's going to be interesting to see how they handle this. The president plans to, I believe, claim some kind of immunity from this, and it is an interesting issue. That is to say, whether a president in office for whenever the deed was committed ought to be able to be sued, or whether it should wait until after he leaves office.
+Mm. All right, thanks, Doc. Well, I don't know who I believe. I think it's going to be interesting to see how they handle this. The president plans to, I believe, claim some kind of immunity from this, and it is an interesting issue. That is to say, whether a president in office for whenever the deed was committed ought to be able to be sued, or whether it should wait until after he leaves office.
 
 Toll-free line, you're on the air. Good morning.
 

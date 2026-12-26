@@ -572,16 +572,16 @@ Exactly, a very bright shiny aluminum up there, and because there's no atmospher
 Right, of course not.
 
 [01:09:59] Gene Meyers:  
-So it'd be a pretty spectacular sight. That if you remember the first couple of launches, the first two shuttle launches had white tanks. They simply painted the foam insulation with white paint, and that's one of the reasons that a company like Coca-Cola is so interested in this, because you could paint the tank white and then have the red Coke logo along the whole length of the tank. Now, five hundred million sounds like a lot of money for a company like Coke to shell out, but they spend eight a year on advertising worldwide.
+So it'd be a pretty spectacular sight. That if you remember the first couple of launches, the first two shuttle launches had white tanks. They simply painted the foam insulation with white paint, and that's one of the reasons that a company like Coca-Cola is so interested in this, because you could paint the tank white and then have the red Coke logo along the whole length of the tank. Now, five hundred million sounds like a lot of money for a company like Coke
 
-[01:10:32] Art Bell:  
-Eight billion. All right.
+[01:10:28] Art Bell:  
+Mm.
 
-[01:10:33] Gene Meyers:  
-Now,
+[01:10:28] Gene Meyers:  
+To shell out, but they spend 8 billion a year on advertising worldwide. Eight billion.
 
-[01:10:33] Art Bell:  
-In case people think that you have pie in the sky, this you have actually already gone to some cruise companies, haven't you? Carnival, Princess, Royal Caribbean, and they're showing some interest. They want to know what the public thinks of the idea.
+[01:10:34] Art Bell:  
+All right. Now, in case people think that you have pie in the sky, this you have actually already gone to some cruise companies, haven't you? Carnival, Princess, Royal Caribbean, and they're showing some interest. They want to know what the public thinks of the idea.
 
 [01:10:53] Gene Meyers:  
 That's exactly right. NASA itself pointed out about a year ago that if very large space stations were ever built, they would probably be designed and built and managed by cruise ship companies more likely than hotel companies, and certainly not aerospace companies, because these things have to have all of their own, you know, their own medical staff and everything on board the station, just the way a cruise ship does,

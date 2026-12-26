@@ -2333,7 +2333,13 @@ Well, we see some when you talk about the blurring, and this is going to be diff
 So are you then constantly striving to stabilize the field?
 
 [02:26:32] David Anderson:  
-The field is very stable from accelerating to 300% and slowing down time rates down to about 15. But here's the issue. What we really want to do is, and we've done it. We've gone down to a zero time rate and tried to approach a negative time rate within inside the field.
+The field is very stable from accelerating to 300% and slowing down time rates down to about 15.
+
+[02:26:39] Art Bell:  
+Oof.
+
+[02:26:39] David Anderson:  
+But here's the issue. What we really want to do is, and we've done it. We've gone down to a zero time rate and tried to approach a negative time rate within inside the field.
 
 [02:26:48] Art Bell:  
 Right.

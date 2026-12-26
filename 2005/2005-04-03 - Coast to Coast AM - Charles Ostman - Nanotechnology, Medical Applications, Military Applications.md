@@ -576,7 +576,7 @@ It serves a wonderful purpose, and I will give credit to George Noory, who I thi
 Absolutely. There's no other program like this anywhere. Period. It's just what it is. All right. Anyway, enough of that. Listen, Charles. Since in the years, I was saying this earlier in the first hour that when we first did the program, it was like a lot of other shows we do things that are probably very likely going to happen, but very far in the future. You know, we are a forward-looking program, and it was kind of in the future when you were on last. But my God, since you've been on last, nanotechnology has exploded.
 
 [00:49:14] Charles Ostman:  
-Well, it's like your book, The Quickening. Only it's the only it's the quickening in this context. And in fact, I've been working on a book kind of like that, but with a different perspective. But you're 100 right. And in fact, the rate of acceleration is accelerating itself.
+Well, it's like your book, The Quickening. Only it's the quickening in this context. And in fact, I've been working on a book kind of like that, but with a different perspective. But you're 100% right. And in fact, the rate of acceleration is accelerating itself.
 
 [00:49:27] Art Bell:  
 Maybe you could call it nano quickening.

@@ -857,7 +857,7 @@ So, but you never really specifically paid enough attention to suggest they ther
 No, I'm not saying that it couldn't be. It's just that you know I don't. You know, it's not in my interest.
 
 [01:52:44] Art Bell:  
-Here's another person who objects and Larry in up in Canada says, you know, if it could be proven 100 for sure, no doubt that there's no eternity, that this is it. Do you think everybody would suddenly go out and begin to kill that nasty neighbor or idiot coworker? A serious question we're thinking about.
+Here's another person who objects and Larry in up in Canada says, you know, if it could be proven 100% for sure, no doubt that there's no eternity, that this is it. Do you think everybody would suddenly go out and begin to kill that nasty neighbor or idiot coworker? A serious question we're thinking about.
 
 [01:53:07] John Lear:  
 Okay, what do you mean by this is it?

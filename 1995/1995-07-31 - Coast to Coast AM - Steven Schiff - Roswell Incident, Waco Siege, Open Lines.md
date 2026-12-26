@@ -536,7 +536,7 @@ Well, well, how'd you react? I mean, you've seen something we haven't seen yet. 
 [00:39:30] Steven Schiff:  
 Well, I can't resist just one other quick aside here, and I want to tell you that this was really not bash the Albuquerque Journal week with me. I've worked with these people for many years, but I just have to tell you again, for my New Mexico constituents who listen, that the Albuquerque Journal heard I saw this film, and a couple weeks after the fact, they called and asked me about it, and then did a front page story about my looking at this film, and then proceeded to poke good-naturedly a little fun at me for looking at films about aliens.
 
-And what rankled me just a little bit, though they were good-natured, is they made it sound like this was a 100 obsession with me, without ever telling their readers that they're the ones that went after me for the story. I didn't do a press release on it. They heard about it, and they were dying for a story. So if there was an obsession with little green men, it was all on their side. But of course, they don't tell anybody.
+And what rankled me just a little bit, though they were good-natured, is they made it sound like this was a 100% obsession with me, without ever telling their readers that they're the ones that went after me for the story. I didn't do a press release on it. They heard about it, and they were dying for a story. So if there was an obsession with little green men, it was all on their side. But of course, they don't tell anybody.
 
 [00:40:18] Art Bell:  
 Irresistible on their part.

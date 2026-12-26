@@ -1805,7 +1805,7 @@ Many of them, not all of them. Remember, there are so many.
 I am remembering, and I'm trying to determine. I'd like a number when you say many of them. How many of them are being inculcated with these values?
 
 [02:47:53] Howard Bloom:  
-Well, my estimate was 10, which would be 120 million people, which is roughly the population of England and France combined.
+Well, my estimate was 10%, which would be 120 million people, which is roughly the population of England and France combined.
 
 [02:48:02] Art Bell:  
 That's a lot.

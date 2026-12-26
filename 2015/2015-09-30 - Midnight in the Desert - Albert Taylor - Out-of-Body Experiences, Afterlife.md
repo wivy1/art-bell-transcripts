@@ -846,7 +846,7 @@ Reliability. I worked in reliability and maintainability, and what reliability a
 Yes.
 
 [01:14:31] Albert Taylor:  
-The shuttle had a million moving parts, and the reliability on everything wasn't. There's no 100 reliability, and unfortunately, the way the shuttle was designed is that when you have certain failures, it could be a catastrophic failure. So I knew about that already. I knew that it wasn't a matter of time of if it was going to have a disaster is going to happen. It was about when and how many. I knew that the numbers indicated that, so no, I wouldn't have.
+The shuttle had a million moving parts, and the reliability on everything wasn't- There's no 100% reliability, and unfortunately, the way the shuttle was designed is that when you have certain failures, it could be a catastrophic failure. So I knew about that already. I knew that it wasn't a matter of time of if it was going to have a disaster is going to happen. It was about when and how many. I knew that the numbers indicated that, so no, I wouldn't have.
 
 [01:15:03] Art Bell:  
 Huh? Did you pass along any of that informed knowledge to the guys who were sitting on those firecrackers?

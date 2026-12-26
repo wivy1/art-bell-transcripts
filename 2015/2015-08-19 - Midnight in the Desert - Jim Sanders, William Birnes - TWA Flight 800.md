@@ -314,7 +314,7 @@ There was.
 What was it?
 
 [00:43:02] Jim Sanders:  
-And it was a red residue, and it was from. It took me months after, and I just need to say this, you know, preface this. It took me about six months after the article came out on March 10th, 1997, before I actually knew it was from a thermite warhead. A missile scientist who knew about warheads because he worked on them was the one that he actually called up a lawyer friend of mine. I go to Virginia Beach, Virginia. I sit down and talk to him, and he says, "Sanders, what you got here is a thermite warhead on top of a solid fuel missile. So you're right; it's consistent with solid fuel, but it's 100 consistent with a thermite warhead, and that happens to be unique to the United States Navy in 1996. Nobody else had one. Nobody else could have fired one.
+And it was a red residue, and it was from. It took me months after, and I just need to say this, you know, preface this. It took me about six months after the article came out on March 10th, 1997, before I actually knew it was from a thermite warhead. A missile scientist who knew about warheads because he worked on them was the one that he actually called up a lawyer friend of mine. I go to Virginia Beach, Virginia. I sit down and talk to him, and he says, "Sanders, what you got here is a thermite warhead on top of a solid fuel missile. So you're right; it's consistent with solid fuel, but it's 100% consistent with a thermite warhead, and that happens to be unique to the United States Navy in 1996. Nobody else had one. Nobody else could have fired one.
 
 [00:43:50] Art Bell:  
 Okay. Well, there would have been a unique chemical signature, right?

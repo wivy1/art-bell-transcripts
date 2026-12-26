@@ -1508,15 +1508,33 @@ Well, basically, there's different types of security tests that companies have u
 Yes.
 
 [01:43:02] Kevin Mitnick:  
-And con them into doing something, or exploit them that way, our success rate's 100. And it has been since we started with the company. Now, mind you, if a client wants us to, you know, test, you know, their a web app, you know, we don't have 100 success rate at you know at compromising a web app. We have a high success rate, but always when we're allowed to use social engineering, we always get it. All right. Because all you have to do is find one person
+And con them into doing something, or exploit them that way, our success rate's 100%. And it has been since we started with the company. Now, mind you, if a client wants us to, you know, test, you know, their a web app, you know, we don't have 100% success rate at you know at compromising a web app. We have a high success rate, but always when we're allowed to use social engineering, we always get in.
+
+[01:43:27] Art Bell:  
+All right. All right.
+
+[01:43:27] Kevin Mitnick:  
+Because it-
+
+[01:43:28] Art Bell:  
+Describe-
+
+[01:43:28] Kevin Mitnick:  
+Yeah. All you have to do is find one person-
 
 [01:43:30] Art Bell:  
-Describe,
+Yes. Describe-
 
 [01:43:30] Kevin Mitnick:  
-Yes.
+Inside the company-
 
 [01:43:31] Art Bell:  
+Yes. Describe-
+
+[01:43:31] Kevin Mitnick:  
+That falls for it.
+
+[01:43:32] Art Bell:  
 Describe in detail. Well, not that much detail, but as much as you can. If you were given permission, let's say a large company, to go after them with social engineering, how would you do it?
 
 [01:43:46] Kevin Mitnick:  
