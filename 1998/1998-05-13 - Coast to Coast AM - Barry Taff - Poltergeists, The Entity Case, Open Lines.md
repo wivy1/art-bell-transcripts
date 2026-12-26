@@ -617,7 +617,7 @@ And this was quite intense, and it was very disturbing because everybody would l
 Good Lord!
 
 [01:02:05] Barry Taff:  
-And this course terrified the son, and they try to stay away from home as much as possible. We did see and record some more lights, but the lights we saw, what we recorded on 35 millimeter film, did not resemble what we saw. We saw balls of light flying about the room like comets. What we caught seemed to be time lapses, these arcs. One of the arcs frames Doris perfectly, as if it's like somehow related to her. And we didn't see this, but maybe our film speed or the shutter speed was too low. So be like if you had a camera and trying to photograph stars, you didn't have a moving platform, you'd get a streak. This might be the same thing we were getting a time lapse.
+And this course terrified the son, and they try to stay away from home as much as possible. We did see and record some more lights, but the lights we saw, what we recorded on 35-millimeter film, did not resemble what we saw. We saw balls of light flying about the room like comets. What we caught seemed to be time lapses, these arcs. One of the arcs frames Doris perfectly, as if it's like somehow related to her. And we didn't see this, but maybe our film speed or the shutter speed was too low. So be like if you had a camera and trying to photograph stars, you didn't have a moving platform, you'd get a streak. This might be the same thing we were getting a time lapse.
 
 [01:02:48] Art Bell:  
 Oh, I understand.

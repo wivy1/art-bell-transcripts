@@ -314,7 +314,7 @@ In Europe. He had a crash of a big disc over in northern Germany about 1964.
 Uh huh.
 
 [00:13:24] Robert O. Dean:  
-A big 30 meter disc crashed up near the Baltic Sea, and when the British Army got inside the damn thing, they found 12 small bodies. They photographed it. They took it apart. They took the bodies out. I've seen the photos. I've read the autopsy reports, and it's pretty shocking.
+A big 30-meter disc crashed up near the Baltic Sea, and when the British Army got inside the damn thing, they found 12 small bodies. They photographed it. They took it apart. They took the bodies out. I've seen the photos. I've read the autopsy reports, and it's pretty shocking.
 
 [00:13:43] Art Bell:  
 All right, you say you had a top secret, a cosmic top secret clearance. What is that?

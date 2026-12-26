@@ -500,7 +500,7 @@ Right.
 I'll go take another look tomorrow.
 
 [00:42:54] Art Bell:  
-All right. The reason I say this is because I was sent the original 35 millimeter photograph. I scanned that in myself.
+All right. The reason I say this is because I was sent the original 35-millimeter photograph. I scanned that in myself.
 
 [00:43:01] Kevin Randle:  
 Well, but what I'm saying is it's so easy to even create a negative in today's environment. Yes. That that it's almost impossible for even the experts to tell whether or not that's been manipulated with some kind of a computer program.

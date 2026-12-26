@@ -179,7 +179,7 @@ That is exactly what it is. That's exactly what it is.
 That's right. And so what Dr. Carlotto has been trying to do is to take that same kind of severe angle back to the '76 3D image and see what it would look like if it had been taken under these very severe lighting conditions. And the fact is that they have found all of these matching areas, including nostrils in the nose, at least the shadow where the eye, those strange straight cross edges, and I think everybody has noticed that beveled edge that goes all the way around, just it just doesn't compute with what we know of arroyos and having some kind of a mesa.
 
 [00:30:08] Art Bell:  
-Well, let me tell you this, Linda. I was at Giza not all that long ago, and if somebody were to take a good quality 35 millimeter photograph of the rump area of the Sphinx in an area where there's been erosion and there's been a lot of erosion, we're only talking here about depending on who you want to believe, a couple of thousand to six thousand years, somewhat somewhere in that span.
+Well, let me tell you this, Linda. I was at Giza not all that long ago, and if somebody were to take a good quality 35-millimeter photograph of the rump area of the Sphinx in an area where there's been erosion and there's been a lot of erosion, we're only talking here about depending on who you want to believe, a couple of thousand to six thousand years, somewhat somewhere in that span.
 
 [00:30:33] Linda Moulton Howe:  
 In Egypt.

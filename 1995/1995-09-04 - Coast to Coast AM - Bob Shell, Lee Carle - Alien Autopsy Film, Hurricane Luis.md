@@ -785,7 +785,7 @@ Well, now the second part of that I'll deal with first.
 All right.
 
 [00:45:32] Bob Shell:  
-As far as nitrate, the information that Kodak did make nitrate 16 millimeter film came directly from Kodak, and it has come from several different sources at Kodak. I have no personal knowledge; I wasn't around in the '20s. But I would assume Kodak would know what they did and didn't do.
+As far as nitrate, the information that Kodak did make nitrate 16-millimeter film came directly from Kodak, and it has come from several different sources at Kodak. I have no personal knowledge; I wasn't around in the '20s. But I would assume Kodak would know what they did and didn't do.
 
 [00:45:51] Art Bell:  
 Good point.

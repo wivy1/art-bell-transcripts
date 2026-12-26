@@ -1236,7 +1236,7 @@ These things can get up to 30% efficiency. Now, a lot of people are wrong when t
 Well, that's not necessarily true.
 
 [01:57:09] Howard Bloom:  
-Well, you're apparently right, and I was apparently wrong because there's a new plan, and it has been financed by NASA, by NSF, and by the Electric Power Research Institute for a half mile long space solar power system.
+Well, you're apparently right, and I was apparently wrong because there's a new plan, and it has been financed by NASA, by NSF, and by the Electric Power Research Institute for a half-mile-long space solar power system.
 
 [01:57:23] Art Bell:  
 That's right.

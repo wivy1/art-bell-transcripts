@@ -1415,7 +1415,7 @@ We've contacted the FAA administration in Warren. They've advised nothing on the
 98, they're not aware of anything then, right?
 
 [01:08:38] Roy Ann Rudolph (recording):  
-Negative. He checked the radar and he advised negative, nothing on radar within 60 mile radius of the Youngstown area. Again, he did verify they have no contact with any helicopter or private owned vehicles that might be in the area. We are continually getting calls on this. So-
+Negative. He checked the radar and he advised negative, nothing on radar within 60-mile radius of the Youngstown area. Again, he did verify they have no contact with any helicopter or private owned vehicles that might be in the area. We are continually getting calls on this. So-
 
 [01:09:00] Unknown Speaker 2 (recording):  
 What's the area?

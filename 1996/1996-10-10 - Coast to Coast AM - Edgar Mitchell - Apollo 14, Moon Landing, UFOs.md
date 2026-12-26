@@ -689,7 +689,7 @@ And they sure aren't a couple of guys with boards and chains.
 Well, there's some of those, but
 
 [00:59:14] Art Bell:  
-Yeah, there's some of those. That's right, but not a 10 mile crop circle, for example, in Stonehenge, made up of 191 circles that formed in 15 minutes.
+Yeah, there's some of those. That's right, but not a 10-mile crop circle, for example, in Stonehenge, made up of 191 circles that formed in 15 minutes.
 
 [00:59:23] Edgar Mitchell:  
 Yeah, there's been some interesting stuff taking place there, and I don't really have some good answers, but I get I get become amused and tickled at it. There's something going on here that needs a little more investigation. I agree.

@@ -473,7 +473,7 @@ Also, our we had a 100 inch camera, which was highly classified at the time. Fro
 Really,
 
 [00:41:17] Philip J. Corso:  
-And this was highly classified at the time, and we were flying that over there. Now, Chris Wallace on prime time, he asked me one day when I was being interviewed on TV, Cold War, and I told him, Chris, I don't want to be ludicrous or it's not a joke. I'm very dead serious on this. I don't know of any Cold War. Every war I've been involved in was a hot war. And I told him, and people, boys were dying. They were shooting at each other, 30 millimeter shells and everything else coming at them.
+And this was highly classified at the time, and we were flying that over there. Now, Chris Wallace on prime time, he asked me one day when I was being interviewed on TV, Cold War, and I told him, Chris, I don't want to be ludicrous or it's not a joke. I'm very dead serious on this. I don't know of any Cold War. Every war I've been involved in was a hot war. And I told him, and people, boys were dying. They were shooting at each other, 30-millimeter shells and everything else coming at them.
 
 [00:41:48] Art Bell:  
 Colonel, how many aircraft and aircrew are you aware of that we lost during those kinds of operations?

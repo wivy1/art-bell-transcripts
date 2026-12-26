@@ -2767,7 +2767,7 @@ Right, and in the northern northern hemisphere, they're both really hurricanes o
 That's right. All right. So anyway, well,
 
 [02:25:51] Caller 70 (Dave):  
-Yeah. So the story was this: is when I was about in 1964, I was 17, and a friend and I were out at sea, and we had learned that there was a Russian spy ship sitting out, and there was a 3 mile limit in those days.
+Yeah. So the story was this: is when I was about in 1964, I was 17, and a friend and I were out at sea, and we had learned that there was a Russian spy ship sitting out, and there was a 3-mile limit in those days.
 
 [02:26:06] Art Bell:  
 Correct.

@@ -497,7 +497,7 @@ What do you think? Something like, say, an asteroid that would hit the Earth in,
 Oh no, just general hope because all with all, if you're all hopeless, you're all despairing.
 
 [00:37:59] Art Bell:  
-Well, if there but if there was a five mile wide rock coming at Earth, there'd be a lot of despair. Believe me.
+Well, if there but if there was a five-mile-wide rock coming at Earth, there'd be a lot of despair. Believe me.
 
 [00:38:07] Caller 10:  
 Well, I think God people would turn to God in that sort of time.

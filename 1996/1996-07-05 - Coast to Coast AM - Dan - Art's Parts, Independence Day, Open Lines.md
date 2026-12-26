@@ -2836,4 +2836,4 @@ All right, let her rip.
 Good night, America. Be good. Watch the heavens and watch thy back.
 
 [02:41:14] Art Bell:  
-Yeah, know that's good advice, isn't it? All right, I'll be here Sunday with Dreamland live, and then back again Monday night, Tuesday morning with Coast. Thank you all. I'm going to go on 38.90 lower sideband at about on about 15 minutes or so. So look for me there, 75 meter band, 38.90. I want to thank you all from the High Desert. I'm Art Bell. Good night, America.
+Yeah, know that's good advice, isn't it? All right, I'll be here Sunday with Dreamland live, and then back again Monday night, Tuesday morning with Coast. Thank you all. I'm going to go on 38.90 lower sideband at about on about 15 minutes or so. So look for me there, 75-meter band, 38.90. I want to thank you all from the High Desert. I'm Art Bell. Good night, America.

@@ -1468,7 +1468,7 @@ Well, just to fill in the details a little bit more, the spacecraft will be in a
 As it flies over during the course of the two-year mission, it will probably have of the order of six to twelve overflights of the somewhere in the Cydonia region. But the high-res camera is only able to take a strip maybe a kilometer to a kilometer and a half wide, so it could easily fly over, say, the pyramid there, but miss the face or one of the other artifacts. But flying over them and the images going into the camera doesn't get the images to Earth at all ever because the high-resolution data is so many bits, so many pixels. It uses up so much memory.
 
 [02:00:48] Tom Van Flandern:  
-It uses up so much memory. It can't be stored on the tape recorder for a whole strip. You can only take a 25 kilometer strip of data on a whole flight from pole to pole. So they have to select which 25 kilometers on that particular pass is going to be remembered and sent back to Earth, and all the rest is thrown away.
+It uses up so much memory. It can't be stored on the tape recorder for a whole strip. You can only take a 25-kilometer strip of data on a whole flight from pole to pole. So they have to select which 25 kilometers on that particular pass is going to be remembered and sent back to Earth, and all the rest is thrown away.
 
 [02:01:12] Art Bell:  
 I've got you.

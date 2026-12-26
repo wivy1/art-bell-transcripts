@@ -2231,7 +2231,7 @@ And Dr. David Anderson is my guest. He has created something that I had no idea 
 Yeah. I was just curious of what frequency range he was testing in.
 
 [02:17:21] David Anderson:  
-Well, it's a two-part answer, Scott. If, as I mentioned, that there are two things that happen with frequency in our experiments. The first one is we do induce a rotational magnetic field, and there's two components to that. The frequency that we use, one of them is just over the 10 meter band, just over the TV band. The other one falls right at about 405 megahertz, which is probably going to fall very close to probably I don't know where was the Philadelphia experiment at.
+Well, it's a two-part answer, Scott. If, as I mentioned, that there are two things that happen with frequency in our experiments. The first one is we do induce a rotational magnetic field, and there's two components to that. The frequency that we use, one of them is just over the 10-meter band, just over the TV band. The other one falls right at about 405 megahertz, which is probably going to fall very close to probably I don't know where was the Philadelphia experiment at.
 
 [02:17:50] Art Bell:  
 Don't tell me it was four or five. Actually, it was a hundred and something, 130 or 40 megahertz, I believe, and then later 400 megahertz.

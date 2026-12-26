@@ -737,7 +737,7 @@ Once you have your flares, people can do that. Submit the papers.
 Yes. Anyone that has gotten a video taped off of these network programs can scan it into their computer and compare all the lights. They can run optical waveform modulation functions and see what is exaggerated.
 
 [01:07:27] Caller 1 (Richard Motzer):  
-Jim, you know that there's only 230 lines of resolution compared to four thousand thirty-five millimeter film. We have thirty-five millimeter film, by the way, of this, and the person has now forbid me to show it to anybody. Jim has seen it. It's a structured object, not plasma gas. And all we need to do now is get another thirty-five print when they do another flare thing, and we have a hundred percent match. Okay. Laugh it off if you want.
+Jim, you know that there's only 230 lines of resolution compared to four thousand thirty-five millimeter film. We have thirty-five-millimeter film, by the way, of this, and the person has now forbid me to show it to anybody. Jim has seen it. It's a structured object, not plasma gas. And all we need to do now is get another thirty-five print when they do another flare thing, and we have a hundred percent match. Okay. Laugh it off if you want.
 
 [01:07:56] Jim Dilettoso:  
 I'm not. I'm being very serious about what I'm doing, and I can't believe that a discussion about an event of this importance has deteriorated into this.
@@ -920,7 +920,7 @@ I just want to know how I'm going to patch it. Okay, I'll figure it out here.
 It doesn't matter. I mean, you can if it's an answering machine, right? Is what it is.
 
 [01:14:58] Caller 1 (Richard Motzer):  
-Oh no, no. What I did. Oh, excuse me, Art. What I did was I turned my eight millimeter camcorder on and photographed the answer machine as I pushed to play the message. Yeah, I have it archived on eight millimeter camcorder film. It was easy enough. It was on the answer machine. I could just push the button. So I'm sorry you didn't understand what I'm up against on this end. I have to first of all get the camcorder out. I got to put an audio patch out.
+Oh no, no. What I did. Oh, excuse me, Art. What I did was I turned my eight-millimeter camcorder on and photographed the answer machine as I pushed to play the message. Yeah, I have it archived on eight-millimeter camcorder film. It was easy enough. It was on the answer machine. I could just push the button. So I'm sorry you didn't understand what I'm up against on this end. I have to first of all get the camcorder out. I got to put an audio patch out.
 
 [01:15:22] Art Bell:  
 Yeah. Well, to get an audio, I mean you can. Yeah, that's true. You've got to find a way to get some audio. Right.

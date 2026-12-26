@@ -1429,7 +1429,7 @@ Sit right here. No, I'm. I agree with you.
 We need to have five or eight million hams. After all, there's like three million hams in Japan now. But we have about five or six hundred thousand.
 
 [01:31:36] Art Bell:  
-Wayne, come out to Los Angeles. Listen to what's going on on the two meter ham repeaters. And well-
+Wayne, come out to Los Angeles. Listen to what's going on on the two-meter ham repeaters. And well-
 
 [01:31:41] Wayne Green:  
 Just a couple of them.

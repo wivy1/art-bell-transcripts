@@ -1908,7 +1908,7 @@ Okay, so that's the pinnacle of our civilization. Now, I submit to you that on a
 Well, if they knew that they were going to develop that, maybe they would make that decision. But you know, what if you could go back to 1492 and talk to Chris Columbus there in Spain and say, "You know, Chris, it's possible to cross the Atlantic in six hours in an uncomfortable seat, eating peanuts off your lap. So forget these wooden ships." I mean, is he going to sit around and wait for that? He might, but I doubt it. I think he'd just say, look, maybe the wooden ship's good enough.
 
 [03:14:18] Art Bell:  
-I think it's a great argument, but Seth, I think you're trying to go to the moon on a tricycle. I think you've got all the effort and gumption, and you really want to make it there, but the technology and the science is just not there. It's too vast. I don't care if you're using 21 centimeter radio or lasers. It's just it's a needle in the haystack. No one's going to use it. They're going to wait until they have a technology that can actually be done.
+I think it's a great argument, but Seth, I think you're trying to go to the moon on a tricycle. I think you've got all the effort and gumption, and you really want to make it there, but the technology and the science is just not there. It's too vast. I don't care if you're using 21-centimeter radio or lasers. It's just it's a needle in the haystack. No one's going to use it. They're going to wait until they have a technology that can actually be done.
 
 [03:14:38] Seth Shostak:  
 All right. So what you're suggesting is don't do the experiment. Sit around and wait. Is that it?

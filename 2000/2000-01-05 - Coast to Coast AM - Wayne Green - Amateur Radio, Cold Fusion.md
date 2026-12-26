@@ -950,7 +950,7 @@ It was a tragic mistake that we ever created it where we did. We can't do anythi
 No, they took away a ham band.
 
 [01:24:55] Art Bell:  
-Yeah, I know. The 11 meter band.
+Yeah, I know. The 11-meter band.
 
 [01:24:58] Wayne Green:  
 Right.
@@ -3413,7 +3413,7 @@ And it was interesting about the ham thing. Well, I think the computer stuff is 
 Yeah, I know.
 
 [03:11:41] Caller 28:  
-I don't have a computer. I'm not computer literate, unfortunately, because everybody wants to. We're in a group out here, two meter group. I'm a no code tech. I'm real glad to see about this five word a minute.
+I don't have a computer. I'm not computer literate, unfortunately, because everybody wants to. We're in a group out here, two-meter group. I'm a no code tech. I'm real glad to see about this five word a minute.
 
 [03:11:54] Art Bell:  
 You're going to jump on it?

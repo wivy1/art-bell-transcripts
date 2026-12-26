@@ -92,7 +92,7 @@ Oh yeah, and I had a beeper transponder that I had in there, so I could track th
 Wow,
 
 [00:15:16] David Adair:  
-It came back within about a half mile radius of where I launched it. But the first place I launched was kind of at the very end of the yard, which was toward a cow field, and I incinerated the yard about you know about size about quarter size of a football field. It was burnt to the crisp, right down to the roots of the grass. And
+It came back within about a half-mile radius of where I launched it. But the first place I launched was kind of at the very end of the yard, which was toward a cow field, and I incinerated the yard about you know about size about quarter size of a football field. It was burnt to the crisp, right down to the roots of the grass. And
 
 [00:15:36] Art Bell:  
 Oh,

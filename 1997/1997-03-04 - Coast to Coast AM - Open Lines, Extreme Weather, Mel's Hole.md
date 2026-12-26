@@ -1347,7 +1347,7 @@ Okay.
 I was wondering what you thought about six meters.
 
 [01:11:09] Art Bell:  
-I think that right now, with the sunspot cycle at low six meters is not too interesting. When we begin to get a lot of sporadic E, skip what's called sporadic E, then you'll get six meter openings, a lot of them, and it begins to get very interesting. Otherwise, it is for the most part a local band.
+I think that right now, with the sunspot cycle at low six meters is not too interesting. When we begin to get a lot of sporadic E, skip what's called sporadic E, then you'll get six-meter openings, a lot of them, and it begins to get very interesting. Otherwise, it is for the most part a local band.
 
 [01:11:33] Caller 20:  
 That's what I heard. I really want to get into six meters because I heard it's interesting when it opens up.

@@ -1393,7 +1393,7 @@ And I'm telling you, what they don't know would fill encyclopedias, because they
 Yes.
 
 [02:01:03] John Cogan:  
-You ask one of them about it, they wouldn't even know where to start. They couldn't tell you a thing. It would be like the dinosaur article I told you about. Well, it would throw a cloud of dust up into the air, and it probably stay there for two months. Well, it'll stay there for 2,000 years because it goes so high. There's no gravity. There's very little, and it takes forever for it to come down. And so, but they don't know their physics, their geophysics. They can't tell you Newton's law of gravity, and that is what tells you that it won't come down. And also, for instance, the speed of the asteroid impact is all important. You can take a six mile diameter asteroid, and if it hits the Earth at 10,000 miles an hour, that's one thing. If it hits the Earth at 40,000 miles an hour, that's another. But is it only four times as hard? No, physics tells you that force of impact is force equals mass times velocity squared, and when you put that squared in there, that's velocity times itself, so it doesn't hit four times as hard. It hits about 20 times as hard. So speed is absolutely everything. Now, back to our academians. Do they know that? I bet they don't. And yet they write these articles for Science magazine and everything else, and their ignorance of ships and boats, as Heyerdahl points out, they don't know anything about ocean currents.
+You ask one of them about it, they wouldn't even know where to start. They couldn't tell you a thing. It would be like the dinosaur article I told you about. Well, it would throw a cloud of dust up into the air, and it probably stay there for two months. Well, it'll stay there for 2,000 years because it goes so high. There's no gravity. There's very little, and it takes forever for it to come down. And so, but they don't know their physics, their geophysics. They can't tell you Newton's law of gravity, and that is what tells you that it won't come down. And also, for instance, the speed of the asteroid impact is all important. You can take a six-mile-diameter asteroid, and if it hits the Earth at 10,000 miles an hour, that's one thing. If it hits the Earth at 40,000 miles an hour, that's another. But is it only four times as hard? No, physics tells you that force of impact is force equals mass times velocity squared, and when you put that squared in there, that's velocity times itself, so it doesn't hit four times as hard. It hits about 20 times as hard. So speed is absolutely everything. Now, back to our academians. Do they know that? I bet they don't. And yet they write these articles for Science magazine and everything else, and their ignorance of ships and boats, as Heyerdahl points out, they don't know anything about ocean currents.
 
 [02:02:41] Art Bell:  
 And why don't they? I mean, all of this would be they'd have to examine it in writing up their theories of you know how things went.
@@ -1624,7 +1624,7 @@ There was debris fields in North America, some I believe 500 to 600 miles away f
 Okay. And oh yeah, it would be there for sure. As far as I know now, that crater is quite large and is circular, which indicates that the bolide was coming straight down, more or less. It wasn't at an angle, whereas this one was, and now I don't know your measurements, but actually the crater out there in the ocean is very large. It's 70 miles wide. That's
 
 [02:16:38] Caller 12:  
-Well again an impactor of again the size you're talking, some 6 miles traveling at you know thousands of miles would make it would create again create a crater like over well again if it was like Chicxulub, you're looking at like some 180 kilometer crater.
+Well again an impactor of again the size you're talking, some 6 miles traveling at you know thousands of miles would make it would create again create a crater like over well again if it was like Chicxulub, you're looking at like some 180-kilometer crater.
 
 [02:16:59] John Cogan:  
 Well, and again, divide that by you know six tenths of that, and you've got miles, and so you're talking about 100 miles crater. And the crater that is on the bathymetric maps out there in the Atlantic is almost that. It is 24,000 feet deep. It's
@@ -1903,7 +1903,7 @@ Yes, I am.
 Okay. A comet, as a rule, is a lighter type of thing. Halley's comet and so on. Sometimes they call it frozen ice and things like that. It's a different animal than an asteroid, which is a solid rock, and even rock's kind of a wrong word. Sometimes that's a nickel iron object. In fact, they're fabulously valuable. If one could just grab one, you'd have metal that would be just worth millions of dollars. Some of them, and so they are a little different in their nature: frozen ice versus a nickel iron core. But they're just objects that sail around, and I don't know how one gets made versus another one.
 
 [02:38:53] Art Bell:  
-Well, what would be the difference in a six mile a wide hunk of nickel or iron and a six mile wide comet ice?
+Well, what would be the difference in a six mile a wide hunk of nickel or iron and a six-mile-wide comet ice?
 
 [02:39:04] John Cogan:  
 I you know I just suppose it's a matter of mass and density and probably the comet would not do as much harm when it smacked the Earth. But that's all I can say. Art.
@@ -1981,7 +1981,7 @@ Number two: How do we know for certain that this existence that we all reside in
 Yes, yes.
 
 [02:41:25] Caller 18 (Craig):  
-And number three, this would be my kind of big one, considering this six mile wide asteroid and thinking about what we assume we know about consciousness and the afterlife. Let's say a six mile wide asteroid slammed into planet Earth and hundreds of thousands and millions of people died all at once.
+And number three, this would be my kind of big one, considering this six-mile-wide asteroid and thinking about what we assume we know about consciousness and the afterlife. Let's say a six-mile-wide asteroid slammed into planet Earth and hundreds of thousands and millions of people died all at once.
 
 [02:41:45] Art Bell:  
 Yes.

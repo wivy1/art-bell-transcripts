@@ -3017,7 +3017,7 @@ Well, there's one other thing I want to add.
 Yeah.
 
 [03:26:01] Art Bell:  
-And that is, we now know that this lost city is under Cuban territorial waters. I'm talking about 12 mile waters. Now, it would make sense. I mean, side scan sonar is relatively new, and if it's in Cuban waters, then the only people that would know it's there, other than this brand new research by somebody who's got an in in Cuba and can, you know, troll those waters looking for something like this, would be the U.S. Navy, maybe even the Russian Navy. They would know, but they'd be the only ones because that kind of research has not been allowed around Cuba until now, right? No, right.
+And that is, we now know that this lost city is under Cuban territorial waters. I'm talking about 12-mile waters. Now, it would make sense. I mean, side scan sonar is relatively new, and if it's in Cuban waters, then the only people that would know it's there, other than this brand new research by somebody who's got an in in Cuba and can, you know, troll those waters looking for something like this, would be the U.S. Navy, maybe even the Russian Navy. They would know, but they'd be the only ones because that kind of research has not been allowed around Cuba until now, right? No, right.
 
 [03:26:52] Caller 35 (Jim):  
 Again, it was the Russian that originally uncovered it, though, right?

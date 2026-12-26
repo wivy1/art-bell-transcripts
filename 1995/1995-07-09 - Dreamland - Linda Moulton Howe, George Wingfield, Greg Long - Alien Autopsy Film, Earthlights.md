@@ -200,7 +200,7 @@ Very confused and puzzled. I would say that everyone from Michael Swords to othe
 That's true.
 
 [00:27:26] Linda Moulton Howe:  
-Why is it that this first release of something that purports to be sixteen millimeter film and photographs of a non-human being from a crash disk and retrieval somewhere in the summer of forty-seven-in this case, it seems to be June, not July-why would it not look like anything that anybody else has ever described? This is very, very puzzling. If it is even supposed to be a hoax,
+Why is it that this first release of something that purports to be sixteen-millimeter film and photographs of a non-human being from a crash disk and retrieval somewhere in the summer of forty-seven-in this case, it seems to be June, not July-why would it not look like anything that anybody else has ever described? This is very, very puzzling. If it is even supposed to be a hoax,
 
 [00:27:50] Art Bell:  
 It is. All right. Well, we've got to go, but I want to thank both of you for the update. And without having been at MUFON, you have given us the best word picture we could possibly have obtained. Thank you.

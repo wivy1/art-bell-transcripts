@@ -624,7 +624,7 @@ That's right.
 If we can trust that this person is not using a computer in that sense, then it is a most remarkable picture.
 
 [01:13:00] Art Bell:  
-Bear in mind, I've got the. I did the scan. It's a Kodak photograph, 35 millimeter photograph, and I've got the photograph.
+Bear in mind, I've got the. I did the scan. It's a Kodak photograph, 35-millimeter photograph, and I've got the photograph.
 
 [01:13:08] Brad Steiger:  
 The thing that, when Sherry and I saw it, that we said immediately, you've of course heard countless stories of the phantom hitchhiker.

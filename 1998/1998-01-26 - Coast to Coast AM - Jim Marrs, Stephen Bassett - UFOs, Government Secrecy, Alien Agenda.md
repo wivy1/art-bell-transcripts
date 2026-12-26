@@ -233,7 +233,7 @@ Yeah, let me stop you very quickly. There was a program about a week ago on an a
 I don't think so. I may not have.
 
 [00:26:14] Art Bell:  
-Okay, put on by the UPN network, and it was about an abduction of an entire family. And it was run as a real program, in other words, with real eight millimeter footage. And UPN at the end actually ran credits like Alien One, Alien Two, played by so and so, and they ran it as a is this real kind of deal? So you didn't hear about that?
+Okay, put on by the UPN network, and it was about an abduction of an entire family. And it was run as a real program, in other words, with real eight-millimeter footage. And UPN at the end actually ran credits like Alien One, Alien Two, played by so and so, and they ran it as a is this real kind of deal? So you didn't hear about that?
 
 [00:26:41] Jim Marrs:  
 No, I'm not familiar with that issue.

@@ -2066,7 +2066,7 @@ What does your paper say?" And I said, "Nothing." And I said, "They won't tell u
 Yes.
 
 [02:19:25] Caller 30 (Kathy):  
-You know, like 5 miles from my house. The crack, the 43 mile crack, runs like a half a block from behind me. We're in two and a half acre parcels. This crack you can couldn't see the bottom when you looked down.
+You know, like 5 miles from my house. The crack, the 43-mile crack, runs like a half a block from behind me. We're in two and a half acre parcels. This crack you can couldn't see the bottom when you looked down.
 
 [02:19:42] Art Bell:  
 Right

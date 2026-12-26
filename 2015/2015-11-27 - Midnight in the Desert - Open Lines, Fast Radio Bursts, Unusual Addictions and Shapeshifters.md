@@ -622,7 +622,7 @@ Slowly, because pretty much me and my wife split up, and instead of me going to 
 That's a good addiction.
 
 [00:38:54] Caller 6:  
-When I say addiction, I mean it does get in the way of my personal finances. I am now addicted to building ten meter amplifiers.
+When I say addiction, I mean it does get in the way of my personal finances. I am now addicted to building ten-meter amplifiers.
 
 [00:39:05] Art Bell:  
 Ten is that ten or eleven meter?
@@ -637,7 +637,7 @@ Well, let's say it. But I think you mean eleven.
 Well, you know, if it works for ten, it works for eleven.
 
 [00:39:19] Art Bell:  
-Well, yeah, there is that. I mean, generally, not always. Some manufacturers put something in. By the way, I'm hearing myself in the background. Some manufacturers put in something special so that those eleven meter guys can't use ten meter amps. You know that, right?
+Well, yeah, there is that. I mean, generally, not always. Some manufacturers put something in. By the way, I'm hearing myself in the background. Some manufacturers put in something special so that those eleven-meter guys can't use ten-meter amps. You know that, right?
 
 [00:39:37] Caller 6:  
 Right. So it won't work on AM.

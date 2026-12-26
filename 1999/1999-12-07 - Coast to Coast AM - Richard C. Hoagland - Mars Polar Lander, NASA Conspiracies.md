@@ -908,7 +908,7 @@ And it was chosen as the first rocket site because you could launch rockets into
 Right.
 
 [01:25:59] Richard C. Hoagland:  
-The cliche we see in the Indiana Jones movies is not a cliche. It's real. They actually sent on expeditions. I have film from the archives, eight millimeter film of an SS expedition coming back with a mule train of 140 mules loaded with crates of documents, including several monks. No.
+The cliche we see in the Indiana Jones movies is not a cliche. It's real. They actually sent on expeditions. I have film from the archives, eight-millimeter film of an SS expedition coming back with a mule train of 140 mules loaded with crates of documents, including several monks. No.
 
 [01:26:19] Art Bell:  
 I really believe I've seen quite a bit on that. I think you're right. Yeah.

@@ -695,7 +695,7 @@ Have you heard? Elevators, there are space elevators on the drawing board, and t
 Well, I've had a couple of guys discussing nanotechnology who said that there is some technology in the nano world now that would apply to perhaps building a real space elevator. The whole...
 
 [01:00:19] Charles Shults III:  
-And that's right. That's probably fullerene whiskers, which have a higher tensile strength than diamond. And if we could learn to bulk manufacture that and build cables out of it, a length of cable made out of fullerene whisker, which is a carbon product, would be able to support a 3,400 kilometer long length of itself before breaking. Wow! And that's the sort of stuff we need.
+And that's right. That's probably fullerene whiskers, which have a higher tensile strength than diamond. And if we could learn to bulk manufacture that and build cables out of it, a length of cable made out of fullerene whisker, which is a carbon product, would be able to support a 3,400-kilometer-long length of itself before breaking. Wow! And that's the sort of stuff we need.
 
 [01:00:39] Art Bell:  
 And that could add up to an elevator to space. That's such an incredible thought. And so then the price per pound to get stuff to space, once you've got that kind of technology, goes about where?
@@ -1902,7 +1902,7 @@ Hello.
 Hi.
 
 [02:40:50] Caller 18:  
-One time I heard that there is a large circular escarpment on one side of Mars. That's like a crater. Do you think a large asteroid bashed away a big chunk of Mars and formed the 10 mile diameter moon Phobos, which orbits 3,700 miles above the surface one time every seven hours and 39 minutes?
+One time I heard that there is a large circular escarpment on one side of Mars. That's like a crater. Do you think a large asteroid bashed away a big chunk of Mars and formed the 10-mile-diameter moon Phobos, which orbits 3,700 miles above the surface one time every seven hours and 39 minutes?
 
 [02:41:16] Charles Shults III:  
 Actually, no. I think that Phobos is a captured asteroid, and that other asteroids have struck the surface. There's no doubt that asteroids and meteors have struck Mars in the past and left all the cratering that we see. We see a record of that on our own moon, and in some places even on our Earth. The only difference is on the Earth, erosion has erased most of these signs. On the Moon, that erosion doesn't occur. Mars has very little erosion compared to the Earth, and so many of its craters and basins that have been created by impacts are still very visible today.

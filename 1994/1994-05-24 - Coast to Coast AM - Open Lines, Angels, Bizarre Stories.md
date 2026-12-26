@@ -1391,7 +1391,7 @@ That reaches seven miles into the sky.
 [01:33:58] Art Bell:  
 Right.
 
-I believe that he's come up with this based on calculations with regard to reflectivity of some object, rather than a good clear picture of a big old seven mile high crystal building. Is that correct?
+I believe that he's come up with this based on calculations with regard to reflectivity of some object, rather than a good clear picture of a big old seven-mile-high crystal building. Is that correct?
 
 [01:34:13] Caller 17 (Greg):  
 Well, no, I take it more he's got photographic proof. He was stating that anybody with the old NASA photos, the ones that they were releasing all over the place like crazy during the moon explorations,

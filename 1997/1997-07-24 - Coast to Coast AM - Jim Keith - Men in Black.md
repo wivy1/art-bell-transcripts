@@ -1244,7 +1244,7 @@ Oh, I tell you, Catholicism and the Vatican. These are very, very strange, secre
 I'm familiar with Mr. Martin. You know, there is a secret society, a secret Catholic society called the Knights of the Apocalypse that was founded in the late 1600s, and its whole purpose is to combat the Antichrist. Now they may see UFOs as being agents of the Antichrist. So indeed, this is another thread, this kind of secret society thread.
 
 [01:42:32] Art Bell:  
-The Knights of the Apocalypse. Exactly. Wow. I in my last interview with Father Martin, he's very well connected in the Vatican, as advised to popes, and there is a seven mile labyrinth of secret material below the Vatican. Father Martin tells me that if I wish to contact him, because I'm going to Rome in October, and I've been sitting here contemplating ever since whether I really want to enter such a secret area, be beneath the Vatican. I may or may not do it. Depends on how adventurous I feel. But none of us is adventurous enough, still, man.
+The Knights of the Apocalypse. Exactly. Wow. I in my last interview with Father Martin, he's very well connected in the Vatican, as advised to popes, and there is a seven-mile labyrinth of secret material below the Vatican. Father Martin tells me that if I wish to contact him, because I'm going to Rome in October, and I've been sitting here contemplating ever since whether I really want to enter such a secret area, be beneath the Vatican. I may or may not do it. Depends on how adventurous I feel. But none of us is adventurous enough, still, man.
 
 [01:43:18] Jim Keith:  
 Actually, that that labyrinth sounds like kick. Actually, that that labyrinth.

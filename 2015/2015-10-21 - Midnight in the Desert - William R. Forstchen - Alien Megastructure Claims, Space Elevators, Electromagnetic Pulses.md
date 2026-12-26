@@ -236,7 +236,7 @@ Same thing would work with a space elevator, and once you get that first thread 
 Yes.
 
 [00:38:05] William R. Forstchen:  
-In the same way we used to build suspension bridges, you got that first wire across, and then you would attach spinners to it that would just start adding more and more threads and layering it out bigger and bigger. One of the things I came up with, actually building off other people's work, would be not necessarily would you then be adding more threads, but you would be stitching on something that looked like 35 millimeter film, perforated on either side that you can stitch them together, and then you can be running material up and down the side of that, going up and going down. And the fascinating part of it is, it's almost energy free once you get it in place.
+In the same way we used to build suspension bridges, you got that first wire across, and then you would attach spinners to it that would just start adding more and more threads and layering it out bigger and bigger. One of the things I came up with, actually building off other people's work, would be not necessarily would you then be adding more threads, but you would be stitching on something that looked like 35-millimeter film, perforated on either side that you can stitch them together, and then you can be running material up and down the side of that, going up and going down. And the fascinating part of it is, it's almost energy free once you get it in place.
 
 [00:38:47] Art Bell:  
 How strong are these carbon fibers, nanotech things? How strong potentially is? Is there a way you can tell me compared to I don't know steel compared to something we know,
@@ -278,7 +278,7 @@ It's it is actually a molecular rearranging of carbon, and it's also referred to
 Oh,
 
 [00:40:22] William R. Forstchen:  
-Okay. Buckminster Fuller, because it looks very similar to Buckminster Fuller's geodesic domes, And we're talking about at the molecular level. When we master stitching those together and being able to turn them out as a wire thread or as a flat film, like old 35 millimeter film, you have the construction material of the future.
+Okay. Buckminster Fuller, because it looks very similar to Buckminster Fuller's geodesic domes, And we're talking about at the molecular level. When we master stitching those together and being able to turn them out as a wire thread or as a flat film, like old 35-millimeter film, you have the construction material of the future.
 
 [00:40:50] Art Bell:  
 Okay. If you can help me out understanding how big this so-called pillar to the sky would have to be to transport whatever it is we plan to transport up to geosync orbit in a way that well, let's even back up from that. Right now, what does it cost to launch a pound of something or another into geosync?
@@ -560,7 +560,7 @@ Yes.
 If a glove, professor hit your space pillar to the sky, that would be enough to fracture it.
 
 [00:57:25] William R. Forstchen:  
-Potentially, particularly in the opening stage of construction, but it's another reason. While working on the book and some of the new research coming out, I myself was moving from the concept of a thread to something that looks like thirty-five millimeter film, that if need be you can turn sideways or you stitch fifty, twenty, a hundred of these films together. You have a structure that's 10, 20, 30 meters wide. Yes, a glove could damage it, but the rest of the structure will survive.
+Potentially, particularly in the opening stage of construction, but it's another reason. While working on the book and some of the new research coming out, I myself was moving from the concept of a thread to something that looks like thirty-five-millimeter film, that if need be you can turn sideways or you stitch fifty, twenty, a hundred of these films together. You have a structure that's 10, 20, 30 meters wide. Yes, a glove could damage it, but the rest of the structure will survive.
 
 [00:58:01] Art Bell:  
 What about one of Ronald Reagan's satellites sitting up there, protecting it with lasers?
@@ -1475,7 +1475,7 @@ Two, sorry. One, I assume that cargo would be going up the space elevator, and h
 A nice leisurely ride, 150 200 miles an hour as we're going through the Earth's atmosphere, and then three four hundred miles an hour the rest of the way up. And let me throw in one of the early inspirations for it was I thought up a sport, space diving. You got a platform at 500 miles up. The question is, what happens if you step off the platform? 99% of people say, "Oh, you go into orbit." No, you fall. It would be one heck of a ride, the ultimate sport, the ultimate skydiving experience.
 
 [02:07:24] Caller 6 (George):  
-Well, and that's kind of my other question. I assume that you'd be able to stop it at any point and got off maybe at the level that the ISS is at. I mean, not that it would necessarily be right there, but you'd be able to go up to the 500 mile mark or the-
+Well, and that's kind of my other question. I assume that you'd be able to stop it at any point and got off maybe at the level that the ISS is at. I mean, not that it would necessarily be right there, but you'd be able to go up to the 500-mile mark or the-
 
 [02:07:41] William R. Forstchen:  
 You can join a 500 mile club.

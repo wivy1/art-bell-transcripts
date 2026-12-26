@@ -1523,7 +1523,7 @@ They'll be safe.
 They just might be away from home for a while. Now, Joshua in Fort Lauderdale asks, "What about fueling? In other words, could you or would you or would the vehicle be programmed to know where fuel is and when in need, go and seek it out and stop if you were on a long trip?"
 
 [02:26:14] Paul Moller:  
-Yeah, that would all be programmed ahead of time. Any since it's a 900 mile trip, if you were coding in a number that was more than a the 900 mile range, it would automatically land at some point and be refueled along the line. That would not be difficult to add to the system. The system is pretty intelligent because it is a digital system with a lot of programming powers. So you could pretty much ask it to do almost anything, and it would be capable of doing it.
+Yeah, that would all be programmed ahead of time. Any since it's a 900-mile trip, if you were coding in a number that was more than a the 900-mile range, it would automatically land at some point and be refueled along the line. That would not be difficult to add to the system. The system is pretty intelligent because it is a digital system with a lot of programming powers. So you could pretty much ask it to do almost anything, and it would be capable of doing it.
 
 [02:26:46] Art Bell:  
 All right, we all we've come a little ways with regard to service of automobiles. I mean, it used to be that you had to have a tune up pretty quick. I mean, a few thousand miles you had to have a tune up. Now I think you can go like a lot of cars, 100,000 miles before you even get a tune-up. What would the service, what kind of service would be mandatory with these engines, as you now know about it, as you think it will be commercially? What would service be like?

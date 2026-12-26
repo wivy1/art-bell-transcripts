@@ -1250,7 +1250,7 @@ All right. We've known that for many many years. The key thing that this data to
 Why?
 
 [01:38:04] Richard C. Hoagland:  
-Well, the Tharsis bulge is a 16 mile high bulge. How do you get water to sit on top of a 16 mile high mountain? Normally, gravity would make it go downhill, wouldn't it?
+Well, the Tharsis bulge is a 16-mile-high bulge. How do you get water to sit on top of a 16-mile-high mountain? Normally, gravity would make it go downhill, wouldn't it?
 
 [01:38:17] Art Bell:  
 Yes.

@@ -554,10 +554,10 @@ And over Coast, I basically said to this audience, please let him know that when
 Yes,
 
 [00:27:29] Richard C. Hoagland:  
-He has a color stereo camera that he spent the last ten fifteen years developing, which can give us two meter resolution in color and stereo, Art.
+He has a color stereo camera that he spent the last ten fifteen years developing, which can give us two-meter resolution in color and stereo, Art.
 
 [00:27:44] Art Bell:  
-Do you want two meter resolution? I mean, that's well. I guess you do.
+Do you want two-meter resolution? I mean, that's well. I guess you do.
 
 [00:27:49] Richard C. Hoagland:  
 Two meter is 10 times better than the twenty meter of Odyssey.

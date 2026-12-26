@@ -1618,7 +1618,7 @@ Yeah, it's a colleague of mine that found a host in Memphis, and we'll be moving
 Okay. Are you taking now regular photographs of Hale-Bopp?
 
 [01:51:26] Alan Hale:  
-The only thing I'm doing to take photographs Hale-Bopp is I'm sticking a 35 millimeter camera on a tripod, and opening up the shutter for 30 or 40 seconds.
+The only thing I'm doing to take photographs Hale-Bopp is I'm sticking a 35-millimeter camera on a tripod, and opening up the shutter for 30 or 40 seconds.
 
 [01:51:35] Art Bell:  
 Really.

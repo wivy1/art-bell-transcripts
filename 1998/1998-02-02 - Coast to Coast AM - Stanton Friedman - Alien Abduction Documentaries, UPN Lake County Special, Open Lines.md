@@ -851,7 +851,7 @@ No, and they wouldn't. Oh, they wouldn't. What you said was just fine, and on an
 Yeah, and the battery melting,
 
 [01:04:07] Art Bell:  
-And all of that stuff. They look. They said this was eight millimeter film. Was it?
+And all of that stuff. They look. They said this was eight-millimeter film. Was it?
 
 [01:04:14] Stanton Friedman:  
 Well, I'm sure it wasn't. Look, it was totally a manufactured production. I guess a similar version had been around for some time. I have to ask, though. Okay, suppose somebody else had been on. Forget the community. That's a small percentage of the world. There were probably what three to five million viewers, anyway. I don't know what the ratings were, so I can't say. Would we all be better off if somebody less well equipped, if one of the phonies that are out there, for example, had been on the show instead, and as an expert said things that weren't true? And boy, that happens a lot, Art.
@@ -971,7 +971,7 @@ Yeah, yeah. So it was widely seen. There's no question about that. And people we
 Either scared or
 
 [01:17:45] Art Bell:  
-Both. No. Well, a few scared, most angry because you know I've got a fairly educated audience in the field of ufology and they were insulted. They were insulted. On the one hand, it was said to be eight millimeter film, and on the other, we've got credits at the end showing the whole thing was acted, and we've got a presentation that suggests that it's a real presentation.
+Both. No. Well, a few scared, most angry because you know I've got a fairly educated audience in the field of ufology and they were insulted. They were insulted. On the one hand, it was said to be eight-millimeter film, and on the other, we've got credits at the end showing the whole thing was acted, and we've got a presentation that suggests that it's a real presentation.
 
 [01:18:11] Stanton Friedman:  
 Oh yes, I understand. The sheriff's department up in Lake County, Minnesota, got loads of calls and knew nothing about this family.

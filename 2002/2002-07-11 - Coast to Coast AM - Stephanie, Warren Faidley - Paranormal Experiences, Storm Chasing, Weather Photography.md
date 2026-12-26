@@ -2105,7 +2105,7 @@ You're much safer doing that. You're more you're much safer to be seeking shelte
 All right, I appreciate that information. I'll remember it too. First time caller line, you're on the air with Warren Faidley. Hi.
 
 [01:55:48] Caller 10:  
-Good evening, sir. Or good morning. Actually, it'd be now here in Iowa. Warren, I got a firsthand experience and a question for you. It was an evening many years back, driving from the Colorado River from Lake Havasu City down to Parker, and my dad and I decided to do a little storm chasing of our own. And we were driving through a monsoon storm that had been you know building up all day long, and it was dissipating pretty good. And we started following it, and it was heading, you know, along the river. And as we were going through it, my dad decided, you know, we better remove the coax off our two meter antenna, our radio off the pickup truck we were driving there.
+Good evening, sir. Or good morning. Actually, it'd be now here in Iowa. Warren, I got a firsthand experience and a question for you. It was an evening many years back, driving from the Colorado River from Lake Havasu City down to Parker, and my dad and I decided to do a little storm chasing of our own. And we were driving through a monsoon storm that had been you know building up all day long, and it was dissipating pretty good. And we started following it, and it was heading, you know, along the river. And as we were going through it, my dad decided, you know, we better remove the coax off our two-meter antenna, our radio off the pickup truck we were driving there.
 
 [01:56:28] Art Bell:  
 That's a ham antenna, folks.
@@ -2120,7 +2120,7 @@ Oh, that's really.
 It would, it would completely stop, and the lightning would go off, and then it would be like this for you know a couple, three or four seconds, and it would start up again.
 
 [01:57:14] Art Bell:  
-Sir, you were in an extremely dangerous situation. The two meter antenna Warren is a short antenna,
+Sir, you were in an extremely dangerous situation. The two-meter antenna Warren is a short antenna,
 
 [01:57:20] Warren Faidley:  
 Right? Yeah,
@@ -2156,7 +2156,7 @@ Glad to meet you.
 There we go. But yeah, when the antennas, you know, a lot of times, believe it or not, I've been there. Storms and the antennas will actually sizzle and pop, and that is the energy building up. Now that doesn't necessarily say there's going to be that connection made between the ground, the cloud, the cloud, the ground, whichever way it is. That doesn't mean that. And I have to tell you this story. This is really quick, but it's awfully funny. I was on top of a mountain here in Arizona shooting lightning a couple years ago, and there were a number of other photographers there watching what I was doing, and I heard the antennas and saw them starting to pop and sizzle. Well, I thought I'm not staying here, so I jumped in the truck immediately, packed everything up, and these guys were all just laughing. You know, there's Warren. The storm chasers, you know, jumping in the truck when there's a little bit of lightning. About five seconds later, a lightning bolt hit, and it must have been maybe a quarter mile away, and these guys jumped about you know two feet off the ground.
 
 [01:58:46] Art Bell:  
-Of course. So when something, you know, normally I've got like a 100-foot tower here at the house, and I've got 175 feet on each side of the tower coming off 100 feet for low band work. And of course, if you don't have that insulated, when there's a lot of wind, you get incredible voltages. But or in a thunderstorm, it gets really mean. I mean, you get big arcs that appear in the antenna tuner to ground. But gee whiz, for a two meter antenna to be taking a charge like that. You're in a very dangerous area.
+Of course. So when something, you know, normally I've got like a 100-foot tower here at the house, and I've got 175 feet on each side of the tower coming off 100 feet for low band work. And of course, if you don't have that insulated, when there's a lot of wind, you get incredible voltages. But or in a thunderstorm, it gets really mean. I mean, you get big arcs that appear in the antenna tuner to ground. But gee whiz, for a two-meter antenna to be taking a charge like that. You're in a very dangerous area.
 
 [01:59:18] Warren Faidley:  
 Yeah, absolutely. You know, and I don't know what the wisdom would be of unplugging it. He may have saved his radio, but you know, who knows? The line, you know, who knows if you're safer leaving it connected or not? That's probably pretty hard to say.

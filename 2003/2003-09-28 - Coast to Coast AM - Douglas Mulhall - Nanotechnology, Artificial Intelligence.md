@@ -680,7 +680,7 @@ Yeah. So the progress has been really tremendous.
 So, and what do you get with carbon nanotubes?
 
 [01:08:49] Douglas Mulhall:  
-You get tremendous strength and flexibility. You get basically about 30 times the tensile strength of steel. So suddenly, your you know 300 mile wide base shrinks by a factor of 30, and things start to look practical all of a sudden. So a few years ago, NASA went, hey, we've got these carbon nanotubes, and suddenly you know this this may be feasible. So they started commissioning feasibility studies into it. And you know the original idea was that they were going to, as I said, build this this this this huge thick elevator into space that would have these big machines running up and down it. And then last year, a scientist came along and said, well, wait a minute, why don't we try building the Wright brothers version instead? And what he envisaged was a thin ribbon about three feet wide and about the thickness of a sheet of paper, going up about 25,000 miles into geosynchronous orbit, and if that is feasible to build, then it'll only cost in the neighborhood of $6 billion to $10 billion. Keeping in mind that the International Space Station has already cost $100 billion.
+You get tremendous strength and flexibility. You get basically about 30 times the tensile strength of steel. So suddenly, your you know 300-mile-wide base shrinks by a factor of 30, and things start to look practical all of a sudden. So a few years ago, NASA went, hey, we've got these carbon nanotubes, and suddenly you know this this may be feasible. So they started commissioning feasibility studies into it. And you know the original idea was that they were going to, as I said, build this this this this huge thick elevator into space that would have these big machines running up and down it. And then last year, a scientist came along and said, well, wait a minute, why don't we try building the Wright brothers version instead? And what he envisaged was a thin ribbon about three feet wide and about the thickness of a sheet of paper, going up about 25,000 miles into geosynchronous orbit, and if that is feasible to build, then it'll only cost in the neighborhood of $6 billion to $10 billion. Keeping in mind that the International Space Station has already cost $100 billion.
 
 [01:10:09] Art Bell:  
 You betcha.
@@ -710,7 +710,7 @@ And also, when you start to so-called contaminate contaminate these nanofibers w
 Moving along,
 
 [01:11:47] Douglas Mulhall:  
-Except at a much smaller scale, then you can actually move things up and down this elevator. So this guy foresees that you're going to be able to move these treads up this this 25,000 mile long ribbon, and actually take weights of about 13 tons into space over a period of a week.
+Except at a much smaller scale, then you can actually move things up and down this elevator. So this guy foresees that you're going to be able to move these treads up this this 25,000-mile-long ribbon, and actually take weights of about 13 tons into space over a period of a week.
 
 [01:12:11] Art Bell:  
 Holy mackerel! So in other words, right now to get into space, we've got to get in a giant rocket and get ourselves going. What about 18,000 miles an hour, something like that, to get away from the pull of gravity, and then coming back to Earth, we've got to risk these terrible heats with the reentry speed hitting the atmosphere, boom, like a rock. And you're telling me that we could just do it nice and slow and easy and go up until we got there.

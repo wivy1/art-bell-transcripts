@@ -229,7 +229,7 @@ Oh yeah, it was a it was absolutely chaotic going over the hill, and it's going 
 Our weather is going nuts.
 
 [00:32:26] Caller 6 (Robert):  
-I'm sorry, my question, Art, is I'm a ham radio operator. I just took tech class, and I heard you say on the 25th that there was a no the no code had been taken out of the test. And I was just wondering what kind of upgrade or what that puts my tech class into. Do I upgrade or can I go into 10 meter phone now? Or I just
+I'm sorry, my question, Art, is I'm a ham radio operator. I just took tech class, and I heard you say on the 25th that there was a no the no code had been taken out of the test. And I was just wondering what kind of upgrade or what that puts my tech class into. Do I upgrade or can I go into 10-meter phone now? Or I just
 
 [00:32:46] Art Bell:  
 I can't answer that question. I have not looked into it sufficiently to be able to tell you. 10 meters isn't all that much open at the moment in this part of the sun cycle, but I'll look into it and I'll get that on the air for you.

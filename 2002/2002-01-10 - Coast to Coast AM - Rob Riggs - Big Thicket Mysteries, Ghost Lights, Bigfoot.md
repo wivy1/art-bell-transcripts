@@ -1190,7 +1190,7 @@ Yes.
 Well, I've got a feeling it's going to succeed because I think that long before whatever it is that we're talking about here is manifested to the human eye, and I mean long before and long after, there will be things visible in the infrared that are not visible to our naked eye.
 
 [01:18:42] Rob Riggs:  
-Yeah, we picked it up with a regular 35 millimeter camera.
+Yeah, we picked it up with a regular 35-millimeter camera.
 
 [01:18:45] Art Bell:  
 Right, but that was at a pretty high point of the manifestation. Correct. So, in other words, you might catch it earlier.

@@ -134,7 +134,7 @@ Yeah, I think. Well, I'm going. I'm measuring it by feet. You know, I convert fe
 Well, 5,280 feet is a mile, so you got. You really think you've got eighty thousand?
 
 [00:07:12] Mel Waters:  
-Yes. Yeah, I get line in 5,000 yard spools, and so I'm. I've gone through that many.
+Yes. Yeah, I get line in 5,000-yard spools, and so I'm. I've gone through that many.
 
 [00:07:22] Art Bell:  
 Well, you have got a hole then that goes. Well, you know, you can't say to the center of the earth, but you've got a hole that goes miles and miles into the earth. I would think a university would be out there, boom, just like that.
@@ -929,7 +929,7 @@ Yeah, I should-
 You've already hit the bottom.
 
 [00:30:29] Mel Waters:  
-I should weigh one of those spools because I'm getting them in 5,000 yard spools.
+I should weigh one of those spools because I'm getting them in 5,000-yard spools.
 
 [00:30:35] Caller 8 (Terry):  
 Yeah.

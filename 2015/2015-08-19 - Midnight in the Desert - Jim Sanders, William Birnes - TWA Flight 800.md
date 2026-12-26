@@ -167,7 +167,7 @@ Linda Cabot, as well, two things. One, I have documents saying that they were go
 Right,
 
 [00:21:44] Jim Sanders:  
-And it's on her 35 millimeter camera, and the FBI refuses to give me quality photos of that.
+And it's on her 35-millimeter camera, and the FBI refuses to give me quality photos of that.
 
 [00:21:53] Art Bell:  
 When was this? What time?
@@ -1331,7 +1331,7 @@ Right, that's an easy one. Part of SEAL Team Six was at was in the area that nig
 And the other thing that was going on was during the reconstruction. To answer your question, the reconstruction at the Calverton hangar, the FBI was going into the reconstruction room and removing parts of the plane that basically were telltale signs of an external event causing the explosion of the plane. They were removing those parts and they were manipulating the actual record wreckage, turning floorboards upside down to recreate, to reverse engineer basically a mechanical causation for the crash.
 
 [02:11:13] Jim Sanders:  
-Yeah, I have the photos. I'm the only guy that could get the photos because when I was indicted, the judge gave me three hours there, and so my little 35 millimeter camera, I recorded the areas where major pieces of upward bending metal from the floor of the center wing tank had been cut away, and then the rest of it was put in there to make it look like it was internal to external instead of external to internal. So. And the other thing you and NTS and an NTSB investigator finally came forward last year, I believe it was, signed a notarized affidavit confirming that the alteration of the debris field happened.
+Yeah, I have the photos. I'm the only guy that could get the photos because when I was indicted, the judge gave me three hours there, and so my little 35-millimeter camera, I recorded the areas where major pieces of upward bending metal from the floor of the center wing tank had been cut away, and then the rest of it was put in there to make it look like it was internal to external instead of external to internal. So. And the other thing you and NTS and an NTSB investigator finally came forward last year, I believe it was, signed a notarized affidavit confirming that the alteration of the debris field happened.
 
 [02:11:56] Art Bell:  
 All right. Anything else, caller?

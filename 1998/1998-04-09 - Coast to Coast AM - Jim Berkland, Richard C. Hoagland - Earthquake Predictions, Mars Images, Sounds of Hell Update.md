@@ -713,7 +713,7 @@ But there is evidence that a major scientist involved in the mission is faking a
 Or at the very least lying. In other words, it was not. What you're suggesting is it was not the raw data they gave us. They did not give us raw data. That's number one.
 
 [00:51:24] Richard C. Hoagland:  
-And that is tampering with the data because you understand that if you throw half the resolution away, obviously, instead of being 4 meter resolution, it would be 8 meter under ideal conditions.
+And that is tampering with the data because you understand that if you throw half the resolution away, obviously, instead of being 4-meter resolution, it would be 8 meter under ideal conditions.
 
 [00:51:34] Art Bell:  
 And then, of course, the grayscale.

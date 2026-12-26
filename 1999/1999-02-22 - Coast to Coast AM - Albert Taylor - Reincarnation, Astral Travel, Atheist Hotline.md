@@ -3208,7 +3208,7 @@ Thank you, my friend. Good night.
 Thank you.
 
 [02:45:28] Art Bell:  
-All right, that's it, folks. We're out of time. My Canadian friends would say. Tell you what, though. For any ham operators out there, for a few minutes here, I am going to jump onto 75 meters and 3830, shortly, just a few moments after I get off the air here, I'm going to jump onto 3830 and talk to some of you. So if you're a ham operator, go warm up the old tube rig and say hello to you. That's the 75 meter ham band, 3830 or 3.830.
+All right, that's it, folks. We're out of time. My Canadian friends would say. Tell you what, though. For any ham operators out there, for a few minutes here, I am going to jump onto 75 meters and 3830, shortly, just a few moments after I get off the air here, I'm going to jump onto 3830 and talk to some of you. So if you're a ham operator, go warm up the old tube rig and say hello to you. That's the 75-meter ham band, 3830 or 3.830.
 
 [02:46:07] Art Bell:  
 For now, from the high desert, that's it. Still in my body, but I'm out of here.

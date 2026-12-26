@@ -1220,7 +1220,7 @@ I've got some water, and at the same time, I remembered, "God, I've got some cam
 Mm-hmm.
 
 [01:49:47] Jonathan Reed:  
-And I thought, okay, that's it. I'm taking pictures, if for no other reason to keep my own sanity. You know, so that I didn't know, you know, what was going on at this point. So I literally took out my camera and I took pictures of everything that was at the site. I took pictures of the obelisk. I took pictures of the alien. I took every bit of film I had, which at the time was about three rolls of color film, 35 millimeter film, and I shot a bunch of videotape.
+And I thought, okay, that's it. I'm taking pictures, if for no other reason to keep my own sanity. You know, so that I didn't know, you know, what was going on at this point. So I literally took out my camera and I took pictures of everything that was at the site. I took pictures of the obelisk. I took pictures of the alien. I took every bit of film I had, which at the time was about three rolls of color film, 35-millimeter film, and I shot a bunch of videotape.
 
 [01:50:21] Art Bell:  
 And it seems like a good place just to stop here very quickly. Somebody in Milwaukee, Wisconsin says, "Look, if these pictures of the object, the obelisk, and the alien are real, why did they look computer generated?" It's a fascinating story nonetheless. Well, let me guarantee the audience, I'm the one who scanned those photographs, folks. I had the raw photographs in my hand, not computer generated anything. I'm telling the audience, fake, real, whatever. I'm the guy who scanned them, so they're real photographs. Moreover, they sent me the negative of the photographs. I even scanned the negative, and there's- the negative is up there as well. So whatever they are, they're not computer generated. Proceed, doctor.
@@ -1268,7 +1268,7 @@ It was cold like dry ice, but it felt like stone. And when I originally had fell
 All right. All right. So anyway, you had enough presence of mind by this time. Hours have gone by, to grab your camera and to begin taking photographs. What describe the photographs that we have on the website? What you took?
 
 [01:53:34] Jonathan Reed:  
-Well, I took pictures. Like I said, I took approximately three rolls of still 35 millimeter pictures, both slides and prints. And I took probably, no, an estimate of about 15 minutes, 10 to 15 minutes of videotape.
+Well, I took pictures. Like I said, I took approximately three rolls of still 35-millimeter pictures, both slides and prints. And I took probably, no, an estimate of about 15 minutes, 10 to 15 minutes of videotape.
 
 [01:53:54] Art Bell:  
 Yeah, we'll describe the videotape. I've seen the videotape. Not a lot of people have, but I have seen it.
@@ -1334,7 +1334,7 @@ I took all the photographs I had of the-
 A lot of people ask, how could you? I mean, you were in bad condition, Doctor. How could you have been in decent enough condition to get such good, well focused, well lighted photographs?
 
 [01:55:56] Jonathan Reed:  
-Well, first of all, the equipment that I had was fairly good. I had a Nikon 35 millimeter camera that automatically sets its own shutter speed to the light condition.
+Well, first of all, the equipment that I had was fairly good. I had a Nikon 35-millimeter camera that automatically sets its own shutter speed to the light condition.
 
 [01:56:05] Art Bell:  
 Mm.

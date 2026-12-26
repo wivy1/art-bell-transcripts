@@ -2307,7 +2307,7 @@ Hello. Yes, Mister Wasserman. I was wondering if you could tell me. I'm sure you
 Right. It was March 28th.
 
 [02:22:40] Caller 3:  
-Right, and I was just curious. How long do you think it would have taken for the radiation to affect someone within a 50 mile radius? How many years until they see? Well,
+Right, and I was just curious. How long do you think it would have taken for the radiation to affect someone within a 50-mile radius? How many years until they see? Well,
 
 [02:22:50] Harvey Wasserman:  
 See, that's the. I'm glad you asked it because that's the problem of calculating the impact of radiation. Now, if a child is in, if you have an embryo, and the mother ingests some radiation or is exposed to rays or gamma or X rays, the effect can be instantaneous, leading to spontaneous abortion, stillbirth, and so on. If the person is good in good health and they get a small dose, they may never be affected. If they're in vulnerable health and get a substantial dose, and depending on what you know, strontium will go one place, cesium another, iodine another. You know, there's tremendous random effects that are unpredictable. You can have well, leukemia is notorious for coming up quickly, and within a year or two, you can have leukemia surfaced. Hard tumors generally take longer. And you know, but there's so much we don't know about the effects of radiation and the health, but it really has a lot to do with age, a lot to do with your state of health, and exactly what hits you when and where. But like I say, in an adult, even leukemia can come in a year or two, and the heart can take twenty.

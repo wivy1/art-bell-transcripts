@@ -1070,7 +1070,7 @@ Hello.
 Hello.
 
 [01:11:20] Caller 11:  
-Yes. Well, my father died several years ago, and he used to take these eight millimeter movies. And as you know, the eight millimeter movies you could look at just by hand. You could see each little frame.
+Yes. Well, my father died several years ago, and he used to take these eight-millimeter movies. And as you know, the eight-millimeter movies you could look at just by hand. You could see each little frame.
 
 [01:11:35] Art Bell:  
 Oh, sure. You could pull it, pull it, and just-I did a lot of that-and just look at each single frame. That's right.

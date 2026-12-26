@@ -937,7 +937,7 @@ Well, you see, it emits this microwave signal.
 Mm-hmm.
 
 [01:14:40] Caller 18:  
-And about two mile radius around me.
+And about two-mile radius around me.
 
 [01:14:44] Art Bell:  
 Yes.

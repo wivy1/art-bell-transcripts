@@ -245,7 +245,7 @@ Well, I think that the money that's allocated, you know, for the $82 billion is 
 I know, but it's still the military to continue to clean up their mess, and so why would it be inappropriate for us to charge them for that?
 
 [00:29:08] Caller 4:  
-Well, I think that we are charging them for it, but we can't seem to pump out enough oil out of the Gulf because every time that we try to pump oil out of there, they blow up the pipeline. You got to remember that even in Colombia, where we have pipelines, that the rebels there are blowing up the pipelines all the time. There's no way in the world that they can protect, you know, a 500 mile long pipeline, you know, from the oil fields, you know, to the port.
+Well, I think that we are charging them for it, but we can't seem to pump out enough oil out of the Gulf because every time that we try to pump oil out of there, they blow up the pipeline. You got to remember that even in Colombia, where we have pipelines, that the rebels there are blowing up the pipelines all the time. There's no way in the world that they can protect, you know, a 500-mile-long pipeline, you know, from the oil fields, you know, to the port.
 
 [00:29:29] Art Bell:  
 Well, I then simply make the assumption that we will, given enough time, get things under control enough that the oil could pump at that point. They could pay us back, and so if we really had designs on, I mean, that's money, right? A lot of billions and billions of dollars.
@@ -1357,7 +1357,7 @@ Yeah, I used to work there, and I tell you, it was fabulous. When those guys ran
 Well, not only that, but the streets of Las Vegas were calm, collected, and controlled, and people just didn't do things that they shouldn't be doing because, as you pointed out earlier, you could end up a lump in the desert. I mean, there was that kind of enforcement and good word organization, but those were the old days, and Las Vegas is a very new place now.
 
 [01:42:58] Roger Tolces:  
-Yeah, and it's funny because Howard Hughes was the guy that made the transition. I actually built the sound system for Howard Hughes's 16 millimeter projector that went to the ninth floor of the Desert Inn.
+Yeah, and it's funny because Howard Hughes was the guy that made the transition. I actually built the sound system for Howard Hughes's 16-millimeter projector that went to the ninth floor of the Desert Inn.
 
 [01:43:11] Art Bell:  
 No kidding,

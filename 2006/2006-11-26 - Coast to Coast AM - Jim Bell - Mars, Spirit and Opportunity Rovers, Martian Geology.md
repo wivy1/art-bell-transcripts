@@ -1337,7 +1337,7 @@ Oh my gosh, that would be spectacular, absolutely. And your second question abou
 All right, from Omaha, Nebraska, here's Steve. Hi, Steve. You're on with Professor Bell.
 
 [02:36:13] Caller 14 (Steve):  
-Oh, hey, Art Bell. It's really great to talk to you. I mean, your show is fantastic. Is the, I mean, I've seen like probably, four different like UFOs and different type objects. One's like a classic saucer, and then I saw like a big, huge, like maybe two mile long rectangle, rectangular ship. I guess you could say.
+Oh, hey, Art Bell. It's really great to talk to you. I mean, your show is fantastic. Is the, I mean, I've seen like probably, four different like UFOs and different type objects. One's like a classic saucer, and then I saw like a big, huge, like maybe two-mile-long rectangle, rectangular ship. I guess you could say.
 
 [02:36:45] Art Bell:  
 And your question for the professor is

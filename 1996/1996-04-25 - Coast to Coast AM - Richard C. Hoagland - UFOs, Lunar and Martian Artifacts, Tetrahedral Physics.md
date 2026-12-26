@@ -239,7 +239,7 @@ Well, I don't want to supersede the conversation. I think that this is going to 
 All right. Let's talk again about the photograph that you've got of Ed Mitchell.
 
 [00:28:08] Richard C. Hoagland:  
-Well, it's more than one. I mean, we only put one up on the website, but we've got dozens of photographs of him and Shepard under the structures at Fra Mauro. I've now been looking at the landing footage. You know, each of the lunar modules carried a variety of cameras, still cameras and and 60 millimeter cameras. The 60 millimeter cameras during some parts of the mission were mounted on brackets in the windows, in those big triangular windows of the lunar module.
+Well, it's more than one. I mean, we only put one up on the website, but we've got dozens of photographs of him and Shepard under the structures at Fra Mauro. I've now been looking at the landing footage. You know, each of the lunar modules carried a variety of cameras, still cameras and and 60-millimeter cameras. The 60-millimeter cameras during some parts of the mission were mounted on brackets in the windows, in those big triangular windows of the lunar module.
 
 [00:28:34] Art Bell:  
 Right.
@@ -570,7 +570,7 @@ Undeniable. You agree with that, Richard?
 Well, I'm slightly prejudiced, but yes, of course, I agree. This film is from Apollo 10.
 
 [00:50:40] Richard C. Hoagland:  
-Apollo 10. This is from the lunar module. It was taken by the 60 millimeter data acquisition Maurer camera, handheld in front of these large triangular windows, and the gentleman is absolutely right. As the Earth rises over what should be a sharp, knife edged, airless horizon, about 200 miles out in front of the camera, in front of the LM, it is the most distorted, elongated blob you can imagine. As though you're looking through miles of some refractive substance, which is distorting it vertically, but not horizontally. We have a comparison photograph which we're going to put up on our web page in the next few days, or a day or two, showing Skylab photographs taken of the Moon at the horizon of the Earth during the 1970s as it was rising over the Pacific Ocean.
+Apollo 10. This is from the lunar module. It was taken by the 60-millimeter data acquisition Maurer camera, handheld in front of these large triangular windows, and the gentleman is absolutely right. As the Earth rises over what should be a sharp, knife edged, airless horizon, about 200 miles out in front of the camera, in front of the LM, it is the most distorted, elongated blob you can imagine. As though you're looking through miles of some refractive substance, which is distorting it vertically, but not horizontally. We have a comparison photograph which we're going to put up on our web page in the next few days, or a day or two, showing Skylab photographs taken of the Moon at the horizon of the Earth during the 1970s as it was rising over the Pacific Ocean.
 
 [00:51:38] Art Bell:  
 When will all of this? By the way, young fellow in Memphis, thank you. Thank you. I appreciate that. I wanted, and anybody else in Memphis who would like to comment one way or the other, it's 1-800-825-5033. Richard, you do have a new website. Apparently, you went to Keith Rowland, who does my website.

@@ -278,7 +278,7 @@ As foreign to the human body or even animals, you'll get sick, and it will creat
 Okay, Mike, you as environmentalist, have testified in front of Congress, so you've had some contact with our federal government. Can you imagine a program, a black program, in which they know the ozone is depleting at a horrendous rate, contributing to global warming, causing all this trouble, and they are desperately engaging in this massive program, trying to replenish ozone, and they are considering the health risks to all of us down here on the ground to be acceptable?
 
 [00:29:47] Mike Castle:  
-Yes, absolutely. What you said, I would concur with that. I know, I can imagine that, but I've seen in other instances where the same type of things had surfaced, amounts of money have been spent, and using I'm going to say in this case here some very relatively crude methods of methodology for repairing this problem or abating the problem. But yet the downside of it is I've even told people before on some sites that I've been aware of that they should evacuate everybody from a five mile radius of this place. That's how bad it is.
+Yes, absolutely. What you said, I would concur with that. I know, I can imagine that, but I've seen in other instances where the same type of things had surfaced, amounts of money have been spent, and using I'm going to say in this case here some very relatively crude methods of methodology for repairing this problem or abating the problem. But yet the downside of it is I've even told people before on some sites that I've been aware of that they should evacuate everybody from a five-mile radius of this place. That's how bad it is.
 
 [00:30:29] Art Bell:  
 Really?

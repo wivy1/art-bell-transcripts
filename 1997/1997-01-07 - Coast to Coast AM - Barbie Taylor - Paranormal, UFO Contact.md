@@ -2768,7 +2768,7 @@ Hi, I enjoyed your first Truth or Trash version recently. It was fantastic, and 
 Indeed.
 
 [02:56:31] Caller 39 (Ken):  
-Yes, I had the Celestron, also 60 millimeter refractor.
+Yes, I had the Celestron, also 60-millimeter refractor.
 
 [02:56:35] Art Bell:  
 There you go.

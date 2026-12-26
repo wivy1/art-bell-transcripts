@@ -1034,7 +1034,7 @@ All right. Well, listen. Thank you very much for the question, and for calling. 
 Yeah.
 
 [01:16:09] Art Bell:  
-Okay. I swear to you, what I'm about to tell you is the truth. Okay. I used to operate very high power on the 75 meter band, which is 3.5 to roughly 3.9 megahertz.
+Okay. I swear to you, what I'm about to tell you is the truth. Okay. I used to operate very high power on the 75-meter band, which is 3.5 to roughly 3.9 megahertz.
 
 [01:16:28] Seth Shostak:  
 Yes.

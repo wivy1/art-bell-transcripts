@@ -2708,7 +2708,7 @@ Yes.
 And that's when you get it.
 
 [03:35:34] Art Bell:  
-Well, I kind of worried earlier tonight with the news from Europe. I got this front page from the Mount Airy News in North Carolina, and they're talking about their plan to isolate farms and people, and kill every cloven hoofed animal within two mile radius of any breakout, and they're getting this all set now for North Carolina. That was on the front page of their news there, and it's just discomforting. What a pleasure it has been to have you on the program tonight, Professor. We'll obviously have to do it again. You held up incredibly well through all of this. I thought you'd be dimming out like an hour and a half ago, but somehow you- there you are.
+Well, I kind of worried earlier tonight with the news from Europe. I got this front page from the Mount Airy News in North Carolina, and they're talking about their plan to isolate farms and people, and kill every cloven hoofed animal within two-mile radius of any breakout, and they're getting this all set now for North Carolina. That was on the front page of their news there, and it's just discomforting. What a pleasure it has been to have you on the program tonight, Professor. We'll obviously have to do it again. You held up incredibly well through all of this. I thought you'd be dimming out like an hour and a half ago, but somehow you- there you are.
 
 [03:36:18] Peter D. Ward:  
 Well, thank you for the opportunity. Let's do it again, Art.

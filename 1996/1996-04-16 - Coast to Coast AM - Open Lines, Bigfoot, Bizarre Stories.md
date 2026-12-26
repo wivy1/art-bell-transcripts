@@ -2834,7 +2834,7 @@ cool little feature on here that you've never mentioned on the air. It's got a, 
 That's correct. Yes.
 
 [02:40:23] Caller 42:  
-For different times of the day. This way you don't have to remember that the 25 meter band is whatever frequency it is.
+For different times of the day. This way you don't have to remember that the 25-meter band is whatever frequency it is.
 
 [02:40:28] Art Bell:  
 Hey, listen, there's so many features, sir, on that radio.

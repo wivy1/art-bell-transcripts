@@ -1256,7 +1256,7 @@ Yeah. Okay. What is it you have to say about it?
 Well, yeah, I've been doing some my own investigation by basically downloading the whole Mars Pathfinder site.
 
 [01:14:52] Art Bell:  
-Well, as you know, Richard C. Hoagland has seen everything from gyroscopes to bazookas to 105 millimeter cannons to all kinds of things on Mars.
+Well, as you know, Richard C. Hoagland has seen everything from gyroscopes to bazookas to 105-millimeter cannons to all kinds of things on Mars.
 
 [01:15:01] Caller 4 (Boris):  
 Yeah.

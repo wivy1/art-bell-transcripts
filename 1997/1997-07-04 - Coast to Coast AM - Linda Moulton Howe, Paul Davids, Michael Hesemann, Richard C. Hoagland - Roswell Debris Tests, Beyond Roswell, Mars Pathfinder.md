@@ -1994,7 +1994,7 @@ Can you get us some video?
 Yeah, sure.
 
 [02:50:23] Art Bell:  
-Yeah, in other words, go. In better yet, take some 35 millimeter photography and some video and get it to us.
+Yeah, in other words, go. In better yet, take some 35-millimeter photography and some video and get it to us.
 
 [02:50:30] Caller 11 (Chad):  
 Sure. If you could just tell me where to mail it to, Art.

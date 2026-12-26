@@ -796,7 +796,7 @@ To listening,
 That's what they excel at. You see, if we're very lucky, the guys at the other end will produce the power, more power than we could begin to imagine. And if they have their multi-megawatt transmitters going into their Arecibos over interstellar distances, we can pick that up with our backyard dishes. All we have to do is be pointing the right way, tuned to the right frequency, at the right time. Now, this is the limitation with the targeted searches. Those antennas only look at one part in ten to the sixth of the sky. That's one millionth of the sky at a time. That's wonderful for sensitivity, but it's terrible for detecting those random, highly intermittent signals that we hypothesize might be out there. Because, after all, with an antenna of that sort, if you've got your receiver on on exactly the right frequency, at exactly the right instant when the call comes in, there's still a 99.9999% chance you'll be pointed the wrong way. Well, there is a possible solution. You could build a million of these antennas, and coordinate them so they're pointing in all directions at once. Cover the whole sky with these great radio telescopes. But at $100 million apiece, Art, we've just exceeded the gross planetary product. Fortunately, there is a cheaper way. Small antennas, like our three, four, and five meter backyard satellite TV dishes, our old C-band TVRO dishes.
 
 [01:23:04] Art Bell:  
-I have a 3.8 meter dish in my backyard that I wouldn't give up. You know, I hold on to things as I'm a pack rat, and I love that satellite dish. I would never ever give it up, even though I don't use it a lot. You know,
+I have a 3.8-meter dish in my backyard that I wouldn't give up. You know, I hold on to things as I'm a pack rat, and I love that satellite dish. I would never ever give it up, even though I don't use it a lot. You know,
 
 [01:23:17] H. Paul Shuch:  
 You're going to use it, Art. You're going to build a SETI station with it because those antennas may not have the sensitivity of the big monsters that the targeted searches use, but they have an interesting advantage. Their beam width is about 200 times wider than the so-called research grade radio telescopes, and that means that it only takes 5,000 of them properly coordinated to cover the whole sky, all four pi steradians of space and time. 5,000 hams, 5,000 experimenters can do something that NASA SETI never contemplated, and that is see in all directions at once. And let me emphasize, this is listening. This is SWLing. You don't have to have a ham license. No government has to authorize your transmission because we're not transmitting; we're listening.
@@ -820,7 +820,7 @@ Would I have to change that?
 Well, you might probably want to move the antenna just a little bit up and down. In elevation. Off the Clarke Belt, change your elevation only because the Clarke Belt is pretty heavily polluted. We've got a lot of stuff out there. Sir Arthur Clarke is one of the technical advisors to the SETI League, and bless him, he told me you're going to have to give up watching the Clarke Belt satellites, and he was willing to make that concession because if you crank the antenna away from the Clarke Belt, all of a sudden the noise level drops. And the beautiful thing about looking at the sky is that you will find stars, no matter where you point. In any direction, there are stars, and anywhere there are stars, we now know there are planets, and anywhere there are planets, there's a chance that one or more may be habitable. And if there are habitable planets, one or more of them may harbor a radio-using civilization.
 
 [01:26:00] Art Bell:  
-How much work would I have to do, Doctor, to take my little 3.8 meter dish? I can certainly change elevation easily on it, so I can get out of the Clarke Belt radiation noise level. No problem there.
+How much work would I have to do, Doctor, to take my little 3.8-meter dish? I can certainly change elevation easily on it, so I can get out of the Clarke Belt radiation noise level. No problem there.
 
 [01:26:12] H. Paul Shuch:  
 Right.
@@ -931,7 +931,7 @@ Let's assume for just a minute that you're interested in doing radio astronomy, 
 Which is what frequency range?
 
 [01:36:55] H. Paul Shuch:  
-We're looking from around 1.3 gigs, just above the ham 23 centimeter band,
+We're looking from around 1.3 gigs, just above the ham 23-centimeter band,
 
 [01:36:59] Art Bell:  
 Right,
@@ -1093,7 +1093,7 @@ Right.
 Okay.
 
 [01:45:27] H. Paul Shuch:  
-Now you've got a microwave signal in L band, and you need to somehow process it. Let's assume for just a minute. I know you're a ham. You've got yourself a two meter radio. If you have a receiver capable of tuning the two meter ham band, and let's say tuning it in sideband mode.
+Now you've got a microwave signal in L band, and you need to somehow process it. Let's assume for just a minute. I know you're a ham. You've got yourself a two-meter radio. If you have a receiver capable of tuning the two-meter ham band, and let's say tuning it in sideband mode.
 
 [01:45:43] Art Bell:  
 I do.
@@ -1135,13 +1135,13 @@ And for the few bucks more, you can get something that you know is guaranteed wo
 All right. So now we're at about $550, worst case.
 
 [01:46:50] H. Paul Shuch:  
-Right. And now you've got coming out the IF spigot of your converter, you've got a two meter signal. It's actually a microwave signal that's been shifted down to two meters.
+Right. And now you've got coming out the IF spigot of your converter, you've got a two-meter signal. It's actually a microwave signal that's been shifted down to two meters.
 
 [01:46:59] Art Bell:  
 Right.
 
 [01:47:00] H. Paul Shuch:  
-Plug that into your existing two meter ham receiver if you've got one.
+Plug that into your existing two-meter ham receiver if you've got one.
 
 [01:47:03] Art Bell:  
 If not, they're not expensive.
@@ -1153,7 +1153,7 @@ Right. And you can find those at flea markets these days.
 Sure.
 
 [01:47:09] H. Paul Shuch:  
-You're actually almost home now because what comes out of your two meter receiver is audio. When you point at the stars, what's going to come out of your receiver is noise, lots of random, chaotic noise. If you're incredibly lucky, buried in that noise somewhere, might be ET calling home. But you'll never hear it. What you need is high power computing to be able to sift through the noise, looking for that elusive needle in the cosmic haystack, trying to find the cosmic wheat amongst the galactic chaff.
+You're actually almost home now because what comes out of your two-meter receiver is audio. When you point at the stars, what's going to come out of your receiver is noise, lots of random, chaotic noise. If you're incredibly lucky, buried in that noise somewhere, might be ET calling home. But you'll never hear it. What you need is high power computing to be able to sift through the noise, looking for that elusive needle in the cosmic haystack, trying to find the cosmic wheat amongst the galactic chaff.
 
 [01:47:42] Art Bell:  
 Okay.
@@ -2254,10 +2254,10 @@ Well, not anymore. Not since the Cold War ended, because when you wage peace, yo
 Yeah, I mean, uplinks to the satellites is a couple of hundred watts, usually, no mega power, you know. But I kind of think that, given the small dishes like my home satellite dish, the gain at say 1200 MHz, 1400 MHz is not that great. Well, if you go up to say 3000 or so, you're getting a lot more gain. Since we're, well, it's a guess as to what frequency to listen to. Anyway,
 
 [03:01:27] H. Paul Shuch:  
-I think I see where you're going, and let me try to anticipate this. I have two dishes in my backyard. I have a 3.7-meter dish on L band, and I use it for SETI, and I also have a half meter diameter dish on Ku band, 14 gigahertz, and I use it for watching TV. Now, what's significant about this is that at their respective frequencies, the gain of those two dishes is identical. Now, I've built myself a little radio telescope using a direct broadcast antenna. It may not be powerful enough for SETI yet, but that may be a direction in which we want to go. We have members looking in the 10.6 gig radio astronomy band already. We have some members looking in the 3.7 to 4.2 gig C band frequencies that their standard TVRO receivers cover already. We have many members looking into the possibility of doing radio astronomy and SETI at 14 gigs. My answer is the more the merrier. There are no wrong frequencies for SETI.
+I think I see where you're going, and let me try to anticipate this. I have two dishes in my backyard. I have a 3.7-meter dish on L band, and I use it for SETI, and I also have a half-meter-diameter dish on Ku band, 14 gigahertz, and I use it for watching TV. Now, what's significant about this is that at their respective frequencies, the gain of those two dishes is identical. Now, I've built myself a little radio telescope using a direct broadcast antenna. It may not be powerful enough for SETI yet, but that may be a direction in which we want to go. We have members looking in the 10.6 gig radio astronomy band already. We have some members looking in the 3.7 to 4.2 gig C band frequencies that their standard TVRO receivers cover already. We have many members looking into the possibility of doing radio astronomy and SETI at 14 gigs. My answer is the more the merrier. There are no wrong frequencies for SETI.
 
 [03:02:24] Art Bell:  
-Okay, but what he did say was that the 3.8 meter dish, which would yield a certain amount of gain at three or four gigahertz, would yield considerably less gain down where you want to look.
+Okay, but what he did say was that the 3.8-meter dish, which would yield a certain amount of gain at three or four gigahertz, would yield considerably less gain down where you want to look.
 
 [03:02:38] H. Paul Shuch:  
 That's true. That you have more gain as you go higher in frequency, but you know, as you go up in frequency, you also have more free space path loss, and they almost exactly cancel. You end up being pretty much invariant of antenna size or a frequency for a given antenna size. When you double the frequency, your antenna gain goes up 6 dB, and your path loss also goes up 6 dB. So you're right back where you started.
@@ -2554,7 +2554,7 @@ Well, that's great, Gary. In terms of expenses, once you've got the dish and you
 Sure.
 
 [03:18:34] H. Paul Shuch:  
-Converter, $200. So you're out of pocket $500. Now you need the two meter ham receiver. If you already have it, fine.
+Converter, $200. So you're out of pocket $500. Now you need the two-meter ham receiver. If you already have it, fine.
 
 [03:18:41] Caller 18 (Gary):  
 I have nothing.
@@ -2749,7 +2749,7 @@ Yeah. Then the LNA take a second converter though in your normal C band, and tha
 Not a problem. Take a look at our website. It's all on there.
 
 [03:23:34] Caller 19 (Steve):  
-And okay, so that tells you about all the cables, and then I assume that there's RCA connectors of some kind coming out of the converter, the 23 centimeter converter that would go into the analog into your PC card.
+And okay, so that tells you about all the cables, and then I assume that there's RCA connectors of some kind coming out of the converter, the 23-centimeter converter that would go into the analog into your PC card.
 
 [03:23:43] H. Paul Shuch:  
 The converter that I'm using, Steve, uses a BNC connector.
@@ -2764,7 +2764,7 @@ Yeah, we talked about that earlier. I've got an AOR 3000. You could use one of t
 If your scanner has single sideband mode, it'll work pretty well. If it has FM, it probably wouldn't be suitable. And the reason is FM receivers have limiters which clamp the signal level, and that's great for listening to FM broadcasts, but not very good for interstellar communication.
 
 [03:24:14] Caller 19 (Steve):  
-Well, we're in there a twenty-three centimeter converter. Hey, Art, I have a question for you, real quick.
+Well, we're in there a twenty-three-centimeter converter. Hey, Art, I have a question for you, real quick.
 
 [03:24:18] Art Bell:  
 Very quickly, sir.

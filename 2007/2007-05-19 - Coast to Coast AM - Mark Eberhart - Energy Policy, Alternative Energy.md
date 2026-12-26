@@ -1268,7 +1268,7 @@ Yeah.
 Well, they may have contributed in some manner. What is it that put the put all the rock on top of the appropriate material to compress it in the way you talked about? I mean,
 
 [01:37:55] Mark Eberhart:  
-So there are a lot of things. So one thing that happens is that you have seasonal tidal flows, so for instance, you can build up all this material, and then you have rivers that run into the sea, and they'll drop sediment each year, and it'll gradually compress it and push it down deeper and deeper and deeper. So it's just a seasonal process that buries it a few inches a year. Over millions of years, it gets down there into that one mile deep region where it gets hot, 200, 300 degrees Fahrenheit, and it needs to be cooked.
+So there are a lot of things. So one thing that happens is that you have seasonal tidal flows, so for instance, you can build up all this material, and then you have rivers that run into the sea, and they'll drop sediment each year, and it'll gradually compress it and push it down deeper and deeper and deeper. So it's just a seasonal process that buries it a few inches a year. Over millions of years, it gets down there into that one-mile-deep region where it gets hot, 200, 300 degrees Fahrenheit, and it needs to be cooked.
 
 [01:38:30] Art Bell:  
 So we would need millions of years to generate new oil in the manner you just described.

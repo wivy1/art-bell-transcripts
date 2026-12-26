@@ -514,7 +514,7 @@ It was either stolen or taken from me by other means.
 Well, you sure had enough? I mean, what I've got here is astounding.
 
 [00:31:12] Jonathan Reed:  
-I had three rolls of film with me, 35 millimeter film, when I was in the woods. And out of the woods scene, I don't have very much of the alien. I do have quite a bit of the obelisk.
+I had three rolls of film with me, 35-millimeter film, when I was in the woods. And out of the woods scene, I don't have very much of the alien. I do have quite a bit of the obelisk.
 
 [00:31:35] Art Bell:  
 Okay, and I have two of the obelisk pictures, photographs, up on my website now. People really should look at these. And by the way, there has been some, you know, armchair quarterbacking going on regarding the obelisk. I think somebody put one up on a website and said, "See, look, it's the same one," but it actually went up on the website after your photograph, so that doesn't count. With regard to the alien, people have complained that all they see is the head and the, I think, the arms, and they don't see. But we're getting ahead of ourselves. Anyway, you packed up. You had to sort of what a heat What do you call that? A thermal blanket?
@@ -889,7 +889,7 @@ No.
 What model or type of camcorder did you use?
 
 [00:52:40] Jonathan Reed:  
-The camcorder was a eight millimeter camcorder, a Nikon.
+The camcorder was a eight-millimeter camcorder, a Nikon.
 
 [00:52:46] Art Bell:  
 A straight eight and a Nikon. All right, Doctor, hold on. We'll be right back. And yes, we are now opening phone lines. I've got a couple of other fax questions, and then we're going to the phone lines for Doctor Reed and Robert Raith. I'm Art Bell. This is Coast to Coast AM. Let me continue once again, Doctor Reed and Robert Raith, gentlemen. Welcome back. Just a few more fax questions, and off to the phones. This one says, "Art, you have seen Dr. Reed's video? Could you give the listening audience an honest, straight-out opinion of it and a little more verbal description of it?" Well, my opinion would be that it was a verbal description. Let's see, it was a lot of running, a lot of very hard breathing. Somebody in the middle of a well, I guess, a panic attack would be what I would describe. And some of it was steady. Most of it was running or moving. And you got to see the obelisk in the video, the alien. All of it appears roughly as in the still photographs, and backs those up. So I don't know what else I can say. You've got to see the video, and I assume at some point the audience will get an opportunity to do that. Did Dr. Reed meet any hikers coming back down the trail while carrying the alien bundle?
@@ -1876,7 +1876,7 @@ Okay, thank you very much.
 Thank you.
 
 [01:39:23] Art Bell:  
-Okay, let's keep moving on. There is one question somebody sent by email, and apparently people don't hear the whole show. Art, I need to know if the photos on the website are scans of the originals? The answer is yes. I have the originals, and I scan them myself. So I have the original 35 millimeter photographs. Somewhere There's a Studio Cam picture of my holding the 35 millimeter photographs up. I don't know where that is. Keith has it. We'll get it up again when we can. First time caller line, you're on the air with Robert Raith and Dr. Jonathan Reed.
+Okay, let's keep moving on. There is one question somebody sent by email, and apparently people don't hear the whole show. Art, I need to know if the photos on the website are scans of the originals? The answer is yes. I have the originals, and I scan them myself. So I have the original 35-millimeter photographs. Somewhere There's a Studio Cam picture of my holding the 35-millimeter photographs up. I don't know where that is. Keith has it. We'll get it up again when we can. First time caller line, you're on the air with Robert Raith and Dr. Jonathan Reed.
 
 [01:40:01] Caller 13 (Jim):  
 Good evening, gentlemen.

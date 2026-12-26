@@ -155,7 +155,7 @@ Yeah, Bob in L.A.
 Yes, Bob.
 
 [00:30:02] Caller 3 (Bob):  
-When you and Linda and the other people start talking about that city off the coast of Cuba, I broke out my Reader's Digest Great World Atlas. Yeah. And I was starting to look at Cuba, and then my eyes passed up to the page previous to that on Mexico and the Yucatan Peninsula, and something struck my eye. About 50 miles off the coast of Mexico in the Yucatan Peninsula, there's a perfect circle, a 375 mile diameter circle, that's centered about 93 degrees and 40 minutes west latitude, and about 21 degrees and 30 minutes north latitude. Now, at one time, they had postulated that about 50 million years ago, a huge meteor struck the Earth, and that's made that circle.
+When you and Linda and the other people start talking about that city off the coast of Cuba, I broke out my Reader's Digest Great World Atlas. Yeah. And I was starting to look at Cuba, and then my eyes passed up to the page previous to that on Mexico and the Yucatan Peninsula, and something struck my eye. About 50 miles off the coast of Mexico in the Yucatan Peninsula, there's a perfect circle, a 375-mile-diameter circle, that's centered about 93 degrees and 40 minutes west latitude, and about 21 degrees and 30 minutes north latitude. Now, at one time, they had postulated that about 50 million years ago, a huge meteor struck the Earth, and that's made that circle.
 
 [00:30:55] Art Bell:  
 Made that circle, yes.

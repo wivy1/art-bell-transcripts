@@ -2132,7 +2132,7 @@ Yeah. Now that's something that we had kind of kept under our own belt for a lon
 It almost looked like something opening.
 
 [02:18:01] James A. Peters:  
-Yeah, and we've and the best confirmation we actually have of seeing this in another rod shot is actually from a still 35 millimeter film shot, and it's much more clear in that shot. It's that it's one of those helicopter shots that-
+Yeah, and we've and the best confirmation we actually have of seeing this in another rod shot is actually from a still 35-millimeter film shot, and it's much more clear in that shot. It's that it's one of those helicopter shots that-
 
 [02:18:16] Jose Escamilla:  
 Shot from a helicopter over Hawaii.

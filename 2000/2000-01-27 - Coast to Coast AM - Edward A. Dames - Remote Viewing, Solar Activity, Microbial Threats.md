@@ -1136,7 +1136,7 @@ And would land separately.
 In the last week, they're saying they might be detecting an extremely weak signal, maybe from the spacecraft.
 
 [01:35:37] Edward A. Dames:  
-I saw that report and began to work it. It appears that that signal, for instance, the Stanford, this signal was detected by Stanford University's 45 meter antenna. So the way we work this in technical remote viewing, if we have a histogram, if we have an actual picture of the signal on a graph,
+I saw that report and began to work it. It appears that that signal, for instance, the Stanford, this signal was detected by Stanford University's 45-meter antenna. So the way we work this in technical remote viewing, if we have a histogram, if we have an actual picture of the signal on a graph,
 
 [01:35:57] Art Bell:  
 Right,

@@ -2369,7 +2369,7 @@ You're much safer doing that. You're more you're much safer to be seeking shelte
 All right, I appreciate that information. I'll remember it too. First time caller line, you're on the air with Warren Faidley. Hi.
 
 [03:13:04] Caller 18:  
-Good evening, sir. Good morning. Actually, it'd be now here in Iowa. Warren, I got a first time experience and a question for you. It was an evening many years back, driving from the Colorado River from Lake Havasu City down to Parker, and my dad and I decided to do a little storm chasing of our own. And we were driving through a monsoon storm that had been you know building up all day long, and was dissipating pretty good, we started following it, and it was heading you know along the river, and as we were going through it, my dad decided you know we better remove the coax off our two meter antenna, our radio off the pickup truck we were driving there.
+Good evening, sir. Good morning. Actually, it'd be now here in Iowa. Warren, I got a first time experience and a question for you. It was an evening many years back, driving from the Colorado River from Lake Havasu City down to Parker, and my dad and I decided to do a little storm chasing of our own. And we were driving through a monsoon storm that had been you know building up all day long, and was dissipating pretty good, we started following it, and it was heading you know along the river, and as we were going through it, my dad decided you know we better remove the coax off our two-meter antenna, our radio off the pickup truck we were driving there.
 
 [03:13:44] Art Bell:  
 That's a that's a ham antenna, folks.
@@ -2384,7 +2384,7 @@ Oh, that's really.
 It would completely stop, then the lightning would go off, and then it would be like this for you know a couple, three, four seconds.
 
 [03:14:29] Art Bell:  
-Sir, you were in an extremely dangerous situation. A two meter antenna, Warren, is a short antenna.
+Sir, you were in an extremely dangerous situation. A two-meter antenna, Warren, is a short antenna.
 
 [03:14:36] Warren Faidley:  
 Right. Yeah.

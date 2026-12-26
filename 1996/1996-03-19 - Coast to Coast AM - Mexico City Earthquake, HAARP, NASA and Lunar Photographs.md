@@ -1351,7 +1351,7 @@ And I'm not sure if you're familiar with that book.
 Ah, I have heard about it. Yes.
 
 [01:33:30] Caller 23 (Janice):  
-Well, it has a picture that was taken by an astronomer who was using 35 millimeter motion picture film, and he saw what appears to be a white cross on the Terminator somewhere near Fra Mauro. And I thought that since this was supposedly a mountain ridge, but no one can understand geophysically how they could be perpendicular lines.
+Well, it has a picture that was taken by an astronomer who was using 35-millimeter motion picture film, and he saw what appears to be a white cross on the Terminator somewhere near Fra Mauro. And I thought that since this was supposedly a mountain ridge, but no one can understand geophysically how they could be perpendicular lines.
 
 [01:33:56] Art Bell:  
 Right.

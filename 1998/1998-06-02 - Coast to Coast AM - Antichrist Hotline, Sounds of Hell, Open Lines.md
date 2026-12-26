@@ -2443,7 +2443,7 @@ They could drill a really, really deep hole.
 You know, I thought about that hole when I saw this article.
 
 [01:56:32] Art Bell:  
-Well, there you are. As you well know, we have. Thank you very much for the call. The sounds from hell. We have those, and I've got them right here. Now, it is claimed that these were recorded in Siberia with a microphone that was located into a, actually lowered into a, not all the way in, but lowered into a 9 mile deep hole. And here's what they came up with. Listen, here it is. On the Antichrist line, you are on the air.
+Well, there you are. As you well know, we have. Thank you very much for the call. The sounds from hell. We have those, and I've got them right here. Now, it is claimed that these were recorded in Siberia with a microphone that was located into a, actually lowered into a, not all the way in, but lowered into a 9-mile-deep hole. And here's what they came up with. Listen, here it is. On the Antichrist line, you are on the air.
 
 [01:57:32] Caller 34 (Nick):  
 Art?

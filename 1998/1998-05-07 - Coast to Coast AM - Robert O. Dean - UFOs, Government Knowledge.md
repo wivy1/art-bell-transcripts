@@ -1175,7 +1175,7 @@ Oh my God, Art! I've seen autopsies. I've seen autopsy photographs. I've seen te
 Are you talking about the famous autopsy, alien autopsy?
 
 [01:20:00] Robert O. Dean:  
-No, I'm talking about autopsies I saw in the NATO study, of an autopsy conducted by the British Army in 1964, where a UFO, a big one, about 30 meter disc, crashed in northern Germany.
+No, I'm talking about autopsies I saw in the NATO study, of an autopsy conducted by the British Army in 1964, where a UFO, a big one, about 30-meter disc, crashed in northern Germany.
 
 [01:20:13] Art Bell:  
 Yes, sir.

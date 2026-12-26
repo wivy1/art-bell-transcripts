@@ -472,7 +472,7 @@ They were. They were impressed that they thought it was faked, but they were imp
 Well, this is okay. This is a little unfair to Stanton because he's not a film expert. If it gets right down to the technical aspects of the film, then we should have somebody on who could dispute that if you're wrong. But certainly I can't, and I don't think Stanton can.
 
 [00:56:28] Jay Weidner:  
-Even the idea that you can take 70 millimeter Ektachrome film through the Van Allen belts and be on the moon when you can't even take it through an airport detector without it getting fogged, the whole idea is just kind of absurd. I mean,
+Even the idea that you can take 70-millimeter Ektachrome film through the Van Allen belts and be on the moon when you can't even take it through an airport detector without it getting fogged, the whole idea is just kind of absurd. I mean,
 
 [00:56:46] Art Bell:  
 Stanton, is that really true? I mean, could you carry film?

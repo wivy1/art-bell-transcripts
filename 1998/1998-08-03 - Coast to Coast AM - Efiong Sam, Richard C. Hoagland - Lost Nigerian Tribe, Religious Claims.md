@@ -1487,7 +1487,7 @@ Well, what is the body?
 Well, I would say just by looking at it, coloration and all, that it's possibly a prop. There was a head to it that looks like it's been removed or brushed out, cut out, because there's a very, very just the way the line is near the top of the head.
 
 [02:03:53] Art Bell:  
-Let me warn you about something, or I guess discuss something with you. I've put up over the years now. I've learned. I've put up a gazillion pictures, you know, different pictures of different things. Some of these photographs, certainly not this one, but some I have known to be absolutely legitimate photographs. Some of them, some of the photographs I've taken myself, my own 35 millimeter camera, and then scanned with my own HP scanner, high quality, good high quality scanner. And no matter what I put up, I get photo experts calling and saying, "I looked at line 47, pixel 36, and I can see by the shading here that this is a fake photograph."
+Let me warn you about something, or I guess discuss something with you. I've put up over the years now. I've learned. I've put up a gazillion pictures, you know, different pictures of different things. Some of these photographs, certainly not this one, but some I have known to be absolutely legitimate photographs. Some of them, some of the photographs I've taken myself, my own 35-millimeter camera, and then scanned with my own HP scanner, high quality, good high quality scanner. And no matter what I put up, I get photo experts calling and saying, "I looked at line 47, pixel 36, and I can see by the shading here that this is a fake photograph."
 
 [02:04:40] Caller 9:  
 Yeah,

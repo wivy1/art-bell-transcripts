@@ -65,7 +65,7 @@ Well, just describing what we see first, and then I'll tell you the bottom line.
 Sure.
 
 [00:13:52] Tom Van Flandern:  
-First, the surrounding desert is remarkably flat and featureless. Suddenly, out of this flat, dark, featureless desert, we have a 400 meter tall enclosure that completely surrounds the mesa. It's a very regular height all the way around,
+First, the surrounding desert is remarkably flat and featureless. Suddenly, out of this flat, dark, featureless desert, we have a 400-meter-tall enclosure that completely surrounds the mesa. It's a very regular height all the way around,
 
 [00:14:18] Art Bell:  
 Sort of like the objects that rise from the flatness of Giza.

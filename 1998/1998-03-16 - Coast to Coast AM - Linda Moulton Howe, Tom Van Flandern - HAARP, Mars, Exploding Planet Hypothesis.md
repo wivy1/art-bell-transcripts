@@ -1641,7 +1641,7 @@ If only we knew how to recognize them.
 Yeah, out of the hundred, ten like ninety will be tiny little micrometeorites. Some of them be under the surface, of course. So out of the hundred meteorites, ten should be reasonably able to spot and identify, and for sure one out of the hundred should be quite reasonably possible to find and identify. So it's not a real long shot to go looking for a meteorite to find one.
 
 [02:54:41] Art Bell:  
-All right. Well, do me a favor and send me a good 35 millimeter close-up photograph of it,
+All right. Well, do me a favor and send me a good 35-millimeter close-up photograph of it,
 
 [02:54:47] Caller 9:  
 Mm-hmm.

@@ -896,7 +896,7 @@ I really think that their goal is to accomplish what Muhammad accomplished with 
 Yeah, well, I'm not surprised at anything the French do. You mentioned earlier that Condi Rice is apparently being quite successful in her talks with China, so far. And Russia. If we were privy right now to some of the diplomacy going on between the United States, Russia, and China about what's happening in the Middle East right now, what kind of talk would we be hearing?
 
 [01:17:08] Howard Bloom:  
-You know, that's beyond my comprehension. I don't know what kind of deals they are making. I don't know what they're using. I mean, for one thing, there's an argument that you or I would use if we were in Condoleezza's position. Condoleezza Rice's position. Iran having a nuclear capability with missiles that right now have a 1,200 mile range and will very shortly have an 1,800 mile range. Do you know who that brings right into their target zone? Russia and China, much more rapidly than it brings in Western Europe. And that is something that I would bring up at length with the Russians and the Chinese.
+You know, that's beyond my comprehension. I don't know what kind of deals they are making. I don't know what they're using. I mean, for one thing, there's an argument that you or I would use if we were in Condoleezza's position. Condoleezza Rice's position. Iran having a nuclear capability with missiles that right now have a 1,200-mile range and will very shortly have an 1,800-mile range. Do you know who that brings right into their target zone? Russia and China, much more rapidly than it brings in Western Europe. And that is something that I would bring up at length with the Russians and the Chinese.
 
 [01:17:50] Art Bell:  
 Good point. Good point.

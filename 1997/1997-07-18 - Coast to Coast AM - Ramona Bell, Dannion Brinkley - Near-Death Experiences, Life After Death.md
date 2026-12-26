@@ -215,7 +215,7 @@ Well, each generation reflects in its own understanding. When I listen to the mu
 Yeah, the street children. They're still doing that.
 
 [00:18:20] Dannion Brinkley:  
-Yeah, and so when you start thinking, that won't hold up. There is a part of us that I learned about having two near death experiences. You know, like where we started out. I've never dealt with the things that I deal with now because once you go through a near death experience, talking on the telephone, struck by lightning. I'm 25 years old. I don't care anything about spirituality. I'm not interested in it. I'm interested in the 7.62 millimeter gas-operated shotgun shoulder weapon, and how fast I could move with it, what ground I could cover with it, and how I could get away with it and get home and try to be as cool as I could possibly be with no one knowing it was me that done it.
+Yeah, and so when you start thinking, that won't hold up. There is a part of us that I learned about having two near death experiences. You know, like where we started out. I've never dealt with the things that I deal with now because once you go through a near death experience, talking on the telephone, struck by lightning. I'm 25 years old. I don't care anything about spirituality. I'm not interested in it. I'm interested in the 7.62-millimeter gas-operated shotgun shoulder weapon, and how fast I could move with it, what ground I could cover with it, and how I could get away with it and get home and try to be as cool as I could possibly be with no one knowing it was me that done it.
 
 [00:18:59] Art Bell:  
 What were you doing in 25? What, you were out of the service then?

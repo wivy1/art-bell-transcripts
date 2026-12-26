@@ -439,7 +439,7 @@ Correct.
 Any idea why?
 
 [00:55:06] Doug Ruby:  
-Yes. They are mainly in Wiltshire, and in that area, let's say 80 mile circumference of Wiltshire area, and in that geographic area is where Stonehenge is located, where Avebury is located, where Silbury Hill is located, and many other ancient megalithic sites. And when you take into consideration that Stonehenge was created about the same time or previous to the Cheops Pyramid or the Great Pyramid, we're talking somewhere around five, five to six thousand years ago, is when they date this, the building of this, which comprised a time period of 100 years. This thing wasn't done. Stonehenge was not built overnight. These are, as everyone knows, are gigantic blocks of rock weighing many, many tons.
+Yes. They are mainly in Wiltshire, and in that area, let's say 80-mile circumference of Wiltshire area, and in that geographic area is where Stonehenge is located, where Avebury is located, where Silbury Hill is located, and many other ancient megalithic sites. And when you take into consideration that Stonehenge was created about the same time or previous to the Cheops Pyramid or the Great Pyramid, we're talking somewhere around five, five to six thousand years ago, is when they date this, the building of this, which comprised a time period of 100 years. This thing wasn't done. Stonehenge was not built overnight. These are, as everyone knows, are gigantic blocks of rock weighing many, many tons.
 
 [00:56:06] Art Bell:  
 So, you're connecting this to the pyramids.

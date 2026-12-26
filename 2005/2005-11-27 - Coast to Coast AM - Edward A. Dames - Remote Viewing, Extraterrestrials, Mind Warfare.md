@@ -484,7 +484,7 @@ There was a movie, TV movie, Without Warning, a news, a fake newscast where alie
 Oh yes.
 
 [00:37:22] Caller 4 (Jeff):  
-And we shot down the wrong asteroids, and then they just sent thousands and thousands of three mile asteroids.
+And we shot down the wrong asteroids, and then they just sent thousands and thousands of three-mile asteroids.
 
 [00:37:28] Art Bell:  
 Yes.

@@ -1182,7 +1182,7 @@ There, Kiviat. Yeah, that's right.
 And it's round. It's got the notch. It's got the spirals. Now, David, the dimensions of these craft. If in fact you've got the shuttle, you've got the 12 miles away is the tether. I mean, 100 miles away is the tether. 12 miles long. What are the dimensions in scale as you look at this footage? What does it seem the dimensions of these
 
 [01:39:08] David B. Sereda:  
-Well now there's a couple of ways that I take the measurements. Firstly, we have a 12 mile long tether, and again I've done very deep research at NASA into this. We have
+Well now there's a couple of ways that I take the measurements. Firstly, we have a 12-mile-long tether, and again I've done very deep research at NASA into this. We have
 
 [01:39:20] Dan Aykroyd:  
 All on tape, folks.

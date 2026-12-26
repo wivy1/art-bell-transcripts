@@ -2803,7 +2803,7 @@ Thank you very much, Art.
 [02:54:16] Art Bell:  
 Take care, Kenosha, Wisconsin. Yeah, you might hear me all the way up there. Sure, I get on ham radio every now and then. I love ham. I love radio. Period. I'm a radio nut. Period.
 
-And I'll probably do it again this morning. I'll get on. I'll tell you where I am. I'm on the 75 meter band, and the frequency I usually pop on is 3892. 3892. So if you're a ham, and you can get on the 75 meter band, pop on to 3892. About five minutes after I get off the air, I'll crank up the shortwave rig here, and see who's around. Some nights many, some nights not.
+And I'll probably do it again this morning. I'll get on. I'll tell you where I am. I'm on the 75-meter band, and the frequency I usually pop on is 3892. 3892. So if you're a ham, and you can get on the 75-meter band, pop on to 3892. About five minutes after I get off the air, I'll crank up the shortwave rig here, and see who's around. Some nights many, some nights not.
 
 So if you're a ham radio operator, pop on there and I'll say hello.
 

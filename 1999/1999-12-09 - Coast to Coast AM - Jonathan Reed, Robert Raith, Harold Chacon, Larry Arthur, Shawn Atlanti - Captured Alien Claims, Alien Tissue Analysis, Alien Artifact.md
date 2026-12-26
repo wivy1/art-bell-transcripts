@@ -1678,7 +1678,7 @@ All right, you had the presence of mind. You had a 35-millimeter camera with you
 Yeah.
 
 [02:22:35] Art Bell:  
-So you took some 35 millimeter photographs of the aliens' body.
+So you took some 35-millimeter photographs of the aliens' body.
 
 [02:22:40] Jonathan Reed:  
 Yes.

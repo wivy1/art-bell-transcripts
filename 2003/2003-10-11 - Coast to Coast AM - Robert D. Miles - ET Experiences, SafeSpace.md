@@ -1374,7 +1374,7 @@ Oh, absolutely.
 Okay.
 
 [01:36:33] Robert D. Miles:  
-Regent Varce is a full Federation starship commander. His starship is a Titha, and it's a three mile long spacecraft that was on the backside of Jupiter. Exias was what would be called the high priest of the Federation, or the spiritual, if you would, mentor, who was responsible for Varce's development and for many, many lifetimes, directing the affairs of individuals both on the mother planet, which is the seat of the Federation government, and also affecting the affairs on planet Earth.
+Regent Varce is a full Federation starship commander. His starship is a Titha, and it's a three-mile-long spacecraft that was on the backside of Jupiter. Exias was what would be called the high priest of the Federation, or the spiritual, if you would, mentor, who was responsible for Varce's development and for many, many lifetimes, directing the affairs of individuals both on the mother planet, which is the seat of the Federation government, and also affecting the affairs on planet Earth.
 
 [01:37:29] Art Bell:  
 You know, obviously, I mean, this sounds like something dragged out of Star Trek, and you've got to realize how crazy this sounds to people. Do you?

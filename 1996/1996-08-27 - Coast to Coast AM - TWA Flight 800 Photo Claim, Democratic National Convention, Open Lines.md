@@ -1609,7 +1609,7 @@ Okay, I'm in Memphis, Tennessee. Memphis.
 All right.
 
 [02:10:20] Caller 29:  
-Okay, I wanted to ask you about the old alien autopsy. I thought there's supposed to be some new 35 millimeter film on that, or some something.
+Okay, I wanted to ask you about the old alien autopsy. I thought there's supposed to be some new 35-millimeter film on that, or some something.
 
 [02:10:32] Art Bell:  
 I had a visit. I haven't told the audience this, sir. If you if you listen on the radio, I'll tell you what I know. Okay.

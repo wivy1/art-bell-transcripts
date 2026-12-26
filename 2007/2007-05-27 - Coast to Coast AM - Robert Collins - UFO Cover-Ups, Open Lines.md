@@ -306,7 +306,7 @@ Calling from North Carolina.
 Right.
 
 [00:30:18] Caller 8 (John):  
-And I just wanted to share about a 10,000 mile ghost hunt on a motorcycle. I'm going to take off on June the first and cover the entire United States, mostly in the Northwest, down the West Coast, and then back the Southern route all the way back to North Carolina.
+And I just wanted to share about a 10,000-mile ghost hunt on a motorcycle. I'm going to take off on June the first and cover the entire United States, mostly in the Northwest, down the West Coast, and then back the Southern route all the way back to North Carolina.
 
 [00:30:37] Art Bell:  
 Okay.
@@ -630,7 +630,7 @@ Ah, Bill Moore. I met in the spring of 1986 in a motel room in Los Angeles. Was 
 Right.
 
 [00:52:18] Robert Collins:  
-And he showed me a copy of before it was ever in the public domain of the Eisenhower briefing document that thirty five millimeter film.
+And he showed me a copy of before it was ever in the public domain of the Eisenhower briefing document that thirty-five-millimeter film.
 
 [00:52:25] Art Bell:  
 Sure.

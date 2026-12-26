@@ -1852,7 +1852,7 @@ I beg your pardon.
 I have a. Or you have a
 
 [01:58:39] Art Bell:  
-20 millimeter anti-aircraft gun. You have one.
+20-millimeter anti-aircraft gun. You have one.
 
 [01:58:42] John Hutchison:  
 Mm hmm. Used to work on Navy ships.

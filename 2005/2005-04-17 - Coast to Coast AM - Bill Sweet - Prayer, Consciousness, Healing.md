@@ -114,7 +114,7 @@ One of the satellites, either rock or roll. I'm not sure which one.
 Yeah, that's right. The XM satellites are named Rock and Roll, and man, they are rocking and rolling. XM's everywhere.
 
 [00:27:54] Caller 3 (Rick):  
-I love it. Love it. Could you buy without it? I have a question for you. I drive a truck, and I've been interested in getting a mobile amateur radio. Now, I bought an amateur radio that I used. Now I had to convert it. Of course, it was a 10 meter radio.
+I love it. Love it. Could you buy without it? I have a question for you. I drive a truck, and I've been interested in getting a mobile amateur radio. Now, I bought an amateur radio that I used. Now I had to convert it. Of course, it was a 10-meter radio.
 
 [00:28:11] Art Bell:  
 So, in other words, you were using it as a CB radio, and you converted it.
@@ -322,7 +322,7 @@ I'm a security guard now. I used to be a network technician for cell phone tower
 Well, it could be electrical disturbance caused by a bad transformer or something in your immediate area, which would affect a very wide span of frequencies. And one way you can figure that out for yourself is to get a portable radio and put it in the passenger seat next to you, tune it in so you can hear the static, and start driving around your neighborhood and find it.
 
 [00:40:26] Caller 8 (John):  
-Well, this is, I mean, within a about a forty-five mile radius. I was wondering. This is the reason I called because there's a nuclear power plant that they've been working on recently, and I heard they were having some problems. And this is probably with about twenty, thirty miles within this radius that they've been having some problems because they were taking out. I think they were trying to drain the ponds or something like that, and they had a problem and they had to shut the whole plant down. But ever since, and that's recently happened, this has been going on. I wonder if that could have anything to do with it, and that's why I called.
+Well, this is, I mean, within a about a forty-five-mile radius. I was wondering. This is the reason I called because there's a nuclear power plant that they've been working on recently, and I heard they were having some problems. And this is probably with about twenty, thirty miles within this radius that they've been having some problems because they were taking out. I think they were trying to drain the ponds or something like that, and they had a problem and they had to shut the whole plant down. But ever since, and that's recently happened, this has been going on. I wonder if that could have anything to do with it, and that's why I called.
 
 [00:41:02] Art Bell:  
 I would say you should hope not.

@@ -1801,7 +1801,7 @@ I'm in Medina, Ohio, north of Cleveland.
 Yes, sir.
 
 [02:21:20] Caller 11:  
-I was about six years ago. I was bartending, and I met a guy. He came into bars on a Sunday afternoon. There was nobody there, and he was telling me about the Philadelphia experiment. His he was in the service or worked for the government somehow, and he investigated it. I'm not exactly sure what he did, but he's telling me he saw pictures of the actual actual ship or whatever it was with the people fused to the in into the ship, he saw movies like a eight millimeter film, I guess, of it of the actual people.
+I was about six years ago. I was bartending, and I met a guy. He came into bars on a Sunday afternoon. There was nobody there, and he was telling me about the Philadelphia experiment. His he was in the service or worked for the government somehow, and he investigated it. I'm not exactly sure what he did, but he's telling me he saw pictures of the actual actual ship or whatever it was with the people fused to the in into the ship, he saw movies like a eight-millimeter film, I guess, of it of the actual people.
 
 [02:21:54] Art Bell:  
 Yes.

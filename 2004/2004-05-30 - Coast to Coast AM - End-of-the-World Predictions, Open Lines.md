@@ -976,7 +976,7 @@ Sure.
 And it was just off scale.
 
 [00:51:48] Art Bell:  
-Ah well, you know it's funny you should mention that because there have been some six meter openings in the last few days. Something's going on with respect to the sun. I don't know what, but when six meters begins to open, you know things are happening.
+Ah well, you know it's funny you should mention that because there have been some six-meter openings in the last few days. Something's going on with respect to the sun. I don't know what, but when six meters begins to open, you know things are happening.
 
 [00:52:02] Caller 12 (Jeff):  
 And then it abruptly died off. And I came back down here, and I was back down 500 watts lower than I've back down to the normal ranges.
