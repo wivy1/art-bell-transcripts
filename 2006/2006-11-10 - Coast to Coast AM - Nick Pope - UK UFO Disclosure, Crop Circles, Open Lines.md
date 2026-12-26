@@ -199,10 +199,10 @@ Thank you.
 Yes, sir. Thank you. Also, I've been afraid to call in before. Actually, afraid-I don't know if that's the right word-but I've always thought about the Cray computer. You know, hey, should I call up Coast to Coast, or am I going to be listened to, or what? But I finally come to the realization that I really, really just don't care anymore. But anyway,
 
 [00:37:00] Art Bell:  
-You actually do get there with all of this business. You just sort of assume after a while that you're being monitored, and so you know what the hell,
+You actually do get there with all of this business. You just sort of assume after a while that you're being monitored, and so you know what the hell?
 
 [00:37:09] Caller 3:  
-Right? Yeah, I mean, we all know that you can't really trust nation, state governments anyway, so we might as well just go with it. But anyway, my main reason for calling is this morning. I was watching NBC News, and of course, I read and watch news. That's mainly what I do. I'm an avid reader. As a matter of fact, I'm reading the Richard K. Morgan books that you're reading right now, Altered Carbon. I'm on actually the second one now.
+Right. You know, I mean, we all know that you can't really trust nation-state governments anyway, so we might as well just go with it. But anyway, my main reason for calling is this morning. I was watching NBC News, and of course, I read and watch news. That's mainly what I do. I'm an avid reader. As a matter of fact, I'm reading the Richard K. Morgan books that you're reading right now, Altered Carbon. I'm on actually the second one now.
 
 [00:37:35] Art Bell:  
 All right,

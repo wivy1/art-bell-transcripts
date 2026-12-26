@@ -143,7 +143,13 @@ Yeah, it's like okay. I'm just I could probably just use a CO2 laser. I mean, th
 I do have this question. Did you come to a conclusion? You know, after throwing that screw through a few times, about what was happening to it?
 
 [00:16:12] Michael Marcum:  
-Well, I mean, at first I'm thinking, okay, maybe did I just see what I think I saw? I mean, at first I couldn't. Basically, it's like, am I going nuts? Of course. Did I hallucinate? So, but yeah, I mean, at first I'm thinking, okay, maybe I'm making just making it invisible or whatever, but then basically I didn't hear it hit the table. So if it's like cloaking it or whatever, it was cloaking the sound too.
+Well, I mean, at first I'm thinking, okay, maybe did I just see what I think I saw? I mean, at first I couldn't. Basically, it's like, am I going nuts?
+
+[00:16:21] Art Bell:  
+Of course.
+
+[00:16:22] Michael Marcum:  
+Did I just hallucinate? So, but yeah, I mean, at first I'm thinking, okay, maybe I'm making just making it invisible or whatever, but then basically I didn't hear it hit the table. So if it's like cloaking it or whatever, it was cloaking the sound too.
 
 [00:16:38] Art Bell:  
 Right. So so at this point, Mike, were you endeavoring to produce some kind of time travel? Is that what you thought you were doing, or did you not know what you were doing?
@@ -983,7 +989,13 @@ So you had you had witnesses as they expect.
 Basically, the further away was, the harder it was to find them.
 
 [00:55:20] Art Bell:  
-Sure, but I mean, you had witnesses at that point or not? Yes, you did. Okay.
+Sure, but I mean, you had witnesses at that point or not?
+
+[00:55:25] Michael Marcum:  
+Yeah.
+
+[00:55:26] Art Bell:  
+Yes, you did. Okay.
 
 [00:55:27] Michael Marcum:  
 Yeah, and actually, I was actually getting video of these all this stuff, so.
@@ -1013,10 +1025,10 @@ Sure.
 But in reference to ground, it's still three million volts. So and three million volts would jump twenty feet, twenty seven feet. So.
 
 [00:56:24] Art Bell:  
-Oh my God! So thirty, thirty five feet, you say above? Yeah,
+Oh my God! So thirty, thirty five feet, you say above?
 
 [00:56:29] Michael Marcum:  
-Yeah, I was raised the whole the whole contraption where well the hot part of it was yeah thirty five feet off the ground off the floor. So. And the thing itself was fifteen. Basically, from the bottom of it to the top of it was about 15 feet. So.
+Yeah, yeah, it was raised, the whole the whole contraption where well the hot part of it was yeah thirty five feet off the ground off the floor. So. And the thing itself was fifteen. Basically, from the bottom of it to the top of it was about 15 feet. So.
 
 [00:56:44] Art Bell:  
 So these people and you could observe these animals disappearing and then and then find them, and when you found them, were they intact?

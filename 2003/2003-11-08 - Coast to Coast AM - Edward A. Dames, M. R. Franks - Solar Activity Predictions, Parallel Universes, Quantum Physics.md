@@ -1871,13 +1871,25 @@ It's actually written about quite eloquently in E. J. Gold's book, Life in the L
 No, I'm familiar with Borges's book out of the 1930s, okay, but not with the book you refer to, Jorge Luis. That's spelled with a J. Jorge Luis Borges wrote a book back in the 1930s called *Ficciones*. He was, I believe, an Argentinian or a Brazilian, and it has all of this in it. Borges,
 
 [02:43:12] Caller 8 (Kevin):  
-Borges, Jorge. Okay,
+Borges.
 
-[02:43:14] M. R. Franks:  
-Forgive my Spanish.
+[02:43:13] M. R. Franks:  
+Jorge. Okay, forgive my Spanish.
 
 [02:43:16] Caller 8 (Kevin):  
-Yes, he's written a lot about parallel universes and alternate alternative realities, sort of the predecessor to Philip K. Dick. Okay, what I'm in I think it's the Life and the Labyrinth. There's a chapter called "Invocation of the Absolute" that talks about the timeless, spaceless state with no qualities, being the absolute, which we can't imagine, right? Because we can't imagine anything that doesn't have, you know, physical coordinates, right? Sure. So nothingness, basically, the clear and shining void, which is the same thing that the Buddhists refer to as nirvana or whatever. So out of the nothingness, almost as a gag reflex to nothingness, there is the creation, the universe, right? And I've often I've heard it referred to as, and this is a weird concept, as God's dead lover.
+Yes, he's written a lot about parallel universes and alternate alternative realities, sort of the predecessor to Philip K. Dick.
+
+[02:43:24] M. R. Franks:  
+Okay.
+
+[02:43:25] Caller 8 (Kevin):  
+What I'm- in, I think it's Life in the Labyrinth. There's a chapter called "Invocation of the Absolute" that talks about the timeless, spaceless state with no qualities, being the absolute, which we can't imagine, right? Because we can't imagine anything that doesn't have, you know, physical coordinates, right?
+
+[02:43:50] M. R. Franks:  
+Sure.
+
+[02:43:51] Caller 8 (Kevin):  
+So nothingness, basically, the clear and shining void, which is the same thing that the Buddhists refer to as nirvana or whatever. So out of the nothingness, almost as a gag reflex to nothingness, there is the creation, the universe, right? And I've often I've heard it referred to as, and this is a weird concept, as God's dead lover.
 
 [02:44:21] M. R. Franks:  
 Oh, I've never heard that.

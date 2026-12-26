@@ -808,19 +808,37 @@ And it got sidetracked.
 That's right. If what you imagine is true, then these are closely held secrets. And so if what you're saying is true, You've got to imagine that people would go some distance to see to it that people like you don't tamper with these basic forces.
 
 [01:36:52] Richard C. Hoagland:  
-Yeah, but there are lots of people like me. Remember, I am now talking to how many million people? There's not
+Yeah, but there are lots of people like me. Remember, I am now talking to how many million people?
 
 [01:36:57] Art Bell:  
-A lot of
+There's not a lot of Richard folks.
 
 [01:36:58] Richard C. Hoagland:  
-Richard folks. Yes, there are.
+Yes, there are.
 
-[01:36:59] Unknown Speaker 3:  
-Yes,
+[01:36:59] Art Bell:  
+No, there aren't.
 
 [01:36:59] Richard C. Hoagland:  
-There are. Well. Yes, there are. All I have done is be stubborn and Taurean, and follow the road to the truth. Okay. Well, I just happen to be a little more stubborn than a lot of other people. But once you show people the way, Art, and we've now shown them the way, we've shown them all the things that need to be done to where the truth lies. There's a lot of folks out there. I'm getting faxes and phone calls every day, stunning pieces of the puzzle. People who are sending us data. People who are putting it together. People who are listening to you. People who are following me on CNN or on AP or Reuters or whatever? Sure. This genie is so far out of the bottle that I don't think she can ever go home.
+Yes, there are.
+
+[01:37:00] Art Bell:  
+Well.
+
+[01:37:01] Richard C. Hoagland:  
+Yes, there are. All I have done is be stubborn and Taurean, and follow the road to the truth.
+
+[01:37:08] Art Bell:  
+Okay. All right.
+
+[01:37:09] Richard C. Hoagland:  
+I just happen to be a little more stubborn than a lot of other people. But once you show people the way, Art, and we've now shown them the way, we've shown them all the things that need to be done to where the truth lies. There's a lot of folks out there. I'm getting faxes and phone calls every day, stunning pieces of the puzzle. People who are sending us data. People who are putting it together. People who are listening to you. People who are following me on CNN or on AP or Reuters or whatever?
+
+[01:37:32] Art Bell:  
+Sure.
+
+[01:37:33] Richard C. Hoagland:  
+This genie is so far out of the bottle that I don't think she can ever go home.
 
 [01:37:37] Art Bell:  
 All right. East of the Rockies, you're on the air with Richard C. Hoagland. Where are you, please?
@@ -832,13 +850,25 @@ Hi, I'm in Amboy, Illinois.
 Yes, sir.
 
 [01:37:45] Caller 1:  
-Yes, I'd like to say to Richard, first of all, I'm a part of the Christian Coalition. I get the literature. We are not against any exploration or any new discovery whatsoever. As a Christian, I myself believe that I'm not the only one in the universe. There could be civilizations all over. Show us the proof. Don't sit here and use the argument that there's a conspiracy going on to try to thwart new discovery and that it's the Christians. You got Jesse Jackson out there who who is trying to defund NASA because we've spent billions going after something that we don't have yet. We don't have a return. I know. Hang on a second. Hang on. I never said the Christian Coalition. You mentioned the Christian Coalition. You said that there's groups out there that don't want to know what's going on. Let us be clear that a columnist in Los Angeles.
+Yes, I'd like to say to Richard, first of all, I'm a part of the Christian Coalition. I get the literature. We are not against any exploration or any new discovery whatsoever. As a Christian, I myself believe that I'm not the only one in the universe. There could be civilizations all over. Show us the proof. Don't sit here and use the argument that there's a conspiracy going on to try to thwart new discovery and that it's the Christians. You got Jesse Jackson out there who who is trying to defund NASA because we've spent billions going after something that we don't have yet. We don't have a return.
 
-[01:38:40] Unknown Speaker 4:  
+[01:38:27] Richard C. Hoagland:  
+I know. Hang on a second. Hang on. I never said the Christian Coalition.
+
+[01:38:31] Caller 1:  
+You mentioned the Christian Coalition. You said that there's groups out there that don't want to know what's going on.
+
+[01:38:36] Art Bell:  
+Caller, let us be clear that-
+
+[01:38:37] Richard C. Hoagland:  
+No, in fact, there was a columnist in Los Angeles-
+
+[01:38:40] Art Bell:  
 That's right. That's right.
 
-[01:38:41] Caller 1:  
-The facts to art.
+[01:38:41] Richard C. Hoagland:  
+Sent a fax to Art.
 
 [01:38:42] Art Bell:  
 No, he's correct, caller. That was from a columnist in Los Angeles. I've got it right here. And Richard did to some degree agree with his position. He said he's got a good point, but the comment came from the columnist.
@@ -895,25 +925,52 @@ Yeah, I have been.
 Well, I don't think so, because it doesn't sound to me like you understand this incredibly interesting pattern we have discovered.
 
 [01:43:01] Caller 1:  
-You've been all over the map. You have not given us anything more than your conjecture and and just tossed. I mean, give us proof. I'm not afraid of it. Well, would you recognize proof if you see it? Apparently, you don't. What proof have you given me tonight? Art, look, you know this. This
+You've been all over the map. You have not given us anything more than your conjecture and and just tossed. I mean, give us proof. I'm not afraid of it.
 
-[01:43:22] Art Bell:  
-Is worth doing. Let's deal. We're at about a break point here. What I would like to do is deal with specifics. Now, Richard has laid out specifics, and caller, can you possibly get off that portable phone and get on a real phone? Yeah, I will. All right. Then what we'll do is take a break, and when we get back, let's deal with specifics. How would that be? Everybody agree? Oh, sure. I'd like to. All right. All right. Good. We will do exactly that then. Everybody, hold on right where you are. You're listening to the CBC Radio Network, the American CBC Radio Network. I'm Art Bell, and if you'll stay put, we'll be right back.
+[01:43:11] Richard C. Hoagland:  
+Well, would you recognize proof if you see it? Apparently, you don't.
+
+[01:43:15] Caller 1:  
+What proof have you given me tonight?
+
+[01:43:17] Richard C. Hoagland:  
+Art.
+
+[01:43:19] Art Bell:  
+Look, you know this. This is worth doing. Let's deal. We're at about a break point here. What I would like to do is deal with specifics. Now, Richard has laid out specifics, and caller, can you possibly get off that portable phone and get on a real phone?
+
+[01:43:36] Caller 1:  
+Yeah, I will.
+
+[01:43:37] Art Bell:  
+All right. Then what we'll do is take a break, and when we get back, let's deal with specifics. How would that be? Everybody agree?
+
+[01:43:45] Caller 1:  
+Oh, sure. I'd like to.
+
+[01:43:46] Art Bell:  
+All right. All right. Good. We will do exactly that then. Everybody, hold on right where you are. You're listening to the CBC Radio Network, the American CBC Radio Network. I'm Art Bell, and if you'll stay put, we'll be right back.
 
 [01:44:01] Richard C. Hoagland:  
-People have been doing things that they're not telling us about.
+People have been doing things that they're not telling us about, then all bets are off.
 
-[01:44:05] Caller 1:  
-Then all bets are off. Yeah,
+[01:44:06] Caller 1:  
+Yeah.
 
 [01:44:06] Richard C. Hoagland:  
-And everything they say.
+And everything they say-
 
-[01:44:08] Caller 1:  
-You're trying to make this huge leap from the fact that I agree there are things that the general public is not privy to, but that doesn't mean that because we're not told everything, you make this huge leap as to what it is that we're not being told. All right, let let me stop it. There's no solid evidence for that leap.
+[01:44:06] Caller 1:  
+Well, no, they're not. They're not off. You're trying to make this huge leap from the fact that I agree there are things that the general public is not privy to, but that doesn't mean that because we're not told everything, you make this huge leap as to what it is that we're not being told.
 
-[01:44:31] Art Bell:  
-Caller. Hold on for a second. Respond to what Ken Johnston said. He was a guy on the inside. Here's a guy who had film changed on him, a film showing an anomaly suddenly gone. He had orders to destroy photographs. How do you respond to that?
+[01:44:27] Art Bell:  
+All right, let let me stop you.
+
+[01:44:28] Caller 1:  
+There's no solid evidence for that leap.
+
+[01:44:29] Art Bell:  
+Caller. Caller. Caller. Hold on for a second. Respond to what Ken Johnston said. He was a guy on the inside. Here's a guy who had film changed on him, a film showing an anomaly suddenly gone. He had orders to destroy photographs. How do you respond to that?
 
 [01:44:47] Caller 1:  
 I mean, I wanted to respond to that destroying of the photographs. An agency had a big misunderstanding about that. What he said is that he was told to destroy the extraneous copies of photographs. He kept. He said he kept the master set of copies and all the ones that were working copies that were no longer needed, he was told to destroy. Now, what's wrong with that? That's perfectly natural for anybody.
@@ -1301,7 +1358,13 @@ I'm in Tulsa. I read your book early on and bought about a half a dozen copies f
 Could be part of it. All right. But see, if you go to the American people and ask for money to find unbelievable things, and then you find them, and you don't tell them, I mean, I have done in various speeches I've given, you know, even before I got into the into this business of looking at possible artifacts. When I was, you know, when I was straight, I was able to draw curves and show that the public support for NASA went monotonically down from 1965 forward, for the simple reason that NASA went to the American people and said we're going to find life out there, and when it didn't find life, politically their support waned and waned and waned and withered. When when I was standing there at the Cape with John Zarrella on my right and somebody from AP on my left, and I'm listening to all their pieces and watching them on on on TV, the refrain of every single one of those correspondents into their television cameras, out to the American people, was, "This is a mission to search for life on Mars." NASA has gone to us again, and in the most hypocritical fashion, is picking our pocket to search for life. It knows it's got the proof. It's hiding the proof, and it's lying through its teeth politically. And that's what I can't abide.
 
 [02:06:21] Caller 12:  
-Can I ask you one more question? Sure. Somewhat aside, I haven't been to New York City in 45 years, but I was born and raised there. What are you doing there? Why would you live there?
+Can I ask you one more question?
+
+[02:06:23] Richard C. Hoagland:  
+Sure.
+
+[02:06:23] Caller 12:  
+Somewhat aside, I haven't been to New York City in 45 years, but I was born and raised there. What are you doing there? Why would you live there?
 
 [02:06:30] Richard C. Hoagland:  
 Well, I don't live in New York. I live overlooking New York, and the main reason is it's the communications capital of the world. If you want to communicate, this is the place to do it.

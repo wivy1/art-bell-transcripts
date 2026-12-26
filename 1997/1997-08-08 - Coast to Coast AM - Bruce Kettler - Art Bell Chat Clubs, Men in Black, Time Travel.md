@@ -966,10 +966,10 @@ Yes, it's got these things inside of it. Small scoutcraft, you might see. I'm tr
 It had, in other words, it just like from our terrestrial movie ID4. It could have.
 
 [00:55:16] Caller 5:  
-Oh, like that? No, no, no, no. No.
+Oh, like that? No, no, no, no.
 
-[00:55:19] Art Bell:  
-Well, you said it had smaller scoutcraft, and I remember the motherships in ID4 had scoutcraft.
+[00:55:18] Art Bell:  
+No? Well, you said it had smaller scoutcraft, and I remember the motherships in ID4 had scoutcraft.
 
 [00:55:24] Caller 5:  
 But ID4, you know, in ID4 they were so large.
@@ -3980,7 +3980,13 @@ Yeah. I think that would be a good question for a man in black. Another question
 Perhaps they would consider us like a dining hall.
 
 [03:07:17] Caller 32 (Bill):  
-Actually, Art, that's the savagery of that's pretty close to the actual name of this place. It's made reference to how we smoke incarnate beings. You know what I'm saying? Sure. And so that's the kind of label we got. But that's beside the point. Anyway, what do you think some of the duties and responsibilities of cosmic citizenship are going to be?
+Actually, Art, that's the savagery of that's pretty close to the actual name of this place. It's made reference to how we smoke incarnate beings. You know what I'm saying?
+
+[03:07:28] Art Bell:  
+Sure.
+
+[03:07:29] Caller 32 (Bill):  
+And so that's the kind of label we got. But that's beside the point. Anyway, what do you think some of the duties and responsibilities of cosmic citizenship are going to be?
 
 [03:07:39] Art Bell:  
 I think that you could derive the answer to that by making a list of what we're doing right now and turning it around.

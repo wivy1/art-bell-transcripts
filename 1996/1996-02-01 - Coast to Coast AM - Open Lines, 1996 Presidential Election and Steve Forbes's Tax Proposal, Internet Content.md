@@ -3373,7 +3373,7 @@ There are some that will sit at phone banks and keep dialing on several lines un
 Yeah, it's probably something like that. I don't know. Maybe somebody finances that for him or something. But well, I don't know. I could spend the whole night talking with you about different stuff. But you're going to go.
 
 [02:43:07] Art Bell:  
-Well, I kind of-I've never heard of what you just said, but it does make sense. Has anybody else heard about that? Other Bob Mohan had a guest, huh? Who teaches people how to be a good talk, a liberal talk show caller? Yeah, I'd like to have that fellow on. That sounds like fun. He instructs them in the ways of liberal arguments on talk shows. I can think of several probable graduates. West of the Rockies, You're on the air. Hi.
+Well, I kind of-I've never heard of what you just said, but it does make sense. Has anybody else heard about that? Bob Mohan had a guest, huh? Who teaches people how to be a good talk, a liberal talk show caller? Yeah, I'd like to have that fellow on. That sounds like fun. He instructs them in the ways of liberal arguments on talk shows. I can think of several probable graduates. West of the Rockies, You're on the air. Hi.
 
 [02:43:42] Caller 35:  
 Let me get the radio here.

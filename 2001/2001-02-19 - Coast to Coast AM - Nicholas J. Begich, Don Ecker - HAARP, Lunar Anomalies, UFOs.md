@@ -1355,13 +1355,19 @@ Hi, this is a Zen Man in Alaska.
 Yes, sir.
 
 [02:17:01] Caller 2:  
-You know, I saw that conspiracy theory show about the moon, and I'm thinking there's something questionable going on here. Now, did we go to the moon? Yeah, I'll agree with Arthur C. Clarke, either manned or robotic, we went. But are the photos and the video from the Apollo missions representative of an actual moon landing? Mm-mm. You know, I mean, Don, do you know what's the gravity on the Earth? That's like on the moon. It's like one third of the Earth, or something. One sixth.
+You know, I saw that conspiracy theory show about the moon, and I'm thinking there's something questionable going on here. Now, did we go to the moon? Yeah, I'll agree with Arthur C. Clarke, either manned or robotic, we went. But are the photos and the video from the Apollo missions representative of an actual moon landing? Mm-mm. You know, I mean, Don, do you know what's the gravity on the Earth? That's like- or on the moon. It's like one third of the Earth, or something.
+
+[02:17:30] Don Ecker:  
+One sixth.
+
+[02:17:31] Caller 2:  
+One sixth?
 
 [02:17:32] Don Ecker:  
 One sixth.
 
 [02:17:32] Caller 2:  
-One sixth. Okay. Well, you know, the astronauts, even with that equipment on, you know, they should have been able to jump around a little bit. You think if it's one sixth, it's just a simple matter of mathematics and physics to determine how high somebody can jump in the air. And if I'm in a low G environment, I'm thinking, "Yoo hoo! I'm gonna, you know, take a three foot or four foot leap in the air."
+Okay. Well, you know, the astronauts, even with that equipment on, you know, they should have been able to jump around a little bit. You think if it's one sixth, it's just a simple matter of mathematics and physics to determine how high somebody can jump in the air. And if I'm in a low G environment, I'm thinking, "Yoo hoo! I'm gonna, you know, take a three foot or four foot leap in the air."
 
 [02:17:51] Art Bell:  
 No, wait a minute. I did see some of that.
@@ -1889,10 +1895,16 @@ I still have a copy. Yes, so do I. Well, one thing I'd like to point out about t
 You know what? We're spending time arguing something we shouldn't be arguing. I agree with you. Don Ecker agrees with you. I think a better question would be for you, sir. Yeah, we went to the moon. Why haven't we been back?
 
 [02:51:42] Caller 7:  
-Well, that's true. Why haven't we been back? That's that's. Well, the rumors.
+Well, that's true. Why haven't we been back? That's that's. That is the question.
 
 [02:51:48] Don Ecker:  
-The rumors that are going back now to the very early 1970s, and I'm certainly not the first to speak about this. Is that the basically the program was halted because we were warned off the moon? Now that's been a rumor that's been around since almost the last mission, Apollo 17. Now, is there any way to verify that? No, no, not unless one of the astronauts would finally break their silence about what they actually saw up there. However, there have been anomalous reports about Aldrin and Armstrong when they first touched down, being observed by unidentified craft from the rim of craters surrounding their landing site. There have been rumors about that for a very long time.
+Well, the rumors. The rumors that are going back now to the very early 1970s, and I'm certainly not the first to speak about this. Is that the basically the program was halted because we were warned off the moon? Now that's been a rumor that's been around since almost the last mission, Apollo 17.
+
+[02:52:09] Art Bell:  
+Mm-hmm.
+
+[02:52:09] Don Ecker:  
+Now, is there any way to verify that? No, no, not unless one of the astronauts would finally break their silence about what they actually saw up there. However, there have been anomalous reports about Aldrin and Armstrong when they first touched down, being observed by unidentified craft from the rim of craters surrounding their landing site. There have been rumors about that for a very long time.
 
 [02:52:34] Art Bell:  
 And the astronauts, to be honest, have had a terrible time of it: broken marriages, alcohol, alcoholism, all kinds of really serious problems. That now, why would this have happened? Well, it's a good question because to qualify to be an astronaut in the first place, you have to be a very well-balanced, tested, psychologically screened person. All

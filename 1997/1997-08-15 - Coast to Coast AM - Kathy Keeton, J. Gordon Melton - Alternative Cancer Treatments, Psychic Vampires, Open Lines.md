@@ -626,7 +626,7 @@ Sheesh. Wow. And you'll be able to you'll be able to get the whole story. That's
 Hey, Art, you know your St. Louis audience has pretty much been wiped out.
 
 [00:29:28] Art Bell:  
-WIVV, right? We're there'll be a change there shortly. Is there anything? Do you have a question for Kathy? No, I guess not. First time caller line, you're on the air with Art Bell and Kathy Keeton. Hello.
+WIBV, right? We're there'll be a change there shortly. Is there anything? Do you have a question for Kathy? No, I guess not. First time caller line, you're on the air with Art Bell and Kathy Keeton. Hello.
 
 [00:29:40] Caller 4:  
 Hello.
@@ -1801,10 +1801,10 @@ Why not?
 You know. Why not? But I will. But I will send you some information on it. But I was just curious if you had ever.
 
 [01:24:32] Art Bell:  
-Why would you refuse to share that with my audience? I mean, if people could actually move those kind of incredible stones, one person could do it.
+Why would you refuse to share that with my audience? I mean, if people could actually move those kind of incredible stones, one person could do it. Why?
 
 [01:24:43] Caller 22:  
-Why? Yeah, I mean, I, I, I, you know, the idea that you know it takes five or six hundred people to move, or a thousand people to pull a you know 20, 30, or 40 ton stone.
+Yeah, I mean, I, I, I, you know, the idea that you know it takes five or six hundred people to move, or a thousand people to pull a you know 20, 30, or 40 ton stone.
 
 [01:24:54] Art Bell:  
 Well, with regard to the Coral Castle, obviously he did it by himself. The question is, how did he do it?
@@ -3079,10 +3079,10 @@ Willingly.
 Yeah, if they would let me, yeah, I would. I mean, if they were okay with it, and.
 
 [02:31:12] Art Bell:  
-Well, but how many people are going to be okay with that? Yeah, I mean, you go, you get. Well, obviously
+Well, but how many people are going to be okay with that? Yeah, I mean, you go, you get to know somebody-
 
 [02:31:16] Caller 28:  
-There are. I mean, you know, there are people out there right now that I mean that I don't know how delayed this is, but you know the guy that was just on.
+Well, obviously there are. I mean, you know, there are people out there right now that I mean that I don't know how delayed this is, but you know the guy that was just on.
 
 [02:31:25] Art Bell:  
 It's not that delayed.
@@ -3121,7 +3121,7 @@ Even if you knew that your partner was going to grow old and gray and decrepit w
 That's true. That would be sad.
 
 [02:32:18] Art Bell:  
-Sad, but not something you could not overcome.
+Sad, but not something you could not overcome, I'm sure.
 
 [02:32:21] Caller 28:  
 Right? Yeah, I mean that wouldn't be. You know, they if they were willing, I would. You know, and then if I didn't want to live anymore, I would just stop. You know, I mean if that's how it goes,
