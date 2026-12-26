@@ -539,22 +539,22 @@ Well, thank you, Art. Yes, I think in order to explain where anti-aging medicine
 Fountain of youth stuff.
 
 [00:45:16] Ronald Klatz:  
-Exactly, fountain of youth stuff. And my colleagues in the medical profession were none too shy in reminding me of this fact up until just 2 years ago that this was unscientific balderdash and this would not happen in our lifetime or our children's lifetime or possibly even our grandchildren's lifetime. And so, with the creation of the American Academy of Anti-Aging Medicine, the first medical society, by the way, to take the position that aging is not inevitable, in 1993 we began the society with just 12 doctors at that time. From that time, since 1993, the American Academy of Anti-Aging Medicine has grown to an international medical society with now 8,500 physicians and scientists as members in 55 different countries around the world. And anyone who's read the news over the last year or two realizes that anti-aging medicine has become mainstream rather rapidly. And what the public is now beginning to understand, because of the educational effort on the part of the media, is is that the technology that the academy has been espousing and that the people that I've had the pleasure of working with since 1981 have been espousing the biomedical revolution is upon us and it will make the computer revolution look like oh a ho hum dull day at the park
+Exactly, fountain of youth stuff. And my colleagues in the medical profession were none too shy in reminding me of this fact up until just 2 years ago that this was unscientific balderdash and this would not happen in our lifetime or our children's lifetime or possibly even our grandchildren's lifetime. And so, with the creation of the American Academy of Anti-Aging Medicine, the first medical society, by the way, to take the position that aging is not inevitable, in 1993 we began the society with just 12 doctors at that time. From that time, since 1993, the American Academy of Anti-Aging Medicine has grown to an international medical society with now 8,500 physicians and scientists as members in 55 different countries around the world. And anyone who's read the news over the last year or two realizes that anti-aging medicine has become mainstream rather rapidly. And what the public is now beginning to understand, because of the educational effort on the part of the media, is that the technology that the academy has been espousing and that the people that I've had the pleasure of working with since 1981 have been espousing- the biomedical revolution is upon us, and it will make the computer revolution look like, oh, a ho-hum, dull day at the park.
 
 [00:46:50] Art Bell:  
-Really in comparison
+Really?
 
-[00:46:52] Ronald Klatz:  
-Yes absolutely I mean realize that average life expectancy in the United States and the U.S. had the highest life expectancy on the planet in the year 1900
+[00:46:51] Ronald Klatz:  
+In comparison, yes, absolutely. I mean, realize that average life expectancy in the United States (and the U.S. had the highest life expectancy on the planet) in the year 1900-
 
 [00:47:00] Art Bell:  
-Yes
+Yes.
 
 [00:47:01] Ronald Klatz:  
-Was only 46 47 years of age today at 77 years of age so we've gained about 30 years of life expectancy in just the last 100 years
+Was only 46, 47 years of age. Today it's 77 years of age. So we've gained about 30 years of life expectancy in just the last 100 years.
 
 [00:47:11] Art Bell:  
-Have we made an equivalent gain or a parallel gain in the quality of life.
+Have we made an equivalent gain or a parallel gain in the quality of life?
 
 [00:47:17] Ronald Klatz:  
 Oh yes, I think so. I actually, actually, I'm convinced of it. When I started practicing, when I started getting involved in medicine, I was involved in medicine at a very early age, and I was involved in intensive care medicine. I was, I used to work intensive care units and emergency rooms and things like that as a medical technician.
@@ -968,19 +968,13 @@ Well, you know, you got to realize, Art, that Vernon's a you know is a pretty is
 Right.
 
 [01:25:33] Ronald Klatz:  
-Well, if you could extend those last few highly productive years, if you could double them,
-
-[01:25:42] Art Bell:  
-Then you're saying
-
-[01:25:43] Ronald Klatz:  
-Then what we're saying is is that people could double their savings, could double their income, could not income
+Well, if you could extend those last few highly productive years, if you could double them, then you're saying- then what we're saying is that people could double their savings, could double their income, could- not income-
 
 [01:25:50] Art Bell:  
-Sure sure
+Sure, sure.
 
 [01:25:51] Ronald Klatz:  
-Their life income, the you know the total amount of dollars they have left to live on forever, and by a very simple equation, and this is in my book Ten Weeks to a Younger You. I don't know if you have my book or not, my new one.
+Their life income, the, you know, the total amount of dollars they have left to live on forever, and by a very simple equation, and this is in my book Ten Weeks to a Younger You. I don't know if you have my book or not, my new one.
 
 [01:26:03] Art Bell:  
 I do. I have an autographed copy, actually.

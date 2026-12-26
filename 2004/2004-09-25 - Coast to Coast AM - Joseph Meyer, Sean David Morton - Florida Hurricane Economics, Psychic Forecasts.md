@@ -840,16 +840,16 @@ Of all the debris that has come from the previous hurricanes, that is going to m
 Sean, when did you make the prediction of the number of hurricanes this season?
 
 [00:55:43] Sean David Morton:  
-I think I made it. Actually, I talked about it on George Noory's show back in February, where I talked about this being a
+I think I made it. Actually, I talked about it on George Noory's show back in February, where I talked about this being a-
 
 [00:55:49] Art Bell:  
-In February. Okay,
+In February. Okay.
 
 [00:55:50] Sean David Morton:  
-This being a this would be a record year for hurricanes. But let me point out that this has a lot to do with the trend of what's going on, and this has a great deal to do with what you have been saying on this program with guests like myself, with other people who have talked about these types of earth changes, whether or not is the Hopi elders or people who are experts on the Mayan calendar or whatever. That we are entering a phase of time, a speeding up, a quickening, as you have said for many many years, and I remember going all the way back to the original 1990s when we talked about this about the 2004 to 2005 timeframe becoming a fantastically wild period of weather that would be exacerbated by a couple of things by what I think is a couple of things in my humble opinion number one we have a solar cycle that we seem to be going through in which there are there continue to be a massive mammoth amount of solar flares and basically it's supposed to be like an eleven point five year cycle or a twenty two year cycle that just hasn't stopped for like the past four years or so
+This being a- this would be a record year for hurricanes. But let me point out that this has a lot to do with the trend of what's going on, and this has a great deal to do with what you have been saying on this program with guests like myself, with other people who have talked about these types of earth changes, whether or not is the Hopi elders or people who are experts on the Mayan calendar or whatever. That we are entering a phase of time, a speeding up, a quickening, as you have said for many, many years. And I remember going all the way back to the original 1990s when we talked about this, about the 2004 to 2005 timeframe becoming a fantastically wild period of weather that would be exacerbated by a couple of things, by what I think is a couple of things, in my humble opinion. Number one, we have a solar cycle that we seem to be going through in which there are- there continue to be a massive, mammoth amount of solar flares. And basically, it's supposed to be like an 11.5-year cycle or a 22-year cycle that just hasn't stopped for like the past four years or so.
 
 [00:56:57] Art Bell:  
-It has been incredible
+It has been incredible. I'll say.
 
 [00:56:59] Sean David Morton:  
 And this cycle 23, as they've been calling it, which I think is interesting because you have 23 base pairs of DNA. It's the number 23 has certain mystic and occult significance. Hasn't stopped, and I've also been talking on this show for many, many years about a military white paper that was written quite some time ago, which was called "The Flight of the Kee Bird," which was a B-29 bomber. I think the last one in existence next to the Enola Gay, and that this B-29 bomber was outfitted in the late 1940s, early '50s or so to begin to track magnetics, the magnet, the northern magnetic pole.
@@ -1078,22 +1078,22 @@ And that would be at roughly what year?
 Approximately two thousand four to two thousand five, according to the time coding. That there would be this one year where you actually have a slope, if you will. That if you're walking it in the dark during an initiation ceremony, you would be able to feel it with your toe, and that one-year period would be the warning time for those who choose a higher spiritual path to be able to move around the pit.
 
 [01:17:27] Art Bell:  
-Okay, let's say that this is it-that we're in the warning right now. Let's just, for the sake of this discussion, say, okay, this is it-warning time. We've got a year or so, and that's about it. So, from your point of view as a psychic, everybody wants to know. I get a million messages. Please, where is it safe? You've told us where it's dangerous. Where would you? Well, maybe I should ask, where will you go?
+Okay, let's say that this is it-that we're in the warning right now. Let's just, for the sake of this discussion, say, okay, this is it-warning time. We've got a year or so, and that's about it. So, from your point of view as a psychic, everybody wants to know. I get a million messages. Please, where is it safe? You've told us where it's dangerous. Where would you- Well, maybe I should ask, where will you go?
 
 [01:17:53] Sean David Morton:  
-Well, the biggest right now, over the course of the next few years, the biggest problem areas are going to be on the eastern coast of the United States. Everywhere you're seeing, and this is why it's such a great warning. Everywhere you're seeing over the past few months, it's been inundated all through Louisiana and Alabama, all through the lower bottom half of the United States, up through Texas, through Florida, you know, through South Carolina. That entire area are primarily floodplains. I mean, those areas continue to get inundated because it is natural for them to be inundated. And these floodplains, the people they go in and they build, and then five or six years later, there's a big flood, wash them all out. They run away. They come back. They build again, and then they're all surprised why they get washed away. I mean, the safest parts in the United States are going to be areas in the center part of the United States, areas, and I think still now areas in California, areas up in the central and northern sections of California, all throughout the center part of the United States, and I do think that globally the United States is going to be one of the safest countries in the world, relatively speaking. However, and the caveat to that is, is that after 2005, one of the biggest things that we are going to see is people beginning to abandon a number of accoutrements to the material world, if you will. The biggest prophecy and prediction leading up to the whole coming of this massive psychic paradigm change
+Well, the biggest- right now, over the course of the next few years, the biggest problem areas are going to be on the eastern coast of the United States. Everywhere you're seeing, and this is why it's such a great warning. Everywhere you're seeing over the past few months, it's been inundated all through Louisiana and Alabama, all through the lower bottom half of the United States, up through Texas, through Florida, you know, through South Carolina. That entire area are primarily floodplains. I mean, those areas continue to get inundated because it is natural for them to be inundated. And these floodplains, the people they go in and they build, and then five or six years later, there's a big flood, wash them all out. They run away. They come back. They build again, and then they're all surprised why they get washed away. I mean, the safest parts in the United States are going to be areas in the center part of the United States, areas, and I think still now areas in California, areas up in the central and northern sections of California, all throughout the center part of the United States, and I do think that globally the United States is going to be one of the safest countries in the world, relatively speaking. However, and the caveat to that is, is that after 2005, one of the biggest things that we are going to see is people beginning to abandon a number of accoutrements to the material world, if you will. The biggest prophecy and prediction leading up to the whole coming of this massive psychic paradigm change-
 
 [01:19:20] Art Bell:  
 Is going to bring on this spiritual enlightenment.
 
 [01:19:23] Sean David Morton:  
-A spiritual enlightenment and the physical manifestation of that spiritual enlightenment, which are going to be these communities that are going to be made up of a great number of people who are going to start losing their material things and material possessions through things like weather, earthquakes, and as I said, this year to prepare. And this is why this program has been literally always on the forefront of everything that you can do, as far as everything from the radios to investments in gold to investments in food storage, all of the things that you've been talking about as far as preparedness. This quickening that you've been talking about, that I've been talking about, that you know, however many sensitives or psychics or whomever you've had on the show have been talking about, I'm telling you that it's happening now. That we're in a phase right now where between 2004 and 2005 is sort of a great choosing time, that we've got this one-year warning when all these things are going to start to come down. Where there's going to be these great warnings to the people, and whether or not they are massive dreams or angelic visitations, or
+A spiritual enlightenment and the physical manifestation of that spiritual enlightenment, which are going to be these communities that are going to be made up of a great number of people who are going to start losing their material things and material possessions through things like weather, earthquakes, and as I said, this year to prepare. And this is why this program has been literally always on the forefront of everything that you can do, as far as everything from the radios to investments in gold to investments in food storage, all of the things that you've been talking about as far as preparedness. This quickening that you've been talking about, that I've been talking about, that you know, however many sensitives or psychics or whomever you've had on the show have been talking about, I'm telling you that it's happening now. That we're in a phase right now where between 2004 and 2005 is sort of a great choosing time, that we've got this one-year warning when all these things are going to start to come down. Where there's going to be these great warnings to the people, and whether or not they are massive dreams or angelic visitations, or-
 
 [01:20:29] Art Bell:  
-That's really not a long warning-a year for what you're talking about.
+That's really not a long warning-a year for what you're talking about, the kind of cliff we're going to go off.
 
 [01:20:33] Sean David Morton:  
-We've also been talking about it. I mean, you know, we've been doing this 13 years now. I keep saying, look, 2005, 2004, 2005 is going to be the time frame in which you're going to have a series of political, massive political changes and collapses, economic, political, economic collapses. Earth changes are going to begin to speed up. This quickening is going to start to happen, and you know, by this time next year, for lack of a better term, it's a seven-year period between thousand, late two thousand four to two thousand twelve, that's going to be a 7-year planetary tribulation phase for the planet, and whether or not this means a massive war in the Middle East, attacks in the United States.
+Well, we've also been talking about it. I mean, you know, we've been doing this 13 years now. I keep saying, look, 2005, 2004, 2005 is going to be the time frame in which you're going to have a series of political, massive political changes and collapses, economic, political, economic collapses. Earth changes are going to begin to speed up. This quickening is going to start to happen, and you know, by this time next year, for lack of a better term, it's a seven-year period between thousand, late two thousand four to two thousand twelve, that's going to be a 7-year planetary tribulation phase for the planet, and whether or not this means a massive war in the Middle East, attacks in the United States.
 
 [01:21:12] Art Bell:  
 Well, we're sure going to talk about that, okay? Because I know that's another aspect. I mean, what's going on in Iraq right now is a gigantic aspect, all the way around. You had things you said originally about Iraq and about the war, and I presume that you can predict for us to some degree where this Iraq war is headed, because right now it sure doesn't look to be in a good place. I know they paint the best face they can in Washington on it, but it doesn't look good to me, Sean. What are your thoughts?
@@ -1221,29 +1221,59 @@ It really does suck to tell you the truth. It's not like people like. I mean, if
 [01:31:47] Art Bell:  
 Yeah, but would you choose this life for yourself again? I mean, there've got to be easier paths.
 
-[01:31:52] Sean David Morton:  
-No, I mean, I do this. I do this as a lot of my dharma, so to speak. I mean, I really do think that I've been so blessed and received so much that I think that this is my way of giving back. I mean, I've the newsletter is very successful, but at the same time, I have a career as a producer and as a film director, I've got a you know a really great funny film at a lot of festivals in New York and Los Angeles and you know and I’ve also been able to use my access to the media and being involved in the media with shows like Hard Copy and Strange Universe and whatever I think to get a lot of truth out there and it’s all for the people with the it's all with the people for the eyes to see and the ears to hear and it's okay
+[01:31:51] Sean David Morton:  
+No. No, I mean, I do this. I do this as a lot of my dharma, so to speak. I mean, I really do think that I've been so blessed and received so much that I think that this is my way of giving back. I mean, I've- the newsletter is very successful, but at the same time, I have a career as a producer and as a film director.
+
+[01:32:15] Art Bell:  
+That's right.
+
+[01:32:15] Sean David Morton:  
+And I've got a, you know, a really great, funny film at a lot of festivals in New York and Los Angeles. And, you know, and I’ve also been able to use my access to the media and being involved in the media with shows like Hard Copy and Strange Universe and whatever, I think, to get a lot of truth out there. And it’s all for the people with the- it's all with the people for the eyes to see and the ears to hear, and it's-
 
 [01:32:38] Art Bell:  
-For the that group then back to Iraq okay all right you mentioned change in mission right well explain yourself
+Okay, for the- that group then-
+
+[01:32:40] Sean David Morton:  
+Right.
+
+[01:32:40] Art Bell:  
+Back to Iraq for a mo-
+
+[01:32:42] Sean David Morton:  
+Okay.
+
+[01:32:42] Art Bell:  
+All right. You mentioned change in mission.
+
+[01:32:45] Sean David Morton:  
+Right.
+
+[01:32:46] Art Bell:  
+Um...
+
+[01:32:48] Sean David Morton:  
+Well-
+
+[01:32:48] Art Bell:  
+Explain yourself.
 
 [01:32:49] Sean David Morton:  
-Okay well here's how things are going to shift because it's going to go from the excuses it was before from weapons of mass destruction
+Okay, well, here's how things are going to shift, because it's going to go from the excuses it was before, from weapons of mass destruction-
 
 [01:32:56] Art Bell:  
-Yes
+Yes.
 
 [01:32:57] Sean David Morton:  
-To and there were and let me briefly say something that I thought was very, very interesting on this program and on Coast to Coast, on your show and on George’s show as well. When I talked about doing some remote viewing, there was a program inside the Pentagon called Project Foresight, and they'd asked me to do some remote viewing for them. And there were some specific locations that I gave them. On September 8th, there was an announcement on CNN that talked about the... and I actually announced this on the show, and I talked about the two things that I felt the weapons of mass destruction site. That number one, that there were a number of these weapons that were actually moved into Syria into the Al-Bekaa Valley. I talked about it on this program, and then the following, I think it was on a Thursday, and the following Tuesday, there was a general that came on George's show and said, "Absolutely, this is true. They're in the Al-Bekaa Valley." I had said that the United States would be at war with Syria within 30 days, and I think within two weeks. Instead of us going to war with Syria, Israel actually hit a number of spots in the Al-Bekaa Valley. Also on September 8th, as I said of just the last few weeks ago, they're now talking about a number of these WMD sites that had actually been razed and that parts and pieces had been shipped into other countries. Because I had said on this program that the two sites that I saw biochemical weapons facilities were very specifically being run by the Red Chinese, and that the Red Chinese are behind arming Iran, chemical weapons in Iraq, and that they were warned well beforehand in order to not embarrass them, because the current administration has a lot of deals with Red China. Red China has an economic stranglehold on the United States, and this was one of the things claiming that the United States are going to hear this more. I think within the next 30 days, the United States demanding some investigation into these WMD sites that were actually razed. The shift in policy is going to be that we want two things. Number one, we want regime change in Iran, and a U.S. presence in Syria to actually protect the northern section of Israel. Now that we've actually taken Libya off the watch list and actually taken the embargo off of Libya, primarily so that we can get a lot more oil out of Libya, and I think you know due to the pressure by the Bush administration because of their actions, they've abandoned their nuclear weapons program. The biggest thing is going to be Iran, and I stated on this program even before the Iraq War started that we were going to subvert the government, that the CIA is actively subverting the government in Iran. I also feel, and this is my personal theory, because I know how this technology works, but I think that the earthquake in Bam in Iran was somehow artificially induced; that it was a military earthquake-style machine, if you will.
+To- and there were- and let me briefly say something that I thought was very, very interesting on this program and on Coast to Coast, on your show and on George’s show as well. When I talked about doing some remote viewing, there was a program inside the Pentagon called Project Foresight, and they'd asked me to do some remote viewing for them. And there were some specific locations that I gave them. On September 8th, there was an announcement on CNN that talked about the... and I actually announced this on the show, and I talked about the two things that I felt the weapons of mass destruction site. That number one, that there were a number of these weapons that were actually moved into Syria into the Al-Bekaa Valley. I talked about it on this program, and then the following, I think it was on a Thursday, and the following Tuesday, there was a general that came on George's show and said, "Absolutely, this is true. They're in the Al-Bekaa Valley." I had said that the United States would be at war with Syria within 30 days, and I think within two weeks. Instead of us going to war with Syria, Israel actually hit a number of spots in the Al-Bekaa Valley. Also on September 8th, as I said of just the last few weeks ago, they're now talking about a number of these WMD sites that had actually been razed and that parts and pieces had been shipped into other countries. Because I had said on this program that the two sites that I saw biochemical weapons facilities were very specifically being run by the Red Chinese, and that the Red Chinese are behind arming Iran, chemical weapons in Iraq, and that they were warned well beforehand in order to not embarrass them, because the current administration has a lot of deals with Red China. Red China has an economic stranglehold on the United States, and this was one of the things claiming of the United States- you're going to hear this more, I think, within the next 30 days, of the United States demanding some investigation into these WMD sites that were actually razed. The shift in policy is going to be that we want two things. Number one, we want regime change in Iran, and a U.S. presence in Syria to actually protect the northern section of Israel. Now that we've actually taken Libya off the watch list and actually taken the embargo off of Libya, primarily so that we can get a lot more oil out of Libya, and I think you know due to the pressure by the Bush administration because of their actions, they've abandoned their nuclear weapons program. The biggest thing is going to be Iran, and I stated on this program even before the Iraq War started that we were going to subvert the government, that the CIA is actively subverting the government in Iran. I also feel, and this is my personal theory, because I know how this technology works, but I think that the earthquake in Bam in Iran was somehow artificially induced; that it was a military earthquake-style machine, if you will.
 
 [01:35:41] Art Bell:  
-Okay, but that's a lot. I want to back up a little bit because I want to understand what you mean by the change in mission. Are we going to be at war with Iran, or is it all going to be as you mentioned, CIA behind the scenes, bring them down kind of deal, causing I don't know what a civil war in Iran
+Okay, but that's a lot. I want to back up a little bit because I want to understand what you mean by the change in mission. Are we going to be at war with Iran, or is it all going to be, as you mentioned, CIA behind the scenes, bring them down kind of deal, causing, I don't know what, a civil war in Iran, or what?
 
 [01:35:58] Sean David Morton:  
-Or civil war? They're going to bring down the regime in Iran, and the first way they did it was the Bam earthquake specifically allowed us to place CIA operatives and undercover operatives, basically disguised as aid workers.
+Civil war. They're going to bring down the regime in Iran, and the first way they did it was the Bam earthquake specifically allowed us to place CIA operatives and undercover operatives, basically disguised as aid workers, into Bam.
 
 [01:36:10] Art Bell:  
-I thought they didn't they refuse aid. I thought they refused it.
+I thought they had refu- Didn't they refuse aid? I thought they refused it.
 
 [01:36:14] Sean David Morton:  
 There was, you know, if that's the case, then you're more informed on it than I am. But I thought that they had actually taken a large number of actual aid workers in the Bam quake. And
