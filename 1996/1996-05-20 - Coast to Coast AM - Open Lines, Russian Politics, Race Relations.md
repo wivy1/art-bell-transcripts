@@ -2563,13 +2563,19 @@ Yeah, that's it. That's it.
 And
 
 [02:24:15] Art Bell:  
-If it doesn't change, we're all dead.
+And if it doesn't change, we're all dead.
 
 [02:24:18] Caller 37 (Joe):  
-That's true.
+That's true. Okay.
 
 [02:24:20] Art Bell:  
-Okay. Thanks for the car. Take care. First-time caller line, you're on the Air.
+Thanks for the call.
+
+[02:24:21] Caller 37 (Joe):  
+All right.
+
+[02:24:22] Art Bell:  
+Take care. First-time caller line, you're on the air.
 
 [02:24:27] Caller 38 (Claude):  
 Yeah. Hello, Art.

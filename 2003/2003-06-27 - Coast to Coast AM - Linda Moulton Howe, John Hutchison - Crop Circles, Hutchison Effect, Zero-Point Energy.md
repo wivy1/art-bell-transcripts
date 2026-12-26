@@ -889,22 +889,22 @@ It sounds pretty wild, but it's you know it's all documented. That's the good pa
 Well, you know, if all of this is so well documented as to be ironclad, then why aren't you ironclad right now?
 
 [01:12:54] John Hutchison:  
-Well, I'm not ironclad. I'm sort of open and don't have much. Well,
+Well, I'm not ironclad. I'm sort of open and don't have much.
 
 [01:12:57] Art Bell:  
-I'm like with irons around your
+Well, I'm like with irons around your-
 
 [01:13:00] John Hutchison:  
-Oh, good heavens, your
+Oh, good heavens, I-
 
 [01:13:01] Art Bell:  
-Ankles or something.
+Your ankles or something.
 
 [01:13:02] John Hutchison:  
 Well, I refused to sign the military contract back in 1980s there, 85.
 
 [01:13:07] Art Bell:  
-Oh, now that's interesting. They came to you with the con the Canadian military came to you with a contract for what?
+Oh, well, now that's interesting. They came to you with a contr- the Canadian military came to you with a contract for what?
 
 [01:13:13] John Hutchison:  
 Oh, to work with them back in Ottawa, and I declined because it took away all my freedom to demonstrate this to the general public and to news media. So I walked away from Pharos Tech in 1986. Went to a lawyer to you know, a lawyer there to protect me, and then after that, I met up with a group from Boeing Aerospace, who then funded me, and we did the research very heavy. And by that time, what happened was they wanted to get back all the technology back into the military, and then they kicked me out of my own company. And that's when the German and Austrian teams were highly interested in what I'm doing, and got lawyers involved and other folk got me safely to Germany with the lawyers saying, "Well, don't worry about anything, you know, we'll handle everything with the lab. We'll have it shipped to you." And what happened there, of course, even a court, a BC Supreme Court order, saying that it will be a trial on the proof of ownership of this lab, which is no problem because I have all the witnesses. The government walked all over the court orders and everything else, and the lab was seized. I learned about that when I was in actually in Germany through a newspaper.
@@ -1369,7 +1369,7 @@ And that's where you have, of course, the official thing is zero degrees Kelvin,
 Oh,
 
 [01:36:27] John Hutchison:  
-And he had this room that was had cork and rubber and then steel plating inside because he showed me with two round two-inch diameter balls, about spaced oh I would say half an inch apart, and hooked right into a spectrometer analyzer. He felt and I trust him, that he was getting ether oscillations, as he called them,
+And he had this room that was had cork and rubber and then steel plating inside because he showed me with two round two-inch diameter balls, about spaced oh I would say half an inch apart, and hooked right into a spectrum analyzer. He felt and I trust him, that he was getting ether oscillations, as he called them,
 
 [01:36:50] Art Bell:  
 Ether oscillations.

@@ -3826,7 +3826,7 @@ Okay, it's delayed on this radio. We know that. Yeah, it's freaking me out.
 That's why you have to turn it off.
 
 [02:40:54] Caller 56:  
-Okay. What's up? This is my first time listening to yourself. I was just calling. I'm in San Diego. I just moved out here, man.
+Okay. What's up? This is my first time listening to your show. I was just calling. I'm in San Diego. I just moved out here, man.
 
 [02:41:03] Art Bell:  
 How do you like it?

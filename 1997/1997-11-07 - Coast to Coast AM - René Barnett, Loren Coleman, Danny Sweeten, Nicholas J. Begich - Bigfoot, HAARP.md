@@ -582,13 +582,19 @@ So they have more power available to them. They spent a million two. They say to
 Now I think this is very important because it implies that they're lying to us.
 
 [01:18:15] Nicholas J. Begich:  
-Absolutely, and I believe that's about as clear a way as you can put it because they are lying to us on a number of counts. And what we've done in structuring our research is we show people very clearly and we footnote every source that shows exactly what they say, for instance, to legislator, representative Alaska, representative Jeanette James, in a letter, and then we show how their own documents that they also produced refute the words that they gave Jeanette James. In fact, that's what got her so excited that she actually called a hearing in the state legislature's community and regional affairs committee last year to give us, not trying to present our case, because it was obvious that they weren't being forthwith with their comments on the project.
+Absolutely, and I believe that's about as clear a way as you can put it because they are lying to us on a number of counts. And what we've done in structuring our research is we show people very clearly and we footnote every source that shows exactly what they say, for instance, to legislator, representative Alaska, representative Jeanette James, in a letter, and then we show how their own documents that they also produced refute the words that they gave Jeanette James. In fact, that's what got her so excited that she actually called a hearing in the state legislature's community and regional affairs committee last year to give us an opportunity to present our case, because it was obvious that they weren't being forthwith with their comments on the project.
 
 [01:19:02] Art Bell:  
 Oh, they'll lie about the little things. They'll lie about the big things.
 
 [01:19:05] Nicholas J. Begich:  
-Well, and the little things weren't so little. They were talking about a $25 million supercomputer and a $31 million rocket launch facility upgrade that they were telling the legislature was unrelated to this project. Internal HAARP documents we found showed that they were absolutely essential for this project.
+Well, and the little things weren't so little. They were talking about a $25 million supercomputer and a $31 million rocket launch facility upgrade
+
+[01:19:17] Art Bell:  
+Oh, I see.
+
+[01:19:18] Nicholas J. Begich:  
+That they were telling the legislator was unrelated to this project. Internal HAARP documents we found showed that they were absolutely essential for this project.
 
 [01:19:27] Art Bell:  
 All right.

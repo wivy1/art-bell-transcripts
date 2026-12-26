@@ -2960,7 +2960,7 @@ Well, of course, there's there is the destructive part where people that have co
 And also I was wondering too, when we come back on Earth, do we have a choice as to where we go, or are we assigned?
 
 [02:45:56] James S. Templar:  
-The theory is you pick exactly what you reincarnate as, and most people that have been regressed so forth state that they pick that for that particular lesson they need to learn.
+The theory is you pick exactly what you reincarnate as, and most people that have been recessed and so forth state that they pick that for that particular lesson they need to learn.
 
 [02:46:07] Caller 55:  
 Right, and also I was wondering, could Art Bell in the previous life have been a dinosaur?

@@ -2065,7 +2065,7 @@ And so I went ahead and did the session, and what came next was something I didn
 I imagine that must have been a little frustrating. Did the remote viewing team ever get feedback about the information, the intel they gave? Did anybody ever come back to you guys and say, "Hey, congratulations! You know, we found those gas canisters, and you guys really hit it right on the head." Did you ever get any of that?
 
 [03:03:11] Lyn Buchanan:  
-Oh yeah, we got quite a bit of that from different customers. Other customers, of course. I mean, there were times when we would be tasked with targets, and the way we would know that we had success was group that asked us would come in and confiscate our records and say we didn't have the clearance to see them. And so, you know, that was our feedback. Um, the, uh-
+Oh yeah, we got quite a bit of that from different customers. Other customers, of course. I mean, there were times when we would be tasked with targets, and the way we would know that we had success was the group that tasked us would come in and confiscate our records and say we didn't have the clearance to see them. And so, you know, that was our feedback. Um, the, uh-
 
 [03:03:41] Art Bell:  
 I'll bet those guys worried about you. In other words, they could come in, they could confiscate your records. But if you really wanted to know, I mean, they of all people knew that you had a certain level of effectiveness, and you probably scared the hell out of them.

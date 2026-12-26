@@ -1604,7 +1604,13 @@ All right.
 Thanks, James.
 
 [02:02:47] Art Bell:  
-Appreciate it. Take care. And so there you go. He read your books. And I guess he's probably right. Would you agree with him about that? That's a small- Okay.
+Appreciate it. Take care. And so there you go. He read your books. And I guess he's probably right. Would you agree with him about that? That's a small-
+
+[02:02:54] Cody Lundin:  
+Absolutely.
+
+[02:02:55] Art Bell:  
+Okay.
 
 [02:02:56] Cody Lundin:  
 Yeah, it's the tribe, right? Tribes have been around for tens of thousands of years, and the mountain man. And I'm not being sexist; just the term "mountain man." They died fairly young, you know. And they had a rifle, and they had flour, and they had a mule, and with a horse, but they were doing everything by themselves, and that's exhausting. So I'm all for, even though I'm a loner, believe it or not. You know, it's I can't be because I'm a teacher. But the community is where it's at. You know, the tribe is where it's at, and I would love to do something. You know, I mean, know the federal government. It's not their job to take care of us. You know, that's the antithesis of self-reliance. But it'd be cool if we had a program similar to like McGruff the Crime Dog or Smokey the Bear for fires to have some sort of cool thing that would prompt people to be more interested, especially kids, in self-reliance instead of just you know waving a flag on 9/11 and eating a piece of pie.

@@ -335,7 +335,7 @@ And you know, after that broadcast about Roswell.
 Yes.
 
 [00:21:56] Caller 4 (Mary):  
-Before that, I was a skeptic. Now I know that there's something out there that you know they aren't killing us.
+Before that, I was a skeptic. Now I know that there's something out there that you know they aren't telling us.
 
 [00:22:02] Art Bell:  
 Well, I kind of feel the same way. I mean, it was so ridiculous that it was almost designed to make people believe.
