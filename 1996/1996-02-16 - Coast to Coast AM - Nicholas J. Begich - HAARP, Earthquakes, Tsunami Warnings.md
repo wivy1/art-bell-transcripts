@@ -1021,29 +1021,32 @@ In terms of sound, of sound waves or sonic effects, we're not talking about the 
 [02:39:53] Art Bell:  
 All right, first first-time caller line, your turn with Doctor Nick Begich. Where are you calling from, please?
 
-[02:39:58] Caller 13:  
-Is this this area in Pomona?
+[02:39:58] Caller 13 (Larry):  
+Is this, uh, this Larry in Pomona?
 
 [02:40:01] Art Bell:  
 Yes, sir.
 
-[02:40:01] Caller 13:  
-California,
+[02:40:01] Caller 13 (Larry):  
+California.
 
 [02:40:01] Art Bell:  
-KABC.
+KABC?
 
-[02:40:03] Caller 13:  
-Yeah, I just after hearing your last show you did with Nick, there was I heard it out of San Diego. There was a professor that got killed. That was Professor Tectonic.
+[02:40:03] Caller 13 (Larry):  
+Yeah, I- just after hearing your last show you did with Nick, there was I heard it out of San Diego. There was a professor that got killed. That was Professor Tectonics.
 
 [02:40:16] Art Bell:  
-That's right in San Diego, murdered. I'm aware of that. Yes.
+That's right in San Diego, murdered.
 
-[02:40:19] Caller 13:  
-Okay,
+[02:40:18] Caller 13 (Larry):  
+Yeah.
 
-[02:40:20] Nicholas J. Begich:  
-I just did. Was he?
+[02:40:18] Art Bell:  
+I'm aware of that. Yes.
+
+[02:40:19] Caller 13 (Larry):  
+Oh, okay. I just- did- was he-
 
 [02:40:22] Art Bell:  
 I'm not sure that it relates to anything. I'm sure you've heard about that, Doctor.

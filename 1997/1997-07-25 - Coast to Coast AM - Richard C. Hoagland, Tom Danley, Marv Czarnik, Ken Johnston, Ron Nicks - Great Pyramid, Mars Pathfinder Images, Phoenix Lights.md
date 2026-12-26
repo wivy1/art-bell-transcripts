@@ -1223,7 +1223,19 @@ It never fails, Richard. It just never fails. And I really want to thank John fo
 Yes.
 
 [01:48:04] Art Bell:  
-Welcome to the program. Morning, Ron. In the middle of breaking news, apparently. Yes, I heard that, Richard.
+Welcome to the program.
+
+[01:48:05] Ron Nicks:  
+Thank you, Art.
+
+[01:48:05] Richard C. Hoagland:  
+Morning, Ron.
+
+[01:48:06] Art Bell:  
+In the middle of breaking news, apparently.
+
+[01:48:08] Ron Nicks:  
+Yes, I heard that. Oh, Richard.
 
 [01:48:10] Richard C. Hoagland:  
 Well, you're a geologist. You have now about 24 hours to take a look at these things. Am I whistling Dixie, or-
