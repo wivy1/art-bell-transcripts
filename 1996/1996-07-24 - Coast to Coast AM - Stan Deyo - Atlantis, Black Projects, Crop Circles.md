@@ -392,10 +392,10 @@ So I had no idea that you had done remote viewing.
 Oh well, I have written about it. We just didn't call it remote viewing. We-I think we call it tapping into a global database or something. But I even recounted the story in the Cosmic Conspiracy book I wrote in the interviews with the director of the Aeronautical Research Labs in Melbourne, Australia.
 
 [00:35:59] Art Bell:  
-I'll
+I'll be darned.
 
 [00:35:59] Stan Deyo:  
-Be-they joining. They were telling me about it.
+They- they were telling me about it.
 
 [00:36:01] Art Bell:  
 All right, first time caller line. You're on the air with Stan Deyo in Perth, Australia. Good morning.
@@ -404,7 +404,7 @@ All right, first time caller line. You're on the air with Stan Deyo in Perth, Au
 Hi, Stan. Are you familiar with the Aborigines, Indians down there?
 
 [00:36:11] Stan Deyo:  
-The Aborigines? Oh, yes.
+The Aboriginals? Oh, yes.
 
 [00:36:12] Caller 5:  
 I'm reading a book here on the mutants. This lady spent a year with, or four months with them, and all kinds of interesting things happened. And there was even a thing going on where the Australian government was trying to poo-poo her findings about them. They're trying to bury them or whatever. Were you aware of the politics of that?
@@ -413,10 +413,10 @@ I'm reading a book here on the mutants. This lady spent a year with, or four mon
 What's the name of the book?
 
 [00:36:35] Caller 5:  
-I'll find it here by Marlow. Oh, I'm sorry, I don't have it right in front of me. But she spent a four months with it. Went back in the desert with them and learned their ways and the four
+I'll find it here by Marlow. Oh, I'm sorry, I don't have it right in front of me. But she spent a four months with it. Went back in the desert with them and learned their ways and the-
 
 [00:36:48] Stan Deyo:  
-Months.
+In four months?
 
 [00:36:49] Caller 5:  
 The most hilarious part of it was that they they actually use are capable using mental telepathy and even a form of remote viewing. But whenever they were taken to the city and they saw someone talking on a payphone, one of them said, "You modern people are not too modern if you have to put a piece of metal in a box to talk to someone you can't see."
@@ -1476,13 +1476,13 @@ Well, welcome to the program. You're on the air with Stan Deyo in Perth, Austral
 Oh my goodness. That is. Are we conferenced?
 
 [01:40:52] Art Bell:  
-Yes, I hope so. Stan, do you hear him? Okay.
+Yes, I hope so. Stan, do you hear him okay?
 
 [01:40:55] Stan Deyo:  
 I do. Hi there.
 
 [01:40:59] Caller 21:  
-I guess you've linked us up all the way around the world.
+Well, I guess you've linked us up all the way around the world.
 
 [01:41:02] Art Bell:  
 Yes, I guess we have. Do you? Do you have any? You're in a very interesting area there in the Caribbean from a seismic point of view. So, do you have any questions?

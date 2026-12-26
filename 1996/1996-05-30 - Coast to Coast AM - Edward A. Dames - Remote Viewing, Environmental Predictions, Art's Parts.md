@@ -516,19 +516,19 @@ Well, we have the company PSI TECH. In addition to our training and our high-lev
 Right.
 
 [01:05:17] Edward A. Dames:  
-We began to download data indicating that human babies would be dying, so many human babies. And so I won't get into all the technical aspects of this. But to make long story short, here it appears that we're dealing with a very immunosuppressed planet. In technological shorthand, babies will begin to die. I think because of because of this, many human babies. We, if you look at the surroundings now in terms of the biosphere, we will probably not have any frogs left on the planet, and
+We began to download data indicating that human babies would be dying, so many human babies. And so I won't get into all the technical aspects of this. But to make long story short, here it appears that we're dealing with a very immunosuppressed planet. In technological shorthand, babies will begin to die. I think because of because of this, many human babies. We, if you look at the surroundings now in terms of the biosphere, we will probably not have any frogs left on the planet in a couple of years.
 
 [01:06:00] Art Bell:  
-I've seen I've seen stories about disappearing frogs.
+I've seen stories about disappearing frogs.
 
 [01:06:04] Edward A. Dames:  
-Yeah,
+Yeah.
 
 [01:06:04] Art Bell:  
-What's happening?
+That's right.
 
 [01:06:05] Edward A. Dames:  
-Our work indicates again, not finished studies, but our own study indicates that short wave ultraviolet is killing frogs' eggs. Eggs are laid in shallow parts of the water, and they're the ionizing radiation from the UVB, the short ultraviolet rays, are killing, first mutating and now killing the eggs. So that is one aspect that we're looking at. So we have dying human babies. Essentially, what it appears to be is is allegorically like the planet is administering its own antibiotics, antibiotics to take off or to take out something that is ailing its surface.
+See, what's happening, our work indicates again, not finished studies, but our own study indicates that short wave ultraviolet is killing frogs' eggs. Eggs are laid in shallow parts of the water, and they're the ionizing radiation from the UVB, the short ultraviolet rays, are killing, first mutating and now killing the eggs. So that is one aspect that we're looking at. So we have dying human babies. Essentially, what it appears to be is is allegorically like the planet is administering its own antibiotics, antibiotics to take off or to take out something that is ailing its surface.
 
 [01:06:52] Art Bell:  
 Us.
@@ -537,16 +537,28 @@ Us.
 Yeah, and ultraviolet's a good way of accelerating that. So you see a lot of mutations, of course, in bacteria and viruses, particularly bacteria. That's the information that we have. Again, our report won't be finished for another year, but I thought I would tip you off, particularly about the problem with babies. It appears that there is a bovine AIDS that is developing. This will jump ship, and it's transmitted by dairymen who use the same needle to inject hormones in their dairy cows. Of course, they'll deny this until they can't any longer, but this bovine AIDS will become a toxicological insult. That's the terminology in toxicology to human babies whose immune systems are nascent, and they will die in relatively large numbers.
 
 [01:07:48] Art Bell:  
-So
+God.
 
 [01:07:48] Edward A. Dames:  
-Not something to look forward to, but sometimes you know the facts or that kind of a warning will serve to get a lot of mothers on putting their babies on mother's milk, human mother's milk, and perhaps milk substitutes. And we're looking at some other problems too: broken reactors. atomic reactors in the former East Bloc countries. The maintenance is not being pulled the way it used to be, so we're going to stress ourselves out radiation wise too from both ends. Ionizing radiation from above, that's because the ozone layer holes, and from below our own problems.
+So, not something to look forward to, but sometimes you know the facts or that kind of a warning will serve to get a lot of mothers on putting their babies on mother's milk, human mother's milk, and perhaps milk substitutes.
+
+[01:08:09] Art Bell:  
+Ooh!
+
+[01:08:10] Edward A. Dames:  
+And we're looking at some other problems too: broken reactors. atomic reactors in the former East Bloc countries. The maintenance is not being pulled the way it used to be, so we're going to stress ourselves out radiation wise too from both ends. Ionizing radiation from above, that's because the ozone layer holes, and from below our own problems.
 
 [01:08:32] Art Bell:  
 What about the climate? You know, arguably the hurricane season and now the tornado season have been horrible. I mean, absolutely horrible.
 
 [01:08:42] Edward A. Dames:  
-Yeah, we're looking at it. Before our study, we did not realize how delicately balanced the Earth's environment was. We assumed that it could reestablish homeostasis or equilibrium quite easily after drastic changes, but that was not true. I was amazed at how delicately balanced the planet was, the ecosphere, and the geophysics. Right, and looks like that the atmosphere is degrading very rapidly at timelines that we thought were out in the decades are now less than a decade, and that is resulting in the jet stream. Specifically, one of the things that we looked at was the jet stream over North America, and we're predicting that the jet stream will begin to, as I mentioned in the fax, twist and writhe and start to drop down and graze the surface of the Earth or come near it. Jet stream moves at about 300 miles an hour, but it will produce chaotic effects among those, probably microbursts and other things, eventuating it will pick up a lot of dust. There'll be a lot of dust in the air. Very dark skies. The vicissitudes of these weather changes will preclude growing crops the way we have grown them before. Either you grow them underground or in very solid buildings or in hermetically sealed units.
+Yeah, we're looking at it. Before our study, we did not realize how delicately balanced the Earth's environment was. We assumed that it could reestablish homeostasis or equilibrium quite easily after drastic changes, but that was not true. I was amazed at how delicately balanced the planet was, the ecosphere, and the geophysics.
+
+[01:09:06] Art Bell:  
+Right.
+
+[01:09:07] Edward A. Dames:  
+And looks like that the atmosphere is degrading very rapidly at timelines that we thought were out in the decades are now less than a decade, and that is resulting in the jet stream. Specifically, one of the things that we looked at was the jet stream over North America, and we're predicting that the jet stream will begin to, as I mentioned in the fax, twist and writhe and start to drop down and graze the surface of the Earth or come near it. Jet stream moves at about 300 miles an hour, but it will produce chaotic effects among those, probably microbursts and other things, eventuating it will pick up a lot of dust. There'll be a lot of dust in the air. Very dark skies. The vicissitudes of these weather changes will preclude growing crops the way we have grown them before. Either you grow them underground or in very solid buildings or in hermetically sealed units.
 
 [01:10:10] Art Bell:  
 How close to this are we?
