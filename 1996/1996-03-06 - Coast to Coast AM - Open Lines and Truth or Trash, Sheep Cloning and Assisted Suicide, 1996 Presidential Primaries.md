@@ -301,7 +301,7 @@ Okay. All right. I'm looking forward to the 15th with for the Richard Hoagland. 
 CNN.
 
 [00:36:43] Caller 5:  
-Yeah, the. The press club. Is that going to be a press club thing?
+Yeah, the press club. Is that going to be a press club thing?
 
 [00:36:48] Art Bell:  
 No, no, no, no, no. No. No. The fifteenth is when he's coming on my program. He said. Now I haven't heard from him in a couple of days, so I don't know.

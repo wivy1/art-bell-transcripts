@@ -209,7 +209,7 @@ We're- we're technological types of guys.
 Major, hold tight. We'll be right back. This is CBC. Back now to Major Ed Dames. A major. What do we know about this intelligence? I'm not going to say biological or machine. Do we know whether it is friendly or not so friendly?
 
 [00:17:12] Edward A. Dames:  
-Well, I can only judge by the behavior and. and use our own analytical terms. It, I'm my company is not in the business about of making assessments and those in terms of in those terms.
+Well, I can only judge by the behavior and use our own analytical terms. It, I'm my company is not in the business about of making assessments and those in terms of in those terms.
 
 [00:17:31] Art Bell:  
 No, I understand. In other words, you do specific jobs, and you were commissioned by the Russians to find out what happened.

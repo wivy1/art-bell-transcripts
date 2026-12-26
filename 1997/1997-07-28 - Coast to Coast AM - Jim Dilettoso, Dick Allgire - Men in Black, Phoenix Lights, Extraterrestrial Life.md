@@ -2667,7 +2667,7 @@ Arizona.
 Yeah.
 
 [02:45:37] Art Bell:  
-Kingman, Arizona, a tornado. Yes, sir. Well, I'm not. I'm not surprised because I'm. I'm sure you heard me talking about the vicious storms that we've had here over the Pahrump Valley.
+Kingman, Arizona, a tornado. Yes, sir. Well, I'm not. I'm not surprised because I'm sure you heard me talking about the vicious storms that we've had here over the Pahrump Valley.
 
 [02:45:47] Caller 34 (Rand):  
 Yeah,

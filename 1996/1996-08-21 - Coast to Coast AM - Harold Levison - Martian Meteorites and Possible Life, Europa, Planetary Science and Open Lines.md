@@ -2626,7 +2626,7 @@ Well, it is anyway. On to other things. You talk about drugs in America.
 Yes.
 
 [03:24:07] Caller 25 (Jason):  
-Among among the younger generation, and you believe that it has a lot to do with the. the current government,
+Among among the younger generation, and you believe that it has a lot to do with the current government,
 
 [03:24:20] Art Bell:  
 No, I don't think that.

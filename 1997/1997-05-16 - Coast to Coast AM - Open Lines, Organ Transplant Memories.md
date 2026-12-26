@@ -720,7 +720,7 @@ She did live till they got her to the hospital, but she never said anything, and
 Well, what in the hell did the autopsy show?
 
 [00:56:21] Caller 9 (Bob):  
-Just, just like this started burning, just the start of fire. Nobody had thrown a cigarette or anything on her like that, and there was absolutely it was cloth seats in the car, and there was not even a char mark on the seat of the car. And she had been an actress. In fact, she was a in the twenties. She had acted in road shows with the Paddle Bryan in the old days, and she. She was written up in a book. There was somebody wrote a book years ago about all the people that had died this way.
+Just, just like this started burning, just the start of fire. Nobody had thrown a cigarette or anything on her like that, and there was absolutely it was cloth seats in the car, and there was not even a char mark on the seat of the car. And she had been an actress. In fact, she was a in the twenties. She had acted in road shows with the Paddle Bryan in the old days, and she was written up in a book. There was somebody wrote a book years ago about all the people that had died this way.
 
 [00:56:56] Art Bell:  
 Oh, I've look. I've interviewed people.

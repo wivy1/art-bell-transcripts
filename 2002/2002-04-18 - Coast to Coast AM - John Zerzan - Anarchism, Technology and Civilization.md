@@ -1013,7 +1013,7 @@ Yeah, yeah, I thought so. Yeah. Uh huh. Well, I think another thing is that when
 Uh huh.
 
 [01:47:51] John Zerzan:  
-In the global marketplace, that's. That's true. You know, again, you can attract people even though that's not what it's all about, because people can, you know, email people for free and all that. It's nice, but that's, I mean, that's kind of just the trimming on top.
+In the global marketplace, that's true. You know, again, you can attract people even though that's not what it's all about, because people can, you know, email people for free and all that. It's nice, but that's, I mean, that's kind of just the trimming on top.
 
 [01:48:08] Art Bell:  
 The British Prime Minister did say one time that what's happening with electronics and computers and satellites is one day going to all collapse. That billions of dollars while you sleep, billions of dollars transfers through computers and satellites all across the face of the globe. It never rests; it's going on all the time. And one of these days, some there's going to be some snafu, big snafu.

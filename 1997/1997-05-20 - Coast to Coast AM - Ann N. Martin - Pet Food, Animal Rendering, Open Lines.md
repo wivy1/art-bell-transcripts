@@ -2791,7 +2791,7 @@ All right. My name's Lynn. I'm calling from Nebraska, and I've been listening to
 Fire away.
 
 [02:50:24] Caller 31 (Lynn):  
-All right. The cannibalism. I absolutely don't condone cannibalism, and I'm. I'm a great animal lover. However, out here in Nebraska, we're not so naive. We knew years ago that if you left your euthanized pet with a veterinarian, where it was going to end up.
+All right. The cannibalism. I absolutely don't condone cannibalism, and I'm a great animal lover. However, out here in Nebraska, we're not so naive. We knew years ago that if you left your euthanized pet with a veterinarian, where it was going to end up.
 
 [02:50:41] Art Bell:  
 Well, I sure didn't.

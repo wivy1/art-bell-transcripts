@@ -605,7 +605,7 @@ Well, have you heard of scrying?
 I have heard of it. Yes.
 
 [00:48:24] Caller 8 (Kelly):  
-Well, that's what. I went through a period of time where I was obsessive about finding out about past lives. And. And some people told me how to scry using a mirror.
+Well, that's what. I went through a period of time where I was obsessive about finding out about past lives. And some people told me how to scry using a mirror.
 
 [00:48:34] Art Bell:  
 And how do you do it?

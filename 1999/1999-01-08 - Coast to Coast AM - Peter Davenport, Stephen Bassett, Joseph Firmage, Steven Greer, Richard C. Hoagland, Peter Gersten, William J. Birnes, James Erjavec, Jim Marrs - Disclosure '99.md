@@ -548,7 +548,7 @@ Right.
 Or, as Stanton Friedman would say, they could be a mixture.
 
 [01:08:53] Joseph Firmage:  
-Exactly. They could be modified versions to disinform Cold War allies or Cold War enemies of the actual details of what in fact occurred. The point is that again, the existence of such sophisticated materials, particularly the SOM manual and. And several of the other more meaty documents on that website. These documents didn't come out of a vacuum; they came out of a pool of knowledge.
+Exactly. They could be modified versions to disinform Cold War allies or Cold War enemies of the actual details of what in fact occurred. The point is that again, the existence of such sophisticated materials, particularly the SOM manual and several of the other more meaty documents on that website. These documents didn't come out of a vacuum; they came out of a pool of knowledge.
 
 [01:09:29] Art Bell:  
 You bet.
