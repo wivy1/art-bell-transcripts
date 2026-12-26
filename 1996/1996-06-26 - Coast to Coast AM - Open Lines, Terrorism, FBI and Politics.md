@@ -328,7 +328,7 @@ Of America.
 Yeah. What future?
 
 [00:32:07] Caller 4 (Bob):  
-Well, it talks about how bad water pollution gets, so that people have to have purifiers, for example, and how bad the air gets. I don't want to give away the.
+Well, it talks about how bad water pollution gets, so that people have to have purifiers, for example, and how bad the air gets. I don't want to give away the-
 
 [00:32:18] Art Bell:  
 All right, it's already there, sir. Anyway, that's not a tomorrow book. That is a today book. Have you checked into your tap water? Bottled water? Have you gone to the edge of the city you live in lately and looked at the air? So that is not tomorrow. That is today. East of the Rockies, you're on the air.

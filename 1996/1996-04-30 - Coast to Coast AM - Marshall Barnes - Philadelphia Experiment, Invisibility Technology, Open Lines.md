@@ -2728,7 +2728,7 @@ Ah.
 He runs up behind the drawer and gets in a drawer where he's made a little nest for himself, and that's where he hides. He feels safe. So we're working on it.
 
 [02:34:25] Caller 36 (Andy):  
-May I go back to the first thing I was talking about? And this is actually one of the things I wanted to include, and I forgot. There was a program on television was black and white, half hour, and it's been years ago now, and I can't think the name of it. But going to people's perceptions of things. There's this very. I'll just. This is the storyline of the of the.
+May I go back to the first thing I was talking about? And this is actually one of the things I wanted to include, and I forgot. There was a program on television was black and white, half hour, and it's been years ago now, and I can't think the name of it. But going to people's perceptions of things. There's this very. I'll just. This is the storyline of the of the-
 
 [02:34:46] Art Bell:  
 Okay, we've got to hurry here.

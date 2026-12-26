@@ -812,7 +812,7 @@ Well, they exist side by side. In the prophecies, they call that balance. Prince
 But the darker it becomes, the more I personally believe that the prophecy that you have told of is now set in stone.
 
 [01:13:40] Lori Toye:  
-It would have to be because you've got to understand, much like the swinging, you know, of a pendulum, as much as it swings down, you know, over to this darker side, it must swing now over to this lighter side, and that is what we have to, you know, hold a focus for. We have to keep our.
+It would have to be because you've got to understand, much like the swinging, you know, of a pendulum, as much as it swings down, you know, over to this darker side, it must swing now over to this lighter side, and that is what we have to, you know, hold a focus for. We have to keep our-
 
 [01:13:57] Art Bell:  
 Yes, but I think not until after the change you describe.

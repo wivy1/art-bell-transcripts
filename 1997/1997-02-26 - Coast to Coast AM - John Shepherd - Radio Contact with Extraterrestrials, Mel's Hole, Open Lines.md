@@ -3139,7 +3139,7 @@ And I think I know what the whole thing is. What the whole universe is made of? 
 Oh, I don't know. I, you know, it has been said that if there wasn't religion and God, that we would have to invent it.
 
 [03:26:22] Caller 40 (Pat):  
-Oh, sure, because we're a murderous monkey. That's part of us. You know, the.
+Oh, sure, because we're a murderous monkey. That's part of us. You know, the-
 
 [03:26:29] Art Bell:  
 I don't take that much of a negative view of it, and I think there probably is a God. I do believe in God. I really do.

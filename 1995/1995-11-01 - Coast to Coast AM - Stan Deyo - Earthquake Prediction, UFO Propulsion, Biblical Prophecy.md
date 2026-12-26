@@ -3102,7 +3102,7 @@ Yes, sir. Lane, conservative, Idaho. Pardon me if I pick out a fatal flaw to thi
 Sure, go ahead.
 
 [03:10:29] Caller 31 (Lane):  
-Why is the world, and particularly our own U.S. government so bent upon its self-preservation as to not allow this information to be disseminated throughout the public to thwart an oncoming takeover of this planet? It doesn't make any sense to me why they would keep this under wraps and have all these people down as these aliens come down as far as abduction experiences concerned and have them shove all their little mister microphones up our.
+Why is the world, and particularly our own U.S. government so bent upon its self-preservation as to not allow this information to be disseminated throughout the public to thwart an oncoming takeover of this planet? It doesn't make any sense to me why they would keep this under wraps and have all these people down as these aliens come down as far as abduction experiences concerned and have them shove all their little mister microphones up our-
 
 [03:11:03] Art Bell:  
 Okay, we've got the idea. In other words, why keep it secret?

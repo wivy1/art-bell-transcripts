@@ -1196,7 +1196,7 @@ I mean, I don't know if we just got a next to my connection all the time, but I 
 Well, everybody calls, and as you can hear, a lot of them, I've sort of given up on it. I mean, they hear me on the phone; they don't believe it's me. So I just, I'm. It's getting to the point where I say, "Okay, it's not. What can I do for you?"
 
 [01:21:16] Caller 20 (Sky):  
-I pick up on that. I'm just wondering, you know, the people just not paying attention too much to, you know, the.
+I pick up on that. I'm just wondering, you know, the people just not paying attention too much to, you know, the-
 
 [01:21:20] Art Bell:  
 Well, there is a difference, and it may depend on the kind of radio you're listening to. In other words, the frequency response or my real voice is the one you hear on the radio.

@@ -1533,7 +1533,7 @@ And did that? Did that end it? No, because for up till this, up until the 1970s,
 Is this something that your family will not talk about?
 
 [01:51:33] Caller 16:  
-It's not something that they're proud of. There there is, but it is something that everyone knows about. And there is a certain member in the family who is a keeper of the key to the crypt, who does have a key to the.
+It's not something that they're proud of. There there is, but it is something that everyone knows about. And there is a certain member in the family who is a keeper of the key to the crypt, who does have a key to the-
 
 [01:51:51] Art Bell:  
 Would you go in there?

@@ -1434,7 +1434,7 @@ All right. I've been wanting to commend you for some time for your show last Thu
 Oh yes,
 
 [01:14:23] Caller 20 (American Observer):  
-It was an excellent show. As a matter of fact, the.
+It was an excellent show. As a matter of fact, the-
 
 [01:14:26] Art Bell:  
 What do you think of the idea of the libertarians voting by email?

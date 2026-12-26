@@ -1971,7 +1971,7 @@ My conclusion is that it was struck by a meteor.
 Really?
 
 [02:10:50] Caller 41 (Lauren):  
-The FBI find kinetic evidence of an explosion, but not really any chemical evidence of an explosive. The a meteor about the size of a baseball, by the time it gets to 13,000 feet where the airplane is, is reduced to the size of a golf ball and surrounded by a.
+The FBI find kinetic evidence of an explosion, but not really any chemical evidence of an explosive. The a meteor about the size of a baseball, by the time it gets to 13,000 feet where the airplane is, is reduced to the size of a golf ball and surrounded by a-
 
 [02:11:11] Art Bell:  
 Oh no! A meteor. Look, a meteor would definitely do it. I wouldn't begin to argue with you on that. But the odds of a meteor hitting a seven hundred and forty-seven in flight probably are pretty high.

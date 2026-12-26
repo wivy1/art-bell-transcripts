@@ -2493,7 +2493,7 @@ No, no, not at all. So, like, the perfect thing for that would be like the charc
 I've got you.
 
 [02:07:33] Caller 35 (Rittmeister Gerhart):  
-So I, you know, this is a.
+So I, you know, this is a-
 
 [02:07:35] Art Bell:  
 Well, I'm very glad you answered that for us.

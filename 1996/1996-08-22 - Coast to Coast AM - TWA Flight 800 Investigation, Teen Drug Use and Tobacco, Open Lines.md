@@ -1861,7 +1861,7 @@ Well, maybe all of they know hasn't come out yet.
 Maybe, but that that that isn't my point, sir. You you said. so that because it would damage Clinton. So let's say we know that it was a bomb or a missile, which we seem to now. How would that damage Clinton?
 
 [02:24:11] Caller 27:  
-A lack of perseverance against bombers, the failure of the FAA to take safety precautions against the bombers, which is true. The the the.
+A lack of perseverance against bombers, the failure of the FAA to take safety precautions against the bombers, which is true. The the the-
 
 [02:24:29] Art Bell:  
 What is it you would have the FAA do about a missile?

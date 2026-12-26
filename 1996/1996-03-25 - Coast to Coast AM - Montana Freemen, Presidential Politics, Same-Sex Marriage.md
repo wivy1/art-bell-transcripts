@@ -2024,7 +2024,7 @@ Right. Well,
 In other words, you don't have to be for it or agree with it, but they should be free to do it and undergo the same civil ceremony that Mitch might.
 
 [02:05:25] Caller 23 (Mitch):  
-You know, in legal debate, they do have grounds to stand on as far as the minority versus the majority argument. But as it stands at as of this moment, the majority is still ruling on issues of this type, and we say as a society we are not willing to confer. The it isn't see it isn't just the.
+You know, in legal debate, they do have grounds to stand on as far as the minority versus the majority argument. But as it stands at as of this moment, the majority is still ruling on issues of this type, and we say as a society we are not willing to confer. The it isn't see it isn't just the-
 
 [02:05:46] Art Bell:  
 But that makes you sound like Mitch, the magical hypocrite.

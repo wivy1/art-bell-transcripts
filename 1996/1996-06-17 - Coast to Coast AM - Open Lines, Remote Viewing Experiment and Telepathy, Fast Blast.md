@@ -2693,7 +2693,7 @@ Oh man, Art, don't ask me this. I mean, you know, he's such an illegitimate pres
 All right, thank you very much. The way I picture it happening is, as I said, on the first day when the press goes to Bill Clinton, he will say, "I have 100% confidence in my wife, 100%. She will be vindicated. Then there will be more leaks, and there will be then the indictment will get close, and he still will say, "I have 100% confidence, but we are looking into the matter." And that's how you'll know when there's some little qualifier like that, some little qualifier, you'll know. And then there'll be this big White House conference where there'll be a divorce announced, or that Bill has filed from divorce and is disappointed in his wife. But see, he couldn't really do that, could he? Because if there's anybody, anybody who knows where every one of the skeletons are buried, in fact, has documentation of those buried skeletons, it would be Hillary. So there would have to be a pardon. Ooh, that'd be a rough one, wouldn't it? First time caller line, you're on the air.
 
 [02:03:04] Caller 40:  
-Hey. Hi. Yeah, I was wanting to guess at the. At the.
+Hey. Hi. Yeah, I was wanting to guess at the. At the-
 
 [02:03:10] Art Bell:  
 Well, guesses are bad. I mean, is this something you saw?

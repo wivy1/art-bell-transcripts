@@ -3409,7 +3409,7 @@ And how about the police chief and the sheriff? They'll know about it.
 Not necessarily, sir. Not necessarily. Look, trust me. I'm here in Nevada, and I've seen military cordon off areas out here where I am, and nobody talks about it. Nobody bothers them. Nobody goes out there, and the press is turned away. Trust me.
 
 [03:13:43] Caller 34 (John):  
-Right, but just to verify that there is military out there, you know, whatever the.
+Right, but just to verify that there is military out there, you know, whatever the-
 
 [03:13:48] Art Bell:  
 Well, he's willing to do that. He'll point them out there. That's all you need do.

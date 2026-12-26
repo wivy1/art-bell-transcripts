@@ -2317,7 +2317,7 @@ Yes.
 Good. What can I do for you?
 
 [03:09:56] Caller 22:  
-I was going to ask Art Bell something about the about a.
+I was going to ask Art Bell something about the about a-
 
 [03:10:02] Art Bell:  
 What makes you think this is not Art Bell?

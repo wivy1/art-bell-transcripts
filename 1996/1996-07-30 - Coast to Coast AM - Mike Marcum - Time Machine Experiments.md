@@ -539,7 +539,7 @@ Yeah.
 So what would you do with what would you have done with the big model?
 
 [00:19:54] Mike Marcum:  
-If I get if I got the same results, basically I was seeing. Basically, I was going to see what which which it did do if it was like sending it into the future farther, or if it would like make the.
+If I get if I got the same results, basically I was seeing. Basically, I was going to see what which which it did do if it was like sending it into the future farther, or if it would like make the-
 
 [00:20:07] Art Bell:  
 I mean, what would you have thrown through a screw first?
@@ -1477,7 +1477,7 @@ On. Okay. Seattle. Yes, sir.
 What was the name of the guy in Springfield, Oregon, who's doing it too?
 
 [00:53:30] Mike Marcum:  
-He's not really doing it too. Basically, he's just like he's more or less a coordinator between me, a couple other guys, and the.
+He's not really doing it too. Basically, he's just like he's more or less a coordinator between me, a couple other guys, and the-
 
 [00:53:38] Caller 1 (Tony):  
 Well, can you spell his last name?
@@ -2941,7 +2941,7 @@ One more thing. One more thing.
 Yeah.
 
 [01:47:44] Caller 18:  
-This Jacob's ladder concept, I kind of you know biblically you look back in the Bible about the Tower of Babel, and it said that they were trying to build a tower to heaven, and that we know God had confounded the languages because they could have done it, and I almost think that this kind of like a Stargate kind of concept. This, you know, scholars have said that that was some kind of a Stargate where they were actually trying to get into a heavenly realm by building this tower. Whether it was the pyramids or it was some kind of a.
+This Jacob's ladder concept, I kind of you know biblically you look back in the Bible about the Tower of Babel, and it said that they were trying to build a tower to heaven, and that we know God had confounded the languages because they could have done it, and I almost think that this kind of like a Stargate kind of concept. This, you know, scholars have said that that was some kind of a Stargate where they were actually trying to get into a heavenly realm by building this tower. Whether it was the pyramids or it was some kind of a-
 
 [01:48:16] Art Bell:  
 Well, it may take them to heaven. All right, caller. Thank you very much. Wildcard line, you're on the air with Madman Marcum.

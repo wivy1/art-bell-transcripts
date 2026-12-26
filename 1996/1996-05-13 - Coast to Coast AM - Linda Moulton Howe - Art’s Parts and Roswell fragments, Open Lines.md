@@ -2410,7 +2410,7 @@ Well, the reason I ask is that since you are such a well-articulated orator, mos
 Mm-hmm.
 
 [02:34:21] Caller 50:  
-But people like James Earl Jones, for instance, is an excellent example. He was a terrible stutterer as a child, and now is one of the best known voices in entertainment, if you will, today, and I thought that might have been the case for you, since you're a.
+But people like James Earl Jones, for instance, is an excellent example. He was a terrible stutterer as a child, and now is one of the best known voices in entertainment, if you will, today, and I thought that might have been the case for you, since you're a-
 
 [02:34:34] Art Bell:  
 Well, thank you. I appreciate the compliment. No, I never had that problem, but you are certainly correct about people becoming very articulate. But what I've heard is that those who have stuttered have to pay constant attention to not stuttering. They can conquer it totally, but it is always with them in the sense that they have to be very careful, or they have to take what they have learned and they can learn not to stutter and concentrate very heavily on it. Now, so he's absolutely correct. It is not an ad that is run on the network, but probably one of our affiliates. I know they've done some wonderful work in that area. East of the Rockies, you're on the air. Hi.

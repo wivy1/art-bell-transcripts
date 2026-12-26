@@ -3169,7 +3169,7 @@ She's a poor eyesight, just like the witch in Hansel and Gretel,
 And cooked by the witch for Sasquatch's dinner.
 
 [02:35:23] Caller 32:  
-Yes, right. They she would eat the children. Children do not go wandering into the woods at night. This is when the old forests were there, and you will be eaten. Well, that's just like what happened in Hansel and Gretel. The witch had poor eyesight, and that's how she could be tricked in the.
+Yes, right. They she would eat the children. Children do not go wandering into the woods at night. This is when the old forests were there, and you will be eaten. Well, that's just like what happened in Hansel and Gretel. The witch had poor eyesight, and that's how she could be tricked in the-
 
 [02:35:39] Art Bell:  
 But what makes you think this is not simply an old, sort of here's how we keep the kids in line story? You know.

@@ -1406,7 +1406,7 @@ Hi, Art. Mike in KEX country. I about fell out of my chair when he was talking a
 Are you referring to the call we just had from Travis Taylor?
 
 [02:53:05] Caller 11 (Mike):  
-No, no. He's been talking about the anti-gravity experiment in a.
+No, no. He's been talking about the anti-gravity experiment in a-
 
 [02:53:09] Art Bell:  
 Right. It was a very small amount of current. Isn't that correct, Richard?

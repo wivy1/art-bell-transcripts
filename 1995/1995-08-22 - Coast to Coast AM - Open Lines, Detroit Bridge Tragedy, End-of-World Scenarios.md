@@ -2712,7 +2712,7 @@ Hey, remember when they were talking about this? Goes little bit in time, but ab
 Well, it was the Mexican Mafia, sir.
 
 [02:50:08] Caller 38:  
-Yeah. Well, the thing is, I think that's a bunch of hooey because they had recently, within the last two weeks, a shooting up in Boyle Heights where a 14-year-old kid was killed. A news crew went around and started interviewing the people in the neighborhood, and they said, if anything, the shootings on the street are worse than they've ever been. So I think there's a little bit of fallacy there as far as you know the what effect this has been having as far as you know the.
+Yeah. Well, the thing is, I think that's a bunch of hooey because they had recently, within the last two weeks, a shooting up in Boyle Heights where a 14-year-old kid was killed. A news crew went around and started interviewing the people in the neighborhood, and they said, if anything, the shootings on the street are worse than they've ever been. So I think there's a little bit of fallacy there as far as you know the what effect this has been having as far as you know the-
 
 [02:50:37] Art Bell:  
 Well, maybe it had an effect and a very short one.

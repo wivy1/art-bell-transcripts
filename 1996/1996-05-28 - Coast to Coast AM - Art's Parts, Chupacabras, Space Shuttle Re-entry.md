@@ -2443,7 +2443,7 @@ Say wait,
 Wait a minute. Who who attacked Bill Clinton? You mean you mean the Kenneth Starr? You mean the jury?
 
 [02:08:33] Caller 39 (Charlie Liberal):  
-Well, yeah, actually, Kenneth Kenneth Starr is a dogged extremist Republican, and I think it's the.
+Well, yeah, actually, Kenneth Kenneth Starr is a dogged extremist Republican, and I think it's the-
 
 [02:08:38] Art Bell:  
 No, no, no, no, no. Wait, wait. What about what about a jury of their peers in Arkansas? Everybody concerned on both sides.

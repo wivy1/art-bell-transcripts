@@ -1986,7 +1986,7 @@ No, no, I realize that. But what I was going to say, to continue, I was going to
 Well, they would, but we're not facing that kind of very close to hot war situation with Russia anymore. It'd be a good time to put up a shield. And you know, if what you're saying is well, Iran wouldn't wait; they'd launch quickly as soon as they heard we were going to do it. That's not a strong enough argument, in my opinion. To look, we need a shield, and I would like a shield. And if we can build a shield, we ought to do it. Okay,
 
 [02:26:05] Caller 23:  
-And then there's also the argument that we're not really, obviously, any better than any other nation, and for us to have the protection of a.
+And then there's also the argument that we're not really, obviously, any better than any other nation, and for us to have the protection of a-
 
 [02:26:13] Art Bell:  
 What do you mean by better than?
@@ -2157,7 +2157,7 @@ Hi, Art. I was calling one regarding that lady's phone call about the president 
 Well, are the government getting a warning saying, "Look, this is about to happen. It could happen to Air Force One." That's very realistic.
 
 [02:36:30] Caller 26:  
-Well, I would think with terrorists, they usually try to target somebody and didn't somebody prominent, maybe that might have been on the plane, and it doesn't seem to be anybody that was. Just like with Oklahoma, you know, it was in front of the.
+Well, I would think with terrorists, they usually try to target somebody and didn't somebody prominent, maybe that might have been on the plane, and it doesn't seem to be anybody that was. Just like with Oklahoma, you know, it was in front of the-
 
 [02:36:43] Art Bell:  
 Well, nothing that we know about so far.

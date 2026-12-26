@@ -1267,7 +1267,7 @@ Is it the well the Nazca Plain in Peru? That seems rather obvious.
 The what?
 
 [01:21:00] Caller 24:  
-The Nazca Plain in Peru, with all the lines and the.
+The Nazca Plain in Peru, with all the lines and the-
 
 [01:21:04] Art Bell:  
 Oh yes, yes, yes, yes.

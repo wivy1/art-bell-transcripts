@@ -3640,7 +3640,7 @@ It look well?
 The feet on it look like a like like almost like like clawed bird feet.
 
 [02:50:23] Art Bell:  
-Yeah, I think that what you're seeing. I think I know the photo you're referring to, and I believe that's the animal it killed, not not a photo of a.
+Yeah, I think that what you're seeing. I think I know the photo you're referring to, and I believe that's the animal it killed, not not a photo of a-
 
 [02:50:31] Caller 45 (Kurt):  
 No, it's the head of a chupacabra on the front of the article, and it says chupacabra found dead somewhere in Sonora, Mexico.

@@ -1579,7 +1579,7 @@ When I was in about eighth grade, eighth grade freshman year, I don't know.
 Okay.
 
 [01:09:19] Caller 42 (Reverend):  
-I was doing some work for a local community theater called the Chimera Theater, and they had their theater in the annex of the St. Paul Downtown Science Museum. Well, I went downtown, took the bus to, you know, the job. I was a, how do you call it, backstage hand, like a.
+I was doing some work for a local community theater called the Chimera Theater, and they had their theater in the annex of the St. Paul Downtown Science Museum. Well, I went downtown, took the bus to, you know, the job. I was a, how do you call it, backstage hand, like a-
 
 [01:09:37] Art Bell:  
 Yeah. Like a like a like a gaffer.
@@ -3520,7 +3520,7 @@ And it said, “My name's Jason McFarley. I was one of the people that was invol
 You must mean under a rock.
 
 [02:27:20] Caller 93 (Seth):  
-Well, no, like a big rock, not like a.
+Well, no, like a big rock, not like a-
 
 [02:27:23] Art Bell:  
 Oh, I say, oh, okay.

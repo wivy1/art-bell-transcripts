@@ -245,7 +245,7 @@ Sort of an extra-terrestrial "Deep Throat."
 Extra-terrestrial "Deep Throat" is right!
 
 [00:15:28] Art Bell:  
-So he called you? Made contact with you? You had a clandestine meeting somewhere on a.
+So he called you? Made contact with you? You had a clandestine meeting somewhere on a-
 
 [00:15:37] Frank E. Stranges:  
 No. This is not the way it was. I was speaking at a large Church in Washington, D.C., and I was, I had some pictures on a board behind me on the platform, speaking on the subject of UFO's in the Bible. And in with those pictures were three particular pictures taken by airforce man Augie Roberts. You've probably heard his name.

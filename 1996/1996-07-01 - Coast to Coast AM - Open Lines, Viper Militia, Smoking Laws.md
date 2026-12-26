@@ -1752,7 +1752,7 @@ Love the phone.
 Of course.
 
 [01:58:39] Caller 28 (Larry):  
-So does General, my cat. The male he keeps wanting to jump at the- he keeps stabbing at the little aerial at the.
+So does General, my cat. The male he keeps wanting to jump at the- he keeps stabbing at the little aerial at the-
 
 [01:58:46] Art Bell:  
 Well, that's because it wiggles in a very cat-like fashion.

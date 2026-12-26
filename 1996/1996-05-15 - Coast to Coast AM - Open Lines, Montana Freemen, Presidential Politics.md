@@ -3451,7 +3451,7 @@ How about if we can make some shoes out of?
 Now you're talking chupacabra shoes. Now there you'd have something.
 
 [03:11:16] Caller 54 (Charles):  
-Yeah. Really, I think this thing, if it is, if it does exist as they say, it got to be have some type of intelligence to move from place to place like it's moving and avoid the, avoid the.
+Yeah. Really, I think this thing, if it is, if it does exist as they say, it got to be have some type of intelligence to move from place to place like it's moving and avoid the, avoid the-
 
 [03:11:31] Art Bell:  
 Well, if it look, if it can move with the ease they say it can move and the speed, 50, 60 miles an hour or faster, and it can fly, then it's understandable that it has not yet been caught by anybody.

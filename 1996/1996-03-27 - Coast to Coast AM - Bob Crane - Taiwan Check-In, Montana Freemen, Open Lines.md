@@ -2666,7 +2666,7 @@ Art. This is Tom in KCMO.
 Hi, Tom.
 
 [02:51:14] Caller 24 (Tom):  
-Ah, my coworker Kevin and I. You, you made me, you made me zip out my copy of the Constitution. Ah, these guys that are on there talking about the Bill of Rights and all that, they need to read the whole Constitution. They could start with the.
+Ah, my coworker Kevin and I. You, you made me, you made me zip out my copy of the Constitution. Ah, these guys that are on there talking about the Bill of Rights and all that, they need to read the whole Constitution. They could start with the-
 
 [02:51:33] Art Bell:  
 No, the Constitution, my friend, is a little like the Bible. You know, you read it, but somehow the meaning is just different. Seems like to everybody.
@@ -2921,7 +2921,7 @@ Please. Is there really something to judge it against?
 Well,
 
 [03:00:46] Caller 27:  
-by the way, this off subject because I know you've been talking about the.
+by the way, this off subject because I know you've been talking about the-
 
 [03:00:49] Art Bell:  
 No, we don't have a subject. We have a talk show, an open line talk show.

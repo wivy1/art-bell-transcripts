@@ -616,7 +616,7 @@ Yeah, I was.
 Were there more? Was there more clapping or more booing?
 
 [00:55:29] Caller 8 (Jeff):  
-A lot of booing. There was a lot of booing when he drove up in his suburban with his bodyguard. Well, it was interesting after the verdicts were announced, and everyone kind of dispersed on the front yard of the courthouse, and the media just jumped on everybody, and it was kind of like the atmosphere was almost like we were all dismissed from graduation, and we were citizens again, you know, and you know we had new hope, and so they were eager to find out our.
+A lot of booing. There was a lot of booing when he drove up in his suburban with his bodyguard. Well, it was interesting after the verdicts were announced, and everyone kind of dispersed on the front yard of the courthouse, and the media just jumped on everybody, and it was kind of like the atmosphere was almost like we were all dismissed from graduation, and we were citizens again, you know, and you know we had new hope, and so they were eager to find out our-
 
 [00:56:05] Art Bell:  
 Well, let me ask you this: Does it really represent justice if two lives were taken? The unanimous verdict of this civil jury. Then, does the money really represent justice, or does it just mitigate a little bit?

@@ -323,7 +323,7 @@ It's an animal?
 It is some type of animal. Yes.
 
 [00:35:12] Jerry Pournelle:  
-Like a bat or a.
+Like a bat or a-
 
 [00:35:13] Art Bell:  
 Well, it's described to be about 4 feet tall, with red eyes, a lizard-like appearance.
@@ -764,7 +764,7 @@ Now we would still have. You understand that we would both be hiring the same pe
 Why would we want to have a lunar colony?
 
 [01:00:13] Jerry Pournelle:  
-Well, just I'm just trying to get across the.
+Well, just I'm just trying to get across the-
 
 [01:00:17] Art Bell:  
 No, I understand. What would be a good idea?

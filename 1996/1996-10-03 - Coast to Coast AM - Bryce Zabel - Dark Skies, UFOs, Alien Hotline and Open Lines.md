@@ -2411,7 +2411,7 @@ Hi, Art. Yes. Hi, this is David. I'm in Riverside, California.
 Yes, sir.
 
 [02:19:06] Caller 25 (David):  
-I didn't witness the the the you know the.
+I didn't witness the the the you know the-
 
 [02:19:11] Art Bell:  
 I know that makes two of us. It really annoys me to have missed something like that.

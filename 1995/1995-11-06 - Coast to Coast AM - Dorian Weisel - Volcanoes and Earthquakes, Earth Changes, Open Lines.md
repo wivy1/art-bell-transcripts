@@ -634,7 +634,7 @@ On that, I agree with you. On that, I think he would do anything he would, he ca
 The communists had deeper principles than Bill Clinton.
 
 [00:38:40] Caller 6:  
-I agree with you on that. I was a.
+I agree with you on that. I was a-
 
 [00:38:43] Art Bell:  
 Well, you're agreeing with me too much, sir. So I've got to go. Thank you very much for the call. You know, I don't know. I knew what the communists were about. Their agenda was very clear, very, very clear, and they weren't ashamed to say what it was. So I knew what the communists were. I know what we are, but I don't know what Bill Clinton is. I don't even think Bill Clinton knows what Bill Clinton is. So he's changing on everything now. All of a sudden, well, maybe seven years we can do it. He's looking at the Republican welfare proposals now in a better light. The White House has been sending up flags saying he may be changing his mind and prepared to sign whatever it is that comes to him in terms of welfare reform. I really believe that if Bill Clinton needed to do it, he would declare himself a Republican, maybe that's what Bob Dole has to fear. East of the Rockies, you're on the air. Hi, hello there. Goodbye. West of the Rockies, you're on the air. Good morning.
