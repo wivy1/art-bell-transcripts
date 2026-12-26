@@ -170,7 +170,7 @@ Ditto here. I'm out in the middle of the desert, and you can have lions and tige
 Yeah.
 
 [00:13:10] Art Bell:  
-Not that I would have one, thank you, but you can have them. There are a few places left like that in the U S. This is one of them, and I guess you're in one of them.
+Not that I would have one, thank you, but you can have them. There are a few places left like that in the U.S. This is one of them, and I guess you're in one of them.
 
 [00:13:19] Teresa Martino:  
 Yeah.

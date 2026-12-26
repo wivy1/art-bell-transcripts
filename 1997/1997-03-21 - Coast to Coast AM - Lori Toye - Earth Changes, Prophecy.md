@@ -1790,13 +1790,13 @@ Yes, they they can they could call us or they can write us too.
 Do you want to give an address?
 
 [02:05:53] Lori Toye:  
-Yeah. P O Box two five one one Payson, P A Y S O N, Arizona, eight five five four one.
+Yeah. P.O. Box two five one one Payson, P A Y S O N, Arizona, eight five five four one.
 
 [02:06:02] Art Bell:  
 Give it again.
 
 [02:06:03] Lori Toye:  
-P O Box two five one one Payson, Arizona, eight five five four one.
+P.O. Box two five one one Payson, Arizona, eight five five four one.
 
 [02:06:11] Art Bell:  
 All right. This will give you some idea of the reach. A fax from David in New Zealand. “Art, I can't get through on the international line right now. Please ask Lori about New Zealand.”

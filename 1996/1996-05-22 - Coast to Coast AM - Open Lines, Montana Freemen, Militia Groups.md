@@ -1813,7 +1813,7 @@ Well, well, the point I'm trying to make is I can understand why some of the peo
 That is a valid point.
 
 [02:06:25] Caller 26 (John):  
-Okay. The second point I wanted to make is about the Republic of Texas people. Their point is is that they the federal the U S government never had a law allowing to be brought into the United States, and the Republic of Texas was never dissolved prior to the prior to being brought into the United States. So technically,
+Okay. The second point I wanted to make is about the Republic of Texas people. Their point is is that they the federal the U.S. government never had a law allowing to be brought into the United States, and the Republic of Texas was never dissolved prior to the prior to being brought into the United States. So technically,
 
 [02:06:50] Art Bell:  
 Technically, Texas has a provision in the Constitution that allows uniquely for secession under certain circumstances.

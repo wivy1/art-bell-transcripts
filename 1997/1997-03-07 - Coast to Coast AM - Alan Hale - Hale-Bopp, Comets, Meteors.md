@@ -2868,7 +2868,7 @@ Okay. Post Office Box. That's easy.
 Oh.
 
 [02:46:36] Art Bell:  
-P O Box.
+P.O. Box.
 
 [02:46:39] Caller 23:  
 Yep.

@@ -1782,7 +1782,7 @@ Yeah, it's better than thinking you're about to become a volcano.
 [01:44:30] Caller 17 (Ralph):  
 Correct. And I just wanted to bring it to attention that they just had that similar situation happen in L.A. down there by Burbank and that in the Glendale area of a smell where they were also looking looking for the cause of it and weren't able to find it. And after a few days, again, it disappeared. And I wanted to bring it to the attention that to everybody's attention that that after an earthquake I do believe that there are gases that are released and the sulfur smell that they had encountered is somewhat similar to what happens after an earthquake in a volcanic area. 
 
-That's one question. Another you know thing that I was thinking about was the church situation. I do believe the government is correct in their does in their belief that there isn't a conspiracy because the situation that I was involved with with the L A burnings where the riots became very the L.A.
+That's one question. Another you know thing that I was thinking about was the church situation. I do believe the government is correct in their does in their belief that there isn't a conspiracy because the situation that I was involved with with the L.A. burnings where the riots became very the L.A.
 
 [01:45:41] Art Bell:  
 Riots, sir, yeah,

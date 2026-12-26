@@ -866,10 +866,10 @@ In a tragic event at Yosemite National Park, a 35-year-old man fell off a 594-fo
 We believe that he died in the fall over the waterfall.
 
 [01:55:28] Russ Rothman:  
-Park spokesman Al Nash. They began a search last night. It continued this morning. They concluded it about noon today. This is USA Radio News. Convicted spy Jonathan Pollard is trying to put a spy swap together involving the U S, Israel, and Russia, and of course it would result in his release.
+Park spokesman Al Nash. They began a search last night. It continued this morning. They concluded it about noon today. This is USA Radio News. Convicted spy Jonathan Pollard is trying to put a spy swap together involving the U.S., Israel, and Russia, and of course it would result in his release.
 
 [01:56:50] Jon Decker:  
-According to Jonathan Pollard's attorney, Pollard would be released in exchange for a Russian scientist imprisoned in the U S. for spying. Israel in turn would free seven Russian spies. Pollard, a former U.S. Navy analyst, was caught in 1985 for passing military secrets to Israel and is serving a life sentence in the U.S. Pollard is said to be hopeful that such an arrangement could be made, but he's apprehensive that the Israelis would not favor such a deal. Jon Decker, USA Radio News, Washington.
+According to Jonathan Pollard's attorney, Pollard would be released in exchange for a Russian scientist imprisoned in the U.S. for spying. Israel in turn would free seven Russian spies. Pollard, a former U.S. Navy analyst, was caught in 1985 for passing military secrets to Israel and is serving a life sentence in the U.S. Pollard is said to be hopeful that such an arrangement could be made, but he's apprehensive that the Israelis would not favor such a deal. Jon Decker, USA Radio News, Washington.
 
 [01:57:17] Russ Rothman:  
 In Northern Ireland, hundreds of Orange Protestants, protected by thousands of troops and police, were allowed to march through the Catholic sector, and that set off demonstrations and protests. Some 200 protesters had to be dragged away by police, and a bomb was thrown at a police station in Belfast. You're listening to USA Radio News. The Senate Governmental Affairs Committee is scheduled to start its probe into allegations of financial impropriety in the 1996 Democrat campaign race. With a major question being, did the Democratic National Committee accept illegal foreign campaign contributions? Tennessee Republican Senator Fred Thompson chairs the committee. He appeared on ABC's This Week program.

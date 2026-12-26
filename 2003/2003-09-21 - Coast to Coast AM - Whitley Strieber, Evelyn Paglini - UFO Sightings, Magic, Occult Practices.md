@@ -1554,7 +1554,7 @@ Yes, I do.
 Yeah, all right. Sure, you can give a phone number. Of course, you can.
 
 [01:54:16] Evelyn Paglini:  
-My phone number is 818-407-1951. And for those people who would like a free brochure or catalog, they can write me at Paglini at P O Box five seven nine three two, Sherman Oaks, California nine one four one three.
+My phone number is 818-407-1951. And for those people who would like a free brochure or catalog, they can write me at Paglini at P.O. Box five seven nine three two, Sherman Oaks, California nine one four one three.
 
 [01:54:46] Art Bell:  
 You're right down there where my network is, so you've been helping them out, haven't you?
@@ -2461,7 +2461,7 @@ And the experience of tapping into the divine and the empowerment of yourself is
 Well, that's very kind. I would rather be called untapped potential. All right, I want to do this for you again. Again, you've got the accoutrements that go with what you're hearing tonight, and you've got a website and you've got a telephone number, and I'd sure like to be able to promote it for you. It's what you do, after all, and the telephone number, if you're interested in obtaining some of the accoutrements or whatever, is area code 818-407-1951. That's area code 818-407-1951. It'll help a lot if you write that down, folks. We don't have to answer so much email. There is an address, Evelyn. You want to give that again slowly?
 
 [02:42:24] Evelyn Paglini:  
-Yes, that is Paglini, P A G L I N I, at P O Box five seven nine three two, Sherman Oaks, California nine one four one three.
+Yes, that is Paglini, P A G L I N I, at P.O. Box five seven nine three two, Sherman Oaks, California nine one four one three.
 
 [02:42:45] Art Bell:  
 Okay.

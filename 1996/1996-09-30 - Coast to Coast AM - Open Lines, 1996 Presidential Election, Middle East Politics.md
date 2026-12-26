@@ -2832,19 +2832,19 @@ Ah, no.
 Oh, I thought
 
 [02:37:47] Art Bell:  
-No. Oh, it's for L A. I said open
+No. Oh, it's for L.A. I said open
 
 [02:37:49] Caller 39:  
 It up in celebration now. That's what you just said.
 
 [02:37:51] Art Bell:  
-Well, for L A.
+Well, for L.A.
 
 [02:37:53] Caller 39:  
 Oh.
 
 [02:37:54] Art Bell:  
-I was celebrating being number one in Los Angeles. Are you in L A?
+I was celebrating being number one in Los Angeles. Are you in L.A.?
 
 [02:37:57] Caller 39:  
 Actually, no.

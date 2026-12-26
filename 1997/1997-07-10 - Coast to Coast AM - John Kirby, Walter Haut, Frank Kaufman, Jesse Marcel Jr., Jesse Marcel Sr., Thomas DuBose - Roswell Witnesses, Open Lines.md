@@ -101,7 +101,7 @@ Exactly.
 But they claim to have documentation indicating that this piece definitely was not of terrestrial origin. Are you familiar with that?
 
 [00:09:46] John Kirby:  
-Yes, I am. In fact, I thought that was an excellent test. Back when you first found Art's parts, you and I talked on the telephone, and I follow. I did a follow-on conversation with Linda Moulton Howe, and we talked about ways that it could be identified as being exotic. And one of the ways is to look at the number of the isotope ratio inside the substance. That that indicates, you know, there's certain isotope that's usually found in the U S. In certain percentages. I'm sorry, in the world in certain percentages. But if you find vastly different percentages in the isotopic ratios in the substance, you can conclude perhaps that it isn't from here.
+Yes, I am. In fact, I thought that was an excellent test. Back when you first found Art's parts, you and I talked on the telephone, and I follow. I did a follow-on conversation with Linda Moulton Howe, and we talked about ways that it could be identified as being exotic. And one of the ways is to look at the number of the isotope ratio inside the substance. That that indicates, you know, there's certain isotope that's usually found in the U.S. In certain percentages. I'm sorry, in the world in certain percentages. But if you find vastly different percentages in the isotopic ratios in the substance, you can conclude perhaps that it isn't from here.
 
 [00:10:18] Art Bell:  
 Yes,

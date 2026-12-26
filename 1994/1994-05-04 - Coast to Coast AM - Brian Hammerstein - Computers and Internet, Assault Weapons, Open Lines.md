@@ -2760,7 +2760,7 @@ Pasco, Washington.
 All right, you're on the air.
 
 [02:23:27] Caller 35 (Derek):  
-Okay, I'm from Kona. About the gun control.
+Okay, I'm from KONA. About the gun control.
 
 [02:23:32] Art Bell:  
 Yes.

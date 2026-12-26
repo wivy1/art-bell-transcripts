@@ -2603,7 +2603,7 @@ That means reforestation. That means correcting the areas where you have mined s
 You would replenish with creatures also.
 
 [02:34:46] Art Bell:  
-Oh, good point. Good point. Very good point. I thank you for the call from L A. Replenish with creatures as well. Well put, man. Well, that's the Bible. You know, you can read just about anything into it you want. A lot of people will read into it that we are the only ones. Our ego also supports that idea. Others will read into it replenishment of beings and even even man or perhaps repetitive cycles of man. Who knows? First time caller line, you're on the air. Hello.
+Oh, good point. Good point. Very good point. I thank you for the call from L.A. Replenish with creatures as well. Well put, man. Well, that's the Bible. You know, you can read just about anything into it you want. A lot of people will read into it that we are the only ones. Our ego also supports that idea. Others will read into it replenishment of beings and even even man or perhaps repetitive cycles of man. Who knows? First time caller line, you're on the air. Hello.
 
 [02:35:40] Caller 41 (Stephen):  
 Hi.

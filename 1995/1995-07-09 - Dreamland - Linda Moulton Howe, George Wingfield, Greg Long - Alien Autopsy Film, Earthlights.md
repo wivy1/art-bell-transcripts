@@ -574,7 +574,7 @@ But I'm looking for data, and I'm sure there's people out there who have observe
 That's right.
 
 [01:08:05] Greg Long:  
-My address is P.O. Box eight one nine, Philomath, Oregon, and that spells P H I L O M A T H, Philomath, Oregon, nine seven three seven zero. I repeat it one more time. P O Box eight one nine, Philomath, Oregon, spelled P H I L O M A T H, Oregon nine seven three seven zero. My phone number is area 503-929-3557. I'll repeat it one last time. Area 503-929-3557.
+My address is P.O. Box eight one nine, Philomath, Oregon, and that spells P H I L O M A T H, Philomath, Oregon, nine seven three seven zero. I repeat it one more time. P.O. Box eight one nine, Philomath, Oregon, spelled P H I L O M A T H, Oregon nine seven three seven zero. My phone number is area 503-929-3557. I'll repeat it one last time. Area 503-929-3557.
 
 [01:08:55] Art Bell:  
 All right, well that ought to do it. Good luck. I hope you like being on the phone.

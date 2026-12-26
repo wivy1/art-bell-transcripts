@@ -545,7 +545,7 @@ Exactly, fountain of youth stuff. And my colleagues in the medical profession we
 Really in comparison
 
 [00:46:52] Ronald Klatz:  
-Yes absolutely I mean realize that average life expectancy in the United States and the U S had the highest life expectancy on the planet in the year 1900
+Yes absolutely I mean realize that average life expectancy in the United States and the U.S. had the highest life expectancy on the planet in the year 1900
 
 [00:47:00] Art Bell:  
 Yes

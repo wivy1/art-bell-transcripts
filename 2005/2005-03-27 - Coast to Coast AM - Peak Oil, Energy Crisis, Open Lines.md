@@ -476,7 +476,7 @@ But you're not ruling it out.
 I'm not ruling it out in the sense that you know. At what point do you say when you're looking out for number one, you turn the other cheek? I mean, really, what what? I mean, it's hard.
 
 [00:49:01] Art Bell:  
-That's you personally, and it is that is me. All right, it's much harder, sir, for you personally to say what you just said, and I appreciate your honesty. But what about nationally? If the U S. was on its knees and had to have oil, would you say the U S. would go to war to get oil?
+That's you personally, and it is that is me. All right, it's much harder, sir, for you personally to say what you just said, and I appreciate your honesty. But what about nationally? If the U.S. was on its knees and had to have oil, would you say the U.S. would go to war to get oil?
 
 [00:49:20] Caller 6 (Brian):  
 Ah, I would not feel good about it. I mean, it wouldn't. It would leave really lousy feeling in my belly.

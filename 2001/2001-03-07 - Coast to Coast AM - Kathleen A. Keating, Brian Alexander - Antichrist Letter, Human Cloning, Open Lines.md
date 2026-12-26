@@ -1481,7 +1481,7 @@ Really.
 During my mid teens.
 
 [01:33:46] Art Bell:  
-You hitchhiked across the U S. Twice.
+You hitchhiked across the U.S. Twice.
 
 [01:33:48] Caller 15 (Christie):  
 Yeah.
@@ -3149,10 +3149,10 @@ I have no comment on.
 I thought perhaps not. You were able though to get through to our toll free 800 line, which is very very nice. Are you a national of what country? Are you native to Hong Kong?
 
 [02:38:48] Caller 31:  
-No, sir. I'm from the U S.
+No, sir. I'm from the U.S.
 
 [02:38:50] Art Bell:  
-You're from the U S. And what's got you in Hong Kong? Are you on vacation or do you work there?
+You're from the U.S. And what's got you in Hong Kong? Are you on vacation or do you work there?
 
 [02:38:56] Caller 31:  
 I work here at present.

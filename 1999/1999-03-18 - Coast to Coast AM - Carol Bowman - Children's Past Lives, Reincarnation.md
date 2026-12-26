@@ -1199,7 +1199,7 @@ B O W M A N, and it's P.O. Box 4077, Elwyn, E L W Y N, PA, 19063, and we have a 
 Okay, give it again, please.
 
 [02:02:52] Carol Bowman:  
-It's P O Box-
+It's P.O. Box-
 
 [02:02:54] Art Bell:  
 Carol Bowman. Sorry about that.

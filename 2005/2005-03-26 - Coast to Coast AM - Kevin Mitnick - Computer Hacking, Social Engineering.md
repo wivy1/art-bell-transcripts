@@ -374,7 +374,7 @@ Kevin Mitnick is a security consultant to corporations worldwide. He's co-founde
 Hey, good evening, Art. Good to be on your show again.
 
 [00:46:53] Art Bell:  
-You're down in L A. somewhere, right?
+You're down in L.A. somewhere, right?
 
 [00:46:55] Kevin Mitnick:  
 In Santa Monica.
@@ -2624,13 +2624,13 @@ I think we're going to get more bandwidth for less money.
 That oh, you really think so? Band isn't bandwidth going to become more and more valuable?
 
 [02:49:32] Kevin Mitnick:  
-Yeah, it is valuable, but I'm looking at like when I'm looking at I'm comparing, and why I'm doing this, I'm comparing the prices between Europe and the U S. And in Europe, it's much more expensive,
+Yeah, it is valuable, but I'm looking at like when I'm looking at I'm comparing, and why I'm doing this, I'm comparing the prices between Europe and the U.S. And in Europe, it's much more expensive,
 
 [02:49:43] Art Bell:  
 Right?
 
 [02:49:43] Kevin Mitnick:  
-And in the U S., it's you know, I mean, substantially, like you're going to pay 20% of the price here in America. So I look and I'm looking at this trend in America, how the prices are dropping substantially, and you know, and these companies because of their, you know, they're you know being competitive are offering you know better packages for less less money.
+And in the U.S., it's you know, I mean, substantially, like you're going to pay 20% of the price here in America. So I look and I'm looking at this trend in America, how the prices are dropping substantially, and you know, and these companies because of their, you know, they're you know being competitive are offering you know better packages for less less money.
 
 [02:50:04] Art Bell:  
 But as we finally get, I don't know, fiber into every home or into a lot of homes, eventually movies, television, telephone calls, all these things can come over

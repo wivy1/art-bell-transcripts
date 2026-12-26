@@ -762,7 +762,7 @@ Let's go to 2010 because the chances are good that Dr. Goldberg and Art Bell wil
 Why don't we make it 2012? That's when the Mayans feel the please. Twenty
 
 [00:49:21] Art Bell:  
-Twelve. You got it. Twenty twenty twelve. All right. I'm willing to bet you $1,000 that there will be an earthquake greater than seven zero in California, or the Western U S. Before
+Twelve. You got it. Twenty twenty twelve. All right. I'm willing to bet you $1,000 that there will be an earthquake greater than seven zero in California, or the Western U.S. Before
 
 [00:49:34] Bruce Goldberg:  
 There are no laws against betting on the radio. Off, but you're on.

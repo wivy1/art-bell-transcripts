@@ -1845,7 +1845,7 @@ Yes, sir. I'm calling about the flight eight hundred.
 Yes.
 
 [02:01:15] Caller 38:  
-Okay. On that day, 9 miles off the coast of New Jersey, 6 miles outside of our the territorial waters, U S. waters, The U.S. Navy had a live fire where they launched. Well,
+Okay. On that day, 9 miles off the coast of New Jersey, 6 miles outside of our the territorial waters, U.S. waters, The U.S. Navy had a live fire where they launched. Well,
 
 [02:01:37] Art Bell:  
 They denied that. That that early on was said there was indeed an exercise going out on out there, but they said it was not live fire.

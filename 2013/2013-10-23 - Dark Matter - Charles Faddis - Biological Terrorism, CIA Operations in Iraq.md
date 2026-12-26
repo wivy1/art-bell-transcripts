@@ -131,7 +131,7 @@ Well, one of the conclusions you can draw is before I ended up in the intelligen
 Your meaning is.
 
 [00:31:18] Charles Faddis:  
-So I'm you know again I to the best of my knowledge it is absolutely true that the U S did in fact do that, but hey you know maybe there's a secret bunker somewhere that they never took me to. I don't know.
+So I'm you know again I to the best of my knowledge it is absolutely true that the U.S. did in fact do that, but hey you know maybe there's a secret bunker somewhere that they never took me to. I don't know.
 
 [00:31:32] Art Bell:  
 Okay, all right. You see, I'm going to give you a rough time, right?

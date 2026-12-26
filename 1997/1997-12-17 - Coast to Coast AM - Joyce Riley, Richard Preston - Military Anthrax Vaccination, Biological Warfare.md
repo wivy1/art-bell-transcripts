@@ -1693,7 +1693,7 @@ There you go.
 Yeah. Hi, Art. I'm calling from Bakersfield, California.
 
 [02:47:47] Art Bell:  
-Kern Country, yes.
+KERN Country, yes.
 
 [02:47:48] Caller 16:  
 Yeah. A while back ago, I was watching a documentary on Nostradamus.
@@ -1723,7 +1723,7 @@ Good for you. You should be.
 Well, yeah, but.
 
 [02:48:19] Art Bell:  
-Oh, you. By the way, you might be interested to know this Sunday, you get Dreamland there on Kern, right?
+Oh, you. By the way, you might be interested to know this Sunday, you get Dreamland there on KERN, right?
 
 [02:48:24] Caller 16:  
 Yeah, we do.

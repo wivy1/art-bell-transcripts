@@ -392,7 +392,7 @@ I do.
 You know it would definitely present a scope of problems for them.
 
 [00:29:32] Art Bell:  
-Oh, I'm sure that they would sit in their think tanks back there and conclude much of the Western U S. is going to disappear. To announce now weeks ahead of time that it's going to occur might save some lives, or it might cost more lives in terms of people tromping over each other and anarchy and trying to get out of the way of this thing with the population shifts. They might conclude it would be better to say nothing.
+Oh, I'm sure that they would sit in their think tanks back there and conclude much of the Western U.S. is going to disappear. To announce now weeks ahead of time that it's going to occur might save some lives, or it might cost more lives in terms of people tromping over each other and anarchy and trying to get out of the way of this thing with the population shifts. They might conclude it would be better to say nothing.
 
 [00:29:56] Lori Toye:  
 Absolutely, absolutely, and and just let it happen and that's sort of hopeless in a sense. That's hopeless for us people who are getting that something is going on, and we feel like we're victims. We wonder, well, what can we do with this type of thing?

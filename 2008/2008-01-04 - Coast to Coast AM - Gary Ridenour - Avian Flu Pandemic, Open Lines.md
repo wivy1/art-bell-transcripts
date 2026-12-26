@@ -1469,7 +1469,7 @@ That's right.
 And basically, that's about it.
 
 [02:03:31] Art Bell:  
-You know, doctor, I take quite a number of international flights between Southeast Asia and the U S. Between Europe and the U S. And I've sort of come to the conclusion that it's impossible to take these flights without coming down with something fairly serious. What would you do on an? I've actually thought about wearing a mask on the plane, but then of course everybody's going to be looking at you with a sort of a an eye, like what does he have? So you tend not to do that. I mean, what would you do?
+You know, doctor, I take quite a number of international flights between Southeast Asia and the U.S. Between Europe and the U.S. And I've sort of come to the conclusion that it's impossible to take these flights without coming down with something fairly serious. What would you do on an? I've actually thought about wearing a mask on the plane, but then of course everybody's going to be looking at you with a sort of a an eye, like what does he have? So you tend not to do that. I mean, what would you do?
 
 [02:04:05] Gary C. Ridenour:  
 Well, you know, it's going to get. I believe it's going to get the point where people are going to start wearing like the N95 masks on these flights. The when people used to smoke on flights, the plane circulated the air, you know, quickly because they wanted to get the smoke out of the plane and through the filters and things. When they stopped people from smoking on the flights, they save money because they didn't have to run their air circulators as much. So you're kind of saying, "My goodness, yeah, that was a cost saving adventure."

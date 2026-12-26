@@ -555,7 +555,7 @@ So Beth encounters bad guy, and and I'll tell you, Beth, I'm not going to submit
 Hello. Hi, my name is Teresa. I'm from Los Angeles.
 
 [00:35:35] Art Bell:  
-Teresa, L A. How you doing?
+Teresa, L.A. How you doing?
 
 [00:35:37] Caller 13 (Teresa):  
 Okay.
