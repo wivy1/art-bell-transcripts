@@ -2033,7 +2033,7 @@ Well, I was just about my question is bigger with VoIP. It's this is is voice ov
 No, I think phone companies are going to start to embrace it and use it as a profit center. I don't think it's going to necessarily ruin them. I'm waiting for well,
 
 [02:21:36] Art Bell:  
-It's going to ruin their it's going to ruin their current rates.
+It's going to ruin their current rates.
 
 [02:21:39] Kevin Mitnick:  
 Oh yeah, that's

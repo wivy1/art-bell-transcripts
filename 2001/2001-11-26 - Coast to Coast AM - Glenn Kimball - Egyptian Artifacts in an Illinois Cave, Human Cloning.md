@@ -1535,7 +1535,7 @@ Obviously, it belonged. Whatever ownership might be there would belong to the la
 All right, there will be some who will say, "Look, these must, if they are really there, represent Native American artifacts," and you are desecrating a site. How do you respond to that?
 
 [01:41:08] Glenn Kimball:  
-I don't see the Native American influence in this particular cave. However, there probably is a strong one, and I'm not going to I'm not going to dispute that I'll allow whatever laws in the land pervade. We're not fighting anybody. We're not fighting the tribal traditions in the area. We're not out to conflict with anybody.
+I don't see the Native American influence in this particular cave. However, there probably is a strong one, and I'm not going to dispute that I'll allow whatever laws in the land pervade. We're not fighting anybody. We're not fighting the tribal traditions in the area. We're not out to conflict with anybody.
 
 [01:41:30] Art Bell:  
 It does not look like it's Native American, but I'm sure that claim would be made.

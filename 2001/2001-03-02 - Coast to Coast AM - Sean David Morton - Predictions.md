@@ -599,7 +599,7 @@ And all the predictions, and they'll also get *Year of the Snake* right after th
 Right.
 
 [00:55:50] Sean David Morton:  
-My here, let me give you the let me give you the pessimistic prediction. The pessimistic prediction is that if the Nasdaq drops below 1,789 and actually continues downward to about 1,700, we're screwed. It's just, I mean, it's basically going to be you know the beginning of the Silicon Valley depression. It's.
+My here, let me give you the pessimistic prediction. The pessimistic prediction is that if the Nasdaq drops below 1,789 and actually continues downward to about 1,700, we're screwed. It's just, I mean, it's basically going to be you know the beginning of the Silicon Valley depression. It's.
 
 [00:56:13] Art Bell:  
 I can't believe it could, not with the technology that you just talked about that's on the way. It just can't tank that far.
@@ -1532,7 +1532,7 @@ You know, we just, since we did our interview with him, I think like 3 years ago
 Oh yes.
 
 [02:33:52] Sean David Morton:  
-We haven't heard anything from him. I've been trying to, I've been trying to get him to come back on your show again, to see if there's been any developments on it. But-
+We haven't heard anything from him. I've been trying to get him to come back on your show again, to see if there's been any developments on it. But-
 
 [02:34:02] Art Bell:  
 Keep working on it.

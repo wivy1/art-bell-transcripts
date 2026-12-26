@@ -203,7 +203,7 @@ Yes.
 Yeah. How come that didn't happen, Marv?
 
 [00:23:30] Caller 1 (Marv):  
-Well, because you just you just use your other engine to control the amount of power that you've got on it, which will keep it from rolling. We had buffeting, but in order to keep it from rolling, you just increase the power on the other engine.
+Well, because you just use your other engine to control the amount of power that you've got on it, which will keep it from rolling. We had buffeting, but in order to keep it from rolling, you just increase the power on the other engine.
 
 [00:23:43] Art Bell:  
 All right. So anyway, you render up a trash on it, eh?
@@ -263,7 +263,7 @@ Well, they're all they're wrong because it's 100% absolute truth.
 It is, huh?
 
 [00:25:35] Caller 1 (Marv):  
-Yeah, as you know, living there in Nevada in the in the winter time, it can get a little bit cool. Oh,
+Yeah, as you know, living there in Nevada in the winter time, it can get a little bit cool. Oh,
 
 [00:25:41] Art Bell:  
 Sure. And
@@ -275,7 +275,7 @@ In February, at the time,
 Absolutely, And at altitude, certainly it would.
 
 [00:25:46] Caller 1 (Marv):  
-Well, sure, and you know, there's a there's a mountain range just south of Nellis. There, I guess it's called the White Mountain Range. And as we were getting going across that, is when this all well, actually, when the de icing took place.
+Well, sure, and you know, there's a mountain range just south of Nellis. There, I guess it's called the White Mountain Range. And as we were getting going across that, is when this all well, actually, when the de icing took place.
 
 But the door did jam. Was just shortly after takeoff, and I'll tell you, that was an exciting flight. I had to change my flights when I got there.
 
@@ -2608,7 +2608,7 @@ Well, Art, you live in Pahrump.
 I do.
 
 [01:51:47] Caller 75 (Rich):  
-Well, I took off in a sailplane out of Pahrump one time, and I headed north, and and I was trying to go for a for a distance.
+Well, I took off in a sailplane out of Pahrump one time, and I headed north, and and I was trying to go for a distance.
 
 [01:51:59] Art Bell:  
 Now it's one of those things where a prop plane, a little prop plane, takes you up and then releases you.
@@ -3004,7 +3004,7 @@ Really,
 And yeah, well, I said that's like no way. Well, he called me back and he said, " We're on, let's go." So I got some vacation time and went down there.
 
 [02:06:43] Art Bell:  
-Let me understand why you would want to get a camping permit in a in a bombing range.
+Let me understand why you would want to get a camping permit in a bombing range.
 
 [02:06:47] Caller 84 (Rich):  
 Well, I really really into military stuff. I'm kind of a military nut, though. I've never been in the military myself. So
@@ -3292,7 +3292,7 @@ a dead flat cat story.
 Yes.
 
 [02:17:22] Art Bell:  
-All right, JJ. I'm not going to put that one to the to the panel. That's not a panel con story, but that's horrible. Only thing left of the cat are the whiskers sticking up, and a flat cat on concrete. Yeah. On my truth or trash line, you're on the air. Hello.
+All right, JJ. I'm not going to put that one to the panel. That's not a panel con story, but that's horrible. Only thing left of the cat are the whiskers sticking up, and a flat cat on concrete. Yeah. On my truth or trash line, you're on the air. Hello.
 
 [02:17:38] Caller 91 (Clayton):  
 Hi, this is Clayton from Laughlin.
@@ -4006,7 +4006,7 @@ I just wanted to say that Bob Dole, you really blew it. I thought as a last reso
 All right, call it quits, huh? Cold turkey. I wonder. West of the Rockies, you're on the air.
 
 [02:46:32] Caller 114:  
-Yeah, Doc Democrat here. You know, Clinton's going to win this election by a big shot, Art. I'm telling you, by a by a large margin. Thank you.
+Yeah, Doc Democrat here. You know, Clinton's going to win this election by a big shot, Art. I'm telling you, by a large margin. Thank you.
 
 [02:46:39] Art Bell:  
 That was no more Doc Democrat than the man in the Moon. First time caller line, you're on the air.

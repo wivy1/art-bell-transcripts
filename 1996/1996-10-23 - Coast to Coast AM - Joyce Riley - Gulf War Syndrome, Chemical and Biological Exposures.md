@@ -962,7 +962,7 @@ Hi, my name is Emily. I'm calling from Salt Lake City.
 Hello, Emily.
 
 [01:28:43] Caller 6 (Emily):  
-Hi, I would like to discuss with Joyce. I have an acquaintance who was a nurse in the in the war, and her job was basically to administer vaccinations to soldiers.
+Hi, I would like to discuss with Joyce. I have an acquaintance who was a nurse in the war, and her job was basically to administer vaccinations to soldiers.
 
 [01:28:56] Art Bell:  
 Oh yes.

@@ -165,9 +165,9 @@ We're going to be posting in the physics lab of Enterprise experiments and paper
 Yes,
 
 [00:10:53] Richard C. Hoagland:  
-Bruce is the brother of the famous Hollywood director Brian De Palma, which is kind of interesting. I found that out a couple years ago and was quite intrigued because creativity definitely does run in the family. Except Bruce's is in physics and Brian's, of course, is in the in the creative arts and sciences of the National Academy. You know, which gives out the Academy Awards.
+Bruce is the brother of the famous Hollywood director Brian De Palma, which is kind of interesting. I found that out a couple years ago and was quite intrigued because creativity definitely does run in the family. Except Bruce's is in physics and Brian's, of course, is in the creative arts and sciences of the National Academy. You know, which gives out the Academy Awards.
 
-Bruce was doing many years ago was studying all different facets of rotation, massive spinning systems. And this was you know decades before we met. This was back in the 1960s and ’70s, long before I was even beginning to think in these directions. Certainly long before I could have influenced him to do any experiments. And what I got from one of his presentations was a was a piece of videotape of a of a lecture of a seminar where he had placed living organism, in this case ordinary lawn grass, in a shielded metal dish with nutrients.
+Bruce was doing many years ago was studying all different facets of rotation, massive spinning systems. And this was you know decades before we met. This was back in the 1960s and ’70s, long before I was even beginning to think in these directions. Certainly long before I could have influenced him to do any experiments. And what I got from one of his presentations was a was a piece of videotape of a lecture of a seminar where he had placed living organism, in this case ordinary lawn grass, in a shielded metal dish with nutrients.
 
 [00:11:58] Art Bell:  
 All right, we're at the bottom of the hour, so we'll get to the results of that experiment in just a moment. From New York City, in the middle of the night, it is Richard C. Hoagland. This is CBC.

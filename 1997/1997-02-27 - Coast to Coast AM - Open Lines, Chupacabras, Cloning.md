@@ -2236,7 +2236,7 @@ Well, see, this is a total, a total misbehavior on your part.
 Don't you think we should clone Christ, though?
 
 [02:12:52] Art Bell:  
-Well, who's to say there's DNA from Christ on the? Look, get off my line. Who's to say there is any DNA on the on the Shroud of Turin? Anyway, it's very controversial. Anyhow, anyway, you shouldn't be on my line unless you're on Hawaii. Hello.
+Well, who's to say there's DNA from Christ on the? Look, get off my line. Who's to say there is any DNA on the Shroud of Turin? Anyway, it's very controversial. Anyhow, anyway, you shouldn't be on my line unless you're on Hawaii. Hello.
 
 [02:13:08] Caller 57:  
 Are you still taking calls from Hawaii?
@@ -3926,7 +3926,7 @@ Oh, he has. When?
 I don't remember the date. It was not that long ago. Why?
 
 [03:15:13] Caller 83:  
-Oh, okay. Because just having listened, I always thought of myself as rather a logical thinker, being in the business that I'm in, and having listened to that particular program, it did upset me to a to a point. And I'm just wondering what your what your take on Ed is, vis-a-vis when he was talking about the guy who did fake alien autopsy. He said this guy was probably P. T. Barnum. Ah, do you feel that way about Ed at all, or do you?
+Oh, okay. Because just having listened, I always thought of myself as rather a logical thinker, being in the business that I'm in, and having listened to that particular program, it did upset me to a point. And I'm just wondering what your what your take on Ed is, vis-a-vis when he was talking about the guy who did fake alien autopsy. He said this guy was probably P. T. Barnum. Ah, do you feel that way about Ed at all, or do you?
 
 [03:15:58] Art Bell:  
 That you mean that Ed's like P. T. Barnum?
@@ -3938,7 +3938,7 @@ Yeah.
 No.
 
 [03:16:03] Caller 83:  
-You think he's legitimate in his in his claims?
+You think he's legitimate in his claims?
 
 [03:16:07] Art Bell:  
 I don't know. But I don't think he's like P. T. Barnum.
@@ -4457,7 +4457,7 @@ People automatically want to treat clones differently.
 Sir, you're get, sir, you're getting into religious and philosophical areas that you're not qualified to be in now.
 
 [03:35:54] Caller 87 (Tim):  
-No, no, I'm talking about something that's just a basic idea: is that you don't walk down the street and start treating people as slaves. Why would a clone be any different? It's a it's a normal person. It just happens to look like somebody else. It just happens to look and be an identical twin to somebody else. It doesn't make that clone any less of a person with any less rights.
+No, no, I'm talking about something that's just a basic idea: is that you don't walk down the street and start treating people as slaves. Why would a clone be any different? It's a normal person. It just happens to look like somebody else. It just happens to look and be an identical twin to somebody else. It doesn't make that clone any less of a person with any less rights.
 
 [03:36:15] Art Bell:  
 With one little manipulation of DNA, you can create something that would essentially be a slave. Yes, you can.

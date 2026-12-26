@@ -1280,7 +1280,7 @@ No, sir. No drinking. No drugs. And I remember looking over at my sister. And I'
 Right.
 
 [01:39:31] Caller 7:  
-And they brought us out of this room, and I see all these people, and they're like loading us up in some type of transports, and it was it's blank from there. I I I I woke up one afternoon, and a lot of this stuff happens at night for some reason. I woke up one afternoon, and there's this guy. I'm laying on this table, and the gentleman he was an older guy, looked like a one of those southerners, and here he was dressed in white, and he was sitting down, and I'm like on my stomach, and it was like when he realized that I was awake, he shot something in my back, and I just I just went out.
+And they brought us out of this room, and I see all these people, and they're like loading us up in some type of transports, and it was it's blank from there. I I I I woke up one afternoon, and a lot of this stuff happens at night for some reason. I woke up one afternoon, and there's this guy. I'm laying on this table, and the gentleman he was an older guy, looked like a one of those southerners, and here he was dressed in white, and he was sitting down, and I'm like on my stomach, and it was like when he realized that I was awake, he shot something in my back, and I just went out.
 
 [01:40:13] Art Bell:  
 Oh brother.
@@ -1442,7 +1442,7 @@ Yes,
 I would think so, wouldn't you?
 
 [01:48:05] Caller 9 (Nancy):  
-Oh, definitely, definitely. I just, I just kind of feel like the animals and what we're doing to the environment play a very important part in everything. And you know, we better wake up and smell the roses because we're, you know.
+Oh, definitely, definitely. I just kind of feel like the animals and what we're doing to the environment play a very important part in everything. And you know, we better wake up and smell the roses because we're, you know.
 
 [01:48:19] Art Bell:  
 Well, I would say we better we better wake up and smell the roses because the roses may not be here much longer.

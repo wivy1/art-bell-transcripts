@@ -179,7 +179,7 @@ Those are things they suggested were you know that that we do other studies and 
 It was and is. Do you do you know of any other? You just said you don't really know of any other studies done since Brookings that would tend to confirm or refute those findings.
 
 [00:18:52] Don Savage:  
-No, other than I think that if you look at the intervening years, we've had a number of opportunities to study people, I guess, in a in a kind of a general way. And if you look back in popular culture, you know, in the 1950s, extraterrestrials were viewed at kind of with fear. They were going to come to the Earth and you know take over and burn and destroy and so forth. And that was that was a very big fear expressed in you know sci-fi movies and so forth.
+No, other than I think that if you look at the intervening years, we've had a number of opportunities to study people, I guess, in a kind of a general way. And if you look back in popular culture, you know, in the 1950s, extraterrestrials were viewed at kind of with fear. They were going to come to the Earth and you know take over and burn and destroy and so forth. And that was that was a very big fear expressed in you know sci-fi movies and so forth.
 
 [00:19:33] Art Bell:  
 Sure.
@@ -194,7 +194,7 @@ Independence Day too.
 Well, I was going to mention that. I mean it goes all over the place.
 
 [00:19:48] Art Bell:  
-What I guess I'm asking is, does NASA and do you still embrace those, or do you embrace those aspects of the of the Brookings report, or is it now your view that all of that has changed? And should we find life, it would be accepted reasonably well.
+What I guess I'm asking is, does NASA and do you still embrace those, or do you embrace those aspects of the Brookings report, or is it now your view that all of that has changed? And should we find life, it would be accepted reasonably well.
 
 [00:20:06] Don Savage:  
 Well, you know, it doesn't really matter, I guess. And in one respect, how we think it's going to be accepted, because we have a charter to get get this out,
@@ -473,7 +473,7 @@ Yeah, let me say that. You know, I don't know that we've been hedging exactly. W
 Essentially,
 
 [01:05:46] Don Savage:  
-What they what they hope they can get with possibly the medium resolution camera is a swath of territory that would include a pretty decent, probably much better resolution than we got with Viking. And if we can, you know, we'll do that, and we'll tell everybody in advance. The problem is we don't know now when we're going to be able to do that because it's not it's not possible to predict right now exactly how the orbit is going to be established and where it's going to be on any given day until it gets into its mapping orbit, which will be later in March. You're talking about the Mars Global Surveyor,
+What they what they hope they can get with possibly the medium resolution camera is a swath of territory that would include a pretty decent, probably much better resolution than we got with Viking. And if we can, you know, we'll do that, and we'll tell everybody in advance. The problem is we don't know now when we're going to be able to do that because it's not possible to predict right now exactly how the orbit is going to be established and where it's going to be on any given day until it gets into its mapping orbit, which will be later in March. You're talking about the Mars Global Surveyor,
 
 [01:06:27] Art Bell:  
 Yes,
@@ -536,7 +536,7 @@ On that? I don't know if any delayed coverage. No delayed coverage. It comes dow
 Sure.
 
 [01:14:20] Don Savage:  
-Sure. Sure. But that's to my to my knowledge about the ice crystals. That's what they say they were, and the astronauts that were there say that's what they were. And I don't see any you know any hard evidence to suggest they were anything else.
+Sure. Sure. But that's to my knowledge about the ice crystals. That's what they say they were, and the astronauts that were there say that's what they were. And I don't see any you know any hard evidence to suggest they were anything else.
 
 [01:14:42] Art Bell:  
 How is does one account for the right angle turns and the apparent interceptions and that sort of thing that one observes in that footage? And now there's an is it STS 80, I think, or 82? I'm not sure, that has provided some even more intriguing footage, very much like STS 48.

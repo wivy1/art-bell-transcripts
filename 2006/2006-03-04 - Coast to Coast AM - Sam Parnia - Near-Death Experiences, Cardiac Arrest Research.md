@@ -119,7 +119,7 @@ Well, well, actually, the correlation I'm trying to make, Art.
 Oh no, I see what you're trying to do. I that's clear. I can see where you're going. I'm just saying.
 
 [00:20:48] Caller 2:  
-Well, well, no. Here's the deal. Actually, you know, if the if the brain or the mind, brain, soul, whatever it is, connection is like physically involved with the body, then perhaps there's some software, whether it's through meditation, dimethyltryptamine, or clinical death, that actually allows you to transfer yourself to the other dimension or wherever you go when you die.
+Well, well, no. Here's the deal. Actually, you know, if the brain or the mind, brain, soul, whatever it is, connection is like physically involved with the body, then perhaps there's some software, whether it's through meditation, dimethyltryptamine, or clinical death, that actually allows you to transfer yourself to the other dimension or wherever you go when you die.
 
 [00:21:10] Art Bell:  
 Yeah,
@@ -554,7 +554,7 @@ Most of them. You know, if we don't interfere, all of them would probably die, a
 Well, that's remarkable. I had no idea what the percentage was, but about 20%, folks. So that's what about a one in five chance if you if your heart stops, I guess, or or you. I'm assuming that many, if not most, times there's an underlying condition that won't allow. Excuse the word, a restart.
 
 [00:44:14] Sam Parnia:  
-Yes. There obviously could be numerous causes that can lead the heart to stop in the first place, and some of them are associated with a better prognosis. You know, we have a better chance of restarting the heart. For example, if somebody's heart has just a very abnormal electrical activity where it starts to beat very abnormally and then stops because of that, usually if we shock it by applying a bit of electricity, as you've probably seen with the with the paddles, then that has a very good success rate. Whereas, for example, if somebody's heart has stopped and they've gone into a flatline for various other medical conditions, and sometimes it's much harder, and they have maybe only 2 or 5% success rate.
+Yes. There obviously could be numerous causes that can lead the heart to stop in the first place, and some of them are associated with a better prognosis. You know, we have a better chance of restarting the heart. For example, if somebody's heart has just a very abnormal electrical activity where it starts to beat very abnormally and then stops because of that, usually if we shock it by applying a bit of electricity, as you've probably seen with the paddles, then that has a very good success rate. Whereas, for example, if somebody's heart has stopped and they've gone into a flatline for various other medical conditions, and sometimes it's much harder, and they have maybe only 2 or 5% success rate.
 
 [00:44:59] Art Bell:  
 In your research, is there any way, Doctor, to understand how long basic functions continue? Let's say the heart stops right now.

@@ -597,7 +597,7 @@ They had me under surveillance. The well, I all I had were my kids. I got
 Jack. I have a question. They were tapping your phone, and they had court orders to tap your phone in order to get what? In other words, when you get a court order,
 
 [01:09:35] Jack Anderson:  
-You find out where I was getting my information. They were trying to they were trying to put me out of business and scare off my sources and plant phony stories. I would get phony CIA documents shoved under my door.
+You find out where I was getting my information. They were trying to put me out of business and scare off my sources and plant phony stories. I would get phony CIA documents shoved under my door.
 
 [01:09:54] Art Bell:  
 Yeah,
@@ -1230,7 +1230,7 @@ Well, there's not a lot of, there's not a lot of difference between—
 Was—yeah, that's what I mean.
 
 [01:50:22] Jack Anderson:  
-Gore, Gore at least is not as bad as Clinton. But in either case, you're right. They're the they have government solutions and everything. Hillary Rodham Clinton says it takes a village. Let's take a good look at Hillary's village. It's not a village at all, but a but a granite and sandstone compound populated with government bureaucrats. By village she means government, and both Gore and Bush are usually talking about government when they talk about solutions. Yep. In the name of in the name of social equality, they seek to level and control the masses. They don't see themselves as being controlled, of course, but as doing the controlling. They've lowered standards. They've shoved back achievers. They've de-emphasized excellence. This I told you earlier that the real tyrant in Washington is the government octopus, the bureaucracy?
+Gore, Gore at least is not as bad as Clinton. But in either case, you're right. They're the they have government solutions and everything. Hillary Rodham Clinton says it takes a village. Let's take a good look at Hillary's village. It's not a village at all, but a granite and sandstone compound populated with government bureaucrats. By village she means government, and both Gore and Bush are usually talking about government when they talk about solutions. Yep. In the name of in the name of social equality, they seek to level and control the masses. They don't see themselves as being controlled, of course, but as doing the controlling. They've lowered standards. They've shoved back achievers. They've de-emphasized excellence. This I told you earlier that the real tyrant in Washington is the government octopus, the bureaucracy?
 
 [01:51:40] Art Bell:  
 Remember when President Bush said, "Read my lips: no new taxes." Right?
@@ -1293,7 +1293,7 @@ That's right.
 Ordeal. He came out stronger. He came out better, and he came out more compassionate.
 
 [01:53:03] Art Bell:  
-Yeah, but we live in a we live in a day and age where you can't have any extreme in America. You know, it's like the Chinese thing, but the nail that sticks out is the one that gets pounded down, and they're pounding on him. You know.
+Yeah, but we live in a day and age where you can't have any extreme in America. You know, it's like the Chinese thing, but the nail that sticks out is the one that gets pounded down, and they're pounding on him. You know.
 
 [01:53:15] Jack Anderson:  
 Yeah, true. Well, what do you think of Bradley?
@@ -1302,7 +1302,7 @@ Yeah, true. Well, what do you think of Bradley?
 More than Gore, and less than McCain.
 
 [01:53:22] Jack Anderson:  
-Yeah, yeah, that's where I would put him. He's a he's a good guy personally, but he still believes in government solutions, and I don't know whether you know this or not, but I am chairman of the old Grace Commission. You know, J. Peter Grace.
+Yeah, yeah, that's where I would put him. He's a good guy personally, but he still believes in government solutions, and I don't know whether you know this or not, but I am chairman of the old Grace Commission. You know, J. Peter Grace.
 
 [01:53:42] Art Bell:  
 Oh, I know about the Grace Commission. Yes. Oh yeah,

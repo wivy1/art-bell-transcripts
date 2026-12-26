@@ -2447,7 +2447,7 @@ Because as I was listening to different radio stations, and I could pick out the
 Right?
 
 [02:49:49] Caller 23 (Leonard):  
-You got a half a dozen different viewpoints of all the same thing. Now, why the difference? And that's where the where the trouble comes in. Now, when you start using your common sense, why your patriots love you, and when you start rambling off into human reasoning, you go around and around, and they get disgusted with you.
+You got a half a dozen different viewpoints of all the same thing. Now, why the difference? And that's where the trouble comes in. Now, when you start using your common sense, why your patriots love you, and when you start rambling off into human reasoning, you go around and around, and they get disgusted with you.
 
 [02:50:10] Art Bell:  
 Well, Leonard, that's just the way it runs sometimes. You know, sometimes people love me, sometimes they hate me, Leonard.
@@ -2738,7 +2738,7 @@ And you have nothing out there relative except for sagebrush, right?
 Yes,
 
 [03:01:11] Caller 27:  
-It's flat. I mean, if you're looking out on the on the west desert of let's say up by Wendover area, Utah, Nevada, it's flat. There's nothing there except for mountains off in the distance.
+It's flat. I mean, if you're looking out on the west desert of let's say up by Wendover area, Utah, Nevada, it's flat. There's nothing there except for mountains off in the distance.
 
 [03:01:23] Art Bell:  
 That's right.
@@ -2945,7 +2945,7 @@ Okay hey you know on this Freeman thing and I think it shows a lot of and let me
 Who's wait a minute now? We've got guys here issuing warrants and rewards for publicly elected officials to be captured so they can be tried out at somebody's farm, and that's following somebody into a political or philosophical Armageddon. Where are you coming from?
 
 [03:16:21] Caller 32:  
-Well, where I'm coming from is is that I see this as as a couple of the other callers have have noted that I see this as a trend towards frustration in our in our government. I mean you know our politicians represent about a personality type that represents maybe 10% of our population.
+Well, where I'm coming from is is that I see this as as a couple of the other callers have have noted that I see this as a trend towards frustration in our government. I mean you know our politicians represent about a personality type that represents maybe 10% of our population.
 
 [03:16:41] Art Bell:  
 What exactly—
@@ -3131,7 +3131,7 @@ Hi, Art.
 Hello.
 
 [03:22:53] Caller 36:  
-I'm happy to hear you on, and I think you've been putting on a pretty good show tonight with all the radicalism that's been going on. You've been a leveling force. And one thing is you got to notice is that you know people want to label you know Charlie's a result of the kind of actions you hear on the other side because there's such radicalism there, and all you've been hearing tonight is extremism, and you're the you're the only one that's been riding so so-called the fence, and very logically because number one militias are concerned with keeping order. Ah, these guys. Number one, would you militia people want someone driving around with your daughter without a driver's license?
+I'm happy to hear you on, and I think you've been putting on a pretty good show tonight with all the radicalism that's been going on. You've been a leveling force. And one thing is you got to notice is that you know people want to label you know Charlie's a result of the kind of actions you hear on the other side because there's such radicalism there, and all you've been hearing tonight is extremism, and you're the only one that's been riding so so-called the fence, and very logically because number one militias are concerned with keeping order. Ah, these guys. Number one, would you militia people want someone driving around with your daughter without a driver's license?
 
 [03:23:34] Art Bell:  
 Militias are not

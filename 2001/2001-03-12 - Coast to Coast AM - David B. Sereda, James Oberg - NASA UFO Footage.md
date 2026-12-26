@@ -1241,7 +1241,7 @@ Sure, they're old.
 No, no, this isn't. I've got all the data on this from NASA. I've got Joe Nuth even helped me with it. He confirmed with me. So whatever you're saying, I'm just going to have to send you emails of all this data that I got directly from NASA and.
 
 [01:54:19] James Oberg:  
-Well, put it on your put it on your website because that's where people are going to look for it. Yeah, next to the pictures there.
+Well, put it on your website because that's where people are going to look for it. Yeah, next to the pictures there.
 
 [01:54:23] David B. Sereda:  
 I mean, it's all in my book. I mean, the details, the finest details from. I've talked to a number of people at NASA. You're one, and I've gotten different answers.
@@ -1921,7 +1921,7 @@ Don't you think I have an honest opinion about it?
 Well, you may have an honest opinion, but I don't know. You know, you're trying to debunk a lot of UFO stuff, and you're a heavyweight on that side. I don't know.
 
 [02:37:41] James Oberg:  
-Oh, there's a lot of there's a lot of targets out there.
+Oh, there's a lot of targets out there.
 
 [02:37:43] David B. Sereda:  
 What then?

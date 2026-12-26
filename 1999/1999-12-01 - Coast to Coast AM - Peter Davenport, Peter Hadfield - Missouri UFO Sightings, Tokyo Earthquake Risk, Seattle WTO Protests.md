@@ -710,7 +710,7 @@ Oh, everybody here has. I don't think I've met a correspondent here who hasn't, 
 Here's an interesting question for you, if Peter, they had an actual way to more or less forecast this, if they knew it was coming, do you think they would tell the people?
 
 [01:14:00] Peter Hadfield:  
-In fact, they have exactly that plan in place, but it's a very dubious plan. The idea is that this area around Suruga Bay is the most closely monitored part of the of the world anywhere seismologically. I mean, much more so even than Los Angeles. They have millions of dollars worth of equipment in a ring around this. It's buried under the sea. It's on land, and what they're trying to do is measure the minutest movement that would suggest that this area is uplifting. Now they're doing this because two past earthquakes suggest, and it's only a suggestion, that there is an uplift two to three days prior to the earthquake. And as soon as they detect that uplift, they would they have an emergency plan, all well prepared. They have six senior seismologists who would be rushed by police car down to the meteorological agency in Tokyo. They would have an emergency meeting. They would decide if the if the signs are warranted to issue a warning to the prime minister. They would tell the prime minister. He would issue a warning to the nation, and the entire area would be evacuated.
+In fact, they have exactly that plan in place, but it's a very dubious plan. The idea is that this area around Suruga Bay is the most closely monitored part of the world anywhere seismologically. I mean, much more so even than Los Angeles. They have millions of dollars worth of equipment in a ring around this. It's buried under the sea. It's on land, and what they're trying to do is measure the minutest movement that would suggest that this area is uplifting. Now they're doing this because two past earthquakes suggest, and it's only a suggestion, that there is an uplift two to three days prior to the earthquake. And as soon as they detect that uplift, they would they have an emergency plan, all well prepared. They have six senior seismologists who would be rushed by police car down to the meteorological agency in Tokyo. They would have an emergency meeting. They would decide if the signs are warranted to issue a warning to the prime minister. They would tell the prime minister. He would issue a warning to the nation, and the entire area would be evacuated.
 
 [01:15:09] Art Bell:  
 But in the end, Peter, it would be a political decision at the top, right?
@@ -794,7 +794,7 @@ There's another one. I don't want to digress too far, but Taiwan. I don't know i
 I see. I see. Well, it's going to be an interesting time. Are you going to be reporting for ABC and the various networks on what's going on in Tokyo on that night?
 
 [01:25:15] Peter Hadfield:  
-I will be. I don't want to take your audience away from you, but if anyone is listening to ABC News, we are going to have round the world coverage, and I will be reporting on a on a phone among a crowd of Japanese and hopefully some Americans who are celebrating the new year as the clock strikes midnight here, which will be 10 o'clock in the morning your time.
+I will be. I don't want to take your audience away from you, but if anyone is listening to ABC News, we are going to have round the world coverage, and I will be reporting on a phone among a crowd of Japanese and hopefully some Americans who are celebrating the new year as the clock strikes midnight here, which will be 10 o'clock in the morning your time.
 
 [01:25:34] Art Bell:  
 10 o'clock in the morning. So we're going to get to see this thing swing around the world. I guess it begins somewhere in the Marshall Islands or something out in the middle of Pacific.
@@ -857,7 +857,7 @@ I mean, I use the term subduction, and subduction has a very you know distinct m
 Now, you see, it's interesting, Peter, because that's just a massive tragedy. And you know what? Until you just now mentioned it, I didn't even know it occurred. I didn't even know that happened. And so it shows you the way the reporting goes, or the lack of it. Just because it involves a foreign country or two, is simply not reported. I, you know, you're in the you're a media person. How do you account for this?
 
 [01:32:21] Peter Hadfield:  
-I guess I mean you know there is a rule of thumb in the media about about you know what gets reported and obviously anything in the states would get reported in an in an American media organisation much more than if it had happened you know in the middle of Central Asia or somewhere. It's distance from home, it's connections with the country, it's the number of people killed. You know, so many factors go into it. But I'm afraid that is just driven by demand because you know unfortunately you know it's the case Americans would read about a train wreck that killed 10 people on the front page of their newspaper, but they would not want to read or not have that sort of prominence given to the same sort of story if it had happened in another country which perhaps they'd never even heard of.
+I guess I mean you know there is a rule of thumb in the media about about you know what gets reported and obviously anything in the states would get reported in an American media organisation much more than if it had happened you know in the middle of Central Asia or somewhere. It's distance from home, it's connections with the country, it's the number of people killed. You know, so many factors go into it. But I'm afraid that is just driven by demand because you know unfortunately you know it's the case Americans would read about a train wreck that killed 10 people on the front page of their newspaper, but they would not want to read or not have that sort of prominence given to the same sort of story if it had happened in another country which perhaps they'd never even heard of.
 
 [01:33:10] Art Bell:  
 So we, despite pleadings of some organisations, we really don't think globally, do we?
@@ -1267,7 +1267,7 @@ Yeah, it's been a long time since a really serious mass protest in this country,
 Yeah, well, you know, I mean, since Vietnam, I guess a lot of people might feel that there hasn't been much to protest against. But right, you know, I think that there there are a lot of things that people should be upset about, and I'm glad to see that you know that there are people that are willing to get out in the streets and say, "Hey, wait a minute."
 
 [02:21:03] Art Bell:  
-Well, what's sad about this is that, again, just the violence is being covered for the most part in the in the media. All the news clips I see show people and violence and all the rest of it. When that was just a teeny weeny portion of what went on, the big issues are not being talked about. Well,
+Well, what's sad about this is that, again, just the violence is being covered for the most part in the media. All the news clips I see show people and violence and all the rest of it. When that was just a teeny weeny portion of what went on, the big issues are not being talked about. Well,
 
 [02:21:23] Caller 6 (Bruce):  
 Yeah. Well, then the media doesn't like to talk about big issues, you know, because it takes a lot of time and it takes, you know, it's something that requires some real thoughtful analysis, and the media is not very good at that these days, unfortunately.
@@ -1818,7 +1818,7 @@ Yeah, and I was listening, and all of a sudden you popped in, and and I realized
 It's seven seconds, yes.
 
 [02:54:12] Caller 16 (Rudy):  
-Anyways, the reason I'm calling is I'm originally from Seattle, and when I heard all the stuff coming down on the radio, I called my pop who lives up there in the in the area, and he says now there's there's nothing going on. Yeah. And my I'm kind of one of those paranoid guys that lives out in the bush, and Pahrump is the bush.
+Anyways, the reason I'm calling is I'm originally from Seattle, and when I heard all the stuff coming down on the radio, I called my pop who lives up there in the area, and he says now there's there's nothing going on. Yeah. And my I'm kind of one of those paranoid guys that lives out in the bush, and Pahrump is the bush.
 
 [02:54:36] Art Bell:  
 We got a lot of people like that in town. Listen, now you want to hold on through the break?

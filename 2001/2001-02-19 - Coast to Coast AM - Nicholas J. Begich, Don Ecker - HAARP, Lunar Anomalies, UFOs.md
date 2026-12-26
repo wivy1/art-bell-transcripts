@@ -1400,7 +1400,7 @@ And they quoted this fellow.
 NASA put a put a site up. I guess the title of the program was " Did we go to the moon?" or something like that. And NASA put a site up that said, " Yes, we did." So it was it was interesting. And even I, it kind of wiped the smirk off my face a little bit. It's too bad you didn't see it. There was, I thought, very credible evidence that photographs had been altered. I mean, there was simply no question about it. Now, it may have been done for aesthetics, but somebody who will alter something for aesthetics, you know, to show a little of the American, a bit of the American flag without a line running through it, or a piece of equipment without a line going through it, you know they're airbrushing. I mean, they're airbrushing.
 
 [02:20:53] Don Ecker:  
-Well, I had a former NASA employee by the name of Donna Tietze a few years ago go on the record emphatically that she witnessed airbrushing of anomalies out of photographs by NASA technicians. So I personally don't think there's any question that yes, they do. But when you come down to the to the moon program itself, you know, just for the fact of what they were going to show the public, they were going to show the public only their five star stuff.
+Well, I had a former NASA employee by the name of Donna Tietze a few years ago go on the record emphatically that she witnessed airbrushing of anomalies out of photographs by NASA technicians. So I personally don't think there's any question that yes, they do. But when you come down to the moon program itself, you know, just for the fact of what they were going to show the public, they were going to show the public only their five star stuff.
 
 [02:21:22] Art Bell:  
 Or maybe they looked at the photographs, even the ones they released, the lower res, and they look at a photograph and they say, " Now look at this." Now you know if we if we release this, Ecker and Hoagland are going to get it. You know what's coming, right? Let's let's rid this out of here, even if it just looks questionable. I'm actually joking, Don. Hi, East of the Rockies. You're on the air with Don Ecker and Art Bell.
@@ -1436,7 +1436,7 @@ Oh,
 This is you're you know you're very lucky that you saw something this magnitude.
 
 [02:24:12] Caller 3 (Julia):  
-It was a it was a once in a lifetime thing. And you know we have seen so many weird things. We followed a UFO around for 45 minutes one night, and at one point it was no higher than I would say fifteen foot above our vehicle. And we've had a lot of weird things happening, but this this on the moon was just outstanding. It was it was something that I never ever thought I'd see.
+It was a once in a lifetime thing. And you know we have seen so many weird things. We followed a UFO around for 45 minutes one night, and at one point it was no higher than I would say fifteen foot above our vehicle. And we've had a lot of weird things happening, but this this on the moon was just outstanding. It was it was something that I never ever thought I'd see.
 
 [02:24:38] Don Ecker:  
 Well, even if this was completely a natural process, wouldn't it make sense that the scientific talent down here on the planet would want to go up there to be able to study that?
@@ -1535,7 +1535,7 @@ What?
 What?
 
 [02:29:08] Don Ecker:  
-That's an antenna. That's from the from the spacecraft itself.
+That's an antenna. That's from the spacecraft itself.
 
 [02:29:13] Caller 4:  
 Oh. Oh, okay. Oh, I see now. Okay. All right. Well, that's all. Thanks.

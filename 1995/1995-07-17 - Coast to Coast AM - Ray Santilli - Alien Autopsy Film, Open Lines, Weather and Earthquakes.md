@@ -337,7 +337,7 @@ What okay? What if we call the FDA chairman David Kessler a fascist tyrant? Does
 No, that's cool.
 
 [00:39:02] Caller 5 (Jerry):  
-Or Woody Allen as a as a disgusting misogynist. That.
+Or Woody Allen as a disgusting misogynist. That.
 
 [00:39:05] Art Bell:  
 That's cool too. There's a but there's it would take too long to explain, Jerry. But there's a public person, private person line. It's a very fine line. It's kind of a gray line, and so we tend to err on the side of caution when statements like that are made.
@@ -490,7 +490,7 @@ very frightening. Very frightening, and then we got China, possibly wanting to t
 matter of fact, Taiwan. I'm hearing rumors-just rumors, mind you-that there are State Department advisories going out, possibly shortly, advising against any American visiting China, communist China. Whoa! They arrested Wu. They're politically the relationship with China is deteriorating quickly, and I'm glad I went when I did because I've got a feeling they're going to close it up.
 
 [00:53:34] Caller 8 (Bryce):  
-Ah, yeah, we shouldn't have the relations we do with them business-wise with their with their regime? It was expedient back when we're you know we were playing you know the political geopolitical game with Russia and such, but not anymore.
+Ah, yeah, we shouldn't have the relations we do with them business-wise with their regime? It was expedient back when we're you know we were playing you know the political geopolitical game with Russia and such, but not anymore.
 
 [00:53:49] Art Bell:  
 I tend to agree with you, sir. Thank you. And we resumed full diplomatic relations with Vietnam as well. The argument there, the arguments there, are much the same as they are for China, and I am I do find the arguments for keeping a door open compelling. But I'm telling you, the situation in China is deteriorating quickly. East of the Rockies, you're on the air. Hi.
@@ -831,7 +831,7 @@ He included marijuana in there.
 I'm afraid so. Yes.
 
 [01:05:59] Caller 13 (Jeff):  
-But he didn't say any of the any of the other uses of it besides, besides it's getting high.
+But he didn't say any of the other uses of it besides, besides it's getting high.
 
 [01:06:08] Art Bell:  
 Well, that's true. His only concern with regard to the referendum is on the use of drugs as drugs, not paper products or clothing or wood products or anything else.
@@ -1019,7 +1019,7 @@ My myself, I've had some strange occurrences, and I'm not gonna go out and say I
 Yes.
 
 [01:12:29] Caller 15:  
-But I've had some occurrences where, for instance, I had a former girlfriend, and I'd go and see her at her house, and it got it got to the to the point that I couldn't even go over there at night because just to walk down the street that she lived on was just totally bizarre, and you know it was. It you could feel it. It was. It was weird. Maybe there was something there.
+But I've had some occurrences where, for instance, I had a former girlfriend, and I'd go and see her at her house, and it got it got to the point that I couldn't even go over there at night because just to walk down the street that she lived on was just totally bizarre, and you know it was. It you could feel it. It was. It was weird. Maybe there was something there.
 
 [01:12:56] Art Bell:  
 Maybe you were feeling guilty.
@@ -1340,7 +1340,7 @@ Okay. Can I add one more thing, really quick?
 Sure.
 
 [01:22:50] Caller 19 (Roy):  
-Okay. The- what I did receive from my, from my friend who has he's the director of the UFO Audio Video Clearinghouse in California.
+Okay. The- what I did receive from my friend who has he's the director of the UFO Audio Video Clearinghouse in California.
 
 [01:23:00] Art Bell:  
 Right.
@@ -1560,7 +1560,7 @@ Well, I didn't get a very- you know, you see a really good movie, and at the end
 Yeah.
 
 [01:40:12] Caller 22 (Wayne):  
-And I kind of got that kind of feeling that after this one because of well, you know, the black guy that's on there, he's portrayed as a as a racist against white people, and or white people messed up black people.
+And I kind of got that kind of feeling that after this one because of well, you know, the black guy that's on there, he's portrayed as a racist against white people, and or white people messed up black people.
 
 [01:40:29] Art Bell:  
 Well, now don't tell us the whole plot.
@@ -1822,7 +1822,7 @@ Well, they just want to put it to rest once and for all whether or not it was re
 Uh-huh. So, and I feel the same about Warren Christopher as you do.
 
 [01:51:33] Art Bell:  
-Really? I- there's something about that guy. God, he's just, he's just nothing but a mouthpiece, a tool. It's like he has no original thought. What he says about Bosnia makes me sick. Our policy about Bosnia makes me sick. I suppose you could say he's saying what he should say. It's what the president feels, but it's disgusting.
+Really? I- there's something about that guy. God, he's just nothing but a mouthpiece, a tool. It's like he has no original thought. What he says about Bosnia makes me sick. Our policy about Bosnia makes me sick. I suppose you could say he's saying what he should say. It's what the president feels, but it's disgusting.
 
 [01:51:58] Caller 26 (Casey):  
 Looks like Charlie Chan to me.
@@ -1837,7 +1837,7 @@ Yes, that's Kearney. That's northeast of here. I live in Kansas City North, whic
 Somehow, I would have been happier had they not found a thing.
 
 [01:52:16] Caller 26 (Casey):  
-Well, they had a lead shield. It was down about four feet. They had to, they had to get that out, and then they went on down six feet where they found this casket, and they did show the two handles, but the rest of it had fallen in on top of itself.
+Well, they had a lead shield. It was down about four feet. They had to get that out, and then they went on down six feet where they found this casket, and they did show the two handles, but the rest of it had fallen in on top of itself.
 
 [01:52:31] Art Bell:  
 Well, they need, they need Geraldo Rivera there to open it all up. Thank you very much for the call. You remember that? When, when Geraldo opened up that, whatever it was, secret something or another, and there was a whole bunch of absolutely nothing in there.
@@ -2459,7 +2459,7 @@ No, I don't think he really cares too much about the story. I mean, we found him
 I heard you were originally after some Elvis Presley early footage or something, and then stumbled into this. Is that what you're saying?
 
 [02:25:27] Ray Santilli:  
-Yeah. Well, firstly, I mean, what happened was that we were doing a documentary based on you know the early movement of rock and roll and the influences that it had and on society and what concern there was in America about rock and the damage rock and roll was was doing to the to the youth of the day. And we purchased some footage from a guy that was a freelance cameraman in '55, and you know he shot some relevant footage. And you know when we bought the footage from him, he then explained that prior to '52 he worked in the military, and then he relayed the story of Roswell. I mean, at the time we didn't have a clue what Roswell was all about, but you know when someone says to you that they've got an alien autopsy even if you think it's ridiculous, you you know want to go and have a look at it, which is what we did.
+Yeah. Well, firstly, I mean, what happened was that we were doing a documentary based on you know the early movement of rock and roll and the influences that it had and on society and what concern there was in America about rock and the damage rock and roll was was doing to the youth of the day. And we purchased some footage from a guy that was a freelance cameraman in '55, and you know he shot some relevant footage. And you know when we bought the footage from him, he then explained that prior to '52 he worked in the military, and then he relayed the story of Roswell. I mean, at the time we didn't have a clue what Roswell was all about, but you know when someone says to you that they've got an alien autopsy even if you think it's ridiculous, you you know want to go and have a look at it, which is what we did.
 
 [02:26:11] Art Bell:  
 You bet.
@@ -2477,7 +2477,7 @@ Yeah.
 First of all, it was you know somehow the pictures got out onto the internet worldwide. A few of the still photographs, and people said, "Aha, look at that curly phone cord." Well, they didn't have a curly phone cord in 1945, but that's not true, is it? They did.
 
 [02:27:22] Ray Santilli:  
-Yeah, and when the when the stills were first released, there was a great deal of fuss about the telephone that was in the picture, and then I think someone traced the cord down to 1939.
+Yeah, and when the stills were first released, there was a great deal of fuss about the telephone that was in the picture, and then I think someone traced the cord down to 1939.
 
 You know, there was the thing. The things about this film that seems to have bothered most people. Firstly, that the creatures are all female. That seems to have upset quite a few people.
 
@@ -2674,7 +2674,7 @@ Yeah, I mean, obviously, people should be skeptical when they first see the film
 All right.
 
 [02:38:22] Ray Santilli:  
-I, you know, fortunately, I have the advantage of dealing with the with the guy that shot it. So, you know, the information I have is first hand. However, the information most other people get is second hand.
+I, you know, fortunately, I have the advantage of dealing with the guy that shot it. So, you know, the information I have is first hand. However, the information most other people get is second hand.
 
 [02:38:34] Art Bell:  
 East of the Rockies, you're on the air with Ray Santilli in London. Hi.
@@ -3229,7 +3229,7 @@ Well, I, I felt it was kind of, I don't know, anticlimactic. I guess I was, I wa
 [03:01:23] Art Bell:  
 Well, I know, but all right, sir. Thank you. But see, first of all, it's a female, so that was not obvious in the photograph. Second of all, I would think you would find that compelling the other way around. Shouldn't there be nipples? Should the eyes be that large? They're nearly double size. No, the ear is that small. No, six digits on each hand and each foot. I mean, give me a break. I found that I, my assessment of these photographs is that. Well, I guess I guess that's what makes the world go round.
 
-Everybody, it hits everybody a little differently. People in the UFO community, ufologists, had a certain expectation of what it should be. I think for those people, they've had a very hard time accepting the this film and these stills. I have not, and I don't know that I'm any more objective. Maybe I am a little more objective because I've always held myself a little bit out. You know, I'm not I'm not a total believer. I'm not a guy who says they are here. They're absolutely here. I know they are. I don't know that, but somehow in my mind, if they do exist, I always thought they might look just about like what I saw in that photo. We'll be back.
+Everybody, it hits everybody a little differently. People in the UFO community, ufologists, had a certain expectation of what it should be. I think for those people, they've had a very hard time accepting the this film and these stills. I have not, and I don't know that I'm any more objective. Maybe I am a little more objective because I've always held myself a little bit out. You know, I'm not a total believer. I'm not a guy who says they are here. They're absolutely here. I know they are. I don't know that, but somehow in my mind, if they do exist, I always thought they might look just about like what I saw in that photo. We'll be back.
 
 [03:04:16] Art Bell:  
 If you just happen to join us, too bad you missed a interview with Ray Santilli, who's got the Roswell, the alleged Roswell film, an absolutely amazing film based on these stills that I have, and I weaseled permission. Weaseled is the right word. To publish them in our newsletter, and by gosh, he gave permission. So expect those five photographs to publish in our next newsletter. I'll be zinging them up to the publisher later today.

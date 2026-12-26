@@ -2732,7 +2732,7 @@ Do we really want to be you know affecting them by doing what we're going to be 
 Well, it could be looked at two ways, couldn't it? One would be that you would you would bolster the morale of those there because you would you'd be demonstrating there's life that goes on beyond this one.
 
 [02:37:04] Brendan Cook:  
-Yes, that's true unless, like you mentioned before, that some of the some of the people that might be there would be the ones who think that this is something that shouldn't be happening
+Yes, that's true unless, like you mentioned before, that some of the people that might be there would be the ones who think that this is something that shouldn't be happening
 
 [02:37:15] Art Bell:  
 right now, or they take it the way I do.

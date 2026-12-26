@@ -252,7 +252,7 @@ Mm-hmm.
 And as soon as I raised up to go, bam! That's when I went out.
 
 [00:11:56] Art Bell:  
-Just at the very moment, common sense overtook you. Now, in the in the movie, it showed this bolt of light that came down and literally threw you up in the air. Is that is that accurate or is that dramatic license?
+Just at the very moment, common sense overtook you. Now, in the movie, it showed this bolt of light that came down and literally threw you up in the air. Is that is that accurate or is that dramatic license?
 
 [00:12:12] Mike Rogers:  
 What they did there in the movie didn't quite look the way it actually happened. In fact, the movie didn't make it quite dramatic enough. The movie did some things that were a little a little exaggerated. In other places, they under-exaggerated, and that's one of the places where the movie didn't make it as dramatic as it was in real life. The thing that hit Travis, whatever it was, was so powerful that it blew him back like an explosion. It didn't it didn't gently lift him up and throw him back like that. It it was his going backwards was the result of a very hard blast of some kind. I've described it many times as like a hand grenade going off in front of him, and he was blown backwards, literally.
@@ -261,7 +261,7 @@ What they did there in the movie didn't quite look the way it actually happened.
 Wow. And Travis, is that where your immediate memory ends? In other words, were you out cold?
 
 [00:13:05] Travis Walton:  
-Yeah, I just I just kind of felt a numbing sort of a shock, but but it just I was out instantly.
+Yeah, I just kind of felt a numbing sort of a shock, but but it just I was out instantly.
 
 [00:13:11] Art Bell:  
 Out instantly. All right. Then at this point we shift back to you, Mike. There he is laying on the ground. Looks like he's been blown up by something, and that's when the panic hit the van. I guess with you guys, at least that's what the way they showed it in the movie, and I can imagine that's the way it was. What did you guys think?
@@ -541,7 +541,7 @@ That was done several times in the movie because the movie involved a lot more c
 Well, there was one point there where I guess just before the law arrived, you said, look, we're going to stick with our story, or somebody said we're going to stick with our story. Was there a general agreement to do that?
 
 [00:31:24] Mike Rogers:  
-Well, it's funny. I think the movie was trying to play kind of a murder mystery type thing to the to the audience.
+Well, it's funny. I think the movie was trying to play kind of a murder mystery type thing to the audience.
 
 [00:31:32] Art Bell:  
 Oh,
@@ -805,7 +805,7 @@ Ooh, that's a big process.
 Yeah, the examiner really went through a day there.
 
 [00:50:40] Art Bell:  
-And then they kind of at the at the end of that day they said, well, everybody seemed to be telling the truth, and there was one inconclusive. Would you say is Dalis? I want to clear something up about Dalis. Before go on, Travis, Dalis had a cut on his hand.
+And then they kind of at the end of that day they said, well, everybody seemed to be telling the truth, and there was one inconclusive. Would you say is Dalis? I want to clear something up about Dalis. Before go on, Travis, Dalis had a cut on his hand.
 
 [00:50:54] Travis Walton:  
 No,
@@ -838,7 +838,7 @@ There was no National Enquirer in the truck that day, you know.
 Oh, really? Now, see, that had I been you, Travis, or or you, Mike, I'd have been really angry about that because the clear implication was you guys were sitting around the truck yucking it up, drinking some beer or some, and read this story and decided to perpetrate a hoax. That was the clear implication, wasn't it?
 
 [00:51:47] Travis Walton:  
-Yeah, well, you know that was the reason they threw that in there was to add suspicion, and the and the movie, you know, ignored a lot of you know corroborating evidence and and threw in a lot of suspicious things that never really even happened.
+Yeah, well, you know that was the reason they threw that in there was to add suspicion, and the movie, you know, ignored a lot of you know corroborating evidence and and threw in a lot of suspicious things that never really even happened.
 
 [00:52:01] Art Bell:  
 Yeah, but that one would have made me angry. Would have made me angry because it cast doubt on all of your characters.
@@ -1616,7 +1616,7 @@ Well, I work at not letting it. You know, when somebody brings it up, I never br
 I can't blame you. Are are the two of you now close? Would you would you both say you're close since it or what?
 
 [01:36:34] Travis Walton:  
-Well, we were close, you know, prior to the incident, and you know we had a falling out in the in the interim, but we've kind of passed things up and we're getting, you know, to where we. More like it was before.
+Well, we were close, you know, prior to the incident, and you know we had a falling out in the interim, but we've kind of passed things up and we're getting, you know, to where we. More like it was before.
 
 [01:36:50] Art Bell:  
 Were you really close friends?
@@ -1682,7 +1682,7 @@ Yeah.
 The movie did a lot for it too.
 
 [01:39:26] Travis Walton:  
-And it's partly a personal thing. You know, a lot of people that I meet, very often remark that you know they're skeptical, but after meeting me, it it changes them. I mean, all of the actors in the in the movie, you know, said the same sorts of things.
+And it's partly a personal thing. You know, a lot of people that I meet, very often remark that you know they're skeptical, but after meeting me, it it changes them. I mean, all of the actors in the movie, you know, said the same sorts of things.
 
 [01:39:42] Art Bell:  
 Well, it seems to me as though the real story, as you two have told it tonight, is to me a lot more convincing and a lot less trying to throw doubt in the mind of the audience than the movie. I mean, they threw doubt at several places with the tabloid newspaper that never happened. All the rest of it. When you when you guys sat down and you watched that movie for the first time, how would you describe your feelings after seeing it? Were you were you amused, upset, angry?
@@ -1951,7 +1951,7 @@ Sure.
 And the other guys, they didn't seem to be looking back right at first. I looked back at them, and I was looking at these blank faces on these guys. I don't know if they were scared because of the way I was driving, or you know, keeping their eyes glued to the road in front of them, or what.
 
 [01:57:23] Art Bell:  
-All right, in the in the movie Fire in the Sky, they showed a totally frantic drive, bumping up and down, crashing nearly into things, just really applying the pedal to the metal and trying to get the hell out of there as fast.
+All right, in the movie Fire in the Sky, they showed a totally frantic drive, bumping up and down, crashing nearly into things, just really applying the pedal to the metal and trying to get the hell out of there as fast.
 
 [01:57:37] Mike Rogers:  
 Well, that is a very accurate scene of all the things that they did in the film to detract a little from the actual reality of what happened. That was something that was almost identical to what really did happen. That's the way it really was. I mean, we-I literally flew down that road, and it was-it was a rougher road than they showed in the film, and there was these humps in the road, and I kept hitting them and flying over them and crashing down on the, you know, on the other side. And I mean, the UFO had scared the hell out of us. I'm sure this drive was scaring them too.
@@ -2088,7 +2088,7 @@ Right. Yeah, we pretty much walked all over him. By then, I mean, you know, we w
 Sure, of course not.
 
 [02:09:58] Mike Rogers:  
-The point is, is that they couldn't find his tracks anywhere in any of the roads or anywhere up and down there. They couldn't find any any part of him, no lead of any kind. But they were skeptical, you know. They hadn't seen what we'd seen, and the sheriff seemed to be somewhat fair about it. In fact, him coming out there the way he did, right from Holbrook, there on such short notice, in the in the early evening like that, was kind of unusual. But
+The point is, is that they couldn't find his tracks anywhere in any of the roads or anywhere up and down there. They couldn't find any any part of him, no lead of any kind. But they were skeptical, you know. They hadn't seen what we'd seen, and the sheriff seemed to be somewhat fair about it. In fact, him coming out there the way he did, right from Holbrook, there on such short notice, in the early evening like that, was kind of unusual. But
 
 [02:10:25] Art Bell:  
 Well, now what was his attitude? You said it was sheriff. Now look, you know, our buddy Travis ran out. He got under this flying saucer and it zapped him. That automatically sounds a little suspicious.
@@ -2372,7 +2372,7 @@ Well, you know, it's kind of hard to explain the incredible fear. You know, I wa
 No, look, I do understand. I think it would be what your parents kind of fear myself. I mean, just so totally alien, no pun intended, that you would you'd you'd be out of your mind.
 
 [02:30:17] Travis Walton:  
-Yeah. Well, I came to a to a room eventually, a short distance, and looking in, it was empty, except for this large chair, small chair, but on the opposite side of the room there were outlines, rectangles that I took to possibly be doorways. You know, so I was thinking, well, maybe I could go over and open one of these and get out. So, when I first entered the room, I kind of sidled around to the side, you know, because I couldn't see if there was someone sitting in this chair. When I got around to where I could see that it was empty, I started towards it, and then a very strange thing started to happen. The room darkened, and at first, you know, I didn't connect this to my motion. I thought I looked around to see if there was someone doing this, but I stepped back, and and the darkening effect diminished and moved forward and increased. And I quickly figured out that it had to do with my position. The closer to the center of the room that I got, the darker it came became, and I saw these points of light all around me, on the floor, walls, ceiling, resembling stars. Wow. And. figured out pretty quick, you know, that this could be, was a projection or a map or some kind of a thing. It might even be where where I was at. You know, I didn't know. But
+Yeah. Well, I came to a room eventually, a short distance, and looking in, it was empty, except for this large chair, small chair, but on the opposite side of the room there were outlines, rectangles that I took to possibly be doorways. You know, so I was thinking, well, maybe I could go over and open one of these and get out. So, when I first entered the room, I kind of sidled around to the side, you know, because I couldn't see if there was someone sitting in this chair. When I got around to where I could see that it was empty, I started towards it, and then a very strange thing started to happen. The room darkened, and at first, you know, I didn't connect this to my motion. I thought I looked around to see if there was someone doing this, but I stepped back, and and the darkening effect diminished and moved forward and increased. And I quickly figured out that it had to do with my position. The closer to the center of the room that I got, the darker it came became, and I saw these points of light all around me, on the floor, walls, ceiling, resembling stars. Wow. And. figured out pretty quick, you know, that this could be, was a projection or a map or some kind of a thing. It might even be where where I was at. You know, I didn't know. But
 
 [02:31:41] Art Bell:  
 Had you concluded, by the way, at this point that you were on a ship?
@@ -2590,7 +2590,7 @@ Do you think at that point he wanted to blow away the movie? In other words, he 
 No,
 
 [02:45:34] Travis Walton:  
-You know what I think he wanted at that time. He wanted answers. You know, he had learned enough about digging into this with a new investigation to know that all the things that he'd been thinking before weren't accurate, and so to just put the final degree on his on his investigation, he just wanted to close close out with that.
+You know what I think he wanted at that time. He wanted answers. You know, he had learned enough about digging into this with a new investigation to know that all the things that he'd been thinking before weren't accurate, and so to just put the final degree on his investigation, he just wanted to close close out with that.
 
 [02:45:55] Art Bell:  
 So at this point, he was beginning to break with Phil Klass and saying, "Come on, folks, there's more to this than than you're saying."
@@ -2745,7 +2745,7 @@ Well, apparently there's more that that there was just too dangerous to get to.
 Too dangerous.
 
 [02:55:50] Travis Walton:  
-Well, there was a there was a post hypnotic suggestion or a block or you know some of the people present thought it might be my own fears, but for whatever reason I felt that I would die if if regression continued any deeper. So you know they backed off on that.
+Well, there was a post hypnotic suggestion or a block or you know some of the people present thought it might be my own fears, but for whatever reason I felt that I would die if if regression continued any deeper. So you know they backed off on that.
 
 [02:56:08] Art Bell:  
 Commonly known as a block. In other words, the fellow who was doing it, I believe according to the book, said, "This is too dangerous. Here is where we stop."
@@ -2811,7 +2811,7 @@ Wow.
 I didn't know what to make of it at the time, and and of course we had this thing to do. We had to do an interview on the spot and whatnot, and we were in the snow, and and we had to leave as soon as we got done.
 
 [02:59:14] Art Bell:  
-Let me ask you the timber that was in the area that was unaffected by the by the area where Travis was hit, how tall was that, and how many years of growth would that represent?
+Let me ask you the timber that was in the area that was unaffected by the area where Travis was hit, how tall was that, and how many years of growth would that represent?
 
 [02:59:28] Mike Rogers:  
 I don't know specifically what you mean.
@@ -3116,7 +3116,7 @@ Well, you know, I finally did had an opportunity to learn about these departures
 I see.
 
 [03:21:47] Travis Walton:  
-And you know, it was always something that I've had strong reservations about. It put me in a difficult position, you know. You know, it's not my job to get out there and trash my own movie. I can tell you, I wish that they had stuck to the to the facts. And
+And you know, it was always something that I've had strong reservations about. It put me in a difficult position, you know. You know, it's not my job to get out there and trash my own movie. I can tell you, I wish that they had stuck to the facts. And
 
 [03:22:08] Art Bell:  
 Plus, of course, you were there with the actors, and you wouldn't want to insult any of them, I'm sure. But mentally, you must have done a kind of a double take a couple times.

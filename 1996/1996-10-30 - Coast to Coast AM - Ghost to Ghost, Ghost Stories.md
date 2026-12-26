@@ -2272,7 +2272,7 @@ Essex Junction, Vermont. All right. Welcome to the program.
 [01:58:57] Caller 25:  
 My story was really creepy because I never believed in it. My best friend and I got to be real close when we were growing up, and this happened in Connecticut. And his father was killed, and after that, it was probably two or three months after that. He told me one day that he thought that somebody was watching him. That he would see a man like across the street, or if he was in a store, he could see a man outside on the street across the street watching him. And I, you know, I said, "Well, you're you're out of your mind," or "Have you ever told anybody? You know, call the cops or anything?" And he said, "No." He was a pretty conservative kid. We were about 17 at the time, and one day, and this this kept happening more frequently. It wouldn't happen just once a month. Sometimes it was happening two, three times a month, and sometimes it was happening once a week.
 
-And one day, I went over to his house, and he was. I walked through the door, and went into the kitchen, and he was sitting at the kitchen table, talking to a guy, and I just I just saw this guy for an instant, and my friend looked at me, and when we both walked to where this guy was sitting, he wasn't sitting there anymore.
+And one day, I went over to his house, and he was. I walked through the door, and went into the kitchen, and he was sitting at the kitchen table, talking to a guy, and I just saw this guy for an instant, and my friend looked at me, and when we both walked to where this guy was sitting, he wasn't sitting there anymore.
 
 [02:00:37] Art Bell:  
 Just gone.
@@ -3074,7 +3074,7 @@ And well, I never detected anything really funny about the house except for one 
 Huh.
 
 [02:33:52] Caller 34 (Jenny):  
-And this wasn't so odd, but the candle just blew out, went out. But five minutes, I just I just sat there because I was taking the bath, and I said whatever, whatever, no big deal.
+And this wasn't so odd, but the candle just blew out, went out. But five minutes, I just sat there because I was taking the bath, and I said whatever, whatever, no big deal.
 
 [02:34:02] Art Bell:  
 Yeah.
@@ -3776,7 +3776,7 @@ Battlefields. Earlier, we talked about the island of Okinawa.
 Right.
 
 [03:08:22] Art Bell:  
-It's a, it's a haunted island, sir. I can tell you, places where many, many people have died violently, unexpectedly. Yeah. They're haunted. That's all there is to it.
+It's a haunted island, sir. I can tell you, places where many, many people have died violently, unexpectedly. Yeah. They're haunted. That's all there is to it.
 
 [03:08:33] Caller 44 (Jeff):  
 It was astounding.

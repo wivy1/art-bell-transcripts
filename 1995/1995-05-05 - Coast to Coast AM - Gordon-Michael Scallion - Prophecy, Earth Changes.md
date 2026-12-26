@@ -76,7 +76,7 @@ So very, very, very linear world kind of a job.
 Sure, real world job, and in that regard, our lives, your life, and my life have so many parallels. It's striking in our early life, but then at some point, and I'm remembering vaguely this story. But you were in the middle of cutting some kind of big business deal, all right? And you were giving an address to a group of businessmen, and that's where it all began, huh?
 
 [00:03:54] Gordon-Michael Scallion:  
-It began at a at a meeting. I used to work very very hard for short periods of time, trying to put together packages for schools in particular. This one was a school, and then the package would make me enough money where I could afford to then just go sailing for six months. So I would I would work around the clock very hard for three to four months, and then then go sailing for as long as the money would last me.
+It began at a meeting. I used to work very very hard for short periods of time, trying to put together packages for schools in particular. This one was a school, and then the package would make me enough money where I could afford to then just go sailing for six months. So I would I would work around the clock very hard for three to four months, and then then go sailing for as long as the money would last me.
 
 And in the process of a presentation, and the deal was a was well over $250,000 of sales, of which a very large percentage would have gone to me.
 
@@ -86,7 +86,7 @@ And I and and so it's important that people understand. Here you were in right i
 [00:04:51] Gordon-Michael Scallion:  
 Finish it and and then and then load up with load the sail, load up and just just head off to the Tortugas or somewhere in the islands.
 
-And in the middle of the presentation, just at the point where I was starting to get down to the final part of the presentation. And by the way, this was almost this was a shoo-in kind of a of a presentation. It was it was a foregone conclusion. I had solved the problems and it was just a formality. But in the middle of it, I lost my voice. It didn't crack. It didn't you know go erratic. It simply- It didn't get, it didn't get hoarse the way you do when you get a very bad cold or something like that. It truly actually stopped. It was like someone had removed my larynx from my throat.
+And in the middle of the presentation, just at the point where I was starting to get down to the final part of the presentation. And by the way, this was almost this was a shoo-in kind of a presentation. It was it was a foregone conclusion. I had solved the problems and it was just a formality. But in the middle of it, I lost my voice. It didn't crack. It didn't you know go erratic. It simply- It didn't get, it didn't get hoarse the way you do when you get a very bad cold or something like that. It truly actually stopped. It was like someone had removed my larynx from my throat.
 
 [00:05:42] Art Bell:  
 Could you even whisper?
@@ -106,7 +106,7 @@ So obviously, the people there would have thought this guy's having a stroke, pr
 [00:06:23] Gordon-Michael Scallion:  
 The person I was making the presentation to couldn't deal with it. He had recently gone through a problem in his family with a stroke. Relative had a stroke, and that relative was exhibiting some of the same symptoms. So he immediately said, "You know, let me call, let me call the hospital, let me call the ambulance." You know, and sure, I was making him more nervous because I was going into some kind of a mental shock, not necessarily a physical one. I just couldn't understand it.
 
-So, it got to the point after like a few minutes where he did pick up the phone and he called. He made a call to the emergency rescue, and I told him, you know, I ended up writing a note back and just try to calm him down. And anyways, I ended up at the at the hospital.
+So, it got to the point after like a few minutes where he did pick up the phone and he called. He made a call to the emergency rescue, and I told him, you know, I ended up writing a note back and just try to calm him down. And anyways, I ended up at the hospital.
 
 [00:07:22] Art Bell:  
 You were probably having a panic attack as well. What's known as you know increased heart rate, and clammy, sweating, other symptoms. It would have scared the hell out of me, and so that would have been, I'm sure, my response.
@@ -114,7 +114,7 @@ You were probably having a panic attack as well. What's known as you know increa
 [00:07:37] Gordon-Michael Scallion:  
 I don't recall all the symptoms of the time. I remember the panic at this stage, and I remember the fact that the thoughts in my mind was, "Is this a stroke?" I mean, I had no no physical problems while I was there, so it wasn't like I had a any kind of a known condition in the past. It was totally unknown to me.
 
- So I went into the hospital, and by this time, maybe an hour had gone by, and I was still in the same state. And they immediately had a doctor come in. An intern came in first, and a doctor came in, and they he did the eyes, ears, nose, and throat examination, and looked at me, and did some other kind of measurements, the normal workup that they do, and he would talk to me, and then I would write on a on a pad, you know, answers to his questions.
+ So I went into the hospital, and by this time, maybe an hour had gone by, and I was still in the same state. And they immediately had a doctor come in. An intern came in first, and a doctor came in, and they he did the eyes, ears, nose, and throat examination, and looked at me, and did some other kind of measurements, the normal workup that they do, and he would talk to me, and then I would write on a pad, you know, answers to his questions.
 
  And he said at the time, he said, "We're going to have to do some some studies on you." He says, "I, I don't see anything at this stage," he says, "that indicates anything." I believe they did an EKG and some other other kind of monitoring work.
 
@@ -130,7 +130,7 @@ Well, he was. I'm sure I was. I was stressful when I first came in. When I first
 Well, I would think if you couldn't speak, you know, if no sounds would come out, the last thing you would suspect would be mental, because it would seem absolutely physical, whether or not it was mental. It would certainly seem physical. So, you know, they did the test. They didn't find anything. I guess then what? They slammed you in the hospital for observation.
 
 [00:10:28] Gordon-Michael Scallion:  
-They they hooked me up, put a couple of IVs in each arm, put some kind of a monitor on me, and and set me up in a in a bed and turn the TV on. And so it was there, and so I was being monitored. I had these two IVs attached to either arm on either side of the bed, and some other cables on me. And you know, by this time it's probably 11 o'clock or so p.m. in the evening, and I'm just sitting sitting up in bed. And and I don't think I thought that I was having. I mean, it wasn't an original thought that I was going off the deep end until he until the doctor actually started asking questions about my background, my family, and whether or not I've ever had depression, and you know, and all these questions, you know,
+They they hooked me up, put a couple of IVs in each arm, put some kind of a monitor on me, and and set me up in a bed and turn the TV on. And so it was there, and so I was being monitored. I had these two IVs attached to either arm on either side of the bed, and some other cables on me. And you know, by this time it's probably 11 o'clock or so p.m. in the evening, and I'm just sitting sitting up in bed. And and I don't think I thought that I was having. I mean, it wasn't an original thought that I was going off the deep end until he until the doctor actually started asking questions about my background, my family, and whether or not I've ever had depression, and you know, and all these questions, you know,
 
 [00:11:22] Art Bell:  
 Had, had you, by the way?
@@ -248,7 +248,7 @@ The imagery would be very vague.
 Just before- we're coming to the bottom of the hour very quickly, but before we continue the story, I want to ask you this: as you think back on it now, did it seem to happen in real linear time, or when you think back on it, did it seem like a slow-motion thing?
 
 [00:19:39] Gordon-Michael Scallion:  
-There was there was absolutely no awareness of time. The only the only realization that I had at all was that the images went from the from the symbols to and they within an instant they all evaporated.
+There was there was absolutely no awareness of time. The only the only realization that I had at all was that the images went from the symbols to and they within an instant they all evaporated.
 
 [00:19:54] Art Bell:  
 All right, hold it right there. They all evaporated. We'll pick up right at that point when we come back, which we will.
@@ -269,13 +269,13 @@ I think a kid would have gone under the covers. Something happened like that to 
 [00:21:36] Gordon-Michael Scallion:  
 And then inside of the sphere, a figure started started to appear, and then for some strange reason, and I can remember this part probably more so than any other part of it, is that a calmness came over me. I can just remember that there was a calmness coming over me, and I can remember that there was a thought in my head at that time because right after this experience, I wrote down some notes of what I was experiencing because I figured I'm going to see the doctor in the morning. I've got to, and maybe it'll help him fix me. I tell him you know what I was experiencing.
 
-But I had this calmness, and I saw a woman's face begin to appear in the sphere, and I said, I know what this is. I said I I've got it. It's these IV bottles, the two IVs. I'm having some kind of a of a drug reaction.
+But I had this calmness, and I saw a woman's face begin to appear in the sphere, and I said, I know what this is. I said I I've got it. It's these IV bottles, the two IVs. I'm having some kind of a drug reaction.
 
 [00:22:32] Art Bell:  
 Sure.
 
 [00:22:33] Gordon-Michael Scallion:  
-To this, and this is what it is. And then I became even calmer, and I said, "Wow, this is, this is an interesting trip." And I can remember actually just getting into it. Now, whether that was, you know, my subconscious mind way of dealing with shock of just trying to convince myself it was something else, I really don't know. I just know that that this image appeared and it became the sphere became a woman, just her head, and it was a woman who was I've never seen before, haven't seen since. Probably reminded me of what we see for a school teacher, you know, your kindergarten or first grade school teacher that might have been in the in the 40s or 50s. Reminding me of that, had the silver gray hair, and I remember the hazel colored eyes and higher cheekbones, and and she had this oh the kind of a face that was like a teacher, somebody who somebody who you would pay attention to, and and her lips were moving, and I could hear her in my head, but not with my ears. And it took me a few seconds to realize what that was going on, and then I would flash back between all these IVs, the drugs in here really really cause you to hallucinate, And, and then she proceeded to tell me that that there was going to be great changes in my, my life and in the world, and that I should remember the things that she was she was telling me, and proceeded to tell me about about some things that were going to happen regarding natural disasters. And in the process of that, she would show me. She would say, "Now look," and then, as I was looking at the sphere, I would all of a sudden I would be looking at at the world from a high altitude, looking down at the world. And she said, "I want you to watch these changes in the world," and I would watch the United States just landmass changing. And then she said, "Now I want you to, to watch this." And so there was a series of these images that lasted. I know exactly how long because this started a little after eleven, and I remember the image ended just as I heard Ed McMahon say, "And here's Johnny." So I knew that you know,
+To this, and this is what it is. And then I became even calmer, and I said, "Wow, this is, this is an interesting trip." And I can remember actually just getting into it. Now, whether that was, you know, my subconscious mind way of dealing with shock of just trying to convince myself it was something else, I really don't know. I just know that that this image appeared and it became the sphere became a woman, just her head, and it was a woman who was I've never seen before, haven't seen since. Probably reminded me of what we see for a school teacher, you know, your kindergarten or first grade school teacher that might have been in the 40s or 50s. Reminding me of that, had the silver gray hair, and I remember the hazel colored eyes and higher cheekbones, and and she had this oh the kind of a face that was like a teacher, somebody who somebody who you would pay attention to, and and her lips were moving, and I could hear her in my head, but not with my ears. And it took me a few seconds to realize what that was going on, and then I would flash back between all these IVs, the drugs in here really really cause you to hallucinate, And, and then she proceeded to tell me that that there was going to be great changes in my, my life and in the world, and that I should remember the things that she was she was telling me, and proceeded to tell me about about some things that were going to happen regarding natural disasters. And in the process of that, she would show me. She would say, "Now look," and then, as I was looking at the sphere, I would all of a sudden I would be looking at at the world from a high altitude, looking down at the world. And she said, "I want you to watch these changes in the world," and I would watch the United States just landmass changing. And then she said, "Now I want you to, to watch this." And so there was a series of these images that lasted. I know exactly how long because this started a little after eleven, and I remember the image ended just as I heard Ed McMahon say, "And here's Johnny." So I knew that you know,
 
 [00:24:53] Art Bell:  
 11:30.
@@ -299,7 +299,7 @@ To this date, I have beaten that horse to a pulp.
 I'm sure.
 
 [00:25:24] Gordon-Michael Scallion:  
-I still do not know. My, my current theory is that it was something that I created in my in my subconscious or superconscious mind to open me up or to just get my attention. You know...
+I still do not know. My, my current theory is that it was something that I created in my subconscious or superconscious mind to open me up or to just get my attention. You know...
 
 [00:25:41] Art Bell:  
 Maybe to throw some kind of switch.
@@ -311,7 +311,7 @@ Yeah, but I don't know. You know, I I thought, is this a, this kind of spirit th
 Well, are, are these things that you likely would have conjured up yourself under any other circumstance, Michael?
 
 [00:26:14] Gordon-Michael Scallion:  
-I don't think so. Think if I was going to conjure up anything, it might be a you know a destructive thing for me would be you know I'd be out sailing and I hit a bad storm, which you know I I did I did sail through a through a tropical storm once with hurricane velocity winds and I know what that was like. That might be you know something that would sure
+I don't think so. Think if I was going to conjure up anything, it might be a you know a destructive thing for me would be you know I'd be out sailing and I hit a bad storm, which you know I I did I did sail through a tropical storm once with hurricane velocity winds and I know what that was like. That might be you know something that would sure
 
 [00:26:33] Art Bell:  
 Terrifying
@@ -364,7 +364,7 @@ Okay, the progression then was to healing, and if you would again tell that stor
 Yeah, for for the very next day was probably my first experience with healing, though I didn't know it for several months, and that's when I left the hospital. I saw a man who was going into the hospital, obviously for some kind of treatment, and and a man was was standing outside who had a dog. I remember was an Irish setter dog, and I remember seeing colors around the man that that were very muted colors, very very muted, and not a lot of life around these guys. And yet the dog was full of bright colors, and his owner, I remember, was full of bright colors. And I said, "My God, I lost my voice. Now I'm losing my vision."
 
 [00:30:33] Gordon-Michael Scallion:  
-So that was the first first kind of you know thing that indicated to me that there was something else. And I learned a couple years later that when that that ability was was there all the time, it wasn't there now and then. Like the visions would come and go, but the but the ability to see auras happened at that time and just stayed. And after a period of time, I learned what that was about, and that my very first experience with all of the phenomena that was going on was with healing.
+So that was the first first kind of you know thing that indicated to me that there was something else. And I learned a couple years later that when that that ability was was there all the time, it wasn't there now and then. Like the visions would come and go, but the ability to see auras happened at that time and just stayed. And after a period of time, I learned what that was about, and that my very first experience with all of the phenomena that was going on was with healing.
 
 [00:31:03] Art Bell:  
 How did you begin to relate auras that you would see or things that you were able to diagnose? In other words, that ability that now apparently existed in you. How other than what you know at the hospital? How did you start to put it all together?
@@ -406,7 +406,7 @@ It was the same kind of a vision, except this vision was very specific to him. M
 Wow.
 
 [00:35:41] Gordon-Michael Scallion:  
-And so I don't know how that part of it came out, but he knew. I mean, he, he knew and he did it. And they left. And, and then I saw him again about two three months later they stop by and I and I immediately noticed the difference in his in his aura at that time, and he came in, and I remember joking. I remember saying, "Looks, looks like he decided to stay," is what I said to him.
+And so I don't know how that part of it came out, but he knew. I mean, he, he knew and he did it. And they left. And, and then I saw him again about two three months later they stop by and I and I immediately noticed the difference in his aura at that time, and he came in, and I remember joking. I remember saying, "Looks, looks like he decided to stay," is what I said to him.
 
 And, and that started the healing process for me, which which lasted up until 1991, and and at that time, all of the healing work that I had done from, from, from '82 to, to '91 stopped. It just stopped abruptly.
 
@@ -420,7 +420,7 @@ We started to just to see people and people, you know, started sending other peo
 And
 
 [00:37:01] Gordon-Michael Scallion:  
-And it also was helping me because what it was saying is that this thing that I was seeing as a as a negative thing maybe isn't negative after all.
+And it also was helping me because what it was saying is that this thing that I was seeing as a negative thing maybe isn't negative after all.
 
 [00:37:11] Art Bell:  
 Had positive applications. Yeah, and so
@@ -468,7 +468,7 @@ And to give alternative, you know, remedies for treatment. That went away, and w
 Wow.
 
 [00:42:33] Gordon-Michael Scallion:  
-It was a it was a kaleidoscope,
+It was a kaleidoscope,
 
 [00:42:37] Art Bell:  
 Almost like a satellite imagery.
@@ -533,7 +533,7 @@ But I have since realized is that there's this thing called free will, and that 
 Okay, well, early on when you began to have those kinds of visions, now obviously, or I would imagine at that time, you didn't go public. You probably watched the visions, and did you begin to keep score in your own mind? In other words, as you saw these things either occur or not occur, you must have been kind of keeping score and trying to figure out in your own mind what the right thing to look at was.
 
 [00:48:15] Gordon-Michael Scallion:  
-I I was when I was doing individuals, I was keenly aware of imagery because, for example, I would see three screens on a person. It might be showing some kind of a of a unbalance in a person.
+I I was when I was doing individuals, I was keenly aware of imagery because, for example, I would see three screens on a person. It might be showing some kind of a unbalance in a person.
 
 [00:48:28] Art Bell:  
 Yes.
@@ -619,7 +619,7 @@ The screen shows a series of changes to the United States that begin with the We
 [00:56:00] Gordon-Michael Scallion:  
 And the magnitudes would be six and seven, and and those things did come to pass. And then the the third one has not occurred yet. I felt for a while that Northridge, we knew and we had forecast that a quake was going to occur in January, but it did not occur in the epicenter area that I had forecast.
 
-Which which the next major quake I see is in California in the in the Palm Springs area. Originally was about a hundred mile radius, and I now feel it a little tighter. I see it about a fifty mile radius of Palm Springs.
+Which which the next major quake I see is in California in the Palm Springs area. Originally was about a hundred mile radius, and I now feel it a little tighter. I see it about a fifty mile radius of Palm Springs.
 
 [00:56:32] Art Bell:  
 That close.
@@ -674,7 +674,7 @@ Right?
 [01:01:31] Gordon-Michael Scallion:  
 But weather is going to be ongoing. And what's happened is that the mechanism that's driving all of these changes is due to a change internal to the Earth. The the Earth's core itself, I believe, is shifting its position, and it's modifying weather patterns.
 
-I did a report several years ago that I believe that in the Pacific, especially around Easter Island, a large area of volcanism is occurring, and I believe that that's also what creates El Niños. And I believe it. Then that's one place in the world. There's another place in the in the Indian Ocean where I believe it's also occurring, not too far from Sri Lanka, in fact. And I think that that those mechanisms are altering weather patterns. We're also seeing fluctuations in the magnetic field. We know that it's not stable.
+I did a report several years ago that I believe that in the Pacific, especially around Easter Island, a large area of volcanism is occurring, and I believe that that's also what creates El Niños. And I believe it. Then that's one place in the world. There's another place in the Indian Ocean where I believe it's also occurring, not too far from Sri Lanka, in fact. And I think that that those mechanisms are altering weather patterns. We're also seeing fluctuations in the magnetic field. We know that it's not stable.
 
 So these are these are the driving forces, and we're going to just see a lot more of this. This is this is not going to be a one-shot deal. We can expect to see this on a weekly basis from this time forward. There'll be some form of weather phenomena ongoing.
 
@@ -696,7 +696,7 @@ Yes. And this is going to turn to the social aspect for a second. But I've been 
 [01:04:23] Gordon-Michael Scallion:  
 It's an exponential thing. As my prophecies were that in 1990, that it would begin the cycle. Actually, '89 would begin the cycle. That each year there would be about a magnitude 10 increase on on various, which I would call energy dynamics. That the reaction of the Earth, which it's like a train pulling out of a station. It has a lot of weight to pull, and it chugs along, and it and it gets moving, and as it gets moving, it gets faster and faster and faster.
 
-So what you are referring to as the quickening, I referred to as a as a planetary energy release that's going on. And this release, you you can't do anything in the physical Earth without an effect in all of us. We're we're so we're so tied into it.
+So what you are referring to as the quickening, I referred to as a planetary energy release that's going on. And this release, you you can't do anything in the physical Earth without an effect in all of us. We're we're so we're so tied into it.
 
 You know, I I wish that everybody could see the colors that that I see because what you would see would be whatever colors we have on our body is on the earth, and you can see the direct relationship. We know, for example, that all of the minerals that we have on our body are found in the earth.
 
@@ -800,7 +800,7 @@ The first thing, first thing that I see that happens is that it's a vertical thr
 
 The first impact that I that I can actually hear and see in the vision is that I saw a shuddering. It was almost like a shuddering, a calmness, and then I noticed that there was glitter in the streets, and I realized that it was glass that was totally covering automobiles that were parked in the city of Los Angeles. And we realized what had happened is that the glass windows had popped out of the skyscrapers and came crashing down, and it literally filled the street.
 
-I then noticed that the that the portions of the Imperial Valley literally were flooded. That water had come in. That the landmass had shifted so significantly and cracked. The elevations had changed and literally detoured water places around. There wasn't- I'm not sure if it was a secondary quake that happened later or after, but I observed- In fact, I observed the up in San Francisco. I observed the the Golden Gate that being damaged, and again I wasn't sure from this vision whether it was as a result of this quake or whether there was one that followed it.
+I then noticed that the portions of the Imperial Valley literally were flooded. That water had come in. That the landmass had shifted so significantly and cracked. The elevations had changed and literally detoured water places around. There wasn't- I'm not sure if it was a secondary quake that happened later or after, but I observed- In fact, I observed the up in San Francisco. I observed the the Golden Gate that being damaged, and again I wasn't sure from this vision whether it was as a result of this quake or whether there was one that followed it.
 
 [01:14:11] Art Bell:  
 But you actually saw the Golden-
@@ -1053,7 +1053,7 @@ I've seen it about 1,800 years out, and then it and then at that time it stopped
 We're not.
 
 [01:39:56] Gordon-Michael Scallion:  
-I don't know that. The visions I basically see at that time is, it's like a calmness. It's almost like I just haven't gotten that information, and and I don't know what it means. I don't believe, you know, that civilization has stopped. I think it's just it's just been the upper limit. For example, 10 years ago, I only saw to the turn of the century.
+I don't know that. The visions I basically see at that time is, it's like a calmness. It's almost like I just haven't gotten that information, and and I don't know what it means. I don't believe, you know, that civilization has stopped. I think it's just been the upper limit. For example, 10 years ago, I only saw to the turn of the century.
 
 [01:40:21] Art Bell:  
 Right.
@@ -1082,7 +1082,7 @@ That area, that general area, has been active. Of course, it's, you know, the Ph
 But we're in a cycle.
 
 [01:42:44] Gordon-Michael Scallion:  
-But we are definitely in a cycle. It's clearly in a cycle. So I am- I, I would say that if it completes its pattern, then within weeks we're gonna we're gonna see something that's gonna probably be in the six range at least in the West Coast. It could be larger. So I think we're in the window window for that, and it's like a window within a window.
+But we are definitely in a cycle. It's clearly in a cycle. So I am- I, I would say that if it completes its pattern, then within weeks we're gonna see something that's gonna probably be in the six range at least in the West Coast. It could be larger. So I think we're in the window window for that, and it's like a window within a window.
 
 [01:43:08] Art Bell:  
 Now, Gordon, I want to do something that I didn't do last time, even though because of the obvious massive changes coming that you've seen to the West Coast. Let's talk a little bit about the Central and East Coast, and then for ever- for whatever you do, don't let me forget to ask about Alaska and Hawaii. But right now, Central and East, what's going happen when all of this change occurs on the West Coast, and then people begin fleeing, the survivors anyway? Then what?
@@ -1099,7 +1099,7 @@ Actually, not only did I see it in a vision, but I actually heard it. I heard th
 The Earth actually buckles in the central portion of the United States, but it fractures first in the West Coast, and then it fractures further in, as I said, towards the, you know, Colorado and Nebraska area, and then on the East Coast, is the changes are kind of the last part of it. In other words, the East Coast will be affected later, and by later I'm talking about months to at the most a year.
 
 [01:45:06] Art Bell:  
-I have a I have a mother who lives out on the very tip of Long Island. Toward those final changes, where would Long Island be?
+I have a mother who lives out on the very tip of Long Island. Toward those final changes, where would Long Island be?
 
 [01:45:17] Gordon-Michael Scallion:  
 We have a daughter who went to school in Long Island and was thinking of staying, and and I got her to leave Long Island, so that probably will tell you. I do not see Long Island or good portions of any of the islands, Martha's Vineyard or any of the islands surviving at all. I don't see any part of it, in fact.
@@ -1189,7 +1189,7 @@ It truly is what I see. And I remember from my religious training, you know abou
 I could imagine a new respect for Mother Earth, a new understand Mother Earth after events of those magnitudes.
 
 [01:53:24] Gordon-Michael Scallion:  
-It's different. The whole weather patterns have changed, so everything is is a very temperate climate, and and so the weather is totally different, and the and the sky is different. The colors are totally different. It would be like you. It would be like you went to another world.
+It's different. The whole weather patterns have changed, so everything is is a very temperate climate, and and so the weather is totally different, and the sky is different. The colors are totally different. It would be like you. It would be like you went to another world.
 
 There's obviously the the population is clearly less, but I don't know how much less. But I do know that people are living 200 to 300 years, and I know that people at birth have high psychic spiritual abilities that are just natural. I know there's If you look in the sky, there's two suns and not one. The second one is not as large.
 
@@ -1215,7 +1215,7 @@ A lot of volcanism, which is is it's natural for that part of the world. Correct
 In other words, as these West Coast changes occur, obviously,
 
 [01:55:12] Gordon-Michael Scallion:  
-Not just them, but but Japan. I see I see I see Japan creating thinking of Japan creating more tidal wave damage. The West Coast too, obviously, but I was aware that what was going on in Japan really created most of the damage to the to the world.
+Not just them, but but Japan. I see I see I see Japan creating thinking of Japan creating more tidal wave damage. The West Coast too, obviously, but I was aware that what was going on in Japan really created most of the damage to the world.
 
 [01:55:33] Art Bell:  
 All right, Alaska, Alaska, which of course has experienced a tragic earthquake in its not too distant past. What will happen there?
@@ -1486,7 +1486,7 @@ The the chemicals and many of those things that's another story. I see much of t
 Water water, worth the price of gold.
 
 [02:20:17] Gordon-Michael Scallion:  
-Right. I mean, who? I wouldn't have believed 10 years ago that you know you're buying a bottle of water for a couple of dollars. True. And so you know it's going to it's going to increase that that much. So we're going to have we're going to have problems. We solve some of the problems. Other the problems are going to be difficult. Fresh drinking water is going to be going to be a major problem. There will be some technology that will come out, filtration systems. There'll be a lot of that that will be it'll be forced out. We already have these technologies.
+Right. I mean, who? I wouldn't have believed 10 years ago that you know you're buying a bottle of water for a couple of dollars. True. And so you know it's going to increase that that much. So we're going to have we're going to have problems. We solve some of the problems. Other the problems are going to be difficult. Fresh drinking water is going to be going to be a major problem. There will be some technology that will come out, filtration systems. There'll be a lot of that that will be it'll be forced out. We already have these technologies.
 
 [02:20:48] Art Bell:  
 It would it would have to. One other question. We now have AIDS. We have other things that are attacking us. We have Ebola Zaire, and Ebola, several other varieties, things that are attacking human beings, diseases, the flesh eaters, the rest of it, that are occurring now on a scale that rivals the increase in activity in every other area we've talked about. What's going on with disease?
@@ -1503,7 +1503,7 @@ I mean, the difference is that there's very little life force in it. So it's ama
 [02:22:19] Gordon-Michael Scallion:  
 I see all of that as having broken our systems down. And I'm here just speaking about the physical body. Now, if I look and start talking about the subtle bodies that I see, the things that that I see that science doesn't accept yet, I see those bodies in much worse shape. When the physical body finally breaks down, it's happens at other levels first. Happens at the mental level and the subtle bodies first. And so it's so if you're a healer and you tend to, if you want to see where the cause is coming from and you want to see the stages of it, you look at the subtle bodies. It's going to continue, and these and these diseases and plagues will continue. And there's going to be seven that that I forecast in '91 that we would see in the '90s. There'll be seven seven plagues that will occur.
 
-The the positive side of this, side of this, if there can be, is that at the turn of the century in the year 2002, when I looked there, most of the diseases that we had are gone. Like AIDS is totally gone, and it goes away in a snap. And it's a result of the of the changing magnetic field of the Earth. Its frequency and its and its density changes, and it simply eradicates most of the diseases. It creates new new difficulties for us, of course, as we would imagine. But the but but AIDS in particular just simply vanishes.
+The the positive side of this, side of this, if there can be, is that at the turn of the century in the year 2002, when I looked there, most of the diseases that we had are gone. Like AIDS is totally gone, and it goes away in a snap. And it's a result of the changing magnetic field of the Earth. Its frequency and its density changes, and it simply eradicates most of the diseases. It creates new new difficulties for us, of course, as we would imagine. But the but but AIDS in particular just simply vanishes.
 
 [02:23:48] Art Bell:  
 But that will be then, and that and this, of course, is is now. And right now, there is a combina. There's a large combination of things that we were we are doing, or almost everything we're doing that is our immune system.
@@ -1536,10 +1536,10 @@ Wow.
 The only questions will be is that it's been fabricated by government agencies. I mean, we'll go into that normal cycle of denial of anything that changes.
 
 [02:25:20] Art Bell:  
-Oh, to prove what you just said, the bombing in Oklahoma City. There's a there's a group of people out there right now, Gordon, that is saying that government blew up its own building, its own people. They believe that.
+Oh, to prove what you just said, the bombing in Oklahoma City. There's a group of people out there right now, Gordon, that is saying that government blew up its own building, its own people. They believe that.
 
 [02:25:33] Gordon-Michael Scallion:  
-I did not specifically see the Oklahoma in a vision. We did, but it was interesting that several weeks before I did have a vision that Cynthia and I talked about, and I didn't understand it. But what it was is it was a large explosion, and then I saw a clock, and the clock ticked away, and when it got to the ten-second mark, there was a second explosion, and then immediately I saw this image play itself again. The first time, the first explosion, and then I saw it was an echo wave that came back down, and it made no sense, and so we didn't report it on our hotline because unless I have the specifics of it, I just I just don't do it.
+I did not specifically see the Oklahoma in a vision. We did, but it was interesting that several weeks before I did have a vision that Cynthia and I talked about, and I didn't understand it. But what it was is it was a large explosion, and then I saw a clock, and the clock ticked away, and when it got to the ten-second mark, there was a second explosion, and then immediately I saw this image play itself again. The first time, the first explosion, and then I saw it was an echo wave that came back down, and it made no sense, and so we didn't report it on our hotline because unless I have the specifics of it, I just don't do it.
 
 And then after Oklahoma, as soon as I heard about Oklahoma, immediately that vision snapped back, and I said, I think this is this is what may have occurred. This is what may be with the second, because there was there was there was two two seismic recordings that occurred spaced about, I think it was, 10 seconds apart, but it was due to a single explosion, and and and the visions that I have seen since then indicate to me that that it clearly was a terrorist act.
 
@@ -1564,9 +1564,9 @@ Yeah, I was wondering if you foresee this quake being. Could you correlate the d
 [02:27:38] Gordon-Michael Scallion:  
 Yeah, we'll see many of the similar things. The thing, of course, is difference is is that the industrialization and the population base is so different than it was back then. What is what I see causing this quake is different.
 
-I see a buckling in the middle of the country. Anytime we see activity in the Indian Ocean region, we can expect that we'll see activity, significant activity in Indian Ocean. We'll see significant activity in the in the middle to the western part of the United States. There's a cycle there that I've seen in my vision, and we will see we'll actually see some water supplies totally just disappear.
+I see a buckling in the middle of the country. Anytime we see activity in the Indian Ocean region, we can expect that we'll see activity, significant activity in Indian Ocean. We'll see significant activity in the middle to the western part of the United States. There's a cycle there that I've seen in my vision, and we will see we'll actually see some water supplies totally just disappear.
 
-I've seen in that vision they just dry away, and I've actually seen land masses in some areas being shifted up where elevations will shift several hundreds of feet in some areas, some hills will actually come down, others will come up. So this is a this is a major land bulge or displacement. It rises. It's like boiling water when you see a bubble come up. It rises up out of the ground and then it just collapses back down on itself.
+I've seen in that vision they just dry away, and I've actually seen land masses in some areas being shifted up where elevations will shift several hundreds of feet in some areas, some hills will actually come down, others will come up. So this is a major land bulge or displacement. It rises. It's like boiling water when you see a bubble come up. It rises up out of the ground and then it just collapses back down on itself.
 
 [02:28:51] Art Bell:  
 On the wild card line, you're on the air with Gordon-Michael Scallion. Hi.
@@ -1596,7 +1596,7 @@ What we're seeing is that there are many people who who are now receiving inform
 And
 
 [02:29:55] Gordon-Michael Scallion:  
-There's correlations. I've had people send me. I currently have about ten different maps from ten different people who don't know each other, and I didn't know these people. But they're from around the world - Russia, New Zealand - and they've sent me copies of their work. And unbeknownst to me or each other, there's similarities. And what what we see is that the cookie cutter is very similar. If we look at is it a cookie cutter, we're seeing similar events. We may vary where we see the exact lines go. And what I what I see is that it's the it's the pattern that we're all seeing. We're all we're all kind of talking from the same script now.
+There's correlations. I've had people send me. I currently have about ten different maps from ten different people who don't know each other, and I didn't know these people. But they're from around the world - Russia, New Zealand - and they've sent me copies of their work. And unbeknownst to me or each other, there's similarities. And what what we see is that the cookie cutter is very similar. If we look at is it a cookie cutter, we're seeing similar events. We may vary where we see the exact lines go. And what I what I see is that it's the pattern that we're all seeing. We're all we're all kind of talking from the same script now.
 
 [02:30:35] Art Bell:  
 We really are. It's true. Yeah,
@@ -1604,7 +1604,7 @@ We really are. It's true. Yeah,
 [02:30:36] Gordon-Michael Scallion:  
 We're seeing major weather changes and we're seeing geographical changes.
 
-Now, as far as networking, I have done I've done something significant. We've been testing this for a year. In fact, anybody who is a current Earth Changes Report subscriber will will receive notification of this in the in the June issue. We have actually created a massive database network system that operates with a regular telephone.
+Now, as far as networking, I have done I've done something significant. We've been testing this for a year. In fact, anybody who is a current Earth Changes Report subscriber will will receive notification of this in the June issue. We have actually created a massive database network system that operates with a regular telephone.
 
 Anybody with a telephone anywhere in the world will be able to call in a prediction. Not just mine, but anybody can predict it. And by using a simple phone, they can register it. If it's three o'clock in the morning they get a vision, and these don't have to be people who are well known. They can just be because I think most people who get visions tend to want to keep it quiet.
 

@@ -2519,7 +2519,7 @@ We're not?
 I know something you don't.
 
 [02:58:14] Caller 17:  
-Oh, oh man! You just you just made my whole week.
+Oh, oh man! You just made my whole week.
 
 [02:58:17] Art Bell:  
 Really?
@@ -2762,7 +2762,7 @@ Very passive, huh?
 And then the other thing that I was noticed is whenever she was, she would con anybody. I mean, she could sweet talk anybody into anything. But the thing was, when she got caught, or if somebody didn't go away, then she got. I mean, she was the meanest person you could have wanted. She was vindictive, would do anything to get back to those people that didn't either didn't go through with the scam.
 
 [03:09:06] Art Bell:  
-Well, there's a lot of there's a lot of dysfunctional people in the world and con artists, but rarely does it get as far as it did with Sante.
+Well, there's a lot of dysfunctional people in the world and con artists, but rarely does it get as far as it did with Sante.
 
 [03:09:14] Caller 20 (Bernard):  
 That's for sure.
@@ -3044,7 +3044,7 @@ I just remember what that girl said a couple nights ago about.
 That was a riot.
 
 [03:25:28] Caller 25 (Christopher):  
-Well, I got a comment about last night's show and a and a comment about an article about the quickening here a quickening article.
+Well, I got a comment about last night's show and a comment about an article about the quickening here a quickening article.
 
 [03:25:36] Art Bell:  
 Sure.
@@ -3140,7 +3140,7 @@ It's reasonable. Well, you know the bulge that they're talking about is many tim
 Oh yes, it's really big.
 
 [03:30:23] Caller 25 (Christopher):  
-There's a there's a volcano under water off the Oregon coast, so we're looking at some serious activity.
+There's a volcano under water off the Oregon coast, so we're looking at some serious activity.
 
 [03:30:29] Art Bell:  
 Now let's see. This bulge is nine to twelve miles across, and presently they say about 4 inches high. That's a big bulge.

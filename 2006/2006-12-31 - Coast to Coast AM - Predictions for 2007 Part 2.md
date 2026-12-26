@@ -355,7 +355,7 @@ What? What you should have said, and I'll give you an opportunity to revise this
 Okay, I'll agree with that. I'll agree.
 
 [00:30:55] Art Bell:  
-Oh, you will. Okay. Well, I don't want to I don't want to make your prediction for you, but you're. I mean, that's correct. That's what'll happen.
+Oh, you will. Okay. Well, I don't want to make your prediction for you, but you're. I mean, that's correct. That's what'll happen.
 
 [00:31:03] Caller 8 (Charlie):  
 Well, what what it is that I saw what happened when Clinton was in, and I saw the sunset clause of the weapons ban and whatnot, and so what I'm thinking is going to happen is that that's going to be reinstated without a sunset clause this time. That's my opinion.
@@ -1053,7 +1053,7 @@ Hey Art, happy new year.
 Same to you.
 
 [01:12:51] Caller 25 (Bosco):  
-Well, let's see. I saw a major tanker oil leak in the in the Pacific.
+Well, let's see. I saw a major tanker oil leak in the Pacific.
 
 [01:13:02] Art Bell:  
 Ah, boy. We don't need any more of those. But you believe there's any idea where in the Pacific?

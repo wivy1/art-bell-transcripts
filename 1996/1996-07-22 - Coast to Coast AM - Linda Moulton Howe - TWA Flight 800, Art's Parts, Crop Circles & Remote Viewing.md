@@ -269,7 +269,7 @@ That's right.
 As defects all their life.
 
 [00:28:05] Caller 3:  
-That's right, because because that, and I'm not saying it's 100, but but but mutations happen all the time, and the reason they're not they're not more more common is because often the DNA catches the mistake and corrects it.
+That's right, because because that, and I'm not saying it's 100, but but but mutations happen all the time, and the reason they're not more more common is because often the DNA catches the mistake and corrects it.
 
 [00:28:19] Art Bell:  
 Well, what what where where would you doc where would you document a genetic improvement?
@@ -341,7 +341,7 @@ This is Bob in New Orleans.
 Hello, Bob.
 
 [00:31:06] Caller 5 (Bob):  
-Art. I read an article in the Times-Picayune here about in the last two weeks, and it had to do with a small child somewhere in the in the Great Lakes region. His parents both had some problem with their DNA, and all previous children to this marriage had died. And somehow or other, this child's DNA corrected itself, and he was perfectly healthy.
+Art. I read an article in the Times-Picayune here about in the last two weeks, and it had to do with a small child somewhere in the Great Lakes region. His parents both had some problem with their DNA, and all previous children to this marriage had died. And somehow or other, this child's DNA corrected itself, and he was perfectly healthy.
 
 [00:31:31] Art Bell:  
 You're absolutely correct. I did read the same article, but I don't know what to attribute that to, and I don't know which to believe.
@@ -541,7 +541,7 @@ You have. I faxed you last week about them. Everybody, it's strange. The result,
 Close encounters.
 
 [00:38:07] Caller 7 (Tim):  
-Close encounters of the third kind. You know when they were kept doing the things with the with the mashed potatoes. This means something.
+Close encounters of the third kind. You know when they were kept doing the things with the mashed potatoes. This means something.
 
 [00:38:13] Art Bell:  
 That's right. That's right. So oh, that's a good comparison. Very good, sir. I appreciate your call. Thank you. Okay, have a good idea. Yes, I suggest you take a very, very good look at those crop circles, and listen to this while you do. Take a good, hard look. We'll be right back.
@@ -1024,7 +1024,7 @@ Do you have a third possibility?
 The third one is probably the one the establishment would like the best, and that is the one that the other man suggested. It was probably done for insurance money.
 
 [01:10:46] Art Bell:  
-Well, that is possible. I all right. I appreciate your call. I do. That is always possible. It always has to be considered, and you know they're reviewing all of the insurance that people took out. I'll bet you people are taking out a lot more insurance now. But you know the truth is the one thing the NTSB. NTSB is it? C NTSB I guess says that is true. Is that even with this occurring, as much in the headlines as it is, it is still safer to fly than it is to drive, and you are more likely to be killed on the street than you are to be blown out of the air by a terrorist or an accident or anything else. So you've got to you've got to keep that in mind. Again, I would like to remind you. Coming up Friday night, Saturday morning, it will be Richard Hoagland. We do not screen calls; we just push buttons here. East of the Rockies, you are the next button. Good morning. You're on the air.
+Well, that is possible. I all right. I appreciate your call. I do. That is always possible. It always has to be considered, and you know they're reviewing all of the insurance that people took out. I'll bet you people are taking out a lot more insurance now. But you know the truth is the one thing the NTSB. NTSB is it? C NTSB I guess says that is true. Is that even with this occurring, as much in the headlines as it is, it is still safer to fly than it is to drive, and you are more likely to be killed on the street than you are to be blown out of the air by a terrorist or an accident or anything else. So you've got to keep that in mind. Again, I would like to remind you. Coming up Friday night, Saturday morning, it will be Richard Hoagland. We do not screen calls; we just push buttons here. East of the Rockies, you are the next button. Good morning. You're on the air.
 
 [01:11:59] Caller 15 (Ralph):  
 Yeah, Art. This is Ralph from Pasadena.
@@ -1829,7 +1829,7 @@ Want to fly. There's one more thing, though. I'd like to share with you. When yo
 Should I bring my cellular phone? Would it work over there? I mean, that's a big Rome.
 
 [01:41:59] Caller 24:  
-No, unfortunately, I tried that with mine. In fact, mine's a Nokia, which is made over here in Finland, and it's-I mean-it doesn't even compare with what they have. Their phones are on what's called a GSM system, and it's just so impressive. If you have your phone off and say you're not available to answer it, you know, on my phone it'll just say someone that called. Well, on their phones it will store up to like five different numbers. It actually tells you the number that is coming in, and you could read it on the on the menu screen, the actual display.
+No, unfortunately, I tried that with mine. In fact, mine's a Nokia, which is made over here in Finland, and it's-I mean-it doesn't even compare with what they have. Their phones are on what's called a GSM system, and it's just so impressive. If you have your phone off and say you're not available to answer it, you know, on my phone it'll just say someone that called. Well, on their phones it will store up to like five different numbers. It actually tells you the number that is coming in, and you could read it on the menu screen, the actual display.
 
 [01:42:30] Art Bell:  
 Well, that figures. Yeah, that figures. There were advances in radio when I was in Europe in Paris. It was amazing to me on FM radio too. All right, listen, my friend, I thank you. You are-I think you are my first caller from Finland.
@@ -2156,7 +2156,7 @@ Yeah. Right. Well, there's been a lot of that kind of reporting. You know, flash
 No, I can understand that, but I would have expected to hear somebody mention somewhere along the way that someone had made a mistake in reporting that. I never heard that. It's as if it had never been reported, and I know I heard it. I was very surprised when I heard on Larry King later that day that they were still looking for the black boxes, and it just it surprised me that nobody had mentioned that it had been.
 
 [01:54:17] Art Bell:  
-No, it's a it's a good point, sir. And the reporting on this has been all mixed up. Thank you very much for the call. All mixed up. Yes, no. Yes, no. Yes, no. I wish they could get that together. On my international line, you're on the air. Where are you calling from, please?
+No, it's a good point, sir. And the reporting on this has been all mixed up. Thank you very much for the call. All mixed up. Yes, no. Yes, no. Yes, no. I wish they could get that together. On my international line, you're on the air. Where are you calling from, please?
 
 [01:54:30] Caller 30 (Tom):  
 Art, I'm in. I'm in Stockholm right now, but I'm in California.
@@ -2443,7 +2443,7 @@ St. Thomas in the U.S. Virgin Islands.
 That's correct.
 
 [02:04:40] Art Bell:  
-Boy, it's like, it's like there's something vibrational going on here. I mention an area, and lo and behold, here it comes.
+Boy, it's like there's something vibrational going on here. I mention an area, and lo and behold, here it comes.
 
 [02:04:47] Caller 33:  
 I tell you, well, we haven't had any hurricanes in the past couple of weeks, so we're pretty happy down here.
@@ -2488,7 +2488,7 @@ And I think he did a lot of positive things in supporting the families, but but 
 The real, as a matter of fact, about 25% of those on that aircraft were TWA employees.
 
 [02:06:45] Caller 33:  
-Yeah, sure. That way, absolutely. And and you know, I think it would be easy for him to say, well, I was doing it because I was trying to pressure them pressure them into releasing the list further. But even after they released the list, he just he just wouldn't let it go. And you know, an airline, you know, like TWA made a good point. We haven't had a crash in a long time. We're not used to dealing with these things, and you can train and train, but until you're in that situation, and you don't want to screw up, you don't want to release a name.
+Yeah, sure. That way, absolutely. And and you know, I think it would be easy for him to say, well, I was doing it because I was trying to pressure them pressure them into releasing the list further. But even after they released the list, he just wouldn't let it go. And you know, an airline, you know, like TWA made a good point. We haven't had a crash in a long time. We're not used to dealing with these things, and you can train and train, but until you're in that situation, and you don't want to screw up, you don't want to release a name.
 
 [02:07:16] Art Bell:  
 Yeah, can you imagine what would happen if they released a name of someone who was on the plane who was not?
@@ -2631,7 +2631,7 @@ Really.
 I have the old time radio shows, and right on there is the commercials, and it says four out of five doctors recommend Camel cigarettes.
 
 [02:13:31] Art Bell:  
-I remember that. Where are they today? It's really hard to say. Plus, I'm not sure they ever really produced the exact survey, or on the other hand, maybe they did. I don't know. But it's a it's a good point. Thank you very much. Four out of five doctors recommend. Yeah. That was a taste test thing, though. I guess it wasn't actually a medical recommendation. First time caller line, you're on the air.
+I remember that. Where are they today? It's really hard to say. Plus, I'm not sure they ever really produced the exact survey, or on the other hand, maybe they did. I don't know. But it's a good point. Thank you very much. Four out of five doctors recommend. Yeah. That was a taste test thing, though. I guess it wasn't actually a medical recommendation. First time caller line, you're on the air.
 
 [02:14:00] Caller 36:  
 Oh, Mr. Bell.
@@ -3710,7 +3710,7 @@ Hi, I'm in Westchester, California.
 Okay.
 
 [02:59:21] Caller 50 (Felix):  
-I'm predicting about a 7.0 earthquake in the in the next 10 days.
+I'm predicting about a 7.0 earthquake in the next 10 days.
 
 [02:59:27] Art Bell:  
 Where?

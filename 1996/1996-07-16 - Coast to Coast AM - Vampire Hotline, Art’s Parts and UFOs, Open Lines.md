@@ -217,7 +217,7 @@ The one. You mean the anti guy?
 Yeah.
 
 [00:37:46] Art Bell:  
-Well, the supposed Jesus. Maybe what he did is-you know-maybe he went into the into the bathroom and he was innocently brushing his zillion-dollar teeth as he does every morning, and he looked down and he saw three sixes hidden in the hairline as it was receding, and he-that was it. He couldn't take it. He went. That's got to be it, Bonnie. Thank you. Ooh, soul suckers. East of the Rockies, you're on the air.
+Well, the supposed Jesus. Maybe what he did is-you know-maybe he went into the bathroom and he was innocently brushing his zillion-dollar teeth as he does every morning, and he looked down and he saw three sixes hidden in the hairline as it was receding, and he-that was it. He couldn't take it. He went. That's got to be it, Bonnie. Thank you. Ooh, soul suckers. East of the Rockies, you're on the air.
 
 [00:38:13] Caller 5 (Scott):  
 Hi, this is Scott.
@@ -631,7 +631,7 @@ Something happened.
 You're saying you have lost your soul.
 
 [01:04:01] Caller 11 (Wade):  
-Something has happened. You know, I've been like in a in a bad limbo, a bad karma situation. you know, it's just, but at the same time, it's the most pleasurable thing that you can imagine.
+Something has happened. You know, I've been like in a bad limbo, a bad karma situation. you know, it's just, but at the same time, it's the most pleasurable thing that you can imagine.
 
 [01:04:17] Art Bell:  
 That's exactly what this other person said. Are you not concerned for your soul?
@@ -1969,7 +1969,7 @@ No, I didn't. No, no.
 How did you come to give up your soul?
 
 [02:02:33] Caller 24:  
-I don't know. You just, you just do it. You just tell the devil that, whatever.
+I don't know. You just do it. You just tell the devil that, whatever.
 
 [02:02:46] Art Bell:  
 You say, devil, whatever.
@@ -3487,7 +3487,7 @@ Yeah.
 Does that tell you why I don't talk about it?
 
 [03:07:38] Caller 47:  
-I see. Okay, I do know that it's a that it's a relatively secret society.
+I see. Okay, I do know that it's a relatively secret society.
 
 [03:07:42] Art Bell:  
 Relatively, they train CIA people. Aha! Got to run, sir. Thank you.

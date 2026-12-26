@@ -244,7 +244,7 @@ And you know that you know when mediums talk about ectoplasm.
 Of course.
 
 [00:32:59] Caller 2 (Mary Ann):  
-Okay. Another time, I was sitting watching television, and I have a corner cabinet, and I looked up, and I saw the green film on the on the corner cabinet, and it was like green smoke, and I watched. And what is that? I'm looking. I'm trying to see if there's something from outside flashing, and there was nothing, and it went behind my cabinet. So I asked a friend, and she said that what ghosts make is they're walking.
+Okay. Another time, I was sitting watching television, and I have a corner cabinet, and I looked up, and I saw the green film on the corner cabinet, and it was like green smoke, and I watched. And what is that? I'm looking. I'm trying to see if there's something from outside flashing, and there was nothing, and it went behind my cabinet. So I asked a friend, and she said that what ghosts make is they're walking.
 
 [00:33:26] Art Bell:  
 Yeah, I'd be out of. Might I ask how you manage to stay in the house? I mean,
@@ -849,7 +849,7 @@ And he would fly all over the world, and usually, whatever kids were around, he 
 What happened to him?
 
 [01:01:13] Caller 6 (Tony):  
-He was on his way back from. It was his first flight. He'd been training for years for a engineer on a on a jet airliner.
+He was on his way back from. It was his first flight. He'd been training for years for a engineer on a jet airliner.
 
 [01:01:22] Art Bell:  
 Right.
@@ -1425,7 +1425,7 @@ Until we really freaked each other out. After twenty-four, we just and my brothe
 I do a lot of that too,
 
 [01:24:09] Caller 11:  
-Various ways. So what happened? Well, after he had died, I'd cleaned out his place out in the desert. I was absolutely alone, and he had a wood burning stove. Oh, there's also a 2-year-old girl here in a in a minute that comes into play.
+Various ways. So what happened? Well, after he had died, I'd cleaned out his place out in the desert. I was absolutely alone, and he had a wood burning stove. Oh, there's also a 2-year-old girl here in a minute that comes into play.
 
 [01:24:27] Art Bell:  
 Well, a minute is right because that's about all I have.
@@ -1565,7 +1565,7 @@ And so someone said, "Well, let's see if we can call up Lucifer."
 Oh, good choice.
 
 [01:31:21] Caller 13:  
-We had no idea, you know, how were we going to do this, and so we all sat in a circle, you know, on the floor, and a candle in the middle of the of the circle, turned all the lights out, and so we started challenging.
+We had no idea, you know, how were we going to do this, and so we all sat in a circle, you know, on the floor, and a candle in the middle of the circle, turned all the lights out, and so we started challenging.
 
 [01:31:36] Art Bell:  
 Of all the possible people, though, that you decide to conjure.
@@ -1862,7 +1862,7 @@ Okay, you're picking up some hay.
 So we drove all about 15 miles away. We're getting some hay, and we're just talking, and he'd tell me about these stories every so often. And you know, I just think that you know he was you know just off a little. Yeah. Well, or we're
 
 [01:43:21] Art Bell:  
-So short on time, so you've got to you've got to get to it real quick.
+So short on time, so you've got to get to it real quick.
 
 [01:43:24] Caller 15:  
 Okay. Anyway, some he would tell me about the demon, and so we're going up the back, back end to unload the hay, and I happen to look in the, the mirror of the truck.
@@ -1970,7 +1970,7 @@ Obviously, and so and so is there an end to the story, or is it still going on?
 Far worse. It got worse. Oh yeah, it became to the point where it started referring and talking to me, and gave me a kind of I don't know code word or pet name. Used to call me the peaceful warrior, and it would start responses by saying hello, and would end them by saying goodbye. There's a lot of peculiarities to its responses, but after a while, it began to manifest in other ways, like when my computer broke and just went down, and all the electricity in my house started going haywire. My light bulbs wouldn't work, and everything else. All of a sudden, things would start flying, like Visine bottles flew 2 inches from my nose from empty rooms upstairs. I have a loft that looks over my my
 
 [01:48:23] Art Bell:  
-Living room. You're not you're not pulling our legs here.
+Living room. You're not pulling our legs here.
 
 [01:48:25] Caller 16:  
 Absolutely not. I I could probably I emailed you before about this.

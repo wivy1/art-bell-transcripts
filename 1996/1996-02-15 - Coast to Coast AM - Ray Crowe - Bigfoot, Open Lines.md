@@ -604,7 +604,7 @@ But many people that have the virus never get sick.
 My my attitude: there are some that have not. My attitude is that drugs, as Duesberg has suggested, other lifestyle things. If you have this virus, probably come and get you much easier. In other words, if your immune system is already depressed, and you do things that depress your immune system even further, then you're probably going to die a lot faster. Whereas if you suddenly resurrect everything and stop the drugs and begin a good lifestyle and eat properly and get nutrition and exercise, blah blah blah blah. Then you can forestall the slow slide inevitable of the immune system. Makes sense.
 
 [01:21:10] Caller 3:  
-I think it very well could be a variety of factors, but I want to, you know, I want to keep people from being too fearful of, you know, about having a normal relationships and a normal sex life, because at least so far, I don't know about this type E, but when you look at the when you look at the statistical evidence of people don't don't get AIDS from casual sex, and I think you you do a lot that you do a lot better by being as you said, not not doing drugs, staying away from mainstream medicine. It's I think a lot of times people are getting sick not from AIDS but from the AIDS drugs like AZT and so on. All right,
+I think it very well could be a variety of factors, but I want to, you know, I want to keep people from being too fearful of, you know, about having a normal relationships and a normal sex life, because at least so far, I don't know about this type E, but when you look at the statistical evidence of people don't don't get AIDS from casual sex, and I think you you do a lot that you do a lot better by being as you said, not not doing drugs, staying away from mainstream medicine. It's I think a lot of times people are getting sick not from AIDS but from the AIDS drugs like AZT and so on. All right,
 
 [01:21:55] Art Bell:  
 Well that's also thank you, Dr. Duesberg's argument, and I buy into that one too. I'm not a big fan of AZT. AZT, according to Dr. Duesberg, is as much killer as AIDS, and he feels that AZT, when taken by somebody with a weakened immune system, shows a quick spike in T cell count and then a very very quick downturn, and that AZT itself murders the immune system. Very controversial position, but it may well be the case. The immune system is something that tries to muster its defenses against whatever assault is is underway, and so AZT itself, according to the doctor, assaults the immune system, producing a temporary spike or fight, which is then quickly overcome by both AZT and whatever effect there may be of AIDS. Doctor Duesberg probably wouldn't even include that, and the patient is killed. Now I have no way of knowing if that is true. It's a great debate in the scientific community. However, I think you're well to make note of this apparent new strain of AIDS that is predominantly heterosexual, AIDS continues to change constantly, and we better keep after it, or one of these changes is going to be a change we're not going to like one bit. That's my attitude about it.
@@ -619,7 +619,7 @@ Hey, Art. This is John out in Seattle.
 Hello, John.
 
 [01:24:36] Caller 4 (John):  
-I just wanted to. I know that our weather out here in the Northwest has been in the news lately, but I know Lately, this year we've had extremely rare weather. I know it's been that way all across the country, not only around the world, but what I've just seen lately is we had a pretty mild winter up until we had a snowstorm, which dropped down into you know about 15 degrees. Then after that, it went up almost like a week later. We got all the rain and the floods and stuff, and now we're into like 60 degree weather. And last night, I tried to get in to talk to you last night, but we had reports on the on the radio saying that we have a burn ban in effect now.
+I just wanted to. I know that our weather out here in the Northwest has been in the news lately, but I know Lately, this year we've had extremely rare weather. I know it's been that way all across the country, not only around the world, but what I've just seen lately is we had a pretty mild winter up until we had a snowstorm, which dropped down into you know about 15 degrees. Then after that, it went up almost like a week later. We got all the rain and the floods and stuff, and now we're into like 60 degree weather. And last night, I tried to get in to talk to you last night, but we had reports on the radio saying that we have a burn ban in effect now.
 
 [01:25:23] Art Bell:  
 Well, it's been that way all over the country, as you know, and up, down, in, out, violent, horrible cold and snow, then ridiculously warm temperatures for the middle of the winter. And I know where you're obviously going. You're playing the HAARP on this one.
@@ -908,7 +908,7 @@ We'll see.
 But one more final word in there for Charlie. Pat Buchanan may be a radical, but I think our founding fathers were considered radicals in their day too.
 
 [01:44:52] Art Bell:  
-All right, sir. Thank you very much. So was Goldwater, and they managed to slaughter Goldwater. God, I love that man, and I still do. And they destroyed Goldwater with a lot less ammunition in the in the belt than they have to use on Pat Buchanan. That's just something you ought to keep in mind.
+All right, sir. Thank you very much. So was Goldwater, and they managed to slaughter Goldwater. God, I love that man, and I still do. And they destroyed Goldwater with a lot less ammunition in the belt than they have to use on Pat Buchanan. That's just something you ought to keep in mind.
 
 [01:46:40] Art Bell:  
 East of the Rockies, you're on the air. Good morning.
@@ -1691,7 +1691,7 @@ I'm not a staunch Republican. As a matter of fact, if you want to know the truth
 I understand. But you know, the president is really just a figurehead. I mean, he can veto things, but the Congress and is said overridden by two-thirds margin. It doesn't matter if he says no or not.
 
 [02:30:06] Art Bell:  
-Correct. Well, you're trivial. You're turning to something trivial. Something that is not trivial. A veto is a very non-trivial thing. Only in the rarest of circumstances are vetoes overridden. So it's not it's not a trivial power.
+Correct. Well, you're trivial. You're turning to something trivial. Something that is not trivial. A veto is a very non-trivial thing. Only in the rarest of circumstances are vetoes overridden. So it's not a trivial power.
 
 [02:30:24] Caller 20 (Mike):  
 Ah, okay, but

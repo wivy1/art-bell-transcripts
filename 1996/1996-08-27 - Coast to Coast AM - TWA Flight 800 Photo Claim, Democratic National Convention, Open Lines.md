@@ -38,7 +38,7 @@ I don't know. That's that's just a buzz that's going been been going around for 
 Yeah. What is the what does the rumor say about why?
 
 [00:28:30] Caller 1 (Ray):  
-Ah, something something to do with the with the Whitewater deal.
+Ah, something something to do with the Whitewater deal.
 
 [00:28:36] Art Bell:  
 Whitewater. And
@@ -757,7 +757,7 @@ Yeah.
 Well, I'd never thought of it before. Would would you or have you ever kissed your rat?
 
 [01:18:09] Caller 17:  
-No, the main reason that the teeth are a little bit-you want to be leery of them. You can put a piece of wood, hardwood, in their in their pen or box, whatever you keep them in, and it helps keep their teeth dulled down, sharpened up where they can eat, but dulled down where they. So if you were. Do nip you? They won't. They won't do a lot of damage.
+No, the main reason that the teeth are a little bit-you want to be leery of them. You can put a piece of wood, hardwood, in their pen or box, whatever you keep them in, and it helps keep their teeth dulled down, sharpened up where they can eat, but dulled down where they. So if you were. Do nip you? They won't. They won't do a lot of damage.
 
 [01:18:32] Art Bell:  
 So in other words, if you were to kiss a rat, he might get angry and bite you.
@@ -829,7 +829,7 @@ Let us imagine. Close your eyes and picture a rainforest. Can you do that? Sure.
 Yeah.
 
 [01:21:30] Art Bell:  
-They need water, right? Right. When it rains, if it rains, and we'll think of the rain as money, but when it rains, the rain initially goes to the top of the canopy and is absorbed by the by the trees. But as it continues to rain, eventually there is drip down, and the plants down at the bottom, they get watered.
+They need water, right? Right. When it rains, if it rains, and we'll think of the rain as money, but when it rains, the rain initially goes to the top of the canopy and is absorbed by the trees. But as it continues to rain, eventually there is drip down, and the plants down at the bottom, they get watered.
 
 [01:21:58] Caller 18:  
 Sure.
@@ -1462,7 +1462,7 @@ And I'm seeing now. I don't know very much about missiles, but something along t
 You mean to say wings or fins?
 
 [02:04:12] Caller 28 (Paul):  
-I mean something that appears to be wings up toward the, away from the end of the where the flare is. I'd say about midway into the, almost midway into the cylinder, and then in there appears to be quite possibly I can see. It looks like one, at least one fin, which is at a different angle from the other ones, from the from the wings. It appears. Oh, you're
+I mean something that appears to be wings up toward the, away from the end of the where the flare is. I'd say about midway into the, almost midway into the cylinder, and then in there appears to be quite possibly I can see. It looks like one, at least one fin, which is at a different angle from the other ones, from the wings. It appears. Oh, you're
 
 [02:04:37] Art Bell:  
 Seeing more in it than I did.
@@ -2372,7 +2372,7 @@ Look at Louis Farrakhan, like you just got done saying.
 Yeah.
 
 [02:48:19] Caller 42:  
-He just he just got all this money from Gaddafi.
+He just got all this money from Gaddafi.
 
 [02:48:22] Art Bell:  
 Well, he doesn't have it yet.

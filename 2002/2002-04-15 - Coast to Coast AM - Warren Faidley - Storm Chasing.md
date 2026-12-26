@@ -1478,7 +1478,7 @@ Correct. Straight line winds are just one direction.
 Yeah.
 
 [01:46:44] Warren Faidley:  
-In other words, when, for example, when the air falls from a thunderstorm and hits the ground, it moves out laterally in one direction. With a tornado, you have circulation, so the damage would be in a different type of pattern. The weather researchers or the people that go out and do damage surveys will look for this, they'll go and look at the weather data and see which way the wind was blowing and see if the if the damage relates to that. Of course, today there was no question; it was straight line winds.
+In other words, when, for example, when the air falls from a thunderstorm and hits the ground, it moves out laterally in one direction. With a tornado, you have circulation, so the damage would be in a different type of pattern. The weather researchers or the people that go out and do damage surveys will look for this, they'll go and look at the weather data and see which way the wind was blowing and see if the damage relates to that. Of course, today there was no question; it was straight line winds.
 
 [01:47:13] Art Bell:  
 All right. Here in the desert, we have these things called dust devils, and they always they look for all the world like miniature tornadoes. Now, what is the difference in the physics, if there is a difference, between a dust devil and a tornado that's formed as a result of a or you know comes from is mothered from a thunderstorm?
@@ -1712,7 +1712,7 @@ Absolutely, the jet stream is one of the most critical elements for the formatio
 Yes.
 
 [02:12:53] Warren Faidley:  
-Well, with the supercell storms you have out in the plains that create the majority of the of the large tornadoes, you do have jet stream winds which are venting the top of those storms, allowing the updrafts to survive for longer periods.
+Well, with the supercell storms you have out in the plains that create the majority of the large tornadoes, you do have jet stream winds which are venting the top of those storms, allowing the updrafts to survive for longer periods.
 
 [02:13:09] Art Bell:  
 Okay. About how high is the jet stream?

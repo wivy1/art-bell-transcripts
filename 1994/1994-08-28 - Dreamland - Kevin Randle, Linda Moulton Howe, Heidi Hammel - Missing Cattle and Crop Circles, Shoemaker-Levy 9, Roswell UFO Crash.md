@@ -346,7 +346,7 @@ I believe what they did in the movie was they took some of the testimony that ca
 
 But the beings found at Roswell, according to the eyewitnesses that we talked to, were much more human-looking than they were alien-looking. They're not the typical grays. The eyes, although larger than human eyes, still had pupils. The heads, although slightly larger than human heads, were, were just slightly larger than they would be proportioned for the body. The bodies were extremely thin. The bones were very fragile, according to that.
 
-So, so some of the things that we have learned from our investigation were incorporated in it. But they also they also wanted to make the creatures look alien, more alien than, than it is- than they probably were.
+So, so some of the things that we have learned from our investigation were incorporated in it. But they also wanted to make the creatures look alien, more alien than, than it is- than they probably were.
 
 [00:28:54] Art Bell:  
 All right, fine. Well, even, even so, Kevin, assuming that there were beings and they were recovered, we would not do autopsies and then cremate the remains. We would obviously retain for all time through some method or another these bodies. So someplace now today, those bodies must exist. I-
@@ -692,7 +692,7 @@ You can't you can't prosecute somebody for inventing a tale of a flying saucer i
 I see.
 
 [00:53:44] Kevin Randle:  
-And and I think it's sort of the same thing with Don Schmitt and me. We are now very visible on that, and if there was any kind of a move against us to suppress the information, then that would be a tacit admission that we were going down the right path. Their best move at the at the moment, is just to leave us alone. 
+And and I think it's sort of the same thing with Don Schmitt and me. We are now very visible on that, and if there was any kind of a move against us to suppress the information, then that would be a tacit admission that we were going down the right path. Their best move at the moment, is just to leave us alone. 
 
 There was a movie out a number of years ago where the reporter discovered a real live vampire, and he told told the vampire, "I'm going to tell the world you exist." And the vampire said to him, "Go ahead, nobody will believe you anyway." And I think that's kind of where we are in the UFO phenomenon. The government's attitude is, "Well, go ahead, nobody will believe you anyway." But eventually, we will. 
 
@@ -866,7 +866,7 @@ I'm calling from Bakersfield, California.
 Bakersfield. All right, KNZR. Kevin, what about it? What about this reluctance? What do you attribute it to? Would it be the social disruption that would be caused?
 
 [01:07:18] Kevin Randle:  
-I think that's part of it. I think part of it is the natural inertia of the government to declassify anything that has been classified. I think part of it is studies done by the government that suggest that if we announced that there were alien civilizations, there would be some sort of a reaction by the by the people. 
+I think that's part of it. I think part of it is the natural inertia of the government to declassify anything that has been classified. I think part of it is studies done by the government that suggest that if we announced that there were alien civilizations, there would be some sort of a reaction by the people. 
 
 I know that the Brookings Institution did a study in 1962 where they interviewed representatives of various disciplines such as anthropologists, economists, theologians. What would happen if there was a confrontation between people of Earth and an alien
 
@@ -886,7 +886,7 @@ Why do you think we're doing that? Do you think it's just nobody makes a decisio
 [01:09:34] Kevin Randle:  
 Nobody wants to decide this should be released and this shouldn't be released. 
 
-We found evidence of a of a first-aid manual that talked about mouth-to-mouth resuscitation that been classified during the Second World War, still being classified. For God's sakes, we're so far beyond mouth-to-mouth resuscitation; it's unbelievable. Yet that stuff is still held classified, and it's costing us billions of dollars a year to hold this stuff at the levels of classification they're held at, when they have absolutely no relevance. And so, if they're doing that with things that have no relevance, what about the stuff that could have an impact on our civilization and our society, like an announcement that there are that we have been visited by beings from another planet?
+We found evidence of a first-aid manual that talked about mouth-to-mouth resuscitation that been classified during the Second World War, still being classified. For God's sakes, we're so far beyond mouth-to-mouth resuscitation; it's unbelievable. Yet that stuff is still held classified, and it's costing us billions of dollars a year to hold this stuff at the levels of classification they're held at, when they have absolutely no relevance. And so, if they're doing that with things that have no relevance, what about the stuff that could have an impact on our civilization and our society, like an announcement that there are that we have been visited by beings from another planet?
 
 [01:10:17] Art Bell:  
 Absolutely right. All right, on the toll-free line, you're on the air with Kevin Randle. Good evening.
@@ -1014,7 +1014,7 @@ Well, I actually remember the other question. You want to know what they looked 
 Yeah, that's- oh, that's right, that's right.
 
 [01:15:20] Kevin Randle:  
-But, but what, what was the time travel aspect? The time travel aspect, I think, is one that is, is fascinating, but it leads to all kinds of additional problems, and I think that it's probably unlikely that that's what, what we're dealing with here is, are time traveling. It's just, it's just one of the possibilities, and I think there's a very remote, very remote possibility that's what we're dealing with here. What else would you like to know?
+But, but what, what was the time travel aspect? The time travel aspect, I think, is one that is, is fascinating, but it leads to all kinds of additional problems, and I think that it's probably unlikely that that's what, what we're dealing with here is, are time traveling. It's just one of the possibilities, and I think there's a very remote, very remote possibility that's what we're dealing with here. What else would you like to know?
 
 [01:15:48] Art Bell:  
 Where you think they would be from?
@@ -1075,7 +1075,7 @@ So there was a level of intimidation that was directed at the civilians. The mil
 All right. What about you, Kevin? I mean, you're writing about this. You're digging into it. At what point during the investigation did a couple of guys in suits come to you and say, "All right, Kevin, cool it. You know, or you're going to be in the desert"?
 
 [01:21:00] Kevin Randle:  
-Well, I always thought what the, what the military would do is call me to active duty and say, "Here's the stuff. It's classified. You can't talk about it. Tough luck."
+Well, I always thought what the military would do is call me to active duty and say, "Here's the stuff. It's classified. You can't talk about it. Tough luck."
 
 [01:21:07] Art Bell:  
 Right. Right.
@@ -1437,7 +1437,7 @@ Now, Frank Joyce, yes.
 In the movie, and also, what connection do you feel this has to the not so famous crash site in on the Plains of San Agustin?
 
 [01:45:34] Kevin Randle:  
-I think, first of all, Frank Joyce has said all along that Mac Brazel told him stuff, and he doesn't want to put words in a dead man's mouth and won't tell us what what Brazel may have told him in that first interview, so we just we just don't know.
+I think, first of all, Frank Joyce has said all along that Mac Brazel told him stuff, and he doesn't want to put words in a dead man's mouth and won't tell us what what Brazel may have told him in that first interview, so we just don't know.
 
 [01:45:49] Caller 19:  
 My personal opinion is there was no crash on the Plains of San Agustin.

@@ -1782,7 +1782,7 @@ Yes.
 I mean it's terrifying when you know you have no knowledge about this and suddenly you feel like you're totally out of control.
 
 [01:03:59] Art Bell:  
-Exactly. And if you think that's something, when a real OBE grabs you and takes hold and you leave your body, you actually leave your body. Well, then it's not so bad. That's the good part, actually, but that stuff that comes just before it, it's like it's like a warning. You would not feel good. You'd not feel comfortable. You'd not like it. You'd say, Hey, I want this to stop.
+Exactly. And if you think that's something, when a real OBE grabs you and takes hold and you leave your body, you actually leave your body. Well, then it's not so bad. That's the good part, actually, but that stuff that comes just before it, it's like a warning. You would not feel good. You'd not feel comfortable. You'd not like it. You'd say, Hey, I want this to stop.
 
 [01:04:29] Ross Mitchell (recording):  
 Find out more about tonight's guest. Log on to `coasttocoastam.com`.

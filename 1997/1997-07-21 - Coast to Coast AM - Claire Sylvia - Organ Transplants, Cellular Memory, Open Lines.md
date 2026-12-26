@@ -1144,7 +1144,7 @@ I actually thought it was very good.
 Yeah.
 
 [01:06:28] Art Bell:  
-You know, it's a it's a funny thing. I think that anybody in radio would appreciate very much that movie because it spent most of its time, frankly, dealing with how he dealt with NBC.
+You know, it's a funny thing. I think that anybody in radio would appreciate very much that movie because it spent most of its time, frankly, dealing with how he dealt with NBC.
 
 [01:06:40] Caller 20:  
 Yep.

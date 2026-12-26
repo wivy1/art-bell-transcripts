@@ -85,7 +85,7 @@ Great games on both. Well, what's a mother to do? Is there a difference in price
 Well, they've gotten pretty close. There's a lot of competition now between Apple and the other companies that make the PCs that use Windows. Apple used to be more expensive, but now the Apple computers have come down. There's a particular Apple computer, a Color Classic, that they're now selling a complete system for around $700, which wow, seems
 
 [00:11:38] Art Bell:  
-Is that a is that a basic system, Brian? In other words, do you get a modem with that, for example?
+Is that a basic system, Brian? In other words, do you get a modem with that, for example?
 
 [00:11:43] Brian Hammerstein:  
 You don't get a modem. I'm glad you mentioned that. A modem is something that you really should consider sinking a good amount of money into because the enjoyment that you get from using an online service is increased very much by having a higher speed modem. A lot of the times when you look at an advertisement in a newspaper showing a computer saying that it comes with a modem, it might come with a 2400 baud modem, which is much slower than the 9600 baud or even 14.4K baud modems that people enjoy using today. That's, I think, what both of us have.
@@ -202,7 +202,7 @@ Call Art Bell in the Kingdom of Nye, toll free at 1-800-618-8255, 1-800-618-TALK
 Certainly is good. Good evening. Good morning. Whatever the case may be, I have an expert on computers here, Brian Hammerstein, and I have them here because computers fascinate me, and I have them here because they ought to begin to fascinate you. You ought to begin thinking about getting into computers yourself, since it is the biggest growth industry in the United States, and it is the future. And so, I thought we should expose ourselves to a little information about this. And Brian, what I want to ask you is this: as these processors begin to get blindingly fast, and information is processed faster and faster and faster and faster, is the day going to come, Brian, when some machine is going to, in essence, come alive?
 
 [00:23:11] Brian Hammerstein:  
-Well, that's an interesting question. There's something called the Turing test that computer scientists have been taking in a in a lighthearted way for some time. The idea is to have someone typing at a computer in response to another person typing at another computer, and at one point substitute the other person for a piece of software so that the person is receiving responses from a piece of software, not from a person.
+Well, that's an interesting question. There's something called the Turing test that computer scientists have been taking in a lighthearted way for some time. The idea is to have someone typing at a computer in response to another person typing at another computer, and at one point substitute the other person for a piece of software so that the person is receiving responses from a piece of software, not from a person.
 
 [00:23:47] Art Bell:  
 Yes.
@@ -1334,7 +1334,7 @@ And others. You know, the thing that I really called about it, I'll keep it real
 Yes,
 
 [01:24:27] Caller 15:  
-I'm involved in financial services. He's done. They're not issuing 30-year Treasury bonds right now. They're running all of our debt on short-term paper. Right. Basically, they've taken out a adjustable rate mortgage on our on our national debt, and we're going to see higher interest rates.
+I'm involved in financial services. He's done. They're not issuing 30-year Treasury bonds right now. They're running all of our debt on short-term paper. Right. Basically, they've taken out a adjustable rate mortgage on our national debt, and we're going to see higher interest rates.
 
 [01:24:45] Art Bell:  
 Well, that's why every time Greenspan nudges at a notch, the market goes kaboom.
@@ -2139,7 +2139,7 @@ You will.
 Some good reasons.
 
 [01:58:30] Art Bell:  
-All right, Leonard. I'm gonna I'm gonna have faith. Something you're always telling me I should have, Leonard. I'm gonna have faith that you're gonna do a good job.
+All right, Leonard. I'm gonna have faith. Something you're always telling me I should have, Leonard. I'm gonna have faith that you're gonna do a good job.
 
 [01:58:37] Caller 27 (Leonard):  
 All right, sir.
@@ -2794,7 +2794,7 @@ Yeah, I just like to make a make a point, and that's that most of the senators t
 What places are those?
 
 [02:24:48] Caller 36:  
-Well, cities that are prone to violence, where protection, where you really wouldn't need something to protect your house and your property. And the other thing, I was, I'd like to, I'd like, is just a statement. I'd like to say that I, I think that for felony offenders, they should have a thousand mile radius law, where anybody convicted of a of a felony can't step foot within a thousand miles of where he committed that felony. And if they did something like that, they would lessen the chance of a felony felonious person reoffending.
+Well, cities that are prone to violence, where protection, where you really wouldn't need something to protect your house and your property. And the other thing, I was, I'd like to, I'd like, is just a statement. I'd like to say that I, I think that for felony offenders, they should have a thousand mile radius law, where anybody convicted of a felony can't step foot within a thousand miles of where he committed that felony. And if they did something like that, they would lessen the chance of a felony felonious person reoffending.
 
 [02:25:26] Art Bell:  
 Well, we could call it the scene of the crime provision.
@@ -3399,10 +3399,10 @@ That just seems far out. I mean, I do believe in the right of revolution, but it
 Well, I just said it on the air. I'll know when it's time, and I presume that most sensible people, most sensible Americans, or at least enough of them, will also know when it's time. So our argument is not about the ills that America has right now.
 
 [02:51:58] Caller 47 (Nathan):  
-I too, I too fear, or I'm concerned, and I've and I've been concerned a long time about the possibility of an oncoming police state, and I'm not I'm not insensitive to that.
+I too, I too fear, or I'm concerned, and I've and I've been concerned a long time about the possibility of an oncoming police state, and I'm not insensitive to that.
 
 [02:52:09] Art Bell:  
-If a whole bunch of people march on to Washington with guns, and then we're liable to we're liable to get that.
+If a whole bunch of people march on to Washington with guns, and then we're liable to get that.
 
 [02:52:15] Caller 47 (Nathan):  
 That's not that's not right at this time, in my view. One more thing, by the way.

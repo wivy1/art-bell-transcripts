@@ -494,7 +494,7 @@ We have very active convective things on Earth called thunderstorms.
 That's true.
 
 [00:47:21] Richard C. Hoagland:  
-And you get very strong. I mean, if you've ever been flying in an airplane, particularly in the lee of the Rocky Mountains, and you do not have your seatbelt fastened, bang bang. And suddenly, exactly, over the long term, and the long term in this case is months or years, even gases that are heavier than air will work their way up and down. And then what happens? You see, is that the solar ultraviolet begins to break the molecule apart. So it's the it's the chlorine that actually winds up floating up, and it's the chlorine that the damage. That's what attacks the oxygen, the triatomic oxygen, the O three, and basically makes ozone. Gobbles up ozone.
+And you get very strong. I mean, if you've ever been flying in an airplane, particularly in the lee of the Rocky Mountains, and you do not have your seatbelt fastened, bang bang. And suddenly, exactly, over the long term, and the long term in this case is months or years, even gases that are heavier than air will work their way up and down. And then what happens? You see, is that the solar ultraviolet begins to break the molecule apart. So it's the chlorine that actually winds up floating up, and it's the chlorine that the damage. That's what attacks the oxygen, the triatomic oxygen, the O three, and basically makes ozone. Gobbles up ozone.
 
 [00:48:09] Art Bell:  
 Okay. Well, I've always wondered about that. I always thought that a good question. Now we were talking about Finland and anti gravity. Yes. And Richard, I'm going to tell you about something I saw the other day, and I don't know if you happen to see it, but believe me when I tell you what I'm about to tell you is true. CNN ran a report again. I think it was Finland with video showing strong magnetic fields levitating. Get this, flowers, tadpoles, and spiders. I saw a spider, Richard, in midair. Just you know, absolutely as though there there was no gravity at all, moving his little legs around, probably wondering what the hell's going on. But he was levitated, and flowers. How could they do that with magnetics?
@@ -566,7 +566,7 @@ So if you keep stubbing your toe, it means you haven't got toe. Anyway, the poin
 Mm-hmm.
 
 [00:55:37] Richard C. Hoagland:  
-You know, for people who might find it hard to imagine that the that the visible is somehow modulated or influenced or shaped by the invisible, it's very easy to prove this if you're flying in an airliner. All right, now you don't want to be part of the experiment, but at least when you're leaving the ground, every stewardess takes the time to describe a set of events whereby if you were to participate in those events, you would see the invisible becoming visible. They read through that checklist and they show you how if you were to lose cabin pressure,
+You know, for people who might find it hard to imagine that the visible is somehow modulated or influenced or shaped by the invisible, it's very easy to prove this if you're flying in an airliner. All right, now you don't want to be part of the experiment, but at least when you're leaving the ground, every stewardess takes the time to describe a set of events whereby if you were to participate in those events, you would see the invisible becoming visible. They read through that checklist and they show you how if you were to lose cabin pressure,
 
 [00:56:17] Art Bell:  
 Yes,

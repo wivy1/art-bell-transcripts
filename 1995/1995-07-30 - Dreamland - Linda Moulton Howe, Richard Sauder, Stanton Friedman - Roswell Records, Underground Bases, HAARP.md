@@ -301,7 +301,7 @@ It has two stated scientific objectives that I am aware of. One is to a irradiat
 [00:39:28] Richard Sauder:  
 Yes, as a matter of fact, I am. As a third purpose, which I'll briefly touch on too, but I'm holding a little clipping here from Aviation Week & Space Technology, the September 26, 1994 issue. On page 11, they had a little one-paragraph entry with the heading of "Weird Science," and it deals with precisely this, Project HAARP, and they say that it would provide earth-penetrating tomography over most of the northern hemisphere. Such a capability would permit the detection and precise location of tunnels, shelters, and underground hardened military facilities. So here's verification from a very mainstream establishment journal that indeed that is exactly one of the purposes.
 
-Now I want to come back to that in a minute, but I want to touch on the on the third purpose, which I have heard discussed and bandied about in some other circles, which appears to be. to be in the process of charging up the ionosphere with this incredible amount of radio frequency electromagnetic energy. The intent seems to be to repel a layer of radioactively charged particles that is slowly settling closer and closer to the Earth's surface. This layer, as I understand it, occurred in the 1950s and 1960s when there was high-altitude nuclear testing by the United States. In particular, I'm not sure if the Soviets did.
+Now I want to come back to that in a minute, but I want to touch on the third purpose, which I have heard discussed and bandied about in some other circles, which appears to be. to be in the process of charging up the ionosphere with this incredible amount of radio frequency electromagnetic energy. The intent seems to be to repel a layer of radioactively charged particles that is slowly settling closer and closer to the Earth's surface. This layer, as I understand it, occurred in the 1950s and 1960s when there was high-altitude nuclear testing by the United States. In particular, I'm not sure if the Soviets did.
 
 [00:41:07] Art Bell:  
 You're saying that you're really saying they're trying to repair something they essentially broke.
@@ -319,7 +319,7 @@ I don't either. I don't have an advanced degree in the hard sciences. I'm a soci
 So there's no way to know for you to comment on what would occur should this layer not be repaired or continued?
 
 [00:41:40] Richard Sauder:  
-Well, I know that radioactive isotopes, especially long-lived, long-lived variety, are very poisonous, and you wouldn't want them in your in your immediate environment. So, if indeed this is the case, and there is a- if you, if you will- a layer of some sort or a band of some sort of highly radioactive particles, which were put there 20 or 30 years ago by the high-altitude nuclear explosion set off by the Pentagon, and if that's slowly coming closer to the Earth's surface, where it could circulate in the atmosphere and conceivably be breathed by us and get into our drinking water and into the plants that that we consume for food, then that could be a major public health crisis.
+Well, I know that radioactive isotopes, especially long-lived, long-lived variety, are very poisonous, and you wouldn't want them in your immediate environment. So, if indeed this is the case, and there is a- if you, if you will- a layer of some sort or a band of some sort of highly radioactive particles, which were put there 20 or 30 years ago by the high-altitude nuclear explosion set off by the Pentagon, and if that's slowly coming closer to the Earth's surface, where it could circulate in the atmosphere and conceivably be breathed by us and get into our drinking water and into the plants that that we consume for food, then that could be a major public health crisis.
 
 [00:42:28] Art Bell:  
 It absolutely would be, and you are the first one I have ever heard mention this as one of-
@@ -971,7 +971,7 @@ And the following comes from Marc Davenport, who of course is himself a research
 One is from John Rhodes himself, a researcher and previous guest on Dreamland. "Art, please ask Richard about the use of gravity anomaly maps in determining the location of underground facilities. I've used them in my own research and found them invaluable. Hi to Richard." What do you think?
 
 [01:32:41] Richard Sauder:  
-Sure, I think you have to use what works, and looking for geophysical anomalies is- is certainly one- one way you can approach this. I have not to this point. I, being a social scientist, have taken a slightly different tack in my in my research, social scientists are very prone to just going right to the government documents and looking for information.
+Sure, I think you have to use what works, and looking for geophysical anomalies is- is certainly one- one way you can approach this. I have not to this point. I, being a social scientist, have taken a slightly different tack in my research, social scientists are very prone to just going right to the government documents and looking for information.
 
 By training and by inclination, that's what we do, and that's what I did. And I dug up quite a lot of, as it turned out. I, by no means, wish to say that this is the only way to approach the issue. There's more than one way to skin a cat.
 

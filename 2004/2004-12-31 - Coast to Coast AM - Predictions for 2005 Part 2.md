@@ -2816,7 +2816,7 @@ Yes.
 People are going to repent for their sins. They're going to come closer to God.
 
 [02:26:26] Art Bell:  
-All right. All right. I'll tell you what. I'm going to, I'm going to relegate that into the proselytizing category. And that's a judgment call on my part. But that's the kind of call that. And I don't think I misunderstood anything this time. You know, I could hear it. I mean, I'm sure everybody listening could hear it. It was proselytizing, and you were using the time to do that instead of, even though you said you spoke to God. I'm respectful of all that, but still, it's proselytizing. So I'm not putting that down as an exact prediction. West of the Rockies, you're on the air. Hello.
+All right. All right. I'll tell you what. I'm going to relegate that into the proselytizing category. And that's a judgment call on my part. But that's the kind of call that. And I don't think I misunderstood anything this time. You know, I could hear it. I mean, I'm sure everybody listening could hear it. It was proselytizing, and you were using the time to do that instead of, even though you said you spoke to God. I'm respectful of all that, but still, it's proselytizing. So I'm not putting that down as an exact prediction. West of the Rockies, you're on the air. Hello.
 
 [02:27:05] Caller 44 (Mark):  
 Hello, Art.

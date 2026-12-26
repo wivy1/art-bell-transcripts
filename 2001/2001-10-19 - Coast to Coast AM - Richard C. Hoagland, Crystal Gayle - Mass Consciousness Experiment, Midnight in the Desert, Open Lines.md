@@ -1231,7 +1231,7 @@ And well, hold it, sir. Let me ask you. I know what I can see what road you're g
 Okay.
 
 [01:40:18] Art Bell:  
-I've got something I want you to I want you to ponder. Okay.
+I've got something I want you to ponder. Okay.
 
 [01:40:22] Caller 16 (Jonathan):  
 Okay.

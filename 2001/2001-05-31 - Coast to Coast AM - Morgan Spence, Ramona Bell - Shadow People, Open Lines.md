@@ -2858,7 +2858,7 @@ Oh, that's really interesting.
 Yeah.
 
 [03:34:32] Art Bell:  
-Ah, and that's a that's a good logical possibility. And I will ask the next scientist I can get on about that. How about that?
+Ah, and that's a good logical possibility. And I will ask the next scientist I can get on about that. How about that?
 
 [03:34:40] Caller 19 (Ken):  
 Sounds great. I got one last thing, and then I'll let you go

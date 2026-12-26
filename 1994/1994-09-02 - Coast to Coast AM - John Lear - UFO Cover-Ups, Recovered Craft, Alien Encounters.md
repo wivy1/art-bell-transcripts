@@ -40,7 +40,7 @@ Yes, involuntarily, I might add.
 Involuntarily. Well, look, we'll get to that. You've done something kind of interesting. You've given me this timeline, and I do appreciate it. I would like to go back over the history a little bit with you, John, and pick your brain about what you know about the incidents that you have listed for me. Did modern UFO ufology really begin about 1947?
 
 [00:06:58] John Lear:  
-Yeah, it really did with the Ken Arnold sighting. But now there's been a lot that happened before that. There was a recovery, I think, in 1941. I think in Arizona, and there was a lot of activity during World War II. But really, modern ufology started in 1947 with the recovery. Well, first with Ken Arnold's sighting up in Seattle, I think it was, and then the recovery of the of the craft in Roswell, New Mexico.
+Yeah, it really did with the Ken Arnold sighting. But now there's been a lot that happened before that. There was a recovery, I think, in 1941. I think in Arizona, and there was a lot of activity during World War II. But really, modern ufology started in 1947 with the recovery. Well, first with Ken Arnold's sighting up in Seattle, I think it was, and then the recovery of the craft in Roswell, New Mexico.
 
 [00:07:31] Art Bell:  
 Well, I'm not familiar with the Arnold sighting.
@@ -52,7 +52,7 @@ Well, the Ken Arnold sightings was when he saw those nine discs flying through t
 Ah.
 
 [00:07:56] John Lear:  
-And this happened like in late June of 1947, and coincidentally, just, you know, like a week later was this recovery of the of the craft in Roswell.
+And this happened like in late June of 1947, and coincidentally, just, you know, like a week later was this recovery of the craft in Roswell.
 
 [00:08:07] Art Bell:  
 Well, I say modern ufology. Really, there have been sightings, I suppose, for as long as man has been around to record them, haven't there?
@@ -118,7 +118,7 @@ Never. When I first got into what they call ufology, and I think it's a dumb nam
 
 And then that was like 1985, and now in September of 1994, I believe that the government was correct to cover it up. And as short as three or four years ago, I still thought they were planning to gradually release the information so that the public would, you know, not panic but accept this. And now I don't think they ever had any intention of doing that, and I don't think they have today. And as odd as it may sound, I kind of go along with it. I believe that the- really, the public does not have a need to know. They don't- certainly don't have a right to know. There's so many aspects to this thing that would that would really disrupt public life, as we know it, that that I don't think they had any intention of doing it.
 
-The only reason that they would maybe be forced to do it is if there was a crash or a landing that absolutely could possibly not be denied, and they have facilities and teams in place to prevent things like that ever happening. There have been saucers that have crashed very, very near to cities, and it's been completely covered up. They have teams that that go out, and it's their business to be sure that the that the public never finds out. And if this includes relocating personnel or even terminating personnel that have seen this unauthorized, either accidental or or on purpose, they go to that extent.
+The only reason that they would maybe be forced to do it is if there was a crash or a landing that absolutely could possibly not be denied, and they have facilities and teams in place to prevent things like that ever happening. There have been saucers that have crashed very, very near to cities, and it's been completely covered up. They have teams that that go out, and it's their business to be sure that the public never finds out. And if this includes relocating personnel or even terminating personnel that have seen this unauthorized, either accidental or or on purpose, they go to that extent.
 
 [00:15:03] Art Bell:  
 Well, I do know this. There have been crashes here near us, John. I'm to the west of you, and you know what I'm near.
@@ -311,7 +311,7 @@ But later the dentist was interviewed and said no, he didn't have an appointment
 All right, by 1956, with more recoveries having having been done, the first human mutilation occurred. Is that correct?
 
 [00:28:47] John Lear:  
-Yeah, well the first one that they knew about, and that was in the Grudge 13 report that Bill English read, and it was Jonathan P. Lovett, who was a tech sergeant out on the Holloman Range, and he and a captain were out there recovering some missile debris about three o'clock in the morning, and as the story goes, Lovett went over this hill to where there was kind of a bright shining light, and the captain called after him and didn't hear any response, and he went up to the to the hill and saw this disc with a with kind of a snake-like arm coming out of it, and it had grabbed Lovett, who was kicking and screaming, and dragged him in this saucer.
+Yeah, well the first one that they knew about, and that was in the Grudge 13 report that Bill English read, and it was Jonathan P. Lovett, who was a tech sergeant out on the Holloman Range, and he and a captain were out there recovering some missile debris about three o'clock in the morning, and as the story goes, Lovett went over this hill to where there was kind of a bright shining light, and the captain called after him and didn't hear any response, and he went up to the hill and saw this disc with a with kind of a snake-like arm coming out of it, and it had grabbed Lovett, who was kicking and screaming, and dragged him in this saucer.
 
 The captain, who was petrified, ran, got back in his jeep and went back to the base, and he was in fact charged with murder because there was no body. But about 10 days later they recovered the body. It was about ten miles downrange, and I won't go into the details, but it was horribly mutilated. Just use your imagination of how bad it could be, and it was worse than that.
 
@@ -365,7 +365,7 @@ Certainly, they could have a farm, and they wouldn't leave the bodies lying arou
 All right. The explosion over Nevada that you talked about, then a recovery of a craft in New Mexico, 1962.
 
 [00:33:54] John Lear:  
-Yeah, I was just trying to find a copy of that of the of the Las Vegas Sun had a front page story of this explosion and it occurred. Well, it was seen all over Nevada, but apparently a part of it crashed in Mesquite, and apparently that was one of the first test flights that our government made in a recovered extraterrestrial craft. And because of the disastrous outcome of it, there was no more testing until 1972. But apparently that was us trying to fly one of the extraterrestrial craft.
+Yeah, I was just trying to find a copy of that of the Las Vegas Sun had a front page story of this explosion and it occurred. Well, it was seen all over Nevada, but apparently a part of it crashed in Mesquite, and apparently that was one of the first test flights that our government made in a recovered extraterrestrial craft. And because of the disastrous outcome of it, there was no more testing until 1972. But apparently that was us trying to fly one of the extraterrestrial craft.
 
 [00:34:32] Art Bell:  
 Okay, is that one of them that had crashed, or was one turned over to us in some way, or-
@@ -387,7 +387,7 @@ And so, if you ever see a copy of this, you'll see Rod Serling, who does the nar
 All right, what is what is Dulce? The building of Dulce.
 
 [00:37:33] John Lear:  
-Dulce was an underground base that that's still active. It's on the it's on the Colorado-New Mexico border in the near the town of Dulce. It's completely underground. It's my understanding. It's about thousand to 1,500 feet underground, and it's where supposedly the CIA and the aliens do joint genetic experiments.
+Dulce was an underground base that that's still active. It's on the Colorado-New Mexico border in the near the town of Dulce. It's completely underground. It's my understanding. It's about thousand to 1,500 feet underground, and it's where supposedly the CIA and the aliens do joint genetic experiments.
 
 I've been out to Dulce. I've talked with Gabe Valdez, who was head of the Highway Patrol, New Mexico Highway Patrol, and his area was Dulce. I spent two evenings with him, driving around the entire area, heard all his stories about all the craft he'd seen, and the evidence that Dulce was was in fact there, and there's no question in my mind that it was there, and that it still is there.
 
@@ -419,7 +419,7 @@ How intriguing. Then there's 1967. This one's close to home. A big disc, a large
 [00:40:30] John Lear:  
 Yeah, a friend of mine, in fact, Tabitha was, I think, one of the students there, and they this disc hovered over the school, and the children were sent home, and they remember this incident quite clearly. I'm not sure whether it was her or somebody else, but that that did happen in 1967.
 
-And along with that, there was a landing at Nellis Air Force Base where a saucer landed, and people got out, and a colonel who was there drew his weapon, and the colonel was paralyzed in place, and the and the weapon rendered inoperative, and a few minutes later they took off.
+And along with that, there was a landing at Nellis Air Force Base where a saucer landed, and people got out, and a colonel who was there drew his weapon, and the colonel was paralyzed in place, and the weapon rendered inoperative, and a few minutes later they took off.
 
 [00:41:13] Art Bell:  
 Well, John, we're about out of hour here, out of this hour. But I want to ask you. You have flown and flown and flown and flown. You've been in our skies, looked more into the skies than probably most of us. In all those zillions of hours, how many air hours do you have now, John? Do you know? 17,000. 17,000 hours.
@@ -539,7 +539,7 @@ At any rate, the Dulce incident.
 [00:50:22] John Lear:  
 Okay, now the Dulce incident. I first heard about in 1986 or 1987 when I was invited to be part of a group of researchers who met at Crestone, Colorado, and we just traded information. And I was handed a letter by one of the guys who knew who had gotten this letter from a person who lived in Las Vegas, and said, "Why don't you research this?" And it talked about this underground base, and it was founded so far out. But I met with this person, and she had known one of the officers who had worked inside this base and originally told about the massacre at Dulce.
 
-I further heard a story by a guy named Paul Bennewitz who lived in Albuquerque who was involved in this, and he told me about it also. And the story went that in 1979 we had 44 scientists who were being instructed by the aliens in some subject. I don't know what it was, but they were being instructed at Dulce, and for some reason it was agreed that our security forces, our Delta Force, would not carry conventional weapons at any time in this classroom or around this area. And for some reason one of the officers walked in with a conventional sidearm, and the alien killed him outright. Now, how that was done, I don't know, but on the on the video on the monitor, his compatriots or the Delta Force saw that he was killed, and they went down en masse to exact revenge. And it ended up that all 44 scientists and about 66 of the Delta Force were killed. It was just a complete massacre.
+I further heard a story by a guy named Paul Bennewitz who lived in Albuquerque who was involved in this, and he told me about it also. And the story went that in 1979 we had 44 scientists who were being instructed by the aliens in some subject. I don't know what it was, but they were being instructed at Dulce, and for some reason it was agreed that our security forces, our Delta Force, would not carry conventional weapons at any time in this classroom or around this area. And for some reason one of the officers walked in with a conventional sidearm, and the alien killed him outright. Now, how that was done, I don't know, but on the video on the monitor, his compatriots or the Delta Force saw that he was killed, and they went down en masse to exact revenge. And it ended up that all 44 scientists and about 66 of the Delta Force were killed. It was just a complete massacre.
 
 So I just put this in the files. An interesting story, and it didn't come up again until Bob Lazar, who worked at the- at S-4, and we'll get into that later, read a report that documented this massacre. Now the only thing different about the report that he read was that it- In the report he read, the massacre occurred somewhere around Area 51 or Groom Lake.
 
@@ -703,7 +703,7 @@ He's not easy to get as an interviewee. I've tried to get Ed Walters a few times
 I would. I would be too if I had undergone what he did. I mean, he just took. It was merciless.
 
 [01:06:22] Art Bell:  
-Wasn't there something about somebody who supposedly found a model in a in a house that Walters had rented or something or another? I, I can't-
+Wasn't there something about somebody who supposedly found a model in a house that Walters had rented or something or another? I, I can't-
 
 [01:06:31] John Lear:  
 He sold his house, and the people who moved in found in the attic a model of what he had videotaped, made out of- I think he's a designer, an architect- out of some architectural drawings that he made. Unfortunately, the people who tried to hoax this used architectural drawings that were dated after, substantially after, this incident.
@@ -730,7 +730,7 @@ Because the disinformation is so firmly in place after 46 years that there's jus
 What is the John Lear hypothesis?
 
 [01:07:48] John Lear:  
-That was the hypothesis that I wrote in December of 1987 when I felt really strongly that people had to know what we're here and and they have a deal with our government to provide help in the in the security and the secrecy of the overall program in return for advanced technology, some of it weapons, some of it other technology, and it was just something that I wrote then, which became known as the John Lear hypothesis. Since then, I've you know modified several of the views, but essentially it's the same.
+That was the hypothesis that I wrote in December of 1987 when I felt really strongly that people had to know what we're here and and they have a deal with our government to provide help in the security and the secrecy of the overall program in return for advanced technology, some of it weapons, some of it other technology, and it was just something that I wrote then, which became known as the John Lear hypothesis. Since then, I've you know modified several of the views, but essentially it's the same.
 
 [01:08:24] Art Bell:  
 So by '87, you were deep into it.
@@ -1033,7 +1033,7 @@ Not very much. I told you much of the stuff. You know, the stuff I'm not talking
 But maybe not all.
 
 [01:30:36] John Lear:  
-No, not all, because there's a lot of a lot of sensitive, very sensitive stuff regarding religion.
+No, not all, because there's a lot of sensitive, very sensitive stuff regarding religion.
 
 [01:30:43] Art Bell:  
 All right, let us take some calls, John. And I want to remind everybody the toll-free line is East of the Rockies only at 1-800-618-8255. And let us venture forth. Hi there, on our East of the Rockies line, you're on the air with John Lear. Hello there. No, you're not. On the first-time caller line, you're on the air with John Lear. Good morning.
@@ -1203,7 +1203,7 @@ Well, I certainly respect his opinion, and since I don't have any hardware, I'm 
 John, at one time, can you tell the story about element 115?
 
 [01:38:15] John Lear:  
-Yeah, element 115 is, is the power source for these extraterrestrial craft. We've been able to synthesize up to like 106, but there is an element on up the line that is 115, and by pumping protons into 115, it becomes 116, which immediately decays. And what the what the result of the decay is is antimatter, and when antimatter is mixed with matter, it's 100% conversion of matter to energy, which is is a very very large explosion. And what they do is they control this explosion to create heat, and also out of this reaction, they pull off the gravity A wave. Without going into details, they use to propel themselves across the universe at speeds hundreds of times faster than the speed of light.
+Yeah, element 115 is, is the power source for these extraterrestrial craft. We've been able to synthesize up to like 106, but there is an element on up the line that is 115, and by pumping protons into 115, it becomes 116, which immediately decays. And what the result of the decay is is antimatter, and when antimatter is mixed with matter, it's 100% conversion of matter to energy, which is is a very very large explosion. And what they do is they control this explosion to create heat, and also out of this reaction, they pull off the gravity A wave. Without going into details, they use to propel themselves across the universe at speeds hundreds of times faster than the speed of light.
 
 [01:39:20] Art Bell:  
 At one time, and I, you tell as much of the story as you can, or tell me to go fly a kite. But you had your hands on some 115, didn't you?
@@ -1396,7 +1396,7 @@ Now, my wife, Marily, who didn't believe in any of this before, as a matter of f
 
 And here in 1986, I was on a flight to Frankfurt, and she and my daughter Jackie were out in the garden gardening. And about two o'clock in the afternoon, and Jackie looks up and she says, "Hey, Mom, look, a UFO." And they look up, and here's two of them at a very low altitude, less than a quarter of a mile away. They were going. They-I live right near Nellis Air Force Base. They were coming from Nellis and went around to the southern part of Sunrise.
 
-Now that's an extremely rare sighting, two discs in the in the daytime, and it really changed her opinion. Of course, she says, "Well, I saw them, but I still don't believe them." But but she did see them.
+Now that's an extremely rare sighting, two discs in the daytime, and it really changed her opinion. Of course, she says, "Well, I saw them, but I still don't believe them." But but she did see them.
 
 [01:50:14] Art Bell:  
 Well, maybe maybe that was the sighting that saved John Lear's marriage.
@@ -2074,7 +2074,7 @@ Now, was your sighting within the Manzano Weapons Storage Area, Coyote Canyon?
 Well, I was driving. I was on the highway driving home, and this was a large orange glowing sphere that went over my car, and it was heading due south into that area.
 
 [02:22:19] John Lear:  
-Yeah, well, there's been a lot of reports. Matter of fact, when I first got into this, Paul Bennewitz had just lived in the in the Four Hills section there, and he set up in 1980 a videotape which ran 24 hours a day. He changed it every eight hours, and he got some spectacular photos of dome-shaped objects taking off from the Manzano Weapon Storage Area.
+Yeah, well, there's been a lot of reports. Matter of fact, when I first got into this, Paul Bennewitz had just lived in the Four Hills section there, and he set up in 1980 a videotape which ran 24 hours a day. He changed it every eight hours, and he got some spectacular photos of dome-shaped objects taking off from the Manzano Weapon Storage Area.
 
 [02:22:43] Caller 24:  
 Well, I sometimes wonder if you know if they're saying that there's less action going on up in Nevada. Maybe some of it's moved here.
@@ -2406,7 +2406,7 @@ Okay. Time travel. The way the way you're looking at it, I think time travel bac
 All right, Juan, uh, Juan, what are you basing these comments?
 
 [02:35:37] Caller 29 (Juan):  
-Well, it's just like okay, let's say the extraterrestrials. Okay, you'd be a fool to think that we're the only ones in the in the universe.
+Well, it's just like okay, let's say the extraterrestrials. Okay, you'd be a fool to think that we're the only ones in the universe.
 
 [02:35:47] Art Bell:  
 Well, wait a minute, you are switching topics.
@@ -2592,7 +2592,7 @@ But the the mind has to, the mind that was given to us and the spirituality that
 That's right. You get to do what you want. You get to make your life and have fun and do whatever you want.
 
 [02:44:15] Caller 32 (Susan):  
-Right. Can Can you tell me if there's in the other dimensions of what you're talking about in the seventy or so groups, do they show any sign of their own spirituality? I'm not talking about religion here at all, but of a of a separate spirituality or more intense spirituality or just different or.
+Right. Can Can you tell me if there's in the other dimensions of what you're talking about in the seventy or so groups, do they show any sign of their own spirituality? I'm not talking about religion here at all, but of a separate spirituality or more intense spirituality or just different or.
 
 [02:44:41] John Lear:  
 No, I don't have an answer to that.
@@ -2881,7 +2881,7 @@ You're saying that most of the information in the books that you read are not oc
 No. No,
 
 [02:58:13] Caller 38:  
-Because I read a book about 10 years ago called The Cosmic Trigger: Final Secrets of the Illuminati, and how they were going to duplicate the Second Coming of Christ with the with the alien deal that people would believe that they were going to be saved by aliens.
+Because I read a book about 10 years ago called The Cosmic Trigger: Final Secrets of the Illuminati, and how they were going to duplicate the Second Coming of Christ with the alien deal that people would believe that they were going to be saved by aliens.
 
 [02:58:32] Art Bell:  
 Yeah, John, I understand what he's saying. I'm sure a lot of the religious folks out there think you've got three sixes somewhere tattooed under your hairline, huh, John?
@@ -2971,7 +2971,7 @@ MJ-12 was created by President Truman, and it more or less got out of hand in 19
 People who think we have a democracy, even a republic, are badly mistaken. We don't. But we hear it enough that we have a free country. You know, the bigger the lie, the more people believe it. But in fact, it's not true. MJ-12 runs the whole thing.
 
 [03:01:53] Caller 39:  
-Okay. One last thing, Art. Could you give the number, or not the number, the address to your to your network? I'll take it off the on the.
+Okay. One last thing, Art. Could you give the number, or not the number, the address to your network? I'll take it off the on the.
 
 [03:02:01] Art Bell:  
 The address to the network. What do you mean?
@@ -3022,7 +3022,7 @@ All right, good. On the, uh, toll-free line, you're on the air. Good morning.
 Hi, Vancouver, Canada calling. Art, great show. Hello, John. Um, I don't really know too much about UFOs, so I might... this might be a real basic question, but, um, can you tell me about navigation, uh, of these craft and what, what they'd be built of? What kind of, uh, compounds are...
 
 [03:03:49] John Lear:  
-It's my understanding that the that the material that they're made out of is more or less a grown material. They've been able to compact and compact the atom to such a tight state that it's almost indestructible. We've seen that many times where a saucer will crash into sand and be at a forty five degree angle impact, but there's little or no damage at all.
+It's my understanding that the material that they're made out of is more or less a grown material. They've been able to compact and compact the atom to such a tight state that it's almost indestructible. We've seen that many times where a saucer will crash into sand and be at a forty five degree angle impact, but there's little or no damage at all.
 
 As far as the navigation, I don't know how that works. I just know how the propulsion works.
 
@@ -3488,7 +3488,7 @@ He, he also said though that the ones that you know were you know they kind of k
 He said they had special editions of films that were very subliminal, and they would get like a control who would make friends with certain individuals, and they would go over to the guy's house, you know, and show him a special copy of E.T., except the guy's not knowing he's watching a special copy of E.T., and they would program these people up to a point where they would either give them a hypnotic experience, or they would actually - and I thought this kind of amusing - but he said they actually hired dwarfs and would dress them up and have a whole theater set up to be like a ship and give these people a physical experience, so that even if they took them out and they got out to a psychiatrist or a hypnotist who was not even believing in this, when he would put them under, that he would get the reading back from them that they actually believed what they went under.
 
 [03:24:27] Art Bell:  
-All right, kind of a kind of a Mission: Impossible sort of setup.
+All right, kind of a Mission: Impossible sort of setup.
 
 [03:24:31] John Lear:  
 Yeah, that's true, and it's been detailed by Martin Cannon, the government abductions, and yeah, they do pretend they're aliens.

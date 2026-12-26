@@ -731,7 +731,7 @@ Yes, sir. It will. Anyway, I love. And again, I'm not I don't I'm not reading an
 Well, that's fine. I'm just giving it.
 
 [00:45:05] Art Bell:  
-And if you listen to the if you listen to the news on the hour, they're beginning to report on this now in the national news every hour.
+And if you listen to the news on the hour, they're beginning to report on this now in the national news every hour.
 
 [00:45:12] Caller 11 (Scott):  
 Actually, can I talk about Mir? I've been listening. Sure. Heard quite a bit. Sure. I'm a ham operator like yourself, and I've spoken with John Blaha and Jerry Linenger. Yeah, and I was hoping to import Mike Foale, but fortunately, situation you can't do it. I think the situation up there is probably grimmer. And like your previous talk about Mir, I didn't think the situation was as bad as people were talking about. But this time, I think it's worse.

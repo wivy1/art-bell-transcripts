@@ -1781,7 +1781,7 @@ In a cursed body, and you get born again, and you
 Well, or maybe in a somewhat less cursed body.
 
 [02:23:32] John Milor:  
-It dies, therefore it's cursed, not immortal. All right. What he's talking about is the resurrection of the dead, which is specifically mentioned in the Bible, and that the that the dead in Christ will rise first, and that we will be physically reunited with our spiritual bodies. I mean, this applies to those that die in Christ. And yes, I fully believe in that, but I don't consider that reincarnation. Although I guess you could, in a
+It dies, therefore it's cursed, not immortal. All right. What he's talking about is the resurrection of the dead, which is specifically mentioned in the Bible, and that the dead in Christ will rise first, and that we will be physically reunited with our spiritual bodies. I mean, this applies to those that die in Christ. And yes, I fully believe in that, but I don't consider that reincarnation. Although I guess you could, in a
 
 [02:23:58] Art Bell:  
 One night, I asked callers just for fun, what what would be their attitude if they woke up one day and all of the born again Christians were gone, gone?
@@ -1820,7 +1820,7 @@ That's true.
 And people simply disappearing off the planet-that's something God's doing. That's God's in control. So, to me, I would say that would-that should be an eye-opener. If you have people telling you, " Look, the Bible says this is going to happen. The Bible says this is going to happen," you know, over and over again, saying that to you and saying, " You know, you need to read the Bible, or at least, you know, ask God if He's real. Really seek Him out because He'll answer you, and He's a real and personal God, and He won't leave you high and dry if you really want to know." And they're telling you all of this, and then all of a sudden, boom! This happens.
 
 [02:25:49] Art Bell:  
-Well, John, I've asked, and I have not yet had an answer. You know, I've done that. Show me a sign. We all probably have done it in our in our heads privately, really reverently, with reverence rather. And I've never had an answer yet.
+Well, John, I've asked, and I have not yet had an answer. You know, I've done that. Show me a sign. We all probably have done it in our heads privately, really reverently, with reverence rather. And I've never had an answer yet.
 
 [02:26:04] John Milor:  
 Keep asking. Sometimes it's slow coming. I asked for quite a while, and you know, I was involved in a lot of things, and I was searching. And I can I can tell you know the fact that you have this show on and that you're involved in all of these things that are you know spiritual in nature.

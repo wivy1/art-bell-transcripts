@@ -521,7 +521,7 @@ And so forth and so on. By the way, you were mentioning things about bad operati
 Right.
 
 [00:32:31] Wayne Green:  
-And when I operate from some strange place, you know, like oh, anywhere over in the in the Pacific area, from Sabah or Brunei or Sarawak, Thailand, and things like that, I am inundated by thousands of these Japanese amateurs, and they are very good operators. They are the best ham operators in the world.
+And when I operate from some strange place, you know, like oh, anywhere over in the Pacific area, from Sabah or Brunei or Sarawak, Thailand, and things like that, I am inundated by thousands of these Japanese amateurs, and they are very good operators. They are the best ham operators in the world.
 
 [00:32:56] Art Bell:  
 All right. If Wayne Green was the dictator, and you'd make a good one, by the way, of ham radio. And you could either loosen or tighten or change regulations with regard to licensing here in this country. How would you do it?
@@ -1243,7 +1243,7 @@ And let's see.
 That's a good title. Books you're crazy if you don't read. Be a good title for a list.
 
 [01:22:59] Wayne Green:  
-Well, it takes me a little time because I've got 49 books here, and I just I just ran into a review of the 50th.
+Well, it takes me a little time because I've got 49 books here, and I just ran into a review of the 50th.
 
 [01:23:05] Art Bell:  
 Okay. Kinship with All Life is the name of the book.
@@ -1300,7 +1300,7 @@ Okay, it's Wayne Green, Peterborough, New Hampshire. O three four five eight one
 Okay.
 
 [01:24:47] Wayne Green:  
-As a matter of fact, I get letters just with my picture on it and the and the zip code.
+As a matter of fact, I get letters just with my picture on it and the zip code.
 
 [01:24:54] Art Bell:  
 All right. Is is there a telephone number people can call to order things or?
@@ -1501,7 +1501,7 @@ Lovely show. Enjoying myself listening to that. That was one of the questions I 
 Well, I don't know if that's the most efficient. Repeaters in geosynchronous orbit are much better, aren't they, Wayne?
 
 [01:32:08] Wayne Green:  
-Oh, sure. Well, you could use laser, and that would give you a wider bandwidth to use. But using radio at microwave frequencies does a pretty good job of it, and it's a it's a lot easier to keep to receive and transmit both ways. A laser calls for a very very accurate aiming.
+Oh, sure. Well, you could use laser, and that would give you a wider bandwidth to use. But using radio at microwave frequencies does a pretty good job of it, and it's a lot easier to keep to receive and transmit both ways. A laser calls for a very very accurate aiming.
 
 [01:32:29] Art Bell:  
 You bet. All right, wildcard line. You're on the air with Wayne Green. Good morning.

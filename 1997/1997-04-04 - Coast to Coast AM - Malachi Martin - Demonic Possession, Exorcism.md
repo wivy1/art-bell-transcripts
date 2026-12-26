@@ -734,7 +734,7 @@ That is a question I want to answer, and it's something along the following line
 Its will has been broken.
 
 [01:04:26] Malachi Martin:  
-Yes, its power properly has been broken because the will, their will, stays firmly anti-God, and full of hate, and full of filth, real filth. Filth is disgusting, but you take away their power. There comes a moment when you almost hear, and sometimes you do hear, what would be described in human language as a yowl of pain, a real groan. But it sometimes has a physical analogue coming from the mouth of the of the possessed person.
+Yes, its power properly has been broken because the will, their will, stays firmly anti-God, and full of hate, and full of filth, real filth. Filth is disgusting, but you take away their power. There comes a moment when you almost hear, and sometimes you do hear, what would be described in human language as a yowl of pain, a real groan. But it sometimes has a physical analogue coming from the mouth of the possessed person.
 
 [01:05:10] Art Bell:  
 An agony.
@@ -1031,7 +1031,7 @@ It's all yes or yes or no.
 I see.
 
 [01:29:41] Malachi Martin:  
-You know, it's like say, will you come to bed with me? No, I won't. Yes, I will. You know, it's a it's a definitive thing. Or you do it symbolically. You know.
+You know, it's like say, will you come to bed with me? No, I won't. Yes, I will. You know, it's a definitive thing. Or you do it symbolically. You know.
 
 [01:29:51] Art Bell:  
 Ah, I know.
@@ -1121,7 +1121,7 @@ It's no thing in Punch magazine. Yes, but that's the so it's generally it's the 
 Quite right.
 
 [01:38:31] Malachi Martin:  
-But they're called that, and that's the distinction. What the what the demon wants is control of those faculties.
+But they're called that, and that's the distinction. What the demon wants is control of those faculties.
 
 [01:38:42] Art Bell:  
 Well, I have a feeling that the nature of the soul doesn't change as times modernize and computers get faster.
@@ -1433,7 +1433,7 @@ She just knows, and mothers have it sometimes for their children, and fathers fo
 So this middle area is is is neither good nor evil, but perhaps has most things both.
 
 [02:18:06] Malachi Martin:  
-Yes, it is. It's utilized by the demons, and if I can be attracted to that plateau, and exercise those gifts, if I have some of them, and a lot of us have remnants of these in our in our beings, I can be deceived. I can be taken over. And that's why channeling and remote viewing is so dangerous, or things like the Ouija board or transcendental meditation. Why? Because you open up your mind and soul. You say, "Come in, whoever you are. Come in and talk to me."
+Yes, it is. It's utilized by the demons, and if I can be attracted to that plateau, and exercise those gifts, if I have some of them, and a lot of us have remnants of these in our beings, I can be deceived. I can be taken over. And that's why channeling and remote viewing is so dangerous, or things like the Ouija board or transcendental meditation. Why? Because you open up your mind and soul. You say, "Come in, whoever you are. Come in and talk to me."
 
 [02:18:42] Art Bell:  
 Yeah, and when you've got an open door, you never know who might walk through.
@@ -1676,7 +1676,7 @@ Yes, it's an honor to be talking to both of you, Father and Art. Thank you.
 Thank you very much. It's very nice.
 
 [02:28:58] Caller 4:  
-One of my questions is, what is the best thing we can do to protect our family from the from the devil? And the other one would be, I'm in a Catholic faith, and it says there's only one baptism for the forgiveness of sins.
+One of my questions is, what is the best thing we can do to protect our family from the devil? And the other one would be, I'm in a Catholic faith, and it says there's only one baptism for the forgiveness of sins.
 
 [02:29:13] Malachi Martin:  
 Yes.
@@ -1718,7 +1718,7 @@ And how do you do? You make the sign of the cross in the far with your thumb, an
 That's really something.
 
 [02:32:41] Malachi Martin:  
-Yeah, but we've lost that whole theology has been wiped out by our by our sort of our garbage today. But that's Christian tradition. That's how you guard these children, and how you preserve them and teach them to get down on their knees and to pray to God.
+Yeah, but we've lost that whole theology has been wiped out by our sort of our garbage today. But that's Christian tradition. That's how you guard these children, and how you preserve them and teach them to get down on their knees and to pray to God.
 
 [02:32:59] Art Bell:  
 All right, Wildcard Line, you're on the air with Father Malachi Martin. Hi, where are you, please?
@@ -2321,7 +2321,7 @@ Okay, my point is, then that would show that the Earth is not special. Even assu
 I know if we knew that, but we don't know it scientifically.
 
 [03:03:17] Caller 10 (Bill):  
-Well, I'm saying let's assume just for my for my question that that is true.
+Well, I'm saying let's assume just for my question that that is true.
 
 [03:03:20] Caller 10 (Bill):  
 Let's assume 10 years from now,
@@ -2525,7 +2525,7 @@ Hello. Yes, my name is Shane, and I'm calling from Minneapolis.
 All right, Shane.
 
 [03:12:08] Caller 13 (Shane):  
-And excuse me, I have a question. First, Father, I think you're a great man, and God bless you for what you're doing. Thank you. Just Just one thing. I was told that Lucifer can appear as an angel of light. That's right. Saint Paul says so. Yeah, and and what's the story with I'm excuse me. I'm a countryman from Ireland. Ah, what part? I'm from Galway. God help us, save us. All my family comes from Galway. No kidding. Yep. Well, I was told that Lucifer can appear as an angel of light. I'm just wondering what your what your thoughts on the life of Knock and the oh, I firmly believe in the in the 1879 revelation of Knock. I firmly believe in it. Yes. And what about all the later ones in the 80s with the Cork and Dublin? Well, that's something else.
+And excuse me, I have a question. First, Father, I think you're a great man, and God bless you for what you're doing. Thank you. Just Just one thing. I was told that Lucifer can appear as an angel of light. That's right. Saint Paul says so. Yeah, and and what's the story with I'm excuse me. I'm a countryman from Ireland. Ah, what part? I'm from Galway. God help us, save us. All my family comes from Galway. No kidding. Yep. Well, I was told that Lucifer can appear as an angel of light. I'm just wondering what your what your thoughts on the life of Knock and the oh, I firmly believe in the 1879 revelation of Knock. I firmly believe in it. Yes. And what about all the later ones in the 80s with the Cork and Dublin? Well, that's something else.
 
 [03:13:07] Malachi Martin:  
 I the Church has not spoken on that, Shane.
@@ -2594,7 +2594,7 @@ We will outwait this too.
 All right, Shane.
 
 [03:14:46] Caller 13 (Shane):  
-Yeah, sounds good. Well, keep up your up your work. You're doing a terrific job, and God bless you and Art also.
+Yeah, sounds good. Well, keep up your work. You're doing a terrific job, and God bless you and Art also.
 
 [03:14:53] Art Bell:  
 Thanks, brother. Well, west of the Rockies. You're on the air with Doctor, actually Father, Both Malachi Martin. Hi,
@@ -2816,7 +2816,7 @@ And Leviathan does mean, just in Hebrew, it means a big, bulky, ungainly animal.
 Oh, I thought it was like a fire-breathing dragon.
 
 [03:21:38] Malachi Martin:  
-Well, that's another interpretation on it. But commentators say that what the writer was talking about, he was a he was a South Semitic man writing this sometime about what, who about 400, 300 BC, writing this play about Job in three acts. By the way, there are three acts in the play in the book, but that he was drawing on sort of mythical mythologization of things like the storm and things like dragons resembling the rhinoceros.
+Well, that's another interpretation on it. But commentators say that what the writer was talking about, he was a South Semitic man writing this sometime about what, who about 400, 300 BC, writing this play about Job in three acts. By the way, there are three acts in the play in the book, but that he was drawing on sort of mythical mythologization of things like the storm and things like dragons resembling the rhinoceros.
 
 [03:22:15] Caller 16:  
 See,
@@ -2921,7 +2921,7 @@ I want to wish you a very good day and a lot of blessings on you and your wife.
 Thank you, Father.
 
 [03:26:28] Malachi Martin:  
-And I want to thank you for having me as your guest. It is a privilege, and I regard it as something that leaves me. It's like when I was preparing for us and thinking about it all day yesterday. It's like I was like a schoolboy on the eve of a holiday. I really was. I was looking forward to it so much, and you're very patient. And I, I do explode my P's and my B's because I, I, I get excited and lift the receiver close to my lips to emphasize, as if I need to do that. But that's my, that's my fuddy-duddy behavior, and I know you forgive me for it.
+And I want to thank you for having me as your guest. It is a privilege, and I regard it as something that leaves me. It's like when I was preparing for us and thinking about it all day yesterday. It's like I was like a schoolboy on the eve of a holiday. I really was. I was looking forward to it so much, and you're very patient. And I, I do explode my P's and my B's because I, I, I get excited and lift the receiver close to my lips to emphasize, as if I need to do that. But that's my fuddy-duddy behavior, and I know you forgive me for it.
 
 [03:26:58] Art Bell:  
 I absolutely do, Father.

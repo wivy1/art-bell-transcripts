@@ -166,7 +166,7 @@ Okay. My name is Herbert. I'm a truck driver.
 Yes, sir.
 
 [00:17:46] Caller 4 (Herbert):  
-I was in the I was in the military, stationed on in Mayport, Florida. Lived on base housing, and we had a baby goat. The wife started hearing it at different times. It would cry, and when I started hearing it, I'm sure you're familiar with footy pajamas.
+I was in the military, stationed on in Mayport, Florida. Lived on base housing, and we had a baby goat. The wife started hearing it at different times. It would cry, and when I started hearing it, I'm sure you're familiar with footy pajamas.
 
 [00:18:04] Art Bell:  
 With what kind of pajamas?

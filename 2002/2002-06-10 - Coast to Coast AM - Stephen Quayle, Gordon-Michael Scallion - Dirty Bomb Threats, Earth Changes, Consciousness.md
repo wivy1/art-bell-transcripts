@@ -521,7 +521,7 @@ I would say absolutely, because again,
 How do they do that?
 
 [00:41:02] Stephen Quayle:  
-Well, how do they do that? First of all, if you notice the repetition of the stories, it almost gets you know ad nauseum. I mean, it's continual over. But bottom line is they have a lot of they have a lot of power. They control all the licenses through the FCC. They have their people that they, you know, basically can say, "Hey, we want this story run."
+Well, how do they do that? First of all, if you notice the repetition of the stories, it almost gets you know ad nauseum. I mean, it's continual over. But bottom line is they have a lot of power. They control all the licenses through the FCC. They have their people that they, you know, basically can say, "Hey, we want this story run."
 
 [00:41:24] Art Bell:  
 Stephen Quayle, listen, we're out of time. I'm having you back. I'm having you back real soon. All right.
@@ -1490,7 +1490,7 @@ And those plans have been put on hold because of other world events that are goi
 Yeah, Israel.
 
 [02:49:12] Gordon-Michael Scallion:  
-And then I see us you know supporting them in different ways, mostly through arms and through intelligence and special forces. But I don't see a I don't see a buildup like we had with the Gulf War at all.
+And then I see us you know supporting them in different ways, mostly through arms and through intelligence and special forces. But I don't see a buildup like we had with the Gulf War at all.
 
 [02:49:28] Art Bell:  
 And you see this nuclear exchange, we'll call it, in the Middle East in the next couple of years.

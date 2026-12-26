@@ -1601,7 +1601,7 @@ And I have detected a satanic influence out out of like on eight out of ten, if 
 Yeah.
 
 [03:31:09] Caller 7:  
-And I know what the influence is like because I've been under satanic attack myself, and so I just you know thought people should know that it's a true spiritual sickness. You know, you hear on talk radio, people talk all the time. They go, "Well, people have a moral problem," and they're really not exactly correct. A healthy spirit will automatically produce good morals. It just it just automatically happens. So we, it's my opinion in this country that we are extremely spiritually unhealthy from nourishing our spirits with unhealthy things.
+And I know what the influence is like because I've been under satanic attack myself, and so I just you know thought people should know that it's a true spiritual sickness. You know, you hear on talk radio, people talk all the time. They go, "Well, people have a moral problem," and they're really not exactly correct. A healthy spirit will automatically produce good morals. It just automatically happens. So we, it's my opinion in this country that we are extremely spiritually unhealthy from nourishing our spirits with unhealthy things.
 
 [03:31:42] Art Bell:  
 Probably, yes.

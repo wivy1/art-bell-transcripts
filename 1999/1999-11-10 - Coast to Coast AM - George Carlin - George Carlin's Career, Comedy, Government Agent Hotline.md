@@ -802,7 +802,7 @@ Do you think it's just negligence on the government's part? Because if so, you p
 Well, even among government agencies, the DIA, the FBI, the CIA, the NSA people, they all
 
 [01:10:05] Caller 7:  
-More money. We're not in the business of losing information. Banks aren't in the in the business of losing money. The power companies aren't in the business of losing power.
+More money. We're not in the business of losing information. Banks aren't in the business of losing money. The power companies aren't in the business of losing power.
 
 [01:10:14] Art Bell:  
 Right.
@@ -889,7 +889,7 @@ Yeah, but there would be a potential gigantic logjam. Now, the only thing I was 
 Well, I think
 
 [01:14:27] Art Bell:  
-911 systems. To me, that definitely falls in the in the category of safety.
+911 systems. To me, that definitely falls in the category of safety.
 
 [01:14:33] Caller 8 (Larry):  
 Well, what's scarier about all that is? Wouldn't you think that before they cleared his speech, someone would have said, "Wait a minute, we're in conflict with something else that came out of our office here a few days earlier."
@@ -1066,7 +1066,7 @@ He was he was shown the door early.
 I see.
 
 [01:27:09] George Carlin:  
-But but they were both very funny. My mother, who I did have in my life as a youngster, my mother could come home from work riding the bus in New York City, and she could tell you a story that happened. Something happened on the bus, and she could do three or four voices of the people, and she'd improve everything they said, and she'd always have a punchline, a great punchline. So there's a genetic strain, and particularly I think the Irish have have a gift to that. And so I have pretty much I couldn't help it. I found that it got me a lot of attention and approval as a as a youngster. I lived kind of a lonesome life, which I enjoyed. But
+But but they were both very funny. My mother, who I did have in my life as a youngster, my mother could come home from work riding the bus in New York City, and she could tell you a story that happened. Something happened on the bus, and she could do three or four voices of the people, and she'd improve everything they said, and she'd always have a punchline, a great punchline. So there's a genetic strain, and particularly I think the Irish have have a gift to that. And so I have pretty much I couldn't help it. I found that it got me a lot of attention and approval as a youngster. I lived kind of a lonesome life, which I enjoyed. But
 
 [01:27:45] Art Bell:  
 What about school? I mean, were you like that in school? Because I got in a lot of trouble.
@@ -1225,7 +1225,7 @@ And I will cop out to that. I'm sure there's some flame burning dimly in me that
 Now you see, I had callers just before you came on who were talking about this. They're in great fear of it. They talk about the new world order. They're talking about UN troops coming in and taking over the U.S. and the world and all, all of that.
 
 [01:35:45] George Carlin:  
-Well, you know something? When you're stuck in local time, that is when your when your mind, your thoughts, your parameters are stuck in local time. You see things on a small level, on a limited basis. And but I think that if if there is ever to be a golden age of this species, a true golden age, it will not include borders and 168 countries in 2,000 or 5,000 languages, whatever the real count is these days. It will not include those things. This is a very young, primitive species. The fact that our technology has raced eons ahead of us is interesting, and it gives us a lot of toys and things. But we're still very close to who we were 10,000 years ago. It's a drop in the bucket of time.
+Well, you know something? When you're stuck in local time, that is when your mind, your thoughts, your parameters are stuck in local time. You see things on a small level, on a limited basis. And but I think that if if there is ever to be a golden age of this species, a true golden age, it will not include borders and 168 countries in 2,000 or 5,000 languages, whatever the real count is these days. It will not include those things. This is a very young, primitive species. The fact that our technology has raced eons ahead of us is interesting, and it gives us a lot of toys and things. But we're still very close to who we were 10,000 years ago. It's a drop in the bucket of time.
 
 [01:36:34] Art Bell:  
 So in other words, you look at current social behavior and it's not that much above caveman level.
@@ -1384,7 +1384,7 @@ Absolutely, but but I think let me just try and make a pass at the positive thin
 Are you not though somewhat in contradiction with yourself though? Because you earlier said that until we erase the borders, the nationalism, all the rest of it. Well, once you've done all that, you've got a bunch of people that are holding hands and you know talking about love, and that's it.
 
 [01:46:47] George Carlin:  
-Well, maybe not. And maybe we're destined to do that. I mean, I can't sketch out the exact outcome that I would like. What I would love to see is that we get beyond these things that limit the human mind. Now, I think we put we put restrictions on ourselves with these boundaries, not just political boundaries, but intellectual boundaries. I would love to see a completely anarchistic human race where everybody really gets to pursue everything they would like to. I don't know how that would ever work. We might need 10 million years. I don't think it's in the cards. I think we're a cursed species. I think we're a we're a chemical accident, and I don't think there's any hope for us. The other thing, the other part of me is just a wish part. That's just oh, wouldn't it be nice? Wouldn't it be great? I don't believe it really can happen.
+Well, maybe not. And maybe we're destined to do that. I mean, I can't sketch out the exact outcome that I would like. What I would love to see is that we get beyond these things that limit the human mind. Now, I think we put we put restrictions on ourselves with these boundaries, not just political boundaries, but intellectual boundaries. I would love to see a completely anarchistic human race where everybody really gets to pursue everything they would like to. I don't know how that would ever work. We might need 10 million years. I don't think it's in the cards. I think we're a cursed species. I think we're a chemical accident, and I don't think there's any hope for us. The other thing, the other part of me is just a wish part. That's just oh, wouldn't it be nice? Wouldn't it be great? I don't believe it really can happen.
 
 [01:47:37] Art Bell:  
 A chemical accident. We crawled, in other words, way back when, out of some mud puddle or the ocean to become what we are now.
@@ -1636,13 +1636,13 @@ Ah, yeah, the light dome. Yep. Well, I'm over here under the light dome, Art, an
 Well, you get sixty-five miles away from that city, and you will see stars. You'll see the Milky Way from one side, all the way to the other side of the horizon.
 
 [01:56:44] George Carlin:  
-Well, I drive home from here every time I leave here, and I leave here four or five times a year, and I drive back to Los Angeles, and I always stop a couple of times out in the middle of everywhere, and take a good look. I do know about the about the names of about sixty five stars. I have to be up to snuff on them. Sometimes I get a little rusty, and I probably drop down to forty or so. But I love the sky. I love. I call it my backyard. I think of it as as something unchanging that I can find it from Cleveland. I can find it from Manila, and and it's regular and predictable. And I know my stars and I know my constellations. So I love it, and I know what you mean when you refer to that Milky Way.
+Well, I drive home from here every time I leave here, and I leave here four or five times a year, and I drive back to Los Angeles, and I always stop a couple of times out in the middle of everywhere, and take a good look. I do know about the names of about sixty five stars. I have to be up to snuff on them. Sometimes I get a little rusty, and I probably drop down to forty or so. But I love the sky. I love. I call it my backyard. I think of it as as something unchanging that I can find it from Cleveland. I can find it from Manila, and and it's regular and predictable. And I know my stars and I know my constellations. So I love it, and I know what you mean when you refer to that Milky Way.
 
 [01:57:28] Art Bell:  
 Have you ever seen anything in that great sky that you cannot explain?
 
 [01:57:32] George Carlin:  
-No, you know, I'm a little disappointed in what we'll call the world of the paranormal or or the extra normal or whatever is a proper way to phrase it. I kind of root for and I wish for a sighting, a visitation, an experience of a of a ghost or an afterlife or a previous life or something. I've never had any of them. I have a fairly good intellect and I'm very open to these things. I have my skepticism. I have that part. I do respect science and and you know, repeatable scientific experiments.
+No, you know, I'm a little disappointed in what we'll call the world of the paranormal or or the extra normal or whatever is a proper way to phrase it. I kind of root for and I wish for a sighting, a visitation, an experience of a ghost or an afterlife or a previous life or something. I've never had any of them. I have a fairly good intellect and I'm very open to these things. I have my skepticism. I have that part. I do respect science and and you know, repeatable scientific experiments.
 
 [01:58:06] Art Bell:  
 Are you really open to these things, though, or, or are you more of a control freak?
@@ -1678,13 +1678,13 @@ Yes, that's right.
 And that planet will come back, and you have to wonder what those who created with us would. I mean, look at California for example. Now this may be a little lighthearted, but when I was young, it was the coolest thing to go to California, and I did. I got up and I left and I went to California, and it was great. Today, when I go to California, I am appalled. I am absolutely appalled. I mean, what has happened to that golden state, that once great place to go to? It is regulated to death, taxed to death. It's a disaster. It's a social disaster. I mean, you can go and spend a little time in a lot of cities in California, and you can count the muzzle flashes. You know.
 
 [02:00:45] George Carlin:  
-Yes, and it's just ugly. It's ugly to the eye, from the air, from the ground. There are too many humans to begin with everywhere. There are certainly too many of them packed into the population centers of California. I live in Southern California. The one thing I can say that I have good about my existence there is I live in Venice, down on those little canals, and I hear the ducks every night or in the middle of the morning. And at least I'm close to the ocean, and I'm a little bit away from the sound of traffic, and it's like a small oasis, but I agree with you, and I think it's true of most everywhere. Too many people, too much acquisition of goods, too many people hunting money and position and possessions. Everyone wants a salad shooter. Everyone wants a pair of sneakers with lights in them. Everyone wants a shirt with the number of some foolish basketball player on the back of it. And we've been bought off. We've been bought off with all these gadgets and toys. But two things I think that happened to this species that are irreversible and that destroyed us are the belief in a man in the sky. That's the sky god, as Gore Vidal calls him. The belief in the sky god who who keeps a scorecard on us, and has a burning pit of hell for some of us, and the other is the pursuit of goods, commerce, rampant consumerism. The next HBO show I do is called The Great American Cattle Drive. But the American cattle are not being prepared for market in order to be sold. They're there for buying. They're there to do the buying. Get them to the mall. Get these suckers to the mall. Put them on the internet. Get them buying from e-commerce. Get them in the mall. It's just it's just repulsive and disgusting. And it's one of the reasons I quit this species. It's one of the reasons I backed off and said, wait a minute, that's you over there, folks. This is me over here. I'll go my way, and if it costs me something, fine. I'll pay whatever price it is.
+Yes, and it's just ugly. It's ugly to the eye, from the air, from the ground. There are too many humans to begin with everywhere. There are certainly too many of them packed into the population centers of California. I live in Southern California. The one thing I can say that I have good about my existence there is I live in Venice, down on those little canals, and I hear the ducks every night or in the middle of the morning. And at least I'm close to the ocean, and I'm a little bit away from the sound of traffic, and it's like a small oasis, but I agree with you, and I think it's true of most everywhere. Too many people, too much acquisition of goods, too many people hunting money and position and possessions. Everyone wants a salad shooter. Everyone wants a pair of sneakers with lights in them. Everyone wants a shirt with the number of some foolish basketball player on the back of it. And we've been bought off. We've been bought off with all these gadgets and toys. But two things I think that happened to this species that are irreversible and that destroyed us are the belief in a man in the sky. That's the sky god, as Gore Vidal calls him. The belief in the sky god who who keeps a scorecard on us, and has a burning pit of hell for some of us, and the other is the pursuit of goods, commerce, rampant consumerism. The next HBO show I do is called The Great American Cattle Drive. But the American cattle are not being prepared for market in order to be sold. They're there for buying. They're there to do the buying. Get them to the mall. Get these suckers to the mall. Put them on the internet. Get them buying from e-commerce. Get them in the mall. It's just repulsive and disgusting. And it's one of the reasons I quit this species. It's one of the reasons I backed off and said, wait a minute, that's you over there, folks. This is me over here. I'll go my way, and if it costs me something, fine. I'll pay whatever price it is.
 
 [02:02:49] Art Bell:  
 Well, you're rich. I mean, you could quit now and never work another day in your life, right?
 
 [02:02:54] George Carlin:  
-Well, there's a there's a caveat there.
+Well, there's a caveat there.
 
 [02:02:56] Art Bell:  
 Oh, really?
@@ -2293,7 +2293,7 @@ That. I know it. Oh, and these stories are legion. I mean, the list is getting l
 Well, yeah, it is. And you know, I remember when I was young, and I'm not that that much younger than you are. I remember when the Federal Bureau of Investigation would come out, and they'd come on television. It'd be like, we've caught so and so. It was like the word of gold. I mean, the FBI came on, man, you believed every word they said. Today, if the FBI says something, you almost automatically disbelieve it.
 
 [02:40:57] George Carlin:  
-Absolutely, I think, and I think it is a good thing. There are people who decry this, you know that that this loss of trust in our in our leaders in our government. Well, the record is there, and I think it's a good thing. And if it if it's going to require some bloodshed someday to get it right, because I honestly believe, you know what I like about assassination art, it shoots the hell out of those popularity polls. Those polls, he's up to seventy percent now. All of a sudden, bing, he's not even in the poll anymore. I'm not telling people to go out and do that, but I'm telling you when I see that, and we're way behind India. Even India has killed three Gandhis, and we've only killed two Kennedys.
+Absolutely, I think, and I think it is a good thing. There are people who decry this, you know that that this loss of trust in our leaders in our government. Well, the record is there, and I think it's a good thing. And if it if it's going to require some bloodshed someday to get it right, because I honestly believe, you know what I like about assassination art, it shoots the hell out of those popularity polls. Those polls, he's up to seventy percent now. All of a sudden, bing, he's not even in the poll anymore. I'm not telling people to go out and do that, but I'm telling you when I see that, and we're way behind India. Even India has killed three Gandhis, and we've only killed two Kennedys.
 
 [02:41:37] Art Bell:  
 Israel's been busy.
@@ -2566,7 +2566,7 @@ No, it's pretty regional to the west side of Lake Tahoe, up to Modoc County area
 Are you for? Yeah, we're full of bases. Are you for any reason disenchanted? I mean, why did you leave the force?
 
 [02:57:03] Caller 14:  
-Well, some threats were made against against people of my family, which I don't really have much of. I was taken because of basically my detachment to my family. I never really brought it up, but some things came about during a certain time. We had a a we did mostly of the perimeter security. We had a problem where some people were attempting to come on. The ammonia sensors were alerted about 50 miles from the south southern part of the base, and what we had to do was go out and provide assistance to a team that was basically having problems keeping security. There, when we arrived for the for the incident, all we saw was just basically the whole group, probably about 12 men, every one of them a specialist. They were all extremely dehydrated and bleeding from the eyes on both sides of their eyes, and some of them had hemorrhaged and they were bleeding out of their ears and their mouth and out of their other orifices.
+Well, some threats were made against against people of my family, which I don't really have much of. I was taken because of basically my detachment to my family. I never really brought it up, but some things came about during a certain time. We had a a we did mostly of the perimeter security. We had a problem where some people were attempting to come on. The ammonia sensors were alerted about 50 miles from the south southern part of the base, and what we had to do was go out and provide assistance to a team that was basically having problems keeping security. There, when we arrived for the incident, all we saw was just basically the whole group, probably about 12 men, every one of them a specialist. They were all extremely dehydrated and bleeding from the eyes on both sides of their eyes, and some of them had hemorrhaged and they were bleeding out of their ears and their mouth and out of their other orifices.
 
 [02:58:15] Art Bell:  
 Due to what?
@@ -2602,7 +2602,7 @@ Well, around the south side of Area 51, which I was really not allowed inside in
 Okay, yeah, that's where I was going next. And you said your family was threatened. Why?
 
 [03:00:01] Caller 14:  
-Because I took something from the female of the group. She, I was wearing a very large gold chain with a very large ankh that I that I had received as a as a heirloom passed down to me.
+Because I took something from the female of the group. She, I was wearing a very large gold chain with a very large ankh that I that I had received as a heirloom passed down to me.
 
 [03:00:15] Art Bell:  
 Right.
@@ -2614,7 +2614,7 @@ And I instantly she she was looking at me once she appeared. They were wearing s
 Yes.
 
 [03:00:31] Caller 14:  
-You know. chemical clothing. You know, whatever we wear, nylon. But it was really, really pretty, shiny, blackish-purple color with silver stripes on the on the parts of the limbs. And no real no real gadgetry. They were basically nude except for this like nylon webbing clothing over them. And they were both very attractive. I would say they were the most attractive humans I'd ever seen. They looked like supermodels, but they were very big. I've
+You know. chemical clothing. You know, whatever we wear, nylon. But it was really, really pretty, shiny, blackish-purple color with silver stripes on the parts of the limbs. And no real no real gadgetry. They were basically nude except for this like nylon webbing clothing over them. And they were both very attractive. I would say they were the most attractive humans I'd ever seen. They looked like supermodels, but they were very big. I've
 
 [03:01:01] Art Bell:  
 Got you right. Probably from the German base. Supers. I
@@ -3036,7 +3036,7 @@ Really?
 Yeah, he's it's a relatively new shortwave radio station down in Monticello, Maine—
 
 [03:26:43] Art Bell:  
-What kind of, what kind of stuff does he talk about?
+What kind of stuff does he talk about?
 
 [03:26:45] Caller 17:  
 Well, okay, basically what he does is he rents commercial airtime to not only the religious groups and everybody, but he rents a lot of time to people who just want to put on programs. You know, like they have all these shows and things like that. Oh yeah. They have you know basically all kinds of music on there.

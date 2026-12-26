@@ -959,7 +959,7 @@ I would say that that would be a very accurate representation of some of the mat
 So that they are flat wafer-like, and they do have raised, etched, tiny roadmaps, so to speak, along the surface.
 
 [01:38:52] Jack Shulman:  
-Yeah, that would be a that would be a layman's description of them. That would be fairly accurate. Yes.
+Yeah, that would be a layman's description of them. That would be fairly accurate. Yes.
 
 [01:38:59] Linda Moulton Howe:  
 Only observable under a microscope or with your eye?

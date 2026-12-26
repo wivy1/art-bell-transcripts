@@ -748,7 +748,7 @@ How I mean, how dare we? I mean, how dare that person, you know, have such a cal
 Just for the fun of it.
 
 [00:58:58] Brad Steiger:  
-So, what this book is again is talking to those scientists, those zoologists, biologists, animal trainers, and so forth, with clear instances of a reasoning capacity of animals using tools, animals, you know, doing things that other people like this man you're talking about would not think animals were capable of doing. So it's really a very rich book, and as I say, it was done specifically for the teenage or the or the educational market. And
+So, what this book is again is talking to those scientists, those zoologists, biologists, animal trainers, and so forth, with clear instances of a reasoning capacity of animals using tools, animals, you know, doing things that other people like this man you're talking about would not think animals were capable of doing. So it's really a very rich book, and as I say, it was done specifically for the teenage or the educational market. And
 
 [00:59:31] Art Bell:  
 Wonderful.

@@ -511,7 +511,7 @@ Yeah, there's so much of a.
 In other words, that's politics. Everybody does it. Might as well keep Bill Clinton as anybody else. I've got to run the hour. I'm at the top of the hour. Thank you very much for the call. You said it very well.
 
 [00:41:38] Art Bell:  
-Good morning, everybody. I'm Art Bell, and we're talking about many things: the FBI files, hearings, file hearings, I guess. Well, files, many files, seven hundred files, a lot of files. What a mess that was! What a joke it was! I watched yesterday morning on CNN, and apparently, I didn't miss much on C-SPAN because they didn't carry it, and I was absolutely astounded. They fought like cats and dogs. Nothing much was accomplished. Apologies were demanded, not given. People yelled at each other and interrupted each other. It sounded like a it sounded like a sort of a version of a debate with Charlie. Everybody wanted to know who fired. Excuse me, who we know who fired. Who hired Craig Livingstone? And they asked everybody, and everybody gave long answers, frustrating the chairman, who kept saying yes or no, yes or no, and nobody could give a yes or no. I said, " Well, why didn't they just ask Craig Livingstone, who hired him?" And I must have missed it. It must have been when CNN cut away because I didn't see that. I didn't see him. Apparently, he said he he couldn't recall who hired him. Now, do you think that if you were hired at the White House, you could remember who hired you? Do you think you'd likely remember who hired you to come to work at the White House, or would that be a I don't recall matter? 
+Good morning, everybody. I'm Art Bell, and we're talking about many things: the FBI files, hearings, file hearings, I guess. Well, files, many files, seven hundred files, a lot of files. What a mess that was! What a joke it was! I watched yesterday morning on CNN, and apparently, I didn't miss much on C-SPAN because they didn't carry it, and I was absolutely astounded. They fought like cats and dogs. Nothing much was accomplished. Apologies were demanded, not given. People yelled at each other and interrupted each other. It sounded like a sort of a version of a debate with Charlie. Everybody wanted to know who fired. Excuse me, who we know who fired. Who hired Craig Livingstone? And they asked everybody, and everybody gave long answers, frustrating the chairman, who kept saying yes or no, yes or no, and nobody could give a yes or no. I said, " Well, why didn't they just ask Craig Livingstone, who hired him?" And I must have missed it. It must have been when CNN cut away because I didn't see that. I didn't see him. Apparently, he said he he couldn't recall who hired him. Now, do you think that if you were hired at the White House, you could remember who hired you? Do you think you'd likely remember who hired you to come to work at the White House, or would that be a I don't recall matter? 
 
 Then there was a special moment when Mr. Livingstone was reminded that Admiral Boorda committed suicide for an offense less significant than the one he committed, and he looked thunderstruck, like he ought to go fall on a sword. I wonder if he'll make it through the night. The whole thing was a mess. CNN kept cutting away, going to the president again and again and again, making his comments about what happened in Saudi Arabia, and they, of course, again and again and again showed the big hole, and it is a big hole in Saudi Arabia, and so you didn't get to see a lot of the hearings in the first place. It was genuine mess, actually. 
 
@@ -841,7 +841,7 @@ And you know, just
 So as as president, then how would he position himself? I don't think that is at all clear.
 
 [01:06:42] Caller 14 (Ron):  
-Well, he's following, and he's made this known to his to his people, and it's kind of leaked out that he's following the Richard Nixon strategy, and that is for the primary you go to the right, for the general election you go to the to the center to win the election.
+Well, he's following, and he's made this known to his people, and it's kind of leaked out that he's following the Richard Nixon strategy, and that is for the primary you go to the right, for the general election you go to the center to win the election.
 
 [01:06:58] Art Bell:  
 Well, that's not Nixon's strategy, sir. That's all time presidential politics strategy.
@@ -1201,7 +1201,7 @@ No. No, no, no, no, no, not at all. I said, I said.
 If people that live there are dealing drugs.
 
 [01:36:19] Art Bell:  
-I said, if people who live in the in the property are dealing drugs, and the landlord is part of it, then yes. No problem.
+I said, if people who live in the property are dealing drugs, and the landlord is part of it, then yes. No problem.
 
 [01:36:29] Caller 19 (Cindy):  
 Not only if he just knows about it.

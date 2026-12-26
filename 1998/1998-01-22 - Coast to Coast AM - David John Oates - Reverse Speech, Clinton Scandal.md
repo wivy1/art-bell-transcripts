@@ -320,7 +320,7 @@ And you can hear the anger there, the same anger as you can hear in Gore.
 You really can. Play that again in reverse at regular speed, please.
 
 [00:19:29] David John Oates:  
-Okay. Damn him, this is ugly and a mess. And that's it. The same emotions behind Mike McCurry as what you got from Al Gore. There's something going on, and these people are upset. Okay. Now we're going to, now we're going to look at just a very brief reversal on the George Stephanopoulos. Oh yes. Yeah. It's actually the forward dialogue that's probably more significant than the reversal. It's only a two-word reversal, but the forward's very significant.
+Okay. Damn him, this is ugly and a mess. And that's it. The same emotions behind Mike McCurry as what you got from Al Gore. There's something going on, and these people are upset. Okay. Now we're going to look at just a very brief reversal on the George Stephanopoulos. Oh yes. Yeah. It's actually the forward dialogue that's probably more significant than the reversal. It's only a two-word reversal, but the forward's very significant.
 
 [00:20:01] George Stephanopoulos (recording):  
 Right now, we know two things about this investigation. One, these are probably the most serious allegations yet leveled against the president. There's no question that, as Cokie said, if they're true, they're not only politically damaging, but it could lead to impeachment proceedings.

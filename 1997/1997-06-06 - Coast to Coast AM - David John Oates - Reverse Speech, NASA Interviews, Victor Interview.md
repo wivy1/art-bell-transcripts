@@ -1844,7 +1844,7 @@ And they certainly are. You notice how clear these reversals are. I mean, far fr
 Yeah. Yeah.
 
 [02:28:27] David John Oates:  
-Okay. The next one's an interesting one, and you've actually got a bit of you've actually got a bit of process and noise in between, and so the reversal because his process has got that characteristic hiss sound to it, and this it actually breaks this reversal up. I wasn't going to play it on air, but we're doing so well, I will.
+Okay. The next one's an interesting one, and you've actually got a bit of process and noise in between, and so the reversal because his process has got that characteristic hiss sound to it, and this it actually breaks this reversal up. I wasn't going to play it on air, but we're doing so well, I will.
 
 [02:28:53] Victor (recording):  
 In an overarching sense, these beings have been here before, and the program that they are forming upon the human race is is as old as the human race.

@@ -91,7 +91,7 @@ Do you think the United States should be declaring war before going to war?
 Yes. Yeah, I do. I think that everybody knows it's coming anyway.
 
 [00:25:36] Art Bell:  
-Do you think the, do you think the president will go to Congress?
+Do you think the president will go to Congress?
 
 [00:25:39] Caller 1 (Max):  
 Yeah, I believe he will. I think he's already starting in that direction, and I think he's got this you know almost global support. And yeah, it just seems like a classy way to do it. You know, like we used to do it, and it shows the difference between you know the terrorism the terrorists and us.

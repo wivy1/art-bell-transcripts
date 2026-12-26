@@ -907,7 +907,7 @@ Well, other than doing this program, that is my connection with the Bigelow Foun
 [01:35:07] Stanley McDaniel:  
 Well, perhaps that's something that should be done. Let me just put it that way, and I'd be happy myself to talk to anyone, or they could talk to the researchers on that topic. But I really do think. Let me say, Art, that you pinpointed just what I thought of.
 
-I think that the most important strategy today that could take place would be the one you suggested, namely to get the scientific community involved in a in a way that no one could say that they're a bunch of kooks. To date, NASA's had a free rein trying to ridicule the investigators to make them out as crazies.
+I think that the most important strategy today that could take place would be the one you suggested, namely to get the scientific community involved in a way that no one could say that they're a bunch of kooks. To date, NASA's had a free rein trying to ridicule the investigators to make them out as crazies.
 
 [01:35:44] Art Bell:  
 Right.

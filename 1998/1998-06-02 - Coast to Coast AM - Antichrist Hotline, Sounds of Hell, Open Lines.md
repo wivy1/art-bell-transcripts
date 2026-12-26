@@ -1615,7 +1615,7 @@ I know, and they had him in a battle with Jesus. That's right.
 Right. That was quite the battle too.
 
 [01:26:41] Art Bell:  
-And if I ever, if I could come up now, I see that has, of course, occurred to me. If I could come up with a really good-sounding Antichrist, one who really might be the real thing, or sounds to be the real thing, then I might go for the other side, and then we could have such a, we could have such a battle right here between good and evil.
+And if I ever, if I could come up now, I see that has, of course, occurred to me. If I could come up with a really good-sounding Antichrist, one who really might be the real thing, or sounds to be the real thing, then I might go for the other side, and then we could have such a battle right here between good and evil.
 
 [01:27:03] Caller 23 (Steve):  
 Well, I'm sure they'll be putting Vegas odds on it anyway. Actually, the reason I was calling tonight, Art, was there was a. I was just reading in the local paper here just over the weekend. I guess it was Monday, South Dakota today, June 3rd, 1998. I think they're unveiling the first portion of the largest sculpture, sculptural undertaking in the world. That was the Crazy Horse Monument.
@@ -3589,10 +3589,10 @@ Yeah, not as if I was presented with a, you know, some demon angel that said go 
 How did you come to know that you were the one?
 
 [02:29:58] Caller 40:  
-Well, I don't know. When I was younger, at first, I thought, well, this just can't be it. I guess I didn't understand. See, it's only become more recently that I started to realize the way things are working, and they're just not the way you would think. Everything is kind of the opposite. Everything is backwards. We're all kind of lost here in a maze of our own making, and it's not it's not quite as gory and hellish as you'd think. It's really interesting. And
+Well, I don't know. When I was younger, at first, I thought, well, this just can't be it. I guess I didn't understand. See, it's only become more recently that I started to realize the way things are working, and they're just not the way you would think. Everything is kind of the opposite. Everything is backwards. We're all kind of lost here in a maze of our own making, and it's not quite as gory and hellish as you'd think. It's really interesting. And
 
 [02:30:29] Art Bell:  
-I've got an I've got an off the wall question for you.
+I've got an off the wall question for you.
 
 [02:30:31] Caller 40:  
 Sure.

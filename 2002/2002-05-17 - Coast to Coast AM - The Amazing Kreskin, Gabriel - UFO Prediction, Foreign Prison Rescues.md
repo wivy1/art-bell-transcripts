@@ -1424,7 +1424,7 @@ Exactly. You'd be surprised how easily you can protect your life with the lights
 Yeah, but never take a knife to a gunfight.
 
 [01:26:09] Gabriel:  
-Ah, you just said the you just said the grandest words of all time. That's why at this particular moment I could be in deficit. They ransacked where I live. They ransacked it.
+Ah, you just said the grandest words of all time. That's why at this particular moment I could be in deficit. They ransacked where I live. They ransacked it.
 
 [01:26:22] Art Bell:  
 So they okay. So
@@ -1451,7 +1451,7 @@ All right, all right, all right. Hold on, Gabriel. That's top of the hour. You g
 Roaring through the nighttime from the high desert, Alan in Mesa, Arizona says, "I just heard your guest say something that tells me he's probably real. I'm an old door gunner from Nam, and I always told myself before going into a hot LZ that I was already dead." That's real. I don't know. It's for you to decide. There are certainly people who do what the man we call Gabriel here does. You can be damn sure of that. Whether he's one of those or not is the middle of what I guess you're all deciding right now. But Alan in Mesa thinks he's for real. We'll be right back.
 
 [01:30:48] Art Bell:  
-Back once again to Gabriel, and you know, to Larry, that seemed like a very real statement. That you almost have to sort of mentally write yourself off, so that if you get in a if you get in a situation of mortal combat, you're prepared to die if it comes to that.
+Back once again to Gabriel, and you know, to Larry, that seemed like a very real statement. That you almost have to sort of mentally write yourself off, so that if you get in a situation of mortal combat, you're prepared to die if it comes to that.
 
 [01:31:08] Gabriel:  
 It's the easiest way to get out alive.

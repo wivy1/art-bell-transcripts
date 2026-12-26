@@ -284,7 +284,7 @@ Even if I was a big baseball fan, I'd have to change now. I guess.
 Well, I'm going to tell you what to hope for. I too am not a big baseball fan, though I'm on many stations that, for example, ABC in Los Angeles carry the Dodgers, so they probably don't want to hear this. But, but you know, it preempts me from time to time, and frankly, I'm hoping the Umps go out on strike and stay out, ending the season forever. Anyway, so you'll be back in two weeks. I don't suppose you want to tell us anything about what is coming.
 
 [00:27:51] Bryce Zabel:  
-Oh, I'd love to tell you about all kinds of things that are coming. I, a long time ago, had this conversation with Brent when we were talking about, you know, if we in success would would our timeline end up posted on the internet, and and would we have to be very careful about, you know, whether our scripts would be posted and things like that. And we decided there were only two tactics you could take. You could either try to keep a lid on something which maybe you could never keep a lid on, or you could be a little more open about it and let the people who don't want to know some of the things that are coming tune out. So we've taken the attitude that unlike some shows and movies that number their scripts and try to keep them from getting out because I guess they're paranoid. We have enough paranoia in our show that we don't need to have it in our in our lives as well. All right, so I'll be happy to talk about anything that's coming up.
+Oh, I'd love to tell you about all kinds of things that are coming. I, a long time ago, had this conversation with Brent when we were talking about, you know, if we in success would would our timeline end up posted on the internet, and and would we have to be very careful about, you know, whether our scripts would be posted and things like that. And we decided there were only two tactics you could take. You could either try to keep a lid on something which maybe you could never keep a lid on, or you could be a little more open about it and let the people who don't want to know some of the things that are coming tune out. So we've taken the attitude that unlike some shows and movies that number their scripts and try to keep them from getting out because I guess they're paranoid. We have enough paranoia in our show that we don't need to have it in our lives as well. All right, so I'll be happy to talk about anything that's coming up.
 
 [00:28:48] Art Bell:  
 All right, we did get a fax from the guy who sent this. Said it was a joke. Ha ha ha, not funny. So not funny.
@@ -608,7 +608,7 @@ Yeah, let me answer those first. First, I think that they will re air probably n
 Okay, so basically just watch trailers and that kind of thing at the end of the episodes to make sure I don't miss it and that kind of thing.
 
 [00:48:19] Bryce Zabel:  
-Yeah, you know, yeah, you we do something in the TV business at the beginning of an episode called a saga sell, which is to sort of bring you up to date on what's happened in the series. So when you see the next episode of Dark Skies, you'll see one of those 45-second blurbs previously on Dark Skies, and they'll kind of bring you up to date. So yeah, it's a it's a very user friendly show. If you miss an episode, don't feel shut out. You can always come back.
+Yeah, you know, yeah, you we do something in the TV business at the beginning of an episode called a saga sell, which is to sort of bring you up to date on what's happened in the series. So when you see the next episode of Dark Skies, you'll see one of those 45-second blurbs previously on Dark Skies, and they'll kind of bring you up to date. So yeah, it's a very user friendly show. If you miss an episode, don't feel shut out. You can always come back.
 
 [00:48:44] Caller 2:  
 Yeah, we I think we pretty much got up to speed on the second episode, but nonetheless, if you ever want to have a good a good time with somebody, when you're explaining how your show operates, especially with the ganglion,
@@ -668,7 +668,7 @@ There is a tape that is called Gulf War and the Future, and there is a fuel-air 
 Oh yes.
 
 [00:50:24] Caller 3 (John):  
-There are things that appear as spheres that may be high-resolution probes that appear around it, and I believe it's the original military high-speed tape of the of the first event. And if you can get that tape and then slow it down and stop it one frame at a time, you can see these spheres how they appear, and things go past them and they don't move, and then they disappear.
+There are things that appear as spheres that may be high-resolution probes that appear around it, and I believe it's the original military high-speed tape of the first event. And if you can get that tape and then slow it down and stop it one frame at a time, you can see these spheres how they appear, and things go past them and they don't move, and then they disappear.
 
 [00:50:50] Art Bell:  
 All right. Well, I'll tell now. Say what I've said to this man previously, and that is a fuel-air explosion is an incredibly violent event, and so that there would be anomalies on the film, seen at the edge of that explosion, with the you know video. If you if you get too bright, it blooms out, and I have a feeling that's what he's seeing, but you never know.
@@ -1583,7 +1583,7 @@ And more specifically, if he'd heard of Courtney Brown's book Cosmic Voyage, whi
 Good point. All right.
 
 [01:44:58] Bryce Zabel:  
-Yes, I've heard of remote viewing, and I've even I've even seen that book. I think it's our intention, definitely, to delve into that issue. One of the things that were it's not I was going to say we're hampered by, but we're not really hampered by it. But it's just a reality we have to deal with. We want to be appropriate to our time frame and not introduce concepts. Ah
+Yes, I've heard of remote viewing, and I've even seen that book. I think it's our intention, definitely, to delve into that issue. One of the things that were it's not I was going to say we're hampered by, but we're not really hampered by it. But it's just a reality we have to deal with. We want to be appropriate to our time frame and not introduce concepts. Ah
 
 [01:45:21] Art Bell:  
 Yes, but Wade Bryce
@@ -1655,7 +1655,7 @@ Yeah, it was like a piece of gold.
 Oh right, yes, he found he literally found a gold plate in the crop circle that had the hive glyph. That is what we call it, which was also the the that is the symbol of what will come to be known as singularity, and we'll explain that in future episodes.
 
 [01:48:35] Caller 15 (Al):  
-Oh okay, and the and the two comments were well. I don't mean to sound like a bad guy here, but in the second episode, I believe it was when the when when the military parade was supposed to be taking place during Kennedy's funeral? I guess I guess part of the parade was some military planes flying overhead, and then the Air Force one, and I guess it showed that it was a seven forty-seven.
+Oh okay, and the two comments were well. I don't mean to sound like a bad guy here, but in the second episode, I believe it was when the when when the military parade was supposed to be taking place during Kennedy's funeral? I guess I guess part of the parade was some military planes flying overhead, and then the Air Force one, and I guess it showed that it was a seven forty-seven.
 
 [01:49:03] Bryce Zabel:  
 I believe we said it was a seven zero seven.
@@ -2681,7 +2681,7 @@ And we were laying down on a clear summer night. Mm-hmm. And
 That's when. That's when you see them. By the way, I mean most people don't look up to the sky, and so they don't see them.
 
 [02:29:19] Caller 29:  
-Right. Well, we it was so clear, you could almost see the Milky Way, and with your peripheral vision, you could see from one end of the sky to the other. And out of nowhere, about the about the height of an airplane, excuse me, the height of a helicopter, about the size of a seven forty seven. There was three oval lights, the size of each each light was about the size of a car, and it just appeared right above right above us out of nowhere. We never we never even saw it coming from either side, and we were looking in the sky, looking at planes going by and looking at stars and stuff like that, and if it was a plane,
+Right. Well, we it was so clear, you could almost see the Milky Way, and with your peripheral vision, you could see from one end of the sky to the other. And out of nowhere, about the height of an airplane, excuse me, the height of a helicopter, about the size of a seven forty seven. There was three oval lights, the size of each each light was about the size of a car, and it just appeared right above right above us out of nowhere. We never we never even saw it coming from either side, and we were looking in the sky, looking at planes going by and looking at stars and stuff like that, and if it was a plane,
 
 [02:30:03] Art Bell:  
 So what did they do?
@@ -3770,7 +3770,7 @@ Can I just read you one little blurb from his column this week?
 No, I'd prefer you don't. Just give us a synopsis.
 
 [03:08:39] Caller 49:  
-Okay, the synopsis is that a man wrote a letter on the stationery of his employer and said that he had information on the on the alleged federal government complicity in the crash of the TWA flight and the Challenger flight, and that as a result of that, he's been getting death threats. So we had to get a killer parrot to guard his home. No kidding.
+Okay, the synopsis is that a man wrote a letter on the stationery of his employer and said that he had information on the alleged federal government complicity in the crash of the TWA flight and the Challenger flight, and that as a result of that, he's been getting death threats. So we had to get a killer parrot to guard his home. No kidding.
 
 [03:09:08] Art Bell:  
 Well, that's even weirder than stuff I do. I bet you it was
@@ -3824,7 +3824,7 @@ Mm-hmm.
 Ah, the question is, why don't they come up?
 
 [03:10:24] Caller 50:  
-Well, I had a I had a theory or a thought about it. The Let's let's assume that they really do exist.
+Well, I had a theory or a thought about it. The Let's let's assume that they really do exist.
 
 [03:10:34] Art Bell:  
 All right.
@@ -3881,7 +3881,7 @@ Well, they may possibly have a density, a body density that is unlike ours. I re
 So they, in other words, they cannot handle the surface gravity.
 
 [03:12:24] Caller 50:  
-Well, there could be one of two ways. If they had a density beyond, let's say, the heaviest metal in our in our mineral table is well, one of the precious metals, gold or platinum. They're extremely heavy. They're heavy.
+Well, there could be one of two ways. If they had a density beyond, let's say, the heaviest metal in our mineral table is well, one of the precious metals, gold or platinum. They're extremely heavy. They're heavy.
 
 [03:12:39] Art Bell:  
 Yes.

@@ -1117,7 +1117,7 @@ The Republicans.
 Yeah, Charlie, but that's like saying one person's patriot is another person's terrorist. Come on.
 
 [01:36:36] Caller 21 (Charlie Liberal):  
-I don't care. I don't care. You know what? I think the Democrats are wrong. I think they're wrong to attack Newt Gingrich. Newt Gingrich can keep his position. Let him stay the heck where he is. And as far as I'm concerned, it's like it's like the Democrats having Jesse Jackson as Speaker of the House. I mean, that's.
+I don't care. I don't care. You know what? I think the Democrats are wrong. I think they're wrong to attack Newt Gingrich. Newt Gingrich can keep his position. Let him stay the heck where he is. And as far as I'm concerned, it's like the Democrats having Jesse Jackson as Speaker of the House. I mean, that's.
 
 [01:36:53] Art Bell:  
 In other words, you would feel a real loss if they should actually get Gingrich.
@@ -2245,7 +2245,7 @@ Right, I'm looking at that right now. When he was on, he advertised that, and I 
 About 8 miles from the California border.
 
 [02:31:22] Caller 35:  
-So you'd be probably two, three hundred miles from the new coastline from the from the major, the first major quake.
+So you'd be probably two, three hundred miles from the new coastline from the major, the first major quake.
 
 [02:31:28] Art Bell:  
 Well, there would not. It's my understanding there would not be a new new coastline created by the first major quake. The new, the actual geographic changes of that kind would come in the second round.

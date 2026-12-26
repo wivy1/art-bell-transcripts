@@ -408,7 +408,7 @@ Yeah, a compassionate being. The Buddhas, the Christ. There have been- I mean, t
 Yes, this compassionate being, angel, whatever. Then, what are all his teachings? How do you deal with those? How do you deal with the Bible? I'm going to ask you before my audience does.
 
 [00:35:13] Michael Cremo:  
-Oh, well, I think in the, in the Bible you definitely have the picture of this cosmic hierarchy. You have the supreme being on top. You have various categories of angels. You look in the first parts of Genesis. You have apparently some descriptions of some extraterrestrial contacts with Earth, and even some, some of these beings mating with terrestrial humans. You know, seeing the daughters of the Earth as being fair and having them as wives.
+Oh, well, I think in the Bible you definitely have the picture of this cosmic hierarchy. You have the supreme being on top. You have various categories of angels. You look in the first parts of Genesis. You have apparently some descriptions of some extraterrestrial contacts with Earth, and even some, some of these beings mating with terrestrial humans. You know, seeing the daughters of the Earth as being fair and having them as wives.
 
 [00:35:49] Art Bell:  
 Okay, so you find support for all of this then in the Bible.
@@ -480,7 +480,7 @@ Uh-huh. And that's a good place to break into evidence. If I were to ask you, Mi
 [00:44:05] Michael Cremo:  
 Right. And this is- I think we really have to pay this attention to the evidence because if we're going to- an alternative explanation to the evolutionary doctrine that is now so dominant, we have to show that that evidence is- that theory is not supported by the evidence. Otherwise, why even talk about these alternatives?
 
-So let's let's look at some discoveries that were made by some California gold miners back in the in the gold rush days. They were digging tunnels thousands of feet into solid rock in the sides of mountains. Now, I've talked with geologists in the state of California, and they say that this rock in these mountains is at least 10 million and as much as 50 million years old. Now, inside these tunnels, these miners were finding human skeletons. They were finding obsidian spear points. They were finding all kinds of human artifacts. These were collected together by a man named J. D. Whitney, who was the state geologist of California at the time, and he wrote a massive book about them, which was published by Harvard University in 1883.
+So let's let's look at some discoveries that were made by some California gold miners back in the gold rush days. They were digging tunnels thousands of feet into solid rock in the sides of mountains. Now, I've talked with geologists in the state of California, and they say that this rock in these mountains is at least 10 million and as much as 50 million years old. Now, inside these tunnels, these miners were finding human skeletons. They were finding obsidian spear points. They were finding all kinds of human artifacts. These were collected together by a man named J. D. Whitney, who was the state geologist of California at the time, and he wrote a massive book about them, which was published by Harvard University in 1883.
 
 Now, my question is, why don't we hear about these anymore? Why aren't they on display in the museums? That's right. They were suppressed. The evidence was suppressed. There was a very powerful anthropologist named William H. Holmes in Washington, D.C., at the Smithsonian Institution, that institution that's still there on the Mall in Washington, D.C. And, and here's what-
 
@@ -1294,7 +1294,7 @@ My guest is Michael Cremo. His book and his theory, The Hidden History of the Hu
 [01:38:24] Michael Cremo:  
 Well, I'd say to Roger, this has to do with the whole idea of cyclical time. As a matter of fact, from what we can see, and this, this appears to be even true geologically speaking, is that the Earth has, has in fact been through a series of devastations. We find this mentioned in many ancient writings, including the ancient Sanskrit writings of India. There are periodic devastations where advanced civilizations are wiped out, and then after that, there has to be a process again, an extraterrestrial process of bringing the humans and civilizations back to this planet again.
 
-And it just may be that right at the moment we're in a, in a downswing in one of these vast cosmic time cycles where the level of civilization tends to be going down rather than up.
+And it just may be that right at the moment we're in a downswing in one of these vast cosmic time cycles where the level of civilization tends to be going down rather than up.
 
 [01:39:27] Art Bell:  
 Well, let me sort of back that up, Michael. I do a daily talk show that deals with events going on on a daily basis, politics, human behavior, and all the rest of it. And many times I have observed, and I see, I feel many times- Now, I realize my observation span is very short. We are all mortal, and we don't have a lot of time to look at the bigger picture. But a lot of times, Michael, it seems as though our social behavior is deteriorating, as though socially we are devolving, not evolving. Would you comment?
@@ -1334,7 +1334,7 @@ Yes, of course.
 [01:41:29] Michael Cremo:  
 Where we think that everything goes from the simple to the more complex without a break. In other words, if it was older, it must be simpler, and if it's more, if it's newer, it's more advanced. And in the future, things are going to become more and more advanced.
 
-This idea of cyclical time that I was talking about may be a more accurate reflection of what happens over the long term in human history. And as I was suggesting just a moment ago, we may be in a little bit of a of a downswing right at the moment. Now, as far as what you were mentioning, Art-
+This idea of cyclical time that I was talking about may be a more accurate reflection of what happens over the long term in human history. And as I was suggesting just a moment ago, we may be in a little bit of a downswing right at the moment. Now, as far as what you were mentioning, Art-
 
 [01:42:09] Art Bell:  
 Well, socially, Michael, it seems like socially we may be in a downswing, but technologically, we appear to be chugging right along, and that's a fairly recent development. The last 50 years, technologically, it's really taken off.
@@ -1352,7 +1352,7 @@ Is this a talent once held, now only occasionally to rise to the surface, or is 
 [01:43:49] Michael Cremo:  
 It appears to be, if you look at the broad sweep of human history, even as it's recorded in in our history books, that these powers were apparently much more common in previous ages. And if you look towards the beings that are a little bit higher up in the higher cosmic hierarchy than human beings, they seem to have these powers to a degree that we can only imagine.
 
-So it would appear that now we are in a in a condition where these powers, which are natural on one level, have become weakened, but they could be developed again.
+So it would appear that now we are in a condition where these powers, which are natural on one level, have become weakened, but they could be developed again.
 
 [01:44:36] Art Bell:  
 Okay. Wildcard line, you're on the air with Michael Cremo. Good evening.

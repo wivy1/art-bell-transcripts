@@ -1748,7 +1748,7 @@ Ah,
 Or you can contact Cox Communication, Cox Cable here in Omaha.
 
 [02:17:12] Art Bell:  
-It's a it's a cable thing.
+It's a cable thing.
 
 [02:17:14] Caller 12:  
 And they will put you in touch with the information and service network.

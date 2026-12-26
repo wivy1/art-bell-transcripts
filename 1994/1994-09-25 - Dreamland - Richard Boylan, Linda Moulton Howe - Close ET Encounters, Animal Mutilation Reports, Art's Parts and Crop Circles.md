@@ -242,7 +242,7 @@ If anybody still needs to be convinced, the second thing is that I think what is
 
 Well, one of the things you can do is first of all get people used to the idea that the government has been lying to them about UFOs. In this silly dispatch they put out a couple Fridays ago- conditions people by saying, "We lied for the last 47 years, but here, here's a better version of what actually happened."
 
-Number two, by putting such an absurd, almost identical, false explanation for the saucer retrieval and the and the dead extraterrestrial body retrievals out, they are to the average person beginning to make it very clear that not only has the government lied, but that the government has not been doing a very good job of covering up this with believable alternatives. And it's sort of like the story of how you boil a frog. You just increase the water temperature one degree at a time, and by the time you reach boiling point, the frog doesn't care, because what's one more degree?
+Number two, by putting such an absurd, almost identical, false explanation for the saucer retrieval and the dead extraterrestrial body retrievals out, they are to the average person beginning to make it very clear that not only has the government lied, but that the government has not been doing a very good job of covering up this with believable alternatives. And it's sort of like the story of how you boil a frog. You just increase the water temperature one degree at a time, and by the time you reach boiling point, the frog doesn't care, because what's one more degree?
 
 [00:27:48] Art Bell:  
 Yeah.
@@ -994,7 +994,7 @@ All right, Canadian-oriented questions, Doctor.
 Yeah. Well, as far as sharing, yes, the U.S. and Canada are strong partners. I would think the U.S.-U.K. is almost as tight a bond, but clearly the sharing of UFO information has gone already beyond that, with the U.S.S.R., now Russia, and France and Italy and other NATO partners, and that will continue and escalate as things break out in the open. There's already a worldwide network among the industrialized nations of a joint policy among the intelligence communities, et cetera of shared UFO information and enforcement of adequate cover-up.
 
 [01:47:11] Richard Boylan:  
-In terms of cooperation, I think we're going to see a breakout well beyond the U.S. As the, as the global aspects of the ET presence become known, it'll be quite clear that the only appropriate response to the ET ambassadors is going to be a group that can speak for Earth and not just make it an American event. And I think we will see a demand by all the countries of the world that a worldwide representative group engage the ETs in dialogue.
+In terms of cooperation, I think we're going to see a breakout well beyond the U.S. As the global aspects of the ET presence become known, it'll be quite clear that the only appropriate response to the ET ambassadors is going to be a group that can speak for Earth and not just make it an American event. And I think we will see a demand by all the countries of the world that a worldwide representative group engage the ETs in dialogue.
 
 [01:47:45] Art Bell:  
 Doctor, you haven't plugged your books, and I'm going to make you do it.
@@ -1102,7 +1102,7 @@ But but to what end? I mean, as you look, Brzezinski's book Between Two Ages, it
 All right, sir, I'm afraid we're going to have to hold it there. I appreciate the question. It really concerns crop circles, and of course, Linda had an incredible piece at the beginning about regarding the videotape and the formation of a crop circle in about a second, they've got that on videotape. Doctor, any comments on crop circles and the possibility of origin?
 
 [01:54:10] Richard Boylan:  
-Well, obviously, whoever is laying down the crop circles is using extreme high technology. I could imagine that the U.S. may have back engineered that technology to a level to affect crops from space, but I cannot imagine the U.S. military using the very subtle and spiritual lifts and uplifting messages that appear to be embedded both physically and mentally in the in the crop circle. That is just not the military mind at work. It appears to be the artistry and high intelligence of a highly developed civilization, and not government issues. Pre-contact communication. That's my best read on it.
+Well, obviously, whoever is laying down the crop circles is using extreme high technology. I could imagine that the U.S. may have back engineered that technology to a level to affect crops from space, but I cannot imagine the U.S. military using the very subtle and spiritual lifts and uplifting messages that appear to be embedded both physically and mentally in the crop circle. That is just not the military mind at work. It appears to be the artistry and high intelligence of a highly developed civilization, and not government issues. Pre-contact communication. That's my best read on it.
 
 [01:54:53] Art Bell:  
 Doctor, you- It has been an absolute pleasure, and as I said earlier, it's been one heavy show, my friend. Thank you, and we will have you back on again.

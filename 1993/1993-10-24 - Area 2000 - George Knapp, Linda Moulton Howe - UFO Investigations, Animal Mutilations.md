@@ -1203,7 +1203,7 @@ Yes.
 You have. What do you- How accurate is it, do you think?
 
 [01:37:28] George Knapp:  
-Well, again, that's put together by some people here in Nevada that I had some brief contact with. There's a lot of stuff in there. It's a it's a big book and it's very
+Well, again, that's put together by some people here in Nevada that I had some brief contact with. There's a lot of stuff in there. It's a big book and it's very
 
 [01:37:38] Caller 15:  
 Very lengthy. Yes,

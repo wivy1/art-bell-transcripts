@@ -13,7 +13,7 @@ This is the CBC Radio Network.
 Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [00:20:15] Art Bell:  
-It absolutely is top of the evening, I guess. Still out here or morning, depending on where you are. I tell you a couple of things that I'm considering. As you know, I've got a debate here with Howard Phillips and Harry Browne. That should at least be lively and interesting. That'll occur. I'm sorry. I just I've got to tell you what I think, not what I wish, hope, or feel. And I'm not going to do that. I'm not a cheerleader. I'm here trying to give you my honest opinion, and it is that Al Gore clearly won. Not that it was all that great; it's that Jack Kemp wasn't. It's the direction the campaign has chosen, and it was boring. But if you had to pick a winner, Al Gore was clearly the winner. Al Gore on top of his game, articulate, as usual, boring. I don't watch Al Gore very much on the interview shows because he is so damn boring to listen to. I just don't listen to him. But the entire strategy of the of the Dole Kemp campaign is beyond me. And it's certainly beyond winning. So, there you are. That's my assessment, not my wish, not my hope, just what I consider to be reality. West of the Rockies, you're on the air. Good morning.
+It absolutely is top of the evening, I guess. Still out here or morning, depending on where you are. I tell you a couple of things that I'm considering. As you know, I've got a debate here with Howard Phillips and Harry Browne. That should at least be lively and interesting. That'll occur. I'm sorry. I just I've got to tell you what I think, not what I wish, hope, or feel. And I'm not going to do that. I'm not a cheerleader. I'm here trying to give you my honest opinion, and it is that Al Gore clearly won. Not that it was all that great; it's that Jack Kemp wasn't. It's the direction the campaign has chosen, and it was boring. But if you had to pick a winner, Al Gore was clearly the winner. Al Gore on top of his game, articulate, as usual, boring. I don't watch Al Gore very much on the interview shows because he is so damn boring to listen to. I just don't listen to him. But the entire strategy of the Dole Kemp campaign is beyond me. And it's certainly beyond winning. So, there you are. That's my assessment, not my wish, not my hope, just what I consider to be reality. West of the Rockies, you're on the air. Good morning.
 
 [00:21:45] Caller 1:  
 Oh, hi, Art.
@@ -757,7 +757,7 @@ Well, I disagree
 With him because when he called, I don't. Well, he's always on one candidate, and then he's so anti-Clinton, and I don't think he has an open mind about Clinton. Which, unfortunately, I voted for Clinton, but I just didn't like him and Bush.
 
 [01:09:20] Art Bell:  
-Well, all right. Now he'll accuse me of saying this, but since we're on the subject, his closed mind on Clinton blinded him to what was going on in his in his own beloved party, and I'll just leave it at that.
+Well, all right. Now he'll accuse me of saying this, but since we're on the subject, his closed mind on Clinton blinded him to what was going on in his own beloved party, and I'll just leave it at that.
 
 [01:09:36] Caller 11 (Pablo):  
 Well, thing about Pat Buchanan and like Jesse Jackson and guys like that, Jerry Brown. Those guys, I mean, they're smart as anything, but they just don't know. Like Clinton, and with the debate other day, he was cool, he was calm. You know, he just knows when to say, when to shut up, and not when they when to talk. You know, crazy. The other day, with the other night in the debate, when Dole said, "Well, I'm not going to mention anything about Whitewater," I thought that was kind of a cheap shot. Well, if you're going to bring that up, you might as well go go after him because you know it just. And then the next day, a couple days yesterday, calls him a bozo, and he said he wasn't going to do his name calling. I just don't, you know, get the guy is just I don't know. Dole is, you know, he's two weeks to the election, and you should watch every single word he says.
@@ -1062,7 +1062,7 @@ Ah, well, then we should have at least heard him. Then I guess.
 See, He was not allowed to use his own money this time.
 
 [01:24:08] Caller 15:  
-Yeah, I understand that, but he. Well, then we should have at least heard him in the in the debates. We're going to spend all this money.
+Yeah, I understand that, but he. Well, then we should have at least heard him in the debates. We're going to spend all this money.
 
 [01:24:15] Art Bell:  
 Well, that's an interesting way to look at it. So, you would like the criterion for inclusion in the debates to be U.S. tax dollars spent?
@@ -1673,7 +1673,7 @@ You know,
 We need that every now and then.
 
 [01:55:23] Caller 22:  
-You got to, you got to keep those crays on top of things.
+You got to keep those crays on top of things.
 
 [01:55:25] Art Bell:  
 That's right. All right, thank you.
@@ -2809,7 +2809,7 @@ Kicked out the Discovery Channel and the Learning Channel for this one. I don't 
 I Know,
 
 [02:55:26] Caller 41 (Mike):  
-And that's good that you don't. Having said that, I will say this: I think Bob Dole is out of his element when he's out representing the Republican Party as the as the nominee. When he was in the Senate and was leader of the Senate, now he had a lot of people that pledged allegiance to him, and and whatever his opinion or whatever statement he made and everything was came across with a great deal of homage and and and and respect, and he probably thought that if he said it, it was so, and that's pretty much the way he is campaigned. You know, he just makes a statement with no charisma about it, no conviction, no no aura of self confidence, and with without even a plan, he seems to just say, "Well, you know, we cut taxes 15%, and everybody should accept that and run to the polls and vote for him." And it just don't work that way.
+And that's good that you don't. Having said that, I will say this: I think Bob Dole is out of his element when he's out representing the Republican Party as the nominee. When he was in the Senate and was leader of the Senate, now he had a lot of people that pledged allegiance to him, and and whatever his opinion or whatever statement he made and everything was came across with a great deal of homage and and and and respect, and he probably thought that if he said it, it was so, and that's pretty much the way he is campaigned. You know, he just makes a statement with no charisma about it, no conviction, no no aura of self confidence, and with without even a plan, he seems to just say, "Well, you know, we cut taxes 15%, and everybody should accept that and run to the polls and vote for him." And it just don't work that way.
 
 [02:56:18] Art Bell:  
 No, it doesn't.

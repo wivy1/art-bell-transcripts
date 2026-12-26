@@ -368,7 +368,7 @@ Well, where to start with you? I guess perhaps you might want to comment on Lind
 [00:31:21] Michael Lindemann:  
 Well, I haven't seen the final copy, but I have had the pleasure of reading it through. In fact, I've read it through twice because Linda asked for comments from me, as she did from some other people. So I have had the great pleasure of, of at least examining the text, and I can echo very strongly the sentiment that you've expressed that it is it is absolutely a magnificent book.
 
-And although the pictures are wonderfully illustrative of the strangeness and just a kind of scope of this whole phenomenon, I really do think the book as a whole breaks new ground. I think I think it's going to stand as a real a real basic contribution to understanding. And I think I just feel very proud of Linda and very glad to have played even a very small part in seeing this thing through because it's a it's a magnificent piece of work.
+And although the pictures are wonderfully illustrative of the strangeness and just a kind of scope of this whole phenomenon, I really do think the book as a whole breaks new ground. I think I think it's going to stand as a real a real basic contribution to understanding. And I think I just feel very proud of Linda and very glad to have played even a very small part in seeing this thing through because it's a magnificent piece of work.
 
 [00:32:25] Art Bell:  
 Well, look, Linda's still here in the studio. So after that rave review, I thought I'd let her say at least hello to you. And here she is, Linda.
@@ -473,7 +473,7 @@ Right, but there's been a lot of sightings under the bridge since then, and a lo
 [00:39:43] Michael Lindemann:  
 Yes, we are. No question about it, and partly I just think that society does evolve on its own steam. We have a certain fascination for this stuff, and to the extent that we are not viscerally threatened, I think we do actually want to know. And of course, we have a popular culture that's loaded with aliens and spaceships and so forth and so forth. All of which is probably very useful.
 
-More than that, perhaps there are intimations of a of a somewhat structured effort to bring us along. Now, the truth is, I'm not aware of a single smoking gun that we can actually trot out and say, "See, the CIA did this, or the NSA, or somebody did that, or the president ordered that this be done. We would love to know that because many people assume it's happening. I myself am rather convinced it's happening, but boy, it sure is hard to show it.
+More than that, perhaps there are intimations of a somewhat structured effort to bring us along. Now, the truth is, I'm not aware of a single smoking gun that we can actually trot out and say, "See, the CIA did this, or the NSA, or somebody did that, or the president ordered that this be done. We would love to know that because many people assume it's happening. I myself am rather convinced it's happening, but boy, it sure is hard to show it.
 
 [00:40:39] Art Bell:  
 If you were to take this is going to try and get you to answer a question you may not want to answer, but if you were to take a hundred average U.S. citizens right now and subject them to the seeming reality of an alien presence, whether it was landing or however you did it, what by percentage reactions do you think in a modern group you might expect to get?
@@ -602,7 +602,7 @@ Oh, look, I can tell you this: if little guys landed and they claim to be our ge
 [00:51:49] Michael Lindemann:  
 That's right, and I think the all indications are that the aliens are in no hurry to reveal themselves, and that that has been the only saving grace in our government's position, that it happens that there is a synchronicity. I dare say not an agreement. Some people say, oh, they're in cahoots. Well, I'm not at all sure about that.
 
-But let's say that there is a similarity of objective or a similarity of position in this one instance. The aliens see that they're that they're much better off not revealing themselves overtly, at least not in an organized way, and the and the government is in no hurry to bring this out as long as the aliens don't push the envelope.
+But let's say that there is a similarity of objective or a similarity of position in this one instance. The aliens see that they're that they're much better off not revealing themselves overtly, at least not in an organized way, and the government is in no hurry to bring this out as long as the aliens don't push the envelope.
 
 I really do think that the timetable is in the aliens' hands.
 
@@ -612,13 +612,13 @@ Okay. What is the timetable, Michael?
 [00:52:40] Michael Lindemann:  
 Well, if it's in the aliens' hands, then we really don't know.
 
-Now we hear all kinds of guesses, and if you know, you hear them from the psychics, you hear them from the channelers, you hear them from the abductees who are rather consistent in the things they're saying. You hear it from ancient prophecy. You hear it from you know from. It's amazing. It's coming from every quarter of the compass that we are in the in the time zone. We have entered the time zone.
+Now we hear all kinds of guesses, and if you know, you hear them from the psychics, you hear them from the channelers, you hear them from the abductees who are rather consistent in the things they're saying. You hear it from ancient prophecy. You hear it from you know from. It's amazing. It's coming from every quarter of the compass that we are in the time zone. We have entered the time zone.
 
 [00:53:11] Art Bell:  
 Our lifetimes, Michael? Our lifetimes?
 
 [00:53:13] Michael Lindemann:  
-A lifetime before the end of this before the end of the of the decade.
+A lifetime before the end of this before the end of the decade.
 
 [00:53:17] Art Bell:  
 That's really exciting.
@@ -744,7 +744,7 @@ The fact is, the press wanted desperately to blow this thing away because it was
 
 But you know, bring out two drunken jokers who say they've made a few crop circles, and you get everyone writing, you know, front-page stories. It's unbelievable. But the fact is that the press, if I may say so, meaning no disrespect to the press, but the press is in effect a tool of consensus reality. That is very much their job, and we saw a perfect example.
 
-But I think we can do that with UFOs, and it's actually it poses a danger because I think we can use it as a manipulative tool if the government feels that they need to put some sort of a spin on UFOs for political advantage. I have been warning in my lectures that that is one of the great dangers of dealing with this subject on the on the confused level that it is.
+But I think we can do that with UFOs, and it's actually it poses a danger because I think we can use it as a manipulative tool if the government feels that they need to put some sort of a spin on UFOs for political advantage. I have been warning in my lectures that that is one of the great dangers of dealing with this subject on the confused level that it is.
 
 [01:04:50] Art Bell:  
 All right. So now let me hit you with a really rough one, Michael. Suppose that I represented the government entity that knew all this was going on, and because of the work you do, I came to you and I said, look, the reality is, yes, we're in contact. Yes, they are our genetic ancestors, and I'm sure you would agree, Michael, wouldn't you, that that information cannot get out right now. That it would be very very damaging, and there would be worldwide strife, and we'd like, in all likelihood, end up with anarchy.
@@ -922,7 +922,7 @@ But at any moment, a government can say, "All right, clean slate. We are going t
 Present trends noted. Are we, in your opinion, headed to the end of this century? You gave two possibilities: one that we go over and we learn and we progress and we prosper, and the other that we fall down and fail at the last moment. What would you have to predict right now?
 
 [01:18:15] Michael Lindemann:  
-Truth is, it's a it's a toss up. All my indicators are that it is absolutely a toss up. But I am, you might say, wired for optimism. I do believe we will pull it out, but by the skin of our teeth. It's going to be very scary, and there's going to be a lot of damage.
+Truth is, it's a toss up. All my indicators are that it is absolutely a toss up. But I am, you might say, wired for optimism. I do believe we will pull it out, but by the skin of our teeth. It's going to be very scary, and there's going to be a lot of damage.
 
 [01:18:36] Art Bell:  
 Going to be a close one. All right, Michael Lindemann, hold on for a moment while we ID. Be right back to you.
@@ -946,9 +946,9 @@ Do you really conclude that based on present trends? If you only had to read our
 [01:19:49] Michael Lindemann:  
 No, I don't. I'm not. I'm not counting on miracles. I really do think it's up to us.
 
-However, I do think that there is a first of all a gigantic resilience in the in the basic forms of life on this planet, including human life. People discover when they're when they're in their worst condition just how much they can take, and it is constantly amazing what people can take.
+However, I do think that there is a first of all a gigantic resilience in the basic forms of life on this planet, including human life. People discover when they're when they're in their worst condition just how much they can take, and it is constantly amazing what people can take.
 
-But what I think we must recognize is the amount of destruction that can come from our from our unwillingness to get serious. The amount of destruction is is truly awesome, and it is it is coming. All the trends are very ugly, so we must you know sit up, take stock, pay attention, and get down to business.
+But what I think we must recognize is the amount of destruction that can come from our unwillingness to get serious. The amount of destruction is is truly awesome, and it is it is coming. All the trends are very ugly, so we must you know sit up, take stock, pay attention, and get down to business.
 
 [01:20:39] Art Bell:  
 Would you like to see a great public uprising demanding to know the answer on UFOs? If that could be generated, would you think a good idea?
@@ -980,7 +980,7 @@ That is right, and that is exactly what has been done. What I think there has be
 
 Although, if you threw it at us right away, like a like a like a live grenade, you know, there'd be there'd be violence in every direction. As it is coming out step by step, little by little, we are we are laying the groundwork for more complete revelations in the future, and that is why I, who speak, you know, with a certain amount of criticism about the government and about the government handling of things, regard myself as loyal opposition. I believe I am serving a function which is in a certain relationship to the government's function of resisting revelations. I'm saying, look, we must reveal. We must reveal. This is real, and what we get is a dynamic tension which moves the social conversation forward. And I do believe that that is happening all over the country.
 
-But what we must do to make it work is to uplevel the credibility of the UFO argument itself, so that we have more people of the quality of a Linda Moulton Howe, for example, who does the extraordinary field work and brings a very high degree of integrity and rational effort to the to the subject.
+But what we must do to make it work is to uplevel the credibility of the UFO argument itself, so that we have more people of the quality of a Linda Moulton Howe, for example, who does the extraordinary field work and brings a very high degree of integrity and rational effort to the subject.
 
 [01:24:59] Art Bell:  
 All right, you've read her book.
@@ -1016,7 +1016,7 @@ Exactly.
 [01:27:20] Michael Lindemann:  
 Humans have written the book on that subject, and we must never forget that.
 
-That nothing we have seen, not the worst possible thing we have seen, from the from the presumed alien side, is any worse than average day-to-day human behavior.
+That nothing we have seen, not the worst possible thing we have seen, from the presumed alien side, is any worse than average day-to-day human behavior.
 
 [01:27:35] Art Bell:  
 But if it does turn out to be negative, and if there was a revelation, and it was a negative revelation, that we had something to fear, that we represented basically food or something awful like that to them, then wouldn't we get a War of the Worlds sort of reaction?
@@ -1307,7 +1307,7 @@ All right, Michael.
 [01:44:30] Michael Lindemann:  
 Well, we're going to have to contend with a variety of prophecies of that sort. Not only Christian prophecies, but prophecies from other traditions, which in interestingly all seem to come to focus during this period of time.
 
-I have no opinion on the on the ultimate truth of Revelations. What I do know is that many people are likely to see it in the way you have described it.
+I have no opinion on the ultimate truth of Revelations. What I do know is that many people are likely to see it in the way you have described it.
 
 However, if I had to make a guess of my own, I would say let us not assume that this is a sign of the end time. It is. I rather suspect it is not a sign of the end time, but rather a sign that we humans are, as we have done many times in the past, we are looking at a new, a new take on reality.
 

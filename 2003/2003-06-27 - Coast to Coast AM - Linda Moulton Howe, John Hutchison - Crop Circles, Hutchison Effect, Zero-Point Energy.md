@@ -1861,7 +1861,7 @@ Mm hmm. Used to work on Navy ships.
 See, John, you know they have problems with that kind of thing these days. I think pilots probably are made nervous by the knowledge that there's people with anti-aircraft guns out on their balconies. That why would you have that?
 
 [01:58:58] John Hutchison:  
-Oh, I like I like armaments. I'm a historian for old guns and stuff too, and machine tools and radio equipment, surplus and more surplus. And I had, you know, the best part of my life was when I had the chance to work on three destroyers. And the deal was I didn't ask for any money. I just took care of the care of the cannons and take anything off the ships I wanted. So I did. I took a lot off the ships, including my aircraft gun. Plus the original X.
+Oh, I like I like armaments. I'm a historian for old guns and stuff too, and machine tools and radio equipment, surplus and more surplus. And I had, you know, the best part of my life was when I had the chance to work on three destroyers. And the deal was I didn't ask for any money. I just took care of the cannons and take anything off the ships I wanted. So I did. I took a lot off the ships, including my aircraft gun. Plus the original X.
 
 [01:59:27] Art Bell:  
 Well, it's no wonder they're raiding your apartment. What would you expect? Listen, I'm going to ask you about something now that I know you didn't particularly want to be asked about, but I'm driven to because you teased me with it, and so I feel a right to ask you about this.
@@ -1969,7 +1969,7 @@ Plenty of those, and all kinds of religious reaction of all sorts. That'd be wil
 Yeah, and that's something I really don't want to bring that kind of energy towards me.
 
 [02:04:00] Art Bell:  
-How are you in the in the real world, one in which you're forced to live, John? Eventually, you're going to have to make some bucks out of all of this. Either that, or it's time for a second career. You've got to either figure out a way to pay off, or you know you're going to just sort of fade away, and there's not going to be any future for you. So you got to figure out a way to make this pay off. You need what investors, people to have a demonstration, become believers, and then support you.
+How are you in the real world, one in which you're forced to live, John? Eventually, you're going to have to make some bucks out of all of this. Either that, or it's time for a second career. You've got to either figure out a way to pay off, or you know you're going to just sort of fade away, and there's not going to be any future for you. So you got to figure out a way to make this pay off. You need what investors, people to have a demonstration, become believers, and then support you.
 
 [02:04:32] John Hutchison:  
 What? I've always seemed to have angels that come along, and I never really, you know, I. To me, it's I may fade away. So what? I mean, we all fade away in time.
@@ -2125,7 +2125,7 @@ Yes, indeed you are. You're on.
 Crazy.
 
 [02:13:47] Caller 1:  
-Absolutely wonderful. Thanks so much for taking my call, Art, and John. Man, I'm just really geeked about this. I've been following your work for about eight years, and I'm really excited. Probably the the one thing I want to make sure I can get to ask you while you're here is: Are you doing any types of seminars or workshops across the United States that we could go and you know get some type of a of a one on one. Well, not necessarily one on one, but be in a room with you and be able
+Absolutely wonderful. Thanks so much for taking my call, Art, and John. Man, I'm just really geeked about this. I've been following your work for about eight years, and I'm really excited. Probably the the one thing I want to make sure I can get to ask you while you're here is: Are you doing any types of seminars or workshops across the United States that we could go and you know get some type of a one on one. Well, not necessarily one on one, but be in a room with you and be able
 
 [02:14:21] Caller 1:  
 To.
@@ -2874,7 +2874,7 @@ I mean, here in Arizona, I'm sorry, I'm in Phoenix, Arizona.
 And so you know that they're using a device to keep people that that that radiates heat. Is that or microwaves, or what?
 
 [02:45:46] Caller 9:  
-Yeah, it's a device that sends out a low-frequency microwave that creates a heat wave on the on the surface of the skin, and makes it very uncomfortable to be exposed to it. It made all the papers down here. Okay, well, no,
+Yeah, it's a device that sends out a low-frequency microwave that creates a heat wave on the surface of the skin, and makes it very uncomfortable to be exposed to it. It made all the papers down here. Okay, well, no,
 
 [02:45:57] Art Bell:  
 I'm not doubting you. I just hadn't heard it. That's all. It's very interesting. And so, from that, you're saying what?

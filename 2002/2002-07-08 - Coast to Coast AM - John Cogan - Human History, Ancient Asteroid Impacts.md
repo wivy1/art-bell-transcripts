@@ -1651,7 +1651,7 @@ Yeah. You know, and remember now you've got the clue to it up in Charleston, Sou
 Another question: You keep on saying an asteroid. Have you seen any kind of iridium spike in any of the sea floor sediment samples or any of the cores from the ice?
 
 [02:18:25] John Cogan:  
-No, no, that's true. Now you did find that in the in the sixty five year old, not million year old crater that you're talking about. And there was iridium.
+No, no, that's true. Now you did find that in the sixty five year old, not million year old crater that you're talking about. And there was iridium.
 
 [02:18:35] Caller 12:  
 248-million-year-old crater. They've found iridium deposits in, I believe, it's Japan and China.

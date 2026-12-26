@@ -221,13 +221,13 @@ Well, it's kind of hard to say at the moment. The data I've been getting has had
 Yes,
 
 [00:29:06] Stan Deyo:  
-Is that there are a number of thermal increases north and west of the Great Lakes, up near Canada, which are huge thermal increases, and one that seems to just keep going and keep going down in the in the Baja Bay area. I don't know what is causing that, but certainly the changes are are reaching out from there west to Hawaii. And as you are aware, I'm sure Hawaii has had 1,500 earthquakes in the last week south of the main island.
+Is that there are a number of thermal increases north and west of the Great Lakes, up near Canada, which are huge thermal increases, and one that seems to just keep going and keep going down in the Baja Bay area. I don't know what is causing that, but certainly the changes are are reaching out from there west to Hawaii. And as you are aware, I'm sure Hawaii has had 1,500 earthquakes in the last week south of the main island.
 
 [00:29:34] Art Bell:  
 I am aware. Yes, does that that that would be volcanic related stuff, wouldn't it?
 
 [00:29:39] Stan Deyo:  
-That that's correct. There's a there's a subsea volcano that's I think it's about 3,000 feet the top of 3,000 feet under or something like that under the ocean surface is apparently about to build again. It may just be a magma flow, or it could be a disruptive explosion. But certainly, my spotters who live On the island and near Kilauea, the Kilauea vent are are keeping a close eye because it's going to rock their boat if it's anything bigger.
+That that's correct. There's a subsea volcano that's I think it's about 3,000 feet the top of 3,000 feet under or something like that under the ocean surface is apparently about to build again. It may just be a magma flow, or it could be a disruptive explosion. But certainly, my spotters who live On the island and near Kilauea, the Kilauea vent are are keeping a close eye because it's going to rock their boat if it's anything bigger.
 
 [00:30:09] Art Bell:  
 Stan, hey, I've got an idea. What what are you in the middle of right now?
@@ -383,7 +383,7 @@ Hi, Stan. Are you familiar with the Aborigines, Indians down there?
 The Aborigines? Oh, yes.
 
 [00:36:12] Caller 5:  
-I'm reading a book here on the on the mutants. This lady spent a year with, or four months with them, and all kinds of interesting things happened. And there was even a thing going on where the Australian government was trying to poo-poo her findings about them. They're trying to bury them or whatever. Were you aware of the politics of that?
+I'm reading a book here on the mutants. This lady spent a year with, or four months with them, and all kinds of interesting things happened. And there was even a thing going on where the Australian government was trying to poo-poo her findings about them. They're trying to bury them or whatever. Were you aware of the politics of that?
 
 [00:36:32] Stan Deyo:  
 What's the name of the book?
@@ -440,7 +440,7 @@ We can't have winter. It's very mild over our part of the country. Over in the e
 Sounds rough.
 
 [00:42:01] Stan Deyo:  
-It's a it's a single man's paradise.
+It's a single man's paradise.
 
 [00:42:06] Art Bell:  
 All right. Here is a fax. Art, please tell Stan that I was one of those people who turned on your show and heard the incredibly fantastic story that Stan was telling about his days in the Air Force Academy, unconventional black aircraft based on UFO technology. Would you be willing to say any more about that, or repeat a little bit of it?
@@ -877,7 +877,7 @@ Fort Lauderdale, Florida. All right.
 Yeah, Stan. Back to your the issue of temperature variances. Yeah. I'm an Everglades enthusiast. Pretty big one. I'm there every day almost. And something I've noticed over the last two weeks to a month, something I can't explain is really heated water. Is this something I could feel?
 
 [01:13:55] Stan Deyo:  
-Is that possible? Yes. What you're talking about is probably hotter than the than the norm.
+Is that possible? Yes. What you're talking about is probably hotter than the norm.
 
 [01:14:01] Caller 12:  
 Yeah,
@@ -1093,7 +1093,7 @@ Tuamotus as well.
 Yeah, it's very serious news, Jan, and none of that news made it back to the states. Stan, were you aware of that in Australia?
 
 [01:25:15] Stan Deyo:  
-Well, no, I missed it too. I'm sitting here. Yeah, I'm sure that there must be something on the on the newsnet somewhere, but I certainly hadn't heard any major news broadcasts about it at all.
+Well, no, I missed it too. I'm sitting here. Yeah, I'm sure that there must be something on the newsnet somewhere, but I certainly hadn't heard any major news broadcasts about it at all.
 
 [01:25:26] Caller 14 (Jan):  
 In fact,
@@ -1494,7 +1494,7 @@ It's weird, but you you must you must remember that many cultures of the Aborigi
 In any case, I find it very strange because there are these cultures that say they have the ability to release these strange forces into the world and create destruction.
 
 [01:42:55] Stan Deyo:  
-I know they do say that. The Aboriginals here talk about getting into long lines and almost circular things with a special pole they have, and they beat on the ground for days, and this is supposed to affect weather downstream somewhere a great deal. And many of the of the older cultures seem to have some sort of a link to the earth environment this way. Whether it works or not is another thing, but certainly they do have that that claim down here as well.
+I know they do say that. The Aboriginals here talk about getting into long lines and almost circular things with a special pole they have, and they beat on the ground for days, and this is supposed to affect weather downstream somewhere a great deal. And many of the older cultures seem to have some sort of a link to the earth environment this way. Whether it works or not is another thing, but certainly they do have that that claim down here as well.
 
 [01:43:18] Art Bell:  
 Well, as long as we've got you on the line in the Caribbean, are there natives in the Caribbean that claim the same sorts of powers?
@@ -1827,7 +1827,7 @@ Wow.
 Stan, what is what what could occur with that volcano? I mean, this man obviously wants to know.
 
 [01:55:55] Stan Deyo:  
-Well, gosh, I don't even know what's happening there, other than the earthquakes. Normally, before any volcano, you will get tremors as the magma moves up and starts to push on the plug to release. You can have a nice, gentle magma-not eruption, but like flow, you know, just a pyroclastic flow come up and build higher and higher mountains, and that's a nice way for the pressure to leak. If, however, some water leaks in, or there's a there's a cavity of water down near the pyroclastic flow, you could have have an explosive volcano, which would then make this sudden wave that they're worried about, and could wet a few feet or more.
+Well, gosh, I don't even know what's happening there, other than the earthquakes. Normally, before any volcano, you will get tremors as the magma moves up and starts to push on the plug to release. You can have a nice, gentle magma-not eruption, but like flow, you know, just a pyroclastic flow come up and build higher and higher mountains, and that's a nice way for the pressure to leak. If, however, some water leaks in, or there's a cavity of water down near the pyroclastic flow, you could have have an explosive volcano, which would then make this sudden wave that they're worried about, and could wet a few feet or more.
 
 [01:56:41] Art Bell:  
 All right, caller. Well, the best thing to hope for is a new Hawaiian island. Yeah. Thank you very much for the call, and good luck. East of the Rockies, you're on the air with Stan Deyo in Perth, Australia. Hello.
@@ -2151,7 +2151,7 @@ And I can't remember the author's name. I'm very sorry, but it was named Stinger
 Well, now let's be clear here. We still, even though I'm leaning toward the stinger theory and have been, there's no proof, absolute proof yet, that it was a stinger.
 
 [02:13:52] Caller 32:  
-Well, the similarity is what struck me, and and I didn't you know I think I heard stinger on your show first. Yes. But it's that the book was called stinger, and it was a blackmail plot, and we you know the government in the in the book the government did not take it seriously, and until you know when Arizona was was until something was brought down, you know, and then there were two more. And the eventual target was indeed eventually Air Force One, or rather, Army One, a helicopter.
+Well, the similarity is what struck me, and and I didn't you know I think I heard stinger on your show first. Yes. But it's that the book was called stinger, and it was a blackmail plot, and we you know the government in the book the government did not take it seriously, and until you know when Arizona was was until something was brought down, you know, and then there were two more. And the eventual target was indeed eventually Air Force One, or rather, Army One, a helicopter.
 
 [02:14:21] Art Bell:  
 Air Force One. Well, you know, I'm not past believing that one at all. I thank you for the call and echoes of the lady who called last night. Well, you see, the first day that all of this occurred, I thought about a Stinger before we even had the reports. Oh, I think at that point we had a flare report. Somebody was talking about a flare, so I called my network and I thought, you know, somebody on a boat off the shore of Long Island could fire a Stinger and bring down an aircraft. And so I called my network and they did a bit of quick research for me, and determined that, as a matter of fact, a Stinger has between a one and eight mile range, depending on the type, and that would be well within the range of somebody out on a boat just waiting for an aircraft. And all they would have to do, according to our sources, is acquire visual, have visual acquisition of the aircraft, get a signal from the Stinger that it was locked, and fire. Unfortunately, it would be that simple if they had the right model of Stinger. So that's why. Then you'll recall the military ruled it out, said no, couldn't be a Stinger. Now they're coming back again, re-interviewing people. Two military pilots, according to ABC, saw the whole thing. Said it was a missile that hit that aircraft. Yeah, we're in the middle of a deep one here. East of the Rockies, you're on the air. Hi.
@@ -2262,7 +2262,7 @@ All right. Thanks. He's onto it, really. It is a simple reverse of polarity. Not
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:19:35] Art Bell:  
-Item one: Just talked to John Purdy, my board op at KOMO K O M O one thousand on the dial fifty thousand on the watts in Seattle, and heard more or less everywhere. And they've been getting calls, taking at least a dozen calls on what I've been saying about. And Stan Deyo's been saying about the earthquakes in Hawaii, and he printed out earthquake info for me, confirming there have been about fifteen hundred earthquakes actually off the coast of the Big Island in Hawaii. And I read you an article also confirming scientists are saying this could lead to volcanic activity, possibly tsunamis for the for the Hawaiian Islands. So scientists are watching it very carefully. John says we've got a lot of Hawaiian natives living here in Seattle, and so they're concerned. That's the information as we have it. It doesn't mean it's going to happen, but certainly it's swarming. That's what it's called, swarming. Also, so thank you, John from KOMO in Seattle. Also, this from Parkland, Florida. Nobody is quite sure what it is that's been lurking during the night in this quiet rural community, leaving its teeth marks in a Lexus bumper and possibly in a dead rabbit, cat, and raccoon. And then there's the missing guinea pigs and birds and clawed up truck wires. Wow! But an answer could be coming as soon as Friday. That's when tests on hair samples from the damaged Lexus could return from the University of Florida in Gainesville. Aha! According to Lieutenant John West of the Florida Game and Freshwater Fish Commission, we don't have any idea what it is. This hair will definitely tell us a lot. Residents are eager to know. And the article goes on. It shows a photograph of the scratches in the Lexus. Holy mackerel! Ah, it says up here, Pine Tree Estates resident, Belinda Kaiser wonders what kind of creature might have made a meal out of a plastic underpan on her Lexus. Her neighbors have also reported signs of a hungry beast. Oh boy! So there you have it. Something's going on in Florida, and we should have word, I guess, as early as tomorrow. Today being Thursday, on the hair samples west of the Rockies. You're on the air. Hi.
+Item one: Just talked to John Purdy, my board op at KOMO K O M O one thousand on the dial fifty thousand on the watts in Seattle, and heard more or less everywhere. And they've been getting calls, taking at least a dozen calls on what I've been saying about. And Stan Deyo's been saying about the earthquakes in Hawaii, and he printed out earthquake info for me, confirming there have been about fifteen hundred earthquakes actually off the coast of the Big Island in Hawaii. And I read you an article also confirming scientists are saying this could lead to volcanic activity, possibly tsunamis for the Hawaiian Islands. So scientists are watching it very carefully. John says we've got a lot of Hawaiian natives living here in Seattle, and so they're concerned. That's the information as we have it. It doesn't mean it's going to happen, but certainly it's swarming. That's what it's called, swarming. Also, so thank you, John from KOMO in Seattle. Also, this from Parkland, Florida. Nobody is quite sure what it is that's been lurking during the night in this quiet rural community, leaving its teeth marks in a Lexus bumper and possibly in a dead rabbit, cat, and raccoon. And then there's the missing guinea pigs and birds and clawed up truck wires. Wow! But an answer could be coming as soon as Friday. That's when tests on hair samples from the damaged Lexus could return from the University of Florida in Gainesville. Aha! According to Lieutenant John West of the Florida Game and Freshwater Fish Commission, we don't have any idea what it is. This hair will definitely tell us a lot. Residents are eager to know. And the article goes on. It shows a photograph of the scratches in the Lexus. Holy mackerel! Ah, it says up here, Pine Tree Estates resident, Belinda Kaiser wonders what kind of creature might have made a meal out of a plastic underpan on her Lexus. Her neighbors have also reported signs of a hungry beast. Oh boy! So there you have it. Something's going on in Florida, and we should have word, I guess, as early as tomorrow. Today being Thursday, on the hair samples west of the Rockies. You're on the air. Hi.
 
 [02:22:14] Caller 35 (Ed):  
 Hi, Art. This is Ed in Southern California, and kilo kilos of cooper chopper cooper chopper. That's how I get them at the CIA.
@@ -3978,7 +3978,7 @@ I think your terminology is probably what's what's getting art off base.
 Well, no, art only got upset.
 
 [03:16:22] Caller 56 (Annie):  
-It's not so much distribution, but it's just you know all these politicians and and when she says rich, I don't think she just means like somebody who's got a lot of money, but we're talking about the corporate world here, the huge corporations, and they just they just amass these huge fortunes at the expense of every person on the planet.
+It's not so much distribution, but it's just you know all these politicians and and when she says rich, I don't think she just means like somebody who's got a lot of money, but we're talking about the corporate world here, the huge corporations, and they just amass these huge fortunes at the expense of every person on the planet.
 
 [03:16:43] Art Bell:  
 All right, listen, ladies, I've got to end it there. I'm sorry. Thank you both. Time is gone. I'm sorry. The clock says I gotta go. So from the high desert, I'm Art Bell. Good night, America.

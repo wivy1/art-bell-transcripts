@@ -2531,7 +2531,7 @@ I have to turn down my radio.
 Yes, you do.
 
 [02:37:01] Caller 24 (Russ):  
-My name is Russ, and I'm a radio guy too. I first of all want to congratulate you for doing what got me into the business to begin with, which is capturing the minds of a of a whole lot of people.
+My name is Russ, and I'm a radio guy too. I first of all want to congratulate you for doing what got me into the business to begin with, which is capturing the minds of a whole lot of people.
 
 [02:37:14] Art Bell:  
 Mind control.
@@ -3152,7 +3152,7 @@ Let's see. Let me understand. You're in winter time now, coming up on spring, ri
 Yep, yep. And these were early because they were blossoming in the middle of darn near freezing weather with sleet and rain.
 
 [03:05:56] Art Bell:  
-Boy, Stan. All I know is something's going on, and I'm going to I'm going to interview the president and the vice president about it.
+Boy, Stan. All I know is something's going on, and I'm going to interview the president and the vice president about it.
 
 [03:06:07] Caller 28 (Stan Deyo):  
 Do you think you can get them to come on?

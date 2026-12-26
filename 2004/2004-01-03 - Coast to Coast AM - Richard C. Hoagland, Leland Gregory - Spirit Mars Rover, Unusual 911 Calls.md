@@ -341,7 +341,7 @@ And as Carl used to say, if that can be confirmed, when you look at the night sk
 Teeming with life. With life. Yes, no question about it.
 
 [00:17:47] Richard C. Hoagland:  
-So and it has to run the gamut. This could not be the only place where you and I are having this kind of conversation in the universe if that were proven to be correct. So yes, confirming even microbes is a major theological event, as you know. That was our conversation in Wisconsin, but we're thinking right years beyond microbes, and we have data. I mean, one of the ironies is, as I'm sitting watching the coverage, I'm doing some work on some of the of the face images from Mars Surveyor.
+So and it has to run the gamut. This could not be the only place where you and I are having this kind of conversation in the universe if that were proven to be correct. So yes, confirming even microbes is a major theological event, as you know. That was our conversation in Wisconsin, but we're thinking right years beyond microbes, and we have data. I mean, one of the ironies is, as I'm sitting watching the coverage, I'm doing some work on some of the face images from Mars Surveyor.
 
 [00:18:17] Art Bell:  
 Yes,

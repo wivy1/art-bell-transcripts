@@ -4079,7 +4079,7 @@ To be honest with you, this time when we were here before, there was no anything
 Right.
 
 [03:19:39] Caller 39:  
-We ate it a lot. My children were young, and we were used to it because we came from the states. This time we spent most of our most of our meals are lamb or pork, pork. Well, both of them, lamb or pork. And of course, you know now with the hoof, the foot and mouth, there's no meat in some of the in some of the markets. But I buy my lamb.
+We ate it a lot. My children were young, and we were used to it because we came from the states. This time we spent most of our most of our meals are lamb or pork, pork. Well, both of them, lamb or pork. And of course, you know now with the hoof, the foot and mouth, there's no meat in some of the markets. But I buy my lamb.
 
 [03:20:05] Art Bell:  
 You mean actually no meat at all?
@@ -4139,7 +4139,7 @@ Well, can I ask you a favor, please?
 Sure.
 
 [03:23:06] Caller 39:  
-I'm listening to this through my computer because I don't know of any other way to pick up Art Bell, whom I listen to for ages over in the states. Can you tell me how or if I can get this through shortwave or what is the what is the way?
+I'm listening to this through my computer because I don't know of any other way to pick up Art Bell, whom I listen to for ages over in the states. Can you tell me how or if I can get this through shortwave or what is the way?
 
 [03:23:20] Art Bell:  
 No. Okay. The answer is we don't have any shortwave yet. It's something we've always been wanting to work on. We will eventually do it. What we would like to do is to get on some affiliate radio stations.

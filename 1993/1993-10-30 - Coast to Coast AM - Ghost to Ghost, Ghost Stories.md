@@ -74,7 +74,7 @@ Oh, no kidding!
 Its annex.
 
 [00:19:10] Art Bell:  
-You see, it every time, every one of these stories seems to come back to the same thing: some sort of violent, unexpected death, or some death that leaves somebody wanting in a in a terrible moment of love or hate or any giant strong emotion.
+You see, it every time, every one of these stories seems to come back to the same thing: some sort of violent, unexpected death, or some death that leaves somebody wanting in a terrible moment of love or hate or any giant strong emotion.
 
 [00:19:27] Caller 1:  
 Absolutely. In fact, the story goes on. I mean, it gets actually quite a bit more frightening.
@@ -1293,7 +1293,7 @@ He was, and we were joking about a local casino. There were, I like, and he didn
 Yeah.
 
 [01:38:22] Caller 22 (Chris):  
-And it was very sudden. Nobody was expecting it. He died very quickly, and in his rocking chair, eating a candy bar. And about six months later, my brother was taking a nap. He worked graveyard, and he had to sleep during the day. And he had somebody watching his children in the in the other room. Well, in his dream, he heard a phone ring. Now he has no phone in his bedroom. In his dream, he heard the phone ring, and he picks up the phone, and it's my father on the other end of the line. Now, my father was a compulsive gambler, and I think one of the things that killed him was the stress of having gambled away everything that he and my mom had.
+And it was very sudden. Nobody was expecting it. He died very quickly, and in his rocking chair, eating a candy bar. And about six months later, my brother was taking a nap. He worked graveyard, and he had to sleep during the day. And he had somebody watching his children in the other room. Well, in his dream, he heard a phone ring. Now he has no phone in his bedroom. In his dream, he heard the phone ring, and he picks up the phone, and it's my father on the other end of the line. Now, my father was a compulsive gambler, and I think one of the things that killed him was the stress of having gambled away everything that he and my mom had.
 
 [01:39:02] Art Bell:  
 Guilt.
@@ -1776,7 +1776,7 @@ Went back home, didn't hear anything. About four days later, I got a letter in t
 Oh gee.
 
 [02:17:35] Caller 30:  
-I have never remarried. It was such a blow. I just I just couldn't believe it. I mean he was killed. He had sold the house. He had sold our furniture. He had packed up things to ship and everything, and he was killed the day before he was supposed to work one shift and leave and the next morning and he was killed.
+I have never remarried. It was such a blow. I just couldn't believe it. I mean he was killed. He had sold the house. He had sold our furniture. He had packed up things to ship and everything, and he was killed the day before he was supposed to work one shift and leave and the next morning and he was killed.
 
 [02:17:57] Art Bell:  
 And so as a result, you have never remarried.

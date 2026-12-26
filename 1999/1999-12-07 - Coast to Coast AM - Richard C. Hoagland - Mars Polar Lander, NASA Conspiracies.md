@@ -104,7 +104,7 @@ But in the early days of the space effort, when we were not good at this stuff, 
 I recall.
 
 [00:08:53] Richard C. Hoagland:  
-We would send unmanned spacecraft in the Mariner series to Mars, and I remember vividly one experience late afternoon in La Cañada, which is a little town next to JPL, next to Pasadena. We were-I had just come off the off the Apollo Eleven beat down at Rockwell, where a whole bunch of us had spent an extraordinary experience covering Neil Armstrong and Buzz Aldrin's first landing on the moon.
+We would send unmanned spacecraft in the Mariner series to Mars, and I remember vividly one experience late afternoon in La Cañada, which is a little town next to JPL, next to Pasadena. We were-I had just come off the Apollo Eleven beat down at Rockwell, where a whole bunch of us had spent an extraordinary experience covering Neil Armstrong and Buzz Aldrin's first landing on the moon.
 
 [00:09:18] Richard C. Hoagland:  
 And then we packed up our stuff and we moved north to the foot of the San Gabriel Mountains to hang out, waiting for the flybys of two little unmanned spacecraft, Mariner Six and Mariner Seven, that were going to fly by Mars about a week later. We're having lunch, you know, hanging out with you know the in crowd, you know, because we all talked to each other and we went to parties and we you know drank too much booze and we basically had a lot of fun and we also got the job done. So we're hanging out at this little place, this little bar down the street from JPL. And one of the public affairs guys that we were, you know, there with, his beeper went off.
@@ -230,7 +230,7 @@ Now think about this. I mean, I have lived these missions. When I was with Cronk
 Yeah, I. I mean, how do you explain that?
 
 [00:17:16] Richard C. Hoagland:  
-The fix is in, Art. Ladies and gentlemen, all over the United States, the fix is in, and it's such a tiny group that instead of having to control hundreds and hundreds of people, you only have to control ten or fifteen or twenty. And the and the benign interpretation is that those people were ordered off those consoles under pain of you won't have a job if you don't. And Cook said that a handful of people, the key people, the ace people, stayed on the consoles. Well, the people who weren't on those consoles, who were ordered away, they've got to know because of Scuttlebutt that this thing is perfectly okay. And I saw enough Academy Awards in those TV shots of these people with their head in their hands to go around for the next 10 years.
+The fix is in, Art. Ladies and gentlemen, all over the United States, the fix is in, and it's such a tiny group that instead of having to control hundreds and hundreds of people, you only have to control ten or fifteen or twenty. And the benign interpretation is that those people were ordered off those consoles under pain of you won't have a job if you don't. And Cook said that a handful of people, the key people, the ace people, stayed on the consoles. Well, the people who weren't on those consoles, who were ordered away, they've got to know because of Scuttlebutt that this thing is perfectly okay. And I saw enough Academy Awards in those TV shots of these people with their head in their hands to go around for the next 10 years.
 
 [00:18:00] Art Bell:  
 That's right.
@@ -616,7 +616,7 @@ In the last book, The Demon-Haunted World, he actually came out in favor of look
 Right.
 
 [00:58:21] Richard C. Hoagland:  
-That every other, you know, high value-and I'll use that as opposed to extraordinary claim-should be subjected to. And the reason we got into this little cul-de-sac, is because there are certain scientific issues that everybody knows in their bones. If they're real, they will change everything. It is impossible to really divest the emotion from the objective science. If I find you know one more atom, you know in a in a beach of a thousand trillion grains of sand, it's like who cares? But if I find an ET civilization coming to Earth to invade and eliminate the human race, that's kind of different.
+That every other, you know, high value-and I'll use that as opposed to extraordinary claim-should be subjected to. And the reason we got into this little cul-de-sac, is because there are certain scientific issues that everybody knows in their bones. If they're real, they will change everything. It is impossible to really divest the emotion from the objective science. If I find you know one more atom, you know in a beach of a thousand trillion grains of sand, it's like who cares? But if I find an ET civilization coming to Earth to invade and eliminate the human race, that's kind of different.
 
 [00:59:04] Art Bell:  
 That's kind of different. Yes.
@@ -652,7 +652,7 @@ Well, the folks in Seattle knew what to do. All right, the folks in Seattle took
 Yep.
 
 [01:02:22] Richard C. Hoagland:  
-I mean, you had Longshoremen out there with Tom Hayden, and you had young hippies out there with old hippies, and you had people protesting in the in the neatest and best American tradition with their bodies in the streets peacefully, telling the world on television that this is too important any longer to sit still for. Now, am I calling for people to get out in the streets on this? No.
+I mean, you had Longshoremen out there with Tom Hayden, and you had young hippies out there with old hippies, and you had people protesting in the neatest and best American tradition with their bodies in the streets peacefully, telling the world on television that this is too important any longer to sit still for. Now, am I calling for people to get out in the streets on this? No.
 
 [01:02:47] Art Bell:  
 Yeah, but you know what that affects? That affects their pocketbook. We're talking about pocketbook issues here. Input to an otherwise bottom line oriented trade organization that isn't going to get two tigers.
@@ -684,7 +684,7 @@ It only takes 2% to create a revolution anywhere, anytime.
 I know.
 
 [01:03:30] Richard C. Hoagland:  
-So all we need is 2% of that 10% who are going to follow what we're going to recommend that we do this morning. Dan Goldin and Bill Clinton and the House and the Senate and the and the presidential candidates, particularly, who are vying for our votes and our attention a year from now as to who's going to lead this country in the new millennium. Well, believe me, if we can't have honest data coming from space about what's really out there, if we have been snookered and seduced and bought and paid for behind our back because we didn't really want to know who was taking from the till, then we deserve what's going to happen. But I happen to believe we're made of sterner stuff. I happen to believe that you're right. People would like to do something; they just don't know what to do.
+So all we need is 2% of that 10% who are going to follow what we're going to recommend that we do this morning. Dan Goldin and Bill Clinton and the House and the Senate and the presidential candidates, particularly, who are vying for our votes and our attention a year from now as to who's going to lead this country in the new millennium. Well, believe me, if we can't have honest data coming from space about what's really out there, if we have been snookered and seduced and bought and paid for behind our back because we didn't really want to know who was taking from the till, then we deserve what's going to happen. But I happen to believe we're made of sterner stuff. I happen to believe that you're right. People would like to do something; they just don't know what to do.
 
 [01:04:15] Art Bell:  
 That's right.
@@ -749,7 +749,7 @@ Yeah, I know.
 That's the advantage of the internet. We can actually get information to us without the paper trail of who sent it if they don't want to be known.
 
 [01:07:28] Art Bell:  
-I know. You can be a you can be a dog on the internet. You
+I know. You can be a dog on the internet. You
 
 [01:07:31] Richard C. Hoagland:  
 Got it. They can email our kind of counter identity, which is lunaranomalies dot com. Mike Bara's website, my colleague and friend from Boeing, at www dot lunaranomalies dot com. If you go there, you will see an email address. Send email; it is forwarded to me after appropriate filtering, so I don't get any of the noise. Because there's no way that with our limited resources we could go through what you have to go through, Art. All right. So I have deliberately not had a public email for Enterprise because we would never get anything done. And a lot of this requires a lot of time and research and effort, and even paying people. There's the fax machine. Yep. And paying people to go through the National Archives. So in the next half hour, I'm going to detail some of the things I laid out at the preparedness conference in terms of what we found in the national archives as to who is doing what to us in terms of hijacking the NASA program and what their agenda is, where it came from, and what we can do about it to change it. Because unless you can change it, it's pointless to even have the discussion.
@@ -761,10 +761,10 @@ Well, I suppose so. And unless you can tell me what you think the end game is, i
 The end game is that most of us are going to be sitting here with rather terrible things happening while a few think they're going to get away. That's what it is. It has to do with Earth change? See
 
 [01:09:00] Art Bell:  
-That-that's where I have a problem. If the Arctic ice is melting, if the North Atlantic current is beginning to change, which would be incredibly awful, if the ice shelves in the in the Antarctic are slipping away, if the ozone is thinning even more, and it is, by the way, they've had a recent measurement showing that over Europe, for example, it is really thinning right now. There's a lot of bad environmental signs. I mean, we're all on the same ship here, partner.
+That-that's where I have a problem. If the Arctic ice is melting, if the North Atlantic current is beginning to change, which would be incredibly awful, if the ice shelves in the Antarctic are slipping away, if the ozone is thinning even more, and it is, by the way, they've had a recent measurement showing that over Europe, for example, it is really thinning right now. There's a lot of bad environmental signs. I mean, we're all on the same ship here, partner.
 
 [01:09:36] Richard C. Hoagland:  
-Unless they plan not to be on this ship, unless they are planning to go home, as they perceive home, which is Mars. I mean, this is very heavy stuff, and I don't think we can probably do it justice without all the documentation. I intend to put on the on the web.
+Unless they plan not to be on this ship, unless they are planning to go home, as they perceive home, which is Mars. I mean, this is very heavy stuff, and I don't think we can probably do it justice without all the documentation. I intend to put on the web.
 
 [01:09:55] Art Bell:  
 Yes,
@@ -866,7 +866,7 @@ Well, contemporaneously, when you look at where the rocket technology comes from
 And Los Alamos, no doubt.
 
 [01:21:19] Richard C. Hoagland:  
-And some of it may have come from Los Alamos. My point is that when you look at this tiny crumb of technological ability to get off planet, and we trace it all back to its roots, it doesn't take a rocket scientist ( pun intended) to see that if key people who still believe what their fathers or their grandfathers believed, who were part of a of a cult of belief that they are better than everybody else, and they are destined to own this information, if not the world to which it is part, that they could, by putting themselves in key positions, manipulate without anybody else really knowing an enormous amount of other subsystems. Because this is so difficult and so arcane and so abstract that most people, even in the program, only know their own job, their own specific, you know, mandated part of the much bigger whole. Sure.
+And some of it may have come from Los Alamos. My point is that when you look at this tiny crumb of technological ability to get off planet, and we trace it all back to its roots, it doesn't take a rocket scientist ( pun intended) to see that if key people who still believe what their fathers or their grandfathers believed, who were part of a cult of belief that they are better than everybody else, and they are destined to own this information, if not the world to which it is part, that they could, by putting themselves in key positions, manipulate without anybody else really knowing an enormous amount of other subsystems. Because this is so difficult and so arcane and so abstract that most people, even in the program, only know their own job, their own specific, you know, mandated part of the much bigger whole. Sure.
 
 [01:22:17] Art Bell:  
 Sure.
@@ -890,7 +890,7 @@ It's a big flat desert,
 Right?
 
 [01:24:40] Richard C. Hoagland:  
-And it was chosen as the first rocket site because you could launch rockets into Mexico, and they could fall in the Scaparrell, and nothing would be harmed. And a lot of rockets were launched from White Sands, unequivocally. What I found astonishing, absolutely astonishing, given the Egyptian ritual trail, which also was the same trail that Himmler and the SS were following. I mean, Himmler was patterning his SS after a secret order, the Knights Templar, or the or the Jesuits in the Roman Catholic Church. Hitler called him his Ignatius Loyola. He was looking to recreate a religious order which had extraordinary aggressive and militaristic overtones, but was founded on occult information derived, among other things, from Egypt and Tibet, and the people who were high up in the SS and von Braun eventually achieved the rank of major. None of this is known. People don't know that Werner von Braun was a major in this extraordinarily evil organization that everybody sees as the you know the custodians of the death camps. Well, among other things, the SS was sent by Himmler to look for extraordinary information and technologies, ancient technologies all over the world.
+And it was chosen as the first rocket site because you could launch rockets into Mexico, and they could fall in the Scaparrell, and nothing would be harmed. And a lot of rockets were launched from White Sands, unequivocally. What I found astonishing, absolutely astonishing, given the Egyptian ritual trail, which also was the same trail that Himmler and the SS were following. I mean, Himmler was patterning his SS after a secret order, the Knights Templar, or the Jesuits in the Roman Catholic Church. Hitler called him his Ignatius Loyola. He was looking to recreate a religious order which had extraordinary aggressive and militaristic overtones, but was founded on occult information derived, among other things, from Egypt and Tibet, and the people who were high up in the SS and von Braun eventually achieved the rank of major. None of this is known. People don't know that Werner von Braun was a major in this extraordinarily evil organization that everybody sees as the you know the custodians of the death camps. Well, among other things, the SS was sent by Himmler to look for extraordinary information and technologies, ancient technologies all over the world.
 
 [01:25:59] Art Bell:  
 Right.
@@ -920,7 +920,7 @@ And this is what makes me so apprehensive.
 Well, an environmental clock
 
 [01:27:23] Richard C. Hoagland:  
-As to the as to the nakedness now of two missions being stolen. It means either people are getting really desperate, or they're getting so they just don't give a damn that the clock is now so close on what their plans are and what they have secretly prepared and how they're about to move on them. They've only got to
+As to the nakedness now of two missions being stolen. It means either people are getting really desperate, or they're getting so they just don't give a damn that the clock is now so close on what their plans are and what they have secretly prepared and how they're about to move on them. They've only got to
 
 [01:27:42] Art Bell:  
 Keep they've only got to keep the dike plugged up for a little while longer.
@@ -959,7 +959,7 @@ Yeah, she's willing to come on the air, isn't she?
 She is absolutely willing to come on the air. In fact, she's in Texas tonight, probably listening to us, because when she heard I was going to be on, she called me up and she said, "Art wouldn't want to have me on tomorrow night. I can't do it for another couple of days. I have some family business to attend to." And I said, "No," I said we were going to go through this tonight, but I would make well mention of her paper because she has been joined now by an economist from Britain.
 
 [01:30:24] Art Bell:  
-All right, we will pick up on this when we get back. We're near the bottom of the hour. I'm Art Bell. How many trillion to one? Are you listening out there? I'm Art Bell. By the way, this from Florida today. Space Online, dated December seventh, yesterday, entitled "By the Light of a Communist Moon: Landmark Launch Shakes the World." Indulging in a bit of jingoistic hyperbole, the China Daily headline proudly proclaims launch and recovery of the Shenzhou spacecraft, China's entry into the exclusive club of human spaceflight. While few governments or scholars were actually shaken by this great leap forward, the launch of this manned precursor has positioned China to become a major player in space as the 21st century dawns. And while not an event of Sputnik-like proportions, despite Chinese boast to the contrary, the flight of Shenzhou or the vessel of the gods demonstrates China's willingness to make a substantial investment required to use space achievements as a projection of national power and prestige. Goals very similar, of course, to those of the U.S. and the Soviet Union during the heated years of the space race. So there's the story on the on the Chinese, Richard.
+All right, we will pick up on this when we get back. We're near the bottom of the hour. I'm Art Bell. How many trillion to one? Are you listening out there? I'm Art Bell. By the way, this from Florida today. Space Online, dated December seventh, yesterday, entitled "By the Light of a Communist Moon: Landmark Launch Shakes the World." Indulging in a bit of jingoistic hyperbole, the China Daily headline proudly proclaims launch and recovery of the Shenzhou spacecraft, China's entry into the exclusive club of human spaceflight. While few governments or scholars were actually shaken by this great leap forward, the launch of this manned precursor has positioned China to become a major player in space as the 21st century dawns. And while not an event of Sputnik-like proportions, despite Chinese boast to the contrary, the flight of Shenzhou or the vessel of the gods demonstrates China's willingness to make a substantial investment required to use space achievements as a projection of national power and prestige. Goals very similar, of course, to those of the U.S. and the Soviet Union during the heated years of the space race. So there's the story on the Chinese, Richard.
 
 [01:32:01] Richard C. Hoagland:  
 I just got an interesting fact myself, and I think it deserves reading because people, you know, they look to what are called opinion makers to make up their minds.
@@ -1178,7 +1178,7 @@ Vessel of the gods.
 Vessel of the gods. Yes, I read that.
 
 [01:44:36] Richard C. Hoagland:  
-Give me a break, Art. They're all in on it. When I say they, I mean the ones that are actually controlling the flow. This is a this is a religious cult. It is global. It all stems from the German efforts after the war. I mean, all that technology. They actually admit in this piece that they got their hardware from the from the Russians.
+Give me a break, Art. They're all in on it. When I say they, I mean the ones that are actually controlling the flow. This is a this is a religious cult. It is global. It all stems from the German efforts after the war. I mean, all that technology. They actually admit in this piece that they got their hardware from the Russians.
 
 [01:44:58] Art Bell:  
 Yeah, you must have missed it at the beginning of the last hour, Richard, I read that.
@@ -1490,7 +1490,7 @@ Our guy from Irish Television. I mean, he was astonished. I got to get this guy 
 I know, but I'm still trying to figure out how they possibly could say where it went down when they still don't know that it is down.
 
 [02:00:13] Richard C. Hoagland:  
-Well, one would presume it was based on a on a trajectory plot. In other words, it was it was here at this time and it was there at that time, and the model said that it then should have landed within X number of miles of where it was supposed to.
+Well, one would presume it was based on a trajectory plot. In other words, it was it was here at this time and it was there at that time, and the model said that it then should have landed within X number of miles of where it was supposed to.
 
 [02:00:26] Art Bell:  
 Yeah.
@@ -1538,7 +1538,7 @@ And Bush is one of the few governors who has not signed on to keep the internet 
 Not surprising.
 
 [02:02:30] Richard C. Hoagland:  
-Well, but it's important to see the flow of ebb and flow of the undercurrents politically. That the web now gives us an extraordinary equalizer. In the and the other eras, you know, when the bad guys started doing stuff, you didn't have a you didn't have a clue. First of all, by the time you did, you know, the only thing you could confront them with was a forty-five or a twenty-two. Now we've got this extraordinary tool. If enough people get together and do their own homework and come to the same conclusions independently that we have based on years of looking, then things can change because the evidence is there. It's been so overwhelmingly loaded onto this extraordinary information reserve called the internet, the worldwide web, that a lot of stuff now that you would have to spend thousands of dollars to go to the national archives, you can sit in your den and get for nothing for nothing, provided you want to know what's really going on.
+Well, but it's important to see the flow of ebb and flow of the undercurrents politically. That the web now gives us an extraordinary equalizer. In the and the other eras, you know, when the bad guys started doing stuff, you didn't have a clue. First of all, by the time you did, you know, the only thing you could confront them with was a forty-five or a twenty-two. Now we've got this extraordinary tool. If enough people get together and do their own homework and come to the same conclusions independently that we have based on years of looking, then things can change because the evidence is there. It's been so overwhelmingly loaded onto this extraordinary information reserve called the internet, the worldwide web, that a lot of stuff now that you would have to spend thousands of dollars to go to the national archives, you can sit in your den and get for nothing for nothing, provided you want to know what's really going on.
 
 [02:03:27] Art Bell:  
 It's all true about the web. It's absolutely true, and taxing it is an insane idea. The irony of it, though, is that the government birthed the web, and now here it is, probably their arch enemy.
@@ -1703,7 +1703,7 @@ What you may not know is it took me two years, but through one of our aerospace 
 I'm going to really introduce you to somebody, Richard. I had somebody at the house, and I showed them that video. I think I've told you this before. Yes, you have. And this person said, "Oh my God, I worked on that." Yep. I mean, that was the exact immediate comment.
 
 [02:10:13] Richard C. Hoagland:  
-Anyway, that flight was delayed, and here's the punchline: so that all of these events took place exactly according to this flight plan on orbit one nine five. When this pattern is is realized fully realized as a as a forensic tool, we have a mechanism to nail who these guys are and what they're up to. We just have to apply it. And what I've said in Las Vegas, and I'll say tonight on the air, is the more of you people who use Redshift and begin to look at this separately and come up with your own analyses and follow them to us through the web to Enterprise and to Lunar Anomalies and to Art, the better it is. Because ultimately, with all these eyes watching, nothing will happen that doesn't ring a bell in terms of this pattern. If the pattern is there.
+Anyway, that flight was delayed, and here's the punchline: so that all of these events took place exactly according to this flight plan on orbit one nine five. When this pattern is is realized fully realized as a forensic tool, we have a mechanism to nail who these guys are and what they're up to. We just have to apply it. And what I've said in Las Vegas, and I'll say tonight on the air, is the more of you people who use Redshift and begin to look at this separately and come up with your own analyses and follow them to us through the web to Enterprise and to Lunar Anomalies and to Art, the better it is. Because ultimately, with all these eyes watching, nothing will happen that doesn't ring a bell in terms of this pattern. If the pattern is there.
 
 [02:11:00] Art Bell:  
 All right. First time caller line. You're on the air with Richard C. Hoagland. Hi.
@@ -1769,7 +1769,7 @@ Fine.
 I had a question for Rich. I saw his report on the tetrahedral triangle and face on Mars and things, and I was wondering if he thought that pointed back to a Judean Christian God. You know, signs of that.
 
 [02:13:21] Richard C. Hoagland:  
-A Judeo well, the whole concept of God and who he or she is, and how we all got to be here, very deathly intermixed with history. In other words, if if we're a lot older, the human race is a lot older than the six thousand years recorded in the Bible. And some of the entities and beings and characters and personages that are enumerated in in religious texts, in fact, were real entities, real people, real beings that interacted with the human species. Then, of course, the question is, you know, well, is it supernatural or is it merely very advanced cultures and technologies and mythologies that come down after a tremendous amount of time when people are remembering things and passing it down through verbal and vocal histories, as opposed to being able to write it down. In other words, the more we look at the history of the solar system, particularly in terms of Dr. Van Flandern's work, where he has whole planets blowing up and Mars spinning off as a as a wandering planet after being a trap moon of this other planet that was exploded, you begin to see that if these catastrophes have occurred over millions of years on a scale which the science is beginning to suggest they did, that an awful lot of what we think of as mythology or as made up stuff or as perhaps religious projections of our human yearnings to higher beings and a greater state of perfection may in fact be telling us a part of our own history which has passed into oblivion because nobody is around now to read what was written down.
+A Judeo well, the whole concept of God and who he or she is, and how we all got to be here, very deathly intermixed with history. In other words, if if we're a lot older, the human race is a lot older than the six thousand years recorded in the Bible. And some of the entities and beings and characters and personages that are enumerated in in religious texts, in fact, were real entities, real people, real beings that interacted with the human species. Then, of course, the question is, you know, well, is it supernatural or is it merely very advanced cultures and technologies and mythologies that come down after a tremendous amount of time when people are remembering things and passing it down through verbal and vocal histories, as opposed to being able to write it down. In other words, the more we look at the history of the solar system, particularly in terms of Dr. Van Flandern's work, where he has whole planets blowing up and Mars spinning off as a wandering planet after being a trap moon of this other planet that was exploded, you begin to see that if these catastrophes have occurred over millions of years on a scale which the science is beginning to suggest they did, that an awful lot of what we think of as mythology or as made up stuff or as perhaps religious projections of our human yearnings to higher beings and a greater state of perfection may in fact be telling us a part of our own history which has passed into oblivion because nobody is around now to read what was written down.
 
 [02:15:06] Caller 8 (Dusty):  
 Well, a lot of preachers say they thought the world was created in you know six thousand years, but the Bible really doesn't say that literally.

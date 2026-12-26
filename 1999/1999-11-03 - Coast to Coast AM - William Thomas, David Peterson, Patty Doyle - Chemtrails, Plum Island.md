@@ -944,7 +944,7 @@ Again, my book, Bringing the War Home, has a chapter, an entire chapter on remed
 In other words, the old the what is it? The strongest shall survive, or whatever it is that saying is going to be absolutely true, right?
 
 [01:36:44] William Thomas:  
-Is absolutely true, and yet this isn't a survival of the fittest jungle scenario. It's a rebuilding immune systems that have been trashed by industrial pollutants and particularly. But in the but in the big one, stress.
+Is absolutely true, and yet this isn't a survival of the fittest jungle scenario. It's a rebuilding immune systems that have been trashed by industrial pollutants and particularly. But in the big one, stress.
 
 [01:37:00] Art Bell:  
 In the end, in the end, though, William.
@@ -989,7 +989,7 @@ Oh, yes. My name is Diane, and I'm calling from Long Island, New York.
 Okay, Diane, you're going to have to screech at us a little bit, but go ahead.
 
 [01:43:26] Caller 4 (Diane):  
-Okay, I was born and raised in Orient Point, Long Island, which is the very tippy end of the North Fork, as as you said, it's 2 miles away from Plum Island. And my father worked on Plum Island when I was a kid. Oh, really? Yes, he did. He worked in the laundry, and he came home with some stories. There's restricted areas over there where nobody was allowed. And if the workers wandered into them, they were escorted out by the by the security system over there, which was very that was strange. I was not allowed. Well, the whole families were not allowed to go to things like zoos, zoos and circuses, because we were told that we were in danger of spreading diseases to the other animals. Really? Yeah, this was. I never went to a zoo until I was in my thirties, and my husband and I went to the Bronx Zoo. And then I went to the circus later. It was like this whole. None of the families could do things like that.
+Okay, I was born and raised in Orient Point, Long Island, which is the very tippy end of the North Fork, as as you said, it's 2 miles away from Plum Island. And my father worked on Plum Island when I was a kid. Oh, really? Yes, he did. He worked in the laundry, and he came home with some stories. There's restricted areas over there where nobody was allowed. And if the workers wandered into them, they were escorted out by the security system over there, which was very that was strange. I was not allowed. Well, the whole families were not allowed to go to things like zoos, zoos and circuses, because we were told that we were in danger of spreading diseases to the other animals. Really? Yeah, this was. I never went to a zoo until I was in my thirties, and my husband and I went to the Bronx Zoo. And then I went to the circus later. It was like this whole. None of the families could do things like that.
 
 [01:44:38] Art Bell:  
 Have you ever heard of this, William?

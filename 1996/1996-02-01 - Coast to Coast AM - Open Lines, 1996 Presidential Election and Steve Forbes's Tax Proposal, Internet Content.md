@@ -86,7 +86,7 @@ Well, my grandmother saw spacewalks. She saw war. She saw poverty. She saw the d
 Well, I know, um, let me turn it around on you. I will think about your question. If we are to have a demise shortly, what do you think it will be?
 
 [00:23:05] Caller 1:  
-I think it's going to be the chemical warfare deal that you keep talking about. The disease problem, giving AIDS to the to the monkeys to the what were you calling the chimpanzees now?
+I think it's going to be the chemical warfare deal that you keep talking about. The disease problem, giving AIDS to the monkeys to the what were you calling the chimpanzees now?
 
 [00:23:16] Art Bell:  
 Yes.
@@ -125,7 +125,7 @@ Oh, isn't it? I love it. You know, not enough people understand it. I advertise 
 What I do basically is, for example, you know, I have to admit, I sound like a total geek saying this, but the first night I got it, a bunch of my friends came over and we played radio. We just find a bunch of old records and CDs.
 
 [00:25:04] Art Bell:  
-No, that's cool. That's one of the things to get it for. In my in my case, I hook it up to my audio output here on the board, so my mother, in this case, in her bedroom, my wife, in hers, can listen to the program throughout the house. But there's a million uses. For example, people in metal buildings, you know, they can't receive AM radio; gets blocked out by the metal. So what you do is you go over to a window and you hook up an AM radio to the FX Wave, and it transmits it throughout the metal building on beautiful FM.
+No, that's cool. That's one of the things to get it for. In my case, I hook it up to my audio output here on the board, so my mother, in this case, in her bedroom, my wife, in hers, can listen to the program throughout the house. But there's a million uses. For example, people in metal buildings, you know, they can't receive AM radio; gets blocked out by the metal. So what you do is you go over to a window and you hook up an AM radio to the FX Wave, and it transmits it throughout the metal building on beautiful FM.
 
 [00:25:37] Caller 2 (Frigid Jimmy):  
 Well, sometimes what I do too is I've got a high-fidelity VCR, and I make big long six-hour music tapes.
@@ -400,7 +400,7 @@ I believe you because I have a friend that has a cat like that, and I sat on my 
 You see, there you are. So not not not all cats are gentle. Anyway, you were right. You were going to say something else.
 
 [00:34:47] Caller 4 (Catherine):  
-Yes, I I had something very strange happen to me today. I went to the doctor for an ear infection, and he wanted to give me a tetanus shot and a and a diphtheria shot. And
+Yes, I I had something very strange happen to me today. I went to the doctor for an ear infection, and he wanted to give me a tetanus shot and a diphtheria shot. And
 
 [00:34:58] Art Bell:  
 Did somebody drive a nail in your ear?
@@ -2525,7 +2525,7 @@ The thing. The thing about Steve Forbes is that Steve Forbes. I mean, he's a pap
 Well, what you really think is that the election would be close, maybe eight points of four or five points even, and Clinton would win if it was Dole. And you're scared to death of Forbes, and you just won't admit it.
 
 [02:02:52] Caller 26 (Charlie):  
-I. If you think that, I think you need a political examination. Bill Clinton would wipe Forbes out. First of all, Forbes. Forbes plan on the on the flat tax thing alone would destroy it. Would the would absolutely destroy his candidacy. Just that alone. That's why I don't think he's going to even get the nomination because you can't run on it. And Bob Dole's already attacking.
+I. If you think that, I think you need a political examination. Bill Clinton would wipe Forbes out. First of all, Forbes. Forbes plan on the flat tax thing alone would destroy it. Would the would absolutely destroy his candidacy. Just that alone. That's why I don't think he's going to even get the nomination because you can't run on it. And Bob Dole's already attacking.
 
 [02:03:13] Art Bell:  
 Charlie, if I were a political prognostologist, I would pronounce you terminal.
@@ -2992,7 +2992,7 @@ Yes.
 Well, it's the legislature is trying to kill it, but it won't go away until they change the state constitution.
 
 [02:26:50] Art Bell:  
-So, so you think it's going to you think it's going to keep coming back?
+So, so you think it's going to keep coming back?
 
 [02:26:54] Caller 30 (Jose):  
 Yeah, because the state supreme court ruled that not allowing it goes against the state constitution. So until they change the state constitution, it'll just keep coming back.
@@ -3180,7 +3180,7 @@ Well, that that would be fine, but but it has a lot of long-term benefits. I mea
 Percent. No, it doesn't.
 
 [02:37:43] Caller 33:  
-Well, since we're running a deficit already, even if we lost the foreign trade, you're looking at seven hundred billion right there, according to the U. S. You know what's been published, in the in the seven hundred billion range. Okay, even if you lost that, since we're running a deficit, you would, you know, you're still gonna. I mean, the U.S. consumer is such that there is a fair amount of people out there would be willing to pay the 30%. So you wouldn't really lose all that. I mean, you would only lose probably about 25% of it.
+Well, since we're running a deficit already, even if we lost the foreign trade, you're looking at seven hundred billion right there, according to the U. S. You know what's been published, in the seven hundred billion range. Okay, even if you lost that, since we're running a deficit, you would, you know, you're still gonna. I mean, the U.S. consumer is such that there is a fair amount of people out there would be willing to pay the 30%. So you wouldn't really lose all that. I mean, you would only lose probably about 25% of it.
 
 [02:38:18] Unknown Speaker 4:  
 No,

@@ -33,7 +33,7 @@ Oh, thank you.
 Ambassador, I would ask you to stay good and close to the phone and give us lots of audio, if you can. I guess I'm going to ask you first: Why do you want to be president?
 
 [00:03:14] Alan Keyes:  
-I got into the race mainly out of concern over the assault that was being mounted against, number one, the pro-life plank in the Republican platform, and number two, the strong commitment that the party has had to stand up for what I believe are the key issues in the country affecting the moral and material environment for the for the marriage-based family. Those issues, which were articulated in a very forthright fashion at the 1992 convention, played an important role in 1994, have been, I think, put on a back burner, or at least there's been an attempt to put them on the back burner by some of the leadership in the party.
+I got into the race mainly out of concern over the assault that was being mounted against, number one, the pro-life plank in the Republican platform, and number two, the strong commitment that the party has had to stand up for what I believe are the key issues in the country affecting the moral and material environment for the marriage-based family. Those issues, which were articulated in a very forthright fashion at the 1992 convention, played an important role in 1994, have been, I think, put on a back burner, or at least there's been an attempt to put them on the back burner by some of the leadership in the party.
 
 And so it was in that context that I stood forward and began to articulate in a forthright fashion my concerns about that, and to get a response around the country that encouraged me to believe that there are a lot of people in the Republican Party who believe that these issues need to be addressed, and I think they deserve a voice.
 
@@ -290,7 +290,7 @@ I don't know. How do you have affirmative action without quotas? Really, I don't
 [00:24:16] Alan Keyes:  
 The notion, if you were to return to the original notion that you were going to have, oh, I don't know, outreach. If you were going to make sure that certain portions and areas of the country and disadvantaged groups of people were given, you know, information, access, that you make sure your recruiters for companies would visit high schools that were in these areas, make sure kids were apprised of opportunities, help to create programs that would give people who were disadvantaged special training and so forth. That kind of action, I don't think anybody in the country objects to, especially if you're targeting disadvantage to bring people up to a you know even place at the starting line.
 
-That is different than establishing quotas and preferences that are based on gender, based on sort of biological factors and racial factors. I think most Americans see that as simply unfair. It's a return to the principle that you're going to be judged by your lineage, your heritage, your background, and so forth and so on, instead of being judged on the basis of your individual merit. And I think that that contradicts a long-standing American tradition that goes all the way back to the the beginning of the of the colonies in this country, where people came here to escape that kind of system of ancestral privilege in the Old World. It is just a wrong principle, and I think it contradicts the basic American sense of fairness.
+That is different than establishing quotas and preferences that are based on gender, based on sort of biological factors and racial factors. I think most Americans see that as simply unfair. It's a return to the principle that you're going to be judged by your lineage, your heritage, your background, and so forth and so on, instead of being judged on the basis of your individual merit. And I think that that contradicts a long-standing American tradition that goes all the way back to the the beginning of the colonies in this country, where people came here to escape that kind of system of ancestral privilege in the Old World. It is just a wrong principle, and I think it contradicts the basic American sense of fairness.
 
 [00:25:36] Art Bell:  
 Congressman Mfume, who heads the Black Caucus yesterday, said, quote, "Senator Dole, Senator Gramm, Governor Wilson, Mr. Buchanan, we challenge you and others, as yet unmentioned" - that would be you, I guess - "to once again present improved alternatives to fight discrimination." In other words, you're going to do away with affirmative action. How do you continue to fight discrimination?
@@ -519,7 +519,7 @@ All right, the following is from Timbo in Sun Prairie, Wisconsin, listening to W
 
 Art, have seen the alien photos and caught the interview with the gentleman who has the rights to the film. Interesting that all the creatures were female. Maybe they heard we had freshly cut flowers here on Earth, huh? But that was forty-seven, which brings me to this. After 48 years, are we any more prepared to meet our extraterrestrial neighbors or treat their remains with some respect? That's an interesting question.
 
-There is more news, but I guess I better get started on the on the phone lines. Oh, well. God, there's Waco. I need to comment on Waco. We'll get it in. Let me open the phone lines. There's more. Actually, more than Waco. I, I - it's getting to the point where the amount of research I do. Maybe I need to cut down. It seems like I come in, you know, prepared to do about two shows.
+There is more news, but I guess I better get started on the phone lines. Oh, well. God, there's Waco. I need to comment on Waco. We'll get it in. Let me open the phone lines. There's more. Actually, more than Waco. I, I - it's getting to the point where the amount of research I do. Maybe I need to cut down. It seems like I come in, you know, prepared to do about two shows.
 
 Here are the numbers if you'd like to call us, 'cause we're about to do open line, unscreened, scary talk radio. First-time callers, area code 702-727-1222. Wild card lines, there are several of those, direct dial, your nickel, but it's not much more than that this time of the morning. Area code 702-727-1295. 702-727-1295. Toll free, west of the Rockies, it's 1-800-618-8255. East of the Rockies, it's 1-800-825-5033. 1-800-825-5033. West of the Rockies, you're on the air first. Hi.
 
@@ -1129,9 +1129,9 @@ You can say we have some, but
 Don't we have minorities in the presidential cabinet?
 
 [01:44:00] Caller 8 (Charles):  
-Actually, that's not that's not as true as it used to be. Thanks to some thanks to the Supreme Court ruling, and the president is doing his job for the minorities here. You asked the question.
+Actually, that's not as true as it used to be. Thanks to some thanks to the Supreme Court ruling, and the president is doing his job for the minorities here. You asked the question.
 
-The problem is, is that when a when a Black person is going to qualify, say, as a police officer, or is going, or a Black company wants to get a certain contract, that company generally, or that Black person generally, has to go to a white person and ask that white person for a job. Now, are you racist? Let me make my point. If that white person happens to dislike Black people, have a cousin who happens to be a buddy of his that he wants to push up a couple notches, and guess what? That minority person is not going to get that position.
+The problem is, is that when a Black person is going to qualify, say, as a police officer, or is going, or a Black company wants to get a certain contract, that company generally, or that Black person generally, has to go to a white person and ask that white person for a job. Now, are you racist? Let me make my point. If that white person happens to dislike Black people, have a cousin who happens to be a buddy of his that he wants to push up a couple notches, and guess what? That minority person is not going to get that position.
 
 [01:44:43] Caller 9 (DJ):  
 Well, guess what, Charlie? It happens to white people too. It happens to Asian people. It happens to Black people. It happens to Hispanic people. I'm sure it's happened to you before. It's called nepotism, not racism.
@@ -1217,7 +1217,7 @@ Then what about the people that do not get those jobs because of the color of th
 What about those people, right, Charlie? Why don't you want a champion of rights too?
 
 [01:48:00] Caller 8 (Charles):  
-All men are created equal. Why don't you name one segment in American society where the where the minorities outnumber the white people in that segment? And I'd be glad to address it.
+All men are created equal. Why don't you name one segment in American society where the minorities outnumber the white people in that segment? And I'd be glad to address it.
 
 [01:48:12] Caller 9 (DJ):  
 If you look, if you look at someone happens to be less than 50%, does not qualify them for a minority status.
@@ -1985,7 +1985,7 @@ Thank you, Mike.
 [02:26:27] Art Bell:  
 Thank you, sir. And you know, I don't know if I agree with that or not. It seems to me the probability of a little 14-year-old talking about a rape at ten. You know, I'm sure she was coached. Everybody is going to give congressional testimony, nearly, is coached one way or the other about what to expect, how to approach it, and so forth and so on. And so would you be if you had to go testify in front of Congress. That doesn't make the story false, nor does it make it true.
 
-But while I watched it, it affected me, and it affected the way I think about Koresh, because I'll say it again. Previously, despite what Janet Reno's had to say, the testimony really was that Janet Reno was full of it, and there was not child molestation, that sort of thing, going on. Well, maybe there was, and no matter how you look at it, you've got to you've got to admit they made some points. Not in justification of going in there with gas and killing everybody. Doesn't justify that, but it justifies concern, if true.
+But while I watched it, it affected me, and it affected the way I think about Koresh, because I'll say it again. Previously, despite what Janet Reno's had to say, the testimony really was that Janet Reno was full of it, and there was not child molestation, that sort of thing, going on. Well, maybe there was, and no matter how you look at it, you've got to admit they made some points. Not in justification of going in there with gas and killing everybody. Doesn't justify that, but it justifies concern, if true.
 
 West of the Rockies, you're on the air.
 
@@ -2952,7 +2952,7 @@ So I called up to find out, you know, the price, and they said it was $29.95. Pl
 Of course, CDs though. You're buying CDs. CDs.
 
 [03:08:54] Caller 36:  
-Yeah. And I can get the CDs for $15.95 plus tax, and then when you, by time you pay the, pay the shipping and handling, for the, for the pair through off the special you're running, it costs more.
+Yeah. And I can get the CDs for $15.95 plus tax, and then when you, by time you pay the, pay the shipping and handling, for the pair through off the special you're running, it costs more.
 
 [03:09:10] Art Bell:  
 Well, that shouldn't be.
@@ -3140,7 +3140,7 @@ Yes.
 That businesses should be encouraged. They should have the spirit, and they should have the goals to do what is right, and that is to hire some minorities that are qualified, because otherwise, many minorities
 
 [03:14:59] Art Bell:  
-Don't do it. You know, Doc. You know what that is? That's the, that's the thousand points of light.
+Don't do it. You know, Doc. You know what that is? That's the thousand points of light.
 
 [03:15:06] Caller 39 (Doctor Democrat):  
 Exactly.
@@ -3227,7 +3227,7 @@ Uh-huh, and
 Because I was doing talk radio the night it ran on AP, so I heard it. They claim they lowered this microphone down ground, the deepest hole ever drilled, and they heard all this screaming and yelping and human agony and misery and thousands of voices in agony, and that's what I know.
 
 [03:18:11] Caller 40 (Kathy):  
-Wow. Well, you don't know where the, where the hole was, where the place was?
+Wow. Well, you don't know where the hole was, where the place was?
 
 [03:18:15] Art Bell:  
 It was somewhere in Scandinavia, some Scandinavian, was Denmark or Sweden or somewhere in there.

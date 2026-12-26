@@ -2224,7 +2224,7 @@ Right.
 And especially with financial records, but you know, even then, it might be really a lot of disruption. But God, you know, we've been through some major wars and things in the last century, and when things got-I mean, the stock markets must have gone crazy when Pearl Harbor was bombed, and you know, certainly the British financial markets went crazy when they declared war against Hitler, and vice versa, the Nazis and all that, having their economies go a little crazy. But somehow, people in dangerous situations or when things get crazy, they get very creative. So I wouldn't be too surprised if Wall Street found a way, even if they got to crank it manually, to keep things going.
 
 [03:19:14] Caller 18:  
-And here we sit, two days left in September, and John, I read Stephane Paul's book in Baghdad a couple years ago to get him on the show. He was on the Dreamline, but I'm from the from the group that believes that sept mois, as in S-E-P-T, mois for month, meant September, not seven as in July. But I guess I'm going to eat some serious crow here with my friends if nothing happens in the next few days.
+And here we sit, two days left in September, and John, I read Stephane Paul's book in Baghdad a couple years ago to get him on the show. He was on the Dreamline, but I'm from the group that believes that sept mois, as in S-E-P-T, mois for month, meant September, not seven as in July. But I guess I'm going to eat some serious crow here with my friends if nothing happens in the next few days.
 
 [03:19:40] John Hogue:  
 Yeah, I never subscribed to the September thing personally. I just figured it was a deadline because you know last time was predicted the Gregorian calendar taking over the Julian calendar, so it possibly dated it according to Gregorian and lobbed off those 10 days.
@@ -2239,7 +2239,7 @@ I know
 that is a very serious thing. I've been warning about that for about eight years. That the Trans-Caucasian region, as well as Turkey and Greece and that area, is are the trigger points. Fortunately, we got away with this week by the Balkans, which I estimated back eight years ago, 98, 99 would see a war there, the next Balkan war. And seems like we've missed the bullet on that and keep that because really the future of world wars is is about Balkanization. Yeah. Seems to me
 
 [03:20:46] Art Bell:  
-like Russia should not have messed with the Chechens. A bad mistake. And now they're going to they're going to do it again.
+like Russia should not have messed with the Chechens. A bad mistake. And now they're going to do it again.
 
 [03:20:53] John Hogue:  
 It's the first nuclear. It's the first terrorist Bush war.

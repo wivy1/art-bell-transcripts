@@ -1019,7 +1019,7 @@ I think without question it's out there because the vastness of it requires that
 Well, we wouldn't. That's the answer. It really is the answer. We wouldn't know. It's just like the average person when they hear a click on their line, they think, "Oh, my line is tapped." Well, the truth of the matter is that a good phone tap, you're never going to know it's there. Not a million years. There's not going to be a bunch of clicks and crunches and idle, mistaken conversation coming over your phone line. You're just going to have your phone line tapped, and there's not going to be even the slightest hint that it's being tapped. So, yeah, yeah, that makes sense. I mean, why would we necessarily even know they're here? They didn't want us to.
 
 [02:38:58] Dean Koontz:  
-Yeah, I think I question it to that extent. I question you know anything's possible, but I wonder about alien abduction stories for the simple reason of if they want to if they want to know us and they want to learn about us, they can do it much more subtly than that, and they could be living next door as far as that goes.
+Yeah, I think I question it to that extent. I question you know anything's possible, but I wonder about alien abduction stories for the simple reason of if they want to know us and they want to learn about us, they can do it much more subtly than that, and they could be living next door as far as that goes.
 
 [02:39:20] Art Bell:  
 And what in God's name do they need with our cows anyway?

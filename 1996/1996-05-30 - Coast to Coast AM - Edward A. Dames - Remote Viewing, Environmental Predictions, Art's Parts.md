@@ -576,7 +576,7 @@ All right, you need to move to a cold climate. Colder the better. Here are the p
 So, in other words, store food.
 
 [01:13:48] Edward A. Dames:  
-Well, yeah, store food, but we're going to have to, as a as a country, start really rethinking the way we grow food. It's ridiculous to think that we can continue to grow crops the way we do now, subject to the changes in the weather that we see right now. Not to mention in a few years we'll have no food. You know, our wheat crops gone for the first time, I think, in history.
+Well, yeah, store food, but we're going to have to, as a country, start really rethinking the way we grow food. It's ridiculous to think that we can continue to grow crops the way we do now, subject to the changes in the weather that we see right now. Not to mention in a few years we'll have no food. You know, our wheat crops gone for the first time, I think, in history.
 
 [01:14:08] Art Bell:  
 It's true. There's a horrendous drought in the Midwest. What can you forecast for that? Is there going to be relief, or it just continues to worsen?
@@ -594,7 +594,7 @@ We actually the military remote viewing team. I was the operations officer, and 
 Ten years ago,
 
 [01:16:16] Edward A. Dames:  
-About 10 years ago, and of course that kind of that kind of work had nothing to do with national defense issues. So we didn't spend a lot of time with it. We were looking at the Russians and the Chinese and other potential adversaries.
+About 10 years ago, and of course that kind of work had nothing to do with national defense issues. So we didn't spend a lot of time with it. We were looking at the Russians and the Chinese and other potential adversaries.
 
 [01:16:30] Art Bell:  
 So it was really then, when you moved into the civilian sector, that you begin to begin to concentrate on this.
@@ -609,7 +609,7 @@ Major in our technology. As you as all right. As you look ahead, this grim outlo
 We've looked out in the out years, pretty far, and in fact, we did a study for the Institute of for the Human Potential Foundation in Washington D.C. a number of years ago. I did this study, and as a result of that, saw that these effects last quite a while. But I'm not ready to put timelines on it yet. I will say, however, that the effects that we're experiencing that we're beginning to experience now started about a year ago, and they're going to become catastrophic sooner than we think. In ballpark, I'd say four and a half to six years max. That's when people will spend a lot of time indoors.
 
 [01:17:52] Art Bell:  
-There's a lot of there's a lot of people out there who would say this is just sort of millennium madness, not so, huh?
+There's a lot of people out there who would say this is just sort of millennium madness, not so, huh?
 
 [01:18:02] Edward A. Dames:  
 I would like. I mean, it's very attractive for all of us to think that, and I'm not here trying to fuel any paranoia. But it's more than millennial madness. I kind of I think that maybe the Bible pinned it down, and that's we're it called it right years ago.
@@ -756,7 +756,7 @@ No, I think what's happening is you look at the black middle class, amount of do
 Well, it is, but no thanks to liberalism.
 
 [01:31:21] Caller 8 (Charlie Liberal):  
-No, that's exactly thanks to liberalism because when you look at when you look at the professions that blacks have broken into in the last 30 years, especially the medical profession, I police officers. Those are due to those are due to a affirmative action, but they're also due to the fact that money has been thrown into the college sector where people can get loans.
+No, that's exactly thanks to liberalism because when you look at when you look at the professions that blacks have broken into in the last 30 years, especially the medical profession, I police officers. Those are due to a affirmative action, but they're also due to the fact that money has been thrown into the college sector where people can get loans.
 
 [01:31:41] Art Bell:  
 Charlie, in your in your mind, in your mind, Charlie, liberalism is compassion. Conservatism is racism, right?
@@ -1371,7 +1371,7 @@ Oh, I bet she was really happy about that. Hey, sis, I'm going to use your car t
 Yeah, see, I was thinking back.
 
 [02:27:52] Art Bell:  
-Sorry about the sorry about the baseball-sized hail, sis. I'm sure we can pound it out.
+Sorry about the baseball-sized hail, sis. I'm sure we can pound it out.
 
 [02:27:57] Caller 18:  
 Yeah.
@@ -1651,7 +1651,7 @@ It's like I. It's going to take me quite a while to be able to assimilate this a
 Oh, you write songs.
 
 [02:40:33] Caller 24:  
-I think I mentioned that the other night. I'm a I'm a nocturnal creative person.
+I think I mentioned that the other night. I'm a nocturnal creative person.
 
 [02:40:37] Art Bell:  
 Well, maybe you can have some apocalyptic inspiration, and who knows?

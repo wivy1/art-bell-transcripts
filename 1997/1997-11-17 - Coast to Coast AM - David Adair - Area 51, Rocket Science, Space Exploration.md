@@ -962,7 +962,7 @@ Oh man!
 Oh, I'm so glad to hear that.
 
 [01:02:53] David Adair:  
-Oh God! All yeah. Well, I tell you, well, your failures were modest. I would have to I would have to say, because boy, mine when they messed up, it was horrible. That's why I did silo launching so if they explode, I don't fling shrapnel in all directions and hurting cows that always were nearby.
+Oh God! All yeah. Well, I tell you, well, your failures were modest. I would have to say, because boy, mine when they messed up, it was horrible. That's why I did silo launching so if they explode, I don't fling shrapnel in all directions and hurting cows that always were nearby.
 
 [01:03:12] Art Bell:  
 Well, my silo launch, the one I did, it blew up the silo and a giant limb off a tree in my backyard, and actually that was the end of my home rocketry career and pretty much my rocketry career anyway.

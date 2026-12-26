@@ -459,7 +459,7 @@ And maybe it
 Is. Yeah, I've considered that.
 
 [00:46:10] Caller 6:  
-No, I just, I just wanted to call and say that because so many people listen to you and respect what you have to say, and I mean, I know I do. I listen to you every night, and there's just so much misinformation out about mentally ill. I'll tell you, I'm in an interracial marriage. My husband's what they call black. I'm what they call white, and I have much, much more trouble with prejudice and discrimination being mentally ill than I do being, you know, in an interracial marriage.
+No, I just wanted to call and say that because so many people listen to you and respect what you have to say, and I mean, I know I do. I listen to you every night, and there's just so much misinformation out about mentally ill. I'll tell you, I'm in an interracial marriage. My husband's what they call black. I'm what they call white, and I have much, much more trouble with prejudice and discrimination being mentally ill than I do being, you know, in an interracial marriage.
 
 [00:46:40] Art Bell:  
 Well, it must complicate matters for you further.
@@ -749,7 +749,7 @@ Dick Lamm from Colorado.
 I know of Dick Lamm. Yes, Governor Lamm. Yes. Yes. What about him?
 
 [01:05:59] Caller 14:  
-Well, what kind of kinks do you think he'll throw into the into the election?
+Well, what kind of kinks do you think he'll throw into the election?
 
 [01:06:05] Art Bell:  
 I don't know. What do you think?
@@ -1017,7 +1017,7 @@ No.
 That I actually love Bill Clinton? You think?
 
 [01:16:00] Caller 18:  
-No, I think that surrounding you are people that are just monsters, and you're just feasting on them and pitying people for their for their upper ability compared to yours. Listen.
+No, I think that surrounding you are people that are just monsters, and you're just feasting on them and pitying people for their upper ability compared to yours. Listen.
 
 [01:16:11] Art Bell:  
 I pity you.
@@ -2563,7 +2563,7 @@ Yes, I see that as well. Everything, but I also see that Filegate will unfold a 
 But
 
 [02:26:21] Caller 47:  
-I also see Bob Dole growing in his campaign and in his in his persona.
+I also see Bob Dole growing in his campaign and in his persona.
 
 [02:26:27] Art Bell:  
 Well, he's got nothing but the upside to get to.

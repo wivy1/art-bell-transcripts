@@ -163,7 +163,7 @@ Really be on at the same time.
 Well, in a way, they're your competition. You know, they're like your. Look, my
 
 [00:26:51] Art Bell:  
-Attitude about talk radio is the more the merrier. Exactly. I really feel that way, so I don't. You you will not find with an with an occasional exception. I mean, there have been a couple of them that have taken after me. Yeah. Otherwise, I don't pay attention to what they're doing because I do a different kind of talk radio.
+Attitude about talk radio is the more the merrier. Exactly. I really feel that way, so I don't. You you will not find with an occasional exception. I mean, there have been a couple of them that have taken after me. Yeah. Otherwise, I don't pay attention to what they're doing because I do a different kind of talk radio.
 
 [00:27:13] Caller 2:  
 Yeah, yours is more like a mellow kind of thing.
@@ -862,7 +862,7 @@ Oh, you certainly are. That's why I like it. You're cutting edge.
 But that's okay. You know, I mean, when I when we get them on the air, and we do them, people go, "There goes Bell again, cracked as can be." And then about a week or two weeks later, it hits the mainstream press, and people go, "Oh..."
 
 [00:53:25] Caller 13 (Pete):  
-Oh yeah, like Tom Leica, he really cracked me up with a with a meteor, with a comet. I had two things I wanted to make a statement about. Yes, your parts of the alleged UFO you received. Have you thought about carbon dating?
+Oh yeah, like Tom Leica, he really cracked me up with a meteor, with a comet. I had two things I wanted to make a statement about. Yes, your parts of the alleged UFO you received. Have you thought about carbon dating?
 
 [00:53:44] Art Bell:  
 I'm yeah. I'm going to ask about that. I'm I I guess can they carbon date metal?
@@ -898,7 +898,7 @@ Okay, great, thank you. I'm sure that you've noticed similarity between them and
 I have indeed.
 
 [00:54:38] Caller 13 (Pete):  
-Could it be possible that this is something that has a long gestation period in an egg form and comes out every so often. Yes, and then disappears again. It could be, and maybe there's been a few that stick around that that you know that reproduce eggs. They're not being many of them, so they're seen very rarely. But then all of a sudden there's a there's a huge population of them for a while, then they disappear again.
+Could it be possible that this is something that has a long gestation period in an egg form and comes out every so often. Yes, and then disappears again. It could be, and maybe there's been a few that stick around that that you know that reproduce eggs. They're not being many of them, so they're seen very rarely. But then all of a sudden there's a huge population of them for a while, then they disappear again.
 
 [00:55:09] Art Bell:  
 Well, that could be, or it could be that they're presently breeding like rabbits, and the human race is going to have to deal with a monster.
@@ -2877,7 +2877,7 @@ I nominate me.
 You nominate yourself, huh?
 
 [02:42:46] Caller 44 (Paul):  
-Yes, I'll even I'll even sleep with the with a comet. You know, I mean, you know, or motel station or whatever. And thirdly, the other day I was listening to the radio, and another talk show host on another network was slamming you. Well, I have to let you know I called and dragged him out about it, and I said, " Hey, you know,
+Yes, I'll even sleep with the with a comet. You know, I mean, you know, or motel station or whatever. And thirdly, the other day I was listening to the radio, and another talk show host on another network was slamming you. Well, I have to let you know I called and dragged him out about it, and I said, " Hey, you know,
 
 [02:43:09] Art Bell:  
 I get slammed all the time.

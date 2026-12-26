@@ -4204,7 +4204,7 @@ Jaws of life.
 Yeah. So the guy next door had some kind of tin snips or something, and he got me out.
 
 [02:45:07] Art Bell:  
-That's a that's a horrid little story.
+That's a horrid little story.
 
 [02:45:11] Caller 86 (Gino):  
 Yeah, and I mean, to this day, people that know me all these years, they still bring that up, and you know, I'll never live it down.

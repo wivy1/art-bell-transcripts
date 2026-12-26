@@ -343,7 +343,7 @@ It increases the probability. That's why we have a very comprehensive program.
 So what's so hard to say about that?
 
 [00:22:26] Richard C. Hoagland:  
-Because they will keep hammering on the on the man mission question, that's the key thing that he wants to keep under wraps.
+Because they will keep hammering on the man mission question, that's the key thing that he wants to keep under wraps.
 
 [00:22:34] Art Bell:  
 Well, I can imagine the president would want to be the one to announce that.
@@ -843,7 +843,7 @@ All right, then let me ask you some hard questions. I'm getting a lot of differe
 Very dirty.
 
 [00:46:32] Art Bell:  
-So my question to you is, what do you think? Yeah, compared to what we have, we do have, believe it or not, folks, much cleaner bombs. These would not be clean bombs. How much radiation might be distributed in a in a situation like that, and how much of it would get here, and what would it do to us?
+So my question to you is, what do you think? Yeah, compared to what we have, we do have, believe it or not, folks, much cleaner bombs. These would not be clean bombs. How much radiation might be distributed in a situation like that, and how much of it would get here, and what would it do to us?
 
 [00:46:56] Harvey Wasserman:  
 Well, actually, the question is not so much the nature of the bombs; it's where they hit the ground.
@@ -861,7 +861,7 @@ Is there any way? Is there any way you can tell us what that might mean for Amer
 Do you? All of the above. All of the above. I mean, if these if these bombs hit the ground and dirt and other and structure are turned into vaporized radioactive material that becomes particulate emissions. The entire planet will be not necessarily carpeted, but there will be a tremendous amount of radiation that we will ingest, and cancer rates will go up. Infant death rates will be the first thing you'll see. You'll see a very an immediate jump in mortality among newborns. You'll see smaller birth weights. You'll see premature births, spontaneous abortions, which are not generally recorded, but nonetheless will occur. Mutations, stillbirths-I mean, all the bad stuff that we saw after Hiroshima and Nagasaki will be worldwide. You got to remember the bombs that destroyed Hiroshima and Nagasaki are tiny. Even the even the bombs that India and Pakistan would have, which we would consider primitive compared to the U.S. and USSR arsenals, are still going to be much more, much larger than the ones that destroyed Hiroshima and Nagasaki. Those were 22 kilotons and less. That's you know that's a thimble compared to what is readily available to even countries like India and Pakistan now. And if those bombs hit the ground, you know, dirty bomb, clean bomb doesn't matter. Those particles will go everywhere. They will come here, and people will suffer. That's why Chernobyl was so devastating because it was it vaporized so much hard material into particulate emissions that went all over the planet. I mean, there are those who believe that there were substantial casualties in the United States from Chernobyl. Now it's a matter of debate, but there will not be a matter of debate if India and Pakistan have nuclear weapons that touch the ground and that stuff goes into the jet stream. I mean, forget it; it will go everywhere. There's nowhere to hide. I hate to be such a doomsayer, Art, but
 
 [00:49:41] Art Bell:  
-And how about the how about the immediate areas, the areas of warfare? For how long would I mean the millions we know we've got the death count here if it happens millions and millions and millions? But but what about the region itself? The region certainly is going to be more heavily affected than we are by what the jet stream carries. So,
+And how about the immediate areas, the areas of warfare? For how long would I mean the millions we know we've got the death count here if it happens millions and millions and millions? But but what about the region itself? The region certainly is going to be more heavily affected than we are by what the jet stream carries. So,
 
 [00:50:07] Harvey Wasserman:  
 Well,
@@ -978,13 +978,13 @@ That I don't know. I mean, I really it's a mystery to me. But somebody's got to 
 Because as a world concern, you would think the Security Council would be meeting to decide something in behalf of the rest of the world that would be affected by all this.
 
 [00:55:23] Harvey Wasserman:  
-Well, they should. Somebody's got to. But you know, I can't. You know, I've studied this for 30 years, and I can't begin to. You cannot overestimate the amount of damage that would be done to the to the global human population and the environment, and the economies.
+Well, they should. Somebody's got to. But you know, I can't. You know, I've studied this for 30 years, and I can't begin to. You cannot overestimate the amount of damage that would be done to the global human population and the environment, and the economies.
 
 [00:55:37] Art Bell:  
 It's hard to know, though, how to approach them because they have an entirely different attitude about this than than we do. They really do. In terms of the willingness to use these weapons.
 
 [00:55:53] Harvey Wasserman:  
-Yeah. Well, maybe they need a hypnotist because this has got to be stopped. I mean, you know, if you have the kind of mentality that flies jets into the World Trade Center, running around with nuclear capacity, then something's got to be figured out very quickly. And you know that's why I'm against operating nuclear plants, and that's why there has to be a whole other order dealing with people who have nuclear weapons and who are serious about the possibility of using them, because they're not killing just their own people and their enemy; they're killing people all over the world. We learned that at Chernobyl. We learned at the Three Mile Island. When you start throwing in Hiroshima and Nagasaki, when you start throwing radiation, and you know, you're bombing your enemy, but you're throwing radiation all over the world. It's like it's like two guys, you know, in a crowd yelling at each other with matches in a room full of gasoline. You know, and they're mad at each other, but they're going to kill everybody else. And that that's that cannot happen. And that's why we can't have nuclear materials floating around this planet. It's much too dangerous. Any war, any nuclear war anywhere on this planet will kill Americans and every and other people all over this planet.
+Yeah. Well, maybe they need a hypnotist because this has got to be stopped. I mean, you know, if you have the kind of mentality that flies jets into the World Trade Center, running around with nuclear capacity, then something's got to be figured out very quickly. And you know that's why I'm against operating nuclear plants, and that's why there has to be a whole other order dealing with people who have nuclear weapons and who are serious about the possibility of using them, because they're not killing just their own people and their enemy; they're killing people all over the world. We learned that at Chernobyl. We learned at the Three Mile Island. When you start throwing in Hiroshima and Nagasaki, when you start throwing radiation, and you know, you're bombing your enemy, but you're throwing radiation all over the world. It's like two guys, you know, in a crowd yelling at each other with matches in a room full of gasoline. You know, and they're mad at each other, but they're going to kill everybody else. And that that's that cannot happen. And that's why we can't have nuclear materials floating around this planet. It's much too dangerous. Any war, any nuclear war anywhere on this planet will kill Americans and every and other people all over this planet.
 
 [00:57:01] Art Bell:  
 Well, what do you think we ought to be watching for as a duck and cover sign? Do you think that, I mean, they're planning the evacuation of military personnel and even American citizens from these two areas? If we see American citizens hopping on last-minute airplanes, time to duck and cover.
@@ -996,7 +996,7 @@ Yeah, I suppose. But something else. I mean, the problem is you can't duck and c
 I understand. I understand. There are, however, however, there are some things that people could do to prepare, aren't there? I mean, for example, a little bit of iodine, perhaps, or whatever it is. It's good for radiation. Well, that's one. You know,
 
 [00:57:46] Harvey Wasserman:  
-We've seen that now. The Nuclear Regulatory Commission is finally trying to do something about giving people near reactors potassium iodide, which blocks the ingestion of iodine. But you know, that's only iodine. It doesn't deal with strontium, cesium, plutonium isotopes of uranium, all the other stuff. It's just one of the of the many nuclides that come out, and you can get you and your kids slightly protected from iodine one thirty one for a while. But the rest of us forget it. I mean, it's a witch's brew. It's the ultimate devil's poison on this planet, and there's no protecting yourself from it except to prevent it from happening. And they got to figure out Rumsfeld. Somebody's got to figure out how to keep these people from doing this because it will kill people in the United States. It will threaten every child on this planet.
+We've seen that now. The Nuclear Regulatory Commission is finally trying to do something about giving people near reactors potassium iodide, which blocks the ingestion of iodine. But you know, that's only iodine. It doesn't deal with strontium, cesium, plutonium isotopes of uranium, all the other stuff. It's just one of the many nuclides that come out, and you can get you and your kids slightly protected from iodine one thirty one for a while. But the rest of us forget it. I mean, it's a witch's brew. It's the ultimate devil's poison on this planet, and there's no protecting yourself from it except to prevent it from happening. And they got to figure out Rumsfeld. Somebody's got to figure out how to keep these people from doing this because it will kill people in the United States. It will threaten every child on this planet.
 
 [00:58:35] Art Bell:  
 And you really would go so far as to threaten individual assassination. Well,
@@ -1032,7 +1032,7 @@ Yeah.
 Listen, hold on, Harvey. We may talk a little more about this actually. I'm Art Bell, and this is Coast.
 
 [01:01:25] Art Bell:  
-Frank from Houston, commenting on Harvey Wasserman, who's the senior advisor to Greenpeace, what he just said said this from a Greenpeace guy: We're all gonna die. This from a Greenpeace guy: We're all gonna die. Harvey, let me paint a bit of a different picture here, though, and see how you react to that. You know, we're faced with this big problem. I mean, we have these people who. don't really want anything from us? They're radical to the degree that all they want is us dead, and they've already proven that with 9/11. And there is the possibility of a threatened either nuclear or more likely biological attack on the U.S. Now, our president and the administration have begun to shift nuclear policy in this country, frankly, a little bit, and they've loosened up the reins a little bit on the concept of a tactical nuke if the situation arose. Who knows where? Maybe in the in the Bokan Valley. Maybe near India and Pakistan against Al Qaeda. Who knows where? We're fighting a war, and it could even come to that for us. Of course, it would be not the dirty nuclear exchange that they're talking about, but it would be the use of a nuclear weapon. I mean, if we're attacked biologically, I think there are a lot of people in this country. I'd be one of them, Harvey, who would say, "You bet, war. They want to kill us. Sorry, we're going to kill you." And so, wonder what you got to say to that.
+Frank from Houston, commenting on Harvey Wasserman, who's the senior advisor to Greenpeace, what he just said said this from a Greenpeace guy: We're all gonna die. This from a Greenpeace guy: We're all gonna die. Harvey, let me paint a bit of a different picture here, though, and see how you react to that. You know, we're faced with this big problem. I mean, we have these people who. don't really want anything from us? They're radical to the degree that all they want is us dead, and they've already proven that with 9/11. And there is the possibility of a threatened either nuclear or more likely biological attack on the U.S. Now, our president and the administration have begun to shift nuclear policy in this country, frankly, a little bit, and they've loosened up the reins a little bit on the concept of a tactical nuke if the situation arose. Who knows where? Maybe in the Bokan Valley. Maybe near India and Pakistan against Al Qaeda. Who knows where? We're fighting a war, and it could even come to that for us. Of course, it would be not the dirty nuclear exchange that they're talking about, but it would be the use of a nuclear weapon. I mean, if we're attacked biologically, I think there are a lot of people in this country. I'd be one of them, Harvey, who would say, "You bet, war. They want to kill us. Sorry, we're going to kill you." And so, wonder what you got to say to that.
 
 [01:03:28] Harvey Wasserman:  
 Well, Art, with all due respect, the use of a nuclear weapon anywhere on the planet-and that's you know-I engaged in a hyperbole there-but the use of a nuclear weapon anywhere on the planet by anybody is is suicidal.
@@ -1080,10 +1080,10 @@ I don't think politically there could be any other response, and if and and what
 Well, a tactical nuclear weapon is just a
 
 [01:04:18] Art Bell:  
-Dirty. You've said that. No, now tell me, if we were attacked biologically and millions of people in the in the USA died, how would you respond?
+Dirty. You've said that. No, now tell me, if we were attacked biologically and millions of people in the USA died, how would you respond?
 
 [01:04:26] Harvey Wasserman:  
-I try and find out who did it. Yeah, of course, and retaliate. But the point is that you can't. Using a tactical nuclear weapon, using a nuclear weapon of any kind, only kills more Americans in the long run. There's no there's no reason to use a small nuclear weapon because we have weapons that are just as big without using radioactive materials. The problem is the radioactivity, and that that's why it would be so irresponsible for India or Pakistan to use a nuclear
+I try and find out who did it. Yeah, of course, and retaliate. But the point is that you can't. Using a tactical nuclear weapon, using a nuclear weapon of any kind, only kills more Americans in the long run. There's no reason to use a small nuclear weapon because we have weapons that are just as big without using radioactive materials. The problem is the radioactivity, and that that's why it would be so irresponsible for India or Pakistan to use a nuclear
 
 [01:04:52] Art Bell:  
 Weapon. Yeah, I know, but the weapons they're threatening to use right now, and the ones that we might use in a tactical situation, are very different animals, Harvey.
@@ -1101,7 +1101,7 @@ That's possible, but there's no retaliation against that that makes any sense us
 What kind of care. So then, would you just absorb such?
 
 [01:05:28] Harvey Wasserman:  
-No, no, no. You go. You you you do what you have to do militarily, but the use of the use of nuclear is suicidal. It makes no sense because ultimately that stuff comes back and kills us. And you know, you find other ways, but on a small on a planet this small, you know, if we were on Jupiter or Saturn, maybe the stuff would dissipate.
+No, no, no. You go. You you you do what you have to do militarily, but the use of nuclear is suicidal. It makes no sense because ultimately that stuff comes back and kills us. And you know, you find other ways, but on a small on a planet this small, you know, if we were on Jupiter or Saturn, maybe the stuff would dissipate.
 
 [01:05:48] Art Bell:  
 But let's go back to the Second World War then, for second, Harvey. Yeah, we used nuclear weapons at Hiroshima, Nagasaki, but the projections were that an assault on the Japanese mainland would cost a million American lives, a million American lives, and they made their decision based on that. Was that an incorrect decision, in your view?
@@ -1251,7 +1251,7 @@ Not a single of the 103 reactors in the United States that license operate could
 It could not. You're saying the containment containment would be breached.
 
 [01:14:32] Harvey Wasserman:  
-Absolutely. If not by the by the crash itself, then certainly by the follow up fire of the jet fuel, which would pulverize and granulize the concrete in the containment, and would certainly knock out the cooling systems, the control systems, the backup power.
+Absolutely. If not by the crash itself, then certainly by the follow up fire of the jet fuel, which would pulverize and granulize the concrete in the containment, and would certainly knock out the cooling systems, the control systems, the backup power.
 
 [01:14:52] Art Bell:  
 Okay, so the inevitable result of that would be China Syndrome meltdown.
@@ -1335,7 +1335,7 @@ Absolutely. I mean, you have to. This is hard to envision. You know, we can't. S
 Right?
 
 [01:24:25] Harvey Wasserman:  
-You. So what happens? You have boric acid, which is a you know an essential ingredient in containing re boron, as you as you know slows down neutrons, and so boron is mixed in with the liquid that's in the in the containment of a nuclear plant, and it flows freely through many parts of the nuclear plant. It leaked from a faulty nozzle onto the top of this six and three eighths inch containment, which is essential containing the.
+You. So what happens? You have boric acid, which is a you know an essential ingredient in containing re boron, as you as you know slows down neutrons, and so boron is mixed in with the liquid that's in the containment of a nuclear plant, and it flows freely through many parts of the nuclear plant. It leaked from a faulty nozzle onto the top of this six and three eighths inch containment, which is essential containing the.
 
 [01:24:52] Art Bell:  
 And you're telling me it got to within three. It went through 6 inches of this stuff.
@@ -2339,7 +2339,7 @@ Harrisburg?
 Yeah, TMI land. Unfortunately, two questions relating to the plants, and I share your concerns. And I appreciate all the expertise shared tonight. Am I correct that Congress has shielded the nuclear plant industry from any liability in the event of anything? And could you explain that because it means that market forces really don't apply to these things being shut down?
 
 [02:29:28] Harvey Wasserman:  
-Well, you're right about that. In 1957, when the when the Congress wanted private utilities to build nuclear plants, and the private utilities said we're not going to do it because they're too dangerous, Congress passed the Price-Anderson Act, which said, which strictly limited, severely limited their liability. Even though at the time we knew that billions of dollars of damage would be done, they limited to 540 million. And but the act was only supposed to be in place for 10 years because they figured that 10 years out, that nuclear power would be so safe that they wouldn't have to insure it with the government, and that private insurers would come forward. That was in 1957. In 2002, we see that the Congress has again passed the Price Anderson Act, shielding any new nuclear construction from any liability. And they've got a pool of about nine billion dollars, which is supposed to compensate the public in case there's a nuclear accident.
+Well, you're right about that. In 1957, when the Congress wanted private utilities to build nuclear plants, and the private utilities said we're not going to do it because they're too dangerous, Congress passed the Price-Anderson Act, which said, which strictly limited, severely limited their liability. Even though at the time we knew that billions of dollars of damage would be done, they limited to 540 million. And but the act was only supposed to be in place for 10 years because they figured that 10 years out, that nuclear power would be so safe that they wouldn't have to insure it with the government, and that private insurers would come forward. That was in 1957. In 2002, we see that the Congress has again passed the Price Anderson Act, shielding any new nuclear construction from any liability. And they've got a pool of about nine billion dollars, which is supposed to compensate the public in case there's a nuclear accident.
 
 [02:30:21] Art Bell:  
 So there you go, Harvey. In a way, you're arguing against yourself. In other words, you're making crushingly important points that argue against the plausibility of what you suggest should occur.
@@ -2518,7 +2518,7 @@ Yeah, we did, and you know I, I was actually arrested near Avila Beach because t
 You were arrested there for doing what, Harvey?
 
 [02:40:20] Harvey Wasserman:  
-One of my four. Well, for sitting in the in the driveway of the nuclear plant. They didn't quite appreciate that, and I spent three lovely evenings in the in the San Luis Obispo County Jail.
+One of my four. Well, for sitting in the driveway of the nuclear plant. They didn't quite appreciate that, and I spent three lovely evenings in the San Luis Obispo County Jail.
 
 [02:40:31] Art Bell:  
 Really?

@@ -114,7 +114,7 @@ My problem is this: the people who were who were there are still mostly a lot of
 In other words, Whitley, how many of them do you think reasonably for this to have occurred would have knowingly had to have passed on the disinformation?
 
 [00:11:33] Whitley Strieber:  
-A significant number. I mean, way up the line. Because if you look at the structure of the CIA, it is designed to filter out disinformation like that. There's lots of safeguards, and they were all being bypassed. And Angleton was eventually retired in disgrace, and everyone said he was paranoid for looking for a mole. And I just I think that the CIA is a major, major problem at this time because I think that because we can't trust it. Remember, the KGB stayed intact. It was it was rocked around a bit at the at the changeover, but it's basically still an intact organization. Therefore, why aren't those lines of communication between KGB and CIA still functioning? There's a big article in Parade magazine about how Deutch is going to change things around at the CIA. But I think there's probably got to be a very, very major housecleaning in that agency before we can even tell what's going on in the Soviet Union for sure. I have a feeling that that the administrations, U.S. administrations, have been basically flying blind on the Soviet Union and the Russian government for years.
+A significant number. I mean, way up the line. Because if you look at the structure of the CIA, it is designed to filter out disinformation like that. There's lots of safeguards, and they were all being bypassed. And Angleton was eventually retired in disgrace, and everyone said he was paranoid for looking for a mole. And I just I think that the CIA is a major, major problem at this time because I think that because we can't trust it. Remember, the KGB stayed intact. It was it was rocked around a bit at the changeover, but it's basically still an intact organization. Therefore, why aren't those lines of communication between KGB and CIA still functioning? There's a big article in Parade magazine about how Deutch is going to change things around at the CIA. But I think there's probably got to be a very, very major housecleaning in that agency before we can even tell what's going on in the Soviet Union for sure. I have a feeling that that the administrations, U.S. administrations, have been basically flying blind on the Soviet Union and the Russian government for years.
 
 [00:12:42] Art Bell:  
 Let me probe. Let me probe a little on what you might know was passed. Do you? Do you have any idea regarding the importance of the information that was passed?
@@ -155,7 +155,7 @@ Mm-hmm.
 However, having said all that, again, the present Russian government is incredibly unstable, and anything could happen any day. One of these days, we'd hear Yeltsin had a heart attack, and he didn't come out of this one. And here I am, taking over at the Kremlin, whoever it is. We have
 
 [00:15:06] Whitley Strieber:  
-Absolutely no idea what will happen when Yeltsin, when Yeltsin's government falls or dies, or Yeltsin dies. I don't think that there's any meaningful information at all, inside or outside of Russia, about that. It's even true, by the way, that there's a secret society in Europe devoted to the restoration of the crowns in Eastern Europe. Trying to, they tried to get the Romanians to accept the return of their king recently, unsuccessfully, and they apparently are planning to get the Romanov heir into St. Petersburg if the if the government in Moscow falls into chaos and declare a new czar.
+Absolutely no idea what will happen when Yeltsin, when Yeltsin's government falls or dies, or Yeltsin dies. I don't think that there's any meaningful information at all, inside or outside of Russia, about that. It's even true, by the way, that there's a secret society in Europe devoted to the restoration of the crowns in Eastern Europe. Trying to, they tried to get the Romanians to accept the return of their king recently, unsuccessfully, and they apparently are planning to get the Romanov heir into St. Petersburg if the government in Moscow falls into chaos and declare a new czar.
 
 [00:16:02] Art Bell:  
 Oh boy! So that that that
@@ -231,7 +231,7 @@ Hundreds of thousands of people seeing them. Yes.
 [00:21:39] Whitley Strieber:  
 Well, yeah, and video being taken that that as I say, that can't be disputed. And in fact, over Colorado just recently, there's been a a UFO, huge UFO, sighted. 
 
-And an interesting thing, by the way, is that the the some of these old stellar calendars that operate on the 26,000-year cycle of the precession of the equinoxes are indicating a major change of the age taking place. In some cases, two thousand and five is the year; in others, 2012. I think five or six of those calendars do that. And of course, the our stellar calendar, which is the zodiac, is changing from Pisces to Aquarius. Is starting just really the most significant part of the change began a couple of weeks ago when Uranus, shortly followed by Pluto, entered Aquarius to remain there for the duration. I mean, for a very long time. And what's interesting is that there is a math, is a mathematical study that's been done of the rate at which human knowledge is increasing, and human knowledge will will is dou will be doubling daily by the by the year 2010, I think, and will reach the infinite in 2012. Just on the mathematical statistics.
+And an interesting thing, by the way, is that the the some of these old stellar calendars that operate on the 26,000-year cycle of the precession of the equinoxes are indicating a major change of the age taking place. In some cases, two thousand and five is the year; in others, 2012. I think five or six of those calendars do that. And of course, the our stellar calendar, which is the zodiac, is changing from Pisces to Aquarius. Is starting just really the most significant part of the change began a couple of weeks ago when Uranus, shortly followed by Pluto, entered Aquarius to remain there for the duration. I mean, for a very long time. And what's interesting is that there is a math, is a mathematical study that's been done of the rate at which human knowledge is increasing, and human knowledge will will is dou will be doubling daily by the year 2010, I think, and will reach the infinite in 2012. Just on the mathematical statistics.
 
 [00:23:07] Art Bell:  
 That's incredible.
@@ -281,7 +281,7 @@ No, I didn't.
 The TV. Okay. Well, simply, it was a TV movie about an airplane, and all of a sudden, everybody except those who had been asleep on the airplane were gone. I mean, they were gone, and what had occurred, without dragging this out, is they had slipped in time back about I don't know only fifteen minutes or whatever it was, but it was in a kind of a virtually frozen world where there wasn't activity and movement as we have it in you know as we go along the timeline. Everything's active. Everything there was sort of unreal and was slowly being destroyed, as in time not being forever. It is fascinating. Yeah, fascinating. If you get a chance to see The Langoliers, you ought to.
 
 [00:30:03] Whitley Strieber:  
-So, so anyway, what happened was this: I went forward in time a short distance, probably about twenty twenty five years, and saw myself and my wife in a in a garden picking. I mean, we were doing something fairly prosaic. We were picking pecans off the ground.
+So, so anyway, what happened was this: I went forward in time a short distance, probably about twenty twenty five years, and saw myself and my wife in a garden picking. I mean, we were doing something fairly prosaic. We were picking pecans off the ground.
 
 [00:30:27] Art Bell:  
 Probably retired.
@@ -299,7 +299,7 @@ But now,
 In other words, in other words, you knew you were coming.
 
 [00:31:07] Whitley Strieber:  
-Yeah, sure. Yeah, I must have. My memory is changing, and it's beginning to feel like I have memories that are from the future. In other words, there's some kind of a link between myself then and myself now, and I'm beginning to pick things up. And I'll tell you what I think. Without, I can't unfortunately give you very exact predictions about earth changes and stuff because where I was standing, there weren't any. Obviously, I mean this place is still there, and I don't know yet. Maybe in a couple of months or six months' time, I'll have more. But it's like a channel's been opened up to the to the Whitley of that particular future.
+Yeah, sure. Yeah, I must have. My memory is changing, and it's beginning to feel like I have memories that are from the future. In other words, there's some kind of a link between myself then and myself now, and I'm beginning to pick things up. And I'll tell you what I think. Without, I can't unfortunately give you very exact predictions about earth changes and stuff because where I was standing, there weren't any. Obviously, I mean this place is still there, and I don't know yet. Maybe in a couple of months or six months' time, I'll have more. But it's like a channel's been opened up to the Whitley of that particular future.
 
 [00:31:55] Art Bell:  
 Oh, that's absolutely amazing! Yeah, of course, only one little tiny slice, but maybe next time.
@@ -344,7 +344,7 @@ Absolutely, no question about it. And my guess is that the whole visitor phenome
 Yes.
 
 [00:35:11] Whitley Strieber:  
-Other people in the in the encounter experience have had this. He talks about it as nine chimes in three groups of three that he heard when he was in the world of the dead.
+Other people in the encounter experience have had this. He talks about it as nine chimes in three groups of three that he heard when he was in the world of the dead.
 
 [00:35:21] Art Bell:  
 Same vision, different words.
@@ -452,7 +452,7 @@ Well, he could have been.
 I don't know. So the military is involved, obviously.
 
 [00:43:56] Whitley Strieber:  
-Yeah, but there's a lot of private money involved there too. It's not just the military. Like for example, recently the National Reconnaissance Office was caught by Congress with a with a $1 billion slush fund hidden.
+Yeah, but there's a lot of private money involved there too. It's not just the military. Like for example, recently the National Reconnaissance Office was caught by Congress with a $1 billion slush fund hidden.
 
 [00:44:09] Art Bell:  
 That's right.
@@ -482,7 +482,7 @@ If and only if the film stock is actually from 1957 or before.
 47\.
 
 [00:45:36] Whitley Strieber:  
-No, no, 57. 57. Tell you what, Super X Pan stopped being made in 1957. The film stock is Super X Pan. I've had that confirmed by an expert in film stock who could tell just by looking at a looking at the quality of the of the gray colors of the of the black and white film what stock it was.
+No, no, 57. 57. Tell you what, Super X Pan stopped being made in 1957. The film stock is Super X Pan. I've had that confirmed by an expert in film stock who could tell just by looking at a looking at the quality of the gray colors of the of the black and white film what stock it was.
 
 [00:45:56] Art Bell:  
 You're well aware of the Shell report.
@@ -592,7 +592,7 @@ Okay, he said, you know about Hale-Bopp, the comet out there. Yeah, beyond Jupit
 [00:53:31] Whitley Strieber:  
 Well, it's an interesting phenomenon, Hale-Bopp, because it's going to be a major comet, apparently, and cometary passages are associated also with great change, especially when the comets are unknown, as this one indeed was. It came, it seems to have come out of nowhere. I do not view the universe as being as accident at all, I don't think this. I don't think that the Earth-Moon planetary system was even created by accident, simply because of the fact that. And I'm only speaking now from the standpoint of statistical analysis. The likelihood of a system like this coming about is so small that it's almost it's a vanishing point. 
 
-Because you see, we don't live just on the Earth. We live in a machine that's built of the Earth and the Moon together. The Moon's rotating around the Earth in the direction it does, and with just the right amount of gravitational pull on the on the Earth, is what slows the rotation-driven winds of this planet down to the point where life can exist. If there was no moon, we would have a continuous three hundred mile an hour maelstrom going on around this planet. There would be no no no higher life forms on Earth.
+Because you see, we don't live just on the Earth. We live in a machine that's built of the Earth and the Moon together. The Moon's rotating around the Earth in the direction it does, and with just the right amount of gravitational pull on the Earth, is what slows the rotation-driven winds of this planet down to the point where life can exist. If there was no moon, we would have a continuous three hundred mile an hour maelstrom going on around this planet. There would be no no no higher life forms on Earth.
 
 [00:54:54] Art Bell:  
 You need not go any further in describing the apparent perfection. It is that. Do you think somebody did it?
@@ -766,7 +766,7 @@ I'd like to quickly address a question one of the other callers addressed. That 
 Yeah, sure.
 
 [01:08:43] Caller 4 (John):  
-I had an experience when I was about 13. I was abducted, and and as you know, you know how that goes. So anyway, years later, through the occult, I know there's a there's a big connection between the UFO phenomenon and the occult. It's linked very closely, and I know I've read in Whitley's books that you have you study witchcraft and the sort.
+I had an experience when I was about 13. I was abducted, and and as you know, you know how that goes. So anyway, years later, through the occult, I know there's a big connection between the UFO phenomenon and the occult. It's linked very closely, and I know I've read in Whitley's books that you have you study witchcraft and the sort.
 
 [01:09:07] Whitley Strieber:  
 I went through a period of that years ago. Yeah, I looked into that some years ago to write a novel about it.
@@ -873,7 +873,7 @@ There's some kind of connection.
 Yeah, absolutely. All right. Again, returning to some of Mr. Hoagland's theories, you know, what he's found the Cydonia region on Mars. Now, newer findings on the moon, the existence of these 500,000-year-old ruins would seem to tie in with exactly what you're saying about a past sophisticated civilization here on Earth.
 
 [01:17:32] Whitley Strieber:  
-Oh, yeah. Lots of evidence. The first of all, the face on Mars is is absolutely central to my own encounter experience. It's in the new book that I just finished, The Secret School. It starts with my relationship to the face on Mars, and in 1985, Dick Hoagland and Dr. John Gliedman showed me the pictures that Vince DiPietro and Greg Molenaar had created out of the out of the digital data from the Viking Orbiter and that face staring up from Cydonia was a stunning thing, and I embraced that immediately. And I gave Brian O'Leary and Mark- Dr. Mark Carlotto money to do a more complete study of it. Dr. Carlotto is a is an imaging expert, and I think everyone knows that Brian is the former Mars was going to be the Mars astronaut. And they did the study that led to the even more detailed photograph of the face that shows almost like teeth in the mouth and so forth. They published their results in the Journal of the British Interplanetary Society, and they proved conclusively, at least, that the face is definitely an anomalous object and should be studied further.
+Oh, yeah. Lots of evidence. The first of all, the face on Mars is is absolutely central to my own encounter experience. It's in the new book that I just finished, The Secret School. It starts with my relationship to the face on Mars, and in 1985, Dick Hoagland and Dr. John Gliedman showed me the pictures that Vince DiPietro and Greg Molenaar had created out of the digital data from the Viking Orbiter and that face staring up from Cydonia was a stunning thing, and I embraced that immediately. And I gave Brian O'Leary and Mark- Dr. Mark Carlotto money to do a more complete study of it. Dr. Carlotto is a is an imaging expert, and I think everyone knows that Brian is the former Mars was going to be the Mars astronaut. And they did the study that led to the even more detailed photograph of the face that shows almost like teeth in the mouth and so forth. They published their results in the Journal of the British Interplanetary Society, and they proved conclusively, at least, that the face is definitely an anomalous object and should be studied further.
 
 [01:18:53] Art Bell:  
 And yet, as Mr. Hoagland is quick to point out, NASA goes out of its way to avoid any further look at the Cydonia region.
@@ -908,7 +908,7 @@ Hi, Dorothy.
 [01:20:26] Caller 5 (Dorothy):  
 Yes. Oh, what an interesting guest, Mr. Strieber. You mentioned one time about the three knocks.
 
-Yes. I've been experiencing this now very frequently. Three, there's three knocks on the door, three knocks on the wall, or the phone ringing three times. Nobody's there. Also, in one of my encounters, they were explaining to me how we are all asleep, and our future is really our past. And then we would we would come awake that we're reliving our past at this time or that time at the at the time it happened. By the way, I have also been given something from them. It is three blue rocks that vibrate.
+Yes. I've been experiencing this now very frequently. Three, there's three knocks on the door, three knocks on the wall, or the phone ringing three times. Nobody's there. Also, in one of my encounters, they were explaining to me how we are all asleep, and our future is really our past. And then we would we would come awake that we're reliving our past at this time or that time at the time it happened. By the way, I have also been given something from them. It is three blue rocks that vibrate.
 
 [01:21:05] Whitley Strieber:  
 Oh, really?
@@ -926,7 +926,7 @@ Well, mine are blue and they definitely vibrate. They tingle if you hold them in
 Well, it's certainly better than I visited the aliens, and all I got was this lousy T-shirt.
 
 [01:21:38] Whitley Strieber:  
-Yeah, right. Well, the three, the three, in Communion, I talked a lot about threes, and you know, Buckminster Fuller considered that the building block of the universe is a positive force and a negative force opposing each other in balance and creating a third force. So the and of course we have in our in Christianity we have the idea of the of the Trinity, and in some of the older religions there were different different ideas of the triune God or the triune goddess and different trinities, and this idea of the three being in in in of the two being in balance to create the third, is very fundamental to the visitor experience. I go into that in Communion.
+Yeah, right. Well, the three, the three, in Communion, I talked a lot about threes, and you know, Buckminster Fuller considered that the building block of the universe is a positive force and a negative force opposing each other in balance and creating a third force. So the and of course we have in our in Christianity we have the idea of the Trinity, and in some of the older religions there were different different ideas of the triune God or the triune goddess and different trinities, and this idea of the three being in in in of the two being in balance to create the third, is very fundamental to the visitor experience. I go into that in Communion.
 
 [01:22:29] Art Bell:  
 All right, look, I I haven't let you. I'm going to make you now. What do you want to plug? You've written so much that is available nearly everywhere. It's not like you. Or do you have numbers to get out?
@@ -950,7 +950,7 @@ Let's wake up.
 What of your books, Whitley, is the most important one people could read?
 
 [01:23:14] Whitley Strieber:  
-Right now, Breakthrough. I would say read Breakthrough. Don't bother to read Communion and Transformation. I mean, we all went through. All of us in the in the experience went through that together. We went through the communion level of the thing of absolute fear, the transformation level of the thing of finding, starting to find handles where we could start to work this thing. Breakthrough shows the beginning of the tools that we'll be able to use to really make this work for ourselves, without regard to whether the visitors are good or evil, have it in for us or don't have it in for us. That doesn't matter. That doesn't matter. Breakthrough.
+Right now, Breakthrough. I would say read Breakthrough. Don't bother to read Communion and Transformation. I mean, we all went through. All of us in the experience went through that together. We went through the communion level of the thing of absolute fear, the transformation level of the thing of finding, starting to find handles where we could start to work this thing. Breakthrough shows the beginning of the tools that we'll be able to use to really make this work for ourselves, without regard to whether the visitors are good or evil, have it in for us or don't have it in for us. That doesn't matter. That doesn't matter. Breakthrough.
 
 [01:23:51] Art Bell:  
 Breakthrough. They can find anywhere.

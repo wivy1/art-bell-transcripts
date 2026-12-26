@@ -201,7 +201,7 @@ I mean, you could actually. You can have a red and blue light on top, and you co
 [00:23:20] John Lear:  
 Well, basically, you heard my resume. I got into this by accident, 1985. I met a friend who had come through Nellis Air Force Base, changing from active Air Force to National Guard. And this guy had flown with me in Laos and came over and we talked about old times and asked him where all he'd been based since I'd seen him, which had been like 1972, 1973. And he mentioned Bentwaters, and most pilots have heard this story of this saucer landing at Bentwaters Air Force Base near London in 1980, so I said when he said that I said, oh, that supposedly where that saucer landed in 1980. And he said, no, John, not supposedly. It did. He said I didn't see it because I was confined to quarters, but I know the guys who did, and he gave me the names of General Gordon Williams, Major Ted Conrad, and Colonel Chuck Halt. And I looked at Greg and I said, what are you talking about? You mean this stuff is real? There are saucers and aliens. And he said, yeah. So I thought I had known a lot about secret operations, secret government operations. I'd flown quite a few missions and knew a lot of secret things, but I certainly didn't know anything about this.
 
-So I started researching it, and in 1987 I in December I wrote what became known as the infamous John Lear hypothesis about what was going on, and all it was was my idea based on the people that I had talked to of essentially what was going on really in the in the field of disc flying disc aliens and that, and basically that was that in 1964 we had made an official contact with at least with one alien group, and we agreed to exchange to receive technology in exchange for helping them cover up the fact of their existence, and that contract has gone along. There's been a few changes, but essentially that's the way it works.
+So I started researching it, and in 1987 I in December I wrote what became known as the infamous John Lear hypothesis about what was going on, and all it was was my idea based on the people that I had talked to of essentially what was going on really in the field of disc flying disc aliens and that, and basically that was that in 1964 we had made an official contact with at least with one alien group, and we agreed to exchange to receive technology in exchange for helping them cover up the fact of their existence, and that contract has gone along. There's been a few changes, but essentially that's the way it works.
 
 [00:25:34] Art Bell:  
 And essentially, it still exists today in that same form or a modified form.
@@ -213,7 +213,7 @@ Yeah, supposedly there are nine recovered alien craft up at the test site. There
 Ah, nine recovered craft. John, can do you know whether we have applied any of this knowledge of alien technology? Do you can you point to any applications?
 
 [00:26:12] John Lear:  
-No, I can't think of anything that we've applied it to. There's a lot of rumors that it was, you know, applied to the F-117 stealth fighter and stuff. But I don't really see anything that, as far as the technology that we could have gotten, how it could be applied to the B-2 or the or the F-117. That's all straight technology.
+No, I can't think of anything that we've applied it to. There's a lot of rumors that it was, you know, applied to the F-117 stealth fighter and stuff. But I don't really see anything that, as far as the technology that we could have gotten, how it could be applied to the B-2 or the F-117. That's all straight technology.
 
 [00:26:35] Art Bell:  
 Why is this still under wraps? Well, I guess you answered that question, didn't you? Because we promised to keep it that way.
@@ -312,7 +312,7 @@ That's tantalizing. Do you know if the? In fact, John, you've had a long life wo
 I talk about most of it. I talked about quite a bit of it. I've noticed since you've gotten such a wide audience that you've kind of tapered off. In your beliefs, Art, you used to be kind of almost to the point of where you believe that you know what we were talking about was real, and then you know lately in the past few months or so you take a little occasional shot at you know at me and UFOs and so on.
 
 [00:41:16] Art Bell:  
-What I do, John, is I try and stay balanced, and that's really hard to do, in the sense that I don't close my mind to it. Only a fool would do that. There are too many sightings. There's too much apparent evidence. But without seeing one myself, really seeing one, or without having evidence I can put my hands on, I cannot come to the point. You know, I get people who call me, John, and they want to say it's all so obvious. How can you not state that you believe in it? And other people will call and say, how can't Why can't you go on the air and just say that's all a bunch of trash and garbage? And I can't get to either extreme, John, without some kind of some kind of personal experience.
+What I do, John, is I try and stay balanced, and that's really hard to do, in the sense that I don't close my mind to it. Only a fool would do that. There are too many sightings. There's too much apparent evidence. But without seeing one myself, really seeing one, or without having evidence I can put my hands on, I cannot come to the point. You know, I get people who call me, John, and they want to say it's all so obvious. How can you not state that you believe in it? And other people will call and say, how can't Why can't you go on the air and just say that's all a bunch of trash and garbage? And I can't get to either extreme, John, without some kind of personal experience.
 
 [00:42:00] John Lear:  
 Well, for instance, you know, you talked about the October surprise and you made a comment a few weeks ago when they absolutely, you know, put the final nail in the thing and said we're not going to investigate anymore.
@@ -419,7 +419,7 @@ What do they, what, what do they want?
 [00:49:57] John Lear:  
 Well, supposedly, at least according to the documents that were read by Bob Lazar at the test site, we are an experiment. We were genetically changed, genetically experimented with. They made, I think, 65 separate corrections to make us what we are now, which is containers. They refer to us as containers. What we contain wasn't specified in the documents. You can speculate. It might be souls. It might be blood. It might be enzymes. But in any case, the aliens refer to us as containers, and they made these containers.
 
-Now, according to the documents he read, they also engineered the world's major religions, and they did that in an effort to organize and pacify. They created the miracles so that we would believe in an NDE, so we would we would you know not go off and rape and murder and pillage and that kind of stuff. We were given the Ten Commandments to live by, mainly so that they could organize and pacify and keep us all going in the in the same general direction.
+Now, according to the documents he read, they also engineered the world's major religions, and they did that in an effort to organize and pacify. They created the miracles so that we would believe in an NDE, so we would we would you know not go off and rape and murder and pillage and that kind of stuff. We were given the Ten Commandments to live by, mainly so that they could organize and pacify and keep us all going in the same general direction.
 
 [00:51:11] Art Bell:  
 They are our creators,
@@ -807,7 +807,7 @@ Yes,
 [01:19:13] Caller 5:  
 I'm not being personally argumentative. It's just that I have a set of ideas too, and I'm I kind of think it's challenging to think this way because we all want answers. But how would you explain near-death experience? And that would be my first question.
 
-Secondly, you say not to turn it into religion. I've never been religious per se. Like I don't go to church and I don't believe in that. But I have a very strong sense of a god figure for many other reasons. And having been an atheist when I was young, read a lot of books by people who gave me better answers than a Bible. As far as factually, could man create God or God create man, and I'm a real strong believer. Okay, in a in a beginning and a creator. I would say that as far as they go, I don't say they're not real. I've never explained even on Art Bell's show my experience with it.
+Secondly, you say not to turn it into religion. I've never been religious per se. Like I don't go to church and I don't believe in that. But I have a very strong sense of a god figure for many other reasons. And having been an atheist when I was young, read a lot of books by people who gave me better answers than a Bible. As far as factually, could man create God or God create man, and I'm a real strong believer. Okay, in a beginning and a creator. I would say that as far as they go, I don't say they're not real. I've never explained even on Art Bell's show my experience with it.
 
 [01:20:16] Art Bell:  
 All right, all right.
@@ -1234,7 +1234,7 @@ Holy mackerel!
 And the bottom line is, yes, you could you could very easily build a time machine-not very easily, but a lot simpler than you might think-to go forward. Now it's much much more difficult to go back in time, but it can be done.
 
 [01:52:30] Caller 12:  
-Well, Billy Meier, I understand, went back to the 15th century in France in his stories and gave the Frenchman some information on a battery-operated light, which he later looked up in a in a encyclopedia when he got back to our time. Wow! You heard about that, probably?
+Well, Billy Meier, I understand, went back to the 15th century in France in his stories and gave the Frenchman some information on a battery-operated light, which he later looked up in a encyclopedia when he got back to our time. Wow! You heard about that, probably?
 
 [01:52:53] John Lear:  
 No, I didn't hear about that. Oh well, apparently when Bob was at the test site, he found they told him that there was a solution to the paradox. If you went back in time and killed your father, would you still be alive? The answer is yes, you would. Yes, you would still be alive, but you could go back and kill him. And the reason he would still be alive is is you can't affect future events. Time is compartmentalized.
@@ -2134,7 +2134,7 @@ All right. When I was a youngster, man who trained me in amateur radio got me in
 A nuclear reaction.
 
 [03:05:25] Art Bell:  
-Well, a reaction, in other words, trying to release the energy from materials other than uranium in the in the same fashion that uranium releases energy.
+Well, a reaction, in other words, trying to release the energy from materials other than uranium in the same fashion that uranium releases energy.
 
 [03:05:37] Bob Lazar:  
 Well, then that's a nuclear reaction.
@@ -2143,7 +2143,7 @@ Well, then that's a nuclear reaction.
 Yes. Yes.
 
 [03:05:42] Bob Lazar:  
-It's well. You can take any element for that matter and in involve it in a nuclear reaction. And you look at the look at the sun. It's a fusion reaction. It's not a fission reaction, but that's taking hydrogen and just squeezing it together essentially and producing tremendous amounts of nuclear power. And helium is its exhaust. This is the technology that we're striving to manufacture. This would be a perfect energy source. We can get hydrogen out of the water in the ocean, and essentially the only exhaust would be helium. Wouldn't be radioactive debris or anything along those lines.
+It's well. You can take any element for that matter and in involve it in a nuclear reaction. And you look at the sun. It's a fusion reaction. It's not a fission reaction, but that's taking hydrogen and just squeezing it together essentially and producing tremendous amounts of nuclear power. And helium is its exhaust. This is the technology that we're striving to manufacture. This would be a perfect energy source. We can get hydrogen out of the water in the ocean, and essentially the only exhaust would be helium. Wouldn't be radioactive debris or anything along those lines.
 
 There are some stars that use a carbon nitrogen cycle that involve carbon and nitrogen and helium and other form of nuclear reaction, but these things take tremendous amounts of power to initiate. Even the easiest one to start, I believe, you have to hold at 10 million degrees Celsius for several seconds just to initiate it. And we've been trying to do that for about 70 years now, and you know we just can't we can't produce that much temperature and contain it in a small area
 
@@ -3040,7 +3040,7 @@ Well, the, uh, who has- who- who's the enemy?
 Well, I guess whatever was the Soviet Union, Russia, and the other individual republics still do have actual physical possession nigh on 30,000 nuclear weapons. So,
 
 [03:50:36] John Lear:  
-You know, the bottom line is I don't believe that there is a threat now, and quite honestly, I don't believe there ever was a threat. And the reason was a friend of mine had spent the on a summer cruise in Russia with Oleg Kalugin, who was the former chief of intelligence for the KGB and was fired in 1985, and this guy told him said ask me anything. He said you know they can't do anything more to me and they haven't done anything. You know answer ask me your questions. So my friend asked well how about the Rosenbergs were they guilty? He said yeah they were dyed-in-the-wool communists. He said how about Oswald? He said Oswald was a nut. We didn't have anything to do with him. And then he asked about the Cold War and this ex head of the KGB said it was the Russians being equal to us in technology was was manufactured by the by the U.S. intelligence agency. It never was a fact. They were never that close to us.
+You know, the bottom line is I don't believe that there is a threat now, and quite honestly, I don't believe there ever was a threat. And the reason was a friend of mine had spent the on a summer cruise in Russia with Oleg Kalugin, who was the former chief of intelligence for the KGB and was fired in 1985, and this guy told him said ask me anything. He said you know they can't do anything more to me and they haven't done anything. You know answer ask me your questions. So my friend asked well how about the Rosenbergs were they guilty? He said yeah they were dyed-in-the-wool communists. He said how about Oswald? He said Oswald was a nut. We didn't have anything to do with him. And then he asked about the Cold War and this ex head of the KGB said it was the Russians being equal to us in technology was was manufactured by the U.S. intelligence agency. It never was a fact. They were never that close to us.
 
 The Cold War was more or less a myth fabricated by somebody.
 
@@ -3177,7 +3177,7 @@ Yes. Good morning. A very interesting show. Bob Lazar was. I like to hear the sc
 That was Oleg Kalugin. That was Oleg Kalugin.
 
 [04:00:56] Caller 41:  
-Well, I beg to differ with that because at one point they were way ahead of us. I mean, you know, they had Sputnik up and their throw weights as far as what they can put on a on a missile were.
+Well, I beg to differ with that because at one point they were way ahead of us. I mean, you know, they had Sputnik up and their throw weights as far as what they can put on a missile were.
 
 [04:01:08] Art Bell:  
 Yes, sir. But that's brute force category. Technologically, we are and always have been and will be probably for a long time way ahead of them. Is that not

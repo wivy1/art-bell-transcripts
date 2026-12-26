@@ -84,7 +84,7 @@ Because Brian De Palma, who has been for two years now shepherding this 120 mill
 Of all time, yeah. This is basically a movie about a mission to Mars and and then losing contact with it, and a second rescue mission going to Mars to get the first guys and find out what the hell's going on. Basically, that's right, right?
 
 [00:07:51] Richard C. Hoagland:  
-Yep. Anyway, the Sunday night of the of the print press preview, the print press premiere, De Palma suddenly, with absolutely no excuse, cancels all of his interviews, and has steadfastly for over a week and a half now refused to talk to anybody. In fact, one report coming out of Disney this afternoon said that the night following the premiere, he got on a plane and was in Europe somewhere.
+Yep. Anyway, the Sunday night of the print press preview, the print press premiere, De Palma suddenly, with absolutely no excuse, cancels all of his interviews, and has steadfastly for over a week and a half now refused to talk to anybody. In fact, one report coming out of Disney this afternoon said that the night following the premiere, he got on a plane and was in Europe somewhere.
 
 [00:08:18] Art Bell:  
 What?
@@ -563,7 +563,7 @@ Well, no, no, no, no, you're onto something. Because remember, we've said for a 
 In other words, that's right. In other words, the contingent that you talk of as the other or the dark side winked and said, “Do it.”
 
 [00:34:03] Richard C. Hoagland:  
-Well, no, it's the it's the bright side. It's the ones that know and have been too afraid to speak up.
+Well, no, it's the bright side. It's the ones that know and have been too afraid to speak up.
 
 [00:34:09] Art Bell:  
 Well, I know, but the dark side would have to be winking.
@@ -857,7 +857,7 @@ Yeah, those have been almost always untrue. But again, we have heard stories. I 
 Or
 
 [00:54:54] Richard Roeper:  
-Don't open this. Or if you see, and you know, again, I think you know they're trying to they're trying to damage a company's reputation there.
+Don't open this. Or if you see, and you know, again, I think you know they're trying to damage a company's reputation there.
 
 [00:55:01] Art Bell:  
 Or they'll have little things like, "Don't open Party Hardy" or " Don't open Happy Days." Or actually, Happy Days was one. I'm not sure, but how I know was Happy99.exe, which is a stupid little virus. So there are stupid little viruses out there, but 99% of the warnings are all complete and total BS. Richard, we're at the bottom of this hour, so hold on. We'll be right back. There's a million of them out there. Richard Roeper is my guest, and we're discussing urban legends. Every now and then there is a little bit truth behind some of these. So it's not 100% untrue, and they're interesting to listen to. Imagine waking up in the ice. Call 911.
@@ -974,7 +974,7 @@ Yeah, and once again, because of the internet, I think if if not for the interne
 Well, there's no way, is there? I mean, but but this was, of course, these went around even before the internet, not so well as today. But there must be some way to finally track down the author of this thing, somebody wrote it with feeling. I mean, they really had to think this out to get this as this good a story. And wouldn't it be wonderful to somehow find that person?
 
 [01:06:11] Richard Roeper:  
-It really would. You'd think, you'd think that the authors, if you will, the creators of these urban legends, would step forward. But you know, trying to track the source of an urban legend is like trying to find the bottom of a of a bottomless pit. You know, you just you just keep spiraling downward, and you never find ground zero. And even with you know some of these warnings we talked about, where you know they're telling you about this or that virus or whatever the case may be, nobody has ever stepped forward to my knowledge and said, you know what, I'm the author of this urban legend.
+It really would. You'd think, you'd think that the authors, if you will, the creators of these urban legends, would step forward. But you know, trying to track the source of an urban legend is like trying to find the bottom of a bottomless pit. You know, you just keep spiraling downward, and you never find ground zero. And even with you know some of these warnings we talked about, where you know they're telling you about this or that virus or whatever the case may be, nobody has ever stepped forward to my knowledge and said, you know what, I'm the author of this urban legend.
 
 [01:06:41] Art Bell:  
 Well, even if they did, who would believe them? Would believe them? I mean, if you consider the the Kennedy assassination, right? If any person were to go to a microphone and have a press conference, and tell the real story of the conspiracy that killed Kennedy, yep, it would just go on the pile of ten thousand others,
@@ -1124,13 +1124,13 @@ And there it is. Unfortunately, or perhaps fortunately, given the circumstances,
 Well, let's hear it.
 
 [01:21:14] Richard Roeper:  
-People will remember in the in the original movie Three Men and a Baby that Ted Danson's character was an actor. Now, in the original shooting script for the movie, there was a running joke about him doing dog food commercials, and that that those scenes were mostly cut from the film. But he was he was you know kind of a wacky actor who was doing these dog food commercials, and this cardboard cutout about two thirds of the size of a real human being of Ted Danson was on the set.
+People will remember in the original movie Three Men and a Baby that Ted Danson's character was an actor. Now, in the original shooting script for the movie, there was a running joke about him doing dog food commercials, and that that those scenes were mostly cut from the film. But he was he was you know kind of a wacky actor who was doing these dog food commercials, and this cardboard cutout about two thirds of the size of a real human being of Ted Danson was on the set.
 
 [01:21:43] Art Bell:  
 Yes.
 
 [01:21:43] Richard Roeper:  
-When they filmed this scene, somebody left this cardboard cutout in the in the window there, and that's actually what you're seeing is a smaller sized cardboard cutout version of Ted Danson.
+When they filmed this scene, somebody left this cardboard cutout in the window there, and that's actually what you're seeing is a smaller sized cardboard cutout version of Ted Danson.
 
 [01:21:55] Art Bell:  
 Okay, but but but but is it many frames? In other words, as you watch the movie, do you clearly see that for many frames or just one frame?
@@ -1220,7 +1220,7 @@ Maybe. I'm saying maybe, and it's sort of like the truth is in the eye of the be
 Well, you looked, right? So, what have you beheld?
 
 [01:27:41] Richard Roeper:  
-I have, all in the name of research. I've spent some time on this. Well, I can give you one case where absolutely there was an image, and that's the movie called The Rescuers, which was released originally in 1977, but was re-released just about one year ago in the in the winter of 1999. And about 38 minutes into the movie, there was a scene where a train is is flying through a town, and in the window of a particular building, you can see a topless woman, and you have to actually freeze frame the VCR because it was exactly two frames out of 110,000 frames in the movie. But sure enough, there was this topless girl, and Disney had to recall 3.4 million copies of the movie because of some animators' prank, and they actually did release a statement saying, "Yep, it's there, and yep, we're sorry, and yep, we're going to recall the movie because this is supposed to be for kids."
+I have, all in the name of research. I've spent some time on this. Well, I can give you one case where absolutely there was an image, and that's the movie called The Rescuers, which was released originally in 1977, but was re-released just about one year ago in the winter of 1999. And about 38 minutes into the movie, there was a scene where a train is is flying through a town, and in the window of a particular building, you can see a topless woman, and you have to actually freeze frame the VCR because it was exactly two frames out of 110,000 frames in the movie. But sure enough, there was this topless girl, and Disney had to recall 3.4 million copies of the movie because of some animators' prank, and they actually did release a statement saying, "Yep, it's there, and yep, we're sorry, and yep, we're going to recall the movie because this is supposed to be for kids."
 
 [01:28:36] Art Bell:  
 And I wonder if the animator is still at Disney.
@@ -1250,7 +1250,7 @@ Most of them were were caught before. You know, they're in the stores, but hadn'
 But you think the other ones with the subliminal sex messages and the The extra parts on Robert on the Rabbit and so forth. What about those?
 
 [01:29:18] Richard Roeper:  
-I think in I think in Who Framed Roger Rabbit that some of the early laserdisc versions you did see Jessica Rabbit perhaps forgetting to wear her underwear. If you're kidding, I think that actually did happen. Although in the in the later versions that that image is erased. The movie The Little Mermaid. There's a lot of controversy about the minister who performs a wedding between the characters of Prince Eric and Ursula. And some people say that the minister at some point actually looks as if he's becoming physically aroused himself. I say that it's actually his knees that were looking. Those are his knees sticking out from under his tunic. So, but there were a lot of religious groups that said no, no, no, Disney's trying to get away with something here. Same thing with the movie The Lion King. Some people say that you can actually see the letters S E X appearing in a cloud of dust at one point.
+I think in I think in Who Framed Roger Rabbit that some of the early laserdisc versions you did see Jessica Rabbit perhaps forgetting to wear her underwear. If you're kidding, I think that actually did happen. Although in the later versions that that image is erased. The movie The Little Mermaid. There's a lot of controversy about the minister who performs a wedding between the characters of Prince Eric and Ursula. And some people say that the minister at some point actually looks as if he's becoming physically aroused himself. I say that it's actually his knees that were looking. Those are his knees sticking out from under his tunic. So, but there were a lot of religious groups that said no, no, no, Disney's trying to get away with something here. Same thing with the movie The Lion King. Some people say that you can actually see the letters S E X appearing in a cloud of dust at one point.
 
 [01:30:11] Unknown Speaker 4:  
 Oh.
@@ -1325,13 +1325,13 @@ Yeah, the Wizard of Oz, and
 Another could be wrong without other than the witch getting crunched under the house.
 
 [01:33:18] Richard Roeper:  
-Yeah, unfairly, you know that witch has been unfairly maligned all these years. Well, the Wizard of Oz is, of course, you know, a beloved film, but also kind of a cult film. There are people who who own copies of that movie and study it very, very closely. And there was a there was a story going around, and still goes around, that that that that one of the Munchkin actors hired by the Wizard of Oz hanged himself, himself, committed suicide, and that there's actually a scene where you could see him dangling from a tree. The reality is,
+Yeah, unfairly, you know that witch has been unfairly maligned all these years. Well, the Wizard of Oz is, of course, you know, a beloved film, but also kind of a cult film. There are people who who own copies of that movie and study it very, very closely. And there was a story going around, and still goes around, that that that that one of the Munchkin actors hired by the Wizard of Oz hanged himself, himself, committed suicide, and that there's actually a scene where you could see him dangling from a tree. The reality is,
 
 [01:33:52] Art Bell:  
 Yeah, right. I mean, even if that happened, like they're going to really include that in the film,
 
 [01:33:57] Richard Roeper:  
-Exactly. I mean, you know, something so so sick happened where the munchkin would hang himself from a from a tree. You'd think they'd say cut and you know let Judy Garland go back to her trailer and have a quick drink and try to get over it.
+Exactly. I mean, you know, something so so sick happened where the munchkin would hang himself from a tree. You'd think they'd say cut and you know let Judy Garland go back to her trailer and have a quick drink and try to get over it.
 
 [01:34:07] Art Bell:  
 That's right.
@@ -1724,13 +1724,13 @@ That that really is. Also, in San Antonio, there's also a story about the donkey
 Really. It's
 
 [01:53:16] Caller 8:  
-Honestly this is I I we were I was never able to get a hold of the number to find out what it was, but apparently there's also a donkey lady in the San Antonio area, and that that goes along with the urban legend of the train tracks and putting the talcum powder on the train tracks. But what actually is with the with the tracks is it's gravity that's pulling you, because it is at a slight slope. Well,
+Honestly this is I I we were I was never able to get a hold of the number to find out what it was, but apparently there's also a donkey lady in the San Antonio area, and that that goes along with the urban legend of the train tracks and putting the talcum powder on the train tracks. But what actually is with the tracks is it's gravity that's pulling you, because it is at a slight slope. Well,
 
 [01:53:40] Art Bell:  
 How about the story of the talcum powder on the back of the cars with the kids' handprints?
 
 [01:53:44] Caller 8:  
-Well, we did put the talcum powder on the cars. I have actually been out to the out to the tracks. We did put the powder out.
+Well, we did put the talcum powder on the cars. I have actually been out to the tracks. We did put the powder out.
 
 [01:53:50] Art Bell:  
 You've done this?
@@ -2295,7 +2295,7 @@ Right now.
 Right now. There's coyotes probably scattering.
 
 [02:18:20] Art Bell:  
-Ha ha ha! Yeah. Probably because there's no there's no glass left in the phone booth.
+Ha ha ha! Yeah. Probably because there's no glass left in the phone booth.
 
 [02:18:25] Chad Martin:  
 No.
@@ -2511,7 +2511,7 @@ When I look-when I go there? Yeah. I usually I just tell people I'm going to the
 No, no, no. I mean, when when somebody calls you on the phone and they say, “I’ve heard this is a phone booth out in the middle of the desert, out in the middle of nowhere. Where is it really?” You tell them, right?
 
 [02:27:29] Chad Martin:  
-Oh yes, I describe the surroundings, and they're just they're just blown away.
+Oh yes, I describe the surroundings, and they're just blown away.
 
 [02:27:33] Art Bell:  
 Well, suppose somebody were to decide to come and actually see you, meet you.
@@ -2991,7 +2991,7 @@ Yeah.
 C k o n. Right. Press link of the American Indian Program website.
 
 [02:52:08] Caller 14 (Dave):  
-And there's a and there's the website addresses follow. Did did that come through on the, on the fax?
+And there's a and there's the website addresses follow. Did did that come through on the fax?
 
 [02:52:13] Art Bell:  
 It's hard to read.
@@ -3047,7 +3047,7 @@ They would never. That's the worst PR move you you know you could ever make.
 Oh, I couldn't agree more with you, and and it's saying something about NASA's going through some kind of change.
 
 [02:53:38] Caller 14 (Dave):  
-Yep, something's up there. Unless you know they're just so completely dumbfounded that they have to they have to find you know someone to help them out. Obviously, right?
+Yep, something's up there. Unless you know they're just so completely dumbfounded that they have to find you know someone to help them out. Obviously, right?
 
 [02:53:47] Art Bell:  
 I would say this is the rough equivalent of a police department with a murder they cannot solve picking up the phone and calling a psychic.

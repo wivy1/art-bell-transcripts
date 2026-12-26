@@ -52,7 +52,7 @@ Let me divide it this way. Before 1952, I don't believe that any of the sighting
 All right, is that what it is, Stan? Is it is it actually anti gravity? And I guess I've got to have you explain it again. If it's anti gravity, can you explain how it how it works? Can you again? Remember, we're just poor lay people.
 
 [00:15:56] Stan Deyo:  
-All right. Two things. When I first started this, I was designing an aircraft which used air that had been slightly heated in temperature, well heated a lot, and had electric current running through it over the top of the saucer shape, and this caused the air to move in a in a tight pattern around the craft and up to the core and swirl like a bumblebee. It's like instead of having a propeller, you have electrons moving the air around the craft. Now that's an aircraft. Later developments, or in fact the earlier developments, I didn't know about the time in the U.S. research had developed some very complex toroidal coils, ring-shaped, smoke ring-shaped, flat coils. They look somewhat like the Pharaoh's headband, if you can remember that way. They've got the little stripes running around the headband of the Pharaoh's little ring that he used to wear on his head.
+All right. Two things. When I first started this, I was designing an aircraft which used air that had been slightly heated in temperature, well heated a lot, and had electric current running through it over the top of the saucer shape, and this caused the air to move in a tight pattern around the craft and up to the core and swirl like a bumblebee. It's like instead of having a propeller, you have electrons moving the air around the craft. Now that's an aircraft. Later developments, or in fact the earlier developments, I didn't know about the time in the U.S. research had developed some very complex toroidal coils, ring-shaped, smoke ring-shaped, flat coils. They look somewhat like the Pharaoh's headband, if you can remember that way. They've got the little stripes running around the headband of the Pharaoh's little ring that he used to wear on his head.
 
 [00:16:51] Art Bell:  
 Yes.
@@ -337,7 +337,7 @@ Okay, the ones that we have made are in two categories: aircraft which move the 
 Well, let me try this. What are these craft capable of? What speeds can they attain? Can they leave the atmosphere without a problem and so forth?
 
 [00:47:36] Stan Deyo:  
-The later craft, the electromagnetic one, yes, they can. Ones they can leave the atmosphere. The ones I was designing were limited to atmospheric flight. The later stuff that I was shown and later studied could do things that probably the Philadelphia experiment touched upon, where you can actually gate between two areas in a very short space of time, almost like dimensional jumping. Again, I'm not an expert in that area. I only know what I saw in the in the assembly area and the papers that I was asked to read on the subject at that time.
+The later craft, the electromagnetic one, yes, they can. Ones they can leave the atmosphere. The ones I was designing were limited to atmospheric flight. The later stuff that I was shown and later studied could do things that probably the Philadelphia experiment touched upon, where you can actually gate between two areas in a very short space of time, almost like dimensional jumping. Again, I'm not an expert in that area. I only know what I saw in the assembly area and the papers that I was asked to read on the subject at that time.
 
 [00:48:12] Art Bell:  
 Is this kind of a bending of space or a jumping across, or how would you describe it?
@@ -877,7 +877,7 @@ Is that ozone that enters the layer then?
 I'm not really sure. I know that up until 50 years ago, there there wasn't any problem with it. There wasn't any global warming, and mass production of air conditioning started about 50 ago, and Benning started venting,
 
 [01:29:18] Art Bell:  
-And the problem has been measurably larger. Absolutely, in that period of in that period of time. So you don't think it's a bunch of ideological baloney. You think it is a real danger.
+And the problem has been measurably larger. Absolutely, in that period of time. So you don't think it's a bunch of ideological baloney. You think it is a real danger.
 
 [01:29:30] Pat:  
 Absolutely, because you can imagine just one carbon atom can can. They don't know how long it stays up there before it's destroyed itself. There could be carbon atoms at work that were put up there in the 1950s, still to this day.
@@ -1313,7 +1313,7 @@ Yeah, guys like that really make me sick.
 I know.
 
 [02:09:30] Caller 17 (Charlie):  
-Well, you know, you're, and I understand where these guys are coming from. If you want to, if you want to sell books, you want to be known, you can't get on the radio and say, you know.
+Well, you know, you're, and I understand where these guys are coming from. If you want to sell books, you want to be known, you can't get on the radio and say, you know.
 
 [02:09:41] Art Bell:  
 You know what? He wasn't pumping his book at all. As a matter of fact, he didn't. Let me tell you, Charlie. No, let me tell you, so that you really do understand. He didn't give out any address to buy any of his books. He didn't give out any numbers. He didn't even know he was going to go on the air.
@@ -1880,7 +1880,7 @@ Toughest or best?
 Toughest and best.
 
 [02:43:06] Art Bell:  
-Well, I don't think that's a I don't think that's a good question with regard to quarterbacks. Okay. I think just best, and I think the answer is Joe Montana.
+Well, I don't think that's a good question with regard to quarterbacks. Okay. I think just best, and I think the answer is Joe Montana.
 
 [02:43:16] Caller 25:  
 I agree. Thank you, Art.

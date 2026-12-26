@@ -2226,7 +2226,7 @@ Well, I think that we should do something like that. I'm willing to get it off, 
 Well, what you've got to do if you want to do that is to begin an organization.
 
 [01:51:28] Caller 21:  
-Right. Well, I'll fax you, you know, my number and stuff, and maybe you'll be willing to, you know, bring this, you know, to your to your listeners. And let me see if any feedback, good feedback, is coming back from any of the listening audience, because if Linda goes up there, it's going to be disaster. Probably winding up in a revolution and us losing it all.
+Right. Well, I'll fax you, you know, my number and stuff, and maybe you'll be willing to, you know, bring this, you know, to your listeners. And let me see if any feedback, good feedback, is coming back from any of the listening audience, because if Linda goes up there, it's going to be disaster. Probably winding up in a revolution and us losing it all.
 
 [01:51:50] Art Bell:  
 Tell me something. Have you talked to Linda and tried to talk her out of this?
@@ -2280,7 +2280,7 @@ Yeah, I wanted to make a comment on gun control.
 Yes.
 
 [01:53:29] Caller 22 (Gary):  
-But a but a quick comment before that about that question you had while you were talking to Preston Nichols. The Eldridge could easily have generated the power that Al Bielek was talking about because it was working off of Tesla's black box theory, which I've actually seen the guts of a copy of the black box. There's a guy up here in the Seattle area who has the patent for.
+But a quick comment before that about that question you had while you were talking to Preston Nichols. The Eldridge could easily have generated the power that Al Bielek was talking about because it was working off of Tesla's black box theory, which I've actually seen the guts of a copy of the black box. There's a guy up here in the Seattle area who has the patent for.
 
 [01:53:56] Art Bell:  
 Well, sir, at best, it is a dispute about a rather small or significant technical detail, but not about the larger project itself.
@@ -3307,7 +3307,7 @@ I would really appreciate it if you would ask those folks out there if they thin
 Okay.
 
 [02:41:37] Caller 40 (Larry):  
-I just, I just think you might get some interesting responses. I think a lot of people think of the Bible as nothing but a sort of a sanctimonious bunch of fairy tales or something, and I just thought it might be kind of interesting. It might get people to thinking that there might be some answers in that book to our problems that we're facing,
+I just think you might get some interesting responses. I think a lot of people think of the Bible as nothing but a sort of a sanctimonious bunch of fairy tales or something, and I just thought it might be kind of interesting. It might get people to thinking that there might be some answers in that book to our problems that we're facing,
 
 [02:41:54] Art Bell:  
 All right,
@@ -3347,7 +3347,7 @@ Correct.
 You both are on the.
 
 [02:43:02] Caller 41:  
-One thing to let you know, Art. If you contact Larry Pratt at our office in Washington, he'll be glad to come on your on your show.
+One thing to let you know, Art. If you contact Larry Pratt at our office in Washington, he'll be glad to come on your show.
 
 [02:43:11] Art Bell:  
 I'd love to have him, and so.
@@ -3430,7 +3430,7 @@ You're going to use the same analogy. You're going to use it throughout.
 What I'm saying is that what I'm saying is that you guys do not understand the Second Amendment. That's all I'm saying. And we in the courts, the courts have said it.
 
 [02:45:54] Caller 41:  
-The right of the citizens are the militia as a whole. The right of the individual private citizen. If you look over in the if you look over in the legal definitions of the militia, the militia is any able-bodied male between the ages of 17 and 45 who is not an elected official or a member of the military.
+The right of the citizens are the militia as a whole. The right of the individual private citizen. If you look over in the legal definitions of the militia, the militia is any able-bodied male between the ages of 17 and 45 who is not an elected official or a member of the military.
 
 [02:46:15] Caller 38 (Charlie, Big C):  
 When Oswald took that gun and pointed it at John Kennedy's head, was he part of the militia? When when when Robert Kennedy was shot after the victory celebration, was was that was that guy part of the militia?

@@ -910,7 +910,7 @@ But I do believe that the freemen have, you know, they nobody can sit here and t
 Well, if a lot of people felt that point had been reached, then I would think the militias, which consider themselves, I'm sure, the point guys in the watchfulness over the government, would have been rushing in, and they're not.
 
 [01:13:48] Caller 16 (Tim):  
-Well, it's not it's not for them to decide when the point has been reached. It's for each. I believe it's for each individual person has to decide for himself.
+Well, it's not for them to decide when the point has been reached. It's for each. I believe it's for each individual person has to decide for himself.
 
 [01:13:56] Art Bell:  
 Yes, sir. But my point was that if many such decisions had already been made, then surely the militias, which are the point guys in watchfulness, would be rushing to the assistance of these freemen, so-called.
@@ -928,7 +928,7 @@ Yeah, I think they should, and I think they will be. And as far as what gives th
 Well, well, all right. Then, what do you, what do you have to say about this? That then other people, groups, or individuals, at the point of a gun or the threat of a bomb or whatever it is, will demand their various little demands before they are taken in front of a court for judgment. You think that's okay? That that would begin to happen generally?
 
 [01:15:52] Caller 16 (Tim):  
-Well, it may or may not begin to happen generally. If it does, obviously, or I think by by course, the authorities, the law enforcement, are going to take each each situation case by case, and if if if they have the if the situation allows them to take the person into custody without giving them their say, that they're going to do that. If they're in a situation like this, where it saves everybody a lot of trouble by letting them say what they want to say, then they'll let them have their say. I think it's a it's a case by case type thing.
+Well, it may or may not begin to happen generally. If it does, obviously, or I think by by course, the authorities, the law enforcement, are going to take each each situation case by case, and if if if they have the if the situation allows them to take the person into custody without giving them their say, that they're going to do that. If they're in a situation like this, where it saves everybody a lot of trouble by letting them say what they want to say, then they'll let them have their say. I think it's a case by case type thing.
 
 [01:16:30] Art Bell:  
 All right, sir. If there the Atlantic the the Olympics are coming up in Atlanta.
@@ -1811,7 +1811,7 @@ Yeah, but they're ugly-looking to make them look cheaper, to make it to give the
 Mm-hmm.
 
 [02:17:02] Caller 33:  
-And I just I just noticed them about a week ago in a bank. You know, when you pulled them, these things just came out. When you pulled them, it's all white in there, you know.
+And I just noticed them about a week ago in a bank. You know, when you pulled them, these things just came out. When you pulled them, it's all white in there, you know.
 
 [02:17:13] Art Bell:  
 Yes.
@@ -2087,7 +2087,7 @@ Wow.
 It was just the most beautiful thing you could ever imagine.
 
 [02:30:30] Art Bell:  
-Sort of a sort of a soul hotel.
+Sort of a soul hotel.
 
 [02:30:32] Caller 38 (Sierra):  
 Yeah, yeah. There you go. And the people there, it was just a place of tranquility, of pure love, peace.
@@ -2599,7 +2599,7 @@ Yeah, I can see that. Well, it's too bad. I think it'd be it'd be really nice. S
 That's right.
 
 [03:09:13] Caller 44 (Joe):  
-I don't know how in the world I'd get that, but it's a it's a pretty interesting rendition.
+I don't know how in the world I'd get that, but it's a pretty interesting rendition.
 
 [03:09:18] Art Bell:  
 It is indeed.

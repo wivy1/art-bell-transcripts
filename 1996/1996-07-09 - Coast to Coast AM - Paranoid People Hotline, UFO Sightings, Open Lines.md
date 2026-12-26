@@ -724,7 +724,7 @@ So what does that mean? You've got to eat chopped salads and stuff.
 Well, people who eat chopped salad don't get well. But there are.
 
 [00:49:59] Art Bell:  
-So what do you have to what do you have to eat to get well?
+So what do you have to eat to get well?
 
 [00:50:02] Caller 10 (Terrence):  
 Grains and vegetables, beans and seaweed. Beans and seaweed. A little fruit. More salt, less liquid. Works every time.
@@ -1592,7 +1592,7 @@ No, what did I miss?
 You miss the alternative to holding your nose and voting for Bob Dole.
 
 [01:20:37] Art Bell:  
-Oh no! Wait a minute. No, no, I did watch some of it. I'm sorry, I did watch some of it. As a matter of fact, but when I watched, I watched for about an hour and a half, and it was all procedural stuff early on. You know, in the in the nominating process, and it was it was kind of boring. You know, they were just
+Oh no! Wait a minute. No, no, I did watch some of it. I'm sorry, I did watch some of it. As a matter of fact, but when I watched, I watched for about an hour and a half, and it was all procedural stuff early on. You know, in the nominating process, and it was it was kind of boring. You know, they were just
 
 [01:20:59] Caller 23 (Chris):  
 Right. Well, Harry Browne's acceptance speech just converted me right straight to libertarian. He's backing everything that the Republicans said they were going to do and didn't, and all the things that need to be done.
@@ -2753,7 +2753,7 @@ Right, and you had said you had gestured. Just think about the people in the tai
 Yep.
 
 [02:05:19] Caller 35:  
-And you know, this was a this was a this was this happened Memorial Weekend, right? And now two people have died from something. The plane that took off was either a Delta plane or a was Delta or an or an American plane because they have the same colors. And well,
+And you know, this was a this was a this was this happened Memorial Weekend, right? And now two people have died from something. The plane that took off was either a Delta plane or a was Delta or an American plane because they have the same colors. And well,
 
 [02:05:36] Art Bell:  
 There was a TWA aircraft with a lesser problem, but Delta is the one that.

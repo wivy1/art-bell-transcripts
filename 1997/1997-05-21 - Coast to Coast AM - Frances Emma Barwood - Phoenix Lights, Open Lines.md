@@ -749,7 +749,7 @@ Contact Frances Barwood. She needs the support.
 I'll do it.
 
 [00:54:44] Art Bell:  
-All right. Thank you. Thank you very much. And you're actually in the in the phone book in Phoenix, Frances?
+All right. Thank you. Thank you very much. And you're actually in the phone book in Phoenix, Frances?
 
 [00:54:49] Frances Emma Barwood:  
 Yes, I am.
@@ -1736,7 +1736,7 @@ I watch the live council meetings here in Phoenix.
 Right.
 
 [02:00:26] Caller 15:  
-It's like it's like a not so well directed episode of One Flew Over the Cuckoo's Nest. These people are brain dead from the. It's just it's really frustrating. It's laughable.
+It's like a not so well directed episode of One Flew Over the Cuckoo's Nest. These people are brain dead from the. It's just it's really frustrating. It's laughable.
 
 [02:00:37] Art Bell:  
 Well, you've seen Frances, I take it, then live on TV,
@@ -1901,7 +1901,7 @@ And conduct unbecoming an officer.
 Oh, that'll get you bad conduct.
 
 [02:11:10] Caller 16 (John):  
-And she also says that she has a child from a lieutenant. Actually, it's a major, major in the in the Air Force, who has her baby, and she's not being charged with adultery.
+And she also says that she has a child from a lieutenant. Actually, it's a major, major in the Air Force, who has her baby, and she's not being charged with adultery.
 
 [02:11:25] Art Bell:  
 I appreciate the call, sir. Thank you. Well, there you're talking about an officer and an officer, but those other charges that you detailed are very serious, and that'll probably, well, you know, something like that could earn you time in Leavenworth or something, you know, if if you were convicted. I don't know. I have had reservations about women in the military, bearing in mind my own mom was. I've had reservations about women in the active military, and how hypocritical I'm sure you would say, in view of the fact that my own mom was a Marine. But I do have reservations. I knew this was coming. I talked about this two years ago, three years ago. West of the Rockies, you're on the air. Good morning.

@@ -65,7 +65,7 @@ Yes, I'd like to tell her about this interesting thing that about three years ag
 Right.
 
 [00:04:28] Caller 2:  
-And this bright light was sitting there, you know, just moving in the westerly direction, and it and it just continued to move. And people around that block saw this or heard the noise. They didn't see the light, but they heard the noise in their house. And my nieces went running in the house, you know, real fast. They were just terrified, and it took them about oh gosh, I don't know, three or four hours to calm down. And my sister said that she said that the dogs were barking, and you know, this weird sound was just really all over the house. And then and then all of a sudden, the bright light left them alone, and you know, it just it just went on.
+And this bright light was sitting there, you know, just moving in the westerly direction, and it and it just continued to move. And people around that block saw this or heard the noise. They didn't see the light, but they heard the noise in their house. And my nieces went running in the house, you know, real fast. They were just terrified, and it took them about oh gosh, I don't know, three or four hours to calm down. And my sister said that she said that the dogs were barking, and you know, this weird sound was just really all over the house. And then and then all of a sudden, the bright light left them alone, and you know, it just went on.
 
 [00:05:07] Art Bell:  
 All right, thank you very much. There's another one. I I just I have no idea what to do with stories.

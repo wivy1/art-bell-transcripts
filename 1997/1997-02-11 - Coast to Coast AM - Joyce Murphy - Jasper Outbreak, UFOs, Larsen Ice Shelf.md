@@ -1696,7 +1696,7 @@ Yes,
 You should have asked her if she had any information about that UFO sighting in Wilmington.
 
 [01:37:06] Art Bell:  
-You know, no. Well, the UFO sighting in Wilmington, and then the falling from the sky of a of a 1950s automobile. I've yet to follow up on that one that occurred just before I went on vacation. I'll see if I can make some calls tomorrow on that.
+You know, no. Well, the UFO sighting in Wilmington, and then the falling from the sky of a 1950s automobile. I've yet to follow up on that one that occurred just before I went on vacation. I'll see if I can make some calls tomorrow on that.
 
 [01:37:21] Caller 13:  
 That would have been something. I'm here in Orange County.

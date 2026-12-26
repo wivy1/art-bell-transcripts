@@ -2417,7 +2417,7 @@ you know.
 Are there any tropical? There's of course no tropical areas of Canada, but Vancouver, I suppose.
 
 [02:17:07] Caller 27 (Mike):  
-Yeah, then some parts of some parts of Vancouver and Alberta, they get like there's badlands.
+Yeah, then some parts of Vancouver and Alberta, they get like there's badlands.
 
 [02:17:17] Art Bell:  
 Somewhat, somewhat, somewhat temperate. Anyway,
@@ -2483,7 +2483,7 @@ Yeah,
 Well, these in the movies, these are exactly the people that get destroyed by beams.
 
 [02:19:09] Caller 28:  
-Well, that's when I started getting scared. I go, well, said my buddy, we better get back in the car. Let's go somewhere more more lit up because it was like all dark and stuff. We get to we get to lit up area, and we're watching this, and one goes out, and another one lights up right above it, really bright, right over the water. We see smoke. “What’s that?” We looked at each other. Went, “Flares.”
+Well, that's when I started getting scared. I go, well, said my buddy, we better get back in the car. Let's go somewhere more more lit up because it was like all dark and stuff. We get to lit up area, and we're watching this, and one goes out, and another one lights up right above it, really bright, right over the water. We see smoke. “What’s that?” We looked at each other. Went, “Flares.”
 
 [02:19:31] Art Bell:  
 Flares.

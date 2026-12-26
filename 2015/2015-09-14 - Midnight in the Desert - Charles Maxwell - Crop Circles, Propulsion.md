@@ -284,7 +284,7 @@ It applies to the crop, yes. But you could, I mean, theoretically, you could, yo
 Well, then it's been woefully overdone. We've six and a half billion people on the planet.
 
 [00:38:25] Charles Maxwell:  
-Yeah, yeah, exactly. But that's why it's so interesting. You see, if we can find something that gives us an edge, where perhaps we can grow crops for you know easier, we can guarantee we can make some dent in the in the growing food.
+Yeah, yeah, exactly. But that's why it's so interesting. You see, if we can find something that gives us an edge, where perhaps we can grow crops for you know easier, we can guarantee we can make some dent in the growing food.
 
 [00:38:40] Art Bell:  
 We're going to need it.
@@ -929,7 +929,7 @@ That's right.
 Yes.
 
 [01:26:16] Charles Maxwell:  
-Yeah. Yeah. That was really interesting. Unfortunately, because it was in this, that's a Chilbolton formation as well, or that part of the of the world. So I'm afraid to say I don't have a lot of data on that one. It did come down, I think, about ten years ago. And so rather than put my foot in it, I'm just going to. I don't have enough kind of empirical data about what the layer that crop circle was. But off the top of my head, based on the ASCII disc, I have I have serious questions as to the legitimacy of that circle. I'm afraid.
+Yeah. Yeah. That was really interesting. Unfortunately, because it was in this, that's a Chilbolton formation as well, or that part of the world. So I'm afraid to say I don't have a lot of data on that one. It did come down, I think, about ten years ago. And so rather than put my foot in it, I'm just going to. I don't have enough kind of empirical data about what the layer that crop circle was. But off the top of my head, based on the ASCII disc, I have I have serious questions as to the legitimacy of that circle. I'm afraid.
 
 [01:26:53] Art Bell:  
 All right, all right. You're on the air with Charles Maxwell. Hello.
@@ -1198,7 +1198,7 @@ Oh no. They are ways to communicate with agents in the field. You know, like CIA
 Right, I remember hearing those.
 
 [01:41:43] Art Bell:  
-Yes, uh huh. So that's a that's a way of communicating a cipher code.
+Yes, uh huh. So that's a way of communicating a cipher code.
 
 [01:41:50] Caller 11 (Steve):  
 So it wasn't a mystery after all. I always heard it was a mystery. Nobody knew what it was.

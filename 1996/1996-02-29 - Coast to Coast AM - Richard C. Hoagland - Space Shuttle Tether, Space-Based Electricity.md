@@ -272,7 +272,7 @@ So these satellites, but they're connected by this wire, right?
 So the satellite would trail.
 
 [00:16:26] Richard C. Hoagland:  
-Exactly. So what happens is it's kind of a happy medium, there's some kind of averaging going on. So there's going to be a force in the tether. All right, the shuttle is pulling the satellite along, you know, faster than its higher orbit would normally allow, and the tether satellite is slowing the shuttle down a little bit, so it's moving a little slower at that 12-mile altitude than the than the lower orbit would allow.
+Exactly. So what happens is it's kind of a happy medium, there's some kind of averaging going on. So there's going to be a force in the tether. All right, the shuttle is pulling the satellite along, you know, faster than its higher orbit would normally allow, and the tether satellite is slowing the shuttle down a little bit, so it's moving a little slower at that 12-mile altitude than the lower orbit would allow.
 
 [00:16:51] Art Bell:  
 It's actually putting a drag on the shuttle, right?
@@ -353,7 +353,7 @@ Mm-hmm. Well, let me leap to the kind of interesting thing that Bruce DePalma se
 Of course,
 
 [00:24:07] Richard C. Hoagland:  
-You begin to wonder about even the most innocuous and apparently innocently sounding experiments, and you begin to see a pattern of things that don't quite add up. And I was not going to mention this until the end of the of our of our time together, but according to Dr. DePalma, first of all, let me tell you who Dr. DePalma is. Bruce DePalma is the inventor of the N Machine, a former MIT and Harvard physicist who is now operating his own laboratory in New Zealand because he felt that he couldn't really continue these experiments on U.S. soil.
+You begin to wonder about even the most innocuous and apparently innocently sounding experiments, and you begin to see a pattern of things that don't quite add up. And I was not going to mention this until the end of the of our time together, but according to Dr. DePalma, first of all, let me tell you who Dr. DePalma is. Bruce DePalma is the inventor of the N Machine, a former MIT and Harvard physicist who is now operating his own laboratory in New Zealand because he felt that he couldn't really continue these experiments on U.S. soil.
 
 He has been investigating a technology based on the work of Michael Faraday. Michael Faraday is another one of those giants, along with James Clerk Maxwell, to whom we owe the modern world. It was Michael Faraday in 1837 who basically built the world's first electric generator, a DC generator, and it is that technology that we are going to invoke later in the evening in terms of explaining what may have happened to this satellite.
 

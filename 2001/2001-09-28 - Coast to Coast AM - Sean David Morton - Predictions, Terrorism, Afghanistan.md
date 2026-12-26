@@ -1217,7 +1217,7 @@ Actually, this was very funny because I was talking to she made a very funny jok
 Yes.
 
 [02:00:45] Sean David Morton:  
-And have you seen the have you seen the picture that's been going around on the internet of the design for the new World Trade Center?
+And have you seen the picture that's been going around on the internet of the design for the new World Trade Center?
 
 [02:00:53] Art Bell:  
 Oh yes. Yes, the three is it three or four towers?

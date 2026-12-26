@@ -286,7 +286,7 @@ And so, you know, we are our biological clocks are set up for you know time. Thi
 [00:28:17] Michael Newton:  
 So
 
-You know we're geared to this, Art, but the truth is that when we are spirits and in the in the spirit world, time is used as a tool for lesson learning. Some of the more profound thinkers tell us that our reality is not reality at all. It is that spirit when we are in a spiritual state that is true reality, and and I'm sure there have been people on your show who've talked about the Australian Aborigine who believe that a dream time is what is real,
+You know we're geared to this, Art, but the truth is that when we are spirits and in the spirit world, time is used as a tool for lesson learning. Some of the more profound thinkers tell us that our reality is not reality at all. It is that spirit when we are in a spiritual state that is true reality, and and I'm sure there have been people on your show who've talked about the Australian Aborigine who believe that a dream time is what is real,
 
 [00:28:48] Art Bell:  
 And
@@ -418,7 +418,7 @@ Well, I think we talked a little about that. We didn't get into hell and the dev
 Yes.
 
 [00:44:04] Michael Newton:  
-So you know there are all sorts of ways in which there is a balancing of the of the scales of justice here, but it's not done by sending us to a place of hellfire and damnation.
+So you know there are all sorts of ways in which there is a balancing of the scales of justice here, but it's not done by sending us to a place of hellfire and damnation.
 
 [00:44:16] Art Bell:  
 All right, love seems a very, very important part of being here on Earth. Maybe even a big reason for it.
@@ -709,7 +709,7 @@ Oh, that's right. What was the name of that? Um, uh-
 Oh, that second movie?
 
 [01:04:47] Art Bell:  
-No, no, no. The one with the, with the prosecutor. I, I saw that not long ago.
+No, no, no. The one with the prosecutor. I, I saw that not long ago.
 
 [01:04:51] Michael Newton:  
 Yeah, that was- Rip Torn was in that one, and he and then there was Lee Grant, and I think it's called was called "Defending Your Life."

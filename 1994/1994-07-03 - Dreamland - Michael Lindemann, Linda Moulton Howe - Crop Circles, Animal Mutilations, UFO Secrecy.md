@@ -236,7 +236,7 @@ You're quite right. There's no question. Part of it is momentum, Art. Part of it
 
 And back when, for example, the alleged Aurora spy plane was, became a priority project, back in those days, the, the Soviet Union was very much a formidable enemy, and the idea of a new supersonic or super high speed hypersonic plane was a very good idea, or at least a feasible idea.
 
-Today, we have to say maybe that plane is anachronistic, but I'm not so sure. And we should be, bear in mind, too, that that plane officially does not exist, and yet all of the major aerospace books or magazines in the English language say it does. The U.S. Geological Survey says it does because they can track its movements on their, on their seismographs. Many professional plane spotters say it does. This is a plane which officially doesn't exist. In fact, the Air Force has said vehemently time and again, not only have we not built it, we don't know how. So please, you know, leave it alone.
+Today, we have to say maybe that plane is anachronistic, but I'm not so sure. And we should be, bear in mind, too, that that plane officially does not exist, and yet all of the major aerospace books or magazines in the English language say it does. The U.S. Geological Survey says it does because they can track its movements on their seismographs. Many professional plane spotters say it does. This is a plane which officially doesn't exist. In fact, the Air Force has said vehemently time and again, not only have we not built it, we don't know how. So please, you know, leave it alone.
 
 Only a few weeks ago, CIA Director Woolsey said at a, at a university in Kansas, asked by someone in the audience, "What about the Aurora?" He said, "Not only does no, nothing called the Aurora exist, nothing like that in concept exists."
 
@@ -279,7 +279,7 @@ He heads up the 2020 Group. His name is Michael Lindemann, and we're talking abo
 [00:27:09] Michael Lindemann:  
 Okay, Art. Just complete that thought real quick. Yes, but the bottom line is the CIA director says categorically it doesn't exist. Everybody else who knows anything says categorically that it does exist. And that is to say, in the civilian sector. The military says flatly it doesn't exist. So we've got this divide here where they say it doesn't exist.
 
-Now, just as a, as a point of reference, we might note that in last week's New York Times, in the Sunday New York Times Magazine, there was an article about Dreamland, dear to your heart, I'm sure, right up there at Area 51.
+Now, just as a point of reference, we might note that in last week's New York Times, in the Sunday New York Times Magazine, there was an article about Dreamland, dear to your heart, I'm sure, right up there at Area 51.
 
 [00:27:39] Art Bell:  
 Yes.
@@ -291,7 +291,7 @@ And where the writer, almost tongue-in-cheek, pointed out that although we've go
 Is- Michael, is a lie told in the cause of national defense a lie or just national defense?
 
 [00:28:14] Michael Lindemann:  
-Well, it is still a lie, and I'll tell you, you know, but it is a lie with a rationale or a lie with an excuse, as it were. Ollie North trotted out his famous thing: "We had to trade off. We had to trade off whether, which was more important, lives or lies." Lives with a B, or lies. He- in defense of his, of his Iran-Contra behavior. Winston Churchill, when he was plotting with Stalin and Roosevelt to defeat Hitler, said, "In, in, in, in wartime, the truth is so important that she must be guarded with a bodyguard of lies."
+Well, it is still a lie, and I'll tell you, you know, but it is a lie with a rationale or a lie with an excuse, as it were. Ollie North trotted out his famous thing: "We had to trade off. We had to trade off whether, which was more important, lives or lies." Lives with a B, or lies. He- in defense of his Iran-Contra behavior. Winston Churchill, when he was plotting with Stalin and Roosevelt to defeat Hitler, said, "In, in, in, in wartime, the truth is so important that she must be guarded with a bodyguard of lies."
 
 Now this is this is the way policy is conducted, and I am not saying that it's always wrong. I am simply saying it is something we must understand. We must factor it in. I'm not pointing a moralistic finger at these people. I'm just saying facts are facts. These people lie for a living.
 
@@ -339,7 +339,7 @@ Well, you know, you wonder how they- I ask the same question about myself, and I
 Maybe they, maybe they look at me and say, "Well, there's a guy helping to muddy the waters. There's a guy with a million stories on the radio, and people to sit back and say, 'Oh, yeah, right.'"
 
 [00:34:25] Michael Lindemann:  
-Exactly, and there's a real- there's a, there's a purpose to that. Now, I will throw out the proposition, which I'm sure we will be able to explore this evening further, and that is that we are being desensitized. That there has been a strategy of what I call containment for going on now 47 years, in which the principal priority was, at all costs, keep the secret.
+Exactly, and there's a real- there's a purpose to that. Now, I will throw out the proposition, which I'm sure we will be able to explore this evening further, and that is that we are being desensitized. That there has been a strategy of what I call containment for going on now 47 years, in which the principal priority was, at all costs, keep the secret.
 
 What we see now, though, is that the containment is disintegrating. People are telling their stories on deathbeds. Deathbed testimony has a certain persuasiveness to it.
 
@@ -590,7 +590,7 @@ But here's the thing. There is a - there's a piece of paper called the Roswell D
 What is it?
 
 [01:01:34] Michael Lindemann:  
-The Roswell Declaration is basically a plea to the Clinton administration to release information about some of the great classic UFO cases, principally Roswell, but also some of the other cases, to declassify certain information that is - that would be in the, in the public interest to come clean on this information and let people know what really happened.
+The Roswell Declaration is basically a plea to the Clinton administration to release information about some of the great classic UFO cases, principally Roswell, but also some of the other cases, to declassify certain information that is - that would be in the public interest to come clean on this information and let people know what really happened.
 
 [01:01:59] Art Bell:  
 How do people get a copy of it?
@@ -834,7 +834,7 @@ And on that, while we're on that subject, Michael, there's a little more breakin
 [01:15:31] Michael Lindemann:  
 Well, to be honest with you, I was not aware of the nuclear weapons issue, but I will say this. It is a truism in today's world that small, easily portable nuclear weapons would be probably the most valuable black market item imaginable, and that there are arsenals of such weapons in the former Soviet states which have not been guarded up to our specs, okay?
 
-And yes, the FBI is interested in this. We might even say desperately interested in this. And yes, our own intelligence agencies. And indeed, I think, in fairness, the governments of the of the former Soviet states are extremely concerned about this. But that the concern alone may not stem the stem the flood.
+And yes, the FBI is interested in this. We might even say desperately interested in this. And yes, our own intelligence agencies. And indeed, I think, in fairness, the governments of the former Soviet states are extremely concerned about this. But that the concern alone may not stem the stem the flood.
 
 [01:16:22] Art Bell:  
 There's something I missed here, Michael. I thought the FBI was a domestic agency.
@@ -886,7 +886,7 @@ Hawthorne, Nevada.
 Hawthorne. Okay, go ahead.
 
 [01:20:00] Caller 3:  
-Well, I just I just heard these numbers, this phone number, and I finally decided to call. I just have one thing I'd like to know, and that is, why do we have to go through - the first time you make a phone call? Why do you have to go through this process?
+Well, I just heard these numbers, this phone number, and I finally decided to call. I just have one thing I'd like to know, and that is, why do we have to go through - the first time you make a phone call? Why do you have to go through this process?
 
 [01:20:22] Art Bell:  
 I'm sorry, I'm not understanding what you mean.
@@ -937,7 +937,7 @@ I'm flattered that you would compare my book with hers. Hers is magnificent.
 Now, Michael, a few years ago, you made a prediction that as E.T. information became analyzed, it would appear that the human race started independently around the globe. It seems like you've been vindicated.
 
 [01:21:28] Michael Lindemann:  
-I'm sorry, I'm not I'm not entirely sure what what you're saying.
+I'm sorry, I'm not entirely sure what what you're saying.
 
 [01:21:32] Art Bell:  
 Try try that question again.
@@ -978,7 +978,7 @@ That's very exciting.
 [01:24:34] Michael Lindemann:  
 Yeah, and what what it says is that we first of all we really don't understand the evolutionary curve that led to our species. It would appear, for example, that Homo sapiens came on the scene rather suddenly, earlier than we thought, and without what we normally would call enough time to get to our very advanced, say, if you want to call us advanced, but we're certainly advanced over Homo erectus. The question is, how did that jump occur?
 
-Now, there are people who say it occurred not as a natural consequence of evolution here on this planet, but as a as a process that was pushed by the intrusion of alien geneticists, if you will, genetic science from off-world.
+Now, there are people who say it occurred not as a natural consequence of evolution here on this planet, but as a process that was pushed by the intrusion of alien geneticists, if you will, genetic science from off-world.
 
 Now, that again, I come back to this concept. We're talking now. We're way out on the lunatic fringe of UFO research. I admit that. I think that we have very little evidence in support of this, but at the same time, we have huge conundrums that have no easy answer. Is it possible that Homo sapiens is at least in part the product of genetic engineering? And the answer there is well, doggone it, just maybe the answer is yes, and we have to take that seriously. Now, for example, we go back to the Sumerians, as I talked earlier.
 
@@ -1030,7 +1030,7 @@ And I was just wondering, like the last caller, a little bit more on your percep
 All right, or your theological background. What kind of clash has occurred for you there personally, Michael?
 
 [01:28:02] Michael Lindemann:  
-Well, I must tell you, in all honesty, it has not confronted my personal theology very much. I, I would like to say, on behalf of all people of religious conviction, that I don't - that whatever we may learn about the truth or the activity of alien intelligence, it will not, in my view, anyway, challenge one bit the basic suppositions of a of a divine creation or a divine creator. I have my own personal convictions about that, and I don't - I have not heard a single thing anywhere in the UFO research data file that has challenged that for me.
+Well, I must tell you, in all honesty, it has not confronted my personal theology very much. I, I would like to say, on behalf of all people of religious conviction, that I don't - that whatever we may learn about the truth or the activity of alien intelligence, it will not, in my view, anyway, challenge one bit the basic suppositions of a divine creation or a divine creator. I have my own personal convictions about that, and I don't - I have not heard a single thing anywhere in the UFO research data file that has challenged that for me.
 
 However, I do think we have some belief systems on this planet which are going to be sorely challenged, and we're going to have to be very, very careful in how we interpret these events. We're going to have to, you know, first of all, we have to recognize that if if there is a God, and I personally believe there is, then then the only God that makes sense to me is a God whose imagination is vastly larger than my own, and the possibilities that that God may may bring forward are possibilities which dwarf my capacity for understanding. And I do not want to stand up and say, "That can't be because my God would never do such a thing."
 
@@ -1309,7 +1309,7 @@ All right, thank you. Yes, we're very well aware of the Portland crop circles, a
 [01:46:53] Michael Lindemann:  
 Yes, we are. But I think it's important to note, first of all, the crop circles have been occurring in this country, in quite a few different states from time to time over the last number of years. It's not just an English phenomenon, of course.
 
-Now we also have to say that we now know from the English experience that some crop circles, including some of the very unusual, large, highly ornate crop formations are hoaxes. It is possible to hoax some of these, but it is also next to impossible, according to our best information, to hoax some of the features of a genuine circle, such as the work of Dr. W. C. Levengood out of Pinelandia Labs, the work that he's done showing the changes in the, in the cell pit structure, showing changes in growth rates, showing in germination rate, various changes, even changes in the electromagnetic behavior of the, of the, of the plant materials. Saying that this is the stuff that can't be hoaxed. It takes real work to test this stuff.
+Now we also have to say that we now know from the English experience that some crop circles, including some of the very unusual, large, highly ornate crop formations are hoaxes. It is possible to hoax some of these, but it is also next to impossible, according to our best information, to hoax some of the features of a genuine circle, such as the work of Dr. W. C. Levengood out of Pinelandia Labs, the work that he's done showing the changes in the cell pit structure, showing changes in growth rates, showing in germination rate, various changes, even changes in the electromagnetic behavior of the, of the, of the plant materials. Saying that this is the stuff that can't be hoaxed. It takes real work to test this stuff.
 
 Now that testing has not been done, to my knowledge, on the Oregon material. But Linda mentioned earlier that she's trying to get some samples. It would be important to find that out.
 
@@ -1341,7 +1341,7 @@ My father was reading to me from a book by a man named George Andrews this after
 Mhm.
 
 [01:48:13] Caller 11 (Mike):  
-And in the book, it states that in a, in a one particular county in Pennsylvania in the 1970s, in a one-year period, there was over 130 UFO sightings where the, there was an association with a, with Bigfoot. Are you familiar with any of this?
+And in the book, it states that in a one particular county in Pennsylvania in the 1970s, in a one-year period, there was over 130 UFO sightings where the, there was an association with a, with Bigfoot. Are you familiar with any of this?
 
 [01:48:30] Michael Lindemann:  
 Well, I, I confess I'm not familiar with the Pennsylvania sightings, but I am very definitely familiar with claims of Bigfoot in association with some UFO sightings. Bigfoot, of course, is another of these extremely strange anomalous occurrences. There's good evidence that there is such a thing as Bigfoot, the Sasquatch up in the Seattle and Northwest area, there, and of course other manifestations of the same phenomenon in other parts of the world, other parts of the country. Native Americans have been reporting this for hundreds of years.
@@ -1405,7 +1405,7 @@ Well, I mean, there has been serious scientific inquiry in Loch Ness, and they'v
 [01:50:29] Michael Lindemann:  
 I don't want to make light of Loch Ness. I personally would be thrilled to bits if the Loch Ness monster exists, and there's a darn good chance it does. Not only there, but in Lake Champlain and in - and the Ogopogo and in some lake up in, I don't know, British Columbia or wherever it is.
 
-It is absolutely likely, Art, that there are lots of bizarre life forms on this planet that we haven't found. Every now and then, something washes up on a, on a beach on some shore of some ocean. We find we - with a whole new class of whale or a whole new class of squid or some other creature we've never seen before. Eels 100 feet long. It's quite possible. I'm not sure, however, that there is any established connection between Loch Ness and UFOs.
+It is absolutely likely, Art, that there are lots of bizarre life forms on this planet that we haven't found. Every now and then, something washes up on a beach on some shore of some ocean. We find we - with a whole new class of whale or a whole new class of squid or some other creature we've never seen before. Eels 100 feet long. It's quite possible. I'm not sure, however, that there is any established connection between Loch Ness and UFOs.
 
 [01:51:08] Art Bell:  
 All right, on the wild card line, you're on the air with Michael Lindemann. Hello, where are you?
@@ -1481,7 +1481,7 @@ On the other hand, we know that the West Coast is a sitting duck for major earth
 All right, Michael. Very quickly, about a minute left. UFO technologies. Going back a call, he wanted your comment on Mark McCandlish and some of what he has to say.
 
 [01:54:50] Michael Lindemann:  
-Actually, I'd like to comment on that in some length. So let's do it after the, after the call - after the break. But I will say very briefly, Mark has alerted me to two important things. Number one, that it is quite probable that our government is in possession of what he refers to as alien replication vehicles. We can say more about that.
+Actually, I'd like to comment on that in some length. So let's do it after the call - after the break. But I will say very briefly, Mark has alerted me to two important things. Number one, that it is quite probable that our government is in possession of what he refers to as alien replication vehicles. We can say more about that.
 
 And he has alerted me to a new generation of lighter-than-air craft that we have built, which have nothing to do with alien technology, but which are mistaken for UFOs. And in particular, for the very large diamond - or not diamond, but triangular-shaped UFOs sighted in the Western states, it may very well be that this is a lighter-than-air conventional technology.
 
@@ -1627,7 +1627,7 @@ All right.
 [02:06:34] Michael Lindemann:  
 Well, the question of dimensions is an important one. It raises all kinds of philosophical as well as physical science level questions that I'm not prepared to answer. Is it possible that they're flitting in and out of dimensions? Sure, it's just as possible that they're doing that as it is that they're traveling through time, which I regard as a possibility. Or that they're using some sort of hyperdrive.
 
-I mean, for heaven's sake, for the last 25 years we've been hearing that the Star Trek people have something that they call warp. And indeed, if we were ever going to really travel around the stars, we would need something like that. Jules Verne, 100 years ago, said we'd be flying through the skies or, you know, traveling in submarines under the, under the ice caps. He was right, as it happens, but that was 100 years ago.
+I mean, for heaven's sake, for the last 25 years we've been hearing that the Star Trek people have something that they call warp. And indeed, if we were ever going to really travel around the stars, we would need something like that. Jules Verne, 100 years ago, said we'd be flying through the skies or, you know, traveling in submarines under the ice caps. He was right, as it happens, but that was 100 years ago.
 
 Now, are we going to come up with this technology? Maybe. Have they come up with it? Quite probably. Does it take them a really long time to come from star A to here? I doubt it. I don't think we would see the numbers we see if it was really a matter of them traveling years and years and years to get here. I think that is extremely improbable. There must be some other way to do it.
 

@@ -176,7 +176,7 @@ This is before the Big Bang. We all believe in our own God. I call I call him th
 Yes.
 
 [00:13:52] Caller 2 (Russ):  
-When the Creator, when the Creator started, he had a thought to create everything from nothing. Now you have to realize in the existence of the Creator, the Creator is surrounded by energy. So when he created, he started with a sphere, an empty sphere, which is our universe, but it was completely empty. The only thing that penetrated that sphere, that bubble, was the energy that surrounded the creator. This energy was a frequency. The frequency, because of the mass of the bubble, compressed, and it compressed and compressed into matter. The matter started to pull towards each other and compress. As the matter started getting more and more dense, it started to create an energy within, and because there was nowhere for the energy to go, it exploded into the Big Bang, and if you think about it, that free energy that you're talking about-if you can compress that matter and get it to the point of explosion, just before the point of explosion, that's where your energy is. Anyway, the big explosion happens. The molting matter blows up and starts in this molting state of, you know, molting matter is blown out into into the bubble, and in its in its molting state, it's like a blob of jello. Finally, it it starts to starts to
+When the Creator, when the Creator started, he had a thought to create everything from nothing. Now you have to realize in the existence of the Creator, the Creator is surrounded by energy. So when he created, he started with a sphere, an empty sphere, which is our universe, but it was completely empty. The only thing that penetrated that sphere, that bubble, was the energy that surrounded the creator. This energy was a frequency. The frequency, because of the mass of the bubble, compressed, and it compressed and compressed into matter. The matter started to pull towards each other and compress. As the matter started getting more and more dense, it started to create an energy within, and because there was nowhere for the energy to go, it exploded into the Big Bang, and if you think about it, that free energy that you're talking about-if you can compress that matter and get it to the point of explosion, just before the point of explosion, that's where your energy is. Anyway, the big explosion happens. The molting matter blows up and starts in this molting state of, you know, molting matter is blown out into into the bubble, and in its molting state, it's like a blob of jello. Finally, it it starts to starts to
 
 [00:15:47] Art Bell:  
 Break up.
@@ -851,7 +851,7 @@ Yeah.
 All right. And your relationship and and okay, I read a little bit about what you're doing, but I guess you're an economist of sorts. Is that?
 
 [00:46:21] George Ure:  
-Well, actually, I'm a I'm a software sales and marketing guru.
+Well, actually, I'm a software sales and marketing guru.
 
 [00:46:26] Art Bell:  
 Okay.
@@ -926,7 +926,7 @@ Okay.
 And these little intelligent agents and spiders can be thought of as the same kind of software critter that the major search engines use to go out and index everything.
 
 [00:49:24] Art Bell:  
-Right. Search engines search the entire web, find websites and descriptions if they can, about what the what the general content is, and then list them on the search engines. But people don't know these search engines. Twenty four hours a day, they're out there scouring the web looking for stuff to list. Is that fair?
+Right. Search engines search the entire web, find websites and descriptions if they can, about what the general content is, and then list them on the search engines. But people don't know these search engines. Twenty four hours a day, they're out there scouring the web looking for stuff to list. Is that fair?
 
 [00:49:44] Clif High:  
 That's correct.
@@ -992,7 +992,7 @@ We'll call it, and it would do a lot of searching on the web and come to conclus
 No, it's more of a data gatherer at that stage. Then our then once the data comes back here in vast quantities, all of which is text, by the way, because we don't care about images, because what we're really after is an emotional quantity here to be able to quantify the emotions with which people might be dealing with a particular subject. And so once that brings back all that that information, then I have all these prolog programs that go through and compare it. That is, compare the words that have been brought back with a much augmented version of the Oxford English Dictionary. I went through a number of years ago for another software project and obtained a copy of 110,000. English word lexicon from Oxford, and I've supplemented that by putting emotional values to the words. Then we then we make these little matrices and make some decisions, and populate it in a sort of a CAD program, and then we make conclusions.
 
 [00:53:35] George Ure:  
-Yeah, let me explain so I can and listeners can visualize it a little bit. What ends up happening is after after Clif deploys the webbots, they send back this huge pile of information, and then what Clif does is he goes through based on timestamps and all the other things involved in this, and builds in three-dimensional model space. If you if you picture a loaf of bread, each slice of bread becomes a layer in what we call model space, and it's actually fairly large. It's what thirty feet or so square. Clif, sixty, sixty. Okay, so so so this model space gives you a way of looking at collections of dots, and as the collections of dots change over time, you see entities. An entity is a collection of dots. Where as you look through this loaf of bread, you'll see maybe halfway down the loaf, all of the dots coalesce into a single area of the of the slice of bread, and over time you can see shifts of language this way.
+Yeah, let me explain so I can and listeners can visualize it a little bit. What ends up happening is after after Clif deploys the webbots, they send back this huge pile of information, and then what Clif does is he goes through based on timestamps and all the other things involved in this, and builds in three-dimensional model space. If you if you picture a loaf of bread, each slice of bread becomes a layer in what we call model space, and it's actually fairly large. It's what thirty feet or so square. Clif, sixty, sixty. Okay, so so so this model space gives you a way of looking at collections of dots, and as the collections of dots change over time, you see entities. An entity is a collection of dots. Where as you look through this loaf of bread, you'll see maybe halfway down the loaf, all of the dots coalesce into a single area of the slice of bread, and over time you can see shifts of language this way.
 
 [00:54:55] Art Bell:  
 Shifts of language.
@@ -1016,7 +1016,7 @@ And we can go on and we can say ultimately get it up to the point where George s
 Now each of those has time quantities because the verbs being used con, stole, and jacked have are an attempt over time to express a different concept in our language. In other words, it's not your father's English anymore. We can no longer speak in the terms that our parents used because it doesn't express for us the immediacy, the emotionalism of the world in which we live in. To say nothing of the fact that technology has changed and new words must come into being. We further must apply to those new words as well as old words, new meaning.
 
 [00:56:18] Art Bell:  
-So you're trying to teach a computer to read the emotional value of the of the return that it gets. With regard,
+So you're trying to teach a computer to read the emotional value of the return that it gets. With regard,
 
 [00:56:28] Clif High:  
 We have succeeded in doing.
@@ -1238,7 +1238,7 @@ I wish I'd known, you know. But of course, would anybody have done anything if s
 Okay, how much how much information did you have about the incident itself?
 
 [01:16:19] Clif High:  
-We had a we had a great deal of information that was meaningless at the time because, for instance, you can turn these dots and you can say to the program, "Show me the geographic layer," and as George said, we saw clouds over Washington, largest cloud over Washington, New York area, and another one over Vegas. Or you could turn it. You could say, show me this particular layer and this kind of layer. We had many details that indicated something was up, and we interpreted them.
+We had a great deal of information that was meaningless at the time because, for instance, you can turn these dots and you can say to the program, "Show me the geographic layer," and as George said, we saw clouds over Washington, largest cloud over Washington, New York area, and another one over Vegas. Or you could turn it. You could say, show me this particular layer and this kind of layer. We had many details that indicated something was up, and we interpreted them.
 
 [01:16:47] Art Bell:  
 Okay, with with the with the Princeton information, they actually graph the noise. You know, if you've ever seen an oscilloscope, for example, graphing a noise floor, they graph the noise floor of the normal random nature of the computers that they've got planted out around the world.
@@ -1277,7 +1277,7 @@ So you had already turned.
 Correct, and at that time, but because the central focus of it had been economic, and we kept picking it up as a military accident involving the money center of the United States slash world, right? With all of this other aspect about it, not realizing that when you think about a military accident, and in a strange kind of a way, it sort of represents a terrorism.
 
 [01:18:56] George Ure:  
-You know what? In radio, there's a there's a very good analogy to the problem we're looking at. When when you think about something called spread spectrum,
+You know what? In radio, there's a very good analogy to the problem we're looking at. When when you think about something called spread spectrum,
 
 [01:19:06] Art Bell:  
 Yes,
@@ -1415,7 +1415,7 @@ Well, the language of description sounded very similar,
 And we also find it in the I Ching, as George noted earlier. It seems to go back. I've also noticed similar things in even older books like the Parables of Zoroaster.
 
 [01:30:22] Art Bell:  
-All right, as you have described this process to others, whilst no doubt begging for funds to get the bandwidth to proceed on a larger scale, what kind of what kind of response back have you received?
+All right, as you have described this process to others, whilst no doubt begging for funds to get the bandwidth to proceed on a larger scale, what kind of response back have you received?
 
 [01:30:36] Clif High:  
 CIA thought it was interesting.
@@ -1448,7 +1448,7 @@ There we go. In any event, they the CIA sent us back a nice little letter. I had
 It sure is interesting, and they sure sound like they're interested. Perhaps if you can move to the next level, take it to the next level, get a little more documentation under your belt on this, you'll get more than just passing interest.
 
 [01:31:43] Clif High:  
-That may be. It's a very onerous and difficult process without the funding behind it. Doing this kind of thing at a at a two man level is excruciating for both George and myself.
+That may be. It's a very onerous and difficult process without the funding behind it. Doing this kind of thing at a two man level is excruciating for both George and myself.
 
 [01:31:57] Art Bell:  
 How much bandwidth are you working with now?
@@ -1493,7 +1493,7 @@ No, no, they're running a similar project apparently.
 Oh, oh, how now? How do you know that?
 
 [01:33:14] Clif High:  
-Part of our part of our program art is the spiders themselves are looking for particular words.
+Part of our program art is the spiders themselves are looking for particular words.
 
 [01:33:20] Art Bell:  
 Yeah.
@@ -1514,7 +1514,7 @@ Oh my God!
 An accidental handshake, and we caught some of their source code.
 
 [01:33:33] Art Bell:  
-Oh, oh, oh my! Really? You caught their you caught their source code or some of it?
+Oh, oh, oh my! Really? You caught their source code or some of it?
 
 [01:33:39] Clif High:  
 They were using a type of spider that ran on a Unix box that loads itself. It goes and reads the robot.txt file at the head of each Unix server, and then loads itself and runs on that server. I don't run that way. I don't take the processing resources from the servers I'm accessing.
@@ -1760,7 +1760,7 @@ Well,
 They're the strong ones that we seem to have.
 
 [01:49:55] George Ure:  
-Yeah, and in the in the world, you know, in the in the psychic world, the individual psychics might be able to tune into something more positive.
+Yeah, and in the world, you know, in the psychic world, the individual psychics might be able to tune into something more positive.
 
 [01:50:04] Art Bell:  
 I don't know. My experience with psychics, people who look at future world events, some of the very best in the world, I get to interview them, as well as people who work in the realm of remote viewing. I mean, all of this I sort of lump together, and when I look at it, frankly, it's exactly it's exactly the same realm that you all are working in, whether you know it or not. It really is the same realm. I'm convinced. And-
@@ -1913,13 +1913,13 @@ It seems to be concentrating, sir. I don't want to dispute you because you're co
 Fertile ground for you,
 
 [01:59:44] Clif High:  
-Correct? But at the same time, a lot of the resources and the computing power that we were using to capture some of that is now gone. In the sense that I don't know how many internet companies have gone bust in the in the blowup, but up in Seattle, there were probably quite literally on the order of maybe four or five thousand servers that went offline with just that little area alone when its internet companies went bust.
+Correct? But at the same time, a lot of the resources and the computing power that we were using to capture some of that is now gone. In the sense that I don't know how many internet companies have gone bust in the blowup, but up in Seattle, there were probably quite literally on the order of maybe four or five thousand servers that went offline with just that little area alone when its internet companies went bust.
 
 [02:00:10] Art Bell:  
-Might that not be part of the of the shorter economic cycle, George?
+Might that not be part of the shorter economic cycle, George?
 
 [02:00:15] George Ure:  
-Sure, sure, absolutely, absolutely. But but on the on the longer timescale, one of the concerns we've had in the web bots outputs has been that they keep seeming to indicate that from November 2003 forward, and this goes back to some of our 2001 runs. There was some question about the relevance of the U.S. Fed and and the future of the overall global economy, and that's kind of worrisome stuff, especially now that since November the decline of the dollar has picked up speed.
+Sure, sure, absolutely, absolutely. But but on the longer timescale, one of the concerns we've had in the web bots outputs has been that they keep seeming to indicate that from November 2003 forward, and this goes back to some of our 2001 runs. There was some question about the relevance of the U.S. Fed and and the future of the overall global economy, and that's kind of worrisome stuff, especially now that since November the decline of the dollar has picked up speed.
 
 [02:00:54] Art Bell:  
 It has.
@@ -1931,7 +1931,7 @@ I'm just just noticing, you know, you you had the thing from that gold group. We
 Wow.
 
 [02:01:10] George Ure:  
-And so one of the one of the real questions is, gosh, we here we've got this really cool technology, and the threats to it are one we could be right, and the Fed could become irrelevant along with the U.S. standing as the global reserve currency. Then there's the dropping number of what was the dropping number of servers. I think we've seen it stabilize, and I think we'll see growth resume. But then there's the issue of taxation. When something gets successful enough,
+And so one of the real questions is, gosh, we here we've got this really cool technology, and the threats to it are one we could be right, and the Fed could become irrelevant along with the U.S. standing as the global reserve currency. Then there's the dropping number of what was the dropping number of servers. I think we've seen it stabilize, and I think we'll see growth resume. But then there's the issue of taxation. When something gets successful enough,
 
 [02:01:44] Art Bell:  
 That's right.
@@ -1994,7 +1994,7 @@ Unfortunately, to do that, we would have to have had the bots pretty much contin
 Yes,
 
 [02:10:35] George Ure:  
-Which is up on his website, and and one of the one of the things that's unique about this particular run, is it focuses on immediacy. So, in other words, back to that Toronto listener's question, what seems to happen is there's the shift in language that happens, let's say 45 to 60 days before a major emotional event, and then a couple of hours before the event. As think of it as this quantum potential for an event moves forward in time, it begins to get into a non-linear curve and begins. The potential rises at an exponential rate, and at some point as it as it ascends this exponential probability curve, the Princeton eggs go. Yep, that's it. And then the event itself is the actual realization of the quantum change. Does it make sense?
+Which is up on his website, and and one of the things that's unique about this particular run, is it focuses on immediacy. So, in other words, back to that Toronto listener's question, what seems to happen is there's the shift in language that happens, let's say 45 to 60 days before a major emotional event, and then a couple of hours before the event. As think of it as this quantum potential for an event moves forward in time, it begins to get into a non-linear curve and begins. The potential rises at an exponential rate, and at some point as it as it ascends this exponential probability curve, the Princeton eggs go. Yep, that's it. And then the event itself is the actual realization of the quantum change. Does it make sense?
 
 [02:11:36] Art Bell:  
 I believe so. And so potentially your method, your method of sending out these bots, would be better at longer range predictions than than what Princeton has demonstrated so far. Would that be fair?
@@ -2390,7 +2390,7 @@ More or less to the right individuals, right? I mean, it's good for the universe
 Well, we're not even selling anything. I mean, that to us, this is this is really kind of like Orville and Wilbur did not set off to build a 727. You know, they they go, hey, let's make something fly. Well, we've kind of made this thing fly. We think, and we can we can describe. some of the basic aerodynamics of.
 
 [02:42:03] Art Bell:  
-So this is why you've had no real recent bot runs because you kind of came to the conclusion that you've gone as far as you can go with your with your resources.
+So this is why you've had no real recent bot runs because you kind of came to the conclusion that you've gone as far as you can go with your resources.
 
 [02:42:13] George Ure:  
 Well,

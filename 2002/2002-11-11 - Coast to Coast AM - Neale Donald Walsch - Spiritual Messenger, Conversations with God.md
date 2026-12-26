@@ -159,7 +159,7 @@ Good morning, George. This is Tom out of Oklahoma.
 Tough weather in Oklahoma all the time, isn't it?
 
 [00:21:02] Caller 2 (Tom):  
-Yes, yes. This year has been pretty, pretty slow, though. I think in our area around Tulsa, we only had five tornadoes, and usually it's over fifty or sixty. And this happened in '99 when we had a couple of bad ones. I was in my, I was in my truck, and I was in northern Oklahoma. It's three in the morning, and it's severe lightning, raining everything. And I know the storm's coming because it's starting to rain real hard and heavy.
+Yes, yes. This year has been pretty, pretty slow, though. I think in our area around Tulsa, we only had five tornadoes, and usually it's over fifty or sixty. And this happened in '99 when we had a couple of bad ones. I was in my truck, and I was in northern Oklahoma. It's three in the morning, and it's severe lightning, raining everything. And I know the storm's coming because it's starting to rain real hard and heavy.
 
 And I'm trying to find a spot to pull over, which up there in the South Plains is flatter than flat. You know, nowhere to hide from. And I got the scanner on, and it says, "If you're in the town of Cherokee or Highway 11 and 8, take cover now. There's a tornado on the ground," and it's pitch dark, and the rain is just coming at you, one direction, then it switches into another direction. And I'm talking about the most fearful thing is not knowing where it's coming from.
 
@@ -569,7 +569,7 @@ Well, I'm very glad to be here too, George. Thank you for asking me.
 Let's go back to the point where you began to write Conversations with God. Tell me at that point what was going on in your life, Neale.
 
 [01:06:44] Neale Donald Walsch:  
-Well, I had reached the lowest point of my of my existence. I was very near to committing suicide. I was quite seriously considering just ending my stay here, and that was because everything in life that could go wrong was going wrong for me. My relationship with my significant other was ending, and I did not think that was possible. I thought that I was with a person that I would be with for the rest of my life. But what made it more painful than ever was that it wasn't the first time it had happened.
+Well, I had reached the lowest point of my existence. I was very near to committing suicide. I was quite seriously considering just ending my stay here, and that was because everything in life that could go wrong was going wrong for me. My relationship with my significant other was ending, and I did not think that was possible. I thought that I was with a person that I would be with for the rest of my life. But what made it more painful than ever was that it wasn't the first time it had happened.
 
 It was it happened many times before, multiple times in fact, and it seemed as if I just couldn't get it right. That no matter what I tried or what I did, I could not hold a relationship together. I tried being meek. I tried being mild. I tried being nicer than nice. I just, I, and in the process of doing all those adjustments to myself, I realized that I had literally abandoned who I really was. And one day I looked in the mirror and I saw that I had disappeared myself in effort to somehow show up, you know, in another person's life as worthy of having them there.
 
@@ -583,7 +583,7 @@ At the same time, I'm having my relationship fall apart. I'm having my career fa
 
 That I finally said, you know, I don't, I don't want to play anymore. This has, this has stopped being fun quite a while back, and I'm really tired of the struggle, and so it was on a night in February of 1992 that I just gave up. And I began pacing the house in the middle of the night, not knowing what I wanted to do, why I was even up, what I was, what I was attempting there. I was just pacing the floor in the middle of the night, and the house was dark.
 
-And I sat down on the couch in the darkened living room. I sat there by the light of the of the full moon coming through the windows. I recall, and there I was stewing in my own juice, as it were, trying to figure things out. And I began asking a series of questions in my mind, and I was furious, George. I was so angry. I was so upset with life itself, and I began asking myself questions: What does it take to make life work?
+And I sat down on the couch in the darkened living room. I sat there by the light of the full moon coming through the windows. I recall, and there I was stewing in my own juice, as it were, trying to figure things out. And I began asking a series of questions in my mind, and I was furious, George. I was so angry. I was so upset with life itself, and I began asking myself questions: What does it take to make life work?
 
 [01:09:55] George Noory:  
 Were you blaming life, Neale, for the upsetting things that were happening in your life?
@@ -649,7 +649,7 @@ It was escaping me. So I actually called out to this to this presence, please do
 Yeah, yeah, calm down, go slow a little bit. At that point, Neale, were you aware of what the voice might have been?
 
 [01:14:28] Neale Donald Walsch:  
-No, you know, I didn't even think that far at that point. I was so I almost want to use the word, and I use it advisedly, sedated by the by the process. I wasn't thinking intellectually. I was totally out of my left brain, and I was thinking intuitively. I was just kind of like going with the experience, and I was so much inside of the experience that I couldn't look at it from the outside in, which would have given me some sense of objectivity.
+No, you know, I didn't even think that far at that point. I was so I almost want to use the word, and I use it advisedly, sedated by the process. I wasn't thinking intellectually. I was totally out of my left brain, and I was thinking intuitively. I was just kind of like going with the experience, and I was so much inside of the experience that I couldn't look at it from the outside in, which would have given me some sense of objectivity.
 
 It was the ultimate subjectivity, the ultimate sense of being one with the experience I was having, so much one with it that I could not judge it, assess it, be frightened by it, look at it in any way. I could only have it. I could only have the experience, and that's the way I would describe it. Now, of course, in that moment I wouldn't describe it that way. I was because I was having the experience from such an internal place that I was merely moving through it.
 
@@ -657,9 +657,9 @@ It was the ultimate subjectivity, the ultimate sense of being one with the exper
 Were you excited with the answers that you were getting to questions that you probably might not ever have asked of anybody else?
 
 [01:15:31] Neale Donald Walsch:  
-I was becalmed. I don't even think excited would be, frankly, is a word I would use. I think I was inspired, which is a little bit of a different nuance than excited. I was just deeply inspired, and I began, frankly, to cry. I sat there on the couch, and I can remember the tears falling on the yellow legal pad, because I had written with a with a roller ball pen, and the ink was running on the paper, where my tears were falling, and they were tears of sheer joy, and of course, what happened to me as I began to receive this information, and asked, you know, can you is there a way you can slow down, and the voice almost seemed to say, in a sense, George, ask me what you want to know, one question at a time, and we'll talk one question at a time.
+I was becalmed. I don't even think excited would be, frankly, is a word I would use. I think I was inspired, which is a little bit of a different nuance than excited. I was just deeply inspired, and I began, frankly, to cry. I sat there on the couch, and I can remember the tears falling on the yellow legal pad, because I had written with a roller ball pen, and the ink was running on the paper, where my tears were falling, and they were tears of sheer joy, and of course, what happened to me as I began to receive this information, and asked, you know, can you is there a way you can slow down, and the voice almost seemed to say, in a sense, George, ask me what you want to know, one question at a time, and we'll talk one question at a time.
 
-I won't give it to you all at once, and so with that, I began asking questions, and I began receiving answers, and the answers, of course, generated more questions, and the and the more questions I asked, the more answers I received. In fact, before I could even finish the question in my mind, the answer would be given to me before I even got to the end of the question. And so I began. And again, I said, "Just still going too fast.
+I won't give it to you all at once, and so with that, I began asking questions, and I began receiving answers, and the answers, of course, generated more questions, and the more questions I asked, the more answers I received. In fact, before I could even finish the question in my mind, the answer would be given to me before I even got to the end of the question. And so I began. And again, I said, "Just still going too fast.
 
 I can't remember all this." And the command came very, very simply. Well then, write it down. And so I okay, and I began to write down what I wanted, what I was experiencing in my mind, what I was hearing in my head. And I was still hearing it as a voice. The voice now was internal. It had moved from just over my right shoulder and behind me into the inside of my head, but still seemed to be coming for whatever reason from the right side, as if someone were gently whispering in my right ear, and I began this dialogue, this on paper dialogue, in which I would ask a question, be given the answer immediately, and that would generate another question, and more often than not, and I was having a conversation, and that I was writing down on paper.
 
@@ -699,7 +699,7 @@ What kind of a night did he have? Look at all this stuff.
 [01:20:50] Neale Donald Walsch:  
 Yeah, but I'll tell you something that struck me right then. I thought, you know what? This is an interesting way to test the veracity of what I'm experiencing. I've been given a direct statement, a prediction, if you will. This will one day become a book. As unlikely as that would be, that someone would take the middle of the night mental meanderings of some weird guy in Oregon and publish them, as unlikely as that is, what a great way to test whether what I'm experiencing here has any veracity, any validity at all.
 
-So, because it was one of the few objective statements, I should say it was one of the few statements in the book that was measurable. Most of what I was receiving, most of the of the data that I was getting by this process, was not measurable data. It was conceptual data that you don't put a put a yardstick to. Sure, here was a statement that one could measure because I either well, it either became a book or it didn't become a book.
+So, because it was one of the few objective statements, I should say it was one of the few statements in the book that was measurable. Most of what I was receiving, most of the data that I was getting by this process, was not measurable data. It was conceptual data that you don't put a put a yardstick to. Sure, here was a statement that one could measure because I either well, it either became a book or it didn't become a book.
 
 No ways about that.
 
@@ -709,7 +709,7 @@ When did you finally stop writing during that day, that episode? You went to nin
 [01:21:54] Neale Donald Walsch:  
 Around nine o'clock in the morning, people were starting to get up. It was a Saturday morning, fortunately for me, so it was a late arousal, arising for most people in my house, the children, and the lady that I was with, and so they started to get up around eight thirty, and I continued writing a little bit, and then I became very distracted, and I had to stop. So I put things carefully down on the coffee table in front of me, and actually went to bed because I had been up all night, and fortunately it was a Saturday, I did not have to go to work, and so I was able to sleep in.
 
-I went back to bed, and I got up around twelve o'clock, and typical of how things are in most casual households, the pad of paper and the pencil were right there where I left them. Nobody even bothered to disturb them or move them, and or for that matter, read them. They were just you know there, and so I just kind of carefully moved them back into my into my den, into my little office that I had in the house where they were.
+I went back to bed, and I got up around twelve o'clock, and typical of how things are in most casual households, the pad of paper and the pencil were right there where I left them. Nobody even bothered to disturb them or move them, and or for that matter, read them. They were just you know there, and so I just kind of carefully moved them back into my den, into my little office that I had in the house where they were.
 
 The next night, when at four twenty in the morning I was awakened, literally awakened out of a sound sleep.
 
@@ -802,7 +802,7 @@ Although there was a there was a let me just go back and describe this.
 Sure.
 
 [01:41:52] Neale Donald Walsch:  
-For the for the first three and a half weeks or so, I was receiving these experiences every night, being awakened in the middle of the night automatically. I just opened my eyes. There it was. There it was again. Four twenty-one. Four twenty-three. Four sixteen. And I would, I'd go back to my den and begin writing again. Then it was about every two or three days, and then it was like once a week, and then I ultimately lost contact.
+For the first three and a half weeks or so, I was receiving these experiences every night, being awakened in the middle of the night automatically. I just opened my eyes. There it was. There it was again. Four twenty-one. Four twenty-three. Four sixteen. And I would, I'd go back to my den and begin writing again. Then it was about every two or three days, and then it was like once a week, and then I ultimately lost contact.
 
 I want to say that I slept through about fifteen, eighteen, twenty nights without being awake, and then I thought, Oh my God, what have I done? Oh no, no, no! Not just after I made this contact. Come on, come back to me. Come on!
 
@@ -832,7 +832,7 @@ The conversation picked up exactly where it had left off. Unwittingly, I asked a
 Right. That smooth.
 
 [01:44:07] Neale Donald Walsch:  
-It was that smooth, and that was that was almost in a in a joyful way, kind of a joyful scare. I just thought, okay, I get it. There's more here going on than meets the eye.
+It was that smooth, and that was that was almost in a joyful way, kind of a joyful scare. I just thought, okay, I get it. There's more here going on than meets the eye.
 
 [01:44:22] George Noory:  
 Was there ever a point, Neale, that while the writings were going on, that you were a little puzzled over who you might be talking with or what you might be talking with?
@@ -915,7 +915,7 @@ All but one, going to say something probably way controversial now, and people a
 
 He and boy he got roasted for it. He began listening to some people who had some insights about these kinds of things, not the least of which is Michael Lerner, others who he began talking to privately on the side, and the media got a hold of that. The media found out about that about Hillary Clinton's discussions with Jean Houston, which almost ruined Jean Houston's life and her career. One of the most extraordinary women, if not the most brilliant mind on this planet, surely one of the top minds on the planet.
 
-And when the media got a hold of all of that. They were both the Clintons were discouraged from ever pursuing those kinds of those kinds of avenues of thoughtful exploration again. At least while they were in office. But with the exception of Bill Clinton, I think that our national and international leaders and the so-called COIs, the centers of influence on our planet in the media and elsewhere, are by and large, with some few exceptions, oblivious to the kind of thing that I'm talking about here, and would laugh at me and dismiss me and marginalize what I have to say here if they were given an opportunity to do so.
+And when the media got a hold of all of that. They were both the Clintons were discouraged from ever pursuing those kinds of avenues of thoughtful exploration again. At least while they were in office. But with the exception of Bill Clinton, I think that our national and international leaders and the so-called COIs, the centers of influence on our planet in the media and elsewhere, are by and large, with some few exceptions, oblivious to the kind of thing that I'm talking about here, and would laugh at me and dismiss me and marginalize what I have to say here if they were given an opportunity to do so.
 
 And the media does that, by the way, regularly with me, all the time. But there's something interesting about that. While virtually all of the major media, which has now dealt with me since the first book was published, because the book, of course, became a publishing phenomena. I mean, it sold.
 
@@ -959,11 +959,11 @@ Exactly right. And so, these are the brave ones. These are the courageous ones a
 Why do you say that Bill Clinton was one of these leaders that had the ability to pull us out of this mess when his own personal life was so screwed up?
 
 [02:16:08] Neale Donald Walsch:  
-Yeah. Well, the degree to which one's personal life is screwed up, as it relates to how one's vision extend, how far one's vision extends, I've learned there's no relationship necessarily between the two. Some of the greatest visionaries of human experience were people whose personal lives were beyond repair, and that's true of everyone from Disraeli on down. I mean, it's that's just so. I'm not I'm not impressed by the fact that Bill Clinton made some judgmental errors in terms of his personal life or the expression of his sexuality, which is another whole discussion, by the way.
+Yeah. Well, the degree to which one's personal life is screwed up, as it relates to how one's vision extend, how far one's vision extends, I've learned there's no relationship necessarily between the two. Some of the greatest visionaries of human experience were people whose personal lives were beyond repair, and that's true of everyone from Disraeli on down. I mean, it's that's just so. I'm not impressed by the fact that Bill Clinton made some judgmental errors in terms of his personal life or the expression of his sexuality, which is another whole discussion, by the way.
 
 He was just the victim of a whole huge species wide dysfunction with regard to the expression of our sexual energy, which conversation with God spends considerable time about, by the way. But his sexual experiences, notwithstanding, and the appropriateness or lack of appropriateness thereof, notwithstanding, there are few people who would seriously argue that Bill Clinton was not an intellect of the first rank. He has had and has an extraordinary mind.
 
-He was a Rhodes Scholar. He is extremely well read, and he is a very, very deep thinker. He does not he's not a surface thinker at all, and he has a memory like a like a steel trap. I mean, if he if he's read something or heard something or something's captured his imagination in the moment, he keeps that in his memory bank. I know this personally as a result of having spoken with him, and he's just he's just a first class thinker.
+He was a Rhodes Scholar. He is extremely well read, and he is a very, very deep thinker. He does not he's not a surface thinker at all, and he has a memory like a like a steel trap. I mean, if he if he's read something or heard something or something's captured his imagination in the moment, he keeps that in his memory bank. I know this personally as a result of having spoken with him, and he's just a first class thinker.
 
 He's he's a very an extraordinary human being in that regard. Now, I happen to also know some people who have had some contact with him. People like Michael Lerner, people like Jean Houston, that both of whom I happen to know very well, not casually, and others as well who have described him. Marianne Williamson is another who's known Bill Clinton for quite some time, and every person who knows Bill Clinton personally, with whom I've had contact, has come back independent of each other at different times and places, and reported essentially the same thing to me.
 
@@ -1155,7 +1155,7 @@ It's been a very humbling experience, but it has made clear to me that something
 Do you offer techniques, if that's a right phrase, techniques at how to reach this inner self that has the ability to then communicate with God?
 
 [03:07:42] Neale Donald Walsch:  
-Yes, I have in fact in a in a small book that I wrote once I did outlined for people one process by which they might try to see if they couldn't have a more profound experience of the ongoing conversation with God that as I mentioned in the earlier hour we are all having, and that process begins a by acknowledging the possibility by eliminating any thought or any idea that what we're discussing here is not possible. So first we begin by acknowledging the possibility, Then we move to step two, which is acknowledging that acknowledging that we individually are worthy of having such an experience.
+Yes, I have in fact in a small book that I wrote once I did outlined for people one process by which they might try to see if they couldn't have a more profound experience of the ongoing conversation with God that as I mentioned in the earlier hour we are all having, and that process begins a by acknowledging the possibility by eliminating any thought or any idea that what we're discussing here is not possible. So first we begin by acknowledging the possibility, Then we move to step two, which is acknowledging that acknowledging that we individually are worthy of having such an experience.
 
 So we get rid of our thoughts of unworthiness. That yes, maybe God has talked to a few people throughout the ages. Maybe God has communicated with human beings. Maybe even in this day and time, the Gandhis among us and the Mother Teresa's and so forth. But certainly not me, because I'm not worthy. So we eliminate our thoughts of our own unworthiness. Then third, we eliminate our unbelief. That is to say, when we've had striking moments of inspiration in our own lives, ideas that have come to us out of the blue, or the chance utterance of a friend on the street that turns into just what we needed to hear.
 

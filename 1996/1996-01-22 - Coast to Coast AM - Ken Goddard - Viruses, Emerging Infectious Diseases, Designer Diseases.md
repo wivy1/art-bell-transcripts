@@ -471,7 +471,7 @@ Was. Yes, probably knowing some of the lethal types of disease vectors they had,
 That, you certainly want to destroy them. Suppose the virus was loose, and since I got such good ratings news today, we'll pick Phoenix, okay? A couple million people in Phoenix. Yeah. Now, now it's a couple of million people. Same same decision. It's
 
 [00:23:38] Ken Goddard:  
-It's a decision. Do you do you save the larger and sacrifice the smaller? I mean, this is a this is a common decision at that level on all kinds of things. Do you do you look at individual people, their individual faces? Do you look at the remaining what two hundred and fifty million people in the United States?
+It's a decision. Do you do you save the larger and sacrifice the smaller? I mean, this is a common decision at that level on all kinds of things. Do you do you look at individual people, their individual faces? Do you look at the remaining what two hundred and fifty million people in the United States?
 
 [00:23:59] Art Bell:  
 Well,
@@ -695,7 +695,7 @@ It's not too often somebody comes along and you know can have a good moral view 
 We try we we try to take our work seriously, but not ourselves seriously.
 
 [00:33:16] Caller 9:  
-Yeah, I wanted to make a couple of comments first. That that guy that that guy that hung up on with the whole occult thing. I don't know where he was going with it, but I'd like to give you my view on it. I think it's got a lot of you know it's got a. I've read quite a few books, you know, and there's a strong link between that and the New Age movement, you know, and it's pretty dangerous because the New Age movement, you know, it's a it's a rather positive thinking thing, you know, and it's rather addictive to a lot of people. All right,
+Yeah, I wanted to make a couple of comments first. That that guy that that guy that hung up on with the whole occult thing. I don't know where he was going with it, but I'd like to give you my view on it. I think it's got a lot of you know it's got a. I've read quite a few books, you know, and there's a strong link between that and the New Age movement, you know, and it's pretty dangerous because the New Age movement, you know, it's a rather positive thinking thing, you know, and it's rather addictive to a lot of people. All right,
 
 [00:33:44] Art Bell:  
 But again, that is kind of off topic, and that's why. And he even wandered further than that, so I don't see how that necessarily applies to something.
@@ -1058,7 +1058,7 @@ Yes. You from physics? You remember conservation laws, like conservation of angu
 My sense is, the more I've learned about DNA, the more in wonder you become. intriguing. I mean, the word " elegant" is the only word that really comes to mind as
 
 [00:52:39] Caller 12 (Pete):  
-People try to adjust this. Elegant. That's a good word. Now let me put something to you. There are three basic strategies that we see in the gross level for conservation of genetic information. One of them is niche overwhelm that plants do. They spread their genetic material over acres. They try to command the resources, grow as fast as they can, put every other type of genetic information in the shade. We emulate that in agriculture. We slash and burn, and we plant what we want in the in the new acres and the sterilized acres. All right, listen to both of you. This is a good call.
+People try to adjust this. Elegant. That's a good word. Now let me put something to you. There are three basic strategies that we see in the gross level for conservation of genetic information. One of them is niche overwhelm that plants do. They spread their genetic material over acres. They try to command the resources, grow as fast as they can, put every other type of genetic information in the shade. We emulate that in agriculture. We slash and burn, and we plant what we want in the new acres and the sterilized acres. All right, listen to both of you. This is a good call.
 
 [00:53:12] Art Bell:  
 Hold on, both of you. We're going to take a break and must here at the bottom of the hour, and I'll hold both of you over. If that caller is that agreeable to you, oh

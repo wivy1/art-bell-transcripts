@@ -386,7 +386,7 @@ Enjoy your own funeral.
 Obviously, it's suggesting you can, in effect, attend attend and actually be there, and really find out what people were thinking. Like those who are truly mourning, and those are really secretly going. I always hated
 
 [00:45:48] R. Leo Sprinkle:  
-That a little bit. Yeah, it's a it's a good book, both from an evidential standpoint as well as personal information that he gathered from other people who were in communication with him about their experiences. It's a Galde Press out of Minnesota, and shows some photographs that indicate the personality, or the ghost, or whatever you want to call the spirit of a dead person, could be seen. His wife, for example, could be seen at her funeral.
+That a little bit. Yeah, it's a good book, both from an evidential standpoint as well as personal information that he gathered from other people who were in communication with him about their experiences. It's a Galde Press out of Minnesota, and shows some photographs that indicate the personality, or the ghost, or whatever you want to call the spirit of a dead person, could be seen. His wife, for example, could be seen at her funeral.
 
 [00:46:20] Art Bell:  
 I frequently do shows in which I simply invite the audience to call and tell real ghost stories.
@@ -478,7 +478,7 @@ I think so. So many people I've talked with, they said, " Well, the government s
 Yeah, right.
 
 [00:54:12] R. Leo Sprinkle:  
-And of course, credibility can be dealt with that way very easily. But integrity, to me, that's stronger. There's a there's a marvelous book by David Hawkins. He's an MD, PhD, psychiatrist. He's written a book called Power versus Force, and he has used muscle testing as a means of gathering information about levels of consciousness.
+And of course, credibility can be dealt with that way very easily. But integrity, to me, that's stronger. There's a marvelous book by David Hawkins. He's an MD, PhD, psychiatrist. He's written a book called Power versus Force, and he has used muscle testing as a means of gathering information about levels of consciousness.
 
 [00:54:35] Art Bell:  
 What kind of testing?
@@ -508,7 +508,7 @@ Good question.
 That it seems as if some questions, you know, for example, a person could ask himself or herself, "Is O.J. Simpson guilty?" or " Did President Clinton do such and such?" And a majority, or you could ask yourself, "Do I have a soul? Do I have past lives?" Now, a person might have a personal belief that would be so strong that it might override the answer. But apparently, Hawkins has done studies with groups of people, and you can get a majority of people with information that seems to be reliable. So, just like in a jury, you might have one juror who says, "No, the guy's innocent," but the other jurors say the evidence says the guy's guilty. Then, in our society, I've often had the fantasy: why not have three juries? Of course, that'd be so expensive. But have a jury of judges, have a jury of peers, whoever they are, and a jury of psychics, and then two out of three would provide the answer to the question.
 
 [00:57:14] Art Bell:  
-That's an interesting idea. Now, now, just during the course of our conversation here, my wife brought in two little plates. One plate has an orange on it, unpeeled, and the other has a chocolate chip cookie. I'm telling you right now that my arm keeps drifting toward the chocolate chip cookie and voluntarily rises over the over the orange. Hold on, out there, we'll be right back. This is true. See him? I'm holding him up to the camera. How about you? How do you do with the test? We'll be right back.
+That's an interesting idea. Now, now, just during the course of our conversation here, my wife brought in two little plates. One plate has an orange on it, unpeeled, and the other has a chocolate chip cookie. I'm telling you right now that my arm keeps drifting toward the chocolate chip cookie and voluntarily rises over the orange. Hold on, out there, we'll be right back. This is true. See him? I'm holding him up to the camera. How about you? How do you do with the test? We'll be right back.
 
 [01:00:34] Ross Mitchell (recording):  
 To reach Art Bell on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. That's 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
@@ -520,7 +520,7 @@ Been around before. That's the that's the premiere tune about reincarnation. Any
 I'm not sure if I understand the question in terms of if people could, people do. It may come in the form of dreams. It may come in the form of coincidences, visions. There are lots of writers over the years who have described this.
 
 [01:03:15] Art Bell:  
-But he's being he's being very very literal here. He's saying, "Look, if I can't remember it consciously, if I can't remember the mistake I made last time consciously, what the hell good is it?"
+But he's being very very literal here. He's saying, "Look, if I can't remember it consciously, if I can't remember the mistake I made last time consciously, what the hell good is it?"
 
 [01:03:26] R. Leo Sprinkle:  
 Yeah, and I'll give give a point of view, and perhaps the listener will learn something from it. Perhaps not. There are many people I've worked with who say they can't recall even even in practices such as past life exploration. After all, if a person wants to explore past lives, well, how are you going to do it without exploring past lives? The memory is the issue, and there are a lot of psychologists and psychiatrists who have a lot of information about the experimental tests of memory and what is good memory and what is false memory and so forth. And so, with all of these controversies, I don't know if my comment will do much. But the point of view that I would like to express is that people, in my opinion, will go through an experience over and over and over. The educational model says, if I don't like math in the third grade, I may not like math in the sixth grade, I may not like math in the ninth grade, but I'm going to get math over and over and over until I either drop out of school and say to hell with it, or until I say I'm going to deal with mathematics. That's
@@ -583,7 +583,7 @@ Yes, Aron and Aron's book, *The Maharishi Effect*, shows the results of studies 
 Yes,
 
 [01:10:53] R. Leo Sprinkle:  
-I don't know whether humanity is any worse or any better, but at least Hawkins' work would suggest that our level of consciousness rose from what he calls 190 level to 204 during the 80s when the harmonic convergence was occurring. So I'm hopeful that the Y2K time period, where everybody was poised mentally to find out what would happen, might have been a moment when a lot of minds were concentrating and hoping for the for the better.
+I don't know whether humanity is any worse or any better, but at least Hawkins' work would suggest that our level of consciousness rose from what he calls 190 level to 204 during the 80s when the harmonic convergence was occurring. So I'm hopeful that the Y2K time period, where everybody was poised mentally to find out what would happen, might have been a moment when a lot of minds were concentrating and hoping for the better.
 
 [01:11:30] Art Bell:  
 Well, that's an interesting view of it.
@@ -873,7 +873,7 @@ Listen, I'm Jeff Waller. I'm calling out of Dallas, Big Five Seventy.
 Okay, Jeff.
 
 [01:30:11] Caller 3 (Jeff Waller):  
-Listen, I have a comment for you and a and a question for Dr. Sprinkle.
+Listen, I have a comment for you and a question for Dr. Sprinkle.
 
 [01:30:15] Art Bell:  
 Right.
@@ -1563,7 +1563,7 @@ And it just seems that that more often than not, the more simple answer is true,
 Of-that's Occam's Razor, you know.
 
 [02:15:30] Caller 13:  
-I don't know. It just it just seems that way to me, and and it seems that you know the more interesting kind of topics you have, the more sponsors you can kind of you know create and have commercials for and propagate.
+I don't know. It just seems that way to me, and and it seems that you know the more interesting kind of topics you have, the more sponsors you can kind of you know create and have commercials for and propagate.
 
 [02:15:42] Art Bell:  
 Yes. Yes. Yes. Oh, all of that's true, but. the other way to think about it is the only reason there's so much talk about this, so much interest in this, it attracts people, i.e., ratings, i.e., sponsors, blah blah blah. In other words, the reason it succeeds is because so many people are interested in it, and the more people that get interested in it, the more people begin to have experiences. So
@@ -1758,7 +1758,7 @@ Got it on tape.
 All right, I'll send it to you
 
 [02:24:23] Art Bell:  
-When you're able to send it. Please do send it to me. There is something about that part of North Carolina that really has just been cursed with the weather lately. I don't get it. Every hurricane, no matter what machination it takes in its route, it makes it to North Carolina. Coming from the coming from the east, the south, even the west, it always gets to North Carolina. Same thing with all the winter bad, terrible storms that bring down lines. They're all making it to North Carolina. Something about that state, west of the Rockies, you're on the air, hi.
+When you're able to send it. Please do send it to me. There is something about that part of North Carolina that really has just been cursed with the weather lately. I don't get it. Every hurricane, no matter what machination it takes in its route, it makes it to North Carolina. Coming from the east, the south, even the west, it always gets to North Carolina. Same thing with all the winter bad, terrible storms that bring down lines. They're all making it to North Carolina. Something about that state, west of the Rockies, you're on the air, hi.
 
 [02:25:05] Caller 17:  
 Hi, Art.
@@ -1794,7 +1794,7 @@ Hi, Mr. Bell. I was wondering if you could get a guest on. It's you're
 Going to have to yell at me.
 
 [02:27:02] Caller 18:  
-A guest. Yeah, there's a there's a guest called Jack Van Impe. I was wondering if you ever had him on before. Jack Van, Jack Van Impe. Yes,
+A guest. Yeah, there's a guest called Jack Van Impe. I was wondering if you ever had him on before. Jack Van, Jack Van Impe. Yes,
 
 [02:27:10] Art Bell:  
 I've had him on.

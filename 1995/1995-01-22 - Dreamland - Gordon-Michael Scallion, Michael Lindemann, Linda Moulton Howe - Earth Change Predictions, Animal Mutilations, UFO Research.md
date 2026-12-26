@@ -141,7 +141,7 @@ I think my experience now, after being in this field for 15 years and meeting so
 Gordon, is it your view that the gift that you have is exactly that and relatively unique to you, or do you think that you've somehow simply developed what all of us may have?
 
 [00:12:08] Gordon-Michael Scallion:  
-I think that the - I think the gift was given to all of us by our creator, and I think what happens is is that depending on how you're wired, we have to get in here to astrology and other belief systems, but in a capsule, I can only explain my rationale from what I've been through, and it was that each of us come wired a certain way, and it's like we all have these abilities. Some of us can can do it more easily. I've met people, for example, who are what I would consider extraordinary intuitive. I mean, these people are are so gifted, and yet I know them personally, and they'll never use that that gift because there's some part of their background that just will not let them use that gift. And so I think it has to do with how we're moving through life, and I think once we recognize that that this is not a negative thing, that that this can be used for good and for service to our to our brothers and sisters, then I think it flourishes. It kind of blossoms.
+I think that the - I think the gift was given to all of us by our creator, and I think what happens is is that depending on how you're wired, we have to get in here to astrology and other belief systems, but in a capsule, I can only explain my rationale from what I've been through, and it was that each of us come wired a certain way, and it's like we all have these abilities. Some of us can can do it more easily. I've met people, for example, who are what I would consider extraordinary intuitive. I mean, these people are are so gifted, and yet I know them personally, and they'll never use that that gift because there's some part of their background that just will not let them use that gift. And so I think it has to do with how we're moving through life, and I think once we recognize that that this is not a negative thing, that that this can be used for good and for service to our brothers and sisters, then I think it flourishes. It kind of blossoms.
 
 [00:13:18] Art Bell:  
 When did you turn the corner from being frightened of it, which certainly would have been my reaction, to trying to mull over what was happening to you, to the point where you said, "Aha, I guess I've got a gift," and we're going to start using this positively? What? Where did you turn that corner?
@@ -163,7 +163,7 @@ And then in 1991, after doing thousands of various consultations, it stopped. I 
 Yes.
 
 [00:16:56] Gordon-Michael Scallion:  
-And and then all of a sudden, I started seeing visions of the Earth as a as a living consciousness, just like the same way I was seeing these individuals going through pain and trying to get them back on path. I saw the same thing with the Earth. I mean, the Earth all of a sudden became a living being to me, and this was not part of my, you know, aware consciousness. My thoughts weren't environmental at all. I was in a different place, more technical is, is kind of my thought process and how it worked.
+And and then all of a sudden, I started seeing visions of the Earth as a living consciousness, just like the same way I was seeing these individuals going through pain and trying to get them back on path. I saw the same thing with the Earth. I mean, the Earth all of a sudden became a living being to me, and this was not part of my, you know, aware consciousness. My thoughts weren't environmental at all. I was in a different place, more technical is, is kind of my thought process and how it worked.
 
 [00:17:26] Art Bell:  
 Yes.
@@ -177,7 +177,7 @@ We're going to move quickly into earth changes. Do you still retain the ability 
 [00:18:05] Gordon-Michael Scallion:  
 It was it was diagnostics. I was kind of like a giant X-ray machine. I could I could diagnose what was going on and give corrective remedies for it.
 
-So some part of my super consciousness had this knowledge from some place. And but as far as the as the actual healing, that that's not something that I that I've ever done or that I'm aware of. Many people have said to me, and and I literally had hundreds of letters of people saying that you know I had I had shook their hand or something. But that is not something that that I consciously am aware of.
+So some part of my super consciousness had this knowledge from some place. And but as far as the actual healing, that that's not something that I that I've ever done or that I'm aware of. Many people have said to me, and and I literally had hundreds of letters of people saying that you know I had I had shook their hand or something. But that is not something that that I consciously am aware of.
 
 [00:18:41] Art Bell:  
 Yes. So you don't you don't claim it?
@@ -338,7 +338,7 @@ I'll give you an example. You know, the recent the Japan quake that occurred in 
 Yes. Yes.
 
 [00:31:40] Gordon-Michael Scallion:  
-I published and predicted that there was going to be a quake that was going to occur, and I gave the magnitude range because I in the vision I actually saw the needle swinging back and forth, and so I knew that it was going to be somewhere in the, in the mid-seven range. And then I saw the islands of Japan, and I saw the big big sign. I saw like a map. I saw Honshu, so I knew it was somewhere in the region of Honshu. But I didn't know the timing of it. I just knew that it was there, and I looked and to see the terrain. Was there snow on the ground? Was it - was it warm? Was it cold?
+I published and predicted that there was going to be a quake that was going to occur, and I gave the magnitude range because I in the vision I actually saw the needle swinging back and forth, and so I knew that it was going to be somewhere in the mid-seven range. And then I saw the islands of Japan, and I saw the big big sign. I saw like a map. I saw Honshu, so I knew it was somewhere in the region of Honshu. But I didn't know the timing of it. I just knew that it was there, and I looked and to see the terrain. Was there snow on the ground? Was it - was it warm? Was it cold?
 
 And and that's where the difficulty comes because with Japan, for example, I've had before December 7 when I did my predictions for '95, I probably had ten predictions for different pieces of Japan, different quakes entirely. And three of those have already occurred since December 7. I've had over twenty visions of Japan, and so there are multiple ones, and so it becomes very difficult.
 
@@ -348,10 +348,10 @@ Occasionally, what will happen is that I'll if it's something very very importan
 Sure.
 
 [00:32:56] Gordon-Michael Scallion:  
-You know, sometimes I'll actually hear a voice, an inner voice in my head that will, in fact, on the the April 22, '92 L.A. quake and the June 28, a voice told me a range of a week. It gave me a week range, and the same thing on Hurricane Andrew. So I had some some kind of an inner voice said it's going to occur between this date and this date. That doesn't happen very often. It seems to happen, maybe one in a hundred times. Otherwise, I just have to really pay attention, write every detail I down I can about the about the vision. Wait for it to occur three times and hope I have enough information.
+You know, sometimes I'll actually hear a voice, an inner voice in my head that will, in fact, on the the April 22, '92 L.A. quake and the June 28, a voice told me a range of a week. It gave me a week range, and the same thing on Hurricane Andrew. So I had some some kind of an inner voice said it's going to occur between this date and this date. That doesn't happen very often. It seems to happen, maybe one in a hundred times. Otherwise, I just have to really pay attention, write every detail I down I can about the vision. Wait for it to occur three times and hope I have enough information.
 
 [00:33:38] Art Bell:  
-All right, now comes one of those predictions that I warned everybody about. This is a shocker, and with the with the Richter scale reading of the earthquake in Japan in mind, tell us what you're predicting for the Palm Springs area.
+All right, now comes one of those predictions that I warned everybody about. This is a shocker, and with the Richter scale reading of the earthquake in Japan in mind, tell us what you're predicting for the Palm Springs area.
 
 [00:33:55] Gordon-Michael Scallion:  
 The I see a quake greater than magnitude nine...
@@ -384,7 +384,7 @@ I've been predicting for two years that we're going to have a birth of a new vol
 
 Another warning sign I've been given kind of a sequence scenario. The scenario was that a quake would hit in Japan first. This would be within within a period of about two weeks. We would see four quakes in the world in specific places with magnitudes that would be greater than seven. The sequence was that it would happen first in Japan. The next sequence would be is that we would see something that would occur in the Indian Ocean, someplace. The third sequence would be is it would go back to Japan, and then the fourth sequence is is that it would hit the west coast of the United States, and specifically here, I've targeted Palm Springs, but I really see this almost as a fracture in the in the in the ground. So I see it much larger than that.
 
-So if this sequence starts now, this sequence may have begun, but my sense is is that at least I'm hopeful that this quake will come later in the year rather than earlier, because I haven't had any visions since the Japan quake, other than more quakes in Japan. So those are those are two scenarios to watch for that would be early warning signs. Yes, if the sequence starts of the of the fourth, these things will all occur within a matter of two to three weeks.
+So if this sequence starts now, this sequence may have begun, but my sense is is that at least I'm hopeful that this quake will come later in the year rather than earlier, because I haven't had any visions since the Japan quake, other than more quakes in Japan. So those are those are two scenarios to watch for that would be early warning signs. Yes, if the sequence starts of the fourth, these things will all occur within a matter of two to three weeks.
 
 [00:37:36] Art Bell:  
 It sure feels as though the sequence is underway now. Are you... You say you're hopeful it'll be later in the year? It would seem to me to be kind of a stretch to say this is not the sequence because it's going to have to roughly repeat itself if it's later, isn't it?
@@ -402,7 +402,7 @@ There's triggers that that there's like three triggers, and the triggers that I 
 Gordon, what's the range of damage? Can you tell us about that at all? The extent range.
 
 [00:38:43] Gordon-Michael Scallion:  
-I'm not sure that I even understand what I see. I can I can only describe what the what the what the vision that's indelibly marked in my brain because this particular quake of the prophecy in 1989 that was given to me was that there would be three quakes in California before even larger things happen. The first one, they said it would be, you know, about a six, and it would occur, you know, in the LA area, and I defined where it was, the magnitude and the epicenter. Then it said it would it would follow by a quake that would be larger in the seven range, and that would occur a few months later. And then the third one would be larger, which would be in the in the eight range, 8.3 range. Now that has not occurred yet. The first the first two quakes have occurred.
+I'm not sure that I even understand what I see. I can I can only describe what the what the what the vision that's indelibly marked in my brain because this particular quake of the prophecy in 1989 that was given to me was that there would be three quakes in California before even larger things happen. The first one, they said it would be, you know, about a six, and it would occur, you know, in the LA area, and I defined where it was, the magnitude and the epicenter. Then it said it would it would follow by a quake that would be larger in the seven range, and that would occur a few months later. And then the third one would be larger, which would be in the eight range, 8.3 range. Now that has not occurred yet. The first the first two quakes have occurred.
 
 So the the one that I've been watching, or this this Palm Springs area quake, rips all the way to Bakersfield, so it goes from Palm Springs to Bakersfield. If you get your map out and draw a line between those two, you'll have a pretty good idea of the terror that I'm seeing. What I saw was that it was clearly Los Angeles, and I've been there a couple of times, and so I'm familiar with the city. And the thing that disturbed me was that when I saw the vision, all I could see was this glitter everywhere, and I thought it was water at first. I thought water had come in.
 
@@ -434,7 +434,7 @@ Yes.
 Gordon, I'm going to ask you a very selfish question. I'm located near Death Valley and west of Las Vegas. Should I not be comfortable about that?
 
 [00:43:15] Gordon-Michael Scallion:  
-Your, your state will experience earthquakes this year, and in the in the short term, the area that you're in, based on my future map, would indicate that short term in the short term, here is the next couple of years. There wouldn't be a concern that I would see. '98 to 2001, my visions show show your area to be at high risk.
+Your, your state will experience earthquakes this year, and in the short term, the area that you're in, based on my future map, would indicate that short term in the short term, here is the next couple of years. There wouldn't be a concern that I would see. '98 to 2001, my visions show show your area to be at high risk.
 
 So the things to watch for is to my future map shows things occurring in stages. I have an inset. It says this is the first thing that will happen, and the second thing, and the third thing. And so if the first thing does not happen, then you simply forget everything I've said; it would not have any validity.
 
@@ -494,7 +494,7 @@ It'll if you were to take a pin and put it on Missouri, just put it in the cente
 
 This is entirely the quakes that I'm predicting. The first ones occurred. I had predicted to watch for a vertical thrust quake. I was on a program called Sightings over a year ago and more than a year ago, and I said watch for a vertical thrust quake that will occur in the Los Angeles area, and that's going to signal a change of the quake. A vertical thrust is when the land is thrust up very sharply, very quickly, rather than a rolling action where a quake kind of rolls like a wave.
 
-What I see happening is that the that the magma of the earth, the earth core itself, is shifting its position. I believe it began its first shift in 1932, and it's accelerating it now. It's kind of sloshing around like water in a bottle that you would move around, and it's going to cause large sections of land to be distorted in one place. So some places you're going to see land thrust upwards, and another part of the world you'll see land that will actually thrust downward.
+What I see happening is that the magma of the earth, the earth core itself, is shifting its position. I believe it began its first shift in 1932, and it's accelerating it now. It's kind of sloshing around like water in a bottle that you would move around, and it's going to cause large sections of land to be distorted in one place. So some places you're going to see land thrust upwards, and another part of the world you'll see land that will actually thrust downward.
 
 And this is if we follow any mythical studies such as lost continents like Lemuria or Atlantis. This is what my visions have indicated. Actually, indeed, did happen. And this is in a cycle that's repeating itself again. So we're going to see a very large area. The new mid-ocean floor will be one such area where the landmass will be pushed upward very fast, and then it will settle back down very fast.
 
@@ -1047,7 +1047,7 @@ Yes. Yeah. Well, let me say, in your particular case, sir, we would have to do a
 
 But let's just say that in a general way, I have become convinced over a period of a number of years, starting very skeptical and quite ignorant of the subject. I have become convinced that there is a phenomenon, a legitimate phenomenon, which we call abduction, which seems to involve highly anomalous events in people's lives. They do not invite these events. They are perfectly rational, sane people with nothing to gain by creating this hideous distortion and distraction in their life.
 
-It appears that it is associated with a with a form of intelligence that is not known to us, and we term that alien. But I think alien has connotations which may be inaccurate. But I would like to say there is a genuine phenomenon. It is affecting many, many thousands of people. That is my personal opinion.
+It appears that it is associated with a form of intelligence that is not known to us, and we term that alien. But I think alien has connotations which may be inaccurate. But I would like to say there is a genuine phenomenon. It is affecting many, many thousands of people. That is my personal opinion.
 
 [01:45:31] Art Bell:  
 Just curious, sir. Does that comfort you or frighten you?

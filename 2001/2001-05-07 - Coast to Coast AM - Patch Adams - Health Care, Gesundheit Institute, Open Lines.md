@@ -1301,7 +1301,7 @@ I have to tell you. Now, now, now, that's a really important question. We're tal
 Now that you mention that, I don't know if I'm a big fan of it or not.
 
 [01:43:45] Art Bell:  
-In other words, if it wanted to, if it wanted to feast on human blood, then it could have you any time it wanted.
+In other words, if it wanted to feast on human blood, then it could have you any time it wanted.
 
 [01:43:55] Caller 4 (John):  
 Yeah,
@@ -1604,7 +1604,7 @@ Yes.
 I think there's an awful lot of over medication going on.
 
 [02:02:47] Caller 9:  
-Oh, I agree, and you know, just like there's a lot of just like there's a lot of bad mechanics around too. There's a lot of good mechanics. You know, I mean, I just it just makes me feel bad that there's such a blanket. It seems like you know. It made me feel bad. It says `stopshrinks.com`.
+Oh, I agree, and you know, just like there's a lot of bad mechanics around too. There's a lot of good mechanics. You know, I mean, I just it just makes me feel bad that there's such a blanket. It seems like you know. It made me feel bad. It says `stopshrinks.com`.
 
 [02:03:07] Art Bell:  
 Yeah, well, you know, I'll tell you something though. A lot of psychiatric institutions are pretty screwed up, and the kind of care that people get in them is pretty pathetically awful.

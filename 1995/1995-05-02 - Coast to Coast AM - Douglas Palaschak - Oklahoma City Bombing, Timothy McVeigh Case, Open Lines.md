@@ -493,7 +493,7 @@ Have an answer for that.
 And what about the older people who were going to the Social Security office? Do you think they thought they were going to a dangerous place?
 
 [00:31:18] Douglas Palaschak:  
-They should blame that on the on the DEA and the BATF. If they're once again, if these people that are going to be engaged in warfare against the American people, and I contend they are, then they ought to be in a separate building where they don't endanger innocent civilians, so that when somebody, when Tim, like Timothy McVeigh, who decides to strike back against the people who struck at him, strikes back, these people won't have their children.
+They should blame that on the DEA and the BATF. If they're once again, if these people that are going to be engaged in warfare against the American people, and I contend they are, then they ought to be in a separate building where they don't endanger innocent civilians, so that when somebody, when Tim, like Timothy McVeigh, who decides to strike back against the people who struck at him, strikes back, these people won't have their children.
 
 [00:31:39] Caller 6 (Kathy):  
 That doesn't answer the question that I asked.
@@ -569,7 +569,7 @@ Now, the way that Douglas would have us think is that the BATF and DEA should al
 [00:34:59] Douglas Palaschak:  
 I've got a better solution. Let's go back to the old days when the government wasn't used against our own people. You know, we changed the military about 10 years ago and started the military in a drug war against our own people, and the BATF all of a sudden they're in war against us.
 
-What really strikes me and struck other people is the day we watched television and we saw what looked like a tank going up to the arm at the at the Branch Davidian and poked a hole in a wall. That looked as much like a military operation as anything I've ever seen. And that is when the first shot was fired in this war.
+What really strikes me and struck other people is the day we watched television and we saw what looked like a tank going up to the arm at the Branch Davidian and poked a hole in a wall. That looked as much like a military operation as anything I've ever seen. And that is when the first shot was fired in this war.
 
 [00:35:32] Caller 7 (Alex):  
 Right, but the thing is that, like Art has said, one does not justify the other. So because he sat home in his television and was watching what was going on in Waco, then he thought, "Aha! I know what will what will redeem the lives of those people. I'll just go to Oklahoma City and blow up this building." And I mean, it just doesn't make sense.
@@ -844,7 +844,7 @@ On gut, mental instinct,
 And a feeling of patriotism, perhaps.
 
 [00:50:38] Caller 11 (Brad):  
-Now, I have to- I don't agree with the overall method that he did, but I have to agree that there is somewhat of a civil war going on in the country when the, when the government stopped asking us what we wanted and started telling us what we were going to get.
+Now, I have to- I don't agree with the overall method that he did, but I have to agree that there is somewhat of a civil war going on in the country when the government stopped asking us what we wanted and started telling us what we were going to get.
 
 [00:50:54] Douglas Palaschak:  
 I believe you hit the nail right on the head.
@@ -867,7 +867,7 @@ And instead they have said, "How much money can you give me this year?" Because 
 Oh, yeah.
 
 [00:51:17] Douglas Palaschak:  
-Both on the left and the right, we've gone from from the from the left back to the right in this election with the with the Republicans winning, and still the government's out of step with mainstream America.
+Both on the left and the right, we've gone from from the from the left back to the right in this election with the Republicans winning, and still the government's out of step with mainstream America.
 
 [00:51:26] Caller 11 (Brad):  
 I don't think it's partisan based. I think it's all across. Like you said, Republicans, Democrats, moderates, liberals, conservatives, everybody.
@@ -1043,7 +1043,7 @@ First time caller line. You're on the air with Douglas.
 [00:58:59] Caller 15:  
 All right, Art. Douglas. Yes, sir. You know, I've got a problem. You know, I agree with the fact that, that people are entitled to a zealous defense.
 
-But I'm a, I'm a military former military man myself from the Marines, and I was a sniper, and we're target specific. So if this guy had a beef with the ATF or the DEA or the FBI, that should have been the target. That particular office.
+But I'm a military former military man myself from the Marines, and I was a sniper, and we're target specific. So if this guy had a beef with the ATF or the DEA or the FBI, that should have been the target. That particular office.
 
 [00:59:28] Art Bell:  
 You know, that's an awfully good point, caller. Thank you. Douglas, we're at the bottom of the hour. I want you to think about your answer to that particular question, and we'll come back and deal with it after the bottom of the hour. Douglas Palaschak is my guest, attorney at law in California, a man who wants to represent Timothy McVeigh.
@@ -1203,7 +1203,7 @@ Yeah, because I was just saying, you know, there's lots of ways you could go abo
 I think several people have expressed that. I think that's probably true. Yes.
 
 [01:09:50] Caller 19:  
-Yeah. Then I was wondering if you or anybody else might call into the show just one quick question, kind of towards everybody. I was curious if anybody might have any idea. You know, since McVeigh supposedly did this against the BATF and so forth, why didn't he go across or go to the New Orleans branch, which were the people that initiated the attack on the on the Waco thing?
+Yeah. Then I was wondering if you or anybody else might call into the show just one quick question, kind of towards everybody. I was curious if anybody might have any idea. You know, since McVeigh supposedly did this against the BATF and so forth, why didn't he go across or go to the New Orleans branch, which were the people that initiated the attack on the Waco thing?
 
 [01:10:15] Art Bell:  
 Well, as a matter of fact, sir, you're not quite correct about that. As a matter of fact, there is some late news which it might be worth my covering very quickly, and it is this. Listen to this. Listen to this.
@@ -1309,7 +1309,7 @@ All right, gentlemen, hold it, hold it, hold it. He asked a specific question, D
 Prisoner. I think we all know prisoners of war are released after the war unless they committed war crimes. Then there's war crimes trials.
 
 [01:15:29] Caller 21:  
-But you have an est. How are you going to, how are you going to establish that Mr. McVeigh is a prisoner of war, counselor? When you get into a court in front of a judge,
+But you have an est. How are you going to establish that Mr. McVeigh is a prisoner of war, counselor? When you get into a court in front of a judge,
 
 [01:15:38] Art Bell:  
 Yes,
@@ -1369,7 +1369,7 @@ Yes.
 All right. You feel that Timothy McVeigh defense and the defense that you may use, is that he bombed this building to send a signal from the events such as Waco, correct?
 
 [01:16:36] Douglas Palaschak:  
-That's correct. And whenever there's civil unrest in the country, we had similar things happen during the Vietnamese War when people felt very strongly that the government was in the in the wrong position. And now we're finding out 20 years later, McNamara, the guy who sort of ran the war, said, "Yeah, you know, you were right. I'm changing my position. Twenty years later, I'm going to tell you you were right."
+That's correct. And whenever there's civil unrest in the country, we had similar things happen during the Vietnamese War when people felt very strongly that the government was in the wrong position. And now we're finding out 20 years later, McNamara, the guy who sort of ran the war, said, "Yeah, you know, you were right. I'm changing my position. Twenty years later, I'm going to tell you you were right."
 
 [01:16:54] Caller 22 (Nick):  
 All right. Let's say for a second that you're not even defending McVeigh. And let's say for the sake of argument, he's defended by somebody else and he's found guilty. Okay. You already stated that he shouldn't be killed because he killed these other people. Is that correct?
@@ -1965,7 +1965,7 @@ You mean I'm waffling?
 Yeah, that's right.
 
 [01:48:09] Douglas Palaschak:  
-I don't think it's a it's a mistake to change your position when somebody brings up a good point. And I don't like to see things in clearly black and white. I'm just saying, as far as, as-
+I don't think it's a mistake to change your position when somebody brings up a good point. And I don't like to see things in clearly black and white. I'm just saying, as far as, as-
 
 [01:48:20] Art Bell:  
 Just like the president would answer.
@@ -2065,7 +2065,7 @@ Yes, sir. My name's A.J. from Huffman, Texas.
 Yes, A.J.
 
 [01:54:39] Caller 35 (A.J.):  
-And I'm a first-time caller, but seems to me like if Douglas is going to help this man at all, he needs to know something about some of the cases. He says he knows something about Waco, and if he knew anything about Waco, he would have known that the jury found the people innocent, the judge overturned it, the and as far as who shot first, most people, and in the in the courtroom, it came out that the the ATF shot first. The ATF didn't serve a warrant, didn't have the warrant, didn't have a legal warrant anyhow.
+And I'm a first-time caller, but seems to me like if Douglas is going to help this man at all, he needs to know something about some of the cases. He says he knows something about Waco, and if he knew anything about Waco, he would have known that the jury found the people innocent, the judge overturned it, the and as far as who shot first, most people, and in the courtroom, it came out that the the ATF shot first. The ATF didn't serve a warrant, didn't have the warrant, didn't have a legal warrant anyhow.
 
 [01:55:20] Art Bell:  
 Well, we're not here to reargue Waco, sir.
@@ -2119,7 +2119,7 @@ Ah, yes, Doug. Yes, hi. Where in this country do you think that they can get a f
 That's a good question.
 
 [01:57:17] Caller 37:  
-I was thinking about that too. Ah, people in the in the Patriot Movement would like him to have a trial in Montana somewhere. I believe he's going to have to go to some place where they have sort of both sides represented. Which I'm thinking Ventura County, California. But I don't know. It's a good question.
+I was thinking about that too. Ah, people in the Patriot Movement would like him to have a trial in Montana somewhere. I believe he's going to have to go to some place where they have sort of both sides represented. Which I'm thinking Ventura County, California. But I don't know. It's a good question.
 
 [01:57:37] Art Bell:  
 I'm sure they will move for change of venue. Yes,
@@ -2308,7 +2308,7 @@ Good morning. I've got a story here on Bo Gritz on a statement allegedly made by
 
 I must tell you, ladies and gentlemen, I'm beginning to feel a heavy weight of sadness. You know it. I really mean that because you know what I'm afraid is occurring is exactly what I was afraid of. I'm afraid that we are almost in a war with ourselves. Do you see how close it is? Did you listen to this guest I had on? He shared views with McVeigh. Did you listen to this guest? There's a lot of people around like that right now, and I'm telling you, there's going to be a war. And I'm beginning to feel as though what the lady said a little while ago, the one who talked about escalation, is right. You know, maybe that's what we've got on our hands here, the beginning of it. And if that's true, that's really sad. Oh God, that's sad.
 
-Are you really ready to lose your country? You people out there that are calling yourself patriots, you people, and I know there's more of you. You people that will blow up buildings, if the government knocks on your door to investigate or with a with a legal search warrant, you're going to start shooting at them. That's going to mean a war, and a quickly escalating war, and that could easily begin be the beginning of the end of this country. Don't you know that? Don't you realize what you're risking? Haven't you really thought about it? Can you stand back from your extremist views for two seconds and realize what you're about to perpetrate? I think I'm talking to a lot of people out there right now who are some of these people, and I'm telling you, man, rethink your position.
+Are you really ready to lose your country? You people out there that are calling yourself patriots, you people, and I know there's more of you. You people that will blow up buildings, if the government knocks on your door to investigate or with a legal search warrant, you're going to start shooting at them. That's going to mean a war, and a quickly escalating war, and that could easily begin be the beginning of the end of this country. Don't you know that? Don't you realize what you're risking? Haven't you really thought about it? Can you stand back from your extremist views for two seconds and realize what you're about to perpetrate? I think I'm talking to a lot of people out there right now who are some of these people, and I'm telling you, man, rethink your position.
 
 Do a little travel, get a life, find out what the rest of the world is like. Travel's good for you in that regard. Try going to a few other countries where they really don't have the freedoms that we still have, despite the real erosion that is occurring. Go find out what it's like in a land where you don't have freedom of travel or movement, or where they can arrest you and take you down, beat the holy hell out of you until you confess to something that you didn't commit. Try visiting one of those countries before you decide to take to arms to try to change this one into God knows what.
 
@@ -2419,7 +2419,7 @@ I didn't say that.
 I know you didn't say that. I'm saying that so that you understand that the people that that believe that are basically many of them ready to go to war.
 
 [02:26:13] Caller 43:  
-Right. Okay. Let's don't forget our Constitution, and a lot of people need to start reading the Constitution again. We need to bring that out because that is the foundation of our of our law enforcement.
+Right. Okay. Let's don't forget our Constitution, and a lot of people need to start reading the Constitution again. We need to bring that out because that is the foundation of our law enforcement.
 
 [02:26:24] Art Bell:  
 Yeah, but see about these people that are ready to take to arms, you're damn right they better read it and they better understand what they're risking.
@@ -3228,7 +3228,7 @@ No, of course not.
 All right. Well, there was a typo in it, but anyway, Article Six of the Constitution provides a mechanism by which we can change the entire thing. We can rewrite the entire Constitution, and we can do that by calling conventions in three-fourths of the states.
 
 [03:16:08] Art Bell:  
-I'm very well aware of that, sir. But you also ought to be aware of the great danger of doing such a thing. It could have the same end result, roughly, as a as a full armed revolution might have.
+I'm very well aware of that, sir. But you also ought to be aware of the great danger of doing such a thing. It could have the same end result, roughly, as a full armed revolution might have.
 
 [03:16:20] Caller 56 (Tony):  
 It certainly would be a terrifying thing. I think also. Yes. But I would prefer it over armed insurrection. And if any of those persons who use the Revolutionary War as some sort of an example, they need go back to history and reread their American history because that was a war of independence against a foreign power that was not-

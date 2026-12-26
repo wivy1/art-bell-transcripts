@@ -44,7 +44,7 @@ Right, a player that won't be a country.
 You mean like an Osama bin Laden kind of thing?
 
 [00:17:28] Caller 1 (Jimmer):  
-I, you know, I'm not going to, I'm not going to go that far out on the limb.
+I, you know, I'm not going to go that far out on the limb.
 
 [00:17:32] Art Bell:  
 Some high school physics student?
@@ -1646,7 +1646,7 @@ And of course, they've already found you know back in '96, I published an articl
 Well, as you pointed out, Doctor Hawass you know rules it with an iron fist there, and he still does. And there are always rumors of you know his political demise and somebody else coming along who might suddenly allow exploration that he has not. But all of the rumors of his demise have proven to be somewhat premature.
 
 [02:14:38] Sean David Morton:  
-It's not going to happen. He's going to eventually become the director of the Supreme Council Antiquities. He's like a movie star in Egypt, and I also I mean I like Zahi. I think he's a I think he's a great guy, and I believe that he's legitimate. If I was to go and say to the University of Chicago and had a million bucks and could actually approach him with a university study that was directly legitimate to doing certain things, like for example, like Gantenbrink had to do.
+It's not going to happen. He's going to eventually become the director of the Supreme Council Antiquities. He's like a movie star in Egypt, and I also I mean I like Zahi. I think he's a great guy, and I believe that he's legitimate. If I was to go and say to the University of Chicago and had a million bucks and could actually approach him with a university study that was directly legitimate to doing certain things, like for example, like Gantenbrink had to do.
 
 [02:15:02] Caller 12:  
 Yes.

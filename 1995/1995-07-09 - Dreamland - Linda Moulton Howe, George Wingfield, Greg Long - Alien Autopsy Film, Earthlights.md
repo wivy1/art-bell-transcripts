@@ -289,7 +289,7 @@ And so I went up and met Bill Vogel and began looking into his reports and looki
 In other words, he was like-he was kind of up on top of a hill or a mountain, overlooking a large area of forest and looking for fires. I mean, that's why he was there, right?
 
 [00:38:02] Greg Long:  
-Well, that's right. What he had is he had a network of observers. Actually, he was based down in Toppenish, which is down there in the in the middle of the reservation. But his fire lookouts would travel up to a number of peaks, three-thousand-, four-thousand-, five-thousand-foot-high peaks, and these peaks overlook the Indian lands there. Much of the Indian reservation is heavily forested, and of course during the summer there's the tendency for fires in the Pacific Northwest to the timber and forest up here.
+Well, that's right. What he had is he had a network of observers. Actually, he was based down in Toppenish, which is down there in the middle of the reservation. But his fire lookouts would travel up to a number of peaks, three-thousand-, four-thousand-, five-thousand-foot-high peaks, and these peaks overlook the Indian lands there. Much of the Indian reservation is heavily forested, and of course during the summer there's the tendency for fires in the Pacific Northwest to the timber and forest up here.
 
 [00:38:31] Art Bell:  
 Sure, and you've got a photograph of one of the stations. Is it Sopelia?
@@ -434,7 +434,7 @@ Well, you know, there's another report that I should mention to you, and it's Th
 Oh yes.
 
 [00:56:26] Greg Long:  
-You know, I, I, in preparing for your show, I went back and looked in here, and on page 123 there is the transcripts of the, of the interviews that were held with Betty and Barney Hill, and at the close of their experience, when they left the scene, they saw a bright, huge ball which was orange. I'm quoting it right here. It was a bright, huge ball, orange. It was a beautiful, bright ball.
+You know, I, I, in preparing for your show, I went back and looked in here, and on page 123 there is the transcripts of the interviews that were held with Betty and Barney Hill, and at the close of their experience, when they left the scene, they saw a bright, huge ball which was orange. I'm quoting it right here. It was a bright, huge ball, orange. It was a beautiful, bright ball.
 
 And as they were driving away, they heard a beeping sound, which seemed to be coming from behind their automobile, so it may be that the you know beeping sounds are being emitted by balls of light, which are craft, which are carrying beings. So the problem is putting all these pieces together, and the only way to do it is to go to particular areas like Yakima or be able to gather enough data from disparate locations, from independent observers.
 
@@ -598,7 +598,7 @@ Baton Rouge, Louisiana. Yes, sir.
 I lived in North Carolina back in the '80s, and there was a, I think, fairly well-known legend or set of stories about lights that danced through the hills and hollows in some part of the Piedmont or the Appalachians. I wonder if you're familiar with that.
 
 [01:09:27] Greg Long:  
-Well, I am familiar with spook lights and ghost lights. A lot of those reports, which are of small balls of light, in this case we're talking about several inches to maybe a few feet in diameter, are reported from the Appalachian or middle southern, I guess, area of the of the states, as well as the Midwest, parts of the Midwest. I can't pinpoint exact areas.
+Well, I am familiar with spook lights and ghost lights. A lot of those reports, which are of small balls of light, in this case we're talking about several inches to maybe a few feet in diameter, are reported from the Appalachian or middle southern, I guess, area of the states, as well as the Midwest, parts of the Midwest. I can't pinpoint exact areas.
 
 There are the Brown Mountain Lights, I believe, in North Carolina, which is a famous locale for observations of these kinds of lights. But there's a long, extensive body of literature on what are called spook lights or ghost lights, which have some connection to folklore. Although I'm not really convinced that it has anything to do with myth or legend, I think they are real. But typically, they are small and they are often white in color or bluish or again orange in color.
 
@@ -816,7 +816,7 @@ You know, Mark Rodeghier, who is the scientific director of the Center for UFO S
 Interesting, because Greg, I've been hearing reports lately that scientists have actually developed some sort of device that can produce an EMF type pulse that can stop a car. I mean, they're doing research so that you know, police, in instead of having a high-speed car chase, can point this at a car and stop the engine. So you know it's not outrageous apparently that there would be this sort of energy possible.
 
 [01:30:54] Greg Long:  
-Yeah, certainly. There's a famous case called the Val Johnson case, in which a sheriff's deputy in I think it was Minnesota or Michigan in the in the late 1970s saw a ball of light which was suspended over a highway, and this thing came hurtling at him and hit struck his automobile, and he became unconscious for a period of time. And the car was studied by the Center for UFO Studies working with General Motors, and they looked at the windshield and a bent antenna and chips of paint that were burnt off of the of the car and that kind of thing. And certainly, is possible that you can generate some kind of ball or beam of energy and disable you know engines and people.
+Yeah, certainly. There's a famous case called the Val Johnson case, in which a sheriff's deputy in I think it was Minnesota or Michigan in the late 1970s saw a ball of light which was suspended over a highway, and this thing came hurtling at him and hit struck his automobile, and he became unconscious for a period of time. And the car was studied by the Center for UFO Studies working with General Motors, and they looked at the windshield and a bent antenna and chips of paint that were burnt off of the car and that kind of thing. And certainly, is possible that you can generate some kind of ball or beam of energy and disable you know engines and people.
 
 [01:31:30] Art Bell:  
 That's really something. I suppose that ball lightning though would have a great deal of EMF energy contained in it, wouldn't it?

@@ -2129,7 +2129,7 @@ Oh, hi, Art Bell.
 Yes.
 
 [03:02:24] Caller 19:  
-Uh, yeah, I called earlier when I wanted to share with your with your guest. I don't know you when you put me on hold. Is there just normally silence? Do you have background music?
+Uh, yeah, I called earlier when I wanted to share with your guest. I don't know you when you put me on hold. Is there just normally silence? Do you have background music?
 
 [03:02:31] Art Bell:  
 No. First of all, turn off your radio, please.
@@ -2177,7 +2177,7 @@ Talk about anything, okay.
 Yeah.
 
 [03:03:07] Caller 19:  
-I have two daughters by two different marriages, and one's in their forties, and the other one is in her thirties now. Anyway, the first one, the first daughter, she's forty, forty-some. She had a she had a fear ever since she was a little girl. She always seemed to be afraid of everything. And then we found out later when she could talk that she couldn't stand to have closet doors open.
+I have two daughters by two different marriages, and one's in their forties, and the other one is in her thirties now. Anyway, the first one, the first daughter, she's forty, forty-some. She had a fear ever since she was a little girl. She always seemed to be afraid of everything. And then we found out later when she could talk that she couldn't stand to have closet doors open.
 
 [03:03:33] Art Bell:  
 Oh, I can't either.
@@ -2387,7 +2387,7 @@ Well, we can't ascertain that at this point in time. She's not saying how she kn
 Well, I would think that they'd be unlikely to print a whole lot without getting some background from her on why she believes this to be true.
 
 [03:18:38] Caller 23 (Ross):  
-Well, that we don't know. Apparently, it's a it's a group of people. She's just appears to be the spokeswoman for another party of people as well, and there's great interest in the Western Australian deserts. If people do have a map or have access to a map, you find Perth in Western Australia, and you traverse in about 1,500 kilometres to the east, or around 1,000 miles thereabouts, and you find a place called Kalgoorlie. That's K A L G W O R L I E, and it's between halfway between the South Australian border and Kalgoorlie, and on the eastern side of the Great Victorian Desert, one of the most inhospitable places on the planet.
+Well, that we don't know. Apparently, it's a group of people. She's just appears to be the spokeswoman for another party of people as well, and there's great interest in the Western Australian deserts. If people do have a map or have access to a map, you find Perth in Western Australia, and you traverse in about 1,500 kilometres to the east, or around 1,000 miles thereabouts, and you find a place called Kalgoorlie. That's K A L G W O R L I E, and it's between halfway between the South Australian border and Kalgoorlie, and on the eastern side of the Great Victorian Desert, one of the most inhospitable places on the planet.
 
 [03:19:27] Art Bell:  
 Does does she give any information about when this occurred? How long ago?
@@ -2483,7 +2483,7 @@ Yes, sir.
 Okay.
 
 [03:23:47] Caller 25 (Mark):  
-Been been listening with great intent the past couple of nights about the about the contrails and whatnot, especially last night.
+Been been listening with great intent the past couple of nights about the contrails and whatnot, especially last night.
 
 [03:23:55] Art Bell:  
 Yes, sir.

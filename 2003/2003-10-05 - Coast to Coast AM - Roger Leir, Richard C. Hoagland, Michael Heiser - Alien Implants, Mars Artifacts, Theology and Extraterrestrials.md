@@ -638,7 +638,7 @@ What? Huh?
 Right.
 
 [00:50:36] Richard C. Hoagland:  
-How the heck can you take a picture with this camera at night? They have trouble taking pictures when the sun is fairly low above the horizon. How the heck do they take it at night? So I looked a little closer, and in the in the data block, there's a whole bunch of angles listed. You know, the sub spacecraft point, where the sun is. You know, the angle that the spacecraft is rolled to the to the ground, all that stuff,
+How the heck can you take a picture with this camera at night? They have trouble taking pictures when the sun is fairly low above the horizon. How the heck do they take it at night? So I looked a little closer, and in the data block, there's a whole bunch of angles listed. You know, the sub spacecraft point, where the sun is. You know, the angle that the spacecraft is rolled to the to the ground, all that stuff,
 
 [00:51:02] Richard C. Hoagland:  
 And there's one little line that says phase angle, which is the angle between the sun, the surface, and the camera, which read ninety point three oh four degrees.
@@ -1031,7 +1031,7 @@ What a concept.
 Yeah.
 
 [01:07:07] Richard C. Hoagland:  
-Okay. What this little spacecraft did is look down at Cydonia, home of the face and the D and M pyramid, and the city of pyramids to the west. And before the sun had even come up, when the sky was dark with a glimmer of light in the in the east, above where it would come up, it took a picture. Actually, took five pictures simultaneously.
+Okay. What this little spacecraft did is look down at Cydonia, home of the face and the D and M pyramid, and the city of pyramids to the west. And before the sun had even come up, when the sky was dark with a glimmer of light in the east, above where it would come up, it took a picture. Actually, took five pictures simultaneously.
 
 [01:07:27] Art Bell:  
 But I'm saying, describe this photograph visually. Tell them exactly how dramatic it is.
@@ -1133,7 +1133,7 @@ Yeah, I was between rooms and I didn't do that, so I've had to wait like everybo
 Uh huh.
 
 [01:10:31] Richard C. Hoagland:  
-In addition, go back to the first image. All right. If you've got the you've got the page up there,
+In addition, go back to the first image. All right. If you've got the page up there,
 
 [01:10:36] Art Bell:  
 I do. I'm there.
@@ -1190,7 +1190,7 @@ Yes.
 It looks like they were up there hammering shingles on this thing. That's why I say, Art, It's not rock. I never said it was rock. Everybody else has assumed it's Mount Rushmore. We never did. We said if this thing is manufactured, given the prevailing winds, which are going to blow dust storms from the west, the western side has been moth-eaten and bitten to hell by sandstorms. The eastern side has been more or less protected.
 
 [01:11:40] Art Bell:  
-No, I mean clearly, as you look at, for example, I'm looking at the photograph. I can't tell you which one it is. It doesn't matter. But it shows the face, and then it shows other large protruding object objects on the surface of Mars in the in the same area, and they have not even close to the same kind of reflectivity. I mean, it's like day and night. Right now, that's the
+No, I mean clearly, as you look at, for example, I'm looking at the photograph. I can't tell you which one it is. It doesn't matter. But it shows the face, and then it shows other large protruding object objects on the surface of Mars in the same area, and they have not even close to the same kind of reflectivity. I mean, it's like day and night. Right now, that's the
 
 [01:12:07] Richard C. Hoagland:  
 Long skinny one, right?
@@ -1391,7 +1391,7 @@ And that money stays here. It then has what's called a multiplier effect. And I'
 Somebody named Hanson Fast blast following Richard. Art, have you ever wondered if perhaps maybe we've already had a manned mission to Mars? Ask Richard what his thoughts are on that question.
 
 [01:19:03] Richard C. Hoagland:  
-If you had asked me this even a couple years ago, I would have said, huh. But given what I know of the black ops people and given what I know of some other things that we've bumped into, I would bet probably even money that someone with some very advanced technology has already been where we're looking. Let me give you one clue, one public clue, that we're possibly not on the on the wrong path on this.
+If you had asked me this even a couple years ago, I would have said, huh. But given what I know of the black ops people and given what I know of some other things that we've bumped into, I would bet probably even money that someone with some very advanced technology has already been where we're looking. Let me give you one clue, one public clue, that we're possibly not on the wrong path on this.
 
 [01:19:40] Art Bell:  
 Yeah.
@@ -1511,7 +1511,7 @@ Well, the panel in Roswell was called "Ancient of Days." The panel that we're do
 Yes,
 
 [01:24:16] Richard C. Hoagland:  
-If some of it is related to us, what does it mean for all of us, and when do we confront the huge meanings, the big picture, the ultimate questions, which have to do with how we relate to the to the infinite?
+If some of it is related to us, what does it mean for all of us, and when do we confront the huge meanings, the big picture, the ultimate questions, which have to do with how we relate to the infinite?
 
 [01:24:32] Art Bell:  
 Remember earlier on the telephone, we were talking about. You said you enjoyed last night's show with Dr. Klatz, and one of the things was that a lot of people actually expressed total disdain for the concept of not dying, total disdain. I mean, they're just happy to pass on. They're happy to die, and seemed impossible. And yet, that's what they want. That's what they believe. That's what they think is true. And there's a relationship here, a parallel. And we're going to find out all about that. So, Richard, hold on. We'll scratch up. Mike Heiser, and we'll have this discussion about man. Well, no, let's put God first. God, man, and ET, and what it all means. Coming right up in the night time from the high desert. This is Coast to Coast AM.
@@ -1592,7 +1592,7 @@ Well, I think it depends on a couple things. I think it depends. I don't want th
 Well, I don't know a lot of them that say it would be neat, but I do know a lot of them who get really angry. They send me emails, and oh boy, I'm telling you, we are toying with concepts given directly by Lucifer.
 
 [01:34:35] Michael Heiser:  
-Right. Well, here, here, like I've always come on the on the show and called myself the Equal Opportunity Offender. So here we go. That's because I agree with you, and I do think that the scenario painted in Brookings, is is real.
+Right. Well, here, here, like I've always come on the show and called myself the Equal Opportunity Offender. So here we go. That's because I agree with you, and I do think that the scenario painted in Brookings, is is real.
 
 [01:34:49] Art Bell:  
 Me too.
@@ -1718,7 +1718,7 @@ No, no, not at all. There are lots of ways within. I mean, I'm a text person. Ok
 Yes.
 
 [01:40:21] Michael Heiser:  
-But the question I ask myself, you know, in this issue or whatever issue, is what can the text sustain? What does the text allow? There are lots of ways, you know, to look at Genesis, and not see grammatically. I'm not just making it up. I'm saying grammatically that there is a lineal progression from a specific point in time. My own view actually is that Genesis 1:1 does not speak of the original creation event. I think it refers to a to a subsequent creation event, to the original, you know, point of origin, Big Bang, whatever you want to call it.
+But the question I ask myself, you know, in this issue or whatever issue, is what can the text sustain? What does the text allow? There are lots of ways, you know, to look at Genesis, and not see grammatically. I'm not just making it up. I'm saying grammatically that there is a lineal progression from a specific point in time. My own view actually is that Genesis 1:1 does not speak of the original creation event. I think it refers to a subsequent creation event, to the original, you know, point of origin, Big Bang, whatever you want to call it.
 
 [01:40:59] Art Bell:  
 Yeah.
@@ -2000,7 +2000,7 @@ I think you're overestimating the percentage of the Christian world that is fund
 I live. You're underestimating them.
 
 [01:57:17] Michael Heiser:  
-No, I live in this world, and even within even within Christianity, fundamentalism. I mean, if it's defined historically, is a very small percentage of the of the evangelical, the believing Christian world.
+No, I live in this world, and even within even within Christianity, fundamentalism. I mean, if it's defined historically, is a very small percentage of the evangelical, the believing Christian world.
 
 [01:57:32] Art Bell:  
 But I sure like to write email.
@@ -2111,7 +2111,7 @@ To basically study the impact of the space program on all different facets of Am
 A few what ifs.
 
 [02:04:07] Richard C. Hoagland:  
-Meteorology, meteorological satellites, seeding of hurricanes, urban development as monitored by satellites from space, Teflon, new materials, new energy sources-the whole gamut. It's a it's a 400-page book, which I've got one copy of.
+Meteorology, meteorological satellites, seeding of hurricanes, urban development as monitored by satellites from space, Teflon, new materials, new energy sources-the whole gamut. It's a 400-page book, which I've got one copy of.
 
 [02:04:25] Art Bell:  
 But as part of it.

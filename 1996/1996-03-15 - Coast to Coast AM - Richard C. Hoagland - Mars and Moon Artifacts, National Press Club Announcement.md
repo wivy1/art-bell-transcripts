@@ -139,7 +139,7 @@ These are supposed to be frames on a roll of film on magazines of film and Hasse
 Right.
 
 [00:15:30] Richard C. Hoagland:  
-And what we've uncovered is that there's a lot more photographs they took that we have never seen. Anyway, Alex Cook provided me this negative. We made dupes. We enlarged it to the same scale. We scanned it. We enhanced it. I have put both of these frames, these enlargements of this singularly striking thing called the castle, on a on a single image, a single GIF graphic, about 1.2 megabytes, I think.
+And what we've uncovered is that there's a lot more photographs they took that we have never seen. Anyway, Alex Cook provided me this negative. We made dupes. We enlarged it to the same scale. We scanned it. We enhanced it. I have put both of these frames, these enlargements of this singularly striking thing called the castle, on a single image, a single GIF graphic, about 1.2 megabytes, I think.
 
 [00:15:58] Art Bell:  
 All right.
@@ -355,7 +355,7 @@ Clear, transparent. Yeah, you got it. Okay, so these two properties, transparenc
 Okay,
 
 [00:29:40] Richard C. Hoagland:  
-That has been what tipped us off that what we're looking at is glass-like. Notice I say glass-like because we don't really have a sample of this stuff. Although I must say that about half the weight of the Apollo samples returned by the astronauts was glass. All right, if you make very high-tech stuff out of glass, it's no longer the kind of glass that you and I would drink out of, or you know, look through in our in our windows. All right, and what we think this stuff on the moon is made of is not ordinary window glass, but a pretty sophisticated variety of glass. But it's a kissing cousin because it's going to be made of silicon and oxygen, just like ordinary glass. It will have other properties and probably another crystalline structure.
+That has been what tipped us off that what we're looking at is glass-like. Notice I say glass-like because we don't really have a sample of this stuff. Although I must say that about half the weight of the Apollo samples returned by the astronauts was glass. All right, if you make very high-tech stuff out of glass, it's no longer the kind of glass that you and I would drink out of, or you know, look through in our windows. All right, and what we think this stuff on the moon is made of is not ordinary window glass, but a pretty sophisticated variety of glass. But it's a kissing cousin because it's going to be made of silicon and oxygen, just like ordinary glass. It will have other properties and probably another crystalline structure.
 
 [00:30:26] Art Bell:  
 Why-
@@ -1329,7 +1329,7 @@ What I find amazing is that when we, when we, when I got wind of that, in additi
 That issue aside, okay. I mean, here is the article. A. Where did you get it?
 
 [01:43:58] Richard C. Hoagland:  
-Okay, so I put one of my press people, Rowana Martin, who is on the on the press release. By the way, all the faxes and inquiries should come to these people and not to us directly in terms of getting your local affiliates to cover this. Please, all right,
+Okay, so I put one of my press people, Rowana Martin, who is on the press release. By the way, all the faxes and inquiries should come to these people and not to us directly in terms of getting your local affiliates to cover this. Please, all right,
 
 [01:44:13] Art Bell:  
 Right.
@@ -1591,7 +1591,7 @@ I've got some war stories. You know, they dragged me to Hurley's Bar. You know, 
 Well, I think a lot of the media still believes that
 
 [02:01:41] Richard C. Hoagland:  
-It did not make a tinker's blank in the in the field of what humanity was going to be doing and should be concerning itself with. So, what I saw day in and day out, I'm going to stand up and, from my firsthand experience, tell these young new reporters who were not even born when Neil Armstrong set foot upon the moon, in some some measure, some of these kids, I'm going to tell them that what happened is that because the press considered space and the Kennedy vision irrelevant to the human condition, a waste of time, a boondoggle, a welfare agency for aerospace workers-whatever you want to call it. They did not give it the time of day. They didn't even begin to ask the kind of questions they should have asked or would have asked of DOD or Housing or HUD or Health and Human Services or Welfare or any of those things that are now the major issues. And so the folks on the inside who were trying to put one over on them, they had a piece of cake because nobody ever asked them any hard questions. They got away with murder practically, almost if I'm right about thirteen, because the esteemed press from the New York Times on down never really took space seriously. It's out there. We live here. Who the hell cares?
+It did not make a tinker's blank in the field of what humanity was going to be doing and should be concerning itself with. So, what I saw day in and day out, I'm going to stand up and, from my firsthand experience, tell these young new reporters who were not even born when Neil Armstrong set foot upon the moon, in some some measure, some of these kids, I'm going to tell them that what happened is that because the press considered space and the Kennedy vision irrelevant to the human condition, a waste of time, a boondoggle, a welfare agency for aerospace workers-whatever you want to call it. They did not give it the time of day. They didn't even begin to ask the kind of questions they should have asked or would have asked of DOD or Housing or HUD or Health and Human Services or Welfare or any of those things that are now the major issues. And so the folks on the inside who were trying to put one over on them, they had a piece of cake because nobody ever asked them any hard questions. They got away with murder practically, almost if I'm right about thirteen, because the esteemed press from the New York Times on down never really took space seriously. It's out there. We live here. Who the hell cares?
 
 [02:03:03] Art Bell:  
 All right. Now,
@@ -2052,7 +2052,7 @@ There is so much information here to be processed and verified that we are looki
 Right, I understand.
 
 [02:23:45] Richard C. Hoagland:  
-But your but your question is very appropriately timed because it's now time to bring these together: the Hebrew language, the letter forms, as well as the sacred forms of the Greek alphabet and the Arabic alphabet, to name three, all appear be derived from the same mathematical equation, which generates a shadowgram, which generates the letters. All right, and when you look at that shadowgram from different directions, different geometric angles, it looks different. That's what gives you the different letter shapes. It looks as if these ancient sacred texts that talk about the origin of everything are written in a language crafted out of the very mathematics that describes everything. And somebody did that by design.
+But your question is very appropriately timed because it's now time to bring these together: the Hebrew language, the letter forms, as well as the sacred forms of the Greek alphabet and the Arabic alphabet, to name three, all appear be derived from the same mathematical equation, which generates a shadowgram, which generates the letters. All right, and when you look at that shadowgram from different directions, different geometric angles, it looks different. That's what gives you the different letter shapes. It looks as if these ancient sacred texts that talk about the origin of everything are written in a language crafted out of the very mathematics that describes everything. And somebody did that by design.
 
 [02:24:39] Caller 7:  
 That wouldn't make sense. I had seen a show about a guy who went into a cave for a while and it changed his internal clock and his I happened to just be thinking about it and looked at the timing his clock changed to and it was actually correlated to a very closely to a Martian day I thought that was kind of interesting
@@ -2106,7 +2106,7 @@ Okay, the last two things are really quick here. One of the preeminent people in
 All right, I do. Yes. What do you recall of the description of the object, Richard?
 
 [02:26:54] Richard C. Hoagland:  
-Well, all right. The actual object is not what it was claimed to be. The this just gets complicated. If you're trying to keep something secret, Arthur, in the in the world we live in now, it's very hard to keep secret.
+Well, all right. The actual object is not what it was claimed to be. The this just gets complicated. If you're trying to keep something secret, Arthur, in the world we live in now, it's very hard to keep secret.
 
 [02:27:08] Art Bell:  
 Sure.
@@ -2142,7 +2142,7 @@ Former chief celestial mechanics expert at the U.S. Naval Observatory in Washing
 All right.
 
 [02:29:19] Richard C. Hoagland:  
-Now, here's what's really interesting, though. There should be no cloud of rocks floating around Phobos for the for the Russian spacecraft to bang into.
+Now, here's what's really interesting, though. There should be no cloud of rocks floating around Phobos for the Russian spacecraft to bang into.
 
 [02:29:28] Art Bell:  
 Right.

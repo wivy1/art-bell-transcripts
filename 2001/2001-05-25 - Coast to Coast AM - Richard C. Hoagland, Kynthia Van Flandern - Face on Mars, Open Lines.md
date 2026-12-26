@@ -821,7 +821,7 @@ But that's not what it is. You have to take what it is, not what it isn't.
 Right. I'll give you that. All those years ago, you said hominoid feline. There's no question about what you said.
 
 [01:04:13] Richard C. Hoagland:  
-Because there's a method to that. There's a model. All right. You know, if you look, let me finish the thought. If you look at the if you look at the Sphinx in Egypt, all right, which is well known to everybody,
+Because there's a method to that. There's a model. All right. You know, if you look, let me finish the thought. If you look at the Sphinx in Egypt, all right, which is well known to everybody,
 
 [01:04:27] Art Bell:  
 Sure.

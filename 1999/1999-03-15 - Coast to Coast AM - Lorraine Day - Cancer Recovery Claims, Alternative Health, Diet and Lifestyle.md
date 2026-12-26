@@ -2365,7 +2365,7 @@ Yeah, I agree with you, and I believe you, except that I don't think it was alon
 Huh.
 
 [02:52:55] Caller 24 (John):  
-And that it rotates at like 60,000 revolutions. I don't know if it was per minute or what, but it was pressurized at 250,000 atmospheres, which is quite I guess dense or whatever. And that it was at 250 degrees Kelvin. So it was at a certain temperature, and it was rotating quite quickly, and I guess that's the way it was powered. But I just wanted to, I just wanted to let you know that.
+And that it rotates at like 60,000 revolutions. I don't know if it was per minute or what, but it was pressurized at 250,000 atmospheres, which is quite I guess dense or whatever. And that it was at 250 degrees Kelvin. So it was at a certain temperature, and it was rotating quite quickly, and I guess that's the way it was powered. But I just wanted to let you know that.
 
 [02:53:24] Art Bell:  
 Well, I appreciate it. Thank you. Information. I've definitely appreciated, sir. Thank you.

@@ -1229,7 +1229,7 @@ At 30 miles, at your highest point, where will you be with respect to gravity?
 Well, this is an interesting about gravity that the gravity remains constant for a very long ways in space. The reason that the people are weightless experience weightlessness, for instance, in the space shuttle, the International Space Station, is because the spacecraft is orbiting the Earth at 17,500 miles an hour, and the centrifugal force at that speed is exactly cancels out the pull of gravity.
 
 [01:37:10] Art Bell:  
-But if you were to if you were to stop the space shuttle in its present orbit and just brought it to zero miles per hour,
+But if you were to stop the space shuttle in its present orbit and just brought it to zero miles per hour,
 
 [01:37:21] Brian Walker:  
 Maybe would fall down have they'd have a percentage gravity less than Earth, but it would be marginal. It wouldn't be like.

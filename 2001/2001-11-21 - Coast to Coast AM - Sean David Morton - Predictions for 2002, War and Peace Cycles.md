@@ -1313,7 +1313,7 @@ So that it reflects sunlight, so that we can continue to use petroleum products 
 That would be an attempt to lessen the effects of global warming.
 
 [01:34:30] Sean David Morton:  
-Lessen the effects of global warming, basically reflect sunlight back into the atmosphere, and at the same time allow us to extend the petroleum economy for maybe another 20 years. We know that aluminum sulfides cause, when they're in detergents and deodorants, cause Alzheimer's disease. We also know that concentrations of this stuff that have been sprayed in towns in Canada cause short term memory loss on a massive scale. The whole towns of people walk outside and you know can't remember where they parked their car in the morning, and it's a you know it's a big joke up there. But there's a you know the mother of all lawsuits is waiting to spring here. The other thing is that this is some kind of that this is some kind of vaporized anthrax vaccine that they knew that these attacks were coming.
+Lessen the effects of global warming, basically reflect sunlight back into the atmosphere, and at the same time allow us to extend the petroleum economy for maybe another 20 years. We know that aluminum sulfides cause, when they're in detergents and deodorants, cause Alzheimer's disease. We also know that concentrations of this stuff that have been sprayed in towns in Canada cause short term memory loss on a massive scale. The whole towns of people walk outside and you know can't remember where they parked their car in the morning, and it's a you know it's a big joke up there. But there's a you know the mother of all lawsuits is waiting to spring here. The other thing is that this is some kind of vaporized anthrax vaccine that they knew that these attacks were coming.
 
 [01:35:12] Art Bell:  
 I've thought of that as well.
@@ -1723,7 +1723,7 @@ He's got to. He's got you know. He's got another dig going on in Bahariya, which
 Yes,
 
 [02:16:02] Sean David Morton:  
-And you know I saw it. I had a guy who was a friend of mine from when I was a kid living there, you know, unlock the gate and take me in and show me this hole. Says, well, it's down there, but it's all it was all flooded when I was there in '96. How much he actually does know? Remember, you know, Zahi's whole thing is to kind of is to kind of make sure the establishment archaeological timeline doesn't get too screwed up. But at the same time, he also does admit that you know it's possible that the Sphinx is maybe 12,000 years old because there's been enough scientific evidence presented that the area around the Sphinx is 12,000 years old.
+And you know I saw it. I had a guy who was a friend of mine from when I was a kid living there, you know, unlock the gate and take me in and show me this hole. Says, well, it's down there, but it's all it was all flooded when I was there in '96. How much he actually does know? Remember, you know, Zahi's whole thing is to kind of make sure the establishment archaeological timeline doesn't get too screwed up. But at the same time, he also does admit that you know it's possible that the Sphinx is maybe 12,000 years old because there's been enough scientific evidence presented that the area around the Sphinx is 12,000 years old.
 
 [02:16:39] Art Bell:  
 Okay, listen, we're short on time. I'm going to take that as a yes. Is that okay? That's a yes, folks. You imagine satellites looking down on us. HAARP looking down on us.

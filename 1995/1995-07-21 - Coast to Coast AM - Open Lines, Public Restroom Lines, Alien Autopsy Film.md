@@ -30,7 +30,7 @@ Next couple of stories, I guess, several stories in a way about women, women at 
 
 The late ABC show did a piece on women in bathrooms, and it's all extremely sad. Apparently, women don't have, or one of their biggest complaints, period, is that they do not have bathrooms. There are not bathrooms for women, or enough bathrooms for women. So, I wonder what you make out of that? Not enough bathrooms for women. They showed long, long lines for women, and women were complaining bitterly that going to events, you know, movies and stage shows and wherever it is that women go, there are not enough women. Moreover, it takes them more time in the bathroom.
 
-Now, all of this may seem silly, but some women are getting so incensed and in a hurry that they're marching into men's rooms, which they say are empty or nearly empty, and it's a real horror. I mean, I would be horrified to be the one guy in a in a men's room and have a troop of ladies or a lady or a troop of ladies come marching in, demanding demanding to be able to use the facility alongside myself. That would that would bother me. So I wonder if it would if it would bother you. Anyway, that's a little more news on women and women out there may wish to confirm it and say, yes, it is true, Art, or it's a bunch of baloney, and they were just doing a kind of a story that looks interesting. I have a feeling, kind of a sneaky suspicion, that it's probably true.
+Now, all of this may seem silly, but some women are getting so incensed and in a hurry that they're marching into men's rooms, which they say are empty or nearly empty, and it's a real horror. I mean, I would be horrified to be the one guy in a men's room and have a troop of ladies or a lady or a troop of ladies come marching in, demanding demanding to be able to use the facility alongside myself. That would that would bother me. So I wonder if it would if it would bother you. Anyway, that's a little more news on women and women out there may wish to confirm it and say, yes, it is true, Art, or it's a bunch of baloney, and they were just doing a kind of a story that looks interesting. I have a feeling, kind of a sneaky suspicion, that it's probably true.
 
 Susan Smith, new details, the final hours, the final days before she killed her children. First, apparently, we found out she was trying to drive off a bridge with her children. In other words, she was going to commit suicide with her children. But one of her children began to cry, so she kept going, went on to the lake, where she first released the parking brake, was going to drown herself. Then pulled it back again.
 
@@ -1428,7 +1428,7 @@ Nightline, perfect example. Every week, three at least three out of the five of 
 So they're presenting something like some old jazz musician or something.
 
 [02:07:00] Caller 21 (Jerry):  
-Exactly right, which is rather curious, I thought. And then quickly, specifically into the into the hearings themselves.
+Exactly right, which is rather curious, I thought. And then quickly, specifically into the hearings themselves.
 
 [02:07:06] Art Bell:  
 Very quickly,
@@ -1675,7 +1675,7 @@ And those are the well-behaved cats you have ever seen.
 All of them?
 
 [02:17:04] Caller 24 (Jim):  
-Yes, sir. They don't never. I got a I got a bass boat out in the back, and I catch like ketchup and stuff. They don't even get in my boat. And she adores them. You all see them when she had little bitty babies. You can hear me where going.
+Yes, sir. They don't never. I got a bass boat out in the back, and I catch like ketchup and stuff. They don't even get in my boat. And she adores them. You all see them when she had little bitty babies. You can hear me where going.
 
 [02:17:16] Unknown Speaker 4:  
 Yeah.
@@ -2411,7 +2411,7 @@ Yeah, I'd imagine there would have been one or two. Hey, Art. Lately, I've reall
 [02:51:45] Art Bell:  
 Yeah, I know. Thank you very much for the call.
 
-It's simply true. I watch very carefully. The networks, all of them - excepting perhaps PBS, it's done a fairly credible job - have been serving the interests of our government in the in the Waco hearings and the Whitewater hearings. The reporting on it is so obviously biased, and in fact, the numbers back that up. I've got a report here, but you don't need a report to know. I mean, you watch the evening news, take your pick, and I don't see how you can help but come to the same conclusion.
+It's simply true. I watch very carefully. The networks, all of them - excepting perhaps PBS, it's done a fairly credible job - have been serving the interests of our government in the Waco hearings and the Whitewater hearings. The reporting on it is so obviously biased, and in fact, the numbers back that up. I've got a report here, but you don't need a report to know. I mean, you watch the evening news, take your pick, and I don't see how you can help but come to the same conclusion.
 
 Doc Democrat actually summed it up, I thought, very artfully, when when he said, wasn't that a great PR move? Democrats did to get that 14-year-old girl in there. Well, not great. Diverted the whole attention and hearing. Yeah, doc, was great. Was great. If it's not important to get the truth, and the only important thing is the political outcome for the president, then yes, doc, it was great. If it's the real truth you want to get to, then it was a great diversion, and the truth is not going to be served. So yeah, sure, it's great move, great political move.
 
@@ -2447,7 +2447,7 @@ I can't believe I'm discussing this on nationwide radio. Anyway, the biggest pro
 Yeah, but still, it doesn't matter because if the primping and mirroring part has to be a part of it, then then when they are there gabbing, they are backing everything up, so to speak, and the ones in the stalls can't very well come out to the mirrors and gab until the gabbers move on.
 
 [02:53:49] Caller 35 (Bonnie):  
-That actually that actually doesn't stop the stall line at all. If you think of it just numerically, say three minutes, you got four stalls. You can only put 88 women through there in the course of an hour. Now, how many men can use the men's room in the course of an hour? I've never been in one.
+That actually doesn't stop the stall line at all. If you think of it just numerically, say three minutes, you got four stalls. You can only put 88 women through there in the course of an hour. Now, how many men can use the men's room in the course of an hour? I've never been in one.
 
 [02:54:05] Art Bell:  
 Well, the answer is many more because they don't sit there and gab. Now, I appreciate your call, but I don't buy what you're saying. If part of the experience for the woman is getting in front of the mirror, having a little talk, primping a little bit, then it backs up the whole system because you've got the one in the stalls. If you've got to make it into mirrors, they can't very well come out of the stalls until the mirrors are clear, right? So the line stays backed up. No, sir, I'm not buying it.
@@ -2511,7 +2511,7 @@ Just like a car insurance.
 It's another opportunity for insurance companies: comprehensive coverage of kids.
 
 [02:56:48] Caller 36 (Don):  
-Right, and I had a I had a something that happened to me in a men's room at a medical facility.
+Right, and I had a something that happened to me in a men's room at a medical facility.
 
 I was just turning around from the urinal, and there was about a ten-year-old girl in there with her dad and her brother. And I tell you, that was kind of disheartening there.
 
@@ -2868,7 +2868,7 @@ I have the answer as to why women go to the bathroom in pairs.
 God knows this has got to be solved shortly, or the program's going to end and we'll never know why.
 
 [03:11:00] Caller 41:  
-All right, I'll make it quick. The reason for it is, I've gone with some friends of mine to a lesbian bar, and what it is is that the women go in pairs for the single fact that they're afraid of someone. Like, it's a, it's a numbers group thing. You know what I mean? If they're like in numbers, it's a lot safer. So they're worried about being approached when they go in.
+All right, I'll make it quick. The reason for it is, I've gone with some friends of mine to a lesbian bar, and what it is is that the women go in pairs for the single fact that they're afraid of someone. Like, it's a numbers group thing. You know what I mean? If they're like in numbers, it's a lot safer. So they're worried about being approached when they go in.
 
 [03:11:19] Art Bell:  
 If the women's- oh, come on.
@@ -2946,13 +2946,13 @@ As soon as I turn my radio down, huh?
 Yes, thank you.
 
 [03:13:51] Caller 42 (Derek):  
-This is Derek from Phoenix, Glock Glutton, and, and the guy who got carried away the other night, called Charlie a punk. I apologize for saying that on your, on your program.
+This is Derek from Phoenix, Glock Glutton, and, and the guy who got carried away the other night, called Charlie a punk. I apologize for saying that on your program.
 
 [03:14:02] Art Bell:  
 Why? Why?
 
 [03:14:02] Caller 42 (Derek):  
-Well, it was true. I just, I just got carried away and I wanted to make a few more points and I just started freaking out, you know, because Charlie, Charlie exudes that kind of response to people, you know, he just kind of-
+Well, it was true. I just got carried away and I wanted to make a few more points and I just started freaking out, you know, because Charlie, Charlie exudes that kind of response to people, you know, he just kind of-
 
 [03:14:12] Art Bell:  
 He does, and he is a punk, so there's nothing to apologize.
@@ -2994,7 +2994,7 @@ Oh, they're the best.
 Yes, they are.
 
 [03:14:54] Caller 42 (Derek):  
-They are the best. Anyway, I just, I just didn't have anything burning just to say. It just sure was nice finding a $10 check for a great telephone.
+They are the best. Anyway, I just didn't have anything burning just to say. It just sure was nice finding a $10 check for a great telephone.
 
 [03:15:03] Art Bell:  
 Thanks, my friend.

@@ -35,7 +35,7 @@ And I think you were out of out of gas on this one, Doc, weeks ago. If you wish 
 [00:14:27] Art Bell:  
 Newt Gingrich, the likely new Speaker of the House of Representatives, is upset. He's upset with the Washington Post. Probably not the first time he's been upset with the Post, which yesterday quoted Mr. Gingrich as referring to Mr. Clinton or actually the Clintons, plural, even though you don't see much of her these days, as, quote, "counterculture McGovernicks." Counterculture McGovernicks. Plus, he referred, according to the Post, to those folks who work for the Clintons as left-wing elitists. Mr. Gingrich is angry. He is being portrayed by the left-wing press as a right-wing bomb thrower, and he said he's been trying to be good lately. And the Washington Post has quoted him, he said, out of context. To me, it sounds like something Gingrich did say, and I don't think he ought to shrink from it. They are counter-culture McGovernicks. They are left-wing elitists in the White House. Why apologize for that? Why would people like Newt Gingrich, admittedly a bomb thrower, political bomb thrower. Why would he want to change what has propelled him as far as he has gone now? If he becomes a wimp, then he'll just be like the rest of them, which, by the way, on some subjects he is anyway.
 
-There is a new NBC/Wall Street Journal poll, actually, that asks a number of questions, and I think you'll find it pretty bad news for the prez. Question one was, "Who should take the lead nationally in policy making? President Clinton or Congress?" What do you think the answer to that was? 55% of the people responding said Congress. 30% of the people responding, not 43%, by the way. 30% said President Clinton should take the lead. Now, 56% of the people responding say the reason they elected Republicans to the to the House and Senate is because of their pledge. Get this: to cut taxes and welfare payments. All of this is really, really bad news for the president.
+There is a new NBC/Wall Street Journal poll, actually, that asks a number of questions, and I think you'll find it pretty bad news for the prez. Question one was, "Who should take the lead nationally in policy making? President Clinton or Congress?" What do you think the answer to that was? 55% of the people responding said Congress. 30% of the people responding, not 43%, by the way. 30% said President Clinton should take the lead. Now, 56% of the people responding say the reason they elected Republicans to the House and Senate is because of their pledge. Get this: to cut taxes and welfare payments. All of this is really, really bad news for the president.
 
 The, by the way, the siege of the tobacco company executives and the tobacco companies by good old Henry Waxman is now history. The new chairman, Bliley, says he's going to end all this nonsense. Henry Waxman says it's a terrible blow to the health of the American people. He was chairman, I say, was past tense, of the House Subcommittee on Health. Bliley is the new chairman. The tobacco investigations and summoning and grueling will end.
 
@@ -330,7 +330,7 @@ I do understand that.
 All right.
 
 [00:36:36] Caller 4 (Tim):  
-What I'm saying is, I think it's a, it's a great prop, and I support it 100%. But do you think the government is actually going to take these people and deport them back? I don't think we have the manpower, the money, the resources, and I think we really -
+What I'm saying is, I think it's a great prop, and I support it 100%. But do you think the government is actually going to take these people and deport them back? I don't think we have the manpower, the money, the resources, and I think we really -
 
 [00:36:49] Art Bell:  
 All right, all right. Thank you. Look, we don't have the money, the manpower, the resources. Right now, having them here is costing three, upwards of $4 billion. So what are you talking about? We don't have the resources. If we took $500 million and put it into border enforcement, into ejecting those who are not here legally, half a billion, I say, we would end up saving conservatively $3 billion. So I don't know what you're talking about. What we can't afford is to let it continue the way it's going right now. That's what we can't afford.
@@ -1158,7 +1158,7 @@ Chris from San Marcos, Texas.
 San Marcos. Boy, I tell you, Chris, we're getting more and more and more calls from WOAI in San Antonio. So I'm beginning to think a lot of people are catching on.
 
 [01:20:11] Caller 20 (Chris):  
-Yeah, we sure are. I had to I had to pause for a minute about that man's comment from San Antonio about the Smith case. That that was kind of upsetting. But reason why I called was to say why ask Clinton to step down when we can watch him destroy his political career?
+Yeah, we sure are. I had to pause for a minute about that man's comment from San Antonio about the Smith case. That that was kind of upsetting. But reason why I called was to say why ask Clinton to step down when we can watch him destroy his political career?
 
 [01:20:29] Art Bell:  
 Well, because it may be that America's immediate future is more important than Bill Clinton's political career.
@@ -1725,7 +1725,7 @@ Really, well, it'll be interesting then to see how far they push term limits.
 Now that they're in there, that's right. I said the same thing not an hour ago.
 
 [01:45:33] Caller 29 (Bill):  
-And and oh, and and something else too. I really do hope, and and all this all this partisan bickering is kind of fun actually, but I really do hope, and in all sincerity, that they can get together and work things out, and and because that's what's best for the country. It's not it's not a question of us versus you. Ha ha ha ha ha.
+And and oh, and and something else too. I really do hope, and and all this all this partisan bickering is kind of fun actually, but I really do hope, and in all sincerity, that they can get together and work things out, and and because that's what's best for the country. It's not a question of us versus you. Ha ha ha ha ha.
 
 I think that they're the Republicans are hurting the country if they bring up Whitewater if they try to crucify.
 
@@ -1855,7 +1855,7 @@ I heard Mr. Clinton say that he's going to do everything in his power to continu
 That's correct.
 
 [01:52:59] Caller 31:  
-Now, I wonder if you heard this. I heard Rush Limbaugh talking about this the other day. On your on your $20 bills, nineteen and ninety one sequence, there is down in the lower right hand corner a little international code. It's between the layers, and he said that that they took one apart, yeah, and found that if you go on a plane with money, and you've got one of those bills in your pocket, they can they can run you through the scanner and find out exactly how much money you're taking out of the country. Had you heard that?
+Now, I wonder if you heard this. I heard Rush Limbaugh talking about this the other day. On your $20 bills, nineteen and ninety one sequence, there is down in the lower right hand corner a little international code. It's between the layers, and he said that that they took one apart, yeah, and found that if you go on a plane with money, and you've got one of those bills in your pocket, they can they can run you through the scanner and find out exactly how much money you're taking out of the country. Had you heard that?
 
 [01:53:38] Art Bell:  
 No, but I have heard there's a new currency about to dawn, and I wouldn't be surprised, but that they might have that ability with this new currency. We don't know what the makeup of it is yet.
@@ -1964,7 +1964,7 @@ They're trying to deliver.
 They're trying to deliver. At least if they can show that the Republicans voted consistently in favor of these things, and it was the Democrats that deadlocked Democrats who were pulling back on term limits and pulling back on a balanced budget.
 
 [02:01:00] Art Bell:  
-Well, they don't want maybe the answer is maybe. Thank you very much for the call. The answer is a big maybe, and I'll tell you why. Because everybody thought it would be that way for the for the Republicans. In other words, the Republicans were able to do that to the president. Let's face it; over the last couple of years, they have stonewalled a bunch of his programs. Now, the president is constantly charged. It's been gridlocked for the sake of gridlock.
+Well, they don't want maybe the answer is maybe. Thank you very much for the call. The answer is a big maybe, and I'll tell you why. Because everybody thought it would be that way for the Republicans. In other words, the Republicans were able to do that to the president. Let's face it; over the last couple of years, they have stonewalled a bunch of his programs. Now, the president is constantly charged. It's been gridlocked for the sake of gridlock.
 
 Now, that argument aside for a second, it did work. What the Republicans did did work, and the American people have ended up, rightfully or wrongfully, blaming it on the president. Right. So he may be able to do the same thing: stop gridlock, veto, whatever it is, whatever the Republicans might bring up, and successfully say, " Well, look now, they haven't done a damn thing."
 
@@ -2052,7 +2052,7 @@ Young blood.
 You bet, and they're good. And I've watched them, Democrat and Republican.
 
 [02:06:27] Art Bell:  
-All right. Well, thank you very much. I think that term limits are in our future. In a way, you could say that Tuesday argues against term limits because look what was done. Everybody thought, well, we can't toss them out, but by God, we did, didn't we? I think, nevertheless, term limits that the Republicans now are locked into term limits. It's kind of a it's kind of a hard place to be because now you've got a majority in Congress, and we'll just have to see if the people who showed all that conviction with regard to term limits continue to show that conviction now that they have the majority. It'd be interesting. First-time caller line, you're on the air.
+All right. Well, thank you very much. I think that term limits are in our future. In a way, you could say that Tuesday argues against term limits because look what was done. Everybody thought, well, we can't toss them out, but by God, we did, didn't we? I think, nevertheless, term limits that the Republicans now are locked into term limits. It's kind of a hard place to be because now you've got a majority in Congress, and we'll just have to see if the people who showed all that conviction with regard to term limits continue to show that conviction now that they have the majority. It'd be interesting. First-time caller line, you're on the air.
 
 [02:07:14] Caller 36 (Pat):  
 Hi, I. This is Pat from Boise, Idaho.
@@ -2156,7 +2156,7 @@ He is the one who, without a quorum, at midnight, passed the Brady Bill. I don't
 I'll never forget it.
 
 [02:15:34] Caller 38 (Pat):  
-And he's also the he's also the person that told us that he that before the election that if enough people called in that he would put GATT off until the new people were seated.
+And he's also the person that told us that he that before the election that if enough people called in that he would put GATT off until the new people were seated.
 
 [02:15:55] Art Bell:  
 That's right. Well, look, there is a tidal wave of opinion about to head Mr. Dole's way on GATT, and he's got to move to the right, ma'am. Bob Dole wants to run for president, and he's going to have to move to the right. And I think we should try and help him do exactly that.
@@ -2369,7 +2369,7 @@ Yes.
 Yeah, I think that what happened really kind of proved that the soul of America, if you will, I guess, is still intact. Yeah.
 
 [02:23:32] Art Bell:  
-It was kind of a it was kind of a soul revival.
+It was kind of a soul revival.
 
 [02:23:36] Caller 41 (Wade):  
 Yeah, I think it's been pretty fractured in the last 10 or 20 years.
@@ -3746,7 +3746,7 @@ Turn on your zap gun and that's one of the funniest thing I've heard on the radi
 Yes, well, I imagine not everybody caught that.
 
 [03:12:51] Caller 59 (José):  
-Well, I did. Listen, I have a, I have a reason why I think some of the Mexican, being Mexican myself, government seems to be protesting against this 187 thing.
+Well, I did. Listen, I have a reason why I think some of the Mexican, being Mexican myself, government seems to be protesting against this 187 thing.
 
 [03:13:07] Art Bell:  
 Why?
@@ -3862,7 +3862,7 @@ Yeah, that's true too. But I got a question for you.
 Okay.
 
 [03:18:13] Caller 61 (Trent):  
-I bet my buddy up at the, at the main gate a Big Mac on this, so come through for me, Art. Is the Federal Reserve private or government?
+I bet my buddy up at the main gate a Big Mac on this, so come through for me, Art. Is the Federal Reserve private or government?
 
 [03:18:26] Art Bell:  
 It's aliens, sir. It's owned by the aliens.

@@ -26,7 +26,7 @@ And I always thought that when times were good and the stock market was booming,
 That's right.
 
 [00:04:04] Art Bell:  
-All right. The economy may be okay. I wouldn't. Doesn't seem to me that it's ragingly good. The Christmas season was bad. People are not feeling particularly comfortable about keeping their jobs, that you know that's a that's a fair economy I guess, but it's not great, and so the stock market is going up and the price of gold has gone up precipitously. You don't have the latest figures on that, do you?
+All right. The economy may be okay. I wouldn't. Doesn't seem to me that it's ragingly good. The Christmas season was bad. People are not feeling particularly comfortable about keeping their jobs, that you know that's a fair economy I guess, but it's not great, and so the stock market is going up and the price of gold has gone up precipitously. You don't have the latest figures on that, do you?
 
 [00:04:30] Andrew Gause:  
 Gold closed today at four oh seven eighty.
@@ -197,7 +197,7 @@ You think is going to get reelected?
 Well, I already know that.
 
 [00:15:18] Andrew Gause:  
-It just breaks my heart, but the Federal Reserve and the and the current administration, or the Federal Reserve and the administration that they choose, work hand in hand with each other. The Fed cooperates with the president if they want to get him reelected. And in this case, Alan Greenspan's coming up for renomination next month.
+It just breaks my heart, but the Federal Reserve and the current administration, or the Federal Reserve and the administration that they choose, work hand in hand with each other. The Fed cooperates with the president if they want to get him reelected. And in this case, Alan Greenspan's coming up for renomination next month.
 
 [00:15:39] Art Bell:  
 Correct.
@@ -478,7 +478,7 @@ This month and next month.
 Really?
 
 [00:37:02] Andrew Gause:  
-Yeah. Well, that's according to the Federal Reserve and the Treasury. Now they've made great pains. They actually hired Young and Rubicam, that Wall Street firm. But interestingly enough, are you know the push to make people aware of it is not being done in this country, but it's rather being done overseas. You know, there's a there's a tremendous amount of paper money circulating overseas,
+Yeah. Well, that's according to the Federal Reserve and the Treasury. Now they've made great pains. They actually hired Young and Rubicam, that Wall Street firm. But interestingly enough, are you know the push to make people aware of it is not being done in this country, but it's rather being done overseas. You know, there's a tremendous amount of paper money circulating overseas,
 
 [00:37:26] Art Bell:  
 And that Andrew, do you have a place you can escape to from all those phones because they're gonna it's going to start going nuts in there?
@@ -847,7 +847,7 @@ All right, we're on the same channel. The Fed, New York.
 The Fed of New York. The Fed of New York executes the Open Market Committee's trades, and it does so in the derivatives market. They don't buy physical possession.
 
 [00:57:12] Caller 5:  
-You're telling me that they that they that they only use the derivatives market or the or the forward market to control monetary policy for this country.
+You're telling me that they that they that they only use the derivatives market or the forward market to control monetary policy for this country.
 
 [00:57:24] Andrew Gause:  
 No, no, no. That's not the only tool that they use, but it certainly is a tool that is used.
@@ -946,7 +946,7 @@ All right.
 My question is that I have been aware of predictions of economic collapse for a long period of time, including people who are advocating purchasing gold as a hedge against it. And I'm thinking back in particular to the early 80s and a fellow called Howard Ruff, who I used to pay some attention to. It seems to me they've just kept on rolling, rolling over the debt and making it bigger and bigger. What is to say that they cannot continue to do that? What is to say we will not continue to be amazed by the way in which the debt grows and continues to maintain itself? Let's say.
 
 [01:04:26] Art Bell:  
-All right, it's a it's a good question. I asked you that earlier, and you said you thought the end of the line was months, not years away.
+All right, it's a good question. I asked you that earlier, and you said you thought the end of the line was months, not years away.
 
 [01:04:35] Andrew Gause:  
 Yeah, it's the annual interest payment that's going to tell the whole story. You know, when you get to where you're spending 60 or 70 of your total income in interest payments, that's the real telling point. So we've reached the point where taxes are about as high as they can go. I mean, all I ever hear people talking about are tax cuts. I know it's an election year, but if somebody started talking about raising taxes, I think they'd be shot. You know, the American people would really feel that they're taxed to their limit. You couple that with the fact that every tax dollar west of the Mississippi is necessary right now just to pay the interest on the debt. I don't see how they can continue to roll this over beyond that point. When your entitlement spending, which is your welfare, and they're already talking about cutting welfare, Social Security, Medicare. When your entitlement spending and your interest payments make up 88¢ of every dollar that you take in, you know what is there left to cut? You reach that point where the combination of maturity dates on the debt, which remember we financed the entire Vietnam War on bonds. No one sacrificed for that war, and those 30 years are just about up. Like I said before, Ross Perot pointed it out that fully 80% of our total debt picture is coming due and payable, like now, like between now and 1997. That's the real telling point. What's to prevent them from rolling it over? That huge interest payment. It is. It's getting bigger every day.
@@ -1078,7 +1078,7 @@ And I am sympathetic to your guest in many respects, but as two callers ago, I a
 Yes.
 
 [01:10:59] Caller 8 (Jerry):  
-Now you look at countries like Italy and Belgium, and they're in far worse condition than we are, and yet they are maintaining themselves as countries. And I think that needs to be commented on. That we could probably have a few more tricks pulled out of the bag for a few more years here. Clearly, you're talking about that point when we can no longer meet the obligations on our interest payments. But I think that's a that's a ways off, is it not?
+Now you look at countries like Italy and Belgium, and they're in far worse condition than we are, and yet they are maintaining themselves as countries. And I think that needs to be commented on. That we could probably have a few more tricks pulled out of the bag for a few more years here. Clearly, you're talking about that point when we can no longer meet the obligations on our interest payments. But I think that's a ways off, is it not?
 
 [01:11:22] Andrew Gause:  
 Yes. Well, unless they if they don't raise the debt ceiling, it's a couple weeks off. If they raise the debt ceiling, yes, we can do that. But one thing that everyone seems to miss is that the one of the reasons that gives the dollar so much help is that it's a currency of choice for foreign nations? You have foreign nationals would rather hold their wealth in $100 bills than in their local currency because of this difference in the inflationary rates. Some rates in foreign countries twenty, thirty, even a hundred percent annual inflation makes more sense to hold dollars, and so that gives strength to the dollar. That gives demand to it. Additionally, you have entire economies pricing their goods in dollars. For example, oil. Anyone in the world who wants to buy oil has to convert their own currency into dollars. Again, creating demand. What my fear is is if the dollar gets weaker as from its position where it is now, and nations of the world decide not to hold their reserves in dollars and send those dollars back to the United States, that that one action alone could counteract all of these measures that have been put into place by Secretary of the Treasury and the Chairman of the Fed. So
@@ -1247,7 +1247,7 @@ Wow.
 You're right. They probably will want to hunt us down.
 
 [01:25:02] Art Bell:  
-Here's another one. Please ask your guest who would be our best choice for president in the near future. Now, that's what I promised to ask you out of the hour, and so here it is. Both of us want to know. It's Diane listening to KGA in Spokane. I want to know too. Of the of the whole field of candidates out there right now, who do you favor?
+Here's another one. Please ask your guest who would be our best choice for president in the near future. Now, that's what I promised to ask you out of the hour, and so here it is. Both of us want to know. It's Diane listening to KGA in Spokane. I want to know too. Of the whole field of candidates out there right now, who do you favor?
 
 [01:25:24] Andrew Gause:  
 Richard Lugar.
@@ -1268,7 +1268,7 @@ Well, Richard Lugar is the only candidate that's talked about an honest system o
 Right.
 
 [01:25:52] Andrew Gause:  
-It's a it's a deplorable situation.
+It's a deplorable situation.
 
 [01:25:55] Art Bell:  
 All right, let's let's touch briefly on the other candidates. Fortress America, Buchanan.
@@ -2383,7 +2383,7 @@ For two years. Well, I was down in Connecticut listening to WAVZ.
 Right.
 
 [02:26:17] Caller 28:  
-And then Art, I've gone crazy. I moved up by the by the mountain. I lost you for three months. Thanks to Bob Crane, that wonderful crew. I got my eight one eight. Uh huh. And now and then I found out. Now I'm listening to you on satellite. I can get five hours of your show.
+And then Art, I've gone crazy. I moved up by the mountain. I lost you for three months. Thanks to Bob Crane, that wonderful crew. I got my eight one eight. Uh huh. And now and then I found out. Now I'm listening to you on satellite. I can get five hours of your show.
 
 [02:26:34] Art Bell:  
 That's true.
@@ -2884,13 +2884,13 @@ How you doing?
 You're in Oregon City. Isn't that one of the really totally flooded out?
 
 [02:52:07] Caller 35 (Phil):  
-I wanted to I wanted to let you know something. Don't be misled into thinking that Portland didn't flood. What happened was the waterfront didn't flood. That's where everybody was building up the wall.
+I wanted to let you know something. Don't be misled into thinking that Portland didn't flood. What happened was the waterfront didn't flood. That's where everybody was building up the wall.
 
 [02:52:17] Art Bell:  
 Well, I know, but it had the river actually spilled over the wall, sir?
 
 [02:52:20] Caller 35 (Phil):  
-Well, in different places it actually did, but not down not down at the at the Tom McCall waterfront.
+Well, in different places it actually did, but not down not down at the Tom McCall waterfront.
 
 [02:52:27] Art Bell:  
 In other words, it didn't flood city center.
@@ -3310,7 +3310,7 @@ It. Look, whatever I do. Okay, as far as you know, my show, right? It won't be A
 That's right.
 
 [03:04:26] Caller 41 (Terry):  
-But Art, really, man. I mean, like I've been listening to talk radio all my life. Okay, big fan of Larry King's, big fan of Tom Snyder's. Dude, you've just you've just really got something going there.
+But Art, really, man. I mean, like I've been listening to talk radio all my life. Okay, big fan of Larry King's, big fan of Tom Snyder's. Dude, you've just really got something going there.
 
 [03:04:37] Art Bell:  
 Kind of you. I hope. Yeah, I think I do. Actually,

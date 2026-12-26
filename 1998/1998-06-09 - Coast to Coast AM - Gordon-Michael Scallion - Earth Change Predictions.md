@@ -861,7 +861,7 @@ I had a Indian friend. I went on a bike trip all 15 years ago. He used to draw m
 Well, let me make one for you, Gordon. Recently, it was announced that a 75 square mile piece of the Larsen B ice shelf broke off. Scientists are saying the remaining portion of the ice shelf is now critically unstable and could go at any time.
 
 [02:02:42] Gordon-Michael Scallion:  
-That was unfortunately, that was one of our predictions that we had made and published. We basically had stated that volcanism was going to hit the going to hit the pole. That we were going to see a melt off. We forecasted that Alaska would have a major melt off, glaciers, the shelf, and that these were all due to undersea volcanism as this magma shifts its position due to the reorientation of the Earth's core. And so we will see an acceleration of that. That will accelerate, and we will see major breaking off. And we will actually see land where we, you know, in prehistory we have not seen land before.
+That was unfortunately, that was one of our predictions that we had made and published. We basically had stated that volcanism was going to hit the pole. That we were going to see a melt off. We forecasted that Alaska would have a major melt off, glaciers, the shelf, and that these were all due to undersea volcanism as this magma shifts its position due to the reorientation of the Earth's core. And so we will see an acceleration of that. That will accelerate, and we will see major breaking off. And we will actually see land where we, you know, in prehistory we have not seen land before.
 
 [02:03:33] Art Bell:  
 Yep. East of the Rockies, you're on air with Gordon-Michael Scallion. Where are you, please?

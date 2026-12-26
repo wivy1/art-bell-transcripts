@@ -827,7 +827,7 @@ I think they're pretty well trained, but the thing is, you know, with all the cu
 No.
 
 [00:57:20] Diana Fairechild:  
-He cut his throat in the first class bathroom with a with a little penknife. And I guess the first suicide like that in a plane. And it said that the flight attendant, you know, just found him because he was in for a long time. And I thought to myself, well, she's really aware that she would have the time to remember who went in and when, because you've seen everybody's Seen how much the flight attendants are running around.
+He cut his throat in the first class bathroom with a little penknife. And I guess the first suicide like that in a plane. And it said that the flight attendant, you know, just found him because he was in for a long time. And I thought to myself, well, she's really aware that she would have the time to remember who went in and when, because you've seen everybody's Seen how much the flight attendants are running around.
 
 [00:57:51] Art Bell:  
 Ah, yeah, they're very, very busy, and even more so on relatively short flights. For example, when you fly from Los Angeles to Las Vegas, it's about a one-hour flight, and they barely have time to get the cart up and down, and throw a sack peanuts at you and whatever, and then you're on the way down again. So they're really flying on those flights. I notice on the long-haul flights, they do have some periods where they can sit, and you see the stewards sit down and rest occasionally.
@@ -1269,7 +1269,7 @@ Well, I you know I think that you want your pilots not to be incapacitated first
 Well, I don't argue that they got to get the airplane down if there's a problem. Yeah, that's fair. That's fair. But I mean, when you talk about the quality of cabin air for passengers, I've been doing a lot of flying, Captain, lately. And what's your attitude about what Diana is saying?
 
 [01:19:55] Caller 8:  
-I think that she's pretty close to target on a lot of what she's saying. There are minor technical inaccuracies, but but not of a substantive nature. The recycling of the air is is really not a good thing. In actuality, the cabin air is supposed to be different from the cockpit air. But on the newer generation airplanes, the aircraft. aircraft probably don't meet the letter of the law in that the pilots do get the same air or a portion of the same air that's been recycled as the passengers. At the particular airline that I work for, we've had a no smoking policy in the in the cockpit now for about 10 years, and our pilots don't smoke. And in some cases, the passengers are smoking in the back, and the pilots don't smoke.
+I think that she's pretty close to target on a lot of what she's saying. There are minor technical inaccuracies, but but not of a substantive nature. The recycling of the air is is really not a good thing. In actuality, the cabin air is supposed to be different from the cockpit air. But on the newer generation airplanes, the aircraft. aircraft probably don't meet the letter of the law in that the pilots do get the same air or a portion of the same air that's been recycled as the passengers. At the particular airline that I work for, we've had a no smoking policy in the cockpit now for about 10 years, and our pilots don't smoke. And in some cases, the passengers are smoking in the back, and the pilots don't smoke.
 
 [01:20:44] Art Bell:  
 Captain, do you get a bonus if you save fuel?
@@ -3528,7 +3528,7 @@ Art, I used to fly somewhere between thirty and fifty thousand miles a year. I k
 Yeah.
 
 [03:21:27] Caller 38:  
-But also, one last thing, as far as Mel goes, I am truly astonished with a, with a find like that, that he didn't contact some department of some major university.
+But also, one last thing, as far as Mel goes, I am truly astonished with a find like that, that he didn't contact some department of some major university.
 
 [03:21:39] Art Bell:  
 He was in the middle of doing that.

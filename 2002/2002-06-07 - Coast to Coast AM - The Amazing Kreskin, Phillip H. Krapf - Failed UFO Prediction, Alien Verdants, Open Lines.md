@@ -328,7 +328,7 @@ Right. Okay. Well,
 That's you know. So apparently it got blown up too. They've already left or something like that.
 
 [00:27:47] Phillip H. Krapf:  
-Well, I get all kinds of I get all kinds of emails, of course, and people are panicking. People think that that the aliens have predicted, have prophesized that the war is going to break out, and it's nothing. It's not anything like that. As a matter of fact, quite frankly, if if anybody has really read the books closely, this is really a reaffirmation or an affirmation of what they've said before. If you can read between the lines, I mean, they haven't come out directly and said it, but I got that impression, so I really wasn't surprised by this statement. And the statement I think involves more than just nuclear war. By the way, it's phrased. It says, " be it a government or other geopolitical, social, or special interest group." So I think they're talking also about any kind of terrorist group that might plant a dirty bomb or you know whatever. So I think it includes any kind of hostile use rather than just routine testing of a nuclear device that they are going to be out of here. And as I say, I think it's simply a reaffirmation because it didn't surprise me the statement, you know. But I thought, well, I put it on the website anyway.
+Well, I get all kinds of emails, of course, and people are panicking. People think that that the aliens have predicted, have prophesized that the war is going to break out, and it's nothing. It's not anything like that. As a matter of fact, quite frankly, if if anybody has really read the books closely, this is really a reaffirmation or an affirmation of what they've said before. If you can read between the lines, I mean, they haven't come out directly and said it, but I got that impression, so I really wasn't surprised by this statement. And the statement I think involves more than just nuclear war. By the way, it's phrased. It says, " be it a government or other geopolitical, social, or special interest group." So I think they're talking also about any kind of terrorist group that might plant a dirty bomb or you know whatever. So I think it includes any kind of hostile use rather than just routine testing of a nuclear device that they are going to be out of here. And as I say, I think it's simply a reaffirmation because it didn't surprise me the statement, you know. But I thought, well, I put it on the website anyway.
 
 [00:29:03] Art Bell:  
 Oh sure. Now, when you listen to the tone of what was said here,
@@ -448,7 +448,7 @@ Yes, that's true. That's true. And as I say, I think that's. I think this is whe
 Otherwise known as free will, I guess.
 
 [00:38:18] Phillip H. Krapf:  
-Yeah, it's the laws of nature. You know, quite frankly, you know, you you know, just watching TV, the Discovery Channel stuff, I found out that the nine, I if these figures are correct, 99.99% of all species that ever existed on Earth are extinct. Well, you know, that's just that's just the laws of nature. That's a fact of life.
+Yeah, it's the laws of nature. You know, quite frankly, you know, you you know, just watching TV, the Discovery Channel stuff, I found out that the nine, I if these figures are correct, 99.99% of all species that ever existed on Earth are extinct. Well, you know, that's just the laws of nature. That's a fact of life.
 
 [00:38:44] Art Bell:  
 99.9%.
@@ -553,7 +553,7 @@ Yes.
 And now we've gone and blown it, or we're very close to blowing it, and it could certainly go that way easily, couldn't it?
 
 [00:45:45] Phillip H. Krapf:  
-It could go that way, but you know what? I really do want to emphasize because people are misreading it. They're getting it secondhand, and they're sending me emails. They think that the that the Verdants have made a prediction that there's going to be a nuclear war. That is
+It could go that way, but you know what? I really do want to emphasize because people are misreading it. They're getting it secondhand, and they're sending me emails. They think that the Verdants have made a prediction that there's going to be a nuclear war. That is
 
 [00:46:01] Art Bell:  
 Not not true. Not true.
@@ -2584,7 +2584,7 @@ Might have. I woke up about six o'clock one morning. Just getting daylight outsi
 Right.
 
 [02:36:47] Caller 27:  
-I had this bulldog back then. He's dead now. And you know, it felt like his paws there on the edge of the bed. And even in my in my mind's eye, I could kind of see him. You know.
+I had this bulldog back then. He's dead now. And you know, it felt like his paws there on the edge of the bed. And even in my mind's eye, I could kind of see him. You know.
 
 [02:37:00] Art Bell:  
 Yep.

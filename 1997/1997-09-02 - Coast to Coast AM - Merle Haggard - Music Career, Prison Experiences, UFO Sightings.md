@@ -1187,7 +1187,7 @@ And it just tastes kind of like a hot orange juice is what it tastes like. And y
 I guess you'd have to.
 
 [02:01:02] Merle Haggard:  
-You need something like some sort of a light laxative also. Otherwise, once you start to once you start to cleanse your body, you'll become poisoned from these things that come loose from the insides if you don't have them pass on through.
+You need something like some sort of a light laxative also. Otherwise, once you start to cleanse your body, you'll become poisoned from these things that come loose from the insides if you don't have them pass on through.
 
 [02:01:22] Caller 1 (Melissa):  
 So, how much of that do you drink per day?
@@ -1409,7 +1409,7 @@ You know, I wouldn't recommend what I did to anybody or how it happened for me, 
 Yeah.
 
 [02:16:09] Merle Haggard:  
-And was able to write about, and we're going to be able to tell about it in a full blown motion picture. And there's a lot of there's a lot of child abuse and things that will come to surface, and that that exists and goes on right now in California.
+And was able to write about, and we're going to be able to tell about it in a full blown motion picture. And there's a lot of child abuse and things that will come to surface, and that that exists and goes on right now in California.
 
 [02:16:32] Art Bell:  
 You mean in the movie about you?

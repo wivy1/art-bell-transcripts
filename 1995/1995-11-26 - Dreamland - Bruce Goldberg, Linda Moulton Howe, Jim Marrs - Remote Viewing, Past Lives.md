@@ -128,7 +128,7 @@ I, you know, I my theory on the Kennedy thing is we're never going to know. I me
 Well, you know, in 1978, the House Committee on Assassinations conceded it was a conspiracy. They just didn't. They just locked it as it. But they did acknowledge, you know, 17 years ago that it was more than one shooter, if you will. So that that really is is not even a consideration.
 
 [00:13:22] Bruce Goldberg:  
-The question is, is that you know the evidence has been so tampered and lost brains and arrogance of the of the government's you know, claiming national security for their cover-ups, as they had with the UFO research and others, is that we're never going to know. I mean, we can't get to the material till what year, 2039 or something.
+The question is, is that you know the evidence has been so tampered and lost brains and arrogance of the government's you know, claiming national security for their cover-ups, as they had with the UFO research and others, is that we're never going to know. I mean, we can't get to the material till what year, 2039 or something.
 
 [00:13:39] Art Bell:  
 It is. It is first time I've heard the president's brain is missing.
@@ -370,7 +370,7 @@ The man who said duck.
 I, you know, I, my theory on the Kennedy thing is we're never going to know. I mean, it just doesn't matter. There are so many theories piled on theories now that one more, even the absolute truth, we'd never know it if it hit us in the noggin.
 
 [00:42:58] Bruce Goldberg:  
-Well, you know, in 1978, the House Committee on Assassinations conceded it was a conspiracy. They just didn't. They just blocked it as it. But they did acknowledge, you know, 17 years ago that it was more than one shooter, if you will. So that that really is is not even a consideration. The question is, is that you know the evidence has been so tampered and lost brains and arrogance of the of the government's you know claiming national security for their cover-ups as they had with the UFO research and others is that we're never going to know. I mean, we can't get to the to the material till what the year 2039 or something.
+Well, you know, in 1978, the House Committee on Assassinations conceded it was a conspiracy. They just didn't. They just blocked it as it. But they did acknowledge, you know, 17 years ago that it was more than one shooter, if you will. So that that really is is not even a consideration. The question is, is that you know the evidence has been so tampered and lost brains and arrogance of the government's you know claiming national security for their cover-ups as they had with the UFO research and others is that we're never going to know. I mean, we can't get to the material till what the year 2039 or something.
 
 [00:43:30] Art Bell:  
 It is. It is first time I've heard the president's brain is missing.
@@ -840,7 +840,7 @@ Very different because false memory, and that's like leading the witness in cour
 Okay?
 
 [01:12:58] Bruce Goldberg:  
-And you were just watching it now. Somebody else is doing the experiment, and you were sitting in a in a chair 15 feet away from it, where you could have no effect at all on the dials, whatever's going on, the variables. Yes. You're just watching it. If you turn your head away and don't watch the experiment, somebody else does. Your reality is different. You're not looking at that experiment, means you haven't observed it. In reality, that experiment didn't happen. That's what quantum physics says. Actually, proved it mathematically. You have to observe it for it to be a realization. But in reality, in your mind, you have not created that reality, and you create there is a void.
+And you were just watching it now. Somebody else is doing the experiment, and you were sitting in a chair 15 feet away from it, where you could have no effect at all on the dials, whatever's going on, the variables. Yes. You're just watching it. If you turn your head away and don't watch the experiment, somebody else does. Your reality is different. You're not looking at that experiment, means you haven't observed it. In reality, that experiment didn't happen. That's what quantum physics says. Actually, proved it mathematically. You have to observe it for it to be a realization. But in reality, in your mind, you have not created that reality, and you create there is a void.
 
 [01:13:31] Art Bell:  
 Yeah, but there's a delay. We must delineate between the physical sciences and the kind of science you are talking about.
@@ -1213,7 +1213,7 @@ Well, first of all, the process of hypnosis is you can identify driving in your 
 Get all that?
 
 [01:45:34] Caller 10:  
-Absolutely. I just want to make one one more quick comment. I found it very interesting when you were talking a little while ago about how possibly there could be a of the scientist to the to the observable phenomenon in relating natural science to social science. There's a book that I'm reading right now that talks about that exact thing. It's relating quantum physics to other types of social science in the process of testing and how social science social science areas such a participatory bias. So I thought that was
+Absolutely. I just want to make one one more quick comment. I found it very interesting when you were talking a little while ago about how possibly there could be a of the scientist to the observable phenomenon in relating natural science to social science. There's a book that I'm reading right now that talks about that exact thing. It's relating quantum physics to other types of social science in the process of testing and how social science social science areas such a participatory bias. So I thought that was
 
 [01:46:12] Bruce Goldberg:  
 Well. Also, don't forget, social sciences as in behavioral sciences are really not really scientific because that you can't. They're not repeatable. They don't have the same fault rules that physics and chemistry and medicine and pharmacology do. So, but the point is that even when you take a really ultra hard no science like physics and let's say biology, if you will, it doesn't mean anything because if I'm not there to watch you dissect a frog when you were in high school, it never happened.

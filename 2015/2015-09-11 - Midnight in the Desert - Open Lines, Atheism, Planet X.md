@@ -285,7 +285,7 @@ And first of all, I would like to say that I'm not buying it just because that d
 That's a little weak, Michelle.
 
 [00:17:13] Caller 7 (Michelle):  
-Yeah, that's my that's my woohoo logic. Recently, though, you had someone on. I think it was you or Richard had someone on that was talking about asteroids and how we measure them and you know the chances of them hitting. And they said that the possibility of us knowing where one's going to hit, even if we knew it was coming, would be virtually impossible until it got you know within say within the moon. Which at that point, it's you know it's either going to
+Yeah, that's my woohoo logic. Recently, though, you had someone on. I think it was you or Richard had someone on that was talking about asteroids and how we measure them and you know the chances of them hitting. And they said that the possibility of us knowing where one's going to hit, even if we knew it was coming, would be virtually impossible until it got you know within say within the moon. Which at that point, it's you know it's either going to
 
 [00:17:43] Art Bell:  
 It's already too late. Two hundred fifty thousand miles out.
@@ -1122,7 +1122,7 @@ No, I don't. But but I have a garbage chute. I guess that would probably be just
 It's true. I've said that for years and years that if people would go outside and actually look up. I mean, you miss so much by not looking up. So occasionally, at least, folks look up at the stars. Spend a moment looking at stuff. You'll see a lot.
 
 [00:55:42] Caller 14 (Disconnected Seventy Six):  
-Yeah, we'll sit out on the balcony here, and I can't say that it's a nightly occurrence by any or anything like that. But I have multiple pictures and videos of just odd, strange things going on in the sky. That, and the only reason that I'm seeing it is because we are just basically just sitting here scanning the sky at night. You know, when we're out smoking a cigarette on the on the patio.
+Yeah, we'll sit out on the balcony here, and I can't say that it's a nightly occurrence by any or anything like that. But I have multiple pictures and videos of just odd, strange things going on in the sky. That, and the only reason that I'm seeing it is because we are just basically just sitting here scanning the sky at night. You know, when we're out smoking a cigarette on the patio.
 
 [00:56:10] Art Bell:  
 Well, again, circling back. Thank you very much for the call. Circling back to what you said, the only thing that I can say 100% is what happened to me, what I saw, what I experienced. That I can guarantee you. But you know, you can't really take that to the bank any further than I can take one to the bank. That is said to me. I sort of judge them by the way they're told and how people-I don't know-the emotion in their voices or their, you know, the expression on their faces when they tell a story like that. And I can assign a certain percentage of belief to it. But the only thing that you can say you absolutely believe in is something you experience yourself. Let me go to my special line. I think it's Denver. Hello.
@@ -1269,7 +1269,7 @@ Yeah, they definitely exist. I don't know. I don't see anybody. I don't see them
 Where are the FEMA camps?
 
 [01:03:47] Caller 16 (Johnny):  
-I don't know. You'd have to you'd have to do the research on it. But you do. This is that sort of Alex Jones thing. There's a lot of Alex Jones references if you need the camps.
+I don't know. You'd have to do the research on it. But you do. This is that sort of Alex Jones thing. There's a lot of Alex Jones references if you need the camps.
 
 [01:03:56] Art Bell:  
 All right, I appreciate your call, sir, and I take note and I'll try to look for a manhole cover, but we don't have many of those here in Pahrump. Jade Helm. All right, so I'm still searching for somebody who wants to debate my atheist, but we're in open lines, and so you're on the air.
@@ -2299,7 +2299,7 @@ Really?
 Yeah, we talk on the DM Talk hashtag.
 
 [01:48:29] Caller 15 (Matt):  
-Yes, we do. What's your, what's your screen name?
+Yes, we do. What's your screen name?
 
 [01:48:32] Caller 27 (Timothy, Candlelight LM):  
 Candlelight LM.
@@ -2794,7 +2794,7 @@ And I've been addicted ever since.
 Well, thank you.
 
 [02:17:25] Caller 33 (John):  
-I just, I just want to make a couple comments to Matt, and I'm sorry he's gone.
+I just want to make a couple comments to Matt, and I'm sorry he's gone.
 
 [02:17:30] Art Bell:  
 I am too, but I mean, we tried. You listen.

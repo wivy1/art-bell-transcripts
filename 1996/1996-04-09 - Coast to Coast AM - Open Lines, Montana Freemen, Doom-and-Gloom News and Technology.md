@@ -890,7 +890,7 @@ I would. I don't know. I can't think of a punishment that would be bad enough fo
 It'd be very difficult, very, very difficult for me to restrain myself.
 
 [00:59:19] Caller 12:  
-Right, exactly. And I think there's something seriously wrong with a person like that. That you know to prevent them from tormenting kids the same way. When they get a little older, or maybe even does that now. You never know. So I just, I just don't know what to do with him. I don't think any punishment could be severe enough, other than maybe, you know, let him hang somewhere and let the authorities or whoever whack away at him.
+Right, exactly. And I think there's something seriously wrong with a person like that. That you know to prevent them from tormenting kids the same way. When they get a little older, or maybe even does that now. You never know. So I just don't know what to do with him. I don't think any punishment could be severe enough, other than maybe, you know, let him hang somewhere and let the authorities or whoever whack away at him.
 
 [00:59:46] Art Bell:  
 All right, sir. Thank you. I, you know, I hate admitting that because really, it's not just, but not all the feelings we have are. And if somebody was doing that to my cat and I actually caught them in the act, I'm not sure that I wouldn't dispatch them. I'm not sure about that at all. I very well might, and then of course I would naturally end up going to jail. So, I'm probably not very balanced when it comes to a story like this. I just, you know, torture of animals. Horrible. And yet they don't measure up to a human life. I, academically, understand that. Sort of. But I, I don't agree with it.

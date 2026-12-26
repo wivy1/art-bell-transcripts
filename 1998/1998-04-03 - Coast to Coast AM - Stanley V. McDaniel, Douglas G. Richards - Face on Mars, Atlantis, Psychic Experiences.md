@@ -1970,7 +1970,7 @@ I can imagine they would, though. But they might.
 Yeah, and in the fax, of course, I mentioned the fine CD that I've sent. I know you get tons of mail.
 
 [03:16:06] Art Bell:  
-Is his just as a matter of curiosity? Would it be a would it be a heterosexual match?
+Is his just as a matter of curiosity? Would it be a heterosexual match?
 
 [03:16:14] Caller 10 (Rick):  
 From all I suppose it would. He's talking about just a platonic relationship.

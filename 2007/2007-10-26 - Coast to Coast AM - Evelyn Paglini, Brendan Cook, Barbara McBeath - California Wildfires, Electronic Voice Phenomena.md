@@ -110,7 +110,7 @@ Three or four men kneeling down. That's right.
 Yeah.
 
 [00:12:19] Art Bell:  
-You still, you still hold to that.
+You still hold to that.
 
 [00:12:21] Evelyn Paglini:  
 Yes, I do. And what I don't like, as I believe I mentioned before, that this was planned and executed, and I feel that these plans are continuing.
@@ -2209,7 +2209,7 @@ I'm sure that you have people calling and volunteering and wanting to be part of
 Yeah, we deal with it.
 
 [02:06:08] Barbara McBeath:  
-You know, we take people with us. You know, I mean, it's not always just the five of us, and sometimes all five of us can't go at the at the location. But you know, on serious investigations or places that don't want it publicized, you know, or they're afraid of people knowing about it, we're very discreet about that. We'll keep it to just GIS members.
+You know, we take people with us. You know, I mean, it's not always just the five of us, and sometimes all five of us can't go at the location. But you know, on serious investigations or places that don't want it publicized, you know, or they're afraid of people knowing about it, we're very discreet about that. We'll keep it to just GIS members.
 
 [02:06:34] Brendan Cook:  
 Yeah, and we're more than happy to point people in directions of other groups. You know, ones that do allow members to come in, because it goes back to what we were saying. If we want people to do this if this is something that interests them. We're simply here, you know, to show people this is what's there.

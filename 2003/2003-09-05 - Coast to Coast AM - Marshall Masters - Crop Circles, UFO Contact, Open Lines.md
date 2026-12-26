@@ -92,7 +92,7 @@ So, like Paul Harvey, you were waiting for the rest of the story.
 That's right. I was waiting for the other shoe to drop. And what happened was that I published an article on the ninth of August, and this one was called "Recurring Crop Circle Pictograms." Could be a key to a dialogue, and there was a simple glyph that kept reappearing. It appeared four times, four complete circles connected with lines. Now, the first three times it appeared, it appeared on its own. However, the fourth time it appeared, it was the first element of an extremely complex message. And so, to me, it started clicking in my head. This is a key to something. If you're familiar with the internet, and that's the lingua digital of our species, and we use the Ethernet, and Ethernet has packets of information. Every packet has a header. Now, not to get into the gobbledygook, but every header says, "Here's the addressee, and here's the sender." All right, and this is the simple part of the packet. The other part of the packet, the much larger part, is the complex part that contains the message. So, what I'm seeing is like
 
 [00:07:49] Art Bell:  
-You think we just we just got the header.
+You think we just got the header.
 
 [00:07:51] Marshall Masters:  
 Yes, I'm seeing the header.
@@ -371,7 +371,7 @@ Well, all right. Maybe in a way we just said no. I mean, if some government, Bri
 Or I would come back with this: the first contact has been by exploiters, the ones that say, "Take me to your leader," because I want to exploit you through your leadership. And so, really, what's happening is that the parenting or the mentoring race is trying to contact us in a benevolent manner outside of the government, because there's already been contact by the exploiters within the government. That's another equal. You know, it's another way to look at it.
 
 [00:35:09] Art Bell:  
-Yeah, it's a possibility, but I sort of give equal weight to the we're nice guys, and look out-they might not be such nice guys. I've seen nothing so far to absolutely put me on either side of that. I-I just, you know, it seems innocuous on the on the one side, but then again, something that's really good and going to get you and bite you in the butt at the end would sound that way in the beginning, wouldn't it?
+Yeah, it's a possibility, but I sort of give equal weight to the we're nice guys, and look out-they might not be such nice guys. I've seen nothing so far to absolutely put me on either side of that. I-I just, you know, it seems innocuous on the one side, but then again, something that's really good and going to get you and bite you in the butt at the end would sound that way in the beginning, wouldn't it?
 
 [00:35:36] Marshall Masters:  
 Well,
@@ -986,7 +986,7 @@ It must be difficult to be. We're kind of stuck in a certain crooks place where 
 Well, you know, there's quite a bit of information indicate that our military actually shoots at UFOs. Now, you've got to think about that. Really, I mean, how good of an how good an idea is it to be you know, lighting one off toward one of them?
 
 [01:11:08] Caller 7:  
-Yeah, there's no telling what the what the end result could be about that. You know. well, I don't want to go. I recently, though, the last guy that called, or actually the guy that called three three back, he was talking about his contact experience and everything.
+Yeah, there's no telling what the end result could be about that. You know. well, I don't want to go. I recently, though, the last guy that called, or actually the guy that called three three back, he was talking about his contact experience and everything.
 
 [01:11:28] Art Bell:  
 Yes.
@@ -2715,7 +2715,7 @@ I tell you, they really got me good.
 Well,
 
 [02:36:31] Caller 32 (Frank):  
-And my my dog, my dog was in the house. He was carrying on everything. Yeah. They even they even anal probed him.
+And my my dog, my dog was in the house. He was carrying on everything. Yeah. They even anal probed him.
 
 [02:36:39] Art Bell:  
 Oh my God! Even your dog. All right. Well, I'm sorry to hear it. I hope life is better to you as the years roll by. I appreciate the call. Pepper spray in those big eyes that can't even close. Ah, that's cold, really cold. Wildcard line, you're on the air. Hello.

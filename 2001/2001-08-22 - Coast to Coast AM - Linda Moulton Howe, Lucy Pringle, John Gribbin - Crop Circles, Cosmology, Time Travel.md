@@ -1257,13 +1257,13 @@ Not yet.
 Not yet. All right. Well, this is not really a ghost ghost night, so I'm going to let you go ahead. But we don't want more more ghost stories tonight. We're going to have one of those soon enough. We devote a whole show to this subject, sir, called Ghost to Ghost, and I kind of want to hold the good stories for that. But go ahead.
 
 [02:15:39] Caller 8 (Eddie):  
-Okay. Well, in my opinion, this isn't too good, but it's one that happened to me. So anyway, there's a there used to be a theater in Bakersfield, well north of Bakersfield, called the Vaudeville Express Melodrama, and the building where the theater was used to be a toy store until the say until sales got really bad and the owner there committed suicide in the in the upstairs office.
+Okay. Well, in my opinion, this isn't too good, but it's one that happened to me. So anyway, there's a there used to be a theater in Bakersfield, well north of Bakersfield, called the Vaudeville Express Melodrama, and the building where the theater was used to be a toy store until the say until sales got really bad and the owner there committed suicide in the upstairs office.
 
 [02:16:08] Art Bell:  
 Ah, always a fertile territory for a ghost. Oh, yeah. Site of a suicide. Yes.
 
 [02:16:14] Caller 8 (Eddie):  
-So now and then, I've had the opportunity to go do stuff at that theater. I've been up in the up in the upper room, and whenever you go in, and occasionally when you go in there, you can feel the distinct chill of something being in there that's not really natural. You know what sort of feeling I'm talking about?
+So now and then, I've had the opportunity to go do stuff at that theater. I've been up in the upper room, and whenever you go in, and occasionally when you go in there, you can feel the distinct chill of something being in there that's not really natural. You know what sort of feeling I'm talking about?
 
 [02:16:40] Art Bell:  
 Yeah, like the skin on the back of your neck getting all prickly.

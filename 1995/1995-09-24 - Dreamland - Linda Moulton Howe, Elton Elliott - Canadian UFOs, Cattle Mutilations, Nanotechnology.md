@@ -413,7 +413,7 @@ Okay.
 And it's a question for you: Will nanotechnology be able to constantly repair our bodies? If so, how soon can I expect to have the body of a 20-year-old again? Oh no! Wait, there's more. Overpopulation and space travel are my concerns. If this technology can indefinitely extend human life, we'll have to get off the rock, this rock, or stop having children till we can extend life. That would change everything. I just hope I live to see it. If I do, we might run into each other a thousand years from now on some other planet and talk about old times. That's from Gary in Kodiak.
 
 [00:31:49] Elton Elliott:  
-Well, Gary, you might very well be correct. We might indeed do that a thousand years from now. It would be certainly a fond wish of mine. The way that, and you're also correct that that when you have longevity, you also you also change from a culture, and this is this is crucial. You change from a culture of death, which is what our culture is today. All all, I mean, the pension funds, insurance companies-they're all based on death.
+Well, Gary, you might very well be correct. We might indeed do that a thousand years from now. It would be certainly a fond wish of mine. The way that, and you're also correct that that when you have longevity, you also change from a culture, and this is this is crucial. You change from a culture of death, which is what our culture is today. All all, I mean, the pension funds, insurance companies-they're all based on death.
 
 [00:32:19] Art Bell:  
 True.
@@ -464,7 +464,7 @@ Actually, what's really fascinating about this technology is how it snuck up on 
 That's right.
 
 [00:35:25] Elton Elliott:  
-And to a certain extent, until recently, in the scientific community, it it received the same type of dismissal. That that has changed in the 1990s. As a matter of fact, the toward the end of the Bush administration, Dr. Drexler briefed the CIA. He briefed all sorts of top government agencies about this. And indeed, there were several major generals that were stunned by the military implications and stunned by the fact that nobody knew anything about it. Okay, this is something. This is something where the where the scientists and the thinkers have have really been ahead of, or in this case, Eric Drexler and people like him, theoretical engineers have really been ahead of everybody, including, I might add, the science fiction writers.
+And to a certain extent, until recently, in the scientific community, it it received the same type of dismissal. That that has changed in the 1990s. As a matter of fact, the toward the end of the Bush administration, Dr. Drexler briefed the CIA. He briefed all sorts of top government agencies about this. And indeed, there were several major generals that were stunned by the military implications and stunned by the fact that nobody knew anything about it. Okay, this is something. This is something where the scientists and the thinkers have have really been ahead of, or in this case, Eric Drexler and people like him, theoretical engineers have really been ahead of everybody, including, I might add, the science fiction writers.
 
 [00:36:12] Art Bell:  
 Well, except that, of course, we have no way of knowing what's going on in secret underground labs and all this.
@@ -647,7 +647,7 @@ Curious, you know, do you consider this a devolution or evolution of humanity?
 Mm-hmm. Good question.
 
 [00:48:36] Elton Elliott:  
-Well, that's a that's a very good question. A lot of it's going to depend upon what we do with this technology. Okay. Of I I think I think anything like this, like I said, that's this powerful, has the chance to be to be used by their by their ill gain or good gain.
+Well, that's a very good question. A lot of it's going to depend upon what we do with this technology. Okay. Of I I think I think anything like this, like I said, that's this powerful, has the chance to be to be used by their ill gain or good gain.
 
 [00:48:53] Caller 4:  
 Okay,
@@ -665,7 +665,7 @@ Minneapolis, Minnesota, and I like not to use it because it could be a cure for 
 All right, thank you. AIDS, you mentioned AIDS. We talked about AIDS. Absolutely, there is a pretty direct, immediate application for nanotechnology with regard to AIDS.
 
 [00:49:46] Elton Elliott:  
-With regard to AIDS, absolutely, I would think that should be one of the one of the major areas of research once once we come up with an effective molecular assembly breakthrough. Would would would be simple. Would be simply to would be simply to go through and to determine where that virus is in the body, what what the damaging effects it's doing on the cells, and simply stop that process. Now this is this is one of the areas where the Human Genome Project is going to help because it's going to get us give us a genetic blueprint of the body.
+With regard to AIDS, absolutely, I would think that should be one of the major areas of research once once we come up with an effective molecular assembly breakthrough. Would would would be simple. Would be simply to would be simply to go through and to determine where that virus is in the body, what what the damaging effects it's doing on the cells, and simply stop that process. Now this is this is one of the areas where the Human Genome Project is going to help because it's going to get us give us a genetic blueprint of the body.
 
 [00:50:15] Art Bell:  
 I understand the AIDS virus manages to attach itself almost in a incredibly perfect manner to the cells that it destroys. It's
@@ -701,7 +701,7 @@ I think that it's I think that it's very possible that that nanotechnology could
 Well, the entire definition of productivity is would likely change, wouldn't it?
 
 [00:53:09] Elton Elliott:  
-Absolutely, absolutely. And by productivity, I mean I mean things which would be creative designs, new designs of nanotech itself, other types of other types of creativity. I think creativity is is going to last. I'm I think that the technology this is going to give us in terms of spaceflight, which isn't something we've talked about much tonight.
+Absolutely, absolutely. And by productivity, I mean I mean things which would be creative designs, new designs of nanotech itself, other types of creativity. I think creativity is is going to last. I'm I think that the technology this is going to give us in terms of spaceflight, which isn't something we've talked about much tonight.
 
 [00:53:32] Art Bell:  
 No, and let's get to that in just one second. I do want to welcome again because I think they joined in the third hour. KSYG in Little Rock, Arkansas. If you're just catching us, this is the third of three hours, and to get the whole show, you'd want to give your station there in Little Rock a call. Just one joining Little Rock, joining 150 other affiliates. This is Dreamland. It is a program dedicated to discussions about things that, as I say in my little piece at the beginning of the program, are not so easily or neatly put in a box. And nanotechnology definitely is in that category. So all I can tell you is, let your mind rest, listen carefully, and open up and receive what we're sending because this is very important stuff.
@@ -833,7 +833,7 @@ You're right where you should be. Talk 102.
 First, win the battle for understanding. In other words, if we get to the technology before we win the battle for honesty and morality, we're dead meat.
 
 [01:04:11] Elton Elliott:  
-Well, boy, I tell you something. This is this is one of the reasons why. One of the reasons why Eric Drexler, when he first came up with these notions back in the back in the early 70s, I mean, he actually tried. I mean, 20 years ago, he came up with around that. He came up with some of these ideas. He actually sat on them for a while until it was obvious that other people began to develop some of this stuff, and then he tried to get out in front by essentially creating institutes like the Foresight Institute and others to bring some of these policy issues to the forefront. The way that the way that we begin the way that we begin thinking about moral issues is to begin thinking about them.
+Well, boy, I tell you something. This is this is one of the reasons why. One of the reasons why Eric Drexler, when he first came up with these notions back in the early 70s, I mean, he actually tried. I mean, 20 years ago, he came up with around that. He came up with some of these ideas. He actually sat on them for a while until it was obvious that other people began to develop some of this stuff, and then he tried to get out in front by essentially creating institutes like the Foresight Institute and others to bring some of these policy issues to the forefront. The way that the way that we begin the way that we begin thinking about moral issues is to begin thinking about them.
 
 [01:04:48] Art Bell:  
 All right. Well, I'm thinking about one right now, and I want to repeat it. It was earlier in the program. You said we now have or are about to have a computer that computes at a trillion decisions per second.
@@ -1210,7 +1210,7 @@ And they've now discovered a way to circumvent this. Once again, directly from t
 Well, I posed a question with my guest last week, and I'll hit you with the same one. And this is probably a crude example, but it's one I could think of. There are people with disconnected tissue, so that what their eye sees is not transmitted to their brain. Now, you might be able to take somebody who is blind and have them see.
 
 [01:30:16] Elton Elliott:  
-You might be able to take somebody who is blind and have them see. I think you would be able to do all sorts of all sorts of other things. But consider for a moment, we tend to operate with a few exceptions of peak capacity. Our minds tend to operate at a certain speed. Okay, we're presented with some information, and some of us are faster than others at correlating that information. Imagine if you had human beings capable of correlating information at the speed of a computer.
+You might be able to take somebody who is blind and have them see. I think you would be able to do all sorts of other things. But consider for a moment, we tend to operate with a few exceptions of peak capacity. Our minds tend to operate at a certain speed. Okay, we're presented with some information, and some of us are faster than others at correlating that information. Imagine if you had human beings capable of correlating information at the speed of a computer.
 
 [01:30:44] Art Bell:  
 Then you have a super race.
@@ -1222,7 +1222,7 @@ Well, what you have is you have a future in which science fiction writers are in
 Well, again, let let me drag you back a little bit. If you can make if you could get the blind to see, right? Then you could take somebody like me and you could put something in the optic nerve that would allow me to see in the infrared spectrum,
 
 [01:31:13] Elton Elliott:  
-Or something that would allow you to see into the infrared, into the ultraviolet. I would presume all along the electromagnetic spectrum. Absolutely, absolutely. You would you would be for instance in terms of in terms of information in terms of information transfer, you take something that's directly connected, directly connected to your mind. Have that piece of information leave your brain, have it disassembled, have it have it travel at light speed to another part of, say, of the of the galaxy. Even have it reassembled, correlate information, come back to your mind.
+Or something that would allow you to see into the infrared, into the ultraviolet. I would presume all along the electromagnetic spectrum. Absolutely, absolutely. You would you would be for instance in terms of in terms of information in terms of information transfer, you take something that's directly connected, directly connected to your mind. Have that piece of information leave your brain, have it disassembled, have it have it travel at light speed to another part of, say, of the galaxy. Even have it reassembled, correlate information, come back to your mind.
 
 [01:31:54] Art Bell:  
 What are how far might we be, Elton? From and this is the analogy I used last week. I can take information on my hard drive and transfer it in a very short amount of time to another hard drive. That's a massive amount of information. What would stop us eventually from taking the contents of a human mind in essence, in essence, copying them,
@@ -1240,7 +1240,7 @@ Well, or uploading, either either term. My answer, my answer is, I heard people 
 That's right. It does mine too.
 
 [01:32:36] Elton Elliott:  
-And and and I think that the I think that the viewers last week, some of them had it, and I think some very insightful notions. And one of those insightful notions is is that there's something special about life, and there's something special about consciousness.
+And and and I think that the viewers last week, some of them had it, and I think some very insightful notions. And one of those insightful notions is is that there's something special about life, and there's something special about consciousness.
 
 [01:32:51] Art Bell:  
 Other than those that are staring blankly at their radio, we don't have viewers. Mostly, we have listeners.
@@ -1414,7 +1414,7 @@ I would presume.
 Let me even try this, Elton. How can you account for the rapidly increasing technological revolution, the pace of it? How can you account for that when all of previous human history plotted? We have taken. There was intervention.
 
 [01:40:19] Elton Elliott:  
-It might be reasonable to speculate that there's intervention. As a matter of fact, what was it? Daniel says, "Knowledge shall be increased; men shall run to and fro." I think that's biblical. So that notion has been around for a long time, yeah. But as for specific, as for the notion that this specific technology is it, I mean, I've I've the first major conference that was held on the West Coast, Nanocon one, which is which was February of 1989. I was present with a whole bunch of other people. This is about within about a year prior to that is when I first became aware of this technology and are the possibilities. And I will tell you it it had an incredible impact on me. That is just absolutely. I knew this was the future. There was an instinctive understanding there. Now, could that sort of instinctive understanding be be implanted somehow, just you know, out there in the in the ether somehow by aliens? Who knows? And who could tell?
+It might be reasonable to speculate that there's intervention. As a matter of fact, what was it? Daniel says, "Knowledge shall be increased; men shall run to and fro." I think that's biblical. So that notion has been around for a long time, yeah. But as for specific, as for the notion that this specific technology is it, I mean, I've I've the first major conference that was held on the West Coast, Nanocon one, which is which was February of 1989. I was present with a whole bunch of other people. This is about within about a year prior to that is when I first became aware of this technology and are the possibilities. And I will tell you it it had an incredible impact on me. That is just absolutely. I knew this was the future. There was an instinctive understanding there. Now, could that sort of instinctive understanding be be implanted somehow, just you know, out there in the ether somehow by aliens? Who knows? And who could tell?
 
 [01:41:15] Art Bell:  
 Right. We'll be right back to Elton Elliott. It reminds me. I'm reminded of the obelisk, of the obelisk, and I, I too. There's no way to know. This is utter speculation. Where this technology came from, easily could be the mind of man. It's just that, gee, we sure have done this quickly. And again, I must wonder on the edge of this kind of technology, whether these are the last great days, whether the future is going to be there at all, and it's going to depend on how man handles this technology. And I have this sour feeling we're not quite ready now. UFO News World Report. A little name change from UFO Facts. UFO News World Report searches the world to give you the information you've been looking for. No chaff, fancy ads, waits or any of that. UFO news is just packed with hard data on UFO sightings, encounters, abductions, alleged cover-ups and more, put together in a very concise, professional newsletter by seasoned journalists. UFO news plugs you into the latest and hottest developments in the fascinating subject of UFO research. For just $24.95 a year, you've got monthly access to critical.

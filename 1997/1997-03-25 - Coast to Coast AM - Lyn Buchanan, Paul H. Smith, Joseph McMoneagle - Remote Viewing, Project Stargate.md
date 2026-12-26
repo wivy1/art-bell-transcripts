@@ -59,7 +59,7 @@ Right. In fact, this is Paul again. You almost might make the analogy with diffe
 All right. Well, it would be helpful for the audience to really understand what it is you can and can't do. Can you read minds?
 
 [00:14:43] Paul H. Smith:  
-Well, this is Paul. At least in my experience, you can't do it in the in the way that people think of it normally, like they see from a science fiction movie or something on TV. You can obtain impressions, emotions. You can actually obtain information, but it's not the same sense as actually knowing what they're thinking instantaneously, instantaneously in the same words they might be thinking those thoughts in or whatever. You get the information, but it's not nearly as literal as as people conceive it as being.
+Well, this is Paul. At least in my experience, you can't do it in the way that people think of it normally, like they see from a science fiction movie or something on TV. You can obtain impressions, emotions. You can actually obtain information, but it's not the same sense as actually knowing what they're thinking instantaneously, instantaneously in the same words they might be thinking those thoughts in or whatever. You get the information, but it's not nearly as literal as as people conceive it as being.
 
 [00:15:18] Art Bell:  
 Okay. For example, Saddam Hussein. Could you target Saddam Hussein and come up with his mood, his intentions, his in other words, what could you come up with regarding Saddam Hussein? I suppose it would apply to anybody, but he'd be certainly a difficult target.
@@ -1052,7 +1052,7 @@ Some kind of piece of machinery or equipment. Of course, I had not a clue what i
 So you then would would agree with Major Dames' assessment that was a mechanical malfunction.
 
 [02:02:55] Paul H. Smith:  
-Well, my particular set of viewings didn't really identify the ultimate cause. I specifically honed in on that piece of equipment. That that was whatever happened to that was a major contributor to the, or perhaps the major contributor to the to the incident with the aircraft. What made that malfunction? I didn't didn't get that. All
+Well, my particular set of viewings didn't really identify the ultimate cause. I specifically honed in on that piece of equipment. That that was whatever happened to that was a major contributor to the, or perhaps the major contributor to the incident with the aircraft. What made that malfunction? I didn't didn't get that. All
 
 [02:03:22] Art Bell:  
 Right. Does that mean then that it that that particular piece of gear could have malfunctioned and caused the accident, in quotes accident, or that a missile without a warhead exploding could have passed through and hit this, and then caused the quote accident.
@@ -1996,7 +1996,7 @@ Oh yeah, we got quite a bit of that from different customers. Other customers, o
 I'll bet those guys worried about you. In other words, they could come in, they could confiscate your records. But if you really wanted to know, I mean, they of all people knew that you had a certain level of effectiveness, and you probably scared the hell out of them.
 
 [03:03:58] Lyn Buchanan:  
-This is what Paul was saying earlier. One of the one of the reactions we met with other units was sort of fear, simply because we could. of the inner workings and such.
+This is what Paul was saying earlier. One of the reactions we met with other units was sort of fear, simply because we could. of the inner workings and such.
 
 [03:04:16] Art Bell:  
 All right, back to the many waiting phones. Wildcard line, you're on the air with Lyn Buchanan. Hi.
@@ -2092,7 +2092,7 @@ I'm in Paso Robles, California. KPRL.
 All right.
 
 [03:10:20] Caller 13:  
-Question there, Mr. Buchanan. Yeah. First of all, are we evolving and learning to use our gray matter in our in our upper part of our brains now? Are we are we actually learning how to use the part that this that they don't understand that that's that's being utilized? From what I gather, the gray matter in front of your mind is the part that they have no knowledge of what it does. Are we starting to evolve to use this now?
+Question there, Mr. Buchanan. Yeah. First of all, are we evolving and learning to use our gray matter in our upper part of our brains now? Are we are we actually learning how to use the part that this that they don't understand that that's that's being utilized? From what I gather, the gray matter in front of your mind is the part that they have no knowledge of what it does. Are we starting to evolve to use this now?
 
 [03:10:56] Art Bell:  
 Or I will add, are we devolving? I've wondered about that.
@@ -2116,7 +2116,7 @@ Top of the morning, everybody. It's great to be here. Lyn Buchanan is my guest. 
 All right, well here's a question from Russ in California, and it's a neat one. Please ask Lyn if he has ever targeted the period of time in which the dinosaurs roamed Earth.
 
 [03:15:23] Lyn Buchanan:  
-Not personally. That is good training target, and in fact, I think maybe I have in my in my early training. You know, just as a as another session to see if you're on target, because we have feedback
+Not personally. That is good training target, and in fact, I think maybe I have in my early training. You know, just as a as another session to see if you're on target, because we have feedback
 
 [03:15:47] Art Bell:  
 On that. Well, there was a there's a second part to the question. Okay. If so, was man walking side by side with the dinosaurs?
@@ -2287,7 +2287,7 @@ Yes, huh. If you if you see the future and it's not what you want it to be, then
 Changing it. One obvious question for a remote viewer is: Have you ever thought of, or in fact, have you remote viewed your own time of death?
 
 [03:25:41] Lyn Buchanan:  
-Yes, I have. huh. I find it to be fairly peaceful death. I don't know how much that is wishful thinking, but that's you know the impression I got. Now this was in a sealed envelope, so that I didn't know what I was what I was viewing, what the target was, and basically what I got was an old fat man with you know in a in a bed with people around him that cared.
+Yes, I have. huh. I find it to be fairly peaceful death. I don't know how much that is wishful thinking, but that's you know the impression I got. Now this was in a sealed envelope, so that I didn't know what I was what I was viewing, what the target was, and basically what I got was an old fat man with you know in a bed with people around him that cared.
 
 [03:26:15] Art Bell:  
 Well, that's good result. I I wonder though about the danger of giving somebody a target of that nature. In other words, if instead of the old fat guy in the bed with all his friends around, you saw you know a Mack truck bearing down on you, oh yeah, psychologically injuring injurious results.

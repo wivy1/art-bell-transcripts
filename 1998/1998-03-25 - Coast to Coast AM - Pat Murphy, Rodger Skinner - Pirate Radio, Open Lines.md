@@ -1510,7 +1510,7 @@ It turns out that I ran into a friend of mine up here. Him and his family know o
 Oh.
 
 [01:09:32] Caller 14 (Eric):  
-Now I haven't seen this for myself. I'm kind of a skeptic myself. I like to have an open mind, but the stories that I've heard, and I actually went over to this guy's house, and he had about seven or ten family members out there telling stories of these experiences they had with them, and it was it was very interesting. I mean, the looks on the on the faces of these people and the way they were telling the story, it really made you believe that they were really telling you the truth.
+Now I haven't seen this for myself. I'm kind of a skeptic myself. I like to have an open mind, but the stories that I've heard, and I actually went over to this guy's house, and he had about seven or ten family members out there telling stories of these experiences they had with them, and it was it was very interesting. I mean, the looks on the faces of these people and the way they were telling the story, it really made you believe that they were really telling you the truth.
 
 [01:09:59] Art Bell:  
 Well, and there's a great probability these creatures do exist. Now, why did they cancel the expedition? I don't understand.
@@ -3109,7 +3109,7 @@ Just send me two first-class stamps. I'll be happy to send you a copy of our 25-
 All right, and so you keep track of who gets busted and who's doing what and what the FCC is doing. And
 
 [02:32:50] Pat Murphy:  
-Yes, in fact, we have a we have a column written by a fellow named Bud Stacy that's nothing but microcasting and low-power FM in each one of our issues.
+Yes, in fact, we have a column written by a fellow named Bud Stacy that's nothing but microcasting and low-power FM in each one of our issues.
 
 [02:32:59] Art Bell:  
 Mmm. Are you going to stay out of trouble?

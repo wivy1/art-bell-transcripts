@@ -362,7 +362,7 @@ Yes, it is between the person's will and the demon intending to possess. Usually
 Well,
 
 [00:43:09] Malachi Martin:  
-We have an increase in that phenomenon, which I never thought. Some of them don't even believe in God. Some of them are Jewish. Some of them are Buddhist. Some of them are Christian. Some of them are Protestants or Catholics. There's no there's no profile of the possessable person.
+We have an increase in that phenomenon, which I never thought. Some of them don't even believe in God. Some of them are Jewish. Some of them are Buddhist. Some of them are Christian. Some of them are Protestants or Catholics. There's no profile of the possessable person.
 
 [00:43:24] Art Bell:  
 Once you have issued such an invitation, is there any way to go back?
@@ -637,7 +637,7 @@ No, no, without without the renouncing. The time comes when you're asked to make
 Yes.
 
 [01:20:07] Malachi Martin:  
-And harassed terribly. And the major portion of the major portion of cases that occupy my my my daily dealing with this are cases of obsession and harassment, and they're terribly distressing.
+And harassed terribly. And the major portion of cases that occupy my my my daily dealing with this are cases of obsession and harassment, and they're terribly distressing.
 
 [01:20:20] Art Bell:  
 What about the demographics of possession? We saw The Exorcist. Can a child be possessed?
@@ -706,7 +706,7 @@ And everything, all the portals are loosened. You have diarrhoea. You vomit beca
 So it's not for the weak of heart.
 
 [01:33:21] Malachi Martin:  
-No, no, no, it's not. And I'll describe in a moment exactly what is the repellent part about it. But so I was asked to assist, so I did, and apparently my I was I had a very strong constitution, still have, and and I hadn't got that effect. It had a it had a disgusting effect. It always has. That was the first time. It was a very sticky exorcism. In general, if you want to understand what an exorcism is like and what's really the essence, the difficulty, the horror, you must imagine, say, a common scene. It's a room. It's always within a room, within a house. It's in a room. There's none of walls, no nails, no pictures, nothing that can move. If the windows are there, they're barred, which shatters. You don't have glass around the place that can be shattered. All of this is prepared. All this is prepared, and we have the person in question is either violent or not. Most times, not violent to begin with, and there's either a bed, an iron bed, or a chair, or whatever. There's a you have no table, but people you have an exorcist with an assistant, and he has an assistant there. The assistant is a priest, and then he has several other people, usually men dressed in clothes that can take a lot of hardware, and they carry everything in their hands. They have to have a candle, and they have to have holy water, and they have to have the priest's a prayer book, etc. Now, here's the point. I said before that people go and undergo a psychiatric examination, undergo a medical examination, and finally, people say, "Okay, let's try exorcism." And I said that within the first 20 minutes, you know it's a real case of possession, and then you're into it, and you can't withdraw, can't simply say, "Okay, boys, let's break up and see each other next Monday." You can't do that. Once you started, you've got to finish it,
+No, no, no, it's not. And I'll describe in a moment exactly what is the repellent part about it. But so I was asked to assist, so I did, and apparently my I was I had a very strong constitution, still have, and and I hadn't got that effect. It had a disgusting effect. It always has. That was the first time. It was a very sticky exorcism. In general, if you want to understand what an exorcism is like and what's really the essence, the difficulty, the horror, you must imagine, say, a common scene. It's a room. It's always within a room, within a house. It's in a room. There's none of walls, no nails, no pictures, nothing that can move. If the windows are there, they're barred, which shatters. You don't have glass around the place that can be shattered. All of this is prepared. All this is prepared, and we have the person in question is either violent or not. Most times, not violent to begin with, and there's either a bed, an iron bed, or a chair, or whatever. There's a you have no table, but people you have an exorcist with an assistant, and he has an assistant there. The assistant is a priest, and then he has several other people, usually men dressed in clothes that can take a lot of hardware, and they carry everything in their hands. They have to have a candle, and they have to have holy water, and they have to have the priest's a prayer book, etc. Now, here's the point. I said before that people go and undergo a psychiatric examination, undergo a medical examination, and finally, people say, "Okay, let's try exorcism." And I said that within the first 20 minutes, you know it's a real case of possession, and then you're into it, and you can't withdraw, can't simply say, "Okay, boys, let's break up and see each other next Monday." You can't do that. Once you started, you've got to finish it,
 
 [01:35:31] Art Bell:  
 Or else what? Why?
@@ -766,7 +766,7 @@ That's right.
 You don't sit by a bed and attempt yourself, not knowing what you're doing, to say say a nice little prayer that this spirit will leave the body.
 
 [01:40:18] Malachi Martin:  
-You can do that if you want to, and it's okay to do it, and it does relieve the pressure and the tension, but but but but. But it does not. It does not dispossess a possessing spirit. It does not. For that you need authority, and this is the difficulty that Buddhists and Jews and non-Catholics sometimes come to us and say we've been trying exorcism and it doesn't work. And one would laugh if it weren't so pathetic at times, because there must have the. It's only the authority of Christ can get rid of the can get rid of the spirit, and that's what takes place. And then that can be long or short. It can be a long game of cat and mouse, trying to trap the demon, trying to get it to conceal. And then it lapses into complete thuds or violence.
+You can do that if you want to, and it's okay to do it, and it does relieve the pressure and the tension, but but but but. But it does not. It does not dispossess a possessing spirit. It does not. For that you need authority, and this is the difficulty that Buddhists and Jews and non-Catholics sometimes come to us and say we've been trying exorcism and it doesn't work. And one would laugh if it weren't so pathetic at times, because there must have the. It's only the authority of Christ can get rid of the spirit, and that's what takes place. And then that can be long or short. It can be a long game of cat and mouse, trying to trap the demon, trying to get it to conceal. And then it lapses into complete thuds or violence.
 
 [01:41:08] Art Bell:  
 Doctor, we hear of successes at the end. The story usually ends well. Are there failures? Are there times?
@@ -778,7 +778,7 @@ There are failures, where total failure, and that is calamitous, because then th
 Little slice of death.
 
 [01:42:19] Malachi Martin:  
-Yes, a little slice. And for instance, after a bad exorcism, I mean a long, health unhealthy one, you don't eat very much for a couple of weeks, and you don't sleep very deeply either. You can't. You can't. You you've been locked in combat with a with a very very insalubrious, unhealthy, anti-human, heating spirit that has communicated with you.
+Yes, a little slice. And for instance, after a bad exorcism, I mean a long, health unhealthy one, you don't eat very much for a couple of weeks, and you don't sleep very deeply either. You can't. You can't. You you've been locked in combat with a very very insalubrious, unhealthy, anti-human, heating spirit that has communicated with you.
 
 [01:42:46] Art Bell:  
 For those not of faith, are there during the course of exorcisms actual physical manifestations in or near the person, or around the person, or in the room, as in the movie? Do things ever move? Do you actually?
@@ -1846,7 +1846,7 @@ I recall. I believe a woman called in and said she heard a female voice in the b
 Yes,
 
 [03:13:43] Caller 6 (Bill):  
-But nonetheless, Doctor Martin, my question for you is just very simply: what is the the role of a séance in the in the act of demonic possession? And...
+But nonetheless, Doctor Martin, my question for you is just very simply: what is the the role of a séance in the act of demonic possession? And...
 
 [03:13:52] Malachi Martin:  
 The role of the séance is chiefly this: it lays you open to invasion, because the essence of a séance is the sitting or standing or lying down. It depends on what physical posture they take, and trying to commune, to communicate, and to commune with the spirits, and that means opening the channels of your mind and will. And if you do that, you're sitting duck.

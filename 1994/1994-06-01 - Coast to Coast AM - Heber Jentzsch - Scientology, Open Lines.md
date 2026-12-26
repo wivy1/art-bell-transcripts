@@ -134,7 +134,7 @@ That's right. I mean, but I also studied extensively to do that. You know, under
 
 In order for me to become a minister, I spent just for that particular level, equivalent of four years in college and a major to arrive at that particular point. So there are basic studies that one does, learning about the mind, learning about the counseling techniques of Scientology, which are very precise and very well articulated. So I had to do all of that before I became a minister.
 
-And it's you know it's a it's regimen. It's not it's not something easily or simply given to an individual. There is a good deal of study involved.
+And it's you know it's a it's regimen. It's not something easily or simply given to an individual. There is a good deal of study involved.
 
 [00:15:08] Art Bell:  
 I'm sure there is. How big is Scientology? Will you tell how many members you have?
@@ -214,7 +214,7 @@ The what they were told was, well, we have our own professionals, and what they 
 
 What there's an article written by in the Nation by Alexander Cockburn, May 9th, 1994, and people might pick that up because it's a rather strong analysis of what occurred in that situation down there, and it involves the person who had held one of the Davidians for five days over here in Glendale, California, and quote deprogrammed him and then taken him to the Bureau of Alcohol, Tobacco, and Firearms as a former Davidian and used him as a key person to file complaints against the Davidians, and again, it was indicated by Ammerman's report that taking people with such extreme animosity as was presented here to then express themselves against that group really did not serve a good purpose.
 
-And of course, it was horrible. I just came back from Europe two days ago, and people over there are appalled. Such a thing happened. They, in fact, they are terrified about such a thing. And I was interested. The commentary comes down to this: at a place called East Grinstead, there's a St. Swithun's Church, and as you walk around the yard. I just saw this last week. There are three tombstones, and in Latin, it is the it is the ashes of the last three witches which were buried in 1567 or 1557, burned at the stake in England. And it says they were of the other faith.
+And of course, it was horrible. I just came back from Europe two days ago, and people over there are appalled. Such a thing happened. They, in fact, they are terrified about such a thing. And I was interested. The commentary comes down to this: at a place called East Grinstead, there's a St. Swithun's Church, and as you walk around the yard. I just saw this last week. There are three tombstones, and in Latin, it is the ashes of the last three witches which were buried in 1567 or 1557, burned at the stake in England. And it says they were of the other faith.
 
 So my point, simply being that the hysteria being generated here in America has really a two sided sort of sort of seems to be two sided at least. But the point is, we have plurality of religion over here. You know, there's only one church in England. It's the Anglican Church. Other churches are registered as religious charitable organizations. That's kind of fascinating. There's just that one church over here. We have a plurality. There are a lot of different churches. That's how the Constitution was set up.
 
@@ -312,7 +312,7 @@ Well, you know, I get that question all along. Let me just say, you know, that i
 
 But it seems to be so sophisticated that one has to wonder about it.
 
-Let me just say that when we were doing a bunch of work on the on the issue of biological weapons, a lady came to me about 1978, maybe as late as 79, but right around there, 78 and 79. And we had been publishing some stuff at that time. She walked in. She said that her husband had been a person working at Edgewood, Maryland, where a lot of this stuff went on. And she said that he died of his entire immune deficiency system breaking down. That he had worked on so many different different biological weapons and taken so many different types of antidotes for it that his body had just completely deteriorated and had no longer any defense systems.
+Let me just say that when we were doing a bunch of work on the issue of biological weapons, a lady came to me about 1978, maybe as late as 79, but right around there, 78 and 79. And we had been publishing some stuff at that time. She walked in. She said that her husband had been a person working at Edgewood, Maryland, where a lot of this stuff went on. And she said that he died of his entire immune deficiency system breaking down. That he had worked on so many different different biological weapons and taken so many different types of antidotes for it that his body had just completely deteriorated and had no longer any defense systems.
 
 [00:37:38] Art Bell:  
 That's AIDS.
@@ -523,7 +523,7 @@ Are there power? Are there people, Reverend, with the power to heal with their h
 [00:57:36] Heber Jentzsch:  
 I've seen it happen. I've seen it happen.
 
-The difference with Scientology being that we help the individual to help himself, so that it isn't it isn't just put in the in the control of another individual. But yes, I've seen people do healing. Tremendous things happen. I saw it as a kid out there in Utah. They believe on the laying on of hands, that sort of thing. I think again, the difference being that with Scientology, you have an exact technology which helps on the psychosomatic side to help the individual become more able, more well, more healthy. But definitely, the laying on of hands and faith healing is something which has existed in the society for centuries, and it's a phenomena which is real and does occur.
+The difference with Scientology being that we help the individual to help himself, so that it isn't it isn't just put in the control of another individual. But yes, I've seen people do healing. Tremendous things happen. I saw it as a kid out there in Utah. They believe on the laying on of hands, that sort of thing. I think again, the difference being that with Scientology, you have an exact technology which helps on the psychosomatic side to help the individual become more able, more well, more healthy. But definitely, the laying on of hands and faith healing is something which has existed in the society for centuries, and it's a phenomena which is real and does occur.
 
 [00:58:23] Art Bell:  
 All right, on the toll free line, you're on the air with Reverend Jentzsch. Hello.
@@ -3181,7 +3181,7 @@ Well, there is, but I can't give it out here. I'd be glad to give it to you priv
 Okay.
 
 [03:07:23] Art Bell:  
-So I'd be glad to do that. And yes, I'm sure that is the case. Maybe some of it is my fault. because I was fairly hard in my in my position that I wanted Wayne LaPierre, and I know it got them angry. Well, that's the way it goes.
+So I'd be glad to do that. And yes, I'm sure that is the case. Maybe some of it is my fault. because I was fairly hard in my position that I wanted Wayne LaPierre, and I know it got them angry. Well, that's the way it goes.
 
 [03:07:39] Caller 40:  
 Well, when you get him on, I hope I can get through because I want to talk to him personally myself. I've got a few complaints of my own.

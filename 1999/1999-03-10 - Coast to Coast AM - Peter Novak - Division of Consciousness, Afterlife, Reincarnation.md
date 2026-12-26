@@ -1839,7 +1839,7 @@ Gene was actually one of the scientists. I sent that message.
 You sent that message.
 
 [02:24:28] Caller 18:  
-I forgot to put my forgot to put my signature on there. I was really annoyed when you kept reading it and saying the wrong name. Although I couldn't believe that you were reading my own message on the air.
+I forgot to put my signature on there. I was really annoyed when you kept reading it and saying the wrong name. Although I couldn't believe that you were reading my own message on the air.
 
 [02:24:37] Art Bell:  
 Well, I was because it blew me away. I mean, I mean, come on. We're talking about a serious question to a serious scientist in charge of looking at exactly the area you were inquiring about. They bounced you around from scientist to scientist, and then end up with the quote. You want to tell them what the quote was?

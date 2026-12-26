@@ -482,7 +482,7 @@ Yes. They started. They say yesterday that the capital is Plymouth. They have to
 Hot, yes.
 
 [01:08:08] Caller 8:  
-Yes. So I my theory is that if it rain like we have tree, tree storm right now in the in the waters, I think if enough rain come, it cool it down and the volcano won't erupt again.
+Yes. So I my theory is that if it rain like we have tree, tree storm right now in the waters, I think if enough rain come, it cool it down and the volcano won't erupt again.
 
 [01:08:25] Art Bell:  
 All right, thank you very, very much for the call. There's the U.S. Virgin Islands again, so that's what's going on. And it seemed to me that what Mr. Scallion had to say was particularly relevant. Accept it or reject it as you will. That's up to all of you. But that is the latest news.
@@ -787,7 +787,7 @@ Big stories of the day running that Saddam Hussein had his biological and germ w
 
 O.J. Simpson. Today, one of the world's foremost forensic scientists put another hard foot into the prosecution's single killer case. They've got more shoe prints there. They don't match the shoes the prosecution said O.J. was wearing. So who else was there? You know, it seems to me as though the defense has saved the best for last. I'm sorry, but I think they're clobbering the prosecution right now. And I say this, still thinking, wavering, albeit a little bit, but thinking that O.J. Simpson is guilty. But God, they're putting on a good case. And then the Fuhrman tapes. It just gets worse and worse and worse. You know, it is the leak of the day in the Fuhrman tapes, and the latest leak involves Fuhrman saying things like, quote, referring to something called, police, some something called, what are they anyway? I don't know what you'd call them, parties. After they kill a suspect, he said allegedly, quote, it's like the end of a football game where you just won the championship, and you're on the real high. You know, you're, you're dominant, you're powerful, you're unbeatable. End quote. Fuhrman's new criminal lawyer says if he's called back to the stand, he may take the fifth. Now, what do you suppose a jury that has not heard all these leaks. After hearing there are bloody footprints that are not his, hear the tapes. Then hear Fuhrman take the fifth. What is that jury going to think?
 
-Windows 95 is now out. This is a major event in the computer world. Now I wonder how many of you have run right out and bought Windows 95. I'll tell you, I've got it here, and I have been chicken to load it. I've actually started to load it into my computer. I started down the trail of loading Windows 95. and I cancelled. I chickened out. I wonder about so many things. I wonder, will my DOS programs all run in Windows 95, or will I lose something? I wonder, will I still retain my old DOS? Do I want to retain my old DOS? I wonder whether I will like the new Windows setup. I wonder so many things that I'm going to wait until some of you guinea pigs out there load her in, and I'll bet you by now, a lot of people went out and bought it at midnight, and by now a lot of you have got Windows 95 loaded in. Now, are you happy campers? Or are you? I've got so much in my computer. My computer, you know, has become so important to what I do that I just I'm scared to take a chance. I admit it. I'm scared. Now I'm going to do it, but I'm going to do it after I hear from a number of you who call and say, " Art, you know, I just put Windows 95 in. God, it's the best thing that's ever happened. I love it. Everything runs great. I had all these programs I can use, no problem." When I hear that, then I'll go back there and reload it again. What I really need is a copy of Windows 95 on 3.5, so I can get it into my into my laptop as well. So anyway, I'm sitting, I'm waiting, I'm worrying, thinking, and I'm waiting to hear from all of you. Those of you that are in the process right now, right this very moment of loading Windows ninety five, by all means, call up and assure me, or tell me I was right to wait. East of the Rockies, you're on the air. Hi.
+Windows 95 is now out. This is a major event in the computer world. Now I wonder how many of you have run right out and bought Windows 95. I'll tell you, I've got it here, and I have been chicken to load it. I've actually started to load it into my computer. I started down the trail of loading Windows 95. and I cancelled. I chickened out. I wonder about so many things. I wonder, will my DOS programs all run in Windows 95, or will I lose something? I wonder, will I still retain my old DOS? Do I want to retain my old DOS? I wonder whether I will like the new Windows setup. I wonder so many things that I'm going to wait until some of you guinea pigs out there load her in, and I'll bet you by now, a lot of people went out and bought it at midnight, and by now a lot of you have got Windows 95 loaded in. Now, are you happy campers? Or are you? I've got so much in my computer. My computer, you know, has become so important to what I do that I just I'm scared to take a chance. I admit it. I'm scared. Now I'm going to do it, but I'm going to do it after I hear from a number of you who call and say, " Art, you know, I just put Windows 95 in. God, it's the best thing that's ever happened. I love it. Everything runs great. I had all these programs I can use, no problem." When I hear that, then I'll go back there and reload it again. What I really need is a copy of Windows 95 on 3.5, so I can get it into my laptop as well. So anyway, I'm sitting, I'm waiting, I'm worrying, thinking, and I'm waiting to hear from all of you. Those of you that are in the process right now, right this very moment of loading Windows ninety five, by all means, call up and assure me, or tell me I was right to wait. East of the Rockies, you're on the air. Hi.
 
 [01:32:49] Caller 15 (Brian):  
 Hi. This is Brian.
@@ -1011,7 +1011,7 @@ I'll say it right now because Louis Farrakhan represents a conservative black vi
 Well, I think you're I think you're you may be half right. Now I'm willing to suspend my opinion until I interview him. In other words, you're certainly right about his preaching blacks taking responsibility for themselves. You're right about that, but I'm not sure you're right that he doesn't blame whites. He's done some pretty big blaming of whites,
 
 [01:45:32] Caller 18:  
-But just but just to end up a black conservative that's conservative like you and conservative like you know the conservative wing of whatever the Republican Party is is just a puppet that's because my brother's conservative and he's black. It's just a puppet that's serving the that's serving the existing power structure, I guess, for his but isn't going to get anything out of it himself or or for his people. And so and so to me, there's no there's a there's an old joke about when the house catches on fire, all the field slaves are out in the in the field going really really slow, and then the house Negro, which I will use the N word, the house.
+But just but just to end up a black conservative that's conservative like you and conservative like you know the conservative wing of whatever the Republican Party is is just a puppet that's because my brother's conservative and he's black. It's just a puppet that's serving the existing power structure, I guess, for his but isn't going to get anything out of it himself or or for his people. And so and so to me, there's no there's a there's an old joke about when the house catches on fire, all the field slaves are out in the field going really really slow, and then the house Negro, which I will use the N word, the house.
 
 [01:46:14] Art Bell:  
 All right, look, we look, sir. Hold it. We're out of time. at the bottom of the hour. I want you to hold on. Okay. All right, stay where you are. We'll come back to you after the break. We have a couple of questions.
@@ -1020,7 +1020,7 @@ All right, look, we look, sir. Hold it. We're out of time. at the bottom of the 
 From the high desert to the nation, here we are again. Hi, everybody. It is a beautiful, warm, star studded night in the desert, absolutely beautiful out here. As a matter of fact, when I get off the air at about four o'clock, it's a good time to go out take a walk. Oh, it is beautiful. West of the Rockies, you're back on the air again, sir. I was curious before you go on, as you described yourself, a black liberal. Why are you a listener to my program? Just curious.
 
 [01:48:10] Caller 18:  
-Okay, I know I want to get back on my subject. The reason why is because I'm really interested in the conservative movement, you know, here because I look at it as as a threat. And then someone someone like you, who's just like Reagan, who's conservative, but then you're nice about it, you know, the same way Reagan was. You're not mean spirited or anything, and your arguments are good and everything, and and I like to I like to you know see different views and there's parts of the conservative agenda that make sense.
+Okay, I know I want to get back on my subject. The reason why is because I'm really interested in the conservative movement, you know, here because I look at it as as a threat. And then someone someone like you, who's just like Reagan, who's conservative, but then you're nice about it, you know, the same way Reagan was. You're not mean spirited or anything, and your arguments are good and everything, and and I like to you know see different views and there's parts of the conservative agenda that make sense.
 
 [01:48:38] Art Bell:  
 That's fair answer. All right, back to what you were saying.
@@ -2049,7 +2049,7 @@ I would say sex is right up on there, up there in terms of human drive, right al
 So if that's the case, then how come we don't have places and hospitals offering help for people that are addicted to prostitution?
 
 [02:45:19] Art Bell:  
-Well, that's a that's a very good question. Maybe we ought to have. I was giving you, sir, a ridiculous example to try to tell you why our government shouldn't be in these businesses, prostitution or drugs or anything else. That's not the purpose of our government. We need to have a long talk one night about why we have government, what government should be doing, legitimately, and what it sure as hell ought not be doing. And it should not be in the drug business, nor should it be in the prostitution business.
+Well, that's a very good question. Maybe we ought to have. I was giving you, sir, a ridiculous example to try to tell you why our government shouldn't be in these businesses, prostitution or drugs or anything else. That's not the purpose of our government. We need to have a long talk one night about why we have government, what government should be doing, legitimately, and what it sure as hell ought not be doing. And it should not be in the drug business, nor should it be in the prostitution business.
 
 First time caller line, you're on the air. Hi. Oh hello. Oh I'm sorry. You're this is my Windows 95 line.
 
@@ -2519,7 +2519,7 @@ And it didn't recognize.
 No, it didn't have drivers for it.
 
 [03:04:33] Art Bell:  
-Now, see, you're the you're the second person who said that it hasn't had drivers for the video card.
+Now, see, you're the second person who said that it hasn't had drivers for the video card.
 
 [03:04:38] Caller 42 (Dave):  
 Yes, sir. But as soon as I went out to Matrox and they're up in Canada and you know called their BBS and downloaded it, called Adaptec and downloaded the drivers. Boom, everything is coming up. But the antivirus program such as McAfee's, which is absolutely about the best you can buy.
@@ -2630,7 +2630,7 @@ It's amazing you guys are so excited to have something that's so close to a Maci
 I'm not jumping in on this one. I'm not going to do it.
 
 [03:09:03] Caller 44:  
-It's just it's just so funny because everybody's going like, oh, Windows 95, it's wonderful. It's so easy. That's the way Macintosh is built up. It's amazing.
+It's just so funny because everybody's going like, oh, Windows 95, it's wonderful. It's so easy. That's the way Macintosh is built up. It's amazing.
 
 [03:09:12] Art Bell:  
 Sir, really amazing, sir. All right, all right, fine. All right, I'll tell you, I'll tell you that I think Macintoshes are going to be full of dust in garages all over America over the next 10 years, and it's going. It's going to IBM.

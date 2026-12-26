@@ -1379,7 +1379,7 @@ Well, here's here's what here's what I found out later is is they can take and t
 Frozen frozen flesh
 
 [01:17:02] Caller 2 (Chuck):  
-Frozen meat, and it was real really a fascinating experience. I hadn't been out there in years and years, and these these Siberian Yupik Eskimos have lived there for over 2,000 years. Well, when they hunt the walrus in the in the spring, they bury the meat. They take a big piece of the hide off and they wrap the meat up in it, and they bury it in these holes that are sometimes 15 feet deep. It's like a refrigerator.
+Frozen meat, and it was real really a fascinating experience. I hadn't been out there in years and years, and these these Siberian Yupik Eskimos have lived there for over 2,000 years. Well, when they hunt the walrus in the spring, they bury the meat. They take a big piece of the hide off and they wrap the meat up in it, and they bury it in these holes that are sometimes 15 feet deep. It's like a refrigerator.
 
 [01:17:27] Art Bell:  
 So, in other words, they from time to time might come on a stash, a very ancient stash.
@@ -2176,7 +2176,7 @@ Yeah, but the truck was still there. You know, the truck was sitting. Wait, I sa
 Yes.
 
 [01:54:04] Caller 8 (Jay):  
-So, about I don't know, about 10 minutes later, another car came down this, came down the road, and I waved them over. You know, I told them I ran off the road. I didn't tell them about the UFO or anything. Anything I hit, and he helped me get my car out of there. And the only the only other damage to my car was I had ripped a metal shield that's like it's like a heat shield off the off the top of my exhaust pipe. That was the only other damage to my car besides the crack in my windshield.
+So, about I don't know, about 10 minutes later, another car came down this, came down the road, and I waved them over. You know, I told them I ran off the road. I didn't tell them about the UFO or anything. Anything I hit, and he helped me get my car out of there. And the only the only other damage to my car was I had ripped a metal shield that's like it's like a heat shield off the top of my exhaust pipe. That was the only other damage to my car besides the crack in my windshield.
 
 [01:54:31] Art Bell:  
 Oh, that's odd. Yeah, the whole thing is odd. What do you think you hit? Do you?
@@ -2660,7 +2660,7 @@ There was a there's a restaurant. It's called an Italian Village. I don't know i
 But I know any knife coming through the air in a restaurant would ruin my meal.
 
 [02:23:38] Caller 13 (Shane):  
-Well, there's a there's a little area next to the counter where you place your order and everything, and right there beside it is this little you know the standard little cafeteria knife and fork dispenser thing.
+Well, there's a little area next to the counter where you place your order and everything, and right there beside it is this little you know the standard little cafeteria knife and fork dispenser thing.
 
 [02:23:48] Art Bell:  
 Yes,
@@ -3083,7 +3083,7 @@ Yes, how did like a you know a large circle of water about three foot, say like 
 [02:46:32] Art Bell:  
 You?
 
-No, Bill, I wouldn't say that. I'd just say I don't know what I'd say. I'd say I wouldn't put it in the in the category of a monster or a ghost or anything else. Probably, but then again, Bill, since you don't believe in anything, why why would you put it in any category at all except it got you in trouble? East of the Rockies, you're on the air.
+No, Bill, I wouldn't say that. I'd just say I don't know what I'd say. I'd say I wouldn't put it in the category of a monster or a ghost or anything else. Probably, but then again, Bill, since you don't believe in anything, why why would you put it in any category at all except it got you in trouble? East of the Rockies, you're on the air.
 
 [02:47:00] Caller 18 (Jimmy):  
 Oh, art.

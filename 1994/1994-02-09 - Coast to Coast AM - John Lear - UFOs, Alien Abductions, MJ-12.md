@@ -243,7 +243,7 @@ All right, I want to deal briefly with the cover-up aspect of it. Everybody thin
 
 Timothy Good wrote Above Top Secret. The implication of it, and they covered on the UFO report on Fox last night. A couple of presidents, people in high places, have tried to get this out, but even presidents, according to this report last night, have been denied and actually requests denied.
 
-Whoever knows about all this is keeping it very, very close indeed. If a if a president of the United States can't pry it loose.
+Whoever knows about all this is keeping it very, very close indeed. If a president of the United States can't pry it loose.
 
 [00:27:02] John Lear:  
 Well, first of all, the president of the United States does not have a very high security clearance. He's an elected official, and the people who run this have a tremendous disdain for both elected and appointed officials.
@@ -306,7 +306,7 @@ Same thing with the Mars Observer. They had some problems with the Mars Observer
 
 It's my understanding from several good sources that yes, in fact that city does exist. It's not occupied now, but there was obviously an intelligent race on Mars, far in advance to us at one time.
 
-But anyway, the bottom line was this Mars orbiter was going to give us some very good pictures, and Michael Malin was in charge of the of the private kind of companies selected by NASA to oversee these pictures and to categorize them and all that.
+But anyway, the bottom line was this Mars orbiter was going to give us some very good pictures, and Michael Malin was in charge of the private kind of companies selected by NASA to oversee these pictures and to categorize them and all that.
 
 Michael Malin said in the first six months that he was going to not going to release any pictures, that after that he would release a selected dozen pictures, and then after that all the pictures would go into computer and would not be available for the public and no hard copies would be made.
 
@@ -724,7 +724,7 @@ How would they know a that man exists on this particular planet when man is basi
 All right, thank you. Let's take them one at a time. The question about the press was first, John.
 
 [01:09:59] John Lear:  
-Well, first of all, the United States press is more ignorant than the than the average individual.
+Well, first of all, the United States press is more ignorant than the average individual.
 
 The gentleman caller cites Watergate. If he knew anything about Watergate, as a matter of fact, I use this example for people who say, "Well, why didn't the press, you know, they uncovered Watergate?" And I say, "Really? What do you think they uncovered?" And they said, "Well, there was these two reporters for the Washington Post that did it." And I said, "Who were the reporters?" And they say, "Well, Bob Woodward and Carl Bernstein, right? And I say, well, do you know what their backgrounds were? Well, they were just a couple of college kids. And I say, you would you be surprised if I told you that Bob Woodward spent six years in naval intelligence working directly for Alexander Haig? That well, I didn't know that.
 
@@ -740,7 +740,7 @@ An effective fanbag in many ways
 [01:11:02] John Lear:  
 On that thing because he wouldn't go along whatever whatever it was. And I don't know what it was, but certainly that was nothing that the press uncovered. They were fed that information, and they were fed it by Haig to Woodward, who worked for Naval Intelligence, so the press has literally uncovered nothing.
 
-We could take example of the of the newspapers we have locally, the Las Vegas Sun and the and the Review-Journal. We have some of the most ignorant reporters working for them, who have absolutely uncovered nothing.
+We could take example of the newspapers we have locally, the Las Vegas Sun and the Review-Journal. We have some of the most ignorant reporters working for them, who have absolutely uncovered nothing.
 
 [01:11:34] Art Bell:  
 Yeah, the press. It's true. I think that a lot of press in this country has become very lazy, very lazy indeed, and depends on wire service reports. The days of serious investigative reporting really are pretty well behind us.
@@ -1431,7 +1431,7 @@ Well, what about?
 Are we being bred as cattle?
 
 [01:43:45] Caller 18 (John):  
-Who knows? Maybe we are. Well, anyways, some of the other things like you said, like when they encountered them in Cambodia, and the and the special forces had a firefight with them.
+Who knows? Maybe we are. Well, anyways, some of the other things like you said, like when they encountered them in Cambodia, and the special forces had a firefight with them.
 
 It would be a very good place to collect human bodies to study the anatomy because you wouldn't have to worry about taking them and then probably bringing them back and things like that.
 
@@ -1537,7 +1537,7 @@ Well, I was driving. I was on the highway driving home, and this was a large ora
 [01:48:12] John Lear:  
 Yeah, well, there's been a lot of reports.
 
-Matter of fact, when I first got into this, Paul Bennewitz had just lived in the in the Four Hills section there, and he set up in 1980 a videotape which ran 24 hours a day. He changed it every eight hours, and he got some spectacular photos of dome-shaped objects taking off from the Manzano Weapon Storage Area.
+Matter of fact, when I first got into this, Paul Bennewitz had just lived in the Four Hills section there, and he set up in 1980 a videotape which ran 24 hours a day. He changed it every eight hours, and he got some spectacular photos of dome-shaped objects taking off from the Manzano Weapon Storage Area.
 
 [01:48:35] Caller 21:  
 Well, I sometimes wonder if you know if they're saying that there's less action going on up in Nevada. Maybe some of it's moved here.
@@ -1904,7 +1904,7 @@ No.
 [02:01:18] Caller 27:  
 No, because I read a book about 10 years ago called The Cosmic Trigger: Final Secret of the Illuminati,
 
-and how they were going to duplicate the Second Coming of Christ with the, with the alien deal, that people would believe that they were going to be saved by aliens.
+and how they were going to duplicate the Second Coming of Christ with the alien deal, that people would believe that they were going to be saved by aliens.
 
 [02:01:37] Art Bell:  
 Yeah, right, John. I understand what he's saying. I'm sure a lot of the religious folks out there think you've got three sixes somewhere tattooed under your hairline, huh, John?
@@ -1991,7 +1991,7 @@ People who think we have a democracy, even a republic, are badly mistaken. We do
 But in fact, it's not true. MJ-12 runs the whole thing.
 
 [02:04:55] Caller 28:  
-Okay, one last thing, Art. Could you give the number, or not the number, the address to your to your network? I'll take it off the on the.
+Okay, one last thing, Art. Could you give the number, or not the number, the address to your network? I'll take it off the on the.
 
 [02:05:03] Art Bell:  
 The address to the network. What do you mean?

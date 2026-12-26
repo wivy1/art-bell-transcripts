@@ -30,7 +30,7 @@ In most of the country, it does not count, and it's really I always hate saying 
 Well, yes, it is, and yes, a lot of people have contacted me, and I've always not scoffed at it, but been in doubt about it. I guess I'm a little, I guess I'm naive. Anyway, we'll find out whether I'm naive or not. I've always sort of felt that, basically, you know, I know about the dead people voting in Chicago and that kind of thing, but beyond that, I thought basically our voting was honest.
 
 [00:05:21] James Collier:  
-Well, now in on in June 25th of this year, Trevor Armbrister wrote an article for Reader's Digest saying elections are rigged in the United States, and I talked to Trevor almost a year before he wrote that article and told him all about Votescam, but he left it out of the article. And Ronnie Dugger, who was the publisher or editor of the Texas Observer, one of the top freelance investigative reporters in the country, has written articles for the New York Times op-ed page. The editorial pages won't touch the story, saying elections are rigged in America, and people from states around this country are suing. It's a it's a scandal what's going on out there.
+Well, now in on in June 25th of this year, Trevor Armbrister wrote an article for Reader's Digest saying elections are rigged in the United States, and I talked to Trevor almost a year before he wrote that article and told him all about Votescam, but he left it out of the article. And Ronnie Dugger, who was the publisher or editor of the Texas Observer, one of the top freelance investigative reporters in the country, has written articles for the New York Times op-ed page. The editorial pages won't touch the story, saying elections are rigged in America, and people from states around this country are suing. It's a scandal what's going on out there.
 
 [00:06:09] Art Bell:  
 All right, how's it going on? In other words, when I go down locally here and vote, I get my ballot, I go over, I mark my ballot, I hand my ballot ballot back. Where does my vote get changed?
@@ -212,7 +212,7 @@ Stealing them all, and then went up to Broward County and stole them all. Went u
 Well, what what did you do? Walk in like the burglars at Watergate and rifle drawers and safes, or how'd you get them?
 
 [00:16:50] James Collier:  
-We did that in Dade County and in Broward County. We went up to the counter and asked for them, and they took them out, and then we just walked out with them. In the same in Palm Beach County, we just walked out with them. And when we got them home, it's a great scene in the book. We get them home. I throw them on my pool table in my living room, and we look at them, and we're convinced that these are forgeries, and we take them to the police department in De Kalb County, the organized crime bureau, and the and the cop there, Sergeant Blue Walter Blue, he takes us into the lab and he puts it under a microscope and and the pencil that they use, they like the kind they use at racetracks, floated right over the top. Not a fiber was broken on the paper,
+We did that in Dade County and in Broward County. We went up to the counter and asked for them, and they took them out, and then we just walked out with them. In the same in Palm Beach County, we just walked out with them. And when we got them home, it's a great scene in the book. We get them home. I throw them on my pool table in my living room, and we look at them, and we're convinced that these are forgeries, and we take them to the police department in De Kalb County, the organized crime bureau, and the cop there, Sergeant Blue Walter Blue, he takes us into the lab and he puts it under a microscope and and the pencil that they use, they like the kind they use at racetracks, floated right over the top. Not a fiber was broken on the paper,
 
 [00:17:43] Art Bell:  
 And
@@ -473,7 +473,7 @@ All right, now let's get up one more step here to 1982, when the Republican Nati
 Right.
 
 [00:30:37] James Collier:  
-So we were told that the League of Women Voters were up in this bunker-like building in Dade County, called the data processing center out on Krome Road for you guys listening down there, and it's in the in the middle of the Everglades. Nobody could get out there, and that they these they were punching thousands of holes in the vote card. So we got a video camera and we followed the vote card from seven o'clock at night down to where it got counted, and it's no longer counted in the precinct. They take them out of there now. The vote card, this is the computer ballot across America. Now, what I'm telling you, I want to find if anyone can refute this. Call up Art and say, yeah, it's not true in my area. The computer ballot goes home to precinct captains' homes anywhere up to two weeks ahead of the election. Your vote is in some private partisan citizen's hand. Not only that, duplicate copies are given to them. So, let's say they have a thousand ballots; they're given two thousand ballots.
+So we were told that the League of Women Voters were up in this bunker-like building in Dade County, called the data processing center out on Krome Road for you guys listening down there, and it's in the middle of the Everglades. Nobody could get out there, and that they these they were punching thousands of holes in the vote card. So we got a video camera and we followed the vote card from seven o'clock at night down to where it got counted, and it's no longer counted in the precinct. They take them out of there now. The vote card, this is the computer ballot across America. Now, what I'm telling you, I want to find if anyone can refute this. Call up Art and say, yeah, it's not true in my area. The computer ballot goes home to precinct captains' homes anywhere up to two weeks ahead of the election. Your vote is in some private partisan citizen's hand. Not only that, duplicate copies are given to them. So, let's say they have a thousand ballots; they're given two thousand ballots.
 
 [00:31:44] Art Bell:  
 Why?
@@ -2773,7 +2773,7 @@ Oh yes, sorry to hear that.
 Yeah. Anyway, to continue our conversation, I have a theory on why the media seem to be so uniformly opposed to letting the people know anything about this vote fraud situation. I think it's probably much the same idea as what's behind the the Brookings report from years ago about letting people know about UFOs and alien visitations. The civil disorder that would follow a general knowledge of the perversion of our
 
 [02:27:41] Art Bell:  
-You're damn right sacred ballot. Yeah, it'd be very severe. That's why those are very, very serious allegations, sir. Yes, I appreciate the call. I don't know which part of it or how much of it I buy. I buy some of it. I don't buy all of it. Maybe my mind doesn't want to let me buy all of it. This is still America, and I just, I just don't want to believe it's going on. I think that's a natural reaction, most Americans. So, we will look into it. East of the Rockies, you're on the air. Good morning.
+You're damn right sacred ballot. Yeah, it'd be very severe. That's why those are very, very serious allegations, sir. Yes, I appreciate the call. I don't know which part of it or how much of it I buy. I buy some of it. I don't buy all of it. Maybe my mind doesn't want to let me buy all of it. This is still America, and I just don't want to believe it's going on. I think that's a natural reaction, most Americans. So, we will look into it. East of the Rockies, you're on the air. Good morning.
 
 [02:28:15] Caller 30 (Tom):  
 Hi, Art. It's Tom from Clarksville, Tennessee.
@@ -2827,7 +2827,7 @@ Yeah, I know. They'll go out and chew on whatever's growing.
 There'll be somebody in the basement sniffing gasoline through, you know, a straw if if their buddy says it'll get them high. You know.
 
 [02:30:14] Art Bell:  
-I know, but that that still doesn't lead me, thank you, to the point where I think that we should, in essence, condone it by the government dispensing drugs to the people. I just I just can't buy into that concept, and that's literally what it comes down to, or would have to come down to, to be controlled. Other people suggest partial measures; they would not work to me. Either you have complete legalization, or you don't. A partial measure, people will say, well, you know, you go in and you give the doctor your name and you explain what you're hooked on. He writes you an Rx for whatever it is. That wouldn't work because that would identify people who are the user users of drugs, and then that would perpetuate the black market because people would not want to be identified. They have forty, fifty, sixty, hundred thousand dollar jobs. They don't want their name identified as that of a drug user, so they're going to continue to buy it on the black market. So, if you want to accomplish the goals that so many who advocate legalization suggest, it's got to be all or nothing, in my opinion. West of the Rockies, you are upon the air. Hello.
+I know, but that that still doesn't lead me, thank you, to the point where I think that we should, in essence, condone it by the government dispensing drugs to the people. I just can't buy into that concept, and that's literally what it comes down to, or would have to come down to, to be controlled. Other people suggest partial measures; they would not work to me. Either you have complete legalization, or you don't. A partial measure, people will say, well, you know, you go in and you give the doctor your name and you explain what you're hooked on. He writes you an Rx for whatever it is. That wouldn't work because that would identify people who are the user users of drugs, and then that would perpetuate the black market because people would not want to be identified. They have forty, fifty, sixty, hundred thousand dollar jobs. They don't want their name identified as that of a drug user, so they're going to continue to buy it on the black market. So, if you want to accomplish the goals that so many who advocate legalization suggest, it's got to be all or nothing, in my opinion. West of the Rockies, you are upon the air. Hello.
 
 [02:31:28] Caller 31:  
 Hi. Good morning.
@@ -2938,7 +2938,7 @@ Yes, right. They she would eat the children. Children do not go wandering into t
 But what makes you think this is not simply an old, sort of here's how we keep the kids in line story? You know.
 
 [02:35:46] Caller 32:  
-Well, it is. This story goes definitely back until, you know, before the time, you know, the white men came before the, before the nineteenth century.
+Well, it is. This story goes definitely back until, you know, before the time, you know, the white men came before the nineteenth century.
 
 [02:35:57] Art Bell:  
 And

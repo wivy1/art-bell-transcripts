@@ -434,7 +434,7 @@ Well, I'd start saying what they already did because this was done to us about t
 Y2K, yes.
 
 [00:45:29] Caller 7 (Jim):  
-Exactly, and I think what the government did at that time, there was something about that whole issue that was always very fishy to me, because when the when the clocks did turn over, I think I'm probably the only guy that experienced a problem because the chip in my cell phone didn't work properly because that plug went back again.
+Exactly, and I think what the government did at that time, there was something about that whole issue that was always very fishy to me, because when the clocks did turn over, I think I'm probably the only guy that experienced a problem because the chip in my cell phone didn't work properly because that plug went back again.
 
 [00:45:44] Art Bell:  
 Well, what what a lot of people think when they think Y2K was a giant non event was that, sir, there were billions and billions of dollars spent on Y2K remedial action before the event, and so a lot of it didn't happen because they fixed it beforehand.
@@ -1678,7 +1678,7 @@ This was very interesting, and I didn't think about this until tonight, which mi
 Maybe it's bunker, yeah. And and maybe maybe they're they're blowing things up up there, making new bunkers. Remember, I told you, and I told the audience, not only is there hum in Kokomo and Taos, but there's been hum here in the valley I live in, which felt that 4.4 earthquake on the west side this morning or yesterday morning now, supposedly at Yucca Mountain. So, yeah, I mean, who the hell knows what they're doing up there?
 
 [01:41:47] Caller 24 (David):  
-Well, that that could be the bunker they'll be waving from. But I think if the if the government really wasn't going to tell us, they wouldn't be going into a bunker. They'd be getting on one of their spacecraft that they've made and they'd just be taking off.
+Well, that that could be the bunker they'll be waving from. But I think if the government really wasn't going to tell us, they wouldn't be going into a bunker. They'd be getting on one of their spacecraft that they've made and they'd just be taking off.
 
 [01:41:59] Art Bell:  
 That would be another avenue, I suppose. Do you think that you'd be invited?
@@ -1885,7 +1885,7 @@ Yeah, it is.
 Oh, you're talking about.
 
 [01:56:37] Art Bell:  
-We're like a bunch of we're like a bunch of bats. Human bats. Oh,
+We're like a bunch of bats. Human bats. Oh,
 
 [01:56:41] Caller 26:  
 That's about my eyesight too. Wish I had you know. Well, sometimes my voice does bounce off the walls.
@@ -3065,4 +3065,4 @@ I don't think you know it's going to be it's big and it's going to come between 
 Good night and God bless everybody.
 
 [02:46:17] Art Bell:  
-There you go, Ronald Reagan Jr. Well, that's it for tonight, folks. I will be back next week. In the in the meantime, Barbara and then George will hold forth on the weekends. You all have a great week ahead and a great weekend, and try not to dream about all of this. Remember that great song, "Que Sera, Sera"? From the High Desert, I'm Art Bell. Good night.
+There you go, Ronald Reagan Jr. Well, that's it for tonight, folks. I will be back next week. In the meantime, Barbara and then George will hold forth on the weekends. You all have a great week ahead and a great weekend, and try not to dream about all of this. Remember that great song, "Que Sera, Sera"? From the High Desert, I'm Art Bell. Good night.

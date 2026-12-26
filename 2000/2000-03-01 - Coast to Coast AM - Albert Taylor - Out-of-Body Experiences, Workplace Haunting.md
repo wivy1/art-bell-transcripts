@@ -170,7 +170,7 @@ And I was trying to get a hold of you then to tell you about my ghost because th
 Right?
 
 [00:26:56] Caller 1:  
-And I'll see stuff in the in the screen that's not really there.
+And I'll see stuff in the screen that's not really there.
 
 [00:27:00] Art Bell:  
 Really?
@@ -338,7 +338,7 @@ It would crush me. It would it would it would either send an end mill through me
 Send a what through you?
 
 [00:32:56] Caller 1:  
-An end mill. It's a it's a drill with no with no tip. It's sharpened on the ends of the tip. It's flat. It's called an end mill.
+An end mill. It's a drill with no with no tip. It's sharpened on the ends of the tip. It's flat. It's called an end mill.
 
 [00:33:02] Art Bell:  
 Uh huh. Or it would crush you.
@@ -1474,7 +1474,7 @@ And that's exactly what inspired that title, is the Audie Murphy movie to Hell a
 Yeah.
 
 [01:30:25] Albert Taylor:  
-But the subtitle is because of our conversations and how so many people believe in a hell, and and all of my experiences and I've had tons on the non-physical side. I haven't seen any traces of a hell, but I can say this: since my life is on both sides of the of the line, you would say the non-physical and the physical, the closest thing to hell that I have experienced has definite definitely been in the physical body. And art, I would say, is a definite result of my book, Soul Traveler. That's what that is all about. It is about the hell that Soul Traveler, that wonderful little diary that I started so many years ago, has really why dragged me through, so to speak.
+But the subtitle is because of our conversations and how so many people believe in a hell, and and all of my experiences and I've had tons on the non-physical side. I haven't seen any traces of a hell, but I can say this: since my life is on both sides of the line, you would say the non-physical and the physical, the closest thing to hell that I have experienced has definite definitely been in the physical body. And art, I would say, is a definite result of my book, Soul Traveler. That's what that is all about. It is about the hell that Soul Traveler, that wonderful little diary that I started so many years ago, has really why dragged me through, so to speak.
 
 [01:31:13] Art Bell:  
 Why has it dragged you to a physical hell?
@@ -1710,7 +1710,7 @@ Well, because she didn't have a lot of her personality traits and ego and things
 A former shadow,
 
 [01:48:40] Albert Taylor:  
-Right? Exactly. She was more. She was in a in her pure pure form, rather than in a in a contaminated form like we are, you know, here.
+Right? Exactly. She was more. She was in a in her pure pure form, rather than in a contaminated form like we are, you know, here.
 
 [01:48:49] Art Bell:  
 So you're saying she's better than she was?
@@ -1812,7 +1812,7 @@ It's not. It can be very, very frightening.
 Well, people who have taken LSD in negative circumstances have extremely negative experiences.
 
 [01:53:07] Albert Taylor:  
-Yeah, you can because you're open to extreme emotional levels, be it fear or love, and when you get into a fear mode, which most of us set off with that foot first, unfortunately, that that sets the tone for the experience, and and when that happens, all of a sudden your imagination, because that's something that you really have to control in the out of body experience, because you can really have a negative experience if your if your imagination runs amok.
+Yeah, you can because you're open to extreme emotional levels, be it fear or love, and when you get into a fear mode, which most of us set off with that foot first, unfortunately, that that sets the tone for the experience, and and when that happens, all of a sudden your imagination, because that's something that you really have to control in the out of body experience, because you can really have a negative experience if your imagination runs amok.
 
 [01:53:34] Art Bell:  
 But see, what you're really preaching, though, Al, is I
@@ -2052,7 +2052,7 @@ Well, let's say it's like that's where the kindergartners are. That's where the 
 So there would be no such thing then as an eternal low vibration location?
 
 [02:13:23] Albert Taylor:  
-Not if you believe in reincarnation. I mean, that's a place to maybe regroup and and reassess your your your recent experience here on Earth, but it's not it's not a home, and it's you're coming back to because the goal here is what is the meaning of life? Is that we come here to evolve in one way or another? That never changes. So just because the body dies doesn't mean that that mission is over, and wherever you got, that's where you're stuck at.
+Not if you believe in reincarnation. I mean, that's a place to maybe regroup and and reassess your your your recent experience here on Earth, but it's not a home, and it's you're coming back to because the goal here is what is the meaning of life? Is that we come here to evolve in one way or another? That never changes. So just because the body dies doesn't mean that that mission is over, and wherever you got, that's where you're stuck at.
 
 [02:13:51] Art Bell:  
 How do you feel about the death penalty?
@@ -2106,7 +2106,7 @@ I, okay,
 Okay. You and I might have very different explanations for that.
 
 [02:16:00] Albert Taylor:  
-Very true, very true. But this is some of the questions that I get. Or what? What will happen to me right after I take the they in? They inject me with this chemical, and I leave the body for the for the last time, where I leave my body. What will happen to me?
+Very true, very true. But this is some of the questions that I get. Or what? What will happen to me right after I take the they in? They inject me with this chemical, and I leave the body for the last time, where I leave my body. What will happen to me?
 
 [02:16:16] Art Bell:  
 And what do you say?
@@ -2292,7 +2292,7 @@ I know, but boy, when you get it in Amazon, they give you a 30% off.
 That's true, and you know, Art. The thing about it, and I really like to add this, is it's not about book sales to me because my book is also in the New York Library, the LA Library. So you don't have to buy my book; you can go check it out for free. I'm really interested about getting this information out there for people to use it.
 
 [02:30:57] Art Bell:  
-I recommend. How you get it's up to you. I know. I know you sincerely are. I know you are, and I know this is real. I just, I just have those nagging concerns. Leaving your body is such a serious thing to do.
+I recommend. How you get it's up to you. I know. I know you sincerely are. I know you are, and I know this is real. I just have those nagging concerns. Leaving your body is such a serious thing to do.
 
 [02:31:12] Albert Taylor:  
 Well, caution is. Is I think that's something that is a smart and to be skeptical even is something that I did. So I wouldn't imagine anyone should just dive wholeheartedly into this because there are some people who would steer you wrong. There were some people who would take your money and promising to teach you how to do it. So there's a lot of things that you should exercise caution and learn as much as you can about it. And then as you explore it, it's kind of like riding a bicycle. You become comfortable, then you can take off the training wheel.
@@ -2520,7 +2520,7 @@ West of the Rockies, you're on the air with Dr. Albert Taylor. Hi.
 Hi, Al. Hi, Art. Hello. Oh, this is great. Get a make a short experience and find out what Al's take on this is. 15 months without electricity, most of the time no gas, several times no water, and house in foreclosure. Had a had an awful dream one night, and in this dream, in the upper left-hand corner, if you were watching a TV screen, a person appeared, and I know who the person was, dressed in all kind of like beige, holding something in one hand and one hand outstretched towards me, and a very very beautific smile on her face. And this happened once before, but I did not validate it. This the second time I did told people about it. Four days later, I received confirmation that a loan that I had applied for came through, and my life is now back in order. I call her a watcher. Does that make sense?
 
 [02:40:29] Albert Taylor:  
-Watcher guide, definitely makes sense. Each one of us has this thing that is is looking out for our well-being. Kind of like we're the kids playing in the sandbox, and the teacher is standing over the over the yard, making sure we don't hurt ourselves. Every one of us. I didn't believe it, but everybody who's had these kind of beyond the physical experiences reports a presence or some being of some sort being there.
+Watcher guide, definitely makes sense. Each one of us has this thing that is is looking out for our well-being. Kind of like we're the kids playing in the sandbox, and the teacher is standing over the yard, making sure we don't hurt ourselves. Every one of us. I didn't believe it, but everybody who's had these kind of beyond the physical experiences reports a presence or some being of some sort being there.
 
 [02:40:57] Art Bell:  
 But but something that you would more likely call an angel or a watcher. I would
@@ -3166,7 +3166,7 @@ This is Leonard from Tucson.
 All right,
 
 [03:21:14] Caller 17 (Leonard):  
-Albert, I have had two partial out-of-body experiences. First time was during the Cuban Missile Crisis, and I was dreaming, and then I saw this light flash and people running, and and I was in a in a cataleptic state, and when I popped back into my body, it was only a partial separation. It scared me so bad that I went into my mom's bedroom and stood there for an hour. I didn't I did not know what was going on.
+Albert, I have had two partial out-of-body experiences. First time was during the Cuban Missile Crisis, and I was dreaming, and then I saw this light flash and people running, and and I was in a cataleptic state, and when I popped back into my body, it was only a partial separation. It scared me so bad that I went into my mom's bedroom and stood there for an hour. I didn't I did not know what was going on.
 
 [03:21:46] Albert Taylor:  
 Right,

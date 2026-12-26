@@ -759,7 +759,7 @@ Well, there are many beneficial insects. Many insects that are found in farmers'
 My mom always told me ladybugs were beneficial somehow.
 
 [01:13:33] Patrick Roy Mooney:  
-Yeah, there are many like that, and so you don't want to you don't want to kill off all insects, of course. And whether or not, again, this is a technology that would stay safely inside the target species of insect, or would spread to other insects. Whether it get into mosquitoes, mosquitoes would get to us. Who knows?
+Yeah, there are many like that, and so you don't want to kill off all insects, of course. And whether or not, again, this is a technology that would stay safely inside the target species of insect, or would spread to other insects. Whether it get into mosquitoes, mosquitoes would get to us. Who knows?
 
 [01:13:49] Art Bell:  
 Suppose all the insects died. Worst case. I mean, right across the board, it spreads like cancer and starts killing all the insects. What kind of world? Just out of curiosity, how would it change the world if all the insects were gone?
@@ -2316,7 +2316,7 @@ Yes.
 And it'll be well. It'll probably go over on the over under for those in the Vegas line.
 
 [02:48:49] Art Bell:  
-Oh, that's even more exciting. So it's going to be a it's going to be a real offense game.
+Oh, that's even more exciting. So it's going to be a real offense game.
 
 [02:48:53] Caller 26 (Chris):  
 Going to overtime 31-31, field goal for Atlanta.
@@ -2749,7 +2749,7 @@ That's correct, and then we will be the good guys who will hand them food if the
 And if they don't, we're using food as a weapon, which is against our bylaws of our country.
 
 [03:11:19] Art Bell:  
-Well, actually, it should you would think if you could conclude that it's being used as a weapon, it would be against international treaties. But they're not going to they're not going to characterize it as a weapon, even though I think you're right.
+Well, actually, it should you would think if you could conclude that it's being used as a weapon, it would be against international treaties. But they're not going to characterize it as a weapon, even though I think you're right.
 
 [03:11:34] Caller 29:  
 Also, on this pornography bill on the internet.

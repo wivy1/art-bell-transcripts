@@ -158,7 +158,7 @@ Well, I worked with the postal service. I see a lot of the religious tracts come
 [00:30:27] Art Bell:  
 Yeah, I know, I know. I look, sir. Thank you.
 
-I take it right down to my personal life. I told you, there's a couple people, maybe even three, in my life that have been that way. I mean, you almost can't be around them because they're so damn preachy about morality. And I'll be damned if they're not the ones who turned out to be thieves, dirty dealers, totally screwing over their neighbor and their business associates. Every opportunity they got. In other words, the lowest of the low and the preachiest of the of the people I've ever known. It's a, you know, there there are a lot of people, and I don't mean to disparage them, who are quietly moral and quietly ethical, and I applaud. But I'm telling you, look out for the ones that make a lot of noise. At least that is my personal experience. West of the Rockies, you're on the air,
+I take it right down to my personal life. I told you, there's a couple people, maybe even three, in my life that have been that way. I mean, you almost can't be around them because they're so damn preachy about morality. And I'll be damned if they're not the ones who turned out to be thieves, dirty dealers, totally screwing over their neighbor and their business associates. Every opportunity they got. In other words, the lowest of the low and the preachiest of the people I've ever known. It's a, you know, there there are a lot of people, and I don't mean to disparage them, who are quietly moral and quietly ethical, and I applaud. But I'm telling you, look out for the ones that make a lot of noise. At least that is my personal experience. West of the Rockies, you're on the air,
 
 [00:31:29] Caller 3:  
 Carson, California.
@@ -519,7 +519,7 @@ Yes, sir, Mister Bell.
 So go ahead and spend some more time on that.
 
 [00:51:57] Caller 7:  
-I think you do have a good format from a from a call.
+I think you do have a good format from a call.
 
 [00:52:01] Art Bell:  
 I'm just kidding. Go ahead with your usual bashing.
@@ -1148,13 +1148,13 @@ Yeah, They're all wet, huh?
 [01:31:12] Caller 15 (Charlie):  
 Well, let's put it. Let's put it this way: their human society is not in any. There are two things that could take society out: a full-scale nuclear war and a comet or, or meteorite or something like that. Both those things are extremely unlikely.
 
-As far as environmental problems, yeah, they're going to be a problem. They're going to be a serious problem into the next century. But there's nothing imminent that could take that could take human beings out. Human beings, human society is going to be around for the next hundred years, probably. Now, whether society deteriorates and we live in a we live in a Mad Max type of society, that's possible.
+As far as environmental problems, yeah, they're going to be a problem. They're going to be a serious problem into the next century. But there's nothing imminent that could take that could take human beings out. Human beings, human society is going to be around for the next hundred years, probably. Now, whether society deteriorates and we live in a Mad Max type of society, that's possible.
 
 [01:31:49] Art Bell:  
 You said a hundred years. That's, that's not very long.
 
 [01:31:52] Caller 15 (Charlie):  
-Well, no, it's not very long. But people who say that people that say human existence is on the on the brink of being gone, I think I think they're out of line in saying that. I think human beings are going to be around for a while.
+Well, no, it's not very long. But people who say that people that say human existence is on the brink of being gone, I think I think they're out of line in saying that. I think human beings are going to be around for a while.
 
 [01:32:04] Art Bell:  
 Well, maybe they will. But maybe if they are, it will turn into your Mad Max scenario.
@@ -2172,7 +2172,7 @@ You know, it's not as easy to be chivalrous and save damsels as it used to be.
 Apparently not, not even in vogue anymore.
 
 [02:25:25] Caller 31 (OJ):  
-No, first of all, you have to have a fairly large arsenal to carry around with you because the first thing you have to do is kill the perpetrators so they can't sue you. Then you have to kill the witnesses so they can't finger you. Then you have to make sure there aren't any TV people around. It's not it's not as easy as it used to be.
+No, first of all, you have to have a fairly large arsenal to carry around with you because the first thing you have to do is kill the perpetrators so they can't sue you. Then you have to kill the witnesses so they can't finger you. Then you have to make sure there aren't any TV people around. It's not as easy as it used to be.
 
 [02:25:48] Art Bell:  
 Well, you're exactly right. Unfortunately, that little cynical presentation, but the truth of the matter is that there is a step from that, or in other words, not participating, not jumping into the middle of it, but gee whiz, folks, to cheering and chanting for someone to kill themselves now, please. Yeah,
@@ -2193,7 +2193,7 @@ That's good. Do that.
 Oops, sorry.
 
 [02:26:32] Art Bell:  
-That's all right. You are a - you are a first-time caller?
+That's all right. You are a first-time caller?
 
 [02:26:35] Caller 32:  
 Yes, I am.
@@ -2516,7 +2516,7 @@ Well, be sure to watch this.
 I will. Good night.
 
 [02:40:51] Art Bell:  
-And good night to you. It will depend on the on the presentation. But there's going to be a lot of reaction to it, and a lot of it is not going to be positive. Which probably means that even if there really was sudden absolute proof of aliens, a substantial portion of the population simply would refuse to believe it, or anything else like that. I mean, maybe we have arrived in the day and age where no matter how good the proof of anything, it will not matter. People will doubt.
+And good night to you. It will depend on the presentation. But there's going to be a lot of reaction to it, and a lot of it is not going to be positive. Which probably means that even if there really was sudden absolute proof of aliens, a substantial portion of the population simply would refuse to believe it, or anything else like that. I mean, maybe we have arrived in the day and age where no matter how good the proof of anything, it will not matter. People will doubt.
 
 For me, there is a threshold of proof, a scientific proof. What is science? It is the ability to prove something by repeating it and achieving the same result time after time. You can prove something. So there is a threshold. It's a fairly stiff and a severe one. But I will accept something as scientific fact at a certain point. That threshold for me has not been reached with regard to aliens, or abductions, or crop circles, or life after death, or our maker, or a lot of things. I have not reached that threshold of proof, and I really, I hope that you understand. Some of you, I am intensely fascinated with and pursue these topics. Do not translate that to, I'm saying it is so, because I won't do that until I get to that threshold of proof. West of the, oh, oops, would have been, Wildcard Line, you're on the air.
 

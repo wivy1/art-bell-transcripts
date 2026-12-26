@@ -119,7 +119,7 @@ And in my book, I have collected roughly a hundred prophetic sources that have s
 Who was best?
 
 [00:10:34] John Hogue:  
-Well, that's a that's a difficult question because what makes a man like Nostradamus obscure in his prophecies in his culture is the intolerance of the time towards making predictions. If Nostradamus had lived as a Hopi elder, where he didn't have to worry about that and could just speak openly in simple language, he might have an easy acceptance of what Edgar Cayce or a Hopi elder has today because in those traditions of prophecy, they didn't have to hide it. So it's a difficult question to answer.
+Well, that's a difficult question because what makes a man like Nostradamus obscure in his prophecies in his culture is the intolerance of the time towards making predictions. If Nostradamus had lived as a Hopi elder, where he didn't have to worry about that and could just speak openly in simple language, he might have an easy acceptance of what Edgar Cayce or a Hopi elder has today because in those traditions of prophecy, they didn't have to hide it. So it's a difficult question to answer.
 
 I would say that, of course, Nostradamus would have to be one of them, simply because the two hundred of his over a thousand prophecies that are clear enough to indicate success are so stunning in their accuracy that they have to be included. And Edgar Cayce for this century is probably one of the most accurate. And surprisingly enough, some of the latter half of the twentieth century's more controversial mystics have actually some very accurate predictions concerning our near future. So, all-
 
@@ -137,7 +137,7 @@ The expanding on this theme, there are not only the Christian millennial timekee
 Could it be the end of time? Is that is that anybody's prediction?
 
 [00:14:23] John Hogue:  
-Well, it is in the book. The- I have a chapter called "Crossroads at the End of Time," where the bottom of the page runs a timeline of all fulfilled prophecies that are dated in the 20th century, and then it goes off into the future millennia. That is one of the hardest disciplines to be good at. There's only a handful of prophets in history who can say on this day, on this year, this will happen. You know, and say it's centuries before it happened. This is one of the things Nostradamus was very good at, and so I've listed them, and they're quite dense in the in the timeline for the first few pages as we go through the 20th century.
+Well, it is in the book. The- I have a chapter called "Crossroads at the End of Time," where the bottom of the page runs a timeline of all fulfilled prophecies that are dated in the 20th century, and then it goes off into the future millennia. That is one of the hardest disciplines to be good at. There's only a handful of prophets in history who can say on this day, on this year, this will happen. You know, and say it's centuries before it happened. This is one of the things Nostradamus was very good at, and so I've listed them, and they're quite dense in the timeline for the first few pages as we go through the 20th century.
 
 But after the 20-, year 2000, they start to dwindle, and then by 2012 they almost vanish, and then you only have from the same group, control group of prophets, maybe three or four dated predictions for the next eight or nine millennia. Now-
 
@@ -157,7 +157,7 @@ There is nothing to see because we run into a ditch through our own predictabili
 Do you fancy one over the other?
 
 [00:16:06] John Hogue:  
-I think it's a it's a choice that each of us has to see which which one do we want to have happen, and which one are we going to make efforts in our personal lives to have to have happen. I know for me, the last one is the one I'm working for.
+I think it's a choice that each of us has to see which which one do we want to have happen, and which one are we going to make efforts in our personal lives to have to have happen. I know for me, the last one is the one I'm working for.
 
 [00:16:21] Art Bell:  
 Well, it's very admirable, but again, I go back to my, I suppose, doomsday scenario, and that is that I see a social slide underway. And if I had to predict one of the outcomes you just talked about, based on present trends, I don't think I'd be very hopeful.
@@ -261,7 +261,7 @@ A lot of the prophets that I've had on this program, John, have talked about inc
 [00:28:35] John Hogue:  
 Well, in my opinion, after studying this, one of the areas that suffers from the most exaggeration in interpretation is probably Earth changes, and I do feel that we're definitely going to get some massive earthquakes and seismic activity in the next 10 years, particularly around the spring of 2000. But I think a lot of those maps, like the Scallion map and others, are actually quite, quite overexaggerated, and I doubt very much that we will see that kind of a shift of lands.
 
-I'll give you an example. One one prediction showed England sinking, southwestern England sinking into the into the Atlantic, 7 years before the end of the world. Now, if one loosely attributes that to the year 2000, as many people point to, then it should have sank around 1992-93. What did happen at that time, objectively speaking, is that southwestern England experienced its heaviest rains in history.
+I'll give you an example. One one prediction showed England sinking, southwestern England sinking into the Atlantic, 7 years before the end of the world. Now, if one loosely attributes that to the year 2000, as many people point to, then it should have sank around 1992-93. What did happen at that time, objectively speaking, is that southwestern England experienced its heaviest rains in history.
 
 [00:29:48] Art Bell:  
 I recall that. Yes.
@@ -412,7 +412,7 @@ John Hogue, and we're talking about, no surprise there, prophecy, predictions, s
 For many, many years now, John Hogue has been studying prophets and prophecy and soothsayers, and here he is back once again. And we were discussing quatrain Twenty, I believe.
 
 [00:45:11] John Hogue:  
-This is Quatrain Twenty of Century Nine, and I will read it again quickly and take it line by line. It's basically about the flight of King Louis the Sixteenth and his family and Queen Marie Antoinette from Paris in an attempt to escape Revolutionary France in 1791. It took place on the night of June 20, 1791. The quatrain is number twenty, and it says, "By night he will come by the forest of Reines." Reines is- they, they posed as a married couple and not as royalty. They took a large coach and they did pass that forest on their way on a on a northern route out of Paris. They disguised themselves as a married couple, and they took a lot of changes in their route because they couldn't find enough horses, the right horses. So they had to change for fresh horses.
+This is Quatrain Twenty of Century Nine, and I will read it again quickly and take it line by line. It's basically about the flight of King Louis the Sixteenth and his family and Queen Marie Antoinette from Paris in an attempt to escape Revolutionary France in 1791. It took place on the night of June 20, 1791. The quatrain is number twenty, and it says, "By night he will come by the forest of Reines." Reines is- they, they posed as a married couple and not as royalty. They took a large coach and they did pass that forest on their way on a northern route out of Paris. They disguised themselves as a married couple, and they took a lot of changes in their route because they couldn't find enough horses, the right horses. So they had to change for fresh horses.
 
 So the next line says, "A married couple, devious route." They changed their route from the original plan. Then he says in the next line, "Queen White Stone." Now that is an apt description in three words for Marie Antoinette. Her hair had turned white from the stresses of the revolution. She- the diamond necklace scandal attributed to her was one of the major steps towards a revolution. The White Stone, and she was dressed in white, witnesses say, as this wife disguise.
 
@@ -1036,7 +1036,7 @@ But is it a completely a good thing, or is there an unconsciousness in it? Becau
 [01:39:40] Art Bell:  
 All right, or perhaps even a better example would be Bangladesh or one of those countries where people are, as a natural course, starving to death, literally dropping in the streets. We've had lots of recent examples of it. Seen all the pictures.
 
-I lived it. We go, we go running over there and feed them, and we feed them to the to the point that they're ready to multiply. They have very little else to do other than sex. It's a great enjoyment. They do lots of that, and so in the end, our action, really, if you get down and dirty about it, causes the extended suffering of many more.
+I lived it. We go, we go running over there and feed them, and we feed them to the point that they're ready to multiply. They have very little else to do other than sex. It's a great enjoyment. They do lots of that, and so in the end, our action, really, if you get down and dirty about it, causes the extended suffering of many more.
 
 [01:40:20] John Hogue:  
 Yes, you see, it's like we do things halfway, and it's very much a symptom of unconscious reactions to things. Even even when people in their hearts and in their sincerity reach out to help, it's like we have there's because we are not fully conscious of the consequences of our responsibilities. It seems that we, in our good, there's a hidden curse, and sometimes in our evil actions there may be a hidden virtue.
@@ -1116,7 +1116,7 @@ And let's see, what was the other part? Oh, yes, the quantum of futures.
 [01:48:32] John Hogue:  
 Well, the quantum future is- in the case of Nostradamus, most, eight or nine hundred of his prophecies are very obscure and open to all kinds of interpretation. There's some reasons for that. One is that they're wrong. Second, there- since it's- there's an estimation that he- his history of the future goes into the ninth millennium after Christ, so they might be about events way beyond even our existence on this planet, which is also inferred in his prophecies.
 
-The one that I think is most likely is that they are these quantum futures, these roads of collective potentials. That because a major figure like the king of France didn't survive a jousting accident, didn't avoid it, did not trigger a whole set of French history, which since French history was dominating the continental European history for so many centuries, would have taken a perhaps a completely different angle, which would have made Hitler and World War II and Napoleon and all that just a lot of obscurity in the in the quatrain.
+The one that I think is most likely is that they are these quantum futures, these roads of collective potentials. That because a major figure like the king of France didn't survive a jousting accident, didn't avoid it, did not trigger a whole set of French history, which since French history was dominating the continental European history for so many centuries, would have taken a perhaps a completely different angle, which would have made Hitler and World War II and Napoleon and all that just a lot of obscurity in the quatrain.
 
 [01:49:38] Art Bell:  
 Or if Kennedy hadn't been shot,
@@ -1228,7 +1228,7 @@ All right, thank you. That's a really good one.
 [01:59:01] John Hogue:  
 Well, Vinny, I'm trying right now in my study of the etymology of all the words to look at all the possible angles to the old French word étranger, or which is étranger in modern French, and see if foreign or alien, whatever, can be applied in those futuristic terms. At this moment in my study, I would not say that there is something that stands up and screams in my face, saying it's about extraterrestrial events.
 
-There are, of course, in other traditions of prophecy, a lot of indications of that. And in my next book on the collective prophecy theme, I'm going to deal with that. But in Nostradamus, it's a it's a little little obscure. But we'll see. Maybe when on the third book, when I've done this reexamination of all the usages of words, I might come up with some interpretations in that matter.
+There are, of course, in other traditions of prophecy, a lot of indications of that. And in my next book on the collective prophecy theme, I'm going to deal with that. But in Nostradamus, it's a little little obscure. But we'll see. Maybe when on the third book, when I've done this reexamination of all the usages of words, I might come up with some interpretations in that matter.
 
 [02:00:09] Art Bell:  
 John, are you familiar with a rather obscure document called the Pope's Predictions?
@@ -2456,7 +2456,7 @@ Hang on to it, John.
 [03:20:46] John Hogue:  
 Well, I would say about the situation is, I think it will get much worse before people, in a mainstream sense, will understand that we are on a war against our fossilized beliefs. This is really the third world war that I personally would like to wage, not a war against people, a war against ideas, but a war against my own stupidity and the collective stupidity of man. That's the real enemy.
 
-And hopefully, if the good that can come out of the curse of things getting far worse in the next few years, because they will, is that people on all levels of life won't need to listen to some fringy fellow talking about prophecy and his books or stuff like that. We'll just see it in their in their present that this doomsday is happening, and it's and we don't have to have it happen. It'll be really a choice over life or death, and we- it will. The darker gets could actually help it to get lighter later.
+And hopefully, if the good that can come out of the curse of things getting far worse in the next few years, because they will, is that people on all levels of life won't need to listen to some fringy fellow talking about prophecy and his books or stuff like that. We'll just see it in their present that this doomsday is happening, and it's and we don't have to have it happen. It'll be really a choice over life or death, and we- it will. The darker gets could actually help it to get lighter later.
 
 [03:21:46] Art Bell:  
 That's a good way to put it. Wildcard line, you're on the air with John Hogue. Hi.

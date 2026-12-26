@@ -867,7 +867,7 @@ But if you want to come to that, you can hit. Anybody wants to do that, they can
 Well, maybe they tipped you over the edge, but you can't tell me that all the targeting you were doing in the military was Their idea, this exotic stuff. How else did you earn the moniker Doctor Doom?
 
 [01:00:52] Edward A. Dames:  
-Doctor Doom moniker. That nom de guerre had nothing to do, believe it or not, with the UFO enigma problem or things like that. I was a briefing officer. My one of my jobs before I stepped down to become operations and training officer of the of the military remote viewing team was to manage black science programs in this country.
+Doctor Doom moniker. That nom de guerre had nothing to do, believe it or not, with the UFO enigma problem or things like that. I was a briefing officer. My one of my jobs before I stepped down to become operations and training officer of the military remote viewing team was to manage black science programs in this country.
 
 [01:01:13] Art Bell:  
 Well,
@@ -1050,7 +1050,7 @@ Yeah, we're focusing on North America because my team is going to go in and and 
 No wonder we're paying a buck eighty nine a gallon now.
 
 [01:17:05] Edward A. Dames:  
-Well, no, they're not actually. Well, they're taking it from places that are not developed. They're not they're not dipping into our pipelines or anything else like that.
+Well, no, they're not actually. Well, they're taking it from places that are not developed. They're not dipping into our pipelines or anything else like that.
 
 [01:17:16] Art Bell:  
 Still, our strategic reserve, though.
@@ -1224,7 +1224,7 @@ Okay, but the other reason is less known, and that is because it gives away or t
 Yeah.
 
 [01:34:20] Edward A. Dames:  
-Let's say, for instance, the U.S. had a a secret project to assassinate the leaders of the the U.K. or Australia, and that we felt for some reason that we need to take out the prime ministers of those countries or the or the presidents of those countries. Now you wouldn't want history to know about that, would you?
+Let's say, for instance, the U.S. had a a secret project to assassinate the leaders of the the U.K. or Australia, and that we felt for some reason that we need to take out the prime ministers of those countries or the presidents of those countries. Now you wouldn't want history to know about that, would you?
 
 [01:34:41] Art Bell:  
 No, but I think it would be more likely France.
@@ -1352,7 +1352,7 @@ Civilian parts did.
 Yeah, the the part. Well, the how about the part of going on past the moon to Mars and beginning to reach out a little bit? That part.
 
 [01:38:56] Edward A. Dames:  
-I agree with you there. That's sad. The scientific part, but the but the military part, it did not.
+I agree with you there. That's sad. The scientific part, but the military part, it did not.
 
 [01:39:02] Art Bell:  
 Well, I guess I agree. Yeah, sure.
@@ -1492,7 +1492,7 @@ Yeah, we have to do that so that when we see that happen, whether it's a an elec
 All right,
 
 [01:51:23] Edward A. Dames:  
-All right. In the case of in the case of North Korea, about six years ago, in your program, I began to tell you that using that those same search techniques, by looking at the idea, remote viewing the ideas of the next use of a military, the next use of a nuclear weapon in anger would be on the Korean Peninsula by the North Koreans.
+All right. In the case of North Korea, about six years ago, in your program, I began to tell you that using that those same search techniques, by looking at the idea, remote viewing the ideas of the next use of a military, the next use of a nuclear weapon in anger would be on the Korean Peninsula by the North Koreans.
 
 [01:51:51] Art Bell:  
 No question, you've said it right along.
@@ -1552,7 +1552,7 @@ It's a fait accompli. It's going to happen. Yeah.
 Well, I'd have to say, Ed, I'd have to say it's much more likely to happen today than it was 6 years ago when you first began to talk about it. God, heaven knows they've got the. the weapons
 
 [01:55:32] Edward A. Dames:  
-And so the event those events those classes of events are so big they're very they're quite easy to remote view they're quite easy to describe, and I think that there's one or two scenarios in which this may happen. There, the the North Koreans will up the level of nuclear blackmail by testing a nuclear weapon, and I've said that 2 years ago on your program. It looks like they're going to test one, and it might be open air. Believe it or not, and that may evoke a response that causes them to use a weapon in anger against U.S. forces on the on the peninsula.
+And so the event those events those classes of events are so big they're very they're quite easy to remote view they're quite easy to describe, and I think that there's one or two scenarios in which this may happen. There, the the North Koreans will up the level of nuclear blackmail by testing a nuclear weapon, and I've said that 2 years ago on your program. It looks like they're going to test one, and it might be open air. Believe it or not, and that may evoke a response that causes them to use a weapon in anger against U.S. forces on the peninsula.
 
 [01:56:10] Art Bell:  
 Yeah, if they tested above ground, it would evoke a response. All right,
@@ -2241,7 +2241,7 @@ They were spinning at different rates.
 That's right.
 
 [02:46:11] Edward A. Dames:  
-One, what they, it's the different ways we perceive time. Time accelerates as we get older. For young, for young, for the boy, time went slower. For it, for the, for the middle-aged man, time sped up. And for the older man, the needle was spinning like crazy.
+One, what they, it's the different ways we perceive time. Time accelerates as we get older. For young, for young, for the boy, time went slower. For it, for the middle-aged man, time sped up. And for the older man, the needle was spinning like crazy.
 
 [02:46:30] Art Bell:  
 You mentioned regrets, Ed. Do you regret having remote viewed Satan?

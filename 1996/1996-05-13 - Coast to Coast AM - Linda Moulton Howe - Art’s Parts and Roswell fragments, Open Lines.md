@@ -170,7 +170,7 @@ Oh, absolutely.
 Really?
 
 [00:29:49] Caller 5 (Jim):  
-But that was part of. I think they did that on purpose, in a in a sense. You know, in the middle of a tornado, it's kind of hard to talk to each other.
+But that was part of. I think they did that on purpose, in a sense. You know, in the middle of a tornado, it's kind of hard to talk to each other.
 
 [00:29:56] Art Bell:  
 It is. Yes.
@@ -182,7 +182,7 @@ Yeah, I'm sure it is. I wouldn't know from up here. We just have earthquakes, bu
 Mm-hmm.
 
 [00:30:11] Caller 5 (Jim):  
-Which, in my... I'm glad I did. Wouldn't do it for a normal movie, but for that movie, therefore, it you know the movie really didn't have much of a plot. You know, and you hear him say this in the reviews, but that's really not what you were there for. I mean, the storm chasing was good, and any time you get Helen Hunt, you know, in a in a white tank top in the pouring down rain, of course, is going to be well worth it.
+Which, in my... I'm glad I did. Wouldn't do it for a normal movie, but for that movie, therefore, it you know the movie really didn't have much of a plot. You know, and you hear him say this in the reviews, but that's really not what you were there for. I mean, the storm chasing was good, and any time you get Helen Hunt, you know, in a white tank top in the pouring down rain, of course, is going to be well worth it.
 
 [00:30:37] Art Bell:  
 All right, sir. Look, I appreciate the review. I will go to see it, no doubt. I chased tornadoes.
@@ -410,7 +410,7 @@ No, but I'm not really sure that who to vote for. I probably vote Libertarian ju
 I wish I had a good argument against that. I mean, Bob Dole is arguably different than Bill Clinton, but in the final, the true, really at the end of the road, I'm not sure there is a gigantic difference or that there would be. So I have the same feelings, and the American people just sort of seem disenchanted, as if, oh well, what can I do?
 
 [00:39:44] Caller 9 (David):  
-Yeah, you know, and and when Bill Clinton he first took office, he was promising to give us a bunch of jobs, you know, sort of like a a new new deal, rebuilding our infrastructure, and and I never heard anything about that after he got elected, and there were all kinds of promises made during his campaign, you know, and I was kind of excited about that whole thing, and it just it just fizzled out, you know.
+Yeah, you know, and and when Bill Clinton he first took office, he was promising to give us a bunch of jobs, you know, sort of like a a new new deal, rebuilding our infrastructure, and and I never heard anything about that after he got elected, and there were all kinds of promises made during his campaign, you know, and I was kind of excited about that whole thing, and it just fizzled out, you know.
 
 [00:40:07] Art Bell:  
 Right, I know, sir.
@@ -1427,7 +1427,7 @@ Okay. I called the other night, and I want to apologize for not saying who I was
 Well, just give it your best shot, sir. Go ahead and say what you want to say.
 
 [01:48:52] Caller 31 (Loren):  
-Okay, as far as the UFOs and and the Roswell incident and stuff, I've watched stuff on the radio or on the on the TV and and I believe that there are UFOs that that have come to visit us and that I don't want them to land.
+Okay, as far as the UFOs and and the Roswell incident and stuff, I've watched stuff on the radio or on the TV and and I believe that there are UFOs that that have come to visit us and that I don't want them to land.
 
 [01:49:16] Art Bell:  
 Why Why do you believe that?
@@ -1831,7 +1831,7 @@ So, what is it you think you saw?
 Well, probably. I don't know. I don't know what it was.
 
 [02:09:41] Art Bell:  
-Maybe it was a chupacabra flying. Did you look for wings? You know we had to we had to begin seeing these creatures now. If there is as much activity as we're hearing about, I mean hundreds and hundreds. They've got traps laid in Mexico, Sinaloa state. They're laying traps, so we may get to see one of these creatures pretty soon. That'd wipe the smile off a few faces, wouldn't it? East of the Rockies, you're on the air. Going once, gone. West of the Rockies, you're on the air. Good morning.
+Maybe it was a chupacabra flying. Did you look for wings? You know we had to begin seeing these creatures now. If there is as much activity as we're hearing about, I mean hundreds and hundreds. They've got traps laid in Mexico, Sinaloa state. They're laying traps, so we may get to see one of these creatures pretty soon. That'd wipe the smile off a few faces, wouldn't it? East of the Rockies, you're on the air. Going once, gone. West of the Rockies, you're on the air. Good morning.
 
 [02:10:17] Caller 40 (Rick):  
 Good morning. I'm calling from L.A.
@@ -2050,7 +2050,7 @@ Mm-hmm.
 Only the elite parties are the only ones that seem to have access to the political process, and I think that has part to do with what people are upset about and feel apathetic.
 
 [02:19:46] Art Bell:  
-Yeah, but it goes back to what I just said a few minutes ago, sir. Elections are one in the middle, all right. All the interest is at the at the edges because people are sick of the same old thing, or at least those who are politically active are. But by and large, the American public, more people than not, are rather satisfied with the way things are going. You know, it's America; it's fairly free. Most people have a job. The economy is kind of roaring along. Things are basically all right, crime problems, all the rest of it, but no life and death kind of issues, and so it's going to be an election in the middle.
+Yeah, but it goes back to what I just said a few minutes ago, sir. Elections are one in the middle, all right. All the interest is at the edges because people are sick of the same old thing, or at least those who are politically active are. But by and large, the American public, more people than not, are rather satisfied with the way things are going. You know, it's America; it's fairly free. Most people have a job. The economy is kind of roaring along. Things are basically all right, crime problems, all the rest of it, but no life and death kind of issues, and so it's going to be an election in the middle.
 
 [02:20:25] Caller 44 (Andy):  
 Right, right. Can I make one more point, Art?

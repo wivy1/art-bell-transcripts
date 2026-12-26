@@ -685,7 +685,7 @@ We did that. I tell you what, we did that the second session, and we actually we
 Who came to you in the church?
 
 [00:31:18] Vance Davis:  
-It was a it was a priest in in our release in in Georgia a preacher there.
+It was a priest in in our release in in Georgia a preacher there.
 
 [00:31:32] Art Bell:  
 All right,

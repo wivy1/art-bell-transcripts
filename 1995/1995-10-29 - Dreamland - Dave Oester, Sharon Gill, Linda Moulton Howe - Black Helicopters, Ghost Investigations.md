@@ -362,7 +362,7 @@ Okay.
 All right. Good. So, you've got photographs, but again, when you took them, none of this was apparent. What caused you to take the photographs? In other words, you must have felt something or known something was going on.
 
 [00:26:11] Sharon Gill:  
-I have to admit that this last place we went to, I definitely felt something behind me. It's an, it's an arts and crafts store in Scappoose, Oregon.
+I have to admit that this last place we went to, I definitely felt something behind me. It's an arts and crafts store in Scappoose, Oregon.
 
 And in going up the stairs to investigate where there had been a lot of noise and a lot of the owner had felt a lot of eerie sensations and heard creaking floorboards and various things. Going up the stairs, I had a very strong feeling something was behind me. So I began shooting pictures. I got to the top of the stairs, turned around, and just started shooting and picked up this what looks like a tornado.
 
@@ -370,7 +370,7 @@ And in going up the stairs to investigate where there had been a lot of noise an
 Why? Do you have any sense of why something would be visual to a camera and not the human eye?
 
 [00:27:04] Dave Oester:  
-Yes, a lot of studies that when you when you go into some research on that is apparently on these entities are visible in a different portion of electromagnetic spectrum than what we can see, and that's why some films, which are more receptive to the higher frequencies, it will develop into. Because so many of the things that we, when we're there, I take the electromagnetic readings on a on a sensor to measure the gauss, and now I get your normal background rate, and there'll be a 0.1, 0.3.
+Yes, a lot of studies that when you when you go into some research on that is apparently on these entities are visible in a different portion of electromagnetic spectrum than what we can see, and that's why some films, which are more receptive to the higher frequencies, it will develop into. Because so many of the things that we, when we're there, I take the electromagnetic readings on a sensor to measure the gauss, and now I get your normal background rate, and there'll be a 0.1, 0.3.
 
 [00:27:42] Art Bell:  
 Now is this a magnetometer?
@@ -640,13 +640,13 @@ Oh, brother!
 So it, it was a real impact, but there was butter everywhere, and that had never happened before.
 
 [00:48:54] Dave Oester:  
-And yet, when NBC came out and did a story the next morning, when the when the manager or the next afternoon when the manager opened up for the evening, the popcorn had already been popped for him. There's really no rhyme or reason.
+And yet, when NBC came out and did a story the next morning, when the manager or the next afternoon when the manager opened up for the evening, the popcorn had already been popped for him. There's really no rhyme or reason.
 
 [00:49:10] Art Bell:  
 Yeah, see that that's an entity with a sense of humor.
 
 [00:49:13] Dave Oester:  
-Yeah. Yet now let's talk about this entity. That, as far as I know, his name was Paul. He was a pimp back in the, in the '30s, and he had two ladies of the evenings that worked for him, Lily and Mary. And Mary, and threw one of them off the balcony when she wanted to get out of the business, and the other lady got her throat slit in the in the main theater downstairs. And yet these three still continue to haunt there.
+Yeah. Yet now let's talk about this entity. That, as far as I know, his name was Paul. He was a pimp back in the, in the '30s, and he had two ladies of the evenings that worked for him, Lily and Mary. And Mary, and threw one of them off the balcony when she wanted to get out of the business, and the other lady got her throat slit in the main theater downstairs. And yet these three still continue to haunt there.
 
 Paul has appeared to not only the manager but some of the customers at time, and appears as a six-foot man dressed in white, very slim, with a Panama hat, a white tuxedo, and a devilish smile on his face. And as soon as you look at him, he grins and he's gone instantly.
 
@@ -727,7 +727,7 @@ Would it individually?
 [00:57:28] Sharon Gill:  
 Well, I can honestly say that the most hair-raising experience I had was at the Liberty Theatre in Astoria, and the manager told us that she would take us on a tour under the stage. Now this building opened for their first opera in 1925, so it's quite old, and it's like stepping back in time when you go through the front doors. The air is different; the atmosphere is, is totally different, like you stepped into another dimension or something. And going under the stage, the walls are signed by people like Al Capone. It was, it was quite a prominent theater in its time, and there were a lot of a famous people that that attended various shows. But going under the stage, it was not only dark, it was eerie. The air was heavy. It, it was a real strange feeling. A place that the further down you went, the more you didn't feel like you wanted to be there.
 
-As you go further under the under the stage, there are tunnels that run like a maze under the town. It's like a town built on a town because the town is actually burned to the ground a couple of times. But it was a place that made me feel very uncomfortable, and I told Dave that I felt like we probably need to go back upstairs because it, it didn't make me feel good at all.
+As you go further under the stage, there are tunnels that run like a maze under the town. It's like a town built on a town because the town is actually burned to the ground a couple of times. But it was a place that made me feel very uncomfortable, and I told Dave that I felt like we probably need to go back upstairs because it, it didn't make me feel good at all.
 
 [00:59:17] Art Bell:  
 Okay, Dave.
@@ -1001,7 +1001,7 @@ Well, even worse than that, Noah, we had a nuclear plant built up here along the
 Oh no!
 
 [01:16:19] Dave Oester:  
-By a, by a major international company, and it was built on sacred Indian burial grounds.
+By a major international company, and it was built on sacred Indian burial grounds.
 
 [01:16:25] Art Bell:  
 Oh no!
@@ -1009,7 +1009,7 @@ Oh no!
 [01:16:25] Dave Oester:  
 They hid the fact. Besides the fault line, we'll talk about that. But they, they excavate the bones and artifacts and kept it hid from the public.
 
-That nuclear facility is no longer online. It was plagued from the day one that it was built with problems, substandard material. It just had nothing but problems. It only ran for a couple years before it was finally, you know, I mean, it was always the offline more than it was online, and you know, I never given it much thought to your question there. Perhaps by being built on the, on the sacred burial grounds, there's a lot of restless spirits who really resented what was being done. I mean, you never can tell.
+That nuclear facility is no longer online. It was plagued from the day one that it was built with problems, substandard material. It just had nothing but problems. It only ran for a couple years before it was finally, you know, I mean, it was always the offline more than it was online, and you know, I never given it much thought to your question there. Perhaps by being built on the sacred burial grounds, there's a lot of restless spirits who really resented what was being done. I mean, you never can tell.
 
 [01:17:08] Art Bell:  
 Well, it would seem a poor idea to me. And again, I'm going back to Poltergeist or Poltergeist II. I can't recall, but it was awful. I remember the. You remember that one scene in the swimming pool.
@@ -1054,7 +1054,7 @@ Maybe they'll change the name from Nightline to Night Spirit. I don't know. He d
 Yeah, and not really so much on the aspect that we cover the real aspect of entities or ghosts or whatever they are, but sort of the dress up and go get candy aspect, or the let's go look at the fireworks. Well, that'd be Fourth of July, but getting my holidays mixed up here. But, but the mask and the candy business and all the rest of it, instead of this aspect.
 
 [01:19:05] Dave Oester:  
-Well, you know there is a different aspect of it over in the Orient. You know where they, where they honor their ancestors. Yes. And there are many of the of the Eastern folks over there, Asians that you know believe their ancestors are there with them.
+Well, you know there is a different aspect of it over in the Orient. You know where they, where they honor their ancestors. Yes. And there are many of the Eastern folks over there, Asians that you know believe their ancestors are there with them.
 
 [01:19:19] Art Bell:  
 Well, I lived on the island of Okinawa, and there is an interesting custom they have, which I got to participate in once, where at a certain time of the year, you go to a cave or a location, and you reverently clean the bones of your dead ancestors. And that makes me ask again about the link between the place of burial and the entities. In other words, try not to build on top of a graveyard of some sort. Is it generally true that entities stay close to what was their body?
@@ -1107,7 +1107,7 @@ Yes, sir.
 [01:22:02] Dave Oester:  
 I mean, my goodness, how can a ghost be like a funnel cloud? I mean that you can understand a mist-like cloud or something or fog, because that's been portrayed quite often.
 
-But a spin - a swirling funnel shape. Now in the Liberty Theater, we captured on film there a reverse spin vortex, where it was the spin was was reverse of how it normally would be, and they - and it was like the letter U. It went down, over, and then back up again. Where this one we captured just last week starts from the from the floor and goes toward the ceiling, kind of bends along the way. But there's also a shadow that's cast from it.
+But a spin - a swirling funnel shape. Now in the Liberty Theater, we captured on film there a reverse spin vortex, where it was the spin was was reverse of how it normally would be, and they - and it was like the letter U. It went down, over, and then back up again. Where this one we captured just last week starts from the floor and goes toward the ceiling, kind of bends along the way. But there's also a shadow that's cast from it.
 
 [01:22:47] Art Bell:  
 When you have a photographic expert look at these, what do they say?

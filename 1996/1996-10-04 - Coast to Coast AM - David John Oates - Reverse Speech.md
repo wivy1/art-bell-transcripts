@@ -41,7 +41,7 @@ Backmasking, that's correct. And I had some of my kids were playing these record
 Sure.
 
 [00:07:34] David John Oates:  
-You know, I'm sure all of us had that same thought. And however, I've got a fairly good ear for audio. I'm an I'm an amateur radio operator. I've been fiddling around with electronics for most of my life. And I put a tape in the tape player and ran it back. And much to my shock, I heard what I thought was the very clear message. And there was no superimposed soundtrack. And what was happening was it was the backward phrase was occurring purely by the way the forward phrase was put together. In other words, by the way the the phonetics and the syllables were sung forwards, was sung in such a peculiar fashion that it caused a complete intelligent sentence backwards.
+You know, I'm sure all of us had that same thought. And however, I've got a fairly good ear for audio. I'm an amateur radio operator. I've been fiddling around with electronics for most of my life. And I put a tape in the tape player and ran it back. And much to my shock, I heard what I thought was the very clear message. And there was no superimposed soundtrack. And what was happening was it was the backward phrase was occurring purely by the way the forward phrase was put together. In other words, by the way the the phonetics and the syllables were sung forwards, was sung in such a peculiar fashion that it caused a complete intelligent sentence backwards.
 
 [00:08:22] Art Bell:  
 That is very interesting. In other words, that was real backmasking, or or is it? I guess real back backmasking in the sense that it was not actually played backwards. You know, there have been a number of groups. I think the Beatles did it, didn't they?
@@ -125,7 +125,7 @@ You can learn to specifically enhance or direct what reversals you want, and so 
 Do you think the day will come in America or the world when reverse speech will be court admissible?
 
 [00:16:11] David John Oates:  
-Oh, absolutely! And in point of fact, there has already been a press press press set which a set for this, and that was in the Judas Judas Judas pretrial in Reno, Nevada. One of the one of the rulings of the judge was that these phrases did exist, but there was no evidence put forward to suggest it was caused by anything else other than coincidence, and also there was no evidence put forward to suggest that it was subliminally suggestive. So the precedent has already been set, and I'm just waiting for a trial case.
+Oh, absolutely! And in point of fact, there has already been a press press press set which a set for this, and that was in the Judas Judas Judas pretrial in Reno, Nevada. One of the rulings of the judge was that these phrases did exist, but there was no evidence put forward to suggest it was caused by anything else other than coincidence, and also there was no evidence put forward to suggest that it was subliminally suggestive. So the precedent has already been set, and I'm just waiting for a trial case.
 
 [00:16:47] Art Bell:  
 Well, how would one attempt to validate as a science reverse speech? Would you use a lie detector, for example?
@@ -367,7 +367,7 @@ Okay. Well, we'll start off with the favorite one that you liked last time.
 It stood my hair on end.
 
 [00:30:25] David John Oates:  
-Yeah. Right. This is when they're seven months of age, and I'm running around the room with a tape player and going, you know, talk backwards to Daddy, talk backwards to Daddy. And my daughter suddenly sees this tape player in my in my hand, and she reaches out for it with interest. She wants to know what this is, and so I'm going. I'll play forwards first that particular cry. So here we go. That's quite a simple baby sound.
+Yeah. Right. This is when they're seven months of age, and I'm running around the room with a tape player and going, you know, talk backwards to Daddy, talk backwards to Daddy. And my daughter suddenly sees this tape player in my hand, and she reaches out for it with interest. She wants to know what this is, and so I'm going. I'll play forwards first that particular cry. So here we go. That's quite a simple baby sound.
 
 [00:30:58] Art Bell:  
 Typical gibberish, right?
@@ -622,7 +622,7 @@ So there we have a true mirror image.
 In other words, there she is affirming in reverse speech, in essence, what she's saying in forward.
 
 [00:46:46] David John Oates:  
-Basically correct. Yeah. Yeah. So we have a we have a total mirror image situation.
+Basically correct. Yeah. Yeah. So we have a total mirror image situation.
 
 [00:46:53] Art Bell:  
 Oh, that was very very clear.
@@ -760,7 +760,7 @@ Oh, absolutely. This will change the whole state of civilization. I mean, our en
 I know it, David. But you know, have you ever been in an encounter group where everybody swears? Maybe they don't do it, but they for the most part they do to tell the absolute truth. These things end up in fistfights.
 
 [00:52:12] David John Oates:  
-Oh, absolutely, they do. We, you know, like it or not, the day of truth has now a arrived, and we better learn to deal with it fast, or the whole world will degenerate into fist fistfights. This is a this is a technology with just monumental ramifications. We now must be honest.
+Oh, absolutely, they do. We, you know, like it or not, the day of truth has now a arrived, and we better learn to deal with it fast, or the whole world will degenerate into fist fistfights. This is a technology with just monumental ramifications. We now must be honest.
 
 [00:52:36] Art Bell:  
 All right, let's hear some more on Mr. Clinton.
@@ -790,7 +790,7 @@ Bob's silence. Bob's silence. Deserve Bob's silence. Bob's silence.
 All right. Fairly clear. All right. It's fairly clear, but and I could hear that. But you know what I noticed about that particular clip is that there were not a lot, lot of high frequency range in it, and I think I guess I would ask you, does the clipping of the high frequency range cause you a problem in reversals?
 
 [00:54:03] David John Oates:  
-Yes, it definitely does. Reverse speech is very much a tonal language. It comes from the right brain hemisphere, and the right brain hemisphere is very emotional in nature. And it's the tonality. It's as the speech becomes more emotionally expressive, as the tonality varies, the reversals get clearer and clearer and clearer. And one way for the politicians to actually reduce their reversals is to talk in a very monotone voice. And if they use speech speech processing or speech, you know, or some form of speech processing or scrambling, they could they could actually reduce reversals down to bare minimum. So there is a there is a way to get out of it. But as soon as they get emotional, as soon as they get passionate, they're in big trouble.
+Yes, it definitely does. Reverse speech is very much a tonal language. It comes from the right brain hemisphere, and the right brain hemisphere is very emotional in nature. And it's the tonality. It's as the speech becomes more emotionally expressive, as the tonality varies, the reversals get clearer and clearer and clearer. And one way for the politicians to actually reduce their reversals is to talk in a very monotone voice. And if they use speech speech processing or speech, you know, or some form of speech processing or scrambling, they could they could actually reduce reversals down to bare minimum. So there is a way to get out of it. But as soon as they get emotional, as soon as they get passionate, they're in big trouble.
 
 [00:54:49] Art Bell:  
 What do you think you could do with this, David?
@@ -802,7 +802,7 @@ Oh, I would. That sounds spookier than reverse speech, you know?
 Yeah, that's a masking device, of course.
 
 [00:55:03] David John Oates:  
-Right, and that will tend to reduce reversals down. Okay, there's another one on Bill Clinton. This is Bill Clinton. He's been he's in a fairly intensive interview, and you'll hear his voice crack. Now he's been accused of he's been accused of immoral acts and dishonesty, and he gets emotional now. Okay, all right. You'll hear it. He it almost sounds like he's on the verge of tears.
+Right, and that will tend to reduce reversals down. Okay, there's another one on Bill Clinton. This is Bill Clinton. He's been he's in a fairly intensive interview, and you'll hear his voice crack. Now he's been accused of immoral acts and dishonesty, and he gets emotional now. Okay, all right. You'll hear it. He it almost sounds like he's on the verge of tears.
 
 [00:55:30] Art Bell:  
 Oh yes.
@@ -1795,7 +1795,7 @@ Yeah, what was your thought as you heard that?
 Being stripped bare.
 
 [01:31:03] David John Oates:  
-Right. Yeah, that's a very common feedback because that's what that is what reverse speech does. And one of the one of the great testers of reverse speech is for people to hear their own reversals because what you're hearing is the voice of your heart speaking, and it goes straight to your heart, and it it creates the it creates a very interesting effects. one of the I've worked with a couple of attorneys in depositions with reverse speech, and one of the and when I have someone speech reversals, I've developed a technique called reversal speech feedback, where I build into the conversation people's speech reversals, and if I want to break someone down, all I need to do is say their reversals back to them, and if I can do it in such a way to build it in their conversation into my speech, then that has a powerful effect. And there was the one case I worked on with an attorney, and we were trying to break someone down, and she just did three minutes of reversal feedback, saying the own guy's reversals back to him, and he absolutely freaked out. He got totally angry, angry and upset. So in other words, tore the microphone off and stormed out of the interrogation.
+Right. Yeah, that's a very common feedback because that's what that is what reverse speech does. And one of the great testers of reverse speech is for people to hear their own reversals because what you're hearing is the voice of your heart speaking, and it goes straight to your heart, and it it creates the it creates a very interesting effects. one of the I've worked with a couple of attorneys in depositions with reverse speech, and one of the and when I have someone speech reversals, I've developed a technique called reversal speech feedback, where I build into the conversation people's speech reversals, and if I want to break someone down, all I need to do is say their reversals back to them, and if I can do it in such a way to build it in their conversation into my speech, then that has a powerful effect. And there was the one case I worked on with an attorney, and we were trying to break someone down, and she just did three minutes of reversal feedback, saying the own guy's reversals back to him, and he absolutely freaked out. He got totally angry, angry and upset. So in other words, tore the microphone off and stormed out of the interrogation.
 
 [01:32:28] Art Bell:  
 Oh, I can believe it. So you could end up being a consultant to really either side in a court case.
@@ -1840,7 +1840,7 @@ And that's quite. I think that's quite a stunning example.
 It certainly is.
 
 [01:33:35] David John Oates:  
-It explains the whole communication aspect of reverse speech. Here's another one of a very simple nature. I just like to lead into these slowly. I mean, this is such a complex technology. You can't even begin to imagine how far this this goes. It explains so many aspects of human intuition, ESP, extrasensory perception. On its deepest levels, it actually describes how ESP occurs over over long periods, where someone in England can hear what someone is thinking in the United States. Because reverse speech contains the totality of the collective unconscious. All secrets, all human talents, all human abilities are buried down in the deep unconscious mind. And reverse speech explains all of these functions, how they all work. it it will literally it the implications on society are just vast. I know. But let's go to let's go to a simple one. We'll start slowly. This is this is another one like like how old. This is an interview on Australian television, and it's a man who is suspected of sending his wife a threatening letter. Here we go forward.
+It explains the whole communication aspect of reverse speech. Here's another one of a very simple nature. I just like to lead into these slowly. I mean, this is such a complex technology. You can't even begin to imagine how far this this goes. It explains so many aspects of human intuition, ESP, extrasensory perception. On its deepest levels, it actually describes how ESP occurs over over long periods, where someone in England can hear what someone is thinking in the United States. Because reverse speech contains the totality of the collective unconscious. All secrets, all human talents, all human abilities are buried down in the deep unconscious mind. And reverse speech explains all of these functions, how they all work. it it will literally it the implications on society are just vast. I know. But let's go to a simple one. We'll start slowly. This is this is another one like like how old. This is an interview on Australian television, and it's a man who is suspected of sending his wife a threatening letter. Here we go forward.
 
 [01:34:53] Unknown Speaker 10 (recording):  
 Well, she says it was in your handwriting.
@@ -1889,7 +1889,7 @@ Well, it is now going to.
 I'm just trying to digest what it's going to mean. I, for example, I would think that there would be entire departments within the government listening to the speech of foreign leaders and putting together intelligence estimates based on the reverse speech.
 
 [01:36:48] David John Oates:  
-Oh, totally. There's, there's no doubt in my mind that that can happen. The implications are phenomenal. Yes, they are phenomenal. It's, it, it is, it is a significant discovery. Probably more so than the telephone or the world is round or the, or the automobile. I mean, and to some extent we've been expecting this for decades, for centuries. We've been expecting a major monumental event to happen towards the end of the 20th century. You know, many philosophers and oh yes, prophets have talked about it happening. I believe without any shadow of a doubt that it is the coming of reverse speech. It is the it is the opening of the unconscious mind. It is the day of truth where we now have no choice to be honest. The truth is now available for all to for all to hear, and and you the implications are endless, totally endless.
+Oh, totally. There's, there's no doubt in my mind that that can happen. The implications are phenomenal. Yes, they are phenomenal. It's, it, it is, it is a significant discovery. Probably more so than the telephone or the world is round or the automobile. I mean, and to some extent we've been expecting this for decades, for centuries. We've been expecting a major monumental event to happen towards the end of the 20th century. You know, many philosophers and oh yes, prophets have talked about it happening. I believe without any shadow of a doubt that it is the coming of reverse speech. It is the it is the opening of the unconscious mind. It is the day of truth where we now have no choice to be honest. The truth is now available for all to hear, and and you the implications are endless, totally endless.
 
 [01:37:52] Art Bell:  
 Do you get any hints about the end times in any reverse speech?
@@ -2054,7 +2054,7 @@ Very serious.
 I'm yeah, I kind of a little scared with that, but I think it's a good thing. I you know I'm for truth, you know. I think overall it's better. Well, and
 
 [01:47:24] David John Oates:  
-Look, I understand skepticism, too. I mean, it took me many years to fully grasp it myself. You know, I mean, I'm just basically I'm a typical Aussie from the from the outback, you know, and I'm as scept sceptical as everyone else. And I suddenly found myself in this whole new field, you know, and I'm going, oh my gosh, what on earth does this mean? And it took me it took me many years to really own it and grasp it and say, oh my gosh, this really is real.
+Look, I understand skepticism, too. I mean, it took me many years to fully grasp it myself. You know, I mean, I'm just basically I'm a typical Aussie from the outback, you know, and I'm as scept sceptical as everyone else. And I suddenly found myself in this whole new field, you know, and I'm going, oh my gosh, what on earth does this mean? And it took me it took me many years to really own it and grasp it and say, oh my gosh, this really is real.
 
 [01:47:54] Art Bell:  
 I know, I know, David, but still, I'm not up there with you just yet. I'm still knowing that if you get a room full of People, Who are bound and promised to tell each other the truth, more times than not, it ends up in a great big fist fight.

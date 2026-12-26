@@ -420,7 +420,7 @@ I've got you.
 I think we're doomed. We'll be back.
 
 [00:40:37] Art Bell:  
-Well, good morning everybody, and welcome. It's going to be quite a night, I can tell. You'll be you'll be able to feel it here shortly. There are all kinds of things on our menu, not the least of which is the Freeman. There has been a convoy of trucks that apparently has moved in or near the Freeman compound. All talks have broken off. Put briefly, Bo Gritz and now State Senator Charles Duke from Colorado have both tried and failed to get anywhere with the Freeman, both thinking they had agreements that the Freeman then violated with more demands. Nine people in there are under federal indictments. They've now been holding out for 59 days. They're heavily armed. They're at the perimeter of the property. They're beginning to, on occasion, raise rifles toward the FBI now. LeRoy Schweitzer from jails urging those remaining to hold on, saying the federal government has no jurisdiction there, even though these are, by the way, federal indictments. He says, "Hang in there. Don't give up. Don't change the plan, whatever the plan is." The freedmen still enjoying running water, electricity, that sort of thing. There's an eight and ten-year-old child, or two children that I think are virtually being held hostage. The Freeman will not allow many who are in there, at least ten, to be seen or interviewed, leading to at least strong speculation there may be some held against their will in the in the ranch or the compound or whatever you want to call it. In fact, Bo Gritz suggested as much. Here's a fax: Art, your comments regarding the Freeman are right on the mark. If there is another Waco-style slaughter of innocents in Montana, the blame is going to lie solely with the fanatical, incoherent, intransigent Freeman, whose high-minded philosophy allows both the writing of bad checks and the use of their own precious children as human shields. Sean in Yucca Valley. But prior to the hour, I got a fax from a Freeman supporter, which says, "Hey, comrade Art Bell, you blankety blankety blankety blank. You could at least have a real debate on the Freeman issue, not a one-sided against two non-debate." He's referring to what we did last night, and I will say again, as I said to him in person on the phone, because I have now called him, he supplied me with the phone number, that the debates last night were, as I always hold debates, and other than trying to keep the two sides from talking over each other so nobody can understand what's going on, as you know, I try to stay out of these debates and turn the air over to you. He finished the fax by saying, "I will debate and defeat anyone you can put on the air with my hands tied behind my back." Bob, down in Southern California, and then he supplied me with a phone number, so I called Bob. He's on the phone now, and I want to set up a debate. So, anybody calling any of my phone lines right now, stop. What I want is somebody who feels, in essence, the way I feel, and it's very strongly. I feel these so-called men hiding behind children and women, who they ought to get the hell out of there. You know, if they've decided they're going to fight it out, and they're going to get into a lead-throwing war with the FBI, if that's the way they're going to end this, then if they were men of any kind, free or whatever, they'd get the women and children out of there first. I think these are a bunch of dishonorable, non-good-faith people who are using the Constitution, the word patriot, the militia movement, to hold in front of them as they do the women and children. So if you feel that way and you want to debate with Bob here, who says he can defeat you with his hands tied behind his back, then call me now, and I'll be screening calls for somebody who would like to debate Bob. So that's all we're going to be taking calls for, and I'll screen those calls here shortly.
+Well, good morning everybody, and welcome. It's going to be quite a night, I can tell. You'll be you'll be able to feel it here shortly. There are all kinds of things on our menu, not the least of which is the Freeman. There has been a convoy of trucks that apparently has moved in or near the Freeman compound. All talks have broken off. Put briefly, Bo Gritz and now State Senator Charles Duke from Colorado have both tried and failed to get anywhere with the Freeman, both thinking they had agreements that the Freeman then violated with more demands. Nine people in there are under federal indictments. They've now been holding out for 59 days. They're heavily armed. They're at the perimeter of the property. They're beginning to, on occasion, raise rifles toward the FBI now. LeRoy Schweitzer from jails urging those remaining to hold on, saying the federal government has no jurisdiction there, even though these are, by the way, federal indictments. He says, "Hang in there. Don't give up. Don't change the plan, whatever the plan is." The freedmen still enjoying running water, electricity, that sort of thing. There's an eight and ten-year-old child, or two children that I think are virtually being held hostage. The Freeman will not allow many who are in there, at least ten, to be seen or interviewed, leading to at least strong speculation there may be some held against their will in the ranch or the compound or whatever you want to call it. In fact, Bo Gritz suggested as much. Here's a fax: Art, your comments regarding the Freeman are right on the mark. If there is another Waco-style slaughter of innocents in Montana, the blame is going to lie solely with the fanatical, incoherent, intransigent Freeman, whose high-minded philosophy allows both the writing of bad checks and the use of their own precious children as human shields. Sean in Yucca Valley. But prior to the hour, I got a fax from a Freeman supporter, which says, "Hey, comrade Art Bell, you blankety blankety blankety blank. You could at least have a real debate on the Freeman issue, not a one-sided against two non-debate." He's referring to what we did last night, and I will say again, as I said to him in person on the phone, because I have now called him, he supplied me with the phone number, that the debates last night were, as I always hold debates, and other than trying to keep the two sides from talking over each other so nobody can understand what's going on, as you know, I try to stay out of these debates and turn the air over to you. He finished the fax by saying, "I will debate and defeat anyone you can put on the air with my hands tied behind my back." Bob, down in Southern California, and then he supplied me with a phone number, so I called Bob. He's on the phone now, and I want to set up a debate. So, anybody calling any of my phone lines right now, stop. What I want is somebody who feels, in essence, the way I feel, and it's very strongly. I feel these so-called men hiding behind children and women, who they ought to get the hell out of there. You know, if they've decided they're going to fight it out, and they're going to get into a lead-throwing war with the FBI, if that's the way they're going to end this, then if they were men of any kind, free or whatever, they'd get the women and children out of there first. I think these are a bunch of dishonorable, non-good-faith people who are using the Constitution, the word patriot, the militia movement, to hold in front of them as they do the women and children. So if you feel that way and you want to debate with Bob here, who says he can defeat you with his hands tied behind his back, then call me now, and I'll be screening calls for somebody who would like to debate Bob. So that's all we're going to be taking calls for, and I'll screen those calls here shortly.
 
 [00:45:55] Art Bell:  
 Now, first of all, let's introduce those who are going to be debating. First, there is Bob from Southern California, the author of this fax to me, right, Bob?
@@ -636,7 +636,7 @@ Okay, if you don't own a radio station, if you're not involved in a revenue taxa
 No, it's because we have a free market society and society values my service and I make income from that service, gainful income.
 
 [00:56:52] Caller 8 (Bob):  
-Sir, do you have a do you have a right to exist?
+Sir, do you have a right to exist?
 
 [00:56:54] Caller 9 (Steve):  
 What's that got to do with anything?
@@ -684,7 +684,7 @@ You can file bankruptcy if you don't want to pay it.
 Okay, but obviously these guys have gone through.
 
 [00:58:11] Caller 8 (Bob):  
-You're blaming the wrong people. See, the creditor on the warrant is the Freeman. The debtor is the government. The government is the one who is not honoring their end of that warrant. Well, the Freeman filed liens against the government. Then they went to the federal court and they got a judge to open an account for them at a at a real bank. They placed the lien in a special collections account in the bank, and they wrote warrants against that lien. Just because the federal government doesn't pay their debts doesn't make the freemen bad guys.
+You're blaming the wrong people. See, the creditor on the warrant is the Freeman. The debtor is the government. The government is the one who is not honoring their end of that warrant. Well, the Freeman filed liens against the government. Then they went to the federal court and they got a judge to open an account for them at a real bank. They placed the lien in a special collections account in the bank, and they wrote warrants against that lien. Just because the federal government doesn't pay their debts doesn't make the freemen bad guys.
 
 [00:58:41] Caller 9 (Steve):  
 I don't think it gives the freemen the right to just say they're their own sovereign nation. If they're their own sovereign nation, then I don't think that they are acknowledging our currency.
@@ -792,7 +792,7 @@ Because the courts are not common law courts. I mean, what makes them privileged
 The Constitution, is going to be irrelevant if you let every group that wants to have its own way have its own way. There will be no point in having a Constitution. It will emasculate the entire system of whatever code of laws and justice and ethics we want. It will be chaos, pandemonium. I don't feel like I'm being protected if that precedent is allowed to continue, and that's seems like that's just the direction these freemen want to move in. That's what scares me.
 
 [01:07:22] Caller 8 (Bob):  
-I don't I don't blame you for being scared. Okay, but we need to put the blame where the where the blame goes, and the blame belongs on the officials in our government who violate the Constitution set up by our founders to protect us. That's the reason for that Constitution, and that's why this country is on the brink of a major disaster. Is because they refuse to honor their oath of office, and whenever they take a public position, they swear to uphold and defend this Constitution.
+I don't I don't blame you for being scared. Okay, but we need to put the blame where the blame goes, and the blame belongs on the officials in our government who violate the Constitution set up by our founders to protect us. That's the reason for that Constitution, and that's why this country is on the brink of a major disaster. Is because they refuse to honor their oath of office, and whenever they take a public position, they swear to uphold and defend this Constitution.
 
 [01:07:49] Caller 9 (Steve):  
 Well, why don't the three men come out and vote for constitutional amendments or urge their legislators to reform the laws if they don't like the way the laws are? Then
@@ -813,7 +813,7 @@ I don't think you can be a. I don't think you can be a citizen of any state in t
 Oh, sure you can. You become a federal citizen citizen when you contract to be a federal citizen by getting a social security card.
 
 [01:08:42] Caller 9 (Steve):  
-I mean, you're a you're a citizen of California, but you're not a citizen of the United States. Is that what you're telling me?
+I mean, you're a citizen of California, but you're not a citizen of the United States. Is that what you're telling me?
 
 [01:08:48] Caller 8 (Bob):  
 I'm not a citizen of Washington D.C. I am a citizen of the California Republic.
@@ -879,7 +879,7 @@ But I think in this case, I don't think our public officials, in the case of the
 What do you mean by that?
 
 [01:11:28] Caller 9 (Steve):  
-Okay, well, the three men should have been issued an ultimatum. You can come out. You can have your day in court. You can make whatever claim you want. You can have legal representation. If you can't afford an attorney, you'll be appointed for you. You'll be fairly represented in a in a state or federal court if need be.
+Okay, well, the three men should have been issued an ultimatum. You can come out. You can have your day in court. You can make whatever claim you want. You can have legal representation. If you can't afford an attorney, you'll be appointed for you. You'll be fairly represented in a state or federal court if need be.
 
 [01:11:46] Caller 8 (Bob):  
 Would you believe our federal government after the Oklahoma bombing?
@@ -1793,7 +1793,7 @@ Okay, so.
 Yes, sir.
 
 [02:05:14] Caller 26 (John):  
-I wanted to make a couple of really quick points, and one of one of which is that the things that they're saying about the about the Freeman, the problem is that a lot of people are having with it. It's the exact same things they said about Randy Weaver and the Weaver family and Ruby Ridge, and about the Branch Davidians in Waco.
+I wanted to make a couple of really quick points, and one of one of which is that the things that they're saying about the Freeman, the problem is that a lot of people are having with it. It's the exact same things they said about Randy Weaver and the Weaver family and Ruby Ridge, and about the Branch Davidians in Waco.
 
 [02:05:37] Art Bell:  
 Those are they are not the same thing.
@@ -1807,7 +1807,7 @@ Well, there is yeah, but there's a big difference, sir. Mm-hmm. And that is that
 Now, do you go back to Waco? Those things weren't being said. Oh, a few people were, but basically, the people in and around Waco said they don't bother anybody.
 
 [02:06:09] Caller 26 (John):  
-Well, well, the point I'm trying to make is I can understand why some of the people are having a hard time believing yes what's being said about what's being said about the Freeman because the same kind of propaganda was used against the Branch Davidians and the and the Weaver family.
+Well, well, the point I'm trying to make is I can understand why some of the people are having a hard time believing yes what's being said about what's being said about the Freeman because the same kind of propaganda was used against the Branch Davidians and the Weaver family.
 
 [02:06:24] Art Bell:  
 That is a valid point.
@@ -1882,7 +1882,7 @@ Oh well, that that may be so. We'll never know, I guess.
 I know, but the victim, the cutting and everything else, because I'm into forensics and the way they said that was cut, the cutting and everything. I happen to look up look up one of a.
 
 [02:09:26] Art Bell:  
-Well, there was some interesting testimony. thank you, regarding single blade slashes versus dual blade slashes and all the rest of that sort of thing. But the legacy, aside from the civil trial going on now of the of the whole O.J. business, is going to settle into American history pretty much the way the killing of Kennedy has. There'll be a gazillion theories for a hundred years, and nobody will ever ever know the truth. First time caller line, you're on the air.
+Well, there was some interesting testimony. thank you, regarding single blade slashes versus dual blade slashes and all the rest of that sort of thing. But the legacy, aside from the civil trial going on now of the whole O.J. business, is going to settle into American history pretty much the way the killing of Kennedy has. There'll be a gazillion theories for a hundred years, and nobody will ever ever know the truth. First time caller line, you're on the air.
 
 [02:10:05] Caller 28 (Brian):  
 Hi, Art. This is Brian in St. Louis.
@@ -2035,7 +2035,7 @@ Well, that's wonderful. We're looking forward to being on there. It's five days 
 Well, it's kind of hard to pick you up in that area, so that'll be real nice having you there.
 
 [02:16:12] Art Bell:  
-Right. We realize that that it's going to fill in a lot of a lot of spots for us. The affiliates are coming on like crazy right now. The ratings are through the roof, and apparently, and I'm very thankful for it. People appreciate this slightly different brand of talk.
+Right. We realize that that it's going to fill in a lot of spots for us. The affiliates are coming on like crazy right now. The ratings are through the roof, and apparently, and I'm very thankful for it. People appreciate this slightly different brand of talk.
 
 [02:16:27] Caller 30 (Roy):  
 I sure do. It's fantastic. Keeps me awake at night.

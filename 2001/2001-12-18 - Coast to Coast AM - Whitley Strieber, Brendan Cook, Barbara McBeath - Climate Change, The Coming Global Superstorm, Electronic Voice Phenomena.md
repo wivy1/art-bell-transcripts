@@ -1827,7 +1827,7 @@ I heard hen at the end. I heard hen at the end myself. One more time.
 Five, six, picked up, dipped, seven, eight, waving straight, nine, ten, a big fat hen.
 
 [02:14:39] Art Bell:  
-Hen, actually the hen, the sound of the hen comes over the, over the sound of Barbara herself.
+Hen, actually the hen, the sound of the hen comes over the sound of Barbara herself.
 
 [02:14:44] Brendan Cook:  
 Yes, it does. All the other in between parts are a little bit lower than Barbara.

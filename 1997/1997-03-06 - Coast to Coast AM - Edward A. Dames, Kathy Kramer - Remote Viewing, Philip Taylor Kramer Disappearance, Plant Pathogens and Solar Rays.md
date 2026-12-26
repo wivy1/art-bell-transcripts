@@ -205,7 +205,7 @@ That can be done. I was the operations and the training officer for that militar
 Ed, can you tell us anything about the manner of the murder?
 
 [00:23:25] Edward A. Dames:  
-Philip Taylor Kramer was murdered in his own vehicle. He was shot. There were two or three other individuals in the in the van at the at the time, and it appears that he was shot within the environs of Los Angeles. And his body was transported to Montana in his own van. Well, so it was the people that he knew. He knew the people. They were not strangers. I have other information, but we shouldn't discuss them on the radio because it. Now that this appears to be the basis for a criminal investigation, we should be starting out with the Ventura County Sheriff Department and work our way up to Montana. So we have some details, and they're very specific, and they're very important details that can help solve what is now a murder murder case.
+Philip Taylor Kramer was murdered in his own vehicle. He was shot. There were two or three other individuals in the van at the time, and it appears that he was shot within the environs of Los Angeles. And his body was transported to Montana in his own van. Well, so it was the people that he knew. He knew the people. They were not strangers. I have other information, but we shouldn't discuss them on the radio because it. Now that this appears to be the basis for a criminal investigation, we should be starting out with the Ventura County Sheriff Department and work our way up to Montana. So we have some details, and they're very specific, and they're very important details that can help solve what is now a murder murder case.
 
 [00:24:17] Art Bell:  
 When you say details, without giving us the details, details of what aspects? It
@@ -250,7 +250,7 @@ So, although we may have ideas ourselves, for instance, I really believe that TW
 Yep.
 
 [00:27:05] Edward A. Dames:  
-But I was quite wrong. The 20 minutes into the session, I realized I was dealing with a with a deceased person. But did you have other questions right now?
+But I was quite wrong. The 20 minutes into the session, I realized I was dealing with a deceased person. But did you have other questions right now?
 
 [00:27:17] Kathy Kramer:  
 Well, I just wondered what he was trying to say. I mean, that was the last words that we've had.
@@ -586,7 +586,7 @@ Well, that work is posted on our website, and in actually, in summary, in two le
 Yes, sir.
 
 [01:07:25] Edward A. Dames:  
-And up above the engine in the pylon is a pump, a hydraulic pump, not a fuel pump, and it is that pump shaft that broke and fractured, and caused an ensuing chain of events. And we laid that out on our website, point by point. The shaft fractured the pump housing. The shrapnel from that event severed a fuel line, and a fuel-air mist was created, which exploded. That explosion ignited the right wing tank, severing the right wing from the aircraft. The fireball migrated. The explosion, the conflagration, actually migrated to the to the almost empty center tank, and then the plane was entirely consumed. So there were two very large explosions. One was the right wing tank, and the second was the main tank, and that is the order of events. And you know that is not that difficult for our team to do. Had the plane actually been subject to bombing, as was the case with the Lockerbie Pan Am flight, you remember that,
+And up above the engine in the pylon is a pump, a hydraulic pump, not a fuel pump, and it is that pump shaft that broke and fractured, and caused an ensuing chain of events. And we laid that out on our website, point by point. The shaft fractured the pump housing. The shrapnel from that event severed a fuel line, and a fuel-air mist was created, which exploded. That explosion ignited the right wing tank, severing the right wing from the aircraft. The fireball migrated. The explosion, the conflagration, actually migrated to the almost empty center tank, and then the plane was entirely consumed. So there were two very large explosions. One was the right wing tank, and the second was the main tank, and that is the order of events. And you know that is not that difficult for our team to do. Had the plane actually been subject to bombing, as was the case with the Lockerbie Pan Am flight, you remember that,
 
 [01:08:31] Art Bell:  
 Of course.
@@ -742,7 +742,7 @@ And so we're talking L.A. modified by the idea of a major earthquake. And when w
 Sure.
 
 [01:27:40] Edward A. Dames:  
-Okay, so we can in higher stages, determine where we're at in a in a ballpark sense in time. We can go out and say, okay, we are about generally speaking in an analog sense. This is about five months past my next birthday or five months past Christmas. Anything that has emotional meaning, and we can actually find it and locate it by using an analog sense of time.
+Okay, so we can in higher stages, determine where we're at in a ballpark sense in time. We can go out and say, okay, we are about generally speaking in an analog sense. This is about five months past my next birthday or five months past Christmas. Anything that has emotional meaning, and we can actually find it and locate it by using an analog sense of time.
 
 [01:28:10] Art Bell:  
 A kind of kind of emotional landmarks.
@@ -754,7 +754,7 @@ Is we bracket the target using landmarks, and the landmarks don't have to be emo
 So in other words, the audience needs to understand there is not some magic date that suddenly drifts in front of your eyes. That is not the way it's done.
 
 [01:28:37] Edward A. Dames:  
-No. Now psychics can sometimes, natural psychics will sometimes have that occur to them, but we are not psychics. We're remote viewers. So now we get into how we will pinpoint a specific day and hour. We've got to use a physical reference point because the abstract ideas have no tangible value. It's very and we don't know where we are in time without referencing to something tangible. So For instance, the idea of calendrical time, March 8th, 1997, has no meaning in the collective unconscious. So we've got to look at physical reference points. So, the best way to do that is to use an orrery, and an orrery is an ancient began as a medieval astrolabe. You remember those brass devices that were white clockworks that showed, in a Copernican sense, the position of the of the heavenly bodies. Well, there are modern day components software that show the positions of the heavenly bodies on two dimensions on your computer screen.
+No. Now psychics can sometimes, natural psychics will sometimes have that occur to them, but we are not psychics. We're remote viewers. So now we get into how we will pinpoint a specific day and hour. We've got to use a physical reference point because the abstract ideas have no tangible value. It's very and we don't know where we are in time without referencing to something tangible. So For instance, the idea of calendrical time, March 8th, 1997, has no meaning in the collective unconscious. So we've got to look at physical reference points. So, the best way to do that is to use an orrery, and an orrery is an ancient began as a medieval astrolabe. You remember those brass devices that were white clockworks that showed, in a Copernican sense, the position of the heavenly bodies. Well, there are modern day components software that show the positions of the heavenly bodies on two dimensions on your computer screen.
 
 [01:29:41] Art Bell:  
 Sure.
@@ -772,7 +772,7 @@ We just had yes, yes. We know some specific things that the next quake will will
 All right. All right. This may lead us in a direction that I think you want to go in. Let me read this to you, dear Art. I work for the largest grower, shipper of fresh vegetables, I believe, in the world, Dole Vegetables. Will Mr. Dames and his company be providing companies like mine on how we can make this impending situation any better? It seems that with the resources that companies such as Dole have, that we could help remedy or mitigate the pathogen problems somewhat. That's from Jen in Salinas, California. And it's a good question. All is not doom and gloom. A lot of people are going to die. You said 80%. Do you stand 80, 85%? Do you stand by that?
 
 [01:31:57] Edward A. Dames:  
-In the in the lesser developed countries, African continent particularly, yes.
+In the lesser developed countries, African continent particularly, yes.
 
 [01:32:03] Art Bell:  
 What about this, fax? Is there a way that we can mitigate death here? Selfishly, let's ask about good old industrialized USA.
@@ -1075,7 +1075,7 @@ The agencies that are behind that particular special delivery package are are no
 Strange,
 
 [01:54:19] Edward A. Dames:  
-Far far beyond strange. And I think that it's I'm not sure about the rest of the agenda. Comments are harbingers, historically harbingers of things to come and change. And this is a big comments, a big change. All those kinds of things. It reminds me in certain ways of tactical situations in a in a nice tactic, a way to to. to infiltrate special forces into a battlefield is to fly them above a bomb drop and drop and have the parachutes exit the aircraft while the bombs are in front of them. The bombs hit the ground, the paratroopers land, and they can virtually pack up and leave. And people are so shook up they they don't they can't see and their heads are still rattling. And by the time they can see straight, the paratroopers have infiltrated into the woodwork. Well, this reminds me of this thing hitching a ride on the back or on the on on the comet itself. There are certain analogies there that are similar to that tactical situation.
+Far far beyond strange. And I think that it's I'm not sure about the rest of the agenda. Comments are harbingers, historically harbingers of things to come and change. And this is a big comments, a big change. All those kinds of things. It reminds me in certain ways of tactical situations in a nice tactic, a way to to. to infiltrate special forces into a battlefield is to fly them above a bomb drop and drop and have the parachutes exit the aircraft while the bombs are in front of them. The bombs hit the ground, the paratroopers land, and they can virtually pack up and leave. And people are so shook up they they don't they can't see and their heads are still rattling. And by the time they can see straight, the paratroopers have infiltrated into the woodwork. Well, this reminds me of this thing hitching a ride on the back or on the on on the comet itself. There are certain analogies there that are similar to that tactical situation.
 
 [01:55:29] Art Bell:  
 Ed.
@@ -1327,7 +1327,7 @@ Yeah.
 And sir, I followed that up by indeed saying that Ed had first talked of the high winds, and and then of the and then and of the babies dying, and then of the plant pathogen, but they all lead to about the same place. Now, if you see a problem, ask a specific question.
 
 [02:15:06] Caller 5:  
-Okay. The types of things you're coming up with are new world insider information, and you're a new worlder, and being working for the for the UN, you're an insider.
+Okay. The types of things you're coming up with are new world insider information, and you're a new worlder, and being working for the UN, you're an insider.
 
 [02:15:16] Art Bell:  
 You mean me or Ed?
@@ -1663,7 +1663,7 @@ He sounds like a botanist. He's talking about the plants themselves, and I don't
 Okay.
 
 [02:32:05] Edward A. Dames:  
-But I wanted to talk to you about them. Again, when we're when we're looking at the survivors on barren wasteland, they have these vats full of chlorella. Chlorella is an algae, and I mentioned that this plant pathogen that's going to spread like wildfire and sweep through continents, taking out land plants, green plants. Luckily, based upon our work, it is not going to affect plants in the sea, most of which are algae, brown, blue-green, blue and green. We're very lucky because they make up majority of the phytoplankton, the first 200 feet generally of the of the ocean that produce a great deal of the oxygen that we breathe. So we're quite lucky in that regard. But what do we do for food? Well, in these tanks, the substance of which people were eating is chlorella. Chlorella is an algae. It's been around on Earth for about two and a half billion years. It was here when the ozone layer was little or nothing. That means it loves UV. It thrives in high sun, high a lot of sunlight and high levels of ultraviolet radiation, And it Thrives under the conditions, those conditions where mammals and many other many other animals and plants will die. So that's a good thing because those are the kinds of conditions we're entering. Don't go out in the sun. But this particular algae has all of the vital amino acids that we require as human beings, and it's very healthy to boot. It tastes like something terrible. I mean, it's bland as can be, as those healthful food aficionados are already aware. I just tried the stuff to see what it would be like after having discovered that this is what people are surviving on. It is first a food supplement, and then it becomes a staple. And as as this doctor who faxed you the letter mentioned, it is extremely easy to grow. It is a fresh water algae, and it is indeed the kind of pond scum and the algae you see in your aquarium once in a while if You don't clean it.
+But I wanted to talk to you about them. Again, when we're when we're looking at the survivors on barren wasteland, they have these vats full of chlorella. Chlorella is an algae, and I mentioned that this plant pathogen that's going to spread like wildfire and sweep through continents, taking out land plants, green plants. Luckily, based upon our work, it is not going to affect plants in the sea, most of which are algae, brown, blue-green, blue and green. We're very lucky because they make up majority of the phytoplankton, the first 200 feet generally of the ocean that produce a great deal of the oxygen that we breathe. So we're quite lucky in that regard. But what do we do for food? Well, in these tanks, the substance of which people were eating is chlorella. Chlorella is an algae. It's been around on Earth for about two and a half billion years. It was here when the ozone layer was little or nothing. That means it loves UV. It thrives in high sun, high a lot of sunlight and high levels of ultraviolet radiation, And it Thrives under the conditions, those conditions where mammals and many other many other animals and plants will die. So that's a good thing because those are the kinds of conditions we're entering. Don't go out in the sun. But this particular algae has all of the vital amino acids that we require as human beings, and it's very healthy to boot. It tastes like something terrible. I mean, it's bland as can be, as those healthful food aficionados are already aware. I just tried the stuff to see what it would be like after having discovered that this is what people are surviving on. It is first a food supplement, and then it becomes a staple. And as as this doctor who faxed you the letter mentioned, it is extremely easy to grow. It is a fresh water algae, and it is indeed the kind of pond scum and the algae you see in your aquarium once in a while if You don't clean it.
 
 And in concentration, and when prepared and dried and and and prepared a certain way that that commercial companies prepare it now very well. I might add, when it's eaten, it can be used solely as a food source, nothing else, and it's going to be, and it'll be the thing that saves us. We'll survive only because we'll weather the storm only because this algae will be become our food. It'll become green algae cakes. Will become the money of the future, the lingua franca, because you can't eat gold.
 

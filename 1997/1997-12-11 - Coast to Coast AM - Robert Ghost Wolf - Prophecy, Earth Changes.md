@@ -1586,7 +1586,7 @@ Robert. Mark in Metairie, Louisiana.
 Yes.
 
 [02:43:17] Caller 13 (Mark):  
-Yes, sir. Look, Robert, and a parallel, but perhaps I mean, I'm sorry, a separate, but perhaps parallel idea towards what could be the cause of the coming paradigm shift. Our leaders have us on a have us on a course of destruction, not because they sat back and said we want to destroy the earth, but because they're using everything up. You know, inevitably it could very well lead to destruction. We out here, the people in the public arena, perhaps see this. We you know we can see what's going on. We can see what's happening. So because of survival instincts or because of a conscious desire to survive, we know that we have to make changes. We know that changes have to take place. And so therefore, we rather consciously or unconsciously start making a shift towards that process.
+Yes, sir. Look, Robert, and a parallel, but perhaps I mean, I'm sorry, a separate, but perhaps parallel idea towards what could be the cause of the coming paradigm shift. Our leaders have us on a course of destruction, not because they sat back and said we want to destroy the earth, but because they're using everything up. You know, inevitably it could very well lead to destruction. We out here, the people in the public arena, perhaps see this. We you know we can see what's going on. We can see what's happening. So because of survival instincts or because of a conscious desire to survive, we know that we have to make changes. We know that changes have to take place. And so therefore, we rather consciously or unconsciously start making a shift towards that process.
 
 [02:44:14] Robert Ghost Wolf:  
 Are you there?

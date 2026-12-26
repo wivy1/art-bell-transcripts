@@ -1022,7 +1022,7 @@ Absolutely,
 That near the hole.
 
 [00:41:59] Mel Waters:  
-Absolutely, because I've had other plants there that were not native to the whole property, that did not have similar results. So I know that growing in proximity of the hole, and we did a lot of we did a lot of cultivation. I grew a lot of that. One of the reasons for being where I was in central Washington was the type of climate that was there was very conducive to the growing of the various things I did. Right. I tried to find similar conditions out there in Australia as well.
+Absolutely, because I've had other plants there that were not native to the whole property, that did not have similar results. So I know that growing in proximity of the hole, and we did a lot of cultivation. I grew a lot of that. One of the reasons for being where I was in central Washington was the type of climate that was there was very conducive to the growing of the various things I did. Right. I tried to find similar conditions out there in Australia as well.
 
 [00:42:31] Art Bell:  
 Yeah, but when I say Mel, what happened? I mean, how did you go from being relatively rich and well off in Australia, now you're back here, not well off?
@@ -1706,7 +1706,7 @@ I do believe, and that happened, that occurred, as you recall, about a month aft
 I recall, yeah, I recall our show.
 
 [01:08:34] Mel Waters:  
-And I don't want to, I don't want to hurt anybody's feelings.
+And I don't want to hurt anybody's feelings.
 
 [01:08:40] Art Bell:  
 Well, there's no way for people to get hold of you, is there? I mean, nothing that you can give out.

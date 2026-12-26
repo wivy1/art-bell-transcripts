@@ -307,9 +307,9 @@ Oh, oh, sure. Oh, as a matter of fact, I had. I'll tell you a very interesting c
 Okay, hold on. That's a good hook. Let me take a break here. We'll be right back with Dr. Goldberg.
 
 [00:33:23] Bruce Goldberg:  
-I've been let me tell you what happened. This attorney wanted to know what his ideal future was, so he was was using my progression tapes that I always give a patient when I work with them, and he perceived himself having his ideal future where his wife was going to die in a car accident on the Capital Beltway in Washington in a snowy February night. And he said, Doctor, he says this is a great frequency, but my wife dies. And I said, Well, it's your choice, he says. Well, is this like murder? And I said, no. I mean, your wife, she chooses her death. If that's what you want, she will choose her death. You don't you don't let the brake line of a of a car. You just you just progress yourself into the future.
+I've been let me tell you what happened. This attorney wanted to know what his ideal future was, so he was was using my progression tapes that I always give a patient when I work with them, and he perceived himself having his ideal future where his wife was going to die in a car accident on the Capital Beltway in Washington in a snowy February night. And he said, Doctor, he says this is a great frequency, but my wife dies. And I said, Well, it's your choice, he says. Well, is this like murder? And I said, no. I mean, your wife, she chooses her death. If that's what you want, she will choose her death. You don't you don't let the brake line of a car. You just progress yourself into the future.
 
-Well, as it turned out, he chose that ideal future, and then I moved to the West Coast and I didn't hear from him for a few years. And finally, he called me, and he said, you know, doctor, my life has completely turned around. Everything is fine. I said, well, how is your wife? And he said, oh, well, that's one thing I have to tell you. She did die in February. This is about a year or two before that, in the Capital Beltway on a snowy night, just like he perceived in his in his age progression.
+Well, as it turned out, he chose that ideal future, and then I moved to the West Coast and I didn't hear from him for a few years. And finally, he called me, and he said, you know, doctor, my life has completely turned around. Everything is fine. I said, well, how is your wife? And he said, oh, well, that's one thing I have to tell you. She did die in February. This is about a year or two before that, in the Capital Beltway on a snowy night, just like he perceived in his age progression.
 
 [00:34:21] Art Bell:  
 Oh my God!
@@ -1022,7 +1022,7 @@ Hi, Linda. Hi, Linda.
 Hi. I was wondering, in your research, do people in their past lives do they have different genders or even like in Hinduism, are they different species? Is there any learning reason for that?
 
 [01:25:52] Bruce Goldberg:  
-Okay. I don't regress people to different species. Transmigration, if you're referring to the, to the Tibetan and Hindu aspect, is never been confirmed by me. I've done over thirty thousand regressions in over 10,000 patients, and I've never regressed anyone to be a head of lettuce yet. Everybody's always human. Some people are more human than others, however.
+Okay. I don't regress people to different species. Transmigration, if you're referring to the Tibetan and Hindu aspect, is never been confirmed by me. I've done over thirty thousand regressions in over 10,000 patients, and I've never regressed anyone to be a head of lettuce yet. Everybody's always human. Some people are more human than others, however.
 
 But what I'm saying is that so, but they do change sexes. You change races. You change socioeconomic status. You are - you reincarnate and choose the karmic sub-cycle, if you will, that will help you to manifest your own spiritual growth. That is the only point of being on the earth plane and being in a reincarnated body is spiritual growth. Everything else is secondary or tertiary.
 

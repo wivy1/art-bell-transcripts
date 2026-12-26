@@ -159,7 +159,7 @@ Well, it does have an unusual top to it, doesn't it?
 It really does.
 
 [00:32:38] Art Bell:  
-I, I, people stop me, you know, and they, people, in fact, have almost crashed into me trying to figure out what it is I've got on my roof. Of course, it's a gigantic antenna, but, but we've had almost several crashes. All right, sir. Thank you very, very much for the call and reminding me. I met that gentleman at a at a station where I was debugging the front of the vehicle. Oh man, I'm telling you, blizzards of bugs, little tiny black bugs, great big juicy orange bugs. They came in every color, and they, you know, if you don't get them off right away, then they harden onto your windshield and onto the front of your RV to the point where you'll never get them off. Where it will take you at the very least hours to get them off. It is the worst part of long haul driving, in my opinion. East of the Rockies, you're on the air. Hello.
+I, I, people stop me, you know, and they, people, in fact, have almost crashed into me trying to figure out what it is I've got on my roof. Of course, it's a gigantic antenna, but, but we've had almost several crashes. All right, sir. Thank you very, very much for the call and reminding me. I met that gentleman at a station where I was debugging the front of the vehicle. Oh man, I'm telling you, blizzards of bugs, little tiny black bugs, great big juicy orange bugs. They came in every color, and they, you know, if you don't get them off right away, then they harden onto your windshield and onto the front of your RV to the point where you'll never get them off. Where it will take you at the very least hours to get them off. It is the worst part of long haul driving, in my opinion. East of the Rockies, you're on the air. Hello.
 
 [00:33:29] Caller 4:  
 Hello.
@@ -183,7 +183,7 @@ I'm Nikola Tesla. Yes.
 Yes. Now I heard something about him actually making wire, like wireless electricity that would like go from like antennas.
 
 [00:33:50] Art Bell:  
-Yes, those are the claims that he made. That he would be able to pluck energy virtually out of the out of the air with antennas. Yes, and that it could be transferred that way. That we don't need wires and poles and all that stuff to get electricity from A to B to C. That we can just send it through the air. Yes.
+Yes, those are the claims that he made. That he would be able to pluck energy virtually out of the air with antennas. Yes, and that it could be transferred that way. That we don't need wires and poles and all that stuff to get electricity from A to B to C. That we can just send it through the air. Yes.
 
 [00:34:11] Caller 4:  
 And another question about Tesla. I heard that he was working on an experiment way over on the other side of the Earth, and like I don't know the exact story, but somehow like there was an explosion in Siberia in 1912, I think it was.
@@ -374,7 +374,7 @@ Really does. It really feels awful. You feel extremely vulnerable, and you recog
 A lot of people, nevertheless, would like to feel your pain. So
 
 [00:49:11] Craig Winn:  
-I take it it's not painful in that sort of sense. It's just there's a there's a sense of vulnerability that comes with that, and an awesome sense of responsibility.
+I take it it's not painful in that sort of sense. It's just there's a sense of vulnerability that comes with that, and an awesome sense of responsibility.
 
 [00:49:23] Art Bell:  
 I assume that when the stock bubble burst, your billion went down to millions or less.
@@ -404,7 +404,7 @@ I. It is a view that I held prior. Really. And in fact, one of the the reasons t
 No,
 
 [00:52:28] Craig Winn:  
-I know. Particularly among people who have a vested interest in the in the game of deceit, and so I have been an outspoken person on behalf of what's wrong with corporate America and corporate America, particularly the media that that supports it, has not taken kindly to that.
+I know. Particularly among people who have a vested interest in the game of deceit, and so I have been an outspoken person on behalf of what's wrong with corporate America and corporate America, particularly the media that that supports it, has not taken kindly to that.
 
 [00:52:48] Art Bell:  
 Well, I mean, what do you think is going to happen to America? We are certainly in the middle of a you know a great global change. The Chinese are rising quickly. The Chinese are doing now to the Japanese what the Japanese did to us. I mean, looking at the economic picture around the world right now, just before we get on off into this other subject, where do you think we're headed?
@@ -458,7 +458,7 @@ Okay, 10 days of meeting with all of these politicos. I had a singular agenda. I
 And well now how is it somebody for example from the Knesset or would it be the Palestinian Authority more likely? Palestinian Authority. Oh, okay.
 
 [00:57:09] Craig Winn:  
-Palestinian Authority, and but it had to be done in conjunction with the with the Israeli Mossad knowing about it, or there was no way to arrange the meetings. So
+Palestinian Authority, and but it had to be done in conjunction with the Israeli Mossad knowing about it, or there was no way to arrange the meetings. So
 
 [00:57:21] Art Bell:  
 Well, usually when when the Mossad knows the location of an Al Qaeda operative or even more so a kingpin, they dispatch missiles and blow them up.
@@ -599,7 +599,7 @@ Yes, and there's there are two very different answers depending on which group y
 Okay.
 
 [01:07:41] Craig Winn:  
-The first group I met with was a political group of terrorists. They were members of Fatah. Fatah is the political party. It's a it's a socialist communist party, was founded by Yasser Arafat. Yasser Arafat, by the way, did not found the the PLO. PLO was founded by Nasser, a communist in Egypt at the at the time. But Fatah was the political organization that these three men belonged to. Was a captain and two lieutenants. They described themselves as army men that were part of the al-Aqsa Martyrs Brigade. Now, they said that they were not terrorists. They said that they were army men following orders. So the first thing, of course, I asked them was, " Well, whose orders are you following?" And the captain said, " I'm a direct report to Yasser Arafat." I said, " All right, what kind of orders does Yasser Arafat give you?" And these three men just all burst out laughing. I mean, just grinning from ear to ear. And I said, " You're going to share with me what you're laughing about?" And they said, " Well, you know, two days ago, you know what happened?" And I said, " No, not the bus to Emmanuel." Said, " Yes, the bus to Emmanuel. We blew the axles off that bus, and we were not terrorists because we didn't blow ourselves up. I said, but eleven children and women, unarmed, had their heads blown off by men wielding M16s like the one sitting right here on this desk in front of me. And they said, " Yeah, that was us." I said, " You killed the three of you killed those eleven innocent souls." Yes, they were gleeful about it. And by the way, they said, " You know, we don't have a problem with America. We don't want Americans dead. If it wasn't for America, we wouldn't have our guns. You gave us these guns."
+The first group I met with was a political group of terrorists. They were members of Fatah. Fatah is the political party. It's a socialist communist party, was founded by Yasser Arafat. Yasser Arafat, by the way, did not found the the PLO. PLO was founded by Nasser, a communist in Egypt at the time. But Fatah was the political organization that these three men belonged to. Was a captain and two lieutenants. They described themselves as army men that were part of the al-Aqsa Martyrs Brigade. Now, they said that they were not terrorists. They said that they were army men following orders. So the first thing, of course, I asked them was, " Well, whose orders are you following?" And the captain said, " I'm a direct report to Yasser Arafat." I said, " All right, what kind of orders does Yasser Arafat give you?" And these three men just all burst out laughing. I mean, just grinning from ear to ear. And I said, " You're going to share with me what you're laughing about?" And they said, " Well, you know, two days ago, you know what happened?" And I said, " No, not the bus to Emmanuel." Said, " Yes, the bus to Emmanuel. We blew the axles off that bus, and we were not terrorists because we didn't blow ourselves up. I said, but eleven children and women, unarmed, had their heads blown off by men wielding M16s like the one sitting right here on this desk in front of me. And they said, " Yeah, that was us." I said, " You killed the three of you killed those eleven innocent souls." Yes, they were gleeful about it. And by the way, they said, " You know, we don't have a problem with America. We don't want Americans dead. If it wasn't for America, we wouldn't have our guns. You gave us these guns."
 
 [01:09:37] Art Bell:  
 Well, you mentioned they had some M16s.
@@ -1172,7 +1172,7 @@ Not this one.
 Well, we did spend a lot of money for defense, but unfortunately,
 
 [01:54:39] Craig Winn:  
-The reason why this one is not is that the nation now is is under the largest deficit spending in its entire history went from surpluses to huge deficits. We, while we can't ensure the power for 50 million Americans, we're spending 400 billion dollars in Iraq. 400 billion dollars in Iraq. That's a lot of infrastructure. I want to tell you that that's the size of the of the projected deficit. Spending money you don't have, or forcing the American taxpayers to spend money on a country that doesn't want us. I mean, they're marching in the streets at you know two and three and four hundred thousand at a time.
+The reason why this one is not is that the nation now is is under the largest deficit spending in its entire history went from surpluses to huge deficits. We, while we can't ensure the power for 50 million Americans, we're spending 400 billion dollars in Iraq. 400 billion dollars in Iraq. That's a lot of infrastructure. I want to tell you that that's the size of the projected deficit. Spending money you don't have, or forcing the American taxpayers to spend money on a country that doesn't want us. I mean, they're marching in the streets at you know two and three and four hundred thousand at a time.
 
 [01:55:22] Art Bell:  
 No, I mean the point.
@@ -1184,7 +1184,7 @@ They don't want us there. Why are we spending?
 I definitely don't feel welcome there, and I don't think most of the listeners think that we're welcome there. We're not welcome there. It's obvious.
 
 [01:55:33] Craig Winn:  
-And you know what's interesting is is yesterday the former Secretary of the Army was was on a number of the of the network television shows, and he was talking about the reaction of George Bush and and Cheney as to how this war would be fought, and that it would be very quick. We would liberate Iraq, and that the Iraqi people would throw flowers at the Americans and be so excited that we had liberated them. That as soon as we had taken out the Ba'ath Party regime, that it would be over. We would be able to leave, and they would be ecstatic.
+And you know what's interesting is is yesterday the former Secretary of the Army was was on a number of the network television shows, and he was talking about the reaction of George Bush and and Cheney as to how this war would be fought, and that it would be very quick. We would liberate Iraq, and that the Iraqi people would throw flowers at the Americans and be so excited that we had liberated them. That as soon as we had taken out the Ba'ath Party regime, that it would be over. We would be able to leave, and they would be ecstatic.
 
 [01:56:06] Art Bell:  
 That was absolutely my impression. That we were going to go in and liberate it. Then there'd be a little period of time, and then we'd say, here you go, have democracy or whatever you want. See you later.
@@ -1208,7 +1208,7 @@ No, I think it's going to be exactly like Vietnam.
 Exactly like Vietnam.
 
 [01:56:59] Craig Winn:  
-In Vietnam, we were in a in a game we could not win. We by the way, we went into Vietnam for those that think that the U.S. government is just knows everything and just makes all the right calls. And why aren't we swell? We went into Vietnam on a lie. The Gulf of Tonkin incident did not occur.
+In Vietnam, we were in a game we could not win. We by the way, we went into Vietnam for those that think that the U.S. government is just knows everything and just makes all the right calls. And why aren't we swell? We went into Vietnam on a lie. The Gulf of Tonkin incident did not occur.
 
 [01:57:13] Art Bell:  
 That's right.
@@ -1367,7 +1367,7 @@ No, that's counterproductive. First, depending on the whether it's an alpha or b
 Without detection.
 
 [02:05:36] Craig Winn:  
-Without detection. So if you were to take those two ingredients and surround them both by aluminum and and lead, and rather than having the coffee can the normal coffee can thickness, you put it in in the size of a of a 1-gallon pail, but you know constructed of the right aluminum and lead, there is no way it could be detected. None. We have zero way in the United States to detect it. And even if we did, there is no government agency that's going around every boat that enters America and every airplane that enters America, and in checking for these things. So
+Without detection. So if you were to take those two ingredients and surround them both by aluminum and and lead, and rather than having the coffee can the normal coffee can thickness, you put it in in the size of a 1-gallon pail, but you know constructed of the right aluminum and lead, there is no way it could be detected. None. We have zero way in the United States to detect it. And even if we did, there is no government agency that's going around every boat that enters America and every airplane that enters America, and in checking for these things. So
 
 [02:06:09] Art Bell:  
 Why do you think it has not yet happened?
@@ -1751,7 +1751,7 @@ Well, if you said any half truths, I'd like to know what they are. I don't think
 From coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory. Filling in for George, tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033, and west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT&T international operator and dialing toll-free 800-893-0903. Now for George Noory, special guest host Art Bell.
 
 [02:31:16] Art Bell:  
-I think all of this tonight boils down to the most important thing he told us tonight, which was that if this percentage of Islamics believes as we have discussed this day, then the future and one of our cities or more is inevitable, absolutely inevitable. Particularly given the only course we could follow to stop that. At least I think that's what I'm getting out of this. My guest is Craig Winn. If you have questions for him, you're welcome to ask, and that's done via the telephone. We'll be right back. Craig Winn, my guest, a very controversial point of view, a very controversial point of view, and one you will not hear generally in the American media. Now, I want to reiterate for those of you that are getting your pants all in a bunch out there, he's not suggesting that all of Islam is this way. In fact, quite to the contrary, said about 95%. If they read the Quran and other religious texts the way the 5% who buy them straight down the line or in the manner those people do did, they would simply walk away from Islam. Now, that may or may not be so, and that's certainly the crux of the of the controversy this morning. It's pretty harsh truth you're listening to. If you know if it is true, so I would hope some of you would have questions along those lines. Craig, you still there?
+I think all of this tonight boils down to the most important thing he told us tonight, which was that if this percentage of Islamics believes as we have discussed this day, then the future and one of our cities or more is inevitable, absolutely inevitable. Particularly given the only course we could follow to stop that. At least I think that's what I'm getting out of this. My guest is Craig Winn. If you have questions for him, you're welcome to ask, and that's done via the telephone. We'll be right back. Craig Winn, my guest, a very controversial point of view, a very controversial point of view, and one you will not hear generally in the American media. Now, I want to reiterate for those of you that are getting your pants all in a bunch out there, he's not suggesting that all of Islam is this way. In fact, quite to the contrary, said about 95%. If they read the Quran and other religious texts the way the 5% who buy them straight down the line or in the manner those people do did, they would simply walk away from Islam. Now, that may or may not be so, and that's certainly the crux of the controversy this morning. It's pretty harsh truth you're listening to. If you know if it is true, so I would hope some of you would have questions along those lines. Craig, you still there?
 
 [02:33:00] Craig Winn:  
 Sure, am. You know, the after I wrote *Tea with Terrorists*, which almost everything that I predicted would happen has happened. So many of the readers of *Tea with Terrorists* wrote me and say, you know, great explanation of what's going wrong here in America and this war on terrorism. But those five books that you talk about-they're hard to buy. They're hard to understand. Could you write something that takes the scriptures from those five books, puts them together in a way that we might understand what this doctrine actually says about itself?
@@ -1880,7 +1880,7 @@ Yeah, I have no preconceived notions when I went over. I went over to find the t
 Craig, why should we not imagine that you were predisposed because of your own religious point of view?
 
 [02:39:05] Craig Winn:  
-Well, certainly. First, I'm not religious at all. I have a relationship with the with the Creator. That's really all that.
+Well, certainly. First, I'm not religious at all. I have a relationship with the Creator. That's really all that.
 
 [02:39:12] Art Bell:  
 Whatever it is,
@@ -1940,7 +1940,7 @@ No, he doesn't. They don't believe he's going to return.
 Okay, a friend of mine did tell me that he will return.
 
 [02:40:41] Craig Winn:  
-No, they have Christ. He's first, they alamize him. They Christ is destroyed in the in the Quran, literally destroy him, and they destroy the Gospels. They destroy his message. They say he was not crucified, and yet they say he was resurrected. It's a it's the most odd thing in the world. And they say that that Christ himself has devised a plot against all of those who called him the Messiah, and that he will personally judge and punish all of those who called him the Messiah.
+No, they have Christ. He's first, they alamize him. They Christ is destroyed in the Quran, literally destroy him, and they destroy the Gospels. They destroy his message. They say he was not crucified, and yet they say he was resurrected. It's a it's the most odd thing in the world. And they say that that Christ himself has devised a plot against all of those who called him the Messiah, and that he will personally judge and punish all of those who called him the Messiah.
 
 [02:41:10] Caller 13:  
 Oh, interesting. Yeah, but I do find the Quran very hypocritical because they say that they follow Christ's teachings, but yet
@@ -1955,7 +1955,7 @@ The Bible itself says that there's going to be a false prophet in the end days. 
 There are many who could compare some general principles and morals dispensed in the Bible and the Quran and find similarities. Actually,
 
 [02:41:39] Craig Winn:  
-What happens is that the that about two thirds of the Quran is based upon a twisted version of the of the Talmud, particularly the Talmud as it as it does a commentary on the Torah, and Muhammad had these scriptures read to him. The Quran says, " By Jews, he paid the Jews for them. He twisted them to serve his interests, and so many of the stories, although they're twisted, are common. Although beyond the fact that there's common characters, there is nothing in terms of the moral lessons. There is nothing in common. The the God of the the Quran and the God of the Bible are are polar opposites.
+What happens is that the that about two thirds of the Quran is based upon a twisted version of the Talmud, particularly the Talmud as it as it does a commentary on the Torah, and Muhammad had these scriptures read to him. The Quran says, " By Jews, he paid the Jews for them. He twisted them to serve his interests, and so many of the stories, although they're twisted, are common. Although beyond the fact that there's common characters, there is nothing in terms of the moral lessons. There is nothing in common. The the God of the the Quran and the God of the Bible are are polar opposites.
 
 [02:42:15] Art Bell:  
 So you don't you're not you're no friend of religion, huh?
@@ -2006,7 +2006,7 @@ Well, 80% of mosques in America are funded by and staffed by the Fahd family fou
 What about the millions of illegal immigrants? And when these guys get out of penitentiary, what kind of threat do they pose to us?
 
 [02:45:17] Craig Winn:  
-Well, you know, fairly fairly significant. But it's my view that that the majority of the problem we'll face from the fundamentalists is not in America, because in America it's really hard to maintain that level of hatred and indoctrination. And so I think that that what you'll see is that is that there'll be situations where a cell of guys come in like they did in 9/11, and they will. This next time, I think they'll come in either with a biological weapon, a thermonuclear device, or a radiological dispersion device, and you'll see very few people kill a lot of people in a in a grand act of martyrdom.
+Well, you know, fairly fairly significant. But it's my view that that the majority of the problem we'll face from the fundamentalists is not in America, because in America it's really hard to maintain that level of hatred and indoctrination. And so I think that that what you'll see is that is that there'll be situations where a cell of guys come in like they did in 9/11, and they will. This next time, I think they'll come in either with a biological weapon, a thermonuclear device, or a radiological dispersion device, and you'll see very few people kill a lot of people in a grand act of martyrdom.
 
 [02:45:56] Caller 14:  
 What is this fourth political reason you mentioned? My radio faded out while ago. The main reason we went the political reason.

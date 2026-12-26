@@ -965,7 +965,7 @@ I wanted to just to tell your listeners, I'll be giving a week from tonight. I'l
 All right, you're going to be in L.A. Where?
 
 [00:59:10] Bruce Goldberg:  
-I'll be at the Beth Jacob Congregation in Beverly Hills, 9030 West Olympic Boulevard for those people out there. This will be a week from tonight, doing a talk on conscious dying at the at the temple there.
+I'll be at the Beth Jacob Congregation in Beverly Hills, 9030 West Olympic Boulevard for those people out there. This will be a week from tonight, doing a talk on conscious dying at the temple there.
 
 [00:59:21] Art Bell:  
 All right, I'm sure there's a lot of people who are going to hop over and take a listen. Back to the lines east of the Rockies. You're on the air with Doctor Bruce Goldberg. Hi.
@@ -1190,7 +1190,7 @@ Yes. Well, about an hour away from Seattle. All
 Right. Because I will be up there next May, and if you want to help us, I'll let you know what I'm going to be doing. Oh, excellent! Yeah. So I'll be, you know, I'll be doing age regression and past life there too. So you, but this is this is something that again I believe in always going back and reviewing things because regression usually causes psychosomatic issues. The nice thing about your situation is that you don't seem to be experiencing that now. So obviously you've gone through a lot of your own spiritual growth in the interim.
 
 [01:07:37] Art Bell:  
-All right. Well, she can contact you then when you get to Seattle, doctor. I have a question for you. It is true, and I've experienced it myself in a in a major crisis when you're about to die or something is you know you're really in crisis. Time slows to a crawl. What what is it? What function accomplishes that for us? I've always wondered about that.
+All right. Well, she can contact you then when you get to Seattle, doctor. I have a question for you. It is true, and I've experienced it myself in a major crisis when you're about to die or something is you know you're really in crisis. Time slows to a crawl. What what is it? What function accomplishes that for us? I've always wondered about that.
 
 [01:07:57] Bruce Goldberg:  
 Well, what that is is actually an out-of-body experience. You are now dissociating, as we would say, psychiatrically. And what you're actually doing is entering into the alpha level. This is why people like who jog and run in hypnosis. They jog for ten miles and then they don't realize what's happened. Or you're on the freeway. This is a more extreme example where you don't. In order to take the stress of the incident, especially since very often it involves physical pain, like a car accident can, or emotional pain, the woman's case of losing a parent. So in order to deal with that, the only way to deal with that without stressing yourself into a potential heart attack or myocardial infarction, as we call it, is to just slow things down. Now you're entering the space-time continuum where there is no time as we know it, and that's the only way you can deal with it as an adaptation and adjustment to the emotional stress behind that.
@@ -1442,7 +1442,7 @@ Okay.
 All right. Good try, sir. Thank you.
 
 [01:19:12] Bruce Goldberg:  
-But but the half and half out is good because you can actually learn how to go all the way with this. When you're half in and half out, you really the white light also helps. It's like it's like lubricating something. You know, the white light helps you to flip out instantly and to flip back in instantly and not be in this you know come see come so situation.
+But but the half and half out is good because you can actually learn how to go all the way with this. When you're half in and half out, you really the white light also helps. It's like lubricating something. You know, the white light helps you to flip out instantly and to flip back in instantly and not be in this you know come see come so situation.
 
 [01:19:29] Art Bell:  
 The white light o lubrication.
@@ -1523,7 +1523,7 @@ But let's talk about the Helen Keller syndrome here, okay?
 All right.
 
 [01:20:36] Bruce Goldberg:  
-When you're when the soul leaves the body, it will now retain all the senses, if you will, that you had on the Earth plane, whether or not it had it or not. It will be able to see here, feel, taste, touch, smell everything, even if those senses were destroyed by somebody getting their head blown up in a in a bomb explosion. The souls, the astral body, will experience everything, including the bouquet of the wine on the table.
+When you're when the soul leaves the body, it will now retain all the senses, if you will, that you had on the Earth plane, whether or not it had it or not. It will be able to see here, feel, taste, touch, smell everything, even if those senses were destroyed by somebody getting their head blown up in a bomb explosion. The souls, the astral body, will experience everything, including the bouquet of the wine on the table.
 
 [01:20:58] Art Bell:  
 Very good. East of the Rockies, you're on the air with Dr. Bruce Goldberg. Hi.

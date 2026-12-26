@@ -2018,7 +2018,7 @@ Okay.
 All right,
 
 [03:04:50] Caller 15 (Brian):  
-And I'll just I'll just go the archives over the net, listen to it, and get it that way.
+And I'll just go the archives over the net, listen to it, and get it that way.
 
 [03:04:54] Art Bell:  
 That's the way to do it.
@@ -2120,7 +2120,7 @@ I didn't believe that at all.
 You know, he could have said, he could have answered my question in the expected manner, and he did not.
 
 [03:07:45] Caller 16:  
-Right, right. That's but that I didn't. I didn't catch the part about the mass evacuation into the into the underground. That that changes the entire scope of.
+Right, right. That's but that I didn't. I didn't catch the part about the mass evacuation into the underground. That that changes the entire scope of.
 
 [03:07:56] Art Bell:  
 When was the last time, just out of curiosity, other than other than for storms or something like that, you ever heard one word on American television or radio about civil defense, possibility of war, where you would go, shelters? Oh,
@@ -2465,7 +2465,7 @@ Yes, and Americans are as subjected to propaganda as any nation on the face of t
 It's all part of the political game.
 
 [03:24:41] Art Bell:  
-Yeah, you're absolutely correct. Thank you. There is, of course, propaganda, and believe me, we get it. And if you doubt that, the best way to the best way to determine if you are being fed propaganda is to get short wave radio and listen to the BBC, listen to Radio Australia, listen to Moscow, listen to the various English-speaking shortwave stations, France Radio France International, and you will hear a very different version of the news and comment than you hear here. West of the Rockies, you're on the air. Hi.
+Yeah, you're absolutely correct. Thank you. There is, of course, propaganda, and believe me, we get it. And if you doubt that, the best way to determine if you are being fed propaganda is to get short wave radio and listen to the BBC, listen to Radio Australia, listen to Moscow, listen to the various English-speaking shortwave stations, France Radio France International, and you will hear a very different version of the news and comment than you hear here. West of the Rockies, you're on the air. Hi.
 
 [03:25:28] Caller 24:  
 Hi, Art. This is Chain in Denver.

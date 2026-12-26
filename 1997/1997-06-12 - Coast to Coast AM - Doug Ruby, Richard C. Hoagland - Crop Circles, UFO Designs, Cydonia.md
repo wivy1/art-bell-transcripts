@@ -1011,7 +1011,7 @@ Yes, I know what you're saying, and that's exactly what we're getting. We're get
 It's hiding in plain sight.
 
 [01:57:01] Doug Ruby:  
-It's right in front of you. And if you want to, if you want to have a trip of your life, go over there this summer or next summer, and you're going to have a wonderful time. It's just head out on M4 out of London, and an hour and a half later, you're in Marlborough, and you're right there at the Barge Inn.
+It's right in front of you. And if you want to have a trip of your life, go over there this summer or next summer, and you're going to have a wonderful time. It's just head out on M4 out of London, and an hour and a half later, you're in Marlborough, and you're right there at the Barge Inn.
 
 [01:57:20] Art Bell:  
 Yeah, let me ask you about that. You went to Stonehenge, didn't you?
@@ -1488,7 +1488,7 @@ No. Okay. Major Jesse Marcel.
 Okay, that's it. I'm sorry. All right, he evidently took parts and gave it to his son to look at.
 
 [02:42:34] Art Bell:  
-I've interviewed his son about a year ago, and you're going to refer to the hieroglyphic-like marks on the, on the bars.
+I've interviewed his son about a year ago, and you're going to refer to the hieroglyphic-like marks on the bars.
 
 [02:42:42] Caller 8 (Bob):  
 Exactly. Exactly.
@@ -1908,7 +1908,7 @@ That's correct.
 Art, I've been listening for the past two or three weeks. I've not heard any other mention of it.
 
 [02:59:24] Art Bell:  
-You're correct. It's because we advertise it on Dreamland, and WPHT has not yet picked up Dreamland. But I'm going to I'm going to do you a favor and give you a number where you can order a Levitron. All right?
+You're correct. It's because we advertise it on Dreamland, and WPHT has not yet picked up Dreamland. But I'm going to do you a favor and give you a number where you can order a Levitron. All right?
 
 [02:59:35] Caller 17 (Bob):  
 That's what I wanted to ask you for.
@@ -2310,7 +2310,7 @@ So, yeah, very interesting program tonight. Wow.
 Yes.
 
 [03:16:38] Caller 23 (Richard):  
-And you know, I took the crop circle out of your out of your book, The Art of Talk.
+And you know, I took the crop circle out of your book, The Art of Talk.
 
 [03:16:43] Art Bell:  
 Yes, sir.
@@ -2499,7 +2499,7 @@ It's true. Thank you.
 Thank you.
 
 [03:24:56] Art Bell:  
-Take care. He's right. It's an old Commodore in the background. I use the monitor quite frequently for a video snap. You know, for watching the video and taking a snap of it with a Snappy for a for a still frame when I'm trying to pull something out of a videotape, but the Commodore computer languishes without present use. On one of these days, I'm going to put what's called ham radio packet on it, and I will fire it up again. It'll probably blow up after all these years. West of the Rockies, you're on the air. Hi.
+Take care. He's right. It's an old Commodore in the background. I use the monitor quite frequently for a video snap. You know, for watching the video and taking a snap of it with a Snappy for a still frame when I'm trying to pull something out of a videotape, but the Commodore computer languishes without present use. On one of these days, I'm going to put what's called ham radio packet on it, and I will fire it up again. It'll probably blow up after all these years. West of the Rockies, you're on the air. Hi.
 
 [03:25:33] Caller 28 (Sean):  
 How you doing, Art?

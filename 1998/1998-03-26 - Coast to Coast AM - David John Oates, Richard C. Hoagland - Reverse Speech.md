@@ -1513,7 +1513,7 @@ The Villard statement about Cydonia. Oh oh
 Sure.
 
 [01:43:04] Art Bell:  
-Now see that's the kind of that's the kind of thing I can sink my teeth into, and let's see what the audience thinks.
+Now see that's the kind of thing I can sink my teeth into, and let's see what the audience thinks.
 
 [01:43:12] David John Oates:  
 Yeah, well we'll just keep on talking a little bit. You go a little bit on the hop. Oh wrong file. Yeah, well I mean that's an amazing reverse.
@@ -1999,7 +1999,7 @@ Okay, that's fine. Well, let's just.
 And I'm kind of curious whether everybody else is hearing this as I'm hearing it, or whether it's just me.
 
 [02:04:26] David John Oates:  
-Right. I heard a clear offer. If it's all for, see, this comes down to this comes down to the very clear need for total accuracy in this, and I am so conservative in my documentation. I mean, I really, really am. I would must throw out at least 60 to 70% of the reversals that I initially hear. I want to make absolutely sure that what I hear, I can at least stake my reputation on.
+Right. I heard a clear offer. If it's all for, see, this comes down to the very clear need for total accuracy in this, and I am so conservative in my documentation. I mean, I really, really am. I would must throw out at least 60 to 70% of the reversals that I initially hear. I want to make absolutely sure that what I hear, I can at least stake my reputation on.
 
 [02:05:00] Art Bell:  
 Hear, hear.

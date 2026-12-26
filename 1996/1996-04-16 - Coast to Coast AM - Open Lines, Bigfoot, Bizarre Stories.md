@@ -1960,7 +1960,7 @@ Scared.
 I would be too. I don't say I'd say forget it. We sit on it this long, but
 
 [01:56:04] Art Bell:  
-Yeah, I think that he's come full circle after listening, and I'm not I'm not surprised by that. I probably would too.
+Yeah, I think that he's come full circle after listening, and I'm not surprised by that. I probably would too.
 
 [01:56:10] Caller 30 (John):  
 Yeah, right. I believe. I'm. I agree with what you said about the age. As you get older, I'm one of those older guys, and
@@ -2172,7 +2172,7 @@ Right.
 And it was the whole thing was hairy. Now, and not dressed. I mean, that is not, to a hunter, a human.
 
 [02:03:30] Caller 33 (Ron):  
-No, that's I agree. But but at that point, see, I mean, I'm just talking about things going really fast when this happens here. You put this, you see this thing crouch, and obviously you see when you're doing that. Usually the eyes give away the animal first thing. That's what's going to reflect. Okay, they see that they put the light on it, they bring the they bring the rifles right up to scope, and probably at that very instant the animal stands up in the scope so they can see it see through the scope, and that's when he said that he had no doubt of what it was.
+No, that's I agree. But but at that point, see, I mean, I'm just talking about things going really fast when this happens here. You put this, you see this thing crouch, and obviously you see when you're doing that. Usually the eyes give away the animal first thing. That's what's going to reflect. Okay, they see that they put the light on it, they bring the rifles right up to scope, and probably at that very instant the animal stands up in the scope so they can see it see through the scope, and that's when he said that he had no doubt of what it was.
 
 [02:04:02] Art Bell:  
 Tell me something.
@@ -3046,7 +3046,7 @@ And you do a lot of hunting at night, hunting for the smaller varmints with ligh
 Yes.
 
 [02:59:31] Caller 48 (Pam):  
-It's a it's a done thing. My mother was also raised in Northern California, and she's a woman who I think has great conviction and is a very honest person.
+It's a done thing. My mother was also raised in Northern California, and she's a woman who I think has great conviction and is a very honest person.
 
 [02:59:44] Art Bell:  
 Yes.
@@ -3169,7 +3169,7 @@ Exactly.
 What are your feelings? It would depend on what I suppose what the scientists were telling me, Charles. But the bottom line, of course, would be if there was a near sure Result that the general population would be infected, that 90% would die, then you would be weighing the rights of the many versus the rights of the few, and I think that gives you your answer. But it would be very hard, Charles.
 
 [03:10:14] Caller 50 (Charlie Liberal):  
-Well, yeah, I would agree with that to an extent, and I think unfortunately there are there are people out there who do not who do not understand that people in the government, sometimes, including the president on down, sometimes have to make decisions between two evils: one being one being terribly evil, the other one being not as evil. And sometimes you have to sometimes you have to make that decision. It's not a good decision.
+Well, yeah, I would agree with that to an extent, and I think unfortunately there are there are people out there who do not who do not understand that people in the government, sometimes, including the president on down, sometimes have to make decisions between two evils: one being one being terribly evil, the other one being not as evil. And sometimes you have to make that decision. It's not a good decision.
 
 [03:10:42] Art Bell:  
 Well, some some sometimes, Charles, people in the government view as evil things that you, well, I, for example, might not.

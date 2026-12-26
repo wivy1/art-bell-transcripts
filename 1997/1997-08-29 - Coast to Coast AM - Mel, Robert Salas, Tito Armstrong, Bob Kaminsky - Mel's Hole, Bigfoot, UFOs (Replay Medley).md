@@ -122,7 +122,7 @@ Well, my wife does work for a local university here, and you know we've been tal
 Have you ever thought of winding it all back up again?
 
 [00:07:56] Mel Waters:  
-Well, when I let out the first 1,500 yards of line, I reeled all of that back in, and I wanted to know if I had hit water down there because I thought that's a lot of that's a lot of feet. You bet. It's 4,500 feet of line. Did I hit water? So I did. What I did is I sent down a roll of lifesavers.
+Well, when I let out the first 1,500 yards of line, I reeled all of that back in, and I wanted to know if I had hit water down there because I thought that's a lot of feet. You bet. It's 4,500 feet of line. Did I hit water? So I did. What I did is I sent down a roll of lifesavers.
 
 [00:08:24] Art Bell:  
 Lifesavers.
@@ -1712,7 +1712,7 @@ Very hairy.
 Very hairy.
 
 [01:24:56] Art Bell:  
-Yeah, that's what it looks like in the in the photograph.
+Yeah, that's what it looks like in the photograph.
 
 [01:24:59] Caller 13 (Dan Doty):  
 And the color of the fur is almost exactly as tree bark would be.

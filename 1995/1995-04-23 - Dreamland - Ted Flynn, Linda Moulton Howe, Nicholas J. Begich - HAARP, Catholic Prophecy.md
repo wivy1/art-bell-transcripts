@@ -301,7 +301,7 @@ Oh my God!
 An OB/GYN over there is simply an abortionist, and I don't think I ever met an individual, a family, or a woman who had not had an abortion.
 
 [00:30:26] Art Bell:  
-So it's not it's not just America then. It's worldwide.
+So it's not just America then. It's worldwide.
 
 [00:30:30] Ted Flynn:  
 That's it. You know, we tend when we leave our home in the morning, we go to our place of employment, we go to our ball field, we have our entertainments, we have our exercise, we have our routine. We can many times think that the world is basically, you know, from our home to our office and the gas station in between, it's a big world out there. There's 5.2 billion people.
@@ -610,7 +610,7 @@ Is there a big clash that is probably about to occur?
 [01:01:34] Ted Flynn:  
 I- boy, it's interesting. We've been talking about that that situation because if you took a look at somebody very conservative that holds a lot of the same views, and you know, you don't have to be a rocket scientist to know that that our freedoms are basically being eroded bit by bit. You know, the world will not perish with a bang, but it will go inch by inch.
 
-And that the very conservative movement in the in the churches throughout the land basically believe a lot of the same things as the militia in philosophy, but not necessarily in execution.
+And that the very conservative movement in the churches throughout the land basically believe a lot of the same things as the militia in philosophy, but not necessarily in execution.
 
 [01:02:09] Art Bell:  
 It's true.

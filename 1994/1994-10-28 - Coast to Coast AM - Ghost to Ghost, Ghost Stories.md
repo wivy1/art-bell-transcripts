@@ -394,7 +394,7 @@ But you can't have too much of either. So, I like to talk about what happened to
 Okay, go ahead.
 
 [00:39:02] Caller 7:  
-Yeah, we were staying at a at a friend's house. Me and my mom were staying at a friend's house.
+Yeah, we were staying at a friend's house. Me and my mom were staying at a friend's house.
 
 [00:39:07] Art Bell:  
 Yes.

@@ -742,7 +742,7 @@ Actually. It's not zero. That's right. That's the important point. This was prov
 I was going to ask, could a human under any conditions you can now imagine survive that journey?
 
 [00:56:09] Michio Kaku:  
-Well, you know, in Physical Review Letters, which is the magazine that we publish in, an article came out of Caltech showing that if we had what is called negative energy, an exotic form of energy that exists only in very small quantities, then we could perhaps build a wormhole machine where the stresses on the body would be no more than an airplane flight. It'd be just like taking an airplane flight through this long tunnel, and the stresses would no more would wouldn't be any worse than the than the tumble you get inside in a commercial airline flight. Now that of course requires negative energy, and this is a fantastic source of energy that we cannot harness on the planet Earth. If you get the latest issue of Scientific American, there's a whole article about warp drive in the latest issue of Scientific American.
+Well, you know, in Physical Review Letters, which is the magazine that we publish in, an article came out of Caltech showing that if we had what is called negative energy, an exotic form of energy that exists only in very small quantities, then we could perhaps build a wormhole machine where the stresses on the body would be no more than an airplane flight. It'd be just like taking an airplane flight through this long tunnel, and the stresses would no more would wouldn't be any worse than the tumble you get inside in a commercial airline flight. Now that of course requires negative energy, and this is a fantastic source of energy that we cannot harness on the planet Earth. If you get the latest issue of Scientific American, there's a whole article about warp drive in the latest issue of Scientific American.
 
 [00:56:56] Art Bell:  
 Warp drive, like in Star Trek.
@@ -864,7 +864,7 @@ Yes, but again, the energy output is that of a Type II civilization. You would h
 Right,
 
 [01:08:59] Michio Kaku:  
-And so we are talking about a theoretical calculation of what if, what if you were type two, and what if you could create in your oven, in your in your basement, a temperature of a hundred trillion trillion degrees, then you would have a baby universe open up, a little wormhole.
+And so we are talking about a theoretical calculation of what if, what if you were type two, and what if you could create in your oven, in your basement, a temperature of a hundred trillion trillion degrees, then you would have a baby universe open up, a little wormhole.
 
 [01:09:14] Art Bell:  
 Oh, right. If we took a quantum leap as big as we did when we harnessed, well, we didn't harness when we discovered element 92 and the way to make bombs out of it and so forth. We took that big a leap from where we are now. Where would we be?
@@ -1237,7 +1237,7 @@ The internet is unstoppable, and that's why 1984, this nightmarish vision of Big
 Yeah, well, I would worry more about ultimately not so much our the fact that we cannot stop the internet, but perhaps that eventually the internet will be in charge of us, in a kind of a sense.
 
 [01:36:50] Michio Kaku:  
-No, I don't think so. Think of the highway. You know, the interstate highway system that really helped to make America leap into the into the 20th century with the development of interstate highway system. And now we're gradually going to be putting intelligence on the United Highway System with chips in the roads and what have you. But that doesn't mean that the highway system seizes control of America. The internet has no intelligence. A cockroach has more intelligence than the internet.
+No, I don't think so. Think of the highway. You know, the interstate highway system that really helped to make America leap into the 20th century with the development of interstate highway system. And now we're gradually going to be putting intelligence on the United Highway System with chips in the roads and what have you. But that doesn't mean that the highway system seizes control of America. The internet has no intelligence. A cockroach has more intelligence than the internet.
 
 [01:37:16] Art Bell:  
 The present internet,

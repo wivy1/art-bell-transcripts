@@ -104,7 +104,7 @@ I did.
 You sure did, and and sure enough, all hell broke loose while I was on vacation with regard to Mars and the meteorite and life and all the rest of it. Is there anything else you can tell us about Mars or what is yet to come?
 
 [00:07:15] Edward A. Dames:  
-There's some very significant events to come in association with Mars. We planned that announcement, of course, that breakthrough to occur while you were on vacation. Ah, no, just kidding. Thanks. If you look at PSI TECH's website, our Transition Three Thousand website, you'll notice that there's a new report that's up and available to the to the public.
+There's some very significant events to come in association with Mars. We planned that announcement, of course, that breakthrough to occur while you were on vacation. Ah, no, just kidding. Thanks. If you look at PSI TECH's website, our Transition Three Thousand website, you'll notice that there's a new report that's up and available to the public.
 
 [00:07:38] Art Bell:  
 Oh!
@@ -182,7 +182,7 @@ That had a spy satellite sitting on top of it,
 Oh, okay. All right.
 
 [00:15:00] Edward A. Dames:  
-A very sophisticated spy satellite. So this seems to be going on in our in our own neck of the woods. Also, in some cases, the Hubble certainly is up there. It has not been interfered with. Other communication satellites have not either. But we stand by our report vis a vis these robotic like vehicles on Mars. There is a command and control element from beneath the Martian surface that did direct that that final coup de grâce. We're going to produce a subsequent report on that agency or whatever it is. I'm not suggesting that it's living. It may be another machine like cell, but we'll find out.
+A very sophisticated spy satellite. So this seems to be going on in our own neck of the woods. Also, in some cases, the Hubble certainly is up there. It has not been interfered with. Other communication satellites have not either. But we stand by our report vis a vis these robotic like vehicles on Mars. There is a command and control element from beneath the Martian surface that did direct that that final coup de grâce. We're going to produce a subsequent report on that agency or whatever it is. I'm not suggesting that it's living. It may be another machine like cell, but we'll find out.
 
 [00:15:43] Art Bell:  
 Major, are you familiar with another remote viewer named Courtney Brown?
@@ -260,7 +260,7 @@ We are. I I would. I'm not going to prevaricate. I will always tell tell you the
 I see.
 
 [00:25:05] Edward A. Dames:  
-So why don't we do this kind of a project instead of others? Well, simply because what we're seeing on Mars eclipses the short term effects of something like this. There's going to be many, many terrorist attacks in the future. We're looking at a the movie Brazil type of an environment soon enough, and this is just going to be yet one of many such events, Art, and it doesn't behoove us, or or what what my company's mission is, to concentrate on terrorist acts that can be solved by the by the FBI or the Department of Defense in the end anyway.
+So why don't we do this kind of a project instead of others? Well, simply because what we're seeing on Mars eclipses the short term effects of something like this. There's going to be many, many terrorist attacks in the future. We're looking at a the movie Brazil type of an environment soon enough, and this is just going to be yet one of many such events, Art, and it doesn't behoove us, or or what what my company's mission is, to concentrate on terrorist acts that can be solved by the FBI or the Department of Defense in the end anyway.
 
 [00:25:40] Art Bell:  
 All right, we clearly seem to be headed towards some sort of revelation, further revelation about Mars. How far down line do you think that will come, Major?
@@ -296,7 +296,7 @@ Our longevity. Would yeah, right?
 They kill people. Simple as that. They they they pay money and they have you
 
 [00:27:52] Edward A. Dames:  
-Killed. Now we we could always there would always be technical remote viewers inside PSI TECH, both in Europe and in America, that could determine how I or or one of my other employees was snuffed. But I prefer to stick with the with the other projects and let the Drug Enforcement Agency handle the cartel.
+Killed. Now we we could always there would always be technical remote viewers inside PSI TECH, both in Europe and in America, that could determine how I or or one of my other employees was snuffed. But I prefer to stick with the other projects and let the Drug Enforcement Agency handle the cartel.
 
 [00:28:14] Art Bell:  
 I fully understand. I fully understand. How busy are you, folks? Now
@@ -416,7 +416,7 @@ And my question is, if something very disastrous is about to happen, would he in
 Good question. So, yes, in a sense, you have already done that with respect to the mother's milk, the baby's dying, the jet stream coming down on deck. But if you saw something really near term, really disastrous, what would you do?
 
 [00:40:59] Edward A. Dames:  
-We would subject it to further study. We're not going to put anything on. My company is not going to put anything on the streets that we're not certain about. Otherwise, the public will lose their confidence in our in our work. We have to be sure. Sometimes that may mean that we missed the boat. And that has occurred in the past. But we would have to be we'd have to be certain. Those are those are my requirement as president of the company.
+We would subject it to further study. We're not going to put anything on. My company is not going to put anything on the streets that we're not certain about. Otherwise, the public will lose their confidence in our work. We have to be sure. Sometimes that may mean that we missed the boat. And that has occurred in the past. But we would have to be we'd have to be certain. Those are those are my requirement as president of the company.
 
 [00:41:26] Art Bell:  
 I understand you've got to maintain the reputation of the company because that is everything that you are, and so when you say something, you've got to be very certain of it. Would you care to comment on anything that you knew about beforehand, but were hesitant or not sure enough to announce publicly, and then did occur?
@@ -497,13 +497,13 @@ After years of experimentation.
 Well, I know this. Without plankton, the entire food chain begins to collapse,
 
 [00:46:36] Edward A. Dames:  
-Doesn't it? But that-that's the very bottom of the food chain, and in the in the oceans. And but that plankton will come later. The problems with plankton will come later. Plankton has a diurnal ebb and flow that's vertical. Rises up to the top, gets hit by UV. There's a certain amount of die off there, and then sinks down to the bottom. You'll see the results first in shallow water, a shallow fresh water.
+Doesn't it? But that-that's the very bottom of the food chain, and in the oceans. And but that plankton will come later. The problems with plankton will come later. Plankton has a diurnal ebb and flow that's vertical. Rises up to the top, gets hit by UV. There's a certain amount of die off there, and then sinks down to the bottom. You'll see the results first in shallow water, a shallow fresh water.
 
 [00:47:01] Art Bell:  
 For those who don't know, by the way, we are in the mid latitudes. For your reference, those of you who are listening in the U.S. We're in the mid latitudes, so that affects us. So a very serious environmental crisis ahead. Avertible? No, no.
 
 [00:47:21] Edward A. Dames:  
-Perhaps it may have been in the past. If we would have had the prescience and the foresight to, and even if we had the prescience and the foresight to predict what would would happen if we continued to abuse our environment, we are not together as a as a group of nations enough to agree to have prevented the problem. There's no. There would have been no remedial action that would have been practical. Do
+Perhaps it may have been in the past. If we would have had the prescience and the foresight to, and even if we had the prescience and the foresight to predict what would would happen if we continued to abuse our environment, we are not together as a group of nations enough to agree to have prevented the problem. There's no. There would have been no remedial action that would have been practical. Do
 
 [00:47:51] Art Bell:  
 You have any idea when we pass the point of no return?
@@ -566,7 +566,7 @@ Not certain of that. I just don't know, Art. But I don't think I'd want to be on
 Maybe. Oh yeah, maybe the second one. That's right. Europa also looks as though it may possibly harbor life. There is talk that there's ice on Europa and below a liquid ocean. And we already know that a new species of life, a third species, even here on Earth, lives without sunlight, any at all, near volcanic vents beneath our ocean. And they feature the same may be occurring even with more advanced life on Europa. Anything on that?
 
 [00:50:03] Edward A. Dames:  
-We have not studied Europa, but for many years, Titan, the largest moon of Saturn, yes, the only, in fact, the only other body in its solar system that has an atmosphere similar to Earth, has been a constant training target in the early stages for our trainees, and we've done a lot of advanced work. In fact, our our KGB counterpart, the psychic unit that the KGB had after the Cold War was over, PSI TECH, and that that group of officers were going to do a joint project to look through this cloud enshrouded moon to see if there was any life below. And so the company has studied that particular moon for a number of years, and it does appear to be some type of a saprophytic or fungi in a in a liquid environment. But we found no other life form on Titan, Europa, we haven't looked at it yet.
+We have not studied Europa, but for many years, Titan, the largest moon of Saturn, yes, the only, in fact, the only other body in its solar system that has an atmosphere similar to Earth, has been a constant training target in the early stages for our trainees, and we've done a lot of advanced work. In fact, our our KGB counterpart, the psychic unit that the KGB had after the Cold War was over, PSI TECH, and that that group of officers were going to do a joint project to look through this cloud enshrouded moon to see if there was any life below. And so the company has studied that particular moon for a number of years, and it does appear to be some type of a saprophytic or fungi in a liquid environment. But we found no other life form on Titan, Europa, we haven't looked at it yet.
 
 [00:51:02] Art Bell:  
 All right, Major. The Russians really are enamored of the sort of thing that you do. They have their own project. What do you know of the ongoing project in Russia? Are they still doing it, or has it also privatized in Russia? What's going on there?
@@ -620,7 +620,7 @@ No, we won't do it. That's called in the old days it was industrial espionage. T
 Something we do. No, it isn't something you do. All right, I've got a fax here, and it says during a previous interview, you said some of your people had looked back to the time of Jesus and had seen that he did exist. The person sending the fax would like to know what Jesus looked like: tall, short, dark, red hair. What What Jesus looked like? It's an interesting question and a great cliffhanger, even if you don't have the answer. So, Major, stay right there. We'll be back to you in a moment. From the high desert, you're listening to Major Ed Dames, PSI TECH's Ed Dames. He is a remote viewer. When we come back, we will ask him about Jesus. Stay right where you are. Back now to Major Dames, Major. With regard to Jesus, people need to know that remote viewing is not confined necessarily to contemporary events as they occur, but you can actually look back, or I guess forward in time. In this case, back, you did go back and look at Jesus. You said he did exist. What can you tell us of Jesus, if anything?
 
 [00:56:53] Edward A. Dames:  
-All I can say is that we used the event of Calvary as a as a training target for day five of our training, because we're attempting to install the skills in our trainees that deal with emotions, high-level aesthetic impacts such as pathos, grief, anger. So one of our training targets in that in day four and five is Calvary, and when we work that particular target, we get an event where three people, three men, are crucified, and I do not have descriptions on any of the three men except that one appears to be, for all intents and purposes, a supernatural type of entity, and that's all I can tell you. We've never sketched the individual. We're the reason we use that particular event as training. Once again, is just to make sure that trainees are able to pick up on higher level aesthetics. That's all.
+All I can say is that we used the event of Calvary as a training target for day five of our training, because we're attempting to install the skills in our trainees that deal with emotions, high-level aesthetic impacts such as pathos, grief, anger. So one of our training targets in that in day four and five is Calvary, and when we work that particular target, we get an event where three people, three men, are crucified, and I do not have descriptions on any of the three men except that one appears to be, for all intents and purposes, a supernatural type of entity, and that's all I can tell you. We've never sketched the individual. We're the reason we use that particular event as training. Once again, is just to make sure that trainees are able to pick up on higher level aesthetics. That's all.
 
 [00:58:02] Art Bell:  
 All right, then let us go the other way, and then we'll go back to the phones. Having looked at that event, have you ever a faxer wants to know used looked at the devil as a target, the devil of the Bible as a target, and if not, the faxer says I can certainly understand why not.
@@ -800,7 +800,7 @@ I think in the in the long term, storing food may not be the way to go. Although
 In other words, the old thing versus giving a fellow a fish or teaching him how to fish. If you can grow food, you may make it.
 
 [01:13:18] Edward A. Dames:  
-I think we're going to have to do that. We might have to do it as communities at the community level. But we're going to have to start growing our own food and not depending upon massive crop crop production the way that we have in the in the last six or seven decades.
+I think we're going to have to do that. We might have to do it as communities at the community level. But we're going to have to start growing our own food and not depending upon massive crop crop production the way that we have in the last six or seven decades.
 
 [01:13:36] Art Bell:  
 So this food problem produced by a weather problem is a fairly near term event.
@@ -845,7 +845,7 @@ Yes, Courtney. I made Courtney take my name off that book because he changed. He
 And yet, you don't seem to disagree with him necessarily with regard to a lot of the information on Mars.
 
 [01:17:01] Edward A. Dames:  
-I do not disagree with some of the remote viewing data in the book because I was his monitor for most of that book and had him on a on a tight leash, and he was he was a good student, but he went off. I wouldn't say on a tangent, but he dropped these protocols and and why? And and I don't know why my students think that they can teach this the moment they graduate. And they're by no means professionals. I have fifteen or more years of remote viewing experience under my belt, and still learn things each day as as an instructor. But I have I I warn my students not to attempt to teach this, and yet that many of them still go out very enthusiastic manner, thinking that they can teach these and changing the protocol.
+I do not disagree with some of the remote viewing data in the book because I was his monitor for most of that book and had him on a tight leash, and he was he was a good student, but he went off. I wouldn't say on a tangent, but he dropped these protocols and and why? And and I don't know why my students think that they can teach this the moment they graduate. And they're by no means professionals. I have fifteen or more years of remote viewing experience under my belt, and still learn things each day as as an instructor. But I have I I warn my students not to attempt to teach this, and yet that many of them still go out very enthusiastic manner, thinking that they can teach these and changing the protocol.
 
 [01:17:51] Art Bell:  
 Major, how many of your students, percentage wise, have become rogue students?
@@ -887,7 +887,7 @@ I think that that wouldn't altogether answer Kevin's question. I'll answer the s
 Yeah, but suppose they're stealing your work.
 
 [01:20:32] Edward A. Dames:  
-I, I'm not. Well, they wouldn't be stealing my work. They could go if they were professional remote viewers. They could go to the same collective unconscious from whence we derive our data to get the to get the same data because this is a replicable a tool. That's why the scientific community has has supported it. At least the DoD scientific community.
+I, I'm not. Well, they wouldn't be stealing my work. They could go if they were professional remote viewers. They could go to the same collective unconscious from whence we derive our data to get the same data because this is a replicable a tool. That's why the scientific community has has supported it. At least the DoD scientific community.
 
 [01:20:56] Art Bell:  
 So
@@ -1127,13 +1127,13 @@ I know of no dangers to one's a person or one's psyche. so I I in fact no danger
 People really need to understand this is not something that was acquired through channeling from the great guru of the past or something. This was developed by the U.S. military.
 
 [01:37:39] Edward A. Dames:  
-You have to be able to recognize when your imagination is present and overlaying the information from the target. You have to also know and be taught when you are your own personal opinion or analysis of the data, either the conscious or the preconscious level, is overlaying the data. Those are just two of the of the real problems that I, as an instructor, run into in the classroom in the first three or four days of instruction. After that, those problems are gone.
+You have to be able to recognize when your imagination is present and overlaying the information from the target. You have to also know and be taught when you are your own personal opinion or analysis of the data, either the conscious or the preconscious level, is overlaying the data. Those are just two of the real problems that I, as an instructor, run into in the classroom in the first three or four days of instruction. After that, those problems are gone.
 
 [01:38:12] Art Bell:  
 Isn't not a worry of yours? You mentioned that you've got 10% rogue students-students that go out there and either don't finish the course or take off in their own direction. Isn't that a danger for the entire reputation, not of your company, but of remote viewing in general? In other words, as more and more students pass through, that 10% number begins to grow-the actual numerical number of those who are out there, in effect, doing harm to the reputation of remote viewing.
 
 [01:38:45] Edward A. Dames:  
-It's extremely disturbing for me. It reminds me of the situation vis-a-vis clairvoyance in the late eighteen hundreds, where psychometry was recognized. There was something to psychometry. That is, it's psychometry similar to clairvoyant and ESP techniques, and yet there were so many charlatans that began to spring up around the idea of this very real phenomenon that they tainted the whole field to the point where the public no longer trusted anyone in the in the field of psychometry at all. And it took another 35 years before parapsychology could come along and be resurrected. This was in the 1920s in Europe primarily, and and begin to build a new reputation.
+It's extremely disturbing for me. It reminds me of the situation vis-a-vis clairvoyance in the late eighteen hundreds, where psychometry was recognized. There was something to psychometry. That is, it's psychometry similar to clairvoyant and ESP techniques, and yet there were so many charlatans that began to spring up around the idea of this very real phenomenon that they tainted the whole field to the point where the public no longer trusted anyone in the field of psychometry at all. And it took another 35 years before parapsychology could come along and be resurrected. This was in the 1920s in Europe primarily, and and begin to build a new reputation.
 
 [01:39:37] Art Bell:  
 What was Nostradamus doing?
@@ -1145,7 +1145,7 @@ I don't know what Nostradamus was doing in terms of Clairvoyant activity in term
 Easily. Is there? We do live in a very different age, and you don't have to couch your results as he did in quatrains. However, are there dangers for you in this modern day and age? If not being burned at the stake physically, you can certainly be burned at the stake in the media.
 
 [01:40:43] Edward A. Dames:  
-Actually, I'm fairly used to that. But because of the replicability, the actual competence, fact that we have in our work and our ability to do things the right way, we can counteract any negative media because we can produce real results. Sure, we can demonstrate it for the camera. In fact, we're doing that with several documentaries. We're demonstrating for the camera that what the actuality and the validity of remote viewing work in the in the next year, of course, on things like the work that we're doing now will help to support that. Yes, we will continue to be burned. The vultures are hovering. This is an extremely controversial discipline that's ahead of its time in some ways, but but in other ways it's not. It's people who tend to criticize technical remote viewing are being left behind. There's too much support. There's too much truth in what's going on, and people are discerning it.
+Actually, I'm fairly used to that. But because of the replicability, the actual competence, fact that we have in our work and our ability to do things the right way, we can counteract any negative media because we can produce real results. Sure, we can demonstrate it for the camera. In fact, we're doing that with several documentaries. We're demonstrating for the camera that what the actuality and the validity of remote viewing work in the next year, of course, on things like the work that we're doing now will help to support that. Yes, we will continue to be burned. The vultures are hovering. This is an extremely controversial discipline that's ahead of its time in some ways, but but in other ways it's not. It's people who tend to criticize technical remote viewing are being left behind. There's too much support. There's too much truth in what's going on, and people are discerning it.
 
 [01:41:47] Art Bell:  
 All right, Wildcard Line, you're on the air with Major Ed Dames.

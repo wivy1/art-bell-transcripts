@@ -215,7 +215,7 @@ Again, you will have a sterling opportunity, Mister Bell, tomorrow night, to put
 Well, how would he approach changing it? I mean, just a flat statement. Here it is.
 
 [00:23:27] Richard C. Hoagland:  
-Well, look, what's the worst that will happen? The question you need to ask him, point blank, is Ed, what are you afraid of? Are they going to cut you off to Leavenworth? I mean, give me a break. This is not going to happen. This is not a realistic scenario. The American people, to any astronaut who was put in jail or attacked by the judiciary or the Justice Department or Janet Reno for breaking security oaths, would be surrounded fifteen million deep in the morning by angry citizens who would come to their defense as American heroes, who are as much prisoners of a system as the as the hostages in Iran were? This is not a realistic projection. These people will suffer no fate because there is a higher calling here. It's called the Constitution of the United States. It is legitimate for individuals. The Nuremberg trials affirm this. To basically contravene unlawful orders when the common good dictates and their own conscience that they disobey those illegal orders. In fact, if these astronauts, military individuals, have been being the good soldiers and maintaining the party line because they were told It's time they did a little thinking on their own and looked around this landscape and realized that this country is in dire straits because for 30 years we've been living without this priceless knowledge that we paid $40 billion in 1990s dollars now to send these men to the moon to find, to return, to bring home. I find it fascinating that as we're having this conversation, a few miles away from me here, maybe a mile or two, there is an auction going on at Sotheby's. Jackie Kennedy's personal possessions are being partition, parcelled out.
+Well, look, what's the worst that will happen? The question you need to ask him, point blank, is Ed, what are you afraid of? Are they going to cut you off to Leavenworth? I mean, give me a break. This is not going to happen. This is not a realistic scenario. The American people, to any astronaut who was put in jail or attacked by the judiciary or the Justice Department or Janet Reno for breaking security oaths, would be surrounded fifteen million deep in the morning by angry citizens who would come to their defense as American heroes, who are as much prisoners of a system as the hostages in Iran were? This is not a realistic projection. These people will suffer no fate because there is a higher calling here. It's called the Constitution of the United States. It is legitimate for individuals. The Nuremberg trials affirm this. To basically contravene unlawful orders when the common good dictates and their own conscience that they disobey those illegal orders. In fact, if these astronauts, military individuals, have been being the good soldiers and maintaining the party line because they were told It's time they did a little thinking on their own and looked around this landscape and realized that this country is in dire straits because for 30 years we've been living without this priceless knowledge that we paid $40 billion in 1990s dollars now to send these men to the moon to find, to return, to bring home. I find it fascinating that as we're having this conversation, a few miles away from me here, maybe a mile or two, there is an auction going on at Sotheby's. Jackie Kennedy's personal possessions are being partition, parcelled out.
 
 [00:25:21] Art Bell:  
 Enough money to go back to the moon.
@@ -245,7 +245,7 @@ Well, it's more than one. I mean, we only put one up on the website, but we've g
 Right.
 
 [00:28:35] Richard C. Hoagland:  
-As they came in for the landing, literally in preparation for tonight's show, a couple nights ago, I took some of the frames of the landing footage from the lunar module Antares as it came down for the landing at Fra Mauro, and I rectified them and I enhanced them. And you can see in this footage, which we'll put up on our on our website, and we'll get to what I mean by that in a minute. You can see the remains of ruins at the landing site as the spacecraft came in before the landing. It looks like you were landing in the middle of Hiroshima after the bomb had hit, you can see rectilinearity. You can see square craters. I mean, ever known craters to be square? Art?
+As they came in for the landing, literally in preparation for tonight's show, a couple nights ago, I took some of the frames of the landing footage from the lunar module Antares as it came down for the landing at Fra Mauro, and I rectified them and I enhanced them. And you can see in this footage, which we'll put up on our website, and we'll get to what I mean by that in a minute. You can see the remains of ruins at the landing site as the spacecraft came in before the landing. It looks like you were landing in the middle of Hiroshima after the bomb had hit, you can see rectilinearity. You can see square craters. I mean, ever known craters to be square? Art?
 
 [00:29:22] Art Bell:  
 No.
@@ -570,7 +570,7 @@ Undeniable. You agree with that, Richard?
 Well, I'm slightly prejudiced, but yes, of course, I agree. This film is from Apollo 10.
 
 [00:50:40] Richard C. Hoagland:  
-Apollo 10. This is from the from the lunar module. It was taken by the 60 millimeter data acquisition Maurer camera, handheld in front of these large triangular windows, and the gentleman is absolutely right. As the Earth rises over what should be a sharp, knife edged, airless horizon, about 200 miles out in front of the camera, in front of the LM, it is the most distorted, elongated blob you can imagine. As though you're looking through miles of some refractive substance, which is distorting it vertically, but not horizontally. We have a comparison photograph which we're going to put up on our web page in the next few days, or a day or two, showing Skylab photographs taken of the Moon at the horizon of the Earth during the 1970s as it was rising over the Pacific Ocean.
+Apollo 10. This is from the lunar module. It was taken by the 60 millimeter data acquisition Maurer camera, handheld in front of these large triangular windows, and the gentleman is absolutely right. As the Earth rises over what should be a sharp, knife edged, airless horizon, about 200 miles out in front of the camera, in front of the LM, it is the most distorted, elongated blob you can imagine. As though you're looking through miles of some refractive substance, which is distorting it vertically, but not horizontally. We have a comparison photograph which we're going to put up on our web page in the next few days, or a day or two, showing Skylab photographs taken of the Moon at the horizon of the Earth during the 1970s as it was rising over the Pacific Ocean.
 
 [00:51:38] Art Bell:  
 When will all of this? By the way, young fellow in Memphis, thank you. Thank you. I appreciate that. I wanted, and anybody else in Memphis who would like to comment one way or the other, it's 1-800-825-5033. Richard, you do have a new website. Apparently, you went to Keith Rowland, who does my website.
@@ -861,7 +861,7 @@ And the reason they're beyond belief is because they totally threw into a cockta
 Right.
 
 [01:08:19] Richard C. Hoagland:  
-The point is that there are cracks in the facade. The point is that these astronauts, Aldrin in particular, when they came back, went through hell. And in his own book, he describes how when Jay Barbree, in a in a post Apollo landing, kind of 2-year retrospective, asked him what it felt like to walk on the moon, Aldrin reports in his own book that for some inexplicable reason he got violently ill and was forced to go out into the alley and throw up. Now this is very peculiar for people who have gone through an extraordinary, stunningly high experience.
+The point is that there are cracks in the facade. The point is that these astronauts, Aldrin in particular, when they came back, went through hell. And in his own book, he describes how when Jay Barbree, in a post Apollo landing, kind of 2-year retrospective, asked him what it felt like to walk on the moon, Aldrin reports in his own book that for some inexplicable reason he got violently ill and was forced to go out into the alley and throw up. Now this is very peculiar for people who have gone through an extraordinary, stunningly high experience.
 
 [01:08:56] Art Bell:  
 It is a positive experience.
@@ -1028,7 +1028,7 @@ Yeah.
 Doctor Mitchell said that. Now
 
 [01:14:01] Richard C. Hoagland:  
-It's another it's another term for hyperdimensional physics.
+It's another term for hyperdimensional physics.
 
 [01:14:03] Art Bell:  
 Ah, that's what I thought.
@@ -1064,7 +1064,7 @@ Or that's a tetrahedral expression,
 Yes.
 
 [01:16:12] Richard C. Hoagland:  
-Well, would it surprise the audience out there in Radioland, invisible Radioland tonight, to hear that every time you turn on a light, you are working with an active display of hyperdimensional physics bequeathed to you by Nikola Tesla, because in your electric light bulbs, or in the circuits powering your radio or your television or your computer, if they're on the on the grid, on the electrical power grid that knits this nation together tonight, they are functioning according to a sixty cycle wave.
+Well, would it surprise the audience out there in Radioland, invisible Radioland tonight, to hear that every time you turn on a light, you are working with an active display of hyperdimensional physics bequeathed to you by Nikola Tesla, because in your electric light bulbs, or in the circuits powering your radio or your television or your computer, if they're on the grid, on the electrical power grid that knits this nation together tonight, they are functioning according to a sixty cycle wave.
 
 [01:16:45] Art Bell:  
 That's right.
@@ -1103,7 +1103,7 @@ When he tried unsuccessfully to get Morgan to fund a global free power system, W
 Yes
 
 [01:19:52] Richard C. Hoagland:  
-Looked awfully similar in terms of the actual hardware produced to this tethered satellite, which had a large you know charge collecting sphere at one end and a long rod or wire the tether at the other for the for the discharge.
+Looked awfully similar in terms of the actual hardware produced to this tethered satellite, which had a large you know charge collecting sphere at one end and a long rod or wire the tether at the other for the discharge.
 
 [01:20:10] Art Bell:  
 Right.
@@ -1266,7 +1266,7 @@ There's an even more intriguing data point that you're probably not aware of.
 Well, I'm asking where it's going.
 
 [01:28:56] Richard C. Hoagland:  
-Okay. Well, let me give you one more data point, and then we can talk about where. In the midst of you getting, you know, samples, and Mitchell coming out of the closet, and Sagan saying what he said, and all this, there was an economic conference held at Princeton the other night by some friends of ours who we are working with quietly on terms of the physics, we have established a crucial relationship that will allow me in the next few weeks and months to begin to announce some major, verifiable breakthroughs on the physics front, on the hyperdimensional physics front, and that was consummated at a meeting on Friday last, prior to the Saturday meeting at Princeton, and the and the dinner convocation and keynote speech by former Prime Minister of England, Lady Margaret Thatcher.
+Okay. Well, let me give you one more data point, and then we can talk about where. In the midst of you getting, you know, samples, and Mitchell coming out of the closet, and Sagan saying what he said, and all this, there was an economic conference held at Princeton the other night by some friends of ours who we are working with quietly on terms of the physics, we have established a crucial relationship that will allow me in the next few weeks and months to begin to announce some major, verifiable breakthroughs on the physics front, on the hyperdimensional physics front, and that was consummated at a meeting on Friday last, prior to the Saturday meeting at Princeton, and the dinner convocation and keynote speech by former Prime Minister of England, Lady Margaret Thatcher.
 
 [01:29:48] Art Bell:  
 Oh.
@@ -1481,7 +1481,7 @@ Not at all. He approached it very calmly, very scientifically, very very nonchal
 And it stopped Michael Jackson fairly cold, I guess.
 
 [01:40:40] Caller 3 (Aaron):  
-Yeah, the thing is though that earlier what you stated about the about the other, I didn't catch that I guess because when I was listening on, apparently I guess they brought another guest right away. I don't know that's a question mark. I'm going to call for KABC and get the transcripts on that. I want to find out for sure. I'm not doubting you, Mr. Hoagland. More than likely he did say that. I find him missed it. I do recall something, but again I kind of had woken up in a quick hurry, and I said, "Well, all this, you know, trust him and push my trusty speed dial number."
+Yeah, the thing is though that earlier what you stated about the other, I didn't catch that I guess because when I was listening on, apparently I guess they brought another guest right away. I don't know that's a question mark. I'm going to call for KABC and get the transcripts on that. I want to find out for sure. I'm not doubting you, Mr. Hoagland. More than likely he did say that. I find him missed it. I do recall something, but again I kind of had woken up in a quick hurry, and I said, "Well, all this, you know, trust him and push my trusty speed dial number."
 
 [01:41:10] Art Bell:  
 All right. Well, we're glad you got through, and we're glad you got to ask the question, and I wanted to give you credit for it, since you had faxed me. So, thank you, Aaron, and stay on the alert down there. Stay awake.
@@ -1648,7 +1648,7 @@ Is a jet. It's like a rocket. So for every action, there's an equal and opposite
 So is there argument that it was this venting that was causing the challenge?
 
 [01:47:55] Richard C. Hoagland:  
-That's what the conventional NASA explanation was that there was venting, but here's the problem. The spacecraft was never stabilized in one direction; it was rotating, called the barbecue mode. You know, set up so that it would spin gently in sunlight, so that it would warm and cool all sides of the spacecraft uniformly. And there was lots of discussion about setting up the barbecue mode. And I remember vividly sitting in the in the studio in New York during this the harrowing final hours, as Jim Lovell, literally so cold his teeth were chattering, was describing to the ground how he could see the Earth moving past the window, and then a few minutes later the Moon moving past the window, and he would say whether it was higher or lower, indicating that the rotating motion was coning, was precessing, so that they were rotating. Right now, if I have a jet on a rotating spacecraft, which is turning around like a water sprinkler, then what will happen is that the jetting action, assuming there's any fuel left in those tanks, any oxygen, after days,
+That's what the conventional NASA explanation was that there was venting, but here's the problem. The spacecraft was never stabilized in one direction; it was rotating, called the barbecue mode. You know, set up so that it would spin gently in sunlight, so that it would warm and cool all sides of the spacecraft uniformly. And there was lots of discussion about setting up the barbecue mode. And I remember vividly sitting in the studio in New York during this the harrowing final hours, as Jim Lovell, literally so cold his teeth were chattering, was describing to the ground how he could see the Earth moving past the window, and then a few minutes later the Moon moving past the window, and he would say whether it was higher or lower, indicating that the rotating motion was coning, was precessing, so that they were rotating. Right now, if I have a jet on a rotating spacecraft, which is turning around like a water sprinkler, then what will happen is that the jetting action, assuming there's any fuel left in those tanks, any oxygen, after days,
 
 [01:49:03] Art Bell:  
 Yeah, I would say that that would be quite a supposition that there would be anything left at all to be
@@ -1911,7 +1911,7 @@ My point politically is don't hold out the common belief because most people bel
 All right, shatter it for us. What did they find on the moon that differs in any measurable way from what we have on Earth?
 
 [02:04:23] Richard C. Hoagland:  
-It's not that it differs; it's a different variety. All right, remember, there is elements and there is Chemistry, and then there's alloys. There are very strange alloys that were found. Samples, for instance, we have we have something on Earth called rare earths, which are things like europium, dysprosium, samarium, things like that. In the lunar samples, in the papers that we have, the abundances of these so-called rare earths go up and down by a factor of a million from grain to grain within the same so-called rock sample, and that can't happen. I mean, just naturally, what would cause one little grain to have a million times more europium than the grain next to it in a piece of rock, unless the rock was really a shattered computer, bashed and battered by untold years of micrometeorite and larger meteorite bombardment, and the element segregation of these rare earth elements, which are very useful for making electronics, was because what we're really looking at is the chemistry of shattered technology, welded and re-welded and welded again by random impacts and the heat and fusion caused by these impacts. And that's why you have weird, bizarre radioactive abundances that go up and down by factors of about a million, as well, only in certain parts of the moon. Not all over the moon, but only on the western side where Apollo 12 landed in the Oceanus Procellarum site. And there are other strange things, like half the weight of the lunar samples turns out now to be in the form of glass. Remember the films of the of the moon where you see the astronauts bounding around on the surface. Oh
+It's not that it differs; it's a different variety. All right, remember, there is elements and there is Chemistry, and then there's alloys. There are very strange alloys that were found. Samples, for instance, we have we have something on Earth called rare earths, which are things like europium, dysprosium, samarium, things like that. In the lunar samples, in the papers that we have, the abundances of these so-called rare earths go up and down by a factor of a million from grain to grain within the same so-called rock sample, and that can't happen. I mean, just naturally, what would cause one little grain to have a million times more europium than the grain next to it in a piece of rock, unless the rock was really a shattered computer, bashed and battered by untold years of micrometeorite and larger meteorite bombardment, and the element segregation of these rare earth elements, which are very useful for making electronics, was because what we're really looking at is the chemistry of shattered technology, welded and re-welded and welded again by random impacts and the heat and fusion caused by these impacts. And that's why you have weird, bizarre radioactive abundances that go up and down by factors of about a million, as well, only in certain parts of the moon. Not all over the moon, but only on the western side where Apollo 12 landed in the Oceanus Procellarum site. And there are other strange things, like half the weight of the lunar samples turns out now to be in the form of glass. Remember the films of the moon where you see the astronauts bounding around on the surface. Oh
 
 [02:06:06] Art Bell:  
 Yes.
@@ -2433,7 +2433,7 @@ The reason you can hear a pin drop is because we have developed the technology o
 I do indeed.
 
 [02:39:06] Richard C. Hoagland:  
-And distorted over the way do you see this video? You're not going to believe what you're going to see, Art. What's remarkable is that until the exposures are lengthened extraordinarily long compared to average exposures, the glass causing this distortion cannot be seen as a as a scattering medium. I mean, you know how dirty window glass you can see it in the sunlight.
+And distorted over the way do you see this video? You're not going to believe what you're going to see, Art. What's remarkable is that until the exposures are lengthened extraordinarily long compared to average exposures, the glass causing this distortion cannot be seen as a scattering medium. I mean, you know how dirty window glass you can see it in the sunlight.
 
 [02:39:29] Art Bell:  
 Sure.
@@ -2675,7 +2675,7 @@ Well, I certainly am, but that's because of my training. When I was very very yo
 All right, well, ma'am, we've got to hold it there. I will, with reference to the glass, Richard. Glass is actually, as she was pointing out, glass is a surprisingly proper building material given the conditions. For example, on the moon, isn't it?
 
 [02:49:07] Richard C. Hoagland:  
-Well, even given conditions on the Earth, would it surprise people to know that of all the schemes-and I use that in the in the largest sense of the word-that the federal government has considered and offered contracts to and solicited request from industry for handling radioactive materials, radioactive waste.
+Well, even given conditions on the Earth, would it surprise people to know that of all the schemes-and I use that in the largest sense of the word-that the federal government has considered and offered contracts to and solicited request from industry for handling radioactive materials, radioactive waste.
 
 [02:49:27] Art Bell:  
 Right.
@@ -3188,7 +3188,7 @@ You know, I'm sitting here holding a copy of a speech by John Kennedy. I wanted 
 Less than a minute.
 
 [03:13:26] Richard C. Hoagland:  
-Did you know that John Kennedy, when he gave his joint. know, address in the House of the of the U.S. House and Senate in 1961, enunciating the Apollo mission said the following: “Now is the time to take longer strides. Time for a great new American enterprise. Time for this nation to take a clearly leading role in space achievement, which in many ways may hold the key to our future on Earth.” He was enunciating that he believed that this nation should commit itself to achieving the goal before this decade is out of landing a man on the moon and returning him safely to the Earth.
+Did you know that John Kennedy, when he gave his joint. know, address in the House of the U.S. House and Senate in 1961, enunciating the Apollo mission said the following: “Now is the time to take longer strides. Time for a great new American enterprise. Time for this nation to take a clearly leading role in space achievement, which in many ways may hold the key to our future on Earth.” He was enunciating that he believed that this nation should commit itself to achieving the goal before this decade is out of landing a man on the moon and returning him safely to the Earth.
 
 [03:14:11] Art Bell:  
 Richard, once again, it has been a distinct pleasure. Thank you, my friend. Happy birthday! We'll do it again, of course.

@@ -178,7 +178,7 @@ I, you know what? I just recently heard that there is a, there's this new thing,
 That's the one.
 
 [00:33:41] Art Bell:  
-Yeah, I just I just heard about it myself.
+Yeah, I just heard about it myself.
 
 [00:33:44] Caller 3 (Jeff):  
 Yeah, they're taking a bit of a sinister twist. I mean, Gillette products are having them built in. They're almost like microdots on the products now. They're so small. Yeah, they're active throughout the lifetime of the product, and they're not just like a normal product would be a barcode, which would be the same throughout the whole range. You know, each item, not individual item, but each like the range of the thing would have the same number. Here, every single individual item has a different number.
@@ -515,7 +515,7 @@ A tremendous, tremendous power surge, and that's the thing that nobody is talkin
 Well, you just told us, but I mean that's such an incredible allegation to make that, or you were, I mean, did somebody slip this under your door? Do you know this to be true from multiple sources? This how?
 
 [00:56:47] James McCanney:  
-Well, what it's like you enter a crime scene, and the and the cat with the feather in its mouth just ate the canary, and you look at the evidence and you say, what happened here? First of all, you have to determine where a thousand megawatts of power came from.
+Well, what it's like you enter a crime scene, and the cat with the feather in its mouth just ate the canary, and you look at the evidence and you say, what happened here? First of all, you have to determine where a thousand megawatts of power came from.
 
 [00:57:05] Art Bell:  
 Right.
@@ -524,7 +524,7 @@ Right.
 And it didn't just-it just wasn't floating around the grid system for.
 
 [00:57:10] Art Bell:  
-All right. What is your source of information regarding a thousand megawatts of power being suddenly in the vicinity of the of the lines?
+All right. What is your source of information regarding a thousand megawatts of power being suddenly in the vicinity of the lines?
 
 [00:57:18] James McCanney:  
 That that was a lot of this information came out like a lot of these stories came out very early in the announcements. And the fact that the that day the people operating the grid and the power station saw a tremendous amount of surge.
@@ -800,7 +800,7 @@ And you would run your laser beam right up through the middle of it to the ionos
 Huh. What about traditional weather theories of formulation of storms like that? That the warm water of the the South Atlantic and and or the South Pacific in the case of typhoons contributes to the building of these storms. It's a factor. I'm sure it has to be right.
 
 [01:19:44] James McCanney:  
-Well, unfortunately, if you do a energy calculation, and the and the only thing that goes into the equation of energy is the fact that you can evaporate water off of that. You can't cause the tremendous amount of energy in a hurricane, which is humongous. It's the equivalent. One hurricane is the equivalent of all the atomic bombs on Earth. A storm like Isabel or Fabian that we had moving across the Atlantic after August 27. So those storms harbor tremendous, tremendous amounts of energy, and then you have examples, for example, Hurricane Floyd 1999, which was followed across the ocean by another hurricane in the exact same path.
+Well, unfortunately, if you do a energy calculation, and the only thing that goes into the equation of energy is the fact that you can evaporate water off of that. You can't cause the tremendous amount of energy in a hurricane, which is humongous. It's the equivalent. One hurricane is the equivalent of all the atomic bombs on Earth. A storm like Isabel or Fabian that we had moving across the Atlantic after August 27. So those storms harbor tremendous, tremendous amounts of energy, and then you have examples, for example, Hurricane Floyd 1999, which was followed across the ocean by another hurricane in the exact same path.
 
 [01:20:37] Art Bell:  
 Yes, I recall.
@@ -1376,7 +1376,7 @@ By accident.
 Well, all right. But
 
 [02:04:55] James McCanney:  
-Yeah, it's a it's a big operation.
+Yeah, it's a big operation.
 
 [02:04:58] Art Bell:  
 But what have you done in the lab? I mean, what have you have you accomplished? A situation in which you produced more output than input?
@@ -1483,7 +1483,7 @@ Well, the motive may be that they don't want to tell us about this monster objec
 Planet X for a better
 
 [02:17:02] James McCanney:  
-Possibly our friend Planet X, and so this is something I've suspected all along. The early NASA studies made it very clear that there was a large object coming in from the southern region of the of the celestial sphere.
+Possibly our friend Planet X, and so this is something I've suspected all along. The early NASA studies made it very clear that there was a large object coming in from the southern region of the celestial sphere.
 
 [02:17:20] Art Bell:  
 Let's use that as a working hypothesis for a moment. Suppose that were true. Suppose there is a large object coming in, and suppose they know about it, which would account for the reason that they're lying about these additional missions. Sort of working with that for a moment. Is it your view that if the government, our government, or other governments, I would guess, knew something was out there and on the way, they're not telling us why, James? Because they think we'll panic. Because there's nothing essentially that can be done about it. Because of why?
@@ -1706,7 +1706,7 @@ But that's usually for transmitting, right?
 No, they're for transmitting and sending.
 
 [02:27:59] Caller 9 (Jamie):  
-Huh. And if they used a thirty-cycle second Tesla-powered device, they wouldn't have those heavy batteries to carry around on their on their knapsacks or something.
+Huh. And if they used a thirty-cycle second Tesla-powered device, they wouldn't have those heavy batteries to carry around on their knapsacks or something.
 
 [02:28:08] Art Bell:  
 Oh, sure. In other words, is that a reasonable power source for that? Right.

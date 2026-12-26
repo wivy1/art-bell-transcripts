@@ -455,7 +455,7 @@ The Fibonacci numbers are. But anyway, so in any way, what I did is instead of w
 Oh.
 
 [00:51:34] Kevin Mitnick:  
-And when he'd go to sign on to the computer, it would appear as he was signing on to the computer, but it was actually running a program. So he was signing on to my program, and the program would take his username and password or it would store it in a file, and then it would log him onto the computer. And and and at first he couldn't believe, you know, how how how is Kevin getting all this? You know, how is he getting this? And it became like this cat mouse, you know, pranksterism game between my teacher and myself. And eventually, you know, after I told him, he gave me an A for the for the program. Actually, gave me a lot of attaboys. He was actually impressed.
+And when he'd go to sign on to the computer, it would appear as he was signing on to the computer, but it was actually running a program. So he was signing on to my program, and the program would take his username and password or it would store it in a file, and then it would log him onto the computer. And and and at first he couldn't believe, you know, how how how is Kevin getting all this? You know, how is he getting this? And it became like this cat mouse, you know, pranksterism game between my teacher and myself. And eventually, you know, after I told him, he gave me an A for the program. Actually, gave me a lot of attaboys. He was actually impressed.
 
 [00:52:08] Art Bell:  
 Yeah.
@@ -539,7 +539,7 @@ The that's the real name of famous magician Harry Houdini.
 Oh,
 
 [00:54:58] Kevin Mitnick:  
-So so I had a I had a sense of humor, right? But I was quick. I quickly learned that the FBI had no sense of humor.
+So so I had a sense of humor, right? But I was quick. I quickly learned that the FBI had no sense of humor.
 
 [00:55:04] Art Bell:  
 No sense.
@@ -641,7 +641,7 @@ And Internet Explorer is like riddled with security vulnerabilities. That's why.
 No, let's stop it. Keystroke logger means that every key you hit, whether you're typing an email or doing anything else on your computer, is preserved and then transmitted to somebody else. Yes,
 
 [00:59:38] Kevin Mitnick:  
-Absolutely. It's like a it's like a wiretap. So every every keystroke you do, if you're an AOL instant messenger, if you're sending an email, signing on to your online bank, every keystroke you type is simply captured and it's emailed to a drop email address, a dead drop as they call it, and you know it could be a free Yahoo or Hotmail account or a Gmail account.
+Absolutely. It's like a wiretap. So every every keystroke you do, if you're an AOL instant messenger, if you're sending an email, signing on to your online bank, every keystroke you type is simply captured and it's emailed to a drop email address, a dead drop as they call it, and you know it could be a free Yahoo or Hotmail account or a Gmail account.
 
 [01:00:01] Art Bell:  
 All right. Would you differentiate for me, please? Somebody Harold sends an email that says, " Hey Art, I've noticed just about everything on the web nowadays installs what's called a data miner to slow down our computers by running in the background, even logging offline. Some are even breaking my AdAware remover that is hardened against such attacks. I wonder, is there ever going to be a cure? Now, is a data miner like a key? Well,
@@ -1100,7 +1100,7 @@ Oh, thank you, Art.
 I'm getting a lot of requests via Fast Blast. You know, I have the computer thing. You probably hacked into it by now. Know what they are?
 
 [01:30:20] Kevin Mitnick:  
-I don't do that anymore. But hey, I actually get paid to hack these days. So now I, you know, what I used to do illegally for the for the intellectual challenge and pursuit of knowledge and thrill. Now I actually it's a business because companies hire me to test for their security failures. You know, banks and even even some U.S. government agencies. So it's quite interesting that you can take a skill for which you can get into trouble and now actually do something that that benefits the community and also is as challenging and making living from it.
+I don't do that anymore. But hey, I actually get paid to hack these days. So now I, you know, what I used to do illegally for the intellectual challenge and pursuit of knowledge and thrill. Now I actually it's a business because companies hire me to test for their security failures. You know, banks and even even some U.S. government agencies. So it's quite interesting that you can take a skill for which you can get into trouble and now actually do something that that benefits the community and also is as challenging and making living from it.
 
 [01:30:57] Art Bell:  
 Okay, we'll get back to social engineering in a second. I do want to ask, sort of as we go along. I mean, this is a very relevant question. Hydro zero five zero three from Portland, Oregon, wants to know: Ask Kevin Art, would you please about Wi-Fi hacking and war driving and accessing unsecured networks? Very popular these days. I must tell you, Kevin, I have friends who war drive. so all those
@@ -1118,13 +1118,13 @@ Well, I mean with the ubiquitous wireless connectivity these days, especially wi
 There are literally tens of thousands, hundreds of thousands, millions. What
 
 [01:32:29] Kevin Mitnick:  
-I would say, hundreds of thousands. I mean, and we're not talking just in the United States, are we? I've been traveling all around the world doing speeches on security, and in most of these, even even in Asia, there's again, there people are running businesses are running open wireless networks, and once you're on the wireless network, once you associate with a wireless network, in most cases, you're behind the company's firewall, so it's as if you could walk into the company premises and plug in your laptop into their into their network, and it's pretty scary. And even if you're using encryption, they have a thing called WEP, which is like a privacy equivalency. It's supposed to encrypt your communications to safeguard your data. And
+I would say, hundreds of thousands. I mean, and we're not talking just in the United States, are we? I've been traveling all around the world doing speeches on security, and in most of these, even even in Asia, there's again, there people are running businesses are running open wireless networks, and once you're on the wireless network, once you associate with a wireless network, in most cases, you're behind the company's firewall, so it's as if you could walk into the company premises and plug in your laptop into their network, and it's pretty scary. And even if you're using encryption, they have a thing called WEP, which is like a privacy equivalency. It's supposed to encrypt your communications to safeguard your data. And
 
 [01:33:19] Art Bell:  
 Is 128 bit encryption safe? No,
 
 [01:33:23] Kevin Mitnick:  
-Not using WEP because of the no because of the implementation of the protocol because of a flaw in the implementation. It basically takes an attacker to capture a number of packets, and once a certain number of packets are captured, let's say over a usual time period of six hours, basic you know with a with a program called Etherial or Ethereal was another way of saying it.
+Not using WEP because of the no because of the implementation of the protocol because of a flaw in the implementation. It basically takes an attacker to capture a number of packets, and once a certain number of packets are captured, let's say over a usual time period of six hours, basic you know with a program called Etherial or Ethereal was another way of saying it.
 
 [01:33:46] Unknown Speaker 3:  
 Yes.
@@ -1871,7 +1871,7 @@ Hey,
 Hi, TJ.
 
 [02:15:47] Caller 7 (TJ):  
-I had a question about Internet Explorer. I've been using I've been using Firefox for about six months now, and it's such a it's such a great browser. It just blows Explorer out of the water. I have two part question. My first part was: Is it possible that Microsoft might have made Explorer vulnerable deliberately? And secondly, well,
+I had a question about Internet Explorer. I've been using I've been using Firefox for about six months now, and it's such a great browser. It just blows Explorer out of the water. I have two part question. My first part was: Is it possible that Microsoft might have made Explorer vulnerable deliberately? And secondly, well,
 
 [02:16:10] Art Bell:  
 No one at a time. Answer.
@@ -2018,7 +2018,7 @@ Yeah. Most, like I said, most of the white hat hackers. I mean, even they have t
 You mean they have not upheld their promises?
 
 [02:22:28] Kevin Mitnick:  
-Well, what? I even know about five or six of them that are convicted felons. You know, they were convicted of computer-related crimes, but they simply do not disclose that to get the certification. But the truth of the matter is, a lot of a lot of people that are from the old school, and I don't mean hackers in the sense of writing worms and viruses and stealing credit card numbers and and in doing really malicious stuff. But I'm purely talking in the sense of unauthorized access.
+Well, what? I even know about five or six of them that are convicted felons. You know, they were convicted of computer-related crimes, but they simply do not disclose that to get the certification. But the truth of the matter is, a lot of people that are from the old school, and I don't mean hackers in the sense of writing worms and viruses and stealing credit card numbers and and in doing really malicious stuff. But I'm purely talking in the sense of unauthorized access.
 
 [02:22:55] Art Bell:  
 Mm-hmm.
@@ -2153,7 +2153,7 @@ No, you're absolutely correct.
 Okay.
 
 [02:26:52] Kevin Mitnick:  
-Because you know you could have someone that skims it at a restaurant and using it over or using now. Of course, the vulnerability is that a lot of these e-commerce sites store, especially if they're doing any type of reoccurring billing, they'll store your credit card in their database, and if their and if their system is compromised by a group of Russian hackers and they steal the database, they have they have your number.
+Because you know you could have someone that skims it at a restaurant and using it over or using now. Of course, the vulnerability is that a lot of these e-commerce sites store, especially if they're doing any type of reoccurring billing, they'll store your credit card in their database, and if their system is compromised by a group of Russian hackers and they steal the database, they have they have your number.
 
 [02:27:16] Art Bell:  
 Yeah, yeah, yeah. But that, but what I'm trying to point out is that would happen anyway. I mean-
@@ -2312,7 +2312,7 @@ To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The fir
 Worldwide on the internet, indeed. The internet a subject all by itself, really, in a lot of ways. Kevin Mitnick is my guest. Kevin is a reformed, as I mentioned earlier, very nearly angelic figure who now helps out corporations and poor people protect themselves against the evil black hatted doers of wrong. We'll be right back. We will be back to Kevin Mitnick in just one moment tomorrow night. I'm going to do something a little bit different, even though it's going to be an open line session, which means you can really talk about anything you want to. I am going to begin the show by sort of laying out the situation with regard to energy, America, and energy in the world, and energy and where we are right now, and what I think is about to happen. And so, give it a little bit of thought yourself tonight. In fact, if you have anything specific to offer in this area, I'm available by email. Two email addresses to get to me: artbell at aol dot com or artbell at mindspring dot com. Either one of those two will reach me. So, if you have something specific with regard to this energy emergency time that I think we're about to enter, you're welcome to email me, twix now and then. And if you want to include a phone number, perhaps I'll get you on the air. It will be an open line night, but believe me, that's going to be one subject I'm going to open up right at the beginning. Kevin, you're back on the air again with a first-time caller line. Hi.
 
 [02:36:39] Caller 13:  
-Hello. Hello. Yeah, I was calling actually about a topic that is sort of unique to the internet called massive multiplayer games. I don't know if he's heard of this or not, but what they are is there's multiple millions of people that actually play these games all around the world. They actually subscribe to them. It's almost like a virtual reality type of thing where people actually become addicted. And matter of fact, I got a friend that's been playing for six years and he's lost his job over the over the game.
+Hello. Hello. Yeah, I was calling actually about a topic that is sort of unique to the internet called massive multiplayer games. I don't know if he's heard of this or not, but what they are is there's multiple millions of people that actually play these games all around the world. They actually subscribe to them. It's almost like a virtual reality type of thing where people actually become addicted. And matter of fact, I got a friend that's been playing for six years and he's lost his job over the game.
 
 [02:37:08] Art Bell:  
 Wow.

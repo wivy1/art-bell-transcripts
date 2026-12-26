@@ -221,7 +221,7 @@ Yep.
 And then what you got? You got Juan Carlos, the king of Spain.
 
 [00:26:23] Art Bell:  
-If I were to if I were to open a Bin Laden line, I would get, I'll bet you an entire string. If I had time tonight, I'd prove it to you. I'd get all kinds of Bin Ladens.
+If I were to open a Bin Laden line, I would get, I'll bet you an entire string. If I had time tonight, I'd prove it to you. I'd get all kinds of Bin Ladens.
 
 [00:26:35] Caller 3:  
 Well, you know how Clinton had well, you know like the country ain't going to take him down because the economy's good. You know people ain't going to judge him. Well, I think Mr. Bin Laden's going to get judged.

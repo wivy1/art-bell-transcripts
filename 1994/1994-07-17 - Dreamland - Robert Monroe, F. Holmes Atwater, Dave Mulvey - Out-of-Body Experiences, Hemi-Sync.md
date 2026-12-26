@@ -182,7 +182,7 @@ Well, I tried the very simple things, obviously at first, and that is going thro
 Ah,
 
 [00:19:16] Robert Monroe:  
-It's even because I no longer had the fear. But I gradually began to expand it, and my main key in the in the early era was to get stuff I could verify, such as go to some person's house and visit with them and try to make some kind of appearance or get information and bring it back.
+It's even because I no longer had the fear. But I gradually began to expand it, and my main key in the early era was to get stuff I could verify, such as go to some person's house and visit with them and try to make some kind of appearance or get information and bring it back.
 
 [00:19:40] Art Bell:  
 Were you able to do that?
@@ -687,7 +687,7 @@ All right.
 When your time comes and you pass, what will happen to the Monroe Institute, and will the work continue?
 
 [01:02:06] Robert Monroe:  
-That is very specifically in has been set up to do to do that. There's much too many people involved in it, not just here, but as you said, worldwide. I can give you a number of illustrations, but it is being set up so that it will it will have a support system to continue well into the into the 21st century.
+That is very specifically in has been set up to do to do that. There's much too many people involved in it, not just here, but as you said, worldwide. I can give you a number of illustrations, but it is being set up so that it will it will have a support system to continue well into the 21st century.
 
 [01:02:37] Art Bell:  
 Well, that's wonderful to hear, and I know a lot of people have wondered about it. If we could, Mr. Monroe, very quickly, let's try and begin to take a couple of calls here on our toll-free line. You're on the air with Robert Monroe.
@@ -1088,7 +1088,7 @@ I had a experience a couple years ago where I was sitting outside in the morning
 Yes, it is, isn't it?
 
 [01:24:12] Caller 8:  
-Being totally free, just floating. I went out to a to a point where I could recognize all the stars and the constellations. Then I got to the point where I couldn't recognize anything. I looked back and I couldn't see our sun anymore. I kept going to a point, and then I really started getting frightened. Then.
+Being totally free, just floating. I went out to a point where I could recognize all the stars and the constellations. Then I got to the point where I couldn't recognize anything. I looked back and I couldn't see our sun anymore. I kept going to a point, and then I really started getting frightened. Then.
 
 [01:24:29] Robert Monroe:  
 Yes, I know. We got into that, and when that's why I say we finally figured out how to cure that fear of being not where you knowing where you are.

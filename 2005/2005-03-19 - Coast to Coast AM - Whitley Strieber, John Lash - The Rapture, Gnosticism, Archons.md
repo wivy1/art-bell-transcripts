@@ -1036,7 +1036,7 @@ And what do we have today? A war on what?
 We have a war on terror that may be greatly an error.
 
 [01:42:07] Art Bell:  
-God, that was good, John. Okay, you want to you want to take off with that one? A war on terror that may be greatly an error.
+God, that was good, John. Okay, you want to take off with that one? A war on terror that may be greatly an error.
 
 [01:42:20] John Lash:  
 Well, I'm going to take a little stretch here for a minute, just see if this extrapolation, you know, is valid for you. One of the things that we have observed. I'm just going to talk about something that we observe in our world today, okay?

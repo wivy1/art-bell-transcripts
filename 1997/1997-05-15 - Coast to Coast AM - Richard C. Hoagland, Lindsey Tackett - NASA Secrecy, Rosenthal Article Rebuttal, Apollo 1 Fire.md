@@ -252,7 +252,7 @@ He was totally uninterested in talking to Tom.
 Didn't want to talk to.
 
 [00:34:12] Richard C. Hoagland:  
-He said categorically, "I don't want to talk to Tom. I I just want to talk to you. I don't care about what Van Flandern thinks." And his typewriter was going in the background, and he was taking down, you know, quotes as I was speaking about the larger context of the problem. Namely, there's an interesting scientific This set of observations could define where the Tom's model is correct. Why don't we have Hubble data? And he took all that down, and it was reduced, as you saw in the in the recycled version of the story, to one paragraph, where I basically was talking about the infrared camera and how it could have given us good good information. But he did not want to talk to a key principal on the issue of the science. Yet he's talking with NASA about what should be a scientific problem.
+He said categorically, "I don't want to talk to Tom. I I just want to talk to you. I don't care about what Van Flandern thinks." And his typewriter was going in the background, and he was taking down, you know, quotes as I was speaking about the larger context of the problem. Namely, there's an interesting scientific This set of observations could define where the Tom's model is correct. Why don't we have Hubble data? And he took all that down, and it was reduced, as you saw in the recycled version of the story, to one paragraph, where I basically was talking about the infrared camera and how it could have given us good good information. But he did not want to talk to a key principal on the issue of the science. Yet he's talking with NASA about what should be a scientific problem.
 
 [00:35:00] Art Bell:  
 Nor nor did he attempt to talk to any of the principals before the initial article, correct?
@@ -342,7 +342,7 @@ And and what I feel is that is that not only does Santa Claus exist, but he's re
 Well, remember what my motto is.
 
 [00:41:53] Richard C. Hoagland:  
-Remember what I've been saying on our show for some time. If this physics that we've been looking at is real, you can project and predict that as the months and years unfold, people are going to wake up. There's going to be more and more questioning. The Rosenthals of the world cannot just write whatever they want and have people just roll over and accept it. And we're seeing that in all kinds of other so-called real-world examples. Not the least of which is the events going on around the trial in Oklahoma and Denver regarding Oklahoma City. I was struck today by something so incongruous that it really is making me look at this in a different light. It turns out that the FBI, the lab that of course is going to be vilified by the by the defense, reported today, if I'm if I'm remembering correctly, it's been a busy day on our front. That there are no fingerprints of McVeigh on any of the documents or the key or the truck. That's
+Remember what I've been saying on our show for some time. If this physics that we've been looking at is real, you can project and predict that as the months and years unfold, people are going to wake up. There's going to be more and more questioning. The Rosenthals of the world cannot just write whatever they want and have people just roll over and accept it. And we're seeing that in all kinds of other so-called real-world examples. Not the least of which is the events going on around the trial in Oklahoma and Denver regarding Oklahoma City. I was struck today by something so incongruous that it really is making me look at this in a different light. It turns out that the FBI, the lab that of course is going to be vilified by the defense, reported today, if I'm if I'm remembering correctly, it's been a busy day on our front. That there are no fingerprints of McVeigh on any of the documents or the key or the truck. That's
 
 [00:42:54] Art Bell:  
 Correct.
@@ -417,7 +417,7 @@ No way, and he had no way. And what I find really interesting is he never asked.
 Well, that's a very good point. Very good point. All right, you spoke with Mr. Rosenthal one time after the initial story broke.
 
 [00:53:24] Richard C. Hoagland:  
-Well, after the BBC called me, I of course picked up the phone and I called Rosenthal, and I was rather surprised that he answered the phone. We had about a half hour conversation. Harry seems to talk in half hour chunks of time. He claimed he had to rush off to his to his wedding that night, so I, you know, obviously didn't want to press the point. And he didn't want to talk to Tom. He didn't want to talk about the science. He said, "I'm not competent to talk about the science." So my question, parenthetically, is, then why is he writing this at all?
+Well, after the BBC called me, I of course picked up the phone and I called Rosenthal, and I was rather surprised that he answered the phone. We had about a half hour conversation. Harry seems to talk in half hour chunks of time. He claimed he had to rush off to his wedding that night, so I, you know, obviously didn't want to press the point. And he didn't want to talk to Tom. He didn't want to talk about the science. He said, "I'm not competent to talk about the science." So my question, parenthetically, is, then why is he writing this at all?
 
 [00:53:50] Art Bell:  
 Indeed.
@@ -549,7 +549,7 @@ That's right, and and.
 Meaning he asked NASA for the very worst faxes
 
 [00:59:13] Lindsey Tackett:  
-That you. That's right. He asked. His exact words were, I wanted, I wanted the absolute, the most tirating, rampaging. Whatever the way he wanted, that he wanted the worst of the bunch. And his exact words were, NASA gave me about two dozen of the of the best ones that they could find. Worst. Well, he said best, the best ones that they could find.
+That you. That's right. He asked. His exact words were, I wanted, I wanted the absolute, the most tirating, rampaging. Whatever the way he wanted, that he wanted the worst of the bunch. And his exact words were, NASA gave me about two dozen of the best ones that they could find. Worst. Well, he said best, the best ones that they could find.
 
 [00:59:34] Art Bell:  
 His language translating to the most irate.
@@ -720,7 +720,7 @@ I don't remember his military rank.
 All right,
 
 [01:10:43] Richard C. Hoagland:  
-I do know that he was an astronaut. Right. Who who was at one point on the fast track to becoming Chairman of the Joint Chiefs of Staff. This is not generally known, but if Cooper had minded his P's and Q's, right, if he'd not, you know, sponsored some of the things he did at the UN in terms of Decision Four Seventy Eight and all that. In fact, in the in the seventies, he would have ultimately wound up, or probably as Chairman of the Joint Chiefs.
+I do know that he was an astronaut. Right. Who who was at one point on the fast track to becoming Chairman of the Joint Chiefs of Staff. This is not generally known, but if Cooper had minded his P's and Q's, right, if he'd not, you know, sponsored some of the things he did at the UN in terms of Decision Four Seventy Eight and all that. In fact, in the seventies, he would have ultimately wound up, or probably as Chairman of the Joint Chiefs.
 
 [01:11:10] Art Bell:  
 That's right. I'll be damned! I didn't know that. So anyway, what did Mr. Rosenthal have to have to say about Gordon Cooper?
@@ -759,7 +759,7 @@ What he wanted was the very worst tirades, the nut sounding cases. That's right.
 To take violent action and all that business. And I I just I couldn't believe it. This man is supposed to not even report, but he's supposed to not even put a slant on it. He's supposed to take both. Remember the good old days when people would call, well say Richard C. Hoagland for example, a reporter would call you if he's going to use your name or whatever, and make sure that that he had both sides of Right. This man, not he didn't. He not only did not have both sides of the story, he didn't even have the full story of NASA because he didn't he didn't know anything about. And then I asked him about astronaut O'Neill, and and that's when that was nearing the end of the conversation because I was I was getting him into a corner that that he didn't that he didn't want to be in because all these and I and I asked him well if you don't believe me, Mr. Rosenthal, then I said I said then you then you can do your homework and you can go and check it out for yourself, and and there's a lot more that I've skipped, but that's pretty much how it ended. And then I said, well thank you for your time, and and I hope that eventually you can come to understand that there's more than NASA's side to the story, and that's what fair journalism is all about, and that's how it pretty much ended.
 
 [01:15:58] Art Bell:  
-So, the long and short of it is, he wanted a specific set of faxes so that he could tell a story in a in a very specific way, not not a story objectively written.
+So, the long and short of it is, he wanted a specific set of faxes so that he could tell a story in a very specific way, not not a story objectively written.
 
 [01:16:12] Lindsey Tackett:  
 That's right.
@@ -1055,7 +1055,7 @@ Because everything else came out. The project manager, Stormy-I forget his-Harri
 I'm comfortable with all of that, but that that implies a technical screw up.
 
 [01:46:05] Richard C. Hoagland:  
-The point is that the that the report of the Borman committee and the NASA investigation and the Senate investigation and the House investigation literally named names as to individuals and institutions that were at at blame. At blame? Yeah, I blame.
+The point is that the report of the Borman committee and the NASA investigation and the Senate investigation and the House investigation literally named names as to individuals and institutions that were at at blame. At blame? Yeah, I blame.
 
 [01:46:23] Art Bell:  
 All right, that's her. I blame. But look, murder murder is a strong word, Richard.
@@ -1409,7 +1409,7 @@ All right. Do you get that? I I can barely hear you. Okay. One quick thing. At t
 All right, all right. We don't have time for any more. I'll follow up. You get me the information. We'll go from there. Here's the fax for you, Richard, from Mike in Indiana. Art, please ask Richard if he thinks the Challenger accident was sabotage as well.
 
 [02:09:11] Richard C. Hoagland:  
-Well, I have not investigated Challenger, and you know, I mean, if I were to even voice an opinion, it would simply be an opinion. There was an exhaustive study. Again, Richard Feynman, the Nobel laureate for physics, had this extremely elegant demonstration with the with the caulking compound, the so-called O-rings, in the ice water in the in the glass.
+Well, I have not investigated Challenger, and you know, I mean, if I were to even voice an opinion, it would simply be an opinion. There was an exhaustive study. Again, Richard Feynman, the Nobel laureate for physics, had this extremely elegant demonstration with the caulking compound, the so-called O-rings, in the ice water in the glass.
 
 [02:09:36] Art Bell:  
 Yes.

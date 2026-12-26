@@ -242,7 +242,7 @@ They were seeing some very strange lights, and they didn't believe they were air
 That would get your attention.
 
 [00:10:53] Robert Salas:  
-Yes, it was hovering there. It was glowing red. He later told me it was somewhat disc shaped, but he had a hard time getting a definite outline of the of the object. But it was very frightening. One of the guards either an approach approaching it or trying to get away from it, was injured.
+Yes, it was hovering there. It was glowing red. He later told me it was somewhat disc shaped, but he had a hard time getting a definite outline of the object. But it was very frightening. One of the guards either an approach approaching it or trying to get away from it, was injured.
 
 [00:11:19] Art Bell:  
 Oh.
@@ -412,7 +412,7 @@ Yes.
 What what did they what did they tell you? In other words, did they say, "Look here, keep your mouth shut," or the equivalent thereof, or what did they say?
 
 [00:22:28] Robert Salas:  
-Yes, it was classified. The, the by the way, the when we debriefed to our commander, he was just as shocked as we are. We were at the at the incident. So I know it was not a an exercise of any kind. We lost to alert at least fifteen weapons. And that would not have and that would not have been an exercise. I mean, we would not have have deliberately been unable to launch ten of our nuclear missiles just for some exercise. So, and we were never we never briefed or debriefed actually on anything that happened after that regarding this incident. But yes, it was classified.
+Yes, it was classified. The, the by the way, the when we debriefed to our commander, he was just as shocked as we are. We were at the incident. So I know it was not a an exercise of any kind. We lost to alert at least fifteen weapons. And that would not have and that would not have been an exercise. I mean, we would not have have deliberately been unable to launch ten of our nuclear missiles just for some exercise. So, and we were never we never briefed or debriefed actually on anything that happened after that regarding this incident. But yes, it was classified.
 
 [00:23:24] Art Bell:  
 So the great cone of silence descended after your debriefing.
@@ -556,7 +556,7 @@ Yeah. This is the just one paragraph, the only paragraph that mentions anything 
 Well, how do you how do you account for that? In other words, people did see them.
 
 [00:33:40] Robert Salas:  
-Absolutely. And so this is just a plain indication that the Air Force was covering this whole thing up, even even in it. And this document was classified, and even in this classified document, they were covering up the fact that many many airmen saw these UFOs, and these UFOs were reported to us officers in the in the capsules, and we reported them to our commanders, and at no time were were our stories disproven in any way. So, what else can I say?
+Absolutely. And so this is just a plain indication that the Air Force was covering this whole thing up, even even in it. And this document was classified, and even in this classified document, they were covering up the fact that many many airmen saw these UFOs, and these UFOs were reported to us officers in the capsules, and we reported them to our commanders, and at no time were were our stories disproven in any way. So, what else can I say?
 
 [00:34:20] Art Bell:  
 Yeah. All right. Another avenue of underlining what you've said here would be to get some of the others to come forward.
@@ -688,7 +688,7 @@ Exactly. I was hand at the time. I was handed it. I was not told that there was 
 And
 
 [00:43:00] Robert Kaminski:  
-They found nothing. The only thing they could find that would even come close to explaining any kind of a of a abnormality was the power line leading into one of the transformers and the commercial line outside of the site. It wasn't even inside the site.
+They found nothing. The only thing they could find that would even come close to explaining any kind of a abnormality was the power line leading into one of the transformers and the commercial line outside of the site. It wasn't even inside the site.
 
 [00:43:18] Art Bell:  
 Right.

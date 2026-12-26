@@ -575,7 +575,7 @@ Wow.
 [00:40:15] Peter Davenport:  
 Shenandoah County. Just days prior, we were getting calls almost nightly from Shenandoah, Libby, Montana Police Department, Leavenworth, the, the Washington State Patrol. Just last week, I got a call from the research branch of the California Highway Patrol in Sacramento. Very nice young woman down there called to request information from us. They apparently are trying to put together a plan in California for how they should report UFO sightings. But the law enforcement has been very cooperative. They've been very good.
 
-I took a call on the seventh of October from Landisville, New Jersey, straight south of Philadelphia. It's west of Ocean City. On the third, 1 a.m. I happen to remember these times and dates. At 1 a.m. on Monday morning, the third of October, two police officers from the Landisville Police Department were out on patrol in a in a cruiser, a car. They saw two very bright lights, stunningly bright lights, apparently pointed at them to some degree. They were intrigued by that. They thought it was an aircraft that was very low, perhaps in distress.
+I took a call on the seventh of October from Landisville, New Jersey, straight south of Philadelphia. It's west of Ocean City. On the third, 1 a.m. I happen to remember these times and dates. At 1 a.m. on Monday morning, the third of October, two police officers from the Landisville Police Department were out on patrol in a cruiser, a car. They saw two very bright lights, stunningly bright lights, apparently pointed at them to some degree. They were intrigued by that. They thought it was an aircraft that was very low, perhaps in distress.
 
 [00:41:27] Art Bell:  
 Sure.
@@ -817,7 +817,7 @@ Wichita, Kansas.
 All right, go ahead.
 
 [00:59:30] Caller 7:  
-And I know what the - I know what the UFOs are.
+And I know what the UFOs are.
 
 [00:59:34] Art Bell:  
 What?

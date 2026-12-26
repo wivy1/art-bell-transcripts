@@ -885,7 +885,7 @@ Oh, this is true, and that can speed up the flow considerably.
 Yes.
 
 [01:27:09] Andrew Karam:  
-So it's possible. One of the reasons why they chose the place where they did is to try to maximize the distance that the water has to go, and then still to have to dissolve through the container to dissolve the waste out, and then reach the water table, then flow from there. And obviously, it's possible. The question is over what time frame will that happen, and it could be thousands of years. It could be hundreds of thousands of years, but if there were a catastrophe, it could also be centuries. Yeah. There's a lot of there's a lot of unknowns there.
+So it's possible. One of the reasons why they chose the place where they did is to try to maximize the distance that the water has to go, and then still to have to dissolve through the container to dissolve the waste out, and then reach the water table, then flow from there. And obviously, it's possible. The question is over what time frame will that happen, and it could be thousands of years. It could be hundreds of thousands of years, but if there were a catastrophe, it could also be centuries. Yeah. There's a lot of unknowns there.
 
 What I would say, and if I were living there, and I know that that's an if and it's easy to say from here in New York, but if I were living there, I don't think that it's likely that it would happen in my lifetime or my children's lifetime. I strongly doubt that it would happen within my grandchildren or great grandchildren's lifetime. But when you get out into the tens or hundreds of thousands of years, I would say that it's possible. But again, that's where I would hate to have to assign odds. I could not say if it's 1% chance, 0.1% chance, 5% or whatever. I couldn't give an odds to it.
 
@@ -1736,7 +1736,7 @@ Well, as the water is being poured on and drained into the ocean, or they have s
 I mean, they're storing the water in these big tanks. It's my understanding. Is that correct, Doctor?
 
 [02:23:25] Andrew Karam:  
-Yeah, they. Well, first of all, they are keeping they're keeping the core covered, and they're trying to do their best. Well, and they are removing the waste heat from it. Some of the water is leaking back out into the groundwater, and that's still flowing towards the ocean. That's one of the reasons why they were, or why they wanted to put in the ice wall that we talked about earlier. Some of the water is being pumped out and it's put in these containers, and some of those containers have been found to be leaking. So they are having some releases of the radioactivity into the environment, and as I said before, it's not it's not an ideal situation. It's certainly not what anybody wants.
+Yeah, they. Well, first of all, they are keeping they're keeping the core covered, and they're trying to do their best. Well, and they are removing the waste heat from it. Some of the water is leaking back out into the groundwater, and that's still flowing towards the ocean. That's one of the reasons why they were, or why they wanted to put in the ice wall that we talked about earlier. Some of the water is being pumped out and it's put in these containers, and some of those containers have been found to be leaking. So they are having some releases of the radioactivity into the environment, and as I said before, it's not an ideal situation. It's certainly not what anybody wants.
 
 [02:24:04] Art Bell:  
 I don't think of it as ideal.

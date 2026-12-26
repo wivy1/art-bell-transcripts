@@ -197,7 +197,7 @@ And
 maybe maybe a lot of this news is going to be broken to us slowly, not all at once.
 
 [00:27:51] Caller 4:  
-Okay. And do you think that maybe he's working, still working for the government in a in a way that he would try to dissuade us from looking up there, even looking at what's up there?
+Okay. And do you think that maybe he's working, still working for the government in a way that he would try to dissuade us from looking up there, even looking at what's up there?
 
 [00:28:07] Art Bell:  
 Well, we'll find out.
@@ -577,7 +577,7 @@ Oh yes.
 Great. I'm glad you liked it.
 
 [00:47:28] Art Bell:  
-Oh, absolutely! I'd go in a second. I'd go in a second. Thank you very much. Sure, I'd go in a second. You know, but that's me. Oh, you bet. Would it be worth it? A few days cooped up in a in a spaceship with no gravity? Would it be worth it? Oh, hell yes! I would do it in a second. I'd do it in a second. Especially at my age, maybe a young person would think harder about it. I don't know. I can't imagine it. There are though a lot of people who wouldn't even think about it. I I I would just I wouldn't hesitate for a second. People risked their lives, given the odds, with the record they had, for much less. And even though we're going to get Dr. Mitchell's words this morning about what it was like on the moon, I guess there are no words that would do justice to actually being there. Are there? First time caller line, you're on the air.
+Oh, absolutely! I'd go in a second. I'd go in a second. Thank you very much. Sure, I'd go in a second. You know, but that's me. Oh, you bet. Would it be worth it? A few days cooped up in a spaceship with no gravity? Would it be worth it? Oh, hell yes! I would do it in a second. I'd do it in a second. Especially at my age, maybe a young person would think harder about it. I don't know. I can't imagine it. There are though a lot of people who wouldn't even think about it. I I I would just I wouldn't hesitate for a second. People risked their lives, given the odds, with the record they had, for much less. And even though we're going to get Dr. Mitchell's words this morning about what it was like on the moon, I guess there are no words that would do justice to actually being there. Are there? First time caller line, you're on the air.
 
 [00:48:40] Art Bell:  
 Hi.
@@ -601,7 +601,7 @@ Ed Mitchell and Alan Shepard, when they were descending, their landing radar was
 You're saying when they were headed down to the moon, the landing radar was out.
 
 [00:48:58] Caller 13 (Dale):  
-It was non-functional. It turned out to be it was just locked up. They got it working again before their before their limit. But it was out when they were going down, and there was a point in time when they were not supposed to land if it didn't come on. And of course, it came on. I was just curious if the if he had any insight on that.
+It was non-functional. It turned out to be it was just locked up. They got it working again before their limit. But it was out when they were going down, and there was a point in time when they were not supposed to land if it didn't come on. And of course, it came on. I was just curious if the if he had any insight on that.
 
 [00:49:16] Art Bell:  
 Would you had you been on that mission? I mean, to get that far, to be in the LM, and then to have the landing radar fail. If I mean, you're halfway down or whatever. Would you keep going? Would you say sorry, Houston? Missed that transmission. Me?
@@ -1473,7 +1473,7 @@ Down to within feet or so. We knew where we were within 10, 15 yards, but not wi
 A lot of people thought the early Apollo missions might, you know, when the LM came down, might go sinking into the moon dust, and there was going to be a great deal of moon dust there. Yeah. A lot of people thought that.
 
 [01:40:23] Edgar Mitchell:  
-Well, there was a great deal of moon dust. It just turned out it was, it compacted very nicely, and the big pads we had on the on the bottom of the of the struts cushioned it very nicely, and we didn't sink in.
+Well, there was a great deal of moon dust. It just turned out it was, it compacted very nicely, and the big pads we had on the bottom of the struts cushioned it very nicely, and we didn't sink in.
 
 [01:40:37] Art Bell:  
 All right. Let me try this one on you. It's a fax. I have several. Regarding your appearance on Dateline, NBC's Dateline, a few minutes into the interview, if you had missed it, you would have missed the commentator's remark that Dr. Mitchell returned from the moon with a couple of secrets. So, if he's unable or unwilling to corroborate Richard C. Hoagland's work-and we'll get to that later-I'd like to know if it's true that there are some secrets. Is there-is there anything, any secret that you learned that you still are unable to discuss?
@@ -1631,7 +1631,7 @@ Not really exceed the speed of light, but but it would appear that one is exceed
 Is this a theory that embraces virtually folding, sort of folding space, so that you, in effect, jump from point to point?
 
 [01:56:22] Edgar Mitchell:  
-No, that is the wormholes or tunneling approach. No, this goes right to the very definition of what is the speed of light, and it's the electrical and magnetic permea. It's associated with the electric magnetic permeability of the of the medium, and if you can modify that, then you could modify the apparent speed of light. But it's very far out. There's just a few papers been written on it, and it's being looked at at this point. But it holds some promise from a from a scientific point of view. Very, very hard nosed approach to it.
+No, that is the wormholes or tunneling approach. No, this goes right to the very definition of what is the speed of light, and it's the electrical and magnetic permea. It's associated with the electric magnetic permeability of the medium, and if you can modify that, then you could modify the apparent speed of light. But it's very far out. There's just a few papers been written on it, and it's being looked at at this point. But it holds some promise from a scientific point of view. Very, very hard nosed approach to it.
 
 [01:57:00] Art Bell:  
 All right. One of the things that Richard C. Hoagland may not be so far out on, and that you may wish to comment on, is he talks about a new type of physics that seems to sound a lot like what Tesla worked on, that that seems to relate to something you've talked about, this zero point energy.
@@ -1811,7 +1811,7 @@ One of the producers, he does a marvelous job. He also did the Indiana Jones ser
 Well, there there is certainly a lot suddenly happening. Your statements, those that are going to be interestingly made May seventh, which is the date your book is coming out, I know by by Gordon Cooper, on Paranormal Borderline, apparently some incredible statements coming. I don't have a full text, but the people that do have told me they're amazing statements, and a lot of people would say the things you have said, that Gordon Cooper will say, and others, are all leading up to something. That it's a slow sort of preparation. That's the way people feel, and that motion pictures are adding to that. You know, Independence Day coming up, the big movie, the whole thing. That all of this is leading to a sort of crescendo of information when there'll be some big revelation. Do you think that may be?
 
 [02:13:08] Edgar Mitchell:  
-Well, we're in an evolutionary universe. This is a major point I make in the book. We're evolving. We're continuously changing. We're continuously innovating. And what I believe is happening is that on our Earth, evolution is coming under our conscious control. And as a result, it's a it's a new order of things. It's a new paradigm for the way we operate. In other words, the future of Earth is in our hands.
+Well, we're in an evolutionary universe. This is a major point I make in the book. We're evolving. We're continuously changing. We're continuously innovating. And what I believe is happening is that on our Earth, evolution is coming under our conscious control. And as a result, it's a new order of things. It's a new paradigm for the way we operate. In other words, the future of Earth is in our hands.
 
 [02:13:34] Art Bell:  
 All right, Doctor. Hold it right there. That's a good place to hold it. We'll be back following the news at the top of the hour. My guest is Apollo 14 astronaut Doctor Edgar Mitchell. Yes, we will get phone lines open. Stay right there.
@@ -2178,7 +2178,7 @@ Buzz Aldrin on Larry King Show.
 Very good.
 
 [02:49:04] Caller 28 (Matt):  
-About a year ago. Anyway, I don't really have a question per se, other than just a little personal experience that I had. As far as Dr. Mitchell, when you talk about you know the experience of the oneness and whatnot, back in 1988, I was standing on the shore of Jackson Lake, Grand Teton Lodge, Grand Teton Park, and it was a perfectly smooth lake on a on a cloudless, beautiful night. And I was standing there; the whole lake was like a mirror. And all of a sudden, I'm getting this. It's really hard to explain. It's like you said, but if you if you do experience it, you'll never forget it.
+About a year ago. Anyway, I don't really have a question per se, other than just a little personal experience that I had. As far as Dr. Mitchell, when you talk about you know the experience of the oneness and whatnot, back in 1988, I was standing on the shore of Jackson Lake, Grand Teton Lodge, Grand Teton Park, and it was a perfectly smooth lake on a cloudless, beautiful night. And I was standing there; the whole lake was like a mirror. And all of a sudden, I'm getting this. It's really hard to explain. It's like you said, but if you if you do experience it, you'll never forget it.
 
 [02:49:43] Edgar Mitchell:  
 That's exactly the point. The experience is sometimes ineffable, but once you have experienced it, you never forget it, and it's very hard sometimes to explain to someone else unless they've had the same experience. Then you don't need to explain it to them.
@@ -2782,7 +2782,7 @@ Well, all right, then you're on seventy five meters.
 There you are. We've got a lot in common then.
 
 [03:37:21] Caller 35:  
-Yeah. Let let me. I've got something to talk about to the doctor there. Boy, he hits something. This is a really interesting night, Art, and you're killing me. You keep me awake. I found out early in my teens that I was a psychic healer of sorts, and as I grew older, I discovered a lot more about it, and I did a lot of it, and I never would charge anything for it. And it got to where it was aggravating. People would call me in the middle of the night and to go take care of back pains and neck chronic problems. I'm talking about, and it kind of created some problems at home. So about 10 or 12 years ago, I just started just kind of just dropping away and and not you know more or less kind of going into denial with this thing. And I'm very careful about who I do it with now and who I take care of their problems. But I've been in 95% of the time I'm 100% effective, and about 5% of the time I'm about 95% effective. So my big question is, I don't know where this comes from, and I never would charge anything for the for the gift. I guess you'd call it. I don't know where my grandmother now was 100 Cherokee Indian, and my aunt was too, and they had all sorts of things, clairvoyance and everything else.
+Yeah. Let let me. I've got something to talk about to the doctor there. Boy, he hits something. This is a really interesting night, Art, and you're killing me. You keep me awake. I found out early in my teens that I was a psychic healer of sorts, and as I grew older, I discovered a lot more about it, and I did a lot of it, and I never would charge anything for it. And it got to where it was aggravating. People would call me in the middle of the night and to go take care of back pains and neck chronic problems. I'm talking about, and it kind of created some problems at home. So about 10 or 12 years ago, I just started just kind of just dropping away and and not you know more or less kind of going into denial with this thing. And I'm very careful about who I do it with now and who I take care of their problems. But I've been in 95% of the time I'm 100% effective, and about 5% of the time I'm about 95% effective. So my big question is, I don't know where this comes from, and I never would charge anything for the gift. I guess you'd call it. I don't know where my grandmother now was 100 Cherokee Indian, and my aunt was too, and they had all sorts of things, clairvoyance and everything else.
 
 [03:38:41] Art Bell:  
 All right, well let's ask where it does come from, Doctor. You related the experience with your mother.

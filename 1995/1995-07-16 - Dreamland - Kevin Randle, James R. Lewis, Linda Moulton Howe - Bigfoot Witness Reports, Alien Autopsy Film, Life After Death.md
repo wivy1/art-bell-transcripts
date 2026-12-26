@@ -271,13 +271,13 @@ Okay, Kevin, that difficulty for a second aside, then your view of the film.
 [00:14:59] Kevin Randle:  
 The film I found intriguing in one respect. The shape of the head, the placement of the ears, the size of the eyes all relate to the eyewitness testimony we picked up from Roswell, but the creature is much too robust from what we've been told. The hands have too many digits on them. Clearly there are six digits on the hands, and, and they're very long, slender digits. And I think the the one advantage I had over a number of other people is we could stop the film go back and look at it again, we could freeze frame it, we could study it at a leisure as opposed to when the people went over to England they just showed them the autopsy, and there it was, and that's the end of it. So I got a chance to look at the film, and I was intrigued by the long fingers.
 
-Now, I'm not a pathologist, so the autopsy, when they showed the creature laid open on the on the slab, the internal organs didn't look human. But I saw I saw no intestines. I saw no stomach. But that only means that those organs may have been already removed, so that I didn't see them. And the organs I saw, I don't recognize. It could be gallbladders and spleens and kidneys.
+Now, I'm not a pathologist, so the autopsy, when they showed the creature laid open on the slab, the internal organs didn't look human. But I saw I saw no intestines. I saw no stomach. But that only means that those organs may have been already removed, so that I didn't see them. And the organs I saw, I don't recognize. It could be gallbladders and spleens and kidneys.
 
 [00:16:04] Art Bell:  
 That may be. Dr. Milroy, the pathologist who viewed the film, suggested when he saw the skull apart that he did see a brain, though blurry. It clearly did not seem to be, he said, a human brain.
 
 [00:16:18] Kevin Randle:  
-Well, the interesting thing is I've talked to a number of doctors who've seen the stills and they've studied the stills and they said the instrumentation by the by the body is not the instrumentation you'd expect at a at an autopsy. There was a Bunsen burner in one of the photographs, and there's some test tubes, and you would think these are not things that would be there at an autopsy. The instrumentation should be different. There was no scale hanging down. The table didn't look like a normal autopsy table. It was - there were no drains or anything like that on it. So there's still some questions that have to be answered about this film. There's some intriguing aspects of it, but as I say, we've got it. We've got to look at it with a skeptical eye.
+Well, the interesting thing is I've talked to a number of doctors who've seen the stills and they've studied the stills and they said the instrumentation by the body is not the instrumentation you'd expect at a at an autopsy. There was a Bunsen burner in one of the photographs, and there's some test tubes, and you would think these are not things that would be there at an autopsy. The instrumentation should be different. There was no scale hanging down. The table didn't look like a normal autopsy table. It was - there were no drains or anything like that on it. So there's still some questions that have to be answered about this film. There's some intriguing aspects of it, but as I say, we've got it. We've got to look at it with a skeptical eye.
 
 [00:16:56] Art Bell:  
 All right, well, let's do that. I'm going to be speaking apparently with Mr. Santilli. Other than who photographed it, what else would you most like to ask Ray if you could ask him?
@@ -434,7 +434,7 @@ You're right,
 And you wouldn't be able to remember it, but that doesn't mean that you wouldn't have been there a year ago. You were there, and there's been a continuation of your consciousness since then.
 
 [00:27:47] Art Bell:  
-I know. But I've been in a in a continuous physical life.
+I know. But I've been in a continuous physical life.
 
 [00:27:50] James R. Lewis:  
 Yes. Well, you know, again, it's, it's a question of-
@@ -493,7 +493,7 @@ Yeah.
 Now, what's happening there is that is that part of the road toward a reincarnated state? Do you believe, or
 
 [00:30:51] James R. Lewis:  
-Well, no. I mean, I think what the near-death experience is, and here again, I'm talking about my own my own beliefs, which I try I try not to talk about. But I believe that that's a foretaste of what will happen when you when you finally actually do die. And and again, even a reincarnationist scheme, when you die in this lifetime, you don't immediately reincarnate into a new body, but you spend a greater or lesser time in a in a heaven world.
+Well, no. I mean, I think what the near-death experience is, and here again, I'm talking about my own my own beliefs, which I try I try not to talk about. But I believe that that's a foretaste of what will happen when you when you finally actually do die. And and again, even a reincarnationist scheme, when you die in this lifetime, you don't immediately reincarnate into a new body, but you spend a greater or lesser time in a heaven world.
 
 [00:31:26] Art Bell:  
 Okay. Well, from the stories we get, there seems to be consciousness during this whole process.
@@ -661,7 +661,7 @@ Yeah, correct. Yeah,
 And I would assume that communication at that moment, if it is possible, would be ever so more possible.
 
 [00:45:05] James R. Lewis:  
-Yeah, yeah, I think so. We're not we're not as preoccupied with what we're doing in the outer world. We're in an inner world, so that if someone on the other side of life were wanting to approach us, it would seem like the dream state would be an ideal one to try to reach them.
+Yeah, yeah, I think so. We're not as preoccupied with what we're doing in the outer world. We're in an inner world, so that if someone on the other side of life were wanting to approach us, it would seem like the dream state would be an ideal one to try to reach them.
 
 And of course, there's a the phenomenon of spiritualism, which began as a movement in nineteenth century middle middle of the nineteenth century in the in our in this country, that was built around communication with the so-called dead, and the spiritualist services that I have seen, you know, we can always be skeptics, but they're very convincing to me.
 
@@ -681,7 +681,7 @@ This person that you were talking with?
 Well, I say I've got somebody who claims that he's communicated with Houdini. That that little story aside, what's the best evidence? Has Houdini managed to get any message through, in your opinion, yet?
 
 [00:46:38] James R. Lewis:  
-Gosh, I'm trying. I don't believe. I believe that there was some sort of agreement that he made with his with his wife, if I'm if I remember the story correctly, and there was some kind of agreed upon kind of coded message.
+Gosh, I'm trying. I don't believe. I believe that there was some sort of agreement that he made with his wife, if I'm if I remember the story correctly, and there was some kind of agreed upon kind of coded message.
 
 [00:46:59] Art Bell:  
 That's right.
@@ -762,7 +762,7 @@ Yeah,
 Many levels, and you you concur with that?
 
 [00:51:52] James R. Lewis:  
-I I that's the way I tend to view things in terms of a of a spectrum, if you will, of of level.
+I I that's the way I tend to view things in terms of a spectrum, if you will, of of level.
 
 [00:52:01] Art Bell:  
 Fascinating, Doctor. Hold on just one moment. We'll be right back to you. My guest is Doctor James R. Lewis, who has written, after all, the Encyclopedia of Afterlife Beliefs and Phenomena. We'll be right back.
@@ -788,7 +788,7 @@ Do you believe it is possible for one person to put a curse on another, in effec
 Well, you thought this was going to be an easy night.
 
 [00:57:11] James R. Lewis:  
-Yes, yes, yes. Well, well, again, again, I rarely talk with personality, although I don't mind talking about this. I just, I just thought more. I'd be talking more about the beliefs and promoting the book. But I'm happy.
+Yes, yes, yes. Well, well, again, again, I rarely talk with personality, although I don't mind talking about this. I just thought more. I'd be talking more about the beliefs and promoting the book. But I'm happy.
 
 [00:57:26] Art Bell:  
 Oh, you're you look. We promote the heck out of your book because your book really it does. After all, I'm picking a lot of these subjects directly from your book.

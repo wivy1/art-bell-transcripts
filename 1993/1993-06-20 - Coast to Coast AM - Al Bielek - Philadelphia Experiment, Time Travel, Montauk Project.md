@@ -1836,7 +1836,7 @@ Publications is co-authored with Brad Steiger, released in September 1990.
 1990. Still available, still in print.
 
 [02:40:58] Caller 27:  
-Okay. Yeah, I've had some problems from the from the station regarding some involvement here, but how involved are the Russians with time and space testing?
+Okay. Yeah, I've had some problems from the station regarding some involvement here, but how involved are the Russians with time and space testing?
 
 [02:41:08] Art Bell:  
 All right, good question. Are they ahead of us? Behind us? Where are they?

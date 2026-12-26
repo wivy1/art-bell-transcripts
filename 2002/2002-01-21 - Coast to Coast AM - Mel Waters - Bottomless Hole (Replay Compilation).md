@@ -149,7 +149,7 @@ Well, my wife does work for a local university here, and you know, we've been ta
 Have you ever thought of winding it all back up again?
 
 [00:07:14] Mel Waters:  
-Well, when I let up the first 1,500 yards of line, I reeled all of that back in, and I wanted to know if I hit water down there because I thought that's a lot of that's a lot of feet.
+Well, when I let up the first 1,500 yards of line, I reeled all of that back in, and I wanted to know if I hit water down there because I thought that's a lot of feet.
 
 [00:07:31] Art Bell:  
 You bet.
@@ -3633,7 +3633,7 @@ Absolutely that
 Near the hole
 
 [02:36:57] Mel Waters:  
-Absolutely because I've had other plants there that were not native to the hole property that did not have similar results so I know that growing in proximity of the hole and we did a lot of we did a lot of cultivation I grew a lot of that one of the reasons for being where I was in central Washington was the type of climate that was there was very conducive to the growing of the various things I did right I try to find similar conditions out there in Australia as well
+Absolutely because I've had other plants there that were not native to the hole property that did not have similar results so I know that growing in proximity of the hole and we did a lot of cultivation I grew a lot of that one of the reasons for being where I was in central Washington was the type of climate that was there was very conducive to the growing of the various things I did right I try to find similar conditions out there in Australia as well
 
 [02:37:29] Art Bell:  
 Yeah but when I say Mel, what happened? I mean, how did you go from being relatively rich and well off in Australia, now you're back here, not well off?
@@ -3843,7 +3843,7 @@ We could take the connection and we could put it on the back burner. But, you kn
 Curious guy. Yeah.
 
 [02:44:46] Mel Waters:  
-A curious guy. Ah. You know I got back to you know I got back to my nephews and I'm still with my nephew now. And
+A curious guy. Ah. You know I got back to my nephews and I'm still with my nephew now. And
 
 [02:44:58] Art Bell:  
 Don't even say where.
@@ -4299,7 +4299,7 @@ I do believe, and that happened that occurred as you recall about a month after 
 I recall, yeah, I recall our show.
 
 [03:03:31] Mel Waters:  
-And I don't want to I don't want to hurt anybody's feelings.
+And I don't want to hurt anybody's feelings.
 
 [03:03:39] Art Bell:  
 Well, there's no way for people to get hold of you, is there? I mean, nothing that you can give out.

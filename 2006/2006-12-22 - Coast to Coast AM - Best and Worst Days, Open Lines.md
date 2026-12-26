@@ -81,7 +81,7 @@ That was many years ago, but thanks. Worst day when I woke up drug addicted in a
 How how long had you been drug addicted?
 
 [00:24:27] Caller 2 (Tommy):  
-God, I was a I was a hippie street kid in Haight-Ashbury when I was 15 in 1967.
+God, I was a hippie street kid in Haight-Ashbury when I was 15 in 1967.
 
 [00:24:34] Art Bell:  
 And and you woke up in a cardboard box at what age?
@@ -464,7 +464,7 @@ Hello, Art.
 Yes.
 
 [01:01:40] Caller 10 (Kathy):  
-Have you on my speaker? So I have to make sure what's with the. Okay, let me take off speakerphone. Well, I'll tell you, you and I go way, way back, and it's the first time I could ever call you on a on a first aid call. Triage you, but I'm really concerned, and I'm very concerned. Did you read the little email that I sent you?
+Have you on my speaker? So I have to make sure what's with the. Okay, let me take off speakerphone. Well, I'll tell you, you and I go way, way back, and it's the first time I could ever call you on a first aid call. Triage you, but I'm really concerned, and I'm very concerned. Did you read the little email that I sent you?
 
 [01:02:05] Art Bell:  
 Not yet. I guess.
@@ -1268,7 +1268,7 @@ I guess it would be good afternoon there, huh?
 Yes.
 
 [02:30:40] Caller 30 (Scott):  
-Yes. Well, you know, I was thinking back to September 11, 2001, and I was remembering how there was all this uncertainty about what was going on and who was crashing these airliners and whatnot. And then there was this news report that an FBI agent had found a passport belonging to a Saudi Arabian hijacker on one of the airplanes, and you know that helped to focus the mind of the American people towards the origin of the atrocity. And it occurred to me now that you know there's no memorial, there's no there's no notice of that. Doesn't it seem like there you would expect the memorial to be have been placed at that site by now?
+Yes. Well, you know, I was thinking back to September 11, 2001, and I was remembering how there was all this uncertainty about what was going on and who was crashing these airliners and whatnot. And then there was this news report that an FBI agent had found a passport belonging to a Saudi Arabian hijacker on one of the airplanes, and you know that helped to focus the mind of the American people towards the origin of the atrocity. And it occurred to me now that you know there's no memorial, there's no notice of that. Doesn't it seem like there you would expect the memorial to be have been placed at that site by now?
 
 [02:31:32] Art Bell:  
 You mean at the site of the World Trade Towers?

@@ -112,7 +112,7 @@ Well, they have sounded a little that way over the last a couple of years.
 Well, you know, and and I went through the litany of things, and I understand the Republicans desperately dislike Bill Clinton, but there's been an error made here, and that is again that in doing so much all the time, this constant pounding, when something really serious does come along, people just don't grasp it.
 
 [00:29:27] Caller 2 (American Observer):  
-Exactly, exactly. I remember when Bill Clinton was before he even got nominated, he was heard to be a favorite of the of the Democratic Party. There were people at my job at the time, hardcore Republicans here in Texas, who were already digging up the dirt, bringing out the political jokes. I mean, it was it was like it was highly organized. They were already berating the man.
+Exactly, exactly. I remember when Bill Clinton was before he even got nominated, he was heard to be a favorite of the Democratic Party. There were people at my job at the time, hardcore Republicans here in Texas, who were already digging up the dirt, bringing out the political jokes. I mean, it was it was like it was highly organized. They were already berating the man.
 
 [00:29:51] Art Bell:  
 Right.
@@ -792,7 +792,7 @@ Ah, there's only second. I
 Understand.
 
 [01:06:45] Caller 13 (Paul):  
-I was thinking about these people that are all flipped out in the in the militia movement. I hate to speak well of Rush Limbaugh, but one thing that he did do that was worthwhile was when he got all over the Clinton administration, wanting to put this eavesdropping chip in everything electronic. Yes, it's like these guys bend over backwards to infuriate the people in the in the militia movement and all the right wing nutcases. Everything they do, you know, it's like enraging a bull.
+I was thinking about these people that are all flipped out in the militia movement. I hate to speak well of Rush Limbaugh, but one thing that he did do that was worthwhile was when he got all over the Clinton administration, wanting to put this eavesdropping chip in everything electronic. Yes, it's like these guys bend over backwards to infuriate the people in the militia movement and all the right wing nutcases. Everything they do, you know, it's like enraging a bull.
 
 [01:07:15] Art Bell:  
 Well, for one thing, there's a big difference between a lot of times what people or Congress or even the president will say they want to do, and what they actually do. People get enraged over certain bills that are introduced, but there are about a gazillion bills every year that are introduced in Congress that are outrageous on their face, never are going to pass. But they get people all exercised, and they just never go through. And there are a lot of things presidents say, particularly this president, that that never happen. So you know, people ought to be careful about picking up fertilizer and making bombs and getting automatic weapons, and they ought to be careful what they do, or we're going to end up with a country that's not going to be much fun to live in. I'll tell you that.
@@ -1190,7 +1190,7 @@ If you'll send it to me, I will scan it, get it up there for computer people, an
 Well, I'll ask him about that, and you know, just
 
 [01:25:18] Art Bell:  
-So it's like you see, it's like you see the body of the chupacabra in the picture, and then you see the disengaged head in the in the photograph as well.
+So it's like you see, it's like you see the body of the chupacabra in the picture, and then you see the disengaged head in the photograph as well.
 
 [01:25:28] Caller 18 (Dan):  
 Well, the only best way I can describe it is, but it's a good size of an iguana with little bat wings on it.
@@ -1408,7 +1408,7 @@ It was a complete and absolute shock to hear what had happened today. Knowing th
 You don't think the people there in Phoenix? Of course, I guess it was you know all quiet, so they had no way of knowing it was going to come. But I bet it was a big surprise.
 
 [01:43:42] Caller 22 (Dave):  
-Yeah, I was I was in the car when I heard it on the radio, and I was like, I just kind of pulled over, and I was thinking about it, and it just you know like complete absolute shock. It was like getting hit in the head with a with a brick.
+Yeah, I was I was in the car when I heard it on the radio, and I was like, I just kind of pulled over, and I was thinking about it, and it just you know like complete absolute shock. It was like getting hit in the head with a brick.
 
 [01:43:56] Art Bell:  
 Well, how do you feel about it?
@@ -2240,7 +2240,7 @@ And I wanted just to mention that the undertow, I think, that nobody has mention
 Yeah, but look, that's true. It's a lot of Mormons A lot of Mormons here, but even up in Salt Lake City, you can smoke.
 
 [02:16:35] Caller 38:  
-Well, sure, but you know, I don't know other than the fact that some of that is attributable to the to the Mormon Church and their Puritan values.
+Well, sure, but you know, I don't know other than the fact that some of that is attributable to the Mormon Church and their Puritan values.
 
 [02:16:46] Art Bell:  
 Well, then you would think they would have similar laws up in Salt Lake City, wouldn't you?
@@ -2809,7 +2809,7 @@ Yes, this is Brad in Mesa, Arizona.
 Hey, Brad.
 
 [02:36:11] Caller 49 (Brad):  
-Yes, I was just calling on the on the smokers' law. They have the law is in effect as of July 1st. I'm told it's not really going to be heavily enforced.
+Yes, I was just calling on the smokers' law. They have the law is in effect as of July 1st. I'm told it's not really going to be heavily enforced.
 
 [02:36:23] Art Bell:  
 Are you a smoker?

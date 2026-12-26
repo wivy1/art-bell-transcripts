@@ -35,7 +35,7 @@ I have it all on tape.
 Uh huh.
 
 [00:08:05] Peter Davenport:  
-And it was a pretty dramatic sighting. It shook the shook the pilots up pretty badly. Perhaps we can talk about this one later in the later in the program, since we have a little extra time towards the end of it.
+And it was a pretty dramatic sighting. It shook the shook the pilots up pretty badly. Perhaps we can talk about this one later in the program, since we have a little extra time towards the end of it.
 
 [00:08:19] Art Bell:  
 We do,
@@ -735,7 +735,7 @@ Jose, did you you you just heard Captain Carl describe what he saw? Is that in e
 Actually, it was totally different. What I saw was it wasn't so much that I've been refueling as well. I flew the F sixteen, but I never saw anything like this.
 
 [00:51:55] Art Bell:  
-You flew the F sixteen for the for the Air Force as well.
+You flew the F sixteen for the Air Force as well.
 
 [00:51:58] Jose:  
 Yeah.
@@ -873,7 +873,7 @@ It wouldn't happen over Dallas, Texas, right? It would be over the Adriatic, you
 Irresponsible, I guess, is a strong word. But in very busy airspace up at the altitude where you guys fly, it it is sort of it is sort of irresponsible, it seems to me. So as you point out, they'd probably be somewhere else. You seemed very anxious to have this reported. We talked to Joe, the air traffic controller, and he said you seemed very anxious to have this reported to somebody.
 
 [01:01:26] Captain Carl:  
-Well, Joe and I were talking about this while while you were on break, and I was interested in what we saw at first, and then I was I became very interested when I learned from ATC that they had nothing on radar, and the lights I saw were bright enough that if they were in fact tanker aircraft or transport category aircraft, they definitely would have been within within 10 miles of us, and if that were the case, then they would have been, if not talking to the to the same controller I was talking to, they would have been talking to the guy in the next sector, and if my memory serves, neither the guy that we talked to or the guy in the next sector, which he checked with on the landline, had anything out there at all. And I seem to recall-I'm not sure if this is true or not-but I seem to recall that they checked the sector beyond that, even in that direction, and no one had anything on radar
+Well, Joe and I were talking about this while while you were on break, and I was interested in what we saw at first, and then I was I became very interested when I learned from ATC that they had nothing on radar, and the lights I saw were bright enough that if they were in fact tanker aircraft or transport category aircraft, they definitely would have been within within 10 miles of us, and if that were the case, then they would have been, if not talking to the same controller I was talking to, they would have been talking to the guy in the next sector, and if my memory serves, neither the guy that we talked to or the guy in the next sector, which he checked with on the landline, had anything out there at all. And I seem to recall-I'm not sure if this is true or not-but I seem to recall that they checked the sector beyond that, even in that direction, and no one had anything on radar
 
 [01:02:35] Art Bell:  
 At all. Captain, how do you feel about reporting? Both of you feel about reporting this sort of thing. Do you have qualms about it, career-wise?
@@ -921,7 +921,7 @@ All right.
 Apparently, if you ask Captain Carl, he'll say his lights all reported the same thing. All right.
 
 [01:05:23] Captain Carl:  
-My copilot said that. Now he said that there was there was an interconnect of some some description, and I did not see that. And I attributed both Jose's comment and my copilot's comment to perhaps glare on the on the windshield or just you know something in the in the glass.
+My copilot said that. Now he said that there was there was an interconnect of some some description, and I did not see that. And I attributed both Jose's comment and my copilot's comment to perhaps glare on the windshield or just you know something in the glass.
 
 [01:05:44] Jose:  
 Well, myself personally, we had all the lights off, so I cannot contribute that to any glare whatsoever. Okay. I would say there there could be a possibility of seeing a faint contrail at that altitude, but to see it in two different axes, should I say? Right. You see it from one light to another, and one light to the other. I can't say that.
@@ -1040,7 +1040,7 @@ That would be a long time coming. I I would personally I don't think our union n
 Well, gentlemen, I want to thank you both for coming on the air and welcome to the club. Okay.
 
 [01:12:52] Captain Carl:  
-Well, thanks very much. We'll definitely be more more awake and alert in the future on the on the Red Eyes.
+Well, thanks very much. We'll definitely be more more awake and alert in the future on the Red Eyes.
 
 [01:12:58] Art Bell:  
 Well, we're all for that anyway. Okay. Thank you and good night, gentlemen. Thank you them enough. All right. There you go, Peter.
@@ -1076,7 +1076,7 @@ Thanks, Art. And been a pleasure.
 Good night.
 
 [01:15:59] Art Bell:  
-Well, all right. We only have a couple of moments before the top of the hour, but as many of you know, most of you know, the U.S. government for 20 years conducted with $20 million or more a secret experiment in the ability of the human mind to be able to detect things and objects at a great distance, the other side of the world, gas canisters in Iraq, what have you? It was called and is called remote viewing. And we're about to we're about to embark into the world of Major Ed Dames. And so I will warn you, as if the last couple of hours did not, that we're going to be dealing with topics that are pretty far out there. In fact, in some cases, really far out there. And so if you have children in the room, I suggest you dispatch them to something more comforting. If you, if even you yourself, are subject to being scared by a prediction, and I know that Ed would chafe at the at the word prediction. It's not prediction as far as Ed is concerned. It is simply what is seen, and we'll describe a little bit of that to you as we talk about remote viewing in general. But what we've got coming up for you is going to be nothing short of absolutely fascinating. For example, the two pilots that you just heard on the pilot and co-pilot of different major aircraft flying in the skies over Texas earlier today. I guess I should tell you I asked asked Ed to take a look at this situation for me, and he has done that. I presume he has also looked at Flight 990, EgyptAir Flight 990, now more of a mystery than ever. The more we find out about this, the more we realize we don't know. So coming up after the break, it's SciTech's Major Ed Dames, and we're going to cover all kinds of ground. So be warned, some pretty strange stuff lies directly ahead. In the meantime, I'm Art Bell, and this is Coast to Coast AM.
+Well, all right. We only have a couple of moments before the top of the hour, but as many of you know, most of you know, the U.S. government for 20 years conducted with $20 million or more a secret experiment in the ability of the human mind to be able to detect things and objects at a great distance, the other side of the world, gas canisters in Iraq, what have you? It was called and is called remote viewing. And we're about to embark into the world of Major Ed Dames. And so I will warn you, as if the last couple of hours did not, that we're going to be dealing with topics that are pretty far out there. In fact, in some cases, really far out there. And so if you have children in the room, I suggest you dispatch them to something more comforting. If you, if even you yourself, are subject to being scared by a prediction, and I know that Ed would chafe at the word prediction. It's not prediction as far as Ed is concerned. It is simply what is seen, and we'll describe a little bit of that to you as we talk about remote viewing in general. But what we've got coming up for you is going to be nothing short of absolutely fascinating. For example, the two pilots that you just heard on the pilot and co-pilot of different major aircraft flying in the skies over Texas earlier today. I guess I should tell you I asked asked Ed to take a look at this situation for me, and he has done that. I presume he has also looked at Flight 990, EgyptAir Flight 990, now more of a mystery than ever. The more we find out about this, the more we realize we don't know. So coming up after the break, it's SciTech's Major Ed Dames, and we're going to cover all kinds of ground. So be warned, some pretty strange stuff lies directly ahead. In the meantime, I'm Art Bell, and this is Coast to Coast AM.
 
 [01:19:52] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
@@ -1106,7 +1106,7 @@ It was enough time. Our technical remote viewing is a is a pretty good problem s
 Sure.
 
 [01:25:46] Edward A. Dames:  
-So I don't necessarily call this an unidentified object. I don't assume in my business that that what is there, what meets the eye, is real. It could be an artifact in the brains of the of the observer pilots, for instance, and not an object at all.
+So I don't necessarily call this an unidentified object. I don't assume in my business that that what is there, what meets the eye, is real. It could be an artifact in the brains of the observer pilots, for instance, and not an object at all.
 
 [01:26:06] Art Bell:  
 Although
@@ -1148,7 +1148,7 @@ Was an electrohydrodynamic vehicle. The new generation post stealth. Stealth is 
 Right.
 
 [01:27:31] Edward A. Dames:  
-Stealth is about to be mothballed too. This is a this is something that is beyond stealth. It doesn't use propellants. Propellants are primitive. They're very very primitive. So the Air Force, oh 15, almost 20 years ago now, was looking at new modes, new modalities of propulsion, advanced propulsion, and and the idea of using a propellant that gets used up in the atmosphere is was really even even 20 years ago beginning to be considered primordial. So surfaces, electrohydrostatic surfaces, were one of the options that were thought about as as an advanced aircraft. I use the term aircraft loosely. The way this works, I think you're familiar somewhat with the concept. It's an advanced propulsion vehicle, and it converts electrical energy into kinetic energy, and it has to be done and finessed in a very fine way, similar to a Porsche engine. If it's not tuned exactly right, it doesn't run at all. So what this craft does, I'll call the craft. It's a it's a manned vehicle. There's a complement of two in it, a pilot, copilot. It is a delta-shaped wing, and the lights that the pilots are reporting are actually ionized surfaces. And instead of a jet engine, you have an ionized surface that changes the hydrostatic pressure in this dielectric media called air. It pulses a positive and negative charge outward, and this thing pulls itself along by its bootstraps, electromagnetically through the atmosphere.
+Stealth is about to be mothballed too. This is a this is something that is beyond stealth. It doesn't use propellants. Propellants are primitive. They're very very primitive. So the Air Force, oh 15, almost 20 years ago now, was looking at new modes, new modalities of propulsion, advanced propulsion, and and the idea of using a propellant that gets used up in the atmosphere is was really even even 20 years ago beginning to be considered primordial. So surfaces, electrohydrostatic surfaces, were one of the options that were thought about as as an advanced aircraft. I use the term aircraft loosely. The way this works, I think you're familiar somewhat with the concept. It's an advanced propulsion vehicle, and it converts electrical energy into kinetic energy, and it has to be done and finessed in a very fine way, similar to a Porsche engine. If it's not tuned exactly right, it doesn't run at all. So what this craft does, I'll call the craft. It's a manned vehicle. There's a complement of two in it, a pilot, copilot. It is a delta-shaped wing, and the lights that the pilots are reporting are actually ionized surfaces. And instead of a jet engine, you have an ionized surface that changes the hydrostatic pressure in this dielectric media called air. It pulses a positive and negative charge outward, and this thing pulls itself along by its bootstraps, electromagnetically through the atmosphere.
 
 [01:29:19] Art Bell:  
 Wow!
@@ -1307,7 +1307,7 @@ Full report, along with our diagrams and descriptions, is is available on our we
 And that is, by the way, the most conventionally bought explanation for what happened. So, okay, that was flight 800. Now this one.
 
 [01:41:49] Edward A. Dames:  
-Now this one. So the way we, the way as as technical reporters, the way that we attack the problem is to simply look for this pattern of information, cause and effect. We know what the effect the the effect is. The effect is a crash, a crashed aircraft, and we're looking for the cause. And those two patterns of information are directly linked in the in the collective unconscious. So it's an easily searchable term, and it doesn't take a lot of skill to ferret out the answer. So EgyptAir Flight 990 crash, we and we're looking for the cause of that crash. That's how we search this. After about 45 minutes of work, we have an answer. The answer is that there was a very violent altercation in the cockpit. Art, one of the crew members, or it could have been a flight attendant. It was not a passenger. Attacked the pilot from behind. There was a very violent altercation that followed. Members of the crew tried to hold down a single individual, but the individual got up again and started and essentially went postal in the cockpit. That is why, when the cockpit voice recorder is is retrieved,
+Now this one. So the way we, the way as as technical reporters, the way that we attack the problem is to simply look for this pattern of information, cause and effect. We know what the effect the the effect is. The effect is a crash, a crashed aircraft, and we're looking for the cause. And those two patterns of information are directly linked in the collective unconscious. So it's an easily searchable term, and it doesn't take a lot of skill to ferret out the answer. So EgyptAir Flight 990 crash, we and we're looking for the cause of that crash. That's how we search this. After about 45 minutes of work, we have an answer. The answer is that there was a very violent altercation in the cockpit. Art, one of the crew members, or it could have been a flight attendant. It was not a passenger. Attacked the pilot from behind. There was a very violent altercation that followed. Members of the crew tried to hold down a single individual, but the individual got up again and started and essentially went postal in the cockpit. That is why, when the cockpit voice recorder is is retrieved,
 
 [01:43:04] Art Bell:  
 Wow,
@@ -1387,16 +1387,16 @@ Yes, or something like something that's very rapid. We our brain does not proces
 It's actually all around us, and we don't have the slightest hint of it because of our limited bandwidth.
 
 [01:48:09] Edward A. Dames:  
-Either that, or that it has not presented itself to us before. It's not in our experiential database. We could live and die, perhaps, and never have been presented with, let's say, a tornado or something like that. And when it occurs, it would definitely be an anomaly because we haven't seen it before. It would be it would be a discontinuity in our in our experience.
+Either that, or that it has not presented itself to us before. It's not in our experiential database. We could live and die, perhaps, and never have been presented with, let's say, a tornado or something like that. And when it occurs, it would definitely be an anomaly because we haven't seen it before. It would be it would be a discontinuity in our experience.
 
 [01:48:35] Art Bell:  
-Well, all right. There's apparently a lot of that out there. This anomalous phenomena, and you know, it's a it's a big step from a gas canister in Iraq to some sort of being or presence or what's right. What am I searching for here? A ghost, something, UFOs. All of these are are perfect examples of things that are outside of our frame of reference, and yet you ran into them anyway. And I'm just what I'm wondering is how disruptive that was to what you were doing.
+Well, all right. There's apparently a lot of that out there. This anomalous phenomena, and you know, it's a big step from a gas canister in Iraq to some sort of being or presence or what's right. What am I searching for here? A ghost, something, UFOs. All of these are are perfect examples of things that are outside of our frame of reference, and yet you ran into them anyway. And I'm just what I'm wondering is how disruptive that was to what you were doing.
 
 [01:49:21] Edward A. Dames:  
 We ran into a lot of things like that, and I don't think that any of it was disruptive. It just personally it got my attention to the point where I was more interested in the Enigma than in my military targets.
 
 [01:49:36] Art Bell:  
-Well, yeah, but you were always looking for any and guarding against any corruption of the of the data that you were receiving, and and so this had to be a concern in that area, didn't it?
+Well, yeah, but you were always looking for any and guarding against any corruption of the data that you were receiving, and and so this had to be a concern in that area, didn't it?
 
 [01:49:48] Edward A. Dames:  
 It was. This is a skill. It was a it was a breakthrough discovery. It was a top secret. We did not want the Russians to know how accurate we were, who we were, what we were doing. We talked about that in previous programs. And it, even though my attention was drawn to these Enigma, the thing that threw me was one particular class of enigma that appeared to influence the quality and substance of the data that we were downloading from our targets.
@@ -1447,7 +1447,7 @@ Right. There, the physical security of the depot was was not breached. The locks
 So they could not have been used.
 
 [01:54:32] Edward A. Dames:  
-If they were mounted on a on a missile, it would have just gone up and right back down because there were no instructions where to fly to. Don't go to Kiev, don’t go to Severn, don't go to Moscow, those kinds of things, and there's no codes.
+If they were mounted on a missile, it would have just gone up and right back down because there were no instructions where to fly to. Don't go to Kiev, don’t go to Severn, don't go to Moscow, those kinds of things, and there's no codes.
 
 [01:54:46] Art Bell:  
 Well, in my own mind, I really have a difficult time delineating between what some people call a UFO or a glowing light, and what another person might call an angel or an entity. To me, it's a big blur together. So it could as easily be as an angel as it could be some sort of extraterrestrial craft, right?
@@ -1525,7 +1525,7 @@ Entity.
 Individual entity. Yeah,
 
 [02:02:51] Edward A. Dames:  
-We were dealing with an individual entity and closely associated with one other entity. This entity that Satan, is not present on the planet. It's somewhere else. We don't know where the somewhere else is, but it's the entity associated with it. Let's call a lieutenant or something like that is on the on the planet, on this planet, and operational. And that is that led to a long series of investigations using electromagnetic as a tool.
+We were dealing with an individual entity and closely associated with one other entity. This entity that Satan, is not present on the planet. It's somewhere else. We don't know where the somewhere else is, but it's the entity associated with it. Let's call a lieutenant or something like that is on the planet, on this planet, and operational. And that is that led to a long series of investigations using electromagnetic as a tool.
 
 [02:03:26] Art Bell:  
 So
@@ -1817,7 +1817,7 @@ Taken off
 And really taken off.
 
 [02:23:49] Edward A. Dames:  
-Yes. Yeah. If you're interested in the in the background and want to know more about what it's like or want to talk real time in our chat rooms, you can visit our website. All that information is is there. The chat room is busy right now, and you can get to our website via yours, your Keith, Keith Rowland. Yeah,
+Yes. Yeah. If you're interested in the background and want to know more about what it's like or want to talk real time in our chat rooms, you can visit our website. All that information is is there. The chat room is busy right now, and you can get to our website via yours, your Keith, Keith Rowland. Yeah,
 
 [02:24:11] Art Bell:  
 We've got a link up. We've got a link.
@@ -2150,7 +2150,7 @@ Yes.
 And and that's important. All of the places that I know of had that one thing in common: abundant fresh water.
 
 [02:47:12] Art Bell:  
-Ed, there is a there is a laboratory that is preparing to do something that has never been done before. They are going to produce, they claim, a mini Big Bang. Now, I have some reservations, and other people do about this too, because the Big Bang, of course, created supposedly all that is now, everything we can see for as far as we can see, billions of years out, all the planets, all the suns, all the quasars, all the things that fill space, created in an instant, kaboom, a Big Bang. And there's a lab in this country that's preparing to create what they call a mini Big Bang, and I have a concern about that. That is a creative process they'd be tampering with there, and it might be that a mini Big Bang would be big enough to take out Earth, Jupiter, our Sun. Who knows what all else? Have you ever taken a look at this project ongoing?
+Ed, there is a laboratory that is preparing to do something that has never been done before. They are going to produce, they claim, a mini Big Bang. Now, I have some reservations, and other people do about this too, because the Big Bang, of course, created supposedly all that is now, everything we can see for as far as we can see, billions of years out, all the planets, all the suns, all the quasars, all the things that fill space, created in an instant, kaboom, a Big Bang. And there's a lab in this country that's preparing to create what they call a mini Big Bang, and I have a concern about that. That is a creative process they'd be tampering with there, and it might be that a mini Big Bang would be big enough to take out Earth, Jupiter, our Sun. Who knows what all else? Have you ever taken a look at this project ongoing?
 
 [02:48:19] Edward A. Dames:  
 I'm aware of the project and am apprised of the experiment, but have not remote viewed the actual experiment itself. That that is an excellent type, but that's an advanced technical remote viewing target to remote view the outcome of that experiment, and I have not done that.
@@ -2239,7 +2239,7 @@ All that that's happening. I'm not as concerned about that because that is a fai
 Really. By the way, before we get onto that, it's really odd, Ed. You know, if a cyclone hits India and tens of thousands die, we hear it almost as a byline in this country. You know, if tens of thousands of people died in the West or in Europe or in America, oh, it would be the size of that tragedy and the way it would be reported can't even be calculated, but in India, we sort of just mention it on the news.
 
 [02:55:35] Edward A. Dames:  
-I think there is an interesting thing occurring here that I'm beginning to notice, that the kinds of cataclysms, cataclysmic events of a geological, geophysical nature that we see occur in the southern hemisphere, it has an antithesis in the northern hemisphere that you are about to see, and that is large terrorist events. This is one of the things that I'm looking at now. In fact, I put together using members of the old military remote viewing unit a counter nuclear terrorism task force, where I only use alpha team members, the original team members on this, because it's such a dicey thing, we're looking at the at the real probability of nuclear terrorism, and that is is in its own way cataclysmic in the northern hemisphere.
+I think there is an interesting thing occurring here that I'm beginning to notice, that the kinds of cataclysms, cataclysmic events of a geological, geophysical nature that we see occur in the southern hemisphere, it has an antithesis in the northern hemisphere that you are about to see, and that is large terrorist events. This is one of the things that I'm looking at now. In fact, I put together using members of the old military remote viewing unit a counter nuclear terrorism task force, where I only use alpha team members, the original team members on this, because it's such a dicey thing, we're looking at the real probability of nuclear terrorism, and that is is in its own way cataclysmic in the northern hemisphere.
 
 [02:56:30] Art Bell:  
 Well, we know there are a lot of Russian suitcase nuclear devices missing, gone, gone, gone. We know that's true.
@@ -2272,7 +2272,7 @@ It is not an inoculation. It is not a polyvalent vaccine. It is nothing biologic
 Yes.
 
 [03:03:03] Edward A. Dames:  
-A very cavalier approach during the McCarthy era, the dark, dark age of America culture. But that does not happen any longer. It happens in totalitarian dictatorships, but not here. That is not what is going on up there. I mentioned that one of one of the sets of uses of the of the chemtrails is an experiment, and I think for the first time on your show, I mentioned that I could not tell you what that is.
+A very cavalier approach during the McCarthy era, the dark, dark age of America culture. But that does not happen any longer. It happens in totalitarian dictatorships, but not here. That is not what is going on up there. I mentioned that one of one of the sets of uses of the chemtrails is an experiment, and I think for the first time on your show, I mentioned that I could not tell you what that is.
 
 [03:03:36] Art Bell:  
 Yes, you did
@@ -2293,7 +2293,7 @@ Hello, Scott.
 Hey, I started listening to you about a year ago, Major Dames, and on the Art Bell show, I bought a copy of the audio tape there too, so I could get the details out of it. And the main thing that that I perceive about your predictions and all is that you've been wrong about every major prediction you've made.
 
 [03:04:47] Edward A. Dames:  
-The timelines are wrong, but the predictions aren't wrong, especially in terms of the of the sun, in terms of the largest tornado that would hit the United States.
+The timelines are wrong, but the predictions aren't wrong, especially in terms of the sun, in terms of the largest tornado that would hit the United States.
 
 [03:04:58] Art Bell:  
 He did make that prediction, actually.
@@ -2383,7 +2383,7 @@ I have not taught, to my knowledge, I have not taught a blind person advanced tr
 You imagine though it to be possible or not?
 
 [03:09:28] Edward A. Dames:  
-Oh, absolutely. I know I could do it in person. That's for sure. That that that would be a non problem. But the tapes would be a problem because I would not be able to oversee that and literally hold the hand of the of the person until they mastered the the stage one.
+Oh, absolutely. I know I could do it in person. That's for sure. That that that would be a non problem. But the tapes would be a problem because I would not be able to oversee that and literally hold the hand of the person until they mastered the the stage one.
 
 [03:09:43] Caller 3 (Alessandra):  
 Even if they've been totally blind since birth.
@@ -2494,7 +2494,7 @@ On the on the JFK assassination.
 Sure.
 
 [03:13:56] Edward A. Dames:  
-There was a device inside of the car. It was not a handheld device. It was built into the front, the car itself, the dashboard. It was fired remotely. I'm not going to say how far away, but it was fired remotely. The flechette that penetrated JFK's Adam's apple was fired from that device. A flechette is a small rocket-like aluminum or titanium or hard metallic rocket, and it doesn't expand like a bullet and just goes straight. And it went through his Adam's apple, out the back of his neck. That particular thing was fired from inside the car. The high-velocity, heavy-caliber rounds, of course, were fired from outside, but the coup de grace was meant to be delivered from inside the car. So it was set up. And you know, I'm not big on conspiracies, but and I did, I was not prepared to accept the technical remote viewing results of this. I didn't want to believe it, but when you do this, when you engage in DRV, you've got to you've got to accept the data whether you like it or not, and this happened to be the data.
+There was a device inside of the car. It was not a handheld device. It was built into the front, the car itself, the dashboard. It was fired remotely. I'm not going to say how far away, but it was fired remotely. The flechette that penetrated JFK's Adam's apple was fired from that device. A flechette is a small rocket-like aluminum or titanium or hard metallic rocket, and it doesn't expand like a bullet and just goes straight. And it went through his Adam's apple, out the back of his neck. That particular thing was fired from inside the car. The high-velocity, heavy-caliber rounds, of course, were fired from outside, but the coup de grace was meant to be delivered from inside the car. So it was set up. And you know, I'm not big on conspiracies, but and I did, I was not prepared to accept the technical remote viewing results of this. I didn't want to believe it, but when you do this, when you engage in DRV, you've got to accept the data whether you like it or not, and this happened to be the data.
 
 [03:15:08] Art Bell:  
 Speaking of data,

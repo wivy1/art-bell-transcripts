@@ -2163,7 +2163,7 @@ Yes, when I needed help with
 Something. Yes.
 
 [02:20:30] Caller 26:  
-I was assuming at one point that maybe these were guardians of the past and the and the future. So when I had a major problem that I couldn't deal with, I would stand in front of the mirror and present the problem.
+I was assuming at one point that maybe these were guardians of the past and the future. So when I had a major problem that I couldn't deal with, I would stand in front of the mirror and present the problem.
 
 [02:20:43] Art Bell:  
 Yes.
@@ -2973,7 +2973,7 @@ Right. The best thing I could describe is it's like an LPH type vessel where you
 Gotcha.
 
 [03:02:27] Caller 31 (Mark):  
-We have a we have a lot of visitation and traffic, and on this protector dive, we had more than normal. I'll get to that real quick. Basically, our mission was to locate, identify what it was, and whose it was, and determine how hot it was as far as radiation source.
+We have a lot of visitation and traffic, and on this protector dive, we had more than normal. I'll get to that real quick. Basically, our mission was to locate, identify what it was, and whose it was, and determine how hot it was as far as radiation source.
 
 [03:02:49] Art Bell:  
 Right.
@@ -2985,7 +2985,7 @@ If it was something we were going to rig to recover, or you know, we'd have to g
 Yes.
 
 [03:02:59] Caller 31 (Mark):  
-And what we came upon the site, and as I said, it was a triangular shape. But the best description I can give of the back end was more of an ellipse around, and it had a round corner where it attached to the straight, which would be the side, or or would appear to be the side. And there were markings on the side of it, which were in the in the skin itself.
+And what we came upon the site, and as I said, it was a triangular shape. But the best description I can give of the back end was more of an ellipse around, and it had a round corner where it attached to the straight, which would be the side, or or would appear to be the side. And there were markings on the side of it, which were in the skin itself.
 
 [03:03:24] Art Bell:  
 And and how would you describe those markings?
@@ -3003,7 +3003,7 @@ I'll say hieroglyphic-like, but more geometric patterns. There weren't large wal
 At some point in in this much observation, at some point here, somebody must have begun to think not of this earth.
 
 [03:04:31] Caller 31 (Mark):  
-Well, not not thinking out loud. You know, our training is such that we're going to go through the entire process, and we've got a computer that carries every schematic of everybody's aircraft, everybody's waterborne vessel on the on the planet. Essentially, we can we can put the shapes in. We can match it. We didn't get a match. To put it as simple as I can, there wasn't a match for the marking or the pattern or the shape. So at this point, we contacted the surface vehicle. We were ordered to return to the surface with the existing still photography and video we had, several million candlepowers of light. You understand the darkness at this depth. We returned to the surface, and essentially they they download, choose the video. They went through the process, and we were held up for an additional 12 hours about a marine archaeologist. And we took the marine archaeologist down on the on the second dive, and again a lot of drawings made. He was making some sketches. Had some information within his own computer.
+Well, not not thinking out loud. You know, our training is such that we're going to go through the entire process, and we've got a computer that carries every schematic of everybody's aircraft, everybody's waterborne vessel on the planet. Essentially, we can we can put the shapes in. We can match it. We didn't get a match. To put it as simple as I can, there wasn't a match for the marking or the pattern or the shape. So at this point, we contacted the surface vehicle. We were ordered to return to the surface with the existing still photography and video we had, several million candlepowers of light. You understand the darkness at this depth. We returned to the surface, and essentially they they download, choose the video. They went through the process, and we were held up for an additional 12 hours about a marine archaeologist. And we took the marine archaeologist down on the second dive, and again a lot of drawings made. He was making some sketches. Had some information within his own computer.
 
 [03:05:47] Art Bell:  
 If
@@ -3039,7 +3039,7 @@ Yes, and in the normal function or my role on that crew is to operate the. There
 Right.
 
 [03:06:51] Caller 31 (Mark):  
-And at this time, I was a I was a captain in the Marine Corps. This is 10 years prior to when I retired. So
+And at this time, I was a captain in the Marine Corps. This is 10 years prior to when I retired. So
 
 [03:06:58] Art Bell:  
 About what about
@@ -3105,7 +3105,7 @@ At the time, all right.
 So, Captain, where did this go from there? I mean, now you've got this thing ID'd. Were you suddenly out of the picture, or well,
 
 [03:11:47] Caller 31 (Mark):  
-We're well, we're in the picture up up to the point where we're rigging and recovering. As I said, we took down a Marine archaeologist, and one thing that was very interesting that this individual we we actually monitored currents, did some things, temperatures and such at the at the site. He was making quite a bit of notes, and you know, really not not making a lot of comment. But he did make the comment when we asked, you know, is this recent? Because there there was no disturbed area around it. Best way to describe it: it looked like it had been in place, and he said that it wasn't any more recent than at least 30 to 40 years, which really threw us back because this thing looked like something beyond you know where we are at development wise, aircraft. And I still hadn't ruled out that it was not experimental aircraft at this point. Someone's. but the point that he made that the buildup of the silt mud in the front end would appear that this has probably been in place for a period of thirty years or somewhere in the range thirty to forty years.
+We're well, we're in the picture up up to the point where we're rigging and recovering. As I said, we took down a Marine archaeologist, and one thing that was very interesting that this individual we we actually monitored currents, did some things, temperatures and such at the site. He was making quite a bit of notes, and you know, really not not making a lot of comment. But he did make the comment when we asked, you know, is this recent? Because there there was no disturbed area around it. Best way to describe it: it looked like it had been in place, and he said that it wasn't any more recent than at least 30 to 40 years, which really threw us back because this thing looked like something beyond you know where we are at development wise, aircraft. And I still hadn't ruled out that it was not experimental aircraft at this point. Someone's. but the point that he made that the buildup of the silt mud in the front end would appear that this has probably been in place for a period of thirty years or somewhere in the range thirty to forty years.
 
 [03:12:58] Art Bell:  
 And you have was there an attempt made at recovery?
@@ -3123,7 +3123,7 @@ That? Well, I know firsthand of that because what we were instructed to do again
 Right.
 
 [03:13:50] Caller 31 (Mark):  
-And the best we could do was go on size and approximate it to the closest known aircraft, which which basically this thing was close to our own F-14. If you want to get a physical dimension of what this thing size wise. So what we rigged it for was enough lift to get that weight. We had thrusted away a lot of the silt mud from the from the vehicle still had a section, probably about eight foot, that was trapped or under a depth. It was more of an angle to it. So when we rigged it to bring it up rear first, use the best language I can. We were going to try to lift the rear end up and bring this thing up on an angle and try to keep everything intact and go.
+And the best we could do was go on size and approximate it to the closest known aircraft, which which basically this thing was close to our own F-14. If you want to get a physical dimension of what this thing size wise. So what we rigged it for was enough lift to get that weight. We had thrusted away a lot of the silt mud from the vehicle still had a section, probably about eight foot, that was trapped or under a depth. It was more of an angle to it. So when we rigged it to bring it up rear first, use the best language I can. We were going to try to lift the rear end up and bring this thing up on an angle and try to keep everything intact and go.
 
 [03:14:38] Art Bell:  
 Yes, sir.
@@ -3159,7 +3159,7 @@ Our whole our whole mission, the whole we did things, brought up aircraft that d
 When you got this vehicle up, was it obvious in any way? I mean, was it was it obvious that it was not of this earth, or at least nothing that you all you you had wonderful records of everything that was, or at least known of at that time,
 
 [03:16:32] Caller 31 (Mark):  
-Right? There, there would be nothing cataloged as of ninety one. That I would say as of ninety one, and still as of two thousand and one. Being familiar with current aircraft, that that it is even vaguely familiar with. There's not a cockpit to the to the vessel. It was a solid metallic form. When that part was removed from below the mud itself, and finally got to see, we trailed it as it you know as it ascended. We trailed up to follow the vessel, make sure we didn't lose any equipment in route, and have to do another recovery of the vessel because that happens on occasion. We will lose it,
+Right? There, there would be nothing cataloged as of ninety one. That I would say as of ninety one, and still as of two thousand and one. Being familiar with current aircraft, that that it is even vaguely familiar with. There's not a cockpit to the vessel. It was a solid metallic form. When that part was removed from below the mud itself, and finally got to see, we trailed it as it you know as it ascended. We trailed up to follow the vessel, make sure we didn't lose any equipment in route, and have to do another recovery of the vessel because that happens on occasion. We will lose it,
 
 [03:17:11] Art Bell:  
 Sure,
@@ -3440,7 +3440,7 @@ Where you actually
 Drew attention to yourself instead of making yourself invisible.
 
 [03:32:45] Art Bell:  
-Yeah, but I I thought and and most times you wouldn't you think it would be all right to just you know just inch past the cop. Yeah, he's doing this. Come on, I mean, but I mean, you're literally just crawling past him, but and so he's just he's just watching this, toom toom toom toom. Finally, you get past him, and he flips on the lights, and oh man!
+Yeah, but I I thought and and most times you wouldn't you think it would be all right to just you know just inch past the cop. Yeah, he's doing this. Come on, I mean, but I mean, you're literally just crawling past him, but and so he's just watching this, toom toom toom toom. Finally, you get past him, and he flips on the lights, and oh man!
 
 [03:33:05] Caller 33:  
 Yeah, as a little boy, you know. But I do have a quick invisibility story for you. Oh. Yeah, about well, I guess it's about 10 years ago. My neighbor girl, I'm married. My neighbor girl used to come over. We always went swimming at night, you know, late at night, and she had a really possessive boyfriend that used to, you know, he would like stalk her almost. And on this one particular evening, it was a full moon out, and we were in the pool, you know, swimming around, no lights on other than the moonlight.
@@ -3604,7 +3604,7 @@ Right. So I think that the reflection part of it, aspect that, like, with the mi
 A swimming pool makes absolute sense. Even a swimming pool. It makes absolute sense to me, sir. Yeah. So the answer is the reflectivity. The or you could call it feedback. It's feedback, right?
 
 [03:38:44] Caller 34:  
-Right. And not everyone is willing to experience these things. Some of it's like, if the if the mirror wasn't that heavy, I just would pick it up and put it in the closet. But I'd have to get somebody to help me do that. It's just a very heavy old mirror. But now at the point I'm ready to do that. It's just put it in storage and cover it because the whistling that I'm hearing is evidently emanating from the mirror, and it's like at the odd hours of beyond twelve midnight. And yeah, I could go to sleep early, and then I in the middle of the night will hear some type of whistling, very faint whistlings. But the dogs will begin to growl first; they'll hear it before I do.
+Right. And not everyone is willing to experience these things. Some of it's like, if the mirror wasn't that heavy, I just would pick it up and put it in the closet. But I'd have to get somebody to help me do that. It's just a very heavy old mirror. But now at the point I'm ready to do that. It's just put it in storage and cover it because the whistling that I'm hearing is evidently emanating from the mirror, and it's like at the odd hours of beyond twelve midnight. And yeah, I could go to sleep early, and then I in the middle of the night will hear some type of whistling, very faint whistlings. But the dogs will begin to growl first; they'll hear it before I do.
 
 [03:39:22] Art Bell:  
 That's not good.
@@ -3789,7 +3789,7 @@ Let me read you one quote from Colin Wilson.
 Okay.
 
 [03:44:37] Caller 36 (Tom):  
-How is it possible for people to go through life without seriously thinking of certain questions? The answer is again disturbing because the thoughts are tied down too much to familiar things. And then he gets into you realize this if you try to think about some fairly simple abstract problem, such as why a mirror reverses your left and right sides, but not your head and feet. The mind tries to grasp the problem, then skids like a car on ice. It's as if some gravitational force pulls your mind back to the to the near and now, and then the ground pulls us back where we jump when we jump. Another thing that he said was: suppose I'm looking at myself in a full-length mirror while on the other side of the room another person watches me.
+How is it possible for people to go through life without seriously thinking of certain questions? The answer is again disturbing because the thoughts are tied down too much to familiar things. And then he gets into you realize this if you try to think about some fairly simple abstract problem, such as why a mirror reverses your left and right sides, but not your head and feet. The mind tries to grasp the problem, then skids like a car on ice. It's as if some gravitational force pulls your mind back to the near and now, and then the ground pulls us back where we jump when we jump. Another thing that he said was: suppose I'm looking at myself in a full-length mirror while on the other side of the room another person watches me.
 
 [03:45:30] Art Bell:  
 Yes.
@@ -3831,7 +3831,7 @@ I've called to give you a mirror story.
 Okay. Fire away.
 
 [03:47:04] Caller 37:  
-Well, about 18 years ago, I had a dream, and I had a dream where there was a woman in the in the dream, and I felt very connected to her, and I reached out and I touched her. Now I'm not going to go into the dream because that's not really the story. But about two months ago, I was doing stuff in the bathroom and I looked in the mirror and all of a sudden I recognized the woman
+Well, about 18 years ago, I had a dream, and I had a dream where there was a woman in the dream, and I felt very connected to her, and I reached out and I touched her. Now I'm not going to go into the dream because that's not really the story. But about two months ago, I was doing stuff in the bathroom and I looked in the mirror and all of a sudden I recognized the woman
 
 [03:47:28] Art Bell:  
 From the dream.
@@ -3873,7 +3873,7 @@ Right? I saw myself. Well, I looked and I recognized the woman from the dream, a
 That is so freaky.
 
 [03:48:24] Caller 37:  
-So the so the vision that I saw, or the reflection in the mirror at the time that I touched it two months ago, was the young me.
+So the vision that I saw, or the reflection in the mirror at the time that I touched it two months ago, was the young me.
 
 [03:48:31] Art Bell:  
 God, well, I've got to ask. I mean, how did you take all this? I mean, just in stride, or did the hairs on the back of your neck?

@@ -878,7 +878,7 @@ Well, of course, it sounds terribly cliche, doesn't it? That the Nazis may have 
 Oh, indeed.
 
 [01:30:57] Nick Cook:  
-And unfortunately, what we have in this period is a very unpleasant intertwined story between what the SS were doing, funding what they would have looked upon as novel science, science that perhaps might have led to some breakthrough technologies that might have helped win them the war, and at the and at the same time their ghastly involvement in the concentration camps and the Holocaust. And as a result, these stories that the story of their scientific work has become blurred and to a large degree lost by the horrors of their crimes.
+And unfortunately, what we have in this period is a very unpleasant intertwined story between what the SS were doing, funding what they would have looked upon as novel science, science that perhaps might have led to some breakthrough technologies that might have helped win them the war, and at the same time their ghastly involvement in the concentration camps and the Holocaust. And as a result, these stories that the story of their scientific work has become blurred and to a large degree lost by the horrors of their crimes.
 
 [01:31:41] Art Bell:  
 Who's Kammler? Is it Kammler?
@@ -1148,7 +1148,7 @@ Well, this gets to the heart of a kind of rather chilling new kind of war form k
 Well, one satellite had trouble a few years ago. It was really interesting. And oh wow, Nick, ATM machines stopped working, grocery stores came to a halt, all sorts of weird things happened across. Doctors' pagers weren't going off. I mean, it was just sort of a little taste and a little touch of what could happen if the massive array of satellites that we've got suddenly was for some reason disabled? Is our economy - are we getting too dependent on something that's that potentially fragile?
 
 [02:19:39] Nick Cook:  
-Well, I think there's no question that our level of investments in kind of Internet-based technologies, in communications that rely on you know solid-state means of transmission, all of these are prone to electronic attack. And if you know, if again we kind of extrapolate from what is being invested in by our side in those types of technologies, and we get a kind of glimpse of that through conflicts like last year's Iraq conflict, it was interesting. A lot of there was a lot of debate about, you may remember, about shock and awe in the in the days preceding our the initial assault on Iraq.
+Well, I think there's no question that our level of investments in kind of Internet-based technologies, in communications that rely on you know solid-state means of transmission, all of these are prone to electronic attack. And if you know, if again we kind of extrapolate from what is being invested in by our side in those types of technologies, and we get a kind of glimpse of that through conflicts like last year's Iraq conflict, it was interesting. A lot of there was a lot of debate about, you may remember, about shock and awe in the days preceding our the initial assault on Iraq.
 
 [02:20:22] Art Bell:  
 You bet.
@@ -1415,7 +1415,7 @@ Well, that's kind of my motto, Art, which is that you know here's what we know a
 How frequently, when you're in, oh I don't know, a company or an installation or something, and they're demonstrating something to you, do you get the feeling that the guy demonstrating it is sort of saying between the lines, "Man, I wish I could show you what we're doing right now, but I, you know, I can't."
 
 [02:49:14] Nick Cook:  
-Oh yes, a lot. And actually, if you read between the, if you read between the lines of The Hunt for Zero Point, my book, I mean, that is essentially that's one of the things that keeps me going in the hunt, is this feeling all the time of these incredibly interesting places that I'm going to, people I'm talking that behind the scenes there is technology being worked on that these guys can't talk about. But they're, you know, they would, they so want to. They are, after all, engineers and scientists. They want to share this knowledge. But of course they're signed up to some pretty austere secrecy oaths, and so they don't.
+Oh yes, a lot. And actually, if you read between the lines of The Hunt for Zero Point, my book, I mean, that is essentially that's one of the things that keeps me going in the hunt, is this feeling all the time of these incredibly interesting places that I'm going to, people I'm talking that behind the scenes there is technology being worked on that these guys can't talk about. But they're, you know, they would, they so want to. They are, after all, engineers and scientists. They want to share this knowledge. But of course they're signed up to some pretty austere secrecy oaths, and so they don't.
 
 [02:49:49] Art Bell:  
 But do you ever try and get these guys? Do you ever try to get these guys into a pub somewhere and get them greased up a little bit and just pick?

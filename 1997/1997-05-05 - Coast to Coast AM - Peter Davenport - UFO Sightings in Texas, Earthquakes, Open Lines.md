@@ -1351,7 +1351,7 @@ You think so? Well, the Republic, sir, I've got news for you, is in trouble.
 Oh no, it is, and I agree with a lot that you wrote about. That's that. Of course, is not why I called. It's not why I called. I did call because of Richard Hoagland, and I have attended a Richard Hoagland seminar in Boulder several years ago in the month of February. I think it was ninety-five. Yes. And I think one thing that we need to realize as Americans, we need to realize who we are. We think we're free men and women, but we really and truly are the slaves of a civilian and military industrial complex.
 
 [01:20:47] Art Bell:  
-You know, I actually, I actually disagree with that.
+You know, I actually disagree with that.
 
 [01:20:50] Caller 27 (Ed):  
 Well, we're only going to know what Uncle Sam wants you to know, and you're
@@ -1420,7 +1420,7 @@ From southeastern Connecticut, and I got to tell you that twelve ten a.m. is the
 Well, then say
 
 [01:25:08] Caller 29:  
-Thank you, WPHT. Absolutely beautiful signal. A little bit of a little bit of fading, but not bad at all. Good, Art. You said you didn't want to talk too much about the Fed. That's fine, but you could confirm this for me or one of your listeners. I had heard from several sources that the IRS, the Internal Revenue Service, is also a private, if you will, entity or agency?
+Thank you, WPHT. Absolutely beautiful signal. A little bit of fading, but not bad at all. Good, Art. You said you didn't want to talk too much about the Fed. That's fine, but you could confirm this for me or one of your listeners. I had heard from several sources that the IRS, the Internal Revenue Service, is also a private, if you will, entity or agency?
 
 [01:25:31] Art Bell:  
 No,
@@ -1530,7 +1530,7 @@ Well, yeah, we do. And but one of the things that's been done is to locally heat
 I'm quite. You're going to be getting a ahead of a lot of people in what they understand out there. I look. I fully understand what you're saying, and it is interesting research. However, when you talk about a billion watts or more, I'm sorry, a hundred billion watts, and you talk about a secondary goal of HAARP, which is to map underground tunnels and bunkers, then you've got to imagine enough radiation in a relatively small area returning to Earth to penetrate the ground. Now, that is a fairly serious amount of radiation, and wherever it is that it comes back to Earth, it must first pass through whatever is above Earth, and that is what people are concerned about. And I don't minimize that. I think that might be a concern.
 
 [01:38:33] Caller 30:  
-No, I see. I just, I just feel that some of the things I can't get into specific parameters of some of the systems, but while this is the most powerful, there there's been some systems in use that are very close to approaching, not in use by the United States, but by other countries that have been in use that, yes, sir, for horizon radar purposes. Oh
+No, I see. I just feel that some of the things I can't get into specific parameters of some of the systems, but while this is the most powerful, there there's been some systems in use that are very close to approaching, not in use by the United States, but by other countries that have been in use that, yes, sir, for horizon radar purposes. Oh
 
 [01:38:53] Art Bell:  
 Yes, I know the woodpecker, the Russian woodpecker. I appreciate the call, sir. But again, you're not grasping the difference. In those cases, these were signals that arrived at the ionosphere broadly, and even if they tried to heat it, their efforts generally went for naught. But now we have developed a kind of a reverse thing, where it's a broad signal when transmitted from the Earth, and where it hits the ionosphere is going to be like a spot beam. I'm not sure whether everybody is following me on this or not, but there is some reason for concern. Look, when there's new technology, people get it, you know, concerned. When they exploded the first atomic bomb, there were a lot of scientists who thought that it might actually ignite in a chain reaction the atmosphere of the Earth. Think about that. A lot of them thought that, and they went ahead anyway. Now think about that a little bit. They went ahead anyway. They might have ignited the atmosphere of the Earth in an actual nuclear chain reaction, but they went ahead and tried it anyway. Now, how well are you going to sleep at night knowing that? East of the Rockies, you're on the air.

@@ -68,7 +68,7 @@ They've said they have a fifty caliber machine gun, shades of Waco.
 Yeah.
 
 [00:06:15] Art Bell:  
-And and yes, some sort of some sort of bomb expert who, from time to time, with dynamite, the neighbors would hear it.
+And and yes, some sort of bomb expert who, from time to time, with dynamite, the neighbors would hear it.
 
 [00:06:24] Caller 2:  
 Mm-hmm. And they've already said there's going to be explosion like we've never heard. I just don't understand why we don't tear gas the hell out of the place and go in.
@@ -238,7 +238,7 @@ But further claims that there was a U.S. citizen present during her torture who 
 Yeah, there is another lady making a similar protest regarding the death of her husband,
 
 [00:18:47] Caller 4:  
-Right? Right. I've seen, I've seen and read about that as well. You know, regarding the Monroe Doctrine or the Prime Directive. I mean, certainly, we tend to get into these messy situations that we just don't have any business in. Certainly not not as far as death squads are concerned or Bosnia. I don't see what our what our goal is there. What our what our you know what direction we're heading.
+Right? Right. I've seen, I've seen and read about that as well. You know, regarding the Monroe Doctrine or the Prime Directive. I mean, certainly, we tend to get into these messy situations that we just don't have any business in. Certainly not not as far as death squads are concerned or Bosnia. I don't see what our goal is there. What our what our you know what direction we're heading.
 
 [00:19:20] Art Bell:  
 Well, I don't either. Sorry about the death of Ron Brown. They were going to try to do some rebuilding and get some money injected into the area, so that's tragic. But we are due to leave, and they say we will be out on time. And it is my firm opinion when we leave Bosnia, the fighting is going to resume.
@@ -286,7 +286,7 @@ But
 Bye. First time caller line, you're on the air. Good morning. I think we missed them. A wild card line, you're on the air. Hello.
 
 [00:22:13] Caller 6 (Charlie Liberal):  
-Charlie, liberal in California. First of all, the guy who made the point that someone breaking the laws the way these individuals did would be punished a lot worse than in Mexico. Well, he's absolutely right in that point. There's no, there's no question about that.
+Charlie, liberal in California. First of all, the guy who made the point that someone breaking the laws the way these individuals did would be punished a lot worse than in Mexico. Well, he's absolutely right in that point. There's no question about that.
 
 [00:22:32] Art Bell:  
 Yeah.
@@ -370,7 +370,7 @@ A couple quick points for you, then a quickening note.
 All right.
 
 [00:36:02] Caller 7 (Mister Nomad):  
-Oh, one on the on the guy that called about the Freemen, saying we should go in and gas them. I think it's pretty naive to think that they don't have a bunch of gas masks already. Anyway,
+Oh, one on the guy that called about the Freemen, saying we should go in and gas them. I think it's pretty naive to think that they don't have a bunch of gas masks already. Anyway,
 
 [00:36:11] Art Bell:  
 That's a good bet.
@@ -385,7 +385,7 @@ Look, I don't want to see a war start on either side. There has been no fatality
 Yeah, well, I definitely think they're handling this different than they would have, you know, because of what happened at Waco.
 
 [00:36:33] Art Bell:  
-They are, and a short of one fatigue-clad loony up in Michigan, the rest of the rest of the militias are staying away and urging everybody else to stay away. And even the militias, even the militias, are saying this is not Waco, this is not Ruby Ridge, it's not the same. And let's not go in.
+They are, and a short of one fatigue-clad loony up in Michigan, the rest of the militias are staying away and urging everybody else to stay away. And even the militias, even the militias, are saying this is not Waco, this is not Ruby Ridge, it's not the same. And let's not go in.
 
 [00:37:02] Caller 7 (Mister Nomad):  
 Yeah, I'm glad they're taking that stance and kind of figure that out.
@@ -1191,7 +1191,7 @@ Yeah, that's what I thought. But
 Why do you think talk radio does so well? They're all out there bored to death.
 
 [01:34:51] Caller 18 (Charles):  
-I was pretty shocked by the by the statement.
+I was pretty shocked by the statement.
 
 [01:34:55] Art Bell:  
 Actually, yeah. Well, there is a big thank you. There's a big controversy going on now in Hollywood about why there are not more Academy Awards given to black actors and actresses and producers. And Jesse Jackson, you'll you recall, conducted a protest. He really he kind of picked the wrong the wrong time. Obviously, with so many blacks involved in this last presentation, if not getting the award, certainly involved. Didn't come off too well. Kind of fizzled, like the Freemen rally, where hundreds were going to show up, and eight people showed up. Eight, in fact, in fact, it was hard to see the eight people for all the reporters. West of the Rockies, you're on the air. Hello, hello,
@@ -1685,7 +1685,7 @@ Probably not. On the subject of Christianity and and being a bad Christian or a 
 I'm a bad, bad, bad Christian.
 
 [02:07:43] Caller 21 (Joe):  
-Well, I'm not so sure. That may be true, but I don't know if it's necessarily a bad thing. There's a lot of a lot of talk in the Bible about the fact that that Christianity and religion and churches especially are for sinners, and then that's the place where you can go, and the Bible's the thing that you can read to try to get get help.
+Well, I'm not so sure. That may be true, but I don't know if it's necessarily a bad thing. There's a lot of talk in the Bible about the fact that that Christianity and religion and churches especially are for sinners, and then that's the place where you can go, and the Bible's the thing that you can read to try to get get help.
 
 [02:08:06] Art Bell:  
 Well, that's the place for me then.
@@ -1946,7 +1946,7 @@ No, I don't think think so either. But I'd rather have them talk than somebody r
 Yes.
 
 [02:21:48] Caller 25 (James):  
-Can I comment real quick on the on the Southern California thing?
+Can I comment real quick on the Southern California thing?
 
 [02:21:52] Art Bell:  
 Sure.

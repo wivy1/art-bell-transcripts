@@ -2701,7 +2701,7 @@ I know. I understand that point, but I just I object to it on that basis. It doe
 I and I wonder. I mean, what kind of weird position are we in the U.S.? This technology is going to go forward. It's going forward in Great Britain and all around the world right now, but we're considering laws against it. No research here. Do you think? Would you dare we pass such a law and not do it here while the rest of the world does?
 
 [02:44:23] Caller 39 (Wendy):  
-If we were to, if we were to find it morally offensive, then I see that we would have no choice but to, in order to keep our own conscience cleared, no matter what other countries were doing. But it would put us behind medically, you know.
+If we were to find it morally offensive, then I see that we would have no choice but to, in order to keep our own conscience cleared, no matter what other countries were doing. But it would put us behind medically, you know.
 
 [02:44:39] Art Bell:  
 Not just medically, but even militarily.

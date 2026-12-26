@@ -158,7 +158,7 @@ It is indeed. Two other numbers for you. One is the East of the Rockies number w
 And now J.W. McGinnis, once again. Oh, wait a minute. We'll put you over here, Mr. McGinnis. There we are, Mr. McGinnis. You're back on the air again.
 
 [00:19:10] J.W. McGinnis:  
-Okay. I, in a quick summary, our organization was founded 10 years ago, with the with the focus on bringing some recognition to Tesla in areas where he's not given the true credit that he deserves. And as we, as an organization, grew with a lot of help from our volunteers who just seem to come to the plate all the time. We decided to expand ourselves and start publishing a magazine, and then to go further and open up a bookstore where people could get the materials that aren't- you just can't normally get through normal channels when you reach out to get books, especially those books that would fall into what we would call the scientific field.
+Okay. I, in a quick summary, our organization was founded 10 years ago, with the focus on bringing some recognition to Tesla in areas where he's not given the true credit that he deserves. And as we, as an organization, grew with a lot of help from our volunteers who just seem to come to the plate all the time. We decided to expand ourselves and start publishing a magazine, and then to go further and open up a bookstore where people could get the materials that aren't- you just can't normally get through normal channels when you reach out to get books, especially those books that would fall into what we would call the scientific field.
 
 Although the bookstore now carries hundreds and hundreds and hundreds of titles, we do have one of the best selections of scientific material that you can find anywhere.
 
@@ -204,7 +204,7 @@ His mother was right on the spot. She saw what he did, and I mean, she hailed it
 So that's how it began. There's a lot of myth, I think, around Nikola Tesla. I will have people that will call my shows all the time, Mr. McGinnis, and they will say Tesla did this or did that, attributing incredible things to him. Yes. What, in fact, is true about Nikola Tesla? They will say, for example, he invented a way that everybody in the world could receive electrical power through the air.
 
 [00:24:20] J.W. McGinnis:  
-Well, there's two different schools of thought on that, and he had two distinct, different ways of transmitting this electricity, not necessarily through the air all the time, but through the through the earth itself.
+Well, there's two different schools of thought on that, and he had two distinct, different ways of transmitting this electricity, not necessarily through the air all the time, but through the earth itself.
 
 [00:24:33] Art Bell:  
 All right.
@@ -336,7 +336,7 @@ Right.
 And then what?
 
 [00:30:40] J.W. McGinnis:  
-Well, it completes a circuit. We, we have a negative charge coming from the from the ground plane, and we have a positive charge coming from outer space.
+Well, it completes a circuit. We, we have a negative charge coming from the ground plane, and we have a positive charge coming from outer space.
 
 [00:30:50] Art Bell:  
 From a ground plane, you mean the Earth, or do you mean right? Simply the Earth or a ground?
@@ -880,7 +880,7 @@ People had had somehow found a way to get into the soil and had constructed some
 Oh, no, you're right. Richard Hoagland has had much, much the very same thing to say that a number of the photographs that were available now are not available.
 
 [01:10:08] J.W. McGinnis:  
-Let me- Well, that's only that's only one side of the coin. But the other side of the coin deals with energy. You see, the moon itself is actually, you know, if we were going to have free energy tomorrow, we could have it easy enough. We've been to the moon before. We can return there again. The job isn't that big. But what we need to do is to harvest this helium-3 that is constantly being embedded into the soil of the planet.
+Let me- Well, that's only one side of the coin. But the other side of the coin deals with energy. You see, the moon itself is actually, you know, if we were going to have free energy tomorrow, we could have it easy enough. We've been to the moon before. We can return there again. The job isn't that big. But what we need to do is to harvest this helium-3 that is constantly being embedded into the soil of the planet.
 
 What we need to do is to first of all situate a couple of ovens there that can cook out that helium-3. Once it's cooked out and in a gaseous form, if it's put onto a vehicle, just a vehicle the size of the space shuttle, as an example, if we just brought that back, that cargo bay full of helium-3, this would give us all we would need for safe fusionable energy for one year for this whole country. Because using this helium-3 is a big sidestep that we don't have to take if we have to rely on the technology that we have here, earthbound.
 
@@ -1029,7 +1029,7 @@ Well, it's 24 hours. We do have a an answering system that will pick up all the 
 All right. All right. So, so that's one aspect of HAARP. Okay, so-
 
 [01:18:00] J.W. McGinnis:  
-One, the, the thing about HAARP that I wanted to point out is that it's a preda-, it's a, it's a stepchild of some of the work that Tesla was doing back in 1899 up to 1908, when it's speculated that Tesla may have caused that big explosion there, the Tunguska explosion in 1908. That's the one where they didn't know if it was a meteor came down and destroyed 200 square miles of forest and tundra.
+One, the, the thing about HAARP that I wanted to point out is that it's a preda-, it's a stepchild of some of the work that Tesla was doing back in 1899 up to 1908, when it's speculated that Tesla may have caused that big explosion there, the Tunguska explosion in 1908. That's the one where they didn't know if it was a meteor came down and destroyed 200 square miles of forest and tundra.
 
 [01:18:27] Art Bell:  
 Is, isn't that the general? Is that not the generally accepted explanation?
@@ -1101,7 +1101,7 @@ Manhattan Island.
 [01:22:39] J.W. McGinnis:  
 Yes, and this was Nikola Tesla, and this was Tesla's oscillator. Art, this was a device that was about the size of a pack of cigarettes, and with it, the internal power sources, we're unaware of what they are, because this too was a device that was seized by our FBI when Tesla died in January of 1943.
 
-But originally speaking, Tesla was going through Manhattan and had run across a group that was tearing down some buildings, and he said, "You know, you guys are working too hard. What you really ought to do is have a device like this," and he took this thing that was the size of a cigarette box and applied it to a building, and immediately the whole island started to shake. I mean, it was shaking and quaking all over the place, and then Tesla removed it from the, from the building.
+But originally speaking, Tesla was going through Manhattan and had run across a group that was tearing down some buildings, and he said, "You know, you guys are working too hard. What you really ought to do is have a device like this," and he took this thing that was the size of a cigarette box and applied it to a building, and immediately the whole island started to shake. I mean, it was shaking and quaking all over the place, and then Tesla removed it from the building.
 
 When it was reported in The New York Times, they had a headline and it just said, you know, "Earthquake, Manhattan Island," and then at the bottom of the story they said, no, it was no earthquake, it was just Nikola Tesla again experimenting with some of his new devices. You know, that-
 
@@ -1523,7 +1523,7 @@ Course
 [01:48:09] J.W. McGinnis:  
 It dried up. But Tesla never took no for an answer, and he did go back in a short period thereafter, and he put a stack of technology down on J.P. Morgan's desk. And this technology was heating units, cooling units, electric airplanes, electric cars, all sorts of technology.
 
-And I told J.P. that he would give him one half of the royalties if he could only get another couple of hundred thousand dollars. J.P. Morgan, having everybody on hook west of Niagara Falls to Chicago and south to the tip of Florida, was very reluctant to give up that power, and so he turned them down. It was a, it was a business decision, but there is some other scholterery that occurred.
+And I told J.P. that he would give him one half of the royalties if he could only get another couple of hundred thousand dollars. J.P. Morgan, having everybody on hook west of Niagara Falls to Chicago and south to the tip of Florida, was very reluctant to give up that power, and so he turned them down. It was a business decision, but there is some other scholterery that occurred.
 
 [01:48:52] Art Bell:  
 Well, that's a classic question. Where do we put the meter? Want no meter?

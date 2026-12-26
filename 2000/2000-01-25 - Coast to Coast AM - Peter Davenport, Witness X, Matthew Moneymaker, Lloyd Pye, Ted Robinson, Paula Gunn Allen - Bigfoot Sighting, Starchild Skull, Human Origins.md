@@ -656,7 +656,7 @@ Sure,
 It was a group of people who came to you. Several? How many?
 
 [00:53:08] Lloyd Pye:  
-It was it was a meeting. The owners and some friends of theirs, and we had a meeting. Believe it or not, in the lobby of a of a motel that I was staying in on one of my speaking venues.
+It was it was a meeting. The owners and some friends of theirs, and we had a meeting. Believe it or not, in the lobby of a motel that I was staying in on one of my speaking venues.
 
 [00:53:20] Art Bell:  
 Oh, that's fine.
@@ -743,7 +743,7 @@ But all the bones, put them in the basket. But she knew she had done something t
 You mean all the bones were washed away?
 
 [00:56:58] Lloyd Pye:  
-All the bones were gone. But she went looking and she found the two skulls minus the lower jaws. Your lower jaw is not attached to your skull. Your mandible is not attached by anything. So the mandibles were gone, but she did find the two skulls. She took those back, snuck them into her baggage, told no one, and snuck them back into the into the states. And then didn't tell anybody, but just kept them her whole life.
+All the bones were gone. But she went looking and she found the two skulls minus the lower jaws. Your lower jaw is not attached to your skull. Your mandible is not attached by anything. So the mandibles were gone, but she did find the two skulls. She took those back, snuck them into her baggage, told no one, and snuck them back into the states. And then didn't tell anybody, but just kept them her whole life.
 
 [00:57:22] Art Bell:  
 She immigrated to the U.S.
@@ -1127,7 +1127,7 @@ Well, one of the problems we have with money with this thing is we have to be ex
 No, but I mean, if you walk into the front door of the Smithsonian or I don't know some other large organization that would have the kind of money to look into this.
 
 [01:22:22] Lloyd Pye:  
-I wouldn't put it in the hands of the Smithsonian, Art. I don't think I'd ever see it again. I think it would be disappeared. I wouldn't. I wouldn't trust them with anything, frankly. You know, I hate to say that, but there are so many stories out there about them disappearing artifacts that didn't fit the paradigm. I wouldn't, I wouldn't dare do that. I would, I would really have to go with people that would would be more open to doing this thing on a on a open and above board basis. And I, I don't think they would do that. I really don't.
+I wouldn't put it in the hands of the Smithsonian, Art. I don't think I'd ever see it again. I think it would be disappeared. I wouldn't. I wouldn't trust them with anything, frankly. You know, I hate to say that, but there are so many stories out there about them disappearing artifacts that didn't fit the paradigm. I wouldn't, I wouldn't dare do that. I would, I would really have to go with people that would would be more open to doing this thing on a open and above board basis. And I, I don't think they would do that. I really don't.
 
 [01:22:56] Art Bell:  
 What do you imagine? I mean, I'm imagining this human skeleton lying horizontally with the arm only of the whatever it is, Starchild,
@@ -1214,7 +1214,7 @@ Indirectly through a friend of ours, common friend, showed me the photographs an
 What delineate you've never seen anything like it? Would that include the possibility or even probability of a simple human deformity?
 
 [01:33:30] Ted Robinson:  
-Well, of course, in the in the course of human evolution, we've gone through a lot of changes over the last four million years, and one of the striking things, if you, as an example, I don't know if anyone who's listening has a copy of the August twenty third, nineteen ninety nine copy of Time magazine, is quite a good article on how man evolved. And if you take Australopithecus afarensis, a creature that existed three point six million to two point nine million years ago in Laetoli, Tanzania, the striking thing is the very small braincase and the very large face. And with evolution over the last four million years, what has occurred has been a gradual expansion of the braincase as the brain became larger, and the face has become smaller. And Lloyd has measured. I'm taking Lloyd's word for this because it's a tricky thing to do. But he has measured the brain volume of this particular skull and states that it's 400 cc larger than a human adult. Now, in terms of our evolution, 200 cc increase is that a constitutes a different species of
+Well, of course, in the course of human evolution, we've gone through a lot of changes over the last four million years, and one of the striking things, if you, as an example, I don't know if anyone who's listening has a copy of the August twenty third, nineteen ninety nine copy of Time magazine, is quite a good article on how man evolved. And if you take Australopithecus afarensis, a creature that existed three point six million to two point nine million years ago in Laetoli, Tanzania, the striking thing is the very small braincase and the very large face. And with evolution over the last four million years, what has occurred has been a gradual expansion of the braincase as the brain became larger, and the face has become smaller. And Lloyd has measured. I'm taking Lloyd's word for this because it's a tricky thing to do. But he has measured the brain volume of this particular skull and states that it's 400 cc larger than a human adult. Now, in terms of our evolution, 200 cc increase is that a constitutes a different species of
 
 [01:34:56] Art Bell:  
 A different species.
@@ -1268,7 +1268,7 @@ Not an explanation for the deformity.
 How many points of difference when viewing the skull or the photographs are there, and does it cause you to say this is not or was not a human skull, or do you lean in that direction? How strongly do you feel about?
 
 [01:38:15] Ted Robinson:  
-Well, there are two possibilities here. I don't want to speculate, although I, you know, off the cuff may have my own ideas. The orbits, if you can see them on the on the photograph, are very shallow compared to a human. The optic nerve comes through very low, about halfway down the nose, which is very different from human.
+Well, there are two possibilities here. I don't want to speculate, although I, you know, off the cuff may have my own ideas. The orbits, if you can see them on the photograph, are very shallow compared to a human. The optic nerve comes through very low, about halfway down the nose, which is very different from human.
 
 [01:38:45] Art Bell:  
 Boy, it sure is.
@@ -1433,7 +1433,7 @@ Well, it's as he said earlier. Certainly not entirely human. One one can argue t
 Yeah, I listen to him very closely, and in every way that he could seem to be trying to say it, even though he didn't come right out and say it, I definitely got the impression that he feels it was not human.
 
 [01:56:41] Lloyd Pye:  
-Yeah. Well, he has to speak a lot more elliptically than I do. I mean, I can tell you, there's nothing like that in the in the books, and and we those of us that have studied and really looked for it know that this is this is something. You know, another hallmark we no one's mentioned yet, but another hallmark of deformity is asymmetry. You get lopsidedness. You don't get this thing is astonishingly symmetrical everywhere you look in it, particularly in the eye sockets. Those who would like to say, well, some kind of cranial pressure pressed those eye sockets down like that.
+Yeah. Well, he has to speak a lot more elliptically than I do. I mean, I can tell you, there's nothing like that in the books, and and we those of us that have studied and really looked for it know that this is this is something. You know, another hallmark we no one's mentioned yet, but another hallmark of deformity is asymmetry. You get lopsidedness. You don't get this thing is astonishingly symmetrical everywhere you look in it, particularly in the eye sockets. Those who would like to say, well, some kind of cranial pressure pressed those eye sockets down like that.
 
 [01:57:14] Art Bell:  
 Right, but but but it's symmetrical in both sides. Absolutely, perfect.
@@ -1481,7 +1481,7 @@ Doesn't it, Bob?
 Yes.
 
 [01:59:26] Paula Gunn Allen:  
-And that story is, of course, an extremely old European legend. Which, by the way, is one of the weird things about this. This story I'm telling you is in one form or another all over the Americas, North and South. Not only that, in other forms, it's in Africa, Asia, Europe, Australia, and you just you just can't do that unless we're talking about some kind of fact. Because they don't come up with the same religions, they don't come up with the same understanding of the world.
+And that story is, of course, an extremely old European legend. Which, by the way, is one of the weird things about this. This story I'm telling you is in one form or another all over the Americas, North and South. Not only that, in other forms, it's in Africa, Asia, Europe, Australia, and you just can't do that unless we're talking about some kind of fact. Because they don't come up with the same religions, they don't come up with the same understanding of the world.
 
 [01:59:54] Art Bell:  
 Right.
@@ -1754,7 +1754,7 @@ That's it. You're following me?
 Oh, sure. And of multi-dimensionality.
 
 [02:21:34] Paula Gunn Allen:  
-Yep. And so I think that's what they do. Is they and certainly our so-called legends. They're not legends. They're our oral tradition. They tell us a lot about this. I've written about it. I've got a couple books that focus on these, on the oddity of the way the world works from a native point of view, because we interface continually with these beings, and that's very hard to convey to modern people, because modern people are raised not to notice that. Although actually, it happens to us all all the time. We just we just don't talk about it to each other.
+Yep. And so I think that's what they do. Is they and certainly our so-called legends. They're not legends. They're our oral tradition. They tell us a lot about this. I've written about it. I've got a couple books that focus on these, on the oddity of the way the world works from a native point of view, because we interface continually with these beings, and that's very hard to convey to modern people, because modern people are raised not to notice that. Although actually, it happens to us all all the time. We just don't talk about it to each other.
 
 [02:22:08] Art Bell:  
 Sure, there's a lot of things we don't talk about to each other.
@@ -1999,7 +1999,7 @@ No, I have not approached them. They have not approached me. Again, with the pol
 I think that's a very unfair allegation. Well, you don't know that to be true at all.
 
 [02:40:00] Lloyd Pye:  
-It may be. I'm not I'm not saying that it's not. I'm not saying anything, and I'm not casting aspersions on them at all. I'm saying that when I look at what the critics are going to do to us, that's I'm trying to avert that as much as possible.
+It may be. I'm not saying that it's not. I'm not saying anything, and I'm not casting aspersions on them at all. I'm saying that when I look at what the critics are going to do to us, that's I'm trying to avert that as much as possible.
 
 [02:40:11] Art Bell:  
 Yeah, but NIDS is a very legitimate upscale organization that provides scientists and scientific inquiry, and I can't I can't understand why you would turn up your nose at that.

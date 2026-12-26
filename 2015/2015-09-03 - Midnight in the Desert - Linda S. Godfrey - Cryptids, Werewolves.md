@@ -395,7 +395,7 @@ Right?
 You know what what the conditions were. But solar flares seem to have a higher positivity rate than full moons, and to me that makes a lot of sense because when there's a sun storm, what does that affect electromagnetic systems? What does the human body? What are animal bodies? We are electro. We generate our own electromagnetic fields. That's what we are. The electromagnetic field holds all these atoms together that make up our body.
 
 [00:51:51] Art Bell:  
-Well, look at our look at our brains, Linda. Have you ever watched an operation where they're doing they're doing brain surgery on a guy?
+Well, look at our brains, Linda. Have you ever watched an operation where they're doing they're doing brain surgery on a guy?
 
 [00:51:58] Linda S. Godfrey:  
 Yeah.
@@ -566,7 +566,7 @@ I do my own research. I have trail cams out. I, you know, assist people and do d
 Really?
 
 [01:11:45] Linda S. Godfrey:  
-Well, Bigfoot sightings are a lot more common than the than the Wolfman's or Dogman sightings. There are many, many more of them. I'm not sure why that is. If the population is higher, or the Dogmen are more reclusive, or they're just not quite so huge that you know they're as easy to see. But yeah, I've had other experiences with them.
+Well, Bigfoot sightings are a lot more common than the Wolfman's or Dogman sightings. There are many, many more of them. I'm not sure why that is. If the population is higher, or the Dogmen are more reclusive, or they're just not quite so huge that you know they're as easy to see. But yeah, I've had other experiences with them.
 
 [01:12:06] Art Bell:  
 From listeners.

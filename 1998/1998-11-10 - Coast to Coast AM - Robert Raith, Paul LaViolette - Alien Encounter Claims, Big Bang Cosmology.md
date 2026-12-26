@@ -1257,7 +1257,7 @@ You have to understand, we'd be talking all day to explain just what in what's i
 yes.
 
 [02:21:26] Paul LaViolette:  
-It's just it's just impossible to describe all these things, and it's true. This ancient science is in very close harmony with mystical teachings. The concepts have been communicated symbolically in the myths. is another way of transmitting knowledge.
+It's just impossible to describe all these things, and it's true. This ancient science is in very close harmony with mystical teachings. The concepts have been communicated symbolically in the myths. is another way of transmitting knowledge.
 
 [02:21:49] Caller 2 (Mike):  
 Yes.
@@ -1473,7 +1473,7 @@ Well, in terms of everyone's capable of thinking of eternity from a starting poi
 I see. I see. I see. Oh, I see.
 
 [02:36:55] Caller 5 (Rainbow):  
-But on the on the other end, wouldn't it be logical that if eternity went one way, it wouldn't be eternal if it didn't go the other way also?
+But on the other end, wouldn't it be logical that if eternity went one way, it wouldn't be eternal if it didn't go the other way also?
 
 [02:37:03] Art Bell:  
 Well said, actually, and actually that is what you've been saying, isn't it, Doctor?
@@ -1620,7 +1620,7 @@ Well
 possible.
 
 [02:45:29] Paul LaViolette:  
-You can approach the conclusion of a higher dimension in a in an existence that goes beyond the physical by studying the physical. That that's the approach. If you take the approach of systems theory, studying the structure of existence. You come to inevitable conclusion that there must that we are a manifestation of a beyond, and that there is an eternality, to life. So it's not it's not just figment of our imagination. Through logic, you can come to the same conclusion.
+You can approach the conclusion of a higher dimension in a in an existence that goes beyond the physical by studying the physical. That that's the approach. If you take the approach of systems theory, studying the structure of existence. You come to inevitable conclusion that there must that we are a manifestation of a beyond, and that there is an eternality, to life. So it's not just figment of our imagination. Through logic, you can come to the same conclusion.
 
 [02:46:05] Art Bell:  
 You can. It is interesting that if you go into the jungles of Brazil and you encounter a tribe that has never before touched been touched by civilization, they inevitably worship something. And have some sort of belief in an afterlife. Inevitably, they do. And so I suppose your conclusion would be as good as Matthew Alper's. All right, first time caller line. You're on the air with Doctor LaViolette. Hi.

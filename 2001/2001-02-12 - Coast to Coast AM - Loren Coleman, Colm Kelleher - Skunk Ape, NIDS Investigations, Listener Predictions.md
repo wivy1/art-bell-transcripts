@@ -836,7 +836,7 @@ So you remember last at the end of 1999, Christmas 1999, there were several repo
 Yes.
 
 [01:41:58] Colm Kelleher:  
-So we put up the we put up the various links having to do with those. And
+So we put up the various links having to do with those. And
 
 [01:42:03] Art Bell:  
 All right. So unless the link died, and that sometimes happens, it should be accessible. Otherwise, maybe there was a link that simply went away.
@@ -2054,7 +2054,7 @@ But, um— He wrote a tremendous book. He could tell you about microwaves and pl
 Okay.
 
 [03:22:12] Caller 10 (Gary):  
-My prediction has to do with the CIA 2015 report. Sort of, I think in the next year we're going to see evidence of much more collusion between the Russian crime mafias and maybe even joining up with the criminal element in China. You know, they just they just broke a case in Shenyang, in upper northeast China, right below the Soviet Far East, where the they're going to put on this Chinese gang boss plus party officials. They're having tremendous corruption in China now, and I think the two possibly could join up, and that could be I think that's one of the worst sources of terrorism the CIA is worried about, though they don't want to name it.
+My prediction has to do with the CIA 2015 report. Sort of, I think in the next year we're going to see evidence of much more collusion between the Russian crime mafias and maybe even joining up with the criminal element in China. You know, they just broke a case in Shenyang, in upper northeast China, right below the Soviet Far East, where the they're going to put on this Chinese gang boss plus party officials. They're having tremendous corruption in China now, and I think the two possibly could join up, and that could be I think that's one of the worst sources of terrorism the CIA is worried about, though they don't want to name it.
 
 [03:22:46] Art Bell:  
 Well, look, the Russian mafia, if they were to join with the Chinese or some faction of the Chinese, would all be profit-oriented, right? Well,

@@ -309,7 +309,7 @@ Well, I think that it is, and why we excuse it is because our society is in fact
 So what do you propose to do?
 
 [00:31:20] Art Bell:  
-That is a that is a fault or a benefit of capitalism. I don't know what which the answer is, but it is a true statement. I don't deny it.
+That is a fault or a benefit of capitalism. I don't know what which the answer is, but it is a true statement. I don't deny it.
 
 [00:31:28] Caller 3:  
 So what do you propose to do about it?
@@ -2292,7 +2292,7 @@ But this gentleman was investigating a lot of the, I guess you'd say, the allega
 Right.
 
 [02:13:12] Caller 27:  
-I got the strong impression from the gentleman that he, although he agreed with her that that the government is quite heavy-handed in many cases, and that he was grateful for her work in the Big Lie video. He also pointed out the fact that whenever anybody, particularly anybody who was sympathetic with Linda Thompson's aims as far as being anti-big government, anti-tyranny, would point out technical flaws, most notably the supposed flame shooting out of the out of the tank turret.
+I got the strong impression from the gentleman that he, although he agreed with her that that the government is quite heavy-handed in many cases, and that he was grateful for her work in the Big Lie video. He also pointed out the fact that whenever anybody, particularly anybody who was sympathetic with Linda Thompson's aims as far as being anti-big government, anti-tyranny, would point out technical flaws, most notably the supposed flame shooting out of the tank turret.
 
 [02:13:49] Art Bell:  
 Yes.

@@ -595,7 +595,7 @@ But what I found was that, you know, this is just my impression, my opinion, tha
 Well, as I said toward the end of the show, he definitely had his backup. I mean, there's no question about it. Graham had his backup. However, I do have some late news that nobody knows about. But since you brought it up, I'm going to give it out right now.
 
 [00:52:41] Caller 10 (Greg):  
-But before you do it, I just like to say something. I think I think Mr. Hoagland and his attitude and his willingness to compromise is important. And I think that in actuality, if what is under the under the Sphinx is that important, and the people who are in charge of that are guarding it so closely, if things haven't gotten out of Area 51 that we know are important, if what is underneath the Sphinx, which we feel is you know of such grave matter, do you really think that that information is ever really going to get out?
+But before you do it, I just like to say something. I think I think Mr. Hoagland and his attitude and his willingness to compromise is important. And I think that in actuality, if what is under the Sphinx is that important, and the people who are in charge of that are guarding it so closely, if things haven't gotten out of Area 51 that we know are important, if what is underneath the Sphinx, which we feel is you know of such grave matter, do you really think that that information is ever really going to get out?
 
 [00:53:18] Art Bell:  
 Well, it's a damn good question, and I don't have an answer. I mean, they were talking about the salting of the mine, that kind of thing, that somebody may have already been there. But here's here's, I guess, how I think about it. And I said this toward the end of the program; you might have missed it. If Egypt is a sovereign nation, which it is, even though we might feel that these antiquities belong to all the world, we have no more right to demand this great UNESCO international presence than the man in the moon. And if, now, frankly, you're absolutely right. I mean, suppose they were demanding that for the U.S. I'm telling you right now, the the quote patriot community out there would be going off the deep end,
@@ -613,7 +613,7 @@ Right. So one final thing I'd like to say.
 No, no, I'm not done. Stay there. Just pause for a minute. So if there is an opportunity for anybody to go over during this opening and see it and make a judgment about try and make a judgment about whether what we're seeing is valid and real, then that's better than nothing. If it's going to happen no matter what, then I vote to get as many people in who know what the hell they're doing as possible.
 
 [00:54:41] Caller 10 (Greg):  
-I agree, and the and the other thing is is that what you know, Mister Hancock seems pretty naive to me. Richard was making some very good points about the geopolitical problems that are going on in the Middle East at this time, and the fact that you have three problems that directly relate back to three religious cultures: Christianity, Judaism, and Muslims.
+I agree, and the other thing is is that what you know, Mister Hancock seems pretty naive to me. Richard was making some very good points about the geopolitical problems that are going on in the Middle East at this time, and the fact that you have three problems that directly relate back to three religious cultures: Christianity, Judaism, and Muslims.
 
 [00:55:02] Art Bell:  
 Yep.
@@ -1072,7 +1072,7 @@ Rave. R A V E.
 What do they do at rave parties?
 
 [01:16:25] Caller 17 (Matt):  
-Well, they seems it's a band of individuals that go and they rent out certain spaces, and basically they play this type of music that's called techno music, and they do a lot of the the ecstasy kind of drugs there, a lot of acid, and what it comes down to is that there's a there's a little problem that's happening, and it's a lot of these kids are starting to flip on some of the drugs that they're that they're serving here at the rave parties, and it seems like none of the authorities around here seem to catch on to a lot of this, and it's so highly publicized, I just don't understand why why it doesn't get busted. How how
+Well, they seems it's a band of individuals that go and they rent out certain spaces, and basically they play this type of music that's called techno music, and they do a lot of the the ecstasy kind of drugs there, a lot of acid, and what it comes down to is that there's a little problem that's happening, and it's a lot of these kids are starting to flip on some of the drugs that they're that they're serving here at the rave parties, and it seems like none of the authorities around here seem to catch on to a lot of this, and it's so highly publicized, I just don't understand why why it doesn't get busted. How how
 
 [01:17:09] Art Bell:  
 Old are
@@ -1621,7 +1621,7 @@ Okay. Well, just for an example, Coca-Cola. Everybody knows that a can of Coke i
 Oh, that's terrible.
 
 [01:50:44] Caller 25:  
-I and let's see, like if you want to eat out in a in a restaurant, just a cheap a cheap restaurant, just a quick one person meal, and something that's going to fill you up, you're going to have to pay at least $12 or $15. I would say.
+I and let's see, like if you want to eat out in a restaurant, just a cheap a cheap restaurant, just a quick one person meal, and something that's going to fill you up, you're going to have to pay at least $12 or $15. I would say.
 
 [01:50:59] Art Bell:  
 Suppose I wanted to rent a house that would be equivalent to a house that that I might be able to get here in America. You know, a regular American-style house.
@@ -2094,7 +2094,7 @@ Well,
 It's not. It's not effective anywhere. As you can go out and buy just about any one of those guns, I've made minor little changes, gone around the ban altogether, and even if the ban was in place and actually banning those weapons, what good does it do? Because if you want a gun, you go down buy a thirty out six semi-automatic thirty out six.
 
 [02:16:45] Caller 32 (Edward):  
-Well, I think it's important that the police on the streets of our cities are not outgunned by the by the street gangs. Well, you didn't hear
+Well, I think it's important that the police on the streets of our cities are not outgunned by the street gangs. Well, you didn't hear
 
 [02:16:51] Art Bell:  
 Me. I can outgun a cop with a .30-06 semi-automatic.
@@ -2970,7 +2970,7 @@ Would you please tell everybody about that radio?
 I keep winding it up, and it keeps playing.
 
 [02:42:19] Art Bell:  
-It's an it's an amazing thing, amazing
+It's an amazing thing, amazing
 
 [02:42:21] Caller 43 (Ed):  
 Radio.

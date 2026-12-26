@@ -206,7 +206,7 @@ All right. Are there any photographs up there? Plenty of them. Oh, there are. So
 Well, soon after I discovered the whistle, or other people called it the whistle, the phone company was slowly switching their equipment to accept what are called multi-frequency tones. The whistle, when I used it to pulse long-distance call, that's called single-frequency tone. It was just a single 2600 hertz. Later on, the phone company decided to use multi-frequency tones, either combinations of tone pairs.
 
 [00:28:31] Art Bell:  
-Now, now when you press a button on a on a modern touch tone phone, correct, you hear a dual tone, right?
+Now, now when you press a button on a modern touch tone phone, correct, you hear a dual tone, right?
 
 [00:28:39] John Draper:  
 Correct. But those tones on a touch tone dial are different than the tones used in the internal switching.
@@ -227,7 +227,7 @@ They use two tones out of six.
 So you began to get very interested, I presume, in, I mean, the word is hacking, in in trying to figure out how the phone company worked. In the meantime, had you begun to make a whole lot of long distance calls and?
 
 [00:29:10] John Draper:  
-Initially, when I first discovered it, when when the when the occurred to me, I just completely went off the wall. I was bouncing off the walls, real happy that I was able to do it. After about the first few calls, where I called a few of my buddies back in the back in the Air Force that I knew, you know, it started getting old, and I just thought I just stopped making long distance calls. There's nobody to call. I mean, I have that many people that I do
+Initially, when I first discovered it, when when the when the occurred to me, I just completely went off the wall. I was bouncing off the walls, real happy that I was able to do it. After about the first few calls, where I called a few of my buddies back in the Air Force that I knew, you know, it started getting old, and I just thought I just stopped making long distance calls. There's nobody to call. I mean, I have that many people that I do
 
 [00:29:39] Art Bell:  
 The long distance. Yeah, the fun the fun was going out of it because once you call anybody you know who's long distance, they get tired of hearing from you, and you get tired of calling.
@@ -536,7 +536,7 @@ John, do you think this might be karma?
 Don't know.
 
 [00:39:59] Art Bell:  
-I mean, you know, you know what I mean, don't you? In other words, in your in your younger incarnation, you got the phone company. Right now, in later days, the computer people are getting you.
+I mean, you know, you know what I mean, don't you? In other words, in your younger incarnation, you got the phone company. Right now, in later days, the computer people are getting you.
 
 [00:40:13] John Draper:  
 Oh yeah. Ha. I had that. That caught my mind many times.
@@ -1019,7 +1019,7 @@ You were like a natt on a natt on Bell's butt, so to speak.
 Yeah.
 
 [00:56:24] Art Bell:  
-Until the Esquire article, now and then and then the confirming tones, and then all of a sudden the whole country had it. So the so the phone company went crackers. I'm sure they called the FBI and said, "We're in deep doo doo here. If this gets out, we're ruined. We've got to get these guys."
+Until the Esquire article, now and then and then the confirming tones, and then all of a sudden the whole country had it. So the phone company went crackers. I'm sure they called the FBI and said, "We're in deep doo doo here. If this gets out, we're ruined. We've got to get these guys."
 
 [00:56:42] John Draper:  
 Well,
@@ -1115,7 +1115,7 @@ Yeah. So in May 1972, I was picked up just as I was leaving home from the colleg
 And what did they do? Did they arrest you on the spot, or
 
 [00:59:29] John Draper:  
-Did they? Yeah. Just as I was getting out of my car, they swarmed all over me and they dragged me into the. They took me down to the to the magistrate's office.
+Did they? Yeah. Just as I was getting out of my car, they swarmed all over me and they dragged me into the. They took me down to the magistrate's office.
 
 [00:59:41] Art Bell:  
 Well, they needed physical evidence. Did they have a search warrant? Go in and.
@@ -1459,7 +1459,7 @@ But it turned out to be a very, very major security flaw.
 Achilles' heel.
 
 [01:10:12] John Draper:  
-Yeah. So slowly, in the in the mid 70s, early I'd say mid to late 70s, the phone company started to replace their old in-band signaling system to an out-of-band CCIS CCIS signaling system used a separate data path to actually send this information back.
+Yeah. So slowly, in the mid 70s, early I'd say mid to late 70s, the phone company started to replace their old in-band signaling system to an out-of-band CCIS CCIS signaling system used a separate data path to actually send this information back.
 
 [01:10:38] Art Bell:  
 Well, you're talking you're talking over some heads. What that meant is, the
@@ -1996,7 +1996,7 @@ Handle that. No problem.
 The well, yes, I'm sure it can.
 
 [01:33:42] John Draper:  
-They've got a they've got a T three link with a twenty megabit pipe directly into it, so I'm pretty sure it'll handle the throughput.
+They've got a T three link with a twenty megabit pipe directly into it, so I'm pretty sure it'll handle the throughput.
 
 [01:33:49] Art Bell:  
 Well, it's going to be busy. East of the Rockies, you're on the air with Captain Crunch. Where are you calling from, please?
@@ -2836,7 +2836,7 @@ No, we're not going to give instructions on the radio.
 Well, it's an instruction.
 
 [02:03:09] Art Bell:  
-Yes it is too. No, we're not going to do that. We're discussing this in a very general way, not a specific way. The captain doesn't answer email. How do you expect him to answer on the on the radio here, national radio, about things he ought not be talking about? Right, captain?
+Yes it is too. No, we're not going to do that. We're discussing this in a very general way, not a specific way. The captain doesn't answer email. How do you expect him to answer on the radio here, national radio, about things he ought not be talking about? Right, captain?
 
 [02:03:25] John Draper:  
 Well,
@@ -3589,7 +3589,7 @@ No?
 I think there's been some communication between us, but I don't feel any ill will towards him, despite the fact that he has kind of a temper that gets out of hand sometimes.
 
 [02:27:38] Art Bell:  
-Oh, really, Captain? Do you have a, do you have a temper?
+Oh, really, Captain? Do you have a temper?
 
 [02:27:42] John Draper:  
 Yeah. Hey, Seven. Let's get together in Frisco sometime and we'll talk it over coffee, huh?
@@ -4093,7 +4093,7 @@ All right, here. Well, that's just an example. Although that particular code tha
 Yeah. Okay, Mr. Bell, please ask Mr. Draper if he has seen the movie Sneakers and what he thinks of it, especially the character Whistler.
 
 [02:42:27] John Draper:  
-Okay. Well, yeah. In fact, I've seen Sneakers probably four, four or five weeks before everybody else saw it. I was invited by the by the movie hosting company.
+Okay. Well, yeah. In fact, I've seen Sneakers probably four, four or five weeks before everybody else saw it. I was invited by the movie hosting company.
 
 [02:42:40] Art Bell:  
 You're kidding!
@@ -4270,7 +4270,7 @@ Yeah. They rebuilt. They had to rebuild all their master locks because somebody 
 Right.
 
 [02:47:40] Caller 30:  
-Yeah. I also I also was wondering about the DSS satellite chips that they're hacking with now.
+Yeah. I also was wondering about the DSS satellite chips that they're hacking with now.
 
 [02:47:46] John Draper:  
 Now what's the DSS again?

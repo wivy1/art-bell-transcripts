@@ -200,7 +200,7 @@ But unusual in people who've never had nosebleeds.
 Yes. Yeah. I was just trying to think of the circumstances that she might have been subjected to that might have brought that on, and others who have had similar experiences.
 
 [00:17:59] Whitley Strieber:  
-I think. I think probably intrusions. That's what it was with me. When I used to get those nosebleeds, it was because they were sticking things up my nose. The doctor even found the scars, found the marks, and took X-rays. They didn't find any implants in there, but they did find evidence that something had been penetrated up into my up into my sinuses.
+I think. I think probably intrusions. That's what it was with me. When I used to get those nosebleeds, it was because they were sticking things up my nose. The doctor even found the scars, found the marks, and took X-rays. They didn't find any implants in there, but they did find evidence that something had been penetrated up into my sinuses.
 
 [00:18:21] Art Bell:  
 Here's one other thing that I want to explore with you. You said it right in the beginning of this story. You said they went out in British Columbia in the dark at night to stargaze, and I, you know, Whitley, have you ever wondered whether the people who have these experiences, you included,
@@ -254,7 +254,7 @@ No,
 And he was wondering if it was, you know, similar here, and so that was kind of interesting, and in a sort of a blind way, he just put a stamp on a lot of what you just said. It's going nuts down there.
 
 [00:24:58] Whitley Strieber:  
-Ern, before we go on, I want to. People are writing me emails asking where to find this on my website. You know, the news changes every day on the site, and this is not today's news. They need to put British Columbia into the search engine, and the and the helicopter, the the helicopter we're going to talk about, they need to put the word Brighton into the search engine, and they'll get all of those stories that way. But you know, I did not know until this moment that it's going so big down in Mexico. I knew about the UK. It's big in Canada, in the UK. It's happening across the US. There was even, as I said or alluded to earlier, a police helicopter taping a UFO in the UK. The jury is in on this stuff, and yet the American media is dead silent. I think it's a controlled media. I don't think it's really free anymore in any sense that we used to be. And one of the things that they don't like to talk about is this. And it could be, of course, that they don't want to talk about it because it's now obvious that they've been laughing about it for years and blowing it off, and that's wrong. They've made a mistake.
+Ern, before we go on, I want to. People are writing me emails asking where to find this on my website. You know, the news changes every day on the site, and this is not today's news. They need to put British Columbia into the search engine, and the helicopter, the the helicopter we're going to talk about, they need to put the word Brighton into the search engine, and they'll get all of those stories that way. But you know, I did not know until this moment that it's going so big down in Mexico. I knew about the UK. It's big in Canada, in the UK. It's happening across the US. There was even, as I said or alluded to earlier, a police helicopter taping a UFO in the UK. The jury is in on this stuff, and yet the American media is dead silent. I think it's a controlled media. I don't think it's really free anymore in any sense that we used to be. And one of the things that they don't like to talk about is this. And it could be, of course, that they don't want to talk about it because it's now obvious that they've been laughing about it for years and blowing it off, and that's wrong. They've made a mistake.
 
 [00:26:10] Art Bell:  
 Well, but see, that's the way all news departments treat it, Whitley, if a story like this comes in, it's used as a kicker. I don't care how serious it is. You know, somebody got abducted. They'll forget the burns and the marks and all the rest of it. It's just a kicker story. You know, something to make people laugh at the end of a newscast. That's all.
@@ -1429,7 +1429,7 @@ But you said you got out of it because your voice is so well known.
 Yeah. All right. In other words, I-I tried to be as silent as I could.
 
 [01:45:40] Evelyn Paglini:  
-Huh. All right. But the last one, let's just say there was a lot of danger there, and I had to I had to remove myself.
+Huh. All right. But the last one, let's just say there was a lot of danger there, and I had to remove myself.
 
 [01:45:51] Art Bell:  
 Oh!
@@ -1839,7 +1839,7 @@ You know, we all make some mistakes, but I've always been very cautious all my l
 And what led you into practicing?
 
 [02:06:08] Caller 3 (Amber):  
-That's a question that I really I don't know how I phrase that properly. Well, before I was into the into the craft, I was a Christian, and I had questions that couldn't be answered. That irritated people, and I always listened to my instincts, and that they didn't like it.
+That's a question that I really I don't know how I phrase that properly. Well, before I was into the craft, I was a Christian, and I had questions that couldn't be answered. That irritated people, and I always listened to my instincts, and that they didn't like it.
 
 [02:06:33] Art Bell:  
 So instinctually, you were pointed in this direction.

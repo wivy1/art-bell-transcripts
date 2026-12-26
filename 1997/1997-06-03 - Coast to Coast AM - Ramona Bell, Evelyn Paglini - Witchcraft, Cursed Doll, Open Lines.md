@@ -932,7 +932,7 @@ Oh yeah, it's great. It's coming in nice and clear, and I'm really happy that yo
 How do you think the people of Orlando will react to this program?
 
 [01:31:25] Caller 8 (Michelle):  
-Ah, that's hard to say because there's such a mixed bag here. You know, people are coming in and going out all the time. It's a it's a tourist area.
+Ah, that's hard to say because there's such a mixed bag here. You know, people are coming in and going out all the time. It's a tourist area.
 
 [01:31:35] Art Bell:  
 Well, that's Florida.
@@ -1388,7 +1388,7 @@ I know exactly what you want.
 I want, like I said earlier, I want the kind of witch that a house falls on.
 
 [01:48:54] Caller 13:  
-And I sent you a fax that had The Signature of God. It's a book by a guy named Grant R. Jeffries, and it's a. It has the discovery of the predictive elements of the of the first five books of the Bible, and all of it's actually it's all through the Old Testament, but the main ones you're talking about are in the Torah.
+And I sent you a fax that had The Signature of God. It's a book by a guy named Grant R. Jeffries, and it's a. It has the discovery of the predictive elements of the first five books of the Bible, and all of it's actually it's all through the Old Testament, but the main ones you're talking about are in the Torah.
 
 [01:49:12] Art Bell:  
 All right.

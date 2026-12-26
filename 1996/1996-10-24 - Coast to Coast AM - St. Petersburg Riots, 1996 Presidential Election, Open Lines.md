@@ -235,7 +235,7 @@ Okay, that that's a toll. That's a toll. I
 I can't speak for the Pope.
 
 [00:25:55] Caller 3:  
-No, no, no, no. I'm talking about science. If we're talking about science, you didn't make a big point of that. In reference to Hoagland, you had the man on who you extolled more than anybody else in your in your lifetime?
+No, no, no, no. I'm talking about science. If we're talking about science, you didn't make a big point of that. In reference to Hoagland, you had the man on who you extolled more than anybody else in your lifetime?
 
 [00:26:09] Art Bell:  
 No, I don't.
@@ -427,7 +427,7 @@ Anyway, and there was a skip coming across, and there was this geological expedi
 Right.
 
 [00:34:10] Caller 7:  
-And it was all about five or six people there, I guess, and this little lady was on the. I didn't know she was only running about 100 watts, but anyway, and she was talking to me about well, among me about a half a dozen other hams, and she was discussing the fact they were up there to study the hole in the ozone, and what was missing them was the fact that the that the hole was closing and it was supposed to open.
+And it was all about five or six people there, I guess, and this little lady was on the. I didn't know she was only running about 100 watts, but anyway, and she was talking to me about well, among me about a half a dozen other hams, and she was discussing the fact they were up there to study the hole in the ozone, and what was missing them was the fact that the hole was closing and it was supposed to open.
 
 [00:34:33] Art Bell:  
 When was this?
@@ -1435,7 +1435,7 @@ You know, all this frog mute and frogs and
 Yep,
 
 [01:21:39] Caller 22 (Tony):  
-And all this story of mysterious clouds over the over the planet that you mentioned a couple weeks ago.
+And all this story of mysterious clouds over the planet that you mentioned a couple weeks ago.
 
 [01:21:46] Art Bell:  
 Yes.
@@ -1926,7 +1926,7 @@ Yeah, they would twist their body into the form of a runic letter, and then yode
 Really, I would think it would drive people away for miles.
 
 [01:41:57] Caller 29:  
-Yeah. Anyway, I just thought I, you know, I just wanted to throw that out into the into the world of Art Bell.
+Yeah. Anyway, I just thought I, you know, I just wanted to throw that out into the world of Art Bell.
 
 [01:42:03] Art Bell:  
 About all I know, thank you. About Iceland, is that is as you'll well recall from all history books, where Pat Boone descended descended toward the center of the earth. Remember that? Oh my God! And it was, I believe, in a volcano, was it not? That he descended west of the Rockies. You're on the air. Hi.
@@ -3743,7 +3743,7 @@ Yeah. Well,
 Well, you know, then you've got to wonder then why so many women supported Ronald Reagan, who had a very similar stand on abortion.
 
 [02:51:40] Caller 51:  
-Yeah, it's well, I don't know if it's just an excuse. but there's some. There, I mean, there's a there's a difference there. I mean, there's a huge difference in a in the support, male or female, for Dole versus Clinton.
+Yeah, it's well, I don't know if it's just an excuse. but there's some. There, I mean, there's a difference there. I mean, there's a huge difference in a in the support, male or female, for Dole versus Clinton.
 
 [02:52:00] Art Bell:  
 They call it the gender gap.

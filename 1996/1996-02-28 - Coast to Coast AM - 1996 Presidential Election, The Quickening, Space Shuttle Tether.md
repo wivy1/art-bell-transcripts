@@ -1027,7 +1027,7 @@ Of course.
 Well, that's good because I'm going to lose my job for staying up all night listening to you.
 
 [01:14:38] Art Bell:  
-I'm no, I'm no Steve Forbes. I'll put it that way.
+I'm no Steve Forbes. I'll put it that way.
 
 [01:14:40] Caller 15:  
 Oh no, not Steve Forbes, Allen.
@@ -1159,7 +1159,7 @@ And
 Therefore yes, but it's very minute. Even in relatively low orbit, you've got to actually use a fuel to get back down to re-enter to go back down to where you will re-enter. I mean, it's a very minute influence,
 
 [01:25:59] Caller 17 (Dennis):  
-Right? It just it just seems to me that there would be, you know, a satellite's pretty big thing, and there would be some sort of momentum there that they would have to, you know, the shuttle's moving, the satellite's not. Even if there is no friction, you've got to it's got to have some sort of a pull to get it to the point where
+Right? It just seems to me that there would be, you know, a satellite's pretty big thing, and there would be some sort of momentum there that they would have to, you know, the shuttle's moving, the satellite's not. Even if there is no friction, you've got to it's got to have some sort of a pull to get it to the point where
 
 [01:26:17] Art Bell:  
 All right, well, I yeah, the two faxes just explained that very well. The part that the part is that is not explained is why there was not more of a reaction on the shuttle. On the
@@ -1497,7 +1497,7 @@ I'm sorry, whose children?
 Our children, sir. Hazel O'Leary's admission that we fed radiation to children, old people, pregnant women-would that be the same government you're talking about?
 
 [01:38:54] Caller 20:  
-That would be the same government, but we would-I mean, the press on it would be as such so early that they wouldn't have a chance to do something like that. You know what I'm saying? I mean, if you come out and you say I'm immortal, and you go to the to the news stations and you say I'm immortal, and you say clock me for a hundred years, NBC, and NBC clocks you for a hundred years, and you don't age in a hundred years, the government is not going to be able to come and just say, okay, we're going to snatch this guy up, grind him up, and and and and and see what what made it that way.
+That would be the same government, but we would-I mean, the press on it would be as such so early that they wouldn't have a chance to do something like that. You know what I'm saying? I mean, if you come out and you say I'm immortal, and you go to the news stations and you say I'm immortal, and you say clock me for a hundred years, NBC, and NBC clocks you for a hundred years, and you don't age in a hundred years, the government is not going to be able to come and just say, okay, we're going to snatch this guy up, grind him up, and and and and and see what what made it that way.
 
 [01:39:28] Art Bell:  
 Well, you've got a point there. I mean, there's Dick Clark; they haven't ground him up yet.
@@ -1793,7 +1793,7 @@ I think he won't make a big. See, the thing is, is that he plays his cards close
 Oh, come on! Don't quit hitting me with that stuff. How do you think he's going to handle it?
 
 [01:57:52] Caller 25 (Charlie):  
-Well, I think he's. I think he's not going to do. I think he's not going to do anything militarily, and I think. I think basically he'll just go with the with the sanctions, and he'll get some complaints. He'll get some complaints about that, but it won't be a big enough story, and I don't think you're going to get a big enough incident out of it to hurt him politically.
+Well, I think he's. I think he's not going to do. I think he's not going to do anything militarily, and I think. I think basically he'll just go with the sanctions, and he'll get some complaints. He'll get some complaints about that, but it won't be a big enough story, and I don't think you're going to get a big enough incident out of it to hurt him politically.
 
 [01:58:10] Art Bell:  
 Well, if the brothers fly down there and they're shot down again, Charlie.
@@ -1928,7 +1928,7 @@ Art, what I'm looking at, sir, I'm looking at.
 Come on, come on, let me hear your hand come together. You like the justice system because it did its job. Come on.
 
 [02:03:50] Caller 26 (Sam):  
-I’m looking at the, at the puta by the name of Geraldo Rivera.
+I’m looking at the puta by the name of Geraldo Rivera.
 
 [02:03:55] Art Bell:  
 Yo yo.
@@ -2452,7 +2452,7 @@ Because this is very interesting. There's some evidence that Christians in the f
 Must have been a hell of a disappointment.
 
 [02:25:38] Caller 34 (Elizabeth):  
-It was. In fact, the oldest book, except for Revelations, which was written about 200 BC, the oldest book in the New Testament is Thessalonians and the church in Thessaloniki wrote to Paul a very angry letter, which said, "You know, we've done everything you told us to do, but some of our relatives are dying," and they were very upset. And in fact, it's possible that Christian theology is based on Paul's very defensive, very convoluted response to that particular angry letter, where he kind of rewrites Christian doctrine. This is the case. And there's another interesting thing that makes me very suspicious about first century Christians, which is that the church in Asia Minor, you know, there were so many Christos around that particular part of the country. It may the Christ in St. Paul may not may not even be the the Messiah of the Palestinian Hellenistic Jews. It could be very. It could be a completely different Christos. In fact, Paul did not like Yahweh. We know that from reading his letters. He rejected Yahweh. He called him the demiurge, just as the just as the Gnostic Christians did. So anyway, I just I thought I'd throw that out. When I call next time, I'd like to talk about cattle mutilations. And
+It was. In fact, the oldest book, except for Revelations, which was written about 200 BC, the oldest book in the New Testament is Thessalonians and the church in Thessaloniki wrote to Paul a very angry letter, which said, "You know, we've done everything you told us to do, but some of our relatives are dying," and they were very upset. And in fact, it's possible that Christian theology is based on Paul's very defensive, very convoluted response to that particular angry letter, where he kind of rewrites Christian doctrine. This is the case. And there's another interesting thing that makes me very suspicious about first century Christians, which is that the church in Asia Minor, you know, there were so many Christos around that particular part of the country. It may the Christ in St. Paul may not may not even be the the Messiah of the Palestinian Hellenistic Jews. It could be very. It could be a completely different Christos. In fact, Paul did not like Yahweh. We know that from reading his letters. He rejected Yahweh. He called him the demiurge, just as the Gnostic Christians did. So anyway, I just I thought I'd throw that out. When I call next time, I'd like to talk about cattle mutilations. And
 
 [02:26:54] Art Bell:  
 That's quite a segue.
@@ -2566,7 +2566,7 @@ Now that what he did, he dated actually in the layers. You know how they go by l
 Well, yeah, but a volcano would be bringing up lava that would have been under the earth for a very long time. Yes,
 
 [02:31:22] Caller 36:  
-It wasn't lava though. It was in the it was in the mud flow from when it overflowed the lake that's beneath the mountain.
+It wasn't lava though. It was in the mud flow from when it overflowed the lake that's beneath the mountain.
 
 [02:31:29] Art Bell:  
 Yeah,
@@ -3195,7 +3195,7 @@ Oh man, I get it. You know, except when it when it's not fading out, it sounds l
 Anyway, if you have three questions, we should.
 
 [03:01:45] Caller 47 (Michael):  
-Okay, on my research paper, I'm doing it on talk radio and the effects of talk radio on Americans' lives and kind of how it saved AM radio. I was wondering if there's any sites on the on the email or internet. Like, I don't know if there's anything on your web page or anything that.
+Okay, on my research paper, I'm doing it on talk radio and the effects of talk radio on Americans' lives and kind of how it saved AM radio. I was wondering if there's any sites on the email or internet. Like, I don't know if there's anything on your web page or anything that.
 
 [03:02:03] Art Bell:  
 Nothing that specifically addresses that, but it is a very interesting topic, and I would like to get a copy of your paper when you're done. Talk radio has indeed saved AM radio. There is no question about it. But if talk radio, and this is my little philosophy about it, if talk radio wants to remain on top,

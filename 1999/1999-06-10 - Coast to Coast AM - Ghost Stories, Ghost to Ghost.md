@@ -49,7 +49,7 @@ Well, yeah, he was. He was living in an old folks' home, and he had cancer that 
 I hear you.
 
 [00:11:16] Caller 1:  
-And pretty much most of the things that he said, people just took as erratic rambling. But during his, I guess, last month or so, I spent a lot of time with him, and he used to be chief in the in the small farm town that I live in. And when I say small, I mean what?
+And pretty much most of the things that he said, people just took as erratic rambling. But during his, I guess, last month or so, I spent a lot of time with him, and he used to be chief in the small farm town that I live in. And when I say small, I mean what?
 
 [00:11:37] Art Bell:  
 What do you mean, chief? You mean police chief?
@@ -193,13 +193,13 @@ Sorry. And immediately, when he saw the silhouette appear over over the edge,
 Yes,
 
 [00:15:49] Caller 1:  
-he turned on his flashlight, shining the light into the into the perpetrator's face with his gun still at spread and found it to be his own 13-year-old son.
+he turned on his flashlight, shining the light into the perpetrator's face with his gun still at spread and found it to be his own 13-year-old son.
 
 [00:16:02] Art Bell:  
 Oh.
 
 [00:16:02] Caller 1:  
-And he was sporting a weapon, which was which we commonly know as a as a hay knife, I guess.
+And he was sporting a weapon, which was which we commonly know as a hay knife, I guess.
 
 [00:16:09] Art Bell:  
 A hay knife.
@@ -310,7 +310,7 @@ Oh, absolutely. Absolutely.
 Incredible.
 
 [00:24:02] Caller 1:  
-The story, is nonetheless explosive. Because. In a turn of events, what had happened was the young son. What I had come to find out, the young son through my grandfather, the young son, the boy, had in turn, not been the killer, but to evade exposure of his of his acts, the deputy was forced to kill his own son, because his son was kind of I guess slow and followed him.
+The story, is nonetheless explosive. Because. In a turn of events, what had happened was the young son. What I had come to find out, the young son through my grandfather, the young son, the boy, had in turn, not been the killer, but to evade exposure of his acts, the deputy was forced to kill his own son, because his son was kind of I guess slow and followed him.
 
 [00:24:47] Art Bell:  
 Oh my God!

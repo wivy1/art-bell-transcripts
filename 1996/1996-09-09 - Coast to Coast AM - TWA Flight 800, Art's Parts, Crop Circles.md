@@ -148,7 +148,7 @@ Well, it's I think it's quite a thing because they are. He claims that most of t
 All right, now so how do they prevent gopher pileup? In other words, if one gopher comes flying through at 300 miles an hour and hits the foam, I've got that part, and he lives. He's little dazed or has a heart attack or whatever. Then the second gopher fires at 300 miles an hour. How come he doesn't land on top of the first gopher at 300 miles an hour? Now that'd be a mess.
 
 [00:27:24] Caller 2:  
-Well, they go about the gopher colonies the with this truck, and they're not scooping up gophers you know by the by the large numbers. They find a gopher trail or a gopher tunnel, and they put the hose down the tunnel, and they'll scoop one or two up, and then they, you know, have to spot them again, and they move the truck over to the next.
+Well, they go about the gopher colonies the with this truck, and they're not scooping up gophers you know by the large numbers. They find a gopher trail or a gopher tunnel, and they put the hose down the tunnel, and they'll scoop one or two up, and then they, you know, have to spot them again, and they move the truck over to the next.
 
 [00:27:51] Art Bell:  
 Yeah, but I mean, how would you prevent? For example, suppose there's a whole family-mom, dad, and three little gopher babies-all sort of in there together. You have. What?
@@ -535,7 +535,7 @@ Okay, I believe the answer to that is no, but I will ask Richard for you.
 Okay, I truly appreciate that because, you know, it was just a black dot, and it was, you know, I was I was more, you know, interested in the valleys and the stuff on the moon, you know, and I was thinking to myself, "My, I got a good picture here."
 
 [00:48:33] Art Bell:  
-Sounds like the interview I did with the with the astronomer the other day. People see things in telescopes, and they don't talk about them unless you have a show about it. Then they talk about them.
+Sounds like the interview I did with the astronomer the other day. People see things in telescopes, and they don't talk about them unless you have a show about it. Then they talk about them.
 
 [00:48:44] Caller 8 (Chuck):  
 Well, it was something that was surprised me, and it was you know it looked like it you know it had direction in its mind. You know, if it would have been a bird or anything of that nature, there would have been a zigzag pattern.
@@ -1344,7 +1344,7 @@ I'm going to talk. Could you elaborate more on the anti-gravity machine that you
 Well, I've got the story on it. It is a very convincing, credible story, and there's been a lot of scientific inquiry. And instead of elaborating on it right now, I'll wait till Mr. Hoagland gets here, and he can tell you precisely about it. I can tell you this: that it has been documented that everything above this machine weighs less. In other words, they had it down in one of the bottom floors, and as you went up through, it was a many, you know, a tall building. And as they went up through the floors, every single item, when this machine is on, weighs less. That, my friend, is indeed anti-gravity.
 
 [01:21:01] Caller 17:  
-Well, okay. And have you heard any more about at the at the end of the Sphinx or at the beginning where the head is at? There's supposed to be some like there's like a chamber.
+Well, okay. And have you heard any more about at the end of the Sphinx or at the beginning where the head is at? There's supposed to be some like there's like a chamber.
 
 [01:21:09] Art Bell:  
 Yes, I've heard a great deal about it, and of course we've had many guests on about that. As I just finished saying, incidentally, toward the end of this month, Graham Hancock and his co-author, Mr. Bauval, are coming to America, and we're going to have them both back on again. You know what I think would be really cool is if we could get Graham to come down when we go to Egypt. If we could get Graham to fly down from London and and give us a tour, wouldn't that be cool? I sort of thought of that Recently, now I'm way out ahead of things here, and I haven't even asked Graham about it. But I, I thought that would be particularly an interesting thing to do, and to have Graham give the group the tour. I don't know if that could be done, but it's worth a shot. Anyway, we are indeed next year, and by the way, it's on the same ship we were on this year, the Maasdam, going to Egypt. And I'm going into the pyramid. I'm going to get inside the pyramid. I want to experience it. It's just one of those things that I want to get done while I'm here. If you know what I mean. All right, we're going to break here at the top of the hour, and we'll be right back with more.
@@ -2701,7 +2701,7 @@ Really, and why is that?
 Because the right wing is very sophisticated in their use of words. They use it as magic. They manipulate the unaware, the populace in this country that can't can't can't follow their shenanigans day in and day out, floored. Can't even remember, you know.
 
 [02:30:07] Caller 33 (Ben):  
-Well, the first problem is you're running on an assumption that all the right wing is rich. That's a that's a baseless assumption. I mean, how do I know it's a baseless assumption?
+Well, the first problem is you're running on an assumption that all the right wing is rich. That's a baseless assumption. I mean, how do I know it's a baseless assumption?
 
 [02:30:18] Caller 32 (Socialist from Kansas City):  
 I didn't say that. I said that anybody votes anybody votes for the right is either rich or dumb.

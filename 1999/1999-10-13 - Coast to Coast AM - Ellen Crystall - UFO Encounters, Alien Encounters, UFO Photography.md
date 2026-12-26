@@ -322,7 +322,7 @@ You know, there's some new things that are popping up about the John F. Kennedy 
 Like what?
 
 [00:34:58] Caller 3 (Vince):  
-Well, there's a there's a tape of a Boston TV station. They go on and they're talking about John F. Kennedy Jr. making radio contact with the airport just before his crash.
+Well, there's a tape of a Boston TV station. They go on and they're talking about John F. Kennedy Jr. making radio contact with the airport just before his crash.
 
 [00:35:12] Art Bell:  
 Yeah, I heard some rumors about that. And what did he purportedly say?

@@ -1037,7 +1037,7 @@ Oh yes. Basically, what it really is is the transmutation of elements, and when 
 Right.
 
 [01:28:18] Wayne Green:  
-In many cases, you lose a little bit of weight, a little bit of mass when you make the when you make the change from one to the other. Yes. And if you remember Einstein's equation, E equals MC squared. Right. E is energy, M is mass, and C is the speed of light, which is a humongous number. And that means that a little tiny bit of energy gives you an enormous amount. Pardon me, a little tiny bit of mass gives you an enormous amount of energy.
+In many cases, you lose a little bit of weight, a little bit of mass when you make the change from one to the other. Yes. And if you remember Einstein's equation, E equals MC squared. Right. E is energy, M is mass, and C is the speed of light, which is a humongous number. And that means that a little tiny bit of energy gives you an enormous amount. Pardon me, a little tiny bit of mass gives you an enormous amount of energy.
 
 [01:28:51] Art Bell:  
 Right.

@@ -2381,7 +2381,7 @@ When you were a kid throwing snowballs at cars, I've seen you. You saw a big ora
 Yeah, in northeast Pennsylvania, and couldn't explain it. I looked it up on the internet, couldn't find
 
 [03:19:54] Art Bell:  
-Nothing. Maybe it was a maybe it was a driver shooting back.
+Nothing. Maybe it was a driver shooting back.
 
 [03:19:57] Caller 24:  
 It could have been. It could have been. But the second incident that we saw in that matter was right after 9/11. It was the week, more or less, the week going into the week after. We were driving up Newburgh, New York. We're 18-wheeler drivers, and we were doing drop and hooks, turn around, coming back. Well, you know that Stewart Airport's up there, and they have the Army base or whatever. We saw three lights in the sky right against Interstate 4 with a dome light, you know, like a reddish dome light in the middle. Guy with me, he's a die-hard Jehovah's Witness, and we both looked at it. We pulled over off the road down the road because we were a little nervous. This thing did not go up and down left or right. It like it went straight. It didn't, no hovering or nothing. I mean, we were underneath it, didn't see nothing. But a little bit ago, my cousin was going down the other direction because we all had to come down in the PA. He saw the same identical thing, but we had to get out away from the cell phone. You know, the towers are bad between the mountains. Cut the other side in the Pennsylvania. He called me, said you won't believe what I saw, and he got me hooked on you. I give him the reason why I'm loving that you're back. Well, he saw the identical thing down in Pennsylvania off Interstate 78.

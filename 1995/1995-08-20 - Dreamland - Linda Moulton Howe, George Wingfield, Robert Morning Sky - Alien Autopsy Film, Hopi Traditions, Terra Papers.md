@@ -467,7 +467,7 @@ And is that how you read them, or is there a deeper?
 [01:11:19] Robert Morning Sky:  
 Oh no, no. I would suggest that, that is my initial inclination, and that is perhaps as blatant as some of these signs get. Certainly, the Mandelbrot set, that fractal set, crop circle is is incredible. But in the most basic of the primitive societies, the savage societies, I love that word savage. These symbols are replete, and you have the open circles with the line. And I am going to suggest that you're absolutely correct that there is a femininity assigned to some crop circles and a masculinity assigned to others.
 
-And again, my mind races back to the Faxer, and I'm sure he's not going to like that, but I believe that those which have feminine marks certainly have a message or lean towards giving or passing on and a feeling information to the female females of our world, and then the reverse, which is male symbols, are assigned for the males of our of our planet.
+And again, my mind races back to the Faxer, and I'm sure he's not going to like that, but I believe that those which have feminine marks certainly have a message or lean towards giving or passing on and a feeling information to the female females of our world, and then the reverse, which is male symbols, are assigned for the males of our planet.
 
 [01:12:23] Art Bell:  
 Well, a contemporary ism here. In order to understand the life of Mother Earth or that Mother Earth is alive, is it necessary to get in touch with, in essence, one's feminine side, or is it sexist to even say something like that?

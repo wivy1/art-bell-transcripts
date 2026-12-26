@@ -845,7 +845,7 @@ And if products such as that- and by the way, congratulations on for advertising
 [01:17:06] Art Bell:  
 I am using it. Yes. Not not because not because I have any you know similar or any particular ailment to be complaining about, but just because it sounds good, I do understand a lot of people have had very good effects.
 
-Though now let me ask you this: there was a recent story, Lindsey, very curious story about that woman Ramirez, I believe her name was, who expired and had deadly fumes, they thought, coming from her body. Well, the doctor got sick. The emergency room attendants got sick. Several of them were nauseated. A few passed out. I mean, it was really serious. And they kept the whole damn thing secret. Then they came out and they said, "Well, we think that it was mass hysteria. That one person got sick for some unrelated reason. Everybody else got hysterical and they got sick too." That seemed ridiculous. So they came out then with another explanation, saying that no, now we think it's sewer fumes, and that somehow got into the into the room where she was being worked on.
+Though now let me ask you this: there was a recent story, Lindsey, very curious story about that woman Ramirez, I believe her name was, who expired and had deadly fumes, they thought, coming from her body. Well, the doctor got sick. The emergency room attendants got sick. Several of them were nauseated. A few passed out. I mean, it was really serious. And they kept the whole damn thing secret. Then they came out and they said, "Well, we think that it was mass hysteria. That one person got sick for some unrelated reason. Everybody else got hysterical and they got sick too." That seemed ridiculous. So they came out then with another explanation, saying that no, now we think it's sewer fumes, and that somehow got into the room where she was being worked on.
 
 And now finally, yet another report that says no, her blood had some kind of chemical in it. When it mixed with oxygen, it caused what was in essence a biological warfare agent, making those people sick. I don't trust them, Lindsey. They lie. They don't tell us the truth. And I don't know what happened to this woman, but I'm highly suspicious. What about you?
 
@@ -1062,7 +1062,7 @@ Sure.
 Well, you went to a dentist. Obviously, you had to find a dentist that thought mercury was bad and agreed to remove them. Is that what you did? And if so, what did your dentist tell you about them?
 
 [01:35:34] Caller 8 (Ron):  
-Well, first of all, I did a lot of research through the Huggins Institute in Colorado Springs, Colorado, and I did some reading on the on the topic.
+Well, first of all, I did a lot of research through the Huggins Institute in Colorado Springs, Colorado, and I did some reading on the topic.
 
 [01:35:43] Art Bell:  
 Well, what I yeah, but my question is, when you went to your dentist and said, "Look, I want all my mercury fillings out," what did your dentist tell you?

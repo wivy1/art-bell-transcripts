@@ -209,7 +209,7 @@ No.
 No.
 
 [00:26:37] Emmanuel McLittle:  
-No, there shouldn't be reparations for black people because if there should be reparations for black people, then what what money are they going to be left to play to pay for the slavery that took place in the continent where we came from? Who pays that reparations and who pays the reparations of all of the other races that have been slaves in the in the world before us, and if you pay reparations, how do you factor in the fact that Black Americans live at a much higher level than other blacks anywhere else in the world?
+No, there shouldn't be reparations for black people because if there should be reparations for black people, then what what money are they going to be left to play to pay for the slavery that took place in the continent where we came from? Who pays that reparations and who pays the reparations of all of the other races that have been slaves in the world before us, and if you pay reparations, how do you factor in the fact that Black Americans live at a much higher level than other blacks anywhere else in the world?
 
 [00:27:16] Art Bell:  
 That's an absolute truth. I heard a black man, and I'm sorry I don't remember where the other day, said, " You know, sometimes I hear blacks talking about Africa as though they would wish to go back." He said, " Let me tell you something. I went over to Africa here recently, and he said, I looked at the people and how they lived, the way they lived, the sounds that were around me. He said I couldn't get my butt out of there fast enough. There's no more way I'd want to live in Africa than the man in the moon.”
@@ -1682,7 +1682,7 @@ Yes.
 I think I have the answer to that. I don't. I don't understand why it hasn't came about before. If you have, say, you have ten black, I mean, ten white men and two black men, one white man commits a crime and one black man commits a crime in the black race-that's 50%-and the white race-that's 10%.
 
 [02:01:33] Art Bell:  
-No, sir, your numbers are incorrect because when we when we talk about the percentages, we're talking per capita. We're not we're not talking the kind of numbers you're talking about. Is that correct, Emanuel?
+No, sir, your numbers are incorrect because when we when we talk about the percentages, we're talking per capita. We're not talking the kind of numbers you're talking about. Is that correct, Emanuel?
 
 [02:01:45] Emmanuel McLittle:  
 Yes, that's correct.
@@ -1814,7 +1814,7 @@ And this is not the home of your normal talk radio.
 My guest, of course, is Emmanuel McLittle. He is the founder, publisher, and editor in chief of Destiny Magazine. We'll tell you at the end of the hour here once again how to get a copy of that if you would like it. We'll give out the eight hundred numbers, so get a pencil ready. Right now, he's back on the air with Charlie. Both of you are back on the air again.
 
 [02:14:33] Caller 12 (Charlie):  
-Well, I was simply saying that conservative policy has simply been devastating to black people. Simply devastating, and the worst part of it has been their interference in the criminal justice system. When you have conservatives cutting out inner-city programs and saying let's build more prisons, well, those prisons are putting they're putting black people in those prisons, and they talk about let's be less lenient with the with the laws. Those black those black people, a young black person that commits a crime right now can expect to do a lot more time rather than rather than any type of rehabilitation type program. Those are the conservatives who are locking up black people, and it amounts basically to a return to slavery. So I'm sure a lot of conservatives are pleased with that.
+Well, I was simply saying that conservative policy has simply been devastating to black people. Simply devastating, and the worst part of it has been their interference in the criminal justice system. When you have conservatives cutting out inner-city programs and saying let's build more prisons, well, those prisons are putting they're putting black people in those prisons, and they talk about let's be less lenient with the laws. Those black those black people, a young black person that commits a crime right now can expect to do a lot more time rather than rather than any type of rehabilitation type program. Those are the conservatives who are locking up black people, and it amounts basically to a return to slavery. So I'm sure a lot of conservatives are pleased with that.
 
 [02:15:18] Emmanuel McLittle:  
 Well, you're typically uninformed, and I would suggest to you that most large cities have more black judges sitting on benches than you obviously realize.
@@ -1844,7 +1844,7 @@ Is that right?
 Yes, it is. And I tell you that yes, I've heard a couple of people say that I was angry. If there's anything that's capable of upsetting me, it's liberalism.
 
 [02:16:30] Caller 12 (Charlie):  
-Let me ask you. Let me ask you a question. Some of the some of the best doctors that we have right in this country are black doctors. Isn't that correct? When you talk about genius, do you know that a lot of those black doctors took advantage of quote unquote liberal programs to get into school? You almost imply because they. You
+Let me ask you. Let me ask you a question. Some of the best doctors that we have right in this country are black doctors. Isn't that correct? When you talk about genius, do you know that a lot of those black doctors took advantage of quote unquote liberal programs to get into school? You almost imply because they. You
 
 [02:16:48] Emmanuel McLittle:  
 Almost imply that if liberalism didn't give it to them, they wouldn't be capable of having it.
@@ -1868,7 +1868,7 @@ No, no, no, no, no.
 It sickens me when I see President Clinton put his hand on a black man.
 
 [02:17:38] Caller 12 (Charlie):  
-It's not about. It's not about. It's not about giving anybody anything. But it's because we understand that there has to be a ladder in society and that some people in society have a head start over other people, not because they're smarter, not because they're better, but because of who they are and where they were born. And let's face it, a white guy born to a rich family, no matter how intelligent he is, is going to have a head start over a over a black person born in the ghetto surrounded by drugs.
+It's not about. It's not about. It's not about giving anybody anything. But it's because we understand that there has to be a ladder in society and that some people in society have a head start over other people, not because they're smarter, not because they're better, but because of who they are and where they were born. And let's face it, a white guy born to a rich family, no matter how intelligent he is, is going to have a head start over a black person born in the ghetto surrounded by drugs.
 
 [02:18:05] Emmanuel McLittle:  
 But I came from the ghetto.
@@ -2326,7 +2326,7 @@ Yes.
 So we're having a great fight about how we achieve this. How do we do that?
 
 [02:42:46] Emmanuel McLittle:  
-Well, it would be nice if the if the mentality that split our families and destroyed that structure of our society would admit it and show us all the connection between strong families and an eventual policy that would allow you to take people off welfare within 18 months. But absent any acknowledgement that something went wrong and ripped our families apart, and now having created these dependent people who could never, like a pet animal, never go out and feed for themselves, something is gone. I have a problem, a little problem, and I'm in a dichotomy about it. Because if I held a pen, I'd sign the legislation tomorrow that in two years there is no more welfare. And yet, I know and have come in contact and sat in a closed room with people who never function again in life.
+Well, it would be nice if the mentality that split our families and destroyed that structure of our society would admit it and show us all the connection between strong families and an eventual policy that would allow you to take people off welfare within 18 months. But absent any acknowledgement that something went wrong and ripped our families apart, and now having created these dependent people who could never, like a pet animal, never go out and feed for themselves, something is gone. I have a problem, a little problem, and I'm in a dichotomy about it. Because if I held a pen, I'd sign the legislation tomorrow that in two years there is no more welfare. And yet, I know and have come in contact and sat in a closed room with people who never function again in life.
 
 [02:43:52] Art Bell:  
 Correct. So, is it a generational change, not a two-year change?
@@ -2501,7 +2501,7 @@ The discoveries are painful. The truth that you are not is painful. A reality th
 So in a sense, in a sense, ignorance is bliss.
 
 [02:51:07] Emmanuel McLittle:  
-Sort of a, sort of a high.
+Sort of a high.
 
 [02:51:10] Caller 21:  
 And the people at that level who stay in an ignorance, so to speak, are easily deceived.
@@ -2522,7 +2522,7 @@ Hi, Emanuel. How are you doing tonight?
 Hello, sir. How are you?
 
 [02:52:02] Caller 22:  
-All right. Listen. What is your what is your religious denomination?
+All right. Listen. What is your religious denomination?
 
 [02:52:07] Emmanuel McLittle:  
 I don't have one.

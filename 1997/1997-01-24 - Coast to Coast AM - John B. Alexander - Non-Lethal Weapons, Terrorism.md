@@ -270,7 +270,7 @@ How do they do that?
 With great difficulty, and I'm very skeptical of the people who say they can do that, and that comes from a lot of years of looking at that sort of problem, and the problem art is this: electrical systems even from one car to another vary tremendously, and it also varies even more so if you start looking at diesel engines, for instance. When we have tested various electronic equipment, we find tremendous variability from one system, from one identical piece in a system to the to a identical piece in another system. In other words, the same pulse to the same type of equipment does not respond the same way every time. The other issue that you have is the one that I mentioned earlier, and that's fratricide. If I have a pulse that will wipe out the car that I'm chasing, it'll probably get mine and all of the other cars that are just coincidentally in the area. I'm very skeptical of that. I keep hearing tremendous claims, and I have yet to see it work where where law enforcement agencies would be comfortable using it.
 
 [00:31:08] Art Bell:  
-I understand. I was. I was. It's too bad. There's this fratricide problem. I was imagining its use on a on a tough and frustrating day on the L.A. freeways. So all of this really is still very much in development and not necessarily practical yet. I mean, you've described a weapon here that really, because of the problem that you would do it to yourself, it's not very practical or very difficult to use. On the other hand, if you could bring it in, bring the weapon in, and leave it like a time bomb, so that it would go off and then get the hell out of the way, then it might have some application.
+I understand. I was. I was. It's too bad. There's this fratricide problem. I was imagining its use on a tough and frustrating day on the L.A. freeways. So all of this really is still very much in development and not necessarily practical yet. I mean, you've described a weapon here that really, because of the problem that you would do it to yourself, it's not very practical or very difficult to use. On the other hand, if you could bring it in, bring the weapon in, and leave it like a time bomb, so that it would go off and then get the hell out of the way, then it might have some application.
 
 [00:31:48] John B. Alexander:  
 Or, as I was saying before, with precision-guided systems, you can now fly them in. If you get back to the nation-state kind of target, I mean, you can fly within a few meters of the target that you're trying to hit. If I have that kind of precision, then I can control the collateral effects.
@@ -336,7 +336,7 @@ If I'm going to ask you to put yourself in a very difficult position, but it mig
 Yeah, that's one. I think I know enough about the systems and the vulnerability that I'd like. I would choose the opponents to figure that out for themselves.
 
 [00:38:19] Art Bell:  
-I see. I don't blame you. All right. This is a very sensitive subject because the things we're talking about, you want specifics on them, but you can't exactly give them. What is the what is the latest that you can tell us that we're working on that we could use short of the iron bombs and the lots of steel on target as you were talking about?
+I see. I don't blame you. All right. This is a very sensitive subject because the things we're talking about, you want specifics on them, but you can't exactly give them. What is the latest that you can tell us that we're working on that we could use short of the iron bombs and the lots of steel on target as you were talking about?
 
 [00:38:46] John B. Alexander:  
 Well, the technologies that are being worked on are really on a very wide scale, and I think that one of the things you need to look at is what's the kind of operations are we going to be involved in because the things we've been discussing here primarily address mid to high intensity war.
@@ -1066,7 +1066,7 @@ Will
 May have diverted the polar jet. That
 
 [02:06:01] Art Bell:  
-Will, Will, Will. Thank you. Yes, Doctor. We're approaching the top of the hour, and Will is exactly right. Actually, one of our satellites, Telstar 401 was just killed by some kind of some kind of pulse and some sort of energy pulse. It slammed into the Earth, and that's a fact. And he's also right about the sunspot cycle. Can you devote one more hour?
+Will, Will, Will. Thank you. Yes, Doctor. We're approaching the top of the hour, and Will is exactly right. Actually, one of our satellites, Telstar 401 was just killed by some kind of pulse and some sort of energy pulse. It slammed into the Earth, and that's a fact. And he's also right about the sunspot cycle. Can you devote one more hour?
 
 [02:06:31] John B. Alexander:  
 Yeah, can you come up in the break just for a second?
@@ -1126,7 +1126,7 @@ And we laid some stuff out there, and he says, "My God, can we do that? Can the 
 Well, let's get to them then. Insidious systems like what?
 
 [02:13:52] John B. Alexander:  
-Oh, I was talking there. One of the sensitive systems we didn't talk about, or the whole field of biology. We have a conundrum arising therein. We have said we will not do biological warfare, and let's eliminate people. We're not we're not going to talk about viruses or anything that attack people, but let's talk about material. There are bugs that will eat virtually anything. I used to be say, look at all the interesting things. I now say I don't know anything that we can't have some naturally occurring organism that will destroy it. Now on one hand we have a burgeoning biochemistry initiative because trash is a global problem. So we're looking at bugs that eat trash because they're good. On the other hand we're saying well we wouldn't use them for war. So you're actually developing the systems and the only thing we're discussing is whether or not you use them and under what circumstance. Now that's a classic where I say if well even if you don't want to develop it or use it you better understand it because other people might use them.
+Oh, I was talking there. One of the sensitive systems we didn't talk about, or the whole field of biology. We have a conundrum arising therein. We have said we will not do biological warfare, and let's eliminate people. We're not going to talk about viruses or anything that attack people, but let's talk about material. There are bugs that will eat virtually anything. I used to be say, look at all the interesting things. I now say I don't know anything that we can't have some naturally occurring organism that will destroy it. Now on one hand we have a burgeoning biochemistry initiative because trash is a global problem. So we're looking at bugs that eat trash because they're good. On the other hand we're saying well we wouldn't use them for war. So you're actually developing the systems and the only thing we're discussing is whether or not you use them and under what circumstance. Now that's a classic where I say if well even if you don't want to develop it or use it you better understand it because other people might use them.
 
 [02:15:11] Art Bell:  
 Well you're exactly right. Give me an example of you say there are bugs that would eat trash. Interesting, but very scary. If you apply that technology to the battlefield, how how would you apply that technology theoretically to the battlefield? Sure.
@@ -1589,7 +1589,7 @@ All right, Doctor, we're at the end of the show here, and I want to thank you fo
 Institute.
 
 [02:48:14] Art Bell:  
-Yes, at the at the institute and and the council. Okay. Take care, Dr. John Alexander. A pleasure. That is Dr. John Alexander from Las Vegas, Nevada. God, I love doing it.
+Yes, at the institute and and the council. Okay. Take care, Dr. John Alexander. A pleasure. That is Dr. John Alexander from Las Vegas, Nevada. God, I love doing it.
 
 [02:48:35] Art Bell:  
 We're going to break here at the top of the hour, and we'll come back and do one hour of utterly open lines. Anything anybody wants to do is fair game. I'm Art Bell, and you, of course, are listening to the CBC Radio Network, and I'll give you a little outline of what's coming up next week. It's going to be very interesting.
@@ -1778,7 +1778,7 @@ A spinning singularity. Because if it's not spinning, in other words, the black 
 I've never heard anybody suggest you could actually move through a black hole. I've heard heard it suggested that you could skirt carefully about the event horizon of a black hole, and perhaps achieve travel in time. But I mean, this is all theoretical.
 
 [03:01:54] Caller 19 (Dave):  
-Well, theoretical, but actually going back to the hypothesis that that Einstein had made prior to a black hole actually ever having been discovered, and I'm surprised that you hadn't heard of the concept of a spinning or rotating singularity, because under the under the theories that Einstein had had set forth, you're actually talking about, or it's hinted at, that you would move into an alternate universe while traversing time at the same time.
+Well, theoretical, but actually going back to the hypothesis that that Einstein had made prior to a black hole actually ever having been discovered, and I'm surprised that you hadn't heard of the concept of a spinning or rotating singularity, because under the theories that Einstein had had set forth, you're actually talking about, or it's hinted at, that you would move into an alternate universe while traversing time at the same time.
 
 [03:02:33] Art Bell:  
 All right. Well, it's entirely possible. Thank you. I have no idea. I am not your basic time travel expert. I'm not sure there any that anybody is. Mr. Gibbs, lately. By the way, I guess people are beginning to receive the time travel catalog because I've got a copy of it here. I've got a copy from Stephen Gibbs, the time travel catalog, shows a little diagram of his device, the hyperdimensional resonator. Operation procedures, the STM spacetime modulator, and an order form at the back. So it is, you know, I've got a fax copy of it here, but here it is the time travel catalog. So I guess people are beginning to receive them. Let me know, east of the Rockies. You're on the air. Hello,
@@ -2324,7 +2324,7 @@ Sure.
 And during an exercise in Southern California, they popped one of these off, and accidentally dropped a bunch of these orders in power lines and blacked out a large portion of Long Beach. And
 
 [03:21:44] Art Bell:  
-I can imagine how that would occur too. In a in a dense release, it would be like a wire, and it would short out bigger than life. Yeah, sure.
+I can imagine how that would occur too. In a dense release, it would be like a wire, and it would short out bigger than life. Yeah, sure.
 
 [03:21:55] Caller 26 (Rick):  
 So they immediately flopped a classification on top of this thing, and it was used quite a bit during the Gulf War to black out parts of Baghdad and so forth.

@@ -1204,7 +1204,7 @@ If they're good, they can.
 Do you think, Alan, that the realm that they use, or the power they use, to do their remote viewing, is similar to the power that you use, or that you conduit to patients?
 
 [01:51:06] Alan Mesher:  
-I think it's a bit different. I would say this: I think it's the same ballpark, different position, because that is more of a of a mental focus. That's strictly mental, detached viewing. But what I do has a really powerful emotional component, and it's the power of unconditional love. It's the power of warmth, and any really good healer will have a real, a real amount, a large amount of unconditional love to transfer along with the other power, the higher power, to the client.
+I think it's a bit different. I would say this: I think it's the same ballpark, different position, because that is more of a mental focus. That's strictly mental, detached viewing. But what I do has a really powerful emotional component, and it's the power of unconditional love. It's the power of warmth, and any really good healer will have a real, a real amount, a large amount of unconditional love to transfer along with the other power, the higher power, to the client.
 
 [01:51:39] Art Bell:  
 Now let's let's spend a second with unconditional love. I don't understand that. In other words, I'm human. Jesus perhaps had unconditional love a couple couple thousand years ago, but I don't have unconditional love, and I don't even begin to think I have unconditional love. What I have, Alan, is sort of a live-and-let-live attitude. I'm a libertarian, and when when people leave me alone, I leave them alone. I try to keep an open mind and listen to what everybody has to say and consider it fairly, and reasonably, but on the other hand, if somebody comes after me, Alan, then I go after them. So I don't have unconditional love at all, and I don't turn the other cheek.
@@ -1324,7 +1324,7 @@ Right.
 We're talking about an energy.
 
 [01:56:30] Caller 7 (Carrie):  
-I also found that by pressing the frontal nasal veins in your in your head, you can see this light that's coming from the incisive canal, which runs through all your teeth and through your bones, where this great source of this electricity and light is from, and I think that would be a great thing for you, Art, to tell Terence to do because he can he can track that himself, and then send that electricity, which is so much in the brain, to surround the tumor itself, and actually electrocute the cancer cells. It's one of the things Dean had told me that he had done.
+I also found that by pressing the frontal nasal veins in your head, you can see this light that's coming from the incisive canal, which runs through all your teeth and through your bones, where this great source of this electricity and light is from, and I think that would be a great thing for you, Art, to tell Terence to do because he can he can track that himself, and then send that electricity, which is so much in the brain, to surround the tumor itself, and actually electrocute the cancer cells. It's one of the things Dean had told me that he had done.
 
 [01:57:02] Art Bell:  
 All right. Well, yeah. I mean, well, I think Terence is going to come on the air sometime this week. No bets, absolutely. But he indicated he might well do it. He was thinking about it. I, knowing Terence, I thought he would do that, and he's going to. West of the Rockies, you're on the air with Alan Mesher and Art Bell. Good morning.

@@ -118,7 +118,7 @@ I mean, do you know that there's life under the earth? No, intelligent.
 You had theory, like you had another time an interesting theory that there might be life under earth.
 
 [00:27:24] Art Bell:  
-There's only there's only one person who knows.
+There's only one person who knows.
 
 [00:27:27] Caller 3:  
 Okay. Thanks a lot.
@@ -1059,7 +1059,7 @@ Well, actually, it like at the beginning, I didn't know that they were that my h
 Oh boy!
 
 [01:18:24] Caller 24 (Andrew):  
-And so I run into the back, call the police. Oh, and as I was coming over, I saw someone run past, like out in front. So I figure we scared him off. So I call the police to let them know there was a prowler and all that. And as I walk out to wake up my roommate, I look over and the guy's sticking his head through the window. Again, I'm like, hey. He sort of looks at me and took off. I went up, woke up my roommate. About a minute later, the cops showed up, and then so I gave them my statement. And after you know they're you know checking out the scene or whatever, one of them tells me they've got somebody they want me to ID. So they drive me over there in the in the back of the car.
+And so I run into the back, call the police. Oh, and as I was coming over, I saw someone run past, like out in front. So I figure we scared him off. So I call the police to let them know there was a prowler and all that. And as I walk out to wake up my roommate, I look over and the guy's sticking his head through the window. Again, I'm like, hey. He sort of looks at me and took off. I went up, woke up my roommate. About a minute later, the cops showed up, and then so I gave them my statement. And after you know they're you know checking out the scene or whatever, one of them tells me they've got somebody they want me to ID. So they drive me over there in the back of the car.
 
 [01:19:04] Art Bell:  
 And you and you ID'd the guy.
@@ -2489,7 +2489,7 @@ Yes.
 The only thing that you can't know, though, is as articulate as you are now. Maybe if you had not been doing pot for the last 20 years, you might be our president, or you might be the guy who figures out cold fusion. Would have figured out cold fusion. In other words, how much further might you have gone? You have no way of knowing.
 
 [02:46:31] Caller 50:  
-Well, I understand, and that's a that's a different end of the argument. I think you know our personal responsibility. I think that's the basic problem that we have in this country is that we're not taught personal responsibility, and that's something that I suppose our big brother government has to take some credit for. But I think everything we see in society is a manifestation of some part of human nature that would exist regardless of who's in the White House, and you know even regardless of our basic system of government. And I think that the more that we teach personal responsibility and tell the truth all the way across the board, the fewer problems that we'll have. I mean, you know, there's a fairly long list of people who have been quote substance abusers of some sort or another who've Achieved remarkable success, you know, in their own field of endeavor. But as I say, when something is is made illegal, it's a crime to partake, you know, simply because of the fact that it's illegal. But and that drives underground a whole lot of people who who otherwise, well, who are the people next door, you know, and are the people that you respect, you know, because of the secret that they keep.
+Well, I understand, and that's a different end of the argument. I think you know our personal responsibility. I think that's the basic problem that we have in this country is that we're not taught personal responsibility, and that's something that I suppose our big brother government has to take some credit for. But I think everything we see in society is a manifestation of some part of human nature that would exist regardless of who's in the White House, and you know even regardless of our basic system of government. And I think that the more that we teach personal responsibility and tell the truth all the way across the board, the fewer problems that we'll have. I mean, you know, there's a fairly long list of people who have been quote substance abusers of some sort or another who've Achieved remarkable success, you know, in their own field of endeavor. But as I say, when something is is made illegal, it's a crime to partake, you know, simply because of the fact that it's illegal. But and that drives underground a whole lot of people who who otherwise, well, who are the people next door, you know, and are the people that you respect, you know, because of the secret that they keep.
 
 [02:47:36] Art Bell:  
 Well, I'm not sure that you're helping. I mean, by sounding very articulate and very together, and yet admitting you've been using this for 20 years, you sort of become a marijuana poster boy.

@@ -2284,7 +2284,7 @@ Are are you a Satanist in the tradition of Harlot? Did you? Ah,
 no. People like that are very much in the minor minority. I can't really say much with about her without knowing her.
 
 [03:21:17] Art Bell:  
-Well, in other words, you're a you're a lighter shade of Satanist.
+Well, in other words, you're a lighter shade of Satanist.
 
 [03:21:22] Caller 27:  
 A latter day Satanist.

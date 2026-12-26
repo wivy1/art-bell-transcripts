@@ -623,7 +623,7 @@ Yes.
 Now that's a lot of hope for a lot of people.
 
 [01:06:40] Ronald Klatz:  
-Well, I think it's a I think it's a very positive story. I think that the biotechnology is advancing so incredibly rapidly, especially in these new frontier areas. I mean, you know, virtually viral drug therapy was virtually unknown 10 years ago.
+Well, I think it's a very positive story. I think that the biotechnology is advancing so incredibly rapidly, especially in these new frontier areas. I mean, you know, virtually viral drug therapy was virtually unknown 10 years ago.
 
 [01:07:04] Art Bell:  
 Well, well, here's a recent example. I, along with a zillion other people in this country, came down with this god-forsaken flu. I came down with the flu, and it was always my contention that when you get the flu, there's nothing you can do. You drink liquids, you do the basics, and you wait until it leaves you. This was the worst I've ever had in my life, and so I finally gave in, and I went to the doctor. And when I went to the doctor, he said, "Why the hell weren't you here last week?" I said, "For what? I mean, what can you really do?" And he gave me antiviral medicine, and he said, "Didn't you know that we've got antiviral medicines now?" And doctor, in two days, I was a million percent better. I couldn't believe it. I didn't think you could do anything with the flu.
@@ -2126,7 +2126,7 @@ Yes. They're very much like the ends of your shoelaces. The little plastic tips 
 Right.
 
 [03:04:11] Ronald Klatz:  
-And these telomeres are perhaps one of the are perhaps one of the important biological clocks of the body, and it's thought by it's thought that you can reset those biological clocks by adding telomerase, which is an enzyme, to the body to the cells. Now that has not been done except experimentally, but there is some reason to believe that we may be able to reset the clocks of our body. Also, it's interesting that cancer cells have large amounts of this telomerase enzyme, which is responsible to some degree for their immortalized activity.
+And these telomeres are perhaps one of the important biological clocks of the body, and it's thought by it's thought that you can reset those biological clocks by adding telomerase, which is an enzyme, to the body to the cells. Now that has not been done except experimentally, but there is some reason to believe that we may be able to reset the clocks of our body. Also, it's interesting that cancer cells have large amounts of this telomerase enzyme, which is responsible to some degree for their immortalized activity.
 
 [03:04:57] Art Bell:  
 Okay, wildcard line. You're on the air with Dr. Ronald Klatz. Good morning.

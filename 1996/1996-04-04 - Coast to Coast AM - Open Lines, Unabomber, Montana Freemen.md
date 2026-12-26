@@ -356,7 +356,7 @@ Oh, yeah. That's that's the this is the chance I'm going to be a star. I'm a sta
 You are a star now. Yes. What would you like to say to the world?
 
 [00:40:02] Caller 6 (Miss Yang):  
-Wow. I don't know. I just have no idea. No idea at all about your about your radio station. But the first thing I like to say is I like to say hello to my friend in Sacramento. Her name is Beth.
+Wow. I don't know. I just have no idea. No idea at all about your radio station. But the first thing I like to say is I like to say hello to my friend in Sacramento. Her name is Beth.
 
 [00:40:18] Art Bell:  
 Okay.
@@ -611,7 +611,7 @@ And I'm not blind to it. And I'm, you know, I'm watching it. And since I'm right
 Oh well, thanks. Yeah, I mean, I just I tend to run run to run into a lot of people here at this university. I'm a student here, who who were kind of on the downfall of it, and I tend to disagree. I mean, I think it's interesting, and it's just kind of nice to you know talk to somebody about and think of.
 
 [00:58:50] Art Bell:  
-No, I'm glad you called, and I think that we all should be a little introspective about it. Thank you very much for the call. That's why I brought up the subject. I, you know, on the on the heels of the capture of the Unabomber, and what his message was, is I am not blind to the dangers, as well as the plus side of all of this, I guess we're going to move ahead, no matter what. We can be introspective about it; it's not going to stop it, that's for sure. So, where is this great wave going to carry us? Where do you think it's going to carry us? There are a lot of people out there who think it is pure evil. The Unabomber was obviously one of those, and I've talked to plenty of other people here on the program who feel the same way. As I've said, I'm fascinated by it, captivated by it, right in the middle of it, but still able to stand back enough to say, "
+No, I'm glad you called, and I think that we all should be a little introspective about it. Thank you very much for the call. That's why I brought up the subject. I, you know, on the heels of the capture of the Unabomber, and what his message was, is I am not blind to the dangers, as well as the plus side of all of this, I guess we're going to move ahead, no matter what. We can be introspective about it; it's not going to stop it, that's for sure. So, where is this great wave going to carry us? Where do you think it's going to carry us? There are a lot of people out there who think it is pure evil. The Unabomber was obviously one of those, and I've talked to plenty of other people here on the program who feel the same way. As I've said, I'm fascinated by it, captivated by it, right in the middle of it, but still able to stand back enough to say, "
 
 [00:59:57] Art Bell:  
 What are we doing here?" Interesting question. East of the Rockies, you're on the air. Good morning.
@@ -1036,7 +1036,7 @@ First, your show. In reference to what you call the quickening.
 Yes.
 
 [01:36:37] Caller 16:  
-I kind of think of your show as the joining, which is the joining of all the minds involved. Millions of minds. You know, it's a it's a unique thing.
+I kind of think of your show as the joining, which is the joining of all the minds involved. Millions of minds. You know, it's a unique thing.
 
 [01:36:46] Art Bell:  
 There is that. Yeah, sure. There's that aspect of it. I mean, there are many, many plus sides to technology. What I'm doing here, all the rest of it. There's plus sides, not only, but there's a dark side too.
@@ -1093,7 +1093,7 @@ Phew.
 And there is only one God, Jesus Christ, the Alpha and Omega, the Great I Am, the Beginning and the End, the Bright and the Morning Star, the Beginning and the End of Lord of Lords and King of Kings, the Highest and Most Almighty. There's no other God, Mister Bell.
 
 [01:39:23] Art Bell:  
-Sounds like a. Sounds like a, sort of like a repeat of the Ten Commandments on the phone, doesn't it? The movie. As you listen to that voice talking of fire and brimstone, the Lord's vengeance, the fires, the floods. The only Lord God. Who's seen us worshiping idols of gold and jewels, raining down his wrath on the earth? Somehow or another, crashing a comet into us, crashing the sun into us, causing forty days or forty-one or two days of rain. They almost actually had that up there in the northwest here last month. Wasn't about a month ago. It's like listening to a to a religious movie or something. Listening to that guy. I know who he is. That's guys that I was the Antichrist. I recognize the voice and same line too. West of the Rockies, you're on the air. Good morning.
+Sounds like a. Sounds like a, sort of like a repeat of the Ten Commandments on the phone, doesn't it? The movie. As you listen to that voice talking of fire and brimstone, the Lord's vengeance, the fires, the floods. The only Lord God. Who's seen us worshiping idols of gold and jewels, raining down his wrath on the earth? Somehow or another, crashing a comet into us, crashing the sun into us, causing forty days or forty-one or two days of rain. They almost actually had that up there in the northwest here last month. Wasn't about a month ago. It's like listening to a religious movie or something. Listening to that guy. I know who he is. That's guys that I was the Antichrist. I recognize the voice and same line too. West of the Rockies, you're on the air. Good morning.
 
 [01:40:31] Caller 18:  
 Good morning.
@@ -1234,7 +1234,7 @@ Okay. Well, my point is this: you know, Richard C. Hoagland's photos. A lot of l
 Oh, it's absolutely correct. What you're saying is correct, and I've had a lot of people now look at Hoagland's photos, and they look at them for a second, they go, "I don't see anything. Nothing to this." And then a certain percentage of those people have gone away, and again looked more carefully, and they inevitably have come back and said, "Well, now wait a minute. I've been looking at these more carefully, and I do see something."
 
 [01:54:56] Caller 21 (Dave):  
-Yeah, well, that's my point. It just you know it it does take a little bit of expertise in the field, just like looking at a at a medical X ray. I can't tell one thing from another on a medical X ray, but I'm sure if I studied it for a while, studied the field, then I might be able to make some.
+Yeah, well, that's my point. It just you know it it does take a little bit of expertise in the field, just like looking at a medical X ray. I can't tell one thing from another on a medical X ray, but I'm sure if I studied it for a while, studied the field, then I might be able to make some.
 
 [01:55:08] Art Bell:  
 Absolutely correct. That makes it a very difficult sell for Mr. Hoagland because the average person wants to be able to load one of those photographs and look and see, you know, the Chicago Towers sitting there, and that isn't what they see, and so they say, "Oh, what a bunch of baloney."

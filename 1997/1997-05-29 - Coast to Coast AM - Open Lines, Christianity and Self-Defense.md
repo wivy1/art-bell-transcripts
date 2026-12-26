@@ -2107,7 +2107,7 @@ I am the group taking the real thing. I went in to find out about it. I thought 
 Wow.
 
 [02:05:08] Caller 27:  
-There's nothing. No record of the experiments, and I knew the graduate. Two of the students personally who were working on the graduate students who were working on the on the experiments, and I checked with the department, and they're no longer enrolled as psychology students.
+There's nothing. No record of the experiments, and I knew the graduate. Two of the students personally who were working on the graduate students who were working on the experiments, and I checked with the department, and they're no longer enrolled as psychology students.
 
 [02:05:26] Art Bell:  
 Can you get one of them to?

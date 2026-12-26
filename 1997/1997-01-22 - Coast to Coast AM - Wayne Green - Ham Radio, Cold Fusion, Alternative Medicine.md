@@ -45,7 +45,7 @@ Yeah, we've done that.
 Oh, you've done that.
 
 [00:04:11] Wayne Green:  
-We came near to getting crushed at one time when the bow plane got stuck. We had been being chased on the surface. We sent we'd used some new electric torpedoes, and unfortunately, the torpedoes didn't work. We had a beautiful target with three freighters right in a row. We sent six torpedoes out, and they all of them went under the under the tankers.
+We came near to getting crushed at one time when the bow plane got stuck. We had been being chased on the surface. We sent we'd used some new electric torpedoes, and unfortunately, the torpedoes didn't work. We had a beautiful target with three freighters right in a row. We sent six torpedoes out, and they all of them went under the tankers.
 
 [00:04:40] Art Bell:  
 Nevertheless, they noticed that you had fired them.
@@ -1136,7 +1136,7 @@ Wayne Green had a submarine rest camp on Majuro Atoll in 1944, where several of 
 Right.
 
 [01:18:17] Wayne Green:  
-So it made sense that that they could have done that. A fellow named Fred Goerner spent several years researching this and found out the same thing with the Navy fighting him every inch of the way and reported it in his book about Amelia Earhart. So that's my input. This fellow, I had no reason to disbelieve him. We've known him for years. The mechanic right did this installation of the camera and the and the engines and the and the fuel tank.
+So it made sense that that they could have done that. A fellow named Fred Goerner spent several years researching this and found out the same thing with the Navy fighting him every inch of the way and reported it in his book about Amelia Earhart. So that's my input. This fellow, I had no reason to disbelieve him. We've known him for years. The mechanic right did this installation of the camera and the engines and the fuel tank.
 
 [01:18:55] Art Bell:  
 Why nothing from the Japanese since?

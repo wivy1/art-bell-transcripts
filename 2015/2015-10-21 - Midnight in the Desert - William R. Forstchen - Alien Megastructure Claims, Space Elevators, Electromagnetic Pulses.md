@@ -470,7 +470,7 @@ Well, we remember Jack Kennedy making a challenge in May in 1961, and not much m
 Good point.
 
 [00:53:42] William R. Forstchen:  
-It would be a it would be a mega project, same way Hoover Dam or the building of the interstate highways. There was a time when America embraced mega projects. This is a mega project for America for the 21st century.
+It would be a mega project, same way Hoover Dam or the building of the interstate highways. There was a time when America embraced mega projects. This is a mega project for America for the 21st century.
 
 [00:53:55] Art Bell:  
 I guess we could almost call it a mega structure.

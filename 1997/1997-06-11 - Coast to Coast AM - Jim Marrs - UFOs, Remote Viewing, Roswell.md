@@ -308,7 +308,7 @@ Are they packing up?
 Well, what I'm suggesting here is, in the desert, you know, there are a lot of ecologically protected areas, and desert tortoises are particularly protected. So, if you want to develop on a piece of desert or land out here, and you have desert tortoises, you've got big trouble. And I wonder if the aliens don't regard Earth as a fairly hospitable, nice planet, but with seemingly intelligent creatures on it. And until we leave, like the desert tortoises, they're not going to develop.
 
 [00:42:09] Jim Marrs:  
-Yeah, yeah. No, I think that's a fair analogy. I think that may be true, and I think that there are some of these species that are interacting with Earth that would kind of like to kind of like to have a nice place like this, but I think that they mostly out of self control and out of a sophisticated and mature theology. I think they know better than to try to just come take it from us. And this may be a good point to point out here, which I'm sure you're aware of, and hopefully most of your audience. I can say with some assurity right now that I don't think their agenda involves anything that's overtly hostile, because simply because if they wanted to come and invade the Earth, a la Independence Day, they would have done that back about World War II when all they had to do was face propeller driven airplanes, and they wouldn't have waited till now till we've got nuclear weapons and space platforms and laser technology.
+Yeah, yeah. No, I think that's a fair analogy. I think that may be true, and I think that there are some of these species that are interacting with Earth that would kind of like to have a nice place like this, but I think that they mostly out of self control and out of a sophisticated and mature theology. I think they know better than to try to just come take it from us. And this may be a good point to point out here, which I'm sure you're aware of, and hopefully most of your audience. I can say with some assurity right now that I don't think their agenda involves anything that's overtly hostile, because simply because if they wanted to come and invade the Earth, a la Independence Day, they would have done that back about World War II when all they had to do was face propeller driven airplanes, and they wouldn't have waited till now till we've got nuclear weapons and space platforms and laser technology.
 
 [00:43:09] Art Bell:  
 Of course, that that presumes that they're not so far ahead of us that they could not push a single button and simply eradicate all life and take the planet.
@@ -2000,7 +2000,7 @@ This is Thor in Atlanta. I wanted to mention a couple of things.
 All right.
 
 [03:03:44] Caller 17 (Thor):  
-I sent you an email with just Thor in the subject, and it's got a link in there to a website that has a six-thousand-year-old thousand year old hieroglyph from a from a tomb that has definitely a helicopter.
+I sent you an email with just Thor in the subject, and it's got a link in there to a website that has a six-thousand-year-old thousand year old hieroglyph from a tomb that has definitely a helicopter.
 
 [03:04:01] Art Bell:  
 Oh, I think you told me about this, didn't you?

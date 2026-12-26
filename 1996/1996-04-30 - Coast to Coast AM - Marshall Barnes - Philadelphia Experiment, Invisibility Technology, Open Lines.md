@@ -181,7 +181,7 @@ About dielectric breakdown of the air and disturbance of the water. Talking abou
 All right. Now I want to. I'm a slight bit of a technical person, so I want to ask you here. Al Bielek talked about a magnetic field, strong magnetic fields, and rotating RF fields. Now that made some sense to me at the time. Very intense rotating RF fields. Do you think that was part of it?
 
 [00:15:31] Marshall Barnes:  
-Oh sure. The exact nature of what was in this field, for example, aside from the fact that we're they were talking about pulsing magnetic resonance. All right. And there isn't a there isn't a fact I believe called refraction, or no, there's it's another name for it's a resonant something else. I can't think of it right off the top of my head right now. But anyway, what happens is it causes certain things to happen in vapors, for example, to it causes the vapor to start to have like a mirror-like effect, and it will actually reflect light back like it's on a mirror or something. And these are the kind of things that you're going to run into, which is what they were trying to do when you start messing around with things like this. So everything about the story, in terms of you know what they were trying to do, it matches up with you if you look at the physics texts about it. In fact, as a matter of fact, most of the material that backs up the story of the Philadelphia experiment, I found in a college physics book called Physics Volume One by Richard Wolfson and J. M. Pasha or Pasachoff, and you know it's pretty amazing. In fact, on the cover of this book, it has a photograph, a full color photograph from Sandia National Laboratories, and what it's showing is this particle accelerator kind of a device in that's sitting in water, and it's causing a dielectric breakdown of the air near the surface of the water, and it's and it's giving you the same effects that were supposed to be part of the first stages of the Philadelphia experiment. So we can see for our own eyes, you know, if you have this book, you know, you can you can look at this and see exactly the same kind of things that witnesses of the Philadelphia experiment claimed that they were they were seeing.
+Oh sure. The exact nature of what was in this field, for example, aside from the fact that we're they were talking about pulsing magnetic resonance. All right. And there isn't a fact I believe called refraction, or no, there's it's another name for it's a resonant something else. I can't think of it right off the top of my head right now. But anyway, what happens is it causes certain things to happen in vapors, for example, to it causes the vapor to start to have like a mirror-like effect, and it will actually reflect light back like it's on a mirror or something. And these are the kind of things that you're going to run into, which is what they were trying to do when you start messing around with things like this. So everything about the story, in terms of you know what they were trying to do, it matches up with you if you look at the physics texts about it. In fact, as a matter of fact, most of the material that backs up the story of the Philadelphia experiment, I found in a college physics book called Physics Volume One by Richard Wolfson and J. M. Pasha or Pasachoff, and you know it's pretty amazing. In fact, on the cover of this book, it has a photograph, a full color photograph from Sandia National Laboratories, and what it's showing is this particle accelerator kind of a device in that's sitting in water, and it's causing a dielectric breakdown of the air near the surface of the water, and it's and it's giving you the same effects that were supposed to be part of the first stages of the Philadelphia experiment. So we can see for our own eyes, you know, if you have this book, you know, you can you can look at this and see exactly the same kind of things that witnesses of the Philadelphia experiment claimed that they were they were seeing.
 
 [00:17:11] Art Bell:  
 All right. Well, one big part of the Philadelphia experiment, no matter how much of the rest of the time travel you either believe or don't believe, is that this incredible field produced? Maybe maybe they forgot about the biological effects, but we are we are electrical beings.
@@ -205,7 +205,7 @@ Well, the one thing I can I can I can point to, and this comes from this physics
 That's right.
 
 [00:18:22] Marshall Barnes:  
-They became part of the boat, and I believe something went wrong with this electromagnetic field. And even for a split second, and it could have happened because of the pulsing nature of the of the force field. It could have happened maybe in like one particular area or another, but as opposed to like the entire ship. But something could have happened where affected those guys in one particular area. you know, for a split second, and you know they fell right into the boat. It could have been some kind of a surge of traveling along the deck in a particular spot, or maybe some kind of an arc or something. Who, you know, I don't know, you know, because hey, I haven't conducted the thing, and I haven't talked anybody who supposedly was there and saw what happened.
+They became part of the boat, and I believe something went wrong with this electromagnetic field. And even for a split second, and it could have happened because of the pulsing nature of the force field. It could have happened maybe in like one particular area or another, but as opposed to like the entire ship. But something could have happened where affected those guys in one particular area. you know, for a split second, and you know they fell right into the boat. It could have been some kind of a surge of traveling along the deck in a particular spot, or maybe some kind of an arc or something. Who, you know, I don't know, you know, because hey, I haven't conducted the thing, and I haven't talked anybody who supposedly was there and saw what happened.
 
 [00:19:03] Art Bell:  
 But that
@@ -241,7 +241,7 @@ So that told me two important things one that they were going for a mirage effec
 So
 
 [00:23:46] Marshall Barnes:  
-That made me think well I need to start seeing if with does refraction light cause weird optical effects and so through one of these weird coincidences called synchronicity it just so happens that the lenses for a special kind of glasses that went with a a videotape I produced, which was a psychoactive rock music video album. These the lenses in these glasses caused strange optical illusions, and it turned out that what the what the lenses were called was do it. They were made of a material called diffraction film, and we started doing experiments with this diffraction film, and we started coming up with the same optical effects associated with the Philadelphia experiment, which proved that it is possible to make a solid object look like it's transparent or invisible. When we tested it inside, outside, daytime, nighttime, little objects, large objects. We even did it on a replica of a ship called the Santa Maria that you know the Christopher Columbus used.
+That made me think well I need to start seeing if with does refraction light cause weird optical effects and so through one of these weird coincidences called synchronicity it just so happens that the lenses for a special kind of glasses that went with a a videotape I produced, which was a psychoactive rock music video album. These the lenses in these glasses caused strange optical illusions, and it turned out that what the lenses were called was do it. They were made of a material called diffraction film, and we started doing experiments with this diffraction film, and we started coming up with the same optical effects associated with the Philadelphia experiment, which proved that it is possible to make a solid object look like it's transparent or invisible. When we tested it inside, outside, daytime, nighttime, little objects, large objects. We even did it on a replica of a ship called the Santa Maria that you know the Christopher Columbus used.
 
 [00:24:45] Art Bell:  
 Sure.
@@ -373,7 +373,7 @@ Where they use psychics to do all the, you know, to absolutely psychics, right? 
 You
 
 [00:39:13] Marshall Barnes:  
-Know, or a physical connection. That's the only difference, and that see, I've already I already know of experiments that have been done where you do like what they call psychotronic, use psychotronic technology, and you can bend reality, you can make synchronicities happen, and and that's just like a lower level version of what these guys at Montauk were trying to do. But that in and of itself is is like you know is far out. I mean Jacques Vallée, who doesn't believe any of this stuff, who I personally have a lot of problems with anyway, he though believes that remote viewing is real. He thinks it's real important. Even when he was dogged in the Philadelphia experiment, the same article he was trying to say, yeah, but remote viewing is real. Remote viewing is real. But he even raised questions like, you know, if we live in an associative universe, and you know, consciousness is the thing that makes everything work. And if that's the if that's the case, then traversing space and time, and all of the kind of stuff, would be be normal. And the key is to figure out what states of consciousness allow you to do that. And that's what psychotronics is all about. So you know, you've got all these different scientific breakthroughs coming through. You've got more and more scientists who believe in parallel universes, and they're admitting it, like Stephen Hawking and people like that.
+Know, or a physical connection. That's the only difference, and that see, I've already I already know of experiments that have been done where you do like what they call psychotronic, use psychotronic technology, and you can bend reality, you can make synchronicities happen, and and that's just like a lower level version of what these guys at Montauk were trying to do. But that in and of itself is is like you know is far out. I mean Jacques Vallée, who doesn't believe any of this stuff, who I personally have a lot of problems with anyway, he though believes that remote viewing is real. He thinks it's real important. Even when he was dogged in the Philadelphia experiment, the same article he was trying to say, yeah, but remote viewing is real. Remote viewing is real. But he even raised questions like, you know, if we live in an associative universe, and you know, consciousness is the thing that makes everything work. And if that's the case, then traversing space and time, and all of the kind of stuff, would be be normal. And the key is to figure out what states of consciousness allow you to do that. And that's what psychotronics is all about. So you know, you've got all these different scientific breakthroughs coming through. You've got more and more scientists who believe in parallel universes, and they're admitting it, like Stephen Hawking and people like that.
 
 [00:40:25] Art Bell:  
 Yes.
@@ -850,7 +850,7 @@ I don't actually have the picture. No, he. I knew Carlos, and he showed me the p
 What did he tell you about the experiment?
 
 [01:13:08] Caller 11:  
-Oh gosh, a lot of a lot of things.
+Oh gosh, a lot of things.
 
 [01:13:11] Art Bell:  
 Like what?
@@ -1861,7 +1861,7 @@ Greed is not what's running these companies. They're employees that get paycheck
 That's right. And they have a duty to see to it that, if they can, that that you're enriched for your investment.
 
 [02:10:01] Caller 27:  
-Exactly. So he needs this big liberal idea of a big conspiracy of all the rich sitting on top of the hill, keeping keeping us poor, lowly citizens down with their with their right foot. That's just the wrong idea, and those kind of people are never going to get anywhere. But thank God we live in a country where you and I can can work a little bit and make some good investments and hopefully we won't let the liberals get us down.
+Exactly. So he needs this big liberal idea of a big conspiracy of all the rich sitting on top of the hill, keeping keeping us poor, lowly citizens down with their right foot. That's just the wrong idea, and those kind of people are never going to get anywhere. But thank God we live in a country where you and I can can work a little bit and make some good investments and hopefully we won't let the liberals get us down.
 
 [02:10:26] Art Bell:  
 Well, he's working hard on it.
@@ -2098,7 +2098,7 @@ Good morning to you.
 I'm calling from Eureka, and I want to tell you about a project I'm working on. And after that, if you have time, I have a question I want to ask you about transmitting DNA across the galaxy. But anyhow, I'm working on this project called Career Cards, and they're for kids. They're trading cards to give them an idea of what they want to be when they grow up. And I just like some positive thoughts out there because I'm having problems doing this all by myself. I have the first eight cards, and I'm trying to get the whole about 400 cards done and circulate them somehow, so kids will have something to look at besides other trading cards. And anyhow, my question is: Do you think it's possible that if we have the to make up the molecular information instead of transporting people or whatever, we could transport the molecular information that's being done through, you know, through lights, time, you know. I'm trying to say through a the speed of light or whatever.
 
 [02:19:45] Art Bell:  
-Well, there was a there was a recent movie, sir, that was very interesting. It the premise of the movie was that molecular or DNA rather information was transmitted as a first contact message from beings from elsewhere. In other words, they sent down some simple mathematical messages first as first contact, and they gave us a little something like, oh, I forget what it was, a cure for cancer, something fairly impressive. The The second message they sent was a DNA encoding that the scientists should immediately implant in a human being, in a human embryo.
+Well, there was a recent movie, sir, that was very interesting. It the premise of the movie was that molecular or DNA rather information was transmitted as a first contact message from beings from elsewhere. In other words, they sent down some simple mathematical messages first as first contact, and they gave us a little something like, oh, I forget what it was, a cure for cancer, something fairly impressive. The The second message they sent was a DNA encoding that the scientists should immediately implant in a human being, in a human embryo.
 
 [02:20:32] Caller 32:  
 Wow!
@@ -2632,7 +2632,7 @@ Okay, I learned about this from a Jewish gentleman who was imprisoned in communi
 Yes, sir.
 
 [02:40:20] Caller 38 (Clay):  
-He was, and I'm going to I'm going to fax you his name. You can.
+He was, and I'm going to fax you his name. You can.
 
 [02:40:24] Art Bell:  
 Okay, we got to get on with the story.
@@ -2770,7 +2770,7 @@ I had to remember that. I remember the hunt, but
 Yeah, doo doo doo doo. These kind of
 
 [02:45:45] Art Bell:  
-Yeah, but that's that's not Gabriel's Horn. I'm telling you, it's got a it's got a special sound to it.
+Yeah, but that's that's not Gabriel's Horn. I'm telling you, it's got a special sound to it.
 
 [02:45:50] Caller 39 (Paul):  
 Well, there's one other suggestion,

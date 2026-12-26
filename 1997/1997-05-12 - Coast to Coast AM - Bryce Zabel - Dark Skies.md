@@ -356,7 +356,7 @@ Well, in fact, that's a that is not a simple question because when Brent Friedma
 Wow!
 
 [00:27:08] Bryce Zabel:  
-And that that was the plan, and and would still be the plan if I had my druthers. Now, I have to tell you there are people who would like to cut the cost of the show, and the period is a very expensive part of the show. You can imagine rounding up all those 1960s cars, and and every set you shoot has to be dressed for that. So there are people who would like to say, "Ah, the the period's not important. We'll just put it in the present, and nobody'll notice." I don't happen to share that opinion, but I have to tell you that that thought's been out there. So one way or another, the show is destined to catch up with the present, and the question is when. If I had my brothers, however, though, the first season that we just finished goes from 1960 through 1967. Our final episode takes place during the summer of love in San Francisco, and the next season would take us from the that that really important year of 1968 all the way through the Nixon Watergate cattle mutilations, and then finally in the in the year that followed that we would in fact leap quickly to the present.
+And that that was the plan, and and would still be the plan if I had my druthers. Now, I have to tell you there are people who would like to cut the cost of the show, and the period is a very expensive part of the show. You can imagine rounding up all those 1960s cars, and and every set you shoot has to be dressed for that. So there are people who would like to say, "Ah, the the period's not important. We'll just put it in the present, and nobody'll notice." I don't happen to share that opinion, but I have to tell you that that thought's been out there. So one way or another, the show is destined to catch up with the present, and the question is when. If I had my brothers, however, though, the first season that we just finished goes from 1960 through 1967. Our final episode takes place during the summer of love in San Francisco, and the next season would take us from the that that really important year of 1968 all the way through the Nixon Watergate cattle mutilations, and then finally in the year that followed that we would in fact leap quickly to the present.
 
 [00:28:17] Caller 2 (Mark):  
 Oh, okay.
@@ -557,7 +557,7 @@ Yep, that's so true, and that's also, I think, possibly one of the ways that we'
 Interesting. Well, all right, Bryce. I want to thank you for coming on. I suspect that Dark Skies is far from done. So, though it may seem like a dark day, tomorrow's bound to be better. And you watch all the response.
 
 [00:41:52] Bryce Zabel:  
-I, being on your show, I can only guess at it. But thank you very much, Art. It's been a, it's been a real pleasure.
+I, being on your show, I can only guess at it. But thank you very much, Art. It's been a real pleasure.
 
 [00:41:58] Art Bell:  
 All right, my friend. Take care. That's Bryce Zabel, folks. And if you would like to send Bryce email, you may do so at bztv at aol dot com. That'll go directly to him. If you would like to help out, the way you can help is now documented on my website. It's called Stroke of Midnight by Bryce Zabel. Read it in the latest news and items. Thank you, Keith Rowland. I'm Art Bell, and this is CBC.

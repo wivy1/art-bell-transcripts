@@ -230,7 +230,7 @@ Right.
 Others want to go farther and say this is mediated by a superior being, God, goddess, Allah, or some other term. I can't imagine a scientific experiment art that would clarify this question. So I think we may be in the dark for an awful long time to come before we understand how this is mediated and what variables underlie it.
 
 [00:34:14] Larry Dossey:  
-Well, if if you had a large body of Christian people praying for an outcome, and you had a positive outcome, and then you had a large body of Buddhist people praying for a certain outcome, and you got that outcome. What would that say? Well, if I may, let me go back to that experiment at Duke by Dr. Mitchell Krucoff in the cardiac cath lab there and the hospital. They've actually recruited to be part of that prayer group many religions, and they've done that to prevent certain religions from claiming if the experiment works, claiming credit for it. In other words, they want a big mix. They want to prevent exactly what you just suggested, because already there have been claims made since the experimental evidence for prayer has been coming on board. There have been prayers, claims made by specific religions that they sort of, they sort of have a monopoly on this stuff.
+Well, if if you had a large body of Christian people praying for an outcome, and you had a positive outcome, and then you had a large body of Buddhist people praying for a certain outcome, and you got that outcome. What would that say? Well, if I may, let me go back to that experiment at Duke by Dr. Mitchell Krucoff in the cardiac cath lab there and the hospital. They've actually recruited to be part of that prayer group many religions, and they've done that to prevent certain religions from claiming if the experiment works, claiming credit for it. In other words, they want a big mix. They want to prevent exactly what you just suggested, because already there have been claims made since the experimental evidence for prayer has been coming on board. There have been prayers, claims made by specific religions that they sort of have a monopoly on this stuff.
 
 [00:35:17] Art Bell:  
 They were the ones who did it.
@@ -840,7 +840,7 @@ There's no way.
 No, no. Plus, even if you said that there was some sort of subtle signal that was so subtle we just haven't been able to detect it yet, that still wouldn't help us understand how you're going to have time displacement. So, and plus, there are other other possible signals also. For example, there's no diminution in the strength of telepathy with distance. It doesn't matter if you're at one inch or on the other side of the earth from somebody. So, all sorts of energetic signals fall off according to the inverse square law in physics. They get weaker the farther you get from the source. Telepathy doesn't behave like that. There's no evidence that it does. So we're beyond energy for another reason. We're beyond energy and energetic signals for yet another reason. You can't shield this stuff.
 
 [01:25:42] Larry Dossey:  
-You can put the recipient or the sender in a in a Faraday cage, a lead-lined box that blocks for all intents and purposes electromagnetic signals of all of all sorts. But the signal of the telepathy gets through just as if the box wasn't there. So for many lines of reasoning, I think that we're going to have to go beyond this idea that there's any specific sort of energetic signal connecting distant individuals when they have telepathic or clairvoyant communications.
+You can put the recipient or the sender in a Faraday cage, a lead-lined box that blocks for all intents and purposes electromagnetic signals of all of all sorts. But the signal of the telepathy gets through just as if the box wasn't there. So for many lines of reasoning, I think that we're going to have to go beyond this idea that there's any specific sort of energetic signal connecting distant individuals when they have telepathic or clairvoyant communications.
 
 [01:26:11] Art Bell:  
 Did you know that one of our astronauts? one of our Apollo 14 astronauts conducted experiments like that halfway to the moon. I'm sure, much to the chagrin of NASA, secretly conducted experiments which he declared to be successful.
@@ -959,7 +959,7 @@ And the story, I used to be a teacher naturalist at this outdoor ed camp, and th
 All right, one imagine might imagine for example, yogis we know can control their heart rate. Now, if somebody was having a heart problem, would you be able to take that ability? and control your heart rate and stop what otherwise might turn into a big problem suddenly for you.
 
 [01:36:52] Larry Dossey:  
-Well, I think that's certainly on the on the horizon. If we were to take biofeedback training and these self mastery possibilities quite seriously, biofeedback I have to say personally is very dear to my heart. It probably saved my career.
+Well, I think that's certainly on the horizon. If we were to take biofeedback training and these self mastery possibilities quite seriously, biofeedback I have to say personally is very dear to my heart. It probably saved my career.
 
 [01:37:12] Art Bell:  
 Really?
@@ -1586,7 +1586,7 @@ Well, because he also has the ability to override. It's very complicated.
 It really is. I mean, the scientific results, and I don't mean to really, I don't want to argue with your faith at all, but it would suggest that you don't have to believe in Christ or God as we believe in Him here in the Western world to have the same effect, to heal, to do whatever it is.
 
 [02:15:22] Caller 15:  
-Well, no, no, and I agree with you. These things can be achieved through the through the power of man. It's like you with your experiments that you've done with the weather.
+Well, no, no, and I agree with you. These things can be achieved through the power of man. It's like you with your experiments that you've done with the weather.
 
 [02:15:34] Art Bell:  
 Sure.
@@ -1682,7 +1682,7 @@ Yeah, I just met him after 25 years.
 Wow.
 
 [02:22:06] Caller 17 (Jasmine):  
-And he's a he's a semi driver, so I don't. I think if he's awake, he might be listening.
+And he's a semi driver, so I don't. I think if he's awake, he might be listening.
 
 [02:22:11] Art Bell:  
 What's your dad's name?
@@ -2280,7 +2280,7 @@ Yes.
 And I try to imagine how the guy who you know would dance around the campfire and chant, you know, that all the women in the clan would want to, you know, make make him the lead breeder, you know, so his children. You know what?
 
 [02:40:47] Caller 26:  
-And where's the young bucks that are out bringing home the bacon? You know, they're up in them for the for the guy who dances around and chants.
+And where's the young bucks that are out bringing home the bacon? You know, they're up in them for the guy who dances around and chants.
 
 [02:40:56] Art Bell:  
 That's right.

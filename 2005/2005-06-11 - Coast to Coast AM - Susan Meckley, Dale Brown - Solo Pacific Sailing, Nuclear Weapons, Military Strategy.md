@@ -1330,7 +1330,7 @@ Yes, uh huh, very definitely.
 And I'm sure some revisions in the psychological profiling.
 
 [01:36:46] Dale Brown:  
-The whole psychological test thing, you know, it you didn't really know that you were going through a psychological test. I think it was a, I think it was a combination of the regular flight surgeons and I think people in the squadron, and you know, one or two experts here and there that would observe your work. It wasn't really that you sat down with a psychiatrist and he asked you certain questions about warfare, about killing, and things like that.
+The whole psychological test thing, you know, it you didn't really know that you were going through a psychological test. I think it was a combination of the regular flight surgeons and I think people in the squadron, and you know, one or two experts here and there that would observe your work. It wasn't really that you sat down with a psychiatrist and he asked you certain questions about warfare, about killing, and things like that.
 
 [01:37:17] Art Bell:  
 No kidding, I would have thought they would have required that almost.

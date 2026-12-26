@@ -369,7 +369,7 @@ That would have been objective.
 Absolutely,
 
 [00:35:50] Caller 9 (Austin):  
-And that's not that's not what the powers that be are paying them to do. You remember TWA eight hundred? You were talking about a minute ago.
+And that's not what the powers that be are paying them to do. You remember TWA eight hundred? You were talking about a minute ago.
 
 [00:35:57] George Noory:  
 I know that. I know that very very well.
@@ -485,7 +485,7 @@ And it appears to me that they might have shot it down.
 Well, but do you think government would tell us the truth if that was all the case, or have you lost faith?
 
 [00:46:33] Caller 13 (Jack):  
-Well, I mean, I don't think that they could. I mean, that would be just. But you got to remember, I mean, what was going on in New York this morning at the UN? I mean, there was a lot of a lot of high-powered people there from all around the world.
+Well, I mean, I don't think that they could. I mean, that would be just. But you got to remember, I mean, what was going on in New York this morning at the UN? I mean, there was a lot of high-powered people there from all around the world.
 
 [00:46:46] George Noory:  
 Absolutely right, and this is the last thing that they need. Jack, thanks for your call, but let me just say this about this episode today. There's got to be a point in your life where you've got to have some faith and trust in government. Why don't we just all stand back for a little bit and say, let's find out what they actually report to us. Let's find out what's in that voice recorder. Let's find out what the voice data recorder has. What the data recorder has. Let's put it all together. I'm George Noory. See you soon on Coast to Coast AM.
@@ -544,7 +544,7 @@ That was wasn't anything but radioactive. But going back to the original story, 
 Well, I was going to say they were not sure what they had there.
 
 [00:57:12] Eugene Mallove:  
-They weren't absolutely sure, and they made that clear in their in their paper that came out. It was a complicated story how this all came about. There was another university, Brigham Young, that was 45 miles away, and due to some unfortunate aspects of how they when they sought some funding from the Department of Energy, there was a review process, and the two groups got to know each other. There was jealousy involved, and there were suspicions involved. Professor Stephen Jones at Brigham Young University wanted to go out and disclose this whole discovery and his work, which was similar but not related to the heat that they were getting out, and it was a bad a bad scene.
+They weren't absolutely sure, and they made that clear in their paper that came out. It was a complicated story how this all came about. There was another university, Brigham Young, that was 45 miles away, and due to some unfortunate aspects of how they when they sought some funding from the Department of Energy, there was a review process, and the two groups got to know each other. There was jealousy involved, and there were suspicions involved. Professor Stephen Jones at Brigham Young University wanted to go out and disclose this whole discovery and his work, which was similar but not related to the heat that they were getting out, and it was a bad a bad scene.
 
 So this forced the public disclosure about 18 months before doctors Pons and Fleischmann really wanted to go public. So in other words, it was indeed a premature discovery because a premature announcement because they really didn't want to announce it. They felt it was nuclear. Jones felt his setup, his cell was was a nuclear kind of thing, producing only neutrons, no heat.
 
@@ -552,7 +552,7 @@ So this forced the public disclosure about 18 months before doctors Pons and Fle
 They wanted to hit us big time over the head with this.
 
 [00:58:19] Eugene Mallove:  
-Well, the university felt University of Utah felt its patent position would be jeopardized if they didn't make an announcement. Since Jones was going to blab anyway at the at the upcoming American Physical Society meeting, but Pons and Fleischmann made the claim that there was much more heat coming out than could be explained by a chemical reaction. And the bottom line is, they were correct. No matter, no matter what has happened since then to convince members of the public or anyone else that this is malarkey. The overwhelming scientific evidence that built up over the course of a few years and then now is 100% certain.
+Well, the university felt University of Utah felt its patent position would be jeopardized if they didn't make an announcement. Since Jones was going to blab anyway at the upcoming American Physical Society meeting, but Pons and Fleischmann made the claim that there was much more heat coming out than could be explained by a chemical reaction. And the bottom line is, they were correct. No matter, no matter what has happened since then to convince members of the public or anyone else that this is malarkey. The overwhelming scientific evidence that built up over the course of a few years and then now is 100% certain.
 
 In my view, just by looking at the evidence, you can tell that, and by observing certain cells, even some we have in our own laboratory here at this moment, in a different way than Pons and Fleischmann had.
 
@@ -697,7 +697,7 @@ It's being researched all over the world. And by the way, even though official g
 Well, the Chinese will jump on this in a heartbeat, won't they?
 
 [01:10:16] Eugene Mallove:  
-They certainly will. So you know, it's really outrageous that we have to even 13 years almost after the discovery was announced, we have to be talking about it on a on a very fine radio program. But nonetheless, why should why we should be doing something about instead of just talking?
+They certainly will. So you know, it's really outrageous that we have to even 13 years almost after the discovery was announced, we have to be talking about it on a very fine radio program. But nonetheless, why should why we should be doing something about instead of just talking?
 
 [01:10:37] George Noory:  
 All right, stay with us, Doctor Eugene Mallove. We're talking about cold fusion, this infinite. I mean, when you look out into space and you say, My gosh, here's energy that will last. It's cheap. It's probably free in most cases, and we'll never run out of it. Except, no one's producing it. We'll talk more about it right here on Coast to Coast AM,
@@ -868,7 +868,7 @@ Eventually, eventually, but the writing is on the wall. Okay, in other words, th
 Who would make money with this, though? The people making the equipment, I guess, to convert it.
 
 [01:30:58] Eugene Mallove:  
-Let's go to the computer analogy. You don't pay today for the amount of calculations that your computer does. We used to pay for that in the old days when we had big mainframes, but we don't pay for calculations any longer by computers. We just buy the computer, put it on our desk, and put as much software as we want on it. We have to pay for that, of course, but some of you don't. You download it. But now in cold fusion, okay, you'll have to pay for the reactor, but you won't have to pay for the recurring costs of the of the electricity that we currently get or the fuel ups that we get at gas stations. But there'll be plenty of jobs.
+Let's go to the computer analogy. You don't pay today for the amount of calculations that your computer does. We used to pay for that in the old days when we had big mainframes, but we don't pay for calculations any longer by computers. We just buy the computer, put it on our desk, and put as much software as we want on it. We have to pay for that, of course, but some of you don't. You download it. But now in cold fusion, okay, you'll have to pay for the reactor, but you won't have to pay for the recurring costs of the electricity that we currently get or the fuel ups that we get at gas stations. But there'll be plenty of jobs.
 
 No one should be afraid that cold fusion or any other infinite energy source is going to put millions or billions of workers out of work. There'll be plenty of new work.
 
@@ -981,7 +981,7 @@ Don't know whose particular process. Are you talking about a process that Dr. St
 Yes, I know the pronunciation is somewhat unfortunate. It's Spock and S Z P A K spelling. Right. Yeah, that's a Navy research project. I'd like to know why only the Navy is studying co-deposition if it's apparently the best process.
 
 [01:46:04] Eugene Mallove:  
-Well, I don't know if it is the best process, and I'm not an expert on that particular process at all. More of a generalist, frankly, in this field. But I would say that I would say that all methods need to be tried. Now, that's a method whereby electrolytically you deposit metals, as I understand it, in let us say a heavy water solution, and thus trap into the matrix the heavy hydrogen in the heavy water. Okay, it kind of puts it together already as a as a loaded electrode, as they say. We don't want to get too technical for our audience here, but perhaps that is a process that more people should explore.
+Well, I don't know if it is the best process, and I'm not an expert on that particular process at all. More of a generalist, frankly, in this field. But I would say that I would say that all methods need to be tried. Now, that's a method whereby electrolytically you deposit metals, as I understand it, in let us say a heavy water solution, and thus trap into the matrix the heavy hydrogen in the heavy water. Okay, it kind of puts it together already as a loaded electrode, as they say. We don't want to get too technical for our audience here, but perhaps that is a process that more people should explore.
 
 [01:46:50] Caller 14 (James):  
 Well, my question would be: Are there any other processes that can ensure the same kind of prevention of other impurities, other than deuterium, entering the palladium?
@@ -1040,7 +1040,7 @@ Of course, they had other motors. You could read the letters of support that I p
 All right, thanks for your call, Charles. It sounds like though there are a lot of people out there, Doctor Mallove, who are touching this technology, but that it just hasn't all been put together.
 
 [01:53:49] Eugene Mallove:  
-Right. You see, the problem is a more general problem, in my opinion. It's not that this one system or that one system has been sidetracked. It's that humanity itself has certain problems, okay, and some of these problems-lots of problems, lots of problems-and it's a sort of a mutual problem between society and how it works, and how physics establishment works, and how industrial companies spend their money, and so forth, and also how inventors react toward various things. Okay, it's a it's a close coupling between various aspects of human behavior, which sometimes leads to these unfortunate and long-standing hiatuses in understanding how the world really works.
+Right. You see, the problem is a more general problem, in my opinion. It's not that this one system or that one system has been sidetracked. It's that humanity itself has certain problems, okay, and some of these problems-lots of problems, lots of problems-and it's a sort of a mutual problem between society and how it works, and how physics establishment works, and how industrial companies spend their money, and so forth, and also how inventors react toward various things. Okay, it's a close coupling between various aspects of human behavior, which sometimes leads to these unfortunate and long-standing hiatuses in understanding how the world really works.
 
 There was a man by the name of Wilhelm Reich, for instance, and I did not know much about Reich until the Correas brought him to my attention. I thought he was some kind of a nut. That was the mythology that had grown up about him. He was completely marginalized, and yet I would have to say he was probably one of the greatest scientists of the 20th century. He met with Albert Einstein in 1941. He tried to show him some clear evidence using thermometers that there was an ether, okay, an apparent energetic ether.
 
@@ -1110,7 +1110,7 @@ You mean we don't even have those yet?
 [02:06:36] Eugene Mallove:  
 We have not for sale. In other words, people have in their laboratories. This is the problem with cold fusion. People have in their laboratories working cells. There's no doubt about it. It's reported at conferences, but when someone wants to see one and see it themselves, the quick way because they're tired of hearing all the arguments. They may be a technical person, they may be a businessman or woman or what have you. They want to see it, okay? They want to prove it to themselves. They don't want anyone else to prove it. They've heard too many arguments back and forth. So if they have something to be purchased from some company, let's say they can afford whatever it is for that particular demonstration cell, and they see it working, I think the same thing will happen as happened with personal computers.
 
-It's not an exact analogy, but it's similar. The personal computer revolution was started when kits, little kits that did nothing, okay, other than demonstrate that an engineer could solder some chips together, provided in a kit, and make a working digital computer that he could put on his desk. And hundreds of those were sold. And the entrepreneurs in the in the early days of the mid seventies of the personal computer revolution, people like Bill Gates and the Apple people, that's how they got inspired. The same thing will occur, in my opinion, with cold fusion.
+It's not an exact analogy, but it's similar. The personal computer revolution was started when kits, little kits that did nothing, okay, other than demonstrate that an engineer could solder some chips together, provided in a kit, and make a working digital computer that he could put on his desk. And hundreds of those were sold. And the entrepreneurs in the early days of the mid seventies of the personal computer revolution, people like Bill Gates and the Apple people, that's how they got inspired. The same thing will occur, in my opinion, with cold fusion.
 
 [02:08:02] George Noory:  
 Okay, let's go to some of the phones. Let's go west of the Rockies in Nevada. Alien Harvester on Coast to Coast. Hi there. Good. Speak up.
@@ -1262,7 +1262,7 @@ Let's go to the wild card caller, Mount Rainier, Washington. Walter, you're on C
 Hello. Yeah, I'd like to say I think that most people don't realize that as soon as we have free energy, we'll feed the world overnight. I mean, we'll have heat. All you need is glass. After that, each person would have a their own greenhouse. They'd have four crops a year.
 
 [02:18:51] Eugene Mallove:  
-Exactly. You can feed the whole world in a in a month. Right. Energy is the key. We don't realize very often. We think of it as just okay. It's something you put in your car. It's something that comes through the wires for your house. But energy really is at the basis of all civilization, and it transforms everything. If you have enough, in other words, if it's free or you know inexhaustible and clean, you can do things like have agriculture in places where you normally couldn't have it. You can desalinate water, okay, very cheaply or almost for free. You know, with the exception of the capital cost of the equipment and pumps and things like that, but if you don't have to pay for the energy, who's to stop us from pumping huge quantities of beneficial water into the Sahara Desert, as an example, making it bloom?
+Exactly. You can feed the whole world in a month. Right. Energy is the key. We don't realize very often. We think of it as just okay. It's something you put in your car. It's something that comes through the wires for your house. But energy really is at the basis of all civilization, and it transforms everything. If you have enough, in other words, if it's free or you know inexhaustible and clean, you can do things like have agriculture in places where you normally couldn't have it. You can desalinate water, okay, very cheaply or almost for free. You know, with the exception of the capital cost of the equipment and pumps and things like that, but if you don't have to pay for the energy, who's to stop us from pumping huge quantities of beneficial water into the Sahara Desert, as an example, making it bloom?
 
 And people could have craft that were, let us say, flying indefinitely around the Earth, and they could actually live on platforms high in the atmosphere.
 
@@ -1501,7 +1501,7 @@ Yeah, well, with space time, this four dimensional space time, they create all k
 Do you believe in God?
 
 [02:44:21] Eugene Mallove:  
-Do I believe in God? Depends on how you define God. I would say I'm a religious man, like Einstein was. I'd say I believe more in the philosophy of Spinoza, which basically is the sort of theory of you might say pantheism. In other words, the universe as an as an intelligence that is all powerful. Okay, and it's I'm I don't see my concept of a god does not particularly include that of a personal god that I need
+Do I believe in God? Depends on how you define God. I would say I'm a religious man, like Einstein was. I'd say I believe more in the philosophy of Spinoza, which basically is the sort of theory of you might say pantheism. In other words, the universe as an intelligence that is all powerful. Okay, and it's I'm I don't see my concept of a god does not particularly include that of a personal god that I need
 
 [02:45:02] George Noory:  
 Announce your...
@@ -1628,7 +1628,7 @@ So, in the future, we're going to have free energy where the cost of energy is v
 I was going to hit you up for about fifty bucks tonight. After
 
 [02:56:45] Eugene Mallove:  
-Yeah, but you know, the thing we're more concerned about is the hazard of fuel, of the hazard of depending on Saudi Arabia, as an example, for or the Gulf region of the world as our main source of energy here in the United States, that's the that's the scary thing, and the pollution of the environment. Okay, whether or not there is a global warming or a threat of global warming, there will be no global threat of warming if we have fuels that do not liberate carbon.
+Yeah, but you know, the thing we're more concerned about is the hazard of fuel, of the hazard of depending on Saudi Arabia, as an example, for or the Gulf region of the world as our main source of energy here in the United States, that's the scary thing, and the pollution of the environment. Okay, whether or not there is a global warming or a threat of global warming, there will be no global threat of warming if we have fuels that do not liberate carbon.
 
 [02:57:22] George Noory:  
 I agree with. I just just hope that somebody's got the guts to do this. Let's go to the wild card caller, British Columbia, Claudia. Welcome to Coast to Coast. Hello, Claudia.
@@ -1906,7 +1906,7 @@ They were going to put a hundred of them around the world, and they were going t
 Another venture failed. Huh.
 
 [03:07:27] Eugene Mallove:  
-No, no, it was completely on a fiction, namely that Dennis Lee and his group actually have the wherewithal to make anything like that, they don't apparently, and he certainly doesn't have one. If he had one, he should show a report, a technical report. He doesn't have to sell them yet. I'm not I'm not objecting on that basis, but if he has a device that he claims is going to generate free energy, and it is possible to do this, I know because I've seen it in real devices that I've personally tested. Okay, but if he has one, at least he should report some kind of numbers from it, or have someone report numbers from it, and then and that's it.
+No, no, it was completely on a fiction, namely that Dennis Lee and his group actually have the wherewithal to make anything like that, they don't apparently, and he certainly doesn't have one. If he had one, he should show a report, a technical report. He doesn't have to sell them yet. I'm not objecting on that basis, but if he has a device that he claims is going to generate free energy, and it is possible to do this, I know because I've seen it in real devices that I've personally tested. Okay, but if he has one, at least he should report some kind of numbers from it, or have someone report numbers from it, and then and that's it.
 
 [03:08:13] George Noory:  
 Is this going to be? But is this going to be one of those things, Gene, where people will just pop out of nowhere and say, " We've got this now. We've been waiting on it, and now we're ready to go."
@@ -2056,7 +2056,7 @@ Right, and is based on fact. He was going from town to town, and he was getting 
 Right,
 
 [03:23:27] Caller 26 (Rick):  
-And he allowed them to inspect the car. They couldn't tear it apart or anything, and he allowed them to put it on a hoist, look all around the car. They couldn't touch it. They could raise the hood and check everything out-the ignition and whatnot-and they could not figure out how in the world this fellow could get this car to run on water by simply adding two two little pills to the to the gas tank. They even went to MIT, and they couldn't figure it out. And it turns out that the two little pills that he dropped into the gas tank was well were comprised or composed of carbide.
+And he allowed them to inspect the car. They couldn't tear it apart or anything, and he allowed them to put it on a hoist, look all around the car. They couldn't touch it. They could raise the hood and check everything out-the ignition and whatnot-and they could not figure out how in the world this fellow could get this car to run on water by simply adding two two little pills to the gas tank. They even went to MIT, and they couldn't figure it out. And it turns out that the two little pills that he dropped into the gas tank was well were comprised or composed of carbide.
 
 [03:24:14] George Noory:  
 Carbide,
@@ -2256,7 +2256,7 @@ Well, I think many universities are are just out to lunch as far as physics goes
 Really?
 
 [03:38:42] Eugene Mallove:  
-I mean, oh yes, absolutely. What's prevailing in the in the universities today is groupthink. In other words, follow the leader. They teach things by rote.
+I mean, oh yes, absolutely. What's prevailing in the universities today is groupthink. In other words, follow the leader. They teach things by rote.
 
 [03:38:58] George Noory:  
 The Pied Piper of University, huh?
@@ -2505,7 +2505,7 @@ And basically, I don't know if your guest has heard about the theory, but there'
 Yeah,
 
 [03:51:18] Caller 32 (Michael):  
-And ultimately number three would be the energy of the of the solar system. I want to know what it was. If he's ever
+And ultimately number three would be the energy of the solar system. I want to know what it was. If he's ever
 
 [03:51:24] Eugene Mallove:  
 Heard of a galaxy, yeah, I've heard that. There are different civilizations that were classed in some of the speculations about the search for advanced extraterrestrial civilizations by microwave radio search. They classified them as type one, type two, type three. I forgot what type three. What type three? I think had command of the energy of an entire galaxy.

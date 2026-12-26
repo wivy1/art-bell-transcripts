@@ -701,7 +701,7 @@ Right?
 And within the somewhat limited framework of even a major Hollywood production, it's a realistic, practical telling of Sunstroke to the film medium.
 
 [00:57:40] Art Bell:  
-Sunstroke envisions an accident where the satellite begins to go wild And begins to cut across the land, but wouldn't wouldn't another scenario be the military use of the of the technology?
+Sunstroke envisions an accident where the satellite begins to go wild And begins to cut across the land, but wouldn't wouldn't another scenario be the military use of the technology?
 
 [00:57:56] David Kagan:  
 Yes,
@@ -716,7 +716,7 @@ Yes, it would be the screenplay does touch on that. The movie will touch on it a
 Oh yes,
 
 [00:58:40] David Kagan:  
-Everett Norr. The character in the book was based on Bill Lear. I'm a big fan of Mr. Lear and his accomplishments. I think he's a he's a great character. I had to bring him alive in the book, but in order to protect the innocent, I changed his name to Everett
+Everett Norr. The character in the book was based on Bill Lear. I'm a big fan of Mr. Lear and his accomplishments. I think he's a great character. I had to bring him alive in the book, but in order to protect the innocent, I changed his name to Everett
 
 [00:58:54] Art Bell:  
 Norr. I see. Here's the facts. In Art asked David, "What a microwave beam like that would do to a nuclear warhead or missile flying through it?"
@@ -1604,7 +1604,7 @@ Free of charge.
 Free of charge.
 
 [01:59:48] Art Bell:  
-Oh, you don't know what you're getting into, David. Ooh, you don't know what you're getting into. All right, fine, fine. When might we see Sunstroke? David, as a as a motion picture. How how long?
+Oh, you don't know what you're getting into, David. Ooh, you don't know what you're getting into. All right, fine, fine. When might we see Sunstroke? David, as a motion picture. How how long?
 
 [02:01:24] David Kagan:  
 Approximately a year and a half.
@@ -1928,7 +1928,7 @@ True. Think
 Hard about that, right? So things have changed.
 
 [02:30:41] Caller 12:  
-That's very true. The comment I wanted to make: Have you seen the the new trailers out for the for the movie Independence Day? That's going to be released.
+That's very true. The comment I wanted to make: Have you seen the the new trailers out for the movie Independence Day? That's going to be released.
 
 [02:30:51] Art Bell:  
 No.

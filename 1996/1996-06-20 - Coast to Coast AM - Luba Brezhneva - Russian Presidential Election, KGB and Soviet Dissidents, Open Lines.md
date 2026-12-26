@@ -142,7 +142,7 @@ Yes.
 How did you avoid that? With your uncle being who he was.
 
 [00:19:19] Luba Brezhneva:  
-I never was welcome in the in the party because I was the kind of dissident. I was rebellious person, and I was in big conflict with KGB and with my uncle.
+I never was welcome in the party because I was the kind of dissident. I was rebellious person, and I was in big conflict with KGB and with my uncle.
 
 [00:19:31] Art Bell:  
 But still, the name is the same, and they must have tried to treat you with some deference. But you say not. They treated you instead with interrogations and beatings, and your uncle never had a word to say about that.
@@ -196,7 +196,7 @@ How old were you then?
 I was 19 years old, old enough. So to understand how how mean things they ask to do, and of course I refused because at that time my father, my daddy, had a very active social life in Moscow. He was a famous person, and he connected to the foreign people too. And this fact really bothered the agents of KGB, and they asked me many times to just to give them some information about the people around my relatives, and I refused. That's all.
 
 [00:26:33] Art Bell:  
-So, they viewed you as uncooperative, at the very least, and full of information, dangerous at worst, and they actually they actually beat you up.
+So, they viewed you as uncooperative, at the very least, and full of information, dangerous at worst, and they actually beat you up.
 
 [00:26:46] Luba Brezhneva:  
 Yeah, they beat me up twice. They damaged my spine, my kidney, and right now, even right now, the doctors here in America, I'm lucky to be in America. They're trying to help me Now I feel much better, much better. I have two doctors who take care of my health. So and now you can imagine how I feel or the people like me feel right now. Seeing the former agents of KGB, not only former but the present day agents of KGB here in America, and I see them sometimes, elegant, speaking fluently English, and driving wonderful, very expensive cars. They have they're buying their lands and their houses here, and and the you know they're getting the red carpet treatment here in America. Red carpet and the people, even Americans, they very easily forgot how many lives were broken by these guys. Now they are looking very attractive. They are businessmen, and they are very polite, smiling. Their English is perfect, but and the people just forgot. It's the you know, it hurts me very deeply.
@@ -378,7 +378,7 @@ Yeah, the enormous quantities of these materials are being stolen and sold on th
 Yes,
 
 [00:47:02] Luba Brezhneva:  
-And it seems to me that now we have to be the world needs to be more concerned how to solve the problems with the with the nuclear situation, How to help the people to solve the social problems is the most important. You know, it seems to me there's this issue. Soviet Union, former Soviet Union, was play a play the role of the watchman, and for the security of the whole world. And now this watchman has been murdered. That's all.
+And it seems to me that now we have to be the world needs to be more concerned how to solve the problems with the nuclear situation, How to help the people to solve the social problems is the most important. You know, it seems to me there's this issue. Soviet Union, former Soviet Union, was play a play the role of the watchman, and for the security of the whole world. And now this watchman has been murdered. That's all.
 
 [00:47:38] Art Bell:  
 All right, Luba, I want some people to be able to ask you questions. So let's do that. Wildcard line, you're on the air with Luba Brezhnev. Hello.
@@ -1264,7 +1264,7 @@ Morning, Art. Hey, JD from Missouri.
 Hi, JD.
 
 [01:58:33] Caller 19 (JD):  
-I wouldn't get too crazy over these polls, and I'll and I'll tell you why. I think even though the polls are very accurate as far as what they reflect from the respondents, you cannot. There's no way to tell what the people who refuse to participate in the poll think, and I think from my experience, there's a large number of conservatives that will not participate in polls because they feel they're going to be manipulated to you know say whatever they want. You know, the pollster wants them to say, and I think they just opt out of the of the polling process.
+I wouldn't get too crazy over these polls, and I'll and I'll tell you why. I think even though the polls are very accurate as far as what they reflect from the respondents, you cannot. There's no way to tell what the people who refuse to participate in the poll think, and I think from my experience, there's a large number of conservatives that will not participate in polls because they feel they're going to be manipulated to you know say whatever they want. You know, the pollster wants them to say, and I think they just opt out of the polling process.
 
 [01:59:08] Art Bell:  
 Well, I still think it's wishful thinking because the pollsters scientifically are sure that they get a representative sample. That's how you get a scientific poll.
@@ -1288,7 +1288,7 @@ Okay, well, I'll grant you that.
 And I'm not saying, look, I'm not saying that it may not change. I'm just saying that with the revelations over the last oh I don't know two or three weeks there was a dip in the president's popularity and it popped right back again.
 
 [02:00:53] Caller 19 (JD):  
-Right. Well, I agree. That's kind of disturbing. And anytime you have a poll that shows a, you know, 60% or 70% or whatever it is doesn't don't trust him, you know, and but 50 something percent will still vote for him. That is very disturbing. And I think, but I do think I'll stand by. I think that that the polls are flawed at this point. And I think maybe as we get a little closer, maybe more people will be inclined to participate. But I think at this point, I think you have so many people, and I think they're basically conservatives that are just not wanting to opt into the into the poll.
+Right. Well, I agree. That's kind of disturbing. And anytime you have a poll that shows a, you know, 60% or 70% or whatever it is doesn't don't trust him, you know, and but 50 something percent will still vote for him. That is very disturbing. And I think, but I do think I'll stand by. I think that that the polls are flawed at this point. And I think maybe as we get a little closer, maybe more people will be inclined to participate. But I think at this point, I think you have so many people, and I think they're basically conservatives that are just not wanting to opt into the poll.
 
 [02:01:29] Art Bell:  
 Well, sir, I would say to you, if it feels better for you to believe that, I'm happy for you, and have a good night.

@@ -2300,7 +2300,7 @@ Oh, too cool.
 Yeah.
 
 [03:15:44] Art Bell:  
-You're my you're my WABC monitor, huh?
+You're my WABC monitor, huh?
 
 [03:15:47] Caller 24 (Kathy):  
 They all they told me you better play this for Art.
@@ -2360,7 +2360,7 @@ Getting painted. Wait a minute. You had a car in the shop three years, getting p
 Yeah, it was a show car. So anyway.
 
 [03:19:08] Art Bell:  
-What was somebody doing this with a with a toothpick?
+What was somebody doing this with a toothpick?
 
 [03:19:11] Caller 26 (Pete):  
 No, it was all custom. Everything was torn apart.
@@ -2495,7 +2495,7 @@ Have you ever heard? There's a remix of that song done by a group called Messiah
 Messiah.
 
 [03:22:54] Caller 27 (Jessie):  
-Yeah, they're a they're a techno group.
+Yeah, they're a techno group.
 
 [03:22:56] Art Bell:  
 No.

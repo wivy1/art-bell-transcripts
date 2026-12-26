@@ -398,7 +398,7 @@ Oh, absolutely, I was detached, but I wasn't aware of that until I would appear 
 What?
 
 [00:41:54] Dannion Brinkley:  
-Not knowing that the not knowing that the color fields is what symbolizes the spiritual body. I didn't have sense enough to think that.
+Not knowing that the color fields is what symbolizes the spiritual body. I didn't have sense enough to think that.
 
 [00:42:02] Art Bell:  
 Can you describe that? In other words, you said you saw an aura about them. Again, I'm trying to visualize what you actually saw. Did you see?
@@ -2221,7 +2221,7 @@ It'll be a whole, complete, different history of the world. All that we've heard
 And are you comfortable that when it is, it'll be made public, or will it be such sacred, secret information that they will consider the world is not ready for, or that they don't want to share with the world that it will not be shared?
 
 [04:45:41] Dannion Brinkley:  
-That's a possibility, because you know there's a lot of there's a lot of influence that that affects the Egyptian economy and the world.
+That's a possibility, because you know there's a lot of influence that that affects the Egyptian economy and the world.
 
 [04:45:51] Art Bell:  
 Yes.

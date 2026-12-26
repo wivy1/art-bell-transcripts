@@ -1046,7 +1046,7 @@ In the early days of the anti-war movement, they were told the same thing: that 
 Oh, I'm not. I'm not saying it can't change. I'm just saying that I think Dr. Greer's approach is more likely to achieve the change than continued pressure on the government or whatever it is we have in mind to do.
 
 [02:12:59] Stephen Bassett:  
-Well, I would say that if you dropped all that, if you dropped the pressure on the government, if you dropped the faxes into the White House and into NASA and into the news media, which, by the way, I hope you all keep doing, I think his approach probability would go down. That you need it all. He's basically trying to add one more very major component, rather than simply substitute something for everything else. He's adding one more thing, piece to the to the chessboard.
+Well, I would say that if you dropped all that, if you dropped the pressure on the government, if you dropped the faxes into the White House and into NASA and into the news media, which, by the way, I hope you all keep doing, I think his approach probability would go down. That you need it all. He's basically trying to add one more very major component, rather than simply substitute something for everything else. He's adding one more thing, piece to the chessboard.
 
 [02:13:22] Art Bell:  
 All right. Well, look, that is a debate that our listeners can come in on shortly because we're going to get phone lines open. But there are a bunch of things that I want to ask you about.
@@ -1193,7 +1193,7 @@ I've got a lot to say about that, but I got to make it clear this is a very comp
 Yeah, you're telling me he set up a hit piece, but that's that's not unusual.
 
 [02:27:00] Stephen Bassett:  
-Well, yeah, but you have to understand. Here, here's the thing. You know, it's not it's not unusual for people to shoot each other either. I mean, that happens all the time. Point that I'm trying to make is is that for 50 years, the people that are in this field, whether they be researchers or book writers or publishers of magazines or publish websites or whether they've had they've simply witnesses or experiencers or anybody else in this field, or even esteemed professors who get quote associated with this field, essentially, you have we've been ghettoized and we have been treated like punching bags. We are we are de facto off base. We're de facto unstable, and that journalists and just about anybody else can pretty much do what they want with us. They can attack us. They can do hit pieces. They can throw us out of our jobs. They can threaten us. They can do anything we want.
+Well, yeah, but you have to understand. Here, here's the thing. You know, it's not unusual for people to shoot each other either. I mean, that happens all the time. Point that I'm trying to make is is that for 50 years, the people that are in this field, whether they be researchers or book writers or publishers of magazines or publish websites or whether they've had they've simply witnesses or experiencers or anybody else in this field, or even esteemed professors who get quote associated with this field, essentially, you have we've been ghettoized and we have been treated like punching bags. We are we are de facto off base. We're de facto unstable, and that journalists and just about anybody else can pretty much do what they want with us. They can attack us. They can do hit pieces. They can throw us out of our jobs. They can threaten us. They can do anything we want.
 
 [02:27:44] Art Bell:  
 Nature of the beast.
@@ -1289,7 +1289,7 @@ All right. Now he gets into me. Now he talks about me a little bit in this artic
 Yep.
 
 [02:31:23] Stephen Bassett:  
-He talks about how that's going to go down and what she is, and she's the poster child for UFOs. Now, the entire time that he was doing that article, he knew that I was her de facto co-campaign manager. I wasn't her official because, in the law of Arizona, you can't have two campaign managers. So, de facto co-campaign manager, really a consultant on these issues. I introduced her to the to the press on that issue in January at a press conference. I believe he was there. He knew that I was orchestrating that issue in a sense, or certainly consulting with her that I was deeply involved. There was nobody else on the planet that knew more about the subject other than Frances Barwood of the relationship between the campaign and her and the UFO issue than me.
+He talks about how that's going to go down and what she is, and she's the poster child for UFOs. Now, the entire time that he was doing that article, he knew that I was her de facto co-campaign manager. I wasn't her official because, in the law of Arizona, you can't have two campaign managers. So, de facto co-campaign manager, really a consultant on these issues. I introduced her to the press on that issue in January at a press conference. I believe he was there. He knew that I was orchestrating that issue in a sense, or certainly consulting with her that I was deeply involved. There was nobody else on the planet that knew more about the subject other than Frances Barwood of the relationship between the campaign and her and the UFO issue than me.
 
 [02:32:05] Art Bell:  
 Okay.
@@ -1301,7 +1301,7 @@ He writes about her in this article. Did he interview me? No, that's the kind of
 Yeah,
 
 [02:32:26] Stephen Bassett:  
-and tries to characterize her, and in the process, in his in his whole tone to this article, it's kind of a condescending, snarling, arrogant tone that the people in this field are quite used to. All right, but remember, I'm not talking. You know, when this kind of stuff is confined to the internet and the UFO updates and posts and so forth, that stuff is rampant. But this is journalism, and this is news, and it's affecting that election, and there's a lot at stake in that election, and I'm not going to let a journalist produce a piece of sophistry this bad and simply go well. You know that always happens. Don't say anything. I'm going to comment. This is bad journalism. This is a piece of nonsense. And the fact that he scores some points about Dilettoso doesn't justify anything.
+and tries to characterize her, and in the process, in his whole tone to this article, it's kind of a condescending, snarling, arrogant tone that the people in this field are quite used to. All right, but remember, I'm not talking. You know, when this kind of stuff is confined to the internet and the UFO updates and posts and so forth, that stuff is rampant. But this is journalism, and this is news, and it's affecting that election, and there's a lot at stake in that election, and I'm not going to let a journalist produce a piece of sophistry this bad and simply go well. You know that always happens. Don't say anything. I'm going to comment. This is bad journalism. This is a piece of nonsense. And the fact that he scores some points about Dilettoso doesn't justify anything.
 
 [02:33:05] Art Bell:  
 Well, you've got every right to do that. And as I said, from Time Magazine to MSNBC to the Washington Post to the LA Times, blah blah blah. I could just go on down a big list of the major media that have written terrible things about me.
@@ -1325,7 +1325,7 @@ Not involved with public policy. You're a public figure, and you can defend your
 If somebody, if somebody writes an opinion about me, then I've got to live with it. I'm a public person, and I do live with it. If they write something that is libelous, then I go after them. You're absolutely right.
 
 [02:34:00] Stephen Bassett:  
-Well, we're not talking about libel here per se. The libel occurred on the part of Korff, but the point is is that is that there's a there's a political election involved, and I'm not letting this pass. All right. I'm just saying it's
+Well, we're not talking about libel here per se. The libel occurred on the part of Korff, but the point is is that is that there's a political election involved, and I'm not letting this pass. All right. I'm just saying it's
 
 [02:34:11] Art Bell:  
 bad. Okay. Well, you certainly have expressed your opinion about it.

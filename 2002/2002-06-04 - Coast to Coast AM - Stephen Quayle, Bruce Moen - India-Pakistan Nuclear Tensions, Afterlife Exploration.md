@@ -101,7 +101,7 @@ Too horrifying.
 Too horrifying to contemplate, and so I sort of cop an attitude about it. I guess.
 
 [00:11:17] Stephen Quayle:  
-Right. Well, I think the best way to deal with it is people really, you know, like again, you know, they can download nuclear war survival skills written by a physicist, written by a guy that worked at Oak Ridge Laboratories, Crescent, Kearny. Yeah. It's all low tech stuff, and it gives them a feel for what can happen. I think also the thing that people need to recognize is that this is serious. This is no longer, you know, hi, turn on channel seven, hear about the nuclear war that may be happening, and then go watch the baseball game. I think people have to prioritize what they're saying, and I think our country, the United States, is really, really missing the boat here because they could be telling people, look, the world's changed. You know, you remember the '60s? You know, that we should have an active civil defense program nationally, like Switzerland, Finland, all of the all of the Scandinavian countries do, but why don't we? What
+Right. Well, I think the best way to deal with it is people really, you know, like again, you know, they can download nuclear war survival skills written by a physicist, written by a guy that worked at Oak Ridge Laboratories, Crescent, Kearny. Yeah. It's all low tech stuff, and it gives them a feel for what can happen. I think also the thing that people need to recognize is that this is serious. This is no longer, you know, hi, turn on channel seven, hear about the nuclear war that may be happening, and then go watch the baseball game. I think people have to prioritize what they're saying, and I think our country, the United States, is really, really missing the boat here because they could be telling people, look, the world's changed. You know, you remember the '60s? You know, that we should have an active civil defense program nationally, like Switzerland, Finland, all of the Scandinavian countries do, but why don't we? What
 
 [00:12:03] Art Bell:  
 About the old saying that if a major war occurred, let's say the worst happened, we and the Russians were to back India, China backs Pakistan, we get mixed it up with them a little bit, and so a lot of people have said, well, I would rather not survive a major nuclear war, and the survivors would be the sorry ones. What about that attitude? There's a lot of that out there, you know.
@@ -341,7 +341,7 @@ No, I wouldn't say that. I would say that I have not learned to unconditionally 
 Oh, I thought you had. I'm sorry.
 
 [00:37:21] Bruce Moen:  
-No, in fact, my first reaction was was a little extreme. My first reaction was, if we're going to make the world safe for us, we need to kill everybody else. I mean, that was certainly my first reaction to the to the towers going down. And
+No, in fact, my first reaction was was a little extreme. My first reaction was, if we're going to make the world safe for us, we need to kill everybody else. I mean, that was certainly my first reaction to the towers going down. And
 
 [00:37:35] Art Bell:  
 Well, everybody else might be pushing it a little.
@@ -377,7 +377,7 @@ Yeah,
 Yeah,
 
 [00:38:19] Bruce Moen:  
-Yeah. I was I was raised as a Lutheran, but you know, somewhere in my in my teens, I had questions, and the answers they had were just a little strange.
+Yeah. I was I was raised as a Lutheran, but you know, somewhere in my teens, I had questions, and the answers they had were just a little strange.
 
 [00:38:29] Art Bell:  
 I know. I ran into the same problem, so now I'm an exiled Lutheran. So so you're not, but you so you're not religious particularly. You're certainly not a fundamentalist religious person. You just really want to know about the afterlife.
@@ -458,7 +458,7 @@ Precisely. In fact, in fact, I would say that that those are a couple of classic
 Sure.
 
 [00:43:15] Bruce Moen:  
-Sometimes through the circumstances of death, for example, someone who's killed very quickly and unexpectedly, they may since things don't seem to change much for them, they may be a little confused as to what happened. For example, in a workshop in New Hampshire, one of the one of the people who was attending a participant in her communication with a deceased person encountered a woman who had been waiting for a bus while she was still physically alive, and standing with her back to traffic, talking to someone, absentmindedly stepped back, not realizing how close she was to the curb. And when she fell off the curb, she was hit by a car and killed instantly. She jumped back up onto the sidewalk, not realizing she had been killed, and attempted to continue to talk to the person who she'd been talking to before, who could now no longer see her or hear her.
+Sometimes through the circumstances of death, for example, someone who's killed very quickly and unexpectedly, they may since things don't seem to change much for them, they may be a little confused as to what happened. For example, in a workshop in New Hampshire, one of the people who was attending a participant in her communication with a deceased person encountered a woman who had been waiting for a bus while she was still physically alive, and standing with her back to traffic, talking to someone, absentmindedly stepped back, not realizing how close she was to the curb. And when she fell off the curb, she was hit by a car and killed instantly. She jumped back up onto the sidewalk, not realizing she had been killed, and attempted to continue to talk to the person who she'd been talking to before, who could now no longer see her or hear her.
 
 [00:44:12] Art Bell:  
 Wow.
@@ -512,7 +512,7 @@ A friend of mine's father was walking across the parking lot to the grocery stor
 Right,
 
 [00:51:21] Bruce Moen:  
-And died after midnight Sunday, early Monday morning. My friend called and said, "Would you please check on my dad? You know, see what's going on with him." And when I used the techniques and made contact with him, got some information that was verified. For example, to my perception, there was another woman there with him in his in his early afterlife experience, who was in her maybe 30s, but his mother, and this made no sense to me as the man was about 87. It turned out that the man's mother had died when he was 11. She came into the scene appearing as if she as she would have at the age she died. But the real clincher for me was that in my communication with him, he was just adamant that that I say the word punky,
+And died after midnight Sunday, early Monday morning. My friend called and said, "Would you please check on my dad? You know, see what's going on with him." And when I used the techniques and made contact with him, got some information that was verified. For example, to my perception, there was another woman there with him in his early afterlife experience, who was in her maybe 30s, but his mother, and this made no sense to me as the man was about 87. It turned out that the man's mother had died when he was 11. She came into the scene appearing as if she as she would have at the age she died. But the real clincher for me was that in my communication with him, he was just adamant that that I say the word punky,
 
 [00:52:16] Art Bell:  
 Punky,
@@ -836,7 +836,7 @@ Thieves' Hell.
 Thieves' Hell. Yeah, a place that is populated entirely by thieves. Huh.
 
 [01:13:15] Bruce Moen:  
-The description is in my in my fourth book, Voyage to Curiosity's Father, but in the exploration that a friend of mine and I did of this place, it turned out that that being a thief is really a system of beliefs, and we're not talking about someone who just you know steals occasionally. We're talking about a real hardcore thief. And in an exploration, a friend of mine did of Thief's Hell.
+The description is in my fourth book, Voyage to Curiosity's Father, but in the exploration that a friend of mine and I did of this place, it turned out that that being a thief is really a system of beliefs, and we're not talking about someone who just you know steals occasionally. We're talking about a real hardcore thief. And in an exploration, a friend of mine did of Thief's Hell.
 
 [01:13:42] Art Bell:  
 Yes.
@@ -902,7 +902,7 @@ That it's more typical, at least from the information I got from this fellow I i
 Oh.
 
 [01:17:25] Bruce Moen:  
-The man at the door is is obviously a master thief who's trying to lull him into a false sense of security by acting as a as a bumbling thief.
+The man at the door is is obviously a master thief who's trying to lull him into a false sense of security by acting as a bumbling thief.
 
 [01:17:35] Art Bell:  
 Uh huh.
@@ -1088,7 +1088,7 @@ And in some cases, I would say that.
 What heck of a surprise!
 
 [01:30:09] Bruce Moen:  
-One heck of a surprise. It it may be that that the atheist who believes there's there's nothing, may find himself in a in a place entirely alone with nothing. And I would also say that. Well,
+One heck of a surprise. It it may be that that the atheist who believes there's there's nothing, may find himself in a place entirely alone with nothing. And I would also say that. Well,
 
 [01:30:26] Art Bell:  
 That would be a surprise. I mean, in other words,
@@ -1301,7 +1301,7 @@ Yep.
 And a lot of people wonder over there on the other side, what kind of condition we're in.
 
 [01:43:28] Bruce Moen:  
-I would say that for some people in that condition, they carry at least temporarily the habit of the of the wrecked body, if you will. But that there is a place that I've explored and a number of people have explored in our afterlife in this third area called Focus Twenty Seven by Monroe.
+I would say that for some people in that condition, they carry at least temporarily the habit of the wrecked body, if you will. But that there is a place that I've explored and a number of people have explored in our afterlife in this third area called Focus Twenty Seven by Monroe.
 
 [01:43:49] Art Bell:  
 Right.
@@ -1781,7 +1781,7 @@ Beings that were never human.
 Yes, in fact, in my third book, Voyages into the Afterlife, there's quite a bit of information about contact with a group of beings that I called 2ndGathGroup.
 
 [02:21:15] Bruce Moen:  
-It's an odd name, but these essentially were a group of beings who claimed to live on a on a home world, a physical planet within our physical universe, who claimed that they were in an area that Monroe described as the Gathering, an area in which the reason they were were here was that they were observing these Earth changes we talked briefly about, and in communication with them a number of times and over a period of years, sort of following along with their progress. This particular group was a group that I would describe as a telepathic race. And a number of these beings I've encountered, you know, we humans tend to think of ourselves as isolated, separated individuals. This particular group was a group that had a completely different form of consciousness. They were a very large population, but essentially all shared the same mind-a telepathic race, if you will. I've encountered some others, a few others, but none with as much.
+It's an odd name, but these essentially were a group of beings who claimed to live on a home world, a physical planet within our physical universe, who claimed that they were in an area that Monroe described as the Gathering, an area in which the reason they were were here was that they were observing these Earth changes we talked briefly about, and in communication with them a number of times and over a period of years, sort of following along with their progress. This particular group was a group that I would describe as a telepathic race. And a number of these beings I've encountered, you know, we humans tend to think of ourselves as isolated, separated individuals. This particular group was a group that had a completely different form of consciousness. They were a very large population, but essentially all shared the same mind-a telepathic race, if you will. I've encountered some others, a few others, but none with as much.
 
 [02:22:34] Art Bell:  
 Would you go as far as say, like a hive mentality?

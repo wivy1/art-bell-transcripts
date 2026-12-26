@@ -544,7 +544,7 @@ Yeah. And right now, that that research is being done specifically for cancer, b
 Yeah, I think that's what kills you. I once said that to you that that cancer is the only thing that reproduces endlessly itself while your other cells are going away. This thing is just wildly reproducing.
 
 [01:00:05] Ronald Klatz:  
-Right, and so what you want to do to stop cancer from reproducing is to is to put into the cancer by a by a vector like a virus or something into the cancer cell something that slows down the reproductive rate and telomerase and which is an enzyme that it anyway reprograms the telomeres within the cells of cancer. We can stop the cancer from growing and turns the cancer from being cancerous into being non-cancerous. So there's a lot of work being done with telomeres for cancer. That research also has some spinoff to aging or anti-aging medicine.
+Right, and so what you want to do to stop cancer from reproducing is to is to put into the cancer by a vector like a virus or something into the cancer cell something that slows down the reproductive rate and telomerase and which is an enzyme that it anyway reprograms the telomeres within the cells of cancer. We can stop the cancer from growing and turns the cancer from being cancerous into being non-cancerous. So there's a lot of work being done with telomeres for cancer. That research also has some spinoff to aging or anti-aging medicine.
 
 [01:00:46] Art Bell:  
 Well, that would only make sense since cancer is the out-of-control growth of cells. Once you understand that and/or control the growth of cells, then you control the growth of other cells.
@@ -671,7 +671,7 @@ Well, I would presume that you might be in a position to do so if you really wis
 Oh well, these are these are pretty small trials. He's he's got you know you know just a couple dozen in several different trials. But his data is very interesting. But I mention this to point out that this is how anti-aging drugs are coming into the fore. It's not some guy in the basement working on a black box molecule out of nothing that's never been tested in animals or humans. We're really a conservative lot, but when we find something that works, believe me, we're going to try it, especially if the safety is there.
 
 [01:11:02] Art Bell:  
-Well, what are the what are the possibilities? Could a magic bullet be discovered at some point? Could there be that moment of epiphany for some scientist out there? And
+Well, what are the possibilities? Could a magic bullet be discovered at some point? Could there be that moment of epiphany for some scientist out there? And
 
 [01:11:14] Ronald Klatz:  
 I think so. Right now, the really exciting areas are on DNA repair.
@@ -710,7 +710,7 @@ Reverse certain forms of it today, but in the future, I believe we're going to b
 You know, this is probably a stupid question, but there have been stories and fiction throughout you know all of mankind's ability to write about such things of magic elixirs of things that people may have once discovered of people who may have lived much longer than they let on that sort of thing that there might be a secret thing that people in Hollywood who can afford it consume I don't know you know a million rumors out there
 
 [01:15:19] Ronald Klatz:  
-Well I think they're talking I think the movie that talked about that was Death Becomes Her and they were talking about a magic elixir and that had an awful lot of an awful lot of parallels with research in human growth hormone
+Well I think they're talking I think the movie that talked about that was Death Becomes Her and they were talking about a magic elixir and that had an awful lot of parallels with research in human growth hormone
 
 [01:15:33] Art Bell:  
 Oh did it really
@@ -886,13 +886,13 @@ And the side effect was it increased blood circulation to another part of the bo
 But but in the process of the increase of circulation, isn't there like a blood pressure thing? Or not really.
 
 [01:24:36] Ronald Klatz:  
-No, most people. Viagra has very few. You know, there were look if you engage in very rigorous athletic activities. When you are out of shape, you might put yourself at risk of increased risk of heart attack and stroke. You know, just like if you hadn't exercised in a long time, you went out and one played basketball with Michael Jordan. You know, you might just fall down on the on the court and not get up again.
+No, most people. Viagra has very few. You know, there were look if you engage in very rigorous athletic activities. When you are out of shape, you might put yourself at risk of increased risk of heart attack and stroke. You know, just like if you hadn't exercised in a long time, you went out and one played basketball with Michael Jordan. You know, you might just fall down on the court and not get up again.
 
 [01:25:02] Art Bell:  
 See, you're you're.
 
 [01:25:03] Ronald Klatz:  
-But if you act in a in a prudent manner and do things in a reasonable way, it's a very very safe it's a very very safe substance and has proven itself in millions and millions of people.
+But if you act in a prudent manner and do things in a reasonable way, it's a very very safe it's a very very safe substance and has proven itself in millions and millions of people.
 
 [01:25:17] Art Bell:  
 Well, it certainly is. It's changing the world in untellable ways. Okay, my guest is Dr. Ronald Klatz. We'll talk more about Viagra actually when we get back, it's very interesting.
@@ -1600,7 +1600,7 @@ Want you to listen very closely to the telephone numbers that are coming up, bec
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295, and to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is coast to coast AM with Art Bell from the Kingdom of Nye.
 
 [02:10:48] Art Bell:  
-Certainly is, and you know, one question might be, how much with regard age and the ability to age ever so gracefully? How much is enough? Would there ever be enough? Where a point where you would say enough is enough? I want out of here. We'll ask about that in a moment. You ready? I've got one. Before we go to the telephones, I've got one. I think really important question, and it is this: if we achieve lifespans, Doctor Klatz, of oh, I don't know, 300 years, a thousand years, five thousand years, immortality, as it is right now, and maybe maybe you can comment on this. Maybe it's an artifact of aging itself. However, I've long for a long time now sort of held the theory. I may have told you about it before that, and this is almost universal too. Almost everybody feels it. It seems like as we age, as we get older, we begin to notice that the world is going to hell in a handbasket. That young people have proceeded to new heights of debauchery, and their music stinks. And a lot of things are happening that, frankly, by the time if you made it into your 90s, let's say, you're ready to go. You're going to throw up your hands and say, "This sucks. I'm out of here. I'm ready to go. I really am ready to go." Now, if you lived 300 years, a thousand, five thousand years, there would come a time, no doubt, even though physically you were able to stay alive when you simply didn't want to be here any longer. Now, talk about stepping into a Pandora's box of ethical questions, there is a there is a biggie.
+Certainly is, and you know, one question might be, how much with regard age and the ability to age ever so gracefully? How much is enough? Would there ever be enough? Where a point where you would say enough is enough? I want out of here. We'll ask about that in a moment. You ready? I've got one. Before we go to the telephones, I've got one. I think really important question, and it is this: if we achieve lifespans, Doctor Klatz, of oh, I don't know, 300 years, a thousand years, five thousand years, immortality, as it is right now, and maybe maybe you can comment on this. Maybe it's an artifact of aging itself. However, I've long for a long time now sort of held the theory. I may have told you about it before that, and this is almost universal too. Almost everybody feels it. It seems like as we age, as we get older, we begin to notice that the world is going to hell in a handbasket. That young people have proceeded to new heights of debauchery, and their music stinks. And a lot of things are happening that, frankly, by the time if you made it into your 90s, let's say, you're ready to go. You're going to throw up your hands and say, "This sucks. I'm out of here. I'm ready to go. I really am ready to go." Now, if you lived 300 years, a thousand, five thousand years, there would come a time, no doubt, even though physically you were able to stay alive when you simply didn't want to be here any longer. Now, talk about stepping into a Pandora's box of ethical questions, there is a biggie.
 
 [02:12:51] Ronald Klatz:  
 But Art, isn't that wonderful? I mean, what do you want? I mean, I don't know. Forget about what you want. Let me tell you what I want.
@@ -2091,7 +2091,7 @@ Well, we've built it, and it's happening, and it's happening in spite of, not be
 Well, maybe there is the possibility, though, that more people like this, much as I know you cannot conceive of it, really do exist. I mean, they really don't mind, or they say they don't mind dying, and so maybe there really are a lot of people with that mindset more than I understand that you could imagine.
 
 [02:36:38] Ronald Klatz:  
-Well, you maybe you're right, but I just don't believe it. I don't think people really look forward to the to the golden years, and want arthritis, or want macular degeneration, or want Alzheimer's disease, or want all the things that are heir to old age.
+Well, you maybe you're right, but I just don't believe it. I don't think people really look forward to the golden years, and want arthritis, or want macular degeneration, or want Alzheimer's disease, or want all the things that are heir to old age.
 
 [02:36:54] Art Bell:  
 Well, then why do we call them the golden years? Why don't we call them the?
@@ -2115,7 +2115,7 @@ Well, the planet will, you know, the carrying capacity of the planet we don't kn
 Yeah
 
 [02:37:38] Ronald Klatz:  
-The current projections are at current rates of growth of population the planet is going to peak out and we'll start heading south after about ten billion people because as the third world develops longer lifespans it becomes economically disadvantageous advantageous to have more and more children and so the longer you live the less children the families tend to have so anti aging tends to be a tends to be a positive factor towards negative population growth rather than the other way around so even though you're living longer. People have less children, and so
+The current projections are at current rates of growth of population the planet is going to peak out and we'll start heading south after about ten billion people because as the third world develops longer lifespans it becomes economically disadvantageous advantageous to have more and more children and so the longer you live the less children the families tend to have so anti aging tends to be a positive factor towards negative population growth rather than the other way around so even though you're living longer. People have less children, and so
 
 [02:38:18] Art Bell:  
 Maybe so the situation though would still be extreme, and I can't help but shove the obvious in your face, and that that would be that. I don't know. Society would have to change.
@@ -2327,7 +2327,7 @@ Basically, ghost in the machine, so to speak.
 You're saying you would be downloaded into a computer
 
 [02:47:08] Ronald Klatz:  
-Or into a biological computer. That's a that's a possibility too. We may, you know, not just cloning, but we may be able to form some kind of artificial artificial life form.
+Or into a biological computer. That's a possibility too. We may, you know, not just cloning, but we may be able to form some kind of artificial artificial life form.
 
 [02:47:20] Art Bell:  
 Well, as quickly as we really are moving in the computer arena, I really wouldn't be surprised, but that one day we could download the essence of a human being, their even their consciousness, into a computer. And oh my, what a can of worms we're going to have then!

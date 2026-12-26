@@ -94,7 +94,7 @@ Okay, I you know I'll put that down, and I've heard some rumors and people you k
 Oh, really?
 
 [00:19:37] Art Bell:  
-Oh yes. Oh yeah. That kind of thing immediately runs around the internet, of course. But what would be the what would be the point?
+Oh yes. Oh yeah. That kind of thing immediately runs around the internet, of course. But what would be the point?
 
 [00:19:45] Caller 3 (Avi):  
 Well, you have to understand that there is that prophecy of the Mahdi rising, and just the fact that Saddam had always professed himself to be that individual and tried to build up himself as something other than he was. I believe that the whole thing, in its clandestine nature, with no international entities bodies there to witness it, I believe that they faked it.
@@ -139,7 +139,7 @@ So
 My opinion.
 
 [00:23:45] Caller 4 (Mark):  
-And it's a it's a pleasure speaking with you tonight.
+And it's a pleasure speaking with you tonight.
 
 [00:23:49] Art Bell:  
 Okay. Okay, your prediction, so that you might remember, is number four. All right.
@@ -181,7 +181,7 @@ That's great. Plus, your wife is a citizen too. Immediately, pretty much like mi
 No, no, no, no, no, no, no. Where did you get that idea?
 
 [00:27:05] Caller 6 (David):  
-I don't know. I just, I just heard on the radio. I mean, on TV. When millions of Mexicans come over here and they have kids in this country, that automatically becomes citizens Somehow.
+I don't know. I just heard on the radio. I mean, on TV. When millions of Mexicans come over here and they have kids in this country, that automatically becomes citizens Somehow.
 
 [00:27:13] Art Bell:  
 Oh, that is true. That that certainly is true. But they immigrate not legally. Now that's something else altogether. My wife is a legal immigrant. There's a big difference. Now to become a citizen, that's about a 5-year project.

@@ -414,7 +414,7 @@ Well, yeah, you know, you got to understand now. When you say I built something 
 No, I'm with you. So yeah,
 
 [00:25:15] Fred Bell:  
-So I built it in the backyard, and it was pretty large. It was about about twenty feet tall, and because it had to have a large acceleration tube in the center of it, you had we had to get a lot of a lot of energy going in the center of it, and what I did is I used a trick that I learned in laser research because I do an awful lot of work at the present with lasers, and lasers are in effect demonstrating interdimensional time travel in their operation. The way they create a photon from the astral energies to the physical plane, bringing coherent light down here, because the astral energies would be a coherent light source. Like for example, if you were to hold a prism in the in the sunlight, you're going to get seven colors from it.
+So I built it in the backyard, and it was pretty large. It was about about twenty feet tall, and because it had to have a large acceleration tube in the center of it, you had we had to get a lot of energy going in the center of it, and what I did is I used a trick that I learned in laser research because I do an awful lot of work at the present with lasers, and lasers are in effect demonstrating interdimensional time travel in their operation. The way they create a photon from the astral energies to the physical plane, bringing coherent light down here, because the astral energies would be a coherent light source. Like for example, if you were to hold a prism in the sunlight, you're going to get seven colors from it.
 
 [00:25:57] Art Bell:  
 Right.
@@ -522,7 +522,7 @@ There is a similarity. I was in that work. I used to work in those different gov
 Right.
 
 [00:30:53] Fred Bell:  
-And I'm going to be applying that million volts, you know, at not at random, but would appear to be at random by what's called a proximity switch, which then switches these high voltages to these different capacitors. So you could imagine a capacitor in the top fires, and one on the bottom goes, and one on the side goes, and all around at different levels, creating a field. I'm going to I'm going to mock up a field.
+And I'm going to be applying that million volts, you know, at not at random, but would appear to be at random by what's called a proximity switch, which then switches these high voltages to these different capacitors. So you could imagine a capacitor in the top fires, and one on the bottom goes, and one on the side goes, and all around at different levels, creating a field. I'm going to mock up a field.
 
 [00:31:16] Art Bell:  
 Okay.
@@ -909,7 +909,7 @@ Right. It's more than mind. It's control of everything, and you can do that thro
 Right.
 
 [00:54:40] Fred Bell:  
-It came here to the Brahmins from the Rishis, according to the historical volumes of Tibet. The reishi supposedly came from the Pleiades, but the sitar. Look at the '60s when everybody was doing mind expansion. They had Ravi Shankar playing the sitar. People getting high and listening to sitar music because it raises consciousness. Pretty soon they realized, hey, you don't need the drugs to get high. The music is doing it, you know. So then, so we got into that. We started using synthesizers with different techniques. One is called the linear subtractive linear synthesis. One is called subtractive synthesis, and we began to create these sound sound patterns with a computer and these Roland synthesizers, and put those on transducers to create like levitation and stuff like that. So I got into a quicker way of doing some of the things that were more complicated in our earlier earlier days. So, as a result of that, I've written several books. I'm finishing up one now. Created an educational tape series. Created four music albums. Right now, we're getting ready to release one that's going to go out into the into the cultural, you know, mainstream, you know, rock and roll with using this stuff. And
+It came here to the Brahmins from the Rishis, according to the historical volumes of Tibet. The reishi supposedly came from the Pleiades, but the sitar. Look at the '60s when everybody was doing mind expansion. They had Ravi Shankar playing the sitar. People getting high and listening to sitar music because it raises consciousness. Pretty soon they realized, hey, you don't need the drugs to get high. The music is doing it, you know. So then, so we got into that. We started using synthesizers with different techniques. One is called the linear subtractive linear synthesis. One is called subtractive synthesis, and we began to create these sound sound patterns with a computer and these Roland synthesizers, and put those on transducers to create like levitation and stuff like that. So I got into a quicker way of doing some of the things that were more complicated in our earlier earlier days. So, as a result of that, I've written several books. I'm finishing up one now. Created an educational tape series. Created four music albums. Right now, we're getting ready to release one that's going to go out into the cultural, you know, mainstream, you know, rock and roll with using this stuff. And
 
 [00:55:51] Art Bell:  
 You think these create some sort of healing effect?
@@ -1254,7 +1254,7 @@ Yeah, no, that's a good question. Yeah, it definitely does because I was educate
 That is true.
 
 [01:13:29] Fred Bell:  
-Yeah, and I've been working with a group over in Egypt now that are exploring using sound sound energies to and also ultrasound to look for hidden chambers. We did the same thing up at Dulce, New Mexico, and they just start doing it down there now. I also ran into the politics of the of the Great Pyramid working with Zami, who is the curator of the pyramid, who I knew when he was a teenager. Are you talking
+Yeah, and I've been working with a group over in Egypt now that are exploring using sound sound energies to and also ultrasound to look for hidden chambers. We did the same thing up at Dulce, New Mexico, and they just start doing it down there now. I also ran into the politics of the Great Pyramid working with Zami, who is the curator of the pyramid, who I knew when he was a teenager. Are you talking
 
 [01:13:55] Art Bell:  
 About Zahi Hawass?
@@ -1341,7 +1341,7 @@ Yeah. Well, there's several different ones. Some of some of these propulsions ca
 Okay.
 
 [01:17:31] Fred Bell:  
-There's one ship that flies. An associate of mine was in it. He works. It was as a codename. He works for the CIA, and he was in it wearing a zero G suit, meaning you know it was developed by the Navy SEALs, where they go down like 5,000 feet underwater and they breathe a liquid in their in their lungs, so their lungs don't collapse.
+There's one ship that flies. An associate of mine was in it. He works. It was as a codename. He works for the CIA, and he was in it wearing a zero G suit, meaning you know it was developed by the Navy SEALs, where they go down like 5,000 feet underwater and they breathe a liquid in their lungs, so their lungs don't collapse.
 
 [01:17:51] Art Bell:  
 You know what, Doctor? It's funny you should say that. I just got an article today. They have now. They just announced developed a liquid that you can breathe,
@@ -1518,7 +1518,7 @@ Well, no, you don't. I have never, even though I've joked about it, I, as far as
 Well, I think family trees are extremely large, and I think you're in there indirectly, if not directly.
 
 [01:33:00] Art Bell:  
-Well, I mean, all right. In the in the cosmic sense, we're all related, right?
+Well, I mean, all right. In the cosmic sense, we're all related, right?
 
 [01:33:05] Caller 7:  
 I saw somebody recently who was
@@ -1800,7 +1800,7 @@ Right.
 So I don't think he could have confirmed or denied what Ed Dames had to say. But listen, Tim, one more time, I want to give you a chance. You're in Denver, and you've got a club there, devoted to this program.
 
 [01:39:59] Caller 9 (Tim):  
-Right. It's not it's not devoted to you personally. Sorry. That's good. It's devoted to the show, and and it's kind of an extension. It gives people an opportunity to get together and discuss the topics and the guests that you have on the show.
+Right. It's not devoted to you personally. Sorry. That's good. It's devoted to the show, and and it's kind of an extension. It gives people an opportunity to get together and discuss the topics and the guests that you have on the show.
 
 [01:40:14] Art Bell:  
 That's good. I wouldn't want it devoted to me.
@@ -1976,7 +1976,7 @@ Yeah. Well, I just wanted to call in there and let you know and make sure you ch
 Appreciate it. I will do that.
 
 [01:53:46] Caller 11:  
-Picture Mr. Hale on the on the cover there also.
+Picture Mr. Hale on the cover there also.
 
 [01:53:50] Art Bell:  
 Well, good. It's about time. And Newsweek is going to have an article. They may well mention us in the next issue as well.

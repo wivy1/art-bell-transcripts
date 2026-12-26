@@ -1315,7 +1315,7 @@ And then a few of the other photographs had had what looks like pyramidal struct
 And he was at the door.
 
 [01:53:17] Kent:  
-Yeah, he was at the doorway to the break room, and there's you know a good sized man would take five or six steps to get to where we are. It took him three steps to get there, and you know he's given us a few unpleasant subtleties there as he's putting the photographs back in between the back in between the cardboard, and he immediately rushes out there with them, and so then a couple of minutes had gone by, the maintenance tech had told me that he didn't mean to get me in trouble, you know, he didn't get me in trouble, you know, and everything else, and so he had to go back to work, and then about two or so minutes later, there's a lady that walked in, and she told me to report up to Mister Skyler's office immediately.
+Yeah, he was at the doorway to the break room, and there's you know a good sized man would take five or six steps to get to where we are. It took him three steps to get there, and you know he's given us a few unpleasant subtleties there as he's putting the photographs back in between the cardboard, and he immediately rushes out there with them, and so then a couple of minutes had gone by, the maintenance tech had told me that he didn't mean to get me in trouble, you know, he didn't get me in trouble, you know, and everything else, and so he had to go back to work, and then about two or so minutes later, there's a lady that walked in, and she told me to report up to Mister Skyler's office immediately.
 
 [01:54:08] Art Bell:  
 Uh huh.

@@ -163,7 +163,7 @@ All right. Well, thanks a lot.
 [00:29:10] Art Bell:  
 Thank you very much for the call, sir. I really thought both statements. I mean, look. In a sense, I've complained about television as well. To me, it's television. I worry a lot more about television, and specifically, I'm referring to programs that are on during the hours that children, you know, so many latchkey kids-they come home at what two thirty, three o'clock, whenever. The television goes on, and whatever's there is there.
 
-Now, if if we want to do something about this, it seems to me, number one, we delineate between adults and children. I watched Natural Born Killers. Besides having production values, it did not, for one second, cause me to want to go out and kill a bunch of people. Not even for a second. But I am an adult with a with a mind such as it is, formed already, and I can accept and assimilate this material and properly classify it. I've always been of the view that children are not necessarily in that category, and I know it sounds Hitleresque to many, but I would have no problem with a regulation that, from certain hours to certain hours, there not be gratuitous violence and sex on TV.
+Now, if if we want to do something about this, it seems to me, number one, we delineate between adults and children. I watched Natural Born Killers. Besides having production values, it did not, for one second, cause me to want to go out and kill a bunch of people. Not even for a second. But I am an adult with a mind such as it is, formed already, and I can accept and assimilate this material and properly classify it. I've always been of the view that children are not necessarily in that category, and I know it sounds Hitleresque to many, but I would have no problem with a regulation that, from certain hours to certain hours, there not be gratuitous violence and sex on TV.
 
 Movies are a different thing; they've got ratings. Parents ought to be out there controlling their children, whether or not they go to an R- and X-rated movie. Whatever, that's the job for parents, and there are ratings that allow that job to be done. So I'm not going to blame Hollywood there. Nor do I think that most adults are influenced one way or the other by movies with violence or sex. I think the violence is probably a lot more serious than the sex. But I just really I think Bob Dole's statement was political. That's all was political, and I'll bet you that the people on the religious right that comment this morning, and we're going to get them. I I would just if I had to lay my money, I'd say that they too, even though they obviously will no doubt agree with most of what he said, can see why he did it. East of the Rockies, you're on the air. Hi.
 
@@ -408,7 +408,7 @@ Also, one more thing, Art. It was a little over a year ago, probably almost two 
 Oh, it's true. I know. No, all of that is true. I think the question is more whether this is something that Bob Dole really feels as an issue, something important to him, or just something he thinks he needs to say.
 
 [00:45:43] Caller 8 (Jerry):  
-Oh, he is. He's just a classical, classic, tactical politician. I, I don't have much- I'm not too impressed by him. But I'm just I'm just marveling at the delicious irony of listening to the liberals talking today about how he has no right to say this, and they how can they defend what's going on in Hollywood, and yet Janet Reno they never gnashed their teeth 2 years ago when she was speaking up asking for laws.
+Oh, he is. He's just a classical, classic, tactical politician. I, I don't have much- I'm not too impressed by him. But I'm just marveling at the delicious irony of listening to the liberals talking today about how he has no right to say this, and they how can they defend what's going on in Hollywood, and yet Janet Reno they never gnashed their teeth 2 years ago when she was speaking up asking for laws.
 
 [00:46:08] Art Bell:  
 Well, I'll tell you. All right, thank you. I'll tell you what CBS said. They observed this may be difficult for President Clinton because a lot of money and a lot of support, of course, come from Hollywood to the president. And if the right makes Hollywood a big issue, it may be that Mr. Clinton will have to sort of sidle away from his close Hollywood connections. CBS seemed to be nearly bemoaning that that possibility.
@@ -1137,7 +1137,7 @@ Yeah.
 Okay, Poindexter, let it rip.
 
 [01:47:08] Caller 20 (Poindexter):  
-All right. I just want to say that Patty Duke needs to beat up Sylvia Slagel Myers twenty-five times with the with the apricot that she mashed on that scooter. That just you know what I'm talking about.
+All right. I just want to say that Patty Duke needs to beat up Sylvia Slagel Myers twenty-five times with the apricot that she mashed on that scooter. That just you know what I'm talking about.
 
 [01:47:20] Art Bell:  
 I don't. I don't have the slightest idea, Poindexter, but I appreciate the attempt. Wildcard line, you're on the air. Hi.
@@ -1504,7 +1504,7 @@ Oh, okay.
 Didn't you hear me read it?
 
 [02:05:48] Caller 28:  
-No, I just I just caught the end. I just turned the program on.
+No, I just caught the end. I just turned the program on.
 
 [02:05:53] Art Bell:  
 I see. It's inevitable. Where are you calling from?
@@ -1606,7 +1606,7 @@ Must say, you have some mental geniuses calling in today. I'm highly impressed.
 Well, if it's a parade, you're right in line. Go ahead. I'm
 
 [02:09:58] Caller 30 (Charles):  
-just kidding. Anyway. Yeah, I have to, I have to say, maybe I'm a regionalist. What would you call people who are prejudiced against people from the South? I don't know what it is.
+just kidding. Anyway. Yeah, I have to say, maybe I'm a regionalist. What would you call people who are prejudiced against people from the South? I don't know what it is.
 
 [02:10:11] Art Bell:  
 Bigots, mostly bigots.
@@ -2170,7 +2170,7 @@ Newt Gingrich. I would really like to see James Baker, the former Secretary of S
 He's another George. He's another George Bush. He's squarely an internationalist. James Baker is a brilliant man, but and he does generally say what he means. But he is an internationalist, sir. And a lot of people call him saying, " Well, so is Newt Gingrich." But Baker really is an internationalist. Plus, there was always something, and still is, about James Baker that I'm not comfortable with. There's something about him; he doesn't let you quite look past what you know. You can't look into the man's face and know anything about him.
 
 [02:28:13] Caller 36 (Big Al):  
-I know he is hard to read, but he is a statesman, and we are mighty short on statesmen these days. And I don't like the idea of everybody making the presidential race into some kind of a beauty contest or a or a contest.
+I know he is hard to read, but he is a statesman, and we are mighty short on statesmen these days. And I don't like the idea of everybody making the presidential race into some kind of a beauty contest or a contest.
 
 [02:28:30] Art Bell:  
 Well, come on now, if it was a beauty contest, would I be suggesting Newt Gingrich? Newt Gingrich is many things, but beautiful is not one of them.
@@ -2203,7 +2203,7 @@ All right, thank you. We're going to hold it there. That was a bad phone connect
 Hi, Art. I wanted to talk about Bosnia. In the past year, I've listened to talk radio. I've done extensive reading on our government, you know, foreign relations, and just all this New World Order stuff. And when I found out, it's kind of shocking. In World War II, we gave Eastern Europe to the communists. In Korea, we maintain the status quo.
 
 [02:31:51] Art Bell:  
-Well, now, now, just slow, slow up there for a second. Let's take them one at a time. We gave. There was an agreement, ma'am, after the after the war, and after all, you know, the Russians participated and suffered heavily in the war on the same side we fought on, and so there was an agreement. And obviously,
+Well, now, now, just slow, slow up there for a second. Let's take them one at a time. We gave. There was an agreement, ma'am, after the war, and after all, you know, the Russians participated and suffered heavily in the war on the same side we fought on, and so there was an agreement. And obviously,
 
 [02:32:11] Caller 38:  
 The agreement was that the Russians would fight if they got Eastern Europe. That's why I'm reading it.
@@ -2480,7 +2480,7 @@ I beg
 Have him contact me, and we'll talk about it.
 
 [02:44:40] Caller 42 (Richard):  
-Well, I mean, he's in the he's in the phone book in Santa Monica, California.
+Well, I mean, he's in the phone book in Santa Monica, California.
 
 [02:44:43] Art Bell:  
 Okay. Well,
@@ -2750,7 +2750,7 @@ Well, maybe some of the people doing the counting are infected.
 Huh.
 
 [02:56:43] Art Bell:  
-That's a that's a wisenheimer remark, but I appreciate the call, sir. Thank you.
+That's a wisenheimer remark, but I appreciate the call, sir. Thank you.
 
 But the truth is, it's like a war zone, and any of the numbers coming out of Africa right now are just simply not to be trusted. As far as I'm concerned, what the CDC is telling us about Africa should not be trusted. It's now dropped out of the news. That doesn't necessarily mean a thing.
 

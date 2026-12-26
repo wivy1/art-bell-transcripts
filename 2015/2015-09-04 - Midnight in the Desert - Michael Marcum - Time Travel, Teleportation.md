@@ -125,7 +125,7 @@ Oh yeah, I tried it several times, and I had the same thing. It did the same thi
 Where did you get the laser? I mean, at this early stage, you had no, well, money really. So, where do you even get the laser?
 
 [00:15:12] Michael Marcum:  
-Well, that's doing things on the cheap like this. It, it tend things tend not to last very long, and that's basically what happened. The laser overheated. It, I more or less salvaged. It was a, it was a diode laser out of a CD player. So,
+Well, that's doing things on the cheap like this. It, it tend things tend not to last very long, and that's basically what happened. The laser overheated. It, I more or less salvaged. It was a diode laser out of a CD player. So,
 
 [00:15:27] Art Bell:  
 Okay. At this point, you had not yet had your run in with the law, right?
@@ -239,7 +239,7 @@ Yeah, I mean basically it's like, well, I need more kVA. It's like, oh, a pole, 
 They certainly are.
 
 [00:20:28] Michael Marcum:  
-So anyhow, there's a King City at the time I was living in Stanberry, Missouri, and King with the King City about maybe ten or twelve miles south of there. There was like half a dozen of them just standing outside the fence in the in the substation that powers all of King City. It was just outside the substation, so it's like
+So anyhow, there's a King City at the time I was living in Stanberry, Missouri, and King with the King City about maybe ten or twelve miles south of there. There was like half a dozen of them just standing outside the fence in the substation that powers all of King City. It was just outside the substation, so it's like
 
 [00:20:46] Art Bell:  
 Obviously not in use at the time.
@@ -1082,7 +1082,7 @@ Okay, can you hear me now?
 I can. Yeah, I hear you fine. It just eliminates the popping. Okay. All right. So now here we are. You're experimenting with animals. They're turning up elsewhere. They're disappearing and then turning up elsewhere. So you've got to sit down and start. I'm sure you were asking yourself, okay, so what the hell's happening here? What have I? What am I doing to these creatures? Obviously, they're okay, but is it time travel? Is it just shifting? Is it disappearance and and shifting of location? Or, I mean, you had to begin to wonder about the theory of what was going on.
 
 [01:04:40] Michael Marcum:  
-Yeah, I mean, yeah, I mean, the low power tests-they were actually, well, they weren't just stopping once, like disappear in the in the center of the tornado and reappear, like nearby right away. Sometimes they would disappear for a minute, sometimes two minutes. So,
+Yeah, I mean, yeah, I mean, the low power tests-they were actually, well, they weren't just stopping once, like disappear in the center of the tornado and reappear, like nearby right away. Sometimes they would disappear for a minute, sometimes two minutes. So,
 
 [01:05:01] Art Bell:  
 Well, when did you begin considering? I remember interviewing you, and you were considering yourself. you were considering trying this thing yourself, and that's how kind of what I last remember, and that's why I thought you were dead.
@@ -1160,7 +1160,7 @@ Yeah. But ended up, I don't know. I guess I thought of it about a minute or two.
 So, well, why not? I mean, this is an obvious question to me. I would, I would have some kind of cushioning, you know, like they do with stuntmen, where they have cardboard boxes and other stuff, so that if you did hit the floor, you might live.
 
 [01:09:30] Michael Marcum:  
-Well, keep well. Keep in mind, the only thing insulating the bottom of this was air. If I stuck anything below, there's between the between the top, the bottom of that thing, and the and the floor is basically three million volts trying to get to ground. It basically burned anything you set under. basically. You put it underneath it.
+Well, keep well. Keep in mind, the only thing insulating the bottom of this was air. If I stuck anything below, there's between the between the top, the bottom of that thing, and the floor is basically three million volts trying to get to ground. It basically burned anything you set under. basically. You put it underneath it.
 
 [01:09:46] Art Bell:  
 Oh, that's right.
@@ -1262,7 +1262,7 @@ End up yeah, end up basically okay from Fairfield. It's like okay, I know where 
 Madman, did your ID? I mean, like, did you have your wallet with you? I presume you probably removed any metallic objects before you jumped. I would hope.
 
 [01:15:23] Michael Marcum:  
-Yeah, yeah, which included my, which included my ID, my credit cards, and all that. So, because it went with these magnetic fields, they would have been erased anyway.
+Yeah, yeah, which included my ID, my credit cards, and all that. So, because it went with these magnetic fields, they would have been erased anyway.
 
 [01:15:34] Art Bell:  
 So, so you didn't even have ID on you?
@@ -1686,7 +1686,7 @@ I mean, one of your original callers from back from '95, they asked me if I was 
 Yes, I know you don't have a book to sell, right?
 
 [01:51:17] Michael Marcum:  
-Yeah, I don't. I. It's like I've never. That's one. That's my weak thing on the technical side. I'm a I'm a math and science guy, but as far as basically the English side of it, when I was in college, I barely passed that.
+Yeah, I don't. I. It's like I've never. That's one. That's my weak thing on the technical side. I'm a math and science guy, but as far as basically the English side of it, when I was in college, I barely passed that.
 
 [01:51:29] Art Bell:  
 All right. Here's what I recommend, Mike. Seriously, there will be a lot of people who would be willing to ghost author for you or co-author for you. So, in other words, you could, in detail, with drawings that. if you can remember, of the equipment, the warehouse, the whole thing, everything that's happened, beginning to end, as you've told it on this story, on this show rather, but in more detail, and write a book. I, I recommend you do it. Now, I'm not sure how we connect.
@@ -1839,7 +1839,7 @@ Hi, Art. What a pleasure to be on the phone with you and with Mike. First of all
 Never ending.
 
 [01:58:30] Caller 5:  
-Because you have such an interest, it allows all of us who also have an interest to enjoy these topics in depth. But my question is this: we know obviously that he ended up in our dimension. In other words, when he when he went through this so-called time machine, he didn't go into like another dimension or an alternate future. He obviously was stayed within our own dimension, our own time, our own space. So that begs the question: the Earth is in a different spot two years from now. So if he ended up in the in the same locale, I'm sorry, the same dimension as we are. No,
+Because you have such an interest, it allows all of us who also have an interest to enjoy these topics in depth. But my question is this: we know obviously that he ended up in our dimension. In other words, when he when he went through this so-called time machine, he didn't go into like another dimension or an alternate future. He obviously was stayed within our own dimension, our own time, our own space. So that begs the question: the Earth is in a different spot two years from now. So if he ended up in the same locale, I'm sorry, the same dimension as we are. No,
 
 [01:59:09] Art Bell:  
 No, wait a minute. He moved 800 miles. Remember?
@@ -1989,7 +1989,7 @@ One of them, or a question and a comment. One is that on the DARPA side of thing
 Yeah, it's kind of a good point, Mike. If you've done this,
 
 [02:08:29] Michael Marcum:  
-That could be why they haven't knocked on my door. They already they already know more than I do. So there you
+That could be why they haven't knocked on my door. They already know more than I do. So there you
 
 [02:08:35] Art Bell:  
 Go.
@@ -2241,7 +2241,7 @@ Yeah, yeah, that was going to be my question because you guys went to break, and
 So your whole call is now useless. Or do you have a do you have another question?
 
 [02:26:33] Caller 12 (Kenny):  
-I have a request. I do definitely have a request. Okay. Is there a way that you can come up with a compilation of all the all the times JC called you and put it on as a as a tribute? Because that guy was was awesome. I
+I have a request. I do definitely have a request. Okay. Is there a way that you can come up with a compilation of all the all the times JC called you and put it on as a tribute? Because that guy was was awesome. I
 
 [02:26:47] Art Bell:  
 Mean, okay. Well, maybe like a thank you, like a memorial, because I think he's well. You know, I shouldn't say it because JC. I don't know where JC is. He may be.

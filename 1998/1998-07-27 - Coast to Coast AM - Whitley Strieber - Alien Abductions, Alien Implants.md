@@ -686,7 +686,7 @@ Hi, Art. Fifth time caller, and I'd like to thank WTMJ 620 AM for having your sh
 buddy. Gotta be in Milwaukee, yes, sir.
 
 [00:33:35] Caller 8 (Mark):  
-You betcha. I live in West Allis, eight ten miles away to the to the west, and we've been having some odd weather ourselves. It's been up here in the 80s and humid, and
+You betcha. I live in West Allis, eight ten miles away to the west, and we've been having some odd weather ourselves. It's been up here in the 80s and humid, and
 
 [00:33:47] Art Bell:  
 Have you had any high winds like they've been having in Wisconsin?

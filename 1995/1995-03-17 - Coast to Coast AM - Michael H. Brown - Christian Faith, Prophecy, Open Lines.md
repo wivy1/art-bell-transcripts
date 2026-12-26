@@ -38,7 +38,7 @@ Old Cuomo country, but he's no longer here.
 Ah, no, but he's still on our TV screens.
 
 [00:04:22] Michael H. Brown:  
-Yeah, he still, he still pops up, doesn't he?
+Yeah, he still pops up, doesn't he?
 
 [00:04:23] Art Bell:  
 Yeah, he sells. I think he's selling Doritos with the ex-governor of Texas.
@@ -70,7 +70,7 @@ You see, in 1978, there was an evacuation of the 238 homes that were closest to 
 Could a person live at ground zero today, or is it still basically uninhabitable?
 
 [00:07:50] Michael H. Brown:  
-Absolutely not. There's a huge fence that makes that a zone of contamination for good. You couldn't even enter it walking down the street. You'd have to, you'd have to scale the fence and, and go into this large mound of clay. A lot of the homes that I initially investigated are now under this mound of clay that protects it from rainfall and therefore has stopped the leaking.
+Absolutely not. There's a huge fence that makes that a zone of contamination for good. You couldn't even enter it walking down the street. You'd have to scale the fence and, and go into this large mound of clay. A lot of the homes that I initially investigated are now under this mound of clay that protects it from rainfall and therefore has stopped the leaking.
 
 [00:08:15] Art Bell:  
 How was it discovered?
@@ -483,7 +483,7 @@ Well, it's like taking a bullhorn into downtown New York City, to Times Square, 
 
 I've seen phenomena with the Ouija board. I've, I've, I have - I used to investigate that type of thing to see if there was anything behind it. I've been in the rooms when they turn stone cold all of a sudden, and yes, and everyone gets prickly skin, and it's a big thrill and everything, and these messages come through the board.
 
-But who's sending these messages? What are the fruits? What happens to people who fool around with this stuff? And the answer is that often they get into a lot of trouble. And you know, if you want to if you want to look at actual cases of possession, you'll be amazed how many of those cases started out with tarot cards or Ouija boards. You'll be amazed because again, you're inviting something in that you don't understand.
+But who's sending these messages? What are the fruits? What happens to people who fool around with this stuff? And the answer is that often they get into a lot of trouble. And you know, if you want to look at actual cases of possession, you'll be amazed how many of those cases started out with tarot cards or Ouija boards. You'll be amazed because again, you're inviting something in that you don't understand.
 
 [00:48:37] Art Bell:  
 Another thing I don't understand, and I've struggled to understand, and I've done shows on it for years: UFOs. I finally saw one myself, Michael. I had a serious, serious experience. Close in, something just floated above me - a big triangular craft of some kind. I won't go into all the details, but it scared the hell out of me. And it was either technology that we have developed and surely know nothing about, or it was from somewhere else, or I don't know. I don't know what it was. To this day, I don't know what I saw.
@@ -650,7 +650,7 @@ Dreams, dreams were a big subject in the O.J. Simpson trial. They came up, in fa
 [01:01:59] Michael H. Brown:  
 I, I don't. I'm mainly confused by them. I don't pretend to have a lot of answers that that I wish I did have. I will say that, that the rose petals- There have been cases like in the Philippines where people have have claimed to see the Virgin Mary, and to thousands of people claim to have seen rose petals that fell to the ground with images on them of Jesus or Mary and and kind of Christian symbols.
 
-So I don't know if that's relevant at all, but I don't try to interpret dreams because it's just it's just never worked for me, and it's something that I don't feel comfortable with.
+So I don't know if that's relevant at all, but I don't try to interpret dreams because it's just never worked for me, and it's something that I don't feel comfortable with.
 
 [01:02:39] Art Bell:  
 All right, let's launch into the world of telephones here. See what we've got. West of the Rockies, you're on the air with Michael Brown. Good morning.
@@ -696,7 +696,7 @@ But in fact, that there's not just one spirit. There are millions of forces out 
 Michael, as as a matter of interest, how many times or how many cases of possession have there ever been of people who are not believers?
 
 [01:07:14] Michael H. Brown:  
-Well, I think that there's I think there's a lot of a lot of cases of that. Whether they're strict atheists or not, I don't know. Agnostics. I think you could argue that a guy like Hitler was was possessed. But I think just calling him a politically evil person or a negative person who created his own reality- well, I mean it's true to a certain extent. But if you look at the Nazis, you will find tremendous occultism in the background of those Nazis. They were practitioners of witchcraft, of astrology, and things of this nature. So there's a running theme here that goes, I think, way beyond something that's just an artifact of our primitive imagination.
+Well, I think that there's I think there's a lot of cases of that. Whether they're strict atheists or not, I don't know. Agnostics. I think you could argue that a guy like Hitler was was possessed. But I think just calling him a politically evil person or a negative person who created his own reality- well, I mean it's true to a certain extent. But if you look at the Nazis, you will find tremendous occultism in the background of those Nazis. They were practitioners of witchcraft, of astrology, and things of this nature. So there's a running theme here that goes, I think, way beyond something that's just an artifact of our primitive imagination.
 
 [01:07:55] Art Bell:  
 All right, east of the Rockies, you're on the air with Michael Brown. Good morning.
@@ -937,7 +937,7 @@ Well, I'll start out by being candid and saying I don't know, but I'll also add 
 
 But I have a chapter in the book about one woman in South America. I went to see her in Ecuador, who claims to be having apparitions of the Virgin Mary and claims - and I say claims - and I emphasize that because I don't know if it's true or not. But she claims that she was told, as part of her message, that the Antichrist is is alive in the flesh, and he's a young man.
 
-Now, this sounds preposterous to a lot of people, and in fact, if you look historically, we've seen claims like this throughout history, especially in the 13th and the 14th centuries. But there certainly is a spirit of Antichrist rising right now, and one one wonders if perhaps there is going to be a big shakeup. There is going to be this new world order, and there's going to be an attempt at one world religion, and then a lot of things are going to come down, both natural events, societal events like perhaps riots and chaos, and and these spiritual events like perhaps some type of political leader who will, if not the Antichrist himself, will be some type of precursor. So there's just there's just a lot of battling going on, and it's going to materialize more and more into the physical realm.
+Now, this sounds preposterous to a lot of people, and in fact, if you look historically, we've seen claims like this throughout history, especially in the 13th and the 14th centuries. But there certainly is a spirit of Antichrist rising right now, and one one wonders if perhaps there is going to be a big shakeup. There is going to be this new world order, and there's going to be an attempt at one world religion, and then a lot of things are going to come down, both natural events, societal events like perhaps riots and chaos, and and these spiritual events like perhaps some type of political leader who will, if not the Antichrist himself, will be some type of precursor. So there's just a lot of battling going on, and it's going to materialize more and more into the physical realm.
 
 [01:27:56] Art Bell:  
 All right, economically, politically, I would say the new world order is on the way, Michael. Anybody with any common sense looks at how things develop, and they develop first economically, and we are now hooked up economically, without any doubt, if not interdependent, and the political changes inevitably follow that. So we're headed, you know, toward a one world something. Does it have to be, in your opinion, evil?
@@ -1001,7 +1001,7 @@ All right.
 [01:34:34] Michael H. Brown:  
 Well, it's a very good question, and I have to say that. And back, I think in Exodus and Deuteronomy, when we were told about sorcery and enchanters and so forth. Necromancy is is communicating with the dead. We should not consort with mediums and people who allow spirits to talk through them.
 
-But I think you have to draw a distinction between occultic communication with the dead and holy mysticism. You look at Christ. Christ in his Transfiguration spoke to the dead. He was still a in human form when he spoke to, when he spoke to Moses and Elijah. He had apparitions of Moses and Elijah, along with a couple of his disciples. So there is a precedent for it, and I think that these appearances of the Virgin Mary are are quite distinct from that type of occultism.
+But I think you have to draw a distinction between occultic communication with the dead and holy mysticism. You look at Christ. Christ in his Transfiguration spoke to the dead. He was still a in human form when he spoke to Moses and Elijah. He had apparitions of Moses and Elijah, along with a couple of his disciples. So there is a precedent for it, and I think that these appearances of the Virgin Mary are are quite distinct from that type of occultism.
 
 Although I got to also tell you that there are cases of people reporting the Virgin Mary that that turn out to be either products of imagination or exaggeration or spiritual deception. So that does happen.
 
@@ -1237,7 +1237,7 @@ One was when I was 11 years old. It was in December of '69. It only lasted for a
 
 But the second time that it happened was in January of '93. And earlier in that day, I was in my university. I'm a graduate student, and anyhow, I talked. We were talking in class about the possibility of supernatural events being considered in histories, and anyhow, I I did I mentioned about Medjugorje that this was something that you had to take seriously. Not that I was any expert on it, but I knew a little bit about it. You know, particularly the fact that there were predictions of a war, and of course this was in Bosnia, and we all know what happened there.
 
-So anyhow, I remember at the at the point that I started talking about that, there was a certain feeling of warmth that that I felt within myself. And later on, when I came back home from class, I felt very I really did feel like there was an angelic presence, incredible feeling of warmth, love, peacefulness, and it stayed with me for, I would say, over an hour, and after that, after that, I actually ended up writing a beautiful poem, which was published in a local publication, which had quite a bit of, what you might call, subtle religious imagery. But at any rate, I just basically wanted to come out of the closet and say that yeah, this is for real.
+So anyhow, I remember at the point that I started talking about that, there was a certain feeling of warmth that that I felt within myself. And later on, when I came back home from class, I felt very I really did feel like there was an angelic presence, incredible feeling of warmth, love, peacefulness, and it stayed with me for, I would say, over an hour, and after that, after that, I actually ended up writing a beautiful poem, which was published in a local publication, which had quite a bit of, what you might call, subtle religious imagery. But at any rate, I just basically wanted to come out of the closet and say that yeah, this is for real.
 
 [01:54:03] Art Bell:  
 All right, thank you. Michael, are the incidences of this kind of thing increasing? And I'm sure you're going to say they are. How do we document that fact?
@@ -1245,7 +1245,7 @@ All right, thank you. Michael, are the incidences of this kind of thing increasi
 [01:54:16] Michael H. Brown:  
 Well, of course, you know, as you know, with a fax machine and telephones and TV, things can seem more more intense than they than they really are, and and in recorded history, because they didn't have the type of communication system we have, and because they didn't have the recording and reportage we have, we can't really compare.
 
-But it certainly it certainly seems as if this much I can tell you with Marian apparitions, apparitions of the Virgin Mary. There, I've spoken in the last two and a half years in 108, last count, 108 cities, and everywhere I go, I run into people who are having experiences like your other caller, or even stronger experiences, visually seeing things, or or hearing hearing prophecy. And so we didn't. I know that I didn't hear this three years ago, or four years ago, or ten years ago, so something is definitely going on.
+But it certainly seems as if this much I can tell you with Marian apparitions, apparitions of the Virgin Mary. There, I've spoken in the last two and a half years in 108, last count, 108 cities, and everywhere I go, I run into people who are having experiences like your other caller, or even stronger experiences, visually seeing things, or or hearing hearing prophecy. And so we didn't. I know that I didn't hear this three years ago, or four years ago, or ten years ago, so something is definitely going on.
 
 Like you said, if nothing else, you can sense it. And and if you talk to bishops and priests, they'll tell you that they've been around for a long time and they've never seen anything, anything approaching this. So I think there's an objective reason to think that it is increasing tremendously in frequency and intensity. And I hope we heed the reason for this whole episode.
 
@@ -1257,7 +1257,7 @@ Well, the Medjugorje visionaries said that they're going to live to see the secr
 
 So, I mean, I think in our lifetimes, if we're in our forties and fifties, certainly, but I think that as far as I think, even this decade, we're seeing things already. We're going to see more and more as this decade and as this century, as this millennium, starts to approach its uncertain conclusion. So, I'm not saying something's going to happen in the year 2000. I want to make that clear. We can, as you said, get into this millennial madness, but but I think and I think the next few years are going to be very interesting.
 
-And I think I got to tell you, Art, I'll tell you straight from the shoulder because that's the way I like to talk when I get in this realm. If America doesn't change course, and it's a good country with good people with a good heart and a good spirit, it was founded on Christianity and even Washington had an alleged apparition of a angelic or a female being, a beautiful being. If it doesn't change current course, America as we know it is going to basically dissemble. It's going to it's going to fall apart. It's not going to be recognizable in 25 to 30 years through through not just natural disasters, but through societal chaos and rioting and economic problems.
+And I think I got to tell you, Art, I'll tell you straight from the shoulder because that's the way I like to talk when I get in this realm. If America doesn't change course, and it's a good country with good people with a good heart and a good spirit, it was founded on Christianity and even Washington had an alleged apparition of a angelic or a female being, a beautiful being. If it doesn't change current course, America as we know it is going to basically dissemble. It's going to fall apart. It's not going to be recognizable in 25 to 30 years through through not just natural disasters, but through societal chaos and rioting and economic problems.
 
 And I and I think that I think you're going to see some very interesting economic things in the in the in the future as well as all of these other events. I would again keep an eye on all kinds of events occurring in parts of the country as being precursors for larger storms and larger, larger societal chaos, larger crimes.
 
@@ -1461,7 +1461,7 @@ Well, I mean, it's amazing how how you can look at other religions and see and c
 What what about the what about the Koran thumpers?
 
 [02:21:46] Caller 13 (Charlie):  
-Actually, if you look at the Koran, I think it's a far more peaceful religion than than fundamentalist Christians. Heck, I would hate I would hate to live in a country, say, ruled by some of these fundamentalists. But anyway, let me say lastly that the Republicans I'm sure you the Republicans really have gone overboard in their in their cutting. And but it shows you what Republican Republicanism is all about. You know, they cut programs for poor kids.
+Actually, if you look at the Koran, I think it's a far more peaceful religion than than fundamentalist Christians. Heck, I would hate I would hate to live in a country, say, ruled by some of these fundamentalists. But anyway, let me say lastly that the Republicans I'm sure you the Republicans really have gone overboard in their cutting. And but it shows you what Republican Republicanism is all about. You know, they cut programs for poor kids.
 
 [02:22:15] Art Bell:  
 Mean spirited, right?

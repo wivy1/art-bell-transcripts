@@ -3302,7 +3302,7 @@ it's it's pretty, it's it's it's nice.
 All right,
 
 [03:08:08] Paul Coulbeck:  
-I want to I want to send you one.
+I want to send you one.
 
 [03:08:10] Art Bell:  
 Oh, I look forward to that. Monday through Friday, 8:30 to 5 o'clock Eastern time. Call 1-800-565-9523. That's 1-800-565-9523. And I presume when you call that number, is it a service, or are you calling the University of Toronto?
@@ -3332,7 +3332,7 @@ Hi, OBB.
 That's me. All right.
 
 [03:08:54] Caller 17:  
-I thought so. I tell you, I got a real quick question, and I got a answer. I think that might cure up a lot of this. I used to have a friend back Kansas City that rented a complete granite warehouse. The floor was all granite, and I didn't understand it, but he disassembled the archway to the place and set him up in a in a pattern of six. And he was, I don't know what he was doing. I tell you, he told me that it was a just an experiment to see if we could make move the dark matter, which basically endless its time, and he wanted to see if he could move it. And we realized that things were shifting and shaping in different attitudes in the room. And that's about the last I seen it. Oh well, no, I tell you, I went back in, and we had a table that basically disintegrated, and then parts of it came back. We wasn't too sure what had happened, but I couldn't tell you exactly what's going on with that. But what he explained to me, it's like a color wheel. Now we break dark matter down. If like you're tuning, you remember the old color wheel tuners or the old harmonic tuners. Is what we're doing is using these electromagnetics that stimulate that dark matter and breaks them into patterns, our waves. So it's like taking your hand in front of a TV and you get tracers.
+I thought so. I tell you, I got a real quick question, and I got a answer. I think that might cure up a lot of this. I used to have a friend back Kansas City that rented a complete granite warehouse. The floor was all granite, and I didn't understand it, but he disassembled the archway to the place and set him up in a pattern of six. And he was, I don't know what he was doing. I tell you, he told me that it was a just an experiment to see if we could make move the dark matter, which basically endless its time, and he wanted to see if he could move it. And we realized that things were shifting and shaping in different attitudes in the room. And that's about the last I seen it. Oh well, no, I tell you, I went back in, and we had a table that basically disintegrated, and then parts of it came back. We wasn't too sure what had happened, but I couldn't tell you exactly what's going on with that. But what he explained to me, it's like a color wheel. Now we break dark matter down. If like you're tuning, you remember the old color wheel tuners or the old harmonic tuners. Is what we're doing is using these electromagnetics that stimulate that dark matter and breaks them into patterns, our waves. So it's like taking your hand in front of a TV and you get tracers.
 
 [03:10:31] Art Bell:  
 Yeah, that sounds right. Actually, what you're describing sounds correct.

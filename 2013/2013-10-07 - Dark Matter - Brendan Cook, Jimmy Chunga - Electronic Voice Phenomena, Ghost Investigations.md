@@ -365,7 +365,7 @@ That's why I'm skeptical.
 Yeah, and I'm skeptical as well. It's just when it's in context like that, and it happens over and over, is where it's.
 
 [00:40:47] Jimmy Chunga:  
-The last time Brendan and I were together in the mausoleum, we were talking to a husband and wife couple, and we were standing next to their, to their vaults in the mausoleum, and we were getting intelligent responses. They were telling us their names. They were telling us the year and date that they did. You know, the exact date and year that they died. At one point, they had a couple. They had a picture of the couple on their vault as they were buried.
+The last time Brendan and I were together in the mausoleum, we were talking to a husband and wife couple, and we were standing next to their vaults in the mausoleum, and we were getting intelligent responses. They were telling us their names. They were telling us the year and date that they did. You know, the exact date and year that they died. At one point, they had a couple. They had a picture of the couple on their vault as they were buried.
 
 [00:41:15] Brendan Cook:  
 Yeah, where the vault is.
@@ -1854,7 +1854,7 @@ The Bram House is again. This is one of those rare times. You know, keep in mind
 And
 
 [02:07:37] Jimmy Chunga:  
-Yeah, and there was a lot of there was a lot of kind of dark ceremony going on in there, and they were dabbling in kind of you know I black magic sounds so corny, but they were dabbling in some pretty dark stuff. And it wasn't long after they started doing this sort of thing where they started having some real problems in the home, waking up with cuts on their bodies, waking up with scratches, deep scratches, not just you know scuffs and things like that, but but scratches or cuts or drawing blood.
+Yeah, and there was a lot of kind of dark ceremony going on in there, and they were dabbling in kind of you know I black magic sounds so corny, but they were dabbling in some pretty dark stuff. And it wasn't long after they started doing this sort of thing where they started having some real problems in the home, waking up with cuts on their bodies, waking up with scratches, deep scratches, not just you know scuffs and things like that, but but scratches or cuts or drawing blood.
 
 [02:08:11] Brendan Cook:  
 Well, and at one point their altar, because I mean I don't know enough about witchcraft I think but I guess they have an altar that they have to have in a certain position. They woke up one day and it was destroyed and thrown all over their living room.

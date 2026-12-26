@@ -1270,7 +1270,7 @@ Why? Did you say? To the country, he quoted a psalm: "Though I walk through the 
 Right, that was a pretty innocuous one, I think.
 
 [01:03:51] Caller 11 (Tony):  
-Well, but yet he and he puts himself, you know, he even used the word crusade in his speech. I'm just really really afraid of the you know the potential. Now we got to now we got to look for solutions.
+Well, but yet he and he puts himself, you know, he even used the word crusade in his speech. I'm just really really afraid of the you know the potential. Now we got to look for solutions.
 
 [01:04:04] Caller 10 (Brian):  
 We are afraid of the potential. Yes, but you're speaking as a reasonable person sitting in the lap of freedom. Yes, freedom to express those opinions.
@@ -2216,7 +2216,7 @@ Tried to give some kind of a scenario there for somebody.
 Okay, so there you are. Anyway, any response to that?
 
 [01:49:10] Caller 21 (Lauren):  
-Yes, I would. First of all, I would hope that in the long run that would turn out not to be true. I believe that we can prosecute this war without losing a lot of our civil liberties and a lot of our freedoms if we act in a if we act in a sensible way and a united way. And again, I just don't think we're going to be really worrying about that if we're dying of radiation sickness or breathing anthrax.
+Yes, I would. First of all, I would hope that in the long run that would turn out not to be true. I believe that we can prosecute this war without losing a lot of our civil liberties and a lot of our freedoms if we act in a sensible way and a united way. And again, I just don't think we're going to be really worrying about that if we're dying of radiation sickness or breathing anthrax.
 
 [01:49:36] Art Bell:  
 All right, listen. At this point, I've got to say thank you both of you, and I've got to move on. But thank you. Thank you. Right.

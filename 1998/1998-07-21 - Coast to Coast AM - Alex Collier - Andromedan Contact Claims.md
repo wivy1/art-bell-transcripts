@@ -475,7 +475,7 @@ Hey, what I wanted to talk about, you know, that fire on the ship.
 Ah, the Carnival lines. Right. Yes.
 
 [00:32:56] Caller 8 (John):  
-You know, I read something a while back on the on the Titanic, and I'm going to see if you can figure out what do you think they used. Maybe you do know it, but way back then for checking on, you know, fire detection. You got any clues to it? Ah, because I'll tell you what it is. I just I figure you probably can figure it out.
+You know, I read something a while back on the Titanic, and I'm going to see if you can figure out what do you think they used. Maybe you do know it, but way back then for checking on, you know, fire detection. You got any clues to it? Ah, because I'll tell you what it is. I just I figure you probably can figure it out.
 
 [00:33:16] Art Bell:  
 Somebody rang a bell. I don't know.
@@ -508,7 +508,7 @@ Yeah,
 But that's what they used back then.
 
 [00:33:46] Art Bell:  
-Well, what I found surprising about this Carnival Cruise Line story is that a number of passengers that I saw interviewed on CNN said, complained bitterly, and I don't blame them, that they saw coverage of the fire on TV in their in their cabins and weren't told about it by the crew.
+Well, what I found surprising about this Carnival Cruise Line story is that a number of passengers that I saw interviewed on CNN said, complained bitterly, and I don't blame them, that they saw coverage of the fire on TV in their cabins and weren't told about it by the crew.
 
 [00:34:06] Caller 8 (John):  
 I believe some of them called on their cell phones. Yeah, to tell them there was a fire. You know
@@ -517,7 +517,7 @@ I believe some of them called on their cell phones. Yeah, to tell them there was
 Exactly.
 
 [00:34:13] Caller 8 (John):  
-I was on a on a cruise at one time about ten years ago.
+I was on a cruise at one time about ten years ago.
 
 [00:34:16] Art Bell:  
 There is nothing more terrifying than fire at sea. I've been on a lot of cruises, and I can tell you, out in the middle of the ocean.
@@ -547,7 +547,7 @@ Well, this ship was completely the we were on it in January and its first was a 
 Really.
 
 [00:35:14] Caller 8 (John):  
-And when you got down to Freeport, they would be coming on with steel, and they'd be they would spend oh maybe four or five hours there and go right back to New York City. So they took whatever time they had with the with the nice weather to fix up the damage to reinforce it, and let me tell you, it was so rough that everybody, including the doctor, was throwing up. My wife and myself,
+And when you got down to Freeport, they would be coming on with steel, and they'd be they would spend oh maybe four or five hours there and go right back to New York City. So they took whatever time they had with the nice weather to fix up the damage to reinforce it, and let me tell you, it was so rough that everybody, including the doctor, was throwing up. My wife and myself,
 
 [00:35:40] Art Bell:  
 I've been very lucky. I've been in the North Atlantic on a number of big ships and really been rocking and rolling. You know, in the North Atlantic, you really get to rocking and rolling.
@@ -874,7 +874,7 @@ Yes, sir.
 People like Bob Lazar have talked about that. On the one side, people like Michio Kaku, a theoretical physicist at New York City University that I've interviewed many times, talks about that. What they say is that that would they think be possible, but would require enormous amounts of power.
 
 [01:09:30] Alex Collier:  
-Well, based on our concept of where energy and power comes from, yes. You know, we look at technology to create that type of energy. When in fact, you know, the Andromedans, like many of the other extraterrestrials who are far more advanced than we are technologically and, you know, spiritually. If you want to, if you want to use that expression, they use the energy that is available in every single atom, which permeates not only what we call third density, but fourth, fifth, sixth, seventh, eighth, ninth, and tenth, and as well as eleventh density. Okay. All right. You know, everybody has this concept that you know, fourth and fifth density. There's no physicality. In reality, Art, there is physicality.
+Well, based on our concept of where energy and power comes from, yes. You know, we look at technology to create that type of energy. When in fact, you know, the Andromedans, like many of the other extraterrestrials who are far more advanced than we are technologically and, you know, spiritually. If you want to use that expression, they use the energy that is available in every single atom, which permeates not only what we call third density, but fourth, fifth, sixth, seventh, eighth, ninth, and tenth, and as well as eleventh density. Okay. All right. You know, everybody has this concept that you know, fourth and fifth density. There's no physicality. In reality, Art, there is physicality.
 
 [01:10:19] Art Bell:  
 When you're talking about densities, are you talking about dimensions?

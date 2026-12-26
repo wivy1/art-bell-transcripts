@@ -1025,7 +1025,7 @@ And one thing will happen, one on top of the other.
 That's what she said. She said it's just gonna, it's gonna hit us, boom, boom, boom. There's gonna be an earthquake, a volcano erupt. It's just gonna be one thing right after the other. And she said that our country won't be destroyed from outer forces. It'll be destroyed from within with civil unrest after these things happen because people are gonna have to have food and they're not going to be able to get it and so they're gonna be fighting just to maintain their life. And I mean that seems very plausible. That's people are more violent now, and I think a lot of these kids. I agree with Lori. I think they're hopeless. I think they have no hope. They think nobody cares about them. Nobody loves them, and that's why there's all this violence.
 
 [01:30:57] Art Bell:  
-Well, children are also a lot more sensitive. Now they are. An awful lot of an awful lot of what we sense and know as children is left behind as we grow to be adults. We gain something, but we also lose something.
+Well, children are also a lot more sensitive. Now they are. An awful lot of what we sense and know as children is left behind as we grow to be adults. We gain something, but we also lose something.
 
 [01:31:15] Caller 4:  
 That's true, and I mean, my son's 17. My oldest one's 28, but they're a lot more savvy than I ever was at 17. Oh yes. I was dumb at 17.

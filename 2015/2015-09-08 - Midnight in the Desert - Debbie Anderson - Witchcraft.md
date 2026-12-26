@@ -1076,7 +1076,7 @@ It doesn't necessarily have to be that we have some dreadful character flaw that
 Many of us do.
 
 [01:18:39] Debbie Anderson:  
-Buddhists, well, yes, many of us do, and yes, but it's not it's not necessarily what it's about. It's about whatever lessons we've decided that we need to learn. And
+Buddhists, well, yes, many of us do, and yes, but it's not necessarily what it's about. It's about whatever lessons we've decided that we need to learn. And
 
 [01:18:53] Art Bell:  
 All right, but here's the problem with reincarnation. Since nobody has seemingly any sort of conscious memory of a prior life, how is a lesson learned or even remembered?
@@ -1789,7 +1789,7 @@ Oh yeah, this is Sushi Dog from Sacramento, California.
 Mm hmm.
 
 [01:50:51] Caller 13 (Sushi Dog):  
-Debbie, I want to I want to understand this Hey Kitty Kitty stuff a little bit better.
+Debbie, I want to understand this Hey Kitty Kitty stuff a little bit better.
 
 [01:50:57] Debbie Anderson:  
 Okay.

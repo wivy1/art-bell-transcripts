@@ -134,7 +134,7 @@ I was definitely awake.
 Definitely awake.
 
 [00:05:31] Lawrence Notts:  
-I just I just laid down, in three minutes of laying down, and I was definitely awake.
+I just laid down, in three minutes of laying down, and I was definitely awake.
 
 [00:05:37] Art Bell:  
 And what happened?
@@ -1094,7 +1094,7 @@ Yeah, I I that that's what I've just heard this last half hour, and so I'm a lit
 I'm sure one thing is, if you if you wondered whether the Bible was right or not, when something like that comes to messing with you, he won't have any trouble believing what the Bible tells you.
 
 [00:58:37] Art Bell:  
-All right, my friend, listen. I'll tell you what. I'm going to I'm going to give your number to somebody who can perhaps help you with your permission. I'll do that. All right. Okay. And you see about getting. Don't ever send me the original, but send me a copy of those videotapes. All right.
+All right, my friend, listen. I'll tell you what. I'm going to give your number to somebody who can perhaps help you with your permission. I'll do that. All right. Okay. And you see about getting. Don't ever send me the original, but send me a copy of those videotapes. All right.
 
 [00:58:59] Lawrence Notts:  
 Okay. You have to pay attention to particular things on to get to know what what it is and when it's coming up and stuff.
@@ -1202,7 +1202,7 @@ He would say they're demons. Now, what do you really think they are? Demons? Act
 Native Americans who have passed on have been disturbed and have unfinished business, and so they have not been stirred up into the ether, the gene pool mixed in and reborn. They are still a cluster of their original life form, their thoughts, their whole spirit. That almost as though we're still living in the flesh, but it isn't. It's not a demon. Demons and angels are terms that we assign through the centuries as we grapple with these unseen entities, these clusters of living people that are still left behind, even though they die. They have unfinished business.
 
 [01:09:36] Art Bell:  
-All right. So they're not going to fade away. All right. This man said, compasses would follow them around the room. The dog would chase them, the room would get cold. These things would lift his bed off the off the floor, bouncing it back and forth, grab him, gouge his eyes.
+All right. So they're not going to fade away. All right. This man said, compasses would follow them around the room. The dog would chase them, the room would get cold. These things would lift his bed off the floor, bouncing it back and forth, grab him, gouge his eyes.
 
 [01:09:56] Katia Romanoff:  
 Right. See, these are all like electromagnetic disturbances. They can be measured, just like the radio waves are invisible, but they're in your room right now, helping you listen to the program.
@@ -1502,7 +1502,7 @@ Well, we want to know.
 Yeah, really.
 
 [01:32:15] Katia Romanoff:  
-You need to go. You definitely. I would. What a what a case that would be.
+You need to go. You definitely. I would. What a case that would be.
 
 [01:32:20] Art Bell:  
 Yeah. Well, I guess the question the question really is, what would make somebody who's dreamt normally, in quotes, all their life, suddenly begin to dream in this utterly completely different mode?
@@ -2726,7 +2726,7 @@ Oh, is this Art Bell?
 It is. Yes.
 
 [02:53:08] Caller 7:  
-Hi. I have an answer for the guy who has the force on the on the land of the burial ground.
+Hi. I have an answer for the guy who has the force on the land of the burial ground.
 
 [02:53:15] Art Bell:  
 Native American. Yes.

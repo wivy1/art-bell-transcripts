@@ -1253,7 +1253,7 @@ Okay. I think of it as being pervasive, just like if you had a the handle of a s
 In other words, gravity's everywhere, always.
 
 [01:54:27] Caller 1:  
-Right, gravity is everywhere, always. Just like that handle, but you can move gravity sideways. Just like if you moved the handle of the sword, the blade would move from side to side, right? And that would be like the that would be like the gravity. So you have all these, you know, every little mass has its own pervasiveness of gravity.
+Right, gravity is everywhere, always. Just like that handle, but you can move gravity sideways. Just like if you moved the handle of the sword, the blade would move from side to side, right? And that would be like the gravity. So you have all these, you know, every little mass has its own pervasiveness of gravity.
 
 [01:54:50] Art Bell:  
 All right. Well, this man obviously took my question to heart and thought hard about it. Does he have a grasp on the way you think of gravity, John?

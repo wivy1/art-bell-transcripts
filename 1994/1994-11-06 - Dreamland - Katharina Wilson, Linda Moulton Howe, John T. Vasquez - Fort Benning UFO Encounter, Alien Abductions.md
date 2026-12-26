@@ -629,7 +629,7 @@ Well, that would describe many of us.
 [00:58:00] Katharina Wilson:  
 Yeah, yeah, but he, you know, he didn't, you know, I mean, he was nice, and he really helped me.
 
-And he also, we, what we did, what I did with him too, was he charted everything I ate for three months and how I felt. We charted my mood on a, on a daily basis, and he diagnosed me with severe PMS because it was just showing. I mean, I thought, well, gee, you know, what's this guy? You know, I didn't believe in PMS back then. I didn't believe that this was a real thing, and it just you know this is what my diagnosis was: low self-esteem and PMS. Okay.
+And he also, we, what we did, what I did with him too, was he charted everything I ate for three months and how I felt. We charted my mood on a daily basis, and he diagnosed me with severe PMS because it was just showing. I mean, I thought, well, gee, you know, what's this guy? You know, I didn't believe in PMS back then. I didn't believe that this was a real thing, and it just you know this is what my diagnosis was: low self-esteem and PMS. Okay.
 
 [00:58:37] Art Bell:  
 So-
@@ -796,7 +796,7 @@ Right.
 That's a little frightening, Katharina.
 
 [01:09:14] Katharina Wilson:  
-Well, it was very sad for me. I felt great sadness during the experience and the following couple of days. And I just hope that it was, you know, a volunteer thing. You know, for the for the gray. I thought, "I hope he volunteered to do that and was not forced."
+Well, it was very sad for me. I felt great sadness during the experience and the following couple of days. And I just hope that it was, you know, a volunteer thing. You know, for the gray. I thought, "I hope he volunteered to do that and was not forced."
 
 [01:09:32] Art Bell:  
 Well, I guess it occurs to me, wrong way, but if that was a human boy, Katharina, he in effect is now possessed.
@@ -1511,7 +1511,7 @@ I think that the most most important term, the most important phrase that you yo
 
 I believe that there is a possibility that some of the human beings interpreted an alien as an angel. I also think that there's a good chance that angels are angels, and so yes, I think maybe, you know, some of the interpretations in the Bible of angels might have been an extraterrestrial being.
 
-Some of the extraterrestrial beings we're hearing about, you know, light beings, white robes, they're floating, they're surrounded by white light, they come and they speak about God and the and the God force and wonderful positive messages. Who's to say that's not an angel? You know, and we're calling them extraterrestrials. So I don't know. I'm, you know, I'm not a scholar of the Bible. So I think that there is, you know, human interpretation.
+Some of the extraterrestrial beings we're hearing about, you know, light beings, white robes, they're floating, they're surrounded by white light, they come and they speak about God and the God force and wonderful positive messages. Who's to say that's not an angel? You know, and we're calling them extraterrestrials. So I don't know. I'm, you know, I'm not a scholar of the Bible. So I think that there is, you know, human interpretation.
 
 [01:53:36] Art Bell:  
 All right, on the toll-free line, you're on the air with Katharina Wilson. Hi.
@@ -1587,7 +1587,7 @@ You know, I don't lie in bed at night and say, "Okay, come get me. I'm in the mo
 I guess none of us know that.
 
 [01:59:59] Katharina Wilson:  
-If I knew, goodness, you know, I'd certainly, I'd certainly tell everybody.
+If I knew, goodness, you know, I'd certainly tell everybody.
 
 [02:00:04] Art Bell:  
 All right.

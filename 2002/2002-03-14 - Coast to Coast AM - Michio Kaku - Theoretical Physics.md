@@ -920,7 +920,7 @@ That was done at Emory University, Atlanta, Georgia, last year. So it is possibl
 Yikes!
 
 [01:01:49] Michio Kaku:  
-Again, the person had to learn like a baby. There's no, there's no manual for this.
+Again, the person had to learn like a baby. There's no manual for this.
 
 [01:01:54] Art Bell:  
 No, I haven't even read this to my audience yet. I have this story. It just broke, but but it's true. The person was able to actually control a cursor, as you would control a cursor with a mouse, but by thinking the cursor around.
@@ -995,7 +995,7 @@ Yeah.
 And it means that you're fully conscious, fully conscious during this process, because you half your thoughts are on the other side of the table. But eventually, your brain is transferred fully to the other side of the table, where there is a robot waiting, an empty robot with no brain.
 
 [01:05:04] Art Bell:  
-So then, kind of like the kind of like the computer in 2001, you would slowly begin singing nursery rhymes toward the end.
+So then, kind of like the computer in 2001, you would slowly begin singing nursery rhymes toward the end.
 
 [01:05:13] Michio Kaku:  
 Right, that was a neural network that was gradually disconnected.

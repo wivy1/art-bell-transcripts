@@ -202,7 +202,7 @@ The question is, if you see a light in the sky and it's maybe not earthly, where
 I agree.
 
 [00:21:33] Glenn Campbell:  
-The avenue that I approach is that if any of this is happening, the government certainly knows more than we do. The Air Force, for example, must have the cameras and the and the tracking ability to keep track of whatever is going through our atmosphere.
+The avenue that I approach is that if any of this is happening, the government certainly knows more than we do. The Air Force, for example, must have the cameras and the tracking ability to keep track of whatever is going through our atmosphere.
 
 [00:21:49] Art Bell:  
 But I take it no matter how hard you knocked on their door up there, I mean nobody came out in uniform and said, "Well, we the government are now ready to meet with you, Glenn Campbell, and we'll tell you what we know." That never happened.
@@ -451,7 +451,7 @@ Well, we've absorbed bigger things. I think like like world wars are certainly u
 Yes, but they're not upsetting to religious belief.
 
 [00:43:29] Glenn Campbell:  
-Well, I guess the my analogy would be to a distant an island kingdom that has had no contact with white gentle white, white people or with outside culture. And this culture, this this new explorers land on the on the shore of this island. It may be a traumatic experience, but the islanders do adjust, provided they're not overwhelmed by the invaders.
+Well, I guess the my analogy would be to a distant an island kingdom that has had no contact with white gentle white, white people or with outside culture. And this culture, this this new explorers land on the shore of this island. It may be a traumatic experience, but the islanders do adjust, provided they're not overwhelmed by the invaders.
 
 I don't... Nothing I see indicates that the aliens are in are evil in any way, are are out to take us over. They obviously, if they had that that intention, they would have done that long ago. They would have blown us out of the solar system.
 
@@ -608,7 +608,7 @@ Okay, the web address is I can I will give out this long address, but if anyone 
 Rather than giving the actual address, what I think that's a better way to go. Give us a keyword when you get to the web search.
 
 [00:56:35] Glenn Campbell:  
-Well, certainly you can search for UFOs. That will bring you to a major UFO page, and from there there are links to my page. This is the wonder of the of the World Wide Web. You don't have to remember these addresses.
+Well, certainly you can search for UFOs. That will bring you to a major UFO page, and from there there are links to my page. This is the wonder of the World Wide Web. You don't have to remember these addresses.
 
 [00:56:46] Art Bell:  
 Somewhere in your web address is Glenn Campbell or what?
@@ -736,7 +736,7 @@ Well, that's pretty strong.
 [01:02:57] Glenn Campbell:  
 But again, I talked to him just as another human being, I'm interested in the story. I'm interested in collecting the story, working out the details, and seeing how they mesh with other stories that I know.
 
-And I call this folklore. I call this collecting like you collect any an old rancher's story or anybody else's story. You want to understand the story first of all and collect as many details. He, like Lazar's story. It's a it's a story that's rich in details and it goes back to these crashes that these alleged UFO crashes that took place in the '40s and '50s.
+And I call this folklore. I call this collecting like you collect any an old rancher's story or anybody else's story. You want to understand the story first of all and collect as many details. He, like Lazar's story. It's a story that's rich in details and it goes back to these crashes that these alleged UFO crashes that took place in the '40s and '50s.
 
 [01:03:36] Art Bell:  
 Roswell, etc.
@@ -826,7 +826,7 @@ Oh, you're talking about the Aurora.
 Yeah. All right, that's a good one. What about it? Is the Aurora real?
 
 [01:07:19] Glenn Campbell:  
-Ah, there's another big UFO story. I don't know if it's real. What we're talking about is a hypersonic aircraft, presumably the fastest the world. Mach, anywhere from Mach 4 to Mach 7. That was supposedly under development by the by the Air Force to replace the SR-71, which was mysteriously retired earlier in the nineties.
+Ah, there's another big UFO story. I don't know if it's real. What we're talking about is a hypersonic aircraft, presumably the fastest the world. Mach, anywhere from Mach 4 to Mach 7. That was supposedly under development by the Air Force to replace the SR-71, which was mysteriously retired earlier in the nineties.
 
 The question is, does the government have such a plane? And to this day, I do not know. There was there was certainly a project in the works to build such a plane. Whether it got off the ground, whether it was flown at Groom Lake, I just don't know.
 
@@ -1040,7 +1040,7 @@ Well, this is standard logic, is what it is.
 All right, east of the Rockies, you're on the air with Glenn Campbell. Hi.
 
 [01:20:30] Caller 5:  
-Hi, Art. Hi, Glenn. I'd like to talk about the aliens because I'm pretty much convinced that the that the UFOs are either, you know, U.S. or maybe possibly Russian military planes. So in the Bible, in the Apocalypse of the Catholic Bible, Psalms, chapter, I mean, chapter 16.
+Hi, Art. Hi, Glenn. I'd like to talk about the aliens because I'm pretty much convinced that the UFOs are either, you know, U.S. or maybe possibly Russian military planes. So in the Bible, in the Apocalypse of the Catholic Bible, Psalms, chapter, I mean, chapter 16.
 
 [01:20:52] Art Bell:  
 No, no, no, no. We don't. No, no, no. Sorry, we don't allow that on this program. Thanks for the call. West of the Rockies, you're on the air with Glenn Campbell. Hi.

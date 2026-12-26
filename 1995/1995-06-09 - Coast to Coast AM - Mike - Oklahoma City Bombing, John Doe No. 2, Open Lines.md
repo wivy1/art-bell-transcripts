@@ -15,7 +15,7 @@ Dear Art, a lead story on Oklahoma City's KFOR News Channel Four tonight at ten 
 
 Well, that set off, as you might imagine, a firestorm of interest in the story on this program. Certainly, I got another fax saying essentially the same thing. Then we began trying to do what you do, verify the story through our program. Excuse me, news director at WKY, our affiliate WKY in Oklahoma City. We confirmed the essential details of the story that it was essentially as we had heard that it was reported. Then began a long questioning of why, in God's name, this story was not picked up by the parent network, by other networks and news outlets around the country. And for two days, we've been wallowing in that great mystery. Well, not that it's all going to be solved, but hang on, we've got a guest coming. A little more chronology.
 
-Earlier in the day, I spoke personally, called personally the manager of KFOR Television in Oklahoma City. Was very polite. Was very nice. In order to verify who I was, I faxed him a copy of my affiliate list, the 170 plus radio stations now online. Said I wanted an interview with a reporter very much. He said sounds interesting. Will proceed. I gave him my fax number, my phone number. Nothing. No response. Well, at least I don't think there has been a response. I may now have a response. I don't know. We'll get to that. Meantime, my network, hard at work up in from Oregon, also contacted the television station, spoke to several people at KFOR, and all of them, to the person, said, no, Jayna will not, under any circumstances, do an interview. At this point, what is a what is a mother to do? Well, a mother begins imagining all kinds of wild things, like it might be an FBI plant story. It might. It still might. I don't know.
+Earlier in the day, I spoke personally, called personally the manager of KFOR Television in Oklahoma City. Was very polite. Was very nice. In order to verify who I was, I faxed him a copy of my affiliate list, the 170 plus radio stations now online. Said I wanted an interview with a reporter very much. He said sounds interesting. Will proceed. I gave him my fax number, my phone number. Nothing. No response. Well, at least I don't think there has been a response. I may now have a response. I don't know. We'll get to that. Meantime, my network, hard at work up in from Oregon, also contacted the television station, spoke to several people at KFOR, and all of them, to the person, said, no, Jayna will not, under any circumstances, do an interview. At this point, what is a mother to do? Well, a mother begins imagining all kinds of wild things, like it might be an FBI plant story. It might. It still might. I don't know.
 
 Then tonight comes a fax. The following, according to KFOR Channel Four Television in Oklahoma City, they have identified John- excuse me. I'm reading another copy of one of the original faxes I got. This is the one that just came in. It's entitled "More on John Doe No. 2."
 
@@ -237,7 +237,7 @@ All right. So you worked on this story from that period until when it aired. Wha
 That was- no, sir. We've worked on it continually through today, but it did not first air Wednesday. It aired some time back. It's been a continuing series and updates as far as the as far as the programs and the stories.
 
 [00:19:24] Art Bell:  
-Well, there must have been something about the story on Wednesday that lit everybody's fire. Maybe it was a culmination, or maybe it just built to some sort of some sort of crescendo or something. But it was as though KFOR broke it the other day.
+Well, there must have been something about the story on Wednesday that lit everybody's fire. Maybe it was a culmination, or maybe it just built to some sort of crescendo or something. But it was as though KFOR broke it the other day.
 
 [00:19:40] Mike:  
 Well, yes, and I'll tell you where that came from. Of course, I do not- I'm not employed by KFOR. I'm not their employee. I'm speaking as their subcontractor, as myself, okay, as the investigator.
@@ -1481,7 +1481,7 @@ Fair to say, I definitely would not speculate on anything as far as that goes.
 All right, stay right where you are. Thirty more minutes, and we'll be done. Mike, a PI on the job in Oklahoma City, back in a moment.
 
 [01:51:27] Art Bell:  
-Good morning. My guest is a man named Mike, not his real name, a private investigator working, he says, with Jayna Davis on the crime story of the of the decade. There's no question about it. In a moment, we'll get back to him. He's putting a good closure on this week of talk radio. What a story it is!
+Good morning. My guest is a man named Mike, not his real name, a private investigator working, he says, with Jayna Davis on the crime story of the decade. There's no question about it. In a moment, we'll get back to him. He's putting a good closure on this week of talk radio. What a story it is!
 
 [01:52:46] Art Bell:  
 All right, back now to Oklahoma City, and Mike, are you there?
@@ -1499,7 +1499,7 @@ Correct. Correct.
 And right now, the truth, as your investigation has shown, is leading in a very, very different direction than anything any of us have thought for a long time now, and I think again that accounts for the reluctance on a lot of people's part to begin going down this path again. But your evidence seems strong.
 
 [01:53:24] Mike:  
-I tell you, it's beyond strong. It's as far as we're going on our investigation, Art. You just do the investigation and keep an unbiased, you know, objective view. And then, you know, after a day, you're looking and you're looking at all your sources. And as an investigator, I kind of I kind of have to step back once in a while and regroup in my thoughts and my thinking for this.
+I tell you, it's beyond strong. It's as far as we're going on our investigation, Art. You just do the investigation and keep an unbiased, you know, objective view. And then, you know, after a day, you're looking and you're looking at all your sources. And as an investigator, I kind of have to step back once in a while and regroup in my thoughts and my thinking for this.
 
 I just it's hard to imagine that if if this if our John Doe No. 2 lookalike ends up being arrested and charged for this and say ultimately convicted for this, I don't want to convict the man, but I'm you know, what who's to say? Then the just the scope and and the reality is just starting to set in. Not only with myself, but with Jayna Davis, because we've been able to source so many things on this that we have to catch ourselves and really grab on and realize that we're, you know, either way this goes, if it goes by the wayside, it was a hell of an investigation, and we were very thorough. Fine, if it goes the way, you know, it it looks to be going to me, then you know, I just can't imagine the scope,
 
@@ -2554,7 +2554,7 @@ Mm-hmm.
 Um.
 
 [02:50:33] Art Bell:  
-Well he's turned over they claim they've turned over all this information to the to the FBI. So,
+Well he's turned over they claim they've turned over all this information to the FBI. So,
 
 [02:50:41] Caller 29:  
 Well, I know two people-

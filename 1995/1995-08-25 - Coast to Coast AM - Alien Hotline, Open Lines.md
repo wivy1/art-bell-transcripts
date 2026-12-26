@@ -158,7 +158,7 @@ Oh, is that right?
 Oh yes, yes, yes. And everybody said, "Well, it doesn't have anything to do with it. The two things are not related." Do you believe? I'm not. I'm not sure. I believe that
 
 [00:25:37] Caller 2:  
-It happened right after. You know, I couldn't see them. They were falling in a in a diagonal. The minute I saw them out of sight, anyway, that's when the power failed, and I thought that was really strange.
+It happened right after. You know, I couldn't see them. They were falling in a diagonal. The minute I saw them out of sight, anyway, that's when the power failed, and I thought that was really strange.
 
 [00:25:51] Art Bell:  
 Well, it was, and there's still real. And you know, for all the newspaper stories and headlines and broadcasts, there was never any explanation for the power surge.
@@ -1264,7 +1264,7 @@ Well, now, now look, I'm all for a space program and for goals, but how's that g
 It's, it's not the only factor, but the idea that people don't see mankind as a whole achieving anything; they see mankind as a whole tearing itself apart. If they see mankind doing great things,
 
 [01:05:13] Art Bell:  
-You've got a very good point. I mean, we really are drifting as a, as a planet, as a nation. We're kind of drifting without goal, without a perceivable future. I mean, we're just sort of achieving life by the day.
+You've got a very good point. I mean, we really are drifting as a planet, as a nation. We're kind of drifting without goal, without a perceivable future. I mean, we're just sort of achieving life by the day.
 
 [01:05:28] Caller 16 (David):  
 Yeah, who wants to put up communication satellites? I want to live on the moon. I want to live on Mars.
@@ -3638,7 +3638,7 @@ Well, they've got the measurements of it. It's a perfect nine, 3.5 inches by the
 How?
 
 [02:44:13] Caller 42 (Bill):  
-Well, I'm not sure how, Art. I'm just, I'm just praying that maybe something, maybe some power can be derived from it and straighten everybody out. What do you think?
+Well, I'm not sure how, Art. I'm just praying that maybe something, maybe some power can be derived from it and straighten everybody out. What do you think?
 
 [02:44:23] Art Bell:  
 Well, I don't know what to think. Anything's possible, sir. I don't know what else to say. Maybe they've got it. Maybe they don't.
@@ -3990,7 +3990,7 @@ I don't know, Art. You know, I mean, average Joe Sixpack's got his head buried i
 No, no, he is not.
 
 [03:03:11] Caller 49 (Don):  
-You can sign that declaration on the internet electronically, and I'd encourage everybody to do so. We just we just have to do a lot more. You know, I mean, we need the answers. It's obvious something's going on.
+You can sign that declaration on the internet electronically, and I'd encourage everybody to do so. We just have to do a lot more. You know, I mean, we need the answers. It's obvious something's going on.
 
 [03:03:23] Art Bell:  
 Well, something is, and no, Congressman Schiff is not behind that.

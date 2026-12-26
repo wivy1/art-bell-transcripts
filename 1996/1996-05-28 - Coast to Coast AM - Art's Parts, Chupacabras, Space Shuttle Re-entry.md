@@ -106,7 +106,7 @@ I can remember a few months back, he made a prediction. He expected a major quak
 That's correct. Didn't happen. But remember now, that depended on the cycle of four earthquakes that he predicted completing, and they did not complete, and so there will be more cycles throughout this year.
 
 [00:27:03] Caller 2 (Brett):  
-I see. Is he is he putting any time on the on the big quake on the west coast?
+I see. Is he is he putting any time on the big quake on the west coast?
 
 [00:27:09] Art Bell:  
 We will have him on again, and we will ask. Other than that, I can't tell you.
@@ -529,7 +529,7 @@ Well, it's going to have to be more than a couple, so maybe you better try calli
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [00:44:36] Art Bell:  
-It certainly is. Good morning, everybody. Good to be back. Three days off. Rarely have I done that. It's almost weird coming back after three days. Dear Art, James McDougal, guilty, eighteen counts, and eighty four possible years in jail. Susan McDougal, four counts, a possible 17 years. Source, ABC Nightline. Now, if they know something, I mean, if you were James McDougal, not that he's going to spend 84 years in jail. I mean, the guy's already, you know, whatever, old. you still, you don't want to spend the rest of your natural life in jail, do you? And so, if a, if a DA or the federal equivalent of it, I guess actually Arkansas equivalent of it, says, look here, now, Jim, you don't have to go to jail for that long. All you've really got to do is tell us where this thing really goes. And if he's got any hot information, you know, he's going to lay it out then and there. So we will see. Right now, the perception of trouble at the White House is very strong, very strong, and I'm sure Bob Dole is quietly celebrating because he may have something to go on finally. East of the Rockies, you're on the air. Good morning.
+It certainly is. Good morning, everybody. Good to be back. Three days off. Rarely have I done that. It's almost weird coming back after three days. Dear Art, James McDougal, guilty, eighteen counts, and eighty four possible years in jail. Susan McDougal, four counts, a possible 17 years. Source, ABC Nightline. Now, if they know something, I mean, if you were James McDougal, not that he's going to spend 84 years in jail. I mean, the guy's already, you know, whatever, old. you still, you don't want to spend the rest of your natural life in jail, do you? And so, if a DA or the federal equivalent of it, I guess actually Arkansas equivalent of it, says, look here, now, Jim, you don't have to go to jail for that long. All you've really got to do is tell us where this thing really goes. And if he's got any hot information, you know, he's going to lay it out then and there. So we will see. Right now, the perception of trouble at the White House is very strong, very strong, and I'm sure Bob Dole is quietly celebrating because he may have something to go on finally. East of the Rockies, you're on the air. Good morning.
 
 [00:45:59] Caller 9:  
 Good morning. My question is is pertaining to your little creature.
@@ -690,7 +690,7 @@ It seems nowadays that the churches just aren't very charitable. Like here in Sa
 Okay, but let's think about this a little bit. If churches suddenly have got to begin paying property tax the way everybody else does, they're not going to have much money left to do charitable work. That means it's going to fall on the government to do.
 
 [00:51:32] Caller 11 (Mark):  
-Well, the churches in our in our neighborhood monopolize most of the wealth. They are purchasing for profit businesses and also massive amounts of real estate, which they turn into tax exempt church farms, and they practically monopolize most of the wealth in this valley.
+Well, the churches in our neighborhood monopolize most of the wealth. They are purchasing for profit businesses and also massive amounts of real estate, which they turn into tax exempt church farms, and they practically monopolize most of the wealth in this valley.
 
 [00:51:50] Art Bell:  
 I sense you're not active LDS.
@@ -720,7 +720,7 @@ Art, I was just wondering what ever happened with the parts, the space parts.
 Well, I just finished talking about that, sir.
 
 [00:53:51] Caller 12:  
-I know. I just I just turned it on. I heard that guy ask the question that got cut off, and I didn't. I missed it.
+I know. I just turned it on. I heard that guy ask the question that got cut off, and I didn't. I missed it.
 
 [00:53:58] Art Bell:  
 All right. Well, where are you, by the way?
@@ -1370,7 +1370,7 @@ The wampus cats.
 What is a wampus cat?
 
 [01:28:33] Caller 23:  
-Well, a wampus cat is a a ah well it ah you know in the in the swamps they're dangerous ah I've never seen one I don't know anybody that has ever seen one but I know several people that know people that have seen them.
+Well, a wampus cat is a a ah well it ah you know in the swamps they're dangerous ah I've never seen one I don't know anybody that has ever seen one but I know several people that know people that have seen them.
 
 [01:28:49] Art Bell:  
 Well, that's at best circumstantial evidence, and we've got better than circumstantial evidence with chupacabra. So, how is your mythical creature going to keep possibly a non-mythical creature from coming to Louisiana and enjoying some Cajun hemoglobin?
@@ -2412,7 +2412,7 @@ This is CBC.
 To enter the kingdom of Nye from east of the Rockies, call 1-800-825-5033. 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call 1-800-618-8255. 1-800-618-8255. This is Coast to Coast AM with Art Bell. It is on the CBC Radio Network.
 
 [02:06:44] Art Bell:  
-Thank you, Ross. That's Ross Mitchell. Good to be with you. Here's another advantage for people who stay up late at night. From Bryn Marie in San Francisco, and a good friend of mine up in San Jose, similar information. A reminder: fire up your transistor radio so you can make a quick dash outdoors at about 25 minutes to four this morning Pacific time. Why? Because the space shuttle is going to be making, if they're on schedule, a very rare seen descent over Northern California as it comes in for a landing in Florida. If all goes well, that means if they're on time, there should be a bright orangey light following a bright white arrow visible across the night sky. It will begin as kind of a fuzzy orange ball in the in the western sky, and all of a sudden, it will go flying across the sky. And if you're very lucky, and it's close, you'll hear a big sonic boom. Keep looking up. Bryn says she's going outside around 3:30 Pacific time, and we want you all to call in with reports. So we'll monitor this, and if they stay on schedule, something they do about half the time, it should be a dynamic re-entry. Wildcard line, you're on the air. Hello,
+Thank you, Ross. That's Ross Mitchell. Good to be with you. Here's another advantage for people who stay up late at night. From Bryn Marie in San Francisco, and a good friend of mine up in San Jose, similar information. A reminder: fire up your transistor radio so you can make a quick dash outdoors at about 25 minutes to four this morning Pacific time. Why? Because the space shuttle is going to be making, if they're on schedule, a very rare seen descent over Northern California as it comes in for a landing in Florida. If all goes well, that means if they're on time, there should be a bright orangey light following a bright white arrow visible across the night sky. It will begin as kind of a fuzzy orange ball in the western sky, and all of a sudden, it will go flying across the sky. And if you're very lucky, and it's close, you'll hear a big sonic boom. Keep looking up. Bryn says she's going outside around 3:30 Pacific time, and we want you all to call in with reports. So we'll monitor this, and if they stay on schedule, something they do about half the time, it should be a dynamic re-entry. Wildcard line, you're on the air. Hello,
 
 [02:08:13] Caller 39 (Charlie Liberal):  
 Charlie, liberal in California.
@@ -2772,7 +2772,7 @@ Then then you'll get there, and I'm sure she will, no matter what her skin color
 Well, they said that the neurologist said that apparently the way it was designed, the chopiness of the rhythm was a factor. That
 
 [02:23:49] Art Bell:  
-Well, that that depends on the fist, sir, that is delivering it. Thank you very much, but I don't buy into that for a second. That's bunk. There's plenty of black people out there have made 20 and 30 words a minute, so it just, it just isn't true. We'll be back. You're listening to the CBC Radio Network.
+Well, that that depends on the fist, sir, that is delivering it. Thank you very much, but I don't buy into that for a second. That's bunk. There's plenty of black people out there have made 20 and 30 words a minute, so it just isn't true. We'll be back. You're listening to the CBC Radio Network.
 
 [02:24:43] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
@@ -3455,7 +3455,7 @@ Huh? Negative?
 Huh? Yeah, negative. I mean, we haven't heard from him yet, so
 
 [02:57:29] Caller 53:  
-Yeah. Well, I mean, if he does, she's in Billings. It's kind of a horrible story. It's in the it's in the May twenty seven spotlight. I know it's not your favorite, but it was a sworn affidavit. Affidavit.
+Yeah. Well, I mean, if he does, she's in Billings. It's kind of a horrible story. It's in the May twenty seven spotlight. I know it's not your favorite, but it was a sworn affidavit. Affidavit.
 
 [02:57:41] Art Bell:  
 All right. Well, thank you. Yeah, she's talking about the supposed torture of her father, and while he was in custody, the supposed torture of her father. So, y'all, you know me. I'll interview anybody. So, if I, if there's one thing that I really do try to be, whether I agree with something or not, I try to be fair with regard to the interviews I do, and I will interview people that I radically disagree with. Believe me, West of the Rockies, you're on the air. Go. You're on the air.
@@ -3605,7 +3605,7 @@ Well, sir, all right. A very interesting premise, but I actually disagree with y
 Art Bell is taking calls on the Wild Card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [03:04:54] Art Bell:  
-All right, I'm getting information that the shuttle has begun to deorbit. Once that process has begun, she is coming down. The shuttle will be on time and will land on runway thirty three at the Kennedy Space Center. Landing will occur during what would have been orbit one sixty one at four oh nine a.m. visible. It should be visible. This really is going to be something to see. So, if you're in Northern California, Central Nevada, Utah, Colorado, New Mexico, Oklahoma, the Texas Panhandle, or Mississippi, you're going to want to go outside any minute now. Take a transistor with you, and you may get the show of a lifetime. This really is something. I saw one of the other shuttle reentries, and oh man, it was incredible. Absolutely incredible. It began as sort of an orange blur in the in the western sky, and the blur got bigger and bigger and bigger, and then it began to shoot across the sky, and there was this tremendous trail that it left in the very much pre-dawn time as we have right now, and of course at the altitude the shuttle is while it's in the west, particularly, it is reflecting sunlight and it's the damnedest thing you ever saw. So if you have a little bit of extra time in the next few minutes, you better get outside and watch for the shuttle. And I want some reports, particularly from California, when the people in California begin to see it. You know it's about time. So let me hold my west of the Rockies line open for shuttle reports only. California, Northern California shuttle reports. That number would be 1-800-618-8255, 1-800-618-8255. Only if you have a reported sighting on the shuttle. How's that? East of the Rockies, you're on the air. Hello.
+All right, I'm getting information that the shuttle has begun to deorbit. Once that process has begun, she is coming down. The shuttle will be on time and will land on runway thirty three at the Kennedy Space Center. Landing will occur during what would have been orbit one sixty one at four oh nine a.m. visible. It should be visible. This really is going to be something to see. So, if you're in Northern California, Central Nevada, Utah, Colorado, New Mexico, Oklahoma, the Texas Panhandle, or Mississippi, you're going to want to go outside any minute now. Take a transistor with you, and you may get the show of a lifetime. This really is something. I saw one of the other shuttle reentries, and oh man, it was incredible. Absolutely incredible. It began as sort of an orange blur in the western sky, and the blur got bigger and bigger and bigger, and then it began to shoot across the sky, and there was this tremendous trail that it left in the very much pre-dawn time as we have right now, and of course at the altitude the shuttle is while it's in the west, particularly, it is reflecting sunlight and it's the damnedest thing you ever saw. So if you have a little bit of extra time in the next few minutes, you better get outside and watch for the shuttle. And I want some reports, particularly from California, when the people in California begin to see it. You know it's about time. So let me hold my west of the Rockies line open for shuttle reports only. California, Northern California shuttle reports. That number would be 1-800-618-8255, 1-800-618-8255. Only if you have a reported sighting on the shuttle. How's that? East of the Rockies, you're on the air. Hello.
 
 [03:07:05] Caller 57 (Steve):  
 Art.
@@ -4122,7 +4122,7 @@ Yeah, sure.
 That's what I was thinking. I was trying to imagine what he would do. He's still sober.
 
 [03:24:02] Art Bell:  
-In fact, that's a that's a good question. Thank you. What do you think Bob Dole said in private about the convictions in Little Rock yesterday? What were his private comments? West of the Rockies. Whoops, would have been on the air. East of the Rockies, you're on the air. Hi.
+In fact, that's a good question. Thank you. What do you think Bob Dole said in private about the convictions in Little Rock yesterday? What were his private comments? West of the Rockies. Whoops, would have been on the air. East of the Rockies, you're on the air. Hi.
 
 [03:24:19] Caller 66 (Don):  
 Hi, Mr. Bell.

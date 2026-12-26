@@ -77,7 +77,7 @@ That's correct. You can say that until the likelihood on the horizon becomes-I u
 Yes.
 
 [00:11:03] Edward A. Dames:  
-And all of the participants in this project who worked this blind, they did not know what the target is the same way that we train. They sketched people sitting in front of a television. That's it. Not a winner of an election, and that is the way that the collective unconscious or the matrix. And by the way, we used that term long before the movie did. Told us that the that the outcome had not yet been determined as far as we're concerned.
+And all of the participants in this project who worked this blind, they did not know what the target is the same way that we train. They sketched people sitting in front of a television. That's it. Not a winner of an election, and that is the way that the collective unconscious or the matrix. And by the way, we used that term long before the movie did. Told us that the outcome had not yet been determined as far as we're concerned.
 
 [00:11:32] Art Bell:  
 Well, what was the what did that mean? People sitting in front of a TV, they were watching the election results.
@@ -191,7 +191,7 @@ That that's correct. But what are you profiting at? I mean, what does it get? Wh
 Can see that. Yeah, I can see that. That if you're if you were actually able to look into the future in that way, you would begin to look at life itself in a very different sort of way. In
 
 [00:23:03] Edward A. Dames:  
-A very different way. In a very different. This skill has changed my life very, very in a in a very profound way.
+A very different way. In a very different. This skill has changed my life very, very in a very profound way.
 
 [00:23:11] Art Bell:  
 I'm still not sure that you have come back whole. the same Ed Dames from having remote viewed Satan.
@@ -500,7 +500,7 @@ Yes, it's real. The Earth has a consciousness. One that we think that humans are
 Ed, there could be a planetary system somewhere, planets revolving about a sun, without evolved life upon them, that would would have a consciousness. Those worlds themselves would have a huge consciousness. Is that correct? Yes,
 
 [01:01:30] Edward A. Dames:  
-That's correct. Wow. As a system, as a system itself, as a living system. Yes. Now I wish I didn't have to say that. As a you know someone who managed scientists, some of the best scientists in the United States for many years on very big defense projects, that's not something I would want to say that sounds very scientific. But from my experiences in consciousness, as the as the vanguard of remote viewing in this last decade, I have to say that based upon our our our research and discoveries and use of remote viewing, that is in fact the case. Systems out there have consciousnesses all their own.
+That's correct. Wow. As a system, as a system itself, as a living system. Yes. Now I wish I didn't have to say that. As a you know someone who managed scientists, some of the best scientists in the United States for many years on very big defense projects, that's not something I would want to say that sounds very scientific. But from my experiences in consciousness, as the vanguard of remote viewing in this last decade, I have to say that based upon our our our research and discoveries and use of remote viewing, that is in fact the case. Systems out there have consciousnesses all their own.
 
 [01:02:11] Art Bell:  
 Well, the American native says and knows this, so I'm not surprised to hear you say it, Ed. Hold on, we'll be right back. Make a great holiday gift, and yes, we have Ed Dames in the newsletter as well, and the Somewhere in Time photographs. The brand new newsletter just got to me. Really cool, Ed. Welcome back, and I've got several questions that I know you're not going to be able to answer, but I want to finish up on the geophysical changes that we face in the very, very near term. A lot of people, Ed, are going to freak out about this kind of thing, and so what do you say to them?
@@ -587,7 +587,7 @@ Days. Yeah, it's. I mean, this is a confluence of events. There's really no util
 I know,
 
 [01:10:06] Edward A. Dames:  
-And I think it's about time we turn our attention to some positive things. That's what that's what I want to do to start this new millennium off. And we have we have in-house a real showstopper coming up. Oh, it's the grand prize of remote viewing, and we're going to go for it. A big treasure hunt, very significant treasure hunt, is what what what? It's our new millennium project. Well, well, yes. It's a it's a treasure hunt. We're in SciTech. We're going to put an X on a pinpoint location of one one of the big the grandest treasures in history.
+And I think it's about time we turn our attention to some positive things. That's what that's what I want to do to start this new millennium off. And we have we have in-house a real showstopper coming up. Oh, it's the grand prize of remote viewing, and we're going to go for it. A big treasure hunt, very significant treasure hunt, is what what what? It's our new millennium project. Well, well, yes. It's a treasure hunt. We're in SciTech. We're going to put an X on a pinpoint location of one one of the big the grandest treasures in history.
 
 [01:10:48] Art Bell:  
 Ah, and by that, I assume you don't mean a big chest filled with gold coins and trinkets.
@@ -764,7 +764,7 @@ Yes, very ancient. Anyway, these machines are let's say assigned to protect this
 So it's like an automated response.
 
 [01:26:39] Edward A. Dames:  
-Yes, yes it is. Uh huh. So now, what happened to the Russian Phobos 2 probe was this sand dollar type of vehicle that that is sitting in the sand and in Mars in that zone. When Phobos 2 passed overhead in its orbit, this sand dollar sentient rose up to greet it and physically came in contact with it and mangled it like an untrained bird dog would to a to a duck or something like that. Very much like that. So very Ray Bradbury ish, but unfortunately, that's what the entire military team came up with when we targeted that area. There
+Yes, yes it is. Uh huh. So now, what happened to the Russian Phobos 2 probe was this sand dollar type of vehicle that that is sitting in the sand and in Mars in that zone. When Phobos 2 passed overhead in its orbit, this sand dollar sentient rose up to greet it and physically came in contact with it and mangled it like an untrained bird dog would to a duck or something like that. Very much like that. So very Ray Bradbury ish, but unfortunately, that's what the entire military team came up with when we targeted that area. There
 
 [01:27:25] Art Bell:  
 You are, caller.
@@ -874,7 +874,7 @@ Really?
 [01:35:10] Edward A. Dames:  
 Yeah.
 
-There's. I've mentioned before that the first use of a nuclear weapon in anger will be North Korea, but there's a second use. There's a second incident that is actually an attack against a nuclear reactor, so it would be tantamount to a bomb in place. It's not a it's not a nuclear weapon, but the effects in terms of fallout are are the same. But I really don't want to go into that.
+There's. I've mentioned before that the first use of a nuclear weapon in anger will be North Korea, but there's a second use. There's a second incident that is actually an attack against a nuclear reactor, so it would be tantamount to a bomb in place. It's not a nuclear weapon, but the effects in terms of fallout are are the same. But I really don't want to go into that.
 
 [01:35:39] Art Bell:  
 All right, Wildcard Line, you're on the air with Major Ed Dames.
@@ -946,7 +946,7 @@ Yeah, yeah. Okay, and and what about it? And the guy asked about whether NASA wa
 Well, not exactly. I think Ed more or less said no, but his comment about NASA was that he had never seen such arrogance. Is is that about right, Ed?
 
 [01:38:29] Edward A. Dames:  
-Here's the picture. Remember, I mentioned about the Soviets. They had additional photos that they did not release to the public. They're aware of this other vehicle. I'll call a vehicle this object that rose up from the from the surface of Mars. The thing that flashed that particle beam into the Phobos two spacecraft was in orbit around Mars. It was a long cylindrical vehicle, cylindrical object. The thing that rose up from the surface of Mars was a sand dollar shape, very large, maybe uh 20 meters across sand dollar shaped object uh the russians have had photos of that and they communicated these ideas uh to nasa now put yourself in a position of a nasa scientist or administrator what would you do nothing what can you do what would you think would you go to the american people and say well the russians said this or they have this photography and you know you there's nothing nothing that you would do. But they just keep on keeping on.
+Here's the picture. Remember, I mentioned about the Soviets. They had additional photos that they did not release to the public. They're aware of this other vehicle. I'll call a vehicle this object that rose up from the surface of Mars. The thing that flashed that particle beam into the Phobos two spacecraft was in orbit around Mars. It was a long cylindrical vehicle, cylindrical object. The thing that rose up from the surface of Mars was a sand dollar shape, very large, maybe uh 20 meters across sand dollar shaped object uh the russians have had photos of that and they communicated these ideas uh to nasa now put yourself in a position of a nasa scientist or administrator what would you do nothing what can you do what would you think would you go to the american people and say well the russians said this or they have this photography and you know you there's nothing nothing that you would do. But they just keep on keeping on.
 
 [01:39:33] Art Bell:  
 Yeah, but obviously somebody then at NASA knows something more.
@@ -1002,7 +1002,7 @@ I hold it, Art. I took a look at that down and dirty at that gyre object. Oh. It
 Really? Yeah.
 
 [01:44:42] Edward A. Dames:  
-So it's not. It's not anything else. You know, the Australian Outback is an impact zone for a lot of tests. For instance, you're familiar with bunker busters. Oh yes. Well, you know there are nuclear bunker busters. Did you know that? No. Think of a warhead that has to go down into the earth. You know there are command posts in certain parts of the world that are a mile deep. Sure. How do you get at them? Well, you build a warhead that can penetrate earth through a through a whole bunch of granite, thousands of feet of granite before it explodes. Now, where do you think we
+So it's not. It's not anything else. You know, the Australian Outback is an impact zone for a lot of tests. For instance, you're familiar with bunker busters. Oh yes. Well, you know there are nuclear bunker busters. Did you know that? No. Think of a warhead that has to go down into the earth. You know there are command posts in certain parts of the world that are a mile deep. Sure. How do you get at them? Well, you build a warhead that can penetrate earth through a whole bunch of granite, thousands of feet of granite before it explodes. Now, where do you think we
 
 [01:45:23] Art Bell:  
 Test those? Australia.
@@ -1014,7 +1014,7 @@ You got it.
 I didn't know that.
 
 [01:45:26] Edward A. Dames:  
-Got that through no peewing. All right. The reason why was because it was a enigmatic seismic event there once, and seismologists from around the world could not figure out what kind of thing this was. That's what it was. It was the it was the impact of one of these devices that was being tested.
+Got that through no peewing. All right. The reason why was because it was a enigmatic seismic event there once, and seismologists from around the world could not figure out what kind of thing this was. That's what it was. It was the impact of one of these devices that was being tested.
 
 [01:45:44] Art Bell:  
 God, we're idiots. All right, here’s the fax. “Hi, Art. Sorry for the interruption, but I'd like to have a response to this. A couple of years ago, after several days of brainstorming over some of the alleged Martian artifacts, I finally threw in the towel and went to bed, still obsessing. When that twilight state finally started to steal over me, I seemed to see a large, dark space. Comparatively speaking, it was to the space shuttle hangar as that edifice is to an outhouse. Hanging suspended under a truncated funnel-shaped roof is a huge black, a blue-black ball shape, not connected to anything that I can see. In the entrance to the chamber is a pedestal, triangular in shape, made of glass or some clear crystal, with a beveled face tilted at thirty odd degrees. This turned toward the entrance. There's much more, but due to time constraints, I declined to go any further. Could you ask Ed if he has seen anything like this?”
@@ -1050,7 +1050,7 @@ Thanks. Good morning, Art. And oh, I'm so glad I got through, Major Dames. I've 
 All right, all right. All right, that's a clear question, and I think we've dealt with it before. The question really is: Does a natural psychic ability predispose one to be a better remote viewer?
 
 [01:49:05] Edward A. Dames:  
-If they follow the protocols that I have established for these tapes, the same ones that I use to teach the military team, if the natural does that, they can become instead of just a professional an all star. But I have found my experience as a teacher. I've been teaching this since 1983. Is that naturals? They they have to unlearn what they think they know to be good, and that's difficult for many of them to do. They, you know, they've had these experiences. They've grown to trust them, and but many times they've been wrong, as as often as not. So naturals can have a hard time with the with the very rigorous structure that remote readers use. I was a psychic as a rock. I had no psychic ability whatsoever. Now I'm damn good because I've been doing this a long time. But naturals who maintain the same type of rigor can far exceed what what I could do. But they've got to be able to toe the line.
+If they follow the protocols that I have established for these tapes, the same ones that I use to teach the military team, if the natural does that, they can become instead of just a professional an all star. But I have found my experience as a teacher. I've been teaching this since 1983. Is that naturals? They they have to unlearn what they think they know to be good, and that's difficult for many of them to do. They, you know, they've had these experiences. They've grown to trust them, and but many times they've been wrong, as as often as not. So naturals can have a hard time with the very rigorous structure that remote readers use. I was a psychic as a rock. I had no psychic ability whatsoever. Now I'm damn good because I've been doing this a long time. But naturals who maintain the same type of rigor can far exceed what what I could do. But they've got to be able to toe the line.
 
 [01:50:13] Art Bell:  
 I talked not long ago, and he is going to come on the program pretty soon.
@@ -1095,7 +1095,7 @@ Now, why did you ask that? I'm curious as to why you even asked
 That. I look at that. Well, what prompted that? It was just in the back of my mind. I came across a website quite a while before that, and it kind of lodged in my mind, and it just you know was pushed out or came out. I don't know. It's nothing I really planned, but hey, maybe if we mention something. So maybe that was precognitive in nature. You
 
 [01:52:29] Edward A. Dames:  
-Ask the question. They are unconscious. It's like it's like an iceberg, where our conscious awareness, the the one that you're using right now, that part of your brain to listen to me and focus on what I'm saying, is only the tip of the iceberg. Our unconscious mind is all that surface area that that both the surface and the bulk below the liminal gate, and that is extremely knowledgeable about many many things. Very very powerful. So we think we know a lot, but the unconscious portion of our mind is really the powerful one, and to be able to utilize that is what we teach people how to do.
+Ask the question. They are unconscious. It's like an iceberg, where our conscious awareness, the the one that you're using right now, that part of your brain to listen to me and focus on what I'm saying, is only the tip of the iceberg. Our unconscious mind is all that surface area that that both the surface and the bulk below the liminal gate, and that is extremely knowledgeable about many many things. Very very powerful. So we think we know a lot, but the unconscious portion of our mind is really the powerful one, and to be able to utilize that is what we teach people how to do.
 
 [01:53:10] Caller 8 (Tim):  
 Or yeah, sure. Or perhaps what's that old saying? Ask and Yeah, exactly.

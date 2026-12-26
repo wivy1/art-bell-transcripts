@@ -2500,7 +2500,7 @@ Well, it seems to me that if someone got a baby that is eighth in the eighth mon
 Yeah, but suppose your wife had a sudden heart condition, and that she couldn't withstand there was a 40, 50, 60% chance that she could not withstand the trauma of a C-section. Then what?
 
 [02:36:40] Caller 27:  
-Well, how why would she be able to withstand the trauma of a of a partial birth abortion?
+Well, how why would she be able to withstand the trauma of a partial birth abortion?
 
 [02:36:45] Art Bell:  
 I'm not saying she would. Yeah, I'm not saying she would. I I really
@@ -2719,7 +2719,7 @@ Well, think of this. I think God is screaming at us. You might appreciate this.
 Kill all girls.
 
 [02:47:56] Caller 30:  
-What that is what abortion will lead to. You, if you get homosexuals up there, they might want to kill the women. If you get lesbians up there, they may want to kill the baby boys, just like they did in the Bible. And I think my solution to homelessness is in the Bible. I think it's Exodus two verse two or something like that. What happened was when the when the midwives refused to kill the boy babies, like Pharaoh said, it said God remembered and built them houses.
+What that is what abortion will lead to. You, if you get homosexuals up there, they might want to kill the women. If you get lesbians up there, they may want to kill the baby boys, just like they did in the Bible. And I think my solution to homelessness is in the Bible. I think it's Exodus two verse two or something like that. What happened was when the midwives refused to kill the boy babies, like Pharaoh said, it said God remembered and built them houses.
 
 [02:48:27] Art Bell:  
 I think though that the manufacturer in this case, thank you, was not intending it in the in the in the way that you're thinking. You know, before you discover girls as a desirable presence on earth, when you're young, kill all girls or kill all boys is sort of a thing that young people have in their head. You know, it's not they don't really mean it. It's just like girls, yuck. Now I do remember a time in my life, very early on, when when I felt that way. Girls, all girls, yuck. Girls were just yucky, icky, and I think that's the spirit in which they meant that. I don't think it was any deeper than that, and so they just put it on there, I think, for fun. And I don't take it to mean anything deeper than that or more sinister than that. You remember that when you were young, don't you remember? Then I'm trying to remember when I changed my mind about that. I think that it was about. I think that it was between eleven and twelve. I began to form a very different attitude about women, and that one stuck with me to the present day. Indeed. East of the Rockies, you're on the air. Hello.

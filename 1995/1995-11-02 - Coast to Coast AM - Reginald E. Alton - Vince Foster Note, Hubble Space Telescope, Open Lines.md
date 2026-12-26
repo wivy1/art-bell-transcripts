@@ -271,7 +271,7 @@ Well, it's a pleasure to have had you on the show.
 Well, thank you very much.
 
 [00:33:20] Art Bell:  
-And you take care. Yeah, I looked at that situation with the, with the school bus, and they, they probably had no choice. And as I say, if you do something like that, you pretty well expect to get shot. You don't do that to children, disadvantaged or any other children. You hop on a school bus, threaten, blow it up. You're going to get shot, and I would say deservedly so.
+And you take care. Yeah, I looked at that situation with the school bus, and they, they probably had no choice. And as I say, if you do something like that, you pretty well expect to get shot. You don't do that to children, disadvantaged or any other children. You hop on a school bus, threaten, blow it up. You're going to get shot, and I would say deservedly so.
 
 [00:34:13] Art Bell:  
 On the first time caller line, you're on the air. Hi. Oh, I can barely hear you.
@@ -1369,7 +1369,7 @@ I suppose you wear gloves.
 Now, I would like to ask you this,
 
 [01:33:34] Reginald E. Alton:  
-Which is odd - an odd thing for Foster to do if he tore up this manuscript before it suddenly appeared a week late. I believe a, I believe a briefcase was searched after three days, which alone is a bit late to search something after a violent death, a suicide, an alleged suicide. Then it was searched again about several days later. Then all of a sudden, these little bits were found.
+Which is odd - an odd thing for Foster to do if he tore up this manuscript before it suddenly appeared a week late. I believe a briefcase was searched after three days, which alone is a bit late to search something after a violent death, a suicide, an alleged suicide. Then it was searched again about several days later. Then all of a sudden, these little bits were found.
 
 [01:34:02] Art Bell:  
 Now there you are. Was it possible, or is it possible for you as a handwriting expert to determine whether this was done slowly and deliberately, or whether it was a rather fast attempt at a forgery? Is, is it possible?
@@ -1579,7 +1579,7 @@ Yeah, it could wait.
 All right, thank you. I appreciate it. I mean, I, I, you know, it's kind of open to everything. But if I get going with ghost stories, I won't be able to stop it. You know what I mean?
 
 [01:50:22] Caller 17:  
-I know. Hey, you have a, you have a Kenwood eight thirty.
+I know. Hey, you have a Kenwood eight thirty.
 
 [01:50:26] Art Bell:  
 I do.

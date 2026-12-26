@@ -1946,7 +1946,7 @@ Yes.
 How did they have dust when you know when you had a you know a rocket ship just landed there?
 
 [02:28:20] Art Bell:  
-Well, it was a it was a very thin coating of very fine granulated dust. I understand.
+Well, it was a very thin coating of very fine granulated dust. I understand.
 
 [02:28:30] Caller 13 (Gene):  
 Is that right?

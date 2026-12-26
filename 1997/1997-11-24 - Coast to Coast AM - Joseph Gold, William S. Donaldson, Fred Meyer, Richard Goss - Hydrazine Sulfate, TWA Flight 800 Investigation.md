@@ -707,7 +707,7 @@ And you can light the matches, and you can just slowly immerse the lit match int
 A slow fire.
 
 [01:30:53] William S. Donaldson:  
-Yeah. In other words, and this is the this is really what the aviation fuels manual tells you when you get into the technical side, and I don't want to I don't want to go too far afield there, but the bottom line is this: what I discovered is that the temperatures, the normal operating temperatures of that fuel in that aircraft, and remember at the altitude that it that was at, the temperature was 21 degrees Fahrenheit.
+Yeah. In other words, and this is the this is really what the aviation fuels manual tells you when you get into the technical side, and I don't want to go too far afield there, but the bottom line is this: what I discovered is that the temperatures, the normal operating temperatures of that fuel in that aircraft, and remember at the altitude that it that was at, the temperature was 21 degrees Fahrenheit.
 
 [01:31:18] Art Bell:  
 Understood.

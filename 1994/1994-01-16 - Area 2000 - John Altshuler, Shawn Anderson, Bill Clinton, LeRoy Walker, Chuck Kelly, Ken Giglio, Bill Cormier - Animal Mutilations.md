@@ -367,7 +367,7 @@ Well, I have to consider. Yes.
 Is this or both of these areas, in your view, the animal mutilations and the human abductions? Are they both continuing valid areas of inquiry with regard to the possibility of connection to UFOs? Or, in other words, have there been obviously you reached no firm conclusions or none you're willing to talk about? Will you continue this research?
 
 [00:41:14] John Altshuler:  
-I plan to continue the research, and I. What I really have pointed out earlier is that I am allowing people, the audience, you and others, to reach your own conclusion regarding the relationship between these events and the possibility of unknown factors, including UFO factors. I'm not I'm not expressing my own conclusions in this regard. That those are mine, and should not be.
+I plan to continue the research, and I. What I really have pointed out earlier is that I am allowing people, the audience, you and others, to reach your own conclusion regarding the relationship between these events and the possibility of unknown factors, including UFO factors. I'm not expressing my own conclusions in this regard. That those are mine, and should not be.
 
 [00:41:57] Art Bell:  
 All right. Yeah. Yeah. Let me try this angle of attack. In the investigations that you've done of animal mutilations, how frequently have there been connected observations or reports of UFO activity?
@@ -384,7 +384,7 @@ That's a high percentage.
 Are you saying very high? Yes.
 
 [00:43:02] Art Bell:  
-I'm trying to decide where to go from here with you. I guess I will go here. A related field, doctor, is this crop circle phenomenon. And in that phenomenon, a number of researchers are discovering molecular changes in the in the crops that have been bent down in these crop circles, associated with high heat, which they speculate may be produced by microwave energy, and or that they are able to nearly or closely duplicate with microwave energy. Is there any indication at all that that the sort of cuts that have been made or high heat that's been applied to the animals is of the same nature?
+I'm trying to decide where to go from here with you. I guess I will go here. A related field, doctor, is this crop circle phenomenon. And in that phenomenon, a number of researchers are discovering molecular changes in the crops that have been bent down in these crop circles, associated with high heat, which they speculate may be produced by microwave energy, and or that they are able to nearly or closely duplicate with microwave energy. Is there any indication at all that that the sort of cuts that have been made or high heat that's been applied to the animals is of the same nature?
 
 [00:43:58] John Altshuler:  
 Now, you've obviously been doing some reading. The answer is again very difficult, and I can tell you very quickly why. If you take tissue that is alive in any animal, be it a cat, a dog, a human, a horse, a pig, doesn't really matter. The changes that occur in the tissue due to heat are virtually the same.
@@ -591,7 +591,7 @@ From Jackie Gaughan's Plaza downtown, this is KDWN Las Vegas.
 It is on a Sunday evening. This is Area 2000. You're listening to Dr. Altshuler from Colorado, who's done a number of examinations. We're going to find out just how many right now of mutilated animals. Doctor, I've been remiss in not asking. In the years that you have become active, I presume since 1989, in contact by Linda Moulton Howe, how many of these mutilations have you encountered? Have you examined?
 
 [01:05:09] John Altshuler:  
-I think somewhere in the in the 30 range. I haven't really made a count, but it's somewhere in there, thirty to forty.
+I think somewhere in the 30 range. I haven't really made a count, but it's somewhere in there, thirty to forty.
 
 [01:05:16] Art Bell:  
 Thirty to forty. The most common aspect of them is the is the heat or the type of incision or the missing blood, and that that's the most common thread that runs through them.
@@ -697,7 +697,7 @@ And finally, if you have never called the program at all, you are of course welc
 My guest is Dr. Altshuler, and he's in Colorado. And if you would like to ask a question, we are at your disposal. Wildcard line three, you're on the air with Dr. Altshuler.
 
 [01:12:17] Caller 1:  
-Yes, I'm particularly interested in whether there's a signature to the to the cooking of the blood, the burn marks, the cutting tools that might have been used in all of the earthly technology. Whatever tools are used, I would assume would have some kind of signature. Could you comment on that, please?
+Yes, I'm particularly interested in whether there's a signature to the cooking of the blood, the burn marks, the cutting tools that might have been used in all of the earthly technology. Whatever tools are used, I would assume would have some kind of signature. Could you comment on that, please?
 
 [01:12:40] Art Bell:  
 All right.
@@ -830,7 +830,7 @@ All right. It's off. All right, good. Go ahead.
 Yes, my question, the doctor is, under hypnosis, did he discover that any persons or agencies who may have influenced his decision to remain silent, too, have you been ever contacted by the MIB? Thank you.
 
 [01:20:35] Art Bell:  
-All right, thank you. The first question I like. Was there anything in the in the hypnosis sessions, doctor, that you went through that would indicate any outside influence?
+All right, thank you. The first question I like. Was there anything in the hypnosis sessions, doctor, that you went through that would indicate any outside influence?
 
 [01:20:51] John Altshuler:  
 Not really. I let the. Well, I will just tell you very briefly that that I've I've had really three episodes that have been fairly widely set apart in terms of time over the last four years. And I needn't really tell you who the hypnotherapists were, but I know that you recognize the names if I were to say them.

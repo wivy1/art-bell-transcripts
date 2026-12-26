@@ -1898,7 +1898,7 @@ Every scientific study that's been made anthropologically or physiologically of 
 Well, not everyone. Maybe you are. There have been a few, and I question the methods that they used in some of them.
 
 [02:16:34] Caller 12:  
-Well, I'll give you the I'll give you the reasons for this. If you look at a carnivore has a very short digestive tract. A carnivore produces a highly potent hydrochloric acid. In order to digest the meat, to break it down, the we being frugivores, we produce a very weak hydrochloric acid. Our digestive system is long and convoluted.
+Well, I'll give you the reasons for this. If you look at a carnivore has a very short digestive tract. A carnivore produces a highly potent hydrochloric acid. In order to digest the meat, to break it down, the we being frugivores, we produce a very weak hydrochloric acid. Our digestive system is long and convoluted.
 
 [02:17:13] Art Bell:  
 I am not a frugivore.

@@ -1574,7 +1574,7 @@ Yeah. Well, in principle, if you have the power to access these higher dimension
 That we might not notice stepping on an anthill.
 
 [02:12:26] Michio Kaku:  
-That's right. Or if you know, think of an of an ant and an anthill wondering if there's intelligent life in the forest, and just next to them, people are having a picnic, and they communicate at different frequencies. They live in two different universes, and the ants conclude that they're alone.
+That's right. Or if you know, think of an ant and an anthill wondering if there's intelligent life in the forest, and just next to them, people are having a picnic, and they communicate at different frequencies. They live in two different universes, and the ants conclude that they're alone.
 
 [02:12:43] Art Bell:  
 By the way, doctor, speaking of frequencies and ants and all the rest of it, there was a big recent controversy when the BBC, well-respected BBC,

@@ -767,7 +767,7 @@ Well, that's probably it. Could be it.
 Could be. You know, I was observing them when they didn't exist, but I was just wondering where Area 51 was.
 
 [01:04:59] George Knapp:  
-It's on the other side of the of the test site range. It's east east of Tonopah.
+It's on the other side of the test site range. It's east east of Tonopah.
 
 [01:05:04] Caller 4 (Ed):  
 It's east of Tonopah. Is it as far north as Tonopah?

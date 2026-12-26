@@ -209,7 +209,7 @@ Whew! So that's close. That's a close encounter, all right. Then the movie, Trav
 [00:08:14] Travis Walton:  
 Yeah, I was thinking that this thing was just going to zip off and be gone.
 
-You know the way it is when you catch sight of a, of a wild animal in the woods. You know you're just going to glimpse it and it's going to be gone. And so I was in a hurry to get up to it before it left. But-
+You know the way it is when you catch sight of a wild animal in the woods. You know you're just going to glimpse it and it's going to be gone. And so I was in a hurry to get up to it before it left. But-
 
 [00:08:32] Art Bell:  
 Here's where I've got to stop you for a second, Travis.
@@ -306,7 +306,7 @@ The thing that hit Travis, whatever it was, was so powerful that it blew him bac
 Wow. And Travis, is that where your immediate memory ends? In other words, were you out cold?
 
 [00:12:36] Travis Walton:  
-Yeah, I just, I just kind of felt a numbing sort of a shock, but, but it was just- I was out instantly.
+Yeah, I just kind of felt a numbing sort of a shock, but, but it was just- I was out instantly.
 
 [00:12:43] Art Bell:  
 Out instantly. All right, then at this point we shift back to you, Mike. There he is, laying on the ground. Looks like he's been blown up by something, and that's when the panic hit the fan, I guess, with you guys. At least that's what- the way they showed it in the movie, and I can imagine that's the way it was. What did you guys think?
@@ -628,7 +628,7 @@ That was done several times in the movie because the movie involved a lot more c
 Well, there was one point there where I guess just before the the law arrived, you said, "Look, we're going to stick with our story," or somebody said, "We're going to stick with our story." Was there a general agreement to do that?
 
 [00:30:17] Mike Rogers:  
-Well, it's funny. I think the movie was trying to play kind of a murder mystery type of thing to the to the audience.
+Well, it's funny. I think the movie was trying to play kind of a murder mystery type of thing to the audience.
 
 [00:30:25] Art Bell:  
 Oh.
@@ -928,7 +928,7 @@ Ooh, that's a big process.
 Yeah, the examiner really went through a day there.
 
 [00:48:01] Art Bell:  
-And then they kind of at the at the end of that day they said, well, everybody seemed to be telling the truth, and there was one inconclusive. Would you say was Dalis? I want to clear something up about Dalis. Before we go on, Travis, Dalis had a cut on his hand.
+And then they kind of at the end of that day they said, well, everybody seemed to be telling the truth, and there was one inconclusive. Would you say was Dalis? I want to clear something up about Dalis. Before we go on, Travis, Dalis had a cut on his hand.
 
 [00:48:15] Travis Walton:  
 No.
@@ -1783,7 +1783,7 @@ Well, I work at not letting it. You know, when somebody brings it up, I never br
 I can't blame you. Are are the two of you now close? Would you would you both say you're close since it or what?
 
 [01:31:12] Travis Walton:  
-Well, we were we were close, you know, prior to the incident, and, you know, we had a falling out in the in the interim, but we've kind of passed things up, and we're getting, you know, to where we more like it was before.
+Well, we were we were close, you know, prior to the incident, and, you know, we had a falling out in the interim, but we've kind of passed things up, and we're getting, you know, to where we more like it was before.
 
 [01:31:28] Art Bell:  
 Were you really close friends?

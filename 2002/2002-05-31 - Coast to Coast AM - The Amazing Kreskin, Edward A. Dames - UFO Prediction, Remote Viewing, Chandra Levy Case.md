@@ -179,7 +179,7 @@ Well, yeah.
 I just want to phone and say that I'm getting a certain amount of shaking going on here.
 
 [00:20:34] Art Bell:  
-What kind of what kind of shaking?
+What kind of shaking?
 
 [00:20:36] Caller 1:  
 Every time that from my I get this thing, the bottom of my spine right up to the top of my head, it starts shaking.
@@ -221,7 +221,7 @@ I had Kreskin on.
 Yeah, you had him on.
 
 [00:21:27] Art Bell:  
-Yeah. Now he's going to name the date. Now he's going to name the date and the and the time.
+Yeah. Now he's going to name the date. Now he's going to name the date and the time.
 
 [00:21:33] Caller 1:  
 Yeah. Well, what day did he say? Like four days?
@@ -314,7 +314,7 @@ Yeah, it's really sad. I mean, we came so far. I mean, look at our technology. I
 The way it's going right now, sir, as I said to Richard last night, we better go to Mars pretty soon because, you know, there there may not be a here. Right. Maybe it's the grand cycle. You see, maybe we originally came from Mars to Earth because Mars got flattened, and now maybe the cycle continues and we go back to Mars, and you know while they're sitting up there on Mars, they start to see these mushrooms blooming.
 
 [00:26:42] Caller 2:  
-Ping pong, yeah, back and forth. It's really sad. I mean, I like technology how how you know advances and it's a lot of fun for me because I'm in the radio like you and computers are a blast. Oh yeah. You blow all this up, God, we're going to be back in the dirt again. I mean, who knows how many times this has happened throughout history? You know, we we you know the pyramids were built. We still don't know how they did that, and they were wiped out somehow. That is just there's no evidence of how they put these things together. We're finding pyramids at the bottom of the ocean, all sorts of artifacts, and we don't know what happened at that point. If it was a natural event that flooded the world and wiped out people, and we start over and over again, but we just have to you know progress forward and try to be at a point where we could protect ourselves from ourselves, and we're not at that point yet. We can't protect the whole world yet, and it's just it's just ready all to go hell in a handbasket, and there's nothing we could do about it. That's what's so scary about it.
+Ping pong, yeah, back and forth. It's really sad. I mean, I like technology how how you know advances and it's a lot of fun for me because I'm in the radio like you and computers are a blast. Oh yeah. You blow all this up, God, we're going to be back in the dirt again. I mean, who knows how many times this has happened throughout history? You know, we we you know the pyramids were built. We still don't know how they did that, and they were wiped out somehow. That is just there's no evidence of how they put these things together. We're finding pyramids at the bottom of the ocean, all sorts of artifacts, and we don't know what happened at that point. If it was a natural event that flooded the world and wiped out people, and we start over and over again, but we just have to you know progress forward and try to be at a point where we could protect ourselves from ourselves, and we're not at that point yet. We can't protect the whole world yet, and it's just ready all to go hell in a handbasket, and there's nothing we could do about it. That's what's so scary about it.
 
 [00:27:31] Art Bell:  
 Yeah, we're just observers. Very interesting point, sir. That's all we can be here, I guess, right now, particularly in this situation, is observers. Now, I've asked for, but I don't know that I've received. In fact, last night's guest, Greenpeace guy, right, said that it would be absolutely catastrophic. You know that the amount of radiation that would get into the jet stream and be deposited around the world. I would like some realistic estimates by somebody who really knows. If there were to be a full exchange between India and Pakistan, and assuming they were mostly ground bursts, knowing the rough megatonnage, a scientist could certainly, it seems to me, do some pretty good projections. Not only on how many would die; they've certainly done that in the immediate area, but on what would be lifted into the upper atmosphere, the jet stream, and deposited right on our doorstep. I would think that would be one critical thing we would want to know right now. And I haven't heard anybody yet with a really good estimate of what would happen. Maybe they just don't know. East of the Rockies, you're on the air. Hello. Hello.
@@ -601,7 +601,7 @@ Yeah. Yes.
 Once you've got corpus delicti there, once you've got the corpse, then then you can either go for the location or for the person who who committed the crime.
 
 [00:46:08] Edward A. Dames:  
-Correct. Once we understand that that a person is dead and we know that we're dealing with a body instead of a living person, then we did if we're if we're sticking with the case, then we have to we have to make a decision. Do we put our effort and our focus on locating the body or locating the killer or killers? Which one do we do?
+Correct. Once we understand that that a person is dead and we know that we're dealing with a body instead of a living person, then we did if we're if we're sticking with the case, then we have to make a decision. Do we put our effort and our focus on locating the body or locating the killer or killers? Which one do we do?
 
 [00:46:29] Art Bell:  
 Okay.
@@ -691,7 +691,7 @@ Well, that hasn't happened before in our work. That's why I'm saying, you know, 
 Then locating a specific body or a dead body of a person doesn't require the that there has to be no soul left in there. If there is a soul, there has to be no ongoing brain activity. None of that is important. You can find a dead body as easily as you can find a gas canister in Iraq.
 
 [00:57:14] Edward A. Dames:  
-I it's the same way in the same manner. Not it's never easy. In fact, it's very very difficult. Many times, we have to, for instance, on these let's let's go for one of the children that we're after in Tri City, Oregon. She it took a long time and and a lot of detailed work, remote viewing before we're now able to go up there, you know, with a with a team and and compare our sketches with the actual location and say okay, let's dig here. But it took a long time to do that because we have to now look for the most nearby, the most recognizable terrain features. We have to look for significant man-made features that are around because killers usually stick a body far off the beaten path. And in this case, we know exactly what kind of an old barn we're looking for. We know what kind of how far away from the barn she is, and those kinds of things. It takes a lot of work, art, a lot of work.
+I it's the same way in the same manner. Not it's never easy. In fact, it's very very difficult. Many times, we have to, for instance, on these let's let's go for one of the children that we're after in Tri City, Oregon. She it took a long time and and a lot of detailed work, remote viewing before we're now able to go up there, you know, with a team and and compare our sketches with the actual location and say okay, let's dig here. But it took a long time to do that because we have to now look for the most nearby, the most recognizable terrain features. We have to look for significant man-made features that are around because killers usually stick a body far off the beaten path. And in this case, we know exactly what kind of an old barn we're looking for. We know what kind of how far away from the barn she is, and those kinds of things. It takes a lot of work, art, a lot of work.
 
 [00:58:18] Art Bell:  
 Well, you constantly surprise me, Ed.
@@ -727,7 +727,7 @@ All right. All right. Do you think that America would allow a nuclear slugfest b
 Well, you know, I don't think I certainly don't think we want it. However, you would have to be the one to tell me how we would stop it.
 
 [01:01:45] Edward A. Dames:  
-I'm going to I'm going to give you a hypothetical situation.
+I'm going to give you a hypothetical situation.
 
 [01:01:48] Art Bell:  
 All right,
@@ -805,7 +805,7 @@ Yeah. Okay. All right. What we would do, and I'm sure that Rumsfeld has either a
 And then to India would go Kashmir by default.
 
 [01:05:29] Edward A. Dames:  
-Not necessarily. See, we're not we're not eliminating in this scenario, this hypothetical scenario, conventional weapons, just nuclear weapons. Right. India would be very happy that now Pakistan has lost all its its. If this is a chessboard, you just lost your queen.
+Not necessarily. See, we're not eliminating in this scenario, this hypothetical scenario, conventional weapons, just nuclear weapons. Right. India would be very happy that now Pakistan has lost all its its. If this is a chessboard, you just lost your queen.
 
 [01:05:47] Art Bell:  
 Well, yeah, I understand, but that's what I'm
@@ -970,7 +970,7 @@ Okay. If if they exist now, now we tip our hand. We show our hand.
 Oh,
 
 [01:16:09] Edward A. Dames:  
-That's right. And now everybody knows that what we have, and so they can prepare defenses against it. So it's a economically in terms of defense monies, it's a it's a very difficult decision to make. But the the the upside is no
+That's right. And now everybody knows that what we have, and so they can prepare defenses against it. So it's a economically in terms of defense monies, it's a very difficult decision to make. But the the the upside is no
 
 [01:16:26] Art Bell:  
 Nuclear war.
@@ -1069,7 +1069,7 @@ And and that is what led me to suspect that maybe, you know, the guy is actually
 How the pyramids were built. Yes.
 
 [01:24:26] Edward A. Dames:  
-That I mean, I'm just I'm just hypothesizing again, and thinking that maybe he locked on to a construction method somewhere in the distant past, whether it was in Egypt or someplace else, where this method was actually used. Do
+That I mean, I'm just hypothesizing again, and thinking that maybe he locked on to a construction method somewhere in the distant past, whether it was in Egypt or someplace else, where this method was actually used. Do
 
 [01:24:39] Art Bell:  
 You think Ed, the Egyptians, would have had the technology or any sort of technological level that would have let them pump that kind of water for that purpose.
@@ -1123,7 +1123,7 @@ Know it is wild.
 And and you know it really does seem possible that's way it could have been done. I never thought about it.
 
 [01:27:44] Edward A. Dames:  
-If you look at those devices and the photographs, those are a lot of those are electric pumps and gearboxes, and the guy built them himself. He was a he was a mechanical genius, and and and the method itself was ingenious. And of course, there's no water, so it reminds me of the Sherlock Holmes episode, the icicle murder, where the murder weapon was an icicle.
+If you look at those devices and the photographs, those are a lot of those are electric pumps and gearboxes, and the guy built them himself. He was a mechanical genius, and and and the method itself was ingenious. And of course, there's no water, so it reminds me of the Sherlock Holmes episode, the icicle murder, where the murder weapon was an icicle.
 
 [01:28:04] Art Bell:  
 Yes,
@@ -1597,7 +1597,7 @@ Well, you know, when these
 Part of me wants to think you're out of your mind, and you know, this is not going to happen. A big part of me, actually. I mean, I I don't know if I would want to put myself in a position, Ed, where I could personally discern and know the information you just told me to be absolutely true because it came to me.
 
 [01:59:00] Edward A. Dames:  
-Yeah, it's easy to go want to go into denial, even for me, for this. You know, and it's an easy way out. Put my head in the sand. But as I was going to say, as these events of biblical proportions come around the over the horizon. People are going to, especially perceptive people. I teach. I teach all kinds of people remote viewing, and the ones who are on the bell curve, kind of naturally psychic, they're going to they're going to start having dreams and precognitive ideas about these things coming.
+Yeah, it's easy to go want to go into denial, even for me, for this. You know, and it's an easy way out. Put my head in the sand. But as I was going to say, as these events of biblical proportions come around the over the horizon. People are going to, especially perceptive people. I teach. I teach all kinds of people remote viewing, and the ones who are on the bell curve, kind of naturally psychic, they're going to start having dreams and precognitive ideas about these things coming.
 
 [01:59:31] Art Bell:  
 It's already happening.
@@ -1933,7 +1933,7 @@ Coating. Okay, that's fine. Okay, we these bases are on the moon and on Mars. If
 Sir. Sir, my website is absolutely full of the same kind of footage. The question, bottom line question, is Ed, these UFOs. Why is it not, he said, feasible to imagine or to know they are not ours, or they are ours.
 
 [02:19:32] Edward A. Dames:  
-Many auroras are ours. I mean, the Aurora program itself. You got something moving that fast, let's say, you know, Mach fifteen, Mach twenty, diamond coated surfaces cover on them so it doesn't burn up. You can't communicate with it normally because it has a plasma around it. So that's out. So the point is, you can't put a man in there either because they can't take the G's. So it's a robot, pre-programmed and all of that. You have to get around. You have to go up further out into the future to have a technology where you can put people in a in a vehicle and not have them die from G forces.
+Many auroras are ours. I mean, the Aurora program itself. You got something moving that fast, let's say, you know, Mach fifteen, Mach twenty, diamond coated surfaces cover on them so it doesn't burn up. You can't communicate with it normally because it has a plasma around it. So that's out. So the point is, you can't put a man in there either because they can't take the G's. So it's a robot, pre-programmed and all of that. You have to get around. You have to go up further out into the future to have a technology where you can put people in a vehicle and not have them die from G forces.
 
 [02:20:06] Art Bell:  
 Turn to jelly.

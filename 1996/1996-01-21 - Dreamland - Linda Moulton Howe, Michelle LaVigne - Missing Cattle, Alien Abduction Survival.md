@@ -296,7 +296,7 @@ Yeah. That's good.
 And even the benches, like in this waiting room that sometimes people are in, even the benches are just molded in one piece off the wall.
 
 [00:23:44] Michelle LaVigne:  
-And but in the usually I'm brought into an examination room right away. The examination room that I go into most of the time is probably. Oh, I would say it's probably maybe nine by fifteen. It's longer than it is wider. It has a catwalk around the top with a black railing. The room is very, very white, very brightly lit. There's a table in the middle of the room. There's a panel on at least one wall. There's a panel. There's a there's a smaller panel on another wall. On the bigger panelled wall, there seems to be writing and symbols on it. There are golden knuckled silver type, look silver metallic looking instruments on a tray that comes molding off of this panel.
+And but in the usually I'm brought into an examination room right away. The examination room that I go into most of the time is probably. Oh, I would say it's probably maybe nine by fifteen. It's longer than it is wider. It has a catwalk around the top with a black railing. The room is very, very white, very brightly lit. There's a table in the middle of the room. There's a panel on at least one wall. There's a panel. There's a smaller panel on another wall. On the bigger panelled wall, there seems to be writing and symbols on it. There are golden knuckled silver type, look silver metallic looking instruments on a tray that comes molding off of this panel.
 
 [00:24:24] Art Bell:  
 When you say symbols, have you seen the I-beams, Michelle, from the the Socorro crash?
@@ -475,7 +475,7 @@ Well, it seems that somehow, if if you believe everything that's going on, if yo
 You know, but that's about the last thing I wanted to hear you say.
 
 [00:34:43] Michelle LaVigne:  
-Well, you know, that is one of the things that that is one of the things that's coming up in a lot of these classes. A lot of these classes are being taught about, you know, the the nature of eternity and things like that. There also seems to be some sort of, like you like you mentioned before, some sort of genetic purpose in all of this. I know people who really believe that somehow the E.T.s are going to conquer our world and replace our human race with the E.T. race. I don't think that they that they're going to do that. If they are in the in the way these people believe they are because they could have done it very efficiently a lot earlier than they are. But it could be, and I do have a feeling that maybe there is some sort of sort of intermixing going on that is eventually going to create a race that isn't exactly us, but isn't exactly them.
+Well, you know, that is one of the things that that is one of the things that's coming up in a lot of these classes. A lot of these classes are being taught about, you know, the the nature of eternity and things like that. There also seems to be some sort of, like you like you mentioned before, some sort of genetic purpose in all of this. I know people who really believe that somehow the E.T.s are going to conquer our world and replace our human race with the E.T. race. I don't think that they that they're going to do that. If they are in the way these people believe they are because they could have done it very efficiently a lot earlier than they are. But it could be, and I do have a feeling that maybe there is some sort of sort of intermixing going on that is eventually going to create a race that isn't exactly us, but isn't exactly them.
 
 [00:35:34] Art Bell:  
 Well, the traditional theory I believe is that they have weakened themselves genetically, their entire genetic pool, and they need us to strengthen that.
@@ -784,7 +784,7 @@ Now that is a very big question, and again, that's another question where I find
 Either that, or trying to show us something that can and should be avoided, or maybe can somehow be avoided after all. At least up until this moment, no massive nuclear war.
 
 [00:55:30] Michelle LaVigne:  
-Right? But then again, if they really wanted to do that, why aren't they showing this to the to the political leaders? Oh, but we don't know if they're not showing it to the political leaders because if they were abducted, they're not going to come forward with it. But still, the abductees tend to have what I call the be prepared reaction, sort of built into them because of these visions.
+Right? But then again, if they really wanted to do that, why aren't they showing this to the political leaders? Oh, but we don't know if they're not showing it to the political leaders because if they were abducted, they're not going to come forward with it. But still, the abductees tend to have what I call the be prepared reaction, sort of built into them because of these visions.
 
 [00:55:48] Art Bell:  
 Well, anybody who has control over nuclear weapons should have such dreams. Michelle, let us begin taking a few phone calls.
@@ -883,7 +883,7 @@ And all right.
 With regard to your spirituality, then, would you say it has increased as a result of all this? Changed or what?
 
 [01:00:59] Michelle LaVigne:  
-My spiritual life has grown in incredible dimensions as part of as part of the ongoing experience that I'm having. Not only with ETs who I perceive as small and gray, but also with other ETs who seem very humanoid. And I think what happens is that when you when In this creation, it really kind of gives you a sense of awe, kind
+My spiritual life has grown in incredible dimensions as part of the ongoing experience that I'm having. Not only with ETs who I perceive as small and gray, but also with other ETs who seem very humanoid. And I think what happens is that when you when In this creation, it really kind of gives you a sense of awe, kind
 
 [01:01:43] Michelle LaVigne:  
 Of you know, changes your perspective of things.
@@ -1201,7 +1201,7 @@ Mm-hmm. In some cases, yes.
 Have you ever met and talked to these people?
 
 [01:18:59] Michelle LaVigne:  
-Yeah, actually, this is the this is the really neat part that that you don't see in the media either. It's amazing how many people you you this happens to, and it's not just me. There's a lot of people that this is happening to, particularly at things like UFO conventions or whatever, where where people tend to congregate who are into this subject. They bump into people and they recognize them. Once often they might not recognize how come they recognize them until later, but a regular on a regular basis, people do bump into people who they recognize, and they know where they recognize them from. They remember events, they can talk about this. And this is something that you're not going to see very much on TV. As a matter of fact, I had something recently happen to me just last week, where a person who lives in Michigan and I'm in New Hampshire, who I know through mail, I had an event. I came home from an event, and I had a very conscious memory of talking to this person there, and we talked about about a relatively silly subject. It was something that would stick out in your mind, but it's not something that you would normally talk to someone about.
+Yeah, actually, this is the really neat part that that you don't see in the media either. It's amazing how many people you you this happens to, and it's not just me. There's a lot of people that this is happening to, particularly at things like UFO conventions or whatever, where where people tend to congregate who are into this subject. They bump into people and they recognize them. Once often they might not recognize how come they recognize them until later, but a regular on a regular basis, people do bump into people who they recognize, and they know where they recognize them from. They remember events, they can talk about this. And this is something that you're not going to see very much on TV. As a matter of fact, I had something recently happen to me just last week, where a person who lives in Michigan and I'm in New Hampshire, who I know through mail, I had an event. I came home from an event, and I had a very conscious memory of talking to this person there, and we talked about about a relatively silly subject. It was something that would stick out in your mind, but it's not something that you would normally talk to someone about.
 
 [01:20:08] Art Bell:  
 Michelle, and call her. Hold on. You know, that is so interesting because it seems to me that's the road to proof. In other words, if people in disparate places who have not known each other in any other way are able to separately corroborate a conversation. You're approaching some pretty significant proof. It seems to me.
@@ -1609,7 +1609,7 @@ And yes, one more. And have you ever sensed any real sensitivity during these al
 Yeah, that's a good one.
 
 [01:36:51] Michelle LaVigne:  
-Yeah, actually, that's one of the that's one of the big myths out there. One of the biggest myths out there that they have absolutely no feelings. That they little robotic little guys that kind of do their own thing and could give a damn if you live or die. And the truth is, if you're lying on a table screaming in horror or or they know that if they give you even an inch to move, you're going to scratch their eyes out. They're probably going to ignore you and just go about their duties very robotically and just kind of you know just kind of do their work. But once you open a dialogue with them and once you start interacting with them and talking with them, you find that they do have emotions. They do have feelings. Sometimes they express things differently than we would. Like I mentioned before, they have a sense of humor that that I don't think many of us would find incredibly funny.
+Yeah, actually, that's one of the big myths out there. One of the biggest myths out there that they have absolutely no feelings. That they little robotic little guys that kind of do their own thing and could give a damn if you live or die. And the truth is, if you're lying on a table screaming in horror or or they know that if they give you even an inch to move, you're going to scratch their eyes out. They're probably going to ignore you and just go about their duties very robotically and just kind of you know just kind of do their work. But once you open a dialogue with them and once you start interacting with them and talking with them, you find that they do have emotions. They do have feelings. Sometimes they express things differently than we would. Like I mentioned before, they have a sense of humor that that I don't think many of us would find incredibly funny.
 
 [01:37:40] Art Bell:  
 Right.

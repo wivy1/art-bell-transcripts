@@ -59,7 +59,7 @@ No.
 I think it'd be kind of cool. I guess the first few times it is, and then after that it kind of wears on you.
 
 [00:07:55] James Hughes:  
-Yeah. Well, when I say near it, and how much disturbance it is, it's not it's not much disturbance at my distance. But if you were over there, next to it, then you'd probably be breaking your windows.
+Yeah. Well, when I say near it, and how much disturbance it is, it's not much disturbance at my distance. But if you were over there, next to it, then you'd probably be breaking your windows.
 
 [00:08:10] Art Bell:  
 Uh huh. Okay. Well, listen. Anyway, the reason I've got you here is because you placed this ad in Florida today, right?
@@ -655,7 +655,7 @@ And
 I have. My father asked me for his for his in my entire life. Well, well, for many years, my father asked me to invent anti-gravity, and that became part of my soul.
 
 [00:32:59] Art Bell:  
-That's a that's a big charge to lay on a son.
+That's a big charge to lay on a son.
 
 [00:33:02] James Hughes:  
 Oh yeah.
@@ -754,7 +754,7 @@ But it's vibrating all in phase, and then you bring the electron up near the sun
 Okay, listen. You gave out your phone number in the Florida Today ad, but you've got to realize now we're on national radio, with well over 500 affiliates listening. So, do you want to give out your phone number here?
 
 [00:36:52] James Hughes:  
-Yes, I want to give it out. And if worst comes to worst, I just I just won't answer the phone. But
+Yes, I want to give it out. And if worst comes to worst, I just won't answer the phone. But
 
 [00:36:58] Art Bell:  
 I see. All right.
@@ -907,7 +907,7 @@ So they're only good for one day.
 They're good for one day, and their only hope of continuing to survive is before they dissolve. At the end of the day, they come home and they download the day's memories back into you. And so, if it works right, you've essentially been two places. So and you don't care about the death or the dissolving of the golem's body.
 
 [00:47:44] Art Bell:  
-So they have a they have a volatile memory then.
+So they have a volatile memory then.
 
 [00:47:48] David Brin:  
 That's right. And at the end of the day, you simply download the golem's memory. Well, you've been in two places, or three, or four.
@@ -1162,7 +1162,7 @@ Mm-hmm. They take initiative.
 They sure do.
 
 [01:04:18] David Brin:  
-And that's what these people did. And the interesting thing is, you keep running into Luddites who say that these new technologies are threatening our freedom and threatening to bring us Big Brother, when every day the cell phones, the cameras, everything pervades more into the hands of the peoples than it is into the hands of corporations and government. Every day we become more agile with this technology, quicker than the government is getting. I mean, pretty soon all these all these airplanes that they're developing for the for the squad commanders and things like that, and platoon commanders, the little little little handhelds that'll go behind a bush and see where the sniper is. Well, that's going to be very valuable. But how many more years before that's in Radio Shack? And we're going to have to adjust as a people. But there ain't no way we're going to have a dictatorship under those circumstances, we may be slaughtering each other over over these spy planes. But there's no way that that Big Brother is going to have a monopoly a monopoly on seeing.
+And that's what these people did. And the interesting thing is, you keep running into Luddites who say that these new technologies are threatening our freedom and threatening to bring us Big Brother, when every day the cell phones, the cameras, everything pervades more into the hands of the peoples than it is into the hands of corporations and government. Every day we become more agile with this technology, quicker than the government is getting. I mean, pretty soon all these all these airplanes that they're developing for the squad commanders and things like that, and platoon commanders, the little little little handhelds that'll go behind a bush and see where the sniper is. Well, that's going to be very valuable. But how many more years before that's in Radio Shack? And we're going to have to adjust as a people. But there ain't no way we're going to have a dictatorship under those circumstances, we may be slaughtering each other over over these spy planes. But there's no way that that Big Brother is going to have a monopoly a monopoly on seeing.
 
 [01:05:25] Art Bell:  
 But you do understand the need, at least right now, for increased security at airports, that kind of thing.
@@ -1584,7 +1584,7 @@ The Prime Directive is an example of how mature we're trying to become.
 But we have, well, whether we talk it, we fine, we talk about it, and we have it on Star Trek, but we don't do it in real life. Every remote society that we've touched and found and infiltrated, we've more or less ruined, screwed up totally. So we don't follow the Prime Directive.
 
 [01:35:59] David Brin:  
-The prime directive is very primitive. It says don't touch, and the aliens certainly aren't living by that. Otherwise, we wouldn't know about them. There, on my website, people can click over to a very interesting thing that a guy named Allen Tough has done at the University of Toronto. He looked at the at the outline of possibilities, and among the things that I've written some stories people can download from davidbrin.com dealing with the notion that that aliens might not come in person because the space between the stars is so huge that biological life forms aren't really suited for it. But they.
+The prime directive is very primitive. It says don't touch, and the aliens certainly aren't living by that. Otherwise, we wouldn't know about them. There, on my website, people can click over to a very interesting thing that a guy named Allen Tough has done at the University of Toronto. He looked at the outline of possibilities, and among the things that I've written some stories people can download from davidbrin.com dealing with the notion that that aliens might not come in person because the space between the stars is so huge that biological life forms aren't really suited for it. But they.
 
 [01:36:38] Art Bell:  
 All right. All right. Listen, we're at the bottom there. Hold court right there, and we'll pick up on that point when we get back. Be right back.

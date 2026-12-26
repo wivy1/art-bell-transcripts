@@ -407,7 +407,7 @@ Basically, like I said, I'm here to basically to scout out different areas to de
 Do you think that's a good idea, or do you think that's a danger? No, not such a good idea.
 
 [00:17:08] Caller 2 (Robert):  
-It's a it's a very dangerous idea. Here we've to basically say that I'm from the Confederate States of America.
+It's a very dangerous idea. Here we've to basically say that I'm from the Confederate States of America.
 
 [00:17:08] Art Bell:  
 That's going to get you in trouble right away.
@@ -1300,7 +1300,7 @@ All of them. All of them. And this anybody who's been involved in any any any sa
 Well, what did you discover? In other words, why was there this error in an absolute calculation? Do do we now know?
 
 [01:06:27] David Anderson:  
-It's yeah. Actually, actually, it's a it's a phenomenon of general relativity called frame dragging. What it means is that a massive body that spins has a tendency to twist time and space around it. Even a body the size of the Earth or the Moon, and when we came up with our new mathematical model, it accounted for it. We didn't know exactly how we did it. We knew we accounted for it and solved the problem. It took a few years for us to really understand what was inside.
+It's yeah. Actually, actually, it's a phenomenon of general relativity called frame dragging. What it means is that a massive body that spins has a tendency to twist time and space around it. Even a body the size of the Earth or the Moon, and when we came up with our new mathematical model, it accounted for it. We didn't know exactly how we did it. We knew we accounted for it and solved the problem. It took a few years for us to really understand what was inside.
 
 [01:06:56] Art Bell:  
 Field, frame dragging.
@@ -1396,7 +1396,7 @@ And we use those lasers to excite the reagent to create the amount of energy to 
 And so, and and then all of this is-you actually have an antenna. You load this into some sort of radiator, some sort of antenna.
 
 [01:13:39] David Anderson:  
-Yeah, actually, the antenna, the tent itself, we have sixteen elements around the around the generator that that that help create the rotational field in a way that'll contain. I'll just say contain the energy better as we open up the field.
+Yeah, actually, the antenna, the tent itself, we have sixteen elements around the generator that that that help create the rotational field in a way that'll contain. I'll just say contain the energy better as we open up the field.
 
 [01:13:57] Art Bell:  
 What have you actually created? I understand you're using the rotating magnetics, you're using the lasers, and then you have created something, and you can back off the energy levels, and the creation continues. What did you just create, Doctor?
@@ -1486,7 +1486,7 @@ And we were able to measure the time rate differences inside and outside of the 
 You're telling me you could actually see a clock in the field either running slower or faster than the reference clock.
 
 [01:23:53] David Anderson:  
-Yes, and we did it both with both not only with electronic but also with mechanical clocks as well, because a lot of people talk about the magnetic field effect on electronic equipment. So that was our that was our first demonstration, which was really our big breakthrough.
+Yes, and we did it both with both not only with electronic but also with mechanical clocks as well, because a lot of people talk about the magnetic field effect on electronic equipment. So that was our first demonstration, which was really our big breakthrough.
 
 [01:24:08] Art Bell:  
 Okay, before you leave that one, how much difference in time could you observe?
@@ -1894,7 +1894,7 @@ All right, doctor. Hold on, we're at the top of the hour, and we'll be right bac
 Good morning, everybody. My guest is Dr. David Anderson, and we're talking about time travel-practical, real time travel. Has that occurred to you? It's absolutely fascinating. And you may recall several years ago, a man who makes time machines sent me a time machine. I have one, and I have one component of it that I want you to see. Now, this component consists of a thing that weighs about 5 pounds. I mean, this sucker is really, really heavy. It's an electromagnet, and it plugs directly into the wall. 110 volts is a big electromagnet. His premise was: you take this magnet in conjunction with the rest of his machine, and you place the electromagnet on your chest and plug the damn thing in. Well, it's an electromagnet, all right. It's gigantic, and if it were sitting on your chest, I'm holding it on the webcam. If you'll go to my webcam photo right now, I'm going to leave it up there tonight. You'll see me holding this electromagnet. You can see the cord on it. I have never plugged it in, nor have I used the rest of the machine yet. I've always been afraid to because this would create and even admitted it gets very hot, creates a gigantic electromagnetic field directly on your chest. And I've always wondered whether that was really a good idea or not. You know, So I've never really had the guts to plug it in and put it on my chest, or put it on my chest and plug it in. I guess in that order. But I wanted you to see the electromagnet. I'm holding it in my hand. If you'll check, if you go to my website and you click on the left on program, you'll see Art Bell Studio Cam. Take a look at that photograph. Take a look at that electromagnet. Would you put that on your chest and plug it in? I don't think so, as Ross Mitchell would say. But you might. All right, we'll be right back with Doctor Anderson. Once again, here is Doctor David Anderson, and Doctor Anderson, by the way, has got to I don't know fly somewhere in the morning, and so we'll have him only here for this next hour. I fear you're taking off for someplace, right?
 
 [01:58:10] David Anderson:  
-Yes, I have to I have to leave here about six thirty, so to head for the airport.
+Yes, I have to leave here about six thirty, so to head for the airport.
 
 [01:58:15] Art Bell:  
 Doctor, you have a videotape. This is something new from what a year ago when we talked.

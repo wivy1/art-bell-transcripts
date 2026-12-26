@@ -235,7 +235,7 @@ I would assume so. Yeah. Why not? I'm paying for them.
 Huh? Well, in that case, you that that would be something to see. Would you just come straight? How would you if I was a DOD official? What would you ask me?
 
 [00:21:36] Peter Gersten:  
-Well, I haven't really sat down and thought about this. I have a list of questions that people have been sending me for the last six months. If I had the opportunity, but basically it has to do with the policies and procedures on UFOs in general, on these particular objects, on this search, the methods they do a search, the classification of the of the analysts that do the search, in particular, you know, I hopefully this this SD Form 472, where this declassification specialist Betty Good initially indicated that records were found. I hope this is the document, so-called smoking gun, that will sway the judge in favor of allowing me these additional.
+Well, I haven't really sat down and thought about this. I have a list of questions that people have been sending me for the last six months. If I had the opportunity, but basically it has to do with the policies and procedures on UFOs in general, on these particular objects, on this search, the methods they do a search, the classification of the analysts that do the search, in particular, you know, I hopefully this this SD Form 472, where this declassification specialist Betty Good initially indicated that records were found. I hope this is the document, so-called smoking gun, that will sway the judge in favor of allowing me these additional.
 
 [00:22:23] Art Bell:  
 Yeah, people need to understand that originally, in response to the FOIA request, they come back and they actually check the box saying documents had been found.
@@ -393,7 +393,7 @@ Yeah, it comes to your email, folks. Free. I mean, just absolutely free. All you
 Okay, and so they sign up for it. It comes to their email. You also have a newsletter.
 
 [00:33:17] Peter Gersten:  
-Yeah, there's a there's a newsletter that I don't know if they can sign up for that on the website. Well, if they have access to the website, they wouldn't want to sign up. But if they don't have internet access,
+Yeah, there's a newsletter that I don't know if they can sign up for that on the website. Well, if they have access to the website, they wouldn't want to sign up. But if they don't have internet access,
 
 [00:33:29] Art Bell:  
 Right,
@@ -1083,7 +1083,7 @@ I shouldn't be here. All right, I've gone through I've gone through four bouts o
 How close did you get to taking your own life? How close did you actually get?
 
 [01:36:01] Joel Rothschild:  
-Ready, completely ready. I have the I have the drugs in the house. I was ready to mix them up, and ready to go. And and that little bit, that little seed of hope that I got from Albert that night is what kept kept me going. And I was tremendously ill at that time. And you know, I was it was frail and thin and taking care of three other friends that were dying. It was a tremendous challenge. But that little that little that that experience was the seed of hope that's kept me alive. And now I'm in great shape. Great health.
+Ready, completely ready. I have the drugs in the house. I was ready to mix them up, and ready to go. And and that little bit, that little seed of hope that I got from Albert that night is what kept kept me going. And I was tremendously ill at that time. And you know, I was it was frail and thin and taking care of three other friends that were dying. It was a tremendous challenge. But that little that little that that experience was the seed of hope that's kept me alive. And now I'm in great shape. Great health.
 
 [01:36:38] Art Bell:  
 You're taking the new protease inhibitors and all the new drugs they have. I take it.
@@ -1748,7 +1748,7 @@ What do you think you're going to get as a result of tonight's program? You thin
 I got a feeling I'll get fifty fifty. You know, I think there's a lot of great people out there, a lot of really good, kind people, and I think that there's a lot of people with a lot of hate out there too. Probably, probably go both ways.
 
 [02:19:47] Art Bell:  
-Hold on, Joel. We'll be right back. Probably will go both ways. And one would hope that as the as the world's consciousness hopefully is raised a little bit, the ratio would begin to change. That would be one sign. We'll be right back.
+Hold on, Joel. We'll be right back. Probably will go both ways. And one would hope that as the world's consciousness hopefully is raised a little bit, the ratio would begin to change. That would be one sign. We'll be right back.
 
 [02:22:07] Art Bell:  
 Oh, you got to think about those words. I'll never be set free as long as I'm a ghost. You can see. I wonder if we hold in effect spirits here. Certainly is worth considering. And when we no longer hold them and bind them with our minds and our thoughts and our love, then they go. I don't know. Something to think about. All right. Well, here's what brought that on, and reminded me of that song. Hi, Art. Life after life. My white cat, Bobby, died. Bobby had a twig of hair always sticking straight up on her head. After she died, my cat, Bunky, had the same twig of hair. Now Bunky has died. Yet she still walks through my house, and I sometimes wonder if our love holds the spirit here, when maybe it needs to move on. Joel.
@@ -2015,7 +2015,7 @@ Little tragedies, not. I think not. Without
 Comparing them.
 
 [02:41:44] Art Bell:  
-Well, it's a it's a very brave thing you've done. In my opinion, coming forward, very very brave, and I don't know. I guess as Spock would say, all I can say to you is I hope you sell a lot of books. I hope a lot of people read them because those who have responded said they got a lot out of it. It really helped them, and as Spock would say, live long and prosper.
+Well, it's a very brave thing you've done. In my opinion, coming forward, very very brave, and I don't know. I guess as Spock would say, all I can say to you is I hope you sell a lot of books. I hope a lot of people read them because those who have responded said they got a lot out of it. It really helped them, and as Spock would say, live long and prosper.
 
 [02:42:04] Joel Rothschild:  
 And if Spock Spock had one thing that I always wanted to have that I couldn't do with my book, the mind probe. Yeah. Nothing would be a greater gift than to be able to hook up that way, let other people simultaneously know these experiences are real. That's it. I wish I would have had it.
@@ -2270,7 +2270,7 @@ And I myself have seen one at one time. It was it was in Mesa, you know, neighbo
 Right.
 
 [02:59:26] Caller 21 (Bill):  
-See, the thing was, you know, I didn't think really too much about it for a long time because my girlfriend lived over near the factory, you know, the Boeing's factory where they make the Apache helicopters, right? Okay, and so I always seen them test flying the Apaches, and so I didn't really didn't you know think too much about it. But then I'm thinking now this is out by the lake, which is several miles away, actually from the from the plant, and it was it looked a lot bigger. It was at night, you know, so I really couldn't see too well. And
+See, the thing was, you know, I didn't think really too much about it for a long time because my girlfriend lived over near the factory, you know, the Boeing's factory where they make the Apache helicopters, right? Okay, and so I always seen them test flying the Apaches, and so I didn't really didn't you know think too much about it. But then I'm thinking now this is out by the lake, which is several miles away, actually from the plant, and it was it looked a lot bigger. It was at night, you know, so I really couldn't see too well. And
 
 [03:00:11] Art Bell:  
 Was this the Phoenix lights that everybody talks about?

@@ -629,7 +629,7 @@ Well, in these initial experiments, remember we wanted to start from the ground 
 I hear you, but it's fine. What What was the idea with the algae?
 
 [00:49:59] Lynne McTaggart:  
-Okay, well, the algae. What he the reason he started with algae was that he said this is he started with single celled organisms, and he said any change could be measured. And what he wanted to look at was Popp is the person who's discovered and who's credited with discovering the fact that a tiny particles of light are come out of all living things? You know that all living things are send out a tiny little current of light. It's called biophoton emissions, and he wanted to see whether or not this intention could affect that light because that's a really subtle measurement, much more than you know some other change in the body or among a living thing. So in our first experiment, I got together. This was just a pilot experiment. I got sixteen experienced meditators sitting in London, where I am, and Popp's laboratory is in Germany, and he had two kinds of algae there. And then we decided to have two more targets so we could just test this. So he put he got a plant, a jade plant, and he also got a person, and we decided we were going to stress all four targets because when you do something, when you stress something, their light emissions actually go up, and we wanted to see if we could lower them, you know, heal them basically. So we put a pin through the one of the leaves. We put vinegar in the in the medium of the two algae, and with the woman, we gave her three cups of coffee, and so they were all very stressed. And we sat them into in in in situations where he's got a lot of equipment that can count the photon by photon coming out of these living things.
+Okay, well, the algae. What he the reason he started with algae was that he said this is he started with single celled organisms, and he said any change could be measured. And what he wanted to look at was Popp is the person who's discovered and who's credited with discovering the fact that a tiny particles of light are come out of all living things? You know that all living things are send out a tiny little current of light. It's called biophoton emissions, and he wanted to see whether or not this intention could affect that light because that's a really subtle measurement, much more than you know some other change in the body or among a living thing. So in our first experiment, I got together. This was just a pilot experiment. I got sixteen experienced meditators sitting in London, where I am, and Popp's laboratory is in Germany, and he had two kinds of algae there. And then we decided to have two more targets so we could just test this. So he put he got a plant, a jade plant, and he also got a person, and we decided we were going to stress all four targets because when you do something, when you stress something, their light emissions actually go up, and we wanted to see if we could lower them, you know, heal them basically. So we put a pin through the one of the leaves. We put vinegar in the medium of the two algae, and with the woman, we gave her three cups of coffee, and so they were all very stressed. And we sat them into in in in situations where he's got a lot of equipment that can count the photon by photon coming out of these living things.
 
 [00:51:37] Art Bell:  
 Right.
@@ -677,7 +677,7 @@ So I guess that's six. We did six.
 Yeah, and then so you and then when you went back, you matched them up precisely. And did he give you any concept of how much change he was able to measure?
 
 [00:54:48] Lynne McTaggart:  
-What he found, what he said, was there was a significant difference, and that there was a change in the light. In it's not like there were more photons or there were fewer photons. The change was different from what occurred, significantly different from what occurred, what occurs normally. You know, with something that is stressed and when it and how it calms down, it had changed, and I guess it was quicker. He also said that there was a different in the difference in the quality of the light when you mapped it on his sort of statistical analysis. Something had altered, and as I say, it was it's hard to explain this for a for a layperson. It's what they call the skewness of the data. It, the bell curves had shifted significantly, and there were differences in the way it was it was being sent. So that he saw that the light had changed significantly; that there was something different in the kinds, in the number, and in the kind of light, basically. And as I say, what was very interesting to the scientists is that it was it was absolutely similar to the kinds of changes they had witnessed when they were measuring light coming from a healer to a patient, and that in the same room.
+What he found, what he said, was there was a significant difference, and that there was a change in the light. In it's not like there were more photons or there were fewer photons. The change was different from what occurred, significantly different from what occurred, what occurs normally. You know, with something that is stressed and when it and how it calms down, it had changed, and I guess it was quicker. He also said that there was a different in the difference in the quality of the light when you mapped it on his sort of statistical analysis. Something had altered, and as I say, it was it's hard to explain this for a layperson. It's what they call the skewness of the data. It, the bell curves had shifted significantly, and there were differences in the way it was it was being sent. So that he saw that the light had changed significantly; that there was something different in the kinds, in the number, and in the kind of light, basically. And as I say, what was very interesting to the scientists is that it was it was absolutely similar to the kinds of changes they had witnessed when they were measuring light coming from a healer to a patient, and that in the same room.
 
 [00:56:08] Art Bell:  
 Okay, that's pretty remarkable.
@@ -839,7 +839,7 @@ You know, send a curse to somebody.
 You bet.
 
 [01:16:02] Lynne McTaggart:  
-And there's a real big bunch of literature about that and folklore about it. But what I was mainly interested in was looking at lab studies of you know positive and negative intention. And of course, when somebody is sending, you know, when they're doing visualization to get rid of something like cancer, oftentimes they're imagining negative intention. You know, they're imagining that their good cells are wiping out the bad cells, and that's a that's a form of negative intention. So that has been demonstrated to work.
+And there's a real big bunch of literature about that and folklore about it. But what I was mainly interested in was looking at lab studies of you know positive and negative intention. And of course, when somebody is sending, you know, when they're doing visualization to get rid of something like cancer, oftentimes they're imagining negative intention. You know, they're imagining that their good cells are wiping out the bad cells, and that's a form of negative intention. So that has been demonstrated to work.
 
 [01:16:36] Art Bell:  
 Well, then you could kill healthy cells.
@@ -1007,7 +1007,7 @@ Six years later. God, really?
 And now he published this, and there was a huge, huge furor because what they what it was universally interpreted to mean that we can go back and change the past. So I was really interested in this, and I started looking at a lot of studies like this. And people like Dean Radin and many others have run all kinds of studies. There have been all those REG experiments too, where they've used they've done things where they've run the equipment, and in this case, audio equipment, and they've asked people to listen to the tapes after they've been run, and then they've measured the effects and found that the people listening to them had an effect, had some sort of retro effect in changing them.
 
 [01:37:01] Lynne McTaggart:  
-And I kept wondering about the mechanism for this. This is just really strange. And actually, Dean Radin and he has a counterpart in Holland, a guy called Dick Bierman, who have done a lot of interesting stuff about this. And what he's found is that they've done they've done he did a thing called a Markov chain looking at REG studies. He wanted to he wanted to see whether or not this mind influence is operating back backward, and what he did was he ran a bunch of REG studies, and then he did a thing called a Markov chain, which is a mathematical analysis of how its output changes over time. And he found he tried three different models of intention. You know, first one was like forward time, like the mind pushes the REG in one direction. The second was as a what he called a precognitive influence, which is the mind works out the precise moment to hit the REG and it's you know to get a certain effect.
+And I kept wondering about the mechanism for this. This is just really strange. And actually, Dean Radin and he has a counterpart in Holland, a guy called Dick Bierman, who have done a lot of interesting stuff about this. And what he's found is that they've done they've done he did a thing called a Markov chain looking at REG studies. He wanted to see whether or not this mind influence is operating back backward, and what he did was he ran a bunch of REG studies, and then he did a thing called a Markov chain, which is a mathematical analysis of how its output changes over time. And he found he tried three different models of intention. You know, first one was like forward time, like the mind pushes the REG in one direction. The second was as a what he called a precognitive influence, which is the mind works out the precise moment to hit the REG and it's you know to get a certain effect.
 
 [01:38:09] Art Bell:  
 Right.
@@ -1174,7 +1174,7 @@ Well, there's some animals that have magnetite, I believe, in their brains, or a
 [01:56:28] Lynne McTaggart:  
 Absolutely.
 
-Well, they find, you know, but they find that with all of us, you know, it may be we have a you know. Some people believe it has to do with our pineal gland, that gland that you know that that has to do with our wake-sleep cycle, and there seems to be definitely a rhythm that we are involved with that isn't just circadian rhythms, but that all of our it's like the sun is our metronome, and the sun is working with all kinds of things. They find it just on a on a biological level. are there are when when there's a lot of geomagnetic activity, there's twice the number of heart attacks. You know, blood viscosity gets much much thicker. There's a lot more psychiatric admissions. There's a lot more epilepsy. You know, we're definitely biologically tied to the sun.
+Well, they find, you know, but they find that with all of us, you know, it may be we have a you know. Some people believe it has to do with our pineal gland, that gland that you know that that has to do with our wake-sleep cycle, and there seems to be definitely a rhythm that we are involved with that isn't just circadian rhythms, but that all of our it's like the sun is our metronome, and the sun is working with all kinds of things. They find it just on a biological level. are there are when when there's a lot of geomagnetic activity, there's twice the number of heart attacks. You know, blood viscosity gets much much thicker. There's a lot more psychiatric admissions. There's a lot more epilepsy. You know, we're definitely biologically tied to the sun.
 
 [01:57:18] Art Bell:  
 I believe that,
@@ -1264,7 +1264,7 @@ Okay, well, that definitely sounds like it's on the right track. Then, well, tha
 Okay, thank you, caller. I didn't know about that one. Eleven Eleven, huh?
 
 [02:03:41] Lynne McTaggart:  
-Well, it's a it's a global healing project where everybody's going to send an intention, just a general intention to heal the world, and I think it's you know it's a wonderful idea. It's been gathering strength around. I think it's you know it's like a it's common passion. I think, but it is
+Well, it's a global healing project where everybody's going to send an intention, just a general intention to heal the world, and I think it's you know it's a wonderful idea. It's been gathering strength around. I think it's you know it's like a it's common passion. I think, but it is
 
 [02:04:03] Art Bell:  
 It's good, but it's going to be hard to measure.
@@ -1323,7 +1323,7 @@ Okay.
 [02:07:14] Lynne McTaggart:  
 Yeah.
 
-And can you describe that a bit more? What kind of what kind of focus?
+And can you describe that a bit more? What kind of focus?
 
 [02:07:19] Caller 11 (Sam):  
 It's a mixed martial art. It involves boxing, kickboxing, and judo, and like wrestling, all in one event.
@@ -1338,7 +1338,7 @@ Mindset. An offensive mindset is like to where you're really pumping yourself up
 Right.
 
 [02:07:44] Caller 11 (Sam):  
-You know what I'm saying? And and Ali, in my opinion, Ali could have played chess and he would have been the greatest at it. I mean, guys like that come along once every fifty years, as far as I'm concerned. And another question I had for you was: Are you aware of a study that was done on a on a village in Milan, Italy, about a genetic base about where they were so healthy and everything that they live longevity-wise? Yeah. They did tests on them and everything like that. I found it very interesting. I was.
+You know what I'm saying? And and Ali, in my opinion, Ali could have played chess and he would have been the greatest at it. I mean, guys like that come along once every fifty years, as far as I'm concerned. And another question I had for you was: Are you aware of a study that was done on a village in Milan, Italy, about a genetic base about where they were so healthy and everything that they live longevity-wise? Yeah. They did tests on them and everything like that. I found it very interesting. I was.
 
 [02:08:10] Art Bell:  
 I remember reading about that.

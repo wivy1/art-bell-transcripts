@@ -345,7 +345,7 @@ Not reported at all. This happened on the fifth of December, and it was the most
 Really.
 
 [00:49:58] Caller 6 (Denise):  
-Went from three o'clock in the afternoon to three twenty-eight. Not one word about it anywhere. I talked to a reporter from the New Times here. That's a, I think it's the only honest paper we have. Mm-hmm. At any rate, he did some research and found out that there was a HAARP array in the in the river bottom here at the bottom of the airport.
+Went from three o'clock in the afternoon to three twenty-eight. Not one word about it anywhere. I talked to a reporter from the New Times here. That's a, I think it's the only honest paper we have. Mm-hmm. At any rate, he did some research and found out that there was a HAARP array in the river bottom here at the bottom of the airport.
 
 [00:50:19] Art Bell:  
 Really,
@@ -1257,7 +1257,7 @@ Go ahead.
 Well, I kind of forgot what you left.
 
 [01:36:29] Caller 17 (Anson):  
-Well, I was just-I was making the point that-that I guess I was getting angry, but in a roundabout way, I was getting to the idea that that God's going to judge us on our on our life, and that when we, you know, I'm trying to relate to what you believe, you know, to the Bible, to his teachings. I grew up in it very heavily, and and I've come to get a very different outlook on it now. And if you choose to live your life trying to tell others how to live and trying to judge them, you're wasting your time. That's not your job. You're just here to live. And
+Well, I was just-I was making the point that-that I guess I was getting angry, but in a roundabout way, I was getting to the idea that that God's going to judge us on our life, and that when we, you know, I'm trying to relate to what you believe, you know, to the Bible, to his teachings. I grew up in it very heavily, and and I've come to get a very different outlook on it now. And if you choose to live your life trying to tell others how to live and trying to judge them, you're wasting your time. That's not your job. You're just here to live. And
 
 [01:37:03] Caller 18 (Alice):  
 Wait a minute, Anson. Just a minute, please. I am not trying to tell anybody. I'm calling just to specifically give my viewpoint on this.
@@ -1610,13 +1610,13 @@ Okay. Now, in concern, well, okay, can I can I ask you a question about just som
 Sure.
 
 [01:48:56] Caller 19 (Lance):  
-Okay, I got a I got a chance. They had a liquidation on trailers. I just moved back here to Kansas City.
+Okay, I got a chance. They had a liquidation on trailers. I just moved back here to Kansas City.
 
 [01:49:03] Art Bell:  
 Right.
 
 [01:49:03] Caller 19 (Lance):  
-And they were liquidating trailers that were condemned at a at a mobile home place. Yes. Okay. It was a fourteen by seventy foot. Yes. I went down there and worked my behind off and got it out of there. Now, is there any way that I can get that thing titled and and make it my own, or the city condemned it?
+And they were liquidating trailers that were condemned at a mobile home place. Yes. Okay. It was a fourteen by seventy foot. Yes. I went down there and worked my behind off and got it out of there. Now, is there any way that I can get that thing titled and and make it my own, or the city condemned it?
 
 [01:49:25] Art Bell:  
 I think I think that what you need to do. Thank you very much. Is call Bruce Williams. He gives that kind of advice. I wouldn't have the slightest idea. I'm sorry, I don't give out that kind of advice. You need to be an attorney or something or another. I don't know what it would take to get it titled. 
@@ -1642,7 +1642,7 @@ Okay. I'll
 Turn turn your radio off. We don't screen calls, and yes, we do have a delay. So you've got to turn your radio off right away. All right, go ahead.
 
 [01:50:33] Caller 20 (Scott):  
-Art, I listen to you. I'd like to get on the on your mailing list there for the for the newsletter.
+Art, I listen to you. I'd like to get on the on your mailing list there for the newsletter.
 
 [01:50:41] Art Bell:  
 Okay.
@@ -2023,7 +2023,7 @@ So anal
 Sex.
 
 [02:07:48] Art Bell:  
-Yes, it is. But I don't think it makes your argument. Doesn't make your argument. It just makes the argument that that somebody should be assessed a higher premium rate based on increased risk. I have no argument with that. Nor, by the way, do I agree that homosexuals should be married. I just I just say their argument is fairly profound legally. The only place that it doesn't work is morally. And so then we get down to the question of what America means. Does it mean freedom? What does freedom mean? Does it mean the freedom to be wrong? Does it mean the freedom to sin? Does it mean that society must put some sort of stamp of approval on sin, if necessary? East of the Rockies, you're on the air. Hello.
+Yes, it is. But I don't think it makes your argument. Doesn't make your argument. It just makes the argument that that somebody should be assessed a higher premium rate based on increased risk. I have no argument with that. Nor, by the way, do I agree that homosexuals should be married. I just say their argument is fairly profound legally. The only place that it doesn't work is morally. And so then we get down to the question of what America means. Does it mean freedom? What does freedom mean? Does it mean the freedom to be wrong? Does it mean the freedom to sin? Does it mean that society must put some sort of stamp of approval on sin, if necessary? East of the Rockies, you're on the air. Hello.
 
 [02:08:51] Caller 24 (Shane):  
 Hello.
@@ -2481,7 +2481,7 @@ Up until it was politically now. First again, political soundness has nothing to
 Yes, sir.
 
 [02:29:26] Caller 29 (Mike):  
-We're being made to accept this. This is not normal. It is, it is, and it usually comes from emotional focus where somebody found something either with a woman or with their with their parents that they focused on, and life and maturity went and passed them up while they focused on this thing.
+We're being made to accept this. This is not normal. It is, it is, and it usually comes from emotional focus where somebody found something either with a woman or with their parents that they focused on, and life and maturity went and passed them up while they focused on this thing.
 
 [02:29:43] Art Bell:  
 All right. Look, I appreciate your call, but I'm not sure that I entirely agree with you, and I think that the evidence is still not in. Period. On homosexuality, is it a mental illness? I don't know. Is there a physical difference that defines homosexuality? I don't know. There are studies out there right now that would lean towards saying that there is a physical difference, but they are controversial. They are not proven. We don't know one way or the other yet, medically, scientifically. Maybe we never will. I don't know. But I'm unwilling to make the judgment that it is a mental illness, and that the only change in definition has come as a result of political pressure. That's just not true. Some of it is scientific inquiry, and the last word on all of that is simply not in yet. That is the scientific truth. 

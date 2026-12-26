@@ -255,7 +255,7 @@ Yeah, I have a question on the man from NASA's Richard.
 A Richard Hoagland.
 
 [00:33:11] Caller 3:  
-Yeah, I I heard a tape of the of the program you did with him when he announced the press conference, and I haven't heard your program since. I was wondering.
+Yeah, I I heard a tape of the program you did with him when he announced the press conference, and I haven't heard your program since. I was wondering.
 
 [00:33:20] Art Bell:  
 Oh, my sir, there's been about a thousand miles of water under the bridge since then. What I would suggest to you, we have the photographs on our website, so you can get them there and take a look, or you can wait and see them in our newsletter where they're going to be published. One of the two.
@@ -1669,7 +1669,7 @@ Again, you're quoting the Bible, and you're citing as your authority and your so
 Oh, that's why I contest that, because our country was founded on the gospel and God. Clear back to Thomas Jefferson, who quoted the Bible many times. That's what our Constitution was founded on, and people still lay their hand on the Bible when they go into the courtroom to swear that they, upon the Bible, that they will tell the whole truth and nothing but the truth. Everywhere you turn, you see God in this country, and I think it's just it's silly for people to go around because they think it's okay to take their life or aid in taking someone else's life. I don't see how they could have a conscience to rest at night time to think about the life they've taken or be a participant in any such matter like that.
 
 [01:56:52] Caller 23 (John):  
-Well, I'm not aware that Dr. Kevorkian specifically has actually taken anyone's life. He may have assisted that, only upon request of a person in a in a witnessed situation.
+Well, I'm not aware that Dr. Kevorkian specifically has actually taken anyone's life. He may have assisted that, only upon request of a person in a witnessed situation.
 
 [01:57:05] Caller 22 (Dave):  
 Well, let's not be silly.
@@ -1683,13 +1683,13 @@ I think my statement reflects facts. And I think if you will look at the record 
 Well,
 
 [01:57:25] Caller 23 (John):  
-I tell you what. These are juries of 12 men and women, American citizens, who have looked at the facts, then presented all the information that the that the prosecutor could present, and the defense has in every case so far won.
+I tell you what. These are juries of 12 men and women, American citizens, who have looked at the facts, then presented all the information that the prosecutor could present, and the defense has in every case so far won.
 
 [01:57:44] Caller 22 (Dave):  
 Like you say, so far, but there's other cases.
 
 [01:57:46] Caller 23 (John):  
-The people who have have been asked to sit in judgment on this man has been that it is an individual's conscience and an individual's understanding of his or her own relationship with the with the God of their understanding, and not with the God of your Bible, sir, or the God of your Bible as you understand.
+The people who have have been asked to sit in judgment on this man has been that it is an individual's conscience and an individual's understanding of his or her own relationship with the God of their understanding, and not with the God of your Bible, sir, or the God of your Bible as you understand.
 
 [01:58:10] Caller 22 (Dave):  
 Well, you made a misstatement. You said that Kevorkian didn't aid in the death of it. He set up the medicine.
@@ -1761,7 +1761,7 @@ Well, and you aren't quite satisfied with the veracity of that last statement. I
 Well, you might not agree with it, but then you're disagreeing with the laws and the Constitution of our United States.
 
 [02:01:45] Caller 23 (John):  
-Well, that hasn't been the wisdom of any jury that sat in judgment on Kevorkian yet. As I said earlier, and if you will also look to a little broader field, you'll notice that the that the assisted suicide law of the state of New York was struck down today by the Second U.S. Court of Appeals.
+Well, that hasn't been the wisdom of any jury that sat in judgment on Kevorkian yet. As I said earlier, and if you will also look to a little broader field, you'll notice that the assisted suicide law of the state of New York was struck down today by the Second U.S. Court of Appeals.
 
 [02:02:03] Caller 22 (Dave):  
 But you see, there are other cases.
@@ -1809,7 +1809,7 @@ Doctors all over this nation and all over the world have, from today back into t
 No, they have never assisted in murder.
 
 [02:04:19] Caller 23 (John):  
-They have been doing it forever, and it is only recently that you Christian zealots have become have become on this bandwagon to start shaking their fingers at people choosing the time and manner of their own dying, which I think is entirely their prerogative. You have, in your in your judgmental and let me say somewhat limited range of vision, decided to start pointing and wagging fingers and sitting in judgment upon others. Well, I tell you what, you fly in violation of one of the prime one of the prime instructions given to you by the founder of your faith, Jesus the Christ.
+They have been doing it forever, and it is only recently that you Christian zealots have become have become on this bandwagon to start shaking their fingers at people choosing the time and manner of their own dying, which I think is entirely their prerogative. You have, in your judgmental and let me say somewhat limited range of vision, decided to start pointing and wagging fingers and sitting in judgment upon others. Well, I tell you what, you fly in violation of one of the prime one of the prime instructions given to you by the founder of your faith, Jesus the Christ.
 
 [02:05:01] Caller 22 (Dave):  
 As I mentioned, let's get away from the religious aspect of it. Let's go to the Constitution. The Constitution and the laws of the land said murder is murder in any state of the union you want to go to. Murder is murder.
@@ -2113,7 +2113,7 @@ You may get people calling in from Kuwait. Who knows where people will call from
 [02:21:14] Art Bell:  
 Well, look, if I was a pincushion. Anyway, I've got to take off. Thank you very much for the call. It's fine. It's what we're here for.
 
-Look, the fact that a lot of people are as this man so obviously was, just devoted to a cause that I believe firmly in my own mind that even he doesn't firmly understand because he couldn't really express it. There's no, there's no way to justify the complete flouting of our laws and virtually anarchy. There's no way to justify it. So after a while, if they stay on the line long enough for you to draw from them what it is they really mean, then they begin to reveal themselves and they cannot explain themselves because how can you explain calling for complete lawlessness or condoning complete lawlessness? The only way you can do it is by saying, "Look, if you were a patriot, damn it, you'd understand all this," and you're obviously not a patriot. Well, I'm not going to let that guy or anybody else attach that to me, because I think I do have an understanding, a very good one, of what patriotism is and what it is not.
+Look, the fact that a lot of people are as this man so obviously was, just devoted to a cause that I believe firmly in my own mind that even he doesn't firmly understand because he couldn't really express it. There's no way to justify the complete flouting of our laws and virtually anarchy. There's no way to justify it. So after a while, if they stay on the line long enough for you to draw from them what it is they really mean, then they begin to reveal themselves and they cannot explain themselves because how can you explain calling for complete lawlessness or condoning complete lawlessness? The only way you can do it is by saying, "Look, if you were a patriot, damn it, you'd understand all this," and you're obviously not a patriot. Well, I'm not going to let that guy or anybody else attach that to me, because I think I do have an understanding, a very good one, of what patriotism is and what it is not.
 
 [02:25:43] Art Bell:  
 First-time caller line, you're on the air.
@@ -2401,7 +2401,7 @@ Nah.
 Beating on those poor people?
 
 [02:37:17] Caller 28 (Charlie):  
-Nah. I just want to know. I just I just want to say one thing, though.
+Nah. I just want to know. I just want to say one thing, though.
 
 [02:37:20] Art Bell:  
 Very quick.
@@ -2440,7 +2440,7 @@ Let me repeat that. It's called "The Godless Constitution."
 I heard that.
 
 [02:42:19] Caller 29 (Elizabeth):  
-Right. It's about the really intense struggles that went on in the representative houses of the of the provisional states just before the constitutional convention between the religionists and the people with cooler heads who realized that if we had a theocratic government in America, this country would suffer the same fate that Europe did. It was ravaged for centuries by, you know, wars between Christians. In fact, it was a huge death toll. I counted it up one time: millions and millions of people. The white race, speaking of skinheads, was nearly wiped out by Christianity. It was huge.
+Right. It's about the really intense struggles that went on in the representative houses of the provisional states just before the constitutional convention between the religionists and the people with cooler heads who realized that if we had a theocratic government in America, this country would suffer the same fate that Europe did. It was ravaged for centuries by, you know, wars between Christians. In fact, it was a huge death toll. I counted it up one time: millions and millions of people. The white race, speaking of skinheads, was nearly wiped out by Christianity. It was huge.
 
 [02:42:58] Art Bell:  
 Well, I can almost see that kind of battle arising once again. I can almost feel it. Can't you?
@@ -2828,7 +2828,7 @@ Well, it's a good attempt. I know that some people want to stay ignorant. I know
 It is, however, revealing. And if they stay on the line long enough to reveal what they're really all about, then you know, Dan, I don't have to do anything. I just have to draw them out, and what they're about is obvious to even a casual observer.
 
 [03:08:01] Caller 36 (Dan):  
-Yeah, yeah, and the same with these, you know, people who go off the deep end with the with the religious stuff. It's really anyway. You're doing good, and I and I hope you don't lose your hard edge. I think you're hard but fair, and there's nothing wrong with that. And did you did you know that the Roswell Daily Record ran a couple stories on that metal sample?
+Yeah, yeah, and the same with these, you know, people who go off the deep end with the religious stuff. It's really anyway. You're doing good, and I and I hope you don't lose your hard edge. I think you're hard but fair, and there's nothing wrong with that. And did you did you know that the Roswell Daily Record ran a couple stories on that metal sample?
 
 [03:08:26] Art Bell:  
 I have both.
@@ -3131,7 +3131,7 @@ See, there is the secret for you. Where are you calling from?
 Kenosha.
 
 [03:19:18] Art Bell:  
-Kenosha, Wisconsin. All right. The lip. The lip. Oh, the lip. What a what a great set of call letters. I wonder if there's a KLIP. KLIP.
+Kenosha, Wisconsin. All right. The lip. The lip. Oh, the lip. What a great set of call letters. I wonder if there's a KLIP. KLIP.
 
 [03:19:27] Caller 40:  
 I don't know. There might be.

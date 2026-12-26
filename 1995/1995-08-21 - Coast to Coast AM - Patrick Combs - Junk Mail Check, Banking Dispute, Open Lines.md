@@ -420,7 +420,7 @@ Art, you're in for the surprise of your life. That that I that I got the shock o
 Really?
 
 [00:52:46] Patrick Combs:  
-That's right. Not only did I read it for myself, photocopy it for myself, but I called the author of the book himself, and he confirmed it. It's a it's a 1990 UCC law.
+That's right. Not only did I read it for myself, photocopy it for myself, but I called the author of the book himself, and he confirmed it. It's a 1990 UCC law.
 
 [00:52:59] Art Bell:  
 Holy mackerel!
@@ -1225,7 +1225,7 @@ Yes. You know, yeah, I'm close to wanting to actually adopt that stance exactly 
 And everybody should know. And you really mean this, huh? That if you win the money, if the money turns out to be, it all
 
 [01:34:46] Patrick Combs:  
-Goes to charity. I mean, what kind of what kind of fool would I look like if I didn't give it to charity? You know. After saying this, of course I mean it.
+Goes to charity. I mean, what kind of fool would I look like if I didn't give it to charity? You know. After saying this, of course I mean it.
 
 [01:34:53] Art Bell:  
 Well, you could have that much in legal fees by the time this gets awarded to you. Has that occurred to you?
@@ -1775,7 +1775,7 @@ Would he claim it on his taxes at the end of the year? Because I think it'd be a
 Ah, it's true. You said your income level was was pretty good. You would be able to claim it then at the end of the year, right?
 
 [02:04:24] Patrick Combs:  
-Yeah, if it was a if it was a charitable giveaway, I would have to I have to look. I don't know. I'm not a tax expert either. You know. I don't know. It's an excellent consideration.
+Yeah, if it was a charitable giveaway, I would have to I have to look. I don't know. I'm not a tax expert either. You know. I don't know. It's an excellent consideration.
 
 [02:04:36] Art Bell:  
 All right, stay right there. We'll be right back.
@@ -2540,7 +2540,7 @@ I've really, I, I, in a way, I agree with you. I mean, that's awful. If you if y
 Right, and especially what I really appreciated. I mean, I you know, $200 to them is not that big of a deal. But to me, it was a whole week's wages. You know, and and...
 
 [02:43:15] Art Bell:  
-No, I hear you. I hear you, and thank you. I agree with that lady. That's awful. No, I hear you. You know, and it's not just first interstate, but it's all of the banks. Things are changing, and banks are becoming more technical. Everything's being handled now by computer, and there is less chance of human interaction. There was a day in America where you knew your teller. You know, you knew her by or that him by name, and you know things like this didn't get in the way. If there was a mistake, you sat down with them, and you worked it out. A bank was like a partner, and I'm sure from a sure from a PR point of view, they want it to appear that way today. And in fact, it should be that way. But it is. It sadly, it is changing, and all of us are becoming numb. West of the Rockies, you're on the air. Hello.
+No, I hear you. I hear you, and thank you. I agree with that lady. That's awful. No, I hear you. You know, and it's not just first interstate, but it's all of the banks. Things are changing, and banks are becoming more technical. Everything's being handled now by computer, and there is less chance of human interaction. There was a day in America where you knew your teller. You know, you knew her by or that him by name, and you know things like this didn't get in the way. If there was a mistake, you sat down with them, and you worked it out. A bank was like a partner, and I'm sure from a PR point of view, they want it to appear that way today. And in fact, it should be that way. But it is. It sadly, it is changing, and all of us are becoming numb. West of the Rockies, you're on the air. Hello.
 
 [02:44:17] Caller 29 (Milton):  
 Hey York, this is Milton in Phoenix, Arizona.

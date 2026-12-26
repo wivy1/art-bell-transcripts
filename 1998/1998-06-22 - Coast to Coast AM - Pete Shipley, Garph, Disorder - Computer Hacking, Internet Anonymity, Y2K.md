@@ -500,7 +500,7 @@ No.
 They? Oh, you didn't? No. Oh. Well, they need rain desperately in Florida. huh. And it's tempting to try an experiment. So that's something I'll do. If I wasn't going on vacation, I would do it soon. But I will do it. We'll try a mass experiment. What do you think?
 
 [00:44:25] Caller 7 (Santos):  
-I think it could work. But I mean, there are there researchers out there that have been doing this for a long time ever since what's his name Wilhelm Reich initiated this kind of this kind of discovery.
+I think it could work. But I mean, there are there researchers out there that have been doing this for a long time ever since what's his name Wilhelm Reich initiated this kind of discovery.
 
 [00:44:40] Art Bell:  
 Well, if anybody out there is actually responsible for our present weather, then certainly there's some wrong-headed thinking going on.
@@ -1283,7 +1283,7 @@ In my opinion, the all that mad scientist stuff started because the general publ
 That's right.
 
 [01:38:26] Garph:  
-You got those mad scientist movies, and now that computers are now the in thing, we're no longer the we're no longer the shunned people at school. Oh, he plays with computers. Let's go away from him. Now, if you're filled with computers, you're a real cool dude.
+You got those mad scientist movies, and now that computers are now the in thing, we're no longer the shunned people at school. Oh, he plays with computers. Let's go away from him. Now, if you're filled with computers, you're a real cool dude.
 
 [01:38:48] Art Bell:  
 Yeah, that's true. It's changed.
@@ -1451,7 +1451,7 @@ Now Microsoft relies on the client authentication method, which says the client 
 So.
 
 [01:44:35] Pete Shipley:  
-Do you follow the, do you follow the failure of my logic here?
+Do you follow the failure of my logic here?
 
 [01:44:38] Art Bell:  
 I think I think so. Yeah.
@@ -3017,7 +3017,7 @@ I'll be there in about a month and a half.
 All right. Super. And oh, going to be hacking a few machines.
 
 [03:08:42] Pete Shipley:  
-No, actually, we're going to be at DEFCON at the end of at the end of next month.
+No, actually, we're going to be at DEFCON at the end of next month.
 
 [03:08:45] Caller 15:  
 Okay.

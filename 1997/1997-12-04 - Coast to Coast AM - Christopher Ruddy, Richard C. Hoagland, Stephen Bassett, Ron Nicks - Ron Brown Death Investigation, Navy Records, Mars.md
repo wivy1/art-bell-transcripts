@@ -1291,7 +1291,7 @@ Some of these things now appear to be sticking up, if you will, in patterns. If 
 And rocks do not make wire cages.
 
 [02:55:21] Ron Nicks:  
-Well, that's right. I mean, I don't know how to I don't know how to explain these things geologically.
+Well, that's right. I mean, I don't know how to explain these things geologically.
 
 [02:55:27] Richard C. Hoagland:  
 All right, Ron, why didn't you describe the impression of the Navy Lieutenant Commander who was looking at the screen one day with you, a construction geologist, and the impressions, the first instant impressions he had looking at eight hundred eight eight one?

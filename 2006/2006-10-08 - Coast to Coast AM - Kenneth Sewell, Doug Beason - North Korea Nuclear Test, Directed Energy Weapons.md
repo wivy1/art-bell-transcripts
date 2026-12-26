@@ -32,7 +32,7 @@ Absolutely, it could be huge. It could be heavy. That the sub can handle it, and
 That does add a dimension. I thought perhaps with the size of it, Kenneth. When I was thinking, of course, just of missiles, and they can't deliver it that way yet, I'm sure. But as you point out, they've got submarines, and all they'd have to do is get one close, and that's all you have to be with nuclear weapons is close, and that would be that. Kenneth, if let me put you in a tough spot, you can just say I don't want to answer this. If you were the president of the United States right now, and you were getting confirmation that North Korea had just done what they've apparently done, what would you do?
 
 [00:09:42] Kenneth Sewell:  
-I would, and I would basically blockade the entire country, nothing would go in and out until they, decided to open up, you know, for major inspections and stop their nuclear program. It's time right now. You have to stop short of you have to stop short of an attack because Seoul is so close to the North Korean border, and even the device they have now might you know we're looking at possibility of open warfare and maybe a bomb being delivered by aircraft.
+I would, and I would basically blockade the entire country, nothing would go in and out until they, decided to open up, you know, for major inspections and stop their nuclear program. It's time right now. You have to stop short of an attack because Seoul is so close to the North Korean border, and even the device they have now might you know we're looking at possibility of open warfare and maybe a bomb being delivered by aircraft.
 
 [00:10:18] Art Bell:  
 How old are you, Kenneth?
@@ -202,7 +202,7 @@ The Iraq War is not a naval war, although we've been hampered by the drawdown of
 You're confident enough in our abilities that if we did have a blockade in place, we could take out any damn thing they put sea.
 
 [00:32:20] Kenneth Sewell:  
-Plus, we have choke points. All harbors have entrances going in and out, and mines can basically bottle up a lot of their a lot of their ports.
+Plus, we have choke points. All harbors have entrances going in and out, and mines can basically bottle up a lot of their ports.
 
 [00:32:33] Art Bell:  
 Now any attack on Japan, of course, would be regarded as an attack on the United States, unless something's changed. I'm not aware of, correct?

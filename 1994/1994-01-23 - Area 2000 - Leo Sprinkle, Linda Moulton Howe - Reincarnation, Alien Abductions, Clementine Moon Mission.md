@@ -160,7 +160,7 @@ It is beautiful country.
 It is a little cool this time of year, but very nice day today.
 
 [00:16:13] Art Bell:  
-Doctor, I'm not sure exactly where to start with you. I would think perhaps in the in the reincarnation area, if you wouldn't mind.
+Doctor, I'm not sure exactly where to start with you. I would think perhaps in the reincarnation area, if you wouldn't mind.
 
 [00:16:24] Leo Sprinkle:  
 All right.
@@ -594,7 +594,7 @@ It's really an internal focus, and that's what is the reason that most people ar
 And it's not that way.
 
 [00:57:40] Leo Sprinkle:  
-No, most people are much more aware. In fact, than their normal state, they can listen to a concert or they can watch TV if they keep their eyes open, or listen to a to a lecture. They can be much more aware than they are in the common everyday state.
+No, most people are much more aware. In fact, than their normal state, they can listen to a concert or they can watch TV if they keep their eyes open, or listen to a lecture. They can be much more aware than they are in the common everyday state.
 
 [00:57:54] Art Bell:  
 Huh. That's fascinating. When you hypnotize yourself, I in other words, when there is a hypnotist, these are very basic questions. I'm sorry, I don't know a lot about it.
@@ -682,7 +682,7 @@ Do you think the day may come when people who claim to be in touch on perhaps ev
 [01:03:55] Leo Sprinkle:  
 I think that it's already that way. You know, back in the '40s and the '50s, those of us who claimed UFO sightings, especially if we claimed more than one, well, we were psychotic.
 
-And then people said, No, they're not psychotic. They're not really crazy in the in the real deep sense. They're just neurotic. Well, then it was changed to they're kooks. People who claim UFO sightings, we misunderstand. We don't know what the moon and the stars. We don't understand physical laws and astronomical phenomena.
+And then people said, No, they're not psychotic. They're not really crazy in the real deep sense. They're just neurotic. Well, then it was changed to they're kooks. People who claim UFO sightings, we misunderstand. We don't know what the moon and the stars. We don't understand physical laws and astronomical phenomena.
 
 And then it was changed to, oh, these people had child abuse, and that's why they think they were abducted as a child.
 
@@ -1120,7 +1120,7 @@ Yes.
 [01:39:48] Caller 4:  
 I had the same thing happen to me when I first started hunting. I shot my first deer, and it made me sick.
 
-But I thought it would pass, and I shot another one the next year, and I never I've never hunted since. I just I just don't like the thought of killing animals.
+But I thought it would pass, and I shot another one the next year, and I never I've never hunted since. I just don't like the thought of killing animals.
 
 [01:40:03] Art Bell:  
 I understand. Thank you. And I guess, doctor, that if there is reincarnation, that all of us would, as a result of its being a fact, have a particular reverence for life. Wouldn't that be the more natural thing?

@@ -350,7 +350,7 @@ According to Governor Rauschning of Danzig, Germany, who knew Hitler early in hi
 All right, well that's Germany harder to trace. What about here? What about President Kennedy's assassination?
 
 [00:41:44] Jim Keith:  
-Well, you know there are a lot of there are a lot of men in black occurrences that are centered around the Kennedy assassination. Apparently, on one of the films taken of the motorcade, there is a man in black with a black cape and some old fashioned hat standing right there at the motorcade. I mean, perhaps it's just a coincidence. There's another case that is is perhaps even more interesting, and that is of a fellow named Castillo who was apprehended in the late 1960s in the Philippines, apparently involved in an assassination attempt on Marcos.
+Well, you know there are a lot of men in black occurrences that are centered around the Kennedy assassination. Apparently, on one of the films taken of the motorcade, there is a man in black with a black cape and some old fashioned hat standing right there at the motorcade. I mean, perhaps it's just a coincidence. There's another case that is is perhaps even more interesting, and that is of a fellow named Castillo who was apprehended in the late 1960s in the Philippines, apparently involved in an assassination attempt on Marcos.
 
 [00:42:23] Art Bell:  
 Oh.
@@ -455,7 +455,7 @@ Yeah.
 Mm. Wow.
 
 [00:53:19] Jim Keith:  
-Yeah. And apparently this story had a good deal of currency among UFO buffs back then. But you know the Men in Black were really quite apparent right at the beginning of UFO research around forty seven through the early fifties. In fact, the one of the earliest encounters that took place 13 days before the famous Kenneth Arnold encounter, where he saw the where he saw the UFOs over I think it was Mount Rainier, was the Maury Island affair, and that was the sighting of three donut shaped UFOs that allegedly dropped metal and slag upon a boat near Tacoma, and after this took place, a man in black the following day contacted the leading witness, man named Harold Dahl, and told him to keep his mouth shut about it. So, so it goes right back to the beginning of UFO research.
+Yeah. And apparently this story had a good deal of currency among UFO buffs back then. But you know the Men in Black were really quite apparent right at the beginning of UFO research around forty seven through the early fifties. In fact, the one of the earliest encounters that took place 13 days before the famous Kenneth Arnold encounter, where he saw the UFOs over I think it was Mount Rainier, was the Maury Island affair, and that was the sighting of three donut shaped UFOs that allegedly dropped metal and slag upon a boat near Tacoma, and after this took place, a man in black the following day contacted the leading witness, man named Harold Dahl, and told him to keep his mouth shut about it. So, so it goes right back to the beginning of UFO research.
 
 [00:54:12] Art Bell:  
 You did say donut shaped, didn't you?
@@ -629,7 +629,7 @@ We'd be conducting tours there at $15 a pop.
 Yeah, that's right. Do you have a best guess?
 
 [01:00:18] Jim Keith:  
-Yeah, in fact, I don't have the I don't have the specific call letters of the military operation that is alleged to be a source of Men in Black encounters, but it is listed in the book, and that is one source. And then on the other hand, the paranormal. If you're looking for those guys' addresses, I think that they cross dimensions, you know, and probably are human, and it takes a lot for me to admit that. But I think their address may be a pretty tenuous.
+Yeah, in fact, I don't have the specific call letters of the military operation that is alleged to be a source of Men in Black encounters, but it is listed in the book, and that is one source. And then on the other hand, the paranormal. If you're looking for those guys' addresses, I think that they cross dimensions, you know, and probably are human, and it takes a lot for me to admit that. But I think their address may be a pretty tenuous.
 
 [01:00:53] Art Bell:  
 West of the Rockies, you're on the air with Jim Keith. Hi.

@@ -31,7 +31,7 @@ From high atop Capitol Hill, the view out my window here is absolutely stunning.
 Is it?
 
 [00:04:15] Richard C. Hoagland:  
-I am looking at the Capitol Dome of the United States Capitol, in the in the center of power of the United States, the last reigning superpower of the Western world. And you know, I can't help thinking if I look to the left, I can see the Washington Monument, and just beyond that, I can see the White House, all glistening in the dark on this beautiful, you know, spring evening. I can't help thinking that there's something radically wrong with this republic, where a group of scientists who are willing to come forward and talk about a problem with this government cannot get coverage on most of the news outlets in this country after they spend a lot of time and effort and put on a two-hour major presentation, which was carried live to the rest of the world. Telemundo carried this program from Miami by satellite live to all of South America, to Spain, Portugal, the the you know Mediterranean.
+I am looking at the Capitol Dome of the United States Capitol, in the center of power of the United States, the last reigning superpower of the Western world. And you know, I can't help thinking if I look to the left, I can see the Washington Monument, and just beyond that, I can see the White House, all glistening in the dark on this beautiful, you know, spring evening. I can't help thinking that there's something radically wrong with this republic, where a group of scientists who are willing to come forward and talk about a problem with this government cannot get coverage on most of the news outlets in this country after they spend a lot of time and effort and put on a two-hour major presentation, which was carried live to the rest of the world. Telemundo carried this program from Miami by satellite live to all of South America, to Spain, Portugal, the the you know Mediterranean.
 
 [00:05:13] Art Bell:  
 Wow.
@@ -103,7 +103,7 @@ Well, that's rather interesting story in itself. About almost a year ago, as a m
 Sure.
 
 [00:09:48] Ken Johnston:  
-So I wrote up a letter of introduction and kind of told him a little bit about myself, that what I'd done and been involved in, and the photographic portion of that mission. And showed up a little bit early in hopes I could get him to autograph my book. One of his associates, Rhonda Exon, read the the letter and said, "Oh, don't move." He said, "You're the guy we've been looking for." And I kind of stood there a little bit concerned, but she went in the back, and next thing I know, I've been ushered in the back and introduced to Richard. And long story short, after the after the seminar, we made arrangements for them to come over to my house the next day and take a look at some of the data that I'd maintained on about about five hundred to a thousand photographs in my own personal collection, and I'd explained to them that I had put a complete set of all of the photographic data from the Apollo missions at my college alma mater back in Oklahoma City, Oklahoma City University.
+So I wrote up a letter of introduction and kind of told him a little bit about myself, that what I'd done and been involved in, and the photographic portion of that mission. And showed up a little bit early in hopes I could get him to autograph my book. One of his associates, Rhonda Exon, read the the letter and said, "Oh, don't move." He said, "You're the guy we've been looking for." And I kind of stood there a little bit concerned, but she went in the back, and next thing I know, I've been ushered in the back and introduced to Richard. And long story short, after the seminar, we made arrangements for them to come over to my house the next day and take a look at some of the data that I'd maintained on about about five hundred to a thousand photographs in my own personal collection, and I'd explained to them that I had put a complete set of all of the photographic data from the Apollo missions at my college alma mater back in Oklahoma City, Oklahoma City University.
 
 [00:10:45] Richard C. Hoagland:  
 Now
@@ -250,7 +250,7 @@ And Ken's own experience, which is what I wanted him to relate to the national p
 All right. Would you please give us a rundown, since the rundown was not given ahead of time, who was- about who was there? We know that Ken certainly was there, and who else did you have at the press conference, and what kind of reception did they get?
 
 [00:26:31] Richard C. Hoagland:  
-Okay. In addition to Ken, we had Marvin Czarnik, who is an engineer. His experience goes back all the way to the Mercury program and Gemini. He was a key engineer responsible for the rendezvous radar development and implementation of procedures in Gemini, and later on, he helped, you know, train the Apollo crews in the in the development of rendezvous techniques. And he was also involved, I believe, in environmental control systems. And basically, his experience was with the astronauts, with the day-to-day operations, with the engineering, with the process of going to and from the moon, and he then went to a major aerospace company, McDonnell Douglas, where he spent a lot of times working with both NASA systems as well as military black budgeted systems.
+Okay. In addition to Ken, we had Marvin Czarnik, who is an engineer. His experience goes back all the way to the Mercury program and Gemini. He was a key engineer responsible for the rendezvous radar development and implementation of procedures in Gemini, and later on, he helped, you know, train the Apollo crews in the development of rendezvous techniques. And he was also involved, I believe, in environmental control systems. And basically, his experience was with the astronauts, with the day-to-day operations, with the engineering, with the process of going to and from the moon, and he then went to a major aerospace company, McDonnell Douglas, where he spent a lot of times working with both NASA systems as well as military black budgeted systems.
 
 [00:27:17] Art Bell:  
 All right.
@@ -283,7 +283,7 @@ Which is crucial, and that's what I've been asking for from the start. Ken menti
 No, not at all. He is certainly just a private individual. He rents his own darkroom.
 
 [00:28:52] Richard C. Hoagland:  
-He represents the best and the brightest of ordinary folk who are properly motivated. Alex is a is a young man. He's going to school, going to university in up north of Seattle. He's married. He has a child, I believe. He attended one of my presentations at the at the University of Washington a couple, three years ago, and he saw this data for the first time. In fact, I think I did that right after Ohio State, and he was so taken with the photographs that he followed my recommendation. He called up NASA. He started ordering frames on a student's budget, and you remember I told you Art that they've now gone up 800% in price.
+He represents the best and the brightest of ordinary folk who are properly motivated. Alex is a is a young man. He's going to school, going to university in up north of Seattle. He's married. He has a child, I believe. He attended one of my presentations at the University of Washington a couple, three years ago, and he saw this data for the first time. In fact, I think I did that right after Ohio State, and he was so taken with the photographs that he followed my recommendation. He called up NASA. He started ordering frames on a student's budget, and you remember I told you Art that they've now gone up 800% in price.
 
 [00:29:31] Art Bell:  
 Yes, correct.
@@ -322,7 +322,7 @@ You know, people tend to get a little bit pissed off at that at the federal leve
 Well, all right. In your pre-press release or press conference press release, you said you were going to have some photographs taken by Russians. Did you display those?
 
 [00:32:37] Richard C. Hoagland:  
-We actually ran out of time at the end, and we were not able to display those to the to the group this morning. But we do have two two frames now taken from the Zond 3 mission, which were in the press packets. We had a lot of material in the press packets that they were able to take away from the conference that we that that you know some of which we didn't get to during the actual live presentation. We had hard copy. It was annotated. It had you know the proper background sourcing and all that. We now have a second frame from the Zond 3 mission on July 20th, 1965. And remember, the first Zond frame showed this thirty mile high dome like protrusion at the lunar limb. This second frame shows a twenty twenty some mile tower, very massive tower, which is farther to the north on the limb of a photograph taken a few seconds earlier in this twenty eight frame sequence that we can't get our hands on out of Moscow. And it is pointed, aimed straight down toward the center of the moon. In other words, the tower is a tower. It knows where you know the local gravity should should be pointing it.
+We actually ran out of time at the end, and we were not able to display those to the group this morning. But we do have two two frames now taken from the Zond 3 mission, which were in the press packets. We had a lot of material in the press packets that they were able to take away from the conference that we that that you know some of which we didn't get to during the actual live presentation. We had hard copy. It was annotated. It had you know the proper background sourcing and all that. We now have a second frame from the Zond 3 mission on July 20th, 1965. And remember, the first Zond frame showed this thirty mile high dome like protrusion at the lunar limb. This second frame shows a twenty twenty some mile tower, very massive tower, which is farther to the north on the limb of a photograph taken a few seconds earlier in this twenty eight frame sequence that we can't get our hands on out of Moscow. And it is pointed, aimed straight down toward the center of the moon. In other words, the tower is a tower. It knows where you know the local gravity should should be pointing it.
 
 [00:33:46] Art Bell:  
 Ken, have you seen these photos?
@@ -901,7 +901,7 @@ And the thing that was so striking about Alan Keyes is he looked at the camera, 
 Matter of fact, he did, yes.
 
 [01:16:50] Richard C. Hoagland:  
-And I tried to get from C-SPAN. You know, C-SPAN is becoming my pain in the, you know what? We tried to get the tape because I wanted to run that tape to demonstrate in the in the idiom of the day, the presidential race, to these reporters that in fact even the candidates, at least one of them, the bright guy in the in the in the group, realizes there's something wrong at NASA, that it's business as usual when you're exploring something which is anything but usual.
+And I tried to get from C-SPAN. You know, C-SPAN is becoming my pain in the, you know what? We tried to get the tape because I wanted to run that tape to demonstrate in the idiom of the day, the presidential race, to these reporters that in fact even the candidates, at least one of them, the bright guy in the in the in the group, realizes there's something wrong at NASA, that it's business as usual when you're exploring something which is anything but usual.
 
 [01:17:18] Art Bell:  
 Indeed. Well, I think NASA feels a pain, or not NASA, but C-SPAN feels a pain in about the same location with your name on it.
@@ -1320,7 +1320,7 @@ At Creation Evidence Institute in Glen Rose, Texas, has that hammer.
 He has the hammer.
 
 [02:05:58] Caller 5 (Frank):  
-Yeah. Uh huh. He's the he's the one that put all this stuff together. I've got a bunch of his tapes and stuff at home.
+Yeah. Uh huh. He's the one that put all this stuff together. I've got a bunch of his tapes and stuff at home.
 
 [02:06:06] Art Bell:  
 He probably got it from Trini Lopez.
@@ -1553,7 +1553,7 @@ It's 550 on the dial.
 That's right.
 
 [02:19:49] Caller 10 (Kurt):  
-the show all the time, and I want to extend my thanks again to Richard Hoagland. I'm sorry for what happened to him with not getting coverage, but I understand he taped it, and I sure appreciate the effort he's going to, and so does so does my mother-in-law. She and I agree on something for once, and I love her dearly for turning me on to you. And I wish you all the best with your with your cat bite.
+the show all the time, and I want to extend my thanks again to Richard Hoagland. I'm sorry for what happened to him with not getting coverage, but I understand he taped it, and I sure appreciate the effort he's going to, and so does so does my mother-in-law. She and I agree on something for once, and I love her dearly for turning me on to you. And I wish you all the best with your cat bite.
 
 [02:20:14] Art Bell:  
 Yeah, thank you. It's not just a bite; it's a total shredding, is more like it. I appreciate that. I'm watching. It's kind of red and swollen now. I'll probably have to go to the damn doctor. Boy, you know, like I really, really want to go to the doctor. It was one of the things that I had planned for later today. No good deed goes unpunished. Remember that. Bummer. First-time caller line, you're on the air. Hello.
@@ -2219,7 +2219,7 @@ That's what I hear. As a matter of fact, tonight really is what I've heard. Frid
 I got an uneducated warning for Leonard and all those other Select-A-Tenna users out there. Dialing in on your antenna this weekend might be hazardous to
 
 [02:53:14] Art Bell:  
-Your health. Nah, they don't have to worry about it. Okay, it's in the broadcast band now. Okay, that did bring up a very interesting subject, and that was you could build a Select-A-Tenna for those very low frequencies. Granted, it would be gigantic, but you could do it, and it would be interesting to fool with an inductive coupler for the for the brain.
+Your health. Nah, they don't have to worry about it. Okay, it's in the broadcast band now. Okay, that did bring up a very interesting subject, and that was you could build a Select-A-Tenna for those very low frequencies. Granted, it would be gigantic, but you could do it, and it would be interesting to fool with an inductive coupler for the brain.
 
 [02:53:35] Caller 22 (Brian):  
 Right,
@@ -2504,7 +2504,7 @@ Somebody we put cities of New York and all these big cities all over there. Were
 I've got, I've got it, sir. I've got exactly what you're saying. Now all we need to do is take the right spot on the earth and nail a big old piece of metal into it.
 
 [03:06:54] Caller 26:  
-You got it. Now here's something else. I'm a common sense guy like you. You and I have a lot in common. I've been bit by cats, pretty stupid, and you go back, you keep doing till pretty soon you learn something. Anyway, I look at the sun as a as a fireplace. So the people, civilization on Mars, they had a beautiful civilization over there. So when the fire fireplace gets colder,
+You got it. Now here's something else. I'm a common sense guy like you. You and I have a lot in common. I've been bit by cats, pretty stupid, and you go back, you keep doing till pretty soon you learn something. Anyway, I look at the sun as a fireplace. So the people, civilization on Mars, they had a beautiful civilization over there. So when the fire fireplace gets colder,
 
 [03:07:22] Art Bell:  
 Yeah.

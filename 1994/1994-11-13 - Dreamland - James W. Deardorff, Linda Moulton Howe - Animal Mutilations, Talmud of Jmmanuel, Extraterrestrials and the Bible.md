@@ -1455,7 +1455,7 @@ Hi. I've been listening to the show with much interest. About 1980, I met Bill J
 Yes.
 
 [01:45:59] Caller 17:  
-And he loaned me a copy of some auto writings that he did. And in them, your show is bringing some of it back from memory. He wrote that Mary was transported to a spaceship, and she was artificially inseminated to create a very strong body for Jesus. That the spirit that inhabited him originally was not Jesus. That Jesus, the spirit, did enter that body when he was baptized in the in the water, and the reason for dunking him under the water is that the energy of his spirit was so strong that it would do damage to the people that were around unless the exchange took place underwater.
+And he loaned me a copy of some auto writings that he did. And in them, your show is bringing some of it back from memory. He wrote that Mary was transported to a spaceship, and she was artificially inseminated to create a very strong body for Jesus. That the spirit that inhabited him originally was not Jesus. That Jesus, the spirit, did enter that body when he was baptized in the water, and the reason for dunking him under the water is that the energy of his spirit was so strong that it would do damage to the people that were around unless the exchange took place underwater.
 
 And I've got it packed somewhere, and I don't know where. If I had it at hand, I would send a copy to you.
 

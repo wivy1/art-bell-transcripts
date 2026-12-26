@@ -61,7 +61,7 @@ I just said Elizabeth Dole, but she's dropped out.
 She did. She dropped out. I believe she cut a deal with the Bush campaign to sort of drop out early, give him his support, and possibly get a guarantee on which they proved to be either the best or the worst mistake she ever made in her life.
 
 [00:13:34] Art Bell:  
-Would it be good for Heather Anne Harder? Now, the reason I ask that is because they're going to, you know, if the if the Republicans have a woman, probably the Democrats are going to have to have a woman.
+Would it be good for Heather Anne Harder? Now, the reason I ask that is because they're going to, you know, if the Republicans have a woman, probably the Democrats are going to have to have a woman.
 
 [00:13:44] Stephen Bassett:  
 Well, let us hope that there is at least a woman on both tickets in a VP slot come November that will solve a long lasting problem. But before Heather gets on, let me kind of quickly, Art, tie this together with some of the shows we did in the past.
@@ -401,7 +401,7 @@ That's pathetic. That is pathetic. You're absolutely right, Stephen. Anything we
 [00:47:38] Stephen Bassett:  
 Well, certainly that her political campaign is on her website at `harder2000.com`. Positions are right there. They are. There are a number of positions there which are not in the debate at all. Point number one.
 
-Point number two. The amount of money necessary to get a debate is really small. Point number three. I am deeply troubled that at the beginning of the third millennium and the 21st century, given what's happened the last 30 years, that we are seeing all of these debates going on for the president in the next millennium, and there is not a woman in sight. This deeply bothers me. 52% of this country are women. It is time that they were represented in the in the mainstream of the political debates and issues and the marketplace of ideas at the presidential level. I don't know why Elizabeth Dole dropped out. I regret it. I think she should have stayed the course, if only because it was was going to affect the nation in a positive way. Dr. Harder has stayed the course. She's been running for six years.
+Point number two. The amount of money necessary to get a debate is really small. Point number three. I am deeply troubled that at the beginning of the third millennium and the 21st century, given what's happened the last 30 years, that we are seeing all of these debates going on for the president in the next millennium, and there is not a woman in sight. This deeply bothers me. 52% of this country are women. It is time that they were represented in the mainstream of the political debates and issues and the marketplace of ideas at the presidential level. I don't know why Elizabeth Dole dropped out. I regret it. I think she should have stayed the course, if only because it was was going to affect the nation in a positive way. Dr. Harder has stayed the course. She's been running for six years.
 
 [00:48:39] Art Bell:  
 You know, Stephen, it's my understanding. Forget the presidency for a second. That even down here at the grassroots level, women in America, I believe it is true, only earn seventy-five percent of what men earn for the same jobs, all across the nation, coast to coast. They make make that much less than men.
@@ -422,7 +422,7 @@ Do you think a woman president would be less likely to get us into a war?
 I think the history shown a woman can lead in war, but I don't think they would go there as quickly. I think they would look for every kind of alternative, every kind of way of peacefully negotiating a settlement before we moved and used aggression to stop aggression. But I don't think a woman would call it peace if she's using bombs and and bullets and body bags. And that's what our current politicians do. And as long as we're calling war peace, we will never know peace.
 
 [00:51:25] Stephen Bassett:  
-Another way to look at it is we, with that worldview, sharing the stage, we would we would have policy. We would stop having these war on drugs, war on poverty, war on crime. This concept that we have to be at war with our own people and our own nation. This is an extremely male dominated concept. We've got to move away from that. This is Heidi. It's not a war. It's a it's a pattern of policies toward the common good. Women are orientated toward coalition, communication. They are less territorial, less predatory, less violent. All right. They have been out of the game, and they've got to get in the game.
+Another way to look at it is we, with that worldview, sharing the stage, we would we would have policy. We would stop having these war on drugs, war on poverty, war on crime. This concept that we have to be at war with our own people and our own nation. This is an extremely male dominated concept. We've got to move away from that. This is Heidi. It's not a war. It's a pattern of policies toward the common good. Women are orientated toward coalition, communication. They are less territorial, less predatory, less violent. All right. They have been out of the game, and they've got to get in the game.
 
 [00:52:02] Art Bell:  
 All right. Getting in the game, Doctor. How can people help you get in the game? We only have a few seconds here.
@@ -478,7 +478,7 @@ Good morning, Peter. Good morning, Stephen.
 Well, here we are, gentlemen, and it's Disclosure 2000. It was Disclosure 99. That didn't happen, and we're all still waiting. And I guess we want to engender some kind of conversation if we can about what we think and when we think and so forth. Well,
 
 [00:56:08] Stephen Bassett:  
-There's much to talk about. Just to bring your audience back up to speed again, disclosure is formal acknowledgement of the of the extraterrestrial presence. I had predicted it would happen about a year before the primaries. It didn't, and I believe the reason was the president, who needed to be involved and could have significantly affected the willingness of any certain committee chairs to act, was taken out of the game by scandal and an impeachment, and then the political aspirations of his wife. These were major, unprecedented events that affected everything going on in this town, and they were unforeseen. However, we're still in the game, and a lot is going to happen this year. I'd like to throw the ball, if I may, right to Peter, who I think has got some things going on right now and is considering a pretty interesting strategy. Can you talk about that?
+There's much to talk about. Just to bring your audience back up to speed again, disclosure is formal acknowledgement of the extraterrestrial presence. I had predicted it would happen about a year before the primaries. It didn't, and I believe the reason was the president, who needed to be involved and could have significantly affected the willingness of any certain committee chairs to act, was taken out of the game by scandal and an impeachment, and then the political aspirations of his wife. These were major, unprecedented events that affected everything going on in this town, and they were unforeseen. However, we're still in the game, and a lot is going to happen this year. I'd like to throw the ball, if I may, right to Peter, who I think has got some things going on right now and is considering a pretty interesting strategy. Can you talk about that?
 
 [00:57:00] Peter Gersten:  
 It depends what the strategy is.
@@ -605,7 +605,7 @@ Well, he can only rise to the challenge. Remember, if McCain is not willing to b
 At least he didn't put on a have one of his staff put on an ET mask and trot him out in front of a microphone as the governor did. Again, that's the old days. I mean, I think it's time for the politicians, the people who want our votes and our money to go and serve us, supposedly in Washington. It's time they got to realize that that those days are over, and that we expect straight answers, we expect honest answers, and we're going to keep asking them and bugging them until they give it to us.
 
 [01:10:01] Richard C. Hoagland:  
-I mean, Peter, you were involved in a in a project with Larry Bryant on disclosure, which from which cause I think Spranger was birthed or involved or whatever, right?
+I mean, Peter, you were involved in a project with Larry Bryant on disclosure, which from which cause I think Spranger was birthed or involved or whatever, right?
 
 [01:10:13] Peter Gersten:  
 Not Larry Bryant. CAUS resulted from the need to bring a lawsuit against the National Security Agency.
@@ -649,7 +649,7 @@ Well, I'm not really pessimistic. I'm a little frustrated. I don't think it's to
 [01:14:33] Richard C. Hoagland:  
 Well, I don't think you. I don't think you need to be frustrated. Let me tell you why. There's only a few people, a handful, mainly inside the Beltway, who are called political junkies or policy wonks or whatever, who have been following the campaign up till this point. Most people are not plugged in, paying attention, give a damn or whatever, until after the Iowa caucus, which was this past Monday night.
 
-Suddenly, a lot of people, particularly in New England, in the last week, particularly the national press corps at the grassroots level, meaning the rank and file, the normal beat reporters on the on the regular news shows, not just the political shows on Sunday. Those people are now plugged in. People are kind of looking for the first time. There is a large body politic that, for the first time, is kind of saying, " Oh, we got candidates in our midst, and I wonder what they think." So the election really began this week. The election cycle.
+Suddenly, a lot of people, particularly in New England, in the last week, particularly the national press corps at the grassroots level, meaning the rank and file, the normal beat reporters on the regular news shows, not just the political shows on Sunday. Those people are now plugged in. People are kind of looking for the first time. There is a large body politic that, for the first time, is kind of saying, " Oh, we got candidates in our midst, and I wonder what they think." So the election really began this week. The election cycle.
 
 [01:15:28] Art Bell:  
 That's a good point.
@@ -701,7 +701,7 @@ By the way, Steve, you've missed only one. We only have nine questions. We need 
 Oh, there's going to be more. This list will probably expand to thirty or forty questions over the next 30 days. I expect people to be emailing in suggestions to be more added. But the thing is that the questions are crafted. They're not just casual. There are a lot of questions you could ask about this subject that would be so easy to blow off that it would be gone and over and gone in a second. Sure, they've got to be questions that really force them to address a grounded, reality-based issue. You know, Corso did exist. He wrote a book. He's dead, but the book's still here. That kind of thing. He was a real player.
 
 [01:20:38] Richard C. Hoagland:  
-He was a real member of the of the intelligence establishment. He was an advisor to President Eisenhower. And it's no shame to get up and read the question. Sure, they start
+He was a real member of the intelligence establishment. He was an advisor to President Eisenhower. And it's no shame to get up and read the question. Sure, they start
 
 [01:20:49] Stephen Bassett:  
 All the time. Now, but but let's not forget that there's still plenty going on in the UFO movement that will generate new questions. And one of those things, obviously, is Peter has been continuing lawsuits, and and it's been a while. I wonder if you could give us an update of where the current lawsuits are, and if you've got any ideas for any immediate new ones. Right.
@@ -874,7 +874,7 @@ And I'm speaking specifically to a major $120 million film, which is destined to
 Oh yes.
 
 [01:35:49] Richard C. Hoagland:  
-In a few minutes, I'm going to discuss the real mission, the Mars Polar Lander, but let me let me talk about the movie first. And this feeds back to your question to Peter about his plans to put NASA in the in the gun sight.
+In a few minutes, I'm going to discuss the real mission, the Mars Polar Lander, but let me let me talk about the movie first. And this feeds back to your question to Peter about his plans to put NASA in the gun sight.
 
 [01:36:01] Art Bell:  
 Let me quickly stop you, Richard, and just say that I have been contacted by the people who are producing this movie, and they want to have a guest on about the movie.
@@ -888,7 +888,7 @@ Well, I don't know. I mean, if you could ask a question, which you can, because 
 [01:36:19] Richard C. Hoagland:  
 Well, it's the same question that I'm going to have a major correspondent for a major newspaper, who is going to be at the press conference on the 25th, ask. Because although we are trying to arrange to be there and ask it ourselves, we may not succeed. But we this evening successfully planted the question with this major reporter who intends to ask in front of the entire press corps who are covering the premiere of the film on February 25th. So we'll have to see how this plays out, and as the next few minutes evolve, you'll see what the obvious question is. All right.
 
-The point of fact here is that this film, which is being directed by Bruce, I'm sorry, Brian De Palma, is a major sci-fi flick with $120 million behind it, produced by Disney, you know, put out forward by the by the Disney Corporation, right? Which happens also on ABC, et cetera, et cetera.
+The point of fact here is that this film, which is being directed by Bruce, I'm sorry, Brian De Palma, is a major sci-fi flick with $120 million behind it, produced by Disney, you know, put out forward by the Disney Corporation, right? Which happens also on ABC, et cetera, et cetera.
 
 [01:37:10] Art Bell:  
 I know.
@@ -1440,7 +1440,7 @@ I'm saying if it didn't come down where they thought it came down. In other word
 Okay.
 
 [02:12:43] Richard C. Hoagland:  
-You would then time your listening for when the Mars rotation would move that site over on the on the edge of the planet.
+You would then time your listening for when the Mars rotation would move that site over on the edge of the planet.
 
 [02:12:51] Art Bell:  
 Of course.
@@ -1525,7 +1525,7 @@ Yes,
 Actually asked two key questions related to Mars and the missing polar lander of Steve Forbes. So everybody get your questions because the ice has been broken by the anchors themselves, and they asked him if he would continue vigorous exploration of Mars. And he, by the way, said yes. And he talked about you know faster, better, cheaper, and you know putting NASA back on track and all that kind of thing.
 
 [02:17:40] Art Bell:  
-Yeah, but my point is, why would they allow from a from a budget point of view, from a publicity point of view, why would they allow yet another disaster that would likely get their funds cut?
+Yeah, but my point is, why would they allow from a budget point of view, from a publicity point of view, why would they allow yet another disaster that would likely get their funds cut?
 
 [02:17:53] Richard C. Hoagland:  
 Because you're dealing with a secret rogue group. You're not dealing with official policy. I have said from the beginning that this is being done by a handful of people who are in positions to give orders and no one questions, and the left hand does not know what the right hand is doing.
@@ -1604,7 +1604,7 @@ You'd have a big signal.
 [02:21:33] Richard C. Hoagland:  
 You'd have a huge signal. I'm telling the guys, the good guys who are listening to us at Stanford and NASA tonight, just listen when Cydonia is in view, and have JPL run the test again, because of course the way that JPL could have rigged the test this afternoon is to have the spacecraft broadcast at the wrong time, so that it would never even receive a signal to send a signal.
 
-In other words, if they if they sent their signal when it was ostensibly in view at the South Pole, the signal from JPL from Goldstone would never get to the lander because that is X band, that is line of sight, that is like light, and it couldn't go through Mars to get to the computer on the on the polar lander. They have to send the signal in this model when the spacecraft is in view, and if it's really at Cydonia and not at the South Pole, it would explain all this data.
+In other words, if they if they sent their signal when it was ostensibly in view at the South Pole, the signal from JPL from Goldstone would never get to the lander because that is X band, that is line of sight, that is like light, and it couldn't go through Mars to get to the computer on the polar lander. They have to send the signal in this model when the spacecraft is in view, and if it's really at Cydonia and not at the South Pole, it would explain all this data.
 
 It would explain why they got a positive tonight, and it would explain why they're freaked out and why this guy barely called me because he frankly was afraid that he would he would be you know outed that I would talk about him on the air. I had to spend a half an hour assuring him that my days at Cronkite and on I have learned how to keep sources confidential and private, and no one would ever find out how we got this information.
 
@@ -1928,7 +1928,7 @@ Go ahead.
 Okay, the first question is about the mission Pathfinder, because we don't seem to have the result of the experiment they made there.
 
 [02:38:05] Richard C. Hoagland:  
-Well, there were published documents. There's a book written by Golombek of National Geographic on the mission. There are a variety of pictures, overwhelming numbers of pictures on the on the official website. What's peculiar, if you look at the book and you look at the website, is that all the photographs are very peculiarly fuzzy, and they change from the initial images that came down live on the CNN link. And I've done extensive presentations on our website, enterprisemission dot com. There are a lot of pristine images, including some that we got directly from CNN before they mysteriously changed as part of the official NASA website.
+Well, there were published documents. There's a book written by Golombek of National Geographic on the mission. There are a variety of pictures, overwhelming numbers of pictures on the official website. What's peculiar, if you look at the book and you look at the website, is that all the photographs are very peculiarly fuzzy, and they change from the initial images that came down live on the CNN link. And I've done extensive presentations on our website, enterprisemission dot com. There are a lot of pristine images, including some that we got directly from CNN before they mysteriously changed as part of the official NASA website.
 
 So if you want to learn what was really found on the Pathfinder mission, go to enterprisemission dot com and just start doing a word search on on Pathfinder.
 
@@ -2168,7 +2168,7 @@ Well, we have said from all along that the only reason that the covert group has
 Right.
 
 [02:51:39] Richard C. Hoagland:  
-And the and the covert guys are on the on the on the retreat. Okay.
+And the covert guys are on the on the on the retreat. Okay.
 
 [02:51:42] Art Bell:  
 Well, here is a clincher. If Mars Polar Lander were under active control by a covert group under X band communications, it would seem the spacecraft would not be listening to any UHF commands from Earth, or could easily be commanded to ignore any such commands. Under all scenarios, it seems that if covert control were assumed, it was subsequently lost, as indicated by the reversion to UHF communications. Unless the covert group is intentionally using UHF to mask more obvious communications, even though bandwidth is sacrificed.
@@ -2233,7 +2233,7 @@ Our scenario is that they didn't lose the gyros when they claimed. You know, the
 Right.
 
 [02:55:09] Richard C. Hoagland:  
-You're only looking at data that's coming in through a through a TV screen or a computer screen. If somebody's diddling with your data, you don't know it. If you're part of the honest team, it's not supposed to know it.
+You're only looking at data that's coming in through a TV screen or a computer screen. If somebody's diddling with your data, you don't know it. If you're part of the honest team, it's not supposed to know it.
 
 [02:55:19] Caller 5 (Dave):  
 But you did under you do understand the symbology of that?

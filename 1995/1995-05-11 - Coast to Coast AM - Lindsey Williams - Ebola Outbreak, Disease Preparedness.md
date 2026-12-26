@@ -93,7 +93,7 @@ I mean, even like the flu is a virus. The influenza-that's a virus, right?
 Oh, and they say yes. If you get the flu, there's nothing we can do about it.
 
 [00:13:59] Art Bell:  
-Exactly. Exactly. Well, I guess they-they give flu, or they try to give flu shots. But basically, flu still has its way, and we have never actually cured the virus once it takes hold in the in the human body.
+Exactly. Exactly. Well, I guess they-they give flu, or they try to give flu shots. But basically, flu still has its way, and we have never actually cured the virus once it takes hold in the human body.
 
 [00:14:15] Lindsey Williams:  
 That's correct. In fact, the September 12th, 1994 edition of Time magazine actually had a full half page explaining, in drawings and diagrams, just how a virus works. And even there, they indicated they aren't quite sure that this is the real answer.
@@ -629,7 +629,7 @@ And in the next few days, I hope, Art, it doesn't get any bigger. That this is f
 Right.
 
 [01:08:32] Lindsey Williams:  
-It's a medical nightmare. This is a - this is a Frankenstein of modern-day medicine, and there is nothing can be done about it. There's no way to stop it.
+It's a medical nightmare. This is a Frankenstein of modern-day medicine, and there is nothing can be done about it. There's no way to stop it.
 
 [01:08:41] Art Bell:  
 All right, another fax from Bakersfield. We'll get phones here in a second. "I heard, I heard a report tonight on the Los Angeles News that three Italian nuns have died from Ebola virus. The report said they were in Zaire helping the sick. My question: If it's not airborne, how did they get - would helping the sick be considered intimate contact?" Well, I guess it could be. Could it not? Particularly with the bleed-out thing and all the rest of it, Lindsey.
@@ -1182,7 +1182,7 @@ All right. "Dear Art, you keep referring to your guest, Mr. Williams, as a resea
 Well, the subject matter that we're dealing with tonight is something that only started up two days ago. As far as being a real, should I say, realistic? I mean, it's here for the first time. It's coming to being. Probably you remember, Art, last time that I was on your show. I was covering the total gamut of all of these new microbial mutations.
 
 [02:06:25] Art Bell:  
-And at that time, you used many similar sources. But I guess that's what a researcher does. And I'm going to I'm going to come to your aid here a little bit, Lindsey. You're just assembling information and giving it out. Now, I called the CDC, or that's not true. My network called the CDC the other day, putting the CDC on the air to talk about what's happening in Zaire would be the equivalent of, and I can't even come up with a good analogy. In other words, we wouldn't get a lot of real information from the CDC, would we?
+And at that time, you used many similar sources. But I guess that's what a researcher does. And I'm going to come to your aid here a little bit, Lindsey. You're just assembling information and giving it out. Now, I called the CDC, or that's not true. My network called the CDC the other day, putting the CDC on the air to talk about what's happening in Zaire would be the equivalent of, and I can't even come up with a good analogy. In other words, we wouldn't get a lot of real information from the CDC, would we?
 
 [02:07:02] Lindsey Williams:  
 They would tell you what they want you to know, and of course, you and I both have agreed tonight that it's best that they not necessarily tell all of the facts to the American public because it possibly could cause panic.

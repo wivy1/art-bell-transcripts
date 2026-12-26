@@ -503,7 +503,7 @@ Yes, it is. In fact, I've seen Bob Lazar use that same analogy with a dollar bil
 That's where I got it.
 
 [00:48:04] Marc Davenport:  
-Now there are two ways to get to the other end. You can draw a line along the length of this bill, or you can fold the bill over and then turn the power off, and your and your point is at the other end instantaneously. And we believe that that's probably how these how this is done.
+Now there are two ways to get to the other end. You can draw a line along the length of this bill, or you can fold the bill over and then turn the power off, and your point is at the other end instantaneously. And we believe that that's probably how these how this is done.
 
 Now a lot of people who have been contacted and claim to have been taken aboard these ships say exactly that. They say that they have been trained. They have been taught what the nature of time is, and they say that that they that the people use analogies. For instance, Leah Haley, who you may have heard of,
 
@@ -552,7 +552,7 @@ And but nevertheless, this is what they found, and of course it astonished them,
 All right. Well, here's a fairly standard question. If indeed it is possible, then the question is, well, then why haven't we been visited by many travelers in time? To which I can imagine your answer might be, we are being visited.
 
 [00:52:25] Marc Davenport:  
-That's right. I think we are being visited now. I think we have been visited throughout our history, and I think that our visitors were probably here before we were here. They may have even had something to do with our genesis, with our with our beginnings.
+That's right. I think we are being visited now. I think we have been visited throughout our history, and I think that our visitors were probably here before we were here. They may have even had something to do with our genesis, with our beginnings.
 
 [00:52:43] Art Bell:  
 Do you feel that their experiments? And I should tell you, we're coming close to a break here at the top of the hour. But do you feel that their interest in us is genetic?
@@ -889,7 +889,7 @@ Yes, almost invariably, we find when someone is an abductee, if you delve deeply
 All right, that being the case, Marc, it occurs to me that you could literally send a message to the aliens, perhaps through an abductee. And I wonder if that's occurred to you, and if it has or it hasn't. I'd like to ask anyway. Could, if you could send a message to the aliens, what would it be?
 
 [01:26:42] Marc Davenport:  
-Well, this is being done now. There's a there's a man named Derrel Sims who is the I think he's the Houston MUFON director, and this is one of his main projects is to he gives he puts abductees under hypnosis and gives them posthypnotic suggestions so that the next time they're abducted, they will awaken during the process, and they will give a message to the their captors, and they will also be able to remember things that normally they couldn't remember.
+Well, this is being done now. There's a man named Derrel Sims who is the I think he's the Houston MUFON director, and this is one of his main projects is to he gives he puts abductees under hypnosis and gives them posthypnotic suggestions so that the next time they're abducted, they will awaken during the process, and they will give a message to the their captors, and they will also be able to remember things that normally they couldn't remember.
 
 [01:27:14] Art Bell:  
 I'll be darned.
@@ -967,7 +967,7 @@ And he has a brilliant mind, and so because of that, I know that he knows enough
 Yes.
 
 [01:32:40] Marc Davenport:  
-So I think he probably has an agenda. Why he did that? He has a reason for doing that. It could be that he is employed by the government. It could be that he thinks it's for the for the best for some personal reason. I don't know, but I totally disagree. I agree with his article and everything up to the point where he makes that conclusion, and of course that's utterly fallacious.
+So I think he probably has an agenda. Why he did that? He has a reason for doing that. It could be that he is employed by the government. It could be that he thinks it's for the best for some personal reason. I don't know, but I totally disagree. I agree with his article and everything up to the point where he makes that conclusion, and of course that's utterly fallacious.
 
 [01:33:07] Art Bell:  
 Or do you think that he might he might feel that it's getting close now, and the social impact of a revelation, or perhaps even support from somebody of his stature, would be very harmful?
@@ -1129,7 +1129,7 @@ And as I drove under them, I tried to catch them in my rearview mirror, and they
 All right. Well, thank you for the story. Marc, that sounds different then, but with some of the same components of what I saw. And this would clearly indicate the kind of technology that either we've developed and we're much further ahead than we thought, or they have given us. Is it your view that we have their technology?
 
 [01:44:58] Marc Davenport:  
-I think that some elements of the U.S. government know one heck of a lot more about the technology than they're telling us. Because I think as early as 1947, when one of these things crashed near Corona, and it was the people from Roswell Army Airfield recovered the debris and the and the object. I think since that time we've been studying these things very closely and trying to duplicate them. And it's very possible that we could have had some success at that.
+I think that some elements of the U.S. government know one heck of a lot more about the technology than they're telling us. Because I think as early as 1947, when one of these things crashed near Corona, and it was the people from Roswell Army Airfield recovered the debris and the object. I think since that time we've been studying these things very closely and trying to duplicate them. And it's very possible that we could have had some success at that.
 
 There are a lot of stories that we have been given technology in exchange for other things. It's possible that that could have happened. It would, as we said at the first of the program, it would follow the general modus operandi of our government. That's just exactly how the military works. It keeps things secret as long as it can to keep them out of the hands of the enemy.
 

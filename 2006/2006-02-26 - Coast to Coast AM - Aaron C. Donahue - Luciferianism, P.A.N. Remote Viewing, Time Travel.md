@@ -38,7 +38,7 @@ No.
 How can you disagree with him?
 
 [00:15:51] Caller 1:  
-Yeah, well, the fact that he's a Luciferian, I just I just think you're doing a disservice to your listeners by having him on.
+Yeah, well, the fact that he's a Luciferian, I just think you're doing a disservice to your listeners by having him on.
 
 [00:16:00] Art Bell:  
 Oh, I disagree completely. I think that the more knowledge we have about what exists in the world, the better informed we are about what's out there. The more we're able to deal with the world directly. So I don't think it's a disservice. I think it's just information. And you know, as I said, warning, warning, warning. You're free to disregard it.
@@ -188,7 +188,7 @@ Yeah, it's very interesting. I've been a fan for a few, almost a year, and.
 Okay, Well, I I think the answer is because we're running out of time. That clearly, if something happens to you, so out of the ordinary, a craft is 150 feet above your head, or you have an experience of precognition, or you have an out of body experience, or something like that happens to
 
 [00:19:39] Art Bell:  
-You. Boy, here's another one. Linda in Yokosuka, Japan, says, "Love your art, but unlike, but very much like your other caller, I don't listen to Luciferians or any other devilish type people. Have better things to fill my mind with. See you next week. Love to the kiddies, Linda in Japan." Huh? Well, Linda, I fully understand. That's why I gave the warning. I think it's a good idea to keep an eye on the other side. Even the Catholic Church keeps a very sharp eye, you know, on what they're doing. And I'm not I'm not really afraid to explore anything. That's what the very basis of this program. And we go from one side, the the Catholics, for example, and the Father Martin types, all the way to the other side, and virtually everything in between. It is the very nature of this program. First time caller line, you are on the air. Good morning.
+You. Boy, here's another one. Linda in Yokosuka, Japan, says, "Love your art, but unlike, but very much like your other caller, I don't listen to Luciferians or any other devilish type people. Have better things to fill my mind with. See you next week. Love to the kiddies, Linda in Japan." Huh? Well, Linda, I fully understand. That's why I gave the warning. I think it's a good idea to keep an eye on the other side. Even the Catholic Church keeps a very sharp eye, you know, on what they're doing. And I'm not really afraid to explore anything. That's what the very basis of this program. And we go from one side, the the Catholics, for example, and the Father Martin types, all the way to the other side, and virtually everything in between. It is the very nature of this program. First time caller line, you are on the air. Good morning.
 
 [00:20:48] Caller 3 (Diane):  
 Good morning.
@@ -281,7 +281,7 @@ All right. Fine,
 Something all new to me.
 
 [00:24:02] Art Bell:  
-Yeah, I'm going to I'm going to tell you what I think. Last night I had a very heavy duty physicist on here. She is a qualified believer in the string theory. The string theory basically says that everything is in a vibrational state, and it's very probable that the difference between this dimension and other dimensions are a matter of vibration, a matter of frequency. And it's reasonable to conclude that occasionally, at least it's reasonable for me, not my guest last night, to conclude that occasionally, when a human vibrational state gets to a certain point, you begin to see these things kind of halfway, and I believe these things might be other dimensional. That's my best guess.
+Yeah, I'm going to tell you what I think. Last night I had a very heavy duty physicist on here. She is a qualified believer in the string theory. The string theory basically says that everything is in a vibrational state, and it's very probable that the difference between this dimension and other dimensions are a matter of vibration, a matter of frequency. And it's reasonable to conclude that occasionally, at least it's reasonable for me, not my guest last night, to conclude that occasionally, when a human vibrational state gets to a certain point, you begin to see these things kind of halfway, and I believe these things might be other dimensional. That's my best guess.
 
 [00:24:54] Caller 4:  
 Well, they've been here since the night of the storm. Before the storm, we had
@@ -326,7 +326,7 @@ Well, I ran a little thought experiment, and a
 Thought experiment.
 
 [00:26:02] Caller 5 (Glenn):  
-Yeah, regarding the amount of biomass versus, let's say, in pre-Columbian times. Yes, that's not fair because we want to we want to go worldwide. So they estimate the population of African elephants in pre-Columbian times at and/or up to a hundred million.
+Yeah, regarding the amount of biomass versus, let's say, in pre-Columbian times. Yes, that's not fair because we want to go worldwide. So they estimate the population of African elephants in pre-Columbian times at and/or up to a hundred million.
 
 [00:26:30] Art Bell:  
 I see lots and lots of methane.
@@ -362,7 +362,7 @@ Extraterrestrials. I've talked to their leader. The government knows as Semyazy.
 Getting. Why have has their leader come to you? Instead of you know George Bush or I don't know.
 
 [00:28:27] Caller 6 (Daniel):  
-Well, they also they are in contact with the Bush administration. They're giving the the Bush administration alien technology in exchange for certain concessions. In the in the days of Egypt, we were used to play.
+Well, they also they are in contact with the Bush administration. They're giving the the Bush administration alien technology in exchange for certain concessions. In the days of Egypt, we were used to play.
 
 [00:28:38] Art Bell:  
 What kind of concessions are they going to start running ports or what?
@@ -887,7 +887,7 @@ We are the sons and daughters of Lucifer, and that's what we find out at Fatima,
 Well, that certainly would account for the secrecy, wouldn't it?
 
 [01:10:09] Aaron C. Donahue:  
-And by the way, that's not the that's not the former pope that's being shot. In that, that's a genetic key. That's a genetically manipulated human being who was brought here to bring about fat to bring about contact. Fatima is contact with a human progenitor in South America, and we kill him. We try to assassinate him, and without him, contact does not happen because we have one chance in life. This is our one chance to make contact.
+And by the way, that's not the former pope that's being shot. In that, that's a genetic key. That's a genetically manipulated human being who was brought here to bring about fat to bring about contact. Fatima is contact with a human progenitor in South America, and we kill him. We try to assassinate him, and without him, contact does not happen because we have one chance in life. This is our one chance to make contact.
 
 [01:10:35] Art Bell:  
 I know.
@@ -1118,7 +1118,7 @@ So it's over.
 Well, I didn't think there was a curse on me in the first place.
 
 [01:27:27] Aaron C. Donahue:  
-It was never supposed to be. It was never supposed to be that way. You know, life is funny. You have all this irony, and and you know, in my in my last show with a pinion, and the thing is, I'm here to make sure Christianity goes away. Not here. I don't want Christianity to be on the planet.
+It was never supposed to be. It was never supposed to be that way. You know, life is funny. You have all this irony, and and you know, in my last show with a pinion, and the thing is, I'm here to make sure Christianity goes away. Not here. I don't want Christianity to be on the planet.
 
 [01:27:47] Art Bell:  
 I mean, here you are talking to, let's face it, a Christian nation.
@@ -1190,7 +1190,7 @@ No.
 Things I don't want to know.
 
 [01:30:25] Aaron C. Donahue:  
-A lot of people won't want to know, but it's too late. We can't stop it, and it's a good thing. This is our salvation. Our only hope on this dying planet is to make contact with the human progenitor, and that's Lucifer. We've been told the wrong thing. We've been programmed for fear. Fear is a great teacher. There's a reason why we have fear. It's to evolve us. The purpose of Satan, of Satanism, is to impede the path of man to the to the degree that we evolve, we need contrast. We are bicameral beings. We're breaking down the bicameral brain as we evolve. We are being unified as we evolve worldwise. We need to be unified as a one world, as a one people, celebrating all cultures under one governmental source, so we can efficiently allocate resources. And the people who rule government must have prophets by their side, or they will not make the correct decisions, because the type of decisions that are being made today can either destroy the world or save it, one or the other.
+A lot of people won't want to know, but it's too late. We can't stop it, and it's a good thing. This is our salvation. Our only hope on this dying planet is to make contact with the human progenitor, and that's Lucifer. We've been told the wrong thing. We've been programmed for fear. Fear is a great teacher. There's a reason why we have fear. It's to evolve us. The purpose of Satan, of Satanism, is to impede the path of man to the degree that we evolve, we need contrast. We are bicameral beings. We're breaking down the bicameral brain as we evolve. We are being unified as we evolve worldwise. We need to be unified as a one world, as a one people, celebrating all cultures under one governmental source, so we can efficiently allocate resources. And the people who rule government must have prophets by their side, or they will not make the correct decisions, because the type of decisions that are being made today can either destroy the world or save it, one or the other.
 
 [01:31:27] Art Bell:  
 So you think it's still salvageable?
@@ -1385,7 +1385,7 @@ Socially and culturally. The U.S. Constitution is, of course, the thing in a way
 Yes. While we're on the subject, I would like whatever predictions you can give us to sort of, I don't know, lay down here publicly and throw down the gauntlet and see if you're right.
 
 [01:46:41] Aaron C. Donahue:  
-Here it is. The first thing that really hits me, Art, right now, especially now, this is real time. This is me just being a prophet. This is what hits me right now. It's the spirit's moving me now, and it tells me that we have terrorism. Now we've been going for so long without any sort of activity. We're going to have activity soon. And right now, there's a terrorist who's thinking about hitting, not utility, but sources of energy, liquid liquefied natural gas installations, things that can cause horrible, horrible explosions, burn for days, we can't put out. And and also there's a there's a terrorist who's thinking about poisoning a water supply, and there's also a terrorist is thinking about bombing one of the tunnels underneath New York, feeding Manhattan.
+Here it is. The first thing that really hits me, Art, right now, especially now, this is real time. This is me just being a prophet. This is what hits me right now. It's the spirit's moving me now, and it tells me that we have terrorism. Now we've been going for so long without any sort of activity. We're going to have activity soon. And right now, there's a terrorist who's thinking about hitting, not utility, but sources of energy, liquid liquefied natural gas installations, things that can cause horrible, horrible explosions, burn for days, we can't put out. And and also there's a terrorist who's thinking about poisoning a water supply, and there's also a terrorist is thinking about bombing one of the tunnels underneath New York, feeding Manhattan.
 
 [01:47:26] Art Bell:  
 All right, you say thinking about. Are these events that you see occurring?

@@ -623,7 +623,7 @@ Well, a fault line that is ready to fail doesn't need much to nudge it into acti
 That's right.
 
 [00:38:15] Jim Berkland:  
-It doesn't take much. If if you had a dump truck with the sand in there filled up at the angle of repose, about 34 degrees, and it's all tilted up, but it isn't sliding yet, and say a fellow on a on a motorcycle hits it from the side, it disturbs the equilibrium there, and it will cause that whole mass to start to slide out of the truck, even though it wasn't the movement wasn't in the direction of the tilt of the sand, the maximum slope.
+It doesn't take much. If if you had a dump truck with the sand in there filled up at the angle of repose, about 34 degrees, and it's all tilted up, but it isn't sliding yet, and say a fellow on a motorcycle hits it from the side, it disturbs the equilibrium there, and it will cause that whole mass to start to slide out of the truck, even though it wasn't the movement wasn't in the direction of the tilt of the sand, the maximum slope.
 
 [00:38:44] Art Bell:  
 Well, I've heard a lot of talk lately about scientists wanting to put explosives in fault lines.
@@ -724,7 +724,7 @@ It is huge. Yes, yes, it'll be quite a bit larger. In fact, that's the only time
 Right.
 
 [00:45:53] Jim Berkland:  
-But if the moon is is two weeks later at apogee, the far point, rather than the near point perigee, then you will not get a total solar eclipse. You'll get an annular eclipse with a just like a ring of fire all around this hole, like a donut, and because the moon is too far away to cover up the sun at that time, and it's not nearly as spectacular as the as the lunar eclipse, the solar full eclipses. I went to Peru to see the solar eclipse in Peru in 1994 on November 7th, I get 11th, was November 7th, and when the guide, the Peruvian guide, brought us to the Sacred Valley of the Incas, she said, "I am so glad you were able to see our eclipse. We in Peru have a tradition: we watch the eclipse and then we wait for the earthquake." And she caught me by surprise. I said, "Would you repeat that again to my video camera, please?"
+But if the moon is is two weeks later at apogee, the far point, rather than the near point perigee, then you will not get a total solar eclipse. You'll get an annular eclipse with a just like a ring of fire all around this hole, like a donut, and because the moon is too far away to cover up the sun at that time, and it's not nearly as spectacular as the lunar eclipse, the solar full eclipses. I went to Peru to see the solar eclipse in Peru in 1994 on November 7th, I get 11th, was November 7th, and when the guide, the Peruvian guide, brought us to the Sacred Valley of the Incas, she said, "I am so glad you were able to see our eclipse. We in Peru have a tradition: we watch the eclipse and then we wait for the earthquake." And she caught me by surprise. I said, "Would you repeat that again to my video camera, please?"
 
 [00:46:50] Art Bell:  
 All right, look, let's get back to it because they want to hear it. So you've given us a window now through the sixth of July, a particularly dangerous time, and you predict to occur within this time the following:
@@ -828,7 +828,7 @@ Well, that is kind of an interesting point. It, I know sometimes you get the sym
 Right?
 
 [00:58:11] Jim Berkland:  
-But why you would suddenly have a pause just before the actual event? It's like, well, the animals often quite noisy until just before the quake. Birds and insects and everything quiet down. It's an eerie stillness just before a significant quake. I've heard this report from many, many people, and so it's like you're just gathering yourself for the for the effort.
+But why you would suddenly have a pause just before the actual event? It's like, well, the animals often quite noisy until just before the quake. Birds and insects and everything quiet down. It's an eerie stillness just before a significant quake. I've heard this report from many, many people, and so it's like you're just gathering yourself for the effort.
 
 [00:58:36] Art Bell:  
 I'm not. I'm. I doubt this relates, but I am told that people who are dying just before actual death have a moment of total clarity, total lucidity. Have you heard that?
@@ -1163,7 +1163,7 @@ Well, it was just two months later when the Landers quake hit on June 28th, just
 All right. We don't have a lot of time for the top of the hour, but he wanted to ask you about mantle movement and tectonic theory.
 
 [01:20:30] Jim Berkland:  
-Well, I'm not a geophysicist nor a seismologist, and I'm willing to accept that the mantle that the plates are driven by plumes, heat plumes coming up from deep down in the lower mantle, and they come up like in a heated pot of soup. They form currents that come up, and they drive the surface material apart, and that's constantly replaced up in the center, and it goes back down at the edges, and that is analogous to what happens in you know the Kilauea fire pit. They've got a lot of photographs of the kind of mechanism that's been proposed for the plates. We know when new material comes up, it must go someplace, otherwise the Earth would be expanding constantly. And then they it fit in nicely. That's where the trenches are, and that's where the oceanic plates are driven down beneath the continental plates in most cases, and create the deeper and deeper earthquakes as you go away from the oceans and deep under the continents. But at the international meeting of the Geological Society in Montreal in 1972, I raised a question that's never been answered by anybody. You have to. We're given the plate tectonic theory as a as a given mechanism. It's already in operation, but it has to start somewhere. Did it start with the trenches or did it start with the ridges? The new material coming up or the old material, sort of going down and and dragging the plates with them.
+Well, I'm not a geophysicist nor a seismologist, and I'm willing to accept that the mantle that the plates are driven by plumes, heat plumes coming up from deep down in the lower mantle, and they come up like in a heated pot of soup. They form currents that come up, and they drive the surface material apart, and that's constantly replaced up in the center, and it goes back down at the edges, and that is analogous to what happens in you know the Kilauea fire pit. They've got a lot of photographs of the kind of mechanism that's been proposed for the plates. We know when new material comes up, it must go someplace, otherwise the Earth would be expanding constantly. And then they it fit in nicely. That's where the trenches are, and that's where the oceanic plates are driven down beneath the continental plates in most cases, and create the deeper and deeper earthquakes as you go away from the oceans and deep under the continents. But at the international meeting of the Geological Society in Montreal in 1972, I raised a question that's never been answered by anybody. You have to. We're given the plate tectonic theory as a given mechanism. It's already in operation, but it has to start somewhere. Did it start with the trenches or did it start with the ridges? The new material coming up or the old material, sort of going down and and dragging the plates with them.
 
 [01:22:00] Art Bell:  
 Right.
@@ -2447,7 +2447,7 @@ and zinc.
 Unlikely collection of elements.
 
 [02:36:04] Art Bell:  
-An incredibly unlikely collection, and she has now said to me, "This is the most interesting thing she has ever followed in her whole career." They've been to some of the nation's top scientists, the rare metals people, the companies that might do this kind of work, who say they haven't done this kind of work. Department of Defense. Nobody can figure out what the hell this is. What can you tell me anything at all, or do you know anything about bismuth as a as a material layered like this? Any guesses?
+An incredibly unlikely collection, and she has now said to me, "This is the most interesting thing she has ever followed in her whole career." They've been to some of the nation's top scientists, the rare metals people, the companies that might do this kind of work, who say they haven't done this kind of work. Department of Defense. Nobody can figure out what the hell this is. What can you tell me anything at all, or do you know anything about bismuth as a material layered like this? Any guesses?
 
 [02:36:35] Jim Berkland:  
 It's seldom the only bismuthinite is the only mineral I ever heard of that had bismuth in it. It's extremely rare, and to for Linda Howe to comment like that after all of the experience that she's had, that really makes it exciting. I just can't wait for the next chapters to unfold.
@@ -2546,7 +2546,7 @@ Well, most likely, it's not going to be over a five.
 Okay.
 
 [02:41:36] Jim Berkland:  
-And see, we most Most people are going to survive anyway. You just you just don't want to take unusual chances. San Jose did quite well, really, in the Loma Prieta quake. We had no debt, and there were some locally poorly situated houses that had a lot of shaking. Our house here, we lost about 2 feet out of the swimming pool.
+And see, we most Most people are going to survive anyway. You just don't want to take unusual chances. San Jose did quite well, really, in the Loma Prieta quake. We had no debt, and there were some locally poorly situated houses that had a lot of shaking. Our house here, we lost about 2 feet out of the swimming pool.
 
 We're not going to worry about that now because we filled it in after the kids grew up, and we have a lawn on top where the pool was, so we're not going to have any more water sloshing out. There was a water polo team at West Valley College that ball got swept up on the bank as the big seiche wave shook out about 10 feet of water. They were much closer to the fault. Half of them hung onto the hurricane fence there, and the other half said, " Surfs up and jump back in the pool to share in the sloshing."
 
@@ -2686,7 +2686,7 @@ Ah, I think I may have seen one or two. All
 Right. Well, it proposed a theory that suggests that there is, at various times, gigantic crustal movement that that everything shifts that you know, and that they have found a vegetation up at the North Pole and so forth and so on.
 
 [02:46:15] Jim Berkland:  
-No, yeah, well, I worked north of the Arctic Circle in the Brooks Range, and there were poppies and buttercups and everything growing in the hills, and right next to the glaciers and the and the frozen ground, permafrost is right there, about two feet down. So you can just picture an elephant wandering around and slipping into some sludge and getting frozen rather quickly, even with the buttercups in his stomach. It doesn't mean he lived in a temperate climate. And if he did, why did he need all the hair? And why did you have the woolly rhinoceroses and all this stuff? So, yeah, Sandberg or Ivan Sanderson, and I guess Casey and a few others talk about this massive displacement.
+No, yeah, well, I worked north of the Arctic Circle in the Brooks Range, and there were poppies and buttercups and everything growing in the hills, and right next to the glaciers and the frozen ground, permafrost is right there, about two feet down. So you can just picture an elephant wandering around and slipping into some sludge and getting frozen rather quickly, even with the buttercups in his stomach. It doesn't mean he lived in a temperate climate. And if he did, why did he need all the hair? And why did you have the woolly rhinoceroses and all this stuff? So, yeah, Sandberg or Ivan Sanderson, and I guess Casey and a few others talk about this massive displacement.
 
 [02:46:56] Art Bell:  
 Yes.
@@ -3320,7 +3320,7 @@ And all of a sudden he heard clank, clank, clank, and he looked over and he thou
 My God, how could that?
 
 [03:15:58] Jim Berkland:  
-Scientists say it's impossible. You know, they say it has to be in a in a field stronger than itself, and the Earth's magnetic is only you know half a gauss, and so exactly it. But as Helmut Tributsch says, stop saying it's impossible when it keeps happening. Try to explain it. I mean, come up with the positives.
+Scientists say it's impossible. You know, they say it has to be in a field stronger than itself, and the Earth's magnetic is only you know half a gauss, and so exactly it. But as Helmut Tributsch says, stop saying it's impossible when it keeps happening. Try to explain it. I mean, come up with the positives.
 
 [03:16:20] Art Bell:  
 East of the Rockies, you're on the air with Jim Berkland. Hi.
@@ -3421,7 +3421,7 @@ Which could possibly include the West Coast, Western America, but doesn't necess
 All right, my friend. Well, by the way, in an earthquake, Jim, are you better off in a regular bed or a waterbed? I've always wondered that.
 
 [03:20:01] Jim Berkland:  
-Maybe under it. I noticed that in Mexico City, the desks kind of held up the ceiling. Water Waterbed, you you get a better ride for sure. And there was a convention of doctors here when the when the quake hit, and they were hoping they could they could count on the waterbed having a similar reaction the next time they have their convention here. But
+Maybe under it. I noticed that in Mexico City, the desks kind of held up the ceiling. Water Waterbed, you you get a better ride for sure. And there was a convention of doctors here when the quake hit, and they were hoping they could they could count on the waterbed having a similar reaction the next time they have their convention here. But
 
 [03:20:28] Art Bell:  
 All right, my friend, that's it. We're out of time. Jim Berkland, what a pleasure. I'm going to give you the honors. Do you know what they are?

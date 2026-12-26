@@ -1504,7 +1504,7 @@ Oh yes, yeah, very clearly.
 It's obvious and intent. I see it as manipulation. You know, you will believe what we say.
 
 [01:58:25] Art Bell:  
-And I heard the and I heard the press laughing in the background during the forward part.
+And I heard the press laughing in the background during the forward part.
 
 [01:58:30] David John Oates:  
 Interesting. Yeah. Do you want to run that forward again?

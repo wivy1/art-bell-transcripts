@@ -316,7 +316,7 @@ But you resisted.
 Yes, I resisted because I realized that it was ultimately wrong.
 
 [00:18:37] Art Bell:  
-So then, religion kept you away in a in a sense. Your belief in God kept you away from scrambling your brains like on the frying pan.
+So then, religion kept you away in a sense. Your belief in God kept you away from scrambling your brains like on the frying pan.
 
 [00:18:48] Caller 3 (Chris):  
 Pretty much, actually.
@@ -470,7 +470,7 @@ This is Jeff from Memphis. I got cut off.
 You did. What happened?
 
 [00:28:07] Caller 4 (Jeff):  
-I think the I think the devil did it. Well, let me finish up real quick.
+I think the devil did it. Well, let me finish up real quick.
 
 [00:28:12] Art Bell:  
 Right.
@@ -718,7 +718,7 @@ Thirty four of our servicemen were killed and one hundred and seventy one wounde
 All right, yeah, I recall.
 
 [00:41:37] Caller 7:  
-And Robert Strange McNamara called the planes, made the planes go back from the from the aircraft carrier that was trying to trying to help the the Liberty, and then finally they went out again. And Johnson, President Johnson, called them back. And and said that Israel was too important an ally to us. And anyways, but apparently the orders came from Yitzhak Rabin.
+And Robert Strange McNamara called the planes, made the planes go back from the aircraft carrier that was trying to trying to help the the Liberty, and then finally they went out again. And Johnson, President Johnson, called them back. And and said that Israel was too important an ally to us. And anyways, but apparently the orders came from Yitzhak Rabin.
 
 [00:42:01] Art Bell:  
 You're still dancing around here. So, really, what you're saying is you're glad Rabin is dead. You think he ordered the hit, in essence?
@@ -853,7 +853,7 @@ A final note: if you live in a high risk area, it is better to be prepared. If t
 All right, now, Dorian, you are caught up. There it was-a sort of a fast bulletin from Scallion. And what I would like to do is find out generally whether you agree with that assessment.
 
 [00:58:36] Dorian Weisel:  
-Well, that's that's hard to place. My business really is not in the in the futuristic, but in trying to articulate what information about currently what's going on and let individuals draw their own conclusions.
+Well, that's that's hard to place. My business really is not in the futuristic, but in trying to articulate what information about currently what's going on and let individuals draw their own conclusions.
 
 [00:58:51] Art Bell:  
 All right.
@@ -865,7 +865,7 @@ What what is going on is a very elaborate, dramatic story that you know is told 
 Right.
 
 [00:59:55] Dorian Weisel:  
-Now, the Landers earthquake as far as I'm concerned is probably the most significant earthquake that has happened in the latter part of the of the century.
+Now, the Landers earthquake as far as I'm concerned is probably the most significant earthquake that has happened in the latter part of the century.
 
 [01:00:03] Art Bell:  
 Why?
@@ -998,7 +998,7 @@ I have. Real frank, if you want to explore that, you just very briefly. There is
 Right,
 
 [01:11:57] Dorian Weisel:  
-And thus we bind and gag all of all officials in all capacities, public and private, in our in our society via our court structure, our laws. And these people have to behave in accordance with that. They're all employed by somebody,
+And thus we bind and gag all of all officials in all capacities, public and private, in our society via our court structure, our laws. And these people have to behave in accordance with that. They're all employed by somebody,
 
 [01:12:15] Art Bell:  
 Of course. So you are uniquely qualified to be able to say what you're saying without necessarily giving names and that kind of thing. But really, that happened. In other words, you went to the Moscalleans.
@@ -1016,7 +1016,7 @@ Environment, educational, and scientific, and and in the U.S. Geological Survey,
 How did they come back to you? In other words, these scientists at first they pooh-poohed it. Then you say within a week they came back, and how did they approach you when they came back? I mean, in other words,
 
 [01:13:08] Dorian Weisel:  
-They said this would be this is something that from their perspective, in other words, in their way they focus on what they do in their trade. They never put these pieces together as loosely. They're more involved in the detail of a phenomenon. But given some time for some free thinking, rather than jumping and saying no, that sounds very very off the wall. They were able to say, listen, this isn't as off the wall as it initially sounds. It does fit what we know about Earth and Earth changes. All long-term geologic age changes on this Earth are known to occur dramatically. We do not have the rising and the falling of Earth of of sea level happen over tens of or hundreds of years. It happens in five years when it happens. It's we we have dramatic changes. The Earth is not perfectly spherical. It is it wobbles and the forces have to be released occasionally. We know we have dramatic changes in the location of where our poles, our magnetic poles exist. We have dramatic changes in where our actual true poles lie. These are changes that don't come just over long-winded periods of time. These are changes that come very dramatically. Right now, with the addition of man, you know, we can talk about some of them. But the ones that we're focusing on are ones that man really doesn't have an impact on. And yes, I see every every sign that says there's a in the in the areas that I focus on, there's a dramatic change occurring. I would like to put closure on the on the little scenario of the Landers earthquake.
+They said this would be this is something that from their perspective, in other words, in their way they focus on what they do in their trade. They never put these pieces together as loosely. They're more involved in the detail of a phenomenon. But given some time for some free thinking, rather than jumping and saying no, that sounds very very off the wall. They were able to say, listen, this isn't as off the wall as it initially sounds. It does fit what we know about Earth and Earth changes. All long-term geologic age changes on this Earth are known to occur dramatically. We do not have the rising and the falling of Earth of of sea level happen over tens of or hundreds of years. It happens in five years when it happens. It's we we have dramatic changes. The Earth is not perfectly spherical. It is it wobbles and the forces have to be released occasionally. We know we have dramatic changes in the location of where our poles, our magnetic poles exist. We have dramatic changes in where our actual true poles lie. These are changes that don't come just over long-winded periods of time. These are changes that come very dramatically. Right now, with the addition of man, you know, we can talk about some of them. But the ones that we're focusing on are ones that man really doesn't have an impact on. And yes, I see every every sign that says there's a in the areas that I focus on, there's a dramatic change occurring. I would like to put closure on the little scenario of the Landers earthquake.
 
 [01:14:49] Art Bell:  
 Yes, please.
@@ -1249,7 +1249,7 @@ Hi. We've been hearing a lot about seismic activity on the west coast, and recen
 All right, Dorian, he is right. I've had a lot of callers from South Dakota, a lot of listeners up in Sioux Falls in that area, suddenly phoned in and said, "My God, we're beginning to have earthquakes." And normally, the Dakotas and Wisconsin; these are not earthquake-prone areas.
 
 [01:36:08] Dorian Weisel:  
-No, they actually, I believe, they are. It's just that we're talking about time scale, and that in the longer range picture, that there's a there's a massive amount of earthquakes that we know about having have occurred over time back there, and it's just a matter of what's the mechanism involved in that. Because they aren't as frequent, the amount of study, I believe, hasn't been the same as we see in California. Going back to if the core of the Earth shifts, everything has to be has to reflect that change. One of another clues that I would suggest everyone be attentive to is that for the last couple months, Yellowstone National Park has shown signs of potential renewed volcanic activity. That's right, and that's another key of something further east. I really don't have a larger view of that whole part of the world. It's just that these are unusual events in themselves, and they fall in line as pieces of the puzzle, if you will.
+No, they actually, I believe, they are. It's just that we're talking about time scale, and that in the longer range picture, that there's a massive amount of earthquakes that we know about having have occurred over time back there, and it's just a matter of what's the mechanism involved in that. Because they aren't as frequent, the amount of study, I believe, hasn't been the same as we see in California. Going back to if the core of the Earth shifts, everything has to be has to reflect that change. One of another clues that I would suggest everyone be attentive to is that for the last couple months, Yellowstone National Park has shown signs of potential renewed volcanic activity. That's right, and that's another key of something further east. I really don't have a larger view of that whole part of the world. It's just that these are unusual events in themselves, and they fall in line as pieces of the puzzle, if you will.
 
 [01:37:18] Art Bell:  
 Well, again, I know that you feel safe where you are, a quarter mile from the crater. Yeah, but if there was this giant shift of the core and magma shift along with it. Is it not likely that Kilauea would, when this all begins, Kilauea would react as well.
@@ -1417,7 +1417,7 @@ Well, I guess I was wondering with regard to that, astrologers are kind of looki
 If we had to care for each other instead of care for our own desires, we would call that a major shift in consciousness here. And if we had a number of disruptions in our current economic system, where we became more isolated and we became more confronted by our own survival, we would love each other or kill each other, but get over with it. And right now, all all that we do is just to what's the worth of sitting around watching TV for the rest of our lives, especially when we don't love our neighbors.
 
 [01:47:41] Art Bell:  
-So again, you do expect these earth changes, don't you? And you expect they will produce ultimately some sort of some sort of change, positive or negative. We'll get back to Dorian in just a second and ask him about exactly that.
+So again, you do expect these earth changes, don't you? And you expect they will produce ultimately some sort of change, positive or negative. We'll get back to Dorian in just a second and ask him about exactly that.
 
 [01:50:15] Art Bell:  
 From the Big Island of Hawaii, not a quarter mile from the crater at Kilauea. My guest is Dorian Weisel, and all the things he's saying, the things that sort of provide an underscore to those things Gordon Michael Scallion is saying.
@@ -1491,7 +1491,7 @@ Now, I want to. What I want to do with you, Dorian, is go back to what you were 
 Yeah.
 
 [01:56:15] Dorian Weisel:  
-Yeah. The shelf broke off. That was before it broke off. It's gone. It's a it's a floating iceberg, and it's melting. And and I have have recently read scientific accounts of what just without the mankind part of this, what we know about these cycles of the freezing and the releasing it back into water of water, and it's now understood that when the water releases, let's say the Earth is warming, we understand that generically we are warming a very small amount all the time, and as that's happening, we are coming out of an ice age, and there's something like 300 feet of ocean level fluctuation between ice age and thawing, and ice age and thawing, and we've only released about a hundred feet of that 300 feet as we're coming out of the ice age that we're coming out of. Thus, we are destined to have something like 200 feet of ocean rise without all these other discussions. Just forget the other ones.
+Yeah. The shelf broke off. That was before it broke off. It's gone. It's a floating iceberg, and it's melting. And and I have have recently read scientific accounts of what just without the mankind part of this, what we know about these cycles of the freezing and the releasing it back into water of water, and it's now understood that when the water releases, let's say the Earth is warming, we understand that generically we are warming a very small amount all the time, and as that's happening, we are coming out of an ice age, and there's something like 300 feet of ocean level fluctuation between ice age and thawing, and ice age and thawing, and we've only released about a hundred feet of that 300 feet as we're coming out of the ice age that we're coming out of. Thus, we are destined to have something like 200 feet of ocean rise without all these other discussions. Just forget the other ones.
 
 [01:57:19] Art Bell:  
 Wait, wait a minute. Let me get this straight. Hold it, Dorian. Let me get it straight. Two hundred feet of ocean rise.
@@ -1734,7 +1734,7 @@ That's the area you're talking about, there, right?
 Well, you have to understand you you live in the Cascade Range. That your network is in the Cascade Range, essentially, the lower part of it, but it's still the Cascade Range. And what drives that?
 
 [02:10:24] Art Bell:  
-All right, look, we're at the we're at the top of the hour. I think I get the picture. So today we'll be back with Dorian next hour. Stay right where you are.
+All right, look, we're at the top of the hour. I think I get the picture. So today we'll be back with Dorian next hour. Stay right where you are.
 
 [02:12:16] Art Bell:  
 Then I'll tell you what: if you've got a fax machine, you can fax me a question for Dorian Weisel while he's still there on the edge of the crater on the Big Island of Hawaii. He is our guest. He is he is right there, and he has come to terms with it. Doesn't mind being there. So before you criticize him for talking about the insanity of other people living in areas that seem explosive, possibly explosive, with the coming Earth changes, understand that he has come to terms, in sort of the way that the fellow rode the atomic bomb down and came to terms-that sort of thing. That was Fail Safe, I think. That was Dorian, wasn't that Fail Safe?
@@ -1875,7 +1875,7 @@ Absolutely, I don't think there's any way to enter life other than that. I mean,
 I know. I kind of believe that too, and I'm just common old person. And I, but I feel it. I feel it. The hair is on the back of my neck. Every part of my being is telling me Mother Earth is getting ready to do something or another.
 
 [02:16:45] Dorian Weisel:  
-Okay, so I personally am one that believes that all is okay. It's like there's some sense of perfection, even though I can't see it. So I guess you might call that faith. I have faith in perfection, even though I can't achieve a vision of it myself and around me. So I spoke of agony. I spoke of hurt. I spoke of all sorts of things I see, and somehow I sense that there is. I have this faith that there's a way out of this. There's a there's a gift in this, as you said, some other person might have observed. There's a gift in this.
+Okay, so I personally am one that believes that all is okay. It's like there's some sense of perfection, even though I can't see it. So I guess you might call that faith. I have faith in perfection, even though I can't achieve a vision of it myself and around me. So I spoke of agony. I spoke of hurt. I spoke of all sorts of things I see, and somehow I sense that there is. I have this faith that there's a way out of this. There's a gift in this, as you said, some other person might have observed. There's a gift in this.
 
 [02:17:20] Art Bell:  
 My network person, who is in Medford during the break, I talked to him, and he said, "Magma boldly going where no magma has gone before." There you go.
@@ -1947,7 +1947,7 @@ If you get volcanism, run for your life because what that area is is a floodplai
 Yes, Oregon, North Eastern Oregon.
 
 [02:19:42] Dorian Weisel:  
-I actually don't know understand the backside of the Cascades and how that tapers off. Yeah, I do. I you'll you'll note that I drew on those mountains and the mountain ranges a lot in my book on Fire on the Mountain. That I really make an analogy between the Hawaiian volcanism and the Cascade Range. Yeah, and but it really is centered around the idea that you have a plate coming in from under the Pacific and going inland so far, but under the crust of the of the continent, and then melting and then rising to the surface, so the story sort of ends at the volcanoes and doesn't really go east. But what is happening in the continent as a whole, is that between the center of the continent and all the way through all of you know, like from Utah and such, all those mountains coming into Nevada and stuff. If you look at a large map of the country, you would see a whole bunch of strikes in the earth, a bunch of ridges and valleys that run north and south, and that essentially is that entire stretch of real estate stretching and creating these ridges and valleys by ripping itself apart as it's migrating west. Whereas the land back in the eastern part of the country is not migrating at the same rate, so the earth is being ripped apart, and in the you said in the in the further east in Yellowstone area, there's a hot spot. Like Hawaii is over a hot spot, there's a hot spot under Yellowstone. So there's a force of magmatic intrusion there that's helping in and helping you know it permeates through those breaks in the Earth.
+I actually don't know understand the backside of the Cascades and how that tapers off. Yeah, I do. I you'll you'll note that I drew on those mountains and the mountain ranges a lot in my book on Fire on the Mountain. That I really make an analogy between the Hawaiian volcanism and the Cascade Range. Yeah, and but it really is centered around the idea that you have a plate coming in from under the Pacific and going inland so far, but under the crust of the continent, and then melting and then rising to the surface, so the story sort of ends at the volcanoes and doesn't really go east. But what is happening in the continent as a whole, is that between the center of the continent and all the way through all of you know, like from Utah and such, all those mountains coming into Nevada and stuff. If you look at a large map of the country, you would see a whole bunch of strikes in the earth, a bunch of ridges and valleys that run north and south, and that essentially is that entire stretch of real estate stretching and creating these ridges and valleys by ripping itself apart as it's migrating west. Whereas the land back in the eastern part of the country is not migrating at the same rate, so the earth is being ripped apart, and in the you said in the in the further east in Yellowstone area, there's a hot spot. Like Hawaii is over a hot spot, there's a hot spot under Yellowstone. So there's a force of magmatic intrusion there that's helping in and helping you know it permeates through those breaks in the Earth.
 
 [02:21:19] Art Bell:  
 All right, I want to ask a question, and it is if if there would be a safe area to go to, assuming that somebody wanted to believe all this might occur and they wanted to go away, run away to a safe place, where would be a safe place?
@@ -2001,7 +2001,7 @@ Yes.
 A hundred feet of rock.
 
 [02:22:55] Dorian Weisel:  
-And the and the land of that town was at seashore, and there's about a quarter mile of new real estate, you know, to the edge of the island.
+And the land of that town was at seashore, and there's about a quarter mile of new real estate, you know, to the edge of the island.
 
 [02:23:02] Art Bell:  
 Are they developing it yet?
@@ -2034,7 +2034,7 @@ Yeah, me too.
 I was curious: is how they are formed, volcanoes. Is any mountain capable of becoming a volcano?
 
 [02:24:17] Art Bell:  
-Yeah, that's a that's a good question. Really, it is a good question. Could a volcano, Dorian, begin to form anywhere? Literally, is any mountain suspect of becoming a volcano, or is a volcano just as likely to erupt on the old flat ground somewhere?
+Yeah, that's a good question. Really, it is a good question. Could a volcano, Dorian, begin to form anywhere? Literally, is any mountain suspect of becoming a volcano, or is a volcano just as likely to erupt on the old flat ground somewhere?
 
 [02:24:35] Dorian Weisel:  
 No, volcanoes are associated with some access through the crust of the Earth for that hot material to vent. So you have to have something that that is conducive or not. An area like the Himalayas would not be. They're caused by the compression of the Asian continent, as as India, the subcontinent of India, rammed into the continent and pushed that rock together. So you can imagine very dense material that's very thick as it's been compressed and piled up and compressed. Whereas Hawaii is in the middle of the Pacific Ocean, where the crust is very thin under a big load of the ocean and stretched very thin. So you have we have the ability for the magma to come out through the crust here. It's got a path of least resistance. Part of the equation involved.
@@ -2076,7 +2076,7 @@ How I Learned to Love the Bomb.
 That's right. That's right, and that's how I'm thinking of Dorian.
 
 [02:29:23] Caller 20:  
-About first of all, one big thing. A lot of people. I mean, when you stop and think of the changes that you guys are talking about, and I really believe that it's going to happen. It's one thing for it to happen over the course of a year. It's quite another thing for a lot of people get terrified at the at the aspect of it happening all in one day, especially people who live on the New Madrid fault.
+About first of all, one big thing. A lot of people. I mean, when you stop and think of the changes that you guys are talking about, and I really believe that it's going to happen. It's one thing for it to happen over the course of a year. It's quite another thing for a lot of people get terrified at the aspect of it happening all in one day, especially people who live on the New Madrid fault.
 
 [02:29:45] Dorian Weisel:  
 Well, they've got a pretty good history of having pretty catastrophic stuff happening in one day.
@@ -2091,7 +2091,7 @@ Going back to the idea that this is all one system,
 Yes, yes,
 
 [02:30:08] Dorian Weisel:  
-Absolutely. I mean, again, the other notion is our perception of the of the situation, and and I really would caution anybody to be too much in belief of their own way of seeing it. So, in other words, we can't encompass it all.
+Absolutely. I mean, again, the other notion is our perception of the situation, and and I really would caution anybody to be too much in belief of their own way of seeing it. So, in other words, we can't encompass it all.
 
 [02:30:26] Art Bell:  
 All right, sir. So put another way, it may play in Peoria.
@@ -2196,7 +2196,7 @@ Hi, Dorian.
 Hi.
 
 [02:39:43] Caller 21 (Rick):  
-I'm here in Portland, sitting just a few tens of feet above sea level, while you're comfortably at 4,000 feet. Got it. With the melting icebergs. Yep. From a little while back. Now, actually, with the melting icebergs, that doesn't cause concern to me here at a few tens of feet above sea level, as the as the icebergs melt, that's not going to change sea level. They're already displacing the mass of water equal to their weight.
+I'm here in Portland, sitting just a few tens of feet above sea level, while you're comfortably at 4,000 feet. Got it. With the melting icebergs. Yep. From a little while back. Now, actually, with the melting icebergs, that doesn't cause concern to me here at a few tens of feet above sea level, as the icebergs melt, that's not going to change sea level. They're already displacing the mass of water equal to their weight.
 
 [02:40:17] Dorian Weisel:  
 Yeah, I tried to think that out, and I you know, is what is it, forty to one or something? When we're talking about it's above below water level and above, and and like all I could come up with was these numbers that these people are talking about has to equate to that above sea level issue, and but I still haven't thought it out entirely. There is, if for those who who at the same time want to conjure this up and think about it and and justify it with scientific data, you know, I really suggest going on the net because there's an awful lot of stuff out there about that that is just people's published material, etcetera, rather than my my off the wall thoughts. But is for those who want to follow this and maybe find another puzzle to what they've been exposed to through Gordon, I would suggest that there's a man named Hank Wesselman who wrote a book called Spiritwalker that is just segues into it incredibly, and it's about experiences 5,000 years hence from now, and it is incredibly tied to the Hawaiian people in an odd sense. But the the the what this man by being able to go forward in time and have an experience through another life, another person alive 5,000 years ago, came back with just segues perfectly all into all of this.

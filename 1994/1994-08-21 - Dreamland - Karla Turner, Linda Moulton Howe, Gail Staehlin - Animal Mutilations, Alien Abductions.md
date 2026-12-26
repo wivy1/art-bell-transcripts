@@ -1278,7 +1278,7 @@ Right. There's a number of possibilities that could explain it. One female who h
 The responses of people to these so-called hybrid infants that they're shown and told belong to them in some way ranges from instant love and bonding to repulsion to bewilderment to rejection. There's not an overwhelming sense across the board that these are really their children. There's that scenario being presented for them, but whether it's an accurate one or not, we don't know.
 
 [01:26:45] Art Bell:  
-So there's no, there's no sense of what they're trying to achieve with that kind of union.
+So there's no sense of what they're trying to achieve with that kind of union.
 
 [01:26:50] Karla Turner:  
 Well, I can see a number of reasons they might want to, but again, we're theorizing: to bond us in a certain subordinate position, to convince us on some level that this a benevolent interference, to elicit more cooperation from us. If you're bonded by sharing offspring, that's a pretty close bond.

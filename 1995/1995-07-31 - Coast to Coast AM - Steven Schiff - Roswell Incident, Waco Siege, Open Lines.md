@@ -32,7 +32,7 @@ I'm glad to have you. And I know it's a particular stress because I know you're 
 All right, Congressman. Let's go back a little bit before we get to what's happened. And one of the reasons I want to have you on: How in the world did you get involved in the beginning in all of this? In other words, why call for an investigation into what happened in Roswell? What piqued your interest?
 
 [00:03:42] Steven Schiff:  
-Well, first I just want to, Art, get in one thing, and hope we can get to it at some point, but this is just for listeners in New Mexico. There was a article in the in the Albuquerque Journal Saturday morning, written by a gentleman named Richard Parker, who's the Albuquerque Journal's Washington correspondent, about the General Accounting Report that I released, received Friday and released Friday, that states my conclusion that this was a balloon, and I have never stated any conclusion. So, to say the least, this article is way off. So, at the appropriate time, I'd like to go back and -
+Well, first I just want to, Art, get in one thing, and hope we can get to it at some point, but this is just for listeners in New Mexico. There was a article in the Albuquerque Journal Saturday morning, written by a gentleman named Richard Parker, who's the Albuquerque Journal's Washington correspondent, about the General Accounting Report that I released, received Friday and released Friday, that states my conclusion that this was a balloon, and I have never stated any conclusion. So, to say the least, this article is way off. So, at the appropriate time, I'd like to go back and -
 
 [00:04:19] Art Bell:  
 Oh, we, we absolutely will.
@@ -96,7 +96,7 @@ That is not what actually happened. I said that I thought this was a routine req
 Can you describe it?
 
 [00:09:19] Steven Schiff:  
-Certainly. The - I got a response back from the from the Air Force, and I have no problem with that, that the Secretary of Defense sends something to the Air Force that's also routine. The Air Force sent back about a one sentence letter that said, "We sent your request about Roswell to the National Archives." Period. And what I would - to say the least, I was taken back by this, and I was taken back because, first of all, I didn't write to the National Archives. I wrote to the Department of Defense.
+Certainly. The - I got a response back from the Air Force, and I have no problem with that, that the Secretary of Defense sends something to the Air Force that's also routine. The Air Force sent back about a one sentence letter that said, "We sent your request about Roswell to the National Archives." Period. And what I would - to say the least, I was taken back by this, and I was taken back because, first of all, I didn't write to the National Archives. I wrote to the Department of Defense.
 
 [00:09:47] Art Bell:  
 You expected an answer from that?
@@ -216,13 +216,13 @@ All right. Well, the, the big, the big news seems to be that the records, or at 
 [00:16:41] Steven Schiff:  
 You got it right.
 
-Although, here's where I'd like to interject the correction to the to the Albuquerque Journal article. The the Journal article says that I concluded that this that I personally concluded that this was a was a balloon, and the balloon they're talking about it comes this way in September of 1994. This is this is several months after I've asked the GAO to do this investigation. The Air Force issued a new report, and the new report said that they admitted that this was not a weather balloon, which is interesting because that's what they've been saying for almost 50 years that it was a weather balloon.
+Although, here's where I'd like to interject the correction to the Albuquerque Journal article. The the Journal article says that I concluded that this that I personally concluded that this was a was a balloon, and the balloon they're talking about it comes this way in September of 1994. This is this is several months after I've asked the GAO to do this investigation. The Air Force issued a new report, and the new report said that they admitted that this was not a weather balloon, which is interesting because that's what they've been saying for almost 50 years that it was a weather balloon.
 
 [00:17:20] Art Bell:  
 Correct.
 
 [00:17:22] Steven Schiff:  
-And a weather balloon, by the way, never fit the circumstances. This doesn't mean that it had to be an extraterrestrial, but there is really, in my mind, a great deal of testimony that that at the crash site there was a high degree of military security that the that the remnants of what were taken were flown on a single plane off to be examined at Wright-Patterson Air Force Base. Ultimately. Now, you don't do that with a weather balloon. You don't. You don't treat a weather balloon that way.
+And a weather balloon, by the way, never fit the circumstances. This doesn't mean that it had to be an extraterrestrial, but there is really, in my mind, a great deal of testimony that that at the crash site there was a high degree of military security that the remnants of what were taken were flown on a single plane off to be examined at Wright-Patterson Air Force Base. Ultimately. Now, you don't do that with a weather balloon. You don't. You don't treat a weather balloon that way.
 
 [00:17:52] Art Bell:  
 No.
@@ -298,7 +298,7 @@ Go on. But that's also because not just because I'm a New Mexican, obviously, bu
 That's right.
 
 [00:22:24] Steven Schiff:  
-In a nutshell, the story said that I concluded that the crashed vehicle was this new Air Force explanation of a of a detection device for Soviet nuclear testing. Absolutely not true. What I did say was I never believed the original weather balloon story, which does not convert into accepting the new story at face value. That was the creation of the author.
+In a nutshell, the story said that I concluded that the crashed vehicle was this new Air Force explanation of a detection device for Soviet nuclear testing. Absolutely not true. What I did say was I never believed the original weather balloon story, which does not convert into accepting the new story at face value. That was the creation of the author.
 
 And further, just the the subheadlines reads in the Albuquerque Journal: ‘The GAO report backs the balloon story.’ Now that's a subjective interpretation, but it's not mine. I think the GAO was careful not to back any any particular conclusion. I don't think that report at all.
 
@@ -408,7 +408,7 @@ Excuse me.
 No problem.
 
 [00:31:29] Steven Schiff:  
-I have no way of resolving it. I mean, all I can do is put out there what the what the military told me that they were destroyed, and if not according to policy, at least not malevolently is what is what they suggest.
+I have no way of resolving it. I mean, all I can do is put out there what the military told me that they were destroyed, and if not according to policy, at least not malevolently is what is what they suggest.
 
 But you know, I'm part of the government too, and that's one reason I got into this. As we talked about earlier, I decided that people have a right to information from their government. No one, no one has the right to arbitrarily sit there and decide if the subject matter is important enough within the government. Will we bother ourselves to provide the information?
 
@@ -538,7 +538,7 @@ Irresistible on their part.
 [00:40:20] Steven Schiff:  
 Right, but they don't tell anyone. It's on their part. They don't tell anyone that they're the ones that generate the story. I saw the movie and went on with my work. The idea of a story came when they called me.
 
-Anyway, this is what the this is what the film shows, and once again, it's like the GAO report. Our people, I think, will have access to it shortly and can make up their own minds. And I'm not trying to persuade anybody one way or the other. But in essence, the film appeared - purported to be an autopsy of an alien, and what what you saw were were I believe it was two people who appeared to be doctors. I think there may be a third one behind a glass door, and they were completely covered head to toe in protective garb. And of course, if there really was an alien, and you remember what smallpox did to the Native American population, that's exactly what they should do, so that an alien smallpox doesn't get loose here.
+Anyway, this is what the film shows, and once again, it's like the GAO report. Our people, I think, will have access to it shortly and can make up their own minds. And I'm not trying to persuade anybody one way or the other. But in essence, the film appeared - purported to be an autopsy of an alien, and what what you saw were were I believe it was two people who appeared to be doctors. I think there may be a third one behind a glass door, and they were completely covered head to toe in protective garb. And of course, if there really was an alien, and you remember what smallpox did to the Native American population, that's exactly what they should do, so that an alien smallpox doesn't get loose here.
 
 [00:41:09] Art Bell:  
 Sure.
@@ -740,7 +740,7 @@ There, there was a a government expert on this said, "Well, this, this fire had 
 Sure.
 
 [00:55:38] Steven Schiff:  
-And is it possible that that either all these vehicles coming at the building at one time, or the ensuing panic? I'm trying to I'm trying to picture what it must have been like inside the building, even if some members inside fired shots at the first vehicle. I think that's a possibility. It doesn't mean everybody inside was was armed and ready to start shooting.
+And is it possible that that either all these vehicles coming at the building at one time, or the ensuing panic? I'm trying to picture what it must have been like inside the building, even if some members inside fired shots at the first vehicle. I think that's a possibility. It doesn't mean everybody inside was was armed and ready to start shooting.
 
 [00:56:01] Unknown Speaker 1:  
 Right.
@@ -844,7 +844,7 @@ Good morning. My guest, my honored guest, is Congressman Steven Schiff. Up now a
 We've discussed Roswell, and now we're going to, in just a moment, get the telephone lines open back right away to Congressman Schiff. You're back on the air again, sir. And you were kind of summarizing two two aspects of Waco.
 
 [01:05:24] Steven Schiff:  
-I know you want to get the call, so let me just give two examples. The first I've given, I think the government had information of potential illegal firearms activity at the at the Branch Davidian compound, which shows me that they weren't just going around looking for an unpopular group to go after by itself. But the dimensions of the mistakes that were made by the government at that point are much greater than than the Treasury Department report states. The Treasury Department report blames certain supervisors at the scene for having botched the plan. Raid, in my view, the raid was mistake. What has come out to me from these hearings is an overwhelming view that the Bureau of Alcohol, Tobacco, and Firearms got the idea of a military kind of assault on the compound, and even though that was risky to their own agents, even though that was risky to children inside, a child abuse worker from the state of Texas has called that a fatal mistake. They were going to go ahead, come come heck or high water on that. Nothing was going to dissuade them.
+I know you want to get the call, so let me just give two examples. The first I've given, I think the government had information of potential illegal firearms activity at the Branch Davidian compound, which shows me that they weren't just going around looking for an unpopular group to go after by itself. But the dimensions of the mistakes that were made by the government at that point are much greater than than the Treasury Department report states. The Treasury Department report blames certain supervisors at the scene for having botched the plan. Raid, in my view, the raid was mistake. What has come out to me from these hearings is an overwhelming view that the Bureau of Alcohol, Tobacco, and Firearms got the idea of a military kind of assault on the compound, and even though that was risky to their own agents, even though that was risky to children inside, a child abuse worker from the state of Texas has called that a fatal mistake. They were going to go ahead, come come heck or high water on that. Nothing was going to dissuade them.
 
 And just one example that demonstrates that is that they got military-type training from the military for their agents for this for this raid by telling the military unit they went to that this was a drug raid, and the reason they had to do that was, this military unit had a this was a special had special operations troops available, but only for training dealing with anti-drug activities.
 
@@ -1013,7 +1013,7 @@ One is the constant bringing up of the National Rifle Association. The National 
 Not defensible.
 
 [01:21:17] Art Bell:  
-No, right. There were a number of officials in the in the White House, Congressman, who expressed worry prior to the hearings that these hearings would be used as an agenda to hurt gun control. And I thought those very interesting statements.
+No, right. There were a number of officials in the White House, Congressman, who expressed worry prior to the hearings that these hearings would be used as an agenda to hurt gun control. And I thought those very interesting statements.
 
 [01:21:32] Steven Schiff:  
 Well, but the point is, this testimony is available for everyone to see. It is. Nobody has indicated, assuming that this misrepresentation occurred, and it sounds like it to me- no one has explained how that has anything to do with the actual hearing, in terms of witnesses testifying with their own testimony. No one has been able to relate. Although the speaking of accusations, the accusation has been made because of that incident. The hearings are tainted. Nobody has ever explained logically how, assuming that one that incident occurred, how that has at all affected the witnesses who've testified, and the purpose of that is to get the news media to focus on the National Rifle Association rather than on the Waco hearings, which might show additional failures of the government on the government side of this.
@@ -1497,7 +1497,7 @@ Boy, I don't know if I follow that or not. I also did not think, under the circu
 I appreciate your call, sir. East of the Rockies, you are on the air. Hello there.
 
 [02:04:30] Caller 12:  
-Hello. Actually, I'm calling on request. I have a, I have a near and dear friend of mine who lives in Phoenix, Arizona, who called me up all frantically and insisting that I call you because I live in Rhode Island.
+Hello. Actually, I'm calling on request. I have a near and dear friend of mine who lives in Phoenix, Arizona, who called me up all frantically and insisting that I call you because I live in Rhode Island.
 
 [02:04:45] Art Bell:  
 I see.
@@ -1692,7 +1692,7 @@ No, but sir, I, I, I watch everything very closely.
 [02:15:29] Caller 14 (Peter):  
 My turn, Mr. Doc Democrat. My turn right now.
 
-And as far as the bullets in the in the kid's head, you ask some of those ATF members where it is. How come it is that they got for souvenirs? I want America to know this- for souvenirs in their possession. It was asked to retrieve from them, their own department at ATF, the skulls of these kids. That is an atrocity. That is an absolute atrocity.
+And as far as the bullets in the kid's head, you ask some of those ATF members where it is. How come it is that they got for souvenirs? I want America to know this- for souvenirs in their possession. It was asked to retrieve from them, their own department at ATF, the skulls of these kids. That is an atrocity. That is an absolute atrocity.
 
 And let me remind you one last thing: as a Vietnam veteran, you have no knowledge, no knowledge whatsoever about CS gas. You have no knowledge.
 
@@ -1871,7 +1871,7 @@ Yeah,
 You know, my-
 
 [02:24:31] Caller 17:  
-I kind of wondered, and I figured, well, from the from the evening news, all we've heard about is Florida, and I thought, well, you know, maybe it wasn't very big, and they kind of pushed it aside for the weather in Florida.
+I kind of wondered, and I figured, well, from the evening news, all we've heard about is Florida, and I thought, well, you know, maybe it wasn't very big, and they kind of pushed it aside for the weather in Florida.
 
 [02:24:44] Art Bell:  
 Any, any seven-plus earthquake is big. Now, very important is where it occurs. Yeah, you know, if it occurs in a populated area, then you've got a lot of trouble. There were, I guess, some deaths associated with it. I'm sorry, I don't have the specific information, but it does seem to track with what Mr. Scallion has been saying.
@@ -2378,7 +2378,7 @@ And can I mention last names?
 Ah, no.
 
 [02:50:28] Caller 24:  
-Okay. And this was Lookout Mountain Road, Rilliet Park. And we come around the corner, and there's a there's a recreation area on the right side. They have company picnics in there. They got a baseball diamond, picnic tables, etc.
+Okay. And this was Lookout Mountain Road, Rilliet Park. And we come around the corner, and there's a recreation area on the right side. They have company picnics in there. They got a baseball diamond, picnic tables, etc.
 
 [02:50:44] Art Bell:  
 Right.
@@ -2428,7 +2428,7 @@ Maybe we ought to call him Fastfoot.
 [02:51:59] Caller 24:  
 Yeah, but, you know, the UFO thing. You know, I think there's a relationship between the two.
 
-And a related story in 1984, which about 6 years later, friends of mine on the mountain, David and Wendy, they found a human hand in their in their dog pen.
+And a related story in 1984, which about 6 years later, friends of mine on the mountain, David and Wendy, they found a human hand in their dog pen.
 
 [02:52:19] Art Bell:  
 Bad.
@@ -2516,7 +2516,7 @@ Yes, I did. And also, you know, they still haven't asked any of these agents abo
 Okay. Well, we've all heard this so many times, sir. We kind of know what wasn't, what hasn't been testified to so far.
 
 [02:58:14] Caller 26 (Woody):  
-But don't you think, Art, that if they don't, if they're not going to, if they're not going to even ask the questions, then they're really not trying to get to the truth?
+But don't you think, Art, that if they don't, if they're not going to even ask the questions, then they're really not trying to get to the truth?
 
 [02:58:23] Art Bell:  
 Well, I'd be more inclined to be in agreement with you when it's over and it hasn't happened. I mean, it's not over yet at all, sir. I mean, come on.
@@ -2606,7 +2606,7 @@ Yes, you were surprised at Janet Reno refusing to accept any blame for this, act
 Yes, sir.
 
 [03:08:22] Caller 28:  
-That that didn't surprise me one little bit. Not I'm not saying this because of Janet Reno, because anybody who has had any experience in fighting the federal government, I mean high level bureaucrats, is going to tell you that bureaucrats have gotten to the point they think they're little gods and they never admit doing anything wrong. I mean that's just that's just their mindset. You know what they do is right because they do it because they can't do wrong. They're incapable of doing anything wrong. I'm sorry, that's just the way things have gotten.
+That that didn't surprise me one little bit. Not I'm not saying this because of Janet Reno, because anybody who has had any experience in fighting the federal government, I mean high level bureaucrats, is going to tell you that bureaucrats have gotten to the point they think they're little gods and they never admit doing anything wrong. I mean that's just their mindset. You know what they do is right because they do it because they can't do wrong. They're incapable of doing anything wrong. I'm sorry, that's just the way things have gotten.
 
 [03:08:52] Art Bell:  
 Well, it's to a point now. I care much less about them than I do the relationship between the American people and what they perceive as their government. It's getting dangerous.

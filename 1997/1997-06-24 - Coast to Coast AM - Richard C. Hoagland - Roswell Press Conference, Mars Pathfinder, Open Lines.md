@@ -3117,7 +3117,7 @@ I have a couple comments for you. First of all, we also had a 4.5 earthquake her
 Right.
 
 [03:09:22] Caller 47 (Willow):  
-Early this morning. And second of all, I'm wondering about this time compression thing. I'm sure that you've seen a Time magazine with the with the Roswell files cover.
+Early this morning. And second of all, I'm wondering about this time compression thing. I'm sure that you've seen a Time magazine with the Roswell files cover.
 
 [03:09:33] Art Bell:  
 Yes.
@@ -3453,7 +3453,7 @@ On this dummies thing here.
 Yes.
 
 [03:23:37] Caller 53:  
-I think the Pentagon and United States Air Force-they should win an award for the best comedy for a soundbite on the on the news. What do you think?
+I think the Pentagon and United States Air Force-they should win an award for the best comedy for a soundbite on the news. What do you think?
 
 [03:23:49] Art Bell:  
 Well, it was more than a soundbite; it was like 30 minutes. But they should win an award for something.

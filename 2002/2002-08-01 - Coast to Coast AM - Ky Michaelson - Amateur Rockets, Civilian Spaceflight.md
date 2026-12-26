@@ -112,7 +112,7 @@ Yeah, just very kind of scruffy, to be honest with you. And I was really fascina
 Yes.
 
 [00:27:27] Caller 1 (Teresa):  
-And he stood there and he put two pens. He said, "You have two pens." I said, "Yeah, I do, right here." Put them on the counter, and he says, "This might shock you a little bit, but my nose might start to bleed." And at this point, I'm thinking, "My God, I got a psycho here." I stood back from the counter, and I'm not kidding. I got this on tape. All of a sudden, the pen started rising up off the counter. He went into this trance, and all of a sudden, these pens went up off the off the counter and started spinning and dropped. Okay, this freaked me out.
+And he stood there and he put two pens. He said, "You have two pens." I said, "Yeah, I do, right here." Put them on the counter, and he says, "This might shock you a little bit, but my nose might start to bleed." And at this point, I'm thinking, "My God, I got a psycho here." I stood back from the counter, and I'm not kidding. I got this on tape. All of a sudden, the pen started rising up off the counter. He went into this trance, and all of a sudden, these pens went up off the counter and started spinning and dropped. Okay, this freaked me out.
 
 [00:27:56] Art Bell:  
 Whoa! Now you have all of this.
@@ -488,7 +488,7 @@ Only when I hit the jump.
 The jump?
 
 [00:51:39] Ky Michaelson:  
-Yeah. Well, yeah. See, because we built a we built a little curve into the hill that we went off of, you know.
+Yeah. Well, yeah. See, because we built a little curve into the hill that we went off of, you know.
 
 [00:51:46] Art Bell:  
 In other words, you were going down a hill.
@@ -997,7 +997,7 @@ Oh, yeah, yeah, sure. No, wait a minute. What was this trucker going to do with 
 Oh, well, what happened? They had bought all the scrap out of Edwards Air Force Base. I mean, there was you know stainless steel tanks and braided lines and dog regulators, and they just bought this whole lot, and that was sitting on the top of it. I just when I saw that, I thought I was in heaven.
 
 [01:15:39] Art Bell:  
-In other words, they were going to they were going to probably melt it down for scrap.
+In other words, they were going to probably melt it down for scrap.
 
 [01:15:41] Ky Michaelson:  
 Oh yeah, that's what the government does. And
@@ -1021,7 +1021,7 @@ Yeah, I can imagine.
 Well, you know, the thing is, is you know, the government-they've done it many times. They've, I mean, you know, people have come in and bought computers and stuff like that from other countries, and all kinds of space hardware has been sold.
 
 [01:16:21] Art Bell:  
-I imagine a lot of people have asked you if the if the rocket on your roof is active.
+I imagine a lot of people have asked you if the rocket on your roof is active.
 
 [01:16:28] Ky Michaelson:  
 I've heard it. Yeah, I kind of years ago I used to tell the kids, well, maybe the Fourth of July or something. We'll kind of. I always thought of putting some special effects and some starts and stuff. But you know, no, the propulsion system's out of it now. But you know, all the brain, the brains and the electronics are still in that thing. I'm going to restore it one of these days. A friend of mine told me it should be in the Smithsonian.
@@ -1030,7 +1030,7 @@ I've heard it. Yeah, I kind of years ago I used to tell the kids, well, maybe th
 You know, really?
 
 [01:16:50] Ky Michaelson:  
-Yeah, it's a it's a very very rare rocket.
+Yeah, it's a very very rare rocket.
 
 [01:16:55] Art Bell:  
 You've been involved in a lot of movies, haven't you?
@@ -1060,7 +1060,7 @@ Well, you're attached. You have a very good harness that that's on you first off
 Yeah, but how does a steel cable stretch to decelerate?
 
 [01:18:38] Ky Michaelson:  
-It doesn't. There was a cam setup. It was built into the this device that where the brake would start coming on easily, but there's a there's a whole big story behind that. You know what really happened there and how we finally pulled it off.
+It doesn't. There was a cam setup. It was built into the this device that where the brake would start coming on easily, but there's a whole big story behind that. You know what really happened there and how we finally pulled it off.
 
 [01:18:54] Art Bell:  
 Well, just give me the capsule version. I mean, it says here the wind broke the cable like a minute after he hit.
@@ -1263,7 +1263,7 @@ Yeah, sure
 Did.
 
 [01:35:20] Ky Michaelson:  
-Yeah, it sure did. Yeah, you know, probably the most dangerous part of making a motor itself is when you first when you put when you put the aluminum in because of the of the dust and things like that. But we do it in a very safe very safe you know environment, and we've got experience working with it. We've been we started this project in 1995, building smaller motors and building bigger and bigger and bigger, and now we're up to what's known as an S 20,000, and that's the largest ever built by amateurs. The largest motor, like if you go and buy like an S this motor, you got an A motor. Well, then if you buy a B motor, that's twice as big as an A, and then if you go to C, that's twice as big, so they multiply in size. So, but this is a very, very large motor.
+Yeah, it sure did. Yeah, you know, probably the most dangerous part of making a motor itself is when you first when you put when you put the aluminum in because of the dust and things like that. But we do it in a very safe very safe you know environment, and we've got experience working with it. We've been we started this project in 1995, building smaller motors and building bigger and bigger and bigger, and now we're up to what's known as an S 20,000, and that's the largest ever built by amateurs. The largest motor, like if you go and buy like an S this motor, you got an A motor. Well, then if you buy a B motor, that's twice as big as an A, and then if you go to C, that's twice as big, so they multiply in size. So, but this is a very, very large motor.
 
 [01:36:04] Art Bell:  
 Now, how do you get permission to launch something of this magnitude?
@@ -1377,7 +1377,7 @@ I've seen something another real interesting propulsion system, and that's using
 Had
 
 [01:44:26] Ky Michaelson:  
-It. And this thing was actually flying. The problem is the heat was so high that I mean that that it you know it was way up in the way up in the air when it disintegrated just turned to sparks boom and just appeared and and titanium can withstand a tremendous amount of heat. So then that last thing I heard that they were going to be making a ceramic one and then going over to Russia because they're supposed to have the most powerful lasers in the world.
+It. And this thing was actually flying. The problem is the heat was so high that I mean that that it you know it was way up in the air when it disintegrated just turned to sparks boom and just appeared and and titanium can withstand a tremendous amount of heat. So then that last thing I heard that they were going to be making a ceramic one and then going over to Russia because they're supposed to have the most powerful lasers in the world.
 
 [01:44:49] Art Bell:  
 As a matter of fact, Russia is where this technology came from that Boeing is proceeding with right now.
@@ -1419,7 +1419,7 @@ I remember it well.
 I sat there in my living room listening to that, horrified, with everybody else saying, "Oh my God, America's done."
 
 [01:46:36] Ky Michaelson:  
-Yep. Yep. And we got caught with our pants down. You know, the government should be actually, you know, they should be encouraging people for like me and you in our in our group to do this because you know we you know there's always something to learn and you know why you know if I don't do it, then another country, somebody from another country, and it's going to be one more thing that wasn't done in this country just because we were suppressed by the government.
+Yep. Yep. And we got caught with our pants down. You know, the government should be actually, you know, they should be encouraging people for like me and you in our group to do this because you know we you know there's always something to learn and you know why you know if I don't do it, then another country, somebody from another country, and it's going to be one more thing that wasn't done in this country just because we were suppressed by the government.
 
 [01:47:02] Art Bell:  
 Well, NASA is not the world. As proud as I am of what NASA has done, mostly past history, to put all our eggs in one basket, NASA's just seems not like it's not American. I mean, in America, you know, we're individualistic, we're rugged. We, right? We're supposed to be able to do what we want to do. Have we made a terrible mistake by wrapping everything around NASA?
@@ -1455,7 +1455,7 @@ Ky Michaelson is my guest, an internationally known stuntman, rocket builder. He
 Now I have no idea whether it was Ky Michaelson's company or some other company, but I was contacted some time ago. It has not come to fruition yet, but a company was going to launch some stuff into space, and they contacted me, and they wanted me to be the spokesperson for their commercials. And they said we would be willing to launch something for you into space, you know, for doing this. And my wife and I talked about it. We're going to have our first, the first gold wedding bands, simple gold wedding bands that we got when we got married. We're going to have those put together, one inside the other, into the eternity symbol, and launch those. In fact, we've done that. They're ready. And I was just wondering if you know, are there others working on? Oh
 
 [01:52:14] Ky Michaelson:  
-Yes, there's a there's a number of people, and you know, but most of them have been discouraged, like I say, in the licensing process. And as a matter of fact, you know, Art, the you can be my guest and come out when we launch.
+Yes, there's a number of people, and you know, but most of them have been discouraged, like I say, in the licensing process. And as a matter of fact, you know, Art, the you can be my guest and come out when we launch.
 
 [01:52:27] Art Bell:  
 I'd love.
@@ -1845,7 +1845,7 @@ Well, yeah,
 Would you be tempted to go out and do it anyway?
 
 [02:09:35] Ky Michaelson:  
-Well, yeah. Well, no, not now because I have too much to lose. I have a home, I have a family, and I would lose all of that. And you know, if it was a misdemeanor, no problem. But you lose all that. And then when they have a $100,000 fine in a in a jail cell, you know, I'm not a, I'm no, I'm not a radical by no means, and I, you know, so I have to, you know, use my head a little bit.
+Well, yeah. Well, no, not now because I have too much to lose. I have a home, I have a family, and I would lose all of that. And you know, if it was a misdemeanor, no problem. But you lose all that. And then when they have a $100,000 fine in a jail cell, you know, I'm not a, I'm no, I'm not a radical by no means, and I, you know, so I have to, you know, use my head a little bit.
 
 [02:09:56] Art Bell:  
 Your young wife would hate that. My wife has what she calls veto power, you know, and I occasionally want to do things that hang gliding. I'm big on hang gliding, and oh well, yeah, I know, but she extends this veto power, and I'm wondering if your wife is. Oh
@@ -1980,7 +1980,7 @@ Yeah, because a balloon, they send balloons up to 100,000 feet. Well,
 Yeah, and then I mean, air's pretty but our goal is to launch right from you know right from ground zero.
 
 [02:18:49] Art Bell:  
-What are the, what are the problems in launching from a balloon as opposed to the ground?
+What are the problems in launching from a balloon as opposed to the ground?
 
 [02:18:53] Ky Michaelson:  
 The problem is, is to I mean, the thing it gets into the air current, you know, the wind, the currents, and it's gone. And then before you know it, you're sitting over a bunch of houses. I mean, you just it's a tough deal.
@@ -2142,7 +2142,7 @@ It's going to be- It's going to happen, and believe me, the civilians are going 
 If our government lets us, I mean, that's a pretty big if. I consider that a big if. I, you know, there's a reason I told you earlier about you know going to the moon, not going back, stopping the manned space program, except for LEO. So I'm not beyond thinking. that maybe we've been warned that we ought not be traversing large amounts of space. I mean, we want to go around the planet for certain reasons. Fine, but it's almost like we've been warned. I don't know if I certainly believe that, but I kind of halfway believe it. I can't explain why we've quit the way we have.
 
 [02:27:20] Ky Michaelson:  
-I can't either. But you know, from another, you know, I mean, you look at I've gone to you know the space seminars and stuff like that. But the one of the interesting things is, you know, I've seen people they're actually selling tickets for $5,000 to go in space in one year, and I've seen people that are gullible enough to hand that kind of money up, and just it's not. And I'm just going, what are they doing? And you know, I've seen you know women you know that weigh two hundred and fifty pounds. I want to leave this place you know, but you stop and think about it before anybody should ever do it. Sure, going in the space and coming back would be just great. You know, just a heck of a good time. But to live in the space and be in outer space, I think I think you should go to jail for one year and sit in a cell and say, "Is this what I want to do for the rest of my life?" You know, because that's basically what it is. Yeah, I mean, you're not going to be playing no tennis up out there. I mean, you know, who knows? Maybe in a thousand years from now, but when we're someplace else. But you have to you have to look at that. But from a tourist aspect, I mean, it's a very doable thing, and a lot of people who are listening to the show are going to be able to do that in in in the near
+I can't either. But you know, from another, you know, I mean, you look at I've gone to you know the space seminars and stuff like that. But the one of the interesting things is, you know, I've seen people they're actually selling tickets for $5,000 to go in space in one year, and I've seen people that are gullible enough to hand that kind of money up, and just it's not. And I'm just going, what are they doing? And you know, I've seen you know women you know that weigh two hundred and fifty pounds. I want to leave this place you know, but you stop and think about it before anybody should ever do it. Sure, going in the space and coming back would be just great. You know, just a heck of a good time. But to live in the space and be in outer space, I think I think you should go to jail for one year and sit in a cell and say, "Is this what I want to do for the rest of my life?" You know, because that's basically what it is. Yeah, I mean, you're not going to be playing no tennis up out there. I mean, you know, who knows? Maybe in a thousand years from now, but when we're someplace else. But you have to look at that. But from a tourist aspect, I mean, it's a very doable thing, and a lot of people who are listening to the show are going to be able to do that in in in the near
 
 [02:28:26] Art Bell:  
 Future. I have some pretty powerful friends who have a whole lot of money, and in fact, they are working on this whole tourist angle right now. I don't really know how much I can say. I know more than I can say, but there are facilities, let us say, that are being constructed by individuals for the purpose of making craft that will take tourists into space. You're aware of that?
@@ -2169,7 +2169,7 @@ Oh yes.
 And I understand that the physics involved in that and the math involved in it must be, you know, pretty high level.
 
 [02:29:29] Ky Michaelson:  
-Yes, we have a we have a program to figure that out, and I mean, we even had for the government we had to do a thousand simulations of what if situations if they if something happened, a thousand of them.
+Yes, we have a program to figure that out, and I mean, we even had for the government we had to do a thousand simulations of what if situations if they if something happened, a thousand of them.
 
 [02:29:42] Caller 11:  
 Wow.
@@ -2289,7 +2289,7 @@ All right, here we go. First time caller line, you're on the air with Ky Michael
 Hello, Ky. My name is Chris. By the way, Art, thank you so much for the Moody Blues. It brings back a lot of memories of doing observing stars and that with Moody Blues in the background. I'm kind of curious, Ky. This one that's going up now is this one you hope to keep up for four years?
 
 [02:37:17] Ky Michaelson:  
-Oh no, no, first next one. No, first we want to prove to the government that we build a propulsion system and a you know an airframe and all the electronics that we can do this. And you know once you do that, that's a big step. But you know we've launched four other rockets up to this point, right now where we're at. So, you know, we have a we have a record. We're not just talkers, and we were just out there, you know, like I mentioned before, just a few weeks ago. I mean, unfortunately, the fans got the best of us out there.
+Oh no, no, first next one. No, first we want to prove to the government that we build a propulsion system and a you know an airframe and all the electronics that we can do this. And you know once you do that, that's a big step. But you know we've launched four other rockets up to this point, right now where we're at. So, you know, we have a record. We're not just talkers, and we were just out there, you know, like I mentioned before, just a few weeks ago. I mean, unfortunately, the fans got the best of us out there.
 
 [02:37:43] Caller 13 (Chris):  
 Sure.
@@ -2640,7 +2640,7 @@ Great. Because what else is there to do with it? East of the Rockies, you're on 
 Hello, Ky. Thank you for having me. You get flying liquid or solid fuel?
 
 [02:49:25] Ky Michaelson:  
-No, it's a solid propellant. What we're doing, very similar to what the boosters of the of the shuttle are.
+No, it's a solid propellant. What we're doing, very similar to what the boosters of the shuttle are.
 
 [02:49:30] Caller 18 (David):  
 One more question: Have you ever heard of a pulse detonation engine? And if you haven't, or if you have,

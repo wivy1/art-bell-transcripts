@@ -535,7 +535,7 @@ Art Bell. Or two.
 I have to say, this is one of the areas where Richard and I have come to different diagnoses. All right. Do science? Compare the opinions of any two scientists, I think they're going to disagree in several key areas, just because you judge data differently. But to me, the explanation advanced by NASA for what was going on-the light beneath the firing of thrusters and then the turning of the spacecraft, causing the reversing of direction of particles that either were in the shadow of the vehicle or outside of it-that seemed to account for what I was seeing in those pictures. Not just account for it in some stretched way, but it seemed to be a plausible explanation to me. Well,
 
 [00:58:20] Richard C. Hoagland:  
-I respect Tom's opinion, and I would say in the defense of the data that he has not had the time to look at the. the second generation video we got out of Houston. We finally got a much better version of that sequence shot from the shuttle in September of 1991. Then has been on television, has been pervaded around the UFO community, has been actually even available on our on our UN tape. And Tom has not seen this much higher quality version, where there is a lot more interesting things going on, as apparent at casual inspection of the version which has been out there. 
+I respect Tom's opinion, and I would say in the defense of the data that he has not had the time to look at the. the second generation video we got out of Houston. We finally got a much better version of that sequence shot from the shuttle in September of 1991. Then has been on television, has been pervaded around the UFO community, has been actually even available on our UN tape. And Tom has not seen this much higher quality version, where there is a lot more interesting things going on, as apparent at casual inspection of the version which has been out there. 
 
 But that incident notwithstanding, what he really hasn't seen is the STS-80 footage, which was shot with an outside camera in the payload bay on the Columbia mission December.
 
@@ -661,7 +661,7 @@ And it's even better because you'll see several objects tooling around in the fr
 And that's impossible.
 
 [01:07:32] Richard C. Hoagland:  
-Of course it is. Now what's even more intriguing, and the and the chief engineer pointed this out.
+Of course it is. Now what's even more intriguing, and the chief engineer pointed this out.
 
 [01:07:38] Art Bell:  
 Wait, wait. Let me stop you there and ask Tom. If we were to see that minus the thruster firing, how would you then explain it?
@@ -925,7 +925,7 @@ Oh, I see. Well, then, are you saying that NASA is such a big bureaucracy, incap
 They had probably by this point already communicated to the winning teams who had won, and it was probably too late in the game to go back and redo it.
 
 [01:24:33] Art Bell:  
-So then we're continuing at the at the risk of disappointing a couple of guys who thought they had won. I mean, I'm speculating. And
+So then we're continuing at the risk of disappointing a couple of guys who thought they had won. I mean, I'm speculating. And
 
 [01:24:40] Richard C. Hoagland:  
 I think you're being very charitable, Tom. You're really bending over backwards to paint the most charitable view of this. Let me tell you the facts.
@@ -993,7 +993,7 @@ That's all a lot to take in. If the main evidence for that is the STS video, I'm
 Well, I'm only proposing it as a hypothesis. But look what it explains. What you have is a public program, funded to the tune of about fifteen billion a year, which basically is funding a whole bunch of cronies and in crowd, you know, and circulating contracts. And outsiders need not apply. It's a make work program for grad students and aerospace people and aerospace companies. One company, Lockheed Martin, has 65% of the total aerospace budget. One company, 65%. That's astonishing monopoly. All right, and these are public figures. If you read Avly, these numbers are available. The fact is, Tom, that if we had a two tier program, where you had a military group behind the scenes developing stunning technology, which you know flies rings around Newton, and you had a public program based on Newton's first and second and third laws, meaning rockets. Never the twain need meet.
 
 [01:30:06] Art Bell:  
-Well, then, then we are risking lives unnecessarily in the rickety old Mir, putting our astronauts in a in a very old space station. For what reason?
+Well, then, then we are risking lives unnecessarily in the rickety old Mir, putting our astronauts in a very old space station. For what reason?
 
 [01:30:15] Richard C. Hoagland:  
 Well, no, because if they really get in trouble, you can go and rescue them quietly with this other technology.
@@ -1063,7 +1063,7 @@ Fog is the coma. The coma is this atmosphere of escaping gas and dust blowing of
 Right.
 
 [01:36:54] Richard C. Hoagland:  
-And so the atmosphere just keeps escaping and is blown back by the light pressure of the of the sun.
+And so the atmosphere just keeps escaping and is blown back by the light pressure of the sun.
 
 [01:36:59] Art Bell:  
 Isn't there one other thing that's possible, gentlemen, and that is that both models are correct, that some comets are singular while other comets may have pieces orbiting each other. Aren't both possible?
@@ -1197,7 +1197,7 @@ Okay.
 [01:44:01] Richard C. Hoagland:  
 Well, if Hale-Bopp was supposed to be twenty-five miles across, it means that even giving the large numbers, which I can prove are wrong, Hale-Bopp could have imaged the nucleus of of Hubble could have imaged the nucleus of Hale-Bopp and seen it separate from potential satellites. 
 
-What you really need is a realistic model of how the satellites are orbiting the nucleus or the biggest chunk. And what Tom and I have really had an interesting set of convergences on is that the idea that you have a solid lump like a peanut, orbited by other little separate lumps, and you kind of look at them and you see one frozen snapshot of one big guy and a bunch of small guys. Wrong picture. A much better picture is one big guy or a number of big guys together, orbited by a cloud of smaller pieces in a in a lenticular flattened nebula, very similar to the forming solar system, or very similar to photographs of galaxies-a spiral kind of flat plate-like object. All right. And that could have been overwhelmingly photographed by Hubble. In fact, there's some occultation data that was acquired in what March of last year, Tom.
+What you really need is a realistic model of how the satellites are orbiting the nucleus or the biggest chunk. And what Tom and I have really had an interesting set of convergences on is that the idea that you have a solid lump like a peanut, orbited by other little separate lumps, and you kind of look at them and you see one frozen snapshot of one big guy and a bunch of small guys. Wrong picture. A much better picture is one big guy or a number of big guys together, orbited by a cloud of smaller pieces in a lenticular flattened nebula, very similar to the forming solar system, or very similar to photographs of galaxies-a spiral kind of flat plate-like object. All right. And that could have been overwhelmingly photographed by Hubble. In fact, there's some occultation data that was acquired in what March of last year, Tom.
 
 [01:45:21] Tom Van Flandern:  
 Well, yes. Which, which are you thinking of?
@@ -1435,7 +1435,7 @@ Well, just to just to fill in the details a little bit more, the spacecraft will
 As it flies over during the course of the two-year mission, it will probably have of the order of six to twelve overflights of the somewhere in the Cydonia region. But the high-res camera is only able to take a strip maybe a kilometer to a kilometer and a half wide, so it could easily fly over, say, the pyramid there, but miss the face or one of the other artifacts. But flying over them and the images going into the camera doesn't get the images to Earth at all ever because the high-resolution data is so many bits, so many pixels. It uses up so much memory.
 
 [02:00:48] Tom Van Flandern:  
-It uses up so much memory. It can't be stored on the tape recorder for a whole strip. You can only take a 25 kilometer strip of data on a whole flight from pole to pole. So they have to, they have to select which 25 kilometers on that particular pass is going to be remembered and sent back to Earth, and all the rest is thrown away.
+It uses up so much memory. It can't be stored on the tape recorder for a whole strip. You can only take a 25 kilometer strip of data on a whole flight from pole to pole. So they have to select which 25 kilometers on that particular pass is going to be remembered and sent back to Earth, and all the rest is thrown away.
 
 [02:01:12] Art Bell:  
 I've got you.
@@ -2053,7 +2053,7 @@ Yes, I am.
 What's your opinion of those?
 
 [02:38:47] Richard C. Hoagland:  
-Well, I think they're quite valid. And in fairness, Dr. Van Flandern has not seen Kasher's analysis. Kasher is a physicist at the University of Nebraska, I believe. And what he actually did was go to Houston to Johnson to the Center, and get the muzzle velocity, if you can use that term, of the gas coming out of the thrusters, and he has a very interesting analysis where he literally cross-correlates the speed of the objects, the force in Newtons or pounds of the of the expected you know wind from the thrusters, and the bottom line is these objects even on STS 48 cannot be what NASA says they are.
+Well, I think they're quite valid. And in fairness, Dr. Van Flandern has not seen Kasher's analysis. Kasher is a physicist at the University of Nebraska, I believe. And what he actually did was go to Houston to Johnson to the Center, and get the muzzle velocity, if you can use that term, of the gas coming out of the thrusters, and he has a very interesting analysis where he literally cross-correlates the speed of the objects, the force in Newtons or pounds of the expected you know wind from the thrusters, and the bottom line is these objects even on STS 48 cannot be what NASA says they are.
 
 [02:39:25] Art Bell:  
 All right, Richard, it would be very helpful if by the next time we have you on with Tom. Tom is up to speed on these videos, and I'm sure you can arrange that. Oh,
@@ -2214,7 +2214,7 @@ Yes, sir.
 [02:44:46] Caller 5 (Roy):  
 Great to talk to both of you. I feel like I won the lottery or something. I don't see how. I don't see how. Well, who is a Democrat? Got Charlie, liberal, and the guy you call the Devil's Toad Jim. I don't see how they seem to get through it. Well, but what, Mike? what I wanted to say, and I'm sort of confused. I find really plausible your theory that there's a black technology that they have and they're using, and it's probably real cheap to use, and then they want to make money off of this other one, you know, like just to keep themselves in the box. I also think it's plausible that these things are from outer space. I also think it could be plausible that these are spirits totally tricking us. I mean, any of these could be true. 
 
-And but you seem to project two theories. One is that it's the it's the humans doing it, and they want to keep it quiet so we don't know they have the technology. And the other one is that they're so there's really aliens, and maybe the aliens are telling us not to, you know, you know they're contacting government, but they don't want the people to know. Now, if it is just a black technology and we humans are doing it, why would they be so weirded out that we would even test for organic chemicals on Europa? And also, why would there be a conspiracy not to let us look at the core of a comet? How would that fit either of those theories?
+And but you seem to project two theories. One is that it's the humans doing it, and they want to keep it quiet so we don't know they have the technology. And the other one is that they're so there's really aliens, and maybe the aliens are telling us not to, you know, you know they're contacting government, but they don't want the people to know. Now, if it is just a black technology and we humans are doing it, why would they be so weirded out that we would even test for organic chemicals on Europa? And also, why would there be a conspiracy not to let us look at the core of a comet? How would that fit either of those theories?
 
 [02:46:05] Richard C. Hoagland:  
 All right. Excellent questions. I don't think we have enough time this morning to answer them. But these are really good. These are the most important questions. All right. And to and to really do service to them would require several minutes. Let me try to give you a broad picture. All right. If we're if if our investigation is accurate, if we're looking at stuff out there, artificial things, artifacts, ruins, ancient cities, and all that, they were made by somebody. There's only two models if they're made by somebody. It's either other guys or it's our guys.
@@ -2325,7 +2325,7 @@ This is a line of pixels.
 Oh,
 
 [02:55:37] Richard C. Hoagland:  
-It's a it's a line of detectors, and the cross motion, the other axis of the of the image, is created by the orbit motion of the spacecraft. Okay, that's right. So it's what's called a push broom camera in the trade.
+It's a it's a line of detectors, and the cross motion, the other axis of the image, is created by the orbit motion of the spacecraft. Okay, that's right. So it's what's called a push broom camera in the trade.
 
 [02:55:53] Art Bell:  
 All right, and that's why you can get 25 mile long pictures.
@@ -2352,10 +2352,10 @@ I had a question for Richard about I have a video that's called The Mystery of t
 Produced by Bill Cote.
 
 [02:56:16] Caller 7 (Joe):  
-I'm really nervous. Anyway, it went went on with one side of the Sphinx. If you duplicated one side and gave it a mirror image, it looked like a man. And on the other side, a mirror image gave the image of a of a cat. And then they compared that to the Sphinx being half cat, half man. I just wanted to know what your thoughts were on that.
+I'm really nervous. Anyway, it went went on with one side of the Sphinx. If you duplicated one side and gave it a mirror image, it looked like a man. And on the other side, a mirror image gave the image of a cat. And then they compared that to the Sphinx being half cat, half man. I just wanted to know what your thoughts were on that.
 
 [02:56:38] Richard C. Hoagland:  
-Well, since it's our work, I have some interesting thoughts. That is the part of the mystery of the Sphinx video where Bill and John West, whose work is actually profiled in that video, are using some of my UN presentation a few years ago, where I laid out in the in the Dag Hammarskjöld Auditorium this data we have then just acquired, where if you enhance the right-hand side of the face on Mars, it looks very feline. It looks very lion-like. The left-hand side looks very hominid or ape-like or man-like. That symbology on Mars at Cydonia is the identical symbology, man-lion image of the Sphinx in here on Earth in Egypt. Even more impressive is there's a mathematical linkage between the sighting of the Cydonia complex of face and pyramids and the sighting of the terrestrial complex face, Sphinx and pyramids. And there are other connections. So the bottom line, which was in this video, is look, there's a very important reason for rephotographing Cydonia, not the least of which is it might be pointing directly at some very important recent data points in our own history. And it also accounts for why I like cats.
+Well, since it's our work, I have some interesting thoughts. That is the part of the mystery of the Sphinx video where Bill and John West, whose work is actually profiled in that video, are using some of my UN presentation a few years ago, where I laid out in the Dag Hammarskjöld Auditorium this data we have then just acquired, where if you enhance the right-hand side of the face on Mars, it looks very feline. It looks very lion-like. The left-hand side looks very hominid or ape-like or man-like. That symbology on Mars at Cydonia is the identical symbology, man-lion image of the Sphinx in here on Earth in Egypt. Even more impressive is there's a mathematical linkage between the sighting of the Cydonia complex of face and pyramids and the sighting of the terrestrial complex face, Sphinx and pyramids. And there are other connections. So the bottom line, which was in this video, is look, there's a very important reason for rephotographing Cydonia, not the least of which is it might be pointing directly at some very important recent data points in our own history. And it also accounts for why I like cats.
 
 [02:57:56] Art Bell:  
 Wildcard line, you're on the air with Richard C. Hoagland. Hi.
@@ -2393,7 +2393,7 @@ I have your book, Monuments of Mars, in front of me. Between pages 198 and 199, 
 Three-sided, actually, but go ahead.
 
 [02:59:57] Caller 9 (Bill):  
-Okay. Frame 35A74, enlargement of the cliff on ejecta blanket of ancient Martian impact crater, lack of damage or blast shadow around the cliff, despite major impact event at close range, suggests cliff is of later origin than crater. Now, my point is regarding the five-sided image on you know mass on the on the crater itself and the cliff. I think a chipmunk with it with an intelligence with an IQ of about zero point five looking at that, if he were a chipmunk scientist, would say that I don't think could be caused by natural natural origin, natural effects. It had to be maybe maybe artificially produced, man-made, or in other words, by an intelligence. 
+Okay. Frame 35A74, enlargement of the cliff on ejecta blanket of ancient Martian impact crater, lack of damage or blast shadow around the cliff, despite major impact event at close range, suggests cliff is of later origin than crater. Now, my point is regarding the five-sided image on you know mass on the crater itself and the cliff. I think a chipmunk with it with an intelligence with an IQ of about zero point five looking at that, if he were a chipmunk scientist, would say that I don't think could be caused by natural natural origin, natural effects. It had to be maybe maybe artificially produced, man-made, or in other words, by an intelligence. 
 
 So I what I'm trying to say is I'm a little nervous here. Excuse me. I wish you could ask Dan Goldin. Don't you think that alone, looking at it from a natural scientist's point of view, where you have this cliff, where you pointed out the cliff masks the crater to the right of it, those your hypothesis it covers the crater from looking at it from the Martian surface, from the face, and also in other words, so the cliff, which came first, the crater or the cliff? All right.
 
@@ -2634,7 +2634,7 @@ Against the star background, they'd be moving at about 4 degrees per minute.
 I see.
 
 [03:11:59] Richard C. Hoagland:  
-See. I'm sorry, 15 degrees per hour, which is the which is the rotation rate of the Earth. Okay. So think about that. I mean, that's my first inclination.
+See. I'm sorry, 15 degrees per hour, which is the rotation rate of the Earth. Okay. So think about that. I mean, that's my first inclination.
 
 [03:12:09] Caller 14:  
 I got some really good views of Hale-Bopp. I've got a 16-inch Dob, and I put a broadband filter on it and checked it out. Boy, I tell you, I even got the waves off of it. I was.

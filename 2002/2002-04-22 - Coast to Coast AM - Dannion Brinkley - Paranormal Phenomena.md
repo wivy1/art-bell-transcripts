@@ -534,7 +534,7 @@ No, it was trying to analyze the situation. Whenever I thought it was an incomin
 That's right. Sure, you wouldn't think about it. No, right.
 
 [00:33:52] Dannion Brinkley:  
-My mindset was locking and loading. I was trying to find a position. Where was my weapon? I'm smelling the air, trying to figure out was it C4, plastique, what kind of weapons grade material it was, because I never. My mindset was that. That's how I thought things. I couldn't move. I couldn't see. You know, it's like hitting a bunker with a with a shock grenade. You must find some way to defend yourself because they're coming. What my mind was doing was when I thought about Sandy, I could not bear the fact of all that overload mentally, and then the pain was so much. Then I'm out of the body. I'm only out a few moments. I don't. I'm missing that blue gray place, the place that now, after the third near-death experience, I know a ton of more things about it.
+My mindset was locking and loading. I was trying to find a position. Where was my weapon? I'm smelling the air, trying to figure out was it C4, plastique, what kind of weapons grade material it was, because I never. My mindset was that. That's how I thought things. I couldn't move. I couldn't see. You know, it's like hitting a bunker with a shock grenade. You must find some way to defend yourself because they're coming. What my mind was doing was when I thought about Sandy, I could not bear the fact of all that overload mentally, and then the pain was so much. Then I'm out of the body. I'm only out a few moments. I don't. I'm missing that blue gray place, the place that now, after the third near-death experience, I know a ton of more things about it.
 
 [00:34:33] Art Bell:  
 So then you weren't viewing your own body, you weren't viewing the. No,
@@ -1731,7 +1731,7 @@ New York City Council delaying consideration of a bill that calls for the closin
 A State Department phone call came April 11th, and it led to the postponement of today's hearing on a bill to call for shutting down the PLO office on 65th Street. Council Speaker Gifford Miller says he did not bow to pressure from the Bush administration.
 
 [01:58:17] Gifford Miller:  
-I don't think it's a cave to to to respond to a request by the State Department that we help the Secretary Powell try to bring a resolution to the to the conflict in Israel.
+I don't think it's a cave to to to respond to a request by the State Department that we help the Secretary Powell try to bring a resolution to the conflict in Israel.
 
 [01:58:31] Glenn Schuck:  
 Mayor Bloomberg has gone on record saying he would not support closing the mission. Glenn Schuck at City Hall in New York.
@@ -2834,7 +2834,7 @@ Well,
 She's got an answering machine. That's progress for Dan.
 
 [03:14:43] Caller 19 (Eric):  
-I've got a I've got a statement and the question for Dannion.
+I've got a statement and the question for Dannion.
 
 [03:14:48] Dannion Brinkley:  
 Sure. What?

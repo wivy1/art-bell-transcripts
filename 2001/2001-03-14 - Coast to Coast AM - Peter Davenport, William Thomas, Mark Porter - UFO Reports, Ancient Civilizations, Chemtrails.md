@@ -1266,7 +1266,7 @@ And I was just wondering if, if this aluminum powder, if there's some way they c
 There's another one you can't rule out.
 
 [02:29:13] William Thomas:  
-My problem with the test theories, whether it's biological warfare tests or radar defense Star Wars, is that tests, as you know from military experience, are conducted over days or weeks. The test is shut down, and the and the results tabulated, and perhaps further tests carried out. The chemtrail phenomenon goes on for weeks and months over specific areas.
+My problem with the test theories, whether it's biological warfare tests or radar defense Star Wars, is that tests, as you know from military experience, are conducted over days or weeks. The test is shut down, and the results tabulated, and perhaps further tests carried out. The chemtrail phenomenon goes on for weeks and months over specific areas.
 
 [02:29:39] Art Bell:  
 Also, a test would be done typically over an area like me.

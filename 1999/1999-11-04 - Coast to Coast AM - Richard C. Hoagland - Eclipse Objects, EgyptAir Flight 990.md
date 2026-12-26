@@ -128,7 +128,7 @@ So there's one going on in Egypt, David, as we speak, which has not been mention
 Right,
 
 [00:13:51] Richard C. Hoagland:  
-Showing B ones and a whole flotilla of aircraft from six other nations. There are 11 nations participating with us in this exercise. They're storming the beaches at Alexandria. They're doing mock, you know, routines out out in the desert of Egypt, and you have not seen one frame or heard one word about this simultaneous with the coverage of whatever happened to Flight and this, of course, was attacked by Gaddafi. It was attacked by Saddam Hussein, as provocative as aimed against them, and you know their nations, and as a as a reason for terrorism, this would make one hell of a good reason. But for some curious reason, it hasn't been mentioned at all that that activity is going on tonight, even as we're having this conversation. It's called Bright Star.
+Showing B ones and a whole flotilla of aircraft from six other nations. There are 11 nations participating with us in this exercise. They're storming the beaches at Alexandria. They're doing mock, you know, routines out out in the desert of Egypt, and you have not seen one frame or heard one word about this simultaneous with the coverage of whatever happened to Flight and this, of course, was attacked by Gaddafi. It was attacked by Saddam Hussein, as provocative as aimed against them, and you know their nations, and as a reason for terrorism, this would make one hell of a good reason. But for some curious reason, it hasn't been mentioned at all that that activity is going on tonight, even as we're having this conversation. It's called Bright Star.
 
 [00:14:39] Art Bell:  
 Bright
@@ -394,7 +394,7 @@ Yeah.
 And if there was no Arctic, then the world must have been mostly water.
 
 [00:36:11] Caller 2 (Eric):  
-Well, unless there was some Arctic at another point on Earth. Well, you see, right now at the moment the Arctic is actually rebounding. The land I'm sitting on right now is is rising at about the rate of about 4 inches a year. Better than sinking. Yeah, but they say the southern part of the of the continent, more closer to where you are, is actually sinking. I'm sinking. Well, not where you are, but actually further south. Much further south. Pretty far south.
+Well, unless there was some Arctic at another point on Earth. Well, you see, right now at the moment the Arctic is actually rebounding. The land I'm sitting on right now is is rising at about the rate of about 4 inches a year. Better than sinking. Yeah, but they say the southern part of the continent, more closer to where you are, is actually sinking. I'm sinking. Well, not where you are, but actually further south. Much further south. Pretty far south.
 
 [00:36:37] Art Bell:  
 How far south?

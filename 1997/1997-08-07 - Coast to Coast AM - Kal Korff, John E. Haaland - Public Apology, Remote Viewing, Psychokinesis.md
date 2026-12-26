@@ -839,7 +839,7 @@ And it is it you know it occurs at a quantum mechanical level. It's been demonst
 You're getting ahead of me. Is are you in essence saying there is a conduit that is separate of time and space as we understand it now?
 
 [00:57:58] John E. Haaland:  
-There is, definitely, some type of a relationship between events and material matter that has properties that are entangled in such a way that they don't follow our normal space-time rules. They tend to be, in the quantum terms, they'll call non-local. That is, they fall outside of space and time, and behave in a wave or some type of property which is not really understood and is only guessed at. As I'm recently speculating on that, just even on the website, because the man, the theoretical physicist, has done the most speculating on this. The man, I think, Penrose, in his book Shadows of the Mind, where he really describes quantum entanglement quite carefully. And my personal feeling on it, what we're working on theoretically, is that I think it's a I think it's a biological phenomena. I think that physics has known that quantum mechanics is mysterious, and most people who hear about quantum mechanics say, "I don't understand that." But they all understand the atomic bomb and a hydrogen bomb,
+There is, definitely, some type of a relationship between events and material matter that has properties that are entangled in such a way that they don't follow our normal space-time rules. They tend to be, in the quantum terms, they'll call non-local. That is, they fall outside of space and time, and behave in a wave or some type of property which is not really understood and is only guessed at. As I'm recently speculating on that, just even on the website, because the man, the theoretical physicist, has done the most speculating on this. The man, I think, Penrose, in his book Shadows of the Mind, where he really describes quantum entanglement quite carefully. And my personal feeling on it, what we're working on theoretically, is that I think it's a biological phenomena. I think that physics has known that quantum mechanics is mysterious, and most people who hear about quantum mechanics say, "I don't understand that." But they all understand the atomic bomb and a hydrogen bomb,
 
 [00:59:08] Art Bell:  
 Yes,
@@ -2204,7 +2204,7 @@ And we're sort of we're noodling. We clearly are going to do some basic research
 How can we help you?
 
 [03:05:35] John E. Haaland:  
-I've sort of I've started just because I was thinking about this deeply. In fact, the very- I just finished this morning, before I- I faxed you something, a write-up of how I feel about what we're doing, and I put it on the website. And I sort of set the stage for what I'd like to do is let people know. Look, here's some of the here's some of the product options we got. What would people like,
+I've sort of I've started just because I was thinking about this deeply. In fact, the very- I just finished this morning, before I- I faxed you something, a write-up of how I feel about what we're doing, and I put it on the website. And I sort of set the stage for what I'd like to do is let people know. Look, here's some of the product options we got. What would people like,
 
 [03:06:00] Art Bell:  
 All right. Let me ask you this: Do you have an email address? If people want to communicate with you, is is there a way they can do?

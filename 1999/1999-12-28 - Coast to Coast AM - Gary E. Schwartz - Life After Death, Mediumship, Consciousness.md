@@ -1988,7 +1988,7 @@ He is a remote viewer.
 Okay.
 
 [02:56:58] Caller 6:  
-Ed has the—has proposed the idea that when the spirit leaves the body at death, that it splits into a sort of the body, obviously, and then mind energy and emotional energy and on down the line. I'm not extremely familiar with that with his with his theory, but do you share that sort of opinion?
+Ed has the—has proposed the idea that when the spirit leaves the body at death, that it splits into a sort of the body, obviously, and then mind energy and emotional energy and on down the line. I'm not extremely familiar with that with his theory, but do you share that sort of opinion?
 
 [02:57:23] Gary E. Schwartz:  
 Well, let me tell you what if I if we're following the logic of our description. What?
@@ -2081,7 +2081,7 @@ I certainly do. It's all very amusing. West of the Rockies, you're on the air wi
 Hi, Art. Hi, Dr. Schwartz. I've been waiting five years to answer, you know, ask you this question. I hope that your answer might be able to tie in with it. That there's a well, Art mentioned briefly in your biographical information at the beginning of the show. Doctor Wiles at the Einstein Institute, and often on the show, Michio Kaku comes on to speak on such matters. And myself, I'm a big skeptic of things philosophical, but I wanted to find out from you if any of your work can be tied in with the Taniyama-Shimura conjecture and the modular universe. And with that, I'll hang up and listen.
 
 [03:07:01] Gary E. Schwartz:  
-Can I answer one question of the of the caller, please?
+Can I answer one question of the caller, please?
 
 [03:07:05] Art Bell:  
 No, he hung up.

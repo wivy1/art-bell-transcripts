@@ -124,13 +124,13 @@ Producer and director of research.
 Okay. So, how did you get onto the fact of this film's existence?
 
 [00:11:00] René Barnett:  
-You know, there's been rumors flying around for a few months about this. About this. It's a it's a piece of videotape, actually. that was, as you said, allegedly smuggled out of Area 51 by someone who works there,
+You know, there's been rumors flying around for a few months about this. About this. It's a piece of videotape, actually. that was, as you said, allegedly smuggled out of Area 51 by someone who works there,
 
 [00:11:17] Art Bell:  
 Right?
 
 [00:11:17] René Barnett:  
-And I had several conversations with people in the in the UFO field who had heard about this videotape. Managed to track down the people who were in possession of some of this tape, and have been working with them or working on them, I should say, for as I said, about several, probably about five months now. To oh, it
+And I had several conversations with people in the UFO field who had heard about this videotape. Managed to track down the people who were in possession of some of this tape, and have been working with them or working on them, I should say, for as I said, about several, probably about five months now. To oh, it
 
 [00:11:48] Art Bell:  
 Was who's got it? Call here, call there, track down this rumor, track down that rumor.
@@ -511,7 +511,7 @@ Roger Leir is a is he's a podiatrist and works, by the way, with other surgeons 
 Sure.
 
 [00:32:32] Whitley Strieber:  
-And he looked and he saw, and by goodness, he started taking them out of people, and got involved with another surgeon who, who I won't name, who doesn't, I don't think, wants to be named, and who works with him. He's one of the Leir is one of the most honest, straightforward people I've ever met. These are a pleasure to know as a human being and a. a scientist of a kind that we don't have enough of, in the sense that he's really only interested in what's there. He's not he's not terribly interested in theories. He doesn't he doesn't come at things with a set of beliefs. He just comes at them, and if they're there, he reacts to that. If they're not there, then he reacts to that.
+And he looked and he saw, and by goodness, he started taking them out of people, and got involved with another surgeon who, who I won't name, who doesn't, I don't think, wants to be named, and who works with him. He's one of the Leir is one of the most honest, straightforward people I've ever met. These are a pleasure to know as a human being and a. a scientist of a kind that we don't have enough of, in the sense that he's really only interested in what's there. He's not terribly interested in theories. He doesn't he doesn't come at things with a set of beliefs. He just comes at them, and if they're there, he reacts to that. If they're not there, then he reacts to that.
 
 [00:33:17] Art Bell:  
 Hands on,
@@ -649,7 +649,7 @@ Yes, I do know. I've known David since he lived in Dallas some few years ago.
 So this phone call threat occurred certainly prior to my broadcast, and at that point, not too many people knew that David had been.
 
 [00:41:09] Guy Kirkwood:  
-I asked David how many people he had informed of the of the fire, and he said, as of that time, roughly about a dozen. Of course, those could have talked to others in the meantime, but
+I asked David how many people he had informed of the fire, and he said, as of that time, roughly about a dozen. Of course, those could have talked to others in the meantime, but
 
 [00:41:20] Art Bell:  
 But there was no big national broadcast.
@@ -718,7 +718,7 @@ All right, Whitley Strieber is on the line. Whitley, does any of this surprise y
 Well, it doesn't surprise me, and I'll tell you the most telling thing about all of this, and that everyone should remember. I think that as the lines are now being drawn pretty well clearly in the sand here, it's obvious that the people who are behind the cover-up
 
 [00:45:00] Whitley Strieber:  
-Do not have access to the normal authorities. In other words, it probably is, in general, an illegal activity, which is what was more or less concluded, I believe, by the there was a Senate investigation of this some years ago. It was very quiet, and I don't even know very much about it. But I did understand that they came to feel that that if this existed, it had not been properly disclosed to the authorities. I mean, to the to the Senate to the oversight committees in Congress, meaning that all of the activities that had taken place or been initiated after the law changed, I believe in 1968, requiring such disclosure was not legal activity at all, and therefore people who have signed security agreements in connection with this, subsequent to that time, have not have not been in compliance with the law, and the agreements aren't even valid. And now we see a situation where instead of people who were scheduled to go to Greer's conference being given a quiet visit by the FBI and reminded of their security oaths, thugs appear on the scene, burning people out, and it's because of the fact that that that the individuals involved in this cover up don't have access to the FBI because they're not an official organization. They are absolutely a rogue organization operating inside and using the facilities of the U.S. government. But I think it's becoming quite clear that that this is not legal activity,
+Do not have access to the normal authorities. In other words, it probably is, in general, an illegal activity, which is what was more or less concluded, I believe, by the there was a Senate investigation of this some years ago. It was very quiet, and I don't even know very much about it. But I did understand that they came to feel that that if this existed, it had not been properly disclosed to the authorities. I mean, to the Senate to the oversight committees in Congress, meaning that all of the activities that had taken place or been initiated after the law changed, I believe in 1968, requiring such disclosure was not legal activity at all, and therefore people who have signed security agreements in connection with this, subsequent to that time, have not have not been in compliance with the law, and the agreements aren't even valid. And now we see a situation where instead of people who were scheduled to go to Greer's conference being given a quiet visit by the FBI and reminded of their security oaths, thugs appear on the scene, burning people out, and it's because of the fact that that that the individuals involved in this cover up don't have access to the FBI because they're not an official organization. They are absolutely a rogue organization operating inside and using the facilities of the U.S. government. But I think it's becoming quite clear that that this is not legal activity,
 
 [00:46:45] Art Bell:  
 A government within
@@ -745,7 +745,7 @@ Guy, is there anything else that you would like to say? I really appreciate you 
 Well, there's an old saying in the Air Force: the flak is heaviest over the target, and is an indicator that you're getting you're getting close to the the action source when when you see such things coming about, they apparently are are very tolerant of revealing of data and sharing data with groups of thirty, forty, fifty, a hundred people at a time at the lower level, knowing that there is not going to be any kind of organized threat to their activities. But when when you elicit this type of a reaction now, you know you're starting to hit home.
 
 [00:48:27] Art Bell:  
-That's a good point. I don't want you to reveal anything. You just heard what Whitley said about the government within one. You think that's a reasonable possibility? I mean, after all, I'm afraid this is a tragic truth. Tragic truth. The reason I say that is because here you are dealing with the FBI, which is the government, the government we see. But obviously, whoever threatened you had to have had motivation that that would have been as Whitley described. So, as the FBI pointed out, they said this is probably one of the most difficult, if not impossible, charges to prove and get a conviction in a in a in a court. They said even when they have voice tapes, it becomes very very difficult to convince the jury that the that the suspect is the actual perpetrator. And they said, irrespective of that, they said normally what they do is when they even when they've ID as such a caller, they'll send agents out to the address and show ID and then read the statute, the violation and the penalties. Said normally this will scare them straight. However, he said you have to understand when it gets to this magnitude that these are only employees. These are people who were only contract people who were carrying out the orders of their so-called bosses, if you will.
+That's a good point. I don't want you to reveal anything. You just heard what Whitley said about the government within one. You think that's a reasonable possibility? I mean, after all, I'm afraid this is a tragic truth. Tragic truth. The reason I say that is because here you are dealing with the FBI, which is the government, the government we see. But obviously, whoever threatened you had to have had motivation that that would have been as Whitley described. So, as the FBI pointed out, they said this is probably one of the most difficult, if not impossible, charges to prove and get a conviction in a in a in a court. They said even when they have voice tapes, it becomes very very difficult to convince the jury that the suspect is the actual perpetrator. And they said, irrespective of that, they said normally what they do is when they even when they've ID as such a caller, they'll send agents out to the address and show ID and then read the statute, the violation and the penalties. Said normally this will scare them straight. However, he said you have to understand when it gets to this magnitude that these are only employees. These are people who were only contract people who were carrying out the orders of their so-called bosses, if you will.
 
 [00:49:48] Art Bell:  
 Guy, when you saw this disc that you got the photograph of, was there any doubt in your mind about what you were seeing?
@@ -970,7 +970,7 @@ Well, it's very interesting that one of the things about the video that was comp
 Oh,
 
 [01:05:15] Whitley Strieber:  
-And begin to wipe its mouth with a with a little cloth, handling it in a in a not very sensitive manner. I think they handle it like they might a dangerous animal. They certainly don't handle it as we would handle another human being at all. Oh, God! And one of the things that was so distressing to me was the whole situation seemed so brutal. And I thought to myself, this because of these thugs in this cover up. If this is real, this video is real. This is the face that mankind is turning to this other world, and I was deeply shamed by what I saw, hoping that it was a hoax.
+And begin to wipe its mouth with a with a little cloth, handling it in a not very sensitive manner. I think they handle it like they might a dangerous animal. They certainly don't handle it as we would handle another human being at all. Oh, God! And one of the things that was so distressing to me was the whole situation seemed so brutal. And I thought to myself, this because of these thugs in this cover up. If this is real, this video is real. This is the face that mankind is turning to this other world, and I was deeply shamed by what I saw, hoping that it was a hoax.
 
 [01:06:07] Art Bell:  
 And you, you, would you think that'll be okay? I know. Then they had you watch it as a group.
@@ -1066,7 +1066,7 @@ Their motives have to be hard to fathom right now. I mean, things like the descr
 I guess I'm tired tired of hearing people come on and saying absolutely these are gentle beings to help us. You know,
 
 [01:12:11] Whitley Strieber:  
-As you know, I haven't. I would never say that personally. I've had a very mixed bag of experiences, and it's true that that this thing, if it is, it could be something along the order of a of a very dangerous captured soldier. But still, if that's the case, then then it's a great disappointment to me that out of this enormous universe there would come something that all it can produce for us is something evil. That's really
+As you know, I haven't. I would never say that personally. I've had a very mixed bag of experiences, and it's true that that this thing, if it is, it could be something along the order of a very dangerous captured soldier. But still, if that's the case, then then it's a great disappointment to me that out of this enormous universe there would come something that all it can produce for us is something evil. That's really
 
 [01:12:43] Art Bell:  
 It's kind of it's also kind of interesting to think, if these creatures are malevolent, then you begin considering motives for these the continued deep, dark, dangerous secrecy that's maintained.
@@ -1156,7 +1156,7 @@ I think a lot of people will will believe it's an obvious hoax. That that would 
 Go ahead.
 
 [01:18:48] Whitley Strieber:  
-That is really the strangest thing in the whole video, and I didn't want to talk about it because it's one of the things that I've used as a as a confirming tool, because it's mentioned rarely, but mentioned by people who have close contact, and it to my certain knowledge has never been discussed anywhere. But it it it appears, and I mean anywhere in any book or TV show or anything I've watched for it, and strangely enough, it appears in this video. And what it is, or it may appear in the video, could be just a coincidence. In the lower right-hand corner of the screen, you see a little bright green light, sort of bouncing up and down.
+That is really the strangest thing in the whole video, and I didn't want to talk about it because it's one of the things that I've used as a confirming tool, because it's mentioned rarely, but mentioned by people who have close contact, and it to my certain knowledge has never been discussed anywhere. But it it it appears, and I mean anywhere in any book or TV show or anything I've watched for it, and strangely enough, it appears in this video. And what it is, or it may appear in the video, could be just a coincidence. In the lower right-hand corner of the screen, you see a little bright green light, sort of bouncing up and down.
 
 [01:19:41] Art Bell:  
 Oh, watch for it.

@@ -236,7 +236,7 @@ Beaverton.
 They nicknamed me Nomad, but anyway, I guess we, we have lost our cultural virginity. Yeah, I could say that. I mean, I - as a matter of fact, this morning I was watching television. You know, I-
 
 [00:44:30] Art Bell:  
-Don't even - I don't even know where I came up with that phrase. It just seemed about right. I mean, the Japanese seem like they are in the in the process right now of losing their cultural virginity, and they really had it. Japanese were serious cultural virgins.
+Don't even - I don't even know where I came up with that phrase. It just seemed about right. I mean, the Japanese seem like they are in the process right now of losing their cultural virginity, and they really had it. Japanese were serious cultural virgins.
 
 [00:44:45] Caller 4 (Nomad):  
 Yep.
@@ -415,7 +415,7 @@ Yeah. And my family has mice living around our house.
 Mice. Mice. Well, then you need a cat living under your house.
 
 [00:50:00] Caller 6 (Shannon):  
-Well, we have four cats, but they're living right next to where the where the dog we have lives, and so the cats won't go in there and get the mice.
+Well, we have four cats, but they're living right next to where the dog we have lives, and so the cats won't go in there and get the mice.
 
 [00:50:11] Art Bell:  
 Well, what good are they?
@@ -427,7 +427,7 @@ I don't know. I don't know. We like them. We've had them for years.
 Yeah, I understand.
 
 [00:50:18] Caller 6 (Shannon):  
-But we have we have mice traps that work a lot like the traps that you had for your for your cat.
+But we have we have mice traps that work a lot like the traps that you had for your cat.
 
 [00:50:24] Art Bell:  
 Oh God, it was so satisfying.
@@ -483,7 +483,7 @@ That's why they call them politicians.
 Yeah, well, have a happy Fourth of July. And and I'm personally, I mean, with what you were pointing out about China selling weapons and North Korea selling weapons, I think we need to keep our military strong.
 
 [01:03:08] Art Bell:  
-That's a that's a good point of view. There's a thank you, a good argument that we're going too far with the base closings, and frankly, I think that is a good argument. It is not, however, the president's dilemma.
+That's a good point of view. There's a thank you, a good argument that we're going too far with the base closings, and frankly, I think that is a good argument. It is not, however, the president's dilemma.
 
 He personally he doesn't much like the military. Everybody knows that. I'm sure he'd just soon see it close. Has nothing to do with that. Has to do with his political future. He's got to have California. Without California, the man is nothing but another guy from Arkansas. You know, well, that's not true. He'd be ex president, but he's got to have California now. If he closes the base, people in California are going to be truly upset with him, and he'll probably lose California and the presidency. On the other hand, if he keeps the base open, and messes around politically with what a non-political committee has decided, then he's going to be seen as a guy saving his own political hide. But then, on the other hand, that's never bothered him before.
 
@@ -942,7 +942,7 @@ Nope.
 No.
 
 [01:33:23] Caller 14:  
-I would think he would be happy in your in your home.
+I would think he would be happy in your home.
 
 Okay. I got a couple of international type things. You know, you mentioned that China is giving missiles to Iran.
 
@@ -1444,7 +1444,7 @@ It's my belief. Twenty-seven. It's my belief that that the technology has made i
 
 In other words, you live in your little well-insulated box. It's air conditioned. You don't know there's a desert out there. Everybody's gotten soft because the technology has made it so possible to be soft.
 
-And the medical world has made it possible for us to survive possibly longer than we should. We're not even genetically, you know, choosing the best people to survive anymore because some people who are basically sickly all their lives are still reproducing, adding to the to the gene pool, etc. So I think technology, in a way, is enabling us to become such a weaker species that we are are basically blind to the realities of life.
+And the medical world has made it possible for us to survive possibly longer than we should. We're not even genetically, you know, choosing the best people to survive anymore because some people who are basically sickly all their lives are still reproducing, adding to the gene pool, etc. So I think technology, in a way, is enabling us to become such a weaker species that we are are basically blind to the realities of life.
 
 [02:14:37] Art Bell:  
 So then, Herr Doktor, what is your prescription?
@@ -1521,7 +1521,7 @@ Take care. I don't know. It's like talking about the desecration of the flag. It
 I heard stats the other day that there have been that they know of, like two or three at the most, flag burnings in the last couple of years. People are not burning a lot of flags, and so I don't know about this constitutional amendment. I mean, it sounds good, and maybe if it was a big problem, it would go through, but it really isn't. I mean, two or three flags a year by some nutball case. Just don't know if that means we need an amendment. I don't know if the size of the problem justifies the remedy being suggested.
 
 [02:21:24] Art Bell:  
-Okay, here we go. This should be interesting. I'm going to lift the- Here we go. Hello, buddy. Hi, Kitty. Now I don't know whether you can hear this guy or not. I have no idea whether it's coming over the coming over the air.
+Okay, here we go. This should be interesting. I'm going to lift the- Here we go. Hello, buddy. Hi, Kitty. Now I don't know whether you can hear this guy or not. I have no idea whether it's coming over the air.
 
 [02:21:39] Unknown Speaker 1:  
 Hi.
@@ -1933,7 +1933,7 @@ Oh yes.
 There have been some reports of balloons being sent up with candles, sort of as a joke. But this group here says, "No, it wasn't anything like that." And...
 
 [03:08:24] Art Bell:  
-You know, you know what I always thought would be cool if you wanted to hoax it. You get a - you get a big balloon. You can buy them; they're industrial balloons, and you fill it up, and below it you hang a battery operated strobe light.
+You know, you know what I always thought would be cool if you wanted to hoax it. You get a big balloon. You can buy them; they're industrial balloons, and you fill it up, and below it you hang a battery operated strobe light.
 
 [03:08:40] Caller 27:  
 Oh, I would do it.
@@ -2605,7 +2605,7 @@ Just look at the cat and say, "Come here, Spirit." Or "Come here, Ghost," and yo
 My cat's name is Ghost.
 
 [03:42:47] Caller 34 (Jackie):  
-Ah, but think about spirit as a as a more rounded experience that you've had with this cat.
+Ah, but think about spirit as a more rounded experience that you've had with this cat.
 
 [03:42:57] Art Bell:  
 Ghost.

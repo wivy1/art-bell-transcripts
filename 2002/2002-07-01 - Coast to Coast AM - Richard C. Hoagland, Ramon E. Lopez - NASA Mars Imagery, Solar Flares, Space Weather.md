@@ -1031,7 +1031,7 @@ Yeah, that kind of that thing also. Yeah, you know, you just miss a little bit, 
 Coalesced into the moon. Actually, aren't there people who say that the moon, if you fit it in a certain way, would fit right in that the moon was in fact blown off Earth? That somehow it fits into you know the hole?
 
 [01:23:09] Ramon E. Lopez:  
-Well, no, there's no hole. I mean, when this thing hit, when this Mars-like object hit the Earth, The Earth completely remelted, and so it was just totally molten again. And just threw off this huge cloud of material. So there's no, there's no hole left because it just, it recoalesced. I mean, that was very early in the history in the solar system when there were very large impacts.
+Well, no, there's no hole. I mean, when this thing hit, when this Mars-like object hit the Earth, The Earth completely remelted, and so it was just totally molten again. And just threw off this huge cloud of material. So there's no hole left because it just, it recoalesced. I mean, that was very early in the history in the solar system when there were very large impacts.
 
 [01:23:31] Art Bell:  
 But the theory is that the moon did come from the Earth.

@@ -672,7 +672,7 @@ First of all, I'd like to say I have to listen to your show every night.
 Well, thank you.
 
 [00:39:35] Caller 7:  
-I just- I actually wait for it to come on. My father-in-law's a cop there in Roosevelt, Arizona, and I was there recently and really enjoyed it there and everything. But I just, I just think it's really great what he's doing. I mean, I just, I'm amazed by the show, you know, tonight. And I think it's just the best thing.
+I just- I actually wait for it to come on. My father-in-law's a cop there in Roosevelt, Arizona, and I was there recently and really enjoyed it there and everything. But I just think it's really great what he's doing. I mean, I just, I'm amazed by the show, you know, tonight. And I think it's just the best thing.
 
 I wish something like that would come around here. You know, we have, we have the worst problems, you know, in the state that you can ever imagine. You can't even begin to carry a gun. But you know, maybe someday we'll get to where we can.
 

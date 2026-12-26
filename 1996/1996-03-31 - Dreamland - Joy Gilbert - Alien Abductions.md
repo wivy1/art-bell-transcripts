@@ -53,7 +53,7 @@ Well, they are. What? Where to start here? What have they done to you? Let's Let
 Well, see, my perception of what has been going on with my body is that they are not medical experiments. I perceive them as physical adjustments to my form. When they came and told me in 1993, it's time to remember. I remember that I was not my body. I remember that this body is only a vehicle that I live in while I'm in this dimension. There are thousands and thousands and thousands of different worlds, and there are thousands different forms of life. I mean, visually, if you just look at the world that we see with our eyes, you know, it's phenomenal, from the ants to the trees. I mean, the life forms are just, you know, awesome. So, so there are thousands and thousands of realms, like your program investigates, that that people do not see with their eyes, and also time and space.
 
 [00:03:23] Art Bell:  
-All right. Well, when my when my dentist tells me she's going to perform a physical adjustment to my to my my form, huh, or my body, I know what's coming. Now, now somehow your perception of whatever it was they have done is very different than than that.
+All right. Well, when my dentist tells me she's going to perform a physical adjustment to my to my my form, huh, or my body, I know what's coming. Now, now somehow your perception of whatever it was they have done is very different than than that.
 
 [00:03:40] Joy Gilbert:  
 No, it's not actually.
@@ -156,7 +156,7 @@ And I'm just wondering what what you discern.
 What value is it? Yes, what do you discern from it?
 
 [00:07:16] Joy Gilbert:  
-Yeah, I use it to fulfill my purpose. My experience is that when the beings came to me and told me it's time to remember, I remembered that I'd taken form in this dimension in order serve creation with a specific task, which is what they told me specifically, that my job was to activate those whose time it is to remember. So, when I'm with people, I don't really, even though I'm carrying on a conversation with them, my experience is that my relationship with them is cellular. It's energy. It has nothing to do with what I'm sharing with on the on the level of the word, if you will. However, we live in a culture and a society that that is very intellectual and is trying to assess and determine what's happening with these beings and why they're here and why are they so prevalent and how how so many people are being abducted and what does that mean to me and how does that affect my life? And you know, and and what
+Yeah, I use it to fulfill my purpose. My experience is that when the beings came to me and told me it's time to remember, I remembered that I'd taken form in this dimension in order serve creation with a specific task, which is what they told me specifically, that my job was to activate those whose time it is to remember. So, when I'm with people, I don't really, even though I'm carrying on a conversation with them, my experience is that my relationship with them is cellular. It's energy. It has nothing to do with what I'm sharing with on the level of the word, if you will. However, we live in a culture and a society that that is very intellectual and is trying to assess and determine what's happening with these beings and why they're here and why are they so prevalent and how how so many people are being abducted and what does that mean to me and how does that affect my life? And you know, and and what
 
 [00:08:18] Art Bell:  
 Happened? Those are supposed to be all my questions.
@@ -211,7 +211,7 @@ So many people, you know, like I, I really did some research after this thing oc
 So they were themselves created.
 
 [00:12:48] Joy Gilbert:  
-Exactly. Yeah, they're a part of the phenomenal world. They're part of existence. And now, I mean, you know, there's this whole thing like, oh, you know, now they're coming. They haven't been here. They've always been here, Art. This is just now we're becoming aware that they're here. That's all. It's us who are changing. We are becoming aware that these things are going on in the in the world and in the universe.
+Exactly. Yeah, they're a part of the phenomenal world. They're part of existence. And now, I mean, you know, there's this whole thing like, oh, you know, now they're coming. They haven't been here. They've always been here, Art. This is just now we're becoming aware that they're here. That's all. It's us who are changing. We are becoming aware that these things are going on in the world and in the universe.
 
 [00:13:13] Art Bell:  
 All right. Let me try this out on you.
@@ -430,7 +430,7 @@ The, the illusion that things are being you know destroyed is is fabulous. I mea
 That's true.
 
 [00:29:31] Joy Gilbert:  
-It's just it's just so so natural what's happening, and so the earth is changing. The earth, I mean, like you were talking about earlier in your program about the earthquakes that are happening. I mean, this is what my friend said. There are going to be earthquakes, earth changes, economic systems are collapsing.
+It's just so so natural what's happening, and so the earth is changing. The earth, I mean, like you were talking about earlier in your program about the earthquakes that are happening. I mean, this is what my friend said. There are going to be earthquakes, earth changes, economic systems are collapsing.
 
 [00:29:51] Art Bell:  
 You always manage to get just a step ahead of me, and that's exactly where I was going. Did they tell you? Did they show you? What do you know about earth changes?
@@ -1088,7 +1088,7 @@ All right.
 I think that what you were saying before about you know if if you had if it was one of these things that you would touch it, is that you realize that.
 
 [01:01:59] Art Bell:  
-Look, I said if it came at me with a needle that it was going to stick in my eye. You bet. I'm gonna I'm gonna deliver it a white to gray sandwich.
+Look, I said if it came at me with a needle that it was going to stick in my eye. You bet. I'm gonna deliver it a white to gray sandwich.
 
 [01:02:06] Caller 7 (Larry):  
 Yeah, but if you're paralyzed, can't move, it has strange Strange effects on you, and you can't do anything about it. So really, your only choice is either to accept it and embrace what's happening.
@@ -1228,7 +1228,7 @@ Okay.
 Otherwise, do you do anything about that?
 
 [01:08:24] Joy Gilbert:  
-Well, he's already said everything that you know that that that is true. I mean, that that yes, that's been been happening for a long time. Yeah, that's part of the process, just like the crop circles are. The crop circles, from my percept perception, are like musical instruments being played on the planet. They're like they're like activating the cellular structure of the planet and changing it.
+Well, he's already said everything that you know that that that is true. I mean, that that yes, that's been been happening for a long time. Yeah, that's part of the process, just like the crop circles are. The crop circles, from my percept perception, are like musical instruments being played on the planet. They're like activating the cellular structure of the planet and changing it.
 
 [01:08:47] Art Bell:  
 Do you know what they mean?

@@ -284,7 +284,7 @@ What we have to do is convince people like Carl Sagan, convince the journalistic
 
 We can prove something crashed at Roswell. The documentation is there to prove that. We can prove the military covered it up. General DuBose's statement proves that.
 
-We believe, based on the eyewitness testimony, the people we've talked to, that it was extraterrestrial. But I don't think we have to make that case. All we have to do is prove that something happened and it was covered up by the by the government.
+We believe, based on the eyewitness testimony, the people we've talked to, that it was extraterrestrial. But I don't think we have to make that case. All we have to do is prove that something happened and it was covered up by the government.
 
 [00:24:19] Art Bell:  
 I, I don't, I don't see it that way, Kevin. I could understand, for example, they would have an experimental craft up and it would crash. Then it would make sense. The government certainly would cover it up. Why, you know? So it does seem to me the burden of proof is that it was extraterrestrial in origin, not that there was a crash, because that could easily have occurred.
@@ -398,7 +398,7 @@ All right. Well, what- Right. But what about what about all of the years of repo
 [00:36:02] Kevin Randle:  
 Oh, absolutely correct, and that may be part of our problem, or they haven't figured out the codes, if you will, of of the of the spacecraft. They don't know how to make it work yet. They don't know how to create the metal.
 
-If we- we, we have descriptions of metal at the at the debris field at Roswell that when you picked it up and and you folded up into a ball, it would unfold itself without a sign sign of a crease. What does that do to the body shop? The next time you have a fender-bender in the car, you back up and the fender repairs itself. So there are all kinds of questions that that need to be addressed about what would be the ramifications after we learn the truth.
+If we- we, we have descriptions of metal at the debris field at Roswell that when you picked it up and and you folded up into a ball, it would unfold itself without a sign sign of a crease. What does that do to the body shop? The next time you have a fender-bender in the car, you back up and the fender repairs itself. So there are all kinds of questions that that need to be addressed about what would be the ramifications after we learn the truth.
 
 But at some point, we're going to know the truth. Something is going to happen, and it's going to be proven beyond a shadow of a doubt. And yet, there are people today who "know" that we never landed on the moon. "It was all a Hollywood trick."
 

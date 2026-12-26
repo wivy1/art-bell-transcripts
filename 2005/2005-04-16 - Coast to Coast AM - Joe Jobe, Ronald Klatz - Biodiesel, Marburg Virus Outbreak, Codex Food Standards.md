@@ -356,7 +356,7 @@ It will, and soybeans are already facing, and the soybean market and soybean far
 All right. How much does the cost, the current cost of biodiesel, have to do with its limited production? In other words, if production were to crank up on the national level to the area where I think we all would hope it would, wouldn't that also bring the price tend to bring the price down?
 
 [00:36:13] Joe Jobe:  
-Yes, it absolutely would. What we're moving to, what we're likely to move to in the in the coming years, beginning next year, diesel fuel, on road diesel fuel, and all the all your listeners out there that are truckers already know about this because truckers are. I have in my experience, truckers are very well informed and they know their business. Oh yes, your trucker audience out there knows that beginning next year there's going to be a 97% reduction in sulfur in diesel fuel in on on-road diesel fuel,
+Yes, it absolutely would. What we're moving to, what we're likely to move to in the coming years, beginning next year, diesel fuel, on road diesel fuel, and all the all your listeners out there that are truckers already know about this because truckers are. I have in my experience, truckers are very well informed and they know their business. Oh yes, your trucker audience out there knows that beginning next year there's going to be a 97% reduction in sulfur in diesel fuel in on on-road diesel fuel,
 
 [00:36:46] Art Bell:  
 Right?
@@ -374,7 +374,7 @@ Well, because that removal of sulfur also removes lubricity. There's most of the
 Wow!
 
 [00:37:28] Joe Jobe:  
-So it is. Wow! It is very likely that what will happen is, as we move forward into the into the implementation of ultra low sulfur diesel fuel, biodiesel offers an opportunity to blend at the 157 refineries that we have right here in the United States. Put it in at 2% to 5% blend levels. Move it throughout the pipeline system, the distribution system. It's completely seamless, and we have the opportunity to, in the very near term, to immediately displace up to 5% of our of our imported petroleum for diesel fuel use. There's really no other alternative. That's really serious. That is that is positioned that well to do that.
+So it is. Wow! It is very likely that what will happen is, as we move forward into the implementation of ultra low sulfur diesel fuel, biodiesel offers an opportunity to blend at the 157 refineries that we have right here in the United States. Put it in at 2% to 5% blend levels. Move it throughout the pipeline system, the distribution system. It's completely seamless, and we have the opportunity to, in the very near term, to immediately displace up to 5% of our of our imported petroleum for diesel fuel use. There's really no other alternative. That's really serious. That is that is positioned that well to do that.
 
 [00:38:13] Art Bell:  
 Got it. All right, listen, Joe. Question: You were a fraud investigator for the Missouri Attorney General's office, so you look at the. You I'm sure your mind still tends to look for the holes, for the catches, for the, you know, fraud's a strong word, but I mean, you know, if there's something wrong with an idea like biodiesel, seems to me you would have sniffed it out and found it by now.
@@ -721,7 +721,7 @@ Yes.
 What would you do?
 
 [01:14:23] Ronald Klatz:  
-I'd bolt the doors pretty quick. I would get out a get out a filter mask. I'd put on a pair of glasses because you know droplets can get to you right through your you know through the mucous membranes in your eyes. And I would probably get out of Chicago.
+I'd bolt the doors pretty quick. I would get out a filter mask. I'd put on a pair of glasses because you know droplets can get to you right through your you know through the mucous membranes in your eyes. And I would probably get out of Chicago.
 
 [01:14:42] Art Bell:  
 Get in a car and go.
@@ -780,7 +780,7 @@ Probably not that difficult.
 How hard would it be once you had that blood sample to culture additional quantities or big quantities of Marburg?
 
 [01:18:37] Ronald Klatz:  
-If you had a if you had a biological laboratory,
+If you had a biological laboratory,
 
 [01:18:42] Art Bell:  
 Yes,
@@ -798,7 +798,7 @@ Well, not you know. As the World Health Organization said, they sent out they se
 Doctor. Once you've unfortunately, once you've contracted Marburg, is there anything that you, as a doctor, can do to save that person's life? Anything at all?
 
 [01:19:53] Ronald Klatz:  
-Well, right now, the right now, I there is no there is certainly nothing posted by the World Health Organization or the CDC with regard to treatment protocols. So right now, there is nothing besides supportive care, and that's not that's not so great. I mean, again, 90% probability of death is not you know a good scenario. Now they're talking about you know the potential of using some newer antiviral agents, and they're talking about the potential of you know of using heparin to inhibit the you know the virus eating up all the clotting factors. But this is all experimental right now. Nobody knows how to treat this this this illness.
+Well, right now, the right now, I there is no there is certainly nothing posted by the World Health Organization or the CDC with regard to treatment protocols. So right now, there is nothing besides supportive care, and that's not so great. I mean, again, 90% probability of death is not you know a good scenario. Now they're talking about you know the potential of using some newer antiviral agents, and they're talking about the potential of you know of using heparin to inhibit the you know the virus eating up all the clotting factors. But this is all experimental right now. Nobody knows how to treat this this this illness.
 
 [01:20:41] Art Bell:  
 God, and and you would think I'm sure they're working as hard on that as they can right now. I mean, they obviously know what we know. That'd be enough. You'd have to be working hard.
@@ -1299,7 +1299,7 @@ It's a paint-on
 Solar cell. You can paint the whole building.
 
 [01:55:50] Art Bell:  
-Paint-on solar cell. There's clothing already available, nanotechnology clothing that adjusts to all sorts of things. It's amazing where it's going. But, but the world of nano. I just read *Prey*. I don't know if that's a book you've read yet. If you haven't, you should. No. it's about a designer little piece of nanotechnology that started out to be a defense project. In other words, defense needed a camera. You know, a camera. They needed to be able to get a camera that could be airborne and couldn't be shot down. So what they came up with was a swarm of these little nanobots, each one of them being part of a camera, taking a picture. And the swarm, of course, you can't shoot a swarm. No, you might get some of them, but you're not going to get them all. Not a swarm of little teeny cameras. And something, of course, inevitably went wrong. It's a novel; things always go wrong. And these little things had power supplies, so during the day they took energy from the sun. They began to learn themselves, evolve, if you will. And they were designed, software-wise, with a sort of sort of predator-prey mentality. And that's exactly, of course, what happened. It was a it was a frightening, frightening, but wonderful book called Prey. Crichton wrote it, and that's sort of the downside of nanotechnology as it merges into the biological world.
+Paint-on solar cell. There's clothing already available, nanotechnology clothing that adjusts to all sorts of things. It's amazing where it's going. But, but the world of nano. I just read *Prey*. I don't know if that's a book you've read yet. If you haven't, you should. No. it's about a designer little piece of nanotechnology that started out to be a defense project. In other words, defense needed a camera. You know, a camera. They needed to be able to get a camera that could be airborne and couldn't be shot down. So what they came up with was a swarm of these little nanobots, each one of them being part of a camera, taking a picture. And the swarm, of course, you can't shoot a swarm. No, you might get some of them, but you're not going to get them all. Not a swarm of little teeny cameras. And something, of course, inevitably went wrong. It's a novel; things always go wrong. And these little things had power supplies, so during the day they took energy from the sun. They began to learn themselves, evolve, if you will. And they were designed, software-wise, with a sort of sort of predator-prey mentality. And that's exactly, of course, what happened. It was a frightening, frightening, but wonderful book called Prey. Crichton wrote it, and that's sort of the downside of nanotechnology as it merges into the biological world.
 
 [01:57:28] Ronald Klatz:  
 Well, that's the real problem with biologicals, and why they're so horrible. You know, why these are such horrible weapons because they do have a life of their own, and they do tend to mutate, and they can go in different directions than you intend them to, and as nanotechnology becomes more and more lifelike, and robotics becomes more and more lifelike, I mean, after all, we now have, you know, we started with robotic drones, airplanes, and as soon as we got airplanes that were autonomous, what's the first thing we did? We put we we put missiles on them.
@@ -1344,7 +1344,7 @@ Of aging-related disease. Now is it?
 This has hit you fairly recently, Doctor.
 
 [01:59:20] Ronald Klatz:  
-Well, the world has changed in a in a very profound way in the last last five, six, seven years.
+Well, the world has changed in a very profound way in the last last five, six, seven years.
 
 [01:59:30] Art Bell:  
 Yes,
@@ -1936,7 +1936,7 @@ No, there's not on the website. But if you look up Codex on the internet, they w
 All right, that would be C O D E X.
 
 [02:43:48] Ronald Klatz:  
-Right. There's a there's a tremendous amount of information out there because it's being pushed very very heavily by the European pharmaceutical companies, and the suggestion is is that almost everything that's in the GNC or health food store down the block is would be converted into a drug status.
+Right. There's a tremendous amount of information out there because it's being pushed very very heavily by the European pharmaceutical companies, and the suggestion is is that almost everything that's in the GNC or health food store down the block is would be converted into a drug status.
 
 [02:44:09] Art Bell:  
 Doctor, is this all for financial motive? In your opinion, in other words, you make things available only through prescription, and then you get a lot more doctor visits. Is that is that the motive behind this, or is there more?
@@ -1966,7 +1966,7 @@ And I was wondering if you guys had seen that.
 This Guy hasn't. How about you, Doctor?
 
 [02:45:58] Ronald Klatz:  
-I have. Nanobacteria is recent. Is is still controversial. They're very small, vanishingly small bacteria that really shouldn't, you know, that that that that don't really fit into the category of bacteria because they're so small. But they sequester calcium, and it's believed that they're the cause of kidney stones and maybe the cause of calcium depositing in coronary arteries. That. you know, they in they're ubiquitous and they are calcium fixing, and may be the underlying cause of some of these degenerative diseases of aging. And they're concerned about nanobacteria. Interestingly enough, NASA did a study on the growth of nanobacteria because in a weightless environment they explode in their in their growth cycle.
+I have. Nanobacteria is recent. Is is still controversial. They're very small, vanishingly small bacteria that really shouldn't, you know, that that that that don't really fit into the category of bacteria because they're so small. But they sequester calcium, and it's believed that they're the cause of kidney stones and maybe the cause of calcium depositing in coronary arteries. That. you know, they in they're ubiquitous and they are calcium fixing, and may be the underlying cause of some of these degenerative diseases of aging. And they're concerned about nanobacteria. Interestingly enough, NASA did a study on the growth of nanobacteria because in a weightless environment they explode in their growth cycle.
 
 [02:46:58] Art Bell:  
 But doctor, she just said nanobacteriological presence has been detected in humans on four continents. Good God!
@@ -2095,7 +2095,7 @@ Okay, which one, Art?
 Oh, I don't know. Whichever one you like. A general body cleansing, for example.
 
 [02:53:07] Ronald Klatz:  
-Well, I don't know that one shot is going to is going to do that. I mean, your body cleansing needs to be done over a period of time, and you need to be doing it constantly because we're constantly exposed to toxins in our environment. Water, tap water alone, is according to the EPA, is responsible for 30,000 deaths a year from kidney and urinary tract cancer. Okay, so I mean, just the fluoride and the chlorides and the bromines that occur, and the chemicals that occur within the water supply. The lady talked about toothpaste. It's been known for some time that some of the chemical agents that are used as preservatives and are used as different types of aesthetic agents in cosmetics might be mildly carcinogenic, and so the argument has been in natural health food circles is to use only natural products.
+Well, I don't know that one shot is going to do that. I mean, your body cleansing needs to be done over a period of time, and you need to be doing it constantly because we're constantly exposed to toxins in our environment. Water, tap water alone, is according to the EPA, is responsible for 30,000 deaths a year from kidney and urinary tract cancer. Okay, so I mean, just the fluoride and the chlorides and the bromines that occur, and the chemicals that occur within the water supply. The lady talked about toothpaste. It's been known for some time that some of the chemical agents that are used as preservatives and are used as different types of aesthetic agents in cosmetics might be mildly carcinogenic, and so the argument has been in natural health food circles is to use only natural products.
 
 [02:54:03] Art Bell:  
 Doctor, we're out of time. That's it, buddy. We're done. We're way out of time. Thank you for being here.

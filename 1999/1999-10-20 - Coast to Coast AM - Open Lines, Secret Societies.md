@@ -3719,7 +3719,7 @@ Mm-hmm. That's the Committee of 300. And say if you take a family, let's take th
 Is it hard to get an Illuminati through the eye of a needle?
 
 [02:44:07] Caller 27:  
-They can do about anything. I don't know, you know. See now, you got the Rockefellers running the banking system, the Chase Manhattan Banking Systems, a lot of the, a lot of the businesses, and one of the branches that they have is the Century Club, and that's more where my family's been involved with the Century Club, and they'll have like treasurer of Kodak or president of Xerox or something like that or Bausch and Lomb, and that's a higher up, and you know you've got your Council on Foreign Relations and stuff like that.
+They can do about anything. I don't know, you know. See now, you got the Rockefellers running the banking system, the Chase Manhattan Banking Systems, a lot of the businesses, and one of the branches that they have is the Century Club, and that's more where my family's been involved with the Century Club, and they'll have like treasurer of Kodak or president of Xerox or something like that or Bausch and Lomb, and that's a higher up, and you know you've got your Council on Foreign Relations and stuff like that.
 
 [02:44:45] Art Bell:  
 We've come full circle. We started with the CFR, I think.

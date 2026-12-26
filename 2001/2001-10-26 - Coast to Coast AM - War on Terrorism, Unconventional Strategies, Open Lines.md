@@ -2758,7 +2758,7 @@ Very true. But at the same time, the most the thing that worries me the most is 
 Well, I think that is exactly what our president said, and in fact, I think that's what we're doing.
 
 [02:17:15] Caller 40:  
-I sure hope so. I mean, my only worry is I'm 29 years old, and I would like to I would like to get involved, but I'm afraid that it'll be a Vietnam type thing where there's a restricted warfare where you can't fly over here, you can't do that because they're worried about the media saying that they hit a Red Cross tower. If we put a General Patton type leader in that area, I don't think America's going to have any problem. I know we're not going to have.
+I sure hope so. I mean, my only worry is I'm 29 years old, and I would like to get involved, but I'm afraid that it'll be a Vietnam type thing where there's a restricted warfare where you can't fly over here, you can't do that because they're worried about the media saying that they hit a Red Cross tower. If we put a General Patton type leader in that area, I don't think America's going to have any problem. I know we're not going to have.
 
 [02:17:41] Art Bell:  
 Well, listen. Let me say this for the president. With the president, with Colin Powell, I don't think you're going to have any problem. I think that the lesson was learned in Vietnam very well indeed, and whatever we decide to do, it's going to be all the way.

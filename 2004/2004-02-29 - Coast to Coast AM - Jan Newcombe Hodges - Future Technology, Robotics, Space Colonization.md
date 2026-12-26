@@ -255,7 +255,7 @@ Oh, I it's it would be a sight, no doubt.
 Yes.
 
 [00:26:28] Caller 6:  
-And I agree emphatically. If if Christ were to appear to appear today, and under the same circumstances, he would be executed by the state and at the at the hands of religious leaders. I think you're right on there. I don't, you know, it's what he represented, what he what he is. You know, he would be crucified. That the prophets in his day said, "Oh, you know," or excuse me, the Pharisees, the leaders, religious leaders in his day said, "Oh, if the prophets were here, we wouldn't have killed them like our ancestors did." And he said, "No, you're wrong."
+And I agree emphatically. If if Christ were to appear to appear today, and under the same circumstances, he would be executed by the state and at the hands of religious leaders. I think you're right on there. I don't, you know, it's what he represented, what he what he is. You know, he would be crucified. That the prophets in his day said, "Oh, you know," or excuse me, the Pharisees, the leaders, religious leaders in his day said, "Oh, if the prophets were here, we wouldn't have killed them like our ancestors did." And he said, "No, you're wrong."
 
 [00:27:02] Art Bell:  
 Yeah, I fully agree. In the U.S., you'd probably be declared a national security risk. You know, in Islamic countries, top the hit list right away. So would Christ survive today? I don't think so. No, I don't think so. I think the ending would be the same. Perhaps the methodology of it all would be different, but the ending would be the same. A wild card line. You're on the air. Hi.

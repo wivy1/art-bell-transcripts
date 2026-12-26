@@ -1451,7 +1451,7 @@ Oh, there's no question that there's.
 And the human mind tends to want to try to make sense out of nonsense, and I don't think there's actual intelligence involved. I mean, what do I know? Maybe there is, but I think we're just associating this kind of weird action with some sort of intellect.
 
 [01:46:33] Charles Cagle:  
-Well, you know, that's a question. I actually, you know, really studied that very, very intensely for a while because, you know, there seems to be, yes, that there. I'm not going to, I'm not going to rule it out. And the reason I'm not is because I mentioned what is at the core of these things is a time gradient field, which is the same thing as eternity. And you know, we always speak of God who exists in the midst of eternity.
+Well, you know, that's a question. I actually, you know, really studied that very, very intensely for a while because, you know, there seems to be, yes, that there. I'm not going to rule it out. And the reason I'm not is because I mentioned what is at the core of these things is a time gradient field, which is the same thing as eternity. And you know, we always speak of God who exists in the midst of eternity.
 
 [01:47:05] Art Bell:  
 Yes.

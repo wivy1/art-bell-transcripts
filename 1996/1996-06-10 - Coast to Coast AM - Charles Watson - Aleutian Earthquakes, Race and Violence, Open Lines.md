@@ -24,7 +24,7 @@ Yeah.
 Nevertheless, it makes for good radio. And when somebody really enjoys what they do, I do, and I know you do, and so what the hell's going on in the Aleutians?
 
 [00:05:06] Charles Watson:  
-It's come unglued, Art. This is a this is a major quake. The USGS and Harvard just released the moment magnitude for this quake to be 7.9.
+It's come unglued, Art. This is a major quake. The USGS and Harvard just released the moment magnitude for this quake to be 7.9.
 
 [00:05:21] Art Bell:  
 Woo!
@@ -96,7 +96,7 @@ Yeah, these are. This is calculated on the length of the rupture of the fault th
 Whew!
 
 [00:08:26] Charles Watson:  
-Yeah, that's a that's a big quake.
+Yeah, that's a big quake.
 
 [00:08:29] Art Bell:  
 I, I know a little bit about the Richter scale and how the magnitude increases, and anything over nine. It's like a hydrogen bomb going off.
@@ -174,7 +174,7 @@ And that's impressive. That's really impressive.
 What does history tell you about what will happen next? Will this be followed by something toward Japan in Southeast Asia or the Indian Ocean, South America, here?
 
 [00:12:30] Charles Watson:  
-What I you know that that's really hard to say. You know, you look at some where I've looked at some of the data, and it says that sometimes it gets you know seismicity starts ringing like a bell. The planet starts popping them off right and left, but other times, Art, it just gets quiet again, and it's just, it's just like the twig breaks and the and the forest gets quiet. But other times it's like a herd of buffaloes running through.
+What I you know that that's really hard to say. You know, you look at some where I've looked at some of the data, and it says that sometimes it gets you know seismicity starts ringing like a bell. The planet starts popping them off right and left, but other times, Art, it just gets quiet again, and it's just like the twig breaks and the forest gets quiet. But other times it's like a herd of buffaloes running through.
 
 [00:12:57] Art Bell:  
 And that's this moment. Ah, when will we get to the point? Do you think we'll ever get to the point, Charles? Where you know, as we get a weather forecast, as problematic as it might be regarding correctness for any given time, we'll get an earthquake forecast.
@@ -1086,7 +1086,7 @@ Oh. You mean they're watching me?
 Sure, they are.
 
 [01:11:54] Art Bell:  
-Wouldn't surprise me at all. I'm sure they are. All right, thank you. And I also want to thank the person who sent the CIA license plate. Somebody sent me a CIA license plate for my birthday. I wonder what would happen if you put that on your car and just started driving around. You know, I mean, it looks official. It says CIA. I should go get it and read it to you, but it's a it's a full metal license plate. Says CIA, official something or another. Do you think it would tend to get you stopped, or do you think they would leave you alone if they saw such a thing? Be fun to put it on. I don't. I probably don't have the guts to do it, but it'd be fun. First time caller line. You're on the air. Hi.
+Wouldn't surprise me at all. I'm sure they are. All right, thank you. And I also want to thank the person who sent the CIA license plate. Somebody sent me a CIA license plate for my birthday. I wonder what would happen if you put that on your car and just started driving around. You know, I mean, it looks official. It says CIA. I should go get it and read it to you, but it's a full metal license plate. Says CIA, official something or another. Do you think it would tend to get you stopped, or do you think they would leave you alone if they saw such a thing? Be fun to put it on. I don't. I probably don't have the guts to do it, but it'd be fun. First time caller line. You're on the air. Hi.
 
 [01:12:49] Caller 8:  
 Oh hey, hi Art. Great great great show. I enjoy listening to you.
@@ -1215,7 +1215,7 @@ Yes,
 And it could mean more coming.
 
 [01:16:54] Caller 10:  
-Yes, I you know I've heard you mention before the quickening, and I'm sure if you've followed the geological logical activity and not only here in the United States but throughout the world. I mean, if you look at the at the Tethys, if you look at Southeast Asia, if you look at Asia itself, even you know Egypt, Asia Minor. No matter what part of the Earth you look at, the geological activity.
+Yes, I you know I've heard you mention before the quickening, and I'm sure if you've followed the geological logical activity and not only here in the United States but throughout the world. I mean, if you look at the Tethys, if you look at Southeast Asia, if you look at Asia itself, even you know Egypt, Asia Minor. No matter what part of the Earth you look at, the geological activity.
 
 [01:17:22] Art Bell:  
 Except maybe Toledo.
@@ -2024,7 +2024,7 @@ Oh yes,
 Right on. Let's see it. Let's go. Yeah, I'm just curious because, like NASA, or you know, you don't hear anything. No, no, nobody has covered Hale-Bopp but you, and I'm they will part of chupacabra and wanting to hear about Hale-Bopp.
 
 [02:00:59] Art Bell:  
-Well, what do you want to know about Hale-Bopp? I mean, you know, it's gonna it's gonna smack right into Earth, right? You heard that?
+Well, what do you want to know about Hale-Bopp? I mean, you know, it's gonna smack right into Earth, right? You heard that?
 
 [02:01:05] Caller 20 (Aaron):  
 Yeah, I think it's heading for Central California, or is That Southern California? What Part of California are we in?
@@ -2433,7 +2433,7 @@ Yeah, it's off.
 That's good.
 
 [02:17:04] Caller 26:  
-Okay. I wanted to ask you a question. I'm not exactly too politically read, and maybe you can answer it for me, okay? All right. Do you think that the that the people who found the Whitewater papers, which mysteriously popped up, and the people who mysteriously found these Travelgate papers, which mysteriously popped up, do you think those two incidences, outside of them mysteriously popping up, are related?
+Okay. I wanted to ask you a question. I'm not exactly too politically read, and maybe you can answer it for me, okay? All right. Do you think that the people who found the Whitewater papers, which mysteriously popped up, and the people who mysteriously found these Travelgate papers, which mysteriously popped up, do you think those two incidences, outside of them mysteriously popping up, are related?
 
 [02:17:39] Art Bell:  
 Are you talking about the papers that were mysteriously found in the White House?
@@ -3411,7 +3411,7 @@ Hi. Hi, this is Mike from Michigan.
 Hello.
 
 [03:02:53] Caller 42 (Mike):  
-Hi. I just heard this on the on the radio that Jack Kevorkian now has 29 notches in his exhaust pipe.
+Hi. I just heard this on the radio that Jack Kevorkian now has 29 notches in his exhaust pipe.
 
 [03:03:02] Art Bell:  
 Another one, huh?
@@ -3446,7 +3446,7 @@ Other hand,
 [03:04:46] Art Bell:  
 There there are degrees of dignity, and I guess I don't want to go too far with this, but dying with a diaper on, not in control of any of your own bodily processes. That's not much dignity either. 
 
-So, my take on this is that it is your life. It is my life, and I can tell you this: no government would stand in my way if I decided that I was going to take my life. And I'm certainly not here telling you I am. But if I decided I was going to, no government has a right to step in my way. That's my take on it. So, in some ways, Kevorkian is a hero. I certainly don't want what Kevorkian is doing to become the way it is done. There needs to be structure. There needs to be several doctors that concur. There needs to be, eventually, and Kevorkian even agrees with this. There needs to be a lot of safeguards in place, so that we don't begin to get murders, convenient dispossessions of the of the older and no longer enjoyed, you know that sort of thing, and that's the slippery slope that you've got to worry about. 
+So, my take on this is that it is your life. It is my life, and I can tell you this: no government would stand in my way if I decided that I was going to take my life. And I'm certainly not here telling you I am. But if I decided I was going to, no government has a right to step in my way. That's my take on it. So, in some ways, Kevorkian is a hero. I certainly don't want what Kevorkian is doing to become the way it is done. There needs to be structure. There needs to be several doctors that concur. There needs to be, eventually, and Kevorkian even agrees with this. There needs to be a lot of safeguards in place, so that we don't begin to get murders, convenient dispossessions of the older and no longer enjoyed, you know that sort of thing, and that's the slippery slope that you've got to worry about. 
 
 But as a general rule, I believe that it is our life, your life, my life, and I don't want anybody, not the government, not anybody else, telling me what to do with it. And when the pain and suffering has gone on and the hospital expense long enough.
 
@@ -3493,7 +3493,7 @@ Yes, and you know what's what's bothered me greatly of late is the fact that tha
 Yeah.
 
 [03:13:08] Caller 43 (Edward):  
-I know of where I speak. You know, as a as a child, I. fired automatic weapons that were being manufactured for the KKK. I mean, this is how radical some of the people that I saw. But I knew it was wrong then. But these guys are not very well organized yet. What we see and what we constantly hear about now is is more organized, as if it's being agitated a lot.
+I know of where I speak. You know, as a child, I. fired automatic weapons that were being manufactured for the KKK. I mean, this is how radical some of the people that I saw. But I knew it was wrong then. But these guys are not very well organized yet. What we see and what we constantly hear about now is is more organized, as if it's being agitated a lot.
 
 [03:13:38] Art Bell:  
 I I think your point. Look, I really take your point to heart, sir, and hope everybody else listening does too. I tend to agree. This is not your granddad's racism. This is something new. What do I mean by that? Racism is racism. Well, not exactly. This is born of some new center. This is born of some new. This is not the old Southern racism, segregation. This is something new. This this is a new kind of hatred, and it's hard to even, frankly, put into words. Because I don't know where it comes from. Maybe some of you can help. But whatever it is, there is a new source for it. 

@@ -688,7 +688,7 @@ Yes, yes, and he looked in the mirror this time, and he looked in... As a matter
 
 and he was so frightened he could not believe it. He slammed his brakes on in the middle of the road. It was late at night in the middle of the road. Slammed his brakes on. God. You know, closed his eyes as tight as he could, said a prayer, and when he looked back, it was gone.
 
-He turned around and went back to his to his mother's house, which was about so twenty miles the other way, and didn't go look back at all, and he went home and he told the story and told it to the whole family. And he, well, as far as I know, he never went down that road again if he could.
+He turned around and went back to his mother's house, which was about so twenty miles the other way, and didn't go look back at all, and he went home and he told the story and told it to the whole family. And he, well, as far as I know, he never went down that road again if he could.
 
 [00:56:25] Art Bell:  
 These things change your life forever. Yes. You know, it's thank you very much for the call. It's one thing to tell them; it's another to really experience them. When you do, it changes your life forever and ever, because it does not matter what anybody else believes or chuckles about or laughs about. If you experience something like that, you're never ever going to be the same.

@@ -749,7 +749,7 @@ You see, a lot of religious folks who are listening right now will say all the p
 I, as I said, I needed some kind of hard evidence. So at one of the conferences I went to, I ran into a pioneer in this work. His name was George Meek, and in his presentation, showed a letter that he'd received from his wife, who had died two years earlier, and he played some radio sounds, voices coming through radios that were created not by radio stations but by spirit beings. And this sort of information is the thing that really grabbed me, and for the first time in my life, convinced me that there has to be something.
 
 [01:01:56] Art Bell:  
-He had a he had a letter that she had written two years after her death.
+He had a letter that she had written two years after her death.
 
 [01:02:01] Mark Macy:  
 Yes.

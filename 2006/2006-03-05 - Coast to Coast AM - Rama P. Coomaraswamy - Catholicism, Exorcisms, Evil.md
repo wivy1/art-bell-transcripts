@@ -431,7 +431,7 @@ Oh, I know, Art. The reason why I wanted to call tonight, I wanted to share with
 I would imagine.
 
 [00:32:07] Caller 8 (Jeff):  
-Because what has happened is that immediately, the damnedest thing is is that nobody was questioned. The first thing that happened, the blood stains and everything that were on the in the hallways, coming from the room, were cleaned up. And the federals immediately said that there is no way that it was done by any locals. That it must have been a professional hit. People who had been down in at this resort for a previous wedding a couple of days earlier, they had they left and flew back here to Canada. And now we've got these two single moms from a place called Thunder Bay who are now being fingered as the as the most likely perpetrators of this hit.
+Because what has happened is that immediately, the damnedest thing is is that nobody was questioned. The first thing that happened, the blood stains and everything that were on the in the hallways, coming from the room, were cleaned up. And the federals immediately said that there is no way that it was done by any locals. That it must have been a professional hit. People who had been down in at this resort for a previous wedding a couple of days earlier, they had they left and flew back here to Canada. And now we've got these two single moms from a place called Thunder Bay who are now being fingered as the most likely perpetrators of this hit.
 
 [00:32:56] Art Bell:  
 All right. Well, I'm going to hold it right there because it's getting. sounds like a case that is still being, you know, in the investigation stage, and I'm not so sure that I want to proceed with that line of a discussion. I'm very sorry to hear about that, of course, and you know, you do take your chances when you go to a foreign country. Americans really have to remember that that other countries are a bit more dangerous than America is. Other countries don't have quite the same rights as we are used to here in America. I think a lot of Americans who have not traveled think or feel that these rights are kind of universal. Let me tell you, they're not. And you can get in an awful lot of trouble in a foreign country, without without any recourse as you would have here in America. So check into the laws of wherever you go. It can be dangerous. Welcome to the Rockies. You're on the air. Hi.
@@ -755,7 +755,7 @@ Wow, that's the $64 million question. It - I don't know how I can answer that.
 Well, can you answer this? Is there an entity behind evil? Do you believe there's an entity behind many evil actions?
 
 [00:49:25] Rama P. Coomaraswamy:  
-Well, I think there's no question that Satan is alive and well. if I can use the colloquial expression, and as a as a Catholic, I certainly am obliged to believe in the reality of the fact that Satan is around and does influence people.
+Well, I think there's no question that Satan is alive and well. if I can use the colloquial expression, and as a Catholic, I certainly am obliged to believe in the reality of the fact that Satan is around and does influence people.
 
 [00:49:47] Art Bell:  
 And you have observed this, and then going on to exorcism, the exorcisms that you did and Father Malachi did were these authorized exorcisms by the Catholic Church, or were they sort of? I don't know what the right word is, but decisions made by Father Malachi without the usual, you know, church procedure for authorizing it.
@@ -920,7 +920,7 @@ Well, love is dependent upon the will, and one can love bad things as well as go
 Yes.
 
 [00:58:56] Rama P. Coomaraswamy:  
-As a as a Catholic priest, I am obliged to adhere to the teaching of the Church, and as such, I cannot give approval to the lifestyle. But as for treating a homosexual without dignity and respect, that would also be against my religion.
+As a Catholic priest, I am obliged to adhere to the teaching of the Church, and as such, I cannot give approval to the lifestyle. But as for treating a homosexual without dignity and respect, that would also be against my religion.
 
 [00:59:16] Art Bell:  
 So, the church then is the last word on this.

@@ -374,7 +374,7 @@ Yep, kind of. We talk about women's intuition. Well, we really all have intuitio
 This, what, where, or what practical application do you think that this discovery or the validation of this model will lead to?
 
 [00:31:46] Edgar Mitchell:  
-Well, the way they have worked it in the in the laboratory right now is primarily with magnetic resonance imaging MRI facilities, and that's helping us map the brain in many clinics and many research laboratories. It's a very practical tool, but I am taking and extending it to my own studies in consciousness to say this model that we have previously thought to be the Cartesian or dark Descartian model Cartesian model, where mind and matter were considered to be totally separate. This is demonstrating that's simply not true. That we have to look at our mind and our body as interactive. In other words, all the psychic stuff is real, and these are the ways to show it. The, for example, the quantum holographic model. We talk about apparitions and some of some of the spook stories that we talk about.
+Well, the way they have worked it in the laboratory right now is primarily with magnetic resonance imaging MRI facilities, and that's helping us map the brain in many clinics and many research laboratories. It's a very practical tool, but I am taking and extending it to my own studies in consciousness to say this model that we have previously thought to be the Cartesian or dark Descartian model Cartesian model, where mind and matter were considered to be totally separate. This is demonstrating that's simply not true. That we have to look at our mind and our body as interactive. In other words, all the psychic stuff is real, and these are the ways to show it. The, for example, the quantum holographic model. We talk about apparitions and some of some of the spook stories that we talk about.
 
 [00:32:42] Art Bell:  
 Oh yes.
@@ -536,7 +536,7 @@ Exactly where it began. Exactly where I started to put it on the front burner an
 So that journey, like the journey near death for many people, changed you. Mm-hmm.
 
 [00:47:31] Edgar Mitchell:  
-Yeah, it's very similar. As a matter of fact, there's a lot of similarities between what we call the near-death experience and what I later learned to call my own experience, which is called a samadhi experience in the in the mystical literature and the of the Eastern philosophic traditions.
+Yeah, it's very similar. As a matter of fact, there's a lot of similarities between what we call the near-death experience and what I later learned to call my own experience, which is called a samadhi experience in the mystical literature and the of the Eastern philosophic traditions.
 
 [00:47:51] Art Bell:  
 Mm-hmm. That happened to you. What do you know of the other astronauts who made, or even today's modern astronauts, but Neil Armstrong and others have made many interesting statements that seem to suggest Neil Armstrong in the White House, for example, that there are and I don't have the exact quote in front of me, but it's quite famous by now about lifting veils of from truth and or falsehood and realizing truths and we have places to go that you can barely imagine. In other words, the astronauts who went to the moon as you did, what do you know about their experiences?
@@ -1109,7 +1109,7 @@ Hello. I believe that you were on the moon.
 Thank you.
 
 [01:29:26] Caller 2:  
-My question is a little bit complicated. First of all, you sparked my interest because I have had some interest in writing role-playing games, which are kind of like a novel that people would be involved in a fantasy type way. And one of the premises was that science would catch up to a point where they could prove that mystic theories were true in a lot of ways. Now the problem in this fantasy realm was that we had scientists traipsing in places they were not prepared to go, as far as their personal maturity. And it seems that we're sort of on the on the edge of that right now with some of your series, and I was curious there if there were two paths to take to some of these mystic revelations.
+My question is a little bit complicated. First of all, you sparked my interest because I have had some interest in writing role-playing games, which are kind of like a novel that people would be involved in a fantasy type way. And one of the premises was that science would catch up to a point where they could prove that mystic theories were true in a lot of ways. Now the problem in this fantasy realm was that we had scientists traipsing in places they were not prepared to go, as far as their personal maturity. And it seems that we're sort of on the edge of that right now with some of your series, and I was curious there if there were two paths to take to some of these mystic revelations.
 
 [01:30:07] Edgar Mitchell:  
 There's as many paths as there are human beings. You know, there is no exact path to get into the inner experience. We all have an inner experience; we're all there. It's just a matter of how do you develop it. And there's lots of different approaches. Each one of our great religious traditions have an has an inner core of mystical experience that is which the inner group follows.
@@ -1118,10 +1118,10 @@ There's as many paths as there are human beings. You know, there is no exact pat
 Yes, and I was I had seen some things on the remote viewers, and I and that's sort of what sparked my question was it sounded as though some of those people were very traumatized by what they experienced, and I wonder perhaps it's because science had given them information that their maturity level was not prepared to deal with. And I wondered, you know, what your opinions on those types of things were.
 
 [01:30:56] Edgar Mitchell:  
-Well, whenever we have our belief systems and they get very rigid, we get a little bit shocked when we find things aren't true that we believed in. We're an evolving species; our knowledge base is accumulating. We're learning more continuously, but it tends to be comfortable for us, like the people who don't believe that we went to the moon. It seems it's comfortable to believe in old ways, like an old shoe that fits well, and it gets a little traumatic sometimes when we have to put on a new pair of shoes, or as the as the story goes, when the emperor gets new clothes that aren't new clothes at all, it shakes us up a little bit.
+Well, whenever we have our belief systems and they get very rigid, we get a little bit shocked when we find things aren't true that we believed in. We're an evolving species; our knowledge base is accumulating. We're learning more continuously, but it tends to be comfortable for us, like the people who don't believe that we went to the moon. It seems it's comfortable to believe in old ways, like an old shoe that fits well, and it gets a little traumatic sometimes when we have to put on a new pair of shoes, or as the story goes, when the emperor gets new clothes that aren't new clothes at all, it shakes us up a little bit.
 
 [01:31:36] Art Bell:  
-Going back to what a caller said, the guy who said you never went to the moon, or anybody went to the moon. I'm a ham radio operator. When we get large flares, we get absorption, and we can't communicate. Exactly. It has a great effect here on the on the earth. As a matter of fact, you can have a flare large enough so that long electrical lines are blown. Exactly. Breakers go down. Grids go down. People don't understand the strength and the force of our sun. If on the way to the moon, doctor, and it could have occurred.
+Going back to what a caller said, the guy who said you never went to the moon, or anybody went to the moon. I'm a ham radio operator. When we get large flares, we get absorption, and we can't communicate. Exactly. It has a great effect here on the earth. As a matter of fact, you can have a flare large enough so that long electrical lines are blown. Exactly. Breakers go down. Grids go down. People don't understand the strength and the force of our sun. If on the way to the moon, doctor, and it could have occurred.
 
 [01:32:12] Edgar Mitchell:  
 Could have.
@@ -1607,7 +1607,7 @@ Well, there was initially. That's why we had nice big foot pads on the thing, bu
 Exactly. You know, it's easy to look back on it and not think about the concerns that were being felt at the time.
 
 [02:03:30] Edgar Mitchell:  
-Those were all major issues at some point or another in the in the planning stage, and design stage of the vehicle.
+Those were all major issues at some point or another in the planning stage, and design stage of the vehicle.
 
 [02:03:37] Art Bell:  
 During the newscast we just had at the top of the hour, they talked about a proud new Cray computer that's just been designed and being delivered. I forget where they're kind of down or somewhere, and Los
@@ -1979,7 +1979,7 @@ Now I understand that there are treaties that say this should not happen. That's
 Exactly right.
 
 [02:26:45] Art Bell:  
-However, if you had to if you had to dredge up a guess, would you guess that we have nuclear weapons in space?
+However, if you had to dredge up a guess, would you guess that we have nuclear weapons in space?
 
 [02:26:54] Edgar Mitchell:  
 No, no. As far as I know, that has not happened. How? could
@@ -2294,7 +2294,7 @@ Ed's not here.
 Oh, he isn't.
 
 [02:52:02] Art Bell:  
-No, Ed. Ed. Ed left us at the at the end of this last hour, sir.
+No, Ed. Ed. Ed left us at the end of this last hour, sir.
 
 [02:52:08] Caller 21:  
 Oh, I'm sorry. I had the radio off, and I didn't know.
@@ -2561,7 +2561,7 @@ I did this twice. I enjoyed it.
 I guess so.
 
 [03:02:27] Caller 25:  
-And when you when you get to the top and you start back down, it lifts you up out of your seat about 3 or 4 inches for about three seconds, and that simulates anti gravity. And it's really a it's really a thrill.
+And when you when you get to the top and you start back down, it lifts you up out of your seat about 3 or 4 inches for about three seconds, and that simulates anti gravity. And it's really a thrill.
 
 [03:02:42] Art Bell:  
 Well, in Las Vegas, they have some similar rides.

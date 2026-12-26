@@ -461,7 +461,7 @@ Because based on the evidence that I write about this in Emerging Viruses, AIDS,
 You're saying that this was done in order to get funding.
 
 [00:34:34] Leonard G. Horowitz:  
-Great publicity, great publicity, and that's what you you read the media. See, as a as a media expert, behavioral science expert, you can always look for the motive in the press releases. You know that 95% of the of the news that you read is based on a press release.
+Great publicity, great publicity, and that's what you you read the media. See, as a media expert, behavioral science expert, you can always look for the motive in the press releases. You know that 95% of the of the news that you read is based on a press release.
 
 [00:34:51] Art Bell:  
 That's a terribly serious allegation.
@@ -990,7 +990,7 @@ That's a good question. I mean, all right, we're going to talk about the hot zon
 Well, yes. I want to get as many calls as I can in. Okay,
 
 [01:19:50] Leonard G. Horowitz:  
-Real quick then. The hot zone. Richard Preston's book that alleged that these viruses are coming out of bat guano at the bottom of Kitum Cave and we're infringing in the tropical rainforest and these bugs are just jumping up in us. Well, it's garbage. It was funded by by the Sloan Foundation, which funded MIT studies for $200,000 a year during the 1960s under the quote neurosciences umbrella for quote public management mass persuasion technologies research brainwashing that's who funded that book The Hot Zone and the purpose was to let people know that these viruses are going to be coming. Now, Kitum Cave is a metaphor for Lytton Biodynamics Research Laboratories in Northwest Uganda. The Sloan Foundation worked intimately with the Rockefeller Foundation to fund population control studies. Now, the other night, another example of how subtle this disinformation is, and the and the black white racial violent agenda is that not only are the Muslims being blamed for bringing in a bowl of viruses and releasing them in the United States, but in that movie, we talked about Pandora’s Clock. You had a white pirate and a black co-pirate, and if the two had guns or knives, they would have killed each other. Again, you have all these themes are very very subtle. What did you have last week? Texaco, not letting black people into bathrooms. Why do you think these are constantly coming out? It's because there is an agenda. The media is largely controlled.
+Real quick then. The hot zone. Richard Preston's book that alleged that these viruses are coming out of bat guano at the bottom of Kitum Cave and we're infringing in the tropical rainforest and these bugs are just jumping up in us. Well, it's garbage. It was funded by by the Sloan Foundation, which funded MIT studies for $200,000 a year during the 1960s under the quote neurosciences umbrella for quote public management mass persuasion technologies research brainwashing that's who funded that book The Hot Zone and the purpose was to let people know that these viruses are going to be coming. Now, Kitum Cave is a metaphor for Lytton Biodynamics Research Laboratories in Northwest Uganda. The Sloan Foundation worked intimately with the Rockefeller Foundation to fund population control studies. Now, the other night, another example of how subtle this disinformation is, and the black white racial violent agenda is that not only are the Muslims being blamed for bringing in a bowl of viruses and releasing them in the United States, but in that movie, we talked about Pandora’s Clock. You had a white pirate and a black co-pirate, and if the two had guns or knives, they would have killed each other. Again, you have all these themes are very very subtle. What did you have last week? Texaco, not letting black people into bathrooms. Why do you think these are constantly coming out? It's because there is an agenda. The media is largely controlled.
 
 [01:21:27] Art Bell:  
 Is it controlled or is it just a sort of a herd instinct type thing? In other words, I think a lot of the media has become lazy, and they just rip and read these days, and they are reading what is being given to them.
@@ -1182,7 +1182,7 @@ I am from K A R V in Russellville, Arkansas.
 Russellville, Arkansas. All right.
 
 [01:33:56] Caller 6:  
-And I agree 100 with everything the doctor's saying because I am a victim. I took the same shot his sister-in-law took, and I now suffer from rheumatoid arthritis. And it just it just kind of amazes you when you take an inoculation trying to prevent a disease, and then you end up with a disease much worse. Horrifying. You're trying
+And I agree 100 with everything the doctor's saying because I am a victim. I took the same shot his sister-in-law took, and I now suffer from rheumatoid arthritis. And it just kind of amazes you when you take an inoculation trying to prevent a disease, and then you end up with a disease much worse. Horrifying. You're trying
 
 [01:34:17] Art Bell:  
 To prevent. So you took a shot to prevent.
@@ -1615,7 +1615,7 @@ Well, at first we we left them just like they come from the manufacturer, and wh
 Yeah,
 
 [02:00:23] Rodney:  
-And that's where my wife would get up there and do her channeling. But we had a we had a device pointed at each wall, one at the ceiling, and one from underneath the platform pointing at the floor.
+And that's where my wife would get up there and do her channeling. But we had a device pointed at each wall, one at the ceiling, and one from underneath the platform pointing at the floor.
 
 [02:00:34] Art Bell:  
 Okay.
@@ -2107,7 +2107,7 @@ Hey, how's it going? Yeah. Hi, Rodney.
 Hi, Tony.
 
 [02:13:57] Caller 11 (Tony):  
-Hey, I'm a little skeptical, but you know, hey, I've seen a lot of ghosts, so you know, I just I just want to know what shape is the consortium of the instrumentation you got set up and is it covered like that? Does it cover the floor? And you say it's dome shaped.
+Hey, I'm a little skeptical, but you know, hey, I've seen a lot of ghosts, so you know, I just want to know what shape is the consortium of the instrumentation you got set up and is it covered like that? Does it cover the floor? And you say it's dome shaped.
 
 [02:14:15] Rodney:  
 Right. The housing is the housing for each one. There's six of them in the room. One facing the ceiling, one facing the floor, and one on each wall.

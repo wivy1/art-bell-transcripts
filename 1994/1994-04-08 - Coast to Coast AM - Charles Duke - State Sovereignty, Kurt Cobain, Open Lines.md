@@ -385,7 +385,7 @@ And yeah, yeah, that's right. And so you've actually seen this now with your own
 I've seen people get caught and get escorted out. And let me tell you, these are good paying jobs. These jobs pay thirty, forty thousand dollars a year, and and people are so stupid that they're opening up and trying to rip off the mail. Some of them get caught.
 
 [00:37:40] Art Bell:  
-They're also they're also very carefully screened before they're employed, aren't they?
+They're also very carefully screened before they're employed, aren't they?
 
 [00:37:44] Caller 5:  
 No,
@@ -508,7 +508,7 @@ Yep.
 Okay, good. We got it corrected. Okay. I am curious, Representative. A lot of the people in the audience have heard about this, but they don't really have the faintest idea what it is. So, why did you do it, and what is it?
 
 [00:47:36] Charles Duke:  
-All right. Well, we in the state legislature are just constantly barraged with one more federal mandate after another. I know the people feel that the government is interfering with their lives frequently, but we feel it even more at the at the legislatures, and it's not unique to Colorado. It's everywhere.
+All right. Well, we in the state legislature are just constantly barraged with one more federal mandate after another. I know the people feel that the government is interfering with their lives frequently, but we feel it even more at the legislatures, and it's not unique to Colorado. It's everywhere.
 
 Out here in the West, we also have problems with relatively clean air compared with some other parts of the country, and so they're really picky about issues there. And we have some clean water issues. Colorado is a water generating state, and so there are a lot of people who are concerned with how we treat our water, and they seek federal relief. We've got Americans with Disabilities Act is one of those things. Certainly, the overall Clean Air Act that was passed by Congress, the emissions program, education, K-12 schools, the list goes on and on and on.
 
@@ -574,7 +574,7 @@ And what I tried to do is put together a resolution that was sort of the state's
 So it really restates for the state the Tenth, the federal Tenth Amendment.
 
 [00:55:05] Charles Duke:  
-That's exactly right. But it is a claim of sovereignty not only to the federal government, the United States government, but to the rest of the world. We are in effect a sovereign state in a in a League of Nations, if you will, or a League of States known as the United States. And it was always intended that we have sovereignty over certain powers, and it was intended that we yield certain powers to the federal government. That's what the Constitution was.
+That's exactly right. But it is a claim of sovereignty not only to the federal government, the United States government, but to the rest of the world. We are in effect a sovereign state in a League of Nations, if you will, or a League of States known as the United States. And it was always intended that we have sovereignty over certain powers, and it was intended that we yield certain powers to the federal government. That's what the Constitution was.
 
 But the Constitution, as we know it today, would never have been adopted had that disclaimer, if you will, not been in there. And fortunately, our founders had enough support that they said, you know, if you don't put this in there that says, in case we forgot anything, everything else belongs to the states.
 
@@ -710,7 +710,7 @@ In the Senate, we have eight sponsors going in, and all of those sponsors are in
 What kind of behind-the-scenes pressure have you been getting from the governor or from the federal government? Has there been any at all?
 
 [01:09:46] Charles Duke:  
-None at all. The governor knows that he's not in this loop. We are the Colorado legislature expressing the will of our people through their representatives. It's sort of representative government at its at its most primal level, and I can tell you the feelings that I've had in this thing are very primal feelings. It's hard to describe, and I hope that some of your listeners share that feeling. But I haven't seen any resistance, whatever. I think there's an advantage in that many of the bureaucrats they think it's sort of a flea, and they just don't think it's worthy of their time.
+None at all. The governor knows that he's not in this loop. We are the Colorado legislature expressing the will of our people through their representatives. It's sort of representative government at its most primal level, and I can tell you the feelings that I've had in this thing are very primal feelings. It's hard to describe, and I hope that some of your listeners share that feeling. But I haven't seen any resistance, whatever. I think there's an advantage in that many of the bureaucrats they think it's sort of a flea, and they just don't think it's worthy of their time.
 
 [01:10:27] Art Bell:  
 A flea, but
@@ -750,7 +750,7 @@ And you mentioned just a couple minutes ago some sort of a primal feeling when t
 Well, we have cause to feel that way, and and I'm really happy that it's helping you as it has helped us.
 
 [01:12:04] Caller 7:  
-A couple questions, though, and this is a fear that, and I've been doing some research over the past year, and we started a little nonprofit group called the Tenth Amendment Foundation, as a matter of fact. But in our in our research, it seems to me that that you may be, and I'm afraid you might be, underestimating the Supreme Court, and the roadblock it'll be to this because they, since as you know, since about '37, 1937, have been the leader in infiltration of federal powers into states and individuals.
+A couple questions, though, and this is a fear that, and I've been doing some research over the past year, and we started a little nonprofit group called the Tenth Amendment Foundation, as a matter of fact. But in our research, it seems to me that that you may be, and I'm afraid you might be, underestimating the Supreme Court, and the roadblock it'll be to this because they, since as you know, since about '37, 1937, have been the leader in infiltration of federal powers into states and individuals.
 
 [01:12:34] Unknown Speaker 1:  
 Right.
@@ -762,7 +762,7 @@ And any any small group that doesn't like or can't get legislation passed will g
 Well, not by the U.S. Supreme Court yet.
 
 [01:12:52] Caller 7:  
-Well, in our state, has passed the term limits, and we were knocked down at the at the federal district level. Uh huh. They've the Endangered Species Act, of course, has made mincemeat of our timber industries. We've lost our fishing industry because of treaty interpretation. The federal same federal judge Dwyer. But anyway, I don't mean to ramble on.
+Well, in our state, has passed the term limits, and we were knocked down at the federal district level. Uh huh. They've the Endangered Species Act, of course, has made mincemeat of our timber industries. We've lost our fishing industry because of treaty interpretation. The federal same federal judge Dwyer. But anyway, I don't mean to ramble on.
 
 [01:13:13] Charles Duke:  
 No, you're not rambling at all. In fact, you bring up a very legitimate point. Isn't the federal government going to bring their hired guns, the courts, in to back them up?
@@ -1101,7 +1101,7 @@ All right, let's go over it again. There are a lot of affiliates joining us, Rep
 [01:30:18] Charles Duke:  
 Okay. The what this basically does is it puts your state in a position to claim exemption from a federal mandate which is coming down. The idea behind it is to move the decision point for those kinds of decisions closer to the people.
 
-So that decision under this proposal, that decision would be made in Sacramento. You still may not like the decision that they came they come up with, but those people are much closer to you and much more within your span of control and much more responsive to you, I would expect, than your than your Washington compatriots.
+So that decision under this proposal, that decision would be made in Sacramento. You still may not like the decision that they came they come up with, but those people are much closer to you and much more within your span of control and much more responsive to you, I would expect, than your Washington compatriots.
 
 [01:31:01] Art Bell:  
 All right. Suppose they were to make a decision in Sacramento with regard to illegal aliens and cut off an awful lot of assistance, particularly, for example, in the area of education. Wouldn't it follow then that the government would immediately threaten to cut off federal education funds?
@@ -1119,7 +1119,7 @@ Right.
 So you're right.
 
 [01:31:41] Charles Duke:  
-So even if you were to say take the money and shove it, which I don't recommend because it's your money to begin with, they took it from you, and so you need to. Those are that's one of those funds that I think you need to create as funds for education. You need to create a fund at the at the state level that will allow you, if they should ever try to withhold that money, you just keep the money in your state, don't send it to them to begin with.
+So even if you were to say take the money and shove it, which I don't recommend because it's your money to begin with, they took it from you, and so you need to. Those are that's one of those funds that I think you need to create as funds for education. You need to create a fund at the state level that will allow you, if they should ever try to withhold that money, you just keep the money in your state, don't send it to them to begin with.
 
 [01:32:10] Art Bell:  
 All right, on the toll-free line, you're on the air with Representative Duke. Good morning.
@@ -1195,7 +1195,7 @@ God bless and keep you both, gentlemen. Thank you. From the People's Republic of
 Well, you know, I haven't really treated. I would not necessarily want to venture a guess there as to what might happen with the Indian nations. That's a special problem all all its own. I've never been happy with the fact that the Indians are not full citizens like the rest of us, and that they have reservations and they're exempt from a lot of other laws. And to me, if we really want to be the melting pot, let's get rid of all that nonsense and grant them every other privilege that every other American citizen has, and get rid of the reservations and go on about our business. So I really would prefer, before answering that explicitly, I'd prefer to hear from some of the legal scholars that might want to tell me what might happen there. Okay, I'm sure that most legislates. We have a lot of Indian reservations here in Colorado.
 
 [01:39:02] Caller 14:  
-Oh, I know you do. I and and I don't mean to cast aspersions on the on the Indian reservations or the people on them. Right. These are different. A number of the of the Indian tribes are trying to establish Vegas-style casino gambling as a as a revenue source, and they're asserting their right to do so under their sovereignty. Right. Yes. They that they are not subject to the laws of the states within which their reservations lie.
+Oh, I know you do. I and and I don't mean to cast aspersions on the Indian reservations or the people on them. Right. These are different. A number of the Indian tribes are trying to establish Vegas-style casino gambling as a revenue source, and they're asserting their right to do so under their sovereignty. Right. Yes. They that they are not subject to the laws of the states within which their reservations lie.
 
 [01:39:35] Art Bell:  
 That's a very good point, caller. And so then, in effect, representative, they're doing in a way what you're also trying to do. But in answering his question, you suggested that they would be better integrated into the larger society, and the reservations would disappear.
@@ -1213,7 +1213,7 @@ To those gambling operators from other states, and so you know it really isn't t
 All right, another subject, and that is federal gun control. As you know, there's been a whole lot of it lately, and I wonder, I wonder how you think Colorado would would treat some of those new federal laws, the Brady law, and more, under your resolution.
 
 [01:41:39] Charles Duke:  
-Well, my guess is that if we are going to get the ability to carry concealed or anything like that, it'll have to come from the people. I don't know of very many legislatures that are going to actually pass those kind of bills. So, but you would be in effect exempt from that if your if your state should choose to claim that exemption, you would have that power.
+Well, my guess is that if we are going to get the ability to carry concealed or anything like that, it'll have to come from the people. I don't know of very many legislatures that are going to actually pass those kind of bills. So, but you would be in effect exempt from that if your state should choose to claim that exemption, you would have that power.
 
 [01:42:05] Art Bell:  
 All right. One more quick call on our wildcard line. You're on the air with Representative Duke in Colorado. Hello. Hello there on the wildcard line. Wonder if that line's all right. On the toll free line, you're on the air with Representative Duke. Hello.
@@ -2753,7 +2753,7 @@ Maybe it would work, and you would support that right here in good old America.
 Right now.
 
 [02:56:47] Art Bell:  
-Right now. All right. Well, I think you're not alone. Thank you very much for the call. There's a lot of people out there who are ready for a little bit of a little bit of that kind of punishment right here across this country, and they think that it would work, and they think it because of the situation there. And I can't blame you. I join you in that feeling. Real immediate punishment for real crimes. Somehow it would work, wouldn't it?
+Right now. All right. Well, I think you're not alone. Thank you very much for the call. There's a lot of people out there who are ready for a little bit of that kind of punishment right here across this country, and they think that it would work, and they think it because of the situation there. And I can't blame you. I join you in that feeling. Real immediate punishment for real crimes. Somehow it would work, wouldn't it?
 
 On our toll-free line, you're on the air. Good morning.
 
@@ -2844,7 +2844,7 @@ Yeah, it's too bad. It's just like some of the Star athletes, basketball, footba
 That's right. That's exactly right.
 
 [03:00:49] Caller 42:  
-Yeah, they have all the all the needs of life, but they just they just blow it away, and then they get on the drugs, and it's bye bye.
+Yeah, they have all the all the needs of life, but they just blow it away, and then they get on the drugs, and it's bye bye.
 
 [03:01:00] Art Bell:  
 Yeah, that's it. All right, sir.

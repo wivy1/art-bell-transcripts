@@ -502,7 +502,7 @@ And so you could come up with the Same aluminum, but different atomic structure,
 Right. Right.
 
 [00:50:19] Art Bell:  
-Yeah, anything's possible. I appreciate the call, sir. Linda Moulton Howe called me up this last weekend, all excited. She said it just can't be. She said the scientists went back and measured the pieces again to be very sure of what he was saying with regard to their size, because of the relationship to the weight. And he came back puzzled. So now more tests must be done, and it may be that although it's unlikely that it would be just a bad alloy, but there was there was not even one little Molecular piece of an alloy detected in all the testing done on the outside. So we've got a we've got a real mystery here. We'll see, and I'll let you know. But the story continues and the plot thickens. West of the Rockies, you're on the air.
+Yeah, anything's possible. I appreciate the call, sir. Linda Moulton Howe called me up this last weekend, all excited. She said it just can't be. She said the scientists went back and measured the pieces again to be very sure of what he was saying with regard to their size, because of the relationship to the weight. And he came back puzzled. So now more tests must be done, and it may be that although it's unlikely that it would be just a bad alloy, but there was there was not even one little Molecular piece of an alloy detected in all the testing done on the outside. So we've got a real mystery here. We'll see, and I'll let you know. But the story continues and the plot thickens. West of the Rockies, you're on the air.
 
 [00:51:18] Caller 11 (Dave):  
 Hi.
@@ -645,7 +645,7 @@ Okay, I just had some information about the Russian topic.
 Yes, sir.
 
 [00:58:42] Caller 13:  
-And I'm an environmental geologist, and I've done some research on the on the subject, and had a good book for him to read.
+And I'm an environmental geologist, and I've done some research on the subject, and had a good book for him to read.
 
 [00:58:50] Art Bell:  
 Really?
@@ -1275,7 +1275,7 @@ That sounds like you have a psychological problem. Sounds like you have too much
 Right, now wait a minute, one at a time, or we can't hear anybody.
 
 [01:28:05] Caller 23 (Douglas):  
-I only developed this theory in the in the last two years. You're telling me
+I only developed this theory in the last two years. You're telling me
 
 [01:28:08] Caller 24 (Curtis):  
 It doesn't Make Any sense.
@@ -1353,7 +1353,7 @@ You're misinterpreting his Views. Why don't you read Darwin's theory? Why don't 
 Diwan doesn't dictate my, you know, you know my ideas and values. He's not my father.
 
 [01:30:03] Caller 23 (Douglas):  
-Why don't you look at the admissions test for the for the University of California? Why don't you take a look at
+Why don't you look at the admissions test for the University of California? Why don't you take a look at
 
 [01:30:08] Caller 24 (Curtis):  
 The Asians, pal? You want to get down to racism? Asians are supposedly superior and smarter than than the white race. So why don't you why don't you explain that away?
@@ -1455,7 +1455,7 @@ You heard me. You know from right from wrong. You're not better than me or anybo
 I'm
 
 [01:31:56] Caller 24 (Curtis):  
-Sorry. You need to explain that to me. I think you're misinterpreting history from your ancestors, from your plantation owners. I think that's what I think you just want to just make yourself feel as though you you are. Well, you're wrong about all this history. Your ancestors, slaves, the black race, and blah blah blah blah. You need to get over it, okay? You need to check yourself. You're not better. If the if the roles were reversed and the black race was here first and brought Caucasians here and slay them, then I would probably have the kind of ugly attitude that you have now. You see?
+Sorry. You need to explain that to me. I think you're misinterpreting history from your ancestors, from your plantation owners. I think that's what I think you just want to just make yourself feel as though you you are. Well, you're wrong about all this history. Your ancestors, slaves, the black race, and blah blah blah blah. You need to get over it, okay? You need to check yourself. You're not better. If the roles were reversed and the black race was here first and brought Caucasians here and slay them, then I would probably have the kind of ugly attitude that you have now. You see?
 
 [01:32:23] Caller 23 (Douglas):  
 You know, your arguments on this show demonstrate your inferiority right there. What is the question?
@@ -1656,7 +1656,7 @@ Right?
 Which was low IQ and
 
 [01:43:47] Caller 26 (Paul):  
-Antagonistic. No, no, no, no. The thing about it is, is a person white, black, green, purple, or indifferent. If they think they're better than somebody else, then they're going to be treated worse. Simply, okay. In my neighborhood, we have black people that say they're equal to white people, but yet they continuously single themselves out with the black entertainment network and the black chamber of commerce and the Hispanic chamber of commerce and this and that and the other. But you know, that's my question: is why they continuously single themselves out. I look at everybody as equal, my brothers and my sisters. If my sister married a black man or a or a Hispanic man or something like that, hey, great. You know.
+Antagonistic. No, no, no, no. The thing about it is, is a person white, black, green, purple, or indifferent. If they think they're better than somebody else, then they're going to be treated worse. Simply, okay. In my neighborhood, we have black people that say they're equal to white people, but yet they continuously single themselves out with the black entertainment network and the black chamber of commerce and the Hispanic chamber of commerce and this and that and the other. But you know, that's my question: is why they continuously single themselves out. I look at everybody as equal, my brothers and my sisters. If my sister married a black man or a Hispanic man or something like that, hey, great. You know.
 
 [01:44:27] Caller 25 (Jim):  
 Well, I'm not sure, but I believe that possibly Art is mistakenly misrepresenting the author of the Turner Diaries.
@@ -2121,7 +2121,7 @@ Disproportionate number of blacks.
 I think so. That's what I've heard. I don't know if
 
 [02:08:23] Art Bell:  
-So. What would your what would your solution be?
+So. What would your solution be?
 
 [02:08:26] Caller 32 (Beverly):  
 I don't know that I have one, really.

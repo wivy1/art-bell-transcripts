@@ -26,7 +26,7 @@ Well, I enlisted as a paratrooper in 1967. I took a short break to go to Berkele
 Do they come to you, by the way, and tap you on the shoulder and say, "We've got special work for you"? Or can you even talk about how it happens?
 
 [00:05:11] Edward A. Dames:  
-Only in the very elite units. Some of the sexier jobs in the military, and by the way, it's the CIA and the Army that collect intelligence. The others analyze, but it's the Army and the CIA that actually have intelligence officers. For the for the very sexy jobs, you have to be a water walker, superb officer. But for the extremely elite units, you are tapped on the shoulder. I was tapped on the shoulder. You were tapped on the shoulder for three very elite units.
+Only in the very elite units. Some of the sexier jobs in the military, and by the way, it's the CIA and the Army that collect intelligence. The others analyze, but it's the Army and the CIA that actually have intelligence officers. For the very sexy jobs, you have to be a water walker, superb officer. But for the extremely elite units, you are tapped on the shoulder. I was tapped on the shoulder. You were tapped on the shoulder for three very elite units.
 
 [00:05:45] Art Bell:  
 And what were these units?
@@ -170,7 +170,7 @@ That's correct.
 You said okay, and you found it to be clear.
 
 [00:25:06] Edward A. Dames:  
-Actually, I have to I have to correct you. I was I was still in the military when I founded the company.
+Actually, I have to correct you. I was I was still in the military when I founded the company.
 
 Much to the chagrin of the defense intelligence.
 
@@ -208,7 +208,7 @@ We cannot do that as remote viewers. We are remote viewing is generally, if you 
 The only way I can imagine that would occur is if the signals that come from the brain are able to be in fact received and amplified and transmitted. Would that be fairly close to what's done?
 
 [00:28:57] Edward A. Dames:  
-Well, in the original, when the when the Czechs who coined the term psychotronics tried to sell the Soviets, their Soviet patrons, on this idea, that is, they tried to sell them actually a bill of goods. That's how this whole program got started in the in the late 60s. The Czechs attempted to convince The Soviets that they could do that, and in fact they never could, nor has it been done to date. What can be done, however, is by the pure use of electronics. You can affect the human nervous system, and you can do certain things with the human brain waves. And if you'd like me to get into that kind of technology, I can. I can talk about it.
+Well, in the original, when the Czechs who coined the term psychotronics tried to sell the Soviets, their Soviet patrons, on this idea, that is, they tried to sell them actually a bill of goods. That's how this whole program got started in the late 60s. The Czechs attempted to convince The Soviets that they could do that, and in fact they never could, nor has it been done to date. What can be done, however, is by the pure use of electronics. You can affect the human nervous system, and you can do certain things with the human brain waves. And if you'd like me to get into that kind of technology, I can. I can talk about it.
 
 [00:29:38] Art Bell:  
 All right. Well, when you say affect brain waves, do you mean general patterns of thinking, or you can induce a specific idea into a brain that would not otherwise think of it itself?
@@ -400,7 +400,7 @@ Okay. The parts are are actually they're land based, earth based. They're not al
 Okay.
 
 [00:46:59] Edward A. Dames:  
-And but their story is very interesting, and I think I'll illustrate it with a with a story. Let's call the story hypothetical for the moment. Okay. A certain scientist who I might know is approached one day with some pieces similar to Art's Parts, and he is asked, " How have you gotten a hold of alien technology?" And the scientist says, " Well, I don't have alien technology. Well, we're looking at your blueprints for a specific thing that you submitted to the patent office, specific set of parts. And this happens to be the same thing that crashed in the desert about 1950, alien spacecraft. And the scientist says, " Well, no, I designed this myself. Well, Art's Parts are about 16 years young. This is from a prototype vehicle that's lived back in time. Art's Parts are from a time machine.
+And but their story is very interesting, and I think I'll illustrate it with a story. Let's call the story hypothetical for the moment. Okay. A certain scientist who I might know is approached one day with some pieces similar to Art's Parts, and he is asked, " How have you gotten a hold of alien technology?" And the scientist says, " Well, I don't have alien technology. Well, we're looking at your blueprints for a specific thing that you submitted to the patent office, specific set of parts. And this happens to be the same thing that crashed in the desert about 1950, alien spacecraft. And the scientist says, " Well, no, I designed this myself. Well, Art's Parts are about 16 years young. This is from a prototype vehicle that's lived back in time. Art's Parts are from a time machine.
 
 [00:48:00] Art Bell:  
 Really?
@@ -1524,7 +1524,7 @@ Now, now we've moved on from that, and I you know, and I don't think that we sho
 Innocent little nothings.
 
 [02:17:10] Caller 3 (Charlie):  
-Well, the Republicans are trying. You know, they're trying to they're trying to find something, and they're desperate and these are cries of desperation from the Republican Party because they know they don't have anything.
+Well, the Republicans are trying. You know, they're trying to find something, and they're desperate and these are cries of desperation from the Republican Party because they know they don't have anything.
 
 [02:17:21] Art Bell:  
 The only cries I've been hearing, I mean, the White House audibly gasped yesterday, audibly.
@@ -1831,7 +1831,7 @@ I wanted to. Uh huh. I just
 Couldn't get it all in. I mean, there
 
 [02:30:46] Caller 7 (Mike):  
-Were oh, I know. But that has a lot of that information in there, I believe, because what I was I was wondering about Courtney's book and how much credence to put into it, and then when I heard Major Dames tonight say exactly what I read about the about the Mars stuff, especially and the way Martian civilization came to its demise.
+Were oh, I know. But that has a lot of that information in there, I believe, because what I was I was wondering about Courtney's book and how much credence to put into it, and then when I heard Major Dames tonight say exactly what I read about the Mars stuff, especially and the way Martian civilization came to its demise.
 
 [02:31:18] Art Bell:  
 Mm
@@ -1956,7 +1956,7 @@ Well, so then, then who? So who are you talking about? In whose mind are they ab
 Yeah, that that's right. They're legends in their own mind. That's about it.
 
 [02:34:43] Caller 9 (Jerry):  
-Exactly what I was going to say. Exactly. I wanted to I wanted to bring that that point up, but there was one other too. Over the months that I've been listening to, I wonder, Art, would you be willing to defend the Constitution if they tried to install a new world order?
+Exactly what I was going to say. Exactly. I wanted to bring that that point up, but there was one other too. Over the months that I've been listening to, I wonder, Art, would you be willing to defend the Constitution if they tried to install a new world order?
 
 [02:34:58] Art Bell:  
 I'm sorry. Would I be willing to what?

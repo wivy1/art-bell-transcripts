@@ -1094,7 +1094,7 @@ And what that means simply is that we take, for example, the show that we're doi
 
 And if you would like to hear the show a little bit earlier, that which you missed the previous evening, a call to your affiliate might be in order asking them to consider the prefeed hours of the program. It's going really berserk.
 
-Now, Kevin, you've been such a good soldier tonight. Do you have a do you have a book or an email address or a contact piece of information that you would like to give out or promote?
+Now, Kevin, you've been such a good soldier tonight. Do you have a book or an email address or a contact piece of information that you would like to give out or promote?
 
 [02:04:21] Kevin Ryerson:  
 Ah, sure. I'd like to inform people that one, they can reach me at my website, which you graciously had put on your own there.

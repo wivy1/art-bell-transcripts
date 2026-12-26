@@ -529,7 +529,7 @@ Well, then I'm not an internet nerd. I've got an IBM, and I like it.
 But why do you like it?
 
 [00:50:33] Art Bell:  
-Well, I like it because now, of course, they're coming out with 200 megahertz machines. The operating systems have changed, and there is just a tremendous pool of software available. I just, I just like my machine.
+Well, I like it because now, of course, they're coming out with 200 megahertz machines. The operating systems have changed, and there is just a tremendous pool of software available. I just like my machine.
 
 [00:50:53] Caller 8 (James):  
 Well, those two hundred megahertz machines will choke on that sixteen-bit code in Windows ninety-five.
@@ -979,7 +979,7 @@ Yeah, I actually called you. I was one of the- You got a call from me and one of
 Oh, that's right. That's right, yes.
 
 [01:08:17] Caller 15 (Mark):  
-I wanted to say a couple of things. One on the on the right to you know to die.
+I wanted to say a couple of things. One on the right to you know to die.
 
 [01:08:23] Art Bell:  
 Yes, sir.
@@ -2677,7 +2677,7 @@ But for children, I mean, we could get through those stalks without much trouble
 Sure.
 
 [02:20:25] Caller 64 (Milo):  
-So we kind of crept down this precipice in the in the dank and dark jungle is the way it felt to us as little children. And we came upon a big, huge slab of rusty steel, leaning up against a you know, just kind of leaning up against the side of the mountain. Yeah. And there was, but there was enough room for us to crawl in to the hole that this big slab was covering, and we went in there. And when there was enough light in there, when our eyes adjusted, we found ourselves in this cave, full of little miniature temples, like made out of porcelain, with blue ink, you know, with blue detailing, little porcelain urns. And we, you know, we played around in these little urns for a while, and then we figured out that that the tops of the temples were were actually lids, and we pushed one of these urn lids aside, and we looked in there, and there was a skull in there.
+So we kind of crept down this precipice in the dank and dark jungle is the way it felt to us as little children. And we came upon a big, huge slab of rusty steel, leaning up against a you know, just kind of leaning up against the side of the mountain. Yeah. And there was, but there was enough room for us to crawl in to the hole that this big slab was covering, and we went in there. And when there was enough light in there, when our eyes adjusted, we found ourselves in this cave, full of little miniature temples, like made out of porcelain, with blue ink, you know, with blue detailing, little porcelain urns. And we, you know, we played around in these little urns for a while, and then we figured out that that the tops of the temples were were actually lids, and we pushed one of these urn lids aside, and we looked in there, and there was a skull in there.
 
 [02:21:41] Art Bell:  
 Oh yes.

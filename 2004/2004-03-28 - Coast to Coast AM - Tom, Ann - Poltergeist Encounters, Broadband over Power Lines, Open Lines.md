@@ -1823,7 +1823,7 @@ And
 I was saying, "What in the world is going on?" You know. And then things started flying around, and my wife said she was scared to stay there during the day while I was gone.
 
 [01:44:03] Art Bell:  
-You also, you also saw things flying through the air.
+You also saw things flying through the air.
 
 [01:44:06] Caller 14 (Theo):  
 Yes, I did.

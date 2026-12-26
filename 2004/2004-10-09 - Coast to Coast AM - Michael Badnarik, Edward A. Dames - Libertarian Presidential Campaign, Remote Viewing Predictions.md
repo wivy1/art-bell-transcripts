@@ -640,7 +640,7 @@ Barely.
 I don't know to be all right. Bare land, yeah.
 
 [00:57:27] Ed Dames:  
-Barely and barely, they barely have enough area. Barely have enough. So it's going to be interesting to see what happens. Now they may not test one. They you know they may just want they may test it on us. In other words, if they're going to if they're going to prevent our preemptive attack and use one of their weapons. They might want to test it on us, see if it works against, let's say, a missile cruiser.
+Barely and barely, they barely have enough area. Barely have enough. So it's going to be interesting to see what happens. Now they may not test one. They you know they may just want they may test it on us. In other words, if they're going to prevent our preemptive attack and use one of their weapons. They might want to test it on us, see if it works against, let's say, a missile cruiser.
 
 [00:57:56] Art Bell:  
 But that would be an

@@ -882,7 +882,7 @@ Yeah, that's why my Wright-Patt person. And then we had not only thousands of ho
 Okay. What Air Force office does counter intel work?
 
 [01:04:24] Robert Collins:  
-That would be Rick's old office, Air Force Office of Special Investigations, PJ. We call them the we call them the pajama gang affectionately,
+That would be Rick's old office, Air Force Office of Special Investigations, PJ. We call them the pajama gang affectionately,
 
 [01:04:33] Art Bell:  
 And
@@ -2367,7 +2367,7 @@ And for two, I've always been so interested in the different variety of people y
 Boy, we really have had a variety, haven't we?
 
 [02:28:35] Caller 38:  
-Oh, are you? You know, from the old days, and just dealing with a lot of sci-fi to things that are just actually happening, and now to find you know nanotechnologies coming through the woodwork and all these new levels of where we're going and where we're headed, and it's just you know for you guys to really put us in a reality check of where we really stand, you know, in terms of the cosmos, and not even being that little flake of sawdust. We're nothing, and so many people put so many things into such big a big way when in reality, it's such a small little answer that is going to save us all. In my, in my utmost feelings of listening to the show, it's just we are just we've got to come together. It's just there's so many wonderful things that are going on around us, but there also is a heavy level of you know just being put in a literally, you know, censored society that we are just being held captive.
+Oh, are you? You know, from the old days, and just dealing with a lot of sci-fi to things that are just actually happening, and now to find you know nanotechnologies coming through the woodwork and all these new levels of where we're going and where we're headed, and it's just you know for you guys to really put us in a reality check of where we really stand, you know, in terms of the cosmos, and not even being that little flake of sawdust. We're nothing, and so many people put so many things into such big a big way when in reality, it's such a small little answer that is going to save us all. In my utmost feelings of listening to the show, it's just we are just we've got to come together. It's just there's so many wonderful things that are going on around us, but there also is a heavy level of you know just being put in a literally, you know, censored society that we are just being held captive.
 
 [02:29:46] Art Bell:  
 Well, there is something to that. We are becoming kind of a censored society compared to what I once saw. I do see a lot of that going on. I do see a lot of censorship. The world is in the middle of change. There have been a number of people taken off the air recently. Now, I'm not going to sit here and get into a discussion of the right and the wrong of what they said. And a lot of times, it was certainly disagreeable. But there has been an awful lot of that lately. People actually getting taken off the air. First time caller line, you're on the air. Hi. Hello.

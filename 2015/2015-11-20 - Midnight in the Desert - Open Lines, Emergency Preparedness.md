@@ -535,7 +535,7 @@ Water'd be the first thing you need, actually.
 Oh yeah.
 
 [00:45:01] Art Bell:  
-What do you think of what do you think of the possibility of Las Vegas? I mean, it really freaks me out that they're digging this deeper straw over there at Lake Mead, so you guys can keep drinking water. That's worrisome.
+What do you think of the possibility of Las Vegas? I mean, it really freaks me out that they're digging this deeper straw over there at Lake Mead, so you guys can keep drinking water. That's worrisome.
 
 [00:45:13] Caller 7:  
 Well, actually, they say that we're you know well within our allotment as far as the water goes, but you know that's the official

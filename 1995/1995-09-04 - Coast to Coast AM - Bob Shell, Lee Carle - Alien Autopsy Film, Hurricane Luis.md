@@ -909,7 +909,7 @@ Crucial questions about, about the camera equipment and the film itself would be
 Of course. Oh, the- very good, very good point. It was obviously a darker colored blood, but, but that's all you could discern on a black and white film.
 
 [00:53:09] Bob Shell:  
-Well, the so-called eyewitnesses to the, to the Roswell autopsies. I'm talking here about the traditional Roswell story,
+Well, the so-called eyewitnesses to the Roswell autopsies. I'm talking here about the traditional Roswell story,
 
 [00:53:17] Art Bell:  
 Right?
@@ -1023,7 +1023,7 @@ It has been made public overseas. Some of the overseas documentaries actually us
 It's far too important to- for people not to know that all of this exists. And then you've told me there is even another canister of film which is yet to be processed, which purports to show Truman. Is that correct?
 
 [00:58:46] Bob Shell:  
-That's right. Well, that's what it says on the label of the, of the box.
+That's right. Well, that's what it says on the label of the box.
 
 [00:58:49] Art Bell:  
 Truman.
@@ -1570,7 +1570,7 @@ All right. Well, my answer to that would be no, because while you might certainl
 Well, it's a little bit outside of the realm of something I can comment on as an expert, because it doesn't- it doesn't seem likely to me. And there have been these suggestions from the very beginning that this is a human suffering from some rare genetic disorders. But the particular combination of disorders you'd have to have to create something this bizarre is just mind-boggling. And then to create- to have three of them with exactly the same set of genetic disorders is just out of the question, I would think.
 
 [01:34:10] Art Bell:  
-The numbers would be big in your work with the FBI or any other government agency? Have you had occasion to previously analyze film of a of a dissection or of medical things?
+The numbers would be big in your work with the FBI or any other government agency? Have you had occasion to previously analyze film of a dissection or of medical things?
 
 [01:34:30] Bob Shell:  
 Not, not in connection with any of the government agencies. I have, have done this sort of thing for some police departments and that sort of thing.
@@ -1819,7 +1819,7 @@ They may. But if they do, the blobs are sometimes as, as important as the stuff 
 It's true. Would you like to make any of that public now?
 
 [01:50:34] Bob Shell:  
-No, I can't at this time. I want to wait until I get the information back because I don't want to. It's like, it's like a police officer investigating a crime. He always keeps a few details of the crime to himself, so he can separate the good stuff from the bad stuff.
+No, I can't at this time. I want to wait until I get the information back because I don't want to. It's like a police officer investigating a crime. He always keeps a few details of the crime to himself, so he can separate the good stuff from the bad stuff.
 
 [01:50:49] Art Bell:  
 Can you tell us whether this information that you got from the cameraman tends to add credibility to the story or detract from it?
@@ -1927,7 +1927,7 @@ Hi. Hi. You know, considering that the way that some of these visitors were sort
 Well, how do you know it hasn't?
 
 [01:56:01] Caller 15:  
-Exactly. One thing, as I was watching the film last night, it did seem kind of- it was a little bit hard to follow the flow of it because there was a lot of editing and all like that. But I did notice that the color, or at least the grayscale of the skin, seemed to change. It was sort of a whitish gray in the beginning, and towards the end, the face, anyway, seemed to be very much darker than that. And it sort of seemed to me that if this was a hoax, that was a real thoughtful touch. It just, it just lent a whole, a whole lot more credibility to the whole thing.
+Exactly. One thing, as I was watching the film last night, it did seem kind of- it was a little bit hard to follow the flow of it because there was a lot of editing and all like that. But I did notice that the color, or at least the grayscale of the skin, seemed to change. It was sort of a whitish gray in the beginning, and towards the end, the face, anyway, seemed to be very much darker than that. And it sort of seemed to me that if this was a hoax, that was a real thoughtful touch. It just lent a whole, a whole lot more credibility to the whole thing.
 
 [01:56:40] Art Bell:  
 Caller, where are you?
@@ -2097,7 +2097,7 @@ Truly a pleasure, and thank you very much. Have a good morning. All right, there
 [02:06:18] Art Bell:  
 Good morning, everybody, and welcome. If whatever radio station you are listening to does not carry the entire program, you might give them a call, and I always urge people to do this, and I'll do it again now. When you do, please be polite. We have a lot of very, very, what's the right word? A loyal fans of the program, and they, they get exercised greatly many times when they call radio stations. So please be nice if you do call, and I do urge you to call and ask them to carry more of the program. But by all means, be polite when you do so. Seem to be a reasonable person when you call.
 
-All right, I'm going to run through some of the rest of the news. This hurricane sounds awful. I'm not sure if at this hour we're still on, but I am hereby opening my first-time caller line to anybody in the, in the Caribbean. Anybody in the Caribbean right now, in the Caribbean only. The U.S. Virgin Island chain, which appears to be directly in the way of this very, very large, very large and dangerous hurricane bearing down on them. I wish I could have done this earlier, and you can be- you can certainly depend that I'll be doing it tomorrow. Unfortunately, by tomorrow there may be no communication short of shortwave out of the islands.
+All right, I'm going to run through some of the rest of the news. This hurricane sounds awful. I'm not sure if at this hour we're still on, but I am hereby opening my first-time caller line to anybody in the Caribbean. Anybody in the Caribbean right now, in the Caribbean only. The U.S. Virgin Island chain, which appears to be directly in the way of this very, very large, very large and dangerous hurricane bearing down on them. I wish I could have done this earlier, and you can be- you can certainly depend that I'll be doing it tomorrow. Unfortunately, by tomorrow there may be no communication short of shortwave out of the islands.
 
 So, if you're in the U.S. Virgin Islands, anywhere in the Caribbean, please call me now at area code 702-727-1222. Everybody else, lay off, please. Caribbean only at area code 702-727-1222. Again, the Caribbean only at 702-727-1222. Hurricane Luis may be the biggest hurricane in fifty or sixty years. It has sustained winds of 140 miles an hour. It has gusts to 160. It may be building. It's bearing down on the Caribbean, and so let us go to the Caribbean. Hello there, sir. Welcome to the program. Would you turn your radio off for us, please?
 
@@ -2137,7 +2137,7 @@ Well, everything is being taken care of by the governor and all the other emerge
 The winds here, you know, is quite breezy. We understand the storm is pounding Antigua right now with winds of over 70 to 100 miles an hour. Okay. But and they haven't been hit directly as yet. And we are all right.
 
 [02:10:11] Art Bell:  
-A lot of people don't know about the geography in the, in the Caribbean, you say now it's beginning to hit Antigua. How far is Antigua from you?
+A lot of people don't know about the geography in the Caribbean, you say now it's beginning to hit Antigua. How far is Antigua from you?
 
 [02:10:20] Caller 17 (Roy):  
 Antigua is from us probably a hundred miles or more. When I check the coordinate, when they started receiving rains early- yes, I mean late yesterday afternoon, which would I say give the storm I think about twelve to sixteen hours away from Saint Thomas Virgin Islands itself. So they are in the more east southeastern Caribbean from us. We are about seventy miles from Puerto Rico, and if you remember Saint Croix, who was hit so hard last time with the storm, they are forty miles to the south from us. I understand they are receiving a little more stronger winds than we are at this present time. However, like I said, is

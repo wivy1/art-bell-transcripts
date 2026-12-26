@@ -1306,7 +1306,7 @@ Uh huh.
 And there's potassium iodide, which the President's Commission after the Three Mile Island accident suggested that we should all have that made available to us. It's very cheap, and just last month, or within the last couple of weeks, forget which it was, a lawyer for the NRC again is recommending that this be distributed in our nation.
 
 [01:49:47] Caller 17 (Marianne):  
-Okay, thank you. My main thing I wanted to ask was when I was between like the fifth and the eighth grade, I lived in Las Vegas, Nevada, and I remember my bedroom lighting up brighter than sunlight at about four or five o'clock in the morning, and then later when the sun came up, we walked outside and we looked at this mushroom cloud going over to the east, and I wondered if one of these explodes, what's the difference? Do you know? Can you compare what it is like compared to what we were exposed to at that time, and of course we were told this was okay, and at that time we all believed our government. What is the what is the difference in the exposure?
+Okay, thank you. My main thing I wanted to ask was when I was between like the fifth and the eighth grade, I lived in Las Vegas, Nevada, and I remember my bedroom lighting up brighter than sunlight at about four or five o'clock in the morning, and then later when the sun came up, we walked outside and we looked at this mushroom cloud going over to the east, and I wondered if one of these explodes, what's the difference? Do you know? Can you compare what it is like compared to what we were exposed to at that time, and of course we were told this was okay, and at that time we all believed our government. What is the difference in the exposure?
 
 [01:50:26] Art Bell:  
 Oh, it really is a good question. A nuclear detonation of the type that we had above ground here in Nevada, not far from where I am, compared to the possibility of a breach or a major breach at a nuclear power plant. Yes, what would be the difference?
@@ -2180,7 +2180,7 @@ Well, yes, and they have four black, unmarked helicopters that go out and hover 
 In the city of Dallas.
 
 [02:38:03] Caller 36 (Doc):  
-Yes, it was the aurora was hovering over the Pink Floyd laser light show the second night in Dallas at the at the Dallas Cowboy Stadium. It was during a major storm because they didn't think anybody would look up, but it was hovering right over it.
+Yes, it was the aurora was hovering over the Pink Floyd laser light show the second night in Dallas at the Dallas Cowboy Stadium. It was during a major storm because they didn't think anybody would look up, but it was hovering right over it.
 
 [02:38:21] Art Bell:  
 Why would they want to take a chance at hovering in such a public location?

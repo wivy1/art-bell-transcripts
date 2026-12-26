@@ -301,7 +301,7 @@ Yes. This is the first time I've ever called anywhere like this, but
 Really?
 
 [00:38:39] Caller 7 (Linda):  
-Yeah, I just I just called tonight to say something interesting to you. What I thought was interesting, anyway.
+Yeah, I just called tonight to say something interesting to you. What I thought was interesting, anyway.
 
 [00:38:44] Art Bell:  
 Sure.
@@ -648,7 +648,7 @@ So it took me six months to get out of California, and I finally got down to Ala
 Well, I appreciate that. Those are good words, and we just try to have an open program, and whatever occurs here occurs. It is that simple.
 
 [00:56:48] Caller 11 (Rich):  
-Oh, absolutely. Yeah, and the weirdest thing was is that I was doing two houses to get out of California, and I was restoring old Forty Woody in the garage, and every day I kept you on the on the radio and in May they had an early out on the 25th. I applied on the first. They accepted on June 1st or June the last month, last day of June. I got out and I'm here now. So I just want to thank you for having a great program. Well,
+Oh, absolutely. Yeah, and the weirdest thing was is that I was doing two houses to get out of California, and I was restoring old Forty Woody in the garage, and every day I kept you on the radio and in May they had an early out on the 25th. I applied on the first. They accepted on June 1st or June the last month, last day of June. I got out and I'm here now. So I just want to thank you for having a great program. Well,
 
 [00:57:24] Art Bell:  
 I'm glad you could take us with you.
@@ -2210,7 +2210,7 @@ Right.
 You say, okay, this isn't something I want, and then you set it back down exactly where it was. Now, here's my question: Are you guilty of littering?
 
 [02:11:52] Art Bell:  
-Yes. Yes, because you are. It's a very that's as as bad a question as the as the cat thing, but technically yes. Once you have picked up that green piece of paper, even though your motivation was less than, well, I'm not going to say it less than worthy. I mean, if I saw money in the ground, I'd pick it up. I have. What's the most money you've ever found? I found a $100 bill once. So cool. Anyway, yes. Once you have that piece of paper in your hand, to then toss it back down makes you a guilty guilt by association. Certainly, it's complicity. Definitely, I would say it is littering. But it's a hard call. First time caller line, you're on the air. Hello.
+Yes. Yes, because you are. It's a very that's as as bad a question as the cat thing, but technically yes. Once you have picked up that green piece of paper, even though your motivation was less than, well, I'm not going to say it less than worthy. I mean, if I saw money in the ground, I'd pick it up. I have. What's the most money you've ever found? I found a $100 bill once. So cool. Anyway, yes. Once you have that piece of paper in your hand, to then toss it back down makes you a guilty guilt by association. Certainly, it's complicity. Definitely, I would say it is littering. But it's a hard call. First time caller line, you're on the air. Hello.
 
 [02:12:46] Caller 36 (Scott):  
 Hi Art, hang on.

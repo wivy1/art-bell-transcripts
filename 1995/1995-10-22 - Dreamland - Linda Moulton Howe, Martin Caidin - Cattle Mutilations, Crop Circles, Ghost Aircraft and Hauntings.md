@@ -401,7 +401,7 @@ Or a Japanese force landed on the island, took him prisoner, or killed him. But 
 Did anybody ever go back and interview his mother?
 
 [00:41:14] Martin Caidin:  
-Yes, and all she says, I knew it. That's all I can tell you. I knew it as well as I knew my son. Now we get another one in the in the European theater. There are several with B-17s, and I'd like to give you two of them, where the time is so important on this.
+Yes, and all she says, I knew it. That's all I can tell you. I knew it as well as I knew my son. Now we get another one in the European theater. There are several with B-17s, and I'd like to give you two of them, where the time is so important on this.
 
 [00:41:30] Art Bell:  
 All right. Well, time is important. Unfortunately, we're about at the top of the hour, which means you're going to get about a six minute break. So it's probably a bad time to start. You know, start a new story. Just as a matter of curiosity, very quickly, did you see the movie called The Langoliers on television?
@@ -1201,7 +1201,7 @@ Mm-hmm.
 That doesn't mean that we said no. There are no such things. It means that we weren't capable with our science and technology for identifying these things clearly and surely.
 
 [01:45:32] Art Bell:  
-Well, perhaps not as good as the as the eye. In other words, you see an object, spherical, round, whatever, in the sky with your eye, and you know what you're seeing. You take a picture of it, and if it's dark, what you end up with is a light in the middle of the picture. Well, what does that mean?
+Well, perhaps not as good as the eye. In other words, you see an object, spherical, round, whatever, in the sky with your eye, and you know what you're seeing. You take a picture of it, and if it's dark, what you end up with is a light in the middle of the picture. Well, what does that mean?
 
 [01:45:50] Martin Caidin:  
 You got a light.
@@ -1523,7 +1523,7 @@ You've been flying a long time, Martin. Do you still fly?
 Yes, I do.
 
 [02:14:12] Art Bell:  
-You do. A lot of pilots that flew in Vietnam, that's my era, had kind of a kind of a weird sort of feeling after a while that their number was close to being up, and a lot of times, I'm sorry to say, they were right. In other words, they would fly and fly almost fearlessly, but then they would begin to feel that time was running out or their number was about to come up.
+You do. A lot of pilots that flew in Vietnam, that's my era, had kind of a weird sort of feeling after a while that their number was close to being up, and a lot of times, I'm sorry to say, they were right. In other words, they would fly and fly almost fearlessly, but then they would begin to feel that time was running out or their number was about to come up.
 
 [02:14:46] Martin Caidin:  
 It almost was.
@@ -1544,7 +1544,7 @@ Every word you just said, I deserved.
 East of the Rockies, you're on the air with Martin Caidin. Hi.
 
 [02:15:18] Caller 13:  
-Ah, hi. I had a story that I wanted to relate. I wanted to see if, first of all, if he had ever heard of the of the story.
+Ah, hi. I had a story that I wanted to relate. I wanted to see if, first of all, if he had ever heard of the story.
 
 [02:15:25] Art Bell:  
 All right, where are you?
@@ -1574,7 +1574,7 @@ Well, what it actually did, it came down and hit the trunk line. It was that clo
 Wow!
 
 [02:17:12] Caller 13:  
-And we went out. We were so shook up. My dad said, "Stand still in the grass." And he got in the car, and he felt. He told me later that he felt like he was safe from being electrocuted because of the tires on the car. And my stepmother had almost grabbed an iron wrought staircase, and he said, "Don't touch the staircase." And this thing made the hair. It was like maybe a half a block from us. We watched it go right by us very slowly and very clearly. Everybody on 183 saw it, and it made the hair stand up and the skin the skin tingle on our on our bodies.
+And we went out. We were so shook up. My dad said, "Stand still in the grass." And he got in the car, and he felt. He told me later that he felt like he was safe from being electrocuted because of the tires on the car. And my stepmother had almost grabbed an iron wrought staircase, and he said, "Don't touch the staircase." And this thing made the hair. It was like maybe a half a block from us. We watched it go right by us very slowly and very clearly. Everybody on 183 saw it, and it made the hair stand up and the skin the skin tingle on our bodies.
 
 [02:17:51] Art Bell:  
 All right. Well, we're going to hold it there. That you know, it sounds like a ground version of a Foo Fighter, doesn't it?

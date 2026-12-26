@@ -215,7 +215,7 @@ Sure.
 And the other guys, they didn't seem to be looking back. Right at first, I looked back at them, and I was getting looking at these blank faces on these guys. I don't know if they were scared because of the way I was driving, or you know, keeping their eyes glued to the road in front of them, or what.
 
 [00:11:57] Art Bell:  
-All right, in the in the movie Fire in the Sky. They showed a totally frantic drive, bumping up and down, crashing nearly into things, just really applying the pedal to the metal and trying to get the hell out of there as fast as possible.
+All right, in the movie Fire in the Sky. They showed a totally frantic drive, bumping up and down, crashing nearly into things, just really applying the pedal to the metal and trying to get the hell out of there as fast as possible.
 
 [00:12:11] Mike Rogers:  
 Well, that is a very accurate scene of all the things that they did in the film to detract a little from the actual reality of what happened. That was something that was almost identical to what really did happen. That's the way it really was. I mean, we-I literally flew down that road, and it was-it was a rougher road than they showed in the film, and there was these humps in the road, and I kept hitting them and flying over them and crashing down on the, you know, on the other side, and I mean, the UFO had scared the hell out of us. I'm sure this drive was scaring them too. Sure.
@@ -617,7 +617,7 @@ Well, you know, it's kind of hard to explain the incredible fear. You know, I wa
 No, look, I do understand. I think it would be wet your pants kind of fear myself. I mean, just so totally alien, no pun intended, that you would you'd you'd be out of your mind.
 
 [00:44:49] Travis Walton:  
-Yeah. Well, I came to a to a room eventually, a short distance, and looking in, it was empty except for this large chair, small chair. But on the opposite side of the room, there were outlines, rectangles that I took to possibly be doorways. You know, so I was thinking, well, maybe I could go over and open one of these and get out. So when I first entered the room, I kind of sidled around to the side, you know, because I couldn't see if there was someone sitting in this chair. When I got around to where I could see that it was empty, I started towards it, and then a very strange thing started to happen. The room darkened, and at first, you know, I didn't connect this to my motion. I thought I looked around to see if there was someone doing this, but I stepped back, and and the darkening effect diminished, and moved forward and increased, and I quickly figured out that it had to do with my position. The closer to the center of the room that I got, the darker it came became, and I saw these points of light all around me, on the floor, walls, ceiling, resembling stars. And figured out pretty quick, you know, that this could be was a projection or a map or some kind of a thing. It might even be where where I was at. You know, I didn't know. But
+Yeah. Well, I came to a room eventually, a short distance, and looking in, it was empty except for this large chair, small chair. But on the opposite side of the room, there were outlines, rectangles that I took to possibly be doorways. You know, so I was thinking, well, maybe I could go over and open one of these and get out. So when I first entered the room, I kind of sidled around to the side, you know, because I couldn't see if there was someone sitting in this chair. When I got around to where I could see that it was empty, I started towards it, and then a very strange thing started to happen. The room darkened, and at first, you know, I didn't connect this to my motion. I thought I looked around to see if there was someone doing this, but I stepped back, and and the darkening effect diminished, and moved forward and increased, and I quickly figured out that it had to do with my position. The closer to the center of the room that I got, the darker it came became, and I saw these points of light all around me, on the floor, walls, ceiling, resembling stars. And figured out pretty quick, you know, that this could be was a projection or a map or some kind of a thing. It might even be where where I was at. You know, I didn't know. But
 
 [00:46:13] Art Bell:  
 Had you concluded, by the way, at this point that you were on a ship?
@@ -830,7 +830,7 @@ We literally had nothing to gain and everything to lose unless we were telling t
 Do you think at that point, he wanted to blow away the movie? In other words, he wanted to put you guys through a second line. No,
 
 [01:00:05] Travis Walton:  
-You know what I think he wanted at that time. He wanted answers. You know, he had learned enough about digging into this with a new investigation to know that all the things that he'd been thinking before weren't accurate, and so to just put the final degree on his on his investigation, he just wanted to close close out with that.
+You know what I think he wanted at that time. He wanted answers. You know, he had learned enough about digging into this with a new investigation to know that all the things that he'd been thinking before weren't accurate, and so to just put the final degree on his investigation, he just wanted to close close out with that.
 
 [01:00:27] Art Bell:  
 So at this point, he was beginning to break with Phil Klass and saying, "Come on, folks, there's more to this than than you're saying."
@@ -980,7 +980,7 @@ Well, apparently there's more that that it was just too dangerous to get to.
 Too dangerous.
 
 [01:08:03] Travis Walton:  
-Well, there was a there was a post hypnotic suggestion or a block, or you know, some of the people present thought it might be my own fears, but for whatever reason, I felt that I would die if if regression continued any deeper. So you know they backed off on that.
+Well, there was a post hypnotic suggestion or a block, or you know, some of the people present thought it might be my own fears, but for whatever reason, I felt that I would die if if regression continued any deeper. So you know they backed off on that.
 
 [01:08:22] Art Bell:  
 Commonly known as a block. In other words, the fellow who was doing it, I believe according to the book, said, "This is too dangerous. Here is where we stop."
@@ -1046,7 +1046,7 @@ Wow!
 I didn't know what to make of it at the time, and of course we had this thing to do. We had to do an interview on the spot and whatnot, and we were in the snow, and we had to leave as soon as we got done.
 
 [01:11:28] Art Bell:  
-Let me ask you: the timber that was in the area that was unaffected by the by the area where Travis was hit, how tall was that, and how many years of growth would that represent?
+Let me ask you: the timber that was in the area that was unaffected by the area where Travis was hit, how tall was that, and how many years of growth would that represent?
 
 [01:11:42] Mike Rogers:  
 I don't know specifically what you mean.
@@ -1346,7 +1346,7 @@ Well, you know, I finally did had an opportunity to learn about these departures
 I see.
 
 [01:32:27] Travis Walton:  
-And you know, it was always something that I've had strong reservations about. It put me in a difficult position, you know. You know, it's not my job to get out there and trash my own movie. I can tell you, I wish that they had stuck to the to the facts. And I
+And you know, it was always something that I've had strong reservations about. It put me in a difficult position, you know. You know, it's not my job to get out there and trash my own movie. I can tell you, I wish that they had stuck to the facts. And I
 
 [01:32:48] Art Bell:  
 Plus, of course, you were there with the actors, and you wouldn't want to insult any of them, I'm sure. But mentally, you must have done a kind of a double take a couple times.

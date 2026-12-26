@@ -1454,7 +1454,7 @@ Oh yeah, yeah,
 Yeah. I can see you in that position. I hate it. I'll make you a cynical boy.
 
 [01:57:42] Gerald Celente:  
-Well, this is when I became a this is when I became a political atheist.
+Well, this is when I became a political atheist.
 
 [01:57:46] Art Bell:  
 I see.

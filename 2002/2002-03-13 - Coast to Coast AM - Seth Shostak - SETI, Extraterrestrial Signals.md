@@ -199,7 +199,7 @@ You know,
 Yep, yep, yep,
 
 [00:31:59] Caller 3:  
-And that's that was the problem with doing that in the in the first place because we painted ourselves into a wall just as much as you know we did with him.
+And that's that was the problem with doing that in the first place because we painted ourselves into a wall just as much as you know we did with him.
 
 [00:32:07] Art Bell:  
 Well, what bothers me about listening to the president is that his words, it's not such a subtle shift in policy, you know. It's kind of blatant. It's like saying, "Well, we're not going to get him, but here's how we're going to declare a victory, even though we don't have him."
@@ -459,7 +459,7 @@ Way up here where it's scary with this HAARP thing in the backyard.
 Oh yeah, it is your backyard too.
 
 [00:40:58] Caller 8 (Steve):  
-Yeah. Well, I'd like to say something about the about the airplane, the in Washington D.C. the missing parts.
+Yeah. Well, I'd like to say something about the airplane, the in Washington D.C. the missing parts.
 
 [00:41:06] Art Bell:  
 Yes.
@@ -1032,7 +1032,7 @@ Well, of course, nobody really knows the answer to that because to know the answ
 No, it does.
 
 [01:33:58] Seth Shostak:  
-Okay, but you can. What you can do is you can say, well, look, let's make some reasonable guesses about how many civilizations might be broadcasting in the in the galaxy right now, on the basis of some things we do know. We know how many stars there are in the galaxy, of course, a couple hundred billion. We have some idea of how many of them have planets. You know, astronomers have been looking for planets now and finding them for the last five or six years.
+Okay, but you can. What you can do is you can say, well, look, let's make some reasonable guesses about how many civilizations might be broadcasting in the galaxy right now, on the basis of some things we do know. We know how many stars there are in the galaxy, of course, a couple hundred billion. We have some idea of how many of them have planets. You know, astronomers have been looking for planets now and finding them for the last five or six years.
 
 [01:34:24] Art Bell:  
 That's right. Yes.

@@ -3614,7 +3614,7 @@ Number one. Yeah, my husband was an electrical engineer, and we were in prom for
 Yes.
 
 [03:30:26] Caller 38:  
-Anyway, yeah, I know I met you, because Gordon and you got together. I know that, and he was a he was a kick in the pants, and you liked him. He's a World War Two vet from Canada. Anyway, we were RVing full time, and it's a it's a great way of life. Well, the other point I wanted to make was about going up space. You know, he'd been right with you if he was still here. Unfortunately, he's passed on, and the thing is. Well,
+Anyway, yeah, I know I met you, because Gordon and you got together. I know that, and he was a kick in the pants, and you liked him. He's a World War Two vet from Canada. Anyway, we were RVing full time, and it's a great way of life. Well, the other point I wanted to make was about going up space. You know, he'd been right with you if he was still here. Unfortunately, he's passed on, and the thing is. Well,
 
 [03:31:00] Art Bell:  
 then he probably knows all about it.

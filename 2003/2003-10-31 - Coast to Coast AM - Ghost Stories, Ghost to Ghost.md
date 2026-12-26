@@ -3532,7 +3532,7 @@ And it was just ice cold. I mean, I've never felt it was like dry ice cold.
 Yeah.
 
 [03:20:44] Caller 34 (Stephanie):  
-And needless to say, I did not walk into that house. Nineteen or otherwise, I turned on my, I turned on my foot, and I just took off running.
+And needless to say, I did not walk into that house. Nineteen or otherwise, I turned on my foot, and I just took off running.
 
 [03:20:53] Art Bell:  
 Now there is a rational reaction.

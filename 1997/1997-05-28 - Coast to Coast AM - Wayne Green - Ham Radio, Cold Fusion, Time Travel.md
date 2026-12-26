@@ -2027,7 +2027,7 @@ You have to test it yourself, or
 Well, if if I'm not, but sir, if I'm not, sir, if I'm not getting sick now, staying home, and I start taking colloidal silver and I don't get sick, what the hell have I proven?
 
 [01:58:29] Caller 5:  
-All right, all right, think about it. Say you got a say you got a bunch of dead bodies floating in the river.
+All right, all right, think about it. Say you got a bunch of dead bodies floating in the river.
 
 [01:58:35] Art Bell:  
 I give up.
@@ -2051,7 +2051,7 @@ Right. Well, you see, it's because of the because of induct, because of the resi
 Right.
 
 [01:59:11] Caller 5:  
-See, when you have a super, like, like they did make a room temperature superconductor, had to do with the, with the fullerene, a buckyball, what they call it, C sixty carbon sixty. Added on the Nova picture, and what this, what these oil company scientists found out was that by adding a certain other element to it, you created a superconductor. Therefore, no resist. Therefore, you can create. Well, let me let me tell you. Ever insulating circuits.
+See, when you have a super, like, like they did make a room temperature superconductor, had to do with the fullerene, a buckyball, what they call it, C sixty carbon sixty. Added on the Nova picture, and what this, what these oil company scientists found out was that by adding a certain other element to it, you created a superconductor. Therefore, no resist. Therefore, you can create. Well, let me let me tell you. Ever insulating circuits.
 
 [01:59:41] Art Bell:  
 Yeah.
@@ -2231,7 +2231,7 @@ Yes, sir, it is, and I'll tell you what else is going up. I'll tell you what els
 Right. Right. Well, in 2012, I'll be 90 years old, and so I'll be very interested to see what happens. And I think by that time, I will have at least dug a small cave, just in case.
 
 [02:09:55] Art Bell:  
-Well, the reason I wrote the book I wrote is because I began to talk about this years ago, and people would tell me, “You're full of it. The only reason that you're thinking these things is because of the of the mass media. You know, the mass media. We're hearing more about it.” Bull. The fact is, if you read this book, my book, or probably others on the subject,
+Well, the reason I wrote the book I wrote is because I began to talk about this years ago, and people would tell me, “You're full of it. The only reason that you're thinking these things is because of the mass media. You know, the mass media. We're hearing more about it.” Bull. The fact is, if you read this book, my book, or probably others on the subject,
 
 [02:10:16] Wayne Green:  
 Right,
@@ -2672,7 +2672,7 @@ Well, we're pretty we're pretty ornery up here.
 I know,
 
 [02:24:40] Wayne Green:  
-And part of the state constitution says that one one of the one of the one of the sections of the of the constitution says that if you see things are wrong, it is your duty as a citizen to do something about it.
+And part of the state constitution says that one one of the one of the one of the sections of the constitution says that if you see things are wrong, it is your duty as a citizen to do something about it.
 
 [02:24:54] Art Bell:  
 Mm-hmm. And so, what's happening there in New Hampshire? Got a big secession movement going on? Do you?

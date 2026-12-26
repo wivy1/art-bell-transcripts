@@ -299,7 +299,7 @@ Yes, he did. He gave a lot on Atlantis, and prophesied more or less when it woul
 Okay, ah, what did he say about Atlantis?
 
 [00:22:04] Wendy Lockwood:  
-Well, he said Atlantis is going to rise, and the first thing that will appear will be the pyramid and the and the main islands, and that they should rise. He he, I believe, as far as I recall, he extended a little farther into the future, of which is possible. I do know that the beginning is now. Now is the beginning, and it has to rise because it's part of the great confrontation that is going to be going to take place toward the end of this century. While we're getting very close to it now, in 1999, 2000, there's going to be a confrontation between a con-confrontation. Too many syllables there. Between two great forces in this world, which have been at odds against each other since time began.
+Well, he said Atlantis is going to rise, and the first thing that will appear will be the pyramid and the main islands, and that they should rise. He he, I believe, as far as I recall, he extended a little farther into the future, of which is possible. I do know that the beginning is now. Now is the beginning, and it has to rise because it's part of the great confrontation that is going to be going to take place toward the end of this century. While we're getting very close to it now, in 1999, 2000, there's going to be a confrontation between a con-confrontation. Too many syllables there. Between two great forces in this world, which have been at odds against each other since time began.
 
 [00:23:03] Art Bell:  
 Okay, we know there are pyramids in Egypt.
@@ -833,7 +833,7 @@ Yes, it went.
 And there's this mystic mystery that is about Atlantis, and there's a lot of people that put a lot of different things in regards to Atlantis, but all it really is is just a geological thing that happened to Atlantis.
 
 [00:56:40] Wendy Lockwood:  
-Yes, the geological thing seems like a lot of people focus on, but the purpose of Atlantis and the legacy that Atlantis left the world is a lot of it's actually recorded in the biblical teachings in the Old Testament. Melchizedek, for instance, was was an Atlantean. He brought the Kabbalah to the Jewish people, and so we find an awfully lot of it referred to. But the Bible has been so censored, and so depleted, and so deleted, that we really, we really do not have the essence of what was originally there. Not here, but in the great archives of the of the secret cities of the world and so forth. There are seven secret cities in the world.
+Yes, the geological thing seems like a lot of people focus on, but the purpose of Atlantis and the legacy that Atlantis left the world is a lot of it's actually recorded in the biblical teachings in the Old Testament. Melchizedek, for instance, was was an Atlantean. He brought the Kabbalah to the Jewish people, and so we find an awfully lot of it referred to. But the Bible has been so censored, and so depleted, and so deleted, that we really, we really do not have the essence of what was originally there. Not here, but in the great archives of the secret cities of the world and so forth. There are seven secret cities in the world.
 
 [00:57:24] Art Bell:  
 All right, it's a strange thing, Doctor. As I listen to you, one side of me says, "Boy, a lot of this is crazy as hell," and the other side of me says, "I'm I'm hearing something that I am convinced that you believe, and that could be true."
@@ -3861,7 +3861,7 @@ Well, yeah. Well, you know, you can drive with one hand, and you know, you smoke
 No, he's really right. I mean, if you can smoke and drive, which smoking bone is connected to the driving bone, as it is to many other bones, and so if you can do that, you could fidget with one hand.
 
 [03:09:29] Mr. Fidget:  
-Well, well, from a from a manufacturer's perspective, Art, it would be very imprudent for me to recommend somebody smoke and drive, and even to let that comment go by. Although, really, I
+Well, well, from a manufacturer's perspective, Art, it would be very imprudent for me to recommend somebody smoke and drive, and even to let that comment go by. Although, really, I
 
 [03:09:39] Art Bell:  
 Yeah, I'll tell you one thing for sure, though, it's a damn sight easier to drop a fidget in your lap than it is a cigarette.
@@ -4068,7 +4068,7 @@ Yeah, holy moly! Well, Danbo, thank you for calling in.
 My pleasure. All right, good to hear that you're doing well. And I haven't seen you in a while. Now I know why. You're in Santa Cruz.
 
 [03:15:36] Art Bell:  
-Do you have a, do you have a fidget?
+Do you have a fidget?
 
 [03:15:37] Caller 30 (Dan Bull):  
 I have three fidgets.

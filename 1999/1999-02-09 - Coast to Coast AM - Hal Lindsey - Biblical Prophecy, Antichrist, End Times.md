@@ -167,7 +167,7 @@ Okay, a couple weeks ago when you had the Antichrist line.
 Yes.
 
 [00:27:03] Caller 3:  
-Young man called in about the about the Norse gods.
+Young man called in about the Norse gods.
 
 [00:27:07] Art Bell:  
 Yeah. Oh. Oh. Yes. Yes. Yes. Yes. Thor and so forth.

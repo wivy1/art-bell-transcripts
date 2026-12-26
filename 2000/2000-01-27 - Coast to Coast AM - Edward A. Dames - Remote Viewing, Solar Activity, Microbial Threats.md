@@ -98,7 +98,7 @@ Does not care about your life at all. I mean, there are people who could recogni
 Well, that's okay. It's you know, no one, no one's here listening anyway because I'm supposed to be asleep. Oh,
 
 [00:16:32] Art Bell:  
-Amen! When you hear the shouts outside your door and you see the flickering light of the of the lit torches and you hear the chants, well, you'll know life is nearly over.
+Amen! When you hear the shouts outside your door and you see the flickering light of the lit torches and you hear the chants, well, you'll know life is nearly over.
 
 [00:16:46] Caller 1 (Travis):  
 Yeah, just look for some surprises. That's awesome. Take care, Art. I gotta go.
@@ -116,14 +116,14 @@ Anyway, take the points in Tennessee, huh? From near St. Louis, or how to live a
 Well,
 
 [00:20:23] Art Bell:  
-Cherielle, guess what, folks? We've got a new alien photograph, and it's a good one. It looks a little bit like the Jonathan Reed alien, but this comes from a completely separate source. It's not it's not the Jonathan Reed alien, in my view, but it's a damn good alien photograph. And I'll tell you all we know about it right now. I received a fax shortly before airtime. As always, I always set Keith on this path just before airtime, it's not my fault. It's when people send them, I can't help it. And this photograph was submitted to Russell Dowden and Sunny Salas, I guess S A L A S, and they've got a website. And I guess we're about to test that website's ability to take a lot of hits.
+Cherielle, guess what, folks? We've got a new alien photograph, and it's a good one. It looks a little bit like the Jonathan Reed alien, but this comes from a completely separate source. It's not the Jonathan Reed alien, in my view, but it's a damn good alien photograph. And I'll tell you all we know about it right now. I received a fax shortly before airtime. As always, I always set Keith on this path just before airtime, it's not my fault. It's when people send them, I can't help it. And this photograph was submitted to Russell Dowden and Sunny Salas, I guess S A L A S, and they've got a website. And I guess we're about to test that website's ability to take a lot of hits.
 
 What we know about the photograph is a 44-year-old woman gave gave it to them, saying that her close friend had taken this photograph on board a U.S. naval vessel. She told their webmaster that he had to get the picture out to someone before it caused a stir with other ranking officers, and the photograph is indeed causing a big stir. Now, I just read you what they sent me. I have no way of knowing if this was taken on on board a U.S. naval vessel. I have no history of the photograph, other than it is clear, and it is startling.
 
 Now, you ask, how do you get to see this photograph? You go to my website, `www.artbell.com`. Go to the links section. Look for links on the left-hand side of the. I think it's the left-hand. Well, let me look. Pretty sure it's on the left-hand side, where Keith has links, and the first link tonight ought to be to this photograph. It's an awfully good photograph, awfully good. Now I know the pixel people will pick it apart like they always do everything. See already, even the track traffic to my site. Why do I do that? I should try to get into my own site before I set you all going like crazy to see it. And so now I'm not even getting into my own site. Great, maybe my maybe I've dropped my connection. Let me see. Ah, no, I've not dropped my connection. So I've just hurt my own site as well. So this photograph is hot stuff. It's. it ranks up there with the best alien photographs we've had. You go to the links site anyway. I'm pretty sure. I wish I could tell you better. But if you look on the left hand side, you'll see links. Click on that. It would be the first link that goes over to `www.setlab` `setlab.org` and we have the link. So it'll take you, I think, right to the photograph. It's in the photo gallery. It's the first item and it's a damn good picture. So comments, please. Anyway, we're going to take a break and we'll be right back. Don't forget, top of the hour, it's Major Ed Dames.
 
 [00:23:56] Art Bell:  
-It looks like I crashed our server, so Keith is in the process of getting our server back up. So I crashed my own web page. We were warning this fellow at setlab that - .org - that he was going to he was going to have a lot of traffic and we weren't sure his site could handle it, which is certainly still true. But apparently our own server went. So Keith is working on that right now. What happens when millions of hits slam into the same place at the same time? I don't know. It's probably like trying to get 5 gallons of something through a straw to another five gallon container. It just doesn't you know doesn't work. With a little bit of mud and sticks in there too. East of the Rockies, you're on the air. Hello.
+It looks like I crashed our server, so Keith is in the process of getting our server back up. So I crashed my own web page. We were warning this fellow at setlab that - .org - that he was going to have a lot of traffic and we weren't sure his site could handle it, which is certainly still true. But apparently our own server went. So Keith is working on that right now. What happens when millions of hits slam into the same place at the same time? I don't know. It's probably like trying to get 5 gallons of something through a straw to another five gallon container. It just doesn't you know doesn't work. With a little bit of mud and sticks in there too. East of the Rockies, you're on the air. Hello.
 
 [00:24:48] Caller 2:  
 Hi. I just wanted to comment about your dreams.
@@ -623,7 +623,7 @@ It would be art, but we have not succeeded in remote viewing and in maintaining 
 In other words, I got you. In other words, you don't really see anything for them when they're gone. That's it. You don't see anything.
 
 [00:49:00] Edward A. Dames:  
-Well, there's something, but it's not there. It isn't anything that really registers in terms of a plethora of descriptive information. It's just kind of a an amorphous arena where a person's soul is. We know there's something else going on, but we can't fathom it, and so we don't have chain of custody when after a person dies. So, if if Jesus of Nazareth was resurrected, I, as an observer, as a as a remote viewer, as a professional, would not be able to determine because of the aforesaid, if that was the same essence that was that died three days prior.
+Well, there's something, but it's not there. It isn't anything that really registers in terms of a plethora of descriptive information. It's just kind of a an amorphous arena where a person's soul is. We know there's something else going on, but we can't fathom it, and so we don't have chain of custody when after a person dies. So, if if Jesus of Nazareth was resurrected, I, as an observer, as a remote viewer, as a professional, would not be able to determine because of the aforesaid, if that was the same essence that was that died three days prior.
 
 [00:49:45] Art Bell:  
 Very interesting. We have some limitations. In other words, actually, and you have no reference for trying to do that because there's been no other occurrence of it. I see
@@ -755,7 +755,7 @@ And the lieutenant that is by that entity's side. I'll call the lieutenant for l
 Come on in and check out my map.
 
 [01:05:54] Edward A. Dames:  
-That's right. So feel free, because there's nothing you can do to stop stop this from happening, and that's the way. That's the way it feels when you're in Satan's war room, so to speak. Now I've been inside of Saddam Hussein's real war room as a remote viewer in the psi-spy unit, and as a contractor for other companies years ago, who worked as a subcontractor, and it felt nothing like that. It's just cut and dry. Here's the plans. Here are the baselines and boundaries of the of the battle, and here's what we expect to do. Here's our hidden logistics points. Totally different feeling when you're looking at a human.
+That's right. So feel free, because there's nothing you can do to stop stop this from happening, and that's the way. That's the way it feels when you're in Satan's war room, so to speak. Now I've been inside of Saddam Hussein's real war room as a remote viewer in the psi-spy unit, and as a contractor for other companies years ago, who worked as a subcontractor, and it felt nothing like that. It's just cut and dry. Here's the plans. Here are the baselines and boundaries of the battle, and here's what we expect to do. Here's our hidden logistics points. Totally different feeling when you're looking at a human.
 
 [01:06:37] Art Bell:  
 Do you think what we are experiencing now on Earth with all of the changes and and they're real, and all of the bad weather, and it's as real as can be, and the worsening storms. Is that is that coming from that war room, Ed?
@@ -987,7 +987,7 @@ Right.
 [01:26:04] Edward A. Dames:  
 But there's a degree of connectedness. If you are, and and I don't know how to explain this really in terms of being connected, but if you're connected to the system, to the control system, effectively. Let's let's use the example of Pele, the famous soccer star, who would walk in, still does in Brazil, walk into hospitals where children are dying, terminally ill. Walks back out, and the children heal spontaneously. He could only attribute this to, and these are his own words, to his closer connection with God now that he has more time since he retired from soccer. Okay.
 
-So in the scientific community, you don't talk about things like that. Those are put in the back closet. I talk about it all the time. So let me give you another personal example. As an individual who I felt was very connected, and I asked this individual to pray for the for the daughter of a doctor, the daughter was sent home with a grapefruit-sized tumor in her stomach. She was sent home to die. This individual began to pray every night for this little girl, and the doctor, the the father, said, " Whatever you're doing, keep on doing it. The girl, the tumor is shrinking. And in two weeks, this little girl was back in the school with no tumor. Well, I really subjected that case to to my expertise.
+So in the scientific community, you don't talk about things like that. Those are put in the back closet. I talk about it all the time. So let me give you another personal example. As an individual who I felt was very connected, and I asked this individual to pray for the daughter of a doctor, the daughter was sent home with a grapefruit-sized tumor in her stomach. She was sent home to die. This individual began to pray every night for this little girl, and the doctor, the the father, said, " Whatever you're doing, keep on doing it. The girl, the tumor is shrinking. And in two weeks, this little girl was back in the school with no tumor. Well, I really subjected that case to to my expertise.
 
 [01:27:28] Art Bell:  
 Why
@@ -1020,7 +1020,7 @@ It. It it doesn't seem like it's something that you just go and do. It seems lik
 It does. It really does. And it's very effective. I could give you other examples that I've collected over the years, but I think those two serve the purpose well.
 
 [01:29:23] Art Bell:  
-All right, are you going to are you going to be doing more of this kind of work? You said you were going to be, you know, training medical people, for example. Are there a lot of medical people now that you have trained that are using this in the field?
+All right, are you going to be doing more of this kind of work? You said you were going to be, you know, training medical people, for example. Are there a lot of medical people now that you have trained that are using this in the field?
 
 [01:29:40] Edward A. Dames:  
 No, I'm not going to be doing this with them in the classroom. It will only be strict, hard science diagnostic tools. This this is my own little study area.
@@ -1389,7 +1389,7 @@ No, I don't think I would open it because I think it's just a matter of respect.
 But it would be ethical to show the world where it is.
 
 [01:53:56] Edward A. Dames:  
-It appears to be art because I'm locking on to a location, and I would not be able to do that if if it were not if it were not the arc itself, or the original arc. So I would just get I would be off in a place that had nothing to do with the arc. For instance, a good example, a really good example, is when I professionally remote viewed the cause of you leaving the air, and got this scenario of you laying in the crypt in the in the tomb on the Giza plateau.
+It appears to be art because I'm locking on to a location, and I would not be able to do that if if it were not if it were not the arc itself, or the original arc. So I would just get I would be off in a place that had nothing to do with the arc. For instance, a good example, a really good example, is when I professionally remote viewed the cause of you leaving the air, and got this scenario of you laying in the crypt in the tomb on the Giza plateau.
 
 [01:54:30] Art Bell:  
 I remember, yes.
@@ -1620,7 +1620,7 @@ Catastrophic event.
 Yeah, it's a big engine. Someone asked, would you ask the major please if the crazy weather, the weirdness, the sicknesses are God's way of taking back the keys.
 
 [02:14:21] Edward A. Dames:  
-That's the intervention I'm talking about, which appears to be not a natural cycle, but something that is modulated by an intelligent force. Now, I don't like to say that as a as a science guy, a science science and technology guy. That is not something I like to say. In fact, for business, that's pretty bad.
+That's the intervention I'm talking about, which appears to be not a natural cycle, but something that is modulated by an intelligent force. Now, I don't like to say that as a science guy, a science science and technology guy. That is not something I like to say. In fact, for business, that's pretty bad.
 
 [02:14:42] Edward A. Dames:  
 But you know, you have to call it like you see it, Art. And that's the one thing about technical remote viewing. When you employ the skill, you got to keep your ego out of the collection process. If it gets in the way, you'll ruin the entire session. At the in the end of a 45-minute session, you have some data. You may not like what that data says about your target at all, but if you if you conducted if you perform the skill well, it's the truth, you know. And and with only a fifteen a 10 to 15% error rate, and it may not always be the answer that you want.
@@ -1859,7 +1859,7 @@ Two quick ones. Does Ed know of, or has he ever encountered any of device, proce
 Ah, it's a good question. Your first question first, though, Ed.
 
 [02:30:29] Edward A. Dames:  
-Okay, the first question we've addressed before. There, there is no way to stop a remote viewer from downloading information. Period. There's no way to do that. The reason is is because as a remote viewer, you're not going anywhere. You're turning your attention, your unconscious attention, to the way something exists as a pattern of information. So you're not interacting with the target at all directly. Although, in terms of quantum mechanics, the observer is part of the observed. You know, we know that. So that's not entirely true. But for the most part, there's no direct energetic connection to the to the target, whether it's a person or an event. Okay, so there's no way to stop that because there's there's no real way to do it. With some qualifications, they're esoteric, and I won't get into that right now. A question too. I don't know if there's an equivalent to the ethical gatekeeper. I wondered about that just the other day, just the other day, that was on my mind. I don't know the answer to that question.
+Okay, the first question we've addressed before. There, there is no way to stop a remote viewer from downloading information. Period. There's no way to do that. The reason is is because as a remote viewer, you're not going anywhere. You're turning your attention, your unconscious attention, to the way something exists as a pattern of information. So you're not interacting with the target at all directly. Although, in terms of quantum mechanics, the observer is part of the observed. You know, we know that. So that's not entirely true. But for the most part, there's no direct energetic connection to the target, whether it's a person or an event. Okay, so there's no way to stop that because there's there's no real way to do it. With some qualifications, they're esoteric, and I won't get into that right now. A question too. I don't know if there's an equivalent to the ethical gatekeeper. I wondered about that just the other day, just the other day, that was on my mind. I don't know the answer to that question.
 
 [02:31:35] Art Bell:  
 Okay,
@@ -1901,7 +1901,7 @@ Yeah, I went within it. Yes. And I entered into like three different pyramids wi
 Okay, well, people have many, many, many different types of out of body experiences, but that's a good question by itself. Ed, these out of body experiences is is this something that you've looked into? Does it have a relationship to the realm in which one remote views?
 
 [02:32:38] Edward A. Dames:  
-No, remote viewing is strictly relegated to the area of the mind, the unconscious part of mind. Out of body experiences are something else. That's the esoteric and the occult arenas. There are things called the esoteric bodies, the etheric bodies, that kind of parts of our existence, and that's and and that's the arena in which out of bodies, out of body experiences fall, out of the out of the bailiwick of remote viewing.
+No, remote viewing is strictly relegated to the area of the mind, the unconscious part of mind. Out of body experiences are something else. That's the esoteric and the occult arenas. There are things called the esoteric bodies, the etheric bodies, that kind of parts of our existence, and that's and and that's the arena in which out of bodies, out of body experiences fall, out of the bailiwick of remote viewing.
 
 [02:33:09] Art Bell:  
 So

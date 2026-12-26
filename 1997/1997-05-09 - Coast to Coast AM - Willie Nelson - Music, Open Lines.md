@@ -292,7 +292,7 @@ We could balance the budget in 20 minutes if we, if you, if you just pass the la
 [00:23:00] Willie Nelson:  
 Yeah.
 
-Even when they did that, they made it illegal, and then nobody could use it. The doctors who had been using it had been calling it cannabis, so they were upset when they heard that marijuana and cannabis was the same thing. When they made marijuana illegal, they also made cannabis illegal. So the doctors who had been prescribing various, you know, medicines using cannabis now had to quit. And then, what did our government do? I'm in what seventh or eighth grade in Abbott in school, and the war is breaking out. And all of a sudden, we're out in the gymnasium making rope out of hemp. They made it legal again, and they encouraged our farmers to grow hemp for the war. And so we do have rather a double standard on the issue. It's all politics. If there wasn't so much competition, if hemp didn't replace so many things that I think are are bad for the for the country or for the land itself. The petrochemicals that we have, you know, when hemp came, when petrochemicals came along, when plastics came along, they replaced everything that was being made by hemp. Cellophane, the dynamite, the first Levi's in this country was made out of hemp.
+Even when they did that, they made it illegal, and then nobody could use it. The doctors who had been using it had been calling it cannabis, so they were upset when they heard that marijuana and cannabis was the same thing. When they made marijuana illegal, they also made cannabis illegal. So the doctors who had been prescribing various, you know, medicines using cannabis now had to quit. And then, what did our government do? I'm in what seventh or eighth grade in Abbott in school, and the war is breaking out. And all of a sudden, we're out in the gymnasium making rope out of hemp. They made it legal again, and they encouraged our farmers to grow hemp for the war. And so we do have rather a double standard on the issue. It's all politics. If there wasn't so much competition, if hemp didn't replace so many things that I think are are bad for the country or for the land itself. The petrochemicals that we have, you know, when hemp came, when petrochemicals came along, when plastics came along, they replaced everything that was being made by hemp. Cellophane, the dynamite, the first Levi's in this country was made out of hemp.
 
 [00:24:23] Art Bell:  
 Is that right?
@@ -607,7 +607,7 @@ That guitar is a Martin classical guitar, and I've had it for about 35 years. An
 No, is it is it one of those things that I mean, like if all of a sudden you didn't have it, would that be real bad?
 
 [00:46:06] Willie Nelson:  
-Yeah, it would be real bad because it's the it's the sound that I really have grown to love. It's the best guitar sound for me that I've ever found.
+Yeah, it would be real bad because it's the sound that I really have grown to love. It's the best guitar sound for me that I've ever found.
 
 [00:46:17] Art Bell:  
 So you're real careful with it, then?
@@ -1820,7 +1820,7 @@ Well, I had the opportunity, Willie, and Art. I just wanted to say may the God a
 Yes, sir. Thank you.
 
 [01:29:18] Caller 14 (Marcus):  
-That was a brilliant piece of down-to-earth leavening that that movie needed to make it more than just a feel-good picture. That elevates it to the canon of a of a keeper. You know, that's going to, for no other reason than it tells a good story about an important subject, freedom, and how it applies at all times and all places to all people and all things. And it's a good lesson that we need to keep in mind and never forget. Sort of tangentially, which goes into my question for you, Willie. You have a unique opportunity that I think some politicians would get their eye teeth for. You travel all over the country. You meet millions of people. You have your finger on the pulse of the nation the way that very few people are gifted to have, and I've admired and respected you. Although I'm not a country music fan, I admire you as a person because you have demonstrated this kind of openness and receptivity and honestness, honesty that makes it possible for people to tell the truth to you and for you to know the truth about them.
+That was a brilliant piece of down-to-earth leavening that that movie needed to make it more than just a feel-good picture. That elevates it to the canon of a keeper. You know, that's going to, for no other reason than it tells a good story about an important subject, freedom, and how it applies at all times and all places to all people and all things. And it's a good lesson that we need to keep in mind and never forget. Sort of tangentially, which goes into my question for you, Willie. You have a unique opportunity that I think some politicians would get their eye teeth for. You travel all over the country. You meet millions of people. You have your finger on the pulse of the nation the way that very few people are gifted to have, and I've admired and respected you. Although I'm not a country music fan, I admire you as a person because you have demonstrated this kind of openness and receptivity and honestness, honesty that makes it possible for people to tell the truth to you and for you to know the truth about them.
 
 [01:30:18] Willie Nelson:  
 Thank you very much.
@@ -2565,7 +2565,7 @@ He seems to have a good sense of humor.
 Yeah.
 
 [02:00:38] Art Bell:  
-Is that a is that a big part of your life, sense of humor?
+Is that a big part of your life, sense of humor?
 
 [02:00:42] Willie Nelson:  
 It has to be, Art.

@@ -311,7 +311,7 @@ Indonesia, they actually will put a physical person following.
 Sure.
 
 [00:32:10] Caller 4 (James):  
-And so, anyways, I did my investigation, and got everything done, bottled it up, typed up. The funniest part was when I made it back to when I made it back to Singapore. I got done. They, one of the agencies I worked for back in the U.S. was Immigration and Customs.
+And so, anyways, I did my investigation, and got everything done, bottled it up, typed up. The funniest part was when I made it back to Singapore. I got done. They, one of the agencies I worked for back in the U.S. was Immigration and Customs.
 
 [00:32:32] Art Bell:  
 Yeah.

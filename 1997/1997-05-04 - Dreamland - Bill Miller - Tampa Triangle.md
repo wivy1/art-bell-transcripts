@@ -122,7 +122,7 @@ My final entry was coming to the dock in Long Island.
 Wow. Do you have? Was was there anything at all that you can recall that occurred before this or during the trip that was particularly unusual? I mean, had for example you went through the Bermuda Triangle? Did you get the normal compass spinning business or haze or anything like that on that trip?
 
 [00:04:30] Robert Bodell:  
-Well, there was there was one stretch there for about a three or four hours that I just I just felt strange.
+Well, there was there was one stretch there for about a three or four hours that I just felt strange.
 
 [00:04:44] Art Bell:  
 You just felt strange, yeah. in all the time, how long ago did that occur now?
@@ -162,7 +162,7 @@ Good evening, Art. Good evening, Dreamland listeners. Yes, I'm calling from Stat
 All right. Well, how long have you been a seafaring man?
 
 [00:09:12] Bill Miller:  
-Oh, most of my adult life, and I've spent the last 15 years or so as a as a captain.
+Oh, most of my adult life, and I've spent the last 15 years or so as a captain.
 
 [00:09:17] Art Bell:  
 All right. Before we get into what you've done, you heard the nice gentleman I had on a moment ago.
@@ -303,7 +303,7 @@ Wait, wait, wait. You mean they died because they plunged into the water?
 Yes, the the Greyhound bus plunged over the abyss where the center span of the bridge was knocked down, and the bus plunged 150 feet to the water, and all aboard were killed. But people have seen the ghost of the Greyhound bus. Fishermen have been fishing out on the Skyway Bridge out there early in the morning. It's foggy. They hear the high-pitched sound of rubber tires, big truck tires, on the pavement, and they turn to look, and they see the bus coming. It's a Greyhound bus, and as it approaches closer, they can see the driver, and he's his hands are gripping the wheel, and he's looking straight ahead, and he looks scared. And then as the bus goes past, they see all the passengers in the bus, and they're sitting in their seats, and they're all staring straight ahead, except for the last window, the last window on the side of the bus. There's a woman looking out, and she's smiling, and she's waving her hand mechanically, and then the bus is gone.
 
 [00:18:06] Art Bell:  
-You know, you can't imagine how that freaks me out. I it launches me into a into a discussion about what a ghost is. I mean, we all imagine we have a soul, and that when we die, it you know it moves somewhere else, hopefully in an up direction. But I hear stories like this, and it sounds like it sounds like a place of the damned. You know, having to relive some horrible, horrible end again and again and again,
+You know, you can't imagine how that freaks me out. I it launches me into a discussion about what a ghost is. I mean, we all imagine we have a soul, and that when we die, it you know it moves somewhere else, hopefully in an up direction. But I hear stories like this, and it sounds like it sounds like a place of the damned. You know, having to relive some horrible, horrible end again and again and again,
 
 [00:18:46] Bill Miller:  
 We have a local psychic named Caroline Hart. She's a wonderful woman, and she's worked with several of the families of passengers who were aboard the bus that morning. And she says a quote from her is that Caroline Hart says in regards to the visuals that the fishermen are getting about the bus load of people looking straight ahead.
@@ -354,7 +354,7 @@ Why, that's an amazing story.
 It's a worrisome story, along with what you've told. In other words, those children or the spirits of those children appear to be there, pulling people out of danger. So the same thing obviously cannot occur to them, and it goes back again to what the heck is a ghost? If it's an immortal soul caught in some sort of damnation, then we've got a lot to think about, don't we? If it's just some sort of weak echo of what happened, and doesn't really mean the soul of that person is doing it again and again, then perhaps it's something else. It's one of the mysteries I would like to solve. Anyway, back to the Tampa Triangle.
 
 [00:26:13] Bill Miller:  
-Let me tell you real quick about the ghost of the romantic trout fisherman. This is a ghost, the spirit of a man who's only seen by women. And there's a there's a park right out by the Sunshine Skyway Bridge. It's a very popular county park.
+Let me tell you real quick about the ghost of the romantic trout fisherman. This is a ghost, the spirit of a man who's only seen by women. And there's a park right out by the Sunshine Skyway Bridge. It's a very popular county park.
 
 [00:26:29] Art Bell:  
 Yes.
@@ -423,7 +423,7 @@ I mean, tremendous. Most most of us we're made up of water.
 Right.
 
 [00:31:21] Art Bell:  
-We're not flammable, particularly. So it's just it's just flat impossible. Do you have any ideas? I mean, I thought I would ask you what you think could do that.
+We're not flammable, particularly. So it's just flat impossible. Do you have any ideas? I mean, I thought I would ask you what you think could do that.
 
 [00:31:35] Bill Miller:  
 Well, the the FBI came in and examined the case, and and they their finding was that it was unusual and improbable. They determined that no known chemical agents were involved. It wasn't smoking.
@@ -554,7 +554,7 @@ Yes, that's right. In fact, there's been several sightings of the chupacabra in 
 It wouldn't surprise me. I don't know. Are you able to document? What are you able to document in terms of not just sightings, but attacks on animals or even humans? Has there been any of that?
 
 [00:43:10] Bill Miller:  
-Well, there's been some livestock mutilations right down where our buddy Bob, the captain, the boat captain lives, Bob Bonell, in Ruskin, and Ruskin's a farming community. One of the one of the things that I heard is that they think that perhaps it may have come up on the ships which come up from the Caribbean may have gotten you know. There's been many sightings in Miami, which is a heavy shipping port, and Tampa, of course, has some shipping coming in from the Caribbean also.
+Well, there's been some livestock mutilations right down where our buddy Bob, the captain, the boat captain lives, Bob Bonell, in Ruskin, and Ruskin's a farming community. One of the things that I heard is that they think that perhaps it may have come up on the ships which come up from the Caribbean may have gotten you know. There's been many sightings in Miami, which is a heavy shipping port, and Tampa, of course, has some shipping coming in from the Caribbean also.
 
 [00:43:39] Art Bell:  
 There was a car. Now I'm sure you probably saw the story, and it was either near Fort Lauderdale, I believe Fort Lauderdale, somewhere between there and Miami, and a car was attacked.
@@ -688,7 +688,7 @@ Several hours of depth-charging followed, and the sub ran out of power and ended
 Right,
 
 [00:50:21] Bill Miller:  
-Junkyard diver. So Jim Hall found the location of this German submarine, and he went out to dive on it. And what he did was he cut a hole in the bottom of it so that the atmosphere would stay inside the submarine, and then he climbed up through the bottom of the sub into the into the sub.
+Junkyard diver. So Jim Hall found the location of this German submarine, and he went out to dive on it. And what he did was he cut a hole in the bottom of it so that the atmosphere would stay inside the submarine, and then he climbed up through the bottom of the sub into the sub.
 
 [00:50:39] Art Bell:  
 Makes sense.
@@ -739,7 +739,7 @@ He's a tough guy and a nice guy too. Anyway, about this time, the government sta
 Huh.
 
 [00:52:46] Bill Miller:  
-And he was told, "Jim, we don't care about the submarine. It's what's near it that we're afraid people will stumble over when they're looking for this sub." And and because Jim Hall was making so much money working for the government and doing other stuff, he had to he had to leave the sub alone.
+And he was told, "Jim, we don't care about the submarine. It's what's near it that we're afraid people will stumble over when they're looking for this sub." And and because Jim Hall was making so much money working for the government and doing other stuff, he had to leave the sub alone.
 
 [00:53:06] Art Bell:  
 What
@@ -986,7 +986,7 @@ Oh sure. And what an exciting place that is too right now!
 An exciting place to be. Do you? Where is Gulf Breeze, with reference to Tampa, or is it just all of Florida that's weird?
 
 [01:05:27] Bill Miller:  
-Well, when you look at Florida, Gulf Breeze is up in the in the curve as as you head towards Louisiana and Mississippi. It's up in that curved part of Florida, up in the Panhandle, on the top up there. Tampa, of course, is is further south and it's on the west coast. It's on the Gulf of Mexico side. It's about halfway down the state. It's directly across from Cape Canaveral, Cape Kennedy, and the Tampa the Bermuda Triangle.
+Well, when you look at Florida, Gulf Breeze is up in the curve as as you head towards Louisiana and Mississippi. It's up in that curved part of Florida, up in the Panhandle, on the top up there. Tampa, of course, is is further south and it's on the west coast. It's on the Gulf of Mexico side. It's about halfway down the state. It's directly across from Cape Canaveral, Cape Kennedy, and the Tampa the Bermuda Triangle.
 
 [01:05:51] Art Bell:  
 Maybe there's something just generally weird about Florida and the water adjacent to it. Who knows? East of the Rockies, you're on the air with Captain Bill Miller. Hi.
@@ -1019,7 +1019,7 @@ Yeah, I have friends. I used to work for the Department of Transportation, and t
 Good heavens! So I guess I guess Captain, a lot of people down there apparently know about this.
 
 [01:08:18] Bill Miller:  
-Yes, the fellow that he rode the bridge down when the when the bridge collapsed. He rode the bridge down. He rode the bridge down in his little pickup truck. He's the only only survivor of the people that went. He went out there every year on the anniversary and left white carnations for the victims. And when he passed away a couple of years ago from cancer, he was cremated and his ashes were scattered out there.
+Yes, the fellow that he rode the bridge down when the bridge collapsed. He rode the bridge down. He rode the bridge down in his little pickup truck. He's the only only survivor of the people that went. He went out there every year on the anniversary and left white carnations for the victims. And when he passed away a couple of years ago from cancer, he was cremated and his ashes were scattered out there.
 
 [01:08:40] Art Bell:  
 Wow,
@@ -1061,7 +1061,7 @@ And they all they did they wanted to get back home. My husband was involved with
 Had a chance.
 
 [01:09:47] Caller 8:  
-Well, yeah, you know to get to get to go back to the United States on a on a submarine.
+Well, yeah, you know to get to get to go back to the United States on a submarine.
 
 [01:09:52] Art Bell:  
 Yes.
@@ -1297,7 +1297,7 @@ Okay. 1982. There was a gunpowder company. They invented something. It was for b
 That's all right.
 
 [01:19:54] Art Bell:  
-Well, it might be a spontaneous human combustion is actually the phrase, but it occurs apparently instantly. Captain, in the in the story you told us, was there any way to know how quickly that person immolated?
+Well, it might be a spontaneous human combustion is actually the phrase, but it occurs apparently instantly. Captain, in the story you told us, was there any way to know how quickly that person immolated?
 
 [01:20:13] Bill Miller:  
 Well, she went to bed about. She was last seen, I believe, around 9:30 or 10 o'clock that night, maybe a little bit later by her son, who gave her a sleeping pill, and then she was discovered the next morning around 6:30, I believe, 6:30 in the morning. So, interestingly enough, librarians are one of my favorite sources of information, and there's a librarian in St. Petersburg who told me about a second case of spontaneous human combustion. I looked it up in the files, and sure enough, there was another woman that spontaneously human-combusted in St. Petersburg in 1968, the same night that Janis Joplin was ripping up the stage in Tampa and getting arrested for swearing at the cops. This woman spontaneously human-combusted. So that was kind of interesting.

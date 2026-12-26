@@ -581,7 +581,7 @@ Me, yeah. That's why I sent you some of those sounds because it's something you 
 I don't want to hear it at all, Sierra. I wouldn't want to hear that sound outside. I hear coyotes, but boy, nothing like what you sent. And that's what this thing does is scream. Yeah.
 
 [00:47:34] Sierra:  
-And because there's, I'm going to keep looking because I have drives of recordings and there's some where there's roaring like we talk about amidst the chaos. There's roaring and it's like it's like from a movie clip or something. It's like a monstrous yell. And I've got more of those. I think one of them is kind of muffled, but it's there. And So it uses the chaos and either, like the you'll hear the coyotes like you were saying, they go berserk and then it's almost like one of them is struck down and it's all silent instantly, like just instantly silent, and it's really heavy, you know.
+And because there's, I'm going to keep looking because I have drives of recordings and there's some where there's roaring like we talk about amidst the chaos. There's roaring and it's like from a movie clip or something. It's like a monstrous yell. And I've got more of those. I think one of them is kind of muffled, but it's there. And So it uses the chaos and either, like the you'll hear the coyotes like you were saying, they go berserk and then it's almost like one of them is struck down and it's all silent instantly, like just instantly silent, and it's really heavy, you know.
 
 [00:48:18] Art Bell:  
 Would you say you've ever been in fear of your life?
@@ -608,7 +608,7 @@ Hey.
 All right. So here comes somebody. I get these computer messages as we do the show through something called the wormhole: "Art, I don't think Elaine has Bigfoot living in her backyard. I think she's got a feral homeless man living there. It's hard to believe the story without some kind of concrete evidence. She needs someone to install wireless cams." So, what about the possibility there are almost feral humans, Elaine? Not exactly feral, but but close. And that's what he's saying. It could be some kind of homeless man living there. Is that any in any world a possibility of you know? I know you've seen a close up, so
 
 [00:51:08] Elaine:  
-For me personally, that's not that's not in it. But other people that have never seen one, you know, they have all these different ideas about what it might be or could be. I know. I know. When you've seen one, you know. There's no more questions. It could be this. It could be that. You know. You know. And I've communicated with him when he leaves his scats around. I go up there and I can tell by what he's eating and what's going on with him just by looking at him. And I've seen healthy, healthy scats. I sold some.
+For me personally, that's not in it. But other people that have never seen one, you know, they have all these different ideas about what it might be or could be. I know. I know. When you've seen one, you know. There's no more questions. It could be this. It could be that. You know. You know. And I've communicated with him when he leaves his scats around. I go up there and I can tell by what he's eating and what's going on with him just by looking at him. And I've seen healthy, healthy scats. I sold some.
 
 [00:51:49] Art Bell:  
 Excuse me.
@@ -782,7 +782,7 @@ Well, no, the Sierra sounds are actually a very popular Bigfoot sound. It sounds
 Yeah, sometimes he'll whistle, and sometimes he'll chirp, sometimes he'll quack. I hear him go quack, quack, quack, quack. You know? Really? And oh yeah, he'll quack, and you can hear him running. He's very fast, and he'll quack as he runs, and you can hear the sound traveling across the back of my field.
 
 [01:09:54] Caller 1 (Scott):  
-Can can you gauge how fast he's running by the sound of the footsteps in the in the woods? He's
+Can can you gauge how fast he's running by the sound of the footsteps in the woods? He's
 
 [01:10:03] Elaine:  
 He's very fast. He covered an acre of land in about four seconds.
@@ -1415,7 +1415,7 @@ Is this me?
 It is you.
 
 [01:50:51] Caller 13:  
-Awesome. I was just going to say that in she's in East Texas. My mother has some property down off of Toledo Bend in eastern Texas, and she had a her and her boyfriend had a pretty amazing experience when they were loading a boat, and it was about a 15-minute experience with a with a large male and a large female, and I don't I don't know where I don't know where that is from you, but that's you know east Texas.
+Awesome. I was just going to say that in she's in East Texas. My mother has some property down off of Toledo Bend in eastern Texas, and she had a her and her boyfriend had a pretty amazing experience when they were loading a boat, and it was about a 15-minute experience with a large male and a large female, and I don't I don't know where I don't know where that is from you, but that's you know east Texas.
 
 [01:51:19] Elaine:  
 Yeah, it's not far.

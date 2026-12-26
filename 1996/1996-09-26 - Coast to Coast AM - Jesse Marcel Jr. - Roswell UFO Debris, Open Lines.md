@@ -71,7 +71,7 @@ Yeah. There was far too much of it to do anything like that with, and certainly 
 How would you describe it as as just sort of well? We've heard many things: beams with what appear to be hieroglyphics on them, or portions of beams. Or can you recall the nature of what was there?
 
 [00:05:40] Jesse Marcel Jr.:  
-Well, you know, as I remember, there was about three types of this debris. There was a lot of metal foil, sort of like aluminum foil that you would see in the in the kitchen today. It was kind of dull, not really very reflective. It was very light, and there are some black plastic and that debris. I thought was something like bakelite, and then there were the eye beams or the beams, as I recall, that had this writing or the symbols written across the inner surface of it. And that was the most intriguing part of this whole thing. These were very small beams, maybe a quarter of inch in diameter or least cross-sectional area. And when we held up the light, there was a some purple type writing or symbols on the inside surface. And I guess the longest beam that I could see was about twelve to eighteen inches long.
+Well, you know, as I remember, there was about three types of this debris. There was a lot of metal foil, sort of like aluminum foil that you would see in the kitchen today. It was kind of dull, not really very reflective. It was very light, and there are some black plastic and that debris. I thought was something like bakelite, and then there were the eye beams or the beams, as I recall, that had this writing or the symbols written across the inner surface of it. And that was the most intriguing part of this whole thing. These were very small beams, maybe a quarter of inch in diameter or least cross-sectional area. And when we held up the light, there was a some purple type writing or symbols on the inside surface. And I guess the longest beam that I could see was about twelve to eighteen inches long.
 
 [00:06:37] Art Bell:  
 On the ends, could you tell whether they had been broken off, burned off? Was the debris Obviously, fire damage or crash damaged.
@@ -1249,7 +1249,7 @@ Okay, I thought it was footprints, but okay, fingerprints. But anyway, from read
 Forget the books. What are you trying to say?
 
 [01:15:35] Caller 8:  
-Okay, what I'm trying to say is all these different theories that with the shafts and all these things. What happened? Something came to me as a revelation of the way things are lined up in the in the desert. Could could these pyramids have been beacons?
+Okay, what I'm trying to say is all these different theories that with the shafts and all these things. What happened? Something came to me as a revelation of the way things are lined up in the desert. Could could these pyramids have been beacons?
 
 [01:15:54] Art Bell:  
 Well, you've asked a central question that everybody is trying to answer. In other words, what are the pyramids? Why are they there? What lies beneath the Sphinx and other chambers that have yet to be explored? There are many people, knowledgeable people, who think that there is a virtual library of information within the Sphinx. It is entirely possible. There has been a license issued to open the hidden chamber of the Sphinx in December of this year, and I know a lot more about this right now than I can tell you about. A lot of it will become, I think, apparent tomorrow night. So, in the interest of not beginning a war here, I'm going to keep my mouth shut and say that you should listen tomorrow night. And I don't guarantee what you're going to hear. If that sounds overly dramatic to you, I'm sorry, but I'm trying to give you some sense that there's something dramatic, very dramatic, going on. Without getting into it, for the sake of the fact that by tomorrow night it may be resolved, and I only hope that it is, or it's going to be one rough ride tomorrow night. First time caller line, you're on the air. Hello.
@@ -3198,7 +3198,7 @@ No, no, it was another.
 Okay.
 
 [02:46:20] Caller 32:  
-Another name I hadn't heard of before. But the fellow that's doing the show, do you know the name of the guy that is? Because I don't know. I'm a I'm a blind person, so I couldn't read the credits. Do you know the fellow that is the guy that plays Al on Home Improvement? Do you know who I'm talking about?
+Another name I hadn't heard of before. But the fellow that's doing the show, do you know the name of the guy that is? Because I don't know. I'm a blind person, so I couldn't read the credits. Do you know the fellow that is the guy that plays Al on Home Improvement? Do you know who I'm talking about?
 
 [02:46:39] Art Bell:  
 I don't watch it, but I know who you're talking about.

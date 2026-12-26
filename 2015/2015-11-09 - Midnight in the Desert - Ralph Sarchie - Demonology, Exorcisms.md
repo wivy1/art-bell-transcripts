@@ -68,7 +68,7 @@ Is that the way you did your job as a cop?
 No, no, that was the total opposite of the spectrum. You know, I worked in the 46th Precinct, then I also worked in East New York, Brooklyn, which was what we called a police service area number two. It was the New York City Housing Police at the time, and I spent 10 years in East New York, Brooklyn, and it was just as violent and just as bad as the Bronx is. Wow. And you know, unfortunately, I had to do things sometimes that wasn't nice. I didn't take pleasure in it.
 
 [00:12:54] Art Bell:  
-I completely understand. I you know, I did a lot of I did a lot of ride-alongs. I was a police dispatcher in Monterey, California. So all my friends were cops. All my other friends stopped being my friends. And so I know of what you speak. And I don't know, you know, if you had the right intentions, no matter what you had to do, probably you'll make the level you want.
+I completely understand. I you know, I did a lot of ride-alongs. I was a police dispatcher in Monterey, California. So all my friends were cops. All my other friends stopped being my friends. And so I know of what you speak. And I don't know, you know, if you had the right intentions, no matter what you had to do, probably you'll make the level you want.
 
 [00:13:24] Ralph Sarchie:  
 Well, that's exactly the intention, the intent. I seem to be speaking a lot about that lately. That that means a whole lot is is our intentions, you know. And you might be able to fool other people with your intentions, but there are really three people that you can't fool. You can't fool yourself. You can't fool the devil, and you can't fool God.

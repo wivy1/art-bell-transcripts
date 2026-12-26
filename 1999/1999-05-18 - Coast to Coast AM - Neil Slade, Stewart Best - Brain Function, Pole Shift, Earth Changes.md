@@ -1963,7 +1963,7 @@ yeah, and it's splotchy right around the equator. It shifts, and it does. You kn
 Well, one of the most popular theories now is that the magnetic field essentially goes to zero, and that there is then some sort of sun flare, and I think you would agree that with no magnetic field, a flare or a ejecta could have some pretty serious consequences for us.
 
 [02:11:39] Caller 3:  
-It could, if there wasn't a great deal of atmosphere in between us, in between us, even even though a solar flare is immensely powerful, it would have a it would have a hard time doing a great deal of damage.
+It could, if there wasn't a great deal of atmosphere in between us, in between us, even even though a solar flare is immensely powerful, it would have a hard time doing a great deal of damage.
 
 [02:11:53] Art Bell:  
 Sir, have you heard the recent reports of the large ejecta that we've had that have, according to scientists, been depressing our atmosphere?
@@ -2065,7 +2065,7 @@ What what grade level is that being? It's
 It's been from every book I can get of the people that have studied it. It starts virtually from kindergarten and goes all all the way up through high school.
 
 [02:15:06] Caller 4 (Greg):  
-Yeah, because our kids are well, they're young. I mean, they're in first and second grade ending these years, and we're very involved in their in their school activities and what's taught at school. And we do help out at school as well at times. And I have never run across anything like that, and that's why I've
+Yeah, because our kids are well, they're young. I mean, they're in first and second grade ending these years, and we're very involved in their school activities and what's taught at school. And we do help out at school as well at times. And I have never run across anything like that, and that's why I've
 
 [02:15:22] Art Bell:  
 got to admit I haven't either.
@@ -2470,7 +2470,7 @@ I can't believe that.
 But if it was if it was as slow as you suggest, then you're going to have to tell me where the woolly mammoth, the and all the rest of this sort of thing, where there was vegetation, where it was tropical, and then suddenly it was ice.
 
 [02:36:34] Caller 8 (John):  
-Well, Art, Art, there's no there's no scientific literature over the last 30 years where they've looked at these mammoths, where it says that the vegetation was tropical. What what it says is that you had arctic type plants in the stomach of these animals.
+Well, Art, Art, there's no scientific literature over the last 30 years where they've looked at these mammoths, where it says that the vegetation was tropical. What what it says is that you had arctic type plants in the stomach of these animals.
 
 [02:36:48] Art Bell:  
 Arctic type plants.

@@ -212,7 +212,7 @@ I don't think so.
 I don't think so either. All right, bye bye. By the way, do you, from time to time, go back and visit your colleagues at the times?
 
 [00:25:21] Phillip H. Krapf:  
-No, I haven't. I haven't. When I first retired, I did. I was. I felt like I had been kind of thrown out of the family. When you leave a when you leave a job like that, a place like that, you better know who you are, and because it's almost like a it's almost like a death in the family. All of a sudden, you find out you are no longer part of that family, and I admit I missed it, and I went back a couple of times, but I don't go back anymore. I haven't been back for, oh, let's see, probably almost four years.
+No, I haven't. I haven't. When I first retired, I did. I was. I felt like I had been kind of thrown out of the family. When you leave a job like that, a place like that, you better know who you are, and because it's almost like a death in the family. All of a sudden, you find out you are no longer part of that family, and I admit I missed it, and I went back a couple of times, but I don't go back anymore. I haven't been back for, oh, let's see, probably almost four years.
 
 [00:25:50] Art Bell:  
 Phillip, a lot of times it is like a death in the family when people retire, particularly from that kind of a job. Right, it's they die. I mean, they just sort of roll over and die. Right, thankfully that has not happened to you, obviously.
@@ -554,7 +554,7 @@ They're in. They're down in the San Diego area.
 Well, I have a publisher as well, and I wrote a book. And my experience was, publishers are really neat people, but they lay a lot of pressure on you to go out and do things like book signing, radio interviews, like the one you're doing now, television. It'll go on and on and on and on. And I take it that is what's occurring to you.
 
 [00:42:30] Phillip H. Krapf:  
-They are not putting. They're very good. Hay House is really very very good. They are not putting any pressure on me at all. I feel an obligation. I've taken on the I've taken on the chore. I feel I have an obligation to follow through, to you know as much as I can. There are some things that there's some things that I probably won't do. I've been so far invited to do some speaking. I've never given a speech before, quite frankly. Quite frankly, it scares me. I'd probably.
+They are not putting. They're very good. Hay House is really very very good. They are not putting any pressure on me at all. I feel an obligation. I've taken on the chore. I feel I have an obligation to follow through, to you know as much as I can. There are some things that there's some things that I probably won't do. I've been so far invited to do some speaking. I've never given a speech before, quite frankly. Quite frankly, it scares me. I'd probably.
 
 [00:43:10] Art Bell:  
 You know what? It scares me too. Scares the hell out of me. As a matter of fact, I'm in my little cubbyhole. I'm in my little world, and for as long as I'm able, you're the only one I'm talking to, Phillip.
@@ -1565,7 +1565,7 @@ Right.
 And I don't have a whole lot of confidence that they are going to handle it well.
 
 [01:49:49] Phillip H. Krapf:  
-Again, that's up to the that's up to the people of Earth. You know, they're to you know they're going to have to iron out their differences because the undesirable, the darker elements, the these people value character. There are people on this Earth, as I say, it's a very very diverse species who don't have any character. People are going to oppose this. I was told. I thought that. Well, who's going to oppose something like this? People who have power bases to lose, who don't want this.
+Again, that's up to the people of Earth. You know, they're to you know they're going to have to iron out their differences because the undesirable, the darker elements, the these people value character. There are people on this Earth, as I say, it's a very very diverse species who don't have any character. People are going to oppose this. I was told. I thought that. Well, who's going to oppose something like this? People who have power bases to lose, who don't want this.
 
 [01:50:24] Art Bell:  
 Well, if character counts and the people who have power are not going to want to give it up, then the first to be vaporized would be President Clinton.

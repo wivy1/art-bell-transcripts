@@ -308,7 +308,7 @@ To me. So the truck driver says, "Hey man, give him a break."
 All right, we don't have much time here, so.
 
 [00:27:49] Caller 2 (Russ):  
-So anyhow, so the only thing that I ended up get, the only thing, this is how it ended up happening that I didn't get killed. I think, I have highway pegs on my, on my chopper, and those are things that the guys, you know, you put your leg, you put your feet on.
+So anyhow, so the only thing that I ended up get, the only thing, this is how it ended up happening that I didn't get killed. I think, I have highway pegs on my chopper, and those are things that the guys, you know, you put your leg, you put your feet on.
 
 [00:28:03] Art Bell:  
 Yep.
@@ -1269,7 +1269,7 @@ Yes. In August of 2000, I launched a website called gotpsi.com, in which we have
 All right, again, that's GotPsi. That's G O T P S I, right? Right.
 
 [01:29:22] Dean Radin:  
-It's a, it's a takeoff on the Got Milk campaign.
+It's a takeoff on the Got Milk campaign.
 
 [01:29:25] Art Bell:  
 Got psi. GotPsi.
@@ -1425,7 +1425,7 @@ And so as we just learned recently from the 9/11 Commission that it looks like s
 Right.
 
 [01:36:44] Dean Radin:  
-And I mean, this is all high speculation, of course. But I'm wondering whether some aspect of many people somehow got that, and they were sensing that something bad was coming up. So one of the implications of this is, in the in the Global Consciousness Project, we saw an effect that a couple of hours before the events unfolded. It's sort of interesting, but a couple hours may not be enough time for anybody to do anything about it. Now, with this, we're using human beings in a sense, not as random number generators, but as detectors of something.
+And I mean, this is all high speculation, of course. But I'm wondering whether some aspect of many people somehow got that, and they were sensing that something bad was coming up. So one of the implications of this is, in the Global Consciousness Project, we saw an effect that a couple of hours before the events unfolded. It's sort of interesting, but a couple hours may not be enough time for anybody to do anything about it. Now, with this, we're using human beings in a sense, not as random number generators, but as detectors of something.
 
 [01:37:21] Art Bell:  
 Right.
@@ -1595,7 +1595,7 @@ We can see well what's bigger: a natural disaster, an act of terrorism, a day of
 Really?
 
 [01:45:44] Dean Radin:  
-Yeah, celebrations, meditations, turning of the of the new year, that's where most of the stuff happens.
+Yeah, celebrations, meditations, turning of the new year, that's where most of the stuff happens.
 
 [01:45:55] Art Bell:  
 Positive stuff.
@@ -1673,7 +1673,7 @@ And they do produce better results in laboratory tests.
 Oh, really?
 
 [01:53:43] Dean Radin:  
-And I mean, but we don't need to go as far as hallucinogenic drugs. Just dream state experiments do better typically than waking state. So, I mean, what all of the all of the research suggests is that the last thing that you want to do for a psychic experiment is ordinary state conscious report.
+And I mean, but we don't need to go as far as hallucinogenic drugs. Just dream state experiments do better typically than waking state. So, I mean, what all of the research suggests is that the last thing that you want to do for a psychic experiment is ordinary state conscious report.
 
 [01:54:05] Art Bell:  
 Right.
@@ -2085,7 +2085,7 @@ Yeah, I mean it just it sort of goes away, and you know it didn't pan out, or so
 You're making a good point. So there could be a parallel effort.
 
 [02:21:50] Dean Radin:  
-There may well be. I have no idea, but I don't see why not. It's easy to do, and I've since I've worked in classified programs, and I see that there is a value for doing that. Sometimes you just you just have to make it not publicly known.
+There may well be. I have no idea, but I don't see why not. It's easy to do, and I've since I've worked in classified programs, and I see that there is a value for doing that. Sometimes you just have to make it not publicly known.
 
 [02:22:06] Art Bell:  
 Well, if they were doing that, there would be at the very least very close surveillance of what you're doing. Have you had any signs that you may have been surveilled?

@@ -678,7 +678,7 @@ Well, and I don't think a lot of what we're going to be talking about is logical
 When you say there've been developments in physics and other sciences and areas, did you mean to say that confirm things that you learned?
 
 [01:01:18] Robert D. Miles:  
-Exactly. Yeah, things that I've learned and things that that were told to me, and things that you know people are experiencing out there. Things that to a to a primitive level society, and I would call Earth that because we haven't even yet reached the point where we can contain and control the energies of our own natural resources, let alone the sun. And these people are are from a class three civilization, which has the power to harness billions of suns.
+Exactly. Yeah, things that I've learned and things that that were told to me, and things that you know people are experiencing out there. Things that to a primitive level society, and I would call Earth that because we haven't even yet reached the point where we can contain and control the energies of our own natural resources, let alone the sun. And these people are are from a class three civilization, which has the power to harness billions of suns.
 
 [01:01:53] Art Bell:  
 Now, the the class zero to class three civilization thing, as you're well aware, is from Dr. Michio Kaku, who I'm going to have, by the way, back on the 19th, I think. But I'm sure that's where you're drawing this general generality.
@@ -1209,7 +1209,7 @@ That's a very good place to hold everybody up. So relax, Robert. You're doing fi
 Wanna take a ride? Well, call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:27:07] Art Bell:  
-You are on a ride with Robert D. Miles, one he took not too long ago, and you're going to get the briefing in detail coming up. By the way, tomorrow night, indeed, one caller toward the end of the hour was correct. Major Ed Dames is going to be here, affectionately known as Doctor Doom. Pretty rough stuff. So if you have a if you have a hard time handling the kind of thing that Doctor Doom does, you're not going to want to listen to that program for the rest of you. See you tomorrow night, huh? Once again, Robert D. Miles. Robert, I want to just very quickly pick up on a detail. Adriana from Paso Robles, California. Fast blast me. We have this computer thing they can do on the website, sending me messages. I need to ask this question: If he was sleeping when she came, now you did say actually you were awake, but here's the presumption: If you were sleeping or near sleep or just up from sleep when she came, were you transported to New York and LaGuardia in your sleeping attire or what?
+You are on a ride with Robert D. Miles, one he took not too long ago, and you're going to get the briefing in detail coming up. By the way, tomorrow night, indeed, one caller toward the end of the hour was correct. Major Ed Dames is going to be here, affectionately known as Doctor Doom. Pretty rough stuff. So if you have a hard time handling the kind of thing that Doctor Doom does, you're not going to want to listen to that program for the rest of you. See you tomorrow night, huh? Once again, Robert D. Miles. Robert, I want to just very quickly pick up on a detail. Adriana from Paso Robles, California. Fast blast me. We have this computer thing they can do on the website, sending me messages. I need to ask this question: If he was sleeping when she came, now you did say actually you were awake, but here's the presumption: If you were sleeping or near sleep or just up from sleep when she came, were you transported to New York and LaGuardia in your sleeping attire or what?
 
 [01:28:13] Robert D. Miles:  
 Well, actually, I, you know, I'm thinking that I had clothes on, my sleeping attire. You know, frankly, I sleep in the nude, So I had, I didn't have pajamas, and and.
@@ -1437,7 +1437,7 @@ Yeah,
 Then everybody else goes home to do something else.
 
 [01:40:11] Art Bell:  
-Yep, cut off the cut off the head of the snake.
+Yep, cut off the head of the snake.
 
 [01:40:13] Robert D. Miles:  
 Exactly,
@@ -1722,7 +1722,7 @@ And his the minute that he had developed the World Game model in Lincoln, Nebras
 Now you see, I didn't know about that. I mean, other than Bucky Ball Soup or something, I don't know what what he did that leaves us with evidence that all of this technology to improve everything existed then or now or ever. How do we know that?
 
 [02:02:48] Robert D. Miles:  
-Well, basically, I would invite you to study a little bit about Bucky Fuller. You know, the geodesic dome was just one of his structures, but he went on to say that the basic cause of the shortages and those kind of things was the transportation and and collection centers that were put in. You know, I mean, just look at the what our government does on the whole food supply thing with in regard to paying for not planting and for you know creation of you know how many tons of oranges do they dispose of every year to keep the price levels and and all those different things. But really, there's a there's a much greater issue here.
+Well, basically, I would invite you to study a little bit about Bucky Fuller. You know, the geodesic dome was just one of his structures, but he went on to say that the basic cause of the shortages and those kind of things was the transportation and and collection centers that were put in. You know, I mean, just look at the what our government does on the whole food supply thing with in regard to paying for not planting and for you know creation of you know how many tons of oranges do they dispose of every year to keep the price levels and and all those different things. But really, there's a much greater issue here.
 
 [02:03:34] Art Bell:  
 And that is?
@@ -1961,7 +1961,7 @@ Yeah,
 All right. Yeah, I'll give you. I'll give you this. I'll give you this, Robert. Listen, gold is, and every human I think can relate to this. I don't consider myself gold crazy, but but when you hold a gold coin in your hand, or you hold us a solid gold chunk in your hand. There's something that can't even be explained about the reaction that human beings have to that. It is like there's some ancient, buried something about gold that puts it in a separate category. You can hold gold and it feels ooh so special. So there is that.
 
 [02:17:36] Robert D. Miles:  
-Yeah, and I and I invite your listeners to you know do some research that's being done you know like by Hal Puthoff and by other individuals on on the power of this monoatomic gold and and the fact that it's been used in ancient civilizations down since recorded time, and we as individuals you know have a requirement for gold within our system to be able to help make, if you would, the vibrational leap into some of these other dimensions, and a lot of this information I think will be forthcoming in the future because science is working on it now. The quantum physicists are dealing with it, you know, on a on a day to day basis, and they're discovering that it has amazing properties.
+Yeah, and I and I invite your listeners to you know do some research that's being done you know like by Hal Puthoff and by other individuals on on the power of this monoatomic gold and and the fact that it's been used in ancient civilizations down since recorded time, and we as individuals you know have a requirement for gold within our system to be able to help make, if you would, the vibrational leap into some of these other dimensions, and a lot of this information I think will be forthcoming in the future because science is working on it now. The quantum physicists are dealing with it, you know, on a day to day basis, and they're discovering that it has amazing properties.
 
 [02:18:32] Art Bell:  
 Well, again, Robert, at the beginning of the program, I spent a lot of time on you because I knew what you were going to say was going to go pretty far out on a limb, and you know, to go that far out on a little limb, you got to be sure you got a big limb behind you, and so you had a pretty straight-on early life, nothing crazy, nothing whack. But this thing is so far out of left field to happen to you, or to anybody, for that matter. I just I felt like I had to establish that base before you went off, and even with having done that, it's still pretty out there. But you think you met the people that Zecharia Sitchin has always talked about?
@@ -2467,7 +2467,7 @@ Well,
 There's a lot of good.
 
 [02:44:40] Art Bell:  
-In fact, there is an there is an argument, Robert, that you're going to have to deal with, and the fact is that it's brutal. But if if you were to have a movie in which the central message had no threat in it, the central message only had the world can be full of peace and love and cooperation and all of this can replace wars and killing and the strife that humanity goes through. That movie wouldn't get to first base, baby. It wouldn't get to first base.
+In fact, there is an argument, Robert, that you're going to have to deal with, and the fact is that it's brutal. But if if you were to have a movie in which the central message had no threat in it, the central message only had the world can be full of peace and love and cooperation and all of this can replace wars and killing and the strife that humanity goes through. That movie wouldn't get to first base, baby. It wouldn't get to first base.
 
 [02:45:11] Robert D. Miles:  
 I agree with you, and there's definitely a threat. Threat is the Federation, and the threat is the catastrophe that faces planet Earth.

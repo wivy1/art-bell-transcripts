@@ -461,7 +461,7 @@ But the point is, in terms of built-in methods, it isn't that there isn't any of
 Well as you pointed out john John is certainly good-hearted, and I'm sure he feels like he's been struck on the head by lightning here. In your opinion, will this further? Could this endanger his academic standing, or is that now fairly well settled, despite what Nova may do?
 
 [01:05:54] Budd Hopkins:  
-Oh no, I think that Nova is attempting thing to... Don't forget, the basic evils that they present on the program are myself and John Mack. I mean, we are the ones who have brought this all all about. We are the ones who put this in the heads of totally innocent people. And in fact, it it what what really emerges is that there's two classes of people: are dealing with charlatans, that's John Mack and myself, and mentally ill people, which are the other piece. Gonna be you, June? Yeah, it would be John. That's exactly the way it boils down. If you read of this of this really, I think, totally dishonest program. Sorry, well, they're out to they're out to harm John as as deeply and and wound him as harshly as they possibly can, and to do the same to me, and to do the same, of course, to the abductee.
+Oh no, I think that Nova is attempting thing to... Don't forget, the basic evils that they present on the program are myself and John Mack. I mean, we are the ones who have brought this all all about. We are the ones who put this in the heads of totally innocent people. And in fact, it it what what really emerges is that there's two classes of people: are dealing with charlatans, that's John Mack and myself, and mentally ill people, which are the other piece. Gonna be you, June? Yeah, it would be John. That's exactly the way it boils down. If you read of this of this really, I think, totally dishonest program. Sorry, well, they're out to harm John as as deeply and and wound him as harshly as they possibly can, and to do the same to me, and to do the same, of course, to the abductee.
 
 [01:07:01] Art Bell:  
 So, in a sense, John's mistake is going to be mixed in in a careful blend with Budd Hopkins.
@@ -536,7 +536,7 @@ We thought well over a week ago. Not because they sent us any, but copies. We ha
 I see.
 
 [01:11:58] Caller 2 (Tim):  
-And to John, I'm really intrigued. I've never experienced anything like what you have gone through. However, I don't doubt it in any way. I think that a lot of people experience this. But how personally, how does your family deal with it? How do you deal with your friends? I mean, is is it a topic of discussion on a on a relatively normal basis in your life, or is it something that it was was hard for you to come out with? And always come here. Thanks, Art.
+And to John, I'm really intrigued. I've never experienced anything like what you have gone through. However, I don't doubt it in any way. I think that a lot of people experience this. But how personally, how does your family deal with it? How do you deal with your friends? I mean, is is it a topic of discussion on a relatively normal basis in your life, or is it something that it was was hard for you to come out with? And always come here. Thanks, Art.
 
 [01:12:26] John Velez:  
 Yes, sure. It's. I would imagine it's the same kind of a thing for a rape victim to come forward, or you know something similar. Is that the only thing I could compare it to? And as far as dealing with friends and family coming forward publicly, kind of put an end to my choice to as to who I talk, I talked to or told about it, or who I didn't. I'm kind of out there now. I have nothing to hide. I use my real name. I don't hide behind dots or anything.
@@ -719,7 +719,7 @@ And you could see the aftershocks just flying. There were four magnitude sixes, 
 Holy mackerel! How many?
 
 [01:25:50] Charles Watson:  
-476 magnitude four or greater. There were 26 magnitude five. The people on the ground said the ground was a constant motion. It was near chaos, chaos, or panic on this little island called Biak, which was which took the brunt of the of the jolt. And the surrounding island of New Guinea was just wiped out. There's tsunami heights are 10 meters tall. That's about 33 feet.
+476 magnitude four or greater. There were 26 magnitude five. The people on the ground said the ground was a constant motion. It was near chaos, chaos, or panic on this little island called Biak, which was which took the brunt of the jolt. And the surrounding island of New Guinea was just wiped out. There's tsunami heights are 10 meters tall. That's about 33 feet.
 
 [01:26:20] Art Bell:  
 Oh my God!
@@ -767,7 +767,7 @@ Right.
 7.5 is a major earthquake.
 
 [01:28:14] Charles Watson:  
-Yeah, they had a tsunami also. It surged up on shore and it took out a little fishing port. But it was in another remote region. It was centered off the coast. And so the actual tremors didn't cause any damage, but it was just a tsunami, and it was a localized tsunami. So it was it was actually a mild quake as far as the damage goes. But the amount of energy release was up in the in the mid seven, seven point five, according to Harvard Geophysical, which I tend to use theirs in comparison to the University of Tokyo and the USGS. Those three. The French are kind of strange when they produce their moment magnitudes, and I kind of stick with Harvard.
+Yeah, they had a tsunami also. It surged up on shore and it took out a little fishing port. But it was in another remote region. It was centered off the coast. And so the actual tremors didn't cause any damage, but it was just a tsunami, and it was a localized tsunami. So it was it was actually a mild quake as far as the damage goes. But the amount of energy release was up in the mid seven, seven point five, according to Harvard Geophysical, which I tend to use theirs in comparison to the University of Tokyo and the USGS. Those three. The French are kind of strange when they produce their moment magnitudes, and I kind of stick with Harvard.
 
 [01:29:03] Art Bell:  
 All right. When Gordon Michael Scallion says the following, that I'm quite confident that in late April, as late as May 10th, we will see, referring to the West Coast, not earthquakes, not just earthquakes. His words, but tectonic plate movement. What does that mean?
@@ -889,7 +889,7 @@ He just got off a set from Encounters, I believe. What he said, and somebody, yo
 I remember that program.
 
 [01:35:55] Charles Watson:  
-Yeah. And he and somebody said, "Have you seen that?" And they handed him my newsletter, and which is what it is. It's a it's a collection of seismic of maps showing the epicenters for different regions around the country, and it's got a world map and so on and so forth. It's really comprehensive. But Gordon just said, "This is great. I got to call this guy and you know what that was about." Is
+Yeah. And he and somebody said, "Have you seen that?" And they handed him my newsletter, and which is what it is. It's a collection of seismic of maps showing the epicenters for different regions around the country, and it's got a world map and so on and so forth. It's really comprehensive. But Gordon just said, "This is great. I got to call this guy and you know what that was about." Is
 
 [01:36:19] Art Bell:  
 Well, he's a smart cookie. Well, I mean, in more ways than one, he's a very smart cookie. So I'm not surprised that he called you. I did the same thing. I was so impressed with the I guess down to earth way you present this information when a quake occurs.
@@ -931,7 +931,7 @@ No, it's
 The Krakatoa of California.
 
 [01:39:13] Charles Watson:  
-It's called. It was called the. It's the Long Valley Caldera. It's an active volcano. The Long Valley tuff is a, it's a or tuff or ashfall is it's a marker horizon throughout geologic time. What happened seven hundred thousand years ago to New Jersey? It's kind of like Mount St. Helens, but in a much more big way. It just it it blew its top, and if you ever go to Mammoth, you'll see that Long Valley is a circular thing. It's a basin about 11 miles across and it sits on top right on right next to the Sierra Nevada. So it's very spectacular. Devils Postpile there, Yosemite's Mount Spies. We've got a couple ski resorts there. I mean it's a beautiful place and but it's also very tectonically and volcanically active. And so because it's got the hot the magma that's not too far down, it's about seven kilometers, eight kilometers, and it's kind of just sitting there. It's not doing anything. It's you might say that it's moving upwards, but it's going so slow that it's not it's not really doing much. But that's the heat engine, and so you've got all this hot water that's circulating around. And sometimes that hot water will will burst through cracks. and cause little microfractures. They happen, and sometimes you even get a little bit of diking or magma diking, and that also causes some earthquakes. So what they had was a flurry of oh, two hundred and seventy something quakes, magnitudes greater than plus one, okay? And there were five three point oh's, and I think just this last week there's been a couple more three point oh's.
+It's called. It was called the. It's the Long Valley Caldera. It's an active volcano. The Long Valley tuff is a, it's a or tuff or ashfall is it's a marker horizon throughout geologic time. What happened seven hundred thousand years ago to New Jersey? It's kind of like Mount St. Helens, but in a much more big way. It just it it blew its top, and if you ever go to Mammoth, you'll see that Long Valley is a circular thing. It's a basin about 11 miles across and it sits on top right on right next to the Sierra Nevada. So it's very spectacular. Devils Postpile there, Yosemite's Mount Spies. We've got a couple ski resorts there. I mean it's a beautiful place and but it's also very tectonically and volcanically active. And so because it's got the hot the magma that's not too far down, it's about seven kilometers, eight kilometers, and it's kind of just sitting there. It's not doing anything. It's you might say that it's moving upwards, but it's going so slow that it's not really doing much. But that's the heat engine, and so you've got all this hot water that's circulating around. And sometimes that hot water will will burst through cracks. and cause little microfractures. They happen, and sometimes you even get a little bit of diking or magma diking, and that also causes some earthquakes. So what they had was a flurry of oh, two hundred and seventy something quakes, magnitudes greater than plus one, okay? And there were five three point oh's, and I think just this last week there's been a couple more three point oh's.
 
 [01:40:56] Art Bell:  
 So what would let me stop you and ask you? Right, if this event that occurred seven hundred thousand years ago, mind blowing time, were to occur today, what would that do?
@@ -1003,7 +1003,7 @@ Oh yeah, oh yeah, really exhilarating.
 Well, I'll tell you the one story of my involvement in an earthquake. I lived on the island of Oahu for better part of the decade, Charles, and I worked for a radio station there, KSBK in Naha, Okinawa, and we were way up in a. I worked for a Japanese company, and my boss was Japanese, and I worked way up in a tall building in Naha, Okinawa, which is south of Japan, south a little west of Japan, and east of China, and is in, of course, directly in the Ring of Fire. And one day I was on the air, and we had this these old RCA ribbon microphones that were suspended from the ceiling by wires, a tripod of wires, and the microphone would come right down in front of you. And one day, right in the middle of my program, we had a most serious earthquake. I mean, the building was going back and forth and back and forth, and this microphone went from in front of me, banged up against the wall. I mean, an impossible thing, and took a swing back toward me. Fortunately, I ducked so it wouldn't knock out all my front teeth, and I hit the floor. And the building was rolling, and I thought she was going to come down on top of me. It was one of the most terrifying events in my whole life. I had never felt so helpless and utterly in the hand of God. I mean, it was just like if this keeps going, it's all over, and I knew it.
 
 [01:45:37] Charles Watson:  
-Yeah, yeah. And if you're in a in a building or you have things around you that can fall, that can be really scary. I mean, these things can can take you out.
+Yeah, yeah. And if you're in a building or you have things around you that can fall, that can be really scary. I mean, these things can can take you out.
 
 [01:45:48] Art Bell:  
 Really scary. Understates what I felt. Now, to you, you study it. If you're in the middle of it, it's the word you use is exhilarating.
@@ -1098,7 +1098,7 @@ Oh,
 Well,
 
 [01:53:39] Charles Watson:  
-The newsletter is actually the companion to the fax alert. Okay, is the fax alert is just to tell you that it happened, right? And the newsletter is to explain it, right? And then the newsletter is he goes into more depth. It's after a little bit more information has come down the pipe, and then the government will issue something three or four months later. okay. After they've analyzed it to death and they've got all the numbers down and blah blah blah, they can still finally release. You know what they say? Okay, here's the earthquake happened back in August. And perhaps that's not fast enough. We work in a basis. We work in a time scale that we want to know what happened yesterday. CNN News. You know, the we just work in a in a frame that if an earthquake happens in Greece, that we want to know about it.
+The newsletter is actually the companion to the fax alert. Okay, is the fax alert is just to tell you that it happened, right? And the newsletter is to explain it, right? And then the newsletter is he goes into more depth. It's after a little bit more information has come down the pipe, and then the government will issue something three or four months later. okay. After they've analyzed it to death and they've got all the numbers down and blah blah blah, they can still finally release. You know what they say? Okay, here's the earthquake happened back in August. And perhaps that's not fast enough. We work in a basis. We work in a time scale that we want to know what happened yesterday. CNN News. You know, the we just work in a frame that if an earthquake happens in Greece, that we want to know about it.
 
 [01:54:27] Art Bell:  
 How many How many Newspapers do you write for?
@@ -1134,7 +1134,7 @@ Yeah.
 That I can seem to understand what it is you're saying.
 
 [01:55:57] Charles Watson:  
-Well, it's a it's a hard science because there's a lot of physics and a lot of information that can be potentially scary to a lot of people, and yet when you look at it happening as frequently as it does on the planet as a whole, it makes it seem a little less terrifying.
+Well, it's a hard science because there's a lot of physics and a lot of information that can be potentially scary to a lot of people, and yet when you look at it happening as frequently as it does on the planet as a whole, it makes it seem a little less terrifying.
 
 [01:56:13] Art Bell:  
 Okay. Well, let's see if we can make less terrifying what Gordon says is coming.
@@ -1416,7 +1416,7 @@ Oh, I'm in Montgomery, Alabama.
 All right. Got a question?
 
 [02:13:02] Caller 4:  
-Yeah, I was wanting to ask him about a there's a supposedly I heard that there's a fault line right along the part of Alabama to the to the west of it that I was wondering about whether there's any. I heard that there was going to be some action.
+Yeah, I was wanting to ask him about a there's a supposedly I heard that there's a fault line right along the part of Alabama to the west of it that I was wondering about whether there's any. I heard that there was going to be some action.
 
 [02:13:20] Art Bell:  
 No, no, it's a good it's a good question. We concentrate so heavily on the Ring of Fire, Charles, that we may not, for example, in the middle part of the country, there is this horrible little possibility that we'll talk about, and then and then his question about Alabama-it's an unlikely place. Could it be?
@@ -1557,7 +1557,7 @@ Right.
 All right. Well, when he says timeline, I'm not exactly sure what he means. Timeline for what, sir?
 
 [02:19:58] Caller 5:  
-I'm sorry for the for the things. I'd heard. I think Gordon Michael Scallion had talked on a local radio show here once before, and I was curious about the geography affected in the United States and the timeline. Is is it 1996, Is there now between ninety?
+I'm sorry for the things. I'd heard. I think Gordon Michael Scallion had talked on a local radio show here once before, and I was curious about the geography affected in the United States and the timeline. Is is it 1996, Is there now between ninety?
 
 [02:20:18] Art Bell:  
 All right. Well, I can answer in terms of what Gordon is saying. Gordon earlier today left a message for me. If you wish to embrace this information, that in late April through May tenth, Gordon's words, we will see not just quakes but tectonic plate movement. Now, he apparently meant very serious tectonic plate movement. So, that's the timeline Gordon's talking about. Does that help you?
@@ -1611,7 +1611,7 @@ He's become very personal.
 Yeah, he's talked about seeing water flow in underground, seeing ground shaking violently, seeing different colors, seeing newspaper blow by and grabbing it, trying to grab it, trying to look for signs of date, time.
 
 [02:23:22] Charles Watson:  
-That's right. Geologic or geographic regions. He's done a lot of work on how to how to channel this, and so that he's actually a participant in the in the vision, and that he can see what's going on and try. But sometimes, like one of the times he called me, it was it was really taking him over. I mean, it was really causing him some physical distress.
+That's right. Geologic or geographic regions. He's done a lot of work on how to how to channel this, and so that he's actually a participant in the vision, and that he can see what's going on and try. But sometimes, like one of the times he called me, it was it was really taking him over. I mean, it was really causing him some physical distress.
 
 [02:23:49] Art Bell:  
 Yes. Oh, yes.

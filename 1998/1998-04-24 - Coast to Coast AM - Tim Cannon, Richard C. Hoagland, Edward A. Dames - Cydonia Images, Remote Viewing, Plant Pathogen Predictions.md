@@ -1313,7 +1313,7 @@ So I've been sort of a spontaneous remote viewer. I wasn't trained or anything, 
 Ed, then let us ask you about spontaneous remote viewers. Whenever we do a show like this, there are people who call up and say, "I'm a spontaneous remote viewer." Can that really be? Can they really accurately, without the protocols and the disciplines, understand and interpret properly what they're seeing?
 
 [02:22:47] Edward A. Dames:  
-No, not accurately. That can't be done. But spontaneous ESP, of course, everybody has an innate ability, and some people are born naturals. But they still need to they still need to be reined in and have this rigor to become all stars and professionals. With regard to this gentleman's perception, the extrasensory perception about an object in the orbit around Mars, he is correct. If you remember, I mentioned before that the Russians actually hired PSI TECH in 1990 to determine what caused the loss of the Phobos 2 spacecraft, and this was the second in a series of Mars missions.
+No, not accurately. That can't be done. But spontaneous ESP, of course, everybody has an innate ability, and some people are born naturals. But they still need to be reined in and have this rigor to become all stars and professionals. With regard to this gentleman's perception, the extrasensory perception about an object in the orbit around Mars, he is correct. If you remember, I mentioned before that the Russians actually hired PSI TECH in 1990 to determine what caused the loss of the Phobos 2 spacecraft, and this was the second in a series of Mars missions.
 
 [02:23:31] Art Bell:  
 Actually, Ed, there are photographs of a very, very large object approaching that spacecraft just before it went.

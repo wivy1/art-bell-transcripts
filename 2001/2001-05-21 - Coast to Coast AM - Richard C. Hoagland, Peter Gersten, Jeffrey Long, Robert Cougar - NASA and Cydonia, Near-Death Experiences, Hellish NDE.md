@@ -1741,7 +1741,7 @@ And I would like to reiterate about some NDE stuff that I've experienced myself.
 You sawed off four of your fingers.
 
 [02:27:50] Caller 4 (Todd):  
-Yeah, and while that was going through the through the blade of the saw, I was behind my body, and I saw it happen. But I was in such I felt such peace, such peace that it blew my mind. I was I wasn't freaking out about it because everything was was relative to what I saw.
+Yeah, and while that was going through the blade of the saw, I was behind my body, and I saw it happen. But I was in such I felt such peace, such peace that it blew my mind. I was I wasn't freaking out about it because everything was was relative to what I saw.
 
 [02:28:10] Art Bell:  
 Well, you probably were in shock.

@@ -1022,7 +1022,7 @@ It's of this use. It makes us much. It forces us, or at least induces us, to be 
 All right. Maybe I can put it this way. Maybe this will give some out there hope. You appear to be saying, for the collective unconscious, there is no hope, but there is hope for an individual. Is that fair?
 
 [02:03:54] Edward A. Dames:  
-No. Not for the collective unconscious. For the collective for humanity as a group for these large events that have momentum. We're not going to we're not going to escape them. That's why they were for ordained two thousand, three thousand, four thousand years ago.
+No. Not for the collective unconscious. For the collective for humanity as a group for these large events that have momentum. We're not going to escape them. That's why they were for ordained two thousand, three thousand, four thousand years ago.
 
 [02:04:12] Art Bell:  
 All right. But there is hope for the individual.

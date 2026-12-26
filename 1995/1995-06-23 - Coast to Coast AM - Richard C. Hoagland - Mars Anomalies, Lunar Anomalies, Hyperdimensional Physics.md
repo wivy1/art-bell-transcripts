@@ -344,7 +344,7 @@ That is one of the ways in which we apparently have done it. So let me try to be
 Sure, go ahead.
 
 [00:21:14] Richard C. Hoagland:  
-Okay. During that Viking summer, while the landers were on the surface, at the equivalent of Moscow and Mexico City, doing cores and you know surface samples and running atmosphere tests and trying to find little you know Mars bugs in the in the soil, which turned up nothing.
+Okay. During that Viking summer, while the landers were on the surface, at the equivalent of Moscow and Mexico City, doing cores and you know surface samples and running atmosphere tests and trying to find little you know Mars bugs in the soil, which turned up nothing.
 
 Overhead the orbiters were orbiting, you know, very long orbits, 24 hours to take one orbit, closest point thousand miles up, and they took lots and lots of pictures. Over the four years, they probably amassed something like a hundred thousand images of Mars with the TV cameras, taken from orbit and radioed back to Earth to the computers at NASA.
 
@@ -787,7 +787,7 @@ Remember the scene where he's, you know, the theory was Marshal McCloud was brou
 I've seen it.
 
 [00:47:16] Richard C. Hoagland:  
-One of these shows opened up with a line right out of NASA. He's shown at the at the Bronx Zoo, famous zoo up here in New York, standing in front of a beaver cage, and the zoo director is looking at him. He says, "Marshal, we asked you to come over because you know you kind of have experience with these critters out there in the West. We have a problem with our beaver. He's really sad, and we can't get him to eat and can't get him to do anything. And, you know, can you help?"
+One of these shows opened up with a line right out of NASA. He's shown at the Bronx Zoo, famous zoo up here in New York, standing in front of a beaver cage, and the zoo director is looking at him. He says, "Marshal, we asked you to come over because you know you kind of have experience with these critters out there in the West. We have a problem with our beaver. He's really sad, and we can't get him to eat and can't get him to do anything. And, you know, can you help?"
 
 And Dennis stands there, you know, as McCloud, and looks down at the beaver, and you know, kind of twirls his hat, and he says, "Well, I see your problem. You don't have a BB." And the curator says, "What's a BB?" Dennis draws, "You don't have a backup beaver." Know two Noah.
 
@@ -863,7 +863,7 @@ You got it. You got it.
 They're pressurizing tanks. Yep. The radio at that point was off,
 
 [00:50:45] Richard C. Hoagland:  
-Deliberately turned off, so there was no engineering data. Now, in all kinds of other scenarios, and I could spend the rest of the evening or morning discussing all the wonderful ups and downs of the space program, where there's been a failure, a problem, and it's because the engineers have telemetry that they were able to reconstruct the problem, what went wrong, and prevent it in the future. That's the whole idea, you know. You don't keep doing the same dumb thing if you learn from your dumb thing, right? So, I mean, it's like it's like a golden rule in space: never turn off the radio. It's like shooting yourself in the head.
+Deliberately turned off, so there was no engineering data. Now, in all kinds of other scenarios, and I could spend the rest of the evening or morning discussing all the wonderful ups and downs of the space program, where there's been a failure, a problem, and it's because the engineers have telemetry that they were able to reconstruct the problem, what went wrong, and prevent it in the future. That's the whole idea, you know. You don't keep doing the same dumb thing if you learn from your dumb thing, right? So, I mean, it's like a golden rule in space: never turn off the radio. It's like shooting yourself in the head.
 
 [00:51:17] Art Bell:  
 Apparently, not Goldin's rule.
@@ -1193,7 +1193,7 @@ New knowledge is much more dangerous, Art, than cannons or lasers or beam weapon
 And I suppose the destruction or possible destruction of religious institutions, that sort of thing.
 
 [01:12:32] Richard C. Hoagland:  
-Which is the best control of all. If you if you sanction what you're doing in the name of God, that is your divine right, and we're only one step removed from the divine right of kings. Remember, it was very, very just a little while ago, that social Darwinism, basically, you know, acknowledged or tried to justify poor people and people dying on the basis that well God didn't love them and that they weren't fit to live. I mean that's a that's a rather remarkable way to look at human history in recent years. But in fact, it is still with us, and it seems to be taking a resurgence in some quarters in our land, where people are being- well, we won't get into that.
+Which is the best control of all. If you if you sanction what you're doing in the name of God, that is your divine right, and we're only one step removed from the divine right of kings. Remember, it was very, very just a little while ago, that social Darwinism, basically, you know, acknowledged or tried to justify poor people and people dying on the basis that well God didn't love them and that they weren't fit to live. I mean that's a rather remarkable way to look at human history in recent years. But in fact, it is still with us, and it seems to be taking a resurgence in some quarters in our land, where people are being- well, we won't get into that.
 
 [01:13:14] Art Bell:  
 All right. Well, look, Mars is-
@@ -1371,7 +1371,7 @@ They basically caved in and said, "Yeah, mea culpa, mea culpa. We, we, we, we bl
 Oh yes.
 
 [01:24:17] Richard C. Hoagland:  
-They all take care of themselves, so there was no, you know, Barbara Mikulski, who was the senator on the on the House Committee, Science Committee, was steamed. She was furious. She was promising a full up and down investigation. Did you ever hear anything from that investigation?
+They all take care of themselves, so there was no, you know, Barbara Mikulski, who was the senator on the House Committee, Science Committee, was steamed. She was furious. She was promising a full up and down investigation. Did you ever hear anything from that investigation?
 
 [01:24:32] Art Bell:  
 No.
@@ -1472,13 +1472,13 @@ Because this is what I think was done, and I've got a way to prove it. All right
 All right.
 
 [01:29:17] Richard C. Hoagland:  
-I believe that the Hubble was launched with everybody knowing in the in the top echelons there was nothing wrong, and with a deliberate decision to tell everybody that there was something wrong, so that 3 years later, astronauts would have to go up and fix it. You can't launch astronauts in a program as open as NASA without people knowing what they're doing. It's very difficult, all right, because there's so many eyes watching.
+I believe that the Hubble was launched with everybody knowing in the top echelons there was nothing wrong, and with a deliberate decision to tell everybody that there was something wrong, so that 3 years later, astronauts would have to go up and fix it. You can't launch astronauts in a program as open as NASA without people knowing what they're doing. It's very difficult, all right, because there's so many eyes watching.
 
 [01:29:44] Art Bell:  
 You're suggesting they did this to justify the manned
 
 [01:29:47] Richard C. Hoagland:  
-Aspect. To justify the manned visit in December of 1994 of the Hubble telescope by the astronauts, Story Musgrave and the other guys who on the on the Endeavour, basically- not Endeavour- on the- yeah, on, on, on the Endeavour shuttle went up and replaced the instruments you know replaced the the one instrument and put in the COSTAR and all that.
+Aspect. To justify the manned visit in December of 1994 of the Hubble telescope by the astronauts, Story Musgrave and the other guys who on the Endeavour, basically- not Endeavour- on the- yeah, on, on, on the Endeavour shuttle went up and replaced the instruments you know replaced the the one instrument and put in the COSTAR and all that.
 
 [01:30:11] Art Bell:  
 I watched it all, yes.
@@ -1640,7 +1640,7 @@ Well, let me just tell you the facts, and you can draw your own conclusions.
 Sure.
 
 [01:38:18] Richard C. Hoagland:  
-Given that we have figured this scenario out, and given all the intriguing things that don't fit, including the inability to use the laser to even let us know Mars rover is still out there, and, and given the fact that it's inconceivable that Hubble could really have been broken, given that that mirror was the reason for sending it up in the first place, and these are people who pulled so many technical chestnuts out of the fire. I mean NASA, that it just it just boggles the mind that you would make an error that huge when that was what you're supposed to be worrying about.
+Given that we have figured this scenario out, and given all the intriguing things that don't fit, including the inability to use the laser to even let us know Mars rover is still out there, and, and given the fact that it's inconceivable that Hubble could really have been broken, given that that mirror was the reason for sending it up in the first place, and these are people who pulled so many technical chestnuts out of the fire. I mean NASA, that it just boggles the mind that you would make an error that huge when that was what you're supposed to be worrying about.
 
 [01:38:51] Richard C. Hoagland:  
 You begin to add up these inconsistencies, and it gets a little weird.
@@ -1849,7 +1849,7 @@ Than they were designed.
 Exactly. So in other words, we've got good imagery coming back. So what would stop them now from going back and looking at the Cydonia region of Mars?
 
 [01:45:31] Richard C. Hoagland:  
-Well, all right. Remember, from Earth orbit, from Hubble, the face itself is only one pixel. In other words, the Hubble was only used as a, as a catcher's mitt to intercept the laser beam carrying the coded signal back across the solar system from the cameras on Mars Observer in Mars orbit.
+Well, all right. Remember, from Earth orbit, from Hubble, the face itself is only one pixel. In other words, the Hubble was only used as a catcher's mitt to intercept the laser beam carrying the coded signal back across the solar system from the cameras on Mars Observer in Mars orbit.
 
 [01:45:47] Art Bell:  
 Just saying, it doesn't matter. It can't see it that well anyway.
@@ -1857,7 +1857,7 @@ Just saying, it doesn't matter. It can't see it that well anyway.
 [01:45:49] Richard C. Hoagland:  
 Oh no, no, no. It only- it picked up the signal and then they transferred it physically in the computer in the photometer down to Earth.
 
-Now here's something else. When the, when the review panel, the NRL review panel, chaired by Dr. Coffey at NRL, gave its report a few days after the astronauts came back to Earth, he very graciously said, you know, we ought to make one more try to activate that Russian balloon relay experiment because we really didn't do it right. We should have, you know, waited till it got out from behind the sun.
+Now here's something else. When the review panel, the NRL review panel, chaired by Dr. Coffey at NRL, gave its report a few days after the astronauts came back to Earth, he very graciously said, you know, we ought to make one more try to activate that Russian balloon relay experiment because we really didn't do it right. We should have, you know, waited till it got out from behind the sun.
 
 [01:46:17] Richard C. Hoagland:  
 But of course, by then, my bet is that this thing had been deep-sixed in the atmosphere, and that request was basically another little gambit to let people listen to, to give the illusion of openness. But of course there was nothing there to hear because the spacecraft had been deliberately deorbited. In other words, you had a one-month window to secure these pictures.
@@ -2505,7 +2505,7 @@ But remember, the astronauts deliberately were sent to land in the dull places, 
 Right.
 
 [02:17:47] Richard C. Hoagland:  
-I would like to add a couple of images to your BBS from Mars from the from the moon, if you would like to do that.
+I would like to add a couple of images to your BBS from Mars from the moon, if you would like to do that.
 
 [02:17:55] Art Bell:  
 I would love that.
@@ -2731,7 +2731,7 @@ Now the explanation is that when you have silicon and oxygen and oxygen, and met
 I was about to get to that, and that is exactly what you think they-well,
 
 [02:25:13] Richard C. Hoagland:  
-Not only me, but there's also a major NASA study team based at Los Alamos. John Blacic is his name, who proposed in NASA basing studies, paid for by NASA a few years ago, that when NASA eventually decides to go to the moon and build bases there, which they should be doing instead of the space station, by the way, that they be built out of lunar glass because it's cheap, it's abundant, it's available, and with solar energy you could make glass bricks pretty simple. All right, just heat them up, and the and the lunar soil would melt into into glass bricks, and they would be resistant to all kinds of corrosion, and they would be strong in the lunar vacuum because they would not be exposed to water.
+Not only me, but there's also a major NASA study team based at Los Alamos. John Blacic is his name, who proposed in NASA basing studies, paid for by NASA a few years ago, that when NASA eventually decides to go to the moon and build bases there, which they should be doing instead of the space station, by the way, that they be built out of lunar glass because it's cheap, it's abundant, it's available, and with solar energy you could make glass bricks pretty simple. All right, just heat them up, and the lunar soil would melt into into glass bricks, and they would be resistant to all kinds of corrosion, and they would be strong in the lunar vacuum because they would not be exposed to water.
 
 I happen to think that someone anticipated Dr. Blacic's ideas by a few billion years, but that's part of our continuing hypothesis and investigation.
 
@@ -3028,7 +3028,7 @@ That's the model. That's the theory. I don't believe it.
 I tell you what. Your theory is-
 
 [02:44:05] Richard C. Hoagland:  
-Let me let me tell you why I don't believe it. Let's assume we have a time machine. Let's assume we go back only 50 years, and a MiG-21 or a or a F-16 falls out of the sky over the U.S. or Germany.
+Let me let me tell you why I don't believe it. Let's assume we have a time machine. Let's assume we go back only 50 years, and a MiG-21 or a F-16 falls out of the sky over the U.S. or Germany.
 
 [02:44:17] Art Bell:  
 Right?
@@ -3330,7 +3330,7 @@ And they're looking for the cavalry to come over the hill.
 Yep.
 
 [02:58:51] Richard C. Hoagland:  
-So are we going to are we going to help them?
+So are we going to help them?
 
 [02:58:53] Art Bell:  
 I promised. I've got

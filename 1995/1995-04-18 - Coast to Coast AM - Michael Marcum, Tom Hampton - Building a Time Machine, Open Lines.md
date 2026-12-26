@@ -3082,7 +3082,7 @@ All right. Thanks a million. And have them fax me. My fax number is area code 70
 
 We've got a whole bunch of pictures, GIF pictures, and if you've got an IBM-compatible computer, you can get them. We've got them on a bulletin board, and we're increasing. I'm going to send six more photographs up there tomorrow.
 
-Right now, we've got one of myself and my wife, one of just me, one of me in the Air Force 30 years ago. We have a ghost photograph available, and I'm going to, I'm going to be uploading a second ghost photograph in color. By the way, both of these are in color. Tomorrow, there is a color photograph of the studio that I'm broadcasting from right now in my home. Actually, a photograph of it up there. There are two photographs of Mexican UFOs, and this relates to last week's Dreamland program. We had a couple of researchers on who talked about the sightings in Mexico. It's very exciting. So we've got two Mexican photographs up there.
+Right now, we've got one of myself and my wife, one of just me, one of me in the Air Force 30 years ago. We have a ghost photograph available, and I'm going to be uploading a second ghost photograph in color. By the way, both of these are in color. Tomorrow, there is a color photograph of the studio that I'm broadcasting from right now in my home. Actually, a photograph of it up there. There are two photographs of Mexican UFOs, and this relates to last week's Dreamland program. We had a couple of researchers on who talked about the sightings in Mexico. It's very exciting. So we've got two Mexican photographs up there.
 
 We've got the Roswell movie photograph up there, the very controversial one. And as I said, we're going to put a half dozen up more, half dozen more tomorrow. West of the Rockies, you're on the air. Hello.
 
@@ -3335,7 +3335,7 @@ Right. Except I woke up as he went off.
 Oh, that's too bad. You missed a good one.
 
 [02:24:35] Caller 29:  
-Yeah. You know, I was wondering, did you ever think that the space- you know, all the space that they do at NASA has changed what's going on with the earthquakes and the, and the floodings and all that and the pollution? Did I- I always thought that maybe that has a lot to do with the climate change and everything.
+Yeah. You know, I was wondering, did you ever think that the space- you know, all the space that they do at NASA has changed what's going on with the earthquakes and the floodings and all that and the pollution? Did I- I always thought that maybe that has a lot to do with the climate change and everything.
 
 [02:24:58] Art Bell:  
 Well, I had a lady who called up not long ago and thought that every time they fire off the shuttle, it's like firing it off from the center of a balloon. And when the shuttle goes through the balloon, a bunch of stuff blows out before the hole seals up.

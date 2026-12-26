@@ -2568,7 +2568,7 @@ Happy birthday to you. Happy birthday to you. Happy fiftieth birthday to you, Ar
 So you ask? I mean, yeah, I want a photograph of her. Hi there! You're back on the air again.
 
 [02:29:17] Caller 34 (Mike):  
-Yeah, I was just going to say I I just picked up the they just reissued that first album on CD and I went out and got it and there is just a incredibly gorgeous picture of her in the in the sleeve that goes in the CD jacket.
+Yeah, I was just going to say I I just picked up the they just reissued that first album on CD and I went out and got it and there is just a incredibly gorgeous picture of her in the sleeve that goes in the CD jacket.
 
 [02:29:32] Art Bell:  
 Okey dokey.

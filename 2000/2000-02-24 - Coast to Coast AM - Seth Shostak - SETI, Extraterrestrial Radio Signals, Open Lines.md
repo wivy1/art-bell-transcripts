@@ -281,7 +281,7 @@ Well, but the same thing goes for every 400 years. Every 400 years, they have to
 Okay.
 
 [00:26:35] Caller 2:  
-So it's a it's a mathematical thing. It's pure and simple. I don't even understand all those ways that he was trying to figure out how you do that. And I read this in the newspaper. It's you do it because you can only add so many times every four years, and then every hundred years, and then it goes to four hundred since that's when they first did it. And looking back, they say now this year we have to have more time to make it right.
+So it's a mathematical thing. It's pure and simple. I don't even understand all those ways that he was trying to figure out how you do that. And I read this in the newspaper. It's you do it because you can only add so many times every four years, and then every hundred years, and then it goes to four hundred since that's when they first did it. And looking back, they say now this year we have to have more time to make it right.
 
 [00:27:02] Art Bell:  
 Well, any thoughts on what's going to occur on this day? In other words, are computers ready? Will they mess up? Will it be bad for one day? Would they potentially go down and stay down?
@@ -1523,7 +1523,7 @@ And that's you know the distance to the nearest star is on the order of four or 
 All right, then then this question, realistically, at 60 light years from Earth right now, would those transmissions be detectable, realistically?
 
 [01:46:16] Seth Shostak:  
-Well, you'd have to you'd have to work at it. I worked this out actually once, what it would take to pick up the carrier wave from the early I Love Lucy broadcast. Right,
+Well, you'd have to work at it. I worked this out actually once, what it would take to pick up the carrier wave from the early I Love Lucy broadcast. Right,
 
 [01:46:26] Art Bell:  
 Right.
@@ -2225,7 +2225,7 @@ Yes, I can hear you.
 Okay, great. Well, I'm right in the middle of a thunderstorm here, so before I have a Dannion Brinkley experience here, and I'll just say to the gentleman, unless you have ever seen one of those large, black, very quiet, huge things beside you or above you, You will be a believer. You won't know where it's from, but you will definitely believe that it's there, and it's very real.
 
 [02:30:32] Art Bell:  
-All right. Well, listen. I'll back that up. I have seen what she's talking about, Seth. 150 feet above me, defying gravity, floating, massive, blotting out the stars and the moon. I saw that, Seth, personally. Along with my wife, we both stood stood there and watched the damn thing float right above us. Now, could it be our own? Of course, it could be. But if it is, that means that we have technology that, by your by your definition, couldn't be kept secret. I mean, we would have anti-gravitic technology, and I don't see how we could keep that secret.
+All right. Well, listen. I'll back that up. I have seen what she's talking about, Seth. 150 feet above me, defying gravity, floating, massive, blotting out the stars and the moon. I saw that, Seth, personally. Along with my wife, we both stood stood there and watched the damn thing float right above us. Now, could it be our own? Of course, it could be. But if it is, that means that we have technology that, by your definition, couldn't be kept secret. I mean, we would have anti-gravitic technology, and I don't see how we could keep that secret.
 
 [02:31:16] Seth Shostak:  
 Yeah, well, I don't think you'd want to keep it secret. I mean, something like that-you, you, you'd want to let it loose on as many experts as you could, of course.

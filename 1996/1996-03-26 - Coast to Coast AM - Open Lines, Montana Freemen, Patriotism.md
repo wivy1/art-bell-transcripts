@@ -1049,19 +1049,19 @@ And Mr. Schweitzer did in fact pass a bad check written on a phony account here 
 That's what I heard.
 
 [01:23:23] Caller 15:  
-And trying to arrange bond for one of the Freemen here, so they have written at least one check that I know of here in Bozeman, Montana, that was drawn on a on a fraudulent account.
+And trying to arrange bond for one of the Freemen here, so they have written at least one check that I know of here in Bozeman, Montana, that was drawn on a fraudulent account.
 
 [01:23:37] Art Bell:  
 Okay, that's a specific. Beyond that, no driver's licenses, no license plates, no paying federal income tax.
 
 [01:23:47] Caller 15:  
-Well, that's what the check was. There was one of the of the Freemen that live in the county here had been cited on numerous traffic violations. no license plates, like what you say, and fake driver's license or no driver's license or whatsoever, and they did in fact pass a bad check or attempt to post his bond here in this county.
+Well, that's what the check was. There was one of the Freemen that live in the county here had been cited on numerous traffic violations. no license plates, like what you say, and fake driver's license or no driver's license or whatsoever, and they did in fact pass a bad check or attempt to post his bond here in this county.
 
 [01:24:14] Art Bell:  
 Well, what is your attitude about what they're doing? Simple, straightforward. They are breaking the law.
 
 [01:24:22] Caller 15:  
-Well, yes. You know, I feel that everyone has the right to their own views and to voice their views. But when you step out on the on the other side and threaten violence against law enforcement officers or anyone of authority, then that's stepping over over the line.
+Well, yes. You know, I feel that everyone has the right to their own views and to voice their views. But when you step out on the other side and threaten violence against law enforcement officers or anyone of authority, then that's stepping over over the line.
 
 [01:24:44] Art Bell:  
 What makes this so damn touchy is that there are all these militia groups now, and all of these anti-government or even anti-law enforcement organizations that are kind of on the edge. And I'm not talking about the mainline militias now, but groups that might be inclined to come to the aid of these people. And there's always the possibility of a, you know, of a violent confrontation. And it looks to me like the government, the FBI, law enforcement, is going out of their way to try to avoid that. Maybe even too far out of their way. I don't know. I think that we just can't allow this kind of thing to go on. And yet things are very sensitive today. Buildings are blowing up in our country. People are very upset with the government for some good cause. But I just fear what's going to happen, and I think getting out the truth about what's going on here will prevent such a problem.
@@ -1959,7 +1959,7 @@ Pardon?
 How many hundreds of years ago was that law?
 
 [02:13:18] Caller 25 (Jim):  
-Well, I don't know. Who knows? Why don't we go back? You know, ten thousand years to the to the cavemen.
+Well, I don't know. Who knows? Why don't we go back? You know, ten thousand years to the cavemen.
 
 [02:13:23] Caller 24 (Bob):  
 Wait a minute. You're making the case that there's several laws in the United States. There's a
@@ -2397,7 +2397,7 @@ I said this on a radio out here in L.A. I think it's our overwhelming emphasis o
 Leak in the American ship and our wealth. We're the richest nation in the cosmos, and our wealth is going someplace, but it's not going back to the middle class. That we know.
 
 [02:28:06] Caller 25 (Jim):  
-I saw, I saw Steven Spielberg and company out here. What I like to say, extort the citizens of California out of tens of millions of dollars, so he put his, so he put his plan here, so he could put us, put some people to work here. And God knows he doesn't need the money.
+I saw, I saw Steven Spielberg and company out here. What I like to say, extort the citizens of California out of tens of millions of dollars, so he put his plan here, so he could put us, put some people to work here. And God knows he doesn't need the money.
 
 [02:28:23] Caller 24 (Bob):  
 Well, my our point is the patriot.
@@ -2806,13 +2806,13 @@ Yeah. Yeah. No, not not that not that quite that bad. Anyway. Now, Art, well, yo
 How did the barons get there?
 
 [02:43:30] Caller 30 (Chuck):  
-Well, I think they've got the force of the government behind them, and we've allowed our government to get out of hand. There's no doubt. I mean, when we have such a pitiful turnout here in California, that it's really the people's fault. However, when something like what happened down there in Texas, when the when the people were absolutely unqualified, they were murdered. They were absolutely slaughtered.
+Well, I think they've got the force of the government behind them, and we've allowed our government to get out of hand. There's no doubt. I mean, when we have such a pitiful turnout here in California, that it's really the people's fault. However, when something like what happened down there in Texas, when the people were absolutely unqualified, they were murdered. They were absolutely slaughtered.
 
 [02:43:58] Art Bell:  
 Do you equate what occurred in Texas with what is potentially brewing in Montana?
 
 [02:44:04] Caller 30 (Chuck):  
-I don't know. I don't know. All I know is they were murdered down in Texas, and what I do know is that no one answered for that, and there's still innocent people in jail, and I think that we've really got to make sure in this country that the people that we elect and hold power, regardless of where they are, and you know, that includes a president. If they break the law, they must answer to it also, or we live in a in a tyranny instead of instead of a republic.
+I don't know. I don't know. All I know is they were murdered down in Texas, and what I do know is that no one answered for that, and there's still innocent people in jail, and I think that we've really got to make sure in this country that the people that we elect and hold power, regardless of where they are, and you know, that includes a president. If they break the law, they must answer to it also, or we live in a tyranny instead of instead of a republic.
 
 [02:44:36] Art Bell:  
 Listen, Chuck, we're out of time. The show is over, so Chuck from Del Mar, right, Chuck?

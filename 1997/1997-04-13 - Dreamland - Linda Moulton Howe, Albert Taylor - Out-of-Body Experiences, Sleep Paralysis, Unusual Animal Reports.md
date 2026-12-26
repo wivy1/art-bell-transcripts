@@ -194,7 +194,7 @@ That's what I. That's what I believe. You know, regarding this, everybody's expe
 Soul. So, how do you define? Should I even ask? How do you define the soul? What is the soul?
 
 [00:38:40] Albert Taylor:  
-Well, I believe, you know, that's a great question. You know, in the in the Bible, I believe it says that we are created in God's own image. Well, I don't think that that really refers to the humanoid-looking body, you know, two arms, two legs. I believe that God, and through a lot of experiences that I've had, God is the light or source of light, and I believe that a spark of that light is-that's what we are-and I believe that spark is our soul.
+Well, I believe, you know, that's a great question. You know, in the Bible, I believe it says that we are created in God's own image. Well, I don't think that that really refers to the humanoid-looking body, you know, two arms, two legs. I believe that God, and through a lot of experiences that I've had, God is the light or source of light, and I believe that a spark of that light is-that's what we are-and I believe that spark is our soul.
 
 [00:39:07] Art Bell:  
 So then, God's image may be consciousness.
@@ -331,7 +331,7 @@ In the beginning, it was very very difficult for me to look at this entity becau
 Do you see it as a full physical entity?
 
 [00:45:51] Albert Taylor:  
-Definitely. And not only do you see it, I've been able to touch it, and that's what really amazes me is that it feels like a person. And I know that it's a it's a nonphysical entity, but I run my hands constantly up and down the shoulders, feeling the face, the whole thing, and it feels just like a person, and communicates just like a person.
+Definitely. And not only do you see it, I've been able to touch it, and that's what really amazes me is that it feels like a person. And I know that it's a nonphysical entity, but I run my hands constantly up and down the shoulders, feeling the face, the whole thing, and it feels just like a person, and communicates just like a person.
 
 [00:46:12] Art Bell:  
 All right. Okay. Here I am mixed up about something. Again, I go back to the portion I read about flying. There, you were obviously in the physical world. I mean, you were seeing homes and power poles and all the rest of it. I mean, you were just flying over the regular world,
@@ -1067,7 +1067,7 @@ I mean, an out of body experience is something you're aware of. Dreams happen al
 So, wouldn't they counteract?
 
 [01:42:03] Albert Taylor:  
-That's a good question because this is how I kind of have a little chart that I show in my classes. And when you have a fully consciously controlled out of body experience, generally you are one—100% lucid and aware of what's going on. But not everyone is going to have that capability. Some people are not are going to be semi conscious. Some people will be in a in a light dream state where the dream seems very very vivid, and some people will barely remember their dreams. When you achieve an altered state, sometimes and like I said, when you go on the alt and an altered state or the astral plane, you create things to visualize. So if you're dreaming or thinking about something, it will contaminate. That's what I call it. Contaminate your OBE experience. So yes, you can be in, you can be out of body and create an environment to perceive and interact with. But it could just be self-created, and you could be-if you're not lucid-you'll be in a dream state and just go along with the flow.
+That's a good question because this is how I kind of have a little chart that I show in my classes. And when you have a fully consciously controlled out of body experience, generally you are one—100% lucid and aware of what's going on. But not everyone is going to have that capability. Some people are not are going to be semi conscious. Some people will be in a light dream state where the dream seems very very vivid, and some people will barely remember their dreams. When you achieve an altered state, sometimes and like I said, when you go on the alt and an altered state or the astral plane, you create things to visualize. So if you're dreaming or thinking about something, it will contaminate. That's what I call it. Contaminate your OBE experience. So yes, you can be in, you can be out of body and create an environment to perceive and interact with. But it could just be self-created, and you could be-if you're not lucid-you'll be in a dream state and just go along with the flow.
 
 [01:43:01] Caller 3:  
 Because I feel I am very close to that point.

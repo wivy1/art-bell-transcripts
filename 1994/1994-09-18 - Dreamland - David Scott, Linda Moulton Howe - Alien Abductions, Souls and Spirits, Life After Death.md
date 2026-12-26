@@ -160,7 +160,7 @@ Well, "Defending Your Life." Albert Brooks was great in that movie. That movie- 
 That's right.
 
 [00:19:27] David Scott:  
-And in the course of the, the- of the movie, certain principles came out, that much, much in your life has to do with how you relate to fear, how you react to certain situations, and what you do to overcome that fear. And that, in a, in a certain way, is true. In other ways, there are the things in there that are purely theatrical.
+And in the course of the, the- of the movie, certain principles came out, that much, much in your life has to do with how you relate to fear, how you react to certain situations, and what you do to overcome that fear. And that, in a certain way, is true. In other ways, there are the things in there that are purely theatrical.
 
 [00:19:56] Art Bell:  
 Of course. But I mean, you could almost describe where he was in that movie as a spiritual plane or a middle ground of some kind. And is that what you feature we will go to?
@@ -201,7 +201,7 @@ Back now to David Scott. And, David, I would say that life after death or the po
 [00:23:48] David Scott:  
 Well, you know, aside from the fact of the many accounts, for instance, Dr. Raymond Moody's in-depth studies in his book "Life After Life" and "More Life After Life," and other credible people such as Dr. George Ritchie, who in his book "Return from Tomorrow." My own personal experiences. Not that I have to say right at the beginning. I myself have never had a near-death experience, but I've had many experiences dealing with the spirit. Personal experiences of the nature of you can't deny them.
 
-And as for myself, I know that there is a life after death. That there is something far more greater waiting for the human being than people can ever possibly imagine in their, in their hearts or minds.
+And as for myself, I know that there is a life after death. That there is something far more greater waiting for the human being than people can ever possibly imagine in their hearts or minds.
 
 [00:24:47] Art Bell:  
 In the movie we mentioned a little while ago, one of the questions he asked was, "Is there a hell?" And the answer was, "No, not really, but L.A. is getting pretty close." That's- and I- and so I would ask you very much the same sort of question. Is there, in your view, a hell?
@@ -209,7 +209,7 @@ In the movie we mentioned a little while ago, one of the questions he asked was,
 [00:25:07] David Scott:  
 Well, you know, there- as you're probably well aware, there are millions of people throughout the world who believe that there is. And that they believe that if you don't do certain things in this life, you won't go to heaven, but you'll go to hell.
 
-Now, I personally believe, after countless years and hours of study on the subject, yes, there is a hell, but let me explain that. There are different spheres of existence in the, in the spiritual realm. Many people have said that who have gone there and seen them suggest that there are seven spheres of existence. There are three below and four up higher, and the lower spheres or the darker realms constitute what is hell.
+Now, I personally believe, after countless years and hours of study on the subject, yes, there is a hell, but let me explain that. There are different spheres of existence in the spiritual realm. Many people have said that who have gone there and seen them suggest that there are seven spheres of existence. There are three below and four up higher, and the lower spheres or the darker realms constitute what is hell.
 
 Now, I just finished reading a book called "Wanderer in Spirit Lands." It's a- briefly, it's an account of an individual from Italy who died and was permitted to return, and he had a hell experience.
 
@@ -290,7 +290,7 @@ David, let me ask you about the nature of the soul, since it is apparently the t
 Yes.
 
 [00:31:50] Art Bell:  
-Yes, it is. There were some very early studies that I just can't shake from my mind, David, regarding people who died and were actually measured with regard to weight, and actually were measured to have had their weight change at the at the very moment of death. Right? And there was no other explanation anybody could give other than you know that it was the soul.
+Yes, it is. There were some very early studies that I just can't shake from my mind, David, regarding people who died and were actually measured with regard to weight, and actually were measured to have had their weight change at the very moment of death. Right? And there was no other explanation anybody could give other than you know that it was the soul.
 
 [00:32:20] David Scott:  
 Yes, the spirit. Yeah, people have. It's essential to understand that spirit is matter. It's a refined form of matter, but matter nevertheless.

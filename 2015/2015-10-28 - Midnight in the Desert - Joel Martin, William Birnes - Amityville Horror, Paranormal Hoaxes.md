@@ -704,7 +704,7 @@ Yes.
 Okay. Fire away.
 
 [00:58:12] William Birnes:  
-He was part of he was part of a group that was investigating all kinds of paranormal phenomena. It had to do with exorcism. Had to do with out of body experiences. But this particular group was working. There were people from former administrations that were in this group, and they were basically a funding operation. They were channeling money to individuals or groups that would carry out investigations into the paranormal. And in this one case, there was some kind of college professor, a scholar, who they had commissioned to go to Egypt because there was a story floating around.
+He was part of a group that was investigating all kinds of paranormal phenomena. It had to do with exorcism. Had to do with out of body experiences. But this particular group was working. There were people from former administrations that were in this group, and they were basically a funding operation. They were channeling money to individuals or groups that would carry out investigations into the paranormal. And in this one case, there was some kind of college professor, a scholar, who they had commissioned to go to Egypt because there was a story floating around.
 
 [00:59:00] Art Bell:  
 Can we slow down for one moment? I mean, you just said something that doesn't make sense to me. Why would the government, through the CIA or any other arm, funnel money to people investigating the paranormal?
@@ -1821,7 +1821,7 @@ According to my friend, who I'm not sure if I want to give out his name, I'll gi
 No, no, no! Don't give me his name.
 
 [02:20:42] Caller 11:  
-But he works for a he works for a place with three letters in it, and I'm not sure if he wants me to give his name. But he was his personal driver, and that's all he did for him, as far as I know.
+But he works for a place with three letters in it, and I'm not sure if he wants me to give his name. But he was his personal driver, and that's all he did for him, as far as I know.
 
 [02:20:53] Art Bell:  
 I see, but according again to the gentleman that I have as guest right now, the only person present was the female that Malachi was associated with. Is that right, Bill?

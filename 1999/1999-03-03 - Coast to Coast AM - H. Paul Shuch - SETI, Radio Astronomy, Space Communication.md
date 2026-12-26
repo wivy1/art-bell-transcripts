@@ -233,7 +233,7 @@ Who cares?
 Oh my God, who cares? And we spent a year on this as a nation, diverted from all the important things in life. Damnest thing I ever saw. Appalling! Yeah, appalling.
 
 [00:35:05] Caller 3 (Andrew):  
-It's a waste of - it's a waste of our time. In the truest sense, I mean, we've got an environment that's dying off all around us, and we're sitting here worried about this, you know, this whole thing with the president. I mean, you know, trivial. You know, trivial. We have real things we need to accomplish here. You know, what are we doing?
+It's a waste of our time. In the truest sense, I mean, we've got an environment that's dying off all around us, and we're sitting here worried about this, you know, this whole thing with the president. I mean, you know, trivial. You know, trivial. We have real things we need to accomplish here. You know, what are we doing?
 
 [00:35:28] Art Bell:  
 What we did was almost unforgivable, and I wonder if we would do it again. In other words, if something else like it cropped up with this president or a future president, would we really allow ourselves to be diverted for that kind of period of time again?

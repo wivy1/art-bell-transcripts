@@ -580,7 +580,7 @@ So that the potential sacrifice of the few for the benefit of the many was an ea
 Exactly, it's a wartime choice, and that was what they were concerned with. Well, the test date was set for March 42, and Tesla realized that it was contingent upon him to make a decision as to whether he's going to go ahead with the test and sacrifice probably some sailors, or
 
 [00:39:34] Art Bell:  
-Do you think sabotage the test? Yeah, do you think he or sabotage the test? Do you think that he knew that he would be sending men to their to their death?
+Do you think sabotage the test? Yeah, do you think he or sabotage the test? Do you think that he knew that he would be sending men to their death?
 
 [00:39:45] Al Bielek:  
 And he refused to do it. Consequently, he sabotaged the test. It failed, and he bowed out, saying the test was a failure.

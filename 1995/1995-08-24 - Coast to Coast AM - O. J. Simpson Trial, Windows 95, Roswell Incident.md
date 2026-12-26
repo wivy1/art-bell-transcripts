@@ -153,7 +153,7 @@ Well, do you think that if we if we don't ignore them, that there's something to
 Well, I guess I guess I'm an advocate of economic upswing being followed by political change. It seems almost inevitable. And China has changed a little bit, sir, and it's because of the economic change.
 
 [00:34:21] Caller 2 (Mike):  
-Well, you saw it. I mean, I take your word for it. I trust your opinion on that. I'm just wondering if if a situation develops where free and open trade to China is the norm. I think that might enable them to get a hold of a lot of technology there. Right now, they have to they have to go through a lot of back doors to get.
+Well, you saw it. I mean, I take your word for it. I trust your opinion on that. I'm just wondering if if a situation develops where free and open trade to China is the norm. I think that might enable them to get a hold of a lot of technology there. Right now, they have to go through a lot of back doors to get.
 
 [00:34:39] Art Bell:  
 Well, they've already got the bomb.
@@ -240,7 +240,7 @@ Yes, and I have some information, but it makes sense to me. You know, I mentione
 All right. Well, we will do it another time. Noah's Ark. Can you imagine that on Mount Ararat? A ship larger than the Queen Mary. Now, what would that be doing up the top of Mount Ararat? What do you suppose it would be doing there? How do you suppose it got there? Interesting questions. Right back.
 
 [00:44:38] Art Bell:  
-Harry Wu is out. That may mean the First Lady is in. This is Nutshell News. They're selling a lot of heroin in New York. Brand names like Tombstone. Now, oh yeah, give me a bag of Tombstone. Poison, suicide, body bag. Now, there's a good one. How about a, how about a little white powder called body bag, so pure it's being snorted, not not even not even shot with a needle anymore. Southeast Asia, the main supplier, and the Colombians are gearing up.
+Harry Wu is out. That may mean the First Lady is in. This is Nutshell News. They're selling a lot of heroin in New York. Brand names like Tombstone. Now, oh yeah, give me a bag of Tombstone. Poison, suicide, body bag. Now, there's a good one. How about a little white powder called body bag, so pure it's being snorted, not not even not even shot with a needle anymore. Southeast Asia, the main supplier, and the Colombians are gearing up.
 
 Windows ninety five is out. It was the world's best PR job. The only objection I had to the whole day was Bill Gates with Jay Leno, who said Windows ninety five is so easy even a talk show host can figure it out. I wonder what Jay Leno's comeback to that was, or even had one. They showed it on the news, and it looked like Jay Leno just sort of stood there as duh. But I'm sure that's not the case. They just didn't include his retort. Hopefully, he had one. Have you yet loaded Windows ninety five? Do you like it? There was a big, big discussion on Crossfire yesterday, and they had some guy who thought the computer is the devil's tool. Who thinks the computer is replacing personal relationships? Who thinks the computer is isolating us from each other? Who thinks the computer is evil? And there is a case that can be made for that. Not, I'm not going to make it, but he did, and in a sense, it does tend to isolate us. I'm very thankful for it. Without computer and satellite technology, I could not do what I do. That is, broadcast comfortably from my own home here in the middle of the desert, truly as much in the middle of nowhere as you can be, and yet at my fingertips have all the news services, all the newspapers, and internet connections, and websites, and satellite television news, and CNN, and you know everything I use to compile the information for the program is made possible by this kind of technology. So I'm going to be the last person to attribute to the devil, but this guy did, and you may want to respond to it. Maybe it's even part of the quickening. I don't know. I'm open-minded.
 
@@ -1225,7 +1225,7 @@ Hello.
 Ah, Charlie.
 
 [01:42:49] Caller 17 (Charlie):  
-Hello. You know, I've been listening to some of these right wingers calling in, talking about how disappointed they are with the with the Republicans who are lined up against Clinton. And let me say something. It's not it's not the Republicans who are lined up against Clinton. I think what it is is that it's the Republican theme. As long as the Republicans have the same old stuck in the mud old lines, it's not going to matter who they run. They're still going to lose. And I don't think. I mean, these guys these guys who are running. You've got Lamar Alexander. You got Gramm. They're all conservatives. There none of them are Kennedys. But who the hell is?
+Hello. You know, I've been listening to some of these right wingers calling in, talking about how disappointed they are with the Republicans who are lined up against Clinton. And let me say something. It's not the Republicans who are lined up against Clinton. I think what it is is that it's the Republican theme. As long as the Republicans have the same old stuck in the mud old lines, it's not going to matter who they run. They're still going to lose. And I don't think. I mean, these guys these guys who are running. You've got Lamar Alexander. You got Gramm. They're all conservatives. There none of them are Kennedys. But who the hell is?
 
 [01:43:30] Art Bell:  
 At least they. Why is there? Look, at least they've got ideas. The Republican Party is the party of ideas, sir. That's what got it got them elected November eighth.
@@ -2062,7 +2062,7 @@ I have no way of knowing that.
 Oh, you mean it could have been?
 
 [02:20:42] Art Bell:  
-It could have come that way from the craft, sir. I have no idea what I have here. I'm just telling. I described it to you. It's in a in a glass tube, sealed. Yeah. And there's liquid in there, and there is a white something. It's obviously not paper in liquid. It's a solid material of some sort.
+It could have come that way from the craft, sir. I have no idea what I have here. I'm just telling. I described it to you. It's in a glass tube, sealed. Yeah. And there's liquid in there, and there is a white something. It's obviously not paper in liquid. It's a solid material of some sort.
 
 [02:20:59] Caller 29:  
 Wow. I was just wondering if you had any idea where the average person out here could get a hold of information about the archaeology going on at the Ark.
@@ -2547,7 +2547,7 @@ Oh, thanks, Art.
 You are.
 
 [02:42:15] Caller 36:  
-Anyway, am I understandable, or am I much on your on your end?
+Anyway, am I understandable, or am I much on your end?
 
 [02:42:19] Art Bell:  
 I understand you. Yes.

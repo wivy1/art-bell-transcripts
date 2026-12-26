@@ -351,13 +351,13 @@ And just to show you what's the typical situation. Why I can say these very hars
 All right, let's look at motivation for a moment. There are those who say he works for the government; he's part of the disinformation campaign. Or do you think it's just a personal thing with him?
 
 [00:29:53] Budd Hopkins:  
-Well, I don't. I don't really know. I shouldn't even say. If he's working for the government, the government's not getting its money's worth. Let's put it that way. I don't know what his what his problem is. I think he adores the publicity. But at any rate, I just like to make one point very clear. This is an example of the way he operates. He started attacking abductees, and he doesn't he doesn't do this in any kind of even attempted a gentle way of saying well maybe these people are misguided or something. He implies everyone is a liar and a crook, and this is his basic. Recently in the Times, he said he was quoted as saying these these people aren't crazy, meaning there isn't a mental problem. They're just little nobodies. This is the only way they can get on the Oprah Winfrey Show, which I think is of course a wonderful piece of self description on his part.
+Well, I don't. I don't really know. I shouldn't even say. If he's working for the government, the government's not getting its money's worth. Let's put it that way. I don't know what his problem is. I think he adores the publicity. But at any rate, I just like to make one point very clear. This is an example of the way he operates. He started attacking abductees, and he doesn't he doesn't do this in any kind of even attempted a gentle way of saying well maybe these people are misguided or something. He implies everyone is a liar and a crook, and this is his basic. Recently in the Times, he said he was quoted as saying these these people aren't crazy, meaning there isn't a mental problem. They're just little nobodies. This is the only way they can get on the Oprah Winfrey Show, which I think is of course a wonderful piece of self description on his part.
 
 [00:30:45] Art Bell:  
 I'll ask him about that.
 
 [00:30:46] Budd Hopkins:  
-But any rate, I mean that's that's not the voice of the scientist. That's the voice of a of a mad fanatic. And let's always remember that Santayana defined a fanatic as someone who, when he loses sight of his goal, redoubles his efforts.
+But any rate, I mean that's that's not the voice of the scientist. That's the voice of a mad fanatic. And let's always remember that Santayana defined a fanatic as someone who, when he loses sight of his goal, redoubles his efforts.
 
 [00:30:59] Art Bell:  
 Yes.
@@ -924,7 +924,7 @@ My general sense is that no, It did not happen in the way it was originally repo
 One of the problems, of course, with all of these ideas of which verge on conspiracy theory about super duper government all military gear or material that could have military usage, is that people forget we went through war and the Gulf War recently, and of course we had no real special equipment in that war that gave us the ending we would have liked to have had. If we had had some really incredible equipment, I think right now, as I've always said, Saddam Hussein would be sitting in a jail cell right now next to Noriega, and we would still have Bush as president. We would still have the head of the CIA as the head of CIA. The Joint Chiefs of Staff would still be in place, and so on. None of that happened.
 
 [01:11:18] Art Bell:  
-All right. Well, that's a that's a really good point. What about the other major event in fairly distant history, the one in New Mexico, that Representative Schiff is now going to cause the GAO to apparently investigate?
+All right. Well, that's a really good point. What about the other major event in fairly distant history, the one in New Mexico, that Representative Schiff is now going to cause the GAO to apparently investigate?
 
 [01:11:29] Budd Hopkins:  
 Well, that's a very different issue because that's has to do with alien technology, not military technology, such as the Philadelphia Experiment would would indicate. This is an alien event. I have absolute now, after many years of studying the evidence and noticing more evidence as it's accumulated, some very good research. Don Schmitt's been doing wonderful research on that. So is Stan Friedman. A number of people. I think that I definitely feel that something crashed, a UFO crashed, or two. Perhaps there was the speculation that two collided. Bodies were recovered, material was recovered, and I have no doubt about that at this point.

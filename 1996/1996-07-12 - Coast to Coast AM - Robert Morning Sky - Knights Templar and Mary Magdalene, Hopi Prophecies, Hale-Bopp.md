@@ -850,7 +850,7 @@ Okay, that's a Sony. Aster, it's an expensive Sony that I
 Have. my comment stands, sir. Okay. Sorry, everybody can hear it, not just me.
 
 [01:19:02] Caller 10:  
-By the way, by the way, another point is, Muslims believe that there will be an Antichrist in the near future. Okay, this was predicted 1,416 years ago, and I'm a Muslim. We believe that a physical description that nobody nobody else has is that he will be one-eyed in his right eye. Okay, and that he will lead the Jews as the Messiah, and we also believe, believe it or not, that Jesus, the true Jesus, son of Mary, will come down and kill him. And we, as well as Mr. Morning Sky, believe that he was not crucified on the cross. But we and we do revere him as a as a prophet, him and his mother, and we believe in his virgin birth. Okay. A lot of people don't know this stuff.
+By the way, by the way, another point is, Muslims believe that there will be an Antichrist in the near future. Okay, this was predicted 1,416 years ago, and I'm a Muslim. We believe that a physical description that nobody nobody else has is that he will be one-eyed in his right eye. Okay, and that he will lead the Jews as the Messiah, and we also believe, believe it or not, that Jesus, the true Jesus, son of Mary, will come down and kill him. And we, as well as Mr. Morning Sky, believe that he was not crucified on the cross. But we and we do revere him as a prophet, him and his mother, and we believe in his virgin birth. Okay. A lot of people don't know this stuff.
 
 [01:19:46] Art Bell:  
 All right. Let's let him respond.
@@ -862,7 +862,7 @@ Thank you.
 Right. Go ahead, Robert.
 
 [01:19:50] Robert Morning Sky:  
-In response to the to the last comments about the Muslim religion and some of the basic tenets that he's proposing, I am familiar with them and agree with them, not from a religious connotation, but again from the research. In going back to the question on the protocols of Zion, I am familiar with the writings. My research, and again, not wanting to, all right, listen to me, not wanting to upset anyone, my research does not show that the protocols are are true. They're not real. They seem to have been fabricated in a deliberate effort to discredit the the Jewish people. And so, I'm familiar with them. I think that there may be some things in there that are that are accurate. However, I find in general they seem to be inflammatory. Listen to me again, but I don't I don't support the protocols as being an accurate and a true document. On the other hand, as I said, there there may be a couple of things in there that that seem to be quite accurate.
+In response to the last comments about the Muslim religion and some of the basic tenets that he's proposing, I am familiar with them and agree with them, not from a religious connotation, but again from the research. In going back to the question on the protocols of Zion, I am familiar with the writings. My research, and again, not wanting to, all right, listen to me, not wanting to upset anyone, my research does not show that the protocols are are true. They're not real. They seem to have been fabricated in a deliberate effort to discredit the the Jewish people. And so, I'm familiar with them. I think that there may be some things in there that are that are accurate. However, I find in general they seem to be inflammatory. Listen to me again, but I don't I don't support the protocols as being an accurate and a true document. On the other hand, as I said, there there may be a couple of things in there that that seem to be quite accurate.
 
 [01:20:59] Art Bell:  
 Your career, as you have known it, is over. I know that. Yeah. Yeah. East of the Rockies, you're on the air with Robert Morning Sky. Hello.
@@ -1028,7 +1028,7 @@ Well, I have to thank you again very much for the opportunity to share some time
 I am.
 
 [01:33:29] Robert Morning Sky:  
-Your work is exemplary, and I got to thank you for it. And again, if if there's going to be a venue that's going to afford me an opportunity to say a few parting words, I'm very honored and pleased to have been able to share this time and with you. So thank you very much, and again thank you to the to the people who are calling. I'm, the you know I am also amazed.
+Your work is exemplary, and I got to thank you for it. And again, if if there's going to be a venue that's going to afford me an opportunity to say a few parting words, I'm very honored and pleased to have been able to share this time and with you. So thank you very much, and again thank you to the people who are calling. I'm, the you know I am also amazed.
 
 I really did expect that we wouldn't be able to talk about this, that I would be as you put it crucified.
 
@@ -1449,7 +1449,7 @@ No, no, not at all. No, no. Twenty
 Years has not changed a damn thing. And those people who gave their lives gave them valiantly and gave them with cause. And right,
 
 [02:05:58] Caller 25:  
-Right, art, right, correct and what I'm just suggesting is that when I was very young, going into the service, as many of us do in any country, we are perhaps induced to do so, only to find out later that there was a slightly a twist in the in the operation, and not to demean the reason and cause for which we died for. Yes. Thank you very much.
+Right, art, right, correct and what I'm just suggesting is that when I was very young, going into the service, as many of us do in any country, we are perhaps induced to do so, only to find out later that there was a slightly a twist in the operation, and not to demean the reason and cause for which we died for. Yes. Thank you very much.
 
 [02:06:21] Art Bell:  
 All right. Thank you. Let's see. First time caller line. You're on the air with Robert Morning Sky. Hello.

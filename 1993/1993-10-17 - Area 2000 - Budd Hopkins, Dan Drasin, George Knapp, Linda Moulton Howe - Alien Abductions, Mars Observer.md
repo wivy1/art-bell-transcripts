@@ -372,7 +372,7 @@ Is it somebody that big?
 [00:36:06] Budd Hopkins:  
 Ah yes, yes, and that's all I'm going to say about his identity. But the point is, if this were to happen, I mean that would just be one way in which it could be made public.
 
-Another way, of course, is if we had other important figures. You see, this is so widespread that there has to be enormous numbers of military and government scientific individuals who are operating under some kind of veil of secrecy right now. There has to be because you can't keep something this large, this secret for this long. I guess where a crash could occur in the in the secret of control, a crash could occur in place that point, or information could come tumbling out if people decided to come forward with what they know.
+Another way, of course, is if we had other important figures. You see, this is so widespread that there has to be enormous numbers of military and government scientific individuals who are operating under some kind of veil of secrecy right now. There has to be because you can't keep something this large, this secret for this long. I guess where a crash could occur in the secret of control, a crash could occur in place that point, or information could come tumbling out if people decided to come forward with what they know.
 
 There have been isolated cases. George has been looking into the whole situation, of course, with Bob and so on, and so forth. But there have been many, many other people who have come forward little by little. People around the Roswell case, specifically, away from the military generals, probably called themselves now. Okay, can't live with themselves any longer, and they want to announce it to the public. That could happen. That sort of thing any day.
 

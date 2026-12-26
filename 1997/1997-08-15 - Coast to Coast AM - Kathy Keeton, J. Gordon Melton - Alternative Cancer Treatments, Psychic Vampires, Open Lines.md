@@ -1223,7 +1223,7 @@ I'm sorry.
 I'm kidding. I didn't even know you would ask that. Why do you ask that? I'm curious.
 
 [00:59:35] Caller 13 (Martin):  
-Well, you know, I don't. Yeah, it's just it's just a joke.
+Well, you know, I don't. Yeah, it's just a joke.
 
 [00:59:37] Art Bell:  
 Oh.
@@ -1666,7 +1666,7 @@ Yeah, I think it crashed somewhere around Colorado Springs. I'm told.
 Well, I'd like to have one.
 
 [01:20:12] Caller 20 (Dave):  
-Yes, so would I. I called the number that they showed on the on the TV about that, but didn't really have much to tell them. They said they probably weren't going to find it.
+Yes, so would I. I called the number that they showed on the TV about that, but didn't really have much to tell them. They said they probably weren't going to find it.
 
 [01:20:22] Art Bell:  
 Huh. Well, I know there is a reward out for a while. There was. Thank you. NASA wanted that great big one that flashed across the west coast, and I imagine that reward still stands, and I wonder why nobody ever finds them. They know approximately where they go down. So why are they never able to find them? I guess they simply bury themselves in earth, and unless you happen to stumble across a smoking hole in the ground, you're not going to find it. East of the Rockies, you're on the air. Good morning. Going once, going twice, gone. First time caller line, you're on the air.
@@ -4522,7 +4522,7 @@ But you know, you can almost look at you know this guy that supposedly tracks do
 Now I thought that guy was for real. Well, The hunter.
 
 [03:19:45] Caller 39:  
-I okay. Just let me ask this: what is the motivation? I mean, if you're gonna track something, sure. If there's killing, and there's a part of there's a part of the world that I know that are very bad. I mean, could tell you things that yeah, they ought to be tracked down and destroyed, but he talked about killing them, and that's not the term. It's destroying because they don't.
+I okay. Just let me ask this: what is the motivation? I mean, if you're gonna track something, sure. If there's killing, and there's a part of the world that I know that are very bad. I mean, could tell you things that yeah, they ought to be tracked down and destroyed, but he talked about killing them, and that's not the term. It's destroying because they don't.
 
 [03:20:07] Art Bell:  
 Well, maybe he said killing so that we might. I mean, after all, that's what we understand as termination.

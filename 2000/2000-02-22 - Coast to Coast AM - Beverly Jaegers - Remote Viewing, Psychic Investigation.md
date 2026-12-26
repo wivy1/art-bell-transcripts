@@ -238,7 +238,7 @@ And if they were able to kill with the mind, then our CIA and NSA and whoever yo
 No, you don't. But then you also have to ask yourself whether that was a completely healthy frog. So there were a lot of unanswered questions left hanging about, and in the remote viewing community, military, in our group, it's a subject of discussion, but it's not anything that we're working on.
 
 [00:12:39] Art Bell:  
-See, that's where I have a really hard time with this. You gotta, you gotta love our government, mostly. I mean, anyway, our Constitution, our Bill of Rights, and all that. But you and I both know, if you can kill with the mind, they would, they, they'd be all over that, Beverly. They would no more let go of that than the, than the man in the moon, and and they'd be doing it today, and and probably they are doing it today if it's real.
+See, that's where I have a really hard time with this. You gotta, you gotta love our government, mostly. I mean, anyway, our Constitution, our Bill of Rights, and all that. But you and I both know, if you can kill with the mind, they would, they, they'd be all over that, Beverly. They would no more let go of that than the man in the moon, and and they'd be doing it today, and and probably they are doing it today if it's real.
 
 [00:13:07] Beverly Jaegers:  
 Well, it was real there. They said it was. That was the information coming in from the USSR at the time, and it was very intriguing. But I was really more interested in the remote viewing and other aspects of this.
@@ -634,7 +634,7 @@ Up and
 Do sure.
 
 [00:31:30] Art Bell:  
-Most of the ones I met did, and I knew a lot of them. I mean, a lot of them handled it in okay ways, and they blew off steam in okay ways. But it was getting to them, and it got to me. I mean, when you see the way people treat each other and terrible crimes all the time, it you know, it's a it's a very myopic view of humanity, and it tends to make you kind of cynical after a while about humanity.
+Most of the ones I met did, and I knew a lot of them. I mean, a lot of them handled it in okay ways, and they blew off steam in okay ways. But it was getting to them, and it got to me. I mean, when you see the way people treat each other and terrible crimes all the time, it you know, it's a very myopic view of humanity, and it tends to make you kind of cynical after a while about humanity.
 
 [00:31:56] Beverly Jaegers:  
 Police officers work with bottom feeders.
@@ -685,7 +685,7 @@ No, not the majority of cases. We work with police departments from here to wher
 That's really interesting. Is it better for you, as a psychic, to be called in while the evidence is still warm, so to speak?
 
 [00:34:49] Beverly Jaegers:  
-Yes, just like it is for them. There's a there's a golden thirty six hours.
+Yes, just like it is for them. There's a golden thirty six hours.
 
 [00:34:55] Art Bell:  
 Right.
@@ -952,7 +952,7 @@ And what, in fact, was it?
 It was a dummy. It was a piece of pipe in a satchel.
 
 [00:53:47] Art Bell:  
-You know, that's the that's the story I read. All right, that you're absolutely right. I wondered about that at the time.
+You know, that's the story I read. All right, that you're absolutely right. I wondered about that at the time.
 
 [00:53:55] Beverly Jaegers:  
 Well, like I say, his neck was on the line there, but this happened happened just-it went down just exactly the way I'm telling you because he could see that there was no bomb in that bag.
@@ -1870,7 +1870,7 @@ I'm in Washington State.
 All right.
 
 [01:44:39] Caller 5:  
-One of them is that I have my boyfriend is is very interested in Russia. He spends a lot of time over there, and I'm wondering if I go to visit Russia with him, which is fairly likely in the in the pretty near future, if it's something that I should look into over there. If there's still sort of, I mean, I don't know where or who you talk to over there, but sort of what, what if this is still something that is taught over there, or if I can find information? The other question that I had is, you mentioned briefly, sort of maybe kind of honing in on these intuitions, and I guess my question is, I know that I've had a number of points in my life where I've had very strong intuitions about something, and oftentimes maybe about a person or about a situation that's extremely bad, and I tend to pay close attention to those things, and I never really know if I'm overreacting to a situation, or is that something that is like the beginning? Are intuitions the beginning to this, or are they not related at all?
+One of them is that I have my boyfriend is is very interested in Russia. He spends a lot of time over there, and I'm wondering if I go to visit Russia with him, which is fairly likely in the pretty near future, if it's something that I should look into over there. If there's still sort of, I mean, I don't know where or who you talk to over there, but sort of what, what if this is still something that is taught over there, or if I can find information? The other question that I had is, you mentioned briefly, sort of maybe kind of honing in on these intuitions, and I guess my question is, I know that I've had a number of points in my life where I've had very strong intuitions about something, and oftentimes maybe about a person or about a situation that's extremely bad, and I tend to pay close attention to those things, and I never really know if I'm overreacting to a situation, or is that something that is like the beginning? Are intuitions the beginning to this, or are they not related at all?
 
 [01:45:43] Art Bell:  
 Okay,
@@ -2640,7 +2640,7 @@ I see.
 I didn't know the rest of his background was so interesting.
 
 [02:21:18] Caller 15 (Mike):  
-The fact that that well, I'm kind of a kind of a tropical nut, and would love to spend some time in those little latitudes close to the equator. And he's been all around the world, and some of his music is is totally inspirational and just wonderful to listen to. And I just wanted to call.
+The fact that that well, I'm kind of a tropical nut, and would love to spend some time in those little latitudes close to the equator. And he's been all around the world, and some of his music is is totally inspirational and just wonderful to listen to. And I just wanted to call.
 
 [02:21:39] Art Bell:  
 Oh, I agree with that,
@@ -2900,7 +2900,7 @@ To do something about that, like now.
 Oh yeah, they got to lower the tax or something.
 
 [02:30:07] Art Bell:  
-Yeah, they actually have that power now. If there were not a giant tax attached that they could remove, particularly, you know, with the with the surplus budget that we've got right now, they can afford to do that. And so, as a short-term measure, they damn well ought to do it and do it quickly, so that there's not a big problem in this country over trucking. It's just that simple.
+Yeah, they actually have that power now. If there were not a giant tax attached that they could remove, particularly, you know, with the surplus budget that we've got right now, they can afford to do that. And so, as a short-term measure, they damn well ought to do it and do it quickly, so that there's not a big problem in this country over trucking. It's just that simple.
 
 [02:30:30] Caller 19 (Mark):  
 Oh, I got a lot of buddies that had their trucks repossessed and everything. You know, it's a couple more months, and this crap is going to hit the fan. You know.

@@ -190,7 +190,7 @@ Well, the obvious question is, what were they trying to hide from you?
 [00:17:01] Jordan Maxwell:  
 Well, I think it was because the mystery schools of the ancient world were designed to protect certain very valuable knowledge, which was not to be allowed to the profane or to the mundane people, and so there was occult or hidden. And I should clarify that the word occult simply means hidden. That there were hidden influences in government and religion all the way back into the Sumerian and pre-Sumerian Egyptian times.
 
-There were priesthoods, and those priesthoods were the holders of wisdom and knowledge. And that kind of wisdom was not given to the common people. And I believe, and I was able to deduce that from hearing the kind of conversation, that that was still going on today, that there is much knowledge that is readily available to those who are in a position to obtain it, but that there is much that has been hidden from us, and I don't think that that is, that that is in keeping with the American system, where certain societies and groups would keep knowledge from the, from the people.
+There were priesthoods, and those priesthoods were the holders of wisdom and knowledge. And that kind of wisdom was not given to the common people. And I believe, and I was able to deduce that from hearing the kind of conversation, that that was still going on today, that there is much knowledge that is readily available to those who are in a position to obtain it, but that there is much that has been hidden from us, and I don't think that that is, that that is in keeping with the American system, where certain societies and groups would keep knowledge from the people.
 
 And consequently, I decided to, on my own, try to get to the bottom of where all of this stuff you might say comes from. Where did all of these religious concepts and belief systems originate? I'm born in December 28th, so I'm told I'm Capricorn, which is the searcher out to the ends of all things, and that's really true for me because I have always been interested to go to the back and go to the bottom line to see where did things originate? And I'm, I'm-
 
@@ -300,11 +300,11 @@ Well, I don't. I'm not saying that there is one all-encompassing or or
 Even many.
 
 [00:30:05] Jordan Maxwell:  
-Well, even many, but I do. If you will recall, Freemasonry, the the Grand Lodge Freemasonry, that which we call the Scottish Rite Freemasonry, has a symbol on their on their lodges, Ordo ab Chao, Order Out of Chaos, and the idea is that with the influence of powerful forces behind the scenes, you can bring order out of the chaos that we see.
+Well, even many, but I do. If you will recall, Freemasonry, the the Grand Lodge Freemasonry, that which we call the Scottish Rite Freemasonry, has a symbol on their lodges, Ordo ab Chao, Order Out of Chaos, and the idea is that with the influence of powerful forces behind the scenes, you can bring order out of the chaos that we see.
 
 We know, for instance, that much of the is that we have in the streets and the crime that we have in this country is organized. It is - we even have a term, organized crime.
 
-So I, I don't find that it's. I mean, I believe that most of what we see happening in our world today, wars and the revolutions and the bloodshed and all the anarchy going on, I believe someone is causing it. I do not subscribe to the, to the theory that things just happen because I know better. I know that in big business and big money and big government, things don't just happen.
+So I, I don't find that it's. I mean, I believe that most of what we see happening in our world today, wars and the revolutions and the bloodshed and all the anarchy going on, I believe someone is causing it. I do not subscribe to the theory that things just happen because I know better. I know that in big business and big money and big government, things don't just happen.
 
 [00:31:11] Art Bell:  
 And so the wars we've had, the great social disruptions that we've had, these have been orchestrated, planned?
@@ -342,7 +342,7 @@ And mayhem,
 [00:34:51] Jordan Maxwell:  
 They could do it. And this government is the most powerful entity on earth. And if they chose to take someone out of service, they could do it very easily. They got a hold of Adolf Hitler on the field of battle throughout the world 60 years ago when they were a lot less sophisticated than they are now. They were able to get a hold on the great evil empire of the Soviet Union. This country is able to get a hold on anybody at any time they please. They will send in the military and bring you back to this country any time they please. They are - this, this government that we live under is a very powerful entity.
 
-Consequently, if if the violence continues, if the lawlessness continues, the drugs are coming in by the by the boatfuls. It's because someone I believe is looking the other way purposely, and I would go a step further and say that that there are that there is influence in our government to allow this kind of crime to go on because it's good for politics. I have heard judges talk about this.
+Consequently, if if the violence continues, if the lawlessness continues, the drugs are coming in by the boatfuls. It's because someone I believe is looking the other way purposely, and I would go a step further and say that that there are that there is influence in our government to allow this kind of crime to go on because it's good for politics. I have heard judges talk about this.
 
 [00:35:53] Art Bell:  
 Yes, and you think that influence would be the secret societies?
@@ -375,7 +375,7 @@ And they were the great brick builders, and so consequently, today when you go t
 The presumption being that mankind could not have, with technology at the time, built the pyramids. Hence, it was extraterrestrial technology that gave the otherwise earthly Masons the ability to put all this together. Is that about right?
 
 [00:38:35] Jordan Maxwell:  
-I tend to find that that's probably about right in my opinion. I think that the people who built the pyramid, the people who built that pyramid, if they were people at all, had cosmic companionship in their in their work. I mean, they said they did.
+I tend to find that that's probably about right in my opinion. I think that the people who built the pyramid, the people who built that pyramid, if they were people at all, had cosmic companionship in their work. I mean, they said they did.
 
 All of the ancient cults and societies go all the way back to Babylon, I have always talked about the influence of the gods on their, you know, on their work.
 
@@ -440,7 +440,7 @@ So, so the answer in short is yes.
 Will it?
 
 [00:43:49] Jordan Maxwell:  
-Yeah. Well, Albert Pike has been considered the great, you know, Freemasonic high priest, and that he was during the Civil War and after. He was probably very heavily connected with the Order of the Golden Circle and the Order of the Golden Triangle, which later joined and became known as the Ku Klux Klan, and so Albert Pike has had some very racist comments in his in his book Morals and Dogma.
+Yeah. Well, Albert Pike has been considered the great, you know, Freemasonic high priest, and that he was during the Civil War and after. He was probably very heavily connected with the Order of the Golden Circle and the Order of the Golden Triangle, which later joined and became known as the Ku Klux Klan, and so Albert Pike has had some very racist comments in his book Morals and Dogma.
 
 But you know, I don't feel much like talking about Albert Pike over and above the fact that he was very heavily involved in politics of his time.
 
@@ -637,7 +637,7 @@ First of all, I'd like to say that the Protestant Freemasons were augmented by t
 Well, it seems. It seems to me, and Jordan, you might want to comment on this. If you've got enough secret societies, all in some way in competition with each other, or trying to attain power or influence or whatever you do with secret societies, that the end result would be a kind of a chaotic mess. Mess, anyway. So instead of some conspiracy that's doing something specific, they're all in contention and we have chaos.
 
 [00:55:48] Jordan Maxwell:  
-Well, I, you know, my answer to that is I'm not saying that there is one overall, all-encompassing conspiratorial apparatus over the world. However, that is not foreign to Christianity because Christianity- all Christians will understand and remember that the Scripture says the whole world is lying in the power of the wicked one, that there is a demonic force behind the governments in the in the world that we know today.
+Well, I, you know, my answer to that is I'm not saying that there is one overall, all-encompassing conspiratorial apparatus over the world. However, that is not foreign to Christianity because Christianity- all Christians will understand and remember that the Scripture says the whole world is lying in the power of the wicked one, that there is a demonic force behind the governments in the world that we know today.
 
 The Apostle Paul, it was Paulinus' New Testament theology that said that we are at war, not with flesh and blood, but with principalities and and secret societies and powers behind the throne, spiritual entities. So the whole idea of secret societies and even one great order of secret society operating in the world is not foreign to Christianity.
 
@@ -755,7 +755,7 @@ Yes, because I'm tired of Jews calling in saying that I have said something agai
 
 All I am saying is something that great people in the past have written on from the founding of this country is that there is in fact a phenomena in our world today, and that is the existence of secret societies and fraternal orders operating behind our professions, our institutions of higher learning, our governments, and our theological institutions.
 
-And until such time as we wake up and find out who prints the money, where the ideas come from, who has the power behind the scenes, and as long as we are going to continue to hold on to antiquated, outdated concepts and ideas about how holy we are as a as a people and how righteous and holy our institutions are, we're never going to get to the bottom of how we got in the mess we're in today.
+And until such time as we wake up and find out who prints the money, where the ideas come from, who has the power behind the scenes, and as long as we are going to continue to hold on to antiquated, outdated concepts and ideas about how holy we are as a people and how righteous and holy our institutions are, we're never going to get to the bottom of how we got in the mess we're in today.
 
 [01:04:46] Art Bell:  
 All right. Well, be careful not to pull any punches here, Jordan. East of the Rockies, you're on the air with Jordan Maxwell.
@@ -836,7 +836,7 @@ Mr. Maxwell, I've been listening to your conversations tonight with great intere
 [01:10:02] Jordan Maxwell:  
 Oh yes, yes, I have seen the same thing, and that's been known and commented on by many authors and writers and researchers in the field, that many of the names of prominent members that were known to be members of certain secret societies in Europe, their names keep turning up in American societies, and and we can trace that kind of thing for at least those records that we do have of these societies. So you're right, yes, there is a - connections can be made between individuals.
 
-For instance, the CFR, the the Council on Foreign Relations in our country, it's not a secret society as such, but it is a semi-secret order in that we don't know and we're not privy to know all of its all of its workings behind the scenes.
+For instance, the CFR, the the Council on Foreign Relations in our country, it's not a secret society as such, but it is a semi-secret order in that we don't know and we're not privy to know all of its workings behind the scenes.
 
 [01:10:48] Art Bell:  
 All right, are the guys and gals in the CFR also likely to be the same ones dancing about the owl?
@@ -895,13 +895,13 @@ Yeah.
 But if I were Catholic and devout, I'd probably want to hit you on the head.
 
 [01:14:58] Jordan Maxwell:  
-Well, I'll tell you what. If you were of the family of people who were burned at the stake? Their heads were cut off. Hot lead was poured in the face of human beings. Children were - hot lead was poured down their throat. People were beheaded, murdered. Throughout - thousands were murdered at a time in France and Germany by the church. There's been a lot of a lot of crime committed by churches and religious organizations throughout the world.
+Well, I'll tell you what. If you were of the family of people who were burned at the stake? Their heads were cut off. Hot lead was poured in the face of human beings. Children were - hot lead was poured down their throat. People were beheaded, murdered. Throughout - thousands were murdered at a time in France and Germany by the church. There's been a lot of crime committed by churches and religious organizations throughout the world.
 
 [01:15:26] Art Bell:  
 Well, indeed, wars have been fought.
 
 [01:15:27] Jordan Maxwell:  
-Well, I know, and I'm not I'm not attributing anything bad to the Catholic people today, but I am saying you better do some history, you know, research into your history of how the church got to be so powerful in a dog-eat-dog world.
+Well, I know, and I'm not attributing anything bad to the Catholic people today, but I am saying you better do some history, you know, research into your history of how the church got to be so powerful in a dog-eat-dog world.
 
 How did the Catholic Church get to be as powerful as it is? It got to be that way because history says it was a very despotic and powerful movement in Europe, and if you didn't join, you're dead.
 
@@ -1151,7 +1151,7 @@ Yes. And one point that I would like to make is that, as like a hammer, a hammer
 [01:30:24] Jordan Maxwell:  
 I agree. I would agree with a lot of the points that your caller makes, and I don't see him as attacking anyone myself. So I appreciate that. All right. I'm not, and that's not my purpose to attack anyone.
 
-But I'm drawing attention to the fact that behind government and great theological movements have been societies and fraternal orders, and we here in America need to understand that if we're going to keep control over our country and our lives, we need to be given all the facts, and we need to be able to look at all the facts because the brain is like in a parachute. It doesn't doesn't work if it's not open. So we need to open our minds and open our- the history books and look at where we come from as a people because we're not going to continue to have our freedom if we keep putting our heads in the in the sand and don't want to admit that we all have something to look at.
+But I'm drawing attention to the fact that behind government and great theological movements have been societies and fraternal orders, and we here in America need to understand that if we're going to keep control over our country and our lives, we need to be given all the facts, and we need to be able to look at all the facts because the brain is like in a parachute. It doesn't doesn't work if it's not open. So we need to open our minds and open our- the history books and look at where we come from as a people because we're not going to continue to have our freedom if we keep putting our heads in the sand and don't want to admit that we all have something to look at.
 
 And these secret societies and fraternal orders and special interests operating in this country need to be investigated and looked at. And I am totally convinced that if we don't do that soon, we're not going to be able to continue to be free in this country.
 

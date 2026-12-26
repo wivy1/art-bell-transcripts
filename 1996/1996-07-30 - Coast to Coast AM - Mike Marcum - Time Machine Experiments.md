@@ -1715,7 +1715,7 @@ Okay.
 So you didn't really mind it, but it's like I get cranky after three days without sleep.
 
 [01:02:04] Art Bell:  
-Well, you got to, you got to admit, I warned you.
+Well, you got to admit, I warned you.
 
 [01:02:07] Mike Marcum:  
 Yeah.

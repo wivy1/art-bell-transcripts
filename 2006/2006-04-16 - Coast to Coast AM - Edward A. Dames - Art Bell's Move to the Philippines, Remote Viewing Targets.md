@@ -41,7 +41,7 @@ Well, that's a city of about a half million people. Actually, she my bride comes
 No.
 
 [00:13:40] Art Bell:  
-Well, let me turn you on. You can get a you can get a little cell phone that'll plug into a laptop computer, and you could have a cell phone all the way across country. You could have a data all the way across the country now.
+Well, let me turn you on. You can get a little cell phone that'll plug into a laptop computer, and you could have a cell phone all the way across country. You could have a data all the way across the country now.
 
 [00:13:54] Caller 1 (Ray):  
 Well, I'll be. I didn't know that.
@@ -914,7 +914,7 @@ But no psychic can now. No psychic can can can match the performance that we're 
 You're obviously very excited about this. Oh,
 
 [01:12:28] Edward A. Dames:  
-I am. It's just beyond belief. 22 years. I've never seen anything. We could not even have even dreamt that something like this was possible, and all of a sudden it's in our in our lap.
+I am. It's just beyond belief. 22 years. I've never seen anything. We could not even have even dreamt that something like this was possible, and all of a sudden it's in our lap.
 
 [01:12:37] Art Bell:  
 All right. Well, look, an honest, straightforward question. Again, with respect to the dire things, the children, the milk, the sun's activities. How many people are going to die? Do you want to do you want to express any caution right now with respect to how quickly these things are going to happen? That you could be perhaps wrong. Do you want to correct any of the dire predictions that you've made?
@@ -1286,7 +1286,7 @@ And Charles Nungesser and François Coli, his navigator, these were these were d
 So somebody could go and look for the remains of the aircraft.
 
 [01:36:32] Edward A. Dames:  
-Well, we're going to we're going to recover the remains, and the reason that circle is 20 kilometers, we don't want to tell people exactly where the aircraft is. We want the glory of recovering.
+Well, we're going to recover the remains, and the reason that circle is 20 kilometers, we don't want to tell people exactly where the aircraft is. We want the glory of recovering.
 
 [01:36:41] Art Bell:  
 So you know exactly where.

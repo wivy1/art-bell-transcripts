@@ -5,7 +5,7 @@
 **Topics:** Philadelphia Experiment, Montauk Project, Time Travel  
 
 [00:00:20] Art Bell:  
-From the high desert in the great American Southwest. Good morning, everybody, or good evening, whatever the case may be, and welcome to another edition of Coast to Coast AM live talk radio throughout the nighttime. The very best of it, right here. And yes, this morning, if everything goes right, and it doesn't always, we'll have Al Bielek here, Al Bielek of the Philadelphia Experiment at midnight, and you have a most incredible story to hear. That's what I've got to say, and so I would suggest that you stick around for that. Al Bielek is really something else, and I know that a lot of you have not heard that story. It was an attempt to get the USS Eldridge to disappear, giving the U.S. the lead on the sea, on the on the high seas, the undisputed lead, and it is an experiment that went terribly wrong. And I think you'll find it fascinating. There's all kinds of other news to talk about, and in the first hour we'll get an opportunity to do that. But if you would like to comment on the whole concept of time travel, and the Philadelphia Experiment prior to next hour, you're welcome to do that.
+From the high desert in the great American Southwest. Good morning, everybody, or good evening, whatever the case may be, and welcome to another edition of Coast to Coast AM live talk radio throughout the nighttime. The very best of it, right here. And yes, this morning, if everything goes right, and it doesn't always, we'll have Al Bielek here, Al Bielek of the Philadelphia Experiment at midnight, and you have a most incredible story to hear. That's what I've got to say, and so I would suggest that you stick around for that. Al Bielek is really something else, and I know that a lot of you have not heard that story. It was an attempt to get the USS Eldridge to disappear, giving the U.S. the lead on the sea, on the high seas, the undisputed lead, and it is an experiment that went terribly wrong. And I think you'll find it fascinating. There's all kinds of other news to talk about, and in the first hour we'll get an opportunity to do that. But if you would like to comment on the whole concept of time travel, and the Philadelphia Experiment prior to next hour, you're welcome to do that.
 
 Of course, Africa, a very very bloody day for South Africa, at a critical time for the nation, very critical. It has been talked about and feared for months now. Well, yesterday those fears unfortunately came true. Serious black-white violence erupted in South Africa. The fighting is over the coming all race elections that are going to be in April, and the fighting now threatens those elections seriously. It was in Botswana, they rioted. Hundreds, thousands of Africans rioted, and it was pretty awful. Actually, it became a conflict between those who support elections and those who don't support them. White gunmen versus black gunmen. Two days of looting and rioting. The South African army moved in. A full civil war may be at hand. A full civil war in Africa. And as I always have done, and even more so this morning, I would like to ask you all: If, as now seems fairly likely, civil war does break out, would you say the United States ought to fight on one side or another, or stay out of it altogether, or perhaps go in as part of a UN force. In other words, should we be involved at any level in a bloody situation in South Africa, or would it be your view that we ought to stay out of it altogether?
 
@@ -595,7 +595,7 @@ Incest. But we're not talking about incest. Incest. No, no, no, it isn't.
 It's a result of man's perversion.
 
 [00:37:46] Art Bell:  
-So you think that a mixing of the of the human races is a perversion?
+So you think that a mixing of the human races is a perversion?
 
 [00:37:51] Caller 5:  
 Any time you let that part of your mind rule over logic, yeah, that's perversion.
@@ -827,7 +827,7 @@ That is correct, and the Institute was renowned then for being a think tank. It 
 By 1936, they had their first hardware test, was partly successful. which was enough indication that they were getting results to continue their research in that direction. And they continued with this until 1940, when they had a fully successful test at the Brooklyn Navy Yard with a small tender.
 
 [01:00:12] Art Bell:  
-Well, I assume before they tested on a on a ship that they were testing on smaller objects in a lab environment, isn't that correct?
+Well, I assume before they tested on a ship that they were testing on smaller objects in a lab environment, isn't that correct?
 
 [01:00:20] Al Bielek:  
 That was correct. They were starting to get results. They built an equipment sufficiently large to attempt to make a ship a tender approximately 250 tons invisible.
@@ -1130,7 +1130,7 @@ Did you know at that time, Al, what it was that they were going to involve you i
 No, we knew the whole story theoretically because it was not a classified project until the successful test in the Brooklyn Navy Yard.
 
 [01:20:49] Art Bell:  
-Ah, I'll tell you what we're going to do. We're coming up to a newscast here, so what I'm going to do is go ahead and pause for the news at the top of the hour. There will be a number of other stations at that point that will join us coming out of the top of the hour, and we will have Al Bielek from Atlanta, Georgia, tell us exactly what occurred with the real Philadelphia Experiment when they mounted all of this equipment, the RF equipment, the magnetics, both that were rotating and creating some some sort of incredible field on the on the first ship and tried the Philadelphia Experiment. So that's what we'll do when we come back right after the news at the top of the hour. Fascinating stuff. One of the last men alive to be able to tell the story. His name is Al Bielek, and he'll be back.
+Ah, I'll tell you what we're going to do. We're coming up to a newscast here, so what I'm going to do is go ahead and pause for the news at the top of the hour. There will be a number of other stations at that point that will join us coming out of the top of the hour, and we will have Al Bielek from Atlanta, Georgia, tell us exactly what occurred with the real Philadelphia Experiment when they mounted all of this equipment, the RF equipment, the magnetics, both that were rotating and creating some some sort of incredible field on the first ship and tried the Philadelphia Experiment. So that's what we'll do when we come back right after the news at the top of the hour. Fascinating stuff. One of the last men alive to be able to tell the story. His name is Al Bielek, and he'll be back.
 
 [01:22:06] Ross Mitchell (recording):  
 From the kingdom of Nye, this is Coast to Coast AM with Art Bell on the CBC Radio Network.
@@ -1828,7 +1828,7 @@ I'm calling from Eugene, Oregon.
 All right, KPNW, go ahead.
 
 [02:21:26] Caller 8:  
-I'm curious. What's the what's the difference between invisibility and time travel?
+I'm curious. What's the difference between invisibility and time travel?
 
 [02:21:32] Art Bell:  
 All right, that actually is a pretty good question, Al. What what do you have to say?

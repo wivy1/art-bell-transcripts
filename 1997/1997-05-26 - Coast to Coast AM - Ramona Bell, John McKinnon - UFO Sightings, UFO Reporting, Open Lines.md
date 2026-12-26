@@ -1737,7 +1737,7 @@ Oh, I see.
 What I'm trying to ask you though is is how would I go about finding somebody to do that or to finish that for me? I just wanted to get it over with.
 
 [01:50:14] Art Bell:  
-Well, you go to a publisher with the with the manuscript.
+Well, you go to a publisher with the manuscript.
 
 [01:50:17] Caller 26 (Dave):  
 Wouldn't they laugh at me if I gave them my handwritten version of this thing? You know.
@@ -1848,7 +1848,7 @@ Yeah, it was just the point. I guess I was trying to make was apparently for whe
 I understand, and
 
 [01:54:29] Caller 27 (Floyd):  
-And and it worked. The other thing was, I just caught the tail end last night of a of a deal where the man up in Seattle, the the Flying Saucer Reporting Bureau, said that in West Palm they had people on their knees praying about a.
+And and it worked. The other thing was, I just caught the tail end last night of a deal where the man up in Seattle, the the Flying Saucer Reporting Bureau, said that in West Palm they had people on their knees praying about a.
 
 [01:54:45] Art Bell:  
 Yep, and there's been a follow-up to that. I got a fax today saying that within hours of that, the West Palm Beach Sheriff's Department had to be evacuated because the Halon system went off, and they don't for absolutely no reason whatsoever, and that just doesn't happen with Halon.

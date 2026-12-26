@@ -463,7 +463,7 @@ It certainly is. Good morning, everybody. It is very good to be here. Open lines
 Tomorrow night. Richard Hoagland, Richard C. Hoagland of the Enterprise Mission, used to be called the Mars Mission. Now it's the Enterprise Mission, and he's got a lot to tell you. Some of it is going to concern, Well, Jupiter. Well, one of Jupiter's moons, and a lot more. You know what it's like when Richard is around. Graham Hancock and others, I think, have very well indeed paved the way for what the incredible Mr. Hoagland is going to be doing tomorrow night. So that's something you definitely don't want to miss. Believe me, you don't want to miss that.
 
 [00:41:46] Art Bell:  
-The Nebraska crop circle photograph is now on my web page. You'll find it in the Linda Howe section, along with the other crop circles. There is a new and fascinating crop circle in Chehalis, Washington, and I've got a photograph of it. This one just discovered. So, crop circles everywhere. Flight 800, a continuing subject of discussion. You all should by now be aware of the events of the day. There's a very little, teeny, teeny bit of audio that they're going to try to decipher. It's a, it's a tough job. I'll tell you what, it's a tough job they face. It's a fraction of a second, and I'm going to give some of you computer users a little job yourself, trying to decipher something that I'm that I that I happen to have, and I don't want to tell you too much about it just yet. West of the Rockies, you're on the air.
+The Nebraska crop circle photograph is now on my web page. You'll find it in the Linda Howe section, along with the other crop circles. There is a new and fascinating crop circle in Chehalis, Washington, and I've got a photograph of it. This one just discovered. So, crop circles everywhere. Flight 800, a continuing subject of discussion. You all should by now be aware of the events of the day. There's a very little, teeny, teeny bit of audio that they're going to try to decipher. It's a tough job. I'll tell you what, it's a tough job they face. It's a fraction of a second, and I'm going to give some of you computer users a little job yourself, trying to decipher something that I'm that I that I happen to have, and I don't want to tell you too much about it just yet. West of the Rockies, you're on the air.
 
 [00:42:49] Caller 6 (Danny):  
 Hello, it's Danny from Clackamas, Oregon.
@@ -2244,7 +2244,7 @@ Yeah.
 To the Supreme Court, and then after that, a three-judge panel would review and reject any inmate's appeal or reappeal as trivial before it could proceed. So, in other words, they'd get one shot at the Supreme Court, and that's it. Goodbye, good night.
 
 [02:06:17] Caller 30 (Chris):  
-Exactly. Oh, you have you have a lot of people on condemned—in the condemned units in the, in the prisons right now that their appeals, their their life expectancy will run out before their appeals do.
+Exactly. Oh, you have you have a lot of people on condemned—in the condemned units in the prisons right now that their appeals, their their life expectancy will run out before their appeals do.
 
 [02:06:31] Art Bell:  
 Yeah.
@@ -2253,7 +2253,7 @@ Yeah.
 And that's one of the problems with the overcrowding just around the United States in general.
 
 [02:06:36] Art Bell:  
-No, there's no doubt about it. So I, I agree with the basic premise, but I still I still would kind of like to work around the Constitution, Bill of Rights, that sort of thing.
+No, there's no doubt about it. So I, I agree with the basic premise, but I still would kind of like to work around the Constitution, Bill of Rights, that sort of thing.
 
 [02:06:44] Caller 30 (Chris):  
 Oh yeah, yeah.
@@ -3042,7 +3042,7 @@ I sent you the Hill Street Blues WAV.
 Ah, oh yes.
 
 [02:30:45] Caller 39 (John):  
-Yes, I'm in my own little hell right now because I'm at work, and I could I can't sample what you're sending over the over the air.
+Yes, I'm in my own little hell right now because I'm at work, and I could I can't sample what you're sending over the air.
 
 [02:30:53] Art Bell:  
 My secret message.
@@ -3416,7 +3416,7 @@ Hi. I'm
 Sorry.
 
 [02:45:09] Caller 43:  
-There's a there's a farmer lives in Southern Utah.
+There's a farmer lives in Southern Utah.
 
 [02:45:12] Art Bell:  
 A farmer in Southern Utah.
@@ -4058,7 +4058,7 @@ And I'm just wondering if, if it were that the case, that maybe
 The. No, I thought we'd already been paid back for that.
 
 [03:11:02] Caller 53 (Russ):  
-Yeah, but I just think it maybe because of that frigate situation, knocking down that Iranian airliner, they're crazy enough to do that, you know. So I just, I just thought I'd bring that up to you.
+Yeah, but I just think it maybe because of that frigate situation, knocking down that Iranian airliner, they're crazy enough to do that, you know. So I just thought I'd bring that up to you.
 
 [03:11:14] Art Bell:  
 Well, if it turns out to be state-sponsored terrorism, and they actually pin it, for example, on Iran, there will be military action. Bill Clinton, Bob Dole, whoever is in the White House, will have no choice. There will be military action.

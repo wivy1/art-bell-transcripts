@@ -993,7 +993,7 @@ It's a medical condition, the name of which escapes me. We had done a story earl
 Wow. What about the ark? Now, I've seen photographs of Mount Ararat that appear to show an ark there. Have you seen those?
 
 [01:16:32] Jim Forbes:  
-I have seen those photographs, and the appearance. I would agree with you, and it's similar to the appearance of the face on Mars. I mean, there's no, there's no doubt of the appearance. What it seems to suggest.
+I have seen those photographs, and the appearance. I would agree with you, and it's similar to the appearance of the face on Mars. I mean, there's no doubt of the appearance. What it seems to suggest.
 
 [01:16:48] Art Bell:  
 Is anybody going to dig this thing up? Do you know?

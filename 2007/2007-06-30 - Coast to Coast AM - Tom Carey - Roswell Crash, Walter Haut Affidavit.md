@@ -929,7 +929,7 @@ I sure would.
 All right, so we have actually several three crash sites.
 
 [01:43:13] Tom Carey:  
-Yes, total. Believe there. Well, one is one is what we call a body site. It wasn't a it wasn't a case where the craft came down and crashed again. It's just that it blew up over Brazel's sheep pasture, perhaps struck with lightning. Perhaps a malfunction of some sort.
+Yes, total. Believe there. Well, one is one is what we call a body site. It wasn't a case where the craft came down and crashed again. It's just that it blew up over Brazel's sheep pasture, perhaps struck with lightning. Perhaps a malfunction of some sort.
 
 [01:43:33] Art Bell:  
 Actually, I was going to additionally ask: Is there any possibility, or has it been suggested, Tom, that we may have shot it down?
@@ -1265,7 +1265,7 @@ Oh yes. Well, hello.
 Hi there.
 
 [02:04:23] Tom Carey:  
-Yes, we, you know, we talk to Bob as often as we can. I understand he's in a he's in a assisted care facility now. Is that
+Yes, we, you know, we talk to Bob as often as we can. I understand he's in a assisted care facility now. Is that
 
 [02:04:33] Caller 8 (John):  
 That's correct? Yes, he's had some health problems and he's not going to make it to Roswell this year. And he's sad about that. And we're all hoping he gets better. But he's a he was great guy.
@@ -1313,7 +1313,7 @@ No, he didn't. He didn't ever say he saw the bodies. He just saw the material be
 Okay.
 
 [02:07:29] Caller 8 (John):  
-He but Walter had Walter had talked to my dad and told him about the about the bodies and about the other things and there were there were a lot of people that you know they didn't they kept it all pretty close to the vest nobody wanted to get in trouble and they were all they were all very strict military men they lived up to their oath of silence they didn't want to they didn't want to mess it up I mean they were they were stand up guys and anybody that'll do a little homework I know I have some friends that that think I'm just you know they just go okay great you know and I go okay well do a little research they were men of America's greatest generation
+He but Walter had Walter had talked to my dad and told him about the about the bodies and about the other things and there were there were a lot of people that you know they didn't they kept it all pretty close to the vest nobody wanted to get in trouble and they were all they were all very strict military men they lived up to their oath of silence they didn't want to mess it up I mean they were they were stand up guys and anybody that'll do a little homework I know I have some friends that that think I'm just you know they just go okay great you know and I go okay well do a little research they were men of America's greatest generation
 
 [02:08:11] Art Bell:  
 Yeah, I was going to say it's a very different generation we're in now
@@ -1577,7 +1577,7 @@ Yes.
 The Admiral Byrd's expedition to the South Pole, where they had the UFO bases or the U-boat bases, secret bases? Was there a secret war going on at this time? And what you know was Roswell kind of at the center of that? You know, based on well, this was where the bomber wing that that dropped the atomic bombs in the end of World War II. I'm I just I'm kind of wondering you know with this piece of the puzzle coming in, it's trying to make a lot of those other questions a lot more important. Any comments?
 
 [02:24:34] Tom Carey:  
-Well, I'm not sure about a secret war, but certainly New Mexico was the hub of military activity in 1947. We had the White Sands Proving Grounds west of Roswell, where the captured German V2 rockets were being tested. We had the development of the atomic bomb in New Mexico, with the first detonation in 1945 at Trinity Site. Had Los Alamos there, number of air bases, and the and the only atomic bomb strike force in the world was stationed at Roswell. So we don't like to speculate, but if I'm flying through the universe and would want to pick a place to visit on Earth in 1947, it might be New Mexico, but and certainly Operation Paperclip, the captured German scientists were housed at Fort Bliss in El Paso, Texas, at the time, headed up by Wernher von Braun. And we did get a lead from a woman in Georgia a few years ago. She had a college roommate in 1964 whose father was one of the Paperclip Germans, and she told the story that her father told her that he saw the Roswell aliens, and this is in 1964 or earlier from the Roswell crash. Unfortunately, we've never been able to find the roommate of our source.
+Well, I'm not sure about a secret war, but certainly New Mexico was the hub of military activity in 1947. We had the White Sands Proving Grounds west of Roswell, where the captured German V2 rockets were being tested. We had the development of the atomic bomb in New Mexico, with the first detonation in 1945 at Trinity Site. Had Los Alamos there, number of air bases, and the only atomic bomb strike force in the world was stationed at Roswell. So we don't like to speculate, but if I'm flying through the universe and would want to pick a place to visit on Earth in 1947, it might be New Mexico, but and certainly Operation Paperclip, the captured German scientists were housed at Fort Bliss in El Paso, Texas, at the time, headed up by Wernher von Braun. And we did get a lead from a woman in Georgia a few years ago. She had a college roommate in 1964 whose father was one of the Paperclip Germans, and she told the story that her father told her that he saw the Roswell aliens, and this is in 1964 or earlier from the Roswell crash. Unfortunately, we've never been able to find the roommate of our source.
 
 [02:26:20] Art Bell:  
 Okay, you know it's always made sense to me, Tom, that if there are others out there, and I am convinced there are, our detonation of a nuclear weapon above ground would beyond anything else.

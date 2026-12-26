@@ -38,7 +38,7 @@ Yes, sir.
 Well, we're in Texas. All right, good. This is pretty frightening stuff. What is it that you think is going to happen, Larry? And when is it going to happen? And what will it do?
 
 [00:09:42] Larry Wilson:  
-Well, Art, in a in a nutshell, I've come to the conclusion that there there is an end to the world as we know it, and it's and the events that lead up to the end and the establishment of God's kingdom. There are a series or a sequence of events described in the Book of Revelation, as I have come to understand it. Let me let me go back a little ways and tell you that in 1988, I concluded that the Earth was going to be impacted by two, a binary pair asteroid impacts.
+Well, Art, in a nutshell, I've come to the conclusion that there there is an end to the world as we know it, and it's and the events that lead up to the end and the establishment of God's kingdom. There are a series or a sequence of events described in the Book of Revelation, as I have come to understand it. Let me let me go back a little ways and tell you that in 1988, I concluded that the Earth was going to be impacted by two, a binary pair asteroid impacts.
 
 [00:10:35] Art Bell:  
 Larry, these are incredible statements, and I've been neglectful. I probably should have done it. I don't know that I've got a good strict bio on you. What is your background?
@@ -128,7 +128,7 @@ Yes.
 On what basis do you do that? Isn't is it not traditional that no man shall know the time?
 
 [00:15:29] Larry Wilson:  
-No man knows the day or the hour of Christ's return. That's a that's a foregone conclusion.
+No man knows the day or the hour of Christ's return. That's a foregone conclusion.
 
 [00:15:36] Art Bell:  
 Well, how does a man know about the trumpets that have begun to blow?
@@ -341,7 +341,7 @@ Yes.
 It would be visible in our daytime sky, which would be something to behold.
 
 [00:29:47] Larry Wilson:  
-Well, the the these things come at us so fast, and there are so many of them that it's impossible to track them all, and to see them all because in space a one-mile asteroid, one mile in diameter, is so tiny compared to the distances and the and the span involved that it's just an incredibly it's truly the needle in the haystack.
+Well, the the these things come at us so fast, and there are so many of them that it's impossible to track them all, and to see them all because in space a one-mile asteroid, one mile in diameter, is so tiny compared to the distances and the span involved that it's just an incredibly it's truly the needle in the haystack.
 
 [00:30:18] Art Bell:  
 Well, I guess it is because my recollection is, and maybe you can answer why. But I've been in talk radio for years, and it was a couple of years ago, I guess. We had a couple of near misses. The Associated Press reported on them, and the interesting thing was, there were very near misses, and they said, they reported it after the fact. In other words, we just had a very near miss in both cases. It was reported the next day or the next week.
@@ -922,7 +922,7 @@ Yes, that's right.
 All right. You don't know what you're in for.
 
 [01:04:12] Larry Wilson:  
-Well, we we the book is absolutely free. There's no obligation or any any hidden strings. We we just make it free as a as a way of saying thanks for listening.
+Well, we we the book is absolutely free. There's no obligation or any any hidden strings. We we just make it free as a way of saying thanks for listening.
 
 [01:04:28] Art Bell:  
 Here's the fax. Dear Art. Personally, I believe the writing of the Bible is a warning. We can't let these doom criers-that's you-make us believe there is no hope. There is always hope. We have been getting warnings for a long time. Let's start doing something about it. Tony in Vancouver, Washington. When one listens to you and people like you speak, Larry, it seems there is an inevitability to what you are saying, and but then you sort of qualify it and say, "But maybe it won't happen."
@@ -1354,7 +1354,7 @@ I hear your angst in the sense of this whole thing of religion and having to be 
 I talked about all the. I can't believe it. Yeah, I can't believe it. I mean, I'm sorry. I don't believe it. I don't believe that the born agains and the you know the particularly religious devotees are going to be all sucked up, while the rest of us who haven't taken that step are going to be left behind, be hit by meteor and.
 
 [01:51:53] Caller 11 (Midiana):  
-Well, I've been baptized, you know, but I mean, I hate to I hate to put it on someone, you know, out there in outer Mongolia who hasn't, you know, and by the way, I did get through to his line on his book. He's going to be really busy on that. And no, you haven't brought this up yet. I mean, I could talk about Bosnia, but one thing that's really been on my mind is there was a custody case in Texas where a judge told a woman she's Mexican by birth, she lives in the United States, and she was trying to make her daughter bilingual, who's five. And
+Well, I've been baptized, you know, but I mean, I hate to put it on someone, you know, out there in outer Mongolia who hasn't, you know, and by the way, I did get through to his line on his book. He's going to be really busy on that. And no, you haven't brought this up yet. I mean, I could talk about Bosnia, but one thing that's really been on my mind is there was a custody case in Texas where a judge told a woman she's Mexican by birth, she lives in the United States, and she was trying to make her daughter bilingual, who's five. And
 
 [01:52:25] Art Bell:  
 Oh, I'm very familiar with the case. Yes,
@@ -1978,7 +1978,7 @@ What story out of L.A.? No, I didn't hear a story out of L.A.
 Really?
 
 [02:42:11] Caller 22 (Charlie Liberal):  
-But whatever. Here's the bottom line. You know, we could go either way in the next century, but the next century is not going to be for us. It's going to be for our children. And the and the thing about it is, man has one great weakness, and that is he tends to give in to fear and ignorance. Just like some island guy, he'll see it snowing on the island and an earthquake on the island, and rather than deal with the problem, he hides and says the gods are coming to get me. We need to be. We need to put aside our fears and realize that if it's going to be the end of the world, there's nothing. And there's nothing we can do about it. Fine, but but we ought to start thinking, thinking forward for our children. That's moving forward and doing the things that we need to do. And I think these Bible thumpers. toward the end of the world, and you listen to these people. What do they talk about? They don't talk about the things that we can do to make the future better. They don't talk about where we can go with science. They talk about who's going to be saved, who's not going to be saved, where you need to go to be saved.
+But whatever. Here's the bottom line. You know, we could go either way in the next century, but the next century is not going to be for us. It's going to be for our children. And the thing about it is, man has one great weakness, and that is he tends to give in to fear and ignorance. Just like some island guy, he'll see it snowing on the island and an earthquake on the island, and rather than deal with the problem, he hides and says the gods are coming to get me. We need to be. We need to put aside our fears and realize that if it's going to be the end of the world, there's nothing. And there's nothing we can do about it. Fine, but but we ought to start thinking, thinking forward for our children. That's moving forward and doing the things that we need to do. And I think these Bible thumpers. toward the end of the world, and you listen to these people. What do they talk about? They don't talk about the things that we can do to make the future better. They don't talk about where we can go with science. They talk about who's going to be saved, who's not going to be saved, where you need to go to be saved.
 
 [02:43:13] Art Bell:  
 Charlie, Charlie, I don't think that science is necessarily going to make the world socially better. Nor do I necessarily accuse science, as many do, the Unabomber, for example, for being responsible for the world's ills right now.

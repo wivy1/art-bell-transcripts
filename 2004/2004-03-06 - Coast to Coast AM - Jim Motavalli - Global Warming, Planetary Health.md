@@ -382,7 +382,7 @@ Well, the reason I was calling you, maybe you could ask your guest tonight. I'm 
 Yes.
 
 [00:39:36] Caller 7:  
-And one of the direct correlations that they supposedly found through satellite imaging was that there was a direct correlation between sunspots and hurricane activity on the on the Gulf Coast.
+And one of the direct correlations that they supposedly found through satellite imaging was that there was a direct correlation between sunspots and hurricane activity on the Gulf Coast.
 
 [00:39:48] Art Bell:  
 Yes,
@@ -559,7 +559,7 @@ Well, let me just comment on that idea that what we're experiencing is a natural
 Right.
 
 [00:53:43] Jim Motavalli:  
-Goes up and down, and it's very evenly up and down. But if you if you see it on a scale now, you'll see that from the period where we started burning coal and started using the internal combustion engine, you see an absolute straight line up. And if you see this on charts, it's very very disconcerting because you can see where we started doing this, and the temperature rise absolutely correlates with that. And we can tell what the climate was over time over the last 400,000 years because of ice cores that have been taken in the in the Antarctic. They are able to look at these ice cores to measure the quality or the quantity of carbon dioxide in the air.
+Goes up and down, and it's very evenly up and down. But if you if you see it on a scale now, you'll see that from the period where we started burning coal and started using the internal combustion engine, you see an absolute straight line up. And if you see this on charts, it's very very disconcerting because you can see where we started doing this, and the temperature rise absolutely correlates with that. And we can tell what the climate was over time over the last 400,000 years because of ice cores that have been taken in the Antarctic. They are able to look at these ice cores to measure the quality or the quantity of carbon dioxide in the air.
 
 [00:54:25] Art Bell:  
 Sure.
@@ -589,7 +589,7 @@ They're below sea level.
 Well, yeah, and any rise in sea level would put New Orleans, you know, kind of underwater.
 
 [00:55:49] Jim Motavalli:  
-It's a similar situation to much of Holland, which we reported on in Feeling the Heat, that they've had to they've had to deal with rising tide for quite a long time, and Holland is probably better prepared for global warming than other parts of the world because it's already been on their agenda for a long time.
+It's a similar situation to much of Holland, which we reported on in Feeling the Heat, that they've had to deal with rising tide for quite a long time, and Holland is probably better prepared for global warming than other parts of the world because it's already been on their agenda for a long time.
 
 [00:56:07] Art Bell:  
 Well, that's because the water's already going up there, right? What are they actually doing? Just building more levees? Doing what?
@@ -805,13 +805,13 @@ They found something like a 70% drop in phytoplankton, which is near the bottom 
 Yes,
 
 [01:12:20] Jim Motavalli:  
-And we also studied in one of our chapters. We visited Antarctica, where scientists are looking at what penguins eat, and they're finding a loss of krill that their that their diets are changing because there isn't as much krill available, and this is largely because of loss of Arctic ice.
+And we also studied in one of our chapters. We visited Antarctica, where scientists are looking at what penguins eat, and they're finding a loss of krill that their diets are changing because there isn't as much krill available, and this is largely because of loss of Arctic ice.
 
 [01:12:42] Art Bell:  
 All right, a lot of people sit out there and say bottom of the food chain plankton. Who cares?
 
 [01:12:48] Jim Motavalli:  
-Well, we're on the we're on the food chain too.
+Well, we're on the food chain too.
 
 [01:12:50] Art Bell:  
 Well, I understand that. Or the penguins. They can't find the right thing to eat. Who cares? I mean, come on. I've got to get to work tomorrow. I've got things to do. Don't bother me with this. Why should I care if the plankton are disappearing?
@@ -876,7 +876,7 @@ But we're not.
 We're not.
 
 [01:17:32] Art Bell:  
-Nor do many of us wish to be. So what do you think the world really can support in terms of population before it becomes overstressing on the on the earth's resources?
+Nor do many of us wish to be. So what do you think the world really can support in terms of population before it becomes overstressing on the earth's resources?
 
 [01:17:46] Jim Motavalli:  
 I think we've passed that carrying capacity now. That's why we're facing what they call the fifth extinction.
@@ -969,7 +969,7 @@ Huge. It would be huge.
 Well, then why not?
 
 [01:22:19] Jim Motavalli:  
-Well, what we just need. All we would need to do is adopt the California emission laws nationally. The national emission laws are much more lax, and car makers have a history. I'm a, I'm a car reporter. I write a weekly car review column.
+Well, what we just need. All we would need to do is adopt the California emission laws nationally. The national emission laws are much more lax, and car makers have a history. I'm a car reporter. I write a weekly car review column.
 
 [01:22:33] Art Bell:  
 Right.
@@ -1065,7 +1065,7 @@ You know, one of the funny things about Mad Max is supposedly there's a worldwid
 Probably not. But again, the larger picture of what I'm talking about there-a sort of an environment gone crazy, that's pictured in a lot of science fiction right now. Is that a possibility if we don't turn things around?
 
 [01:30:52] Jim Motavalli:  
-Yes, I think we're already seeing signs of the very worrying signs that we're disturbing some of the basic processes of the environment. As your caller mentioned, disturbing and reducing the amount of phytoplankton in the phytoplankton in the water has ripples all through the water column, and that is what we are beginning to experience. We haven't seen the dire effects of all of these things yet. It's a cumulative thing; they're beginning to add up.
+Yes, I think we're already seeing signs of the very worrying signs that we're disturbing some of the basic processes of the environment. As your caller mentioned, disturbing and reducing the amount of phytoplankton in the water has ripples all through the water column, and that is what we are beginning to experience. We haven't seen the dire effects of all of these things yet. It's a cumulative thing; they're beginning to add up.
 
 [01:31:27] Art Bell:  
 If you were to make a guess at when we will see the dire effects, ones that will make the average person go, whatever. Damn, you know, this is really serious. More serious than terrorism or whatever. You know, get to that point that the Pentagon forecast. When when might that be? How far away?
@@ -1095,7 +1095,7 @@ Well, we have a chapter in our book, "Feeling the Heat," on New York City. I wro
 Yes.
 
 [01:32:30] Jim Motavalli:  
-With a man who conducts sea kayak voyages, and he showed me where the water level had risen against a sign on the on the dock there, and that's the kind of thing that some people would dismiss as anecdotal. They would say it doesn't prove anything, and indeed it doesn't. It's just that what we show in our book is these things are cumulative, and we cite a very effective study of New York City, that shows some of the effects that global warming could cause, and these include flooding of many low-lying areas, including the New York City airports.
+With a man who conducts sea kayak voyages, and he showed me where the water level had risen against a sign on the dock there, and that's the kind of thing that some people would dismiss as anecdotal. They would say it doesn't prove anything, and indeed it doesn't. It's just that what we show in our book is these things are cumulative, and we cite a very effective study of New York City, that shows some of the effects that global warming could cause, and these include flooding of many low-lying areas, including the New York City airports.
 
 [01:33:11] Art Bell:  
 That would do it.
@@ -1298,7 +1298,7 @@ Oh well,
 And even that is only a very little thing. It's a little thing. It's a start.
 
 [01:47:14] Art Bell:  
-Well, we didn't do that. We walked away from Kyoto, and moreover, we're continuing in our in our same ways. Now, that's just the way it is, and it's that way because basically of politics. Listen, stay where you are. We're at the break point. When we come back, that's where we'll pick up. And no, we're ant- not anti-Bush. I kind of like President Bush, but. But we've got to get underway and get moving on certain things, or else.
+Well, we didn't do that. We walked away from Kyoto, and moreover, we're continuing in our same ways. Now, that's just the way it is, and it's that way because basically of politics. Listen, stay where you are. We're at the break point. When we come back, that's where we'll pick up. And no, we're ant- not anti-Bush. I kind of like President Bush, but. But we've got to get underway and get moving on certain things, or else.
 
 [01:47:59] Fleetwood Mac (recording):  
 Break
@@ -1514,7 +1514,7 @@ Yeah, exactly.
 We went all over the world. We got this information. We put it together. We are all of this stuff is based on either our own direct observation or the scientific literature. It's just that as an editor and as a reporter, I can put this in ways that you can understand it. You can follow it, which has always been a problem with the literature on climate change. It's very complex. These scientists talk to each other, and a lot of this information comes out in scientific conferences where they have their little PowerPoint displays, but that doesn't mean it reaches the public. My idea was to really get this in front of as large an audience as possible.
 
 [02:06:09] Art Bell:  
-Well, here's a question for you, Jim. You write for, for example, the prestigious New York Times. When you go to them with a, with a story of this magnitude, for example, is it warmly greeted by the Times, or are they, ah, what's the right word? Are they sensitive to the possible political implications of what you're saying?
+Well, here's a question for you, Jim. You write for, for example, the prestigious New York Times. When you go to them with a story of this magnitude, for example, is it warmly greeted by the Times, or are they, ah, what's the right word? Are they sensitive to the possible political implications of what you're saying?
 
 [02:06:30] Jim Motavalli:  
 Well, I've written many stories for the Times that have environmental implications. I haven't done climate stories for them, and I've never approached them with that. So, how they would react to it is unsure. The Times has never turned me down on an environmental story for fear of how sensitively it would be.
@@ -1559,7 +1559,7 @@ That's the big question. I mean, grilling on your barbecue in the summer is usin
 It isn't sustainable. So, when do you think the American dream, as we know it, is no longer in practice sustainable? Meaning, the changes will be all around us. You think twenty years?
 
 [02:08:28] Jim Motavalli:  
-Well, I like to I like to stay optimistic, Art, and see that we're going to evolve. We are going to evolve as a species, and we're going to develop sustainability. We're going to be able to figure out ways of preserving some semblance of the American lifestyle without harming the atmosphere, without generating carbon dioxide. I think if you look at the great sweep of human history, you'll end up seeing that the age of oil will be a very short time.
+Well, I like to stay optimistic, Art, and see that we're going to evolve. We are going to evolve as a species, and we're going to develop sustainability. We're going to be able to figure out ways of preserving some semblance of the American lifestyle without harming the atmosphere, without generating carbon dioxide. I think if you look at the great sweep of human history, you'll end up seeing that the age of oil will be a very short time.
 
 [02:08:59] Art Bell:  
 Indeed. All right. Well, that that's that's way optimistic. No question about it. Stand by. We're at the top of the hour. When we come back, we'll go to the phones. We'll see what all of you have to say. So let's rock.
@@ -2099,7 +2099,7 @@ No, but this is not one that you could buy.
 But I mean, why not make this device available to all ecologically conscious people who would wish to order it?
 
 [02:48:22] Jim Motavalli:  
-Well, I believe the I believe the Ford Focus PZEV is available nationwide, and you can. I think that may be the only one you can get just about anywhere. And that's a very very good car that I spent quite a bit of time in myself.
+Well, I believe the Ford Focus PZEV is available nationwide, and you can. I think that may be the only one you can get just about anywhere. And that's a very very good car that I spent quite a bit of time in myself.
 
 [02:48:37] Art Bell:  
 All right.
@@ -2153,7 +2153,7 @@ I haven't heard of the Florida mountains.
 No, no, you don't.
 
 [02:49:48] Jim Motavalli:  
-But we have in the in the book we have a whole chapter on coral bleaching in the Florida Keys because this is this is a huge problem. It still looks beautiful off Key West and everything, but under the sea, we've had dramatic effects. And I do think Florida is one of the areas that's threatened not just by sea level rise, but particularly by an increase in storm activity. And Florida, in our book, we show pictures of how the Florida environment is very built up. It's built up right to the water's edge because of how valuable that waterfront property is, and that gives storms, it gives beach areas nowhere to go because there's nowhere to retreat to. The water can't retreat into a natural area; it goes into people's basements.
+But we have in the book we have a whole chapter on coral bleaching in the Florida Keys because this is this is a huge problem. It still looks beautiful off Key West and everything, but under the sea, we've had dramatic effects. And I do think Florida is one of the areas that's threatened not just by sea level rise, but particularly by an increase in storm activity. And Florida, in our book, we show pictures of how the Florida environment is very built up. It's built up right to the water's edge because of how valuable that waterfront property is, and that gives storms, it gives beach areas nowhere to go because there's nowhere to retreat to. The water can't retreat into a natural area; it goes into people's basements.
 
 [02:50:38] Art Bell:  
 Yes,

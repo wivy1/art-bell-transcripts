@@ -258,7 +258,7 @@ I'm afraid I don't have much to offer you, sir.
 All right.
 
 [00:31:16] Caller 3 (Charlie):  
-Well, that we're really concerned about the public and how they're being treated here. We understood that that there's two issues that are being worked pretty heavily in the San Francisco area in the media, on the radio and on television. And they are an issue the new reformulated gasoline and this enhanced IM program, which we perceive as a as a car crushing program or a vehicle confiscation program.
+Well, that we're really concerned about the public and how they're being treated here. We understood that that there's two issues that are being worked pretty heavily in the San Francisco area in the media, on the radio and on television. And they are an issue the new reformulated gasoline and this enhanced IM program, which we perceive as a car crushing program or a vehicle confiscation program.
 
 [00:31:40] Art Bell:  
 Well, there are a lot of cars out there that ought to be crushed.
@@ -536,7 +536,7 @@ One is, which side do you part your hair on?
 My left side, and then I erase the part. I I just do that as part of the trap. And I
 
 [00:37:42] Caller 7:  
-Asked, I've got a couple of pictures of you, and what the pictures are, it's a it's a mirror image. One, you've got your hair part on the right. One, it's on the left. I got that when I set off for the travel stuff, and there were two different pictures, but it's the same picture. Somebody flipped the negative, and I was trying to figure out which one's right.
+Asked, I've got a couple of pictures of you, and what the pictures are, it's a mirror image. One, you've got your hair part on the right. One, it's on the left. I got that when I set off for the travel stuff, and there were two different pictures, but it's the same picture. Somebody flipped the negative, and I was trying to figure out which one's right.
 
 [00:37:58] Art Bell:  
 Which one's right? Well, I put it on the left, and then I sort of erase it with a, you know, I blow blow dry my hair.
@@ -2298,7 +2298,7 @@ No.
 Never. How did you do what you did?
 
 [01:50:42] Caller 35 (Craig):  
-Well, I just, I just kind of tried to picture like the area, like around, like a desert and a house, and I like zoomed in.
+Well, I just kind of tried to picture like the area, like around, like a desert and a house, and I like zoomed in.
 
 [01:50:53] Art Bell:  
 And you zoomed in.
@@ -5182,7 +5182,7 @@ Is that is that like whistling past the graveyard, or?
 Oh, I guess it is a little that way. Yeah, my humor-you've got to learn about it. It's very dry and very incomprehensible sometimes, on purpose.
 
 [03:18:20] Caller 201 (Mitch):  
-Do your friends and your and your mate comment on it often in that regard?
+Do your friends and your mate comment on it often in that regard?
 
 [03:18:24] Art Bell:  
 They understand it.
