@@ -101,7 +101,25 @@ And when you looked at this object through binoculars, what did you see?
 Nice round, circular object, kind of a molten orange, with a little bit of reddish color to it.
 
 [00:19:59] Linda Moulton Howe (recording):  
-And when you say molten, I think of lava. Right. Do you mean that it had a kind of motion to it? Yeah. So that the whatever the surface of this orange glowing was, it did appear to have some kind of flowing motion. Right, which people have described in other sightings as well.
+And when you say molten, I think of lava.
+
+[00:20:02] Larry Riesel (recording):  
+Right.
+
+[00:20:03] Linda Moulton Howe (recording):  
+Do you mean that it had a kind of motion to it?
+
+[00:20:05] Larry Riesel (recording):  
+Yeah.
+
+[00:20:08] Linda Moulton Howe (recording):  
+So that the whatever the surface of this orange glowing was, it did appear to have some kind of flowing motion.
+
+[00:20:15] Larry Riesel (recording):  
+Right.
+
+[00:20:16] Linda Moulton Howe (recording):  
+Which people have described in other sightings as well.
 
 [00:20:20] Nona (recording):  
 It was the slow, like you know, a lava lamp. No lava lamp. Well, it was so brilliant, and it just kind of looked like that, but it was quick. It was thick. I don't know how.
@@ -782,7 +800,19 @@ So we just assumed it was, you know, a neighbor or a prowler or, you know, God k
 Yeah.
 
 [01:34:43] Barry Taff:  
-We see this older man just fade away, like in a movie, just dissolve. What's left is the man who brought us into the house, and he's taller and much younger. All right. He was a cadet at the police academy at that time, and we just stood there like, what? Yeah. And he came to, and he was bruised. He didn't remember anything that had happened, and we described what we had seen, and he was shocked. We helped him up to his feet. He excused himself, you know, and he went to the bedroom, pulled a picture out of his dead grandfather, who was the one that he told us was haunting the house, who up to that time we had never seen. And the picture he showed us was exactly what we saw attack me.
+We see this older man just fade away, like in a movie, just dissolve. What's left is the man who brought us into the house, and he's taller and much younger.
+
+[01:34:57] Art Bell:  
+All right.
+
+[01:34:57] Barry Taff:  
+He was a cadet at the police academy at that time, and we just stood there like, what?
+
+[01:35:04] Art Bell:  
+Uh, yeah.
+
+[01:35:05] Barry Taff:  
+And he came to, and he was bruised. He didn't remember anything that had happened, and we described what we had seen, and he was shocked. We helped him up to his feet. He excused himself, you know, and he went to the bedroom, pulled a picture out of his dead grandfather, who was the one that he told us was haunting the house, who up to that time we had never seen. And the picture he showed us was exactly what we saw attack me.
 
 [01:35:32] Art Bell:  
 You know, whether it was the first story you told about the pennies falling, or the one you just now told, as I told my audience during the break, or some of my audience during the break, look, I'm really going to be honest with you. If one of those things happened to me, I'd wet my pants. I'd run, and I don't know when I'd stop. I mean, it would scare me so thoroughly, so profoundly, that I couldn't handle it. I don't know that I could handle it. And how even a an objective investigator like yourself, I mean, how do you handle that?
@@ -1439,28 +1469,40 @@ Okay.
 I listen to you on AudioNet now because I can't stay up all night.
 
 [02:42:38] Art Bell:  
-That's fine.
+That's fine. That's where we are.
 
 [02:42:39] Caller 5:  
-That's where we are.
-
-[02:42:39] Art Bell:  
-Yes.
-
-[02:42:40] Caller 5:  
-I have cats, and I lost five of them here in the last two years. Four this year, and didn't have any. Well, it's not a problem because they don't bother me.
+Yeah. I have cats, and I lost five of them here in the last two years. Four this year, and didn't have any. Well, it's not a problem because they don't bother me.
 
 [02:42:51] Art Bell:  
-What do they do? I mean, how do you know you've got?
+What do they do? I mean, how do you know you've got them?
 
 [02:42:53] Caller 5:  
-How do I know? Yeah. Well, they're here. If I lay down on a couch, you'll jump and you'll hear them on the vinyl, and they'll walk across it, and they want to just sit down like they always did. Or at night, they'll come up and they'll pop up on the bed, and each one always used to have a place of its own.
+How do I know?
+
+[02:42:54] Art Bell:  
+Yeah.
+
+[02:42:54] Caller 5:  
+Well, they're here. If I lay down on a couch, you'll jump and you'll hear them on the vinyl, and they'll walk across it, and they want to just sit down like they always did. Or at night, they'll come up and they'll pop up on the bed, and each one always used to have a place of its own.
 
 [02:43:08] Art Bell:  
-I know.
+I know. I know.
 
 [02:43:09] Caller 5:  
-I know. And they'll come up and they'll knead right behind my head. And one of them last night, my favorite cat. I know it was her. Laid right on my arm. You could feel the weight.
+And
+
+[02:43:10] Art Bell:  
+Oh, my God.
+
+[02:43:10] Caller 5:  
+They'll come up and they'll knead right behind my head.
+
+[02:43:14] Art Bell:  
+Oh!
+
+[02:43:15] Caller 5:  
+And one of them last night, my favorite cat. I know it was her. Laid right on my arm. You could feel the weight.
 
 [02:43:21] Art Bell:  
 Oh my!

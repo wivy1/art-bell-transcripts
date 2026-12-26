@@ -694,7 +694,13 @@ Oh, I think there probably is. I just don't think we know what it is yet.
 I'll buy that, all right.
 
 [01:16:34] Stephan A. Schwartz:  
-I mean, well, you know, you think about it. I mean, did Benjamin Franklin anticipate radio waves, for instance? No. I mean, and it wouldn't have made any sense if you'd said to him, "I've got this little box, and inside of it, when you look at the little box, there are pictures of people that are thousands of miles away."
+I mean, well, you know, you think about it. I mean, did Benjamin Franklin anticipate radio waves, for instance?
+
+[01:16:43] Art Bell:  
+Nope.
+
+[01:16:44] Stephan A. Schwartz:  
+No. I mean, and it wouldn't have made any sense if you'd said to him, "I've got this little box, and inside of it, when you look at the little box, there are pictures of people that are thousands of miles away."
 
 [01:16:54] Art Bell:  
 Right.
@@ -2704,7 +2710,7 @@ Right. And that, anyways, the book was interesting. It said that in the beginnin
 Well, that would have been the Big Bang, and nobody really knows what that was all about. Something supposedly smaller than a quark, and a quark remains theoretical. I believe that something smaller than a quark suddenly became everything that is. And when you begin considering that, then you are talking about the God Force. East of the Rockies, you're on the air. Hello.
 
 [03:12:14] Caller 21:  
-Hey, Rayart.
+Hey, Ray, Art.
 
 [03:12:15] Art Bell:  
 Yes.
@@ -2875,7 +2881,13 @@ I find that kind of intriguing because my understanding, kind of coming from a r
 But also important would be who originally wrote it, and these were two scholars of ancient texts. And though they had disagreement on the Bible code issue, they both did agree on the issue we just discussed, and that is that about 40, they believe, people who received the divine inspiration of God wrote the Bible.
 
 [03:20:05] Caller 24 (Brandon):  
-Right. I just kind of found that interesting, just because it would it just seems kind of odd to me because there's a lot of people that are inspired every day by God. They could turn around and write something down as their own inspiration.
+Right. I just kind of found that interesting, just because it would it just seems kind of odd to me because there's a lot of people that are inspired every day by God. They could turn around and write something down
+
+[03:20:17] Art Bell:  
+That's what I was trying-
+
+[03:20:17] Caller 24 (Brandon):  
+As their own inspiration.
 
 [03:20:18] Art Bell:  
 Yeah, that's well, that's what I was trying to point out.
@@ -2884,7 +2896,13 @@ Yeah, that's well, that's what I was trying to point out.
 Right. Yeah.
 
 [03:20:21] Art Bell:  
-And, you know, that much time, 450 BC until, what, 2,500 years later, roughly? Right. Good heavens!
+And, you know, that much time, 450 BC until, what, 2,500 years later, roughly?
+
+[03:20:28] Caller 24 (Brandon):  
+Right.
+
+[03:20:29] Art Bell:  
+Good heavens!
 
 [03:20:30] Caller 24 (Brandon):  
 Yeah, that's that. That I was in total agreement with you. Just thought I'd point that out because I think that's mainly where the discrepancy falls in. Not necessarily who wrote the Bible, because I mean I think that's pretty much set in stone where that came from. I think, like you and me pointed out, the discrepancy mainly falls in. I mean, 2,000 years is a long time to keep translating things over and over again. So

@@ -32,10 +32,22 @@ You know, I have been hearing this neat story about Ventura and KVEN.
 I'm the guy that put it out. I called your network, KOPE FM.
 
 [00:13:40] Art Bell:  
-Really? Yeah. So they do a little miniature talk show in between during the breaks in my talk show. Is that right?
+Really?
+
+[00:13:41] Caller 1:  
+Yeah.
+
+[00:13:42] Art Bell:  
+So they do a little miniature talk show in between
+
+[00:13:46] Caller 1:  
+Right.
+
+[00:13:46] Art Bell:  
+During the breaks in my talk show. Is that right?
 
 [00:13:48] Caller 1:  
-On the half hour we get 5 minutes, and on the hour we get one to two minutes. And it's a mini talk show. What's really odd is that you have a top-notch guest on, right?
+On the half, on the half hour we get 5 minutes, and on the hour we get one to two minutes. And it's a mini talk show. What's really odd is that you have a top-notch guest on, right?
 
 [00:14:02] Art Bell:  
 Yeah.
@@ -4304,22 +4316,46 @@ What happens with the ring? How do you put a ring on a paw?
 That's a good question. Great question.
 
 [03:29:11] Art Bell:  
-This really is serious, folks. I mean, this is guy out there that wants to marry a cat.
+This really is serious, folks. I mean,
+
+[03:29:13] Caller 47 (Rick):  
+Yeah, it's really going to happen.
+
+[03:29:13] Art Bell:  
+There's this guy out there that wants to marry a cat.
 
 [03:29:15] Caller 47 (Rick):  
 Yep. And also, keep looking for that CD.
 
 [03:29:20] Art Bell:  
-Boy, you can only imagine the honeymoon night, huh? Yeah. Yep. Yep. Anyway, so the late news is he's still trying, huh?
+Boy, you can only imagine the honeymoon night, huh?
+
+[03:29:24] Caller 47 (Rick):  
+Yeah. Yep. Yep.
+
+[03:29:29] Art Bell:  
+Well, anyway, so the late news is he's still trying, huh?
 
 [03:29:32] Caller 47 (Rick):  
-Still trying, and maybe I can get you some photos. Oh! He says he wants to send you some emails.
+Still trying, and maybe I can get you some photos.
+
+[03:29:35] Art Bell:  
+Oh!
+
+[03:29:35] Caller 47 (Rick):  
+And he says he wants to send you some emails. So maybe you'll-
 
 [03:29:37] Art Bell:  
 I'd rather look at the monkey photos.
 
 [03:29:39] Caller 47 (Rick):  
-Well, I want to see those too. I swear. But I also please keep looking for that CD because I know you didn't like it.
+Well, I want to see those too.
+
+[03:29:43] Art Bell:  
+I swear to God.
+
+[03:29:45] Caller 47 (Rick):  
+But I also, please keep looking for that CD because I know you're gonna like it.
 
 [03:29:48] Art Bell:  
 Actually, pay me for this. Listen, the program's over. You want to tell everybody good night?

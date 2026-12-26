@@ -1070,7 +1070,13 @@ Yesterday I had a fax from somebody who said they clearly heard their cat in a c
 Well, no, not really. I've done it occasionally. I've been asked that question a surprising number of times in my lectures. I haven't found anything. I'm finding meows forwards, meows backwards, and barks forwards and barks backwards. So I'm really-that's all I can tell you. You know, if they are speaking a language, then I can't translate it.
 
 [01:09:33] Art Bell:  
-It's their own. I've got you. All right. Another fax says, "Come on, Art. We're all dying to hear Bill and Hillary." Okay. If you've got anything.
+It's their own. I've got you. All right. Another fax says, "Come on, Art. We're all dying to hear Bill and Hillary."
+
+[01:09:39] David John Oates:  
+Okay.
+
+[01:09:39] Art Bell:  
+So, if you've got anything.
 
 [01:09:41] David John Oates:  
 Oh, what? Yeah. Well, I have a wealth of information on Bill, in particular, I'm just having a massive debate here as to how controversial do I get? You know.
@@ -1085,7 +1091,31 @@ Yeah, well,
 Do what you want to do.
 
 [01:09:55] David John Oates:  
-Let's start off slowly first. Okay. Let me play a couple of tame examples, and then I will take a little bit of courage and get a little bit heavier. I mean, I've got lots of these. Okay, this is Bill Clinton talking about the day the an American plane was shot down just out by the Cuban waters a couple of months ago.
+Let's start off slowly first. Okay?
+
+[01:09:57] Art Bell:  
+Oh, okay.
+
+[01:09:58] David John Oates:  
+Let me play a couple of tame examples, and then I'll-
+
+[01:10:02] Art Bell:  
+Hmm.
+
+[01:10:02] David John Oates:  
+I will take a little bit of courage and get a little bit heavier.
+
+[01:10:07] Art Bell:  
+All right.
+
+[01:10:07] David John Oates:  
+I mean, I've got lots of these.
+
+[01:10:09] Art Bell:  
+I bet you do.
+
+[01:10:09] David John Oates:  
+Okay, this is Bill Clinton talking about the day the an American plane was shot down just out by the Cuban waters a couple of months ago.
 
 [01:10:16] Art Bell:  
 I remember that.
@@ -1658,28 +1688,46 @@ Oh, I'm sorry. Apologize.
 It's all right. It's a normal thing when you get on the air. You hear me? Answer. Turn it down right away. Yes. Go ahead.
 
 [01:52:03] Caller 3 (Bennett):  
-Okay. Take a situation where a person who is being taped, maybe making a speech, maybe a certain politician who has the you know a defect situation like he's a psychopath, you know, a sociopath, which almost by definition almost has no quote conscience. In other words, there's no steel little voice in that. It's going to be correcting him.
+Okay. Take a situation where a person who is being taped, maybe making a speech, maybe a certain politician who has the you know a defect situation like he's a psychopath, you know, a sociopath,
+
+[01:52:15] Art Bell:  
+Mm-hmm.
+
+[01:52:15] Caller 3 (Bennett):  
+Which almost by definition almost has no quote conscience. In other words, there's no steel little voice in that. It's going to be correcting him.
 
 [01:52:22] Art Bell:  
 Well, actually, you've pretty well defined politicians generally.
 
 [01:52:25] Caller 3 (Bennett):  
-Oh, really? Yeah. No comment, but I tend to agree.
+Oh, really?
+
+[01:52:26] Art Bell:  
+Yeah.
+
+[01:52:28] Caller 3 (Bennett):  
+No comment, but I tend to agree.
 
 [01:52:30] Art Bell:  
-But
+Uh-huh.
 
 [01:52:32] Caller 3 (Bennett):  
-You see, the point I was getting at is that if a person has such a character defect, like like this, you know, being a psychopath.
+But you see, the point I was getting at is that if a person has such a character defect, like like this, you know, being a psychopath.
 
 [01:52:38] Art Bell:  
 Well, but reverse...
 
 [01:52:39] Caller 3 (Bennett):  
-No, no, no.
+Would they in turn-
 
 [01:52:40] Art Bell:  
-Reverse speech, according to everything I just heard in the prior two hours, would reveal that because it comes not from the conscious, but from the subconscious.
+No, no, no. Reverse speech, according to everything I just heard in the
+
+[01:52:43] Caller 3 (Bennett):  
+Okay.
+
+[01:52:43] Art Bell:  
+Prior two hours, would reveal that because it comes not from the conscious, but from the subconscious.
 
 [01:52:49] Caller 3 (Bennett):  
 Okay.
@@ -1697,22 +1745,28 @@ Yeah, that's the whole idea. If you tell the truth in forward speech, according 
 Yes.
 
 [01:53:14] Art Bell:  
-That is affirmed in reverse speech. If you lie, okay. That is contradicted in reverse speech.
+That is affirmed in reverse speech. If you lie,
+
+[01:53:16] Caller 3 (Bennett):  
+Okay.
+
+[01:53:17] Art Bell:  
+That is contradicted in reverse speech.
 
 [01:53:19] Caller 3 (Bennett):  
 Aha! All right, there is, you know, there is obviously the key point there.
 
 [01:53:23] Art Bell:  
-Mm-hmm. Oh,
+Mm-hmm.
 
 [01:53:24] Caller 3 (Bennett):  
-Listen, well, thank you so much. I've been listening for kind of about three months to you.
+Oh, listen, well, thank you so much. I've been listening for kind of about three months to you.
 
 [01:53:29] Art Bell:  
-Well, I appreciate that.
+Well, I appreciate that. Thank you.
 
 [01:53:30] Caller 3 (Bennett):  
-Thank you. Much delighted. I, I'm a well, I'm a patient, and sometimes I have some real problems with insomnia.
+Much delighted. I, I'm a well, I'm a patient, and sometimes I have some real problems with insomnia.
 
 [01:53:38] Art Bell:  
 Yes,

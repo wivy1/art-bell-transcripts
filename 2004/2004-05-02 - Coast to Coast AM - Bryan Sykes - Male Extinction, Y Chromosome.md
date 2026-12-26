@@ -423,7 +423,13 @@ Well, I'm sure we'll somehow get to all of that.
 I'm sure we will. We've got plenty of time.
 
 [00:49:09] Art Bell:  
-We sure do. That's the beauty of radio. It really is long-form radio. There's nothing in the world like it. It is a shocking claim, you know, that human males. Are you sure when they talked to you about publishing and perishing, you didn't interpret it to mean publish about perish? No. No.
+We sure do. That's the beauty of radio. It really is long-form radio. There's nothing in the world like it. It is a shocking claim, you know, that human males. Are you sure when they talked to you about publishing and perishing, you didn't interpret it to mean publish about perish?
+
+[00:49:24] Bryan Sykes:  
+No.
+
+[00:49:25] Art Bell:  
+No, huh?
 
 [00:49:25] Bryan Sykes:  
 This is a long time in the future.
@@ -519,10 +525,22 @@ Yeah.
 It's completely opposed to another gene called mitochondrial DNA, which I wrote about in my first book, *The Seven Daughters of Eve*, which is passed from down the female line. So here you have two, if you like, warring genes that will never make peace.
 
 [00:57:25] Art Bell:  
-Ah, you actually described the Y chromosome as a genetic ruin, a wasteland littered with molecular wreckage, a graveyard of rotting genes. Oh gosh, that sounds terrible. Is that really? Yes. Yes. Is that a fair really a fair description?
+Ah, you actually described the Y chromosome as a genetic ruin, a wasteland littered with molecular wreckage, a graveyard of rotting genes.
+
+[00:57:35] Bryan Sykes:  
+Mm.
+
+[00:57:36] Art Bell:  
+Oh gosh, that sounds terrible. Is that really-
+
+[00:57:38] Bryan Sykes:  
+Yes, it does.
+
+[00:57:40] Art Bell:  
+Yes. Is that, is that, is that a fair, really a fair description?
 
 [00:57:45] Bryan Sykes:  
-I mean, now we're able to look at detail in what the Y chromosome looks like. It certainly is in a bit of a mess, and it used to years ago, millions of years ago, in our mammalian ancestors, the Y chromosome started off as an X chromosome, almost certainly, with thousands of different genes on it. And over a period of millions of years, lost most of those genes. Only has 27 left now. And in between those genes, which are
+Well, I mean, now we're able to look at detail in what the Y chromosome looks like. It certainly is in a bit of a mess, and it used to years ago, millions of years ago, in our mammalian ancestors, the Y chromosome started off as an X chromosome, almost certainly, with thousands of different genes on it. And over a period of millions of years, lost most of those genes. Only has 27 left now. And in between those genes, which are
 
 [00:58:24] Art Bell:  
 Oh, we're starting to pick up a little hum. Can you hear it there on the telephone?
@@ -1054,7 +1072,13 @@ Yes.
 Could it be that for the ultimate survival of the species, this deterioration and final collapse of the Y chromosome has to happen, and if it doesn't happen, then the world will end.
 
 [02:00:14] Bryan Sykes:  
-Well, you've actually put your finger on it there, aren't you? Yeah. Now the question is, if the Y chromosome goes, or when the Y chromosome goes, and if there's no genetic manipulation solution, what will happen then? Well, as things stand, of course, as things stand, if males disappear, then women will also disappear as well. The whole species will become extinct. But I proposed in my book, which I finished writing about a year ago, that it wouldn't be long before it was possible to create an embryo and eventually a human by fertilizing an egg, not with a sperm, but with another egg. So this would be where you took an egg from one woman, and you mixed it, you injected essentially the egg from of the chromosomes of an egg from of another woman, and to produce reimplanted that you'd have to use the sort of in vitro fertilization techniques that we now have, implanted that into back into one of the women, and that would produce a girl, and it would be a perfectly normal girl. Now,
+Well, you've actually put your finger on it there, Art. Yeah. Now the question is, if the Y chromosome goes, or when the Y chromosome goes, and if there's no genetic manipulation solution, what will happen then? Well,
+
+[02:00:32] Art Bell:  
+Mm.
+
+[02:00:32] Bryan Sykes:  
+As things stand, of course, as things stand, if males disappear, then women will also disappear as well. The whole species will become extinct. But I proposed in my book, which I finished writing about a year ago, that it wouldn't be long before it was possible to create an embryo and eventually a human by fertilizing an egg, not with a sperm, but with another egg. So this would be where you took an egg from one woman, and you mixed it, you injected essentially the egg from of the chromosomes of an egg from of another woman, and to produce reimplanted that you'd have to use the sort of in vitro fertilization techniques that we now have, implanted that into back into one of the women, and that would produce a girl, and it would be a perfectly normal girl. Now,
 
 [02:01:41] Art Bell:  
 With genetic characteristics of both parents,
@@ -1264,7 +1288,19 @@ No, I'm nearly finished. But gay men withhold romance, which is women's obsessio
 Oh, okay.
 
 [02:20:32] Caller 8:  
-This man's world, women's only. Other employment opportunities are as nurses and maids. Is it any wonder that Mother Nature, as a conscious Gaia force, perhaps has an alternative evolution beyond male labs and ET? Yes. Also, the irresponsible drugs and bad diet and everything are part of the degeneration of the genes.
+In this man's world, women's only other employment opportunities are as nurses and maids.
+
+[02:20:38] Art Bell:  
+Mm-hmm.
+
+[02:20:38] Caller 8:  
+Is it any wonder that Mother Nature, as a conscious Gaia force, perhaps has an alternative evolution beyond male labs and ET?
+
+[02:20:50] Art Bell:  
+Yikes!
+
+[02:20:50] Caller 8:  
+Also, the irresponsible drugs and bad diet and everything are part of the degeneration of the genes.
 
 [02:20:58] Art Bell:  
 All right. Well. All right. Well, while you're ahead-
@@ -1273,10 +1309,10 @@ All right. Well. All right. Well, while you're ahead-
 That wasn't a question, but that was- I really think that was great.
 
 [02:21:04] Art Bell:  
-These are the kinds of things that happen when you open the phone line, Professor. It is.
+These are the kinds of things that happen when you open the phone line, Professor.
 
 [02:21:09] Bryan Sykes:  
-I must say that it doesn't sound like that lady will miss men too much in the future.
+It is, but I must say that it doesn't sound like that lady will miss men too much in the future.
 
 [02:21:15] Art Bell:  
 No, I got that sense. I definitely got that sense, and I guess, in a way, what she just said sort of underlines everything you've been saying, doesn't it?
@@ -1285,16 +1321,40 @@ No, I got that sense. I definitely got that sense, and I guess, in a way, what s
 Well, I'm sure she'll enjoy reading Adam's Curse.
 
 [02:21:35] Art Bell:  
-Okay, wildcard line. You're on the air with Professor Sykes. Hello. Hello. Hi. Yes. Hello.
+Okay, wildcard line. You're on the air with Professor Sykes. Hello.
+
+[02:21:39] Caller 9:  
+Hello!
+
+[02:21:40] Art Bell:  
+Hi.
+
+[02:21:40] Caller 9:  
+Hello!
+
+[02:21:40] Art Bell:  
+Yes. Hello.
 
 [02:21:41] Caller 9:  
-Hey, it's very much a privilege, and that that young lady was right on target. I hate to say it, and in this month, I'm a tourist.
+Hey, it's very much a privilege, and that that young lady was right on target. I hate to say it, and in this month, I'm a Taurus.
 
 [02:21:51] Art Bell:  
-Yeah, you're a sympathizer too. You're a sympathizer, aren't you?
+Yeah, you're a sympathizer too.
+
+[02:21:52] Caller 9:  
+And I love Mother Earth.
+
+[02:21:53] Art Bell:  
+You're a sympathizer, aren't you?
 
 [02:21:54] Caller 9:  
-I'm a sympathizer with her, but my question is: the value of man and woman with stem cell research and cloning, they could eliminate us both very easily. And how much spiritual and
+I'm a sympathizer with her,
+
+[02:21:55] Art Bell:  
+Yeah.
+
+[02:21:55] Caller 9:  
+But my question is: the value of man and woman with stem cell research and cloning, they could eliminate us both very easily. And how much spiritual and
 
 [02:22:11] Art Bell:  
 Well, but wait a minute, stop right there. First of all, I think that the professor destroyed your cloning thought.

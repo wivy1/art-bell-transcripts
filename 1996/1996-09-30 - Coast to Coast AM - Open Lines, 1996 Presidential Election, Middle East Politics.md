@@ -2346,16 +2346,34 @@ Oh yeah, I've been trying to get onto you for a couple of days now. I was very i
 Yes.
 
 [02:24:05] Caller 35:  
-Very interested in Alan Albert Taylor, Al Taylor, and Richard Hoagland, and the gentleman yesterday with Free Energy. Something more now?
+Very interested in Alan Albert Taylor, Al Taylor, and Richard Hoagland, and the gentleman yesterday with Free Energy. Slipped my mind now.
 
 [02:24:19] Art Bell:  
-Yes, these are all recent shows that we have done. Yes.
+Yes, these are all recent
+
+[02:24:21] Caller 35:  
+Yeah.
+
+[02:24:22] Art Bell:  
+Shows that we have done. Yes.
 
 [02:24:23] Caller 35:  
-Yeah, I've been trying to contact you on internet art, but the mail doesn't seem to be replying, or it's not getting there, or something. So I actually had an internet site for you, regard your art path sort of type scenario. Have you? It's actually a group.
+Yeah, I've been trying to contact you on internet, Art, but the mail doesn't seem to be replying, or it's not getting there, or something. So I actually had an internet site for you, regard your Art's Parts sort of type scenario.
+
+[02:24:36] Art Bell:  
+Have you-
+
+[02:24:37] Caller 35:  
+It's actually a group on internet.
 
 [02:24:38] Art Bell:  
-Listen, listen. Have you downloaded yet the video clips of art? Yes. Oh, you have.
+Listen, listen. Have you downloaded yet the video clips of Art's-
+
+[02:24:43] Caller 35:  
+Yes.
+
+[02:24:44] Art Bell:  
+Oh, you have.
 
 [02:24:45] Caller 35:  
 Yes.
@@ -2367,7 +2385,13 @@ What do you think about that?
 Very interesting. Very, very interesting.
 
 [02:24:50] Art Bell:  
-Listen, my network is going to cringe, but I'm at a break and I'm going to put you on hold. Yep. All right.
+Listen, my network is going to cringe, but I'm at a break and I'm going to put you on hold.
+
+[02:24:55] Caller 35:  
+Yep.
+
+[02:24:56] Art Bell:  
+All right?
 
 [02:24:57] Caller 35:  
 Okay.

@@ -701,7 +701,19 @@ Well, hang on a second, and I'll tell you. Six months ago, I would have agreed w
 Okay, do you have an accident? Did something happen?
 
 [00:45:24] Jon the Morgile:  
-Did something happen? Yes. I looked at the evidence and I scrutinized it in both models, and I found that the only one logical, correct answer is the infinite plane model. And I'm sorry, you know, it sounds crazy. You haven't given it enough thought yet, but I'm telling you that it's the truth.
+Did something happen? Yes. I looked at the evidence and I scrutinized it in both models, and I found that the only one logical, correct answer
+
+[00:45:32] Josh Grindlay:  
+Yeah.
+
+[00:45:32] Jon the Morgile:  
+Is the infinite plane model. And I'm sorry, you know, it sounds crazy.
+
+[00:45:38] Josh Grindlay:  
+Well-
+
+[00:45:38] Jon the Morgile:  
+You haven't given it enough thought yet, but I'm telling you that it's the truth.
 
 [00:45:41] Josh Grindlay:  
 No, no, it's fascinating, Jon, to hear your reasoning. But tell me, I'm really curious. What was it? I guess this is what Art was asking. How is it that all of a sudden, after how many years you've been, you know, aware of your everyday surroundings, which I'm sure you've always been, what was it that all of a sudden tipped the scales? And just six months ago, you gave up on this thing that was second nature to everyone that that we're on a globe and it became flat.
@@ -1064,9 +1076,15 @@ NASA has been lying to everyone. But anyway, do you agree that? Do you agree tha
 No, I only go on the basis of measurement and observation, Jon. It's not...
 
 [01:05:31] Jon the Morgile:  
-Really? Okay. Okay.
+Really? Okay.
 
 [01:05:32] Josh Grindlay:  
+It's not that we're
+
+[01:05:32] Jon the Morgile:  
+Okay.
+
+[01:05:33] Josh Grindlay:  
 Bound to some, you know.
 
 [01:05:34] Jon the Morgile:  

@@ -1318,10 +1318,10 @@ Well, that too covers a lot of ground.
 I've seen a lot of stuff and been around.
 
 [01:42:55] Art Bell:  
-I mean, do MIBs get court orders before they do taps on phones and spy on people?
+I mean, do MIBs get court orders before they do taps on phones and spy on people? No.
 
 [01:43:02] Caller 16:  
-No, no, we don't do that.
+No, we don't do that.
 
 [01:43:04] Art Bell:  
 No, see, so is that constitutional? No. Do they run in and destroy evidence of UFOs and crash sites and that sort of thing?
@@ -1666,10 +1666,16 @@ Ooh, what a very weird thing!
 They're unusual, perhaps, but then I would instruct my helpers to work a little bit more on our animal-human transference. Pig people is rather corny if you don't mind me saying. Although we might use a heart valve now and then,
 
 [01:59:29] Art Bell:  
-You may think it's corny, but it's not corny at all. They're putting human DNA in pigs, ma'am. I heard the lady called yesterday about pig people. Yeah, that might be a slight exaggeration right now, but could it happen? Yes. And even if you don't believe that can happen, and if you listened carefully yesterday to the professor, then you know damn well that there could be a sudden cross-species jump of a virus that would be life-ending on Earth, he sort of was rather clear. I thought about that. That continued experimentation in this area could result in that. That that would be definitely one of the oops factor things we were talking about last night. East of the Rockies, you're on the air. Hello. Hi.
+You may think it's corny, but it's not corny at all. They're putting human DNA in pigs, ma'am. I heard the lady called yesterday about pig people. Yeah, that might be a slight exaggeration right now, but could it happen? Yes. And even if you don't believe that can happen, and if you listened carefully yesterday to the professor, then you know damn well that there could be a sudden cross-species jump of a virus that would be life-ending on Earth, he sort of was rather clear. I thought about that. That continued experimentation in this area could result in that. That that would be definitely one of the oops factor things we were talking about last night. East of the Rockies, you're on the air. Hello.
 
-[02:00:19] Caller 25:  
-Hi. Thank you again for taking my call.
+[02:00:18] Caller 25:  
+Hi.
+
+[02:00:19] Art Bell:  
+Hi.
+
+[02:00:20] Caller 25:  
+Thank you again for taking my call.
 
 [02:00:23] Art Bell:  
 You're welcome.
@@ -2131,25 +2137,37 @@ Yeah. Oh, yeah. Like aura all around me, and everybody would worship me.
 At least all the guys.
 
 [02:22:23] Caller 33 (Elena):  
-Well, yeah. See, what I would do is I'd sort of like farm men and clone men and have like a ranch, and a
+Well, yeah. See, what I would do is I'd sort of like farm men and clone men and have like a ranch, and-
 
 [02:22:32] Art Bell:  
-Ranch or men.
+A ranch of men?
 
 [02:22:34] Caller 33 (Elena):  
 Yeah, like some of them would be laborers, but then some I would party with, like the ones that were like.
 
 [02:22:40] Art Bell:  
-You're kind of like the feminists I called earlier.
+You're kind of like the feminist that called earlier.
 
 [02:22:44] Caller 33 (Elena):  
-Really? Yeah. Like yeah, like she said
+Really?
+
+[02:22:45] Art Bell:  
+Yeah.
+
+[02:22:45] Caller 33 (Elena):  
+Like yeah, like musicians-
 
 [02:22:47] Art Bell:  
-She billed herself as a satanic feminist.
+She said she, she billed herself as a satanic feminist.
 
 [02:22:50] Caller 33 (Elena):  
-Oh, she was crazy.
+Oh, she was, she was crazy.
+
+[02:22:52] Art Bell:  
+Whoa!
+
+[02:22:53] Caller 33 (Elena):  
+Yeah.
 
 [02:22:55] Art Bell:  
 And you're just riding on level ground there, aren't you?
