@@ -14,40 +14,58 @@ Is this Art Bell?
 It is, and you are my first caller for the week.
 
 [00:17:03] Caller 1 (Anthony):  
-Fantastic. I'm delighted to get through. I enjoy your show tremendously. I'm calling. This is Anthony from San Diego, California, and Art, I have a question that I think you might know the answer to, or some of your listeners. And the question is, about 15 years ago, I had heard about a book, and the name of the book was called "We Never Went to the Moon." I saw it on PM Magazine, which was it's a magazine type show. I don't believe the premise for a second. I never read the book, but I was wondering if you were familiar with it and whether or not any of your listeners may be. The author. No,
+Fantastic. I'm delighted to get through. I enjoy your show tremendously. I'm calling. This is Anthony from San Diego, California, and Art, I have a question that I think you might know the answer to, or some of your listeners. And the question is, about 15 years ago, I had heard about a book, and the name of the book was called "We Never Went to the Moon." I saw it on PM Magazine, which was it's a magazine type show. I don't believe the premise for a second. I never read the book, but I was wondering if you were familiar with it and whether or not any of your listeners may be. The author-
 
 [00:17:39] Art Bell:  
-We never went to the moon.
+No, we never went to the moon.
 
 [00:17:40] Caller 1 (Anthony):  
-We never
+We never went to the moon?
 
 [00:17:41] Art Bell:  
-Went to the moon. No, no, the whole thing was done out here in the desert. Was it done out in
+No, no, the whole thing was done out here in the desert.
 
 [00:17:44] Caller 1 (Anthony):  
-Pahrump?
+Was it done out in Pahrump?
 
 [00:17:45] Art Bell:  
 Not far from where I am.
 
 [00:17:49] Caller 1 (Anthony):  
-Well, you know, I never. I saw the guy interviewed. I have you ever heard of the title? By by by. Sure. By the way, you have. Have I wasn't sure whether or not the author was any way connected with the space program, or whether he was just a
+Well, you know, I never. I saw the guy interviewed. I- Have you ever heard of the title, by, by, by-
+
+[00:17:57] Art Bell:  
+Sure.
+
+[00:17:57] Caller 1 (Anthony):  
+By the way? You have?
+
+[00:17:58] Art Bell:  
+Oh, yes. Mm-hmm.
+
+[00:17:59] Caller 1 (Anthony):  
+Have- I wasn't sure whether or not the author was any way connected with the space program, or whether he was just a
 
 [00:18:05] Art Bell:  
 Hollywood,
 
 [00:18:06] Caller 1 (Anthony):  
-A Hollywood guy. Yeah, he was.
+A Hollywood guy.
+
+[00:18:07] Art Bell:  
+Yeah.
+
+[00:18:07] Caller 1 (Anthony):  
+He was?
 
 [00:18:08] Art Bell:  
 Hollywood. Yeah.
 
 [00:18:09] Caller 1 (Anthony):  
-And did he make the circuit of the talk radio? Wasn't that big 15
+And did he make the circuit of the talk radio? Wasn't that big 15 years-
 
 [00:18:13] Art Bell:  
-Years? Well, that's really true. And you've got to remember back to the final Apollo mission.
+Well, that's really true. And you've got to remember back to the final Apollo mission.
 
 [00:18:18] Caller 1 (Anthony):  
 Right.
@@ -296,10 +314,10 @@ What,
 Like if it's going to be declared unconstitutional, or or
 
 [00:29:24] Art Bell:  
-If if what is going to be declared unconstitutional? The
+If if what is going to be declared unconstitutional?
 
 [00:29:27] Caller 4:  
-Communications Decency Act.
+The Communications Decency Act.
 
 [00:29:29] Art Bell:  
 Oh, it's well, it's in the courts, and my guess is that the First Amendment will prevail, and the bulk of it is going to be struck down.
@@ -308,7 +326,13 @@ Oh, it's well, it's in the courts, and my guess is that the First Amendment will
 Okay.
 
 [00:29:42] Art Bell:  
-That's my. You asked my guess. Mm-hmm. That's it.
+That's my- You asked my guess.
+
+[00:29:45] Caller 4:  
+Mm-hmm.
+
+[00:29:45] Art Bell:  
+That's it.
 
 [00:29:46] Caller 4:  
 All right.
@@ -443,13 +467,13 @@ That very night, and I was one of the first callers, and I said, "You really thi
 And I, by the way, I still do.
 
 [00:35:12] Caller 7 (Tim):  
-Oh, most definitely. Most definitely, more than
+Oh, most definitely. Most definitely.
 
 [00:35:14] Art Bell:  
-Ever. than ever.
+More, more than ever.
 
 [00:35:15] Caller 7 (Tim):  
-I haven't had a chance to call, but I know what's going on, and it's quite exciting.
+I've been listening. I haven't had a chance to call, but I know what's going on, and it's quite exciting.
 
 [00:35:20] Art Bell:  
 Yes, it is.
@@ -1234,19 +1258,40 @@ Well, if they could even make them, maybe the U.S. Mint can make them.
 You know, nobody. Yeah, that's right. Nobody has yet made this that we know of, so it's a good point. But what do you think? I mean, wouldn't what a flying saucer? Wouldn't that be good?
 
 [01:17:22] Caller 17:  
-I think it would be great. Now, I don't know what you put on the other side. I think you mentioned it earlier, but well, we'll have to come up with something good there.
+I think it would be great. Now, I don't know what you put on the other side. I think you mentioned it earlier, but-
+
+[01:17:27] Art Bell:  
+Well-
+
+[01:17:27] Caller 17:  
+We'll have to come up with something good there.
 
 [01:17:29] Art Bell:  
-Well, I suppose it would be too. The only
+Well, I suppose it would be too-
 
 [01:17:31] Caller 17:  
-Problem is, I guess, though, is if it if we can get those things to levitate when you put them in a soda machine, you might be able to pop the money back out. Ha!
+The only problem is, I guess, though, is if it if we can get those things to levitate when you put them in a soda machine, you might be able to pop the money back out.
 
 [01:17:39] Art Bell:  
-You sort of jam it in, and it floats back out again. There you go.
+Ha! You sort of jam it in, and it floats back out again.
+
+[01:17:42] Caller 17:  
+There you go. There you go.
 
 [01:17:43] Art Bell:  
-Now, now, it might be worth manufacturing. All right, you guys are all right. Thank you. Bye. Take care. A quarter you could put in a soda machine that would levitate back out again. Somebody wrote me this after listening to Linda's report, aren't the bismuth magnesium zinc fragments you have are from the underside of an older model spacecraft? It was used to protect the belly of the ship when it was running its intergravitational engines in the atmosphere. Take a clue from the Levitron that you are advertising.
+Now, now, it might be worth manufacturing.
+
+[01:17:48] Caller 17:  
+All right, Art.
+
+[01:17:48] Art Bell:  
+You guys are all right. Thank you.
+
+[01:17:49] Caller 17:  
+Thanks. Bye.
+
+[01:17:50] Art Bell:  
+Take care. A quarter you could put in a soda machine that would levitate back out again. Somebody wrote me this after listening to Linda's report, aren't the bismuth magnesium zinc fragments you have are from the underside of an older model spacecraft? It was used to protect the belly of the ship when it was running its intergravitational engines in the atmosphere. Take a clue from the Levitron that you are advertising.
 
 It is true that we are advertising something called the Levitron on Dreamland. There is a photograph. It does. It does. It levitates. It's the damnedest thing you ever saw. It takes a, you know, you've got to learn how to do it. But you spin it, and then you just raise it on this plate, and then you remove the plate. And this thing sits there in midair, spinning. It is awesome. Absolutely awesome. And when I got it, I couldn't do it. I got so angry at it, I almost threw the metallic piece through a window. And my son spent about 20 minutes. How embarrassing. He spent about 20 minutes, and he levitated that sucker. And then after he did it once, he did it again and again and again and again. I couldn't believe my eyes. So that's when I called the people at Levitron. See, I had first called them. I said, "You guys are out of your mind. Everybody's going to be angry at me if I sell this, because they're not going to be able to do it." But, you know, trust a 15-year-old to come along and spend just a few minutes at it, and he had that sucker levitating and spinning and amazing as it does. It just sits there and spins in the air. It is unbelievable.
 
@@ -1493,28 +1538,34 @@ I will.
 I will get one.
 
 [01:30:41] Art Bell:  
-I mean, for heaven's sake, let's go to a swap meet and buy one of the good old
+I mean, for heaven's sake, go to a swap meet and buy one of the good old-fashioned-
 
 [01:30:45] Caller 21:  
-Telephone.
+I got this one-
 
 [01:30:47] Art Bell:  
-You got that one to swap me?
+Telepho- You got that one at a swap meet?
 
 [01:30:48] Caller 21:  
-At the garage sale, my garage. You know my kids keep breaking them.
+At a garage sale. My garage- You know my kids keep breaking them.
 
 [01:30:52] Art Bell:  
-Well, before I
+Well-
 
 [01:30:54] Caller 21:  
-Go to garage sales and get phones,
+That's why I go to garage sales and get phones.
 
 [01:30:55] Art Bell:  
-I see. Well, you know what?
+I see. Well-
+
+[01:30:57] Caller 21:  
+You know what?
+
+[01:30:58] Art Bell:  
+What?
 
 [01:30:58] Caller 21:  
-What? Now, do you remember a couple weeks ago I called you and you know you made me feel so much better because I asked you if I could unintentionally cause some people psychic harm, and you said, "Look, Denal,
+Now, see, you remember a couple weeks ago I called you and you know you made me feel so much better because I asked you if I could unintentionally cause some people psychic harm, and you said, "Look, Denal,
 
 [01:31:08] Art Bell:  
 I I got an idea.
@@ -1823,10 +1874,16 @@ Oh, it is. It's I don't know why they decided to change it so dramatically, but 
 Well, maybe it is a difference that we are unable to detect. It's hard to say. I know they had intention to do that for counterfeiting. Now, since you have been gone, you would not know. But there are now plans to have 50 separate quarters. One, you know, the 25¢ piece. One for one for each state of the union. So that's no, I'm not kidding you. And I
 
 [01:41:42] Caller 24:  
-Want to fly. There's one more thing, though. I'd like to share with you. When you get over here, you have to check out their cellular phones. Really, you'll be just amazed at their technology that they have in their cellular phones.
+Want to fly. There's one more thing, though. I'd like to share with you. When you get over here, you have to check out their cellular phones.
+
+[01:41:49] Art Bell:  
+Really?
+
+[01:41:50] Caller 24:  
+You'll be just amazed at their technology that they have in their cellular phones.
 
 [01:41:54] Art Bell:  
-Should I bring my cellular phone? Would it work over there? I mean, that's a big Rome.
+Should I bring my cellular phone? Would it work over there? I mean, that's a big roam.
 
 [01:41:59] Caller 24:  
 No, unfortunately, I tried that with mine. In fact, mine's a Nokia, which is made over here in Finland, and it's-I mean-it doesn't even compare with what they have. Their phones are on what's called a GSM system, and it's just so impressive. If you have your phone off and say you're not available to answer it, you know, on my phone it'll just say someone that called. Well, on their phones it will store up to like five different numbers. It actually tells you the number that is coming in, and you could read it on the menu screen, the actual display.
@@ -2180,10 +2237,10 @@ What are you doing in Stockholm?
 Well, I'm doing essentially the same thing. I think you're going to be leaving on in a little bit. Is that right?
 
 [01:54:48] Art Bell:  
-That that is correct. I'm. You're
+That that is correct. I'm-
 
 [01:54:50] Caller 30 (Tom):  
-Going to the Hermitage in St. Petersburg, right?
+You're going to the Hermitage in St. Petersburg, right?
 
 [01:54:52] Art Bell:  
 Of course I am.
@@ -2282,13 +2339,13 @@ Yes.
 I want to know: Is it like auto reverse or something so that I can record a whole show without having to get up and change the tape?
 
 [02:00:27] Art Bell:  
-Answer is no. But, but if you go out and get a, you know, you can get more than 90, like 100 to 120, 140. Now that
+Answer is no. But, but if you go out and get a, you know, you can get more than 90, like 100 to 120, 140.
 
 [02:00:37] Caller 31 (John):  
-Would be four hours
+Yeah. Now that would be four hours on one side, wouldn't it?
 
 [02:00:38] Art Bell:  
-On one side, wouldn't it? No, I think a 120, you can get five.
+No. Well, I think a 120, you can get five.
 
 [02:00:43] Caller 31 (John):  
 Could I? You think that fit?
@@ -3018,10 +3075,16 @@ Yeah, you mentioned your interest in Charles Manson.
 I'm going to interview Bugliosi tonight. Yes.
 
 [02:26:02] Caller 42 (Mike):  
-Yeah, I share that same interest. I
+Yeah, I share that same interest. I'm in a Jeep-
 
 [02:26:05] Art Bell:  
-Think if there is, I have seen a number of interviews with Manson, and I have never seen such a truly, apparently evil character in my whole life.
+I think if there is, I have seen a number of interviews with Manson,
+
+[02:26:11] Caller 42 (Mike):  
+Uh-huh.
+
+[02:26:11] Art Bell:  
+And I have never seen such a truly, apparently evil character in my whole life.
 
 [02:26:15] Caller 42 (Mike):  
 Agreed.

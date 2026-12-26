@@ -489,10 +489,16 @@ There's so many.
 So you know where he'd be roughly, Charles?
 
 [00:31:23] Charles Watson:  
-Yeah. Yeah. That's in the eastern portion of the
+Yeah. Yeah. That's in the eastern portion of the Aleutian chain.
 
 [00:31:27] Art Bell:  
-Chain. The chain. All right. Well, we we very much appreciate, and and you say you did, you you felt it go.
+The chain. All right.
+
+[00:31:28] Charles Watson:  
+Yeah.
+
+[00:31:29] Art Bell:  
+Well, we we very much appreciate, and and you say you did, you you felt it go.
 
 [00:31:34] Caller 2:  
 I woke up, and nothing wakes me up except your show.
@@ -1423,10 +1429,10 @@ Well, I feel if I move myself away from all non-whites, then who do I have to be
 So, in other words, the only reason you like the other races here is so you can feel superior.
 
 [01:26:48] Caller 12 (Jeff):  
-No, I
+No, I don't like-
 
 [01:26:49] Art Bell:  
-Don't like.
+Lord, lord it over them.
 
 [01:26:49] Caller 12 (Jeff):  
 I don't like the other races here. Period.
@@ -1435,10 +1441,10 @@ I don't like the other races here. Period.
 You don't.
 
 [01:26:52] Caller 12 (Jeff):  
-Yeah, and the race war, it's coming. But my point of the call was. But
+Yeah, and the race war, it's coming. But my point of the call was-
 
 [01:26:55] Art Bell:  
-If they were gone, then who would you hate?
+But if they were gone, then who would you hate?
 
 [01:26:58] Caller 12 (Jeff):  
 Huh? I don't hate anybody except for the Jews for what they did to my Savior.
@@ -1540,25 +1546,25 @@ Well, we talked a whole lot about it last week, as a matter of fact.
 Oh, there I.
 
 [01:31:14] Art Bell:  
-Oh, yes, we did. We
+Oh, yes, we did.
 
 [01:31:15] Caller 14 (Bear Paw):  
-Must not been the people that were there, huh? We were.
+Who'd you talk to? Must not been the people that were there, huh? We were-
 
 [01:31:18] Art Bell:  
 Well, obviously, the people who were fighting fire at the time were fighting fire and couldn't call. But we talked to people all over that area who were within, you know, just a few miles of it, or even closer. Well,
 
 [01:31:30] Caller 14 (Bear Paw):  
-You know, this is going to be something that's going to be hard to come out of my mouth, being an anti-government kind of person. I'm not a Freemen. I'm definitely a poorman now, though. We got burnt to the ground, but that's I'm
+You know, this is going to be something that's going to be hard to come out of my mouth, being an anti-government kind of person. I'm not a Freemen. I'm definitely a poorman now, though. We got burnt to the ground, but that's-
 
 [01:31:41] Art Bell:  
-Sorry.
+I'm sorry.
 
 [01:31:42] Caller 14 (Bear Paw):  
-That's not a sad thing because everybody did. You know, you just don't feel the
+That's not a sad thing because everybody did. You know, you just don't feel the same.
 
 [01:31:45] Art Bell:  
-Same. Yeah.
+Yeah.
 
 [01:31:46] Caller 14 (Bear Paw):  
 When it happens to everybody, but
@@ -1567,13 +1573,13 @@ When it happens to everybody, but
 Let me guess-you're going to say something good about the government?
 
 [01:31:52] Caller 14 (Bear Paw):  
-How do you know?
+How'd you know?
 
 [01:31:53] Art Bell:  
-Just a wild guess. You
+Just a wild guess.
 
 [01:31:55] Caller 14 (Bear Paw):  
-Know, I I was never feel disappointed in our local government. I mean, the guys that I thought, you know, were in touch with you-they they didn't do such a good job. But when those federal guys came and those National Guard, I mean, it was just unbelievable how friendly. I've never met friendlier people. I mean, you know, you can't get into town to save your house. They're stopping you at the road and stuff. But
+You know, I I was never feel disappointed in our local government. I mean, the guys that I thought, you know, were in touch with you-they they didn't do such a good job. But when those federal guys came and those National Guard, I mean, it was just unbelievable how friendly. I've never met friendlier people. I mean, you know, you can't get into town to save your house. They're stopping you at the road and stuff. But
 
 [01:32:21] Art Bell:  
 That's to save your life.
@@ -1880,16 +1886,22 @@ Yes, she is.
 Have you ever talked to her about it?
 
 [01:52:07] Caller 18:  
-We don't talk about daddy. My folks divorced before. I
+We don't talk about daddy. My folks divorced before.
 
 [01:52:12] Art Bell:  
-See.
+I see.
 
 [01:52:13] Caller 18:  
-Earlier, and my father wound up with custody, and mother. Well, she went through a period of alcoholism, and and you know a lot of problems, and doesn't she remembers less about the time than I do, which is not much. I laugh. It's not. It's not funny. No, it's
+Earlier, and my father wound up with custody, and mother. Well, she went through a period of alcoholism, and and you know a lot of problems, and doesn't she remembers less about the time than I do, which is not much.
+
+[01:52:27] Art Bell:  
+Hmm.
+
+[01:52:28] Caller 18:  
+I laugh. It's not. It's not funny, but, you know, you-
 
 [01:52:29] Art Bell:  
-Not. But I, I really appreciate your call, and we will continue with this topic. No, it's not. There's nothing funny about it at all, except the irony of it, to me. With my, no doubt, as some of you would describe, limited understanding of Christianity, how it would fit together with white supremacist beliefs, I, I just, I don't compute that. I don't think many Christians would. It's an amazing thing that they can mix the two. And apparently believe that God looks on white people in some favorable, superior way. How do you come to believe these things? I wonder. I mean, no matter what you might cite in the way of a study about this or that or the bell curve or anything else, you you would have to look at then the apparent superiority of Asians over whites intellectually. How would you account for that? I mean, the whole thing is just ridiculous. 
+No, it's not. But I, I really appreciate your call, and we will continue with this topic. No, it's not. There's nothing funny about it at all, except the irony of it, to me. With my, no doubt, as some of you would describe, limited understanding of Christianity, how it would fit together with white supremacist beliefs, I, I just, I don't compute that. I don't think many Christians would. It's an amazing thing that they can mix the two. And apparently believe that God looks on white people in some favorable, superior way. How do you come to believe these things? I wonder. I mean, no matter what you might cite in the way of a study about this or that or the bell curve or anything else, you you would have to look at then the apparent superiority of Asians over whites intellectually. How would you account for that? I mean, the whole thing is just ridiculous. 
 
 So much time in America now appears to be wasted hating, hating, and for anybody to imagine that they would achieve anything, like in the fax, quote, keeping the niggers in their place, end quote. That's insane. The only thing you do when you burn somebody's place of worship is get them going, and make them very, very, very, very angry. That's you know it's equivalent of stomping on the flag or something to a patriot. You don't you don't do that. It's a it's a war cry. You know you'll end up with a race war. Maybe that's what this is all about. West of the Rockies, you're on the air. Hello.
 
@@ -1936,10 +1948,10 @@ How? How does he figure that?
 Well, did you listen to the show?
 
 [01:55:24] Caller 19 (Paul):  
-I listened to part of it, and I, quite honestly, the guy made me so mad. I
+I listened to part of it, and I, quite honestly, the guy made me so mad, I-
 
 [01:55:28] Art Bell:  
-See.
+I see.
 
 [01:55:29] Caller 19 (Paul):  
 Because he's constitutionally speaking of taxing the church.
@@ -1966,10 +1978,16 @@ I can run out right now and probably find you. I'm in Seattle. My name is Paul. 
 I wouldn't argue with you, Paul.
 
 [01:56:40] Caller 19 (Paul):  
-So you know, if our country is coming down to that, I want to move. You want to move? Maybe I maybe I agree with the Freemen, or maybe not the Freemen, but that type of a
+So you know, if our country is coming down to that, I want to move.
+
+[01:56:45] Art Bell:  
+You want to move?
+
+[01:56:46] Caller 19 (Paul):  
+And I think maybe I maybe I agree with the Freemen, or maybe not the Freemen, but that type of a group.
 
 [01:56:52] Art Bell:  
-Group. All right, Paul. Well, thank you very much. We appreciate your call and your opinion. I would be careful about mixing your opposition to the taxation of churches with agreement with Freemen, but I understand the way you feel. And frankly, I didn't say that I agreed with him that it is a good idea. As a matter of fact, frankly, I thought he had carried a grudge, and I still believe that. Incidentally, even now, having interviewed him and spent a lot of time with him, I felt what came out was a very deep-seated resentment, anger, and ongoing grudge. But that is what you would have discerned, Paul, had you listened to the entire program.
+Mm-hmm. All right, Paul. Well, thank you very much. We appreciate your call and your opinion. I would be careful about mixing your opposition to the taxation of churches with agreement with Freemen, but I understand the way you feel. And frankly, I didn't say that I agreed with him that it is a good idea. As a matter of fact, frankly, I thought he had carried a grudge, and I still believe that. Incidentally, even now, having interviewed him and spent a lot of time with him, I felt what came out was a very deep-seated resentment, anger, and ongoing grudge. But that is what you would have discerned, Paul, had you listened to the entire program.
 
 [01:58:03] Art Bell:  
 I want to talk to you for a second about cyber snobbery. That's what I call it. There is now this great undercurrent of hatred that's going on between people who use Prodigy, AOL, CompuServe, people who are on the chat services, the different providers, the web people, and they're all in contention with each other, and everybody else's service is junk. And I wonder why that's going on. I wonder why the people who are more deeply involved in the internet, for example, turn up their noses at people like AOL, and AOL is bringing a lot of people into cyberspace who otherwise would not come. 
@@ -2184,13 +2202,13 @@ Hi, Marty.
 KENI Radio.
 
 [02:08:44] Art Bell:  
-Of course. G
+Of course.
 
 [02:08:45] Caller 22 (Marty):  
-M O
+G M O M.
 
 [02:08:45] Art Bell:  
-M. Yes, sir.
+Yes, sir.
 
 [02:08:48] Caller 22 (Marty):  
 I'm just calling to say we're getting rain here in Anchorage, so that's good for the firefighters.
@@ -2250,13 +2268,7 @@ Well, that sounds like you need a college course, not a guest.
 Well, yeah, I've got I have some books, but okay. The other thing is on the. I went through this real weird thing of okay, I got some organophosphate poisoning.
 
 [02:11:53] Art Bell:  
-You
-
-[02:11:53] Caller 23 (Carol):  
-Got
-
-[02:11:53] Art Bell:  
-What?
+You got what?
 
 [02:11:54] Caller 23 (Carol):  
 Organophosphate poisoning.
@@ -2379,13 +2391,13 @@ And I made sure, talking to a little old lady in the crowd, that I mentioned you
 That's good. And so then they probably said, "Art Bell again, huh?" There's another check mark.
 
 [02:16:21] Caller 25:  
-Yeah, and the local TV station KNSD, Art Bell. That's the reason why I asked it. So, but
+Yeah, and the local TV station KNSD, Art Bell. That's the reason why I asked it. So-
 
 [02:16:29] Art Bell:  
-That's
+Mm-hmm.
 
 [02:16:29] Caller 25:  
-All he said, and I think he was relieved.
+But that's all he said, and I think he was relieved.
 
 [02:16:31] Art Bell:  
 Well, they already know about me, but see, the problem for you is now they know about you.
@@ -2828,13 +2840,13 @@ Fine.
 I'm just let me get the radio here.
 
 [02:37:46] Art Bell:  
-Turn it off. Yes, that's what You've
+Turn it off. Yes, that's what you've got to do.
 
 [02:37:49] Caller 34 (David):  
-Got to do. Okay, you there?
+Okay, you there?
 
 [02:37:50] Art Bell:  
-Yes, I've been here the whole time.
+Yes, I've been here the whole time, sir.
 
 [02:37:52] Caller 34 (David):  
 Okay, I just wanted to say that I think this is just this burning of churches and all that is just a symptom of the breakdown of our society.
@@ -3113,16 +3125,16 @@ These are general intelligence tests, sir.
 Yeah. Well,
 
 [02:54:38] Art Bell:  
-What I'm saying is, I'm
+What I'm saying is, you, you-
 
 [02:54:38] Caller 38 (Steve):  
-Talking about, for instance.
+That's what I'm talking about. For instance, the-
 
 [02:54:39] Art Bell:  
-Yeah, but but you're embracing them when they say what the Oriental
+Yeah, but but you're embracing them when they say what you want-
 
 [02:54:42] Caller 38 (Steve):  
-Does not score higher on the English part of the SAT.
+The Oriental does not score higher on the English part of the SAT.
 
 [02:54:45] Art Bell:  
 On the English part of the SAT, well, I doubt that we score higher on the Japanese part of the SAT.
@@ -3402,10 +3414,10 @@ Hi. I just heard this on the radio that Jack Kevorkian now has 29 notches in his
 Another one, huh?
 
 [03:03:03] Caller 42 (Mike):  
-Yeah, just in. Is what I heard. They're not giving out any information. I
+Yeah, just in. Is what I heard. They're not giving out any information.
 
 [03:03:07] Art Bell:  
-Wonder if they'll put him on trial again.
+I wonder if they'll put him on trial again.
 
 [03:03:10] Caller 42 (Mike):  
 I don't. It's kind of a weird thing because my personal view, I'm kind of pro assisted suicide, but as far as having Jack Kevorkian spearheading the movement, I'm not for that. You know.

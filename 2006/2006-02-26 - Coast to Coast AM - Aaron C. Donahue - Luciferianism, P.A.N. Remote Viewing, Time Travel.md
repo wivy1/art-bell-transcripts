@@ -62,25 +62,55 @@ Yeah. Well, it's always interesting, on Coast to Coast. But I do have to say, I 
 Sure.
 
 [00:16:46] Caller 1:  
-And if you know his readings at all, I
+And if you know his readings at all-
 
 [00:16:50] Art Bell:  
-Do.
+I do.
 
 [00:16:50] Caller 1:  
-I
+You would know-
 
-[00:16:50] Art Bell:  
-Do. I do. I do. Is the answer
+[00:16:51] Art Bell:  
+I do.
+
+[00:16:51] Caller 1:  
+You would know-
+
+[00:16:51] Art Bell:  
+I do. I do, is the answer.
 
 [00:16:53] Caller 1:  
-Right? And you would know that he had always said that Jesus was the master and Jesus was the way. So, well, then
+Right, and you would know that he had always said that Jesus was the master and Jesus was the way.
+
+[00:17:00] Art Bell:  
+Mm-hmm.
+
+[00:17:01] Caller 1:  
+So-
 
 [00:17:02] Art Bell:  
-Why not? I'd rather. Then why not quote the master? Why quote Cayce? Quote the master. Well, you want to combat Lucifer, go to the big guy.
+Well, then why not quote-
+
+[00:17:03] Caller 1:  
+I'd rather take-
+
+[00:17:04] Art Bell:  
+Then why not quote the master? Why quote Cayce? Quote the master.
+
+[00:17:08] Caller 1:  
+Well, I-
+
+[00:17:08] Art Bell:  
+You want to combat Lucifer, go to the big guy.
 
 [00:17:10] Caller 1:  
-Well, I think that's somebody that we all, at least your listeners, could relate to. I see somebody from the past 100 years.
+Well, I think that's somebody that we all, at least your listeners, could relate to.
+
+[00:17:19] Art Bell:  
+I see.
+
+[00:17:19] Caller 1:  
+Somebody from the past 100 years.
 
 [00:17:20] Art Bell:  
 Are you thinking Jesus has been gone too long to relate to anymore?
@@ -209,10 +239,22 @@ Hi. I was just glad to hear about what happened in Maine, only because we have t
 You mean a whole lot of shaking underground?
 
 [00:21:05] Caller 3 (Diane):  
-Yes, we work out of our home, and I was sitting here, and there's speed bumps outside, and I thought, oh my gosh, there's construction into the street, and that dumpster truck. It's funny you said dumpster because that's exactly what it sounded The dumpster trucks having trouble, so I peered out the window, and there was nothing there. I started calling some friends, and normally when we have noises and shaking around, I live about 200 feet from the Atlantic Ocean, and they say it's the Seneca guns and the plates in the ocean offshore. I
+Yes, we work out of our home, and I was sitting here, and there's speed bumps outside, and I thought, oh my gosh, there's construction into the street, and that dumpster truck. It's funny you said dumpster because that's exactly what it sounded like.
+
+[00:21:17] Art Bell:  
+Mm-hmm.
+
+[00:21:18] Caller 3 (Diane):  
+The dumpster truck's having trouble, so I peered out the window, and there was nothing there.
+
+[00:21:23] Art Bell:  
+Mm-hmm.
+
+[00:21:24] Caller 3 (Diane):  
+I started calling some friends, and normally when we have noises and shaking around, I live about 200 feet from the Atlantic Ocean, and they say it's the Seneca guns and the plates in the ocean offshore.
 
 [00:21:34] Art Bell:  
-Don't know,
+I don't know.
 
 [00:21:35] Caller 3 (Diane):  
 But this was totally different, and it happened in the Tri County area here, way inland, like 40 miles inland. But the weird thing was that on the news that night they said it, it was sort of like the Seneca guns, but not really. But they never offered an explanation, and it was curiosity to me that they weren't even curious.
@@ -1139,10 +1181,10 @@ Yes.
 Actually, that light coming over the horizon is Lucifer. This is the feeling that doom that everyone has, and it's Lucifer returning. It's coming back, and it is your father, my father, the father of the human race, and will horrify those people who are programmed to believe in a false system that worships Christ. And that's an angel you're worshiping. That's not. That's not Christ.
 
 [01:28:53] Art Bell:  
-And the
+And the mark-
 
 [01:28:53] Aaron C. Donahue:  
-Mark did not know Christ.
+Paul did not know Christ.
 
 [01:28:54] Art Bell:  
 The mark of the beast. That that will be upon us. How quickly?

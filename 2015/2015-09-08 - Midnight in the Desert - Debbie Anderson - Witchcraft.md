@@ -584,10 +584,10 @@ I let me okay. Let me ask this: If somebody came to you, and I'm not suggesting 
 Oh no, I'm very happy to give people advice.
 
 [00:42:11] Art Bell:  
-Oh, it's
+Oh.
 
 [00:42:12] Debbie Anderson:  
-As much as I can. Yes.
+It's just as, as much as I can. Yes.
 
 [00:42:14] Art Bell:  
 Oh, you know, I say this because I was married to a witch. I think most people in my audience know this. Ramona was a witch, and so I know that it works. That's the thing about this. I know it works, and I guess I could ask you why it works, and what kind of answer would you give me? Why does witchcraft work?
@@ -653,10 +653,10 @@ No, I didn't.
 Oh, huh. Well, I'll look around for it. It's somewhere on here, and when I get it, I'll put it up. I should know it. You know, they're a group that follows the show, and so it'd be pretty cool that you'll do that, and I appreciate you're doing that. They are an Art Bell group, so that's very nice. So anyway, when people meet you, people on the street, people who don't know you, and then find out about you, and since you're out of the broom closet, they do find out about you, I guess. If I were to casually begin reading about you on the internet, would I learn you're a witch?
 
 [00:48:26] Debbie Anderson:  
-I'm trying to think. Certainly, it's
+I'm trying to think. Certainly, it's-
 
 [00:48:30] Art Bell:  
-Possible,
+Possible?
 
 [00:48:31] Debbie Anderson:  
 Obvious on my Facebook page. I have listings under LinkedIn and also on Avvo, which are business sites. I don't think so. Actually, I don't think so. It's not something I push in that way. But I don't hide it. But I don't say, "Hi there, I'm a witch." You know, it's not. It's not part of what I do when first meeting somebody or my very shallow public face.
@@ -1366,13 +1366,37 @@ On the phone, you're on the air. Hello.
 Yeah, I was just curious if she had ever dealt with a demonic any possession in her travels.
 
 [01:30:44] Art Bell:  
-Well, you know what? she said. I hate to answer for her, but she doesn't believe in the devil. So I kind of doubt that she would have. I mean, there there would be bad things, I suppose, that you would have to deal with. But she actually doesn't believe in the devil, so I doubt she had to deal with demonic presence. Okay. Or if she did, she'd be reforming her opinions, right? Yeah, I hear you. Have you? Me, no. I've I've had a few women that I were I was very suspicious about in my life.
+Well, you know what? she said. I hate to answer for her, but she doesn't believe in the devil. So I kind of doubt that she would have. I mean, there there would be bad things, I suppose, that you would have to deal with. But she actually doesn't believe in the devil, so I doubt she had to deal with demonic presence.
+
+[01:31:07] Caller 8:  
+Okay.
+
+[01:31:08] Art Bell:  
+Or if she did, she'd be reforming her opinions, right?
+
+[01:31:12] Caller 8:  
+Yeah, I hear you. Have you?
+
+[01:31:14] Art Bell:  
+Me, no. I've I've had a few women that I were I was very suspicious about in my life.
 
 [01:31:21] Caller 8:  
-That's a
+Amen, brother.
 
 [01:31:21] Art Bell:  
-Value. Yeah. Thank you for the calls, sir. Take care. Take care. Yeah, a few women in my life. They were not at first, of course, but you know, eventually they seemed somewhat demonic. Hello there.
+That's about it.
+
+[01:31:23] Caller 8:  
+Yeah.
+
+[01:31:24] Art Bell:  
+Thank you for the call, sir.
+
+[01:31:26] Caller 8:  
+Take care, Art.
+
+[01:31:27] Art Bell:  
+Take care. Yeah, a few women in my life. They were not at first, of course, but you know, eventually they seemed somewhat demonic. Hello there.
 
 [01:31:40] Caller 9:  
 Hi, Art. How are you? Thanks for having me on.
@@ -2011,16 +2035,28 @@ All right. Hi, Deb. How you doing? Have you ever got anybody off on a technicali
 To the best of my knowledge, I never have. That actually is a fairly common question that comes up to criminal defense attorneys.
 
 [02:03:28] Art Bell:  
-Probably a fairly.
+Probably a fairly common-
 
 [02:03:30] Debbie Anderson:  
-The way I answer it is this:
+And the way I answer it is this:
 
 [02:03:31] Art Bell:  
 Problem.
 
 [02:03:32] Debbie Anderson:  
-If I got a person off, and he or she did something else to put them back in the criminal justice system, it would. I would feel very sad that they had wasted that opportunity that I was able to give them. Well, that hurt a lot. But what I think what you're asking me is, would I feel guilty over what they did afterwards? And no, I would not.
+If I got a person off, and he or she did something else to put them back in the criminal justice system, it would. I would feel very sad that they had wasted that opportunity that I was able to give them.
+
+[02:03:50] Art Bell:  
+Mm.
+
+[02:03:52] Caller 16 (Torch):  
+Happens a lot.
+
+[02:03:52] Art Bell:  
+Well-
+
+[02:03:53] Debbie Anderson:  
+That hurt a lot. But what I think what you're asking me is, would I feel guilty over what they did afterwards? And no, I would not.
 
 [02:04:03] Caller 16 (Torch):  
 No, no, no, no karma involved there.
