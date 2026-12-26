@@ -52,7 +52,7 @@ So let's say I'm talking, but forget the fifty grand for a second. I'm talking a
 Well, I mean, you know, he's not always right. He did miss on one already. So, you know, why don't you throw up a camera on your property, put it on the web, point it towards Vegas, and let everybody watch?
 
 [00:22:23] Art Bell:  
-I might do that. That's good. That's a pretty good idea. I have one. I have a. In fact, I do have one.
+I might do that. That's good. That's a pretty good idea. I have one. I have a- in fact, I do have one.
 
 [00:22:28] Caller 1:  
 You did that one before, didn't you?

@@ -1139,7 +1139,7 @@ Well, I think something that might be helpful for me to insert here into our con
 Yes.
 
 [01:27:44] Richard Tarnas:  
-That is the book that sets out the hundreds of pages, actually, of astrological evidence that is of evidence showing correlations between planetary alignments and human history. And unlike the earlier part of our discussion, where we were talking more about individuals and you know a birth chart, what's it like to be a Gemini and so forth, this is much more focused on the. The book itself is actually focused on the bigger picture of what I call collective archetypal dynamics and what world history goes through these large epochs in which a whole culture or many cultures throughout the world seem to become informed by a particular, like the zeitgeist, a certain spirit of the time, and so, for example,
+That is the book that sets out the hundreds of pages, actually, of astrological evidence that is of evidence showing correlations between planetary alignments and human history. And unlike the earlier part of our discussion, where we were talking more about individuals and you know a birth chart, what's it like to be a Gemini and so forth, this is much more focused on the- the book itself is actually focused on the bigger picture of what I call collective archetypal dynamics and what world history goes through these large epochs in which a whole culture or many cultures throughout the world seem to become informed by a particular, like the zeitgeist, a certain spirit of the time, and so, for example,
 
 [01:28:37] Art Bell:  
 Is all of that driven too by the same planetary bodies?

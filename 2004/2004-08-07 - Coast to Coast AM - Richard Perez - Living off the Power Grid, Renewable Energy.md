@@ -876,7 +876,7 @@ Uh-huh. How often do you have to turn it on?
 How frequently? Well, during the summer, not at all, and during the spring, not at all, during the fall, but during the winters here in Oregon, I'll run it on average, maybe once or twice a week. You know when extended cloudy periods hang on.
 
 [00:54:52] Art Bell:  
-Sure, that does occur in Oregon. Okay, so you've got 4,000 watts of electrical energy, and then you must have a. Do you have a battery bank to store it?
+Sure, that does occur in Oregon. Okay, so you've got 4,000 watts of electrical energy, and then you must have a- Do you have a battery bank to store it?
 
 [00:55:03] Richard Perez:  
 A big battery bank. I can store enough energy to last us for four and a half to five days.

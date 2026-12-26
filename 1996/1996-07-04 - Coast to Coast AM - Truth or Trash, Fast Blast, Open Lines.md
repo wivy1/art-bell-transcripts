@@ -4003,7 +4003,7 @@ I'm. I guess I don't understand the story.
 Well, I was looking in the fire, and I saw a plane crash.
 
 [02:43:06] Art Bell:  
-Oh, this is a. So this was a vision that you had.
+Oh, this is a- so this was a vision that you had.
 
 [02:43:09] Caller 110 (Oliver):  
 Yeah, and I told the girl that was next to me. I said there was a plane crash in the United States. It was a big plane. There was 170. I don't remember exact number dead. There was one girl who survived. About half an hour later, I said the girl's dead. And there's more to it, but I don't know if you want to put it up to the panel first. Well, well, okay. Well then.

@@ -35,7 +35,7 @@ From actually. I can never say it right. It's Cagayan de Oro City. The Spanish a
 Well, I'm not sure. I mean, that's just how I've heard it pronounced before, you know. So I'm just that's the way I'm doing it.
 
 [00:13:06] Art Bell:  
-Well, that's a city of about a half million people. Actually, she my bride comes from an area. Oh, I don't know, about three hours or so from Cagayan de Oro City. Way, way the heck out there. I've got a. By the way, I've got another webcam shot. I know you probably can't get it in the truck, but I put it up tonight with a waterfall in the background. That's one I think you haven't seen yet, folks. If you want to take a look, Art's website. So can you see? Can you stop and see stuff in the truck?
+Well, that's a city of about a half million people. Actually, she my bride comes from an area. Oh, I don't know, about three hours or so from Cagayan de Oro City. Way, way the heck out there. I've got a- by the way, I've got another webcam shot. I know you probably can't get it in the truck, but I put it up tonight with a waterfall in the background. That's one I think you haven't seen yet, folks. If you want to take a look, Art's website. So can you see? Can you stop and see stuff in the truck?
 
 [00:13:38] Caller 1 (Ray):  
 No.

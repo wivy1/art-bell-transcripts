@@ -213,7 +213,7 @@ Hi, Ben.
 Say, Mister Bell, would somebody kindly explain to the American people that the unions support Bill Clinton, so that he will raise your taxes to pay them more money because they've driven all the big industry out of the country, and the only suckers left are the American taxpayers.
 
 [00:29:18] Art Bell:  
-Well, I'm not sure how a. Explain to me how a tax hike is going to be funneled To the American worker through the unions or not?
+Well, I'm not sure how a- Explain to me how a tax hike is going to be funneled To the American worker through the unions or not?
 
 [00:29:27] Caller 4 (Ben):  
 It's not the American workers. It's our civil servants out there. All our, all our unions are civil servant unions, and they are. This is how your, your.

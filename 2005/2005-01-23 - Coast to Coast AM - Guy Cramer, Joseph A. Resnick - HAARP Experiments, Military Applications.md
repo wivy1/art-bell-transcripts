@@ -1087,7 +1087,7 @@ I think it could be.
 Oh.
 
 [01:22:11] Guy Cramer:  
-You're not charging a. In this case, you wouldn't be charging a specific area, but the entire ionosphere.
+You're not charging a- in this case, you wouldn't be charging a specific area, but the entire ionosphere.
 
 [01:22:18] Art Bell:  
 The entire ionosphere.

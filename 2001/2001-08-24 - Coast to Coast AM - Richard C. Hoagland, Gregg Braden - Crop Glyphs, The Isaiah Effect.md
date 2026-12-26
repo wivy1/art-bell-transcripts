@@ -1967,7 +1967,7 @@ Hello. Good morning.
 Good morning,
 
 [02:42:11] Caller 3:  
-Mr. Braden. I wanted to ask you about the. I guess you call it the. Would you prefer to call it the ether field, or what would you call this matrix of energy that that pervades all of reality?
+Mr. Braden. I wanted to ask you about the. I guess you call it the- Would you prefer to call it the ether field, or what would you call this matrix of energy that that pervades all of reality?
 
 [02:42:22] Gregg Braden:  
 Well, since the late 1800s, it's had many names, and the ether field is the one that physics shies away from. And I think now the accepted name is the non-local quantum hologram, or the matrix of creation.

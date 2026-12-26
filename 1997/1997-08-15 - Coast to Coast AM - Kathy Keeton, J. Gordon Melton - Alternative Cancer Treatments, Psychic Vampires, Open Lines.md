@@ -1945,7 +1945,7 @@ Purely mental, in much the same way that spiritual healing is.
 All right, there are many, as evidenced by my last couple of hours, who are no doubt victims of this. What defense would there be to bring these people back to protect them against the advances of a psychic vampire?
 
 [01:36:24] J. Gordon Melton:  
-Awareness of who the vampire is and the. Interaction that's going on between you and this person who is the vampire, and simply shielding yourself from that, a conscious recognition that this relationship exists and a breaking of that kind of relationship, not allowing the vampirism to occur.
+Awareness of who the vampire is and the interaction that's going on between you and this person who is the vampire, and simply shielding yourself from that, a conscious recognition that this relationship exists and a breaking of that kind of relationship, not allowing the vampirism to occur.
 
 [01:36:52] Art Bell:  
 Translated English: Get the hell out of there.

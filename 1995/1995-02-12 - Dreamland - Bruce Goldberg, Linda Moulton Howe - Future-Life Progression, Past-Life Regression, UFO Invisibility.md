@@ -283,7 +283,7 @@ I don't have a picture in the attic with a sneer on it either. You know, it's do
 Okay, listen. I'm curious. As you progress somebody toward a future life, wouldn't it be possible to discern their rough date of death?
 
 [00:32:09] Bruce Goldberg:  
-Oh, sure. You can get the. In fact, you can get the exact date of death. Actually.
+Oh, sure. You can get the- in fact, you can get the exact date of death. Actually.
 
 [00:32:12] Art Bell:  
 Do people want to know?

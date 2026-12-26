@@ -2516,7 +2516,7 @@ Oh, did. I was wondering what you thought of the new Fox, news station.
 Do you know I haven't seen it yet, and I've got a satellite dish here, and I should whiz it over and take a look. But I actually haven't seen it yet. What do you think?
 
 [02:59:52] Caller 24:  
-Well, it seems to be on 19, and it seems to be based at a, you know, like they like they did their new football broadcast at a audience more my age because they have a. While they're actually talking, they have facts appearing on the screen. In like writing on the left side, underneath the picture.
+Well, it seems to be on 19, and it seems to be based at a, you know, like they like they did their new football broadcast at a audience more my age because they have a- while they're actually talking, they have facts appearing on the screen. In like writing on the left side, underneath the picture.
 
 [03:00:09] Art Bell:  
 You mean like closed captioned?

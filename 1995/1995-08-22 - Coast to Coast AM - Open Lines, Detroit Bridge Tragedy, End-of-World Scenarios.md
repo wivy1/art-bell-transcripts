@@ -2837,7 +2837,7 @@ Yeah. I tell you, the frustrations get so high anymore. It's just unbelievable h
 Yes.
 
 [02:57:03] Caller 40 (Bill):  
-And the rubbernecks and the comments, you know, in one turn the police get battered down with you know this Rodney King and this Tyson or I mean the. Simpson trial and all that, but they don't give them enough credit. Really, out there from what they do on the sidelines,
+And the rubbernecks and the comments, you know, in one turn the police get battered down with you know this Rodney King and this Tyson or I mean the Simpson trial and all that, but they don't give them enough credit. Really, out there from what they do on the sidelines,
 
 [02:57:19] Art Bell:  
 I know

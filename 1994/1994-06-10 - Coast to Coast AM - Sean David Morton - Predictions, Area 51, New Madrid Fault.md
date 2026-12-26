@@ -248,7 +248,7 @@ Uh huh.
 Have you seen anything like that at the base up there?
 
 [00:22:53] Sean David Morton:  
-No, I've just seen the. All we've seen is the discs or the brilliant balls of light. I do have a piece of videotape that was taken from on top of the Tropicana Hotel in April of 1991 of a number of brilliant triangles that that may be what you're describing. But there was a whole. It looked like a squadron of about of them doing maneuvers over downtown Las Vegas.
+No, I've just seen the- all we've seen is the discs or the brilliant balls of light. I do have a piece of videotape that was taken from on top of the Tropicana Hotel in April of 1991 of a number of brilliant triangles that that may be what you're describing. But there was a whole. It looked like a squadron of about of them doing maneuvers over downtown Las Vegas.
 
 [00:23:26] Art Bell:  
 Are you still coming over to Area 51, or is that segment of your life over?

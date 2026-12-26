@@ -1205,7 +1205,7 @@ Yes.
 And then when you need them, bring them out of hiding. You've still got an extra 30 days to go underwater without coming up for air.
 
 [02:05:02] Art Bell:  
-Yeah, I can't dispute that technically what you're suggesting could be done. However, again, it would mean real war. We would know who was behind it. There would be a. Do you doubt there would be a nuclear response?
+Yeah, I can't dispute that technically what you're suggesting could be done. However, again, it would mean real war. We would know who was behind it. There would be a- Do you doubt there would be a nuclear response?
 
 [02:05:20] Howard Bloom:  
 I don't know whether there would be a nuclear response, but it would certainly if we were talking about a nation that worked with the same kind of logic we do, like the Soviet Union. Then we would have deterrent capabilities. But if you're not deterred by losing a quarter of your population, there's no deterrence anymore. Remember, the Islamic community, according to our demographers, is 1.2 billion people. The Islamic community, according to Islamic demographers, is 2 billion people. Losing a quarter of your population would bring the Islamic population down to 1.5 billion people. Now, would anybody sane be willing to allow the deaths of 500 million people? No.

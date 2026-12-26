@@ -923,7 +923,7 @@ All right. Well, let's see.
 Like around one o'clock in the morning.
 
 [01:17:27] Art Bell:  
-Oh. Oh, that was easy. That was a. I agree, a child's, probably a child's voice. A whispered voice is what I would say. Now let's one more time. Listen very carefully. It's whispered, but it sounds like a child's whispered. I'm hearing these for the. By the way, for the first time, along with the rest.
+Oh. Oh, that was easy. That was a. I agree, a child's, probably a child's voice. A whispered voice is what I would say. Now let's one more time. Listen very carefully. It's whispered, but it sounds like a child's whispered. I'm hearing these for the- by the way, for the first time, along with the rest.
 
 [01:17:51] Unknown Speaker 1 (recording):  
 Like around

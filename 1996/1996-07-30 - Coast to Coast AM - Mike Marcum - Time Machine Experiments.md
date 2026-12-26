@@ -488,7 +488,7 @@ And provides a path.
 Yeah.
 
 [00:18:31] Art Bell:  
-Check. So you were in the middle of all this, and you were getting ready for the. How close were you to the great grand big experiment?
+Check. So you were in the middle of all this, and you were getting ready for the- How close were you to the great grand big experiment?
 
 [00:18:42] Mike Marcum:  
 Well, I got I set Unfortunately, I only got to hook up one transformer.

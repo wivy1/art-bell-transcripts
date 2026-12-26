@@ -2991,7 +2991,7 @@ I've got a theory. I believe some of them are probably hoaxes brought about by R
 Really?
 
 [03:00:17] Ron Regehr:  
-Yeah. It has all the. Some of them have the earmarks of an inter-squadron hoax. You know, from the standpoint of increased complexity, they've got the capability of the aircraft to fly at very high altitudes. And it wouldn't surprise me if some of them were actually caused by beam microwaves that would go down because the characteristics of some of the plants is the same as you get with microwaves.
+Yeah. It has all the- some of them have the earmarks of an inter-squadron hoax. You know, from the standpoint of increased complexity, they've got the capability of the aircraft to fly at very high altitudes. And it wouldn't surprise me if some of them were actually caused by beam microwaves that would go down because the characteristics of some of the plants is the same as you get with microwaves.
 
 [03:00:43] Art Bell:  
 Absolutely correct. Dr. Levengood has confirmed that. Gentlemen, hold on. We'll be right back. What do you think? You hearing the real thing, folks, or disinformation?

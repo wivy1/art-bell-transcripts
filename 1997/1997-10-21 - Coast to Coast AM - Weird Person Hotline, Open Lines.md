@@ -3163,7 +3163,7 @@ I'll tell you what I could demonstrate it to you if you give me a reason to. Now
 Well, it doesn't rain enough here to make a good demonstration, but
 
 [02:32:36] Caller 26:  
-No, I seriously did this, and I have a. Why I say I have 125 witnesses or thereabouts is I had a dear, dear friend that died. I felt prematurely, and I was very, very upset. And his wife, which was a dear friend of mine also, was very upset. And it was a rainy, rainy day that they buried him.
+No, I seriously did this, and I have a- why I say I have 125 witnesses or thereabouts is I had a dear, dear friend that died. I felt prematurely, and I was very, very upset. And his wife, which was a dear friend of mine also, was very upset. And it was a rainy, rainy day that they buried him.
 
 [02:32:57] Art Bell:  
 Okay, sure.

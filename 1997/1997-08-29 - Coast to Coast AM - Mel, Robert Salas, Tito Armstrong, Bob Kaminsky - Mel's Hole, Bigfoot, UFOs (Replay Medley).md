@@ -2810,7 +2810,7 @@ Michigan.
 Yes, sir.
 
 [02:04:08] Caller 22 (Mike):  
-Yeah. I was. Well, I'm going to reserve comment on the Bigfoot thing till I hear a little more. But I was calling. This is kind of a strange story that I read in one of the. Actually one of the tabloids, but it was such it was sort of off the wall that it. There is an element of truth to it, I think, because it involves were you familiar with the '60s rock band Iron Butterfly?
+Yeah. I was. Well, I'm going to reserve comment on the Bigfoot thing till I hear a little more. But I was calling. This is kind of a strange story that I read in one of the- actually one of the tabloids, but it was such it was sort of off the wall that it. There is an element of truth to it, I think, because it involves were you familiar with the '60s rock band Iron Butterfly?
 
 [02:04:35] Art Bell:  
 Sure.

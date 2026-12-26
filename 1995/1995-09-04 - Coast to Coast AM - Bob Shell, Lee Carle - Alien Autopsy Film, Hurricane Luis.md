@@ -2757,7 +2757,7 @@ Oh, isn't that something?
 That is one neat radio. I'm taking it up to my fiance in Alaska, so that she can have a radio, so we can get something on it.
 
 [02:48:05] Art Bell:  
-Me tell you something about the 818. And I've got a big antenna. I'll tell you, I've got a. People often ask me what I've got. I've got a Kenwood transceiver.
+Me tell you something about the 818. And I've got a big antenna. I'll tell you, I've got a- people often ask me what I've got. I've got a Kenwood transceiver.
 
 [02:48:14] Caller 22:  
 Mm-hmm. Very familiar with those.

@@ -478,7 +478,7 @@ Yeah, I believe that you know, and especially in the biggest cities, that if it 
 Listen, I'm curious on what did you base your prediction last year? In other words, my God, the economy was just ripping along, 13,000 in the Dow, and so forth and so on. How? What did you base that on?
 
 [00:38:17] Caller 10 (Rick):  
-Well, they started the. What really got me is they started with talking about the housing starting to fall out in December, and you could see, you know, everything coming around. You could see that we were in a big bubble. We hit 14,000, and everything was just over the top. You know, people were credited out, everybody was overspending. It was just, you know, writing on the wall, and I believe we're in the end times. So, you know, we've got to falter before the end will come. But before you can talk about this afterwards, but I want to know what you think about the sun because the conditions and the sun's been pretty much dead since the summer of '06.
+Well, they started the- what really got me is they started with talking about the housing starting to fall out in December, and you could see, you know, everything coming around. You could see that we were in a big bubble. We hit 14,000, and everything was just over the top. You know, people were credited out, everybody was overspending. It was just, you know, writing on the wall, and I believe we're in the end times. So, you know, we've got to falter before the end will come. But before you can talk about this afterwards, but I want to know what you think about the sun because the conditions and the sun's been pretty much dead since the summer of '06.
 
 [00:38:56] Art Bell:  
 Okay, I will indeed discuss that, and I have your prediction down. It will be number 7.

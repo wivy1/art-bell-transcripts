@@ -461,7 +461,7 @@ Two days ago. All right.
 Is time going to end, John?
 
 [00:57:08] John Hogue:  
-Time. Time ends every moment. It is time is a. Sometimes I think time is a projection that we try to clothe the eternal present in. Nostradamus talked about that in his letters and confessions about his occult work. He talked about getting his, stilling his mind and his body and his emotions so that he could reach a state where he could embrace the eternity of the present. He called it almost like what we might call the continuum of now. And it's so time's a really funny thing. Our concepts of time are almost like many of the other projections we put on things. They change according to our perceptions.
+Time. Time ends every moment. It is time is a- sometimes I think time is a projection that we try to clothe the eternal present in. Nostradamus talked about that in his letters and confessions about his occult work. He talked about getting his, stilling his mind and his body and his emotions so that he could reach a state where he could embrace the eternity of the present. He called it almost like what we might call the continuum of now. And it's so time's a really funny thing. Our concepts of time are almost like many of the other projections we put on things. They change according to our perceptions.
 
 [00:57:54] Art Bell:  
 I've thought of time mostly as our invention. Something that we really had to create so that we would know when to do this or to do that or to be able to observe the passage of time and events. But it seems to me to be really our invention. At any rate, what about? And I see you write in here about the four horsemen of the apocalypse.

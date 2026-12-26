@@ -490,7 +490,7 @@ Exactly. Now, at the upper left part of that photograph, you'll see a white arro
 I'm not with you here. I see the two white arrows above it.
 
 [00:57:44] Don Ecker:  
-Okay, go down to the. Go back out to the main lunar screen. Go down one more picture. I sent that section blown up.
+Okay, go down to the- Go back out to the main lunar screen. Go down one more picture. I sent that section blown up.
 
 [00:57:56] Art Bell:  
 All right. Which one is that? I'm sorry. How many up to the bottom?

@@ -819,7 +819,7 @@ Yeah, we've heard that. We've heard people actually almost state that word for w
 I and I guess that that would be possible. I find it easier to believe in ghosts than that, but that would be a possibility.
 
 [01:00:33] Art Bell:  
-Then it would be a. According to what we've heard, it wouldn't be a very happy alternate dimension. It would probably be a cold alternate dimension with a lot of ticked off people.
+Then it would be a- according to what we've heard, it wouldn't be a very happy alternate dimension. It would probably be a cold alternate dimension with a lot of ticked off people.
 
 [01:00:47] Brendan Cook:  
 Yeah, yeah, I think that's putting it perfectly.

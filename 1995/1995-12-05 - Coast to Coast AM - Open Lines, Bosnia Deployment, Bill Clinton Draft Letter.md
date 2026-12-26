@@ -1704,7 +1704,7 @@ Well, I'm excited.
 The color ones are hard to get.
 
 [01:53:33] Caller 24:  
-Yes. Uh huh. The other thing I wanted to mention is the. Do you remember the lady that called in that had found a little dead bird?
+Yes. Uh huh. The other thing I wanted to mention is the- Do you remember the lady that called in that had found a little dead bird?
 
 [01:53:43] Art Bell:  
 No.

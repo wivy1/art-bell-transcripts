@@ -23,7 +23,7 @@ How you doing, Wayne?
 Just fine. How are you this morning?
 
 [00:01:39] Art Bell:  
-I thought I'd stick one in you right here at the beginning, sort of set the tone. A man who has always followed the lawful orders of the ARRL. A lot of people don't know what I'm doing to you here. He's actually the. Are you the publisher, owner of Seventy Three, or just a publisher? What's the deal?
+I thought I'd stick one in you right here at the beginning, sort of set the tone. A man who has always followed the lawful orders of the ARRL. A lot of people don't know what I'm doing to you here. He's actually the- Are you the publisher, owner of Seventy Three, or just a publisher? What's the deal?
 
 [00:01:58] Wayne Green:  
 Yeah, I'm the editor and publisher of Seventy Three Magazine, which I started in 1960.

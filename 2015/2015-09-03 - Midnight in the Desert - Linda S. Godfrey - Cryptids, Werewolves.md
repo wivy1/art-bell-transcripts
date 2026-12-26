@@ -902,7 +902,7 @@ No blood, no hair. I checked for blood because I was afraid that I'd hurt somebo
 Obviously,
 
 [01:34:01] Caller 4 (Abby):  
-No blood at all. And the dent, there's a. You can see the dent. It's on the driver's side of the car because that's where it smacked into me. And you can definitely see the dent, but it wasn't a. Wasn't as big as I thought it was going to be. It was, you know, just a slight- well, it's a. It's a good indentation. You can see it, but it wasn't like serious damage to the car or anything. But you can see where it went.
+No blood at all. And the dent, there's a. You can see the dent. It's on the driver's side of the car because that's where it smacked into me. And you can definitely see the dent, but it wasn't a- wasn't as big as I thought it was going to be. It was, you know, just a slight- well, it's a. It's a good indentation. You can see it, but it wasn't like serious damage to the car or anything. But you can see where it went.
 
 [01:34:27] Linda S. Godfrey:  
 I have had people send me a package of hair. I just have. I have a package of hair sitting right and a few feet away from me that I just haven't been able to get it identified anywhere. But it was taken off the bumper. It was taken off the bumper of a similar incident.

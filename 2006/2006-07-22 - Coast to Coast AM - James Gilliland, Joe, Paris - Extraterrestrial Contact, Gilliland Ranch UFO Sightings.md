@@ -577,7 +577,7 @@ Once again, James Gilliland. James, Arthur in Blythe, California, asks, "Would y
 I'm sure I can. They're exquisitely beautiful. Very.
 
 [01:24:00] Art Bell:  
-You sound. Wait. Wait a minute. You sound like you might be on a. Are you on some kind of speakerphone now?
+You sound. Wait. Wait a minute. You sound like you might be on a- Are you on some kind of speakerphone now?
 
 [01:24:05] James Gilliland:  
 No, I'm just a little bit away from it because I have a lot of people.

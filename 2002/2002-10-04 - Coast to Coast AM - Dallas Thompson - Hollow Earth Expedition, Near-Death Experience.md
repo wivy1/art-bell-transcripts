@@ -1118,7 +1118,7 @@ So I guess what I'm asking is, at the time the accident actually occurred, were 
 Yes, I was.
 
 [01:04:40] Art Bell:  
-All right. All right. With all that as background, and that is pretty interesting background, I've got to say. Why are you intent? I mean, I really want to know why you're intent on entering the. Is your intent to enter this hole and to head toward the center of the Earth? Is that the idea?
+All right. All right. With all that as background, and that is pretty interesting background, I've got to say. Why are you intent? I mean, I really want to know why you're intent on entering the- Is your intent to enter this hole and to head toward the center of the Earth? Is that the idea?
 
 [01:05:00] Dallas Thompson:  
 Yes, that's my intent. The whole thing is, I what I did in the beginning, the inception of the whole scenario was, I don't want to be involved in the shift. I'd like to talk to a few people about what I've experienced and the visions I've had, and the SoloTrek came around, and I.

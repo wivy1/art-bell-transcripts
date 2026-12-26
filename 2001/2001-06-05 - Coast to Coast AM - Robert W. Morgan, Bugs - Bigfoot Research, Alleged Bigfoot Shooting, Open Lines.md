@@ -2011,7 +2011,7 @@ Yeah. Now the question comes, and here's where the where they can debate this fo
 The original car, like a Model T or something.
 
 [02:06:02] Robert W. Morgan:  
-Exactly. This was the. These are the people that were perfectly adapted. You know, they don't need. He doesn't have to worry about him being cold or hot. They take care of themselves. They don't have to plow. They don't have to plant. They don't have to take vaccinations. They're doing fine. We, on the other hand, everybody talks about us evolving. Hell, we've devolved. Take our clothes off of us and throw us outside and find out how long we last. You know, for us to we have to have another animal's skin on our feet. For God's sake, the leather on our shoes.
+Exactly. This was the- these are the people that were perfectly adapted. You know, they don't need. He doesn't have to worry about him being cold or hot. They take care of themselves. They don't have to plow. They don't have to plant. They don't have to take vaccinations. They're doing fine. We, on the other hand, everybody talks about us evolving. Hell, we've devolved. Take our clothes off of us and throw us outside and find out how long we last. You know, for us to we have to have another animal's skin on our feet. For God's sake, the leather on our shoes.
 
 [02:06:34] Art Bell:  
 That's absolutely true.

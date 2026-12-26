@@ -2345,7 +2345,7 @@ Yes.
 You can see facial features.
 
 [03:16:08] Art Bell:  
-Well, yeah, but you can do that with a lot of things. I mean, you can go take a. Believe me, you can go take a picture of your rug.
+Well, yeah, but you can do that with a lot of things. I mean, you can go take a- believe me, you can go take a picture of your rug.
 
 [03:16:16] Caller 20:  
 Uh huh.

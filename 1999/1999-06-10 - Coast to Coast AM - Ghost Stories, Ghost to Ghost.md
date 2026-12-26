@@ -2871,7 +2871,7 @@ Things would happen. The car keys would disappear and then reappear.
 Mine do all the time.
 
 [02:49:39] Caller 24 (Mark):  
-Yeah. You could smell flowers. You could smell things. And there was a. At first, it was like a pleasant presence of a. Like it felt like a feminine presence. And then it became very oppressive, and it was like a. I had to move back downstairs.
+Yeah. You could smell flowers. You could smell things. And there was a- at first, it was like a pleasant presence of a- like it felt like a feminine presence. And then it became very oppressive, and it was like a. I had to move back downstairs.
 
 [02:50:01] Art Bell:  
 You had to move out of the room.

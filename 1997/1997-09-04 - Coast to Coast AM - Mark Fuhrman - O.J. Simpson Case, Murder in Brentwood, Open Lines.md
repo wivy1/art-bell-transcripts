@@ -1610,7 +1610,7 @@ Hello, Art.
 Hello, sir.
 
 [03:02:10] Caller 10:  
-Art, the reason I'm calling, I heard the. Interview with Mr. Fuhrman tonight.
+Art, the reason I'm calling, I heard the interview with Mr. Fuhrman tonight.
 
 [03:02:20] Art Bell:  
 Yes.
