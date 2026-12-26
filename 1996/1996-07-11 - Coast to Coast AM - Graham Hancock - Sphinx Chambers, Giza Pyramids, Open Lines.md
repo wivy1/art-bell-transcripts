@@ -1426,19 +1426,25 @@ Yeah.
 I appreciate your call. Thank you very much.
 
 [02:24:22] Art Bell:  
-First time caller line, you're on the air.
+First time caller line, you're on the air. Hi. Hello there. Going once, going twice.
 
-[02:24:25] Caller 23:  
-Hi.
+[02:24:29] Caller 23:  
+Okay.
 
-[02:24:26] Art Bell:  
-Hello there. Going once, going twice. Okay. Are you there?
+[02:24:30] Art Bell:  
+Are you there?
 
-[02:24:31] Caller 23:  
-Yeah.
+[02:24:30] Caller 23:  
+Hi. Yeah.
 
 [02:24:32] Art Bell:  
-Go. Hi, you know this is. All right. Well, I don't know what that was, but I'm not listening. East of the Rockies, you're on the air.
+Go.
+
+[02:24:32] Caller 23:  
+How're you doing? This is -
+
+[02:24:35] Art Bell:  
+All right. Well, I don't know what that was, but I'm not listening. East of the Rockies, you're on the air.
 
 [02:24:39] Caller 24 (Kansas Corn-servative):  
 Hello, Art Bell.
