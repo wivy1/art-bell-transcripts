@@ -158,10 +158,10 @@ The American people, and I'm one of them, have always thought that unlike Cherno
 No, that's not true. It could happen, but not for the same reasons that it happened in Chernobyl. In fact, I just talked to a reactor engineer today, Dr. Richard Webb, who was telling me about experiments in the '60s where they deliberately overpressurized the containment building and blew the dome 1,400 feet into the air.
 
 [00:23:09] Art Bell:  
-Whoa! So
+Whoa!
 
 [00:23:11] Scott Portzline:  
-You could have a steam explosion, as I described earlier, or the overpressurization, they the NRC thought they would just have this minor leak, but you could have a sudden release of radioisotopes into the atmosphere and cause the death of 130,000 people.
+So you could have a steam explosion, as I described earlier, or the overpressurization, they the NRC thought they would just have this minor leak, but you could have a sudden release of radioisotopes into the atmosphere and cause the death of 130,000 people.
 
 [00:23:27] Art Bell:  
 And it would be, I suppose, a horrible death. Would they die immediately or slowly or?
@@ -209,7 +209,7 @@ Well, what we think happened was somebody associated with the cult was involved 
 A cult?
 
 [00:26:30] Scott Portzline:  
-Yes, there was a cult in the Harrisburg area, even in the mid '70s, which was very surprising because nobody would have thought, especially in your own hometown, that there's a cult living right next door to everyday people. And I had a Boy Scout troop that met only half a block away from where this cult lived. And the cult leader was arrested for sexually molesting children, and he was arrested on the 10th of April 1975 and put in state penitentiary for more than 20 years, where he's still located now. And what they did before the accident was issue warnings to some of their members, and some of their members tipped off other relatives to leave Harrisburg, sooner before April of 1979. One of the relatives sent a portion of a letter to the Paxton Herald newspaper, who printed the a portion of the letter. And let me read that to you.
+Yes, there was a cult in the Harrisburg area, even in the mid '70s, which was very surprising because nobody would have thought, especially in your own hometown, that there's a cult living right next door to everyday people. And I had a Boy Scout troop that met only half a block away from where this cult lived. And the cult leader was arrested for sexually molesting children, and he was arrested on the 10th of April 1975 and put in state penitentiary for more than 20 years, where he's still located now. And what they did before the accident was issue warnings to some of their members, and some of their members tipped off other relatives to leave Harrisburg, on or before April of 1979. One of the relatives sent a portion of a letter to the Paxton Herald newspaper, who printed the, uh, a portion of a letter. And let me read that to you.
 
 [00:27:39] Art Bell:  
 All right.
@@ -221,13 +221,13 @@ This paper has read a letter. By the way, the owner and writer editor for the Pa
 Right.
 
 [00:27:55] Scott Portzline:  
-This paper has read a letter written by a named lady to her sister who lives in this area, warning of a tragedy that will take place on or before April of 1979. The letter tells her sister to leave the area and describes the area of future tragedy. Then it gives the geographic locations, including the area visible from the Dauphin County Courthouse. The letter warns of danger and says, "Please do not take this letter lightly." This paper strongly points out that there are nuts in the world who make predictions and then work hard at making tragedy happen, and then it says we asked the district attorney's office, the police department, and Three Mile Island to redouble their security and make a determined effort to clean up this local cult. Now notice the only place that she mentioned was Three Mile Island.
+This paper has read a letter written by, and it names the lady, to her sister who lives in this area, warning of a tragedy that will take place on or before April of 1979. The letter tells her sister to leave the area and describes the area of future tragedy. Then it gives the geographic locations, including the area visible from the Dauphin County Courthouse. The letter warns of danger and says, "Please do not take this letter lightly." This paper strongly points out that there are nuts in the world who make predictions and then work hard at making tragedy happen, and then it says we asked the district attorney's office, the police department, and Three Mile Island to redouble their security and make a determined effort to clean up this local cult. Now notice the only place that she mentioned was Three Mile Island.
 
 [00:28:47] Art Bell:  
 Yes. Well, that should have been enough for the FBI to grab that and run. Why didn't they?
 
 [00:28:55] Scott Portzline:  
-I'm not sure why they didn't. They were tipped off to it. People called and complained and said that this was in the Paxton Herald. They knew about it. But in their report, they claim the NRC, I should say, claims that these rumors are unfounded. In fact, on the 1st of April, the FBI reported to newspaper reporters, the Patriot News, that the rumors of sabotage have been discounted by the FBI, and that they said it was a product of misunderstanding of information. The very next day, according to the Rogovin Commission, the FBI opened a sabotage investigation, and the day before they said the investigation closed. So somebody was lying, or another mistake was made.
+I'm not sure why they didn't. They were tipped off to it. People called and complained and said that this was in the Paxton Herald. They knew about it. But in their reports, they claim the NRC, I should say, claims that these rumors are unfounded. In fact, on the 1st of April, the FBI reported to newspaper reporters, the Patriot News, that the rumors of sabotage have been discounted by the FBI, and that they said it was a product of misunderstanding of information. The very next day, according to the Rogovin Commission, the FBI opened a sabotage investigation, and the day before they said the investigation closed. So somebody was lying, or another mistake was made.
 
 [00:29:44] Art Bell:  
 Ah, and which do you think it is?
@@ -236,13 +236,13 @@ Ah, and which do you think it is?
 I can't tell. I can't tell. It might have just been miscommunication.
 
 [00:29:53] Art Bell:  
-Huh. How long did it take them to clean up Three Mile
+Uh-huh. How long did it take them to clean up Three Mile Island?
 
 [00:30:00] Scott Portzline:  
 They finished cleaning up about two years ago.
 
 [00:30:03] Art Bell:  
-Two years. Oh my gosh.
+About two years. Oh my gosh.
 
 [00:30:05] Scott Portzline:  
 But it's not totally cleaned up. We still have 20 tons of debris in that core.
@@ -257,7 +257,7 @@ Yeah. It's basically a waste site now, and probably will be, as long as I'm aliv
 While we're on the subject of waste, this is taking pretty far afield, but I live out here in the Nevada desert near Mercury and the Test Site Area 51. This area, and not all that far from an area where they're talking about storing permanent waste. And every nuclear reactor, I guess, in the country now has an awful lot of waste waiting, doesn't it?
 
 [00:30:48] Scott Portzline:  
-Oh yes. In fact, they're starting to store and untested and unproven, I should say, and never went through the government regulatory process. Dry cask is what they're called. Dry cask storage, and that could be a disaster.
+Oh yes. In fact, they're starting to store it in untested and unproven, I should say, and never went through the government regulatory process. Dry cask is what they're called. Dry cask storage, and that could be a disaster.
 
 [00:31:02] Art Bell:  
 Why?
@@ -287,7 +287,13 @@ And so diesel generators have been sabotaged in the past. And if you lose the di
 What about a more violent approach? For example, in Lebanon, the truck bomb was used to great effect and blew the hell out of a building from quite a distance. I wonder what that size of a bomb in a truck would have done to a containment.
 
 [00:32:47] Scott Portzline:  
-Yes, in some plants, the containment might remain intact at Three Mile Island. That had to be designed to withstand the impact of a 747. But at other nuclear plants around the country, the Sandia National Laboratories found in 1984 that they could have a terrible release of radiation from a small charge at close setback distances, or from a larger but still reasonable-sized charge, that is to say, a truck bomb, at large setback distances. In fact, greater than the protected area for most plants.
+Yes, in some plants, the containment might remain intact at Three Mile Island. That had to be designed to withstand the impact of a 747. But at other nuclear plants around the country, the Sandia National Laboratories found in 1984 that they could have a terrible release of radiation from a small charge at close setback distances, or from a larger but still reasonable-sized charge, that is to say, a truck bomb, set at large setback distances.
+
+[00:33:22] Art Bell:  
+Mm-hmm.
+
+[00:33:22] Scott Portzline:  
+In fact, greater than the protected area for most plants.
 
 [00:33:28] Art Bell:  
 Suppose I had an armor-penetrating missile, something designed to kill a tank, say, which unfortunately these sorts of things are available to people who look for them. Would that penetrate a containment?
@@ -299,7 +305,7 @@ I don't know enough about the weaponry, but I have been told that it could.
 It would be very difficult for a terrorist, short of a biological attack, to kill that many people with any sort of conventional bomb. But here we've got all of these nuclear plants just sitting there, waiting. What should be done?
 
 [00:34:12] Scott Portzline:  
-Well, Edward Teller suggested that we should build all nuclear plants underground. Many years ago, he said that. We at least need to improve security by installing the vehicle barriers at the proper setback distances. Now, following the TMI intrusion, the NRC finally decided that they were going to install vehicle barriers, but they installed them without the use of on blast expertise, engineering. They just went on suggestions from Army engineers, the Corps of Engineers. And so what we have at Three Mile Island, which is one of the smallest plants in the country, you could still drive a truck bomb through the north gate, past the vehicle barrier, which is open 50% of the day.
+Well, Edward Teller suggested that we should build all nuclear plants underground. Many years ago, he said that. We at least need to improve security by installing the vehicle barriers at the proper setback distances. Now, following the TMI intrusion, the NRC finally decided that they were going to install vehicle barriers, but they installed them without the use of bomb blast expertise, engineering. They just went on suggestions from Army engineers, the Corps of Engineers. And so what we have at Three Mile Island, which is one of the smallest plants in the country, you could still drive a truck bomb through the north gate, past the vehicle barrier, which is open 50% of the day.
 
 [00:35:00] Art Bell:  
 Good Lord.
@@ -329,7 +335,7 @@ Well, you would have tons of spent fuel literally boiling the water dry and then
 What is that fuel? Is that plutonium?
 
 [00:36:03] Scott Portzline:  
-Oh, well, there'd be some plutonium there. At that point, you have more than 240 nuclear elements. So you go right down the list: strontium, plutonium, uranium, krypton, xenon, and, and, you know, 240.
+Oh, well, there'd be some plutonium there. At that point, you have more than 240 nuclear elements. So you can go right down the list: strontium, plutonium, uranium, krypton, xenon, and, and, you know, 240.
 
 [00:36:18] Art Bell:  
 So then you're saying not only are the plants a danger, but the storage facilities, these temporary storage facilities, are a horrible danger.
@@ -338,7 +344,7 @@ So then you're saying not only are the plants a danger, but the storage faciliti
 Well, yeah, the caches are out farther from the plant than even the protected area in some cases. It's an attractive target, I'm afraid.
 
 [00:36:40] Art Bell:  
-Yeah, let me again go through with you. why you're willing? In other words, it is a little scary in the sense that there are people out there listening who are true nutcases, and we might be giving them ideas. And I know that you've thought about that. Why is it more important to come on the air and talk about it than it is to worry about giving people ideas or what they already know about this?
+Yeah, let me again go through with you. why you're willing? In other words, it is a little scary in the sense that there are people out there listening who are true nutcases, and we might be giving them ideas. And I know that you've thought about that. Why is it more important to come on the air and talk about it than it is to worry about giving people ideas, or would they already know about this?
 
 [00:37:15] Scott Portzline:  
 Well, there have been many threats against nuclear plants already, including the World Trade Center terrorist who trained 30 miles from Three Mile Island and threatened to attack nuclear targets with 150 suicide soldiers. They did a nighttime mock assault on an electrical substation at their training camp. The FBI knew about this within three weeks of the intrusion at Three Mile Island. The World Trade Center was bombed. The FBI did not contact Three Mile Island about the proximity of the training camp. Had they done so, as I requested, I wish that they had activated the contingency plan for truck bomb attacks, which the NRC required plants to come up with. Excuse me, it wasn't a requirement. It was a suggestion in a generic letter that each plant should develop a contingency plan for truck bomb attacks. And when I found out about the training camp, I immediately called the NRC's Emergency Response Center and requested that they took all my information about the FBI raid on the camp, which took place in June of 1993, and they called me back 90 minutes later to say that the information I had given them was accurate. They were familiar with me from my testimonies and that they would seriously consider activating the plan. They did not do it.
@@ -446,7 +452,19 @@ Well, what we think happened was somebody associated with the cult was involved 
 A cult?
 
 [00:49:44] Scott Portzline:  
-Yes, there was a cult in the Harrisburg area even in the mid '70s, which was very surprising because nobody would have thought, especially in your own hometown, that there's a cult living right next door to everyday people. And I had a Boy Scout troop that met only half a block away from where this cult lived. And the cult leader was arrested for sexually molesting children, and he was arrested on the 10th of April 1975, and put in state penitentiary for more than 20 years, where he's still located now. And what they did before the accident was issue warnings to some of their members, and some of their members tipped off other relatives to leave Harrisburg, owner before April of 1979. One of the relatives sent a portion of the letter to the Paxton Herald newspaper, who printed the a portion of the letter. And let me read that to you. This paper has read a letter. By the way, the owner and writer editor for the Paxton Herald, was the Deputy Attorney General's wife, a former Deputy Attorney General of Pennsylvania. This paper has read a letter written by and named the lady to her sister who lives in this area, warning of a tragedy that will take place on or before April of 1979. The letter tells her sister to leave the area, and describes the area of future tragedy. Then it gives the geographic locations, including the area visible from the Dauphin County courthouse. The letter warns of danger and says, "Please do not take this letter lightly." This paper strongly points out that there are nuts in the world who make predictions and then work hard at making tragedy happen, and then it says we asked the district attorney's office, the police department, and Three Mile Island to redouble their security and make a determined effort to clean up this local cult. Now notice the only place that she mentioned was Three Mile Island.
+Yes, there was a cult in the Harrisburg area even in the mid '70s, which was very surprising because nobody would have thought, especially in your own hometown, that there's a cult living right next door to everyday people. And I had a Boy Scout troop that met only half a block away from where this cult lived. And the cult leader was arrested for sexually molesting children, and he was arrested on the 10th of April 1975, and put in state penitentiary for more than 20 years, where he's still located now. And what they did before the accident was issue warnings to some of their members, and some of their members tipped off other relatives to leave Harrisburg, on or before April of 1979. One of the relatives sent a portion of a letter to the Paxton Herald newspaper, who printed the, uh, a portion of a letter. And let me read that to you.
+
+[00:50:54] Art Bell:  
+All right.
+
+[00:50:55] Scott Portzline:  
+This paper has read a letter. By the way, the owner and writer editor for the Paxton Herald, was the Deputy Attorney General's wife, a former Deputy Attorney General of Pennsylvania.
+
+[00:51:08] Art Bell:  
+Right.
+
+[00:51:10] Scott Portzline:  
+This paper has read a letter written by, and it names the lady, to her sister who lives in this area, warning of a tragedy that will take place on or before April of 1979. The letter tells her sister to leave the area, and describes the area of future tragedy. Then it gives the geographic locations, including the area visible from the Dauphin County courthouse. The letter warns of danger and says, "Please do not take this letter lightly." This paper strongly points out that there are nuts in the world who make predictions and then work hard at making tragedy happen, and then it says we asked the district attorney's office, the police department, and Three Mile Island to redouble their security and make a determined effort to clean up this local cult. Now notice the only place that she mentioned was Three Mile Island.
 
 [00:52:01] Art Bell:  
 Yes. Well, that should have been enough for the FBI to grab that and run. Why didn't they?
@@ -455,7 +473,7 @@ Yes. Well, that should have been enough for the FBI to grab that and run. Why di
 I'm not sure why they didn't. They were tipped off to it. People called and complained and said that this was in the Paxton Herald. They knew about it, but in their reports, they claim the NRC, I should say, claims that these rumors are unfounded. In fact, on the 1st of April, the FBI reported to newspaper reporters, the Patriot News, that the rumors of sabotage have been discounted by the FBI, and that they said it was a product of misunderstanding of information. The very next day, according to the Rogovin Commission, the FBI opened a sabotage investigation, and the day before they said the investigation closed. So somebody was lying, or another mistake was made.
 
 [00:52:59] Art Bell:  
-Uh huh. And which do you think it is?
+Ah, and which do you think it is?
 
 [00:53:01] Scott Portzline:  
 I can't tell. I can't tell. It might have just been miscommunication.
@@ -512,7 +530,13 @@ And so diesel generators have been sabotaged in the past. And if you lose the di
 What about a more violent approach? For example, in Lebanon, a truck bomb was used to great effect and blew the hell out of a building from quite a distance. I wonder what that size of a bomb in a truck would have done to a containment.
 
 [00:56:02] Scott Portzline:  
-Yes, in some plants, the containment might remain intact. At Three Mile Island, that had to be designed to withstand the impact of a seven forty-seven. What did other nuclear plants around the country. The Sandia National Laboratories found in 1984 that they could have a terrible release of radiation from a small charge at close setback distances, or from a larger but still reasonable size charge, that is to say, a truck bomb, set at large setback distances. In fact, greater than the protected area for most plants.
+Yes, in some plants, the containment might remain intact. At Three Mile Island, that had to be designed to withstand the impact of a seven forty-seven. But at other nuclear plants around the country, the Sandia National Laboratories found in 1984 that they could have a terrible release of radiation from a small charge at close setback distances, or from a larger but still reasonable size charge, that is to say, a truck bomb, set at large setback distances.
+
+[00:56:37] Art Bell:  
+Mm-hmm.
+
+[00:56:37] Scott Portzline:  
+In fact, greater than the protected area for most plants.
 
 [00:56:43] Art Bell:  
 Suppose I had an armor-penetrating missile, something designed to kill a tank, say, which unfortunately these sorts of things are available to people who look for them. Would that penetrate a containment?
@@ -530,25 +554,31 @@ Well, Edward Teller suggested that we should build all nuclear plants undergroun
 Good Lord.
 
 [00:58:15] Scott Portzline:  
-You can see that barrier on my website, which is at http://. There's no www here. That's the odd thing about this. pages.prodigy.com slash nuclear terrorism, so that's http pages.prodigy.com slash nuclear terrorism, and you can see a picture of the gate. You could drive the truck bomb within about 75 feet
+You can see that barrier on my website, which is at HTTP colon slash, double slash. There's no www here. That's the odd thing about this. pages.prodigy.com slash nuclear terrorism.
+
+[00:58:31] Art Bell:  
+Mm-hmm.
+
+[00:58:32] Scott Portzline:  
+So that's HTTP pages.prodigy.com slash nuclear dot terrorism, and you can see a picture of the gate. You could drive the truck bomb within about 75 feet
 
 [00:58:45] Art Bell:  
 Oh boy.
 
 [00:58:46] Scott Portzline:  
-Of the use of the spent fuel pool, and if you detonated a truck bomb from that site of sufficient size, you would have a terrible catastrophe.
+Of the used- uh, the spent fuel pool, and if you detonated a truck bomb from that site of sufficient size, you would have a terrible catastrophe.
 
 [00:58:58] Art Bell:  
 What would you have?
 
 [00:59:00] Scott Portzline:  
-Well, you would have tons of spent fuel, literally boiling the water dry, and then releasing radioactivity into the air. That would all take place within a few hours, if not immediately, depending on...
+Well, you would have tons of spent fuel, literally boiling the water dry, and then releasing radioactivity into the air. That would all take place within a few hours, if not immediately, depending on the-
 
 [00:59:16] Art Bell:  
 What is that fuel? Is that plutonium?
 
 [00:59:18] Scott Portzline:  
-Well, there be some plutonium there. At that point, you have more than 240 nuclear elements. You can go right down the list: strontium, plutonium, uranium, krypton, xenon, and and you know 240.
+Oh, well, there'd be some plutonium there. At that point, you have more than 240 nuclear elements. You can go right down the list: strontium, plutonium, uranium, krypton, xenon, and and you know 240.
 
 [00:59:33] Art Bell:  
 So then you're saying not only are the plants a danger, but the storage facilities, these temporary storage facilities, are a horrible danger.
