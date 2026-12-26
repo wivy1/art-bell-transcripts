@@ -2468,7 +2468,7 @@ Out of 12,929 members.
 Have you ever seen a signal that got you jumping up and down while you were watching it crunch?
 
 [03:34:21] Caller 15 (John):  
-Yeah, sure have. quite a few times when I used to run the graphic version. I run the command line now since it's a little faster.
+Yeah, sure have quite a few times when I used to run the graphic version. I run the command line now since it's a little faster.
 
 [03:34:27] Art Bell:  
 Right. Well, I guess that's what you get caught up in-is fast, huh?

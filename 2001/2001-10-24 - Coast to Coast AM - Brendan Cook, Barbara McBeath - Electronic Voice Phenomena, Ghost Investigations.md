@@ -2939,7 +2939,7 @@ Well, secondary to that is we were talking about shadow people earlier on in the
 right?
 
 [02:42:10] Caller 18:  
-Right. And this last, the nurse that had called before that worked in the nursing home and talked about shadows going across the call across the hallways and so forth. And what I noticed is once I started introducing. cats into my household. The shadow people, the little things out of the corner of my eye, started to decrease. And I reached about a level of six cats, and I didn't-I don't see them anymore.
+Right. And this last, the nurse that had called before that worked in the nursing home and talked about shadows going across the call across the hallways and so forth. And what I noticed is once I started introducing cats into my household. The shadow people, the little things out of the corner of my eye, started to decrease. And I reached about a level of six cats, and I didn't-I don't see them anymore.
 
 [02:42:41] Art Bell:  
 Oh, so

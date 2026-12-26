@@ -529,7 +529,7 @@ Once again, in a stunning and surprising defeat for the government and its propo
 All right, coming up in a moment. Boy, have I got something for you. Her name is Kathleen Keating. She was a friend of the late Father Malachi Martin. And this is one I guarantee you're not going to want to miss. Coming up next.
 
 [00:38:01] Art Bell:  
-Well, all right, I think most of the people on this program remember fondly Father Malachi Martin. I was very close to him. We did many, many interviews together. A long, intricate. involved interviews, and I talked to Father Martin on a number of occasions privately. And he did-I've had about a million faxes about this. He did give me some information that he asked not be given out, and so I have not. But I-I-I was privy to some conversation with Father Martin off the air that was pretty interesting. I know, makes you angry, huh? I should blurt it out, but I promised not to tell. It's just that simple. 
+Well, all right, I think most of the people on this program remember fondly Father Malachi Martin. I was very close to him. We did many, many interviews together. A long, intricate, involved interviews, and I talked to Father Martin on a number of occasions privately. And he did-I've had about a million faxes about this. He did give me some information that he asked not be given out, and so I have not. But I-I-I was privy to some conversation with Father Martin off the air that was pretty interesting. I know, makes you angry, huh? I should blurt it out, but I promised not to tell. It's just that simple. 
 
 Now comes Kathleen Keating, who is an investigative journalist, a former radio talk show personality herself, who's been working on a chilling story for the past seven years. She was also a friend of Father Malachi Martin, who was the technical advisor on two of her works called "Torn Sky" and "The Final Warning." Kathleen is the published author of a suspense novel, "Noise of the Mourning," that's with a U in there, which is based on a true government conspiracy. The book is now under development with a production company. "Torn Sky" is now under development as a major motion picture. The world, she says, is not prepared for this movie, but it is a story that must be told. Being released this spring is Kathleen's book, *The Final Warning*, your survival guide to the new millennium. *The Final Warning*, she says, is our last chance. The book details how politics, prophecy, and people collide with some sort of cataclysm that is just moments away. The countdown, she says, has begun. Here is Kathleen Keating. Kathleen, welcome to the program.
 
@@ -1129,7 +1129,7 @@ She knew exactly who she was dealing with.
 Yeah, yeah. You can feel it, Art. There is just, unfortunately, the package is very attractive, and very alluring. But you can feel that something is definitely wrong.
 
 [01:07:42] Art Bell:  
-You know, it's funny. I never, other than the Christopher Walken series of movies, which I've watched diligently, including Prophecy Three, which is great. You've got to see it when you get a chance. Yeah. I never thought that it was that direct. I always thought it was more subtle. That the deals that people made with the dark side, with the devil, with Antichrist, with all that's dark, were more subtle than that. It's like a private, wishful thing between that person and the dark side. a kind of a deal that gets struck.
+You know, it's funny. I never, other than the Christopher Walken series of movies, which I've watched diligently, including Prophecy Three, which is great. You've got to see it when you get a chance. Yeah. I never thought that it was that direct. I always thought it was more subtle. That the deals that people made with the dark side, with the devil, with Antichrist, with all that's dark, were more subtle than that. It's like a private, wishful thing between that person and the dark side, a kind of a deal that gets struck.
 
 [01:08:17] Kathleen A. Keating:  
 Secret covenants.
@@ -2345,7 +2345,7 @@ All right, all right. Let me ask Kathleen about your situation now. Kathleen, ho
 You mean demonic revelation?
 
 [02:21:43] Art Bell:  
-No, either creative. revelation or demonic revelation. In other words, how do we separate? This was a problem that Father Malachi Martin had in trying to decide whether or not to do an exorcism.
+No, either creative revelation or demonic revelation. In other words, how do we separate? This was a problem that Father Malachi Martin had in trying to decide whether or not to do an exorcism.
 
 [02:21:57] Kathleen A. Keating:  
 Right. I mean, there is some sense of a physical imbalance, a chemical thing that could be going on. A lot of people believe, and I know Father Malachi did, in certain extent, that it is a demonic thing, but not in all cases. So it's very hard to tell. I think when the caller said that they have control over him, it's best to try not to give the dark side too much credit. Don't give them that control. They can't take it unless you give it and if it's a chemical thing, you need to be working with a physician for that.
@@ -2676,7 +2676,7 @@ No, in fact, they come off very positive.
 Exactly.
 
 [02:40:03] Kathleen A. Keating:  
-There are a lot of stories about healings and benevolence and so forth. They don't have the disparity there of oh geez, it was a horrible experience. You're going to see a lot of that. In fact, I really think that you're going to see these UFOs and the creatures in them have a cure for AIDS. I think you're going to see that. I think they're going to come and they're going to win your friendship. But you know, you don't catch. flies with vinegar, you know.
+There are a lot of stories about healings and benevolence and so forth. They don't have the disparity there of oh geez, it was a horrible experience. You're going to see a lot of that. In fact, I really think that you're going to see these UFOs and the creatures in them have a cure for AIDS. I think you're going to see that. I think they're going to come and they're going to win your friendship. But you know, you don't catch flies with vinegar, you know.
 
 [02:40:35] Art Bell:  
 So it'll all be a deception.

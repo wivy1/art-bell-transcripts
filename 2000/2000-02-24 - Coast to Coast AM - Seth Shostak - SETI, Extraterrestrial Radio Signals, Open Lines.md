@@ -1019,7 +1019,7 @@ But in the end, somebody ought to build the ships and do the experiment, and tha
 And that experiment is
 
 [01:12:32] Seth Shostak:  
-To look for the signal, because it's really impossible to prove that we're alone. I mean, I don't know how you would do that. How could you possibly prove we're alone in the universe? But what you can prove is that we're not alone. that we have company, and so that's what SETI's really all about. Sure, it's a long shot, and maybe, maybe there are reasons to think that we're the smartest things in the universe. I know a lot of my neighbors would agree to that. But in fact, you know, it's the purpose of SETI to prove that that's not true by finding that intelligent life isn't extremely rare.
+To look for the signal, because it's really impossible to prove that we're alone. I mean, I don't know how you would do that. How could you possibly prove we're alone in the universe? But what you can prove is that we're not alone, that we have company, and so that's what SETI's really all about. Sure, it's a long shot, and maybe, maybe there are reasons to think that we're the smartest things in the universe. I know a lot of my neighbors would agree to that. But in fact, you know, it's the purpose of SETI to prove that that's not true by finding that intelligent life isn't extremely rare.
 
 [01:13:07] Art Bell:  
 How much of what is to be surveyed has legitimately been surveyed? Can you attach a percentage to how much of again the only way I can phrase it is what could be surveyed has been surveyed?

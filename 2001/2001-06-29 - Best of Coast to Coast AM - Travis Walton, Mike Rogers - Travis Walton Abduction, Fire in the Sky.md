@@ -1341,7 +1341,7 @@ They haven't said anything about it to this day since the major skeptics have ne
 Well, it is widely regarded as one of the best documented cases ever. There's no question about it. Let me go back just for a second to that moment when Travis phoned home, so to speak. And how did you get the news, Mike? I mean, it must have been pretty important to you. Here you are, missing a friend, probably accused in the minds of many of having committed murder, and all of a sudden, bang! Travis is back.
 
 [01:19:16] Mike Rogers:  
-It didn't happen like that with me. I wasn't the brother-in-law he called. Again, like I said earlier, they kind of used my character throughout the movie for a lot of things, even though I was present throughout this entire time and a kind of a lead character in the thing. they they gave me the role of doing certain things like calling the police initially, and then again, being the one that Travis called from telephone booth. You know.
+It didn't happen like that with me. I wasn't the brother-in-law he called. Again, like I said earlier, they kind of used my character throughout the movie for a lot of things, even though I was present throughout this entire time and a kind of a lead character in the thing. They they gave me the role of doing certain things like calling the police initially, and then again, being the one that Travis called from telephone booth. You know.
 
 [01:19:39] Art Bell:  
 Right. No, I understand that you were not the one called, but surely somebody at some point picked up the phone, called you, and said, "Guess what?" Right.
@@ -2365,7 +2365,7 @@ Yeah, and you know this hall curved sharply to the right, and so it was it actua
 All right you two hold on right there we'll pick it up right at that point we're headed to the bottom of the hour my guests Mike Rogers Travis Walton their movie was Fire in the Sky but more to the point they've got a book and we'll tell you how to get it their book is called Fire in the Sky the Walton Experience it's almost 400 pages and it's very very well documented as this entire case is.
 
 [02:27:21] Art Bell:  
-Back to my guests Travis Walton, Mike Rogers. Before we resume the story, in the corridor of the ship or whatever it was, I would like you all to know a couple of things. One, there is a web page up for Travis and Mike, and the whole Fire in the Sky experience. Now I contacted my. quick draw web page master, Keith Rowland, and he has put in a link. So guess what, folks? You can go to my web page and just jump over to the Fire in the Sky web page. I suggest you go take a look. It is incredible. So it's `www.artbell.com`. That's `www.artbell.com`, and you will see a link there to be able to jump right over to the Fire in the Sky web page. In addition, the book, a comprehensive book with a lot of new information, which we are yet to get to, by the way, new information on the whole Fire in the Sky business is now available nationwide in your favorite bookstore. How do they get it, Mike?
+Back to my guests Travis Walton, Mike Rogers. Before we resume the story, in the corridor of the ship or whatever it was, I would like you all to know a couple of things. One, there is a web page up for Travis and Mike, and the whole Fire in the Sky experience. Now I contacted my quick draw web page master, Keith Rowland, and he has put in a link. So guess what, folks? You can go to my web page and just jump over to the Fire in the Sky web page. I suggest you go take a look. It is incredible. So it's `www.artbell.com`. That's `www.artbell.com`, and you will see a link there to be able to jump right over to the Fire in the Sky web page. In addition, the book, a comprehensive book with a lot of new information, which we are yet to get to, by the way, new information on the whole Fire in the Sky business is now available nationwide in your favorite bookstore. How do they get it, Mike?
 
 [02:28:43] Mike Rogers:  
 Well, you can order direct. Some bookstores have it in stock. If they've already sold out or if they haven't got it yet, just ask the bookstores. Fire in the Sky, the Walton Experience. That's how to get it.
@@ -2660,7 +2660,7 @@ Phoenix.
 Allen and Mike each took a new test, and I took two separate question series.
 
 [02:50:57] Art Bell:  
-All right. So the audience knows, I believe. there's a plus minus scale in the results of a lie detector test, and I think I read in your book that a plus six is considered to be truthful.
+All right. So the audience knows, I believe there's a plus minus scale in the results of a lie detector test, and I think I read in your book that a plus six is considered to be truthful.
 
 Isn't that correct?
 

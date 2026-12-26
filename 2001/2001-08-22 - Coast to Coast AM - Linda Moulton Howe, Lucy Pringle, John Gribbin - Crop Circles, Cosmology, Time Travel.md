@@ -1800,7 +1800,7 @@ Usually, locations are not discernible with these kinds of sounds. They're a gen
 Well, no, he told me it was when he'd stand, he'd it'd be off to his left side and above him. But it didn't matter what direction you faced; it was always in that above you, off to the left side.
 
 [02:41:53] Art Bell:  
-All right, I appreciate the call. Above you, into the left side. That's interesting. Well, maybe we're stumbling across yet another phenomenon that's beginning to spread across the globe. This big story, and I've got a big story from Germany about people not only hearing a buzzing, but having physical effects like a racing heart. you know the sweats, that kind of thing, an agitative something that is certainly agitating people, and now we're hearing more and more of that all over the place. Interesting times we live in, huh? West of the Rockies, you're on the air. Good morning.
+All right, I appreciate the call. Above you, into the left side. That's interesting. Well, maybe we're stumbling across yet another phenomenon that's beginning to spread across the globe. This big story, and I've got a big story from Germany about people not only hearing a buzzing, but having physical effects like a racing heart, you know the sweats, that kind of thing, an agitative something that is certainly agitating people, and now we're hearing more and more of that all over the place. Interesting times we live in, huh? West of the Rockies, you're on the air. Good morning.
 
 [02:42:31] Caller 16 (Bobby):  
 Yeah, hey, this is Bobby from Spokane, Washington.
