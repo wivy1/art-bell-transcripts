@@ -710,7 +710,7 @@ Yeah. So fortunately, he got caught. But you have to think about what all the wh
 Well, I want to ask a lot about that. I mean, I see advertisements on TV for shredders. You know, so you can take your personal documents and shred them. Nobody can go through your garbage and steal your identity. The question is, how easy is it to steal your identity from by hacking by hacking into somebody's computer? Is it easy or is it hard?
 
 [01:04:17] Kevin Mitnick:  
-Well, usually that's not how it's done. Usually, the bad guys are able to get like certain non-public personal identifying information, like your your mother's maiden name or your
+Well, usually that's not how it's done. Usually, the bad guys are able to get like certain non-public personal identifying information, like your mother's maiden name or your
 
 [01:04:29] Art Bell:  
 Yes.

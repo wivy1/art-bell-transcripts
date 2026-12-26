@@ -2162,7 +2162,7 @@ Yes. Well, I got naturally a million of them, but Al, it's good to hear you agai
 Yes,
 
 [02:40:42] Caller 12:  
-And you you also recommend that.
+And you also recommend that.
 
 [02:40:45] Al Bielek:  
 Yes, it's Dr. John Coleman's book. It's in the third edition now. I don't know if it's released yet, but he's expanded it by about 100 pages. It still sells for the same price at $20. But if you want a very thorough and concise rundown of the conspiracy worldwide for a one-world government, a very repressive one-world government, and who is involved and how long this has been going on, he has more source information than anyone I've ever seen. There are others who've talked about this and published on it, but I think he has more information in one book than anything I have ever seen anywhere. I do recommend the book.

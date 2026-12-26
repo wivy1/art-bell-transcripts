@@ -1184,7 +1184,7 @@ And in some cases, I would say that.
 What heck of a surprise!
 
 [01:30:09] Bruce Moen:  
-One heck of a surprise. It it may be that that the atheist who believes there's nothing, may find himself in a place entirely alone with nothing. And I would also say that. Well,
+One heck of a surprise. It may be that that the atheist who believes there's nothing, may find himself in a place entirely alone with nothing. And I would also say that. Well,
 
 [01:30:26] Art Bell:  
 That would be a surprise. I mean, in other words,

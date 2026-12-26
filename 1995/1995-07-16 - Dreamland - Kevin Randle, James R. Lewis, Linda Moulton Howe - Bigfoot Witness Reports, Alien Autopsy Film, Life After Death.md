@@ -1395,7 +1395,7 @@ Have you ever heard of a fellow named by the name of Aidan Kelly?
 Yeah. Well, she's gone.
 
 [01:37:09] James R. Lewis:  
-Oh, okay. So I used to work with the one of the people who founded one of the witchcraft traditions, and it's kind of complex to explain traditions, but he, you know, I used to attend his circle on a regular basis, and I'd also go with him to larger Neopagan festivals, and so I would say my, my direct contact with the movement has been at one time in my life was very extensive. I haven't really done much in that area for quite a few years.
+Oh, okay. So I used to work with the one of the people who founded one of the witchcraft traditions, and it's kind of complex to explain traditions, but he, you know, I used to attend his circle on a regular basis, and I'd also go with him to larger Neopagan festivals, and so I would say my direct contact with the movement has been at one time in my life was very extensive. I haven't really done much in that area for quite a few years.
 
 [01:37:52] Art Bell:  
 But was the nature of your study academic, or did it become for you personal? In other words, did you begin to enter the realm?

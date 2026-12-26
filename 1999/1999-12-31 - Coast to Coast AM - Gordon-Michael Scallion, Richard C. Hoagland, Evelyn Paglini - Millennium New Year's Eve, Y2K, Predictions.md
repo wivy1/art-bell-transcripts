@@ -2184,7 +2184,7 @@ All right.
 Thank you very much, sir.
 
 [03:26:05] Art Bell:  
-Thank you for the call, and I would just ask that the Canadians free up the international line so that the the Israelis and the Japanes and the Malaysias and Australians and so forth can get through, because there are a lot of you I know to the north in Canada. You can use the other lines, incidentally. International line, you're on the air.
+Thank you for the call, and I would just ask that the Canadians free up the international line so that the Israelis and the Japanes and the Malaysias and Australians and so forth can get through, because there are a lot of you I know to the north in Canada. You can use the other lines, incidentally. International line, you're on the air.
 
 [03:26:26] Caller 11:  
 Hello. Art, sorry to call you. I'm calling you from Canada, but if you're keeping an eye on CNN, they just came through with a report out of the Pentagon that they're having some Y2K problems on at the Pentagon with their military intelligence system. That just came on the air about five minutes ago.

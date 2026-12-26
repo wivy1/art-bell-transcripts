@@ -271,7 +271,7 @@ Dos,
 Tres,
 
 [00:38:52] Art Bell:  
-Cuatro. Yes. Ah, it's all yes, it's all code. Usually meaning something like meet you at Mina at four. No, I I don't know what they are. I have no idea.
+Cuatro. Yes. Ah, it's all yes, it's all code. Usually meaning something like meet you at Mina at four. No, I don't know what they are. I have no idea.
 
 [00:39:05] Caller 5 (Scott):  
 I was just tuning around and I heard them in there, and I wonder if Art would know what the heck these things are.

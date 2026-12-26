@@ -4368,7 +4368,7 @@ Ah, but-
 I knew you wouldn't.
 
 [03:28:05] Art Bell:  
-You know what? A lot of people did, and I got a lot of faxes and email, and I think I I recall asking you, what method, and you said inside information.
+You know what? A lot of people did, and I got a lot of faxes and email, and I think I recall asking you, what method, and you said inside information.
 
 [03:28:16] Caller 73 (Carl):  
 Yes, I know the jockey, Gary Stevens.

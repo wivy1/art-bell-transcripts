@@ -338,7 +338,7 @@ Well,
 I cannot ignore a black man cannot ignore his wife's complexion if she's white.
 
 [00:37:51] Art Bell:  
-Okay, let's leave that for a second and talk about. I did. It was toward the end of the O.J. Simpson trial. You know when they had the the famous "race is the reason" speech at the end by Cochran. And I talked to for a couple of hours black men down in Los Angeles. Then I talked to black women in Los Angeles.
+Okay, let's leave that for a second and talk about. I did. It was toward the end of the O.J. Simpson trial. You know when they had the famous "race is the reason" speech at the end by Cochran. And I talked to for a couple of hours black men down in Los Angeles. Then I talked to black women in Los Angeles.
 
 [00:38:15] Emmanuel McLittle:  
 Yes.

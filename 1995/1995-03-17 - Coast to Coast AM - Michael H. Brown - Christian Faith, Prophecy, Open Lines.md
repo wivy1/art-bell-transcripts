@@ -591,7 +591,7 @@ Gabriel's trumpet.
 That's right.
 
 [00:56:27] Michael H. Brown:  
-That's why I call my, my new book The Trumpet of Gabriel.
+That's why I call my new book The Trumpet of Gabriel.
 
 [00:56:31] Art Bell:  
 Huh.

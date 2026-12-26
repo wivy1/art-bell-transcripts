@@ -824,7 +824,7 @@ Boy,
 Guatemala's got one brewing between it and Mexico border.
 
 [01:08:51] Art Bell:  
-All right. Well, look. The moment it becomes clear to you, and you you feel like making a definitive guess.
+All right. Well, look. The moment it becomes clear to you, and you feel like making a definitive guess.
 
 [01:08:59] Stan Deyo:  
 Yep.
@@ -1289,7 +1289,7 @@ Yeah, I would. You know, it would be in the class of a VLCC, a very large crude 
 All right, I've got to move on here, but I want to know how did you lose it or how did it disappear or?
 
 [01:27:59] Caller 10 (John):  
-Well, it the the target remained on the radar for about 20 minutes as we were you know continuing to track west and then it just you know faded out or disappeared. I don't know whether the thing submerged or went off somewhere, but in any case, we didn't pick it up on the radar. And you know we turn around and go back and we do a sort of zigzag transect all along that area, and we didn't encounter anything like that again.
+Well, it the target remained on the radar for about 20 minutes as we were you know continuing to track west and then it just you know faded out or disappeared. I don't know whether the thing submerged or went off somewhere, but in any case, we didn't pick it up on the radar. And you know we turn around and go back and we do a sort of zigzag transect all along that area, and we didn't encounter anything like that again.
 
 [01:28:30] Art Bell:  
 Well, sounds

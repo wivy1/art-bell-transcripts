@@ -1024,7 +1024,7 @@ And the other item is to keep people informed is our newsletter. It's a monthly 
 Right.
 
 [01:36:06] Gordon-Michael Scallion:  
-Right. So it gets there. We try to get it to people so they get it anywhere in the United States around the first two days of the month. It updates the predictions, and it also covers other visions I've seen in other areas. That's a valuable tool, and that's $36 for the year. And those things can be you can get those things through our our toll-free number. We have a we have operators that are that with Service Bureau are 24 hours they're on duty right now, and that number is 1-800-628-7493.
+Right. So it gets there. We try to get it to people so they get it anywhere in the United States around the first two days of the month. It updates the predictions, and it also covers other visions I've seen in other areas. That's a valuable tool, and that's $36 for the year. And those things can be you can get those things through our toll-free number. We have a we have operators that are that with Service Bureau are 24 hours they're on duty right now, and that number is 1-800-628-7493.
 
 [01:36:43] Art Bell:  
 7493\. In other words, you've got a staff on right now.

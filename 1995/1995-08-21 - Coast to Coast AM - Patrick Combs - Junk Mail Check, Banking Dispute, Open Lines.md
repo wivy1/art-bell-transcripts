@@ -1969,7 +1969,7 @@ Yes
 Comes into the federal jurisdiction.
 
 [02:19:21] Art Bell:  
-Well, as a matter of fact, thank you. It was the the Fed that finally, you know, that check cleared. I think he said three banks, three banks, and then finally it got to the Fed and they caught it. That's amazing. You know the kind of check we're talking about. He didn't even mention the company. It doesn't matter because everybody gets a million of them, right? This much money, this check could be yours. It could be real. Well, according to Patrick, the words non-negotiable don't mean a thing. I wonder how many people are going to be checking their mailboxes, digging through their trash for whatever might have come yesterday. I wonder how many ATM machines out there are going to be filling up these kinds of checks. East of the Rockies, you're on the air. Hello. Turn your radio off, please.
+Well, as a matter of fact, thank you. It was the Fed that finally, you know, that check cleared. I think he said three banks, three banks, and then finally it got to the Fed and they caught it. That's amazing. You know the kind of check we're talking about. He didn't even mention the company. It doesn't matter because everybody gets a million of them, right? This much money, this check could be yours. It could be real. Well, according to Patrick, the words non-negotiable don't mean a thing. I wonder how many people are going to be checking their mailboxes, digging through their trash for whatever might have come yesterday. I wonder how many ATM machines out there are going to be filling up these kinds of checks. East of the Rockies, you're on the air. Hello. Turn your radio off, please.
 
 [02:20:17] Caller 23 (Herr Wilhelm):  
 Yeah.

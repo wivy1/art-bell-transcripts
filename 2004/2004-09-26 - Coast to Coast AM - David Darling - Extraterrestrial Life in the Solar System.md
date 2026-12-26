@@ -1841,7 +1841,7 @@ Blackness. And instead, people give entirely the opposite testimony that, in fac
 Have you read a number of books on life after death?
 
 [02:04:08] David Darling:  
-I I read a few of them. Yes. Yeah, and you know, I've not had a near-death experience myself. I suppose it's kind of a minority experience, but we all obviously all will in the end.
+I read a few of them. Yes. Yeah, and you know, I've not had a near-death experience myself. I suppose it's kind of a minority experience, but we all obviously all will in the end.
 
 [02:04:23] Art Bell:  
 Excuse me, did you say you did have one?

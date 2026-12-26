@@ -3346,7 +3346,7 @@ You would be snapped back right away.
 Right, it would be like crashing in from the ceiling. But you know, there's, I'm gonna, I can say this clearly, and and it's.
 
 [03:23:09] Art Bell:  
-Well, you know, Albert, this is the part where I say, yeah, but, a lot of people, you know, that you frequently hear the the phrase, he died peacefully in his sleep, right? Huh. Well, how do you know he died peacefully in his sleep? He was alone. Maybe he woke up and went, Oh my God! Raising terrible pain, but you never know it, and they report later he died peacefully in his sleep. What do they know? Okay, so if you're out of your body and you start having an immediate, you know, terminal condition, then then what favor is done by snapping back into that?
+Well, you know, Albert, this is the part where I say, yeah, but, a lot of people, you know, that you frequently hear the phrase, he died peacefully in his sleep, right? Huh. Well, how do you know he died peacefully in his sleep? He was alone. Maybe he woke up and went, Oh my God! Raising terrible pain, but you never know it, and they report later he died peacefully in his sleep. What do they know? Okay, so if you're out of your body and you start having an immediate, you know, terminal condition, then then what favor is done by snapping back into that?
 
 [03:23:47] Albert Taylor:  
 I can really answer that question, Art.
