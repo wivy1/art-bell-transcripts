@@ -2370,7 +2370,13 @@ Earth fixing itself.
 Think so?
 
 [02:35:05] Caller 33:  
-Yeah, I think so. Also with Hale-Bopp coming. huh. Ah, you think maybe the vortices on the poles and everything could be the sun compensating for magnetic pull by this thing coming into the solar system?
+Yeah, I think so. Also with Hale-Bopp coming.
+
+[02:35:09] Art Bell:  
+Uh-huh.
+
+[02:35:10] Caller 33:  
+Ah, you think maybe the vortexes on the poles and everything could be the sun compensating for magnetic pull by this thing coming into the solar system?
 
 [02:35:21] Art Bell:  
 Huh.

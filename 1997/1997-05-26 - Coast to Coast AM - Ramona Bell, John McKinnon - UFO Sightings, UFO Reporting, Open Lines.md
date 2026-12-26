@@ -1886,19 +1886,67 @@ The pitch. Well, they just change the pitch up.
 But you're doing that by increasing the speed, correct?
 
 [01:53:02] Caller 27 (Floyd):  
-No, no, no, no. He, in other words, he actually had an actual modulator. In other words, the a device invented or made for that reason. In other words, he must have had what you just demonstrated there, and he just took the voice coming over the tape, and instead of you know, in other words, he modulated it up. In effect, he undid.
+No, no, no, no. He, in other words, he actually had an actual modulator. In other words, the a device invented or made for that reason. In other words, he must have had what you just demonstrated there, and he just took the voice coming over the tape, and instead of you know, in other words, he modulated it up.
+
+[01:53:25] Art Bell:  
+Hmm.
+
+[01:53:25] Caller 27 (Floyd):  
+And in effect, he undid masking.
 
 [01:53:26] Art Bell:  
-Well, look, Sunday on Dreamland. huh. I kidded around with him a little bit, but after the show with Victor Whitley was besieged with emails saying, "Come on, fess up! It was you." Right. So Whitley called me, and in fact, at the time that I was doing the interview with Victor, Whitley was at a party, a late party in South Carolina with John Mack and Edgar Mitchell and about 12 or 13 other people. So he's got an ironclad alibi.
+Well, look, Sunday on Dreamland.
+
+[01:53:30] Caller 27 (Floyd):  
+Uh-huh.
+
+[01:53:30] Art Bell:  
+I kidded around with him a little bit, but after the show with Victor, Whitley was besieged with emails saying, "Come on,"
+
+[01:53:37] Caller 27 (Floyd):  
+Right.
+
+[01:53:37] Art Bell:  
+"Fess up! It was you."
+
+[01:53:38] Caller 27 (Floyd):  
+Right.
+
+[01:53:39] Art Bell:  
+So Whitley called me,
+
+[01:53:41] Caller 27 (Floyd):  
+Mm.
+
+[01:53:41] Art Bell:  
+And in fact, at the time that I was doing the interview with Victor, Whitley was at a party, a late party
+
+[01:53:48] Caller 27 (Floyd):  
+Right.
+
+[01:53:48] Art Bell:  
+In South Carolina
+
+[01:53:49] Caller 27 (Floyd):  
+Mm-hmm.
+
+[01:53:49] Art Bell:  
+With John Mack and Edgar Mitchell and about 12 or 13 other people. So he's got an ironclad alibi.
 
 [01:53:58] Caller 27 (Floyd):  
-Yeah, it was just the point. I guess I was trying to make was apparently for when a person uses one of these masters to mask their voice, it can be pretty easily unmasked, and we could tell pretty much. You know, we got it to where when the man spoke on the, in other words, we had a video cassette, our audio cassette of your show. huh. We they ran it through their device, and instead of going for low pitch, they went for high to bring that low up to a normal.
+Yeah, it was just the point I guess I was trying to make was apparently for when a person uses one of these maskers to mask their voice, it can be pretty easily unmasked, and we could tell pretty much. You know, we got it to where when the man spoke on the, in other words, we had a video cassette, our audio cassette of your show.
+
+[01:54:18] Art Bell:  
+Uh-huh.
+
+[01:54:19] Caller 27 (Floyd):  
+We- they ran it through their device, and instead of going for low pitch, they went for high to bring that low up to a normal.
 
 [01:54:28] Art Bell:  
-I understand, and
+I understand, and-
 
 [01:54:29] Caller 27 (Floyd):  
-And and it worked. The other thing was, I just caught the tail end last night of a deal where the man up in Seattle, the the Flying Saucer Reporting Bureau, said that in West Palm they had people on their knees praying about a.
+And it worked. The other thing was, Art, I just caught the tail end last night of a deal where the man up in Seattle, the Flying Saucer Reporting Bureau, said that in West Palm they had people on their knees praying about a.
 
 [01:54:45] Art Bell:  
 Yep, and there's been a follow-up to that. I got a fax today saying that within hours of that, the West Palm Beach Sheriff's Department had to be evacuated because the Halon system went off, and they don't for absolutely no reason whatsoever, and that just doesn't happen with Halon.

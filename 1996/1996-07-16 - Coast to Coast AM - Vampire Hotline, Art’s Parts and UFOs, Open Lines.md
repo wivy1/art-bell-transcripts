@@ -310,13 +310,43 @@ Hey, I got some great news.
 Okay.
 
 [00:40:27] Caller 6 (Steve):  
-If anybody's going to be in Sioux Falls, July 27th and 28th, they're having the ICAAR Great Plains UFO Conference. Really? And Doctor Stanley McDaniel's going to be there.
+If anybody's going to be in Sioux Falls, July 27th and 28th, they're having the ICAAR Great Plains UFO Conference.
+
+[00:40:38] Art Bell:  
+Really?
+
+[00:40:39] Caller 6 (Steve):  
+And Doctor Stanley McDaniel's going to be there.
 
 [00:40:41] Art Bell:  
 As you know, I interviewed him.
 
 [00:40:42] Caller 6 (Steve):  
-Yeah. A week ago. John Anthony West. huh. Captain Kevin Randle retired. Right. Budd Hopkins. Right. Paul Davids, Derrel Sims, Doctor Doctor Jack Kasher.
+Yeah.
+
+[00:40:43] Art Bell:  
+A week ago.
+
+[00:40:44] Caller 6 (Steve):  
+John Anthony West.
+
+[00:40:46] Art Bell:  
+Uh-huh.
+
+[00:40:47] Caller 6 (Steve):  
+Captain Kevin Randle, retired.
+
+[00:40:49] Art Bell:  
+Right.
+
+[00:40:50] Caller 6 (Steve):  
+Budd Hopkins.
+
+[00:40:51] Art Bell:  
+Right.
+
+[00:40:52] Caller 6 (Steve):  
+Paul Davids, Derrel Sims, Doctor Jack Kasher.
 
 [00:40:57] Art Bell:  
 Now, there's one I haven't interviewed. First one.

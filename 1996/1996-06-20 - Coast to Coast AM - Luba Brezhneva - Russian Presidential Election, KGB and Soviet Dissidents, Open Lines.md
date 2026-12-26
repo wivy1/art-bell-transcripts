@@ -1675,25 +1675,49 @@ Well, then there's this debate. You vote for Dole because it's a vote against Cl
 Well, let me examine that. Let me think about that, Barb. It's a fair question. No, I think that I could honestly say that my vote would be for Dole. In other words, I'm realistic. The candidates are going to be Clinton and Dole. I know what Clinton is, and I know pretty much what Bob Dole is too. And no, I could vote for Bob Dole, as in voting for him, not against Clinton. I can do that. But again, as an honest observer, and I'm trying to be an honest observer. I don't think he can win. I'm sorry. And I'll get faxes and letters and oh art, you'll make it happen. Your defeatism, your observations will make it happen. No, no, it won't. And I even even if that is the case, and I don't believe it to be the case. I don't have that kind of power. I don't delude myself. I don't have that kind of power. I have an obligation to come on here and tell you what I really think, even if it is to me and probably to you. I'm sure depressing. If it changes, I'll let you know. I bet it doesn't. Wildcard line, you're on the air.
 
 [02:20:36] Caller 25:  
-Yeah, good morning. All right, I can hardly wait for Charlie or Doc Democrat to call you about, and you can swing that.
+Yeah, good morning, Art. I can hardly wait for Charlie or Doc Democrat to call you about, and you can swing that eleven-
 
 [02:20:43] Art Bell:  
 About what?
 
 [02:20:44] Caller 25:  
-You know that eleven-page resume they just got about tacos.
+You know, that eleven-page resume they've got about talk hosts.
 
 [02:20:49] Art Bell:  
-Oh. You mean the thing? No, he hasn't. That thing I read you earlier. Yeah,
+Oh.
+
+[02:20:51] Caller 25:  
+You know.
+
+[02:20:51] Art Bell:  
+You mean the thing I-
+
+[02:20:51] Caller 25:  
+Charlie called you yet? No, he hasn't.
+
+[02:20:53] Art Bell:  
+That thing I read you earlier, you mean?
 
 [02:20:54] Caller 25:  
-Right. huh. Well, Rush Limbaugh read it this morning. Boy, he really tore that apart too. But
+Yeah, right.
+
+[02:20:55] Art Bell:  
+Uh-huh.
+
+[02:20:56] Caller 25:  
+Well, Rush Limbaugh read it this morning. Boy, he really tore that apart too. But
 
 [02:21:00] Art Bell:  
-Well, it is exactly the way they argue. So they must have been to the school. Russ,
+Well, it is exactly the way they argue.
+
+[02:21:03] Caller 25:  
+I know.
+
+[02:21:04] Art Bell:  
+So they must have been to the school.
 
 [02:21:06] Caller 25:  
-I don't know. All right, can I talk a little bit about? I missed. I missed your first hour, so I missed your. And you must have interviewed Luba, right?
+Rush- I don't know. Art, can I talk a little bit about? I missed. I missed your first hour, so I missed your. And you must have interviewed Luba, right?
 
 [02:21:17] Art Bell:  
 Yes, I did for 2 hours. Yes.

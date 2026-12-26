@@ -627,7 +627,19 @@ That’s what brings down the buildings, isn’t it?
 It’s a sound wave. No, really not. No. It's the swaying in multiple directions, and the harmonics and the reverberations from the bedrock basement that causes all this extra problem, especially on very soft ground with shallow water table filled ground.
 
 [00:40:18] Art Bell:  
-Well, that we have that, you know. I mean, we don't necessarily have soft ground. We have clay, but we have a very a very water is. You dig down 30 feet and you hit water here. huh. And I don't. I never want to go through that again. Uh huh. Jim.
+Well, that we have that, you know. I mean, we don't necessarily have soft ground. We have caliche, but we have a very- Water is- You dig down 30 feet and you hit water here.
+
+[00:40:28] Jim Berkland:  
+Uh-huh.
+
+[00:40:29] Art Bell:  
+And I don't- I never want to go through that again.
+
+[00:40:33] Jim Berkland:  
+Uh-huh.
+
+[00:40:33] Art Bell:  
+Jim.
 
 [00:40:33] Jim Berkland:  
 Well, yeah, I think once enough was for a major quake for me too. I'll take all the fives I can get.

@@ -326,7 +326,13 @@ Other than with my vote, no.
 All right. Without naming anybody, would one of you say, "Oh yes, I definitely, in my own mind, I believe that I definitely remotely influence somebody's action"?
 
 [00:42:23] Lyn Buchanan:  
-Yes. This is what I was saying. I've convinced myself that it does work. huh. However, let me again repeat that it was
+Yes. This is what I was saying. I've convinced myself that it does work.
+
+[00:42:29] Art Bell:  
+Uh-huh.
+
+[00:42:31] Lyn Buchanan:  
+However, let me again repeat that it was
 
 [00:42:34] Art Bell:  
 Never official.
@@ -2359,19 +2365,37 @@ Really?
 And it's my hope to say these things in order to hopefully get some things changed. In other words, I hope I'm wrong, and will actively pursue anything I can to be wrong.
 
 [03:25:12] Art Bell:  
-So you're trying to influence future future events.
+So you're trying to influence future-
 
-[03:25:17] Lyn Buchanan:  
-Yes, huh. If you see the future and it's not what you want it to be, then I have no qualms in
+[03:25:18] Lyn Buchanan:  
+Through normal means.
+
+[03:25:19] Art Bell:  
+Future events, actually.
+
+[03:25:20] Lyn Buchanan:  
+Yes, uh-huh. If you see the future and it's not what you want it to be, then I have no qualms in
 
 [03:25:30] Art Bell:  
 Changing it. One obvious question for a remote viewer is: Have you ever thought of, or in fact, have you remote viewed your own time of death?
 
 [03:25:41] Lyn Buchanan:  
-Yes, I have. huh. I find it to be fairly peaceful death. I don't know how much that is wishful thinking, but that's you know the impression I got. Now this was in a sealed envelope, so that I didn't know what I was viewing, what the target was, and basically what I got was an old fat man with you know in a bed with people around him that cared.
+Yes, I have. Uh-huh. I find it to be fairly peaceful death. I don't know how much that is wishful thinking, but that's you know the impression I got. Now this was in a sealed envelope, so that I didn't know what I was viewing, what the target was, and basically what I got was an old fat man with you know in a bed with people around him that cared.
 
 [03:26:15] Art Bell:  
-Well, that's good result. I wonder though about the danger of giving somebody a target of that nature. In other words, if instead of the old fat guy in the bed with all his friends around, you saw you know a Mack truck bearing down on you, oh yeah, psychologically injuring injurious results.
+Well, that's good result. I wonder though about the danger of giving somebody a target of that nature. In other words, if instead of the old fat guy in the bed with all his friends around,
+
+[03:26:27] Lyn Buchanan:  
+Mm-hmm.
+
+[03:26:28] Art Bell:  
+You saw, you know, a Mack truck bearing down on you,
+
+[03:26:33] Lyn Buchanan:  
+Oh yeah.
+
+[03:26:33] Art Bell:  
+Could have psychologically injuring- injurious results.
 
 [03:26:36] Lyn Buchanan:  
 Oh yeah, I wouldn't give that target to anyone else. I gave it to myself just basically out of curiosity,

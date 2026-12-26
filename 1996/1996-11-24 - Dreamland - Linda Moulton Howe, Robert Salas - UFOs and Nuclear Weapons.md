@@ -11,10 +11,19 @@ Which might help explain the government's policy of silence about UFOs, and that
 Good morning.
 
 [00:01:05] Robert Salas (recording):  
-About 5 to 15 minutes later, he called back and this time he was very frightened, very agitated. Said there was a UFO hovering right outside the front gate. It was silent. It was glowing red and appeared to be saucer-shaped. Below, said it was a bit hazy. It was just a bright red glow.
+About 5 to 15 minutes later, he called back and this time he was very frightened, very agitated. Said there was a UFO hovering right outside the front gate. It was silent. It was glowing red and it appeared to be saucer-shaped, although he said it was a bit hazy. It was just a bright red glow.
+
+[00:01:36] Linda Moulton Howe (recording):  
+Uh-huh.
 
 [00:01:37] Robert Salas (recording):  
-Huh. And he he wanted to know what to do. He was frightened. I think I recall telling him to make sure the outer fence was secure with with guards. But I couldn't think of anything else to do. I mean, I was kind of in shock myself that he would he would tell me this, and and the way he told it, like I said, he was very frightened and agitated. huh. About that time, he said that he had to go because one of the guards had been injured had been injured and hung up abruptly.
+And he wanted to know what to do. He was frightened. I think I recall telling him to make sure the outer fence was secure with guards. But I couldn't think of anything else to do. I mean, I was kind of in shock myself that he would tell me this, and the way he told it, like I said, he was very frightened and agitated.
+
+[00:02:08] Linda Moulton Howe (recording):  
+Uh-huh.
+
+[00:02:11] Robert Salas (recording):  
+About that time, he said that he had to go because one of the guards had been injured and hung up abruptly.
 
 [00:02:20] Linda Moulton Howe (recording):  
 Was the implication that the object had somehow injured the guard?

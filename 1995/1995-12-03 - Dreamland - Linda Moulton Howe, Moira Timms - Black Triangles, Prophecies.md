@@ -416,13 +416,37 @@ Yes, there have been myths that have come down to us through the Greek historian
 I wonder if they, you know, I'm one who believes that this may be discovered also. And if it were to be discovered, do you think the discovery would be made public?
 
 [00:48:28] Moira Timms:  
-Well, I can tell you that next March, the Department of Antiquities are having an unveiling of the two secret tunnels beneath the Sphinx that have been discovered. It's going to be an international media event. I'm taking groups that will be there in March, and our group is one of the few that will be allowed inside the Sphinx enclosure, so that promises to be very exciting. There is a sense-I mean, nobody has said this, understand-but there's a sense that there's more to this than meets the eye. That might be the tip of the iceberg or just the end of the tunnel. The Greek historian, no, the Greek geographer Iamblichus. Yeah. We have his text in college, and we go by every word he said. You know, but when he said that he was taken by the Egyptian priesthood into a chamber beneath the paws of the Sphinx that came up in the-I was going to say the basement-came up in the pyramid of the Great Pyramid, and that he saw certain things inscribed on the walls, everybody goes no, and they don't believe it. You see, so if this is true, we'll find out because I know you had a guest on your show, John Anthony West. He had some people exploring on the surface there, excuse me, on the surface, and they discovered a sonar sounding of a square chamber between the paws.
+Well, I can tell you that next March, the Department of Antiquities are having an unveiling of the two secret tunnels beneath the Sphinx that have been discovered. It's going to be an international media event. I'm taking groups that will be there in March, and our group is one of the few that will be allowed inside the Sphinx enclosure.
+
+[00:48:48] Art Bell:  
+Oh.
+
+[00:48:48] Moira Timms:  
+So that promises to be very exciting. There is a sense-I mean, nobody has said this, understand-but there's a sense that there's more to this than meets the eye. That might be the tip of the iceberg or just the end of the tunnel. The Greek historian, no, the Greek geographer Iamblichus.
+
+[00:49:07] Art Bell:  
+Yeah.
+
+[00:49:07] Moira Timms:  
+We have his text in college, and we go by every word he said. You know, but when he said that he was taken by the Egyptian priesthood into a chamber beneath the paws of the Sphinx that came up in the-I was going to say the basement-came up in the pyramid of the Great Pyramid, and that he saw certain things inscribed on the walls, everybody goes no, and they don't believe it. You see, so if this is true, we'll find out because I know you had a guest on your show, John Anthony West. He had some people exploring on the surface there, excuse me, on the surface, and they discovered a sonar sounding of a square chamber between the paws.
 
 [00:49:49] Art Bell:  
 That's correct.
 
 [00:49:49] Moira Timms:  
-To my knowledge, this has not been excavated, but it could be part of what Iamblichus at least was talking about. huh. So I think if there was an event like Atlantis, where there was a universal deluge, or at least an Atlantic or Pacific deluge,
+To my knowledge, this has not been excavated.
+
+[00:49:52] Art Bell:  
+That's right.
+
+[00:49:52] Moira Timms:  
+But it could be part of what Iamblichus at least was talking about.
+
+[00:49:56] Art Bell:  
+Uh-huh.
+
+[00:49:57] Moira Timms:  
+So I think if there was an event like Atlantis, where there was a universal deluge, or at least an Atlantic or Pacific deluge,
 
 [00:50:07] Art Bell:  
 Yes,
