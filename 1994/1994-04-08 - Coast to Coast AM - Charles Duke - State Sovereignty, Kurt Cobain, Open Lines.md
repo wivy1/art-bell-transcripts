@@ -1618,7 +1618,7 @@ Not all legislators will be friends to this resolution, so you have to learn to 
 And what is the best process for doing that? I mean, just a simple phone call or quick.
 
 [02:05:31] Charles Duke:  
-Well, you know, the best way is to write and send a self-addressed stamped envelope, so that we. This is a strictly volunteer grassroots organization. They really don't have any major source of funds. So, and you know, if you could put a couple bucks in there to help pay for the postage, that'd be that'd be nice. But at least a self-addressed stamped envelope, so that we don't have to pay for that enormous postage these days.
+Well, you know, the best way is to write and send a self-addressed stamped envelope, so that we. This is a strictly volunteer grassroots organization. They really don't have any major source of funds. So, and you know, if you could put a couple bucks in there to help pay for the postage, that'd be nice. But at least a self-addressed stamped envelope, so that we don't have to pay for that enormous postage these days.
 
 [02:05:58] Art Bell:  
 Yeah, it's getting there, isn't it? All right. Very quickly, perhaps time for one more call on the first-time caller line. You're on the air with Representative Duke. Good morning.
@@ -2844,7 +2844,7 @@ Yeah, it's too bad. It's just like some of the Star athletes, basketball, footba
 That's right. That's exactly right.
 
 [03:00:49] Caller 42:  
-Yeah, they have all the all the needs of life, but they just blow it away, and then they get on the drugs, and it's bye bye.
+Yeah, they have all the needs of life, but they just blow it away, and then they get on the drugs, and it's bye bye.
 
 [03:01:00] Art Bell:  
 Yeah, that's it. All right, sir.

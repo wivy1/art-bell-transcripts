@@ -135,7 +135,7 @@ Well, they don't choose to keep it private. More than 20 of them have come forwa
 Well, and the country, by and large, seems to have decided to pretty much ignore it. You recall President Clinton and Hillary went on 60 Minutes in a campaign saving interview, really, that resulted in his election, in my opinion. Would you agree with that?
 
 [00:27:03] Roger Morris:  
-Yes, it did, and my book describes the origin of all of that. It began with, with as you may remember, Senator Gary Hart's scandal in 1987. He was running for president in '88, 4 years earlier, and and had a had a sex scandal which drove him out of the race. The Clintons looked at that episode and decided how they would handle it if it erupted in their bid for the presidency, as it did in 1992 with Gennifer Flowers. That was a very contrived appearance and at 60 Minutes, and and was quite successful. But you know, I think the issue here is not so much personal morality, which I think most Americans are willing to excuse an American president as the abuse of power, the exploitation of state troopers and others to act as as guards at these trysts and veritable procurers of young women, the abuse of his office as governor. You know, he he swept into county fairs and state conventions and so on and had these conquests, as it were, not just as I said, another man, but but as the governor, as the government itself.
+Yes, it did, and my book describes the origin of all of that. It began with, with as you may remember, Senator Gary Hart's scandal in 1987. He was running for president in '88, 4 years earlier, and and had a sex scandal which drove him out of the race. The Clintons looked at that episode and decided how they would handle it if it erupted in their bid for the presidency, as it did in 1992 with Gennifer Flowers. That was a very contrived appearance and at 60 Minutes, and and was quite successful. But you know, I think the issue here is not so much personal morality, which I think most Americans are willing to excuse an American president as the abuse of power, the exploitation of state troopers and others to act as as guards at these trysts and veritable procurers of young women, the abuse of his office as governor. You know, he he swept into county fairs and state conventions and so on and had these conquests, as it were, not just as I said, another man, but but as the governor, as the government itself.
 
 [00:28:11] Art Bell:  
 Roger, what do you know about the Clintons' personal relationship? You would think, through all of this and rumors of things with regard to the first lady, that it would be a troubled marriage. Is it?
@@ -165,7 +165,7 @@ Well, I'm not a psychohistorian, and I don't have a license to practice psychoth
 Let me tell you why I ask. Mr. Clinton is chameleon-like. He can say anything, do anything, seemingly lie with a smile at just a moment's notice, almost like he makes it up as he goes along. And at the top of page 50, your book, the Hot Springs chapter, like many other children of alcoholics, he learned quote to lie automatically end quote as one observer put it, without any sense of guilt. Is that is that accurate?
 
 [00:32:58] Roger Morris:  
-That's accurate, and and that observer was a was a psychotherapist that I consulted in looking at all of this. That there are patterns, of course, of children of alcoholics, children of dysfunctional families like this, and and the president, I think, reflects much of that. But it's a very sad story. It's a tragic childhood, and and I think the moral of that is we have to be careful about how we treat our children. They may grow up to be presidents.
+That's accurate, and and that observer was a psychotherapist that I consulted in looking at all of this. That there are patterns, of course, of children of alcoholics, children of dysfunctional families like this, and and the president, I think, reflects much of that. But it's a very sad story. It's a tragic childhood, and and I think the moral of that is we have to be careful about how we treat our children. They may grow up to be presidents.
 
 [00:33:26] Art Bell:  
 All right. So then he's able to do that in a practiced way as as an adult, and has done so on a fairly regular basis to the American people, and yet he leads. He continues to lead down a bit, albeit in the polls, but continues to lead Bob Dole, and you think that will go basically unchanged through the election?
@@ -197,13 +197,13 @@ Maybe it's because, Roger, the American people care mostly about one thing, thei
 [00:37:29] Roger Morris:  
 I think he is, but you know we're whistling through the graveyard here, as as you well know. There are a number of very ominous trends at work, and you can't be certain at all that that these short term gains are are going to last. And I think most Americans feel that as well. They don't often connect, however, their own pocketbooks to the political process in Washington, and it couldn't the connection could not be more direct. The special interest government that that really rules in Washington these days, with both the Democrats and the Republicans, ultimately affects every American in the pocketbook. It's it it is a life and death matter.
 
-When they draw those connections, when they see how corrupted the process has become. I think they may be willing to act. I when I say I'm an independent, I think I'm very much an independent on the matter of simply restoring the democratic process. We can debate what policy solutions may be may be best once we've got a democracy back. But we're a long way from that.
+When they draw those connections, when they see how corrupted the process has become. I think they may be willing to act. I when I say I'm an independent, I think I'm very much an independent on the matter of simply restoring the democratic process. We can debate what policy solutions may be best once we've got a democracy back. But we're a long way from that.
 
 [00:38:27] Art Bell:  
 It's that bad? We don't have in effect a democracy.
 
 [00:38:30] Roger Morris:  
-I don't think so. I think it's a special interest republic. The hundred thousand lobbyists of K Street in Washington really run the Congress of the United States. They elect presidents. You know, both these candidates, the Democrat and the Republican, are going to your hometown, Las Vegas, to get massive support from the gambling industry and and others. There are special interests like that lining up to back and ultimately to buy both parties, both candidates for the presidency. This I don't think is a is a democracy reflective of its people. I think it's very much an oligarchy which is owned by a few special interests.
+I don't think so. I think it's a special interest republic. The hundred thousand lobbyists of K Street in Washington really run the Congress of the United States. They elect presidents. You know, both these candidates, the Democrat and the Republican, are going to your hometown, Las Vegas, to get massive support from the gambling industry and and others. There are special interests like that lining up to back and ultimately to buy both parties, both candidates for the presidency. This I don't think is a democracy reflective of its people. I think it's very much an oligarchy which is owned by a few special interests.
 
 [00:39:09] Art Bell:  
 So, Roger, if a miracle occurred and Clinton lost the election, say this stuff got hot enough and he lost the election. If we got Bob Dole, in your view, not much would change.
@@ -555,7 +555,7 @@ I don't have very much confidence in Bill Clinton as a crisis manager. He never 
 Warren Christopher is an interesting individual who, in my opinion, doesn't do very much of anything. The effective Secretary of State is more like Jimmy Carter. If we run into real trouble, is that who the president would turn to again?
 
 [01:12:07] Roger Morris:  
-Well, I'm not sure. I think that's part of the weakness of this administration. We don't know who would be in charge in a case like that. My old associate from the the Nixon administration, Tony Lake, whom I knew very well in government, we were close friends and and colleagues, is his National Security Advisor, but but Tony has played a rather diffident role in this administration. There is no strong commanding figure, and no one with a real conceptual sense of what the post Cold War world ought to look like. So I think the weakness in foreign policy would be would be quite immediately evident if we faced a real crisis.
+Well, I'm not sure. I think that's part of the weakness of this administration. We don't know who would be in charge in a case like that. My old associate from the the Nixon administration, Tony Lake, whom I knew very well in government, we were close friends and and colleagues, is his National Security Advisor, but but Tony has played a rather diffident role in this administration. There is no strong commanding figure, and no one with a real conceptual sense of what the post Cold War world ought to look like. So I think the weakness in foreign policy would be quite immediately evident if we faced a real crisis.
 
 [01:12:45] Art Bell:  
 So we've got a dysfunctional family in the White House.
@@ -605,7 +605,7 @@ Who do I like in American politics?
 That's right.
 
 [01:15:53] Roger Morris:  
-You know, I think there are a handful of people who represent the kind of integrity that I'm talking about. Congressman Jim Leach, for example, who's chairman of the House Banking Committee, is a is a moderate Republican from Iowa. I think he's in the middle of this Whitewater controversy, much less conspicuous than Senator D'Amato on the Senate side, but conducting a methodical and thorough and I think fair minded inquiry into into the Clinton's past in Arkansas. Jim Leach, I think, represents the best of American politics. There are not very many like that on either side of the aisle, I think only only a handful of politicians, none of whom are are running for president.
+You know, I think there are a handful of people who represent the kind of integrity that I'm talking about. Congressman Jim Leach, for example, who's chairman of the House Banking Committee, is a moderate Republican from Iowa. I think he's in the middle of this Whitewater controversy, much less conspicuous than Senator D'Amato on the Senate side, but conducting a methodical and thorough and I think fair minded inquiry into into the Clinton's past in Arkansas. Jim Leach, I think, represents the best of American politics. There are not very many like that on either side of the aisle, I think only only a handful of politicians, none of whom are are running for president.
 
 [01:16:34] Art Bell:  
 All right. Well, let me reach out to the other side. What do you think of Sam Nunn?
@@ -2089,7 +2089,7 @@ Oh,
 Listen, she's got
 
 [02:14:05] Art Bell:  
-Her. Did you did you happen to hear Roger Morris earlier?
+Her. Did you happen to hear Roger Morris earlier?
 
 [02:14:08] Caller 30 (Rittmeister Gerhard):  
 Yes, I did.

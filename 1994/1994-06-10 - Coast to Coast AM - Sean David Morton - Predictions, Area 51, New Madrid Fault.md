@@ -684,7 +684,7 @@ Okay, great. Well, I sent them off a package of newsletters in which I'd predict
 Oh, Korea, Korea, Korea! I wanted to ask you about Korea. You've got some information on Korea. What do you know?
 
 [01:08:18] Sean David Morton:  
-I can only tell you some of it without actually putting some people in danger. So I can I can tell you that 72 hours ago, we sent. I can't tell you how many, but I can tell you that we sent B-52 bombers, we sent YF-22 stealth fighters, and we sent two stealth bombers, and they are as we speak in Japan.
+I can only tell you some of it without actually putting some people in danger. So I can tell you that 72 hours ago, we sent. I can't tell you how many, but I can tell you that we sent B-52 bombers, we sent YF-22 stealth fighters, and we sent two stealth bombers, and they are as we speak in Japan.
 
 And you should see within the next week a basically strategic strike attack against North Korea. Now the same intelligence source and he called me actually about.
 
@@ -755,7 +755,7 @@ Hello, Sean. Hi. Boy, this is kind of frightening stuff here. I begin to feel my
 Well, go ahead.
 
 [01:12:07] Sean David Morton:  
-Oh, I'm sorry. The the point of prophecy, John, and the point of actually doing predictions, and maybe I should I should stress this more to your audience. Art is that the point of this is the fact that being forewarned is to be forearmed, and understanding that there are certain events and certain certain predictions that are about to occur gives us the ability of some foreknowledge to either prepare for them or to pray and meditate to be able to stop or diffuse situations.
+Oh, I'm sorry. The the point of prophecy, John, and the point of actually doing predictions, and maybe I should stress this more to your audience. Art is that the point of this is the fact that being forewarned is to be forearmed, and understanding that there are certain events and certain certain predictions that are about to occur gives us the ability of some foreknowledge to either prepare for them or to pray and meditate to be able to stop or diffuse situations.
 
 Every religion in the world has an aspect of what I call bio relativity that whether it's Buddhism, Christianity, Judaism, Baha'i, Sufiism, all the various religions of the world all talk about the fact that unless you behave in a certain manner, unless civilization takes a certain course, that the Earth itself will begin to strike back at you, and that the land upon which you live will begin to literally fester with fires and earthquakes and hurricanes and natural catastrophes, and the large number of wars that the United States are in, along with the catastrophes of biblical proportions, have a lot to do with the ending of the United States as a political power.
 
@@ -954,7 +954,7 @@ Well, the first thing I see is that I like for example I've got a big map right 
 All right, well that that coincides with another fax I've got. I heard Sean say that Klamath Falls and Grants Pass are hot areas. What does he mean by hot areas?
 
 [01:32:11] Sean David Morton:  
-I mean that that they're primed and ready for a pretty substantial earthquake event, and that when those areas begin to go up near Klamath in the center part of the border of California and Oregon, that isn't so much earthquake activity as it is magma activity, which means that that area will begin to ignite places like Mount St. Helens, Mount Hood, going up into what I'm eventually seeing, which is the very very northern part of the Pacific Northwest, being Seattle and Mount Rainier, being just scorching. I mean, in my visions, I can I can barely look at it because the whole area on a map will glow a very very white hot reddish color.
+I mean that that they're primed and ready for a pretty substantial earthquake event, and that when those areas begin to go up near Klamath in the center part of the border of California and Oregon, that isn't so much earthquake activity as it is magma activity, which means that that area will begin to ignite places like Mount St. Helens, Mount Hood, going up into what I'm eventually seeing, which is the very very northern part of the Pacific Northwest, being Seattle and Mount Rainier, being just scorching. I mean, in my visions, I can barely look at it because the whole area on a map will glow a very very white hot reddish color.
 
 [01:32:51] Art Bell:  
 Oh boy!
@@ -1060,7 +1060,7 @@ All right,
 All right.
 
 [01:40:34] Sean David Morton:  
-Okay, I can I can comment on that. Let me take the Antichrist first. It is when you're talking about the eleventh nation which joins the European Confederation. This goes back specifically to the prophecies of Daniel in the Old Testament, and when you're talking about the prophecies of Daniel, it is my belief, and this is my personal opinion based on study, that the prophecies of Daniel, in fact, played themselves out, and the 2,300 years of Daniel's prophecy did in fact expire between the years 1844 and 1848. The problem with the ten nation confederation in Europe is that there has been no eleventh nation that's actually joined. The there were 10 nations, and many people said, "Well, this is the formation of the Revised Roman Empire." Then two nations joined simultaneously, where, in other words, there wasn't an 11th nation. There was an 11th and 12th. Now there are 16 nations that are are belonging to it, and of course all Eastern Europe wants in. It is my opinion that the Revised Roman Empire that is spoken of in Daniel is in fact, and the Antichrist that is spoken of in Daniel was in fact the Catholic Church, and the Catholic Church coming up at a period of time where the back of the church would be broken according to the prophecies of Daniel in 1798, and this is exactly what happened when Napoleon invaded Italy. The next Antichrist I see is going to be a Persian. He is going to unite the Islamic Empire. He is going to. His greatest ally is going to be China. Exactly what that gentleman was saying about about Japan being broken in half by an earthquake, I believe, is absolutely correct.
+Okay, I can comment on that. Let me take the Antichrist first. It is when you're talking about the eleventh nation which joins the European Confederation. This goes back specifically to the prophecies of Daniel in the Old Testament, and when you're talking about the prophecies of Daniel, it is my belief, and this is my personal opinion based on study, that the prophecies of Daniel, in fact, played themselves out, and the 2,300 years of Daniel's prophecy did in fact expire between the years 1844 and 1848. The problem with the ten nation confederation in Europe is that there has been no eleventh nation that's actually joined. The there were 10 nations, and many people said, "Well, this is the formation of the Revised Roman Empire." Then two nations joined simultaneously, where, in other words, there wasn't an 11th nation. There was an 11th and 12th. Now there are 16 nations that are are belonging to it, and of course all Eastern Europe wants in. It is my opinion that the Revised Roman Empire that is spoken of in Daniel is in fact, and the Antichrist that is spoken of in Daniel was in fact the Catholic Church, and the Catholic Church coming up at a period of time where the back of the church would be broken according to the prophecies of Daniel in 1798, and this is exactly what happened when Napoleon invaded Italy. The next Antichrist I see is going to be a Persian. He is going to unite the Islamic Empire. He is going to. His greatest ally is going to be China. Exactly what that gentleman was saying about about Japan being broken in half by an earthquake, I believe, is absolutely correct.
 
 [01:42:14] Art Bell:  
 Is he alive now?
@@ -1471,7 +1471,7 @@ Yes, it was. It was on the news up here in the North Pacific Northwest, you know
 Oh, oh no, no, you're. Wait a minute, caller. No, I did hear about it. It was a little more than a week ago, though.
 
 [02:02:34] Caller 8 (Al):  
-Yes, about a week ago. But see, they don't they don't say too much in the national media about these things.
+Yes, about a week ago. But see, they don't say too much in the national media about these things.
 
 [02:02:41] Sean David Morton:  
 Well, I should have. I get the U.S. Geological Survey reports every week. Let me. If that in fact happened, then you've got. Oh boy,

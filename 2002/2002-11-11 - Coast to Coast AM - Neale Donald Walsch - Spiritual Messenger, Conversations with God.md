@@ -573,7 +573,7 @@ Well, I had reached the lowest point of my existence. I was very near to committ
 
 It was it happened many times before, multiple times in fact, and it seemed as if I just couldn't get it right. That no matter what I tried or what I did, I could not hold a relationship together. I tried being meek. I tried being mild. I tried being nicer than nice. I just, I, and in the process of doing all those adjustments to myself, I realized that I had literally abandoned who I really was. And one day I looked in the mirror and I saw that I had disappeared myself in effort to somehow show up, you know, in another person's life as worthy of having them there.
 
-And so that was that was very upsetting to me because having made all those adjustments is still producing the same result of a very unhappy relationship. I thought, my God, what does it take? But beyond that, my career had reached a dead end as well.
+And so that was very upsetting to me because having made all those adjustments is still producing the same result of a very unhappy relationship. I thought, my God, what does it take? But beyond that, my career had reached a dead end as well.
 
 [01:08:13] George Noory:  
 So all this is happening to you then at the same time.
@@ -832,7 +832,7 @@ The conversation picked up exactly where it had left off. Unwittingly, I asked a
 Right. That smooth.
 
 [01:44:07] Neale Donald Walsch:  
-It was that smooth, and that was that was almost in a joyful way, kind of a joyful scare. I just thought, okay, I get it. There's more here going on than meets the eye.
+It was that smooth, and that was almost in a joyful way, kind of a joyful scare. I just thought, okay, I get it. There's more here going on than meets the eye.
 
 [01:44:22] George Noory:  
 Was there ever a point, Neale, that while the writings were going on, that you were a little puzzled over who you might be talking with or what you might be talking with?

@@ -284,10 +284,10 @@ It's the one that deals with the same disease they're talking about right now.
 No, I don't think it deals with that.
 
 [00:30:18] Caller 4 (Steve):  
-Right. There's there's one of two. I don't remember which one it was, but I just read it recently. Oh, it doesn't matter. Let
+Right. There's there's one of two. I don't remember which one it was, but I just read it recently.
 
-[00:30:24] Art Bell:  
-us discuss it anyway. Now, do you think that they are suppressing this story?
+[00:30:23] Art Bell:  
+Oh, it doesn't matter. Let us discuss it anyway. Now, do you think that they are suppressing this story?
 
 [00:30:32] Caller 4 (Steve):  
 Yeah, to some extent.
@@ -1628,10 +1628,10 @@ Yes.
 I guess if he'd been alive and in the military, probably would have been in your program, huh?
 
 [02:22:16] Dale Graff:  
-Well, probably not because he. I think he had perceptions about the nature of his abilities, and he probably would not have wanted to work for the Department of Defense. You're
+Well, probably not because he. I think he had perceptions about the nature of his abilities, and he probably would not have wanted to work for the Department of Defense.
 
 [02:22:30] Art Bell:  
-right. I'm sure.
+You're right. I'm sure.
 
 [02:22:31] Dale Graff:  
 But aside from that, in an individual like that, if we overlook the motives in which he arrived at this perception, which was a kind of a sleep or trance state, I think his perceptions many times were remote viewing-like.
@@ -1769,19 +1769,19 @@ What was the what was sir what was the name of the operation again?
 War Mage, capital W A R space capital M A G E
 
 [02:30:41] Art Bell:  
-War Mage. Okay, War
+War Mage. Okay.
 
 [02:30:42] Caller 10:  
-Mage,
+War Mage,
 
-[02:30:43] Art Bell:  
-and it
+[02:30:43] Dale Graff:  
+All right.
 
 [02:30:43] Caller 10:  
-was well.
+and it was
 
 [02:30:44] Dale Graff:  
-That's easy to deal with. I've never heard of that.
+Well, that's easy to deal with. I've never heard of that.
 
 [02:30:48] Art Bell:  
 All right, he's never heard of it. That doesn't mean it didn't occur.
@@ -1928,31 +1928,43 @@ Dale, are you familiar with Patrick Flanagan? And the Neurophone?
 Patrick Flanagan. From what area?
 
 [02:39:21] Caller 12 (Kyle):  
-Well, he lives, I think in Arizona. Anyways, he is the inventor of a machine called the Neurophone, which, theoretically, and with some speculative, what is the word? Proof. Anyways, it induces ESP and remote viewing and astral projection and that. In other
+Well, he lives, I think in Arizona. Anyways, he is the inventor of a machine called the Neurophone, which, theoretically, and with some speculative, what is the word? Proof. Anyways, it induces ESP and remote viewing and astral projection and that.
 
 [02:39:43] Art Bell:  
-words, in other words, it puts you in some sort of altered state.
+In other words, in other words, it puts you in some sort of altered state.
 
 [02:39:47] Caller 12 (Kyle):  
 Like yeah, like elect electric electronic telepathy sort of.
 
 [02:39:51] Art Bell:  
-I'm familiar with it because Nick Begich has been talking to me about that Neurophone, so I have heard of it, Dale. No, I'm not. I have not heard of that. Never heard of it.
+I'm familiar with it because Nick Begich has been talking to me about that Neurophone, so I have heard of it. Dale?
+
+[02:39:58] Dale Graff:  
+No, I'm not. I have not heard of that.
+
+[02:39:59] Art Bell:  
+Never heard of it?
 
 [02:40:00] Dale Graff:  
 No,
 
 [02:40:00] Art Bell:  
-I think
+I think it's just
 
 [02:40:00] Dale Graff:  
-it's vaguely I have, but I have not pursued it.
+Vaguely I have, but I have not pursued it.
 
 [02:40:03] Art Bell:  
-Yeah, I think it's just one more step to the same place that we've been talking
+Yeah, I think it's just one more step to the same
+
+[02:40:05] Dale Graff:  
+Yeah.
+
+[02:40:05] Art Bell:  
+place that we've been talking about.
 
 [02:40:06] Dale Graff:  
-about. The same place. Now, one of the things you have to watch and guard for, just because you can get into a relaxed state, whether it's through Hemi-Sync or the technique you're talking about, doesn't automatically guarantee that you're going to have a an ESP experience. Some people think they do, but it really sometimes is more fantasy than real. So you still need to go through evaluation and protocols to evaluate what's happening.
+The same place. Now, one of the things you have to watch and guard for, just because you can get into a relaxed state, whether it's through Hemi-Sync or the technique you're talking about, doesn't automatically guarantee that you're going to have a an ESP experience. Some people think they do, but it really sometimes is more fantasy than real. So you still need to go through evaluation and protocols to evaluate what's happening.
 
 [02:40:30] Art Bell:  
 I think I asked you earlier, and I'm not sure I recall the answer. Who actually established the DoD protocols?

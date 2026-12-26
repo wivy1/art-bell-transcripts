@@ -1465,7 +1465,7 @@ True, true, but if we incrementally start at least to move that direction a litt
 I think our next president is going to have to have a comprehensive, real energy policy in place. I think that our next president absolutely cannot escape that fact. Never been on this program before, to the best of my knowledge, and so here you go, a physician, a leading expert on near-death experience, and at that, a physician. So he did a documentary, I think, called "The Day I Died," and it's his first book. And anytime we can get an expert in this area, boy, I'm all for it. After all, those are the big questions, right? Once more, open lines. Anything you want to do is totally fair game. First time caller, line. You're on the air. Top of the morning.
 
 [01:53:00] Caller 12:  
-Morning, Art. Hi. It's fabulous to be on the show. I want to thank you very much for taking my call. I have a comment for a lot of the listeners who are who are doubtful about the reasons behind the climate change.
+Morning, Art. Hi. It's fabulous to be on the show. I want to thank you very much for taking my call. I have a comment for a lot of the listeners who are doubtful about the reasons behind the climate change.
 
 [01:53:12] Art Bell:  
 All right.

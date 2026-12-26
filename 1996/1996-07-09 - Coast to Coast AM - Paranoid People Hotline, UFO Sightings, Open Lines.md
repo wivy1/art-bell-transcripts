@@ -1592,7 +1592,7 @@ No, what did I miss?
 You miss the alternative to holding your nose and voting for Bob Dole.
 
 [01:20:37] Art Bell:  
-Oh no! Wait a minute. No, no, I did watch some of it. I'm sorry, I did watch some of it. As a matter of fact, but when I watched, I watched for about an hour and a half, and it was all procedural stuff early on. You know, in the nominating process, and it was it was kind of boring. You know, they were just
+Oh no! Wait a minute. No, no, I did watch some of it. I'm sorry, I did watch some of it. As a matter of fact, but when I watched, I watched for about an hour and a half, and it was all procedural stuff early on. You know, in the nominating process, and it was kind of boring. You know, they were just
 
 [01:20:59] Caller 23 (Chris):  
 Right. Well, Harry Browne's acceptance speech just converted me right straight to libertarian. He's backing everything that the Republicans said they were going to do and didn't, and all the things that need to be done.
@@ -4037,7 +4037,7 @@ The closest I've come up with was is imagery, but that's actually G E R Y, and I
 So, are you doing a crossword puzzle?
 
 [02:50:51] Caller 53 (Ross):  
-No, this is this is something that's got a lot of people baffled and are not sure if it's maybe
+No, this is something that's got a lot of people baffled and are not sure if it's maybe
 
 [02:50:57] Art Bell:  
 There is no other exactly.
@@ -4127,7 +4127,7 @@ Four-letter words, more like.
 Yeah. I mean, that's really dumb. I, I, I can't imagine ATF agents coming in and counting pieces as guns.
 
 [02:52:48] Caller 54 (Valerie):  
-Well, if the state troopers are there, they're the ones that are that are going to be nitpicky like that. The ATF will probably just go looking for for the bigger for the bigger whole.
+Well, if the state troopers are there, they're the ones that are going to be nitpicky like that. The ATF will probably just go looking for for the bigger for the bigger whole.
 
 [02:52:59] Art Bell:  
 Most cops are not even ATF. Are not that ridiculous.

@@ -549,7 +549,7 @@ Well, this is where you went down a little bit different path than some of the o
 I think the show is going to be interesting tonight, Art.
 
 [00:47:36] Art Bell:  
-No doubt. I know that we've tasked you with a number of projects which we're going to get into tonight. But you know, I want to task you with one if I if I can.
+No doubt. I know that we've tasked you with a number of projects which we're going to get into tonight. But you know, I want to task you with one if I can.
 
 [00:47:50] Edward A. Dames:  
 Sure.
@@ -996,7 +996,7 @@ Oh yeah, well I think we'll have about three months. That's my guess based upon 
 Three months.
 
 [01:19:59] Edward A. Dames:  
-Yeah, three months, and even then, the astronomers won't won't be able to gauge the effects of this thing as it as it comes by.
+Yeah, three months, and even then, the astronomers won't won't be able to gauge the effects of this thing as it comes by.
 
 [01:20:07] Art Bell:  
 Okay, Ed, hold on. We're at the top of the hour. About three months notice. Gee, for something that big, that means it does come in quickly.
@@ -1375,7 +1375,7 @@ Oh no no, it's a it's not an experiment, it's a demonstration in case you needed
 What were you proposing to do to my clock? Let me just ask that.
 
 [01:52:20] Edward A. Dames:  
-Well, mine, the psychokinetic effect, sort of a big PK party on the air, and and your clock would be the recipient of this. would be to turn all your listening audience's attention to the to the magnet in the clock, because the psychokinetic effect is is is very influential in magnetic fields. There's what I call a pre-quantum field, and just just below the magnetic field, there's an effect. And everybody's mind that turn if everyone turned their attention, if for instance to your clock when I said go,
+Well, mine, the psychokinetic effect, sort of a big PK party on the air, and and your clock would be the recipient of this. would be to turn all your listening audience's attention to the magnet in the clock, because the psychokinetic effect is is is very influential in magnetic fields. There's what I call a pre-quantum field, and just just below the magnetic field, there's an effect. And everybody's mind that turn if everyone turned their attention, if for instance to your clock when I said go,
 
 [01:52:57] Art Bell:  
 Yes,

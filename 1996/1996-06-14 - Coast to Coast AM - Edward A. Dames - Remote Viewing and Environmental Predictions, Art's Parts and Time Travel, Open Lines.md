@@ -170,7 +170,7 @@ That's correct.
 You said okay, and you found it to be clear.
 
 [00:25:06] Edward A. Dames:  
-Actually, I have to correct you. I was I was still in the military when I founded the company.
+Actually, I have to correct you. I was still in the military when I founded the company.
 
 Much to the chagrin of the defense intelligence.
 
@@ -849,7 +849,7 @@ Yes.
 Now there have been very very enigmatic things happen at U.S. bases, but they remain unexplained. And any government that purports to have control of its populace or maintain control of its citizenry is not going to release a report that says we don't know what this is. You and I both understand the reasons why for that.
 
 [01:35:11] Art Bell:  
-Well, let me tell you a little story about Gordon Cooper, the astronaut, he said that he was at Edwards Air Force Base when a military film team was filming something or another, regular duty, and they were out on a flight line and they saw a craft come down, three legs extend, the damn thing landed on the ground, they kept rolling, they had film of it. This is this is Gordon Cooper now, and they started moving toward this craft. It rose into the air, the three landing wheels or whatever it was extended into the craft, and it just shot straight up. Well, they had all this on film. They sent it to Washington, according to Cooper, where it disappeared for all time.
+Well, let me tell you a little story about Gordon Cooper, the astronaut, he said that he was at Edwards Air Force Base when a military film team was filming something or another, regular duty, and they were out on a flight line and they saw a craft come down, three legs extend, the damn thing landed on the ground, they kept rolling, they had film of it. This is Gordon Cooper now, and they started moving toward this craft. It rose into the air, the three landing wheels or whatever it was extended into the craft, and it just shot straight up. Well, they had all this on film. They sent it to Washington, according to Cooper, where it disappeared for all time.
 
 [01:35:58] Edward A. Dames:  
 Well, that sounds like one of ours. We we had we've had things like that for many years. Why do you think the the I mean really we retired the SR-71? What do you think we replaced that with? We've been testing little objects like that with tripod landing gears for quite a while. What aliens use are are something very very different on, and it doesn't look like that.

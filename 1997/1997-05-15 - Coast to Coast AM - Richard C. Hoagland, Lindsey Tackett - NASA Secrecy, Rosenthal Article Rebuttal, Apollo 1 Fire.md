@@ -342,7 +342,7 @@ And and what I feel is that not only does Santa Claus exist, but he's really not
 Well, remember what my motto is.
 
 [00:41:53] Richard C. Hoagland:  
-Remember what I've been saying on our show for some time. If this physics that we've been looking at is real, you can project and predict that as the months and years unfold, people are going to wake up. There's going to be more and more questioning. The Rosenthals of the world cannot just write whatever they want and have people just roll over and accept it. And we're seeing that in all kinds of other so-called real-world examples. Not the least of which is the events going on around the trial in Oklahoma and Denver regarding Oklahoma City. I was struck today by something so incongruous that it really is making me look at this in a different light. It turns out that the FBI, the lab that of course is going to be vilified by the defense, reported today, if I'm if I'm remembering correctly, it's been a busy day on our front. That there are no fingerprints of McVeigh on any of the documents or the key or the truck. That's
+Remember what I've been saying on our show for some time. If this physics that we've been looking at is real, you can project and predict that as the months and years unfold, people are going to wake up. There's going to be more and more questioning. The Rosenthals of the world cannot just write whatever they want and have people just roll over and accept it. And we're seeing that in all kinds of other so-called real-world examples. Not the least of which is the events going on around the trial in Oklahoma and Denver regarding Oklahoma City. I was struck today by something so incongruous that it really is making me look at this in a different light. It turns out that the FBI, the lab that of course is going to be vilified by the defense, reported today, if I'm remembering correctly, it's been a busy day on our front. That there are no fingerprints of McVeigh on any of the documents or the key or the truck. That's
 
 [00:42:54] Art Bell:  
 Correct.
@@ -639,7 +639,7 @@ It apparently the conversation, Lindsey, between you and Rosenthal turned to his
 Yes, sir.
 
 [01:06:39] Richard C. Hoagland:  
-With our eight experts that we had in addition to myself, and if I if I am hearing you correctly, is extremely negative impression of me, his name calling, Hoagland's a charlatan, etc., stemmed from his not being able to see the data we laid out in that two hour press conference with our eight other experts. Is that correct?
+With our eight experts that we had in addition to myself, and if I am hearing you correctly, is extremely negative impression of me, his name calling, Hoagland's a charlatan, etc., stemmed from his not being able to see the data we laid out in that two hour press conference with our eight other experts. Is that correct?
 
 [01:07:04] Lindsey Tackett:  
 Not even wanting to see it. I mean, the man, you know, maybe you, maybe I'm just, maybe I'm just special or something, or maybe I don't know what it is, but but he was just so down upon upon all of your work and and all sorts of things. He doesn't believe that there's anything wrong with NASA. There's no conspiracy. There's no UFOs. There's no this. There's no that. And yet when I was throwing evidence to him, or even-

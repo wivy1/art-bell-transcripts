@@ -523,7 +523,7 @@ Are there power? Are there people, Reverend, with the power to heal with their h
 [00:57:36] Heber Jentzsch:  
 I've seen it happen. I've seen it happen.
 
-The difference with Scientology being that we help the individual to help himself, so that it isn't it isn't just put in the control of another individual. But yes, I've seen people do healing. Tremendous things happen. I saw it as a kid out there in Utah. They believe on the laying on of hands, that sort of thing. I think again, the difference being that with Scientology, you have an exact technology which helps on the psychosomatic side to help the individual become more able, more well, more healthy. But definitely, the laying on of hands and faith healing is something which has existed in the society for centuries, and it's a phenomena which is real and does occur.
+The difference with Scientology being that we help the individual to help himself, so that it isn't just put in the control of another individual. But yes, I've seen people do healing. Tremendous things happen. I saw it as a kid out there in Utah. They believe on the laying on of hands, that sort of thing. I think again, the difference being that with Scientology, you have an exact technology which helps on the psychosomatic side to help the individual become more able, more well, more healthy. But definitely, the laying on of hands and faith healing is something which has existed in the society for centuries, and it's a phenomena which is real and does occur.
 
 [00:58:23] Art Bell:  
 All right, on the toll free line, you're on the air with Reverend Jentzsch. Hello.
@@ -2228,7 +2228,7 @@ However, and that kind of stumped me a little bit. I had the chance to think of 
 Absolutely.
 
 [02:34:40] Caller 31 (Kevin):  
-Okay, so really, in essence, you and I are both paying for the generation, the older generation that are that are on it now.
+Okay, so really, in essence, you and I are both paying for the generation, the older generation that are on it now.
 
 [02:34:50] Art Bell:  
 That is correct. Yes.

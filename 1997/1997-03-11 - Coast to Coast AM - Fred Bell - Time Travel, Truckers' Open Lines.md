@@ -426,7 +426,7 @@ So what we have to do is put a mass, a tremendous mass, into those seven colors,
 Through what means? Through what means?
 
 [00:26:26] Fred Bell:  
-Oh, okay. First of all, let me let me give you a visual journey, real quick.
+Oh, okay. First of all, let me give you a visual journey, real quick.
 
 [00:26:35] Art Bell:  
 All right.
@@ -783,7 +783,7 @@ You see what I mean?
 Yes.
 
 [00:45:57] Fred Bell:  
-So you go down in line and you get a whole series of readings, but the things were highly instrumented, so they were reading practically every square inch of it. So then, what they did is they decided, well, you know, we got this freak field here, this field here, this field here. Why don't we put coils? Why don't we now go ahead and put coils on the board and and make these coils behave in the same way as these readings we were getting during the during the trial?
+So you go down in line and you get a whole series of readings, but the things were highly instrumented, so they were reading practically every square inch of it. So then, what they did is they decided, well, you know, we got this freak field here, this field here, this field here. Why don't we put coils? Why don't we now go ahead and put coils on the board and and make these coils behave in the same way as these readings we were getting during the trial?
 
 [00:46:19] Art Bell:  
 Yes. Well, I had Al Bielek on, and he talked to us about the coils.
@@ -843,7 +843,7 @@ Yeah, he still exists today, believe it or not.
 Huh.
 
 [00:48:43] Fred Bell:  
-And and so we were destroying these destroying these coils in these sealed rooms, basically vaporizing them into another dimension. That's what we were that's what we started doing in there. The only thing I could figure out I didn't have the whole scope of the experiment in my eyes, but while I was involved with it, because I was working with that and another thing called the pinch effect, which was very similar. The pinch effect evolved from that, and that later on became cold fusion, what we call it in science today, is cold fusion. So out of our research, a whole bunch of things, different kinds of experiments began to take place. And then I, in my career, in my lifespan, I went and explored some of these other things. So I got off into all these side technologies, which were equally as fascinating and all involving time. So I mean, I just was doing a lot of stuff. The pinch effect. We one of the experiments we did with that, for example, was send shock waves down a tube to duplicate the shock wave from an atomic explosion and how it destroyed, you know, buildings and matter and things like that. That was one thing. Another, of course, was cold fusion, where you sustain the temperature of the sun, surface of the sun, inside of a tube held in place by a very powerful magnetic field, like we just described in the Philadelphia experiment. And that see, because when when you start when you start working with these fields, you start compressing, you know, energy down, you know, into it creates a in space. You know, for example, if a sun starts to die, it supernovas it explodes or it collapses.
+And and so we were destroying these coils in these sealed rooms, basically vaporizing them into another dimension. That's what we were that's what we started doing in there. The only thing I could figure out I didn't have the whole scope of the experiment in my eyes, but while I was involved with it, because I was working with that and another thing called the pinch effect, which was very similar. The pinch effect evolved from that, and that later on became cold fusion, what we call it in science today, is cold fusion. So out of our research, a whole bunch of things, different kinds of experiments began to take place. And then I, in my career, in my lifespan, I went and explored some of these other things. So I got off into all these side technologies, which were equally as fascinating and all involving time. So I mean, I just was doing a lot of stuff. The pinch effect. We one of the experiments we did with that, for example, was send shock waves down a tube to duplicate the shock wave from an atomic explosion and how it destroyed, you know, buildings and matter and things like that. That was one thing. Another, of course, was cold fusion, where you sustain the temperature of the sun, surface of the sun, inside of a tube held in place by a very powerful magnetic field, like we just described in the Philadelphia experiment. And that see, because when when you start when you start working with these fields, you start compressing, you know, energy down, you know, into it creates a in space. You know, for example, if a sun starts to die, it supernovas it explodes or it collapses.
 
 [00:50:16] Art Bell:  
 Right.
@@ -1335,7 +1335,7 @@ And and I was wondering if he could explain, you know, what propulsion he was ta
 All right.
 
 [01:17:20] Fred Bell:  
-Yeah. Well, there's several different ones. Some of some of these propulsions came about from what's called reverse technology or reverse engineering, whereby ships crashed.
+Yeah. Well, there's several different ones. Some of these propulsions came about from what's called reverse technology or reverse engineering, whereby ships crashed.
 
 [01:17:30] Art Bell:  
 Okay.
@@ -1401,7 +1401,7 @@ Okay. So the different races of Pleiadians, for example, brought 38 pounds of it
 38 pounds.
 
 [01:20:01] Fred Bell:  
-Yeah. And the and and so what they use is these focusing grids. They use what's called a slow a slow neutron to bombard this element 115. It releases gravity wave, and then the gravity waves are then focused.
+Yeah. And the and and so what they use is these focusing grids. They use what's called a slow neutron to bombard this element 115. It releases gravity wave, and then the gravity waves are then focused.
 
 [01:20:15] Art Bell:  
 All right, Doctor. That's another
@@ -1782,7 +1782,7 @@ He didn't sound crazy at all, Art. Really, a little maybe on the fringe, but we'
 Well, I live on the fringe. I don't have a problem with that.
 
 [01:39:10] Caller 9 (Tim):  
-Yeah, but I hope you give him give him another try here. I hope we hear from him again and
+Yeah, but I hope you give him another try here. I hope we hear from him again and
 
 [01:39:19] Art Bell:  
 Interesting guy. Yeah,
@@ -3061,7 +3061,7 @@ Okay, I'm down here just north of Wichita, Kansas.
 Yes, sir.
 
 [02:34:37] Caller 30:  
-And I tell you, I'd rather listen to you than any of the truckers' networks because, well, I mean, like the other the other driver said, it's it keeps your mind active. It keeps you thinking.
+And I tell you, I'd rather listen to you than any of the truckers' networks because, well, I mean, like the other driver said, it's it keeps your mind active. It keeps you thinking.
 
 [02:34:49] Art Bell:  
 Well, what do you hear from other truckers? I'm sure you must talk to other people about what they listen to.
@@ -3904,7 +3904,7 @@ The very dry air of the desert is good for her.
 Well, you know what I've heard that the ocean air is a lot better for you.
 
 [03:04:10] Art Bell:  
-No. Whenever she whenever she goes toward the ocean, she gets attacks. So in her case, dry air is better, and that's she she she loves it here. As do I.
+No. Whenever she goes toward the ocean, she gets attacks. So in her case, dry air is better, and that's she she she loves it here. As do I.
 
 [03:04:21] Caller 51:  
 I see. Well, I have a son that has quite a few allergies.
@@ -4108,7 +4108,7 @@ The answer is, I'm thinking about it. I don't know if I want to remote view. I I
 I mean, you can immediately prove to your best friend who says it's not true. My buddy Dirk, he says that you know it's not true. There's no way. It's just a just a gimmick. And I'm thinking, well, I'll get the tape for 250. You know, 300, 350 Canadian, whatever exchange is.
 
 [03:15:08] Art Bell:  
-That's right. You guys have to pay a lot of lot of extra money for tax, huh?
+That's right. You guys have to pay a lot of extra money for tax, huh?
 
 [03:15:13] Caller 56 (Rob):  
 It's just the exchange, not the tax.

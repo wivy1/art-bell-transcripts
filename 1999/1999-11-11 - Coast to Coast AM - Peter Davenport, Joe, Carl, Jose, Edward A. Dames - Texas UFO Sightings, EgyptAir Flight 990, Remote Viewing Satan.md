@@ -35,7 +35,7 @@ I have it all on tape.
 Uh huh.
 
 [00:08:05] Peter Davenport:  
-And it was a pretty dramatic sighting. It shook the shook the pilots up pretty badly. Perhaps we can talk about this one later in the program, since we have a little extra time towards the end of it.
+And it was a pretty dramatic sighting. It shook the pilots up pretty badly. Perhaps we can talk about this one later in the program, since we have a little extra time towards the end of it.
 
 [00:08:19] Art Bell:  
 We do,
@@ -831,7 +831,7 @@ That that's exactly what they couldn't extend the landing gear.
 So that's what makes me believe it was not any kind of a fighter aircraft.
 
 [00:56:16] Jose:  
-I agree with you. They, they look like they didn't look like anything I've seen. The first the first thought we had was there's three f well there's three fighters up there. Torching their afterburners and moving in a fast pace. And it faded somewhat, but nothing like a fighter would. There are no aircraft that fighters that I know of that have lights that bright at that altitude. And if they did, I have no idea why they would have. Right.
+I agree with you. They, they look like they didn't look like anything I've seen. The first thought we had was there's three f well there's three fighters up there. Torching their afterburners and moving in a fast pace. And it faded somewhat, but nothing like a fighter would. There are no aircraft that fighters that I know of that have lights that bright at that altitude. And if they did, I have no idea why they would have. Right.
 
 [00:56:55] Captain Carl:  
 Yeah. Why would they put a mama? Because we never did that altitude.
@@ -999,7 +999,7 @@ Both saw something similar to what you saw go shooting by them and shook them up
 Go for it, Carl.
 
 [01:08:28] Captain Carl:  
-No, I would like to hear more from air traffic control, just to just to know how exhaustive or how thorough a a after action investigation they conducted, just to see if anybody had any kind of traffic in any other sectors. May the only other explanation I could come up with for what we saw, for for were not three transport category aircraft, Would be. I'm not sure if this is really possible, and it doesn't seem to be possible on a night like the night we had the other night. But perhaps it was some kind of reflection of actual aircraft that were much much further away than than than they appeared, off of some layer in the atmosphere that that I'm not aware of. I'm not even sure that's possible. I've heard like a reverse mirage effect or something like
+No, I would like to hear more from air traffic control, just to know how exhaustive or how thorough a a after action investigation they conducted, just to see if anybody had any kind of traffic in any other sectors. May the only other explanation I could come up with for what we saw, for for were not three transport category aircraft, Would be. I'm not sure if this is really possible, and it doesn't seem to be possible on a night like the night we had the other night. But perhaps it was some kind of reflection of actual aircraft that were much much further away than than than they appeared, off of some layer in the atmosphere that that I'm not aware of. I'm not even sure that's possible. I've heard like a reverse mirage effect or something like
 
 [01:09:27] Jose:  
 That.
@@ -1387,7 +1387,7 @@ Yes, or something like something that's very rapid. We our brain does not proces
 It's actually all around us, and we don't have the slightest hint of it because of our limited bandwidth.
 
 [01:48:09] Edward A. Dames:  
-Either that, or that it has not presented itself to us before. It's not in our experiential database. We could live and die, perhaps, and never have been presented with, let's say, a tornado or something like that. And when it occurs, it would definitely be an anomaly because we haven't seen it before. It would be it would be a discontinuity in our experience.
+Either that, or that it has not presented itself to us before. It's not in our experiential database. We could live and die, perhaps, and never have been presented with, let's say, a tornado or something like that. And when it occurs, it would definitely be an anomaly because we haven't seen it before. It would be a discontinuity in our experience.
 
 [01:48:35] Art Bell:  
 Well, all right. There's apparently a lot of that out there. This anomalous phenomena, and you know, it's a big step from a gas canister in Iraq to some sort of being or presence or what's right. What am I searching for here? A ghost, something, UFOs. All of these are are perfect examples of things that are outside of our frame of reference, and yet you ran into them anyway. And I'm just what I'm wondering is how disruptive that was to what you were doing.
@@ -2272,7 +2272,7 @@ It is not an inoculation. It is not a polyvalent vaccine. It is nothing biologic
 Yes.
 
 [03:03:03] Edward A. Dames:  
-A very cavalier approach during the McCarthy era, the dark, dark age of America culture. But that does not happen any longer. It happens in totalitarian dictatorships, but not here. That is not what is going on up there. I mentioned that one of one of the sets of uses of the chemtrails is an experiment, and I think for the first time on your show, I mentioned that I could not tell you what that is.
+A very cavalier approach during the McCarthy era, the dark, dark age of America culture. But that does not happen any longer. It happens in totalitarian dictatorships, but not here. That is not what is going on up there. I mentioned that one of the sets of uses of the chemtrails is an experiment, and I think for the first time on your show, I mentioned that I could not tell you what that is.
 
 [03:03:36] Art Bell:  
 Yes, you did

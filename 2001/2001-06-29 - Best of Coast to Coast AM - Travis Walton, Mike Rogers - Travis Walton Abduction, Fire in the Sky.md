@@ -865,7 +865,7 @@ Well, yeah, and I think that that may have contributed to his anxiety and the te
 Sure,
 
 [00:52:43] Travis Walton:  
-He you know he'd be lying on the test, and that would show up. And if he admitted it, then they then they would just fuel the suspicions that were directed towards him. And so I think that kind of added to his anxiety.
+He you know he'd be lying on the test, and that would show up. And if he admitted it, then they would just fuel the suspicions that were directed towards him. And so I think that kind of added to his anxiety.
 
 [00:52:57] Art Bell:  
 All right, I'd kind of like to, Travis, try and ask you about what you can remember. The movie. The movie, Travis showed, of course, very specific things. The movie showed that you were in a cocoon-like area, almost like a beehive or something. Did they take this from your description, Travis?
@@ -1202,7 +1202,7 @@ Yeah, that was basically how it was. I was dressed though. I thought it was the 
 Wow.
 
 [01:11:02] Travis Walton:  
-And then on the way back, they said something that kind of let me know, you know, that feel your face. You know, I had this five-day growth of beard. Look at your watch and And you know, so much time has gone by. It was quite a quite a shock to me. I just kind of
+And then on the way back, they said something that kind of let me know, you know, that feel your face. You know, I had this five-day growth of beard. Look at your watch and And you know, so much time has gone by. It was quite a shock to me. I just kind of
 
 [01:11:26] Art Bell:  
 As you...
@@ -2443,7 +2443,7 @@ Where am I? Who the hell are you?
 [02:34:43] Travis Walton:  
 Yeah, where? Yeah, sure. What are these things in here? You know, get me out of here, kind of a basically. It was just babbling, really, but he didn't respond to me. But I thought maybe because of the helmet he was wearing, he couldn't really hear me, or maybe couldn't speak because of that. So when he wanted to take me with him and and and took me by the arm and led me out of there, I went with him. You know, I was only too eager. He took me on down the hallway in the direction I had been going, and to a small room or passage, I, you know, take to be some kind of an airlock thing, to the left, and when we got outside of that, at this point, we were inside of a large room, a huge domed, curved ceiling room. It was very much easier to breathe outside there. The air was much fresher and cooler, and the light was brighter, and it was a lot like sunlight in a way.
 
-Anyway, he took me down the ramp onto floor below, and I tried to look around because there were other other craft, disc-shaped object, large ones inside of here that were sort of sort of different than the one we came out of. But he just hurried me on out of this room, and you know while we were moving quickly, I didn't. I keep trying to ask questions, but he took me down this hallway, out out of this room, down a hallway to another room, and there were some people in there who looked. They were dressed like him,
+Anyway, he took me down the ramp onto floor below, and I tried to look around because there were other other craft, disc-shaped object, large ones inside of here that were sort of different than the one we came out of. But he just hurried me on out of this room, and you know while we were moving quickly, I didn't. I keep trying to ask questions, but he took me down this hallway, out out of this room, down a hallway to another room, and there were some people in there who looked. They were dressed like him,
 
 [02:36:41] Art Bell:  
 Right?
@@ -2569,7 +2569,7 @@ Yeah, he certainly was, and that's the way he approached the makers of the film.
 So the well, this is very interesting. So he decided apparently that he wanted to talk you guys into doing another lie detector test. Is that right?
 
 [02:43:51] Mike Rogers:  
-That's right. He did talk us into it. He talked. He talked me into getting Allen Dalis to do it first. Allen Dalis had never actually passed a test, even though he had failed one. And so I got a hold of Allen, and Allen said, "Sure, I'll do that." And so they they got that going. And then he then he wanted me to take one, and I gave in fairly easily. I put up a little bit of fight. My main concern was that wouldn't the new tests sort of say that the old tests weren't weren't valid somehow? You know,
+That's right. He did talk us into it. He talked. He talked me into getting Allen Dalis to do it first. Allen Dalis had never actually passed a test, even though he had failed one. And so I got a hold of Allen, and Allen said, "Sure, I'll do that." And so they they got that going. And then he wanted me to take one, and I gave in fairly easily. I put up a little bit of fight. My main concern was that wouldn't the new tests sort of say that the old tests weren't weren't valid somehow? You know,
 
 [02:44:20] Art Bell:  
 And actually, as you put it in the book, you had everything to lose and in effect nothing to gain. Exactly. The movie was about to come out.
@@ -2602,7 +2602,7 @@ Yes, and it did create a rift between him and Phil. But you know, Jerry Black is
 Except this one. Well, no. Well, yep. That's it. We'll get to that in a moment. The new modern lie detector tests. Guess what, folks? Every one of them, every one of them, passed. We'll get to some of the questions and the results next.
 
 [02:48:43] Art Bell:  
-Well, all right, here I am once again coming up, Travis Walton, Mike Rogers, Fire in the Sky, the rest of the story, and there is more to be told, and we're just getting into that area right now. I think you'll be amazed at the documentation behind this case. Back now to Travis Walton and Mike Rogers. Welcome back, you two. And by the way, for everybody out there, if you want to fax a question, that's fine. We're not going to be very caller intensive in this program because we're trying to get all this out. Now, I want to ask a little bit about the second lie detector series of tests, the more the more current ones. I'll be damned if I would have done it. I would have thought really hard about it because had you failed for any reason, I'm sure that ammunition would have been used to discredit the movie or even your book.
+Well, all right, here I am once again coming up, Travis Walton, Mike Rogers, Fire in the Sky, the rest of the story, and there is more to be told, and we're just getting into that area right now. I think you'll be amazed at the documentation behind this case. Back now to Travis Walton and Mike Rogers. Welcome back, you two. And by the way, for everybody out there, if you want to fax a question, that's fine. We're not going to be very caller intensive in this program because we're trying to get all this out. Now, I want to ask a little bit about the second lie detector series of tests, the more current ones. I'll be damned if I would have done it. I would have thought really hard about it because had you failed for any reason, I'm sure that ammunition would have been used to discredit the movie or even your book.
 
 [02:49:49] Travis Walton:  
 Yeah, Absolutely.
@@ -2727,7 +2727,7 @@ Yeah,
 Sure.
 
 [02:55:17] Travis Walton:  
-And I was able to recall, you know, for them basically everything, you know, relate to them in detail everything that I had been able to recall. But they came to a point in trying to dig deeper, trying to trying to find out if there was more memory here. This is just a short period of time. What happened in all this other time?
+And I was able to recall, you know, for them basically everything, you know, relate to them in detail everything that I had been able to recall. But they came to a point in trying to dig deeper, trying to find out if there was more memory here. This is just a short period of time. What happened in all this other time?
 
 [02:55:36] Art Bell:  
 You bet.
@@ -2772,7 +2772,7 @@ That that'd be the thing of nightmare for me.
 Yeah, yeah, you know, basically, you know, I would die if if they continued any further, and and my brother told me, you know, he advised me not to not to mess with it, and and I haven't,
 
 [02:56:55] Mike Rogers:  
-And There've been people that tried to tried to get him to, myself included, but he just doesn't. He's very, very reluctant.
+And There've been people that tried to get him to, myself included, but he just doesn't. He's very, very reluctant.
 
 [02:57:04] Travis Walton:  
 You know, everything that's happened to me-the the the onslaught of attacks from skeptics and people, and just being treated differently-this whole thing has not been, you know, a picnic. And so, you know, if I were to spontaneously remember or somehow in some other way remember other things, you know, I don't think I would want to make that public. I would probably

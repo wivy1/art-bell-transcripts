@@ -61,10 +61,10 @@ It does sound nice.
 Yeah, was on the Gulf Coast of Florida, and everything about it was wonderful.
 
 [00:02:42] Art Bell:  
-And you were you were in business. I mean, you were a regular business. What kind of work?
+And you were in business. I mean, you were a regular business. What kind of work?
 
 [00:02:46] Gordon-Michael Scallion:  
-The business was consulting, but my background is electronics, and so I acted in the sense of helping people design satellite uplink systems and video systems, educational applications. So most of it was technical in nature, and it was also showing people how they can use video, which was just starting to come in in a large way at that time. How they could use it for educational purposes. So it was it was perhaps 50% technical, and the other 50% was just finding applications for the technology.
+The business was consulting, but my background is electronics, and so I acted in the sense of helping people design satellite uplink systems and video systems, educational applications. So most of it was technical in nature, and it was also showing people how they can use video, which was just starting to come in in a large way at that time. How they could use it for educational purposes. So it was perhaps 50% technical, and the other 50% was just finding applications for the technology.
 
 [00:03:24] Art Bell:  
 Fascinating.
@@ -86,7 +86,7 @@ And I and and so it's important that people understand. Here you were in right i
 [00:04:51] Gordon-Michael Scallion:  
 Finish it and and then and then load up with load the sail, load up and just just head off to the Tortugas or somewhere in the islands.
 
-And in the middle of the presentation, just at the point where I was starting to get down to the final part of the presentation. And by the way, this was almost this was a shoo-in kind of a presentation. It was it was a foregone conclusion. I had solved the problems and it was just a formality. But in the middle of it, I lost my voice. It didn't crack. It didn't you know go erratic. It simply- It didn't get, it didn't get hoarse the way you do when you get a very bad cold or something like that. It truly actually stopped. It was like someone had removed my larynx from my throat.
+And in the middle of the presentation, just at the point where I was starting to get down to the final part of the presentation. And by the way, this was almost this was a shoo-in kind of a presentation. It was a foregone conclusion. I had solved the problems and it was just a formality. But in the middle of it, I lost my voice. It didn't crack. It didn't you know go erratic. It simply- It didn't get, it didn't get hoarse the way you do when you get a very bad cold or something like that. It truly actually stopped. It was like someone had removed my larynx from my throat.
 
 [00:05:42] Art Bell:  
 Could you even whisper?
@@ -201,7 +201,7 @@ Maybe from a- you know, something the hospital was doing. I could imagine that y
 [00:15:07] Gordon-Michael Scallion:  
 Yeah. The a few minutes passed by and I just kind of was observing it. At this stage, I was nervous. But I wasn't panicky. But I was nervous. It was just the amount of mist.
 
-The next thing that happened is that where the mist had been created in the room, all of a sudden symbols seemed to float. It was like would be like balloons floating in the air, and on these balloons would be symbols, and some of these symbols were were symbols of like pyramids, and some of these were were really strange a strange language, similar to hieroglyphic, but but much different. And they were they were just floating.
+The next thing that happened is that where the mist had been created in the room, all of a sudden symbols seemed to float. It was like would be like balloons floating in the air, and on these balloons would be symbols, and some of these symbols were were symbols of like pyramids, and some of these were were really strange a strange language, similar to hieroglyphic, but but much different. And they were just floating.
 
 And then a series of shafts of light seemed to disappear beneath the floor and go up through the ceiling. And at this time, I began to lose it. I really began to-
 
@@ -275,7 +275,7 @@ But I had this calmness, and I saw a woman's face begin to appear in the sphere,
 Sure.
 
 [00:22:33] Gordon-Michael Scallion:  
-To this, and this is what it is. And then I became even calmer, and I said, "Wow, this is, this is an interesting trip." And I can remember actually just getting into it. Now, whether that was, you know, my subconscious mind way of dealing with shock of just trying to convince myself it was something else, I really don't know. I just know that that this image appeared and it became the sphere became a woman, just her head, and it was a woman who was I've never seen before, haven't seen since. Probably reminded me of what we see for a school teacher, you know, your kindergarten or first grade school teacher that might have been in the 40s or 50s. Reminding me of that, had the silver gray hair, and I remember the hazel colored eyes and higher cheekbones, and and she had this oh the kind of a face that was like a teacher, somebody who you would pay attention to, and and her lips were moving, and I could hear her in my head, but not with my ears. And it took me a few seconds to realize what that was going on, and then I would flash back between all these IVs, the drugs in here really really cause you to hallucinate, And, and then she proceeded to tell me that that there was going to be great changes in my, my life and in the world, and that I should remember the things that she was she was telling me, and proceeded to tell me about about some things that were going to happen regarding natural disasters. And in the process of that, she would show me. She would say, "Now look," and then, as I was looking at the sphere, I would all of a sudden I would be looking at at the world from a high altitude, looking down at the world. And she said, "I want you to watch these changes in the world," and I would watch the United States just landmass changing. And then she said, "Now I want you to, to watch this." And so there was a series of these images that lasted. I know exactly how long because this started a little after eleven, and I remember the image ended just as I heard Ed McMahon say, "And here's Johnny." So I knew that you know,
+To this, and this is what it is. And then I became even calmer, and I said, "Wow, this is, this is an interesting trip." And I can remember actually just getting into it. Now, whether that was, you know, my subconscious mind way of dealing with shock of just trying to convince myself it was something else, I really don't know. I just know that that this image appeared and it became the sphere became a woman, just her head, and it was a woman who was I've never seen before, haven't seen since. Probably reminded me of what we see for a school teacher, you know, your kindergarten or first grade school teacher that might have been in the 40s or 50s. Reminding me of that, had the silver gray hair, and I remember the hazel colored eyes and higher cheekbones, and and she had this oh the kind of a face that was like a teacher, somebody who you would pay attention to, and and her lips were moving, and I could hear her in my head, but not with my ears. And it took me a few seconds to realize what that was going on, and then I would flash back between all these IVs, the drugs in here really really cause you to hallucinate, And, and then she proceeded to tell me that that there was going to be great changes in my, my life and in the world, and that I should remember the things that she was telling me, and proceeded to tell me about about some things that were going to happen regarding natural disasters. And in the process of that, she would show me. She would say, "Now look," and then, as I was looking at the sphere, I would all of a sudden I would be looking at at the world from a high altitude, looking down at the world. And she said, "I want you to watch these changes in the world," and I would watch the United States just landmass changing. And then she said, "Now I want you to, to watch this." And so there was a series of these images that lasted. I know exactly how long because this started a little after eleven, and I remember the image ended just as I heard Ed McMahon say, "And here's Johnny." So I knew that you know,
 
 [00:24:53] Art Bell:  
 11:30.
@@ -337,7 +337,7 @@ Yeah, and all that. So, so the whole thing was that I was really back in, and I 
 Religious,
 
 [00:28:23] Gordon-Michael Scallion:  
-Religious. This was this was the devil, or this was a possession of some type.
+Religious. This was the devil, or this was a possession of some type.
 
 [00:28:27] Art Bell:  
 It's interesting. Just let me note here, Gordon. People with religious backgrounds who see UFOs or have some sort of paranormal experience almost always take it as a religious experience, don't they?
@@ -384,7 +384,7 @@ But I did. I did observe the differences in the colors, and I I was I went into 
 Of course.
 
 [00:32:07] Gordon-Michael Scallion:  
-Eventually, what happened is that that someone appeared at my doorstep. Said that he had been, they had been sent to see me, and that they heard that, that I had the ability to see the life force in people, and that I had the ability to heal, and and that they needed some help. These were, these were gentlemen. They were they were elderly gentlemen, but they were dressed in suits, and you know they and and I kept asking, you know, well, who who told you this, you know, because I at this stage I hadn't told anybody. In fact, it wasn't until the past couple of years that I really was willing to go public with any of this.
+Eventually, what happened is that that someone appeared at my doorstep. Said that he had been, they had been sent to see me, and that they heard that, that I had the ability to see the life force in people, and that I had the ability to heal, and and that they needed some help. These were, these were gentlemen. They were elderly gentlemen, but they were dressed in suits, and you know they and and I kept asking, you know, well, who who told you this, you know, because I at this stage I hadn't told anybody. In fact, it wasn't until the past couple of years that I really was willing to go public with any of this.
 
 As it turns out, while they were there with me, I was able to, by a prodding from him, I was able to diagnose problem, and I don't know how I did it. I just, it just kind of- He said, "Well, just tell me what's wrong. We know you could do it." And I remember saying what the problem was, and and then after you know asking me more questions about it, and he said, "Just share whatever comes to you." He just kept saying, " Just share whatever comes to you." And finally, I just turned to these gentlemen. I said, "Look, I said, you you know you don't need somebody like me. What you really you need a you need a doctor. You need somebody who knows what they're doing." And one of the gentlemen looked at me and smiled, and he said, "I am a doctor." And as it turns out, these they were one was doctor and one was his friend, his lifelong friend, and he he was he couldn't help his friend who was dying. And it turned out to be a mercury poisoning problem that was affecting some parts of the system.
 
@@ -440,7 +440,7 @@ This went through to '91, and then everything changed in 1991.
 Everything Everything changed in 1991. All right, we're very nearly at the top of the hour, and it's a it's we've just managed to cover the right amount of territory in this first hour. Very very necessary for people to hear this, so that they might understand what they are yet to hear. Gordon, a quick question: There are a lot of prophets in this country, or people who would be prophets, and yet you are easily the most highly regarded, the modern-day Edgar Cayce. Why? Why do you think that's true?
 
 [00:38:56] Gordon-Michael Scallion:  
-I think that first of all, I believe that there are there are many highly qualified senses and intuitives out there, and business people in particular just naturally have high level of ESP and intuition. I think that because of the experience that I had, it was so traumatic in my life, and in what I saw, I think I was I I reached a place a point and place in my life where I was willing to risk and put it on the line. I've received literally hundreds if not thousands of letters from other futurists and and geologists.
+I think that first of all, I believe that there are many highly qualified senses and intuitives out there, and business people in particular just naturally have high level of ESP and intuition. I think that because of the experience that I had, it was so traumatic in my life, and in what I saw, I think I was I I reached a place a point and place in my life where I was willing to risk and put it on the line. I've received literally hundreds if not thousands of letters from other futurists and and geologists.
 
 [00:39:38] Art Bell:  
 All right, we've got to hold it there. We'll be right back. Gordon-Michael Scallion is my guest.
@@ -541,7 +541,7 @@ Yes.
 [00:48:28] Gordon-Michael Scallion:  
 And if I saw that person six months later, the amazing thing to me was that the the whatever I whatever discussion we had six months before would would be instant recall, and I would look at the screens again.
 
-And and many times the screens would change. In other words, the screen that was the most probable one, which indicated that somebody was going to, you know, be disabled, all of a sudden changed, and that one became a gray screen, and then their vitality was healthy. So I watched the screens change, and so that told me that that there's no such thing as that everything is going to happen. That there is there is always that possibility of free will that that we can change our destiny, change our path if we choose.
+And and many times the screens would change. In other words, the screen that was the most probable one, which indicated that somebody was going to, you know, be disabled, all of a sudden changed, and that one became a gray screen, and then their vitality was healthy. So I watched the screens change, and so that told me that that there's no such thing as that everything is going to happen. That there is always that possibility of free will that that we can change our destiny, change our path if we choose.
 
 [00:49:13] Art Bell:  
 Well, just as a matter of curiosity, at what percentage of the time would you say that what you consider to be the most probable reality, based on what you were seeing, changed to something else? I mean, was it more often than not, or-
@@ -666,7 +666,7 @@ A few days ago, Gordon, in China, there was an ABC Associated Press report that 
 And now I got a fax two minutes ago that says killer hail. Yikes! ABC News at the top of the hour reported a killer storm in northern Texas. Listen to this: hail smashed windshields and crashed through roofs as people fled in panic for shelter. Two people are dead, many injured, and great property damage. That's from John in Corvallis, Oregon, and so I can't hold this question off. What the hell's going on, Gordon?
 
 [01:00:54] Gordon-Michael Scallion:  
-Yeah, this is this is saddening because it it the China and the Texas events. We immediately we have a hotline where people can call and get daily information and weekly information, and we reported those things. And it's part of a long-range forecast. The cause of the of this change is the greatest trouble that we're going to experience in the next five years is going to be weather-related problems. When the major superquakes occur, that'll take hold. But those are like one event that happens,
+Yeah, this is saddening because it it the China and the Texas events. We immediately we have a hotline where people can call and get daily information and weekly information, and we reported those things. And it's part of a long-range forecast. The cause of the of this change is the greatest trouble that we're going to experience in the next five years is going to be weather-related problems. When the major superquakes occur, that'll take hold. But those are like one event that happens,
 
 [01:01:31] Art Bell:  
 Right?
@@ -676,7 +676,7 @@ But weather is going to be ongoing. And what's happened is that the mechanism th
 
 I did a report several years ago that I believe that in the Pacific, especially around Easter Island, a large area of volcanism is occurring, and I believe that that's also what creates El Niños. And I believe it. Then that's one place in the world. There's another place in the Indian Ocean where I believe it's also occurring, not too far from Sri Lanka, in fact. And I think that that those mechanisms are altering weather patterns. We're also seeing fluctuations in the magnetic field. We know that it's not stable.
 
-So these are these are the driving forces, and we're going to just see a lot more of this. This is this is not going to be a one-shot deal. We can expect to see this on a weekly basis from this time forward. There'll be some form of weather phenomena ongoing.
+So these are the driving forces, and we're going to just see a lot more of this. This is not going to be a one-shot deal. We can expect to see this on a weekly basis from this time forward. There'll be some form of weather phenomena ongoing.
 
 [01:02:42] Art Bell:  
 This is very serious stuff. I mean, I I like everybody else. I watch the weather, and I've listened to weather reports. And we have never, in my experience, in my life, had these kinds of reports. 33-pound hail. That's biblical.
@@ -1229,7 +1229,7 @@ So if you were to- you were to look at what you see for the future of this count
 [01:56:30] Gordon-Michael Scallion:  
 Well, I'm there. I could live anywhere in the world, and I've chosen this area. The reason, and there's many, there's many areas in my Future Map of the United States. If you look at the contours, and I suggest that people take about a 50- to 100-mile radius inside of that of the lines that I put, what the new coastline is, like and find places in there.
 
-The southeast portion of the United States is excellent, some of the best portions of Ohio, West Virginia, Virginia, North Carolina, and South Carolina, mostly, again away from the coastline, those are those are good areas. Good portions. So that's a dynamic area. Portions of Pennsylvania are dynamic areas. Nebraska and and Kansas are going to be very significant, as as will Iowa. You can almost- New Mexico itself is is an area that is probably going to expand, and in many ways, it's going to become the new entertainment capital very soon. In fact, Hollywood will move there. And
+The southeast portion of the United States is excellent, some of the best portions of Ohio, West Virginia, Virginia, North Carolina, and South Carolina, mostly, again away from the coastline, those are good areas. Good portions. So that's a dynamic area. Portions of Pennsylvania are dynamic areas. Nebraska and and Kansas are going to be very significant, as as will Iowa. You can almost- New Mexico itself is is an area that is probably going to expand, and in many ways, it's going to become the new entertainment capital very soon. In fact, Hollywood will move there. And
 
 [01:57:37] Art Bell:  
 Gordon, you can almost close your eyes, and as you picture the fracture you talk about in the big one in the center of the United States, you can easily see why what you're saying would occur to the coasts would occur. I can picture that in my mind. Gordon, stay right where you are. Gordon-Michael Scallion is my guest. It's a rough message. If you want more, there'll be more in a moment.
@@ -1405,7 +1405,7 @@ Wow!
 [02:11:24] Gordon-Michael Scallion:  
 It last three. In fact, it was such a dynamic thing that the last three issues of the Earth Changes Report, I share that whole experience so that that I felt that other people might recall it through their subconscious mind.
 
-But it was it was a structure that was built, and it was built over over 12,000 years ago, and it was built as a form of a time machine. It was a large machine. Now that's much different than the other pyramids that were built as tombs. This one wasn't. Has
+But it was a structure that was built, and it was built over over 12,000 years ago, and it was built as a form of a time machine. It was a large machine. Now that's much different than the other pyramids that were built as tombs. This one wasn't. Has
 
 [02:11:58] Art Bell:  
 A time

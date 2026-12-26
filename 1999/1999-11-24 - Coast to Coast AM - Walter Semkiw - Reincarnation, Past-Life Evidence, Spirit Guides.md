@@ -459,7 +459,7 @@ That really, I don't. I didn't know what was was happening, you know. So I came 
 Right.
 
 [00:37:20] Caller 5 (Roger):  
-And it and it happened to me again on the with the lights on the other side as I'm approaching it. Just one light burns out. Okay.
+And it happened to me again on the with the lights on the other side as I'm approaching it. Just one light burns out. Okay.
 
 [00:37:28] Art Bell:  
 Well, now let me tell you something. Some of these lights have. Was this this was during what dusk or dawn?
@@ -1741,7 +1741,7 @@ Oh, really? Who is that?
 His name is Simon Warwick Smith.
 
 [02:25:09] Caller 10 (Byron):  
-Oh, that's very interesting. I read those books many years ago, and they pretty much explain to me. They ring true. They explain to me what reincarnation is about. Although I'm not, I would say that I have a pretty good idea of what I think it is. Although I would certainly not say that I know for fact What it is, and quite possibly reincarnation is something altogether different. And I include the possibility that we could come back as animals. Many years ago, I heard a very interesting talk by Alan Watts, and he said something that that fascinated me. He said that to be human is to be the center of an awareness, and to be the center of an awareness, you'll never know what it's like to be anything but the center of that awareness. And so, I'm thinking that possibly you can reincarnate a worm or a bird or any other form of life, including any alien form of life, and possibly evolve in that in that form and be a part of the ever and ongoing reincarnation process.
+Oh, that's very interesting. I read those books many years ago, and they pretty much explain to me. They ring true. They explain to me what reincarnation is about. Although I'm not, I would say that I have a pretty good idea of what I think it is. Although I would certainly not say that I know for fact What it is, and quite possibly reincarnation is something altogether different. And I include the possibility that we could come back as animals. Many years ago, I heard a very interesting talk by Alan Watts, and he said something that that fascinated me. He said that to be human is to be the center of an awareness, and to be the center of an awareness, you'll never know what it's like to be anything but the center of that awareness. And so, I'm thinking that possibly you can reincarnate a worm or a bird or any other form of life, including any alien form of life, and possibly evolve in that form and be a part of the ever and ongoing reincarnation process.
 
 [02:26:20] Walter Semkiw:  
 Well, I don't think I want to be a worm. So I mean, it's like I don't see that I'm going to evolve being a worm.

@@ -946,7 +946,7 @@ How interesting!
 [01:39:49] Richard C. Hoagland:  
 The key question, of course, is from you to members of the cast, hopefully De Palma, but if not, crew members, cast members. How much of the relationship between Bruce De Palma and Enterprise has wound up in Brian De Palma director's script of NASA missions going to a place on Mars called Cydonia? And the last scene is they find the face. I mean, that is the last 2001 kind of scene in the movie. Now this is going to happen the 25th of February and the 10th of March. Date absolutely unquestionably certain.
 
-It has been our projection based on a lot of research we have done that I can't get into tonight, but in a future program, in the next few days or weeks, we will have time to really lay out with proper web documentation. It is our position now that disclosure, in fact, is going to happen this year, but it will begin with what we have said all along is the only natural way to begin this process of disclosure, namely with dead artifacts safely millions of miles away that we can kick around and discuss and play games with and and and and theorize about without the presence of those nasty aliens that might be in our midst.
+It has been our projection based on a lot of research we have done that I can't get into tonight, but in a future program, in the next few days or weeks, we will have time to really lay out with proper web documentation. It is our position now that disclosure, in fact, is going to happen this year, but it will begin with what we have said all along is the only natural way to begin this process of disclosure, namely with dead artifacts safely millions of miles away that we can kick around and discuss and play games with and theorize about without the presence of those nasty aliens that might be in our midst.
 
 [01:41:09] Art Bell:  
 Well, that would allow a non, what would be the right word, volatile reaction to the news. That's yeah.
@@ -1251,7 +1251,7 @@ In the good old days, and you and I are old enough to remember that there used t
 Right. That's well. There still is.
 
 [02:03:00] Richard C. Hoagland:  
-There still is, but mostly people, you know, maybe in Appalachia are listening, or out here in the desert, but certainly not in cities, because everything is almost wired now. But it used to be that you had to put up a coat hanger or a or a a TV antenna on your on your on your TV or up on the roof with big like like you know parallel bars.
+There still is, but mostly people, you know, maybe in Appalachia are listening, or out here in the desert, but certainly not in cities, because everything is almost wired now. But it used to be that you had to put up a coat hanger or a or a a TV antenna on your TV or up on the roof with big like like you know parallel bars.
 
 [02:03:18] Art Bell:  
 I think I object to that characterization. I still have an antenna like that here, and I use it every day.
@@ -2168,7 +2168,7 @@ Well, we have said from all along that the only reason that the covert group has
 Right.
 
 [02:51:39] Richard C. Hoagland:  
-And the covert guys are on the on the on the retreat. Okay.
+And the covert guys are on the retreat. Okay.
 
 [02:51:42] Art Bell:  
 Well, here is a clincher. If Mars Polar Lander were under active control by a covert group under X band communications, it would seem the spacecraft would not be listening to any UHF commands from Earth, or could easily be commanded to ignore any such commands. Under all scenarios, it seems that if covert control were assumed, it was subsequently lost, as indicated by the reversion to UHF communications. Unless the covert group is intentionally using UHF to mask more obvious communications, even though bandwidth is sacrificed.
@@ -2227,7 +2227,7 @@ They had to get it up there.
 Yes.
 
 [02:54:53] Richard C. Hoagland:  
-Our scenario is that they didn't lose the gyros when they claimed. You know, they just took it away from Goddard because Goddard is looking at radio signals from Hubble, and if it if it if it says it's broken, it doesn't mean it's broken. Remember, you're looking at a virtual reality world in a computer.
+Our scenario is that they didn't lose the gyros when they claimed. You know, they just took it away from Goddard because Goddard is looking at radio signals from Hubble, and if it says it's broken, it doesn't mean it's broken. Remember, you're looking at a virtual reality world in a computer.
 
 [02:55:08] Caller 5 (Dave):  
 Right.

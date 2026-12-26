@@ -1166,7 +1166,7 @@ As far as environmental problems, yeah, they're going to be a problem. They're g
 You said a hundred years. That's, that's not very long.
 
 [01:31:52] Caller 15 (Charlie):  
-Well, no, it's not very long. But people who say that people that say human existence is on the brink of being gone, I think I think they're out of line in saying that. I think human beings are going to be around for a while.
+Well, no, it's not very long. But people who say that people that say human existence is on the brink of being gone, I think they're out of line in saying that. I think human beings are going to be around for a while.
 
 [01:32:04] Art Bell:  
 Well, maybe they will. But maybe if they are, it will turn into your Mad Max scenario.
@@ -1184,7 +1184,7 @@ Well, yeah, you can you can discern the trend that society is deteriorating, but
 No, I'm not. Actually, you're wrong. I'm not talking about - as a matter of fact, I'm not ascribing, Charlie, and I really mean this. I'm not ascribing anything to it. I'm not saying it's biblical. I'm not saying it's religious. I'm not saying it's Armageddon. I'm not saying anything. I'm simply giving you an observation from having done this talk show for as long as I've done it, and I think it is an accurate observation.
 
 [01:33:08] Caller 15 (Charlie):  
-Think I think it's an observation, but I think the clarity there because I think most of the people who call into your talk show and talk about the end of the earth, they're talking about human extinction. They're not talking about society deteriorating. They're talking about humans being gone. And I think those people who say that are wrong. Now, as far as there being violence in the streets, riots, disorder, in a totally different society in a few years, yeah, it's possible. But I think it could go either way. Right now, I think we're right on the brink of going either way, and I think I think that's going to depend on a lot of factors.
+Think I think it's an observation, but I think the clarity there because I think most of the people who call into your talk show and talk about the end of the earth, they're talking about human extinction. They're not talking about society deteriorating. They're talking about humans being gone. And I think those people who say that are wrong. Now, as far as there being violence in the streets, riots, disorder, in a totally different society in a few years, yeah, it's possible. But I think it could go either way. Right now, I think we're right on the brink of going either way, and I think that's going to depend on a lot of factors.
 
 [01:33:41] Art Bell:  
 If it did turn into a Mad Max kind of world, Charlie, what would you do?

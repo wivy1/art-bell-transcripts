@@ -106,7 +106,7 @@ I can remember a few months back, he made a prediction. He expected a major quak
 That's correct. Didn't happen. But remember now, that depended on the cycle of four earthquakes that he predicted completing, and they did not complete, and so there will be more cycles throughout this year.
 
 [00:27:03] Caller 2 (Brett):  
-I see. Is he is he putting any time on the big quake on the west coast?
+I see. Is he putting any time on the big quake on the west coast?
 
 [00:27:09] Art Bell:  
 We will have him on again, and we will ask. Other than that, I can't tell you.
@@ -2433,7 +2433,7 @@ Say wait,
 Wait a minute. Who who attacked Bill Clinton? You mean you mean the Kenneth Starr? You mean the jury?
 
 [02:08:33] Caller 39 (Charlie Liberal):  
-Well, yeah, actually, Kenneth Kenneth Starr is a is a dogged extremist Republican, and I think it's the.
+Well, yeah, actually, Kenneth Kenneth Starr is a dogged extremist Republican, and I think it's the.
 
 [02:08:38] Art Bell:  
 No, no, no, no, no. Wait, wait. What about what about a jury of their peers in Arkansas? Everybody concerned on both sides.

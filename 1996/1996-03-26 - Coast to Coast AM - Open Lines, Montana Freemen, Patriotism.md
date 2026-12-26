@@ -2256,7 +2256,7 @@ Well, let's keep on point here. Let's keep on with the IRS issue.
 No, I don't like government, a lot of it. A little of it, yes.
 
 [02:20:48] Caller 24 (Bob):  
-So let me let me ask you this: If I walked over to you and I opened up a book and I read you the law, and it said, "Hey, listen, you don't have to pay taxes," what would you say about that law?
+So let me ask you this: If I walked over to you and I opened up a book and I read you the law, and it said, "Hey, listen, you don't have to pay taxes," what would you say about that law?
 
 [02:21:02] Caller 25 (Jim):  
 I would, I would say, boy, I hope that's right. Then I probably look a little further and go, whoop! This law over here precludes that one. Sorry.
@@ -2812,7 +2812,7 @@ Well, I think they've got the force of the government behind them, and we've all
 Do you equate what occurred in Texas with what is potentially brewing in Montana?
 
 [02:44:04] Caller 30 (Chuck):  
-I don't know. I don't know. All I know is they were murdered down in Texas, and what I do know is that no one answered for that, and there's still innocent people in jail, and I think that we've really got to make sure in this country that the people that we elect and hold power, regardless of where they are, and you know, that includes a president. If they break the law, they must answer to it also, or we live in a tyranny instead of instead of a republic.
+I don't know. I don't know. All I know is they were murdered down in Texas, and what I do know is that no one answered for that, and there's still innocent people in jail, and I think that we've really got to make sure in this country that the people that we elect and hold power, regardless of where they are, and you know, that includes a president. If they break the law, they must answer to it also, or we live in a tyranny instead of a republic.
 
 [02:44:36] Art Bell:  
 Listen, Chuck, we're out of time. The show is over, so Chuck from Del Mar, right, Chuck?

@@ -1055,7 +1055,7 @@ My myself, I've had some strange occurrences, and I'm not gonna go out and say I
 Yes.
 
 [01:12:29] Caller 15:  
-But I've had some occurrences where, for instance, I had a former girlfriend, and I'd go and see her at her house, and it got it got to the point that I couldn't even go over there at night because just to walk down the street that she lived on was just totally bizarre, and you know it was. It you could feel it. It was. It was weird. Maybe there was something there.
+But I've had some occurrences where, for instance, I had a former girlfriend, and I'd go and see her at her house, and it got to the point that I couldn't even go over there at night because just to walk down the street that she lived on was just totally bizarre, and you know it was. It you could feel it. It was. It was weird. Maybe there was something there.
 
 [01:12:56] Art Bell:  
 Maybe you were feeling guilty.
@@ -2702,7 +2702,7 @@ I'm in Texas.
 Texas. All right, Ray. What about that? Stanton Friedman, the physicist, has been looking into this for a long time. Have you had any contact with him at all?
 
 [02:36:14] Ray Santilli:  
-Yeah, we have had contact with Stanton. Stanton first approached us when news of the footage became public, and we have we have a situation where we have purposely, if you like, kept the footage away from the UFO community because of the problems in the problems that we've experienced in terms of tapes being copied and the internal arguments that go on in UFO community, and you know, you find one division of the UFO community are always fighting with you know with another division. And we thought that as far as our process is concerned, it would be best to bring in independent verification, people that are not interested in UFOs, people that are not interested in or have any sort of biased opinion on the subject of UFOs.
+Yeah, we have had contact with Stanton. Stanton first approached us when news of the footage became public, and we have a situation where we have purposely, if you like, kept the footage away from the UFO community because of the problems in the problems that we've experienced in terms of tapes being copied and the internal arguments that go on in UFO community, and you know, you find one division of the UFO community are always fighting with you know with another division. And we thought that as far as our process is concerned, it would be best to bring in independent verification, people that are not interested in UFOs, people that are not interested in or have any sort of biased opinion on the subject of UFOs.
 
 So, what we did for the for the for the for the purpose of verification, we have really gone to, as I said, outside independent sources, and that includes doctors, film experts, and so forth. So there's a great many people in the UFO community that have not seen the footage. However, we did have one screening in London on the fifth of May at the Museum of London for any UFO interested party that would like to come down.
 
@@ -3269,7 +3269,7 @@ Well, there you are. That's, I think, that's what convinced me on these, and I'm
 Well, I, I felt it was kind of, I don't know, anticlimactic. I guess I was hoping for something more, alien, more alien. Yeah, I mean, I just thought that the body itself looks. I mean, it's, it's, it's just like, I mean, there's, I mean, pardon, but no genitalia, no nipples or anything like that. I mean, and I mean they're aliens.
 
 [03:01:23] Art Bell:  
-Well, I know, but all right, sir. Thank you. But see, first of all, it's a female, so that was not obvious in the photograph. Second of all, I would think you would find that compelling the other way around. Shouldn't there be nipples? Should the eyes be that large? They're nearly double size. No, the ear is that small. No, six digits on each hand and each foot. I mean, give me a break. I found that I, my assessment of these photographs is that. Well, I guess I guess that's what makes the world go round.
+Well, I know, but all right, sir. Thank you. But see, first of all, it's a female, so that was not obvious in the photograph. Second of all, I would think you would find that compelling the other way around. Shouldn't there be nipples? Should the eyes be that large? They're nearly double size. No, the ear is that small. No, six digits on each hand and each foot. I mean, give me a break. I found that I, my assessment of these photographs is that. Well, I guess that's what makes the world go round.
 
 Everybody, it hits everybody a little differently. People in the UFO community, ufologists, had a certain expectation of what it should be. I think for those people, they've had a very hard time accepting the this film and these stills. I have not, and I don't know that I'm any more objective. Maybe I am a little more objective because I've always held myself a little bit out. You know, I'm not a total believer. I'm not a guy who says they are here. They're absolutely here. I know they are. I don't know that, but somehow in my mind, if they do exist, I always thought they might look just about like what I saw in that photo. We'll be back.
 

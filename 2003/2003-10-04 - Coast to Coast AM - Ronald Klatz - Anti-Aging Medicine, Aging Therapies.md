@@ -544,7 +544,7 @@ Yeah. And right now, that that research is being done specifically for cancer, b
 Yeah, I think that's what kills you. I once said that to you that that cancer is the only thing that reproduces endlessly itself while your other cells are going away. This thing is just wildly reproducing.
 
 [01:00:05] Ronald Klatz:  
-Right, and so what you want to do to stop cancer from reproducing is to is to put into the cancer by a vector like a virus or something into the cancer cell something that slows down the reproductive rate and telomerase and which is an enzyme that it anyway reprograms the telomeres within the cells of cancer. We can stop the cancer from growing and turns the cancer from being cancerous into being non-cancerous. So there's a lot of work being done with telomeres for cancer. That research also has some spinoff to aging or anti-aging medicine.
+Right, and so what you want to do to stop cancer from reproducing is to put into the cancer by a vector like a virus or something into the cancer cell something that slows down the reproductive rate and telomerase and which is an enzyme that it anyway reprograms the telomeres within the cells of cancer. We can stop the cancer from growing and turns the cancer from being cancerous into being non-cancerous. So there's a lot of work being done with telomeres for cancer. That research also has some spinoff to aging or anti-aging medicine.
 
 [01:00:46] Art Bell:  
 Well, that would only make sense since cancer is the out-of-control growth of cells. Once you understand that and/or control the growth of cells, then you control the growth of other cells.
@@ -576,7 +576,7 @@ But I think that we're going to. We can already do it in cell culture. Okay, we 
 Really.
 
 [01:02:05] Ronald Klatz:  
-Now, being able to do that in people is a is a different animal. We're talking about getting from the laboratory into humans. Maybe another 5 to 10 years,
+Now, being able to do that in people is a different animal. We're talking about getting from the laboratory into humans. Maybe another 5 to 10 years,
 
 [01:02:17] Art Bell:  
 But somebody's going to be a human experiment a lot sooner than that, right?
@@ -1666,7 +1666,7 @@ We don't. No, we're too busy trying to fight death.
 Oh well.
 
 [02:15:57] Ronald Klatz:  
-And when we have too much life on our hands, then you know, I guess we'll have other questions. Art, can I can I digress here for a second on another issue?
+And when we have too much life on our hands, then you know, I guess we'll have other questions. Art, can I digress here for a second on another issue?
 
 [02:16:05] Art Bell:  
 Of course.

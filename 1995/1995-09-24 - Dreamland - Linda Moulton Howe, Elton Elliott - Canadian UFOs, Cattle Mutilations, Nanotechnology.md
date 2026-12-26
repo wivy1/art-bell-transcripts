@@ -647,7 +647,7 @@ Curious, you know, do you consider this a devolution or evolution of humanity?
 Mm-hmm. Good question.
 
 [00:48:36] Elton Elliott:  
-Well, that's a very good question. A lot of it's going to depend upon what we do with this technology. Okay. Of I I think I think anything like this, like I said, that's this powerful, has the chance to be to be used by their ill gain or good gain.
+Well, that's a very good question. A lot of it's going to depend upon what we do with this technology. Okay. Of I I think I think anything like this, like I said, that's this powerful, has the chance to be used by their ill gain or good gain.
 
 [00:48:53] Caller 4:  
 Okay,
@@ -979,7 +979,7 @@ This. This is part of the. Let's look at it in a theoretical basis. This is part
 Well, today's weapon is still penicillin or some variant of penicillin. Is it not possible? We're always in a fight with viruses. New viruses. It seems like newer ones are coming along. They're penicillin-resistant, badder and badder and badder. Nanotechnology might be the eventual ultimate tool with regard to fighting them. Mightn't it?
 
 [01:11:53] Elton Elliott:  
-Oh, absolutely, absolutely, absolutely, positively. And that's, I mean, because these machines are going to be operating on, literally on those on those levels, if not smaller, and so consequently, it. It, I mean, remember for somebody to one time talked and said, "Well, how, you know, how are you going to necessarily lubricate some of these machines? Because after all, for them, a dollop of oil is an ocean."
+Oh, absolutely, absolutely, absolutely, positively. And that's, I mean, because these machines are going to be operating on, literally on those levels, if not smaller, and so consequently, it. It, I mean, remember for somebody to one time talked and said, "Well, how, you know, how are you going to necessarily lubricate some of these machines? Because after all, for them, a dollop of oil is an ocean."
 
 [01:12:17] Art Bell:  
 Yes.

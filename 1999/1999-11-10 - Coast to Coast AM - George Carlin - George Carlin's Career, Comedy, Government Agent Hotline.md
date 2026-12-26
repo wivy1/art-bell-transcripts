@@ -1771,7 +1771,7 @@ No, I I started to and
 He actually had a lot of good points. Well,
 
 [02:13:05] George Carlin:  
-Of course, you know, well, I happen to admire people like that. To tell you the truth, I know that the taking of human life to some people is not a good thing, but I don't think we've made human life very very valuable in this culture we've evolved and I think I think there's a place for people who decide to take lives in order to make a point. Well,
+Of course, you know, well, I happen to admire people like that. To tell you the truth, I know that the taking of human life to some people is not a good thing, but I don't think we've made human life very very valuable in this culture we've evolved and I think there's a place for people who decide to take lives in order to make a point. Well,
 
 [02:13:30] Art Bell:  
 There's a lot of that going on. I there was a guy on TV and I can't remember the special I saw, but it was a you know one of these LA gang members, and he looked right into the screen, and he said, "I don't give a damn whether I live or die."
@@ -2602,7 +2602,7 @@ Well, around the south side of Area 51, which I was really not allowed inside in
 Okay, yeah, that's where I was going next. And you said your family was threatened. Why?
 
 [03:00:01] Caller 14:  
-Because I took something from the female of the group. She, I was wearing a very large gold chain with a very large ankh that I that I had received as a heirloom passed down to me.
+Because I took something from the female of the group. She, I was wearing a very large gold chain with a very large ankh that I had received as a heirloom passed down to me.
 
 [03:00:15] Art Bell:  
 Right.
