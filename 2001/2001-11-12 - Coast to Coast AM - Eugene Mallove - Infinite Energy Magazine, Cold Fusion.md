@@ -1008,7 +1008,7 @@ And you're not talking about the ether that they put us to sleep with.
 Not that ether. Not the chemical ether that they put us to sleep with before surgery. The ether that all physicists in the 19th century firmly believed had to be there as the conveying medium of light. How does light get from the stars? Does it go through a vacuum? Well, that's what current physicists say happens, and they're wrong. We took a very, very serious detour in physics in the 20th century with the advent and the apparent success-I say apparent, apparent success-of Einstein's theories of relativity. We've devoted three issues of our magazine recently to the fact that many critics of those theories have been voices in the wilderness, but now it turns out that not only was this an important physics issue in a theoretical sense that there is an ether, but it turns out that technologically, the ether will be even more important in the long run than cold fusion itself.
 
 [01:51:22] George Noory:  
-It sounds like it sounds like Doctor Mallove that you're always on the cutting edge of controversy.
+It sounds like Doctor Mallove that you're always on the cutting edge of controversy.
 
 [01:51:29] Eugene Mallove:  
 Well, I suppose my friends would say that's a good thing, and my enemies would say that proves he's absolutely stark raving mad.

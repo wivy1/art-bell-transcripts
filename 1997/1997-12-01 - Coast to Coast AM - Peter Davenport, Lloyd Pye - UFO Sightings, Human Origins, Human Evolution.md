@@ -1580,7 +1580,7 @@ Sure. Three-page maximum. Otherwise, it doesn't print out. Very important to kno
 Eight four nine.
 
 [02:47:45] Art Bell:  
-And it's very important. My fax machine digests the number of pages, and if it's in excess of three, including the cover, if you send one, what a waste! Cover pages are. It won't print it out. So hold it to three max. And if you want to send me want to send me email, I'm meant to get this out. It's `artbell@aol.com`. A-R-T-B-E-L-L at `aol.com`. Okay.
+And it's very important. My fax machine digests the number of pages, and if it's in excess of three, including the cover, if you send one, what a waste! Cover pages are. It won't print it out. So hold it to three max. And if you want to send me email, I'm meant to get this out. It's `artbell@aol.com`. A-R-T-B-E-L-L at `aol.com`. Okay.
 
 [02:48:10] Caller 15 (James):  
 Okay. Okay. Thank you. Yeah, I was asking because I have four ideas for free energy devices.

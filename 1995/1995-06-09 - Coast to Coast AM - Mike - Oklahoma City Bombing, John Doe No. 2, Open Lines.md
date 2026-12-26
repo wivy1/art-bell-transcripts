@@ -1770,7 +1770,7 @@ Right.
 Well, in my surveillance video, I have a perfect left-side profile of this number two lookalike, and if you superimpose one image- if you superimpose the still shot from the video to the composite drawing as Jayna has done, it is, it is, it is eerie. The outline, the nose, the brow, and if you recall on the profile, if you look at John Doe No. 2's ears, they're kind of slanted and lower to the left.
 
 [02:06:43] Art Bell:  
-Oh, almost the way, almost the way Alfred Hitchcock used to walk into the shadow of his own image.
+Oh, almost the way Alfred Hitchcock used to walk into the shadow of his own image.
 
 [02:06:48] Mike:  
 Right. Right, and, and he has offset ears- are, are odd on the composite. Is- it is an eerie, eerie likeness.

@@ -2129,7 +2129,7 @@ Self awareness.
 Self awareness. That's right.
 
 [02:35:53] John Milor:  
-Yes, I have a chapter devoted to artificial intelligence, and when you read in Revelation 13:11-18, you find this beast, this being, whatever it is, evil, demands of humanity to create another being that is a sentient life form. So you're talking about a living being that is alive, that is man-made. To me, that is artificial intelligence. And what does this being do as soon as it as soon as it is in place? It establishes world dominating power, establishes a global economic system, something that I think the internet is geared right up for, and then there's a mark that it establishes like a global tracking system. Yeah. In order to integrate people into this
+Yes, I have a chapter devoted to artificial intelligence, and when you read in Revelation 13:11-18, you find this beast, this being, whatever it is, evil, demands of humanity to create another being that is a sentient life form. So you're talking about a living being that is alive, that is man-made. To me, that is artificial intelligence. And what does this being do as soon as it is in place? It establishes world dominating power, establishes a global economic system, something that I think the internet is geared right up for, and then there's a mark that it establishes like a global tracking system. Yeah. In order to integrate people into this
 
 [02:36:49] Art Bell:  
 Coming up on that now, you know.

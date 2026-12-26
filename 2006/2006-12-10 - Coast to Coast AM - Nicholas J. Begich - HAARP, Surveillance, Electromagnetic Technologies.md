@@ -35,7 +35,7 @@ I've not
 Heard of it.
 
 [00:22:03] Caller 1 (Chris):  
-Yeah, I got it from it's on everything two the number two dot com, and it's called and it's called Siberian Hell, and basically it says a very popular urban myth according to a dossier, belonging to the KGB, faxed to the secret services, D11 branch in Whitehall, London. The following incident took place in Siberia in 1989, prior to the collapse of the Soviet Union.
+Yeah, I got it from it's on everything two the number two dot com, and it's called Siberian Hell, and basically it says a very popular urban myth according to a dossier, belonging to the KGB, faxed to the secret services, D11 branch in Whitehall, London. The following incident took place in Siberia in 1989, prior to the collapse of the Soviet Union.
 
 [00:22:31] Art Bell:  
 Okay,
