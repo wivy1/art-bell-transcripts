@@ -587,13 +587,19 @@ Well, good morning. It's great to be here. Whitley Strieber is my guest, author 
 Hard to know what's going on in that respect.
 
 [01:10:40] Art Bell:  
-All right, Whitley Strieber is our guest. There he is. There's his voice. He's in San Antonio, Texas, and now we're going to bring on two people. We're going to bring on Marla Hendricks and Jamie Eager. I believe that's correct. Is that correct, Whitley? Yes. And they're located both in where? Are they in Glenrock? They're in Glenrock.
+All right, Whitley Strieber is our guest. There he is. There's his voice. He's in San Antonio, Texas, and now we're going to bring on two people. We're going to bring on Marla Hendricks and Jamie Eager. I believe that's correct. Is that correct, Whitley?
+
+[01:10:57] Whitley Strieber:  
+Yes.
+
+[01:10:58] Art Bell:  
+And they're located both in where? Are they in Glenrock?
 
 [01:11:04] Whitley Strieber:  
-Yeah. Glenrock.
+They're in Glenrock, yeah.
 
 [01:11:04] Art Bell:  
-All right. Here they are. Let's see if we've got them. Marla, are you there?
+Glenrock. All right. Here they are. Let's see if we've got them. Marla, are you there?
 
 [01:11:09] Marla Hendricks:  
 Hello. Yes.
@@ -814,17 +820,32 @@ It's about 90 seconds.
 [01:27:52] Art Bell:  
 About 90 seconds in total.
 
+[01:27:54] Whitley Strieber:  
+Yes.
+
 [01:27:54] Marla Hendricks:  
-And you can hear each of us talking and saying, "Oh gosh, it's just beautiful," you know, because of the colors and everything. Right. And not one of us remember videotaping.
+And you can hear each of us talking and saying, "Oh gosh-"
+
+[01:27:56] Whitley Strieber:  
+Right.
+
+[01:27:57] Marla Hendricks:  
+"It's just beautiful," you know, because of the colors and everything.
+
+[01:27:59] Whitley Strieber:  
+Right.
+
+[01:28:00] Marla Hendricks:  
+And not one of us remember videotaping.
 
 [01:28:02] Art Bell:  
-All right, I want to finish this up. We're at the top of the hour, so everybody hold tight through the break, and we will be back. And we've got Marla Hendricks, Jamie Eager, both Glenrock people. As the saga of Glenrock continues, we'll finish up in a moment. My guest throughout the night tonight is Whitley Strieber, and you will hear his story and the story of implants. Roger Leir, Dr. Roger Leir, who's been a pioneer implant surgeon, is going to be our guest shortly.
+All right, I want to finish this up. We're at the top of the hour, so everybody hold tight through the break, and we will be back. And we've got Marla Hendricks, Jamie Eager, both Glenrock people. As the saga of Glenrock continues, we'll finish up in a moment. My guest throughout the night tonight is Whitley Strieber, and you will hear his story and the story of implants. Roger Leir, Dr. Roger Leir, who's been a pioneer implant surgeon, is going to be our guest shortly. I'm Art Bell. This is Coast to Coast AM.
 
 [01:29:39] Ross Mitchell (recording):  
 To talk with Art Bell on Coast to Coast AM from outside the U.S., first dial your access numbers to the U.S.A. Then dial 1-800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [01:29:51] Art Bell:  
-It is, and by the way, we're about to consummate a deal with Talk Radio in England, and portions of this program every night then will be on the air all over England and Wales and Northern Ireland, and that's coming up shortly as we sort of edge toward a more international kind of grasp. Isn't that intriguing? I'm looking forward to it. Good morning, everybody. My guest is Whitley Strieber, and we have been discussing the Glenrock people. Darren Young, first, Marla Hendricks, and Jamie Eager, both still with us, who have missing time. They saw a UFO. As a matter of fact, during the missing time, they videotaped a UFO. That's right. During missing time, they videotaped a UFO. We have a still photograph of that UFO and the unusual cloud formation they've been talking about, along with their reports of missing time, we're going to finish up with that in a moment. Then we're going to turn our attention toward implants. As you know, Whitley Strieber has one in his ear. Hundreds, thousands, tens of thousands, hundreds of thousands of Americans, or maybe more, may also have implants. Dr. Roger Leir is probably the pioneer implant surgeon in the U.S. We'll be talking to Dr. Leir shortly. And Marla Hendricks and Jamie Eager, welcome back. All we didn't get finished properly, so let us do that now. Missing time, and here you videotape during the missing time. We've got a photograph, a still photograph, which does not do justice to a moving UFO, but it is on the website at `www.artbell.com`. Go take a look. Whitley, is there anything else we should be asking these young ladies?
+It is, and by the way, we're about to consummate a deal with Talk Radio in England, and portions of this program every night then will be on the air all over England and Wales and Northern Ireland, and that's coming up shortly as we sort of edge toward a more international kind of grasp. Isn't that intriguing? I'm looking forward to it. Good morning, everybody. My guest is Whitley Strieber, and we have been discussing the Glenrock people. Darren Young, first, Marla Hendricks, and Jamie Eager, both still with us, who have missing time. They saw a UFO. As a matter of fact, during the missing time, they videotaped a UFO. That's right. During missing time, they videotaped a UFO. We have a still photograph of that UFO and the unusual cloud formation they've been talking about, along with their reports of missing time, we're going to finish up with that in a moment. Then we're going to turn our attention toward implants. As you know, Whitley Strieber has one in his ear. Hundreds, thousands, tens of thousands, hundreds of thousands of Americans, or maybe more, may also have implants. Dr. Roger Leir is probably the pioneer implant surgeon in the U.S. We'll be talking to Dr. Leir shortly. And Marla Hendricks and Jamie Eager, welcome back, all. We didn't get finished properly, so let us do that now. Missing time, and here you videotape during the missing time. We've got a photograph, a still photograph, which does not do justice to a moving UFO, but it is on the website at `www.artbell.com`. Go take a look. Whitley, is there anything else we should be asking these young ladies?
 
 [01:31:47] Whitley Strieber:  
 Well, I think they've done a very good job of giving us a picture of what was going on there. There's, I don't believe there's any. There's so much more to the Glenrock story. We could go on all night, but I believe that perhaps the place to leave this is with the audio from the from this videotape, which I can play for you, and I could I'll play just the first part of it and then pause it and speak about it for a moment and then we'll go on to the end where Marla feels that it is her mother speaking in these last few moments and I think Marla if I'm not correct you think that you have an idea of what she may be saying although from what we're hearing down here on the tape we have on some pretty good equipment it's not English so we just have to wait and find out exactly what it is but you did tell me Marla I believe that you think she's saying something at that point right

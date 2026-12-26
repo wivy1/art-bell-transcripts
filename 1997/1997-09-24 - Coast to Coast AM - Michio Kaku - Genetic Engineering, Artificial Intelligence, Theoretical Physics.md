@@ -1937,7 +1937,7 @@ It's calmed down completely.
 That's good to hear. Well, anyway, do you have a question?
 
 [02:51:37] Caller 9:  
-Yes, for Mr. Okaku, for Dr. Okaku. I know that in the center of our galaxy there is a black hole. From Scientific American, I read it. That is true. How is the truth? Thank you very much.
+Yes, for Mr. Okaku, for Dr. Okaku. I know that in the center of our galaxy there is a black hole. From Scientific American, I read it. That is true? How is the truth? Thank you very much, Art.
 
 [02:51:54] Art Bell:  
 All right. He's saying, is it true? First, there is a black hole in the center of our galaxy.

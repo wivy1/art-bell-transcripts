@@ -425,7 +425,13 @@ I'm Josephine. And once more. I'm Josephine. I mean, you know, it pretty well sp
 Just give it to me one more time at regular speed, please. I know, I'm always causing you trouble.
 
 [00:30:46] David John Oates:  
-That's fine. I would have to pull the next file up. I know. Here we go. Okay. And once more, who's the person who knows? And it's okay. Speaks for itself. Okay, okay. And here we have John Ramsey committing his life to finding the killer of the of his daughter. And we're just loading this one up right now. And they'll play another one on John after this that will really chill you to the bone.
+That's fine. I would have to pull the next file up. I know. Here we go. Okay. And once more, who's the person who knows? And it's okay. Speaks for itself.
+
+[00:31:00] Art Bell:  
+Okey-dokey.
+
+[00:31:01] David John Oates:  
+And here we have John Ramsey committing his life to finding the killer of the of his daughter. And we're just loading this one up right now. And I'll play another one on John after this that will really chill you to the bone.
 
 [00:31:19] Unknown Speaker 1 (recording):  
 Mr. Mrs. Ramsey, what do you want to say to the killer of your daughter?
@@ -452,7 +458,7 @@ That link will take you to the brand new site, which Keith Rowland has spent man
 All right, there you are.
 
 [00:32:56] David John Oates:  
-There's hundreds of reversals on that. Let's look at just one more on John Ramsay. This is really a very chilling reversal. He's talking about the outgoing of support that he's received, and just prior to this, which I don't have in this clip, but he talks about a letter that he received from a little girl and how he's been corresponding with the little girl. And then he continues on and says this:
+There's hundreds of reversals on that. Let's look at just one more on John Ramsey. This is really a very chilling reversal. He's talking about the outgoing of support that he's received, and just prior to this, which I don't have in this clip, but he talks about a letter that he received from a little girl and how he's been corresponding with the little girl. And then he continues on and says this:
 
 [00:33:23] John Ramsey (recording):  
 It's been wonderful. So we've come out of this perhaps differently than you would expect in believing that there really is a lot of goodness in the world, and that's been a an outcome that I think we certainly didn't wouldn't have anticipated with this kind of tragedy.

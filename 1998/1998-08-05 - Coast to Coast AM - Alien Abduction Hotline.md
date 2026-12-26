@@ -2056,7 +2056,7 @@ Hold on, hold on. Yes, stay right there. We'll be right back.
 The news now from KOMO News Talk 1000 KOMO, Seattle's news, traffic, and weather station.
 
 [02:40:12] Dorothy McIntyre:  
-From ABC News. I'm Dorothy MacIntyre. Iraq says it has stopped the UN inspection team from looking for banned weapons. ABC's John Cooley says it appears Iraqi President Saddam Hussein is trying to take the hard edge off the current crisis.
+From ABC News. I'm Dorothy McIntyre. Iraq says it has stopped the UN inspection team from looking for banned weapons. ABC's John Cooley says it appears Iraqi President Saddam Hussein is trying to take the hard edge off the current crisis.
 
 [02:40:23] John Cooley:  
 Saddam does not want to antagonize his friends in the United Nations, such as France and Russia, and break off all relations with the UN, so he can say that by allowing the long-term monitoring to continue, he's simply suspending the objectionable work, which he says is American-dominated, of the short-term inspectors.

@@ -2183,7 +2183,7 @@ Oh boy, I screwed that one up, but good.
 Yeah.
 
 [02:15:19] Art Bell:  
-Say it again for me,
+Say it again for me, Dick.
 
 [02:15:20] Dick Allgire:  
 Allgire.
@@ -2204,7 +2204,7 @@ Yeah, the ABC affiliate.
 The ABC affiliate.
 
 [02:15:37] Dick Allgire:  
-All right. Before we get to that story, real quick, I've got to tell you something. Your show has really changed my life and opened up my consciousness so much. I used to driving home after the news have my radio tuned to the news station. I'd listen to it coming in, so I could be up on the news before I got to work.
+Art, before we get to that story, real quick, I've got to tell you something, that your show has really changed my life and opened up my consciousness so much. I used to driving home after the news have my radio tuned to the news station. I'd listen to it coming in, so I could be up on the news before I got to work.
 
 [02:15:55] Art Bell:  
 Sure.
