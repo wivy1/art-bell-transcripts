@@ -250,7 +250,7 @@ Yeah, you may be right. One other thing. Now, I don't know how feminism began. I
 It was Gloria Steinem. Yeah.
 
 [00:40:05] Art Bell:  
-Gloria Steinem. What beautiful woman! But you know, she still is. Yeah, she is. And but something happened to most of the women in the feminist movement. And I don't care how much trouble I get in. But frankly, when I look at them, this is just my opinion, and I see them interviewed on television. What I see mostly is a whole bunch of not very good looking women who look, frankly, kind of butch?
+Gloria Steinem. What beautiful woman! But you know, she still is. Yeah, she is. And but something happened to most of the women in the feminist movement. And I don't care how much trouble I get in. But frankly, when I look at them, this is just my opinion, and I see them interviewed on television. What I see mostly is a whole bunch of not very good-looking women who look, frankly, kind of butch?
 
 [00:40:32] Rosalie Osias:  
 Yes, I agree, and I don't know they are.

@@ -1880,7 +1880,7 @@ For these things specifically to threaten the leadership of North Korea, which i
 There are those, Professor, who say that President Reagan's threat of Star Wars brought down communism. Or, you know, that's unfair, I guess. Was a was at least a fairly large factor in the final collapse. You buy? Do you buy into that?
 
 [02:22:49] Michio Kaku:  
-Well, Ronald Reagan was once interviewed by a journalist who asked him a question. You know, spending Russia into a depression-that's always been the right wing strategy. Spending Russia into depression. We build a bomb. They build a bomb.
+Well, Ronald Reagan was once interviewed by a journalist who asked him a question. You know, spending Russia into a depression-that's always been the right-wing strategy. Spending Russia into depression. We build a bomb. They build a bomb.
 
 [02:23:00] Art Bell:  
 Yes.
@@ -1922,7 +1922,7 @@ And they lack that. In fact, it got worse because they built so many bombs to ca
 Sure.
 
 [02:25:32] Michio Kaku:  
-And that was the right wing strategy to lure the Russians to take potato off the dinner tables and to build weapons like the SS-18, the SS-20, to match the MX.
+And that was the right-wing strategy to lure the Russians to take potato off the dinner tables and to build weapons like the SS-18, the SS-20, to match the MX.
 
 [02:25:44] Art Bell:  
 Well, that's why I kind of asked you: Do you think Star Wars was the final trumping hand and the straw that broke the commies' back?

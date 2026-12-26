@@ -392,7 +392,7 @@ So it is said.
 The purpose of war, of course, is to slowly destroy national sovereignty. There's many, many tactics, of course, using the environmental movement to destroy property rights, to undermine national sovereignty with, you know, the Bosnia and the Iraq wars, et cetera. But nothing is really going to undo national sovereignty except a horrendous nuclear war that'll make people cry out to destroy all nuclear weapons or all possibilities of war, and that will be through the offerings that the New World Order has set up in the wake of
 
 [00:31:39] Art Bell:  
-You know, earlier in the program, you complained about right wing elements that almost want the Y2K program or a date to be the disaster that many describe it to be. They want it, you say. But when you say the kinds of things you said in the last half hour, it you realize it makes you sound like you're in the right wing that you talk about. Is that an unfair characterization?
+You know, earlier in the program, you complained about right-wing elements that almost want the Y2K program or a date to be the disaster that many describe it to be. They want it, you say. But when you say the kinds of things you said in the last half hour, it you realize it makes you sound like you're in the right wing that you talk about. Is that an unfair characterization?
 
 [00:32:08] Joel Skousen:  
 Not at all. I'm a conservative of liberty. I'm against tyranny, and that's why I'm sounding the warning about what this conspiracy is trying to pull on us.
@@ -839,7 +839,7 @@ The military, our military has a lot of old computer gear which is not going to 
 Well, the weapon systems, like in the tactical fighters, how is that going to be affected? Are they going to be operational?
 
 [01:08:33] Joel Skousen:  
-A great deal of the actual tactical computer data interchange systems will be operational. The problem is the major date-oriented software that controls from AWACS airplanes and from the ground stations may put some glitches in it. It isn't that the total system is going to go down, but it only takes one or two major overhead systems to cause it to be inaccurate. It's very date sensitive in terms of the what's called real time data transfer.
+A great deal of the actual tactical computer data interchange systems will be operational. The problem is the major date-oriented software that controls from AWACS airplanes and from the ground stations may put some glitches in it. It isn't that the total system is going to go down, but it only takes one or two major overhead systems to cause it to be inaccurate. It's very date sensitive in terms of the what's called real-time data transfer.
 
 [01:09:07] Art Bell:  
 All right. East of the Rockies, you're on the air with Joel Skousen. Hi.
@@ -1466,7 +1466,7 @@ And our military knows that. That's why there was a lot of protest from higher m
 What do you think can be done about that?
 
 [01:49:36] Art Bell:  
-Yeah, I don't. That's a good question. What can be done? Listen, Keith has already done it, folks. So you know, I started out this evening thinking you were a right wing alarmist, kind of crazy, Joel, and I'm ending the evening, sadly agreeing because the proof is in front of my eyes now. Look, folks, you go to my website right now. You go to my website without fail. Just click on Clinton Issues New Guidelines on U.S. Nuclear Weapons Doctrine, and print it out, and read the appropriate remarks by Bell, and pass it around, and be sure everybody knows about it. So, so Joel, you finally scared the hell out of me here.
+Yeah, I don't. That's a good question. What can be done? Listen, Keith has already done it, folks. So you know, I started out this evening thinking you were a right-wing alarmist, kind of crazy, Joel, and I'm ending the evening, sadly agreeing because the proof is in front of my eyes now. Look, folks, you go to my website right now. You go to my website without fail. Just click on Clinton Issues New Guidelines on U.S. Nuclear Weapons Doctrine, and print it out, and read the appropriate remarks by Bell, and pass it around, and be sure everybody knows about it. So, so Joel, you finally scared the hell out of me here.
 
 [01:50:30] Joel Skousen:  
 Well, I wish a lot of people could get scared because frankly, I'm really worried that we're falling asleep, and it doesn't help to have a Republican Congress controlled by a person who really

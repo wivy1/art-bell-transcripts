@@ -2413,7 +2413,7 @@ Hi. First of all, I can't believe I got through. I've been listening to you for 
 Thank you.
 
 [02:09:46] Caller 12:  
-Actually, I have a suggestion. When I grew up doing something we called sitting in our family, where we actually had real time conversations with spirits, and it was supposed to be that my grandmother had she possessed this energy, as they would refer to it, and they told us in the circle, that's what we called it, the circle, that if you had water present, it helped give them the ability to speak.
+Actually, I have a suggestion. When I grew up doing something we called sitting in our family, where we actually had real-time conversations with spirits, and it was supposed to be that my grandmother had she possessed this energy, as they would refer to it, and they told us in the circle, that's what we called it, the circle, that if you had water present, it helped give them the ability to speak.
 
 [02:10:15] Art Bell:  
 That if you, I'm sorry, if you want,

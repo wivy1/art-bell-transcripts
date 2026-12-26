@@ -187,7 +187,7 @@ Hello. Yeah, talking about propaganda and propagandizing population on different
 You bet.
 
 [00:30:15] Caller 3:  
-And I notice spinmeisters, naysayers, propagandists with extremist views. For example, there are some people that are certainly not conservative. Not conservative. Instead, they're a right wing nutcase, and it's a real difference, and it's an embarrassment to a good conservative who would have moral absolutes. Now, extremists, they seem to think that the ends justify the means. They'll lie, tell one-sided stories. Don't want to look at both views. A guy like Rush Limbaugh would be a good example. Now, some people call him an entertainer. To that, I say,
+And I notice spinmeisters, naysayers, propagandists with extremist views. For example, there are some people that are certainly not conservative. Not conservative. Instead, they're a right-wing nutcase, and it's a real difference, and it's an embarrassment to a good conservative who would have moral absolutes. Now, extremists, they seem to think that the ends justify the means. They'll lie, tell one-sided stories. Don't want to look at both views. A guy like Rush Limbaugh would be a good example. Now, some people call him an entertainer. To that, I say,
 
 [00:30:56] Art Bell:  
 Well, he is.
@@ -238,7 +238,7 @@ Sir. If you don't like it, don't listen.
 Well, yeah, that's an example of propagandizing. He's a good propagandist.
 
 [00:32:01] Art Bell:  
-No propaganda. That's him. Look here now. Listen to me. Listen to me. Propaganda would be information that is not true. That's contained. That contends to be true. To be news, for example, let's say you're listening to a newscast and you get something that's clearly right or left wing to the extreme and crosses the boundary between news and opinion. Then, baby, you're getting propagandized. But if you listen to a talk show host, you're you when you turn on your radio, you're inviting in opinions. Rush doesn't hide that he has a particular point of view. It's a right wing point of view, and he doesn't mind telling you so. So he's upfront about it. If you don't like that, tune to something else. The truth will come to you when you examine enough outlets, sir. I guarantee it. So spend less time raging about how unhappy you are about Rush and tune into something else. West of the Rockies, you're on the air. Hello.
+No propaganda. That's him. Look here now. Listen to me. Listen to me. Propaganda would be information that is not true. That's contained. That contends to be true. To be news, for example, let's say you're listening to a newscast and you get something that's clearly right or left wing to the extreme and crosses the boundary between news and opinion. Then, baby, you're getting propagandized. But if you listen to a talk show host, you're you when you turn on your radio, you're inviting in opinions. Rush doesn't hide that he has a particular point of view. It's a right-wing point of view, and he doesn't mind telling you so. So he's upfront about it. If you don't like that, tune to something else. The truth will come to you when you examine enough outlets, sir. I guarantee it. So spend less time raging about how unhappy you are about Rush and tune into something else. West of the Rockies, you're on the air. Hello.
 
 [00:33:05] Caller 4:  
 Good evening, Art. I hope this cell phone connection is adequate.

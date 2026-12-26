@@ -1178,7 +1178,7 @@ But it underscores how relatively few stations we need to cover the entire conti
 An interesting Fast Blast actually inquires whether, for example, you might utilize the kind of processing capability that SETI at Home, utilizes. In other words, to get so much processing capability, you farm it out.
 
 [02:23:39] Peter Davenport:  
-Yes, that is a possibility. In fact, I just responded to perhaps the same source of that query. It is a very, very good idea. But what we would like to be able to do is process the information coming into our antennas on a real time basis, so that when something streaks across the sky, we are looking at it right away on our instrumentation. We don't have to farm it out to 100 people who are on vacation with computers, having to wait for them to get back from vacation to return the processed data.
+Yes, that is a possibility. In fact, I just responded to perhaps the same source of that query. It is a very, very good idea. But what we would like to be able to do is process the information coming into our antennas on a real-time basis, so that when something streaks across the sky, we are looking at it right away on our instrumentation. We don't have to farm it out to 100 people who are on vacation with computers, having to wait for them to get back from vacation to return the processed data.
 
 [02:24:12] Art Bell:  
 Gotcha.

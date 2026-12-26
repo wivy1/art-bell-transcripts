@@ -840,7 +840,7 @@ You know, I don't know necessarily why it's so intense, and it is so angry. I me
 Yes.
 
 [01:56:58] Ben Chertoff:  
-Of the government, and what I found fascinating, though, is that it was from not only you know that a lot of the we got picked up by a couple of blogs when this came out, Instapundit linked to us, and a lot of the sort of right wing blogosphere, so to speak, made the point that this is the loony left, you know, that was making all these claims. And when you actually look at it and you see who's making them, it is you know very loud on the sort of far, far left wing of the political spectrum, but also on the far right wing.
+Of the government, and what I found fascinating, though, is that it was from not only you know that a lot of the we got picked up by a couple of blogs when this came out, Instapundit linked to us, and a lot of the sort of right-wing blogosphere, so to speak, made the point that this is the loony left, you know, that was making all these claims. And when you actually look at it and you see who's making them, it is you know very loud on the sort of far, far left wing of the political spectrum, but also on the far right wing.
 
 [01:57:33] Art Bell:  
 Isn't that interesting?

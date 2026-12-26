@@ -2493,7 +2493,7 @@ There won't be talk radio if he comes up with the fairness doctrine. It will eli
 Well, look, it would certainly threaten talk radio, depending on how it was applied. But I think clearly, if you listen to the president yesterday, we can understand how it would be applied.
 
 [02:40:43] Caller 34:  
-But I don't want you to take me the wrong way. I mean, I'm not some right wing gun nut. I voted for Clinton.
+But I don't want you to take me the wrong way. I mean, I'm not some right-wing gun nut. I voted for Clinton.
 
 [02:40:49] Art Bell:  
 Oh,

@@ -2591,7 +2591,7 @@ That's right.
 I would. I mean, I would if somebody were to describe to me the hell they were living in, or existing in, or eternally spending time in. I would. I would very much like to hear that. I'd. I'd like to know, wouldn't you?
 
 [03:16:53] Gary E. Schwartz:  
-Yes, but you're a very open minded person, Art, and you have a very inquisitive mind.
+Yes, but you're a very open-minded person, Art, and you have a very inquisitive mind.
 
 [03:16:59] Art Bell:  
 Ah, perhaps too inquisitive. First-time caller line. You're on the air with Dr. Schwartz. Hi.

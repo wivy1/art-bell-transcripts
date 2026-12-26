@@ -549,7 +549,7 @@ To a point, I guess, but you know, I really, I'm thinking now. I'm going along w
 Do you think that more times than not you're engaging in a conversation with a spirit, or that a spirit is responding to something you have said, or do you think you're just sort of listening in on what's happening somewhere else?
 
 [00:54:02] Brendan Cook:  
-I think the majority of the time they we're there's actually some very small form of conversation. Obviously, and you know we've gone over this with you through the years, trying to build up a conversation with these entities, whether it was using a real time recorder or you know just being utterly silent when we ask a question and finding you know trying to hear a response.
+I think the majority of the time they we're there's actually some very small form of conversation. Obviously, and you know we've gone over this with you through the years, trying to build up a conversation with these entities, whether it was using a real-time recorder or you know just being utterly silent when we ask a question and finding you know trying to hear a response.
 
 [00:54:26] Art Bell:  
 Yes.

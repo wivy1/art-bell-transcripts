@@ -764,7 +764,7 @@ Yes, they, you know, they've gotten samples from cadavers of star visitors in cr
 Yeah, I'm not a geneticist, but I mean, would a geneticist, in your view, be able to look at a hybrid's genetic makeup and say, "Aha!" Would it stand out like that? You're saying no, that it's more layered.
 
 [00:54:01] Richard Boylan:  
-Not a geneticist either, but my inference from talking to Dr. Wolf, who's done these kinds of side by side studies, is that there's only a few places on a few genes where the deviations occur, and we know now that it doesn't take but a few changes or differences in certain parts of genes to make some profound differences in the way person looks and operates.
+Not a geneticist either, but my inference from talking to Dr. Wolf, who's done these kinds of side-by-side studies, is that there's only a few places on a few genes where the deviations occur, and we know now that it doesn't take but a few changes or differences in certain parts of genes to make some profound differences in the way person looks and operates.
 
 [00:54:27] Art Bell:  
 I'm told we're just that close to what gorillas, I guess.
@@ -782,7 +782,7 @@ Chimps were about, I think, 98%.
 98%,
 
 [00:54:37] Richard Boylan:  
-And dolphins do very high level too, which is another story we'll get into maybe during our time, but without that classified extraterrestrial genome information, the civilian labs out in the open can't make those side by side analyses.
+And dolphins do very high level too, which is another story we'll get into maybe during our time, but without that classified extraterrestrial genome information, the civilian labs out in the open can't make those side-by-side analyses.
 
 [00:54:56] Art Bell:  
 Okay, I is there any? Do you have any indication, any idea of? I mean, we talk about Indigo Children, Star Children, and that's been going on. That talk has been going on for years. Presumably, the process has been going on for years. So we might have some Star Adults by now, or even more. Do you know where we are with that?

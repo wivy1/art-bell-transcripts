@@ -142,7 +142,7 @@ Huh. All right, I can accept that. Is it worth trying to understand dreams in ge
 Is it too much?
 
 [00:14:32] Art Bell:  
-Well, I worked for an interesting lady for 10 years in Las Vegas, and I loved her to death. Claire was her name, but she used to beat up on me all the time. I don't mean physically, but you know, psychologically. Because, well, frankly, I'll tell you, she worked for a radio station that was a right wing kind of preachy thing to people, right? Right wing politics, except for me. And I was talking about UFOs. So she used to beat up on me for that, even though I had the highest ratings of all. But she beat up on me about that, and I've had a lot of dreams about that.
+Well, I worked for an interesting lady for 10 years in Las Vegas, and I loved her to death. Claire was her name, but she used to beat up on me all the time. I don't mean physically, but you know, psychologically. Because, well, frankly, I'll tell you, she worked for a radio station that was a right wing kind of preachy thing to people, right? Right-wing politics, except for me. And I was talking about UFOs. So she used to beat up on me for that, even though I had the highest ratings of all. But she beat up on me about that, and I've had a lot of dreams about that.
 
 [00:15:12] Gillian Holloway:  
 Oh, that's interesting.

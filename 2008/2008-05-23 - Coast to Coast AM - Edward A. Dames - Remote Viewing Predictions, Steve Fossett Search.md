@@ -498,7 +498,7 @@ Gold, dollars.
 And now, do appear to be coming true now. For a lot of years, you were criticized for those because I think Ed, when you say something, people expect it the next day or the next week or the next month or a year at the most, and when it doesn't happen, well, you know, they're all over you.
 
 [01:03:34] Edward A. Dames:  
-Yeah, I'm not in the prediction business anymore because it's all here now. So we're we all of our operations now are just real time intelligence, and we have a couple of fun ones left. For instance, I have not forgotten my promise to you to bring you some gold, and we have field teams now that are in our intelligence, our remote viewing intelligence, and our precision work directs our field teams to go to expose the gold targets. So you'll be happy to know that.
+Yeah, I'm not in the prediction business anymore because it's all here now. So we're we all of our operations now are just real-time intelligence, and we have a couple of fun ones left. For instance, I have not forgotten my promise to you to bring you some gold, and we have field teams now that are in our intelligence, our remote viewing intelligence, and our precision work directs our field teams to go to expose the gold targets. So you'll be happy to know that.
 
 [01:04:02] Art Bell:  
 I was going to mention the gold, Ed.

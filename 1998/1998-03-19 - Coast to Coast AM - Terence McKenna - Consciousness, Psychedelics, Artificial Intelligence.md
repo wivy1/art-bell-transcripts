@@ -926,7 +926,7 @@ Well, I think not only is that what's going on, but the right wing needs to look
 Well, I, first of all, don't think that the political right wing, when you break it down to individuals, sexually, is any different at all than the political left wing. The perhaps the only difference being that they keep their whips and chains in closets.
 
 [02:36:25] Terence McKenna:  
-Yes, I think it's that to try people for their sexual peculiarities and faux pas is a sign of a totally juvenile country. And as you say, I think we're moving beyond that now. If we were, if this president had fouled up the economy and the stock market were down a thousand points, then there might be some political rationale in all of this. But at the moment, it appears just madness to me, and I think will be very detrimental to any long term right wing agenda.
+Yes, I think it's that to try people for their sexual peculiarities and faux pas is a sign of a totally juvenile country. And as you say, I think we're moving beyond that now. If we were, if this president had fouled up the economy and the stock market were down a thousand points, then there might be some political rationale in all of this. But at the moment, it appears just madness to me, and I think will be very detrimental to any long term right-wing agenda.
 
 [02:37:01] Art Bell:  
 Well, the right wing, of course, if those conditions had prevailed, would have burned, you know, put Mr. Clinton on a stake and burned him alive, and the left wing would have quietly accepted that, and we would have moved into a sort of an older, more Victorian period. But it doesn't appear as though that is going to happen. And as you point out, the right wing is probably going to self immolate if they proceed as they are right now.

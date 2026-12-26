@@ -1038,7 +1038,7 @@ Words that you're using that kind of are a little disturbing to me and make me f
 Well, if first of all, I finance all my own work. I ask no one of anything. I don't. I've always paid for everything. Not one person out there has ever been charged a penny for anything I do, and there are people in the UFO community that could never say that. My point is that I don't have any interest in I want to pursue the phenomena and find out where this thing leads, and I'm willing to pay for that out of my own pocket.
 
 [02:23:31] Caller 14 (Myra):  
-But it seems to me a little bit like you have some idea set in your mind that you're trying to prove rather than this open minded approach of just approaching evidence. It seems like you have this entire theory laid out.
+But it seems to me a little bit like you have some idea set in your mind that you're trying to prove rather than this open-minded approach of just approaching evidence. It seems like you have this entire theory laid out.
 
 [02:23:45] Derrel Sims:  
 Well, I have my own ideas.

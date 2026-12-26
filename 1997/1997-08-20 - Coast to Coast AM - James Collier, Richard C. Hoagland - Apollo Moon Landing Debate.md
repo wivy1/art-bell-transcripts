@@ -1237,7 +1237,7 @@ James, we're near the top of the hour, so when we come back, look, we have the l
 Okay.
 
 [01:23:48] Art Bell:  
-You're going to get a chance to give out information on how to get your tape, so people can see this, and maybe you'll even have time to get a side by side photograph in there.
+You're going to get a chance to give out information on how to get your tape, so people can see this, and maybe you'll even have time to get a side-by-side photograph in there.
 
 [01:23:57] James Collier:  
 Yes, I'd love to.

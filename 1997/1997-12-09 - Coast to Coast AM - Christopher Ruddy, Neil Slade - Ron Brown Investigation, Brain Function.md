@@ -2138,7 +2138,7 @@ Hi, I have a question or comment about Neil's theory, and I also had a question 
 Hi.
 
 [02:39:04] Caller 8 (Janina):  
-I want to sort of extend what people were saying about thinking that these psychic abilities really still can be used for evil. And by the way, I'm, you know, I'm not any kind of right wing person. But anyway, what about those people who purport to practice black magic in the context of the victim, as it were, not being aware that anything is being done, so that the power of suggestion isn't coming into play there?
+I want to sort of extend what people were saying about thinking that these psychic abilities really still can be used for evil. And by the way, I'm, you know, I'm not any kind of right-wing person. But anyway, what about those people who purport to practice black magic in the context of the victim, as it were, not being aware that anything is being done, so that the power of suggestion isn't coming into play there?
 
 [02:39:35] Art Bell:  
 No, I'm with you. I disagree with Neil, with in that area, and I think that these things are powers that may be developed and then used for good or bad.

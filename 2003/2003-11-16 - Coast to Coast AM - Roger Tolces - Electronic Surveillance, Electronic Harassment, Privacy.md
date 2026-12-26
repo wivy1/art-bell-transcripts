@@ -2007,7 +2007,7 @@ And I was fully clothed and everything, and, that's what I was able to film was 
 Okay, and so you had a videotape of yourself convulsing.
 
 [02:27:04] Caller 12 (Dave):  
-Well, it shows like electrical shot. Now this is done over a period of like a few weeks. And what I did is I just what you do is I videotaped myself, and I simply fast forwarded to when I woke up, and then went into real time mode to see what woke me up.
+Well, it shows like electrical shot. Now this is done over a period of like a few weeks. And what I did is I just what you do is I videotaped myself, and I simply fast forwarded to when I woke up, and then went into real-time mode to see what woke me up.
 
 [02:27:22] Art Bell:  
 Yes,

@@ -992,7 +992,7 @@ Would you pay hundreds of dollars for a blank frame?
 No, I wouldn't.
 
 [00:58:00] Richard C. Hoagland:  
-Well, when you see the video, I will show you the blank frame. I will take you through the catalogs and show you side by side comparisons, and then I come up on the actual picture, which the number is AS10-32-4822, and then I turn on the picture, and it's absolutely stunning. There's nothing wrong with it except there are things on the picture that NASA never got around to telling us about.
+Well, when you see the video, I will show you the blank frame. I will take you through the catalogs and show you side-by-side comparisons, and then I come up on the actual picture, which the number is AS10-32-4822, and then I turn on the picture, and it's absolutely stunning. There's nothing wrong with it except there are things on the picture that NASA never got around to telling us about.
 
 [00:58:28] Art Bell:  
 Telling us about. Calling our attention to.

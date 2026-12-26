@@ -736,7 +736,7 @@ It doesn't matter. I know who...
 Wetzl, who testified...
 
 [00:58:43] Art Bell:  
-Pretty pretty good looking gal.
+Pretty pretty good-looking gal.
 
 [00:58:44] Caller 11 (Jack):  
 Yes, oh, very nice looking. She said that that file, that list, was in the vault, and she said it was distinct, Secret Service computer printout, green and white.

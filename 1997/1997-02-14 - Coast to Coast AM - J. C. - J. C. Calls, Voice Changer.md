@@ -140,7 +140,7 @@ What?
 I want to know why you think that I'm the devil's toe jam, the devil's mouthpiece? Why you think that I would forward the ideas of the evil one below?
 
 [00:03:56] J. C.:  
-Well, first of all, you have desecrated the holy ground of talk radio, right wing talk radio. When I began to see that the movement of talk radio was here to cleanse and clarify America with the greats such as Rush Limbaugh and Pat Robertson, you came along-
+Well, first of all, you have desecrated the holy ground of talk radio, right-wing talk radio. When I began to see that the movement of talk radio was here to cleanse and clarify America with the greats such as Rush Limbaugh and Pat Robertson, you came along-
 
 [00:04:11] Art Bell:  
 And you talk radio.

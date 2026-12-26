@@ -617,7 +617,7 @@ Yeah, let me answer those first. First, I think that they will re air probably n
 Okay, so basically just watch trailers and that kind of thing at the end of the episodes to make sure I don't miss it and that kind of thing.
 
 [00:48:19] Bryce Zabel:  
-Yeah, you know, yeah, you we do something in the TV business at the beginning of an episode called a saga sell, which is to sort of bring you up to date on what's happened in the series. So when you see the next episode of Dark Skies, you'll see one of those 45-second blurbs previously on Dark Skies, and they'll kind of bring you up to date. So yeah, it's a very user friendly show. If you miss an episode, don't feel shut out. You can always come back.
+Yeah, you know, yeah, you we do something in the TV business at the beginning of an episode called a saga sell, which is to sort of bring you up to date on what's happened in the series. So when you see the next episode of Dark Skies, you'll see one of those 45-second blurbs previously on Dark Skies, and they'll kind of bring you up to date. So yeah, it's a very user-friendly show. If you miss an episode, don't feel shut out. You can always come back.
 
 [00:48:44] Caller 2:  
 Yeah, we I think we pretty much got up to speed on the second episode, but nonetheless, if you ever want to have a good time with somebody, when you're explaining how your show operates, especially with the ganglion,

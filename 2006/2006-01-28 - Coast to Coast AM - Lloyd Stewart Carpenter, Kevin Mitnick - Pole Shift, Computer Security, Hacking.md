@@ -1703,7 +1703,7 @@ Yeah, but they have no authorization to gain access to a suspect's computer. Wha
 Right? But that's still an all. There's got to be an awful lot of pressure from different agencies to get information from these providers. Are they in any way protected from giving this information out, or do they just automatically have to do it?
 
 [02:05:01] Kevin Mitnick:  
-Well, there's different types of interceptions. There's where they could do a real time interception, which is which they would. I believe I don't know what the new Patriot Act of these if this requirement has really been watered down. What they would need was a Title III warrant like doing a wiretap? If they're requesting information from an ISP which is stored data, like for instance your email, I think the only requirement is simply a subpoena, because that type of communications is protected less than you know contemporaneous communications.
+Well, there's different types of interceptions. There's where they could do a real-time interception, which is which they would. I believe I don't know what the new Patriot Act of these if this requirement has really been watered down. What they would need was a Title III warrant like doing a wiretap? If they're requesting information from an ISP which is stored data, like for instance your email, I think the only requirement is simply a subpoena, because that type of communications is protected less than you know contemporaneous communications.
 
 [02:05:40] Art Bell:  
 Even with PGP, do you worry?

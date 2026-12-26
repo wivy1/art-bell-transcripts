@@ -398,7 +398,7 @@ Yes. Well, so celebrated. You, you, you would probably not have used that term. 
 No, but I do. I do get recognized a lot, and it's by people that look to me in a favorable way. I was just in New York. I just actually flew in from New York yesterday, and I was actually walking in Manhattan and this guy walked by me. Goes, oh hey Mitnick, and I and like I took a double take. I go, huh? I go, and he goes, yeah, I know all about you. Blah blah blah blah blah. And it was like kind of strange, you know, being recognized right on the street, especially in Manhattan.
 
 [00:48:15] Art Bell:  
-Well, there's a book now, right? The Art of Intrusion, Kevin Mitnick. Oh, it's a good looking cover too, all black and red and very shocky.
+Well, there's a book now, right? The Art of Intrusion, Kevin Mitnick. Oh, it's a good-looking cover too, all black and red and very shocky.
 
 [00:48:25] Kevin Mitnick:  
 Yeah, the publisher did a good job at the design of the cover. I really like it.

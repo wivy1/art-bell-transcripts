@@ -1712,7 +1712,7 @@ Beyond KCSJ out of Pueblo.
 Yes, sir.
 
 [03:12:42] Caller 1:  
-And Doctor Brown, I'm a skeptic, but I'm an open minded skeptic, and I'm one of these show me type people.
+And Doctor Brown, I'm a skeptic, but I'm an open-minded skeptic, and I'm one of these show me type people.
 
 [03:12:49] Courtney Brown:  
 That's healthy.

@@ -478,16 +478,16 @@ This subject of worldwide flood keeps coming up, and I have a theory. I believe 
 Could be.
 
 [00:38:10] Caller 7 (Olin):  
-While the temperature dropped down from 98.6 degrees Fahrenheit, The fern tree forest died. The coastal cities were submerged. The cold blooded reptiles died, and the Mediterranean Valley backfilled and washed Noah's Ark up onto Mount Ararat.
+While the temperature dropped down from 98.6 degrees Fahrenheit, The fern tree forest died. The coastal cities were submerged. The cold-blooded reptiles died, and the Mediterranean Valley backfilled and washed Noah's Ark up onto Mount Ararat.
 
 [00:38:28] Art Bell:  
-All the cold blooded reptiles bit it, huh? You know, my question there then is, how do we have them today?
+All the cold-blooded reptiles bit it, huh? You know, my question there then is, how do we have them today?
 
 [00:38:36] Caller 7 (Olin):  
 Well, they're left over
 
 [00:38:37] Art Bell:  
-Cold blooded reptiles.
+Cold-blooded reptiles.
 
 [00:38:38] Caller 7 (Olin):  
 They're the small ones that are left over and were able to survive in the sun. But when the greenhouse effect collapsed due to loss of carbon dioxide, that was the end of the Garden of Eden.

@@ -629,7 +629,7 @@ Yes.
 Really.
 
 [00:53:22] Barbara McBeath:  
-So we're using about five microcassette tape recorders plus three digital plus a real time recorder that has been modified and made for us.
+So we're using about five microcassette tape recorders plus three digital plus a real-time recorder that has been modified and made for us.
 
 [00:53:36] Art Bell:  
 Ah, now isn't that well? All right then. Fine. Let's get into it. We've got quite a program to do tonight. We were going to do it Halloween, but my back was kicking up. No, no, it wasn't either. It was the audio that stopped working. All the lines were cutting. Oh God. So anyway, here we are finally, and I've looked forward to this. So tonight, away we go. Let's do number one.

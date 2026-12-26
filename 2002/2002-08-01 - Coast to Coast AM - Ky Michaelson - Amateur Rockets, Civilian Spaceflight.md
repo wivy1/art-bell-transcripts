@@ -1266,7 +1266,7 @@ This is 20 feet tall, seven. It's about maximum 7,000 pounds of thrust for 15 se
 62 miles up, and obviously, you'll have video recording equipment, maybe even a transmitter on board.
 
 [01:33:28] Ky Michaelson:  
-Yeah, we have. Oh, yeah, we have all kinds of data recorders. We have on board real time video. When it reaches the apogee itself, just beyond that, we have an explosive charge, a linear charge. We're going to cut the rocket in half, and I'll come. There's going to come a couple of ballistic parachutes, and we got pingers on board. We got two GPS that are going to lock up on it, and we know where it's going to land. Where it's going to come back, but
+Yeah, we have. Oh, yeah, we have all kinds of data recorders. We have on board real-time video. When it reaches the apogee itself, just beyond that, we have an explosive charge, a linear charge. We're going to cut the rocket in half, and I'll come. There's going to come a couple of ballistic parachutes, and we got pingers on board. We got two GPS that are going to lock up on it, and we know where it's going to land. Where it's going to come back, but
 
 [01:33:55] Art Bell:  
 If you actually leave the atmosphere, you actually go into space. Then what? Then what brings it back?

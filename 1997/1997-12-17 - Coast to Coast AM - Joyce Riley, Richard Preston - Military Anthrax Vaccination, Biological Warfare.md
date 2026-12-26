@@ -910,7 +910,7 @@ How come all of a sudden, though? I mean, for years and years and years, we've s
 Well, I think that there is, and I think part of it really may very well be coming from the government itself. Actually, journalists tend to react to what they're hearing from their government sources, and you know, I know what I'm hearing from my sources, and what I'm hearing is that there may be specific intelligence information out there that groups may be actually acquiring things like smallpox or super anthrax or super black death.
 
 [01:48:42] Art Bell:  
-The true right wing wackos say aloud that they believe that our own government will be spraying our streets and our cities. However, they are the very same groups. Are they? Are they not? Who are the ones most likely trying to construct some of this stuff in basements around the country?
+The true right-wing wackos say aloud that they believe that our own government will be spraying our streets and our cities. However, they are the very same groups. Are they? Are they not? Who are the ones most likely trying to construct some of this stuff in basements around the country?
 
 [01:49:06] Richard Preston:  
 Well, yeah, or acquire it. I don't know why anybody would want to use it as a terror weapon. But then I don't understand terrorism very well. It's very hard to understand.

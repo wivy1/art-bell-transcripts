@@ -1526,7 +1526,7 @@ Yeah, I do. I think that this particular method, it's very possible that this is
 Okay. Let's assume that's all true. How does SETI, which now uses radio receivers generally near the hydrogen frequency, looking for life somewhere out there, re-adapt everything and come up with equipment to look for what you're discussing right now. How do they do that?
 
 [01:57:48] Edward A. Dames:  
-Well, if you look at some of these orb photographs, these orbs appear to be actually purposely getting in front of the camera, making themselves known. So if we set up, if we know what attracts them the most, and we set up cameras that are interactive rather than after the fact, because it's usually when we get film developed or we look at our charge-coupled or our camera, in retrospect we see these things. If we do this real time, we now have real time interaction with these orbs, which are vicarious, which are surrogates for the for an alien race.
+Well, if you look at some of these orb photographs, these orbs appear to be actually purposely getting in front of the camera, making themselves known. So if we set up, if we know what attracts them the most, and we set up cameras that are interactive rather than after the fact, because it's usually when we get film developed or we look at our charge-coupled or our camera, in retrospect we see these things. If we do this real time, we now have real-time interaction with these orbs, which are vicarious, which are surrogates for the for an alien race.
 
 [01:58:25] Art Bell:  
 Are you suggesting they want to make contact? They're trying to make contact. They're trying to be seen.

@@ -243,7 +243,7 @@ Well, we live in the country. We're pretty basic here at the house, and we alway
 Well, then you're going to do fine. Me, I'm doomed. I'm telling you, I've got satellite gear. I've got weather satellite gear. I've got everything you can imagine, you know, toys that you could want to have if you're into electronics, and every one of them are no doubt threatened. It would be the end of life as I know it.
 
 [00:37:11] Caller 3 (Kurt):  
-Well, the one thing I couldn't hardly stand would be now I wouldn't be able to watch the real time video of you doing your thing there at the station at the house. I wouldn't be able to see that. I guess without pedaling the generator a little bit or turning the crank, as you say.
+Well, the one thing I couldn't hardly stand would be now I wouldn't be able to watch the real-time video of you doing your thing there at the station at the house. I wouldn't be able to see that. I guess without pedaling the generator a little bit or turning the crank, as you say.
 
 [00:37:27] Art Bell:  
 Well, boy, I tell you, I've got some interesting news for you. The listen to me. Okay. Listen to me. The video that you're watching, that will in fact end. I'm led to understood at midnight on December 31st. In other words, two days from now, it's all over. So we'll

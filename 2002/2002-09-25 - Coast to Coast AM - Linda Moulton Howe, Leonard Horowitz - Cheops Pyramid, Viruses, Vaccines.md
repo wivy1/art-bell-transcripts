@@ -995,7 +995,7 @@ And his concerns stem from many sources of intelligence. Mine is simply one smal
 Good enough. Just before we dive back into the phones, and I'm ready to do that, I want to ask you this, in behalf of my listeners, what are your politics?
 
 [01:46:33] Leonard Horowitz:  
-I don't have any. I'm not a. I refuse to. I used to be a liberal Democrat, and then I became more of a right wing conservative, and then I realized that that was a scam too. Basically, the same one I said. You, if I was to declare myself, I would say I'm libertarian.
+I don't have any. I'm not a. I refuse to. I used to be a liberal Democrat, and then I became more of a right-wing conservative, and then I realized that that was a scam too. Basically, the same one I said. You, if I was to declare myself, I would say I'm libertarian.
 
 [01:46:50] Art Bell:  
 So you swung from being a liberal Democrat to a yeah conservative.

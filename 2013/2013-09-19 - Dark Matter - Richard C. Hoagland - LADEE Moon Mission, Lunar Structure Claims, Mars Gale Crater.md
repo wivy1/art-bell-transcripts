@@ -885,7 +885,7 @@ All right, all right. But now, if you want to flip back to number two.
 No, I don't. Well, oh, I will. I will. I will.
 
 [00:51:43] Richard C. Hoagland:  
-Yeah, if I had a little more time, I would have prepped these side by side comparisons, but Keith is already.
+Yeah, if I had a little more time, I would have prepped these side-by-side comparisons, but Keith is already.
 
 [00:51:47] Art Bell:  
 All right, I'm back to two. Back to two.

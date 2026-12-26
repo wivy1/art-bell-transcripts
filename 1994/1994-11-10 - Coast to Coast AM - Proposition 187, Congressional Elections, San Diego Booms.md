@@ -2909,7 +2909,7 @@ Hi, Art. I'm just calling to tell everybody and yourself included to keep keep y
 Yes.
 
 [02:42:55] Caller 48:  
-And this plan for America. If you look at the things that they're putting out, there's nothing right wing, and I resent this right wing stuff. It's a conservative agenda.
+And this plan for America. If you look at the things that they're putting out, there's nothing right wing, and I resent this right-wing stuff. It's a conservative agenda.
 
 [02:43:05] Art Bell:  
 Well, yes, but it is. It is as I just finished preaching about. Possible the Republicans could make a mistake and go as far to the right as the Democrats did to the left, which blew it for them. So

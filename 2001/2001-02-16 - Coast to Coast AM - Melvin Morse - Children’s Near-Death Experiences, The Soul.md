@@ -2477,7 +2477,7 @@ Exactly.
 They seem to get the events right, the timelines way wrong.
 
 [02:48:41] Melvin Morse:  
-But remote viewing studies also show that it's not time dependent. For example, they can ask someone to remote view what a target, you know, what the target person is going to see tomorrow, or saw yesterday, and they're just as accurate, you know, with those kinds of targets as they are with real time targets.
+But remote viewing studies also show that it's not time dependent. For example, they can ask someone to remote view what a target, you know, what the target person is going to see tomorrow, or saw yesterday, and they're just as accurate, you know, with those kinds of targets as they are with real-time targets.
 
 [02:49:03] Art Bell:  
 Doctor, this has been so much fun. You have been so much fun, but we're out of time.

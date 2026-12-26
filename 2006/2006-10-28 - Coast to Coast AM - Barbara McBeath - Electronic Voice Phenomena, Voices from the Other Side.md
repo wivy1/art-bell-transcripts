@@ -963,7 +963,7 @@ A disproportionate number of these tonight, it seems like to me, have been respo
 Yeah, it is. I think that we do get responses more often than what we realize on what we're either discussing amongst ourselves or questions, I do think though the vast majority of them are not responding to a direct question that we record.
 
 [01:27:57] Art Bell:  
-Okay. I have over the years tried to talk you into following up on the Meek experiment. That is to say, developing some way to have a real time discourse, two-way discourse with somebody on the other side. And for a while, you got kind of close to it. You had a special recorder that somebody had built for you.
+Okay. I have over the years tried to talk you into following up on the Meek experiment. That is to say, developing some way to have a real-time discourse, two-way discourse with somebody on the other side. And for a while, you got kind of close to it. You had a special recorder that somebody had built for you.
 
 [01:28:20] Barbara McBeath:  
 Yes.

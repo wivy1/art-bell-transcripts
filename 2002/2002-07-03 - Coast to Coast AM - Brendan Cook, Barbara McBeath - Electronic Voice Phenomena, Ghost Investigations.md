@@ -1385,7 +1385,7 @@ That's right.
 All right, number ten.
 
 [01:28:13] Barbara McBeath:  
-This one was recorded by Brendan, and it also was recorded on the real time recorder. He was walking through the cemetery, testing out this recorder, and he picked up this voice, and it sounds like it says she ought to die.
+This one was recorded by Brendan, and it also was recorded on the real-time recorder. He was walking through the cemetery, testing out this recorder, and he picked up this voice, and it sounds like it says she ought to die.
 
 [01:28:31] Art Bell:  
 She ought to die. Okay. Ah, yeah, I can buy that. It sure sounds like she ought to die. One more time. You know, for two people who claim that you don't necessarily need to be in a graveyard to get good stuff, you spend an awful lot of time in graveyards.
@@ -1697,7 +1697,7 @@ Can we can go down there?
 Yeah.
 
 [01:42:20] Art Bell:  
-My quarters, no question about that. As in my place. Wow. Where do you two want all this to go? I mean, obviously you're working with the real time recorder now, so you've taken that step. Where do you want it to go? Where do you want this whole area of research, by the way, that goes back for the audience, not just to this program and to these two, but back in time, just about to the beginning of the invention of the telephone. It goes back that far. A lot of people don't know that that there's a lot of history in the kind of research you all are doing here. Where do you want it to go from here? Where should it go?
+My quarters, no question about that. As in my place. Wow. Where do you two want all this to go? I mean, obviously you're working with the real-time recorder now, so you've taken that step. Where do you want it to go? Where do you want this whole area of research, by the way, that goes back for the audience, not just to this program and to these two, but back in time, just about to the beginning of the invention of the telephone. It goes back that far. A lot of people don't know that that there's a lot of history in the kind of research you all are doing here. Where do you want it to go from here? Where should it go?
 
 [01:43:01] Brendan Cook:  
 Well, we would definitely like to see it get into more of a communication. And as you said, with the real-time recorder, that's our hope: is that we can develop some kind of a communication between us and spirits. Our other goal is to simply educate people and show them that this is something that's really out there. I mean, that's why we don't charge for anything because we feel that that might ruin our credibility.

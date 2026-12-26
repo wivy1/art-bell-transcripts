@@ -4066,7 +4066,7 @@ Yeah. But anyway, and I'm sick of hearing these people call you and quote script
 Well, I don't allow scripture quoting.
 
 [02:47:03] Caller 59 (Peerless):  
-Well, I know that. I mean, I just I just you know, if I wanted to listen to right wing talk radio, I'd tune in in the daytime. Just kind of
+Well, I know that. I mean, I just I just you know, if I wanted to listen to right-wing talk radio, I'd tune in in the daytime. Just kind of
 
 [02:47:11] Art Bell:  
 Listen mostly all day and all night, right or left wing.

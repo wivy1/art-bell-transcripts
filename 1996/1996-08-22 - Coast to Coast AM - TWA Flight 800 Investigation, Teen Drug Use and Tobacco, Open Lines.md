@@ -1324,7 +1324,7 @@ The two
 Solutions. So then, what you're really telling me is, Bill Clinton, without thinking twice, compromised his own principles, possibly starving children to death because I remember that kind of rhetoric from you. No,
 
 [01:49:17] Caller 19 (Charlie):  
-You could say Lincoln did that when he signed the Emancipation Proclamation that didn't free all the slaves in all the states. But the thing is, he couldn't do that because if he had, other states would have joined the South, and they would have, and they would have rebounded against the United States. He didn't have a choice. That's what that's what politics is about. It's about being pragmatic and understanding that you don't sometimes get everything that you want. That's being intelligent. Because you being a right wing extremist doesn't understand that.
+You could say Lincoln did that when he signed the Emancipation Proclamation that didn't free all the slaves in all the states. But the thing is, he couldn't do that because if he had, other states would have joined the South, and they would have, and they would have rebounded against the United States. He didn't have a choice. That's what that's what politics is about. It's about being pragmatic and understanding that you don't sometimes get everything that you want. That's being intelligent. Because you being a right-wing extremist doesn't understand that.
 
 [01:49:45] Art Bell:  
 Charlie, Charlie, that of course is true of politics. You correctly defined it, and that is true for those who play nothing but the political game, which in the president's case certainly is absolutely true. It isn't true for those with principles, but then again, that's a loss.

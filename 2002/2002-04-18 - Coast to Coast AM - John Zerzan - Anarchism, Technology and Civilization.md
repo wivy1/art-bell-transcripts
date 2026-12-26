@@ -1391,7 +1391,7 @@ Well, probably both. I, to me, the uppermost thing is the real inspirational thi
 What did- What did you think was so trick about Europe? What was so cool about Europe? What did you like?
 
 [02:18:47] John Zerzan:  
-You know, I think the most basic thing that I got was that people know that something different is needed. That the old answers, including the old radical movements, the left wing stuff, doesn't do it. That's discredited. That's a dead end.
+You know, I think the most basic thing that I got was that people know that something different is needed. That the old answers, including the old radical movements, the left-wing stuff, doesn't do it. That's discredited. That's a dead end.
 
 [02:19:03] Art Bell:  
 Where'd you go in Europe?

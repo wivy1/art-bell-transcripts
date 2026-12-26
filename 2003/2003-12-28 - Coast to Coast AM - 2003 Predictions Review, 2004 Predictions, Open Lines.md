@@ -2680,7 +2680,7 @@ Oh well, they're frisky little things, aren't they?
 I guess they are.
 
 [02:07:53] Art Bell:  
-They're also kind of good looking. I've seen quite a number of pictures, and they're very, very good looking girls.
+They're also kind of good looking. I've seen quite a number of pictures, and they're very, very good-looking girls.
 
 [02:07:59] Caller 37 (Judy):  
 Yes, they are.

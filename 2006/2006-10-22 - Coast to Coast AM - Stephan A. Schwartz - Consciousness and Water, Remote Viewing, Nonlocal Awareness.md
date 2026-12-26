@@ -696,7 +696,7 @@ Really?
 Yes, that's a very interesting little synchronicity, right in and of itself. Yeah, that was what struck me.
 
 [01:37:42] Art Bell:  
-It is. So again, it seems to me that there's a wide open field for where your research, where your experimentation could go from here. What a wide field!
+It is. So again, it seems to me that there's a wide-open field for where your research, where your experimentation could go from here. What a wide field!
 
 [01:37:54] Stephan A. Schwartz:  
 Yes, and it's going in a lot of different directions. For instance, David Auerbach and Jennifer Greene, who are going to speak at this conference on the 2nd to the 5th of November, they have been working with these vortices that were originally described by a man named Viktor Schauberger and another man named Schwenk, who was an anthroposophist, a follower of Rudolf Steiner, and they have shown that when you move water through a what's called a flowform, a kind of fountain arrangement in which it produces these vortices, these little sort of like when the toilet flushes, you know, and it forms that circle going down. That's a kind of vorticity.

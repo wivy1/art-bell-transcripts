@@ -1370,7 +1370,7 @@ Yes, sir.
 And the contrails. I'm right on kind of a major airway path with a lot of airplanes that fly overhead, and I notice the different configurations. And I don't know if they're contrails or not, but some of them kind of have a spiral effect, and they last for quite a while in the air and don't dissipate like the usual, you know, lines from an airplane. Is that possible? They could be the contrail effect.
 
 [02:03:58] William Thomas:  
-It's interesting that people who live near airways such as yourself have a ready-made comparison in the skies above them, and they are telling me that they see normal contrails at the same time that they are witnessing other contrails that do not dissipate. I presume at nearly the same altitudes, and they say that this is very striking. They have literally side by side comparisons.
+It's interesting that people who live near airways such as yourself have a ready-made comparison in the skies above them, and they are telling me that they see normal contrails at the same time that they are witnessing other contrails that do not dissipate. I presume at nearly the same altitudes, and they say that this is very striking. They have literally side-by-side comparisons.
 
 [02:04:24] Caller 7:  
 Yeah, because I've noticed some, and like I said, they kind of have a spiral effect, and they stay in the air for a long time and don't, you know, go away like you know normal, you know, trails from an airplane.

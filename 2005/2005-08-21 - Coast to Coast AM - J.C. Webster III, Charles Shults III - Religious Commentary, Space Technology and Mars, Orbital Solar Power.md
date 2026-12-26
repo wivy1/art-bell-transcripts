@@ -273,7 +273,7 @@ It does not.
 Of course it wouldn't, because he was the voice of American Americanism for years. He held the line against the Soviet Union. He was the greatest, the greatest radio man ever. And you are on sacred ground, which is talk radio. This is the realm of the conservatives. We have been using talk radio to take back America from the hippie degenerate no goods that have corrupted and degenerated our society over time.
 
 [00:17:36] Art Bell:  
-Then you actually consider yourself to be a right wing talk show host.
+Then you actually consider yourself to be a right-wing talk show host.
 
 [00:17:39] J.C. Webster III:  
 I should have my own show, and I will have my own show, and that is in the works, Mister Bell.

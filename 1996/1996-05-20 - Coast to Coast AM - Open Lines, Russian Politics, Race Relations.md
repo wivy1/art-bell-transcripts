@@ -2676,13 +2676,13 @@ Opposite of the quickening is community. The opposite of the quickening, and I'm
 Elizabeth, have you been reinstated, or you still banned in Portland?
 
 [02:30:43] Caller 40 (Elizabeth):  
-Well, I'm still banned, but one last note. You know, the left wing brother.
+Well, I'm still banned, but one last note. You know, the left-wing brother.
 
 [02:30:48] Art Bell:  
 Yes.
 
 [02:30:48] Caller 40 (Elizabeth):  
-He did something quite remarkable. He's a local hero, and he not only defended me with a speech on his show and a letter to his brother, the right wing brother, but he and the right wingers put together this committee.
+He did something quite remarkable. He's a local hero, and he not only defended me with a speech on his show and a letter to his brother, the right-wing brother, but he and the right wingers put together this committee.
 
 [02:31:01] Caller 40 (Elizabeth):  
 Do you know about the committee to vote down, initiative twenty four?

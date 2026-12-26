@@ -329,7 +329,7 @@ Well, you know, as I said, I tried to be realistic,
 Doctor. We'll pick up on this note. We're at the top of the hour here, so just relax and we'll be back. My guest is Doctor William Pierce. His book, reincarnating on the bookshelves: The Turner Diaries.
 
 [00:41:12] Art Bell:  
-He was the subject of the lead story on 60 Minutes this last Sunday. He is an author, Dr. William Pierce, author of The Turner Diaries, widely believed to be sort of a bible to extremist right wing groups, and we're going to ask more about that here in a moment. We have the luxury of having more time than Mr. Wallace, so we explore a bit. Back now to Dr. Pierce, and where we left off was with Timothy McVeigh in the Oklahoma City situation. And Dr. Pierce, while indeed his motivation for doing what he did may have been revenge for Waco, I think that's clearly probable. Again, his method was nearly identical to that method described in your book, where I believe a militia member, white militia member, drove a truck full of fertilizer bombs or a big bomb under an FBI building in Washington, D.C., and blew it to smithereens. Even according to Mike Wallace, down to the mix of the fertilizer. That close. I mean, that's pretty close.
+He was the subject of the lead story on 60 Minutes this last Sunday. He is an author, Dr. William Pierce, author of The Turner Diaries, widely believed to be sort of a bible to extremist right-wing groups, and we're going to ask more about that here in a moment. We have the luxury of having more time than Mr. Wallace, so we explore a bit. Back now to Dr. Pierce, and where we left off was with Timothy McVeigh in the Oklahoma City situation. And Dr. Pierce, while indeed his motivation for doing what he did may have been revenge for Waco, I think that's clearly probable. Again, his method was nearly identical to that method described in your book, where I believe a militia member, white militia member, drove a truck full of fertilizer bombs or a big bomb under an FBI building in Washington, D.C., and blew it to smithereens. Even according to Mike Wallace, down to the mix of the fertilizer. That close. I mean, that's pretty close.
 
 [00:42:47] William Pierce:  
 Yeah, you know, the truck bomb is the weapon of choice for the terrorist who wants to blow up a building.
@@ -410,7 +410,7 @@ Yes, I did read that when it was published in the Washington Post and the New Yo
 The method of getting it published aside for a moment, even his deeds for a moment. What are your impressions of the manifesto?
 
 [00:50:32] William Pierce:  
-Well, you know, I don't agree with a lot of the ideas that Mister Kaczynski expressed in his manifesto. He came from a left wing background. I don't share a lot of those sentiments that are common in the left wing, but I do sympathize with some of the things that apparently were bugging him when he wrote that manifesto,
+Well, you know, I don't agree with a lot of the ideas that Mister Kaczynski expressed in his manifesto. He came from a left-wing background. I don't share a lot of those sentiments that are common in the left wing, but I do sympathize with some of the things that apparently were bugging him when he wrote that manifesto,
 
 [00:51:05] Art Bell:  
 Specifically,

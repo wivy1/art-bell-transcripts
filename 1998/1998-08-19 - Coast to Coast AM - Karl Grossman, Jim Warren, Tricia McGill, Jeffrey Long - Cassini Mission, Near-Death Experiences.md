@@ -983,7 +983,7 @@ Well, endorphins are a type of naturally produced, if you will, narcotic type su
 Huh. How many of your colleagues do you think would be would argue with you over this issue?
 
 [01:23:08] Jeffrey Long:  
-I think there are certainly some what I would refer to as open minded skeptics that would quibble with me based on some alternate explanations of near-death experience, and I'm open to that. I think that's entirely reasonable. I support open-minded skeptics and any alternate explanation that they can possibly provide. I think that's how we're going to learn as researchers here with the Near-Death Experience Research Foundation. I welcome this kind of challenge. I welcome this kind of input. I welcome this kind of open-minded alternate type of explanations to near-death experience.
+I think there are certainly some what I would refer to as open-minded skeptics that would quibble with me based on some alternate explanations of near-death experience, and I'm open to that. I think that's entirely reasonable. I support open-minded skeptics and any alternate explanation that they can possibly provide. I think that's how we're going to learn as researchers here with the Near-Death Experience Research Foundation. I welcome this kind of challenge. I welcome this kind of input. I welcome this kind of open-minded alternate type of explanations to near-death experience.
 
 [01:23:39] Art Bell:  
 All right, one of your telephones is about to quit working. That's a low battery warning.
