@@ -646,7 +646,7 @@ Right.
 Apparently, all women.
 
 [00:48:26] Karla Turner:  
-Yeah. This, this time around, I focused on eight different women's cases. I thought it gave- one of the points of doing this project was to give an adequate sampling of in-depth reports so that correlations and comparisons could be made. And I thought it was one more factor that was part of the correlation process that these cases all happen to be women.
+Yeah. This time around, I focused on eight different women's cases. I thought it gave- one of the points of doing this project was to give an adequate sampling of in-depth reports so that correlations and comparisons could be made. And I thought it was one more factor that was part of the correlation process that these cases all happen to be women.
 
 The book I'm working on now, that should be available by December, concerns one man's case. So I don't just work with women. I don't want to leave that impression.
 
@@ -704,7 +704,7 @@ Well, on my list of facts, number two on the list is that at least some of these
 All right, give me a good example. What makes you believe they are consummate liars?
 
 [00:52:38] Karla Turner:  
-Well, they have made over the years to particular individuals a number of very specific predictions or warnings or scenarios that have never come to pass. Sometimes small events that they predict in the beginning of a list of warnings or predictions will occur, which makes the person who's received this list of predictions very take the list at a very credible level and prepare for these other things to happen, and then they do not happen. Now this, this goes back to the '50s, early '50s, as far as reports of interactions and communications from these creatures.
+Well, they have made over the years to particular individuals a number of very specific predictions or warnings or scenarios that have never come to pass. Sometimes small events that they predict in the beginning of a list of warnings or predictions will occur, which makes the person who's received this list of predictions very take the list at a very credible level and prepare for these other things to happen, and then they do not happen. Now this goes back to the '50s, early '50s, as far as reports of interactions and communications from these creatures.
 
 They also have given a number of contradictory explanations to various objectives for the same procedures are the same part of the agenda.
 

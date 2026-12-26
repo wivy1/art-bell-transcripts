@@ -1696,7 +1696,7 @@ So my conclusion, though, would be if they got a hold of a space an alien spacec
 I would think that would be true.
 
 [02:30:01] Caller 23 (Charlie Liberal):  
-Let me say, lastly, on these these these attacks on Bill Clinton, I don't know what the heck is wrong with you guys. But anyway, this is the thing that you conservatives don't understand. I'm going to try to force it through your skull just one more time. So listen very carefully. Government is not the problem. Government is good. It is a conservative lie that has been spread throughout the years that government is bad. Government has done good things for the people, and I think that's what the liberals are trying to bring out. It's government that has gotten the elderly out of poverty.
+Let me say, lastly, on these attacks on Bill Clinton, I don't know what the heck is wrong with you guys. But anyway, this is the thing that you conservatives don't understand. I'm going to try to force it through your skull just one more time. So listen very carefully. Government is not the problem. Government is good. It is a conservative lie that has been spread throughout the years that government is bad. Government has done good things for the people, and I think that's what the liberals are trying to bring out. It's government that has gotten the elderly out of poverty.
 
 [02:30:38] Art Bell:  
 Well, it's the government. It's the government lie. It's the liberal lie, Charles. Look, your tenet is no more true than the one you're complaining about. Government is neither good nor bad. It is a reflection of all of us, Charles. And a government-we must keep our eye on government. We must watch it carefully. It is neither good nor evil. It is many things at many times.

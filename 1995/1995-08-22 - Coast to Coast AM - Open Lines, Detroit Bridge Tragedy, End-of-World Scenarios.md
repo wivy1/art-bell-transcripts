@@ -2403,7 +2403,7 @@ Well, I don't think so. It's been around. They say Hale-Bopp has been around bef
 Oh yeah.
 
 [02:35:58] Art Bell:  
-So you know, maybe one of these times the there'll be some orbital influence that will either head it toward us or head it into the sun. Any any of the above is possible.
+So you know, maybe one of these times the there'll be some orbital influence that will either head it toward us or head it into the sun. Any of the above is possible.
 
 [02:36:13] Caller 33:  
 Well, that would definitely be a light show.

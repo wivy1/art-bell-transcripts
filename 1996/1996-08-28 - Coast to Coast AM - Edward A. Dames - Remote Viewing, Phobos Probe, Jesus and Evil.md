@@ -779,7 +779,7 @@ Never, never spend any time with escapees and Alcatraz. Lots of time with AIDS.
 Lots of time with AIDS. All right, that yes, it's a good question. What can you tell us about AIDS? A million rumors, a million conspiracy theories. What- what do you- what do you know?
 
 [01:07:08] Edward A. Dames:  
-Well, I think I may have mentioned this cursorily on an earlier program, but if I have not, I'll cover some of the same ground. The AIDS virus and AIDS as a disease are two separate subjects for remote viewing. The AIDS virus itself, we're interested. There was a pharmaceutical company that was interested in looking at the origin of the AIDS virus because if one could discern its its Achilles' heel, so to speak, it may be easier to develop antibodies or defenses against it to attack it. And when remote viewers, technical remote viewer professionals, turn their attention to the origin of the AIDS virus virus itself, we know that about a number of thousands of years ago, it was a canine virus.
+Well, I think I may have mentioned this cursorily on an earlier program, but if I have not, I'll cover some of the same ground. The AIDS virus and AIDS as a disease are two separate subjects for remote viewing. The AIDS virus itself, we're interested. There was a pharmaceutical company that was interested in looking at the origin of the AIDS virus because if one could discern its Achilles' heel, so to speak, it may be easier to develop antibodies or defenses against it to attack it. And when remote viewers, technical remote viewer professionals, turn their attention to the origin of the AIDS virus virus itself, we know that about a number of thousands of years ago, it was a canine virus.
 
 [01:08:04] Art Bell:  
 Canine.

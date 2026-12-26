@@ -412,7 +412,7 @@ He's been very lucky, and really, in the absence of any concerted international 
 I'm told that he doesn't even like foreign policy.
 
 [01:00:13] Roger Morris:  
-Doesn't like it, you know. Old joke: foreign policy in Arkansas is what happens in Tennessee. And this is not a president, despite his training, despite his his Rhodes scholarship and all the rest, who knows very much about the world. He hasn't had time to learn very much. Again, because of what we're talking about here, he's been fending off the scandals of his own history, and that that doesn't allow you to be a statesman.
+Doesn't like it, you know. Old joke: foreign policy in Arkansas is what happens in Tennessee. And this is not a president, despite his training, despite his Rhodes scholarship and all the rest, who knows very much about the world. He hasn't had time to learn very much. Again, because of what we're talking about here, he's been fending off the scandals of his own history, and that that doesn't allow you to be a statesman.
 
 [01:00:37] Art Bell:  
 Mm-hmm. First-time caller line. You're on the air with Roger Morris. Hi.

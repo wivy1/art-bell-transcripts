@@ -719,7 +719,7 @@ Sure.
 Silver has it's gone up a few pennies or so, but it has not matched the recent rise of gold.
 
 [00:50:18] Andrew Gause:  
-Well, that's right. In the short run, see what what happened to silver is the photographic industry, which used to use who's the biggest number one user of silver, has taken to this electronic imaging now. This this has really cut into the industrial use of silver. So silver was beaten down to like $3.70 per ounce, and it's now risen back to $5.70 an ounce based on monetary need. So I would suggest that silver, with its traditional fifteen sixteen to one ratio for gold, is far far and away a better investment in terms of potential. Now, I would say if the choice is whether to buy silver or gold, you're not going to make a bad choice. But I think when it's all said and done, percentage-wise, silver will outperform gold.
+Well, that's right. In the short run, see what what happened to silver is the photographic industry, which used to use who's the biggest number one user of silver, has taken to this electronic imaging now. This has really cut into the industrial use of silver. So silver was beaten down to like $3.70 per ounce, and it's now risen back to $5.70 an ounce based on monetary need. So I would suggest that silver, with its traditional fifteen sixteen to one ratio for gold, is far far and away a better investment in terms of potential. Now, I would say if the choice is whether to buy silver or gold, you're not going to make a bad choice. But I think when it's all said and done, percentage-wise, silver will outperform gold.
 
 [00:51:07] Art Bell:  
 How soon do you see silver taking a big jump?

@@ -1074,7 +1074,7 @@ You know, it's more or less a dime a dozen. So that's good news. But we don't kn
 Right.
 
 [01:36:14] Seth Shostak:  
-That doesn't seem so radical anymore. So you can go through all this exercise and come up with some number about how many civilizations you think there are out there, and the numbers range from one that we're the only ones. Those those are kind of the pessimistic estimates, and we're the best things in the galaxy. And I have to say that many of my neighbors believe that to be true. Or you could take a number like Carl Sagan. His estimate was there are probably a million broadcasting civilizations in the galaxy. Now that's kind of the optimistic point of view. But suppose you just take some number in between there. Say they're you know a thousand or ten thousand or a hundred or you know some number in there.
+That doesn't seem so radical anymore. So you can go through all this exercise and come up with some number about how many civilizations you think there are out there, and the numbers range from one that we're the only ones. Those are kind of the pessimistic estimates, and we're the best things in the galaxy. And I have to say that many of my neighbors believe that to be true. Or you could take a number like Carl Sagan. His estimate was there are probably a million broadcasting civilizations in the galaxy. Now that's kind of the optimistic point of view. But suppose you just take some number in between there. Say they're you know a thousand or ten thousand or a hundred or you know some number in there.
 
 [01:36:51] Art Bell:  
 Right. Okay.

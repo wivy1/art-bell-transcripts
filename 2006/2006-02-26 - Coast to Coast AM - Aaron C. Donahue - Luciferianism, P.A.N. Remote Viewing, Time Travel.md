@@ -863,7 +863,7 @@ Goes back to the legend of Quetzalcoatl, the story, the mythology surrounding th
 What is the third secret of Fatima? That that there's going to be contact.
 
 [01:05:30] Aaron C. Donahue:  
-This is very important. This this leads up to the third secret of Fatima. If I just say this, people are going to think, of course.
+This is very important. This leads up to the third secret of Fatima. If I just say this, people are going to think, of course.
 
 [01:05:37] Art Bell:  
 Well, they may already be thinking that anyway, so don't worry.

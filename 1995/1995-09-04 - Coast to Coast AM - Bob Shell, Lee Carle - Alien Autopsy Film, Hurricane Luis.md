@@ -129,7 +129,7 @@ Well, there are several points to know about. One of them is that Super XX is a 
 Right.
 
 [00:06:54] Bob Shell:  
-This film shows very low fog levels, and this, this puts us within a fairly narrow window. I can't say that this film was absolutely exposed and processed in 1947, but I can say it was exposed and processed while it was still quite fresh, which in this case probably means a window of two, three years at the most.
+This film shows very low fog levels, and this puts us within a fairly narrow window. I can't say that this film was absolutely exposed and processed in 1947, but I can say it was exposed and processed while it was still quite fresh, which in this case probably means a window of two, three years at the most.
 
 [00:07:15] Art Bell:  
 Well, that's very narrow. In other words, somebody could not have done this last year, say.
@@ -885,7 +885,7 @@ All I can say is welcome to the conspiracy. You're part of it now.
 Yeah, thank you.
 
 [00:51:55] Bob Shell:  
-No, I am respecting his, his privacy because I've been asked to. And his, his story and his name and all of the rest of this will be brought out,
+No, I am respecting his, his privacy because I've been asked to. And his story and his name and all of the rest of this will be brought out,
 
 [00:52:04] Art Bell:  
 Sure.

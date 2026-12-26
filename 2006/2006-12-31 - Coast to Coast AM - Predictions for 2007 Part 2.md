@@ -2026,7 +2026,7 @@ Well. Yeah,
 I know. For me, I'm looking for somebody. I'm fifty-seven.
 
 [02:13:38] Art Bell:  
-Uh huh. Well, good luck. This this happened in a strange, unusual way, and it you know it just happened, and it's real, and that's all I can tell you. And it is a it's certainly a May December thirty-first marriage, but we're in love.
+Uh huh. Well, good luck. This happened in a strange, unusual way, and it you know it just happened, and it's real, and that's all I can tell you. And it is a it's certainly a May December thirty-first marriage, but we're in love.
 
 [02:13:56] Caller 50 (Neil):  
 Yeah.

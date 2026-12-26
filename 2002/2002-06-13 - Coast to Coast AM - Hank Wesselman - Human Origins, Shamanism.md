@@ -1271,7 +1271,7 @@ Now this may sound really square, but believe it or not, I have never taken the 
 The late Terence.
 
 [01:23:41] Hank Wesselman:  
-Yes. This this deals with this evolutionary sleeper stuff. If I've got this right, and I believe I do, there are large numbers of us in society at large who have some kind of program on our inner hard drive. Our inner hard drive being our DNA, our genetic code,
+Yes. This deals with this evolutionary sleeper stuff. If I've got this right, and I believe I do, there are large numbers of us in society at large who have some kind of program on our inner hard drive. Our inner hard drive being our DNA, our genetic code,
 
 [01:23:57] Art Bell:  
 Right?

@@ -1389,7 +1389,7 @@ Frozen meat, and it was real really a fascinating experience. I hadn't been out 
 So, in other words, they from time to time might come on a stash, a very ancient stash.
 
 [01:17:33] Caller 2 (Chuck):  
-Right. Well, on this same island, they also dig for these these these artifacts, and when they're digging in these old village sites, they find these meatballs. And this guy called me, and I you know I said yeah, and he says I've got two or three of these. I know where they're at, and I can dig them up for you. So I went out and videoed it, and I got two of these ancient meatballs.
+Right. Well, on this same island, they also dig for these artifacts, and when they're digging in these old village sites, they find these meatballs. And this guy called me, and I you know I said yeah, and he says I've got two or three of these. I know where they're at, and I can dig them up for you. So I went out and videoed it, and I got two of these ancient meatballs.
 
 [01:17:55] Art Bell:  
 Meatballs, you call them?

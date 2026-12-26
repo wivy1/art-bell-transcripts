@@ -877,7 +877,7 @@ Well, see, my thoughts are that if you look at and your point about the Greeks i
 I, uh, wait a minute. I, first of all, I don't know what song he's referring to. Secondly, what-
 
 [01:22:39] Caller 15 (Ryan):  
-The, the song I refer to is the song you started out your, your show with.
+The, the song I refer to is the song you started out your show with.
 
 [01:22:43] Art Bell:  
 No, I started

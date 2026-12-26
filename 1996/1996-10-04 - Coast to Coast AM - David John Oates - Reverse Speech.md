@@ -2079,7 +2079,7 @@ And you know them when you hear them, and my ear has become at least attuned eno
 Yeah.
 
 [01:42:37] Art Bell:  
-This this is clearly a field by itself.
+This is clearly a field by itself.
 
 [01:42:39] David John Oates:  
 Oh, totally. It doesn't fit into any field currently known. It's a whole new industry, completely new technology.

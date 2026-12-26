@@ -1051,7 +1051,7 @@ And my question is, is how close is the Hale-Bopp comet coming into the asteroid
 No, the Hale-Bopp comet is not near the asteroid belt right now. The Hale-Bopp comet is about. It’s, it’s inside the asteroid belt … moment.
 
 [01:43:31] Caller 4:  
-Okay. But my, my idea was that if a comet were to pass through the asteroid belt, whether it's within the planetary plane or not, uh, would—
+Okay. But my idea was that if a comet were to pass through the asteroid belt, whether it's within the planetary plane or not, uh, would—
 
 [01:43:42] Art Bell:  
 Perturbing orbits, that kind of thing?

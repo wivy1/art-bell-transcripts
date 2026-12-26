@@ -130,7 +130,7 @@ Yeah, yeah. It doesn't really matter. You don't need to answer it.
 All right.
 
 [00:06:32] Chuck Shramek:  
-Well, and and one thing the JPL says that CCDs are more sensitive to orange and the lower light waves, which is very true because this this supposedly was an orange or a red star there, but what they never asked me, and what has never come out, is I shot that through a through two filters, a CCD filter and a green filter, so that star should have been very very dim.
+Well, and and one thing the JPL says that CCDs are more sensitive to orange and the lower light waves, which is very true because this supposedly was an orange or a red star there, but what they never asked me, and what has never come out, is I shot that through a through two filters, a CCD filter and a green filter, so that star should have been very very dim.
 
 [00:06:58] Art Bell:  
 And indeed, on re-imaging, it was right.
@@ -982,7 +982,7 @@ But you know, we're living in very different times right now, so I don't think a
 History is replete with scientific jumps with discoveries. Yeah, that have been made indeed, but it's also replete with crucifixions.
 
 [01:06:28] Whitley Strieber:  
-Yes. Yeah. You're right. That's correct. It's a very mixed bag, and it appears that the communities is right now a lot of different areas of the scientific community are up against data that fundamentally challenge their their their paradigms as Einstein's data, to a degree, did challenge some very fundamental paradigms at that time, but not as completely as as some of this some of the natural observations that appear to be being made now. So it's a slightly different picture right now than it was then.
+Yes. Yeah. You're right. That's correct. It's a very mixed bag, and it appears that the communities is right now a lot of different areas of the scientific community are up against data that fundamentally challenge their paradigms as Einstein's data, to a degree, did challenge some very fundamental paradigms at that time, but not as completely as as some of this some of the natural observations that appear to be being made now. So it's a slightly different picture right now than it was then.
 
 [01:07:04] Caller 12:  
 All right, caller. I I am. I also I think like this information is like very important for just like you know the regular people out there to at least be exposed to. Pretty much, I mean, we should know what's going on. I really hate to hear all these things about scientists like kind of keeping it down low and you know you're not. Well, it's not ready to be released to the public.

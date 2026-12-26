@@ -2866,7 +2866,7 @@ I'm with you there, Art. That's that's miracle. The only-
 It really is, and maybe it's another sign of the times.
 
 [03:17:11] Caller 32 (Gray):  
-Yeah, I'm looking forward to the show tomorrow night too. This this was just incredible. I'm glad you're not on Saturday nights, or I would not have a social life whatsoever.
+Yeah, I'm looking forward to the show tomorrow night too. This was just incredible. I'm glad you're not on Saturday nights, or I would not have a social life whatsoever.
 
 [03:17:20] Art Bell:  
 Thanks for the call.

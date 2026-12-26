@@ -1250,7 +1250,7 @@ He says, "Art, I have more photos and technical drawings of Nazi special equipme
 Oh yes.
 
 [01:45:34] Richard C. Hoagland:  
-And I got to tell you that what they were doing in the Antarctic and how that fits into their Gestalt, their their their worldview of who they are and where they came from and where they should rightfully go back.
+And I got to tell you that what they were doing in the Antarctic and how that fits into their Gestalt, their worldview of who they are and where they came from and where they should rightfully go back.
 
 [01:45:45] Art Bell:  
 All right,

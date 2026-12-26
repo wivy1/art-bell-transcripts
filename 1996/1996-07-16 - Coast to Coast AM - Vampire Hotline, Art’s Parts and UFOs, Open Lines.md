@@ -76,7 +76,7 @@ If there's a problem in the market, this is on you know who's watch.
 Yeah, but it's the freshman Republicans who are restricting the monetarist policy, just like Herbert Hoover did.
 
 [00:31:27] Art Bell:  
-Oh, please. I can't take that. You know that's too asinine. I mean, go sell that somewhere else, please. This this is not something the freshman Republicans have managed to get through. I mean, I would even argue with you that it would be causing market troubles had they managed to get it through, but they didn't, and there's no chance they will. So the market absolutely was not reacting to that, and you can only have cooked that up in your ideological narrow little mind so that you can make a call saying something nasty about the Republicans. Look, take it easy on the Republicans. They've got Bob Dole right now. They've got troubles. Just lay off, will you? East of the Rockies, you're on the
+Oh, please. I can't take that. You know that's too asinine. I mean, go sell that somewhere else, please. This is not something the freshman Republicans have managed to get through. I mean, I would even argue with you that it would be causing market troubles had they managed to get it through, but they didn't, and there's no chance they will. So the market absolutely was not reacting to that, and you can only have cooked that up in your ideological narrow little mind so that you can make a call saying something nasty about the Republicans. Look, take it easy on the Republicans. They've got Bob Dole right now. They've got troubles. Just lay off, will you? East of the Rockies, you're on the
 
 [00:32:15] Caller 2 (Jack):  
 Yes, Jack in Charleston, South Carolina.

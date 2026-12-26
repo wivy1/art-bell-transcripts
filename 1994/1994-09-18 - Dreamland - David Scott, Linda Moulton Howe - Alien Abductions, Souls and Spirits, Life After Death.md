@@ -249,7 +249,7 @@ Right.
 Now, where do ghosts fit in? Are ghosts people that simply have not gone to any spirit realm at all, and are somehow trapped here, or is in fact this earth a spirit realm?
 
 [00:29:05] David Scott:  
-Yes, that's very true. This- this Earth itself is a spirit realm. You see, as it's described, if you remember when Mike was on your radio show, he talked about Life in the World Unseen where Hugh Benson described that in concentric circles around the Earth are realms of spirituality.
+Yes, that's very true. This Earth itself is a spirit realm. You see, as it's described, if you remember when Mike was on your radio show, he talked about Life in the World Unseen where Hugh Benson described that in concentric circles around the Earth are realms of spirituality.
 
 [00:29:28] Art Bell:  
 That's right.
@@ -1291,7 +1291,7 @@ Yes, hello.
 Yes, ma'am.
 
 [01:38:17] Caller 14:  
-Yes, my question is, is- you know, the free will and predestination. I grew up believing in that also, but now the way technology is, we're learning that we're comprised of electrons and chemicals, and like an overabundance of testosterone can make us violent and aggressive. You know, so chemicals really can- I think we're going to find out in the years to come. The chemicals are sort of pushing us towards our- our own character, and if that's the case- for instance, like in another thing, the environment.
+Yes, my question is, is- you know, the free will and predestination. I grew up believing in that also, but now the way technology is, we're learning that we're comprised of electrons and chemicals, and like an overabundance of testosterone can make us violent and aggressive. You know, so chemicals really can- I think we're going to find out in the years to come. The chemicals are sort of pushing us towards our own character, and if that's the case- for instance, like in another thing, the environment.
 
 Like if someone was badly abused or neglected as a child, they're going to grow up in certain manner and possibly tend to be abusive to others and maybe violent.
 

@@ -813,7 +813,7 @@ Yeah.
 And and but what's what what we have here, what we have going on here in the Western Hemisphere, which for numerous conditions and world circumstances can't be executed on the other hemisphere, is that all many of these ancient writings, this knowledge, it's literally a library. And why we don't treat our sacred sites here with the validity that they do there is a crime, because much of that knowledge is still intact. We actually have the capability of putting some of the missing pieces together to the puzzle.
 
 [01:21:08] Art Bell:  
-All right, the second stone. There's stone A and stone B on the website. The second stone. I'm sitting here looking at it, trying to figure out what I'm seeing. And again, it sure looks like it looks like some kind of. You know, I'm just going to give you my off-the-cuff impression. Sure. But it looks like a being, a flying being of some sort. Clearly a flying being. Those those must be wings, or perhaps a crude rendition of what somebody else might call an angel.
+All right, the second stone. There's stone A and stone B on the website. The second stone. I'm sitting here looking at it, trying to figure out what I'm seeing. And again, it sure looks like it looks like some kind of. You know, I'm just going to give you my off-the-cuff impression. Sure. But it looks like a being, a flying being of some sort. Clearly a flying being. Those must be wings, or perhaps a crude rendition of what somebody else might call an angel.
 
 [01:21:42] Robert Ghost Wolf:  
 It could be an angel.
@@ -2519,7 +2519,7 @@ Okay, see right, and see my intuitions is telling me that this is a person that 
 May have a personal agenda. He's trying to fill.
 
 [04:46:47] Art Bell:  
-So the answer is follow your your your inner feelings. You'll know.
+So the answer is follow your inner feelings. You'll know.
 
 [04:46:51] Caller 25:  
 Okay, yeah, follow my heart instead of my head.

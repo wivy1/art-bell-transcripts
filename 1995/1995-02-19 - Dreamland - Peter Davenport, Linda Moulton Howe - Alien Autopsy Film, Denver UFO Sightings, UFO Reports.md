@@ -673,7 +673,7 @@ Considering that Albert Einstein went - he went to great lengths to show that th
 Yes.
 
 [00:49:08] Caller 5:  
-Where are these? I'm not trying to be hard-nosed. I'm just wondering, where are these, these UFOs coming from?
+Where are these? I'm not trying to be hard-nosed. I'm just wondering, where are these UFOs coming from?
 
 [00:49:16] Art Bell:  
 All right, thank you. Well, there are many theories about that. Again, I doubt that it's something you want to comment on, Peter. How do they get here? In other words, from the vast distances, if they cannot exceed the speed of light?

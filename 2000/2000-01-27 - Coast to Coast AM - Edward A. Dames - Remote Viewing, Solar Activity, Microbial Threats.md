@@ -1057,7 +1057,7 @@ It does. It really does. And it's very effective. I could give you other example
 All right, are you going to be doing more of this kind of work? You said you were going to be, you know, training medical people, for example. Are there a lot of medical people now that you have trained that are using this in the field?
 
 [01:29:40] Edward A. Dames:  
-No, I'm not going to be doing this with them in the classroom. It will only be strict, hard science diagnostic tools. This this is my own little study area.
+No, I'm not going to be doing this with them in the classroom. It will only be strict, hard science diagnostic tools. This is my own little study area.
 
 [01:29:52] Art Bell:  
 Right.

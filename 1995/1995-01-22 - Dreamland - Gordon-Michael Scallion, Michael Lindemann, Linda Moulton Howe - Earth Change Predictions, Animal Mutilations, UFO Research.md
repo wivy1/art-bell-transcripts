@@ -43,7 +43,7 @@ Intuitive is a term that I'm comfortable with, or futurist.
 Okay, futurist or intuitive-they're both good. Now, there was a brief reference in the little thing I read, the bio at the beginning, to how all this occurred to you. Can you give us a brief history?
 
 [00:04:07] Gordon-Michael Scallion:  
-In the ’70s, I was living in Florida, and my, my real-world job at that time was electronics. And in 1979, while I was with a client, I lost my voice. It would be like someone had turned a switch.
+In the ’70s, I was living in Florida, and my real-world job at that time was electronics. And in 1979, while I was with a client, I lost my voice. It would be like someone had turned a switch.
 
 [00:04:25] Art Bell:  
 You mean it just stopped?

@@ -149,7 +149,7 @@ Yes. And then they said, if you tell some media person I told you this, I'll den
 I see.
 
 [00:12:12] Jim Berkland:  
-But he never changes in his final report. And they've done this time after time, and that's why in this this month's newsletter, I've just stopped being on the defensive. I've gone offensive, and said, "If they're so damn good, what's their record?"
+But he never changes in his final report. And they've done this time after time, and that's why in this month's newsletter, I've just stopped being on the defensive. I've gone offensive, and said, "If they're so damn good, what's their record?"
 
 [00:12:27] Art Bell:  
 Well, that's a good question. Actually, do they have one? Has USGS ever indulged in official prediction, and if so, what is there? With

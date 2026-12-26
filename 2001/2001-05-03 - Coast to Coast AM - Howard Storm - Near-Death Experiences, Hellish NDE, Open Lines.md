@@ -1556,7 +1556,7 @@ Yes.
 So I went through abuse in that ward as well. Forgive me, it's shaken me up. I'm still dealing with it. When I was under the gas, I did not go through an extended scenario like his. His is quite remarkable in all the literature. I've never seen its like. What I do want to say to the people listening from my own sincere experience, I went into a very dark place where you couldn't do anything. I didn't see beings. There were other things that occurred, but you couldn't do anything. It's like when you're on this earth, when you're on this earth in physical form, you can have some action in the world. And I know from studying Gurdjieff and other deeply esoteric, there's a great power of action in the world. That's one thing I wanted to bring up.
 
 [02:27:32] Art Bell:  
-Okay. Well, your your your impression of him after listening, though, was that he was telling the absolute truth.
+Okay. Well, your impression of him after listening, though, was that he was telling the absolute truth.
 
 [02:27:38] Caller 12 (Eric):  
 Oh, absolutely. I mean, there's a certain a number of psychological indications. That being my field and my bent, and this utter sincerity, the man. You know, there wasn't a lot of flash.

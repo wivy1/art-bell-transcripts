@@ -1765,7 +1765,7 @@ What about if you? Yeah.
 Kill you
 
 [01:55:58] Art Bell:  
-What if Elaine took me back to that moment when I crashed in my hang glider, which is how I did it, and the big arm came down about 2 inches above my, my elbow and broke my arm, but good. Compound fracture.
+What if Elaine took me back to that moment when I crashed in my hang glider, which is how I did it, and the big arm came down about 2 inches above my elbow and broke my arm, but good. Compound fracture.
 
 [01:56:12] Elaine Stevens:  
 Oh!

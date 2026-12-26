@@ -119,7 +119,7 @@ It's hard for me to grasp, and maybe you're going to be able to explain after th
 Yes, to a certain degree. I can't be as specific as the scientists did that Mr. Miller gathered up as a team, but I think I can put it in layperson's terms, and I'm a layperson when it comes to this kind of when it comes to thermodynamics and of the universe. I think I can get the message across.
 
 [00:20:03] Art Bell:  
-All right. As far as the sun is concerned, Ed, your your your statement is that this is the beginning of the kill shot cycle itself.
+All right. As far as the sun is concerned, Ed, your statement is that this is the beginning of the kill shot cycle itself.
 
 [00:20:12] Edward A. Dames:  
 Correct. Correct. You're going to see a lot more of these very angry, nasty, active solar regions, big flares.

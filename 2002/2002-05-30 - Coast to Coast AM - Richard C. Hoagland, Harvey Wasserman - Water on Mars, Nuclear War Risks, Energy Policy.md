@@ -1884,7 +1884,7 @@ It's fueling power plants, you know, factories.
 But that means they have a lot more congressmen and senators than you do.
 
 [01:58:05] Harvey Wasserman:  
-Well, yes and no, because the economics now are working in our favor. You know, the breakthroughs in wind power, the photovoltaic cells, which convert electricity from directly from sunlight, the fuel cells. This stuff has hit the mainstream media now. These these are no longer tree hugger issues here.
+Well, yes and no, because the economics now are working in our favor. You know, the breakthroughs in wind power, the photovoltaic cells, which convert electricity from directly from sunlight, the fuel cells. This stuff has hit the mainstream media now. These are no longer tree hugger issues here.
 
 [01:58:22] Art Bell:  
 I know, but as I said earlier, I know the Bush administration is embracing the fuel cell concept, but I think they're figuring they're going to be filled up using fossil fuels, not wind power.

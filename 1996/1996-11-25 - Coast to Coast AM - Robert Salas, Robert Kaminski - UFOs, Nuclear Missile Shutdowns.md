@@ -454,7 +454,7 @@ Position
 Position of the Air Force, even in 1991.
 
 [00:24:26] Art Bell:  
-Now, you've had a lot of time, obviously, since this occurred, to reflect on this. A UFO, 15 missiles shutting down, ICBMs. Any any thoughts on what the message was, if there was one?
+Now, you've had a lot of time, obviously, since this occurred, to reflect on this. A UFO, 15 missiles shutting down, ICBMs. Any thoughts on what the message was, if there was one?
 
 [00:24:46] Robert Salas:  
 Yes. To me, the message seemed clear that basically, stay away from nuclear weapons, or or at least try to get rid of your nuclear weapons. That seemed to be the message because that that was the only direct impact from these sightings. They shut these missiles down, and that was about it.

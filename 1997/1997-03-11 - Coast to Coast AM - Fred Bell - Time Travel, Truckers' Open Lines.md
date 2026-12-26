@@ -296,7 +296,7 @@ Well, they were big on respecting the human body because the Egyptians knew. You
 Right.
 
 [00:17:29] Fred Bell:  
-So we need to have the physical plane. But the belief systems that are established on the physical plane become a reality in the hereafter, not forever, not for eternity, but for a time period, which is another time period, another another series of times that interrelated with the time here. But if we were looking at it, it would be a much longer time period than we have here, and that becomes the astral plane. And then, of course, the next plane is a plane beyond that. If you were to go into physics, you would go into atomic particles, you know, atoms. Then you go into subatomic particles, and you go into like sub-subatomic particles. We'd go from, you know, we'd be going from electrons and protons into hadrons, into quarks, into omega's, and on and on and on as a physicist. This, this is just the particle standpoint of how the progression goes. Okay, so when we would deal with the astral plane, we would be dealing with the hereafter and the area of the human soul going through that lesson of incarnating and going to the astral plane and incarnating. In other words, the doctrine of reincarnation takes place until the soul realizes that journey isn't necessary any longer, and the person goes into a transcendental higher, more inner spot.
+So we need to have the physical plane. But the belief systems that are established on the physical plane become a reality in the hereafter, not forever, not for eternity, but for a time period, which is another time period, another another series of times that interrelated with the time here. But if we were looking at it, it would be a much longer time period than we have here, and that becomes the astral plane. And then, of course, the next plane is a plane beyond that. If you were to go into physics, you would go into atomic particles, you know, atoms. Then you go into subatomic particles, and you go into like sub-subatomic particles. We'd go from, you know, we'd be going from electrons and protons into hadrons, into quarks, into omega's, and on and on and on as a physicist. This is just the particle standpoint of how the progression goes. Okay, so when we would deal with the astral plane, we would be dealing with the hereafter and the area of the human soul going through that lesson of incarnating and going to the astral plane and incarnating. In other words, the doctrine of reincarnation takes place until the soul realizes that journey isn't necessary any longer, and the person goes into a transcendental higher, more inner spot.
 
 [00:18:44] Art Bell:  
 All right, we're
@@ -3854,7 +3854,7 @@ No, I didn't know anything about it.
 Well, then now, no, it's seven-point plus.
 
 [03:01:23] Caller 51:  
-Wow. My my cat's been acting up all day. Really weird, doing unusual things.
+Wow. My cat's been acting up all day. Really weird, doing unusual things.
 
 [03:01:29] Art Bell:  
 Right.

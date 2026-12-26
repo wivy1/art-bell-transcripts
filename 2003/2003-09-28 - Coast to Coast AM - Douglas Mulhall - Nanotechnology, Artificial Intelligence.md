@@ -1229,7 +1229,7 @@ Really?
 There's a bunch of universities out there right now that are installing robotic controls into all-terrain vehicles, and those terrain vehicles have to go from a Los Angeles to Las Vegas without any human input. They don't find out the route until two hours before the race starts. So they have to build these vehicles, put the software in them, figure out how to get there, and then program them within two hours of receiving the information, and then off they go on their own, and everyone waits at the other end.
 
 [01:54:57] Art Bell:  
-Well, all I can say is God help Baker and Barstow. That's incredible. That's incredible. All right, I'm going to drag you over here now. There's there is this little thing called gray goo, and from all the technical people in nanotechnology that I've talked about, they all say, "Yep, it's true." Now, please, as best you can, and in the most non-technical way you can, please explain to us what gray goo is and its its potential consequences.
+Well, all I can say is God help Baker and Barstow. That's incredible. That's incredible. All right, I'm going to drag you over here now. There's there is this little thing called gray goo, and from all the technical people in nanotechnology that I've talked about, they all say, "Yep, it's true." Now, please, as best you can, and in the most non-technical way you can, please explain to us what gray goo is and its potential consequences.
 
 [01:55:32] Douglas Mulhall:  
 Gray goo comes from a machine thinking that carbon-based life forms are food.

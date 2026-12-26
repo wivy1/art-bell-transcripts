@@ -126,7 +126,7 @@ That's good news, and I'm glad to have something over on the other side. But I w
 [00:16:05] Bruce Goldberg:  
 Well, you can document age progression first, and obviously this is what we did on the three patients that were kind enough to come on The Other Side with me last or two months ago for NBC at the show. Were patients who I had to work with about five years prior to the show, and what we did was I followed them up. I followed them through.
 
-One of them was a case of a woman who had AIDS, and she was able to perceive into the future where she was able to be taken off experimental medication that was not working, and her immune system would respond between let's say four and five times the the quality that it was would have won it would have done had the medication worked. That's exactly what happened. Her her CD4 count is now six times what it was back about in March of last year as a result of being taken off the medication.
+One of them was a case of a woman who had AIDS, and she was able to perceive into the future where she was able to be taken off experimental medication that was not working, and her immune system would respond between let's say four and five times the the quality that it was would have won it would have done had the medication worked. That's exactly what happened. Her CD4 count is now six times what it was back about in March of last year as a result of being taken off the medication.
 
 [00:16:52] Art Bell:  
 And she came off that medication based on the progression.

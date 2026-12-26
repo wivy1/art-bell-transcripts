@@ -2597,7 +2597,7 @@ And by the way, it isn't altogether an optimistic scenario, even in my mind. I m
 Yes.
 
 [02:59:41] Seth Shostak:  
-And at least in the 1780s, when Captain Cook and so forth was exploring the South Pacific, he was under orders from the British Admiralty to be a good guy and not kill these people and not interfere with their their their society in any way. Just to land, get some food and water, you know, learn something about them, write it up, and sail away. So it was supposed to be a benign visit, but it didn't work out that way. He brought disease, not intentionally.
+And at least in the 1780s, when Captain Cook and so forth was exploring the South Pacific, he was under orders from the British Admiralty to be a good guy and not kill these people and not interfere with their society in any way. Just to land, get some food and water, you know, learn something about them, write it up, and sail away. So it was supposed to be a benign visit, but it didn't work out that way. He brought disease, not intentionally.
 
 [03:00:08] Art Bell:  
 That's right.

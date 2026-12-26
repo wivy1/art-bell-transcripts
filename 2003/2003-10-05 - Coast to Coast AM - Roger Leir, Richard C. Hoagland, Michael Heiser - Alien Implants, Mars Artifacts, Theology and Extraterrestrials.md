@@ -1016,7 +1016,7 @@ Well, I'm on a dial up over here. All right. Well, trust me when I tell you, man
 Have to be persistent.
 
 [01:06:55] Art Bell:  
-Okay. So for those those who haven't made it, describe in words simply what's there.
+Okay. So for those who haven't made it, describe in words simply what's there.
 
 [01:07:03] Richard C. Hoagland:  
 Radio before the internet.
@@ -2737,7 +2737,7 @@ But it said something about Earth being created.
 Yeah, but Earth is an ill-defined term.
 
 [02:38:03] Michael Heiser:  
-And Genesis says that God created everything in the heavenly host. I mean, you have to realize, Art. Again, this is not a road that theology has not been down. The laity doesn't realize that because the laity, quite frankly, is complacent, and the negative way of saying that is they're smug. They're theologically smug, and I, I just think that if this is reality, and again I'm not omniscient. I don't know if Richard's right. I, I look at his what he's doing as a credible attempt to try to establish this. You know, and I'm not going to compare him to people I don't think are credible that you know I've dealt with before, but this is not a road that theology has not been down. And if he's right, this, this is part of general revelation. It's part of the creation. It's part of what God did, and we need to understand it.
+And Genesis says that God created everything in the heavenly host. I mean, you have to realize, Art. Again, this is not a road that theology has not been down. The laity doesn't realize that because the laity, quite frankly, is complacent, and the negative way of saying that is they're smug. They're theologically smug, and I, I just think that if this is reality, and again I'm not omniscient. I don't know if Richard's right. I, I look at his what he's doing as a credible attempt to try to establish this. You know, and I'm not going to compare him to people I don't think are credible that you know I've dealt with before, but this is not a road that theology has not been down. And if he's right, this is part of general revelation. It's part of the creation. It's part of what God did, and we need to understand it.
 
 [02:38:54] Richard C. Hoagland:  
 You want to hear something really freaky, gentlemen? When Mike and I planned this, you know, and discussed it, and he finally got the go ahead from the university. I had no idea that the lead story in this month's Atlantic Monthly, which is a main mainstream publication,

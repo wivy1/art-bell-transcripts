@@ -1459,7 +1459,7 @@ I know it has to resynchronize with a national period standard.
 That's correct. That is exactly correct, and it appears to be still ticking at the moment.
 
 [01:56:09] Edward A. Dames:  
-So we could turn our attention to your your your ceiling fan or your air conditioner, anything that has motor in it, or to the entire, or to your entire studio.
+So we could turn our attention to your ceiling fan or your air conditioner, anything that has motor in it, or to the entire, or to your entire studio.
 
 [01:56:18] Art Bell:  
 No, no, no, no, no, no, no, no.

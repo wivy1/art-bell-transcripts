@@ -110,7 +110,7 @@ It is not endless. We come to this world, and this world is a schoolroom. We lea
 There are a lot of obvious questions about reincarnation, and I guess they're answered by karma. But I've never fully understood them. For example, it seems as though people in this life, a lot of them, the bad guys, get to live long, luxurious, wealthy lives and a lot of poor people who are do-gooders seem to suffer, and they are the poor and the starving all over the world. It just sort of doesn't make sense to me.
 
 [00:12:15] Elizabeth Clare Prophet:  
-Well, Paul says, "God is not mocked; whatsoever a man soweth, that shall he also reap." And what we are doing and what we are seeing is, we are reaping the good and the bad of our past lives, and we are sowing again, hopefully for a better harvest. And because we do not see that these power people are Themselves have a tremendously heavy karma, and that God is dealing with them, then we begin to feel well. God is unjust. Whereas, if you take the poor people in the world who have nothing, they have a certain karma that they are working through also, and we can help them by our love, by sending them food, clothing, and so forth. I mean, we are here to help the poor, and we have to realize that this power elite, a certain part of it, is not even the type of people that that most people are on Earth. These these are powerful beings that are fallen angels that move on the left side, the left side of the coin, if you will have it.
+Well, Paul says, "God is not mocked; whatsoever a man soweth, that shall he also reap." And what we are doing and what we are seeing is, we are reaping the good and the bad of our past lives, and we are sowing again, hopefully for a better harvest. And because we do not see that these power people are Themselves have a tremendously heavy karma, and that God is dealing with them, then we begin to feel well. God is unjust. Whereas, if you take the poor people in the world who have nothing, they have a certain karma that they are working through also, and we can help them by our love, by sending them food, clothing, and so forth. I mean, we are here to help the poor, and we have to realize that this power elite, a certain part of it, is not even the type of people that that most people are on Earth. These are powerful beings that are fallen angels that move on the left side, the left side of the coin, if you will have it.
 
 [00:13:27] Art Bell:  
 Oh,
@@ -1013,7 +1013,7 @@ They want to be able to protect their families and their homes, and they live al
 You bet.
 
 [01:32:20] Elizabeth Clare Prophet:  
-And they have their their their private weapons, which I don't think is any of my business or anybody else's business.
+And they have their private weapons, which I don't think is any of my business or anybody else's business.
 
 [01:32:27] Art Bell:  
 I couldn't agree with you more. And so then the guns that are possessed, not by your church, but by the individuals who are part of it, might conceivably be used if the worst occurred. If this change, and by the way, you may have heard at the beginning of the hour. And I want to ask you: Have you noted that whether it's a Native American, or a Catholic priest, or a prophet, or Elizabeth Clare Prophet, or so many, many others, through different venues and visions and avenues, they all you all seem to be saying about the same thing, and that is that we are rushing toward a change. So, are there other paths, Elizabeth, that are valid and see and are able to see the same things that you have been shown?

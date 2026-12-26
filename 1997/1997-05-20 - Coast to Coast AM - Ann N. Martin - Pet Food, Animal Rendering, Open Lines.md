@@ -3256,7 +3256,7 @@ Religious experiences with the weather?
 Yes.
 
 [03:14:37] Art Bell:  
-Yeah. See, this this is why I generally at this point cut you off. See, as I just did. Religious experiences with the weather. So you see, you just very conveniently to prove my point slipped right into one of those categories. I don't have time to develop a long conversation, particularly toward the end of the show, about religious experiences with regard to the weather. Unless by that you mean that on God's green earth it rains occasionally. I you know I just don't know. I'm sorry. West of the Rockies, you're on the air. Hello.
+Yeah. See, this is why I generally at this point cut you off. See, as I just did. Religious experiences with the weather. So you see, you just very conveniently to prove my point slipped right into one of those categories. I don't have time to develop a long conversation, particularly toward the end of the show, about religious experiences with regard to the weather. Unless by that you mean that on God's green earth it rains occasionally. I you know I just don't know. I'm sorry. West of the Rockies, you're on the air. Hello.
 
 [03:15:21] Caller 38 (Don):  
 Hello, Art. This is Don from the Olympic Peninsula.

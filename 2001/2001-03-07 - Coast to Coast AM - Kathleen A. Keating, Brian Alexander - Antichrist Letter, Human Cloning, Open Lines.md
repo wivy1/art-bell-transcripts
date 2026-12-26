@@ -3758,7 +3758,7 @@ No, no, it's not that. It's just I somehow I got a feeling this thing's been wit
 describe this evil. I mean, describe how it makes you feel, or how you think it's why you think it's evil.
 
 [03:02:32] Caller 36 (Tony):  
-Well, it got in touch with me last April. This this next month will be one year, and it introduced itself as Abby Gay, Abby Gay, and it showed me a picture of a goat, and the goat had a kind of a silly grin on his face, you know,
+Well, it got in touch with me last April. This next month will be one year, and it introduced itself as Abby Gay, Abby Gay, and it showed me a picture of a goat, and the goat had a kind of a silly grin on his face, you know,
 
 [03:02:48] Art Bell:  
 A grinning goat.

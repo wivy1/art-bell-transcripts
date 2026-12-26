@@ -408,7 +408,7 @@ Yeah, a compassionate being. The Buddhas, the Christ. There have been- I mean, t
 Yes, this compassionate being, angel, whatever. Then, what are all his teachings? How do you deal with those? How do you deal with the Bible? I'm going to ask you before my audience does.
 
 [00:35:13] Michael Cremo:  
-Oh, well, I think in the Bible you definitely have the picture of this cosmic hierarchy. You have the supreme being on top. You have various categories of angels. You look in the first parts of Genesis. You have apparently some descriptions of some extraterrestrial contacts with Earth, and even some, some of these beings mating with terrestrial humans. You know, seeing the daughters of the Earth as being fair and having them as wives.
+Oh, well, I think in the Bible you definitely have the picture of this cosmic hierarchy. You have the supreme being on top. You have various categories of angels. You look in the first parts of Genesis. You have apparently some descriptions of some extraterrestrial contacts with Earth, and even some of these beings mating with terrestrial humans. You know, seeing the daughters of the Earth as being fair and having them as wives.
 
 [00:35:49] Art Bell:  
 Okay, so you find support for all of this then in the Bible.
@@ -574,7 +574,7 @@ She still maintains- still, she is still sticking by her guns, and she and I wer
 I know Sightings, of course.
 
 [00:53:08] Michael Cremo:  
-Right, and she's trying to get that message out. Now, this, this is one example of some very direct suppression that's going on.
+Right, and she's trying to get that message out. Now, this is one example of some very direct suppression that's going on.
 
 In another field, this Dr. John Mack, who's a psychiatrist at Harvard University.
 

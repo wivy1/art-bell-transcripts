@@ -1490,7 +1490,7 @@ One of the few places where they don't need a search warrant.
 So the yes might have been sort of a last ditch, maybe once I say yes, they won't bother that kind of attempt.
 
 [02:23:27] Candice DeLong:  
-Right, but look, but look what happened. Just because she was on her game that day and a little suspicious of this this this man who did look Middle Eastern, and one thing led to another, and that act alone, God knows what she prevented from happening in Seattle.
+Right, but look, but look what happened. Just because she was on her game that day and a little suspicious of this man who did look Middle Eastern, and one thing led to another, and that act alone, God knows what she prevented from happening in Seattle.
 
 [02:23:49] Art Bell:  
 Now, do you think that there could be a case made that non-U.S. citizens who are here for whatever reason would be shown the door as much for their own safety as ours. I mean, could you make that?
@@ -1823,7 +1823,7 @@ Yeah, but the
 Two taped interviews are good enough for me.
 
 [02:50:19] Art Bell:  
-Your your book is Special Agent: My Life on the Front Lines as a Woman in the FBI. How's your book doing?
+Your book is Special Agent: My Life on the Front Lines as a Woman in the FBI. How's your book doing?
 
 [02:50:25] Candice DeLong:  
 Well, thanks to you and your interview last August, it went into bestseller status on Amazon right away, and the paperback just came out about three weeks ago. It's doing well.

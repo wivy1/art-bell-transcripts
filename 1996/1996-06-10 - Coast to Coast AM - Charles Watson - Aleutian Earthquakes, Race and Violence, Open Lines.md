@@ -75,7 +75,7 @@ Yeah, no, it's pretty brutal weather out there, and most of these islands are vo
 How unusual is this?
 
 [00:07:25] Charles Watson:  
-Well, there's been quite a few earthquakes in the last in this century out there, mostly beginning about 1957 with the great Aleutian 9.1 quake. This this was the mother of all quakes, aside from the Alaska 64 quake.
+Well, there's been quite a few earthquakes in the last in this century out there, mostly beginning about 1957 with the great Aleutian 9.1 quake. This was the mother of all quakes, aside from the Alaska 64 quake.
 
 [00:07:43] Art Bell:  
 Did you say 9.1?
@@ -147,7 +147,7 @@ Right. Oh no, they felt it strongly, but no damage. You know, and you, I imagine
 Yeah. How do we then tie that to when California falls in the ocean?
 
 [00:10:26] Charles Watson:  
-I don't know. But don't know, but but I got to tell you, all right. This this has been real exciting for the month of June. We normally issue about twenty bulletins a month on an average, and for the first 10 days, I've issued twenty-two so far in the month of June.
+I don't know. But don't know, but but I got to tell you, all right. This has been real exciting for the month of June. We normally issue about twenty bulletins a month on an average, and for the first 10 days, I've issued twenty-two so far in the month of June.
 
 [00:10:44] Art Bell:  
 Yes.
@@ -615,7 +615,7 @@ Yeah, if they if they'd like to get a fax, they can call us at 1-800-852-2960 an
 All right.
 
 [00:38:29] Charles Watson:  
-They can go visit our web page at `www.seismo-watch.com`, and they can leave me or our group a message that they'd like to receive these these bulletins.
+They can go visit our web page at `www.seismo-watch.com`, and they can leave me or our group a message that they'd like to receive these bulletins.
 
 [00:38:44] Art Bell:  
 All right, but I really, really, really love your fax service. I mean, I get boom, an earthquake occurs, and I've got a nice a drawing of the world geography shows me just where it is and all the information about it. That's 1-800-852-2960. Right. That's

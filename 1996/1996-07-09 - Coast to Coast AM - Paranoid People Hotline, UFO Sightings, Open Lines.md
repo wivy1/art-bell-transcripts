@@ -688,7 +688,7 @@ I'm well. I wanted to discuss the AIDS. So news reporting has come out recently 
 Not cure.
 
 [00:48:45] Caller 10 (Terrence):  
-Yeah, control, control, control. Only 65% of the people get some some recovery, but they're devastated by the side effects. I'm the fella who's the practitioner, and we talked a couple weeks ago. Sent you a long fax.
+Yeah, control, control, control. Only 65% of the people get some recovery, but they're devastated by the side effects. I'm the fella who's the practitioner, and we talked a couple weeks ago. Sent you a long fax.
 
 [00:49:02] Art Bell:  
 Devastated by the side effects. Well, as opposed to what? Dying.

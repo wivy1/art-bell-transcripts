@@ -1749,7 +1749,7 @@ I take it that Juneau's had more normal weather. You get a lot of rain there in 
 Right. It's cloudy right now, but it's you know it's been quite sunny, you know, a little warm, and you know, we haven't had as much rain as we usually get, and it's been quite dry.
 
 [02:17:45] Art Bell:  
-Right. Right. Your your town, Juneau, is one that I've never been in, and the only way anybody gets to Juneau is either by ship or by airplane, right?
+Right. Right. Your town, Juneau, is one that I've never been in, and the only way anybody gets to Juneau is either by ship or by airplane, right?
 
 [02:17:56] Caller 26:  
 Right.

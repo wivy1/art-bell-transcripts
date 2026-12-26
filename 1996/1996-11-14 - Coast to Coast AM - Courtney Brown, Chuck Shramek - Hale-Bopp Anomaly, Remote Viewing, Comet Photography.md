@@ -308,7 +308,7 @@ Yeah.
 Yeah. All right.
 
 [00:42:13] Chuck Shramek:  
-I hear your your voice echoing through the halls there at work all the time, and listen to you all the time here at home.
+I hear your voice echoing through the halls there at work all the time, and listen to you all the time here at home.
 
 [00:42:18] Art Bell:  
 I see. All right. Well, you are an amateur astronomer, yes?

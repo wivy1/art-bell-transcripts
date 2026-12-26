@@ -2540,7 +2540,7 @@ Hello, Art. This is Mark in Redding on listening on KQMS.
 KQMS Redding. Yes, Mark.
 
 [02:13:28] Caller 32 (Mark):  
-In that debate that you had earlier, I think both of the callers kind of missed the point, and that being that, well, for example, if you look at everything that Agent X said about Waco, every time he referred to the Second Amendment or guns, he always used the word possession. Possession is only half of the equation. The Second Amendment says to keep and bear arms. Keep means ownership. Bear means possession. If he's saying that you only have the right to possess a gun, then you're missing half of what you should have in the way of rights already. Now, I mean, this this goes back as far as English common law, where true ownership, true property rights, included both ownership and possession.
+In that debate that you had earlier, I think both of the callers kind of missed the point, and that being that, well, for example, if you look at everything that Agent X said about Waco, every time he referred to the Second Amendment or guns, he always used the word possession. Possession is only half of the equation. The Second Amendment says to keep and bear arms. Keep means ownership. Bear means possession. If he's saying that you only have the right to possess a gun, then you're missing half of what you should have in the way of rights already. Now, I mean, this goes back as far as English common law, where true ownership, true property rights, included both ownership and possession.
 
 [02:14:20] Art Bell:  
 Right.

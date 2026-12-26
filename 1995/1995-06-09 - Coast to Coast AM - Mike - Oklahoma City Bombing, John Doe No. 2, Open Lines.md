@@ -3249,7 +3249,7 @@ Yeah, I'm calling. My name is Joe, and calling from San Diego.
 Hi, Joe.
 
 [03:23:45] Caller 42 (Joe):  
-Hey, Vincent here. I noticed I've been listening every time some, some of these people call in, talk about this fella Ted L. Gunderson. You cut him off the air.
+Hey, Vincent here. I noticed I've been listening every time some of these people call in, talk about this fella Ted L. Gunderson. You cut him off the air.
 
 [03:23:53] Art Bell:  
 Well, no, I just- when it gets to allegations that are not established yet.

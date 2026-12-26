@@ -463,7 +463,7 @@ Yeah.
 Maybe more than just what they seem to be-organs, more than just a pump. In other words, they may actually contain some element that is us, intellectually.
 
 [00:36:22] Caller 6 (Wes):  
-Yeah. Well, I don't know. I I kind of looking at just what you've talked about. I've done a little reading just on my own about well, what it involved basically is alternative, really radically alternative nutritional approaches to not not so much health, but just your your your state of being in general.
+Yeah. Well, I don't know. I I kind of looking at just what you've talked about. I've done a little reading just on my own about well, what it involved basically is alternative, really radically alternative nutritional approaches to not not so much health, but just your state of being in general.
 
 [00:36:40] Art Bell:  
 Yes.

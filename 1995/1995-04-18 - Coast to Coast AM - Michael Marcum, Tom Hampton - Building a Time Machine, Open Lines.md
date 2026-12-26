@@ -600,7 +600,7 @@ Oh, heck, no.
 Uh-huh.
 
 [00:25:05] Michael Marcum:  
-They were noticed immediately. They were gone then. But these, these were just sitting by a substation in King City.
+They were noticed immediately. They were gone then. But these were just sitting by a substation in King City.
 
 [00:25:13] Art Bell:  
 Just sitting there.
@@ -3758,7 +3758,7 @@ Yeah, I really did. I have a kind of a clue. Hopefully, it'll be of some use to 
 Oh, well, listen- you're talking Star Wars technology here, I believe.
 
 [02:46:48] Caller 33 (Todd):  
-This this actually involved theoretical time reversal of a laser beam.
+This actually involved theoretical time reversal of a laser beam.
 
 [02:46:53] Art Bell:  
 Oh, no kidding!

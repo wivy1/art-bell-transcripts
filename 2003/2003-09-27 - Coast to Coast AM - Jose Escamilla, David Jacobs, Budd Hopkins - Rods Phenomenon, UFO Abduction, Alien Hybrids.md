@@ -937,7 +937,7 @@ Yeah, exactly. And that's what a lot of people feel that that the future is goin
 To climax, yeah,
 
 [01:42:16] David Jacobs:  
-Right. At which point they go ahead and take the egg, and there's something that physiologically takes place that facilitates the egg taking, and I've seen this this this procedure literally hundreds of times, and that is not an exaggeration.
+Right. At which point they go ahead and take the egg, and there's something that physiologically takes place that facilitates the egg taking, and I've seen this procedure literally hundreds of times, and that is not an exaggeration.
 
 [01:42:30] Art Bell:  
 Well, why is that unusual to contemplate? I mean, after all, normally all of this begins to take place with that thing we call sex, right? And so maybe there's some aspect of the actual act of sex that goes well in the way that a mother feeding a child goes well. I mean, some part of it that's important.

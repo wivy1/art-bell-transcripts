@@ -102,7 +102,7 @@ Yeah, they've had a series.
 For reviewers, that kind of thing?
 
 [00:08:41] Richard C. Hoagland:  
-For the international press and the television press and the print press. These these are the usual dog and pony shows where you at great expense fly in all these people.
+For the international press and the television press and the print press. These are the usual dog and pony shows where you at great expense fly in all these people.
 
 [00:08:50] Art Bell:  
 Yep.

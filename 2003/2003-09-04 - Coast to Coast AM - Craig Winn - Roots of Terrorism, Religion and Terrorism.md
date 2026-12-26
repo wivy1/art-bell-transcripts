@@ -1883,7 +1883,7 @@ Yes.
 Yeah. But what I'm concerned about is I think the press is very controlled. I know we're not getting the news correctly.
 
 [02:37:12] Craig Winn:  
-Yeah, it's not actually controlled, but the press all belongs to. They share a common sense that's that's part of this religion of political incorrectness, if you will. Right. Exactly. And because if you step an inch outside of the circle that of political correctness, You are are publicly ostracized, kicked, raped by all these tolerant practitioners of political correctness. You become yesterday's news if you are in the mainstream media and you step outside of their their their circle. And so it's not so much a conspiracy or an organ. It's just they. If you want to prevail in the mainstream media, you got to play by their rules.
+Yeah, it's not actually controlled, but the press all belongs to. They share a common sense that's that's part of this religion of political incorrectness, if you will. Right. Exactly. And because if you step an inch outside of the circle that of political correctness, You are are publicly ostracized, kicked, raped by all these tolerant practitioners of political correctness. You become yesterday's news if you are in the mainstream media and you step outside of their circle. And so it's not so much a conspiracy or an organ. It's just they. If you want to prevail in the mainstream media, you got to play by their rules.
 
 [02:37:54] Art Bell:  
 Okay. Well, you haven't just stepped out of it. You've taken a giant leap.

@@ -1109,7 +1109,7 @@ Oh, he was out of control. We were listening to him direct, they all went nuts i
 Wow! All right, uh, East of the Rockies, you're on the air with Randolph Winters. Good morning.
 
 [01:31:20] Caller 10:  
-OK. Well, I have a question for your, your guest:
+OK. Well, I have a question for your guest:
 
 [01:31:24] Art Bell:  
 Go ahead.

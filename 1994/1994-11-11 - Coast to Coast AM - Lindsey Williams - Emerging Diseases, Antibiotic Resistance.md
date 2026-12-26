@@ -1525,7 +1525,7 @@ Hi. Yeah. This is Craig in Chico.
 Yes, Craig.
 
 [02:00:41] Caller 16 (Craig):  
-Hey. This, this sounds like more snake oil to me. I have a question. I haven't heard any independent confirmation of your observations.
+Hey. This sounds like more snake oil to me. I have a question. I haven't heard any independent confirmation of your observations.
 
 [02:00:49] Art Bell:  
 Well, he's been laying down documentation all along the way.

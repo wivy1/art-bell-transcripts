@@ -1741,7 +1741,7 @@ I saw some of these photographs this past weekend.
 Yes, and
 
 [01:29:59] Don Ecker:  
-and I've got to tell you that although some of them appeared, shall we say, strange, I was not able to see what I've had a number of people tell me that heard your broadcast originally with him. Some of these fantastic structures, as they were described. Now this this coming weekend, you you know, I have a satellite program on the cable radio network.
+and I've got to tell you that although some of them appeared, shall we say, strange, I was not able to see what I've had a number of people tell me that heard your broadcast originally with him. Some of these fantastic structures, as they were described. Now this coming weekend, you you know, I have a satellite program on the cable radio network.
 
 [01:30:22] Art Bell:  
 Yes, I do.

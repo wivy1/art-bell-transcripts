@@ -1254,7 +1254,7 @@ You know, it's possible. If I hadn't have had the rest of the experience, and yo
 Yeah, yeah.
 
 [01:31:39] Robert D. Miles:  
-But what I know is that at the time this this occurred, that's what it looked like.
+But what I know is that at the time this occurred, that's what it looked like.
 
 [01:31:47] Art Bell:  
 Okay.
@@ -1386,7 +1386,7 @@ Well, yeah, I realize that, and I also realize that it's very important to get t
 Yeah, fair enough. So what word? I mean, what was the meat of the briefing? You were shown what?
 
 [01:37:59] Robert D. Miles:  
-Okay, first of all, I was told a bit about the Federation, and about the. Remember that this this happened prior to Star Wars.
+Okay, first of all, I was told a bit about the Federation, and about the. Remember that this happened prior to Star Wars.
 
 [01:38:09] Art Bell:  
 Okay.

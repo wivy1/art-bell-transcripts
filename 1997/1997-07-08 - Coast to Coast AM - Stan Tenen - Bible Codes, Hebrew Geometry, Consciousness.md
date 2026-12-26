@@ -1268,7 +1268,7 @@ Well, actually, yes and no. I haven't tried anything like that, and I wouldn't e
 The reason I used a seven base and progressed it to twelve was because of the scribes during the time of the writing. So I thought that would be an interesting way to do it.
 
 [02:37:46] Stan Tenen:  
-Well, I, I don't know anything about that, and I guess I feel like our, our audience feels. I'm not really following completely what you were saying. So I guess we're all sort of in that same boat. Um…
+Well, I, I don't know anything about that, and I guess I feel like our audience feels. I'm not really following completely what you were saying. So I guess we're all sort of in that same boat. Um…
 
 [02:38:01] Art Bell:  
 Hello?

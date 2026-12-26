@@ -1563,7 +1563,7 @@ This and sometimes you're asking, many times you're asking them to break interna
 Right.
 
 [01:31:23] John A. Nolan:  
-So you're asking them on behalf of the nation to become a felon, an international felon, Whether apprehended or not, and yet you hold them to a standard that's almost like a Caesar's wife standard. You know, you've got to be pure as the driven snow when dealing with your national command authorities, your your your elected leadership, as well as the people who are appointed over you.
+So you're asking them on behalf of the nation to become a felon, an international felon, Whether apprehended or not, and yet you hold them to a standard that's almost like a Caesar's wife standard. You know, you've got to be pure as the driven snow when dealing with your national command authorities, your elected leadership, as well as the people who are appointed over you.
 
 [01:31:50] Art Bell:  
 Well, let's see how that translates. Hypothetical situation: You are in one of the alphabet agencies.

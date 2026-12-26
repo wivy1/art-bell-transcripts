@@ -650,7 +650,7 @@ Channeling. There are of the more that we have found, one gives up one's own ide
 That's important.
 
 [01:01:46] Edward A. Dames:  
-It is when we looked at the phenomenon of channeling. I already mentioned some of the characteristics that I behavioral characteristics that I observed. It became very evident to me operationally that channelers never took responsibility for their work, or their lack of success, or their lack of detail. It was always well, it was somebody else, Manny, Mo, or Jack, that did that, and it's not my fault that the information is incorrect. That was an interesting thing. Another, the most interesting aspect was, of course, that the channeler gives up one's own identity, turns their their their identity over to something unknown, something that has convinced them that it's benign in most cases.
+It is when we looked at the phenomenon of channeling. I already mentioned some of the characteristics that I behavioral characteristics that I observed. It became very evident to me operationally that channelers never took responsibility for their work, or their lack of success, or their lack of detail. It was always well, it was somebody else, Manny, Mo, or Jack, that did that, and it's not my fault that the information is incorrect. That was an interesting thing. Another, the most interesting aspect was, of course, that the channeler gives up one's own identity, turns their identity over to something unknown, something that has convinced them that it's benign in most cases.
 
 [01:02:32] Malachi Martin:  
 That is very, very, very important. That's where the nitroglycerin aspect comes in,

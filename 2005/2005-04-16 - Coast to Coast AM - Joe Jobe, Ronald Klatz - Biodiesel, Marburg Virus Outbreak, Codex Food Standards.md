@@ -807,7 +807,7 @@ Well, not you know. As the World Health Organization said, they sent out they se
 Doctor. Once you've unfortunately, once you've contracted Marburg, is there anything that you, as a doctor, can do to save that person's life? Anything at all?
 
 [01:19:53] Ronald Klatz:  
-Well, right now, the right now, I there is no there is certainly nothing posted by the World Health Organization or the CDC with regard to treatment protocols. So right now, there is nothing besides supportive care, and that's not so great. I mean, again, 90% probability of death is not you know a good scenario. Now they're talking about you know the potential of using some newer antiviral agents, and they're talking about the potential of you know of using heparin to inhibit the you know the virus eating up all the clotting factors. But this is all experimental right now. Nobody knows how to treat this this this illness.
+Well, right now, the right now, I there is no there is certainly nothing posted by the World Health Organization or the CDC with regard to treatment protocols. So right now, there is nothing besides supportive care, and that's not so great. I mean, again, 90% probability of death is not you know a good scenario. Now they're talking about you know the potential of using some newer antiviral agents, and they're talking about the potential of you know of using heparin to inhibit the you know the virus eating up all the clotting factors. But this is all experimental right now. Nobody knows how to treat this illness.
 
 [01:20:41] Art Bell:  
 God, and you would think I'm sure they're working as hard on that as they can right now. I mean, they obviously know what we know. That'd be enough. You'd have to be working hard.

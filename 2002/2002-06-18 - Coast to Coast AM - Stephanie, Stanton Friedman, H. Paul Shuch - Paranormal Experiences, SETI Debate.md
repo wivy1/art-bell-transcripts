@@ -1502,7 +1502,7 @@ Do you believe in, do you believe in... physical, the radio, or perhaps the spir
 Do you, Dr. Shuch, believe in God?
 
 [01:36:20] H. Paul Shuch:  
-I believe in a form of God. Now, I was raised Jewish, and I have a lot of trouble accepting the Old Testament God, the wrathful, vengeful God. My my vision of my supreme being is a little more gentle and a little bit more forgiving. But but
+I believe in a form of God. Now, I was raised Jewish, and I have a lot of trouble accepting the Old Testament God, the wrathful, vengeful God. My vision of my supreme being is a little more gentle and a little bit more forgiving. But but
 
 [01:36:36] Art Bell:  
 So you're sort of a cherry picker then.

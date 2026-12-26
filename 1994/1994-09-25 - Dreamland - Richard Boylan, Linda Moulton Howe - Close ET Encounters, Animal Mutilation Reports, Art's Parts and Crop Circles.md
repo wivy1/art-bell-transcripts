@@ -719,7 +719,7 @@ Now, in addition to this, there are extraterrestrials who repeated reports use c
 All right. Well, I think that addresses the question. In the little poop sheet they sent along with your book ad here, it says the Secretary-General of the UN has asked all nations to recognize the reality of UFOs. What did he say, and when did he say that?
 
 [01:12:51] Richard Boylan:  
-Well, the- I'm not familiar with that exact quote. The U- the UN took a- General Assembly took a resolution some, some years ago in the late '70s that the phenomena of UFOs appeared to have enough reality basis that there should be an intense study of it. And there's been subsequent effort to get the UN to move ahead on that since then. No,
+Well, the- I'm not familiar with that exact quote. The U- the UN took a- General Assembly took a resolution some years ago in the late '70s that the phenomena of UFOs appeared to have enough reality basis that there should be an intense study of it. And there's been subsequent effort to get the UN to move ahead on that since then. No,
 
 [01:13:19] Art Bell:  
 I'm sure that was it. Then that sounds about right.

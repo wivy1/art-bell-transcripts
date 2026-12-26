@@ -1144,7 +1144,7 @@ Out of Seattle.
 Seattle. All right.
 
 [01:24:15] Caller 14:  
-Okay. My, my question is, I saw the movie and read the book, and in the movie, the Townsend character tells him that one of the occupants lived and passed on information. I want to know how much truth or fiction that they've been able to ascertain to that. And well, let's just go with that.
+Okay. My question is, I saw the movie and read the book, and in the movie, the Townsend character tells him that one of the occupants lived and passed on information. I want to know how much truth or fiction that they've been able to ascertain to that. And well, let's just go with that.
 
 [01:24:38] Art Bell:  
 All right, let's just go with that. Good, Kevin.
@@ -1242,7 +1242,7 @@ Well, that and the hidden bases, I guess, is all part of that.
 Right.
 
 [01:32:04] Kevin Randle:  
-I have seen no evidence that would convince me that this, this takes place. I'd like to see some better evidence, but- and until I do, you know, you have to kind sit back and say, "Well, it's interesting," and if you prove that the UFOs, flying saucers, can get here from another planet, then some of this stuff makes more sense because you don't have to leap that one hurdle to get here. But at this point, I'm afraid, afraid a bit skeptical on that.
+I have seen no evidence that would convince me that this takes place. I'd like to see some better evidence, but- and until I do, you know, you have to kind sit back and say, "Well, it's interesting," and if you prove that the UFOs, flying saucers, can get here from another planet, then some of this stuff makes more sense because you don't have to leap that one hurdle to get here. But at this point, I'm afraid, afraid a bit skeptical on that.
 
 [01:32:31] Art Bell:  
 All right, from Greg in Seattle, why weren't the archaeologists who were near the crash site presented in the movie? They didn't reference them in the movie.
