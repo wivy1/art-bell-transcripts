@@ -1337,10 +1337,10 @@ Toward experiencing a rich, full spiritual life as you have described?
 I'd say, Art, in some cases, there are religious, dogmatic beliefs that hold you back from finding out who and what you really are. I have a problem, especially when the result or the manifestations of this understanding and finding these things out have all been positive. I have a problem when people say you can't do these things, especially when no one's being hurt and when people are benefiting just because they say you can't. Most of the people, matter of fact, I'd say 100% of the people who've told me this is evil or this is something negative,
 
 [02:09:24] Art Bell:  
-100%?
+Yeah.
 
 [02:09:25] Albert Taylor:  
-Of those people are non-experiencers. People who have had near-death experiences have thought that this is the most wonderful thing, capability you could ever ever imagine. Look at the popularity of the near-death experience books. So I have a problem when people tell you can't find out more about yourself or that you shouldn't talk to angels and guides. I think that they're here for us to talk to, and I think most of us aren't listening. That's why we get ourselves into trouble.
+100% of those people are non-experiencers. People who have had near-death experiences have thought that this is the most wonderful thing, capability you could ever ever imagine. Look at the popularity of the near-death experience books. So I have a problem when people tell you you can't find out more about yourself or that you shouldn't talk to angels and guides. I think that they're here for us to talk to, and I think most of us aren't listening. That's why we get ourselves into trouble.
 
 [02:09:54] Art Bell:  
 All right, East of the Rockies, you're on the air with Albert Taylor. Hello.

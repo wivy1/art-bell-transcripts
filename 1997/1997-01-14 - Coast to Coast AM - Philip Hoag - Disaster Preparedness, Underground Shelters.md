@@ -101,10 +101,22 @@ I think it's a matter of days.
 Days.
 
 [00:12:40] Philip Hoag:  
-In fact, let's see. I'll have to turn to chapter 4 here. Right. Chemical and biological warfare. Let's see, chapter 44. So you obviously found my book there, right?
+In fact, let's see. I'll have to turn to chapter 4 here.
+
+[00:12:45] Art Bell:  
+All right.
+
+[00:12:46] Philip Hoag:  
+Chemical and biological warfare. Let's see, chapter 44. So you obviously found my book there, right?
 
 [00:12:52] Art Bell:  
-Oh yes. Okay, I've got it.
+Oh yes.
+
+[00:12:53] Philip Hoag:  
+Oh, good.
+
+[00:12:53] Art Bell:  
+I've got it.
 
 [00:12:55] Philip Hoag:  
 And then looking here, let me move on. It's fairly quickly on biological agents. I don't know if I have the exact figures here on the actual time, but it's within days that you start seeing the symptoms. And unless you actually know that you've been immediately exposed to it, it's very difficult to treat it with antibiotics.
