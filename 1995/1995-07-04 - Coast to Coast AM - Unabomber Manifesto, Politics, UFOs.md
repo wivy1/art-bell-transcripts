@@ -254,7 +254,13 @@ Yep.
 But modern life and pressure and all the rest of it obviously has descended on Japan. They've got the subway people. We got the Unabomber. Anyway-
 
 [00:44:58] Caller 4 (Nomad):  
-I, I have to tell you something. Tell me what you think of this. A close, very close friend of mine got - she got pregnant about two months ago. She's only sixteen, and she went got tested at a health clinic.
+I, I have to tell you something. Tell me what you think of this. A close, very close friend of mine got - she got pregnant about two months ago. She's only sixteen, and-
+
+[00:45:10] Art Bell:  
+Is-
+
+[00:45:10] Caller 4 (Nomad):  
+She went got tested at a health clinic.
 
 [00:45:12] Art Bell:  
 Yes.

@@ -1545,7 +1545,13 @@ And let's say we could see beyond that to to twenty billion light years. Well, d
 Ah, indeed, mine included. East of the Rockies, you're on the air with Kevin Randle.
 
 [02:05:11] Caller 15:  
-Hi. Yes, I got two things. Number one, this morning between five minutes and six minutes past one on CBS Radio. Yes, they was reporting something about the Roswell fiftieth anniversary.
+Hi. Yes, I got two things. Number one, this morning between five minutes and six minutes past one on CBS Radio.
+
+[02:05:19] Art Bell:  
+Yes.
+
+[02:05:19] Caller 15:  
+They was reporting something about the Roswell fiftieth anniversary.
 
 [02:05:22] Art Bell:  
 Yes.

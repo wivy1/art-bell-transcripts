@@ -173,8 +173,11 @@ Now, Dave Oester and Sharon Gill. Apparently, one of the wire services, one of t
 
 Their book is called Twilight Visitors, and let us see if we can connect with them both. A feat. Let's try it. Dave and Sharon, are you there?
 
+[00:16:51] Sharon Gill:  
+Yes.
+
 [00:16:51] Dave Oester:  
-Yes, we are.
+We are.
 
 [00:16:52] Art Bell:  
 Okay, good. You're located someplace up in Oregon.
@@ -470,7 +473,7 @@ Of those people that will call you up and say, “Look, something's going on in 
 [00:33:24] Sharon Gill:  
 Ah, I'm not certain that we've ever really found a bust. There was the one evening that we went down to Sellers Arts and Crafts, and it was real quiet. We didn't think we didn't really pick up anything on the EMF, and I didn't figure I picked up anything on film, so we thought, well, we'll try again when the activity picks up.
 
-[00:33:50] Unknown Speaker 1:  
+[00:33:50] Art Bell:  
 Sure.
 
 [00:33:51] Sharon Gill:  
@@ -838,24 +841,27 @@ All right, listen, we've got to run, dear, but thank you very much for the story
 You have taken pictures of ghosts or entities. Is it not possible that people like this lady, our brain is a fantastically complicated thing, making the best Pentium running right now look silly. We don't understand all about our brain. Is it not possible that some people like this lady are able to see what you can only occasionally catch in photographs?
 
 [01:07:59] Dave Oester:  
-Absolutely. Yeah, there's probably many cases like hers recorded where a person is able to see into the spiritual realm. Their brains, their eyes are seen into a frequency range that most of us aren't able to
+Absolutely. Yeah, there's probably many cases like hers recorded where a person is able to see into the spiritual realm. Their brains, their eyes are seeing into a frequency range that most of us aren't able to.
 
 [01:08:15] Art Bell:  
 Exactly.
 
 [01:08:16] Dave Oester:  
-Our or here.
+Or hear.
 
 [01:08:17] Sharon Gill:  
-Children overall at a young age are able to see into the infrared range where we as adults have grown so far past that we've lost the ability. Animals, cats especially, react.
+And children overall at a young age are able to see into the infrared range where we as adults have grown so far past that we've lost the ability. Animals, cats especially, react.
 
 [01:08:37] Art Bell:  
 It is true about cats. Oh yes. Hold on just a moment. We'll be right back to you. I have cats and I can certainly confirm that. Cats are very sensitive to areas and things that we know nothing about. Can't hear, can't feel, can't see. I don't know what that says about cats, but I believe it to be true.
 
 Now I also believe to be true. Essentially, what that lady said, and they just affirmed, that there are people that can see things that have developed, in effect, an ability that the rest of us, through the noise of everyday living, have essentially simply forgotten about. We'll be right back. How many of you two still there?
 
-[01:09:19] Unknown Speaker 2:  
+[01:09:19] Dave Oester:  
 We sure are.
+
+[01:09:20] Sharon Gill:  
+Oh yeah.
 
 [01:09:21] Art Bell:  
 All right, good. Here we go back to it again. East of the Rockies, you're on the air with Dave and Sharon.
@@ -1174,6 +1180,9 @@ All right, back now to Dave and Sharon. Are you there?
 [01:25:45] Dave Oester:  
 We are.
 
+[01:25:45] Sharon Gill:  
+Yes.
+
 [01:25:46] Art Bell:  
 “Art, could you ask your guests whether they think it is possible that certain locations on Earth are innately paranormally energized, apart from any human influences, past or present?”
 
@@ -1474,8 +1483,11 @@ Well, it has been a pleasure having you both on, and I like the approach you tak
 [01:41:15] Dave Oester:  
 Thank you very much.
 
+[01:41:15] Sharon Gill:  
+Yes.
+
 [01:41:16] Sharon Gill:  
-Thank you very much.
+Thank you very much, Art.
 
 [01:41:17] Art Bell:  
 Thank you both, and good night from the high desert. Well, there you are, Dave Oester, Sharon Gill, Twilight Visitors.
