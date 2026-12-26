@@ -200,16 +200,16 @@ You at the moment? Where are you?
 At Philadelphia.
 
 [00:27:04] Art Bell:  
-Philadelphia. W P H T.
+Philadelphia. WPHT.
 
 [00:27:06] Caller 4:  
 What's that?
 
 [00:27:07] Art Bell:  
-That's W P H T. It's what you're listening to.
+That's WPHT. It's what you're listening to.
 
 [00:27:09] Caller 4:  
-Yep, W P H T.
+Yep, WPHT.
 
 [00:27:11] Art Bell:  
 Right.

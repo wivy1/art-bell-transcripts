@@ -1108,7 +1108,7 @@ Okay, sir. Take care. Houston, Texas, first time caller line. You're on the air.
 Hi, I'm calling Medford, Oregon.
 
 [01:03:40] Art Bell:  
-Medford, Oregon, and K O P E.
+Medford, Oregon, and KOPE.
 
 [01:03:43] Caller 16:  
 You're right. Flagship.

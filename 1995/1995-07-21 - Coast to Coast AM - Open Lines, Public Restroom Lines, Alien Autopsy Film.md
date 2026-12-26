@@ -1795,7 +1795,7 @@ Well, glad you're here. Where, where are you calling from?
 I'm from Medford, Oregon.
 
 [02:20:53] Art Bell:  
-Medford, K O P E.
+Medford, KOPE.
 
 [02:20:55] Caller 26:  
 Yes, sir. And the weather's gorgeous. It's cool and breezy, and thundery and lightning.

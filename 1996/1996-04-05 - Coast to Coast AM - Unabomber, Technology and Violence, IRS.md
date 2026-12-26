@@ -1539,7 +1539,7 @@ Rochester, New York.
 Yes, sir.
 
 [01:51:40] Caller 28:  
-W H A M.
+WHAM.
 
 [01:51:41] Art Bell:  
 Uh huh. This must be another Howard Stern plug.

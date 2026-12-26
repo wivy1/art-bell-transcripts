@@ -1269,7 +1269,7 @@ Okay. You're getting so big. You're so successful. Anyway, listen, this is the s
 Well, one at a time.
 
 [02:21:02] Nicholas J. Begich:  
-What you have here is a much more advanced technology. I mean, it's like comparing a Univac computer filling up a warehouse to a pocket calculator in terms of concentrating the power. They've just gone so much further with the technologies that what they can do with this tool is it's much more controllable, much more versatile.
+What you have here is a much more advanced technology. I mean, it's like comparing a UNIVAC computer filling up a warehouse to a pocket calculator in terms of concentrating the power. They've just gone so much further with the technologies that what they can do with this tool is it's much more controllable, much more versatile.
 
 It just has the capabilities, you know, are just are just incredible.
 
@@ -1599,7 +1599,7 @@ In Tacoma, Washington.
 Tacoma, okay.
 
 [02:40:04] Caller 21 (Brad):  
-K O M O.
+KOMO.
 
 [02:40:05] Art Bell:  
 Yes, sir.

@@ -2217,7 +2217,7 @@ Hi, Art. This is Andy from Largo, Florida.
 Yes, hi, Andy.
 
 [02:02:58] Caller 9 (Andy):  
-Good, good to talk to you. I ran across something that I think you might get a kick out of. I get the Mufon subscription, the local here in Tampa, and they have little cartoons with jokes in them sometimes. Well, there's this one little cartoon. I should fax it to you, but it shows us it shows this real fat lady in her bathrobe heading into her living room, and she stops and she's holding a cup of coffee, and the caption says, "Oh my God, they're back!" And then it and then it says at the bottom, "The return of the of the carpet circles." And in her living room is a crop circle in her carpet.
+Good, good to talk to you. I ran across something that I think you might get a kick out of. I get the MUFON subscription, the local here in Tampa, and they have little cartoons with jokes in them sometimes. Well, there's this one little cartoon. I should fax it to you, but it shows us it shows this real fat lady in her bathrobe heading into her living room, and she stops and she's holding a cup of coffee, and the caption says, "Oh my God, they're back!" And then it and then it says at the bottom, "The return of the of the carpet circles." And in her living room is a crop circle in her carpet.
 
 [02:03:31] Art Bell:  
 Don't laugh. I had a lady, funny as that is, it is funny. I had a lady call me who really did have carpet circles.

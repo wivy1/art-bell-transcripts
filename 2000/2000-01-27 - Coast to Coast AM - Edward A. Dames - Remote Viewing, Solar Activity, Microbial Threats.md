@@ -35,7 +35,7 @@ Hello, Art. Hello. It's good to be on the air with you.
 Glad to have you.
 
 [00:15:05] Caller 1 (Travis):  
-Okay, this is Travis listening to you on the big one, W T A M Cleveland.
+Okay, this is Travis listening to you on the big one, WTAM Cleveland.
 
 [00:15:09] Art Bell:  
 Oh, it is a big one too. Okay.

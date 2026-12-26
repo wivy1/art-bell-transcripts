@@ -1161,7 +1161,7 @@ Hello.
 Hi. Where are you?
 
 [01:33:52] Caller 6:  
-I am from K A R V in Russellville, Arkansas.
+I am from KARV in Russellville, Arkansas.
 
 [01:33:55] Art Bell:  
 Russellville, Arkansas. All right.

@@ -1592,7 +1592,7 @@ So how well do you hear 570 in Orem?
 Very well. It's actually much better than the other station that you just mentioned.
 
 [02:26:27] Art Bell:  
-K A L L.
+KALL.
 
 [02:26:28] Caller 21 (Seth):  
 Yeah.

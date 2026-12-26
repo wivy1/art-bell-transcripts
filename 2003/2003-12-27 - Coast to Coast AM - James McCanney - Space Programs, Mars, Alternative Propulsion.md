@@ -233,7 +233,7 @@ All right, I'm out of Wilmington, Delaware.
 Wilmington, Delaware. All right.
 
 [00:28:59] Caller 5:  
-Yep, get this: W D E L 1150.
+Yep, get this: WDEL 1150.
 
 [00:29:03] Art Bell:  
 Yes, sir, and-

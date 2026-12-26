@@ -1654,7 +1654,7 @@ Thank you, sir. Yep. First chance I get.
 West of the Rockies, you're on the air. Hello.
 
 [02:13:01] Caller 31 (Lyle):  
-Hey, Art. This is Lyle. K I D O.
+Hey, Art. This is Lyle. KIDO.
 
 [02:13:04] Art Bell:  
 Yes, sir. Boise, Idaho.

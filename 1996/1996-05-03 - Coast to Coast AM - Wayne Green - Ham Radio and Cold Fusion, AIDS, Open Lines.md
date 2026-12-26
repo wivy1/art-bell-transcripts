@@ -4117,7 +4117,7 @@ Art.
 Yes.
 
 [03:01:22] Caller 32 (Rick):  
-This is Rick in Greenville, South Carolina, listening to you on W O R D.
+This is Rick in Greenville, South Carolina, listening to you on WORD.
 
 [03:01:25] Art Bell:  
 How you doing, Rick?

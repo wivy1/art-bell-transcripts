@@ -1150,7 +1150,7 @@ Yeah. The radioactive particles will leave a streak on the film as it ionizes th
 Uh huh. East of the Rockies, you're on there with Scott Portzline. Where are you calling from?
 
 [01:38:24] Caller 12 (Will):  
-Hi, Will W T D Y Madison, Wisconsin.
+Hi, Will WTDY Madison, Wisconsin.
 
 [01:38:27] Art Bell:  
 Yes, Will.

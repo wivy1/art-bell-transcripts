@@ -35,7 +35,7 @@ Diane. All right, and-
 And I'm in Fresno, California.
 
 [00:05:52] Art Bell:  
-Fresno. K M J Country.
+Fresno. KMJ Country.
 
 [00:05:55] Caller 1 (Diane):  
 Yes.

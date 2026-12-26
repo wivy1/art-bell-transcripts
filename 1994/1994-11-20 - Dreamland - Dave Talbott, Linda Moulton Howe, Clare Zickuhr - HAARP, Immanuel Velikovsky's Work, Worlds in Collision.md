@@ -605,10 +605,10 @@ Well, they are actually.
 Sir, they're a very good radio station, and they will carry the program after the game.
 
 [01:07:12] Caller 6 (Dick):  
-I would like to suggest that you get on K N X because of the skip. KNX comes up here very well.
+I would like to suggest that you get on KNX because of the skip. KNX comes up here very well.
 
 [01:07:20] Art Bell:  
-Yes, I'm well aware of K N X,
+Yes, I'm well aware of KNX,
 
 [01:07:22] Caller 6 (Dick):  
 And it's a much better station.

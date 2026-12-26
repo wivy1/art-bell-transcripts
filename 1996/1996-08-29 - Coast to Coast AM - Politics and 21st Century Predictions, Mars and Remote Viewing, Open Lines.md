@@ -889,7 +889,7 @@ I'm calling from Las Vegas.
 Yes, sir.
 
 [01:07:38] Caller 19 (Guy):  
-My name is Guy. K V E G. Yes. Yes. I just wanted to call to pass on a little information. We have a little astronomical event happening in September, which is the total lunar eclipse.
+My name is Guy. KVEG. Yes. Yes. I just wanted to call to pass on a little information. We have a little astronomical event happening in September, which is the total lunar eclipse.
 
 [01:07:52] Art Bell:  
 Is there one in September?

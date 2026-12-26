@@ -1409,7 +1409,7 @@ The arrest came late last night, just hours after 64-year-old Frank Whitman was 
 State lawmakers have less than two weeks to wrap up their regular legislative session, and leaders in the House and Senate say they want to beat the April 27th deadline by two days. That means they'll have to pick up the pace and get legislation to the governor's desk faster. Major issues still facing the legislature include welfare reform, the Seahawks stadium, budget talks, and legislation on a gasoline tax. Tomorrow we find out exactly what's on Seattle City Councilwoman Jane Nolan's agenda. She's the first announced candidate for mayor of Seattle. Nolan kicks off her campaign tomorrow at the West Seattle Chamber of Commerce meeting. 20 years after the state ordered local health officials to stop a group of homes and businesses from discharging raw sewage into Commencement Bay, a deal has been struck to hook up the buildings to the city sewer system. The deal means by the end of the summer, the 18 homes and two commercial businesses will be able to flush their toilets without fouling the waterway that is their front yard. In KOMO Sports, the Boston Red Sox beat the Seattle Mariners today, seven to one, in Boston. Stay with us. Coming up after ABC News, we'll get you caught up with Northwest weather and traffic all right here on KOMO News One Thousand.
 
 [01:51:49] Unknown Speaker 6:  
-K O M O Seattle judged best in news by the Radio Television News Directors Association. Get connected. KOMO News One Thousand.
+KOMO Seattle judged best in news by the Radio Television News Directors Association. Get connected. KOMO News One Thousand.
 
 [01:51:58] Cynthia Land:  
 KOMO News time is nine o'clock.

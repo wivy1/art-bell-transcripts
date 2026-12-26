@@ -2313,7 +2313,7 @@ Well, thanks a lot, Richard. Nice to talk with you again.
 All right. Thank you very much for the call and take care. West of the Rockies, without a lot of time, you're on the air with Richard C. Hoagland.
 
 [02:58:52] Caller 7:  
-Good evening, Mr. Bell, Mr. Hoagland. I'm calling from Juneau, K I N Y, Juneau, Alaska.
+Good evening, Mr. Bell, Mr. Hoagland. I'm calling from Juneau, KINY, Juneau, Alaska.
 
 [02:58:57] Art Bell:  
 Yes. Yeah.

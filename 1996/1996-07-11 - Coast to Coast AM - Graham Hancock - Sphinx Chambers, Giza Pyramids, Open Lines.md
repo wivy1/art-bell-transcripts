@@ -2595,7 +2595,7 @@ Yeah, that's the problem. I'm in Detroit, Dearborn, basically Detroit.
 Well, give WJR a call. They could carry a bit more of the show.
 
 [03:15:45] Caller 36 (Joe):  
-Well, that'll only-I got that covered from Cleveland and New York. Three, three WES and New York. W H A M.
+Well, that'll only-I got that covered from Cleveland and New York. Three, three WES and New York. WHAM.
 
 And sometimes New York comes in better than Cleveland. It's kind of surprising.
 

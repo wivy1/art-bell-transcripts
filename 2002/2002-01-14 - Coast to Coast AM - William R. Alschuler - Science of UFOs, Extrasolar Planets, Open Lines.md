@@ -1710,7 +1710,7 @@ Mm-hmm. The government commissioned the Brookings Institute to a study some time
 I think there's an argument to be made that the people in the sciences could be demoralized by sort of the arrival of greatly advanced science, but I think there's a counterargument to that, which is that many scientists would be delighted, and spend a lot of time, even if they didn't think they could leap from where they where we are to where the visitors were in one jump, that it would be worthwhile spending the time to try to make progress in that direction.
 
 [02:00:25] Art Bell:  
-Well, if a fellow operating that giant Univac computer that we used to have, that took up rooms and rooms, right, were to encounter somebody who walked in with a Pentium 4 2-gig machine, he'd be demoralized.
+Well, if a fellow operating that giant UNIVAC computer that we used to have, that took up rooms and rooms, right, were to encounter somebody who walked in with a Pentium 4 2-gig machine, he'd be demoralized.
 
 [02:00:38] William R. Alschuler:  
 Maybe for a few seconds, but I think he would then the wow factor would arrive. He would say, "That's a fantastic toy. Let me at it." No, you know, he'd say, "You just replaced, you know, six back rooms of equipment with that thing."

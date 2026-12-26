@@ -119,7 +119,7 @@ I'm Art Bell, and this is CBC.
 Now here again, Art Bell.
 
 [00:15:42] Art Bell:  
-Well, good morning, everybody. I've got Richard C. Hoagland on the line. He'll be back in a moment. It's going to be a fascinating, absolutely fascinating night. Did you know? Little Paw. Thanks to Ken at K A R N Radio in Little Rock, Arkansas. The very latest on Cheyenne Mountain. Interesting. Let me read this to you. Tighter security remains in force at a key air defense site today. Commanders at the North American Aerospace Defense Command say the threat targeted the agency Cheyenne Mountain complex in Colorado. But since the tougher security took effect, officials have begun to backpedal a bit. The information about the threat came third hand, and one commander says it appears the source of the information wasn't that credible. Still, though, the extra security measures remain in effect for now. It's the Associated Press, Richard, you know, I don't buy any of this.
+Well, good morning, everybody. I've got Richard C. Hoagland on the line. He'll be back in a moment. It's going to be a fascinating, absolutely fascinating night. Did you know? Little Paw. Thanks to Ken at KARN Radio in Little Rock, Arkansas. The very latest on Cheyenne Mountain. Interesting. Let me read this to you. Tighter security remains in force at a key air defense site today. Commanders at the North American Aerospace Defense Command say the threat targeted the agency Cheyenne Mountain complex in Colorado. But since the tougher security took effect, officials have begun to backpedal a bit. The information about the threat came third hand, and one commander says it appears the source of the information wasn't that credible. Still, though, the extra security measures remain in effect for now. It's the Associated Press, Richard, you know, I don't buy any of this.
 
 [00:16:57] Richard C. Hoagland:  
 Well, given what we are going to talk about as the evening progresses, particularly the STS-80 footage which we've now gotten our hands on, and the fact that something pretty interesting showed up on a couple of satellite images which you posted on your website yesterday, and I had Keith put on ours tonight. Okay, I would think that you know something is up. And normally, when something interesting is going on, they would like to keep us in the dark for as long as possible, particularly if it's serious. And I just have this feeling that something is up.
@@ -1109,7 +1109,7 @@ We're talking days.
 Days, okay.
 
 [01:46:17] Richard C. Hoagland:  
-Yeah, days. Well, we're on a fast track here. Okay. Remember, Defcon Four is in operation tonight.
+Yeah, days. Well, we're on a fast track here. Okay. Remember, DEFCON Four is in operation tonight.
 
 [01:46:22] Art Bell:  
 When did you get? Can you tell us where you got this video?

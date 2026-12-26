@@ -2183,7 +2183,7 @@ About the sun.
 Oh yes.
 
 [03:03:51] Caller 2:  
-Yeah, they have a pathogen thing too. But you know, there was an article last week about how the Ulysses spacecraft, and of course Soho, watching the sun, and the title of the article was "The Sun Is Struggling with Its Polarity Shift." I'm paraphrasing right now, so we don't know what can come of that because what they're seeing is that something's not quite what they're expecting. And the second thing on the pathogen, Whitley Strieber has an article posted today in a New Zealand newspaper, and it's about these four scientists who claim and they went in front of this board. I don't have the article in front of me, but however, they went in front of this board and said that they contained this genetically engineered plant pathogen, mind you, that killed grasses, wheat.
+Yeah, they have a pathogen thing too. But you know, there was an article last week about how the Ulysses spacecraft, and of course SOHO, watching the sun, and the title of the article was "The Sun Is Struggling with Its Polarity Shift." I'm paraphrasing right now, so we don't know what can come of that because what they're seeing is that something's not quite what they're expecting. And the second thing on the pathogen, Whitley Strieber has an article posted today in a New Zealand newspaper, and it's about these four scientists who claim and they went in front of this board. I don't have the article in front of me, but however, they went in front of this board and said that they contained this genetically engineered plant pathogen, mind you, that killed grasses, wheat.
 
 [03:04:36] Art Bell:  
 You're kidding. You read this on Whitley's site.

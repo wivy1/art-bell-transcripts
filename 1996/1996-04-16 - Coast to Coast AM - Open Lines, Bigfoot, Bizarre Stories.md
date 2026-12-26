@@ -2445,7 +2445,7 @@ Well, I'm glad you made it. Where are you?
 I'm in Cheyenne, Wyoming.
 
 [02:19:43] Art Bell:  
-Yes, sir. K R A E.
+Yes, sir. KRAE.
 
 [02:19:44] Caller 37:  
 Yes, sir. I am listening to KRAE. I know just a little while ago you guys got hooked up in Laramie too.

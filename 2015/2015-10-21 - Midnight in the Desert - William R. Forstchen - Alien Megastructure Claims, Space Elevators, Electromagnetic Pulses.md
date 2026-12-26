@@ -65,7 +65,7 @@ So this would make it, Professor, what Kaku, Professor Kaku calls a type two civ
 Yeah.
 
 [00:23:15] Art Bell:  
-So, in some ways, this is a safe, maybe a safe release to the public to sort of test the waters and see how people are going to react. I, you know, I just added to it with, I've got this Nasa source, and they, I'm telling you, they believe apparently that over, by over half, that this is the real McCoy. That's serious news, and I really think if it's all true, Professor, that it would not be NASA. This would, don't you think it'd be like a presidential thing?
+So, in some ways, this is a safe, maybe a safe release to the public to sort of test the waters and see how people are going to react. I, you know, I just added to it with, I've got this NASA source, and they, I'm telling you, they believe apparently that over, by over half, that this is the real McCoy. That's serious news, and I really think if it's all true, Professor, that it would not be NASA. This would, don't you think it'd be like a presidential thing?
 
 [00:23:52] William R. Forstchen:  
 I would prefer to see NASA do the announcement because they have a very soft spot in my heart. You and I are the same generation, and I'm a kid of the Apollo age.

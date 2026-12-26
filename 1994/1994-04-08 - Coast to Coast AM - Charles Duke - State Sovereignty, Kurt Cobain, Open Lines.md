@@ -143,7 +143,7 @@ On the toll-free line, you're on the air. Hello. No, you're not. On the first-ti
 Hi, Art. I'm calling from Tri-Cities.
 
 [00:27:25] Art Bell:  
-Tri-Cities, Washington, K O N A.
+Tri-Cities, Washington, KONA.
 
 [00:27:27] Caller 2:  
 Yep, that's correct. I listen to your show just about every night. Working for the post office, I work the night shift down there.

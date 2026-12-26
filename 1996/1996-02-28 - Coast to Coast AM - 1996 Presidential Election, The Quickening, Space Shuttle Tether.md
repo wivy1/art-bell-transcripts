@@ -2194,7 +2194,7 @@ Hello.
 This is R J. Calling from St. Louis.
 
 [02:15:20] Art Bell:  
-All right, R J. K S D Country. Yes.
+All right, R J. KSD Country. Yes.
 
 [02:15:22] Caller 30 (R. J.):  
 Yeah. Earlier you said that you was 99th Degree Mason.
@@ -3399,7 +3399,7 @@ He takes it too far. I've really got to run. I'm terribly sorry, but he takes it
 East of the Rockies, you're on the air.
 
 [03:08:14] Caller 49 (Buck):  
-Hi, Art. This is Buck down in W O D T country.
+Hi, Art. This is Buck down in WODT country.
 
 [03:08:17] Art Bell:  
 Down in New Orleans, yes, sir.

@@ -512,7 +512,7 @@ Describing the dog sled teams coming by. Yeah, Charlie Gray evokes. You'll see a
 I'm not computer literate yet.
 
 [00:54:03] Art Bell:  
-Well, all right, then get someone who is and get the fish, and you'll see, Charlie. It looks like he hasn't aged. I think the cold preserves you. Preserves me, something like that. Anyway, I remember Charlie from K E N I. Charlie was a very unusual engineer. You'd be sitting there doing a show, and if Charlie thought something had to be replaced, I mean, those were the days we used turntables, right? Charlie would come in and he would take remove the turntable, and you'd say, Charlie, I'm on the air, and he'd say, Well, then talk.
+Well, all right, then get someone who is and get the fish, and you'll see, Charlie. It looks like he hasn't aged. I think the cold preserves you. Preserves me, something like that. Anyway, I remember Charlie from KENI. Charlie was a very unusual engineer. You'd be sitting there doing a show, and if Charlie thought something had to be replaced, I mean, those were the days we used turntables, right? Charlie would come in and he would take remove the turntable, and you'd say, Charlie, I'm on the air, and he'd say, Well, then talk.
 
 [00:54:37] Caller 8 (Hank Mann):  
 Oh, that's Charlie.

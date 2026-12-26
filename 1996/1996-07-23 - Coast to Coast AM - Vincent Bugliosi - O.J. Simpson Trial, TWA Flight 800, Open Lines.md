@@ -1893,7 +1893,7 @@ Hi.
 Greetings to you from Fresno, California.
 
 [02:21:05] Art Bell:  
-Fresno and K M J.
+Fresno and KMJ.
 
 [02:21:07] Caller 22:  
 There you go. That's it. Say, I've got something interesting for you. I believe I've seen a couple of UFOs over the skies here in Fresno. I'm not claiming it's something from another planet, but yet it was interesting. It seemed to be white and cylindrical, and 30 feet long. It would travel along at a on a straight trajectory. Then it would seem to disappear. I don't know if I was seeing things or not, but I would think that maybe it was. Soviet space station at low orbit.

@@ -3695,7 +3695,7 @@ Ah, the Kingdom of Clark. Yes, Charles.
 How are you doing, Art?
 
 [02:59:19] Art Bell:  
-I'm just fine. K D W N seven twenty.
+I'm just fine. KDWN seven twenty.
 
 [02:59:21] Caller 35 (Charles):  
 Yep. I just wanted to call About the nature of the universe, and what if I were to tell you that every guest, every guest that you've had on your show, beliefs were somewhat true, were at least at least partially true.

@@ -715,7 +715,7 @@ St. Louis, Missouri.
 Hi,
 
 [00:53:22] Caller 3:  
-The mighty Kram.
+The mighty KRAM.
 
 [00:53:23] Art Bell:  
 Yes, sir.

@@ -597,7 +597,7 @@ Well, I used to be in the fishing industry, but unfortunately, we don't have muc
 You have wind. Oh, that's exactly right. This sounds a lot like the Bermuda Triangle.
 
 [00:45:35] Caller 5 (Darren):  
-Exactly. This is the real strange deal. So anyway, we went through the fog bank. I got all the modern electronics: radar, LORAN-C, GPS, all the modern electronics, autopilot. So we get through the fog bank, and strange thing happens. I lose contact with the shore on my radar, and I'm only traveling four or five miles off the coastline. And I had three other guys there with me, my crew, and thought I was seeing things. I thought my radar wasn't working properly, so I punched in the coordinates on my Loran and my GPS, and there is no coordinates. Everything turns up zero zero zero.
+Exactly. This is the real strange deal. So anyway, we went through the fog bank. I got all the modern electronics: radar, LORAN-C, GPS, all the modern electronics, autopilot. So we get through the fog bank, and strange thing happens. I lose contact with the shore on my radar, and I'm only traveling four or five miles off the coastline. And I had three other guys there with me, my crew, and thought I was seeing things. I thought my radar wasn't working properly, so I punched in the coordinates on my LORAN and my GPS, and there is no coordinates. Everything turns up zero zero zero.
 
 [00:46:14] Art Bell:  
 Might I inject here a time delay? Oh. Oh. Hello. Seeing this a time delay. That is an incredible story so far. So everything. So in other words, you're suggesting that you went to a time before there was GPS. But wait a minute, you lost land on radar, so if you had moved in time and remained stationary, anyway, you've got me confused now. So continue with the story.

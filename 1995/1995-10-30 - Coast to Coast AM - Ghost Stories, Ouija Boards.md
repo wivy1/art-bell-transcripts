@@ -1897,7 +1897,7 @@ I'm in Las Vegas.
 Oh, wonderful! KVEG.
 
 [02:09:34] Caller 20 (Samantha):  
-K V E G.
+KVEG.
 
 [02:09:35] Art Bell:  
 The Big Eight Four O.
@@ -1987,7 +1987,7 @@ You're in where? Where are you?
 Gainesville, Georgia.
 
 [02:12:22] Art Bell:  
-Gainesville, Georgia. W D U N.
+Gainesville, Georgia. WDUN.
 
 [02:12:24] Art Bell:  
 Oh yeah.

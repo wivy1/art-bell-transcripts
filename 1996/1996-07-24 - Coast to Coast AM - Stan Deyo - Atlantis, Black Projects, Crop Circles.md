@@ -92,7 +92,7 @@ The whole thing's nuts. I appreciate the call, sir. I look. I don't know. I say 
 Ah hi, Art. This is I'm calling from Peoria, Illinois.
 
 [00:18:17] Art Bell:  
-Yes, sir. W T A Z Country.
+Yes, sir. WTAZ Country.
 
 [00:18:19] Caller 2:  
 Yeah, you betcha. Boy, I tell you, I wanted to get through to you so bad last night. I thought I was going to explode when that lady called you about this. Build more schools and. Boy. And I would venture to say, if she's out there somewhere listening tonight, there's two items I wanted to talk about. The first one is, I'd venture to say that if there were enough people like her, what she doesn't seem to realize is, if you stop the defense program and start building schools, the other nations are going to look at us like a hungry lion.

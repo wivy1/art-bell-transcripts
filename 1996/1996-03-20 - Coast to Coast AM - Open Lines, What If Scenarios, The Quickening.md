@@ -810,7 +810,7 @@ Oh yeah, 50,000 watts.
 Well, we're not saying hello to you. Goodbye.
 
 [01:28:01] Art Bell:  
-All right. Goodbye. Thank you very much, Monterrey, Mexico, and by tomorrow, Mazatlan. And by the way, sir, if you're in Mazatlan, you might try WOAI in San Antonio. When I was in Mazatlan, they came in there like a local. I mean, W O A I just burned in Mazatlan. God, it was strong. So there's good coverage no matter where you are, really, in Mexico. All right, west of the Rockies, you're on the air. Hi.
+All right. Goodbye. Thank you very much, Monterrey, Mexico, and by tomorrow, Mazatlan. And by the way, sir, if you're in Mazatlan, you might try WOAI in San Antonio. When I was in Mazatlan, they came in there like a local. I mean, WOAI just burned in Mazatlan. God, it was strong. So there's good coverage no matter where you are, really, in Mexico. All right, west of the Rockies, you're on the air. Hi.
 
 [01:28:30] Caller 13:  
 Yeah, Art Bell.
@@ -3429,7 +3429,7 @@ Where, where are you?
 Chico, California. Drop
 
 [03:14:42] Art Bell:  
-K P A Y.
+KPAY.
 
 [03:14:44] Caller 47:  
 You betcha.

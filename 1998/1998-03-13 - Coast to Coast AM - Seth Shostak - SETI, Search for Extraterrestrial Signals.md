@@ -743,7 +743,7 @@ Well, I was. I have to say, I personally had seen something similar about a year
 Oh, yes, right.
 
 [00:53:13] Seth Shostak:  
-And indeed, you know, that's sort of interesting because I think a lot of people feel that if we do get a signal that turns out not to be the Soho satellite, but really ET, that somehow that information will be buried, it'll be covered up, that sort of thing. But you know, this shows you there's no secrecy in this business. There's no policy of secrecy.
+And indeed, you know, that's sort of interesting because I think a lot of people feel that if we do get a signal that turns out not to be the SOHO satellite, but really ET, that somehow that information will be buried, it'll be covered up, that sort of thing. But you know, this shows you there's no secrecy in this business. There's no policy of secrecy.
 
 [00:53:31] Art Bell:  
 Well, I'm not sure that shows us that. In fact, how did he find out?

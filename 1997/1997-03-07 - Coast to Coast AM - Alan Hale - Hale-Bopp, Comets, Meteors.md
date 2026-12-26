@@ -3156,7 +3156,7 @@ Right, and they're midgets after that, right?
 Goodbye, ma'am. Thank you. Bye, bye. No, I really don't know what goes on at Area 51. If I did, they'd have to kill me. Of course, there have been recent reports of my death. East of the Rockies, you're on the air. Hello,
 
 [02:54:05] Caller 26 (Will):  
-Will W T D Y Madison, Wisconsin.
+Will WTDY Madison, Wisconsin.
 
 [02:54:08] Art Bell:  
 Yes, Will. What cogent presentation do you have for

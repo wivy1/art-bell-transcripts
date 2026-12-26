@@ -957,7 +957,7 @@ I'm fine. Where are you?
 I'm calling from Gardena.
 
 [01:21:41] Art Bell:  
-Gard. All right. Very good. Listening to I bet K O G O.
+Gard. All right. Very good. Listening to I bet KOGO.
 
 [01:21:45] Caller 6:  
 Yes, I am.

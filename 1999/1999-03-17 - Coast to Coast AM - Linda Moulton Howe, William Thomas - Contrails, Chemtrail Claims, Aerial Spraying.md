@@ -1822,7 +1822,7 @@ Okay, thank you very much.
 Thank you for the call, sir. Have a good morning. West of the Rockies, you're on the air with William Thomas and Art Bell.
 
 [03:23:30] Caller 14 (Lady of Kenai):  
-Oh, good evening, Art. This is Lady of Kenai, Alaska, K E N I.
+Oh, good evening, Art. This is Lady of Kenai, Alaska, KENI.
 
 [03:23:34] Art Bell:  
 Yes, indeed.

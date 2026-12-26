@@ -386,7 +386,7 @@ Yeah.
 This is like crawling up a chimney out of Mary Poppins, right?
 
 [00:37:28] Tom Danley:  
-Yeah. In fact, it was kind of scary. I'm not a freestyle rock climber, and I imagine if I was, I would have felt more at home doing this. But basically, what you're doing is climbing. Imagine a cave stood on end, and you're climbing up. It's a very rough, irregular thing that you're climbing in. Oh boy! And in fact, we had some very rickety, non-Osha-approved ladders. But if I hadn't had somebody help me, I don't think I could have gotten up into the top one by myself. Because it's you don't appreciate how big everything is until you're there. Each layer is about 10 feet from the next one, so if you
+Yeah. In fact, it was kind of scary. I'm not a freestyle rock climber, and I imagine if I was, I would have felt more at home doing this. But basically, what you're doing is climbing. Imagine a cave stood on end, and you're climbing up. It's a very rough, irregular thing that you're climbing in. Oh boy! And in fact, we had some very rickety, non-OSHA-approved ladders. But if I hadn't had somebody help me, I don't think I could have gotten up into the top one by myself. Because it's you don't appreciate how big everything is until you're there. Each layer is about 10 feet from the next one, so if you
 
 [00:38:16] Richard C. Hoagland:  
 Slip, it's one hell of a fall down the chimney with sharp edges.

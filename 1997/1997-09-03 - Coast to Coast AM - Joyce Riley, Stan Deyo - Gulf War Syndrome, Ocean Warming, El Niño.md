@@ -947,7 +947,7 @@ I suppose it is, Art. You and I mean, we've talked about this and with Malachi M
 Sure.
 
 [01:51:52] Stan Deyo:  
-But he thought that the fish or the microbe life might be absorbing it in the southern seas and thereby adding heat to the thermal engine of the planet. Now, since then, more and more things have been happening on the sun. That's why they put up the Soho observation satellite, 1 million miles out, looking at the sun. Lockheed Missile Corporation has been making these things available on the web. I'll put a link to that on my site in the next few days.
+But he thought that the fish or the microbe life might be absorbing it in the southern seas and thereby adding heat to the thermal engine of the planet. Now, since then, more and more things have been happening on the sun. That's why they put up the SOHO observation satellite, 1 million miles out, looking at the sun. Lockheed Missile Corporation has been making these things available on the web. I'll put a link to that on my site in the next few days.
 
 [01:52:17] Art Bell:  
 All right.

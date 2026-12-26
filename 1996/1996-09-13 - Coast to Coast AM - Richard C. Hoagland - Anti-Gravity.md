@@ -632,7 +632,7 @@ That's right. One of the things that I would like the students to do out there i
 All right. Before we get to that, Richard, this is important. You covered it, but it really is important. "Art and Richard, how do we know that the anti-gravity effect was not caused by a simple air vortex, caused by a spinning object sitting in boiling nitrogen. There might be an upward airflow from the spinning object, raising smoke to the ceiling, causing the object to weigh less due to air pressure. Maybe, this was discovered, and the paper was withdrawn. Different spin speeds show different shape air vortexes. This could be tested for." And the answer is: It was, wasn't it?
 
 [01:34:31] Richard C. Hoagland:  
-Exactly. Now, remember, we're dealing with four papers. The original in 1992, which is in the peer review journal, Physica C, published in Holland, clearly lays out, and this paper, verbatim, is reproduced as jpegs or gif files on our Website, so you can actually go and read the paper, and see the experimental setup. There are diagrams showing the original experiment.
+Exactly. Now, remember, we're dealing with four papers. The original in 1992, which is in the peer review journal, Physica C, published in Holland, clearly lays out, and this paper, verbatim, is reproduced as JPEGs or GIF files on our Website, so you can actually go and read the paper, and see the experimental setup. There are diagrams showing the original experiment.
 
 [01:34:56] Art Bell:  
 Yeah, but it was shielded.

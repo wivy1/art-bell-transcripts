@@ -94,7 +94,7 @@ W O A I.
 That's correct. I'm sorry.
 
 [00:27:09] Art Bell:  
-I believe that's your 1200 on the dial. I'll tell you something. You know, like when you go down to Mazatlan or somewhere like that down in Mexico, and you get a good AM radio, which I always take. I used to take a lot of vacations down there. W O A I is like the only American thing just pounding in like a local station. Oh yeah, yeah, yeah.
+I believe that's your 1200 on the dial. I'll tell you something. You know, like when you go down to Mazatlan or somewhere like that down in Mexico, and you get a good AM radio, which I always take. I used to take a lot of vacations down there. WOAI is like the only American thing just pounding in like a local station. Oh yeah, yeah, yeah.
 
 [00:27:27] Caller 2:  
 I believe that's your flagship.

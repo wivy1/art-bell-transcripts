@@ -1603,7 +1603,7 @@ I can tell you more.
 All right, stay right where you are, then.
 
 [02:10:00] Unknown Speaker 2 (recording):  
-Top story now from KOMO News Talk 1000 K O M O Seattle's news, traffic and weather station.
+Top story now from KOMO News Talk 1000 KOMO Seattle's news, traffic and weather station.
 
 [02:10:06] Eric Kirschner:  
 KOMO News Time 12:29. Good morning. I'm Eric Kirschner. It's expected to be Monica Lewinsky's day before the grand jury. She's expected to spend several hours testifying about her alleged relationship with the president. The UN's chief weapons inspector is scheduled to brief the Security Council on the Iraqi situation today as well. Saddam Hussein says he's finished cooperating with UN officials. Talks between Butler and Iraq broke down earlier this week. Washington State is ranked sixth in the nation when it comes to bank robberies. Seems every day there are reports of heists somewhere in the state, including today.

@@ -1472,7 +1472,7 @@ And she said she was out, out in the yard yesterday, and she said there's aircra
 Yeah, we do.
 
 [01:30:41] Art Bell:  
-Yeah, it's pretty busy about there. All right, all right, my friend. Thank you, and I, I, I do agree. Dear Art, I took the portrait of you off your website about two weeks ago. I noticed you were in front of your microphone, and you were wearing a suit. Do you always wear a suit to work? Why would you? The guest listeners don't see you. I'd understand you're wearing a t-shirt and jeans, but a suit? Come on, that's a bit obsessive about appearance. Love the show. That's Nick in Kenosha, listening to the Lip, W L I P. Ah, Nick, do I wear a pseudo all the time? Not only no, but hell no. I hate wearing suits, but I do it for some occasions, Nick. And the photograph that you're referring to was taken, you know, as a publicity photograph. It was taken by a newspaper when I did an interview. You know, so I thought I would try to look neat in appearance, and I put on a suit for special occasions. I put on a suit, but I don't like it. And am I wearing a suit as I sit here and speak with you now? No, you've got to be kidding! No way. That's punishment. East of the Rockies, you're on the air.
+Yeah, it's pretty busy about there. All right, all right, my friend. Thank you, and I, I, I do agree. Dear Art, I took the portrait of you off your website about two weeks ago. I noticed you were in front of your microphone, and you were wearing a suit. Do you always wear a suit to work? Why would you? The guest listeners don't see you. I'd understand you're wearing a t-shirt and jeans, but a suit? Come on, that's a bit obsessive about appearance. Love the show. That's Nick in Kenosha, listening to the Lip, WLIP. Ah, Nick, do I wear a pseudo all the time? Not only no, but hell no. I hate wearing suits, but I do it for some occasions, Nick. And the photograph that you're referring to was taken, you know, as a publicity photograph. It was taken by a newspaper when I did an interview. You know, so I thought I would try to look neat in appearance, and I put on a suit for special occasions. I put on a suit, but I don't like it. And am I wearing a suit as I sit here and speak with you now? No, you've got to be kidding! No way. That's punishment. East of the Rockies, you're on the air.
 
 [01:32:07] Caller 20:  
 Yes.
@@ -3304,7 +3304,7 @@ How you doing?
 I'm catching you on KOMO tonight for some reason, though instead.
 
 [02:37:45] Art Bell:  
-K O M O.
+KOMO.
 
 [02:37:48] Caller 41 (Kendra):  
 Uh huh.

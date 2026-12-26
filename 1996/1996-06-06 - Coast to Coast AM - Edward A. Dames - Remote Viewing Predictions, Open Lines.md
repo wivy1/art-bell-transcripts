@@ -2129,7 +2129,7 @@ Where are you going?
 I'm going to be in Ketchikan.
 
 [02:02:55] Art Bell:  
-Ketchikan, K E N I, five fifty on the dial from Anchorage.
+Ketchikan, KENI, five fifty on the dial from Anchorage.
 
 [02:03:01] Caller 27 (Howard):  
 Five fifty

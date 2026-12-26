@@ -2744,7 +2744,7 @@ Good morning to you. Where are you, sir?
 This Mike in Cheyenne for KRAE Country.
 
 [03:20:53] Art Bell:  
-K R A E.
+KRAE.
 
 [03:20:55] Caller 30 (Mike):  
 Just wanted to say, first off, how can someone who speaks so eloquently as Elizabeth be so naive and want to put millions on welfare by hurting the beef industry?

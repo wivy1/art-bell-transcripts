@@ -4676,7 +4676,7 @@ I don't hear any more about chupacabras. What happened?
 Oh, they're out there. They're out there. You'll be hearing about them or seeing them. First time caller line, you're on the air. Hello.
 
 [03:08:31] Caller 194:  
-Good morning, Trey. K M E D Radio would never be the same without you.
+Good morning, Trey. KMED Radio would never be the same without you.
 
 [03:08:35] Art Bell:  
 That's true. Well, actually, it's not on the air. That's a long story. Wildcard line, you're on the air.
