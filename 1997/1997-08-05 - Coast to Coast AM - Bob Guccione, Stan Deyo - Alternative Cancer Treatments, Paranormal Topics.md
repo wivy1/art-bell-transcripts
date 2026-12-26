@@ -80,7 +80,13 @@ Yeah, you've got to subscribe to that.
 Well, all right. Least there's a way to make money at the internet. That was always the question.
 
 [00:07:22] Bob Guccione:  
-And we're able to block out people that are too young and so on because in collection, the private section, you've got to produce a credit card, and you've got to be vetted by us. We do it in seconds because it's all done by computer. But you have to be a valid credit card holder, which means you've got to be eighteen or over.
+And we're able to block out people that are too young and so on because in order to enter the private collection, the private section, you've got to produce a credit card.
+
+[00:07:37] Art Bell:  
+Mm-hmm.
+
+[00:07:38] Bob Guccione:  
+And you've got to be vetted by us. We do it in seconds because it's all done by computer. But you have to be a valid credit card holder, which means you've got to be eighteen or over.
 
 [00:07:47] Art Bell:  
 Say you're concerned about who sees it.
@@ -302,10 +308,10 @@ Because people are taking vitamins not medicine. They take vitamins to prevent, 
 It's always money.
 
 [00:37:05] Bob Guccione:  
-And as I say, we looked all over the world for K two. We couldn't find it. We found vitamin K three in Japan, and K three is the closest to K two. And we called the Japanese, and they said we can't send it to you. We cannot send it into America. They were frankly frightened of the NCI because the NCI also funds programs outside of the United States.
+And as I say, we looked all over the world for K two. We couldn't find it. We found vitamin K three in Japan, and K three is the closest to K two. And we called the Japanese, and they said we can't send it to you. We cannot send it into America. They were frankly frightened of the NCI because the NCI also funds programs outside of the United States. They literally control cancer therapy.
 
 [00:37:31] Art Bell:  
-You flew somebody there, put it in a suitcase, and came home.
+So you flew somebody there, put it in a suitcase, and came home.
 
 [00:37:33] Bob Guccione:  
 Brought it back. Found out that it was K three, all right. But it had an ingredient that that made it incompatible with hydrazine. So we had to continue our search. We finally, through Israel, we found out that there was a manufacturer in Italy that was making K three in a way that when you put it into the system, it becomes K two. That's how they got around the patent. So we had to send somebody to Italy because again, the Italians wouldn't send it over. And they picked up the K three, brought it to this country, and Kathy was using vitamin K three as well.

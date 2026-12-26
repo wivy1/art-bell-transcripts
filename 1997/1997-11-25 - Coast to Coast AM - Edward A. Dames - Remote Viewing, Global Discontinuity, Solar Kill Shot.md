@@ -62,13 +62,25 @@ And I want to tell you what I think is the problem with the rats in Chile. What?
 Well, rats are the last thing you want to find in Chile. I usually have crackers.
 
 [00:23:51] Caller 2:  
-Well, I think back in the seventies, they discovered that birth control pills were good for houseplants. So the women. What? Yes.
+Well, I think back in the seventies, they discovered that birth control pills were good for houseplants. So the women-
 
-[00:24:05] Art Bell:  
+[00:24:03] Art Bell:  
 What?
 
-[00:24:05] Caller 2:  
-Birth control pills were good for houseplants. Yes. Does it prevent their? No. What they did was somebody accidentally spilled one into a plant that grew to be the most beautiful houseplant you'd ever want to see.
+[00:24:04] Caller 2:  
+Yes.
+
+[00:24:05] Art Bell:  
+What? Birth control pills were good for houseplants?
+
+[00:24:07] Caller 2:  
+Yeah. Yes.
+
+[00:24:09] Art Bell:  
+Does it prevent their-
+
+[00:24:10] Caller 2:  
+No. What they did was somebody accidentally spilled one into a plant that grew to be the most beautiful houseplant you'd ever want to see.
 
 [00:24:21] Art Bell:  
 I once took a birth control pill by mistake.
@@ -422,13 +434,25 @@ And believe me or not, I've seen it many, many times. People, young people in th
 Well, that's very very very ominous.
 
 [00:37:06] Caller 7 (Roman):  
-The question was, why aren't you putting your signature on the paper? I cannot. Why? Yes. I don't live.
+The question was, why aren't you putting your signature on the paper?
+
+[00:37:13] Art Bell:  
+And the ans-
+
+[00:37:13] Caller 7 (Roman):  
+I cannot. Why?
+
+[00:37:15] Art Bell:  
+Yes.
+
+[00:37:16] Caller 7 (Roman):  
+I don't live.
 
 [00:37:18] Art Bell:  
-Oh God. And yes, it's very interesting.
+Oh God.
 
-[00:37:22] Caller 7 (Roman):  
-I've seen it many many times, and all of them mentioned the same year 2004. That. Poland in Warsaw.
+[00:37:19] Caller 7 (Roman):  
+And yes, it's very interesting. I've seen it many many times, and all of them mentioned the same year 2004. That was done in Poland, in Warsaw.
 
 [00:37:38] Art Bell:  
 Well, if that's true, the best advice for you and for everybody else is play hard. Life is short. Right? That is ominous. They either put a cross there, or when asked why they couldn't sign, said because I don't live. All right. When it comes to information on E.T.s, I bet you can't get enough. And I bet you probably saw Area 51, the alien interview, a little tiny piece of it on Extra or maybe Strange Universe. Well. We've got the full video now, and I'm getting emails and emails and emails. Please send me the number so I can get the tape. Just listen to me now. Get a pencil, please. This is an apparent video of an alien being interviewed by officials. Couch that a little at Area 51. Victor, who I interviewed on this program, spirited this out of Area 51. He's now in fear of his life in deep hiding. I'm, you know, I've had an offer out to re-interview Victor, and I've gotten nothing, zero, no response, he really is hiding. Because you know they'd really want to give this a kick if they could, so it'd bring Victor forward. So I think he really isn't hiding. Call 1-800-510-3420 now, right now. One. Oh, it's a $19.95 plus shipping and handling. You can get it by calling 1-800-510-3420. East of the Rockies, you're on the air. Good morning.
@@ -467,7 +491,13 @@ Well, it yeah, sure, over there it might be, but it has nothing to do with the U
 Okay, but it wouldn't. Would it? Would it still stick in the air? Because
 
 [00:40:21] Art Bell:  
-Now, were you to ask me, might it have something to do with the 2 foot long rats in Chile? Yeah. Then we might be on the right path.
+Now, were you to ask me, might it have something to do with the 2 foot long rats in Chile?
+
+[00:40:26] Caller 8 (Mary):  
+Yeah.
+
+[00:40:27] Art Bell:  
+Then we might be on the right path.
 
 [00:40:29] Caller 8 (Mary):  
 That's just what I'm wondering. In all the nuclear testing that they're doing, you know.
@@ -1486,11 +1516,23 @@ That's correct. I am. I plan upon going below it.
 [02:31:27] Art Bell:  
 All right. One last, kind of an interesting question to ask. Art, please ask Ed. Would the Great Pyramid be a good place to be to ride this out?
 
+[02:31:41] Edward A. Dames:  
+Inside?
+
+[02:31:41] Art Bell:  
+Yeah.
+
 [02:31:43] Edward A. Dames:  
-Inside? Yeah. That would appear to me to be thick enough. I'd say yes.
+That would appear to me to be thick enough. I'd say yes.
 
 [02:31:52] Art Bell:  
-Okay. First time caller line. You are on the air with Major Ed Dames. Hello. Hello. Hi. Where are you?
+Okay. First time caller line. You are on the air with Major Ed Dames. Hello.
+
+[02:31:56] Caller 10:  
+Hello.
+
+[02:31:57] Art Bell:  
+Hi. Where are you?
 
 [02:31:58] Caller 10:  
 Oh, I'm from the great city of Las Vegas, Nevada.

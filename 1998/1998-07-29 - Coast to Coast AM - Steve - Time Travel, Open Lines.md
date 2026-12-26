@@ -473,7 +473,13 @@ Well, listen, I sure do appreciate your call. It's talk about a long distance ca
 Actually, if I think if somehow this were found out, I'd be in a lot of trouble.
 
 [00:46:00] Art Bell:  
-You think so? Yeah. You think it's one of those deals where you should not even be talking to us?
+You think so?
+
+[00:46:01] Caller 6 (Jameson):  
+Yeah, well-
+
+[00:46:02] Art Bell:  
+You think it's one of those deals where you should not even be talking to us?
 
 [00:46:06] Caller 6 (Jameson):  
 You know what? At first, I was so terrified of it, but I feel like even if I were to be killed any moment now,
@@ -617,7 +623,13 @@ It's begun. It has begun.
 All right. When do the Earth changes that will take many lives?
 
 [00:54:36] Caller 7 (Nightcloud):  
-Are you looking for culminations? Yeah. You can look forward to. July's been a pretty hot month in more ways than one. You can look forward to in the next few weeks, and I'll be doing quite a bit of work in the next few weeks. You can expect the northwest to suffer some pretty devastating losses, comparable are to the Papua New Guinea tidal wave that erupted from, of course, the earthquake.
+Are you looking for culminations?
+
+[00:54:38] Art Bell:  
+Yeah.
+
+[00:54:38] Caller 7 (Nightcloud):  
+You can look forward to. July's been a pretty hot month in more ways than one. You can look forward to in the next few weeks, and I'll be doing quite a bit of work in the next few weeks. You can expect the northwest to suffer some pretty devastating losses, comparable are to the Papua New Guinea tidal wave that erupted from, of course, the earthquake.
 
 [00:55:08] Art Bell:  
 Are you suggesting there will be a tsunami in the northwest?
@@ -1424,7 +1436,19 @@ And with Steve, you keep using words like maybe and supposedly what might happen
 Well, that depends on what timeline you're in, and the timeline we want to happen. The Y2K problem is a serious thing, and it causes all the computers to shut down, of course, except for conveniently the ones controlled by British Telecom and stuff like that. But that's what we're working on. I even got a program myself. But if worse comes to worse, and everything went down, the first thing you'd see when it came back up on the screens all over the world would be the Union Jack. But they kind of rejected that. They thought it might be a dead giveaway to who was behind it.
 
 [01:43:02] Caller 14 (Vlad):  
-What about in our timeline? Yeah. North America, this timeline, this dimension, Y2K, January 1. Mm-hmm. What will happen to say all the banks in America?
+What about in our timeline?
+
+[01:43:04] Caller 11 (Steve):  
+Yeah.
+
+[01:43:04] Caller 14 (Vlad):  
+North America, this timeline, this dimension, Y2K, January 1.
+
+[01:43:09] Caller 11 (Steve):  
+Mm-hmm.
+
+[01:43:09] Caller 14 (Vlad):  
+What will happen, say, all the banks in America?
 
 [01:43:12] Caller 11 (Steve):  
 To the banks?
@@ -1433,10 +1457,10 @@ To the banks?
 Are any bank in America?
 
 [01:43:15] Caller 11 (Steve):  
-Oh, most banks will be ready. But for the ones that aren't, there'll be a temporary shutdown, and the temporary shutdown could last as much as like about six hours or three days. That's not the problem. Your problem. It could last.
+Oh, most banks will be ready. But for the ones that aren't, there'll be a temporary shutdown, and the temporary shutdown could last as much as like about six hours or three days. That's not the problem. Your problem-
 
-[01:43:29] Caller 14 (Vlad):  
-But what do you know of anything that did happen?
+[01:43:28] Caller 14 (Vlad):  
+It could last, but what do you know of anything that did happen?
 
 [01:43:33] Caller 11 (Steve):  
 That will happen at Y2K in this timeline.

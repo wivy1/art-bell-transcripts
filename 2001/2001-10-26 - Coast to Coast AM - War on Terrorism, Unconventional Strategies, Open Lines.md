@@ -3553,7 +3553,7 @@ They've got to get back all the way from Afghanistan.
 Exactly.
 
 [02:51:02] Art Bell:  
-Cold. It's my understanding, but nevertheless, in an era of shrinking civil rights, perhaps an okay idea. It's my understanding that we generally have to treat immigrants, even illegal immigrants, in a constitutional manner, which, of course, would legally as well as morally prohibit us from doing this sort of thing. But out of the box, she went. East of the Rockies, you're on the air.
+Pretty cold. It's my understanding, but nevertheless, in an era of shrinking civil rights, perhaps an okay idea. I don't know. It's my understanding that we generally have to treat immigrants, even illegal immigrants, in a constitutional manner, which, of course, would legally as well as morally prohibit us from doing this sort of thing. But out of the box, she went. East of the Rockies, you're on the air.
 
 [02:51:32] Caller 54 (Keith):  
 Yes, hello, Art.

@@ -245,13 +245,7 @@ Well,
 But it's possible; it could be done. I'll grant you that.
 
 [00:35:42] Art Bell:  
-In other words, the same double-blind testing that that's being used now to achieve the results you just talked about could, in fact, be confined to one specific religion, and then another, and then another, and then another, and my bet would be that you would get results in every case, and I don't know what that would say.
-
-[00:36:07] Art Bell:  
-I
-
-[00:36:09] Art Bell:  
-Don't know what that would say to the groups. Do you?
+In other words, the same double-blind testing that that's being used now to achieve the results you just talked about could, in fact, be confined to one specific religion, and then another, and then another, and then another, and my bet would be that you would get results in every case, and I don't know what that would say. I don't know what that would say to the groups. Do you?
 
 [00:36:12] Larry Dossey:  
 Well, let me just sort of suggest how complicated this really is. Back in 1988, the first published prayer study, which used utilized a double-blind controlled methodology, was published out of San Francisco General Hospital and the University of California, San Francisco School of Medicine by a researcher named Dr. Randolph Byrd. Dr. Byrd was a born-again Christian, and he selected and solicited prayer only from born-again Christians in this infamous study,
@@ -260,22 +254,31 @@ Well, let me just sort of suggest how complicated this really is. Back in 1988, 
 Right.
 
 [00:36:46] Larry Dossey:  
-Well, the thing worked, and so this suggested to people that boy, you know, born again Christians, they really pack the gear. You know, if I'm sick, I want them to pray for me, that sort of thing.
+Well, the thing worked, and so this suggested to people that boy, you know, born again Christians, they really pack the gear. You know, if I'm sick, I want them to pray for me,
+
+[00:36:56] Art Bell:  
+Right.
+
+[00:36:56] Larry Dossey:  
+That sort of thing.
 
 [00:36:57] Art Bell:  
 Right.
 
 [00:36:59] Larry Dossey:  
-Well, the field developed so that now Buddhists have been recruited, right? Yeah. Buddhism is not even a theistic religion,
+Well, the field developed so that now Buddhists have been recruited, right?
+
+[00:37:03] Art Bell:  
+Yeah.
+
+[00:37:04] Larry Dossey:  
+Buddhism is not even a theistic religion,
 
 [00:37:06] Art Bell:  
 Right?
 
 [00:37:07] Larry Dossey:  
-Buddhists
-
-[00:37:08] Larry Dossey:  
-Don't pray to a personal god; they don't have that concept.
+Buddhists don't pray to a personal god; they don't have that concept.
 
 [00:37:10] Art Bell:  
 That's right.

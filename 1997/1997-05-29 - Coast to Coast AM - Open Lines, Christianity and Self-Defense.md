@@ -771,7 +771,7 @@ Oh, you got a letter?
 Yeah, it was. He said it was supposed to be out in April, and I haven't heard anything since April.
 
 [01:04:57] Art Bell:  
-So it was delayed. I know that. I'll try and contact Ed, or Ed, send me something telling me when it is going to be out, and I'll put out the information.
+That's right. So it was delayed. I know that. I'll try and contact Ed, or Ed, send me something telling me when it is going to be out, and I'll put out the information.
 
 [01:05:05] Caller 12 (Michael):  
 Guys out here at work, we work shift work. We all went in together and bought the first tape. We were still waiting on it.

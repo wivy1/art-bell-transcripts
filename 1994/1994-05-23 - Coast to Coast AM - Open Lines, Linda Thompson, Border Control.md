@@ -3471,10 +3471,16 @@ Hey, I got something else. In the Missoulian for today, 24th, there's an article
 No. What does it say, roughly?
 
 [02:23:36] Caller 44:  
-So quietly that even the gun lobby hasn't noticed, the United Nations is beginning to set its sights on global gun control. That's the first paragraph. UN Disarmament Commission has adopted a working paper. Blah blah blah. They're basically trying to.
+So quietly that even the gun lobby hasn't noticed, the United Nations is beginning to set its sights on global gun control. That's the first paragraph. UN Disarmament Commission has adopted a working paper. Blah blah blah. They're basically trying to get worldwide control.
 
 [02:23:52] Art Bell:  
-Yeah, yeah. You know, my mama used to tell me when I'd put a whole bunch of food in front of me that my eyes were bigger than my stomach. Your mom ever tell you that? Well, that's what I'd say to the UN. If they think they're going to disarm the world, they can't even get control of little bitty countries where they're messing around. Not even little bitty ones and little bitty wars. And what do they think they're going to do? Come take our guns? That's a laugh.
+Yeah, yeah. You know, my mama used to tell me when I'd put a whole bunch of food in front of me that my eyes were bigger than my stomach. Your mom ever tell you that?
+
+[02:24:02] Caller 44:  
+Oh, yeah.
+
+[02:24:03] Art Bell:  
+Well, that's what I'd say to the UN. If they think they're going to disarm the world, they can't even get control of little bitty countries where they're messing around. Not even little bitty ones and little bitty wars. And what do they think they're going to do? Come take our guns? That's a laugh.
 
 [02:24:18] Caller 44:  
 Well, the way I look at it is, they have been a laugh for so long. But if they are really going to get serious, and Clinton and the other elites in the U.S. are going to work towards that too, we can. This country can change that laughing stock into a power, and that's what scares me.

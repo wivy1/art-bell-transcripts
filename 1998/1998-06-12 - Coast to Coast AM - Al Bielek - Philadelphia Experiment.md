@@ -155,10 +155,22 @@ Oh, we were very much on a special project.
 Who was Dr. von Neumann?
 
 [00:11:34] Al Bielek:  
-Dr. John von Neumann, Ph.D. in mathematics, actually was born in Hungary and he went through his schooling in Europe. Took a Ph.D. in mathematics in 1926. Worked the German university system until 1930 when he came to the United States. And 1930 was an interesting year because quite a number of people left Germany and Europe in that period of time. One of them of course was Albert Einstein. Some of the stories say he didn't leave Germany until 1933. It's not true. He left in 1930. Went to Caltech, taught there for 3 years, and then he was offered a position at the Institute of Advanced Study, which he accepted. Of course, they opened the door for business, so to speak. So then Einstein was also there. Yes, he was, as well as two other founding members. I suppose you could call them, a Dr. Alexander and a Dr. Oswald Veblen. Now those four people were the original staff, and of course it grew from 33 onward. Many other projects were undertaken. That was not the only project underway there.
+Dr. John von Neumann, Ph.D. in mathematics, actually was born in Hungary and he went through his schooling in Europe. Took a Ph.D. in mathematics in 1926. Worked the German university system until 1930 when he came to the United States. And 1930 was an interesting year because quite a number of people left Germany and Europe in that period of time.
+
+[00:12:03] Art Bell:  
+That's right.
+
+[00:12:04] Al Bielek:  
+One of them of course was Albert Einstein. Some of the stories say he didn't leave Germany until 1933. It's not true. He left in 1930. Went to Caltech, taught there for 3 years, and then he was offered a position at the Institute of Advanced Study, which he accepted. Of course, they opened the door for business, so to speak.
+
+[00:12:21] Art Bell:  
+So then Einstein was also there.
+
+[00:12:24] Al Bielek:  
+Yes, he was, as well as two other founding members. I suppose you could call them, a Dr. Alexander and a Dr. Oswald Veblen. Now those four people were the original staff, and of course it grew from 33 onward. Many other projects were undertaken. That was not the only project underway there.
 
 [00:12:44] Art Bell:  
-Now, I said world political stage for us at this time. This was 1943, and I think that our ships were going down one after the other, weren't they?
+Now, set the world political stage for us at this time. This was 1943, and I think that our ships were going down one after the other, weren't they?
 
 [00:12:56] Al Bielek:  
 True. 90%. They were being sunk and sunk and sunk. 90% of our shipping was being sunk going across Atlantic.
@@ -302,10 +314,16 @@ All right, now electromagnetic arrays or electromagnets require if you want to c
 That it does.
 
 [00:21:50] Art Bell:  
-It takes a lot of current. So there were four of these. And did you say they were alternating? Were these physically rotating?
+It takes a lot of current. So there were four of these. And did you say they were alternating or rota- Were these physically rotating?
 
 [00:21:58] Al Bielek:  
-No. Again, it was electrically rotating due to the phasing of the current being fed to the four coils. Oh. Coils, by the way, were of Tesla's special design. He loved conical coils, and they were narrow at the top and wider at the base. They stood typically a little over six feet high, and they were wound with copper tubing, which was cooled with water cooling. Because of the fact that enough current fed into the coils got hot.
+No. Again, it was electrically rotating due to the phasing of the current being fed to the four coils.
+
+[00:22:04] Art Bell:  
+Oh.
+
+[00:22:05] Al Bielek:  
+Coils, by the way, were of Tesla's special design. He loved conical coils, and they were narrow at the top and wider at the base. They stood typically a little over six feet high, and they were wound with copper tubing, which was cooled with water cooling. Because of the fact that enough current fed into the coils got hot.
 
 [00:22:27] Art Bell:  
 Well, look, any high school student will do the experiment where they wind insulated wire around a metal bar and apply voltage to it, and of course you have an electromagnet. But what you're talking about was at a far, my God, six feet high, and cooled that way. Yeah, they get hot. They get hot. Even the small ones you experiment with get very, very hot. So, so they would be water cooled. That would make sense as well.

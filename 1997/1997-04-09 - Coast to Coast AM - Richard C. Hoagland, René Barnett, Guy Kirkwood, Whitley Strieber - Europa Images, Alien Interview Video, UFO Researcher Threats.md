@@ -676,10 +676,10 @@ Guy, do you have any idea of the number of people that were due to go to Dr. Gre
 According to Steven Greer, in the area of 20 to 22 people.
 
 [00:42:46] Art Bell:  
-How many? Do you have any idea how
+How many? Do you have any idea how many of these...
 
 [00:42:48] Guy Kirkwood:  
-Many? I do not know, in fact, how many are actually there at this time,
+I do not know, in fact, how many are actually there at this time,
 
 [00:42:52] Art Bell:  
 Or how many were threatened.
@@ -793,22 +793,22 @@ Well, I think they've just proven that.
 Oh yeah, to everyone in this community, and anyone, any time somebody is willing to violate the law like this, it means that they are dangerous. And if they're as secretive as these people are, it also means that they are absolutely desperate. That should be remembered by every individual who engages in research in the UFO community. It's time to be careful.
 
 [00:52:58] Art Bell:  
-Apparently, absolutely. I mean, here we've got an Air Force pilot, Guy Kirkwood, who took photographs of a disc, a daylight photograph with a gun camera. In the Air Force, he's got those photographs. He was all set to go testify, and they said they'd burn his house down if he went.
+Apparently, absolutely. I mean, here we've got an Air Force pilot, Guy Kirkwood, who took photographs of a disc, a daylight photograph with a gun camera. In the Air Force, he's got those photographs. He was all set to go testify, and they said
+
+[00:53:11] Whitley Strieber:  
+Yeah.
+
+[00:53:11] Art Bell:  
+they'd burn his house down if he went.
 
 [00:53:13] Whitley Strieber:  
 Right, and and
 
 [00:53:14] Art Bell:  
-They
+God.
 
 [00:53:14] Whitley Strieber:  
-Backed that up by actually doing it
-
-[00:53:16] Art Bell:  
-To
-
-[00:53:16] Whitley Strieber:  
-Someone he knew well.
+they backed that up by actually doing it to someone he knew well.
 
 [00:53:17] Art Bell:  
 That's right, that's right. And in fact, you've almost got to wonder if David Oates-and this is off into the area of speculation-wasn't just done in order to validate the threat to Mr. Kirkwood and and others.
@@ -1093,13 +1093,7 @@ All right, and what what points did you see that would lead you to believe it mi
 Well, there were a couple of things. The first one was the way the creature moved as it collapsed. Is Steve Neill, who is the was the special effects man who was there, said it looked like a badly controlled puppet. There was also around the creature's mouth a lack of I would say of a sense of life about the face, the part of the area around the mouth that would suggest that it was a rubber mask of some kind. On the contrary, the eyes were incredibly. They were riveted. They really looked incredible. I just extraordinary. The most telling things to suggest a hoax were actually the statements that were made by the anonymous individual who we saw in. René described as René described sort of saw him in shadow and heard his voice altered.
 
 [01:14:40] Art Bell:  
-Was that supposed
-
-[01:14:41] Whitley Strieber:  
-To
-
-[01:14:41] Art Bell:  
-Be a military person interrogating this? This
+Was that supposed to be a military person interrogating this? This
 
 [01:14:45] Whitley Strieber:  
 Well, he's not interrogating the the the creature
@@ -1108,13 +1102,7 @@ Well, he's not interrogating the the the creature
 Or present. I'm sorry, present. I guess
 
 [01:14:51] Whitley Strieber:  
-He's
-
-[01:14:51] Art Bell:  
-He's
-
-[01:14:51] Whitley Strieber:  
-Describing this. He's the person who brought the tape out.
+He's, he's describing this. He's the person who brought the tape out.
 
 [01:14:54] Art Bell:  
 Victor,

@@ -515,10 +515,16 @@ Well,
 I don't know. I think I got $140 in my pocket, and that's what we've got. We live on $900 a month.
 
 [00:27:03] Art Bell:  
-We call them Sasquatch, but really, are they just the
+We call them Sasquatch, but really, are they just...
 
 [00:27:07] Stan Johnson:  
-Family I know is named Rowe family? That's a who had this got a big R and then a small R, like would be Mac. It's a it's A R R O W E and his wife's name is Natee, N A T E, felt kind of like Nate. His daughter's name was Lockell, L O C K E L. Wow. And they can only have one child unless something happens to the man or the woman, and then they can get married again and have another.
+The family I know is named Arrowe family. That's a who had this got a big R and then a small R, like would be Mac. It's a it's A R R O W E and his wife's name is Natee, N A T E, spelled kind of like Nate. His daughter's name was Lockell, L O C K E double L.
+
+[00:27:39] Art Bell:  
+Wow.
+
+[00:27:40] Stan Johnson:  
+And they can only have one child unless something happens to the man or the woman, and then they can get married again and have another.
 
 [00:27:48] Art Bell:  
 That's like the Chinese.
@@ -536,10 +542,10 @@ That's right.
 Do they live in regular homes as we know?
 
 [00:28:00] Stan Johnson:  
-No,
+No, they don't.
 
 [00:28:01] Art Bell:  
-They don't. No, what do they? What do they live in?
+No? What do they? What do they live in?
 
 [00:28:03] Stan Johnson:  
 Up here, they kind of build a hut across down on the dry creek bed. Well, they're the cleanest people I've ever seen. Anytime they're around water, they'll bathe, and when they don't, you know what pennyroyal is?

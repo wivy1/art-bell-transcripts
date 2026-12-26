@@ -32,10 +32,10 @@ I'm told also in Canada and in England and elsewhere. I have not been able to ve
 All right, what do you know?
 
 [00:03:24] William Thomas:  
-I know that for the past several years, formations of multi-engine aircraft, now positively identified as U.S. Air Force tankers, have been sighted over towns in 18 states that I've been able to track so far, flying for an afternoon or a day back and forth in grid-like patterns that eyewitnesses and the videos they've taken show to be like furrows in a farm field, or as one person told me, like they're playing tic-tac-toe up there. Or as others have said, likened it to aerial crop dusting at very high altitudes. Usually, although some of this spraying is being done at low altitudes, I can also say for a certainty that many people, as well as their pets, by the way, are getting very sick shortly after these-
+I know that for the past several years, formations of multi-engine aircraft, now positively identified as U.S. Air Force tankers, have been sighted over towns in 18 states that I've been able to track so far, flying for an afternoon or a day back and forth in grid-like patterns that eyewitnesses and the videos they've taken show to be like furrows in a farm field, or as one person told me, like they're playing tic-tac-toe up there. Or as others have said, likened it to aerial crop dusting at very high altitudes. Usually, although some of this spraying is being done at low altitudes, I can also say for a certainty that many people, as well as their pets, by the way, are getting very sick shortly after these spraying incidences.
 
 [00:04:30] Art Bell:  
-Other words, what we perceive as contrails, you're saying these are not contrails at all. You're saying, or are they contrails with something mixed in? In other words, a contrail as we know, is, I think, the moisture content that we see as the air is pushed aside by a jetliner streaking through at a certain altitude where there's moisture. Is that correct?
+So in other words, what we perceive as contrails, you're saying these are not contrails at all. You're saying, or are they contrails with something mixed in? In other words, a contrail as we know, is, I think, the moisture content that we see as the air is pushed aside by a jetliner streaking through at a certain altitude where there's moisture. Is that correct?
 
 [00:04:57] William Thomas:  
 Mostly correct. Art, I've been a pilot. I've got 60 hours as a student pilot. I've been in the military. Like most of your listeners tonight, we do know what a contrail looks like, and we know that it's actually formed by water vapor being exhausted by engines, particularly jet engines, at high altitudes when temperatures are very, very cold-minus 38 degrees or colder. These water droplets come through the engines and also whirl off the wingtips, and they freeze within seconds into multiple white streamers that we all recognize as contrails.
@@ -494,7 +494,7 @@ Yes, so do I. I'm going to allow the audience shortly to ask you questions, but 
 I think it's damn frightening, and what's most frightening of all to me is how people are sedentulous. How people are like the Walking Dead. People aren't even looking up. Even sheep look up. They're not even looking up at these mass contrails overhead, and everyone is walking around in a daze. It seems to me, tranquilized by drugs, television. I don't know how sinister you want to get, but the fact is that people are acting like zombies. And-
 
 [00:52:26] Art Bell:  
-Oh, this is the home of sinister. I mean, don't hold back.
+Oh, this is the home of sinister. I mean, don't hold back. Don't worry about that.
 
 [00:52:30] William Thomas:  
 Okay, but isn't it true? Isn't it true? People seem to be so in denial, and further, so enraptured by mass mesmerization technologies, they don't even see what's in front of their faces or falling on their heads. This is what worries me.

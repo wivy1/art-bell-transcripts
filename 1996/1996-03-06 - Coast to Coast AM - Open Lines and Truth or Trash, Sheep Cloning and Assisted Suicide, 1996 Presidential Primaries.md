@@ -857,10 +857,10 @@ But if you take that and plant it in your yard, Art Bell, you know it might not 
 It's true. Lightning might hit one part of it and make it look different.
 
 [01:03:29] Caller 13:  
-And think about it. I mean, if you were your own clone, would you do what you say? I mean, probably not, because you have strong willpower. You
+And think about it. I mean, if you were your own clone, would you do what you say? I mean, probably not, because you have strong willpower. You know?
 
 [01:03:39] Art Bell:  
-Clone have willpower?
+Well, would a clone have willpower?
 
 [01:03:42] Caller 13:  
 Oh, definitely so. I mean, if it has your same brain capacity and you have willpower, then it's definitely. I mean,

@@ -1358,10 +1358,16 @@ Going on. Well, Main Street, you know, maybe some people on the stock exchange a
 That's fact. All right, let's go to all the way to Kansas. Hi, Kansas. Midnight, you're on the air. Hello, Hiawatha, Kansas.
 
 [02:27:59] Caller 17:  
-Hello, yeah, hello, sir. Sorry, I'm still here in the program in my ear as well. Okay. I have a question for your guest. Why do you think that the United States government seems to be the sole, solely responsible for making a deal with Iran? And why do we think they don't? Iran doesn't have the right to have a nuclear program just as much as
+Hello, yes, hello, sir. Sorry, I'm still hearing the program in my ear as well.
+
+[02:28:03] Art Bell:  
+Okay. Yes.
+
+[02:28:04] Caller 17:  
+I have a question for your guest. Why do you think that the United States government seems to be the sole, solely responsible for making a deal with Iran? And why do we think they don't? Iran doesn't have the right to have a nuclear program just as much as we do?
 
 [02:28:30] Art Bell:  
-You're breaking up on us a little. The U.S. indeed took the by far the leading role in this deal. There's no question about it. So yeah, it's a pretty good question. Why were we the ones to step out? Are we the only ones who could do it?
+Okay, you're breaking up on us a little. The U.S. indeed took the by far the leading role in this deal. There's no question about it. So yeah, it's a pretty good question. Why were we the ones to step out? Are we the only ones who could do it?
 
 [02:28:48] Charles Faddis:  
 Well, we've always been the ones that have had to take the lead in regard to the Iranians because the Europeans, left to their own devices, would just continue to do business with the Iranians. We have always has always been the situation that we're the ones having to push everybody into imposing sanctions. So naturally, we're going to end up in the position of leading any negotiations with them regarding the Iranians having a nuclear weapon. I mean, look, this is a hostile, radical Islamic state. I'm not talking about the Iranian people. I'm talking about the theocracy that runs it. They arm Hezbollah. They are destabilizing governments all over the Middle East. These guys are not a force for good. Right. And you give them a nuclear weapon, and it is a very, very bad thing. They're gonna. It is a very bad day.

@@ -175,19 +175,13 @@ Well, I don't know. Sometimes it's not so mellow. Sometimes there are big fights
 Oh, hey, Art. This is John from... John from Milwaukee. Let me turn off my radio.
 
 [00:28:41] Art Bell:  
-Turn it off. That's right, John. First thing to do, everybody, turn it off before you begin to talk. And see, he's must have his across the room. Okay, we're
+Turn it off. That's right, John. First thing to do, everybody, turn it off before you begin to talk. And see, he's must have his across the room or something.
 
 [00:28:50] Caller 3 (John):  
-Gonna. Anyway, anything about that pieces of metal that was mailed to you?
+Okay, we're gonna... Anyway, anything about that pieces of metal that was mailed to you?
 
 [00:28:57] Art Bell:  
-No, I'm waiting
-
-[00:28:58] Caller 3 (John):  
-For
-
-[00:28:59] Art Bell:  
-Two things. One is a written report that tells us what Linda told us. You know, we got the initial report. Maybe you didn't hear it.
+No, I'm waiting for two things. One is a written report that tells us what Linda told us. You know, we got the initial report. Maybe you didn't hear it.
 
 [00:29:10] Caller 3 (John):  
 No, no, no.
@@ -1081,10 +1075,10 @@ I mean, it's almost like an invitation to say, "Hey, come move to my county."
 Yeah.
 
 [01:01:45] Caller 15 (Laurie):  
-You
+You know.
 
 [01:01:45] Art Bell:  
-Know. Well, that's an awful thought that somebody would move to a county so they could get away with as much abuse as they could.
+Well, that's an awful thought that somebody would move to a county so they could get away with as much abuse as they could.
 
 [01:01:53] Caller 15 (Laurie):  
 Well, yeah, that's true.
@@ -1291,10 +1285,10 @@ I bet.
 And I'm about 25 miles from the blue room at the Air Force Base there.
 
 [01:11:49] Art Bell:  
-Well, why not grasp the moment, sir, and and go take a
+Well, why not grasp the moment, sir, and and go take a look?
 
 [01:11:54] Caller 19 (Roger):  
-Look? I think they're holding some of my relatives hostage in there.
+I think they're holding some of my relatives hostage in there.
 
 [01:11:59] Art Bell:  
 Oh, you do? You think you may be extraterrestrial in origin?
@@ -1303,10 +1297,10 @@ Oh, you do? You think you may be extraterrestrial in origin?
 I don't know. I sometimes I wonder.
 
 [01:12:05] Art Bell:  
-Why
+Yeah.
 
 [01:12:06] Caller 19 (Roger):  
-I get up every morning about two o'clock and listen to you. I've been listening to you for about three years, and I work on VCRs and the old video disc RCA players, and I enjoy your program very much.
+Why, I get up every morning about two o'clock and listen to you. I've been listening to you for about three years, and I work on VCRs and the old video disc RCA players, and I enjoy your program very much.
 
 [01:12:21] Art Bell:  
 Well, I thank you, my friend. I too used to work on VCRs. I went to Sony's school, as a matter of fact, for VCRs, three-quarter inch humatics, and so forth.
@@ -2466,16 +2460,22 @@ Right.
 Now a newspaper in Arkansas called the Arkansas Press Democrat has a reporter by the name of Catherine Keeley K I E L E Y, and this reporter has published a story where the names, the addresses, and even the photographs of the people on the jury have been published.
 
 [02:14:40] Art Bell:  
-When did that occur? It
+When did that occur?
 
 [02:14:41] Caller 35 (Rittmeister Gerhart):  
-Was. I'm not sure when exactly it was this week, or maybe even a couple of days ago. Wait,
+It was. I'm not sure when exactly it was this week, or maybe even a couple of days ago. I'm not sure.
 
 [02:14:53] Art Bell:  
-Wait.
+Did you... Wait, wait. Do you have a copy of it?
 
-[02:14:53] Caller 35 (Rittmeister Gerhart):  
-Do you have a copy of it? No, I don't. But this newspaper is on the internet, So perhaps we could find out more from that on that. Well, I don't have a computer.
+[02:14:54] Caller 35 (Rittmeister Gerhart):  
+No, I don't. But this newspaper is on the internet, So perhaps we could find out more from that on that.
+
+[02:15:03] Art Bell:  
+Well,
+
+[02:15:03] Caller 35 (Rittmeister Gerhart):  
+I don't have a computer.
 
 [02:15:05] Art Bell:  
 All right, I appreciate I appreciate the call, and we'll look for some corroborating evidence of that. That's horrible if it's true. Horrible if it's true. Why would anybody publish the names and addresses of jurors? I will take that with a grain of salt until I know otherwise. I just can't imagine why anybody would do that. Hi, Art. Tonight on pay per view was the Ultimate Fighting Championship nine. It was the most boring one I've seen yet. Yeah, see, they started to get boring. I told you, I've seen better fights at the Bingo Parlor on our local Senior Citizens Center night. I've had root canals that were bloodier. I'm sure a chupacabra would starve to death on the amount of bloodshed in this competition. I can't wait till UFC 10. Daryl from Portland. Well, I'm glad that I didn't buy it. I watched one of the early ones and it was really cool. But as the UFC has progressed, it's becoming, it seems to me, more mainline, sort of more rules, you know, and less blood and gore and less, less really, let's get it on and until somebody drops. That's what it seemed like in the beginning, and then they moved away from that. It got boring, so I haven't paid my money for it recently. I mean, they ought to just keep it the way they began it. So many things are ruined, it seems to me, by change. Hi, Art. On the surface, the Argus project to listen for extraterrestrial radio signals sounds interesting, but the odds of hearing any sort of off-world signals are nearly beyond calculation. I don't know. Here on Earth, and through the millions of years of Earth's history, we've been reliably using radio for a mere 70 to 80 years. At this point in time, we're on the brink of moving to digital communication modes that sound just like normal background noise and are indecipherable if you don't have the proper decoding equipment. Now that's true. Conventional radio may be around another 70 or 80 years. What are the chances of our use of conventional radio technology for a hundred and fifty years or so, overlapping with some off-world civilization's use of the same type of technology at some point in the millions of years of their planet's history? Moreover, do we really want anyone out there to know we're here? I understand the Arecibo radio telescope in Puerto Rico has been used to transmit radio signals to deep space in recent years. Could this be the reason unearthly, leathery-looking little fellows with red eyes have been flocking to Puerto Rico and the Americas? Have the chupacabras locked on to the welcoming Arecibo beacon and followed it to Earth, where they found a mother lode of warm-blooded creatures to feed upon? Instead of trying to contact extraterrestrial life forms, I think we need to shut off all these radio beacons with their sappy, touchy-feely welcome messages. You never know what kind of scumbags, freeloaders, and/or bloodsuckers might show up if you leave your door open and ask anyone to feel free to drop in. Bob in Ketchikan, Alaska. Bob, that bears some serious thought, and I appreciate that fax. Good morning. You're on the air, Coast to Coast AM with Art Bell.
@@ -2982,10 +2982,10 @@ None at all. I hate it when I have to find no body in which to be in, and I'd be
 What happens to the consciousness or the soul of the person that you take over? Is it completely subverted, gone, dead?
 
 [02:48:43] Caller 45:  
-I believe that when this is the time in which I am living in a body of the human kind, and I believe that the human kind body that the soul that existed in it died and went to heaven, and that was why I was able
+I believe that when this is the time in which I am living in a body of the human kind, and I believe that the human kind body that the soul that existed in it died and went to heaven, and that was why I was able to inhabit it.
 
 [02:48:56] Art Bell:  
-To inhabit it. Oh. Where are you actually from? Are you from here or elsewhere?
+Oh. Where are you actually from? Are you from here or elsewhere?
 
 [02:49:01] Caller 45:  
 No, I'm the one who called you two times before and said that I was from the Pascian planet.
@@ -2994,10 +2994,16 @@ No, I'm the one who called you two times before and said that I was from the Pas
 Yes.
 
 [02:49:06] Caller 45:  
-And the Pascian planet you now call Pluto. Pluto. But at the time in which I lived there, it was warm and near the sun. But there was one who traveled who came back to Earth, and we called him Conquest, evil one he be. How and how
+And the Pascian planet you now call Pluto.
+
+[02:49:09] Art Bell:  
+Pluto.
+
+[02:49:10] Caller 45:  
+But at the time in which I lived there, it was warm and near the sun. But there was one who traveled who came back to Earth, and we called him Conquest, evil one he be.
 
 [02:49:21] Art Bell:  
-Long? How long have you existed in one form or another?
+How and how long? How long have you existed in one form or another?
 
 [02:49:26] Caller 45:  
 I have no bearing of time. I know that in this form that I am presently time, I am of 40 years old.

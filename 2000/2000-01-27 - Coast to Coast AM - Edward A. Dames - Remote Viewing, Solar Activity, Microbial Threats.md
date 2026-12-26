@@ -1576,10 +1576,10 @@ Yeah. Well. Anyway, you're right, caller. He said that they did catch him, and t
 I guess one one other question, and this might be a little more philosophical or not. I don't know if it's even something you can even address, but that would be my. It's been my belief, and I and I don't know, just you know, as an uneducated person, I guess, compared to some of the other callers you probably get on the phone calls, but I'm wondering if we were planted here as a human race, whether, or do we actually evolve from a single cell? I guess I have a issue with that.
 
 [02:09:49] Art Bell:  
-All right, all right. No, that's really a very, very good question, Ed. Have you looked at how we got here? Did we come crawling out of the muck after an appropriate lightning strike with proteins, or
+All right, all right. No, that's really a very, very good question, Ed. Have you looked at how we got here? Did we come crawling out of the muck after an appropriate lightning strike with proteins, or...?
 
 [02:10:02] Edward A. Dames:  
-Cursorily? Yes, I have, and it looks like both. The answer is both. There was evolution, and in the Darwinian sense, roughly, and there was intervention. Let's say an injection of new information at one point, at least one point, possibly more along the way. Sort of like an experimenter would come in and manipulate the experiment here and there. So it looks like both things occurred, and again we have the control system doing that, a la Stanley Kubrick's 2001. You know that kind of idea.
+Cursorily, yes, I have, and it looks like both. The answer is both. There was evolution, and in the Darwinian sense, roughly, and there was intervention. Let's say an injection of new information at one point, at least one point, possibly more along the way. Sort of like an experimenter would come in and manipulate the experiment here and there. So it looks like both things occurred, and again we have the control system doing that, a la Stanley Kubrick's 2001. You know that kind of idea.
 
 [02:10:41] Art Bell:  
 Yep. All right. East of the Rockies, you're on the air with Ed Dames. Hi.

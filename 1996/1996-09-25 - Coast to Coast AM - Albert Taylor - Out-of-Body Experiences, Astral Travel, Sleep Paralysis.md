@@ -1021,10 +1021,16 @@ And that's without doing anything. But there are past life regressions and hypno
 Where have you gone?
 
 [01:39:19] Albert Taylor:  
-Where have I gone? As far as memories,
+Where have I gone? As far as memories?
 
 [01:39:21] Art Bell:  
-Regression? No. As far as out of body is concerned.
+No.
+
+[01:39:21] Albert Taylor:  
+Regression?
+
+[01:39:23] Art Bell:  
+No. As far as out of body is concerned.
 
 [01:39:25] Albert Taylor:  
 Oh, okay. Well, beyond the physical, while flying around, this was something that's really interesting that happened. Is I felt drawn to this, and I will call it a state of consciousness rather than a place, because it's really a state of consciousness where I felt pulled there. So after I arrived at this place and I call it a meeting place because I have no other name for it, and I would say there were a multitude of beings, entities. I didn't know exactly what they were. My aunt passed away in Cedar Sinai Hospital of cancer in 1982. I saw this being entity, whatever you want to call it, that resembled my aunt dramatically, and I doubted it. I disbelieved. I just thought this can't be her. She she died. I was a pallbearer at her funeral, but I could not deny that this person, if anybody looked like her and felt like her, it was her. And I panicked. I thought I got to get out of here, so I left. The same feeling happened. This same occurrence happened two days later, where I was drawn to the same location. I saw the same entity. They, but this time the entity approached me, and through sharing and so you don't talk to each other. You share thought forms, and through sharing these thought forms and consciousness, I began to understand. First of all, I identified her immediately, and another thing that happened is that I've been afraid of spirits all my life. I'd say I'm a product of Hollywood, so I've seen every horror movie there possibly could exist. But through sharing this experiences with my aunt, as a deceased entity or whatever, it calmed my fear, and I suddenly identified more with who she was, what was happening to her? And I realized that I'm not very different from her, except I have a place to go back to. I have a body, but in essence, when I die or when I'm in that state, I'm just like her.
@@ -2152,7 +2158,19 @@ Really? Sometimes they govern our experiences because you're not ready, and some
 Well, it's the strangest thing. I after that one time, I am still interested in the subject, but I've never had the desire to do it again.
 
 [03:22:29] Art Bell:  
-Well, maybe you should let that fear go. Now, I'll say this: you used the cat analogy earlier, the kitten, I think, right? Uh-huh. You know, I've got house cats. I don't let them go outside. I think that's bad. Cats die; they get squished on the road and eaten by coyotes here in the desert. And so, when my cat wanders outside the door, I usually say, "Get back in the house right now." So, maybe, maybe his mom was, in essence, saying that to him.
+Well, maybe you should let that fear go. Now, I'll say this: you used the cat analogy earlier, the kitten, I think, right?
+
+[03:22:37] Albert Taylor:  
+Uh-huh.
+
+[03:22:37] Art Bell:  
+You know, I've got house cats.
+
+[03:22:40] Albert Taylor:  
+Mm-hmm.
+
+[03:22:40] Art Bell:  
+I don't let them go outside. I think that's bad. Cats die; they get squished on the road and eaten by coyotes here in the desert. And so, when my cat wanders outside the door, I usually say, "Get back in the house right now." So, maybe, maybe his mom was, in essence, saying that to him.
 
 [03:23:01] Albert Taylor:  
 That makes perfectly good sense to me, Art. That's what it sounds like to me.
@@ -2235,17 +2253,38 @@ Okay, that's interesting.
 [03:39:11] Albert Taylor:  
 You haven't lost any control. You just forgot you did.
 
+[03:39:13] Art Bell:  
+All right.
+
 [03:39:13] Caller 11 (Christy):  
-All right. Can I ask one more question? Yes. Okay. Since then, since that happened, it scared the hell out of me, and I kept myself from having it. And that was 2 years ago, and I haven't had one since. But recently, I've began having the paralysis again, and I've made myself wake up because I'm scared that that's going to happen again.
+Can I ask one more question?
+
+[03:39:14] Art Bell:  
+Yes.
+
+[03:39:15] Caller 11 (Christy):  
+Okay. Since then, since that happened, it scared the hell out of me, and I kept myself from having it. And that was 2 years ago, and I haven't had one since. But recently, I've began having the paralysis again, and I've made myself wake up because I'm scared that that's going to happen again.
 
 [03:39:32] Albert Taylor:  
-Mm-hmm. Well, just. Are you finished?
+Mm-hmm.
+
+[03:39:33] Caller 11 (Christy):  
+What-
+
+[03:39:33] Albert Taylor:  
+Well, just-
+
+[03:39:34] Caller 11 (Christy):  
+Just-
+
+[03:39:34] Albert Taylor:  
+Are you finished?
 
 [03:39:35] Caller 11 (Christy):  
 Yeah.
 
 [03:39:35] Albert Taylor:  
-Well, just because you know the fearful thoughts are what causes your fearful experiences, and hopefully read my book, you'll see I had some really incredible fearful experiences, and I survived every last one of them. And after years of traveling, I look forward to traveling out of body more than anything you can imagine. And I recommend it for anybody. And I'm okay, and I understand about my fearful thoughts. The more I understood about how my fears created my experiences, it took practice. I didn't. It wasn't like a light switch. It took practice for me to understand that and to calm my fear. And the more and more I calmed my fear, the less and less I was having situations that were frightening me. And the more and more open I became, and the further and further I would go.
+Go ahead. Well, just because you know the fearful thoughts are what causes your fearful experiences, and hopefully read my book, you'll see I had some really incredible fearful experiences, and I survived every last one of them. And after years of traveling, I look forward to traveling out of body more than anything you can imagine. And I recommend it for anybody. And I'm okay, and I understand about my fearful thoughts. The more I understood about how my fears created my experiences, it took practice. I didn't. It wasn't like a light switch. It took practice for me to understand that and to calm my fear. And the more and more I calmed my fear, the less and less I was having situations that were frightening me. And the more and more open I became, and the further and further I would go.
 
 [03:40:19] Art Bell:  
 All right, that makes sense. Wildcard line, you're on the air with Al Taylor. Good morning.

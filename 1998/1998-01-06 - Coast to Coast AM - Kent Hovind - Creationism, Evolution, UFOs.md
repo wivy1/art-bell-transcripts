@@ -500,7 +500,7 @@ Yeah, starlight. Okay, if somebody tells you a star is 15 billion light years aw
 Yeah,
 
 [00:49:21] Kent Hovind:  
-I would like to know how they figured that number. You know, who held the other end of that ruler? How did you measure that? Trigonometry, you can only measure, you can measure a triangle if you know two sides and one angle, or two angles and one side.
+I would like to know how they figured that number. You know, who held the other end of that ruler? How did you measure that? I taught trigonometry. From trigonometry, you can only measure, you can measure a triangle if you know two sides and one angle, or two angles and one side.
 
 [00:49:37] Art Bell:  
 Right. Right.
@@ -593,10 +593,10 @@ I see. Well, the theory, of course, is that there was a Big Bang from some centr
 Well, if we're the center of it, correct. I mean, what's the probability of that?
 
 [00:54:08] Art Bell:  
-Well, and
+Well-
 
 [00:54:09] Kent Hovind:  
-Why should we be the center?
+And why should we be the center of it?
 
 [00:54:10] Art Bell:  
 I would say if creation is as you suggest, so, and there is no other life out there, and stars are just pretty things for us to see without planets and life, then we would be the center of it, wouldn't we?

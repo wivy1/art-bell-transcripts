@@ -183,13 +183,13 @@ That's right, and that's coming. Okay, but right now there's no demand for it. T
 Look, MSNBC the other day had quite a demonstration, and they pulled up on a supposed secure server, private passwords, financial information on everybody who had bought something or another. Oh, it was horrible.
 
 [00:18:53] Michio Kaku:  
-Yeah, you see, we physicists and mathematicians created the internet, right? This is our creation. In fact, a physicist wrote the World Wide Web program. You know, the World Wide Web was created exclusively for theoretical physicists in Geneva, Switzerland. So that you all
+Yeah, you see, we physicists and mathematicians created the internet, right? This is our creation. In fact, a physicist wrote the World Wide Web program. You know, the World Wide Web was created exclusively for theoretical physicists in Geneva, Switzerland.
 
 [00:19:08] Art Bell:  
-Could talk to each other. Was that
+So they all could talk to each other? Was that the idea?
 
 [00:19:10] Michio Kaku:  
-The? That's right. In fact, you know, as you know, the Department of Defense originally created the internet. It wasn't Al Gore, right? Originally created the internet to fight a nuclear war, and so I've been on the internet for about 20 years now, mainly because the government wanted physicists to be hooked up so that we could help fight a nuclear war and rebuild America after a nuclear war.
+That's right. In fact, you know, as you know, the Department of Defense originally created the internet. It wasn't Al Gore, right? Originally created the internet to fight a nuclear war, and so I've been on the internet for about 20 years now, mainly because the government wanted physicists to be hooked up so that we could help fight a nuclear war and rebuild America after a nuclear war.
 
 [00:19:31] Art Bell:  
 That figures.
@@ -780,10 +780,10 @@ If you are type two, you can begin to play with holes in space, and at that poin
 Would you think life to be common or uncommon?
 
 [00:59:00] Michio Kaku:  
-I think that life is probably universal
+I think that life is probably universal throughout the solar...
 
 [00:59:04] Art Bell:  
-Throughout the universal
+Universal.
 
 [00:59:05] Michio Kaku:  
 Throughout the galaxy. Microbial life, I think, will probably be found throughout the galaxy.

@@ -157,10 +157,22 @@ Back now to a couple of experts in the world on the world's most complex crop ci
 And Lucy, Art was making an important point before the break about scientific evidence that crop formations are created really quite rapidly, maybe in less than 30 seconds, and this comes from both Lucy's work, biophysicist W. C. Levengood's work in the United States. There have been several tests having to do with microwave energy and plants not being cooked. That suggests whatever is happening is an energy system, and that it's happening rapidly, which again is a whole different order of scientific evidence than people talking about dragging around rope, strings, and boards.
 
 [00:24:26] Lucy Pringle:  
-That's absolutely correct. What we do know is that when this force hits, there is an electrical discharge of probably some hundreds of thousands of volts per meter, just for a nanosecond. It is a very, very complex energy system that we are dealing with, and when the force hits, it softens the plants at the base, allowing them to fall, and then it travels up the stems of the plant, breaking down the molecular structure as it goes. But that doesn't explain the complexity of the formations. And in my opinion, there is an intelligence. There has to be an intelligence behind this phenomenon. And to me, it makes abundant sense. How is he going to make these formations? Right. So he uses all the forces of nature available to it.
+That's absolutely correct. What we do know is that when this force hits, there is an electrical discharge of probably some hundreds of thousands of volts per meter, just for a nanosecond. It is a very, very complex energy system that we are dealing with, and when the force hits, it softens the plants at the base, allowing them to fall, and then it travels up the stems of the plant, breaking down the molecular structure as it goes. But that doesn't explain the complexity of the formations. And in my opinion, there is an intelligence. There has to be an intelligence behind this phenomenon. And to me, it makes abundant sense. How is he going to make these formations?
+
+[00:25:14] Linda Moulton Howe:  
+Right. And you know-
+
+[00:25:15] Lucy Pringle:  
+So he uses all the forces of nature available to it.
 
 [00:25:18] Linda Moulton Howe:  
-Right. And Lucy, I really want to share with the coast audience these comments from this professional land surveyor, and want you to hear it too.
+Right. And Lucy,
+
+[00:25:20] Lucy Pringle:  
+Yeah.
+
+[00:25:20] Linda Moulton Howe:  
+I really want to share with the coast audience these comments from this professional land surveyor, and want you to hear it too.
 
 [00:25:29] Lucy Pringle:  
 Yes, I'd like to hear that.
@@ -609,7 +621,13 @@ Well, we don't know in the sense that we have a definite answer to exactly what 
 Really? Okay. Well, I'd just love to hear some of the leading contenders.
 
 [01:30:13] John Gribbin:  
-Okay. Well, the one is that it literally is something from nothing at all, and that you had this nothing in a very complete sense, in which a little pinprick of energy containing all the mass and energy of the universe appeared, and that's possible because there's a very strange feature about gravity, which is that gravity actually has negative energy in the proper scientific sense. So if you add up all the gravity in the universe of all the things pulling on each other, that gives you a negative energy which exactly balances out the mass energy, the E = mc² that Einstein taught us about, of all the particles and stars and planets and people and so on, so it is possible. I mean, virtually certain that the total energy of the universe is zero. So it's not a question of getting something from nothing. It's getting nothing from nothing. Nothing. Nothing. Okay. So that I mean that's something that I go into in the book, but it's hard to explain.
+Okay. Well, the one is that it literally is something from nothing at all, and that you had this nothing in a very complete sense, in which a little pinprick of energy containing all the mass and energy of the universe appeared, and that's possible because there's a very strange feature about gravity, which is that gravity actually has negative energy in the proper scientific sense. So if you add up all the gravity in the universe of all the things pulling on each other, that gives you a negative energy which exactly balances out the mass energy, the E = mc² that Einstein taught us about, of all the particles and stars and planets and people and so on, so it is possible. I mean, virtually certain that the total energy of the universe is zero. So it's not a question of getting something from nothing. It's getting nothing from nothing.
+
+[01:31:05] Art Bell:  
+Nothing from nothing.
+
+[01:31:07] John Gribbin:  
+Okay. So that I mean that's something that I go into in the book, but it's hard to explain.
 
 [01:31:10] Art Bell:  
 Yeah, that one. That one will make your head hurt a little bit.
@@ -2184,22 +2202,34 @@ That's the first thing that caught my eye.
 Ah, you know, it does kind of look that way, doesn't it?
 
 [02:59:13] Caller 22 (Stan):  
-It does, doesn't it? Yeah. And when I walk away from the computer and look at it,
+It does, doesn't it?
+
+[02:59:14] Art Bell:  
+Yeah.
+
+[02:59:14] Caller 22 (Stan):  
+And when I walk away from the computer and look at it,
 
 [02:59:17] Art Bell:  
 I had more concern about what appears to be coming out of the mouth, but. I see what you're talking about.
 
 [02:59:23] Caller 22 (Stan):  
-Yeah. You know,
+Yeah.
 
 [02:59:24] Art Bell:  
-I mean, is that alien dribble or is that a tongue? I hope that's not a tongue.
+You know, I mean, is that alien dribble or is that a tongue? I hope that's not a tongue.
 
 [02:59:29] Caller 22 (Stan):  
 I, you know, that's weird. That is weird down there. But you know, it's too bad that there's not a something that we can see like a tractor or something down there to get an indication how huge this thing is.
 
 [02:59:44] Art Bell:  
-Well, I think one indication of how huge it is is the farmer's lines. Yeah. For example, you can look at the other crop circle with 409 circles.
+Well, I think one indication of how huge it is is the farmer's lines.
+
+[02:59:50] Caller 22 (Stan):  
+Yeah.
+
+[02:59:50] Art Bell:  
+I mean, for example, you can look at the other crop circle with 409 circles.
 
 [02:59:54] Caller 22 (Stan):  
 Yeah.

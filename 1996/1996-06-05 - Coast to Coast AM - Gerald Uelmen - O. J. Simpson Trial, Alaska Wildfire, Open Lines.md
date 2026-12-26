@@ -620,25 +620,25 @@ They're not going to nail this president for those firings. You're talking about
 Yeah.
 
 [01:24:44] Art Bell:  
-No way. They're not. They're not going to even if they did. Listen, they're allowed to fire people. Yeah. Now they're not allowed
+No way. They're not. They're not going to even if they did. Listen, they're allowed to fire people.
 
-[01:24:50] Caller 7:  
-To use the FBI,
+[01:24:49] Caller 7:  
+Yeah, I know, but the FBI...
 
-[01:24:52] Art Bell:  
-Misuse
-
-[01:24:52] Caller 7:  
-The
-
-[01:24:52] Art Bell:  
-FBI.
+[01:24:49] Art Bell:  
+Now they're not allowed to use the FBI, misuse the FBI.
 
 [01:24:53] Caller 7:  
-That's where I think it's going to come back to him. I mean, who controls the FBI?
+That's where I think it's going to come back to him. I mean, who controls the FBI? Who sends out the FBI?
 
 [01:24:58] Art Bell:  
-Well, that's a good question. You know, supposedly, certainly not the president.
+Well, that's a good question.
+
+[01:25:00] Caller 7:  
+You know,
+
+[01:25:00] Art Bell:  
+supposedly, certainly not the president.
 
 [01:25:02] Caller 7:  
 Well, no. I mean, well, you know, you take your steps on up. Now, did the attorney general know about this?
@@ -825,13 +825,13 @@ Okay, because GMX doesn't, you know, doesn't filter anything, does it?
 No, it doesn't filter anything. That's not what it does. That's not how it conditions. It simply fixes the minerals so that they're changed and they don't stick to things as they otherwise normally do. And if you doubt that, as I say in the commercial, you know, go look at your showerhead or wash your car and look at the white spots.
 
 [01:35:26] Caller 10 (Dan):  
-I was just wondering if that filters. No,
+Right, right. I understand that. I was just wondering if that filters
 
 [01:35:29] Art Bell:  
-It
+No, it doesn't.
 
 [01:35:29] Caller 10 (Dan):  
-Doesn't. Bad, also with the good.
+bad, also with the good.
 
 [01:35:31] Art Bell:  
 Well, no, it doesn't filter anything.
@@ -2366,20 +2366,23 @@ Oh, I'm going to.
 [02:46:32] Caller 37:  
 You've got to when you're talking about the weather and how it's getting so hot, and even the chupacabra. When you see the aliens in this, it got me to thinking.
 
-[02:46:44] Art Bell:  
-You
-
 [02:46:45] Caller 37:  
-Know,
+You know,
 
 [02:46:46] Art Bell:  
 Has the has the chupacabra made its debut in Albuquerque yet?
 
 [02:46:51] Caller 37:  
-No, I haven't heard anything about it here. I saw a report on CNN. Oh, I guess about a week or ten days ago, and that's about it. But you know, maybe these things are smart. Well,
+No, I haven't heard anything about it here. I saw a report on CNN. Oh, I guess about a week or ten days ago, and that's about it. But you know, maybe these things are smart.
 
 [02:47:13] Art Bell:  
-They must be to evade. Right. I guess one thing is they move reportedly very fast.
+Well, they must be to evade.
+
+[02:47:15] Caller 37:  
+Right.
+
+[02:47:16] Art Bell:  
+I guess one thing is they move reportedly very fast.
 
 [02:47:20] Caller 37:  
 Right.
@@ -2430,7 +2433,13 @@ Yeah, that's great.
 So there you are. Those, thank you for calling. By the way, those of you that have been wanting to see the Hoagland pictures have not had access to the internet. Guess what? They're going in our newsletter, and that ought to be shipping out to all of you here shortly. If you want to order the newsletter, I keep telling everybody, it's called Art Bell After Dark. Everything we talk about, everything out on the leading edge, some of the strange and unusual, it's in the newsletter. So you should be convinced by now. We've been doing this one for well over a year now, I guess, haven't we? To order the Art Bell After Dark newsletter and get started. Simply call 1-800-917-4278. 1-800-917-4278. Somewhere I've got a kind of a promo of what's coming up in this newsletter. Ah, yes. Here we go. In the June edition of After Dark, expect the following: a comprehensive eight-page spread on Richard C. Hoagland, including an article by Hoagland himself, accompanied by 20 key moon photos, key moon photos, both black and white and color, the Brookings report, and much more. My commentary on where the presidential race is headed. Ha ha ha ha. A photo of my mom with my wife Ramona, along with an excerpt of my interview with my mom, I did that one night. Three color photos of Art's possible Roswell artifacts, accompanied by an extensive explanatory article, an article on the Unabomber, and much more. First time caller line, you're on the air.
 
 [02:49:51] Caller 38 (Tim):  
-Good morning, Art. Hi, Tim in Denver, Kau Country.
+Good morning, Art.
+
+[02:49:52] Art Bell:  
+Hi.
+
+[02:49:53] Caller 38 (Tim):  
+Tim in Denver, Kau Country.
 
 [02:49:55] Art Bell:  
 Yes, sir.
@@ -2457,25 +2466,19 @@ You think so?
 I think so.
 
 [02:50:09] Art Bell:  
-Step up to the line.
+Step up to the line. Come now, I'm ready to sign.
 
-[02:50:11] Caller 38 (Tim):  
-Come now, I'm
-
-[02:50:12] Art Bell:  
-Ready to
-
-[02:50:12] Caller 38 (Tim):  
-Sign. I'd have been back in Denver before my book hits the floor,
+[02:50:14] Caller 38 (Tim):  
+I'd have been back in Denver before my book hit the floor.
 
 [02:50:17] Art Bell:  
 I know. Isn't that the most evil-sounding thing you've ever heard?
 
 [02:50:21] Caller 38 (Tim):  
-On this end, you can't believe it. It's the first couple times I heard it stood hair up on my
+On this end, you can't believe it. It's the first couple times I heard it stood hair up on my arm.
 
 [02:50:28] Art Bell:  
-Arm. Well, that's exactly what I intended. You see, I try to become what people keep telling me I am. They told me I was CIA, so I told them I'm CIA. They would say I'm in the Trilateral Commission, so I admit to that. Then they would tell me that I'm an internationalist and I love the Fed, so I tell them I worship at the Fed. Then they started saying I'm the devil, so I thought, Why not become the devil? You know what I mean?
+Well, that's exactly what I intended. You see, I try to become what people keep telling me I am. They told me I was CIA, so I told them I'm CIA. They would say I'm in the Trilateral Commission, so I admit to that. Then they would tell me that I'm an internationalist and I love the Fed, so I tell them I worship at the Fed. Then they started saying I'm the devil, so I thought, Why not become the devil? You know what I mean?
 
 [02:50:53] Caller 38 (Tim):  
 Ooh, it's very very eerie on this end.

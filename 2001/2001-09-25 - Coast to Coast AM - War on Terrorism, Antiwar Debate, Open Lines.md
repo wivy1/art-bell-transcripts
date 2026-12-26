@@ -2573,10 +2573,10 @@ How many civilians are we losing in the bombings of this effort, huh?
 It's good. Whatever it takes to protect the country.
 
 [02:02:27] Caller 24 (Tim):  
-Whatever it takes, it don't matter to you as long as we get these guys in the end. We're the good guys, huh?
+Whatever it takes, it don't matter to you as long as we get these guys in the end. We're the good guys, huh? It's not going to work that way.
 
 [02:02:33] Caller 25 (Brad):  
-It's a question of protecting our soil, our sovereignty. If we relax and let them come in and have their way in this country, how long are people going to tolerate that? You realize if they hit us six or seven more times, you're going to have former Marines jumping on pleasure craft with their rifles headed for the Middle East. People will take this into their own hands if the government does nothing about it. People are not going to sit down.
+Well, it's a question of protecting our soil, our sovereignty. If we relax and let them come in and have their way in this country, how long are people going to tolerate that? You realize if they hit us six or seven more times, you're going to have former Marines jumping on pleasure craft with their rifles headed for the Middle East. People will take this into their own hands if the government does nothing about it. People are not going to sit down.
 
 [02:02:59] Caller 24 (Tim):  
 I don't see anybody getting on their boats and going overseas.
