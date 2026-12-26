@@ -1667,22 +1667,34 @@ Not specifically, but this is a pattern where you know young blood takes over ol
 Somebody will have that answer. West of the Rockies, you're on the air with Richard C. Hoagland.
 
 [02:07:40] Caller 6:  
-Morning, gentlemen. I'm getting a low battery warning on my cell phone, so I'm just going to ask a couple of questions and listen on the air. All right. So first off, is there any place that lists all of the missions to Mars? Now, all sources: Russia, China, our military, NASA.
+Morning, gentlemen. I'm getting a low battery warning on my cell phone, so I'm just going to ask a couple of questions and listen on the air.
+
+[02:07:46] Art Bell:  
+All right.
+
+[02:07:47] Caller 6:  
+So first off, is there any place that lists all of the missions to Mars? Now, all sources: Russia, China, our military, NASA.
 
 [02:07:57] Art Bell:  
-I'd bet on the web.
+I'd bet on...
 
 [02:07:58] Caller 6:  
-I wouldn't
+Is there a website...
 
 [02:07:59] Art Bell:  
-Bet on the web, but well,
+I wouldn't bet on the web, but
 
 [02:08:01] Richard C. Hoagland:  
-I have got a document that was sent to me by one of our listeners. Let me reach over here. This is a this is a stretch because I'm only
+Well, I have got a document that was sent to me by one of our listeners. Let me reach over here. This is a this is a stretch because I'm...
 
 [02:08:08] Caller 6:  
-A second on the cell phone, so I'm going to get to my second question. I want to see if I understand your theory correctly. Adolf Hitler accidentally stumbled across an ancient secret that the Masons have been protecting all these centuries, and they've been fighting ever since for control of the secret. Somewhere along the way, with Pentagon, after the Viking found the pictures on Mars, have been wiping out satellites in order to go up, excavate, catalog, and destroy the evidence before any of us find out what the secret is. That close?
+I've only got a second on the cell phone, so I'm going to get to my
+
+[02:08:10] Richard C. Hoagland:  
+Okay.
+
+[02:08:10] Caller 6:  
+second question. I want to see if I understand your theory correctly. Adolf Hitler accidentally stumbled across an ancient secret that the Masons have been protecting all these centuries, and they've been fighting ever since for control of the secret. Somewhere along the way, with Pentagon, after the Viking found the pictures on Mars, have been wiping out satellites in order to go up, excavate, catalog, and destroy the evidence before any of us find out what the secret is. That close?
 
 [02:08:39] Richard C. Hoagland:  
 I would say that's a variant of the truth. It could could have a lot of of you know accuracy to it. What you have to understand is that there are two space programs. It's very clear now from the NASA videos, particularly the STS eighty that I you know gave art years ago.

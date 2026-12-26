@@ -365,7 +365,13 @@ Petition, right? Yeah, like that. You know how that if the eighteen-year-old, ni
 That's all right. Nerves cause you to stall.
 
 [00:46:21] Caller 5 (Richard):  
-Yeah, I hope I contributed to the program. You did. I really do. I have an honest I have an honest paranormal type experience.
+Yeah, I hope I contributed to the program.
+
+[00:46:24] Art Bell:  
+You did.
+
+[00:46:24] Caller 5 (Richard):  
+I really do. I have an honest I have an honest, honest, honest paranormal type experience.
 
 [00:46:30] Art Bell:  
 All right, listen. Email it to me at artbell. That's A-R-T-B-E-L-L at `mindspring.com`. And once again, I would like to say once again that we are not accepting snail mail. It's very sad. It's really very sad, and I'm sorry that that is the case. But you know what's going on, and almost every media outlet is doing the same thing for some period of time, till we probably start to feel that we're not going to get something poisonous that will kill us in the mail. And so in the meantime, the electronic media will have to substitute. Will have to do. Fortunately, we've got that. The internet. I feel sorry for the post office, and I know a lot of people could, you know, they could really care less. Use a modern phrase, care less. They just don't care about the post office, but they have served us faithfully and well for all, certainly all my life, and I grieve for their present position. For the employees, I grieve because they don't deserve this. They've already got a hard enough job, and you compound it with this crap, and you put the post office really into the red, and employees start having a tough time, and they're psychologically having a tough time anyway. There's a million mail sorters out there. It just, whole thing stinks. West of the Rockies, you're on the air. Hello.

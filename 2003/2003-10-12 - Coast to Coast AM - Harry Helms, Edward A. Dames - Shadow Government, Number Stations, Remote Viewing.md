@@ -1659,7 +1659,7 @@ Well, 300 mile an hour winds would, for the most part, clean everything down to 
 It's not worldwide, though. I mean, you can't have 300 mile an hour winds all the time across the globe. It would be through belts and bands, those kinds of things, and
 
 [02:06:44] Art Bell:  
-Makes
+That would make sense.
 
 [02:06:44] Edward A. Dames:  
 When you when you have when you have water that inundates huge tracts of land, you have land that rises in other places too at the same time. You know the globe changes.

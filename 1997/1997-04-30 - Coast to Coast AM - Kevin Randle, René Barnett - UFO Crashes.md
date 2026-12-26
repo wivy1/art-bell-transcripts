@@ -1267,10 +1267,10 @@ Yes, you are.
 Okay. Yeah. Good evening, Art and Kevin. Yeah, I can I can tell you this, Kevin, that I've been on two black programs and they were seven years. Was the debriefing on it? But I had a question for you, and actually it was a fax I sent to Art. But anyway, the question is, have you ever run across? I think it was a major Keyhoe, K-E-H-O-E. You you aware who he is?
 
 [01:49:15] Kevin Randle:  
-Oh, absolutely.
+Oh, absolutely. Yes.
 
 [01:49:16] Caller 11:  
-Yes. Yeah. Well, I think that I just wondered if you had any, in other words, you could validate his efforts or whatever. All right. I think he'd be a great guest. All right. Who is Major Keoh? He was he was ahead of the Project Blue Book. He was assigned there either in late fifties or. Oh,
+Yeah. Well, I think that I just wondered if you had any, in other words, you could validate his efforts or whatever. All right. I think he'd be a great guest. All right. Who is Major Keoh? He was he was ahead of the Project Blue Book. He was assigned there either in late fifties or. Oh,
 
 [01:49:35] Kevin Randle:  
 He was not the head of Blue Book. He was the head of NICAP, the National Investigations Committee on Aerial Phenomena.
@@ -1281,8 +1281,11 @@ Well, I was considered a Blue Book, but anyway, I read some of his the writings,
 [01:49:50] Kevin Randle:  
 If if if Art Bell could get Major Keyhoe on his program, it would be a real coup because the man's been dead for a number of years.
 
-[01:49:57] Art Bell:  
-Oh well, on this program, you never rule that out. But ask that question.
+[01:49:57] Caller 11:  
+Oh!
+
+[01:49:58] Art Bell:  
+Well, on this program, you never rule that out. But ask that question.
 
 [01:50:01] Kevin Randle:  
 But but
@@ -1297,13 +1300,19 @@ Well,
 Major Keyhoe, Major Keyhoe worked with Lindbergh at one point. Flew chase planes for Lindbergh. Okay, and he's been around forever, and I he did an awful lot to bring forward the hidden cases from the Pentagon and suggest that things in the UFO field, Project Blue Book, for example, were not what the public was being led to believe, and exposed quite a bit of the cover up himself.
 
 [01:50:32] Caller 11:  
-Well, maybe you know some of his associates or something that Art could interview.
+Well, maybe you know some of his associates or something that Art could interview. We have to have a live one, though.
 
-[01:50:36] Art Bell:  
-We have to have a live one, though. Well, not necessarily, Major Kio. Calm down, Kevin Randle wants to speak to you. Never rule it out.
+[01:50:39] Art Bell:  
+Well, not necessarily. Major Keyhoe, come down. Kevin Randle wants to speak to you. Never rule it out.
 
 [01:50:47] Kevin Randle:  
-I, I actually, I spoke to Keyhoe twice. You did met him in person once and spoke to him on the telephone one time twenty years ago. when he had he his his career was in the decline. number of the people from ICAP are still around. Dick Hall, for example, the fund for UFO research is still out running around loose in Maryland or Virginia.
+I, I actually, I spoke to Keyhoe twice.
+
+[01:50:49] Art Bell:  
+You did?
+
+[01:50:49] Kevin Randle:  
+Met him in person once and spoke to him on the telephone one time twenty years ago. when he had he his his career was in the decline. number of the people from ICAP are still around. Dick Hall, for example, the fund for UFO research is still out running around loose in Maryland or Virginia.
 
 [01:51:10] Art Bell:  
 Who would you pick to interview, since Major Keyhoe seems more or less unavailable?

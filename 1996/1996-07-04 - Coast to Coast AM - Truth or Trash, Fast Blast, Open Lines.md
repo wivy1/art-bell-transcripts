@@ -1070,13 +1070,43 @@ Late last year, I had a job where I was a delivery person, and I lived here in L
 Sure.
 
 [00:51:59] Caller 25 (Roger):  
-So I went to the casino, came back out, and as I was coming out, I was walking by some bushes, and I saw some money laying there. So I picked it up, and it was $40. You know, it was no big deal. So I thought, well, you know, I got a got another week before I get paid, before I get my first paycheck. So I kept $20 to get me through, and I went back into the casino, and you know, I like to play slot machines every now and then. Sure. And they had one of the one of their slot machines was a progressive quarter machine, and the jackpot was was up to like $72,000. Wow! So I went in there and I got $20 in quarters, and on the third, my third pull, I hit the progressive jackpot $72,000. Wow! No kidding. Okay, now this is only the first part of the story.
+So I went to the casino, came back out, and as I was coming out, I was walking by some bushes, and I saw some money laying there. So I picked it up, and it was $40. You know, it was no big deal. So I thought, well, you know, I got a got another week before I get paid, before I get my first paycheck. So I kept $20 to get me through, and I went back into the casino, and you know, I like to play slot machines every now and then.
+
+[00:52:28] Art Bell:  
+Sure.
+
+[00:52:28] Caller 25 (Roger):  
+And they had one of the one of their slot machines was a progressive quarter machine, and the jackpot was was up to like $72,000.
+
+[00:52:39] Art Bell:  
+Wow!
+
+[00:52:39] Caller 25 (Roger):  
+So I went in there and I got $20 in quarters, and on the third, my third pull, I hit the progressive jackpot for $72,000.
+
+[00:52:53] Art Bell:  
+Wow!
+
+[00:52:53] Caller 25 (Roger):  
+Okay, no, no kidding. Okay, now this is only the first part of the story. Okay?
 
 [00:52:56] Art Bell:  
-All right. So you hit a $72,000 jackpot, right? With found with found money.
+All right. So you hit a $72,000 jackpot.
+
+[00:53:00] Caller 25 (Roger):  
+Right. Okay.
+
+[00:53:01] Art Bell:  
+With found with found money.
 
 [00:53:02] Caller 25 (Roger):  
-Exactly. All right. Like I said, I kept twenty for myself.
+Exactly.
+
+[00:53:03] Art Bell:  
+All right.
+
+[00:53:03] Caller 25 (Roger):  
+Like I said, I kept twenty for myself.
 
 [00:53:04] Art Bell:  
 All right.

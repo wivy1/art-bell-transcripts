@@ -2383,10 +2383,10 @@ Sick of hearing, sick of talking about it. We're not going to change each other'
 There's other things in life.
 
 [02:51:08] Caller 36 (Eric):  
-Yeah, there's a lot more stuff that we can get along with. And we had a lot better time when we went out there and didn't talk politics. I
+Yeah, there's a lot more stuff that we can get along with. And we had a lot better time when we went out there and didn't talk politics. I mean...
 
 [02:51:14] Art Bell:  
-Mean, well, I might, I might get engaged, but so far, I, I don't see Bob Dole winning. I don't see Bob Dole articulating any difference between himself and Bill Clinton. I see Bill Clinton pretty much taking whatever Bob Dole does have. I don't see them arguing the real issues. I just, I'm not engaged.
+Well, I might, I might get engaged, but so far, I, I don't see Bob Dole winning. I don't see Bob Dole articulating any difference between himself and Bill Clinton. I see Bill Clinton pretty much taking whatever Bob Dole does have. I don't see them arguing the real issues. I just, I'm not engaged.
 
 [02:51:36] Caller 36 (Eric):  
 Well, you know, if Bob Dole, the biggest weapon he could have would be to bring up anything that all the Clinton, you know, all the problems with Whitewater and all that,
@@ -2449,16 +2449,16 @@ Well, nice talking to you, Art.
 Thank you. Take care. That's right. Challenge the other guy's paradigm. The guy behind the tree over there, no problem. Challenge mine? Hey, I've got guns. It is true. All toes may be stepped on, except for those which lay beneath these knees. West of the Rockies, you're on the air. Hello.
 
 [02:52:58] Caller 37 (Gerhardt):  
-Oh, great, Hype Meister Gerhardt, conservative in California. I'm not bored with politics, Art.
+Oh, great, Rittmeister Gerhardt, conservative in California. I'm not bored with politics, Art.
 
 [02:53:05] Art Bell:  
 Of course you aren't, Hype Meister.
 
 [02:53:07] Caller 37 (Gerhardt):  
-I'm bored with I'm bored with chupacabra hypes, you know. Right,
+I'm bored with I'm bored with chupacabra hypes, you know.
 
 [02:53:14] Art Bell:  
-Gengelmeister, correct.
+Right. Gengelmeister, correct.
 
 [02:53:15] Caller 37 (Gerhardt):  
 There's, there's, there's, there's, you know, bigger, bigger fish to fry. Like, like one is named Clinton, you know. U.S. out of Bosnia, U.S. out of Haiti.

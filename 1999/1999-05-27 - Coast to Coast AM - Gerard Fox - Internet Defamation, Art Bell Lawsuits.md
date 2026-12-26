@@ -1072,7 +1072,13 @@ Oh hell no.
 Ma'am, with all due respect-
 
 [01:43:33] Caller 12 (Carrie):  
-Yeah. Who would bring up something like this as a publicity stunt? I know, I know. But still, there will be people who will ask that question. Unfortunately.
+Yeah. Who would bring up something like this as a publicity stunt?
+
+[01:43:36] Gerard Fox:  
+Well, also...
+
+[01:43:36] Caller 12 (Carrie):  
+I know, I know. But still, there will be people who will ask that question. Unfortunately.
 
 [01:43:40] Gerard Fox:  
 Within the next week, I'm fairly confident that anyone with any modicum of common sense will understand and appreciate that this is very much a serious matter, extremely serious to be taken seriously, and that the lawsuit's not just on the up and up. It is a lawsuit that will be taken through to a conclusion if need be.

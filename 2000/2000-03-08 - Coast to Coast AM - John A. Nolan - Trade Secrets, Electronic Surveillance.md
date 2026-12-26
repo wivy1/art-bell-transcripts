@@ -720,10 +720,22 @@ Yeah, in exchange for your safety. And I would venture that if somebody were to 
 I don't doubt it for a second.
 
 [00:51:14] John A. Nolan:  
-Then people would probably say, "Yeah, I'd be more than happy." I mean, I'm not an, I'm not a, I'm
+Then people would probably say, "Yeah, I'd be more than happy." I mean, I'm not an, I'm not a,
 
 [00:51:21] Art Bell:  
-Not a terrorist. Are you? But you are, you are a company man, though, huh?
+Company man?
+
+[00:51:21] John A. Nolan:  
+I'm not a terrorist.
+
+[00:51:22] Art Bell:  
+Are you?
+
+[00:51:22] John A. Nolan:  
+And so...
+
+[00:51:22] Art Bell:  
+But you are, you are a company man, though, huh?
 
 [00:51:25] John A. Nolan:  
 Well, no, I'm not. I haven't been. I've been out of the business since 1988.

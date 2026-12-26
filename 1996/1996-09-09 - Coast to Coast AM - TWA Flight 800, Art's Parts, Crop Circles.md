@@ -97,10 +97,10 @@ Yes, sir.
 Am I talking to you?
 
 [00:25:14] Art Bell:  
-Well, if not, then I'm not sure who you who you are talking to. Is
+Well, if not, then I'm not sure who you who you are talking to.
 
 [00:25:17] Caller 2:  
-The time lapse on?
+There's a time lapse, huh, Art?
 
 [00:25:19] Art Bell:  
 Only if you're listening to your radio and when you get on the air, you're not supposed to.
@@ -676,10 +676,16 @@ Just pretty much anything like a human. We lead pretty human lives. Only the onl
 Yes.
 
 [00:57:37] Caller 10 (Maja):  
-We have a little bit heightened senses and we better sense of smell. Stay away from vampires during the day.
+We have a little bit heightened senses and we
+
+[00:57:41] Art Bell:  
+Better sense of smell?
+
+[00:57:42] Caller 10 (Maja):  
+tend to try and stay away from vampires during the day.
 
 [00:57:45] Art Bell:  
-Sense of smell.
+Better sense of smell?
 
 [00:57:46] Caller 10 (Maja):  
 Yes, and we can see a little bit into the infrared area, and like a
@@ -694,7 +700,13 @@ No, there's no teeth, long teeth, and, uh...
 How about hair?
 
 [00:58:00] Caller 10 (Maja):  
-No, no, general. Here. We just look like everybody else.
+No, no, general...
+
+[00:58:02] Art Bell:  
+Hair?
+
+[00:58:03] Caller 10 (Maja):  
+We just look like everybody else.
 
 [00:58:04] Art Bell:  
 Well then, how are we to discern you from the average guy on the street?

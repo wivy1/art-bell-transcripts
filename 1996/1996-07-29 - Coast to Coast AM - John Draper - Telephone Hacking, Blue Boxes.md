@@ -932,16 +932,22 @@ That happens because sometimes the switching equipment screws up and switches on
 I see.
 
 [00:53:20] John Draper:  
-And so what you probably got was a one way trunk where you could hear them, but they couldn't hear you. Exactly
+And so what you probably got was a one way trunk where you could hear them, but they couldn't hear you.
 
 [00:53:26] Art Bell:  
-Right. And so you had the ability somehow to. Well, of
+Exactly right. And so you had the ability somehow to...
 
 [00:53:30] John Draper:  
-Course, with with with our with the technology that we had, if we had the ability of jumping in on a line if it's busy, it was the same kind of thing that the emergency operators used to tell the party to cut in the line, give up the call. All
+Well, yeah, of course, with with with our with the technology that we had, if we had the ability of jumping in on a line if it's busy, it was the same kind of thing that the emergency operators used to tell the party
+
+[00:53:42] Art Bell:  
+Oh.
+
+[00:53:42] John Draper:  
+talking on the line to give up the call.
 
 [00:53:43] Art Bell:  
-Right. So you had you had a set of tones that, in other words, you would just dial the number that's busy and then hit some special sequence of tones, and boom, you're in the middle of the conversation.
+Oh, right. So you had you had a set of tones that, in other words, you would just dial the number that's busy and then hit some special sequence of tones, and boom, you're in the middle of the conversation.
 
 [00:53:53] John Draper:  
 Well, actually, it was quite even simpler than that. We just called it. We called the operator. We used a loop around through the loop around, we'd call the operator and we'd simply say, "Operator, would you please put us up on a no test trunk?"

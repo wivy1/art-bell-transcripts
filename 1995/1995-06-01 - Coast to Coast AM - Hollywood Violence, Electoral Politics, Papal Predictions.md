@@ -1013,19 +1013,31 @@ Yeah, well, the thing is, they say there's only 500 of them, but actually they s
 Well, maybe it's a tripwire. In other words, if they come across the border, that's it. Then we are involved. Then we are at war. And frankly, if they begin to cross borders, then I think there will be very little choice anyway.
 
 [01:20:36] Caller 19:  
-Yeah. Well, the thing I told him was, I said, well, you know, make sure you shoot back. He said, well, he said the UN commander is a Swede, from what I understand, and hates Americans, and he wasn't going to give them that authority until after he saw them go out and practice for a couple of weeks and decided that they could have the authority on a limited basis to defend themselves if and when necessary. And I thought, well, son, you know, I'm not real happy that that's what's going on, but if that's the case, make sure you, you know, when you shoot, make sure you shoot to kill to defend yourself because they're not going to stop. So anyway, I don't know how many American people know that, but I tried to get to. Well, I'm glad
+Yeah. Well, the thing I told him was, I said, well, you know, make sure you shoot back. He said, well, he said the UN commander is a Swede, from what I understand, and hates Americans, and he wasn't going to give them that authority until after he saw them go out and practice for a couple of weeks and decided that they could have the authority on a limited basis to defend themselves if and when necessary. And I thought, well, son, you know, I'm not real happy that that's what's going on, but if that's the case, make sure you, you know, when you shoot, make sure you shoot to kill to defend yourself because they're not going to stop. So anyway, I don't know how many American people know that, but I tried to get to...
 
 [01:21:13] Art Bell:  
-I'm glad you said it, and I I would just the advice I would give my son is to hell with Mr. Swede. If somebody shoots at you, shoot back and shoot to kill.
+Well, I'm glad I'm glad you said it, and I I would just the advice I would give my son is to hell with Mr. Swede. If somebody shoots at you, shoot back and shoot to kill.
 
 [01:21:21] Caller 19:  
-That's it. Well, I told them. I said, you know, they're going to probably be wearing body armor. Shoot to the head and run like hell. But anyway, I tried
+That's it. Well, I told them. I said, you know, they're going to probably be wearing body armor. Shoot for the head and run like hell. But anyway, I tried to get the major...
 
 [01:21:28] Art Bell:  
-To sort of a sort of a modified Gordon Liddy thing. Well,
+Sort of a sort of a modified Gordon Liddy thing.
 
 [01:21:31] Caller 19:  
-I told them. I said, look, you know, I've tried to let CBS know. I tried to tell NBC. Nobody's interested. That we've already got troops just right on the verge of going in. And I thought, well, I wish somebody would say it, but nobody has. So, but anyway, thank you for the opportunity. Keep up the good work.
+Well, I told them. I said, look, you know, I've tried to let CBS know. I tried to tell NBC. Nobody's interested. That we've already got troops just right on the verge of going in. And I thought, well, I wish somebody would say it, but nobody has. So, but anyway,
+
+[01:21:44] Art Bell:  
+All right, well, I'm...
+
+[01:21:45] Caller 19:  
+thank you for the opportunity.
+
+[01:21:46] Art Bell:  
+Right.
+
+[01:21:46] Caller 19:  
+Keep up the good work.
 
 [01:21:47] Art Bell:  
 Thank you, sir. They're they're really not on the verge of going in. The troops in Macedonia are there as a tripwire, and what that means is that if the Serbs come rushing across the border, anybody comes rushing across the border, and Macedonia begins to be involved, then we're saying that's our line in the sand. We will then truly be involved, and by the way, I would back that idea.

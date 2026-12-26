@@ -1353,7 +1353,7 @@ Maybe it will, but I when you think about it, those that stone, the writing on t
 Writing in the world
 
 [01:51:49] Edward A. Dames:  
-In in in in in the world, yeah, very close to it.
+Writing in, yeah, in in in in in the world, yeah, very close to it.
 
 [01:51:56] Art Bell:  
 Do you have any idea, as a concept, of what would occur or might occur should it be opened?
