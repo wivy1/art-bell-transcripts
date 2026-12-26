@@ -863,6 +863,9 @@ There was one gun or two?
 [01:38:46] Bill Sweet:  
 Two.
 
+[01:38:48] Bill Sweet:  
+Yeah.
+
 [01:38:48] Art Bell:  
 Wow.
 

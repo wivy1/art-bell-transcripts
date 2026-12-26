@@ -1802,7 +1802,13 @@ Well, I think that the three senators, Byrd and Senator Moynihan, in my opinion,
 I wouldn't doubt that for a second. East of the Rockies, you're on the air with Whitley Strieber. Good morning.
 
 [03:23:11] Caller 3:  
-Good morning, Art. Hi. Hi, I'm hi from Chicago. I had a very strange experience, and I first of all, my question is: if you can put things into the body, can you take body parts out? And I know this sounds strange.
+Good morning, Art.
+
+[03:23:12] Art Bell:  
+Hi.
+
+[03:23:13] Caller 3:  
+Hi, I'm- hi from Chicago. I had a very strange experience, and I first of all, my question is: if you can put things into the body, can you take body parts out? And I know this sounds strange.
 
 [03:23:29] Art Bell:  
 Well, are you asking can the visitors take things out?

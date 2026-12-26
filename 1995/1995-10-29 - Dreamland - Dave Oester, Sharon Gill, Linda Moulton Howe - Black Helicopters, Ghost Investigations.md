@@ -874,55 +874,58 @@ And I have a story from about 15 years ago. My mom had died when I was just befo
 
 At any rate, we're going to try and bear down hard on your calls this hour. Dave and Sharon, are you there?
 
-[01:10:23] Unknown Speaker 3:  
+[01:10:23] Dave Oester:  
 We are.
+
+[01:10:24] Sharon Gill:  
+Yeah.
 
 [01:10:26] Art Bell:  
 All right. Look, I would like to give you guys an opportunity to promote your book a little bit. If people wish to get Twilight Visitors, how many ghost stories are in here?
 
-[01:10:38] Unknown Speaker 3:  
+[01:10:38] Dave Oester:  
 There are 70 ghost stories.
 
 [01:10:40] Art Bell:  
 70,
 
-[01:10:40] Unknown Speaker 3:  
+[01:10:40] Dave Oester:  
 And everyone's true.
 
 [01:10:43] Art Bell:  
 And everyone's true. How would they get the book?
 
-[01:10:48] Unknown Speaker 3:  
+[01:10:48] Dave Oester:  
 They can call 1-800-WEIRD-94.
 
 [01:10:53] Art Bell:  
 1-800-WEIRD-94. That's pretty good number.
 
-[01:10:57] Unknown Speaker 3:  
+[01:10:57] Dave Oester:  
 We thought so.
 
 [01:11:00] Art Bell:  
 I take it that you established it in 1994.
 
-[01:11:03] Unknown Speaker 3:  
+[01:11:03] Dave Oester:  
 Yes.
 
 [01:11:05] Art Bell:  
 1-800-WEIRD-94. How much is your book?
 
-[01:11:09] Unknown Speaker 3:  
+[01:11:09] Dave Oester:  
 $13.95.
 
 [01:11:10] Art Bell:  
 Very reasonable indeed. How can you say? You say every one of these is true.
 
-[01:11:18] Unknown Speaker 3:  
+[01:11:18] Dave Oester:  
 They're allegedly true. The stories that they've been given to us are alleged to have happened to the individuals, and talking to the individuals or our feelings are that what has happened has happened to them because they get very serious. It's like the gentleman you called about that voice.
 
 [01:11:41] Art Bell:  
 Right.
 
-[01:11:41] Unknown Speaker 3:  
+[01:11:41] Dave Oester:  
 It's not something you forget.
 
 [01:11:43] Art Bell:  
