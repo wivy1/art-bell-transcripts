@@ -125,10 +125,10 @@ So you were commissioned by the Russians.
 We were the Russians asked us to in as a tactic a tactic of desperation. Their terminal telemetry did not really allow a complete failure analysis of the spacecraft. They couldn't determine really what happened to it.
 
 [00:08:58] Art Bell:  
-All right, I'm trying to recall, Major. There, you pointed out, there they had seen something-some object headed toward it, or some object close by. What was the
+All right, I'm trying to recall, Major. There, you pointed out, there they had seen something-some object headed toward it, or some object close by. What was the deal?
 
 [00:09:07] Edward A. Dames:  
-Deal? It was a. Again, it appeared as an object, an elongated, bright object that was between the spacecraft and and Phobos, allegedly coming up in in over over the planet Mars, between the spacecraft and Mars. What PSI TECH did was to do a full-blown research project on that using that particular photo, that anomalous photo, as a start point and develop all of the details around the demise of the spacecraft. What went wrong? And the results are are what you find in that report, I think I fired you off a draft copy of that the other night.
+It was a- Again, it appeared as an object, an elongated, bright object that was between the spacecraft and and Phobos, allegedly coming up in in over over the planet Mars, between the spacecraft and Mars. What PSI TECH did was to do a full-blown research project on that using that particular photo, that anomalous photo, as a start point and develop all of the details around the demise of the spacecraft. What went wrong? And the results are are what you find in that report, I think I fired you off a draft copy of that the other night.
 
 [00:09:52] Art Bell:  
 You did, and said that I couldn't use it because it was not yet released. Do you want to give a synopsis of that now?
@@ -143,10 +143,10 @@ Oh my!
 Now, this essentially what was what's extremely surprising is that this machine is not made by anybody down here on our planet. It is robotic in nature. It appears to be have some type of ascension that we don't understand. Totally alien type of technology. Nevertheless, it's there, and there are others like it on the surface. The space probe, the Phobos 2 space probe, appears to have entered a sector of Martian airspace that could be comparable to an air defense interrogation zone, and using military Earth-bound terms. And when that happened, a whole ensemble of events followed, beginning with this object rising from the Martian surface, in our report we describe the technical features of the object and how it traveled, among a number of other things.
 
 [00:11:24] Art Bell:  
-Well, of course that implies a zillion things. That implies Martians, I guess. It implies intelligent life on Mars and or below Mars. What is
+Well, of course that implies a zillion things. That implies Martians, I guess. It implies intelligent life on Mars and or below Mars. What is there?
 
 [00:11:37] Edward A. Dames:  
-There? It there appear to be a number of robotic vehicles. We there are other things there. There and this becomes a complex issue. We're still subject to being studied by our company, but right now we're concentrating on what is decommissioning things like Phobos 2, things like the Mars Observer, mysteriously disappeared.
+It- there appear to be a number of robotic vehicles. We there are other things there. There and this becomes a complex issue. We're still subject to being studied by our company, but right now we're concentrating on what is decommissioning things like Phobos 2, things like the Mars Observer, mysteriously disappeared.
 
 [00:12:01] Art Bell:  
 We have not had a lot of luck, nor have the Russians. We're about to launch some new probes, and I wonder what's going to become of them.
@@ -164,13 +164,25 @@ It doesn't appear. It doesn't appear that they do. There were two really two key
 Well, yeah. Before anybody thinks you're crazy, in fact, there was that report. There was that final photograph. Something did they think hit that spacecraft? Something or another?
 
 [00:14:03] Edward A. Dames:  
-Well, that's not what the report said. And in fact, we in the United States, DOD or otherwise, did not have access to the terminal Russian Soviet at that time telemetry. They did not provide us with all the final details. It was what PSI TECH provided to the Russians that woke them up, because we were telling them things that only they knew, based upon terminal telemetry, and us trying to assist their failure analysis. Another thing, I know it might be premature in the evening to broach this, but we about three years ago put a very advanced spy satellite on a Titan IV rocket and launched that. And there are very nice photographs of a similar meteoroid type of projectile penetrating the rocket at one hundred and ten thousand feet here in our own neck of the woods. So I'm suggesting to you, which
+Well, that's not what the report said. And in fact, we in the United States, DOD or otherwise, did not have access to the terminal Russian Soviet at that time telemetry. They did not provide us with all the final details. It was what PSI TECH provided to the Russians that woke them up, because we were telling them things that only they knew, based upon terminal telemetry, and us trying to assist their failure analysis. Another thing, I know it might be premature in the evening to broach this, but we about three years ago put a very advanced spy satellite on a Titan IV rocket and launched that. And there are very nice photographs of a similar meteoroid type of projectile penetrating the rocket at one hundred and ten thousand feet here in our own neck of the woods. So I'm suggesting to you that-
 
 [00:14:55] Art Bell:  
-Rocket? It
+Which rocket?
 
 [00:14:56] Edward A. Dames:  
-Was a Titan IV rocket that had a spy satellite sitting on top sitting on top of it, a very sophisticated spy satellite. So this seems to be going on in our in our own neck of the woods. Also, in some cases, the Hubble certainly is up there. It has not been interfered with. Other communication satellites have not either. But we stand by our report vis a vis these robotic like vehicles on Mars. There is a command and control element from beneath the Martian surface that did direct that that final coup de grâce. We're going to produce a subsequent report on that agency or whatever it is. I'm not suggesting that it's living. It may be another machine like cell, but we'll find out.
+It was a Titan IV rocket
+
+[00:14:57] Art Bell:  
+Titan IV.
+
+[00:14:58] Edward A. Dames:  
+That had a spy satellite sitting on top of it,
+
+[00:14:59] Art Bell:  
+Oh, okay. All right.
+
+[00:15:00] Edward A. Dames:  
+A very sophisticated spy satellite. So this seems to be going on in our in our own neck of the woods. Also, in some cases, the Hubble certainly is up there. It has not been interfered with. Other communication satellites have not either. But we stand by our report vis a vis these robotic like vehicles on Mars. There is a command and control element from beneath the Martian surface that did direct that that final coup de grâce. We're going to produce a subsequent report on that agency or whatever it is. I'm not suggesting that it's living. It may be another machine like cell, but we'll find out.
 
 [00:15:43] Art Bell:  
 Major, are you familiar with another remote viewer named Courtney Brown?
@@ -443,13 +455,13 @@ A couple of different questions. Of course, Hale-Bopp, dying to know any details
 All right, we can tackle both those. I've seen a recent new picture of Hale-Bopp. Very interesting. A kind of a double image. Very strange. It's circulating up on the net. Hale-Bopp is kind of a mysterious item, and it's going to come quite close. Is there anything you know about it?
 
 [00:43:33] Edward A. Dames:  
-Yeah, it looks like it'll miss us. We've done some work in with our in training with our advanced students, and although we have not subjected Hale-Bopp to anything that would be called a remote viewing project, it it's a miss, but it's quite spectacular in the night
+Yeah, it looks like it'll miss us. We've done some work in with our in training with our advanced students, and although we have not subjected Hale-Bopp to anything that would be called a remote viewing project, it it's a miss, but it's quite spectacular in the night sky.
 
 [00:43:49] Art Bell:  
-Sky. That's
+Mm-hmm.
 
 [00:43:49] Edward A. Dames:  
-About it.
+That's about it.
 
 [00:43:51] Art Bell:  
 All right. On our environment, I know you've done a lot of work on our environment. How much trouble are we in?
@@ -701,16 +713,16 @@ All right, here's a good one for you. You were part of the government. Now you'r
 You mean? Do we discern other remote viewers looking at the same thing?
 
 [01:05:18] Art Bell:  
-That's
+That's right.
 
 [01:05:20] Edward A. Dames:  
-Right. Not lately. The only time that this has occurred was with regard to a a UFO event, and in that case, we did we did perceive an intelligence that was connected with observing this event. And when we tracked that intelligence back to its source, it turned out to be our Russian counterparts. That was the only time I've run into something like that.
+Not lately. The only time that this has occurred was with regard to a a UFO event, and in that case, we did we did perceive an intelligence that was connected with observing this event. And when we tracked that intelligence back to its source, it turned out to be our Russian counterparts. That was the only time I've run into something like that.
 
 [01:05:55] Art Bell:  
-What What effect would that have on a remote viewer to be sitting there working on a target? and to run into another remote viewer-would it be a shock, a surprise, a non-event, just something they would note, or how would it affect somebody in the middle of a remote viewing session? It
+What What effect would that have on a remote viewer to be sitting there working on a target? and to run into another remote viewer-would it be a shock, a surprise, a non-event, just something they would note, or how would it affect somebody in the middle of a remote viewing session?
 
 [01:06:14] Edward A. Dames:  
-Is merely something they would note. That's all. Would have no other effect.
+It is merely something they would note. That's all. Would have no other effect.
 
 [01:06:18] Art Bell:  
 All right. West of the Rockies. You're on the air with Major Ed Dames. Hi.
@@ -728,10 +740,10 @@ Forestville, California.
 Okay.
 
 [01:06:27] Caller 7:  
-My first question was: I was wondering if he had ever remote viewed the escape from Alcatraz, and if they made
+My first question was: I was wondering if he had ever remote viewed the escape from Alcatraz, and if they made it.
 
 [01:06:35] Art Bell:  
-It.
+Hmm.
 
 [01:06:37] Caller 7:  
 And my second question was if they have ever looked into is there going to be a cure for AIDS?
@@ -743,10 +755,10 @@ All right. Thank you. Good question. Alcatraz first. Did they make it, Major? Yo
 Never spend any time with escapees and Alcatraz. Lots of time with AIDS.
 
 [01:06:56] Art Bell:  
-Lots of time with AIDS. All right, that yes, it's a good question. What can you tell us about AIDS? A million rumors, a million conspiracy theories. What What do you What do you
+Lots of time with AIDS. All right, that yes, it's a good question. What can you tell us about AIDS? A million rumors, a million conspiracy theories. What- what do you- what do you know?
 
 [01:07:08] Edward A. Dames:  
-Know? Well, I think I may have mentioned this cursorily on an earlier program, but if I have not, I'll cover some of the same ground. The AIDS virus and AIDS as a disease are two separate subjects for remote viewing. The AIDS virus itself, we're interested. There was a pharmaceutical company that was interested in looking at the origin of the AIDS virus because if one could discern its its Achilles' heel, so to speak, it may be easier to develop antibodies or defenses against it to attack it. And when remote viewers, technical remote viewer professionals, turn their attention to the origin of the AIDS virus virus itself, we know that about a number of thousands of years ago, it was a canine virus.
+Well, I think I may have mentioned this cursorily on an earlier program, but if I have not, I'll cover some of the same ground. The AIDS virus and AIDS as a disease are two separate subjects for remote viewing. The AIDS virus itself, we're interested. There was a pharmaceutical company that was interested in looking at the origin of the AIDS virus because if one could discern its its Achilles' heel, so to speak, it may be easier to develop antibodies or defenses against it to attack it. And when remote viewers, technical remote viewer professionals, turn their attention to the origin of the AIDS virus virus itself, we know that about a number of thousands of years ago, it was a canine virus.
 
 [01:08:04] Art Bell:  
 Canine.
@@ -758,28 +770,22 @@ It was canine, and it mutated into the simian community. So that helps microbiol
 All right. Well, another thing we don't really know about AIDS is how many are infected. They have guesses. They really don't seem to know, and of course, AIDS hides for many, many, many, many years. So we're only guessing at how many are actually infected. Do you have any idea?
 
 [01:09:09] Edward A. Dames:  
-No, I don't. We spend most of our time looking at cures and things like that. Our our our free time in house, and that is one of our in house projects. And we're pursuing several aspects. We have to be careful when you do this, because if you're looking for a technology, let's say a technology in terms of a an antivirus or the sense against AIDS, you have to be careful where you are in time. If you go to if you're if you're focused on a cure for AIDS and you're two or three generations of microbiological technology out there, it doesn't do any good for the next two generations of AIDS victims, and so we have to bring the cure, the idea of cure, is closer to home. When we do that, we can discern several different positive avenues that are being pursued now. One of them is what appears to be kind of a decoy, another type of a sera, a sera, or or something that is circulates in the body that's injected and circulates in the body and somehow acts as a decoy. The AIDS essentially goes after the decoy rather than deteriorating cells in the body, and we're looking to see who is produce who is going to produce that because this this these people particular institute or person that is working on that tact, may not know that they have the answer. Do
+No, I don't. We spend most of our time looking at cures and things like that. Our our our free time in house, and that is one of our in house projects. And we're pursuing several aspects. We have to be careful when you do this, because if you're looking for a technology, let's say a technology in terms of a an antivirus or the sense against AIDS, you have to be careful where you are in time. If you go to if you're if you're focused on a cure for AIDS and you're two or three generations of microbiological technology out there, it doesn't do any good for the next two generations of AIDS victims, and so we have to bring the cure, the idea of cure, is closer to home. When we do that, we can discern several different positive avenues that are being pursued now. One of them is what appears to be kind of a decoy, another type of a sera, a sera, or or something that is circulates in the body that's injected and circulates in the body and somehow acts as a decoy. The AIDS essentially goes after the decoy rather than deteriorating cells in the body, and we're looking to see who is produce who is going to produce that because this this these people particular institute or person that is working on that tact, may not know that they have the answer.
 
 [01:10:36] Art Bell:  
-You have any idea how how far away we are from some positive news
+Do you have any idea how how far away we are from some positive news about AIDS?
 
 [01:10:43] Edward A. Dames:  
-About AIDS? No, I do
-
-[01:10:44] Art Bell:  
-Not. I
-
-[01:10:45] Edward A. Dames:  
-Don't.
+No, I do not. I don't.
 
 [01:10:46] Art Bell:  
 That's fascinating, though. A decoy, kind of like a submarine fires a decoy at a at something that's on the way toward it.
 
 [01:10:53] Edward A. Dames:  
-So, in other words, this decoy does not it it it stays the progression of the disease. It doesn't eliminate it from the victim's body. But that's just one of the tacks that we that we see being taken that is potentially successful. And of all the researchers out there, there may only be three or four who are onto something, and they may not know that they have the solution in a test tube. We
+So, in other words, this decoy does not it it it stays the progression of the disease. It doesn't eliminate it from the victim's body. But that's just one of the tacks that we that we see being taken that is potentially successful. And of all the researchers out there, there may only be three or four who are onto something, and they may not know that they have the solution in a test tube. We do.
 
 [01:11:19] Art Bell:  
-Do. To the weather for a moment. The hurricanes right now are lined up like so many soldiers, all the way from Africa to the Caribbean and beyond. The weather seems to be worsening. The hurricanes are strong. This one, the present one, had 140 mile an hour, 145 mile an hour winds, and it looks as though there's going to be a long march and many more hurricanes than they had forecasted for the year. What's going to happen with our weather?
+To the weather for a moment. The hurricanes right now are lined up like so many soldiers, all the way from Africa to the Caribbean and beyond. The weather seems to be worsening. The hurricanes are strong. This one, the present one, had 140 mile an hour, 145 mile an hour winds, and it looks as though there's going to be a long march and many more hurricanes than they had forecasted for the year. What's going to happen with our weather?
 
 [01:11:48] Edward A. Dames:  
 Well, as I mentioned before, the first major earth changes are happening now, and that is weather. What will that result in in terms of ecological and economic damage, food supplies, mentioned before, there is just we're just not going to be able to grow food crops the way we've done before, and we're going to feel the effects of that post haste. The next thing that will follow on the heels of the weather changes and be concomitant with it will be these microbiological mutations, and we're going to be we're going to be ravaged, particularly the lesser developed country, by pandemics, not viral but bacteriological in nature, bacteriological toxins. So, and we have other things to come.
@@ -1094,10 +1100,10 @@ We are right in the middle of the Democrats' convention, and I don't know anythi
 Yes, we have. We've looked at the next president of the United States.
 
 [01:36:22] Art Bell:  
-Would you care to tell
+Would you care to tell us?
 
 [01:36:24] Edward A. Dames:  
-Us? Ah, I think I'd, I'd rather not. Ah, not only am I a simple man, but I'm a chicken.
+Ah, I think I'd, I'd rather not. Ah, not only am I a simple man, but I'm a chicken.
 
 [01:36:35] Art Bell:  
 Well, I'm not a remote viewer, but I think I know what's going to happen. East of the Rockies, you're on the air with Major Ed Dames. Hi. Hello. Hi, where are you?
@@ -1196,16 +1202,13 @@ I do have some assistance, maybe, on this. In my perusal on the web, can I menti
 Sure.
 
 [01:44:53] Caller 13 (Ron):  
-I ran across now. I don't know the validity of this, mean yay or nay, but there is reputedly and allegedly, Gray's having their own website, particularly ZetaTalk, Z E T A ZetaTalk dot com, and that site is extensive. In fact, it is so extensive you can order a book that is the HTML pages of the website and produce it your own convenience, or if you don't have a computer. But anyway, they concur, you know, in line with everything that you said that you found, and there there their comments in as far as what that is is that they propose that the human consciousness is going or or the what have you is going to be changed into what they refer to as a fourth the fourth density, where we go from being individual persons to being a collective. You know, like like you mentioned yourself, the collective
+I ran across now. I don't know the validity of this, mean yay or nay, but there is reputedly and allegedly, Gray's having their own website, particularly ZetaTalk, Z E T A ZetaTalk dot com, and that site is extensive. In fact, it is so extensive you can order a book that is the HTML pages of the website and produce it your own convenience, or if you don't have a computer. But anyway, they concur, you know, in line with everything that you said that you found, and there there their comments in as far as what that is is that they propose that the human consciousness is going or or the what have you is going to be changed into what they refer to as a fourth the fourth density, where we go from being individual persons to being a collective. You know, like like you mentioned yourself, the collective entity.
 
 [01:45:51] Art Bell:  
-Entity.
-
-[01:45:51] Unknown Speaker 4:  
-Mm-hmm. And
+Mm-hmm.
 
 [01:45:52] Caller 13 (Ron):  
-It's really out there. I mean, some of that stuff I have trouble believing myself.
+And it's really out there. I mean, some of that stuff I have trouble believing myself.
 
 [01:45:56] Art Bell:  
 Sounds like cosmic communism.
@@ -1235,7 +1238,13 @@ No, this is an entirely passive act. What you're talking about is psychokinesis,
 All right, here's an old item that I've been interested in for years, with more than just passing interest. Ouija boards. Ouija boards are are they simply a sort of a door that opens, or or is it that people? Is there anything to a Ouija board, or is it the mindset that people get into when they use them? Or what can you tell
 
 [01:49:43] Edward A. Dames:  
-Us? Anything? Let me regress to a point just for a moment, and then is we haven't seen any bad Grays so far. Anything that we would say bad? So I don't want to comment further on that. I'm not convinced that there are bad Grays.
+Us? Anything? Let me regress to a point just for a moment, and then is we haven't seen any bad Grays so far. Anything that we would say bad.
+
+[01:49:51] Art Bell:  
+Bad, all right.
+
+[01:49:51] Edward A. Dames:  
+So I don't want to comment further on that. I'm not convinced that there are bad Grays.
 
 [01:49:55] Art Bell:  
 All right,
@@ -1601,10 +1610,10 @@ No, it takes a lot of work. The protocols are the same. The protocols are standa
 All right, east of the Rockies, you're on the air with Major Ed Dames. Hi.
 
 [02:16:45] Caller 18:  
-Yes. Good morning, Mr. Bell and Major Dames. I have two quick questions. I was curious. I mentioned many people of average intelligence, and some who are rather intelligent have gone through your remote viewing training. But have you ever had someone with unusual cognitive abilities, such as someone with the savant syndrome or autism, go through the training? And the second question is: Do you or any of your associates have any idea where Jimmy Hoffa
+Yes. Good morning, Mr. Bell and Major Dames. I have two quick questions. I was curious. I mentioned many people of average intelligence, and some who are rather intelligent have gone through your remote viewing training. But have you ever had someone with unusual cognitive abilities, such as someone with the savant syndrome or autism, go through the training? And the second question is: Do you or any of your associates have any idea where Jimmy Hoffa is?
 
 [02:17:16] Art Bell:  
-Is? All right, let's tackle the savant question first. People of average intelligence versus those who appear to be gifted psychically or intuitively. Major,
+All right, let's tackle the savant question first. People of average intelligence versus those who appear to be gifted psychically or intuitively. Major,
 
 [02:17:30] Edward A. Dames:  
 I think. Also, the gentleman was asking about cognitive difficulties.
@@ -1613,13 +1622,10 @@ I think. Also, the gentleman was asking about cognitive difficulties.
 Yes.
 
 [02:17:36] Edward A. Dames:  
-No, except for dyslexia. We've had several dyslexics go through, and we can accommodate that. There's a couple of things we have to do to correct the effects, particularly in sketching. Sometimes, for instance, in cardinal directions, when we get into higher stages, and we have to locate things, the dyslexic will often cardinal directions out of phase by 90 degrees. They'll rotate north to east or something like that. The
-
-[02:18:06] Unknown Speaker 5:  
-The
+No, except for dyslexia. We've had several dyslexics go through, and we can accommodate that. There's a couple of things we have to do to correct the effects, particularly in sketching. Sometimes, for instance, in cardinal directions, when we get into higher stages, and we have to locate things, the dyslexic will often cardinal directions out of phase by 90 degrees. They'll rotate north to east or something like that. We-
 
 [02:18:06] Art Bell:  
-Dyslexic would not see President Kennedy shooting Oswald.
+The- the dyslexic would not see President Kennedy shooting Oswald.
 
 [02:18:12] Edward A. Dames:  
 Is this going to be a joke?
@@ -1672,14 +1678,14 @@ Hollow Earth theory. Oh yes, Hollow Earth theory-the theory that there is more b
 [02:19:24] Edward A. Dames:  
 None of either my military team members or my commercial team members have ever perceived anything like that.
 
-[02:19:32] Unknown Speaker 6:  
+[02:19:32] Art Bell:  
 Okay.
 
 [02:19:34] Edward A. Dames:  
-Lots of different bases, and you know, but nothing that, nothing akin to a hollow Earth. All
+Lots of different bases, and you know, but nothing that, nothing akin to a hollow Earth.
 
 [02:19:40] Art Bell:  
-Right, fair answer. Art, after reading your guest's partial resume, which was contained, by the way, in our last newsletter, I'm left with a question. I too was among other agencies, a member of the Army Security Agency. In the process of my participation in these groups, I was required to put a signature to a document that affirmed that I would not divulge anything of a classified nature. This was under penalty of being a custodial guest of some federal detention center. As a proof of my participation, let me say my schooling in this organization was at a facility in Virginia. To further clarify, the first two words of this facility were Vint Hill. Whatever that is, this name should ring a bell for your guest. I've never known the government to declassify anything that has a valid use. So, my question for your guest is: if this procedure does indeed work, how do you get around the wording of the document that I know that he would have had to have signed?
+All right, fair answer. Art, after reading your guest's partial resume, which was contained, by the way, in our last newsletter, I'm left with a question. I too was among other agencies, a member of the Army Security Agency. In the process of my participation in these groups, I was required to put a signature to a document that affirmed that I would not divulge anything of a classified nature. This was under penalty of being a custodial guest of some federal detention center. As a proof of my participation, let me say my schooling in this organization was at a facility in Virginia. To further clarify, the first two words of this facility were Vint Hill. Whatever that is, this name should ring a bell for your guest. I've never known the government to declassify anything that has a valid use. So, my question for your guest is: if this procedure does indeed work, how do you get around the wording of the document that I know that he would have had to have signed?
 
 [02:20:40] Edward A. Dames:  
 Well, I remember Vint Hill Farms from my young days with ASA and NSA. So we were in the same outfit when 30 years ago. How do I get around that? It's simply that this technique, the techniques that we evolved over many, many long years of hard work were about to be thrown out by the government because of controversy, and so I took the techniques and my commission and went into the civilian world with them. That's how I got around it. If the government is not going to use these for any reason, they're such that such a powerful tool. It's in my mind as great as as significant as the discovery of fire. I've said that before. I'll say it again. Or the rediscovery of fire. In this case, we may be resurrecting things that have come and gone any number of times, and I am not about to keep that in the hands of a Department of Defense or a small coterie of people or anybody else. It's going out on the streets.
@@ -1742,19 +1748,22 @@ All right.
 But I just don't want to comment on that.
 
 [02:24:35] Art Bell:  
-No, that's a good general, good general comment. HAARP, this auroral heater. Atmospheric
+No, that's a good general, good general comment. HAARP, this auroral heater-
 
-[02:24:42] Unknown Speaker 7:  
-Heater,
+[02:24:42] Edward A. Dames:  
+Atmospheric heater, huh?
 
 [02:24:43] Art Bell:  
-Huh? That's right, atmospheric
-
-[02:24:46] Art Bell:  
-Do you see any effects from it? Is it something to be concerned about, or will it not have a major effect as many worry?
+That's right, atmospheric heater. Do you see any effects from it? Is it something to be concerned about, or will it not have a major effect as many worry?
 
 [02:24:58] Edward A. Dames:  
-We have not remote-viewed HAARP, except I think that the ozone problem and ultraviolet problem are going to eclipse HAARP as a problem. So that's just a personal opinion. There is another system that has been tested in the past that is far far more damaging than HAARP, but I cannot go into that at this juncture. I'll try to find a way around it somehow, but it damages the atmosphere beyond repair to the point where other intelligence officers that I worked with resigned their commission because they could not talk about it and how damaging it was. Wow! Those of us in the military, almost across the board, didn't care about the environment. I think
+We have not remote-viewed HAARP, except I think that the ozone problem and ultraviolet problem are going to eclipse HAARP as a problem. So that's just a personal opinion. There is another system that has been tested in the past that is far far more damaging than HAARP, but I cannot go into that at this juncture. I'll try to find a way around it somehow, but it damages the atmosphere beyond repair to the point where other intelligence officers that I worked with resigned their commission because they could not talk about it and how damaging it was.
+
+[02:25:40] Art Bell:  
+Wow. Wow!
+
+[02:25:41] Edward A. Dames:  
+Those of us in the military, almost across the board, didn't care about the environment. I think
 
 [02:25:46] Art Bell:  
 I understand.
@@ -1763,13 +1772,10 @@ I understand.
 You can relate to that as having been in the armed forces. When you're there, you don't think about environmental issues.
 
 [02:25:53] Art Bell:  
-You think
+No.
 
-[02:25:53] Unknown Speaker 8:  
-About
-
-[02:25:54] Edward A. Dames:  
-Winning a war.
+[02:25:53] Edward A. Dames:  
+You think about winning a war.
 
 [02:25:54] Art Bell:  
 That's right.

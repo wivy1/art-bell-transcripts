@@ -2462,10 +2462,16 @@ No.
 Well, because you focus on the callers, and they feel important. That's why.
 
 [02:39:26] Art Bell:  
-Okay. I'm not sure that's true. I mean, I'm not even nice to everybody. I
+Okay. I'm not sure
+
+[02:39:28] Caller 35:  
+It's true.
+
+[02:39:28] Art Bell:  
+That's true. I mean, I'm not even nice to everybody, am I?
 
 [02:39:32] Caller 35:  
-Know, but the callers are kind of like the show, and you're just there.
+I know, but the callers are kind of like the show, and you're just there.
 
 [02:39:36] Art Bell:  
 Yeah, that's true.
@@ -2740,10 +2746,10 @@ It's a great deal. I've done it myself. The one little teeny flaw that I found i
 Well, wait a minute now. You send them to your wife, and and it was supposed to just say, "Guess who?"
 
 [02:55:08] Caller 40 (Bill):  
-Were they
+Were they asked?
 
 [02:55:09] Art Bell:  
-Asked? But they actually put your name when you didn't want them to. Is that correct?
+But they actually put your name when you didn't want them to. Is that correct?
 
 [02:55:13] Caller 40 (Bill):  
 Well, I don't know if it. They asked who they were from, and I said.

@@ -332,10 +332,10 @@ What about Miami? Say, how much of the tip of Florida?
 Well, it runs from Lake Okeechobee. Okeechobee, I hope I'm pronouncing that right, and it's sort of at an angle. And I found out later on that that was a fault line, that that actually was a fault line, and so kind of something sort of matched up. That was the interesting part about working on the I Am America map, is that later on we would find that there would be fault lines that would correlate with this information. Like in Texas, for instance, that that the new coastline correlates with a fault line, something that we didn't know at the time.
 
 [00:31:53] Art Bell:  
-No, but it sure does make eerie sense later on, doesn't
+No, but it sure does make eerie sense later on, doesn't it?
 
 [00:31:57] Lori Toye:  
-It? It really does, and you know, every person are working with this information now for 10 years about, and it's very interesting to draw the little correlations, and I also enjoy hearing other people's visions and the other prophecies that it seems to correlate with as well.
+It really does, and you know, every person are working with this information now for 10 years about, and it's very interesting to draw the little correlations, and I also enjoy hearing other people's visions and the other prophecies that it seems to correlate with as well.
 
 [00:32:17] Art Bell:  
 Was the manner of these changes shown to you? Obviously, we're talking about Earth movement of a gigantic magnitude. But did these changes occur all at once? Was it an ongoing process that took years? What do you know about timelines, if anything, or how it unfolds?

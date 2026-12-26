@@ -1355,10 +1355,28 @@ Yeah. Art, on that Roswell thing.
 Yes.
 
 [02:09:33] Caller 14 (John, Eagle One):  
-Is there a question of alien bodies being
+Is there a question of alien bodies being found?
 
 [02:09:38] Art Bell:  
-Found? Oh well, there certainly are stories. I don't. I don't think they're going to be trotting out an alien body in the news conference later today, but yes, there are stories of alien bodies found. Yes, of course, one even that lived for a while. Depending on why would you believe?
+Oh well, there certainly are stories. I don't. I don't think they're going to be trotting out an alien body in the news conference later today.
+
+[02:09:46] Caller 14 (John, Eagle One):  
+Uh-huh.
+
+[02:09:47] Art Bell:  
+But yes, there are stories of alien bodies found. Yes, of course.
+
+[02:09:51] Caller 14 (John, Eagle One):  
+Uh-huh.
+
+[02:09:51] Art Bell:  
+One even that lived for a while, depending on
+
+[02:09:54] Caller 14 (John, Eagle One):  
+Wow.
+
+[02:09:54] Art Bell:  
+What you believe.
 
 [02:09:56] Caller 14 (John, Eagle One):  
 Yeah, I've heard stories about that too, and is it? You know, I don't know, but it's kind of hard to get a grasp on it if there was it had lived.

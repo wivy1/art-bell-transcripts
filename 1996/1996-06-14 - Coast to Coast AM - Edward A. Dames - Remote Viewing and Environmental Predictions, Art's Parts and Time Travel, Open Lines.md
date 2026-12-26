@@ -658,13 +658,13 @@ A little, a little. But it's going to be-we're ahead of our time. This kind of t
 They do, yes, they do. so you would advise people move to colder climates, prepare, stow away food. What advice would you give?
 
 [01:16:47] Edward A. Dames:  
-Another thing is a colder climate or an isolated islands are good because islands are isolated. Generally speaking, they're isolated from a lot of traffic. Hopefully,
+Another thing is a colder climate or an isolated islands are good because islands are isolated. Generally speaking, they're isolated from a lot of traffic, hopefully.
 
 [01:16:56] Art Bell:  
-A
+Mm-hmm.
 
 [01:16:57] Edward A. Dames:  
-Lot of human traffic, a lot of source of bacteria. They're geographically isolated, and if they get a lot of rain, then you've got fresh water. And if they have a lot of underground lava tubes or caves, then you have protection from high winds when they occur, and they have a lot of sunlight because they're in they're in lower latitudes to get experience a lot of sun and food can grow very quickly, grow back quickly.
+A lot of human traffic, a lot of source of bacteria. They're geographically isolated, and if they get a lot of rain, then you've got fresh water. And if they have a lot of underground lava tubes or caves, then you have protection from high winds when they occur, and they have a lot of sunlight because they're in they're in lower latitudes to get experience a lot of sun and food can grow very quickly, grow back quickly.
 
 [01:17:25] Art Bell:  
 Yeah, I was going to say if these winds descend on the central latitudes, then there will be climate changes elsewhere as a result as as a result of that, and so areas that previously have not been able to grow food might be able to, or areas that have been arid will be wet, or what other changes will result from this?
@@ -1029,22 +1029,16 @@ All right. What about Tunguska? That must have been a big spike in the past. The
 Now Tunguska was in about 1906 or 8, if I'm not mistaken.
 
 [01:46:50] Art Bell:  
-Oh yes, you are correct.
+Oh yes, you are correct. I'm sorry.
 
 [01:46:51] Edward A. Dames:  
-I'm sorry. Yeah,
+Yeah.
 
 [01:46:52] Art Bell:  
-You're thinking of
+I meant the-
 
-[01:46:53] Edward A. Dames:  
-The
-
-[01:46:53] Art Bell:  
-The
-
-[01:46:53] Edward A. Dames:  
-KT.
+[01:46:52] Edward A. Dames:  
+You're thinking of the KT.
 
 [01:46:53] Art Bell:  
 KT event, yes.
@@ -1224,7 +1218,7 @@ Ah, the pleasure's been mine.
 All right, take care.
 
 [01:59:55] Art Bell:  
-That's right. Sometimes there's no need to speak, but this is a talk show, so we have try to do something. God, I love this song. All right, let's look at the news briefly and brief. The FBI, the FBI is has made some statements that the FBI never makes concerning now the files that were sent to the White House on how many four hundred and eight now I think they believe generally Republicans late ninety three early ninety four. The FBI's director Free said, " Quote: Without justification, the files were released, given to the White House, used by the White House without justification served no official purpose. I repeat, this is the director of the FBI saying the files served no official purpose. He said the acquisitions were egregious. These are strong words, egregious violations of privacy. He said the system of requesting files, quote, listen to this, relied on good faith and honor. Unfortunately, the FBI and I, meaning Director Free, were victimized. Victimized, and I promise the American people that it will not happen again on my watch. My God, that's a strong statement from the FBI. The White House flinched hard. They're freaked out and sort of said that they disagreed with Director Freeze's statement about victimization. So this one hit the White House very hard. They have apologized to those people whose names were in those files. Bob Dole is going to use it as a campaign issue. The White House, of course, says it was a low-level military functionary that did this. They weren't used for anything. So I wonder what you all think. Would you say, would you say that that's the truth? That it was nothing but an innocent faux pas, or would you say, my my my, very suspicious, or would you say, this smacks of very political police state action? Brief note on the Freeman. Yes, as you well know, the Freemans are out, still not Freeman. You know, through all this thing, they've called themselves the Freeman. They haven't been free anywhere along the line. They weren't free when they were. Sitting in those farmhouses, issuing their loans, writing their checks-they weren't free then. They weren't free when the FBI got onto them, and they're not free now. So the Freemen aren't so free. They-they went to court yesterday, and interesting Flag Day, you know, Flag Day, you know, that was Flag Day, and you know what they did? They went into court. One of them, one of them said to the judge, " I mean, there were many egregious violations in court. Dumb things that they brought up, but the dumbest and the biggest mistake, in my opinion, was one of the Freemen, so-called, addressing the judge, said that flag, referring to the American flag which we have in courtrooms, is not my flag. Not my flag. And the judge turned around, or I guess he didn't have to turn around. He was facing the free man. And said, you know, a couple of my relatives died for that flag. And so it looks like it's going to be a pretty rough go of it in court with this free man business. It's going to be interesting to watch. We will return in a moment.
+That's right. Sometimes there's no need to speak, but this is a talk show, so we have try to do something. God, I love this song. All right, let's look at the news briefly and brief. The FBI, the FBI is has made some statements that the FBI never makes concerning now the files that were sent to the White House on how many four hundred and eight now I think they believe generally Republicans late ninety three early ninety four. The FBI's director Freeh said, " Quote: Without justification, the files were released, given to the White House, used by the White House without justification served no official purpose. I repeat, this is the director of the FBI saying the files served no official purpose. He said the acquisitions were egregious. These are strong words, egregious violations of privacy. He said the system of requesting files, quote, listen to this, relied on good faith and honor. Unfortunately, the FBI and I, meaning Director Freeh, were victimized. Victimized, and I promise the American people that it will not happen again on my watch. My God, that's a strong statement from the FBI. The White House flinched hard. They're freaked out and sort of said that they disagreed with Director Freeze's statement about victimization. So this one hit the White House very hard. They have apologized to those people whose names were in those files. Bob Dole is going to use it as a campaign issue. The White House, of course, says it was a low-level military functionary that did this. They weren't used for anything. So I wonder what you all think. Would you say, would you say that that's the truth? That it was nothing but an innocent faux pas, or would you say, my my my, very suspicious, or would you say, this smacks of very political police state action? Brief note on the Freeman. Yes, as you well know, the Freemans are out, still not Freeman. You know, through all this thing, they've called themselves the Freeman. They haven't been free anywhere along the line. They weren't free when they were. Sitting in those farmhouses, issuing their loans, writing their checks-they weren't free then. They weren't free when the FBI got onto them, and they're not free now. So the Freemen aren't so free. They-they went to court yesterday, and interesting Flag Day, you know, Flag Day, you know, that was Flag Day, and you know what they did? They went into court. One of them, one of them said to the judge, " I mean, there were many egregious violations in court. Dumb things that they brought up, but the dumbest and the biggest mistake, in my opinion, was one of the Freemen, so-called, addressing the judge, said that flag, referring to the American flag which we have in courtrooms, is not my flag. Not my flag. And the judge turned around, or I guess he didn't have to turn around. He was facing the free man. And said, you know, a couple of my relatives died for that flag. And so it looks like it's going to be a pretty rough go of it in court with this free man business. It's going to be interesting to watch. We will return in a moment.
 
 [02:04:43] Art Bell:  
 And back we go on the first-time caller line. You are on the air. Hi.
@@ -1389,34 +1383,40 @@ That's right.
 Because I believe you said something about it might diminish the quality of life. I feel just the opposite. I wouldn't want to know the exact minute of the exact day. But you know, if if they could tell me, you know, within six months, now say you're going to die in 2004 in the second half of the year, then I could go about my life doing all these things that I've always wanted to do but been afraid of doing.
 
 [02:13:08] Art Bell:  
-Well, there is afraid
+Well, there is that, I suppose.
 
 [02:13:10] Caller 2:  
-That I bust my neck and kill myself.
+For afraid that I bust my neck and kill myself.
 
 [02:13:11] Art Bell:  
 Yeah, I suppose there is that. In other words, you would be bulletproof at least until that date.
 
 [02:13:17] Caller 2:  
-Yeah,
+Yeah.
 
 [02:13:17] Art Bell:  
-But but maybe of
+But maybe it-
 
 [02:13:18] Caller 2:  
-Vulnerability. Wait a
+It would give me a feeling of-
+
+[02:13:20] Art Bell:  
+Yeah, but-
+
+[02:13:20] Caller 2:  
+Of invulnerability.
 
 [02:13:21] Art Bell:  
-Minute, maybe it doesn't work that way. Now think about it a little bit. Maybe it doesn't work that way. Maybe you would go risking your neck and break it and die early. I mean, we don't know those things for sure. And and besides that, suppose how old are you now?
+Wait a minute, maybe it doesn't work that way. Now think about it a little bit. Maybe it doesn't work that way. Maybe you would go risking your neck and break it and die early. I mean, we don't know those things for sure. And and besides that, suppose how old are you now?
 
 [02:13:36] Caller 2:  
 Forty five.
 
 [02:13:36] Art Bell:  
-Forty five. You're still a young guy. I
+Forty five. You're still a young guy.
 
 [02:13:40] Caller 2:  
-Don't feel it today.
+I don't feel it today.
 
 [02:13:41] Art Bell:  
 Well, yeah, I understand because sneaking up on you. But basically, you're young. Suppose I were to say, all right, sorry. You know what? You've got about four months. You're going out in front of an eighteen wheeler, smushed roadkill.
@@ -1500,16 +1500,16 @@ The thing is, is that
 Victimized by whom?
 
 [02:16:31] Caller 3 (Charlie):  
-Well, I think the thing is, they're personal attacks, and that's what it's all about-is to attack the Clinton. There's
+Well, I think the thing is, they're personal attacks, and that's what it's all about-is to attack the Clintons personally.
 
 [02:16:35] Art Bell:  
-Nothing personal in this. Mr. Clinton's administration requested the records of 408 people that he didn't like.
+There's nothing personal in this. Mr. Clinton's administration requested the records of 408 people that he didn't like.
 
 [02:16:42] Caller 3 (Charlie):  
-It's all about nothing. You
+It's all about nothing. You know it. I know it.
 
 [02:16:45] Art Bell:  
-Know, an egregious, egregious is the word that Free used. Egregious violation of personal privacy.
+An egregious, egregious is the word that Freeh used. Egregious violation of personal privacy.
 
 [02:16:51] Caller 3 (Charlie):  
 Well, I think the thing is is that you know these were some these were some things that you might call them some mistakes that were made in this first two years. There were a few mistakes made in the first two years.
@@ -1612,16 +1612,34 @@ I'm sorry.
 That's all right.
 
 [02:24:04] Art Bell:  
-I'm sorry. That's right. See, I'm not psychic. No, there's a lot of good things about America. Oh, and I know that. Many, many, and and I even predict it will survive. The what we are, what we are is more right than wrong. It's more right than any other country in the whole world, and no matter what happens,
+I'm sorry.
+
+[02:24:05] Caller 4:  
+That's right.
+
+[02:24:06] Art Bell:  
+See, I'm not psychic. No, there's a lot of good things about America.
+
+[02:24:09] Caller 4:  
+Oh, and I know that.
+
+[02:24:10] Art Bell:  
+Many, many, and and I even predict it will survive. The what we are, what we are is more right than wrong. It's more right than any other country in the whole world, and no matter what happens,
 
 [02:24:24] Caller 4:  
-This
+Mm-hmm.
 
 [02:24:26] Art Bell:  
-Won't die.
+This won't die.
 
 [02:24:27] Caller 4:  
-Oh, I know. And if you think about it, you know, there's the more positive all the time when you look around. The bad is not crushing civilization anywhere. Really, there are some places that it's devastated, and it thought it's damned if the best stuff. But most of the. I was just wondering, you know, maybe before you go in August, sometime this summer. Have a week of fun. You know, some people that you might want to interview that would show another side of a coin.
+Oh, I know. And if you think about it, you know, there's the more positive all the time when you look around. The bad is not crushing civilization anywhere. Really, there are some places that it's devastated, and it thought it's damned if the best stuff. But-
+
+[02:24:40] Art Bell:  
+Yep.
+
+[02:24:41] Caller 4:  
+Most of the- I was just wondering, you know, maybe before you go in August, sometime this summer. Have a week of fun. You know, some people that you might want to interview that would show another side of a coin.
 
 [02:24:55] Art Bell:  
 Who would you suggest?
@@ -2022,25 +2040,19 @@ I
 Reprocessed, processed it considerably.
 
 [02:37:02] Caller 11 (Larry):  
-Well, I didn't mean the Jericho horn.
+Well, I didn't mean the Jericho part.
 
 [02:37:04] Art Bell:  
-It's a good horn, isn't it?
-
-[02:37:06] Caller 11 (Larry):  
-I
-
-[02:37:07] Art Bell:  
-Mean, you got to admit, Gabriel's horn is not easy to nail down.
+It's a good horn, isn't it? I mean, you've got to admit, Gabriel's horn is not easy to nail down.
 
 [02:37:12] Caller 11 (Larry):  
 No,
 
 [02:37:13] Art Bell:  
-It's not an easy one, but I got it. I really got it. I mean, this
+It's not an easy one, but I got it. I really got it. I mean, this is-
 
 [02:37:16] Caller 11 (Larry):  
-Is. I just felt that one was right. Plus, that movie had just been on that week.
+Well, I just felt that one was right. Plus, that movie had just been on that week.
 
 [02:37:20] Art Bell:  
 Oh.

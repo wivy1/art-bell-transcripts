@@ -835,31 +835,40 @@ Okay, so now Destiny Magazine. I take it, and I did ask you this earlier. Is it 
 No, it's basically an alternative to what exists in the black press. It is it points to direction to a reality that is not prevalently spoken about, talked about, sung about in our community. Yeah. It is a different. It is a different way of looking at the issues.
 
 [01:16:52] Art Bell:  
-Emanuel's way. That's
+Emanuel's way.
+
+[01:16:54] Emmanuel McLittle:  
+And that's all it is.
+
+[01:16:55] Art Bell:  
+Emanuel's way.
 
 [01:16:56] Emmanuel McLittle:  
-All it is. Emanuel's way. Yes, Emanuel's way, Clarence Thomas's way, Thomas Sowell's way, Walter Williams' way, and many, many millions of Black Americans who we can't name.
+Yes, Emanuel's way, Clarence Thomas's way, Thomas Sowell's way, Walter Williams' way, and many, many millions of Black Americans who we can't name.
 
 [01:17:07] Art Bell:  
-All right. When you said free thinker a while
+All right. When you said free thinker a while ago-
 
 [01:17:10] Emmanuel McLittle:  
-Ago, yes,
+Yes, free thinker.
 
 [01:17:11] Art Bell:  
-Free thinker, free thinker. I'm
+Free thinker.
 
 [01:17:12] Emmanuel McLittle:  
-Ashamed of
+And unashamed of it.
 
 [01:17:15] Art Bell:  
 Does free thinker mean or translate to conservative politically?
 
 [01:17:19] Emmanuel McLittle:  
-On some things, free is free. It's a very simple word. Free. I think the way I want to think. My thinking isn't governed by what somebody else thinks. Yeah. I
+On some things, free is free. It's a very simple word. Free. I think the way I want to think. My thinking isn't governed by what somebody else thinks.
+
+[01:17:31] Art Bell:  
+Yeah.
 
 [01:17:32] Emmanuel McLittle:  
-Don't think in according to somebody else's approval. I do not mind challenges at all to my thinking. I am extremely secure in it.
+I don't think in according to somebody else's approval. I do not mind challenges at all to my thinking. I am extremely secure in it.
 
 [01:17:42] Art Bell:  
 Well, it's just that it sounded like an acronym in your case for conservative, and the people that you named. But
@@ -1029,17 +1038,26 @@ No, I understand.
 [01:23:12] Art Bell:  
 Ma'am, hold on just one second. Emanuel, to be fair, you said you've kind of gone from you are against the whole concept of it.
 
+[01:23:21] Emmanuel McLittle:  
+Yes, I am.
+
+[01:23:21] Art Bell:  
+Wait a minute, now, now-
+
 [01:23:22] Emmanuel McLittle:  
-Yes,
+Yes, I am.
 
 [01:23:24] Art Bell:  
-I am. Okay. I think it's dishonest. In other words, you were getting down to where you were saying.
+Okay.
 
-[01:23:28] Unknown Speaker 3:  
-It's
+[01:23:24] Emmanuel McLittle:  
+I think it's dishonest.
+
+[01:23:25] Art Bell:  
+In other words, you were getting down to where you were saying-
 
 [01:23:29] Emmanuel McLittle:  
-Dishonest.
+It's dishonest.
 
 [01:23:30] Art Bell:  
 Well, you were saying on an individual basis, you know, that's their choice. But I wanted to make it clear again that you did say that that you were against the entire concept. I said again. Okay. Okay. Fair enough, man. Right. Go ahead.
@@ -1062,8 +1080,8 @@ Yes,
 [01:24:07] Caller 4:  
 And you know, marriage in at its best is is work, and I think that's true regardless of races involved. What what I would like to say is that our marriage has brought a tremendous amount of diversity into my life and to my husband's life, and it has genuinely strengthened our marriage. The work we've had to do around people's personal opinions and you know how we've how we've dealt with that on a on an individual and together, you know, you know, our marriage has worked for going on 13 years now, and it's strengthened it. And the diversity that he's brought into my life, I am very very thankful for.
 
-[01:25:02] Unknown Speaker 4:  
-Yeah.
+[01:25:02] Emmanuel McLittle:  
+Yes.
 
 [01:25:02] Caller 4:  
 And had I married a man of my own race, I wouldn't have that in my life.
@@ -1204,16 +1222,25 @@ No.
 Doggone! I'm having a hard. I guess I'm just not getting it.
 
 [01:35:13] Emmanuel McLittle:  
-We have been living in the time of wise men, wise men would have told us in the early 60s that to mix white and black children together does not necessarily ensure proper education. That proper education can occur in an all-black classroom, in an all-white classroom, in a mixed classroom, and in a kind of classroom. It isn't the racial mixture in the classroom.
+We have been living in the time of wise men, wise men would have told us in the early 60s that to mix white and black children together does not necessarily ensure proper education. That proper education can occur in an all-black classroom, in an all-white classroom,
+
+[01:35:35] Art Bell:  
+Right.
+
+[01:35:35] Emmanuel McLittle:  
+In a mixed classroom, in any kind of classroom. It isn't the racial mixture in the classroom.
 
 [01:35:41] Art Bell:  
-Okay, then the direction,
+Okay, then-
 
-[01:35:43] Unknown Speaker 5:  
-Okay,
+[01:35:42] Emmanuel McLittle:  
+The direction,
+
+[01:35:43] Art Bell:  
+Okay, okay.
 
 [01:35:44] Emmanuel McLittle:  
-Curriculum, whether or not the children are coming to school from homes prepared to learn.
+The curriculum, whether or not the children are coming to school from homes prepared to learn.
 
 [01:35:50] Art Bell:  
 Okay, Emanuel. Why, arguably, one thing you did agree on. I hope you agreed on it earlier. I said race relations now in America are getting worse. I think you agreed with that, didn't you?
@@ -1266,14 +1293,20 @@ Yeah.
 [01:38:50] Caller 5:  
 The issue that really is important here, Art, I think, is how blacks who don't view liberal ideas and racism as the primary determinant of the outcome of their life can overcome that.
 
-[01:39:07] Unknown Speaker 6:  
-Mm-hmm.
+[01:39:06] Emmanuel McLittle:  
+Yes.
+
+[01:39:06] Art Bell:  
+Mm-hmm. Mm-hmm.
+
+[01:39:08] Emmanuel McLittle:  
+Yes.
 
 [01:39:08] Art Bell:  
-Yes. Well, I do agree with that. I do agree with that. I the the sidetracked areas that we've been into occur in his views regarding interracial marriage and and that sort of thing. So I'm not sure if that's a sidetrack. I
+Well, I do agree with that. I do agree with that. I the the sidetracked areas that we've been into occur in his views regarding interracial marriage and and that sort of thing. So I'm not sure if that's a sidetrack.
 
 [01:39:25] Caller 5:  
-Have a I have a divergent view from yours, Emanuel. I think that black, particularly black males, have a benefit. Rodney King notwithstanding, when it comes to women, particularly black women, black women are a universe of diversity, ranging from ebony, beautiful, black women to women who look like Marilyn Monroe, who are black. Were you aware of that, Art?
+I have a- I have a divergent view from yours, Emanuel. I think that black, particularly black males, have a benefit. Rodney King notwithstanding, when it comes to women, particularly black women, black women are a universe of diversity, ranging from ebony, beautiful, black women to women who look like Marilyn Monroe, who are black. Were you aware of that, Art?
 
 [01:39:59] Art Bell:  
 Oh yes.
@@ -1288,16 +1321,16 @@ So Emanuel,
 I don't, you know, I don't have any, I don't have any comment on this man's choice of marriage. I'm glad to hear that he is a light thinker and that he is not only not on Mack Avenue no more, and he and I know what Mack Avenue is like. They had good corned beef down on Mack Avenue, but a lot of other things there too. I appreciate your call.
 
 [01:40:43] Caller 5:  
-One question I would have for you, Emanuel, and that is: How has objectivism and maybe ideas from people like Ayn Rand? I
+One question I would have for you, Emanuel, and that is: How has objectivism and maybe ideas from people like Ayn Rand-
 
 [01:40:52] Emmanuel McLittle:  
-Love I love her writing.
+I love- I loved her writing.
 
 [01:40:53] Caller 5:  
-I thought you did. I
+I thought you did.
 
 [01:40:54] Emmanuel McLittle:  
-Love her writing.
+I loved her writing.
 
 [01:40:55] Art Bell:  
 All right, my friend. Thank you very much for the call. What about what about welfare, Emanuel? If you were the welfare czar or the one who could change it in our lifetimes as we've known it, as the president has not yet done, which he promised he would do, what would you do with welfare?
@@ -1422,7 +1455,8 @@ Welcome.
 [01:51:59] Caller 7:  
 Thank you. Good evening, Mr. McLittle. I have read your magazine and enjoyed it. Two issues you've brought up, I feel very strongly about. One I agree, and the other, I disagree with you. Okay. First of all, when it comes to liberals, you couldn't be more right. I feel that conservatives use their power and resources to empower big government and big business to continue exploiting people.
 
-[01:52:24] Unknown Speaker 4:  
+[01:52:24] Emmanuel McLittle:  
+  
 Yes.
 
 [01:52:24] Caller 7:  
@@ -1608,8 +1642,8 @@ I see.
 [01:57:58] Caller 9 (Pete):  
 And he, as a labor union leader, is is obviously a socialist. He's the one who tutored me at the age of three and four in algebra and mathematics and phonetics because I was reading the Dick, Jane and Spot stuff. Yeah. Because I was having trouble in school. Yeah. He's the one who told me that American education was woefully inadequate compared with European education. He grew up in Germany.
 
-[01:58:23] Unknown Speaker 7:  
-Yeah.
+[01:58:23] Emmanuel McLittle:  
+Yes.
 
 [01:58:25] Caller 9 (Pete):  
 Now we had we went round and round about what was going on in America, vis-a-vis unions and socialism in general, and I've come to discover that this socialist welfare state we have now is actually based on the model of plantation socialism. And the thing about it is, the divisions between us are not by color; they're by who works in the big house and who is the field hand. Everybody else who's not in the government, in other words.
@@ -2456,7 +2490,8 @@ Right. Right.
 [02:50:37] Emmanuel McLittle:  
 Distraction because it's painful in there.
 
-[02:50:41] Unknown Speaker 4:  
+[02:50:41] Caller 21:  
+  
 Mm-hmm.
 
 [02:50:42] Emmanuel McLittle:  

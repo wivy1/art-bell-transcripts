@@ -1815,10 +1815,10 @@ Yeah,
 You're presuming that part.
 
 [02:27:38] Caller 5:  
-I asked a spontaneous question and received a spontaneous answer. Both were ordered. There's no way that that Mr. Bell could have presumed that I was going to ask if he's wearing shoes, and yet he did answer. You see what I'm
+I asked a spontaneous question and received a spontaneous answer. Both were ordered. There's no way that that Mr. Bell could have presumed that I was going to ask if he's wearing shoes, and yet he did answer. You see what I'm saying?
 
 [02:27:54] Matthew Alper:  
-Saying? Yeah, but I don't think what you're saying represents proof of God.
+Yeah, but I don't think what you're saying represents proof of God.
 
 [02:27:57] Art Bell:  
 Yeah, I was going to say the same thing. Yes, it's logical that I would be wearing shoes. Probable I would be wearing shoes. The fact that I that you you asked me that question and I responded that I indeed was. What does that prove?
