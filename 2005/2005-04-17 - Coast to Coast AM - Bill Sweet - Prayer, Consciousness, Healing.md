@@ -296,9 +296,7 @@ So we named it Bigfoot, and my mom still got it today, and it's the most loving 
 I appreciate the story, sir. It's a good one. It's again, isn't the whole relationship thing between humans and animals, be it cats, dogs, whatever? It's an amazing thing to behold. We have an obvious, strong affinity for each other. Now, has it always been this way? Has man and certain animals always had this kind of affinity for each other? And it's more than just a casual affinity; it's an extremely strong affinity. Our cats love us as much as we love them. I mean, it's not something made to happen. It's something that is made to happen. I don't know if the words are coming out right and I'm expressing myself correctly, but it's just something that is. This relationship is supposed to exist, and it does in spades. Wildcard line, you're on the air. Hi.
 
 [00:38:55] Caller 8 (John):  
-Hi.
-
-This is John calling from Wilmington, North Carolina.
+Hi. This is John calling from Wilmington, North Carolina.
 
 [00:38:58] Art Bell:  
 Australia.

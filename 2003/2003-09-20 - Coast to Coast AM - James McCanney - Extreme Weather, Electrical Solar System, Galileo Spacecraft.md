@@ -1433,9 +1433,7 @@ Well, in a sense, it's the same. In that, if you took the energy in Hurricane Is
 Can't argue with that. All right, to the phones we go. Let's see what we get. You never know. First-time caller line, you're on the air with James McCanney and Art Bell. Hi.
 
 [02:12:22] Caller 6 (Mel):  
-Hello.
-
-This is Mel in Denver.
+Hello. This is Mel in Denver.
 
 [02:12:24] Art Bell:  
 Denver, how are you doing?
@@ -1636,9 +1634,7 @@ Yeah.
 We've got a lot of people here. I've got to pay attention to them. East of the Rockies, you're on the air with James McCanney. Hello.
 
 [02:25:07] Caller 8 (Dave):  
-Hi, Art.
-
-This is Dave from Bryan, Texas.
+Hi, Art. This is Dave from Bryan, Texas.
 
 [02:25:09] Art Bell:  
 Hello, Dave.
@@ -1695,9 +1691,7 @@ Right,
 Right. West of the Rockies, you're on the air with James McCanney. Hello.
 
 [02:27:07] Caller 9 (Jamie):  
-Yes. Good morning, guys. Good morning, Jim. Good morning, Art.
-
-This is Jamie calling from Medford, Oregon, station KMED.
+Yes. Good morning, guys. Good morning, Jim. Good morning, Art. This is Jamie calling from Medford, Oregon, station KMED.
 
 [02:27:17] Art Bell:  
 Yes, sir.
@@ -1883,9 +1877,7 @@ Hello.
 Yes, hi.
 
 [02:36:54] Caller 10 (Frank):  
-Yes, Art.
-
-My name is Frank.
+Yes, Art. My name is Frank.
 
 [02:36:57] Art Bell:  
 Hi, Frank.

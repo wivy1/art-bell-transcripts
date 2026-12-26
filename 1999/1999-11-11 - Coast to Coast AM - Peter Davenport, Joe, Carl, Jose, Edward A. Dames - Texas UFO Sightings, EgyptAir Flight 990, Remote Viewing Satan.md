@@ -2530,9 +2530,7 @@ No, I have to make it happen, and that will require my full attention.
 Wildcard line, you're on the air with Major Ed Dames. Hi.
 
 [03:15:54] Caller 6 (John):  
-Hey, Art. This is John in Atlanta.
-
-Good morning, Ed.
+Hey, Art. This is John in Atlanta. Good morning, Ed.
 
 [03:15:57] Edward A. Dames:  
 Good morning.

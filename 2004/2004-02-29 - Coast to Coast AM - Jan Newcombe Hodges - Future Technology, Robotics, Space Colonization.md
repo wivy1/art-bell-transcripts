@@ -812,9 +812,7 @@ Let's say we artificially induce a resonance into that ping pong ball that sound
 You're totally confusing me, Jan. I don't know what you're talking about. How do you achieve anti-gravity?
 
 [00:55:43] Jan Newcombe Hodges:  
-Okay, what it is is vibration.
-
-It's the resonance, the vibration.
+Okay, what it is is vibration. It's the resonance, the vibration.
 
 [00:55:48] Art Bell:  
 Okay, that much I've got. So you're saying that you could vibrate a ping pong ball at a certain frequency,

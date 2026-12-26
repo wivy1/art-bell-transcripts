@@ -368,9 +368,7 @@ I think that's a stereotype that exists among some male law enforcement personne
 Is that right?
 
 [00:51:50] Candice DeLong:  
-Yeah.
-
-So that door does swing both ways.
+Yeah. So that door does swing both ways.
 
 [00:51:54] Art Bell:  
 Yeah. Well, when you have God, has it conversely the other side? Has it pushed you to want to be the first one through the door?

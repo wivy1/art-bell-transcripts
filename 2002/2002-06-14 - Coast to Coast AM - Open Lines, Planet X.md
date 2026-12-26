@@ -2580,9 +2580,7 @@ I want to hear the truth, and that's why I'm glad we have people like you.
 Thank you very much, Take Care, you know I think that there's truth in what she just said. Most of you guys know that. Now, there's probably also some dark truth about women too. I mean, I've seen them whispering. There's some kind of connection between all the women out there. They've been planning something for years, and some not letting them off scot free either. I mean, they have their ways. I mean, look look at how most of them make out, right? Generally, they outlive their men by many years, which means they inherit their money, and they're out there in sports cars running around. I don't know. Yeah, I mean, probably what she said is basically true. First-time caller line, you're on the air. Hello.
 
 [02:21:43] Caller 34 (Ray):  
-How you doing, Art? My name's Ray.
-
-I'm calling from Hauser Lake, Idaho.
+How you doing, Art? My name's Ray. I'm calling from Hauser Lake, Idaho.
 
 [02:21:47] Art Bell:  
 Well, hey, Ray.

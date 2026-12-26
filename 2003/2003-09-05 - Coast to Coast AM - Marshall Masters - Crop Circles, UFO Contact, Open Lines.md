@@ -2056,9 +2056,7 @@ That's what I thought this was, and I was sitting on the hood of my car, and peo
 Well, I appreciate your call and your comment. I too cannot. Well, I can't discount the possibility that it was a military craft. It could be, but I don't think that's what I saw. I mean, it could be, and that's just it's got to remain an open possibility. After all, I do live in an area where experimental craft are regularly exercised. We get to see them, so it could be, but I don't know. It was close to nothing that I can even imagine we actually have. Wildcard line, you're on the air. Hello.
 
 [02:02:50] Caller 23 (Teresa):  
-Yeah. Hi, Art.
-
-This is Teresa. Also calling from Milwaukee, Wisconsin.
+Yeah. Hi, Art. This is Teresa. Also calling from Milwaukee, Wisconsin.
 
 [02:02:54] Art Bell:  
 Really? Okay.
@@ -2763,9 +2761,7 @@ And my my dog, my dog was in the house. He was carrying on everything. Yeah. The
 Oh my God! Even your dog. All right. Well, I'm sorry to hear it. I hope life is better to you as the years roll by. I appreciate the call. Pepper spray in those big eyes that can't even close. Ah, that's cold, really cold. Wildcard line, you're on the air. Hello.
 
 [02:37:08] Caller 33 (Diana):  
-Hello, Art.
-
-I'm Diana, and I'm listening from Bakersfield, California.
+Hello, Art. I'm Diana, and I'm listening from Bakersfield, California.
 
 [02:37:14] Art Bell:  
 Yes.
@@ -2801,9 +2797,7 @@ Thank you very much, and congratulations.
 Yes, you're very welcome. Thank you. Yeah, I thought it was pretty cool, and that that was there's no other secret. It's called the Great Secret: Don't eat as much diet. It's worked very well for me. East of the Rockies, you're on the air. Hello.
 
 [02:38:20] Caller 34 (Michael):  
-Hello, Art.
-
-This is Michael in Norfolk, Virginia.
+Hello, Art. This is Michael in Norfolk, Virginia.
 
 [02:38:23] Art Bell:  
 Hey there.

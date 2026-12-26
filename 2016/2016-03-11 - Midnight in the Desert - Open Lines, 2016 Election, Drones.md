@@ -2053,9 +2053,7 @@ I don't know. Anyway, I just it's fun to hear you talk about your drone. And oh,
 Do you really think that I would take something I paid that kind of money for and fly it into Area 51?
 
 [02:14:10] Caller 28 (Camintosh):  
-Well, maybe.
-
-It'd be worth it once.
+Well, maybe. It'd be worth it once.
 
 [02:14:13] Art Bell:  
 That's all you'd get is once. All right, sir. Thank you very much for the call. It's tempting, really tempting. Would come under the category of things that I've always wanted to do, things that I've thought of doing, things even that I've dreamed of doing, but have not quite yet accomplished. Would I do it? I don't know. It comes under the category of what if you were fearless? What would you do? Yes, then I would drive down Highway 95 until I got to the right location near the mailbox, maybe, put my drone up, tell it a gentle goodbye, and proceed. Hello there, Marysville, somewhere or another. You're on the air.

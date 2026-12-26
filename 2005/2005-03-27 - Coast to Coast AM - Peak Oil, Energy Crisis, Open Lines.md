@@ -501,9 +501,7 @@ But I just don't think it's the right thing. I think we really do need to pursue
 I hope you're right, and that the person who wrote the article is wrong. Honestly, I hope you're right. I hope there's this ton of oil in the ground that we don't know about. I hope that the panacea that he described, the soft refillable areas, will just suddenly magically fill up again. I hope all of that's true. But in my heart and in my mind, I know it's not. Wildcard line, you're on the air. Hello.
 
 [00:50:17] Caller 7 (Jim):  
-Oh, hi.
-
-It's Jim from Cupertino.
+Oh, hi. It's Jim from Cupertino.
 
 [00:50:18] Art Bell:  
 Yes, sir.
@@ -745,9 +743,7 @@ No? The United States will never do that. Oh, really? Try to understand. What ha
 I almost didn't get past where you said we're all virgins. All right, well, we wouldn't, huh? We wouldn't do anything like that. Not the U.S. We're too good. We're the world's caretakers. We would never, ever do such thing. But the guy down the street, he's got six apples. I need boom. International line, you're on the air. Good morning.
 
 [01:01:59] Caller 10 (Jeff):  
-Good morning, Art.
-
-This is Jeff. I'm calling from Toronto.
+Good morning, Art. This is Jeff. I'm calling from Toronto.
 
 [01:02:02] Art Bell:  
 Hey, Jeff.
@@ -2143,9 +2139,7 @@ It is, and if you're just tuning in, we've been hours on oil, and I've got a num
 I can get away with discussing this kind of thing on national radio because exactly because Art Bell Art Bell's a UFO guy right that's my typecast burden to live with and I'll always have it which makes it easy for people to say well the UFO guy and and to some extent I mean even Rolling Stone magazine, it's where this article came from brilliant article in my opinion and you know I want to take a second to officially invite its author James Howard Kunstler on the program as a guest absolutely would make a superb guest wouldn't he I didn't read you all of the article I left lots of good parts out you should go to Rolling Stone and read this article in the meantime he's officially invited my words as a guest love to have him on this is one hot mama of a topic there's no question about it, and it provoked these questions that I cooked up, hard questions. First-time caller line, you're on the air. Top of the morning.
 
 [02:15:09] Caller 24 (Joe):  
-Yes, good morning, Art.
-
-This is Joe in L.A.
+Yes, good morning, Art. This is Joe in L.A.
 
 [02:15:11] Art Bell:  
 Yes, sir.
@@ -2211,9 +2205,7 @@ We need to work together instead of having to go to the other option.
 Thank you so much for your call. You know, you have to listen to these people and what they're saying. You have to understand the gravity of what you're hearing. I know it's a hard question, but you are getting honest answers. And what it means is that either we figure this out one way or the other, or that is what is dead ahead for all of us. Dead ahead for all of us. Think about it. Wildcard line, you're on the air. Good morning.
 
 [02:19:14] Caller 25 (Sean):  
-Good morning, Art.
-
-This is Sean in Alabama. I'm listening on XM channel 165.
+Good morning, Art. This is Sean in Alabama. I'm listening on XM channel 165.
 
 [02:19:20] Art Bell:  
 Yeah, good old XM. Yes, sir.
@@ -2381,9 +2373,7 @@ We don't want to hear it. I would like to think that President Bush has got the 
 And then start a Manhattan-style project for alternative fuels and all the rest of that. Yeah, wouldn't that be wonderful to even contemplate? But why do I not think it's going to happen? I don't think that's going to happen to you. We operate by crisis in America, and until there is a crisis, rarely do we do anything. West of the Rockies, You're on the air. Hello.
 
 [02:28:20] Caller 27 (Daniel):  
-Yes, sir.
-
-Daniel, Los Angeles.
+Yes, sir. Daniel, Los Angeles.
 
 [02:28:22] Art Bell:  
 Yes.

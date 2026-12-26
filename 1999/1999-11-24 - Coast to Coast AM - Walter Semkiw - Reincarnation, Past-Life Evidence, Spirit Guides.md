@@ -563,9 +563,7 @@ Well, I can get you a phone bill for $49 a month if we can talk privately.
 Oh, that's a little hard to believe.
 
 [00:41:14] Caller 6 (Joe):  
-No,
-
-I'm not kidding you. I'll promise you. I'll pay part of your bill.
+No, I'm not kidding you. I'll promise you. I'll pay part of your bill.
 
 [00:41:17] Art Bell:  
 $49 a month?

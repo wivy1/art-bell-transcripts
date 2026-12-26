@@ -1109,9 +1109,7 @@ Yeah, there was just silence. There was no.
 That's very concerning. Yeah, that's very concerning. That's very clear. I'm not sure I hear an accent. It's quite clear.
 
 [01:25:54] Jimmy Chunga:  
-Really?
-
-You don't hear any accent at all?
+Really? You don't hear any accent at all?
 
 [01:25:57] Art Bell:  
 I don't. Maybe somebody else does. We're about to do it again so people can listen. But this one has no context. It just showed up on the recorder and it's awfully clear. Listen again.
@@ -2850,9 +2848,7 @@ Oh, I you know 20, 25 degrees.
 Oh my God.
 
 [03:09:55] Jimmy Chunga:  
-Yeah, hot and cold, both directions, up and down.
-
-We found that usually the more dark and the more malevolent the entity is, the hotter it gets.
+Yeah, hot and cold, both directions, up and down. We found that usually the more dark and the more malevolent the entity is, the hotter it gets.
 
 [03:10:07] Caller 6:  
 Really?

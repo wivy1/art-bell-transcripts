@@ -154,9 +154,7 @@ Listening to you on 630 WMAL.
 Yes, sir.
 
 [00:17:31] Caller 4 (Michael):  
-Okay. It's going to be revealed that the E.
-
-Coli outbreaks linked with various vegetable produces in the United States are actually terrorist attacks.
+Okay. It's going to be revealed that the E. Coli outbreaks linked with various vegetable produces in the United States are actually terrorist attacks.
 
 [00:17:40] Art Bell:  
 Oh.
@@ -1685,9 +1683,7 @@ Thank you, Art.
 Thank you, and again, I kind of want to praise everybody. This has been a particularly interesting year of varied predictions, not so much of the usual, and so it's going to be fascinating watching the year unfold. Okay, to let's go to John in Miami, Florida, on the wild card line. Hi.
 
 [01:54:44] Caller 42 (John):  
-Yes.
-
-Hi, Art. Happy New Year to you and all the listeners.
+Yes. Hi, Art. Happy New Year to you and all the listeners.
 
 [01:54:48] Art Bell:  
 And you.

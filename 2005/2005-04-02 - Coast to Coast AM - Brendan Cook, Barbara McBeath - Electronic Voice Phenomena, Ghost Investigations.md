@@ -63,9 +63,7 @@ I'm sorry to hear that, and that's all I had. You have a great night, Art. It's 
 Take care. You have a very, very good night. Father Malachi Martin was an extremely special man. A very special man. They offered some CDs, I believe, of those programs. I don't. I'm not sure. I don't think you can still get them, but if you can, they're really, really, really well worth a listen. There is, there is no new Malachi Martin that I'm aware of. He was a very special man, a consultant to two popes, and had a very, very much an inside track to what was going on in the Vatican. Some of what he said was very controversial. Most of it was extremely believable. And if you ever get a chance to hear any of the shows that I did with Father Malachi Martin, you don't want to pass that opportunity up. Believe me. Wildcard line, you're on the air. Hi.
 
 [00:27:06] Caller 2 (Greg):  
-Hello, Art.
-
-This is Greg from WABC Country over here in New York.
+Hello, Art. This is Greg from WABC Country over here in New York.
 
 [00:27:11] Art Bell:  
 All right, Greg, get into that telephone and project like there were millions listening.
@@ -308,9 +306,7 @@ Okay. Thanks. Take care. Not great show. Thanks a lot for what you do.
 You bet. Take care. We'll grill them pretty hard tonight. But I've done that in times past. They're good people. Their motivation seems clean and clear. Their results certainly are a little disturbing at times. And you're not exactly sure what the meaning is of some of what you get, but the process itself and the technical aspects of it seem so cleanly straightforward to me. And it's not just these folks. You can go back through some of the experiments that I played for you on Halloween, for example, and all the way back to Alexander Graham, and they all thought that voices from the other side could indeed be captured electronically. And there's reason to believe it may be so. Wildcard line, you're on the air. Hello.
 
 [00:40:48] Caller 6 (Joe):  
-Hello, Art. How are you?
-
-It's Joe from WRKO Radio in the rainy city of Boston.
+Hello, Art. How are you? It's Joe from WRKO Radio in the rainy city of Boston.
 
 [00:40:53] Art Bell:  
 Hey, Joe.
@@ -2454,9 +2450,7 @@ Hello.
 Hello.
 
 [02:46:54] Caller 12 (Laurie):  
-Oh, hi.
-
-This is Laurie from Portland, Oregon.
+Oh, hi. This is Laurie from Portland, Oregon.
 
 [02:46:57] Art Bell:  
 Good morning, Laurie.

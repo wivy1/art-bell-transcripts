@@ -80,9 +80,7 @@ Would you describe Coast to Coast as a community of sorts?
 Yes, I think I would describe it as a kind of a community. Sure. And it's a community that, believe me, doesn't always agree on anything. Yes, it's a community. The people who listen to this program comprise a community, but people of such varying belief systems and. I think that's the biggest thing about Coast is the demographic spread. The variety is just absolutely astounding. I think that we're all Peter Pan in that category. We don't ever grow up. When does the wonder end? Well, wonder is not over for me, and I'm almost sixty. I mean, I still find wonder in all the things that we talk about on this program. So that's one common thing. But then the community occasionally gets divisive and fights a little bit. Those things happen. East of the Rockies, you're on the air. Hello.
 
 [00:16:14] Caller 2 (TJ):  
-Hi, Art.
-
-This is TJ in Kansas City. How you doing, sir?
+Hi, Art. This is TJ in Kansas City. How you doing, sir?
 
 [00:16:16] Art Bell:  
 I'm good, buddy. How are you?
@@ -148,9 +146,7 @@ Yeah, and I think that he done something to her to put her in that position.
 Well, here's what I think. Why didn't he divorce her and allow the parents to have legal custody? Because he could have, and that's what I wondered about all along. Could there been another issue about why he didn't do that? Well, maybe, huh? I mean, he had a wife and a couple of children beyond Terri. So I don't know. You know, that's one of those things that we're not going to be done with for a very long time. For those who think the Schiavo thing is over, wrong. It's going to shape American law, no matter what they say about how this was just one specific law for one specific case. Believe me, this has affected the entire country. International line, you're on the air. Hello. Sorry, now you're on the air. Hi.
 
 [00:18:35] Caller 4 (Andy):  
-Hello.
-
-It's Andy calling from the Great White North.
+Hello. It's Andy calling from the Great White North.
 
 [00:18:37] Art Bell:  
 Yes, sir.
@@ -1890,9 +1886,7 @@ Yeah. Exactly. So, believe me, this-I mean-people are thinking about this carefu
 All right, west of the Rockies, you're on the air with Charles Ostman. Hello.
 
 [02:06:57] Caller 16 (Lori):  
-Hi, Art. Hi, Charles.
-
-This is Lori. How are you?
+Hi, Art. Hi, Charles. This is Lori. How are you?
 
 [02:07:00] Art Bell:  
 Okay.

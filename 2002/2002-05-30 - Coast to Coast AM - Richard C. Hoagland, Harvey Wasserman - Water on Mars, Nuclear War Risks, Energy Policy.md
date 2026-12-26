@@ -143,9 +143,7 @@ So then they're going to stick their heads in the sand,
 But this is what the White House always does. Remember, we had presidents.
 
 [00:11:18] Art Bell:  
-No,
-
-I mean, I mean NASA.
+No, I mean, I mean NASA.
 
 [00:11:20] Richard C. Hoagland:  
 Yeah, but NASA is political. The head of NASA, Sean O'Keefe, and the guy before him, Dan Goldin, whoever's in that chair, serves at the pleasure of the president. It is a political appointment. It is a political function. It's no longer scientific, if it ever was. I mean, when you look back to the history, going back to John Kennedy, it wasn't the NASA administrator who said, "You know, we're going to go to the moon." Who's the president standing before a joint session of Congress? And NASA said, "Yes, sir. Yes, sir. We will."

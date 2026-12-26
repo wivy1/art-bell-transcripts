@@ -3281,9 +3281,7 @@ Oh, my name is Brooks again from Vaughn, Washington, and I'm
 Sorry. Brooks, we're only allowed. I'm sorry, we're only allowed to take one call per customer per night. East of the Rockies, you're on the air. Hi.
 
 [03:32:29] Caller 10 (Buck):  
-Yeah, hello, Art.
-
-This is Buck from Virginia.
+Yeah, hello, Art. This is Buck from Virginia.
 
 [03:32:31] Art Bell:  
 Hi there.

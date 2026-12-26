@@ -789,9 +789,7 @@ Absolutely, and what is what it has allowed, and what is currently happening, is
 I had a CIA chief on the other day, Dr. Begich. Did you hear any of that?
 
 [01:26:09] Nicholas J. Begich:  
-No,
-
-I didn't.
+No, I didn't.
 
 [01:26:10] Art Bell:  
 Not too bad. He was the equivalent in the CIA of a two-star general, and I asked him flat out if we, any agency, CIA and NSA, have the ability to monitor any and all conversations. And he said, "Well, you've got to imagine they they do."

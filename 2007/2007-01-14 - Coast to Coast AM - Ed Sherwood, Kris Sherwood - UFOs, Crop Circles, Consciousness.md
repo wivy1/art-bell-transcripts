@@ -215,9 +215,7 @@ Thank you.
 A few months back, I heard something about an explosion on the moon, and I was wondering if you could maybe elaborate a little bit on that.
 
 [00:30:30] Art Bell:  
-Not at all. I hadn't heard about it.
-
-What kind of explosion?
+Not at all. I hadn't heard about it. What kind of explosion?
 
 [00:30:36] Caller 5 (Mike):  
 Some type of small explosion on the moon, and I heard it over the radio. And I'm 100% sure I heard it, and. I'm thinking maybe it was possibly one of the batteries or something from the from one of the rovers on the one of the vehicles on the moon. You know, shorted out.

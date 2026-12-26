@@ -713,9 +713,7 @@ You got it. All right, coming up now, David Sereda. Believe it or not, kind of h
 After seeing a UFO in '68 with dozens of other witnesses in Berkeley, David's first aspiration in life was to become an astronaut or to learn how to make ET contact. Interesting choice, but kind of related, really, I guess. He studied world religions, meditation, yoga, nuclear fusion for nearly a decade with world class physicists. He brings you his personal experience with ET contact and human transformation, as well as scientific understanding. Hello there. Again, David did his first radio show appearance in 2000 with me, so it's interesting now to have him back. David, welcome back to the program. Ah, you are there somewhere. Hello, there you are.
 
 [00:48:24] David B. Sereda:  
-1999 or 2000?
-
-I can't remember.
+1999 or 2000? I can't remember.
 
 [00:48:27] Art Bell:  
 Well, a long time ago, anyway.

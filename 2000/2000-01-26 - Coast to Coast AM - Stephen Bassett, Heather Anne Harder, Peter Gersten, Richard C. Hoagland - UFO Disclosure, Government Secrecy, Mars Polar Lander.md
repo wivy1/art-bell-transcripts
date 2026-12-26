@@ -138,9 +138,7 @@ Yes, where it's very, very cold.
 A lot of snow up there.
 
 [00:19:09] Heather Anne Harder:  
-Yes.
-
-And freezing temperatures.
+Yes. And freezing temperatures.
 
 [00:19:12] Art Bell:  
 Mm-hmm. Well, the weather guys missed it entirely. They didn't know it was coming. They have this big new computer, and they said, "Oops." Anyway, how's it going in New Hampshire, Doctor?

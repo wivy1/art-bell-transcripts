@@ -2017,9 +2017,7 @@ You're talking about how many square feet on the ground?
 About 18,000 square feet.
 
 [02:28:56] Art Bell:  
-18,000. Big one.
-
-Do you mean 18,000 or 1800?
+18,000. Big one. Do you mean 18,000 or 1800?
 
 [02:29:00] Peter Davenport:  
 18,000.

@@ -149,9 +149,7 @@ Well, I don't eat glass that frequently, so.
 No, I mean if you drink out of glass containers.
 
 [00:28:42] Art Bell:  
-Oh, I see.
-
-So a little bit of silica rubs off in whatever liquid is in the glass.
+Oh, I see. So a little bit of silica rubs off in whatever liquid is in the glass.
 
 [00:28:47] Caller 1:  
 Yes.

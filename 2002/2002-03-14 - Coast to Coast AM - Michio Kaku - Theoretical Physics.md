@@ -1321,9 +1321,7 @@ Yes.
 He thought that you could actually generate usable energy, energy that you could then use in your kitchen, for example, out of nothing. That nothing was a storehouse of vast amount of energy. Today we physicists call it zero point energy, and we can actually measure it in the laboratory. It's called the Casimir effect. It's very small in the laboratory. However, in outer space, there's a lot of it, and it's enough to push galaxies apart. So whether or not Tesla himself realized the full implications of this is not clear. Einstein did. Einstein actually put this term into his equations in 1917, and now we realize that this is perhaps the dominant form of energy in the universe. The matter you see around you is only a tiny fraction of the amount of dark energy that we see around us. So dark energy is another word for zero point energy, which is another word for Tesla's energy from nothing.
 
 [01:28:37] Art Bell:  
-So there, we saw dark energy.
-
-So then there is the possibility that he was actually doing what we're just beginning to come to grips with at the moment.
+So there, we saw dark energy. So then there is the possibility that he was actually doing what we're just beginning to come to grips with at the moment.
 
 [01:28:46] Michio Kaku:  
 Well, he thought we could get usable energy, you know, like energy that would drive our refrigerators and our TV sets and things, right?

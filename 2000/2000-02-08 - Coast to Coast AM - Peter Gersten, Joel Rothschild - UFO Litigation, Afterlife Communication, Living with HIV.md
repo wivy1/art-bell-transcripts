@@ -170,9 +170,7 @@ Okay, I'll stay still. All right, all right.
 I know it's exciting, but you Guys.
 
 [00:15:51] Peter Gersten:  
-Well, it's hard.
-
-The judge wouldn't let me move around during my argument.
+Well, it's hard. The judge wouldn't let me move around during my argument.
 
 [00:15:56] Art Bell:  
 Really?
@@ -1221,9 +1219,7 @@ Thank you.
 Thank you for the call. Take care. East of the Rockies, you're on the air with Joel Rothschild. Hi.
 
 [01:48:32] Caller 2 (Mark):  
-Hello, Art.
-
-This is Mark in Indianapolis.
+Hello, Art. This is Mark in Indianapolis.
 
 [01:48:34] Art Bell:  
 Hi, Mark.

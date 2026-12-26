@@ -1069,9 +1069,7 @@ I'm turning straight. I'm going back into science and technology again, to becau
 All right, then let's look at a couple of technical type things. One, you have explained several times about TWA 800, the EgyptAir 990 crash. On the other hand, is appears to be extremely politically sensitive. I've seen I don't know how many statements now from our people that seem to want to suggest, look, this was a suicide. It was a suicide, and Egypt kind of got all that turned around for a while, and people backtracked a thousand miles an hour. You could hear the political gears grinding as the statements came out. And you have described for us what you saw occur on EgyptAir nine ninety.
 
 [01:31:12] Edward A. Dames:  
-Yes,
-
-I mentioned to you on a previous program that when the voice recorder is pulled up from the water, you will find that there was an altercation in the cabin.
+Yes, I mentioned to you on a previous program that when the voice recorder is pulled up from the water, you will find that there was an altercation in the cabin.
 
 [01:31:22] Art Bell:  
 That's what you said.

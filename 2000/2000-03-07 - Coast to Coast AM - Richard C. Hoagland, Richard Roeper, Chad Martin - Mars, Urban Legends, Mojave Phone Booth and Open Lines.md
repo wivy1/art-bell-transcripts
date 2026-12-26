@@ -3179,9 +3179,7 @@ Yeah.
 Go to his website. He's got all the photographs up there, and you can get the telephone number and call it yourself.
 
 [02:59:52] Caller 15:  
-Okay,
-
-I think I'll check this out. Sounds interesting.
+Okay, I think I'll check this out. Sounds interesting.
 
 [02:59:56] Art Bell:  
 Well, it is, and I don't know why it's interesting. It's like a study in human nature.
@@ -3528,9 +3526,7 @@ Well, is it like that?
 Yeah. Yeah. If you got it, you ought to check it out because man, that that is freaky. And you know that's voice acting. That's all pre-edited. I mean, they have people in the studio recording this?
 
 [03:06:46] Art Bell:  
-You're sure?
-
-You're certain this is not another urban legend?
+You're sure? You're certain this is not another urban legend?
 
 [03:06:49] Caller 18 (Adam):  
 No, this is well known.

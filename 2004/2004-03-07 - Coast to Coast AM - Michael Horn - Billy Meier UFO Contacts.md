@@ -1781,9 +1781,7 @@ There's no doubt. I mean, here's a special guy that goes around. He says he's in
 East of the Rockies, you're on the air with Michael Horn. Hello.
 
 [02:23:20] Caller 4:  
-Hello.
-
-Well, good morning to both of you.
+Hello. Well, good morning to both of you.
 
 [02:23:22] Art Bell:  
 Good morning. Speak up, good and loud, dear.
@@ -2080,9 +2078,7 @@ Yeah, except that Meier was this stuff was published decades before.
 Yeah, except same concept, right?
 
 [02:44:00] Michael Horn:  
-In a sense, yeah.
-
-For all intents and purposes, where we're at right now.
+In a sense, yeah. For all intents and purposes, where we're at right now.
 
 [02:44:04] Art Bell:  
 Wildcard line, you're on the air with Michael Horn. Hi.

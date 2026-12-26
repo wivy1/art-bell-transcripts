@@ -1376,9 +1376,7 @@ You did.
 No, we're not. But there's something called the pioneer effect, which is another way that life evolves. And when you have migrations of small communities, like when like Darwin studied the finches, he found that on all these islands, you had a slight variation of finches, and that's because the pioneer Effect. Let's say five finches fly to another island, start reproducing, based on let's say the genetics of the alpha male. Let's say it is slightly longer tail.
 
 [02:15:56] Caller 2:  
-So, so in the last 200 years, we don't read a lot, we don't read enough.
-
-But the Europeans read more, so they have more atheism.
+So, so in the last 200 years, we don't read a lot, we don't read enough. But the Europeans read more, so they have more atheism.
 
 [02:16:05] Matthew Alper:  
 No, no, no. Right? I didn't say that at all. What I'm saying is, genetically speaking, you end up with a you ended up with a community of hyper religious people founding this nation.
@@ -1663,9 +1661,7 @@ Why do atheists attack Christians more than any other religion? And this is a pe
 Not in the least. I believe that. Well, first of all, you're projecting because you're talking about in America or at least in the West. Now, why would that be true? Because Christianity dominates in the West. So, if there's a group that doesn't believe in a popular religion in our space, it's going to be Christianity. So their instinct is going to be to attack the religion that's popular for the day, the one that's trying to enforce their views and their legislation. So yes, American atheists, for instance, are more or Western atheists in general. The Europeans as well are most critical of Christianity. If you go to China, they couldn't care less about Christianity. If they're protesting because they want to have their beliefs. They're protesting against the Chinese communist government. If you tell them about, well, what do you think about Christianity? They'll be like, I don't care. So it's really-
 
 [02:35:13] Art Bell:  
-I've got one for you.
-
-You spent some time in the Philippines, right?
+I've got one for you. You spent some time in the Philippines, right?
 
 [02:35:19] Matthew Alper:  
 Yes. Very Catholic.

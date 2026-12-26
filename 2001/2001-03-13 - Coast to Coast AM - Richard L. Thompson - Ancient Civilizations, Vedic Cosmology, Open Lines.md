@@ -942,9 +942,7 @@ Once again, Doctor Richard L. Thompson, we're going to go to the phone shortly. 
 Then, or you can go back not all that far and recall Mao's Cultural Revolution, where everybody with eyeglasses was shot, and anybody who was thought to be smart or have knowledge was killed. And then go back and look at what the Germans were up to, and so you know, really humanity has been doing this for a long, long time, and one can imagine there were some pretty sick periods in humanity's history where we decided we were going to erase something we didn't like, right?
 
 [01:27:57] Richard L. Thompson:  
-Yes, indeed.
-
-I mean, that's one factor as to how knowledge could get destroyed. One is also reminded of the burning of the library in Alexandria.
+Yes, indeed. I mean, that's one factor as to how knowledge could get destroyed. One is also reminded of the burning of the library in Alexandria.
 
 [01:28:07] Art Bell:  
 Sure.
@@ -1861,9 +1859,7 @@ Yeah, yeah, very hot. And in actual fact, it's still hot now down here in Victor
 I'm afraid we're all going to see a lot more violent weather with the heat, both in the ocean and in the air, increasing. That's a lot of energy. You might think of a couple of degrees, 2 or 3 degrees, as not much, but baby, that's a lot of energy when you're talking about storms forming.
 
 [02:23:56] Caller 10:  
-Well, CSIRO was saying that they're predicting that by the year 2050 it'll go up another degree.
-
-So I think we're in a lot of trouble.
+Well, CSIRO was saying that they're predicting that by the year 2050 it'll go up another degree. So I think we're in a lot of trouble.
 
 [02:24:08] Art Bell:  
 I do too. I do too. Thank you very much, my friend. That's from down under Australia. If you want to give us a call on the international line, wherever you are, when I have a guest on, let me give you a little clue. When I have a guest on, I'm using the international line for the guest, so international callers can't get through. But when we're in open lines, you can get through. So wherever you are in the world, give it a shot. The number is 800-893-0903. That's 800-893-0903.
