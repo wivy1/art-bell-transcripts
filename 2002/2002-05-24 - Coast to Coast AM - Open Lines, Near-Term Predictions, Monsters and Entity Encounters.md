@@ -1825,13 +1825,37 @@ Is that me?
 That would be you. Yes.
 
 [01:54:09] Caller 18:  
-Okay. Hi. Hi. Yes. Good morning, everybody. Hi. Okay. This happened in Sedona, Arizona. An interesting, very interesting place, dear to my heart. Okay. A friend and I were walking towards the creek, and we were just in a real mellow state of mood, and walked up and about waist high below us, because we were kind of up on a ridge. We looked down and we saw something that neither of us could focus on because the brain would not compute what we were seeing. It wasn't like looking at a glass or a, you know something that yeah,
+Oh, okay. Hi.
+
+[01:54:10] Art Bell:  
+Hi. Yes, good morning.
+
+[01:54:11] Caller 18:  
+Good morning, everybody.
+
+[01:54:12] Art Bell:  
+Hi.
+
+[01:54:12] Caller 18:  
+Okay. This happened in Sedona, Arizona. An interesting, very interesting place, dear to my heart. Okay. A friend and I were walking towards the creek, and we were just in a real mellow state of mood, and walked up and about waist high below us, because we were kind of up on a ridge.
+
+[01:54:35] Art Bell:  
+Mm-hmm.
+
+[01:54:35] Caller 18:  
+We looked down and we saw something that neither of us could focus on because the brain would not compute what we were seeing. It wasn't like looking at a glass or a, you know, something that you're-
 
 [01:54:46] Art Bell:  
-It is very interesting. If your eyes see something that your brain doesn't recognize at all, that it has no reference for, it's like you just your brain can't assimilate it. It doesn't put a name to it.
+Yeah, it is very interesting. If your eyes see something that your brain doesn't recognize at all, that it has no reference for, it's like you just your brain can't assimilate it. It doesn't put a name to it, or-
 
 [01:54:59] Caller 18:  
-Right on. Yeah, it's almost like looking. You know, like how a bird will look at you or something, and they kind of tilt their head back and forth and eyes wide.
+Right on.
+
+[01:55:00] Art Bell:  
+Yeah.
+
+[01:55:00] Caller 18:  
+It's almost like looking. You know, like how a bird will look at you or something, and they kind of tilt their head back and forth and eyes wide.
 
 [01:55:07] Art Bell:  
 Yeah, that's right.

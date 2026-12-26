@@ -1181,13 +1181,31 @@ All right, Officer. Thank you. I'll tell you what we'll do. I'll tell you what w
 All right, back now to my guest, Chris Conrad. Chris, a gazillion people here want to talk to you, so let us proceed. Wildcard line, you're on the air with Chris Conrad, who is about to tell us in a moment about his book. Hello there.
 
 [02:01:35] Caller 10:  
-All right. Hi. Hi. How you doing? Fine. Why don't we look at the big picture, Art? About you know, that smoking pot isn't even nothing to really even do with it. Well, what about all the other uses it has?
+Art?
+
+[02:01:36] Art Bell:  
+Hi.
+
+[02:01:36] Caller 10:  
+Hi. How are you doing?
+
+[02:01:37] Art Bell:  
+Fine.
+
+[02:01:38] Caller 10:  
+Why don't we look at the big picture, Art? About you know, that smoking pot isn't even nothing to really even do with it. Well, what about all the other uses it has?
 
 [02:01:48] Art Bell:  
 Well, we've been talking about that.
 
 [02:01:49] Caller 10:  
-You know, I mean, if they legalize just the hemp part, the commercial use of it, it would mess up the whole economy. You know, Dow Jones, all you know, all that.
+You know, I mean, if they legalize just the hemp part, the commercial use of it-
+
+[02:01:54] Art Bell:  
+Mm-hmm.
+
+[02:01:55] Caller 10:  
+It would mess up the whole economy. You know, Dow Jones, all you know, all that.
 
 [02:02:01] Art Bell:  
 Well, all right, that's a good question, Chris. What about that? The impact on our economy? Forget the marijuana part of it, but just the industrial use part of it. What would that do to our economy and to existing corporations?

@@ -2126,10 +2126,16 @@ You're quite correct, or at least none that we are aware of.
 I mean, they mentioned something about a flimsy wall being built along some of the areas where a lot of drug traffic is coming up. But who's to say that all those bales that are coming across the border are simply drugs and not components to nuclear devices?
 
 [02:09:23] Art Bell:  
-You're exactly right. All of that is possible, and all of these are contemporary worries that are real ones. And there's a lot of indication that, of late, the Russian security of nuclear devices is woefully lacking. And if you think that the retargeting into the ocean, I believe they said, of both our strategic weaponry and theirs, means very much, then I've got, you know, I've got a bridge for you, and I'll even sell you the river running under it. It's baloney. I mean, the retargeting can be done in minutes. So as long as they exist, the danger remains. West of the Rockies, you're on the air. Hello. Hello.
+You're exactly right. All of that is possible, and all of these are contemporary worries that are real ones. And there's a lot of indication that, of late, the Russian security of nuclear devices is woefully lacking. And if you think that the retargeting into the ocean, I believe they said, of both our strategic weaponry and theirs, means very much, then I've got, you know, I've got a bridge for you, and I'll even sell you the river running under it. It's baloney. I mean, the retargeting can be done in minutes. So as long as they exist, the danger remains. West of the Rockies, you're on the air. Hello.
 
-[02:10:15] Caller 43:  
-Hello. Yes, Art Bell show.
+[02:10:14] Caller 43:  
+Hello?
+
+[02:10:15] Art Bell:  
+Hello.
+
+[02:10:16] Caller 43:  
+Yeah, is this the Art Bell show?
 
 [02:10:18] Art Bell:  
 Good guess.
@@ -2141,16 +2147,16 @@ Yeah. Hello.
 You having a problem there, sir?
 
 [02:10:27] Caller 43:  
-Art Bell.
+Is this Art Bell?
 
 [02:10:28] Art Bell:  
 Ah yes.
 
 [02:10:29] Caller 43:  
-Yes. Yeah. Is really Art Bell? All right. Hello. Hello.
+Yeah. Is this really Art Bell? All right. Hello. Hello.
 
 [02:10:45] Art Bell:  
-Are you going to actually do something, or are you just going to listen to radio and keep saying hello? Is this really Art Bell?
+Are you going to actually do something, or are you just going to listen to your radio and keep saying "Hello, is this really Art Bell?"
 
 [02:10:51] Caller 43:  
 I'm sorry. I wanted to talk to you about. Oh, you know all the new technology about like about the clean energy and water engines and all that?

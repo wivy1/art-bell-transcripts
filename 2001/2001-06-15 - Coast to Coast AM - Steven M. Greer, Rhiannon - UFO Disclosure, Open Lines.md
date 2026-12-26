@@ -2456,10 +2456,28 @@ Alrighty.
 All right. Thank you very much. That was some show, wasn't it? East of the Rockies, you're on the air. Hello.
 
 [02:58:43] Caller 26:  
-Yes. Hi, Art. Hi. Hi. Yeah. I was just wondering, if you could ever, if you ever think about doing a show about a particular subject that has great interest for a lot of people, it's on the superhuman powers of the more advanced and developed yogis.
+Yes. Hi, Art.
+
+[02:58:44] Art Bell:  
+Hi.
+
+[02:58:44] Caller 26:  
+Hi. Yeah. I was just wondering, if you could ever, if you ever think about doing a show about a particular subject that has great interest for a lot of people, it's on the superhuman powers of the more advanced and developed yogis.
 
 [02:59:00] Art Bell:  
-Oh well, actually, we have done a number of shows on that, and what they do, of course, is real, documented, and. I mean, you're absolutely right. They, right. They, I've seen it myself. I've seen videotapes, and I've seen television shows about it. And there was no question about what was going on. Period. They can control all kinds of things, like their heart rate, all kinds of things.
+Oh well, actually, we have done a number of shows on that, and-
+
+[02:59:05] Caller 26:  
+Oh, I didn't hear-
+
+[02:59:05] Art Bell:  
+What they do, of course, is real, documented, and-
+
+[02:59:12] Caller 26:  
+Right. Well-
+
+[02:59:12] Art Bell:  
+I mean, you're absolutely right. They- I've seen it myself. I've seen videotapes, and I've seen television shows about it. And there was no question about what was going on. Period. They can control all kinds of things, like their heart rate, all kinds of things.
 
 [02:59:30] Caller 26:  
 Well, to take it a step further, there are many that are supposed to. I'm talking about the very advanced, enlightened ones, and they've been associated with. This is going to sound a little way out, but it really isn't if you look into it deeply. Flying, they can actually, you know, lift off the ground. But it's associated with enlightenment and the science of enlightenment.

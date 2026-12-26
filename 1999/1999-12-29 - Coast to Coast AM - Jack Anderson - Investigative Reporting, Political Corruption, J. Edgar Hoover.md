@@ -1917,7 +1917,19 @@ Have you ever told anybody else you believe this?
 No, I don't think so. I, you brought it up when you brought up the millennium. I just, it's just the time of year that the time in our universe when things are going to happen. I believe.
 
 [02:36:08] Art Bell:  
-Why do I agree with you? East of the Rockies, you're on the air with Jack Anderson and Art Bell. Hi. Hello. Hello. That's you. Yes. Where are you? Where are you calling from?
+Why do I agree with you? East of the Rockies, you're on the air with Jack Anderson and Art Bell. Hi. Hello.
+
+[02:36:16] Caller 6 (Paul):  
+East? Hello?
+
+[02:36:18] Art Bell:  
+That's you. Yes. Where are you?
+
+[02:36:18] Jack Anderson:  
+Oh.
+
+[02:36:19] Art Bell:  
+Where are you calling from?
 
 [02:36:19] Caller 6 (Paul):  
 Art, I'm calling from Oklahoma City.
@@ -1925,13 +1937,25 @@ Art, I'm calling from Oklahoma City.
 [02:36:21] Art Bell:  
 Okay.
 
+[02:36:21] Jack Anderson:  
+Ah.
+
 [02:36:21] Caller 6 (Paul):  
-This is Paul. And I told you one question, but could I ask him a question about the Murrah building and the Murrah building bombing?
+This is Paul. And I told you one question, but could I ask him a question about the Murrah building?
+
+[02:36:28] Art Bell:  
+In, uh-
+
+[02:36:28] Caller 6 (Paul):  
+The Murrah building bombing?
 
 [02:36:29] Art Bell:  
 Yes.
 
-[02:36:29] Caller 6 (Paul):  
+[02:36:30] Jack Anderson:  
+Yeah.
+
+[02:36:30] Caller 6 (Paul):  
 I'd like to also ask him something about that.
 
 [02:36:33] Art Bell:  

@@ -1353,7 +1353,28 @@ Absolutely, I am in total agreement, Art.
 Okay, let's go west of the Rockies to Garth in Seattle.
 
 [02:30:06] Caller 17 (Garth):  
-Hi, Art. Hello, Doctor Baumann? Hello. Hi. Hi. My question concerning light and basically time slowing down. Of course, you get the speed of light and stopping altogether at the speed of light. If you extrapolate on that, I think if you go faster than light, time would reverse itself. And if so, if you're getting older sublight, you would get younger faster than light. And maybe that's why the government maybe doesn't say anything about faster-than-light travel or vehicles capable of that. I was wondering what you thought if, if like I'll use Chuck Yeager breaking the sound barrier as an analogy. You can't travel at the speed of sound because your atoms would rattle apart. But once you break it and get beyond it, then everything smooths out.
+Hi, Art. Hello, Doctor Baumann?
+
+[02:30:07] T. Lee Baumann:  
+Hello.
+
+[02:30:08] Art Bell:  
+Hi.
+
+[02:30:08] Caller 17 (Garth):  
+Hi. My question concerning light and basically time slowing down the closer you get to speed of light and stopping altogether at the speed of light. If you extrapolate on that, I think if you go faster than light, time would reverse itself. And if you- So if you're getting older sublight, you would get younger faster than light. And maybe that's why the government maybe doesn't say anything about faster-than-light travel or vehicles capable of that. I was wondering-
+
+[02:30:41] T. Lee Baumann:  
+W-
+
+[02:30:42] Caller 17 (Garth):  
+What you thought if, if like I'll use Chuck Yeager breaking the sound barrier as an analogy. You can't travel at the speed of sound because your atoms would rattle apart. But once-
+
+[02:30:52] T. Lee Baumann:  
+W-
+
+[02:30:52] Caller 17 (Garth):  
+You break it and get beyond it, then everything smooths out.
 
 [02:30:55] T. Lee Baumann:  
 Yes. Well, actually, physicists, the majority feel that it is impossible to go faster than the speed of light. However, there are a few that believe that particles known as tachyons exist, which do travel faster than the speed of light. So it really depends on which side of the line that you're on as to whether time reversal is possible.

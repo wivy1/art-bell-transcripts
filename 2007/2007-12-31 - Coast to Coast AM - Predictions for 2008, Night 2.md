@@ -1271,7 +1271,19 @@ I got prediction that you'll be known by a new name.
 Okay, I'll be known by a new name. Guess that's it. Well, I'm not going to record that. I've always been known by the same name, and that will not change. West of the Rockies, you're on the air. Hello.
 
 [01:02:40] Caller 26:  
-Hello. Hi. Yes. Yes, it's Art Bell?
+Hello.
+
+[01:02:41] Art Bell:  
+Hi.
+
+[01:02:42] Caller 26:  
+Yes. Is-
+
+[01:02:43] Art Bell:  
+Yes.
+
+[01:02:44] Caller 26:  
+This Art Bell?
 
 [01:02:45] Art Bell:  
 It is.
