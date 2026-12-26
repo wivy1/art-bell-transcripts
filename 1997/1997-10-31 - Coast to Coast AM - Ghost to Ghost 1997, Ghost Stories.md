@@ -3,7 +3,7 @@
 **Host:** Art Bell  
 **Topics:** Ghost to Ghost 1997, Ghost Stories  
 
-[00:00:00] Ross Mitchell (recording):  
+[00:00:00] Unknown Speaker 1 (recording):  
 You are listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll-free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [00:01:27] Art Bell:  
@@ -136,7 +136,7 @@ And it's all right. I got so many stories from being down here, but this one-thi
 That's what we want-the very best story you've got. And it sounds like that's what's just ahead. As we do every year, this is Ghost to Ghost AM.
 
 [00:29:31] Ross Mitchell (recording):  
-Ghost AM with Art Bell. International callers may reach Art in the Kingdom of Nye by first dialing their access number to the USA, then 800-893-0903, 800-893-0903, and you may fax Art by calling area code 702-727-8499. That's area code 702-727-8499. Please limit faxes to one or two pages. Now again, here is Art Bell.
+You're hearing Ghost to Ghost AM with Art Bell. International callers may reach Art in the Kingdom of Nye by first dialing their access number to the USA, then 1-800-893-0903, 1-800-893-0903, and you may fax Art by calling area code 702-727-8499. That's area code 702-727-8499. Please limit faxes to one or two pages. Now again, here is Art Bell.
 
 [00:30:05] Art Bell:  
 Once again, here I am. Good morning, everybody. Ghost stories again tonight. Ghost to Ghost AM in extended overtime. We'll get back to it in a moment.
@@ -519,13 +519,13 @@ All right. I thank you for the call. I don't. I'm not as sure of that. I. I have
 [00:54:58] Heather Fraley:  
 USA Radio Network News. This is Heather Fraley. UN weapons chief Richard Butler announced plans to resume the inspections in Iraq Friday. Earlier in the week, Iraq had ordered the Americans on the team to leave the country within a week. Iraqi ambassador to the UN, Nizar Hamdoon, was asked how the country would handle American weapons inspectors.
 
-[00:55:20] Nizar Hamdoon:  
-I think they would have to leave. I mean that's an international practice that every state would have to abide by. If a foreigner is not accepted to stay in any sovereign state. That state has the sovereign right
+[00:55:20] Nizar Hamdoon (recording):  
+I think they would have to leave. I mean that's an international practice that every state would have to abide by. If a foreigner is not accepted to stay in any sovereign state, that state has the sovereign right to expel them.
 
 [00:55:37] Heather Fraley:  
-To expel them. The team is responsible for neutralizing Iraq's weapons of mass destruction and inspecting suspicious areas. Louise Woodward, a teenage British nanny, was convicted Friday of murdering the eight-month-old boy in her care. Dr. Michael Baden, who was called as an expert witness, told CNN's Larry King Live he thinks the jury was wrong.
+The team is responsible for neutralizing Iraq's weapons of mass destruction and inspecting suspicious areas. Louise Woodward, a teenage British nanny, was convicted Friday of murdering the eight-month-old boy in her care. Dr. Michael Baden, who was called as an expert witness, told CNN's Larry King Live he thinks the jury was wrong.
 
-[00:55:58] Michael Baden:  
+[00:55:58] Michael Baden (recording):  
 Sometimes innocent people are convicted, and this is an example where the autopsy and medical evidence clearly is inconsistent with the jury finding.
 
 [00:56:09] Heather Fraley:  
@@ -537,14 +537,14 @@ Another memo has surfaced showing President Clinton wanted to share a taxpayer-f
 [00:58:07] Heather Fraley:  
 Following a roller coaster ride on Wall Street this week, the Dow ended on an upbeat note Friday. The Dow Jones gained 60 points to close at 7442, coming back from a 125 point drop Thursday. For the week, the Dow lost 3.6%. You're listening to USA Radio News. The small town of Carlisle, Iowa, has been keeping a secret for quite a while, but now the news is out. Local mom Bobbi McCaughey is expecting to give birth to seven babies. Medical director of the Children's Hospital in Des Moines, Dr. David Alexander, was asked how his facility will handle the task.
 
-[00:59:16] David Alexander:  
+[00:59:16] David Alexander (recording):  
 The babies will be delivered in one area, and will probably have their initial stabilization in an area adjacent to it, in order to minimize the number of people in any given area.
 
 [00:59:29] Heather Fraley:  
 Septuplets haven't been born in the United States for 12 years. Scientists have voted to keep saccharin on the list of substances likely to cause cancer. The subcommittee of the National Toxicology Program's Board of Scientific Counselors decided saccharin should remain on the government's list. The Calorie Control Council and Diet Group expressed disappointment in the decision. This is Heather Fraley on the USA Network.
 
-[01:00:00] Ross Mitchell:  
-Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll-free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
+[01:00:06] Unknown Speaker 1 (recording):  
+You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll-free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [01:01:27] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. That's 1-800-825-5033. From west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255. That's 1-800-618-8255. First-time callers, dial Art at area code 702-727-1222. 702-727-1222. This is Coast to Coast AM with Art Bell. Now again, here's Art.
@@ -822,8 +822,8 @@ Okay, she took care of her sister, her niece, and come over. And her niece only 
 [01:23:24] Art Bell:  
 Yet another haunted house. I guess the party was canceled. Oh boy! Ghost stories from the high desert. This is Ghost to Ghost AM.
 
-[01:29:44] Ross Mitchell:  
-Taking your calls on the wildcard line at area code 702-727-1295. That's area code 702-727-1295. First-time callers may reach Art at area code 702-727-1222, 702-727-1222. This is Coast to Coast AM with Art Bell.
+[01:29:44] Ross Mitchell (recording):  
+Art Bell is taking your calls on the wildcard line at area code 702-727-1295. That's area code 702-727-1295. First-time callers may reach Art at area code 702-727-1222, 702-727-1222. This is Coast to Coast AM with Art Bell.
 
 [01:30:09] Art Bell:  
 It is good morning. We are telling ghost stories this night as Coast to Coast AM continues in overtime because of the way Halloween is arrayed on a Friday going into a Saturday. It was absolutely irresistible. All right, back to the phones we go, and the ghost stories continue. First-time caller line, you're on the air. Good morning.
@@ -1141,21 +1141,21 @@ Yes, it was. Yes, it was a an old man. An old man, and his neck was stretched ou
 All right. Well, I find that as hard to believe. There's a guy who went to sleep with the something or another in his water bed, grabbing his ankle. If I saw a man's head stretched out, old man's head stretched out in front of me, hanging in midair. I'm out of there. From the high desert, this is Ghost to Ghost AM.
 
 [01:55:01] Heather Fraley:  
-Radio Network News. This is Heather Fraley. A teenage British au pair was sentenced to life in prison Friday in Massachusetts. 19-year-old Louise Woodward was convicted of murdering eight-month-old Matthew Eappen in February. Attorney F. Lee Bailey told CNN's Larry King Live he thinks the verdict should be thrown out by the judge after a defense motion is presented Tuesday.
+USA Radio Network News. This is Heather Fraley. A teenage British au pair was sentenced to life in prison Friday in Massachusetts. 19-year-old Louise Woodward was convicted of murdering eight-month-old Matthew Eappen in February. Attorney F. Lee Bailey told CNN's Larry King Live he thinks the verdict should be thrown out by the judge after a defense motion is presented Tuesday.
 
-[01:55:23] F. Lee Bailey:  
-This is a blight on Massachusetts justice, and we're being held up to ridicule in the country that taught us what justice
+[01:55:23] F. Lee Bailey (recording):  
+This is a blight on Massachusetts justice, and we're being held up to ridicule in the country that taught us what justice is.
 
 [01:55:31] Heather Fraley:  
-Woodward's conviction stands, she'll be eligible for parole in 15 years. Chinese President Jiang Zemin traveled to New York Friday with the end of his U.S. visit nearing. He received less of a welcome as Governor George Pataki and New York City Mayor Rudy Giuliani snubbed his visit. George Washington University professor David Shambaugh says Jiang's historic trip has been uncharacteristic of a Chinese leader.
+If Woodward's conviction stands, she'll be eligible for parole in 15 years. Chinese President Jiang Zemin traveled to New York Friday with the end of his U.S. visit nearing. He received less of a welcome as Governor George Pataki and New York City Mayor Rudy Giuliani snubbed his visit. George Washington University professor David Shambaugh says Jiang's historic trip has been uncharacteristic of a Chinese leader.
 
-[01:55:55] David Shambaugh:  
+[01:55:55] David Shambaugh (recording):  
 He has appeared spontaneous. He's taken questions from the press. He's met with American people. He's done things he's never done before, and he's gambled in doing so.
 
 [01:56:05] Heather Fraley:  
 On Friday, Jiang rang the opening bell of the New York Stock Exchange. On Wall Street this week, it was the busiest week for stock trading in history, with 3.99 billion shares changing hands. The hectic week ended on an upbeat note. The Dow Jones average gained 60 points to close the week at 7442. This is USA Radio News. UN weapons inspectors in Iraq will resume their activities Monday after a brief suspension earlier this week. Baghdad ordered the expulsion of U.S. members of the inspection team, but they'll be returning to work as well. Former French Middle East ambassador Eric Rouleau says Saddam Hussein has no problem challenging the U.S.
 
-[01:57:49] Eric Rouleau:  
+[01:57:49] Eric Rouleau (recording):  
 I think he has reached the conclusion, which was not difficult to reach, as a matter of fact, that the UNSCOM, the United Nations Commission, will never end its inquiry in Iraq, and that the Americans will prevent any lifting of the sanctions. So he thinks he has nothing to lose.
 
 [01:58:08] Heather Fraley:  
@@ -1167,11 +1167,11 @@ The 1,000 delegates attending this convention face a number of challenges. Chief
 [01:59:36] Heather Fraley:  
 The Texas separatist leader who held off police for seven days earlier this year in a mountain hideout was convicted Friday on charges of organized criminal activity. A jury in Alpine, Texas, found Richard McLaren and his lieutenant Robert White Eagle Otto guilty at the end of a five-day trial. This is Heather Fraley on the USA Network.
 
-[02:00:05] Ross Mitchell:  
-Listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll-free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio
+[02:00:05] Unknown Speaker 1 (recording):  
+You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll-free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [02:02:06] Ross Mitchell (recording):  
-Ghost to Ghost AM with Art Bell. International callers may reach Art in the Kingdom of Nye by first dialing their access number to the USA, 800-893-0903, 800-893-0903, and you may fax Art by calling area code 702-727-8499. That's area code 702-727-8499. Please limit faxes to one or two pages. Now, again, here is Art Bell.
+You're hearing Ghost to Ghost AM with Art Bell. International callers may reach Art in the Kingdom of Nye by first dialing their access number to the USA, then 1-800-893-0903, 1-800-893-0903, and you may fax Art by calling area code 702-727-8499. That's area code 702-727-8499. Please limit faxes to one or two pages. Now, again, here is Art Bell.
 
 [02:02:41] Art Bell:  
 Once again, here I am. Good morning. Yes, the tradition continues into the night dark hours as we tell ghost stories, and there seem to be plenty of them out there. As I told the earlier audience, one might easily dismiss any single story or laugh it off or chuckle it off with a nervous little laugh. But collectively, just keep listening. All right. Now back to our lines. I do have one thing that I feel I should read you. I have received, you know, over the last couple of days, countless communications from police officers and those kinds of people, and most of them beg me not to read them on the air because they would be identified. Here's one who will allow me at least to read it. It reads, "Dear Art, I thought I'd take a second to send you a fax concerning several ghost sightings in our area. I am a border patrol agent who wishes to remain nameless, of course, as my career might be adversely affected. During the past few years, we've had the misfortune of losing two of our agents in the line of duty. In both circumstances, they died by falling off cliffs in our area here in San Diego. In these same locations, several illegal aliens have also died trying to enter the U.S. One night, I was working in the same area where one of our agents died. It was during the middle of the night. A thick fog was beginning to cover the valley floor and moved toward my location. When the fog came and surrounded my area, a feeling of dread came over me, and I began to get very uneasy. As I was preparing to leave the area, I saw what I can only describe as several shadowy figures running through the fog, being trailed by another about 25 yards behind it, I immediately called to other officers to see if anyone was pursuing these aliens. I didn't get any answer, so I moved toward the area where I had seen these figures and began to check the area for the presence of aliens. I knew they couldn't have gone far as there were cliffs on three sides of me, and I was covering the only direction out. I searched the ground, found the tracks, and followed them to the edge of the cliff. The footprints stopped at the edge, and not seeing any others in any other direction, I proceeded to the bottom of the canyon, expecting to find the worst. After I went to the bottom, I couldn't find any sign or presence of anyone. I believe what I saw was the spiritual remnants of those lost souls. I know that this is probably the case, as others have told me they've seen similar things. Thanks for your time, and please don't use my name on the radio. Okay, I shall not. Though you did give it to me, so there you are. Another case of apparently this endless tape loop business as it regards spirits. You can easily imagine that border agents or aliens who had literally run off a cliff would experience a quick, violent, horrible death, and that somehow that death would be repeated endlessly in this horrid little tape loop that appears to accompany some spirit presence. Quite a story, and one of just many that I get from law enforcement. First time caller line, you're on the air. Good morning.
@@ -1458,8 +1458,8 @@ I will get them to you.
 [02:23:30] Art Bell:  
 All right, then you get a paper and a pencil, and after the break, I'll give my address. Okay. Okay. Thanks for the call. A face in the furnace. We'll be right back. Me, Art Bell, and you can hear my show, Coast to Coast. Join me as we explore the world and the universe around us, from the terrestrial to the extraterrestrial. Coast to Coast is the only show you don't want to miss. Delve into some intriguing subjects with me, Art Bell. I'm Art Bell. I just happened to be in the neighborhood, so I dropped by to extend a special invitation for you to join me Sunday for Dreamland. It should be a great show. My guest will be Dr. Eldon Taylor. The topic: Subliminal Perception. Don't miss Sunday Dreamland, right here on everybody's favorite radio station.
 
-[02:30:00] Ross Mitchell:  
-The Kingdom of Nye with Art Bell.
+[02:29:47] Ross Mitchell (recording):  
+Art Bell is taking your calls on the wildcard line at area code 702-727-1295. That's 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [02:30:06] Art Bell:  
 Anybody out there ever try to make a deal with the devil? I've already talked to several. I wouldn't do that. Consummation is immediately, almost immediately apparent. It's a done deal. A little earlier, I asked the general audience a couple of callers, but the general audience, what would you do if you, in effect, woke up one morning, dead, single, married, wouldn't matter. Family nearby, not, wouldn't matter. You wake up, you get up, and you realize as the day wears on. Nobody can see you. You're not part of what's happening anymore. Only you're still there. You're dead, but you're here on Earth. What would you do? It's a very, very intriguing question that leads to all kinds of conclusions about what you hear when you hear ghost stories. Well, here's another answer. All right, I would look for one of those pretty teenage girls, preferably Scandinavian or Hawaiian, and just kind of hang around with her, and perhaps on occasion give her the impression that she has supernatural powers. Boy! West of the Rockies, you're on the air. Good morning.
@@ -1788,29 +1788,29 @@ The usher had supposedly died in the building, and he'd either fallen off or bee
 [02:51:14] Art Bell:  
 I see. And so there we have yet again, folks, another repeating tape loop type entity presence. How can you listen to all of this and doubt? Do you think we remain? Do you think we come back again and again and again?
 
-[02:54:46] Heather Fraley:  
-Radio Network News. This is Heather Fraley. Iraq says it will not bow to U.S. pressure against Baghdad's decision not to allow Americans to take part in U.N. arms inspection activities in the country. The U.N. team suspended operations earlier this week after Iraq's demands. Friday, arms inspector Richard Butler said negotiations over the weekend will attempt to resolve the situation.
+[02:55:01] Heather Fraley:  
+USA Radio Network News. This is Heather Fraley. Iraq says it will not bow to U.S. pressure against Baghdad's decision not to allow Americans to take part in U.N. arms inspection activities in the country. The U.N. team suspended operations earlier this week after Iraq's demands. Friday, arms inspector Richard Butler said negotiations over the weekend will attempt to resolve the situation.
 
-[02:55:25] Richard Butler:  
+[02:55:25] Richard Butler (recording):  
 The weekend will see the beginning of the full range of diplomatic activity at all levels and from any interested participants to try to deal with some of the larger problems that have been raised by Iraq's policy decision of 29 October.
 
 [02:55:41] Heather Fraley:  
 The United States has not ruled out military action against Iraq, officials said Thursday. That Baghdad had made a mistake by turning away members of the weapons inspection team. Chinese President Jiang Zemin visited the capitalist heart of the United States Friday, ringing the opening bell on Wall Street. Jiang is trying to steer his communist country of 1.2 billion people through difficult economic reforms. The communist leader was snubbed by New York's top political leaders protesting China's human rights record. A British au pair convicted of murdering an eight-month-old baby was sentenced to life in prison Friday. Medical experts testified during the trial, though, that the baby's injuries, said to have caused his death, were likely to have been sustained two weeks prior to his death. This is USA News. The chairman of the U.S. Senate committee investigating campaign fundraising abuses suspended public hearings Friday. Senator Fred Thompson says he's proud of the role the hearings have played in the investigation of campaign finance.
 
-[02:57:42] Fred Thompson:  
+[02:57:42] Fred Thompson (recording):  
 We know that there was a plan. It involved high levels of the Chinese government to affect our electoral process, and we know that it started out as a counter-espionage investigation and is now a criminal investigation. That's pretty significant to me.
 
 [02:57:56] Heather Fraley:  
 Thompson's investigation will continue up to the cutoff date, and he's reserved the right to call further hearings in November or December if there are any new developments. Federal officials say diabetes is at a record high in the United States. About 7.5 million men and 8.1 million women had diabetes this year, and about a third of those are undiagnosed. Many say a change in lifestyle and diet may prevent further development of the disease. You're listening to USA News. Scientists have voted to keep saccharin on a list of cancer-causing substances. The move angered those who say the artificial sweetener is perfectly safe. But Michael Jacobson, executive director of the Center for Science in the Public Interest, had urged the panel to keep saccharin on the list.
 
-[02:59:16] Michael Jacobson:  
+[02:59:16] Michael Jacobson (recording):  
 The closeness of the vote indicated that this is not a clear-cut case. The evidence is certainly not overwhelming on either side, but I think there's plenty of evidence from studies of humans and studies on animals to warrant saccharin being called a carcinogen, a cancer-causing chemical.
 
 [02:59:38] Heather Fraley:  
 The subcommittee of the National Toxicology Program's Board of Scientific Counselors voted four to three to keep saccharin on the government's list. Under fire for opposing a global landmine ban, the U.S. has announced a plan to raise up to $1 billion annually to clear landmines. This is Heather Fraley on the USA Radio Network.
 
-[03:00:09] Ross Mitchell:  
-To Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll-free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
+[03:00:09] Unknown Speaker 1 (recording):  
+You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll-free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [03:01:29] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from east of the Rockies. Dial 1-800-825-5033. That's 1-800-825-5033. From west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255. That's 1-800-618-8255. First-time callers, dial Art at area code 702-727-1222. 702-727-1222. This is Coast to Coast AM with Art Bell. Now again, here's Art.
@@ -2067,10 +2067,10 @@ During the break, all right, fine. I'm going to leave you right there, and I kee
 [03:22:51] Art Bell:  
 It's pretty easy on the ears. Good morning.
 
-[03:29:15] Ross Mitchell:  
-Art Bell is taking your calls on the Wildcard Line at area code 702-727-1295. That's area code 702-727-1295. First-time callers may reach Art at area code 702-727-1222. 702-727-12- Coast to Coast AM with Art Bell.
+[03:29:39] Ross Mitchell (recording):  
+Art Bell is taking your calls on the Wildcard Line at area code 702-727-1295. That's area code 702-727-1295. First-time callers may reach Art at area code 702-727-1222. 702-727-1222. This is Coast to Coast AM with Art Bell.
 
-[03:30:05] Art Bell:  
+[03:31:48] Art Bell:  
 You are back on the air, sir.
 
 [03:31:51] Caller 24:  
@@ -2418,19 +2418,19 @@ Hold it right there.
 [03:54:58] Heather Fraley:  
 USA Radio Network News. This is Heather Fraley. 19-year-old Louise Woodward was convicted Friday of murdering eight-month-old Matthew Eappen. Woodward is a British au pair, which is different from a nanny. Sheilagh Roth is the executive director of the English Nanny and Governess School in Chagrin Falls, Ohio. She says there's a big difference between the two occupations.
 
-[03:55:22] Sheilagh Roth:  
-If a mother is working, it is so important to children that they don't have caregivers changing in their lives. When this happens, they don't bond with the caregiver. They have been hurt so many times that they seem to go into a shell, and they don't want to be affectionate with anybody.
+[03:55:22] Sheilagh Roth (recording):  
+If a mother is working, it is so important to children that they don't have caregivers changing and changing in their lives. When this happens, they don't bond with the caregiver. They have been hurt so many times that they seem to go into a shell, and they don't want to be affectionate with anybody.
 
 [03:55:36] Heather Fraley:  
-Defense lawyers will begin to pursue all avenues of appeal Tuesday, when the judges schedule to hear motions. If the sentence is upheld, Woodward would spend 15 years in a Massachusetts prison before she's eligible for parole. Public hearings into campaign financing have been suspended in the Senate. Chairman of the hearings, Senator Fred Thompson, says the deadline of December 31st has become a roadblock.
+Defense lawyers will begin to pursue all avenues of appeal Tuesday, when the judge is scheduled to hear motions. If the sentence is upheld, Woodward would spend 15 years in a Massachusetts prison before she's eligible for parole. Public hearings into campaign financing have been suspended in the Senate. Chairman of the hearings, Senator Fred Thompson, says the deadline of December 31st has become a roadblock.
 
-[03:55:59] Fred Thompson:  
+[03:55:59] Fred Thompson (recording):  
 I am disappointed that we will not be able to lift the restriction of the cutoff date when it was imposed on us last year. I said it was a mistake.
 
 [03:56:11] Heather Fraley:  
 Thompson said there was no way he could secure the 60 votes needed in the Senate to extend the investigation, he did reserve the right to call further hearings and live new developments in December or November. You're listening to USA Radio News. U.N. inspections of Iraqi weapons of mass destruction will resume next week. On Wednesday, Baghdad gave U.S. members of the team one week to get out of the country, but U.S. ambassador to the U.N. Bill Richardson put pressure on Iraq to allow American inspectors full access to weapons.
 
-[03:57:46] Bill Richardson:  
+[03:57:46] Bill Richardson (recording):  
 The ball is in the Iraqi court. It would be a very serious violation. They have already proceeded with many serious non-compliance violations.
 
 [03:57:59] Heather Fraley:  
@@ -2442,11 +2442,11 @@ U.S. District Judge Susan Webber Wright made the ruling, saying the publicity su
 [03:59:36] Heather Fraley:  
 The FBI is investigating the possible criminal violations by California law enforcement agents who smeared pepper spray into the eyes of environmental protesters. The protesters had chained themselves together to protest the possible destruction of an old growth stand of redwood trees. This is Heather Fraley on the USA Radio Network.
 
-[04:00:07] Ross Mitchell:  
-To Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll-free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
+[04:00:07] Unknown Speaker 1 (recording):  
+You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll-free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [04:01:35] Ross Mitchell (recording):  
-Art Bell in the Kingdom of Nye, dial area code 702-727-8499. That's area code 702-727-8499. Please limit faxes to one or two pages. This is Coast to Coast AM with Art Bell.
+To fax Art Bell in the Kingdom of Nye, dial area code 702-727-8499. That's area code 702-727-8499. Please limit faxes to one or two pages. This is Coast to Coast AM with Art Bell.
 
 [04:01:53] Art Bell:  
 It is, and we are now going to go back, and we are going to hear the remains, so to speak, of the cremation of Sam McGee. A promise made is a promise that must be kept, and here was this fellow loading the remains of Sam McGee until finally, in the cold and the wind-whipped cold of the Alaska tundra, he found a location where he could cremate, as promised, the remains of Sam McGee, who was terrified of being cold even in death. And so I suggest we pick up the Sam McGee saga at about the crackling point, as he was being cremated. So pick it up there.
