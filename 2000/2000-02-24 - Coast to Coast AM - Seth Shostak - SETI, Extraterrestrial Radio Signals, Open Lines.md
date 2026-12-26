@@ -1241,13 +1241,13 @@ Well, it has not arrived now.
 Oh, really?
 
 [01:29:59] Seth Shostak:  
-No, because probably for political reasons, it was aimed at a star cluster called M thirteen. It happens to be a big ball of stars in our own galaxy, but M thirteen's roughly twenty one thousand light years away.
+No, because probably for political reasons, it was aimed at a star cluster called M thirteen. It happens to be a big ball of stars in our own galaxy, but M thirteen's roughly 21,000 light years away.
 
 [01:30:15] Art Bell:  
-Twenty one thousand light-years away.
+21,000 light-years away.
 
 [01:30:16] Seth Shostak:  
-You know, that's a heck of a distance. That's farther away. That's more miles than I have on my Honda. Let me put it that way. Twenty one thousand light years. Now that signal, of course, is it was broadcast in 1974. So what is that? That's twenty six light years away.
+You know, that's a heck of a distance. That's farther away. That's more miles than I have on my Honda. Let me put it that way. 21,000 light years. Now that signal, of course, is it was broadcast in 1974. So what is that? That's twenty six light years away.
 
 [01:30:28] Art Bell:  
 Oh no!

@@ -1041,7 +1041,7 @@ Well, in this particular area of Africa, I won't mention where. My my my friends
 Well, even the supposedly relatively safe part of Africa I was in required that I take anti-malarial medicine while before I got there, and while I was there, and for I think five days after I left.
 
 [01:40:24] Ronald Klatz:  
-That's right. There's over ten million deaths a year, and I think that's a low number. Maybe twenty million deaths a year due to mosquito-borne illnesses, mostly malaria. I mean, that's a huge number. I mean, think of that. That makes the mosquito the most deadly animal on planet Earth.
+That's right. There's over 10 million deaths a year, and I think that's a low number. Maybe 20 million deaths a year due to mosquito-borne illnesses, mostly malaria. I mean, that's a huge number. I mean, think of that. That makes the mosquito the most deadly animal on planet Earth.
 
 [01:40:44] Art Bell:  
 All right, let's turn our attention a little bit. You mentioned

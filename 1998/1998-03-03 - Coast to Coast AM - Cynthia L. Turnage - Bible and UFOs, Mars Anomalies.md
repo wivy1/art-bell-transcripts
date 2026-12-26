@@ -899,7 +899,7 @@ Right.
 That's a large amount of extraterrestrials that can't go back to heaven. They have no place else to go. I think they're on bases on the moon, Mars, and on Earth. I think they're in those secret underground tunnels and under the ocean. And the Bible even says that they're under the earth and under the sea. Now, how more explicit can we get?
 
 [00:43:36] Art Bell:  
-That's pretty explicit. In terms of numbers, there are six billion human beings plus.
+That's pretty explicit. In terms of numbers, there are 6 billion human beings plus.
 
 [00:43:44] Cynthia L. Turnage:  
 And their planet's a lot larger than ours, so there could be a lot of them. I mean, they're probably the majority of them are probably on the moon and Mars, but I do believe that there's probably a huge contingency of them.

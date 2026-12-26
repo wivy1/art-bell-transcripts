@@ -401,7 +401,7 @@ And gun ownership and shelter defense considerations are potentially politically
 [00:41:50] Art Bell:  
 All right. Well, a lot of people have joined us here at the top of the hour in large cities. You build shelters, right?
 
-Actual shelters, a big one. You've got a seven thousand foot shelter. That's more like a warehouse. That's gigantic. And right at the top of the hour, I said, "Look, if something awful happened - biological, even chemical, nuclear, whatever - earth changes. A lot of people know now, even more, that you've got a big shelter, lots of food, lots of other stuff. They're going to come. They're going to come knocking at your door. I remember an old Twilight Zone when people went down into the shelter. I'm sure you saw.
+Actual shelters, a big one. You've got a 7,000 foot shelter. That's more like a warehouse. That's gigantic. And right at the top of the hour, I said, "Look, if something awful happened - biological, even chemical, nuclear, whatever - earth changes. A lot of people know now, even more, that you've got a big shelter, lots of food, lots of other stuff. They're going to come. They're going to come knocking at your door. I remember an old Twilight Zone when people went down into the shelter. I'm sure you saw.
 
 [00:42:30] Philip Hoag:  
 I remember that.

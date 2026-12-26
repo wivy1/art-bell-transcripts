@@ -2311,7 +2311,7 @@ Right. Quickening.
 Right. Exactly. and
 
 [02:29:01] Art Bell:  
-Yeah, but the part you skip over when you say that is there are presently about six billion human beings on the planet, and before you get to the birth pangs, before you get to the birth part, there's going to be an awful lot of death.
+Yeah, but the part you skip over when you say that is there are presently about 6 billion human beings on the planet, and before you get to the birth pangs, before you get to the birth part, there's going to be an awful lot of death.
 
 [02:29:17] Stewart Best:  
 The birth-

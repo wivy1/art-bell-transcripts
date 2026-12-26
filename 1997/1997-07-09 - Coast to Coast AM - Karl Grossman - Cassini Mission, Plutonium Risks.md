@@ -131,7 +131,7 @@ Right.
 What exactly would that really withstand? What do we know?
 
 [00:24:02] Karl Grossman:  
-It wouldn't withstand much. It wouldn't withstand a serious flyby accident where the thing would be coming in at forty-two thousand miles an hour. The that that reentry scenario would, and again, NASA admits would break up the modules containing the plutonium and-
+It wouldn't withstand much. It wouldn't withstand a serious flyby accident where the thing would be coming in at 42,000 miles an hour. The that that reentry scenario would, and again, NASA admits would break up the modules containing the plutonium and-
 
 [00:24:24] Art Bell:  
 Oh, they do admit that.
@@ -212,7 +212,7 @@ Well, it went tumbling out of control. They think.
 Yes.
 
 [00:28:41] Art Bell:  
-Now, everything is dependent on those burns being accurate, because if they did a burn and suddenly it was headed for Earth, and they couldn't do another burn to correct it, what would we do about that? I mean, she'd be coming in at forty-two thousand miles an hour with all this plutonium, and what steps could they take to stop it?
+Now, everything is dependent on those burns being accurate, because if they did a burn and suddenly it was headed for Earth, and they couldn't do another burn to correct it, what would we do about that? I mean, she'd be coming in at 42,000 miles an hour with all this plutonium, and what steps could they take to stop it?
 
 [00:29:06] Karl Grossman:  
 Once it's, I mean, if it's coming in too low, they can try to do corrections. But I mean, accidents do happen. In fact, the current issue of Space News talks about the this current Mars mission, and then goes on about this is towards the end of the editorial. Space exploration is inherently a risky business. Things go wrong, as it did with Mars Observer. So things could go wrong on the Cassini mission on that flyby. They could easily go wrong.

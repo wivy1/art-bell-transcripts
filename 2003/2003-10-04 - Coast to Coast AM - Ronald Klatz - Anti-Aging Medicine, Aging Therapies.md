@@ -1384,7 +1384,7 @@ All right. Let us suppose that we did actually reach virtual immortality. The wo
 Anti-aging medicine changes everything.
 
 [01:57:21] Art Bell:  
-Because we're six billion strong now on the planet. Already, we're seeing effects. One could argue of so many people being here.
+Because we're 6 billion strong now on the planet. Already, we're seeing effects. One could argue of so many people being here.
 
 [01:57:29] Ronald Klatz:  
 Yes.

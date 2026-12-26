@@ -677,7 +677,7 @@ I know that when I read the transcripts over the years, there were many times wh
 How many? Thirty million?
 
 [01:17:33] Michael Horn:  
-Thirty million people, and then ultimately, China is going to move into India. And now, you may remember that maybe six months ago, something was happening between India and Pakistan. Now, here is something that I picked this up before it was even going on. It was already published. It said, under certain circumstances, Pakistan will allow itself to be misled into war against India, which will be particularly dangerous in view of the fact that both nations are developing the atom bomb. Well, they've already developed it now, and indeed, just months ago, weren't they at the brink of war with each other?
+30 million people, and then ultimately, China is going to move into India. And now, you may remember that maybe six months ago, something was happening between India and Pakistan. Now, here is something that I picked this up before it was even going on. It was already published. It said, under certain circumstances, Pakistan will allow itself to be misled into war against India, which will be particularly dangerous in view of the fact that both nations are developing the atom bomb. Well, they've already developed it now, and indeed, just months ago, weren't they at the brink of war with each other?
 
 [01:18:09] George Noory:  
 Yes, they were testing their weapons. They're fighting over Kashmir. Exactly. It's still a mess there, to tell you. And I, quite honestly, had 9/11 not happened, as tragic as that is, there could have been some serious problems between India and Pakistan.

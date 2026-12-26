@@ -1568,7 +1568,7 @@ And if you go on the NASA site where they list all the asteroids and stuff like 
 Well, well, that yeah, but there's the problem when you're talking about you know when worlds collide, right? Which would be the safe place?
 
 [01:36:39] Caller 23 (Will):  
-Well, in this scenario, according to what you know the Zetas say and everything else, that it's not actually going to collide, it's going to pass like five million miles.
+Well, in this scenario, according to what you know the Zetas say and everything else, that it's not actually going to collide, it's going to pass like 5 million miles.
 
 [01:36:47] Art Bell:  
 Well, it metaphorically, sir.

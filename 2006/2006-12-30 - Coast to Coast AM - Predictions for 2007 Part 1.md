@@ -1804,7 +1804,7 @@ Thank you.
 No, no, no, please. Okay, and your prediction is
 
 [02:12:36] Caller 41 (Gary):  
-Yes, I have a prediction. America in the in in 2007 will have at least fifty million illegal aliens in it. That'll be the official count. They're holding the number down, and they're gradually escalating that number because they don't want the people, the American people, to be overwhelmed. We live right now in a giant refugee camp. That's what the United States has become. Art. It's unfortunate. I mean, the whole world is coming here because of the technology. It's actually a high tech refugee camp. That's
+Yes, I have a prediction. America in the in in 2007 will have at least 50 million illegal aliens in it. That'll be the official count. They're holding the number down, and they're gradually escalating that number because they don't want the people, the American people, to be overwhelmed. We live right now in a giant refugee camp. That's what the United States has become. Art. It's unfortunate. I mean, the whole world is coming here because of the technology. It's actually a high tech refugee camp. That's
 
 [02:13:08] Art Bell:  
 I do agree that we have we've damn well got to control our borders. I don't know what it's going to take. The amount of money that we're spending in Iraq right now could completely cover our borders, probably several times over. I don't know why we can't do it. There's nothing wrong with having, for example, farm workers come to the U.S. We need that work, and we can provide for that. But otherwise, why not secure our borders so people can't walk across? Come on now.

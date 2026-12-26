@@ -285,7 +285,7 @@ All right, hold it, hold it right there. That's what we call a hook, and actuall
 While midnight sweeps across America, you've found an oasis for the mind. To call Midnight in the Desert, please dial 1-952-CALL-ART. That's 1-952-225-5278.
 
 [00:29:39] Art Bell:  
-One time a night, it does that. Hi, everybody. I'm Art Bell. This is Midnight in the Desert. Professor David Pares is here. He has invented a warp drive. This is serious stuff. Really serious stuff. But at the moment, we're talking about how he got there, and that involves, at the moment, a flight down into the Caribbean, and I guess with only a fixed amount of fuel, and now storm clouds gather about the plane with tops at sixty-five thousand feet, and I think that's about where we were.
+One time a night, it does that. Hi, everybody. I'm Art Bell. This is Midnight in the Desert. Professor David Pares is here. He has invented a warp drive. This is serious stuff. Really serious stuff. But at the moment, we're talking about how he got there, and that involves, at the moment, a flight down into the Caribbean, and I guess with only a fixed amount of fuel, and now storm clouds gather about the plane with tops at 65,000 feet, and I think that's about where we were.
 
 [00:30:14] David Pares:  
 That's correct.

@@ -1105,7 +1105,7 @@ Well, let me emphasize, Ben. There are two different approaches to doing SETI re
 Narrow, right?
 
 [01:07:42] H. Paul Shuch:  
-You said it yourself. Very, very narrow. Okay. And with a catalog of a thousand stars out of the four hundred billion stars in our galaxy, they will eventually maybe scratch the surface. Now, this is good research because if you pick right, if you choose well with your candidate stars, you may maximize your chances of success.
+You said it yourself. Very, very narrow. Okay. And with a catalog of a thousand stars out of the 400 billion stars in our galaxy, they will eventually maybe scratch the surface. Now, this is good research because if you pick right, if you choose well with your candidate stars, you may maximize your chances of success.
 
 [01:08:01] Art Bell:  
 Well, and it suggests. But, but, doctor, why not look at Zeta Reticuli? It's right there.

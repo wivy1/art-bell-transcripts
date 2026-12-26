@@ -553,7 +553,7 @@ In other words, are there many visitors? Are do we know who they are? Have we ma
 Art, when I left SHAPE in 1967, we knew of four different groups. When I retired in '76, we were basically aware of about a dozen different groups. I've talked to people who are still on the inside who tell me that there may be well over a hundred different groups out there coming and going. So this situation is absolutely earth-shaking.
 
 [00:24:54] Art Bell:  
-And well, let me just say this: anything that would be coming and going at thousands of miles per hour, maybe twenty-five thousand miles per hour, through the atmosphere.
+And well, let me just say this: anything that would be coming and going at thousands of miles per hour, maybe 25,000 miles per hour, through the atmosphere.
 
 [00:25:05] Robert O. Dean:  
 Oh Jesus! They've even exceeded that.

@@ -1904,7 +1904,7 @@ People in the third world literally give birth to their pension plan because the
 Is that supportable? Well, with the ice chunks breaking off, with the ice thinning, with the ozone problems and all the rest of it. What's the answer to that?
 
 [02:36:48] Michio Kaku:  
-Well, I think in principle we can tolerate 11 billion people. The question is, what kind of lifestyle are they going to live? We don't want to have eleven billion poor people and a tiny fraction of rich people.
+Well, I think in principle we can tolerate 11 billion people. The question is, what kind of lifestyle are they going to live? We don't want to have 11 billion poor people and a tiny fraction of rich people.
 
 [02:36:59] Art Bell:  
 Right.

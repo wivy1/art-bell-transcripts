@@ -1019,7 +1019,7 @@ That's about the mathematical chance of just eleven of these prophecies coming t
 Well, of course you do, and it's all over the world. When has this not been going on in recorded human history? I mean, couldn't every generation, Patrick, look at the wars, rumors of wars, and all the rest of it-click, click, click, click-and say these are the final days. We are in the final days. Mankind could always read those passages and conclude that it was that time now, couldn't he?
 
 [01:42:58] Patrick Heron:  
-Well, I could argue the toss with you on that one, Art, because if you just take in the last 90 years, with the First World War, forty million killed, unprecedented in history before that. The Second World-they called that the Great War. Then we came along 25 years later or something, and we doubled it, sixty or seventy million. The diseases, the earthquakes. But the point is, people can say that. Were the Jews ever back in Israel before?
+Well, I could argue the toss with you on that one, Art, because if you just take in the last 90 years, with the First World War, 40 million killed, unprecedented in history before that. The Second World-they called that the Great War. Then we came along 25 years later or something, and we doubled it, sixty or seventy million. The diseases, the earthquakes. But the point is, people can say that. Were the Jews ever back in Israel before?
 
 [01:43:24] Art Bell:  
 Well, no. That's one.

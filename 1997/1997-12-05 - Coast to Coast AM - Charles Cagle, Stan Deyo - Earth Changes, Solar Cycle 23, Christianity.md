@@ -351,7 +351,7 @@ Well, but the fact is, is a lot of people are because the fact is, there's milli
 Yes.
 
 [00:50:23] Charles Cagle:  
-And they know it's true, and they start. And I'll tell you, if you're not prepared, you know, and there's the point is that this isn't just a mechanical, wind-up thing that's just going to be turned loose. You know, it's not just a series of natural events that we're going to have to face. And whoever makes it through, well, then they're lucky. And whoever doesn't, well, then they were unlucky. It's not that at all, and it never was that. And for three thousand years or more, it's always been taught in prophecy by the servants of God that it's not that type of a process. It's a process where.
+And they know it's true, and they start. And I'll tell you, if you're not prepared, you know, and there's the point is that this isn't just a mechanical, wind-up thing that's just going to be turned loose. You know, it's not just a series of natural events that we're going to have to face. And whoever makes it through, well, then they're lucky. And whoever doesn't, well, then they were unlucky. It's not that at all, and it never was that. And for 3,000 years or more, it's always been taught in prophecy by the servants of God that it's not that type of a process. It's a process where.
 
 [00:51:00] Art Bell:  
 Let me come right out and ask you, Charles. Are you suggesting the righteous, those who believe in God, will be saved? Those who don't will be swept away in fire and earthquake and destruction.

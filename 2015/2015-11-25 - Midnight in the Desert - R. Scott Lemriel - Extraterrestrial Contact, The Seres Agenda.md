@@ -977,7 +977,7 @@ No, they're not.
 Very interesting.
 
 [01:29:38] R. Scott Lemriel:  
-No, or they wouldn't do it. So you know that's got to change, and it's got to do it be done in a way that will not be for the most part non-destructive, no polar shift. How do you free people from something they don't even know they have? Well, you're not going to do that unless you first neutralize in a benevolent way the tyrants who are promoting that. The solving the problem this planet is not about this planet. It's a bigger issue, and it's out there in our galaxy. It has to be solved there first before it can be solved here, and that's what's underway. So you're not going to see these abductions that used to see and this kind of terrible stuff. I think there's over six million human beings missing from this planet right now.
+No, or they wouldn't do it. So you know that's got to change, and it's got to do it be done in a way that will not be for the most part non-destructive, no polar shift. How do you free people from something they don't even know they have? Well, you're not going to do that unless you first neutralize in a benevolent way the tyrants who are promoting that. The solving the problem this planet is not about this planet. It's a bigger issue, and it's out there in our galaxy. It has to be solved there first before it can be solved here, and that's what's underway. So you're not going to see these abductions that used to see and this kind of terrible stuff. I think there's over 6 million human beings missing from this planet right now.
 
 [01:30:20] Art Bell:  
 How many?

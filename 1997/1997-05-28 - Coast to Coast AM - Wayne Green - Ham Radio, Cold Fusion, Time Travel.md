@@ -353,7 +353,7 @@ And I think this ties in with that.
 Me too. What is consciousness?
 
 [00:22:59] Wayne Green:  
-Well, of course, it's awareness of awareness as one definition of it. But it goes far beyond that because we have the subconscious. And I was just talking with a chap today who's got a course in how to speed read, and I guess that's not really the word because he's got people using his technique, which are doing two million words a minute.
+Well, of course, it's awareness of awareness as one definition of it. But it goes far beyond that because we have the subconscious. And I was just talking with a chap today who's got a course in how to speed read, and I guess that's not really the word because he's got people using his technique, which are doing 2 million words a minute.
 
 [00:23:24] Art Bell:  
 What?

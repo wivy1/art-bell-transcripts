@@ -1237,7 +1237,7 @@ In fact, what I will do is post a number of images on my site. I've got some inf
 Well, explain it to me again, if you would, please. You're able to. Did you say melt a brick?
 
 [02:04:40] Charles Shults III:  
-That's correct. It's basically a very large lens that collects the sunlight and focuses it down to a very small area. The amount of energy that ends up in that tiny area is comparable to many of the Star Wars weapons. About six million watts per meter.
+That's correct. It's basically a very large lens that collects the sunlight and focuses it down to a very small area. The amount of energy that ends up in that tiny area is comparable to many of the Star Wars weapons. About 6 million watts per meter.
 
 [02:04:56] Art Bell:  
 Like a giant magnifying glass.

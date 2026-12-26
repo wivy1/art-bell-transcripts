@@ -160,7 +160,7 @@ What? In 1948, the Aztec recovery, possible EBE one. What does all that mean? Th
 [00:17:51] John Lear:  
 As Aztec recovery was a saucer crash in Aztec, New Mexico, and they recovered a few bodies from that one. It's not sure where they got their first live alien, but they were called, they were named EBEs, Extraterrestrial Biological Entities, by Dr. Detlev Bronk, who was one of the first members of MJ-12. At some point in that '47, '48, '49, they recovered their first live alien.
 
-The Mantell incident is separate from that. That was the P-51 crash, piloted by Thomas Mantell, over. Trying to think, it was in Kentucky, and he got up to about thirty thousand feet. He was on clear communication, and he said, "I have it in sight. It's enormous. The thing is tremendous size," and then the next thing they knew, this P-51 crashed in the field. It was completely disintegrated. There are stories that Mantell's body was not in the crash, but I don't know for sure. But that was the Mantell incident, and that occurred in the same year as the Aztec recovery.
+The Mantell incident is separate from that. That was the P-51 crash, piloted by Thomas Mantell, over. Trying to think, it was in Kentucky, and he got up to about 30,000 feet. He was on clear communication, and he said, "I have it in sight. It's enormous. The thing is tremendous size," and then the next thing they knew, this P-51 crashed in the field. It was completely disintegrated. There are stories that Mantell's body was not in the crash, but I don't know for sure. But that was the Mantell incident, and that occurred in the same year as the Aztec recovery.
 
 [00:19:02] Art Bell:  
 How many bodies totally do you think they've recovered?

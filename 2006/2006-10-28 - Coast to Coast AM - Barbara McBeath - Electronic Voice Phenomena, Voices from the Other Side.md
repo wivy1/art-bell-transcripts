@@ -199,10 +199,10 @@ Last week, about a week ago, ten days ago, something like that.
 Okay, all right. So it wouldn't even really be operational yet.
 
 [00:28:45] Caller 4 (Sean):  
-Well, I'm not quite certain. They're not sending it that far out into space. It's only some ten million miles from the Earth, and it's a dual satellite system wherein they're going to study coronal outbursts or whatever the correct word is. I'm not sure. With two satellites simultaneously and get a stereoscopic view of magnetic flux and as well.
+Well, I'm not quite certain. They're not sending it that far out into space. It's only some 10 million miles from the Earth, and it's a dual satellite system wherein they're going to study coronal outbursts or whatever the correct word is. I'm not sure. With two satellites simultaneously and get a stereoscopic view of magnetic flux and as well.
 
 [00:29:11] Art Bell:  
-That's very interesting. I was aware of the satellite they had out about ten million miles that watches the sun. So apparently, this is going to be a mate for that, and I can understand the advantage of a stereoscopic view of coronal ejections when they occur and the magnetic anomalies on the sun. I'm sure it'll tell us a lot. That's a very good idea. I'll do a little research on it and find out.
+That's very interesting. I was aware of the satellite they had out about 10 million miles that watches the sun. So apparently, this is going to be a mate for that, and I can understand the advantage of a stereoscopic view of coronal ejections when they occur and the magnetic anomalies on the sun. I'm sure it'll tell us a lot. That's a very good idea. I'll do a little research on it and find out.
 
 [00:29:35] Caller 4 (Sean):  
 Thank you very much, Art.

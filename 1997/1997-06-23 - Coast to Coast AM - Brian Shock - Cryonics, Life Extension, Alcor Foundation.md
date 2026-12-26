@@ -368,7 +368,7 @@ Non profit. Do you, by any chance, have a website?
 As matter of fact, we do. You can reach our website at `www.alcor.org`. That's `A-L-C-O-R.org`. We will get that up within minutes.
 
 [00:48:58] Art Bell:  
-We get millions of visitors now, over three million since the first of the year to our website. So a lot of people are about to go see your website. What is up there?
+We get millions of visitors now, over 3 million since the first of the year to our website. So a lot of people are about to go see your website. What is up there?
 
 [00:49:10] Brian Shock:  
 Well, we do have quite a bit of information about our organization, what we do, what we have done. You can see profiles of our staff members. You can see details of our procedures. As a matter of fact, anything I could send you by mail is probably on the website in at least some form.

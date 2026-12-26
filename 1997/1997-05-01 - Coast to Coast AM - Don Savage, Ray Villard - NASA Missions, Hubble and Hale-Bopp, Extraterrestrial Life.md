@@ -566,7 +566,7 @@ All right. Well, that's a good straight answer. All right. This is going to be a
 Oh boy, I want to say that. I don't think there's any official NASA theories. The astronomy community, of course, is using Hubble to help pursue evidence favoring or disfavoring the Big Bang. I can say unequivocally, everything Hubble has come up with has nicely supported the notion of the Big Bang, which basically says we've lived in an expanding and an evolving universe.
 
 [01:19:00] Art Bell:  
-How far out is Hubble able to look? Is it about fifteen billion light years? Is that about right?
+How far out is Hubble able to look? Is it about 15 billion light years? Is that about right?
 
 [01:19:05] Ray Villard:  
 Well, we can look. We can look back almost to what one would call the beginning of time, which would be oh god, back to almost a half billion years after the Big Bang itself. We're looking for the very earliest structures that formed in the universe, the very earliest galaxies. Get it up.

@@ -65,7 +65,7 @@ I wasn't trying to prove anything. I was basically had a great interest in repli
 Voltages how high? You mean Van de Graaff generator type voltage or what?
 
 [00:04:49] John Hutchison:  
-Yeah, Van de Graaff generators up to well, made one myself. It went up to about two million electron volts.
+Yeah, Van de Graaff generators up to well, made one myself. It went up to about 2 million electron volts.
 
 [00:04:55] Art Bell:  
 Oh, that's a lot.

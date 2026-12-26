@@ -29,7 +29,7 @@ Well, on Sunday, the National People's Congress, and that is the Chinese Parliam
 How many people have left Hong Kong in the last several years, Emily? Do you know?
 
 [00:05:42] Emily Lau Wai-hing:  
-Well, I don't think there is any exact figure. I mean, especially I think the emigration from Hong Kong peaked shortly after the Tiananmen Square massacre in Peking of 1989, and at the height of it, we saw about 60 over 60,000 people leaving. I mean, we only have a population of around six million, but I think a rough estimate right now is that out of the six million people, as many as one million have already got foreign citizenship or right of abode elsewhere. So, so, so there are these people who have the means and they have acquired some kind of insurance policy.
+Well, I don't think there is any exact figure. I mean, especially I think the emigration from Hong Kong peaked shortly after the Tiananmen Square massacre in Peking of 1989, and at the height of it, we saw about 60 over 60,000 people leaving. I mean, we only have a population of around six million, but I think a rough estimate right now is that out of the 6 million people, as many as 1 million have already got foreign citizenship or right of abode elsewhere. So, so, so there are these people who have the means and they have acquired some kind of insurance policy.
 
 [00:06:24] Art Bell:  
 Emily, how many people, percentage-wise, do you think would like to leave if they had the means to leave?

@@ -1300,7 +1300,7 @@ It's the 1900s all over again.
 Oh.
 
 [02:07:28] John Hogue:  
-And there were warnings, and what did the people do? They just kept their heads in the sand and just got into their personal numbers. And then World War One in four years changed 1,000 years of European history, propelled them into Bolshevism and fascism. And then we had to sort that one out with another fifty million dead in World War II.
+And there were warnings, and what did the people do? They just kept their heads in the sand and just got into their personal numbers. And then World War One in four years changed 1,000 years of European history, propelled them into Bolshevism and fascism. And then we had to sort that one out with another 50 million dead in World War II.
 
 [02:07:45] Art Bell:  
 So sure of the kind of change you're talking about, you think we're facing the same thing again, all over again?

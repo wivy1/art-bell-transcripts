@@ -2018,7 +2018,7 @@ So that was straight from them.
 Yeah, I put words to their concept.
 
 [02:33:24] Art Bell:  
-All right. Yes. All right. This might seem a silly question, but to a lot it isn't. In America right now, we're coming up on about two million odd prisoners locked up in our system. R.J. from Fontana, California, would like to know: Will they die in their cells or be turned loose on society?
+All right. Yes. All right. This might seem a silly question, but to a lot it isn't. In America right now, we're coming up on about 2 million odd prisoners locked up in our system. R.J. from Fontana, California, would like to know: Will they die in their cells or be turned loose on society?
 
 [02:33:46] Nancy Lieder:  
 Most likely die in their cells. This is an individual thing in the hands of man. As our nuclear facilities, like nuclear power plants, there may be people that go and deactivate the power plant, so there isn't any spewing and pollution. Our nuke warheads, in fact, between America and Russia, we have far fewer than is being reported because there is a technique to deactivate. And I watched the Zetas present this to MJ12, and they had a radioactive tub, and the wand, and you know, was passed over it, very radioactive, and then they poured a chemical in there, and then within seconds, there was no radioactivity, because bottom line, it's a chemical reaction. And they've given this to the U.S. and Russia.

@@ -1036,7 +1036,7 @@ Little shot to give it memory.
 A little shot. If your idea hadn't worked, John, it would blown up in your face.
 
 [01:21:26] John Hutchison:  
-I've worked around ten million volts with Tesla coils. Sorry.
+I've worked around 10 million volts with Tesla coils. Sorry.
 
 [01:21:29] Art Bell:  
 I can imagine you have. I've burned my hair off yet, but you know.

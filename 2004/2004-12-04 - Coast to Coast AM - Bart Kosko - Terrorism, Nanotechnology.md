@@ -351,7 +351,7 @@ Yes, that's quite common, actually, around broadcast facilities, AM and FM stati
 Yeah, it was just- it was- I just thought it was kind of neat because, you know, I thought about your antenna and I thought it was kind of a cool story to tell.
 
 [00:36:13] Art Bell:  
-In fact, to build on your cool story, I lived on the island of Okinawa for 10 years, and there was a transmitter at the northern end of the island of Okinawa, which was running one million watts and sending its propaganda. We do propagandize, you know, to North Korea from Okinawa, and it was so strong, one million watts, and there was one little Okinawan slash Japanese village between the antennas and the ocean. And let me tell you, just about everything in that village lit up. All the fences were electrified. You could hold a bulb in the air and it would light up. It's a lot of radiation. Wildcard line, you're on the air. Hello.
+In fact, to build on your cool story, I lived on the island of Okinawa for 10 years, and there was a transmitter at the northern end of the island of Okinawa, which was running 1 million watts and sending its propaganda. We do propagandize, you know, to North Korea from Okinawa, and it was so strong, 1 million watts, and there was one little Okinawan slash Japanese village between the antennas and the ocean. And let me tell you, just about everything in that village lit up. All the fences were electrified. You could hold a bulb in the air and it would light up. It's a lot of radiation. Wildcard line, you're on the air. Hello.
 
 [00:37:09] Caller 6 (Tad):  
 Mr. Bell.

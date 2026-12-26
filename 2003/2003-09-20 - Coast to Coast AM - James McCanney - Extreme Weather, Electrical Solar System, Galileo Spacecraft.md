@@ -1052,10 +1052,10 @@ Oh, let me tell you, brother, it's brutal.
 It's interesting that they took the SOHO satellite offline on the 18th and the 17th. There was a number of the instruments were actually shut down, so we can't see what.
 
 [01:37:42] Art Bell:  
-I'm sadly aware of that. I'm afraid. Yeah, they took SOHO offline. You know, I read you a little thing before the show. It was a headline from NASA entitled "Solar Flares on Steroids." And if what you're saying is true, and the normal blasts from the sun or the abnormal ones even account for our weather with the electrical activity of the protons and everything blasting by Earth, then this article is incredible. Solar flares on steroids. This was a blast that should have come from our sun, but didn't. Came from they claim a neutron star forty-five thousand light years away, and it was stronger than anything we experience from our sun. So that would produce all kinds of crazy activity on Earth that nobody could account for from our sun.
+I'm sadly aware of that. I'm afraid. Yeah, they took SOHO offline. You know, I read you a little thing before the show. It was a headline from NASA entitled "Solar Flares on Steroids." And if what you're saying is true, and the normal blasts from the sun or the abnormal ones even account for our weather with the electrical activity of the protons and everything blasting by Earth, then this article is incredible. Solar flares on steroids. This was a blast that should have come from our sun, but didn't. Came from they claim a neutron star 45,000 light years away, and it was stronger than anything we experience from our sun. So that would produce all kinds of crazy activity on Earth that nobody could account for from our sun.
 
 [01:38:31] James McCanney:  
-Well, there again, I find it hard to believe that something forty-five thousand light years away affected us. I would look for some situation in our local solar system that caused those. Because up until 1998, we didn't even know the sun produced cosmic rays.
+Well, there again, I find it hard to believe that something 45,000 light years away affected us. I would look for some situation in our local solar system that caused those. Because up until 1998, we didn't even know the sun produced cosmic rays.
 
 [01:38:49] Art Bell:  
 So you think they've got that part right, but the source wrong?

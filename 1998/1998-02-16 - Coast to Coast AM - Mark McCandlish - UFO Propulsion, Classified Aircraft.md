@@ -1328,7 +1328,7 @@ Well, there you go.
 Does anybody have a? I keep getting sent photographs of supposed Auroras, and I don't know what an Aurora should exactly look like. So I don't know when I'm getting a real photograph.
 
 [02:18:12] Mark McCandlish:  
-Well, the vehicle that he was describing there just a minute ago is the one that had the kind of flattened out football shape, and the reason for the braided stainless steel mesh that basically made up or simulated the tires was because of the extreme heat that the airframe is subjected to traveling at twenty six thousand miles per hour, or you know Mach 17 or somewhere above that speed. The entire vehicle is covered with the same kind of heat ablating tiles like you would find on the space shuttle.
+Well, the vehicle that he was describing there just a minute ago is the one that had the kind of flattened out football shape, and the reason for the braided stainless steel mesh that basically made up or simulated the tires was because of the extreme heat that the airframe is subjected to traveling at 26,000 miles per hour, or you know Mach 17 or somewhere above that speed. The entire vehicle is covered with the same kind of heat ablating tiles like you would find on the space shuttle.
 
 [02:18:42] Art Bell:  
 Uh-huh.

@@ -326,7 +326,7 @@ One of the first position on August 11th, '87.
 Yes, sir.
 
 [00:32:19] William Thomas:  
-For altering the upper atmospheric wind patterns using plumes of atmospheric particles as a lens or focusing device. And remember, one billion watts they're talking about here.
+For altering the upper atmospheric wind patterns using plumes of atmospheric particles as a lens or focusing device. And remember, 1 billion watts they're talking about here.
 
 [00:32:31] Art Bell:  
 I know.

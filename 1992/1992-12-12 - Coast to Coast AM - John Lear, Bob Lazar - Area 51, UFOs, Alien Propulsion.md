@@ -2047,7 +2047,7 @@ Well, that's certainly one of them. It's kind of useful too. There are a lot of 
 Bob, again, I'm not a, I'm, I'm not a physicist, but I heard also from this astronomer, perhaps a question directed at him earlier, that we are from time to time, able to detect neutrinos from the sun here on Earth. Is that correct?
 
 [02:57:34] Bob Lazar:  
-Well, first of all, our neutrino detectors aren't really worth very much. But yeah, neutrinos, neutrinos are not only produced by the sun, but we can detect them. Neutrinos will go clear through the Earth. In fact, it's theorized that a light year of lead-I mean, somewhere on the order of six trillion miles of lead-would not stop a neutrino. That's why I was interested to see what experiments the Russians were doing with neutrinos, since it'd be very hard to interact them with any matter.
+Well, first of all, our neutrino detectors aren't really worth very much. But yeah, neutrinos, neutrinos are not only produced by the sun, but we can detect them. Neutrinos will go clear through the Earth. In fact, it's theorized that a light year of lead-I mean, somewhere on the order of 6 trillion miles of lead-would not stop a neutrino. That's why I was interested to see what experiments the Russians were doing with neutrinos, since it'd be very hard to interact them with any matter.
 
 [02:58:12] Art Bell:  
 Well, the further comment was there was worry that they have not been detecting as many neutrinos as they once did, and this was some sort of source of worry.

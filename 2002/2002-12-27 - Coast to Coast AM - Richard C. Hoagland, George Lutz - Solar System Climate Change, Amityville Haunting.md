@@ -236,7 +236,7 @@ But it was inside the orbit of Neptune, so it was expected because it was closer
 Right.
 
 [00:15:40] Richard C. Hoagland:  
-I mean, four billion miles. That's-
+I mean, 4 billion miles. That's-
 
 [00:15:43] Art Bell:  
 So if we were out on Pluto looking back at good old Sol?

@@ -674,7 +674,7 @@ The hard, yeah, the hard science answers that they have to the idea of six, you 
 Add up all the begatins,
 
 [00:58:15] Lloyd Pye:  
-Yeah, and ironically, the six thousand year anniversary was this past October. So that has come to be taken almost literally as gospel, even though it was written by a man, one guy, calculated by one guy in the 17th century, so that again, for the reasons that I just quoted, is is pretty easy, I think, to knock a hole in or knock down. Even well,
+Yeah, and ironically, the 6,000 year anniversary was this past October. So that has come to be taken almost literally as gospel, even though it was written by a man, one guy, calculated by one guy in the 17th century, so that again, for the reasons that I just quoted, is is pretty easy, I think, to knock a hole in or knock down. Even well,
 
 [00:58:40] Art Bell:  
 You'd get you know you'd get lots of argument about it, but for the sake of this one, let's say okay, fine, okay, let's move to Darwinism now. Darwinism is pretty much supported by hard science. The process of evolution.

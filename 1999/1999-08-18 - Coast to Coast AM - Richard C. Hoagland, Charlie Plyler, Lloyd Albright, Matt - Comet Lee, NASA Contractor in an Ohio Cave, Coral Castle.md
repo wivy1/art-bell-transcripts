@@ -2524,7 +2524,7 @@ Well, just hear me out and see.
 Yeah, go ahead.
 
 [02:23:31] Caller 2 (Charlie):  
-See what you think. These ships are designed to transport people from this planet. What's coming at us, like he said, is you know the gentleman that's came up with a those anomalies within claims there's a spaceship or an anti gravity spaceship four million miles out. I think ships that leave from here will meet up with that mothership, and you're definitely right. A comet is on its way. When you put it all together, plus one other fact, you had Sylvia Browne on the other night, and she says that the 2100 there's nothing after 2100.
+See what you think. These ships are designed to transport people from this planet. What's coming at us, like he said, is you know the gentleman that's came up with a those anomalies within claims there's a spaceship or an anti gravity spaceship 4 million miles out. I think ships that leave from here will meet up with that mothership, and you're definitely right. A comet is on its way. When you put it all together, plus one other fact, you had Sylvia Browne on the other night, and she says that the 2100 there's nothing after 2100.
 
 [02:24:09] Art Bell:  
 That's what she said. Yeah.

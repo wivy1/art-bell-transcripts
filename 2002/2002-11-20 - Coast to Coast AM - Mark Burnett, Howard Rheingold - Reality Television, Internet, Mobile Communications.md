@@ -723,13 +723,13 @@ Well, yes, the official coup was backed by the mass media. So every 20 minutes o
 Napster, yeah, but now it's file sharing, right?
 
 [01:12:44] Howard Rheingold:  
-Yeah. Well, what's interesting about this? Seventy million people,
+Yeah. Well, what's interesting about this? 70 million people,
 
 [01:12:47] Art Bell:  
 Not just Napster, but you know others deserve the limelight as well. I mean, there are plenty of others out there, right?
 
 [01:12:54] Howard Rheingold:  
-Yes. Yes. And you know what's important in terms of collective action is that people were seventy million people put their computers together through the internet made this giant musical jukebox.
+Yes. Yes. And you know what's important in terms of collective action is that people were 70 million people put their computers together through the internet made this giant musical jukebox.
 
 [01:13:06] Art Bell:  
 A giant musical jukebox. I know. But sure. Let me ask you about this. This is a big deal. I mean, here we have people on the internet. You can go to these services and you can get any damn song you want to. You don't have to go to the store and buy it. You can download it in beautiful 128-bit stereo. What the hell is going to happen to the music industry? I mean, they're maybe they shut down Napster, but they're not going to shut them all down. They're never going to shut them all down. Howard, is it the end of the music industry?

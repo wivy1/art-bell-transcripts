@@ -683,7 +683,7 @@ What I have what I've discovered is that Earth changes is nothing new at all. Ea
 Do you have any idea over what period of time these changes will manifest themselves?
 
 [00:51:49] Lori Toye:  
-Well, from the past, they seem to always happen in what is known as a sidereal year, and a sidereal year, in terms of these prophecies that we're studying, contains twenty five thousand Earth years. Now, believe it or not, the time of prophecy that we're in right now is just a minor shift.
+Well, from the past, they seem to always happen in what is known as a sidereal year, and a sidereal year, in terms of these prophecies that we're studying, contains 25,000 Earth years. Now, believe it or not, the time of prophecy that we're in right now is just a minor shift.
 
 [00:52:13] Art Bell:  
 A minor shift.
