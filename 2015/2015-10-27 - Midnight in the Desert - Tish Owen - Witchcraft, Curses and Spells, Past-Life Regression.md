@@ -1391,7 +1391,7 @@ Well, there is the blue pill for that, but you know it has side effects.
 Actually, now I hear there's a pink pill too.
 
 [01:24:02] Tish Owen:  
-Candles don't have side effects, which they don't. Only one in three gets anything from it. So, no, thanks. I'll pass. I'll pass.
+Yeah, candles don't have side- Which they don't. Only one in three gets anything from it. So, no, thanks. I'll pass. I'll pass.
 
 [01:24:12] Art Bell:  
 Only one in three, huh?

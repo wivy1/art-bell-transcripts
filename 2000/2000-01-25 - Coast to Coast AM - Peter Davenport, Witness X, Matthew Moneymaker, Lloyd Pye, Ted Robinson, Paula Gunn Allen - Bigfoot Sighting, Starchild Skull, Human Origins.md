@@ -1223,10 +1223,16 @@ Indirectly through a friend of ours, common friend, showed me the photographs an
 What delineate you've never seen anything like it? Would that include the possibility or even probability of a simple human deformity?
 
 [01:33:30] Ted Robinson:  
-Well, of course, in the course of human evolution, we've gone through a lot of changes over the last four million years, and one of the striking things, if you, as an example, I don't know if anyone who's listening has a copy of the August 23rd, 1999 copy of Time magazine, is quite a good article on how man evolved. And if you take Australopithecus afarensis, a creature that existed three point six million to two point nine million years ago in Laetoli, Tanzania, the striking thing is the very small braincase and the very large face. And with evolution over the last 4 million years, what has occurred has been a gradual expansion of the braincase as the brain became larger, and the face has become smaller. And Lloyd has measured. I'm taking Lloyd's word for this because it's a tricky thing to do. But he has measured the brain volume of this particular skull and states that it's 400 cc larger than a human adult. Now, in terms of our evolution, 200 cc increase is that a constitutes a different species of
+Well, of course, in the course of human evolution, we've gone through a lot of changes over the last four million years, and one of the striking things, if you, as an example, I don't know if anyone who's listening has a copy of the August 23rd, 1999 copy of Time magazine, is quite a good article on how man evolved. And if you take Australopithecus afarensis, a creature that existed three point six million to two point nine million years ago in Laetoli, Tanzania, the striking thing is the very small braincase and the very large face. And with evolution over the last 4 million years, what has occurred has been a gradual expansion of the braincase as the brain became larger, and the face has become smaller. And Lloyd has measured. I'm taking Lloyd's word for this because it's a tricky thing to do. But he has measured the brain volume of this particular skull and states that it's 400 cc larger than a human adult. Now, in terms of our evolution, 200 cc increase-
+
+[01:34:53] Art Bell:  
+Is that a lot?
+
+[01:34:53] Ted Robinson:  
+Constitutes a different species of creatures.
 
 [01:34:56] Art Bell:  
-A different species.
+A different species?
 
 [01:34:57] Ted Robinson:  
 Yes.
@@ -1541,7 +1547,7 @@ You have seen the skull?
 No, I have not seen the skull.
 
 [02:01:39] Art Bell:  
-You haven't seen the?
+You haven't seen the skull?
 
 [02:01:40] Paula Gunn Allen:  
 No, I was web surfing one night and I ran into his website called Starchild.

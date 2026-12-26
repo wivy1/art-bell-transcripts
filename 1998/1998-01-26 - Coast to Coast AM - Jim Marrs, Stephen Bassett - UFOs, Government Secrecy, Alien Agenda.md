@@ -143,7 +143,7 @@ Of course, Richard C. Hoagland has been on that for years. I know that you've ta
 Oh, I'm sure he is. I'm sure he is. But what? But what I was intrigued by was his little comment about how that he's basically saying, "You guys better get ready to start shifting your paradigm."
 
 [00:18:00] Art Bell:  
-Institute stuff, huh?
+Brookings Institute stuff, huh?
 
 [00:18:04] Jim Marrs:  
 Right. By the way, here's another. I hope this isn't off on too much of a tangent, but I know you had David Oates on.
@@ -806,7 +806,7 @@ Oh well, I think that seems to be somewhat obvious just on the face of it. I thi
 With molecular change in the crop.
 
 [01:41:59] Jim Marrs:  
-At the cellular level.
+Yes, at the cellular level.
 
 [01:42:01] Art Bell:  
 That's right. First time caller line. You're on the air with Jim Marrs. Hi.

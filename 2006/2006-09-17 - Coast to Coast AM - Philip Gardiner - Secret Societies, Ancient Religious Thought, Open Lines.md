@@ -343,10 +343,22 @@ I came to it really because of say three things. Firstly, in the first proper jo
 Well, I think with regard to wars, they usually say that the victor gets to write the history, right?
 
 [00:45:01] Philip Gardiner:  
-Beyond all doubt, you know, and even before that, the propaganda machine's in process making the winner, you know, making the either side appear to be the winner beforehand. Anyway, so it starts way before the war.
+Beyond all doubt.
+
+[00:45:03] Art Bell:  
+Mm-hmm.
+
+[00:45:03] Philip Gardiner:  
+You know, and even before that, the propaganda machine's in process making the winner, you know, making the either side appear to be the winner beforehand. Anyway, so it-
+
+[00:45:14] Art Bell:  
+Oh, sure.
+
+[00:45:14] Philip Gardiner:  
+Starts way before the war.
 
 [00:45:16] Art Bell:  
-Right. Well, I tried to share with my fellow Americans, even when I lived in America, that we were constantly being propagandized, even in wonderful, free, best country in the world, America. And I still believe that to be true. We're propagandized. There's absolutely, totally no question about it.
+All right. Well, I tried to share with my fellow Americans, even when I lived in America, that we were constantly being propagandized, even in wonderful, free, best country in the world, America. And I still believe that to be true. We're propagandized. There's absolutely, totally no question about it.
 
 [00:45:32] Philip Gardiner:  
 No doubt whatsoever. Do you know the biggest shock since I've come here is? I mean, I've been to New York before, but I never really watched the TV. I was too busy running around that mad city, which is really nothing like America as I now know it, is when I turned the television on in the hotel room. I couldn't believe what I was seeing. It just appalled me. From I'd flick through, I lost count of channels of commercials, and I just couldn't believe it or see it. Is this the mindless pap people watch? You know,

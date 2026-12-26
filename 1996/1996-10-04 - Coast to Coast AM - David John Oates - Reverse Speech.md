@@ -400,7 +400,7 @@ Okay, and that was forward.
 What I thought I heard was dad, dad, dad.
 
 [00:32:15] David John Oates:  
-That was right. That was at the beginning, dad, dad, dad. And at the yeah, I it's it. You're quite correct. It was an imperfectly formed dad, dazy.
+Right, that was- Right, that was at the beginning, dad, dad, dad. And at the yeah, I it's it. You're quite correct. It was an imperfectly formed dad, dazy.
 
 [00:32:25] Art Bell:  
 Right, exactly. All right.
@@ -1636,7 +1636,7 @@ A Very loyal, heartfelt plea.
 I kind of like that forward, actually.
 
 [01:23:01] David John Oates:  
-I know. It's classic. And backwards, he says, keep on stealing it. I have sinned.
+Yeah, I know. It's classic. And backwards, he says, keep on stealing it. I have sinned.
 
 [01:23:07] Art Bell:  
 Oh my.

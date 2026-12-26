@@ -197,7 +197,7 @@ You're really-you're going to quit your job?
 Oh yeah. Well, I started my own company. It had-it had very little to do with what was going on.
 
 [00:27:55] Art Bell:  
-Oh.
+Oh, okay.
 
 [00:27:56] Caller 1:  
 I just started my own company, and then it just seemed like the it got violent tonight for some reason.
@@ -3277,13 +3277,13 @@ Albert, I have had two partial out-of-body experiences. First time was during th
 Right,
 
 [03:21:46] Caller 17 (Leonard):  
-And but it was a stressful time because of the Cuban Missile Crisis. Okay, the second time was 1979. I had had a knee operation. By this time, I've read a lot of books on out of body experiences. Laveine, Maldoon, the whole no everyone, and I was recuperating at home, and my mother was nursing me back to health from the operation. And again, I had another partial out of body experience, and I felt like I was being smothered, and I yelled. My mother came into the room. Said, "What's wrong?" I said, "I just messed up a good possible out of body experience." Right,
+And but it was a stressful time because of the Cuban Missile Crisis. Okay, the second time was 1979. I had had a knee operation. By this time, I've read a lot of books on out of body experiences. Laveine, Maldoon, the whole no everyone, and I was recuperating at home, and my mother was nursing me back to health from the operation. And again, I had another partial out of body experience, and I felt like I was being smothered, and I yelled. My mother came into the room. Said, "What's wrong?" I said, "I just messed up a good possible out of body experience."
 
 [03:22:25] Albert Taylor:  
-Right.
+Right, right.
 
 [03:22:26] Caller 17 (Leonard):  
-But anyhow, my point is, okay, I have a lot of health problems now. I am an insulin-dependent diabetic, and I have a lot of hypoglycemic reactions, and I'm afraid of going out of my body and having a hypoglycemic reaction, and maybe having a problem with it because I've had them before. You know the.
+But anyhow, my point is, okay, I have a lot of health problems now. I am an insulin-dependent diabetic, and I have a lot of hypoglycemic reactions, and I'm afraid of going out of my body and having a hypoglycemic reaction, and maybe having a problem with it because I've had them before. You know, the reaction-
 
 [03:22:49] Art Bell:  
 Well, there's an answer to this one, and I've heard it before, so I know it. If your body were to suddenly become distressed, Albert says, Doctor Albert Taylor,
@@ -3337,7 +3337,25 @@ I've had a, I had a experience in 1991 post surgery where I. I thought I woke up
 Black tunnel story. There you go.
 
 [03:24:35] Caller 18:  
-I woke up, woke up absolutely screaming. Right. But it was like a crash. Right. I've heard other people say this. I was moving, and all of a sudden, just this horrible crash, and I was back. Right. And I have been scared ever since.
+I woke up, woke up absolutely screaming.
+
+[03:24:38] Albert Taylor:  
+Right.
+
+[03:24:39] Caller 18:  
+But it was like a crash.
+
+[03:24:41] Albert Taylor:  
+Right.
+
+[03:24:41] Caller 18:  
+I've heard other people say this. I was moving, and all of a sudden, it's just this horrible crash, and I was back.
+
+[03:24:47] Albert Taylor:  
+Right.
+
+[03:24:47] Caller 18:  
+And I have been scared ever since.
 
 [03:24:49] Albert Taylor:  
 Sounds like you had a classic near death experience. You said you were in the hospital.
@@ -3349,16 +3367,40 @@ Yeah.
 That sounds like a classic near death experience. Something happened to your physical body.
 
 [03:24:59] Art Bell:  
-Yeah, but but we're talking black tunnel here, not warm, welcome, comforting light with relatives around. Well, the
+Yeah, but but we're talking black tunnel here, not-
+
+[03:25:02] Albert Taylor:  
+Right.
+
+[03:25:02] Art Bell:  
+Warm, welcome-
+
+[03:25:04] Albert Taylor:  
+Well-
+
+[03:25:04] Caller 18:  
+No.
+
+[03:25:04] Art Bell:  
+Comforting light with relatives around.
+
+[03:25:06] Albert Taylor:  
+Well, the thing-
 
 [03:25:06] Caller 18:  
-Thing-the thing about
+No, no.
 
 [03:25:07] Albert Taylor:  
-It is
+The thing about it is that-
 
 [03:25:07] Caller 18:  
-That no, no figure anywhere. Well, we're really talking about
+There was no, no figure anywhere.
+
+[03:25:11] Albert Taylor:  
+What we're really talking about here-
+
+[03:25:11] Caller 18:  
+Alone.
 
 [03:25:12] Albert Taylor:  
 Is your feelings, and this is what I found out: the way I feel doesn't necessarily mean that that has to do or that dictates my experience, or you know, or that the experience is negative. I could feel negative, but it doesn't mean that the experience is because you know, after a lot of experience, I have to ask you: nothing really happened except you felt that way.

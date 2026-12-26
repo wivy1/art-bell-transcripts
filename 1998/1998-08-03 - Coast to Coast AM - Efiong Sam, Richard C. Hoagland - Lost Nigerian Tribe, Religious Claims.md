@@ -512,13 +512,19 @@ Seeing is believing. I hope one day you will, go make a trip to Calabar and you 
 I would love to travel to your country. I had plans to travel to your country, but I was told it is just too dangerous right now.
 
 [00:56:59] Efiong Sam:  
-Nothing. Nothing is going to happen in Nigeria. Had a civil war some years. Yes, we're not gonna. There's not gonna be any fight.
+Nothing. Nothing is going to happen in Nigeria. We had a civil war some years.
+
+[00:57:06] Art Bell:  
+Yes.
+
+[00:57:07] Efiong Sam:  
+We're not gonna- There's not gonna be any fight.
 
 [00:57:08] Art Bell:  
 No fighting.
 
 [00:57:09] Efiong Sam:  
-Yeah, what you see in Nigeria is just police action, and the Holy Spirit is trying to take control over Nigeria. The physical Nigeria is dead. What you see is going on because Nigeria used to be a place you could live and enjoy life and a kid grow up to be somebody. But everything fell into the bad hands, so the mess of the country. So it's about time the Holy Spirit, you know, to take over the total control of that country. So not only Nigeria, the world. I'm talking about.
+Yeah, what you see in Nigeria is just police action, and the Holy Spirit is trying to take control over Nigeria. The physical Nigeria is dead. What you see is going on now because Nigeria used to be a place you could live and enjoy life and a kid grow up to be somebody. But everything fell into the bad hands, so the mess of the country. So it's about time the Holy Spirit, you know, to take over the total control of that country. So not only Nigeria, the world. I'm talking about.
 
 [00:57:45] Art Bell:  
 Why do you believe this? It is a man, yes, seems to be a human man.

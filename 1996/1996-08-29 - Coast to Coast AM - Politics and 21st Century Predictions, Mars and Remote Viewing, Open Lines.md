@@ -520,7 +520,13 @@ Mm-hmm.
 We need a president with some coolions. I'm Italian, so I hope you would understand what coolions are. To say, "No, you're not going to do this."
 
 [00:47:57] Art Bell:  
-Well, no, wait, wait, just one moment. We have had trouble with Cuba. It has been a thorn in our closing behind. for many years, as you pointed out, and I might add, through the Reagan and Bush administrations.
+Well, no, wait, wait, just one moment. We have had trouble with Cuba. It has been a thorn in our closing behind for many years, as you pointed out.
+
+[00:48:08] Caller 12 (Larry):  
+Absolutely.
+
+[00:48:08] Art Bell:  
+And I might add, through the Reagan and Bush administrations.
 
 [00:48:12] Caller 12 (Larry):  
 Okay.

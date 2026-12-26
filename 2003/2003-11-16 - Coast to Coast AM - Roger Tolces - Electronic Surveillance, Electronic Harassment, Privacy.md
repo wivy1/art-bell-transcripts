@@ -2067,7 +2067,7 @@ Yeah, they do.
 They have competitors, and they get to be mortal enemies at times. So, you must do a lot of work for those corporations.
 
 [02:33:06] Roger Tolces:  
-I do, and you know, I just I regard them as any other person having a Fourth Amendment right, and we provide services to them, and do just a competent job as we do for an individual.
+Yeah, I do, and you know, I just I regard them as any other person having a Fourth Amendment right, and we provide services to them, and do just a competent job as we do for an individual.
 
 [02:33:18] Art Bell:  
 Uh huh. Percentage wise, how much work is done for individuals versus corporations in your business?
@@ -2085,7 +2085,7 @@ Hi. Hello, Roger and Art. Pleasure to chat with you too.
 Thank you.
 
 [02:33:38] Caller 13:  
-Listen, I would like to ask Roger a question, but real believably, I'd like to say first of all, Roger, I want to thank you for making the statement that you did regarding the evolution towards a one-world government, because I happen to share that view, and I'd like to bring to both your attention and ours, in case you're not already aware of the gentleman, a gentleman by the name of Gary Kah, last name is spelled K-A-H. He's a former trade specialist with the state of Indiana, and he has traveled all around the world. And through his career, he learned about organizations that are promoting exactly that. He's authored several books, and he's been speaking publicly about it for well over a decade.
+Listen, I'd like to ask Roger a question, but real briefly, I'd like to say first of all, Roger, I want to thank you for making the statement that you did regarding the evolution towards a one-world government, because I happen to share that view, and I'd like to bring to both your attention and ours, in case you're not already aware of the gentleman, a gentleman by the name of Gary Kah, last name is spelled K-A-H. He's a former trade specialist with the state of Indiana, and he has traveled all around the world. And through his career, he learned about organizations that are promoting exactly that. He's authored several books, and he's been speaking publicly about it for well over a decade.
 
 [02:34:10] Art Bell:  
 Okay.

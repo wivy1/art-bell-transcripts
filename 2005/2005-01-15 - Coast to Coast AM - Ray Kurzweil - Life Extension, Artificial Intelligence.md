@@ -576,7 +576,7 @@ And so, in those areas, you feel as though you can make predictions that are goi
 Right. I mean, I have - we have these curves, these graphs of many different measures of information. And lately, I've been focusing on biology and how it affects our health and longevity.
 
 [00:53:27] Art Bell:  
-I see that in your book, it says, "Live long enough to live forever." Live long enough to live forever.
+Yeah, I see that in your book, it says, "Live long enough to live forever." Live long enough to live forever.
 
 [00:53:33] Ray Kurzweil:  
 Right. This is a book that I co-authored with Dr. Terry Grossman, who also was on your program.
@@ -1209,7 +1209,7 @@ Sure.
 A few hundred years ago was just you know, for 99% of the human population, it was extremely harsh. So we've liberated ourselves, you know, to some extent from that harshness. We've extended human longevity from 37 to now almost 80 in 200 years, and I think we're going to see human longevity, you know, take a huge, very rapid rise. You know, as we master the processes underlying biology, and we're developing the tools to actually change those processes to overcome disease and the processes underlying aging.
 
 [01:57:19] Art Bell:  
-Right, Ray. I'd like to go to the lines. We have a lot of people who want to ask something or contribute something. First-time caller line, you're on the air with Ray Kurzweil. Hello.
+All right, Ray. I'd like to go to the lines. We have a lot of people who want to ask something or contribute something. First-time caller line, you're on the air with Ray Kurzweil. Hello.
 
 [01:57:27] Caller 10 (Andy):  
 Hi, Art.

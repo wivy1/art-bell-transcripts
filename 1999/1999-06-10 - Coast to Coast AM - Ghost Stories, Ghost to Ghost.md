@@ -745,7 +745,7 @@ Or should I say this evening? This is Patrick in Fairfield, California, an old A
 Yes, sir.
 
 [00:51:16] Caller 5 (Patrick):  
-I just want to first of all give you all my best wishes to you and your family. I hope that whole thing gets worked out.
+I just want to first of all give you all my best wishes to you and your family. I hope that whole thing gets worked out too.
 
 [00:51:23] Art Bell:  
 Oh, it will.
@@ -856,7 +856,7 @@ Do you think- is it reasonable to ask you whether you think the kind of experime
 Well, she showed herself a second time, Art, but the experimental parameters during that time were a very, very traditional sleep type of experiment wherein we were measuring the temporal regressive reference of dreams dependent upon the effect of alcohol and body temperature.
 
 [00:56:52] Art Bell:  
-But it may be that the very study of that sort of unconscious time-
+Yeah, but it may be that the very study of that sort of unconscious time-
 
 [00:56:56] Caller 5 (Patrick):  
 Oh, absolutely. I would have to tend to agree with you on that. Yeah.

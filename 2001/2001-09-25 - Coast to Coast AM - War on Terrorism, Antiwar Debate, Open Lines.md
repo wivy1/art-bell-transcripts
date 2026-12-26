@@ -47,10 +47,10 @@ Well, you see, Mars is in perigee right now. It's closest to the Earth.
 Isn't that a good time to go to war? I mean, Mars is the warrior planet, right?
 
 [00:11:39] Caller 1:  
-Well, I think it's more important things to look at.
+Well, I think there's more important things to look at.
 
 [00:11:41] Art Bell:  
-But I mean, wouldn't that make it a good time to go to war? The biggest influence being Mars.
+Yeah, but I mean, wouldn't that make it a good time to go to war? The biggest influence being Mars.
 
 [00:11:44] Caller 1:  
 I think it's a good time to interview Jacques Vallée.

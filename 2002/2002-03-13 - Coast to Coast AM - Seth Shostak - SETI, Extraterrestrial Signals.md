@@ -94,13 +94,25 @@ I don't know if you know anything about like ornithology, but
 No, not much.
 
 [00:28:13] Caller 2 (Shams):  
-I think like a normal person would have to have like a thirty-foot wingspan for that to work. Well, I don't know. And it just reminded me of like one of those old Lassie episodes where Timmy builds these wings and jumps off a cliff and just falls down.
+I think like a normal person would have to have like a thirty-foot wingspan for that to work.
+
+[00:28:18] Art Bell:  
+Well, I don't know.
+
+[00:28:19] Caller 2 (Shams):  
+And it just reminded me of like one of those old Lassie episodes where Timmy builds these wings and jumps off a cliff and just falls down.
 
 [00:28:27] Art Bell:  
-Well, I did a lot of that when I was young. I thought that a person should be able, especially a small person, which I was at that time, you know, eight nine years old, should be able to actually jump off a building with an umbrella and become supported and float to the ground.
+Well, I did a lot of that when I was young. I thought that a person should be able, especially a small person, which I was at that time, you know, eight, nine years old-
+
+[00:28:37] Caller 2 (Shams):  
+Yeah.
+
+[00:28:37] Art Bell:  
+Should be able to actually jump off a building with an umbrella and become supported and float to the ground.
 
 [00:28:43] Caller 2 (Shams):  
-I kind of thought that too,
+Yeah, I kind of thought that too, I think.
 
 [00:28:44] Art Bell:  
 And what happens, of course, is actually, actually, the truth of the matter is that I remember that an umbrella did support me for like a split second. I mean, you could feel it supporting you as you crashed to the ground, but only for a second.
@@ -450,7 +462,7 @@ Way up north.
 Way up here.
 
 [00:40:53] Art Bell:  
-Yes,
+Yes, sir.
 
 [00:40:53] Caller 8 (Steve):  
 Way up here where it's scary with this HAARP thing in the backyard.
