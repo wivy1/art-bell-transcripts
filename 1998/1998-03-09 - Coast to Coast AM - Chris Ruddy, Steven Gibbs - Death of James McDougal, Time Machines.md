@@ -20,10 +20,22 @@ Right. Available in bookstores everywhere. Maybe we'll have a sequel.
 Well, look, I'm going to play the devil's advocate a little bit here. McDougal was a sick guy, right?
 
 [00:01:15] Chris Ruddy:  
-Well, look, I always play the devil's advocate as well. Well, you want me to be-that's the job of a press. You want me? You want me to be the conspiratorial guy? I can do that. I thought we were both the conspiracy nuts. What are we doing up at this hour?
+Well, look, I always play the devil's advocate as well.
+
+[00:01:19] Art Bell:  
+Well, you want me to be-
+
+[00:01:20] Chris Ruddy:  
+That's the job of- that's the job of a press.
+
+[00:01:22] Art Bell:  
+You want me- You want me to be the conspiratorial guy? I can do that.
+
+[00:01:26] Chris Ruddy:  
+I thought we were both the conspiracy nuts. What are we doing up at this hour?
 
 [00:01:31] Art Bell:  
-Chris, how did they murder McDougal? I mean, we all know they did it. It was some sort of strange drug that they slipped him. We all know they can do that. Induces heart attacks, boom, just like that. So, what's the story, Chris?
+So, hey, Chris, how did they murder McDougal? I mean, we all know they did it. It was some sort of strange drug that they slipped him. We all know they can do that. Induces heart attacks, boom, just like that. So, what's the story, Chris?
 
 [00:01:44] Chris Ruddy:  
 Well, I don't know if McDougal was murdered or not. Well, I'm going to assume the story that we've been told by the government. However, I believe there should be a full investigation, just as there would be in any case. Art, if you took any case where there was a major criminal prosecution, and one of the key witnesses suddenly dies of a heart attack, even though he might have had some illnesses, two weeks after a major witness turned that was corroborating apparently parts of his story, that's Governor Tucker just turned apparently two weeks ago and agreed to cooperate with Starr. And he dies on the anniversary, six years to the day, March 8, 1992, when the scandal first breaks in the New York Times, when Jeff Gerth, a reporter for the Times, reports that the Whitewater scandal could hurt the Clintons and has all sorts of allegations from a person named James McDougal.

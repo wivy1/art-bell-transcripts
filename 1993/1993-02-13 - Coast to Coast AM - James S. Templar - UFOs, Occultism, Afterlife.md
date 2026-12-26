@@ -868,16 +868,22 @@ Take precautions. I don't know.
 Well, I said now you saw yourself being killed. Would you wake up quickly and leave the state, get the hell out of the area? Would you actually, in other words, what I'm trying to find out is, would you act now, having seen it happen once? Would you act on your dream?
 
 [00:49:53] Caller 15:  
-I probably would, but my problem is I'm confined here because I got an elderly mother, you know, and I'm stuck, you know. So I'm in a situation where I can't move. I wasn't being killed actually; it was just.
+I probably would, but my problem is I'm confined here because I got an elderly mother, you know, and I'm stuck, you know.
+
+[00:50:01] Art Bell:  
+So you-
+
+[00:50:01] Caller 15:  
+I'm in a situation where I can't move. I wasn't being killed actually; it was just a-
 
 [00:50:05] Art Bell:  
-No, I understand that. I was pushing it to the limit to see if you would act on what you believe to have happened to you. Thank you very much, Mr. Templar. Comments?
+No, no, I understand that. I was pushing it to the limit to see if you would act on, on what you believe to have happened to you. Thank you very much, Mr. Templar. Comments?
 
 [00:50:13] James S. Templar:  
-Yes, dreams are very deceptive. You have to do it like any other discipline, and that means you have to write down, see if they happen in your life, and follow it through. Most dreams are our minds releasing, and it's a tension thing, and so forth. There's not much credit you can give to dreams unless you're actually following them, seeing if things happen in your.
+Yes, dreams are very deceptive. You have to do it like any other discipline, and that means you have to write down, see if they happen in your life, and follow it through. Most dreams are our minds releasing, and it's a tension thing, and so forth. There's not much credit you can give to dreams unless you're actually following them, seeing if things happen in your life.
 
 [00:50:30] Art Bell:  
-Oh yeah, without something flashing at the top of the dream saying "real dream, real dream."
+Well, yeah, without something flashing at the top of the dream saying "real dream, real dream."
 
 [00:50:35] James S. Templar:  
 Right.

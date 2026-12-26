@@ -785,13 +785,25 @@ How, take Peru for example. How corrupt is law enforcement in Peru compared to, 
 I know that 10 to 15% of their own police officers are annually convicted of racketeering and such like that off of their own people.
 
 [00:59:42] Art Bell:  
-10 to 15%. Huh. So-
+10 to 15%?
+
+[00:59:44] Gabriel:  
+Uh-huh.
+
+[00:59:46] Art Bell:  
+So-
 
 [00:59:47] Gabriel:  
 And then they get reinstated.
 
 [00:59:49] Art Bell:  
-So then you could be perhaps put in jail. What amounts to a kidnapping, huh?
+So then you could be perhaps put in jail-
+
+[00:59:53] Gabriel:  
+Because you didn't give them money.
+
+[00:59:54] Art Bell:  
+What amounts to a kidnapping, huh?
 
 [00:59:56] Gabriel:  
 Oh, absolutely, absolutely. And with the government the way it is there right now, you're asking for problems.
@@ -1523,7 +1535,19 @@ So then you've got to have access to pilots who understand the tenuous situation
 Yes. Or you insert in a point that is not applicable to them.
 
 [01:34:21] Art Bell:  
-Are there a lot of pilots? I have known in my lifetime. I'm not going to name names, but I've had good friends who ran drugs and ran guns, you know there's a lot. There's a lot of that that goes on.
+Are there a lot of pilots? I have known in my lifetime- I'm not going to name names-
+
+[01:34:26] Gabriel:  
+Mm-hmm.
+
+[01:34:26] Art Bell:  
+But I've had good friends who, as pilots, ran drugs and ran guns.
+
+[01:34:35] Gabriel:  
+Mm-hmm.
+
+[01:34:35] Art Bell:  
+You know, there's a lot. There's a lot of that that goes on.
 
 [01:34:38] Gabriel:  
 It's an easy way to get it across.
@@ -1535,10 +1559,10 @@ Yeah, yeah.
 Part is they don't have to stop; they just drop it.
 
 [01:34:44] Art Bell:  
-So,
+So-
 
 [01:34:45] Gabriel:  
-What they do with us?
+Kind of what they do with us.
 
 [01:34:46] Art Bell:  
 So, I would assume that for the right price, there'd be plenty of pilots out there who would do the kind of work you need done, huh?
@@ -1613,7 +1637,13 @@ You'd do it.
 Oh yeah.
 
 [01:36:44] Art Bell:  
-And you think you could do it? I mean, right now we've got marines over there searching caves, cave to cave. That-
+And you think you could do it? I mean, look-
+
+[01:36:46] Gabriel:  
+Absolutely.
+
+[01:36:46] Art Bell:  
+Right now we've got marines over there searching caves, cave to cave, that kind of-
 
 [01:36:49] Gabriel:  
 He's not in the caves. He's nowhere where they think they where they think he is.
@@ -1625,10 +1655,16 @@ No,
 No, and I'm not saying that I have some sort of preconceived or a prenotioned idea from somebody else that has given me his location. I don't know. I mean, the guy's a snake hiding under a rock. It's just they're not looking under the right rocks.
 
 [01:37:08] Art Bell:  
-Well, you know, I can. One of the problems Americans in Afghanistan have, just the way we had in Vietnam and elsewhere, is you know we look- stick
+Well, you know, I can. One of the problems Americans in Afghanistan have, just the way we had-
+
+[01:37:16] Gabriel:  
+Vietnam.
+
+[01:37:16] Art Bell:  
+In Vietnam and elsewhere, is, you know, we look-
 
 [01:37:21] Gabriel:  
-Out like a sore thumb.
+We stick out like a sore thumb.
 
 [01:37:22] Art Bell:  
 Yeah, that's one way to put it. We stick out like a sore thumb. That's right.
@@ -2870,16 +2906,34 @@ Three Mile Island. Oof.
 Yeah, yeah, it's a very interesting place. I live very near it. Listen, Max in Tucson, Arizona, asks again a question I really asked you earlier, and that is why did Gabriel opt to appear on this program tonight? Why are you doing this? You're not selling a book. You're not selling anything. In fact, well, why are you here?
 
 [02:38:12] Gabriel:  
-After the happened in Pakistan, after Mr. Pearl was brutally, brutally killed, I know, brutal, and that was brutal. They almost cut his damn head off, and that was a situation that could have been prevented with somebody in my line of work helping. He had a bunch of Pakistani bodyguards that didn't give a crap about him, and he died for that. Now his company, his news agency, had the funding to hire the proper security force, and they didn't do it.
+After the event that happened in Pakistan, after Mr. Pearl was brutally, brutally killed, I know brutal, and that was brutal.
+
+[02:38:26] Art Bell:  
+Mm-hmm.
+
+[02:38:27] Gabriel:  
+They almost cut his damn head off.
+
+[02:38:29] Art Bell:  
+Mm-hmm.
+
+[02:38:30] Gabriel:  
+And that was a situation that could have been prevented with somebody in my line of work helping. He had a bunch of Pakistani bodyguards that didn't give a crap about him, and he died for that. Now his company, his news agency, had the funding to hire the proper security force, and they didn't do it.
 
 [02:38:54] Art Bell:  
-And they didn't do it.
+And they didn't do it, huh?
 
 [02:38:55] Gabriel:  
 No. And if there's people out there that are considering this sort of thing. You want to go overseas? You better find somebody like me. Don't have to be me. I could care less if it's me or not.
 
 [02:39:09] Art Bell:  
-How many? How many use do you think there are out there?
+How many you-
+
+[02:39:10] Gabriel:  
+Find somebody.
+
+[02:39:10] Art Bell:  
+How many yous do you think there are out there?
 
 [02:39:13] Gabriel:  
 Not enough.

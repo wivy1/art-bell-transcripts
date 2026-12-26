@@ -31,7 +31,7 @@ Okay. All right.
 But certainly not a cause for her demise.
 
 [00:05:29] Art Bell:  
-Yeah, she was convinced that hydrazine sulfate had already extended her life greatly, that the tumors that she had had stopped growing or that she was in some sort of remission. And so we've heard a great deal about hydrazine sulfate. What is hydrazine sulfate? What does it do? And why is it good for treating cancer, late stage particularly?
+Yeah, she was convinced that hydrazine sulfate had already extended her life greatly, that the tumors that she had were either- had stopped growing or that she was in some sort of remission. And so we've heard a great deal about hydrazine sulfate. What is hydrazine sulfate? What does it do? And why is it good for treating cancer, late stage particularly?
 
 [00:06:02] Joseph Gold:  
 Well, hydrazine sulfate is a simple chemical, the sulfate salt of the base hydrazine. What it does is stop the wasting of normal energy from the body, and what that does is stop weight loss. And what that weight loss stops is a condition known as cachexia, the progressive debilitation and weakening of the body. And that cachexia is important because it accounts for upwards of 70% of all cancer deaths. And the rationale is quite simple. You stop cachexia, you're going to stop a lot of cancer deaths, and you're going to cause people to live with a high quality of life.
@@ -1078,10 +1078,34 @@ With all the talk about it possibly having been a missile that took down a plane
 I think there were reports of that at first, but I don't think it panned out. The FBI, I know, did detailed, at least they claim that they've done detailed interviews of every passenger, family members of passengers. None of that has surfaced that there was a... And I really think this is too horrendous an event to blame on one passenger as a target, unless you were talking about somebody like a head of state or something.
 
 [02:08:09] Art Bell:  
-All right. I realize that this is going to call for conjecture, but we are imagining tonight that the FBI, the CIA, the NTSB, and all of this investigation has been, in effect, muzzled, covered up. It's a lie. That's what you said a little while ago. To what end, Mr. Donaldson? To what end?
+All right. I realize that this is going to call for conjecture, but we are imagining tonight that the FBI, the CIA, the NTSB, and all of this investigation has been, in effect, muzzled, covered up. It's a lie. That's what you said a little while ago. To what end-
+
+[02:08:40] William S. Donaldson:  
+Okay.
+
+[02:08:40] Art Bell:  
+Mr. Donaldson? To what end?
 
 [02:08:41] William S. Donaldson:  
-Well, if you put the event in the time sequence in history and when it happened, I can put a little conjecture on the table here. If you remember, first of all, look back at this administration's history dealing with terrorism. We have the event in Saudi Arabia. There was a bombing where four or five service members died, and then the Khobar Towers, where it was 19 or 20 or whatever it was. We did not respond. All we did was retreat from the Khobar Tower things. I'm talking about we as a country, as a military response. We moved those guys into the desert, okay? So then, you know, you've got the Democratic Convention going down. All of a sudden, bang, Flight 800 goes in. There's hundreds, literally, of witnesses telling the police that they saw ascending flares.
+Well, here's the- if you put the event in the time sequence in history and when it happened, I can put a little conjecture on the table here. If you remember, first of all, look back at this administration's history dealing with terrorism. We have the event in Saudi Arabia. There was a bombing where four or five-
+
+[02:09:04] Art Bell:  
+Yes.
+
+[02:09:04] William S. Donaldson:  
+Service members died, and then the Khobar Towers, where it was 19 or 20 or whatever it was.
+
+[02:09:09] Art Bell:  
+Yes.
+
+[02:09:09] William S. Donaldson:  
+We did not respond. All we did was retreat from the Khobar Tower things. I'm talking about we as a country, as a military response.
+
+[02:09:18] Art Bell:  
+Yes.
+
+[02:09:18] William S. Donaldson:  
+We moved those guys into the desert, okay? So then, you know, you've got the Democratic Convention going down. All of a sudden, bang, Flight 800 goes in. There's hundreds, literally, of witnesses telling the police that they saw ascending flares. You know, you heard- you've heard it all.
 
 [02:09:37] Art Bell:  
 Sure.
@@ -1222,10 +1246,10 @@ There is no way, short of, you said, an extreme trauma, as in shrapnel, for exam
 Or a shockwave from the bursting weapon. When a high explosive goes off close to an aircraft, and I know from personal experience in North Vietnam, I had an 85-millimeter round go off probably 80 or 90 feet away from the aircraft, and I almost lost the fillings out of my teeth. You know, it really, really rattles the airplane. And when I landed back aboard the Intrepid, I didn't have a single hole in the airplane. But believe me, it made me a believer in anti-aircraft ordnance.
 
 [02:24:02] Art Bell:  
-So, again, so we're clear, with all of your expertise and all of your knowledge and all the work you've done on this thus far, you flat out declare the CIA depiction of what occurred and the conclusions that they have given to the American people to be flat-out lies.
+So, again, so we're clear, with all of your expertise and all of your knowledge and all you've- all the work you've done on this thus far, you flat out declare the CIA depiction of what occurred and the conclusions that they have given to the American people to be flat-out lies.
 
 [02:24:18] William S. Donaldson:  
-Right, and there's a reason for that. The reason they did this, they have a tremendous problem with all these eyewitnesses, number one, what they saw. And they found a way to, if you pay close attention to that tape, they tried to use the fact that people heard sounds before they looked and saw something. And when you do speed of sound analysis from the actual crash point, the closest point of land would be like 42 to 44 seconds of sound travel time from the airplane explosion point. Now, they jumped on that. They said, okay, these people couldn't have possibly seen anything except after the fact because of this distance there. The fatal flaw is that the people I've talked to didn't hear the explosion out at sea. They heard missile launch noises, which are, you get a bang, thundering noise.
+Right, and there's a reason for that. The reason they did this, they based- they have a tremendous problem with all these eyewitnesses, number one, what they saw. And they found a way to, if you pay close attention to that tape, they tried to use the fact that people heard sounds before they looked and saw something. And when you do speed of sound analysis from the actual crash point, the closest point of land would be like 42 to 44 seconds of sound travel time from the airplane, you know, explosion point. Now, they jumped on that. They said, okay, these people couldn't have possibly seen anything except after the fact because of this distance there. The fatal flaw is that the people I've talked to didn't hear the explosion out at sea. They heard missile launch noises, which are, you get a bang, thundering noise.
 
 [02:25:19] Art Bell:  
 Sure.
@@ -1267,7 +1291,7 @@ Oh, sure. I mean, I'm not sure. I was wondering who you meant was going to subpo
 All right. Would it be reasonable that listeners, reacting to what they have heard tonight, the expert testimony, would write to the chairman of the Aviation Subcommittee, James Duncan, and request that hearings be held and that you specifically be subpoenaed?
 
 [02:29:06] William S. Donaldson:  
-Well, yeah, I don't know that you'd have to worry about me, because I'm already into this thing up to my eyebrows, and I would imagine that I would be on one of the panels just already, but I'm not looking for personal recognition in this thing, and I just don't want to leave anybody with that impression. This is about constitutional abuse, I think, and it's time that some of the folks that get to this elite feeling where they think they can get away with this, they just need to be... Speed brakes need to be put out on them. That's all.
+Well, yeah, I don't know that you'd have to worry about me, but- because I'm already into this thing up to my eyebrows, and I'm- I would imagine that I would be on one of the panels just already, but I'm not looking for personal recognition in this thing, and I hate to- I just don't want to leave anybody with that impression. This is about constitutional abuse, I think, and it's time that some of the folks that get to this elite feeling where they think they can get away with this, they just need to be... Speed brakes need to be put out on them. That's all.
 
 [02:29:46] Art Bell:  
 All right. First-time caller line, you're on the air with Bill Donaldson and Art Bell. Hello.
@@ -1447,7 +1471,13 @@ Hi, it's Ron in Houston.
 Yes, Ron.
 
 [02:47:07] Caller 7 (Ron):  
-I want to go back to this thing about... He mentioned an El Al airplane. I have a friend whose wife is pretty far up in, I think, British. I don't know how far up, but connected enough that this is the rumor I heard through him that was going around the airline industry right after that happened. As a matter of fact, Art, it kind of tied in with, I was listening to you the night before that it happened. A lady called in and said the moment that our esteemed president was informed of this, he paled and, you know, got really shaky and was really shaken up badly, and he was kind of panicky from what I heard. But anyway, there was two TWA airliners on the path, one right in front of the other one. Now, one of them went up to take off, and it started to take off, experienced some kind of minor difficulty, and since there was a TWA flight right behind it, it could drop off, let that TWA flight take off, and then if it could correct its problem, then it could go on and enter the flight pattern behind that airplane and leave, and there would be no record of it. And that is, in fact, what happened, and 800 came up second. But the first one supposedly was headed for Tel Aviv, and it was full of a lot of high-ranking Israeli dignitaries and political powers. And I don't know if that's kicking a dead horse that you've already talked about, but it sounded quite plausible to me.
+I want to go back to this thing about... He mentioned an El Al airplane. I have a friend whose wife is pretty far up in, I think, British. I don't know how far up, but connected enough that this is the rumor I heard through him that was going around the airline industry right after that happened. As a matter of fact, Art, it kind of tied in with, I was listening to you the night before that it happened. A lady called in and said the moment that our esteemed president was informed of this, he paled and, you know, got really shaky and was really shaken up badly, and he was kind of panicky from what I heard. But anyway, there were not- there was two TWA airliners on the path, one right in front of the other one.
+
+[02:48:01] William S. Donaldson:  
+Right.
+
+[02:48:01] Caller 7 (Ron):  
+Now, the one of them went up to take off, and it started to take off, experienced some kind of minor difficulty, and since there was a TWA flight right behind it, it could drop off, let that TWA flight take off, and then correct it- if it could correct its problem, then it could go on and enter the flight pattern behind that airplane and leave, and there would be no record of it. And that is, in fact, what happened, and 800 came up second. But the first one supposedly was full of- was headed for Tel Aviv, and it was full of a lot of high-ranking Israeli dignitaries and political powers. And I don't know if that's kicking a dead horse that you've already talked about, but it sounded quite plausible to me.
 
 [02:48:50] William S. Donaldson:  
 In fact, when you look at the radar, Flight 900 was only, I think, about 10 miles behind Flight 800 when it went down, TWA Flight 900. And now that you've mentioned that, I think I need to check and see where the destination of Flight 900 was, and if that happened as you described, because that's an interesting, very interesting scenario that would lead to motive a little better, if it was true.
@@ -1510,7 +1540,13 @@ Pierre Salinger.
 Yeah, and I think in that time, a lot of people jumped on it because it seemed logical. But really, believe me, the media, if the one thing that a lot of the liberal media likes to do is sort of step on the military when they get a chance, it seems. And I think they really did dig into this pretty quick, and they just couldn't come up with anything. And like I said earlier in the show, I personally knew the chief of staff down at AirLant. That's the Navy command that owns all the aircraft carriers on the East Coast. And they were baffled about this. I mean, the ships just weren't there. That's the bottom line.
 
 [02:53:48] Art Bell:  
-The fact that Pierre Salinger made such a big splash when he made his announcement and then, of course, later was very much discredited, didn't all that make it an awful lot easier for the CIA and FBI to come along later and say...
+The fact that Pierre Salinger made such a big splash when he made his announcement and then, of course, later was very much discredited-
+
+[02:54:02] William S. Donaldson:  
+Right.
+
+[02:54:02] Art Bell:  
+Didn't, didn't all that make it an awful lot easier for the CIA and FBI to come along later and say...
 
 [02:54:08] William S. Donaldson:  
 Right, for the current scenario to be more believable, for sure. And that, you know, that's a shame because, you know, if they'd have stopped it in the book where it got to the point that, you know, here's the evidence for the missile attack, it would have been far better. And if Pierre Salinger had just said, it appears that a missile shot the airplane down. And I met him when he was in Washington here, and basically what he told me and the audience he was talking to...
@@ -1606,7 +1642,7 @@ I think you would.
 I think that indeed seeing something like that, particularly when there could be no response because they had no idea who did it, there could be no attack, would assure a defeat.
 
 [03:03:14] William S. Donaldson:  
-I would agree with that. And the reason is that it wouldn't matter who the president was at that timing, or even where his politics are, if he's presented with a problem that he's had, you know, basically an act of war committed on our own territory, and he can't figure out who to strike. You know, that would be a dilemma for anyone. That's an apolitical statement on that. When you look at who was running, and when November came along, and if the American people thought that we'd come under terrorist attack and there was no response, you've got a guy like Mr. Dole, who was a World War II hero, and you have Mr. Clinton to pick from. I personally think that if it was a terrorist attack and it became known, then that would have been extreme jeopardy for the Clinton administration.
+I would agree with that. And the reason is that it wouldn't matter who the president was at that timing, or even where his politics are, if he's presented with a problem that he's had, you know, basically an act of war committed on our own territory, and he can't figure out who to strike. You know, that would be a dilemma for anyone. I'm not- I'm trying- that's an apolitical statement on that. But when you look at who was running, and when November came along, and if the people- the American people thought that we'd come under terrorist attack and there was no response, you've got a guy like Mr. Dole, who was a World War II hero, and you have Mr. Clinton to pick from. I personally think that if it was a terrorist attack and it became known, then that would have been extreme jeopardy for the Clinton administration.
 
 [03:04:17] Art Bell:  
 Oh, I think so. I think politically people would have run to Dole at that point, despite their apparent boredom with his campaign. Certainly they would have run toward him. That's a pretty simple political conclusion. Bill, do you think it's possible or likely that what was done was in retaliation for our downing of an Iranian commercial aircraft?

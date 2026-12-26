@@ -845,7 +845,13 @@ Then you were just saying earlier that now we have it with the dolphins.
 That's exactly correct, and we're going to. By the way, coming up this Sunday, little plug for Dreamland. We're going to be talking about dolphins on Sunday. I the synchronicity of this is too much for me. All of this is happening. I mean, we're not talking now about prophecy. We're talking about well, I guess we are, but we're talking about what's happening now, right?
 
 [01:34:43] Robert Ghost Wolf:  
-But again, how did they know this thousands of years ago? They say that when we see the deformities in the animals, that within one year we would see this in human beings. That we would see human beings being born with multiple limbs, missing organs. We would see multiple births, people being born like litters. And then that they talk again about the viruses, and they say that they will be a way to prevent two of them. Somehow they'll find a way to prevent it. So I'm going to equate that to they're going way to filter two of them out of the water, but the third one they would not be able to deal with. The third one would have on its own. Now I have a report that I just got from the New England Medical Journal, December 3rd, about a doctor at the University of Texas Medical Center who came down with this flesh-eating virus. It started as a small scratch and spread. They had to remove tissue and muscle.
+But again, how did they know this thousands of years ago? They say that when we see the deformities in the animals, that within one year we would see this in human beings. That we would see human beings being born with multiple limbs, missing organs. We would see multiple births, people being born like litters. And then that they talk again about the viruses, and they say that they will be a way to prevent two of them. Somehow they'll find a way to prevent it. So I'm going to equate that to they're going to find a way to filter two of them out of the water.
+
+[01:35:18] Art Bell:  
+Hmm.
+
+[01:35:19] Robert Ghost Wolf:  
+But the third one they would not be able to deal with. The third one would have on its own. Now I have a report that I just got from the New England Medical Journal, December 3rd, about a doctor at the University of Texas Medical Center who came down with this flesh-eating virus. It started as a small scratch and spread. They had to remove tissue and muscle.
 
 [01:35:41] Art Bell:  
 Yes.
@@ -854,10 +860,10 @@ Yes.
 And he was in the hospital for 17 days, being taken care of before they could finally stop it.
 
 [01:35:46] Art Bell:  
-One of two things will happen if you get it: you will either lose your limbs, a limb, limbs, or you will die. Or they will amputate ahead of it and save your life.
+One of two things will happen if you get it: you will either lose your limbs, a limb, limbs, or you will die. Or they will amputate ahead of it and save your life. That's it.
 
-[01:36:00] Robert Ghost Wolf:  
-It's called. They call it the Green Mist of Death. Now it sounds a little biblical to me. Wasn't that the kind of thing that came through Egypt when Moses was there?
+[01:36:03] Robert Ghost Wolf:  
+That's it. So it's called- They call it the Green Mist of Death. Now it sounds a little biblical to me. Wasn't that the kind of thing that came through Egypt when Moses was there?
 
 [01:36:13] Art Bell:  
 Something like that.
@@ -905,19 +911,31 @@ We're in the fourth one, and the fourth one talks about that the cities would co
 Correct.
 
 [01:41:03] Robert Ghost Wolf:  
-But they're not talking about the spiritual implications that it could have. And so my question would be, when you're considering all this, why do you separate spirit from everything that's alive, since nothing can live without spirit? Ever hunted an elk and had to skin it, you know what I'm talking about.
+But they're not talking about the spiritual implications that it could have. And so my question would be, when you're considering all this, why do you separate spirit from everything that's alive, since nothing can live without spirit? See? And if you've ever hunted an elk and had to skin it, you know what I'm talking about.
 
 [01:41:21] Art Bell:  
-I have not. Got to do it sometime.
+I have not.
 
-[01:41:23] Robert Ghost Wolf:  
-But it goes into that the El Ninos would be that that they would come in, and they would cause the devil winds, and that these winds would come apparently from nowhere. Sometimes they would squall up like tornadoes. You would look for a tornado, but you wouldn't see one. Now this definitely correlates with the things that happen in Montana. I know, and the things that are happening everywhere now. We're seeing all of this. They're talking about that the El Nino would also produce tremendous lightning storms that would become known as killer lightning storms.
+[01:41:22] Robert Ghost Wolf:  
+Oh, got to do it sometime. But it goes into that the El Ninos would be that that they would come in, and they would cause the devil winds, and that these winds would come apparently from nowhere. Sometimes they would squall up like tornadoes. You would look for a tornado, but you wouldn't see one. Now this definitely correlates with the things that happen in Montana.
+
+[01:41:41] Art Bell:  
+I know.
+
+[01:41:42] Robert Ghost Wolf:  
+And the things that are happening everywhere now. We're seeing all of this. They're talking about that the El Nino would also produce tremendous lightning storms that would become known as killer lightning storms.
 
 [01:41:54] Art Bell:  
 They're also talking about the jet stream actually coming down on deck.
 
 [01:41:58] Robert Ghost Wolf:  
-Well, the jet stream has been ripped apart by the El Nino. Yep. I mean, that's like a major. Everything that we calculate our weather on for the last 100 years with the Weather Bureau, they can't calculate it on now because everything's moving in different patterns.
+Well, the whole jet stream has been ripped apart by the El Nino.
+
+[01:42:03] Art Bell:  
+Yep.
+
+[01:42:04] Robert Ghost Wolf:  
+I mean, that's like a major- Everything that we calculate our weather on for the last 100 years with the Weather Bureau, they can't calculate it on now because everything's moving in different patterns.
 
 [01:42:13] Art Bell:  
 People, however, will argue that El Nino is a repeating weather pattern that has been with us many, many, many times before.
@@ -1037,7 +1055,7 @@ And they turn around. Well, when you blow the candle out, there's no heat, there
 All right, you did very well. Stand by, Robert. Thank you. I intentionally, I just kept my mouth shut during all of that. And I understand that when we come back and when we open the lines in some markets, there's going to be anger. There's going to be shock. There's going to be denial. And disbelief. And that's fine. For those of you who have been listening for some time now, I suspect there will be an awful lot of fear and synchronicity, and understanding. Of all of those sorts. My guest, the man you have just heard, is Robert Ghost Wolf, a Native American, and you just heard about the Seven Thunders. Okay, let me take one moment out now and tell you that I have myself written two books. One was called The Art of Talk, and it was just sort of the story of my life and talk radio and behind the scenes and all that kind of stuff. And as I have frequently said, that book really ticked off a lot of people. I mean, there are a lot of people who will not talk to me about this to this very day for what I said, just because I decided to lay it all out. But that's okay. It sold out, by the way. It sold out. I told you it would. It sold out. So, what we have is the following offer: you can get the Art of Talk audio version, autographed, for a few more days. The Art of Talk audio version autographed, or for the next few days only, because I'm about to withdraw this offer. I can only sign so many things. My second book, which is really what we've been talking about all night, is The Quickening. The Quickening. That's the title, and it's about exactly precisely what we have been discussing. You can get an autographed copy of that for Christmas if you wish. So you can buy my first book in audio, and get The Quickening as well. You can get either one. You can get them separately or together. The number to call right now is 1-800-864-7991. That's 1-800-864... Now I really do warn you that this offer is about to end. I'm going to sign as many as I can in this you know little period of time before Christmas, but this offer is going to end before Christmas. I can tell you that right now. So one more time, let me give you that number, and you can get the Art of Talk audio version or The Quickening, the hardback book, autographed at 1-800-864-7991. When we come back, in some markets, we'll open the lines for Robert Ghost
 
 [02:06:02] Art Bell:  
-Well, here I am, and I think I just want to hear a little bit of this and sort of recover a little bit. Here's somebody who just faxed me. Hi, Art, from today's news right before your broadcast. Our winds in the valley yesterday translated into incredible Santa Ana winds in California, and gusts of 110 to 125 miles per hour were recorded today. By the way, I saw that blue pyramid on CBS. I didn't connect it to yours because it was just an up tilted piece of ice shaped just like a pyramid, but the report nevertheless was an interesting quickening report because it was all about how the glaciers in Alaska have retreated to unprecedented levels never before seen. It was scary, very scary. I presume you know what you're hearing. This is Ghost Dance by Cusco. Let's proceed. Let me give you some more information. Not only have we totally murdered my website, `www.artbell.com`, don't bother, it's dead. But the Ghost Lodge website is dead, and I don't just mean down because of traffic, I mean dead. I understand that Robert had about 40 phone lines available for his material. He told me during the break that it died too. And I gave out the number for my book just before the top of the hour, and all I can get is a busy. So this is the night technology died. Anyway, we're going to get to your calls. I think that now is the appropriate thing to do. What a night! I've spent some strange and unusual nights in radio, and this one goes down right near the top of the list. The Institute of Holistic Theology is accredited by the American Association of Drugless Practitioners Certification and Accreditation Board. For more information, call 1-800-949-HEAL. All right. What a strange night. I'm going to give you the numbers. Go ahead and write them down. And here's what you can do. If you cannot get through tonight, it's that kind of a night. Just write them down and give you know give it a try during the day. To get Robert Ghost Wolf's materials, you call 1-800-905-8367. Let me give it to you again. Write it down, please. 1-800-905-8367. With regard to my books, you're welcome to give it a try at 1-800-864-7991. That's 1-800-864-7991. And I don't know. This has just been a rough night on technology. Robert, welcome back.
+Well, here I am, and I think I just want to hear a little bit of this and sort of recover a little bit. Here's somebody who just faxed me. Hi, Art, from today's news right before your broadcast. Our winds in the valley yesterday translated into incredible Santa Ana winds in California, and gusts of 110 to 125 miles per hour were recorded today. By the way, I saw that blue pyramid on CBS. I didn't connect it to yours because it was just an up tilted piece of ice shaped just like a pyramid, but the report nevertheless was an interesting quickening report because it was all about how the glaciers in Alaska have retreated to unprecedented levels never before seen. It was scary, very scary. I presume you know what you're hearing. This is Ghost Dance by Cusco. All right, let's proceed. Let me give you some more information. Not only have we totally murdered my website, `www.artbell.com`, don't bother, it's dead. But the Ghost Lodge website is dead, and I don't just mean down because of traffic, I mean dead. I understand that Robert had about 40 phone lines available for his material. He told me during the break that it died too. And I gave out the number for my book just before the top of the hour, and all I can get is a busy. So, this is the- this is the night technology died. Oh, my God. Anyway, we're going to get to your calls. I think that now is the appropriate thing to do. What a night! I've spent some strange and unusual nights in radio, and this one goes down right near the top of the list. The Institute of Holistic Theology is accredited by the American Association of Drugless Practitioners Certification and Accreditation Board. For more information, call 1-800-949-HEAL. All right. What a strange night. I'm going to give you the numbers. Go ahead and write them down. And here's what you can do. If you cannot get through tonight, it's that kind of a night. Just write them down and give you know give it a try during the day. To get Robert Ghost Wolf's materials, you call 1-800-905-8367. Let me give it to you again. Write it down, please. 1-800-905-8367. With regard to my books, you're welcome to give it a try at 1-800-864-7991. That's 1-800-864-7991. And I don't know. This has just been a rough night on technology. Robert, welcome back.
 
 [02:12:02] Robert Ghost Wolf:  
 How are you? Still in there?
@@ -1067,7 +1085,7 @@ Okay.
 And I do believe with what you guys are saying wholeheartedly. And my question to Robert is, what Dannion said last night about how he was sure that you know the prayers and everything you know helped him to make it through everything.
 
 [02:13:15] Art Bell:  
-Yes.
+Yes. Yes.
 
 [02:13:15] Caller 1:  
 How he's saying that everything isn't written in stone is is people their thoughts and how they feel about things can that change the outcome?
@@ -1076,10 +1094,13 @@ How he's saying that everything isn't written in stone is is people their though
 It can absolutely change the outcome.
 
 [02:13:30] Caller 1:  
-I know there are things that are, you know, they're going to take place, you know, no matter what people's state of consciousness is. But that was my question.
+I mean, I know there are things that are, you know, they're going to take place, you know, no matter what people's state of consciousness is. But that was my question.
 
-[02:13:39] Robert Ghost Wolf:  
-All right. Well, the power of prayer definitely works, and right now what we're being called upon is to go to our spirituality, to go to our hearts. We've used everything else; it doesn't seem to work. And the one thing that we haven't relied on, with as much as with as much importance and emphasis, is on our hearts and on our prayers. It's time to wake up the spirituality that's inside of us, whatever that spirituality is.
+[02:13:39] Art Bell:  
+All right.
+
+[02:13:41] Robert Ghost Wolf:  
+Well, the power of prayer definitely works, and right now what we're being called upon is to go to our spirituality, to go to our hearts. We've used everything else; it doesn't seem to work. And the one thing that we haven't relied on, with as much as with as much importance and emphasis, is on our hearts and on our prayers. It's time to wake up the spirituality that's inside of us, whatever that spirituality is.
 
 [02:14:09] Art Bell:  
 Does that make sense to you? I guess it does. Are you there?
@@ -1544,13 +1565,13 @@ You know, it's like when you're blaming technology, it's like getting angry at G
 Yeah.
 
 [02:41:39] Robert Ghost Wolf:  
-What? What?
+What, what, what-
 
 [02:41:40] Caller 12 (Christine):  
-I guess I was.
+I guess I was- I was curious.
 
 [02:41:41] Robert Ghost Wolf:  
-What we're saying here is that, or what I'm saying, we're trying to get across is stop blaming something. Blame the misuse of it. The drugs that can heal you can kill you. The words that you speak when you're on a pulpit can or they can cripple people. The words that we speak to each other can kill people, or they can heal them. It's a matter of like our friend said earlier, we have to change consciousness. We have to change our point of reference where we're coming from.
+What we're saying here is that, or what I'm saying, we're trying to get across is stop blaming something. Blame the misuse of it. The drugs that can heal you can kill you. The words that you speak when you're on a pulpit can heal people, or they can cripple people. The words that we speak to each other can kill people, or they can heal them. It's a matter of like our friend said earlier, we have to change consciousness. We have to change our point of reference where we're coming from.
 
 [02:42:16] Caller 12 (Christine):  
 Our aura and person.
@@ -1565,7 +1586,13 @@ That's very true.
 Then all things will heal.
 
 [02:42:25] Caller 12 (Christine):  
-Okay. All right. Oh, I wanted to make ask one more question. Art, you had a guest on earlier in the week that spoke of a large solar flare.
+Okay.
+
+[02:42:26] Art Bell:  
+All right.
+
+[02:42:26] Caller 12 (Christine):  
+Oh, I wanted to make- ask one more question. Art, you had a guest on earlier in the week that spoke of a large solar flare.
 
 [02:42:33] Art Bell:  
 Yes.
@@ -1574,16 +1601,16 @@ Yes.
 And I wanted to ask Robert if that fits in anywhere with the beliefs that he's been projecting tonight, or if he did mention that and I missed it.
 
 [02:42:43] Robert Ghost Wolf:  
-I didn't mention it tonight, but it is in Winds. The solar flares are coming. We can expect them starting in February. They're going to come in succession. They're going to react upon the magnetic field of the Earth first, which will then react upon the electromagnetic field. And I'm expecting to see some very unpleasant things happen with our Star Wars things as a result of it.
+I didn't mention it tonight, but it is in Winds of Change. The solar flares are coming. We can expect them starting in February. They're going to come in succession. They're going to react upon the magnetic field of the Earth first, which will then react upon the electromagnetic field. And I'm expecting to see some very unpleasant things happen with our Star Wars things as a result of it.
 
-[02:43:09] Art Bell:  
-Okay, east of the Rockies, you're on the air with Robert Ghost Wolf. Hi.
+[02:43:07] Art Bell:  
+Hmm. Okay, east of the Rockies, you're on the air with Robert Ghost Wolf. Hi.
 
 [02:43:13] Caller 13 (Mark):  
-Robert. Mark in Metairie, Louisiana.
+Art, Robert. Mark in Metairie.
 
-[02:43:16] Art Bell:  
-Yes.
+[02:43:15] Art Bell:  
+Metairie, Louisiana. Yes, sir.
 
 [02:43:17] Caller 13 (Mark):  
 Yes, sir. Look, Robert, and a parallel, but perhaps I mean, I'm sorry, a separate, but perhaps parallel idea towards what could be the cause of the coming paradigm shift. Our leaders have us on a course of destruction, not because they sat back and said we want to destroy the earth, but because they're using everything up. You know, inevitably it could very well lead to destruction. We out here, the people in the public arena, perhaps see this. We you know we can see what's going on. We can see what's happening. So because of survival instincts or because of a conscious desire to survive, we know that we have to make changes. We know that changes have to take place. And so therefore, we rather consciously or unconsciously start making a shift towards that process.
