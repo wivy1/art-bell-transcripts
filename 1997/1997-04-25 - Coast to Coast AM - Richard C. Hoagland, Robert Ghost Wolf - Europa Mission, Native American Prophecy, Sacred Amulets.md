@@ -398,7 +398,7 @@ Popular opinion counts?
 It does. How do they do it?
 
 [00:44:08] Richard C. Hoagland:  
-They simply fax ABC News Nightline in Washington D.C. Okay. And I don't have that number handy, but it's easy to get. It's two o two area code, five five five one two one two. That gets you information. Ask for ABC News, and when you get a voice there, say you want a fax line for Nightline. You want to express an opinion on a major story they just did, and those nice folks will give you a fax number. And then you send those cards and letters in. And when Ted gets back, he won't be able to get into his office.
+They simply fax ABC News Nightline in Washington D.C. Okay. And I don't have that number handy, but it's easy to get. It's 202 area code, 555-1212. That gets you information. Ask for ABC News, and when you get a voice there, say you want a fax line for Nightline. You want to express an opinion on a major story they just did, and those nice folks will give you a fax number. And then you send those cards and letters in. And when Ted gets back, he won't be able to get into his office.
 
 [00:44:37] Art Bell:  
 Right. Well, I think that he's going to natural. He better be naturally interested as a journalist

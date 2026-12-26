@@ -564,7 +564,7 @@ When oh I hear you. When can they call this number?
 They can call right now. There's people on the phones now. All right. Area code nine four six five one six zero six. Let me give it again. Area code five zero nine. No,
 
 [01:37:05] Art Bell:  
-I'll give it. Let me give it. Okay. Five zero nine area code. The number is four six five one six zero six. But I'll tell you something. The fifty are going to be gone like in a couple of hours. Then. Probably. Yeah. Then that's it until the book, huh?
+I'll give it. Let me give it. Okay. 509 area code. The number is 465-1606. But I'll tell you something. The fifty are going to be gone like in a couple of hours. Then. Probably. Yeah. Then that's it until the book, huh?
 
 [01:37:24] Robert Ghost Wolf:  
 That's it for now. The Hopi's. Yes. A lot of Hopi prophecies. They go on endless. We could spend a whole night just talking about the Hopi prophecies. But the ones that deal with this specific time, the ones that I speak about on Last Cry, and it looks like I might even come out with a volume 2, because there wasn't enough. There wasn't enough. There was too much to put into the book, into one book. What they see now at this time is that basically we have some time between now and the year 2003. We're going to experience a major shift in energy, whether that's due to the various. Predictions about electromagnetic fields fluctuating.
