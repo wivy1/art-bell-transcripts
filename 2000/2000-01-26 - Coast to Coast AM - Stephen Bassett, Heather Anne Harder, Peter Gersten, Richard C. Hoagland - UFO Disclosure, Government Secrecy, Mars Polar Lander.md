@@ -2147,13 +2147,13 @@ I got you. All right, I've got you.
 All right. Now on December of '96, and this will be part of our web posting. There was an official test in space between Earth and Mars of the downlink signal processing capability of using the onboard laser to carry information back to Earth.
 
 [02:50:32] Art Bell:  
-I remember reading about that. Yes, we've
+I remember reading about that. Yes.
 
 [02:50:33] Richard C. Hoagland:  
-Got the documents.
+We've got the documents.
 
 [02:50:35] Art Bell:  
-All right, here's
+All right, here's-
 
 [02:50:35] Richard C. Hoagland:  
 All fits together. Now this guy had no way of knowing that Hubble was even part of our scenario.

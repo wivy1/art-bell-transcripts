@@ -3131,19 +3131,19 @@ Yes. And at that point, the orders to excommunicate the Knights Templar and to s
 Sure, I've heard all this.
 
 [02:52:39] Caller 23 (Richard):  
-Right. So a lot of it has to do with I think part of the original enmity was in that this was basically orchestrated by some less than noble figures in the Catholic Church and the noble houses of Europe. It's my contention, personal belief, that some of the you know early Masons were you know like I said very much involved with the Knights Templar, and that it's kind of a way of staying underground per se. They had to pretty much you know do some of the things they did as far as being you know a
+Right. So a lot of it has to do with I think part of the original enmity was in that this was basically orchestrated by some less than noble figures in the Catholic Church and the noble houses of Europe. It's my contention, personal belief, that some of the you know early Masons were you know like I said very much involved with the Knights Templar, and that it's kind of a way of staying underground per se. They had to pretty much you know do some of the things they did as far as being, you know-
 
-[02:53:11] Art Bell:  
-Little secret.
+[02:53:09] Art Bell:  
+A little secret.
 
 [02:53:11] Caller 23 (Richard):  
-Exactly. So that myth has been perpetuated from that time,
+Exactly.
 
-[02:53:16] Art Bell:  
-Correct.
+[02:53:11] Art Bell:  
+So, so that myth has been perpetuated from that time.
 
 [02:53:18] Caller 23 (Richard):  
-And also part of it is one of the reasons that Catholics have a bit of a problem with being in the fraternity is that obviously to those outside the fraternity you cannot disclose such items as what goes on in the lodge room, means of recognition, so forth, and for a good Catholic person you're not supposed to have any type of things that you cannot convey with your father confessor.
+Correct. And also part of it is one of the reasons that Catholics have a bit of a problem with being in the fraternity is that obviously to those outside the fraternity you cannot disclose such items as what goes on in the lodge room, means of recognition, so forth, and for a good Catholic person you're not supposed to have any type of things that you cannot convey with your father confessor.
 
 [02:53:44] Art Bell:  
 Gotcha. All right, thank you very much for the call. Well, that may be true, and then again there may be a larger secret that we don't know about, nobody knows about until you get to be a 33rd. I don't know. What I do know is we're out of time for this night. Tomorrow night, Matthew Alper, you're going to enjoy Matthew Alper or not, but you will not ignore him. From the High Desert, I'm Art Bell. Good night.

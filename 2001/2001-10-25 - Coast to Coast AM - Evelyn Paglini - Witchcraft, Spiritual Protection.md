@@ -1538,16 +1538,22 @@ Right, your website, Mystical Blend.
 And then there is `qep@msn.com`.
 
 [01:35:09] Art Bell:  
-That is your
+That is your-
 
 [01:35:10] Evelyn Paglini:  
 Email.
 
 [01:35:11] Art Bell:  
-Say it again.
+Say it again. Q-
 
 [01:35:12] Evelyn Paglini:  
-Q-E-P. `qep@msn.com`.
+Q-E-P.
+
+[01:35:14] Art Bell:  
+Q-E-P.
+
+[01:35:15] Evelyn Paglini:  
+At MSN dot com.
 
 [01:35:17] Art Bell:  
 What does that stand for?

@@ -466,13 +466,31 @@ Well, I was trying to catch you here on another one, and I'm catching you out of
 WOAI.
 
 [00:27:24] Caller 6 (Rusty):  
-Okay, but it does not seem that I'm hearing the same program as I just clicked in, and you were still talking. I just flipped my
+Okay, but it does not seem that I'm hearing the same program as I just clicked in, and you were still talking. I just flipped my radio.
 
 [00:27:31] Art Bell:  
-Radio. Well, we have a delay system, sir.
+Well, we have a delay system, sir.
 
 [00:27:33] Caller 6 (Rusty):  
-Oh, okay. So you were just talking to a gentleman about a dead a group that sings the dead. Yeah. Oh, good. Okay. I had a couple quick things I wanted to throw out at you. One, I called you about a year or so ago on one of your fast tracks.
+Oh, okay.
+
+[00:27:35] Art Bell:  
+Mm-hmm.
+
+[00:27:35] Caller 6 (Rusty):  
+So you were just talking to a gentleman about a dead- a group that sings the dead.
+
+[00:27:39] Art Bell:  
+Yeah.
+
+[00:27:40] Caller 6 (Rusty):  
+Oh, good. Okay.
+
+[00:27:41] Art Bell:  
+Yeah.
+
+[00:27:42] Caller 6 (Rusty):  
+I had a couple quick things I wanted to throw out at you. One, I called you about a year or so ago on one of your fast tracks.
 
 [00:27:48] Art Bell:  
 Yes.
@@ -981,34 +999,70 @@ The main thing I wanted to point out was up in this neck of the woods, what with
 Yes,
 
 [00:46:08] Caller 13:  
-And the ocean shipping that comes up to Duluth. We've had a lot of problems with things kind of piggybacking their way into our ecosystem and causing problems and such.
+And the ocean shipping that comes up to Duluth. We've had a lot of problems with things kind of piggybacking their way into our ecosystem and-
+
+[00:46:19] Art Bell:  
+Sure.
+
+[00:46:20] Caller 13:  
+Causing problems and such.
 
 [00:46:22] Art Bell:  
-Well, that's why I
+Well, that's why I'm-
 
 [00:46:23] Caller 13:  
-Guess we can only hope that nothing hitches a ride that develops a taste for human beings.
+I guess we can only hope that nothing hitches a ride that develops a taste for human beings.
 
 [00:46:29] Art Bell:  
 Well, see, that's why I'm a little concerned about the plans in Australia to let loose a virus to kill all the cats. Now, fine if it's just Australia, it's their country. I guess they can do what they want, but what makes us think it will stay in Australia?
 
 [00:46:44] Caller 13:  
-Yeah, it's you get messing around with things, and you never know where it's going to backfire. Can I tell you a funny kitty story? Sure, a little lighter note after that kind of cranky guy there a couple minutes ago rang. Oh, right. Although I will say you handle it pretty well, you know. Well, anyway, I got these two beautiful cats. One's a big old chubby male, and one's this sleek, beautiful Angora, all white and fluffy.
+Yeah, it's you get messing around with things, and you never know where it's going to backfire. Can I tell you a funny kitty story?
+
+[00:46:55] Art Bell:  
+Sure.
+
+[00:46:55] Caller 13:  
+A little lighter note after that kind of cranky guy there a couple minutes ago ragging on you.
+
+[00:47:00] Art Bell:  
+Oh, well, that's- Hey, listen-
+
+[00:47:01] Caller 13:  
+Although I will say you handle it pretty well, you know.
+
+[00:47:04] Art Bell:  
+Well, listen-
+
+[00:47:04] Caller 13:  
+Anyway, I got these two beautiful cats. One's a big old chubby male, and one's this sleek, beautiful Angora, all white and fluffy.
 
 [00:47:17] Art Bell:  
 Oh yes.
 
 [00:47:18] Caller 13:  
-And I never let them go outside because there's too many things up in this neck of the woods would like to munch on them, shall we say? Good on you. One day they got out, and the old tomcat came to the rescue of the little girl. That there was this predator bird diving down on her. Wow! Yeah, and I wouldn't think that this guy could punch his way out of a wet paper bag, but there he was fending off this
+And I never let them go outside because there's too many things up in this neck of the woods would like to munch on them, shall we say?
+
+[00:47:28] Art Bell:  
+Good on you. And then there's cars.
+
+[00:47:29] Caller 13:  
+But one day they got out, and the old tomcat came to the rescue of the little girl. That there was this predator bird diving down on her.
+
+[00:47:45] Art Bell:  
+Wow!
+
+[00:47:45] Caller 13:  
+Yeah, and I wouldn't think that this guy could punch his way out of a wet paper bag, but there he was fending off this-
 
 [00:47:57] Art Bell:  
-Big bird,
+Big bird?
 
 [00:47:58] Caller 13:  
-Big hawk, big bird.
+Big hawk, yeah.
 
 [00:47:59] Art Bell:  
-Well, look, they're fighting for their lives. Cornered, that's what they do. You know.
+Big bird. Well, look, they're fighting for their lives. Cornered, that's what they do. You know.
 
 [00:48:04] Caller 13:  
 Thanks very much.
@@ -1149,13 +1203,13 @@ Thirty five years of reporting from war zones. Fascinating book.
 I have learned though over the years when you finally see Peter Arnett take up residence on top of a building in a city, then you can be sure that it's going to be bombed within 24 hours.
 
 [00:52:04] Caller 15 (Matt):  
-Oh, absolutely! He'd be a fascinating guest. He
+Oh, absolutely! He'd be a fascinating guest.
 
 [00:52:07] Art Bell:  
-Would, yes, he will. Oh
+He would. Yes, he will.
 
 [00:52:08] Caller 15 (Matt):  
-My goodness, the stories are just unbelievable.
+Oh my goodness, the stories are just unbelievable.
 
 [00:52:10] Art Bell:  
 I'd love to ask him about the baby milk factory.
@@ -1359,10 +1413,10 @@ Hi, Ed.
 Yeah, I want to talk about the guy that was talking about earlier about the flammable drinking water.
 
 [01:02:58] Art Bell:  
-Oh yeah, flammable drinking water. Just what we
+Oh yeah, flammable drinking water. Just what we need.
 
 [01:03:01] Caller 20 (Ed):  
-Need. No such thing in this town, bud.
+No such thing in this town, bud.
 
 [01:03:03] Art Bell:  
 That's good.
@@ -3090,16 +3144,28 @@ Hey, let's say we meet in the middle and set our clocks back half an hour and le
 That. That you know, maybe that would be the kind of protest that would finally get somebody's attention.
 
 [02:14:33] Caller 45:  
-Hey, Art. Yes, sir. I've been listening to you now for about two years, and here recently, with going through Clinton's term up in his office, you talk, you you distress me. I'm
+Hey, Art.
+
+[02:14:35] Art Bell:  
+Yes, sir.
+
+[02:14:35] Caller 45:  
+I've been listening to you now for about two years, and here recently, with going through Clinton's term up in his office, you talk, you you distress me.
 
 [02:14:49] Art Bell:  
-Sorry, you're distressed.
+I'm sorry you're distressed.
 
 [02:14:51] Caller 45:  
-Two years ago, we wanted Republicans,
+Two years ago, we wanted Republicans.
 
-[02:14:56] Art Bell:  
-Right? Yes.
+[02:14:57] Art Bell:  
+Mm-hmm.
+
+[02:14:57] Caller 45:  
+Right?
+
+[02:14:58] Art Bell:  
+Yes.
 
 [02:14:58] Caller 45:  
 Why don't we want them still?

@@ -556,7 +556,13 @@ So that later I can bring someone back who can help me, and I can show this thin
 Make sense, sure.
 
 [00:34:57] Jonathan Reed:  
-Because this was something to be seen. This was something like I had never seen before. Never, I was never a believer of UFOs or aliens or conspiracies. I was a disbeliever, but this changed my mind.
+Because this was something to be seen. This was something like I had never seen before.
+
+[00:35:03] Art Bell:  
+That's obvious.
+
+[00:35:03] Jonathan Reed:  
+And I never- I was never a believer of UFOs or aliens or conspiracies. I was a disbeliever, but this changed my mind.
 
 [00:35:14] Art Bell:  
 Yeah, that would do it. And so somehow, you made it all the way back to your car with this creature. That's an hour and a half walking with the creature. Is that right?
@@ -2953,10 +2959,10 @@ And also, in your first interview,
 Yes,
 
 [02:14:23] Caller 27 (Ray):  
-You said the alien shook. Was it a fast shake? I mean, like it was like you couldn't even see it, or was shaking as if
+You said the alien shook. Was it a fast shake? I mean, like it was like you couldn't even see it, or-
 
-[02:14:32] Jonathan Reed:  
-The same visual shaking as a paint can in a paint shaker, where you almost can't see it, but yet you can see the outline of it.
+[02:14:30] Jonathan Reed:  
+Was shaking as if- The same visual shaking as a paint can in a paint shaker, where you almost can't see it, but yet you can see the outline of it.
 
 [02:14:43] Art Bell:  
 More of a vibration than a shake, almost.

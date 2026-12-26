@@ -100,13 +100,22 @@ Yes, but he can't, though, because you know a lot of the people who call and say
 Well,
 
 [00:35:23] Art Bell:  
-He
+He does.
 
 [00:35:23] Caller 1 (Miriana):  
-Does. What he'll do is he'll just get tell the Europeans not to ask, okay, or create a crisis of some kind where you know he does he kind of does something that looks okay. But my other thing on the-
+I think what he'll do is he'll just get- tell the Europeans not to ask, okay, or create a crisis-
+
+[00:35:31] Art Bell:  
+Yeah.
+
+[00:35:31] Caller 1 (Miriana):  
+Of some kind where, you know, he does- he kind of does something that looks okay. But my other thing on the-
 
 [00:35:37] Art Bell:  
 Well, I bet you he's already telling them please don't ask.
+
+[00:35:39] Caller 1 (Miriana):  
+Right.
 
 [00:35:40] Caller 1 (Miriana):  
 Don't ask. On this is a change of subject, but on your Alien Line, thank you. I was trying for days to get it in, but one person called in and it piqued my curiosity. You can answer this off the air. He asked you if they are, if some of them were real, and whether you thought they were, and you said a few of them really gave you the heebie-jeebies.
@@ -953,16 +962,22 @@ They're actually- they're selling missiles to Pakistan and selling missile parts
 Missile parts for the same missiles to Iran.
 
 [01:33:47] Art Bell:  
-That's
+That's-
 
 [01:33:48] Caller 14:  
 Why would that be?
 
 [01:33:50] Art Bell:  
-Well, instead of selling whole missiles, hell, I don't know. Okay,
+Well, instead of selling whole missiles, I- hell, I don't know. They're just-
 
 [01:33:53] Caller 14:  
-But I, you know, and then we've got Russia, who is building the reactor, you know, for Iran.
+Really?
+
+[01:33:54] Art Bell:  
+They're sell-
+
+[01:33:54] Caller 14:  
+Okay, but I, you know, and then we've got Russia, who is building the reactor, you know, for Iran.
 
 [01:34:02] Art Bell:  
 Yes.

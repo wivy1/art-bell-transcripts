@@ -89,22 +89,28 @@ Okay. Long story short, she discovered in using electro acupuncture and on follo
 Okay. Well, yeah. Okay. Thank you. I've had that advice from many that acupuncture and it probably works. I think personally that a lot of it is what you think will work. If you believe something will work, then it works. That's of course the placebo effect, and that's why you get so many different pieces of advice from different people. There is this new drug that's supposed to help. Now, as you know, I've cut my smoking down to about four cigarettes a day, except when I'm on the air. Then I slip, and when the power went out, I slipped under stress, severe stress. When when the power dumped here in the valley and everybody was freezing and we were trying to you know see what equipment had died and it was just a rat race. I smoked, I caved, and I smoked. So under severe stress, or on the radio, and this is not stress for me; it's fun, but it's connected to smoking. Now going back to the very first thing you said in the conversation regarding weather forecasts, I don't think they're forecasts so much as they are observations. Now, they may get paid a lot of money to make these forecasts, so-called, but they really seem more like observations. In other words, look outside and see what it's doing. Yes, we forecast that it would be clear, but damn, look, it's raining. We better change it and say rain because that's what it's doing. First-time caller line, J C. Not the J C. I understand, but J C. Nevertheless, in Arizona, you're on the air.
 
 [00:26:43] Caller 3:  
-Yes, Mister Bell. Well, about three weeks ago, I was recruited by J C. As one of his lieutenants, his disciple.
+Yes, Mister Bell.
+
+[00:26:45] Art Bell:  
+Mm-hmm.
+
+[00:26:47] Caller 3:  
+Well, about three weeks ago, I was recruited by J C. as one of his lieutenants, his-
+
+[00:26:55] Art Bell:  
+Oh.
+
+[00:26:56] Caller 3:  
+Disciple.
 
 [00:26:57] Art Bell:  
-Well, he
+Well, he needs help.
 
 [00:26:57] Caller 3:  
-Needs
-
-[00:26:57] Art Bell:  
-Help,
-
-[00:26:58] Caller 3:  
-Mister Bell.
+But you know what, Mister Bell?
 
 [00:26:58] Art Bell:  
-Since Ed Edna has left, He needs help.
+You know, ever since Ed- Edna has left, he needs help.
 
 [00:27:01] Caller 3:  
 Well, right now, currently, he's trying to ask people in the IRS to find out where she is, and I don't want to be part of that. Me personally, I'd like to say on the air that I'd like to quit his organization because his obsession of you and Mr. Noory is doggone pathetic. I remember listening to the show before I was recruited. I mean, one of the very first things that he does is make me change my last name.
@@ -361,7 +367,7 @@ A few thousand feet, perhaps at the most, but you know, most people going about 
 That was my next question. What are you seeing?
 
 [00:39:58] Ed Sherwood:  
-Well, we're seeing all kinds of things. We have been witnessing spheres, for example, that appear almost on cue to certain things that we've been doing, holding stationary positions for up to 15 minutes. We've had a large, white, opaque white worm-looking thing in the sky, or tubular object, very large. The one we filmed on the ninth, September tenth, looked more than 100 feet long. Imagine a large white maggot in the sky, scalloped-edged, round ball on each end, moving against the wind. And I filmed this for 30 minutes and filmed it clearly flying against the wind. You can see the palm trees all going in one direction, and this thing is going in the opposite direction. And after about 20 minutes of filming it, it dissolved down into a much smaller object, but with many bright spheres below it, which just popped on like stars in daytime. And then the whole lot flew away in formation, maintaining their formation at speed. So it was like I'm calling this a UFO sphere container. We've now seen several of these, and they've been seen in Mexico, filmed as well in Mexico and a further parts of the world. And oftentimes, they are seen in conjunction with multiple spheres. And we've now filmed the apparent process of a long, white, opaque object that you can't see through becoming a UFO fleet. What is called a UFO fleet and flying away, and we filmed it.
+Well, we're seeing all kinds of things. We have been witnessing spheres, for example, that appear almost on cue to certain things that we've been doing, holding stationary positions for up to 15 minutes. We've had a large, white, opaque white worm-looking thing in the sky, or tubular object, very large. The one we filmed on the ninth, September tenth, looked more than 100 feet long. Imagine a large white maggot in the sky, scalloped-edged, round ball on each end, moving against the wind. And I filmed this for 30 minutes and filmed it clearly flying against the wind. You can see the palm trees all going in one direction, and this thing is going in the opposite direction. And after about 20 minutes of filming it, it dissolved down into a much smaller object, but with many bright spheres below it, which just popped on like stars in daytime. And then the whole lot flew away in formation, maintaining their formation at speed. So it was like I'm calling this a UFO sphere container. We've now seen several of these, and they've been seen in Mexico, filmed as well in Mexico and further parts of the world. And oftentimes, they are seen in conjunction with multiple spheres. And we've now filmed the apparent process of a long, white, opaque object that you can't see through becoming a UFO fleet. What is called a UFO fleet and flying away, and we filmed this.
 
 [00:41:50] Art Bell:  
 God, all right. It's hard to even know where to begin. Again, this is a very heavily populated area. You know, it's a very heavily populated area, and there should be other eyewitnesses.
@@ -424,13 +430,19 @@ In my experience, I can say that I've experienced both. I've had close encounter
 Okay, well, I'm going to tell you right now that most of the people who are going to go up to the website and look at these photographs are going to say, "Well, they're the usual collection of fuzzy images, and I can't tell what these are. I have no reference. I have no trees. I have no buildings. I have no. I have nothing. No reference for these images that are kind of fuzzy."
 
 [00:52:55] Ed Sherwood:  
-Yeah, these are just cropped images that we've thrown up there to show you the object. Yes,
+Yeah, these are just cropped images that we've thrown up there to show you the object. These aren't-
 
 [00:52:59] Kris Sherwood:  
-There are MPEGs on our website. We have MPEGs. If people go to the reports on our site, many of these are on there in the form of MPEGs where they
+Yes, there are MPEGs on our website. We have MPEGs. If people go to the reports on our site, many of these are on there-
+
+[00:53:05] Ed Sherwood:  
+Yeah.
+
+[00:53:05] Kris Sherwood:  
+In the form of MPEGs where they can be seen moving.
 
 [00:53:07] Ed Sherwood:  
-Can see moving. If you go to the news page on our website, `cropcircleanswers.com`, or go to the Ed and Kris Sherwood UFO Sightings page and click on some of the images. Instead of seeing the one thumbnail that you will see on the page that you have linked, you may see the whole report and you'll see more images. And also, as Kris has mentioned, there are we have posted some MPEGs so you can get more of an idea. But we are very unfunded here, and we are also you know we could do better with better equipment. But I ask the audience that's looking at the pictures to have an open mind, to follow the links, to look at the pages on our website where we give more information. And you know, if they're interested, digest that because yes, these images aren't crystal clear. They these objects were very close, but not close enough to give you that much detail. But if you watch the footage, some of the pieces we've got are very, very compelling. At least as compelling as some of the best out there.
+If you go- If you go to the news page on our website, `cropcircleanswers.com`, or go to the Ed and Kris Sherwood UFO Sightings page and click on some of the images. Instead of seeing the one thumbnail that you will see on the page that you have linked, you may see the whole report and you'll see more images. And also, as Kris has mentioned, there are we have posted some MPEGs so you can get more of an idea. But we are very unfunded here, and we are also you know we could do better with better equipment. But I ask the audience that's looking at the pictures to have an open mind, to follow the links, to look at the pages on our website where we give more information. And you know, if they're interested, digest that because yes, these images aren't crystal clear. They these objects were very close, but not close enough to give you that much detail. But if you watch the footage, some of the pieces we've got are very, very compelling. At least as compelling as some of the best out there.
 
 [00:54:18] Kris Sherwood:  
 And many of them, we want to say, we don't believe necessarily have beings aboard. Some of these things appear to be probes and smaller objects, devices of some sort. So that we don't.
@@ -568,10 +580,16 @@ And they are definitely worth watching. I mean, the image number 4, for example,
 It flew to a dead stop just as it was about to pass out of vision, and stayed dead still in the air for quite some time. And then it proceeded to backtrack the whole distance that it had flown, and Ed filmed the whole sighting.
 
 [01:07:31] Ed Sherwood:  
-I was just actually thinking at the time while I was filming it, I'm going to lose you now. You're going to go behind a building, and that's it, end of sighting. And as soon as I thought that, this object stopped on a dime and just stayed completely still in a strong gusting wind for two minutes. And it's very impressive to even watch the footage to see that. That's why I'm
+I was just actually thinking at the time while I was filming it, I'm going to lose you now. You're going to go behind a building, and that's it, end of sighting. And as soon as I thought that, this object stopped on a dime and just stayed completely still in a strong gusting wind for two minutes. And it's very impressive to even watch the footage to see that.
 
 [01:07:51] Art Bell:  
-Saying, Ed. One of two things is happening. Either there's a communication going on between you and the objects, and/or you're manifesting them yourself.
+Well, that's what I'm saying, Ed. One of two things is happening. Either there's a communication going on between you and the objects-
+
+[01:07:58] Ed Sherwood:  
+There is.
+
+[01:07:59] Art Bell:  
+And/or you're manifesting them yourself.
 
 [01:08:01] Ed Sherwood:  
 I can tell you, as God is my witness, I've experienced this so many times. I can tell you, I'm not asking anyone to believe in what we're saying, but just keep an open mind to it. From my experience, which is has, I've had many close encounters from the first to the fifth kind. These are not manifested. These were invited. These were specifically invited. Many of these, most of these, were invited to. We sent out a specific invitation to extraterrestrial benevolent intelligences to participate in the meditations. And
@@ -676,13 +694,13 @@ But you were willing it to appear. You were transmitting. But you were transmitt
 We were transmitting a form, a design, for the circle-making intelligence or intelligences to make. So we just visualized it, but we had no idea if it would appear. And so, I'm trying to say here that here's an example where a group of people visualized the same thing, and then it manifested. But in my mind, think more of a global poltergeist than something extraterrestrial, because most of these non-man-made pictograms, in our view, were not made by an extraterrestrial intelligence at all, but are more the manifestations of. what you could think of metaphorically as a global poltergeist, not a poltergeist in the usual sense of the term-you know, an aggressive or angry type of energy generated from a living human individual or someone deceased-but think more of the collective mind energy of the planet. In fact, it's more than that. But we are involved in this process very much in the creative process of most non-man-made cultural creation. And an analogy I could use is: some years ago, Kris and I attended a presentation given by the world-famous psychic Uri Geller. And in the palm of his hand, a miracle occurred, which we witnessed only a foot and a half away from. We saw someone put in his palm a hard radish seed, ungerminated, you know, rock hard, straight from a packet, just opened, plopped in his hand. Within seconds, this seed was sprouting a stem and leaves in the palm of his hand. Now, in my understanding of psychokinesis, and I've experienced many times poltergeist effects and similar things throughout my life. Uri did not create that. He did not make that happen. Except that by applying his consciousness, by surrendering himself to something greater, that force came through and worked that little miracle or great miracle. We feel that the human mind or minds, because in some cases it is, it can involve up to millions of minds. The energy of combined human consciousness has helped to co-create these formations. But we are living in a time when many things are being revealed to us if we're paying attention, and I think that in addition to extraterrestrial reality revealing itself. We have also been witnessing in the crop circle phenomenon signs affirming the reality of what we could even call God. I these are miracles. These were miracles that happened in the field. These were created events from a cosmic, universal mind, maybe the ultimate collective mind we can conceive of. And why do we think this? Because the message that has been given repeatedly, and the answer that's been given to the question that many people, including ourselves, have asked, who and what is behind this phenomenon? Who and what is really has been creating this worldwide phenomenon? The answer to that question has been given for more than 20 years, every year in the fields up until night two thousand and one in England, and it repeatedly stated divine, infinite, universal, and it did this through giving us formations where multicultural symbols, sacred symbols, typically were combined to reveal this answer. I think
 
 [01:27:35] Kris Sherwood:  
-Yes, and in such perfect geometrical construction, sacred geometry, but also sacred geometrical proportions, and without having diagrams, it's really hard to describe. But having the spacing and sizing of all the elements precisely, geometrically sized and tangented, and a
+Yes, and in such perfect geometrical construction, sacred geometry, but also sacred geometrical proportions, and without having diagrams, it's really hard to describe. But having the spacing and sizing of all the elements precisely, geometrically sized and tangented, and-
 
 [01:27:55] Ed Sherwood:  
-Beautiful
+A beautiful example-
 
 [01:27:56] Art Bell:  
-Example. How do you? How do you? What I want to ask is how you know that that's what it's saying.
+How do you- How do you- What I want to ask is how you know that that's what it's saying.
 
 [01:28:01] Ed Sherwood:  
 Well, for example, if people who can look go to page 2 and look at image number 5, this was the first pictogram that I decoded or deciphered back in 1990. This is the formation that very much opened my eyes to the metaphorical language of non-man-made crop circle pictograms, and it was a very beautifully simple formation. It was almost like a mathematical formula, just like E equals MC squared.
@@ -700,22 +718,28 @@ All right. All right. For both of you, how do you discern, if you would please? 
 Through a preponderance of evidence, which includes biophysical evidence, mathematical, symbolic, geometric, physical, logistical, phenomenal. There are many things we look at to determine that.
 
 [01:30:36] Kris Sherwood:  
-Yes, sometimes it's very easy. Yeah. Yes, and after you've seen so many formations, it you can almost on site get a good sense of what the source is, and as Ed has said before, and we've said before, it's as if a graphologist studying handwriting. You,
+Yes, and like-
+
+[01:30:36] Ed Sherwood:  
+Sometimes it's very easy.
+
+[01:30:37] Kris Sherwood:  
+And like- Yeah. Yes, and after you've seen so many formations, it you can almost on site get a good sense of what the source is, and as Ed has said before, and we've said before, it's as if a graphologist studying handwriting. You-
 
 [01:30:55] Ed Sherwood:  
 We are like that.
 
 [01:30:56] Kris Sherwood:  
-We've
+When you-
 
 [01:30:56] Ed Sherwood:  
-Studied it like that.
+We've studied it like that.
 
 [01:30:57] Kris Sherwood:  
-Yes, when you've studied handwriting enough, you can recognize a certain handwriting. You can pick it out out of hundreds of others. You can recognize the characteristics and the signs that signify, you know, the source of that handwriting. We've
+Yes, when you've studied handwriting enough, you can recognize a certain handwriting. You can pick it out out of hundreds of others. You can recognize the characteristics and the signs that signify, you know, the source of that handwriting.
 
 [01:31:13] Ed Sherwood:  
-Made a great study or big study, I should say, of the possible design symbolism or meaning of these formations. That what what is the communication? So we've spent a lot of time looking at the symbols and symbology, and imagine you study a dozen people's handwriting for 15 years. You are going to become very sensitive after a while to the little inflections and nuances and particularities of one person's way of communicating. Well, in the same way, we have studied hundreds and hundreds of formations year in year out, and like we feel like we're in the position of the man that decoded hieroglyphics. I forget the gentleman's name right now, Frenchman in the turn of the century. He, you know, many people tried to decipher hieroglyphics, and eventually one person did deciphering the Rosetta Stone, and that opened up the whole world of hieroglyphics to him. Well, if someone was to slip him a sheet of paper showing real hieroglyphics and fake ones, even ones that are just you know adjustments to slightly different things.
+We've made a great study or big study, I should say, of the possible design symbolism or meaning of these formations. That what what is the communication? So we've spent a lot of time looking at the symbols and symbology, and imagine you study a dozen people's handwriting for 15 years. You are going to become very sensitive after a while to the little inflections and nuances and particularities of one person's way of communicating. Well, in the same way, we have studied hundreds and hundreds of formations year in year out, and like we feel like we're in the position of the man that decoded hieroglyphics. I forget the gentleman's name right now, Frenchman in the turn of the century. He, you know, many people tried to decipher hieroglyphics, and eventually one person did deciphering the Rosetta Stone, and that opened up the whole world of hieroglyphics to him. Well, if someone was to slip him a sheet of paper showing real hieroglyphics and fake ones, even ones that are just you know adjustments to slightly different things.
 
 [01:32:27] Art Bell:  
 He would know.
@@ -835,16 +859,40 @@ Yeah, it's like the spiritual part of it kind of shrunk back and just left the h
 The phenomenon became overrun by the hoaxes, and very much reduced down to infighting groups and individuals. And we found ourselves increasingly over time more and more alone within this apparent community of researchers, which is not really the case. Obviously, there are different views, different opinions, and but what we've run up against over and over again is a very strong element that does not want to find out the answers to this phenomenon, and would rather pursue pumping the mystery and actually making money and living through the myth of the continuance of this phenomenon.
 
 [01:51:47] Art Bell:  
-Okay, what about you? Are you Ed and Kris making money at this, or do you?
+Okay, what about you? Are you, Ed and Kris, making money-
+
+[01:51:51] Ed Sherwood:  
+No.
+
+[01:51:51] Art Bell:  
+At this, or do you-
+
+[01:51:52] Kris Sherwood:  
+No, no.
 
 [01:51:52] Ed Sherwood:  
-No, no, absolutely not. We've not made a dime. In fact, we've been
+We've not made a-
+
+[01:51:53] Art Bell:  
+No, you do not.
+
+[01:51:53] Kris Sherwood:  
+Absolutely not.
+
+[01:51:53] Ed Sherwood:  
+We've not made a dime. In fact, we're- we've been made broke over and over.
 
 [01:51:56] Kris Sherwood:  
-Totally self-funded and put all of our funds into this
+We're totally self-funded and put all of our funds into-
+
+[01:51:59] Ed Sherwood:  
+But-
+
+[01:51:59] Kris Sherwood:  
+Into this project.
 
 [01:52:00] Ed Sherwood:  
-Project. But let me just add a positive thing to that, though. I would like to say to the audience that despite us saying that we have not seen a non-manmade formation in England since 2001, and that most and that the phenomenon from what we consider to be the primary source has mostly stopped, if you look back 20 years, look at what has appeared over the last 20 years as non-manmade pictographic formations. We have had several hundred in that time, so the fact that it has not is not continuing, does not take away the fact that we have already had an incredible series of visual communications and other things referenced in them.
+But let me just add a positive thing to that, though. I would like to say to the audience that despite us saying that we have not seen a non-manmade formation in England since 2001, and that most and that the phenomenon from what we consider to be the primary source has mostly stopped, if you look back 20 years, look at what has appeared over the last 20 years as non-manmade pictographic formations. We have had several hundred in that time, so the fact that it has not is not continuing, does not take away the fact that we have already had an incredible series of visual communications and other things referenced in them.
 
 [01:52:47] Art Bell:  
 Okay, and you maintain, both of you, that it has stopped because it is understood.

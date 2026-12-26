@@ -154,46 +154,70 @@ The comet?
 Yeah. Oddly,
 
 [00:07:35] Chuck Shramek:  
-That's another odd aspect of my story, Whitley. And I was so driven to get out there night after night after night. I mean, for months I was out there. And it's almost as if my job's over, and I haven't I have not gone back out and imaged the comet. Another factors is that where I live here, the comet window of opportunity was getting shorter and shorter and shorter. That's right. I know the 20 minutes or so in that picture was taken.
+That's another odd aspect of my story, Whitley. And I was so driven to get out there night after night after night. I mean, for months I was out there. And it's almost as if my job's over, and I haven't I have not gone back out and imaged the comet. Another factors is that where I live here, the comet window of opportunity was getting shorter and shorter and shorter.
+
+[00:08:00] Whitley Strieber:  
+That's right. I know that.
+
+[00:08:00] Chuck Shramek:  
+And was down to about 20 minutes or so when that picture was taken.
+
+[00:08:03] Art Bell:  
+Mm-hmm.
 
 [00:08:03] Whitley Strieber:  
 Yeah.
 
 [00:08:04] Chuck Shramek:  
-Just because of my trees and the position of my house
+Just because of my trees and the position of my house and what have-
 
 [00:08:07] Art Bell:  
-And what have. Uh huh. In other words, it's getting pretty low on the horizon.
+Uh huh. In other words, it's getting pretty low on the horizon.
 
 [00:08:10] Chuck Shramek:  
 Yeah. Well, I can't even see it from where I live now. I'd have to go outside of town and get a good clear western horizon view.
 
 [00:08:16] Art Bell:  
-I see. Well, I think even your photograph is not that easily debunked. But when you're talking to a newspaper, it is easily debunked. They just say, "Oh, it was a star."
+I see. Well, I think even your photograph is not that easily debunked. But when you're talking to a newspaper, it is easily debunked.
+
+[00:08:28] Whitley Strieber:  
+Sure.
+
+[00:08:28] Art Bell:  
+They just say, "Oh, it was a star."
 
 [00:08:29] Chuck Shramek:  
-Oh,
+Oh, sure, they call-
 
 [00:08:30] Whitley Strieber:  
-Sure. They're not there. They're not there to deliver the facts. They're there to debunk. So if you come up with a good explanation for whatever debunking method they've chosen, then they're simply going to choose another.
+Yeah, they're not there. They're not there to deliver the facts. They're there to debunk. So if you come up with a good explanation for whatever debunking method they've chosen, then they're simply going to choose another.
 
 [00:08:44] Art Bell:  
-And then one other thing, Chuck. There is there's new information that you didn't hear because you didn't hear the first part of the program. But Whitley earlier in the week contacted the British. What what is it? The
+And then one other thing, Chuck. There is there's new information that you didn't hear because you didn't hear the first part of the program. But Whitley earlier in the week contacted the British- What, what is it, Whitley?
 
 [00:08:56] Whitley Strieber:  
-Royal Astronomical Observatory in
+The Royal Astronomical Observatory in Greenwich.
 
 [00:08:58] Art Bell:  
-Greenwich. And early in the week, you'll be interested to know, Chuck. They admitted to Whitley on the phone. Yes, the there is an object there.
+And early in the week, you'll be interested to know, Chuck. They admitted to Whitley on the phone. Yes, the there is an object there.
 
 [00:09:06] Whitley Strieber:  
-Quite cheerfully. Oh, yes, we're aware of that, and we're looking into it. Was the phrase? I guess you could say, at a pinch, that the man was simply saying they were aware of the story. But I don't think so. The way the conversation ran, it was clear that they were aware of the object, no matter what they may say in retrospect. At the time I first talked to them, they were aware of the object. In my opinion, that's what I was being told.
+Quite cheerfully. "Oh, yes, we're aware of that, and we're looking into it," was the phrase.
+
+[00:09:11] Chuck Shramek:  
+Uh-huh.
+
+[00:09:11] Whitley Strieber:  
+I guess you could say, at a pinch, that the man was simply saying they were aware of the story. But I don't think so. The way the conversation ran, it was clear that they were aware of the object, no matter what they may say in retrospect. At the time I first talked to them, they were aware of the object. In my opinion, that's what I was being told.
 
 [00:09:32] Chuck Shramek:  
 It's interesting to see the backtracking done, and of course I read your comments, Whitley, on the Japanese observatory.
 
+[00:09:40] Whitley Strieber:  
+Yes.
+
 [00:09:40] Art Bell:  
-Yes, yes,
+Yes.
 
 [00:09:41] Chuck Shramek:  
 And that odd shuffle. So there's something going on, and and you know, I followed the web. I sensed back in May that there's stuff going on here because the good pictures started disappearing.
@@ -721,19 +745,22 @@ Exactly. Wildcard line, you're on the air with Whitley Strieber and Art Bell. Hi
 Hi, Michael from Columbia, South Carolina.
 
 [00:47:51] Art Bell:  
-Hi, Michael. Hi,
+Hi, Michael.
 
 [00:47:52] Whitley Strieber:  
-Michael.
+Hi, Michael.
 
 [00:47:52] Caller 8 (Michael):  
 What a pleasure to be talking to both of you, gentlemen.
 
+[00:47:54] Art Bell:  
+Thank you.
+
 [00:47:54] Whitley Strieber:  
-Thanks. I'd
+Thanks.
 
 [00:47:55] Caller 8 (Michael):  
-Like to make a comment and ask Whitley a question, kind of a little bit off the subject. But first of all, I really I think that we as a culture suffer from a little bit of instant gratification, and you know we want instant food, we want instant entertainment, and I think we want instant answers and solutions to incredibly complex problems.
+I'd like to make a comment and ask Whitley a question, kind of a little bit off the subject. But first of all, I really I think that we as a culture suffer from a little bit of instant gratification, and you know we want instant food, we want instant entertainment, and I think we want instant answers and solutions to incredibly complex problems.
 
 [00:48:15] Whitley Strieber:  
 Yes,
