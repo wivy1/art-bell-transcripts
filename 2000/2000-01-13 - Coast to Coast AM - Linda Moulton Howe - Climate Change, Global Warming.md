@@ -924,10 +924,34 @@ Yes, it is. I have a quick question, kind of physics sort of thing.
 Sure.
 
 [01:43:32] Caller 5:  
-If you stick some ice cubes in a glass of water and let them melt, the water level doesn't rise. That's right. That's right. So if all that ice up north is just floating there, then how is that melting going to affect the-
+If you stick some ice cubes in a glass of water and let them melt—
+
+[01:43:35] Art Bell:  
+Yeah.
+
+[01:43:35] Caller 5:  
+The water level doesn't rise.
+
+[01:43:37] Art Bell:  
+That's right.
+
+[01:43:37] Linda Moulton Howe:  
+That's right.
+
+[01:43:38] Caller 5:  
+So if all that ice up north is just floating there, then how is that melting going to affect the-
+
+[01:43:45] Art Bell:  
+It's not.
 
 [01:43:45] Linda Moulton Howe:  
-It's not. It doesn't affect sea level rise. The Arctic. What it is affecting is that that is fresh water that is melting into the salty Atlantic, and that very important North Atlantic Drift and other currents. When you have a lot of fresh water that is coming into salty water, it dilutes the salt. Okay. And when you dilute the salty water, you change the density of the water. When you change the density of the water to a certain degree, it's going to change the speed of the current. That is what scientists have been monitoring, and they have been seeing some changes in the North Atlantic Drift.
+It doesn't affect sea level rise. The Arctic. What it is affecting is that that is fresh water that is melting into the salty Atlantic, and that very important North Atlantic Drift and other currents. When you have a lot of fresh water that is coming into salty water, it dilutes the salt.
+
+[01:44:07] Caller 5:  
+Okay.
+
+[01:44:07] Linda Moulton Howe:  
+And when you dilute the salty water, you change the density of the water. When you change the density of the water to a certain degree, it's going to change the speed of the current. That is what scientists have been monitoring, and they have been seeing some changes in the North Atlantic Drift.
 
 [01:44:26] Art Bell:  
 I think what he's asking is, with the old ice cube in the glass question, you have said that ocean levels, as a result of what's going on, will ultimately rise. How can that happen? He says.
@@ -936,13 +960,22 @@ I think what he's asking is, with the old ice cube in the glass question, you ha
 Okay, that is from the glacial ice melt that is coming off of the land all over the world, and Antarctica. There have been massive ice shelves down there that have been melting. The next big question is, will there be accelerated melt of the ice that is on land at the Antarctic?
 
 [01:45:00] Art Bell:  
-Like the Ross Ice Shelf,
+Like the Ross Ice Shelf.
+
+[01:45:01] Caller 5:  
+Right.
 
 [01:45:01] Linda Moulton Howe:  
-And yes, and as the West Antarctic Ice Shelf is more fragile, if that ice starts coming off into the ocean from land, then that is going to raise sea level. But it is not just dependent upon Antarctica. Glaciers, glaciers have been melting all over the world at a rapid rate, and that is runoff from the land into the sea. And any runoff from the land into the sea is contributing to sea level rise.
+And yes, and as the West Antarctic Ice Shelf is more fragile, if that ice starts coming off into the ocean from land, then that is going to raise sea level. But it is not just dependent upon Antarctica. Glaciers, glaciers have been melting all over the world at a rapid rate, and that is runoff from the land into the sea. And any runoff from the land into the sea—
+
+[01:45:28] Caller 5:  
+Right, that's what—
+
+[01:45:28] Linda Moulton Howe:  
+Is contributing to sea level rise.
 
 [01:45:30] Art Bell:  
-I'm glad to clarify that, sir.
+I'm glad you clarified that, sir.
 
 [01:45:31] Caller 5:  
 Thank you very much.
