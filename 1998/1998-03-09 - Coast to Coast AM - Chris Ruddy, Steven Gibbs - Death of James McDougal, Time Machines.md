@@ -1616,10 +1616,10 @@ Yeah.
 They probably said, "What the hell is this?"
 
 [01:36:39] Steven Gibbs:  
-Well, they didn't want any information to be let out in Canada. See, they're really a bunch of SOBs because a lot of people in Canada listen to you right now.
+Well, they didn't want any of the information to be let out in Canada. See, they're really a bunch of SOBs as far as-
 
-[01:36:49] Art Bell:  
-Be careful what you call them.
+[01:36:46] Art Bell:  
+Now, be careful, because a lot of people in Canada listening to me right now. Be careful what you call them.
 
 [01:36:51] Steven Gibbs:  
 Yeah, yeah, yeah, that's true.

@@ -2555,10 +2555,16 @@ No, don't take anything. Just tell me what you're talking about. Who's trying to
 They're trying to take $400 from me right now
 
 [02:34:55] Art Bell:  
-From
+From-
 
 [02:34:56] Caller 26:  
-The basket case because they took my my Valium from me.
+The basket case
+
+[02:34:57] Art Bell:  
+For-
+
+[02:34:57] Caller 26:  
+Because they took my my Valium from me.
 
 [02:34:59] Art Bell:  
 All right. Well, goodbye. They took my Valium. They took my bicycle. They took my Continental. I don't know where you were going with that, and it's too bad you couldn't become calm and quiet enough so that we could approach it one thing at a time and find out what you were really talking about, but I don't think you knew what you were talking about, sir. First time caller line, you're on the air. Hello.
