@@ -1050,8 +1050,8 @@ The moment when video could be brought out, I believe, has passed. That's not to
 [01:45:51] Art Bell:  
 An opportunity. All right, Victor, is there any more video that you have other than that?
 
-[01:45:58] Victor:  
-No, there is not.
+[01:45:57] Victor:  
+No. No. No, there is not.
 
 [01:45:59] Art Bell:  
 That is totally-

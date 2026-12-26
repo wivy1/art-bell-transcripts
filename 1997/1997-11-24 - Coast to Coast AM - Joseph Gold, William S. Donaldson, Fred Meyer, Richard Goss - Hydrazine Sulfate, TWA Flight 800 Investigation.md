@@ -1477,10 +1477,10 @@ I want to go back to this thing about... He mentioned an El Al airplane. I have 
 Right.
 
 [02:48:01] Caller 7 (Ron):  
-Now, the one of them went up to take off, and it started to take off, experienced some kind of minor difficulty, and since there was a TWA flight right behind it, it could drop off, let that TWA flight take off, and then correct it- if it could correct its problem, then it could go on and enter the flight pattern behind that airplane and leave, and there would be no record of it. And that is, in fact, what happened, and 800 came up second. But the first one supposedly was full of- was headed for Tel Aviv, and it was full of a lot of high-ranking Israeli dignitaries and political powers. And I don't know if that's kicking a dead horse that you've already talked about, but it sounded quite plausible to me.
+Now, the one of them went up to take off, and it started to take off, experienced some kind of minor difficulty, and since there was a TWA flight right behind it, it could drop off, let that TWA flight take off, and then correct it- if it could correct its problem, then it could go on and enter the flight pattern behind that airplane and leave, and there would be no record of it. And that is, in fact, what happened, and 800 came up second. But the first one supposedly was full of- was headed for Tel Aviv, and it was full of a lot of high-ranking Israeli dignitaries and political powers. And I've- you know, I don't know if that's kicking a dead horse that you've already talked about, but it sounded quite plausible to me.
 
-[02:48:50] William S. Donaldson:  
-In fact, when you look at the radar, Flight 900 was only, I think, about 10 miles behind Flight 800 when it went down, TWA Flight 900. And now that you've mentioned that, I think I need to check and see where the destination of Flight 900 was, and if that happened as you described, because that's an interesting, very interesting scenario that would lead to motive a little better, if it was true.
+[02:48:48] William S. Donaldson:  
+That's an interesting point. In fact, when you look at the radar, Flight 900 was only, I think, about 10 miles behind Flight 800 when it went down, TWA Flight 900. And now that you've mentioned that, I think I need to check and see where the destination of Flight 900 was, and if that happened as you described, because that's an interesting, very interesting scenario that would lead to motive a little better, if it was true.
 
 [02:49:20] Art Bell:  
 West of the Rockies, you're on the air with Bill Donaldson. Good morning.

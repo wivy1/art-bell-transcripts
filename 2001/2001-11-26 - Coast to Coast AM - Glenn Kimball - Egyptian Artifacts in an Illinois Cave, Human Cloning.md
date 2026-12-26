@@ -516,10 +516,16 @@ And the next step is there, but then of course you know that a company called Cl
 Oh yes.
 
 [00:38:03] Caller 7:  
-Is on the verge and has a waiting list. The one aspect of this is that if it does happen, it happens in the United States and it happens under some type of
+Is on the verge and has a waiting list. The one aspect of this is that if it does happen, it happens in the United States and it happens under some type of...
 
 [00:38:14] Art Bell:  
-Well we shut it down? Do we impose a moratorium or a total ban and allow the rest of the world to continue, or do we continue research here?
+Well, look...
+
+[00:38:14] Caller 7:  
+Say, oversight.
+
+[00:38:15] Art Bell:  
+Look, do we shut it down? Do we impose a moratorium or a total ban and allow the rest of the world to continue, or do we continue research here?
 
 [00:38:25] Caller 7:  
 Or does Michael West move to another country? Will be allowed and proceed further?
