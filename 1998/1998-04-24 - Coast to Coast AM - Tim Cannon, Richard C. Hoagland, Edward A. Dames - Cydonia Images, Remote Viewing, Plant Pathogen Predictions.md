@@ -304,11 +304,11 @@ One night he's out having dinner with his lady.
 [00:32:28] Art Bell:  
 Yeah, that's right. Well, that's all right. All good things in time, and a little more time must pass. So I'm going to let you go, and I know you're going to try to get hold of Keith right away. I wish you a good trip to San Diego and happy birthday. I wish you could be with us. Happy birthday. Take care, my friend Richard Hoagland. And there is a report on the new images, folks. Just received tonight. As soon as we get it on the web, I'll let you know. Ed Dames, Major Ed Dames, PSI TECH, Ed Dames next.
 
-[00:33:33] Ross Mitchell:  
+[00:33:33] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. Now, here's Art.
 
 [00:33:40] Art Bell:  
-Good morning. Coming up in a moment, remote viewer, Sci-Tex night, Saturday morning. I'm Art Bell. It's great to be here. I think this is one program that, well, Ed had a nickname. They called him Doctor Doom. That was his colleagues that called him that. Tonight you'll find out why. He's a very, very interesting man, and he has recently, a sort of, a reinvented himself out in the Pacific Ocean, as he told us so long ago he would do, out in the Pacific area in an unnamed location. So, if you want to know what remote viewing is all about, and you what's coming, you're going to want to stay tuned. If these sorts of things tend to scare you, then you should turn the dial to a punk rock station somewhere, whatever it is you listen to.    All right, whether or not you believe it is true. Nightline devoted an entire 30-minute program. I'm thinking it was two or three years ago now. Two years ago, maybe less. I don't know. We'll ask Ed. They devoted an entire program to the military's secret 20-year, I repeat, 20-year involvement with something called remote viewing. And shortly after that, we began to connect with remote viewers. One of them is Major Ed Dames, who was involved in that program. He left the military and then began a company known as PSI TECH, which does commercial or private sector remote viewing. And I'm going to let you tell him. I'm going to let him tell you that is a little bit about what remote viewing is and is not, what he does, why he's moved, his background, that kind of stuff. I usually read something on Ed. This time I thought I'd let him tell you about himself. Major Dames, welcome to the program again.
+Good morning. Coming up in a moment, remote viewer, PSI TECH's Ed Dames. It's Friday night, Saturday morning. I'm Art Bell. It's great to be here. I think this is one program that, well, Ed had a nickname. They called him Doctor Doom. That was his colleagues that called him that. Tonight you'll find out why. He's a very, very interesting man, and he has recently, a sort of, a reinvented himself out in the Pacific Ocean, as he told us so long ago he would do, out in the Pacific area in an unnamed location. So, if you want to know what remote viewing is all about, and you what's coming, you're going to want to stay tuned. If these sorts of things tend to scare you, then you should turn the dial to a punk rock station somewhere, whatever it is you listen to.    All right, whether or not you believe it is true. Nightline devoted an entire 30-minute program. I'm thinking it was two or three years ago now. Two years ago, maybe less. I don't know. We'll ask Ed. They devoted an entire program to the military's secret 20-year, I repeat, 20-year involvement with something called remote viewing. And shortly after that, we began to connect with remote viewers. One of them is Major Ed Dames, who was involved in that program. He left the military and then began a company known as PSI TECH, which does commercial or private sector remote viewing. And I'm going to let you tell him. I'm going to let him tell you that is a little bit about what remote viewing is and is not, what he does, why he's moved, his background, that kind of stuff. I usually read something on Ed. This time I thought I'd let him tell you about himself. Major Dames, welcome to the program again.
 
 [00:36:17] Edward A. Dames:  
 Good evening, Art.
@@ -470,7 +470,7 @@ As you have always said, Ed. Hold on, we're at the bottom of the hour. We will b
 Broadcasting to twenty states and five Canadian provinces with fifty thousand watts of Twin Cities radio. You're listening to AM 1500 KSTP, St. Paul, Minneapolis. Leaping. This is Art Bell live on AM 1500 KSTP.
 
 [00:53:26] Ross Mitchell (recording):  
-From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. First-time callers may reach Art at area code 702-727-1222. Now here again is Art.
+From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. First-time callers may reach Art at area code 702-727-1222. 702-727-1222. Now here again is Art.
 
 [00:54:03] Art Bell:  
 As usual, I want to serve up my warning. I sort of know when I should be doing that, and that is the content of what you're going to be hearing tonight is distressing for many. Small children probably ought not listen to it. Even young adults and some adults should not listen. We're certainly going to do that. My guest is Major Ed Dames. He is a remote viewer. His colleagues have dubbed him Doctor Doom, and as for a good reason. So if you can handle it, keep listening. We've got a number of things to cover. The first, of course, is that plant pathogen, and the news is it's already here. But we'll get back to Ed shortly. All right, back now to Major Ed Dames, PSI TECH's Ed Dames, and Ed. So that tells us about plant pathogen. It is here now.
@@ -1090,7 +1090,7 @@ All right. I want to know about that and a couple of other items, and then we'll
 [01:56:11] Unknown Speaker 1 (recording):  
 The talk station, AM 1500 KSTP. 1500 KSTP.
 
-[01:56:36] Ross Mitchell:  
+[01:56:36] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255.
 
 [01:57:06] Art Bell:  

@@ -107,7 +107,7 @@ Thank you.
 [00:29:05] Art Bell:  
 You take care. That's Stephen Bassett, our nation's only UFO lobbyist in Washington D.C. And you know, I've been very close to Richard now for years as a friend, and Richard, like everybody, has some Achilles heels. He's in some ways has never grown up. He's always kind of childlike. His excitement has always been kind of childlike, and frankly, as far as I'm concerned, a great asset. But of course, that kind of personality leads sometimes to jumping into things that you ought not jump into, getting into something too soon, or even being wrong. And he's been wrong, and he's admitted he's been wrong before. However, he's also been down a lot of very good roads. The most recent one, the Miami Circle, as you well know. And maybe some dangerous roads to include the images that he was pursuing when he went to Miami. And so I will leave it to you all to decide what has happened to Richard Hoagland. All I can tell you at this hour is he's had a massive heart attack. He is in rather critical condition. He's on some form of life support, and he's facing open heart surgery of some sort. As I get details, I'll get them to you. Coming up at the top of the hour-
 
-[00:30:41] Ross Mitchell:  
+[00:30:41] Ross Mitchell (recording):  
 With Art Bell in the Kingdom of Nye.  702-727-1222. And you may call Art on the wildcard line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [00:31:08] Art Bell:  
