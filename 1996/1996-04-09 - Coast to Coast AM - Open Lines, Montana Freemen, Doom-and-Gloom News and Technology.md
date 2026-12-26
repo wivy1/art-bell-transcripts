@@ -217,9 +217,7 @@ Ask those illegal aliens. Who? What about this, Mister Bell? Would you say the m
 I'm not sure that reality, in its true sense, is determined by anybody. It is observed accurately.
 
 [00:29:11] Caller 4:  
-But you'd have to agree that if most of the people agreed this was reality. That's what it is, right? The majority of the people.
-
-I mean, if you took a vote.
+But you'd have to agree that if most of the people agreed this was reality. That's what it is, right? The majority of the people. I mean, if you took a vote.
 
 [00:29:22] Art Bell:  
 I don't know if that's an absolute rule.

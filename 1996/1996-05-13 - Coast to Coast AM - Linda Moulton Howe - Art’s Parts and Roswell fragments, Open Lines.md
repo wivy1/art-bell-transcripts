@@ -2164,9 +2164,7 @@ I didn't actually hear that.
 All right, I'll check into it. Thank you for the report. An eighteen-month-old killed by a ten-year-old babysitter. Yeah, lots of questions there. What the hell is a 10-year-old doing babysitting an eighteen-month-old in the first place? But the bigger question is, why are our children killing our children? Man, oh man, oh man. Well, I'll just hope that one is not true. East of the Rockies, you're on the air. Hi.
 
 [02:26:25] Caller 47 (Chris):  
-Good morning, Art.
-
-This is Chris from Peoria.
+Good morning, Art. This is Chris from Peoria.
 
 [02:26:27] Art Bell:  
 Hi, Chris.

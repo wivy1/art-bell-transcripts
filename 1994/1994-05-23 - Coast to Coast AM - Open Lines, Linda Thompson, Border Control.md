@@ -4172,9 +4172,7 @@ Yes, this is Joellen in Albany, Georgia.
 Well, hello, Joellen. How's Albany, Georgia, this morning?
 
 [02:52:24] Caller 54 (Joellen):  
-Oh, it's cool and it feels great.
-
-Got the windows open, enjoying the weather.
+Oh, it's cool and it feels great. Got the windows open, enjoying the weather.
 
 [02:52:28] Art Bell:  
 All right.

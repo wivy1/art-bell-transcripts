@@ -380,9 +380,7 @@ But I've been to a lot of these places from, like you said, the former Soviet Un
 There's always that if. They're conditional prophecies. They can be changed, just like in the Bible, prophecies could be changed. When Jonah warned Nineveh, it was if Nineveh did not repent, it would be destroyed, and Nineveh at least initially did repent, wasn't destroyed. I think we're at the same place right now.
 
 [00:36:41] Art Bell:  
-Yes.
-
-Although as I, you know, as I look at our present direction, I see no change of course yet. It looks like we're headed straight down the highway to doom.
+Yes. Although as I, you know, as I look at our present direction, I see no change of course yet. It looks like we're headed straight down the highway to doom.
 
 [00:36:50] Michael H. Brown:  
 And more so, and more so, Europe and other parts of the world, even in the United States. But it's really becoming flagrant here, and we better shift course, or I think the Lord is going to shift course for us.

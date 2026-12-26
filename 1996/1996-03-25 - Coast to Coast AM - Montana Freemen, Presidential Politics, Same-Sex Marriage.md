@@ -1877,9 +1877,7 @@ Well, everybody has missed the point in about the marriage in. I'm a homosexual.
 Where are you calling from, sir?
 
 [02:00:36] Caller 22 (Rafael):  
-From
-
-Bakersfield. My name is Rafael.
+From Bakersfield. My name is Rafael.
 
 [02:00:37] Art Bell:  
 KZR. All right.

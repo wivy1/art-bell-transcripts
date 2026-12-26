@@ -830,9 +830,7 @@ Oh yeah.
 On the wildcard line, you're on the air with Robert Monroe. Hello.
 
 [01:13:04] Caller 3 (Tom):  
-Hello, Mr.
-
-Bell. This is Tom out of Seattle.
+Hello, Mr. Bell. This is Tom out of Seattle.
 
 [01:13:06] Art Bell:  
 Yes, sir.

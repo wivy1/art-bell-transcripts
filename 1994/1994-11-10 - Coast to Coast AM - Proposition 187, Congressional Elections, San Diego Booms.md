@@ -1535,9 +1535,7 @@ There are a lot of things the Republicans could do that are in the middle that t
 On the toll-free line, you're on the air. Hello.
 
 [01:39:04] Caller 27 (Mark):  
-Hello, Art.
-
-This is Mark calling from La Crosse, Wisconsin.
+Hello, Art. This is Mark calling from La Crosse, Wisconsin.
 
 [01:39:06] Art Bell:  
 Yes, sir. Welcome to the program.
@@ -3259,9 +3257,7 @@ The bill, the new bills, the colored bills that he told you.
 Oh no, no, no! Well, I don't know that he ever said he would actually send them to me.
 
 [02:58:52] Caller 54 (Malia):  
-Oh,
-
-I was under that impression.
+Oh, I was under that impression.
 
 [02:58:54] Art Bell:  
 No, he said that he's seen them, and that he was going to send me something about them, but not actually the bills. Yeah.

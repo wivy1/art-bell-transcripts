@@ -2019,9 +2019,7 @@ Oh yes.
 And friend and I had just were moving into an apartment, and the apartment had one bedroom, and there was two of us. So we had them put in a wood partition in the middle. And one night we had come home kind of late, and we had getting ready to go to sleep, and he was in his bed, I was in my bed, and we heard these noises, these strange noises, like somebody was throwing BBs on like a refrigerator, you know, a metallic sound.
 
 [02:28:58] Art Bell:  
-Sure.
-
-And I can imagine BBs on a fridge.
+Sure. And I can imagine BBs on a fridge.
 
 [02:29:02] Caller 34:  
 Anyway, I was I said you know cut it out, and he kept telling me to cut it out. You know, we were blaming each other.

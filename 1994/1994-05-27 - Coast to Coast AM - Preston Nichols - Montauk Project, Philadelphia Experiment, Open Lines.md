@@ -1170,9 +1170,7 @@ Wildcard line, you're on the air with Preston Nichols. Hello.
 Yes, my name is Charlie. I've had two quick questions for you, sir. The first thing is on time travel. Einstein was asked the question on time travel once, and he brought up a very interesting situation, saying that if you were to travel back in time and prevent yourself from being born, you would create an absurdity because you already exist. And since absurdities don't exist in science, doesn't that mean that time travel, as far as going backwards, is impossible?
 
 [00:58:27] Preston Nichols:  
-Not impossible. It's just you become part of history.
-
-And you really can't affect history because you become part of it.
+Not impossible. It's just you become part of history. And you really can't affect history because you become part of it.
 
 [00:58:36] Caller 5 (Charlie):  
 Wouldn't you have to? Wouldn't it mean that there would have to be almost two different? Is it possible that there might be two realities, parallel realities?

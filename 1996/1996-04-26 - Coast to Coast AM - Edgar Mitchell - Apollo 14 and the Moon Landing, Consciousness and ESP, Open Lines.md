@@ -2749,9 +2749,7 @@ Did Buzz Aldrin did Buzz Aldrin tell you he saw UFOs?
 Yes, he did. He said there were most of the astronauts had had some experiences with disks, lights.
 
 [03:36:27] Edgar Mitchell:  
-I'm sorry, that is simply not true. That's just not true.
-
-I don't know where you're getting your information, but I'm sorry.
+I'm sorry, that is simply not true. That's just not true. I don't know where you're getting your information, but I'm sorry.
 
 [03:36:34] Caller 34:  
 How about his experiences in specific?

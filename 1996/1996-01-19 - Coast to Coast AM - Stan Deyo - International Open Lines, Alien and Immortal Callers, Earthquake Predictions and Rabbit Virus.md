@@ -2663,9 +2663,7 @@ Are you a cattle mutilator?
 What do you think?
 
 [02:28:45] Art Bell:  
-I think you are.
-
-You sound like a cattle mutilator to me.
+I think you are. You sound like a cattle mutilator to me.
 
 [02:28:48] Caller 21:  
 We're right outside your area too.

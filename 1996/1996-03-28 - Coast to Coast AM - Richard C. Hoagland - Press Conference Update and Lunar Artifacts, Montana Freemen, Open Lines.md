@@ -2196,9 +2196,7 @@ Oh, definitely. It's more of a you know people kind of they walk out of it and t
 Yeah.
 
 [02:33:07] Caller 19:  
-And the gore is almost unbearable.
-
-It's unbearable, but almost plays second fiddle to what's going on in the minds of the killer.
+And the gore is almost unbearable. It's unbearable, but almost plays second fiddle to what's going on in the minds of the killer.
 
 [02:33:16] Art Bell:  
 Absolutely does.

@@ -1440,9 +1440,7 @@ Yes, instruments. The instruments,
 Of course.
 
 [01:19:47] Joy Gilbert:  
-The instruments.
-
-When I was in the examining room, yes, they were moving the instruments physically.
+The instruments. When I was in the examining room, yes, they were moving the instruments physically.
 
 [01:19:52] Art Bell:  
 What did did it look like an earthly examination room, or was it different?

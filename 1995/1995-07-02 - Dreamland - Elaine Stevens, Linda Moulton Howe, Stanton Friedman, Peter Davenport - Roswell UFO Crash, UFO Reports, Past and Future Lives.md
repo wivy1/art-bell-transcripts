@@ -1142,9 +1142,7 @@ Well, then we have to go to the Council of Nicaea, when all reference to reincar
 All right, back to the phones. East of the Rockies, you're on the air with Elaine Stevens. Good, good evening.
 
 [01:24:48] Caller 3:  
-Yes, hello.
-
-I'm calling from Austin, Texas.
+Yes, hello. I'm calling from Austin, Texas.
 
 [01:24:50] Art Bell:  
 Yes, sir.

@@ -1115,9 +1115,7 @@ Yes, Ann. Yes.
 Two Anns in one night. How you doing that?
 
 [01:17:34] Art Bell:  
-Well, anything can happen, Ann. I mean, that's for sure.
-
-I can hear from one little town in Missouri three or four times in a night. It happens.
+Well, anything can happen, Ann. I mean, that's for sure. I can hear from one little town in Missouri three or four times in a night. It happens.
 
 [01:17:41] Caller 19 (Ann):  
 Wonderful. Anyway, I wanted to ask you, what do you know about Common Cause?

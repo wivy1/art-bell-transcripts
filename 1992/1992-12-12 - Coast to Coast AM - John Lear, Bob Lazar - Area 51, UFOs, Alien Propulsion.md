@@ -2682,9 +2682,7 @@ Well, when I say they staged it, I mean they staged it with real. Well, I'm not 
 I get. Let me get into it a little bit. In other words, you can take something that is basic truth, like the appearance of UFOs and this and all the rest of it, and you can stretch it to an absurdity, And when you do, you discredit all that goes before it. Really, no, essentially that's it. All right, let's keep moving here. Good morning, you're on the air, Coast to Coast AM with Art Bell and John Lear. Where are you calling from, please?
 
 [03:31:35] Caller 22:  
-I'm Scottsdale again, Art.
-
-I have one more point.
+I'm Scottsdale again, Art. I have one more point.
 
 [03:31:37] Art Bell:  
 No, no, sir. I'm sorry. We don't allow a callback in these shows, but I appreciate the attempt. Line two, your turn.

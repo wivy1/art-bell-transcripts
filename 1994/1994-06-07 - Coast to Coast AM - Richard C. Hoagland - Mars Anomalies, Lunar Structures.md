@@ -2175,9 +2175,7 @@ Oh, they will ship first class as soon as we get it in, and I'm really pushing v
 All right. First-time caller line. You're on the air with Richard C. Hoagland. Hello. Where are you?
 
 [01:54:17] Caller 2 (Theodore):  
-Yes.
-
-This is Theodore in Tacoma, Washington.
+Yes. This is Theodore in Tacoma, Washington.
 
 [01:54:19] Art Bell:  
 Hi, Theodore.
@@ -3988,9 +3986,7 @@ Men in black. It's late, Art.
 Yeah, it's late. It's right. Hello, on the wild card line, you're on the air with Richard C. Hoagland.
 
 [03:07:56] Caller 15 (Jason):  
-Hello, Art. Hello, Richard.
-
-This is Jason, Bellingham.
+Hello, Art. Hello, Richard. This is Jason, Bellingham.
 
 [03:07:59] Art Bell:  
 Hi, Jason.

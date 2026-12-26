@@ -2586,9 +2586,7 @@ Yes and no. It's a NASA, basically. Yeah. So you go to NASA, their the main offi
 Can you go to WebCrawler and just enter the keyword NASA and that'll take you there?
 
 [02:48:55] Caller 28 (Nick):  
-Exactly.
-
-That's how I did it.
+Exactly. That's how I did it.
 
 [02:48:56] Art Bell:  
 All right. There you go. These long. These. I'm telling you, I let people give out web addresses, and it's just almost impossible. I mean, it goes on and on and on and on. They've got to figure out an easier way to get addresses on the web.
