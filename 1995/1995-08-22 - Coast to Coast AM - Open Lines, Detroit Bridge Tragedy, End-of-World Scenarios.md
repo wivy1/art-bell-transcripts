@@ -2768,7 +2768,7 @@ Sure.
 It's a great deal. I've done it myself. The one little teeny flaw that I found in it was that I sent them to my wife as a surprise, and I put on the card, "Guess who?" And they signed my name at the bottom. But that's just a minor flaw. The deal is astronomical.
 
 [02:55:00] Art Bell:  
-Well, wait a minute now. You send them to your wife, and and it was supposed to just say, "Guess who?"
+Well, wait a minute now. You send them to your wife, and it was supposed to just say, "Guess who?"
 
 [02:55:08] Caller 40 (Bill):  
 Were they asked?

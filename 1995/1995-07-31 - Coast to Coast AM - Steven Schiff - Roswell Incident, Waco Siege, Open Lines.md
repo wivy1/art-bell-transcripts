@@ -162,7 +162,7 @@ Oh, I imagine there was, you know, a little bit of hesitation just because the s
 Sure.
 
 [00:13:55] Steven Schiff:  
-But we talked about that, and and I made the - in fact, I've got to tell Art when I first got the request and decided to get into it, I took a deep breath because I know that, knew then that, that you get involved anywhere near flying saucers and little green men -
+But we talked about that, and I made the - in fact, I've got to tell Art when I first got the request and decided to get into it, I took a deep breath because I know that, knew then that, that you get involved anywhere near flying saucers and little green men -
 
 [00:14:11] Art Bell:  
 That's right.
@@ -208,7 +208,7 @@ Automatically.
 Sure.
 
 [00:16:01] Steven Schiff:  
-I didn't take the 30 days after, after the time that did go by. As soon as I got it, I got it out in a couple of hours. Just wanted to read it first, and and then do a press statement, just summarizing it. So, essentially, Art, when I got it, everybody got it.
+I didn't take the 30 days after, after the time that did go by. As soon as I got it, I got it out in a couple of hours. Just wanted to read it first, and then do a press statement, just summarizing it. So, essentially, Art, when I got it, everybody got it.
 
 [00:16:16] Art Bell:  
 All right. Well, the, the big, the big news seems to be that the records, or at least what I derive to be the big news, the records of the particular time in question, a couple of years of them, there were supposed to be permanently held records, and you stop me where I'm wrong - were unaccountably, with unknown authority, destroyed. Is that right or wrong?
@@ -662,7 +662,7 @@ I think the question there will be, what were you told on those subjects by the 
 Well, clearly there was a decision made at some point because the FBI was coming out almost on a daily basis, as you recall, in saying, "We have patience, we can wait till hell freezes over if we have to."
 
 [00:49:35] Steven Schiff:  
-Well, they said that during the hearing. A Mr. Jamar, who was in charge of the combined FBI operation, I say combined because they had negotiators and and action people, if you will, on the scene, said at one point, "I would have waited a year if I had something to to hang that on." So that's been their testimony all along that they went forward when they believed that there was no alternative and they felt that they needed to take action for a number of reasons and they felt that this was the the least the the most benign way under the circumstances of approaching it.
+Well, they said that during the hearing. A Mr. Jamar, who was in charge of the combined FBI operation, I say combined because they had negotiators and action people, if you will, on the scene, said at one point, "I would have waited a year if I had something to to hang that on." So that's been their testimony all along that they went forward when they believed that there was no alternative and they felt that they needed to take action for a number of reasons and they felt that this was the the least the the most benign way under the circumstances of approaching it.
 
 They're going to say they believe that CS gas did not cause any permanent disabilities of any kind, and a gradual insertion would, would in their opinion, just kind of nudge people out. That was their plan. Their plan lasted four minutes, according to testimony.
 
@@ -2907,7 +2907,7 @@ Those people couldn't have seen those holes if they with that much gas if they h
 Well, it also could have been pointed out, sir, that the tanks knocked down the stairwells that would have allowed the people to go downstairs to go out the conveniently opened holes by the tanks.
 
 [03:24:10] Caller 35 (Mike):  
-Well, all I'd like to say that Doc Dumbbell and and Charlie Chump, I'd like to see them experience the CS and see what they think and what they have to say about it after that. They'd have a different tune.
+Well, all I'd like to say that Doc Dumbbell and Charlie Chump, I'd like to see them experience the CS and see what they think and what they have to say about it after that. They'd have a different tune.
 
 [03:24:20] Art Bell:  
 A good 10 minutes of solid inhaling.

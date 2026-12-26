@@ -144,7 +144,7 @@ Two hours. Market value. It was like this was something that was very critical a
 Listen, Lori, I'm going to say something here. If my wife came to me and said, "Listen, I've had some dreams. I need to publish this map. We need to sell the house," I'd say, "Hun, sit down. We need to have a real serious talk here."
 
 [00:11:42] Lori Toye:  
-I can understand. I can really understand. I did not even. I didn't tell my close friends. I did not tell my parents. I can appreciate what you're saying, and and I came from a pretty professional background. It wasn't as if This wasn't something that I thought about before I did this because I realized when you put this type of information out, there's a responsibility that goes with it.
+I can understand. I can really understand. I did not even. I didn't tell my close friends. I did not tell my parents. I can appreciate what you're saying, and I came from a pretty professional background. It wasn't as if This wasn't something that I thought about before I did this because I realized when you put this type of information out, there's a responsibility that goes with it.
 
 But I remember talking to a really good friend before we put the information out, and and she said, you know Lori, you just don't know yet where this is going to lead, but I do feel where it will lead is a good place.
 
@@ -1145,7 +1145,7 @@ All right, sir. Thank you. Lori, do a lot of people experience prophecy, do you 
 [01:16:14] Lori Toye:  
 Thousands of them do. Thousands. And in the course of time, I've worked with this for six years, which is really just a small amount of time. We get letters in every day. People talking about the same experiences I've had, either dreams, visions, out-of-body experience, something given to them in meditation, very much as this man shared with us.
 
-This is a very common thing, and I think where we're at now in terms of evolution or science is that we're just starting to tap into the full potential of what we are, of what we carry within us, and and we're always calling it quote unquote psychic, or we're always labeling and putting it into that area when when.
+This is a very common thing, and I think where we're at now in terms of evolution or science is that we're just starting to tap into the full potential of what we are, of what we carry within us, and we're always calling it quote unquote psychic, or we're always labeling and putting it into that area when when.
 
 [01:17:05] Art Bell:  
 You think it's a natural function.
@@ -1720,7 +1720,7 @@ Thank you, ma'am. Yeah, that's the difference. Again, I said somebody delineated
 And it's what the religious folks object to-the divinity they think is not within themselves at all, or anywhere near themselves, but on up there.
 
 [01:45:31] Lori Toye:  
-Well, and and you said it too, Art. It's called tolerance. You know, and this is a country that was founded on the idea of religious or spiritual tolerance.
+Well, and you said it too, Art. It's called tolerance. You know, and this is a country that was founded on the idea of religious or spiritual tolerance.
 
 [01:45:41] Art Bell:  
 That is true.
@@ -1797,7 +1797,7 @@ there was quite an energy going towards California around the 1st of May of last
 
 I checked in and discovered that there was too an energy that was happening at that time. That yes, there could be some type of cataclysmic earthquake.
 
-So we gathered about 20 people together and did what is known as an earth healing ceremony. And and it would be more quote unquote religious in nature, but we we drew from
+So we gathered about 20 people together and did what is known as an earth healing ceremony. And it would be more quote unquote religious in nature, but we we drew from
 
 [01:50:00] Art Bell:  
 Yeah. But isn't this a little like the guy Lori with who's sitting in a bar, snapping his fingers like this?
@@ -2056,7 +2056,7 @@ and now we're going to talk briefly with her husband. I wonder if he's there. Ar
 Yes, I am.
 
 [02:01:22] Art Bell:  
-Okay. Very good. And and your name is?
+Okay. Very good. And your name is?
 
 [02:01:24] Lenard Toye:  
 My name is Len.

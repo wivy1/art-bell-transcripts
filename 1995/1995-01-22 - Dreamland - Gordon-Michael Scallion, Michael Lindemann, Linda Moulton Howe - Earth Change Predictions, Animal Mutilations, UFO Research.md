@@ -57,7 +57,7 @@ Oh my!
 [00:04:33] Gordon-Michael Scallion:  
 And the client thought I was having a stroke. I didn't know what I was having, and so I was then taken to a hospital. I wasn't in pain. It was more of a fear and just being very, very frightened, not knowing what was wrong. And while I was in the hospital, they were going to keep me overnight for observations and do tests in the morning.
 
-And so that night, I was watching television and just writing some notes, just trying to pass the time and not think about it. And the room filled up with all forms of light, colors, and rainbows, at which time, of course, I thought that indeed there was really something terribly wrong with me, and I reached for the nurse-call button and went to grab it and pulled, and the call button ended up swinging on the end of the bed, and I couldn't reach it. And I had IVs in both of my arms, and the bottle started swinging back and forth. And so I looked up and was trying to figure out how I can disconnect these bottles and, and go out into the hallway.
+And so that night, I was watching television and just writing some notes, just trying to pass the time and not think about it. And the room filled up with all forms of light, colors, and rainbows, at which time, of course, I thought that indeed there was really something terribly wrong with me, and I reached for the nurse-call button and went to grab it and pulled, and the call button ended up swinging on the end of the bed, and I couldn't reach it. And I had IVs in both of my arms, and the bottle started swinging back and forth. And so I looked up and was trying to figure out how I can disconnect these bottles and go out into the hallway.
 
 And then something just came over me, and I calmed down for some strange reason. And a person appeared, or at least the form of a person, and proceeded to tell me to write down some things. And I don't know if at that time if I was totally terrified or whether I remember at that time I was thinking that maybe it was something in the IVs that I was reacting to, some kind of a hallucinatory experience.
 
@@ -95,7 +95,7 @@ Yeah. So I dismissed him, and I had a friend I used to go sailing with who, who 
 Sure.
 
 [00:08:54] Gordon-Michael Scallion:  
-He says, "Well, I think that you ought to have a session with me on your sailboat," and so we, so we picked up a case of beer and out we went sailing, and, and we talked. And he said, "Let me see your notes." And I said, "Well, I don't have them now." And he says, "Well, when we go back, let me see them." Though he looked the notes, and he says, "I'll, I'll think about this, and I'll call you tomorrow." He says, "We'll have to go sailing again, though."
+He says, "Well, I think that you ought to have a session with me on your sailboat," and so we, so we picked up a case of beer and out we went sailing, and we talked. And he said, "Let me see your notes." And I said, "Well, I don't have them now." And he says, "Well, when we go back, let me see them." Though he looked the notes, and he says, "I'll, I'll think about this, and I'll call you tomorrow." He says, "We'll have to go sailing again, though."
 
 [00:09:14] Art Bell:  
 Yeah.
@@ -155,7 +155,7 @@ I finally made the statement. I said, "Look at," I said, "I can't help you." I s
 
 And finally, I caught myself and I said, "Wait a second!" I said, "I'm sorry." I said, "I don't know what I'm talking about." I said, "You really need to go see a doctor." And one of the men turned to me and he said, "I am a doctor," and, and he said, "This is my friend. He's been - this has been my - he's been my partner for my whole life." And he said, "He's dying," and so we talked a bit more. I gave him some suggestions.
 
-He left, and then everything was quiet for maybe a couple of months, six weeks, and then all of a sudden he came back and he said, "I just want to let you know that my friend is well." And then he just started sending people to me, and then for most of the '80s, people from around the world started coming, and and that's how I got through it. I got through it literally by being forced into it, and as I got into it more and more, it seemed like it was something that that was helpful, but it certainly was taking a toll on me physically and mentally.
+He left, and then everything was quiet for maybe a couple of months, six weeks, and then all of a sudden he came back and he said, "I just want to let you know that my friend is well." And then he just started sending people to me, and then for most of the '80s, people from around the world started coming, and that's how I got through it. I got through it literally by being forced into it, and as I got into it more and more, it seemed like it was something that that was helpful, but it certainly was taking a toll on me physically and mentally.
 
 And then in 1991, after doing thousands of various consultations, it stopped. I no longer could see things for people, and it was like a rest. And I thought it was like a blessing. I just said, finally, this stopped.
 
@@ -340,7 +340,7 @@ Yes. Yes.
 [00:31:40] Gordon-Michael Scallion:  
 I published and predicted that there was going to be a quake that was going to occur, and I gave the magnitude range because I in the vision I actually saw the needle swinging back and forth, and so I knew that it was going to be somewhere in the mid-seven range. And then I saw the islands of Japan, and I saw the big big sign. I saw like a map. I saw Honshu, so I knew it was somewhere in the region of Honshu. But I didn't know the timing of it. I just knew that it was there, and I looked and to see the terrain. Was there snow on the ground? Was it warm? Was it cold?
 
-And and that's where the difficulty comes because with Japan, for example, I've had before December 7 when I did my predictions for '95, I probably had ten predictions for different pieces of Japan, different quakes entirely. And three of those have already occurred since December 7. I've had over twenty visions of Japan, and so there are multiple ones, and so it becomes very difficult.
+And that's where the difficulty comes because with Japan, for example, I've had before December 7 when I did my predictions for '95, I probably had ten predictions for different pieces of Japan, different quakes entirely. And three of those have already occurred since December 7. I've had over twenty visions of Japan, and so there are multiple ones, and so it becomes very difficult.
 
 Occasionally, what will happen is that I'll if it's something very, very important, I've noticed if I think about it, you know, like if I'm searching, wondering, you know, is this going to be in the winter time?
 

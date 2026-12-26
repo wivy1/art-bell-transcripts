@@ -96,7 +96,7 @@ Now, you know, I realize that that sort of goes against a lot of the Western tra
 Yes.
 
 [00:10:42] Heber Jentzsch:  
-And then I read this stuff in the last three or four years, and and there's people hopping on the bandwagon as if that was something that they had totally discovered a new finding that if you counsel people about having lived in past lives, that they live better lives, they felt better, they had greater health. So these, Mr. Hubbard was way ahead of his time when he wrote the book Dianetics, Modern Science of Mental Health.
+And then I read this stuff in the last three or four years, and there's people hopping on the bandwagon as if that was something that they had totally discovered a new finding that if you counsel people about having lived in past lives, that they live better lives, they felt better, they had greater health. So these, Mr. Hubbard was way ahead of his time when he wrote the book Dianetics, Modern Science of Mental Health.
 
 [00:11:03] Art Bell:  
 Well, all right, this is an interesting subject because I'm now going to ask you about Dianetics, Scientology, the rebirth of the spirit or the person, or the soul, or whatever it is that we are, into another life. It seems to me your principles might apply not just to deeds of this early life, but what about previous ones?

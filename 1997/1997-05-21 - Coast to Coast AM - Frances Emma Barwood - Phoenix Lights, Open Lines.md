@@ -83,7 +83,7 @@ Well, there were a lot of things. I don't have a problem with telling people whe
 Yeah, that's right.
 
 [00:10:28] Frances Emma Barwood:  
-So, and and we can see that in higher up government, a lot of times. So, you know, everybody that's ever asked me anything, they'll get an honest answer. I don't do the "gee, I don't know, I'll have to look into it" type thing.
+So, and we can see that in higher up government, a lot of times. So, you know, everybody that's ever asked me anything, they'll get an honest answer. I don't do the "gee, I don't know, I'll have to look into it" type thing.
 
 [00:10:42] Art Bell:  
 Now, is it reciprocal? In other words, when you ask questions, either across of other city council members or of the mayor, do you get the kind of straight answers that you dish out to your constituents?

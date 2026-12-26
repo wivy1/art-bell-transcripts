@@ -53,7 +53,7 @@ And it was good, by the way. Did you enjoy doing that?
 Oh yeah, I really did. Ed Bradley is a really nice guy, and all the guys who worked on we did about three different sessions. They came to Farm Aid, and they came to a place down in Texas at Helotes, Texas, a place called John T. Floore’s Country Store, and they came down and shot the concert. And yeah, I enjoyed it.
 
 [00:03:50] Art Bell:  
-I, I've got, I'm going to tell you the truth, Willie. I was never my early years in radio, and I've been in it like 30 years, you know, spinning records early on that kind of thing. And I was into rock, and I was never a fan of country. Yeah. And one time, in a little California town, in Santa Barbara, there was no other job available, so I went and took a job as a country jock, and I was like a fish out of water. You know, I didn't know the music, I didn't know anything, and when I first got there, I hated it. I hated it because I just didn't know the music. But then a funny thing began to happen. You know, as the months went by, I Slowly, and slowly, and slowly began to say, "You know, this is pretty good." And then, pretty soon, I was really liking some of it, and then I was really enjoying it. And I thought, "Oh God, what's happened to me? I've completely changed." And and so it's just it's like a matter of exposure. After a while, I think it happens with nearly any good music. It's like a fine wine, you know. Once you acquire the taste,
+I, I've got, I'm going to tell you the truth, Willie. I was never my early years in radio, and I've been in it like 30 years, you know, spinning records early on that kind of thing. And I was into rock, and I was never a fan of country. Yeah. And one time, in a little California town, in Santa Barbara, there was no other job available, so I went and took a job as a country jock, and I was like a fish out of water. You know, I didn't know the music, I didn't know anything, and when I first got there, I hated it. I hated it because I just didn't know the music. But then a funny thing began to happen. You know, as the months went by, I Slowly, and slowly, and slowly began to say, "You know, this is pretty good." And then, pretty soon, I was really liking some of it, and then I was really enjoying it. And I thought, "Oh God, what's happened to me? I've completely changed." And so it's just it's like a matter of exposure. After a while, I think it happens with nearly any good music. It's like a fine wine, you know. Once you acquire the taste,
 
 [00:04:58] Willie Nelson:  
 Yeah, if you're exposed to it over a period of time,
@@ -337,7 +337,7 @@ If if if it were legalized, wouldn't that do an awful lot for the small farmer?
 It absolutely would. It would open up so many new ways for this guy to to make to make it. I mean, they've done nothing but take ways away from him. Now, Kentucky used to be the greatest hemp growing state that we had, and when you took that away from the farmers, what did they? Now that you know, they started growing tobacco, but but if they were allowed to grow hemp, they could make so much more
 
 [00:28:10] Art Bell:  
-Money. Well, as I said, there were a number of Republican administrations, and and I kind of figured, and I think a lot other people figured, first time we got a Democrat in office, probably he would legalize or decriminalize pot. But then we've got this President Clinton, who I think puffed but didn't inhale or whatever it is, and it seems like he got himself stuck in a position where he can't make any moves politically.
+Money. Well, as I said, there were a number of Republican administrations, and I kind of figured, and I think a lot other people figured, first time we got a Democrat in office, probably he would legalize or decriminalize pot. But then we've got this President Clinton, who I think puffed but didn't inhale or whatever it is, and it seems like he got himself stuck in a position where he can't make any moves politically.
 
 [00:28:38] Willie Nelson:  
 I'd give anything if he'd inhale.
@@ -676,7 +676,7 @@ But it seems like some things are headed to this one-world type deal, no matter 
 Well, it may be, and if that is the best way to run a planet, maybe somewhere along the way in the future, they may come up with the idea that that is the best way to do it. Right now, I personally think the best way to do it is to let Art handle his business, Willie handle his,
 
 [00:49:14] Willie Nelson:  
-You know, Waylon handle his, and and not let one guy somewhere handle all our business.
+You know, Waylon handle his, and not let one guy somewhere handle all our business.
 
 [00:49:22] Art Bell:  
 Yeah, and you know, I think that's why we're only around here for so long because we wouldn't be able to stand it past a certain point,

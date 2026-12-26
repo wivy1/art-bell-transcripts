@@ -310,7 +310,7 @@ It was late at night, so so everything was quiet in the house because that's how
 Right.
 
 [00:32:14] Caller 5:  
-And I went and I went and I turned in a circle once and I stared at the mirror and said "Bloody Mary." Then I closed my eyes, turned around, and did a circle again and said "Bloody Mary." Then I went again and I did it and I saw this this like face that was had like blood on one half of the side and and like something hit me in the head. I think it was a toothbrush hit me in the head because I saw it laying on the ground that I didn't see it before.
+And I went and I went and I turned in a circle once and I stared at the mirror and said "Bloody Mary." Then I closed my eyes, turned around, and did a circle again and said "Bloody Mary." Then I went again and I did it and I saw this this like face that was had like blood on one half of the side and like something hit me in the head. I think it was a toothbrush hit me in the head because I saw it laying on the ground that I didn't see it before.
 
 [00:32:47] Art Bell:  
 Odd.
@@ -1620,7 +1620,7 @@ Sure.
 [01:53:36] Caller 23 (Farrell):  
 That night, my parents went into town to pick up some lighting fixtures, and I stayed at home, and I heard voices upstairs for the first time. I- we'd probably been in the house for probably three or maybe three or four months. I heard voices upstairs, and they weren't in any way intimidating, but it was as if, you know, people were conversing about the events of the day or what have you, and, you know, laughing, you know, as people would do, you know, kind of, it was just just very, very, you know, nonchalant.
 
-And and I thought my parents were home, so I hollered upstairs, "Hey, you know, is anybody home?" And and the voices stopped, and and I immediately thought, well, my goodness, my my mind must be playing tricks on me. So just went on with whatever I was doing, and I kept hearing the voices, and this went on several times during the night, and I just was- after a while, I was terrified. I had a- I finally caught my dad's shotgun out, and I was literally screaming upstairs, thinking that we had intruders in the house. My parents eventually got home, and of course there was nobody in the house.
+And I thought my parents were home, so I hollered upstairs, "Hey, you know, is anybody home?" And the voices stopped, and and I immediately thought, well, my goodness, my my mind must be playing tricks on me. So just went on with whatever I was doing, and I kept hearing the voices, and this went on several times during the night, and I just was- after a while, I was terrified. I had a- I finally caught my dad's shotgun out, and I was literally screaming upstairs, thinking that we had intruders in the house. My parents eventually got home, and of course there was nobody in the house.
 
 This went on for weeks and weeks and weeks, and finally, for some reason, I- it's been- I'm 35 now. It's been so long ago, I don't know how I finally deduced that it had any correlation with the teacup. But I finally took that teacup and I threw it away because I thought that it had something to do with those voices, and never again did I hear the voices ever.
 

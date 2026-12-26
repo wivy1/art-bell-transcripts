@@ -260,7 +260,7 @@ So I'm telling you, the advice I'm giving you is not necessarily what a real man
 Out of trouble. All right. There are a lot of people wandering about with concealed permits. Suppose you see some guy backing out of a bank. He's just robbed a bank, and by happenstance, you're there. What are your options? Can you try and stop this man? Can you use any sort of force?
 
 [00:24:16] Alexander Jason:  
-Let's clearly define that. You let's say you hear the bank alarm, the big bell going off, and he's running out with a money bag, and and and someone's running after, and the people in the bank are coming to say, "Stop, thief! Thief! Robbed the bank!"
+Let's clearly define that. You let's say you hear the bank alarm, the big bell going off, and he's running out with a money bag, and someone's running after, and the people in the bank are coming to say, "Stop, thief! Thief! Robbed the bank!"
 
 [00:24:29] Art Bell:  
 Right.

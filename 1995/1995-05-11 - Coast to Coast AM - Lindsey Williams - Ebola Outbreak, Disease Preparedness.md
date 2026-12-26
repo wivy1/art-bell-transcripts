@@ -336,7 +336,7 @@ Yeah.
 I never thought I'd see it in a tabloid. No, I don't mean New York Times. That's not a tabloid, is it? All right.
 
 [00:34:29] Art Bell:  
-No, and - but, but, but, but, you know, Lindsey, let's examine the rationale a little bit. This is very interesting. I might, if I were a CDC official, let's say, and and all you say this morning so far is true. I don't know that I tell the American people, and to what end? In other words, it surely would create a panic. And to what end, Lindsey? Maybe change in policy. I get. I'm trying to imagine. Could we say all flights from Zaire are hereby canceled? Would that stop it? Would is anything going to stop it?
+No, and - but, but, but, but, you know, Lindsey, let's examine the rationale a little bit. This is very interesting. I might, if I were a CDC official, let's say, and all you say this morning so far is true. I don't know that I tell the American people, and to what end? In other words, it surely would create a panic. And to what end, Lindsey? Maybe change in policy. I get. I'm trying to imagine. Could we say all flights from Zaire are hereby canceled? Would that stop it? Would is anything going to stop it?
 
 [00:35:09] Lindsey Williams:  
 I'm glad they're not telling the truth, Art. It would frighten the American people. Many people can't handle it. Now, I only - well, after I talked with you this afternoon on the phone, and you asked me to be on your program tonight. I was contacted by the owner, and I will not mention the name of the company. Don't worry. Owner of one of the largest supplement companies in America. He has three doctors on staff in Dallas, Texas, with his company. One of them was in touch this afternoon with a friend of his at the Center for Disease Control in Atlanta, Georgia.
@@ -1119,7 +1119,7 @@ And as far as antibiotics go, where they have helped, as far as focusing on one 
 [01:55:35] Art Bell:  
 All right. Well, I- listen. I appreciate the input, my friend. Thank you.
 
-I will say this to you, Lindsey. I lead a fairly excessive lifestyle. I smoke. I drink coffee. I do the things probably most talk hosts do who do shows like this. You know, and and so that that represents. It's not just me, but that represents a lot of people out there, or even most people.
+I will say this to you, Lindsey. I lead a fairly excessive lifestyle. I smoke. I drink coffee. I do the things probably most talk hosts do who do shows like this. You know, and so that that represents. It's not just me, but that represents a lot of people out there, or even most people.
 
 And one day, Lindsey, we hear milk is good for us. Milk is good for a body, they say. And the next day, somebody comes along says, "Oh, no, oh, no, it isn't. Milk is not good for you." And milk is just one example. There's a whole variety of foods out there. One day we hear it's good. The next day we hear it's bad. What is a mother to do?
 

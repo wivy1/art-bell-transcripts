@@ -1817,7 +1817,7 @@ If you think really hard about it, what he really said was, "Let there be light.
 Yeah. Okay. Well, well, let there be light, but I mean, who, who, who was he talking to when he said, "Let us create man in our in our own image"? And I really how about the angels? Well, did he just have them as companions? I just thought he was kind of all alone in a vacuum.
 
 [01:33:04] Art Bell:  
-Well, look, you're asking me questions that my son asked me, and I can't answer them. I don't know. I just took my best stab at it. Angels, maybe. Archangels. That's a pretty good guess, actually. And and once again, when you consider no time, no light, a good first line is "Let there be light." First-time caller line, you're on the air. Hi.
+Well, look, you're asking me questions that my son asked me, and I can't answer them. I don't know. I just took my best stab at it. Angels, maybe. Archangels. That's a pretty good guess, actually. And once again, when you consider no time, no light, a good first line is "Let there be light." First-time caller line, you're on the air. Hi.
 
 [01:33:32] Caller 26 (Sundae):  
 Oh, hi, Art Bell. I’m so happy to talk to you. This is Sundae in Fairbanks, Alaska.

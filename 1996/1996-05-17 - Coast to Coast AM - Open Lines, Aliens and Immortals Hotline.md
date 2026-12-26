@@ -316,7 +316,7 @@ And it's something about where he speaks of himself a lot. He'll say something t
 That's right. It's always third person.
 
 [00:33:40] Caller 5:  
-Yeah, and and then these days when he's changing his clothes, he looks a little bit like he's doing a laundry commercial.
+Yeah, and then these days when he's changing his clothes, he looks a little bit like he's doing a laundry commercial.
 
 [00:33:47] Art Bell:  
 Well, what got to me was I'm much, much as I'd rather see Bob Dole as president than Clinton. Bob Dole the other day, one day he's out of the Senate, right?
@@ -2403,7 +2403,7 @@ I mean, it's become a very almost sickening world. To I mean, you live. It used 
 That's right.
 
 [02:03:34] Caller 34 (Chris, The Crow):  
-People wouldn't if they said hello. They, I mean, they wouldn't mug you afterwards. And I've been. I mean, I've been beat up and and slashed. All right.
+People wouldn't if they said hello. They, I mean, they wouldn't mug you afterwards. And I've been. I mean, I've been beat up and slashed. All right.
 
 [02:03:44] Art Bell:  
 Yes. What happens to you if you receive a serious wound?

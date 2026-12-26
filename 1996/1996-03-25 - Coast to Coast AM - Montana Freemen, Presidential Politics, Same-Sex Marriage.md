@@ -2409,7 +2409,7 @@ Mike, Colorado.
 Yes, sir.
 
 [02:24:14] Caller 29 (Mike):  
-Yeah, I've been listening to some of your callers then, and and I myself, yeah, I'm a marriage counselor, a one-time marriage and family.
+Yeah, I've been listening to some of your callers then, and I myself, yeah, I'm a marriage counselor, a one-time marriage and family.
 
 [02:24:23] Art Bell:  
 Yes, sir.
@@ -2433,7 +2433,7 @@ Yeah, I caught that. I caught that. A couple of things, just just a few things, 
 Yes, sir.
 
 [02:25:08] Caller 29 (Mike):  
-You know, in anything, and and either a male and a male or female and a female cannot be blessed, and the definition of blessed is to be made happy. You know, by the giver of life, because there's going to be no life given. You know, in in you know strictly in that type of relationship,
+You know, in anything, and either a male and a male or female and a female cannot be blessed, and the definition of blessed is to be made happy. You know, by the giver of life, because there's going to be no life given. You know, in in you know strictly in that type of relationship,
 
 [02:25:28] Art Bell:  
 In the strictest sense, yes, correct.

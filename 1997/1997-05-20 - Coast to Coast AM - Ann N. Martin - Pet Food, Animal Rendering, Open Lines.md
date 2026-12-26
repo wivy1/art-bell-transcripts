@@ -1912,7 +1912,7 @@ Okay.
 And you can imagine for the people on the East Coast and the other time zones, it makes a gigantic difference.
 
 [02:00:34] Caller 18 (Alex):  
-Yeah. By the way, Art, I just wanted to tell you that my brother and I we both listen to you and we just love your program. We love it when Richard Hoagland comes on, and and tonight's tonight's show totally sick, just completely sick.
+Yeah. By the way, Art, I just wanted to tell you that my brother and I we both listen to you and we just love your program. We love it when Richard Hoagland comes on, and tonight's tonight's show totally sick, just completely sick.
 
 [02:00:48] Art Bell:  
 I know.
@@ -2134,7 +2134,7 @@ Well, I like you had not heard anything about this until your show last week, an
 Yeah, but they wouldn't know, J J.
 
 [02:18:52] Caller 22 (JJ):  
-Well, well, what was odd is that the lady knew all about it. She said, "Well, we do carry pet-free pet food." And I said, "What did you say?" And and I had her expound on it, and I couldn't believe that she knew about it.
+Well, well, what was odd is that the lady knew all about it. She said, "Well, we do carry pet-free pet food." And I said, "What did you say?" And I had her expound on it, and I couldn't believe that she knew about it.
 
 [02:19:05] Art Bell:  
 Well, apparently, thank you. Some people do know about it. Very, very few people know about it. Pet-free pet food. And I hope after tonight, a hell of a lot more people know about it. And I hope a lot of you take the time and trouble to order that tape, spread it about, so more people know about it. And maybe, despite the fact that we're butting our heads up against probably a multi-billion-dollar industry, people will do something about it. Eventually, if the news gets out, somebody will do something about it. It's wrong. It's just wrong. You know it. I know it, and I suspect the people doing it know it.
@@ -2611,7 +2611,7 @@ I understand. I understand.
 It was part of their heritage.
 
 [02:39:59] Art Bell:  
-If you get an opportunity, go to a bookstore and and get a book called "Speaker for the Dead." You want to read a good book, and that comment with regard to the tree just reminded me of it. Get a book called "Speaker for the Dead" and read it. East of the Rockies, you're on the air. Good morning.
+If you get an opportunity, go to a bookstore and get a book called "Speaker for the Dead." You want to read a good book, and that comment with regard to the tree just reminded me of it. Get a book called "Speaker for the Dead" and read it. East of the Rockies, you're on the air. Good morning.
 
 [02:40:21] Caller 29 (Chris):  
 Ah, good morning to you too. This is Chris in Seminole, Florida. I have a few things to say.

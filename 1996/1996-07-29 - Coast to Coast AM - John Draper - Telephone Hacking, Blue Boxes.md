@@ -5541,7 +5541,7 @@ Information flow. Oh yeah. In other words, the internet. Remember the they were 
 Oh yeah, yeah, the the the yeah. I mean, I'm kind of glad the bill got shot, you know, got shot down. I mean, that. I mean, the internet is. I mean, how can you police it? Come on, you can't.
 
 [03:16:04] Art Bell:  
-You can't, and and it would have been fun to watch them try. Yeah. Have the bill passed? I mean, it's just really a tangled.
+You can't, and it would have been fun to watch them try. Yeah. Have the bill passed? I mean, it's just really a tangled.
 
 [03:16:11] Caller 45:  
 I think that with the software programs out there now that prevent children getting access to certain web pages is the way to go. To prevent that.

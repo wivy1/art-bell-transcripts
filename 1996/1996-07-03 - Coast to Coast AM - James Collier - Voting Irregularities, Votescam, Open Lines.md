@@ -266,7 +266,7 @@ There's a case, they call him in.
 I see.
 
 [00:19:06] James Collier:  
-So we go to his house up in Plantation, Florida, and and we go in and into his laboratory, and we put it under his microscope, and he says, "Nah, these are not forgeries." While Ken is arguing with him in his lab, I'm looking around to see what kind of books he reads in in the outer room. There, he has all his books.
+So we go to his house up in Plantation, Florida, and we go in and into his laboratory, and we put it under his microscope, and he says, "Nah, these are not forgeries." While Ken is arguing with him in his lab, I'm looking around to see what kind of books he reads in in the outer room. There, he has all his books.
 
 [00:19:30] Art Bell:  
 Sure.
@@ -461,7 +461,7 @@ And they're not dumb. I mean, this is Palm Beach.
 You're on. You're on the air there right now. They're listening.
 
 [00:29:40] James Collier:  
-Okay. Yeah. Great. And and they're mad. I mean, they got a city out there, Wellington. It wasn't a city. There's like 20,000 people out there, and and somebody got the bright idea: Hey, if we incorporate these people, we can become councilmen and mayors and set up judges and all that, and really get all the money out of these taxpayers more than they're paying the county. All right, and the people didn't want it, and the polls showed they couldn't possibly win, and it won. They became a city.
+Okay. Yeah. Great. And they're mad. I mean, they got a city out there, Wellington. It wasn't a city. There's like 20,000 people out there, and and somebody got the bright idea: Hey, if we incorporate these people, we can become councilmen and mayors and set up judges and all that, and really get all the money out of these taxpayers more than they're paying the county. All right, and the people didn't want it, and the polls showed they couldn't possibly win, and it won. They became a city.
 
 [00:30:09] Art Bell:  
 James, you've reasonably documented what happened in Florida. How do you know this is going on everywhere?
@@ -1432,7 +1432,7 @@ Well, I don't know about that.
 You wrote the book, you're making money off of it, and elections are honest. The people are honest. There's too many people in the line of chain counting these ballots for one honest person to say, "Whoa, wait a minute! There's something wrong here."
 
 [01:16:43] James Collier:  
-I appreciate what you're saying, but you are India, Israel, and and Great Britain all are democracies that use paper ballots only, just like you do. But the rest of this country uses computers. So to say all people are honest, I appreciate your godliness, sir, but they're not.
+I appreciate what you're saying, but you are India, Israel, and Great Britain all are democracies that use paper ballots only, just like you do. But the rest of this country uses computers. So to say all people are honest, I appreciate your godliness, sir, but they're not.
 
 [01:17:00] Art Bell:  
 Well, I'm not. I'm really not going for either broad brush statement. I don't think they're all rigged. I don't think they're all honest.

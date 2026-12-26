@@ -176,7 +176,7 @@ Marilyn. All right.
 Well,
 
 [00:07:41] Art Bell:  
-All right. Very good. So, so there you are, day after day. How long were you stationed? So stationed that every day, and and for how many hours every day would you be down there?
+All right. Very good. So, so there you are, day after day. How long were you stationed? So stationed that every day, and for how many hours every day would you be down there?
 
 [00:07:55] Robert Salas:  
 We're down there for a 24-hour tour.
@@ -397,7 +397,7 @@ No, this was a classified incident. It was classified for a long time. As a matt
 So
 
 [00:21:48] Robert Salas:  
-In this 1967 time period, and this is what we got back, and and the incident, the Echo Flight incident, was declassified.
+In this 1967 time period, and this is what we got back, and the incident, the Echo Flight incident, was declassified.
 
 [00:21:59] Art Bell:  
 In time, how close was the Echo Flight incident to what you experienced?

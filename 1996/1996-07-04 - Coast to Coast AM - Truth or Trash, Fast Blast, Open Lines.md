@@ -1337,7 +1337,7 @@ Tom Selleck. And my girlfriend at the time, she was the type of person that used
 Famous, yes.
 
 [00:59:55] Caller 30 (RC):  
-So she's there, grabbing my arm and stuff, and I'm just like, "Take it easy, take it easy." So we get our ice cream, and and we leave out there. She was so she was so shocked that she couldn't even say hi to him or anything. So we get out to the car, and I've got my ice cream. I look at her, I go, "Where's your ice cream?" And she's like, "I don't know." She ended up leaving it inside. So she wants me to go back in there and get it for her. I'm like, "There's no way I'm going back in there to go get that for you. You go get it yourself." So she still wouldn't go in. I go, "Okay, fine. I'll go in there with you." So we go back into the ice cream store, and she goes up to the counter, and it's not there anywhere.
+So she's there, grabbing my arm and stuff, and I'm just like, "Take it easy, take it easy." So we get our ice cream, and we leave out there. She was so she was so shocked that she couldn't even say hi to him or anything. So we get out to the car, and I've got my ice cream. I look at her, I go, "Where's your ice cream?" And she's like, "I don't know." She ended up leaving it inside. So she wants me to go back in there and get it for her. I'm like, "There's no way I'm going back in there to go get that for you. You go get it yourself." So she still wouldn't go in. I go, "Okay, fine. I'll go in there with you." So we go back into the ice cream store, and she goes up to the counter, and it's not there anywhere.
 
 [01:00:34] Art Bell:  
 Sure.

@@ -3069,7 +3069,7 @@ Well, what's up there now is that he's doing a weekly public demonstration of re
 Well, based on what Courtney did, frankly, from my own personal point of view, I wouldn't take it if he paid me.
 
 [03:06:46] Caller 46:  
-I've I've downloaded. Well, I haven't downloaded. It's not available. But I've seen it. I've read it online, and and it's pretty thorough. It's pretty detailed, and pretty much explains about everything. And I was just worried about what Ed Dames was going to do because he's charging money for what's basically the same information, as far as I can tell.
+I've I've downloaded. Well, I haven't downloaded. It's not available. But I've seen it. I've read it online, and it's pretty thorough. It's pretty detailed, and pretty much explains about everything. And I was just worried about what Ed Dames was going to do because he's charging money for what's basically the same information, as far as I can tell.
 
 [03:07:05] Art Bell:  
 Well, again, sir, with respect to Mister Brown's credibility, for me, it's at zero. Yeah, agree. Until Courtney Brown cares to come back and tell us where the hoax came from, he couldn't pay me to take any information from him.
@@ -3543,7 +3543,7 @@ Wanted to congratulate you on your award.
 Thank you.
 
 [03:26:34] Caller 55 (Bob):  
-And and to also thank you for telling us when it was on TV tonight. I managed to catch the replay.
+And to also thank you for telling us when it was on TV tonight. I managed to catch the replay.
 
 [03:26:40] Art Bell:  
 Oh, you saw the news conference.

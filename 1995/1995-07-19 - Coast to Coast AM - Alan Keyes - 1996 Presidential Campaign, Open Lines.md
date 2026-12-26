@@ -2964,7 +2964,7 @@ I know. That's - I wanted to let you know about that.
 Well, thank you.
 
 [03:09:15] Caller 36:  
-Because you said there was a tremendous savings, and, and there isn't. It costs you $2 more.
+Because you said there was a tremendous savings, and there isn't. It costs you $2 more.
 
 [03:09:20] Art Bell:  
 Maybe it depends on the store.

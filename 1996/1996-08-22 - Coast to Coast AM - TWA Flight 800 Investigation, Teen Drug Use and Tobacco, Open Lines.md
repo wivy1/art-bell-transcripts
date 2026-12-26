@@ -1372,7 +1372,7 @@ Because Bill Clinton wanted to take some of those funds and use them for rehabil
 So then, why do you think the drug stats have worsened so much?
 
 [01:52:30] Caller 19 (Charlie):  
-I think you're going to have ebbs and flows like that. You know, let me tell you something about the presidency of the United States. It's a powerful seat. There's no question about that. But there are some things that the president cannot control, and that, and unfortunately, drug use happens to be a 14-year-old, 15-year-old kid doesn't give a damn what the president says, and and so it's absolutely ridiculous to blame the president in that category.
+I think you're going to have ebbs and flows like that. You know, let me tell you something about the presidency of the United States. It's a powerful seat. There's no question about that. But there are some things that the president cannot control, and that, and unfortunately, drug use happens to be a 14-year-old, 15-year-old kid doesn't give a damn what the president says, and so it's absolutely ridiculous to blame the president in that category.
 
 [01:52:56] Art Bell:  
 All right. Thank you for the call. Well, to some degree, I don't deny that. To some degree, people are using drugs again because of a lot of reasons. Because it's in, because they've forgotten the effects, because it is a cyclical thing, but it's pretty damned hard to defend a roughly 80% cut in the budget. Very difficult to defend. So difficult that I believe this president is going after cigarettes with the aggressive, in this aggressive kind of way, in order to cover up the fact that what he did with regard to the budget for fighting drugs was scandalous. First-time caller line, you're on the air. Hello.

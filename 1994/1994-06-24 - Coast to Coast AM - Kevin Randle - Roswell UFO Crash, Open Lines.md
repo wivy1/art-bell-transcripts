@@ -1046,7 +1046,7 @@ And it's a dumb question, but how come we can get pictures of aliens with Clinto
 All right. Thank you. I, I don't know what to do with that.
 
 [01:12:29] Kevin Randle:  
-Well, it's because they're making up the pictures of the aliens with Clinton and and Rush Limbaugh and the we're trying to find real evidence. There's the difference.
+Well, it's because they're making up the pictures of the aliens with Clinton and Rush Limbaugh and the we're trying to find real evidence. There's the difference.
 
 [01:12:38] Art Bell:  
 There is, however, a good question buried in that humor, and it is, Kevin, with all of the video recorders and all of the cameras and all of the UFOs, it seems like we ought to have better photographic evidence than we do. Or do we have good evidence?
@@ -1520,7 +1520,7 @@ Get to the damn compliment. Come on.
 At least, at least you don't spend 90% of your show bombarding Bill Clinton. You spend like 40% of your show bombarding Bill Clinton, and 60% of your show talking about Martians building towers on the moon, but at least that's fifty-fifty. This guy basically should change his show from The Rush Limbaugh Show to the Attack Bill Clinton Show because that's all he does.
 
 [01:53:21] Art Bell:  
-Fine, bitch, bitch, bitch. All right, but listen, Charlie, if he can have, in other words, I guess we're saying he has a right to have the Attack Bill Clinton show if that's what he wants it to be, and, and you have a right to have an Attack Art Bell show if you want it to be that way. Now, Charlie, you don't want to lose that right, do you?
+Fine, bitch, bitch, bitch. All right, but listen, Charlie, if he can have, in other words, I guess we're saying he has a right to have the Attack Bill Clinton show if that's what he wants it to be, and you have a right to have an Attack Art Bell show if you want it to be that way. Now, Charlie, you don't want to lose that right, do you?
 
 [01:53:39] Caller 20 (Charlie Liberal):  
 No, but what Bill Clinton is saying is that it's a right, but it's irresponsible, and there's a difference between giving people rights and just letting people do what the heck they want to do.

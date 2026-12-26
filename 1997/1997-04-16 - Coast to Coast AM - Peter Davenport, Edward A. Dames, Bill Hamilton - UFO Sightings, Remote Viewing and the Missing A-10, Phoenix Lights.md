@@ -2308,7 +2308,7 @@ West of San Francisco, yes.
 West San Francisco. Okay. Do you think that could have been the detonated ICBM?
 
 [02:39:15] Art Bell:  
-I- sir, you're- thank you. You're asking me a question I just can't answer. I don't know what those photos are. Hopefully we have not come to the point where you cannot take a photograph, and say, "Hey, what's this? This is anomalous. This should not be here." And and that's all we've done. We're not saying what it is, what it isn't. We are simply putting it up there for your examination. That's all. West of the Rockies, you're on the air.
+I- sir, you're- thank you. You're asking me a question I just can't answer. I don't know what those photos are. Hopefully we have not come to the point where you cannot take a photograph, and say, "Hey, what's this? This is anomalous. This should not be here." And that's all we've done. We're not saying what it is, what it isn't. We are simply putting it up there for your examination. That's all. West of the Rockies, you're on the air.
 
 [02:39:53] Caller 30 (Les):  
 Hi. Hi, Art Bell. How you doing?

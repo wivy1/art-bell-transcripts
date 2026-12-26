@@ -757,7 +757,7 @@ So things are progressing very rapidly, particularly in Russia and Japan. And Ja
 All right. Well, then I repeat my question: What is wrong with us? We are supposed to be the individuals. We're supposed to be the entrepreneurs. We're supposed to be the rebels. What happened to us?
 
 [00:50:27] Wayne Green:  
-What happened to us in every field that you can think of? In electronics, we invented the tape recorder. Japan developed it. We've invented one thing after another, discovered it, and then Japan has come along and taken it away and and run with it. And the result is that they have completely taken our consumer electronic industry away. We do not manufacture televisions here. We do not manufacture tape recorders, video recorders, or anything like that.
+What happened to us in every field that you can think of? In electronics, we invented the tape recorder. Japan developed it. We've invented one thing after another, discovered it, and then Japan has come along and taken it away and run with it. And the result is that they have completely taken our consumer electronic industry away. We do not manufacture televisions here. We do not manufacture tape recorders, video recorders, or anything like that.
 
 [00:50:57] Art Bell:  
 That's right.

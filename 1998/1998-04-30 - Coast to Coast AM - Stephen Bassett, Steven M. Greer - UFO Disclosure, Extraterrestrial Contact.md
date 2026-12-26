@@ -1271,7 +1271,7 @@ He sent that that letter to the Phoenix New Times. Now remember, Jim Marrs is at
 Right.
 
 [02:30:45] Stephen Bassett:  
-By every every everything we know, and I've checked your feedback on the internet, and and I think Jim is trying to check with the paper. They did not print that letter. All right. So basically, if you read, if anybody wants to read Jim Marrs' response, they may go to, all right, my website through your website, and it's posted up there, and they can read his letter, and they can see some of the nonsense he wrote about Jim.
+By every every everything we know, and I've checked your feedback on the internet, and I think Jim is trying to check with the paper. They did not print that letter. All right. So basically, if you read, if anybody wants to read Jim Marrs' response, they may go to, all right, my website through your website, and it's posted up there, and they can read his letter, and they can see some of the nonsense he wrote about Jim.
 
 [02:31:04] Art Bell:  
 Good. Well, I've got a lot.

@@ -479,7 +479,7 @@ Yeah.
 Wow. I'm sure that you looked carefully at these two. Yeah. How did you judge their credibility to be?
 
 [00:56:10] Richard Boylan:  
-Excellent. This fellow is a highly respected international businessman, interestingly enough, has been over to Europe and particularly Russia and is helping them make the transition to democracy and setting up a free enterprise as opposed to a communist form of economic structure. Since he has some background in that, has seen his destiny as helping Russia. It's sort of like his mission to bring the world community together. His little contribution and and he feels very distinctly that this is a direct spinoff of his extraterrestrial encounters and the sense of mission that most experiencers seem to get.
+Excellent. This fellow is a highly respected international businessman, interestingly enough, has been over to Europe and particularly Russia and is helping them make the transition to democracy and setting up a free enterprise as opposed to a communist form of economic structure. Since he has some background in that, has seen his destiny as helping Russia. It's sort of like his mission to bring the world community together. His little contribution and he feels very distinctly that this is a direct spinoff of his extraterrestrial encounters and the sense of mission that most experiencers seem to get.
 
 [00:57:03] Art Bell:  
 Doctor, these messages that the aliens seem to give, gave in this in the case of both brothers, seem to be almost godlike. That is to say, addressing us as a race, telling us what lies ahead, what troubles there may be, what Earth needs to do. It's very godlike, isn't it?
@@ -848,7 +848,7 @@ And of course, one world political order, and then one world government.
 [01:29:23] Richard Boylan:  
 Well, first part of the question about the technologies being used to deceive us. There's no question that the least elements within the United States. I'm not sure the government, that the Congress and the President are in control of. It is involved totally here. It seems to be compartmented off, and it's very black operations. But somebody, somebody who will not let the National Security Council know who they are, has backengine, has retrieved the authors. Is keeping them. Is using the technology. has.
 
-We know because another part of that same '92 tripart that we talked about, my Area 51 sightings. I saw the place where those crafts are made. I saw the same self same craft in very brief operational test flight at three in the morning above the Northrop secret aerospace facility factory in buried in the Tehachapi Mountains northwest of Lancaster, California. I saw four craft there rise up off a pad above the Northrop facility and reach brief altitude and and take about a mile of loop and come back. And they were the same color, the same glow. And this time, I was closer to them. There was no mountain range in the way, and I saw that when they landed and the glow came off the skin of the craft, that it went back to a metallic kind of aluminum color. And I could see little backlit portholes in the side of the craft.
+We know because another part of that same '92 tripart that we talked about, my Area 51 sightings. I saw the place where those crafts are made. I saw the same self same craft in very brief operational test flight at three in the morning above the Northrop secret aerospace facility factory in buried in the Tehachapi Mountains northwest of Lancaster, California. I saw four craft there rise up off a pad above the Northrop facility and reach brief altitude and take about a mile of loop and come back. And they were the same color, the same glow. And this time, I was closer to them. There was no mountain range in the way, and I saw that when they landed and the glow came off the skin of the craft, that it went back to a metallic kind of aluminum color. And I could see little backlit portholes in the side of the craft.
 
 So it's very clear that this is a technology that elements within the aerospace industry and military intelligence have acquired and mastered to some degree.
 
@@ -984,7 +984,7 @@ Now, if you're talking about open circulation in public and society, I think we 
 Sounds a lot like the work of CSETI.
 
 [01:44:58] Richard Boylan:  
-Well, CSETI has started the ball rolling by, you know, sending out the hand of hospitality by way of light signals and mental telepathic outreach, to which the ETs have responded by near craft flybys, getting on the ground and and face to face, maybe handshake to handshake, is the next logical evolution of that, and I think we will see the opening salvos of that next year.
+Well, CSETI has started the ball rolling by, you know, sending out the hand of hospitality by way of light signals and mental telepathic outreach, to which the ETs have responded by near craft flybys, getting on the ground and face to face, maybe handshake to handshake, is the next logical evolution of that, and I think we will see the opening salvos of that next year.
 
 [01:45:23] Art Bell:  
 All right, west of the Rockies, you're on the air with Dr. Richard Boylan. Hello.

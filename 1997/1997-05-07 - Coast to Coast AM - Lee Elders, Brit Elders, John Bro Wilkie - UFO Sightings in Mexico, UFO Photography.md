@@ -1220,7 +1220,7 @@ Or nationalistic, Lee?
 Definitely. Definitely.
 
 [01:35:46] Art Bell:  
-And and he's right. If there was something beyond, it would tend to meld those differences away. And you've got to wonder if governments, which thrive on nationalism, are scared to death of that. It's a good point. That's a very good point. All right, west of the Rockies. You're on the air with Lee and Brit Elders. Hi, where are you, please?
+And he's right. If there was something beyond, it would tend to meld those differences away. And you've got to wonder if governments, which thrive on nationalism, are scared to death of that. It's a good point. That's a very good point. All right, west of the Rockies. You're on the air with Lee and Brit Elders. Hi, where are you, please?
 
 [01:36:09] Caller 6 (Chuck):  
 This is Chuck in Alameda, California.

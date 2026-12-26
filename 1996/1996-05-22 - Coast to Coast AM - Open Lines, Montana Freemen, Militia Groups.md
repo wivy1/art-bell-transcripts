@@ -1242,7 +1242,7 @@ Matter of fact, if you don't mind changing the subject, getting back to a progra
 Yes. No, my argument actually that's consistent. We are each individual granted these freedoms that I too believe come from God, and even beyond the Constitution, but we also should act in a responsible way in return individually.
 
 [01:30:55] Caller 14:  
-Correct. Yeah, it has to do with man has just gotten well. As I do believe in God, and He's done wonderful things, and continues to do so in my life and and others. Is that we are getting to a point now to where we're getting to a higher well, some of us that is are getting to a certain higher consciousness level to where we can certainly see beyond what is present present day going on. You see, people call oh, I guess it's quickening, et cetera. Yeah, matter of fact, anything somebody asked you that you if you had any information, I asked you one time about this new movie Independence Day, and you said you actually have a script.
+Correct. Yeah, it has to do with man has just gotten well. As I do believe in God, and He's done wonderful things, and continues to do so in my life and others. Is that we are getting to a point now to where we're getting to a higher well, some of us that is are getting to a certain higher consciousness level to where we can certainly see beyond what is present present day going on. You see, people call oh, I guess it's quickening, et cetera. Yeah, matter of fact, anything somebody asked you that you if you had any information, I asked you one time about this new movie Independence Day, and you said you actually have a script.
 
 [01:31:36] Art Bell:  
 I do.

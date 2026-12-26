@@ -2237,7 +2237,7 @@ Well, because apparently that's not the path that he chose to follow. Moreover, 
 You're not picking up on my trail, then.
 
 [02:36:04] Art Bell:  
-Well, I guess I'm not. You're laying out a purely political trail, and and Ed, you know what else could this president have done? I'm really quite curious about that. Dole would have taken him apart if he hadn't acted in some way. Do you disagree with that?
+Well, I guess I'm not. You're laying out a purely political trail, and Ed, you know what else could this president have done? I'm really quite curious about that. Dole would have taken him apart if he hadn't acted in some way. Do you disagree with that?
 
 [02:36:22] Caller 25 (Ed):  
 Mister Dole doesn't go along with the idea that politics extends beyond the shoreline, so he's going to back the president. He's like Robert Michel used to be, you know, when he was in the house.

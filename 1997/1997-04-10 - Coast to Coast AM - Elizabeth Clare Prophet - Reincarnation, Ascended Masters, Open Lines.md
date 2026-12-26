@@ -1445,7 +1445,7 @@ Okay, let me tell you right now.
 San Diego?
 
 [01:57:08] Elizabeth Clare Prophet:  
-San Diego, April 12 and and 13.
+San Diego, April 12 and 13.
 
 [01:57:11] Art Bell:  
 Right.

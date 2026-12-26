@@ -1260,7 +1260,7 @@ I think that could be possible.
 It is fascinating, John, because of the I think there's a natural human curiosity about what is below us. We almost know more about what is above us at this point than what is below us, don't we?
 
 [01:48:35] John Rhodes:  
-Yes, and it's been very difficult for researchers such as Tal and Cherry Hinkle and and Bill Hamilton and the others to be able to put this word out about we have to start looking underneath our feet.
+Yes, and it's been very difficult for researchers such as Tal and Cherry Hinkle and Bill Hamilton and the others to be able to put this word out about we have to start looking underneath our feet.
 
 I think the majority of the reason why it's been so hard to have other researchers in the field take it seriously as seriously as it should be taken is, number one, with the advent of video cameras, it's easy for us to start getting hooked on looking above our heads because it's just right there for us at times.
 

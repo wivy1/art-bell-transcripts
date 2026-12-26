@@ -2358,7 +2358,7 @@ Right, so they're going to have to pay more. That's all.
 Yeah.
 
 [02:24:21] Wayne Green:  
-But, you know, a couple hundred bucks for cleaning out the blood. You know, that's cheaper than going to the doctor and and getting poisoned. All
+But, you know, a couple hundred bucks for cleaning out the blood. You know, that's cheaper than going to the doctor and getting poisoned. All
 
 [02:24:28] Art Bell:  
 Right, where? So, what route do you suggest for them if they want to buy one of these machines?

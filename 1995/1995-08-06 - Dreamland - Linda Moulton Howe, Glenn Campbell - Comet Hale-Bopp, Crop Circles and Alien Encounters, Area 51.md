@@ -159,7 +159,7 @@ Uh huh, no doubt. Well, as you know, where I live, Glenn,
 Up in Pahrump, yeah,
 
 [00:19:43] Art Bell:  
-Yeah, and we have a somewhat remote, nevertheless, pretty good viewers' location here in Pahrump for Area 51, and and what flies up gets high enough up over the mountain range, we see it here, and there are a lot of people with a lot of stories in Pahrump, and I'm one of the guys who's got a story, and I am going to tell it to you next hour, I think, and get your view.
+Yeah, and we have a somewhat remote, nevertheless, pretty good viewers' location here in Pahrump for Area 51, and what flies up gets high enough up over the mountain range, we see it here, and there are a lot of people with a lot of stories in Pahrump, and I'm one of the guys who's got a story, and I am going to tell it to you next hour, I think, and get your view.
 
 But first, let's go back. Let's find out how in the world. I mean, you're sort of a desert rat, aren't you?
 

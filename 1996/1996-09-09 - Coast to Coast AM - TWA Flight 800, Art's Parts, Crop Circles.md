@@ -2631,7 +2631,7 @@ Oh, please.
 You know it's a truth. People aren't going to elect Dole just because they know somebody's got to protect us from Gingrich and those right wing nuts. Oh my God. What I say is not true.
 
 [02:24:34] Art Bell:  
-Ah, what you say regarding right wing nuts is true, and what I say regarding left wing nuts is true, and and and they're both doing a terrible disservice to the country, as far as I'm concerned, right now, and I'm sick of both.
+Ah, what you say regarding right wing nuts is true, and what I say regarding left wing nuts is true, and they're both doing a terrible disservice to the country, as far as I'm concerned, right now, and I'm sick of both.
 
 [02:24:51] Caller 32 (Socialist from Kansas City):  
 We finally agree on something. Oh,

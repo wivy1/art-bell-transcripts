@@ -1988,7 +1988,7 @@ And one of the things that he mentioned was that he's basically pissed off right
 Well, I'm surprised if that is his attitude that he didn't that he hasn't called me. I would find that very surprising. So he acknowledged that Pathfinder has in fact landed on Mars.
 
 [03:21:27] Caller 19 (Ray):  
-Yeah, his exact words were, "I'm I'm peeved about that," and that really surprised me too because I know that he's been giving a lot of scoops to your show and he's been spending a lot of time talking to you and about this particular mission and and I've been keeping up with this as much as I can on your show. So I guess my concern was that, that you know, with his statements on a, on another show about the people and the possible conspiracy with their deaths and everything that, that he's putting himself in a pretty, pretty risky position too.
+Yeah, his exact words were, "I'm I'm peeved about that," and that really surprised me too because I know that he's been giving a lot of scoops to your show and he's been spending a lot of time talking to you and about this particular mission and I've been keeping up with this as much as I can on your show. So I guess my concern was that, that you know, with his statements on a, on another show about the people and the possible conspiracy with their deaths and everything that, that he's putting himself in a pretty, pretty risky position too.
 
 [03:22:05] Art Bell:  
 Oh, he's always been there. Listen, I've got to run. I'm going to give you the honors because we're out of time. Show is ending, all that sort of stuff. So. You know what to do.

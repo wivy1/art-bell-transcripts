@@ -560,7 +560,7 @@ Well, a guy who they even changed his name in the movie. His real name is Ken Pe
 Had you guys made a decision, all of you, that you would call? I mean, you knew.
 
 [00:27:39] Mike Rogers:  
-No, that was the problem. I would have called normally, but I was against it. I didn't believe that we would be believed. I thought that we should report it as a person in our crew missing. Somebody got lost, and and try to get somebody to help us search for him. In fact, I didn't even want to notify the authorities. I thought we ought to just get some people. I didn't have a deliberate plan in mind, or just-
+No, that was the problem. I would have called normally, but I was against it. I didn't believe that we would be believed. I thought that we should report it as a person in our crew missing. Somebody got lost, and try to get somebody to help us search for him. In fact, I didn't even want to notify the authorities. I thought we ought to just get some people. I didn't have a deliberate plan in mind, or just-
 
 [00:28:05] Art Bell:  
 Go up and find Travis.
@@ -907,7 +907,7 @@ But you know, these lie detector tests, it's not just like they ask you a series
 Oh boy!
 
 [00:45:45] Mike Rogers:  
-So, you know, you really get grilled, and so you don't just go through the thing one time. What happened is Allen had gone through like two run-throughs of this thing, and somewhere along the line, and more or less in the middle of the testing series, something happened between him and the examiner where Allen got mad, thought that indeed this guy was bought off by the government for some reason, and that in combination, that feeling because of something that the examiner had said to him, and so he gets up and he pulls himself loose from the machine and he stomps out of the room and and came back and I think he was like the second one tested. There was one before him, and he had drawn the straw for second, I'd drawn straws for like fifth or something like that. So at that point, I volunteered to go in ahead of my schedule, fifth place in line and went next after Allen, because I figured that somebody needed to cool the situation down. I knew that we couldn't just all get up and walk out, but because of Allen's anger, because knowing Allen's personality, I figured that his reaction there was more his personality than anything, and we didn't want to have this thing end that way.
+So, you know, you really get grilled, and so you don't just go through the thing one time. What happened is Allen had gone through like two run-throughs of this thing, and somewhere along the line, and more or less in the middle of the testing series, something happened between him and the examiner where Allen got mad, thought that indeed this guy was bought off by the government for some reason, and that in combination, that feeling because of something that the examiner had said to him, and so he gets up and he pulls himself loose from the machine and he stomps out of the room and came back and I think he was like the second one tested. There was one before him, and he had drawn the straw for second, I'd drawn straws for like fifth or something like that. So at that point, I volunteered to go in ahead of my schedule, fifth place in line and went next after Allen, because I figured that somebody needed to cool the situation down. I knew that we couldn't just all get up and walk out, but because of Allen's anger, because knowing Allen's personality, I figured that his reaction there was more his personality than anything, and we didn't want to have this thing end that way.
 
 So I went in next, and the examiner kind of explained a little bit of what happened with Allen, but he wouldn't tell me a whole lot. He just said, well, you know, he thought I was the next one in. Only those guys knew who was in order because we'd drawn straws among us to go, you know, in order.
 
@@ -1042,7 +1042,7 @@ Well, they were humanoid. You know, they had- they were just large eyes, a large
 No hair?
 
 [00:53:23] Travis Walton:  
-It was, it was just such a shock. It just, you know, combined with the pain and, and, you know, not being able to breathe. I just flipped out.
+It was, it was just such a shock. It just, you know, combined with the pain and, you know, not being able to breathe. I just flipped out.
 
 [00:53:32] Art Bell:  
 Were they just standing around you, or were they communicating among themselves? Can you recall?
@@ -1293,7 +1293,7 @@ Yeah. Apparently, I just went out real quick, and the next thing I knew, I was w
 Okay, that's something they never showed. They, they showed you at a sort of a gas station, store-type affair, all curled up and naked, and wet, I might add.
 
 [01:04:39] Travis Walton:  
-So it wasn't raining, and I was dressed. But, you know, I looked around after the craft left, and, and, and, you know, figured out where I was.
+So it wasn't raining, and I was dressed. But, you know, I looked around after the craft left, and, you know, figured out where I was.
 
 [01:04:53] Art Bell:  
 What kind of condition were you in?
@@ -1338,7 +1338,7 @@ Is that- But you did not.
 It was another brother-in-law.
 
 [01:06:09] Art Bell:  
-It was another brother-in-law, and he came and got you. In the movie, it showed your condition was terrible. I mean, you were all curled up and screaming, and, and not, not very with it. Is that right, or half right, or all wrong?
+It was another brother-in-law, and he came and got you. In the movie, it showed your condition was terrible. I mean, you were all curled up and screaming, and not, not very with it. Is that right, or half right, or all wrong?
 
 [01:06:21] Travis Walton:  
 Yeah, that was basically how it was. I was dressed, though. I thought it was the same night. I didn't realize how much time had gone by.

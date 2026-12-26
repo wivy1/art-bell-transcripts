@@ -1633,7 +1633,7 @@ The specific question, and you go to sleep, putting a lot of energy into that qu
 And very fleeting, I guess.
 
 [02:21:28] Ed Dames:  
-It is, and and about 30 seconds, and you're going to lose it because it's not going to go into long-term memory. So grab a tape recorder right by your bed, and you've got to do it fast.
+It is, and about 30 seconds, and you're going to lose it because it's not going to go into long-term memory. So grab a tape recorder right by your bed, and you've got to do it fast.
 
 [02:21:37] Art Bell:  
 All right, that's that's fastly.

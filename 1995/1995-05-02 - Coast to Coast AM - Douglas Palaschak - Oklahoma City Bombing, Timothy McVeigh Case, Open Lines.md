@@ -189,7 +189,7 @@ That's right.
 And that's-
 
 [00:16:08] Art Bell:  
-Right. Aren't you so- aren't you worried about that, Douglas? I mean, if they accept you and you defend him, and, and you've already told me, basically you think that he did the deed. How could, how could you live with yourself? Let's say you did a great job, Douglas, and you got this guy off somehow, incredibly, magically, a technicality or through great lawyering,
+Right. Aren't you so- aren't you worried about that, Douglas? I mean, if they accept you and you defend him, and you've already told me, basically you think that he did the deed. How could, how could you live with yourself? Let's say you did a great job, Douglas, and you got this guy off somehow, incredibly, magically, a technicality or through great lawyering,
 
 [00:16:33] Douglas Palaschak:  
 Or a loophole,
@@ -1957,7 +1957,7 @@ All right, ma'am. Thank you. I think we'll hold that right there, too. In a way,
 Okay.
 
 [01:46:31] Art Bell:  
-But you know, McVeigh, I'm sure, calls himself a patriot. He was allegedly a member of a group that was an offshoot of a militia, not part of the militia, called itself the Patriots. Ah, and and I would take it you think of yourself as a patriot in that same sense, correct?
+But you know, McVeigh, I'm sure, calls himself a patriot. He was allegedly a member of a group that was an offshoot of a militia, not part of the militia, called itself the Patriots. Ah, and I would take it you think of yourself as a patriot in that same sense, correct?
 
 [01:46:51] Douglas Palaschak:  
 I don't belong to an organized group.

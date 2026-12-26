@@ -620,7 +620,7 @@ Oh yeah.
 You know, I- you told me at the beginning of the show you were once CIA for a short time, and that that is not relevant to this at all. But maybe, maybe you can comment on that aspect of it. In other words, having been on the inside, is that something that you would consider likely or not? I
 
 [00:34:29] Bob Shell:  
-I don't consider it likely. I consider it possible. Possible. I'd say it's fairly remote because I think there would be easier ways to scare the Russians and, and in more productive ways. So I don't really know how likely that scenario is. I think it fits pretty low on the likelihood scale at this point.
+I don't consider it likely. I consider it possible. Possible. I'd say it's fairly remote because I think there would be easier ways to scare the Russians and in more productive ways. So I don't really know how likely that scenario is. I think it fits pretty low on the likelihood scale at this point.
 
 [00:34:47] Art Bell:  
 Well, I would have to agree because we were at, obviously, the beginning of the nuclear age, and if you wanted to scare the Russians, we had some pretty real things to scare them with.
@@ -1367,7 +1367,7 @@ No. They came in a highly sophisticated craft, but we don't know if they built t
 [01:20:02] Caller 7:  
 I see. So maybe they're not that intelligent.
 
-Maybe anyway, if they had any reasonable, how do we say reconnaissance of the Earth, then they could have. You know, we just had World War II, and, and, you know that was very, very brutal war. Certainly, if they had any reconnaissance of us, they would have known we were brutal individuals.
+Maybe anyway, if they had any reasonable, how do we say reconnaissance of the Earth, then they could have. You know, we just had World War II, and, you know that was very, very brutal war. Certainly, if they had any reconnaissance of us, they would have known we were brutal individuals.
 
 Having known that, then it looks like there would have been some sort of contingency for a crash scenario on their part. You know, what to do in this situation? Should we crash? Should we be shot down? It seems to me that merely they're laying up against their ship, crying, clutching something. That would seem to me to be more of a- not a primitive. You know, it seems very primitive to me.
 
@@ -1753,7 +1753,7 @@ I really want to thank the angry caller here a while ago, and here is a response
 Oh, I think a lot of people are.
 
 [01:46:50] Art Bell:  
-And so, so then I suppose the government experts must gather and say, "What do we do?" And, and I guess they're doing the only thing they can do is simply keep their mouths shut and, and sit back and watch how this develops. But if the rest of this comes out and is authenticated by people like yourself, as this first part appears to be, it's calling for a social comment. But I mean, do you think that the glue that holds us together will somehow come unglued? Or speculate?
+And so, so then I suppose the government experts must gather and say, "What do we do?" And I guess they're doing the only thing they can do is simply keep their mouths shut and sit back and watch how this develops. But if the rest of this comes out and is authenticated by people like yourself, as this first part appears to be, it's calling for a social comment. But I mean, do you think that the glue that holds us together will somehow come unglued? Or speculate?
 
 [01:47:30] Bob Shell:  
 I doubt. I doubt that the whole fabric of society will collapse. I think some people will collapse, and we'll have to be gradually eased into the implications that all this has on us. The primary implication I would think being that mankind and humans aren't really the top of the ladder, that there's other things above us in the ladder in terms of intelligence and development and evolution and whatever else you want to talk about.
@@ -2997,7 +2997,7 @@ And so I couldn't get through. So I finally got through when it was- when
 It begins to get like that, it's really strange. All circuits are busy going from here to there, but they can still manage to get out from there to here.
 
 [02:56:56] Caller 24 (Diana):  
-Exactly, and, and I remember I'm telling you when, when Hurricane Hugo came by, it's a very strange feeling to be on a little island and be totally isolated, because we didn't have at, you know, at our house where I was living, we didn't have electricity for almost three months after that, so we never got to see TV or anything, and it was very hard living you know after that because you know you just totally cut off from the world you know and it's very strange feeling. And WSTA stayed right on the air as long as they could, and everybody that had you know battery-operated radios, that was the only kind of communication to find out what was-
+Exactly, and I remember I'm telling you when, when Hurricane Hugo came by, it's a very strange feeling to be on a little island and be totally isolated, because we didn't have at, you know, at our house where I was living, we didn't have electricity for almost three months after that, so we never got to see TV or anything, and it was very hard living you know after that because you know you just totally cut off from the world you know and it's very strange feeling. And WSTA stayed right on the air as long as they could, and everybody that had you know battery-operated radios, that was the only kind of communication to find out what was-
 
 [02:57:37] Art Bell:  
 That's what I, I, uh- right. Well, thank you very much.

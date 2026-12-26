@@ -158,7 +158,7 @@ It became normal. Like it looked like there was an accident with police action a
 Oh, I see.
 
 [00:38:08] Caller 2 (Bob):  
-And, and he stopped, and he - and it became normal, like even more alluring when he stopped to turn around, and I, and, and I go, "Look, there's streets up here." He goes, "No, no, because it's a trick." And and sure enough, when he made the U-turn, I looked back and there was nothing there. And I said, "Why didn't you go for it?" He goes, "Because nobody invited us. Because I knew we were all right where we were."
+And, and he stopped, and he - and it became normal, like even more alluring when he stopped to turn around, and I, and, and I go, "Look, there's streets up here." He goes, "No, no, because it's a trick." And sure enough, when he made the U-turn, I looked back and there was nothing there. And I said, "Why didn't you go for it?" He goes, "Because nobody invited us. Because I knew we were all right where we were."
 
 [00:38:31] Art Bell:  
 Well, well, how do you know though that if you'd not gone forward, you'd have gone to the land of light, and by turning around, you have returned to hell?

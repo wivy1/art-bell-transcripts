@@ -1483,7 +1483,7 @@ Yeah. Well, I hope they don't. I mean, these are. I suppose you could love a rat
 Yeah, they said that there was. I think it got exaggerated with each telling, but that was right from the beginning, so I believe that's probably true.
 
 [01:59:04] Art Bell:  
-It just brings back to me that that old saying in the movie: "No tongues, no tongues." All right. Well, thank you very much for the call and and take care. I mean, kissing rats. Wildcard line, you're on the air. Good morning.
+It just brings back to me that that old saying in the movie: "No tongues, no tongues." All right. Well, thank you very much for the call and take care. I mean, kissing rats. Wildcard line, you're on the air. Good morning.
 
 [01:59:23] Caller 27:  
 Hello, Art. Yes, sir. It's good to talk to you after listening to you for so long. Where are you? I'm in Flagstaff.

@@ -634,7 +634,7 @@ That's true.
 [01:12:39] Edward A. Dames:  
 Okay. They also have snowpack and glaciers, which provide a good source of water.
 
-You Know, unknown quantity, and water is going to be a real problem. So, and then the other reason is those climates are cold, generally speaking, cold enough so that these bacteria remain fairly dormant in those environments. Because I am telling you that bacteriological mutations are going to be a real big problem. It's nature carrying out bacteriological warfare against us, like Mother Nature or the Earth administering antibiotics to itself, antibio, and and we may be the disease in this case.
+You Know, unknown quantity, and water is going to be a real problem. So, and then the other reason is those climates are cold, generally speaking, cold enough so that these bacteria remain fairly dormant in those environments. Because I am telling you that bacteriological mutations are going to be a real big problem. It's nature carrying out bacteriological warfare against us, like Mother Nature or the Earth administering antibiotics to itself, antibio, and we may be the disease in this case.
 
 [01:13:23] Art Bell:  
 Yeah, it's very close to what the Native Americans believe that Earth is almost a living entity, and that we have insulted Earth and continue to insult Earth, and in fact, you're saying we have insulted Earth to the degree that it's too late.
@@ -810,7 +810,7 @@ Yes, my vice president Jonina Dourif has informed me of that a couple weeks ago.
 So it's underway, and that they claim they were toxically poisoned.
 
 [01:30:10] Edward A. Dames:  
-Now, yeah, the fuels are there's a mixture of two fuels actually. There's a spontaneous combustion. The Aurora, for instance, the engines outside of the craft after it gets to a certain modality of operation, and there are follow on vehicles that are more esoteric that used attempted the electrogravitational propulsion, those kind of things that people see hovering about the Area 51. All these are physics is physics, and and we'll build stuff that that can increase our capabilities to deliver this kind of Sunday punch because that threat's still very real out there. Aliens? Nope. Sorry. Are there extraterrestrials out and about? You bet, but not there at Area 51.
+Now, yeah, the fuels are there's a mixture of two fuels actually. There's a spontaneous combustion. The Aurora, for instance, the engines outside of the craft after it gets to a certain modality of operation, and there are follow on vehicles that are more esoteric that used attempted the electrogravitational propulsion, those kind of things that people see hovering about the Area 51. All these are physics is physics, and we'll build stuff that that can increase our capabilities to deliver this kind of Sunday punch because that threat's still very real out there. Aliens? Nope. Sorry. Are there extraterrestrials out and about? You bet, but not there at Area 51.
 
 [01:30:50] Art Bell:  
 All right. I've got a series of questions posed by fax, and there's a lot of good ones here.

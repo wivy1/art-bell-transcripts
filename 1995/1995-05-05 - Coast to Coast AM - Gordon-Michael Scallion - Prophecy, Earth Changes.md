@@ -124,7 +124,7 @@ And so he put me- kept me in an end of a ward I think which was like an intensiv
 Well, you you know, in a way, you did have stress, or maybe you didn't regard it as stress, but you were giving a very, very important presentation. That is stress.
 
 [00:09:28] Gordon-Michael Scallion:  
-Well, he was. I'm sure I was. I was stressful when I first came in. When I first met him, a half hour later, an hour later, I was less stressful, and I think I was at this point probably a lot of fear and and really feeling spirit, and I can remember the thoughts were that this must be some kind. It's either a stroke that I'm having of some type, or if if it's not that, it's somehow I've just gone over the edge. You know, I must have been pressing something. I mean, I can remember the laundry list of things that went through my mind at the time.
+Well, he was. I'm sure I was. I was stressful when I first came in. When I first met him, a half hour later, an hour later, I was less stressful, and I think I was at this point probably a lot of fear and really feeling spirit, and I can remember the thoughts were that this must be some kind. It's either a stroke that I'm having of some type, or if if it's not that, it's somehow I've just gone over the edge. You know, I must have been pressing something. I mean, I can remember the laundry list of things that went through my mind at the time.
 
 [00:10:06] Art Bell:  
 Well, I would think if you couldn't speak, you know, if no sounds would come out, the last thing you would suspect would be mental, because it would seem absolutely physical, whether or not it was mental. It would certainly seem physical. So, you know, they did the test. They didn't find anything. I guess then what? They slammed you in the hospital for observation.
@@ -414,7 +414,7 @@ Wow.
 [00:35:41] Gordon-Michael Scallion:  
 And so I don't know how that part of it came out, but he knew. I mean, he, he knew and he did it. And they left. And then I saw him again about two three months later they stop by and I immediately noticed the difference in his aura at that time, and he came in, and I remember joking. I remember saying, "Looks, looks like he decided to stay," is what I said to him.
 
-And, and that started the healing process for me, which which lasted up until 1991, and and at that time, all of the healing work that I had done from, from, from '82 to, to '91 stopped. It just stopped abruptly.
+And that started the healing process for me, which which lasted up until 1991, and at that time, all of the healing work that I had done from, from, from '82 to, to '91 stopped. It just stopped abruptly.
 
 [00:36:24] Art Bell:  
 But the word kind of got out, I guess somehow or another, underground or above ground. You might be able to tell me that, that you had this power, and people, I'm sure, began coming to you, and during that period of time, how did you handle that? What did you do?
@@ -514,7 +514,7 @@ Yes.
 [00:44:55] Gordon-Michael Scallion:  
 So what I learned is what happened in the hospital in that that half-hour experience was like a time capsule of my life. It was little flashing vignettes of things that I was going to experience in my life. And as these events happen, I flash back to the hospital and I say, "There was a piece of it there." So it was it was almost like a a time stream shift that occurred for me in the hospital.
 
-And and then in '91, when the visions really began to focus exclusively on the Earth, the details became you know very specific. I began to understand why certain storms were going to hit certain areas, or why a quake would hit a particular area. I began to understand more about it by just studying it and looking at it.
+And then in '91, when the visions really began to focus exclusively on the Earth, the details became you know very specific. I began to understand why certain storms were going to hit certain areas, or why a quake would hit a particular area. I began to understand more about it by just studying it and looking at it.
 
 [00:45:42] Art Bell:  
 And-
@@ -528,7 +528,7 @@ Until you got it. You once described to me, I think in the last interview, that 
 [00:46:18] Gordon-Michael Scallion:  
 That that it the there'll be three different screens. Usually, typically, the Earth was- in '91, the Earth was being shown in three screens, and then about a month or two ago, it only I only now see two screens of when I look at the Earth, but the brightest and most colorful screen. And I learned what that meant was that that was the probable reality. This is probably what's going to happen. It was like very strong that it would happen.
 
-The second vision would be have would have colors, but it would be somewhat muted, and and the it'd be the same scene, but the scene would look different. One scene, for example, might show a tree blossoming, and then and the second scene might show that that tree being hit by lightning, and then the third scene might show that same ground, but it'd be all barren.
+The second vision would be have would have colors, but it would be somewhat muted, and the it'd be the same scene, but the scene would look different. One scene, for example, might show a tree blossoming, and then and the second scene might show that that tree being hit by lightning, and then the third scene might show that same ground, but it'd be all barren.
 
 [00:47:05] Art Bell:  
 Wow, that's fascinating.
@@ -570,7 +570,7 @@ Has that, with regard to the Earth changes that you've seen, how's the batting a
 [00:50:06] Gordon-Michael Scallion:  
 It's changed significantly since actually since '91 when all this all this changed. Part of it is, I think, because I'm totally focused in one area now. Because when other things, the personal healing stopped and focused into the earth, I obviously became more aware.
 
-But I noticed a big shift in the year 1987 because even in the '80s I was seeing visions of the earth, but they were scattered visions. They would come now and then, and and I would in 1982 I actually saw what the United States would look like at the turn of the century, and I sketched out and actually made a map in 1982, and and it was so far fetched that even I didn't believe it, and the reaction to people who I shared it with was so negative that I just withdrew it, and I said I said well this this is no place to spend my energy.
+But I noticed a big shift in the year 1987 because even in the '80s I was seeing visions of the earth, but they were scattered visions. They would come now and then, and and I would in 1982 I actually saw what the United States would look like at the turn of the century, and I sketched out and actually made a map in 1982, and it was so far fetched that even I didn't believe it, and the reaction to people who I shared it with was so negative that I just withdrew it, and I said I said well this this is no place to spend my energy.
 
 [00:51:00] Art Bell:  
 Is that the map you now call the Earth Changes map?
@@ -725,7 +725,7 @@ And we can see so many correlations. The oceans, at many times, are very similar
 You know, there you are. It's easier for me to say the quickening. Now I want to get down to a few specifics, and then we'll get back to the general stuff because I've got a lot to ask. Palm Springs, where are we in the four quake scenario? There was a recent seven and then six point quake, I believe, in the Philippines, and we're all trying to. And there was another one previous to that in Japan, or off the coast. I'm sorry, of Japan, and so where are we in this cycle? And it will culminate, you feel, in Palm Springs, correct?
 
 [01:06:32] Gordon-Michael Scallion:  
-Correct. The scenario for people who are first-time listeners is that four quakes would occur in a scenario. In a scenario, what I try to look for is early warning signs, things that we can, rather than say that this is going to happen in a date, I try to back up and look for other things that would warn us about these things. And and what I find is that, what I forecast earlier this year was that, in January, February a cycle would begin, and it would start in Japan, and then they would be followed by a quake within weeks rather than months in the Indian Ocean [unclear: of] South Pacific, and then within weeks rather than months again by another one in South America, and finally on the west coast of America. And the first cycle was that they would be magnitude 6.5, and the first cycle did occur, and it did complete itself. Last quake was six point five in Eureka, off Eureka.
+Correct. The scenario for people who are first-time listeners is that four quakes would occur in a scenario. In a scenario, what I try to look for is early warning signs, things that we can, rather than say that this is going to happen in a date, I try to back up and look for other things that would warn us about these things. And what I find is that, what I forecast earlier this year was that, in January, February a cycle would begin, and it would start in Japan, and then they would be followed by a quake within weeks rather than months in the Indian Ocean [unclear: of] South Pacific, and then within weeks rather than months again by another one in South America, and finally on the west coast of America. And the first cycle was that they would be magnitude 6.5, and the first cycle did occur, and it did complete itself. Last quake was six point five in Eureka, off Eureka.
 
 [01:07:26] Art Bell:  
 Yes, sir.
@@ -842,7 +842,7 @@ And the time period was very difficult to tell. I didn't know whether it was the
 There are times when you can actually see newspaper headlines, aren't there?
 
 [01:16:25] Gordon-Michael Scallion:  
-Yeah, the Mexico City quake in '85 showed me the magnitude and and also that the damage and the loss of life.
+Yeah, the Mexico City quake in '85 showed me the magnitude and also that the damage and the loss of life.
 
 [01:16:33] Art Bell:  
 But you haven't seen that for the Los Angeles area.
@@ -966,7 +966,7 @@ Then by '98 to 2001, it happens again for the third time, and this time you'd ha
 So literally, about the western third, or not quite, but near third, breaks off.
 
 [01:31:42] Gordon-Michael Scallion:  
-In three stages, as I have been shown in these visions, yeah. And and this whole process completes itself by the year, no later than the year 2001. So we're talking about a six-year time period.
+In three stages, as I have been shown in these visions, yeah. And this whole process completes itself by the year, no later than the year 2001. So we're talking about a six-year time period.
 
 [01:31:57] Art Bell:  
 Not much time. Well, there would be millions and millions and millions of people dead.
@@ -1103,7 +1103,7 @@ But we are definitely in a cycle. It's clearly in a cycle. So I am- I would say 
 Now, Gordon, I want to do something that I didn't do last time, even though because of the obvious massive changes coming that you've seen to the West Coast. Let's talk a little bit about the Central and East Coast, and then for ever- for whatever you do, don't let me forget to ask about Alaska and Hawaii. But right now, Central and East, what's going happen when all of this change occurs on the West Coast, and then people begin fleeing, the survivors anyway? Then what?
 
 [01:43:42] Gordon-Michael Scallion:  
-Well, there's a there's a time delay between the, the West Coast- West Coast occurs first, and then it will move to the central portion of the country, and then the east portion of the country. And what will happen is that people who are who have displaced- most of Californians are not native Californians. A lot of people who who moved there during the high tech times, especially in the '80s, a lot of those have family on the East Coast and and other parts. So those people who have family will go there. The thing that's going to drive these changes is a actual shift in the North American plate. That's actually what's I see occurring. I've actually watched the thing in slow motion in multiple visions, and I-
+Well, there's a there's a time delay between the, the West Coast- West Coast occurs first, and then it will move to the central portion of the country, and then the east portion of the country. And what will happen is that people who are who have displaced- most of Californians are not native Californians. A lot of people who who moved there during the high tech times, especially in the '80s, a lot of those have family on the East Coast and other parts. So those people who have family will go there. The thing that's going to drive these changes is a actual shift in the North American plate. That's actually what's I see occurring. I've actually watched the thing in slow motion in multiple visions, and I-
 
 [01:44:24] Art Bell:  
 You've seen it happen. What I've-
@@ -1339,7 +1339,7 @@ Yes. I was wondering. I've read the account that George Washington had his visio
 Interesting question.
 
 [02:06:16] Gordon-Michael Scallion:  
-I've seen extensive visions on the United States, as I said earlier, on the geopolitical structure, and and I have I've never seen a vision- most of the chaos and and the disruption that I have seen comes from within our country, and not from without our country.
+I've seen extensive visions on the United States, as I said earlier, on the geopolitical structure, and and I have I've never seen a vision- most of the chaos and the disruption that I have seen comes from within our country, and not from without our country.
 
 The rest of the world is going to have problems much more severe than we are, even though the changes I'm speaking of is obviously unbelievable and dramatic, cataclysmic. The rest of the world actually has a much harder time. So they're going to be dealing with their own their own the war that that I believe has begun in Europe, which will then spread to the Middle East and throughout Africa. So I don't see that. I have never seen a vision where there were foreign troops in here, but I do see crisis in our own country and divisions in our country. I do see that.
 
@@ -1468,7 +1468,7 @@ I was watching them cut holes, and they used a form of a laser. Is the only way 
 But that implies a technological civilization that did not exist, and that implies that there have been previous civilizations on this very Earth, really, that have come and gone. Yes? No?
 
 [02:16:15] Gordon-Michael Scallion:  
-Yeah. For me, you know, and I have a technical background, so I tend to look at things a little differently. And and when if you if you go into that pyramid, and I was there, I wondered. I actually wondered how many Egyptologists actually have gone inside and spent the kind of time I did inside of the Great Pyramid because if you went to the Grand Gallery there and observed the magnificence of this gallery, 30 feet high, stones weighing up to 50 tons, polished, perfectly straight, you can see the you can see tracks that have been cut and grooved in the thing. Perfect.
+Yeah. For me, you know, and I have a technical background, so I tend to look at things a little differently. And when if you if you go into that pyramid, and I was there, I wondered. I actually wondered how many Egyptologists actually have gone inside and spent the kind of time I did inside of the Great Pyramid because if you went to the Grand Gallery there and observed the magnificence of this gallery, 30 feet high, stones weighing up to 50 tons, polished, perfectly straight, you can see the you can see tracks that have been cut and grooved in the thing. Perfect.
 
 I mean, everything is is perfect. And you look at this thing and you say, there is. I mean, we could not construct that today. The Japanese tried to do a scale model there right on the plateau and gave up.
 

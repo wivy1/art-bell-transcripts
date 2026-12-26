@@ -1313,7 +1313,7 @@ I've got it on tape, though. She'll see it. It's very good point.
 You know, I agree with you. You know, the woman's point of view is, is incredibly insightful.
 
 [01:12:31] Art Bell:  
-Well, they can see through things. I mean, for example, when a woman cries, you know, I kind of go soft, and that seems to sort of obliterate anything else that I might have been thinking about and, and worrying about. Anything that-
+Well, they can see through things. I mean, for example, when a woman cries, you know, I kind of go soft, and that seems to sort of obliterate anything else that I might have been thinking about and worrying about. Anything that-
 
 [01:12:45] Caller 17 (Coyote):  
 Your intellect might have been doing.
@@ -1334,7 +1334,7 @@ And, and, you know, definitely, you know, Bill's type, obviously. But he got in 
 Somebody just called and said that the number one cause of death in Arkansas is suicide. I don't know whether you heard that one.
 
 [01:13:13] Caller 17 (Coyote):  
-And, and on that note, my friend, once again, happy birthday.
+And on that note, my friend, once again, happy birthday.
 
 [01:13:18] Art Bell:  
 Thank you. Take care, Coyote in Denver.

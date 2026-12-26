@@ -1462,7 +1462,7 @@ This is JC. I'm calling from inside the Beltway, just across the river from our 
 Begins dawning on you what you're hearing.
 
 [01:49:51] Caller 9 (JC):  
-Yeah, and and Dr. Ostman, I I really don't find I'm not a scientist at all, but I don't find the physics and the science of this all that difficult to follow the way you've explained it tonight.
+Yeah, and Dr. Ostman, I I really don't find I'm not a scientist at all, but I don't find the physics and the science of this all that difficult to follow the way you've explained it tonight.
 
 [01:50:03] Charles Ostman:  
 Thank you. That's my intent to bring two prophets. I'm sorry. Thank you. I mean, I appreciate that because that's what I try to do.

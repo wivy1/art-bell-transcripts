@@ -1010,7 +1010,7 @@ Yeah, the same number, 1-800-930-1341. If they'd like to read the prophecies, I'
 Oh, you have?
 
 [01:25:28] Lori Toye:  
-Yes, they're all in there. There's a whole table of prophecies in there, and and that's at `iamamerica.com`.
+Yes, they're all in there. There's a whole table of prophecies in there, and that's at `iamamerica.com`.
 
 [01:25:34] Art Bell:  
 Okay, and we've got a link on our website right now. But her website, I don't know if you've talked to your web person, Lori, but it's internally hemorrhaging at the moment. So if you cannot get on, wait a day or so.

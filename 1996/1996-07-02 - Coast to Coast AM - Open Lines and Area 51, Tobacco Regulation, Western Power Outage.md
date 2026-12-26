@@ -2147,7 +2147,7 @@ Yeah, Art, it's David, the artist from Bakersfield.
 Yes, David.
 
 [02:10:29] Caller 39 (David):  
-I was noticing that you refer a lot to The Stand and and Don't Fear the Reaper music.
+I was noticing that you refer a lot to The Stand and Don't Fear the Reaper music.
 
 [02:10:36] Art Bell:  
 That's right, I love it.

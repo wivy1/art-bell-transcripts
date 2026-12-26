@@ -838,7 +838,7 @@ Oh, really?
 That's something. Once you identify an object and you calculate its orbit, you can compute its orbit for an indefinite period of time to the future.
 
 [01:05:14] Art Bell:  
-All right. I've never been shot with a bullet, but I am told that when you are, you never hear the rifle shot from the bullet that hits you, and and and the asteroids might be a little bit like that ones that are headed directly for you. Are they harder to see?
+All right. I've never been shot with a bullet, but I am told that when you are, you never hear the rifle shot from the bullet that hits you, and the asteroids might be a little bit like that ones that are headed directly for you. Are they harder to see?
 
 [01:05:29] Alan Hale:  
 If the if something is coming directly towards you, yes, it would be pretty difficult to see, simply because the way we detect asteroids is we detect their motion against the background stars. If there's something coming directly at you, it's kind of hard to see that.

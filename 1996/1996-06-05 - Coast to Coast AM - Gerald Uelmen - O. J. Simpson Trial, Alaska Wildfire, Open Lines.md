@@ -3414,7 +3414,7 @@ Well, I've never been up there, but I have researched it because I fly up there 
 I see.
 
 [03:24:48] Caller 50:  
-And and I was very curious about it. And but you also said some initials. Four initials that said a word.
+And I was very curious about it. And but you also said some initials. Four initials that said a word.
 
 [03:24:59] Art Bell:  
 Now you've lost me, but it doesn't matter. Look, I'm out of time anyway. Show's over. I'm gonna give you the honors. Do you know what they are?

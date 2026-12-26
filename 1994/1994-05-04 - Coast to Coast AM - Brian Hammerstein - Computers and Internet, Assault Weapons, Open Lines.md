@@ -905,7 +905,7 @@ Yeah.
 Yeah. I mean, the sergeant tonight hung up on me for when I was trying to talk to him. He said I was was not being rational. You know. Well, I think after 17 calls on the same problem, I have a right to be not rational. You know.
 
 [01:08:54] Art Bell:  
-All right, sir. Well, I thank you, and and I don't know what to tell you. I have no advice.
+All right, sir. Well, I thank you, and I don't know what to tell you. I have no advice.
 
 [01:08:58] Caller 10:  
 Well, I appreciate it, and like to say thanks for the company all morning.
@@ -1166,7 +1166,7 @@ Oh, absolutely, absolutely. I mean, well, you know, you had Ted Turner and Jane 
 You mark my words. And if I if I bet man, and under some circumstances I might be, I would bet money, perhaps a pretty good chunk, that this man will get us involved in a terrible war before it's over. If he stays in office long enough, he will stumble and bumble away our way into a war. You mark my words.
 
 [01:17:55] Caller 13 (Pagan Plinton):  
-Yeah, I sense it. You know, I we we keep every time North Korea comes up on the table, it seems like we back away from it, and then like you're saying about Haiti and and these other issues, he's he can't put his foot down anywhere and and state his case on anything. But the the issue on
+Yeah, I sense it. You know, I we we keep every time North Korea comes up on the table, it seems like we back away from it, and then like you're saying about Haiti and these other issues, he's he can't put his foot down anywhere and state his case on anything. But the the issue on
 
 [01:18:18] Art Bell:  
 It is what I worry about most with this president. Not not his not his moral history, not his domestic policy, because the United States will survive Bill Clinton.
@@ -2724,7 +2724,7 @@ And anybody that thinks that we don't need to be armed as a citizenry to take ca
 Boy, are you right? And even Wayne LaPierre, somebody that I respect, even though I'm angry because he hasn't come on the program. When he argues this, he talks about hunting. He talks about shooting competition. He talks about all kinds of things, and he hardly ever mentions the Second Amendment right.
 
 [02:20:23] Caller 34 (James):  
-Exactly. Well, that's what I put in my fax to Peter DeFazio, which I got 26 signatures on. Guys that I work with, I specifically said that the Second Amendment does not say we have the right to bear arms for the purpose of hunting only. It simply states we have the right to bear arms. You know, and that's the truth. It has nothing to do with hunting or sport or you know having a big clip. It's like we want to be able to take care of our family and our own. And the L.A. riots proved it. Who were the people's places that didn't burn down? The people that had guns and that parked cars out in front of their shops and and held off people with guns.
+Exactly. Well, that's what I put in my fax to Peter DeFazio, which I got 26 signatures on. Guys that I work with, I specifically said that the Second Amendment does not say we have the right to bear arms for the purpose of hunting only. It simply states we have the right to bear arms. You know, and that's the truth. It has nothing to do with hunting or sport or you know having a big clip. It's like we want to be able to take care of our family and our own. And the L.A. riots proved it. Who were the people's places that didn't burn down? The people that had guns and that parked cars out in front of their shops and held off people with guns.
 
 [02:20:58] Art Bell:  
 And the people who didn't have guns shortly after the riot, went out and bought them quick.

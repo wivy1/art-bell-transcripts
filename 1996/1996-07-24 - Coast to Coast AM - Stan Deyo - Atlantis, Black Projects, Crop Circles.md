@@ -1749,7 +1749,7 @@ Yes.
 Ah, that's bad. Well, I know that's what they teach, but certainly let me ask you this: Does the velocity of light change in a different density medium? Yes, it does. Right. If space is not uniform, will it change its velocity through space? If it passes through another medium, yes. But it's not because. Okay. I think what our caller, I think what that caller meant that you're talking to before was probably the density, the photon density has increased rather than the velocity, but I understood what he was saying.
 
 [01:51:47] Art Bell:  
-All right, and and I think I almost do now myself. Very good, thank you, Stan. And our first-time caller line, you're on the air with Stan in Australia. Where are you, please?
+All right, and I think I almost do now myself. Very good, thank you, Stan. And our first-time caller line, you're on the air with Stan in Australia. Where are you, please?
 
 [01:51:57] Caller 25 (Shane):  
 Hello, Art.

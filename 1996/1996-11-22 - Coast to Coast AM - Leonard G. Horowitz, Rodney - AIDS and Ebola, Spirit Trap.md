@@ -3717,7 +3717,7 @@ All right. Here's what we've got to do, now, Rodney. Now I want you to throw the
 Okay.
 
 [03:00:47] Art Bell:  
-And then I want you to go get on the other phone and and leave the cordless going. So if there's anything that's said during the last few minutes of the program, we'll hear it. You see what I'm saying?
+And then I want you to go get on the other phone and leave the cordless going. So if there's anything that's said during the last few minutes of the program, we'll hear it. You see what I'm saying?
 
 [03:00:57] Rodney:  
 Right.

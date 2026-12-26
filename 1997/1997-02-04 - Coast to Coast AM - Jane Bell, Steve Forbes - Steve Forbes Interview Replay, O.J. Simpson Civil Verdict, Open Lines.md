@@ -1451,7 +1451,7 @@ Okay, well, good enough. I appreciate that.
 You can't advocate the overthrow of the U.S. government. I mean, there are some limits.
 
 [01:17:54] Caller 19 (Dave):  
-Yeah, you're right. Okay, well, also I wanted to put my two cents worth on, and I agree with you on the mitigation there. I mean, sure, we you know maybe OJ didn't win or the civil trial, but still, I think Ron and Nicole still got a bum deal. And and I'm well, I'm glad that they he is held accountable financially. I don't think you know I think the criminal case would have been a lot more satisfying.
+Yeah, you're right. Okay, well, also I wanted to put my two cents worth on, and I agree with you on the mitigation there. I mean, sure, we you know maybe OJ didn't win or the civil trial, but still, I think Ron and Nicole still got a bum deal. And I'm well, I'm glad that they he is held accountable financially. I don't think you know I think the criminal case would have been a lot more satisfying.
 
 [01:18:16] Art Bell:  
 Well, if you're talking about justice,

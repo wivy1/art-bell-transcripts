@@ -2676,7 +2676,7 @@ And people should sit back and read our Constitution, especially a lot of Americ
 Well, what I think is some people want a race war is what I'm beginning to conclude.
 
 [02:27:31] Caller 29 (Italian Stallion):  
-Yeah, and that's really scary. I've heard people talking about that a while back, about two or three years ago. And I kind of thought it was, you know, far fetched, but now it looks like to me it's believable. And the Freemen deal, I think the Freemen better just pretty much give up because that's you know that's a very dangerous situation. And and you know how you know why I think our government is having so many problems is because our government is like turkeys. You know the you know our government's represented by the American eagle and you ever looked at an eagle, Art?
+Yeah, and that's really scary. I've heard people talking about that a while back, about two or three years ago. And I kind of thought it was, you know, far fetched, but now it looks like to me it's believable. And the Freemen deal, I think the Freemen better just pretty much give up because that's you know that's a very dangerous situation. And you know how you know why I think our government is having so many problems is because our government is like turkeys. You know the you know our government's represented by the American eagle and you ever looked at an eagle, Art?
 
 [02:28:14] Art Bell:  
 Occasionally,

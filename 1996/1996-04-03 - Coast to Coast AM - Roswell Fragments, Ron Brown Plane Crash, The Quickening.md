@@ -1005,7 +1005,7 @@ And coconuts, huh? All right, my friend. Well, listen, you feel free to call any
 Okay, well, you're getting in pretty good down here in Belize, and it's nice to hear you on a telephone receiver. I don't have to keep wiggling you around to keep picking you up. Keep good at work.
 
 [01:20:36] Art Bell:  
-Thank you very much, and and good day to you. Take care. That's a Belize, and you can go consult your local map and find out where that is. Well, there you go. All right, looks like we're cooking here. If you're in a foreign country, Belize or the Philippines or wherever you are, all you do is dial your AT&T USA direct access number, then 800-893-0903. That's your AT&T USA direct access number. Then 800-893-0903. We have the first true toll-free international line ever installed in America. First-time caller line, you're on the air. Hi.
+Thank you very much, and good day to you. Take care. That's a Belize, and you can go consult your local map and find out where that is. Well, there you go. All right, looks like we're cooking here. If you're in a foreign country, Belize or the Philippines or wherever you are, all you do is dial your AT&T USA direct access number, then 800-893-0903. That's your AT&T USA direct access number. Then 800-893-0903. We have the first true toll-free international line ever installed in America. First-time caller line, you're on the air. Hi.
 
 [01:21:23] Caller 15 (Bowman):  
 All right, Bowman from KOMO Country delivering my newspaper. How are you?

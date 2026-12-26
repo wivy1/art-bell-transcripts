@@ -781,7 +781,7 @@ It also is not moving precisely with the comet, is it?
 That's correct. It seems to have its own agenda, and it's not a straight path. It's not anything that you can predict.
 
 [01:12:28] Art Bell:  
-If this object were to leave the relative vicinity as it approaches Earth of the comet, and and come close to Earth, or orbit Earth, or come you know graze Earth, What effect would there be?
+If this object were to leave the relative vicinity as it approaches Earth of the comet, and come close to Earth, or orbit Earth, or come you know graze Earth, What effect would there be?
 
 [01:12:47] Prudence Calabrese:  
 Well, the fact that it is so huge, that it's larger than the Earth, if it got too close to the Earth, it would certainly pull us out of our orbit, which could be devastating. The remote viewing data seems to suggest that that won't happen. We don't know how close it's going to come. It would also most likely, depending on its position, block out the light of the sun and create just a lot of chaos.

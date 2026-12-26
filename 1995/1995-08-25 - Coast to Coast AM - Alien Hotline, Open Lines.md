@@ -1897,7 +1897,7 @@ Not very likely.
 No, no.
 
 [01:31:24] Art Bell:  
-And, and would it, would it worry and have political conniptions about doing something about the debt, or would it simply sort of issue an order and say, "The following will be done by such and such a date, or else."
+And would it, would it worry and have political conniptions about doing something about the debt, or would it simply sort of issue an order and say, "The following will be done by such and such a date, or else."
 
 [01:31:38] Caller 23 (Susan):  
 Probably a lot less lawsuits.
@@ -3932,7 +3932,7 @@ As a what? I missed it.
 A conga line of storms.
 
 [02:59:11] Art Bell:  
-Okay. Yeah. Well, it's not very amusing, and, and, you know, they've had about 15 inches of rain from just this tropical storm, and they're lined up like a freight train headed toward Florida. It's awful.
+Okay. Yeah. Well, it's not very amusing, and, you know, they've had about 15 inches of rain from just this tropical storm, and they're lined up like a freight train headed toward Florida. It's awful.
 
 [02:59:27] Caller 48 (Tim):  
 There's another good one too, though, like a freight train headed for

@@ -774,7 +774,7 @@ I think it's going to be the collapse of material civilization. I mean, I litera
 Well, that's already occurring to some degree. I heard CNN reported earlier tonight that the figures on the internet, this web of interconnectivity we now have in the world, I don't know something like it doubled or tripled in the last month or month and a half or something astronomical numbers. The internet is almost a living thing. It's headed that way.
 
 [01:19:36] Sean David Morton:  
-Exactly. And and look at it this way, Art. Look at what it is you do. You are literally connecting a universal mind. We're talking about the cell phones and the fax machines and the computers and the internet that are literally creating a universal group consciousness.
+Exactly. And look at it this way, Art. Look at what it is you do. You are literally connecting a universal mind. We're talking about the cell phones and the fax machines and the computers and the internet that are literally creating a universal group consciousness.
 
 [01:19:50] Art Bell:  
 Right.
@@ -1434,7 +1434,7 @@ It's coming, but all I can tell you is that there's there are three paths to thi
 It's a big bunch, yeah.
 
 [02:54:26] Sean David Morton:  
-Yeah, a big bunch in the middle. you know, the ones that Jesus said, "Be hot or be cold, or I shall spit you from my mouth." And then there's the, I think there's the rest of the gang, and and I think that that gang has a lot to do with everybody who's within the sound of my voice tonight, who is actually growing and learning and evolving and moving upwards towards the light. And the biggest thing about the future is, is that everybody's stuff is pretty much going to be taken away. It's already happening in the Midwest and in the South. And it's all going to be about what you know and who you know. It's going to be about knowledge and family. Those are going to be the two biggest things. And the more you know, and the closer you are with your family, and I'm not just talking about.
+Yeah, a big bunch in the middle. you know, the ones that Jesus said, "Be hot or be cold, or I shall spit you from my mouth." And then there's the, I think there's the rest of the gang, and I think that that gang has a lot to do with everybody who's within the sound of my voice tonight, who is actually growing and learning and evolving and moving upwards towards the light. And the biggest thing about the future is, is that everybody's stuff is pretty much going to be taken away. It's already happening in the Midwest and in the South. And it's all going to be about what you know and who you know. It's going to be about knowledge and family. Those are going to be the two biggest things. And the more you know, and the closer you are with your family, and I'm not just talking about.
 
 [02:55:08] Art Bell:  
 For a minute, there it sounded like you were saying the whole country is going to be like Hollywood.

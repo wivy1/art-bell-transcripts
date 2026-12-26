@@ -90,7 +90,7 @@ Yes, sir. We were taking surveillance tape of his daily activities. See what he 
 Okay.
 
 [00:13:30] Mike:  
-Once we and we kind of stumbled onto him in a kind of ironic way, but anyway, once we took the videotapes of this gentleman, we were looking at him, and and Jayna Davis and myself were looking at the videotapes, and we kind of got a chill because of the look. John, our possible John Doe No. 2, has very striking features, very striking features, and we thought, well, we have to go on with this. We're trying to help in any way we can, help solve this crime if we can. If not, we'd like to be told we're wasting our time and get on down the road because we both have other things to do. If that not be the case-
+Once we and we kind of stumbled onto him in a kind of ironic way, but anyway, once we took the videotapes of this gentleman, we were looking at him, and Jayna Davis and myself were looking at the videotapes, and we kind of got a chill because of the look. John, our possible John Doe No. 2, has very striking features, very striking features, and we thought, well, we have to go on with this. We're trying to help in any way we can, help solve this crime if we can. If not, we'd like to be told we're wasting our time and get on down the road because we both have other things to do. If that not be the case-
 
 [00:14:07] Art Bell:  
 Mike, did these striking features resemble the FBI's composite?
@@ -370,7 +370,7 @@ But it's- we both, Jayna, myself, and the news channel. We have a commitment to 
 Nobody wants to take the story without being able to confirm it themselves. And we will absolutely not- any ones I have, I will not reveal. Neither will Jayna, to anybody other than the FBI. And I know there have been calls and questions on, well, we, we want to talk to this witness, this witness, this witness. We have guaranteed them their anonymity.
 
 [00:29:26] Art Bell:  
-I understand. No, that I understand, and as I did with you, with some information at the beginning of the program, I promised to keep it to myself, and, and I shall do so. I'm a man of my word, and I assume that Channel Four is as well.
+I understand. No, that I understand, and as I did with you, with some information at the beginning of the program, I promised to keep it to myself, and I shall do so. I'm a man of my word, and I assume that Channel Four is as well.
 
 [00:29:40] Mike:  
 Correct.
@@ -1321,7 +1321,7 @@ And they said-
 [01:39:52] Mike:  
 They said, "Do it." They said they had no objections to them airing the show or airing any of the pieces. Before each piece is put on the air. The FBI is contacted and let know you know what is going to be put and you know give them a chance to say, "Hey, don't put that on the air. It might screw up an investigation," or "You guys are completely on you know on the wrong track."
 
-And, and one thing you have to realize here are your your your your listeners have to realize is the news station that's doing this. You know the ratings, Nielsen ratings, just came in. They swept it in Oklahoma City. They're number one in every category at every time, so you're dealing with the highest credibility as far as media in town, and they have that reputation. They are not going to put something that is not you know dead solid that they don't feel and back 100%.
+And one thing you have to realize here are your your your your listeners have to realize is the news station that's doing this. You know the ratings, Nielsen ratings, just came in. They swept it in Oklahoma City. They're number one in every category at every time, so you're dealing with the highest credibility as far as media in town, and they have that reputation. They are not going to put something that is not you know dead solid that they don't feel and back 100%.
 
 [01:40:43] Art Bell:  
 Okay then, Mike. Again, and we've got to retrench this one too. Having said what you just said about their credibility, it brings back the question. My God, this is the NBC affiliate radio station in the very city where the bombing occurred, breaking a story saying, "Look, there's here. We think we have John Doe No. 2. We think there's an international connection. We think that he fought in the war against America. We think all of this," and, and not one major network - NBC, CBS, and so forth - has yet picked it up. Or now you've got a list of those who have now picked up the story, and it's beginning to grow. Read that list again. Who's picked it up now?

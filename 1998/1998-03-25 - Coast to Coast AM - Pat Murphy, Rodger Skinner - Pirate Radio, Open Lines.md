@@ -3140,7 +3140,7 @@ Oh yeah, yeah. I'm at the age now where I'm looking at retirement.
 Oh, I didn't mean whether you were personally going to put on a pirate station, but I mean with the newsletter, with the organization, you are probably not the favorite child of the FCC.
 
 [02:33:17] Pat Murphy:  
-Well, no. In fact, we used to have a local FCC inspector here named J.J. Freeman, who is rather notorious for busting pirates. And and I was actually friends with Jerry because he used to say, "Look, you're encouraging these guys." And and as I said at the beginning of the program, I do political analysis, but that doesn't mean I encourage crooked politicians either. It just means that I'm watching, observing, and commenting on the phenomena.
+Well, no. In fact, we used to have a local FCC inspector here named J.J. Freeman, who is rather notorious for busting pirates. And I was actually friends with Jerry because he used to say, "Look, you're encouraging these guys." And as I said at the beginning of the program, I do political analysis, but that doesn't mean I encourage crooked politicians either. It just means that I'm watching, observing, and commenting on the phenomena.
 
 [02:33:40] Art Bell:  
 Very good.

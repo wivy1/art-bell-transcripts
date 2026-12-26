@@ -3018,7 +3018,7 @@ Where- Well, now you say you have this from a source. Do you have it from a sour
 Yeah.
 
 [02:43:29] Art Bell:  
-And, and how- has Harder actually played this on the air?
+And how- has Harder actually played this on the air?
 
 [02:43:34] Caller 41:  
 No, he didn't. That- that's what-

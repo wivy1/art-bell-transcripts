@@ -2202,7 +2202,7 @@ All right, it all goes back to Maxwell. By the way, there's something very curio
 Yes.
 
 [02:31:04] Richard C. Hoagland:  
-I have to move the cat over to read it. It's called *The Demon-Haunted World*, just published by Random House. It's the subtitle is Science as a Candle in the Dark. What a title for a book! The Demon-Haunted World. Think about that. Close your eyes and think about that from the preeminent science historian and and explicator of our times, all right? The demon haunted world-that's how he views planet Earth and all of us.
+I have to move the cat over to read it. It's called *The Demon-Haunted World*, just published by Random House. It's the subtitle is Science as a Candle in the Dark. What a title for a book! The Demon-Haunted World. Think about that. Close your eyes and think about that from the preeminent science historian and explicator of our times, all right? The demon haunted world-that's how he views planet Earth and all of us.
 
 [02:31:35] Art Bell:  
 Well, it may-that

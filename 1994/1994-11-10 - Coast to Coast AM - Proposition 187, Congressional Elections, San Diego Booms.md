@@ -2480,7 +2480,7 @@ All all of the Roger aliens.
 What are those?
 
 [02:25:29] Caller 42 (Bob):  
-Well, you know the people, the followers, and, and the-oh, the people that are kind of backed by Roger Ailes. I just like to call them aliens. Roger aliens.
+Well, you know the people, the followers, and the-oh, the people that are kind of backed by Roger Ailes. I just like to call them aliens. Roger aliens.
 
 [02:25:39] Art Bell:  
 I see.
@@ -3469,7 +3469,7 @@ Oh, really?
 Yes.
 
 [03:03:03] Caller 56 (Michael):  
-Okay, and, and do you have a? Is there an album out?
+Okay, and do you have a? Is there an album out?
 
 [03:03:09] Art Bell:  
 Oh, there are about four.

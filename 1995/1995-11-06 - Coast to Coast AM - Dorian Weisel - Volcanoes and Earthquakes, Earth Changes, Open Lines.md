@@ -175,7 +175,7 @@ And I, I'm not. So you're right. Wishful thinking. It is a comment on the field 
 Mm-hmm.
 
 [00:14:59] Art Bell:  
-And, and I think Mr. Buchanan. I love Pat. I've had him on as a guest. I agree with him more than any other candidate. But the realistic political side of me knows, if you say people would be scared of Dole, they would be scared to death of Pat Buchanan.
+And I think Mr. Buchanan. I love Pat. I've had him on as a guest. I agree with him more than any other candidate. But the realistic political side of me knows, if you say people would be scared of Dole, they would be scared to death of Pat Buchanan.
 
 [00:15:17] Caller 2:  
 Oh, of course.

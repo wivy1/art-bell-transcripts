@@ -867,7 +867,7 @@ They're going to close his business up for 87¢.
 Right. Yeah, something something like that. I mean, for that you just pay the 87¢ and let it go. But for other people that have a little bit more of a problem, okay, this is the way it goes. First off, any levies that you get from the IRS have to be registered with the Secretary of State. Okay, and if you check, most of them will will not be. Right. As a matter of fact, none of them will be registered with the Secretary of State.
 
 [01:07:23] Art Bell:  
-Well, the IRS, to a large degree, operates on tactics of intimidation, and fear, frankly, fear. I mean, and and they do a lot of things just based on bluff. And sure, all all of that is absolutely true. I mean, it's the only way they can operate. There are too many people in this country for them to do anything else.
+Well, the IRS, to a large degree, operates on tactics of intimidation, and fear, frankly, fear. I mean, and they do a lot of things just based on bluff. And sure, all all of that is absolutely true. I mean, it's the only way they can operate. There are too many people in this country for them to do anything else.
 
 [01:07:49] Caller 14 (Dan the Man):  
 Okay, well, let me let me give you proof right here.
@@ -2757,7 +2757,7 @@ All the things we're hearing now. So
 That's correct.
 
 [02:46:27] Caller 46 (Tim):  
-So it's just a matter, and and our founding fathers would have been jailed, and they would have gone down in history as a bunch of Timothy McVeighs had they lost the Revolutionary War.
+So it's just a matter, and our founding fathers would have been jailed, and they would have gone down in history as a bunch of Timothy McVeighs had they lost the Revolutionary War.
 
 [02:46:40] Art Bell:  
 Actually, if you look at those who penned the Declaration of Independence, you'll find that many of them ended up hung, swinging from trees, and ruined financially, and had their careers and lives destroyed.

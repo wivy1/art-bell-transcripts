@@ -176,7 +176,7 @@ Well, let me explain how I got into this. My mother had an uncle. When I was a c
 
 I had two uncles who are retired federal judges. My great-grandfather was a senator from the state of Florida, so Senator Claude Pepper was a good friend of our family.
 
-So I grew up listening to politics and religion from behind the scenes, and I became aware at a very early age that there's just not too much difference between politics and religion. As my, one of my uncles used to say that there's never been a political movement in the world that wasn't a little religious, and there's never been a religious movement that wasn't a little political. So I have come to understand since then. I started my research into this quite legitimately because I was fascinated listening to these people talk, and, and I began back in '59.
+So I grew up listening to politics and religion from behind the scenes, and I became aware at a very early age that there's just not too much difference between politics and religion. As my, one of my uncles used to say that there's never been a political movement in the world that wasn't a little religious, and there's never been a religious movement that wasn't a little political. So I have come to understand since then. I started my research into this quite legitimately because I was fascinated listening to these people talk, and I began back in '59.
 
 [00:16:11] Art Bell:  
 Jordan, what were you trying to determine? I understand the fascination with religion and politics, but as you went back, what were you trying to figure out? What was the basis of the beginning of the search?
@@ -516,7 +516,7 @@ Yes, I do. I don't know that much about him, but I know who you mean.
 But he, basically, he's saying the same thing you are. But the Illuminati is like Satan worshippers.
 
 [00:47:28] Jordan Maxwell:  
-Yes. Well, as I said, there's quite a bit of literature out, and, and a lot of it is very legitimate and very good research material on secret societies, etc. And the satanic groups, and we have a lot of that going on. And I'm aware of his writings.
+Yes. Well, as I said, there's quite a bit of literature out, and a lot of it is very legitimate and very good research material on secret societies, etc. And the satanic groups, and we have a lot of that going on. And I'm aware of his writings.
 
 I'm trying to stay middle of the road and just make the point that there are some very powerful societies that work throughout the world that we need to take our heads out of the ground and actually look at the very good possibility because we know that even in our own country, that there are parties. We call them the Democratic and Republican Party. They are, they're groups, power groups. We call- we, we even have a term special interest. And the people of the country are always at war and at odds with special interests.
 

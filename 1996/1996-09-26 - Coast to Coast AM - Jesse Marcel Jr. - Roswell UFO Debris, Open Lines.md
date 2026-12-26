@@ -689,7 +689,7 @@ Have you looked at some of the research done by the likes of Richard C. Hoagland
 Most fascinating,
 
 [00:38:39] Art Bell:  
-Isn't it? It is indeed, and and to consider that there was life millions of years ago at the microbial level says to me: had there been a different atmosphere, life of course could have come and gone and left monuments that we now see, and for all we know, we could be ancestors of that life.
+Isn't it? It is indeed, and to consider that there was life millions of years ago at the microbial level says to me: had there been a different atmosphere, life of course could have come and gone and left monuments that we now see, and for all we know, we could be ancestors of that life.
 
 [00:38:58] Jesse Marcel Jr.:  
 Well, you know, actually, I think Mars-the conditions right for life-died too soon for any advanced civilization to have developed. If those monuments on Mars are really what we think they might be, they have to be put there by extraterrestrials.

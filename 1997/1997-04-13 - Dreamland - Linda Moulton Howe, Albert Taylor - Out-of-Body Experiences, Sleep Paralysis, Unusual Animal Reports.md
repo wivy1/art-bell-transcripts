@@ -439,7 +439,7 @@ Somewhat, yes.
 Is this the kind of thing we're talking about?
 
 [00:50:18] Albert Taylor:  
-I would say so, yes, yes, and and I would say that each one of us are in the process of becoming this particular type of guide and and even more. Some of us, all of us, will experience this type of thing
+I would say so, yes, yes, and I would say that each one of us are in the process of becoming this particular type of guide and even more. Some of us, all of us, will experience this type of thing
 
 [00:50:31] Art Bell:  
 Eventually. Eventually, some
@@ -1480,7 +1480,7 @@ You hear a lot of new and wild stuff listening to Art Bell. Now you can read abo
 All right, back now to my guest Albert Taylor, author of Soul Traveler, a virtual instruction manual on how to travel out of your body. And I know a lot of people. A lot of people go, "Oh come on, oh come on." What's the difference between a dream and traveling out of your body? This guy's crazy, right, Albert? I hear a lot of people say that you're having dreams and you're calling it out of body.
 
 [02:03:32] Albert Taylor:  
-Yeah, some people say that, you know. But see, like I said, you know, I'm a researcher. You know, I've been involved in a lot of the most secret programs our government has ever produced: Stealth Fighter, B one Bomber, you know, and a lot of things. So, when in the beginning, all I wanted to do was find out if it was real. So I did the real thing. I would go to real places and come back and jot down what the location looked like and and check on it physically. And I was right every time. So after I was able to repeat it because researchers we are into repeatability. After that, I thought, okay, now what? Because I'd gotten past the point where I knew it was real, because I was calling people and shocking them with the details of their their different, you know, of their homes.
+Yeah, some people say that, you know. But see, like I said, you know, I'm a researcher. You know, I've been involved in a lot of the most secret programs our government has ever produced: Stealth Fighter, B one Bomber, you know, and a lot of things. So, when in the beginning, all I wanted to do was find out if it was real. So I did the real thing. I would go to real places and come back and jot down what the location looked like and check on it physically. And I was right every time. So after I was able to repeat it because researchers we are into repeatability. After that, I thought, okay, now what? Because I'd gotten past the point where I knew it was real, because I was calling people and shocking them with the details of their their different, you know, of their homes.
 
 [02:04:17] Art Bell:  
 It would feel like an invasion, actually.
@@ -1630,7 +1630,7 @@ Well, I you know I can say I don't know because in belief systems there are seve
 Okay.
 
 [02:08:50] Albert Taylor:  
-And and the higher levels I think even to even gain access to the non-physical range ranges you have to evolve as a personal individual soul, so the higher levels. There are some levels that we may never achieve in this physical form.
+And the higher levels I think even to even gain access to the non-physical range ranges you have to evolve as a personal individual soul, so the higher levels. There are some levels that we may never achieve in this physical form.
 
 [02:09:06] Caller 6 (Jane):  
 There are some things I just wanted to mention. Number one, can you meet someone in the astral plane? And can you tell them, look, can I help you? I'm willing to reincarnate with you, like 400 years from now, and I can help you.

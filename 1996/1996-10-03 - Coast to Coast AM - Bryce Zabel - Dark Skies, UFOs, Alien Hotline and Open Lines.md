@@ -1871,7 +1871,7 @@ I've got a few comments and a question for both of you.
 All right.
 
 [01:54:23] Caller 16 (Wayne):  
-Bryce, has any of Art's guests or Art himself had a major influence on your programming? And and Art has have you considered opting yourself or being a part of the program?
+Bryce, has any of Art's guests or Art himself had a major influence on your programming? And Art has have you considered opting yourself or being a part of the program?
 
 [01:54:41] Art Bell:  
 You know me in TV.

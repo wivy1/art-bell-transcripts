@@ -1573,7 +1573,7 @@ I know.
 I know.
 
 [01:49:14] Art Bell:  
-Proper. Leave me. I know proper representatives. Thank you very much. Yes, sure. That's exactly it, and we're always blaming them for what we see them do. That really we are doing. What did he say? You go to the supermarket, and somebody gives you a ten instead of a five. I'll bet you in modern America, eight out of ten people would take the ten and walk away. Anybody want to lay any money on that one? I say eight out of ten, and and they wouldn't even flinch. And if they did, somebody's security camera would eliminate the flinch. Just kidding. East of the Rockies, you're on the air.
+Proper. Leave me. I know proper representatives. Thank you very much. Yes, sure. That's exactly it, and we're always blaming them for what we see them do. That really we are doing. What did he say? You go to the supermarket, and somebody gives you a ten instead of a five. I'll bet you in modern America, eight out of ten people would take the ten and walk away. Anybody want to lay any money on that one? I say eight out of ten, and they wouldn't even flinch. And if they did, somebody's security camera would eliminate the flinch. Just kidding. East of the Rockies, you're on the air.
 
 [01:49:59] Caller 24 (Mike):  
 Yes, sir. Good morning. This is Mike down in Jacksonville.

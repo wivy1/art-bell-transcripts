@@ -1294,7 +1294,7 @@ We have an ongoing investigation right now.
 Well, what do you know?
 
 [01:42:59] Caller 14:  
-Quite a bit. There, and and there has been heavy leakage out there. In fact, a test was conducted by Greenpeace during this last summer, and there was news release at the end of October regarding their findings.
+Quite a bit. There, and there has been heavy leakage out there. In fact, a test was conducted by Greenpeace during this last summer, and there was news release at the end of October regarding their findings.
 
 [01:43:14] Scott Portzline:  
 Is that a military reactor?

@@ -7,7 +7,7 @@
 [00:00:31] Art Bell:  
 From the High Desert and the Great American Southwest. I bid you all good evening or good morning, as the case may be, and welcome to another edition, a Friday night, Saturday morning edition of Coast to Coast AM live out across this great land, across all these time zones, from Christmas Island and Tahiti and the Hawaiian Islands, east into the Caribbean, south into northern South America, and of course north to the North Pole. Fair coverage, huh? Good to be here, everybody.
 
-And we are going to take a bit of a turn, as I do so many times on this program. It's my feeling that talk radio should be no single thing, and, and I've conducted it that way for years and years now.
+And we are going to take a bit of a turn, as I do so many times on this program. It's my feeling that talk radio should be no single thing, and I've conducted it that way for years and years now.
 
 We are going to have a guest tonight. His name is Michael Brown, and he will come from the Christian perspective. He has written a book called The Final Hour. Michael is an investigative journalist. He actually broke the Love Canal story. You remember that. And now, author, I think two times over at least since then, will tell you about his books. But this should reach out and grab you.
 
@@ -471,7 +471,7 @@ I I would I would really draw a differentiation between Hulk or a comic strip ch
 
 With witches, most most people practicing Wicca or witchcraft are not evil people, but they I believe that that and excuse me for sounding pretentious when I refer to things like this as I did in the previous half hour. But it's a deception, and that's where the confusion is.
 
-You see, witchcraft does relate to demonic activity. It goes back to ancient Babylon. It goes back to Neanderthal times in Europe when they had pantheism and worship of horned-headed creatures and so forth, representations on old cave walls, or at least relics soon after the Cro-Magnon man, I should say, not Neanderthal, and and then it came through history, through ancient Babylon, through these strange gods and goddesses, and it came through Egypt in the time of the pyramids, and it came through the secret societies of Europe, and then the witchcraft in Germany, the secret societies that took took a foothold even here in America, and now we call it witchcraft and the New Age movement or the occult and so forth.
+You see, witchcraft does relate to demonic activity. It goes back to ancient Babylon. It goes back to Neanderthal times in Europe when they had pantheism and worship of horned-headed creatures and so forth, representations on old cave walls, or at least relics soon after the Cro-Magnon man, I should say, not Neanderthal, and then it came through history, through ancient Babylon, through these strange gods and goddesses, and it came through Egypt in the time of the pyramids, and it came through the secret societies of Europe, and then the witchcraft in Germany, the secret societies that took took a foothold even here in America, and now we call it witchcraft and the New Age movement or the occult and so forth.
 
 And I believe that it a lot of it taps into a real supernatural force, but it's a force from the dark side that causes tremendous spiritual blindness, so that they don't see the devil, so that they don't see the working of actual demonic entities, and I strongly suggest that they get away from that quick.
 
@@ -648,7 +648,7 @@ And Michael Brown is my guest, and my faxer wants to know if he interprets dream
 Dreams, dreams were a big subject in the O.J. Simpson trial. They came up, in fact, with a witness again the other day, Michael. And your journey, the present forum, was launched with a dream. Do you interpret dreams, or have you attempted to have yours interpreted?
 
 [01:01:59] Michael H. Brown:  
-I, I don't. I'm mainly confused by them. I don't pretend to have a lot of answers that that I wish I did have. I will say that, that the rose petals- There have been cases like in the Philippines where people have claimed to see the Virgin Mary, and to thousands of people claim to have seen rose petals that fell to the ground with images on them of Jesus or Mary and and kind of Christian symbols.
+I, I don't. I'm mainly confused by them. I don't pretend to have a lot of answers that that I wish I did have. I will say that, that the rose petals- There have been cases like in the Philippines where people have claimed to see the Virgin Mary, and to thousands of people claim to have seen rose petals that fell to the ground with images on them of Jesus or Mary and kind of Christian symbols.
 
 So I don't know if that's relevant at all, but I don't try to interpret dreams because it's just never worked for me, and it's something that I don't feel comfortable with.
 
@@ -1680,7 +1680,7 @@ He was excellent. What I find is fascinating is that many of the prediction he h
 Well, what startled me was the similarity to what Gordon Michael Scallion said regarding a smaller event, yet we'll think of it as large, followed by a gigantic event. There were so many similarities in what the two men said, and yet they come from such dissimilar points of view.
 
 [02:34:34] Caller 18 (Bill):  
-It is amazing, and and if you read and you understand the Bible, much most of what he said is is quite understandable. The Virgin Mary appearing all over the place, making predictions that are going to come true.
+It is amazing, and if you read and you understand the Bible, much most of what he said is is quite understandable. The Virgin Mary appearing all over the place, making predictions that are going to come true.
 
 [02:34:46] Art Bell:  
 Yes,

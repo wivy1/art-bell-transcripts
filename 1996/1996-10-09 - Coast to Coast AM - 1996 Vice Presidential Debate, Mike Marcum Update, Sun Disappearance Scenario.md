@@ -2560,7 +2560,7 @@ Yeah, and they stuck this thing on there.
 That's right.
 
 [02:39:45] Caller 35:  
-But they stuck it. But the people who voted for it, the Republicans, realized that it was not going to stick. That the Supreme Court was going to strike it down, so they went to pass the budget bill. They went ahead and voted for it. So I would at least hopefully relieve some of your discouragement in that line. And and please, the Democrats and the Republicans are very different from one another. One wants big government, and the other one wants to spend and give goodies to people and be in control of their lives. And I'm really, really. I know that it's difficult. What we saw in the debate, they weren't, you know, home runs and so on. But
+But they stuck it. But the people who voted for it, the Republicans, realized that it was not going to stick. That the Supreme Court was going to strike it down, so they went to pass the budget bill. They went ahead and voted for it. So I would at least hopefully relieve some of your discouragement in that line. And please, the Democrats and the Republicans are very different from one another. One wants big government, and the other one wants to spend and give goodies to people and be in control of their lives. And I'm really, really. I know that it's difficult. What we saw in the debate, they weren't, you know, home runs and so on. But
 
 [02:40:26] Art Bell:  
 You see the vice presidential debate.

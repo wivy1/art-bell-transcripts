@@ -1673,7 +1673,7 @@ Then I told her, you know, that I was worried about my husband, and we had only 
 Yeah.
 
 [02:07:17] Caller 28 (Margaret):  
-So I didn't think too much of it, but sometime later I went by myself to an elderly man in Maywood, in Southeast LA, and- and he was a fortune teller, and he- after he told me that he was going to be just fine and I should take care of myself, and called me all the way out to the car, kept telling me, "Now you watch out. You take care of yourself."
+So I didn't think too much of it, but sometime later I went by myself to an elderly man in Maywood, in Southeast LA, and he was a fortune teller, and he- after he told me that he was going to be just fine and I should take care of myself, and called me all the way out to the car, kept telling me, "Now you watch out. You take care of yourself."
 
 [02:07:45] Art Bell:  
 Well, how come you didn't turn around, say, "Why? I mean, what's going to happen to me?" I'd- I think I'd have to ask.

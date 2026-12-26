@@ -625,7 +625,7 @@ They interviewed a lot of the astronauts. You know, where were you then, and whe
 Right.
 
 [00:57:08] Richard C. Hoagland:  
-And what the reporter asked, specifically, the correspondent asked Alan Bean, "What did space look like from the lunar surface?" And and Bean's reaction is stunningly insightful. And I would like to ask him face to face about it because he looked thoughtful. And then he said, "You know, it it's always puzzled me." He said it resembled black patent leather shoes. Huh. Now think about this. This is an artist remembering a visual impression stored in the subconscious. What's the hallmark of black patent leather shoes? They're black. yes,
+And what the reporter asked, specifically, the correspondent asked Alan Bean, "What did space look like from the lunar surface?" And Bean's reaction is stunningly insightful. And I would like to ask him face to face about it because he looked thoughtful. And then he said, "You know, it it's always puzzled me." He said it resembled black patent leather shoes. Huh. Now think about this. This is an artist remembering a visual impression stored in the subconscious. What's the hallmark of black patent leather shoes? They're black. yes,
 
 [00:57:48] Art Bell:  
 Yes,

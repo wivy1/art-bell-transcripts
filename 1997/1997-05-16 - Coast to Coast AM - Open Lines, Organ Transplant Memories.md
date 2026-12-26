@@ -469,7 +469,7 @@ Yeah. Well, I don't know. I I kind of looking at just what you've talked about. 
 Yes.
 
 [00:36:40] Caller 6 (Wes):  
-And from what I gather, whenever I heard that, I've heard people talk about that before. Say, for example, a heart, someone receiving an organ, and and having a certain addiction or a craving or something like that.
+And from what I gather, whenever I heard that, I've heard people talk about that before. Say, for example, a heart, someone receiving an organ, and having a certain addiction or a craving or something like that.
 
 [00:36:51] Art Bell:  
 Usually, it's in the form of a joke involving an elephant trunk or something.

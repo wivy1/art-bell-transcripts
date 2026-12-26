@@ -2529,7 +2529,7 @@ By the way, have you noticed that your New Orleans affiliate, WSMB, it is,
 Yes, sir,
 
 [01:59:31] Art Bell:  
-Has added A the last hour of the program and and B, Dreamland.
+Has added A the last hour of the program and B, Dreamland.
 
 [01:59:37] Caller 38 (Jeff):  
 I was gonna- That's what I was calling about.
@@ -4060,7 +4060,7 @@ Can't figure that out because you'd think if they were connected, maybe or somet
 The water level would be even, sure.
 
 [02:46:53] Caller 59 (Peerless):  
-Yeah. But anyway, and and I'm sick of hearing these people call you and and quote scripture and stuff. That just really gets on my nerves.
+Yeah. But anyway, and I'm sick of hearing these people call you and quote scripture and stuff. That just really gets on my nerves.
 
 [02:47:02] Art Bell:  
 Well, I don't allow scripture quoting.
@@ -5026,7 +5026,7 @@ And the implications are remarkable with motors and generators and some of these
 I was about to say another inch.
 
 [03:14:04] Caller 70 (Pat):  
-Listen, I have one last really great thing. I have some pictures here that nobody's ever seen before. They're from the '70s when my aunts and I were playing with cameras and and taking pictures and stuff, and I never really showed it to anybody except customers when I went from place to place repairing stuff.
+Listen, I have one last really great thing. I have some pictures here that nobody's ever seen before. They're from the '70s when my aunts and I were playing with cameras and taking pictures and stuff, and I never really showed it to anybody except customers when I went from place to place repairing stuff.
 
 [03:14:21] Art Bell:  
 Yes.

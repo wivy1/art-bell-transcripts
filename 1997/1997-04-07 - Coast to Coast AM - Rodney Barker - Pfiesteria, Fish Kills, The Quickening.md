@@ -140,7 +140,7 @@ May I ask this? Do you have microscopic photographs of this thing?
 Yeah, there are pictures in the book. Not not a lot of pictures, but there's a picture of the organism, not only as it's seen enlarged, but also as we'll get to, I'm sure, a little later, feeding on human blood.
 
 [00:15:35] Art Bell:  
-Feeding on human blood. All right, Rodney. So everybody knows your work is not fiction, and everything you're telling us is dead true fact, and and actually, you wrote about the botanist, I guess, who discovered all this. Is that correct? I
+Feeding on human blood. All right, Rodney. So everybody knows your work is not fiction, and everything you're telling us is dead true fact, and actually, you wrote about the botanist, I guess, who discovered all this. Is that correct? I
 
 [00:15:52] Rodney Barker:  
 Certainly do. It's mainly her, told through her eyes. It's her story and her discovery, and it's been confirmed in prestigious scientific journals around the world.
