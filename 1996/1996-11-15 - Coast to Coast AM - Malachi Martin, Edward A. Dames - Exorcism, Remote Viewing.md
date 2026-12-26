@@ -587,22 +587,52 @@ I see, and with the angel of light. In fact, when in the early days when I resea
 No, no, no. The connection is an obvious one to make. I can see it immediately. It's useful in the field of intelligence.
 
 [00:49:58] Edward A. Dames:  
-It. We did not know. We had to. We had to look at that. But that exposure, that exposure to the knowledge, to the light of truth and awareness, it essentially drives away many of these shadowy forces, and it when people who have been I'll say plagued all their life by fear that there's something following me or something around me. Sometimes what we have found, what I have found in my work, is that thing that so-called shadowy agent that has been tailing a person throughout his or her life may sometimes be angelic in nature and not demonic. And someone I'm afraid.
+It. We did not know. We had to. We had to look at that. But that exposure, that exposure to the knowledge, to the light of truth and awareness, it essentially drives away many of these shadowy forces, and it when people who have been I'll say plagued all their life by fear that there's something following me or something around me. Sometimes what we have found, what I have found in my work, is that thing that so-called shadowy agent that has been tailing a person throughout his or her life may sometimes be angelic in nature and not demonic. And someone has been afraid.
 
 [00:50:42] Malachi Martin:  
-What did you say? Yes,
+What did you say? Yes, can be angelic, and then you added in a sentence I didn't catch.
 
-[00:50:43] Edward A. Dames:  
-Can be angelic, and then you add in a sense of not even catch, and and not demonic, a dastardly. In some cases, the person has been afraid of something that has been a loving, a benign, free, yes, or more than benign. Sometimes very, loving and very altruistically working for them. Yes, yes, and they were available. But with these techniques used correctly, and they are very difficult to use correctly. Oh, sure they are. They high degrees of training. And it's a delicate operation, anyway. It's a delicate, but it's repeatable, and the procedures are standardized. They just need to use professional their professional tools.
+[00:50:47] Edward A. Dames:  
+And and not demonic.
+
+[00:50:49] Malachi Martin:  
+Ah, not demonic, that's right.
+
+[00:50:50] Edward A. Dames:  
+In some cases, the person has been afraid of something that has been a loving, a-
+
+[00:50:55] Malachi Martin:  
+Benign.
+
+[00:50:56] Edward A. Dames:  
+Cre- yes. Well, more than benign. Sometimes very, loving and very-
+
+[00:51:05] Malachi Martin:  
+Positively working for them.
+
+[00:51:07] Edward A. Dames:  
+Yes, yes, and they were available. But with these techniques used correctly, and they are very difficult to use correctly.
+
+[00:51:14] Malachi Martin:  
+Oh, I'm sure they are.
+
+[00:51:15] Edward A. Dames:  
+They high degrees of training.
+
+[00:51:18] Malachi Martin:  
+And it's a delicate operation, anyway.
+
+[00:51:21] Edward A. Dames:  
+It's a delicate, but it's repeatable, and the procedures are standardized. They just need to use professional their professional tools.
 
 [00:51:29] Malachi Martin:  
 Yeah.
 
 [00:51:30] Edward A. Dames:  
-But that what I wanted also to say is the connection with God does not go away during the process of remote viewing. One soul is not lost. It's if your soul is already lost or saved, regardless of using these techniques, the connection is still there, and you take it with you when you go into this. Almost, it used to be an altered state. That was quite a different modality. But here, one simply turns their attention to some to to an idea. I'll use that roughly. So one one's attention is half focused upon writing down information on a piece of paper, and half focused on something that is in, for lack of a better word, one's collective unconscious. There are technical. Yes, yes. Let's stipulate we can use that phrase. It it has to be defined
+But that what I wanted also to say is the connection with God does not go away during the process of remote viewing. One soul is not lost. It's if your soul is already lost or saved, regardless of using these techniques, the connection is still there, and you take it with you when you go into this. Almost, it used to be an altered state. That was quite a different modality. But here, one simply turns their attention to some to to an idea. I'll use that roughly. So one one's attention is half focused upon writing down information on a piece of paper, and half focused on something that is in, for lack of a better word, one's collective unconscious. There are technical-
 
-[00:52:24] Malachi Martin:  
-Further, ultimately.
+[00:52:19] Malachi Martin:  
+Yes, yes. Let's stipulate we can use that phrase. It it has to be defined further, ultimately.
 
 [00:52:25] Edward A. Dames:  
 But Father, it has been the downfall of a number of people. I've seen it myself.
@@ -830,13 +860,31 @@ Now you see where I'm going.
 I'm not essentially, but what I said was I I feel that it's I have absolute trust now.
 
 [01:10:25] Malachi Martin:  
-That's right. But faith, therefore, in in on your lips meant something else other than what I mean by faith, because obviously, if you do depend on angelic protection and divine protection, you have what, in classical terms, would be called religious faith. Do you understand me? Yes, but but it's not. My wife, I have no words to describe this, but it is one. You've made several acts of what would be called theological faith throughout your entire discussion of this, and you have a certain almost childlike dependence on their protection. Yeah, to preserve you, because that's why you venture into this field, unafraid. In that sense, you are you are certain peers, or you take care of certain things out of respect for your enemy, or for the things that could deceive you.
+That's right. But faith, therefore, in in on your lips meant something else other than what I mean by faith, because obviously, if you do depend on angelic protection and divine protection, you have what, in classical terms, would be called religious faith. Do you understand me?
+
+[01:10:49] Edward A. Dames:  
+Yes, I do.
+
+[01:10:50] Malachi Martin:  
+But but it's not so. I- I have no words to describe this, but it is one. You've made several acts of what would be called theological faith throughout your entire discussion of this, and you have a certain almost childlike dependence on their protection.
+
+[01:11:14] Edward A. Dames:  
+Yeah.
+
+[01:11:14] Malachi Martin:  
+To preserve you, because that's why you venture into this field, unafraid. In that sense, you are you are certain peers, or you take care of certain things out of respect for your enemy, or for the things that could deceive you.
 
 [01:11:28] Edward A. Dames:  
-But what I meant was by that was that I can perceive what these things are. They are all the and and and in the past when I was a young man before I was exposed and imbued and learned to be a professional in the techniques that I use, I did not know what these were, and then I needed what I called in my classical terms faith. I had to rely upon a higher power, you know, my God, to protect me from these dark from from the darkness, but now I can see into the darkness. I can shine this light in there and see. Aha, over here is this. Over there is that. Yes,
+But what I meant was by that was that I can perceive what these things are. They are all the and and and in the past when I was a young man before I was exposed and imbued and learned to be a professional in the techniques that I use, I did not know what these were, and then I needed what I called in my classical terms faith. I had to rely upon a higher power, you know, my God, to protect me from these dark from from the darkness, but now I can see into the darkness. I can shine this light in there and see. Aha, over here is this. Over there is that.
 
 [01:12:07] Malachi Martin:  
-Yes, yes. That's essentially that. That was enlightenment. You still have that dependence on protection, though.
+Yes, yes, yes, yes.
+
+[01:12:08] Edward A. Dames:  
+That's essentially what I mean.
+
+[01:12:09] Malachi Martin:  
+That was enlightenment. You still have that dependence on protection, though.
 
 [01:12:13] Edward A. Dames:  
 Oh, absolutely.

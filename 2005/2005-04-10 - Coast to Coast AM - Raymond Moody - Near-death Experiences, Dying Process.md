@@ -1005,25 +1005,34 @@ I think reading a wide array of books on it, books, books by people who've inves
 Sure.
 
 [02:09:56] Raymond Moody:  
-So she was really got on my case. She said, "Oh, you know, I went to the psychic, and he told me absolutely these things. There's no way he could have known it, and blah blah blah, and so on." And so I said, Well, I just came out here, and I put my hands over my face, and I sort of, you know, leaned down, and I, I said, "I just don't understand this. I just don't understand this. But I'm sitting in your office or in the place you work, and I'm pulling out your middle desk drawer, and I'm looking down here in the right hand corner, and it looks to me like there's some little packages of McDonald's or Burger King mustard or ketchup or something like that." And that woman, I mean Art, it was just like she bowed, like her head bobbed, and she sort of bowed. And I know from as a psychiatrist,
-
-[02:10:53] Raymond Moody:  
-I tell
+So she was really got on my case. She said, "Oh, you know, I went to the psychic, and he told me absolutely these things. There's no way he could have known it, and blah blah blah, and so on." And so I said, Well, I just came out here, and I put my hands over my face, and I sort of, you know, leaned down, and I, I said, "I just don't understand this. I just don't understand this. But I'm sitting in your office or in the place you work, and I'm pulling out your middle desk drawer, and I'm looking down here in the right hand corner, and it looks to me like there's some little packages of McDonald's or Burger King mustard or ketchup or something like that." And that woman, I mean Art, it was just like she bowed, like her head bobbed, and she sort of bowed. And I know from as a psychiatrist, I can tell you -
 
 [02:10:54] Art Bell:  
 You, you knew you had her.
 
 [02:10:56] Raymond Moody:  
-Absolutely, that I could have said at that point, hop on my bus, we're joining you. I
+Absolutely, that I could have said at that point, "Hop on my bus, we're joining, er, my cult going to California."
 
 [02:11:01] Art Bell:  
-Called, she'd been right there. California, she would have been
+And she'd have been right there. She'd have been there.
 
-[02:11:04] Raymond Moody:  
-Right there.
+[02:11:03] Raymond Moody:  
+She would have been right there.
 
 [02:11:04] Art Bell:  
-All right, Doctor Moody. Doctor Moody, hold that. We'll be right back from the High Desert. Doctor Raymond Moody is my guest. How about you? A few little ketchups down there.
+All right, Doctor Moody.
+
+[02:11:04] Raymond Moody:  
+But then I told her -
+
+[02:11:05] Art Bell:  
+Doctor Moody.
+
+[02:11:06] Raymond Moody:  
+Yes.
+
+[02:11:06] Art Bell:  
+Hold that. We'll be right back from the High Desert. Doctor Raymond Moody is my guest. How about you? A few little ketchups down there.
 
 [02:12:46] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.

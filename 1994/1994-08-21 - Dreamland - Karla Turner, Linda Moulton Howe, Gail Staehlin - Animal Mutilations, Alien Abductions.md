@@ -1023,11 +1023,30 @@ Right. I think we are being pushed to that. Absolutely.
 Of course, we are.
 
 [01:13:11] Karla Turner:  
-This is just what we were talking about with perhaps the transition to a species with more perceptive abilities, because we have to learn to see what is happening to us to perceive its reality before we can ever respond and decide what response is correct. Right. And it may well be that our response will be defensive. It may well be. It's a spot responsive accommodation. We cannot, but we cannot tell from channel material that is unverifiable which way we should be preparing.
+This is just what we were talking about with perhaps the transition to a species with more perceptive abilities, because we have to learn to see what is happening to us to perceive its reality before we can ever respond and decide what response is correct.
+
+[01:13:27] Art Bell:  
+Right.
+
+[01:13:28] Caller 3:  
+Let me-
+
+[01:13:28] Karla Turner:  
+And it may well be that our response will be defensive. It may well be. It's a spot responsive accommodation. We cannot, but we cannot tell from channel material that is unverifiable which way we should be preparing.
 
 [01:13:41] Caller 3:  
-Let me ask this: many, many abductions have occurred, and I do believe that they are occurring, and I do believe there's a reason for this new awareness and this sudden awareness of these abductions. And they always say that the way that the abductors communicate is through telepathy. Uh huh. Right. So if in fact this is occurring, so many people- Art has never had an abduction memory. I haven't, don't have an abduction memory, and yet I believe it's true. I believe it when someone says I was there. I heard them communicate with me through telepathy.
+Let me ask this: many, many abductions have occurred, and I do believe that they are occurring, and I do believe there's a reason for this new awareness and this sudden awareness of these abductions. And they always say that the way that the abductors communicate is through telepathy.
 
+[01:14:02] Karla Turner:  
+Uh huh. Right.
+
+[01:14:02] Caller 3:  
+So if in fact this is occurring, so many people- Art has never had an abduction memory. I haven't, don't have an abduction memory, and yet I believe it's true. I believe it when someone says I was there. I heard them communicate with me through telepathy.
+
+[01:14:21] Karla Turner:  
+Mm-hmm.
+
+[01:14:21] Caller 3:  
 Well, I have very, very close friends, and myself, I have telepathic abilities, but I can't prove it. Just like the people who are on board can't prove they've been abducted, we have to start taking another viewpoint.
 
 [01:14:37] Art Bell:  

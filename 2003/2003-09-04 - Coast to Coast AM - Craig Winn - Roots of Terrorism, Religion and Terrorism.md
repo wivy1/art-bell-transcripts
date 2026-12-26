@@ -135,7 +135,13 @@ Hello.
 Oh, it's good to talk to you again. This is Ken. Tell your wife I said hi. The guy you met at the gas station in Searchlight.
 
 [00:31:19] Art Bell:  
-You mean? Oh, you mean when we were in our RV? That's correct. And I, I stopped in search. I think I may have been peeling the various high velocity insect casualties off my windshield at the time.
+You mean? Oh, you mean when we were in our RV?
+
+[00:31:21] Caller 3 (Ken):  
+That's correct.
+
+[00:31:22] Art Bell:  
+And I, I stopped in Search- I think I may have been peeling the various high velocity insect casualties off my windshield at the time.
 
 [00:31:35] Caller 3 (Ken):  
 Yeah, that's correct. That was me. You could be a long haul trucker, man. You did good that night. Unfortunately, I beat you to the rest area and took your parking spot.

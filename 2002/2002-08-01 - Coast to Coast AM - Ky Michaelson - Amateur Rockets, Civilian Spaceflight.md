@@ -597,16 +597,16 @@ Well, I have one in my on my roof of my house.
 On on the roof of your house.
 
 [00:54:58] Ky Michaelson:  
-Oh yeah.
-
-[00:54:59] Art Bell:  
-Been
-
-[00:55:01] Ky Michaelson:  
-Out of campy for years. It's like a focal point.
+Oh yeah. Been on a gantry for years. It's like a focal point.
 
 [00:55:06] Art Bell:  
-I'm going to do it. I'm going to do it, Ky. All right. So so so then you actually sell rockets? Sure. Oh.
+I'm going to do it. I'm going to do it, Ky. All right. So so so then you actually sell rockets?
+
+[00:55:13] Ky Michaelson:  
+Sure.
+
+[00:55:14] Art Bell:  
+Oh.
 
 [00:55:14] Ky Michaelson:  
 Yeah, that's the what that's Rocket Man Enterprise. We also sell rocket kits and things like that. And you know, the amateur rocketry is really a great hobby. You know, we're a little you know a little bit above that with our course with our space shot stuff, but there's got to be fifteen, twenty thousand people that belong to a couple of organizations here in the United States. One is NAR, and the other one is Tripoli. And one of the neat things about is these both these organizations is nobody's ever been killed in 15 years, you know, launching rockets.
@@ -2827,16 +2827,16 @@ Yeah, we need thou we need a thousand acres. I mean, a thousand acres. We need a
 Yeah, as a matter you know, as a matter of fact, the people we've been working with have been very cooperative. you know, that's that I will tell you that, and you know that's been the easiest part of this whole thing is working with those people.
 
 [02:53:22] Art Bell:  
-Well, you're a doer, all right. Listen again, you've got a website. Anything else you want to plug? While we've got a few seconds. Well, like you
+Well, you're a doer, all right. Listen again, you've got a website. Anything else you want to plug while we've got a few seconds?
 
 [02:53:29] Ky Michaelson:  
-Know, any if anybody's interested in getting involved in this project, you know, we can always use some money, and we've got you know we got this thing with the calling card. If you want to put a calling card in the space, you can go into our website, and we have I think we have enough room for like 150 cards. A weight is a very you know, one one pound of weight will be one less mile that will go off. So we only have a small payload you know section that we can put this into.
+Well, like I, you know, any if anybody's interested in getting involved in this project, you know, we can always use some money, and we've got you know we got this thing with the calling card. If you want to put a calling card in the space, you can go into our website, and we have I think we have enough room for like 150 cards. A weight is a very you know, one one pound of weight will be one less mile that will go off. So we only have a small payload you know section that we can put this into.
 
 [02:53:58] Art Bell:  
-So so to contact you, I assume the email address to contact you is on the website, right? Yes,
+So so to contact you, I assume the email address to contact you is on the website, right?
 
 [02:54:03] Ky Michaelson:  
-You can hold me up.
+Yes, you can get ahold of me, yes.
 
 [02:54:04] Art Bell:  
 So one way or the other, whatever people are interested in, your website, which is linked on our page tonight, and boy, what a pleasure having you on. It really has been nice.

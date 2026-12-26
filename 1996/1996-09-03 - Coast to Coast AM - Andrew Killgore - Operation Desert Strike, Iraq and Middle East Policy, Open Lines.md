@@ -377,7 +377,13 @@ Mr. Ambassador. Is it worth it really, though, for us to fool with the situation
 Huh. Well, mostly people who've mixed around and tried to help, quote unquote, help the Kurds, are playing some sort of a game. Not so much designed to help the Kurds, but to grind their own axes. Has been my my impression. The Kurds have been revolting ever since when they were established, when Iraq was established, at the end of World War One, when when the Ottoman Empire collapsed,
 
 [00:46:37] Art Bell:  
-I don't think anybody cares about the Kurds. I mean, you pretty well documented where they're located, and a lot of people give lip service to caring about the Kurds. Right. That that that's right. But it seems only in pursuit of other objectives.
+I don't think anybody cares about the Kurds. I mean, you pretty well documented where they're located, and a lot of people give lip service to caring about the Kurds.
+
+[00:46:48] Andrew Killgore:  
+Right. That that that's right.
+
+[00:46:49] Art Bell:  
+But it seems only in pursuit of other objectives.
 
 [00:46:53] Andrew Killgore:  
 I don't know. I think the caller raises an interesting question, Mama. I don't know. I was what we are doing now is very awkward.

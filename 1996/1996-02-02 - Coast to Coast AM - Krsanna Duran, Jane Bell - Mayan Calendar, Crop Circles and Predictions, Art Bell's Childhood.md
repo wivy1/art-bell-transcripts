@@ -2656,10 +2656,10 @@ Ah, perspective, huh? You know, perspective. That's right. In other words, my dr
 And he shouldn't turn his back, right?
 
 [02:30:26] Art Bell:  
-Ah, definitely. First-time caller line, you're on the air with Ma Bell.
+Ah, definitely. First-time caller line, you're on the air with Ma Bell. Hello.
 
-[02:30:31] Caller 30:  
-Hello. Yeah, Ma Bell. How are you doing?
+[02:30:33] Caller 30:  
+Yeah, Ma Bell. How are you doing?
 
 [02:30:34] Jane Bell:  
 Fine, fine.

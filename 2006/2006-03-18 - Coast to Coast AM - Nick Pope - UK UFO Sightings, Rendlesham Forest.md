@@ -1009,7 +1009,19 @@ So when you've got that mindset, it's difficult because, of course, those are pr
 If you're just tuning in, what the hell's wrong with you? This is important stuff. You should have been here some time ago. We've got Nick Pope here. He's the guy who ran the equivalent of Project Blue Book in Great Britain, and that's where we've got him on the phone from right now, is Great Britain. And he mentioned metal, and you know that that's an important one for me. If you get a pilot reporting a metallic UFO, in other words, you didn't just see a light, baby. You saw something big - you saw a disc or whatever - and you really saw it and you're a pilot. You reported it. That's serious stuff. What kind of reports in that category, Nick, have you had?
 
 [00:57:55] Nick Pope:  
-Well, several, and one that stands out in my mind-and this goes back to your question about interesting UFO incidents that happened on my watch-is that in March 1993 we had a massive wave of UFO sightings in the UK, particularly on the 30th and the 31st of March, and UFOs were seen all around the country, and the descriptions were fairly common. We were talking about our old friend, the triangular-shaped craft, which of course, well, is very much a feature in our skies. So it seems. Is it? And and this UFO was seen, as I say, all around the country. But it was particularly noteworthy that it flew directly over two military bases in the Midlands.
+Well, several, and one that stands out in my mind-and this goes back to your question about interesting UFO incidents that happened on my watch-is that in March 1993 we had a massive wave of UFO sightings in the UK, particularly on the 30th and the 31st of March, and UFOs were seen all around the country, and the descriptions were fairly common. We were talking about our old friend, the triangular-shaped craft -
+
+[00:58:29] Art Bell:  
+Oh, yes.
+
+[00:58:30] Nick Pope:  
+And which of course, well, is very much a feature in our skies, so it seems.
+
+[00:58:36] Art Bell:  
+Is it?
+
+[00:58:37] Nick Pope:  
+And and this UFO was seen, as I say, all around the country. But it was particularly noteworthy that it flew directly over two military bases in the Midlands.
 
 [00:58:49] Art Bell:  
 Yes.

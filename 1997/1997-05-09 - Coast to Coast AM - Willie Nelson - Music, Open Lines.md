@@ -155,7 +155,13 @@ No, they care about the bottom line.
 The bottom line. So what's happening is all the pesticides and all the chemicals that we've been putting on our lawns, golf courses, and farms. Now a lot of it we saw going down the rivers, you know, headed toward the ocean, full of chemicals and pesticides, going right back into the ocean, into our food chain again.
 
 [00:12:21] Art Bell:  
-Yeah, there's some scary things beginning to happen, Willie. There's this new organism that's about half plant, half animal, and it lies dormant apparently at the bottom of waterways. And then when enough pesticides, like a lawyer, when enough pesticides, lawyer, yeah, both bottom feeders. Anyway, when enough of something awful gets to it, it activates and it begins first killing the fish, and the plankton, and then it it is shown a definite desire for human blood as well. So it's like we're doing it to ourselves, and I'm kind of worried that at some point we're going to go past the point of no return.
+Yeah, there's some scary things beginning to happen, Willie. There's this new organism that's about half plant, half animal, and it lies dormant apparently at the bottom of waterways. And then when enough pesticides -
+
+[00:12:33] Willie Nelson:  
+Like a lawyer.
+
+[00:12:34] Art Bell:  
+When enough pesti- yeah, that's it. Lawyer. Yeah, both bottom feeders. Anyway, when enough of something awful gets to it, it activates and it begins first killing the fish, and the plankton, and then it it is shown a definite desire for human blood as well. So it's like we're doing it to ourselves, and I'm kind of worried that at some point we're going to go past the point of no return.
 
 [00:13:04] Willie Nelson:  
 Yeah, we may have already.
@@ -778,7 +784,13 @@ I wanted to know when you have your next farm aid.
 Farm aid, farm aid will be October the fourth in Irving Stadium, right outside of Dallas, between Dallas and Fort Worth, where the Dallas Cowboys play. We had one farm aid there before, and it went well, and they invited us back, so we'll be back in there on October fourth.
 
 [00:51:24] Art Bell:  
-And by the way, I really appreciate Willie the invitation to be part of that. But as I told you, I'm going to you know October first. I'm taking off for Egypt and Greece and all those kinds of places. I understand. And and you said something to me on the phone. You said, "Well, I'm going to Egypt too." Metaphorically, you meant it. You you got a break coming up at some point where you just sort of like disappear for a while.
+And by the way, I really appreciate Willie the invitation to be part of that. But as I told you, I'm going to you know October first. I'm taking off for Egypt and Greece and all those kinds of places.
+
+[00:51:34] Willie Nelson:  
+I understand.
+
+[00:51:35] Art Bell:  
+And and you said something to me on the phone. You said, "Well, I'm going to Egypt too." Metaphorically, you meant it. You you got a break coming up at some point where you just sort of like disappear for a while.
 
 [00:51:46] Willie Nelson:  
 Well, I got a few days off, and I'm planning on, you know, heading to my hideout.
@@ -2167,10 +2179,10 @@ Well, happy Mother's Day, Jean.
 That is wonderful. Her and she and my wife make me believe in God. They're wonderful women. So thank you very much.
 
 [01:45:33] Art Bell:  
-Thank you, sir. You're not a strictly religious person, are you? I mean, are you not like in a church every every Sunday or something, are Where are
+Thank you, sir. You're not a strictly religious person, are you? I mean, you're not like in a church every every Sunday or something, are you? Or are you?
 
-[01:45:45] Willie Nelson:  
-You? Well, no. Well, I I couldn't be in a church every Sunday. I hadn't gone to church in a long time, but I still I believe we walk around in our church every day. You know, so wherever we are, that's it.
+[01:45:46] Willie Nelson:  
+Well, no. Well, I I couldn't be in a church every Sunday. I hadn't gone to church in a long time, but I still I believe we walk around in our church every day. You know, so wherever we are, that's it.
 
 [01:45:58] Art Bell:  
 All right. That's fair enough. When I come back, I want to ask you a really tough question. And so stand by and don't go to sleep and don't hang up and we'll be right back from the high desert near Area 51, so called Dreamland. I'm Art Bell, and this is CBC

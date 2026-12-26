@@ -896,13 +896,19 @@ This is Paul. I don't think so. In my entire time with the program, I never expe
 Well, dangerous to the psyche of the remote viewer. In other words, that you might see things, for example, that would drive a person over the edge.
 
 [01:39:00] Lyn Buchanan:  
-This is Lyn. Can I jump in here for a second? Yes. For each person, when you establish a sort of contact between your conscious and subconscious mind, sometimes there are things that your subconscious and conscious have been waiting for 20 years to say to each other. And there's a period of time, generally, when a person gets very sensitive, very reactive to things, fly off the handle easily, and so forth. But that gets over with. Any real danger that comes to a person, I think, is basically caused by the fact that the subconscious is harboring a danger that is then let loose. I have never had any, or even actually known any person who has had a remote viewing session where the session itself or the target itself had a danger to the viewer. I think what you carry into the learning process for remote viewing may be a danger to you, but that danger has been there all along anyway.
+This is Lyn. Could I jump in here for a second?
+
+[01:39:04] Art Bell:  
+Yes.
+
+[01:39:07] Lyn Buchanan:  
+For each person, when you establish a sort of contact between your conscious and subconscious mind, sometimes there are things that your subconscious and conscious have been waiting for 20 years to say to each other. And there's a period of time, generally, when a person gets very sensitive, very reactive to things, fly off the handle easily, and so forth. But that gets over with. Any real danger that comes to a person, I think, is basically caused by the fact that the subconscious is harboring a danger that is then let loose. I have never had any, or even actually known any person who has had a remote viewing session where the session itself or the target itself had a danger to the viewer. I think what you carry into the learning process for remote viewing may be a danger to you, but that danger has been there all along anyway.
 
 [01:40:20] Joseph McMoneagle:  
-I'd like to add something to that, Lyn. I I this is Joe. I agree with what Lyn and Paula both said. I've never had a bad experience in remote viewing, but I would like to underscore the fact that this is a very interesting experience: remote viewing or being psychic. And there are a lot of people that that are on the edge to start with, and when they're exposed to the changes, the rather radical changes in their beliefs or their constructs, it can be very undermining or damaging to the psyche. And there is evidence that a lot of people do sort of step off the edge and lose touch with reality. In other words, they become pretty much involved or are caught up in the irrationality of it, or the they lose their stability or their ability to deal skeptically with the material and
+I'd like to add something to that, Lyn. I I this is Joe. I agree with what Lyn and Paul have both said. I've never had a bad experience in remote viewing, but I would like to underscore the fact that this is a very interesting experience: remote viewing or being psychic. And there are a lot of people that that are on the edge to start with, and when they're exposed to the changes, the rather radical changes in their beliefs or their constructs, it can be very undermining or damaging to the psyche. And there is evidence that a lot of people do sort of step off the edge and lose touch with reality. In other words, they become pretty much involved or are caught up in the irrationality of it, or the they lose their stability or their ability to deal skeptically with the material and what's going on.
 
-[01:41:18] Art Bell:  
-What's going on. Have any of you, while remote viewing any target, ever sensed or felt or understood there was another remote viewer in the area, so to speak? In other words, met another remote viewer.
+[01:41:20] Art Bell:  
+Have any of you, while remote viewing any target, ever sensed or felt or understood there was another remote viewer in the area, so to speak? In other words, met another remote viewer.
 
 [01:41:36] Lyn Buchanan:  
 Yes, I did on several occasions meet a now let me preface this by saying that there was never any proof, but in several sessions I did generally at random. I met a Chinese remote viewer. Oh.

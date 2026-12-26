@@ -1356,7 +1356,13 @@ Really serious about not anyone ever taking pictures of that area.
 All right, I appreciate the call. Thank you. Well, I don't know. That's one I hadn't heard, but I do like the fact, sir, think that it is more than just a little strange that the agency that made so much fun of, and some of it not in fun at all, of those who talked about Cydonia, mainly Richard, really laid into him at times. are actually the consultants on the movie. Hello, what's wrong with this picture? First-time caller line, you're on the air. Hi.
 
 [02:06:54] Caller 8 (Roger):  
-Hello, Art. Hello. Hi. I I talked to my wife.
+Hello, Art.
+
+[02:06:56] Art Bell:  
+Hello.
+
+[02:06:56] Caller 8 (Roger):  
+Hi. I... you talk to my wife.
 
 [02:07:03] Caller 9 (Sandy):  
 Hi, Art.
@@ -1367,7 +1373,7 @@ Hello.
 [02:07:05] Caller 9 (Sandy):  
 My husband and I. This is Sandy and Roger on Maui.
 
-[02:07:08] Caller 8 (Roger):  
+[02:07:08] Art Bell:  
 Okay.
 
 [02:07:09] Caller 9 (Sandy):  

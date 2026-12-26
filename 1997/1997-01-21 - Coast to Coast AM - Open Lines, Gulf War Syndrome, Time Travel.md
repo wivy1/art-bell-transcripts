@@ -2279,10 +2279,46 @@ I just wanted to put my two cents in. I used to smoke pot. I don't anymore. But 
 Sure.
 
 [01:26:46] Caller 32 (Don):  
-Okay. First of all, there's paranoia. Now I don't know if that's because of the, you know, because it's illegal or what, or if the paranoia would go away if it was legalized or decriminalized or not. Okay, that's one. Another one is making mountains out of molehills. Every every little task, no matter how small, becomes a mountain. By that I mean it's a great difficulty to do the smallest of tasks. Understands. Yes. Okay. Another one is munchies. You know, you do get hungry, and I think maybe together with that is what would probably help the people who were cancer patients or AIDS patients. Yes. That's one of the arguments for you know decriminalizing it. Right. And so one thing I noticed was it makes you hungry, so that would help your your AIDS patients, AIDS patients, and so yes. Another thing is laziness. It makes makes you lazy. Lethargy. What that?
+Okay. First of all, there's paranoia. Now I don't know if that's because of the, you know, because it's illegal or what, or if the paranoia would go away if it was legalized or decriminalized or not. Okay, that's one. Another one is making mountains out of molehills. Every every little task, no matter how small, becomes a mountain. By that I mean it's a great difficulty to do the smallest of tasks. Do you understand?
+
+[01:27:23] Art Bell:  
+Yes.
+
+[01:27:24] Caller 32 (Don):  
+Okay. Another one is munchies. You know, you do get hungry, and I think maybe together with that is what would probably help the people who were cancer patients or AIDS patients.
+
+[01:27:45] Art Bell:  
+Yes.
+
+[01:27:46] Caller 32 (Don):  
+That's one of the arguments for you know decriminalizing it.
+
+[01:27:49] Art Bell:  
+Right.
+
+[01:27:51] Caller 32 (Don):  
+And so one thing I noticed was it makes you hungry, so that would help your your-
+
+[01:27:58] Art Bell:  
+AIDS patients.
+
+[01:27:59] Caller 32 (Don):  
+AIDS patients, and so-
+
+[01:28:00] Art Bell:  
+Yes.
+
+[01:28:01] Caller 32 (Don):  
+Such. Another thing is laziness. It makes makes you lazy.
+
+[01:28:07] Art Bell:  
+Lethargic.
+
+[01:28:08] Caller 32 (Don):  
+What's that?
 
 [01:28:09] Art Bell:  
-Lethargy.
+Lethargic.
 
 [01:28:10] Caller 32 (Don):  
 Yeah. Yeah, it does. Lethargic. And I think that might be a result of making mountains out of molehills. I'm not sure if those are you know that might be thrown into the other one, but anyway. And lastly is a here's a here's a good one for you, impotence. And the reason why is because your mind isn't on what you're doing; it's off in the left field somewhere, and so.

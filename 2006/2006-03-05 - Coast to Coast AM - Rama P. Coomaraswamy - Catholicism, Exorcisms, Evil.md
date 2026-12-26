@@ -2311,13 +2311,13 @@ Well, you know, suffering is something very mysterious. It's often said that we 
 Yes.
 
 [02:20:46] Rama P. Coomaraswamy:  
-Impossible to deal with. That doesn't do them very much good. But there are others who offer up their suffering, accept it, and as it were, go with the flow. And it sounds like this young man, who was visited with angels, didn't complain about his suffering.
+Impossible to deal with. That doesn't do them very much good. But there are others who offer up their suffering, accept it, and as it were, go with the flow. And it sounds like this young man, who was visited with angels, didn't complain about his suffering. And-
 
 [02:21:09] Art Bell:  
-No, it didn't. But she was, and and
+No, it didn't. But she was, and and her second-
 
 [02:21:11] Rama P. Coomaraswamy:  
-Her second. He, he was a very blessed soul.
+Sounds like he, he was a very blessed soul.
 
 [02:21:15] Art Bell:  
 Her second question was interesting. It was, do souls, know, when their time is close.

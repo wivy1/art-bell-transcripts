@@ -423,7 +423,13 @@ A foot and nothing more.
 Sounds exactly like what I described to you.
 
 [00:30:39] Bill Miller:  
-Yes, it did. Firemen say firemen say you know that if somebody they they go to a lot of places where people have died from smoking in bed or whatever. Sure. And they talk about the this one fire captain said, well, you know, it's kind of like meat that's been burned on the barbecue grill or something. It's burned, but it's not consumed totally to ash. It's just
+Yes, it did. Firemen say firemen say you know that if somebody they they go to a lot of places where people have died from smoking in bed or whatever.
+
+[00:30:49] Art Bell:  
+Sure.
+
+[00:30:49] Bill Miller:  
+And they talk about the this one fire captain said, well, you know, it's kind of like meat that's been burned on the barbecue grill or something. It's burned, but it's not consumed totally to ash. It's just
 
 [00:31:00] Art Bell:  
 Actually actually I think it's impossible. In other words, without there being something else at work here, I think it's just absolutely impossible. I what percentage of the human body is water?

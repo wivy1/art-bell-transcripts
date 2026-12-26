@@ -671,13 +671,19 @@ It does it does to me um
 Is the idea that peter russell and others have of and uh of Gaia or Gaia.
 
 [01:00:09] Edward A. Dames:  
-Yes, it's real. The Earth has a consciousness. One that we think that humans are very anthropocentric. We really think we're the center of the universe, not the world. But all we are these little particles and corpuscles. We're composites of something much bigger. And really, the Earth is the Earth Mother. It gave birth to us, but our egos won't accept that. However, in remote viewing, we have ways of very interesting discoveries. You can find that planets have as do stars, in ways that we we cannot comprehend. Very interesting discoveries. You can find that planets have consciousnesses, as do stars, in ways that we we cannot comprehend. They are alive, and not just stone without a consciousness. In fact, the consciousness is so huge that it's beyond our comprehension. They are conscious living entities. So then,
+Yes, it's real. The Earth has a consciousness. One that we think that humans are very anthropocentric. We really think we're the center of the universe, not the world. But all we are these little particles and corpuscles. We're composites of something much bigger. And really, the Earth is the Earth Mother. It gave birth to us, but our egos won't accept that. However, in remote viewing, we have ways of very interesting discoveries. You can find that planets have consciousnesses, as do stars, in ways that we we cannot comprehend. Very interesting discoveries. You can find that planets have consciousnesses, as do stars, in ways that we we cannot comprehend. They are alive, and not just stone without a consciousness. In fact, the consciousness is so huge that it's beyond our comprehension. They are conscious living entities.
 
 [01:01:12] Art Bell:  
-Ed, there could be a planetary system somewhere, planets revolving about a sun, without evolved life upon them, that would have a consciousness. Those worlds themselves would have a huge consciousness. Is that correct? Yes,
+So then, Ed, there could be a planetary system somewhere, planets revolving about a sun, without evolved life upon them, that would have a consciousness. Those worlds themselves would have a huge consciousness. Is that correct?
 
 [01:01:30] Edward A. Dames:  
-That's correct. Wow. As a system, as a system itself, as a living system. Yes. Now I wish I didn't have to say that. As a you know someone who managed scientists, some of the best scientists in the United States for many years on very big defense projects, that's not something I would want to say that sounds very scientific. But from my experiences in consciousness, as the vanguard of remote viewing in this last decade, I have to say that based upon our research and discoveries and use of remote viewing, that is in fact the case. Systems out there have consciousnesses all their own.
+Yes, Art. That's correct. Mm-hmm.
+
+[01:01:32] Art Bell:  
+Wow.
+
+[01:01:32] Edward A. Dames:  
+As a system, as a system itself, as a living system. Yes. Now I wish I didn't have to say that. As a you know someone who managed scientists, some of the best scientists in the United States for many years on very big defense projects, that's not something I would want to say that sounds very scientific. But from my experiences in consciousness, as the vanguard of remote viewing in this last decade, I have to say that based upon our research and discoveries and use of remote viewing, that is in fact the case. Systems out there have consciousnesses all their own.
 
 [01:02:11] Art Bell:  
 Well, the American native says and knows this, so I'm not surprised to hear you say it, Ed. Hold on, we'll be right back. Make a great holiday gift, and yes, we have Ed Dames in the newsletter as well, and the Somewhere in Time photographs. The brand new newsletter just got to me. Really cool, Ed. Welcome back, and I've got several questions that I know you're not going to be able to answer, but I want to finish up on the geophysical changes that we face in the very, very near term. A lot of people, Ed, are going to freak out about this kind of thing, and so what do you say to them?

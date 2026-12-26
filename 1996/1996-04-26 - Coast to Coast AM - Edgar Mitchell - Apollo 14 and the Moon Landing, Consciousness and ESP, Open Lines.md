@@ -2671,7 +2671,13 @@ Got the transcript right here. I just don't happen to remember exactly. It was. 
 Uh huh. How about that? The first night you slept. What was your dream? Did you dream while you were on the moon?
 
 [03:32:03] Edgar Mitchell:  
-No, it was pretty fitful sleeping. It was what? It was fitful sleeping because we were anxious. We were tilted a little bit. We landed on a slope, and we had the feeling that we were tipping over. Now we knew we weren't, but the bodily feeling, the sensation, was one of tipping over. So we caught ourselves wanting to peek out the window every once in a while to make sure we weren't, and of course we weren't, and we knew that. But it was a very strange feeling. It was not not a good night's sleep at all.
+No, it was pretty fitful sleeping.
+
+[03:32:06] Caller 33:  
+It was what?
+
+[03:32:07] Edgar Mitchell:  
+I don't- it was fitful sleeping because we were anxious. We were tilted a little bit. We landed on a slope, and we had the feeling that we were tipping over. Now we knew we weren't, but the bodily feeling, the sensation, was one of tipping over. So we caught ourselves wanting to peek out the window every once in a while to make sure we weren't, and of course we weren't, and we knew that. But it was a very strange feeling. It was not not a good night's sleep at all.
 
 [03:32:36] Art Bell:  
 When you leave the Earth, doctor, and you you leave the Earth's gravitational effect, and you're suddenly weightless, can you explain to people who have probably always wondered what that feels like?

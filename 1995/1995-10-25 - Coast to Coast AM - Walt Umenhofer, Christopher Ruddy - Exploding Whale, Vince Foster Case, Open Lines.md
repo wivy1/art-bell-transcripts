@@ -1758,10 +1758,10 @@ You’re not aware of how much of a science handwriting analysis is.
 But also Vince Foster, who killed him? Clinton killed him. Harvey Oswald shot him, I suppose.
 
 [02:17:50] Art Bell:  
-Look, wouldn't you say? Obviously, you know, you're reacting the way very much the way Charlie did, right? Wouldn't you say this is evidence that is so strong that it demands that the press, the media, and investigative agencies pursue it. You you really would tell me it doesn't demand that? Well, I
+Look, wouldn't you say? Obviously, you know, you're reacting the way very much the way Charlie did, right? Wouldn't you say this is evidence that is so strong that it demands that the press, the media, and investigative agencies pursue it. You you really would tell me it doesn't demand that?
 
 [02:18:16] Caller 19:  
-Mean it should be on the news. I agree with you on that. But I mean you know that all these cover-ups and things. I mean with UFOs and things too. I mean why would the government want to hide UFOs from us if they found a flying saucer? Why not tell us? I mean your show is based on conspiracy all the time. I mean you know it makes me nervous.
+Well, I mean it should be on the news. I agree with you on that. But I mean you know that all these cover-ups and things. I mean with UFOs and things too. I mean why would the government want to hide UFOs from us if they found a flying saucer? Why not tell us? I mean your show is based on conspiracy all the time. I mean you know it makes me nervous.
 
 [02:18:35] Art Bell:  
 No, it's not.
