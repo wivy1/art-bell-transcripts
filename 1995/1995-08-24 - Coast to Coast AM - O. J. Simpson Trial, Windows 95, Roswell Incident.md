@@ -764,7 +764,7 @@ I wanted to talk about. I wanted to refute Radio Free Oklahoma on the Ark, but I
 All right.
 
 [01:21:31] Caller 10 (Elizabeth):  
-But first, maybe a little one-liner. If computers are the ultimate evil, then Bill Gates is the.
+But first, maybe a little one-liner. If computers are the ultimate evil, then Bill Gates is the-
 
 [01:21:38] Art Bell:  
 The devil himself.

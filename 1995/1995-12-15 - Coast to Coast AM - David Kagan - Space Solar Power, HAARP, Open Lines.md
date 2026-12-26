@@ -626,7 +626,7 @@ This rapidly. So yes, the microwave beam from space could be used as a devastati
 Boy, it sure would.
 
 [00:50:44] David Kagan:  
-Right, but that's just one aspect of the solar power satellite as a.
+Right, but that's just one aspect of the solar power satellite as a-
 
 [00:50:49] Art Bell:  
 Would it cook buildings?

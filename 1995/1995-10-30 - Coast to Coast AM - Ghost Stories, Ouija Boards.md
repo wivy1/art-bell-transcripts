@@ -1345,7 +1345,7 @@ And it was this swathed or bathed in blue light. There was four of them. They we
 What would you call that? A vision?
 
 [01:37:56] Caller 14:  
-I don't know. But for a moment, I've since then I haven't had a something like this. But ironically, I've been thinking that before I went to sleep, how we can possibly communicate with our ancestors psychically, and I don't know if it's a.
+I don't know. But for a moment, I've since then I haven't had a something like this. But ironically, I've been thinking that before I went to sleep, how we can possibly communicate with our ancestors psychically, and I don't know if it's a-
 
 [01:38:16] Art Bell:  
 Why do you... why do you think they were your ancestors?

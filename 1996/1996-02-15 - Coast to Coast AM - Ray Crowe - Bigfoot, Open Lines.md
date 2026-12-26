@@ -33,7 +33,7 @@ And they took me out into the field, and right off the bat, I was finding things
 You mean they thought you thought they were like the old gold prospectors that would scatter nuggets out in the field?
 
 [00:07:51] Ray Crowe:  
-Yeah, exactly. Yeah. But the group that took me out was the kind that oh, they like to ride back and forth in their cars with their guns and things like that, and dressed in camo gear. And I'd been a naturalist most of my life, and I like to just get out and snoop around on foot. And so I had them deliberately leave me behind, which is something if they were setting me up, they wouldn't have known about. But they weren't gone 15 minutes before I found this had a set of Bigfoot tracks going down the side of the road, and that's when I thought I was being set up. But then again, I found a.
+Yeah, exactly. Yeah. But the group that took me out was the kind that oh, they like to ride back and forth in their cars with their guns and things like that, and dressed in camo gear. And I'd been a naturalist most of my life, and I like to just get out and snoop around on foot. And so I had them deliberately leave me behind, which is something if they were setting me up, they wouldn't have known about. But they weren't gone 15 minutes before I found this had a set of Bigfoot tracks going down the side of the road, and that's when I thought I was being set up. But then again, I found a-
 
 [00:08:23] Art Bell:  
 Who chose? They chose the location, right?

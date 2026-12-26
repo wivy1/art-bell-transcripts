@@ -1321,7 +1321,7 @@ Well, do you have emergency radios and lights and stuff like that?
 Not the lights, but the radios we do have.
 
 [01:47:48] Art Bell:  
-Well, I'll tell you what I recommend. I've got it here, and I really, really recommend it. Bob Crane sells it. This is not even an ad. You put a solar panel up on your roof. They're not expensive, and it charges every day. You know, an emergency battery, power pack that they designed, and it drives lights, and doesn't cost you a penny after you make the investment. You know, as the sun comes up and charges it, and you have a.
+Well, I'll tell you what I recommend. I've got it here, and I really, really recommend it. Bob Crane sells it. This is not even an ad. You put a solar panel up on your roof. They're not expensive, and it charges every day. You know, an emergency battery, power pack that they designed, and it drives lights, and doesn't cost you a penny after you make the investment. You know, as the sun comes up and charges it, and you have a-
 
 [01:48:15] Caller 10:  
 That would be a neat idea.

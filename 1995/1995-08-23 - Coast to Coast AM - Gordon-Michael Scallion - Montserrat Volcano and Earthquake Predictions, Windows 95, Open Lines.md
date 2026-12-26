@@ -2052,7 +2052,7 @@ Yeah.
 Gee, about 20, 30, 40% each time a trick is turned in behalf of the government, and we could reduce the debt even more.
 
 [02:44:43] Caller 34 (Robert):  
-I mean, I just don't see any, you know, need. I don't see. I think I personally think that the.
+I mean, I just don't see any, you know, need. I don't see. I think I personally think that the-
 
 [02:44:49] Art Bell:  
 So is that a good idea?

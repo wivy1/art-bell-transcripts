@@ -226,7 +226,7 @@ Well, trying to look through here and get the latest statistics that were given 
 It's on AIDS, of course. Everything from the Wall Street Journal on have dealt with the subject of AIDS. AIDS - they're calling our hospitals now an AIDS war zone, and many of the nurses are dropping out. One doctor recently wrote in his report. He said new research reports a higher concentration of HIV virus are found in saliva and respiratory system than blood. He said contrary to earlier reports, kissing, coughing can be hazardous to your health. Social touching, hugs, and handshaking. This is actually a doctor's report.
 
 [00:19:58] Lindsey Williams:  
-Lorraine Day puts out a publication dealing with that subject, and I'm still looking here for that article from the.
+Lorraine Day puts out a publication dealing with that subject, and I'm still looking here for that article from the-
 
 [00:20:07] Art Bell:  
 A number, a number of the predictions that Lorraine Day made, though, with regard to AIDS in this country, have not have not turned out to be rate of spread in this country. Now, I don't know about elsewhere, but in this country, has not turned out to be what it was forecast to be. Now, you pointed out yourself, Lindsey, that in the Time article, it's way down the list in killers.

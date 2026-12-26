@@ -1512,7 +1512,7 @@ Yes, I'm reading the Declaration of Independence. He, the King, has kept among u
 What king?
 
 [01:13:35] Caller 20:  
-King George. The Declaration of Independence was as a.
+King George. The Declaration of Independence was as a-
 
 [01:13:38] Art Bell:  
 I thought you were talking about modern times.
@@ -1925,7 +1925,7 @@ Ah, there is. Yes.
 Do you know what the picture is?
 
 [01:26:07] Art Bell:  
-Well, it's a. It's a.
+Well, it's a. It's a-
 
 [01:26:09] Caller 25 (Mike):  
 Are they just space?
