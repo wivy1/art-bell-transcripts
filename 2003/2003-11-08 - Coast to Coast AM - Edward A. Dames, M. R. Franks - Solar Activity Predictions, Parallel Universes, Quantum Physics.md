@@ -1868,7 +1868,31 @@ Okay.
 It's actually written about quite eloquently in E. J. Gold's book, Life in the Labyrinth. Are you familiar with Mr. Gold's work?
 
 [02:42:39] M. R. Franks:  
-No, I'm familiar with Borges's book out of the 1930s, okay, but not with the book you refer to, Jorge Luis. That's spelled with a J. Jorge Luis Borges wrote a book back in the 1930s called *Ficciones*. He was, I believe, an Argentinian or a Brazilian, and it has all of this in it. Borges,
+No, I'm familiar with Borges's book out of the 1930s.
+
+[02:42:47] Caller 8 (Kevin):  
+Okay. Mm-hmm.
+
+[02:42:49] M. R. Franks:  
+But not with the book you refer to.
+
+[02:42:52] Caller 8 (Kevin):  
+Okay, he al-
+
+[02:42:52] M. R. Franks:  
+Jorge Luis. That's spelled with a J. Jorge Luis Borges wrote a book back in the 1930s called *Ficciones*. He was, I believe, an Argentinian-
+
+[02:43:06] Caller 8 (Kevin):  
+Chilean, Borges.
+
+[02:43:06] M. R. Franks:  
+Or a Brazilian, and it has all of this in it.
+
+[02:43:11] Art Bell:  
+Caller?
+
+[02:43:11] Caller 8 (Kevin):  
+Borges.
 
 [02:43:12] Caller 8 (Kevin):  
 Borges.
