@@ -887,7 +887,7 @@ Look, through the land of the Lilliputians. Remember, Gulliver's Travels, and he
 Eighty-six thousand pages of regulations were passed last year. Tens of thousands of regulations. They filled eighty-six thousand pages of the Federal Register to implement 2,500 new laws that were passed by the Congress. I'm talking in '93, similar amount in '92, probably larger amount this year in '94. And, and these laws, rules, and regulations carry criminal as well as civil penalties. Based on those regulations, in the last 12 months, two hundred fifty thousand Americans have had their assets seized.
 
 [01:44:25] Don McAlvany:  
-And so, what we're seeing is we're like Gulliver. they're they're just totally wrapping us up and mummifying us. And when it's all over, guess what? We're slaves. We're like the folks who lived in Nazi Germany or in Russia.
+And so, what we're seeing is we're like Gulliver. They're they're just totally wrapping us up and mummifying us. And when it's all over, guess what? We're slaves. We're like the folks who lived in Nazi Germany or in Russia.
 
 [01:44:35] Art Bell:  
 All right, wildcard line. You're on the air with Don McAlvany. Hi.

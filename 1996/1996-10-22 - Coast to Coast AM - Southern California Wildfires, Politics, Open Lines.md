@@ -2547,7 +2547,7 @@ I think I might be able to find it. By the way, greetings from a fellow ham.
 Oh,
 
 [01:54:44] Caller 39 (Nick):  
-hope to catch you on the airways one of these nights.
+Hope to catch you on the airways one of these nights.
 
 [01:54:46] Art Bell:  
 Well, I get on a lot of times after my program.
@@ -2652,10 +2652,10 @@ You mean the one that advertises a different item every single day?
 Yes,
 
 [01:56:32] Art Bell:  
-yes,
+Yes,
 
 [01:56:33] Caller 40 (Jeanette):  
-yes.
+Yes.
 
 [01:56:33] Art Bell:  
 Kind of like the Home Shopping Channel.

@@ -26,7 +26,7 @@ Yep.
 And I think you still are this day. What would you describe what you feel about Nova? Are you angry? Are you saddened? What is it that you feel?
 
 [00:05:31] Budd Hopkins:  
-Well, I think I'm certainly angry. I'm certainly saddened. and I'm profoundly shocked at the dishonesty of their presentation.
+Well, I think I'm certainly angry. I'm certainly saddened. And I'm profoundly shocked at the dishonesty of their presentation.
 
 [00:05:44] Art Bell:  
 All right, now you're going to go get them, and I want to tell the audience, Budd, as you do this, our network was contacted by PBS earlier in the day by an Ellen doctor, I guess, who is some official at this PBS outlet, and she said, "Look, we understand Budd's going to be on. We really want to have somebody named Denise on." Is she the producer?
@@ -204,7 +204,7 @@ Well, yes. So they you hear you hear them in your head. You don't. Nobody talks 
 Well, you know, one interesting thing that I remember from that session was, as they were saying those things, John was terrified and earlier, and then in this sort of calm state, he sort of whispered as if he was repeating. what they were saying to him, and they said to him, don't worry, this is only a dream. Yes. This is only a dream. Yes. My dreams never tell me that.
 
 [00:32:28] John Velez:  
-So, you know, just in regard to this NOVA business, you know, I don't expect to be able to go in front of the public and in front of you and make these kind of claims without being willing to substantiate them in some way. part of the reason why I consented to do the Nova episode was because I very naively believed in their reputation.
+So, you know, just in regard to this NOVA business, you know, I don't expect to be able to go in front of the public and in front of you and make these kind of claims without being willing to substantiate them in some way. Part of the reason why I consented to do the Nova episode was because I very naively believed in their reputation.
 
 [00:33:09] Art Bell:  
 John, John, how did Nova find out about you?
@@ -225,7 +225,7 @@ I'll tell you what. Because it was NOVA, the first night that I went there that 
 You invited real investigation.
 
 [00:35:26] John Velez:  
-Yeah, it was what I was hoping for. And it turns out that there was, in fact, no investigation at all. they assembled a group of so-called experts, none of which, by the way, has ever looked into or studied an abduction case. Ever, no. These people had analyzed me, literally, on the, you know, like Frasier train on the basis of a two-minute video clip. They analyzed me.
+Yeah, it was what I was hoping for. And it turns out that there was, in fact, no investigation at all. They assembled a group of so-called experts, none of which, by the way, has ever looked into or studied an abduction case. Ever, no. These people had analyzed me, literally, on the, you know, like Frasier train on the basis of a two-minute video clip. They analyzed me.
 
 [00:35:52] Art Bell:  
 Wait a minute, John. Wait a minute. You mean these these experts that were rendering a judgment on you never talked to you?
@@ -362,7 +362,7 @@ Oh, I think they would have simply said it has to be a hoax. In other words, it 
 It's a simple idea of hiring, and NOVA spent, an estimate that I've heard is that NOVA spent something between $1 million and $2 million to make this program. They could have afforded to hire a surgeon to examine the wounds on people's, or the plastic surgeons, or whatever, on people's bodies and correlate what they have found about the nature of the cuts with the accounts that the person remembers, what the parents remember about the wounds, and so forth. There was absolutely no investigation whatsoever.
 
 [00:56:08] Art Bell:  
-All right, well, didn't they apply some expertise to the statement that these wounds appear to be the normal, everyday sort of bumps and bruises you might get? surely they offered some expert opinion saying that.
+All right, well, didn't they apply some expertise to the statement that these wounds appear to be the normal, everyday sort of bumps and bruises you might get? Surely they offered some expert opinion saying that.
 
 [00:56:17] Budd Hopkins:  
 Absolutely not. They simply suppressed the evidence and declined to show it on their program.
@@ -719,7 +719,7 @@ And you could see the aftershocks just flying. There were four magnitude sixes, 
 Holy mackerel! How many?
 
 [01:25:50] Charles Watson:  
-476 magnitude four or greater. There were 26 magnitude five. The people on the ground said the ground was a constant motion. It was near chaos, chaos, or panic on this little island called Biak, which was which took the brunt of the of the jolt. and the surrounding island of New Guinea was just wiped out. There's tsunami heights are 10 meters tall. That's about 33 feet.
+476 magnitude four or greater. There were 26 magnitude five. The people on the ground said the ground was a constant motion. It was near chaos, chaos, or panic on this little island called Biak, which was which took the brunt of the of the jolt. And the surrounding island of New Guinea was just wiped out. There's tsunami heights are 10 meters tall. That's about 33 feet.
 
 [01:26:20] Art Bell:  
 Oh my God!
@@ -767,7 +767,7 @@ Right.
 7.5 is a major earthquake.
 
 [01:28:14] Charles Watson:  
-Yeah, they had a tsunami also. It surged up on shore and it took out a little fishing port. but it was in another remote region. it was centered off the coast. and so the actual tremors didn't cause any damage, but it was just a tsunami, and it was a localized tsunami. So it was it was actually a mild quake as far as the damage goes. But the amount of energy release was up in the in the mid seven, seven point five, according to Harvard Geophysical, which I tend to use theirs in comparison to the University of Tokyo and the USGS. Those three. The French are kind of strange when they produce their moment magnitudes, and I kind of stick with Harvard.
+Yeah, they had a tsunami also. It surged up on shore and it took out a little fishing port. But it was in another remote region. It was centered off the coast. And so the actual tremors didn't cause any damage, but it was just a tsunami, and it was a localized tsunami. So it was it was actually a mild quake as far as the damage goes. But the amount of energy release was up in the in the mid seven, seven point five, according to Harvard Geophysical, which I tend to use theirs in comparison to the University of Tokyo and the USGS. Those three. The French are kind of strange when they produce their moment magnitudes, and I kind of stick with Harvard.
 
 [01:29:03] Art Bell:  
 All right. When Gordon Michael Scallion says the following, that I'm quite confident that in late April, as late as May 10th, we will see, referring to the West Coast, not earthquakes, not just earthquakes. His words, but tectonic plate movement. What does that mean?
@@ -862,7 +862,7 @@ Oh,
 If they like what they see, they can take an order from they can order it.
 
 [01:34:40] Art Bell:  
-All right, listen, we're coming up on the top of the hour. you may want to turn off the ringer. if you get a chance during the news here,
+All right, listen, we're coming up on the top of the hour. You may want to turn off the ringer. if you get a chance during the news here,
 
 [01:34:48] Charles Watson:  
 Yeah,
@@ -1015,7 +1015,7 @@ Well, for example, I was in I was working in the Tampa Bay area when the Morgan 
 Wait, wait, wait, wait. What's a P wave?
 
 [01:46:18] Charles Watson:  
-That's the that's the first initial wave that that hit. they're the faster waves. there's a whole bunch of different.
+That's the that's the first initial wave that that hit. They're the faster waves. there's a whole bunch of different.
 
 [01:46:25] Art Bell:  
 It doesn't mean what you do when you feel it.
@@ -1033,7 +1033,7 @@ As each wave passed by and then and as they passed by me it was almost like I wa
 As a geologist you're sort of dispassionately standing there going cool
 
 [01:47:02] Charles Watson:  
-Oh yeah oh yeah you know I was I had my hand on the building and you know looking over there was this huge cement thing where they make concrete and this big tower and I was watching this thing oscillate and making sure my truck wasn't in its way. but it was. You know, I was up in Humboldt County in 1980 when they had a 7.0 earthquake up there, and that was a they had a freeway come down and a lot of damage, and we were going through Humboldt County, California.
+Oh yeah oh yeah you know I was I had my hand on the building and you know looking over there was this huge cement thing where they make concrete and this big tower and I was watching this thing oscillate and making sure my truck wasn't in its way. But it was. You know, I was up in Humboldt County in 1980 when they had a 7.0 earthquake up there, and that was a they had a freeway come down and a lot of damage, and we were going through Humboldt County, California.
 
 [01:47:32] Art Bell:  
 Ah, yes, I know the area. In fact, there are so many people smoking pot there; it's a wonder that anybody even notices. It is
@@ -1270,7 +1270,7 @@ Okay. Cool. Hold on. Charles Watson, a consulting geologist, is my guest, and no
 Here are the numbers. If you are a first-time caller to the program, it's area code 702-727-1222. This really is a chance to ask somebody who knows. 702-727-1222. The wildcard lines are area code 702-727-1295 702-727-1295 west of the Rockies toll free. It's 1-800-618-8255, 1-800-618-8255 east of the Rockies 1-800-825-5033 east of the Rockies 1-800-825-5033. Now let's see what we can do for the folks, Charles west of the Rockies. You're on the air with Charles Watson. Hello.
 
 [02:05:50] Caller 3:  
-Hi, Art. hi, Charles. I've been really fascinated with your show tonight. I do have two questions. The first one is that. that's quake that was south of Indonesia. I don't understand the geographical parameters of the Ring of Fire.
+Hi, Art. Hi, Charles. I've been really fascinated with your show tonight. I do have two questions. The first one is that. that's quake that was south of Indonesia. I don't understand the geographical parameters of the Ring of Fire.
 
 [02:06:11] Art Bell:  
 All right, so what is the Ring of Fire? That's the first question, and what else, ma'am?
@@ -1587,7 +1587,7 @@ I've never mentioned that, but Gordon said, you know, but that's not what my vis
 Exactly.
 
 [02:22:04] Charles Watson:  
-And so, I've walked through one of his visions with him. and he called me up and I spent an hour and a half, two hours on the phone with him as he was passing through one of these things. He wanted to know what it, no kidding, what these visions that he was seeing meant to a geologist.
+And so, I've walked through one of his visions with him. And he called me up and I spent an hour and a half, two hours on the phone with him as he was passing through one of these things. He wanted to know what it, no kidding, what these visions that he was seeing meant to a geologist.
 
 [02:22:21] Art Bell:  
 What does it mean? What does it mean?
@@ -1689,7 +1689,7 @@ That's correct.
 Right when you run out of water.
 
 [02:37:01] Charles Watson:  
-Yeah, yeah. And so what's been concerning scientists at the Napa quake is that there has not been a significant number of large or moderate quakes. Well, I mean not large, but moderate quakes, like threes and fours, to relieve that tectonic strain. And so it's been relatively quiet from August till about now. And so this recent surge that we had is it's a good thing to see. it relieves some stress, but more needs to be relieved.
+Yeah, yeah. And so what's been concerning scientists at the Napa quake is that there has not been a significant number of large or moderate quakes. Well, I mean not large, but moderate quakes, like threes and fours, to relieve that tectonic strain. And so it's been relatively quiet from August till about now. And so this recent surge that we had is it's a good thing to see. It relieves some stress, but more needs to be relieved.
 
 [02:37:36] Art Bell:  
 So, all right, here's another one for you, and then back to Tom. To your guest: Do you have any information on the Hayward Fault in Northern California? It's supposedly overdue for a big one. This comes from Mark listening to KSFo, which happens to be in San Francisco, so you see the reason for the concern.

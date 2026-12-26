@@ -219,7 +219,7 @@ Great. That's fine. Okay.
 But he's the guy who's flown around you know, and they do a slew of movies and they review them all,
 
 [00:14:13] Art Bell:  
-and he's seen the movie, right?
+And he's seen the movie, right?
 
 [00:14:15] Richard C. Hoagland:  
 He's seen the movie, and he's going to see it again tomorrow night.

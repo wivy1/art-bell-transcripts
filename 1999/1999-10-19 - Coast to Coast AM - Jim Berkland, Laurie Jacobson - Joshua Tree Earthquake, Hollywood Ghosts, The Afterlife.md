@@ -78,7 +78,7 @@ So a 25-mile earth crack.
 this is the other thing I want to know. When when the quake occurred, shortly thereafter, they were saying, "Oh, this is an aftershock to." I forgot. I think they said the Landers quake or something,
 
 [00:12:13] Jim Berkland:  
-yeah.
+Yeah.
 
 [00:12:13] Art Bell:  
 And I went, I rolled my eyes. I mean, it was like years and years and years ago, and they're saying it's an aftershock. Why do they say that, Jim?
@@ -105,7 +105,7 @@ everybody always freaks about whether something is a foreshock.
 Yeah,
 
 [00:13:25] Art Bell:  
-there there are foreshocks, Jim. How freak—how, how common are foreshocks? Well,
+There there are foreshocks, Jim. How freak—how, how common are foreshocks? Well,
 
 [00:13:29] Jim Berkland:  
 you had one the day before your quake. That's that's
@@ -117,7 +117,7 @@ true.
 Yes, about about a about a four magnitude, three point eight, I think. Same, practically same epicenter. Very shallow epicenter, a foreshock too, but no, but
 
 [00:13:42] Art Bell:  
-nobody said, "Oh my God, it's a foreshock! Look
+Nobody said, "Oh my God, it's a foreshock! Look
 
 [00:13:46] Jim Berkland:  
 out!
@@ -180,7 +180,7 @@ I was here in Glen Ellen, and for the first time in months, I went to sleep with
 Oh yes,
 
 [00:16:05] Jim Berkland:  
-it was swaying 2 inches, way up here. So, and I the quake itself was felt in Modesto, in down in northern Mexico, and I had a call from Western Utah. Of course, it was felt in Phoenix and Las Vegas. Really shook them up in Las Vegas, and actually stopped the action there for all of five minutes.
+It was swaying 2 inches, way up here. So, and I the quake itself was felt in Modesto, in down in northern Mexico, and I had a call from Western Utah. Of course, it was felt in Phoenix and Las Vegas. Really shook them up in Las Vegas, and actually stopped the action there for all of five minutes.
 
 [00:16:26] Art Bell:  
 In Las Vegas? Yeah. Yes. Again, we were 65 miles, roughly, closer to it here. And you mentioned a plumb bob. In our living room, we have over our dining room table a light that hangs down. Oh, I don't know, maybe three and a half feet from the ceiling, and that thing-let me tell you-that thing was getting close to hitting the ceiling. Yeah, that's what was going on here. People can picture that in their minds.
@@ -303,7 +303,7 @@ Yes.
 And apparently, heavy equipment just got knocked around, dislocated, turned over. It was just like what happened to the train that got derailed. It doesn't matter how massive your equipment is when the ground begins to move like that,
 
 [00:26:25] Art Bell:  
-absolutely not. Doesn't matter what it is.
+Absolutely not. Doesn't matter what it is.
 
 [00:26:27] Jim Berkland:  
 Yeah.

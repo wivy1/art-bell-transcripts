@@ -1198,7 +1198,7 @@ Oh, what's left of it, huh?
 Well, fortunately for me, I'm on the side of town that I really thought it was gonna—I was gonna lose my home, but from the way that the Gulf pushed the water as a surge,
 
 [02:14:50] Art Bell:  
-yes,
+Yes,
 
 [02:14:50] Caller 2 (John):  
 it actually act like a like a stopper in a drain, and that's actually what happened in Houston.
@@ -1237,7 +1237,7 @@ Yes, we ended up contacting each other after your show.
 Oh, I see. All right,
 
 [02:15:30] Caller 2 (John):  
-that was a real interesting show, by the way.
+That was a real interesting show, by the way.
 
 [02:15:31] Art Bell:  
 Thank you.
@@ -1255,7 +1255,7 @@ Why static and interference of frequencies is because you're probably a big audi
 That's right. Actually, you're correct. I can't stand it. If there's something wrong,
 
 [02:15:55] Caller 2 (John):  
-you see sound
+You see sound
 
 [02:15:56] Art Bell:  
 with the audio. I, I, yeah, I do. I see sound,
@@ -1300,13 +1300,13 @@ Hi, Steve.
 I just wanted to put forth that maybe your city down there in Cuba,
 
 [02:18:35] Art Bell:  
-yes,
+Yes,
 
 [02:18:36] Caller 3 (Steve):  
 could date back to Noah. And the reason I say that is Genesis
 
 [02:18:40] Art Bell:  
-could be
+Could be
 
 [02:18:41] Caller 3 (Steve):  
 Genesis 2:5 says it never rained before Noah's day, which means the oceans would have been vast deserts. So half a mile down is nothing if you're talking about a desert plain that got flooded.
@@ -1765,7 +1765,7 @@ You have a lot of hair on your hands.
 No, I don't actually. In the Cuban situation,
 
 [02:37:40] Art Bell:  
-yes.
+Yes.
 
 [02:37:42] Caller 9:  
 You know that could very well be when the when the when the when the platelets changed from energies that that just affect the Earth, and that's like that's the other comment that could very well part of the Spanish, European part of the world when there were really just four there.
@@ -2029,7 +2029,7 @@ Well, what is it you're wanting to do? Write a book?
 No, I'm not I'm not looking to write a book. I've my wife has told me that I should. I've been a fan of yours since I was a young kid. 27 years old, and I'd just like to tell the story. And my wife, I tried to get to you last night, but unfortunately, I couldn't. And
 
 [02:46:41] Art Bell:  
-well, what has what has become of this young man? Is he still in a government program somewhere?
+Well, what has what has become of this young man? Is he still in a government program somewhere?
 
 [02:46:46] Caller 12 (Steve):  
 No, he's believe it or not, he's highly successful in the stock market.
@@ -2158,7 +2158,7 @@ Yeah.
 I mean, if anybody really had that ability and didn't apply it when they were putting their money into the market,
 
 [02:49:52] Caller 12 (Steve):  
-well, he's he's he works as a translator for a very large firm, so he's kind of bound by certain things. Also, he's very wealthy. I mean, he's a very wealthy individual.
+Well, he's he's he works as a translator for a very large firm, so he's kind of bound by certain things. Also, he's very wealthy. I mean, he's a very wealthy individual.
 
 [02:50:05] Art Bell:  
 I've got that. But well, I'll ask him in person. Why don't you get him in touch with me, all right?

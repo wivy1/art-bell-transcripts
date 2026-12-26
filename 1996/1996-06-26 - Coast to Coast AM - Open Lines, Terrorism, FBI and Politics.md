@@ -1698,7 +1698,7 @@ This is the Economist in Monterey, Monterey Dave.
 Yes.
 
 [01:58:22] Caller 27 (Monterey Dave):  
-I heard someone discussing earlier about the Economist can run the scenes behind the scenes better than being elected to office. that's very true.
+I heard someone discussing earlier about the Economist can run the scenes behind the scenes better than being elected to office. That's very true.
 
 [01:58:31] Art Bell:  
 Is it?

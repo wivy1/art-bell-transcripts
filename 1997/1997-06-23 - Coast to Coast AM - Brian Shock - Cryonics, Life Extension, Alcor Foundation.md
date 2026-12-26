@@ -1835,7 +1835,7 @@ No. I'm kidding. It was not.
 Oh, that's too bad because I could have swore it was you. Sorry,
 
 [02:33:57] Art Bell:  
-sorry about that.
+Sorry about that.
 
 [02:33:57] Caller 18 (Matt):  
 Here's the question that I was going to ask based on something you said earlier about people not possibly knowing about about the afterlife, and therefore entering cryonic suspension, you know, to have some sort of insurance against that.
@@ -2030,7 +2030,7 @@ None. What guar… What guarantees do you have that if you die of that brain tum
 But what I'm saying is, and that that would fate as fate would have it. Then if I end up with a brain tumor, then then I don't know. To me, it's just it's kind of freakish, Frankensteinish. It's to me, it's it's fooling around with nature. I mean, to me, all things that are composed must decompose. And if these people are brought back, then they're probably just going to be a shell anyway, because once you die, whatever you have, spiritually and all,
 
 [02:43:39] Art Bell:  
-dear lady, dear lady, again, I reference that sixty minutes piece. The lady who died for forty-five minutes had all her blood taken out. Right. She came back. She's still the same person she was. Right. She's not Ms. Frankenstein.
+Dear lady, dear lady, again, I reference that sixty minutes piece. The lady who died for forty-five minutes had all her blood taken out. Right. She came back. She's still the same person she was. Right. She's not Ms. Frankenstein.
 
 [02:43:54] Caller 20 (Chris):  
 But that was some kind of intervention, spirit divine. That science didn't bring her back.
@@ -2042,7 +2042,7 @@ Yes, something. You're wrong. Science did bring her back. I'm sorry, you're wron
 No, but that's an isolated. If they brought brought her back, there's a reason they brought her back. That's beyond the scientists. If that were the case, they could do that to a lot of. Yeah, but if they
 
 [02:44:20] Brian Shock:  
-they actually do that to a lot of people. That that particular procedure is performed every day. It's not uncommon at all.
+They actually do that to a lot of people. That that particular procedure is performed every day. It's not uncommon at all.
 
 [02:44:28] Caller 20 (Chris):  
 Oh, they did that specifically for the for the to be able to do the operation they were doing. You mean?

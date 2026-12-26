@@ -10,7 +10,7 @@ From the high desert in the great American Southwest, I bid you all good evening
 Some of you have got to help me out a little bit. You may recall last night we talked a little bit about the litigation of the case that I'm involved in with David John Oates. And I don't mean to laugh, but if and you can see it if you have a computer, the Oates “legal team,” in quotes, put “legal team” in quotes, responded, responded to all of the affidavits, the signed affidavits we have from, I might add, extremely credible people, and they've made a statement about the affidavits that you absolutely have got to see. I mean, you've just got to see it. I mean, we're talking about affidavits now. Bear in mind from Clay Fondren, who's one of the nation's great investigators from a very old family. Jeff Rense, you know Jeff, he does a radio show. Ed Opperman, who attempted to help out. Myself, Lee McDonald, who is a manager of applications development in the aerospace industry. Sean David Morton, you know him; he's been a guest here and has done his own radio show. Guy Camp, a Los Angeles broadcaster. Doctor Paul Ash, Mark Masters, who runs another network, and and then some emails. And we, you know, we put all this up, and the Oates legal team responded to it, and responded to all these people who had signed statements by making their own statement, and it is on my website today. As a matter, if you'll go to my website, there's a number of things that I want you to see. First of all, all you should absolutely see. Just click on tonight's program where it says "Outrageous Statement from Oates Paralegal," part of his legal team. And you may wish to comment to me an email about this, or comment directly back to them about it, but I think when you read it, it'll be pretty clear. In other words, what inferences you can draw from such a statement will be outrageously clear. I've never seen anything like it in my life. Now, a couple of other things. We have a crop circle formation, which I think is a real crop circle formation. And when you click on it, when you click on it, maybe it's real, maybe it's not. I think it's real. Somebody should check the Crop Circle Connector and tell me if they actually find it up there. If they- There's no question about it. This is an alien gray. It is a crop circle of an alien gray, if I've ever seen one. Now, whether it's legit or not, I don't know. Somebody will have to check the Crop Circle Connector and tell me. And at Sandia Labs, they've got a night camera. You remember what Peter Davenport was on talking about? Remember that? Sandia National Laboratories has a nighttime camera out, and on that nighttime camera, they caught this incredible flash that literally turns night into day. That literally, the other day, turned night into day. Going back to the old Close Encounters of the Third Kind, when they interviewed the Frenchman, remember the translation to French? And the translation was “The sun came out last night.” Well, what Peter told us about, I sort of translated in my mind to that. And when you see the photographs and/or the moving video they have also, of what the Sandia Labs caught, indeed the sun came out the other night.
 
 [00:06:04] Art Bell:  
-so we've got a link to that too. All of that up on my website right now. At www.artbell.com. And while you know litigation is usually an outrageously torturous business, and most of the time it is, in response to the statements of these fine people. Many of them, by the way, Mr. Oates' friends or former friends or associates, not mine. In response, in response to the statements, the legal statements they put up, his legal team constructed this this answer that you've just absolutely this statement that you've got to read. I in this instance, I I kind of feel like helping the other side out. If that's really what it is, but I mean, this was their answer. This was their answer to the statements. It's it's absolutely nothing short of incredible. It's at www.artbell.com, and it simply says outrageous statement from Oates paralegal. Now read that. Oh boy. The number of Americans checking into treatment centers for heroin and other opiates—this is interesting—has surpassed those now seeking help for cocaine. Can you believe that? That's a government report today. Further evidence of heroin spread. Oh my God! When I was a kid, whatever else you think of any drugs, everybody knew that heroin equal junkie equal destroyed life equal. You know, I mean, it was just it was it was something your parents ingrained in you. Whatever drug you might or might do, heroin was the monkey that would never come off your back. And we've now had heroin pass cocaine in terms of the number of people seeking treatment. Amazing. Well, the Atlantic has begun to churn, folks, and I mean churn big time. Tropical storm Dennis gathered strength as it stalled off the southern Bahamas today, with forecasters warning it could become a hurricane overnight and threaten the islands. The U.S. National Hurricane Center in Miami urged people on the southeast coast of the U.S., primarily North and South Carolina, to closely monitor what's going on. So if you're in the Carolinas, folks, you take care. They're beginning to line up out there in the Atlantic, as predicted. It's going to be quite a season. Now, ABC has a new game show, a new hit game show. It's called Who Wants to Be a Millionaire? And today it crowned its first half-millionaire, a Virginia lawyer, who passed up a one-in-a-million opportunity. Well, I guess one million opportunity to double his winnings from a half million dollars to a million dollars, but the category, the only category that he could respond to, was metal music. So this is a lawyer who had a half million dollars in the kitty, and all he had to do was answer one question in the category of heavy metal music. This is from the Associated Press, folks, and he declined.
+So we've got a link to that too. All of that up on my website right now. At www.artbell.com. And while you know litigation is usually an outrageously torturous business, and most of the time it is, in response to the statements of these fine people. Many of them, by the way, Mr. Oates' friends or former friends or associates, not mine. In response, in response to the statements, the legal statements they put up, his legal team constructed this this answer that you've just absolutely this statement that you've got to read. I in this instance, I I kind of feel like helping the other side out. If that's really what it is, but I mean, this was their answer. This was their answer to the statements. It's it's absolutely nothing short of incredible. It's at www.artbell.com, and it simply says outrageous statement from Oates paralegal. Now read that. Oh boy. The number of Americans checking into treatment centers for heroin and other opiates—this is interesting—has surpassed those now seeking help for cocaine. Can you believe that? That's a government report today. Further evidence of heroin spread. Oh my God! When I was a kid, whatever else you think of any drugs, everybody knew that heroin equal junkie equal destroyed life equal. You know, I mean, it was just it was it was something your parents ingrained in you. Whatever drug you might or might do, heroin was the monkey that would never come off your back. And we've now had heroin pass cocaine in terms of the number of people seeking treatment. Amazing. Well, the Atlantic has begun to churn, folks, and I mean churn big time. Tropical storm Dennis gathered strength as it stalled off the southern Bahamas today, with forecasters warning it could become a hurricane overnight and threaten the islands. The U.S. National Hurricane Center in Miami urged people on the southeast coast of the U.S., primarily North and South Carolina, to closely monitor what's going on. So if you're in the Carolinas, folks, you take care. They're beginning to line up out there in the Atlantic, as predicted. It's going to be quite a season. Now, ABC has a new game show, a new hit game show. It's called Who Wants to Be a Millionaire? And today it crowned its first half-millionaire, a Virginia lawyer, who passed up a one-in-a-million opportunity. Well, I guess one million opportunity to double his winnings from a half million dollars to a million dollars, but the category, the only category that he could respond to, was metal music. So this is a lawyer who had a half million dollars in the kitty, and all he had to do was answer one question in the category of heavy metal music. This is from the Associated Press, folks, and he declined.
 
 [00:09:34] Art Bell:  
 I'm so tempted to make a comment about whose legal team might be able to answer such a question, but I guess I'll refrain from that. Listen, in Egypt, folks, they have discovered something really incredible. Dr. Zahi Hawass, the director of antiquities at Giza, and a good friend. He's probably angry with me now because he wants me to come to Giza, and I'm not going to be able to do it. Here's Zahi Hawass. Found 110 mummies encased in gold, G-O-L-D, gold, and they're predicting that as many as 10,000 more, 10,000 more, may be buried at the same site. Let that one sink in a little bit.
@@ -70,7 +70,7 @@ Yeah, but they're saying here now. Now wait a minute now. I don't know about tha
 Right, and then it had in there that also that they were just finding them, you know, this huge burial grounds, and they thought maybe they were the soldiers and the foot folk, you know, who you know constructed the pyramids and whatnot. But
 
 [00:22:08] Art Bell:  
-would you encase them in gold?
+Would you encase them in gold?
 
 [00:22:10] Caller 1 (Chris):  
 No, I mean the. They weren't saying that about the other thousands, though, right?
@@ -130,7 +130,7 @@ Yes.
 And I thought maybe he would just said, well, we're not ready to make a full you know disclosure on this yet because we're finding them you know by the minute, so
 
 [00:23:32] Art Bell:  
-and we're still packing away the gold. Yeah, no, just kidding. All right, sir, thank you. West of the Rockies, you're on the air. Hello.
+And we're still packing away the gold. Yeah, no, just kidding. All right, sir, thank you. West of the Rockies, you're on the air. Hello.
 
 [00:23:39] Caller 2 (Dennis):  
 Yeah, hi, Art. Hi there. This is Dennis calling from Phoenix, listening to KKOB in Albuquerque.
@@ -202,7 +202,7 @@ print it out for you.
 Yes,
 
 [00:25:39] Art Bell:  
-by all means. I appreciate the call. Thank you. It's really not funny. It's but it it it is so outrageous that it is funny. Ah, boy, first-time caller line. You're on the air. Good morning.
+By all means. I appreciate the call. Thank you. It's really not funny. It's but it it it is so outrageous that it is funny. Ah, boy, first-time caller line. You're on the air. Good morning.
 
 [00:25:55] Caller 3 (Karen):  
 Hi. Good morning, Art. Karen in San Francisco. You really do sound different on the phone.
@@ -304,7 +304,7 @@ But remember? Do you remember when they made the dinosaurs from DNA?
 They actually did that. I thought that was
 
 [00:28:54] Art Bell:  
-well, in the movie.
+Well, in the movie.
 
 [00:28:55] Caller 4 (Joe):  
 Yeah.
@@ -376,7 +376,7 @@ Well, you know what? It-who I would be the last person to say that that could no
 That's
 
 [00:30:50] Art Bell:  
-listen. Do me a favor and talk to your friend, will you?
+Listen. Do me a favor and talk to your friend, will you?
 
 [00:30:53] Caller 4 (Joe):  
 Yeah, I can. I can find out his name. I worked with him a long time.
@@ -496,7 +496,7 @@ I wouldn't buy Mir. I, I wouldn't do that.
 You know, it's
 
 [00:33:44] Art Bell:  
-no. I see what you're saying. In other words, saying sending Mir, for example, if you there'd be so much retrofitting to do, though. But sending it into a lunar injection orbit and back is what you're saying.
+No. I see what you're saying. In other words, saying sending Mir, for example, if you there'd be so much retrofitting to do, though. But sending it into a lunar injection orbit and back is what you're saying.
 
 [00:33:55] Caller 5 (Jeff):  
 Yeah, it would take an intergear because it weighs about 100 tons.
@@ -505,7 +505,7 @@ Yeah, it would take an intergear because it weighs about 100 tons.
 Yeah,
 
 [00:33:59] Caller 5 (Jeff):  
-you got to remember the thing survived being rammed, and I don't think the ISS could make the same claim. You know
+You got to remember the thing survived being rammed, and I don't think the ISS could make the same claim. You know
 
 [00:34:05] Art Bell:  
 what I wonder? We said 100 tons, right?
@@ -514,7 +514,7 @@ what I wonder? We said 100 tons, right?
 Yeah, it's about 100, 110 tons. So, so when this sucker
 
 [00:34:10] Art Bell:  
-when this sucker reenters, somebody could get a serious headache, right?
+When this sucker reenters, somebody could get a serious headache, right?
 
 [00:34:15] Caller 5 (Jeff):  
 Yeah. So it'd be better to send it around the moon anyway, just to get it away from here. And it would, to me, it would a lot of people would wake up because, as you know, I think it's the Wall Street Journal did an article on Bob, and they really trashed him real bad. Why?

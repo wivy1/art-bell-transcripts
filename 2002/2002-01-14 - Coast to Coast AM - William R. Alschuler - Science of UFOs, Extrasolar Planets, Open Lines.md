@@ -1145,7 +1145,7 @@ To advertise our presence.
 To advertise our presence.
 
 [01:12:14] William R. Alschuler:  
-right? That's true. Though I think there is now consensus in the community that that most concerned with this that we all hew to a protocol which has actually been spelled out that says if we get real signals from someplace else,
+Right? That's true. Though I think there is now consensus in the community that that most concerned with this that we all hew to a protocol which has actually been spelled out that says if we get real signals from someplace else,
 
 [01:12:28] Art Bell:  
 Yes,

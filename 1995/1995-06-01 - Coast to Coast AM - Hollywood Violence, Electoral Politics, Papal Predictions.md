@@ -580,7 +580,7 @@ Why?
 Because somebody sent me a large sword and dubbed and and had inscribed on it. You know, like I'm talking the big sword. I'm talking a big regular sword. It says Sir Arthur Bell on it. Now,
 
 [00:52:50] Unknown Speaker 3:  
-uh-oh,
+Uh-oh,
 
 [00:52:51] Caller 10 (Two Birds):  
 You're in trouble.
@@ -1570,7 +1570,7 @@ Well, thank you very much. And I was just sitting around with a bunch of my frie
 No,
 
 [02:08:00] Caller 29:  
-no advice at all.
+No advice at all.
 
 [02:08:02] Art Bell:  
 No, no, it never works for people to give advice. They do it all the time-commencement speakers and all the rest of it. I mean, just go out there and have fun.
@@ -1687,7 +1687,7 @@ just curious? So what? What if they did land? What? What would you say?
 If they did land,
 
 [02:12:51] Art Bell:  
-yeah,
+Yeah,
 
 [02:12:52] Caller 30 (Charles):  
 I'd say I'd probably had too much, too much Luigi juice or something like that. They're not. They are not going to land. Don't worry about that. Worry about living your life.
@@ -1726,7 +1726,7 @@ He mentioned the Earth's axis revolving.
 Oh, the wobble fact. Yes,
 
 [02:13:50] Caller 31 (Paul):  
-that's called axial precession.
+That's called axial precession.
 
 [02:13:53] Art Bell:  
 Yes.
@@ -1810,7 +1810,7 @@ I didn't hear it. No, sir.
 Uh huh. All right. Well, listen. I've really got to run. I appreciate the education and think I would just probably call it the wobble, the wobble effect. I mean, you can tell when those who have been affected by the wobble call. It's clear. On the—
 
 [02:15:57] Art Bell:  
-hello, going once, going twice. Hello. Yes. Oh, very good. There you are,
+Hello, going once, going twice. Hello. Yes. Oh, very good. There you are,
 
 [02:16:06] Caller 32:  
 Mr. Bell.
@@ -2092,7 +2092,7 @@ So be on the lookout for that.
 The Martian red oxygen-sucking flower. Okay,
 
 [02:24:03] Caller 35:  
-that's the one.
+That's the one.
 
 [02:24:04] Art Bell:  
 Oh, okay. I've seen some of them here in the desert. Yes. Go ahead, sir. What? What next?
@@ -2119,7 +2119,7 @@ Well, no. I mean, I look. Star Trek. I love Star Trek. I've always loved Star Tr
 Could after I'm off the air, over the air, could you give an example of something that maybe you don't agree with, and maybe I can explain? Because see, I used to think the same way that you know there's some things about it that didn't make sense, and as I got more into it,
 
 [02:25:25] Art Bell:  
-no, they make sense.
+No, they make sense.
 
 [02:25:26] Caller 35:  
 I kind of realized how hard the writers figure that. Well, if a person's using his brain and thinking, there's a logical explanation for this thing that doesn't seem right.
@@ -2191,7 +2191,7 @@ Robert, your your your phone is anyway. Try and tell us real quick what you want
 Okay, I just wanted to say that I think Ennis would probably be the best bet if he decided to run or Buchanan.
 
 [02:31:11] Art Bell:  
-All right, thank you. We're going to hold it there. that was a bad phone connection. Boy, occasionally you get really awful phone connections, just very muddy and very low volume. East,
+All right, thank you. We're going to hold it there. That was a bad phone connection. Boy, occasionally you get really awful phone connections, just very muddy and very low volume. East,
 
 [02:31:24] Caller 38:  
 Hi, Art. I wanted to talk about Bosnia. In the past year, I've listened to talk radio. I've done extensive reading on our government, you know, foreign relations, and just all this New World Order stuff. And when I found out, it's kind of shocking. In World War II, we gave Eastern Europe to the communists. In Korea, we maintain the status quo.
@@ -2338,10 +2338,10 @@ Yes, because you know I'm taking a couple classes here in sociology, and you kno
 Well, I know, but that's still a lot of money, sir.
 
 [02:37:07] Caller 40:  
-okay
+Okay
 
 [02:37:08] Art Bell:  
-that's still a whole lot of money so yes believe me trust me what I say is going to hurt them and by the way I want to say this again because it's so rare that I can say it I agree with what the president has done it is it is an act a single act of actual leadership on the president's part the World Trade Organization is probably going to rule it illegal it probably is illegal but I don't care the Japanese have been screwing us for so long that I don't care Clinton is going to go to the WTO with those things that he can present to them that have some legal chance of getting a decision in our favor, but frankly, we're not supposed to levy these kind of unilateral sanctions. I don't care. I'm glad the president's doing it. It's high time. The Japanese have been doing it to us for too long. So there it is-one outstanding, shining act of actual leadership from Bill Clinton.
+That's still a whole lot of money so yes believe me trust me what I say is going to hurt them and by the way I want to say this again because it's so rare that I can say it I agree with what the president has done it is it is an act a single act of actual leadership on the president's part the World Trade Organization is probably going to rule it illegal it probably is illegal but I don't care the Japanese have been screwing us for so long that I don't care Clinton is going to go to the WTO with those things that he can present to them that have some legal chance of getting a decision in our favor, but frankly, we're not supposed to levy these kind of unilateral sanctions. I don't care. I'm glad the president's doing it. It's high time. The Japanese have been doing it to us for too long. So there it is-one outstanding, shining act of actual leadership from Bill Clinton.
 
 [02:38:57] Art Bell:  
 This is the final outrage. Has to be the final outrage. I can't believe it. There's somebody I know. His name will be Joe. His name is Joe actually, and he does business in Southeast Asia a lot. And he just sent me a fax that's hard to believe.

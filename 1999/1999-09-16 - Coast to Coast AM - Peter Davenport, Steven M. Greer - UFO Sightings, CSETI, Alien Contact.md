@@ -1328,7 +1328,7 @@ Right.
 And I sat down and cried at two thirty our time, and and she passed away at four thirty her time. It was—there was a two-hour time difference between us, and I just sat down on the floor and cried. I really was hoping she'd make it and they'd said any day. But anyway,
 
 [03:13:08] Art Bell:  
-well, because you must have really identified with the good doctor's description of what happened with Shari Adamiak.
+Well, because you must have really identified with the good doctor's description of what happened with Shari Adamiak.
 
 [03:13:15] Caller 4 (Marcy):  
 Yes, I really. My relative lasted a lot longer than anyone because she had many many miracles. She had cancer.
@@ -1409,13 +1409,13 @@ Well, I see here you're going to die.
 Right? No, I never, because I don't believe. I wouldn't trust that what I saw or sensed was real. I did tell, unfortunately, I told a very good friend of mine that there was a health problem she wasn't aware of, and it never occurred to me that that that was. I mean, that was awful, and I hope that I was wrong. I hope that had nothing to do with what eventually happened. She had an aneurysm and died, and it blew me away. And I gave up after that. I was so depressed after that. I just quit. I couldn't take it because I thought, why didn't I get her to a doctor? Why didn't I drag her into a doctor? When when it was regarding things in my life, I couldn't predict. I couldn't. I can't predict the future, and I don't think anyone can. I think you can see more what's going around someone's life, and you know what he was saying. You guys were touching on it about schizophrenics,
 
 [03:20:06] Art Bell:  
-yes,
+Yes,
 
 [03:20:07] Caller 4 (Marcy):  
 and people with mental disorders,
 
 [03:20:09] Art Bell:  
-yes.
+Yes.
 
 [03:20:10] Caller 4 (Marcy):  
 I think you know, and they're hearing voices. I think I could be wrong. I'm not schizophrenic, but I think that there may be some truth in that. They do have they have no filters, so they get everything. And if you were on the psychic line, Art, you get callers. You know, you've been in radio for how many years? And
@@ -1634,7 +1634,7 @@ Clinton is selling stuff at an unheard of pace to countries around the world, wh
 I know, and it
 
 [03:32:17] Art Bell:  
-what a double standard. It's
+What a double standard. It's
 
 [03:32:18] Caller 7:  
 just it's they it it won't work. What they're trying to cure, they're trying to you know they're trying to cure something that they're going at about it at the wrong way, the wrong end. You know, it's how do you change two hundred fifty million people's hearts? You know, and that's really the problem. It truly is. It's an inner spiritual problem. It's a sickness. Now, people in the on the alternative spiritual,
@@ -1706,7 +1706,7 @@ That's right.
 So I know,
 
 [03:34:38] Art Bell:  
-and you said, "Your watch is in your toolbox," and I rolled back, opened my closet, dug in my toolbox, and there it was. And I've never quite been the same with regard to you since. And so, I'm telling you, that's your job, your calling.
+And you said, "Your watch is in your toolbox," and I rolled back, opened my closet, dug in my toolbox, and there it was. And I've never quite been the same with regard to you since. And so, I'm telling you, that's your job, your calling.
 
 [03:34:52] Caller 7:  
 I know, but listen, you gave me the Psychic of the Century award. So for a few more months, I'm still the Psychic of the Century.

@@ -647,7 +647,7 @@ Oh.
 And it was taken by an astronomer, I believe, from New York, some university in New York, and he at this time, and these weren't, these were real vivid photographs of metal structures, tripod in, in you know, and there were three, and varying heights, and he at that time said that he believed that they raised and lowered from below the surface of the moon because he had tracked that area of the moon before and had not gotten any, and if any of your listeners can, I don't know how you do it, but don't they keep?
 
 [00:56:50] Art Bell:  
-Oh, sure, on microfiche. You can go down to the paper or the library and get a copy of that. Just go back to that date and get a copy, and I'd love to see it. so pass it along. I thought what Richard C. Hoagland had to say last hour was significant, and I would suggest to you that you get the photographs on the website, look at those, particularly as I said, the Zond photographs. Take a good look, take a careful and as much as you're able, scientific look. Do as Richard suggested, and make them manipulate them to a smaller size and take a look. In other words, make them less pixely. Now I thought what he had to say was critically important and scientifically verifiable, and that is that there would be new photographs that offer second frames of many of the photographs we now have. This is really truly important evidence. People can laugh it off if they want to, but I don't think it's so easily done. In other words, these photographs show the same structures that are shown in a in another photograph from thousands of miles further on in orbit, and yet they show the same structures. That would seem to me to absolutely rule out the possibility of a photographic anomaly. And so I think Richard, along with Sarah McClendon, is on to a an important addition or piece of evidence backing up his story. First time caller line, you're on the air.
+Oh, sure, on microfiche. You can go down to the paper or the library and get a copy of that. Just go back to that date and get a copy, and I'd love to see it. So pass it along. I thought what Richard C. Hoagland had to say last hour was significant, and I would suggest to you that you get the photographs on the website, look at those, particularly as I said, the Zond photographs. Take a good look, take a careful and as much as you're able, scientific look. Do as Richard suggested, and make them manipulate them to a smaller size and take a look. In other words, make them less pixely. Now I thought what he had to say was critically important and scientifically verifiable, and that is that there would be new photographs that offer second frames of many of the photographs we now have. This is really truly important evidence. People can laugh it off if they want to, but I don't think it's so easily done. In other words, these photographs show the same structures that are shown in a in another photograph from thousands of miles further on in orbit, and yet they show the same structures. That would seem to me to absolutely rule out the possibility of a photographic anomaly. And so I think Richard, along with Sarah McClendon, is on to a an important addition or piece of evidence backing up his story. First time caller line, you're on the air.
 
 [00:58:34] Caller 2 (Richard):  
 Hi. Hi. This is Richard in Sacramento.
@@ -854,7 +854,7 @@ Well, then how do you know the things they were talking about?
 When they would just talk like just in general to you.
 
 [01:11:13] Art Bell:  
-I see. All right. Well, thank you. That's sort of a second-hand or third-hand report. Once again, I would enjoy hearing from the Billings area. I think it's important. I really do think it's important because the stories and the faxes and the paranoia is just flying around out there in the patriot, so-called patriot community. You have no idea how widespread all of this is. Just absolutely tremendous, and it needs to be countered. and the only way I think we're going to prevent some sort of awful tragedy is to get the truth out. West of the Rockies, you're on the air. Hello.
+I see. All right. Well, thank you. That's sort of a second-hand or third-hand report. Once again, I would enjoy hearing from the Billings area. I think it's important. I really do think it's important because the stories and the faxes and the paranoia is just flying around out there in the patriot, so-called patriot community. You have no idea how widespread all of this is. Just absolutely tremendous, and it needs to be countered. And the only way I think we're going to prevent some sort of awful tragedy is to get the truth out. West of the Rockies, you're on the air. Hello.
 
 [01:12:09] Caller 6 (Jim):  
 Hey, Art.
@@ -1395,7 +1395,7 @@ And I've been trying to get a belief for an hour and a half, so
 I'm multiplying. That's fine. All right, we'll be back to you, and from Los Angeles, good words about the Freemen coming up. Stay right there.
 
 [01:42:54] Art Bell:  
-And I have a gentleman here from Los Angeles. Maybe it was prophetic. I prophesized somebody from LA would call and defend the Freemen. It would be kind of fun to get somebody from Montana, from the Jordan or Billings area of Montana. So let me hold open my West of the Rockies line for that at 1-800-618-8255. The Billings Jordan area at 1-800-618-8255. Somebody who's living with this right now would be very interesting to have. but right now back to Los Angeles, and I want to let you have your say, sir. So go ahead.
+And I have a gentleman here from Los Angeles. Maybe it was prophetic. I prophesized somebody from LA would call and defend the Freemen. It would be kind of fun to get somebody from Montana, from the Jordan or Billings area of Montana. So let me hold open my West of the Rockies line for that at 1-800-618-8255. The Billings Jordan area at 1-800-618-8255. Somebody who's living with this right now would be very interesting to have. But right now back to Los Angeles, and I want to let you have your say, sir. So go ahead.
 
 [01:43:35] Caller 11 (Richard):  
 All right, I would volunteer to move to Montana, but unfortunately, it's a little late to have built up enough lifetime there to be able to tell you. But my roommate from college was there, so maybe that'll serve. Anyway, allow me a brief but pertinent lead-in will help establish my credibility. First thing you probably or may not know, Leroy does teach a course. It's on video now in the filing of common law liens. I have not personally studied it, but I do work closely with four extremely experienced people in the law who have the fruit on the tree.
@@ -1482,7 +1482,7 @@ Yeah.
 What can you tell us about what you know about the people in Montana, the people around you, the people right there that are experiencing all of this with regard to the Free Men?
 
 [01:47:34] Caller 12:  
-Okay. First of all, I have to applaud you because you are at least being honest and using common sense on this. Most of the people in Billings on the local talk show here in the morning are, first of all, they're shocked that you know this is great as far as local press coverage, and now it's national press coverage of such a terrible event, and everyone has this misperception of what's going on up here. most people are absolutely opposed to what these freemen have been doing. I mean, they've been basically terrorizing this area for about a year now.
+Okay. First of all, I have to applaud you because you are at least being honest and using common sense on this. Most of the people in Billings on the local talk show here in the morning are, first of all, they're shocked that you know this is great as far as local press coverage, and now it's national press coverage of such a terrible event, and everyone has this misperception of what's going on up here. Most people are absolutely opposed to what these freemen have been doing. I mean, they've been basically terrorizing this area for about a year now.
 
 [01:48:09] Art Bell:  
 Well, this caller just laid. This caller just laid out. Yeah, we'll let them get specific. This caller just laid out sort of a success story from taking the Schweitzer class.
@@ -1578,7 +1578,7 @@ Which I find amazing. If he was arrested, how was it? He was calling you that sa
 Moreover, it is also true that prior to the arrival of the FBI, actual relatives of the people in the compound and neighbors, farmers, were arming themselves. had had two meetings with the sheriff there, and they were going to take matters into their own hands, deputize people, and go take care of it themselves. That's how terrorized the people in that area are.
 
 [01:52:15] Caller 12:  
-Well, what they've done is they've made up their own name for their own town up in that area. And you got to understand, Jordan, Montana is a town of about 450 people. It's in a county which is just a little bit smaller than the state of Connecticut. the total number of people that live in this county are like 505 people. So you know when you've got a bunch of people running around, they've set up their own court system, they've set up their own make-believe town, and they're on their own ego trips. Absolutely, these people in Jordan were not comfortable with them, and you know they were arming themselves. They're a threat to the community.
+Well, what they've done is they've made up their own name for their own town up in that area. And you got to understand, Jordan, Montana is a town of about 450 people. It's in a county which is just a little bit smaller than the state of Connecticut. The total number of people that live in this county are like 505 people. So you know when you've got a bunch of people running around, they've set up their own court system, they've set up their own make-believe town, and they're on their own ego trips. Absolutely, these people in Jordan were not comfortable with them, and you know they were arming themselves. They're a threat to the community.
 
 [01:52:55] Art Bell:  
 Caller,
@@ -1743,7 +1743,7 @@ Destroyed Red Beckman's house.
 I'm sure there would have been interest, cross interest. Yes,
 
 [02:01:51] Caller 13 (Frank):  
-Where he had not paid the taxes, and he had proof that the taxes were not due to him on his property because they're illegal taxes. Now the Freemen went and tried to bounce checks. That's illegal. Somebody's got to be. If I go to a bar and ask for a beer, they want a dollar for the beer. if I don't give them a dollar, I'm in trouble.
+Where he had not paid the taxes, and he had proof that the taxes were not due to him on his property because they're illegal taxes. Now the Freemen went and tried to bounce checks. That's illegal. Somebody's got to be. If I go to a bar and ask for a beer, they want a dollar for the beer. If I don't give them a dollar, I'm in trouble.
 
 [02:02:17] Art Bell:  
 Or if you take a service or a product,
@@ -1937,7 +1937,7 @@ On film, their leader has stated they are authorized to shoot anyone who resists
 Yes, I don't, I don't, I don't agree with that either. You don't, as far as bad checks go, that's wrong.
 
 [02:14:55] Art Bell:  
-Uh huh. All right. Well, thank you very much for the call. It is interesting to me, again, and I'll say this again, that most of the calls that tend toward wanting to support the freemen, one way or the other, like this caller said, was looks to me like another Waco. These calls come from elsewhere. The calls that come from Montana are not in support of them at all. They're in support of the FBI being there. Now, why do you suppose that would be? Well, I've got an answer. It's because there is a lot of anti-government sentiment out there, more than you can imagine, and it's frustrated. And with regard to this particular incident, I believe it is misinformed. and it's just coming forth as it usually does. Whoosh! The government's doing this; they're automatically wrong. They're automatically baby killers. There's going to be another slaughter. It's the government doing another slaughter, just like they did at Waco. West of the Rockies, you're on the air. Hello.
+Uh huh. All right. Well, thank you very much for the call. It is interesting to me, again, and I'll say this again, that most of the calls that tend toward wanting to support the freemen, one way or the other, like this caller said, was looks to me like another Waco. These calls come from elsewhere. The calls that come from Montana are not in support of them at all. They're in support of the FBI being there. Now, why do you suppose that would be? Well, I've got an answer. It's because there is a lot of anti-government sentiment out there, more than you can imagine, and it's frustrated. And with regard to this particular incident, I believe it is misinformed. And it's just coming forth as it usually does. Whoosh! The government's doing this; they're automatically wrong. They're automatically baby killers. There's going to be another slaughter. It's the government doing another slaughter, just like they did at Waco. West of the Rockies, you're on the air. Hello.
 
 [02:16:05] Caller 16:  
 Hi, Art. How are you?
@@ -2326,7 +2326,7 @@ Well, that is yet to be officially determined. I guess they are charged.
 Well, that's what I think they are.
 
 [02:39:53] Art Bell:  
-And by the way, to answer a question for an earlier caller, there are two apparently two men still inside that have warrants for their arrest. and there were three men arrested originally. The third, well, I don't need to name him, but there are two men still in there that have warrants out.
+And by the way, to answer a question for an earlier caller, there are two apparently two men still inside that have warrants for their arrest. And there were three men arrested originally. The third, well, I don't need to name him, but there are two men still in there that have warrants out.
 
 [02:40:14] Caller 22:  
 Can I ask you another question?

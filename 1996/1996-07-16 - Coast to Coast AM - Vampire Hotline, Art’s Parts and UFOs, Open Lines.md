@@ -130,7 +130,7 @@ I've been listening to your show, and you have some people out there that know a
 Okay.
 
 [00:35:39] Caller 3 (Steve):  
-Me and my friend were at the grocery store, so I know this wasn't something that I just saw. we're sitting there. My girlfriend was in the grocery store, and we're way down in the parking lot, and there was this crow I noticed on top of a grocery store.
+Me and my friend were at the grocery store, so I know this wasn't something that I just saw. We're sitting there. My girlfriend was in the grocery store, and we're way down in the parking lot, and there was this crow I noticed on top of a grocery store.
 
 [00:35:52] Art Bell:  
 Oh yes.
@@ -190,7 +190,7 @@ Oh, hi, Art. This is Bonnie from Clearlake, California.
 Well, well, well.
 
 [00:37:14] Caller 4 (Bonnie):  
-Well, well. last night, I don't know if you heard. I heard that a 41-year-old heir to the Rothschild fortune killed himself in France. And
+Well, well. Last night, I don't know if you heard. I heard that a 41-year-old heir to the Rothschild fortune killed himself in France. And
 
 [00:37:26] Art Bell:  
 Oh no!
@@ -643,7 +643,7 @@ Ah, being a Christian as I have been my whole life. Nah,
 Nah, nah, nah. He says he's lost his soul and he's not concerned. He's lost his soul and he's not concerned. Did you hear that?
 
 [01:06:35] Art Bell:  
-I love this thing. Why do I like this? It's an old Pat Boone song. It takes me back to my childhood. Anyway, check this out, folks, and now I'm going to need your help. Yes, I do have another claiming to be vampire online here. I'm only open a vampire only line 702-727-1222, vampires only, and then I want to hear from Nashville because Dear Art, did you hear about the alien in the Nashville area? Apparently, a man heard some commotion outside his house, and when he went outside, what he saw what he guessed was an alien. It ripped up his porch and bit his dog. The man appeared on the local news here in Nashville and declared he would take a lie detector test if necessary. I tell you more, but I've been catching the tail end of the news reports and I can't find it in the paper. Someone in Nashville will have heard about it. What about it, Nashville? what's going on? Ripped up his porch, bit his dog. So east of the Rockies, if anybody can help us with this story, we'll follow up. So the east of the Rockies line is 1-800-825-5033, 1-800-825-5033. And now to my vampire line, you're on the air. Hello, Hello.
+I love this thing. Why do I like this? It's an old Pat Boone song. It takes me back to my childhood. Anyway, check this out, folks, and now I'm going to need your help. Yes, I do have another claiming to be vampire online here. I'm only open a vampire only line 702-727-1222, vampires only, and then I want to hear from Nashville because Dear Art, did you hear about the alien in the Nashville area? Apparently, a man heard some commotion outside his house, and when he went outside, what he saw what he guessed was an alien. It ripped up his porch and bit his dog. The man appeared on the local news here in Nashville and declared he would take a lie detector test if necessary. I tell you more, but I've been catching the tail end of the news reports and I can't find it in the paper. Someone in Nashville will have heard about it. What about it, Nashville? What's going on? Ripped up his porch, bit his dog. So east of the Rockies, if anybody can help us with this story, we'll follow up. So the east of the Rockies line is 1-800-825-5033, 1-800-825-5033. And now to my vampire line, you're on the air. Hello, Hello.
 
 [01:08:17] Caller 12:  
 I can give you several bits of proof. I tell you the industry that I'm in right now. I'm in the telemarketing industry, and I touch base with somewhat vampire-like, actually, hundreds of people every day. Bob Keats, who's a well-known author, is a personal friend of mine.
@@ -1252,7 +1252,7 @@ Are you then compelled?
 Yes, you are. You, like I said, you have no choice. You become addicted, and you have to feed it.
 
 [01:36:20] Art Bell:  
-That's odd. I appreciate your call. Thank you. All right, there is another one. You know, I've been there. Have been novels written, and Rice writes them. we will do this subject on Dreamland coming up this Sunday. I am I am never disappointed in this audience, I mean, if you stick with it long enough, you're going to get the real thing. I mean, if there is really such a thing as vampires, and whether there is or not, it seems like an awful lot of people believe there that there is, and that they are such a thing. Isn't that something? East of the Rockies, you're on the air. Hello.
+That's odd. I appreciate your call. Thank you. All right, there is another one. You know, I've been there. Have been novels written, and Rice writes them. We will do this subject on Dreamland coming up this Sunday. I am I am never disappointed in this audience, I mean, if you stick with it long enough, you're going to get the real thing. I mean, if there is really such a thing as vampires, and whether there is or not, it seems like an awful lot of people believe there that there is, and that they are such a thing. Isn't that something? East of the Rockies, you're on the air. Hello.
 
 [01:37:08] Caller 17 (Steve):  
 Hello, Art Bell.
@@ -1390,7 +1390,7 @@ To another man. Yes. You were angry. Mm-hmm. And this man offered you what?
 A chance for revenge and immortality. And I was willing to surrender my soul for it.
 
 [01:40:11] Art Bell:  
-Revenge and immortality. revenge in what form?
+Revenge and immortality. Revenge in what form?
 
 [01:40:16] Caller 18 (Peter):  
 I took them both.
@@ -2002,7 +2002,7 @@ Well, one of the reasons that I opened this line was I wanted to find out if it 
 Yeah, it's real.
 
 [02:03:30] Art Bell:  
-That's what I thought. I really did think it was real. I mean, I started out with this fax, the internet business, but I really am coming to believe this is real. I thank you for the call, Art vampires are not evil in the sense that Claudia is. They are simply a product of their nature. They do consume blood, however, they do not need it nearly as much as is commonly believed. After they are embraced, which is the word used to describe when a human is taken and transformed into a vampire, they need to replace the blood which was taken from them in the process almost immediately. However, after that, they only need, in caps, to feed every few days, and as months and years pass, they must feed less and less. The blood does not get digested and ejected as food does; it becomes transformed into vampire tissue and begins to harden and strengthen the organs. Eventually, the entire body will have been transformed, and blood is no longer necessary. I do not know any individuals who have achieved it. Typically, in modern times, vampires mostly feed off the willing. They lure a following and feed off of them in small amounts to quench their thirst. However, there are vampires who are evil in nature and do enjoy the hunt. They are very good at the game, have learned methods of avoiding authorities. Vampires cannot get AIDS; they're not human any longer. they cannot fall ill from disease, any disease that would afflict man, and can only be killed through unique means. The only illness I've ever known to afflict a vampire is through a type of magic that hinders the flow of energy that night gives them. West of the Rockies, you're on the air. Hello.
+That's what I thought. I really did think it was real. I mean, I started out with this fax, the internet business, but I really am coming to believe this is real. I thank you for the call, Art vampires are not evil in the sense that Claudia is. They are simply a product of their nature. They do consume blood, however, they do not need it nearly as much as is commonly believed. After they are embraced, which is the word used to describe when a human is taken and transformed into a vampire, they need to replace the blood which was taken from them in the process almost immediately. However, after that, they only need, in caps, to feed every few days, and as months and years pass, they must feed less and less. The blood does not get digested and ejected as food does; it becomes transformed into vampire tissue and begins to harden and strengthen the organs. Eventually, the entire body will have been transformed, and blood is no longer necessary. I do not know any individuals who have achieved it. Typically, in modern times, vampires mostly feed off the willing. They lure a following and feed off of them in small amounts to quench their thirst. However, there are vampires who are evil in nature and do enjoy the hunt. They are very good at the game, have learned methods of avoiding authorities. Vampires cannot get AIDS; they're not human any longer. They cannot fall ill from disease, any disease that would afflict man, and can only be killed through unique means. The only illness I've ever known to afflict a vampire is through a type of magic that hinders the flow of energy that night gives them. West of the Rockies, you're on the air. Hello.
 
 [02:05:44] Caller 25 (Stewart):  
 Well, Glorievsky, I got through with you. Art, my name's Stewart. I'm in Oakland, KSFO country. Yes, sir. Yeah, I'd like to see what I can do to help put the vampirism thing into a wider perspective, a wider context. Sure, I'm. I am biased. I'm a. I'm an Anne Rice fan. And if you had a gift so so precious, half the world would want to kill you, destroy you. The other half would would would give anything to have it. And yeah, give anything to have it. I got to calm my heart here for a second. Yes. Would you Would you want that Would you want that to be common knowledge? I mean. No.
@@ -2092,7 +2092,7 @@ Well, you know, I don't think any of them have said good. If I've divined anythi
 That said that it's not evil,
 
 [02:10:15] Art Bell:  
-Though. Well, yeah, they said what there is no good and evil. so I'm not sure that would set up to be a debate. I thought it was a good answer. Really, there is no good and evil. Once you've moved across that threshold, there is just what you do. No good, no evil. They just do it. Did that make sense to you?
+Though. Well, yeah, they said what there is no good and evil. So I'm not sure that would set up to be a debate. I thought it was a good answer. Really, there is no good and evil. Once you've moved across that threshold, there is just what you do. No good, no evil. They just do it. Did that make sense to you?
 
 [02:10:38] Caller 27:  
 Yeah, it made sense.
@@ -2254,7 +2254,7 @@ Well, maybe it might be a minor psychosis or something. I don't know, but it did
 Yes,
 
 [02:17:38] Caller 29 (Rex):  
-you know, it's just you don't you don't get that sound that this person is savvy for being alive at least over a hundred years or something. You know what I mean? They're like stumbling with their words, like that last caller. He couldn't even pronounce Nasratu. You know, he said Nasdarafu.
+You know, it's just you don't you don't get that sound that this person is savvy for being alive at least over a hundred years or something. You know what I mean? They're like stumbling with their words, like that last caller. He couldn't even pronounce Nasratu. You know, he said Nasdarafu.
 
 [02:17:51] Art Bell:  
 Well, yes, I know, but what's to suggest that ignorance or even a lack of the ability to spell or read does not survive the ages? I'm sure that it does.
@@ -2392,7 +2392,7 @@ What do you mean?
 Well,
 
 [02:20:18] Art Bell:  
-you mean it dies and then regenerates, or it regenerates?
+You mean it dies and then regenerates, or it regenerates?
 
 [02:20:23] Caller 30 (Job):  
 It's a mathematical process. See, the body goes out of a balance.
@@ -2443,7 +2443,7 @@ I was a babe.
 You were a baby,
 
 [02:21:03] Caller 30 (Job):  
-yeah.
+Yeah.
 
 [02:21:08] Art Bell:  
 Boy, talk about something the social service agencies would. Anyway, so you're now how old?
@@ -2596,7 +2596,7 @@ Oh.
 Yeah, I've decided that I'm. called a while ago, and I was I was born in England, and I was shot on a ship, and they did like some weird voodoo stuff on me, and I guess I'm a vampire, but I'm actually I'd like to give your
 
 [02:25:33] Art Bell:  
-you sound a little young.
+You sound a little young.
 
 [02:25:35] Caller 34 (Chris):  
 Yeah, I'm nineteen.
@@ -2605,7 +2605,7 @@ Yeah, I'm nineteen.
 Nineteen
 
 [02:25:36] Caller 34 (Chris):  
-chronologically.
+Chronologically.
 
 [02:25:38] Art Bell:  
 Oh well, in every way, you sound to be nineteen.
@@ -2620,7 +2620,7 @@ What do you mean?
 Well, if you, if you talk like you did in the 1750s, nobody will think you're a normal person. Oh,
 
 [02:26:14] Art Bell:  
-oh! I see. So you're addressing the guy who called up and said that he just didn't buy the way people were were talking.
+Oh! I see. So you're addressing the guy who called up and said that he just didn't buy the way people were were talking.
 
 [02:26:21] Caller 34 (Chris):  
 Yeah.
@@ -2794,7 +2794,7 @@ Yeah, wouldn't need to sound like that.
 Well, no,
 
 [02:37:59] Caller 37:  
-but they would sound rather different.
+But they would sound rather different.
 
 [02:38:00] Art Bell:  
 Cultured, educated, with great wisdom that comes with great age.
@@ -2827,7 +2827,7 @@ Lay it on us, sir. Say it. Say it. Say it.
 But in any case, these guys also identified themselves as knight as Templars, Templar knight, and and
 
 [02:39:09] Art Bell:  
-oh my,
+Oh my,
 
 [02:39:09] Caller 37:  
 and each of the clansmen were wearing on their robes the insignia. I believe it designates thirty second or thirty third degree Freemason.

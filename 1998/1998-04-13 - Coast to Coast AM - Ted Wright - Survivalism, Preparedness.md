@@ -2261,7 +2261,7 @@ Well, how do you know that?
 is right, and that's a hypersphere. So 89. If you take the
 
 [02:23:44] Art Bell:  
-well, here's a question for you, though. You say we've been transmitting for 89 years, and so it's out 89 light years. That I understand.
+Well, here's a question for you, though. You say we've been transmitting for 89 years, and so it's out 89 light years. That I understand.
 
 [02:23:52] Caller 21:  
 In every direction.
@@ -2285,7 +2285,7 @@ So you're saying we're idiots?
 Basically. So far. I mean,
 
 [02:24:15] Art Bell:  
-what happens? So then then I must be a real idiot, and you are too, because here you are helping to modulate more signals to the bad guys. Right
+What happens? So then then I must be a real idiot, and you are too, because here you are helping to modulate more signals to the bad guys. Right
 
 [02:24:23] Caller 21:  
 now. Well, well, if you listen to what I'm going to say.
@@ -2537,7 +2537,7 @@ And then, and then of course, you know, if you have properly prepared yourself, 
 Art,
 
 [02:31:53] Art Bell:  
-but I recommend that you do not go in and tell them they're broadcasting trash as a way to get a job.
+But I recommend that you do not go in and tell them they're broadcasting trash as a way to get a job.
 
 [02:31:58] Caller 22 (Nathaniel):  
 Art Bell.
@@ -3878,10 +3878,10 @@ Anyway, I thought I haven't listened to you for a long time, unfortunately, but 
 Well, if something is being reported,
 
 [03:19:39] Caller 42 (Curtis):  
-yes. Well, but I think that our Creator. If we go out there, maybe after the show tonight, possibly, if you want, if you'd allow, just look up in the sky, everybody. Just thank God for our life and ask for help, and I think that He'll hear us. But
+Yes. Well, but I think that our Creator. If we go out there, maybe after the show tonight, possibly, if you want, if you'd allow, just look up in the sky, everybody. Just thank God for our life and ask for help, and I think that He'll hear us. But
 
 [03:19:57] Art Bell:  
-no, you know what? I don't think you have to go outside to do that because I don't think the roof gets in the way of that kind. It
+No, you know what? I don't think you have to go outside to do that because I don't think the roof gets in the way of that kind. It
 
 [03:20:02] Caller 42 (Curtis):  
 doesn't at all. You're right, but it just looking at the sky just makes that much more because that's where He is, way up there. You look up there, and it's like amazing to see the stars.

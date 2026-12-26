@@ -1162,7 +1162,7 @@ Please.
 Right.
 
 [01:42:58] Ronald Klatz:  
-we'll send them a package of information. It's worth about twenty five dollars if they were to buy the material individually and it includes our magazines, it includes newsletters from the academy. We have a yearbook of activities of the academy, lists doctors who are practicing this medicine, clinics that are are providing this medicine, and even a physician's desk reference in this package. You know, which lists all the different drugs and the nutrients and the therapies that are available that have anti aging effects. Right now, I only have enough packages for the first probably thousand callers. Okay, five hundred to a thousand. I know there's at least five hundred. I think there may be enough for a thousand callers. So you should give that number a call.
+We'll send them a package of information. It's worth about twenty five dollars if they were to buy the material individually and it includes our magazines, it includes newsletters from the academy. We have a yearbook of activities of the academy, lists doctors who are practicing this medicine, clinics that are are providing this medicine, and even a physician's desk reference in this package. You know, which lists all the different drugs and the nutrients and the therapies that are available that have anti aging effects. Right now, I only have enough packages for the first probably thousand callers. Okay, five hundred to a thousand. I know there's at least five hundred. I think there may be enough for a thousand callers. So you should give that number a call.
 
 [01:43:46] Art Bell:  
 You said it's worth twenty-five. What are you charging?
@@ -1681,7 +1681,7 @@ Vernon.
 Yes?
 
 [02:16:52] Ronald Klatz:  
-yeah. I think it's a. I think this is a good point to maybe address the importance of the of the institutions, the educational institutions picking up the ball and starting to address some of these issues. Because you're absolutely right, the technology is is already upon us.
+Yeah. I think it's a. I think this is a good point to maybe address the importance of the of the institutions, the educational institutions picking up the ball and starting to address some of these issues. Because you're absolutely right, the technology is is already upon us.
 
 [02:17:14] Vernon A. Howard:  
 Exactly.
@@ -1756,7 +1756,7 @@ It's simple for a doctor. A doctor takes an oath to extend life and the quality 
 Well, I have a bit of a reservation about the idea of a hundred years of youth. If if what Dr. Klatz was referring to earlier as as practical immortality, meaning somewhere in the vicinity of one hundred twenty, one hundred fifty years,
 
 [02:28:52] Art Bell:  
-sure.
+Sure.
 
 [02:28:53] Vernon A. Howard:  
 I think what this means, practically speaking, is is not perpetual youth. I think I'm not disagreeing here directly with Dr. Klatz. I'm sounding a signal against youth worship, a kind of ageism, because in effect, whatever the extended span, the successive phases of life-youth, middle, and old age-will all be greatly protracted. And I think these are very different phases. Otherwise, I agree with Dr. Klatz entirely that people's careers will be vastly different from what they are now, and people's expectations. And we may not rush at life with such desperation in order to grab the gusto before we, here, here, you know, cash out. But I still do think that old age is going to be real, and that people will eventually die.

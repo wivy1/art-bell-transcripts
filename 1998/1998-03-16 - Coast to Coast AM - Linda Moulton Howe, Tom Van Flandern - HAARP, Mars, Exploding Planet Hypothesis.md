@@ -1377,7 +1377,7 @@ Hi there.
 I had some questions for your guest, but
 
 [02:45:45] Art Bell:  
-well, too late for that, obviously.
+Well, too late for that, obviously.
 
 [02:45:47] Caller 8 (Dale):  
 I also have some questions for you.
@@ -1407,7 +1407,7 @@ When I started, sir, I had one.
 Oh yeah,
 
 [02:46:15] Art Bell:  
-one.
+One.
 
 [02:46:16] Caller 8 (Dale):  
 Where'd you start at?
@@ -1440,7 +1440,7 @@ Great. I have some kind of questions I could get your opinion on about the subje
 Right,
 
 [02:47:14] Caller 8 (Dale):  
-and I want to know the truth. I am basically a conservative Christian, and from my point of view, I don't really think the existence of life elsewhere would preclude the existence of God. It doesn't really disturb me greatly.
+And I want to know the truth. I am basically a conservative Christian, and from my point of view, I don't really think the existence of life elsewhere would preclude the existence of God. It doesn't really disturb me greatly.
 
 [02:47:31] Art Bell:  
 I would agree with you, and for me, it certainly would not. It would not preclude the existence of God. It would not disturb me. But I'm telling you, I'm telling you, just as I told Dr. Van Flandern, I get thousands of pieces of mail with a show this big. You can imagine, email, snail mail, faxes-you name it. 20% of them, sir, think I'm the devil's toe jam. Devil's toe jam.
@@ -1608,10 +1608,10 @@ Right, one of those little organisms.
 Not not not so little, maybe. I mean, you said it was the size of a basketball.
 
 [02:53:52] Caller 9:  
-right, and that's fairly large, but I'll give you some interesting numbers. In every square mile on the whole Earth,
+Right, and that's fairly large, but I'll give you some interesting numbers. In every square mile on the whole Earth,
 
 [02:54:02] Art Bell:  
-yes,
+Yes,
 
 [02:54:02] Caller 9:  
 including the oceans, Pahrump, Woodside, Manitoba, there will be 100 meteorites that have fallen.
@@ -1731,7 +1731,7 @@ Okay.
 I saw the CBS interview,
 
 [02:58:24] Art Bell:  
-right,
+Right,
 
 [02:58:25] Caller 11 (Carl):  
 and then you know I believed her, and she was so credible. Then today they come out with all these letters that she has written to him, and all this correspondence after the fact.
@@ -1743,7 +1743,7 @@ Yeah, and you know what else?
 And the book,
 
 [02:58:40] Art Bell:  
-the book, the book deal.
+The book, the book deal.
 
 [02:58:41] Caller 11 (Carl):  
 The book,
@@ -1752,7 +1752,7 @@ The book,
 the three hundred thousand dollars. The book, three hundred thousand dollars book deal is what I've heard. I don't know if that's true or not, but
 
 [02:58:47] Caller 11 (Carl):  
-well, I still can't believe Monica hasn't taken the five mil yet.
+Well, I still can't believe Monica hasn't taken the five mil yet.
 
 [02:58:50] Art Bell:  
 If it's, I know, me too. I mean, she's saying she needs a you know legal fund and all of that. She could have it. She could have it. Boom, just like that.
@@ -1932,7 +1932,7 @@ Sure.
 How can anybody be certain of the beginning of the universe? Just based on the technology and well,
 
 [03:06:03] Art Bell:  
-actually, yeah, but he isn't sure of the beginning. He said that he said nobody knows how it all began. He thinks the Big Bang theory is so much dog poop.
+Actually, yeah, but he isn't sure of the beginning. He said that he said nobody knows how it all began. He thinks the Big Bang theory is so much dog poop.
 
 [03:06:14] Caller 12:  
 Well, that's my whole point. I mean, if he, you know, he puts no credibility in the Big Bang theory.
@@ -1986,7 +1986,7 @@ Yes,
 I've got the paperwork. My contacts in Puerto Rico sent me some paper clippings today, and also quite an extensive letter. And apparently, they've already sent up two of the eleven rockets. Also, in conjunction with this, and in the same town from which the rockets were fired, there was another chupacabra attack. On
 
 [03:07:38] Art Bell:  
-yeah, I'm hearing chupacabras are back.
+Yeah, I'm hearing chupacabras are back.
 
 [03:07:41] Caller 13 (Sandy):  
 Attack.
@@ -1995,7 +1995,7 @@ Attack.
 I know. I've had several faxes, and
 
 [03:07:46] Caller 13 (Sandy):  
-oh,
+Oh,
 
 [03:07:46] Art Bell:  
 I've been sort of trying to get enough of them to be sure that I've got something going here. But I am hearing that the chupacabra stories are are coming out again.
@@ -2052,7 +2052,7 @@ How many is it? I, I really am not sure myself. It may be coming up on four, fiv
 It just seems to me, though, that they're kind of jumping on the bandwagon, fabricating stories to make money. And
 
 [03:10:38] Art Bell:  
-well, how old are you?
+Well, how old are you?
 
 [03:10:40] Caller 14 (Rick):  
 How old am I?
@@ -2151,7 +2151,7 @@ right?
 Yes,
 
 [03:13:27] Caller 15 (Anne):  
-that would be interesting.
+That would be interesting.
 
 [03:13:29] Art Bell:  
 Well, it would be, and I should do that. I actually should do that. I wonder if the good doctor would be interested in a debate. Anyway, that's what the next few days look like.
@@ -2175,7 +2175,7 @@ Thanks for taking my call. One of my theories on you know when you kind of got c
 Well, well, you're you're right. Okay,
 
 [03:14:04] Caller 16:  
-yes. Like you know, if you take, you know, water is made out of two types of gases that are not liquid, and there is no water before those two liquids merge. There is nothing. There is no water, but as soon as those two gases merge, there is something that's been created that was never there in the first place. Water. Okay. And maybe that could.
+Yes. Like you know, if you take, you know, water is made out of two types of gases that are not liquid, and there is no water before those two liquids merge. There is nothing. There is no water, but as soon as those two gases merge, there is something that's been created that was never there in the first place. Water. Okay. And maybe that could.
 
 [03:14:29] Art Bell:  
 But where did they come from?
@@ -2211,7 +2211,7 @@ That's true.
 Yeah,
 
 [03:16:03] Caller 16:  
-it's a beautiful thing.
+It's a beautiful thing.
 
 [03:16:04] Art Bell:  
 It is, and it will give you a very large headache if you think about this sort of thing too long.
@@ -2361,7 +2361,7 @@ Well, that was not for us to find. The face on Mars, if you listen to what the d
 Well, it just. I mean, it seems to me that if if we are descendants, why didn't we? Why haven't we left anything here for us to find? In the sense of any artifacts, Any
 
 [03:20:00] Art Bell:  
-well, we are we are descendants, so there might not have been any artifacts. In other words, Earth may have been seeded with virtually two of each.
+Well, we are we are descendants, so there might not have been any artifacts. In other words, Earth may have been seeded with virtually two of each.
 
 [03:20:12] Caller 19 (Steve):  
 Yeah, that's very true.

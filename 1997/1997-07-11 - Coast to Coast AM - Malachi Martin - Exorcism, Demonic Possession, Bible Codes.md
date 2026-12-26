@@ -2681,7 +2681,7 @@ I will indeed. The address to write to me is 217 East 66th Street, 217 East 66th
 Well, Father, it has been a pleasure,
 
 [03:09:39] Malachi Martin:  
-and it's been more than a pleasure. It's been an honor, and I want to thank you so much.
+And it's been more than a pleasure. It's been an honor, and I want to thank you so much.
 
 [03:09:43] Art Bell:  
 Particularly, particularly an interesting program into all kinds of areas that we haven't been into before. I know,

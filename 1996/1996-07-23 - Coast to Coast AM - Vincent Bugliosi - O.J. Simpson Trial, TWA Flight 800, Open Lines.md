@@ -46,7 +46,7 @@ Yeah. Not only do I believe it, not only do I allege it, but anyone who reads th
 But the main reason why this case was lost was the unbelievable incompetence of the prosecution in this case. And you have to realize, Art. I think you know my background. I'm very pro-prosecution. No one in this country was more supportive of these prosecutors than I was throughout the entire case. I mean, I even sent them a telegram on the morning of their summation, trying to pump them up. But I had a an option here: either not do the book, and actually I was talked into doing it by my editor, and I'm happy now that he did, or write the book and be candid. And this is a very serious charge that I'm making against the prosecution in this case. But I support it in spades. There's just just no question about it.
 
 [00:05:50] Art Bell:  
-Unbelievably incompetent. I sat there and watched every moment of the trial. Lost a lot of sleep over it. I presume you pretty much did as much as you could. The same thing. Yeah. you sit there, sort of beating your fist against the wall about half?
+Unbelievably incompetent. I sat there and watched every moment of the trial. Lost a lot of sleep over it. I presume you pretty much did as much as you could. The same thing. Yeah. You sit there, sort of beating your fist against the wall about half?
 
 [00:06:02] Vincent Bugliosi:  
 Well, you know, I also got on radio and TV. I kept it to a minimum, but I got on radio and TV and said many of the things that I'm saying in the book now. So this is not Monday Morning Quarterback, but I get on radio and television and say they've got to offer some of this evidence, this very, very incriminating evidence. It was a conventional type of evidence that lay people-you don't even have to be very bright-lay people have been consistently basing verdicts of guilty on for the past two centuries. It's a type of evidence that is automatically associated, even by people of rather low intelligence, with guilt. DNA is very good evidence. Don't get me wrong, and I'm not criticizing the prosecution for presenting DNA evidence in this case. But DNA is very complex, very difficult to understand. It was almost alien to this jury, but evidence like Simpson taking off when he was being charged with these murders, and their finding in his possession a gun, a passport, a cheap disguise, several fresh changes of underclothing, and and and Cowlings as a driver, $8,750 in cash on him, which he proceeds to tell the police that Simpson had given him inside the Bronco. That type is automatically associated by lay people with guilt. Yet it was not offered to this jury. The jury never saw that evidence.
@@ -514,7 +514,7 @@ Well, if anyone gets out, obviously it should be Leslie for the simple reason th
 Yeah, there's punishment.
 
 [01:04:20] Vincent Bugliosi:  
-Yeah, there's two other reasons. One one is punishment, and when we talk about punishment, we're talking about justice. I mean, people say justice is fine, but retribution is bad. You know, that's prehistoric or whatever it is. But how can you have justice without retribution? justice is just a euphemistic way of saying retribution and punishment. There's another reason why we put people behind bars, and part of the main reason it's deterrence-to set an example.
+Yeah, there's two other reasons. One one is punishment, and when we talk about punishment, we're talking about justice. I mean, people say justice is fine, but retribution is bad. You know, that's prehistoric or whatever it is. But how can you have justice without retribution? Justice is just a euphemistic way of saying retribution and punishment. There's another reason why we put people behind bars, and part of the main reason it's deterrence-to set an example.
 
 [01:04:44] Art Bell:  
 That's right.
@@ -747,7 +747,7 @@ Yeah, well, they do screen the calls. You can believe that.
 Oh yeah.
 
 [01:24:38] Art Bell:  
-No, it's a well made point, ma'am. Thank you very much. Let me think about that a little bit. Let's all think about that a little bit. If one of our intelligence agencies had received a written threat prior the just prior to the downing of this aircraft that said this could have been or could be Air Force One or may be Air Force One unless the following would such a threat be relayed to the general public? I would like to think that we have an open government that would would would tell us about such a thing, but frankly I don't believe that, and I'm not altogether sure that they should tell us about such a threat. Backed up with the obvious reality of the downing of Flight 800, if it was brought down by a missile, you can be damn sure there is more missiles. We injected, good proper word, a lot of missiles into Afghanistan, a lot of Stingers, which we then, in recent years, the last couple of years, we have been trying to buy back from the Mujahideen. Of course, many of these missiles, no doubt, made their way to Iran. No question about that. Now, I'm not accusing Iran of being behind the downing of Flight 800, but these missiles are definitely on the loose. they're out there, and I presume that if you've got the money, you can certainly get your hands on a missile. You've got enough money today in this world, you can buy just about anything, up to and possibly even including nuclear devices. So, to get a Stinger missile with enough money, I think is not a big problem, is it not? A wonderful world we live in today.
+No, it's a well made point, ma'am. Thank you very much. Let me think about that a little bit. Let's all think about that a little bit. If one of our intelligence agencies had received a written threat prior the just prior to the downing of this aircraft that said this could have been or could be Air Force One or may be Air Force One unless the following would such a threat be relayed to the general public? I would like to think that we have an open government that would would would tell us about such a thing, but frankly I don't believe that, and I'm not altogether sure that they should tell us about such a threat. Backed up with the obvious reality of the downing of Flight 800, if it was brought down by a missile, you can be damn sure there is more missiles. We injected, good proper word, a lot of missiles into Afghanistan, a lot of Stingers, which we then, in recent years, the last couple of years, we have been trying to buy back from the Mujahideen. Of course, many of these missiles, no doubt, made their way to Iran. No question about that. Now, I'm not accusing Iran of being behind the downing of Flight 800, but these missiles are definitely on the loose. They're out there, and I presume that if you've got the money, you can certainly get your hands on a missile. You've got enough money today in this world, you can buy just about anything, up to and possibly even including nuclear devices. So, to get a Stinger missile with enough money, I think is not a big problem, is it not? A wonderful world we live in today.
 
 [01:26:58] Unknown Speaker 2:  
 Me and you, and I think to myself. gold. She got.
@@ -1560,13 +1560,13 @@ Yeah. I've been listening to your program for a while now, and I've heard you ta
 Yes,
 
 [02:11:55] Caller 19:  
-and I was wanting to know when you received that that information or those samples. Was it not illegal the chain of chain by which the chain of people by which you received it? Was there anything illegal in the process?
+And I was wanting to know when you received that that information or those samples. Was it not illegal the chain of chain by which the chain of people by which you received it? Was there anything illegal in the process?
 
 [02:12:15] Art Bell:  
 Well, not that I'm aware of, except maybe the. It depends on what you believe about them. This man's grandfather gathered them allegedly at a crash site. So,
 
 [02:12:26] Caller 19:  
-oh, okay, I know I know what you're referencing now. I'm familiar with with the one you're referencing, but you know the song you played before went to break. I remember that song fairly well, and I believe is it not like Willie Nelson and Waylon Jennings and Johnny Cash.
+Oh, okay, I know I know what you're referencing now. I'm familiar with with the one you're referencing, but you know the song you played before went to break. I remember that song fairly well, and I believe is it not like Willie Nelson and Waylon Jennings and Johnny Cash.
 
 [02:12:47] Art Bell:  
 And
@@ -1581,25 +1581,25 @@ one more,
 maybe Cross
 
 [02:12:55] Art Bell:  
-close Kris Kristofferson.
+Close Kris Kristofferson.
 
 [02:12:58] Caller 19:  
 Okay,
 
 [02:12:59] Art Bell:  
-yes, yes, and I there was something that always caught me about that and sent chills down my spine. I just I really love that song.
+Yes, yes, and I there was something that always caught me about that and sent chills down my spine. I just I really love that song.
 
 [02:13:08] Caller 19:  
 Yeah, me me too. I can't remember the year, but I remember when I first heard it. That you know I'm not a real big country music fan, but
 
 [02:13:15] Art Bell:  
-same here.
+Same here.
 
 [02:13:16] Caller 19:  
 But
 
 [02:13:16] Art Bell:  
-you sound like you ought to be though. Where are you from?
+You sound like you ought to be though. Where are you from?
 
 [02:13:19] Caller 19:  
 I'm calling from Athens, Alabama.
@@ -1683,7 +1683,7 @@ Yes.
 And after listening to you about Claudia and the internet,
 
 [02:15:26] Art Bell:  
-yes,
+Yes,
 
 [02:15:27] Caller 20 (Alicia):  
 I haven't been sleeping.
@@ -1734,34 +1734,34 @@ Okay, then.
 See you later. That's that. That was nice. From the U.S. Virgin Islands. That reminds me of those hearing her voice. Reminds me of those commercials that they do for the Virgin Islands, and they show this beautiful native girl, and they say if you come to I think it's the Virgin I'm sure it is Virgin Islands just to or maybe it's some other islands anyway it fits her voice fits if you come just to enjoy our white beaches you're going to miss one of the best parts of coming to the islands yes indeed west of the Rockies you're on the air hello
 
 [02:16:40] Caller 21 (Lynn):  
-hi
+Hi
 
 [02:16:41] Art Bell:  
-hello
+Hello
 
 [02:16:42] Caller 21 (Lynn):  
-hi this is Lynn from Kailua Hawaii
+Hi this is Lynn from Kailua Hawaii
 
 [02:16:45] Art Bell:  
-hi Lynn how are you so we jump all the way from the Virgin Islands to the Hawaiian Islands
+Hi Lynn how are you so we jump all the way from the Virgin Islands to the Hawaiian Islands
 
 [02:16:51] Caller 21 (Lynn):  
 I know isn't this wonderful
 
 [02:16:53] Art Bell:  
-yes it is
+Yes it is
 
 [02:16:53] Caller 21 (Lynn):  
-an island thing tonight
+An island thing tonight
 
 [02:16:54] Art Bell:  
-island thing yes
+Island thing yes
 
 [02:16:55] Caller 21 (Lynn):  
-yeah well listen I've got some notes here because I've been listening to you now for about six months
+Yeah well listen I've got some notes here because I've been listening to you now for about six months
 
 [02:17:01] Art Bell:  
-oh I bet you've got notes
+Oh I bet you've got notes
 
 [02:17:03] Caller 21 (Lynn):  
 I just adore your show, but I just-they're all real quick.
@@ -1788,7 +1788,7 @@ I didn't.
 I've not heard. I mean, seven seven hundred. Yeah, seven hundred is a pretty big number. We know they got in a lot of trouble over sacking the travel office people. So
 
 [02:17:44] Caller 21 (Lynn):  
-yeah, but this sounds almost like the same kind of thing, and now they want to put those files in the hands of private citizens to be checked. So that was just something to get out there. Also, I don't have a computer myself, but I have gotten onto your web page. Uh, and—
+Yeah, but this sounds almost like the same kind of thing, and now they want to put those files in the hands of private citizens to be checked. So that was just something to get out there. Also, I don't have a computer myself, but I have gotten onto your web page. Uh, and—
 
 [02:18:01] Art Bell:  
 How do you, how—wait a minute. How do you do that without a computer?
@@ -1812,10 +1812,10 @@ Yeah, and it's wonderful. But I have a suggestion that I'd like to see.
 All right,
 
 [02:18:14] Caller 21 (Lynn):  
-and that is that when Gordon-Michael Scallion does his earthquake prediction,
+And that is that when Gordon-Michael Scallion does his earthquake prediction,
 
 [02:18:19] Art Bell:  
-yes,
+Yes,
 
 [02:18:20] Caller 21 (Lynn):  
 maybe you could come up with some kind of a chart on your web page that we could track it.
@@ -1845,7 +1845,7 @@ Right.
 And if in fact something happened and we blew up our own airplane,
 
 [02:19:01] Art Bell:  
-yes.
+Yes.
 
 [02:19:01] Caller 21 (Lynn):  
 That may be a place to look.
@@ -1941,16 +1941,16 @@ Well, that'd be a good reason not to fire something at us, wouldn't it? So you c
 Okay, but then
 
 [02:24:52] Art Bell:  
-look, the world, sir, the world is full of examples, and even Harry Browne knows this: of the weak getting killed and trampled and run over by tanks, and you know, or sent into gas chambers, and the strong fighting back and surviving.
+Look, the world, sir, the world is full of examples, and even Harry Browne knows this: of the weak getting killed and trampled and run over by tanks, and you know, or sent into gas chambers, and the strong fighting back and surviving.
 
 [02:25:12] Caller 23:  
 No, no, I realize that. But what I was going to say, to continue, I was going to say that you have to account for the time that you are spending to put it up there. If there were any countries with the intentions or even the idea of becoming a nuclear becoming in nuclear conflict with us, they would not wait for us to put up an SDI program. They would just go ahead and launch. And in all the
 
 [02:25:39] Art Bell:  
-well, they would, but we're not facing that kind of very close to hot war situation with Russia anymore. It'd be a good time to put up a shield. And you know, if what you're saying is well, Iran wouldn't wait; they'd launch quickly as soon as they heard we were going to do do it. That's not a strong enough argument, in my opinion. To look, we need a shield, and I would like a shield. And if we can build a shield, we ought to do it. Okay,
+Well, they would, but we're not facing that kind of very close to hot war situation with Russia anymore. It'd be a good time to put up a shield. And you know, if what you're saying is well, Iran wouldn't wait; they'd launch quickly as soon as they heard we were going to do do it. That's not a strong enough argument, in my opinion. To look, we need a shield, and I would like a shield. And if we can build a shield, we ought to do it. Okay,
 
 [02:26:05] Caller 23:  
-and then there's also the argument that we're not really, obviously, any better than any other nation, and for us to have the protection of a.
+And then there's also the argument that we're not really, obviously, any better than any other nation, and for us to have the protection of a.
 
 [02:26:13] Art Bell:  
 What do you mean by better than?
@@ -2016,7 +2016,7 @@ Talking about crop circles out there.
 In Nebraska?
 
 [02:29:53] Caller 24:  
-Yes, crop circles. it says here that they were laid out. They were laid out in waist-high barley, and that the plants were brittle enough that walking through them or flattening them physically would have broken them off. But the plants were flattened in a circle, were bent over at ground level without breaking and without killing the plants. And wow, they had two University of Nebraska Lincoln agriculture professors out there that told the local sheriff that weather or disease could not have caused such circles.
+Yes, crop circles. It says here that they were laid out. They were laid out in waist-high barley, and that the plants were brittle enough that walking through them or flattening them physically would have broken them off. But the plants were flattened in a circle, were bent over at ground level without breaking and without killing the plants. And wow, they had two University of Nebraska Lincoln agriculture professors out there that told the local sheriff that weather or disease could not have caused such circles.
 
 [02:30:23] Art Bell:  
 Could you, um, uh, do you, you, uh, do you have a fax machine, sir?
@@ -2079,7 +2079,7 @@ Well, where is the proof?
 Okay, I think that if you wanted to get in touch with this lady,
 
 [02:33:43] Art Bell:  
-forget the lady. I'm just asking you, what proof did she lay out, Ed?
+Forget the lady. I'm just asking you, what proof did she lay out, Ed?
 
 [02:33:47] Caller 25 (Ed):  
 Well, she in a threat to her, her husband, and father were both ended up dead. Let's put it that way.
@@ -2097,7 +2097,7 @@ But no, no, but what does she say the proof is?
 Well,
 
 [02:34:16] Art Bell:  
-she has pictures. She has pictures of a straw in the president's nose, soaking up a line, or what?
+She has pictures. She has pictures of a straw in the president's nose, soaking up a line, or what?
 
 [02:34:22] Caller 25 (Ed):  
 As as she reported, she was involved with this drug importer from in Miami, and she was disbelieving herself, and he showed her letters that he had received from George Bush, and that it was convincing enough to her.
@@ -2331,13 +2331,13 @@ it's not quite that simple.
 Well,
 
 [02:42:31] Art Bell:  
-when it comes, when it, when it comes, no, wait a minute. Now, when it comes to a nuclear device, it's not quite that simple that you walk into a city with one on your back.
+When it comes, when it, when it comes, no, wait a minute. Now, when it comes to a nuclear device, it's not quite that simple that you walk into a city with one on your back.
 
 [02:42:40] Caller 28:  
 Well, the military has already; they've already had one. They've already made one. It's, it's not.
 
 [02:42:47] Art Bell:  
-Oh, I believe our, I believe that our nation has, but other than the Russians, and I don't think they've quite achieved that level of miniaturization of nukes. No other nation in the world has. they've got much cruder nuclear devices that wouldn't go in on anybody's back, and indeed there are many missiles in China, in submarines that that China directs, in Russia.
+Oh, I believe our, I believe that our nation has, but other than the Russians, and I don't think they've quite achieved that level of miniaturization of nukes. No other nation in the world has. They've got much cruder nuclear devices that wouldn't go in on anybody's back, and indeed there are many missiles in China, in submarines that that China directs, in Russia.
 
 [02:43:15] Caller 28:  
 Well, while we are spending billions of dollars on this, all they have to do is perfect the technology, and they can slip in and get us on the ground.
@@ -2432,7 +2432,7 @@ No, I don't know why I like this song. Counting flowers on the wall that don't b
 I hope that's not true, but do I rule it out? No.
 
 [02:51:07] Art Bell:  
-This day and age, I don't rule anything out. Sit around speculating. But you know, they're the reason this is going on. I have never seen such a botched bunch of misinformation issued from irresponsible, incompetent people in my whole life. there should be some direction. The way the information flow is going tells me that nobody is directing. There is no central direction to the effort. At the very least, that indicates incompetence. There's something horribly, tragically wrong the way this is being handled. Period. No matter how it turns out, I'm beginning to get to that point. You know, the word incompetence doesn't spring easily to my mind. Mr. Bugliosi used it earlier when referring to the defense team. I'm beginning to use it now, referring to our team in Washington, such as it is. Incompetence really is the word that begins to spring to mind. at the very least, there should be a central point of information that would be reliable. But it's not there. West of the Rockies, you're on the air. Hello.
+This day and age, I don't rule anything out. Sit around speculating. But you know, they're the reason this is going on. I have never seen such a botched bunch of misinformation issued from irresponsible, incompetent people in my whole life. There should be some direction. The way the information flow is going tells me that nobody is directing. There is no central direction to the effort. At the very least, that indicates incompetence. There's something horribly, tragically wrong the way this is being handled. Period. No matter how it turns out, I'm beginning to get to that point. You know, the word incompetence doesn't spring easily to my mind. Mr. Bugliosi used it earlier when referring to the defense team. I'm beginning to use it now, referring to our team in Washington, such as it is. Incompetence really is the word that begins to spring to mind. At the very least, there should be a central point of information that would be reliable. But it's not there. West of the Rockies, you're on the air. Hello.
 
 [02:52:44] Caller 29 (Sean):  
 Hello.
@@ -2642,7 +2642,7 @@ I didn't say I believed in buying weapons. I said I believed in a good defense.
 And people that buy weapons and put all their stake in building weapons, if there's no war, they will make war.
 
 [02:58:50] Art Bell:  
-Goodbye. You know I'm just not going to put up with that. If you want to call me and have an intelligent conversation with me, which he could have had, with regard to the difference in philosophy between defense dollars as a priorities, fine, we'll do that. but don't you dare call up and tell me that my being in favor of a good defense translates to I want to have a war and I want to spend all my money on weapons because you're full of crap. First time caller line, you're on the air.
+Goodbye. You know I'm just not going to put up with that. If you want to call me and have an intelligent conversation with me, which he could have had, with regard to the difference in philosophy between defense dollars as a priorities, fine, we'll do that. But don't you dare call up and tell me that my being in favor of a good defense translates to I want to have a war and I want to spend all my money on weapons because you're full of crap. First time caller line, you're on the air.
 
 [02:59:32] Caller 31:  
 Hello.
@@ -2741,7 +2741,7 @@ All right. Try to soundtrack here.
 Okay, I sure will. My first thought on that-I heard about it later. usually get it, but I just moved, you know. And I heard about it, and believe it or not, the missile. I honestly thought of Independence Day.
 
 [03:04:38] Art Bell:  
-All right, well, that's where we'll hold it. Wasn't Independence Day, Steve. Turn the air conditioner down some more. There are, you know, I'm as I get older, I'm fairly even tempered. I try to be most of the time. But the one thing that can really get to me is people telling me what I'm saying. I refuse to put up with that. I refuse to put up with that. I will speak for myself. You callers, you speak for yourselves, and we can have fights. We can have discussions. We can do whatever you want. but I will not allow people to put words that I did not say into my mouth. Period. That's all there is to it. And I will not allow that woman or any other to translate for me my meaning when I say that the strong survive and the weak inevitably are trampled upon. I will not allow her to twist that into a meaning. I am. I want a war. I'm a war monger. I want to build weapons and go kill people. I will not allow it to be translated to that. If you want to have a discussion about a fine, if you want to try to put words in my mouth, you're going to have yourself a real tangle, you know, and you're not going to be on the air very long Because I got control of the buttons, so there you are, first time caller line. You're on the air.
+All right, well, that's where we'll hold it. Wasn't Independence Day, Steve. Turn the air conditioner down some more. There are, you know, I'm as I get older, I'm fairly even tempered. I try to be most of the time. But the one thing that can really get to me is people telling me what I'm saying. I refuse to put up with that. I refuse to put up with that. I will speak for myself. You callers, you speak for yourselves, and we can have fights. We can have discussions. We can do whatever you want. But I will not allow people to put words that I did not say into my mouth. Period. That's all there is to it. And I will not allow that woman or any other to translate for me my meaning when I say that the strong survive and the weak inevitably are trampled upon. I will not allow her to twist that into a meaning. I am. I want a war. I'm a war monger. I want to build weapons and go kill people. I will not allow it to be translated to that. If you want to have a discussion about a fine, if you want to try to put words in my mouth, you're going to have yourself a real tangle, you know, and you're not going to be on the air very long Because I got control of the buttons, so there you are, first time caller line. You're on the air.
 
 [03:06:04] Caller 33 (Steve):  
 All right, this is Steve from Selma, California.
@@ -2750,13 +2750,13 @@ All right, this is Steve from Selma, California.
 Yes, sir.
 
 [03:06:08] Caller 33 (Steve):  
-Listening to you on KMJ. I wanted to tell you Friday's show with Courtney Brown. it really had a strong influence around here because I went Saturday morning to buy the book and it was sold out everywhere. So I had to order it. But I am looking forward to getting that book. I wanted to know if after I get off of here sometime tonight, you could give me the number for ordering past shows.
+Listening to you on KMJ. I wanted to tell you Friday's show with Courtney Brown. It really had a strong influence around here because I went Saturday morning to buy the book and it was sold out everywhere. So I had to order it. But I am looking forward to getting that book. I wanted to know if after I get off of here sometime tonight, you could give me the number for ordering past shows.
 
 [03:06:34] Art Bell:  
 Okay.
 
 [03:06:35] Caller 33 (Steve):  
-And one last thing. oh yeah, the I was wondering if there was a station around here that I could listen to you before 1:00 a.m. because that's the earliest we get you.
+And one last thing. Oh yeah, the I was wondering if there was a station around here that I could listen to you before 1:00 a.m. because that's the earliest we get you.
 
 [03:06:48] Art Bell:  
 Well, I'll tell you what I would suggest, and I rarely suggest this, but very politely, we don't need another station there. We have KMJ. Give KMJ a call and ask them if they would not consider carrying the show at an earlier hour. I can tell you the surveys, the radio surveys are coming out, and we're coming up number one everywhere: Los Angeles, San Diego, the early big cities are coming in now. Dreamland number one in San Francisco, and on and on and on and on. It'll come out the same in Portland, Seattle, et cetera, et cetera, et cetera. So the ratings are there, and I suspect they're there for KMJ as well, and so if the ratings are there, and you and other people in Fresno call KMJ and request an earlier start for the show because we do begin at eleven, my guess is that KMJ would favorably consider such a thing. So be polite and just call and ask. Okay, pleasure talking to you. Thank you, my friend. Bye. Take care. Okay, Wildcard Line, you're on the air. Hello.

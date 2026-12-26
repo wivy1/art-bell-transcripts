@@ -552,7 +552,7 @@ Yeah, we're looking at it. Before our study, we did not realize how delicately b
 How close to this are we?
 
 [01:10:12] Edward A. Dames:  
-Again, my company is one year out from a final report, but I'd say we're looking at from four to six years between where the stuff really hits the fan. That means that you're going to have to start going indoors for long periods of time because of the high winds. and you know we'll have water and crop problems to boot.
+Again, my company is one year out from a final report, but I'd say we're looking at from four to six years between where the stuff really hits the fan. That means that you're going to have to start going indoors for long periods of time because of the high winds. And you know we'll have water and crop problems to boot.
 
 [01:10:35] Art Bell:  
 And what is this all related? Now you talked about babies dying, immunological changes, our immune systems weakening or being weakened, and the climate changes. Is this all being produced or done by? Is the same effect behind it somewhere?

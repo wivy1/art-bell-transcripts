@@ -1553,7 +1553,7 @@ only he can answer that.
 And only he can answer that. And the fraud is that there is therefore nothing unusual about that comet, and that's not true. I think there is something unusual about the comet. I just don't know what it is, and there's no way to get any information because if you think that the Hubble has not published many pictures of the comet, no one has since its return. We're going to have to wait and see when the amateurs begin to get good photography of it. I must say I was surprised at the small number of amateur astronomers who appear to be willing to get up early in the morning, which is when you have to go out to look at it. Now,
 
 [02:31:17] Art Bell:  
-well, they all know that it's going to be rising higher. I'm suffering. I've got a wonderful telescope here. Whitley, and I'm suffering because I have this mountain range between me and Las Vegas, and until the comet gets high enough in the sky, I'm dead in the water here.
+Well, they all know that it's going to be rising higher. I'm suffering. I've got a wonderful telescope here. Whitley, and I'm suffering because I have this mountain range between me and Las Vegas, and until the comet gets high enough in the sky, I'm dead in the water here.
 
 [02:31:27] Whitley Strieber:  
 Yeah.
@@ -1990,7 +1990,7 @@ You got—I got a couple of comments. You guys were maybe a little in the dark o
 Yes,
 
 [02:56:28] Caller 20:  
-and I thought that was kind of interesting because no one even mentions anything about that object, and it's just about as bright as the comet.
+And I thought that was kind of interesting because no one even mentions anything about that object, and it's just about as bright as the comet.
 
 [02:56:34] Art Bell:  
 Well, by the way, and for the audience, if you go up to my website, you will see a January 31st Hale-Bopp photo taken in a five-minute exposure, which appears to show Hale-Bopp all by itself. It is the latest photograph we've got. You below it, you can see all the other Hale-Bopp photos. All of that on my website right now. This latest photograph up there as well. It is `www.artbell.com`. And if you can't make it in, it's very crowded right now. If you can't make it in now, get in tomorrow and take a look. `www.artbell.com`. Back to the phones. West of the Rockies, you're on the air.
@@ -2071,7 +2071,7 @@ We're sure glad to get that report. That's a that's a hard wait, boy. I'll tell 
 You know, that's right. And when you know, when you ask if if we knew that if we only had like a couple weeks left to live,
 
 [02:59:13] Art Bell:  
-that's right.
+That's right.
 
 [02:59:14] Caller 22:  
 I would I would have to be with my family, I think.
@@ -2164,7 +2164,7 @@ And as it does so, it wobbles up and down through the plane of the of the Milky 
 Look, it's not a matter of if it's a matter of when,
 
 [03:03:50] Caller 24:  
-exactly, and he points out in fact that as we go through this cycle and the gravity disturbs that Oort cloud of comets,
+Exactly, and he points out in fact that as we go through this cycle and the gravity disturbs that Oort cloud of comets,
 
 [03:03:59] Art Bell:  
 that eventually one is going to be disturbed and head right our way. Yes, I've got it. Sorry, got a break here at the bottom of the hour. This is CBC.
@@ -2299,13 +2299,13 @@ and of course tonight we Whitley.
 Strange Universe, by the way, did
 
 [03:14:02] Caller 28 (Mitch):  
-he was on tonight?
+He was on tonight?
 
 [03:14:03] Art Bell:  
 Yeah,
 
 [03:14:04] Caller 28 (Mitch):  
-that was just what I was about to say. Yeah, they had they had a cut there with the sheriff from Ohio. What's his name? Traficant.
+That was just what I was about to say. Yeah, they had they had a cut there with the sheriff from Ohio. What's his name? Traficant.
 
 [03:14:11] Art Bell:  
 Yep, well, not sheriff. You mean the?
@@ -2464,7 +2464,7 @@ Yes, sir.
 I wanted to ask you. I know you do the things of the crazy. Maybe open a line sometime. Maybe you've done it before, but I was reading about the Immaculate Conception. Some of these women are saying that they've been gotten pregnant, and I'm just kind of wondering where they've gotten pregnant by the demon or by you know you know or divine intervention or something. But I just
 
 [03:20:03] Art Bell:  
-what what women are making that claim?
+What what women are making that claim?
 
 [03:20:07] Caller 31 (Italian Stallion):  
 Well, I read it in like this Dear Abby thing, and they're saying that two or three women have come forward and said that this is like a freak of nature. But I don't believe it.

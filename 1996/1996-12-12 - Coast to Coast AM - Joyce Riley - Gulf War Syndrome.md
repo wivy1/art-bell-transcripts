@@ -2063,7 +2063,7 @@ I wouldn't have believed you. I said it on the air. Look, if one of you guys had
 Oh yes. But three, three real quick things I think people should realize is
 
 [03:01:41] Art Bell:  
-what's that?
+What's that?
 
 [03:01:41] Caller 37 (Mike):  
 Number one, this isn't a recently passed law or anything. This has been on the books for a number of years.
@@ -2318,7 +2318,7 @@ A real downtown American. Yeah, I feel the same way. And I think if he had known
 Yeah, I hope you're right. There's a lot of brainwashing that goes on in the military, and you know, he could have feared for his himself. He could have feared, you know, had a lot of fears that overrode his honesty and integrity. But because I've seen that happen, I was in the military for nine years, and and people can be have a lot of integrity, but when they're given orders and they're told this is what you will do, and you know, they begin the fears kind of take over, and also you know, the Pentagon telling telling them in the theater of operations that they didn't shouldn't trust their equipment for
 
 [03:15:00] Art Bell:  
-yeah
+Yeah
 
 [03:15:01] Caller 41 (Vicki):  
 you know detection of chemicals and biologicals That was brand new equipment. You know that was all tested and was supposed to be such superior equipment. So why would they tell them, oh, don't trust it? It makes no sense.
@@ -2435,7 +2435,7 @@ That's true.
 Is that thing going to float? Or
 
 [03:22:51] Art Bell:  
-it is floating.
+It is floating.
 
 [03:22:53] Caller 45:  
 Oh my God. What is this? Your quickening is coming true. You need to write a book.
@@ -2510,10 +2510,10 @@ The email.
 Oh, you mean our yes, our mailing list on
 
 [03:24:57] Caller 47:  
-yeah, the list on the web page that Keith handles. Yeah, and anyway, we got I brought out something, and I've gotten a few posts back on it, and I thought it might be worthwhile tossing up in the air and seeing how many other people respond about it. And what it is is, well, I call it beating of wings. Oh
+Yeah, the list on the web page that Keith handles. Yeah, and anyway, we got I brought out something, and I've gotten a few posts back on it, and I thought it might be worthwhile tossing up in the air and seeing how many other people respond about it. And what it is is, well, I call it beating of wings. Oh
 
 [03:25:15] Art Bell:  
-yeah, I got I got a message about that.
+Yeah, I got I got a message about that.
 
 [03:25:17] Caller 47:  
 Yeah, I faxed you something.

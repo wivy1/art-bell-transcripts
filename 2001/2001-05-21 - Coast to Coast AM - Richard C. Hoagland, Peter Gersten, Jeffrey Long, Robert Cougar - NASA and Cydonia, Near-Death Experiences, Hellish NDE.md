@@ -1762,10 +1762,10 @@ There goes the final finger.
 It was like I was sucked in, like from my heart area, to the rest of my body. It was like sucked back into my body from behind my body, and I felt this that this was something that was very evil that had come against me to do something against me to get me to do something different the rest of my life. Well, from that time on,
 
 [02:29:14] Art Bell:  
-listen, sir, can you hold through the break,
+Listen, sir, can you hold through the break,
 
 [02:29:16] Caller 4 (Todd):  
-sure.
+Sure.
 
 [02:29:17] Art Bell:  
 All right. Something evil, huh? Wonder if he saw all the debauchery going on down there.
@@ -1921,19 +1921,19 @@ Ah, right.
 I'm just wondering if you can give me. See, I know absolutely nothing about solar power. If you can give me a real quick, maybe a couple resources, I've looked around the internet a little bit, and there's you know a lot of companies that sell the products and things like that. They don't tell you a lot about how to apply it to your house, whether you're trying to power your entire household or what. If you can actually give me a few references and
 
 [02:42:13] Art Bell:  
-well, generally, you buy solar panels in hundred watt individual panels, and you put them together in arrays. And you can either cause those to track the sun, or just put them at roughly the right angle to the sun, and get what you get. And then you can also put up wind generators, and all of this output goes into a battery bank of some sort. In most cases, or you can run it directly into your grid. Is that or you can you can install inverters? A lot of good companies like Trace make really make very nice, yeah. Lots of make good inverters, and you can either feed that into the grid after consulting with your power company, yeah, or you can use it to augment or completely take care of the power you use in your house.
+Well, generally, you buy solar panels in hundred watt individual panels, and you put them together in arrays. And you can either cause those to track the sun, or just put them at roughly the right angle to the sun, and get what you get. And then you can also put up wind generators, and all of this output goes into a battery bank of some sort. In most cases, or you can run it directly into your grid. Is that or you can you can install inverters? A lot of good companies like Trace make really make very nice, yeah. Lots of make good inverters, and you can either feed that into the grid after consulting with your power company, yeah, or you can use it to augment or completely take care of the power you use in your house.
 
 [02:43:11] Caller 7 (Jonathan):  
 Depending on how many solar panels you can afford, and
 
 [02:43:14] Art Bell:  
-that's right, but it's something you can begin and then slowly add to.
+That's right, but it's something you can begin and then slowly add to.
 
 [02:43:18] Caller 7 (Jonathan):  
 Okay, so I mean, it's is it completely feasible in a state like Arizona between
 
 [02:43:23] Art Bell:  
-yes
+Yes
 
 [02:43:23] Caller 7 (Jonathan):  
 a little bit of both to power your entire house?
@@ -1942,7 +1942,7 @@ a little bit of both to power your entire house?
 Yes,
 
 [02:43:26] Caller 7 (Jonathan):  
-really, because I mean, what I was thinking is, you know, at the minimum, if I can use put some solar panels up to power my AC throughout the day, you know, which probably draws the most power of anything in my house throughout the day. Living in Arizona, I mean, it's been 107 degrees already anyway.
+Really, because I mean, what I was thinking is, you know, at the minimum, if I can use put some solar panels up to power my AC throughout the day, you know, which probably draws the most power of anything in my house throughout the day. Living in Arizona, I mean, it's been 107 degrees already anyway.
 
 [02:43:42] Art Bell:  
 Right, an air conditioner in an in the areas where we live, you're going to need an awful lot of power, an awful lot of current for that. Mm-hmm. And it may or may not be a proper application. Using a swamp cooler, I think you'd get away with it.

@@ -441,13 +441,13 @@ Well, what is that term? I don't know. People call them a lot of things.
 So we're going to. So they're jumping ship. See, but the American people are going. Well, they're beginning to wake up. These the polls show these Republicans are starting to sink. The American people aren't well informed, and when the Republicans got power, boy, they were brash and bold, and now-oh,
 
 [00:48:45] Art Bell:  
-wait a minute! Which way? Wait a minute! Which way, sir? Hold it!
+Wait a minute! Which way? Wait a minute! Which way, sir? Hold it!
 
 [00:48:49] Caller 7:  
 Yeah,
 
 [00:48:49] Art Bell:  
-hold it. On the one hand, you said the polls are showing the American people are waking up. Then the next sentence you had was the American people are not well informed.
+Hold it. On the one hand, you said the polls are showing the American people are waking up. Then the next sentence you had was the American people are not well informed.
 
 [00:48:57] Caller 7:  
 I should have said the American people aren't well informed, and but now they're beginning to wake up.
@@ -489,7 +489,7 @@ I want to tell you something. You know what I heard yesterday. I heard that I ha
 Well, yes, sir. You know, but you're the only choice we got. I can I can buzz up and down the dial, and you're
 
 [00:50:23] Art Bell:  
-yeah, but I'm talking about at any time of day, brother.
+Yeah, but I'm talking about at any time of day, brother.
 
 [00:50:27] Caller 7:  
 Any time of day.
@@ -807,7 +807,7 @@ Yeah, yeah, that that'll probably work a lot better. Anyway, I'm a longtime list
 Yes,
 
 [01:04:17] Caller 10:  
-and it was a big to-do about trying to roll out a second toll-free line. Whether you could get that to work and everything, that was a lot of fun.
+And it was a big to-do about trying to roll out a second toll-free line. Whether you could get that to work and everything, that was a lot of fun.
 
 [01:04:25] Art Bell:  
 Well, it only made sense, and it did work. Thank you very much for the call. And call again. Yeah, we had one toll-free line, and because the network had its big start here in the West, because we are here in the West, right? Makes sense. The poor people in the East, as we moved east, could not get through. They were absolutely swamped. So it made sense to finally get a separate eight hundred line. And when you think about it, since we don't put people on hold, and don't screen calls, you can only answer one line at a time anyway. So aside from the basic charge, there is no difference whether I have one or ten lines here. Doesn't make any difference. You can only answer one at a time. East of the Rockies, you're on the air. Hello. Goodbye. West of the Rockies, you're on the air. Hello.
@@ -1449,7 +1449,7 @@ Well, I, I refuse to believe somebody would seriously say that.
 Oh, he's serious. He is, and he but he then he also criticizes you for your belief in UFOs, etc.
 
 [01:43:20] Art Bell:  
-Well, that's cool. I'm used to that. But if I was, if I was a doll, and you know people were sticking pins in me, you wouldn't be able to see my face for all the pins. so that's all right.
+Well, that's cool. I'm used to that. But if I was, if I was a doll, and you know people were sticking pins in me, you wouldn't be able to see my face for all the pins. So that's all right.
 
 [01:43:32] Caller 19:  
 Yeah, and then earlier you were talking about religious people who are always or something they're always pushing their morals or even standing on street corners preaching.
@@ -1473,7 +1473,7 @@ Yes.
 And I received some discrimination on that because I was in a gay rights parade, marching with some friends and a straight contingent in the parade, and one of the fathers, who was with the church there, I said, "Would you welcome gay aliens into it?" And he said, "No, we'll stick with humans."
 
 [01:45:15] Art Bell:  
-All right, thank you very much. Yeah, what happens, you know, if we find out that there are aliens here? Only they are, as a norm, homosexual. That is to say, they are of one gender and reproduce in that manner. I mean, it's entirely possible. Two questions: then, a, would we reject them and go to war immediately with them? and would we allow them to march in Earth parades?
+All right, thank you very much. Yeah, what happens, you know, if we find out that there are aliens here? Only they are, as a norm, homosexual. That is to say, they are of one gender and reproduce in that manner. I mean, it's entirely possible. Two questions: then, a, would we reject them and go to war immediately with them? And would we allow them to march in Earth parades?
 
 Yeah, I get criticized all the time, you know, because it's because I allow anybody to talk about anything here on the air, and whether that includes aliens or whatever else it is we happen to be talking about. And if you've been listening for a while now, you know it's anything on any given night. So who cares? I mean, life's too short. You know, I'm 50 years old now, and I am bound and determined to do this program the way I want to do it, which is to have it be an open forum, which is to have unscreened calls. And if some of these heroes out there who are criticizing me would would like perhaps to try for a few hours to do what it is that I do and take unscreened calls. Then, after that experience, after they have tasted the unexpected, the unexplained, sometimes the nearly intolerable, after they've tasted that, then they could bitch at me with some basis. But they don't. They hide behind their little screener TV screens. We'll be right back.
 

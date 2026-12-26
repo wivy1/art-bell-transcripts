@@ -655,7 +655,7 @@ Yes. Well, I would think that governments, the governments of the world, particu
 A little, a little. But it's going to be-we're ahead of our time. This kind of technology is just out of the closet. It's young. It'll be on the streets as soon as we can get it on the streets with as many young people as possible. That's our target group, particularly high school kids and individuals in their twenties. Our generation, we think, is a lost cause. Not totally, but we're stayed in Stuttgart. I'm your age, or thereabouts, and we don't. Old habits die hard.
 
 [01:16:34] Art Bell:  
-They do, yes, they do. so you would advise people move to colder climates, prepare, stow away food. What advice would you give?
+They do, yes, they do. So you would advise people move to colder climates, prepare, stow away food. What advice would you give?
 
 [01:16:47] Edward A. Dames:  
 Another thing is a colder climate or an isolated islands are good because islands are isolated. Generally speaking, they're isolated from a lot of traffic, hopefully.
@@ -670,7 +670,7 @@ A lot of human traffic, a lot of source of bacteria. They're geographically isol
 Yeah, I was going to say if these winds descend on the central latitudes, then there will be climate changes elsewhere as a result as as a result of that, and so areas that previously have not been able to grow food might be able to, or areas that have been arid will be wet, or what other changes will result from this?
 
 [01:17:49] Edward A. Dames:  
-Not sure. Just storms, vicious storms, and chaos. I would not take too much of a chance in trying to predict what might change and where might change. there'll be no continuity for crop growing unless you get crops into a place where they're protected and the light is maintained and controlled.
+Not sure. Just storms, vicious storms, and chaos. I would not take too much of a chance in trying to predict what might change and where might change. There'll be no continuity for crop growing unless you get crops into a place where they're protected and the light is maintained and controlled.
 
 [01:18:10] Art Bell:  
 Key phrase is chaos. Then.
@@ -1885,7 +1885,7 @@ I will look. I will. I will have him back. I will ask him all these things. I ju
 Yeah, that was interesting show.
 
 [02:32:39] Art Bell:  
-Uh huh. Thank you very much for the call. Graham Hancock also is going to be on soon. Fingerprints of the Gods, Graham Hancock. This month, can't give you date yet, but it's coming up. East of the Rockies, you're on the air. Hi. Hello. going once, going twice, gone with the wind. First time caller line, you're on the air. Hello, hello,
+Uh huh. Thank you very much for the call. Graham Hancock also is going to be on soon. Fingerprints of the Gods, Graham Hancock. This month, can't give you date yet, but it's coming up. East of the Rockies, you're on the air. Hi. Hello. Going once, going twice, gone with the wind. First time caller line, you're on the air. Hello, hello,
 
 [02:33:08] Caller 9 (Jerry):  
 Hello, hello. Can you hear me?

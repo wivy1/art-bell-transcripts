@@ -2815,7 +2815,7 @@ All right.
 Okay,
 
 [02:11:34] Art Bell:  
-you're young.
+You're young.
 
 [02:11:34] Caller 35:  
 Okay, this is the big thing here. six six six.
@@ -2842,22 +2842,22 @@ And I came up with, you know, I'm not sure if you're familiar with the actual ve
 Okay, what about it?
 
 [02:12:13] Caller 35:  
-can I read it?
+Can I read it?
 
 [02:12:13] Art Bell:  
 No,
 
 [02:12:14] Caller 35:  
-no,
+No,
 
 [02:12:15] Art Bell:  
-no.
+No.
 
 [02:12:15] Caller 35:  
 Okay,
 
 [02:12:15] Art Bell:  
-we all know it's there. Six six six, mark of the beast. We know.
+We all know it's there. Six six six, mark of the beast. We know.
 
 [02:12:18] Caller 35:  
 Okay, it's not really the actual number six six six. It's you know it states in there that you need to calculate that number. You know, you need to have. It says the word wisdom. I have yet to figure out what that could be. But anyone says you need to calculate. In other words, you need to work with it. It's not going to come up. The gentleman earlier said something about he had the number on his skin, scar on the bone, X-ray.
@@ -2884,7 +2884,7 @@ right?
 Would he allow people to quote the Bible on the air? No, no,
 
 [02:13:02] Caller 35:  
-no, he wouldn't.
+No, he wouldn't.
 
 [02:13:02] Art Bell:  
 No, he wouldn't. That's right.
@@ -3049,7 +3049,7 @@ What is it that would identify you as Antichrist to people who are listening?
 Immediately, I have no proof except for prophecies that I foresee and that I predict until my disciples. But
 
 [02:15:58] Art Bell:  
-all right. Well, then let's hear about your prophecy and predictions until your disciples come along to help out.
+All right. Well, then let's hear about your prophecy and predictions until your disciples come along to help out.
 
 [02:16:03] Caller 37:  
 Well, I currently have an organization and I have a website.
@@ -3058,7 +3058,7 @@ Well, I currently have an organization and I have a website.
 The devil has a website. Oh, you're not the devil—the Antichrist. So you have a website?
 
 [02:16:15] Caller 37:  
-indeed.
+Indeed.
 
 [02:16:17] Art Bell:  
 Well, I can't let you. If you submit the website to me, and we've already got links up to several Antichrist sites tonight on my website. By the way, I shouldn't be telling the audience. But you have an actual site of your own.
@@ -3358,7 +3358,7 @@ He thinks he's an exorcist. Catholic priest, he is an exorcist.
 He hasn't. He hasn't exorcised anything out of anybody,
 
 [02:22:59] Art Bell:  
-and he's tossed people like you out on their spiritual ears more than once. And he's still around. How about that?
+And he's tossed people like you out on their spiritual ears more than once. And he's still around. How about that?
 
 [02:23:08] Caller 39:  
 No, he hasn't.
@@ -3568,7 +3568,7 @@ Called back?
 Yeah, not as if I was presented with a, you know, some demon angel that said go back to Montana. But I was summoned back through dreams, told to leave Seattle, come back. That the next two years I was not supposed to be there. And so the Antichrist was in Seattle. Yeah, for a while, for a few years, and now I'm back in Montana, hidden in the mountains, I guess, safe here from whatever's going to take place for a while. 26 years old now, and
 
 [02:29:55] Art Bell:  
-how did you come to know that you were the one?
+How did you come to know that you were the one?
 
 [02:29:58] Caller 40:  
 Well, I don't know. When I was younger, at first, I thought, well, this just can't be it. I guess I didn't understand. See, it's only become more recently that I started to realize the way things are working, and they're just not the way you would think. Everything is kind of the opposite. Everything is backwards. We're all kind of lost here in a maze of our own making, and it's not it's not quite as gory and hellish as you'd think. It's really interesting. And
@@ -3601,7 +3601,7 @@ Why is that?
 Well,
 
 [02:30:42] Caller 40:  
-well, that's why I think I thought about just calling in tonight because
+Well, that's why I think I thought about just calling in tonight because
 
 [02:30:46] Art Bell:  
 I mean you know what our belly buttons are for right?
@@ -3682,7 +3682,7 @@ who he is.
 Yes,
 
 [02:33:27] Art Bell:  
-is it a he or she?
+Is it a he or she?
 
 [02:33:28] Caller 41:  
 It's a he.
@@ -3817,7 +3817,7 @@ Grasshoppers hopping around like it was in Vegas, but not as bad. But you know, 
 Now, all other issues aside for a second,
 
 [02:36:19] Caller 41:  
-but think about it. Gore in two thousand. That's what the signs are going to say.
+But think about it. Gore in two thousand. That's what the signs are going to say.
 
 [02:36:22] Art Bell:  
 All other issues aside,
@@ -3862,7 +3862,7 @@ And where is it? Where is it that he wants the internet? He wants it in every cl
 Well, I'm just saying. I feel like if it's all true, which you know, I pray, hope, and pray because I'm a religious Christian, you know, and I believe in Jesus Christ. And
 
 [02:37:14] Art Bell:  
-well, then, what do you think about the fact that all night long I open, I open an antichrist line, I get nothing but zillions of antichrist.
+Well, then, what do you think about the fact that all night long I open, I open an antichrist line, I get nothing but zillions of antichrist.
 
 [02:37:20] Caller 41:  
 They're all. They've all been. It's all been corrupted. Even the kids going around. It's. It's the people that have come into power have corrupted it and put in this evil seed in even these kids now, and that's just only going to increase, in my opinion. But I feel that that's who it is, and in my heart of hearts, I really feel that. And I, he's so quiet; he doesn't do anything because he's waiting.

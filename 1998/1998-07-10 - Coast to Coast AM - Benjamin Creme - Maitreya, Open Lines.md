@@ -68,7 +68,7 @@ no.
 Oh, I got a quick question for you. You know, you have your Men in Black line and
 
 [00:25:22] Art Bell:  
-yes,
+Yes,
 
 [00:25:22] Caller 1:  
 your timeline.
@@ -233,7 +233,7 @@ Yeah.
 Why do you think my reaction is not one way or the other? I simply interviewed
 
 [00:28:43] Caller 2 (Jack):  
-exactly.
+Exactly.
 
 [00:28:45] Art Bell:  
 I interviewed the guy.
@@ -248,7 +248,7 @@ You know, I listen. Did you hear the interview first of all?
 Yeah,
 
 [00:29:03] Art Bell:  
-you did. Was it clear to you that they were traitors?
+You did. Was it clear to you that they were traitors?
 
 [00:29:09] Caller 2 (Jack):  
 My point exactly.

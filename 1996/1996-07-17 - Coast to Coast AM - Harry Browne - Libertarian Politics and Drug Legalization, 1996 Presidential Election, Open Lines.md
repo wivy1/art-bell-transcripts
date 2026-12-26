@@ -268,7 +268,7 @@ Up. It's easy.
 There are so many things that we can do. It has been a tremendously cruel joke that has been played on blacks in this country by Democratic politicians, especially that have postured as friends of the black man, and yet everything that they do is designed, whether by hook or crook, or by intention, or by accident, or by ignorance, has been designed to keep the black people down in this country. Ending the war on drugs, for instance, would do so much just to restore the dignity of people in the black community who are being hassled by DEA officers, by local law enforcement. You know, a black man walks into an airport and pays cash for an airline ticket, and he's in real trouble. He's going to wind up in a detention room, searched. He's going to lose the money. He's going to have to sue the government to get it back. Why? Because any black man who's got $400 in his pocket in cash must be a drug dealer.
 
 [00:54:35] Art Bell:  
-Harry, try this one on for size. When I was young, I'm fifty-one now. There was discrimination. there was mostly segregation, and there was some animosity between the races, but there wasn't much mixture. That was one kind of discrimination. That was then. This is now. Now today in America, Harry, we seem to have a new kind of hatred, if you will, a new kind of animosity that's building and building and building to the point that there's a lot of people out there worried about race wars. It's so something has changed. It's not your grandfather's discrimination. It's something new, and it's a hatred, and it's really ugly.
+Harry, try this one on for size. When I was young, I'm fifty-one now. There was discrimination. There was mostly segregation, and there was some animosity between the races, but there wasn't much mixture. That was one kind of discrimination. That was then. This is now. Now today in America, Harry, we seem to have a new kind of hatred, if you will, a new kind of animosity that's building and building and building to the point that there's a lot of people out there worried about race wars. It's so something has changed. It's not your grandfather's discrimination. It's something new, and it's a hatred, and it's really ugly.
 
 [00:55:25] Harry Browne:  
 It's a fear that the other side is going to get control of the government and impose its way upon you, and it doesn't just apply to race relations. It applies to Gender, it applies to class of rich against poor and poor against rich. It applies to age, young versus old. What we've created in Washington is a powerful jackpot, and everybody is fighting over it. That's why we have so many lobbyists in Washington, and we've got to take away the jackpot, and that will take care of the lobbyists. But we also have to take care of take away the power of the government to impose one side's set of values on everybody, because we are all scared to death that the other side is going to get the upper hand. We're scared of homosexuals because they're going to inflict their way upon our children. Homosexuals are afraid of heterosexuals because they're afraid that they're going to their activities are going to be outlawed or in some way discriminated against through government.
@@ -316,7 +316,7 @@ All right, let's get on to a rough one: drugs. Harry, I think that I've watched 
 Well, we come back again to the fact that government doesn't work, and we can say what government ought to do, and we can say, gee, in this particular area, I think there should be a law, and we can go on and talk about all the things that we want government to do, but we have to keep coming back to the unalterable fact, which is that government doesn't work. There is a demand for drugs in this country. There has always been a demand for drugs. Correct. Government cannot stop it. Just passing a law doesn't do it. The difference is that before we had drug laws in this country, the demand was so much less than it is now because there weren't pushers on high school campuses pushing these drugs on kids, trying to create a cash cow. Because once it's illegal, there is then a component in the black market, a component in the price for evading the law, and it then becomes profitable to have pushers on high school campuses hooking kids on these drugs. Before we had drug laws, we didn't have muggers on the streets trying to support a $100 a day habit. Before we had drug laws, we did not have gangs financing their activities with drug sales and fighting over monopoly territories. We didn't have children killed in drive-by shootings. We didn't have crack babies. We didn't have overdose problems. We didn't have any of these things until the war on drugs started in the 1960s. There actually was a time in this country when there were no drug laws whatsoever, and any child could walk into a drugstore and buy heroin. Can you imagine that? Just buy it off the shelf as a pain reliever or sedative, just the way Bayer sells aspirin today. And yet, children didn't go in the stores and buy heroin, despite the unrestricted availability of drugs. There were no drug problems as we know it today. Of course, there were people who took heroin. Of course, there were people who smoked opium. If if that's what you do with opium.
 
 [01:04:15] Art Bell:  
-But that was a nation, Harry, of greater morality, greater individual responsibility, all the things libertarians talk about. That was then, and I'm sorry, Harry, but this is now, and we don't have a nation made up of those kinds of people now. formulate your answer to that. We're at the bottom of the hour. We'll be right back and you can answer it any way you want. You're listening to the Libertarian candidate for the presidency of the United States. Somebody who should be listened to. So keep your dial, as the saying goes, right where it is.
+But that was a nation, Harry, of greater morality, greater individual responsibility, all the things libertarians talk about. That was then, and I'm sorry, Harry, but this is now, and we don't have a nation made up of those kinds of people now. Formulate your answer to that. We're at the bottom of the hour. We'll be right back and you can answer it any way you want. You're listening to the Libertarian candidate for the presidency of the United States. Somebody who should be listened to. So keep your dial, as the saying goes, right where it is.
 
 [01:06:23] Art Bell:  
 My guest is Libertarian candidate Harry Browne. This is interesting stuff. Stay where you are. We will get to the phones.
@@ -742,7 +742,7 @@ The problem, though, Harry, for example, in a lot of civil wars, and were there 
 It? Well, I think part of the problem is the wrong questions are asked and the right ones are never asked. If Bob Dole should ever be on your broadcast, and I can't imagine that he would ever come on to your broadcast because you ask the right questions, and I don't think that he or Bill Clinton ever want to hear the right questions. But I hope that you would ask him when he starts waving the Tenth Amendment around, saying we've got to get back to the Tenth Amendment. Of course, he's going to stop doing that now. He's trying to move to the center, but just ask him. Well, now the Tenth Amendment says that the federal government shouldn't be involved in anything that isn't specified in the Constitution. Right. I don't see anything in the Constitution about education or healthcare. Does that mean you're going to eliminate these completely from the federal government? And if a reporter would simply ask that question, the charade would be over. But no reporter will ever ask it, and that's why people can run on the Constitution and yet have absolutely no intention of obeying it because they never make specific proposals, and nobody ever holds them to that and makes them say exactly what does this mean. Pat Buchanan has been the same thing. We got to get back to the Constitution in this country. Well, what does that mean? What what does that mean? You're going to stop the federal government from doing? Well, I'm going to stop them from breaking the Constitution. In what way? What departments? What are you going to get rid of? What what exactly are you going to do? I've made specific proposals, and and I should mention that I have a book called Why Government Doesn't Work. In that book, I lay out exactly what we're going to get rid of, how we're going to get from here to smaller government, so that you can read it, analyze it, decide for yourself whether this makes sense. And if it does, then I hope you'll support me. If it doesn't, then obviously you'll have to choose among the big government candidates.
 
 [01:45:11] Art Bell:  
-Harry, let's see what you think. Whether you have any inside info for us, George Will over the weekend on the Brinkley show said that if Bob Dole has four more weeks as bad as the last four that he had, there very well may be a virtual insurrection at the Republican convention coming in San Diego. One would imagine the numbers would be narrowing. The MSNBC poll put Ms. Clinton at about 24 points, so it's actually at a time when it should be narrowing. It's getting wider. it's amazing, and a lot of people are despairing of Bob Dole. He never seems to let an opportunity to disappoint go by. What do you think is going to happen at the Republican convention? Pat Buchanan will be there. Is he going to be a cannonball, or is this going to be sort of a boring inauguration?
+Harry, let's see what you think. Whether you have any inside info for us, George Will over the weekend on the Brinkley show said that if Bob Dole has four more weeks as bad as the last four that he had, there very well may be a virtual insurrection at the Republican convention coming in San Diego. One would imagine the numbers would be narrowing. The MSNBC poll put Ms. Clinton at about 24 points, so it's actually at a time when it should be narrowing. It's getting wider. It's amazing, and a lot of people are despairing of Bob Dole. He never seems to let an opportunity to disappoint go by. What do you think is going to happen at the Republican convention? Pat Buchanan will be there. Is he going to be a cannonball, or is this going to be sort of a boring inauguration?
 
 [01:46:07] Harry Browne:  
 Well, it makes you obviously makes you wonder how the Republicans are going to stand for this. But we have to remember that Bob Dole is not doing anything different now from what he did a year ago. He's always been this way. He's always been somebody with no fixed principles, who simply goes with whatever it is that he can make a deal for to get something through the Senate to take care of Archer Daniels Midland or some other constituent. So the point is that these people all knew this back when they were touting him in the primaries, when Governor Merrill was in New Hampshire, was heading up his race there, when the governors of other states were, and so on. What I'm saying is that the party officials knew this about Dole a long time ago, and they still wanted him as the candidate. And that isn't going to change at the convention. He is too entrenched. He has too much power. He has too many connections. He has too many favors owed to him to be possibly displaced at this point at the convention. He will be the Republican candidate no matter how bad a candidate he is.
@@ -919,7 +919,7 @@ But a guiding hand would have done things considerably differently, I think. It'
 One thing that very much shocked me about the Buchanan campaign was when it took the turn against corporate greed. I mean, I just couldn't believe it. And in fact, Miss Buchanan was appearing with union people, and it was just absolutely amazing to me for somebody who claimed to be a Reaganite conservative to be doing what Miss Buchanan did. Did that surprise you?
 
 [02:04:19] Harry Browne:  
-Well, I can't say it surprised me in that it seemed to come this way gradually. It was step by step by step. It wasn't an overnight thing, in which case it would have surprised me and amazed me. but it seemed to have started in the late days of the 1992 campaign, and has just been moving steadily in that direction since then. So that now I don't think there is any fixed principle that guides him, and that doesn't mean that he does may not believe very heavily in what he is saying.
+Well, I can't say it surprised me in that it seemed to come this way gradually. It was step by step by step. It wasn't an overnight thing, in which case it would have surprised me and amazed me. But it seemed to have started in the late days of the 1992 campaign, and has just been moving steadily in that direction since then. So that now I don't think there is any fixed principle that guides him, and that doesn't mean that he does may not believe very heavily in what he is saying.
 
 [02:04:48] Art Bell:  
 Right,
@@ -967,7 +967,7 @@ And this is the most amazing issue I've seen in years. When I was 18 years old a
 Yeah.
 
 [02:09:43] Harry Browne:  
-Thank goodness we have the government to take care of us. interesting too that the times when they've slapped huge taxes on cigarettes in some states, the next thing you know, there are trucks bringing them in from other states. There's hijacking. There are all the things that go along with the drug trade.
+Thank goodness we have the government to take care of us. Interesting too that the times when they've slapped huge taxes on cigarettes in some states, the next thing you know, there are trucks bringing them in from other states. There's hijacking. There are all the things that go along with the drug trade.
 
 [02:10:00] Art Bell:  
 That's right. Actually, if cigarettes were banned, Class A carcinogen, totally banned, there would be an increase in drugs, probably proportional to or greater than that that we have with other illicit drugs now. Yes.
@@ -1497,7 +1497,7 @@ I actually I actually disagree with that, and I think Harry's answer to the man 
 No, no, I don't think they'll do that. I don't think they'll do that. But when you look at the excesses that they've done,
 
 [03:07:23] Art Bell:  
-what excesses?
+What excesses?
 
 [03:07:25] Caller 18:  
 Polluting Lake Erie, polluting Lake Chesapeake Bay.
@@ -1515,7 +1515,7 @@ Sounded that way.
 You know, I'm just talking that in general. There is a naivete by us libertarians that that suddenly corporate America would adhere to these principles and in this sort of a situation, and, uh—
 
 [03:07:50] Art Bell:  
-all right, there on that particular issue, I actually agree with you, and there would have to be some restraint, and that what that is always what has been the thing that has held me just short of libertarianism. I have a lot of libertarian bones in my body.
+All right, there on that particular issue, I actually agree with you, and there would have to be some restraint, and that what that is always what has been the thing that has held me just short of libertarianism. I have a lot of libertarian bones in my body.
 
 [03:08:04] Caller 18:  
 Well, I do too.
@@ -1623,7 +1623,7 @@ Yes. Yes.
 Yeah. Well, obviously that's money that we made up, and you know, every time we fall to the debt, we have to print more bullet bills and put that on the debt. Well, I want to know why we have to pay interest on that if it's money that didn't exist in the first place.
 
 [03:12:59] Art Bell:  
-All right. thank you. Well, I'm not an expert in this area, but we had to go off for America to continue to have expanded economically. You know, providing for more business and more jobs and more commerce and more of everything. The gold standard is very attractive, but I don't believe that we can return to it, and I think our economy is far past the point where we can go back to the gold standard. That's my opinion. Now, if we wanted to downsize America, that's a popular phrase, we might be able to do that, but it would be a rather severe downsizing, and there would be a big population loss. Before such thing could be done. Okay, we're going to break here at the bottom of the hour. What a very, very, very interesting night. Don't forget, by the way, Courtney Brown Friday night, Saturday morning from Emory University, a remote viewer. What a show that will be!
+All right. Thank you. Well, I'm not an expert in this area, but we had to go off for America to continue to have expanded economically. You know, providing for more business and more jobs and more commerce and more of everything. The gold standard is very attractive, but I don't believe that we can return to it, and I think our economy is far past the point where we can go back to the gold standard. That's my opinion. Now, if we wanted to downsize America, that's a popular phrase, we might be able to do that, but it would be a rather severe downsizing, and there would be a big population loss. Before such thing could be done. Okay, we're going to break here at the bottom of the hour. What a very, very, very interesting night. Don't forget, by the way, Courtney Brown Friday night, Saturday morning from Emory University, a remote viewer. What a show that will be!
 
 [03:15:19] Art Bell:  
 Kind of expresses my attitude about life in general. If you know what I mean.
@@ -1647,7 +1647,7 @@ think so.
 It was a 25-year-old plane, you know, and that is true. But I'm you are a libertarian, right? Did I get that right? You said
 
 [03:17:22] Art Bell:  
-no. Well, what I no actually
+No. Well, what I no actually
 
 [03:17:24] Caller 20:  
 registered libertarian.
@@ -1752,7 +1752,7 @@ Yes, I'm calling from Tucson.
 Yes, sir.
 
 [03:21:55] Caller 21:  
-Yes. I had a few things I wanted to talk about. first of all, it was relating to I called a few Dreamland ago. about the men in black phenomena. I was just wondering if you ever had any experience with that, or if you know anybody who has.
+Yes. I had a few things I wanted to talk about. First of all, it was relating to I called a few Dreamland ago. about the men in black phenomena. I was just wondering if you ever had any experience with that, or if you know anybody who has.
 
 [03:22:08] Art Bell:  
 No.
@@ -1809,7 +1809,7 @@ Maybe even a little better than that. Yeah, I think it's about an hour in St. Lo
 That'd be fine. All right. That'd be fine. That'd probably be the only chance I ever get to meet you.
 
 [03:24:25] Art Bell:  
-Well, I'd be glad to shake your hand. Okay. All right. Thank you. Take care. Yep. We're going to stop. the trip is going to be from Las Vegas, for me, that is, from Las Vegas to St. Louis, to Kennedy in New York, and then from Kennedy on TWA flight eight six six to Copenhagen, and then the return trip again TWA, but this time back to Washington D.C. Yikes! And then to Las Vegas. So Washington D.C. is a stop on the way back, and I'll try and get the schedule together. Now I don't know. I mean, when I when I pull into the St. Louis airport, I don't know what situation will be. I would presume that there would be an opportunity to say hi to somebody if they were there. I don't know. I'm going to have to find out.
+Well, I'd be glad to shake your hand. Okay. All right. Thank you. Take care. Yep. We're going to stop. The trip is going to be from Las Vegas, for me, that is, from Las Vegas to St. Louis, to Kennedy in New York, and then from Kennedy on TWA flight eight six six to Copenhagen, and then the return trip again TWA, but this time back to Washington D.C. Yikes! And then to Las Vegas. So Washington D.C. is a stop on the way back, and I'll try and get the schedule together. Now I don't know. I mean, when I when I pull into the St. Louis airport, I don't know what situation will be. I would presume that there would be an opportunity to say hi to somebody if they were there. I don't know. I'm going to have to find out.
 
 [03:25:24] Art Bell:  
 East of the Rockies, you're on the air. Hello.
@@ -1962,7 +1962,7 @@ Yes, sir. I've got I've got some news that I'm going to release about KABC tomor
 We love you out here. Yeah, I think that I heard a news report that somebody reported Eyewitness said that there was a that either it looked like a flare was shot up, and when the plane exploded like a Christmas tree, either so it's either there was a something burning on the plane as it was flying up, or somebody launched some sort of a surface-to-air rocket launcher. But
 
 [03:31:37] Art Bell:  
-all right, well, no, slow down. If there was a fire on the aircraft itself that had gone on for even seconds or the better part of a minute or two before an explosion, there would have been communication with ground controllers, and there was none.
+All right, well, no, slow down. If there was a fire on the aircraft itself that had gone on for even seconds or the better part of a minute or two before an explosion, there would have been communication with ground controllers, and there was none.
 
 [03:31:53] Caller 26 (Mike):  
 And that sounds like what the person said because they said it looked like he watched and he saw like a flare go up, and then all of a sudden a big explosion. And I was thinking, I don't think that that technically or theoretically, that that jet the jet fuel in explodes. I mean, it would burn, but it wouldn't explode. Is that is that correct?

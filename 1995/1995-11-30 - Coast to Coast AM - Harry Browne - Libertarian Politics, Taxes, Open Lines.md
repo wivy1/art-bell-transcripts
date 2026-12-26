@@ -35,7 +35,7 @@ That's right. That's exactly right. But you did.
 But that's what that's what women say after they have a baby. You know, I'll never have go through this again.
 
 [00:05:33] Art Bell:  
-It actually, I think the process is similar. Now I've never had one, but I'm told the process is very similar. I guess there's a million directions I want to go, but I'm going to start with some current news. let me read you the Reuters top of the news right now. It says Dole backs Bosnia mission. Senate Republican leader Bob Dole has given the Clinton administration's Bosnia peace talks a big boost by announcing his support for the planned deployment of twenty thousand U.S. troops. Made a big speech on the Senate floor. I guess you should know, Harry. I am a conservative with libertarian tendencies. All right, and I am absolutely blown away at the Dole apparent Dole certainly Dole and maybe Gingrich support of the Bosnia plan. And I am not an isolationist, but I think this Bosnia business is going to be an outright disaster. And I wonder where you chime in, and are you surprised at Dole?
+It actually, I think the process is similar. Now I've never had one, but I'm told the process is very similar. I guess there's a million directions I want to go, but I'm going to start with some current news. Let me read you the Reuters top of the news right now. It says Dole backs Bosnia mission. Senate Republican leader Bob Dole has given the Clinton administration's Bosnia peace talks a big boost by announcing his support for the planned deployment of twenty thousand U.S. troops. Made a big speech on the Senate floor. I guess you should know, Harry. I am a conservative with libertarian tendencies. All right, and I am absolutely blown away at the Dole apparent Dole certainly Dole and maybe Gingrich support of the Bosnia plan. And I am not an isolationist, but I think this Bosnia business is going to be an outright disaster. And I wonder where you chime in, and are you surprised at Dole?
 
 [00:06:38] Harry Browne:  
 No, I'm not surprised. I think that he wants to look nonpartisan. He wants to look statesmanlike and professorial, but he's doing it with other people's lives. He's going to put the United States government on the side of death and destruction over there. Those people have been fighting for hundreds of years, and especially since just before the First World War. And the idea that the American government is going to come in and settle things is as outrageous and arrogant as it was that we were going to settle things in Lebanon or Somalia, or that we were going to end drug dealing in Panama, or that we were going to end corruption in the Philippines in 1986 when they intervened in the election there. What we have to realize is that government doesn't work. It doesn't deliver the mail on time. It doesn't educate our children the way we want them educated. It doesn't keep the cities safe, and it certainly does not keep peace in the world. And Bosnia is going to be no exception.
@@ -188,7 +188,7 @@ And this would even apply to crimes, for example, the building blown up or that 
 It took place in New York City, and if the New York City police needed help, they could get it from any police department in the country, and they would undoubtedly be agencies that would be developed not by the federal government, but by the states themselves or by private enterprises to assist in things that cross state lines and tracking down fugitives. We have that today. The only difference is that when private companies track down fugitives, they can't abuse anybody's rights the way the federal government can. But having the federal government involved with such things as the BATF and and the DEA and the FBI and all of these things is just asking for trouble. It's asking for things like Waco and Ruby Ridge and places like that.
 
 [00:31:25] Art Bell:  
-Yeah, actually, I agree with a lot of that. let me take a jump though. If you don't want the FBI, what about the CIA? That's a question that comes closer to the military in a lot of ways. Would would you maintain a CIA?
+Yeah, actually, I agree with a lot of that. Let me take a jump though. If you don't want the FBI, what about the CIA? That's a question that comes closer to the military in a lot of ways. Would would you maintain a CIA?
 
 [00:31:41] Harry Browne:  
 Well, I think that we have to take a step back and look at the whole question of national defense. The problem is that so much of national defense is based on how do we retaliate against some country that attacks us. We have to have long range bombers that can bomb Moscow. We need to have intelligence to know what countries in Europe, governments in Europe, are doing, or Africa, or Asia, or the Middle East, or whatever it is. And all of this is based on the idea that we're going to fight wars overseas. What we need is a military that will defend this country. And the one thing that we need for defense then is the one thing that our government has strenuously avoided, and that is a missile defense. So that any two-bit dictator in North Korea or Iran or Iraq or any place else who wanted to lob a missile in this country, either by design or by accident, that that could be fended off. And then the only other thing we need is something to defend the border against those rampaging Canadians who are going to come running across the country here to try to take us over. But we don't need to be able to retaliate in all of these places of the world if we are able to protect our own borders. But because our country, our government, not our country, our government has gone looking for trouble all over the world, messing in all kinds of places. We have built resentments. We have people who want to attack us, and because we have no defense, then we have to say that the only reason you shouldn't attack us is because we're going to retaliate and bomb your cities. You bomb some of our innocent civilians; we'll bomb your innocent civilians. And this is not the purpose of a government. The only purpose the government should have is to keep us out of war, to protect our borders, to protect us from being attacked, not to show that we can attack anybody in the world and that we can bomb anybody into oblivion.
@@ -689,7 +689,7 @@ We all need regulation in some form or another. The question is, should the gove
 Harry, suppose I'm making widgets and I've got a widget factory, and I decide that I'm going to hire a bunch of 12 and 15 year olds, and I'm going to pay them 75¢ an hour to make my widgets. In Harry Browne's world, I could do that, couldn't I?
 
 [01:28:00] Harry Browne:  
-If their parents would let them work there, and if their parents would let them work there, then we ought to inquire why is it that the parents would be willing to do so. What kind of conditions exist that that lead the parents to want to do that? The reason that there were children working in the 18th century and the 19th century was because technology had not reached the point where it was possible to have people who were not working. Everybody had to work who was old enough to do anything just to keep everybody alive. but as technology has developed, the need for child labor, the need for old age labor, has has abated tremendously. Now people can retire at 60 or 65 years old. Before they worked up until almost the day they drop dead, and all of these things are the result of increasing technology, not because government has outlawed child labor or outlawed elderly labor.
+If their parents would let them work there, and if their parents would let them work there, then we ought to inquire why is it that the parents would be willing to do so. What kind of conditions exist that that lead the parents to want to do that? The reason that there were children working in the 18th century and the 19th century was because technology had not reached the point where it was possible to have people who were not working. Everybody had to work who was old enough to do anything just to keep everybody alive. But as technology has developed, the need for child labor, the need for old age labor, has has abated tremendously. Now people can retire at 60 or 65 years old. Before they worked up until almost the day they drop dead, and all of these things are the result of increasing technology, not because government has outlawed child labor or outlawed elderly labor.
 
 [01:28:52] Art Bell:  
 All right, I have not really asked this directly of you yet. There are three other competitors for your position. Where is your campaign? How likely is it, in your opinion, that you will be the candidate?
@@ -1358,7 +1358,7 @@ That is true.
 Okay. In 1987,
 
 [02:21:54] Art Bell:  
-well, he was a big lobbyist for Albania and ending the arms embargo.
+Well, he was a big lobbyist for Albania and ending the arms embargo.
 
 [02:21:59] Caller 13:  
 Well, I'm talking about just generally in the Balkan region. He has Albanian interest.
@@ -1385,7 +1385,7 @@ Officer in Mostar.
 All right. Well, look, you're beginning to wander a little afield,
 
 [02:23:11] Caller 13:  
-far afield. Now, the point I'm getting at here is that Dole has these connections with Yugoslavia. In fact, on D-Day, this hero of World War II did not celebrate it on Normandy. He celebrated it in Sarajevo with his Muslim supporters.
+Far afield. Now, the point I'm getting at here is that Dole has these connections with Yugoslavia. In fact, on D-Day, this hero of World War II did not celebrate it on Normandy. He celebrated it in Sarajevo with his Muslim supporters.
 
 [02:23:27] Art Bell:  
 All right, sir. Thank you. I appreciate all of that, but for my taste, you wandered really far afield there, and could have said a lot of things that would have done your cause a whole lot more good than, in my estimation, slandering somebody's aide because of a connection some distant relative had. Well, one can look back in many, many family trees. Besides, it does not necessarily follow that through generations, birds of a feather consistently fly together. So I felt you came at that entirely in the wrong direction. West of the Rockies, you're on the air. Hello.
@@ -1403,10 +1403,10 @@ Right. I was a gentleman that called from another area of the nation at that tim
 I remember. Yes.
 
 [02:24:42] Caller 14:  
-and I talked about aromatic transmission of the HIV virus. I don't know if you know this, and it's not too common knowledge. I do work with AIDS patients, and I literally hold people's hands, poetically speaking, while they take their ELISA Western blot test. But I have a friend. I used to be in the Peace Corps, and I was in Botswana, and my friend was in the Peace Corps and told me that the Peace Corps is pulling a lot of their people out of quote unquote hot areas, and there have been some people coming home sick with mysterious things such as nosebleeds,
+And I talked about aromatic transmission of the HIV virus. I don't know if you know this, and it's not too common knowledge. I do work with AIDS patients, and I literally hold people's hands, poetically speaking, while they take their ELISA Western blot test. But I have a friend. I used to be in the Peace Corps, and I was in Botswana, and my friend was in the Peace Corps and told me that the Peace Corps is pulling a lot of their people out of quote unquote hot areas, and there have been some people coming home sick with mysterious things such as nosebleeds,
 
 [02:25:32] Art Bell:  
-yep,
+Yep,
 
 [02:25:32] Caller 14:  
 hemorrhaging out of the ear.
@@ -1565,7 +1565,7 @@ Right.
 And if it wasn't for the Social Security Administration stepping in and basically allotting me disability income, which is not that much, I'd be in major trouble. And I just like to hear your thoughts on that. I mean.
 
 [02:37:20] Art Bell:  
-All right, then listen. you'll have my thoughts on that. I think Mr. Browne would say that there would be a private sector way of handling what has happened to you, But frankly, I, to some degree, I really do agree with you, and disagree with Mr. Browne. Because I allow a guest to get his message out, should not ever mean to you that I automatically agree with him. It is my style of interviewing. I don't bring people here on the radio to break them into little pieces and pin them on the wall and make them sweat and put a light in their eyes. I let them say what they want to say. So, in answer to your question, I am not a libertarian.
+All right, then listen. You'll have my thoughts on that. I think Mr. Browne would say that there would be a private sector way of handling what has happened to you, But frankly, I, to some degree, I really do agree with you, and disagree with Mr. Browne. Because I allow a guest to get his message out, should not ever mean to you that I automatically agree with him. It is my style of interviewing. I don't bring people here on the radio to break them into little pieces and pin them on the wall and make them sweat and put a light in their eyes. I let them say what they want to say. So, in answer to your question, I am not a libertarian.
 
 I have libertarian bones in my body, but I am not a libertarian. So, I was certainly not in agreement with everything he had to say, and that'd be one area. So, I hope that answers your question. We're going to break here. News top of the hour, and we'll be right back.
 
@@ -1606,7 +1606,7 @@ I guess it would, Leonard. Yeah.
 I was intrigued with your libertarian. I've never been interested in it much because they seem to be interested in legalizing drugs, and I couldn't swallow that. But he sure hit the nail on everything else, right on the button, especially about the Federal Reserve and about the money. And
 
 [02:41:32] Art Bell:  
-he didn't say a word about the Fed, Leonard. He did hit the nail on the head, and he was the real thing. There's no question about it. Harry Browne was the real thing. If you, if you're interested in libertarianism, if you're interested in freedom, pure freedom, that's what libertarians believe in. I can't say that's what I believe in. I believe in some semblance of order. For example, believe it or not, I believe in the Federal Communications Commission. I believe that without it, there would be anarchy on the airwaves. I believe in the FDA. Certainly, there need to be reforms, but I don't want every Tom, Dick, and Harry with some drug that nobody's looked at poisoning people. No. I believe in stop signs. All right, they stop people from getting into horrible collisions. It's why we have traffic laws. In other words, I am not a libertarian. But I wanted you to be able to hear the real thing. And with Harry Browne, you heard the real thing. That was pure libertarianism. And if you've ever wondered what it is about, there it is. First time caller line, you're on the air. Hello.
+He didn't say a word about the Fed, Leonard. He did hit the nail on the head, and he was the real thing. There's no question about it. Harry Browne was the real thing. If you, if you're interested in libertarianism, if you're interested in freedom, pure freedom, that's what libertarians believe in. I can't say that's what I believe in. I believe in some semblance of order. For example, believe it or not, I believe in the Federal Communications Commission. I believe that without it, there would be anarchy on the airwaves. I believe in the FDA. Certainly, there need to be reforms, but I don't want every Tom, Dick, and Harry with some drug that nobody's looked at poisoning people. No. I believe in stop signs. All right, they stop people from getting into horrible collisions. It's why we have traffic laws. In other words, I am not a libertarian. But I wanted you to be able to hear the real thing. And with Harry Browne, you heard the real thing. That was pure libertarianism. And if you've ever wondered what it is about, there it is. First time caller line, you're on the air. Hello.
 
 [02:42:57] Caller 18 (Steve):  
 Hi Art.
@@ -1654,7 +1654,7 @@ Libertarian.
 So would I.
 
 [02:43:55] Art Bell:  
-And anyways, about where I am, and then I've got an odd, eclectic mix of political views. and some of them tend toward libertarianism. But as described by Mr. Browne, it's I don't, you know, it sounds so good, but I don't think that it is practical.
+And anyways, about where I am, and then I've got an odd, eclectic mix of political views. And some of them tend toward libertarianism. But as described by Mr. Browne, it's I don't, you know, it sounds so good, but I don't think that it is practical.
 
 [02:44:18] Caller 18 (Steve):  
 Yeah, I agree with you too. We do need things like the FDA, the FDC. I do believe we need a CIA and a good national defense.

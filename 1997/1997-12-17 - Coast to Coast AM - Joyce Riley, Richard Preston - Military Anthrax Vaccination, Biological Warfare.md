@@ -1660,7 +1660,7 @@ You know, those those NASA reversals were unbelievable the last time last July, 
 Yes,
 
 [02:47:06] Caller 15 (Vince):  
-those were unbelievably clear.
+Those were unbelievably clear.
 
 [02:47:08] Art Bell:  
 I know. I know, and we'll play some of them tomorrow night. But there is new material to cover.
@@ -1777,7 +1777,7 @@ Yeah, yeah, Mister Guest. You know, one thing I always wondered about, and I rea
 Yes,
 
 [02:50:08] Caller 17:  
-when that was first encountered in Korea during the Korean War, it attacked the kidneys and gave like flu-like symptoms. And then all of a sudden, it appears again in the United States and attacks the pulmonary system. And you wonder if that was something developed by our people and accidentally released in the Four Corners area of New Mexico.
+When that was first encountered in Korea during the Korean War, it attacked the kidneys and gave like flu-like symptoms. And then all of a sudden, it appears again in the United States and attacks the pulmonary system. And you wonder if that was something developed by our people and accidentally released in the Four Corners area of New Mexico.
 
 [02:50:29] Art Bell:  
 And then you, after that, I suppose you have to even wonder whether it was an accident. People wonder. You know, people are getting pretty cynical. Pretty cynical. I'm not quite that cynical yet. I don't think. In other words, would we really do this to ourselves? Yes, we've done it before. Would we really release something that would kill a lot of people in this country? I just, I'm holding on. It's a thin line, indeed, but I'm holding on to the faith that we really wouldn't do something like that to ourselves. I hope. East of the Rockies, you're on the air. Hi.
@@ -1801,7 +1801,7 @@ The United States military, and this is something that nobody has heard yet beca
 Yes,
 
 [02:51:35] Caller 18:  
-if they get rid of the infantry units and stuff in the states, that means that there would be nobody there to respond.
+If they get rid of the infantry units and stuff in the states, that means that there would be nobody there to respond.
 
 [02:51:42] Art Bell:  
 You're quite correct.
@@ -1972,7 +1972,7 @@ I said, with all the news in you know in the press right now, that I'm torn in m
 Right. When are you gonna, when are you gonna open up a line for like a radiant health line or something like that, where people can call in and tell you stories of where they came back from extreme illness to radiant health, like either through fasting or through juicing or eating fruit or these type of things. I mean, for two years now, about I've been calling you about fasting, and it wasn't until Father Malachi Martin got on and said that yeah, fasting is a essential part of daily life that you started to listen. And it's like with the UFOs. Remember, until you had your UFO experience, you're kind of
 
 [03:04:56] Art Bell:  
-look. I'm that way about everything. Until I see or touch or examine something and know it's true for myself, I have a hard time with it.
+Look. I'm that way about everything. Until I see or touch or examine something and know it's true for myself, I have a hard time with it.
 
 [03:05:04] Caller 22 (Ed):  
 Right now, I called you a while back about with Merle Haggard. He got on and talked about the lemon cayenne pepper. Yep.
@@ -2023,7 +2023,7 @@ Oh, hopefully, I'm going to try to stay out of it all. I was quite, I was quite 
 I know. I know this is right down your alley. I'm sure you heard me a little while ago, didn't you? When I said,
 
 [03:06:46] Caller 23 (Rittmeister Gerhard):  
-absolutely.
+Absolutely.
 
 [03:06:47] Art Bell:  
 Yeah, I, I didn't. I was taken aback by the defensive nature of the president's comments when asked about that. I mean, nobody's been saying the president killed Ron Brown. So
@@ -2035,7 +2035,7 @@ Well, I, I-
 what's going on here? Why would it be people who hate the president? I mean, we're talking about forensic evidence, for God's sakes. We're talking about something that would propel any normal murder like this, or alleged murder, or possible murder, into an autopsy, and this one wasn't. So
 
 [03:07:12] Caller 23 (Rittmeister Gerhard):  
-yeah,
+Yeah,
 
 [03:07:13] Art Bell:  
 you know, this is just these these are straight questions.
@@ -2104,7 +2104,7 @@ Yeah. Yeah, I step backward. Anyway, go ahead.
 Well, I was just making the point that you were wondering if we would do something like that. Well, we have done it. It's part of the Method they used to basically settle the country. I remember learning in history class of blankets. You know, they'd have people with smallpox roll around in these blankets, and they'd fold them up nice and distribute them to some of the local tribes. There you go. It's been done,
 
 [03:11:40] Art Bell:  
-sure.
+Sure.
 
 [03:11:41] Caller 24:  
 On the hunter virus thing, I subscribed to a couple of newspapers and, like, on subjects like you talk about on your show. And point was raised a few years ago when that broke out out in the desert that there was possibility that the government had, in fact, engineered on that hanta virus, and that it was in some storage pits that were out there in the desert. And one of two things either happened: those rodents either got in there and dragged it out and mutated it, or they simply dragged it out in the form that it was engineered to. And as a consequence, it broke out on the reservations out there.

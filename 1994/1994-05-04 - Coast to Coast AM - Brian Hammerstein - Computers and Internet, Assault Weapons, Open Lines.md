@@ -52,7 +52,7 @@ Well, the most compelling reason I think today is to get on the internet, which 
 Right?
 
 [00:08:00] Brian Hammerstein:  
-And I went to the radio broadcasting section, thinking I might be able to learn something that would would help me in tonight's enterprise. And I found a message from a person who was asking if anyone could recommend a late-night talk show to put on his radio station, and I, of course, indicated that the Art Bell program might be something he should consider. But the point is, of course, the point is that someone like yourself, who would benefit from that contact, really should be on the internet, and that goes really for every other area of endeavor. Whether you are a banker, a lawyer, a doctor, just an average person, salesman, garbage man, teacher, homemaker-does it matter? Because there's so much opportunity to exchange information and advice with other people. one of these twenty-five million people on this network will probably have something that could benefit or interest you.
+And I went to the radio broadcasting section, thinking I might be able to learn something that would would help me in tonight's enterprise. And I found a message from a person who was asking if anyone could recommend a late-night talk show to put on his radio station, and I, of course, indicated that the Art Bell program might be something he should consider. But the point is, of course, the point is that someone like yourself, who would benefit from that contact, really should be on the internet, and that goes really for every other area of endeavor. Whether you are a banker, a lawyer, a doctor, just an average person, salesman, garbage man, teacher, homemaker-does it matter? Because there's so much opportunity to exchange information and advice with other people. One of these twenty-five million people on this network will probably have something that could benefit or interest you.
 
 [00:09:05] Art Bell:  
 Oh, I have found I'm on internet now. I'm on I've joined America Online.
@@ -91,7 +91,7 @@ Is that a is that a basic system, Brian? In other words, do you get a modem with
 You don't get a modem. I'm glad you mentioned that. A modem is something that you really should consider sinking a good amount of money into because the enjoyment that you get from using an online service is increased very much by having a higher speed modem. A lot of the times when you look at an advertisement in a newspaper showing a computer saying that it comes with a modem, it might come with a 2400 baud modem, which is much slower than the 9600 baud or even 14.4K baud modems that people enjoy using today. That's, I think, what both of us have.
 
 [00:12:27] Art Bell:  
-That's what I've got a 14.4. But you know, you know, Brian, I've got to warn everybody out there. Computers, there's a big program I'm going to talk about later on 48 hours about infectious diseases. Computers are an infectious disease, Brian. I decided that I would get in, and I got a very bottom line beginning type. Right. and now I have experienced computer creep, until the point where now I'm at a 486 DX-33 and all kinds of drives, 512 megabytes of hard drive, and a modem, and all the rest of it, a high speed modem, and it creeped on me, and it seems to do that to you. It's a kind of a sickness, isn't it?
+That's what I've got a 14.4. But you know, you know, Brian, I've got to warn everybody out there. Computers, there's a big program I'm going to talk about later on 48 hours about infectious diseases. Computers are an infectious disease, Brian. I decided that I would get in, and I got a very bottom line beginning type. Right. And now I have experienced computer creep, until the point where now I'm at a 486 DX-33 and all kinds of drives, 512 megabytes of hard drive, and a modem, and all the rest of it, a high speed modem, and it creeped on me, and it seems to do that to you. It's a kind of a sickness, isn't it?
 
 [00:13:07] Brian Hammerstein:  
 Yeah, it certainly is, and I really don't like to think how much I spend on my computer equipment. Online services are the same way. I recently discovered a less expensive way to connect to the internet. You can go through the services like America Online and CompuServe and Delphi and so on, but there are things called independent service providers that offer a more economical way to connect to the internet that also can be more fully featured.
@@ -1217,7 +1217,7 @@ That's entirely correct. You asked about the polls later. I just got back from o
 Well, they're not supposed to do that. I mean, polls are supposed to be cross sections when they're represented as national polls. They're damn well supposed to be cross sections.
 
 [01:20:56] Caller 14:  
-Well, you know, they use the statistics different on the FBI and the Justice Department. you're familiar with those two sets of statistics, aren't you?
+Well, you know, they use the statistics different on the FBI and the Justice Department. You're familiar with those two sets of statistics, aren't you?
 
 [01:21:02] Art Bell:  
 Yes, so is.
@@ -1618,7 +1618,7 @@ Right.
 I sure don't want talk to disappear.
 
 [01:35:53] Art Bell:  
-Boy, I don't either. I hope this sale doesn't mean it's going to. But I-I don't think so, and I'll tell you why. if you look at the surveys of Seattle right now, KVI is so much on top of it that nobody in their right mind, with any business sense at all, would tamper with such a thing.
+Boy, I don't either. I hope this sale doesn't mean it's going to. But I-I don't think so, and I'll tell you why. If you look at the surveys of Seattle right now, KVI is so much on top of it that nobody in their right mind, with any business sense at all, would tamper with such a thing.
 
 [01:36:13] Caller 18 (Barb):  
 Well, that's business sense. How about political motivation?
@@ -2377,7 +2377,7 @@ All right, gentlemen, I've got to break in because we have a time restraint. You
 
 Well, good morning. Welcome back to the best talk radio in the night time. And if you're in Eugene, Oregon, surprise, surprise, we're still on the air. KPNW will be carrying us now until five o'clock in the morning, from eleven o'clock at night till five o'clock in the morning. Thank you, and love to hear from some people up in the Eugene, Oregon area listening to KPNW.
 
-And I'll tell you what-you know what else I want to hear from? For the next 10 minutes, guys, give me 10 minutes, will you please? I'm dying of curiosity when I get affiliates that I didn't even know were on the air. it kills me. I don't know how it happens, but I want to find out if KUGR in Green River, Wyoming, is actually on the air.
+And I'll tell you what-you know what else I want to hear from? For the next 10 minutes, guys, give me 10 minutes, will you please? I'm dying of curiosity when I get affiliates that I didn't even know were on the air. It kills me. I don't know how it happens, but I want to find out if KUGR in Green River, Wyoming, is actually on the air.
 
 So if you're listening to KUGR in Green River, Wyoming, would you call me please at one eight hundred? And everybody else, hold off for just a little while. Let the Green River people get through, if they're really there. Let's find out. The number is 1-800-618-8255. If you're listening to KUGR in Green River, Wyoming, I don't know why I want to say Oregon, but it's Wyoming. 1-800-618-8255. only if you're in Green River. Everybody, hold off for a little while.
 
@@ -2663,7 +2663,7 @@ Wonderful news.
 I'm excited about it.
 
 [02:18:41] Art Bell:  
-Dreamland, Dreamland is really rocketing away. it's really doing very well.
+Dreamland, Dreamland is really rocketing away. It's really doing very well.
 
 [02:18:46] Caller 34 (James):  
 Well, I hear you talking about it, so I ordered some tapes from CBC up in Portland.
@@ -2869,7 +2869,7 @@ Yeah. It's what I said too. I. Wow. Really?
 Do it. Is there any way that you know to get information on how to contact them or how to contact her?
 
 [02:29:30] Art Bell:  
-Yeah. the American Justice Federation is the name of her organization. It's in Indianapolis, Indiana. You'll find them in the phone book.
+Yeah. The American Justice Federation is the name of her organization. It's in Indianapolis, Indiana. You'll find them in the phone book.
 
 [02:29:41] Caller 37 (Jeff):  
 The American
@@ -3052,7 +3052,7 @@ No,
 I can't say why.
 
 [02:34:06] Art Bell:  
-All right, Robert. Thank you. They're dead because they decided to prosecute the assault, Robert. That part of it's not exactly a mystery. They said they were going to wait, and then obviously they decided not to. So no, it's not fair, Robert. Hi on the toll free line, you're on the air. Hello there. Going once. going twice, gone like the wind. Wildcard line one. You're on the air. Hello.
+All right, Robert. Thank you. They're dead because they decided to prosecute the assault, Robert. That part of it's not exactly a mystery. They said they were going to wait, and then obviously they decided not to. So no, it's not fair, Robert. Hi on the toll free line, you're on the air. Hello there. Going once. Going twice, gone like the wind. Wildcard line one. You're on the air. Hello.
 
 [02:34:37] Caller 40 (Kevin):  
 Hello, Art. This is Kevin calling from KENI in Anchorage.
@@ -3197,7 +3197,7 @@ Yes, I'm calling from Hawaii.
 Hawaii, Hawaii, huh?
 
 [02:41:42] Caller 43:  
-Yeah. I just wanted a view on this gun control thing. basically, how I look at it is the government is the one who's putting these guns on the street and letting everybody kill everybody, or whether whether it's over the drugs.
+Yeah. I just wanted a view on this gun control thing. Basically, how I look at it is the government is the one who's putting these guns on the street and letting everybody kill everybody, or whether whether it's over the drugs.
 
 [02:41:58] Art Bell:  
 Well, the government's trying to ban the gun, sir. What are you talking about?
@@ -3372,7 +3372,7 @@ Hey, Joel, how come they let you into Montana with a view like that, anyhow? Jus
 
 Ah, Art. Linda Thompson asked you when it would be time to do something about our government. Your only answer was that it's not time now. So the question still is, when people have been fighting the government intrusion into our lives for years. Ask anyone who's encountered the IRS, OSHA, ATF, or the whole alphabet soup of government agencies. There is no freedom of religion unless you happen to choose a religion that is approved by the government.
 
-Well, see, that's not true. That's not true, and I'm not saying the IRS doesn't get oppressive every now and then, or even more than every now and then, or that OSHA, if you're in business, or the ATF, if you're in firearms, is not intrusive. They are, but there's freedom of speech. We're proving that now. There is still freedom to bear arms, not necessarily all of them, and I agree it's getting to be a contest. but they're not taking them away. They're forbidding the manufacture. So that's right. I still say the same thing. The time is not now.
+Well, see, that's not true. That's not true, and I'm not saying the IRS doesn't get oppressive every now and then, or even more than every now and then, or that OSHA, if you're in business, or the ATF, if you're in firearms, is not intrusive. They are, but there's freedom of speech. We're proving that now. There is still freedom to bear arms, not necessarily all of them, and I agree it's getting to be a contest. But they're not taking them away. They're forbidding the manufacture. So that's right. I still say the same thing. The time is not now.
 
 When will it be time? The answer to that is when you really, truly don't have freedom of religion. When you don't have freedom of speech. When they really do come to get your guns, or are preparing to really do so. They're not now. This is a ban. Terrible as it is, it is not a complete, a destructive force for the Second Amendment because they do this, not yet. So, I don't know. You're asking me. When do you take a gun and say that's it? I don't care if I die. I'm going to go take out Congress people, or I'm going to go fight in Washington and put people on trial and that kind of thing. When is it time to do that? I don't know. I don't know how to say it exactly. One moment, but I'll know when that time arrives.
 
@@ -3597,7 +3597,7 @@ Well, first of all, it's turncoat Democrats like you that make me sick, Doc Demo
 Not at all. I'm arguing common sense. This is symbolism over substance. This ban is not going to stop one crime. It's a waste of time. Let's face the fact.
 
 [02:59:32] Caller 51 (Charlie):  
-Let me tell you something. We had a police officer about two months ago killed by an assault weapon that went through her car door, went through her bulletproof vest, and now she's dead. You tell you tell her relatives that that that law wouldn't have saved her life, and I think they would have an argument for you. But it's even beyond that. You know, it's not about just stopping crime with a ban on this. what it's about is this country finally saying is that we've gone too far on the gun side and that we need to change our social fabric concerning gun usage. And I think we've just we're just too gun crazy in this society, and we need to take a stand. And this is a step in doing that.
+Let me tell you something. We had a police officer about two months ago killed by an assault weapon that went through her car door, went through her bulletproof vest, and now she's dead. You tell you tell her relatives that that that law wouldn't have saved her life, and I think they would have an argument for you. But it's even beyond that. You know, it's not about just stopping crime with a ban on this. What it's about is this country finally saying is that we've gone too far on the gun side and that we need to change our social fabric concerning gun usage. And I think we've just we're just too gun crazy in this society, and we need to take a stand. And this is a step in doing that.
 
 [03:00:17] Caller 50 (Doctor Democrat):  
 Hey, assault weapons are no different than many semi-automatic rifles or shotguns. And yesterday, there was somebody killed in New York by a single-shot rifle. Should we ban that?
@@ -3750,7 +3750,7 @@ Oh, okay. Well,
 So you can make all the legislation you want, and they're going to disobey those laws.
 
 [03:05:59] Caller 51 (Charlie):  
-Explain to me. then explain to me why why the Brady Bill had stopped thousands of criminals from buying guns if criminals just don't obey laws.
+Explain to me. Then explain to me why why the Brady Bill had stopped thousands of criminals from buying guns if criminals just don't obey laws.
 
 [03:06:07] Caller 50 (Doctor Democrat):  
 Hey, I said from the beginning I thought the Brady Bill was reasonable because of the background check.

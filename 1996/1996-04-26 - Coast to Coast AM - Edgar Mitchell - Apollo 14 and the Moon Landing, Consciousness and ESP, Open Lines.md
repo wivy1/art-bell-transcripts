@@ -41,7 +41,7 @@ Well, it's a hard choice.
 I mean, obviously, I've been listening for a few months. You're you like me are very intrigued by it, and I think it would
 
 [00:19:17] Art Bell:  
-intrigued, yes.
+Intrigued, yes.
 
 [00:19:18] Caller 1:  
 It would. It would give you something to think about.
@@ -68,7 +68,7 @@ That's a good question.
 Yeah. Well, I mean, I'm sure he was briefed all over the place whether things were secret or not. But
 
 [00:22:58] Art Bell:  
-sure.
+Sure.
 
 [00:22:59] Caller 2:  
 The oddest thing, and while he was on the moon, did he ever have a sense that he was not alone, besides other astronauts, if you know what I mean?
@@ -182,7 +182,7 @@ My guess would be that he will say no.
 Why? Why would he do that? If if If
 
 [00:27:38] Art Bell:  
-why do you think he might say that?
+Why do you think he might say that?
 
 [00:27:40] Caller 4:  
 Maybe he's still under oath with the government.
@@ -242,7 +242,7 @@ Not one.
 Well, Art,
 
 [00:29:25] Art Bell:  
-but that that that'd probably be a very poor idea because, you know, for all the joking around I do, unless you know, there's only one situation in which I can't tell you how I would answer. If the government came to me and said and proved to my satisfaction that there was a serious national security issue at risk, then then I would have to think very hard about it. But otherwise, if the government came to me with some weak sister excuse about why I should have to do either this or that, I'd blow it out on the air, and they know it.
+But that that that'd probably be a very poor idea because, you know, for all the joking around I do, unless you know, there's only one situation in which I can't tell you how I would answer. If the government came to me and said and proved to my satisfaction that there was a serious national security issue at risk, then then I would have to think very hard about it. But otherwise, if the government came to me with some weak sister excuse about why I should have to do either this or that, I'd blow it out on the air, and they know it.
 
 [00:30:02] Caller 5:  
 Okay,
@@ -305,7 +305,7 @@ Yes, a bill. Yes.
 The bill, yeah. Well, we all know what an atrocious procedure it is. You know, the baby's partially delivered, and then the
 
 [00:32:24] Art Bell:  
-yes, and then scissors, and the brains are sucked out. It's horrible. Yeah.
+Yes, and then scissors, and the brains are sucked out. It's horrible. Yeah.
 
 [00:32:27] Caller 7:  
 It really is. What that's not bad enough. You know, the ban it passes through the both houses, goes to the president, and he vetoes it, saying that it did not allow for the health of the mother.
@@ -672,7 +672,7 @@ Me, I'm 33.
 Yeah, well, I have a six-year-old and a nine-year-old kids, and both of them are extremely compassionate, you know, loving children, and it wouldn't affect them. But I think a child that wasn't really brought up in a super loving home, was bonded with the mother at birth, and and really loved, might might become kind of disconnected from society and just just kind of buy into that violent thing. I don't know; it's hard to understand, but when I saw these children's cartoons that are on, I just, it just kind of struck me that maybe that was part of the problem.
 
 [00:52:00] Art Bell:  
-I appreciate the call, and we'll think about that, of course. And I did think about that, and I've seen the experts endlessly talking on CNN and elsewhere, you know, about this thing. They talk about television and about cartoon characters, but hell, I watched all that stuff, and I bet a lot of you did too. And I don't for a second believe that that is the factor that could precipitate a 300% change in these kinds of crimes in a decade. I don't believe that for a second. There's something else at work here. Cartoons were always that way. Remember Tweety Bird. I mean, we could go on and on and on and on with cartoons where there was violence in one second-a crash, a kaboom, a fall off a cliff. Oh, let me document the ways. And then in the next scene, they're back up, unsmushed, and back at it. And the charge is, well, children see this kind of thing and they assume that they're not really doing any harm. Bull. I'm sorry to say, I believe that child. I believe my belief knew what it was doing. The signs are that it did. And now, the more that I think back on it, at even six, I I would have I knew. Didn't you? You understand death and dying even at six? sure you did. Wildcard line, you're on the air. Good morning.
+I appreciate the call, and we'll think about that, of course. And I did think about that, and I've seen the experts endlessly talking on CNN and elsewhere, you know, about this thing. They talk about television and about cartoon characters, but hell, I watched all that stuff, and I bet a lot of you did too. And I don't for a second believe that that is the factor that could precipitate a 300% change in these kinds of crimes in a decade. I don't believe that for a second. There's something else at work here. Cartoons were always that way. Remember Tweety Bird. I mean, we could go on and on and on and on with cartoons where there was violence in one second-a crash, a kaboom, a fall off a cliff. Oh, let me document the ways. And then in the next scene, they're back up, unsmushed, and back at it. And the charge is, well, children see this kind of thing and they assume that they're not really doing any harm. Bull. I'm sorry to say, I believe that child. I believe my belief knew what it was doing. The signs are that it did. And now, the more that I think back on it, at even six, I I would have I knew. Didn't you? You understand death and dying even at six? Sure you did. Wildcard line, you're on the air. Good morning.
 
 [00:53:32] Caller 15:  
 Yes, Mr. Bell.
@@ -798,7 +798,7 @@ Well, yes, I believe in the beginning they were doing quite a isolation period a
 And then the other thing would be: was he anticipating finding any like great discovery on the moon? You know, as he was going there, and then could he have told us about it if he had?
 
 [00:56:56] Art Bell:  
-All right, those are all fair questions. Thank you. I'll consider those. Or maybe more to the point, what did you see that you haven't told anybody about? You know what kind of answer you're going to get to that question, though, don't you? Actually, I guess I can't say that. I have no idea what kind of answer we're going to get to these questions, so I will not presume. With a little bit of luck, Doctor Edgar Mitchell, Apollo 14's Edgar Mitchell, coming up in about 37 minutes or so. You hear this music on my show just about every night. Sometimes, several times in one night. It's the awesome music of my favorite group, Cusco.  All right, just a little promo here. We did a full five hours with Richard Hoagland last night. It was an amazing five hours, actually. And if you would like a copy of that program with Richard Hoagland, or you would like to order our newsletter, and let me tell you right now, we have got an issue coming up. The cutoff date of which is Sunday night, right after Dreamland. It has got some of the most definitively beautiful crop circle photographs in it that you're ever going to see in your life. The next issue is going to have Art's Parts or the Roswell stuff, those photos in it. But this one you don't want to miss. So whether you want to order our newsletter, get a copy of the show last night, whatever, here is the number. It's 1-800-917-4278. That's 1-800-917-4278. Didn't hear the whole thing. Also coming this week on Dreamland, Robert Ghost Wolf this Sunday, a Lakota-Iroquois shaman on Native American prophecy, and so that should be most interesting if you don't have Dreamland as of yet, contact your radio station, whoever that is, and ask politely that they try to find room to carry it. And they can do that by carrying it live or offsetting the hours. They can do it any way they like. Let's see, there's something else I'm supposed to do here too. east of the Rockies. You're on the air. Hi.
+All right, those are all fair questions. Thank you. I'll consider those. Or maybe more to the point, what did you see that you haven't told anybody about? You know what kind of answer you're going to get to that question, though, don't you? Actually, I guess I can't say that. I have no idea what kind of answer we're going to get to these questions, so I will not presume. With a little bit of luck, Doctor Edgar Mitchell, Apollo 14's Edgar Mitchell, coming up in about 37 minutes or so. You hear this music on my show just about every night. Sometimes, several times in one night. It's the awesome music of my favorite group, Cusco.  All right, just a little promo here. We did a full five hours with Richard Hoagland last night. It was an amazing five hours, actually. And if you would like a copy of that program with Richard Hoagland, or you would like to order our newsletter, and let me tell you right now, we have got an issue coming up. The cutoff date of which is Sunday night, right after Dreamland. It has got some of the most definitively beautiful crop circle photographs in it that you're ever going to see in your life. The next issue is going to have Art's Parts or the Roswell stuff, those photos in it. But this one you don't want to miss. So whether you want to order our newsletter, get a copy of the show last night, whatever, here is the number. It's 1-800-917-4278. That's 1-800-917-4278. Didn't hear the whole thing. Also coming this week on Dreamland, Robert Ghost Wolf this Sunday, a Lakota-Iroquois shaman on Native American prophecy, and so that should be most interesting if you don't have Dreamland as of yet, contact your radio station, whoever that is, and ask politely that they try to find room to carry it. And they can do that by carrying it live or offsetting the hours. They can do it any way they like. Let's see, there's something else I'm supposed to do here too. East of the Rockies. You're on the air. Hi.
 
 [01:02:03] Caller 18 (Charles):  
 Hi, Charles. Thank Lord.
@@ -2426,7 +2426,7 @@ No, as a matter of fact, the thesis here is that we're in a natural universe, an
 You seem to be very much in sympathy with those who suggest that if the space program is moving slower right now, that's no big deal. Let's get it together here and then worry about space later. Is that about right?
 
 [03:16:38] Edgar Mitchell:  
-Yeah, we've got lots of time. we've got about five billion years, as long as this sun is still burning out there, which is about its lifespan. And right now, we've got some major problems here on Earth. We will eventually go on back to back to the moon. We will go on to Mars. We will go on. Our destiny, I believe, is to explore this universe, and we'll do that in due course. Right now, we better get our act together.
+Yeah, we've got lots of time. We've got about five billion years, as long as this sun is still burning out there, which is about its lifespan. And right now, we've got some major problems here on Earth. We will eventually go on back to back to the moon. We will go on to Mars. We will go on. Our destiny, I believe, is to explore this universe, and we'll do that in due course. Right now, we better get our act together.
 
 [03:17:06] Art Bell:  
 How worried was NASA that you might bring? I know there was a period of isolation when you came back. Were they concerned that you might bring back a little bug or a virus or something that you would step on and cling to you on the moon? How long were you isolated when you came back?

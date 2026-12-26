@@ -2370,7 +2370,7 @@ Well, radio. You see, radio is a constant change. You know, programs come, and t
 I know they told us that we understood, but we wanted your program fixed. So
 
 [01:45:27] Art Bell:  
-well, that was.
+Well, that was.
 
 [01:45:29] Caller 17 (Jacqueline):  
 Anyway, the other day I called in all good faith, and I-if you may not remember-I told you about like a little time warp that I had that bothered me so much.
@@ -2385,7 +2385,7 @@ Yes, and then I heard the next day some guy called me a dirty name.
 Well,
 
 [01:45:43] Caller 17 (Jacqueline):  
-you said I had brain gas. I mean, I listen to these people talk about these big birds chasing them. I never say anything.
+You said I had brain gas. I mean, I listen to these people talk about these big birds chasing them. I never say anything.
 
 [01:45:50] Art Bell:  
 Well, that-that was a joke.
@@ -2808,7 +2808,7 @@ No. Severe pain, what, knowing that an earthquake is coming?
 Oh, yeah. There’s hundreds of us that do this. We report. There's people from New Jersey all the way back here that do. But
 
 [01:58:03] Art Bell:  
-you know what the hell of it is, though. There was an earthquake in Arizona the other day. There was an earthquake in South Carolina. There was an earthquake in Texas, and so what makes you think that you have moved? I mean, there might be one in Cheyenne.
+You know what the hell of it is, though. There was an earthquake in Arizona the other day. There was an earthquake in South Carolina. There was an earthquake in Texas, and so what makes you think that you have moved? I mean, there might be one in Cheyenne.
 
 [01:58:17] Caller 21 (Casey):  
 I'm across that continental divide, and how? Why do I know this?
@@ -4065,7 +4065,7 @@ Yes. Well,
 this guy, I don't, I can't remember his name or anything, but he was saying that the army had been monitoring the shift of the pole since 1945, I think it was, or forty-six, somewhere in there, and it was moving at the speed of 50 miles per year, or miles per hour per year, something like that. But he said that when the North Pole, the magnetic North Pole, gets to the normal, the real North Pole,
 
 [03:01:24] Art Bell:  
-yes,
+Yes,
 
 [03:01:25] Caller 36 (Cliff):  
 that the poles will switch.
@@ -4080,7 +4080,7 @@ Yes, and that's what he said anyway.
 Listen,
 
 [03:01:33] Caller 36 (Cliff):  
-when the North Pole magnetic pole gets to North Pole, supposedly it will become South Pole, and the North Pole or the South Pole will come north.
+When the North Pole magnetic pole gets to North Pole, supposedly it will become South Pole, and the North Pole or the South Pole will come north.
 
 [03:01:43] Art Bell:  
 That'd be very bad. Listen, I and

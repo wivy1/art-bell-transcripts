@@ -1899,7 +1899,7 @@ But I thought I'd take the opportunity to call anyway and ask you a question. Yo
 Yes,
 
 [02:59:17] Caller 17 (Bob):  
-and you said that you advertised it.
+And you said that you advertised it.
 
 [02:59:19] Art Bell:  
 That's correct.
@@ -2223,7 +2223,7 @@ earth-shaking vibrational information that we all need to hear.
 Yep,
 
 [03:12:56] Caller 21 (Adrian):  
-and the sooner the better.
+And the sooner the better.
 
 [03:12:57] Art Bell:  
 All right, I appreciate your call. It was that.
@@ -2250,13 +2250,13 @@ And I just had one of those eureka experiences during the first three hours of y
 I understand,
 
 [03:14:49] Caller 22 (Scotty):  
-and I was just wondering. The question that came to mind was there was one crop circle that seemed to resemble a DNA strand.
+And I was just wondering. The question that came to mind was there was one crop circle that seemed to resemble a DNA strand.
 
 [03:14:59] Art Bell:  
 Yes,
 
 [03:14:59] Caller 22 (Scotty):  
-and I was wondering if you would ask your guests next time you have in mind, which I'm sure you will.
+And I was wondering if you would ask your guests next time you have in mind, which I'm sure you will.
 
 [03:15:06] Art Bell:  
 Yes,
@@ -2517,7 +2517,7 @@ Yes, sir.
 You know, with all the guests you've had on the last couple days,
 
 [03:25:42] Art Bell:  
-yep.
+Yep.
 
 [03:25:43] Caller 28 (Sean):  
 If someone can get the funding that we needed, with the ideas and the technology, and had Richard Hoagland as the program director, can you imagine the technology and the instrument we build with supposedly what your guest tonight said that we can build. You imagine how outstanding that would be?

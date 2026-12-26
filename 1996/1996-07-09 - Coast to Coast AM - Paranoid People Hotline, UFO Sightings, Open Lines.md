@@ -459,7 +459,7 @@ If you go to a break or something.
 No, I no. I mean, look, this is a public program. So, if you got something to say to me, say it here on the air.
 
 [00:39:29] Caller 7:  
-Well, Mister Bell, I just know a few things about what some people have been trying to do, and I know damn well that there's been contacts made in Pahrump. there's been some contacts made at. Well, for instance, there's a 24-hour gas station out there by you.
+Well, Mister Bell, I just know a few things about what some people have been trying to do, and I know damn well that there's been contacts made in Pahrump. There's been some contacts made at. Well, for instance, there's a 24-hour gas station out there by you.
 
 [00:39:48] Art Bell:  
 There's many of them now.
@@ -1479,7 +1479,7 @@ Good morning, Art Gary from California. How you doing?
 I'm fine, Gary.
 
 [01:16:26] Caller 21 (Gary):  
-Good. a couple things. First, last night, a woman called up asking what would happen if science could offer a definitive proof of the existence of God.
+Good. A couple things. First, last night, a woman called up asking what would happen if science could offer a definitive proof of the existence of God.
 
 [01:16:36] Art Bell:  
 Yes.
@@ -1562,7 +1562,7 @@ This is three four seven.
 Three four seven. Oh. That badge number. I think. Wait. I just heard something. I I have to go.
 
 [01:18:44] Art Bell:  
-All right. goodbye. See. Well, I see that line is functioning fine.
+All right. Goodbye. See. Well, I see that line is functioning fine.
 
 [01:20:16] Art Bell:  
 East of the Rockies, you're on the air.
@@ -3526,7 +3526,7 @@ Yes.
 That the Bureau of Alcohol, Tobacco, and Firearms is compiling a government database on the ownership of firearms in the United States.
 
 [02:28:16] Art Bell:  
-Oh. Well, they've been doing that for a long time. Now they've had records from people who have a license to sell firearms, and they've always held those records in ever-growing boxes. and now they are simply going to put those on on computers, so they have reference to it.
+Oh. Well, they've been doing that for a long time. Now they've had records from people who have a license to sell firearms, and they've always held those records in ever-growing boxes. And now they are simply going to put those on on computers, so they have reference to it.
 
 [02:28:37] Caller 45:  
 Well, I've got to tell you, I'm paranoid because in every case in history, registration followed was followed with confiscation.

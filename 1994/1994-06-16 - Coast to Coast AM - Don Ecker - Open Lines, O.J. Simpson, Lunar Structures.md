@@ -83,7 +83,7 @@ Oh, what are you listening on?
 Well, if you if you really don't want to talk,
 
 [00:25:18] Art Bell:  
-no, I'm just asking what station you're listening to.
+No, I'm just asking what station you're listening to.
 
 [00:25:21] Caller 1:  
 Well, I'm I'm not listening to yours right now.
@@ -1756,7 +1756,7 @@ Yes, I interviewed him just a couple of weeks ago, as a matter of fact.
 Right. Well, he's going to be talking about some of these lunar photos in the Clementine mission, and it's going to be interesting to get his feedback. But he also believes that this has to have independent verification. You know, if we can prove something like this, this will go a long step in showing the American public that there have been tremendous amounts of anomalies. But
 
 [01:30:57] Art Bell:  
-all right, what I would urge you to do is listen to Hoagland tomorrow night. I was told by many people who also attended that what he gave on our program, 5 hours worth, was more detailed than what he laid out.
+All right, what I would urge you to do is listen to Hoagland tomorrow night. I was told by many people who also attended that what he gave on our program, 5 hours worth, was more detailed than what he laid out.
 
 [01:31:10] Don Ecker:  
 Right.
@@ -1840,7 +1840,7 @@ Good good luck. Good luck.
 Right out of her home again.
 
 [01:33:58] Art Bell:  
-thank you for the call. We'll stay on top of that one.
+Thank you for the call. We'll stay on top of that one.
 
 [01:34:00] Caller 21 (Mark):  
 It'll be on national. I think it's they've got somebody from ABC coming in. It’s gonna get—
@@ -1879,19 +1879,19 @@ Yes, it was. I listened to the broadcast.
 Well, you know, so much of what Mr. Nichols says is, frankly, in about that same category that one is hard pressed to discern Mr. Nichols' jokes from serious allegations,
 
 [01:35:27] Caller 22:  
-very well put. There have been a number of suspicious suicides in Arkansas, totaling about 30 people. But it definitely was said as a joke on this local program. The other point was the CNN report that no shovel was found in the search in the grassy area behind the hotel.
+Very well put. There have been a number of suspicious suicides in Arkansas, totaling about 30 people. But it definitely was said as a joke on this local program. The other point was the CNN report that no shovel was found in the search in the grassy area behind the hotel.
 
 [01:35:51] Art Bell:  
 Now, CNN is reporting specifically there was no shovel found. In other words, they're trying to knock down what they recognize as a rumor. Or,
 
 [01:36:00] Caller 22:  
-yes, no. The police were searching with metal detectors in a wooded area behind the hotel.
+Yes, no. The police were searching with metal detectors in a wooded area behind the hotel.
 
 [01:36:06] Art Bell:  
 Yes, I knew that,
 
 [01:36:07] Caller 22:  
-but they have found nothing.
+But they have found nothing.
 
 [01:36:09] Art Bell:  
 Thank you.
@@ -1942,7 +1942,7 @@ Well, I guess that cinches it.
 Yeah, she's lying. That, that, that cinches it. You're right, Art. Now, if we end up having peace in North Korea,
 
 [01:41:40] Art Bell:  
-yes,
+Yes,
 
 [01:41:41] Caller 23 (Doctor Democrat):  
 I think Jimmy Carter should get the Nobel Peace Prize.
@@ -1966,7 +1966,7 @@ I s—I say let's come up with this slogan: "Peace in our time deserves a price 
 Right now, the reason they sent Carter over there,
 
 [01:42:13] Art Bell:  
-yes,
+Yes,
 
 [01:42:13] Caller 23 (Doctor Democrat):  
 because they couldn't send the Secretary of State.
@@ -2029,7 +2029,7 @@ Right. I mean, everything. They just got mountains and mountains of evidence, an
 Yes,
 
 [01:43:51] Caller 23 (Doctor Democrat):  
-but anyhow, I think President Clinton is doing an outstanding job. You know, you guys keep criticizing that you know Carter shouldn't have been a Jimmy Carter was the wrong guy to send over to North Korea and everything else. He's doing an outstanding job. You're criticizing the economy.
+But anyhow, I think President Clinton is doing an outstanding job. You know, you guys keep criticizing that you know Carter shouldn't have been a Jimmy Carter was the wrong guy to send over to North Korea and everything else. He's doing an outstanding job. You're criticizing the economy.
 
 [01:44:06] Art Bell:  
 No, what what I have said, Doc. Thank you for the call. Is that Warren Christopher would have been the right guy to send over? I don't know where you come up with this losing face business. I really don't. You're all wrong anyway, Doc. They, I think that clearly, if you look at this, if we jump on it, we are being duped. Look at what they're doing, folks. They're saying we withdraw from the international regime. We're going to kick out your inspectors, and we're going to disconnect your equipment. Well, that isn't what we're supposed to be negotiating about in the first place. It's a it's a reactor refueling that took place previously. We want them to explain what they did with the plutonium that we know they have. What do you think they're doing with that plutonium? making cute little piles of plutonium. Well, they're making bombs with that plutonium. That's what they're doing, and what they're doing right now is what they've been doing right along. They're stalling, and this is another very artful stall. They say they're going to take something away. They say, "Gee, if we just keep talking at a high level, we're going to give these things back and let your inspectors stay and the cameras stay." So then, what they achieve out of this is another stall. That's what this is. Peace in our time. Yeah, peace in our time. Yes, sure. Let's do that. Let's just bring the Nobel Prize forward and give it to Jimmy Carter now. Why wait? On the toll-free line, you're on the air. Hello.
@@ -2188,7 +2188,7 @@ through his Secretary of State,
 or even directly. But
 
 [01:52:47] Art Bell:  
-oh no, it's it is amazing. It's amazing, sir. The whole way this is occurring is amazing.
+Oh no, it's it is amazing. It's amazing, sir. The whole way this is occurring is amazing.
 
 [01:52:53] Caller 25 (Don):  
 And he said, "Our point is talked about some guy who's our point man in North Korea."
@@ -2284,7 +2284,7 @@ You wouldn't think they would do that. You would think a ground squirrel, lookin
 Yeah, but I guess we were in his way.
 
 [01:56:12] Art Bell:  
-you must have been disturbing a nest or something.
+You must have been disturbing a nest or something.
 
 [01:56:15] Caller 26 (Sean):  
 I don't know. It was by one of the big hotels we have here up on a Lake McDonald, which is about three hundred and eighty-two feet deep.

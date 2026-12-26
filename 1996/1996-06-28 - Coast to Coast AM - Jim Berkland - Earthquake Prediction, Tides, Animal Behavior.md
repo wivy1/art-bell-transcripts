@@ -1982,7 +1982,7 @@ The farmer, for example, looked around for his five cats. They were nowhere to b
 Jim, I guess I should ask you this. It's a good point to ask you this. If you had information and you were convinced there was going to be an eight-point or greater quake, either in southern or northern California, or anywhere for that matter, in a very populated area of the U.S., you would have to struggle, wouldn't you, before making such a prediction? I mean, predicting six or even six and a half quakes or something in that range is one thing. Predicting a massive killer quake is something else. Even for a man with your average,
 
 [02:10:20] Jim Berkland:  
-yeah,
+Yeah,
 
 [02:10:20] Art Bell:  
 wouldn't you have to sit down and think pretty hard about it before you?
@@ -2036,7 +2036,7 @@ And then I pulled out of my pocket that day's clipping from the L.A. Times showi
 People need to understand that are just tuning in this morning. You are predicting with an 85% assurance that there are going to be three earthquakes,
 
 [02:13:22] Jim Berkland:  
-at least three.
+At least three.
 
 [02:13:23] Art Bell:  
 L.A., San Francisco area, and Washington near Seattle, in the in this period between now and July 6th, so that's really sticking your neck out.
@@ -2138,13 +2138,13 @@ Really?
 And in the biggest quake in the eastern U.S. was in Charleston on October—on August 31 of 1886, and it was about a seven, maybe a little more.
 
 [02:20:00] Art Bell:  
-oh that'd be a big big quake in Charleston my gosh
+Oh that'd be a big big quake in Charleston my gosh
 
 [02:20:03] Jim Berkland:  
-and they still haven't really identified the fault that it occurred on but that a quake came after one day after the new moon and one day after perigee it was a classic seismic window
+And they still haven't really identified the fault that it occurred on but that a quake came after one day after the new moon and one day after perigee it was a classic seismic window
 
 [02:20:12] Art Bell:  
-again and again and again the same thing.
+Again and again and again the same thing.
 
 [02:20:16] Art Bell:  
 West of the Rockies, you're on the air with Jim Berkland. Hello.
@@ -2165,7 +2165,7 @@ Yes.
 And before moving,
 
 [02:20:39] Art Bell:  
-yes, I was.
+Yes, I was.
 
 [02:20:39] Caller 14 (John):  
 Yeah, before moving to Portland 7 years ago, I lived 21 years in Hawaii. Oh. And also studied quite a bit of geology under Dr. Gary Stice at the University of Hawaii, and the Big Island of Hawaii records something in the neighborhood of 1,200 tremblers a year.
@@ -2177,7 +2177,7 @@ Okay, but that's that's volcano related, isn't it?
 Yeah, but
 
 [02:21:05] Art Bell:  
-what surprised me was the statement he made about the eight point something or another that occurred in Hawaii. That one did take me by. Listen, I'm going to ask both of you to hold on. Can you both hold on? Sure. All right, fine. Then holding you are. This is CBC.
+What surprised me was the statement he made about the eight point something or another that occurred in Hawaii. That one did take me by. Listen, I'm going to ask both of you to hold on. Can you both hold on? Sure. All right, fine. Then holding you are. This is CBC.
 
 [02:22:08] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
@@ -2198,7 +2198,7 @@ We Are the Earthquake Generation.
 Yep.
 
 [02:23:06] Caller 14 (John):  
-and one of the the theories that Dr. Goodman put forth was that earthquakes happened around the globe in a reciprocal fashion. In other words, when we had something happen in Japan, a short time later, essentially on the other side of the globe, perhaps Europe or Africa, something would happen, and then next thing you knew, something in Siberia would happen, and then it would jump back over to the other side, and something would happen in the United States. And and I'm sure I'm not doing the man justice in explaining it this way, but that was that's the core of what I remember. I was wondering if you subscribe to that or saw any substantiation to that in your research.
+And one of the the theories that Dr. Goodman put forth was that earthquakes happened around the globe in a reciprocal fashion. In other words, when we had something happen in Japan, a short time later, essentially on the other side of the globe, perhaps Europe or Africa, something would happen, and then next thing you knew, something in Siberia would happen, and then it would jump back over to the other side, and something would happen in the United States. And and I'm sure I'm not doing the man justice in explaining it this way, but that was that's the core of what I remember. I was wondering if you subscribe to that or saw any substantiation to that in your research.
 
 [02:23:53] Jim Berkland:  
 Well, the problem is with the Ring of Fire having 80% of our major quakes and happening about once a month. You're always bouncing around the Ring of Fire, and you can always say, "Aha, that one was a result of this one."
@@ -2207,7 +2207,7 @@ Well, the problem is with the Ring of Fire having 80% of our major quakes and ha
 Yeah,
 
 [02:24:08] Jim Berkland:  
-and you need a better pattern than that. That's the same thing that Gordon Michael Scallion's been talking about, also.
+And you need a better pattern than that. That's the same thing that Gordon Michael Scallion's been talking about, also.
 
 [02:24:14] Art Bell:  
 That's right.
@@ -2357,7 +2357,7 @@ So obviously, when you've got great masses of earth opposing with great pressure
 You create electromagnetic energy. Yeah, all of the you know the quartz minerals under stress as a radio man. You know how you
 
 [02:31:29] Art Bell:  
-sure
+Sure
 
 [02:31:29] Jim Berkland:  
 produce radio signals. It's like the Earth is saying SOS, SOS, and we have been misinterpreting a lot of our signals, but they're there.
@@ -2438,7 +2438,7 @@ Yes.
 investigator, is currently working with some of this material, which is layered 20 and 30 layers of magnesium, bismuth,
 
 [02:36:00] Jim Berkland:  
-yeah,
+Yeah,
 
 [02:36:00] Art Bell:  
 and zinc.
@@ -2447,7 +2447,7 @@ and zinc.
 Unlikely collection of elements.
 
 [02:36:04] Art Bell:  
-an incredibly unlikely collection, and she has now said to me, "This is the most interesting thing she has ever followed in her whole career." They've been to some of the nation's top scientists, the rare metals people, the companies that might do this kind of work, who say they haven't done this kind of work. Department of Defense. Nobody can figure out what the hell this is. What can you tell me anything at all, or do you know anything about bismuth as a as a material layered like this? Any guesses?
+An incredibly unlikely collection, and she has now said to me, "This is the most interesting thing she has ever followed in her whole career." They've been to some of the nation's top scientists, the rare metals people, the companies that might do this kind of work, who say they haven't done this kind of work. Department of Defense. Nobody can figure out what the hell this is. What can you tell me anything at all, or do you know anything about bismuth as a as a material layered like this? Any guesses?
 
 [02:36:35] Jim Berkland:  
 It's seldom the only bismuthinite is the only mineral I ever heard of that had bismuth in it. It's extremely rare, and to for Linda Howe to comment like that after all of the experience that she's had, that really makes it exciting. I just can't wait for the next chapters to unfold.
@@ -2465,7 +2465,7 @@ I have one on my wall, a small device like that, set up for the Peru scare back 
 Yes,
 
 [02:37:53] Jim Berkland:  
-and there was a company here in Silicon Valley that was making up a bunch of these. They hoped to sell down there, but they—I got the prototype, and and they didn't do much of a market. And the quakes never happened.
+And there was a company here in Silicon Valley that was making up a bunch of these. They hoped to sell down there, but they—I got the prototype, and and they didn't do much of a market. And the quakes never happened.
 
 [02:38:05] Art Bell:  
 But it does work, doesn't it?
@@ -2486,7 +2486,7 @@ There are a lot of things that we don't understand about magnetism, gravity, ear
 All right, back now to Jim Berkland.
 
 [02:40:08] Art Bell:  
-Jim, are you there? Jim. Hello, Jim. oh. oh. He says we might have lost Jim. No, we haven't. Yeah. Here he is. There you are.
+Jim, are you there? Jim. Hello, Jim. Oh. Oh. He says we might have lost Jim. No, we haven't. Yeah. Here he is. There you are.
 
 [02:40:21] Jim Berkland:  
 Okay.

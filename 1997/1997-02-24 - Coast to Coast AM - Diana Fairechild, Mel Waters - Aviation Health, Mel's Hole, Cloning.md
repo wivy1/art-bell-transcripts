@@ -2841,7 +2841,7 @@ Have you noticed the ripple effect from the Courtney Brown affair that people ar
 Oh well, they're always going to be gun shy, and I'm always going to continue to present this stuff that's out on the edge. You know, I don't care. Hey, I love it. You know, that's what I do, and everybody else can do what they do, and I'll do what I do, and I'll be happy, and they'll be happy, and everybody up and down the dial can sit and argue about politics all they want. There's other stuff in the world, correct? Like cloning, for example. Cloning,
 
 [02:51:11] Caller 25:  
-and then there's Will. Would you like to have Will cloned?
+And then there's Will. Would you like to have Will cloned?
 
 [02:51:15] Art Bell:  
 Ah, no.
@@ -2898,7 +2898,7 @@ How you doing?
 Pretty good. About Mel,
 
 [02:52:39] Art Bell:  
-yeah.
+Yeah.
 
 [02:52:39] Caller 26 (Frog):  
 The way I would see it, there's basically two options he has. One, he can play the fool in shining armor, surround himself with media, and go up against the government. Or two, I've always had a saying that I'm a pacifist due to cowardice. You know, he can take as much as he can get, change his name, and run like the coward he truly is. You know.
@@ -3051,7 +3051,7 @@ Well, you know, I said the same thing, but actually, if what Mel says is true, t
 Yeah. Then get a whole bunch of people out there. They can't arrest everybody, I would think. But
 
 [03:00:30] Art Bell:  
-well, they wouldn't arrest everybody. They simply wouldn't let them on the property, and they would arrest him. I mean, I do understand his problem.
+Well, they wouldn't arrest everybody. They simply wouldn't let them on the property, and they would arrest him. I mean, I do understand his problem.
 
 [03:00:37] Caller 29 (Max):  
 Yeah, I can sympathize a little bit. But anyway, I called about a different thing when you had Mister Strieber on.
@@ -3090,7 +3090,7 @@ Yeah, that's quite possible.
 Now, now maybe that's, you know, maybe that maybe I've dealt with too many stories of this kind, and I'm getting to the point where I see conspiracy behind everything. But yeah,
 
 [03:03:27] Caller 30:  
-well, no, I don't think so. I think I, I, I mean, I, I would rather be overly paranoid than naive about things. You know, I would rather say I knew it.
+Well, no, I don't think so. I think I, I, I mean, I, I would rather be overly paranoid than naive about things. You know, I would rather say I knew it.
 
 [03:03:37] Art Bell:  
 Yeah.

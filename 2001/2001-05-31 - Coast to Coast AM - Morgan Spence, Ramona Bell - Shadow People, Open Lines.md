@@ -2384,7 +2384,7 @@ That's right.
 Attitude, but no, no,
 
 [03:05:59] Art Bell:  
-huh? No, huh?
+Huh? No, huh?
 
 [03:06:00] Caller 15:  
 Not from what I've seen from my husband's friends.
@@ -2414,7 +2414,7 @@ What do you think of this whole shadow being thing?
 Sometimes I have a hard time with some of the callers,
 
 [03:06:58] Art Bell:  
-yeah.
+Yeah.
 
 [03:06:58] Caller 15:  
 Some of the experiences, but no, I believe in a lot of the things that are on the show, to a point. I think there are so many things out there that you just can't explain.
@@ -2543,7 +2543,7 @@ That'll be great. The problem though is that it's eleven thirty in the morning h
 True,
 
 [03:15:28] Caller 16 (Marius):  
-it's almost midday, so it's not going to be all night show.
+It's almost midday, so it's not going to be all night show.
 
 [03:15:33] Art Bell:  
 No, that's true. Although I suppose they could tape it and then people could respond live on the internet. That would be one way to do it.
@@ -2684,7 +2684,7 @@ Not to worry. Well, I hope that I hope you can figure out what you're seeing. I 
 But this vortex thing-if you could really do some stuff on that, because like my research and my cross-referencing and everything-that's the one area I haven't really dabbled in, and I was just getting to hit to that. I just
 
 [03:25:11] Art Bell:  
-well, it makes sense. Listen on the air. It makes sense. Vortices make sense. We live in a planet that where where magnetism and gravity are basic effects, like the wind and the rain. You know the elements. These are part of what we live with on Earth, and there are areas of anomalous behavior. And these areas of anomalous behavior, I think, like like the Bermuda Triangle, for example. These areas are not a surprise to me. It would be a surprise if we didn't have them. There are a lot of magnetically anomalous areas on the globe, and strange things do happen in these areas. On the international line, you're on the air. Where are you, please?
+Well, it makes sense. Listen on the air. It makes sense. Vortices make sense. We live in a planet that where where magnetism and gravity are basic effects, like the wind and the rain. You know the elements. These are part of what we live with on Earth, and there are areas of anomalous behavior. And these areas of anomalous behavior, I think, like like the Bermuda Triangle, for example. These areas are not a surprise to me. It would be a surprise if we didn't have them. There are a lot of magnetically anomalous areas on the globe, and strange things do happen in these areas. On the international line, you're on the air. Where are you, please?
 
 [03:26:09] Caller 18 (George):  
 Well, fabulous. This is George calling from Oslo, Norway.
@@ -2864,7 +2864,7 @@ Ah, and that's a that's a good logical possibility. And I will ask the next scie
 Sounds great. I got one last thing, and then I'll let you go
 
 [03:34:42] Art Bell:  
-very quickly.
+Very quickly.
 
 [03:34:43] Caller 19 (Ken):  
 Very big part of my family, and I just realized that my children have listened to you prenatally, and every night that they've been on this earth, Art Bell's been on the radio. So I wish you a good night.
@@ -2894,7 +2894,7 @@ Well, no. That's a big secret, as you know. Right now, I think that when we find
 Yeah. Another one I wanted to ask you about. I think remember there was a program you did called Granite Spaceship, and the guy offered
 
 [03:36:06] Art Bell:  
-yes
+Yes
 
 [03:36:07] Caller 20 (Pete):  
 the possibility of you going up to see this guy working in his shed.

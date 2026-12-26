@@ -5,7 +5,7 @@
 **Topics:** Space Solar Power, HAARP, Open Lines
 
 [00:00:14] Art Bell:  
-From the High Desert and the Great American Southwest, I bid you all good evening and good morning, respectively, across these time zones stretching from the Tahitian and Hawaiian Islands And visions of candy canes, all the way across to the Caribbean and the U.S. Virgin Islands. Got it right that time. Down into South America and North, we believe all the way to the pole. This is Coast to Coast AM, and yes, we're live talk radio all night long, and we go eclectic. This morning, my guest is going to be David Kagan. What a great surprise it was! As you know, I'm a great science fiction fan. I guess everybody knows that by now. Only we're going to mix a little science fiction with a little science fact. David wrote a book called Sunstroke that I had read some number of years ago. Is actually one of my favorites in the genre of the Andromeda strain genre. Yes, but certainly a different kind of book. The thing about this book, though, is that this novel you see is based on the true life $19.5 million alternative energy proposal prepared by NASA and the Department of Energy. The story explores the disastrous potential of this particular project. Someday could certainly be fact, and we'll find out how far they're going with it or intend to go with it, and exactly what it's all about. But I can tell you this much: as you know, we need alternative energy very much, and some people work on cold fusion or zero point zero point energy and you know various machines. Well, this is a real project. To put a satellite in orbit, where of course without without the dense you know atmosphere, why you can collect sunlight in a very very efficient manner and convert it to energy. Then, of course, you've got a problem of how to get it down to the earth. You can't run a cable, so you you what you can do is send it by microwave. And that is how sunstroke begins. He's written another book as well, and we will explore that. So it'll be a science fiction laden, fun kind of morning this morning, and I think you're going to enjoy it. Stay tuned because that is coming up next. it it really is pretty cool, you know, to read a book and be a fan of an author, a book for a long time, and then suddenly get a letter from him with a second copy. Now I have two copies of Sunstroke. This one signed, I might add. You know, it's something that you've really enjoyed years ago, and and then to get a letter and find out he's a fan of the show, has been listening to the show. That's David Kagan. Since 1986, Mr. Kagan has headed the Spectroscan Corporation, that being a consulting firm specializing in metallurgical testing and analysis of ferrous and non-ferrous alloys and composite materials. The company employs various non-destructive inspection techniques, including ultrasonics, radio radiography, radiography, I guess it would be, and eddy current electrical conductivity. Kagan is a graduate of Northrop University with a bachelor of science degree in metallurgical engineering. He has been under contract with the quality control research and development department at Northrop, the California-based manufacturer of the Stealth B two bomber. That takes me back to the composite materials part, and the MX missile. Kagan has participated in the nondestructive testing programs for the F-5E and YF-17 jet fighter interceptor projects at Edwards Air Force Base. A lot of you know where that is, about 75 miles northeast of LA. Also served as consultant for the Materials Research Group at Rockwell International Space Division in Downey, California, for the Garrett Auxiliary Power Division in Tempe, Arizona, and for other firms and military bases throughout the state of Arizona. So, he's got the right background. That's for darn sure. and as I told you, I loved his book, Sunstroke. Here he is, David Kagan. David, are you there?
+From the High Desert and the Great American Southwest, I bid you all good evening and good morning, respectively, across these time zones stretching from the Tahitian and Hawaiian Islands And visions of candy canes, all the way across to the Caribbean and the U.S. Virgin Islands. Got it right that time. Down into South America and North, we believe all the way to the pole. This is Coast to Coast AM, and yes, we're live talk radio all night long, and we go eclectic. This morning, my guest is going to be David Kagan. What a great surprise it was! As you know, I'm a great science fiction fan. I guess everybody knows that by now. Only we're going to mix a little science fiction with a little science fact. David wrote a book called Sunstroke that I had read some number of years ago. Is actually one of my favorites in the genre of the Andromeda strain genre. Yes, but certainly a different kind of book. The thing about this book, though, is that this novel you see is based on the true life $19.5 million alternative energy proposal prepared by NASA and the Department of Energy. The story explores the disastrous potential of this particular project. Someday could certainly be fact, and we'll find out how far they're going with it or intend to go with it, and exactly what it's all about. But I can tell you this much: as you know, we need alternative energy very much, and some people work on cold fusion or zero point zero point energy and you know various machines. Well, this is a real project. To put a satellite in orbit, where of course without without the dense you know atmosphere, why you can collect sunlight in a very very efficient manner and convert it to energy. Then, of course, you've got a problem of how to get it down to the earth. You can't run a cable, so you you what you can do is send it by microwave. And that is how sunstroke begins. He's written another book as well, and we will explore that. So it'll be a science fiction laden, fun kind of morning this morning, and I think you're going to enjoy it. Stay tuned because that is coming up next. It it really is pretty cool, you know, to read a book and be a fan of an author, a book for a long time, and then suddenly get a letter from him with a second copy. Now I have two copies of Sunstroke. This one signed, I might add. You know, it's something that you've really enjoyed years ago, and and then to get a letter and find out he's a fan of the show, has been listening to the show. That's David Kagan. Since 1986, Mr. Kagan has headed the Spectroscan Corporation, that being a consulting firm specializing in metallurgical testing and analysis of ferrous and non-ferrous alloys and composite materials. The company employs various non-destructive inspection techniques, including ultrasonics, radio radiography, radiography, I guess it would be, and eddy current electrical conductivity. Kagan is a graduate of Northrop University with a bachelor of science degree in metallurgical engineering. He has been under contract with the quality control research and development department at Northrop, the California-based manufacturer of the Stealth B two bomber. That takes me back to the composite materials part, and the MX missile. Kagan has participated in the nondestructive testing programs for the F-5E and YF-17 jet fighter interceptor projects at Edwards Air Force Base. A lot of you know where that is, about 75 miles northeast of LA. Also served as consultant for the Materials Research Group at Rockwell International Space Division in Downey, California, for the Garrett Auxiliary Power Division in Tempe, Arizona, and for other firms and military bases throughout the state of Arizona. So, he's got the right background. That's for darn sure. And as I told you, I loved his book, Sunstroke. Here he is, David Kagan. David, are you there?
 
 [00:05:23] David Kagan:  
 Yes, Mr. Bell, and I want to thank you for having me on your coast to coast show. I'm real proud to be here with you tonight.
@@ -935,7 +935,7 @@ So if it's clear, you could go outside right now, look at the moon and imagine i
 Precisely, it will cast a shadow. It will interfere with optical astronomy. Professor Fred Hoyle, he is the Plumian Professor, Cambridge University in England. He has written about this subject. He is against the satellite project because it will interfere with optical astronomy, and this is a bugaboo. As Professor Hoyle explained it, the there's only about sixty three days, sixty three nights during the year that astronomers are able to make decent observations of the skies because of the atmospheric disturbances going on, because of clouds, because of the moon itself. Now the satellite is going to cut down on those days. It's going to be bad for optical astronomy. Sure, we've got the solar, the Hubble Space Telescope up there, but even it may be impacted by a solar power satellite in orbit.
 
 [01:15:24] Art Bell:  
-Indeed. just an idle curiosity question.
+Indeed. Just an idle curiosity question.
 
 [01:15:28] David Kagan:  
 Yes.
@@ -1040,7 +1040,7 @@ They can release in the book they release the jets over that area. Now, in reali
 All right, hold it right there. We'll pick it up and go to the phones in this next hour. My guest is David Kagan. He wrote Sunstroke. It'll be a movie shortly. His next book is Doom Watch. And we'll be right back.
 
 [01:24:17] Art Bell:  
-My guest is David Kagan. He's written one of my favorite science fiction books of all time. It's called Sunstroke. He's got another book coming out shortly called *Doom Watch*. Both of them, worryingly, based on real projects planned now underway. One has a kind of inverse relationship to the HAARP project in Alaska. It would collect from the sun in space, from geosynchronous orbit, a platform of solar collectors, literally miles in size, and then translate that energy into microwave and beam it back to Earth. We've been discussing the implications of this. The output of that, by the way, would be equivalent to about five nuclear generating plants. So that gives you an idea of the size of the project. It would burn its way through various layers of atmosphere, with some kind of disconcerting results, ruining AM radio, shortwave. It would be light. It would disturb the astronomers, and the possibilities for a weapons systems for the military would be absolutely irresistible. This would be a beam weapon, literally cooking anything below it, as you would cook a piece of meat in a microwave oven. Just one more item, so that you know who you're talking to. David Kagan has headed the Spectroscan Corporation, a consulting firm specializing in metallurgical testing, analysis of ferrous and non-ferrous alloys, and composite materials. He is a graduate of Northrop University with a bachelor of science degree in metallurgical engineering. Has been under contract with the Quality Control Research and Development Department at Northrop, you know Northrop, the California-based manufacturer of the Stealth B-2 bomber and the MX missile, has participated in the non-destructive testing programs for the F-5E and YF-17 jet fighter interceptor projects at Edwards, 75 miles north of Los Angeles, has served as consultant for the Materials Research Group at Rockwell International Space Division in Downey, California, and so forth. So, I wanted you to know who you're talking to. It is indeed a science fiction novel, Sunstroke. However, definitely one of my personal favorites. and it's got it's worth a serious discussion here. Unfortunately, because they actually are planning to do it. So, in a moment, we'll take care of a little bit of business. Back to David Kagan, and we will begin to take your call. Now, back to David. David Kagan. David, where is it you're located down in Arizona, somewhere?
+My guest is David Kagan. He's written one of my favorite science fiction books of all time. It's called Sunstroke. He's got another book coming out shortly called *Doom Watch*. Both of them, worryingly, based on real projects planned now underway. One has a kind of inverse relationship to the HAARP project in Alaska. It would collect from the sun in space, from geosynchronous orbit, a platform of solar collectors, literally miles in size, and then translate that energy into microwave and beam it back to Earth. We've been discussing the implications of this. The output of that, by the way, would be equivalent to about five nuclear generating plants. So that gives you an idea of the size of the project. It would burn its way through various layers of atmosphere, with some kind of disconcerting results, ruining AM radio, shortwave. It would be light. It would disturb the astronomers, and the possibilities for a weapons systems for the military would be absolutely irresistible. This would be a beam weapon, literally cooking anything below it, as you would cook a piece of meat in a microwave oven. Just one more item, so that you know who you're talking to. David Kagan has headed the Spectroscan Corporation, a consulting firm specializing in metallurgical testing, analysis of ferrous and non-ferrous alloys, and composite materials. He is a graduate of Northrop University with a bachelor of science degree in metallurgical engineering. Has been under contract with the Quality Control Research and Development Department at Northrop, you know Northrop, the California-based manufacturer of the Stealth B-2 bomber and the MX missile, has participated in the non-destructive testing programs for the F-5E and YF-17 jet fighter interceptor projects at Edwards, 75 miles north of Los Angeles, has served as consultant for the Materials Research Group at Rockwell International Space Division in Downey, California, and so forth. So, I wanted you to know who you're talking to. It is indeed a science fiction novel, Sunstroke. However, definitely one of my personal favorites. And it's got it's worth a serious discussion here. Unfortunately, because they actually are planning to do it. So, in a moment, we'll take care of a little bit of business. Back to David Kagan, and we will begin to take your call. Now, back to David. David Kagan. David, where is it you're located down in Arizona, somewhere?
 
 [01:28:14] David Kagan:  
 Yes, I'm in Phoenix, Arizona.
@@ -2240,7 +2240,7 @@ Okay.
 If these Earth changes occur,
 
 [02:45:27] Art Bell:  
-yes.
+Yes.
 
 [02:45:27] Caller 17:  
 Would we still be calling on the east of the Rockies if we'd be on the west?
@@ -2285,7 +2285,7 @@ Oh, well.
 I drool about her a lot on the radio and
 
 [02:46:40] Caller 17:  
-well you can't be everywhere at once.
+Well you can't be everywhere at once.
 
 [02:46:43] Art Bell:  
 Well, I could have been there if she'd been there. I guarantee you, I'd have found a way to be there. So anyway, thank you very much for the call, sir. And I don't know that I would put that on into the category of breaking news. It would have been heartbreaking news. Would have been in the category of heartbreaking news. On the first first time callers call area 702-727-1222. No no no no no no no no.
@@ -2441,7 +2441,7 @@ I think it came across. I think I heard the number 980, uh, uh, X-B-Q AM
 in in Bristol
 
 [02:50:28] Caller 18 (Russell):  
-in Bristol right
+In Bristol right
 
 [02:50:29] Art Bell:  
 It was on the air in Bristol, Tennessee? Well, anyway, everybody in Bristol, Tennessee, should go down to the meeting Monday morning.
@@ -2471,10 +2471,10 @@ I got alarmed at a fax you got a little while back about humans are the only one
 to survive. That
 
 [02:53:16] Caller 19 (Sue):  
-yes,
+Yes,
 
 [02:53:16] Art Bell:  
-that's right.
+That's right.
 
 [02:53:16] Caller 19 (Sue):  
 To me, that strikes of Nazi Germany, fascism, and I was wondering, you know, who that individual thought the defined as the weak, the ones that didn't have the money, or I mean, in this case, not it wouldn't be the Jews, but the ones that didn't have the money and the power, or
@@ -2498,13 +2498,13 @@ Well, the other side is, as I said to the faxer, “We are the only ones with th
 but that isn't well. Another
 
 [02:54:20] Art Bell:  
-yes, it is.
+Yes, it is.
 
 [02:54:21] Caller 19 (Sue):  
 Well, to divine me, I assume the faxer doesn't think of himself as weak, but you never know. I mean,
 
 [02:54:27] Art Bell:  
-animals apparently don't have consciences the way we do.
+Animals apparently don't have consciences the way we do.
 
 [02:54:31] Caller 19 (Sue):  
 Well, or intellects, and in other words, you can have a weak body but a brilliant intellect and still be, you know.
@@ -2838,7 +2838,7 @@ No, I'm not singing tonight. I'm doing a lot of listening. But this, I wanted to
 Yes,
 
 [03:06:45] Caller 23:  
-Was very interesting to me because of an incident that happened on November the 12th while I was visiting La Habra, California, and I was watching a movie in the evening, and it was interrupted rather unprofessionally with a unedited news slip. and the news slip had to do with a announcer reporting an orbital laser firing
+Was very interesting to me because of an incident that happened on November the 12th while I was visiting La Habra, California, and I was watching a movie in the evening, and it was interrupted rather unprofessionally with a unedited news slip. And the news slip had to do with a announcer reporting an orbital laser firing
 
 [03:07:19] Caller 23:  
 Over Santa Barbara, California, setting forest fires. And it had shown it was a high altitude photography, and it was on. It was not still; it was live action, and it was a newscaster. And it set about twelve, or say eight to ten fires around Santa Barbara. And I thought, " Well, this is is slipped out of

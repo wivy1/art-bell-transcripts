@@ -1707,7 +1707,7 @@ Yeah.
 Tom Hanks and Steven Spielberg are doing a lot to make that awareness. I've been in contact with their people and
 
 [02:05:38] Art Bell:  
-now that was Dan. When you look at the opening scenes of the hitting of the beach, I can't imagine anything in hell that could be worse.
+Now that was Dan. When you look at the opening scenes of the hitting of the beach, I can't imagine anything in hell that could be worse.
 
 [02:05:50] Dannion Brinkley:  
 Yeah, well, I mean, nine thousand. You know, we lost what nine thousand people, seventy five hundred in the first day, and nine thousand literally after the count, and it was horrible. And I want us to be aware and appreciative of these people, and I love to be around them, and I'll be there tomorrow. I'm I'll be there all day tomorrow working because there's a lot of guys who are close to there, and I want to be on this salute on this day in Los Angeles, which is where I am now. I want to be there for them, and I beg everybody because there's a lot of us veterans out there, and we've kind of lost sight of that. And there's a whole new merging paradigm in the medical community, like we all see HMOs and managed care. And I believe that if we take the time to be there, the I think that the VA and you hear all these stories and all these horror stories and bureaucracies and stuff. But I know a lot of these people. I talk to them. I see, and there is an opportunity to change a whole merging paradigm in healthcare and medicine. And I think that the VA is right now one of the most one of the most open to alternative and complementary integrative therapies, they are looking everywhere they can to find the best treatment, no matter what it is. If it was, you know, from chiropractic to using prayer to aromatherapies or Ayurvedic medicines, homeopathy, they are open. They don't listen to the NIH and they don't listen to all the other agencies that control and manipulate it. They are willing to give it a try.
@@ -1767,7 +1767,7 @@ I understand.
 You know,
 
 [02:09:32] Art Bell:  
-none of this happens for free.
+None of this happens for free.
 
 [02:09:33] Dannion Brinkley:  
 Well, and I have to pay people to train, and I have a staff that runs, and we have to have assessments, and you know, it just takes money. And
@@ -1785,7 +1785,7 @@ I know.
 But I need people to do bookkeeping and do little fundraisers and you know anything that anybody wants to come. There are many talents,
 
 [02:12:02] Art Bell:  
-many different talents. Well,
+Many different talents. Well,
 
 [02:12:04] Dannion Brinkley:  
 you when you go through what I've been through, Art, and you see this, what I know absolutely unequivocally, and you bring back things with you that are, are you know you can't argue with them. You see what's occurring, and the fact that we get a chance, like I get a chance in my life at a certain period at a certain time to make my greatest impact. That's why I push hard about Egypt, and I believe that. I look at what we've done.
@@ -1860,7 +1860,7 @@ But he's the guy that that look at look at what we did, Art. Think of this. As a
 I know. But
 
 [02:16:22] Dannion Brinkley:  
-because of us coming together, he's now being able that Zahi and the Egyptian archeologist, I mean the Egyptian Egyptology, the Society and of Antiquities are going to let him open the shaft.
+Because of us coming together, he's now being able that Zahi and the Egyptian archeologist, I mean the Egyptian Egyptology, the Society and of Antiquities are going to let him open the shaft.
 
 [02:16:37] Art Bell:  
 Know it's absolutely incredible. Hold on, hold on, Dan. We'll be right back. Believe me, and we'll get to the phones.
@@ -1977,7 +1977,7 @@ I've gotten a hold of HarperCollins, and I want to know about his third book. Th
 Well,
 
 [02:24:43] Dannion Brinkley:  
-it's called "If It's True, What Shall We Do?"
+It's called "If It's True, What Shall We Do?"
 
 [02:24:45] Art Bell:  
 I know a lot about it. I know he's down to the last chapter.
@@ -2013,7 +2013,7 @@ Yeah, the ready room.
 Yeah, where you can sweat, get ready for your appearance, and and generally talk to the other people who are going to be guests. So you're saying you've sat in green rooms with astronauts and their handlers. You said, I want to be real clear about this. And their handlers were telling them what, Dan?
 
 [02:27:57] Dannion Brinkley:  
-that they couldn't talk about what they had seen. I mean, these are some pretty famous.
+That they couldn't talk about what they had seen. I mean, these are some pretty famous.
 
 [02:28:02] Art Bell:  
 I've never heard you say this one before.

@@ -19,7 +19,7 @@ That's correct, Art. Thank you very much.
 Wonderful, and welcome to the program, Stan. I found the fax, excuse me, the piece of email that you sent me across this wonderful internet we've got fascinating, and so I want to ask you in person for the audience a little bit of some of what is contained in the fax. I mean, it is absolutely incredible. First of all, how did you become involved with these kinds of aircraft, with these kinds of spacecraft, with this kind of research? What were you doing that got you involved?
 
 [00:11:38] Stan Deyo:  
-Well, first of all, I went to the Air Force Academy as a cadet, and while I was at the academy, I was inducted into a special black project, I suppose would be the best word to use, that intelligence project, which did teach me a lot of physics that is not mainline stuff. When I left the academy, I went back to Dallas, Texas, where I was raised. and a few years passed, and I did private research in developing a new kind of propulsion for aircraft that would, in essence, make a circular winged flying disc using a plasma, a moving plasma, to serve as the wing.
+Well, first of all, I went to the Air Force Academy as a cadet, and while I was at the academy, I was inducted into a special black project, I suppose would be the best word to use, that intelligence project, which did teach me a lot of physics that is not mainline stuff. When I left the academy, I went back to Dallas, Texas, where I was raised. And a few years passed, and I did private research in developing a new kind of propulsion for aircraft that would, in essence, make a circular winged flying disc using a plasma, a moving plasma, to serve as the wing.
 
 [00:12:16] Art Bell:  
 All right, all right. Already, Stan, you're going to get ahead of me. Now we've got to reduce this down to what the average person can understand. I'm a little technically minded, but when you begin talking about new propulsion systems, explain to a layman how that might work.
@@ -49,7 +49,7 @@ You say here I was not at Roswell. I've never seen an alien, to my knowledge. No
 Let me divide it this way. Before 1952, I don't believe that any of the sightings or contacts were ours or were man-made. After that, yes, a great deal of them. But in 1958, worldwide research in over 100 companies and universities across the planet, working in those propulsion systems and publishing, I might add, in the trade journals, the electronics journals, and aerodynamics journals, stopped. Stop publishing in the same month all across the world as though some invisible hand had put a muzzle on them. Not just the U.S. government; it went across national boundaries. And after that, public information was about zilch on electrogravitic propulsion or anti-gravity.
 
 [00:15:41] Art Bell:  
-All right, is that what it is, Stan? is it is it actually anti gravity? And I guess I've got to have you explain it again. If it's anti gravity, can you explain how it how it works? Can you again? Remember, we're just poor lay people.
+All right, is that what it is, Stan? Is it is it actually anti gravity? And I guess I've got to have you explain it again. If it's anti gravity, can you explain how it how it works? Can you again? Remember, we're just poor lay people.
 
 [00:15:56] Stan Deyo:  
 All right. Two things. When I first started this, I was designing an aircraft which used air that had been slightly heated in temperature, well heated a lot, and had electric current running through it over the top of the saucer shape, and this caused the air to move in a in a tight pattern around the craft and up to the core and swirl like a bumblebee. It's like instead of having a propeller, you have electrons moving the air around the craft. Now that's an aircraft. Later developments, or in fact the earlier developments, I didn't know about the time in the U.S. research had developed some very complex toroidal coils, ring-shaped, smoke ring-shaped, flat coils. They look somewhat like the Pharaoh's headband, if you can remember that way. They've got the little stripes running around the headband of the Pharaoh's little ring that he used to wear on his head.
@@ -1159,7 +1159,7 @@ And I was wondering, I'm going to be moving within the next couple of days down 
 How do you feel about going the other way? I mean, a lot of people are leaving California and going to Oregon. You're going from Oregon to California.
 
 [01:57:35] Caller 14 (Mark):  
-Well, I'm basically leaving because some of the employment where I'm at right now isn't isn't too great. so I'm probably going to be going down there to look for work. And I heard it's not too bad down there.
+Well, I'm basically leaving because some of the employment where I'm at right now isn't isn't too great. So I'm probably going to be going down there to look for work. And I heard it's not too bad down there.
 
 [01:57:52] Art Bell:  
 Well,

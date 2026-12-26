@@ -523,7 +523,7 @@ Physically, they have done things to me that have caused me pain, but I have not
 You sound like my dentist. No, no. How much pain?
 
 [00:37:37] Michelle LaVigne:  
-Enough pain that I've been in tears. often though I found that when I'm if they're doing something that hurts me, if I tell them they're doing something that hurts me, if I tell them that it hurts, they stop the pain. They might not stop the procedure, but they do something to numb me from not feeling the pain.
+Enough pain that I've been in tears. Often though I found that when I'm if they're doing something that hurts me, if I tell them they're doing something that hurts me, if I tell them that it hurts, they stop the pain. They might not stop the procedure, but they do something to numb me from not feeling the pain.
 
 [00:37:55] Art Bell:  
 Well, that's better than my dentist most times. All right. Actually, I'm cool to her. She's very nice. She's a pain-free dentist and very nice lady.
@@ -532,7 +532,7 @@ Well, that's better than my dentist most times. All right. Actually, I'm cool to
 Look, it's always good to be nice to your dentist because you're going to have to go back.
 
 [00:38:10] Art Bell:  
-Oh well, that's well said. Yes. all right. Suppose I, at my late age now I'm fifty. Suppose I were to begin to be abducted. Could I do anything about it? First of all, could I prevent it?
+Oh well, that's well said. Yes. All right. Suppose I, at my late age now I'm fifty. Suppose I were to begin to be abducted. Could I do anything about it? First of all, could I prevent it?
 
 [00:38:26] Michelle LaVigne:  
 Well, the thing is, and this is an answer that not many people are going to like, especially people who are experiencing this. I have yet to find one thing that people say works to prevent an abduction that actually does prevent the abduction.
@@ -808,7 +808,7 @@ I like you guys.
 I'd like to ask her when you ask her about her kids. I'd like to know why she doesn't definitively get some DNA tests and prove, you know, whether they belong to her and her husband. All right. Well. And if she has a particular type blood type, I'd like to know.
 
 [00:56:38] Art Bell:  
-All right, all right. Well, I did ask definitively whether they were the children of yourself and your husband. You said yes. so, I don't feel inclined to probe beyond that. I don't care whether you've had blood tests or not. But I would like to know what I meant to ask some time ago, and that was whether you have ever seen a child that you believe may have been yours.
+All right, all right. Well, I did ask definitively whether they were the children of yourself and your husband. You said yes. So, I don't feel inclined to probe beyond that. I don't care whether you've had blood tests or not. But I would like to know what I meant to ask some time ago, and that was whether you have ever seen a child that you believe may have been yours.
 
 [00:57:01] Michelle LaVigne:  
 In the ET's company, I assume you mean.
@@ -1045,7 +1045,7 @@ Tone deaf. There we go. Yeah.
 It's a good point, and it's a good point, and and I guess you wouldn't really have any way of knowing for sure whether you had it right.
 
 [01:10:14] Michelle LaVigne:  
-Right. you know, going a half tone up, a half tone down from it. but really, I did practice with the piano. You know, hitting the piano and listening to the sound of the piano and matching it and everything, and it was a lot of trouble to go through to test. test this particular
+Right. You know, going a half tone up, a half tone down from it. But really, I did practice with the piano. You know, hitting the piano and listening to the sound of the piano and matching it and everything, and it was a lot of trouble to go through to test. test this particular
 
 [01:10:31] Michelle LaVigne:  
 Theory, but it's something that you do. You get obsessed with these little things. You want to find out, you know.
@@ -1144,7 +1144,7 @@ I'm calling from Madison, Wisconsin.
 Yes, sir.
 
 [01:15:28] Caller 7:  
-I just had a thought that had just occurred to me the other day, and I don't know if it's really a brilliant thought or comment, but I just thought I'd ask your guest. a lot of the scientists say that the there's when they investigate the possibility of alien life on other planets, they just go from a real scientific point of view and check atmospheric conditions to see if the weather is not the climate there is suitable for somebody to live, and they always seem to compare things to us. Isn't that kind of an arrogant way to approach things when you may want to consider that there might possibly be alien life that could live in a climate that say is 300 below zero, that or 400 degrees above zero, or something like that.
+I just had a thought that had just occurred to me the other day, and I don't know if it's really a brilliant thought or comment, but I just thought I'd ask your guest. A lot of the scientists say that the there's when they investigate the possibility of alien life on other planets, they just go from a real scientific point of view and check atmospheric conditions to see if the weather is not the climate there is suitable for somebody to live, and they always seem to compare things to us. Isn't that kind of an arrogant way to approach things when you may want to consider that there might possibly be alien life that could live in a climate that say is 300 below zero, that or 400 degrees above zero, or something like that.
 
 [01:16:08] Art Bell:  
 All right, a fair question. Scientists the other day announced, Michelle, they found two planets 35 light years from here that they believe can sustain or capable of sustaining life. However, these planets are larger than Jupiter. That would mean the kind of life they would sustain would have to be. Well, it's hard for us to imagine. And should that life ever come here, it would it'd be like Superman coming from Krypton. In other words, they would be so dense, so strong, probably so short, they'd be horrors.
@@ -1267,13 +1267,13 @@ Yeah.
 But once in a while, it does tend to get filled up.
 
 [01:23:26] Art Bell:  
-I know about that. All right. Now, you have written a book. it is a summation of how to deal with being abducted. It's called the Alien Abduction Survival Guide by Michelle LaVigne.
+I know about that. All right. Now, you have written a book. It is a summation of how to deal with being abducted. It's called the Alien Abduction Survival Guide by Michelle LaVigne.
 
 [01:23:40] Michelle LaVigne:  
 Mhm.
 
 [01:23:41] Art Bell:  
-With a foreword by Marc Davenport and all the rest of it. It's very nice. It's got drawings in it. and one of them, as a matter of fact, is going to make me ask a question here in a moment. But how do they get your book?
+With a foreword by Marc Davenport and all the rest of it. It's very nice. It's got drawings in it. And one of them, as a matter of fact, is going to make me ask a question here in a moment. But how do they get your book?
 
 [01:23:52] Michelle LaVigne:  
 Well, it is available in bookstores. It can be ordered, but the quickest and most direct way to get it is to order it directly from the publisher, that's Wild Flower Press, and they have an 800 number which is 1-800-366-0264, or you can get it off the internet from Wild Flower Press at Blue Water Publishing or Blue Water P, which is Blue Water Publishing, all one word, B L U E W A T E R P. dot com backslash what do they call that thing a tilde a tilde a little crazy thing I'll

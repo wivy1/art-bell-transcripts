@@ -1646,7 +1646,7 @@ Underground, sir.
 Well, what I was thinking was either because the sun got cooler, or the planet Mars moved away from the sun,
 
 [02:27:29] Art Bell:  
-or the planet Mars lost its atmosphere through a catastrophic event, and that's what most scientists believe.
+Or the planet Mars lost its atmosphere through a catastrophic event, and that's what most scientists believe.
 
 [02:27:36] Caller 8 (Bob):  
 Well, let me just say what my theory is: is that I believe that what may may be happening here is the birth of a new planet. On the fifth of May, looking at this pull, that that you know, where do these planets come from? They may come from the sun, and they may occasionally be extruded from the sun. And when one is tossed out, the others move a little bit further away. Thus, life would migrate from the orbit of approximately where the Earth is inward.

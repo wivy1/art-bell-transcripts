@@ -32,7 +32,7 @@ Okay, well, to begin with, I want to give out the number. It's 303-571-9301, and
 All right, so 303,
 
 [00:03:04] Bruce Kettler:  
-right
+Right
 
 [00:03:04] Art Bell:  
 571-9301, and at that number you will get the number of other chat clubs and see if there's one in your area or if there is not. Then I guess it tells you what to do.
@@ -2636,13 +2636,13 @@ First of all, I love to have the telephone number and the name of the guy that w
 Yeah. Yeah,
 
 [02:06:33] Caller 20 (Christopher):  
-and I was at the—it's at the corner of Decatur and Spring, which is a couple miles from the Mirage.
+And I was at the—it's at the corner of Decatur and Spring, which is a couple miles from the Mirage.
 
 [02:06:39] Art Bell:  
 Yes,
 
 [02:06:39] Caller 20 (Christopher):  
-and the guy gave me one of these fidgets.
+And the guy gave me one of these fidgets.
 
 [02:06:42] Art Bell:  
 Surely you jest.
@@ -2915,7 +2915,7 @@ the last thing you want to hear from your dad.
 Well, it's you know, this is I'm like, what are you talking about? This that was it's ridiculous. But to make a long story short, there in the middle of nowhere in the woods of West Virginia, where we were camping, a man in black appears at the campsite. And this man in black told me that what I what was to be expected of me was that I would go and bathe in a pool, just really nothing more than just a little hollow where a creek was running, and it filled up. I go into the pool,
 
 [02:15:44] Art Bell:  
-yes,
+Yes,
 
 [02:15:46] Caller 21:  
 and for nine years, Art, I was a wolf.
@@ -2945,7 +2945,7 @@ unless you're in sheep's clothing.
 Well, obviously, the—explain it is beyond words, but I can tell you this: that it's it's never-ending cycles of hunger. And
 
 [02:16:29] Art Bell:  
-is your is your father still alive?
+Is your is your father still alive?
 
 [02:16:31] Caller 21:  
 I have not seen my father since that time.
@@ -3125,7 +3125,7 @@ Well, no, Art, I have to disagree because it's never that we're depressed. It's 
 Yes,
 
 [02:27:01] Caller 22 (Dave):  
-there you know there were a few people that worked with us who they didn't joke around about it, but they were a little lighter. And he just gave him a look. And I mean, you're working with something that is passed on now. I'm not the type of person who believes that you know when you die, that's it.
+There you know there were a few people that worked with us who they didn't joke around about it, but they were a little lighter. And he just gave him a look. And I mean, you're working with something that is passed on now. I'm not the type of person who believes that you know when you die, that's it.
 
 [02:27:19] Art Bell:  
 But I'm not either.
@@ -3152,7 +3152,7 @@ I would change that to “it is what represented that person.”
 Represented the person,
 
 [02:27:37] Art Bell:  
-yeah.
+Yeah.
 
 [02:27:38] Caller 22 (Dave):  
 But there is something that I didn't want to talk to you about that I had left in the email.
@@ -3161,7 +3161,7 @@ But there is something that I didn't want to talk to you about that I had left i
 Sure,
 
 [02:27:42] Caller 22 (Dave):  
-and that is that you had had some people on before that were talking about a change in weight
+And that is that you had had some people on before that were talking about a change in weight
 
 [02:27:48] Art Bell:  
 at the moment of death. Actually, not just talking about. I finally encountered a doctor who sent me a legitimate, real study from I think it was 1907 or so. I've got it here somewhere, and they did very careful scientific measurements and absolutely proved there was a three-quarter ounce change in weight, which could not be accounted for by body bodily fluids, gases, or anything else at the instant of death.
@@ -3176,7 +3176,7 @@ How do you know that?
 Well, I go to the hospitals. I pick them up. I previously went to hospitals and pick people up. We go to nursery homes and pick people up, and that is a lot of the things that we did. We could just tell by an average person how much their fluids and their gases should weigh, and sometimes there was a difference in somebody where it would be near a pound,
 
 [02:28:55] Art Bell:  
-a pound
+A pound
 
 [02:28:56] Caller 22 (Dave):  
 near a pound that we could not figure out where it went, and it wasn't that we couldn't figure it out. It was that myself and another employee started wondering. We were weighing organs and things like that. We were like, if this equals, it was almost an algebra problem in our minds. We just you know started getting curious, and we talked to a few people about it.
@@ -3194,7 +3194,7 @@ that defies all logic. It defies.
 Yeah, exactly, exactly. And it was funny because I heard you with Leonard Nimoy the other night, and all my friends call me Spock because I seem to you know be such a logical person. You know, somebody asks me for directions, I'll tell them. You know, they should make a right after this street. You know, you should see this. You know, sign for this gas station immediately, and things like that. It's like when I do something, I do it you know ten thousand times past where it should be done, and I do things precisely. And
 
 [02:29:53] Art Bell:  
-yes,
+Yes,
 
 [02:29:54] Caller 22 (Dave):  
 to see things like this, it really it was like this shouldn't happen. These things shouldn't be going on.
@@ -3209,13 +3209,13 @@ It is, absolutely is, and there are lots of stories I've heard that people would
 Yes,
 
 [02:30:29] Caller 22 (Dave):  
-and he talked about some of the things that he'd seen in emergency rooms with, you know, the way some children were coming and abused by their parents and yes, like that.
+And he talked about some of the things that he'd seen in emergency rooms with, you know, the way some children were coming and abused by their parents and yes, like that.
 
 [02:30:36] Art Bell:  
 Yes,
 
 [02:30:38] Caller 22 (Dave):  
-there were so many things like that that were coming in that weren't reported to the police, that the hospitals weren't reporting to the police.
+There were so many things like that that were coming in that weren't reported to the police, that the hospitals weren't reporting to the police.
 
 [02:30:47] Art Bell:  
 Well, I believe that.

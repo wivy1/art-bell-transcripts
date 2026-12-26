@@ -736,7 +736,7 @@ The better looking one turned out to be my brother Duncan, which I had a role mo
 So you're saying most aspects of the movie, the Philadelphia Experiment, were accurate?
 
 [00:49:00] Al Bielek:  
-Up through the first 15 minutes, where it deviated from the actual facts, was after we returned. Actually, did not return. We went to Montauk, Long Island. Now, in the movie, they showed it as being out in Wendover, Utah, at the old Wendover Air Force Base, where they arrived, and the helicopter blew up. It was a helicopter, but it didn't blow up, and the fence was destroyed. We walked through it and wandered off for the rest of the story. the Philadelphia Experiment, as portrayed in the movie, that part is not factual. But what fact was that we arrived there, stayed inside the fence, and were grabbed by MPs immediately, not three days, or four days, or a week later.
+Up through the first 15 minutes, where it deviated from the actual facts, was after we returned. Actually, did not return. We went to Montauk, Long Island. Now, in the movie, they showed it as being out in Wendover, Utah, at the old Wendover Air Force Base, where they arrived, and the helicopter blew up. It was a helicopter, but it didn't blow up, and the fence was destroyed. We walked through it and wandered off for the rest of the story. The Philadelphia Experiment, as portrayed in the movie, that part is not factual. But what fact was that we arrived there, stayed inside the fence, and were grabbed by MPs immediately, not three days, or four days, or a week later.
 
 In any case, that part awakened my dormant memories, and after a lot of further memory searching and memories coming up, and a lot of further research, have been able to put together most of the story. Most of it is from memory. Some of it is from contact with other people who remember me from that period, and that includes both one former naval officer who is still alive, one of the few that is still alive.
 
@@ -911,7 +911,7 @@ Yes, invisible to the eye also.
 Oh, okay. So gone, gone.
 
 [01:07:28] Al Bielek:  
-Gone, gone. So far as you can see. and that was what they did in 1940 at the Brooklyn Navy Yard. They made the object invisible to eye, to a camera, and also at that time it would have been invisible to radar. But radar was not of a major development yet in 1940, even though the Navy had been working on radar systems from 1938 and had some on board ship, experimental. By 1943, of course, radar was well developed. We had excellent radar. The Germans did. The Russians did.
+Gone, gone. So far as you can see. And that was what they did in 1940 at the Brooklyn Navy Yard. They made the object invisible to eye, to a camera, and also at that time it would have been invisible to radar. But radar was not of a major development yet in 1940, even though the Navy had been working on radar systems from 1938 and had some on board ship, experimental. By 1943, of course, radar was well developed. We had excellent radar. The Germans did. The Russians did.
 
 [01:07:58] Art Bell:  
 Right.
@@ -1713,7 +1713,7 @@ And they did. I understand go back and extinguish the life of that gentleman bef
 Huh?
 
 [02:09:41] Al Bielek:  
-And they went back to the physicists. Okay, what's wrong? what they came up with is a fairly good explanation, I believe. Namely, with quantum physics, you have to look at time also as being quantized. I said all you did was disturb the time quanta in the area you visited. You didn't disturb the time quanta in the period following. Therefore, you didn't change anything except in the area where you visited.
+And they went back to the physicists. Okay, what's wrong? What they came up with is a fairly good explanation, I believe. Namely, with quantum physics, you have to look at time also as being quantized. I said all you did was disturb the time quanta in the area you visited. You didn't disturb the time quanta in the period following. Therefore, you didn't change anything except in the area where you visited.
 
 Now that is essentially true, so far as I understand it. But Montauk was a special case. There is a special case involved here, and I'll have to go into that in a little bit. Wherein, if you disturb not one reality, but you make changes in all seven realities that we know exist, then you have a different story and a different case. Montauk was capable of doing this.
 
@@ -1772,7 +1772,7 @@ Yes, I am.
 All right. Here's one quick one for you, Al. It is my understanding, from reading both books on the Montauk Project, that in order to get to a certain place in time, it took a psychic sitting in the Montauk chair, concentrating on the desired place in time. How did Dr. von Neumann target the Montauk Project and send you there with the early 40s technology, assuming that he wasn't already using the technology described in the Montauk books? Thanks. That's Michael in Seattle.
 
 [02:16:59] Al Bielek:  
-That's a very good question. I can't answer that fully because I certainly was not von Neumann myself. But he developed the time machine. It was used, and whatever the means was, he did get me reconnected with Montauk. could be there was an automatic attraction. Can only assume that. I don't know the exact mechanics, but I did go back to Montauk more than once, and he was satisfied. And that project was discontinued, and he went on, of course, with the Los Alamos project as well as other projects he was working on during the war years. I do not know exactly why I wound up back there, but I did.
+That's a very good question. I can't answer that fully because I certainly was not von Neumann myself. But he developed the time machine. It was used, and whatever the means was, he did get me reconnected with Montauk. Could be there was an automatic attraction. Can only assume that. I don't know the exact mechanics, but I did go back to Montauk more than once, and he was satisfied. And that project was discontinued, and he went on, of course, with the Los Alamos project as well as other projects he was working on during the war years. I do not know exactly why I wound up back there, but I did.
 
 [02:17:39] Art Bell:  
 All right. What I want to do now, Al, is open up the telephone lines and begin to actually let you talk to some of the people out there. Are you up for it?
@@ -2534,7 +2534,7 @@ Thank you. If I could, I'd like to take Mr. Bielek back to the roots of this tec
 All right. What about it?
 
 [02:55:29] Caller 20:  
-All right. what I've been able to read about Doctor Nikolaus, I believe Tesla, he had the uncanny ability of being able to have such powers of visualization that he didn't need blueprints, he didn't need plans. He could visualize in his mind all the inventions, and there was quite a few in varied fields. In his mind, and it worked perfectly, and it, it, he was able to, and in his early days with his early inventions, and he scooped, the guy with the light bulb in USA, Edison.
+All right. What I've been able to read about Doctor Nikolaus, I believe Tesla, he had the uncanny ability of being able to have such powers of visualization that he didn't need blueprints, he didn't need plans. He could visualize in his mind all the inventions, and there was quite a few in varied fields. In his mind, and it worked perfectly, and it, it, he was able to, and in his early days with his early inventions, and he scooped, the guy with the light bulb in USA, Edison.
 
 [02:56:13] Al Bielek:  
 Yes.

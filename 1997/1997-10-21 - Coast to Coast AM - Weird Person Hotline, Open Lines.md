@@ -3961,7 +3961,7 @@ And well, actually, all I got was scared, but so I drew a talisman to draw prote
 Well, that was a kind thing to do. Yes,
 
 [03:07:05] Caller 34 (Ten):  
-and I sent it to your house.
+And I sent it to your house.
 
 [03:07:07] Art Bell:  
 Huh.
@@ -4090,7 +4090,7 @@ Okay, I love to say it.
 Now,
 
 [03:09:24] Art Bell:  
-now, I want to try a little test.
+Now, I want to try a little test.
 
 [03:09:27] Caller 34 (Ten):  
 Okay, chips.
@@ -4153,7 +4153,7 @@ If I was going to use means to harm you, I would use some that I don't even have
 I mean, a certain level of obsession is okay, anyway. It's like I wouldn't want to have you wandering around in my house late at night, like Letterman has. Like,
 
 [03:10:20] Caller 34 (Ten):  
-ooh, yes, that's scary.
+Ooh, yes, that's scary.
 
 [03:10:22] Art Bell:  
 Yeah.
@@ -4237,7 +4237,7 @@ You're on the air, hi.
 Oh, Art, thanks for taking my call. Thank you for coming back from vacation. I'm calling from Phoenix. Two comments on the pyramids, and one about an author in Area 51. You might know him. I don't know. I don't want to say his name on the air, though. But you know, Dr. Gene Scott, when he does his pyramid lectures,
 
 [03:12:15] Art Bell:  
-yes,
+Yes,
 
 [03:12:15] Caller 36:  
 he uses the pyramid inch. And I'm not sure what the measurement is. He has this all in his seminar. But anyway,
@@ -4261,7 +4261,7 @@ You never know. I understand Gene Scott talks about me every now and then.
 Oh well, I hope it's good, you know, because I get stuff from what he says. I don't know. Is he a Catholic minister, priest, or something? Or
 
 [03:13:00] Art Bell:  
-well,
+Well,
 
 [03:13:01] Caller 36:  
 what is he?
@@ -4288,7 +4288,7 @@ Well, oh really?
 Yeah,
 
 [03:13:36] Caller 36:  
-they couldn't. I'd like to duplicate it.
+They couldn't. I'd like to duplicate it.
 
 [03:13:38] Art Bell:  
 All right.

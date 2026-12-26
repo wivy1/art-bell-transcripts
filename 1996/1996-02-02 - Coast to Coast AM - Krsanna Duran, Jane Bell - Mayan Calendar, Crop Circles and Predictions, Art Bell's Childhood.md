@@ -303,7 +303,7 @@ All right.
 And I faxed the predictions to him two weeks before the events occurred.
 
 [00:29:12] Art Bell:  
-All right. Well, that's good. That's important. you know, because when you just rattle off predictions, it is very impressive. But if you had not told anybody beforehand, you know, not to doubt you, but we have no way.
+All right. Well, that's good. That's important. You know, because when you just rattle off predictions, it is very impressive. But if you had not told anybody beforehand, you know, not to doubt you, but we have no way.
 
 [00:29:23] Krsanna Duran:  
 Well, let me put it like this.
@@ -1322,7 +1322,7 @@ He was 14 years old.
 Four fourteen years old.
 
 [01:37:23] Caller 7 (Jake):  
-Yes. my dad, as a matter of fact, is the administrator of the juvenile court here in Grant County, which is the county Moses Lake is at. So he's kind of dealing with this boy for the criminal proceeding.
+Yes. My dad, as a matter of fact, is the administrator of the juvenile court here in Grant County, which is the county Moses Lake is at. So he's kind of dealing with this boy for the criminal proceeding.
 
 [01:37:39] Art Bell:  
 Do you Do you know of any motive?
@@ -1331,7 +1331,7 @@ Do you Do you know of any motive?
 Actually, from what I've heard from people that know him,
 
 [01:37:43] Art Bell:  
-yes,
+Yes,
 
 [01:37:44] Caller 7 (Jake):  
 was the motive was basically he was he was. I didn't know him, but from what I've heard, he was a nerdy type of guy. Is what everybody's saying. He kept to himself, and everybody made fun of him. And he'd been saying, you know, I'm going to do this. I'm going to, you know. And he'd been warning them. And finally, he just, I guess, snapped. And he walked in, and he shot the first three people in the classroom. The teacher ran at him. He gunned down the teacher, and then the wrestling coach from a few rooms down came and took the gun from him.
@@ -1343,7 +1343,7 @@ Well, something awful is happening.
 Oh yeah,
 
 [01:38:26] Art Bell:  
-really awful. I don't know what to say about it. I just know that something something is moving. Something is changing. It's why I have the kind of guest I had the last couple of hours. Something in our midst is changing. I want to know what it is. I guess I need to know what it is, and I'm going to just keep reaching out until I figure it out. But it's frightening, isn't it?
+Really awful. I don't know what to say about it. I just know that something something is moving. Something is changing. It's why I have the kind of guest I had the last couple of hours. Something in our midst is changing. I want to know what it is. I guess I need to know what it is, and I'm going to just keep reaching out until I figure it out. But it's frightening, isn't it?
 
 [01:38:56] Caller 7 (Jake):  
 Oh yeah.
@@ -1827,7 +1827,7 @@ Okay, good. All right, thanks.
 Okay, well,
 
 [02:06:32] Caller 14:  
-yeah, no. Now, after all that aggravation.
+Yeah, no. Now, after all that aggravation.
 
 [02:06:37] Art Bell:  
 What aggravation?

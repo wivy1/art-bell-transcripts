@@ -1299,7 +1299,7 @@ Oh, I don't want any pizza. No thanks.
 You did order one anchovies, right?
 
 [01:26:43] Caller 18 (recording):  
-no, no anchovies.
+No, no anchovies.
 
 [01:26:46] Caller 18 (recording):  
 I can't stand anchovies.

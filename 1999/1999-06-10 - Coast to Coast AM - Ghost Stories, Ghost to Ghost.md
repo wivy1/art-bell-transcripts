@@ -163,7 +163,7 @@ well, God! The deputy decided to be smart and pretended to leave, closing the do
 Yeah,
 
 [00:15:24] Caller 1:  
-and actually, he stayed on the inside of the door and knelt down in the darkness
+And actually, he stayed on the inside of the door and knelt down in the darkness
 
 [00:15:29] Art Bell:  
 and waited.
@@ -175,7 +175,7 @@ Flashlight in one hand, and his gun outspread in the other.
 Right,
 
 [00:15:33] Caller 1:  
-and that's when he heard the footsteps coming up the little ladder. And immediately, when he saw the silhouette,
+And that's when he heard the footsteps coming up the little ladder. And immediately, when he saw the silhouette,
 
 [00:15:40] Art Bell:  
 I mean, coming up out of the pit,
@@ -190,7 +190,7 @@ the ladder. The ladder. I got you.
 Sorry. And immediately, when he saw the silhouette appear over over the edge,
 
 [00:15:49] Art Bell:  
-yes,
+Yes,
 
 [00:15:49] Caller 1:  
 he turned on his flashlight, shining the light into the into the perpetrator's face with his gun still at spread and found it to be his own 13-year-old son.
@@ -526,7 +526,7 @@ Thank you.
 To me, that's hell. To be trapped in the place of your death. Not in some endlessly repetitive tape loop, mind you. Not that, because that would be an afterimage. That wouldn't be you. Your soul, your consciousness would have gone on, but to actually have your soul and your consciousness be trapped on the earth, doing things like turning on music boxes—very personal things, by the way—you know, you think about it a little bit. If a person buys a music box to play a specific song, that means that song was very personal, kind of like a part of them. That's the way music is. There are some songs I play them here on the air that are part of me, like the Gordon Lightfoot song, for example, " The Highwaymen." There are several, any number of them that I play. And when I'm gone, you will remember me when you hear those songs.
 
 [00:37:07] Art Bell:  
-and so much like, much like me, that lady had a music box, and you wouldn't go to the trouble, would you, of getting a music box that would play a tune that was not meaningful to you? And if you were dead, you just might cause that tune to get played a time or two. This is Ghost to Ghost AM.
+And so much like, much like me, that lady had a music box, and you wouldn't go to the trouble, would you, of getting a music box that would play a tune that was not meaningful to you? And if you were dead, you just might cause that tune to get played a time or two. This is Ghost to Ghost AM.
 
 [00:38:47] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.

@@ -581,7 +581,7 @@ There were. There was one death, but it was a heart attack. One of the one of th
 All right. From Variety magazine, there was a soldier featured recently who had been shot in the head. Do you know about this man? Apparently, shot in the head and developed psychic abilities after that. Worked on Saddam Hussein for a while, then I guess. In fact, he was used against Saddam Hussein. They said during the Gulf War, and his conscience conscience began to bother him. Do you know anything about this?
 
 [01:06:32] Edward A. Dames:  
-That soldier was my former vice president, and he fabricated the complete story. He was shot in the head in Jordan on a training exercise. He was the safety officer for gunnery practice, and he stood up in front of his men, and he was shot in the helmet. His Kevlar helmet took the round, and he had a headache for two days. that's that's the extent of that. I have fired him. He was dishonorably discharged from the U.S. Army, less than honorable discharge in lieu of a court-martial. And I can't have people like that associated with Psi Tech.
+That soldier was my former vice president, and he fabricated the complete story. He was shot in the head in Jordan on a training exercise. He was the safety officer for gunnery practice, and he stood up in front of his men, and he was shot in the helmet. His Kevlar helmet took the round, and he had a headache for two days. That's that's the extent of that. I have fired him. He was dishonorably discharged from the U.S. Army, less than honorable discharge in lieu of a court-martial. And I can't have people like that associated with Psi Tech.
 
 [01:07:05] Art Bell:  
 So you've got to be very careful, don't you? And I assume you go through a tremendous screening process in trying to determine how do you, by the way, determine if somebody is genuine? If I came to you and I said, look, I can read minds, I can see what others are doing, I already have that ability. How would you test me?
@@ -759,7 +759,7 @@ That was a yes.
 Uh, look, you've been really kind to come on the air with me this morning. You did it on very short notice. I want to give you an opportunity to plug your company. You want to plug it in some way?
 
 [01:21:20] Edward A. Dames:  
-Oh, I think our I think that our success on the Unabomber project will probably do that for us. Although I thank you for the opportunity, we're. I have a training program where I the very few select people a year are accepted into our Beverly Hills training office for nine days, an intensive one on one. There's only one student per course, and we teach these skills to those students. if there are any of your listeners who think that they might want to do that, they can communicate with me, and
+Oh, I think our I think that our success on the Unabomber project will probably do that for us. Although I thank you for the opportunity, we're. I have a training program where I the very few select people a year are accepted into our Beverly Hills training office for nine days, an intensive one on one. There's only one student per course, and we teach these skills to those students. If there are any of your listeners who think that they might want to do that, they can communicate with me, and
 
 [01:21:56] Art Bell:  
 And and so they could they could write you a letter, and they could they could in essence apply.
@@ -2085,7 +2085,7 @@ Yeah, I believe in creation and evolution go hand in hand. So I don't require an
 Well,
 
 [02:48:11] Art Bell:  
-why do you think I do?
+Why do you think I do?
 
 [02:48:13] Caller 22 (Steve):  
 I've just been listening to you for quite a while and wondering this all this time. I've been wondering this, and every time this stuff comes up about the end of the world and that kind of stuff.
@@ -2097,7 +2097,7 @@ Yes.
 Well, the Bible really prophesies about that, and
 
 [02:48:28] Art Bell:  
-yes, it does.
+Yes, it does.
 
 [02:48:29] Caller 22 (Steve):  
 Exactly what's happening.
@@ -2136,7 +2136,7 @@ Some little bits of information come up. There are huge stockpiles of C-rations 
 Really,
 
 [02:49:36] Caller 23 (Susan):  
-and I'd like to know more about that from specific truckers.
+And I'd like to know more about that from specific truckers.
 
 [02:49:39] Art Bell:  
 Well, I hadn't heard a word about it.
@@ -2301,7 +2301,7 @@ Are you having a lot of aurora now?
 No, we don't. But when I was growing up, they used to come right close down to my village, and then I would just make the most horrible noise. I know there is something going on in the atmosphere up here.
 
 [02:56:46] Art Bell:  
-All right. Well, listen. Thank you very much for the call. I've never heard aurora. I've never heard a an effect, an audible effect from aurora, but I have certainly seen aurora many, many, many times. it is an awe-inspiring sight. I'm not exactly sure how I would describe it to you, except as sort of a shimmering, wiggling riot of light and color that goes firing across the sky in almost a supernatural way. I've seen it in the Yukon. I've seen it in Alaska. And it will stop you cold and get you out of your car in minus 40 or 50 degrees to just look up and be amazed at. East of the Rockies, you're on the air.
+All right. Well, listen. Thank you very much for the call. I've never heard aurora. I've never heard a an effect, an audible effect from aurora, but I have certainly seen aurora many, many, many times. It is an awe-inspiring sight. I'm not exactly sure how I would describe it to you, except as sort of a shimmering, wiggling riot of light and color that goes firing across the sky in almost a supernatural way. I've seen it in the Yukon. I've seen it in Alaska. And it will stop you cold and get you out of your car in minus 40 or 50 degrees to just look up and be amazed at. East of the Rockies, you're on the air.
 
 [02:57:38] Caller 26:  
 Oh. Oh. I'm chewing popcorn. I'm sorry.
@@ -2418,7 +2418,7 @@ Absolutely. And in my fax I told you, I talked to you about four months ago. I a
 Yes,
 
 [03:00:51] Caller 27 (Clayton):  
-and it's all come to pass now. So I'm really glad it's come to light. There's so many stories that are going to be heard probably over the next couple of years. They're just going to blow people away.
+And it's all come to pass now. So I'm really glad it's come to light. There's so many stories that are going to be heard probably over the next couple of years. They're just going to blow people away.
 
 [03:01:01] Art Bell:  
 I think so. And the beginning of it was probably the Nightline show the other night that blew it wide open. And I must admit, I was very surprised. I began to get faxes that day and said, "Hey, Art, they're going to do a show on Nightline about remote viewing. Can you believe it?" And and so I ran a tape, thankfully, and got it. But you know that they would do that right in the middle of all the news about Bosnia tells you there is an agenda to get this information out.
@@ -2595,7 +2595,7 @@ Well, Khomeini kind of did when he died at his funeral and everything.
 There have been people that have affected large numbers of people,
 
 [03:08:17] Caller 28:  
-sure,
+Sure,
 
 [03:08:17] Art Bell:  
 but never anybody who has brought on what we see right now, which is sort of a mass consciousness that the other shoe is about to come down.
@@ -2688,7 +2688,7 @@ Hey.
 Hey, really, really interesting guest. You know what he was describing kind of sounded like bad old-fashioned witchcraft,
 
 [03:12:55] Art Bell:  
-close. Yeah. In fact, he said black magic.
+Close. Yeah. In fact, he said black magic.
 
 [03:12:57] Caller 30:  
 Yeah, demonology or whatever he was. Yeah.
@@ -2712,7 +2712,7 @@ Name one technology, name one that doesn't have two sides.
 Well, that's a that's a good point. However, you know, there's you know, light is divided against the darkness, so to speak. And
 
 [03:14:00] Art Bell:  
-there's energy, sir, and then there are people. It's like energy doesn't kill people; people kill people. It's like the gun thing.
+There's energy, sir, and then there are people. It's like energy doesn't kill people; people kill people. It's like the gun thing.
 
 [03:14:08] Caller 30:  
 Yeah, well, I tell you what, it sounds pretty scary. It sounded like something you know, like Saul conjuring up Samuel with the help of a witch.
@@ -2724,7 +2724,7 @@ Yes. Well, the trouble with it is that this is not science fiction anymore.
 No,
 
 [03:14:27] Art Bell:  
-science fact.
+Science fact.
 
 [03:14:28] Caller 30:  
 Scary stuff.
@@ -2778,7 +2778,7 @@ Yes, sir.
 I just wanted to say a couple things here, real quick. I think our government is just going way overboard with this stuff, and we're going to reap what we sow as far as tapping into the energy they're trying to do here, and it worries me. It really worries me. And
 
 [03:16:01] Art Bell:  
-yeah, I feel a little bit of that myself.
+Yeah, I feel a little bit of that myself.
 
 [03:16:03] Caller 32 (Gray):  
 It's it's just something is a domain we don't belong in as human beings. We're just not capable of handling it.
@@ -2799,7 +2799,7 @@ right? Well, it's it's that that whole karmic thing of what they're really tryin
 Yes,
 
 [03:16:45] Caller 32 (Gray):  
-that was incredible story. That
+That was incredible story. That
 
 [03:16:48] Art Bell:  
 there have been a number recently. For example, the child in Michigan. Oh, the miracle baby. Ah, nothing, sir. As far as I know, is dead for three and a quarter hours, and then suddenly begins to take breath.
@@ -2832,7 +2832,7 @@ Either that, or it expresses our stress, and I don't dismiss that. By the way, t
 Well, I look at it this way. I mean, long before Homo sapien was walking the earth, there were still earthquakes. I mean, you can't dispute that. So
 
 [03:18:41] Art Bell:  
-that's true. But if you look at the cycle of increasing intensity, you can't dispute that either.
+That's true. But if you look at the cycle of increasing intensity, you can't dispute that either.
 
 [03:18:49] Caller 33:  
 Well, but the thing is, the earth is not a quiescent type thing. There are changes, radical changes in tectonics, and it's only a matter of time before we go through a period like that. And I can't really relate that to somebody having bad feelings.
@@ -2901,7 +2901,7 @@ And you know, Art, I hate to tell you this, but the man is no more Indian than y
 Well, you, sir, yourself began the conversation by saying that you were a combination of at least two different nations,
 
 [03:21:09] Caller 34 (John):  
-uh huh.
+Uh huh.
 
 [03:21:10] Art Bell:  
 So why couldn't he be?
@@ -2937,7 +2937,7 @@ I want to know what Neil Armstrong told him.
 Yeah, of all you talked about, those things are physical proof. They're real. There's no doubt about it. As far as I'm concerned,
 
 [03:22:12] Art Bell:  
-look, you get the honors tonight. Where are you?
+Look, you get the honors tonight. Where are you?
 
 [03:22:15] Caller 35:  
 I'm in Oceanside, California.

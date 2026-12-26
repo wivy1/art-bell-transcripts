@@ -493,7 +493,7 @@ Yes. How about a nice late evening stroll down a dark road, sir?
 Just me and Chupa. Nice to see
 
 [00:51:53] Art Bell:  
-You. Yeah. Take care. Man, I wish I knew what this creature was. The video that I've got is very upsetting. If you saw this, you know, shows the jaw and the teeth, and the teeth. the jaw is sort of prehistoric. It's really weird, and the teeth are long. And I'm going to try to snap a single photograph out of that. I may be able to. I'll do the best I can. Unfortunately, again, though, it was in six-hour mode, and the six-hour mode is good for audio, but it sure isn't much for video. West of the Rockies, you're on the air. Hi.
+You. Yeah. Take care. Man, I wish I knew what this creature was. The video that I've got is very upsetting. If you saw this, you know, shows the jaw and the teeth, and the teeth. The jaw is sort of prehistoric. It's really weird, and the teeth are long. And I'm going to try to snap a single photograph out of that. I may be able to. I'll do the best I can. Unfortunately, again, though, it was in six-hour mode, and the six-hour mode is good for audio, but it sure isn't much for video. West of the Rockies, you're on the air. Hi.
 
 [00:52:35] Caller 11 (Johnny):  
 Hi, Art. This is Johnny from Hawaii, Kauai, Hawaii.
@@ -784,7 +784,7 @@ I have absolutely no problem with that. But it is my understanding that their te
 Well, I've seen them on TV meeting this afternoon. Now somebody should could sure hand them a telephone and let them talk to you.
 
 [01:03:53] Art Bell:  
-All right. Well, look, I'm open to it. Yeah, look, I'm open to it. Now, let me see. How can I do this? You know me. I'll interview anybody. Sure, I'd inter. Of course, I'd interview them. And I would interview the FBI as well, or the BATF, or any of the officers that are on watch out there, or anybody from Justice, the Justice Department, or anybody else. I guess I'm just asking. I asked her why should they have more of a right than she would have or I would have to a forum to be heard or to have some point of law that I would like ruled on, ruled on before I give up and put my gun down and don't kill. Why should they have more of a right? Her answer was basically yes. It's time for an armed revolution. That's why, because our constitutional rights are gone. And she's correct. I I don't agree with her. Eroded, yes. Every time the government faces a greater threat: drugs, crime, juvenile crime, senseless murder, gang warfare. In order to do something about it, it's going to compress your rights under the Constitution, or somebody's rights. That's true statement. So, I don't think it's time to pick up guns and change our form of government because it is not our form of government that is the problem, and that's where everybody's going wrong. It is us. We are the problem, and if our constitutional rights are evaporating and being compressed. we're the ones doing it. Don't you get it? A lot of people don't get it. To a lot of people, it is them, the government, taking the rights from us. Well, no, it isn't either. No, damn it, it is not. I'm not saying they might not take advantage and go farther than they ought in some cases, but basically, most of what's occurring is a response to what we are doing. A hundred thousand more police on the streets. Why? Well, because we've got a lot of indiscriminate crime going on out there. That's why. A war on drugs. Why? Because it's destroying America. That's why. Now, in fighting that war, certain liberties are taken. Both meanings apply. Certain liberties are taken, and this will continue to be the case as we become greater in population, as we continue to centralize that population, as that population continues to misbehave and break the law. It will be tougher on everybody. East of the Rockies, you're on the air. Hi.
+All right. Well, look, I'm open to it. Yeah, look, I'm open to it. Now, let me see. How can I do this? You know me. I'll interview anybody. Sure, I'd inter. Of course, I'd interview them. And I would interview the FBI as well, or the BATF, or any of the officers that are on watch out there, or anybody from Justice, the Justice Department, or anybody else. I guess I'm just asking. I asked her why should they have more of a right than she would have or I would have to a forum to be heard or to have some point of law that I would like ruled on, ruled on before I give up and put my gun down and don't kill. Why should they have more of a right? Her answer was basically yes. It's time for an armed revolution. That's why, because our constitutional rights are gone. And she's correct. I I don't agree with her. Eroded, yes. Every time the government faces a greater threat: drugs, crime, juvenile crime, senseless murder, gang warfare. In order to do something about it, it's going to compress your rights under the Constitution, or somebody's rights. That's true statement. So, I don't think it's time to pick up guns and change our form of government because it is not our form of government that is the problem, and that's where everybody's going wrong. It is us. We are the problem, and if our constitutional rights are evaporating and being compressed. We're the ones doing it. Don't you get it? A lot of people don't get it. To a lot of people, it is them, the government, taking the rights from us. Well, no, it isn't either. No, damn it, it is not. I'm not saying they might not take advantage and go farther than they ought in some cases, but basically, most of what's occurring is a response to what we are doing. A hundred thousand more police on the streets. Why? Well, because we've got a lot of indiscriminate crime going on out there. That's why. A war on drugs. Why? Because it's destroying America. That's why. Now, in fighting that war, certain liberties are taken. Both meanings apply. Certain liberties are taken, and this will continue to be the case as we become greater in population, as we continue to centralize that population, as that population continues to misbehave and break the law. It will be tougher on everybody. East of the Rockies, you're on the air. Hi.
 
 [01:07:19] Caller 14:  
 Yes.
@@ -1056,7 +1056,7 @@ Oh no, we'd never even. I mean, you know, the allegations are they have threaten
 Yeah, man. You know, I used to work in a trauma center, and I had to quit because I got sick. I kind of caught HIV and everything. And you know, you go to the grocery store, and you have to realize in a lot of places you can't even do that. We got it good. We got it. I mean, yeah, the government kind of sucks, and there's a lot of bad things and everything like that. But people,
 
 [01:28:02] Art Bell:  
-first-time callers, area 702-727-1222. No, no, you can't use language like that on the air now.
+First-time callers, area 702-727-1222. No, no, you can't use language like that on the air now.
 
 [01:28:10] Caller 18 (Alex):  
 I'm sorry. I'm sorry.
@@ -2099,10 +2099,10 @@ Huh.
 That's the best way I can describe it. And I remember standing there with somebody, which I would consider my soulmate. And then to me,
 
 [02:30:52] Art Bell:  
-that that was not cellmate, soulmate. Yeah,
+That that was not cellmate, soulmate. Yeah,
 
 [02:30:54] Caller 38 (Sierra):  
-soulmate, soulmate. This is honest God's truth. And I remember a gentleman walking over to me, which in my eyes was God, and he told me I had to go back, and I didn't want to. And I I said, well, why? And the way I look at it, you're put here every lifetime we live. It's like a classroom, say kindergarten through college.
+Soulmate, soulmate. This is honest God's truth. And I remember a gentleman walking over to me, which in my eyes was God, and he told me I had to go back, and I didn't want to. And I I said, well, why? And the way I look at it, you're put here every lifetime we live. It's like a classroom, say kindergarten through college.
 
 [02:31:19] Art Bell:  
 Indeed.

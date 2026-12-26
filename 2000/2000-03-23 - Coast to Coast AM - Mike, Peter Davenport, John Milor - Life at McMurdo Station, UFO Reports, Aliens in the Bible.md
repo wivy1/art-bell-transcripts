@@ -1610,7 +1610,7 @@ No. I mean, I'm not going to downplay the Pope, and I'm.
 But
 
 [02:12:19] John Milor:  
-but you already probably stepped in it.
+But you already probably stepped in it.
 
 [02:12:21] Art Bell:  
 You probably did. You're saying he's not a mediator.
@@ -1658,7 +1658,7 @@ In fact, Jane Roberts, in one of her books, wrote that one time she went out ast
 Well, John admits phenomenal things are possible, but he's saying that it's a dangerous thing to be doing that you're at
 
 [02:14:55] John Milor:  
-right, and you know
+Right, and you know
 
 [02:14:56] Art Bell:  
 you're literally at play in the fields of the Lord.
@@ -1682,7 +1682,7 @@ How could you prove that?
 Well,
 
 [02:16:09] John Milor:  
-what if they died? You'd never know.
+What if they died? You'd never know.
 
 [02:16:10] Art Bell:  
 Well, see, that's it. In other words, a lot of people in America and around the world die in their sleep. So, how do we know that some of these travelers out of body don't die, and you know they just. How many times do we read? Well, he died peacefully in his sleep, right?
@@ -1778,13 +1778,13 @@ That's right.
 In a cursed body, and you get born again, and you
 
 [02:23:29] Art Bell:  
-well, or maybe in a somewhat less cursed body.
+Well, or maybe in a somewhat less cursed body.
 
 [02:23:32] John Milor:  
 It dies, therefore it's cursed, not immortal. All right. What he's talking about is the resurrection of the dead, which is specifically mentioned in the Bible, and that the that the dead in Christ will rise first, and that we will be physically reunited with our spiritual bodies. I mean, this applies to those that die in Christ. And yes, I fully believe in that, but I don't consider that reincarnation. Although I guess you could, in a
 
 [02:23:58] Art Bell:  
-one night, I asked callers just for fun, what what would be their attitude if they woke up one day and all of the born again Christians were gone, gone?
+One night, I asked callers just for fun, what what would be their attitude if they woke up one day and all of the born again Christians were gone, gone?
 
 [02:24:09] John Milor:  
 What would be yours?
@@ -1793,7 +1793,7 @@ What would be yours?
 Vacuumed up. Well, you know that's a pretty good question. I mean, if I was still down here, which in all likelihood I would be,
 
 [02:24:18] John Milor:  
-would you pick up a Bible? Or not even that, you know. Just, I don't know.
+Would you pick up a Bible? Or not even that, you know. Just, I don't know.
 
 [02:24:28] Art Bell:  
 Okay, God. I don't know either.
@@ -1877,7 +1877,7 @@ There you go, sir.
 Okay. Now, the
 
 [02:27:18] Art Bell:  
-tell your wife.
+Tell your wife.
 
 [02:27:20] Caller 4 (Wayne):  
 My question is, considering that the Bible has been changed so many times to match different political regimes of man, and there really isn't the same version that was written at the time of Jesus, what is the right book? I mean, how can you go by the Bible?
@@ -1970,7 +1970,7 @@ Hello.
 Yes, I'll make this quick. It's just for both of you fellows. You guys were mentioning about the Ouija board, and I just want to tell you a very quick story about Black Power and what happens when you cross the line. Okay, I'm calling from Edmonton. I'm Catholic and I'm very religious, and I live near near the university. And there's five other tenants and myself living in this home, and we all had our belongings in this garage. And our landlady was she's from Trinidad, and over a four month period, she told us, " Look, get all the stuff out of the garage because I want to use it sometime." So you know, we listened to that for six months, you know, to no avail. Lo and behold, we came back one day, and everything was gone. I was so incensed that I was going to burn the house down that night. But the only reason I, the only reason I didn't, because there was a fellow with a wheelchair living on the top floor, so I didn't. And I was fuming for six to seven weeks. I thought, how am I going to get back at this woman? And one day I was sitting in my kitchen, and I was doing the dishes. I had a dish rag in one hand and a very thick glass in the other. And I thought, Jesus, I got to get her somehow. If I can't get her physically, I got to get her somehow. Then I thought, maybe I can get her on a psychological level. And knowing that she's from Trinidad, I thought, you know what I'll do? I'll just put a hex on her and I'll tell her. It'll freak her out. And soon as I thought that,
 
 [02:31:07] Art Bell:  
-wait, wait, wait, wait, what? You put a hex on where?
+Wait, wait, wait, wait, what? You put a hex on where?
 
 [02:31:09] Caller 6:  
 No, I just I thought I didn't know how to get back at this woman, so I thought I'll get back to her on a mental level. So I was just going to tell her, look, I'm going to put a curse on you or a hex. I thought you.
@@ -2006,7 +2006,7 @@ That's hard one, huh?
 He-he deals with people and he deals with nations, and his reasons for letting evil exist in the world, on the very fundamental level, is because of love. That there needs to be a free choice, and they had the choice in Germany to listen to Hitler or to not listen to Hitler. There were meetings that I heard about where pastors had gathered and Hitler had gathered with them, and Hitler purposely had to make sure the church was staying out of the way in order for him to gain his rise in power. And the way he used that was economic security. He promised them all that,
 
 [02:33:26] Art Bell:  
-and actually, the church did stay out of the way.
+And actually, the church did stay out of the way.
 
 [02:33:29] John Milor:  
 Yeah, they did.

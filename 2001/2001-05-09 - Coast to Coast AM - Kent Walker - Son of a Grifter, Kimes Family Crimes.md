@@ -2447,7 +2447,7 @@ Art, I want to speak about the transition that we're in with the Earth, I want t
 You know, I can only give you what I think, not
 
 [02:55:18] Caller 16:  
-what?
+What?
 
 [02:55:18] Art Bell:  
 not what I know.
@@ -2468,7 +2468,7 @@ No. Well, you know, there was some there was something very interesting recently
 Right
 
 [02:55:40] Art Bell:  
-now, I, for one, not for one second, do I believe that that would occur. I, I think that if we were dumb enough to push the button,
+Now, I, for one, not for one second, do I believe that that would occur. I, I think that if we were dumb enough to push the button,
 
 [02:55:52] Caller 16:  
 some of us,
@@ -2843,7 +2843,7 @@ Well, I know recently your father died last year.
 Yes,
 
 [03:11:07] Caller 22 (Dan):  
-and you know, to me, if if we are mortal and we do die when we die, it's very scary. Then when you see shadow people or ghosts, that's not past living humans. Then it's got to be demons or something. So that steps everything up a notch.
+And you know, to me, if if we are mortal and we do die when we die, it's very scary. Then when you see shadow people or ghosts, that's not past living humans. Then it's got to be demons or something. So that steps everything up a notch.
 
 [03:11:23] Art Bell:  
 Well, wait now, no, wait a minute now. Whoa, whoa, hold on. We don't know what shadow people are really, do we?
@@ -2873,7 +2873,7 @@ That's right.
 That's right. That the only one that said that. See, Jesus did never say that, and so. But when I point this out to people, they get very very upset,
 
 [03:17:34] Art Bell:  
-angry. Yeah. Oh,
+Angry. Yeah. Oh,
 
 [03:17:35] Caller 22 (Dan):  
 I know. But we shouldn't be. We should have real solace in this, knowing that where were you in 1840?
@@ -2882,10 +2882,10 @@ I know. But we shouldn't be. We should have real solace in this, knowing that wh
 Well, you know,
 
 [03:17:44] Caller 22 (Dan):  
-where were you in 2000? You know,
+Where were you in 2000? You know,
 
 [03:17:47] Art Bell:  
-yeah, you know, you know, in a way, the big sleep isn't that bad a notion. It isn't that bad, really.
+Yeah, you know, you know, in a way, the big sleep isn't that bad a notion. It isn't that bad, really.
 
 [03:17:54] Caller 22 (Dan):  
 But do you remember
@@ -2897,13 +2897,13 @@ every night when you go to bed, you get a little slice of death, right?
 Right, right,
 
 [03:18:00] Art Bell:  
-and it's not that bad.
+And it's not that bad.
 
 [03:18:01] Caller 22 (Dan):  
 No,
 
 [03:18:02] Art Bell:  
-and so if if that's what awaits, well, it's the worst scenario, but it's not that bad.
+And so if if that's what awaits, well, it's the worst scenario, but it's not that bad.
 
 [03:18:07] Caller 22 (Dan):  
 But Martha told Jesus, you know, “I know He's going to rise in the last day, Lord.” So, see, that's another thing we've got. We've got a hope of a resurrection, meaning literally to restand, resurrect. So these individuals will be.
@@ -2948,7 +2948,7 @@ It was yeah. It was a network radio feed. I heard it once, and that was it.
 Yes, I know. I've heard about the story bubbling under, and it hasn't really hit the big news yet. But everybody better get ready for it. There is a story coming out of that part of the country that horses are beginning to lose their foals. Now, I don't know if
 
 [03:20:20] Caller 23 (John):  
-those things are pampered.
+Those things are pampered.
 
 [03:20:22] Art Bell:  
 I don't know if it's just internet rumor or if it's hard news.
@@ -3068,7 +3068,7 @@ With the mashed potatoes and the gravy.
 Oh yes,
 
 [03:26:17] Caller 25 (Christopher):  
-yes, that's it. You know, so the simple little pleasures. You know, while we're alive, exactly. Okay, now last night's show. The one thing that surprised me. I mean, I really loved the show. It was it was like a hero show, a saint show, as a contrast to all of the you know the doom and gloom shows. It was really uplifting. The one thing, the one downer was, I'm thinking, geez, Jerry Lewis can get on TV and raise tens of millions of dollars for muscular dystrophy, you know, and people are just plunking down thousands and thousands, and Patch is trying to get some some money to build a hospital, just one stinking hospital.
+Yes, that's it. You know, so the simple little pleasures. You know, while we're alive, exactly. Okay, now last night's show. The one thing that surprised me. I mean, I really loved the show. It was it was like a hero show, a saint show, as a contrast to all of the you know the doom and gloom shows. It was really uplifting. The one thing, the one downer was, I'm thinking, geez, Jerry Lewis can get on TV and raise tens of millions of dollars for muscular dystrophy, you know, and people are just plunking down thousands and thousands, and Patch is trying to get some some money to build a hospital, just one stinking hospital.
 
 [03:26:56] Art Bell:  
 Yep.
@@ -3176,7 +3176,7 @@ Well, like Bend, Oregon, 150,000 people, right next to the Three Sisters.
 Yeah, yeah,
 
 [03:32:31] Caller 25 (Christopher):  
-absolutely. That would be serious. You know, I, I hope, I pray for their sake that there's some kind of warning.
+Absolutely. That would be serious. You know, I, I hope, I pray for their sake that there's some kind of warning.
 
 [03:32:37] Art Bell:  
 Well, again, the geologists are saying nothing that makes them worry about an imminent eruption, and I'll leave it at that. All right, sir. Thank you.

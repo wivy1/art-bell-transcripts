@@ -2321,7 +2321,7 @@ Statler Brothers. Ah, good morning, everybody. I've got a, I've got a fax here, 
 Well, on the face of it, that's probably true. Let's see, you're married and you have three children and almost no income, so you pay no tax. Under the Forbes plan, you would pay no tax. But you're probably right. Under the Forbes plan, all deductions. Well, wait a minute. That's not a deduction, though, is it? So I'm look. I'm not a an accountant, and I cannot answer this. Maybe somebody else can. Can anybody tell me what would happen to this man under the Forbes plan? He pays no tax now. He would pay no tax under the Forbes plan, but under the Forbes plan, with all deductions and credits gone, he would lose the credit he has for being disabled. Low income.
 
 [01:54:11] Art Bell:  
-west of the Rockies. You're on the air. Hello.
+West of the Rockies. You're on the air. Hello.
 
 [01:54:13] Caller 24 (Gary):  
 Good morning, Art. Gary from Santa Rosa.
@@ -2405,7 +2405,7 @@ And about the border, I says we have our army watching borders all over the worl
 Yes,
 
 [01:58:11] Caller 25 (Rittmeister Gerhard):  
-that is our number one problem. That is our main big deal right now. And Mister Forbes said, " Oh, I think we should have those troops in Korea. After all, they delayed another Korean war." And I just you know.
+That is our number one problem. That is our main big deal right now. And Mister Forbes said, " Oh, I think we should have those troops in Korea. After all, they delayed another Korean war." And I just you know.
 
 [01:58:25] Art Bell:  
 I don't disagree. No, no, wait, wait. I don't disagree with that. We must maintain our presence in Korea. It's one of the...
@@ -2696,7 +2696,7 @@ Right. It's just the only thing I don't know is what if any deduction for that u
 Ah,
 
 [02:10:27] Caller 27:  
-that's the thing I don't know.
+That's the thing I don't know.
 
 [02:10:28] Art Bell:  
 Yeah, I'm. I'm not exactly sure. There would be something. I don't know what it would be.
@@ -2711,7 +2711,7 @@ Well, somebody else said that was for a married couple.
 Okay,
 
 [02:10:42] Art Bell:  
-so I'm not sure.
+So I'm not sure.
 
 [02:10:43] Caller 27:  
 Okay, if this is if this is just a straight 17% with no deduction, of course I'd get nailed for more than for more than what I am now. But assuming that there is some, you know, substantial, you know, deduction even for a
@@ -2780,7 +2780,7 @@ It drives the price of housing for me up. We finally got locked into a place. I'
 Okay,
 
 [02:16:45] Caller 28 (Mark):  
-that's because my landlord is getting like $603 a month in a subsidy from the government.
+That's because my landlord is getting like $603 a month in a subsidy from the government.
 
 [02:16:53] Art Bell:  
 Right.
@@ -2816,7 +2816,7 @@ Yes, but I wish he'd quit representing himself as somebody who understands what 
 Well,
 
 [02:17:34] Caller 28 (Mark):  
-you know, I know that's a lot to ask.
+You know, I know that's a lot to ask.
 
 [02:17:36] Art Bell:  
 That's the populist approach. That's how you make your arguments.

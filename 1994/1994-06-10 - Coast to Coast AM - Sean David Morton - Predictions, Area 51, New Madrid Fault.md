@@ -34,7 +34,7 @@ We did it for a TV series called UFO Contactees, which is still in the works. An
 What what can you tell me? Let me let me try something here. I'm hearing a little bit of something or another, so let me try something here. Okay, that may be better. Anyway, Sean, what can you tell me about the Billy Meier case?
 
 [00:06:38] Sean David Morton:  
-Goodness me. well, it's we just got finished writing a film about the case called Message from the Pleiades. We have a development deal right now with a fairly substantial, fairly substantial film company. As far as the Meier case goes, in my consideration, there were only two really good UFO cases, or should I say, two of the best of the UFO cases, and that was the Travis Walton case and the Billy Meier case. The Meier case has been ongoing since Meier was about five years old. He's had contacts with a number of different alien races. He has over fifteen hundred thirty-five millimeter photographs, or did at one time. There's there are metal samples in the case. There are over a hundred and so eyewitnesses in the case. There is, of course, the some fifteen hundred thirty-five millimeter photograph. photographs. There's video. There's film. It's basically from an evidence standpoint the best UFO case ever.
+Goodness me. Well, it's we just got finished writing a film about the case called Message from the Pleiades. We have a development deal right now with a fairly substantial, fairly substantial film company. As far as the Meier case goes, in my consideration, there were only two really good UFO cases, or should I say, two of the best of the UFO cases, and that was the Travis Walton case and the Billy Meier case. The Meier case has been ongoing since Meier was about five years old. He's had contacts with a number of different alien races. He has over fifteen hundred thirty-five millimeter photographs, or did at one time. There's there are metal samples in the case. There are over a hundred and so eyewitnesses in the case. There is, of course, the some fifteen hundred thirty-five millimeter photograph. photographs. There's video. There's film. It's basically from an evidence standpoint the best UFO case ever.
 
 [00:07:37] Art Bell:  
 All right. Not everybody knows what the Billy Meier case is. Give us a thumbnail sketch.
@@ -813,7 +813,7 @@ Good morning. Who's this?
 This is Sean.
 
 [01:17:59] Sean David Morton:  
-Hi, Sean. good name.
+Hi, Sean. Good name.
 
 [01:18:00] Caller 2 (Sean):  
 This is Sean calling from Last Best Place, Montana. Anyways, Sean, I have a question for you. You were talking about Vallejo there and Novato and stuff. What about Mount Diablo?
@@ -897,7 +897,7 @@ And if you remember, at that same time, Gordon Michael Scallion, Jack Cole's Ear
 Sean, why do you think you can see these things?
 
 [01:25:02] Sean David Morton:  
-I think a lot of people are going to be able to see them. I think it's going to be I think I'm just the first wave of a group of people who are going to be able to are naturally going to become more sensitive, going to feel the energy of the Earth well before it happens. I think it's going to have to become a matter of survival in the future to become more in tune with the Earth, more in tune with the planet planet itself, and feel the energy that's coming up out of her. can I see this? I've had visions ever since I was very, very young, and then I went and I got the training to specifically hone a natural ability that I already possessed.
+I think a lot of people are going to be able to see them. I think it's going to be I think I'm just the first wave of a group of people who are going to be able to are naturally going to become more sensitive, going to feel the energy of the Earth well before it happens. I think it's going to have to become a matter of survival in the future to become more in tune with the Earth, more in tune with the planet planet itself, and feel the energy that's coming up out of her. Can I see this? I've had visions ever since I was very, very young, and then I went and I got the training to specifically hone a natural ability that I already possessed.
 
 [01:25:38] Art Bell:  
 Is that what your time in Tibet was about?
@@ -1447,7 +1447,7 @@ Yeah.
 Which means that if if the people do their job and if sections of Seattle are going to be evacuated, they're obviously going to be evacuated into the southern part of Washington. The primary thing of the of the eruption of Rainier is going to be the fact that Rainier is so large, the fact that it has such a large mantle to it, and as I stated, it has the potentiality because of the pluton that is building up underneath Rainier to actually dump enough volcanic ash, which is very reflective of the sun's rays, into the Earth's atmosphere, which will then be carried on the various streams down the lower part of the United States to drop the mean North American temperature by about three degrees, which will lead to very very big massive storms, worse winters than we've had before, and the possibility of substantial food shortages in the rest of the United States.
 
 [02:01:24] Caller 8 (Al):  
-Okay, reading I asked sir, if Spokane has got a lot of volcanic old rock around it, yes. my geology teacher at Eastern Washington University said that Spokane is not earthquake prone, you know. But I tend to disagree because how can they tell, you know, so deep under the earth, you know?
+Okay, reading I asked sir, if Spokane has got a lot of volcanic old rock around it, yes. My geology teacher at Eastern Washington University said that Spokane is not earthquake prone, you know. But I tend to disagree because how can they tell, you know, so deep under the earth, you know?
 
 [02:01:39] Sean David Morton:  
 Well, it's not earthquake. What I was saying early in the program is the fact that that the quakes that Klamath Falls and those areas are having, those aren't real earthquakes. Those are expansions and contractions of the magma flues that run from Rainier down to Mount St. Helens, down to Hood, Lassen, Mount Shasta, and then go all the way down the center part of California, ending up. Well, then they go down into Mammoth, and then those go all the way down into into Mexico, specifically Mount Mount Popocatépetl in Mexico, all the way in southern Mexico.
@@ -1522,7 +1522,7 @@ I was, I'm telling you, I was having that same dream. I don't know, I don't know
 I don't know,
 
 [02:03:52] Sean David Morton:  
-Did it. I was telling everybody that he was really in danger in Europe. I was surprised. I mean, my prediction is going towards about the end of July or so. But I was surprised something didn't happen to him in Europe, and that's why we went to the Secret Service and sent the registered letters and said, you know, we fear for his life. you know, he is the president of the United States. He should be prayed for for guidance and wisdom.
+Did it. I was telling everybody that he was really in danger in Europe. I was surprised. I mean, my prediction is going towards about the end of July or so. But I was surprised something didn't happen to him in Europe, and that's why we went to the Secret Service and sent the registered letters and said, you know, we fear for his life. You know, he is the president of the United States. He should be prayed for for guidance and wisdom.
 
 [02:04:12] Caller 9 (Paul):  
 Oh, for sure, yes.
@@ -1663,7 +1663,7 @@ You're hearing Coast to Coast AM with Art Bell. Much more than just a talk show.
 [02:09:00] Art Bell:  
 My guest is Sean Morton. I sense a lot of you will want copies of this program, and I would ask be gentle with our answering service, please. They get swamped. You can order a copy of this program by dialing area code 503-664-7966. Let me repeat that number. It's good twenty four hours a day. Area code 503-664-7966.
 
-And in view of where it is up in Oregon, I guess you would want to hurry and get your copy before that portion of Oregon sinks or whatever it is destined to do. back now to Sean Morton and Sean. Once again, you're on the air. Hello, I thought you were on the air. Sean, are you there?
+And in view of where it is up in Oregon, I guess you would want to hurry and get your copy before that portion of Oregon sinks or whatever it is destined to do. Back now to Sean Morton and Sean. Once again, you're on the air. Hello, I thought you were on the air. Sean, are you there?
 
 [02:09:53] Sean David Morton:  
 Here I am. Can you hear me?
@@ -1732,7 +1732,7 @@ Who who by that uncanonized book, sir, was sealed up. I now I'm not a religious 
 He was he was the leader of the sons, the fallen sons of God. You're exactly right.
 
 [02:14:29] Caller 12:  
-Correct. Okay. Now now, do you see where I'm getting at here? I mean, the names are so close that it's somewhat scary. you know, and and I just I'm wondering where, you know, all these names, and I see these names, and I read these publications, and they're one, two, three, four letters off of the classic demon names. You know, and you know, and I'm as not a religious man. I'm a Buddhist. But you know, Pat Robertson, these other folks are claiming it's a demonic situation.
+Correct. Okay. Now now, do you see where I'm getting at here? I mean, the names are so close that it's somewhat scary. You know, and and I just I'm wondering where, you know, all these names, and I see these names, and I read these publications, and they're one, two, three, four letters off of the classic demon names. You know, and you know, and I'm as not a religious man. I'm a Buddhist. But you know, Pat Robertson, these other folks are claiming it's a demonic situation.
 
 [02:15:11] Art Bell:  
 All right, good. Hold it there. A demonic situation, Sean. Some people would say that what you're saying and the source of what you're saying is demonic. What do you say to them?
@@ -1931,7 +1931,7 @@ All right,
 From Stephen in San Diego, Mr. Morton began speaking about something he called the Bearded Star, Shoemaker Levy Nine, and how this prediction related to present-day events in Korea. He was sidetracked before he completed the thought and never got back to it. Please ask him to continue.
 
 [02:31:51] Sean David Morton:  
-Okay. myself and Robert Egan, who is the a very serious Nostradamus scholar, I jokingly call him Nostrababa affectionately. we basically have have been able to unleash a large number of quatrains in the Nostradamus material that up until now haven't made any sense because nobody knew what the Bearded Star was. Everybody just assumed it was a comet, but when Nostradamus talks about a comet, he specifically says a comet, not a bearded star. Shoemaker-Levy nine was discovered a year and a half ago, and it was just Shoemaker-Levy, and then it began to break up into pieces. It was Shoemaker-Levy two, and then nine, and is now actually Shoemaker-Levy twenty-four because it's so many different pieces. Nostradamus specifically states that when the bearded star makes its run, that certain things will occur. One prophecy has already already happened. Nostradamus prophesied that the great star. All of this has already just happened. We have the great star burning for seven days. Is obviously a little bit of nuclear oomph in order to start a chain reaction, which could actually turn it into a second sun.
+Okay. Myself and Robert Egan, who is the a very serious Nostradamus scholar, I jokingly call him Nostrababa affectionately. We basically have have been able to unleash a large number of quatrains in the Nostradamus material that up until now haven't made any sense because nobody knew what the Bearded Star was. Everybody just assumed it was a comet, but when Nostradamus talks about a comet, he specifically says a comet, not a bearded star. Shoemaker-Levy nine was discovered a year and a half ago, and it was just Shoemaker-Levy, and then it began to break up into pieces. It was Shoemaker-Levy two, and then nine, and is now actually Shoemaker-Levy twenty-four because it's so many different pieces. Nostradamus specifically states that when the bearded star makes its run, that certain things will occur. One prophecy has already already happened. Nostradamus prophesied that the great star. All of this has already just happened. We have the great star burning for seven days. Is obviously a little bit of nuclear oomph in order to start a chain reaction, which could actually turn it into a second sun.
 
 It's going to burn for seven days because Shoemaker Levy is going to strike from July 18th to July 25th, over actually the 24th, over a seven day period. The great cloud making the sun appear double. Well, Jupiter is a huge cloud of hydrogen gas. It's going to ignite, making the sun appear double. And at the same time, six weeks ago, the Pope fell down in his bathtub. Now he smashed his hip and then slipped down into the bathtub and actually broke his femur. So he actually broke his hip and his femur.
 
@@ -1971,7 +1971,7 @@ Ah, Kate.
 Hi, Kate.
 
 [02:38:04] Caller 14 (Kate):  
-I have a question to ask you. do you believe that according to the biblical scriptures In the Bible, that when it's all when after all the battle Armageddon, that Jesus Christ will set up his theocracy on Earth and reign a thousand years.
+I have a question to ask you. Do you believe that according to the biblical scriptures In the Bible, that when it's all when after all the battle Armageddon, that Jesus Christ will set up his theocracy on Earth and reign a thousand years.
 
 [02:38:33] Art Bell:  
 In other words, will it happen as the Bible says?
@@ -1979,7 +1979,7 @@ In other words, will it happen as the Bible says?
 [02:38:35] Sean David Morton:  
 Well, you have to. I have to ask you to go back and take a look at the Book of Revelation because I want you to realize that the four squared city of Jerusalem, which descends from the sky, which then sets up the kingdom of Christ as it's stated in the Book of Revelation, quite specifically, doesn't happen until almost one thousand years after these events.
 
-There's a one thousand year period before the true millennium. you have you got to read the scriptures because it talks about we're entering a pre-millennial period now, in which there will be a 500 year period of what is called the Messianic Initiative. Then there'll be 500 years we'll be able to sort of live things on our own, where we won't have spiritual leaders. We'll know how to do it ourselves, and it's not until the pre-millennium at the end of the pre-millennial period, which is still another thousand years, that the four squared city of Jerusalem actually lands and we become part of the Galactic Federation.
+There's a one thousand year period before the true millennium. You have you got to read the scriptures because it talks about we're entering a pre-millennial period now, in which there will be a 500 year period of what is called the Messianic Initiative. Then there'll be 500 years we'll be able to sort of live things on our own, where we won't have spiritual leaders. We'll know how to do it ourselves, and it's not until the pre-millennium at the end of the pre-millennial period, which is still another thousand years, that the four squared city of Jerusalem actually lands and we become part of the Galactic Federation.
 
 [02:39:30] Art Bell:  
 Galactic Federation.
@@ -2224,7 +2224,7 @@ Yes.
 Just got to ask him, how are the Illuminati mixed up in all of this? Has he got any indication about them, or if that's just a story that people have told over the years?
 
 [02:53:01] Art Bell:  
-All right, conspiratorial lore, Sean, or the real thing? Sean, where'd he go, Sean? oh, I think we lost what I'm going to do is to re-establish contact with Sean, and let me see exactly how can I do that. Well, I'll tell you what. This is live radio, folks. So let's just let's just try and do it right here. It says here in fine print. The trouble is every single line here is locked up. Here we go. Let me try this. Let's see. This happens every now and then. It is the nature of radio that, well, I guess of the telephone system that every now and then you frankly lose it. It happens. Sean, are you there? No, now his line is busy. Sean, if you're out there, please hang up your telephone. Repeat, hang up your telephone, and we'll try and get you back. The we didn't do that. The telephone company did it. I'm sorry to say. And so we're going to continue to try to reconnect with Sean. And I think that he's trying to reach me on another line. As you so once again we're going to try and re-establish communications, and we'll be right. The telephone system dumped us. It does that every now and then, particularly in the middle of the morning. And every line was so locked that I couldn't get an outgoing line. But I've done it. And once again, here is Sean Morton. Sean,
+All right, conspiratorial lore, Sean, or the real thing? Sean, where'd he go, Sean? Oh, I think we lost what I'm going to do is to re-establish contact with Sean, and let me see exactly how can I do that. Well, I'll tell you what. This is live radio, folks. So let's just let's just try and do it right here. It says here in fine print. The trouble is every single line here is locked up. Here we go. Let me try this. Let's see. This happens every now and then. It is the nature of radio that, well, I guess of the telephone system that every now and then you frankly lose it. It happens. Sean, are you there? No, now his line is busy. Sean, if you're out there, please hang up your telephone. Repeat, hang up your telephone, and we'll try and get you back. The we didn't do that. The telephone company did it. I'm sorry to say. And so we're going to continue to try to reconnect with Sean. And I think that he's trying to reach me on another line. As you so once again we're going to try and re-establish communications, and we'll be right. The telephone system dumped us. It does that every now and then, particularly in the middle of the morning. And every line was so locked that I couldn't get an outgoing line. But I've done it. And once again, here is Sean Morton. Sean,
 
 [02:54:41] Sean David Morton:  
 We're back. They can't get rid of us that easy.
@@ -2428,7 +2428,7 @@ And what about the rest of the country? What's going to be going on with the res
 [03:02:20] Sean David Morton:  
 Well, I believe, as I said, I think that many of the rural areas are going to be left alone. It would be virtually impossible to invade and occupy all the United States, especially with as well armed as we are. You're going to see in the United States virtually the same thing politically and socially and economically that happened to Russia. That we're basically just going to collapse. That it's going to go back to a large number of city states, or should I say, independent republics, republics run by city states.
 
-And you have to remember too that the one thing that makes the United States a superpower is the fact that we have the ability to grow food, and we have the ability to get it places. we have roads. The Russians grow as much food as we do, but they don't have roads to get it anywhere.
+And you have to remember too that the one thing that makes the United States a superpower is the fact that we have the ability to grow food, and we have the ability to get it places. We have roads. The Russians grow as much food as we do, but they don't have roads to get it anywhere.
 
 [03:03:04] Caller 24 (Brian):  
 Yeah.

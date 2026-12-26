@@ -149,7 +149,7 @@ And we can start with research that goes back to the the 60s. There was a gentle
 Okay, my next question may be one you cannot answer. Are they able? Do you know to direct the? You say over a very broad area. They bounce this wide then narrow beam at the ionosphere off the ionosphere and it comes back to Earth. Are they able to direct where it comes back?
 
 [00:26:31] Nicholas J. Begich:  
-Yes, within within certain perimeters. the way they the way they do that is the ionospheric or the plasma mirror that they create with that blast.
+Yes, within within certain perimeters. The way they the way they do that is the ionospheric or the plasma mirror that they create with that blast.
 
 [00:26:41] Art Bell:  
 Yes.
@@ -378,7 +378,7 @@ All right, and again, the military to backtrack again is telling us the HAARP pr
 It's about 250 miles north east of Anchorage, and about the same distance southwest of Fairbanks.
 
 [00:52:04] Art Bell:  
-Okay. the stated goals of HAARP, they say it's certainly harmless to human beings, and they're suggesting it's to look for underground caverns and bunkers and whatever, map the underground, and/or to heat the ionosphere. Toward what end, doctor?
+Okay. The stated goals of HAARP, they say it's certainly harmless to human beings, and they're suggesting it's to look for underground caverns and bunkers and whatever, map the underground, and/or to heat the ionosphere. Toward what end, doctor?
 
 [00:52:22] Nicholas J. Begich:  
 They're saying for communication purposes.
@@ -476,7 +476,7 @@ Oh, do I remember that power outage?
 Okay, well that was the same day they activated HAARP in its first test phase.
 
 [01:06:03] Art Bell:  
-I've got news for you. It was more than eight states. Okay. They reported it in the press, I think, as eight states, but I did an all night show on it. It's the damnedest show I ever did. It was like the show on magnetism the other night. We got these really weird reports. I suddenly the power went out here, and simultaneously it went out across. I would say almost the western third of the entire U.S. and Alaska. and I think that's exactly what you're talking about.
+I've got news for you. It was more than eight states. Okay. They reported it in the press, I think, as eight states, but I did an all night show on it. It's the damnedest show I ever did. It was like the show on magnetism the other night. We got these really weird reports. I suddenly the power went out here, and simultaneously it went out across. I would say almost the western third of the entire U.S. and Alaska. And I think that's exactly what you're talking about.
 
 [01:06:36] Nicholas J. Begich:  
 Well, it could have very well have been HAARP. I mean, it certainly is. You know, it's there, and what happens when you energize? It's following magnetic lines of force. So, you know, could it have been? Maybe so. It's pretty coincidental for all that to happen. But intermittently since then, they've run these various tests. Currently, what's planned for the winter is this Earth-penetrating tomography, and it's kind of hung up in the national budget. They have 15 million budgeted for next year for testing that application. And kind of here's an interesting side note: when they went to the Congress to get the funding for this project,
@@ -701,7 +701,7 @@ You bet. Hi, Doctor.
 Hi. How are you?
 
 [01:33:52] Caller 1 (Ron):  
-I was thinking about all the different scenarios you set up here, and I actually had two questions. it seems possible with this technology that you'd be able to focus an energy beam onto like an aircraft, a ship, or even a submarine, and create the sort of force field. And that force field would be able to conceal a craft. And if that's possible, we can maneuver just about anywhere in the world undetected. Does this hypothesis concur with the HAARP project experiments?
+I was thinking about all the different scenarios you set up here, and I actually had two questions. It seems possible with this technology that you'd be able to focus an energy beam onto like an aircraft, a ship, or even a submarine, and create the sort of force field. And that force field would be able to conceal a craft. And if that's possible, we can maneuver just about anywhere in the world undetected. Does this hypothesis concur with the HAARP project experiments?
 
 [01:34:22] Nicholas J. Begich:  
 You know, I never—this is the first time that anyone's ever raised that.
@@ -823,7 +823,7 @@ And I'm a 747 pilot.
 Okay.
 
 [01:44:50] Caller 4 (Jim):  
-About three weeks ago, flying between, actually New York up over Canada to Anchorage. We have a big base up there. the airplane has three autopilots, and the airplane went into a slow roll to the left, and we could we were running the airplane on three INS units, all intermixed, talking to each other.
+About three weeks ago, flying between, actually New York up over Canada to Anchorage. We have a big base up there. The airplane has three autopilots, and the airplane went into a slow roll to the left, and we could we were running the airplane on three INS units, all intermixed, talking to each other.
 
 [01:45:18] Art Bell:  
 All right.
@@ -898,7 +898,7 @@ Right. And I was wondering. I've used it and it does work. Definitely, it operat
 Right. It's a brain entrainment device, and there's numbers of those that you can get now. They're fairly well available, both in using light, sound, light sound combinations, and also using electric current. And and they're and they're being used in a number of ways. There's also a whole system of electro acupuncture, electro laser acupuncture, applying the same principles to creating very large effects with very small inputs.
 
 [01:49:04] Art Bell:  
-All right, and so that the doctor stand by, so that the audience understands the magnitude of what we're talking about. The science is real. The project is real. the scale is absolutely enormous. This affects people's thinking. You know what they used to call mind control in the science fiction books. That's what we're talking about. Angels Don't Play This HAARP. My guest is Dr. Nick Begich. He will be back, as will we.
+All right, and so that the doctor stand by, so that the audience understands the magnitude of what we're talking about. The science is real. The project is real. The scale is absolutely enormous. This affects people's thinking. You know what they used to call mind control in the science fiction books. That's what we're talking about. Angels Don't Play This HAARP. My guest is Dr. Nick Begich. He will be back, as will we.
 
 Holly, hello in the nighttime, all night live talk radio. It's your turn with Dr. Nick Begich. He's in Alaska. He's co-authored a book called Angels Don't Play This HAARP. Have you ever felt a sudden, unexplainable mood swing? Could it have been HAARP? Yes, it could be. Are they going to run up the power and run up the bill and really get going with HAARP? Well, that is the plan. Will it get funded? Some people say no. Others say the funding to continue HAARP and enlarge HAARP is a done deal. I think I'm one of those people. I'm sure it's going to get funded. If this is really what they say it is, you know it's going to get funded. We'll be back to Dr. Begich in a moment. Back.
 
@@ -930,7 +930,7 @@ And yet here they were. And the only people that stopped that project in the ear
 Yeah.
 
 [01:53:53] Nicholas J. Begich:  
-And I believe it was this system. and what's interesting about that is when you look at the patents about the ideal location for these kinds of transmitters, it's the North Slope of Alaska because it's at the at the North Slope of Alaska where the magnetic lines of force Intersects The Earth. The closer you can get to that, the easier it is to get the energy into those magnetic lines of force because it's intended to travel along them to create this huge effect over a large area. The other point that they make is that it just so happens that the North Slope of Alaska is holding trillions and trillions of cubic feet of natural gas without a market. They're not moving that gas anywhere but pumping it right back into the ground because there's no gas line coming out of Alaska. The other thing that people may not be aware of is there's a lot of national debate on opening the ANWR, which is a wildlife refuge. When you look at the map of Alaska on the right side of Prudhoe Bay, where the oil is, and we're pumping two million barrels of oil at peak out of there right now, about a million and a half barrels a day. But on the left hand side is the is the Naval Petroleum Reserve, the National Petroleum Reserve, which has numbers of wells that have been capped off but drilled to delineate fields. That covers a vast, vast area. Excuse me. When you look at that area, it's the size of many states. Maybe as big as the state of. Let me think here. A state to give it some some proportional reference. Probably the size of Wisconsin, sitting there. That's basically petroleum reserve. So, and here it is. It's a naval petroleum reserve within the middle of that reserve. This system is designed to be modular, movable, and to be able to add on to it incrementally without throwing away any of the old components. In other words, they can move this to set up a site. It didn't take that long. It took about three months to erect. Most of the time spent putting in a gravel pad. So here you have the ideal location, the necessary energy reserves, owned by the federal government to affect this kind of system. And what Teller was telling us was that they were going to put them across the northern portion of Alaska, which in fact would give you huge power capabilities because there are, what they there are these generators that they have now that weigh about forty thousand pounds that'll generate ten megawatts of power. And remember, a megawatt in is a gigawatt out.
+And I believe it was this system. And what's interesting about that is when you look at the patents about the ideal location for these kinds of transmitters, it's the North Slope of Alaska because it's at the at the North Slope of Alaska where the magnetic lines of force Intersects The Earth. The closer you can get to that, the easier it is to get the energy into those magnetic lines of force because it's intended to travel along them to create this huge effect over a large area. The other point that they make is that it just so happens that the North Slope of Alaska is holding trillions and trillions of cubic feet of natural gas without a market. They're not moving that gas anywhere but pumping it right back into the ground because there's no gas line coming out of Alaska. The other thing that people may not be aware of is there's a lot of national debate on opening the ANWR, which is a wildlife refuge. When you look at the map of Alaska on the right side of Prudhoe Bay, where the oil is, and we're pumping two million barrels of oil at peak out of there right now, about a million and a half barrels a day. But on the left hand side is the is the Naval Petroleum Reserve, the National Petroleum Reserve, which has numbers of wells that have been capped off but drilled to delineate fields. That covers a vast, vast area. Excuse me. When you look at that area, it's the size of many states. Maybe as big as the state of. Let me think here. A state to give it some some proportional reference. Probably the size of Wisconsin, sitting there. That's basically petroleum reserve. So, and here it is. It's a naval petroleum reserve within the middle of that reserve. This system is designed to be modular, movable, and to be able to add on to it incrementally without throwing away any of the old components. In other words, they can move this to set up a site. It didn't take that long. It took about three months to erect. Most of the time spent putting in a gravel pad. So here you have the ideal location, the necessary energy reserves, owned by the federal government to affect this kind of system. And what Teller was telling us was that they were going to put them across the northern portion of Alaska, which in fact would give you huge power capabilities because there are, what they there are these generators that they have now that weigh about forty thousand pounds that'll generate ten megawatts of power. And remember, a megawatt in is a gigawatt out.
 
 [01:56:23] Art Bell:  
 Right.
@@ -1236,7 +1236,7 @@ You know, we've heard these reports out of Oregon. We've heard them out of New M
 All right, doctor. Hold on just a moment. We'll be right back to you. My guest is Dr. Nick Begich.
 
 [02:20:18] Art Bell:  
-All right, trying to squeeze squeeze squeeze in as much as we can here, Doctor. from Madison, Wisconsin, you're on the air with Doctor Nick Begich. Hi.
+All right, trying to squeeze squeeze squeeze in as much as we can here, Doctor. From Madison, Wisconsin, you're on the air with Doctor Nick Begich. Hi.
 
 [02:20:26] Caller 15:  
 Thanks to you, Art, for getting this out on the air. It's like getting a lottery to get through.
@@ -1344,7 +1344,7 @@ Yes.
 Could you leave a line open for like 20 minutes and let people call up that may think they have health effects from the testing of art, maybe? And
 
 [02:29:50] Art Bell:  
-well, the lines are the lines are yes, thank you. The lines are all open for that, and if you think that is the case, and you know, it's funny thing, I recall the gentleman who said, "Art, do you remember that two week period of time? People were just out on the razor's edge, and everybody was reacting the same way." And you bet, I remember. I remember feeling the effect myself. So sure, I remember, and the lines are open for all of that or anything else. East of the Rockies, you're on the air. Hi. Hello. No, you're not. West of the Rockies, you're on the air. Good morning.
+Well, the lines are the lines are yes, thank you. The lines are all open for that, and if you think that is the case, and you know, it's funny thing, I recall the gentleman who said, "Art, do you remember that two week period of time? People were just out on the razor's edge, and everybody was reacting the same way." And you bet, I remember. I remember feeling the effect myself. So sure, I remember, and the lines are open for all of that or anything else. East of the Rockies, you're on the air. Hi. Hello. No, you're not. West of the Rockies, you're on the air. Good morning.
 
 [02:30:29] Caller 18:  
 How you doing, Art?
@@ -1524,7 +1524,7 @@ Well, now stop and listen. Okay. Yes, it would. He explained that you, in effect
 Okay, so very specific. And the other thing, just generally, about affecting the population or confusing them. I don't mean to be flippant, but we already have mass media. I mean, you know,
 
 [02:37:55] Art Bell:  
-that's what the mass media is for.
+That's what the mass media is for.
 
 [02:37:56] Caller 20:  
 People's brains. I mean, how much? I mean, take take the average person.
@@ -1536,7 +1536,7 @@ Well, wait a minute, though. Confusion is one possibility as a result of that ki
 And then
 
 [02:38:14] Art Bell:  
-now, ask yourself. Ask yourself. Would the government, any government, have have use for such a thing?
+Now, ask yourself. Ask yourself. Would the government, any government, have have use for such a thing?
 
 [02:38:21] Caller 20:  
 Oh, yeah.
@@ -1665,7 +1665,7 @@ You will be happy. Ah, well, did you ask that it be delivered through some faste
 Oh no, no, I think the old seven forty seven was just a bit too much.
 
 [02:45:06] Art Bell:  
-Well, all right. there's no guarantee. I think if it comes, book there's a good chance you'll get it. But you know, when you're talking book rate and you're talking Christmas crush, ah, I'd say there's no guarantee.
+Well, all right. There's no guarantee. I think if it comes, book there's a good chance you'll get it. But you know, when you're talking book rate and you're talking Christmas crush, ah, I'd say there's no guarantee.
 
 [02:45:21] Caller 22 (Steve):  
 Oh yeah, and it's got to be one of the busiest times for.
@@ -1809,7 +1809,7 @@ Yes, sir.
 I'm so glad you had him on because I heard him on Chuck Harder about three weeks ago, and then I heard him on the Prophecy Club. And you know, your interview was so long and sustained, where theirs were real short. You know, just short little things. And
 
 [02:51:04] Art Bell:  
-well, we tried to get into more of the technical aspects of it, and you know, there was an awful lot of real technical information imparted this morning. So yes.
+Well, we tried to get into more of the technical aspects of it, and you know, there was an awful lot of real technical information imparted this morning. So yes.
 
 [02:51:16] Caller 24:  
 Did you notice the interview could have gone like 10 hours?
@@ -1827,7 +1827,7 @@ Yes.
 Look, what I was going to say is I wanted to echo the views of a previous caller that said that it all points to the Antichrist. I'm doing a lot of research in a lot of different directions. I mean, my house is covered with papers and and newsletters and books, and I'm reading like six books at one time. It's not easy. I listen to about 60 hours of radio a week. It's not easy. Everybody thinks I'm a nut, but I'm building a case. You see, and the case is a serious indictment of the evil entity. If you know what I'm talking about, have you
 
 [02:51:52] Art Bell:  
-have you figured out who that is yet?
+Have you figured out who that is yet?
 
 [02:51:54] Caller 24:  
 I'm not really concerned who it is, but I know how he's going to come on the scene. I know the direction. I know the angle. I know so much about it, and like I said, I've talked to Stendeo, and through some of his help, I mean, he led me to a verse in the Bible that just about said what I've said, and believe it or not, I've already seen somebody say what the character in the Bible that it was talking to talking about.
@@ -1854,28 +1854,28 @@ Good talking to you.
 Right. Good talking to you. Three-page limit. And by the way, anybody who faxes me any more than three pages, it never gets to me. My fax machine digests into memory before it prints, and I'm happy to get faxes from you. But if you fax, you're just wasting your money. I'll never see it. It digests, and anything that comes more than three pages is simply dropped in memory prior to printing. I do that to conserve fax paper. I have no choice. So don't make it in excess of three pages. My fax number, though, is area code 702-727-8499, 702-727-8499. My email address is artbell@aol.com. That's easy, artbell@aol.com. Or you may want to join our news group on the internet. And the way you do that, well, actually, if you don't know, I can't. I don't have time to tell you right now. But the news group is alt. That's alternate. Alt. Dot fan. Dot art. Dash in the middle. Bell. So you join it from the internet. I guess any point on the planet. That's alt. Dot fan. Dot art. dot a r t dash in the middle b e l l that is the designation that will take you to our news group east of the Rockies you're on the air and I didn't push the button now east of the Rockies you're on the air
 
 [02:54:40] Caller 25:  
-almost the last caller as usual
+Almost the last caller as usual
 
 [02:54:42] Art Bell:  
-almost yes
+Almost yes
 
 [02:54:43] Caller 25:  
-your little friend in Minneapolis
+Your little friend in Minneapolis
 
 [02:54:45] Art Bell:  
-how you doing
+How you doing
 
 [02:54:46] Caller 25:  
-good interesting program
+Good interesting program
 
 [02:54:49] Art Bell:  
 I'm glad you enjoy it was yes did
 
 [02:54:53] Caller 25:  
-excuse me Steve asked the question I was going to ask you
+Excuse me Steve asked the question I was going to ask you
 
 [02:54:58] Art Bell:  
-who did
+Who did
 
 [02:54:59] Caller 25:  
 Steve
@@ -1890,7 +1890,7 @@ the audio
 Steve always asks a question yes
 
 [02:55:03] Caller 25:  
-he certainly does and Doc always makes a comment.
+He certainly does and Doc always makes a comment.
 
 [02:55:10] Art Bell:  
 Yes,
@@ -1959,7 +1959,7 @@ Yep. Very.
 And now you know the why I send you all those eclectic emails. It's HAARP preying on my mind.
 
 [02:56:38] Art Bell:  
-Yeah. you know it's it's you listen to something like that, and a lot of people sit out there shaking their heads, not understanding the technical aspects of it. But it's not science fiction. It's going on right now. It's real, and it really does have the implications that Doctor Begich suggested.
+Yeah. You know it's it's you listen to something like that, and a lot of people sit out there shaking their heads, not understanding the technical aspects of it. But it's not science fiction. It's going on right now. It's real, and it really does have the implications that Doctor Begich suggested.
 
 [02:56:57] Caller 26 (Steve):  
 That's true. And if HAARP can do that to us, what can the Earth sending out the same sort of resonances naturally do to us?

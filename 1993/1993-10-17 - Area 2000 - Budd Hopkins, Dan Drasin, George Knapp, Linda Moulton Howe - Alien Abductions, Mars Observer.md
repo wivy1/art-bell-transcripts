@@ -863,7 +863,7 @@ He's determined to think that it's government control.
 We have too many situations of UFOs connected with abductions. So with these experiences.
 
 [01:15:43] Art Bell:  
-All right. all right. On the first time, wild card line three. You're on the air with Budd Hopkins in Las Vegas. Good evening.
+All right. All right. On the first time, wild card line three. You're on the air with Budd Hopkins in Las Vegas. Good evening.
 
 [01:15:52] Caller 4:  
 Good evening. This subject is it all about just people who have been captured, or can it be about one that had left on the ground and the person went over to investigate after he'd left?

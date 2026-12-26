@@ -91,7 +91,7 @@ Then they therefore would have to push the button first and we'd have a repeat o
 There was no way to stop. Sure, that was the danger. That was what was so destabilizing about the limited nuclear war scenarios.
 
 [00:08:35] Art Bell:  
-From that day when you wrote that to today, when we supposedly have love and love and kisses between ourselves and the Soviets or the Russians, excuse me, and we've got Yeltsin hanging on by a thread, and the possibility of a military guy if Yeltsin should assume room temperature. are we still at risk in reality?
+From that day when you wrote that to today, when we supposedly have love and love and kisses between ourselves and the Soviets or the Russians, excuse me, and we've got Yeltsin hanging on by a thread, and the possibility of a military guy if Yeltsin should assume room temperature. Are we still at risk in reality?
 
 [00:09:00] Whitley Strieber:  
 Oh, a very unstable situation in Russia, and the most of the Soviet of the old Soviet missile system is still operational in theory. Whether or not those big old liquid fuel rockets that they've got can go anywhere significant, no one knows. But it only takes one or two of them to make it to to really really create a tremendous disaster here, because some of them are mired and they carry quite a number of nuclear warheads. So, say if they fired off thirty or forty and two of them made it, our country would be devastated. I mean, we would really be hit hard. That's a highly unstable situation politically. I think it's more dangerous now than it was in 1980.

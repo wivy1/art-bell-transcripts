@@ -1359,7 +1359,7 @@ that we are approaching a time of transition. People's spiritual feelings that w
 and a path that people can
 
 [02:05:06] Brad Steiger:  
-right
+Right
 
 [02:05:06] Art Bell:  
 intellectually consider and follow if they wish. That that makes sense.
@@ -1398,7 +1398,7 @@ A lot of shaking going on. All right. Well, here's the way this is viewed. It is
 The Rapture,
 
 [02:08:03] Art Bell:  
-sure. The Native Americans talk of cleansing. The New Age people talk about it like it's going to be a Sunday picnic, you know, and everybody's consciousness will be raised, and yeah, there may be a few changes, but everything's going to come up roses. And they don't, you know, they're hesitant to mention along that path that why three or four billion or five billion that are here now may not be here at the end of this wonderful little consciousness-raising change. So there's a lot of different ways that people look at what obviously is coming.
+Sure. The Native Americans talk of cleansing. The New Age people talk about it like it's going to be a Sunday picnic, you know, and everybody's consciousness will be raised, and yeah, there may be a few changes, but everything's going to come up roses. And they don't, you know, they're hesitant to mention along that path that why three or four billion or five billion that are here now may not be here at the end of this wonderful little consciousness-raising change. So there's a lot of different ways that people look at what obviously is coming.
 
 [02:08:41] Brad Steiger:  
 Right, and I think all we can do is to focus on our own spiritual development, as Goethe said, if everyone would clean his own doorstep. The world would be a clean place. So, if we take care of our own doorstep, if we take care of our own balance, that's what we must do as individuals. But like Sun Bear said, there's going to be a whole lot of fleas flying off the Earth Mother's back, and you know whether we're among those or not depends upon our own ability to discern our individual path and how we are to respond to the crises that are going to face us. But the crises are going to occur. I'm convinced. And what I meant is, we as individuals must then be as balanced as we possibly can to face the crises, to get through it as a species.
@@ -1416,7 +1416,7 @@ That's right. What would you like to experience? In other words, see before your
 Oh goodness. I, you're talking to the king of idealists. When I was younger, I have come now to thank the Lord for all the many blessings that I have been granted, and I really feel that this is schoolhouse Earth. You said one time it's as if we're in prison, and as if it's hell. Well, maybe this is hell, and we graduate. There's that word again. We have to be careful. We we move to we move. We progress. There we
 
 [02:10:41] Art Bell:  
-there goes there goes another review.
+There goes there goes another review.
 
 [02:10:45] Brad Steiger:  
 And I guess what I would like to see, if I had, if if I were king of the world, I would really like to see people recognizing their oneness, recognizing their brotherhood, their sisterhood, breaking down the walls of prejudice and bigotry, on the on the religious, on the ethnic, on all levels, and really coming together as as a species, respecting everyone's individuality, respecting diversity, and then progressing to what I think is the final destination of our species as we graduate from Homo sapiens, thinking man, to Homo spiritus, spiritual man.
@@ -1446,7 +1446,7 @@ Who's a kind of a fundamentalist mainstream kind of guy.
 Yeah, well,
 
 [02:14:02] Art Bell:  
-yes. And he said that it is his view that those who have lived to see the formation of the nation of Israel will be the generation that will see the beginning of the end of it all. That that would be us. That
+Yes. And he said that it is his view that those who have lived to see the formation of the nation of Israel will be the generation that will see the beginning of the end of it all. That that would be us. That
 
 [02:14:26] Brad Steiger:  
 would be us.
@@ -1545,7 +1545,7 @@ That's right.
 If it could intellectualize, if it could,
 
 [02:20:14] Brad Steiger:  
-and of course we are creating them in our image,
+And of course we are creating them in our image,
 
 [02:20:18] Art Bell:  
 as we may have been.
@@ -1731,7 +1731,7 @@ Green, okay.
 You know the that we've been seeing lately. You know. Anyway, hey, Brad, are you still doing research into Men in Black, but not the UFO Men in Black? But
 
 [02:28:59] Brad Steiger:  
-yes, yes.
+Yes, yes.
 
 [02:29:01] Caller 2 (Dave):  
 Yeah, are you still involved in that?
@@ -1767,7 +1767,7 @@ And it can be a teaching device. I'm getting some very interesting reports from 
 Right, because you know what? Well, it was strange. Like I say, that was my first experience. I was obviously an infant at the time,
 
 [02:29:56] Brad Steiger:  
-and I remember your call. You said over your crib, right?
+And I remember your call. You said over your crib, right?
 
 [02:29:59] Caller 2 (Dave):  
 No, but see, the point is, there was no fear in it.
@@ -1905,7 +1905,7 @@ I trust you on everything.
 Go to my site and listen to that, because the next time you're on the program, I'm going to have to get your reaction to it. It unfolded over about an hour and a half. It was the most lucid, incredible explanation of a frightening, horrible experience NDE. Something that most people, almost everybody, will not talk about it. It was the most remarkable interview I've done, in a whole long time, and I want to talk to you about that. And then I want to talk to you about my friend Dannion, who was on last night. Dannion, who was definitely a little bastard when he was a little younger, and
 
 [02:33:27] Brad Steiger:  
-and he's kind of a big rascal now.
+And he's kind of a big rascal now.
 
 [02:33:30] Art Bell:  
 Yeah, you got that right.

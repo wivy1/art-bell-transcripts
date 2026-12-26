@@ -1267,7 +1267,7 @@ I say they speak a different language that not many people understand.
 Yes. Whether it's calculus or or scientific jargon.
 
 [01:34:06] Art Bell:  
-All right. Thank you very much for the call. There could be exactly that a counter revolution. I guess it really would be if you consider that the technology is now a revolution. It would be a big counter revolution, and of course Mao promoted that in China, and they literally hung people who wore glasses, figuring they were the readers. west of the Rockies, you're on the air. Hi.
+All right. Thank you very much for the call. There could be exactly that a counter revolution. I guess it really would be if you consider that the technology is now a revolution. It would be a big counter revolution, and of course Mao promoted that in China, and they literally hung people who wore glasses, figuring they were the readers. West of the Rockies, you're on the air. Hi.
 
 [01:34:32] Caller 16 (Tom):  
 Hi, Art. This is Tom from Phoenix.
@@ -1279,7 +1279,7 @@ Hi, Tom.
 Yeah, I would like to talk to you about two things tonight. I was wondering, is there any way you can get Mike Scallion to come on and talk to you over the air or anything like that?
 
 [01:34:44] Art Bell:  
-Of course. but we wait until there's specific reason. In other words, until something has changed. There's not much point in having him back to say essentially what he did before. If something new happens, you bet.
+Of course. But we wait until there's specific reason. In other words, until something has changed. There's not much point in having him back to say essentially what he did before. If something new happens, you bet.
 
 [01:34:56] Caller 16 (Tom):  
 Okay. And the second thing, I don't, I don't know if you remember, but there was a 15 year old that called about a month ago, and I'd like to comment on what he was saying that that younger people like to listen to your show a lot. Everyone I've talked to, I'm 19, and I and everyone I've talked to loves your show.

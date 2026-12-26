@@ -90,7 +90,7 @@ The you know it's interesting that you would mention the bottomless pit. I've go
 Well,
 
 [00:25:30] Art Bell:  
-and you know what she is? She's a spelunker. You know what a spelunker is?
+And you know what she is? She's a spelunker. You know what a spelunker is?
 
 [00:25:34] Caller 2 (Dan):  
 I'm talking about a radioactive process that's coming up through the earth.
@@ -315,7 +315,7 @@ Well, yeah, I can understand completely. Yeah, it was so so incredible. I just n
 Uh huh. Well,
 
 [00:31:11] Caller 5:  
-wow.
+Wow.
 
 [00:31:12] Art Bell:  
 I wanted some people to know what was going on, so now you know.
@@ -345,7 +345,7 @@ Well, she has it saved.
 That's good, and I hope that there are others who did the same thing. Thank you very much. That's the Grassy Knoll is an area on AOL where you know if you go on AOL and hit keyword and type in “Art Bell,” it'll take you to a place where there's a chat room up there. Guess what's back? No surprise either. Guess what's back? It looks like Ebola is back. Kinshasa, 46 people have died in the Democratic Republic of the Congo from an outbreak of hemorrhagic fever that bears all the signs of the Ebola virus, according to the WHO, World Health Organization. They said at a news conference the deaths were from fifty-two cases. Let's see, fifty-two and forty-six are dead. Yeah, that sounds like Ebola. Am I am am I surprised? It is back. No. Am I horrified? What occurred at by what occurred at Columbine? Yes. Surprised? No. Horrified at what's going on with the weather, yes. Surprised. No. No. By the way, the political consequence of Columbine is exactly what you would expect it to be: lots of new gun control in the offing. They're going to go after the gun shows now and everything. And I don't know. That's you know, the only thing that a politician can ever do when there's a tragedy that involves a use of a gun is to pass more laws about guns, things. And they completely miss the fact that it's people, not things. The things are going to be always obtainable, always. It's like drugs. You want a gun, you can get a gun. Got the money, you can get a gun. You'll always be able to get a gun. Nearly no matter, just about no matter what age you are. Laws are not going to change that. I'm not sure what will, or if anything will. West of the Rockies, you're on the air. Hello,
 
 [00:33:47] Caller 6 (Carol):  
-hello, Art.
+Hello, Art.
 
 [00:33:48] Art Bell:  
 Yes.
@@ -453,7 +453,7 @@ How about “Sterile, schmeryl. The floor is clean, right?”
 Yeah,
 
 [00:35:35] Art Bell:  
-that's it. Actually, you know, it's horrifying to imagine, but I do understand that there are people who claim they can hear every word a surgeon is saying while they are supposedly out?
+That's it. Actually, you know, it's horrifying to imagine, but I do understand that there are people who claim they can hear every word a surgeon is saying while they are supposedly out?
 
 [00:35:52] Caller 7 (Wild Wayne):  
 Well, as long as they can't feel it.
@@ -1565,7 +1565,7 @@ All right, good. Hold it right there. When we come back, we will open the phone 
 Once again, uh, here's Ed Dames, Ed Major, Ed Dames of PSI TECH’s Ed Dames, who's in Hawaii in a relatively safe place. Ed,
 
 [02:29:49] Edward A. Dames:  
-very safe.
+Very safe.
 
 [02:29:50] Art Bell:  
 Very safe. So that's the one great use you have put remote viewing to-is finding your own safe locale, huh?
@@ -1583,7 +1583,7 @@ Hi. My name is Les, and I picked up a book about six months ago called *Remote V
 Right,
 
 [02:30:21] Caller 8 (Les):  
-and I'm just wondering where remote viewing has gone from projects like Stargate and SUN STREAK. You know what what uses is being used for in the scientific and or intelligence communities.
+And I'm just wondering where remote viewing has gone from projects like Stargate and SUN STREAK. You know what what uses is being used for in the scientific and or intelligence communities.
 
 [02:30:32] Art Bell:  
 Well, if you listen to Ed, he'll say none at all in intelligence, right, Ed?

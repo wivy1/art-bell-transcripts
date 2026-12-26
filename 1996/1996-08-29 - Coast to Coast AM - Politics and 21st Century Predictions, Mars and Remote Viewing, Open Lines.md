@@ -1785,7 +1785,7 @@ No, I wouldn't say No, I wouldn't say zero, but I would say zero point something
 Yeah. But you got 100 people that say that they saw a shooting star. Not a shooting star, but a missile.
 
 [02:11:49] Art Bell:  
-something going up toward there. Yeah, that's right.
+Something going up toward there. Yeah, that's right.
 
 [02:11:51] Caller 41 (Lauren):  
 But eyewitnesses are generally unreliable because they go back to what they know. And during the Gulf War, they saw Patriot missiles shooting down Scud missiles. If you turn on CNN for half a minute, you saw it three thousand times. But how many people have seen a daytime meteor? Nobody. You know, I've seen one myself.
@@ -1836,7 +1836,7 @@ That's right. You are the greatest thing that ever that I. I. I. It's just incre
 Well,
 
 [02:14:20] Caller 42:  
-you're an incredible man.
+You're an incredible man.
 
 [02:14:21] Art Bell:  
 Well, thank you. Until it got there, it didn't exist. and it's something new for Southern Florida. So I. But I'll tell you, we're getting so many calls from down south in Florida that I can only imagine we seem to be attracting a big audience there.
@@ -2163,7 +2163,7 @@ Their cars. Wait, wait, wait a minute. You said their cars are
 also
 
 [02:31:16] Art Bell:  
-hold on, hold on, hold on, whoa, whoa, whoa, whoa. You said their cars and their bikes.
+Hold on, hold on, hold on, whoa, whoa, whoa, whoa. You said their cars and their bikes.
 
 [02:31:23] Caller 46:  
 Motorbikes.
@@ -2223,7 +2223,7 @@ Well, again, I say, Mister Morris's code name was Charlie. I don't think that's 
 Okay. Also, about your theory, I was watching a documentary on the Discovery Channel, and it was going through about the airplanes and the seven forty seven's, everything, and
 
 [02:33:34] Art Bell:  
-yes,
+Yes,
 
 [02:33:35] Caller 47:  
 and I think I can recall something about an alarm that went off if any foreign matter other than fuel got into that fuel tank.
@@ -2235,7 +2235,7 @@ Really?
 Yeah. I'm pretty sure that's what it said. And also
 
 [02:33:50] Art Bell:  
-about what? What about if it was a chemical? as you know, if you can take certain chemicals and you can mix them together, and get an explosive result. And you can have something that dissolves slowly, very ever so slowly, kind of like a time bomb type deal. And when the two chemicals meet, there is an explosive reaction. Suppose it was something like that. Now, an alarm would certainly respond to anything that was, for example, metallic in nature, but it would not respond to a bladder within a bladder. If you follow me, with a couple of do you see what I'm saying?
+About what? What about if it was a chemical? as you know, if you can take certain chemicals and you can mix them together, and get an explosive result. And you can have something that dissolves slowly, very ever so slowly, kind of like a time bomb type deal. And when the two chemicals meet, there is an explosive reaction. Suppose it was something like that. Now, an alarm would certainly respond to anything that was, for example, metallic in nature, but it would not respond to a bladder within a bladder. If you follow me, with a couple of do you see what I'm saying?
 
 [02:34:32] Caller 47:  
 Yeah, sure do.
@@ -2253,7 +2253,7 @@ Well, that's an easy one.
 All right,
 
 [02:34:47] Art Bell:  
-that's an easy one. You would you would come toward me, my area, and then Area 51 up on the Extraterrestrial Highway, and you'd wait until you saw a saucer.
+That's an easy one. You would you would come toward me, my area, and then Area 51 up on the Extraterrestrial Highway, and you'd wait until you saw a saucer.
 
 [02:35:12] Art Bell:  
 You know these new coins? Every state is going to be able to put whatever they want on them. I think here in Nevada, we should have a saucer on one side. The saucer coin from Nevada.

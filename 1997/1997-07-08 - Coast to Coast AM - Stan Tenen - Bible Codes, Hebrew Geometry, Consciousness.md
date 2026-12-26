@@ -1496,13 +1496,13 @@ All right.
 You're gonna love it. You're this evening. There are several questions I would like to ask you, but I also would like to tell you that for some unusual reason, everything you seem to say clicks very well with me, and it has throughout the entire conversations that I've heard in the past,
 
 [02:49:49] Art Bell:  
-yes, sir.
+Yes, sir.
 
 [02:49:50] Caller 10:  
 I love the idea of the machine guns on the car. I love Mad Comics carried a wonderful article about 20 years ago. They showed corkscrews coming out of the tires, automatic type of thing. As you could pass on by, you could shred the person's tires. But that's what got me off on the whole thing. And then the fellow was
 
 [02:50:10] Art Bell:  
-well. That goes back to Ben Hur. You remember Ben Hur?
+Well. That goes back to Ben Hur. You remember Ben Hur?
 
 [02:50:12] Caller 10:  
 Sure, it does. Absolutely.
@@ -1628,7 +1628,7 @@ Ah, The Day After Roswell.
 Day After Roswell. I was completely blown away by him,
 
 [02:55:48] Art Bell:  
-and so you should have been.
+And so you should have been.
 
 [02:55:49] Caller 12 (Amadeus):  
 Oh my God! Okay, now this is really important because you may be the only one that can help me with this. I won't go into details, but over 10 years ago, I was put into an altered state of consciousness, not with drugs, by someone, a mystic, and I had heard about the Mitchell-Hedges Crystal Skull.
@@ -1661,7 +1661,7 @@ Okay. Well, I have information. I didn't know if the woman. It was found in 1927
 Oh, I know. I've had, uh, thank you, guests on my show, a gal from Texas who is in possession of a crystal skull, thought to be about thirteen thousand years old, and as a matter of fact, there is a picture. I think it still might be on the website of that crystal skull. I scanned it, and it is quite remarkable. And it is thought that if ever these crystal skulls, mythology for you, are gathered together in one place, something very special will occur. It's just mythology, but they are very, very unusual. First-time caller line, you're on the air. Hi,
 
 [02:58:34] Caller 13:  
-hi. I'm really into the works of Zecharia Sitchin.
+Hi. I'm really into the works of Zecharia Sitchin.
 
 [02:58:39] Art Bell:  
 Yes, I've had him as a guest several times.
@@ -1907,7 +1907,7 @@ And then only to be sure that what they want to, in other words, if I have a gue
 Okay, well, it just it seemed like he's into the business with the Pleiadians and has he intimates that he's got what secret knowledge from extraterrestrials or whatever, and it just seems odd to me that I've heard him on the air quite a few times, and I was just wondering how he was able to get through so frequently with this kind of,
 
 [03:18:50] Art Bell:  
-he dials a lot.
+He dials a lot.
 
 [03:18:52] Caller 18:  
 Okay.
@@ -1943,7 +1943,7 @@ End of story.
 Okay, and I had another question. I guess it was for your guest. I don't know if
 
 [03:19:08] Art Bell:  
-he's not here.
+He's not here.
 
 [03:19:09] Caller 18:  
 Okay, I don't know if he might know this information. He was talking about the crystalline structures of the pyramid.
@@ -1985,7 +1985,7 @@ Mm-hmm.
 And one of the things that he mentioned was that he's basically pissed off right now that that they didn't land in Cydonia, and he did pretty much acknowledge that that the Pathfinder is doing its job. He said he's pretty upset about the fact that it's pretty much a replay of the '70s mission, and he also spoke of his of the lack of acknowledgement for the people who were recently killed under mysterious circumstances, who worked for NASA. And
 
 [03:21:14] Art Bell:  
-well, I'm surprised if that is his attitude that he didn't that he hasn't called me. I would find that very surprising. So he acknowledged that Pathfinder has in fact landed on Mars.
+Well, I'm surprised if that is his attitude that he didn't that he hasn't called me. I would find that very surprising. So he acknowledged that Pathfinder has in fact landed on Mars.
 
 [03:21:27] Caller 19 (Ray):  
 Yeah, his exact words were, "I'm I'm peeved about that," and that really surprised me too because I know that he's been giving a lot of scoops to your show and he's been spending a lot of time talking to you and about this particular mission and and I've been keeping up with this as much as I can on your show. So I guess my concern was that, that you know, with his statements on a, on another show about the people and the possible conspiracy with their deaths and everything that, that he's putting himself in a pretty, pretty risky position too.

@@ -495,7 +495,7 @@ If you have a question for Mr. Friedman, here are the ways to contact us in the 
 
 The wildcard direct lines are area code 702-385-7214. And if you have never called the program at all, we have a first time caller line which is area code 702-385-7213 or a 7213. And we'll get to the phones in just a moment. Mr. Friedman, are you still there?
 
-Good. there are a couple of other questions I certainly have for you. There's a lot of researchers now that are talking about the possibility of other dimensions as a source of these visits, as opposed to travel from another planet, and I wonder how you feel about those theories.
+Good. There are a couple of other questions I certainly have for you. There's a lot of researchers now that are talking about the possibility of other dimensions as a source of these visits, as opposed to travel from another planet, and I wonder how you feel about those theories.
 
 [00:55:34] Stanton Friedman:  
 Well, having worked on nuclear fusion and nuclear fission propulsion systems, and I recognize that one possible means of coming here, although I haven't the faintest idea of how to do it, is to warp space and time. It isn't necessary, though. Fusion propulsion, fusion is what goes on in the sun, is capable of getting us to the stars with a little help from some cosmic freeloading, such as we use in all our planetary probes, you know, using the gravitational field of one planet to get here to the next one. Yeah, I don't feel you need to come back from another dimension as the source.

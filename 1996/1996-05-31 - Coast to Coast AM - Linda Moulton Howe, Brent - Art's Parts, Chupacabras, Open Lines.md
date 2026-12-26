@@ -920,7 +920,7 @@ There is a company in Sequim, Washington, that bonds material together with dyna
 And what is the name of that company?
 
 [01:33:49] Caller 5 (Danny):  
-I really couldn't tell you. It's been so long ago since I've done any business with them. it was on West Gwin Bay Road. That's about all I can tell you.
+I really couldn't tell you. It's been so long ago since I've done any business with them. It was on West Gwin Bay Road. That's about all I can tell you.
 
 [01:33:58] Art Bell:  
 All right, well maybe somebody. If you manage to find the name of the company, sir, by all means, let us know, and we'll definitely investigate. But again, it would seem almost impossible with the process that he described and the layering that you described in the in the microns. it just wouldn't seem to lend itself to that process, would it?
@@ -1051,7 +1051,7 @@ He's definitely impressed with the nature of the evolution of what we have disco
 And we have haven't.
 
 [01:40:56] Linda Moulton Howe:  
-And as far as I'm concerned, as far as the scientist who has gone back and recalibrated, and they've tried different scales, even. I mean, when you go into multiple scales and you keep getting the same results, I think that we are past the point of arguing whether there could be lab mistakes on the scale calibration. assuming all of that is correct, and that the density is one point six times what aluminum should be, that, like what everyone else says, Stanton has fingered as being, this has got to be explained or resolved, and if it continues to lead us into areas where we find, and we talked about the whole isotope issue and about
+And as far as I'm concerned, as far as the scientist who has gone back and recalibrated, and they've tried different scales, even. I mean, when you go into multiple scales and you keep getting the same results, I think that we are past the point of arguing whether there could be lab mistakes on the scale calibration. Assuming all of that is correct, and that the density is one point six times what aluminum should be, that, like what everyone else says, Stanton has fingered as being, this has got to be explained or resolved, and if it continues to lead us into areas where we find, and we talked about the whole isotope issue and about
 
 [01:41:39] Art Bell:  
 All right, Linda, time wise, we've got to hold it. Stay right there. We'll be right back.
@@ -1513,7 +1513,7 @@ Sure.
 First off, hypothetically speaking, if there was a let's just say a race came down from the stars and landed here, how would they be perceived, in your opinion?
 
 [02:19:48] Art Bell:  
-In very different ways by different groups. Religious, cut up. Religious. Oh yeah. they wouldn't live very long. Not if we were able to kill them. A lot of religious people, sir, would view them as of the devil and to be destroyed, and would do their damnedest to destroy them.
+In very different ways by different groups. Religious, cut up. Religious. Oh yeah. They wouldn't live very long. Not if we were able to kill them. A lot of religious people, sir, would view them as of the devil and to be destroyed, and would do their damnedest to destroy them.
 
 [02:20:08] Caller 21:  
 Okay.
@@ -1570,7 +1570,7 @@ Well, I'm not sure of that at all. Now you're jumping to conclusions. There are 
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [02:23:27] Art Bell:  
-It absolutely is. Good morning from Dick in Hawaii. The Roswell debris. You probably do have a piece of a flying saucer. Look, any intelligent person who examines the evidence with an open mind must conclude that UFOs are real and from another planet. Well, I'm not sure I agree with that. But going on, I bet this release of the Roswell pieces is one more way of those in control letting the secret out a little at a time. They held a big news conference, showed the wreckage, said yes, U F O's are real, and we have the pieces of one. People might panic. They want to let this out a little at a time to get people used to it. What better way than to send some to you, let you test it, and broadcast the results? More and more people will hear about and believe, but in a more gradual manner. The mysterious military person who sent the stuff may actually have been one of the M J twelve people. They're using you. I don't mean it in a negative sense, Art. You're serving a purpose. I, for one, have learned that U F O's are real because I accidentally tuned into your show driving home from work late one night about two years ago. well, I don't know that I've learned that from my own show. However, you know, it has become so serious now with these pieces. I, you know, the Roswell Museum was allegedly given a piece which tested to be silver, copper, silver, and I don't believe that they've learned any more since then or found anything nearly so anomalous as we have with what we have received. And when I said before the break, and I really mean it, it's a very much a mixed blessing having these. A boy, is it ever? It has been a bit of a strain, as the information, scientific hard information about them, has grown, and the anomalous nature of them has grown, it's become more of a strain because more people are approaching me now, obviously wanting to know about these things, and I've had to take some precautions, and I've taken them. Be assured, I've taken them. I don't. I'm not exactly an expert at handling this kind of thing. I've never done anything like this in my life before, and hopefully this is going to be the last time I have to do anything like it. It's. It's. Believe me, it's. It's strange. East of the Rockies, you're on the air. Hello. Hello there. Goodbye. West of the Rockies, you're on the air.
+It absolutely is. Good morning from Dick in Hawaii. The Roswell debris. You probably do have a piece of a flying saucer. Look, any intelligent person who examines the evidence with an open mind must conclude that UFOs are real and from another planet. Well, I'm not sure I agree with that. But going on, I bet this release of the Roswell pieces is one more way of those in control letting the secret out a little at a time. They held a big news conference, showed the wreckage, said yes, U F O's are real, and we have the pieces of one. People might panic. They want to let this out a little at a time to get people used to it. What better way than to send some to you, let you test it, and broadcast the results? More and more people will hear about and believe, but in a more gradual manner. The mysterious military person who sent the stuff may actually have been one of the M J twelve people. They're using you. I don't mean it in a negative sense, Art. You're serving a purpose. I, for one, have learned that U F O's are real because I accidentally tuned into your show driving home from work late one night about two years ago. Well, I don't know that I've learned that from my own show. However, you know, it has become so serious now with these pieces. I, you know, the Roswell Museum was allegedly given a piece which tested to be silver, copper, silver, and I don't believe that they've learned any more since then or found anything nearly so anomalous as we have with what we have received. And when I said before the break, and I really mean it, it's a very much a mixed blessing having these. A boy, is it ever? It has been a bit of a strain, as the information, scientific hard information about them, has grown, and the anomalous nature of them has grown, it's become more of a strain because more people are approaching me now, obviously wanting to know about these things, and I've had to take some precautions, and I've taken them. Be assured, I've taken them. I don't. I'm not exactly an expert at handling this kind of thing. I've never done anything like this in my life before, and hopefully this is going to be the last time I have to do anything like it. It's. It's. Believe me, it's. It's strange. East of the Rockies, you're on the air. Hello. Hello there. Goodbye. West of the Rockies, you're on the air.
 
 [02:26:18] Caller 22 (Bill):  
 Oh, hi, Art. This is Bill from the North Shore of Hawaii.
@@ -1666,7 +1666,7 @@ Well, it's the government. It's the government lie. It's the liberal lie, Charle
 I agree with that part of that, but it is a vital tool. Without without government, we do not bring elderly people out of poverty. We cannot clean the environment, and we cannot invest in people who need to be invested. Such as.
 
 [02:31:16] Art Bell:  
-And and what you are suggesting is certainly partially true. Thank you, but look-it's only partially true. You simply provide the other extreme. The truth, as it is so many times, is roughly in the middle. government is not automatically good, nor is it automatically bad. It is simply a necessity. Now, at various times, it can swing too far one direction or the other, like anything else. It is necessary. I'll avoid the word evil. It is. It is necessary to a civilized society, which we are. But it must be watched. So it is not intrinsically good, as you have suggested, nor is it absolutely evil, as many others suggest. It is simply a reflection of the American people. That may mean at this point that the government is what's the right. I want to be very careful to pick the right word here.
+And and what you are suggesting is certainly partially true. Thank you, but look-it's only partially true. You simply provide the other extreme. The truth, as it is so many times, is roughly in the middle. Government is not automatically good, nor is it automatically bad. It is simply a necessity. Now, at various times, it can swing too far one direction or the other, like anything else. It is necessary. I'll avoid the word evil. It is. It is necessary to a civilized society, which we are. But it must be watched. So it is not intrinsically good, as you have suggested, nor is it absolutely evil, as many others suggest. It is simply a reflection of the American people. That may mean at this point that the government is what's the right. I want to be very careful to pick the right word here.
 
 Let me just think about that and say that we need to watch government very carefully. First-time caller line, you're on the air. Hello.
 
@@ -1791,7 +1791,7 @@ Yeah, okay, fine. And there was a it was a strange form form of white light, in 
 Well, I was about to suggest that. Thank you. I was about to suggest that after an experience like that, regressive therapy might be in order. It's very hard for me and for everybody else. You know, this sort of testimony is very hard to deal with in terms of it causing anybody to believe. What I am very interested in now, rather than UFO reports or I saw this or I saw that, Is hard evidence of all kinds. That's why I have been so intrigued by and so careful to report to you the scientific findings regarding these materials that are so anomalous. This is finally something you can really put your hands on, and that puts it in an entirely different category. That is not to belittle anybody's report or sighting. It's just that that kind of evidence and the hard material kind of evidence that we can scientifically truly investigate are very different things, and we may be on the edge here of actually finally proving something now to me, that is important, and we shall continue to follow it. I appreciate your report, but you know what do you do with it? It's another sighting, one of the many, many thousands or tens of thousands of sighting reports that we've had across the world. East of the Rockies, you're on the air. Hello.
 
 [02:40:52] Caller 26:  
-Hi, Art. have you talked to Norio Hayakawa about aluminum pieces? He has a research center.
+Hi, Art. Have you talked to Norio Hayakawa about aluminum pieces? He has a research center.
 
 [02:40:59] Art Bell:  
 I interviewed him, ma'am.
@@ -1970,7 +1970,7 @@ All right. Well, somebody's got the radio on, so I'm going to have to go.
 Oh, okay.
 
 [02:49:22] Art Bell:  
-Thank you. you've got to turn off your radio, folks, and then keep it off when you get on the air. You'll just have to trust me that you're on the air, but if you have the radio on, we cannot conduct a conversation west of the Rockies. You're on the air.
+Thank you. You've got to turn off your radio, folks, and then keep it off when you get on the air. You'll just have to trust me that you're on the air, but if you have the radio on, we cannot conduct a conversation west of the Rockies. You're on the air.
 
 [02:49:36] Caller 31 (Mike):  
 All right, how you doing?
@@ -2207,7 +2207,7 @@ Why did it make you angry? That that is an accurate report.
 Well, it may very well be, and it may very well be substantially correct. But you know, if you just think about it a little bit, allegedly ozone take, or excuse me, allegedly the CFCs, hydrochlorofluorocarbons, take twenty years to reach the upper stratosphere and also the ozone, allegedly. not been reducing our use of them for that long a period. You know, for that long a period of time. So, hypothetically, the stuff that we supposedly purged into the atmosphere 20 years ago or 15 years ago isn't even up there yet. If you see where I'm coming from.
 
 [02:59:34] Art Bell:  
-I do, and I believe that is correct. But they have projected that that soon we will, or that we have either now or will soon have reached a peak, and that they understand how much continuing CFC rise there will be, and they're seeing some regeneration of ozone at the moment at those levels. so I mean it's a positive report. I wouldn't get angry about it.
+I do, and I believe that is correct. But they have projected that that soon we will, or that we have either now or will soon have reached a peak, and that they understand how much continuing CFC rise there will be, and they're seeing some regeneration of ozone at the moment at those levels. So I mean it's a positive report. I wouldn't get angry about it.
 
 [03:00:03] Caller 36 (Mike):  
 Well, I'm not, Artie. Just because I don't think it's based and grounded in good science, I really don't. Can I? I'm sorry. I know we have to disagree on this.
@@ -2378,7 +2378,7 @@ No, maybe it is.
 And it ties right in with what that guy was was saying Friday morning.
 
 [03:08:50] Art Bell:  
-Maybe maybe it's a fallen angel. I mean, who knows? We could speculate till the cows come home. The mutilated cows. It could be from another dimension. it could be a simple product of evolution, or a step back. It could be something from the past. It could be something from who knows. I certainly don't. All I know is there is significant evidence that something really is going on. You can take it from there. First time caller line, you're on the air.
+Maybe maybe it's a fallen angel. I mean, who knows? We could speculate till the cows come home. The mutilated cows. It could be from another dimension. It could be a simple product of evolution, or a step back. It could be something from the past. It could be something from who knows. I certainly don't. All I know is there is significant evidence that something really is going on. You can take it from there. First time caller line, you're on the air.
 
 [03:09:21] Caller 40 (Jeff):  
 Hi, Art. This is Jeff up in Wausau, Wisconsin.
@@ -2438,7 +2438,7 @@ Hi.
 Whatever happened with Steve from Salt Lake City? Remember the guy that said his kids were up there in the
 
 [03:11:46] Art Bell:  
-Right. right. I've got his number, and we're going to get back in touch with him. So nothing else yet, but we will. He's a trucker, and he's in and out.
+Right. Right. I've got his number, and we're going to get back in touch with him. So nothing else yet, but we will. He's a trucker, and he's in and out.
 
 [03:11:57] Caller 41:  
 Hard to reach.
@@ -2716,7 +2716,7 @@ Maybe.
 You know, we've played around way too long, gotten way out of control, and now we're going to pay the price. And when do you think you're going to have that guy on? I think I want to throw like a large party and have all my friends come.
 
 [03:22:29] Art Bell:  
-Really? sort of an apocalyptic jam.
+Really? Sort of an apocalyptic jam.
 
 [03:22:32] Caller 48 (Mike):  
 Yeah, right. We'll get all the music together, and we'll all get together, and maybe have open Bibles and and maybe other texts. Little prayer,

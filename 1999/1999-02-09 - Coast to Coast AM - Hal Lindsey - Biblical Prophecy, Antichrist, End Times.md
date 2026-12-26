@@ -32,7 +32,7 @@ Yes, Sean. The Antichrist.
 Yes, the Antichrist. I think that I was really thought that fax was written written very well. If it was a fake,
 
 [00:22:23] Art Bell:  
-well, that's how it hit me too, and that's why I put it up there. It might be a fake; it might not. And by the way, I responded to the guy's email and asked him—asked him for a phone number because obviously he'd be a good—he'd be a cool guest, huh?
+Well, that's how it hit me too, and that's why I put it up there. It might be a fake; it might not. And by the way, I responded to the guy's email and asked him—asked him for a phone number because obviously he'd be a good—he'd be a cool guest, huh?
 
 [00:22:38] Caller 1 (Sean):  
 I think he really would. I responded to him too and asked him a couple questions, and he got back to me within I think must have been half an hour. I couldn't believe it because, and he did indicate that his email was quite full after giving out the address.
@@ -113,7 +113,7 @@ On the twenty-eighth or twenty-ninth, you had a doctor who was a researcher in H
 Yes,
 
 [00:25:30] Caller 2:  
-remember that?
+Remember that?
 
 [00:25:30] Art Bell:  
 I, I do, yes.
@@ -251,7 +251,7 @@ Yes. And there's this little black box, and they put it in the in white printing
 Well, these surveys-they're really serious. CNN said 47% of the of the people plan to take money out of the bank. Then this new ZDNet survey. Government's telling you. If even one tiny little portion of this comes true,
 
 [00:30:01] Caller 4 (Gail):  
-yeah.
+Yeah.
 
 [00:30:01] Art Bell:  
 The banks don't have anywhere near enough money, no matter how you crack it up.

@@ -23,7 +23,7 @@ There's a couple of things about that. You could probably take a look at it in y
 I've got. By the way, what I've got, so everybody knows, is actually the original photograph. I was not sent a computer photograph. I've got the original one.
 
 [00:23:55] Caller 1:  
-Okay. There's a couple of things to find out if it's original. there's things that they can do to deceive it. I'm not saying that it's fake or anything, but there's a couple of things you could do right now to take a look at it and see what.
+Okay. There's a couple of things to find out if it's original. There's things that they can do to deceive it. I'm not saying that it's fake or anything, but there's a couple of things you could do right now to take a look at it and see what.
 
 Basically, I'm not sure if you're familiar with developing pictures or not.
 
@@ -668,7 +668,7 @@ All right.
 Because I'm doing some hard and careful considerations. I've put together about a 20 page letter that fully describes everything that I was involved in in this area back in the 70s. That will be mailed out to you if it hasn't already been mailed, so that you have a copy of it by the end of the weekend.
 
 [00:58:08] Art Bell:  
-Okay. My advice to you would be to get that letter off quickly, and I will hope that it makes it here. I at times I've not had a lot of luck with the U.S. mail, so you might pick some sort of carrier, you know, some sort of private carrier. That's just a bit of advice, Dan. Hold on. We're at the bottom of the hour. We'll come right back to you. All right. all right. My guest is somebody we'll call Dan, and not give the rest of his name right now. He is a scientist, a physicist, and he knows a lot more than he's told so far about what we call Art's Parts. We'll be back to Dan in a moment. Remember, the new photograph of whatever that airplane is is up on my web page now. That's `www.artbell.com`. Please go take a look.
+Okay. My advice to you would be to get that letter off quickly, and I will hope that it makes it here. I at times I've not had a lot of luck with the U.S. mail, so you might pick some sort of carrier, you know, some sort of private carrier. That's just a bit of advice, Dan. Hold on. We're at the bottom of the hour. We'll come right back to you. All right. All right. My guest is somebody we'll call Dan, and not give the rest of his name right now. He is a scientist, a physicist, and he knows a lot more than he's told so far about what we call Art's Parts. We'll be back to Dan in a moment. Remember, the new photograph of whatever that airplane is is up on my web page now. That's `www.artbell.com`. Please go take a look.
 
 [00:59:48] Art Bell:  
 Obviously, a very nervous Dan, we will call him Dan, a physicist who worked with the Air Force and back-engineered some pretty black project stuff, knows about Art's Parts. Today, the DIA, Defense Intelligence Agency, knocked on his door. He's been helping us, so we'll get back to Dan in just a moment. Back now to Dan at an undisclosed location. Dan, are you there?
@@ -739,7 +739,7 @@ Yes. So all right, look. Did the DIA mention me?
 No. They mentioned they were just interested if I had any conversations with a scientific journalist.
 
 [01:07:40] Art Bell:  
-Yeah. Yeah. it figures. Well, you know she's been everywhere. She's been to all the rare metals people, the best of them in the country. She's been to Sandia, I believe, Los Alamos. She's been all the very best people, and either they won't talk, or they say they just plain don't know. I mean, all the people who might manufacture something like this, or might have, either haven't, or say they can't. One of the two. So we're really stuck with this. Where do you think we go from here?
+Yeah. Yeah. It figures. Well, you know she's been everywhere. She's been to all the rare metals people, the best of them in the country. She's been to Sandia, I believe, Los Alamos. She's been all the very best people, and either they won't talk, or they say they just plain don't know. I mean, all the people who might manufacture something like this, or might have, either haven't, or say they can't. One of the two. So we're really stuck with this. Where do you think we go from here?
 
 [01:08:15] Dan:  
 Well, I've given Linda quite a number of contacts back into Sandia and back into Los Alamos, getting around some of the people that she's talked to, because she's talked primarily to the heads of the departments,
@@ -1656,7 +1656,7 @@ Hey, Eric. This is Clint in Stevens Point, Wisconsin.
 Yes, sir. How Stevens Point, Wisconsin, this morning?
 
 [01:55:03] Caller 21 (Clint):  
-Oh, it's beautiful this morning. Sun's just coming up. It's great. a couple of things. this is just you know nothing real heavy, but I have a theory on the West power outage.
+Oh, it's beautiful this morning. Sun's just coming up. It's great. A couple of things. This is just you know nothing real heavy, but I have a theory on the West power outage.
 
 [01:55:16] Art Bell:  
 Oh yes.
@@ -1800,7 +1800,7 @@ And the gentleman was genuinely scared.
 I know.
 
 [01:59:37] Caller 23 (Cliff):  
-I work in the communications industry. what I would suggest to Dan, if he's still listening, is Dan, if you are still, if you are still listening, Dan, go and purchase any type of prepaid calling card. Now, I'm not advocating a particular brand, but what he may do is purchase not one but two of them, with enough time for he where he can talk to you for an hour or two, and use lies, call use one card, and then dial another number of the other card, and then he can talk to you. In other words, he can call you, Art, and keep his safety.
+I work in the communications industry. What I would suggest to Dan, if he's still listening, is Dan, if you are still, if you are still listening, Dan, go and purchase any type of prepaid calling card. Now, I'm not advocating a particular brand, but what he may do is purchase not one but two of them, with enough time for he where he can talk to you for an hour or two, and use lies, call use one card, and then dial another number of the other card, and then he can talk to you. In other words, he can call you, Art, and keep his safety.
 
 [02:00:16] Art Bell:  
 Well, look, his safety is guaranteed by the fact a that he went public, b that he announced the security people went to see him, c by the fact that I have his real name, d by the fact that I have transferred it to other people. If anything happens to him, we've got his name, and his name will be immediately public.

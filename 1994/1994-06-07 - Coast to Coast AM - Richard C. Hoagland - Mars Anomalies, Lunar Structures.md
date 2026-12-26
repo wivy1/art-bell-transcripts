@@ -2228,7 +2228,7 @@ I hear you. Yes.
 Art, I gotta tell you, man, it's off the subject, but you're peddling.
 
 [01:55:25] Art Bell:  
-Well, no, no, no, no. It's not off the subject. You're not on the air. on the first time caller line, you're on the air with Richard C. Hoagland. Hello.
+Well, no, no, no, no. It's not off the subject. You're not on the air. On the first time caller line, you're on the air with Richard C. Hoagland. Hello.
 
 [01:55:32] Caller 4:  
 Hi.

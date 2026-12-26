@@ -289,7 +289,7 @@ And the first time they looked at them, they looked at them literally, which is 
 What will bring these changes? Will it be earthquakes? Will a big meteor hit the Western U.S.? What's going to bring this, Lori?
 
 [00:21:42] Lori Toye:  
-Well, according to the literal work of the prophecy. it is many things. But they said the first thing that we could look for as a sign would be the appearance of a meteor in the sky, and that possibly it would impact. And get this, you'll like this one in the Nevada desert.
+Well, according to the literal work of the prophecy. It is many things. But they said the first thing that we could look for as a sign would be the appearance of a meteor in the sky, and that possibly it would impact. And get this, you'll like this one in the Nevada desert.
 
 [00:22:02] Art Bell:  
 In the Nevada desert, oh great, Lori.
@@ -674,7 +674,7 @@ Well, this work first started with me with a reoccurring dream in 1983, and as w
 Yes.
 
 [00:50:33] Lori Toye:  
-And in this case, I would say it was definitely a vision. Reoccurred. It was the same. It was very detailed. and then later on, of course, the recall of that dream had such stunning accuracies. And then one thing that we haven't talked about was how those accuracies have correlated with what other people had been getting to in what we call the collective unconsciousness.
+And in this case, I would say it was definitely a vision. Reoccurred. It was the same. It was very detailed. And then later on, of course, the recall of that dream had such stunning accuracies. And then one thing that we haven't talked about was how those accuracies have correlated with what other people had been getting to in what we call the collective unconsciousness.
 
 [00:51:04] Art Bell:  
 All right. Well, again, there was a big piece. I think it was NBC that did the ancient prophecies piece, and a lot of that parallels what you're saying here and saying in this incredible map of yours with the Earth changes. Many of the great prophets have said much the same sort of thing. When you began to review all this that came to you, were you shocked to find that much of the same sort of thing has come to others?
@@ -1043,7 +1043,7 @@ Denver. Oh, yes, Denver, the new coastline.
 New well, yeah. I'm not so sure if I believe all that. Where does she get all this information?
 
 [01:09:44] Art Bell:  
-All right. that's a fair question. We answered it earlier, but maybe you didn't hear it. It came to her, Lori. Lori, where'd you get the info?
+All right. That's a fair question. We answered it earlier, but maybe you didn't hear it. It came to her, Lori. Lori, where'd you get the info?
 
 [01:09:52] Lori Toye:  
 Well, this started as what we had spoken about as a vision, a series of visions, and then it evolved into some of the most fantastic, detailed information ever seen of this nature.
@@ -1454,7 +1454,7 @@ So start living with a sense of joy. On moving to a safe place.
 I I by the way, and we'll get to that in a second. I really was fascinated by that that the weather, disasters, rising rivers in the Midwest, violent weather in general is controlled by us.
 
 [01:33:43] Lori Toye:  
-That's right. Collective thought and feeling. that is what is known as holographic thinking.
+That's right. Collective thought and feeling. That is what is known as holographic thinking.
 
 There's a fabulous book out, and I won't get too deep into it because I'm not an expert on it. But it's called The Holographic Universe by Michael Talbot, and it talks about how mind creates. He gives instances over and over and over again of thought creating.
 
@@ -1901,7 +1901,7 @@ Thanks for sharing your heart.
 Okay, honey.
 
 [01:55:04] Art Bell:  
-Okay, take care. well, at least she was pleasant. On the first time caller line, you're on the air with Lori Toye. Hello.
+Okay, take care. Well, at least she was pleasant. On the first time caller line, you're on the air with Lori Toye. Hello.
 
 [01:55:13] Caller 22:  
 Hello.
@@ -2042,7 +2042,7 @@ Thank you. And turn me over to your husband.
 Okay, I'll be getting him. Just a minute.
 
 [02:01:05] Art Bell:  
-All right. very good. Lori Toye has been my guest. She is the one who received the dreams, the prophecy that led to the map that they have produced,
+All right. Very good. Lori Toye has been my guest. She is the one who received the dreams, the prophecy that led to the map that they have produced,
 
 and now we're going to talk briefly with her husband. I wonder if he's there. Are you there, sir?
 

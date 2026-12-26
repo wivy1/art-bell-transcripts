@@ -2780,7 +2780,7 @@ Oh my.
 Last night you were talking about people with missing time, um, you know, like “…eam me up, Scotty,” that kind of a deal? Um, I’m not some religious fanatic, but
 
 [02:57:49] Art Bell:  
-sir, sir, I'm sorry, I'm going to have to stop you. It's illegible. They should all be put in a giant pile, the cell phones, and burned. It would probably help society in the long run. I know they're convenient at times, but they should all be burned, either that or they should be fixed so they work. Now, I give you what we just had as an example. You call this a leap in technology? I don't. Cell phones used to at least they had a little clicking sound every now and then, but other than that, there was good analog audio, and then they went to this digital crap, and that's just what you heard was absolute crap, digital crap, and they're serving this up to the American public as the latest thing. It's baloney. Absolute baloney. We should we should step back and go back away from digital cell phones and go back to analog cell phones, unless they can get it figured out, because what you just heard is not viable. Wildcard line, you're on the air.
+Sir, sir, I'm sorry, I'm going to have to stop you. It's illegible. They should all be put in a giant pile, the cell phones, and burned. It would probably help society in the long run. I know they're convenient at times, but they should all be burned, either that or they should be fixed so they work. Now, I give you what we just had as an example. You call this a leap in technology? I don't. Cell phones used to at least they had a little clicking sound every now and then, but other than that, there was good analog audio, and then they went to this digital crap, and that's just what you heard was absolute crap, digital crap, and they're serving this up to the American public as the latest thing. It's baloney. Absolute baloney. We should we should step back and go back away from digital cell phones and go back to analog cell phones, unless they can get it figured out, because what you just heard is not viable. Wildcard line, you're on the air.
 
 [02:58:58] Caller 27:  
 Yes. Hi, Art.
@@ -2801,7 +2801,7 @@ I thought I had it taken care of, but last fall I had an energy audit done on my
 Oh,
 
 [02:59:15] Caller 27:  
-and they put a measuring device on my refrigerator.
+And they put a measuring device on my refrigerator.
 
 [02:59:18] Art Bell:  
 Right,
@@ -2870,7 +2870,7 @@ This is just impossible, folks. You've got to turn it off right away as soon as 
 Yeah, Art, I'm very glad to hear you back, and I would like to share some energy things with you concerning the earth berm envelope house. And if you're interested in learning how to keep a temperature of 70,
 
 [03:01:03] Art Bell:  
-yes,
+Yes,
 
 [03:01:05] Caller 28:  
 they had a house in Byers, Colorado.
@@ -3143,7 +3143,7 @@ killed one butterfly and changed all history.
 Yeah,
 
 [03:12:11] Caller 33 (Mike):  
-my my theory is don't change time. You want to go back in antique? You want to go back and watch certain historical events where you don't think you'll get caught by the time police? Great, do that. Like go see a Shakespearean play, premiere of Hamlet, things like that, where you don't really mess with anything.
+My my theory is don't change time. You want to go back in antique? You want to go back and watch certain historical events where you don't think you'll get caught by the time police? Great, do that. Like go see a Shakespearean play, premiere of Hamlet, things like that, where you don't really mess with anything.
 
 [03:12:32] Art Bell:  
 You got to think bigger, sir.
@@ -3314,7 +3314,7 @@ All of them.
 Wow. That's a pretty heavy load to lay on me. I mean,
 
 [03:21:31] Caller 36 (Charles):  
-yeah, I know it is.
+Yeah, I know it is.
 
 [03:21:32] Art Bell:  
 I know it is. But let's hear the quality of the question.
@@ -3449,7 +3449,7 @@ Uh huh.
 And so when I first went out there to visit them, I had never now I've I'd never dealt with like older houses or anything like that like you know homes that have been built you know before like 1970 or anything like that so I had no experience with like resonance energy or anything like that
 
 [03:23:53] Art Bell:  
-yeah
+Yeah
 
 [03:23:54] Caller 37:  
 and but at the same time I'm very open to that I completely believe in like using Reiki energy to help heal people or to redirect negative energy flow and everything
@@ -3467,10 +3467,10 @@ They probably don't go for that a lot.
 Oh no. God, no. I mean, I didn't even—couldn't even bring that up. I mean, I was dealing with culture shock alone.
 
 [03:24:12] Art Bell:  
-yes
+Yes
 
 [03:24:12] Caller 37:  
-yeah so so anyways my parents, they bought this, this house that was built in, like, 1920. And when I first started—when I went to go visit them and I was staying there, the room that I was staying in was like right off of where the basement was, and this is going to sound really weird, and nobody believes me. They think it's all like mental conditioning or something. But I went to sleep that night. It was I don't know. I'd been there for like a week or something, and there was. I woke up and I felt like I was levitating, and it wasn't me. It wasn't like a hot feeling or anything. I just felt like I had like I was weightless, and I could actually feel energy. Like not. It was almost like elect electricity.
+Yeah so so anyways my parents, they bought this, this house that was built in, like, 1920. And when I first started—when I went to go visit them and I was staying there, the room that I was staying in was like right off of where the basement was, and this is going to sound really weird, and nobody believes me. They think it's all like mental conditioning or something. But I went to sleep that night. It was I don't know. I'd been there for like a week or something, and there was. I woke up and I felt like I was levitating, and it wasn't me. It wasn't like a hot feeling or anything. I just felt like I had like I was weightless, and I could actually feel energy. Like not. It was almost like elect electricity.
 
 [03:24:56] Art Bell:  
 You're sure—you're sure this is—was not a hot flash?
@@ -3524,7 +3524,7 @@ in my mind, but I could feel it, and it almost got to a point to where it like r
 Crescendo,
 
 [03:26:53] Caller 37:  
-but it wasn't like an orgasm type. It wasn't like a peak like that. But you could feel the energy building up, and and I don't know what I don't know what it was like. But then you know, the next day I would talk. I talked to people about it, and I asked my mom, and I asked some neighbors and stuff like that, and they're all well, you know, the people who lived there before said that there was something in their basement, and they they had.
+But it wasn't like an orgasm type. It wasn't like a peak like that. But you could feel the energy building up, and and I don't know what I don't know what it was like. But then you know, the next day I would talk. I talked to people about it, and I asked my mom, and I asked some neighbors and stuff like that, and they're all well, you know, the people who lived there before said that there was something in their basement, and they they had.
 
 [03:27:13] Art Bell:  
 So it's like you had sex with a ghost.
@@ -3533,7 +3533,7 @@ So it's like you had sex with a ghost.
 Well,
 
 [03:27:16] Art Bell:  
-kind of.
+Kind of.
 
 [03:27:17] Caller 37:  
 See, I don't know if it was a ghost.
@@ -3545,7 +3545,7 @@ We're just dealing with words here.
 Words,
 
 [03:27:22] Art Bell:  
-yeah, yeah, you had sex with yeah. Remnants, remnants, with a disembodied entity.
+Yeah, yeah, you had sex with yeah. Remnants, remnants, with a disembodied entity.
 
 [03:27:27] Caller 37:  
 Yeah, but I was I mean it felt like remnant energy, but that like it almost had a consciousness of its own, and I just that that was my thing. Is I don't know if anyone's ever like had any experiences with things like that.
@@ -3740,7 +3740,7 @@ right?
 Then bad things happen,
 
 [03:36:27] Caller 40:  
-yeah,
+Yeah,
 
 [03:36:28] Art Bell:  
 like blackouts.

@@ -1806,7 +1806,7 @@ Well, you take the words right from my mouth.
 Okay,
 
 [01:52:01] Caller 27 (Floyd):  
-it was it was very effective, and the thing that it was that I thought of later was people who are using these voice changers, whatever you call them. Yep. They're very easily undone. I mean, if some group organization really and truly wanted to find out, you know, who was doing the speaking,
+It was it was very effective, and the thing that it was that I thought of later was people who are using these voice changers, whatever you call them. Yep. They're very easily undone. I mean, if some group organization really and truly wanted to find out, you know, who was doing the speaking,
 
 [01:52:20] Art Bell:  
 right?
@@ -1815,10 +1815,10 @@ right?
 They ought to be able to do what we did there with a little amateur setup in a bookstore. Is just do our reverse masking because when they were doing this, of course, you and Sean Morton sounded like chipmunks, of course, because they were reversing it. You know, he was going low, so they had to go back up high to get it. But they played with it and got it to where the
 
 [01:52:42] Art Bell:  
-yeah, but when you see when you're using a voice changer like this, right? Example,
+Yeah, but when you see when you're using a voice changer like this, right? Example,
 
 [01:52:48] Caller 27 (Floyd):  
-uh huh.
+Uh huh.
 
 [01:52:49] Art Bell:  
 You're not actually changing the speed of the voice.
@@ -1848,7 +1848,7 @@ Yeah, it was just the point. I guess I was trying to make was apparently for whe
 I understand, and
 
 [01:54:29] Caller 27 (Floyd):  
-and and it worked. The other thing was, I just caught the tail end last night of a of a deal where the man up in Seattle, the the Flying Saucer Reporting Bureau, said that in West Palm they had people on their knees praying about a.
+And and it worked. The other thing was, I just caught the tail end last night of a of a deal where the man up in Seattle, the the Flying Saucer Reporting Bureau, said that in West Palm they had people on their knees praying about a.
 
 [01:54:45] Art Bell:  
 Yep, and there's been a follow-up to that. I got a fax today saying that within hours of that, the West Palm Beach Sheriff's Department had to be evacuated because the Halon system went off, and they don't for absolutely no reason whatsoever, and that just doesn't happen with Halon.
@@ -1875,7 +1875,7 @@ All right.
 Third time I've gotten through. I had a couple things I wanted to tell you, and I wanted to ask you a question. If it's okay,
 
 [01:55:45] Art Bell:  
-go ahead.
+Go ahead.
 
 [01:55:46] Caller 28:  
 You know that that alleged companion object to Hale-Bopp.
@@ -1935,7 +1935,7 @@ Stand on the wall, there, sir. Just stand against that wall. I've got to get my 
 No, no, no, no. But and
 
 [01:56:44] Art Bell:  
-you took me all the way through that just to get there, huh?
+You took me all the way through that just to get there, huh?
 
 [01:56:48] Caller 28:  
 Yeah. Well, the blessed mother. See, she's a.
@@ -2049,7 +2049,7 @@ That's right, but it's also not for my talk show.
 Okay, but it's a guideline for every day for man,
 
 [01:58:44] Art Bell:  
-and so you should live your life by it every day, sir.
+And so you should live your life by it every day, sir.
 
 [01:58:47] Caller 29 (John):  
 And you know what?
@@ -2076,7 +2076,7 @@ no art, his name is Jesus, but he says, " Come, let us reason together."
 Well, then, then, when will that part start to come true? You see, we're killing each other over that kind of thing, and that's one of the problems that I've got with quote organized religion unquote is that is they call him whatever he is, she is whatever by a different name, and by God, if your if your God's name isn't the same as my God's name, then you better get ready for a bullet or a bomb. And I find that very confusing, as I consider what a creator would intend. Used to the Rockies, you're on the air. Hello,
 
 [02:00:12] Caller 30:  
-hello, Is this Art Bell?
+Hello, Is this Art Bell?
 
 [02:00:15] Art Bell:  
 Yes, it is.
@@ -2181,7 +2181,7 @@ Okay.
 You know the caption came on TV. No, it was a radio. I mean
 
 [02:02:06] Art Bell:  
-sometimes watching the clothes tumble like that can put you into a trance.
+Sometimes watching the clothes tumble like that can put you into a trance.
 
 [02:02:09] Caller 30:  
 I wasn't watching it.
@@ -2586,7 +2586,7 @@ We should, we should give up right right now.
 Right now,
 
 [02:23:57] Art Bell:  
-before the invasion, give up.
+Before the invasion, give up.
 
 [02:23:58] Caller 37:  
 Just surrender.

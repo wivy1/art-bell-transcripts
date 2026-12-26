@@ -999,7 +999,7 @@ How about that?
 How about it? I haven't been abducted. You're the one who's been abducted.
 
 [01:15:44] Caller 18:  
-Oh yeah. haven't been abducted, huh?
+Oh yeah. Haven't been abducted, huh?
 
 [01:15:46] Art Bell:  
 Nope.
@@ -1815,7 +1815,7 @@ Well, that saves water, doesn't it?
 [01:55:50] Art Bell:  
 That's right. I have desert. Thank you very much. And I'm one of those people who believes that the natural environment should be maintained, the natural ecology of the area. And what we have here is desert. And I think people who bring in and plant large areas of greenery, even though it can be sustained with water, are doing the wrong thing. It is abnormal, unnatural, not right. So I don't do it. 
 
-Yeah, I sometimes I don't even know why I get off on this. You know, I the problem is I care about politics. I care about our country. I care about our future. And so I guess I just cannot help it. And I think about it. And when I see something like the Couric interview earlier today, it depresses me. It reminds me of what's about to happen. And I'm almost getting to the point where I consider it to be inevitable. And I probably shouldn't dwell on it, or I should find a way to avoid it. I'm not sure there is a way. You know, it's coming on like a freight train. and I wish I saw it in a different way. Maybe I wish I was the kind of person who could come on here and sort of be a cheerleader for the team when it's down. But I'm not that. I'm very realistic with myself. I don't lie to myself, and I'm sure as hell not going to lie to you. And what I see coming is an absolute unmitigated disaster, and I'm not happy about it. First time caller line, you're on the air. Hi. Hello. Hello.
+Yeah, I sometimes I don't even know why I get off on this. You know, I the problem is I care about politics. I care about our country. I care about our future. And so I guess I just cannot help it. And I think about it. And when I see something like the Couric interview earlier today, it depresses me. It reminds me of what's about to happen. And I'm almost getting to the point where I consider it to be inevitable. And I probably shouldn't dwell on it, or I should find a way to avoid it. I'm not sure there is a way. You know, it's coming on like a freight train. And I wish I saw it in a different way. Maybe I wish I was the kind of person who could come on here and sort of be a cheerleader for the team when it's down. But I'm not that. I'm very realistic with myself. I don't lie to myself, and I'm sure as hell not going to lie to you. And what I see coming is an absolute unmitigated disaster, and I'm not happy about it. First time caller line, you're on the air. Hi. Hello. Hello.
 
 [01:57:34] Caller 34 (Raynard):  
 Hey.
@@ -2040,7 +2040,7 @@ Where he knows he's lying.
 Yeah.
 
 [02:08:30] Caller 38 (Tom):  
-Ah, that's tough. no more than a five-year-old, probably. Maybe five ten percent of the time.
+Ah, that's tough. No more than a five-year-old, probably. Maybe five ten percent of the time.
 
 [02:08:40] Art Bell:  
 Five to ten percent. How about Bill Clinton?

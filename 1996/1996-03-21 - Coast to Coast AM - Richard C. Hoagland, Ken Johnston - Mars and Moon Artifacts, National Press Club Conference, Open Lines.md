@@ -349,7 +349,7 @@ That is the incredible part of this story.
 Yeah,
 
 [00:34:30] Ken Johnston:  
-I like to inject here. we put together the greatest minds and the brightest and youngest and sharpest that we could to get to the moon. And right after Apollo 17, we turned around and we started laying everybody off. Right after Apollo 11, it was no longer research and development; it was routine flights to the moon. And Grumman laid off 30,000 right there. You had PhDs selling papers here in Houston, and then basically once we got there and grabbed the data and got back, they dismantled the whole system that got us there.
+I like to inject here. We put together the greatest minds and the brightest and youngest and sharpest that we could to get to the moon. And right after Apollo 17, we turned around and we started laying everybody off. Right after Apollo 11, it was no longer research and development; it was routine flights to the moon. And Grumman laid off 30,000 right there. You had PhDs selling papers here in Houston, and then basically once we got there and grabbed the data and got back, they dismantled the whole system that got us there.
 
 [00:34:57] Art Bell:  
 That's right. That's right. We went and we've done nothing since, and it's a puzzle to many people. I suppose you could suggest, well, we went to the moon, and this is the conventional wisdom, and didn't find anything, nothing special, rocks. That's about it, and so there was no reason to go back. I guess you do figure that is not.
@@ -502,7 +502,7 @@ So between the missions, there was no pause. There was no breathing space. There
 And
 
 [00:47:38] Richard C. Hoagland:  
-The procedure was that they would take the photos the astronauts had taken on the moon, the still photos. They would make up prints. They'd rush them over to this production house. I think it was in Houston, run by Ken Grimm at the time. And they would put them on what's called an Oxberry animation stand. And they would point a 16 millimeter camera at them, and they would pan the stills, and they would make their film from the film of the stills that the astronauts had taken on Apollo twelve. The astronauts did not take any sixteen millimeter motion picture film on the surface outside the lunar module. They took Hasselblad stills from still cameras mounted on their on the chest of their spacesuits, and then those were used to make up the film as as part of the elaborate production process when they came back. Well, we noticed when one of our colleagues, the same gentleman who drove his equipment ten thousand miles from California, from Los Angeles to Goddard, when we put one of these original films, which is now 30 years old, it's faded, it's brittle, you know, it breaks in the projector in the telecine. when we put it on the instrument and had him look at it, there were some remarkable peculiarities about this official NASA released film. And what I did was I had him make a videotape copy of the film through this very high quality electronic system which he's developed based on German engineering for the Hollywood film industry out in California, state of the art art. Okay.
+The procedure was that they would take the photos the astronauts had taken on the moon, the still photos. They would make up prints. They'd rush them over to this production house. I think it was in Houston, run by Ken Grimm at the time. And they would put them on what's called an Oxberry animation stand. And they would point a 16 millimeter camera at them, and they would pan the stills, and they would make their film from the film of the stills that the astronauts had taken on Apollo twelve. The astronauts did not take any sixteen millimeter motion picture film on the surface outside the lunar module. They took Hasselblad stills from still cameras mounted on their on the chest of their spacesuits, and then those were used to make up the film as as part of the elaborate production process when they came back. Well, we noticed when one of our colleagues, the same gentleman who drove his equipment ten thousand miles from California, from Los Angeles to Goddard, when we put one of these original films, which is now 30 years old, it's faded, it's brittle, you know, it breaks in the projector in the telecine. When we put it on the instrument and had him look at it, there were some remarkable peculiarities about this official NASA released film. And what I did was I had him make a videotape copy of the film through this very high quality electronic system which he's developed based on German engineering for the Hollywood film industry out in California, state of the art art. Okay.
 
 [00:49:13] Art Bell:  
 Yes.
@@ -925,7 +925,7 @@ They fax us at 201-271-1703, or they can leave a message with the Art Bell websi
 That's true.
 
 [01:18:59] Richard C. Hoagland:  
-Which is rapidly becoming the Enterprise Mission, you know, Starbase One. we're going to make some further arrangements for setting up our own website, but in the interim, you're a very interesting way station on the road to the future, Art.
+Which is rapidly becoming the Enterprise Mission, you know, Starbase One. We're going to make some further arrangements for setting up our own website, but in the interim, you're a very interesting way station on the road to the future, Art.
 
 [01:19:13] Art Bell:  
 There you are,
@@ -1149,7 +1149,7 @@ Which you know really is forbidden science because this information is being pre
 Absolutely.
 
 [01:51:58] Caller 2:  
-Okay. Now, and you've been talking about that a little bit. Okay. Now, there was a couple of statements that were made in the special. One was just before the end of the special. one scientist said, talking talking about radiometric dating because evolution requires many millions of years.
+Okay. Now, and you've been talking about that a little bit. Okay. Now, there was a couple of statements that were made in the special. One was just before the end of the special. One scientist said, talking talking about radiometric dating because evolution requires many millions of years.
 
 [01:52:12] Art Bell:  
 Indeed,
@@ -1218,7 +1218,7 @@ Please don't quote.
 Oh, okay. Well, that's fine. I just want to say there are references to crystal and glass in the Bible.
 
 [01:57:25] Art Bell:  
-All right, sir. Thank you. You're anybody's welcome to paraphrase, but I don't allow Bible precise quoting. You know, no scripture quoting. We'll get that in church. But any discussion of religion is welcome on this program, or if you want to paraphrase what it what it says in the Bible, that's fine too. I just resist and always have precise quotes. Oh, this is interesting. Here's a little article from the London Telegraph. Most beef eaters already exposed to mad cow agent. Great. By David Fletcher, Health Services Correspondent. Most people who ate beef before the beginning of the mad cow disease epidemic will have been exposed to the agent which causes it, doctors say. In a report on possible links between human and animal forms of the disease, they say that by the time the first clinical cases were recognized in 1987, many thousands of cattle were already incubating bovine. Well, I'm going to call it BSE, and a great majority of these will have been eaten. Doctor William Patterson, consultant in public health medicine, and Doctor Stephen Dailor, consultant medical microbiologist at Burnley General Hospital, say in their Journal of Public Health Medicine, I might add, that there can be no dispute that the human food chain has become contaminated with BSE. But they're still uncertain, technically, whether it can cause CJD. That's the human form of it. I'll tell you, this is really a frightening development. and the people in England are scared. Well, I remember eating some beef when I was in France. I sure hope it wasn't imported English beef. But doesn't matter. I probably have mad cat disease by now, anyway. Wow. Oh boy, east of the Rockies, you're on the air. Hello.
+All right, sir. Thank you. You're anybody's welcome to paraphrase, but I don't allow Bible precise quoting. You know, no scripture quoting. We'll get that in church. But any discussion of religion is welcome on this program, or if you want to paraphrase what it what it says in the Bible, that's fine too. I just resist and always have precise quotes. Oh, this is interesting. Here's a little article from the London Telegraph. Most beef eaters already exposed to mad cow agent. Great. By David Fletcher, Health Services Correspondent. Most people who ate beef before the beginning of the mad cow disease epidemic will have been exposed to the agent which causes it, doctors say. In a report on possible links between human and animal forms of the disease, they say that by the time the first clinical cases were recognized in 1987, many thousands of cattle were already incubating bovine. Well, I'm going to call it BSE, and a great majority of these will have been eaten. Doctor William Patterson, consultant in public health medicine, and Doctor Stephen Dailor, consultant medical microbiologist at Burnley General Hospital, say in their Journal of Public Health Medicine, I might add, that there can be no dispute that the human food chain has become contaminated with BSE. But they're still uncertain, technically, whether it can cause CJD. That's the human form of it. I'll tell you, this is really a frightening development. And the people in England are scared. Well, I remember eating some beef when I was in France. I sure hope it wasn't imported English beef. But doesn't matter. I probably have mad cat disease by now, anyway. Wow. Oh boy, east of the Rockies, you're on the air. Hello.
 
 [01:59:46] Caller 4 (Leonard's little sister):  
 Hello.
@@ -1424,7 +1424,7 @@ a little late.
 Yeah,
 
 [02:12:57] Caller 7:  
-but listen, his poor little feet are are cruelly sore, and I'm sure this. Well, I'm sure
+But listen, his poor little feet are are cruelly sore, and I'm sure this. Well, I'm sure
 
 [02:13:04] Art Bell:  
 they are, but he sure doesn't. No, I mean this thing lives up to his name. He can go a million miles an hour. Yeah, he can jump five. He jumped five and a half feet. I'm telling you, when he came out of the anesthetic, he opened his eyes, he blinked them twice, and went straight up five and a half feet.
@@ -1526,7 +1526,7 @@ Oh, yes.
 the end of a show, and—
 
 [02:18:46] Art Bell:  
-you're calling to warn me of mad cat disease.
+You're calling to warn me of mad cat disease.
 
 [02:18:50] Caller 10 (Kurt):  
 I wish I wish that were in my vocabulary. But no, I just wanted to warn you of Pasteurella, which is you said you were a medic, and you're probably familiar with this. It does come along with cat bites, and it's fairly sensitive to ampicillin. You said you had some antibiotics there. Yes. So I wanted to warn you that right hand, right thumb is a serious thing, and I was I felt I owed you after letting me be on the line last time. I also have a sense of responsibility to my mother-in-law, who turned me on to your show, and she wants to know what station she might listen to in St. Louis in order to hear you.
@@ -1571,10 +1571,10 @@ I've been listening to some of these religious people call in.
 Yes,
 
 [02:21:02] Caller 11 (Steve):  
-and I really don't understand, you know, if they want to talk religiosity in the Bible. How about, you know, Noah's Ark when the floods destroyed, you know, civilization and
+And I really don't understand, you know, if they want to talk religiosity in the Bible. How about, you know, Noah's Ark when the floods destroyed, you know, civilization and
 
 [02:21:14] Art Bell:  
-yes,
+Yes,
 
 [02:21:15] Caller 11 (Steve):  
 and it rebounded. That's right. There's a biblical argument there about the, you know, revolution of time and people.
@@ -1634,7 +1634,7 @@ Yes, indeed.
 One more thing about the comet,
 
 [02:22:16] Art Bell:  
-yes, sir.
+Yes, sir.
 
 [02:22:17] Caller 11 (Steve):  
 Where it's where where it's going, it's going to go up past the end handle star of the Big Dipper,
@@ -1814,7 +1814,7 @@ Yes.
 And the reason we're all speaking different languages is because that the king that was in control of the world wanted to build a tower to reach the heavens and show God, you know, who was who was mightier, and to conceive and actually go about building this building and this city in the middle of this big valley. Wouldn't you have to have the technology to do it? I mean, I don't think that trees and rocks can build this tall building. You just would not be able to build a foundation with trees and rocks to even conceive of being able to reach to the heavens. So to reach to the heavens, you would have to have some type of technology and to feel that it's going to be so indestructible that you're going to be able to reach up to the heavens and show show God something means that you really have to have all all the knowledge to be able to do that. Like for instance, the Titanic. We built the vessel and they sent it afloat, and the newspapers were saying not even not even God could destroy it. And it seems that when people feel that they can build something indestructible or something,
 
 [02:36:18] Art Bell:  
-well, God just said, " Hey, look, an iceberg."
+Well, God just said, " Hey, look, an iceberg."
 
 [02:36:21] Caller 14:  
 Yeah, I mean, it's just when you when you sit there and challenge the Lord. Then that's when He's got to come down here and teach us a lesson.
@@ -1886,7 +1886,7 @@ I can't answer that. In other words, I will endeavor to I'll endeavor to find ou
 Well, then it sounds. I mean, I agree. I mean, I understand this, but it's like the same kind of cover up, you know. That
 
 [02:38:54] Art Bell:  
-no, it's not. See, everybody immediate immediately imagines the worst cover up. All right, so what I said was that yes, you know, there have been a couple. Well, one time specifically, which I'm I'm not going to describe, obviously. In which something went on, and for national security reasons, I had some people come and visit me, and I can't talk about it. Now that leaves all of you out there to say, " Yeah, sure, right, cover up, of course." That's what else are people going to think? But it isn't, and it is real national security. And no, I can't talk about it, at least not until I'm cleared to talk about it. But it's no cover up, and I'm certainly comfortable, very comfortable, with the fact that, I shouldn't talk about it. And there are things that fall into these categories. I only said that to make that point. There are things that fall into these categories and properly fall into these categories. Now, of course, immediately everybody out there thinks cover up. Well, it isn't. It's legitimate national security. There is such a thing. And while we're on that subject, with regard to Area 51, near me here, which is not what this has to do with, incidentally, there are legitimate national security concerns there. Now I grant you, they may overblow them and use these national security things to cover up things they ought not, and I'm not beyond knowing that might be so. But at that facility, our most secret, there are lots of things that go on that are legitimate national security things, and I understand that, and I support it, and I am not one of those people who thinks that we ought to get into a bus and all go up there and go crashing into Area 51. I think those people are lunatics, absolute lunatics, as far as I'm concerned. I understand that. But maybe it has to do with my military service. I don't know. I understand the need for national security. As a nation, we have that need. West of the Rockies, you're on the air. Hello.
+No, it's not. See, everybody immediate immediately imagines the worst cover up. All right, so what I said was that yes, you know, there have been a couple. Well, one time specifically, which I'm I'm not going to describe, obviously. In which something went on, and for national security reasons, I had some people come and visit me, and I can't talk about it. Now that leaves all of you out there to say, " Yeah, sure, right, cover up, of course." That's what else are people going to think? But it isn't, and it is real national security. And no, I can't talk about it, at least not until I'm cleared to talk about it. But it's no cover up, and I'm certainly comfortable, very comfortable, with the fact that, I shouldn't talk about it. And there are things that fall into these categories. I only said that to make that point. There are things that fall into these categories and properly fall into these categories. Now, of course, immediately everybody out there thinks cover up. Well, it isn't. It's legitimate national security. There is such a thing. And while we're on that subject, with regard to Area 51, near me here, which is not what this has to do with, incidentally, there are legitimate national security concerns there. Now I grant you, they may overblow them and use these national security things to cover up things they ought not, and I'm not beyond knowing that might be so. But at that facility, our most secret, there are lots of things that go on that are legitimate national security things, and I understand that, and I support it, and I am not one of those people who thinks that we ought to get into a bus and all go up there and go crashing into Area 51. I think those people are lunatics, absolute lunatics, as far as I'm concerned. I understand that. But maybe it has to do with my military service. I don't know. I understand the need for national security. As a nation, we have that need. West of the Rockies, you're on the air. Hello.
 
 [02:41:09] Caller 16 (Scott):  
 Hello, Art Bell.
@@ -2000,7 +2000,7 @@ That's true. Some quickening news also.
 Yes,
 
 [02:44:25] Caller 18 (Tim):  
-a sperm whale that was found dead off the coast of Copenhagen contained so much mercury that its intestines had to be buried in a hazardous waste site.
+A sperm whale that was found dead off the coast of Copenhagen contained so much mercury that its intestines had to be buried in a hazardous waste site.
 
 [02:44:37] Art Bell:  
 What? Sperm? We've already we are already in big trouble with sperm. And you're saying a sperm whale had so much mercury it had to be buried in a hazardous waste site.
@@ -2705,7 +2705,7 @@ Yeah, that's I.
 And I'm anti. What I am is anti stupidity, and this whole gun ban is just plain stupid. Yeah, it is. Stupid. And and you know you're talking about a cosmetic difference, and they're arguing about it. And the only reason I didn't even bother bringing it up tonight is one, they don't have the votes. Two, this is a payoff to the NRA, and three, even if by some miracle it passed, this president is going to veto it. So it's not going to happen. I don't even know what they're fighting about.
 
 [03:18:53] Caller 29 (London):  
-Well, the funny thing is, is people are going to have them whether it's vetoed or not. Well, they're still going to be available. They're still going to enter the country whether they're made here or not. There, there, people are still going to get guns. And I think one of the things that separates this country from a lot of countries is the fact that the people have enough firepower to fight a police state. And I think you know it hasn't come to pass that that's become necessary, and you know heaven forbid it ever will. but I think that's an important factor, and I think I think you know basically if if if you want to if you say that that that one person shoots another and that's wrong outlaw guns if one person clubs another to death you don't outlaw clubs.
+Well, the funny thing is, is people are going to have them whether it's vetoed or not. Well, they're still going to be available. They're still going to enter the country whether they're made here or not. There, there, people are still going to get guns. And I think one of the things that separates this country from a lot of countries is the fact that the people have enough firepower to fight a police state. And I think you know it hasn't come to pass that that's become necessary, and you know heaven forbid it ever will. But I think that's an important factor, and I think I think you know basically if if if you want to if you say that that that one person shoots another and that's wrong outlaw guns if one person clubs another to death you don't outlaw clubs.
 
 [03:19:42] Art Bell:  
 I I know I know sir thank you very much I it was not worth spending a lot of time on tonight or even very much at all simply because it baby it ain't going to happen. I'm a realist. I've been watching and listening to the argument going on in the Senate, and it's not going to happen. There's a lot of emotion and a lot of fire and a lot of hot air, And if the miracle of miracles occurred, and it passed, the president would veto that. So fast your head would spin, and Janet Reno would be right there holding part of the pen. So, I'm smarter than that. There's no point spending a lot of time on that. Now, if you get Bob Dole, and that's a different story. Still, I would only rate myself as semi-hopeful. But then we could have a talk about it. This gun ban is not going to be repealed. Stupid will stand. Stupidity will stand. No question about it. East of the Rockies, you're on the air. Hello.

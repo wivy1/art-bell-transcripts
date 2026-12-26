@@ -77,7 +77,7 @@ Well, because it's an exact technology of how to deal with the mind. It's a way 
 And when I say technology, that probably is something people don't necessarily understand. But technology indicates that it's something. If you do it repetitively, you can always get a result. Well, that is what is new in the field of the mind and new in the field of the spirit, and that is why Dianetics has now sold almost 17 million copies internationally, and Mister Hubbard's works on Scientology, Dianetics, and other writings now number about 155 million in the public arena.
 
 [00:08:42] Art Bell:  
-That's a lot of books sold. All right. what about the actual religious aspect? In other words, what does Scientology teach about God and religion in general?
+That's a lot of books sold. All right. What about the actual religious aspect? In other words, what does Scientology teach about God and religion in general?
 
 [00:08:58] Heber Jentzsch:  
 Well, first of all, we, you know, we hold that an individual may have his own particular belief system about what God is. It's not a dogma, so we don't tell him that this is what God is. But we do say there is a supreme being. We recognize that there is a supreme being, and since Scientology is pan denominational, people can come in from all kinds of religions. In fact, a lot of times you'll find out that people will have a dual membership. They may be Jewish and they may be they might be Scientologists at the same time, but they'll have their own concept of what God is.
@@ -1241,7 +1241,7 @@ Oh, I just like to say, regardless of whether or not there's a, it's a overt out
 Not a conspiracy. If you want to know what the Trilateral Commission is doing, write to them and they will tell you.
 
 [01:55:49] Caller 18 (Nathan):  
-I understand, but there was something kind of disturbing that was written for it about suggesting press censorship and, or it seemed to be suggesting something close to that. And I'm not, I'm not going to try to, you know, obviously there's a lot of different people involved with it and there's different viewpoints, but I do see where some of the concerns could be coming from. well, anyways, I just wanted to call up and say that.
+I understand, but there was something kind of disturbing that was written for it about suggesting press censorship and, or it seemed to be suggesting something close to that. And I'm not, I'm not going to try to, you know, obviously there's a lot of different people involved with it and there's different viewpoints, but I do see where some of the concerns could be coming from. Well, anyways, I just wanted to call up and say that.
 
 [01:56:14] Art Bell:  
 All right, that's how it seems to me. All right. Bye. I don't know. They're out in the open about what they do, about what they want. That much is true. Everybody thinks it's some great big conspiracy. It's not. It's very much in the open. They'll tell you exactly what they're doing. Write to them. Try it yourself. On the wild card line, you're on the air.
@@ -1312,7 +1312,7 @@ Well, I understand that, but you know, when you've got four, three attempts on a
 [01:58:24] Art Bell:  
 Well, all right, all right. Thank you. I the Clinton body count. Now, what the hell does that mean? You can take anybody, as far as I'm concerned, and establish a body count around them. Anybody, anybody, let's say who would, for example, head a major corporation. I would bet you that you could begin documenting a body count around that person. People who have something to do with that business who have died, people who have committed suicide. There's a lot of suicides in this country,
 
-and I'm not saying there's not something to this whole Clinton story. I'm just not saying there. It's automatic that there is, nor have I seen proof that there is. So, I don't know. I'm kind of hesitant about all that sort of stuff, and I guess I'm from Missouri on that one. on the wild card line, you're on the air. Hello.
+and I'm not saying there's not something to this whole Clinton story. I'm just not saying there. It's automatic that there is, nor have I seen proof that there is. So, I don't know. I'm kind of hesitant about all that sort of stuff, and I guess I'm from Missouri on that one. On the wild card line, you're on the air. Hello.
 
 [01:59:18] Caller 20 (Texas Bob):  
 Yeah, Texas Bob, San Jose, California.
@@ -2653,7 +2653,7 @@ Brace yourself; you're really going to love this one. Here's a fax from Spokane,
 Proceeds to go to the poorest countries. Income tax on the richest countries, the countries with an average of $10,000 per year or more per person would pay tax. Our American UN rep said, " We need a global safety net for the poor, a global safety net for the poor." He read much more, but would take too long to copy. Well, there it is anyway. So I guess it's true. Michael Reagan read the report on his show today. That's Diane in Spokane. KSBN.
 
 [02:49:20] Art Bell:  
-Are they out of their minds? Are they absolutely out of their minds? They lost their minds. What's the matter with them? we're going to kick in part of all the money we make so that poor nations around the world can have a safety net. Huh, huh. You know, my reaction to this really wouldn't be suitable for the radio. On the wild card line, you're on the air. Hello.
+Are they out of their minds? Are they absolutely out of their minds? They lost their minds. What's the matter with them? We're going to kick in part of all the money we make so that poor nations around the world can have a safety net. Huh, huh. You know, my reaction to this really wouldn't be suitable for the radio. On the wild card line, you're on the air. Hello.
 
 [02:49:50] Caller 36 (Rita):  
 Oh, good morning, Art.

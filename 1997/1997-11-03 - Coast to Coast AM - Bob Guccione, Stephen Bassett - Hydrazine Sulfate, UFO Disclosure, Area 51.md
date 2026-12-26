@@ -1128,7 +1128,7 @@ Right.
 He has prosecuted a lot of major cases, not the least of which was the Rocky Flats nuclear trigger factory case,
 
 [02:14:29] Art Bell:  
-right, right,
+Right, right,
 
 [02:14:30] Stephen Bassett:  
 which was an absolute, total Alice in Wonderland, bizarro event, which I happen to know because I lived in Colorado for a number of years, and that's another story. Don't even want to touch it, but let's just say it was strange. He's a big guy, and he took on that case, and he has prosecuted that case, and we're talking serious work now. We're talking not only serious work, serious risk, major effort, four years pro bono.
@@ -1137,7 +1137,7 @@ which was an absolute, total Alice in Wonderland, bizarro event, which I happen 
 Boy,
 
 [02:14:56] Stephen Bassett:  
-now he started off with initially six people, then two of them died, and the widows took their place, and so essentially over 300 bucks. Now you've got six workers that are irritated and they're angry, and they went to an attorney. Now this is very significant, and this is why everyone that works at Area 51 is Sean Morton and a whole bunch of other researchers that know infinitely more about this than I do. All are one paid very well, two sign very significant agreements that basically says you don't say anything, you don't talk to anybody, you don't take anything with you. They are given significant indoctrination verbally and in meetings about what's going to happen to them if they do. The penalties they face, I think, start at 10 years in prison.
+Now he started off with initially six people, then two of them died, and the widows took their place, and so essentially over 300 bucks. Now you've got six workers that are irritated and they're angry, and they went to an attorney. Now this is very significant, and this is why everyone that works at Area 51 is Sean Morton and a whole bunch of other researchers that know infinitely more about this than I do. All are one paid very well, two sign very significant agreements that basically says you don't say anything, you don't talk to anybody, you don't take anything with you. They are given significant indoctrination verbally and in meetings about what's going to happen to them if they do. The penalties they face, I think, start at 10 years in prison.
 
 [02:15:39] Art Bell:  
 Yeah, but I doubt they sign anything that says if we do something to you that's going to kill you, you can't squawk. I bet they...

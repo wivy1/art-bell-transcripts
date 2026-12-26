@@ -2207,7 +2207,7 @@ Uh huh.
 Oh yes, it is. And the people at the top of the hill put in a drop ceiling
 
 [02:17:14] Art Bell:  
-yes
+Yes
 
 [02:17:14] Caller 41:  
 with fluorescent light bulbs.
@@ -2459,7 +2459,7 @@ Well, it's happening everywhere. Alaska really was the new frontier when I lived
 I think you're going to be disappointed. I really do because, like, I came up here like eight years ago,
 
 [02:23:51] Art Bell:  
-huh?
+Huh?
 
 [02:23:52] Caller 43 (Lady of Knik):  
 And I got this piece of property because, like, I'm a disabled American vet, and I paid like four times what this land is worth because it's unrestricted, and it's like I don't have any kids, and I'm not married.
@@ -2570,7 +2570,7 @@ they put you in a machine which exposes you to cobalt-60.
 Right,
 
 [02:28:41] Caller 45:  
-and the whole operation for the cobalt-60 only took 6 minutes.
+And the whole operation for the cobalt-60 only took 6 minutes.
 
 [02:28:46] Art Bell:  
 Well, that is the upside of technology. I appreciate the call. That's absolutely the upside, and I'm very pleased for you. There's a lot of upside to technology. Don't get me wrong. As a matter of fact, I admit it. I use technology in almost every aspect of my life more than the average person does, and it saves lives. That's the upside to technology. But make no mistake about it, there is a downside. In the sense that we immerse ourselves in it, there is that great danger, and I'm trying to pace myself in that area. And we've become so immersed in new technology that we lose track of human things, human emotions, human connections, human feelings, and there's a great danger in that. It's a, it's very much a two-edged sword. East of the Rockies, you're on the air. Hi.
@@ -2930,7 +2930,7 @@ Yeah, it is.
 Well, good. Glad to have you. What's up?
 
 [02:38:32] Caller 51:  
-well, I wanted to make a comment on your comment about the environment. You said that you're usually like fiscally conservative and—
+Well, I wanted to make a comment on your comment about the environment. You said that you're usually like fiscally conservative and—
 
 [02:38:41] Art Bell:  
 I'm a kind of a social mixture politically. Yeah.
@@ -2945,7 +2945,7 @@ You're exactly right.
 You know,
 
 [02:39:00] Art Bell:  
-and it's coming to the point where I think that we're approaching. I think we're approaching a crisis point. Yeah, and something pretty big is going to happen. Ah, that is going to bring people to their senses. I'm not exactly sure what it is, but there's a shock looming ahead.
+And it's coming to the point where I think that we're approaching. I think we're approaching a crisis point. Yeah, and something pretty big is going to happen. Ah, that is going to bring people to their senses. I'm not exactly sure what it is, but there's a shock looming ahead.
 
 [02:39:21] Caller 51:  
 Yeah, absolutely. And if I if I can tell a little story that my physics, my undergraduate physics professor told me this.
@@ -2963,7 +2963,7 @@ Yeah, I hear where you're going.
 Yeah,
 
 [02:40:16] Art Bell:  
-and you know the trouble is if we could, you know, they've got this thing down in Arizona, this miniature world that they've encapsulated to try and do environmental tests. It's insufficient; it doesn't work.
+And you know the trouble is if we could, you know, they've got this thing down in Arizona, this miniature world that they've encapsulated to try and do environmental tests. It's insufficient; it doesn't work.
 
 [02:40:30] Caller 51:  
 Exactly.
@@ -3251,7 +3251,7 @@ for no particular reason, just hadn't gone to sleep, kept having things to do.
 Well, listen, this is perfect. Look, we're coming to the top of the hour here, and I've got to break away. But look,
 
 [02:50:57] Caller 57 (Paul):  
-yeah,
+Yeah,
 
 [02:50:58] Art Bell:  
 for WPHT, say thank you and say good night to everybody.

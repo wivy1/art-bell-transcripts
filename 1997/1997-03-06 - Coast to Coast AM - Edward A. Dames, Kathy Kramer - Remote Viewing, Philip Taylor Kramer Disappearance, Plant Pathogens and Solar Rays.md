@@ -1782,13 +1782,13 @@ The Nazi underground invasion
 invasion. If you go under paranormal,
 
 [02:45:41] Art Bell:  
-yeah, yeah,
+Yeah, yeah,
 
 [02:45:42] Caller 13 (Tim):  
 under your search engine,
 
 [02:45:44] Art Bell:  
-yeah,
+Yeah,
 
 [02:45:45] Caller 13 (Tim):  
 you will find this area, and there's about fifty-six chapters on it.
@@ -1857,7 +1857,7 @@ And I once had racial Cobb was the engineer on there by the way.
 All right,
 
 [02:47:18] Caller 14:  
-but listen, what about remote viewing? If you're blind, can you remote view something and actually see it?
+But listen, what about remote viewing? If you're blind, can you remote view something and actually see it?
 
 [02:47:24] Art Bell:  
 Ed has been asked that question, and he didn't have a ready answer because he has not yet tried it. Ah, but my sense would be that with these video tapes getting out there, and no, and remember, nobody's arm is being twisted by one of these. Ah, but enough of them will get out there that we will get an answer to that question. But Ed, I believe, has never undertaken to train anybody who is blind, sightless,
@@ -2082,7 +2082,7 @@ I know, but I couldn't record it.
 Well,
 
 [03:04:10] Caller 18:  
-and I can't buy it anywhere. You told me I can't buy it anywhere.
+And I can't buy it anywhere. You told me I can't buy it anywhere.
 
 [03:04:13] Art Bell:  
 No. Yeah, I'll play that out in the open one night for you.
@@ -2187,13 +2187,13 @@ All right. Thank you.
 When do you think you'll play that song?
 
 [03:07:18] Art Bell:  
-see, I do it once, and now you're trying to pin me down again. I don't. I don't know. It'll have.
+See, I do it once, and now you're trying to pin me down again. I don't. I don't know. It'll have.
 
 [03:07:22] Caller 18:  
 I love that song, and I can't. I
 
 [03:07:23] Art Bell:  
-keep listening.
+Keep listening.
 
 [03:07:25] Caller 18:  
 I can't find it on the internet.
@@ -2319,7 +2319,7 @@ Yeah, maybe two million. Yeah,
 I'm kind of getting tired. I had all kinds of stuff to say earlier. Just
 
 [03:11:27] Art Bell:  
-but now you've lost it, huh?
+But now you've lost it, huh?
 
 [03:11:29] Caller 20 (Charles):  
 Yeah. Basically, oh, Mel’s Hole. I have. Hopefully, the government won't come and confiscate my brain or my remote viewing ability or anything.

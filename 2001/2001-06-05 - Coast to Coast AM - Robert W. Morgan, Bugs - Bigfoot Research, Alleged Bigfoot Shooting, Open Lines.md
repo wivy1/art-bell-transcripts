@@ -61,7 +61,7 @@ Really.
 Okay, well, and
 
 [00:26:41] Art Bell:  
-and so have millions of other people, while at least hundreds of thousands who have used human growth hormone. It is what it is, you know.
+And so have millions of other people, while at least hundreds of thousands who have used human growth hormone. It is what it is, you know.
 
 [00:26:47] Caller 1 (Jim):  
 I needed this one little nudge to know, you know, personally from you that it has really benefited you.
@@ -100,7 +100,7 @@ I kind of enjoyed it.
 Oh yeah, it's a lot of fun. It is a lot of fun. Now, what I've noticed is that, in Europe and in even in Asia,
 
 [00:27:36] Caller 2 (Mike):  
-yes,
+Yes,
 
 [00:27:37] Art Bell:  
 it kind of depends on the, you know, there's such a big time difference.
@@ -283,7 +283,7 @@ Then they can sneak attack us.
 They would sneak attack the Taiwan, and we would be more or less immobilized. And
 
 [00:35:06] Art Bell:  
-no, we wouldn't. Our worldwide forces would not be immobilized, sir. We have forces that ring. We have a fortress on Okinawa. We have many bases in Japan. We have force all over the place. So the force from the U.S. wouldn't be material to any immediate conflict that would occur in Taiwan anyway. The force we have over there would be, and that would be directed from Washington.
+No, we wouldn't. Our worldwide forces would not be immobilized, sir. We have forces that ring. We have a fortress on Okinawa. We have many bases in Japan. We have force all over the place. So the force from the U.S. wouldn't be material to any immediate conflict that would occur in Taiwan anyway. The force we have over there would be, and that would be directed from Washington.
 
 [00:35:30] Caller 6 (Olin):  
 Well, the Chinese have bases at both ends of the Panama Canal, so they can stop up any transfer of ships from the East Coast to the West Coast.

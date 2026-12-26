@@ -1355,7 +1355,7 @@ Yes.
 Ah,
 
 [02:04:13] John E. Haaland:  
-yeah. And it's interesting. That's the first thing that comes to mind. You think if you can influence something, why can't you influence something to win? like casinos, Las Vegas or Monte Carlo are set maybe twenty times higher than the ability you've got with these. By we're making devices that are very very sensitive that no casino or any gambling outfit would use because it would favor it in the consumer's interest. But in terms of the lottery or playing the these guessing numbers, I would guess that some person who's getting really good at that is going to want to try that.
+Yeah. And it's interesting. That's the first thing that comes to mind. You think if you can influence something, why can't you influence something to win? like casinos, Las Vegas or Monte Carlo are set maybe twenty times higher than the ability you've got with these. By we're making devices that are very very sensitive that no casino or any gambling outfit would use because it would favor it in the consumer's interest. But in terms of the lottery or playing the these guessing numbers, I would guess that some person who's getting really good at that is going to want to try that.
 
 [02:04:53] Art Bell:  
 Oh my God!
@@ -1688,7 +1688,7 @@ And so you're suggesting that this ability, this inherent ability, whatever it i
 Right. I. It turns out many of the more primitive a property is, the more common it is in all cells. So you can, like, you can isolate protein molecules associated with memory in a fruit fly, in a mouse and a human, same protein, and so that there is a if we're looking at in some of the properties, I'm if the theory we're looking at is if the property to be able to influence matter is even a tiny bit present at a cellular level, it would have a powerful directing influence on evolution itself. Doesn't have to be a big big factor, but survival is the issue,
 
 [02:24:52] Art Bell:  
-doctor. Doctor? What would you say to the scientists who are proceeding now to try and make compatible animal organs for human beings?
+Doctor. Doctor? What would you say to the scientists who are proceeding now to try and make compatible animal organs for human beings?
 
 [02:25:08] John E. Haaland:  
 The they mean like a transplant, something you could put a. You mean that's sort of been going on for quite a while, trying to make organs like from a baboon or a pig, compatible so that the human immune response doesn't reject it.

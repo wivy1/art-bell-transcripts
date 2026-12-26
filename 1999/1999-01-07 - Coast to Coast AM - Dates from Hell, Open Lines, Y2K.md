@@ -2035,7 +2035,7 @@ Really?
 And
 
 [01:33:08] Art Bell:  
-well, as a private citizen, you can have an eight hundred number.
+Well, as a private citizen, you can have an eight hundred number.
 
 [01:33:12] Caller 23 (Wayne):  
 Right, I understand.
@@ -2083,7 +2083,7 @@ Yes, sir.
 I just wanted to mention a thing about Y2K. There are a lot of companies out there that are trying to encourage people to buy gold and silver coins and so forth and so on.
 
 [01:34:56] Art Bell:  
-yeah.
+Yeah.
 
 [01:34:57] Caller 24 (Nick):  
 At rather inflated prices, by the way. Well, and
@@ -2125,7 +2125,7 @@ No kidding.
 Almost, almost every time I try to dial, which has been fairly frequently,
 
 [01:36:43] Art Bell:  
-all circuits are busy.
+All circuits are busy.
 
 [01:36:45] Caller 24 (Nick):  
 Yeah, or the fast busy. Either one. Sometimes it's one or the other.
@@ -2302,7 +2302,7 @@ So you never, you never saw this woman, this beautiful—
 No, she, she disappeared from the face of the
 
 [01:46:13] Art Bell:  
-that's some story. All right, sir. I appreciate it. Thank you. That's really something. Yeah. You'll have the rest of your life to regret that. Now you know what he should have done. What he should have done is excused himself into the men's room, and removed the battery from the pager. And then the entire ripple of time might have changed, and right now you might have you might be married to that gorgeous woman, but no. West of the Rockies, you're on the air. Hello. Hello.
+That's some story. All right, sir. I appreciate it. Thank you. That's really something. Yeah. You'll have the rest of your life to regret that. Now you know what he should have done. What he should have done is excused himself into the men's room, and removed the battery from the pager. And then the entire ripple of time might have changed, and right now you might have you might be married to that gorgeous woman, but no. West of the Rockies, you're on the air. Hello. Hello.
 
 [01:46:52] Caller 27:  
 Hello, Art.
@@ -2428,7 +2428,7 @@ Uh huh.
 And carried on a romance over well over a year. I was a visitor in her home in New York for on many, many occasions. And it ended up that this date from hell she wanted to marry this date from hell, so she did. And there were children born of this marriage. It continued. We would
 
 [01:50:15] Art Bell:  
-we would call them in this case spawn.
+We would call them in this case spawn.
 
 [01:50:18] Caller 28 (John):  
 Whatever I don't know what you call them because this becomes a little bit of a problem that the powers that be have not answered yet. But 31 years later, she says, " I've made a mistake here," and and she files for
@@ -2485,7 +2485,7 @@ Isn't that kind of weird?
 Ah, yes. Although I've heard weirder. Yeah. I've heard stories about that go way beyond that, where the presence actually grabs you. Now, how would that be? Eh,
 
 [01:53:05] Caller 29:  
-that'd be pretty weird too.
+That'd be pretty weird too.
 
 [01:53:07] Art Bell:  
 Or presses you down into the bed, beginning to smother you. And they look up, and you know what they see?

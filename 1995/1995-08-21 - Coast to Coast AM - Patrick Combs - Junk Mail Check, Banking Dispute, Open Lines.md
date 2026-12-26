@@ -1449,7 +1449,7 @@ Why do you think that? Well, I'll tell you what. Yep. Hold on to that answer. We
 [01:50:07] Art Bell:  
 It is the case of Patrick Combs that we talk. Patrick, young man in San Francisco, holder at the moment of about $95,000 or so of first interstates money. Guess it's their money. Might be Patrick's money. I don't know. That's what we're talking about. A couple of faxes of support, Hi Art. I'm tired of the banks charging us more and more fees with less service. ATMs cost banks less than tellers, but fees keep going up and we keep losing tellers. Banks are really giving it to us. You know what I mean. And I'm glad they are getting a little of their own medicine back. Signed, Ray.
 
-In this, dear Art. Ordinarily, I would frown on Patrick for trying to beat the system. However, that is not what he did. he used the system to his advantage, and due to the attention, in or inattention rather, or ineptness of several people, he got the money. Possession is nine tenths of the law. His requests are reasonable. I say more, more power to him. As far as employment goes, I think his actions prove he is intelligent, resourceful, creative, and so far lucky. He would be an asset to any company from DJ in Phoenix.
+In this, dear Art. Ordinarily, I would frown on Patrick for trying to beat the system. However, that is not what he did. He used the system to his advantage, and due to the attention, in or inattention rather, or ineptness of several people, he got the money. Possession is nine tenths of the law. His requests are reasonable. I say more, more power to him. As far as employment goes, I think his actions prove he is intelligent, resourceful, creative, and so far lucky. He would be an asset to any company from DJ in Phoenix.
 
 I get that should make you feel better, Patrick. And bear in mind that there are a lot of computer hackers who many call criminals, and in fact they do take criminal actions. But then they are hired by companies to protect them from people just like them. So that could be the case with you, Patrick. Are you there?
 
@@ -2696,7 +2696,7 @@ Then it may be that the bank, if they can't get it from Patrick, is going to hav
 But you know, as you stated, Art, and I think many of us out here, I hate that kind of junk mail, and there are people such as this little lady that we heard about, North Carolina, this elderly lady, that are fooled by this, that are taken in by it, and maybe this is what it will take to stop that nonsense. So maybe a lot of good will come out of what Patrick did, and I for one think he took the right approach. I like his attitude. He's not trying to cheat them.
 
 [02:51:37] Art Bell:  
-Well, I'm not sure. I'm not sure he had thought of that attitude. I kind of gave him that idea, and then a caller kind of jumped on my case for giving him that idea. but it is reasonable, and I'm sick of that kind of mail. And if it stops, it, then I'm glad.
+Well, I'm not sure. I'm not sure he had thought of that attitude. I kind of gave him that idea, and then a caller kind of jumped on my case for giving him that idea. But it is reasonable, and I'm sick of that kind of mail. And if it stops, it, then I'm glad.
 
 [02:51:50] Caller 31:  
 And I am too.

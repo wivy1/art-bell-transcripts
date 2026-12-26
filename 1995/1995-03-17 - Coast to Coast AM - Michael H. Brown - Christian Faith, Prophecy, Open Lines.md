@@ -1512,7 +1512,7 @@ Well, he says out of you too.
 Yeah, I know. Listen, Art, it's going to be the last time you hear hear from me for a while. I'm moving out of California, and I just thought I'd let everyone know that headed towards Texas, and I'm gonna miss you guys. But
 
 [02:24:57] Art Bell:  
-no, you're not. No, you're not. Where are you gonna be in Texas?
+No, you're not. No, you're not. Where are you gonna be in Texas?
 
 [02:25:00] Caller 14:  
 Probably Austin.
@@ -1530,7 +1530,7 @@ Austin. Okay, we're on KFON in Austin.
 And
 
 [02:25:07] Art Bell:  
-did you did you hear me?
+Did you did you hear me?
 
 [02:25:08] Caller 14:  
 Yeah, KFON.
@@ -1542,19 +1542,19 @@ That's right. And
 What—what letter, what number?
 
 [02:25:12] Art Bell:  
-Hold on. Excuse me, I'm having to look through a bunch of stuff here. let's see, Texas, Texas. Keep talking. Say something.
+Hold on. Excuse me, I'm having to look through a bunch of stuff here. Let's see, Texas, Texas. Keep talking. Say something.
 
 [02:25:29] Caller 14:  
 Okay, well, listen. I just wanted to, you know, let everyone out there know. You know, I love San Diego. It's a great town. California's just killing me financially living out here. They have just overtaxed the state into ruin, and it's a real problem financially out here. But
 
 [02:25:46] Art Bell:  
-well, is that why you're leaving?
+Well, is that why you're leaving?
 
 [02:25:47] Caller 14:  
 Yeah, and I got to say this: there's one person I really would like to say a special thanks to out here is Rollye James who got pulled off the air. I got the pleasure to meet the lady of the integrity of you, sir. And there's not too many people like you and Rollye out there, and I just like to say, Art, it's been a real privilege to talk to the one person in this in this country that that is still on the air that has the integrity that you do, and
 
 [02:26:22] Art Bell:  
-very kind of you. All right, listen to me now. When you get to Austin, it is indeed KFON. There, 1490 on the dial.
+Very kind of you. All right, listen to me now. When you get to Austin, it is indeed KFON. There, 1490 on the dial.
 
 [02:26:30] Caller 14:  
 All righty.
@@ -1623,7 +1623,7 @@ Well, and the message from the people who are paying the people on the street ha
 Well, I don't know how we push the clock back. I don't know how we bring back a manufacturing base that is not realistic in this country anymore. I mean, if if if little widgets can be manufactured by somebody making near minimum wage here, and the same little widgets can be manufactured in Mexico for you know like a quarter of that or an eighth of that in China. You know you're bucking a trend there that I don't. I just I don't think it's realistic. So on that scale, I don't think we can bring that kind of manufacturing back into this country. I don't think you just can't turn the clock back.
 
 [02:31:10] Caller 16:  
-I think we can, Art, and I think we've been sold a bill of goods about you know we live in a different world now and we can't have manufacturing here anymore. If we certainly go to the constitutional form of taxation known as tariffs, reinstitute that. You know the founding fathers were certainly protectionists. The Japanese, who at least economically enjoy a very good lifestyle compared to Americans, are protectionists. so I believe we can. I think we've been propagandized into believing that we can't to a large degree.
+I think we can, Art, and I think we've been sold a bill of goods about you know we live in a different world now and we can't have manufacturing here anymore. If we certainly go to the constitutional form of taxation known as tariffs, reinstitute that. You know the founding fathers were certainly protectionists. The Japanese, who at least economically enjoy a very good lifestyle compared to Americans, are protectionists. So I believe we can. I think we've been propagandized into believing that we can't to a large degree.
 
 [02:31:44] Art Bell:  
 All right, sir. Thank you. I really do kind of disagree with that. I think the economic trends are what they are, and that short of locking up the borders, putting up big tariffs, closing everything down, telling the world to kiss off, that kind of thing. Short of that, which I truly don't believe is realistic, I am not that much of an isolationist. I think that economic trends are irreversible, and we can try and run against them, and might even do it for a while. But in the long run, if we are stick our heads in the sand like that. The world is going to build around us, and eventually, we will be more or less irrelevant. That's my view. East of the Rockies, you're on the air. Hello.
@@ -1686,7 +1686,7 @@ It is amazing, and and if you if you read and you understand the Bible, much mos
 Yes,
 
 [02:34:46] Caller 18 (Bill):  
-he discussed various murderers such as Charles Manson.
+He discussed various murderers such as Charles Manson.
 
 [02:34:52] Art Bell:  
 Correct.

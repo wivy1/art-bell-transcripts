@@ -1799,7 +1799,7 @@ He had a very interesting man on there. He interviewed. You're familiar with Jud
 I've heard of it. Yes.
 
 [02:17:23] Caller 18 (Rick):  
-huh. Yeah. Well, he had Larry Klayman on there.
+Huh. Yeah. Well, he had Larry Klayman on there.
 
 [02:17:25] Art Bell:  
 And what did Larry Klayman say?
@@ -2174,7 +2174,7 @@ Yep, that's a whole lot of power.
 Yeah, but
 
 [02:25:34] Art Bell:  
-particularly, it's particularly a lot of power when you understand how they're doing it. In other words, it begins as a wide beam width signal at the ground,
+Particularly, it's particularly a lot of power when you understand how they're doing it. In other words, it begins as a wide beam width signal at the ground,
 
 [02:25:43] Caller 21:  
 right?
@@ -2387,7 +2387,7 @@ East Coast.
 Yes. Densely populated area, city or country?
 
 [02:33:18] Caller 23:  
-southern city.
+Southern city.
 
 [02:33:19] Art Bell:  
 Southern city.
@@ -2405,7 +2405,7 @@ Yes.
 FCC office in town?
 
 [02:33:25] Caller 23:  
-no. It's an hour and a half north.
+No. It's an hour and a half north.
 
 [02:33:28] Art Bell:  
 That's an immediate advantage.
@@ -2426,7 +2426,7 @@ Well, actually, what it's kind of a long, strange story, but he was caught, of c
 Well, see, I heard he-he, you know, didn't get fined and didn't go to jail because
 
 [02:34:15] Art Bell:  
-that's Stephen Dunifer, by the way.
+That's Stephen Dunifer, by the way.
 
 [02:34:17] Caller 23:  
 Yeah,
@@ -2645,7 +2645,7 @@ We could we could do that. It's funny that it always happens when you least expe
 It's an Alan Funt experience,
 
 [02:40:17] Caller 24 (Russ):  
-and I just got to believe that there's something else connecting us. You know.
+And I just got to believe that there's something else connecting us. You know.
 
 [02:40:21] Art Bell:  
 Well, telepathy is what it's conventionally called, but in your case, maybe smelepathy. Report back to us, all right? I
@@ -2750,16 +2750,16 @@ Okay, then what you do is, like in Ben Hur, you put a whole bunch of real pointy
 No, no, I can't. No, see, I don't want to hurt anybody. I mean, I'm out here. I'm a professional driver. Been doing this for 11 years, and the last thing I want to do is hurt anybody. I mean, out here we have a bad enough reputation as it is without trying to take anybody out or hurt anybody. The guy lives through the accident, but I, you know, I'm
 
 [02:43:49] Art Bell:  
-oh
+Oh
 
 [02:43:50] Caller 25:  
 after it, I could see myself being really emotionally scarred, and you know,
 
 [02:43:54] Art Bell:  
-well, if he lives, figure it this way: if he lives, he's going to sue you. So if you put all the pointy spikes out there,
+Well, if he lives, figure it this way: if he lives, he's going to sue you. So if you put all the pointy spikes out there,
 
 [02:44:00] Caller 25:  
-yeah,
+Yeah,
 
 [02:44:02] Art Bell:  
 no legal action. Listen, you-you on the serious side. You let me know what happens, will you?
@@ -2834,7 +2834,7 @@ That's important.
 Yeah, I mean,
 
 [02:45:20] Art Bell:  
-my my views are mainstream.
+My my views are mainstream.
 
 [02:45:22] Caller 26:  
 Absolutely.
@@ -2873,7 +2873,7 @@ that's what we need. That's what we need is somebody who's real in office, as op
 Yeah, I know, but we're probably not going to get it. so I, you know, so as a result, I view what they're doing back there as not very relevant to our lives, and I don't talk about it a lot, except when it, you know, like I dug into the UPS strike yesterday because it's very relevant,
 
 [02:46:34] Caller 26:  
-right,
+Right,
 
 [02:46:35] Art Bell:  
 to our lives.

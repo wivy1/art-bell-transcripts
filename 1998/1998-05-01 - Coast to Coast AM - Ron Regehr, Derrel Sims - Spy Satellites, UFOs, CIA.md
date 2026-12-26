@@ -175,7 +175,7 @@ They could pass over everybody and shoot them with a beam or something.
 Yeah. Well, I don't know about. I mean, just a quick flyby,
 
 [00:20:28] Caller 2 (Jack):  
-yeah.
+Yeah.
 
 [00:20:28] Art Bell:  
 Make their day.
@@ -505,7 +505,7 @@ This guy, and he went back about six weeks ago.
 Yeah,
 
 [00:29:52] Caller 6 (Bruno):  
-he came back to town, and he said the car was back.
+He came back to town, and he said the car was back.
 
 [00:29:58] Art Bell:  
 Oh, you really, really need to put me in touch with these folks. What do you say?
@@ -544,7 +544,7 @@ Do you have a fax machine?
 I have access to one. Yes,
 
 [00:30:37] Art Bell:  
-that's good enough. The minute you get their names and numbers, fax them to me.
+That's good enough. The minute you get their names and numbers, fax them to me.
 
 [00:30:42] Caller 6 (Bruno):  
 I will indeed.
@@ -646,7 +646,7 @@ Why didn't you keep going? I mean, if you were actually playing with sensors and
 As much as I wanted to, there was a feeling in the air that said, " Don't do it." Although I was a good hundred yards past the guard shack,
 
 [00:32:33] Art Bell:  
-at that point I'd have kept going.
+At that point I'd have kept going.
 
 [00:32:36] Caller 7 (Greg):  
 Well, you know, I thought about it, and I didn't see anybody, and that's what was eerie, in my opinion.
@@ -841,7 +841,7 @@ What I called you about, you know, this cloning deal.
 Cloning? Oh, yes.
 
 [00:44:51] Caller 10:  
-well you know a lot of people seems to be bothered about it Mr Art Bell but us old boys down here in Southeast Kentucky been doing it with marijuana plants for the early ’60s.
+Well you know a lot of people seems to be bothered about it Mr Art Bell but us old boys down here in Southeast Kentucky been doing it with marijuana plants for the early ’60s.
 
 [00:45:00] Art Bell:  
 Cloning marijuana plants?
@@ -901,7 +901,7 @@ I’ll tell you what. You are. You are the beacon of truth up here in the Northe
 Well, I'm. I'm some sort of beacon. Sometimes it's the truth. Sometimes it's baloney. And you know, I just let you guys decide that. Yeah,
 
 [00:46:23] Caller 11:  
-and we know that, and we're smart enough to sort it out.
+And we know that, and we're smart enough to sort it out.
 
 [00:46:27] Art Bell:  
 There you are. That's what I've always thought.
@@ -1168,13 +1168,13 @@ I’ll have anybody on.
 I mean, you know,
 
 [00:54:49] Art Bell:  
-anybody.
+Anybody.
 
 [00:54:50] Caller 14:  
 I give you credit. I may sometimes I learn a little bit from listening to your show,
 
 [00:54:55] Art Bell:  
-and sometimes you don't.
+And sometimes you don't.
 
 [00:54:56] Caller 14:  
 It's very entertaining.
@@ -1192,7 +1192,7 @@ I wouldn't do that all the time. I wouldn't want to do that all the time. I want
 I'm not saying you have to be monolithic or unilateral, but I'm saying, science doesn't have to be either real or entertaining. I mean,
 
 [00:55:35] Art Bell:  
-well,
+Well,
 
 [00:55:36] Caller 14:  
 the wonder of science is in the real science.
@@ -1207,7 +1207,7 @@ There's nothing that makes me think mainstream scientists.
 Good,
 
 [00:55:49] Caller 14:  
-that's a mainstream scientist. Say we don't know it all. We'll never know it all, but we can always know more. Now, listen, I'm not trying to criticize you. I hope you're not.
+That's a mainstream scientist. Say we don't know it all. We'll never know it all, but we can always know more. Now, listen, I'm not trying to criticize you. I hope you're not.
 
 [00:55:59] Art Bell:  
 I'm not. I'm telling you that, you know, first of all, I welcome your suggestions. But the fact of the matter is, this program is going to continue to do what it has done, and that is to do all kinds of different things, including the people that you like, the hardcore scientists, and the fringy people. Cause I like them.
@@ -1240,7 +1240,7 @@ I don't know. That's just it. You don't know.
 But if
 
 [00:56:57] Art Bell:  
-and if you don't allow some people on who are unconventional and by your standards, I'm sure kooky, then you don't stand the chance of ever running into somebody who, for real, has done something that the people you're talking about have only dreamed of doing because, my friend, that is usually how it gets done. This is Coast to Coast AM.
+And if you don't allow some people on who are unconventional and by your standards, I'm sure kooky, then you don't stand the chance of ever running into somebody who, for real, has done something that the people you're talking about have only dreamed of doing because, my friend, that is usually how it gets done. This is Coast to Coast AM.
 
 [00:58:38] Art Bell:  
 Oh, could they be messing with me again? Yes. I now have my guests, but you know what? We had to go to alternate phone numbers because something is wrong with both of my guests' telephones. Now, what are we going to discuss? We're going to discuss spy satellites. We have a man who designed them, Ron Regehr, with us. That is, if the phone lines hold up. And with him, Derrel Sims, at the forefront of implant and abduction research. And I'm telling you, I started calling my guests about 10 minutes before the hour. Busy signals. I finally concluded these two fellows were talking to each other and not mindful of the time. And so I went back into open lines again. Kept trying to reach them. Even now, it was very difficult. We finally got through using alternate numbers. One, one had to call the other and say, "Look, my phone's out, dead. Phone company's going to have to come fix it tomorrow. So I'm at an alternate number," and he had to get the message. It was a mess. So maybe somebody is not all that pleased with tonight's topic. Too bad, huh? We'll try and do it anyway. All right. We are going to now see if we can do this program, or if the authorities that be are not going to allow us to do so. First, Ronald Regehr. Let me tell you a little bit about him.

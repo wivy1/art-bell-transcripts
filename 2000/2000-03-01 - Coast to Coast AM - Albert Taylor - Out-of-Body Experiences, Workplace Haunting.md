@@ -649,7 +649,7 @@ doing doing
 very first aircraft. We helped help design that thing, put it together,
 
 [00:51:33] Art Bell:  
-doing doing what?
+Doing doing what?
 
 [00:51:35] Albert Taylor:  
 I worked in the avionics bay is kind of-it's called an E-bay-and I had to do with the equipment rack design. Worked on the flight control areas. Wow. Did analysis on different configurations, analyzed if things would, you know, were feasible, if it would work, and actually did some hands-on work and actually helped construct the actual first stealth fighter ever. And we sent that off to for testing.
@@ -739,7 +739,7 @@ X-15, yeah.
 So if we had the X-15 years and years and years ago, decades ago,
 
 [00:54:47] Art Bell:  
-what have we got now?
+What have we got now?
 
 [00:54:48] Albert Taylor:  
 Exactly, exactly. And then you combine that with, and then I like I left the stealth program, and I worked on SDI, Strategic Defense Initiative, because I've had a secret clearance since I was 18 years old.
@@ -805,7 +805,7 @@ What's your educational background like?
 I have a master's in aeronautical engineering and a doctorate in psychology and physiology. And
 
 [00:57:12] Art Bell:  
-that's a lot of education.
+That's a lot of education.
 
 [00:57:13] Albert Taylor:  
 Yeah, yeah, but you know, I think the latter, the doctorate, is what I love. The aeronautical engineering is what I thought I had to do to survive. You know what I mean? It was more of a financial kind of thing rather than what I really really wanted to do. Like I love philosophy, I love metaphysics, that kind of thing. Now, but that was something that I was guaranteed. But before that, I always thought that I was going to be an artist because I helped design the original cover of my book, the one where the guy's flying.
@@ -829,7 +829,7 @@ That's right.
 We had all the great projects came out of California, and a lot of them still do. You know, the shuttle was here. You know, the space station was being built here, the stealth fighters and the bombers and
 
 [00:58:25] Art Bell:  
-still, I mean, you were working on pretty sexy stuff.
+Still, I mean, you were working on pretty sexy stuff.
 
 [00:58:28] Albert Taylor:  
 Yeah, oh yeah, the top of the line, which I feel so grateful that I was allowed to participate in those programs. I every day I thought, you know, you know, every day you could see something on the news about the actual project that I was working on, which was wonderful. Had a lot of visibility.
@@ -853,7 +853,7 @@ The only commonality is flying.
 Yes,
 
 [00:59:11] Art Bell:  
-that's it.
+That's it.
 
 [00:59:12] Albert Taylor:  
 And the flying was in me since I've been five years old because I've been flying in my dreams since then. So it was all the flying was in me long before my career in aerospace, long before. So I left the B one bomber program and I entered the black program which was the SDI program.
@@ -988,7 +988,7 @@ and not just had them; art they were developed. I mean, we weren't in the testin
 Now you were saying not good for a crop circle because there would be no burning, and there's a
 
 [01:05:56] Albert Taylor:  
-right.
+Right.
 
 [01:05:56] Art Bell:  
 So
@@ -1120,7 +1120,7 @@ You mean regarding the types of vehicles that are doing this?
 I would not. Well,
 
 [01:10:28] Albert Taylor:  
-well, you know, you know, now almost any high high speed aircraft flying at a high altitude could do that.
+Well, you know, you know, now almost any high high speed aircraft flying at a high altitude could do that.
 
 [01:10:35] Art Bell:  
 Yes.
@@ -1153,7 +1153,7 @@ Mach three.
 Yeah, back and it was this. We're talking about a thirty to forty year old aircraft. Quite it's I mean very very old. So thirty to forty years ago,
 
 [01:11:42] Art Bell:  
-have you ever been able to fly in one at that altitude?
+Have you ever been able to fly in one at that altitude?
 
 [01:11:45] Albert Taylor:  
 Oh no, the SR-71. Basically, it has room for the pilot and room for the
@@ -1168,7 +1168,7 @@ The yeah, there is a rear guy. I think he's a navigation officer.
 Well,
 
 [01:11:55] Albert Taylor:  
-but that that you don't get joyrides in the SR.
+But that that you don't get joyrides in the SR.
 
 [01:11:58] Art Bell:  
 Let me. Oh, yeah, I hear you. All right. Well, I'll tell you something. I did get to go in the Concorde to France. Okay. We flew at sixty thousand plus, and it was really cool. I mean, you could look down and you could already see clearly the curvature of the Earth below you. and so you know, normal airliners at about thirty two thousand, right? Exactly. Exactly. You get up about double that, and it really begins to get interesting. Exactly. And so I can only imagine what it looks like from say one hundred and twenty thousand. twenty
@@ -1246,10 +1246,10 @@ Yes. Yes. There there's a the contrail that you would see off the tips of the wi
 Yes,
 
 [01:16:15] Albert Taylor:  
-and then there's what you would see from a supersonic aircraft,
+And then there's what you would see from a supersonic aircraft,
 
 [01:16:18] Art Bell:  
-yes,
+Yes,
 
 [01:16:19] Albert Taylor:  
 and then there's something that a different type of, well, it's still a stream that you would see from something that was maybe bordering on the stratosphere, or a very, very high, high altitude.
@@ -1354,7 +1354,7 @@ Or are they really?
 Yeah,
 
 [01:21:21] Albert Taylor:  
-fascinating.
+Fascinating.
 
 [01:21:21] Art Bell:  
 Does that strike you as strange?

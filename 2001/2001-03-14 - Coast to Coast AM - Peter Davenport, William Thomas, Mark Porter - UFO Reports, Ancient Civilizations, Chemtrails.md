@@ -1305,7 +1305,7 @@ All right, Hold it right there. I'm Art Bell. This is Coast to Coast AM.
 What a beautiful day. William Thomas is here. We're talking about chemtrails, and we'll be right back. Just in case of that sort of thing, actually, Will. Before we go back to phone lines, I've got a computer screen in front of me in which people can ask questions called Fast Blast, and one of the questions is quite a good one. It is the following from Mark in Canton, Ohio. Due to studies indicating that aluminum may play a role in the onset of Alzheimer's, could we or should we be expecting an epidemic in the near future? Now, before you answer that, know that people like Dr. Day have been on saying that there's much more early onset Alzheimer's all of a sudden around the country. I'm not saying that that's the reason, but I'm just sort of asking the question in a slightly different way, suggesting it may already be going on. Will
 
 [02:33:05] William Thomas:  
-we are definitely in an epidemic of Alzheimer's. We have entire hospital wards devoted to those patients. I don't even want to speculate on the possible role of chemtrails contributing to Alzheimer's disease and to people becoming ill with that drastically debilitating ailment. Certainly, Alzheimer's has been linked with aluminum. We do have a single lab test showing very high levels of aluminum in chemtrails. We need more corroborative tests of the chemtrails and of sick people on the ground to really put that together. I don't want to be spreading a lot of fear here. We have been in an epidemic for some time, and that epidemic continues to grow. This is a side note, Art. I've done quite a bit of research and writing on Alzheimer's and mad cow disease, and can tell your listeners that a significant percentage of Alzheimer's patients are actually suffering from a mad cow disease in the United States. And those are
+We are definitely in an epidemic of Alzheimer's. We have entire hospital wards devoted to those patients. I don't even want to speculate on the possible role of chemtrails contributing to Alzheimer's disease and to people becoming ill with that drastically debilitating ailment. Certainly, Alzheimer's has been linked with aluminum. We do have a single lab test showing very high levels of aluminum in chemtrails. We need more corroborative tests of the chemtrails and of sick people on the ground to really put that together. I don't want to be spreading a lot of fear here. We have been in an epidemic for some time, and that epidemic continues to grow. This is a side note, Art. I've done quite a bit of research and writing on Alzheimer's and mad cow disease, and can tell your listeners that a significant percentage of Alzheimer's patients are actually suffering from a mad cow disease in the United States. And those are
 
 [02:34:22] Art Bell:  
 exactly what Dr. Day said.
@@ -1428,7 +1428,7 @@ Well, are they spraying? I'm just wondering. Are they spraying? Is this drug spr
 Oh,
 
 [02:40:55] Caller 14 (Tim):  
-because it seems like the contrails there are more than anywhere else.
+Because it seems like the contrails there are more than anywhere else.
 
 [02:40:58] Art Bell:  
 All right. Well, the problem with that theory is that the spraying appears to be everywhere in North America, right, William?
@@ -1437,7 +1437,7 @@ All right. Well, the problem with that theory is that the spraying appears to be
 Yes. And again, drug spraying, as we see down in South America, that's a low-level spray application. The U.S. Air Force has C-130s equipped to do this, and that's very low-level, concentrated spray. So I don't believe that this is
 
 [02:41:22] Art Bell:  
-not at all
+Not at all
 
 [02:41:22] William Thomas:  
 drug spraying from 25,000 feet.

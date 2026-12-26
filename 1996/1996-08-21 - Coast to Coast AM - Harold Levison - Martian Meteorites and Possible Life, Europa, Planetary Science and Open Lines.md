@@ -2401,7 +2401,7 @@ Oh, well, you mean his tax cut?
 Well, deficit proposal, tax cut,
 
 [03:13:02] Art Bell:  
-yeah.
+Yeah.
 
 [03:13:03] Caller 23 (Mike):  
 And what's the difference, you know? And I just, you know, I think it's really hard for me to to. I think that you know the best way to judge a candidate is economic creativity.
@@ -2563,7 +2563,7 @@ This is a pirate site.
 Oh,
 
 [03:22:52] Caller 25 (Jason):  
-but anyway.
+But anyway.
 
 [03:22:53] Art Bell:  
 I didn't. I don't know if I wanted to know that. Anyway.
@@ -2608,7 +2608,7 @@ Yes.
 Among among the younger generation, and you believe that it has a lot to do with the. the current government,
 
 [03:24:20] Art Bell:  
-no, I don't think that.
+No, I don't think that.
 
 [03:24:21] Caller 25 (Jason):  
 What what is what do you what do you think it's because of?
@@ -2806,7 +2806,7 @@ And so she's pretty sick right now.
 Yes, I was I was mentioning about the time when you guys had redid your driveway. She has asthma or something. And oh yes. Yeah. My father went to Russia a few years ago, and I know that the stories he told me was pretty much pretty much like yours. And about 1970, I went to Saigon, and I remember we got off the airplane. We, in order to get through customs, we had to put a carton of cigarettes on the top of our, you know, on the top of the luggage. You know, when they opened it up,
 
 [03:30:21] Art Bell:  
-yes,
+Yes,
 
 [03:30:21] Caller 28:  
 and you know, liquor and stuff like that, and they let us through. But the people who didn't have anything and fought, they just took them away. And you know, it just amazes me how people put down America so much, and they don't understand how how it is a very good country. You
@@ -2926,7 +2926,7 @@ right?
 With teenagers, yeah, I don't agree with teenagers smoking pot at school, but I still think it should be legal because it's you know so beneficial to you know people suffering from you know all kinds of disease. Even I think even bulimic people could benefit from it. But
 
 [03:33:32] Art Bell:  
-well, I think the major benefit from decriminalizing marijuana would be to separate it from the other drugs instead of making it inclusive with the other drugs, and then causing youngsters who try marijuana and don't immediately notice their brain is fried and they're ruined for life to go on to other drugs. So you know we. I made
+Well, I think the major benefit from decriminalizing marijuana would be to separate it from the other drugs instead of making it inclusive with the other drugs, and then causing youngsters who try marijuana and don't immediately notice their brain is fried and they're ruined for life to go on to other drugs. So you know we. I made
 
 [03:33:52] Caller 30:  
 a different with that that remark because I know very few people that have fried brains from smoking pot.

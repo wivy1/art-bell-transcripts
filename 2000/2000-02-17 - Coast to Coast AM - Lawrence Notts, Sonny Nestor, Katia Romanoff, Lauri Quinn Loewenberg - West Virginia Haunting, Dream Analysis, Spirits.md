@@ -2375,7 +2375,7 @@ Exactly, that would be great.
 It certainly would be. But you're saying that's really not the case. So
 
 [02:27:11] Katia Romanoff:  
-no, nothing has ever been reported like that in my knowledge.
+No, nothing has ever been reported like that in my knowledge.
 
 [02:27:14] Art Bell:  
 Well, then doesn't that drive a stake through the heart of non-local consciousness?
@@ -2537,7 +2537,7 @@ Yes.
 I've interviewed Gordon in great detail, maybe on radio more than anybody else. He makes a lot of television appearances. One of the premier intuitives in this country, and
 
 [02:32:57] Katia Romanoff:  
-definitely,
+Definitely,
 
 [02:32:57] Art Bell:  
 he had an experience where he lost his voice, went to the hospital, was awakened in the middle of the night, and began to see these geometric forms, and it progressed from there. And there's a whole story to tell that I'm not going to pass that, but it began for Gordon Michael Scallion with seeing these incredible geometric forms. He could barely form words to describe them to the audience, but that's how it began for him. So that would be my offering. But you're saying it happens to others?
@@ -2597,7 +2597,7 @@ Right.
 That would represent something in your life or in your personality which you have built, and this has enabled you to go into those inner depths of your soul,
 
 [02:37:23] Katia Romanoff:  
-and he was up high on this man-made device. This steel, man-made, definitely doesn't occur in nature. He was up high and dove into the waters of the subconscious or the soul. A large body of water also shows your mental state. Any body of water in a dream-if it's a muddy puddle-what does that tell you? If it's the awesome ocean with its power, that's a comment on your mental state or your life itself. Water is always fun in dreams. It can mean so many things, but they're usually cosmic and powerful.
+And he was up high on this man-made device. This steel, man-made, definitely doesn't occur in nature. He was up high and dove into the waters of the subconscious or the soul. A large body of water also shows your mental state. Any body of water in a dream-if it's a muddy puddle-what does that tell you? If it's the awesome ocean with its power, that's a comment on your mental state or your life itself. Water is always fun in dreams. It can mean so many things, but they're usually cosmic and powerful.
 
 [02:37:55] Caller 6 (Phil):  
 I see.
@@ -2657,7 +2657,7 @@ All right. So as the weekend wears on, probably even in the next few hours, you'
 Yes,
 
 [02:39:37] Unknown Speaker 7:  
-yes, yes. It is.
+Yes, yes. It is.
 
 [02:39:38] Art Bell:  
 All right, I'm going to have the two of you on again soon, and I really, really, really thank you for coming on tonight.

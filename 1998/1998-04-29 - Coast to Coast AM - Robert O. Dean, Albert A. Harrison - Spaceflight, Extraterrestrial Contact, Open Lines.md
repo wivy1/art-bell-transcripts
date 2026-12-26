@@ -1868,7 +1868,7 @@ You bet. Oh, you bet.
 And he says, "My, the Lord that he works for wants her to have his child." So, well, naturally, she would think that would be God because that's the only person up there, and you know, we've had all these women supposedly abducted up and down, beamed up and down into these spaceships by the Grays and all these genetic things. And
 
 [02:50:56] Art Bell:  
-that's right.
+That's right.
 
 [02:50:57] Caller 20 (Paul):  
 Okay, so then in this model, they she says, "Be it done unto me, according to Thy word." She gave her permission. They beamed her up there. They either artificially inseminated her or implanted her, which she would still be a virgin in that case, you know. And so they beam her back down with either Jesus now half alien or maybe all alien if it was a test tube baby that was implanted, some super being, a Type IV being, and then they give her one of these screensaver memories, like Dr. Jacobs talked about.
@@ -2165,13 +2165,13 @@ And the number is 1-800-917-4278.
 Okay. One other thing, Art. I was over in Russia earlier this year, and
 
 [03:10:32] Art Bell:  
-it's really something, isn't it?
+It's really something, isn't it?
 
 [03:10:33] Caller 25 (Kevin):  
 It's incredible. I was in Moscow, and it's a very beautiful city. And a lot of the things you hear in the West about it falling apart and that sort of thing, I was found quite the contrary. It was a very beautiful city, and
 
 [03:10:47] Art Bell:  
-beautiful, yes. As a matter of fact, I was in the Kremlin. I had lunch in the Kremlin. That was really cool.
+Beautiful, yes. As a matter of fact, I was in the Kremlin. I had lunch in the Kremlin. That was really cool.
 
 [03:10:52] Caller 25 (Kevin):  
 Did you go into the armory?
@@ -2204,7 +2204,7 @@ Had all those Fabergé eggs also? Oh my god! The ship made out of platinum.
 Oh, it was incredible. Yeah, I mean, but I guess they're not going to do that. So
 
 [03:11:39] Caller 25 (Kevin):  
-no, you know, regarding this YK2 problem, that's why I was going to mention being in Moscow. The Financial Times of London had a great big article in their paper, stating that you know the Europeans go to a common currency in the year two thousand, the euro dollar.
+No, you know, regarding this YK2 problem, that's why I was going to mention being in Moscow. The Financial Times of London had a great big article in their paper, stating that you know the Europeans go to a common currency in the year two thousand, the euro dollar.
 
 [03:11:58] Art Bell:  
 Yep.
@@ -2249,7 +2249,7 @@ Well, it is indeed becoming to me an evidence. It’s irrefutable. Programs like
 Absolutely, and the other thing is that ten years ago, people, even you know, fifteen years ago, people would be looking at other people talking like different listeners and different guests on your program and on, you know, the in the general population, they would be really looking sideways, and some of them, with some of their feelings and opinions and experiences, they'd actually be grabbing them with the big butterfly net off the
 
 [03:16:23] Art Bell:  
-absolutely correct. Now let me. I. I do. I should point out here that my colleagues, other people in National Talk Radio, are constantly, constantly sniping and taking shots at me. So it's not as though the chuckle factor has gone entirely. However, the mass of people are not, I guess, listening to those snipings and those remarks, and are nevertheless listening to this program. The survey results obviously show that. So perhaps the my colleagues had better stop and take a second look.
+Absolutely correct. Now let me. I. I do. I should point out here that my colleagues, other people in National Talk Radio, are constantly, constantly sniping and taking shots at me. So it's not as though the chuckle factor has gone entirely. However, the mass of people are not, I guess, listening to those snipings and those remarks, and are nevertheless listening to this program. The survey results obviously show that. So perhaps the my colleagues had better stop and take a second look.
 
 [03:17:02] Caller 26 (Mark):  
 Well, not only that, but you know, you know, the letter that you put up with the Waverider prediction. That's up there, and the news reports and the MSNBC thing that you've got up on your website, it's like those things would those things would never be out, even with chuckle factor in the mainstream media, if there wasn't some kind of energy moving that kind of thought.
@@ -2288,7 +2288,7 @@ Right. Go ahead.
 Uh, no, you. Well, I'll tell you what. You know what? My program is ending, and don't frequently get an opportunity to allow an Australian caller to have the honors. But
 
 [03:19:05] Caller 26 (Mark):  
-ah, ripper!
+Ah, ripper!
 
 [03:19:07] Art Bell:  
 I hope that was an okay word. Anyway, it means you can say good night to everybody.

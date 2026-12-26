@@ -1827,13 +1827,13 @@ Yeah, it's Arnie in Manitoba, Canada.
 Manitoba,
 
 [02:21:56] Caller 19 (Arnie):  
-and I have some additional information on problems they're having with genetically altered seeds that ties in with the Terminator seeds.
+And I have some additional information on problems they're having with genetically altered seeds that ties in with the Terminator seeds.
 
 [02:22:05] Art Bell:  
 Yes,
 
 [02:22:05] Caller 19 (Arnie):  
-and these are problems that they're having right now. For example, they brought out a seed several years ago that a farmer plants in his field, and then when it grows, the weeds, of course, grow with it. And they genetically engineered this plant so that the farmer could spray the field, and the spray would kill all the weeds but leave the crop. Now that sounds like a good thing to have happen. And now they're having problems. And I'll take you through a brief farming sequence so you understand. Now, when the farmer harvests this crop, the threshing machine, the combine, will always throw a small percentage of the seed back out in the straw and that sort of thing. It's just bound to happen. Now, what happens the next year? The farmer grows, plants a different type of crop in his crop rotation. But you know what grows up on a volunteer basis is this seed that grows in his new crop. Now, when he sprays that crop, he can't kill it because it's been genetically altered to resist the spraying. So you see, they're already having problems with that genetically altered seed. Now, one of their solutions that scares me is that they want to bring this suicide seed, this terminator seed, in, so that the seed does not grow again the next year on a volunteer basis.
+And these are problems that they're having right now. For example, they brought out a seed several years ago that a farmer plants in his field, and then when it grows, the weeds, of course, grow with it. And they genetically engineered this plant so that the farmer could spray the field, and the spray would kill all the weeds but leave the crop. Now that sounds like a good thing to have happen. And now they're having problems. And I'll take you through a brief farming sequence so you understand. Now, when the farmer harvests this crop, the threshing machine, the combine, will always throw a small percentage of the seed back out in the straw and that sort of thing. It's just bound to happen. Now, what happens the next year? The farmer grows, plants a different type of crop in his crop rotation. But you know what grows up on a volunteer basis is this seed that grows in his new crop. Now, when he sprays that crop, he can't kill it because it's been genetically altered to resist the spraying. So you see, they're already having problems with that genetically altered seed. Now, one of their solutions that scares me is that they want to bring this suicide seed, this terminator seed, in, so that the seed does not grow again the next year on a volunteer basis.
 
 [02:23:10] Art Bell:  
 Mm. Mm-hmm.
@@ -1989,7 +1989,7 @@ that was really interesting. Back, I remember summer ’97. I had a security gua
 Yeah, it's like we got to just lay back for five hours and
 
 [02:35:05] Caller 22 (John):  
-yeah,
+Yeah,
 
 [02:35:05] Art Bell:  
 you know, his life story unfolded and it was really cool.
@@ -2004,7 +2004,7 @@ That's right. That's right. Yeah. In fact, that's where he spent most of his lif
 Huh. Speaking of ’97, also,
 
 [02:35:16] Art Bell:  
-yes,
+Yes,
 
 [02:35:16] Caller 22 (John):  
 wondering about a guy that called in, and he said he was a professional scuba diver. He said he found a bottomless body of water not far from your property, or you know, out there in desert by Pahrump.
@@ -2034,7 +2034,7 @@ Okay, let me get rid of the echo. I don't know why we've got all that echo. All 
 Yes. In response to your guest today, I wanted to call, but I couldn't get through. And I wanted to mention him that you know it's quite interesting the point that in nature the kind of thing that you find in the Terminator just doesn't exist in nature because nature always tries to produce a situation where it'll propagate its own genetic material even more. So
 
 [02:36:42] Art Bell:  
-that's right.
+That's right.
 
 [02:36:42] Caller 23 (Eric):  
 So the kind of thing you find in the Terminator would have been weeded out a long time ago, and it probably does not exist out there.
@@ -2055,7 +2055,7 @@ Yeah, good dose of it. But another comment too. I remember I mentioned you befor
 Yes,
 
 [02:37:10] Caller 23 (Eric):  
-and they mentioned that the in the show that the researchers had developed a technique for encasing the spores of the anthrax with a plastic, a polymer, in order to keep it. Great. To enable it to
+And they mentioned that the in the show that the researchers had developed a technique for encasing the spores of the anthrax with a plastic, a polymer, in order to keep it. Great. To enable it to
 
 [02:37:25] Art Bell:  
 live for longer period.
@@ -2298,7 +2298,7 @@ I predict. I predict.
 Well, I have
 
 [02:48:29] Art Bell:  
-no. I want to predict. First of all, let me take your prediction.
+No. I want to predict. First of all, let me take your prediction.
 
 [02:48:34] Caller 26 (Chris):  
 Okay, it'll for the first time ever go into overtime.

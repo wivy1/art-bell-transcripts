@@ -2486,7 +2486,7 @@ But to him, thank you. To him, if he if he writes a writ, he's the writ writer. 
 Well,
 
 [02:52:18] Art Bell:  
-so it depends on the reading. Listen, I've got a newscast. You want to hold on?
+So it depends on the reading. Listen, I've got a newscast. You want to hold on?
 
 [02:52:22] Caller 24 (Tom):  
 Yeah, please.
@@ -2531,7 +2531,7 @@ What what is going? What in the world does what's going on in Montana have to do
 Well, what's happening is government has done, has had more and more influence and control over our lives. And
 
 [02:54:17] Art Bell:  
-what are you talking about? These are people who broke the law in Montana, breaking the law in Montana. What does this have to do with influence over our lives by the government? Come on.
+What are you talking about? These are people who broke the law in Montana, breaking the law in Montana. What does this have to do with influence over our lives by the government? Come on.
 
 [02:54:25] Caller 25:  
 Well, aren't the reason why they're doing this is is obviously some kind of civil protest of what they feel was wrong with the government?
@@ -2561,7 +2561,7 @@ Oh, that's BS. That's absolute. That's absolute BS.
 Well, it is, but in their opinion,
 
 [02:54:54] Art Bell:  
-no, no, no, no, no, no.
+No, no, no, no, no, no.
 
 [02:54:56] Caller 25:  
 That's why they're doing what they're doing.
@@ -2675,7 +2675,7 @@ Zond, the Russian images.
 Yeah, I looked at those. And
 
 [02:59:45] Art Bell:  
-you looked at them on the web page, or you downloaded them?
+You looked at them on the web page, or you downloaded them?
 
 [02:59:48] Caller 27:  
 Well, I did both. I dumped them down.
@@ -2732,13 +2732,13 @@ Okay, but if you if you have nothing to judge it against, if you have a okay, yo
 Good guess,
 
 [03:01:02] Caller 27:  
-and you have nothing out there relative except for sagebrush, right?
+And you have nothing out there relative except for sagebrush, right?
 
 [03:01:11] Art Bell:  
 Yes,
 
 [03:01:11] Caller 27:  
-it's flat. I mean, if you're looking out on the on the west desert of let's say up by Wendover area, Utah, Nevada, it's flat. There's nothing there except for mountains off in the distance.
+It's flat. I mean, if you're looking out on the on the west desert of let's say up by Wendover area, Utah, Nevada, it's flat. There's nothing there except for mountains off in the distance.
 
 [03:01:23] Art Bell:  
 That's right.
@@ -2882,7 +2882,7 @@ in a lot of areas, sir. That's what I was trying to point out to the guy who saw
 Right. I think think that it would be a lot more secure on a
 
 [03:13:10] Art Bell:  
-okay, okay, fine, fine, fine. I may not disagree with that, but if in still a very great many areas across America, there is hand count.
+Okay, okay, fine, fine, fine. I may not disagree with that, but if in still a very great many areas across America, there is hand count.
 
 [03:13:19] Caller 30:  
 Yeah.
@@ -2966,7 +2966,7 @@ And so then, by God, we've got the right to go out and capture public officials 
 No, sir. No, sir. Cool. What what what I'm saying is
 
 [03:17:18] Art Bell:  
-well, what the hell does what you're saying, this general thing you're saying, have to do with the specifics which you started talking about in Montana. Well,
+Well, what the hell does what you're saying, this general thing you're saying, have to do with the specifics which you started talking about in Montana. Well,
 
 [03:17:25] Caller 32:  
 I don't know that that those people are actually doing the things that they're saying because oh now now they're not doing it from past experience. We know that that are are between the federal government and the media that we have in this country, we have the greatest propaganda machine that has ever been that has ever existed.

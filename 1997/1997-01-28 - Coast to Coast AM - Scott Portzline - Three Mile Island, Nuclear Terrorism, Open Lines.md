@@ -1780,7 +1780,7 @@ Haven't talked to you for a couple of weeks.
 Yes. How are, how are you and your school getting along?
 
 [02:28:58] Caller 33 (Steve):  
-very well. We're finally beginning to get some clear skies here. As a matter of fact, this morning may be my first big opportunity.
+Very well. We're finally beginning to get some clear skies here. As a matter of fact, this morning may be my first big opportunity.
 
 [02:29:08] Art Bell:  
 Great.

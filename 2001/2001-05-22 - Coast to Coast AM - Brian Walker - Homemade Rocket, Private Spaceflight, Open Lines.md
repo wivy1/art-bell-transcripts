@@ -80,7 +80,7 @@ But it does exist. Whether we monitor a clock and observe its passage or not, it
 Well, my, and it's very difficult for me to put this into the words, but
 
 [00:23:43] Art Bell:  
-we'll try.
+We'll try.
 
 [00:23:44] Caller 2:  
 Okay. The best thing that I could come up with as a starting point is there's a I don't know if it's a phrase from the Bible or if it's just something I heard in church. It said, " As it was in the beginning, it is now, and ever shall be."
@@ -104,7 +104,7 @@ It's not the same, though. It's not the same.
 Well,
 
 [00:25:04] Art Bell:  
-our universe is expanding. In fact, the latest science says expanding at an ever increasing rate until finally we'll be out here more or less all alone.
+Our universe is expanding. In fact, the latest science says expanding at an ever increasing rate until finally we'll be out here more or less all alone.
 
 [00:25:16] Caller 2:  
 Right.
@@ -134,7 +134,7 @@ Yes.
 The problem I'm having is, and I this is what I suggested: if a terrorist bombs a car in Israel in January 2001,
 
 [00:25:56] Art Bell:  
-yes,
+Yes,
 
 [00:25:57] Caller 2:  
 how is it possible to go back back in time and prevent that from happening? Does the car just reconstruct itself?
@@ -248,19 +248,19 @@ I'm just kidding you, sir. I don't care. I don't agree with everything on the pr
 No, I understand that you don't. But I mean, like, but I you have to be. It's just interesting, you know. You the people that you have on, a lot of you know very smart people,
 
 [00:29:03] Art Bell:  
-intelligent people. Yes, we have.
+Intelligent people. Yes, we have.
 
 [00:29:03] Caller 3:  
 They have certain views on things, and
 
 [00:29:06] Art Bell:  
-yes,
+Yes,
 
 [00:29:07] Caller 3:  
 it's just very interesting to take it all in and come up with your own conclusions or ideas or
 
 [00:29:12] Art Bell:  
-ah, and he strikes right at the very heart of why we are here. That's right. Remember this: contrary to what I just pounded on the table about, I don't expect you to agree with everything, or even most. Even I don't. It's just a wide-open forum where we do all kinds of strange stuff, some of which works and some doesn't. Which reminds me of my own rocket attempts. When I was young, I really, really, really wanted to build rockets, and so I did. Generally, though, not at the scale of Mr. Walker, who actually may, aside from NASA, be the first American to launch into space. Aside from what NASA has done, my rockets were much smaller. I decided when I was young that I didn't have good access to rocket fuel, and the only rocket fuel that I could think of were Ohio Blue Tip matches. Have you ever seen Ohio Blue Tip matches? You know, they're the kind that come in a box, and they're pretty long, and you can strike them anywhere. And I thought that if I were to break off thousands of Ohio Blue Tip matches right at the sulfur end, you know, break it off right there, that it would make good rocket fuel. And actually, it made fair rocket fuel, but it was very, very, very dangerous because you would make your rocket out of either cardboard, heavy cardboard, which of course burned up rather rapidly, or metal, and in which case you're actually making more of a pipe bomb. But I made quite a number of Ohio Blue Tip powered rockets, and I also destroyed a large part of my mom's rug with one of those rockets. You see, the very thing that made Ohio Blue Tip matches, in my immature little mind, good rocket fuel, also was my downfall, because they would strike anywhere; they would also strike against each other, and so as you pack your tenderly separated Ohio Blue Tip tips into your rocket, the inevitable temptation is, as you're packing it in, and we're talking pretty big rocket here, to take a ramrod, or something approximating a ramrod, in order to pack them more closely together to get a more even burn. This is not a good idea. As soon as you put the ramrod in, the Ohio blue tip matches all say hello to each other, and you have ignition. No liftoff, but you definitely have ignition, and you have a tongue of flame, which, when going fully, can eradicate an entire room's portion of a carpet. And then I had other similar experiments. Most of those were bombs. I blew limbs off trees. I was never, never very successful at all. And here we're about to interview a guy. If you'll go look at my website, artbell.com, these are the most amazing photographs you've ever seen in your life. This fella is not breaking off the tips from Ohio blue tip matches. He's going to go into space, or into the record books, or into the Darwin Award, he could be right up there with the guy who put the car on the side of the mountain. There's no telling, but he is certainly making a serious concerted effort to do it. I know a lot of you out there know quite a bit about rocketry, and I imagine you're going to be impressed. I think he probably will get up there. Probably. I don't know. You've got to see these photographs. I mean, you've just got to see them. It's a two-page layout. He's not kidding. He's got a lot of land. He's got the bucks, and he's got the will, and he's obviously crazy enough to try it. He may be the first civilian in the world, in space. Wouldn't that be a ha ha ha, to NASA, huh? If some fellow did it in his backyard in Oregon. Well, it's not a laughable attempt. When you see these photographs, you'll understand he's really serious about what he's doing. West of the Rockies, you're on the air. Hello.
+Ah, and he strikes right at the very heart of why we are here. That's right. Remember this: contrary to what I just pounded on the table about, I don't expect you to agree with everything, or even most. Even I don't. It's just a wide-open forum where we do all kinds of strange stuff, some of which works and some doesn't. Which reminds me of my own rocket attempts. When I was young, I really, really, really wanted to build rockets, and so I did. Generally, though, not at the scale of Mr. Walker, who actually may, aside from NASA, be the first American to launch into space. Aside from what NASA has done, my rockets were much smaller. I decided when I was young that I didn't have good access to rocket fuel, and the only rocket fuel that I could think of were Ohio Blue Tip matches. Have you ever seen Ohio Blue Tip matches? You know, they're the kind that come in a box, and they're pretty long, and you can strike them anywhere. And I thought that if I were to break off thousands of Ohio Blue Tip matches right at the sulfur end, you know, break it off right there, that it would make good rocket fuel. And actually, it made fair rocket fuel, but it was very, very, very dangerous because you would make your rocket out of either cardboard, heavy cardboard, which of course burned up rather rapidly, or metal, and in which case you're actually making more of a pipe bomb. But I made quite a number of Ohio Blue Tip powered rockets, and I also destroyed a large part of my mom's rug with one of those rockets. You see, the very thing that made Ohio Blue Tip matches, in my immature little mind, good rocket fuel, also was my downfall, because they would strike anywhere; they would also strike against each other, and so as you pack your tenderly separated Ohio Blue Tip tips into your rocket, the inevitable temptation is, as you're packing it in, and we're talking pretty big rocket here, to take a ramrod, or something approximating a ramrod, in order to pack them more closely together to get a more even burn. This is not a good idea. As soon as you put the ramrod in, the Ohio blue tip matches all say hello to each other, and you have ignition. No liftoff, but you definitely have ignition, and you have a tongue of flame, which, when going fully, can eradicate an entire room's portion of a carpet. And then I had other similar experiments. Most of those were bombs. I blew limbs off trees. I was never, never very successful at all. And here we're about to interview a guy. If you'll go look at my website, artbell.com, these are the most amazing photographs you've ever seen in your life. This fella is not breaking off the tips from Ohio blue tip matches. He's going to go into space, or into the record books, or into the Darwin Award, he could be right up there with the guy who put the car on the side of the mountain. There's no telling, but he is certainly making a serious concerted effort to do it. I know a lot of you out there know quite a bit about rocketry, and I imagine you're going to be impressed. I think he probably will get up there. Probably. I don't know. You've got to see these photographs. I mean, you've just got to see them. It's a two-page layout. He's not kidding. He's got a lot of land. He's got the bucks, and he's got the will, and he's obviously crazy enough to try it. He may be the first civilian in the world, in space. Wouldn't that be a ha ha ha, to NASA, huh? If some fellow did it in his backyard in Oregon. Well, it's not a laughable attempt. When you see these photographs, you'll understand he's really serious about what he's doing. West of the Rockies, you're on the air. Hello.
 
 [00:34:07] Caller 4:  
 Hi, Art.
@@ -302,7 +302,7 @@ From 2067. Okay.
 Okay,
 
 [00:34:30] Art Bell:  
-and okay. So, what are you doing on my phone line?
+And okay. So, what are you doing on my phone line?
 
 [00:34:33] Caller 4:  
 I'm trying to contact the other time travelers that have done something.
@@ -494,7 +494,7 @@ That's right. I mean, you can't just consider what our side would do, but what t
 Well, here's an example: if you try to do something good, like warn about Pearl Harbor, there would be no Manhattan Project, and Hitler would win World War II. And I myself,
 
 [00:39:40] Art Bell:  
-oh, listen, I recognize the fact that you could make a really big mistake with unintended consequences.
+Oh, listen, I recognize the fact that you could make a really big mistake with unintended consequences.
 
 [00:39:46] Caller 6 (Ron):  
 Well, I would be tempted to change Pickett's charge myself. I mean, nobody is beyond these temptations to just do simple things, and who knows what it could do.

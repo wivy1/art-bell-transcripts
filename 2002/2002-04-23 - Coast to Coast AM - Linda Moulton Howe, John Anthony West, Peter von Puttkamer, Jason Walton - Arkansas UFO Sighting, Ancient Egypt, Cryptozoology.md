@@ -1250,7 +1250,7 @@ Because we like to be scared.
 Yeah,
 
 [01:50:13] Art Bell:  
-but I don't think we like to really understand. Well, here is a veterinarian been examining these carcasses, and by the way, the chupacabra was said to attack. There were several eyewitnesses. For example, in Mexico, in attacks of human beings, and they told some pretty awful stories. And we've, you know, while we don't have photographs, we've got drawings of the chupacabra, and it's a horrible, horrible creature that moves very, very fast.
+But I don't think we like to really understand. Well, here is a veterinarian been examining these carcasses, and by the way, the chupacabra was said to attack. There were several eyewitnesses. For example, in Mexico, in attacks of human beings, and they told some pretty awful stories. And we've, you know, while we don't have photographs, we've got drawings of the chupacabra, and it's a horrible, horrible creature that moves very, very fast.
 
 [01:50:42] Peter von Puttkamer:  
 Well, we actually, I wasn't too satisfied with any of the depictions I had seen in sketches or anything else because most of them were hastily drawn eyewitness sketches. And while we didn't exactly have a Hollywood budget on this film, we did manage to get one of the people who work on you know major television series science fiction series to construct a chupacabra for us and what it

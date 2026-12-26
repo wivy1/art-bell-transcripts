@@ -2661,7 +2661,7 @@ That's
 Yeah, I need more proof on these aliens. So I'm going to submit this idea. You know that book that that man mentioned about the UFOs and the Third Reich. Now let me say, since America brought a lot of the Nazi doctors and scientists to the U.S. after World War II,
 
 [02:44:37] Art Bell:  
-yes,
+Yes,
 
 [02:44:38] Caller 21:  
 could these alien type people have been Nazi experiments, you know, genetic or something on humans? Well, they did a lot of in the war.
@@ -2688,7 +2688,7 @@ When that stupid thing cuts us off.
 Well, I know. But it's it's part of, you know, it's part of the hassle. But I still would rather do it this way, sir. If I were to put you on hold,
 
 [02:46:39] Caller 22:  
-yeah.
+Yeah.
 
 [02:46:39] Art Bell:  
 Of course, you're on a toll-free line, so we're paying for it. But if I on the other lines, if I put people on hold, they'd be sitting there thirty minutes. When they got their phone bill, they'd be angry at me.
@@ -2775,7 +2775,7 @@ Sure. Sure.
 And I want to run the sensitivity check just for the heck of it. Up there, they just about can get Nome. She's in southwestern Alaska, out there right on the Bering Sea,
 
 [02:48:59] Art Bell:  
-right.
+Right.
 
 [02:49:00] Caller 22:  
 And that's about all we could get was a little bit of Nome. And he had to turn the volume all the way up and tune, you know, turn the radio just right.
@@ -2784,7 +2784,7 @@ And that's about all we could get was a little bit of Nome. And he had to turn t
 Well, go up there and put up about sixty feet of wire for her, and
 
 [02:49:13] Caller 22:  
-that's what I was going to do.
+That's what I was going to do.
 
 [02:49:15] Art Bell:  
 Yeah, and believe me, I'm sure she'll be able to get us. For example, on Fairbanks, KFAR. Oh,
@@ -2793,7 +2793,7 @@ Yeah, and believe me, I'm sure she'll be able to get us. For example, on Fairban
 okay. That's what I was going to ask you. What stations you were on up in Alaska? Because I looked at the
 
 [02:49:30] Art Bell:  
-all right
+All right
 
 [02:49:30] Caller 22:  
 at the map up there to figure out, you know, who was how close and where she's at? Nome is just as far as Fairbanks and Anchorage.
@@ -3173,7 +3173,7 @@ They, you see, they have a contractual obligation to go to another program at th
 I totally agree with you. I have one of an idea on the alien thing. If you would like to hear it,
 
 [03:04:15] Art Bell:  
-sure, go ahead.
+Sure, go ahead.
 
 [03:04:16] Caller 26:  
 Okay. When they peel the skin off the eyes, there.
@@ -3461,7 +3461,7 @@ I don't think so. No. We didn't go into a lot. He said that this photographer ha
 Okay,
 
 [03:13:21] Art Bell:  
-but he's going to come back on this program and air it soon as he can.
+But he's going to come back on this program and air it soon as he can.
 
 [03:13:25] Caller 29 (Ed):  
 Okay, I wasn't able to get on while Bob Shell was still on, but I believe some some place in the original Santilli releases it does mention that this photographer was involved with the Trinity, atom bomb photography.
@@ -3491,7 +3491,7 @@ Well, that's hard to believe. I mean, that that was such a big thing to have onl
 There were over fifty cameras involved. But can I quote my reference here to you? It says his he's been interviewed in his book, and he says. Okay,
 
 [03:14:22] Art Bell:  
-well, but you're building on a base that I'm unable to verify. I don't recall Bob Shell is having said that.
+Well, but you're building on a base that I'm unable to verify. I don't recall Bob Shell is having said that.
 
 [03:14:28] Caller 29 (Ed):  
 Well, and maybe if you would like, I can give you the the name that, uh, was

@@ -3225,7 +3225,7 @@ I see. All right.
 Gordon Michael Scallion hasn't missed over about 94%, if I remember right,
 
 [04:14:16] Art Bell:  
-he's got a Very high rate of hit.
+He's got a Very high rate of hit.
 
 [04:14:19] Caller 25 (Doug):  
 Well, I would say he's going to make about ninety six to ninety eight to next year.

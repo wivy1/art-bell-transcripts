@@ -995,13 +995,13 @@ The cost of it comes in at about one tenth the cost of current energy.
 And is it real? That's the first thing. I mean,
 
 [01:26:48] Wayne Green:  
-oh yeah,
+Oh yeah,
 
 [01:26:48] Art Bell:  
 they said they discovered it. Then universities, other universities, could not duplicate the experiment. And
 
 [01:26:56] Wayne Green:  
-well, some of them, some of them did, and then lied about it.
+Well, some of them, some of them did, and then lied about it.
 
 [01:26:59] Art Bell:  
 And then Pons and MIT got caught with that. Pons and Fleischmann, they went to England, didn't they?
@@ -1034,7 +1034,7 @@ Is it really cold fusion at work, Wayne?
 Oh yes. Basically, what it really is is the transmutation of elements, and when you change one element to another,
 
 [01:28:17] Art Bell:  
-right.
+Right.
 
 [01:28:18] Wayne Green:  
 In many cases, you lose a little bit of weight, a little bit of mass when you make the when you make the change from one to the other. Yes. And if you remember Einstein's equation, E equals MC squared. Right. E is energy, M is mass, and C is the speed of light, which is a humongous number. And that means that a little tiny bit of energy gives you an enormous amount. Pardon me, a little tiny bit of mass gives you an enormous amount of energy.
@@ -1067,7 +1067,7 @@ Well, yes, but again, it doesn't always work. But if you put a couple of nickels
 Nickels as in five cents?
 
 [01:29:41] Wayne Green:  
-yeah, five cent nickels. Hang them in the solution.
+Yeah, five cent nickels. Hang them in the solution.
 
 [01:29:46] Art Bell:  
 What solution?
@@ -1529,13 +1529,13 @@ When I got.
 By the way, that that Mac comment I made, Keith Rowland made me make that. So email Keith Rowland if you got angry about that comment,
 
 [01:51:51] Wayne Green:  
-when I first got started with repeaters, I was operating from the commercial planes, and I'd ask, I'd send a note up to the captain asking permission, and then I'd sit up there and was able to open, you know, repeaters three, four hundred miles away.
+When I first got started with repeaters, I was operating from the commercial planes, and I'd ask, I'd send a note up to the captain asking permission, and then I'd sit up there and was able to open, you know, repeaters three, four hundred miles away.
 
 [01:52:07] Art Bell:  
 Aren't they getting a little oversensitive at the airlines? I mean,
 
 [01:52:11] Wayne Green:  
-oh yes.
+Oh yes.
 
 [01:52:12] Art Bell:  
 I mean it's ridiculous. You, it's so much fun. I'll tell you, at 31,000 feet on two meters, man, you can talk states and states and states away. We had a blast.
@@ -1568,13 +1568,13 @@ People don't understand. You mentioned you mentioned mountain tops. Well, they h
 Oh, and they have relays. I have talked from downtown Las Vegas, standing in the middle of the street,
 
 [01:53:32] Art Bell:  
-right,
+Right,
 
 [01:53:32] Wayne Green:  
 with amateurs at the same time down at San Diego, and
 
 [01:53:36] Art Bell:  
-absolutely,
+Absolutely,
 
 [01:53:38] Wayne Green:  
 and up in San Francisco, and so forth.

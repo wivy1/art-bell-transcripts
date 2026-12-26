@@ -2339,7 +2339,7 @@ Hi there.
 Those big dinosaur bones that were found in the desert of North Africa,
 
 [02:51:02] Art Bell:  
-yes,
+Yes,
 
 [02:51:02] Caller 16 (Bill):  
 are now at the University of Chicago. It was shown on Channel Nine tonight at nine o'clock.
@@ -2534,7 +2534,7 @@ How can I find his address? I'm not asking you to give it to me. I mean, do you 
 Yeah. I think that if you go to my website and go to the links page,
 
 [02:56:04] Caller 18 (Kay):  
-okay.
+Okay.
 
 [02:56:04] Art Bell:  
 You'll find Mark McCandlish's name, and you can go over to his Website.
@@ -2543,7 +2543,7 @@ You'll find Mark McCandlish's name, and you can go over to his Website.
 It's nothing. Okay, good deal. And then the other thing that was mentioned-well, you've mentioned it on and off about animals and being
 
 [02:56:15] Art Bell:  
-animals attacking people. I get a new story or several every single day.
+Animals attacking people. I get a new story or several every single day.
 
 [02:56:21] Caller 18 (Kay):  
 Yeah, not so much they're attacking people, but as far as being-I don't know if you want to say telepathically, you know, in link in link with them or whatever, you know, just being able to.
@@ -2585,7 +2585,7 @@ It's really not incredible.
 Well,
 
 [02:57:13] Art Bell:  
-it is. They did a 20/20 segment on this, and they proved beyond any doubt, that animals, for example, they did a test and they did it again and again and again, where the owner of an animal, a dog, would come home at an unexpected time. The moment that person would leave work and head for home, the dog would become agitated, go to the door, know the owner was on the way. Now, if that's not telepathic, what is it?
+It is. They did a 20/20 segment on this, and they proved beyond any doubt, that animals, for example, they did a test and they did it again and again and again, where the owner of an animal, a dog, would come home at an unexpected time. The moment that person would leave work and head for home, the dog would become agitated, go to the door, know the owner was on the way. Now, if that's not telepathic, what is it?
 
 [02:57:43] Caller 18 (Kay):  
 I watched my mom. she had an old retired leader dog, and I watched that happen over and over and over again.
@@ -2684,7 +2684,7 @@ Yes, you do. Believe it or not. Anyway, they go into a lot of this very esoteric
 There is one grand exception that I really enjoyed. Do you remember the Old Navy stores? Yeah,
 
 [03:01:00] Caller 19:  
-yeah.
+Yeah.
 
 [03:01:00] Art Bell:  
 That was incredible.
@@ -2768,7 +2768,7 @@ It sure was. I was wondering if anybody else has ever experienced it.
 Have you ever touched or walked into or
 
 [03:03:49] Caller 20 (Marlene):  
-no
+No
 
 [03:03:50] Art Bell:  
 been affected by this?
@@ -3008,7 +3008,7 @@ But yeah, but it's. I think it's like a year and a half to get to Mars.
 Right. Well, actually, it's interesting because one of the things they do is they use a tether, and once they're out of the Earth's atmosphere,
 
 [03:13:35] Art Bell:  
-you mean? You mean we tether? From all the way to Mars, and then whether we pull them back or something?
+You mean? You mean we tether? From all the way to Mars, and then whether we pull them back or something?
 
 [03:13:39] Caller 22 (Chris):  
 No, no, there's a tether on the tank, and once the tank is empty, they use the tether and start use the thrusters and cause like a centrifugal force. So there's equal to Mars's gravity on the on their ship for the trip while it's so it's spinning through space.
@@ -3134,7 +3134,7 @@ You agree with that?
 I think there is bad in all. We have the possibility of having good and bad. Whether they're basically all bad or all good, but I
 
 [03:17:34] Art Bell:  
-well, that's a healthy attitude. I just I've had it with people who think that they're going to be our saviors. going to come down here, and yeah, that's not me.
+Well, that's a healthy attitude. I just I've had it with people who think that they're going to be our saviors. going to come down here, and yeah, that's not me.
 
 [03:17:46] Caller 23:  
 No, I don't agree with that either. But I do believe in a bad, quote-unquote, race of species coming. That they are coming, and I think sometimes.

@@ -1745,7 +1745,7 @@ Right.
 Ah,
 
 [02:17:08] Caller 12:  
-or you can contact Cox Communication, Cox Cable here in Omaha.
+Or you can contact Cox Communication, Cox Cable here in Omaha.
 
 [02:17:12] Art Bell:  
 It's a it's a cable thing.
@@ -1763,7 +1763,7 @@ It's been on for at least three years here.
 Three years,
 
 [02:17:30] Caller 12:  
-at least three years.
+At least three years.
 
 [02:17:31] Art Bell:  
 Well, I've never heard of it.
@@ -2375,7 +2375,7 @@ Well, I'd mentioned two thousand years. That'd been accidental. Okay, but let's 
 I understand. In itself, I know, but I mean, the minute you finished that criticism, which I accept,
 
 [02:42:19] Caller 19 (Bill):  
-okay,
+Okay,
 
 [02:42:20] Art Bell:  
 you turned around and made your own prediction for the next 2,000 years.
@@ -2450,7 +2450,7 @@ Well, you don't. But what if Jesus had a genetic structure that was a little bit
 Yeah, I wouldn't like say no to testing on the DNA, but as to clone him,
 
 [02:44:01] Art Bell:  
-maybe, maybe here's something for you to think about. All right, maybe science and genetics would be the thing that would clone what was supposed to be Jesus, but surprise, surprise! Guess what we'd get instead? Somebody with the same powers of Jesus, except he'd be called the Antichrist.
+Maybe, maybe here's something for you to think about. All right, maybe science and genetics would be the thing that would clone what was supposed to be Jesus, but surprise, surprise! Guess what we'd get instead? Somebody with the same powers of Jesus, except he'd be called the Antichrist.
 
 [02:44:34] Art Bell:  
 Other words, maybe we usher in the Antichrist. That's worth thinking about. So is this whole show.
@@ -2999,7 +2999,7 @@ Yep, could be.
 I'm looking at it because I've seen some really gory stuff on the net that's real. And
 
 [03:07:36] Art Bell:  
-let's put it this way: let's put it this way. I hope it's made up.
+Let's put it this way: let's put it this way. I hope it's made up.
 
 [03:07:41] Caller 28:  
 Yeah. Yeah. I don't know what would do that.
@@ -3011,7 +3011,7 @@ I don't whatever it is. I don't want to know.
 Yeah, me too. The second thing is, if God comes back as a physical human,
 
 [03:07:53] Art Bell:  
-yes,
+Yes,
 
 [03:07:53] Caller 28:  
 don't you think it would make more sense to come back as like Asian since there's more of them?

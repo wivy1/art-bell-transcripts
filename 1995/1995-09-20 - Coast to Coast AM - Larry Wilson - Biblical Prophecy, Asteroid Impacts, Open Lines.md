@@ -1618,7 +1618,7 @@ Oh, great! I feel great. I enjoyed your show tonight. This is Rich calling from 
 Torrance,
 
 [02:14:03] Caller 16 (Rich):  
-yes, sir.
+Yes, sir.
 
 [02:14:04] Art Bell:  
 KMPCville.
@@ -1651,7 +1651,7 @@ Yeah, you know I understand that, but do you know? I you see, I live here near L
 But he didn't claim it. The illegally, if he would have claimed it,
 
 [02:15:03] Art Bell:  
-no. But he doesn't have to. What I'm saying is, if you're a high roller, Caesars and other casinos in Las Vegas do that all the time. It's not. It's just for people who are high rollers.
+No. But he doesn't have to. What I'm saying is, if you're a high roller, Caesars and other casinos in Las Vegas do that all the time. It's not. It's just for people who are high rollers.
 
 [02:15:15] Caller 16 (Rich):  
 But there's more to the story, just a little bit. "The file contains new details about the controversial inquiry, including disclosure that Williams allegedly asked an aide to obtain tickets to Universal Studios two days before he was sworn in. The same aide, Officer Jerry Hallinger, said that not only that he had obtained nearly two dozen complimentary admission tickets on that occasion, but also that he had called Universal Studios an average of about twice a year to obtain similar freebies for the chief and his family."
@@ -1672,7 +1672,7 @@ Yeah, Universal Studios.
 Studios, I'm sorry.
 
 [02:15:58] Caller 16 (Rich):  
-but he's you know soliciting free tickets. He had his aide, Officer Jerry Hallinger, you know, telling him to get these free tickets.
+But he's you know soliciting free tickets. He had his aide, Officer Jerry Hallinger, you know, telling him to get these free tickets.
 
 [02:16:03] Art Bell:  
 Well, all right. Well, okay, then, you know, but how many cops do you see go in and have free lunches, huh?

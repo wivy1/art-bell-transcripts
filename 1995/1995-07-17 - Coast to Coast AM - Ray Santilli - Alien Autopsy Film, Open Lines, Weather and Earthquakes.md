@@ -328,7 +328,7 @@ the reason is because that constitutes, Jerry, a personal attack.
 That's what I wanted to clarify. Where where does libel start and truth begin? And
 
 [00:38:46] Art Bell:  
-yes, when you can't when you mention depends on who it is when you call them something like that it constitutes what's called a personal attack, Jerry.
+Yes, when you can't when you mention depends on who it is when you call them something like that it constitutes what's called a personal attack, Jerry.
 
 [00:38:54] Caller 5 (Jerry):  
 What okay? What if we call the FDA chairman David Kessler a fascist tyrant? Does that qualify for a?
@@ -355,7 +355,7 @@ I called about what's happening on the 50th anniversary recognitions of what hap
 Yes,
 
 [00:39:32] Caller 5 (Jerry):  
-you know our two local papers, very liberal over the weekend, were discussing the explosion at the Trinity site in New Mexico and how horrible it was, and you know how it has changed our world for the worse, and didn't really give a two sided story, but they did bring up one one important point that I noticed, and that was that papers have now been released from the Japanese government that they were ready to kill the 150 thousand plus prisoners of war if we had had invaded Japan. In addition to the estimated two to three million casualties that would have been suffered by both sides, I think that alone warrants the dropping of the bomb.
+You know our two local papers, very liberal over the weekend, were discussing the explosion at the Trinity site in New Mexico and how horrible it was, and you know how it has changed our world for the worse, and didn't really give a two sided story, but they did bring up one one important point that I noticed, and that was that papers have now been released from the Japanese government that they were ready to kill the 150 thousand plus prisoners of war if we had had invaded Japan. In addition to the estimated two to three million casualties that would have been suffered by both sides, I think that alone warrants the dropping of the bomb.
 
 [00:40:09] Art Bell:  
 I'm a strong supporter of it today, always have been. I agree. There would have been hundreds of thousands of U.S. casualties. And Jerry, I'll tell you something. I think the psychology then is applicable today under certain conditions, and I'll talk about that after the top of the hour, Jerry. I've got to run. We have news. Thank you very much. That's Jerry in Minneapolis from KSTP. I can't believe we're going to have KSTP and WSTP. That's really pretty cool. Anyway,
@@ -382,7 +382,7 @@ That's correct.
 Now wait a minute. Where's this money going to? Funerals and air conditioners, or what? I thought that was used for maybe
 
 [00:44:04] Art Bell:  
-maybe yeah maybe for doing something about their power system. I really don't know. I do know though that this is strange weather.
+Maybe yeah maybe for doing something about their power system. I really don't know. I do know though that this is strange weather.
 
 [00:44:14] Caller 6 (Pete):  
 Yep. Now what about Barbara Feinstein? She won't let us have guns, but she'll let the Bosnians have guns, assault weapons. Is that it?
@@ -391,7 +391,7 @@ Yep. Now what about Barbara Feinstein? She won't let us have guns, but she'll le
 Well, sir, no. The Bosnians do not have weapons,
 
 [00:44:28] Caller 6 (Pete):  
-and Barbara wants to give them to them, right?
+And Barbara wants to give them to them, right?
 
 [00:44:30] Art Bell:  
 Yeah. Well, I don't know what she wants. I think we ought to arm them myself.
@@ -478,7 +478,7 @@ Yeah, it's You know, we're sitting here. We're sitting on the edge of possibly a
 Yeah,
 
 [00:52:08] Caller 8 (Bryce):  
-it's very frightening. You know, it seems like with all of our technology and stuff, and I wondered this during the Haiti thing.
+It's very frightening. You know, it seems like with all of our technology and stuff, and I wondered this during the Haiti thing.
 
 [00:52:14] Art Bell:  
 And let me add, just before you go on, as this is getting ready to manifest whatever it's going to manifest in Bosnia, however we're going to have to do it. Here we've got Boris Yeltsin probably dying. Now, they issued a photograph of Boris Yeltsin, which was obviously NBC proved it a fake, trying to show he was healthy. That almost surely means he's dying. So, with the Bosnian situation deteriorating, and our options getting narrow and very difficult, and Boris Yeltsin possibly dying, and the military taking over in Russia, boy, we've got a lot to think about. That's
@@ -890,10 +890,10 @@ Land,
 Dreamland,
 
 [01:08:04] Art Bell:  
-yeah,
+Yeah,
 
 [01:08:04] Caller 14 (Randy):  
-okay. You know, and you just talking about your sister who how she sleepwalk, you know, with this other caller.
+Okay. You know, and you just talking about your sister who how she sleepwalk, you know, with this other caller.
 
 [01:08:12] Art Bell:  
 Yes. Yes.
@@ -932,7 +932,7 @@ Well,
 I mean, I give my wife one flower. If I ordered the fresh flowers and she got that whole bundle,
 
 [01:08:55] Art Bell:  
-yeah,
+Yeah,
 
 [01:08:55] Caller 14 (Randy):  
 I would spend the next two weeks explaining what I didn't do wrong.
@@ -1004,7 +1004,7 @@ Are you sure that's not a convenient term that we adults use to explain things a
 It's very possible. Myself, I've had some instances that were really weird, and I've well, you know, even
 
 [01:11:59] Art Bell:  
-even even now, sir, occasionally something takes over. Just for a moment, flash.
+Even even now, sir, occasionally something takes over. Just for a moment, flash.
 
 [01:12:07] Caller 15:  
 Yeah.
@@ -1013,7 +1013,7 @@ Yeah.
 Well,
 
 [01:12:10] Caller 15:  
-my myself, I've had some strange occurrences, and I'm not gonna go out and say I'm a psychic or anything like that because I'm not. I've, you know, just you know, the regular occurrences like you're thinking about somebody and you reach over and pick up the phone to make a to call them or something, and they're calling you and it hasn't even rung.
+My myself, I've had some strange occurrences, and I'm not gonna go out and say I'm a psychic or anything like that because I'm not. I've, you know, just you know, the regular occurrences like you're thinking about somebody and you reach over and pick up the phone to make a to call them or something, and they're calling you and it hasn't even rung.
 
 [01:12:28] Art Bell:  
 Yes.
@@ -1109,7 +1109,7 @@ Yeah.
 Either they're on the one hand going to be friendly or they're going to regard us as. humans,
 
 [01:15:05] Caller 16 (Kevin):  
-there's there's friendly ones and there's distrusting mischievous ones, you know.
+There's there's friendly ones and there's distrusting mischievous ones, you know.
 
 [01:15:12] Art Bell:  
 Well, maybe they'll regard us as food. Nah. Yum yum yum. I'm not too worried about that, but you think you would not be a tasty morsel?
@@ -1121,7 +1121,7 @@ I don't think so. I've heard I've heard human flesh tastes sweet to those that h
 No. No, I've never I've never heard the word sweet used. Yeah,
 
 [01:15:38] Caller 16 (Kevin):  
-well,
+Well,
 
 [01:15:38] Art Bell:  
 and a lot of people I know I could just not imagine that to be true. All right, thank you very much for the call. West of the Rockies, you're on the air. Hi. Hi, this is Clifford. hello, Clifford. Where are you?
@@ -1157,7 +1157,7 @@ Yeah, it's been shaking a little bit.
 I've been getting a lot of reports. Yeah,
 
 [01:16:32] Caller 17 (Clifford):  
-what are you on the GSA news group or something?
+What are you on the GSA news group or something?
 
 [01:16:37] Art Bell:  
 Yes, for one, I get daily earthquake reports. Yes.
@@ -2432,10 +2432,10 @@ Twenty-eighth of August.
 Yeah,
 
 [02:23:44] Art Bell:  
-and so it'll be simultaneous everywhere?
+And so it'll be simultaneous everywhere?
 
 [02:23:47] Ray Santilli:  
-more or less. Yeah, I mean there are various changes in the individual territories, but the footage will be shown more or less at the same time.
+More or less. Yeah, I mean there are various changes in the individual territories, but the footage will be shown more or less at the same time.
 
 [02:23:56] Art Bell:  
 Okay, it's my understanding that you have promised the camera person, the person who took this, uh, film, anonymity. Is that correct?

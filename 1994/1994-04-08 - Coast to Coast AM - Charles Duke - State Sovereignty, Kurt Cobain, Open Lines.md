@@ -771,7 +771,7 @@ No, you're not rambling at all. In fact, you bring up a very legitimate point. I
 Yes.
 
 [01:13:22] Charles Duke:  
-And you know, you this is a game of high stakes. I don't want to minimize that at all. It's very high stakes. what I would propose is that the power of the courts is also defined by the Constitution, and you may simply ignore their rulings. I know that comes as it sort of rocks the mind a little bit that you really don't have to listen to them, but you can let them sit there and rant and rave and you know stamp their feet and hold their breath until they turn red in the face, and you know it really doesn't matter. You're a sovereign state; you don't have to listen to the feds. Do that, my opinion,
+And you know, you this is a game of high stakes. I don't want to minimize that at all. It's very high stakes. What I would propose is that the power of the courts is also defined by the Constitution, and you may simply ignore their rulings. I know that comes as it sort of rocks the mind a little bit that you really don't have to listen to them, but you can let them sit there and rant and rave and you know stamp their feet and hold their breath until they turn red in the face, and you know it really doesn't matter. You're a sovereign state; you don't have to listen to the feds. Do that, my opinion,
 
 [01:14:08] Caller 7:  
 And and I hope you're right, but I'm old enough to remember the the Little Rock, Arkansas, as a matter of fact, and the schoolhouse door, now the motives were were in my mind very evil and unfortunately really tarnished states' rights and the image of states' rights. But for
@@ -1252,7 +1252,7 @@ Okay, I'm back on the line.
 Yes. Go ahead.
 
 [01:42:41] Caller 15:  
-Okay. Thanks. I'm calling from Sacramento. I'm a law student. and I've been listening with a lot of interest to what the representative from Colorado has been saying. The state representative, Mr. Duke, right? Is that right? Okay.
+Okay. Thanks. I'm calling from Sacramento. I'm a law student. And I've been listening with a lot of interest to what the representative from Colorado has been saying. The state representative, Mr. Duke, right? Is that right? Okay.
 
 Well, I was thinking. You know, I think that what you're saying is very interesting. I think that that it's very positive in the sense that we've all we've all got to get back to local power as opposed to being reliant too heavily on federal power. You know, for providing for us. I mean, we need we need we need to be more responsible for ourselves, so to speak. Right.
 
@@ -1531,7 +1531,7 @@ Specifically, I would assume he means specifically enumerated.
 That's correct.
 
 [02:01:08] Charles Duke:  
-I use the word enumerated because I was told that that word was sufficient. When you say it is enumerated, it means there is a finite list. There is not this other list that people tend to want to place in there, and I was told that the word enumerated was sufficient to cover that. but I'll certainly take your caution under advisement, and I'll ask again: Do we need to add that word? I presume that that's you're talking about the powers granted to the federal government, and I would assume that that's the powers you're talking about. And I was told enumerated took care of that, but I'll have them consider it again.
+I use the word enumerated because I was told that that word was sufficient. When you say it is enumerated, it means there is a finite list. There is not this other list that people tend to want to place in there, and I was told that the word enumerated was sufficient to cover that. But I'll certainly take your caution under advisement, and I'll ask again: Do we need to add that word? I presume that that's you're talking about the powers granted to the federal government, and I would assume that that's the powers you're talking about. And I was told enumerated took care of that, but I'll have them consider it again.
 
 [02:01:49] Art Bell:  
 Representative Duke in Colorado, with his, in my opinion, neck out a mile, but doing a very, a very brave and patriotic thing, and obviously a lot of people are very much behind him. Let's squeeze in a couple of more calls if we can on our toll-free line. You're on the air with Representative Duke. Hello. Hello there. No, you're not. Make that the first-time caller line. Then you're on the air with Representative Duke. Hello.
@@ -3195,7 +3195,7 @@ This is this is basically what's happening. It just hasn't changed. You see, I d
 Now, if we allow this to happen, as I mentioned, I don't know. No one would hear this. The Serbs are connected to Syria, which is connected to a whole military a military regime.
 
 [03:18:37] Art Bell:  
-All right, sir. We've got to hold it there. We're out of time. But listen to me. I. It's not that people don't care, and I think it's in a lot of ways wrong for you to make that accusation. people do care. People care about strife and hunger, and war around the world where it's occurring. I think it's just that a lot of Americans feel that it is not our position, as in ordering our youth, our young people, to shed their blood for somebody else's civil war, and that's exactly what it is-somebody else's civil war.
+All right, sir. We've got to hold it there. We're out of time. But listen to me. I. It's not that people don't care, and I think it's in a lot of ways wrong for you to make that accusation. People do care. People care about strife and hunger, and war around the world where it's occurring. I think it's just that a lot of Americans feel that it is not our position, as in ordering our youth, our young people, to shed their blood for somebody else's civil war, and that's exactly what it is-somebody else's civil war.
 
 I'm not even sure that the intervention in Sarajevo was proper, and what's going on in Gorazde right now and some other areas is awful. It's terrible. I admit that, but at the end of the day, after I've sat down and I've thought about it very carefully, it's not worth sending our young people to die for, and I have not yet heard you ever make that case.
 

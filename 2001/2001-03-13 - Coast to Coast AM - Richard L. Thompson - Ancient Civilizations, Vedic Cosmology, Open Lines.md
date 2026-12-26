@@ -340,7 +340,7 @@ Yeah, well, what the scholarly assessment of this is that what was happening, th
 Right,
 
 [00:34:41] Richard L. Thompson:  
-and that's how they arrived at the date. Well, the interesting thing about that story is that if you use the parameters that we have historically for how long it takes a planet to go around once in its orbit, you do find an alignment at that date. In fact, you find an exact alignment. Ah, but how did that come about? The parameters, of course, had errors in them. That is, we're talking about the parameters that they used back around 2,000 years ago, roughly speaking.
+And that's how they arrived at the date. Well, the interesting thing about that story is that if you use the parameters that we have historically for how long it takes a planet to go around once in its orbit, you do find an alignment at that date. In fact, you find an exact alignment. Ah, but how did that come about? The parameters, of course, had errors in them. That is, we're talking about the parameters that they used back around 2,000 years ago, roughly speaking.
 
 [00:35:20] Art Bell:  
 Sure, sure, sure.
@@ -460,7 +460,7 @@ Now another way, like you mentioned, is the ancient astronaut theory, which in v
 Right,
 
 [00:48:09] Richard L. Thompson:  
-or you can shift it towards the more spiritual side, and say, well, there could be a higher civilization of some kind on a spiritual level.
+Or you can shift it towards the more spiritual side, and say, well, there could be a higher civilization of some kind on a spiritual level.
 
 [00:48:22] Art Bell:  
 Either way, they either had to figure it out on their own, and absent the evidence of the hardware that would have allowed that, doesn't that make it more likely the intervention scenario, whether it be spiritual or extraterrestrial?
@@ -1393,7 +1393,7 @@ And he went to great efforts to translate them correctly, and he had to look up 
 Yes,
 
 [02:01:48] Richard L. Thompson:  
-and in fact, alloys were produced that corresponded to the descriptions in the text, and not only that, they had unique properties, and in fact, he was trying to get patents for them. I'll just mention one of the properties. There's one alloy, which was used to make the vimana invisible.
+And in fact, alloys were produced that corresponded to the descriptions in the text, and not only that, they had unique properties, and in fact, he was trying to get patents for them. I'll just mention one of the properties. There's one alloy, which was used to make the vimana invisible.
 
 [02:02:10] Art Bell:  
 Invisible.
@@ -2171,7 +2171,7 @@ Well, I'll send you an email.
 All right,
 
 [02:39:09] Caller 16:  
-and I'll attach the file.
+And I'll attach the file.
 
 [02:39:10] Art Bell:  
 All right, please do. Thank you. Yes, electronic voice phenomena is what that man is talking about. And I don't think I'd like that. If I set a recorder going with an empty tape, that's one of the criteria. And you just record. Now, my guests took this to a cemetery and would frequently get incredible things on tape. But to imagine putting it at your bedside, to hear yourself getting restless and beginning to make some sounds, and then to hear screams that came not from you, but from the other side. I don't know about that one.

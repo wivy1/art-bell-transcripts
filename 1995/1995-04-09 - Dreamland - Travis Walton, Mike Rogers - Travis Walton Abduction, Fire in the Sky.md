@@ -1633,7 +1633,7 @@ Yeah.
 Could you ask Travis to describe, in as much detail as possible, any controls or buttons that you tried to push?
 
 [01:22:59] Travis Walton:  
-Well, there were colored buttons arranged in rows. There was a screen. Some of the buttons didn't seem to do anything that I could tell. some of them made these little lines move on the screen. They were just little black lines with little segments on them. There weren't like numbers.
+Well, there were colored buttons arranged in rows. There was a screen. Some of the buttons didn't seem to do anything that I could tell. Some of them made these little lines move on the screen. They were just little black lines with little segments on them. There weren't like numbers.
 
 [01:23:19] Art Bell:  
 So you had a like a control panel with a monitor or something in the room.
@@ -1729,7 +1729,7 @@ Well, you mean people asking them?
 Sure.
 
 [01:26:53] Travis Walton:  
-Yeah. and they don't know too much. You know, when they ask me questions, I tell them. But it's nothing that I made a point of trying to, you know, and keep, you know, make them fully informed about. So a lot of the questions that they answer out there are just that they don't know.
+Yeah. And they don't know too much. You know, when they ask me questions, I tell them. But it's nothing that I made a point of trying to, you know, and keep, you know, make them fully informed about. So a lot of the questions that they answer out there are just that they don't know.
 
 [01:27:17] Art Bell:  
 I'm curious, Travis. Now that all this time has passed, if you were to encounter another craft, would your inclination be to go stand under it or run like hell?

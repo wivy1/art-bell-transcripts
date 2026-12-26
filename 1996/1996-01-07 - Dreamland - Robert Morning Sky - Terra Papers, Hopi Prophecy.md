@@ -96,7 +96,7 @@ Yeah, the tail was curled up underneath it, and it was lying on it. And that's y
 Almost as if the cow was set down in the air onto the ground at the rear and on the tail, and then the rest of the body laid down.
 
 [00:09:34] Tim Howard (recording):  
-I could go for something like that. I could believe that. And I another thing is there's no sign of any struggle around the cow. I mean, you know, cows don't die easy, even if they're sick. they froth and kick around, and but there's no sign of nothing with this one. It's just laying there with its head downhill, and that's not very, you know, to me that's not very likely either.
+I could go for something like that. I could believe that. And I another thing is there's no sign of any struggle around the cow. I mean, you know, cows don't die easy, even if they're sick. They froth and kick around, and but there's no sign of nothing with this one. It's just laying there with its head downhill, and that's not very, you know, to me that's not very likely either.
 
 [00:09:56] Linda Moulton Howe (recording):  
 Right.
@@ -206,7 +206,7 @@ Oh, it's going to be an interesting year.
 I feel it too.
 
 [00:16:17] Art Bell:  
-Ah, very exciting. yes, you can feel it, Linda. We'll look forward to hearing from you, next week, if that is your phone lines are up and your home is not buried.
+Ah, very exciting. Yes, you can feel it, Linda. We'll look forward to hearing from you, next week, if that is your phone lines are up and your home is not buried.
 
 [00:16:30] Linda Moulton Howe:  
 Yeah, the blizzard of '96 begins. But one way or the other, I would get in to report because there is so much coming from so many directions, and I have a lot of different interesting stories lined up for the next few weeks.

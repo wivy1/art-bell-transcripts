@@ -73,7 +73,7 @@ All right, well listen, thank you.
 Thank you, and somebody took my name. I was going to tell you to call him Cosmo. I think that's perfect.
 
 [00:25:44] Art Bell:  
-Cosmo. All right, thank you. It's so sixtyish though. but yeah, it is certainly cosmic. Cosmic. Hey Art, with tensions rising steadily every day with China, where is this country's civil defense? You know the civil defense we used to have. It has been at least 10 years since I've been a designated. I've seen any sort of designated fallout shelter. It's true, huh? If the country at this time is that ill-equipped to deal with this kind of national emergency, even if the country doesn't take a direct nuclear strike, dozens of nuclear warheads detonated surely could spread radiation over the jet stream. You know that's true. When was the last time anybody saw a designated shelter? Maybe they're just politically incorrect. West of the Rockies, you're on the air. Hi.
+Cosmo. All right, thank you. It's so sixtyish though. But yeah, it is certainly cosmic. Cosmic. Hey Art, with tensions rising steadily every day with China, where is this country's civil defense? You know the civil defense we used to have. It has been at least 10 years since I've been a designated. I've seen any sort of designated fallout shelter. It's true, huh? If the country at this time is that ill-equipped to deal with this kind of national emergency, even if the country doesn't take a direct nuclear strike, dozens of nuclear warheads detonated surely could spread radiation over the jet stream. You know that's true. When was the last time anybody saw a designated shelter? Maybe they're just politically incorrect. West of the Rockies, you're on the air. Hi.
 
 [00:26:48] Caller 2:  
 How are you, sir?
@@ -307,7 +307,7 @@ Yeah, I just I just called tonight to say something interesting to you. What I t
 Sure.
 
 [00:38:45] Caller 7 (Linda):  
-I really am hungry for news, and I've been someone who's always watched all the news and CNN and all you know anything I can watch. But the regular news, like on the broadcast stations on TV, is so bad now. and I can tune you in and find out things that they don't even say. So I have this theory that that everyone, one of the reasons people listen so much and you hear them, you know, on your show so much is that everyone's really hungry for news.
+I really am hungry for news, and I've been someone who's always watched all the news and CNN and all you know anything I can watch. But the regular news, like on the broadcast stations on TV, is so bad now. And I can tune you in and find out things that they don't even say. So I have this theory that that everyone, one of the reasons people listen so much and you hear them, you know, on your show so much is that everyone's really hungry for news.
 
 [00:39:14] Art Bell:  
 Yes.
@@ -1354,7 +1354,7 @@ And I'm not sure if you're familiar with that book.
 Ah, I have heard about it. Yes.
 
 [01:33:30] Caller 23 (Janice):  
-Well, it has a picture that was taken by an astronomer who was using 35 millimeter motion picture film, and he saw what appears to be a white cross on the Terminator somewhere near Fra Mauro. and I thought that since this was supposedly a mountain ridge, but no one can understand geophysically how they could be perpendicular lines.
+Well, it has a picture that was taken by an astronomer who was using 35 millimeter motion picture film, and he saw what appears to be a white cross on the Terminator somewhere near Fra Mauro. And I thought that since this was supposedly a mountain ridge, but no one can understand geophysically how they could be perpendicular lines.
 
 [01:33:56] Art Bell:  
 Right.
@@ -1606,7 +1606,7 @@ Now, if you want to get a copy of that program, you know you can do it.
 Art, thank you very much. I enjoy your show and keep doing what you're doing.
 
 [01:44:27] Art Bell:  
-Thank you, my friend. Take care. Dear Art, if Mister Eaton, he's the CEO who spoke out of Chrysler, wants better public relations, perhaps some of the CEOs would be better off not taking their million dollar bonuses while they lay off workers or move their plants for cheap labor. I certainly do not begrudge anyone being rich. However, if we really worship the bottom line only, this country will never be the same. Why? I think this is hogwash. I don't think the Bible is challenged. If we find out there have been other civilizations before, the Bible does not say the creation story applies to our present-day civilization. That has just been our egotistical assumption. Well, I agree, perhaps with the second, although I'm no, I don't really. And the first, I definitely disagree with. Look, corporate America definitely has a PR problem. But what people don't seem to understand is, when these companies lay people off, it's because they are becoming leaner, meaner, readjusting, playing in the market the way you've got to play to win. and when the bottom line is good for corporations, ultimately it will mean jobs, American jobs. So, I know that it's hard to see, and it's a very easy populist shot to take to criticize corporate America. As a matter of fact, I really got to dig out what Eaton said because I thought it was right on. I really did think it was right on, and I'm never going to be able to dig it out unless I've got more time. Because by now I've got everything scattered six ways from Sunday. First time caller line, you're on the air. Hi.
+Thank you, my friend. Take care. Dear Art, if Mister Eaton, he's the CEO who spoke out of Chrysler, wants better public relations, perhaps some of the CEOs would be better off not taking their million dollar bonuses while they lay off workers or move their plants for cheap labor. I certainly do not begrudge anyone being rich. However, if we really worship the bottom line only, this country will never be the same. Why? I think this is hogwash. I don't think the Bible is challenged. If we find out there have been other civilizations before, the Bible does not say the creation story applies to our present-day civilization. That has just been our egotistical assumption. Well, I agree, perhaps with the second, although I'm no, I don't really. And the first, I definitely disagree with. Look, corporate America definitely has a PR problem. But what people don't seem to understand is, when these companies lay people off, it's because they are becoming leaner, meaner, readjusting, playing in the market the way you've got to play to win. And when the bottom line is good for corporations, ultimately it will mean jobs, American jobs. So, I know that it's hard to see, and it's a very easy populist shot to take to criticize corporate America. As a matter of fact, I really got to dig out what Eaton said because I thought it was right on. I really did think it was right on, and I'm never going to be able to dig it out unless I've got more time. Because by now I've got everything scattered six ways from Sunday. First time caller line, you're on the air. Hi.
 
 [01:46:22] Caller 27:  
 Howdy. I got two suggestions.
@@ -1827,7 +1827,7 @@ Yeah.
 Okay. That's what I was kind of debating on throwing around. I know that I'm going to. I'm weighing towards the Republican side, but I just don't know quite about Dole yet. You know, I haven't heard enough on him other than what he's done in the Senate and stuff like that.
 
 [01:55:43] Art Bell:  
-So, well, that makes two of us. The campaign will tell us. Now, here's another very good question for you. I believe Bob Dole avoided debates toward the latter part of the primaries for many good reasons. One, he did not need to debate. People were generally afraid of Pat Buchanan. The others were beginning to stumble, and his numbers continually were growing. he was really the beneficiary, in my opinion, of the fact that people were afraid of Pat Buchanan. So he's going to be the nominee.
+So, well, that makes two of us. The campaign will tell us. Now, here's another very good question for you. I believe Bob Dole avoided debates toward the latter part of the primaries for many good reasons. One, he did not need to debate. People were generally afraid of Pat Buchanan. The others were beginning to stumble, and his numbers continually were growing. He was really the beneficiary, in my opinion, of the fact that people were afraid of Pat Buchanan. So he's going to be the nominee.
 
 [01:56:29] Caller 30:  
 He's definitely going to be the nominee.

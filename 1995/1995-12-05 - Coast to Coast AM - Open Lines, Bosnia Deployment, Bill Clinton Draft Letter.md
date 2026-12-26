@@ -253,7 +253,7 @@ Oh, I'm sorry. I didn't know. I thought you were like holding me for a second.
 Michael, we don't have a screener. When you hear my voice, you're on the air. That's it. Yeah,
 
 [00:34:54] Caller 4 (Michael):  
-I should have known that. I should have known that. Art, it's a there's like a whole lot of things going on all over the place. I understand that. it it really hits me every day, and that and I see it in people's lives. You know, it's like I see it in the way people live their lives. You know.
+I should have known that. I should have known that. Art, it's a there's like a whole lot of things going on all over the place. I understand that. It it really hits me every day, and that and I see it in people's lives. You know, it's like I see it in the way people live their lives. You know.
 
 [00:35:14] Art Bell:  
 What like what? I mean, what are you talking about exactly?
@@ -1158,7 +1158,7 @@ Okay, I'm going to have to ask you to speak up, good and loud. You're very weak 
 Okay, okay.
 
 [01:33:58] Art Bell:  
-All right, that's better. Do I think he lost his soul? yes, in a way, I think that when and and you could tell by the letter that early on he had purity political aspirations, and I think that in a way, when you make a decision that you're going to go into politics, you do in a way sign your soul over. Bill Clinton is the consummate politician. I call him the monster from the id, we created him. He is our creation, you know. I mean, we wanted a man who would tell us what we want to hear, and we found him.
+All right, that's better. Do I think he lost his soul? Yes, in a way, I think that when and and you could tell by the letter that early on he had purity political aspirations, and I think that in a way, when you make a decision that you're going to go into politics, you do in a way sign your soul over. Bill Clinton is the consummate politician. I call him the monster from the id, we created him. He is our creation, you know. I mean, we wanted a man who would tell us what we want to hear, and we found him.
 
 [01:34:39] Caller 18:  
 That's
@@ -1560,7 +1560,7 @@ Well, yeah, definitely. But basically, the question is: is don't you think there
 Tims.
 
 [01:49:37] Caller 23:  
-Yes, she has a very, very good stance on things. I like, I like the attitude she has. You know, where religions are a lot like the color of skin. You know, if we're not going to get past them, you know, we're pretty much doomed. we kind of got to see things from a central point.
+Yes, she has a very, very good stance on things. I like, I like the attitude she has. You know, where religions are a lot like the color of skin. You know, if we're not going to get past them, you know, we're pretty much doomed. We kind of got to see things from a central point.
 
 [01:49:54] Art Bell:  
 Well, then we're doomed. So yeah, that's where. Look, sir, I've got to run. That's where Maura and I differed. She looks at the half-full glass of water, and in this regard, I look at the half-empty glass of water. I'm afraid that my half-empty glass is the pragmatic glass. And I, as you know, I think the little cockpit point of no return light went on some time ago. Just what I think. We have got in January an issue of the newsletter that is devoted entirely to the quickening. Or you ought to see the cover; it's really cool. In February, one of the articles is going to be on nanotechnology. Now, what is today's date? Let me see. Supposed to be on my log. Yep, today is the fifth. In five days, one, two, three, four, five, the price of our newsletter goes up. So, and it goes up $10. to $39.95. It is now $29.95 a year. You can now order up to three years at $29.95. In 10 days, that's all over. So, a word to the wise: I keep telling you, order the newsletter now or renew. You can do that now at the present rate, or it's going to go up. It's all there is to it. So, there you are. I mean, it's like do or die. First-time caller line, you're on the air.
@@ -2214,7 +2214,7 @@ It makes you reflective, doesn't it?
 Yes, it does.
 
 [02:16:03] Art Bell:  
-Thanks, Dave. in other words, in other words, that's animation of the dead. That's coming to life from death. Three and a quarter hours, folks. That's coming to life from death. Now it's gonna. It takes a while to sink in. You know the importance of this story. It's so outlandish that I think a lot of people simply don't believe it. You know, they will attribute it to anything but a miracle. They will attribute it to doctors who did not read weak but still remaining life signs or something or another. But that's bolderdash. These were top notch physicians. There was no mistake made. This child was without life, and then life came. Now, you let that one roll around in the noggin for a while. East of the Rockies, you're on there.
+Thanks, Dave. In other words, in other words, that's animation of the dead. That's coming to life from death. Three and a quarter hours, folks. That's coming to life from death. Now it's gonna. It takes a while to sink in. You know the importance of this story. It's so outlandish that I think a lot of people simply don't believe it. You know, they will attribute it to anything but a miracle. They will attribute it to doctors who did not read weak but still remaining life signs or something or another. But that's bolderdash. These were top notch physicians. There was no mistake made. This child was without life, and then life came. Now, you let that one roll around in the noggin for a while. East of the Rockies, you're on there.
 
 [02:17:11] Caller 31 (James):  
 Art, this is James in Oklahoma City. Have you heard about the discovery of the dwarf star, the

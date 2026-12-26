@@ -1262,7 +1262,7 @@ Hi, Art.
 Hi.
 
 [01:06:01] Caller 15:  
-To finish where we were, the concepts of monsters and and things are emotional concepts. It's not what it actually looks like. It's what you associate with it. for me in particular, it's the sense of falling. If I were to run from a monster in a dream, it would be I'm running from the monster, but I'm scared to death. I'm going to fall. And most of the things that kids associate with monsters are things that are in fact associated, and not the look. It's the sound of Godzilla. It's the person who grabs you from behind. Crunch, crunch. Right. The jaws music, those kind of things. So the the emotions attached to something that you would see, simply are attached to a specific time or place or event.
+To finish where we were, the concepts of monsters and and things are emotional concepts. It's not what it actually looks like. It's what you associate with it. For me in particular, it's the sense of falling. If I were to run from a monster in a dream, it would be I'm running from the monster, but I'm scared to death. I'm going to fall. And most of the things that kids associate with monsters are things that are in fact associated, and not the look. It's the sound of Godzilla. It's the person who grabs you from behind. Crunch, crunch. Right. The jaws music, those kind of things. So the the emotions attached to something that you would see, simply are attached to a specific time or place or event.
 
 [01:06:51] Art Bell:  
 All right, I think I've got it, and we'll get-I'm sure-additional confirmation of that. But I really want to thank you.
@@ -2334,7 +2334,7 @@ Thank you.
 Bye. There you go, folks. There's one who hit it. There's one back in Erie, Pennsylvania. Long shot, too. West of the Rockies, you're on the air. Hello.
 
 [01:51:36] Caller 36:  
-Yeah, I'm going to turn my radio off here. All right. well, first of all, happy birthday to you.
+Yeah, I'm going to turn my radio off here. All right. Well, first of all, happy birthday to you.
 
 [01:51:41] Art Bell:  
 Thank you.
@@ -2506,7 +2506,7 @@ I won't. And he had that one Japanese fellow on there, and I came in on just par
 [01:58:32] Art Bell:  
 Well, Japanese fellow, not Norio Hayakawa. Yeah, I think it was him. All right, well, yes, that was the Gordon Cooper thing. No, Dannion Brinkley told us about that, so I'm not sure what you're talking about. But anyway, oh, on Fox, not on UPN. So now I'm really not sure. I appreciate your call, though, sir. I've had so many guests, so many appearances, so many references to TV shows that I guess I don't know anymore. They say Mount Vesuvius is getting ready to go. There is now a plan, scientists plan, to detonate high explosives on Mount Vesuvius. Can you imagine that? I mean, you think about that a little bit. Of all the cool or uncool plans anybody could have, packing Mount Vesuvius with high explosives seems like a really poor idea. There's about, well, there's about 600,000 people now, at least half million, under Mount Vesuvius. And if they cause this thing to go, what are they going to say?
 
-I mean, what could you say to a half million lavid people? is that is there such a word? Lovid. Wildcard line, you're on the air.
+I mean, what could you say to a half million lavid people? Is that is there such a word? Lovid. Wildcard line, you're on the air.
 
 [01:59:48] Caller 39 (Dan):  
 Hi, Art Dan in the Utah district.
@@ -2700,7 +2700,7 @@ Well, maybe you should get some. Run those suckers right up to the limit, you kn
 Yeah. Well, I I'm I'm 20 now, so I'm just going to start working on building my future life. And I guess if stuff comes, I'll have to either move to Switzerland, Switzerland, or find a nice island.
 
 [02:06:18] Art Bell:  
-I'm going to tell you a true story. We played a what if one night long ago about what if asteroid was going to hit the U.S. in six months, or hit-I'm sorry-the world really, and destroy the world, the KT event for human beings. what would credit card companies do? And you know, we actually got an answer. I'm serious. In other words, everybody obviously, if they could, would go out and party hardy for the last six months, run their credit cards right up to the hill. And so, some lady waited until the next day and called-I forget-MasterCard or Visa, one of them-and asked them that question: What would your company do? And they answered. They said, Well, actually, we have thought about that, and we would allow people to go ahead and charge right up to their limit.
+I'm going to tell you a true story. We played a what if one night long ago about what if asteroid was going to hit the U.S. in six months, or hit-I'm sorry-the world really, and destroy the world, the KT event for human beings. What would credit card companies do? And you know, we actually got an answer. I'm serious. In other words, everybody obviously, if they could, would go out and party hardy for the last six months, run their credit cards right up to the hill. And so, some lady waited until the next day and called-I forget-MasterCard or Visa, one of them-and asked them that question: What would your company do? And they answered. They said, Well, actually, we have thought about that, and we would allow people to go ahead and charge right up to their limit.
 
 [02:07:09] Caller 41 (Joe):  
 Well, I don't see why it would matter. I mean, it's going to end anyways. Let them have fun.
@@ -2778,7 +2778,7 @@ No. Please don't. Just tell me why.
 Well, the first time in a couple of centuries, they don't say why, but they do have. This is from the Space Environmental Laboratory.
 
 [02:09:25] Art Bell:  
-Probably the old jet stream coming down to the deck. All right, listen. we're running out of time anyway. I'm going to the news here. It's on
+Probably the old jet stream coming down to the deck. All right, listen. We're running out of time anyway. I'm going to the news here. It's on
 
 [02:09:31] Caller 42 (Terry):  
 The World Wide Web. If you want to put me on hold, I can give you the information.
@@ -2799,7 +2799,7 @@ It's just the aurora borealis. They say it can be
 Maybe. No, no, no. The object. The remote viewing we're doing here.
 
 [02:09:45] Caller 42 (Terry):  
-Oh. a beach ball.
+Oh. A beach ball.
 
 [02:09:47] Art Bell:  
 Wrong. Bonk. Thank you, and I'll take that W W address from you in a moment. World Wide Web address. We'll be right back.
@@ -3496,7 +3496,7 @@ Yeah, Art, can you tell me how to get you? And
 I can't really hear you. Oh,
 
 [02:34:34] Caller 110 (Lee):  
-Sorry. this is Lee in San Antonio. Yes. I want to ask you, how do I get you after WOAI goes off in San Antonio?
+Sorry. This is Lee in San Antonio. Yes. I want to ask you, how do I get you after WOAI goes off in San Antonio?
 
 [02:34:40] Art Bell:  
 Well, on the internet, pretty much that's your only shot down there, as far as I know. I know we go off at 2 a.m. Pacific, so the internet has real audio if you've got a computer west of the Rockies. You're on the air.
@@ -3652,7 +3652,7 @@ Many happy returns of the day to you.
 Thank you.
 
 [02:37:45] Caller 123 (Pat):  
-Two comments. Since cigarettes are illegal to be smoked in a grocery store, why in the world are they allowed to sell something that's illegal to use on their premise? and the smoking law was defeated twice. The anti-smoking in California on the ballot, and they turned around and made it city city ordinances.
+Two comments. Since cigarettes are illegal to be smoked in a grocery store, why in the world are they allowed to sell something that's illegal to use on their premise? And the smoking law was defeated twice. The anti-smoking in California on the ballot, and they turned around and made it city city ordinances.
 
 [02:38:07] Art Bell:  
 All right, we've got to hold it there. There's also somebody who just said cigarettes are the only product that, if used exactly as instructed, will be sure to kill you. East of the Rockies, you're on the air.
@@ -4183,7 +4183,7 @@ Maybe it is. Maybe we could figure their age from that. Wild card line, you're o
 Happy birthday, Art.
 
 [02:50:20] Art Bell:  
-Thank you. West of the Rockies, you're on the air. Well, he would have been on the air. There's some weird noise there. East. Oh, we've still got it. Oh, we've still got it. Uh-oh. I guess I better use it over here. let's see. First time caller line. You're on the air.
+Thank you. West of the Rockies, you're on the air. Well, he would have been on the air. There's some weird noise there. East. Oh, we've still got it. Oh, we've still got it. Uh-oh. I guess I better use it over here. Let's see. First time caller line. You're on the air.
 
 [02:50:34] Caller 172:  
 I support an initiative to put 100,000 more guns on the street.
@@ -4714,7 +4714,7 @@ Well, that's what I said. In that case, if that's what you're hoping for, then y
 Yeah, and he'll come right back and win. But let me tell you something. D’Amato is in big trouble because
 
 [03:05:34] Art Bell:  
-no, he's not.
+No, he's not.
 
 [03:05:35] Dr. Democrat:  
 Yeah. On January 26, Hillary testified at the grand jury. When she came out of that meeting, the media asked her, " Would she be willing to testify in front of a D’Amato's committee?" She said, " Yes." She's waiting for an invitation.
@@ -5005,7 +5005,7 @@ Well, I made a good guess then.
 Ah, not the angels, though. But
 
 [03:14:29] Art Bell:  
-no, I said Holy Spirit about five minutes ago.
+No, I said Holy Spirit about five minutes ago.
 
 [03:14:32] Caller 198:  
 Oh, did you? Oh, I didn't hear.
@@ -5107,7 +5107,7 @@ Okay, now we got that answer.
 Okay,
 
 [03:16:48] Art Bell:  
-all right, very well. Thank you very much. Take care, and yes, I think that is Zianta, West of the Rockies. You're on the air,
+All right, very well. Thank you very much. Take care, and yes, I think that is Zianta, West of the Rockies. You're on the air,
 
 [03:16:57] Caller 201 (Mitch):  
 King Arthur.
@@ -5191,7 +5191,7 @@ They understand it.
 I see. Well, I don't. I don't know you as well as they do, obviously. But wow, okay,
 
 [03:18:30] Art Bell:  
-nowhere near as well. Well,
+Nowhere near as well. Well,
 
 [03:18:33] Caller 201 (Mitch):  
 when it comes to demonology and Lucifer and his playmates. I don't know. I just got the impression from you know just general comments you make, not joking or anything like that. That you know you really didn't take that part of the scriptures that seriously.
@@ -5230,7 +5230,7 @@ Yes, Chris.
 You asked what Slick Willie's going to do. Well, he'll call a news conference and he'll have his saxophone with him. He'll play a few bars and then he'll pull a Henny Youngman and say, " Take my wife, please."
 
 [03:19:31] Art Bell:  
-yeah. Well, you may that may not be such a joke. Time it's all over.
+Yeah. Well, you may that may not be such a joke. Time it's all over.
 
 [03:19:37] Caller 202 (Chris):  
 True.
@@ -5257,7 +5257,7 @@ Those sound like turtle beans. They're good with the rice.
 Well,
 
 [03:20:37] Caller 203 (Burl):  
-you know, I went over to the store the other day to buy some chicken.
+You know, I went over to the store the other day to buy some chicken.
 
 [03:20:40] Art Bell:  
 Yes.
@@ -5311,7 +5311,7 @@ Yeah, Art. Happy birthday! Hey, look at Glen Canyon water release. That was sixt
 Well, the banks of the river are now nurtured once again. So
 
 [03:22:41] Caller 204:  
-yeah, at six point seven billion plus the other costs, Art, that's maybe ten billion.
+Yeah, at six point seven billion plus the other costs, Art, that's maybe ten billion.
 
 [03:22:46] Art Bell:  
 Yeah, maybe they

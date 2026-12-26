@@ -61,13 +61,13 @@ Yeah, well.
 You mean
 
 [00:13:28] Caller 1 (Christian):  
-sorry, I'm French Canadian, so.
+Sorry, I'm French Canadian, so.
 
 [00:13:31] Art Bell:  
 Well,
 
 [00:13:31] Caller 1 (Christian):  
-okay. When they mine, sometimes they'll take a carrot out. That's how they call it.
+Okay. When they mine, sometimes they'll take a carrot out. That's how they call it.
 
 [00:13:35] Art Bell:  
 Oh, okay. A sample, a core sample.
@@ -88,7 +88,7 @@ Right.
 And they were stating that it's funny how they don't know why, but in the past 15,000 years,
 
 [00:13:49] Art Bell:  
-yes,
+Yes,
 
 [00:13:49] Caller 1 (Christian):  
 the climate has been pretty mellow, especially in the past 150 years, where they have no clue. So it's funny that now it's starting to turn because they were saying that climate is like an angry beast we keep poking with a stick.
@@ -124,7 +124,7 @@ I know. I'm getting. I'm getting reports, sir, from all across Canada.
 Yes, I'm not sick. I don't know anyone else who is sick. But well, I was outside for I was outside for two hours when they happened, and
 
 [00:16:27] Art Bell:  
-well, let let me try this with you. They were contrails. Okay, there's contrails all the time. Some weather conditions do maintain even regular jet contrails in the sky for quite a while, instead of their usual quick dissipation. What was different about the contrails, than normal contrails?
+Well, let let me try this with you. They were contrails. Okay, there's contrails all the time. Some weather conditions do maintain even regular jet contrails in the sky for quite a while, instead of their usual quick dissipation. What was different about the contrails, than normal contrails?
 
 [00:16:47] Caller 2:  
 Well, first they were all in these patterns with crossing lines and X's and things.
@@ -169,13 +169,13 @@ Well, I'm going. I'm going, and how about you? You're sort of going, huh?
 Oh,
 
 [00:20:50] Art Bell:  
-but not, but not gone, but not gone, right?
+But not, but not gone, but not gone, right?
 
 [00:20:53] Stan Deyo:  
 Yes, not going. I get it. Oh, I, yeah, well, I've got a kidney stone, and the little devil's hanging on for dear life, so they may have to go up and convince it to do otherwise. But
 
 [00:21:06] Art Bell:  
-well, there are several ways to handle. Number one, I've heard that a kidney stone is the most painful thing that a human being can face in life and death, and that that probably isn't very comforting for you to hear right now. But actually, that is the truth. Many ways of dying are less painful than what you go through with a kidney stone, is yours that bad, Stan?
+Well, there are several ways to handle. Number one, I've heard that a kidney stone is the most painful thing that a human being can face in life and death, and that that probably isn't very comforting for you to hear right now. But actually, that is the truth. Many ways of dying are less painful than what you go through with a kidney stone, is yours that bad, Stan?
 
 [00:21:31] Stan Deyo:  
 At the moment, it's not. But when I was taken into emergency, I was laying there on the slab with this nurse putting things in my arm and whatever, and she managed to tell me then that this was equal to having childbirth pain, and I thought, well, thanks for that. Can we get on with the medicine or something? Because I was I was ready to climb the walls.
@@ -187,7 +187,7 @@ Well, one other thing they can do for kidney stones is to try and shatter them w
 No, that's when it's up in the kidney. Apparently, this is stuck in the tube, almost all the way out, but it won't clear. So they go up with what they call a basket, and they grab it and yank it out. You know, yank it out,
 
 [00:22:14] Art Bell:  
-yank it,
+Yank it,
 
 [00:22:14] Stan Deyo:  
 check it out.
@@ -295,7 +295,7 @@ El Surprize-oh, huh?
 Well, that's not original, but it's
 
 [00:26:34] Art Bell:  
-no. It's pretty good, actually, Stan. Listen, my friend, I know that you're eating. What time is it there now, anyway?
+No. It's pretty good, actually, Stan. Listen, my friend, I know that you're eating. What time is it there now, anyway?
 
 [00:26:41] Stan Deyo:  
 Oh, it's three forty in the afternoon. I just was late getting to it today. We've been working on Holly's new book, and I, doing the editing while she's doing the writing, and I got carried away with a section and forgot to eat.
@@ -349,7 +349,7 @@ Well, let's say they try to send a half dozen people up a tree to get a sitter. 
 Well, as Frodo has spoken well in the last interview, and in a lot of ways, the trees speak through us, and we are willing to give our lives to these trees. We've turned our bodies over to these trees, and in fact, one of the tree sitters actually was married to a tree that he's been living with for many many months now,
 
 [00:31:12] Art Bell:  
-he married his tree.
+He married his tree.
 
 [00:31:13] Dirt:  
 He actually married his tree on a Beltane ceremony last Saturday night, and it was. I think it's kind of a first.
@@ -388,7 +388,7 @@ And basically, when you talk about functioning ecosystems, we've lost most of th
 God,
 
 [00:33:39] Dirt:  
-and what's so amazing about this landscape is is is really this landscape is is kind of a time capsule for the rest of the world to reconnect with nature, and the reason that the conquerors who came across you know partly my ancestors who came across to this land and conquered this land and accumulated all this power and now are this supposed world superpower, is because of the power that's underneath this landscape, and that power is is based in love. It's not based in might makes right and power and control. The kind of power that that that we are expressing on the world through the violence and the bombs and the chemtrails is is is much less than the actual power that us reconnecting with the earth and speaking out and using our creative abilities. You know, you know. One last thing: we have had some problems up at Fall Creek with black helicopters, and on two different instances, they've passed over above us at a very low altitude. And back in December, we had a couple people that that had some kind of residue dripped on them. One of them got sick for a couple weeks and became healthy. The other one has had health problems ever since.
+And what's so amazing about this landscape is is is really this landscape is is kind of a time capsule for the rest of the world to reconnect with nature, and the reason that the conquerors who came across you know partly my ancestors who came across to this land and conquered this land and accumulated all this power and now are this supposed world superpower, is because of the power that's underneath this landscape, and that power is is based in love. It's not based in might makes right and power and control. The kind of power that that that we are expressing on the world through the violence and the bombs and the chemtrails is is is much less than the actual power that us reconnecting with the earth and speaking out and using our creative abilities. You know, you know. One last thing: we have had some problems up at Fall Creek with black helicopters, and on two different instances, they've passed over above us at a very low altitude. And back in December, we had a couple people that that had some kind of residue dripped on them. One of them got sick for a couple weeks and became healthy. The other one has had health problems ever since.
 
 [00:34:52] Art Bell:  
 Oh my! Well, we all know agencies use black helicopters. Government agencies use black helicopters, so I'm not surprised. But there was actually some sort of something that fell from them for sure.

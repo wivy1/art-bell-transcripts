@@ -289,7 +289,7 @@ They said they said they found the blood stain there.
 Right.
 
 [00:35:04] Caller 1:  
-How many weeks? How many days did it take to find that that blood drop? And was it contaminated with that? what do they call it? E. B. Something.
+How many weeks? How many days did it take to find that that blood drop? And was it contaminated with that? What do they call it? E. B. Something.
 
 [00:35:15] Gerald Uelmen:  
 EDTA.
@@ -611,7 +611,7 @@ Yeah. All right. Let's get off of this. this politics, man. I mean, Clinton's do
 Excuse me. How do you come to that conclusion? What What basis do you have for saying that?
 
 [01:24:21] Caller 7:  
-Let's face it. the president. Well, the buck does stop with the president. I don't care if his wife was in charge of those firings. she was in the White House, and if she was doing it, anything done in the White House officially is under the president's control.
+Let's face it. the president. Well, the buck does stop with the president. I don't care if his wife was in charge of those firings. She was in the White House, and if she was doing it, anything done in the White House officially is under the president's control.
 
 [01:24:37] Art Bell:  
 They're not going to nail this president for those firings. You're talking about you talk. Wait a minute. You talk about the travel office firings?
@@ -822,7 +822,7 @@ Oh.
 Okay, because GMX doesn't, you know, doesn't filter anything, does it?
 
 [01:35:06] Art Bell:  
-No, it doesn't filter anything. That's not what it does. That's not how it conditions. It simply fixes the minerals so that they're changed and they don't stick to things as they otherwise normally do. and if you doubt that, as I say in the commercial, you know, go look at your showerhead or wash your car and look at the white spots.
+No, it doesn't filter anything. That's not what it does. That's not how it conditions. It simply fixes the minerals so that they're changed and they don't stick to things as they otherwise normally do. And if you doubt that, as I say in the commercial, you know, go look at your showerhead or wash your car and look at the white spots.
 
 [01:35:26] Caller 10 (Dan):  
 I was just wondering if that filters. No,
@@ -1749,7 +1749,7 @@ I take it that Juneau's had more normal weather. You get a lot of rain there in 
 Right. It's cloudy right now, but it's you know it's been quite sunny, you know, a little warm, and you know, we haven't had as much rain as we usually get, and it's been quite dry.
 
 [02:17:45] Art Bell:  
-Right. Right. your your town, Juneau, is one that I've never been in, and the only way anybody gets to Juneau is either by ship or by airplane, right?
+Right. Right. Your your town, Juneau, is one that I've never been in, and the only way anybody gets to Juneau is either by ship or by airplane, right?
 
 [02:17:56] Caller 26:  
 Right.
@@ -2706,7 +2706,7 @@ Well, when you find out, then you'll understand why they charge for access. But
 if nobody owns it,
 
 [02:59:53] Art Bell:  
-yeah,
+Yeah,
 
 [02:59:54] Caller 42:  
 then they keep all the money.
@@ -2796,7 +2796,7 @@ Well, I'm in the office now.
 So,
 
 [03:04:02] Caller 43 (Jason):  
-but I was I caught a little bit about Anchorage.
+But I was I caught a little bit about Anchorage.
 
 [03:04:07] Art Bell:  
 Yes.
@@ -2847,7 +2847,7 @@ Okay, well, black-in other words, masking out of phase noise. That, yes, I'm ver
 Okay, and
 
 [03:04:53] Art Bell:  
-it's called noise noise cancellation, actually.
+It's called noise noise cancellation, actually.
 
 [03:04:56] Caller 43 (Jason):  
 Yeah, one frequency.
@@ -2967,7 +2967,7 @@ It just seems like the logical thing to do, though. You did that with the Art’
 Yeah,
 
 [03:08:41] Caller 44 (Chris in Nashville):  
-do that with the seeds too.
+Do that with the seeds too.
 
 [03:08:42] Art Bell:  
 Well, I might, I might. I don't know why. I wish they weren't on the way. Is what I wish.
@@ -3093,7 +3093,7 @@ You know, I just wanted to tease one little thing. To be saying, I don't think t
 Yeah, that's why I said Clinton is a reflection of us. You know, it's
 
 [03:14:51] Caller 47:  
-that's just the way it is. The two different philosophies. They're going to take $5 out of our back pocket and promise to give us back two.
+That's just the way it is. The two different philosophies. They're going to take $5 out of our back pocket and promise to give us back two.
 
 [03:14:58] Art Bell:  
 That's right.

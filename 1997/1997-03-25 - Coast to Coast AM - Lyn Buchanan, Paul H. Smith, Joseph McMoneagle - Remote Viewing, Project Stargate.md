@@ -1376,7 +1376,7 @@ Right. There is a factor in the remote viewing training that I give, and I think
 Yes. Okay, but let's say a medical doctor,
 
 [02:22:21] Lyn Buchanan:  
-right,
+Right,
 
 [02:22:21] Art Bell:  
 with knowledge of the human anatomy and so forth and so on, were fully trained as a remote viewer. Would that physician be able to use remote viewing as a specific diagnostic tool?
@@ -1493,7 +1493,7 @@ Inductors. Targets.
 Well,
 
 [02:27:57] Art Bell:  
-no,
+No,
 
 [02:27:59] Caller 3 (Beverly Jaegers):  
 No.
@@ -1526,7 +1526,7 @@ It's extremely, extremely tempting. I am very careful about one thing, and that 
 All right, uh, hold it right there, Lyn. We're at the bottom of the hour. We will be right back. Good morning, everybody. What a night this has become. Remote viewing, Operation Stargate. I'm Art Bell, and from the high desert, this is the independent CBC Radio Network. Stay right where you are, as they say, "Don't touch that dial."
 
 [02:31:29] Art Bell:  
-it is, and I'm not sure you're ever going to hear a program like this again, exactly quite like this, to be sure. Lyn Buchanan has agreed to stay the entire time. One question before we go back to the phones for Lyn, Lyn, in Project, was it called Project Stargate?
+It is, and I'm not sure you're ever going to hear a program like this again, exactly quite like this, to be sure. Lyn Buchanan has agreed to stay the entire time. One question before we go back to the phones for Lyn, Lyn, in Project, was it called Project Stargate?
 
 [02:31:50] Lyn Buchanan:  
 Yes.
@@ -1544,7 +1544,7 @@ Sure.
 And so
 
 [02:33:19] Art Bell:  
-yeah, in a small unit, I would imagine that would have to be true.
+Yeah, in a small unit, I would imagine that would have to be true.
 
 [02:33:22] Lyn Buchanan:  
 Oh sure, yeah. But most of the well, when I went there, all of the slots were for officers, and it was later after we moved to Dia that they made a slot for Mel and me as enlisted.
@@ -1622,7 +1622,7 @@ Why do you do you claim that they are hurting people? There are so many people t
 Well, I didn't say that they hurt people. What I said was that when I define occult, that's how I define it. Minus ten points for using hackneyed phrases here, but when it comes to the occult, I avoid it like the plague. When you
 
 [02:36:23] Caller 5:  
-when when you talk about the occult, in your sense of being, would you include the theosophy societies?
+When when you talk about the occult, in your sense of being, would you include the theosophy societies?
 
 [02:36:32] Art Bell:  
 We're just you know we're dealing with words here only. He defines the occult in a negative way. There are other spiritual realms that are not negative. you simply wouldn't call them a cult. I think that's about right, isn't it, Lyn? That's right. Uh-huh.
@@ -1757,7 +1757,7 @@ That's a good question. All right, remote viewing, in its own way, is time trave
 Yes, it is. One of the things that's been pretty well shown is that beginning remote viewing students view their feedback instead of the actual target. In fact, part of the training along the way is to wean them of the convenience of feedback and make them start going to the target site. If you're viewing your feedback, then basically what you're doing is viewing 30 minutes into the future, and
 
 [02:43:34] Art Bell:  
-is it possible through remote viewing, or has anybody viewed whether physical time travel itself is possible? I think that's what his question probably was.
+Is it possible through remote viewing, or has anybody viewed whether physical time travel itself is possible? I think that's what his question probably was.
 
 [02:43:45] Lyn Buchanan:  
 I think that some people have viewed it. I know I've heard talk about it from some of the other viewers. I don't know exactly what the findings were. It was things I heard in passing, you know, just conversations around the office and so forth. But I have never viewed that particular aspect. As far as I'm concerned, if you can go into the future mentally and experience everything that's there, do you really need to go in physically?

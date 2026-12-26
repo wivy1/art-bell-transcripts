@@ -330,7 +330,7 @@ I wonder if that entitles one to, well, you know, order the interior decoration 
 Maybe some maid service too.
 
 [00:32:54] Art Bell:  
-Maid service? Yeah. you'd think it would at that cost. All right, thank you very much for the call. East of the Rockies, you are on the air. Good morning.
+Maid service? Yeah. You'd think it would at that cost. All right, thank you very much for the call. East of the Rockies, you are on the air. Good morning.
 
 [00:33:23] Caller 6 (Byron):  
 Yeah, Art.
@@ -962,7 +962,7 @@ You're listening.
 Well, yeah.
 
 [01:05:31] Art Bell:  
-Well, well, yeah. All right. Well, thank you very much for the call. And you make my point, and not your own. You know, look, what we do on this program is whatever we do, whatever comes up, whatever people want to talk about, and it is not limited to that which I bring up at the beginning of the show. In fact, it's not limited to anything at all. So inevitably, when somebody like that calls up, my first comment-he's absolutely right-said he knew it was coming, and he still wasn't prepared. Well, go ahead, bring up your happy little topic. got something you want to talk about? That's all roses and happy. Bring it up and we'll talk about it. Well, I'm not prepared. Well then, you know what? What can I say to you? West of the Rockies, you're on the air. Hello.
+Well, well, yeah. All right. Well, thank you very much for the call. And you make my point, and not your own. You know, look, what we do on this program is whatever we do, whatever comes up, whatever people want to talk about, and it is not limited to that which I bring up at the beginning of the show. In fact, it's not limited to anything at all. So inevitably, when somebody like that calls up, my first comment-he's absolutely right-said he knew it was coming, and he still wasn't prepared. Well, go ahead, bring up your happy little topic. Got something you want to talk about? That's all roses and happy. Bring it up and we'll talk about it. Well, I'm not prepared. Well then, you know what? What can I say to you? West of the Rockies, you're on the air. Hello.
 
 [01:06:15] Caller 14:  
 Hello, Art.
@@ -1183,7 +1183,7 @@ Yeah, it just all depends on how you think of things. That's all.
 Yeah.
 
 [01:14:09] Art Bell:  
-That's fine. the only place he fell down terribly was in being able to not being able to offer anything good himself.
+That's fine. The only place he fell down terribly was in being able to not being able to offer anything good himself.
 
 [01:14:18] Caller 16 (Rick):  
 Yeah, this is true.
@@ -1414,7 +1414,7 @@ Yep.
 I guess I guess my concern was is if if one of the and I don't want to this sounds sort of morbid but if one of the heads were to pass on was the other one passed on too? Because they share some organs and they have their own organs. Well,
 
 [01:26:18] Art Bell:  
-All right. Wow, what an awful question. I would presume that if there was some traumatic damage to the brain of one, that one could possibly even go into a coma, while the other remained completely conscious. That could occur. But I believe if there was an affliction that would affect one of the common organs, then obviously both would die. And again, I want to thank the lady that sent me the tape on these two little girls. The Oprah Show. I saw it. Remarkable, absolutely astounding. As a matter of fact, and they're nice little girls. very nice little girls, and they may grow up and lead. You can't say a perfectly normal life, but right now the doctors really don't know. I mean, they've never seen this occur really. Never tracked it. They're not exactly sure, even from X-rays about the internal organs, but they think they've got it right. And these are just two absolutely remarkable little girls. Remarkable. A first-time caller line. You're on the air. Hi.
+All right. Wow, what an awful question. I would presume that if there was some traumatic damage to the brain of one, that one could possibly even go into a coma, while the other remained completely conscious. That could occur. But I believe if there was an affliction that would affect one of the common organs, then obviously both would die. And again, I want to thank the lady that sent me the tape on these two little girls. The Oprah Show. I saw it. Remarkable, absolutely astounding. As a matter of fact, and they're nice little girls. Very nice little girls, and they may grow up and lead. You can't say a perfectly normal life, but right now the doctors really don't know. I mean, they've never seen this occur really. Never tracked it. They're not exactly sure, even from X-rays about the internal organs, but they think they've got it right. And these are just two absolutely remarkable little girls. Remarkable. A first-time caller line. You're on the air. Hi.
 
 [01:27:30] Caller 21 (Tom):  
 Hi. This is Tom calling from Montana.
@@ -1711,7 +1711,7 @@ And they've got a couple of senators on coming across with you know about illega
 Yes,
 
 [01:48:23] Caller 26 (Lee):  
-You know, and they didn't have a lot of what do you want to call it? Facts about how they endangered a lot of people's lives after the chase and everything like that. Now I don't want to really sound like a bigot, but you know I happen to be from Texas, and I am living in Arizona right now. and you know, I'm seeing here what I've seen in Texas about 10 years ago. There's a lot of illegal aliens coming into the country. I happen to be in construction trade that I have watched my pay go down.
+You know, and they didn't have a lot of what do you want to call it? Facts about how they endangered a lot of people's lives after the chase and everything like that. Now I don't want to really sound like a bigot, but you know I happen to be from Texas, and I am living in Arizona right now. And you know, I'm seeing here what I've seen in Texas about 10 years ago. There's a lot of illegal aliens coming into the country. I happen to be in construction trade that I have watched my pay go down.
 
 [01:49:02] Art Bell:  
 I know,
@@ -2101,7 +2101,7 @@ Not every.
 They will urinate on your porch.
 
 [02:13:18] Art Bell:  
-All right. Well, that's enough. Thanks. You know, there is no such thing as this man paints a broad brush, and Leonard paints a broad brush. and that's how I find myself comfortably in the middle. I don't believe in torture of animals, nor am I without compassion for people. Morning, you're on the air on my international line. Where are you calling from, please?
+All right. Well, that's enough. Thanks. You know, there is no such thing as this man paints a broad brush, and Leonard paints a broad brush. And that's how I find myself comfortably in the middle. I don't believe in torture of animals, nor am I without compassion for people. Morning, you're on the air on my international line. Where are you calling from, please?
 
 [02:13:48] Caller 35:  
 Oh, I'm calling from Seattle. I didn't realize this was international.
@@ -2227,7 +2227,7 @@ You're kidding. I didn't know that.
 No, he was. Yes, just over in Taipei. How's everything in Taipei this morning?
 
 [02:18:44] Caller 38:  
-Well, I'll tell you. we were we got up this morning and had coffee and heard the sirens go off. You know the air raid sirens. So it was a little unnerving there, but it was just a test.
+Well, I'll tell you. We were we got up this morning and had coffee and heard the sirens go off. You know the air raid sirens. So it was a little unnerving there, but it was just a test.
 
 [02:18:56] Art Bell:  
 Just a test. Well, a test.

@@ -1725,7 +1725,7 @@ Correct.
 I mean,
 
 [01:56:11] James Collier:  
-based on what Hoagland claims he is, he would have to have known something there. First of all, we do have him admitting that NASA video is fake, and I don't know if he knew it then. I've just learned it now because I've studied it, but he was around then, and he could have looked at this video. And I haven't even brought the big guns out yet.
+Based on what Hoagland claims he is, he would have to have known something there. First of all, we do have him admitting that NASA video is fake, and I don't know if he knew it then. I've just learned it now because I've studied it, but he was around then, and he could have looked at this video. And I haven't even brought the big guns out yet.
 
 [01:56:34] Art Bell:  
 Well, bring out the big guns if you've got big guns. Bring them out.

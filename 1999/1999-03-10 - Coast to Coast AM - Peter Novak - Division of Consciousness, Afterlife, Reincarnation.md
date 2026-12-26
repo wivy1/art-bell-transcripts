@@ -1563,7 +1563,7 @@ They didn't say.
 Oh,
 
 [02:04:20] Art Bell:  
-okay. Ah, that that's left to your imagination. Somehow, I can imagine her hair would be any color at all. Just you know, it's a woman.
+Okay. Ah, that that's left to your imagination. Somehow, I can imagine her hair would be any color at all. Just you know, it's a woman.
 
 [02:04:31] Caller 13:  
 Yeah. Yeah. Ah, got another blonde joke for if you want to hear it.
@@ -1671,13 +1671,13 @@ I know. I know. For all the flack that Ed Dames has taken, inevitably, anywhere 
 Right,
 
 [02:12:25] Art Bell:  
-isn't that something?
+Isn't that something?
 
 [02:12:26] Caller 15 (Wanda):  
 It is, and I just can't wait to hear him on Friday. And
 
 [02:12:30] Art Bell:  
-you know what he's going to be talking about, don't you?
+You know what he's going to be talking about, don't you?
 
 [02:12:32] Caller 15 (Wanda):  
 No.
@@ -1761,7 +1761,7 @@ human, yeah, turn a human to jelly. Yes, Bill.
 Okay. Now that's the thing that drives me up the walls. Why? Because if the whole craft is using electromagnetic system,
 
 [02:16:28] Art Bell:  
-yes, anti-gravitic.
+Yes, anti-gravitic.
 
 [02:16:30] Caller 16 (Bill):  
 To counteract anti-gravitic.
@@ -1869,7 +1869,7 @@ Well, the thing that I wondered is if the scientists could answer it, but they d
 Well,
 
 [02:26:02] Caller 18:  
-the answer was just too unpleasant.
+The answer was just too unpleasant.
 
 [02:26:06] Art Bell:  
 Too unpleasant to contemplate.
@@ -1938,7 +1938,7 @@ Yes,
 indeed. And thank you for making a believer out of me. I hadn't or partook in any of the other experiments because I just thought they wouldn't happen or really matter. And I heard about Richard and his experiment that you were going to do, and I decided it couldn't hurt. So I, I concentrated and lit a candle and everything. And
 
 [02:28:58] Art Bell:  
-well, now we all have to wonder. Richard went through horrid surgery, no question about that, and the heart attack surely could have killed him. But we have to wonder.
+Well, now we all have to wonder. Richard went through horrid surgery, no question about that, and the heart attack surely could have killed him. But we have to wonder.
 
 [02:29:08] Caller 19 (Brian):  
 Well, absolutely. And the thing is that I'm in Anchorage, and it was about three o'clock in the morning when he was going into his surgery, and I didn't want to stay up that long, and so I was asleep, and I heard a voice say, "Wake up!" And I woke up, and I look over at my clock, and it was exactly three o'clock. And the first thing that went through my mind was Richard needs you, and so I just concentrated for like an hour until I sleep, and woke up and went straight to your website.
@@ -2163,7 +2163,7 @@ My sinus have been bugging me a lot.
 You know, everybody I talk to has got the flu, and in fact, I've got a very, very interesting fax here about the flu. Everybody's got the flu,
 
 [02:37:52] Caller 22:  
-yeah,
+Yeah,
 
 [02:37:52] Art Bell:  
 and it's real serious too.

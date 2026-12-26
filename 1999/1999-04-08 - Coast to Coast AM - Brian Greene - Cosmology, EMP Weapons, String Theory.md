@@ -20,7 +20,7 @@ There is a man, a very special man, Peter Davenport, up in the Seattle area, who
 Yeah, I suspect it is, Art. But I am I am very sensitive to this issue of the news media and how they cover some of these issues. I won't accuse them of anything specifically, but
 
 [00:07:58] Art Bell:  
-oh, I will.
+Oh, I will.
 
 [00:07:59] Peter Davenport:  
 You know, this issue has been covered widely by Commentary magazine, out of New York City. In my opinion, probably the leading intellectual magazine published in the United States today, and they have talked about some of the shall we call them shortcomings of the news, particularly the television news, where they deal, in my opinion, they deal not so much with hard information as with emotion, evoked emotion in their readers. I mean, how many times have we seen the survivor of some kind of accident, and the camera pans in, waiting for the person to break into tears?
@@ -113,7 +113,7 @@ Yes.
 But that
 
 [00:17:01] Art Bell:  
-that was obviously the real McCoy. I mean, that was a cop. I could tell, and he was obviously familiar with aviation. No, that was the real McCoy. Yeah. Yeah. L.A. So so I mean, the one thing, of course, that we do have to ask ourselves: You're the National UFO Reporting Center. It may be many people saw something like this on that night, and have not yet reported it. And for that reason, please, folks, Peter, tell them how they can report, please.
+That was obviously the real McCoy. I mean, that was a cop. I could tell, and he was obviously familiar with aviation. No, that was the real McCoy. Yeah. Yeah. L.A. So so I mean, the one thing, of course, that we do have to ask ourselves: You're the National UFO Reporting Center. It may be many people saw something like this on that night, and have not yet reported it. And for that reason, please, folks, Peter, tell them how they can report, please.
 
 [00:17:28] Peter Davenport:  
 Yeah, the best way they can submit a report to us, particularly if it's a past sighting report, two, three, or more days old, is please go to our website, and our website address is one of those easy to remember ones. It's www.ufocenter.com, and they can go halfway down the home page and to submit a report to us says click here at our online report form. If they do that, a series of boxes will come up on their screen. They can just fill in the boxes with the pertinent facts of their sighting, but you may recall, Art. Earlier in March, we did a program. I played a tape of a young woman's voice about how she and her husband, a former Los Angeles police officer, witnessed an object one Sunday morning, the seventh of March, I believe it was.
@@ -224,7 +224,7 @@ Well, that kind of statistic also works, for example, in talk radio, where we kn
 Yeah,
 
 [00:27:53] Art Bell:  
-it's just a fact.
+It's just a fact.
 
 [00:27:54] Peter Davenport:  
 Yeah, that's right. Let me go, if you'd permit me. Let me play another cut that came in just this morning. This is from Milwaukee, Wisconsin, actually from Glendale. I haven't found it on a map yet, but I understand it's a suburb of Milwaukee, Wisconsin. This happened less than 24 hours ago, Art.
@@ -233,7 +233,7 @@ Yeah, that's right. Let me go, if you'd permit me. Let me play another cut that 
 Oh,
 
 [00:28:16] Peter Davenport:  
-two gentlemen were standing outside. They apparently work at night, standing outside very close to Interstate 43, which I understand is in the vicinity of Milwaukee, let me just play this cut, and we'll allow our listeners to decide for themselves the sincerity of this particular individual who's reporting it. Judging from the emotion that can be heard, I think in his voice. Here we go, Milwaukee, Wisconsin, this very morning.
+Two gentlemen were standing outside. They apparently work at night, standing outside very close to Interstate 43, which I understand is in the vicinity of Milwaukee, let me just play this cut, and we'll allow our listeners to decide for themselves the sincerity of this particular individual who's reporting it. Judging from the emotion that can be heard, I think in his voice. Here we go, Milwaukee, Wisconsin, this very morning.
 
 [00:28:47] Unknown Speaker 3 (recording):  
 Like I said before, I've been like this here before. What I saw last night, approximately, it was in the a.m. morning. It was April the 8th at 2:23 a.m. Me and a co-worker outside, you know, standing around, and all of a sudden, out of the south, for a moment, I thought it might have been a bird or a vulture or something, but it wasn't. It was a dark diamond, but a triangular shape object with three lights, and the lights seemed to be like glowing, like an orange glow. And what's so strange? It came right over our head, you know. And I've been all I was in the Navy in communications. I've been aboard aircraft carriers. I've handled nuclear, biological, and chemical weapons for the Department of Defense. I've been a skeptic about this thing, you know. I'm saying I just and I'm just scared. I'm afraid because now we're seeing what I seen last night, and when it passed over, it did not make a sound. It was so quiet. It was heading from south to north. It was eerie, like you know, no propulsion, no smoke, none of that. I drove home last night. I was completely terrified. And when I seen this, the hair stood up on my arms and on the back of my neck. For fact, with all the training and technical expertise I've had through my years, that vehicle that I seen last night, I don't believe the United States got anything like that in its arsenal.
@@ -257,7 +257,7 @@ Yeah, I haven't seen that report yet, Art. That's alarming. If we're engaging in
 Yes,
 
 [00:31:27] Peter Davenport:  
-but there is one element. I used to be sort of a watered-down diplomat in the Soviet Union 20 years ago. I was a Russian translator over there.
+But there is one element. I used to be sort of a watered-down diplomat in the Soviet Union 20 years ago. I was a Russian translator over there.
 
 [00:31:35] Art Bell:  
 No kidding.
@@ -272,7 +272,7 @@ Peter, I had no idea you did that.
 Yeah, I
 
 [00:31:43] Art Bell:  
-say something. Say something in Russian to me.
+Say something. Say something in Russian to me.
 
 [00:31:45] Peter Davenport:  
 Ну, я всегда готов говорить по-русски. Я люблю говорить по-русски.
@@ -395,7 +395,7 @@ Yeah, you're right. Our address in Seattle is the following, Art. It is Post Off
 By all means,
 
 [00:38:19] Peter Davenport:  
-it's one of the easy to remember website addresses. It's simply www.ufocenter.com, and UFO Center is one word, nine letters, UFO C E N T E R. In fact, if you just enter UFO Center and do a search, I think you'll go right to us, or you'll find our address.
+It's one of the easy to remember website addresses. It's simply www.ufocenter.com, and UFO Center is one word, nine letters, UFO C E N T E R. In fact, if you just enter UFO Center and do a search, I think you'll go right to us, or you'll find our address.
 
 [00:38:39] Art Bell:  
 All right, and if you do happen to look out your window and see a mothership hovering above your house now, then you should call, right?

@@ -905,13 +905,13 @@ And you're actually in Orlando?
 Well, I'm like 15 miles outside of Orlando, like north of Orlando, but
 
 [01:30:45] Art Bell:  
-have you been? You know, do you from time to time drive around? I mean, where can you hear WWNZ generally?
+Have you been? You know, do you from time to time drive around? I mean, where can you hear WWNZ generally?
 
 [01:30:51] Caller 8 (Michelle):  
 Well, I'm at home, and
 
 [01:30:53] Art Bell:  
-well, no, I know that. I-
+Well, no, I know that. I-
 
 [01:30:54] Caller 8 (Michelle):  
 But yeah, when you drive around, when you ride around, you can hear it pretty much all over.
@@ -950,7 +950,7 @@ I mean, this this is great because I have been listening to you for a year now, 
 Well, then you're broken in. Then
 
 [01:32:08] Caller 8 (Michelle):  
-that's right.
+That's right.
 
 [01:32:09] Art Bell:  
 Well, what we need to do is hear from a new Orlandian.
@@ -1163,7 +1163,7 @@ Ah, ah. So, you've heard all of what? About one night or two nights?
 Oh well, I was sitting here listening to all the new witch stuff, and and
 
 [01:38:09] Art Bell:  
-you're not you're not a witch, are you?
+You're not you're not a witch, are you?
 
 [01:38:11] Caller 11:  
 No, no, no, no. I'm a nurse.
@@ -1568,7 +1568,7 @@ Well, but there there is something that's happening beginning June sixteenth. Yo
 I heard you say you were going to be starting an hour early. Does that mean you end an hour early also?
 
 [01:54:49] Art Bell:  
-that's right.
+That's right.
 
 [01:54:50] Caller 15 (Jim):  
 Okay, that part I didn't know.

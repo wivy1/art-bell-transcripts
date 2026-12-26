@@ -1703,7 +1703,7 @@ To any comer with uh, uh, their little Girl Scout uniforms on.
 Yes.
 
 [01:48:43] Art Bell:  
-God would immediately wash the planet clean, PSSHH! just like that! Uh, there is a lot of that that goes on, uh, Papong may be one of the worst examples in Bangkok, but, all over the world.
+God would immediately wash the planet clean, PSSHH! Just like that! Uh, there is a lot of that that goes on, uh, Papong may be one of the worst examples in Bangkok, but, all over the world.
 
 [01:49:06] Frank E. Stranges:  
 You've got white slavery going on right here in the United States. When I worked as an undercover agent both in Minnesota and Boston and many other places, we saw the exact same thing where little kiddies were kidnapped off of, off of the face of the earth.

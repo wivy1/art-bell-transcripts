@@ -1582,7 +1582,7 @@ I think it's important for us as individuals to prepare for ourselves and our fa
 Does that mean food and survival stuff and that sort of thing?
 
 [02:14:07] Chuck Missler:  
-that's it can go that far it's really first of all a question of getting a feeling for what it really involves and then we do have time to make some kind of preparations and that's something that at such a time is convenient for you Art Colin who's our general manager of our operation and also Gordon McDonald who's also a major researcher we are network with most of the principals in the world, not just the U.S. on this topic, and we'd be glad to be at your disposal on another evening.
+That's it can go that far it's really first of all a question of getting a feeling for what it really involves and then we do have time to make some kind of preparations and that's something that at such a time is convenient for you Art Colin who's our general manager of our operation and also Gordon McDonald who's also a major researcher we are network with most of the principals in the world, not just the U.S. on this topic, and we'd be glad to be at your disposal on another evening.
 
 [02:14:36] Art Bell:  
 All right, we will do that. A couple of other areas that I wish to ask you, gentlemen, about: one, the soul. We have a soul, correct?
@@ -1636,7 +1636,7 @@ Okay.
 The fact that you are desperately anxious for morning to come is not a proof that morning will never come. In other words, you see the logical cliff that we just went over. In other words, just because there is a desire, an intrinsic awareness that there's a need, is no proof God doesn't exist. But again, you see the empirically verifiable part of our proposition is a reliance on the biblical record. The fact that the biblical record lays out in advance history before it happens. It demon and it it deliberately takes the posture that it relies on its its credibility hangs on its ability to demonstrate that its origins from outside the time dimension and it lays out history in advance. And that's why I think part of what colors our presentation of alien encounters isn't just that world view, but also an attempt to highlight the jeopardy that we seem to be heading to. See, we talked earlier about disinformation, part of what we perceive, we don't quite understand the dynamics of the specific disinformation artist, but we do sense that our culture, our society, is being manipulated. You know, the whole UFO thing, for an example. You know, in the 50s and 60s, this was something that would occur in a remote field with two people driving in the middle of the night, a very unconfirmable kind of experience. In the 90s, you have these things occurring over major metropolitan areas, seen by thousands of people. Oh yes. The point is, as you look at the history of the UFO phenomenon, you can sense an almost deliberate orchestration,
 
 [02:19:18] Art Bell:  
-indeed,
+Indeed,
 
 [02:19:18] Chuck Missler:  
 of gradual awareness. And as you watch the way the media, the other thing that's you know the most mysterious thing about the Phoenix sighting that we talked about earlier
@@ -1648,7 +1648,7 @@ Yes.
 is that it did not show up in the national press for three months. Then,
 
 [02:19:34] Art Bell:  
-how well I know.
+How well I know.
 
 [02:19:34] Chuck Missler:  
 On June sixteenth, for no good reason, it's on the front page of USA Today. It's on all the major networks.
@@ -1897,7 +1897,7 @@ Well, I'm not there yet. Maybe you are.
 No, but okay. But this is tying into what the doctors I believe are are talking about, and I don't even know if they've even gotten it to this point. I have never seen a UFO. I've
 
 [02:36:56] Art Bell:  
-well, I'm not sure of the. I'm not grasping the nature of your question.
+Well, I'm not sure of the. I'm not grasping the nature of your question.
 
 [02:36:59] Caller 11:  
 Well, are the doctors—
@@ -1993,7 +1993,7 @@ Oh, yeah, that's the book, I believe so. What I found interesting was that somet
 You're exactly right. There was one of the one of the fallen angels is named Semyaz. Yeah, that's one of the names of the beings that appeared supposedly to Billy Meier. And
 
 [02:40:34] Caller 12:  
-that's the one name I remembered.
+That's the one name I remembered.
 
 [02:40:36] Mark Eastman:  
 Yeah, Art. We want to make it perfectly clear that we really do believe these beings are manifesting. Throughout the Bible, you see that angels have the capability of manifesting physically in time and space. They're not see through. They don't have wings and halos. They look like men. They're anthropomorphic. And these beings, we believe, are back in a great deception to deceive people, to get people to doubt the biblical worldview, and to believe in what Jesus said would happen. That these supernatural beings would cause people to follow after false doctrines or non-biblical doctrines.
@@ -2011,7 +2011,7 @@ Okay, then answer that one.
 Okay, the ultimate answer is that in the long run, it's going to serve His purpose. And part of what we're the whole biblical drama lays out this conflict. Call it between good and evil, if you like, but certainly between a renegade, a rebellious subgroup that is that that that we're pawns of in this conflict. And so that you know that makes the whole broader question of the whole biblical scenario. But clearly,
 
 [02:41:51] Art Bell:  
-but that makes us nothing more than pawns in a big game.
+But that makes us nothing more than pawns in a big game.
 
 [02:41:55] Chuck Missler:  
 Pawns and the prize, both.
@@ -2029,7 +2029,7 @@ I want to remember that.
 The great mystery. The great mystery. When you really get into it, is that he cares that much about us that we're worth the trouble? Because he's gone through an incredible amount of trouble to redeem us. He wrote a love letter to us that was written in blood on a wooden cross 2,000 years ago, and the whole biblical scenario from Genesis through Revelation is really an amplification of the implications of extremes to which he's gone to to to redeem us from the predicament that we ourselves have gotten ourselves into. But we are, if the biblical the biblical perspective, we're the
 
 [02:42:38] Art Bell:  
-it is a predicament that he provided.
+It is a predicament that he provided.
 
 [02:42:42] Mark Eastman:  
 God gave angels and us, us for sure, but apparently angels the capacity of choice. We have the capacity to choose good and evil, and the capacity to, you know, to choose good or evil, which is what she was alluding to earlier. So apparently angels have that same capacity. Art, you can only experience true love with someone when they have the capacity to not love you. Love has no meaning if someone is pre-programmed to love you.
@@ -2068,7 +2068,7 @@ Well, numerically, yeah, that may be so. But I mean, for a couple of thousand ye
 That's
 
 [02:44:37] Art Bell:  
-it's fairly modern times since they've had access. So look at all those souls that went the wrong way. What happened to them?
+It's fairly modern times since they've had access. So look at all those souls that went the wrong way. What happened to them?
 
 [02:44:45] Chuck Missler:  
 It's a very serious issue.

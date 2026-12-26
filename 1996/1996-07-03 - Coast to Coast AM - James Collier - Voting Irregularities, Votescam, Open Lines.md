@@ -389,7 +389,7 @@ Right. Okay. So that's Alex. He he was he's a terrific attorney. Anyway, it didn
 Right.
 
 [00:25:28] James Collier:  
-Television cameras in tow. and he goes in. He waives immunity, which they made him do to intimidate him. Which means if you're lying, we can prosecute you.
+Television cameras in tow. And he goes in. He waives immunity, which they made him do to intimidate him. Which means if you're lying, we can prosecute you.
 
 [00:25:38] Art Bell:  
 And
@@ -2641,7 +2641,7 @@ I am in the very, very southernmost part of Germany.
 Oh man, really?
 
 [02:20:55] Caller 28:  
-Yes, I am. I'm in a little village called Ofterschwang. it's a sound of music country. I can see Austria from my window.
+Yes, I am. I'm in a little village called Ofterschwang. It's a sound of music country. I can see Austria from my window.
 
 [02:21:05] Art Bell:  
 Wow, that that sounds really neat. And and how does the RealAudio come over there fairly well?
@@ -2914,7 +2914,7 @@ British Columbia, the coastal Indians of British Columbia.
 Trying to tell me that Hansel and Gretel Hansel and Gretel made up, met up with Bigfoot.
 
 [02:34:27] Caller 32:  
-Well, it really sounds like it. the witch, she's the witch of the woods, Dzunukwa, in the coast of British Columbia, Northwest Indians that have totem poles. They had statues of her. She really, except because you know, with black paint, she looked just like the you know those videos that have never been disproven of Sasquatch.
+Well, it really sounds like it. The witch, she's the witch of the woods, Dzunukwa, in the coast of British Columbia, Northwest Indians that have totem poles. They had statues of her. She really, except because you know, with black paint, she looked just like the you know those videos that have never been disproven of Sasquatch.
 
 [02:34:58] Art Bell:  
 You thinking she might have been Sasquatch's paramour?
@@ -3659,7 +3659,7 @@ And what what happened so long ago on this day?
 Oh, perhaps it was the independence of the country.
 
 [03:02:53] Art Bell:  
-That day, yes, indeed. All right, thank you very much. Wildcard line, you're on the air. Hi. Hello. well, first time caller line. You're on the air. Good morning.
+That day, yes, indeed. All right, thank you very much. Wildcard line, you're on the air. Hi. Hello. Well, first time caller line. You're on the air. Good morning.
 
 [03:03:04] Caller 42 (George):  
 Good morning, Art. This is George in the San Francisco Bay Area.
@@ -3866,7 +3866,7 @@ I'm in calling from Ashland, Oregon.
 Ashland, yes, sir.
 
 [03:07:59] Caller 44:  
-Yes, sir. well, wanted to talk to you. It's been a while since I've listened to you. I know you're. You you said you've. I gotta turn your got the radio on there.
+Yes, sir. Well, wanted to talk to you. It's been a while since I've listened to you. I know you're. You you said you've. I gotta turn your got the radio on there.
 
 [03:08:14] Art Bell:  
 Oh, now say you've got to turn your radio off. It confuses you. You should always do that right away.

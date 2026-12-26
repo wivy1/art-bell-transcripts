@@ -159,7 +159,7 @@ Well, I don't think there's any way to stop this. I think she has she has to fac
 So far. Remarkable. What about Mr. Clinton's very early life? He had a very troubled family life, didn't he? And and does that tell us why he acts the way he does today?
 
 [00:31:19] Roger Morris:  
-Well, I'm not a psychohistorian, and I and I don't have a license to practice psychotherapy, so I won't draw any conclusions about this. But as an historian and and an investigative journalist, I can tell you that it was an abused childhood, severely abused, emotionally and physically. In fact, he and his younger brother Roger were often taken to pediatricians or to the emergency rooms of hospitals in Hot Springs because of the beatings they received from this alcoholic stepfather and their mother, Virginia Clinton. Really tried to cover all of this up, tried to have those records expunged, and was generally successful in doing so. It was a scandal that that was kept behind closed doors in the 1940s and 50s in Hot Springs. I interviewed people who lived next door or across the street. Often, their closest neighbors didn't know that the police were called in the middle of the night, or that there were beatings of the children or beatings of the mother. but young Bill Clinton, from almost the moment he was four or five on, witnessed brutality against his mother, shouting matches in the middle of the night. It was it was an extremely tortured childhood.
+Well, I'm not a psychohistorian, and I and I don't have a license to practice psychotherapy, so I won't draw any conclusions about this. But as an historian and and an investigative journalist, I can tell you that it was an abused childhood, severely abused, emotionally and physically. In fact, he and his younger brother Roger were often taken to pediatricians or to the emergency rooms of hospitals in Hot Springs because of the beatings they received from this alcoholic stepfather and their mother, Virginia Clinton. Really tried to cover all of this up, tried to have those records expunged, and was generally successful in doing so. It was a scandal that that was kept behind closed doors in the 1940s and 50s in Hot Springs. I interviewed people who lived next door or across the street. Often, their closest neighbors didn't know that the police were called in the middle of the night, or that there were beatings of the children or beatings of the mother. But young Bill Clinton, from almost the moment he was four or five on, witnessed brutality against his mother, shouting matches in the middle of the night. It was it was an extremely tortured childhood.
 
 [00:32:26] Art Bell:  
 Let me tell you why I ask. Mr. Clinton is chameleon-like. He can say anything, do anything, seemingly lie with a smile at just a moment's notice, almost like he makes it up as he goes along. And at the top of page 50, your book, the Hot Springs chapter, like many other children of alcoholics, he learned quote to lie automatically end quote as one observer put it, without any sense of guilt. Is that is that accurate?
@@ -620,7 +620,7 @@ All right. From Craig in Oklahoma, he says your book is so hot that a lot of peo
 That's what I've run into. I think it's been too hot to handle. I think that a lot of the of the so-called mainstream heavy hitters in the media have have cowered from it. I'm hoping that that being on the bestseller list, the kind of populist reception, word of mouth, the popularity the book has enjoyed, and and from shows like this, that they'll take another look because those are still powerful institutions. I think they have a an obligation to tell their listeners, their viewers, what's going on. But he's quite right. It's been it's been rejected and sort of ignored. Looked, they've been looking the other way.
 
 [01:17:52] Art Bell:  
-And yet it climbs the bestseller list anyway. Roger, for the record, you sound like a happy, bright, energetic guy. you don't have any suicidal tendencies, do you?
+And yet it climbs the bestseller list anyway. Roger, for the record, you sound like a happy, bright, energetic guy. You don't have any suicidal tendencies, do you?
 
 [01:18:02] Roger Morris:  
 No, I, I don't. You know, in doing this book, I had people warn me in Arkansas and elsewhere that there, there was some danger in doing this kind of thing. And, you know, I'm, I was born and raised in the Midwest in Kansas City. I, I guess I'm an old-fashioned patriot who still thinks that that you ought to be able to speak your mind in America. And I'm operating on that premise.
@@ -641,7 +641,7 @@ Yes, Art, this is Russell in Los Angeles.
 Yes, hi.
 
 [01:18:33] Caller 10 (Russell):  
-Yes, Doctor Morris. in your book, you described a surveillance tape with, I think, with Roger Clinton on it and a drug deal.
+Yes, Doctor Morris. In your book, you described a surveillance tape with, I think, with Roger Clinton on it and a drug deal.
 
 [01:18:42] Roger Morris:  
 Yes.
@@ -1027,7 +1027,7 @@ Wow.
 Able, I want to because I was given the gift.
 
 [01:44:11] Art Bell:  
-All right. Well, then let me see you do it. Communicate with me telepathically. give me a message.
+All right. Well, then let me see you do it. Communicate with me telepathically. Give me a message.
 
 [01:44:16] Caller 15 (Holly):  
 I love you.
@@ -2212,7 +2212,7 @@ Well, and I hope you don't.
 All right, thank you very much for the call. The American people need to meet the real Bob Dole. That needs to happen. We'll be right back.
 
 [02:19:28] Art Bell:  
-You ought to thank this radio station because it cares enough for you to have live talk radio on for you instead of regurgitated, recycling, relentless, repetitive repeats. Yes, live right here in the middle of the night. I like this fax. Check this out, Art. If I was Hillary's political advisor and a Bill Clinton strategist, I would advise Hillary, if backed into a political corner in Whitewater, Nannygate, Travelgate, Filegate, or Fingerprints on Documentsgate, whether billing records or FBI files, cry. The answer is to cry. and what would that affect you? You know, you guys out there, you, you real men. Would it affect you if Hillary cried? Now wait a minute, I got to get my Hillary voice. I can do it. Let's see, we go up here and we get to that right there. I didn't mean to do it. I did news a long time ago in Arkansas. I didn't mean.
+You ought to thank this radio station because it cares enough for you to have live talk radio on for you instead of regurgitated, recycling, relentless, repetitive repeats. Yes, live right here in the middle of the night. I like this fax. Check this out, Art. If I was Hillary's political advisor and a Bill Clinton strategist, I would advise Hillary, if backed into a political corner in Whitewater, Nannygate, Travelgate, Filegate, or Fingerprints on Documentsgate, whether billing records or FBI files, cry. The answer is to cry. And what would that affect you? You know, you guys out there, you, you real men. Would it affect you if Hillary cried? Now wait a minute, I got to get my Hillary voice. I can do it. Let's see, we go up here and we get to that right there. I didn't mean to do it. I did news a long time ago in Arkansas. I didn't mean.
 
 [02:20:46] Art Bell:  
 What about it? Would you guys melt as tears course down the cheeks of one Hillary Clinton? East of the Rockies, you're on the air. Good morning.

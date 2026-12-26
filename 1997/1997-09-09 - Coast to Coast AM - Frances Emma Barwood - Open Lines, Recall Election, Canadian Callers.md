@@ -1133,7 +1133,7 @@ So there's kind of an odd justice, and
 If he's really dead, but you know he might well have just sort of taken off and be a feral human being now. Thank you very much for the closet, hard little story, hard little story. What a great environmental statement to cut down a precious tree. God,
 
 [01:38:46] Art Bell:  
-west of the Rockies, you're on the air. Top of the morning.
+West of the Rockies, you're on the air. Top of the morning.
 
 [01:38:47] Caller 17:  
 Good morning to you.
@@ -2288,7 +2288,7 @@ No, I don't think that.
 But
 
 [02:14:59] Art Bell:  
-some of you are.
+Some of you are.
 
 [02:15:00] Caller 27 (Mike):  
 Some, I guess, there's that kind of people everywhere.
@@ -2423,7 +2423,7 @@ Yeah, then some parts of some parts of Vancouver and Alberta, they get like ther
 Somewhat, somewhat, somewhat temperate. Anyway,
 
 [02:17:19] Caller 27 (Mike):  
-that's right. That's right. Yeah.
+That's right. That's right. Yeah.
 
 [02:17:20] Art Bell:  
 Well, listen, I gotta scoot, but thank you very, very much for the call.
@@ -2465,7 +2465,7 @@ No. I would be pretty cool though if it did. But I got to tell you a quick funny
 Yes,
 
 [02:18:38] Caller 28:  
-and we're coming down the highway, and they can see these orange balls of light in the sky. So we stop, we look. It's over the lake, so we go down to the lake, and we're sitting there looking. We're amazed, you know, high-fiving, screaming, and yelling, going woohoo, you know, trying to call them over and everything.
+And we're coming down the highway, and they can see these orange balls of light in the sky. So we stop, we look. It's over the lake, so we go down to the lake, and we're sitting there looking. We're amazed, you know, high-fiving, screaming, and yelling, going woohoo, you know, trying to call them over and everything.
 
 [02:18:57] Art Bell:  
 Really,
@@ -2480,7 +2480,7 @@ You were high. You saw something like that, and you were high-fiving?
 Yeah,
 
 [02:19:02] Art Bell:  
-well, these in the movies, these are exactly the people that get destroyed by beams.
+Well, these in the movies, these are exactly the people that get destroyed by beams.
 
 [02:19:09] Caller 28:  
 Well, that's when I started getting scared. I go, well, said my buddy, we better get back in the car. Let's go somewhere more more lit up because it was like all dark and stuff. We get to we get to lit up area, and we're watching this, and one goes out, and another one lights up right above it, really bright, right over the water. We see smoke. “What’s that?” We looked at each other. Went, “Flares.”
@@ -2675,7 +2675,7 @@ Did you or Ramona have any loss of sleep or anxious moments or insomnia after th
 Yeah, I can tell you about that. It was really sort of strange. At the time that it occurred, we were strangely uncommunicative. I mean, we both said, "Oh my God," and then we just were silent. And then all the way home, we were silent. We came home and sat down, and were silent, and then we began talking about it to each other, comparing notes. You know,
 
 [02:26:29] Caller 30 (Fred):  
-yeah.
+Yeah.
 
 [02:26:29] Art Bell:  
 And we've had many many discussions since then. She doesn't like to talk about it.
@@ -2702,7 +2702,7 @@ Very profound. I imagine it affects people, different people in different ways.
 Yeah,
 
 [02:27:06] Art Bell:  
-but it has and always will be one of the great experiences of my life. I mean, it was so close, and there was. Oh,
+But it has and always will be one of the great experiences of my life. I mean, it was so close, and there was. Oh,
 
 [02:27:14] Caller 30 (Fred):  
 I'll tell you what. You know, like you said earlier this evening, it changes your life forever.
@@ -2960,7 +2960,7 @@ Yeah, they're always doing that. They probably took your plans.
 I don't know, but this temperature thing, you know, it's really got me going because everybody's talking about when when you are in the direct sunlight out there, it's blistering hot, and then when you get into the shade, it's you know it's
 
 [02:42:52] Art Bell:  
-no, I think no, I don't think that's right. I think it's cold and colder. In other words,
+No, I think no, I don't think that's right. I think it's cold and colder. In other words,
 
 [02:42:57] Caller 32:  
 I think so too.
@@ -3095,13 +3095,13 @@ No, I was like six or seven years old. I took it in the house to show my mother.
 Yeah,
 
 [02:45:37] Caller 33:  
-she was she was reading a book or doing a checkbook or doing something.
+She was she was reading a book or doing a checkbook or doing something.
 
 [02:45:40] Art Bell:  
 Yeah,
 
 [02:45:40] Caller 33:  
-she never looked up, and I said, "Look, Mom, I found this airplane. I found this airplane." She goes, "Does it belong to you?" And I said, "No."
+She never looked up, and I said, "Look, Mom, I found this airplane. I found this airplane." She goes, "Does it belong to you?" And I said, "No."
 
 [02:45:47] Art Bell:  
 Well,

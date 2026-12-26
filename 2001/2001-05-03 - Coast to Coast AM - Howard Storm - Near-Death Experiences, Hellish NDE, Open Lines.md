@@ -1388,7 +1388,7 @@ Most people who five times.
 Well, it's a very
 
 [02:18:22] Art Bell:  
-you're you're a you're a slow learner. Five times you went to hell five times.
+You're you're a you're a slow learner. Five times you went to hell five times.
 
 [02:18:27] Caller 10 (Howard):  
 Well, sir, it's a very short experience. I it's it began when I was like this young Christian. I was all way over zealous, and I kept asking God that I could have this hell experience so I could, you know, I don't know, be better understanding or something. And I never should have done it, but it it after the first time it occurred, it occurred the next four times the same way to me, and each each time after the first, I had no control over when it happened, and it always scared me and troubled me. And I was like, " Why did I ever ask such a stupid?"
@@ -1424,7 +1424,7 @@ Well, that's even worse.
 Well,
 
 [02:20:14] Art Bell:  
-in other words, if if if you don't know what you did to bring it on, and you kept getting five little samples, up to five samples of hell. You must, you must have a lot of questions.
+In other words, if if if you don't know what you did to bring it on, and you kept getting five little samples, up to five samples of hell. You must, you must have a lot of questions.
 
 [02:20:26] Caller 10 (Howard):  
 Well, the first time it occurred, it was because I kept asking God for it, and I was foolish. Last shouldn't have, but it kept happening anyway. And what occurred, that what happened was that. I don't,
@@ -1448,7 +1448,7 @@ You are on the air.
 Okay. I would like to ask your permission for something. I you did ask me what I want to talk about, and I did want to talk about your guest, and I still would like to, but with your permission and because I didn't mention this before,
 
 [02:22:02] Art Bell:  
-well, the guest of course is already gone.
+Well, the guest of course is already gone.
 
 [02:22:05] Caller 11:  
 Yeah, I know. I would like to comment on the possible explanation of the whirlpool.
@@ -1484,7 +1484,7 @@ Well, I've heard that methane can do that. Yes.
 Yes, and the density gets less, and therefore it would sink because it's less than water. But anyway, depending on
 
 [02:23:19] Art Bell:  
-but how does that translate into? I could understand that as standing and moving with the ocean as the ocean would move, but here you can clearly see the movement. Do you have a radio on there?
+But how does that translate into? I could understand that as standing and moving with the ocean as the ocean would move, but here you can clearly see the movement. Do you have a radio on there?
 
 [02:23:34] Caller 11:  
 There's a TV on in the base—
@@ -1547,7 +1547,7 @@ One thing I want to say, I have to back up. I've studied these things for 30 yea
 Yes,
 
 [02:26:36] Caller 12 (Eric):  
-when I was under the gas, Art, and I'm still suffering from post traumatic stress because I was misdiagnosed and thrown in a psychiatric ward. It causes psychiatric symptoms. They thought I was crazy.
+When I was under the gas, Art, and I'm still suffering from post traumatic stress because I was misdiagnosed and thrown in a psychiatric ward. It causes psychiatric symptoms. They thought I was crazy.
 
 [02:26:47] Art Bell:  
 Yes.
@@ -1586,7 +1586,7 @@ No. I think our behavior is somewhat shameful.
 Yeah, I do too. And in regards to your guest tonight,
 
 [02:29:04] Art Bell:  
-and you know, as a broadcaster who really didn't think he had much of a chance anyway to talk to Tito up on the space station was a you know grandiose idea, a good idea, but I don't know. There's something I guess about actually calling and then getting told, here's the number in Russia you can call, to talk to an American who had to pay to get up there. I don't know. There's what's wrong with that picture.
+And you know, as a broadcaster who really didn't think he had much of a chance anyway to talk to Tito up on the space station was a you know grandiose idea, a good idea, but I don't know. There's something I guess about actually calling and then getting told, here's the number in Russia you can call, to talk to an American who had to pay to get up there. I don't know. There's what's wrong with that picture.
 
 [02:29:28] Caller 13 (Steve):  
 I don't know. It's just. I don't know. It's pretty disgusting. I'm really disgusted with it, especially with all the rest of the nations again. You know, totally against us right now. I think it's a bad time to be so belittling.
@@ -1751,7 +1751,7 @@ Wow!
 When I read this,
 
 [02:38:37] Art Bell:  
-wow!
+Wow!
 
 [02:38:37] Caller 16 (Geology John):  
 I figured our navy must be working on developments, and then I got to thinking, my God, if they lit off something like that and a submarine reached that kind of speeds, what kind of wake would it leave?
@@ -1805,7 +1805,7 @@ Fire away.
 This came to me one morning after listening to one of your shows. If sometime in the future you happen to be a professional time traveler, say you did it for a living,
 
 [02:40:54] Art Bell:  
-sure.
+Sure.
 
 [02:40:55] Caller 17 (Ray):  
 Okay, and you work for a certain agency, and this agency, of course, gave you certain assignments to be at certain places at certain times in the continuum.
@@ -1934,7 +1934,7 @@ Yeah, you used to beat them all the time when you were on before. So that's a no
 So come springtime,
 
 [02:44:00] Caller 19 (Dave):  
-yeah,
+Yeah,
 
 [02:44:03] Art Bell:  
 we'd be knocking on their door with numbers.
@@ -2162,7 +2162,7 @@ Kind of went into this. One of the times when I tried to astral astral project, 
 Benevolent beings. Nobody in particular. Just
 
 [02:49:40] Caller 22:  
-no. Just someone who would, you know, kind of help me through it.
+No. Just someone who would, you know, kind of help me through it.
 
 [02:49:43] Art Bell:  
 Yes.

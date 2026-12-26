@@ -3011,7 +3011,7 @@ The Free World Press publishes the book, and it's handled by the University of T
 So let's say that again: the Free World Press,
 
 [02:55:48] Paul Coulbeck:  
-yes,
+Yes,
 
 [02:55:48] Art Bell:  
 which is handled by who? The Toronto,
@@ -3029,7 +3029,7 @@ my my pressing company. Yes, pressing for a free world.
 Right,
 
 [02:56:01] Paul Coulbeck:  
-and I'm working through the University of Toronto fulfillment. University of Toronto Press fulfillment to have my book.
+And I'm working through the University of Toronto fulfillment. University of Toronto Press fulfillment to have my book.
 
 [02:56:15] Art Bell:  
 So they're the ones that ship it out.
@@ -3050,7 +3050,7 @@ So go ahead, caller.
 Oh,
 
 [02:56:28] Art Bell:  
-hello. Hello. Hi. Oh no, wait a minute. Was it you on the air? When? Earlier before the break.
+Hello. Hello. Hi. Oh no, wait a minute. Was it you on the air? When? Earlier before the break.
 
 [02:56:34] Paul Coulbeck:  
 I just answered your question.
@@ -3116,7 +3116,7 @@ I understand, but you were not actually on the air before the break. That's the 
 Okay. My brother was abducted, and he was taken up and given plans for a very similar motor, and we have built one of these. This motor weighs 38 pounds. This model that we have built. When we engaged this, the first one that we engaged went down to 32 pounds. I'm a truck driver, and we were down near Carlsbad Caverns, and we engaged it down near the caverns, and this thing took off and destroyed itself. And so I'm really curious. I'm wondering if
 
 [02:57:53] Art Bell:  
-wait, wait, wait, wait, wait. Are you saying that you built virtually the same engine from plans that are out there?
+Wait, wait, wait, wait, wait. Are you saying that you built virtually the same engine from plans that are out there?
 
 [02:58:01] Caller 15 (Daniel):  
 The plans are in the crop circles, Art. Art, you can find these plans anywhere in the world. Anybody can find these plans, Art. I ask your guest. These plans are given to us. They've been given to us for years. Now I actually found a lot of these plans in the crop circles.
@@ -3245,7 +3245,7 @@ What do you have to say, Paul?
 I,
 
 [03:05:55] Art Bell:  
-in other words, does any of this mesh with? I don't even know what your religion is, or if you're religious at all, or anything about you. Are you religious, Paul?
+In other words, does any of this mesh with? I don't even know what your religion is, or if you're religious at all, or anything about you. Are you religious, Paul?
 
 [03:06:09] Paul Coulbeck:  
 I believe in God, and yes, I would say I'm a religious person.
@@ -3263,7 +3263,7 @@ insanities on earth
 yeah and people would start doing insane things it would just
 
 [03:06:57] Art Bell:  
-gee I'm glad that hasn't begun yet
+Gee I'm glad that hasn't begun yet
 
 [03:06:59] Paul Coulbeck:  
 and that at the same time that this was happening that they would try to do something that was going to put off some kind of a pulse or something that would raise the intelligence level of the people on Earth.
@@ -3272,7 +3272,7 @@ and that at the same time that this was happening that they would try to do some
 That'd be a welcome beaming,
 
 [03:07:15] Paul Coulbeck:  
-wouldn't that be right? So I don't I don't know if that's talked about in any religious books or anything, but that's some of the things that they had had put forward.
+Wouldn't that be right? So I don't I don't know if that's talked about in any religious books or anything, but that's some of the things that they had had put forward.
 
 [03:07:27] Art Bell:  
 Knowledge of the krill.
@@ -3293,7 +3293,7 @@ Ah, you can get it, but you've got to get the photos on my website. The book wil
 It's 228 pages, and there's a index and a glossary, and it's reader-friendly type. And
 
 [03:08:03] Art Bell:  
-all right,
+All right,
 
 [03:08:06] Paul Coulbeck:  
 it's it's pretty, it's it's it's nice.
@@ -3488,7 +3488,7 @@ Yeah, yeah, and maybe maybe a very ancient one at that.
 And they're not really using any. They're not like like we carry fuel around with us. They're not carrying any fuel. Yeah, I hear you. You know,
 
 [03:21:25] Art Bell:  
-oh no, I hear you. The fuel, the fuel. Actually, if that theory is correct, is all around them. It's everywhere.
+Oh no, I hear you. The fuel, the fuel. Actually, if that theory is correct, is all around them. It's everywhere.
 
 [03:21:31] Paul Coulbeck:  
 It's everywhere.
@@ -3533,7 +3533,7 @@ Oh yeah, yeah, I recall very well. Yes, of course. Wayne would come back and tel
 Well, we transmitted with that, so I know this magnetic stuff works. I mean, it's just a new science, basically,
 
 [03:23:51] Art Bell:  
-and well, or a very old science.
+And well, or a very old science.
 
 [03:23:54] Caller 20 (Bob):  
 Well,
@@ -3545,7 +3545,7 @@ being rediscovered,
 we it took us a tenth of a watt to transmit 2,500 miles, and that was just a spinoff of what we were really working on. And so, just by the inspiration that Daniel, you know, had it started giving us ideas on different things that we could actually do with this stuff, and none of it was written in books. It just
 
 [03:24:24] Art Bell:  
-well, listen. Thanks for the call. We've got to run. It's written in books now. It's written in this book. West of the Rockies. You're on the air with a Paul Coulbeck. Hi.
+Well, listen. Thanks for the call. We've got to run. It's written in books now. It's written in this book. West of the Rockies. You're on the air with a Paul Coulbeck. Hi.
 
 [03:24:35] Caller 21:  
 Hi, Art.
@@ -3587,13 +3587,13 @@ Yes.
 One in the summer of 1977 flew off and disappeared. And
 
 [03:25:30] Art Bell:  
-do you know who built it and where it left from?
+Do you know who built it and where it left from?
 
 [03:25:33] Caller 21:  
 I know Daniel built it, and yes, I know where. I don't know if I should say exactly where. know, it was in Western Canada,
 
 [03:25:49] Art Bell:  
-and it was under control.
+And it was under control.
 
 [03:25:51] Caller 21:  
 Ah, no, that's why it flew away, but it did not blow up.
@@ -3605,7 +3605,7 @@ Oh well, yes, we're aware. We're certainly aware of that, Paul. That would be th
 Yes,
 
 [03:26:06] Art Bell:  
-that'd be the one. Yes.
+That'd be the one. Yes.
 
 [03:26:09] Caller 21:  
 Uh huh. And also, I want to ask Paul. Also, I have many pictures of the early prototypes.
@@ -3665,7 +3665,7 @@ You want to tell that story? Thank you, ma'am. Please tell the story.
 Shortly after he had been abducted, and he had, I believe, he had moved to Ontario. The aliens visited him again,
 
 [03:27:51] Art Bell:  
-yes,
+Yes,
 
 [03:27:51] Paul Coulbeck:  
 by automobile, and this is in the late seventies,
@@ -3704,7 +3704,7 @@ And they walked right by him as if he wasn't there. They walked in to see his wi
 She's multiple handicapped. That's right. You said she was disabled,
 
 [03:28:58] Paul Coulbeck:  
-and to hear her speak, you can't understand her. They went into her room and began speaking with her and told her that they were there to see her, and they did something where she spoke normally. They just-
+And to hear her speak, you can't understand her. They went into her room and began speaking with her and told her that they were there to see her, and they did something where she spoke normally. They just-
 
 [03:29:22] Art Bell:  
 Oh, that would be a miracle by our standards.
@@ -3779,7 +3779,7 @@ I yeah. Does this kind of thing surprise you, Paul?
 No, I hear this quite a bit, but I'm madly taking notes. I'm going to be checking out a lot of these things, and actually, I've decided that since our friend doesn't believe that these are these pictures were from segments of a video, I'm going to upload them and put them on Starry TV, and they can go and check them out. And I'll send you some copies so you can put it on your
 
 [03:32:46] Art Bell:  
-well. Listen, I yeah, please go ahead, but don't worry, I believe you, ma'am. To you, to you, does all of this have the ring of truth and logic to it?
+Well. Listen, I yeah, please go ahead, but don't worry, I believe you, ma'am. To you, to you, does all of this have the ring of truth and logic to it?
 
 [03:32:56] Caller 22 (Julie):  
 Oh, you know, my brother, I guess when he was young. He had a huge fever, and my mom saw a light outside the window. He was gone. She's panicking because he's not even there. And a couple hours later, he showed up on the front step, and his fever was gone, and he was fine. Things like that happen in my life. I believe I think there's other people that know somebody, or you know, and it's just such a big truth. We have such a feeling of joy when you think about things. I think I'm not a coo, whatever. I'm pretty normal, and it's just a feeling that you get, the inner knowing that it something is true. There's

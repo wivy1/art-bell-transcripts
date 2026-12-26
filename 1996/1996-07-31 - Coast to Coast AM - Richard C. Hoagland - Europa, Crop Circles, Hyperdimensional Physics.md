@@ -261,7 +261,7 @@ It's that kind of repeated encounter with people who don't seem to want to know,
 No, that's right. No, it's understandable, actually, that they would, or that might threaten some paradigm, and along with it, careers that they have established. There could be a lot of motivations for that. Well,
 
 [00:17:49] Richard C. Hoagland:  
-See, this was in the nature, and because I know Bruce, and we've had many, many conversations, I'm not really telling you the tales out of school here, because he has left the United States. Bruce DePalma is no longer on American soil. he does not feel safe here. He has gone halfway around the world, and I am in touch with him from time to time. And I think he hears your show by means of tape or something.
+See, this was in the nature, and because I know Bruce, and we've had many, many conversations, I'm not really telling you the tales out of school here, because he has left the United States. Bruce DePalma is no longer on American soil. He does not feel safe here. He has gone halfway around the world, and I am in touch with him from time to time. And I think he hears your show by means of tape or something.
 
 [00:18:09] Art Bell:  
 There are many who listen that way.
@@ -317,7 +317,7 @@ Well, but I'm for the people in our audience who may not have come up this curve
 Sure.
 
 [00:21:57] Richard C. Hoagland:  
-And like me, who used to think that I was dealing with dumbness and stupidity, and now think that we're dealing with anything but dumbness and stupidity. All right. it requires this kind of backstory to get them to see that when they see something on CNN, when they see the FBI on a witch hunt on a poor dumb Bubba, all right, who happens to be at the wrong place at the wrong time and to become a scapegoat, they don't quite leap where everybody wants them to leap, but they reserve judgment and demand to see real evidence Because we live in a culture art where so much is manipulated for an objective, and in the sciences, the nice thing is the universe will tell you the truth if you simply do your own homework. If you don't listen to the authority figures, if you go and do it yourself.
+And like me, who used to think that I was dealing with dumbness and stupidity, and now think that we're dealing with anything but dumbness and stupidity. All right. It requires this kind of backstory to get them to see that when they see something on CNN, when they see the FBI on a witch hunt on a poor dumb Bubba, all right, who happens to be at the wrong place at the wrong time and to become a scapegoat, they don't quite leap where everybody wants them to leap, but they reserve judgment and demand to see real evidence Because we live in a culture art where so much is manipulated for an objective, and in the sciences, the nice thing is the universe will tell you the truth if you simply do your own homework. If you don't listen to the authority figures, if you go and do it yourself.
 
 [00:22:47] Art Bell:  
 Well, that's why we have you here.

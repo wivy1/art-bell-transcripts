@@ -1549,7 +1549,7 @@ Okay. When the new Congress comes, when the new Congress comes in, can they chan
 Well, I guess they could, but I don't think they would. And so I think the only way that we can approach this is to flood Bob Dole and others in Congress with a request that they not do it in the lame duck session, that they stop that, and absolutely wait until the new Congress gets in, and everybody has a chance to read it and understand it, and then vote on it. We've got to stop the vote coming up this stupid one day session.
 
 [01:39:55] Caller 27 (Mark):  
-Yeah. exactly, and I think that you know, honestly, that's what they're going to do, and I can't imagine. It's like, like I said, Ralph Nader said, it's a, it's a NAFTA on steroids. I was reading that Macrovina report.
+Yeah. Exactly, and I think that you know, honestly, that's what they're going to do, and I can't imagine. It's like, like I said, Ralph Nader said, it's a, it's a NAFTA on steroids. I was reading that Macrovina report.
 
 [01:40:09] Art Bell:  
 Yeah, well, Nader's right in this case.
@@ -2138,7 +2138,7 @@ That's it. Absolutely great news. Thank you very much. You notice when it's goin
 Well, I’ll tell you what, Mr. Tobacco Company Hearings Waxman has got his candle burning from both ends. He's really upset. The tobacco company CEOs no longer will be called down for further grillings. Waxman's out, and so are the tobacco hearings. Ah, ah, ah. Good morning, Art. Since you've gone through all the work of putting out a newsletter, why don't you extend that idea to include a calendar? I think they'd sell like hotcakes. You could have a picture of yourself in your studio doing the show, possibly with a cat sitting in your lap. Then a picture of the rabbits. How about a picture of Area 51? Oh yeah, that'd be good. Say a picture of you and your wife in Alaska in February. Maybe a picture of Peru. How about a picture of all the people that own and run the network? I'm sure you could think of a lot of other pictures to fill the 12 months. Why don't you ask your callers what they think of the idea? Make great gifts too. Jim at KSMA in Santa Maria. I don't know, Jim. Sounds a little homey. But we do have a fantastic newsletter, and I've got it. I'll soon be giving you the date, but the date is coming up for the cutoff of the mailing of the first edition of this incredible newsletter called After Dark, the Art Bell Newsletter, and it's hot stuff. I've got a copy of it right here, and you can have a copy of it too if you order quickly. You must get this done. I'm telling you, the number to call to order the newsletter. It's only $29.95 for a full year. The inaugural edition, the collector's version, is about to come out. I'm telling you, get it done. Order now. Here's how. You can call right now. 1-800-917-4278. That's 1-800-917-4278. Visa and MasterCard at that number only. And if you want, you can send a check or money order, whatever, to Chancellor Broadcasting or the Art Bell Newsletter, 744 East Pine, 744 East Pine, like pine tree. Central Point, Oregon. Central Point, Oregon, and the zip code is 97502, 97502. Get it done now, because or else you're going to miss the inaugural edition. Art, now that the Republicans have taken the House and Senate, they had better make sure they produce. I noted Newt Gingrich was on the bandwagon, and several other Republicans were throwing stones at the Democratic Party. I would remind them of this quote: " Walk softly and carry a big stick." Now we have the stick; we should be sure to walk softly. If the Republican Party continues its verbal assaults on Clinton and other Democrats, they'll raise their ire, cause them to become defensive, and use every available avenue to shut down their success. Remember, we have a majority. We did not take over the whole Congress. Well, that is worth remembering because the Democrats have had the power for a long time, and it did not help them all that much. So we've got to be very careful how we navigate. I'm not so worried about the assaults on Clinton and the Democrats. I'm concerned about getting something done. If it is either voted down, in other words, we can't get our majority to stick together. That's one thing to worry about, and the other, of course, is veto. And we've got to be very careful. They can do to us what was done to them. On the wild card line, you're on the air. Hi,
 
 [02:15:10] Caller 38 (Pat):  
-hi. This is Pat from Independence, Missouri.
+Hi. This is Pat from Independence, Missouri.
 
 [02:15:13] Art Bell:  
 Hi, Pat.
@@ -2216,7 +2216,7 @@ I have a kind of a scenario here. Been listening to your show for some time. I j
 I'm sure he did, yes.
 
 [02:17:35] Caller 39:  
-and another, I guess, a Mexican-American spokesman said they would fight in the streets and in the courts. I understand Mrs. Clinton's in getting an interview with the BBC tomorrow, so she's out of the country. The president's going to the Orient. Been listening to your program with Mr. McAlvany,
+And another, I guess, a Mexican-American spokesman said they would fight in the streets and in the courts. I understand Mrs. Clinton's in getting an interview with the BBC tomorrow, so she's out of the country. The president's going to the Orient. Been listening to your program with Mr. McAlvany,
 
 [02:18:00] Art Bell:  
 Don McAlvany.
@@ -2498,7 +2498,7 @@ In a minute, let them do it. Let them have their way. Sure. I mean, why not? It'
 Yeah,
 
 [02:26:41] Caller 42 (Bob):  
-yeah. I don't have a fax machine, and that kind of puts people at a disadvantage that don't have a fax machine.
+Yeah. I don't have a fax machine, and that kind of puts people at a disadvantage that don't have a fax machine.
 
 [02:26:46] Art Bell:  
 Well, I don't know what to say about that.
@@ -2567,7 +2567,7 @@ Well, I agree. I think the demonstrations are showing that also right now.
 Yeah,
 
 [02:28:32] Caller 43:  
-in California, I saw this one illegal stand up there, and he said, "Better get used to it. We're here to stay." Well, I like to tell the illegals, you better get used to it. One eighty-seven's here to stay, and the other states are going to start all suit. Here,
+In California, I saw this one illegal stand up there, and he said, "Better get used to it. We're here to stay." Well, I like to tell the illegals, you better get used to it. One eighty-seven's here to stay, and the other states are going to start all suit. Here,
 
 [02:28:50] Art Bell:  
 here. Well, it shouldn't have to happen, sir. One eighty-seven will be tested in the courts, and it will eventually force the federal government to do what they should be doing. We don't need individual states trying to enforce their own border areas, trying to enforce their own. You see, immigration and law and the border-that's the job of the federal government. And what we want to do is force them to do their job.
@@ -2603,7 +2603,7 @@ Yes.
 Huh. Well, I'd heard about this before, but it also was brought up on the Rush Limbaugh show a couple weeks ago, where one of some, either Jack Kemp or Bill Bennett, one of those, showed him these bills and actually cut the bill apart. Ever since nineteen, I think it's 1991, they
 
 [02:31:51] Art Bell:  
-well, they've got a metal thread in them.
+Well, they've got a metal thread in them.
 
 [02:31:53] Caller 44:  
 Yeah, that's what she was, and he claimed on his show that the that Kemp or whatever had told him that they that the to go into the airport that that it could actually tell you how much these threads will actually tell how much money that you have in your pocket.
@@ -2666,7 +2666,7 @@ right?
 Yeah,
 
 [02:33:27] Caller 45 (Rita):  
-but I think that I think they're finally realizing that I think we had a lot of Republicans to start with, but they were in the closet and they never admitted it. But I think it really showed at this election that there are a lot more out here than we think there are.
+But I think that I think they're finally realizing that I think we had a lot of Republicans to start with, but they were in the closet and they never admitted it. But I think it really showed at this election that there are a lot more out here than we think there are.
 
 [02:33:46] Art Bell:  
 Well, I'm sure that's true, Rita, and there are a lot of people who call themselves Democrats who look at the Clinton administration and gun control and that sort of thing and say, " Well, that's I'm a Democrat, but that's not my stuff."
@@ -2684,7 +2684,7 @@ But as I said, with the money too. Also, I had heard about this long time ago. I
 Yeah, I was thinking the same-
 
 [02:34:26] Caller 45 (Rita):  
-couldn't you just imagine this girl at the airport saying, " You know, how are you going to live out there with such little money?"
+Couldn't you just imagine this girl at the airport saying, " You know, how are you going to live out there with such little money?"
 
 [02:34:32] Art Bell:  
 Yeah.
@@ -2858,7 +2858,7 @@ Well, I know, but hold on. I want to take these one at a time. Okay. If we write
 Yeah, and I agree, and you can also get rid of some of the damage if you like do the do what you're suggesting with the immediate check on the handgun purchases to water down the Brady bill. But
 
 [02:39:56] Art Bell:  
-very good.
+Very good.
 
 [02:39:57] Caller 47:  
 If you look at the polls, that's a loser. Those two issues are a loser for the Republicans.
@@ -2891,7 +2891,7 @@ And this plan for America. If you look at the things that they're putting out, t
 Well, yes, but it is. It is as I just finished preaching about. Possible the Republicans could make a mistake and go as far to the right as the Democrats did to the left, which blew it for them. So
 
 [02:43:16] Caller 48:  
-no, they're not gonna.
+No, they're not gonna.
 
 [02:43:17] Art Bell:  
 Yeah, I agree with you. Hopefully, they're not.
@@ -2930,10 +2930,10 @@ That's what you're talking about.
 But the same thing's happening with this guy. The House has no vote on this. This is already cut and dried. It's on a fast track. And
 
 [02:44:15] Art Bell:  
-well, there there will be X number of hours of debate in the House. of debate in the House, hours of debate in the Senate, and that'll be it.
+Well, there there will be X number of hours of debate in the House. of debate in the House, hours of debate in the Senate, and that'll be it.
 
 [02:44:21] Caller 48:  
-And they can't take this thing out with the Washington Post. They're giving them millions and all that. They don't want that in there, and they're going to try and stop it in the Senate. But what I wanted to tell your listeners is, if they think, well, if these guys, they can't take out anything about abortion. Don, that's all peanuts. These guys are worried about taxes, jobs, national defense, and cutting the budget. This other stuff is all sideshows. Now, when they go through this and they do it right, when they bring up this Contract for America, these certain things that they're bringing up, 75 to 85% of the people back all these things. And when they bring this out, and Gingrich will, and I don't think Dooley is very good. He placates this Clinton. I think this Phil Gramm would be a great man for president. the guy he speaks slow, and he brings out his point.
+And they can't take this thing out with the Washington Post. They're giving them millions and all that. They don't want that in there, and they're going to try and stop it in the Senate. But what I wanted to tell your listeners is, if they think, well, if these guys, they can't take out anything about abortion. Don, that's all peanuts. These guys are worried about taxes, jobs, national defense, and cutting the budget. This other stuff is all sideshows. Now, when they go through this and they do it right, when they bring up this Contract for America, these certain things that they're bringing up, 75 to 85% of the people back all these things. And when they bring this out, and Gingrich will, and I don't think Dooley is very good. He placates this Clinton. I think this Phil Gramm would be a great man for president. The guy he speaks slow, and he brings out his point.
 
 [02:45:09] Art Bell:  
 I like Phil Gramm,

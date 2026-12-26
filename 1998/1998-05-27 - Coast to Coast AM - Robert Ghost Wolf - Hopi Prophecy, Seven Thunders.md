@@ -977,7 +977,7 @@ But when you've got five heavenly bodies directly in line with the sun, turning 
 Well, that'll be
 
 [01:16:19] Robert Ghost Wolf:  
-you're going to see like high tides and floods, and who knows what's going to happen emotionally.
+You're going to see like high tides and floods, and who knows what's going to happen emotionally.
 
 [01:16:25] Art Bell:  
 And then in the second thunder, also you mention the ocean beginning to die, and much marine life escaping to land. Very very interesting.
@@ -1595,7 +1595,7 @@ Yeah, that's it. So stay right where you are, and then we're going to take phone
 Regarding the fact as to whether the Hopi elders, the Hopi Sinum, are no longer living in the way that they did or no longer practicing the ancient ways, that's not so. That is not so at all. Maybe it's a lot less than it ever was. Maybe there's a lot fewer elders all over, not just Hopi. You go up to Alaska. You go up to New England. You go up to Canada. You can go down to South America. Many of the old ways are being brought back, and people are doing ceremony now where they haven't done it for hundreds of years, not for the purposes of any malicious anything, they're doing it because they know that now's the time to let their voices be heard, because literally the world we live in is collapsing at a very rapid pace,
 
 [02:23:51] Art Bell:  
-and toward that end, I we did it before the break. The prophecies from Last Cry, your book, Last Cry.
+And toward that end, I we did it before the break. The prophecies from Last Cry, your book, Last Cry.
 
 [02:23:59] Robert Ghost Wolf:  
 Right.
@@ -1637,7 +1637,7 @@ Right. And we had some pictures up the last time you were on the program on the 
 Yes,
 
 [02:31:22] Art Bell:  
-and a lot of people have been asking about it. And if they go up there tonight, right now, to my website, sometime between tonight tomorrow, I assume it'll be up for 24 hours easily.
+And a lot of people have been asking about it. And if they go up there tonight, right now, to my website, sometime between tonight tomorrow, I assume it'll be up for 24 hours easily.
 
 [02:31:32] Robert Ghost Wolf:  
 They can link right over to my site.
@@ -1676,7 +1676,7 @@ I don't know if they're going to run that. They'll have to find out when they do
 No, they're not retouched,
 
 [02:33:35] Robert Ghost Wolf:  
-and I will be, by the way, going down to Arizona here in a couple of days to look at a pyramid.
+And I will be, by the way, going down to Arizona here in a couple of days to look at a pyramid.
 
 [02:33:42] Art Bell:  
 Oh, really? All right. Well, let's leave that one alone until you come back. Otherwise, people will beat you to it. So don't say any more about it. All right. Good deal. Here we go. First time caller line. You're on the air with Robert Ghost Wolf. Where are you, please?
@@ -1727,7 +1727,7 @@ And they're definitely into the old ways. As a matter of fact, I'm going to be g
 with. I'm very fascinated by them. I really
 
 [02:35:09] Robert Ghost Wolf:  
-their maps are extremely accurate. They're the most accurate source that we have of telling how the planets move and the solar systems move, and they are accurate to an unbelievable degree.
+Their maps are extremely accurate. They're the most accurate source that we have of telling how the planets move and the solar systems move, and they are accurate to an unbelievable degree.
 
 [02:35:24] Caller 7:  
 How could I find out more about them? Do you have any idea?
@@ -1796,7 +1796,7 @@ Well, right now where you're at is a very bad place to breathe air.
 Yes,
 
 [02:36:58] Robert Ghost Wolf:  
-and that's that's not going to go away for a while. And as these volcanoes begin to increase in activity, I mean they're already erupting, but as as they begin to explode and move around, things are going to get very volatile down there, and you're going to see a lot of flooding in around the delta areas because you're going to have that whole Mississippi Valley, that whole Mississippi River is going to be very strongly affected, and so will the Great Lakes, because as as the volcanoes start to increase in their activity, the temperature is going to like really go up. We're already, I mean, the ice is receding at such a rate you can almost watch it.
+And that's that's not going to go away for a while. And as these volcanoes begin to increase in activity, I mean they're already erupting, but as as they begin to explode and move around, things are going to get very volatile down there, and you're going to see a lot of flooding in around the delta areas because you're going to have that whole Mississippi Valley, that whole Mississippi River is going to be very strongly affected, and so will the Great Lakes, because as as the volcanoes start to increase in their activity, the temperature is going to like really go up. We're already, I mean, the ice is receding at such a rate you can almost watch it.
 
 [02:37:39] Art Bell:  
 Oh, it's true. You
@@ -1823,7 +1823,7 @@ Unfortunately, I'm not that familiar with the seven trumpets. But I'm sure that 
 I'm sure there are too, uh, the parallels to—
 
 [02:38:18] Robert Ghost Wolf:  
-maybe you can send me a copy of them.
+Maybe you can send me a copy of them.
 
 [02:38:20] Art Bell:  
 Anyway, we're hearing what it is you have to say tonight, and I genuinely appreciate that. Give that phone number one more time, would you please?

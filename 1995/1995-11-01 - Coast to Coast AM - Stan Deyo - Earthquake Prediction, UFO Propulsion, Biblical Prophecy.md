@@ -1575,7 +1575,7 @@ Yes.
 A weird thing happened, and I had some relatives of mine from Cincinnati. We went to New Orleans, and on our way back, we had to drop a friend of ours off in Natchez,
 
 [01:26:03] Art Bell:  
-right,
+Right,
 
 [01:26:04] Caller 18 (Mark):  
 Mississippi, right. And he said on the way back, you know, he dropped us off. He said, " Just take this little Highway 61 straight into Memphis."
@@ -1671,7 +1671,7 @@ is true, isn't it?
 We're going to take over the world,
 
 [01:37:22] Art Bell:  
-and you're probably part of the hierarchy. You probably got big old high boots on, and yeah, I know you, Steve.
+And you're probably part of the hierarchy. You probably got big old high boots on, and yeah, I know you, Steve.
 
 [01:37:29] Caller 19 (Steve):  
 Well, you know, actually, the question I wanted to ask you about has some relation to some friends I know that are kind of high up.
@@ -1737,7 +1737,7 @@ I understand, and I appreciate you airing it. But all of us have to realize it's
 Ah yes, hello. I was pertaining to
 
 [01:39:24] Art Bell:  
-where? Where are you calling from, sir?
+Where? Where are you calling from, sir?
 
 [01:39:26] Caller 20:  
 Oh, this Crown Point, New York.
@@ -1866,7 +1866,7 @@ I'm a very good friend of Gordon's, and we stay in very close touch. And this is
 Well, you realize that Scallion isn't the only one that's saying this. A lot of these prophecies were prophesied by people like Edgar Cayce and
 
 [01:44:21] Art Bell:  
-absolutely
+Absolutely
 
 [01:44:22] Caller 22:  
 and Nostradamus and a few other people.
@@ -2013,7 +2013,7 @@ Right.
 So,
 
 [01:51:04] Caller 23:  
-well, you do it very well, by the way.
+Well, you do it very well, by the way.
 
 [01:51:05] Art Bell:  
 Thank you.
@@ -2397,7 +2397,7 @@ I've got a brother named Steve.
 Oh,
 
 [02:00:54] Caller 27:  
-well, he has been Henry, but he's getting nicer with age.
+Well, he has been Henry, but he's getting nicer with age.
 
 [02:00:58] Art Bell:  
 You see, you see now there is something even about your Steve. It's all Steves, ma'am. And there's a there's a growing conspiracy. Listen, I'm at a break point here, and so I'm going to have to go.

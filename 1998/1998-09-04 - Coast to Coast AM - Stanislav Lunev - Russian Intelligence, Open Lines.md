@@ -2018,7 +2018,7 @@ Okay.
 All right,
 
 [03:04:50] Caller 15 (Brian):  
-and I'll just I'll just go the archives over the net, listen to it, and get it that way.
+And I'll just I'll just go the archives over the net, listen to it, and get it that way.
 
 [03:04:54] Art Bell:  
 That's the way to do it.
@@ -2075,7 +2075,7 @@ Really? For what group?
 Well, I've been. I mean, this is just on what this is hearsay. What I'm saying, but
 
 [03:06:34] Art Bell:  
-no, I know we've got.
+No, I know we've got.
 
 [03:06:35] Caller 16:  
 I had a. I have a.
@@ -2087,7 +2087,7 @@ Which one? Which one? Which one are you assigned to go to in the case of war?
 Oh no, myself, no, no, nothing,
 
 [03:06:45] Art Bell:  
-nothing, huh?
+Nothing, huh?
 
 [03:06:46] Caller 16:  
 Right. I mean, that's what I'm saying: is that our leaders have a place to go, but we don't have anywhere to go.
@@ -2132,7 +2132,7 @@ nowhere.
 Yeah,
 
 [03:08:12] Caller 16:  
-nowhere. I live in Louisiana, and I'm in New Orleans right now, and we just had the problem with the storms. There's nowhere to go in that case, we had you know Earl coming right for us at one point. I knew, and all they could tell us was either batten down the hatches or get the hell out of Dodge.
+Nowhere. I live in Louisiana, and I'm in New Orleans right now, and we just had the problem with the storms. There's nowhere to go in that case, we had you know Earl coming right for us at one point. I knew, and all they could tell us was either batten down the hatches or get the hell out of Dodge.
 
 [03:08:30] Art Bell:  
 Did they really say?
@@ -2246,7 +2246,7 @@ He was walking down to the ocean one day, and he was looking at the water, and i
 Yes,
 
 [03:15:34] Caller 18 (John):  
-and there was a dock, and there was this girl at the end of the dock swinging around a pole. And he walked down the dock, and he went up, and he asked the girl, he goes, "What are you doing?" And the girl goes, " I'm just swinging around the pole." And he goes, " How come the water's such a weird color?" And the girl goes, " Well, everything in the water is dead, and anything that touches the water is dead."
+And there was a dock, and there was this girl at the end of the dock swinging around a pole. And he walked down the dock, and he went up, and he asked the girl, he goes, "What are you doing?" And the girl goes, " I'm just swinging around the pole." And he goes, " How come the water's such a weird color?" And the girl goes, " Well, everything in the water is dead, and anything that touches the water is dead."
 
 [03:15:53] Art Bell:  
 Yeah, there is more and more people having those kinds of dreams. Gee, thanks for that. As sleep time for me approaches, thanks. If you want the pants scared off of you, go take a look at the latest submission we have for the third secret of Fatima. This one comes from a 16-year-old Las Vegas boy, and it has the ring of truth to it. It's on my website now. Sometime this weekend, you're going to want to be sure to get up there and take a look, see, and read it, and see what you think. There are certain elements of it that just ring true. First-time caller line, you're on the air. Hi.
@@ -2549,7 +2549,7 @@ thank you. In some ways, you really are correct. I'm more considerate. As a matt
 No,
 
 [03:30:29] Art Bell:  
-it is wrong.
+It is wrong.
 
 [03:30:30] Caller 25:  
 Not doing the proper thing by doing those experiments to try to make people be unified in a positive consciousness and to stop killing each other and to bring people to do positive things for each other. There can never be negative repercussions from positive things that are done from the heart without personal aggrandizement in mind.

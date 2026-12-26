@@ -509,7 +509,7 @@ And he's starting to think about what it could do to him with that beak, and sud
 All right. Well, here's a hard one for you, and it's the one that goes to all the Bigfoot guys, and that is, if something this out of our normal frame of reference is seen by somebody, whether it's in the woods or wherever it is, there are some people who say, "Look, take a gun, shoot the thing. We'll get it. We'll dissect it. We'll do all the things that a lot of people hate to think about, and we'll find out what it is and and everything we can about it. And and for that reason, it should be shot. Other people say no, never, never, never would. You know, a lot of people don't want anything to be shot, and
 
 [01:06:46] Linda S. Godfrey:  
-mm-hmm.
+Mm-hmm.
 
 [01:06:47] Art Bell:  
 Which which camp are you in?

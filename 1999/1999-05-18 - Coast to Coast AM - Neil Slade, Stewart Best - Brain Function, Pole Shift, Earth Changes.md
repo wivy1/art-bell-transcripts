@@ -1933,7 +1933,7 @@ Okay.
 That's 21 zeros out towards the end,
 
 [02:09:27] Art Bell:  
-it's almost like our budget.
+It's almost like our budget.
 
 [02:09:28] Caller 3:  
 You get it zipping around at about how I don't know exactly how fast it rotates, but you're talking about something in the order of about three and a quarter times ten to the forty-one joules of energy. If you can't stop that, even if you were to shift the pole, you know, the insides of the Earth, they were to flip sides completely. I don't see how it could stop. Talking about a tremendous amount of weight.
@@ -1954,7 +1954,7 @@ Well, even well, that's what you get though, and that even mainstream science no
 Oh, I believe the polar shifts of well magnetic polar shifts. I believe that's occurred because I've seen magnetic maps of the Earth, and there are bits and pieces when there's a great concentration of northern, I guess, north pole magnetism at the northern pole of the Earth, and
 
 [02:11:09] Art Bell:  
-it's moving around. By the way,
+It's moving around. By the way,
 
 [02:11:11] Caller 3:  
 yeah, and it's splotchy right around the equator. It shifts, and it does. You know, I've seen documented evidence that this thing that the magnetic poles will shift.
@@ -1978,31 +1978,31 @@ Then how do you account? Excuse me for taking your case, Stewart. But what about
 Well, I mean, if a woolly mammoth dies after eats,
 
 [02:12:29] Art Bell:  
-instantly frozen, sir. In an area where there was vegetation, and now there's nothing but thousands of feet of ice. I mean,
+Instantly frozen, sir. In an area where there was vegetation, and now there's nothing but thousands of feet of ice. I mean,
 
 [02:12:36] Caller 3:  
-well, I mean, if a if if a woolly mammoth were walking along,
+Well, I mean, if a if if a woolly mammoth were walking along,
 
 [02:12:40] Art Bell:  
-yeah,
+Yeah,
 
 [02:12:41] Caller 3:  
 were to stumble,
 
 [02:12:42] Art Bell:  
-yeah,
+Yeah,
 
 [02:12:43] Caller 3:  
 were to fall into a great deal of water, something which it couldn't easily escape,
 
 [02:12:48] Art Bell:  
-yeah,
+Yeah,
 
 [02:12:48] Caller 3:  
 it would gradually lose body heat,
 
 [02:12:50] Art Bell:  
-yeah,
+Yeah,
 
 [02:12:50] Caller 3:  
 start to its metabolism would start to slow down, and it would not digest that food.
@@ -2062,7 +2062,7 @@ Well, there are several classes that are being taught to our kids. We got into d
 What what grade level is that being? It's
 
 [02:14:56] Stewart Best:  
-it's been from every book I can get of the people that have studied it. It starts virtually from kindergarten and goes all all the way up through high school.
+It's been from every book I can get of the people that have studied it. It starts virtually from kindergarten and goes all all the way up through high school.
 
 [02:15:06] Caller 4 (Greg):  
 Yeah, because our kids are well, they're young. I mean, they're in first and second grade ending these years, and we're very involved in their in their school activities and what's taught at school. And we do help out at school as well at times. And I have never run across anything like that, and that's why I've
@@ -2074,7 +2074,7 @@ got to admit I haven't either.
 Not not once, and I've never heard a teacher ever utter anything that I would feel where they would trying to separate my child from me because Stewart, if that were the case, my kids would be homeschooled until for the rest of their life until they got through with the
 
 [02:15:41] Art Bell:  
-on the other hand, my friend, I hate to tell you this, but there's a lot of parents who are pulling their kids out of school and homeschooling them for that exact reason. So you might want to look into it. Yeah, it's been a while since I've been in the school system, so
+On the other hand, my friend, I hate to tell you this, but there's a lot of parents who are pulling their kids out of school and homeschooling them for that exact reason. So you might want to look into it. Yeah, it's been a while since I've been in the school system, so
 
 [02:15:55] Stewart Best:  
 there there is something wrong with the public schools, and you have to remember that in order to bring in this new world order with this whole different paradigm set of values, you have to then slowly change the children's values, and you do it over a long period of time. However, some of these books have some really astounding quotes from some of the educators, and I'm not sure it's going on in all the schools or that all the teachers are involved in it. But overall, there is an alienation process that's developing. Almost every parent that I've talked to, the kids are getting rebellious. They don't want to obey parents. Now, there's part of that. Of course, it's just growing up.
@@ -2134,7 +2134,7 @@ Next question.
 Well, this is not a question. It's going to be a comment. What I'd like to say is that there are strange similarities between prophecies in Islam and Christianity. First of all,
 
 [02:18:16] Art Bell:  
-oh yes,
+Oh yes,
 
 [02:18:16] Caller 5 (Desmond):  
 those are prophecy made by the Prophet Muhammad that there would be numerous earthquakes to increase as time ends. There will be numerous landslides. those predicted to be in the east, the west, and the south. And after this, I find this very amazing. You talked about an Indian woman, No Eyes, I think that was the name, who prophesized a green haze. In the Islamic religion, it is prophesized that there will become, during the end of time, a smoke.
@@ -2203,7 +2203,7 @@ that he was the Son of God.
 I know.
 
 [02:24:07] Stewart Best:  
-and so a human being, I guess, from all over the earth, has to make up their mind whether that statement is true, or whether that statement is false. It's like the statement. Well,
+And so a human being, I guess, from all over the earth, has to make up their mind whether that statement is true, or whether that statement is false. It's like the statement. Well,
 
 [02:24:19] Art Bell:  
 that's such a rough road, though. I mean,
@@ -2221,7 +2221,7 @@ Well, I think the human race is very very subconsciously aware that the time of 
 That I agree with,
 
 [02:24:42] Stewart Best:  
-and they may not even know that unbelievers of anything are restless, and I think they sense that something is in the air and that major changes are
+And they may not even know that unbelievers of anything are restless, and I think they sense that something is in the air and that major changes are
 
 [02:24:52] Art Bell:  
 coming. Oh, you bet. Even people who are just generally what's the right word spiritual, but not specifically religious, generally spiritual, they're feeling the same thing, Stewart.
@@ -2257,7 +2257,7 @@ Okay, we kind of got off that a little bit, but basically, the fallen angels pre
 Thankfully,
 
 [02:27:02] Stewart Best:  
-he said he just presented his case. In fact, it's very strange. The Bible does not attempt to prove that God is or that Satan is. It just simply makes these statements as factual, and then God's position is because man rejected the scriptures; they bring upon themselves their own destruction. Now that's a hard message. It really is.
+He said he just presented his case. In fact, it's very strange. The Bible does not attempt to prove that God is or that Satan is. It just simply makes these statements as factual, and then God's position is because man rejected the scriptures; they bring upon themselves their own destruction. Now that's a hard message. It really is.
 
 [02:27:34] Art Bell:  
 Yeah, sure is.
@@ -2314,7 +2314,7 @@ Right. Quickening.
 Right. Exactly. and
 
 [02:29:01] Art Bell:  
-yeah, but the part you skip over when you say that is there are presently about six billion human beings on the planet, and before you get to the birth pangs, before you get to the birth part, there's going to be an awful lot of death.
+Yeah, but the part you skip over when you say that is there are presently about six billion human beings on the planet, and before you get to the birth pangs, before you get to the birth part, there's going to be an awful lot of death.
 
 [02:29:17] Caller 6 (Tim):  
 I think he was referring back to the days when Rome had the evil of Rome, the empire, the evil
@@ -2344,7 +2344,7 @@ All right, and I read their commentaries on the subject of Nostradamus, and I sa
 Oh,
 
 [02:30:20] Caller 6 (Tim):  
-yeah. Now it makes me wonder if there is some kind of a global conspiracy, and if it is an occultic conspiracy, if they might have latched onto these words from 500 years ago from this guy, as some kind of roadmap to the future. What's your take on the subject, Stu?
+Yeah. Now it makes me wonder if there is some kind of a global conspiracy, and if it is an occultic conspiracy, if they might have latched onto these words from 500 years ago from this guy, as some kind of roadmap to the future. What's your take on the subject, Stu?
 
 [02:30:38] Stewart Best:  
 Well, there's no no question that the biblical aspect of it that there is in a conspiracy. It's headed up actually by Satan. When you use the word conspiracy, you have to be a little careful as to what you mean by that. But the Bible teaches that there is a conspirator, a chief conspirator, and he uses human dupes to bring about his world order because he wants to take the place of Christ. Essentially, that's what you have. You have a war between Jesus Christ and Satan as to who is going to rule over planet Earth.
@@ -2449,7 +2449,7 @@ Well, there is, of course, some controversy about how long it took.
 Yeah,
 
 [02:35:22] Art Bell:  
-but yes, but you're right. The mainstream folks believe that.
+But yes, but you're right. The mainstream folks believe that.
 
 [02:35:26] Stewart Best:  
 That's because most geologists belong to that uniform, you know, theory, that things take forever. But actually, the scriptures and most of your ancient literature-not scriptures either-teach cataclysmic change with long
@@ -2488,7 +2488,7 @@ Well, you do have, you know, in the Arctic, you do have flowers growing. I've be
 It happens, but it's
 
 [02:37:23] Caller 8 (John):  
-well, no, it happens every year.
+Well, no, it happens every year.
 
 [02:37:25] Stewart Best:  
 Toward the shore, only toward the shore areas where
@@ -2506,7 +2506,7 @@ Well, it keeps coming up because scientists keep finding it.
 Yeah, but
 
 [02:38:02] Art Bell:  
-and they don't say Arctic plants; they say what were tropic plants, tropical plants.
+And they don't say Arctic plants; they say what were tropic plants, tropical plants.
 
 [02:38:07] Caller 8 (John):  
 There, there's like there is no papers that say that.

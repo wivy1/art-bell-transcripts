@@ -131,7 +131,7 @@ The big question always was, Fritz, if time travel is possible, then where are a
 Again,
 
 [00:16:56] Art Bell:  
-and the answer, the answer might be, they're here.
+And the answer, the answer might be, they're here.
 
 [00:16:59] Caller 2 (Fritz):  
 Well, we'll see. We find out soon.
@@ -332,7 +332,7 @@ That's right.
 And I say yes, totally. And I also give your program, even though it throws out a lot of doom and gloom from time to time,
 
 [00:24:48] Art Bell:  
-it sure does.
+It sure does.
 
 [00:24:49] Caller 5 (Earl):  
 That it gives people, like in myself, the opportunity to go above that.
@@ -392,7 +392,7 @@ I know. I know. In fact, they're really out of them right now.
 And
 
 [00:26:12] Art Bell:  
-isn't it something?
+Isn't it something?
 
 [00:26:14] Caller 5 (Earl):  
 I think it's wonderful.
@@ -455,7 +455,7 @@ I knew that. You caught me slipping.
 All right,
 
 [00:27:49] Caller 6:  
-you really did.
+You really did.
 
 [00:27:49] Art Bell:  
 That's all right.
@@ -689,7 +689,7 @@ buddy. Gotta be in Milwaukee, yes, sir.
 You betcha. I live in West Allis, eight ten miles away to the to the west, and we've been having some odd weather ourselves. It's been up here in the 80s and humid, and
 
 [00:33:47] Art Bell:  
-have you had any high winds like they've been having in Wisconsin?
+Have you had any high winds like they've been having in Wisconsin?
 
 [00:33:50] Caller 8 (Mark):  
 Well, sure. That was a comment I wanted to make to you, Art. Was that when that was a couple days ago or a week ago when those nine trucks got blown over?
@@ -728,7 +728,7 @@ Two hundred and fifty million dollars.
 One hundred fifty million dollars. If you had two hundred and fifty million dollars,
 
 [00:34:56] Caller 8 (Mark):  
-yes, sir.
+Yes, sir.
 
 [00:34:57] Art Bell:  
 What would you do with it?
@@ -845,7 +845,7 @@ And I'm kind of on your side. I really think there is something on the other sid
 Well,
 
 [00:38:21] Art Bell:  
-and so for as long as I'm able, I think that I would like to remain here, and forestall that and study the possibility of whether there really is something.
+And so for as long as I'm able, I think that I would like to remain here, and forestall that and study the possibility of whether there really is something.
 
 [00:38:34] Caller 9 (Marianne):  
 Well, me too. I understand what you're saying, but there is kind of a peacefulness that's come over me since I've moved here, and I, I mean, like for instance, this lightning here is something else. We don't have that in Northern California.

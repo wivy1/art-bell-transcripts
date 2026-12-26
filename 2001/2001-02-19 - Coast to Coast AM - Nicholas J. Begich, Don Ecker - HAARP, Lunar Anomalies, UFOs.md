@@ -1433,7 +1433,7 @@ Well, I would have to say I greatly am I'm really upset. I didn't see that.
 Oh,
 
 [02:24:07] Don Ecker:  
-this is you're you know you're very lucky that you saw something this magnitude.
+This is you're you know you're very lucky that you saw something this magnitude.
 
 [02:24:12] Caller 3 (Julia):  
 It was a it was a once in a lifetime thing. And you know we have seen so many weird things. We followed a UFO around for 45 minutes one night, and at one point it was no higher than I would say fifteen foot above our vehicle. And we've had a lot of weird things happening, but this this on the moon was just outstanding. It was it was something that I never ever thought I'd see.
@@ -1445,7 +1445,7 @@ Well, even if this was completely a natural process, wouldn't it make sense that
 You would think so, but maybe they're afraid of the you know you can't tell what's going to happen. Like that was there all of a sudden and it was gone, and maybe there's something up there. There's a they're afraid of. And
 
 [02:25:02] Don Ecker:  
-well, believe me, this this is not this is not unusual because, like I said, it's been documented for well over 400 years.
+Well, believe me, this this is not this is not unusual because, like I said, it's been documented for well over 400 years.
 
 [02:25:10] Caller 3 (Julia):  
 Well, Art, you know your UFO that you've seen the big triangle.
@@ -1568,19 +1568,19 @@ Lunar domes?
 Yeah,
 
 [02:30:03] Don Ecker:  
-yeah, sure. As a matter of fact, in some of the photographs that I that I gave Art to put up on his website, show lunar domes, although they're kind of hard to see. What book is that you have? Is that by Fred Steckling?
+Yeah, sure. As a matter of fact, in some of the photographs that I that I gave Art to put up on his website, show lunar domes, although they're kind of hard to see. What book is that you have? Is that by Fred Steckling?
 
 [02:30:18] Caller 5:  
 I yeah, it is. Yeah,
 
 [02:30:19] Don Ecker:  
-yeah.
+Yeah.
 
 [02:30:20] Caller 5:  
 It's it's a little little well, it's a little manual. It's just a lot of pictures and not not too much too many words, but
 
 [02:30:26] Don Ecker:  
-right. That that particular book, Fred, of course, is no longer with us, but his son is still involved in the George Adamski Foundation. Now, the book that Fred Steckling wrote, where he identified areas on the moon with freestanding water, vegetation, and what have you, I'm sorry to say, was was very, very mistaken. A number of those photographs, if you look at them, they look like there are strips running through the photograph. As a matter of fact, the photograph of Tycho Crater that's up on our site is a photograph like that. You go up and you take a look at that. You'll see all these strips. Do you know what I'm referring to?
+Right. That that particular book, Fred, of course, is no longer with us, but his son is still involved in the George Adamski Foundation. Now, the book that Fred Steckling wrote, where he identified areas on the moon with freestanding water, vegetation, and what have you, I'm sorry to say, was was very, very mistaken. A number of those photographs, if you look at them, they look like there are strips running through the photograph. As a matter of fact, the photograph of Tycho Crater that's up on our site is a photograph like that. You go up and you take a look at that. You'll see all these strips. Do you know what I'm referring to?
 
 [02:31:11] Caller 5:  
 Yeah.
@@ -1640,7 +1640,7 @@ That's not why any of this has ever been covered up, Art.
 All right,
 
 [02:34:50] Don Ecker:  
-that's only a byproduct.
+That's only a byproduct.
 
 [02:34:51] Art Bell:  
 Well, all right, hold that thought.
@@ -1679,7 +1679,7 @@ Right.
 A billion dollars, in order to go out publicly to do oil exploration, but in actuality, Hughes and the Central Intelligence Agency were going out in an attempt to recover a sunken Soviet submarine,
 
 [02:38:53] Art Bell:  
-right
+Right
 
 [02:38:53] Don Ecker:  
 with ICBMs on it.
@@ -1808,7 +1808,7 @@ Okay. And one of the things that he did was to suggest to them that they were on
 Huh. Okay,
 
 [02:44:05] Caller 6 (Scott):  
-and so I'm wondering what that means, or what what you make of that, and so listen to your comments.
+And so I'm wondering what that means, or what what you make of that, and so listen to your comments.
 
 [02:44:19] Don Ecker:  
 Okay, sure.
@@ -1859,7 +1859,7 @@ Good morning, Art, and Don. Good morning. As usual, it's a pleasure to listen to
 I am not recalling them right now. If you'll,
 
 [02:49:48] Caller 7:  
-they're they're they're from Polaroids.
+They're they're they're from Polaroids.
 
 [02:49:50] Art Bell:  
 Yes, if if you will, if you would be so kind as to send them again and just mark them UFO photos, I'll be sure to look.
@@ -1874,7 +1874,7 @@ That's what I'm led to believe as well. All right, do you have a question for Do
 Yeah, I certainly do. Don, good morning,
 
 [02:50:16] Don Ecker:  
-good morning.
+Good morning.
 
 [02:50:17] Caller 7:  
 Good work you're doing. Have you ever heard of the book " Someone Else Is on the Moon"? Oh, sure. Okay, yeah, those strange anomalies on the moon and whatnot.

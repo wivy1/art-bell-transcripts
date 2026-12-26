@@ -2108,7 +2108,7 @@ I just wanted to comment on a caller, the gentleman you had earlier this evening
 Oh yes,
 
 [02:53:13] Caller 18 (Richard):  
-all the news broadcasts had it on and everything like that. And two days later, you didn't hear anything else about it. Ah,
+All the news broadcasts had it on and everything like that. And two days later, you didn't hear anything else about it. Ah,
 
 [02:53:21] Art Bell:  
 yes, and to continue that story, then about two months, I think two or three months went by, and you heard nothing at all. Then all of a sudden, one night, all three networks had the story full tilt boogie on the evening news.
@@ -2126,10 +2126,10 @@ Art.
 Yes,
 
 [02:54:31] Caller 19:  
-good to talk to you. Listen, I have in my possession, through the most bizarre of circumstances, some photos of alien craft and bodies from a widow of an old investigator from the 1980s. What I want to do is get them to you and talk to you about this off the air. How would I do that? Would would faxing be the best way?
+Good to talk to you. Listen, I have in my possession, through the most bizarre of circumstances, some photos of alien craft and bodies from a widow of an old investigator from the 1980s. What I want to do is get them to you and talk to you about this off the air. How would I do that? Would would faxing be the best way?
 
 [02:54:56] Art Bell:  
-if you fax me a phone number, I will call you.
+If you fax me a phone number, I will call you.
 
 [02:55:00] Caller 19:  
 Okay, I'll do that to you. Give me your fax number, please.
@@ -2174,7 +2174,7 @@ I can scan them and send them to you by email or by fax? Probably email would be
 Ah, it probably would. Yes,
 
 [02:56:02] Caller 19:  
-but I would contact you first and then email them to you.
+But I would contact you first and then email them to you.
 
 [02:56:05] Art Bell:  
 All right, you got it. Email or fax me, and we'll set it up.
@@ -2273,7 +2273,7 @@ Right.
 See, the thing was, you know, I didn't think really too much about it for a long time because my girlfriend lived over near the factory, you know, the Boeing's factory where they make the Apache helicopters, right? Okay, and so I always seen them test flying the Apaches, and so I didn't really didn't you know think too much about it. But then I'm thinking now this is out by the lake, which is several miles away, actually from the from the plant, and it was it looked a lot bigger. It was at night, you know, so I really couldn't see too well. And
 
 [03:00:11] Art Bell:  
-was this the Phoenix lights that everybody talks about?
+Was this the Phoenix lights that everybody talks about?
 
 [03:00:13] Caller 21 (Bill):  
 Well,
@@ -2360,7 +2360,7 @@ Well, she was—well, no—
 I asked her about that, and
 
 [03:04:28] Caller 22:  
-yeah, I listened to the program, but then a caller asked about you know a tribe in Africa or something that. Yes. And she said, " Well, you know, God touches them in in his own his own way." Well, all right, so then okay, but how do you draw from that that they're all going to hell? No, I'm not saying that they're all going to hell at all. They could very well be going to heaven. I she, to me, it sounded like she was implying that they had to believe in a God in God, and they would go to heaven. But you know, which God? It just sounded to me like her opinion was that God is only one God. God is God.
+Yeah, I listened to the program, but then a caller asked about you know a tribe in Africa or something that. Yes. And she said, " Well, you know, God touches them in in his own his own way." Well, all right, so then okay, but how do you draw from that that they're all going to hell? No, I'm not saying that they're all going to hell at all. They could very well be going to heaven. I she, to me, it sounded like she was implying that they had to believe in a God in God, and they would go to heaven. But you know, which God? It just sounded to me like her opinion was that God is only one God. God is God.
 
 [03:05:12] Art Bell:  
 Well, to me, a rose by any other name. In other words, a creator.
@@ -2369,7 +2369,7 @@ Well, to me, a rose by any other name. In other words, a creator.
 Well,
 
 [03:05:16] Art Bell:  
-what difference does it make what you call him?
+What difference does it make what you call him?
 
 [03:05:18] Caller 22:  
 Well,
@@ -2387,7 +2387,7 @@ Yes.
 You know, and there's nothing wrong with that. I just she touched on something about Pope John Paul II leaving leaving the Vatican or passing away, and I've come across some interesting information that corroborates that. Actually, oh,
 
 [03:05:44] Art Bell:  
-now you're you're agreeing?
+Now you're you're agreeing?
 
 [03:05:46] Caller 22:  
 No, just just the part about the pope.
@@ -2411,7 +2411,7 @@ You think so, huh?
 Yeah, I think so. The
 
 [03:06:03] Art Bell:  
-well, it wouldn't take very much poison to kill a man that frail. So I don't know. That's what he wanted to say in the first place. That's interesting. I don't know. I don't think he's going to be around very much longer. That he is here now is in itself a miracle. A first-time caller line. You're on the air. Hello. Hello.
+Well, it wouldn't take very much poison to kill a man that frail. So I don't know. That's what he wanted to say in the first place. That's interesting. I don't know. I don't think he's going to be around very much longer. That he is here now is in itself a miracle. A first-time caller line. You're on the air. Hello. Hello.
 
 [03:06:25] Caller 23 (Don):  
 Hello.
@@ -2621,7 +2621,7 @@ Okay.
 And I think it would be great if if you could talk to him or even have him as a guest, but I don't know whether you know from what I can tell of the man whether he would be a guest of yours or not. But he is a person who is well, I guess, all by himself really. In that concerning the rapture in religious circles,
 
 [03:11:30] Art Bell:  
-yes,
+Yes,
 
 [03:11:31] Caller 25 (Ron):  
 or the rapture theory, he does not advocate it at all, and he considers himself more or less the lone voice in the wilderness, if you will, that he says that it has not anything to do biblically. That that word rapture does not appear.
@@ -2831,7 +2831,7 @@ Oh yeah.
 And I was saying that there's no such thing as a hell. And I'll be real quick right now and just say that I'm a diabetic. I was in a coma for three days, and to me, it lasted about 20 minutes. And so, basically, I didn't see any tunnel of light or anything, but I was instantly
 
 [03:17:34] Art Bell:  
-maybe you weren't dying,
+Maybe you weren't dying,
 
 [03:17:36] Caller 28:  
 right? Well, I think it was an experience. I was I spent three days on the other side in heaven, and so I know for a fact. No, wait a minute now.
@@ -2933,7 +2933,7 @@ Oh yes.
 Well,
 
 [03:20:18] Art Bell:  
-many many have talked of the Anunnaki. Are you talking about Sitchin?
+Many many have talked of the Anunnaki. Are you talking about Sitchin?
 
 [03:20:25] Caller 29:  
 I'm not sure which guest it was. I remember he said it was ancient Syrian writing.

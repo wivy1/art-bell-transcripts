@@ -217,7 +217,7 @@ Well, we will publish it in our newsletter. I'm, you know, I'm. I don't know wha
 Okay. How would somebody get that, sir?
 
 [00:31:42] Art Bell:  
-All right. You've got a pencil, I presume. you call 1-800-917-4278.
+All right. You've got a pencil, I presume. You call 1-800-917-4278.
 
 [00:31:54] Caller 4 (Dan):  
 Okay. All right. I had another thing. Well, actually, it was a question for the racists that you had a couple nights back.
@@ -468,7 +468,7 @@ Well, I wanted to just say one other thing.
 Okay.
 
 [00:47:57] Caller 8 (Bob):  
-Now we have the Freeman incident, and we've witnessed Waco. and we've witnessed the lies, such as the meth lab that never existed, to get a warrant, to get tanks and helicopters to shoot at Americans. We've seen Ruby Ridge where Randy Weaver was entrapped, and the government lied, the FBI lied, and now we're looking at. Well, we've seen the Oklahoma bombing. It has so many inconsistencies with judges that didn't show up for work, ATF members that didn't show up for work. None of the ATF babies were in the daycare center, and we're being asked at this point, after we listen to all of the news media vilify these people, to allow the FBI to just charge on in there and do it one more time.
+Now we have the Freeman incident, and we've witnessed Waco. And we've witnessed the lies, such as the meth lab that never existed, to get a warrant, to get tanks and helicopters to shoot at Americans. We've seen Ruby Ridge where Randy Weaver was entrapped, and the government lied, the FBI lied, and now we're looking at. Well, we've seen the Oklahoma bombing. It has so many inconsistencies with judges that didn't show up for work, ATF members that didn't show up for work. None of the ATF babies were in the daycare center, and we're being asked at this point, after we listen to all of the news media vilify these people, to allow the FBI to just charge on in there and do it one more time.
 
 [00:48:46] Caller 9 (Steve):  
 All right, are you ready?
@@ -1146,7 +1146,7 @@ Sure.
 All right. Done. We're going to break here at the top of the hour. There may be late news. We'll check that out as well as what else is going on and be back with more live, unscreened talk radio in many markets.
 
 [01:21:19] Art Bell:  
-Top of the morning, everybody. Those of you just joining us at this hour, it's been a lot of Freeman talk tonight. Looks as though that situation may be coming to a head. Latest to give up on it all and walk away, Senator Charles Duke, who, after negotiating in what he thought was good faith for a number of days, finally was disgusted. Said the Freemans don't keep any agreements they make, and he's gone home to Colorado. he was preceded by Bo Gritz, who made many similar comments after trying to have good faith negotiations with these less than honorable people who hide behind children and women near Jordan, Montana. So that's been a subject. I've got a lady on hold talking about it, and a debate we had on that subject in the last half hour, and we'll get back to her in a moment. Welcoming to our network in about five days, the Midwest Monster Three Triple E AM Radio, fifty thousand watts, non-directional, thirty-eight state coverage. That's been the one I've been holding back, Cleveland, Cleveland, Ohio, and from there, 38 states of coverage, three Triple E, eleven hundred on the dial. Begins in five days. All right. In a moment, we'll get back to a lady in Palo Alto, California, and the subject is Freeman. Now, thank you for holding on. Back to Palo Alto, you're on the air.
+Top of the morning, everybody. Those of you just joining us at this hour, it's been a lot of Freeman talk tonight. Looks as though that situation may be coming to a head. Latest to give up on it all and walk away, Senator Charles Duke, who, after negotiating in what he thought was good faith for a number of days, finally was disgusted. Said the Freemans don't keep any agreements they make, and he's gone home to Colorado. He was preceded by Bo Gritz, who made many similar comments after trying to have good faith negotiations with these less than honorable people who hide behind children and women near Jordan, Montana. So that's been a subject. I've got a lady on hold talking about it, and a debate we had on that subject in the last half hour, and we'll get back to her in a moment. Welcoming to our network in about five days, the Midwest Monster Three Triple E AM Radio, fifty thousand watts, non-directional, thirty-eight state coverage. That's been the one I've been holding back, Cleveland, Cleveland, Ohio, and from there, 38 states of coverage, three Triple E, eleven hundred on the dial. Begins in five days. All right. In a moment, we'll get back to a lady in Palo Alto, California, and the subject is Freeman. Now, thank you for holding on. Back to Palo Alto, you're on the air.
 
 [01:23:18] Caller 13:  
 Hi.
@@ -1722,7 +1722,7 @@ I'm going to read you something, and this will be a test. If it makes you angry,
 Sir,
 
 [01:59:53] Caller 25:  
-and I wanted to tell for a lot of guys out there because some guys who you even know, I'm sure you've probably seen them on the tube. You keep us going. We got a lot of driving to do out here on the road, and we listen to that show. I tell you what, it's a lot better than listening to the radio.
+And I wanted to tell for a lot of guys out there because some guys who you even know, I'm sure you've probably seen them on the tube. You keep us going. We got a lot of driving to do out here on the road, and we listen to that show. I tell you what, it's a lot better than listening to the radio.
 
 [02:00:07] Art Bell:  
 Well, well, thank you. It is. I used to use talk radio constantly when I was on the road. I love to make long trips. I haven't done it in recent years. Car trips. I enjoy it. I love driving late at night, and talk radio gets you down the road.
@@ -1752,7 +1752,7 @@ Before it is, you know, and it's just going to be too late.
 I know.
 
 [02:01:56] Caller 25:  
-You know, and there's no white person I know, okay, who owns slaves. There's no black person I know who is a slave. And yes, I mean there is racism out there, and I'm not trying to say that there's not, you know, because being a comic, out here on the road, you know, I mean, I've been in some towns before, where people look like they never seen a black person before in their life, you know. But still, you give a people to give some people a little bit of time, and they'll, you know, some most people are friendly. but you know, we just we can't keep going at each other like this.
+You know, and there's no white person I know, okay, who owns slaves. There's no black person I know who is a slave. And yes, I mean there is racism out there, and I'm not trying to say that there's not, you know, because being a comic, out here on the road, you know, I mean, I've been in some towns before, where people look like they never seen a black person before in their life, you know. But still, you give a people to give some people a little bit of time, and they'll, you know, some most people are friendly. But you know, we just we can't keep going at each other like this.
 
 [02:02:28] Art Bell:  
 No, I know.
@@ -1915,7 +1915,7 @@ If America would revert back to what it was 200 years ago,
 Yes,
 
 [02:10:37] Caller 28 (Brian):  
-I wouldn't be breathing toxic fumes. I'd be riding bareback on a horse over green grass. people don't seem to look into their history before they start to talk.
+I wouldn't be breathing toxic fumes. I'd be riding bareback on a horse over green grass. People don't seem to look into their history before they start to talk.
 
 [02:10:51] Art Bell:  
 Well, you gee, you wouldn't have a automobile. You'd be in, at best, a cart maybe with a horse pulling it. You wouldn't have any running water nor electricity. You wouldn't have any of the.
@@ -2074,7 +2074,7 @@ I don't. Well, listen, I don't. I don't chase tornadoes anymore.
 Okay. Another thing I like to say. don't know whether you heard it on the news tonight-those trucks that were going into Montana,
 
 [02:19:59] Art Bell:  
-yes, sir,
+Yes, sir,
 
 [02:20:00] Caller 31:  
 they were carrying. What is it? You shut the power off and use a generator.
@@ -2104,7 +2104,7 @@ You mean talk out?
 Yeah, because they're not able to converse like I think you try to get into them. So
 
 [02:20:49] Art Bell:  
-yeah. By the way, I still hold that forum open. Yeah, I know. I don't know that it would violate their rights, sir. There are nine federal warrants issued for people inside right now. There are thought to be about 22 people inside, including at least one woman, if not more, and children. Does it violate their rights that the FBI cut off their phones and allow the? I believe is the case. Allow them only to talk with the FBI, does it violate their rights under these circumstances? I don't think so. Does it violate their rights to cut off their electricity or water? I don't think so. I think these would be prudent steps in trying to bring this to some sort of resolution, other than a violent one. So it is reasonable to me they would do that. What about you? I don't want to see this end violently. It's the last thing I want. And if it is to end violently, if if this is some sort of prophecy that they are going to cause to come true. Then before they do that, they should let the children out. West of the Rockies, you're on the air.
+Yeah. By the way, I still hold that forum open. Yeah, I know. I don't know that it would violate their rights, sir. There are nine federal warrants issued for people inside right now. There are thought to be about 22 people inside, including at least one woman, if not more, and children. Does it violate their rights that the FBI cut off their phones and allow the? I believe is the case. Allow them only to talk with the FBI, does it violate their rights under these circumstances? I don't think so. Does it violate their rights to cut off their electricity or water? I don't think so. I think these would be prudent steps in trying to bring this to some sort of resolution, other than a violent one. So it is reasonable to me they would do that. What about you? I don't want to see this end violently. It's the last thing I want. And if it is to end violently, if if this is some sort of prophecy that they are going to cause to come true. Then before they do that, they should let the children out. West of the Rockies, you're on the air.
 
 [02:22:17] Caller 32 (Mark):  
 Hi, Art. This is Mark in Palos Verdes, California.
@@ -2188,7 +2188,7 @@ me, it doesn't.
 Well, I don't know. Anyway,
 
 [02:26:44] Art Bell:  
-not even close.
+Not even close.
 
 [02:26:45] Caller 33 (Dan):  
 Oh, you don't think so?
@@ -2386,13 +2386,13 @@ Oh man.
 But on this this Freemen thing,
 
 [02:33:28] Art Bell:  
-yes.
+Yes.
 
 [02:33:29] Caller 36 (Russell):  
 Yeah, these people are, you know, they're coming way out of left field when they start interjecting the the Bible and God into this stuff. Because I mean, if there's anything Christ made clear, it's that you know that His kingdom was not of this world. And because His disciples said, " Oh, we're going to take up," you know, when Peter cut off the ear of the when they're getting ready to crucify him, Peter cut off one of the ears of one of the soldiers, and Jesus said, " Put the sword down," because you know, my kingdom's not of this world. So
 
 [02:34:01] Art Bell:  
-well, well, there's also something about rendering to Caesar what Caesar's.
+Well, well, there's also something about rendering to Caesar what Caesar's.
 
 [02:34:05] Caller 36 (Russell):  
 Yeah, exactly. And in fact, it says that all powers of government are are ordained of God, and it's funny. We just started this Republican Revolution, and we're just starting to get things started to shift back the other way in this country. And now everybody wants to now jump the ship just when things are starting to change.
@@ -2865,7 +2865,7 @@ They are indeed.
 Researchers and scientists were the industrial of Germany with the outlook of Nazis supporting them. And one of the things that stood out in that report, and this was about 1974 or five, was the mutation and cross species work that they were doing. Now it's not commonly known unless you're in. you know, able to know this kind of thing, but I, I would suspect that it's very possible. With also like you guys said something about the mutation with the chemicals, it's possible that this is coming from the that area. And if it flies, it's very possible that it's gotten out of hand.
 
 [03:08:38] Art Bell:  
-Oh, look! I, I think your guess is thank you as good as anybody's. She's absolutely right about a lot of Nazis having gone to South America. That's a well-known fact, and it could have been something like that. There are there, there are so many possibilities of where whatever this damn thing is came from, where it could have come from. I have no idea. but I think that it's real. They're now attributing about 2,000 animal attacks to chupacabra. 2,000. Now, even if you take 50 or 60% of those and attribute them to wolves or dogs or something, swamp gas. It's obvious. There's clearly, you know, with the eyewitness reports, there's some new creature out there. We have got a picture that might be that creature. I don't know. It was sent to me along with an explanation of the picture, and it's up on my webpage. As of the beginning of the show tonight, about 10,000 people had downloaded that photograph. 10,000 people in that short amount of time. That might be it, or this might not be it. Whatever it is, it's awful. But there's something out there. Now that lady's explanation for what it might be is as good as anybody else's guess. But I do think something is out there, and you know what? It doesn't surprise me. First-time caller line, you're on the air.
+Oh, look! I, I think your guess is thank you as good as anybody's. She's absolutely right about a lot of Nazis having gone to South America. That's a well-known fact, and it could have been something like that. There are there, there are so many possibilities of where whatever this damn thing is came from, where it could have come from. I have no idea. But I think that it's real. They're now attributing about 2,000 animal attacks to chupacabra. 2,000. Now, even if you take 50 or 60% of those and attribute them to wolves or dogs or something, swamp gas. It's obvious. There's clearly, you know, with the eyewitness reports, there's some new creature out there. We have got a picture that might be that creature. I don't know. It was sent to me along with an explanation of the picture, and it's up on my webpage. As of the beginning of the show tonight, about 10,000 people had downloaded that photograph. 10,000 people in that short amount of time. That might be it, or this might not be it. Whatever it is, it's awful. But there's something out there. Now that lady's explanation for what it might be is as good as anybody else's guess. But I do think something is out there, and you know what? It doesn't surprise me. First-time caller line, you're on the air.
 
 [03:10:21] Caller 44:  
 Artel.

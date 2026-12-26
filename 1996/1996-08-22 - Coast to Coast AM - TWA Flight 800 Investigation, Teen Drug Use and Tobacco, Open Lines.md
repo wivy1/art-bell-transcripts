@@ -877,7 +877,7 @@ How do you fit in?
 How do I fit in? Because they talk to me along other paths, like that. If they like, if they need help, if if they know that they're in troubles with the drugs, like that, you know, and they want to stop, they talk to me, and I counsel them and try to
 
 [01:17:08] Art Bell:  
-Try to help them. That that's very interesting. I really appreciate your call, sir. But I I get maybe things have changed, maybe they've changed, but I remember when I was younger, and I think I, you know, I missed a lot of it because I went into the military service, boosh, into the military service. So I missed a lot of it. But what I do recall is that there were people who did drugs, and they ran with people who did drugs, and there were people who didn't do drugs, and they ran with people who didn't do drugs, and rarely, if ever, did the two mix. They just didn't mix. Now maybe that's different, and I, I can certainly allow for that. I would like to hear from others. but generally the two two groups did not enjoy each other's company, and there was a very sharp dividing line between those involved in the drug culture and those not. A very sharp dividing line. East of the Rockies, you're on the air. Hello.
+Try to help them. That that's very interesting. I really appreciate your call, sir. But I I get maybe things have changed, maybe they've changed, but I remember when I was younger, and I think I, you know, I missed a lot of it because I went into the military service, boosh, into the military service. So I missed a lot of it. But what I do recall is that there were people who did drugs, and they ran with people who did drugs, and there were people who didn't do drugs, and they ran with people who didn't do drugs, and rarely, if ever, did the two mix. They just didn't mix. Now maybe that's different, and I, I can certainly allow for that. I would like to hear from others. But generally the two two groups did not enjoy each other's company, and there was a very sharp dividing line between those involved in the drug culture and those not. A very sharp dividing line. East of the Rockies, you're on the air. Hello.
 
 [01:18:19] Caller 14:  
 Well, hello, Art.
@@ -1177,7 +1177,7 @@ Looks that way.
 It may be because you know, maybe some of the people ain't your friends. You know, I mean, I know a lot of people say, "Well, I'd rather have bad friends than have no friends at all." And I feel like if I had to have bad friends, I could just sit here by myself with this radio, this station, you know. And a lot of times, that's what I do. But
 
 [01:37:57] Art Bell:  
-you-you agree with me then? I said 30 years ago that you know there was kind of a separation of the cultures. The drug druggies ran with the druggies,
+You-you agree with me then? I said 30 years ago that you know there was kind of a separation of the cultures. The drug druggies ran with the druggies,
 
 [01:38:05] Caller 17 (Debbie):  
 Right, and the non-drugers ran with the non-drugers. Yeah.

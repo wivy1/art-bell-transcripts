@@ -136,7 +136,7 @@ So you're not afraid of them, huh?
 No, not really. I mean, you know, it's what's going to happen is going to happen, and everybody better get ready for it. This New World Order. It's
 
 [00:27:49] Art Bell:  
-there'll be foreign troops here, right?
+There'll be foreign troops here, right?
 
 [00:27:51] Caller 2:  
 There's already foreign troops here.
@@ -313,7 +313,7 @@ I mean, it's like you have probably more technology than I do in my radio room h
 Okay,
 
 [00:35:36] Caller 3:  
-there is there is dimensional portal activity mentioned over and over. Particle beam accelerators mentioned over and over.
+There is there is dimensional portal activity mentioned over and over. Particle beam accelerators mentioned over and over.
 
 [00:35:43] Art Bell:  
 All right, sir, I'm going to have to take your word for it and break here because I've got a break coming up. All right?

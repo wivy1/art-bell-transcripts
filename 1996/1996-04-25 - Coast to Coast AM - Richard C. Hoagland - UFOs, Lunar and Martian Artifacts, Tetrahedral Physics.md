@@ -209,7 +209,7 @@ We can paint two scenarios. One is that, like cattle, we are being guided into a
 Okay, and
 
 [00:22:33] Richard C. Hoagland:  
-Again, you will have a sterling opportunity, Mister Bell, tomorrow night, to put one of these people under a microscope. Remember, this is a public servant. This man went to where no no no large number of people have ever been before at taxpayer expense. If he is to maintain that the photographs, the data, the evidence we have, the testimony of people like Ken Johnston is all made up, and that the government that he claims is lying about everything else, vis-a-vis ETs and UFOs and all that, is being truthful when it claims that it put him there and he never knew what was around him, then he's a better man than I gunged in. but I frankly don't think that he can maintain that very much longer.
+Again, you will have a sterling opportunity, Mister Bell, tomorrow night, to put one of these people under a microscope. Remember, this is a public servant. This man went to where no no no large number of people have ever been before at taxpayer expense. If he is to maintain that the photographs, the data, the evidence we have, the testimony of people like Ken Johnston is all made up, and that the government that he claims is lying about everything else, vis-a-vis ETs and UFOs and all that, is being truthful when it claims that it put him there and he never knew what was around him, then he's a better man than I gunged in. But I frankly don't think that he can maintain that very much longer.
 
 [00:23:21] Art Bell:  
 Well, how would he approach changing it? I mean, just a flat statement. Here it is.
@@ -356,7 +356,7 @@ Yeah, it's all true. What's even more remarkable is the spacecraft, which is a 2
 Yes,
 
 [00:41:24] Richard C. Hoagland:  
-Is a tetrahedral shaped capsule. It has three panels that will fall out at 120 degrees. The rover is attached by clamps to one of these panels, and then it will literally drive off the panel onto the Martian desert. You know, the whole thing is about the size of a coffee table. the rover, the 22-pound rover, and the spacecraft itself is slightly bigger. But they're sending a tetrahedral shaped spacecraft to 19.5 degrees on Mars. Which, if you put a tetrahedron in a sphere, that's where the touch points are. 19.5 degrees, and these folks claim that we're crazy. They claim they know nothing about what we're talking about. Yet Carl Sagan has broken ranks now and claims that, well, after all these years, maybe he's wrong and maybe I'm right. What is going on, Art?
+Is a tetrahedral shaped capsule. It has three panels that will fall out at 120 degrees. The rover is attached by clamps to one of these panels, and then it will literally drive off the panel onto the Martian desert. You know, the whole thing is about the size of a coffee table. The rover, the 22-pound rover, and the spacecraft itself is slightly bigger. But they're sending a tetrahedral shaped spacecraft to 19.5 degrees on Mars. Which, if you put a tetrahedron in a sphere, that's where the touch points are. 19.5 degrees, and these folks claim that we're crazy. They claim they know nothing about what we're talking about. Yet Carl Sagan has broken ranks now and claims that, well, after all these years, maybe he's wrong and maybe I'm right. What is going on, Art?
 
 [00:42:17] Art Bell:  
 Nor the other way around. Maybe I'm wrong and maybe he's right.
@@ -374,7 +374,7 @@ Well, I mean that is highly speculative. He claimed on Michael Jackson that in f
 Doesn't look it.
 
 [00:42:59] Richard C. Hoagland:  
-Well, but he is. You know, he's not. He's not saying anything. He's saying, in fact, he is in good health. he is. Carl is a very bright person. I can say that because I've known him a long time. I have been pained that he does not look at this data and been honest and forthcoming. When McDaniel did his report, his voluminous report,
+Well, but he is. You know, he's not. He's not saying anything. He's saying, in fact, he is in good health. He is. Carl is a very bright person. I can say that because I've known him a long time. I have been pained that he does not look at this data and been honest and forthcoming. When McDaniel did his report, his voluminous report,
 
 [00:43:21] Art Bell:  
 Yes,
@@ -1040,7 +1040,7 @@ All it is is the mediating transfer medium. The ZPF, the zero-point function, th
 Yes, why do they?
 
 [01:14:34] Richard C. Hoagland:  
-Because of the mathematics of hyperdimensions mediated, transferred through the medium of the zero point energy vacuum. I mean, if you want to get technical. So really, Mitchell and I are saying the same thing. Now, what Mitchell will not tell you, unless you push him, is this is not new stuff. James Clerk Maxwell. remember James Maxwell? I talk about him a lot. Of course. He a hundred years ago was talking about hyperdimensional physics. What he said, Maxwell talking now, not Dick Hoagland. Maxwell said the physics of the universe that we see, electromagnetic radiation, light, radio waves, things that make stars shine, that make atoms decay, and all that, is really coming from an invisible set of forces in dimensions we can't see, coming through a medium called the ether. What Mitchell is is calling the zero point medium or zero point energy is really ether by another name.
+Because of the mathematics of hyperdimensions mediated, transferred through the medium of the zero point energy vacuum. I mean, if you want to get technical. So really, Mitchell and I are saying the same thing. Now, what Mitchell will not tell you, unless you push him, is this is not new stuff. James Clerk Maxwell. Remember James Maxwell? I talk about him a lot. Of course. He a hundred years ago was talking about hyperdimensional physics. What he said, Maxwell talking now, not Dick Hoagland. Maxwell said the physics of the universe that we see, electromagnetic radiation, light, radio waves, things that make stars shine, that make atoms decay, and all that, is really coming from an invisible set of forces in dimensions we can't see, coming through a medium called the ether. What Mitchell is is calling the zero point medium or zero point energy is really ether by another name.
 
 [01:15:42] Art Bell:  
 Does it have any relationship to Tesla's work?
@@ -1230,7 +1230,7 @@ Yes. And we've made progress. The trend curve is for more freedom, not less. The
 Absolutely correct.
 
 [01:27:44] Richard C. Hoagland:  
-And here we are. and we stood in Washington, and in the full withering fire of the Washington Post. All right, we basically said, okay, guys, this is what's out there. And within days, Carl Sagan is saying on ABC that Hoagland might be right about Mars. And Ed Mitchell is saying the government's been hiding UFOs for 50 years.
+And here we are. And we stood in Washington, and in the full withering fire of the Washington Post. All right, we basically said, okay, guys, this is what's out there. And within days, Carl Sagan is saying on ABC that Hoagland might be right about Mars. And Ed Mitchell is saying the government's been hiding UFOs for 50 years.
 
 [01:28:04] Art Bell:  
 I know.
@@ -1642,7 +1642,7 @@ Is a jet. It's like a rocket. So for every action, there's an equal and opposite
 So is there argument that it was this venting that was causing the challenge?
 
 [01:47:55] Richard C. Hoagland:  
-That's what the conventional NASA explanation was that there was venting, but here's the problem. the spacecraft was never stabilized in one direction; it was rotating, called the barbecue mode. You know, set up so that it would spin gently in sunlight, so that it would warm and cool all sides of the spacecraft uniformly. And there was lots of discussion about setting up the barbecue mode. And I remember vividly sitting in the in the studio in New York during this the harrowing final hours, as Jim Lovell, literally so cold his teeth were chattering, was describing to the ground how he could see the Earth moving past the window, and then a few minutes later the Moon moving past the window, and he would say whether it was higher or lower, indicating that the rotating motion was coning, was precessing, so that they were rotating. Right now, if I have a jet on a rotating spacecraft, which is turning around like a water sprinkler, then what will happen is that the jetting action, assuming there's any fuel left in those tanks, any oxygen, after days,
+That's what the conventional NASA explanation was that there was venting, but here's the problem. The spacecraft was never stabilized in one direction; it was rotating, called the barbecue mode. You know, set up so that it would spin gently in sunlight, so that it would warm and cool all sides of the spacecraft uniformly. And there was lots of discussion about setting up the barbecue mode. And I remember vividly sitting in the in the studio in New York during this the harrowing final hours, as Jim Lovell, literally so cold his teeth were chattering, was describing to the ground how he could see the Earth moving past the window, and then a few minutes later the Moon moving past the window, and he would say whether it was higher or lower, indicating that the rotating motion was coning, was precessing, so that they were rotating. Right now, if I have a jet on a rotating spacecraft, which is turning around like a water sprinkler, then what will happen is that the jetting action, assuming there's any fuel left in those tanks, any oxygen, after days,
 
 [01:49:03] Art Bell:  
 Yeah, I would say that that would be quite a supposition that there would be anything left at all to be
@@ -2164,7 +2164,7 @@ Go ahead. Yes, Sir. Thank you. Is that?
 Is one other quick quote is that a fool blurts out all he knows all at once, but a wise man holds his tongue. Therefore, in listening to your program, you have done so. See, and that by golly, at this time there is certainly time that, like you said, we're ready.
 
 [02:25:23] Art Bell:  
-All right, sir. I appreciate the call. There is another kind of tyranny, though, Richard, and another kind of censorship. even in our supposed free society today, there is a censorship of omission, and there is a tyranny of inaccurate information. So while we have personal freedoms as the world may never have known before, I don't know what good they do you without without information, without real good information. You have no direction to go, but in a circle.
+All right, sir. I appreciate the call. There is another kind of tyranny, though, Richard, and another kind of censorship. Even in our supposed free society today, there is a censorship of omission, and there is a tyranny of inaccurate information. So while we have personal freedoms as the world may never have known before, I don't know what good they do you without without information, without real good information. You have no direction to go, but in a circle.
 
 [02:25:57] Richard C. Hoagland:  
 Art, it's even more basic. When Ben Franklin was asked by that nameless woman after the Continental Congress, you know, in Philadelphia, what kind of a government we had, and he said to her, " Madam, a republic." If we can. He also then added, " If you can keep it,
@@ -3185,7 +3185,7 @@ Less than a minute.
 Did you know that John Kennedy, when he gave his joint. know, address in the House of the of the U.S. House and Senate in 1961, enunciating the Apollo mission said the following: “Now is the time to take longer strides. Time for a great new American enterprise. Time for this nation to take a clearly leading role in space achievement, which in many ways may hold the key to our future on Earth.” He was enunciating that he believed that this nation should commit itself to achieving the goal before this decade is out of landing a man on the moon and returning him safely to the Earth.
 
 [03:14:11] Art Bell:  
-Richard, once again, it has been a distinct pleasure. Thank you, my friend. happy birthday! We'll do it again, of course.
+Richard, once again, it has been a distinct pleasure. Thank you, my friend. Happy birthday! We'll do it again, of course.
 
 [03:14:18] Richard C. Hoagland:  
 Ahead, warp factor one.

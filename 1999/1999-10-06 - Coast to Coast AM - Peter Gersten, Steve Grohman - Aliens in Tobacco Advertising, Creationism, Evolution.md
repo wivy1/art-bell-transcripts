@@ -1664,7 +1664,7 @@ Yeah, that's right.
 Wow, nationwide, we can talk about anything,
 
 [01:51:01] Art Bell:  
-anything,
+Anything,
 
 [01:51:02] Caller 5 (Gordon):  
 anything. Okay, well, first of all, I wanted to say best wishes to Terence McKenna.
@@ -1673,7 +1673,7 @@ anything. Okay, well, first of all, I wanted to say best wishes to Terence McKen
 Yes, of course,
 
 [01:51:09] Caller 5 (Gordon):  
-and he's just cool. And then I'd like to-I don't know-I kind of miss Father Martin.
+And he's just cool. And then I'd like to-I don't know-I kind of miss Father Martin.
 
 [01:51:17] Art Bell:  
 We all do. You know, let me tell you how abysmal some self-proclaimed God-fearing people are. I get these emails saying Terence McKenna is being punished by God for what he did-the drugs he took. That's what they're saying.

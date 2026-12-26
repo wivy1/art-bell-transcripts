@@ -1984,7 +1984,7 @@ Sure.
 And he wasn't there. And then there's a bathroom at the end of the hall, and I thought he turned the corner in the bathroom, went in his room, and he wasn't there. And after I moved out of the house, people reported- you know, people- I knew people that lived there, and they reported some really strange-
 
 [02:15:51] Art Bell:  
-Oh, he just got cut off. Sorry about that, sir. We didn't do it on this end. It was on your end. wild card line, you're on the air.
+Oh, he just got cut off. Sorry about that, sir. We didn't do it on this end. It was on your end. Wild card line, you're on the air.
 
 [02:15:59] Caller 30 (Ray):  
 Good morning, Art. This is Ray in Sacramento.

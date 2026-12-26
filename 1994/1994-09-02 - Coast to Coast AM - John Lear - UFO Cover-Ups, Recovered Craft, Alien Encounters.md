@@ -1678,7 +1678,7 @@ Well, let me tell you.
 I'm not properly asking. In other words, why why do God and UFOs and the aliens have to be mutually exclusive?
 
 [02:01:11] John Lear:  
-They don't. But let me tell you a story that that Bob Lazar told me once. We're talking about the universe and and the ramifications of it all, and and he's telling me about the theory that the universe expands until it can't go any further, and then it starts contracting. and time reverses, and everything comes down to its original size, less than an atom size, and then starts spreading out the other direction. Whereas things only exist that travel faster than speed of light, and so we came to the conclusion. Now, whoever made that, that's God.
+They don't. But let me tell you a story that that Bob Lazar told me once. We're talking about the universe and and the ramifications of it all, and and he's telling me about the theory that the universe expands until it can't go any further, and then it starts contracting. And time reverses, and everything comes down to its original size, less than an atom size, and then starts spreading out the other direction. Whereas things only exist that travel faster than speed of light, and so we came to the conclusion. Now, whoever made that, that's God.
 
 [02:01:53] Art Bell:  
 Whoever made that, that's God. Okay, well, I hope that serves as an answer to his question. You're on the air, Coast to Coast AM with John Lear. Where are you calling from, please?
@@ -2937,7 +2937,7 @@ Uh huh.
 So you ran some of the early early weapons that Israel cut loose on our word. Is that correct?
 
 [02:59:49] John Lear:  
-Yeah, we didn't. I never made a flight. Like I say, the first airplane in got shot down. The Mossad, who was running the operation, didn't want to send the 707 in, which I was flying. so they canceled the operation later. I think it was like six months, six or eight months later, they ran it with another airline that was out of oh somewhere like NASA or NASAR or some place like that, and ran it from the Persian Gulf, like Dubai or one of those countries, directly into Iran. So they didn't have to go around another country like like we did, Turkey. We had to go through Turkish airspace, and the deal was that we would drop every other load or give Turkey every other load that went in in permission for flying over their airspace.
+Yeah, we didn't. I never made a flight. Like I say, the first airplane in got shot down. The Mossad, who was running the operation, didn't want to send the 707 in, which I was flying. So they canceled the operation later. I think it was like six months, six or eight months later, they ran it with another airline that was out of oh somewhere like NASA or NASAR or some place like that, and ran it from the Persian Gulf, like Dubai or one of those countries, directly into Iran. So they didn't have to go around another country like like we did, Turkey. We had to go through Turkish airspace, and the deal was that we would drop every other load or give Turkey every other load that went in in permission for flying over their airspace.
 
 [03:00:33] Art Bell:  
 All right, just thought I'd get that out. On the toll-free line, you're on the air with John Lear. Where are you calling from, please?

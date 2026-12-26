@@ -865,7 +865,7 @@ No, no, no. There were three rolls of film. Three rolls.
 Three rolls of film
 
 [01:06:03] Courtney Brown:  
-and only six of the pictures came out.
+And only six of the pictures came out.
 
 [01:06:06] Art Bell:  
 Six of the-
@@ -973,7 +973,7 @@ At this point, look. First of all, you guys are not. You guys are- you guys are 
 Now, at this point, we have evidence about one photograph.
 
 [01:08:32] Courtney Brown:  
-and we are assuming that the rest, at least myself, I am assuming that that makes the other photographs, you know, suspect as well. They're very similar to that one, but the point is that makes them very suspect as well. Similarly, it also brings into question if this thing was passed to us quickly without looking at it very. Just assume that it was done innocently in the beginning, and these astronomers found it difficult to assume. They adversely. You can criticize me afterwards, but-
+And we are assuming that the rest, at least myself, I am assuming that that makes the other photographs, you know, suspect as well. They're very similar to that one, but the point is that makes them very suspect as well. Similarly, it also brings into question if this thing was passed to us quickly without looking at it very. Just assume that it was done innocently in the beginning, and these astronomers found it difficult to assume. They adversely. You can criticize me afterwards, but-
 
 [01:08:59] Art Bell:  
 Well, yes. How can you? How can you?
@@ -1164,7 +1164,7 @@ Now listen, dear Art, what you just said is true.
 Yes.
 
 [01:17:58] Courtney Brown:  
-and that person, that lab technician, that could have been his own graduate student or whatever,
+And that person, that lab technician, that could have been his own graduate student or whatever,
 
 [01:18:03] Art Bell:  
 Whoever,

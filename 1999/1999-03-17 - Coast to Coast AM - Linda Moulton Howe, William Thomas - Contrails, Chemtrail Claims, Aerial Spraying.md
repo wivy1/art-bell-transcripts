@@ -1759,7 +1759,7 @@ I don't even. But I don't even know what the hell we're dealing with. I you know
 I have a few comments. my neighbors and I've noticed a lot of people around here have been getting the sickness, and it just don't go. It comes back, goes away, comes back, and it's bad. I purposely tried to expose myself, and I did. These sick people, and I would wouldn't get it. So I figured a flu I can catch it. Another thing, I seen small fighter jet flying over a school, and he took a sharp left and out the wingtips. I don't know if they do it. I seen the sprays, and be careful, Art. Watch it don't poison your mail on you. That'd be the next thing. But
 
 [03:20:27] Art Bell:  
-oh, listen, we've opened up envelopes that are said to have Anthrax in it, you know. We've had all kinds of nasty little surprises here. Our mail, our mail is monitored, and the FBI is involved.
+Oh, listen, we've opened up envelopes that are said to have Anthrax in it, you know. We've had all kinds of nasty little surprises here. Our mail, our mail is monitored, and the FBI is involved.
 
 [03:20:43] Caller 12:  
 And do you know marijuana causes lung problems?
@@ -1771,7 +1771,7 @@ That's what they said. Yeah, that's what.
 Compared to this mess,
 
 [03:20:50] Art Bell:  
-yeah,
+Yeah,
 
 [03:20:50] Caller 12:  
 This is pitiful.
@@ -1927,13 +1927,13 @@ of course. Has it occurred to you though that they might not even know what they
 I think from I think that some of them are probably listening to us right now, and they know exactly what they're doing because
 
 [03:30:06] Art Bell:  
-well, that I agree with
+Well, that I agree with
 
 [03:30:07] Caller 16 (Larry):  
 because of the grid patterns. I mean, you've seen contrails all your life, but you've never really seen
 
 [03:30:12] Art Bell:  
-look. Look, let's say that you're a pilot. All right, okay, sir.
+Look. Look, let's say that you're a pilot. All right, okay, sir.
 
 [03:30:18] Caller 16 (Larry):  
 Yeah.

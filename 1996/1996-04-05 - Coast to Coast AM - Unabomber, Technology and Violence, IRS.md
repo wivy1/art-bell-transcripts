@@ -397,7 +397,7 @@ No pain, no gain.
 Yeah, that's right. If if you ever get bit or scratched again, do you have you ever tried taking increasing your dosage of vitamin C? It seems to help cut heal quicker, especially ester C, which will absorb.
 
 [00:38:33] Art Bell:  
-Well, that's a good idea. But in my case, what I needed was immediate, massive antibiotics. Thanks, Dan. I appreciate the call, and I appreciate the tip on vitamin C. My hand began to swell. it got about twice its normal size, so it became imperative, and I went down and got all the appropriate shots in inappropriate places. West of the Rockies, you're on the air.
+Well, that's a good idea. But in my case, what I needed was immediate, massive antibiotics. Thanks, Dan. I appreciate the call, and I appreciate the tip on vitamin C. My hand began to swell. It got about twice its normal size, so it became imperative, and I went down and got all the appropriate shots in inappropriate places. West of the Rockies, you're on the air.
 
 [00:39:04] Caller 8 (Dave):  
 Hi. Hi.
@@ -1836,19 +1836,19 @@ Oh, yeah.
 And it appears to me that Clinton should be just about full. If he should spontaneously combust prior to the election,
 
 [02:05:29] Art Bell:  
-prior to the election,
+Prior to the election,
 
 [02:05:30] Caller 32:  
 would that mean that Hillary would have to kiss her ash goodbye? Sorry,
 
 [02:05:38] Art Bell:  
-truly tasteless, sir.
+Truly tasteless, sir.
 
 [02:05:39] Caller 32:  
 Oh, okay. Sorry,
 
 [02:05:40] Art Bell:  
-truly tasteless. Thank you. Thank you very much. Goodbye. Truly tasteless. West of the Rockies, you're on the air. Hello.
+Truly tasteless. Thank you. Thank you very much. Goodbye. Truly tasteless. West of the Rockies, you're on the air. Hello.
 
 [02:05:52] Caller 33:  
 Hello.
@@ -1866,7 +1866,7 @@ Why?
 Because I've a. I like to talk about that guy in That's getting out of jail. That wants to be castrated. That
 
 [02:06:07] Art Bell:  
-do you do you know the rules? One number one, you got to turn your radio off.
+Do you do you know the rules? One number one, you got to turn your radio off.
 
 [02:06:10] Caller 33:  
 Oh, I can handle that.
@@ -1944,7 +1944,7 @@ Uh huh.
 What What's your opinion about that? Have you? I mean,
 
 [02:07:36] Art Bell:  
-it was a massive movement some years ago to build artificial artifacts on the moon.
+It was a massive movement some years ago to build artificial artifacts on the moon.
 
 [02:07:42] Caller 34:  
 Really?
@@ -1959,7 +1959,7 @@ Oh, okay. Thanks.
 You're welcome, sir. Have a good morning. East of the Rockies, you're on the air. Hello there. Goodbye. West of the Rockies, you're on the air. Good morning.
 
 [02:07:54] Caller 35:  
-Hey, Art. you know, you were talking about take me to your leader, and who would you take?
+Hey, Art. You know, you were talking about take me to your leader, and who would you take?
 
 [02:08:00] Art Bell:  
 Yeah, if if if they landed the little gray guys and said, take us to your leader, who would they actually be led to?
@@ -2034,7 +2034,7 @@ Let's hear it.
 1968, April 25th, on top of Mount Pinos in the Los Padres National Forest. Me and a off-duty Army intelligence officer working a telescope at 8,500 feet altitude. Track this thing along a Tehachapi Ridge going east to west, and having some GOC time, Ground Observer Corps, being a pilot, I recognized this thing was not normal. No running lights and what have you,
 
 [02:09:48] Art Bell:  
-and you had, of course, this army intelligence guy off duty to confirm everything.
+And you had, of course, this army intelligence guy off duty to confirm everything.
 
 [02:09:53] Caller 36:  
 Yeah, he was a partner on a project.
@@ -2112,7 +2112,7 @@ God, what a question. You mean after I went to visit Shannen Doherty and stuff l
 Yeah, I mean you could do it whenever you wanted, and
 
 [02:12:29] Art Bell:  
-oh, I'd have to think about it. you must have thought about it since you're asking the question. What would you do with that? Actually,
+Oh, I'd have to think about it. You must have thought about it since you're asking the question. What would you do with that? Actually,
 
 [02:12:40] Caller 37 (Tim):  
 I just listened to these what ifs, and that was kind of the first thing I thought. I don't know. I that's there'd be a lot of things, I suppose. I would do. I wouldn't just. I could use it for my whole life.
@@ -2172,7 +2172,7 @@ You've seen him kick a cat.
 Well, the nudge, but
 
 [02:15:00] Art Bell:  
-it was just a nudge. Well, was it a nudge or a kick? There is a big difference.
+It was just a nudge. Well, was it a nudge or a kick? There is a big difference.
 
 [02:15:03] Caller 38:  
 Okay. I
@@ -2193,7 +2193,7 @@ Definitely so. Have you heard about the new fuel that the gentleman made out of 
 I have heard something about that. Yes,
 
 [02:15:42] Caller 38:  
-it's very interesting. I'm glad to hear that he's got backing from Caterpillar finally.
+It's very interesting. I'm glad to hear that he's got backing from Caterpillar finally.
 
 [02:15:47] Art Bell:  
 Yes, indeed. Well, maybe better fuels are to come, and electric cars; those are on the way. They tell me. There's a big controversy now about whether the automobile industry is suppressing the really good electric cars. They've extended the time limit by which car companies are supposed to have to produce electric cars in some quantity in California. Why not an all-water fuel? Isn't there somebody who claims to be able to extract hydrogen from water and use that? That'd be good. We've got lots of water. East of the Rockies, you're on the air.
@@ -2715,7 +2715,7 @@ I want to know what. What if this earth is just a big test tube? Ever think abou
 Frequently, yes. Would you think that it would be when regarded by the scientist, whoever that would be, conducting the experiment? Would it be a success?
 
 [02:48:45] Caller 47:  
-I don't know because when you think about it, it's like us being here. It seems so artificial at times, you know. it's like there's like I don't know, it's like because because if all these cells were you know out there and learning to adapt, and cells could learn to adapt on Mars, on Jupiter, or any place else, then it's just like I don't know, it's Earth. It feels like it's just a big test tube, and you know, and you know, it's like one thing about us and the dinosaurs. It's like we were brought here, and the dinosaurs and stuff were here first, and you know that we couldn't survive with them because they were bigger. So it's like where we dropped the sulfur, like killed the dinosaurs, so we can live. I don't know.
+I don't know because when you think about it, it's like us being here. It seems so artificial at times, you know. It's like there's like I don't know, it's like because because if all these cells were you know out there and learning to adapt, and cells could learn to adapt on Mars, on Jupiter, or any place else, then it's just like I don't know, it's Earth. It feels like it's just a big test tube, and you know, and you know, it's like one thing about us and the dinosaurs. It's like we were brought here, and the dinosaurs and stuff were here first, and you know that we couldn't survive with them because they were bigger. So it's like where we dropped the sulfur, like killed the dinosaurs, so we can live. I don't know.
 
 [02:49:29] Art Bell:  
 Think of it this way, sir. Maybe one of these days soon, a great hand will come down and take the Earth like a petri dish and dump it into the lab sink, and down the drain we'll go.

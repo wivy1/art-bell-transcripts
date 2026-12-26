@@ -1445,7 +1445,7 @@ You're kidding.
 No, and
 
 [03:03:13] Art Bell:  
-yeah, I know they've got a webcam that looks at.
+Yeah, I know they've got a webcam that looks at.
 
 [03:03:15] Caller 2:  
 I captured the still images of it in a series of six images, and at the moment of impact, they must have known it was going to happen.
@@ -1874,7 +1874,7 @@ They're a team, right?
 Yeah. Yeah. Oh yeah. Yeah. Yeah. Oh yeah. Yeah. As like my friend said, that St. Louis sold their soul to get the Rams, and nothing will ever happen with it. Then they won the Super Bowl that year. So
 
 [03:15:35] Art Bell:  
-yeah, that's right.
+Yeah, that's right.
 
 [03:15:35] Caller 8 (Bruce):  
 No, but it would be kind of cool to see if XFL and NFL, if they would switch and play each other. You know.
@@ -2141,7 +2141,7 @@ Yeah but presumably a whole lot of people more you know fence hangers would sudd
 Oh gosh it sure would
 
 [03:25:18] Art Bell:  
-maybe would would people suddenly be better than they had been in the past and there wouldn't be so many cops after them
+Maybe would would people suddenly be better than they had been in the past and there wouldn't be so many cops after them
 
 [03:25:25] Caller 11:  
 Well if for example it were let's say the rapture, which I'm pretty sure you're familiar with.
@@ -2297,13 +2297,13 @@ All right.
 My prediction is that by the end of the year, or perhaps the early part of next year, there will be a serious downturn in the economy, and it will affect us a little bit here in the U.S., but it'll have much more of an effect on the rest of the world than it will us. And because of this downturn in the economy, you know, all those little piddly little republics that broke away from the Soviet Union,
 
 [03:29:50] Art Bell:  
-yes,
+Yes,
 
 [03:29:50] Caller 13 (Jim):  
 not too off a long ago,
 
 [03:29:52] Art Bell:  
-yes.
+Yes.
 
 [03:29:52] Caller 13 (Jim):  
 Anyway, one of those republics, I feel, is going to be so hurt by this that they're going to have to declare bankruptcy, and there's going to be a certain amount of chaos that will follow in the wake of that.
@@ -2327,7 +2327,7 @@ the Antichrist.
 Exactly, and he will he will rise because of the economic downturn and the economic misery of the people, and it'll probably take a while to actually ferment. He'll probably spend the first few years anyway, just kind of doing like Saddam Hussein did in his early part when we started paying attention to him, just being a general nuisance more than anything else, and then finally the general nuisance is going to turn into something more
 
 [03:31:14] Art Bell:  
-as the turban turns.
+As the turban turns.
 
 [03:31:16] Caller 13 (Jim):  
 Exactly.
@@ -2444,7 +2444,7 @@ Well, now, yeah. Just trying to get as many crunched as possible.
 The a couple of times running the graphic version of that program, there were things, and I went, " Oh my God, look at that!" Now it could have been anything, of course, but it was a repetitive pattern. Now it saw a satellite, or who knows what it saw, but
 
 [03:34:52] Caller 15 (John):  
-right,
+Right,
 
 [03:34:52] Art Bell:  
 really exciting.

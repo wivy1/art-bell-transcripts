@@ -995,7 +995,7 @@ Indeed.
 But I view everything that's going on as important, and they all work together in an integrated fashion. And there are reasons and benefits to each approach, and that ultimately, when it's said and done, it'll never it'll never be really clear as to whether one, in fact, succeeded and the others failed, or whether they all work together to succeed. For instance, the effect of a private disclosure process like he's describing might have much greater chance of success because of all of the government meetings and approaches and lobbying and facts and everything else that went into them, because there was a more receptive audience and they were going they will move quickly enough to to
 
 [02:06:17] Art Bell:  
-if if if if it succeeded, Stephen, I think you said it before the break, and the doctor did too, and I agree. If it succeeded, the government would quickly follow on with no choice.
+If if if if it succeeded, Stephen, I think you said it before the break, and the doctor did too, and I agree. If it succeeded, the government would quickly follow on with no choice.
 
 [02:06:27] Stephen Bassett:  
 Yeah, and but there would be a we still have a different effect on the population. I, you know, my, my tact, and I make this very clear on the on my website or the Paradigm Research Group website, Paradigm Clock, is that disclosure is inevitable and imminent. The issue is how is it going to be handled?
@@ -1031,7 +1031,7 @@ Is true. I mean, if it is true, then signing petitions till the cows come home, 
 In the early days of the anti-war movement, they were told the same thing: that they that they were wasting their time, that they could never change the government's policy on that, that they were just a bunch of hippies. And
 
 [02:12:48] Art Bell:  
-oh, I'm not. I'm not saying it can't change. I'm just saying that I think Dr. Greer's approach is more likely to achieve the change than continued pressure on the government or whatever it is we have in mind to do.
+Oh, I'm not. I'm not saying it can't change. I'm just saying that I think Dr. Greer's approach is more likely to achieve the change than continued pressure on the government or whatever it is we have in mind to do.
 
 [02:12:59] Stephen Bassett:  
 Well, I would say that if you dropped all that, if you dropped the pressure on the government, if you dropped the faxes into the White House and into NASA and into the news media, which, by the way, I hope you all keep doing, I think his approach probability would go down. That you need it all. He's basically trying to add one more very major component, rather than simply substitute something for everything else. He's adding one more thing, piece to the to the chessboard.
@@ -1058,7 +1058,7 @@ Well, I will say I have not spoken publicly on this.
 I know,
 
 [02:14:01] Stephen Bassett:  
-but I think I'm going to tonight. I have been doing a slow burn on all that for a couple of months now, and I think I'm even going to go further tonight and sort of break a rule that I have. I've generally been relatively consistent about my feeling that the contention, particular personal contentions that go on in the UFO reality and the people and whatever they're doing, is is not helping. It never has helped.
+But I think I'm going to tonight. I have been doing a slow burn on all that for a couple of months now, and I think I'm even going to go further tonight and sort of break a rule that I have. I've generally been relatively consistent about my feeling that the contention, particular personal contentions that go on in the UFO reality and the people and whatever they're doing, is is not helping. It never has helped.
 
 [02:14:28] Art Bell:  
 The ufologists, the debunkers,
@@ -1103,7 +1103,7 @@ But you know, in the larger scheme of things in nature, Stephen, that's actually
 Well, if that if we apply that to civilized society and our institutions, of which journalism is one,
 
 [02:19:52] Art Bell:  
-it was your parallel.
+It was your parallel.
 
 [02:19:53] Stephen Bassett:  
 It's true, but you'd have yourself a jungle, and we don't want to live there. But yeah, you could have a purely Darwinian society in all levels, but we'd all have to lock ourselves in the bathroom and never come out.
@@ -1286,7 +1286,7 @@ Okay.
 He writes about her in this article. Did he interview me? No, that's the kind of journalism we're talking about. The one person he should have interviewed, he does not. Does he mention me in the article? Yes, he does. Based upon comments he overheard sitting at the table with me, not interviewing me, and he throws those in. All right, this is rotten journalism. Now he goes after Barwood. All right,
 
 [02:32:26] Art Bell:  
-yeah,
+Yeah,
 
 [02:32:26] Stephen Bassett:  
 and tries to characterize her, and in the process, in his in his whole tone to this article, it's kind of a condescending, snarling, arrogant tone that the people in this field are quite used to. All right, but remember, I'm not talking. You know, when this kind of stuff is confined to the internet and the UFO updates and posts and so forth, that stuff is rampant. But this is journalism, and this is news, and it's affecting that election, and there's a lot at stake in that election, and I'm not going to let a journalist produce a piece of sophistry this bad and simply go well. You know that always happens. Don't say anything. I'm going to comment. This is bad journalism. This is a piece of nonsense. And the fact that he scores some points about Dilettoso doesn't justify anything.
@@ -1391,7 +1391,7 @@ Three people are Richard Motzer, Erskine Payton, and Kal Korff.
 Yeah,
 
 [02:36:39] Stephen Bassett:  
-all right.
+All right.
 
 [02:36:40] Art Bell:  
 That's right.
@@ -1409,7 +1409,7 @@ Frances Barwood. He came up. He was. He didn't introduce himself. He was in an a
 Okay,
 
 [02:37:22] Stephen Bassett:  
-and then you have Mr. Korff. Mm-hmm. Mr. Korff is, without question, the most hypertropically arrogant researcher, public writer, whatever you want to call it, in the field. Nobody else even comes close.
+And then you have Mr. Korff. Mm-hmm. Mr. Korff is, without question, the most hypertropically arrogant researcher, public writer, whatever you want to call it, in the field. Nobody else even comes close.
 
 [02:37:34] Art Bell:  
 Well, I might not disagree with that.
@@ -1454,7 +1454,7 @@ All right, but these are things that were laid out in the New Times article that
 Again, yeah,
 
 [02:41:00] Art Bell:  
-they were laid out in that article, and ostensibly he came on the air to defend himself against those charges, and ended up—I'm sorry, Stephen—admitting to them instead.
+They were laid out in that article, and ostensibly he came on the air to defend himself against those charges, and ended up—I'm sorry, Stephen—admitting to them instead.
 
 [02:41:10] Stephen Bassett:  
 I agree. Jim Dilettoso made some mistakes in his career. Quote as a ufologist, meaning that the times he was having with it, and overall, it's. I don't consider that those mistakes are somehow terminal to the field, and I still think he has made a contribution to the field. And I also happen to know that a lot of the science in this article misrepresents what he does. There's a lot of sophistry here, and if you really were to get somebody like Maccabee and some other people to pick this apart, you would find that that the indications in this article that Tony Ortega has got a clue about imagery are even more significant than quote his his allegations against Dilettoso. Yes, he made some mistakes. He came on. He tried to defend himself. That was a mistake. He shouldn't have done it because Kal Korff is the last person you want to debate. The man doesn't debate. He simply goes around in a circle. He chases his tail. He sets up straw men and then he just follows them around. And in this high-pitched kind of whiny drone that sounds like a very bad transmission in an old Ford, so you can't debate that. He made a mistake and he was chopped up.

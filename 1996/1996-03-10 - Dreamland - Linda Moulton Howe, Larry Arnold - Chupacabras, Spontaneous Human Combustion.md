@@ -285,7 +285,7 @@ Oh my! Now that is interesting.
 That is interesting, and it provides some interesting clues as to the process and mechanism which may be unfolding in these people.
 
 [00:34:19] Art Bell:  
-I mean, I've heard of dehydration, but that's ridiculous. but again, no blood?
+I mean, I've heard of dehydration, but that's ridiculous. But again, no blood?
 
 [00:34:26] Larry Arnold:  
 No blood.

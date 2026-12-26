@@ -607,7 +607,7 @@ Yes, I have a. This is Mark from Anderson, California.
 Hi, Mark.
 
 [00:55:04] Caller 10 (Mark):  
-Yeah, I had a situation happen a couple years ago. I was sitting at a friend's house, and it was about one o'clock in the morning. And this, we were sitting there talking about you know people that we've known throughout our lives. And I was sitting in a chair, and all of a sudden, I bent over in extreme pain. I mean, it took me to the floor, out of the chair, onto the floor on my right side. then I kind of got a headache, and we were just, for some reason, my friend Craig and I both noted the time.
+Yeah, I had a situation happen a couple years ago. I was sitting at a friend's house, and it was about one o'clock in the morning. And this, we were sitting there talking about you know people that we've known throughout our lives. And I was sitting in a chair, and all of a sudden, I bent over in extreme pain. I mean, it took me to the floor, out of the chair, onto the floor on my right side. Then I kind of got a headache, and we were just, for some reason, my friend Craig and I both noted the time.
 
 [00:55:37] Art Bell:  
 Right.
@@ -631,7 +631,7 @@ And a friend of mine, if you'd like, he was there. He I told him if he would lik
 I'm just convinced it happens. People come back. People do come back, and they do say goodbye.
 
 [00:57:37] Caller 10 (Mark):  
-My friend and I are researching a book on. We're going to be writing a book basically on poltergeists and demonology. and I was wondering if either I could give you an address that people could write letters to, because we're looking for input, or if you'd prefer that I mailed it to you.
+My friend and I are researching a book on. We're going to be writing a book basically on poltergeists and demonology. And I was wondering if either I could give you an address that people could write letters to, because we're looking for input, or if you'd prefer that I mailed it to you.
 
 [00:57:56] Art Bell:  
 Well, if I were you, I would roll a tape on this program.
@@ -872,7 +872,7 @@ I went to the house, and it was on a street of the old Victorian homes that are 
 Right.
 
 [01:15:40] Caller 15:  
-But as I entered, I got a very uneasy feeling in my gut. and as I got further into the place, into the house, that feeling got stronger, and I just figure, well,
+But as I entered, I got a very uneasy feeling in my gut. And as I got further into the place, into the house, that feeling got stronger, and I just figure, well,
 
 [01:15:55] Art Bell:  
 Uneasy as in you shouldn't be there.
@@ -1347,7 +1347,7 @@ How are you doing this morning?
 Just fine.
 
 [01:41:31] Caller 23 (Joyce Button):  
-Good. Well, first off, I wanted to tell you that I'm an Indian woman, and I really can identify with some of the things your callers have been saying. but I wanted to talk about Uncle Joe.
+Good. Well, first off, I wanted to tell you that I'm an Indian woman, and I really can identify with some of the things your callers have been saying. But I wanted to talk about Uncle Joe.
 
 [01:41:41] Art Bell:  
 Uncle Joe.
@@ -1567,7 +1567,7 @@ Mm-hmm. We searched through the house, the stairway. I was standing by the stair
 Mutual hallucination, something.
 
 [01:59:55] Caller 26:  
-Apparently, and we didn't think too much about it at that time. well, I had taken the fixture down and had deglazed some cabinet doors that had the beveled glass in it. And we went outside and ran into a friend of mine who works for the power company. And he had saw my rig out there, and he was sitting out in his pickup making a radio call. And when we walked out there and got in our rig, he said he didn't know if Shelley was my wife or not. I hadn't seen him for a while.
+Apparently, and we didn't think too much about it at that time. Well, I had taken the fixture down and had deglazed some cabinet doors that had the beveled glass in it. And we went outside and ran into a friend of mine who works for the power company. And he had saw my rig out there, and he was sitting out in his pickup making a radio call. And when we walked out there and got in our rig, he said he didn't know if Shelley was my wife or not. I hadn't seen him for a while.
 
 [02:00:32] Art Bell:  
 All right, we're almost out of time here.

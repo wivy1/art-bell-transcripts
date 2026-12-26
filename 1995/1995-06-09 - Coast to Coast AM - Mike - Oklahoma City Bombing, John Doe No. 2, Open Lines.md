@@ -660,7 +660,7 @@ Are there - without telling me what they are is the only way I know to ask this 
 Ah, yes, yes, it's definitely fair to say that.
 
 [00:52:47] Art Bell:  
-You're going public, then. you would state your reason for going public on this or coming on the program with me, is because you are dumbfounded at the fact the FBI has not yet made any moves, or you want to force the issue, or -
+You're going public, then. You would state your reason for going public on this or coming on the program with me, is because you are dumbfounded at the fact the FBI has not yet made any moves, or you want to force the issue, or -
 
 [00:53:06] Mike:  
 No, it's not at all. But the reason I went public with you is this simple fact: we heard of comments made on the show and with people not knowing or not in the know and making assumptions. And if the story is going to be told to whatever extent it can be told, at least let the facts come out so you know firsthand. So there is no questions.
@@ -2055,7 +2055,7 @@ Sure, of course he could be. How am I to know?
 Because that it's an awful inflammatory statement. You know, there's a lot of people. Well, especially from I don't want to pick on a war, but
 
 [02:25:16] Art Bell:  
-all right, but let all right, hold it. Let me stop you there for a second. The whole story is inflammatory. There's no question about it-a foreign connection and all the rest of it. However, he didn't say anything that Channel Four KFOR Television has has not been reporting.
+All right, but let all right, hold it. Let me stop you there for a second. The whole story is inflammatory. There's no question about it-a foreign connection and all the rest of it. However, he didn't say anything that Channel Four KFOR Television has has not been reporting.
 
 [02:25:35] Caller 19 (Lloyd):  
 Okay, I was just thinking that there might be still some Vietnam veterans and maybe some people that really got hurt in the Persian Gulf War. That was, you know, in the Air Force, still had access to, I'll just call it high-powered weapons that could possibly go over and say, hey, you know, Baghdad doesn't need to exist anymore.
@@ -2211,7 +2211,7 @@ Oh, it's very good. Yes.
 And I had I, and I had said it was a. exe, and he said he only got four quick, like, pictures. Is that it, or?
 
 [02:32:14] Art Bell:  
-I'm I'm I'm I'm not exactly sure what you meant. It's an. exe file. That means executable file. and no, you can take your mouse and you can move around the surface of Mars, as in a
+I'm I'm I'm I'm not exactly sure what you meant. It's an. exe file. That means executable file. And no, you can take your mouse and you can move around the surface of Mars, as in a
 
 [02:32:32] Caller 23 (Tim):  
 like you're in a plane or something.
@@ -2223,7 +2223,7 @@ Well, no, more like virtual reality.
 Ah,
 
 [02:32:37] Art Bell:  
-okay. So yeah, by all means, call our bulletin board service, and there are a million photographs up there that chronicle, I guess, almost my life at this point, and a lot of things on this program and so many things that have related to this program. You're certainly more than welcome to peruse.
+Okay. So yeah, by all means, call our bulletin board service, and there are a million photographs up there that chronicle, I guess, almost my life at this point, and a lot of things on this program and so many things that have related to this program. You're certainly more than welcome to peruse.
 
 [02:34:02] Art Bell:  
 So, as a talk show host, you make judgments. You're making judgments all the time. And as I explained carefully, I hope I went down through all the right channels, talked to the manager of KFOR Television yesterday, spoken to everybody in sight on this subject. Been driving me crazy. You make judgments as you go, and my judgment about Mike was that he was the real McCoy. Do I know this privately? I know. I'll tell you this. I know a little more information about Mike. Yes, that I have promised because, frankly, he's a source. So, I'm not going to bust him. I'm not going to let that out. So, I do know a little more that would add to the credibility of Mike if you knew it. I promise not to give this out for good, solid reasons. That's one. Then two is again, folks. You make judgments. Mike seemed to be the real McCoy to me. Those of you who are able to hear all three hours of the program, you can make your own judgments. This is an important story. Mike said it rather well, not just for Oklahoma City but for America. This bruised us deeply, and I want the truth. I don't know about you. I can't guarantee the road we just went down was the truth. It sounded like it to me. You tell me what you think. Judgments as we go. That's all I can promise. Look here, we had. I'm a little now behind commercially. Thank you very much. We had a big catalog drive for the Sea Crane Company last week. Four? No, excuse me. Six thousand people called. It was the only. It was all that the phone system could handle. Now, a fax that just came in. Art, you didn't mention Newt, Newt Gingrich. He means has agreed to debate Clinton in New Hampshire next week. Well, you're darn right. I didn't. I had no idea they did agree to debate. And I, I sort of don't believe it. What I had heard is that Newt Gingrich had agreed to travel a bit with President Clinton, and answer questions from the public in a town meeting kind of forum. Now, if that's what you're referring to as a debate, I think that is not a debate. If there is news of a debate between the two that I'm not aware of, then I definitely would love to become aware of it because if there's anything in the world that I would enjoy politically, enjoy, it would be a debate between those two men. I would give substantially to be a part of the audience should such a debate occur. And believe me, I do everything I could to. So, I don't know if I believe it, but that's the facts. West of the Rockies, you're on the air. Hi.
@@ -2380,7 +2380,7 @@ Well, that's fine. I kind of like Pat too. So that makes two of us.
 Yeah. The only thing I hear a lot of people calling up, and they keep saying that they like Pat, but they don't think he's going to make it. I think if all those people who think they like Pat would just kind of, you know, vote their hearts, maybe he'd have a better chance. But
 
 [02:45:03] Art Bell:  
-well, I'll say I'll say this: if Newt Gingrich makes a Sherman-esque like statement, it's going to make jumping on Pat's bandwagon real hard a lot easier.
+Well, I'll say I'll say this: if Newt Gingrich makes a Sherman-esque like statement, it's going to make jumping on Pat's bandwagon real hard a lot easier.
 
 [02:45:13] Caller 27 (Ken):  
 Yeah.
@@ -2488,7 +2488,7 @@ Oh, and what were those?
 Well, for one thing, when he was talking about John Doe number three,
 
 [02:47:24] Art Bell:  
-oh, I kind of drew that out of him. In other words, he did say yes that there was a conversation between what their suspect John Doe number two and somebody else of Arabic, parent Arabic, or foreign descent, and that they spoke in a foreign language. Correct.
+Oh, I kind of drew that out of him. In other words, he did say yes that there was a conversation between what their suspect John Doe number two and somebody else of Arabic, parent Arabic, or foreign descent, and that they spoke in a foreign language. Correct.
 
 [02:47:40] Caller 29:  
 Okay. The next thing is something that just doesn't make sense. Now, in Oklahoma, almost everybody's part American Indian. The FBI sketches of John Doe number two have definitely straight hair, and he appears to be at least partially American Indian. The guy they're talking about, there's no resemblance. The hair is different. It's curly. It's a coarser texture. It doesn't match.

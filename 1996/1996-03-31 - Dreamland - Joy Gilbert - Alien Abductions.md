@@ -863,7 +863,7 @@ But that's why we have this program, Joy.
 Yeah, thank you.
 
 [00:49:23] Art Bell:  
-It's not just for things that we understand. that's for sure. West of the Rockies, you're on the air with Joy Gilbert.
+It's not just for things that we understand. That's for sure. West of the Rockies, you're on the air with Joy Gilbert.
 
 [00:49:29] Caller 4 (Brian):  
 Hello, Joy and Art.
@@ -887,7 +887,7 @@ It would spice up your life a little bit. You wouldn't mind it happening, right?
 Right.
 
 [00:50:10] Joy Gilbert:  
-See, like we have this perception that everything is happening outside of us, Art. and what's your name, sir?
+See, like we have this perception that everything is happening outside of us, Art. And what's your name, sir?
 
 [00:50:16] Caller 4 (Brian):  
 I'm Brian.

@@ -164,7 +164,7 @@ You bet.
 And don't go away. Stay right there. All right, fine. And gee, plane literally disintegrates in flight, and they barely touch down with no engines running at all. Truth or trash?
 
 [00:22:19] Art Bell:  
-Good morning, everybody. We are playing Truth or Trash. It's the holiday. It's the weekend, and we just got a story from Marv. Sounded like something from the movie Memphis Belle. I'm telling you. this plane literally disintegrated in the air, and they landed. They hit the runway, short of the runway, landed with no more power, no more engines, no more really anything. So, what do you think? Truth or trash? Now we go to the other lines to find out your rendering. East of the, remember, you can ask them more questions if you want to. East of the Rockies, you're on the air. What do you think? Truth or trash?
+Good morning, everybody. We are playing Truth or Trash. It's the holiday. It's the weekend, and we just got a story from Marv. Sounded like something from the movie Memphis Belle. I'm telling you. This plane literally disintegrated in the air, and they landed. They hit the runway, short of the runway, landed with no more power, no more engines, no more really anything. So, what do you think? Truth or trash? Now we go to the other lines to find out your rendering. East of the, remember, you can ask them more questions if you want to. East of the Rockies, you're on the air. What do you think? Truth or trash?
 
 [00:22:58] Caller 2:  
 Well, it's hard to believe.
@@ -307,7 +307,7 @@ Burlington, Vermont.
 Yep.
 
 [00:27:07] Art Bell:  
-All right, Vinny. you're gonna have to get good and close to the phone and speak up so everybody can hear you. let's have it.
+All right, Vinny. You're gonna have to get good and close to the phone and speak up so everybody can hear you. Let's have it.
 
 [00:27:14] Caller 6 (Vinny):  
 All right. I used to drive a taxi cab for a company here in Burlington, and one of the drivers found a duffel bag full of $100 bills, and he turned it into the company owner.
@@ -570,7 +570,7 @@ I think so. My the people where I work thought it was really weird.
 All right, let's hear it.
 
 [00:35:44] Caller 13 (Teresa):  
-Okay. it started one morning when I was driving to work. I was just driving along and I heard a weird noise, and then I realized it was in my head. I was like hearing, you know, like ESP or something.
+Okay. It started one morning when I was driving to work. I was just driving along and I heard a weird noise, and then I realized it was in my head. I was like hearing, you know, like ESP or something.
 
 [00:35:56] Art Bell:  
 Someone's calling you, Teresa.
@@ -1756,7 +1756,7 @@ Oh, that's disgusting! That's disgusting. That's absolutely disgusting.
 Holding the brushes up with grins on their faces,
 
 [01:18:29] Art Bell:  
-It was like a series of sequences. Oh, that's horrible. however, it is panel worthy. Oh man, that is disgusting. I presume the toothbrushes were left in the room, right?
+It was like a series of sequences. Oh, that's horrible. However, it is panel worthy. Oh man, that is disgusting. I presume the toothbrushes were left in the room, right?
 
 [01:18:44] Caller 44 (John):  
 We had been using them ever since.
@@ -1792,7 +1792,7 @@ Huh? Wildcard line, you're on the air. Truth or trash?
 I think it's a bunch of crap.
 
 [01:19:47] Art Bell:  
-Bunch of. West of the Rockies, you're on the air. John's horrible. Whoops, would have been. Wildcard line, you're on the air. oh, oh, my machine has gone kafui on me. Oh no, what do I do now? Oh no, oh no, oh no. Now see, I've got him on one, so I can't use the other. I've got a problem here. Let me see if I can get this sucker to work. Now, see, I'm not going to be able to get it to work. All right, well, we're never going to get a panel rendering because I'm going to have to reset this little monster. Well, this is radio. What the hell? I'll just go down and reset it right now. What do I care? We'll push stuff aside here and we'll pull this off, and it will reset, and then it will work. So let's put it back on. And I've really got to get-I've got to get a rendering on this. All right, let's try it. West of the Rockies, John's story: truth or trash?
+Bunch of. West of the Rockies, you're on the air. John's horrible. Whoops, would have been. Wildcard line, you're on the air. Oh, oh, my machine has gone kafui on me. Oh no, what do I do now? Oh no, oh no, oh no. Now see, I've got him on one, so I can't use the other. I've got a problem here. Let me see if I can get this sucker to work. Now, see, I'm not going to be able to get it to work. All right, well, we're never going to get a panel rendering because I'm going to have to reset this little monster. Well, this is radio. What the hell? I'll just go down and reset it right now. What do I care? We'll push stuff aside here and we'll pull this off, and it will reset, and then it will work. So let's put it back on. And I've really got to get-I've got to get a rendering on this. All right, let's try it. West of the Rockies, John's story: truth or trash?
 
 [01:20:40] Caller 48 (Nan):  
 Yeah, it's Nan, Gardena. I think it's true because it's so weird.
@@ -1822,10 +1822,10 @@ Thank God. You got that out of Playboy, did you?
 No, no, no. Actually, a friend of mine told me that that had happened to some friends of his, and then I thought the story was so absolutely hilarious. I told it to a couple of other people, and they said, and everybody knew someone who said that that had happened to them in Tijuana or in Baja, or somebody even told me it had happened to them in Detroit.
 
 [01:21:36] Art Bell:  
-All right, my friend. Thank you. I'm I am not going to get over that toothbrush story for some time to come. I'm afraid. Well, all right. The stories are improving, degenerating, but improving. God, that was awful. absolutely awful. Urban legend, not a good one either, but sort of sickeningly interesting. That's the category I put it in. All right, we're going to break here and we'll do more truth or trash. It is the July Fourth holiday weekend. Anything goes, obviously.
+All right, my friend. Thank you. I'm I am not going to get over that toothbrush story for some time to come. I'm afraid. Well, all right. The stories are improving, degenerating, but improving. God, that was awful. Absolutely awful. Urban legend, not a good one either, but sort of sickeningly interesting. That's the category I put it in. All right, we're going to break here and we'll do more truth or trash. It is the July Fourth holiday weekend. Anything goes, obviously.
 
 [01:23:52] Art Bell:  
-It is a holiday weekend, and so we are playing something called Truth or Trash. And the last story will be with me for the rest of my life. Oh man, it was awful. I'll never look at a toothbrush in a motel the same way again. Ever? it's horrible, horrible, horrible, horrible. Truth or trash is the object of the game. is simple. I need a very Rod Serling-like kind of story. No ghost stories, no precognition stories, that sort of thing. Just doesn't. No U F O stories. Those kinds of things don't fly. These have got to relate in some way to real life, and they've got to be weird, really weird, hard to believe, or I guess easy to believe, but weird. Now you can lie your tail end off, or you can tell the truth. Object is to fool the panel. The panel is actually doing better than normal this morning. A little bit better than half, I would say. The panel has been nailing my callers, and here comes another one. The only line on which you can tell a story. Now, I need to make that clear. There's only one line where you can tell a story. That's area code 702-727-1222 702-727-1222. All other lines are for rendering judgments on the stories. And on my truth or trash line, you are on the air. What is your first name, please?
+It is a holiday weekend, and so we are playing something called Truth or Trash. And the last story will be with me for the rest of my life. Oh man, it was awful. I'll never look at a toothbrush in a motel the same way again. Ever? It's horrible, horrible, horrible, horrible. Truth or trash is the object of the game. is simple. I need a very Rod Serling-like kind of story. No ghost stories, no precognition stories, that sort of thing. Just doesn't. No U F O stories. Those kinds of things don't fly. These have got to relate in some way to real life, and they've got to be weird, really weird, hard to believe, or I guess easy to believe, but weird. Now you can lie your tail end off, or you can tell the truth. Object is to fool the panel. The panel is actually doing better than normal this morning. A little bit better than half, I would say. The panel has been nailing my callers, and here comes another one. The only line on which you can tell a story. Now, I need to make that clear. There's only one line where you can tell a story. That's area code 702-727-1222 702-727-1222. All other lines are for rendering judgments on the stories. And on my truth or trash line, you are on the air. What is your first name, please?
 
 [01:25:16] Caller 50 (Cindy):  
 This is Cindy, Art, and I'm calling from Carson City.
@@ -1846,7 +1846,7 @@ This happened in California about the early 1990s in a high desert area near Vic
 Sure.
 
 [01:25:48] Caller 50 (Cindy):  
-And so on this particular day, we had argued in the morning before he went to work. When it was time for him to come back from work, I was sitting in my truck and I dozed off. And then the sound of his truck coming woke me up. And so I, you know, a little groggy. I'm waking up. I looked outside and everything was kind of glowed like yellow orange. You know, like when there's a fire and and it kind of makes everything. Sure. Okay, that's what it looked like. but there was no fire. And for some reason, everything just looked strange. But I couldn't quite place my put my finger on it. so I could hear his truck real close, but I still couldn't see it.
+And so on this particular day, we had argued in the morning before he went to work. When it was time for him to come back from work, I was sitting in my truck and I dozed off. And then the sound of his truck coming woke me up. And so I, you know, a little groggy. I'm waking up. I looked outside and everything was kind of glowed like yellow orange. You know, like when there's a fire and and it kind of makes everything. Sure. Okay, that's what it looked like. But there was no fire. And for some reason, everything just looked strange. But I couldn't quite place my put my finger on it. So I could hear his truck real close, but I still couldn't see it.
 
 And I saw the dust rising off the road, but I couldn't see the truck. So I had to, I had to tinkle. But for some reason, I was afraid to get out of my truck. I opened the door and I had my.
 
@@ -2719,7 +2719,7 @@ Yeah.
 And I go building to building, and finally I look in, and here's the caretaker, in his underwear, drinking a beer, watching TV. I rap on the door. He is scared. He could have probably had a heart attack because he didn't hear any cars. He didn't hear any airplanes. His dog is the world's best guard dog, and here I am knocking on his door with his dog at my side. That's my story.
 
 [01:56:05] Art Bell:  
-All right, good story, but I'm not going to put that to a panel. I don't know why. It's just interesting story, but maybe not weird enough. However, I will validate one part of it. That person he mentioned does lie. that person he mentioned is here, and so I would say that story probably is true. On our truth or trash line, you're on the air. Hello. Wait a minute. Now you're on the air.
+All right, good story, but I'm not going to put that to a panel. I don't know why. It's just interesting story, but maybe not weird enough. However, I will validate one part of it. That person he mentioned does lie. That person he mentioned is here, and so I would say that story probably is true. On our truth or trash line, you're on the air. Hello. Wait a minute. Now you're on the air.
 
 [01:56:35] Caller 76:  
 Hello.
@@ -3001,7 +3001,7 @@ And a friend told me that we could get a camping permit inside the live bombing 
 Really,
 
 [02:06:35] Caller 84 (Rich):  
-and yeah, well, I said that's like no way. Well, he called me back and he said, " We're on, let's go." So I got some vacation time and went down there.
+And yeah, well, I said that's like no way. Well, he called me back and he said, " We're on, let's go." So I got some vacation time and went down there.
 
 [02:06:43] Art Bell:  
 Let me understand why you would want to get a camping permit in a in a bombing range.
@@ -3040,7 +3040,7 @@ Yeah.
 And he says, " Okay, well here's the map, and you can either camp in area A or area B, but not in between. It says if you go in between there, I will guarantee you you will be killed. It says the A ten tank killers are doing maneuvers there, and there's no road signs. You have to have a USGS map, and you have to stay on these roads. And according to this real rough photocopy that we got,
 
 [02:08:25] Art Bell:  
-gotcha.
+Gotcha.
 
 [02:08:26] Caller 84 (Rich):  
 And you could only go into one of these two areas from one of the two highways. So, so we. But a lot of other stuff happened that were equally amazing, though. Like right at that moment, a small plane landed on the runway there at the Air Force Base, and every. And he says, " Oh, it's probably so and so coming in from Luke." And they said, " No, sir, civilian." And he popped up, looked out the window, and this small Cessna was coming down the runway, and so you know they alert all the security, and everyone leaves the building, and my friend and I are left alone inside the flight line building.
@@ -3388,7 +3388,7 @@ Well, that's it.
 That's it.
 
 [02:21:21] Art Bell:  
-All right. Well, that's kind of a cool story, but not panel worthy. That's a the kind of thing that you just you really can't judge. Life after death, life during, sort of a trip during coma, something like that. on our truth or trash line. You're on the air.
+All right. Well, that's kind of a cool story, but not panel worthy. That's a the kind of thing that you just you really can't judge. Life after death, life during, sort of a trip during coma, something like that. On our truth or trash line. You're on the air.
 
 [02:21:38] Caller 93 (Jake):  
 Okay, all right. I got one for you.
@@ -3475,7 +3475,7 @@ Well, the book is copyrighted 1875.
 Okay,
 
 [02:26:19] Caller 95 (Seth):  
-this guy's long dead.
+This guy's long dead.
 
 [02:26:20] Art Bell:  
 Yeah, okay.
@@ -3529,7 +3529,7 @@ It's heavy stuff. It was. It isn't money, but in volume, I mean it was.
 Oh, no, I understand, but in money,
 
 [02:28:21] Caller 95 (Seth):  
-it's a lot.
+It's a lot.
 
 [02:28:22] Art Bell:  
 Let's see, an ounce of gold is worth something short of $400 right now, right?
@@ -3664,7 +3664,7 @@ Oh no!
 It's a it's a big one. I mean, it's almost the size of a dog's leg. You know,
 
 [02:32:13] Art Bell:  
-a frog leg the size of a dog's leg stuck in the air intake.
+A frog leg the size of a dog's leg stuck in the air intake.
 
 [02:32:16] Caller 99 (Ralph):  
 Stuck in it. You know what I'm saying is the frogmen are out there. Get your weapons now because they're coming. That
@@ -3694,7 +3694,7 @@ Why are they boycotting you? I don't understand.
 I don't know. God knows. Because whatever I did, I got up middle of the nowhere, unknown person, and started organizing and did a really good job. My directories are better than anyone else. They've been in the business for 20 years, and now discrimination stretching over my head. And after my directory published, they started boycotting and going on online and discriminating and slandering, and they called me unstable. And what do you think about it? And
 
 [02:34:00] Art Bell:  
-well, I think it's not a story that I would submit to the panel. It's not a truth or trash kind of story, Nancy. I'm sorry that you're being discriminated against, but it's not in the spirit of what we're doing here, Nancy. Sorry, truth or trash line. You're on the air. Good morning.
+Well, I think it's not a story that I would submit to the panel. It's not a truth or trash kind of story, Nancy. I'm sorry that you're being discriminated against, but it's not in the spirit of what we're doing here, Nancy. Sorry, truth or trash line. You're on the air. Good morning.
 
 [02:34:16] Caller 101 (Ben):  
 Yes, Art. This is Ben Coyle from Santa Monica, California.
@@ -3985,7 +3985,7 @@ Yeah, and he-I told him that's what I told the girl, and he turned totally white
 Well, it is an interesting story, but it's not the kind of story that I would put to the panel. Nor do I now have time to put it to the panel. But if you have any other serious visions,
 
 [02:44:26] Caller 112 (Oliver):  
-no, it was absolutely true, though.
+No, it was absolutely true, though.
 
 [02:44:28] Art Bell:  
 No, I know. All right, I believe you. I just say, if you have any other serious visions, you call us first.
@@ -5075,7 +5075,7 @@ That may be so. West of the Rockies, you're on the air.
 I read in contempt. OJ did it, and the new space shuttle is real cool.
 
 [03:20:19] Art Bell:  
-Yeah, it is. X-33 to be. first time caller line, you're on the air. Again, wild card line, you're on the air.
+Yeah, it is. X-33 to be. First time caller line, you're on the air. Again, wild card line, you're on the air.
 
 [03:20:28] Caller 255:  
 Yeah, I wish all the Turks that moved to California would go home and complain.

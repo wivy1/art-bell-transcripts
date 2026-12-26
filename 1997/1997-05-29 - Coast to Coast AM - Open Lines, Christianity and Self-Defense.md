@@ -2410,7 +2410,7 @@ I had a quick question. Well, a couple actually. Your book, The Quickening. You 
 Ah, you have a better memory than I do. Is that when I? Okay, yeah. It was on Sunday. Yeah,
 
 [02:15:33] Caller 31:  
-yeah, it was Dreamland.
+Yeah, it was Dreamland.
 
 [02:15:33] Art Bell:  
 That's right.
@@ -2665,7 +2665,7 @@ Wait, did you hear that?
 No,
 
 [02:28:21] Art Bell:  
-no.
+No.
 
 [02:28:22] Caller 33 (Gary):  
 See, tonight was the first time.
@@ -2725,13 +2725,13 @@ No, it doesn't.
 And as long, and it sounds to me like,
 
 [02:30:20] Art Bell:  
-in other words, the process is underway, and whoever is responsible for it or behind it is somewhat academic.
+In other words, the process is underway, and whoever is responsible for it or behind it is somewhat academic.
 
 [02:30:27] Caller 34 (Mike):  
 Well, yeah, because finding out why bad things happen is of no value because bad things will continue to happen, and now you know why. And it-it's really-it makes no difference. I mean, a bad thing happened. I don't know why, but you know, lashing out at God or trying to-you know-make a straw man to blame. You know, it sounds like more of a setup. You know, I don't think God works like that. I can't see how anyone could you know even though with
 
 [02:30:54] Art Bell:  
-well, there are a lot of people who believe it.
+Well, there are a lot of people who believe it.
 
 [02:30:57] Caller 34 (Mike):  
 And oh, there was one other thing, if I could quickly. You were talking the other night about once again we get to 2017, and then there's not a clear picture after that.

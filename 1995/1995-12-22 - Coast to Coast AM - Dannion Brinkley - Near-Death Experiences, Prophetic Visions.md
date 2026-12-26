@@ -297,7 +297,7 @@ just, I do it.
 You when you go in and you're working with a dying person, do you come at them just about the way you're coming at us right now?
 
 [00:40:15] Dannion Brinkley:  
-Depends on the person. I come at each person, depending where they come from. Some people that I go that I'm with for a year, I never talk about near death experience. never deal with the issues. What I deal with is that's what the piece is about. The piece is me having and developing the structure by which to be able to become intuitive and to deal with the issues of closure in the final days. Right. And I write chapters about how to deal with it, what to look at. Not I'm a practical application kind of guy. I've went through the experiences. I understand that we're powerful spiritual beings. I understand that we don't die, and I understand that the way that institutions, religions, and governments have us, but we're afraid of facing these issues. And by not facing them, we create so many ways of horror, like the 10¢ of every dollar in health care spent in the last six months of life to extend life an average of 19 days. I know. they are torturing people to death.
+Depends on the person. I come at each person, depending where they come from. Some people that I go that I'm with for a year, I never talk about near death experience. never deal with the issues. What I deal with is that's what the piece is about. The piece is me having and developing the structure by which to be able to become intuitive and to deal with the issues of closure in the final days. Right. And I write chapters about how to deal with it, what to look at. Not I'm a practical application kind of guy. I've went through the experiences. I understand that we're powerful spiritual beings. I understand that we don't die, and I understand that the way that institutions, religions, and governments have us, but we're afraid of facing these issues. And by not facing them, we create so many ways of horror, like the 10¢ of every dollar in health care spent in the last six months of life to extend life an average of 19 days. I know. They are torturing people to death.
 
 [00:41:18] Art Bell:  
 I know.
@@ -710,7 +710,7 @@ But yes, I would have to say that yes, because the makeup by which a lot of peop
 Not yet,
 
 [01:26:49] Dannion Brinkley:  
-okay.
+Okay.
 
 [01:26:50] Dannion Brinkley:  
 But a lot of people are met by relatives.
@@ -785,7 +785,7 @@ And well, when you look at sciences in the nature of alternative therapies and c
 Could science suddenly make that breakthrough?
 
 [01:32:29] Dannion Brinkley:  
-and when we look at sciences and the nature of alternative therapies and compatible therapies, and then doing follow-up programs, you can watch things like meditation and guided imagery and aromatherapy. It's a lot of the things that are written about in the book that I saw on the other side. The things that we didn't get to cover. You think you'll have me back sometime?
+And when we look at sciences and the nature of alternative therapies and compatible therapies, and then doing follow-up programs, you can watch things like meditation and guided imagery and aromatherapy. It's a lot of the things that are written about in the book that I saw on the other side. The things that we didn't get to cover. You think you'll have me back sometime?
 
 [01:32:50] Art Bell:  
 Oh, of course I will. In fact, I was trying to. You don't want to do another hour, do you, Dan?
@@ -871,7 +871,7 @@ All right, look, I'm going to make you do it. Your two books, Saved by the Light
 HarperCollins. Hardcover.
 
 [01:39:39] Art Bell:  
-Yeah. Well, I've got the hardback version of your new book. At any rate, they are available widely. people can go get them in just about any bookstore, right?
+Yeah. Well, I've got the hardback version of your new book. At any rate, they are available widely. People can go get them in just about any bookstore, right?
 
 [01:39:48] Dannion Brinkley:  
 Yeah. Yep.

@@ -2741,7 +2741,7 @@ right now, or they take it the way I do.
 Yes,
 
 [02:37:20] Art Bell:  
-it might concern them. As the answer to your question, what have you seen that makes you suggest that as a location, ma'am?
+It might concern them. As the answer to your question, what have you seen that makes you suggest that as a location, ma'am?
 
 [02:37:27] Caller 16:  
 Oh, I've seen some patients reaching into the air, claiming that they see like balls of light floating through the air. When patients are actively dying, we'll hear like high heels walking through the hall the hallways. We'll go looking through the rooms, and no, everybody will be in bed. We've seen black shadows moving across the hallways, just all kinds of different things, especially at night.
@@ -2783,7 +2783,7 @@ Sure.
 And I think that maybe that could be something we could work out. If I could talk to them later,
 
 [02:38:46] Art Bell:  
-where well, sure. Where are you located?
+Where well, sure. Where are you located?
 
 [02:38:48] Caller 17:  
 I'm Midland, Texas. Really? Yes.
@@ -2798,7 +2798,7 @@ You know, it just might be worth that. What you could do, I don't know. Do you h
 I don't right now. I
 
 [02:39:04] Art Bell:  
-let's let's try it the other way around. I know you guys have an email address, right?
+Let's let's try it the other way around. I know you guys have an email address, right?
 
 [02:39:08] Unknown Speaker 3:  
 Yes.
@@ -2834,7 +2834,7 @@ Right, and it reminded me of something from my childhood that my mom had told me
 Really,
 
 [02:40:03] Caller 17:  
-but yes, before I had a real sense of you know me, mine.
+But yes, before I had a real sense of you know me, mine.
 
 [02:40:06] Brendan Cook:  
 Yes.
@@ -2927,7 +2927,7 @@ Oh, so
 I don't know if that has anything to do with it. You know, there's something about cats people say, but
 
 [02:42:47] Art Bell:  
-well, yes, we all have seen them dash across the room, even jump onto walls with no apparent reason, like they're chasing an invisible something.
+Well, yes, we all have seen them dash across the room, even jump onto walls with no apparent reason, like they're chasing an invisible something.
 
 [02:42:57] Caller 18:  
 Yeah, right.
@@ -2981,7 +2981,7 @@ To me, the physical reaction, you know, the I get a the hair standing up on my a
 Yeah,
 
 [02:43:59] Caller 18:  
-it's a very strong, eerie reaction. But trying to look at it logically, also, it's it's you kind of wonder. Now, I'm sure everybody's watched the movie The Sixth Sense with Bruce Bruce Willis and so forth.
+It's a very strong, eerie reaction. But trying to look at it logically, also, it's it's you kind of wonder. Now, I'm sure everybody's watched the movie The Sixth Sense with Bruce Bruce Willis and so forth.
 
 [02:44:18] Art Bell:  
 Yes.

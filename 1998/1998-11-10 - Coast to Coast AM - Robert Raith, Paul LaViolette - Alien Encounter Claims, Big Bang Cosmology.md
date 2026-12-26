@@ -1182,7 +1182,7 @@ Correct.
 And this type of phenomenon would do that. Not necessarily the galactic cosmic rays themselves, but as a result of the cosmic dust they bring in, they could activate the sun, and it could be the sun's cosmic rays that are doing this. And actually, you see this in myth that there's indications in myths where they talk about mutational changes due to a catastrophe, cataclysm from the sun, which, to use modern terms, would be a major, major coronal mass ejection had hit the Earth, not only Earth but the Moon too. And we find evidence on the Moon of this, where you find dust particles that have been turned to glass. You see,
 
 [02:14:53] Art Bell:  
-quite correct.
+Quite correct.
 
 [02:14:54] Paul LaViolette:  
 Solar flare tracks records. Dr. Zook from NASA studied the solar flare track records and found the a number of these tracks went up something like fifty fold as you go back to the end of the ice age from around twelve to sixteen thousand years ago in that period.
@@ -1275,7 +1275,7 @@ And in fact, they have details in there of how the wave increases its wavelength
 Yes,
 
 [02:22:33] Paul LaViolette:  
-and this is something you have to find out by doing computer simulations on these systems to really know. That's a subtlety. When you see things like that, you realize that whoever designed this was not just coming up with broad speculations.
+And this is something you have to find out by doing computer simulations on these systems to really know. That's a subtlety. When you see things like that, you realize that whoever designed this was not just coming up with broad speculations.
 
 [02:22:48] Caller 2 (Mike):  
 Yes. Are you familiar with the physicist David Bohm?
@@ -1410,7 +1410,7 @@ It is good morning, everybody. Dr. LaViolette is my guest. If you have questions
 the sounds of… Back to Dr. LaViolette. Doctor, I present on this program all kinds of wide-ranging theories of science and perhaps even pseudoscience at times. And I've noticed that traditional science, if anything at all, very much like what you're saying this night, challenges their closely held paradigm. They come down on it very hard indeed. They call it pseudoscience, and they're very act in a very derogatory manner toward those who say the kinds of things you're saying, and give awards to people like me. I just am receiving some award called the scorched candle or whatever it is from the who is it from? It's from CSICOP, an organization, and
 
 [02:34:10] Paul LaViolette:  
-well, that figures.
+Well, that figures.
 
 [02:34:11] Art Bell:  
 And also the Skeptical Inquirer, and so I've sent them back a message accepting accepting the award. Actually, wearing it as a badge of honor from these folks, but I, I mean, it's pretty typical of anything that's outside somebody's carefully constructed paradigm, protected nourished with grant dollars and so forth and so on, and is that what's wrong with science in the world today?
@@ -1518,16 +1518,16 @@ Hi, Art. Doctor. Oh. This is Dennis in Oklahoma, and see, I got a couple of comm
 All right.
 
 [02:41:10] Caller 7 (Dennis):  
-first is like myths. I believe that to tell, I mean, they really-they tell a lot of truth, even though they're not like actual. They don't-they don't spell it like spell it out like a book. I mean, there's a lot of truth in myths and and and like zodiac, just just just like what the doctor's saying.
+First is like myths. I believe that to tell, I mean, they really-they tell a lot of truth, even though they're not like actual. They don't-they don't spell it like spell it out like a book. I mean, there's a lot of truth in myths and and and like zodiac, just just just like what the doctor's saying.
 
 [02:41:35] Art Bell:  
 Yes.
 
 [02:41:37] Caller 7 (Dennis):  
-let's see. I've been studying relativity lately, the last no couple months or so, and it seems like the more I read about it, the more it or the less it makes sense. I mean,
+Let's see. I've been studying relativity lately, the last no couple months or so, and it seems like the more I read about it, the more it or the less it makes sense. I mean,
 
 [02:41:50] Paul LaViolette:  
-well, it's full of paradoxes for one thing.
+Well, it's full of paradoxes for one thing.
 
 [02:41:53] Caller 7 (Dennis):  
 Really?
@@ -1539,7 +1539,7 @@ There's a good book. It's called the Einstein Myth. I don't know if it's still i
 Yeah,
 
 [02:42:16] Paul LaViolette:  
-sure. And if you're on a spaceship, you know which, and you're being observed, you know
+Sure. And if you're on a spaceship, you know which, and you're being observed, you know
 
 [02:42:21] Caller 7 (Dennis):  
 which one's right.
@@ -1605,7 +1605,7 @@ No, could you say a little more on it?
 Oh, I sure could. It is following hypothesis that, simply said, that in the ongoing process of evolution, as traditionally thought of process of evolution, mortal human beings have one greatest fear, and that greatest fear is of death, the cessation of all that is that we understand consciousness, the cessation, boom, you're dead. It is the greatest fear we all have, and that in evolution, our brains, in a self-protective manner, have concocted what Mr. Alper calls the God part of the brain, which essentially demands that we worship something that allows us to believe in a continuation of our lives. Because to not to to not have that belief would not make life as we understand it
 
 [02:45:27] Paul LaViolette:  
-well
+Well
 
 [02:45:28] Art Bell:  
 possible.
@@ -1683,7 +1683,7 @@ You think you can make one more hour?
 If I sound awake to you, yeah,
 
 [02:48:53] Art Bell:  
-you're you're you're doing fine.
+You're you're you're doing fine.
 
 [02:48:54] Paul LaViolette:  
 Okay.

@@ -1921,7 +1921,7 @@ It's a creative time.
 Yes, it's like you really touch something that you don't touch in the static of the day. And
 
 [02:57:40] Art Bell:  
-and I think there's more to it than yes, there's a lot going on during the day and business and normality and phones ringing and all that, but there's something even beyond that.
+And I think there's more to it than yes, there's a lot going on during the day and business and normality and phones ringing and all that, but there's something even beyond that.
 
 [02:57:49] John Hogue:  
 Oh yeah, it's like, it's like it's a you know the many many mystical groups. That's when they do their meditations. I mean, one time I did a Tibetan meditation called Nada Brahma, which is usually done at three in the morning. You get up out of bed and you hum for 30 minutes, and then do this hand exercise, and then you go back to bed. And when you go back to bed, you don't really completely fall asleep. You actually are able to watch your dreams, and then it kind of changes your whole day after that. I did it every night for six months.
@@ -1936,7 +1936,7 @@ Yeah.
 With an end result of,
 
 [02:58:28] John Hogue:  
-well, it made me like sometimes in around three a.m. If I'm working, sometimes you can just sort of that barrier between the conscious and the unconscious is not so strong with me anymore. I can.
+Well, it made me like sometimes in around three a.m. If I'm working, sometimes you can just sort of that barrier between the conscious and the unconscious is not so strong with me anymore. I can.
 
 [02:58:43] Art Bell:  
 That's right.
@@ -1963,7 +1963,7 @@ Right.
 In 2010 through 12, and then it comes really dynamite stuff happening in the what I call the Roaring Twenty Twenties. So, yeah, we it's it started in July of 1999, and now we're on the roller coaster ride. And I mean, but ultimately, we were talking way back about in the first hour about what a what a sacred what a what an amazing place America is. What a great hope for the world. Of course,
 
 [03:01:14] Art Bell:  
-yes.
+Yes.
 
 [03:01:15] John Hogue:  
 And there are prophecies that back that up that say that America in the coming Aquarian Age is going to be the cradle of a new human race, a Homo Novus, a new humanity. This humanity is more balanced in that it's probably coming from the cradle of a melting pot like America, where we are a microcosm of the world. It is sort of a an integration of all the different ethnicities and cultures that creates critical mass that creates actually a more balanced human society that that sees the sacredness in the physical as well as the spiritual. And Madame Blavatsky in 1888 had interesting things to say about that. She said, "Even now, under our very eyes, the new race of races is preparing to be formed, and it is in America that the transformation will take place. Thus, it is the the mankind of the new world whose mission and karma is to sow the seeds of the forthcoming grander and far more glorious race than any of those we know of at present, the cycles of matter will be succeeded by the cycles of spirituality and the fully developed mind." All right, here we go again.
@@ -2035,7 +2035,7 @@ Are there any modern day prophets that you are following and consider to be wort
 Well, you know, it's the problem is with time, Art. It's there are many case studies I'm observing, and what I usually tell people. Who who get in contact with me? Is it give me give me some prophecies for the coming year? And if you got 75% accuracy,
 
 [03:08:13] Art Bell:  
-yes,
+Yes,
 
 [03:08:13] John Hogue:  
 then then I take you seriously. It is. So you know there are a lot of cases that I'm looking at, and I can't really announce them until some time has passed.
@@ -2047,7 +2047,7 @@ Okay.
 And
 
 [03:08:25] Art Bell:  
-all right, but you are doing some study.
+All right, but you are doing some study.
 
 [03:08:28] John Hogue:  
 Oh yes.
@@ -2122,7 +2122,7 @@ Yeah, it's all over the place in Seattle.
 It's always weird, isn't it, to go into a bookstore and see your own book? like
 
 [03:13:30] John Hogue:  
-yeah. It's even weirder to like with this article the Seattle Times did where my picture is on the front cover and you know I go down the street and see myself staring down my nose at myself.
+Yeah. It's even weirder to like with this article the Seattle Times did where my picture is on the front cover and you know I go down the street and see myself staring down my nose at myself.
 
 [03:13:44] Art Bell:  
 Yeah, kind of freaky. It is really eerie. All right, well here we go. First time caller line, you're on the air. Good morning.
@@ -2188,7 +2188,7 @@ I know. You know, it's like everybody stay calm. Which, in a way, I can see the 
 like they've got to scare people a little bit, and that's really hard to do. You gotta,
 
 [03:17:14] John Hogue:  
-yeah. It's hard to find a balance between that. It's, I mean, it's the same problem I have with prophecy. I mean, at a certain point, it, you know, people get too scared and don't want to look at the positive ways to sort it all out. And yeah, it's a boy. It's going to be the most interesting New Year's.
+Yeah. It's hard to find a balance between that. It's, I mean, it's the same problem I have with prophecy. I mean, at a certain point, it, you know, people get too scared and don't want to look at the positive ways to sort it all out. And yeah, it's a boy. It's going to be the most interesting New Year's.
 
 [03:17:31] Art Bell:  
 Ah, yes, it is. Wildcard line. You're on the air with John Hogue. Hello.
@@ -2209,7 +2209,7 @@ Yeah, but do you do you realize? I mean, that's not a ho hum thing.
 No, that's
 
 [03:18:11] Art Bell:  
-if there were no electronic trading for two months, the econ the economy of the world would go on its keister.
+If there were no electronic trading for two months, the econ the economy of the world would go on its keister.
 
 [03:18:17] Caller 18:  
 Yeah, yeah, it would be a hurting unit for a couple months for sure.
@@ -2269,7 +2269,7 @@ And it's like I keep seeing these things coming, and I kind of hold my breath wh
 Yes,
 
 [03:22:57] John Hogue:  
-and we were thinking the war was going to happen, and there was a very important astronomist prophecy about how decisions would be made on that day, the exact day, twenty-third of February, I believe, according to the astrological prophecy, that would kind of dictate a war prepared in 1999, and that war is still raging. The news has kind of lost interest in it. There's almost daily things going on over the skies of Iraq, and the war has been on since the end of last year. It's
+And we were thinking the war was going to happen, and there was a very important astronomist prophecy about how decisions would be made on that day, the exact day, twenty-third of February, I believe, according to the astrological prophecy, that would kind of dictate a war prepared in 1999, and that war is still raging. The news has kind of lost interest in it. There's almost daily things going on over the skies of Iraq, and the war has been on since the end of last year. It's
 
 [03:23:27] Art Bell:  
 a continuing, festering kind of thing.

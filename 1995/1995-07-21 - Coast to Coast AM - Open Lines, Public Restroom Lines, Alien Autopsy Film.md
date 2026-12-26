@@ -1341,7 +1341,7 @@ Okay.
 I thought maybe people might want to hear about it, but
 
 [02:03:55] Art Bell:  
-well, they probably would. But you know, since when something doesn't go to court, then there's the chance.
+Well, they probably would. But you know, since when something doesn't go to court, then there's the chance.
 
 [02:04:00] Caller 20:  
 Well, he is in court, though.
@@ -1410,7 +1410,7 @@ I have not either, but I like calling about the situation with the Waco hearings
 Yes,
 
 [02:06:07] Caller 21 (Jerry):  
-your comments in the first hour about the lack of media coverage were right on point.
+Your comments in the first hour about the lack of media coverage were right on point.
 
 [02:06:12] Art Bell:  
 Well, I actually described how many stories went to what.

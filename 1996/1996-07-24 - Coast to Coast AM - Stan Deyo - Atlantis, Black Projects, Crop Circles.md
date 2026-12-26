@@ -532,7 +532,7 @@ Ah, the way to get a hold of it is to listen to Dreamland on Sunday. That is whe
 Okay.
 
 [00:48:15] Art Bell:  
-All right. Okay. Okay. Take care. let's see. Wildcard line, you're on the air with Stan Deyo in Perth, Australia. Hello. Hello.
+All right. Okay. Okay. Take care. Let's see. Wildcard line, you're on the air with Stan Deyo in Perth, Australia. Hello. Hello.
 
 [00:48:23] Caller 7 (Mark):  
 Yes, Stan. My name is Mark.
@@ -805,7 +805,7 @@ All right.
 It's pretty pretty busy between Hawaii and Tonga and there all that that whole area. There's a long line that you can see on the chart activating.
 
 [01:07:28] Art Bell:  
-Something's heating up out there. Okay, wild card line. you're on the air with Stan Deyo in Australia. Hello.
+Something's heating up out there. Okay, wild card line. You're on the air with Stan Deyo in Australia. Hello.
 
 [01:07:33] Caller 11 (Bob):  
 This is the West of the Rocky Line.
@@ -844,7 +844,7 @@ Certainly, I know they used hypnosis on us as teenagers when they were training 
 All right, wait before we go on. I just received a fax from somebody named Jan in French Polynesia, believe it or not, Stan. It says hi, Art. I've got a question for Stan in Australia. Good grief! This is Tahiti, he says, and several of our outer islands of French Polynesia suffered serious damage this last weekend when four to six meter waves swept through the territory. These high seas came from the Roaring Forties, south of the Austral Islands. Does he know if there were any recent earthquakes in the area that would have caused this reaction? He's been trying to call in and hasn't made it yet.
 
 [01:11:48] Stan Deyo:  
-All right, there have been some quakes in the area in the South Forties. I'll just have to, as we speak, drag up the images for a week ago. but yes, that area down there has been very active. I don't know why it hasn't been showing terribly brilliantly on our thermal change charts. So it must be very deep, say like under 600 miles deep, and perhaps moving closer to the surface. Today is what the 23rd. Go back about a. Okay, how much do we want? About a week.
+All right, there have been some quakes in the area in the South Forties. I'll just have to, as we speak, drag up the images for a week ago. But yes, that area down there has been very active. I don't know why it hasn't been showing terribly brilliantly on our thermal change charts. So it must be very deep, say like under 600 miles deep, and perhaps moving closer to the surface. Today is what the 23rd. Go back about a. Okay, how much do we want? About a week.
 
 [01:12:22] Art Bell:  
 Well, today is the today, Stan. Actually, is the 25th now, and it was the 24th yesterday. So.
@@ -1377,7 +1377,7 @@ In other words, you want to talk to this person?
 Yeah.
 
 [01:37:28] Art Bell:  
-All right, David. David. as a matter of fact, Stan, I've got the contact information for David. Okay.
+All right, David. David. As a matter of fact, Stan, I've got the contact information for David. Okay.
 
 [01:37:36] Stan Deyo:  
 I've got a telephone number, but I'm hesitant. You can email me later if you want.
@@ -1467,7 +1467,7 @@ Right.
 As a matter of fact, Stan, as you know, his island damn near got flattened by a hurricane last year.
 
 [01:41:59] Caller 21:  
-Yeah. and apparently, what Chief Leon Shenandoah from the Iroquois Confederacy had warned us that we would have problems here. I think it's very strange that these people would know of these things, you know, so many years before. I just find it very weird.
+Yeah. And apparently, what Chief Leon Shenandoah from the Iroquois Confederacy had warned us that we would have problems here. I think it's very strange that these people would know of these things, you know, so many years before. I just find it very weird.
 
 [01:42:23] Stan Deyo:  
 It's weird, but you you must you must remember that many cultures of the Aboriginal Indians and natives and in Africa and here in Australia have this ability to look forward in time. You just can't deny the fact that they see these things.
@@ -1809,7 +1809,7 @@ Wow.
 Stan, what is what what could occur with that volcano? I mean, this man obviously wants to know.
 
 [01:55:55] Stan Deyo:  
-Well, gosh, I don't even know what's happening there, other than the earthquakes. Normally, before any volcano, you will get tremors as the magma moves up and starts to push on the plug to release. you can have a nice, gentle magma-not eruption, but like flow, you know, just a pyroclastic flow come up and build higher and higher mountains, and that's a nice way for the pressure to leak. If, however, some water leaks in, or there's a there's a cavity of water down near the pyroclastic flow, you could have have an explosive volcano, which would then make this sudden wave that they're worried about, and could wet a few feet or more.
+Well, gosh, I don't even know what's happening there, other than the earthquakes. Normally, before any volcano, you will get tremors as the magma moves up and starts to push on the plug to release. You can have a nice, gentle magma-not eruption, but like flow, you know, just a pyroclastic flow come up and build higher and higher mountains, and that's a nice way for the pressure to leak. If, however, some water leaks in, or there's a there's a cavity of water down near the pyroclastic flow, you could have have an explosive volcano, which would then make this sudden wave that they're worried about, and could wet a few feet or more.
 
 [01:56:41] Art Bell:  
 All right, caller. Well, the best thing to hope for is a new Hawaiian island. Yeah. Thank you very much for the call, and good luck. East of the Rockies, you're on the air with Stan Deyo in Perth, Australia. Hello.
@@ -1911,7 +1911,7 @@ Take care. Take care, Stan. That's Stan Deyo in Perth, Australia. The unexpected
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [02:01:44] Art Bell:  
-It is, and if you want to reach us internationally, get hold of the AT&T operator for your country. Get the country code or the AT&T operator, and dial 800-893-0903. That's the toll free from anywhere in the world international number 800-893-0903. Good to be back, man. What a night. That's talk radio. You never know. You really never know. Anyway, welcome back. I've got a couple of confirming faxes for you here. Hello, Art. Hate to ask, but you had a caller from Alaska that was saying the HARP project was active. I know what you've said, HARP is doing or going to be doing, but what is the intended purpose of HARP? Well, it's aural heating, ionospheric heating. I can't tell you. I know the whole purpose. Mapping underground bunkers, weird stuff. Also, you had a guest on a while back that mentioned there would be an increase in severe weather in North America. Thought you'd like to know that according to the National Weather Service here in Denver, we have had five times the tornadoes in Colorado than usual. Bruce in Denver listening to Kau. Thank you, Bruce. Then this, and I'm going to foul the name. I'm sorry. I'm not good with Hawaiian names. You'd think I would be with my wife, but I'm not. She can do it. I can't. This is from something called NewsWatch, Scientist, Hawaiian Volcano Observatory, Hawaii. A week-long series of earthquakes at Loi, L O I H I, Lohee probably, maybe, the underwater volcano off the southern southeast coast of the Big Island has scientists very puzzled. They say there is a chance the activity could end up generating a tsunami. It is 20 miles offshore from the Big Island, and its peak is 3,200 feet below the ocean. Since 10 p.m. on July 16th, the observatory has recorded 1,500 earthquakes from that area. None were felt on land, but be assured it is going on. So watch yourselves there. Also, this a Alaska tsunami warning from the tsunami warning center, NOAA. They say this is an information message. No action required. An earthquake, preliminary magnitude 5.1. By God, here it is. Occurred at 1533 ADT. That's Alaska Daylight Time, on July 24th. The earthquake felt strongly on Adak Naval Air Facility. No damage or injuries have yet been reported. Evaluation: the magnitude is such that a tsunami will not be generated. This will be the only bulletin issued. So they have had that earthquake. Yikes. Stan was dead on the money on that one as as well. interesting. East of the Rockies, you're on the air. Back to open lines. Hi.
+It is, and if you want to reach us internationally, get hold of the AT&T operator for your country. Get the country code or the AT&T operator, and dial 800-893-0903. That's the toll free from anywhere in the world international number 800-893-0903. Good to be back, man. What a night. That's talk radio. You never know. You really never know. Anyway, welcome back. I've got a couple of confirming faxes for you here. Hello, Art. Hate to ask, but you had a caller from Alaska that was saying the HARP project was active. I know what you've said, HARP is doing or going to be doing, but what is the intended purpose of HARP? Well, it's aural heating, ionospheric heating. I can't tell you. I know the whole purpose. Mapping underground bunkers, weird stuff. Also, you had a guest on a while back that mentioned there would be an increase in severe weather in North America. Thought you'd like to know that according to the National Weather Service here in Denver, we have had five times the tornadoes in Colorado than usual. Bruce in Denver listening to Kau. Thank you, Bruce. Then this, and I'm going to foul the name. I'm sorry. I'm not good with Hawaiian names. You'd think I would be with my wife, but I'm not. She can do it. I can't. This is from something called NewsWatch, Scientist, Hawaiian Volcano Observatory, Hawaii. A week-long series of earthquakes at Loi, L O I H I, Lohee probably, maybe, the underwater volcano off the southern southeast coast of the Big Island has scientists very puzzled. They say there is a chance the activity could end up generating a tsunami. It is 20 miles offshore from the Big Island, and its peak is 3,200 feet below the ocean. Since 10 p.m. on July 16th, the observatory has recorded 1,500 earthquakes from that area. None were felt on land, but be assured it is going on. So watch yourselves there. Also, this a Alaska tsunami warning from the tsunami warning center, NOAA. They say this is an information message. No action required. An earthquake, preliminary magnitude 5.1. By God, here it is. Occurred at 1533 ADT. That's Alaska Daylight Time, on July 24th. The earthquake felt strongly on Adak Naval Air Facility. No damage or injuries have yet been reported. Evaluation: the magnitude is such that a tsunami will not be generated. This will be the only bulletin issued. So they have had that earthquake. Yikes. Stan was dead on the money on that one as as well. Interesting. East of the Rockies, you're on the air. Back to open lines. Hi.
 
 [02:05:19] Caller 29:  
 Good morning, Art. How you doing?
@@ -2778,7 +2778,7 @@ Just say it, sir.
 Okay. illegal narcotics. That biological and chemical warfare. That's being. That's a war that's been declared on the United States every day. By the drug lords.
 
 [02:38:52] Art Bell:  
-Well, that's true. so I guess, I I guess you're not exactly living within the spirit of what I said, so I'm going to do like everybody else did and cut you off. Not because I want to cut you off, because I've got a newscast. Thank you. We'll be right back.
+Well, that's true. So I guess, I I guess you're not exactly living within the spirit of what I said, so I'm going to do like everybody else did and cut you off. Not because I want to cut you off, because I've got a newscast. Thank you. We'll be right back.
 
 [02:39:36] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 East of the Rockies at 1-800-825-5033 1-800-825-5033 This is the CBC Radio Network.
@@ -2979,7 +2979,7 @@ So so yes, I'm sure there may have been some small invasions of the Aleutians, a
 Ah, good morning, Art. This is Bob in Minneapolis.
 
 [02:45:44] Art Bell:  
-Hi, Bob. speak up for us.
+Hi, Bob. Speak up for us.
 
 [02:45:46] Caller 45 (Bob):  
 Yes, sir. Calling about the use of a potential use of a stinger to knock down that TWA flight.

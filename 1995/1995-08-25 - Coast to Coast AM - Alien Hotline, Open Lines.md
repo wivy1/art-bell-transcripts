@@ -623,7 +623,7 @@ Bad
 News. Bad luck.
 
 [00:45:13] Caller 8:  
-Well. okay, and the other article was about the place that Gordon Michael Scallion said to watch in California, Mammoth Lakes.
+Well. Okay, and the other article was about the place that Gordon Michael Scallion said to watch in California, Mammoth Lakes.
 
 [00:45:24] Caller 8:  
 Yes. And it said that yesterday the U.S. Geological Survey scientists report that the

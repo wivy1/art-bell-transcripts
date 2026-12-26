@@ -279,7 +279,7 @@ Yes, I did.
 How did you manage to hold? I mean, these concerts. There's a lot of people at these things, and yeah, that
 
 [00:28:22] Caller 3 (Lynne):  
-yeah, it was packed. It was a sold-out concert. I just got a lot of nerve and went down to the front row and held it up.
+Yeah, it was packed. It was a sold-out concert. I just got a lot of nerve and went down to the front row and held it up.
 
 [00:28:29] Art Bell:  
 Really? Did he say anything?
@@ -306,7 +306,7 @@ Not in the sky. Now I've heard of crop circles in the snow or impressions that a
 Well,
 
 [00:29:12] Art Bell:  
-but not in the sky.
+But not in the sky.
 
 [00:29:13] Caller 3 (Lynne):  
 I have seen the last like four nights in a row. It looks like something is projecting a shadow on the clouds, and it's a geometric shape, and it's huge, and it's been the exact same pattern every single night for four nights, and I have no idea what it is.
@@ -3124,7 +3124,7 @@ Yep.
 Iron is a big one, and there's a big iron deficiency in most people. And you said
 
 [03:03:09] Art Bell:  
-you said you live in a in a liberal a center, and you do.
+You said you live in a in a liberal a center, and you do.
 
 [03:03:15] Caller 15 (Chris):  
 Yeah.
@@ -3148,7 +3148,7 @@ And I, I, I see a real big problem there.
 Well, you know, and one of my big points is that you look at most naturally living, uncivilized, supposedly uncivilized native groups, and they all live very happily and healthfully as omnivores, and that includes eating primates, which most supposedly, you know, supposedly civilized people consider unethical. But they do it, so you're absolutely correct. And he must live in a very warm, clement, pleasant climate, because if you live in Siberia, or I actually lived in the Arctic and studied, you know, the habits of tribes there, you have to bulk up or you die,
 
 [03:04:22] Art Bell:  
-or you die.
+Or you die.
 
 [03:04:23] Caller 15 (Chris):  
 I agree. And and the people there live longer per capita into their hundreds than any other group of people on the planet. And most, you know, the funny thing I you know I said about Eugene being very liberal, and most of the vegans that I have met, and I go went through college here, and you can't turn a corner without being molested almost by these vegans, right?
@@ -3202,7 +3202,7 @@ but there's a reason for that. Is because America is a pretty moderate place.
 No, we aren't. We overeat. We overdrink. We overdo cosmetics. Americans overdo many things. Yeah,
 
 [03:05:56] Art Bell:  
-well, okay, that's true. That's true.
+Well, okay, that's true. That's true.
 
 [03:05:58] Caller 16:  
 Excuse me, Art. The guest only said that it would be wiser, whatever his words were, for McDonald's to be burned down. He wasn't actually breaking the law. He only said that McDonald's has been breaking the law.
@@ -3211,7 +3211,7 @@ Excuse me, Art. The guest only said that it would be wiser, whatever his words w
 But he's but he's advocating it in a sense. When when
 
 [03:06:14] Caller 16:  
-no. He said if it were up to him or something.
+No. He said if it were up to him or something.
 
 [03:06:16] Art Bell:  
 Well, all right, but all right. Forget about McDonald's. Let's just take McDonald's out of it and say that he did not say that because he really didn't exactly, but he felt it. You know, he did. And when I went back and I asked him about certain animal liberation front actions, he said, "Yeah." Now that's arson, baby. When you burn down, when you burn down a lab, whether the animals are out of it or not, when you burn down a lab, that is arson.
@@ -3226,7 +3226,7 @@ out breaking the law.
 Okay, I agree with you there, but there are a couple of other points too. I went vegetarian a few years back, not because of a moral issue, but because of a vitamin B12 deficiency,
 
 [03:07:01] Art Bell:  
-that's fine.
+That's fine.
 
 [03:07:01] Caller 16:  
 Some gentleman was just on talking about iron deficiency. I wonder if he knows for sure which anemic deficiency he's talking about, because it is high meat eaters who become B12 deficient, and I am one who can speak for that from personal experience. I was a very high meat eater for years, and my oldest daughter as well has to take B12 injections as an adult.
@@ -3406,7 +3406,7 @@ the belly. Yes.
 I mean,
 
 [03:13:43] Art Bell:  
-surely there's probably 20 pounds worth of burgers down there somewhere. I'm sure.
+Surely there's probably 20 pounds worth of burgers down there somewhere. I'm sure.
 
 [03:13:49] Caller 19:  
 You know what I'm sending you for Christmas?
@@ -3571,7 +3571,7 @@ The Bruce guy, yes.
 Yeah, I guess that's all I can say about him. But anyway, you know, he advocates the free-I mean, the good treatment of animals. Doesn't he realize that if they eliminate animals for food, that there'd be no economic factor involved, and pretty soon there'd be no animals left because it'd be
 
 [03:22:05] Art Bell:  
-well. Well, now wait a minute. Now, what he's advocating that I agree with is the ethical treatment of animals, and I-I think most people would agree with that. That if we're doing something that is not moral and ethical, if we were to have to view it, then that can be corrected. But what he's advocating goes far beyond that. You know, he'll say, "Oh well, that's a good first step." But then, when you say, "Okay, if you had your way and everybody, every animal was treated well," he still doesn't want them used for meat. That's to me. That's just flat over the line.
+Well. Well, now wait a minute. Now, what he's advocating that I agree with is the ethical treatment of animals, and I-I think most people would agree with that. That if we're doing something that is not moral and ethical, if we were to have to view it, then that can be corrected. But what he's advocating goes far beyond that. You know, he'll say, "Oh well, that's a good first step." But then, when you say, "Okay, if you had your way and everybody, every animal was treated well," he still doesn't want them used for meat. That's to me. That's just flat over the line.
 
 [03:22:37] Caller 20 (John):  
 Yeah, he is pretty radical on that. But growing up in the farming community and being a being a hunter all my life, I realized that you know once I'm kind of nervous here, but once okay, like say a deer, once that people won't be using them for food, the economic factor that would be gone, so there'd be no reason for the state to have a game and fish, and then in turn, there would not have habitat for them, and eventually, there wouldn't be any left.
@@ -3706,7 +3706,7 @@ But you know, what is this with the blood type? Individuals' blood type and thei
 Well, I'm not familiar with that, but the person said that type O people generally-blood type O people-are more inclined to be meat eaters, and I happen to be a type O. So…
 
 [03:30:04] Caller 23:  
-well, and I'm an AB negative, and I like meat.
+Well, and I'm an AB negative, and I like meat.
 
 [03:30:08] Art Bell:  
 Do you? Yeah. I wonder if there's a physiological difference in the way that you digest meat in the way that the cholesterol is.

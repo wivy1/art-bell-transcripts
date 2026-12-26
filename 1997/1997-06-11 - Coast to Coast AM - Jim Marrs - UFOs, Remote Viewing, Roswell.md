@@ -2009,7 +2009,7 @@ Oh, I think you told me about this, didn't you?
 Yeah,
 
 [03:04:03] Art Bell:  
-yeah.
+Yeah.
 
 [03:04:03] Caller 17 (Thor):  
 I sent you the I sent you the link and email. I was wondering if you got it.
@@ -2069,10 +2069,10 @@ I understand that there is a case to be made. I disagree with it.
 Yeah, and she had the contrasting view by satellite from some mathematician who was who was disputing this, and it was a very interesting discussion. If anyone if anyone caught it, but
 
 [03:06:03] Art Bell:  
-a lot of people caught it. I simply think, and I'll say this again, Pete, that if there is a code in the Bible, and I think there is very little dispute about that, I believe there is a code there. I think it would be nothing so simplistic as an Edgar Cayce-like prediction of things to come. It would be far more profound,
+A lot of people caught it. I simply think, and I'll say this again, Pete, that if there is a code in the Bible, and I think there is very little dispute about that, I believe there is a code there. I think it would be nothing so simplistic as an Edgar Cayce-like prediction of things to come. It would be far more profound,
 
 [03:06:25] Caller 18 (Pete):  
-certainly,
+Certainly,
 
 [03:06:25] Art Bell:  
 and elegant, and much more like what my guest described. But that's just me.
@@ -2129,7 +2129,7 @@ Well, that's how you're supposed to be able to do it.
 Hey, that was great. Hey, I just I heard you mention something this morning. I just wanted to put a different twist on it, if if for me, you're probably going to be able to articulate this a lot better than me, but I'm going to try it anyways. You know, I think you said something about what if we were ET? What if we came in, we were like a microorganism, we evolved into humans? Sure. Okay. Now this is kind of strange. You know how like in some environments, if you introduce a plant to another environment and it causes a lot of havoc and
 
 [03:09:36] Art Bell:  
-yes,
+Yes,
 
 [03:09:37] Caller 19 (Jim):  
 no natural predators.
@@ -2171,7 +2171,7 @@ Other than that, you're right. We have mastered the planet, and maybe we are bei
 Mm-hmm. And really, and now we may be into the last phase where we're getting too many people on the Earth, and now we're starting to destroy ourselves through the microorganisms are fighting back against us, and we're getting all these diseases that we've really never had before and stuff. And
 
 [03:10:37] Art Bell:  
-oh yes,
+Oh yes,
 
 [03:10:38] Caller 19 (Jim):  
 it's really something scary to think about.
@@ -2526,7 +2526,7 @@ God, that's very kind. It's not that. Well, maybe it is special, and that's sad.
 Absolutely. Also, I wanted to touch base regarding a possible future guest for your program,
 
 [03:27:54] Art Bell:  
-sure.
+Sure.
 
 [03:27:55] Caller 23 (Jerry):  
 Around the thirty-first of May, somebody called in and mentioned the name Gershon Solomon of the Temple Mount faithful. Do you remember?
@@ -2631,7 +2631,7 @@ Yeah,
 I appreciate it. My work schedule is all messed up the way it is now. But as for that individual who decided to call all of human life an infestation,
 
 [03:31:40] Art Bell:  
-yeah,
+Yeah,
 
 [03:31:41] Caller 24 (Jeff):  
 I think that that's a little bit strong language. If someone said there's too many Africans in Africa and too many Asians in Asia, you'd call that racist. He makes a slam against the human race, and I think he ought to be ashamed of himself.

@@ -849,7 +849,7 @@ Yes, Radio Free America.
 Yes, sir.
 
 [01:03:37] Caller 11:  
-I'm calling to ask you a couple of questions, David. well, the Waco story is so huge to me, and obviously, a lot of people in this country. It is amazing to me that the press has still gotten away without any kind of a correction with making the statement in the media about Koresh saying that he was saying he was God.
+I'm calling to ask you a couple of questions, David. Well, the Waco story is so huge to me, and obviously, a lot of people in this country. It is amazing to me that the press has still gotten away without any kind of a correction with making the statement in the media about Koresh saying that he was saying he was God.
 
 [01:04:01] David Aikman:  
 Yeah,
@@ -1059,7 +1059,7 @@ A lot of people, like myself, have made some preparations in case something was 
 And I have a friend tomorrow. As a matter of fact, we're going to go out and buy a couple AR-15s. So it doesn't matter if it's really going to happen or not. If the general or if the population perceives it as going to happen, then it might as well. And people around here are scared. And I don't believe that the federal government has any clue as to how scared and how proactive a lot of these people are going to be.
 
 [01:19:06] Art Bell:  
-All right, thank you. There you have it from back east Kentucky. Even in Kentucky, David. Right. you know, how would you advise people? I mean, are you thinking something might come down? Would you say people ought to get ready, stock up on food, begin to get independent, or what do you think?
+All right, thank you. There you have it from back east Kentucky. Even in Kentucky, David. Right. You know, how would you advise people? I mean, are you thinking something might come down? Would you say people ought to get ready, stock up on food, begin to get independent, or what do you think?
 
 [01:19:23] David Aikman:  
 Well, I don't think we are on the brink of any violent activity. I mean, a real breakdown. I mean, that could happen as my novel predicts under certain circumstances. I think there's nothing wrong with getting ready as long as, in so doing, you don't cause a state of panic and alarm, which leads to the very situation you're preparing against.
@@ -1560,7 +1560,7 @@ From the Kingdom of Nye, you're hearing Coast to Coast AM with Art Bell on the C
 [01:47:28] Art Bell:  
 Good morning, everybody. Welcome back to a fascinating program. David Aikman, a senior foreign correspondent for Time Magazine, is our guest, and he's got a lot of fascinating stuff to say. There's going to be another 25 minutes of it coming now.
 
-I would like to acknowledge something. I guess this is some cause for celebration when this program is played back, which will be. Let me see. I guess it'll be Sunday night, Monday morning. it will be our first introduction to our brand new affiliate in Phoenix. As you know, we are switching affiliates in Phoenix, and so all of you in Phoenix are hearing us now, or at least will be Monday morning on KFYI. And I cannot tell you how pleased, how happy we are to be getting the entire program to Phoenix. So, in the way of sort of a premature celebration, hello there in Phoenix, everybody. Good to be here. Glad to be on KFYI. It's a good reason to celebrate.
+I would like to acknowledge something. I guess this is some cause for celebration when this program is played back, which will be. Let me see. I guess it'll be Sunday night, Monday morning. It will be our first introduction to our brand new affiliate in Phoenix. As you know, we are switching affiliates in Phoenix, and so all of you in Phoenix are hearing us now, or at least will be Monday morning on KFYI. And I cannot tell you how pleased, how happy we are to be getting the entire program to Phoenix. So, in the way of sort of a premature celebration, hello there in Phoenix, everybody. Good to be here. Glad to be on KFYI. It's a good reason to celebrate.
 
 So now back to David Aikman. David, are you there?
 
@@ -1721,7 +1721,7 @@ Well, that's a very good question, Dennis Prager. I'm sure you know who he is, a
 Yes, I do.
 
 [01:54:24] David Aikman:  
-Has his program, and he's a Jewish speaker. and yet I think his defense of a biblical worldview is one of the best things I've ever heard on tape from Jewish or Christian speaker or writer. And he quite rightly takes the position, I think, that the roots of our morality are based in a view which says God is in charge and man is underneath, or man and women, I should say. And if we stop being accountable to our maker, we get into very serious trouble. I mean, that's kind of grossly oversimplified.
+Has his program, and he's a Jewish speaker. And yet I think his defense of a biblical worldview is one of the best things I've ever heard on tape from Jewish or Christian speaker or writer. And he quite rightly takes the position, I think, that the roots of our morality are based in a view which says God is in charge and man is underneath, or man and women, I should say. And if we stop being accountable to our maker, we get into very serious trouble. I mean, that's kind of grossly oversimplified.
 
 But what Prager does is he examines case by case situations where you remove the Judeo-Christian moral ethic and replace it with a sort of convenience or sliding ethic, and you have disastrous results. I mean, we've seen this, I think, in a family breakdown situation.
 
@@ -1985,7 +1985,7 @@ Now, musings. Jacqueline Kennedy Onassis has passed on, as you know, and I would
 
 The Rostenkowski story continues to build. Dan Rostenkowski, congressman, head of the very powerful House Ways and Means Committee, may be about to be indicted. There are rumblings all over the place that Mr. Rostenkowski should be cut a deal, that Mr. Rostenkowski should be allowed to skate for the sake of health care, for the sake of America, for the sake of the Clinton administration. For all of that, Dan Rostenkowski, whatever it is he has done, should not be taken down. And there are rumblings of the possibility of a presidential pardon of Mr. Rostenkowski. And I'm wondering how you'd react to that.
 
-I am, as you know, an NFL fan. Not a big sports fan, but I love the NFL. Bad news. bad bad news, today. Mark Duper, who is a wide receiver, was a wide receiver for the Miami Dolphins. They used to call him Super Duper. Three-time Pro Bowl attendee, and he was released, by the way, by Miami after years of service with them last year. Mark Duper was just arrested for allegedly buying two pounds of cocaine from DEA agents. Not good. Two pounds of cocaine purchased from DEA agents. The word was that he was going to convert it to crack, well, actually, take it down to Louisiana, convert it into crack cocaine, sell it. He was having financial trouble, and I don't know what to say about this story except that, I guess, money is in itself quite a narcotic, isn't it? And while he was in the NFL, he was making lots of money. Out of it, suddenly with financial problems, he turned to dope. I guess money is quite a narcotic, isn't it?
+I am, as you know, an NFL fan. Not a big sports fan, but I love the NFL. Bad news. Bad bad news, today. Mark Duper, who is a wide receiver, was a wide receiver for the Miami Dolphins. They used to call him Super Duper. Three-time Pro Bowl attendee, and he was released, by the way, by Miami after years of service with them last year. Mark Duper was just arrested for allegedly buying two pounds of cocaine from DEA agents. Not good. Two pounds of cocaine purchased from DEA agents. The word was that he was going to convert it to crack, well, actually, take it down to Louisiana, convert it into crack cocaine, sell it. He was having financial trouble, and I don't know what to say about this story except that, I guess, money is in itself quite a narcotic, isn't it? And while he was in the NFL, he was making lots of money. Out of it, suddenly with financial problems, he turned to dope. I guess money is quite a narcotic, isn't it?
 
 The situation in Haiti and Korea is tenuous. We've talked a great deal about it. We talked with David Aikman about it, and I would like to talk to you about these two areas: a slight uptick or hope in North Korea. The administration, grasping at any little hope, has now agreed to resume high-level talks with North Korea. And they have done this because the Koreans have not yet taken these fuel rods and disassembled them in order to get the raw stuff that would be refined plutonium eventually for a bomb. So any little hint of the possibility that they might begin on the straight and narrow, and the Clinton administration, of course, is jumping on it.
 
@@ -3525,7 +3525,7 @@ That's why I'm keeping this topic alive because I think it's an incredibly horre
 Yes, it is, and it's very ignorant for an intelligent person to come up with something like that.
 
 [03:21:38] Art Bell:  
-Appreciate your call, sir. All right, thank you. you know, it would depend on the context. I don't think I probably ended the conversation. I don't hang up on that many people. I end conversations, but I don't really hang up on them. I'm not afraid of any topic, and I would make the case to you. I guess it was a long time ago. I certainly now would make the case, and I bet I would bet that I did the same thing then. Saying to you that it would depend on the nature of the conflict. I might.
+Appreciate your call, sir. All right, thank you. You know, it would depend on the context. I don't think I probably ended the conversation. I don't hang up on that many people. I end conversations, but I don't really hang up on them. I'm not afraid of any topic, and I would make the case to you. I guess it was a long time ago. I certainly now would make the case, and I bet I would bet that I did the same thing then. Saying to you that it would depend on the nature of the conflict. I might.
 
 I might, in the case of Haiti, for example, agree with you, but look, if the North Koreans come across the parallel, without a Bill Clinton stick standing there and causing it somehow, you know, wagging his tongue at them or something, then we are obligated to protect South Korea, and it would be our nation's war, not Bill Clinton's war, our nation's war. We have agreements. We would protect Korea as we would some other countries, and it would be, in my opinion, a legitimate obligation.
 

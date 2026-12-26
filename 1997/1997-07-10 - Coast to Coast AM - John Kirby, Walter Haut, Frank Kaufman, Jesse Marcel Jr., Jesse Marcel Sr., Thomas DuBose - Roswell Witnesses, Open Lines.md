@@ -1709,7 +1709,7 @@ That's going to be. Can you imagine how neat that'll be if it all works? To have
 Yep,
 
 [02:16:01] Art Bell:  
-that's pretty cool.
+That's pretty cool.
 
 [02:16:01] Caller 11 (Greg):  
 Yeah, it is. You know, I call with a little bit of a serious thought in mind here.
@@ -1739,7 +1739,7 @@ Well, then I wouldn't be able to do a hell of a lot.
 Okay,
 
 [02:16:57] Art Bell:  
-if you give me power, then I've got an answer.
+If you give me power, then I've got an answer.
 
 [02:17:00] Caller 11 (Greg):  
 You got power.
@@ -1802,7 +1802,7 @@ And from what year have you come?
 Well, basically, there's a genetic elite now,
 
 [02:22:40] Art Bell:  
-uh-huh,
+Uh-huh,
 
 [02:22:41] Caller 12 (Sam):  
 and they don't tolerate homosexuals.
@@ -2168,7 +2168,7 @@ There was what?
 There was a definite need for DFYS to step into my children's lives. Since that time, my children have been in counseling and have changed from total animals into children that any parent can be proud of. In April of this year,
 
 [02:37:47] Art Bell:  
-why did they step in?
+Why did they step in?
 
 [02:37:49] Caller 16:  
 Why did they step in? I had a 11-year-old son who turned delinquent, totally out of control.
@@ -2237,7 +2237,7 @@ They only had 5 seconds left of fuel. That's about right, I think.
 Okay,
 
 [02:39:55] Caller 17 (Steve):  
-that's all I had, and I'm going down to Phoenix, and I'll see you from the front row.
+That's all I had, and I'm going down to Phoenix, and I'll see you from the front row.
 
 [02:39:58] Art Bell:  
 All right, Steve. See you later. They're apparently going to have some sort of big screen set up down there. I don't know what the whole deal is going to be, and what we are trying is technically out on the edge as usual. So it may not work. I mean, tune in Monday, first couple hours of the show, and find out. May not work, or it may work. We will see. West of the Rockies, you're on the air. Hi.

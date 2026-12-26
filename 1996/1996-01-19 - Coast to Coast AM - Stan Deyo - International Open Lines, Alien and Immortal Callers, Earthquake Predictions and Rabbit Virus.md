@@ -418,7 +418,7 @@ Bye bye.
 All right, thank you very much for the call. Top of the hour news coming, and then we'll be right back.
 
 [00:42:34] Art Bell:  
-Yes, it is. Good morning, everybody. Lots to talk about, but you know what I'm going to do this hour. I'm going to do this hour what I did in the last hour yesterday. Now it's going to be fun. It's kind of a fun experiment, and you know me, I'm a ham radio operator, so I this is my kind of thing anyway. And I'll tell you, when I was a child, I had a dream that one day I would be on a fifty thousand watt clear channel station. I had that dream as a boy, listening to my actually my first radio that my mom got me was a seven transistor. They counted transistors in those days. A seven transistor GE radio, and I would spend my nights listening to the farthest away station I could hear. now I've grown up, and my wish really has come true. I hope yours can someday, or is now. But mine has certainly come true. In spades. We're on about I think 244 stations right now nationwide, and a very large number of them are big, 50,000-watt clear-channel radio stations. So yesterday at three in in the morning, and this is what I'm a little unsure of. What are the better times to try this? But I think that I would like to try it now. We may not be so good at this time across the pole. I got calls last night from Norway, from Japan, from Johnston Island, from oh gosh, just all over the place. Okinawa, we were heard all over the place. But you see, at this earlier hour now, we have the advantage of the monster WOAI down in San Antonio, and I'm telling you right now, because I was in Mazatlan, they blast down there. They're really they go south like a rocket, and some other Midwest stations like WJR Detroit, which must go all over the place, and and so on and so forth. KOMO in Seattle, and I really couldn't name them all, but we're radiating out all over the place, and there are a lot of people who are what are called DXers. So, I hereby, for the balance of this hour, set aside the following number for only international calls. International calls. If you are, and I'm by that, now obviously we know we're heard in Mexico, but farther down, be interesting. Heard in Canada, but farther up would be interesting. But if you're out in the Pacific, Tahiti, Japan, Okinawa, Johnston Island, Guam, any of those far flung places, and you're able to hear my voice, I'm going to give you a number. I'm going to ask the rest of the audience, difficult as it is, to cooperate and not call this number. Just hold it open for international calls. As of right now, the number to call internationally is one. Or excuse me, in America, area code 702-727-1222. Only internationally. Call America at area code 702-727-1222. And if everybody else would be kind enough to refrain for just one hour, maybe some of these people will be able to get through. Let me give it one one more time because I know there is a lot of fading out there. So if you've got a big antenna up somewhere and you're hearing us way far away, let's devote this hour to seeing exactly where we can be heard. Area code 702-727-1222. Internationally only. Now, otherwise, a hi art. Could you say hi to my wife Lisa? She's in my truck listening to your show right now, and she'd freak out. Thanks, Mike in Spokane. No, Mike, I'm not allowed to do that. We're talking about a most remarkable story dropped off at NBC's midpoint in their evening newscast about the Galileo probe. It survived, as you know, one hour in Jupiter's atmosphere-not a long time, but long enough so that NBC said that NASA is going to release information tomorrow. Now, today, later today, that their words now quote may force a re-evaluation of how the solar system was formed. End quote. Now, is that intriguing or what? How the solar system was formed. I wonder exactly what this will challenge. It's an obvious statement. You read between the lines. It's going to challenge a traditional scientific thinking. And you know, I mean, here we are. We're people who can't even figure out if beta carotene is good for us or not. So one day it is, next day it isn't. So I don't know. But intriguing, and I wonder what you think they might be about to say later today about the differences. And then I've got a little fax here I'd like to read you, which I think that you will enjoy.
+Yes, it is. Good morning, everybody. Lots to talk about, but you know what I'm going to do this hour. I'm going to do this hour what I did in the last hour yesterday. Now it's going to be fun. It's kind of a fun experiment, and you know me, I'm a ham radio operator, so I this is my kind of thing anyway. And I'll tell you, when I was a child, I had a dream that one day I would be on a fifty thousand watt clear channel station. I had that dream as a boy, listening to my actually my first radio that my mom got me was a seven transistor. They counted transistors in those days. A seven transistor GE radio, and I would spend my nights listening to the farthest away station I could hear. Now I've grown up, and my wish really has come true. I hope yours can someday, or is now. But mine has certainly come true. In spades. We're on about I think 244 stations right now nationwide, and a very large number of them are big, 50,000-watt clear-channel radio stations. So yesterday at three in in the morning, and this is what I'm a little unsure of. What are the better times to try this? But I think that I would like to try it now. We may not be so good at this time across the pole. I got calls last night from Norway, from Japan, from Johnston Island, from oh gosh, just all over the place. Okinawa, we were heard all over the place. But you see, at this earlier hour now, we have the advantage of the monster WOAI down in San Antonio, and I'm telling you right now, because I was in Mazatlan, they blast down there. They're really they go south like a rocket, and some other Midwest stations like WJR Detroit, which must go all over the place, and and so on and so forth. KOMO in Seattle, and I really couldn't name them all, but we're radiating out all over the place, and there are a lot of people who are what are called DXers. So, I hereby, for the balance of this hour, set aside the following number for only international calls. International calls. If you are, and I'm by that, now obviously we know we're heard in Mexico, but farther down, be interesting. Heard in Canada, but farther up would be interesting. But if you're out in the Pacific, Tahiti, Japan, Okinawa, Johnston Island, Guam, any of those far flung places, and you're able to hear my voice, I'm going to give you a number. I'm going to ask the rest of the audience, difficult as it is, to cooperate and not call this number. Just hold it open for international calls. As of right now, the number to call internationally is one. Or excuse me, in America, area code 702-727-1222. Only internationally. Call America at area code 702-727-1222. And if everybody else would be kind enough to refrain for just one hour, maybe some of these people will be able to get through. Let me give it one one more time because I know there is a lot of fading out there. So if you've got a big antenna up somewhere and you're hearing us way far away, let's devote this hour to seeing exactly where we can be heard. Area code 702-727-1222. Internationally only. Now, otherwise, a hi art. Could you say hi to my wife Lisa? She's in my truck listening to your show right now, and she'd freak out. Thanks, Mike in Spokane. No, Mike, I'm not allowed to do that. We're talking about a most remarkable story dropped off at NBC's midpoint in their evening newscast about the Galileo probe. It survived, as you know, one hour in Jupiter's atmosphere-not a long time, but long enough so that NBC said that NASA is going to release information tomorrow. Now, today, later today, that their words now quote may force a re-evaluation of how the solar system was formed. End quote. Now, is that intriguing or what? How the solar system was formed. I wonder exactly what this will challenge. It's an obvious statement. You read between the lines. It's going to challenge a traditional scientific thinking. And you know, I mean, here we are. We're people who can't even figure out if beta carotene is good for us or not. So one day it is, next day it isn't. So I don't know. But intriguing, and I wonder what you think they might be about to say later today about the differences. And then I've got a little fax here I'd like to read you, which I think that you will enjoy.
 
 The secret of anti gravity. Listen now. If you drop, and I'm sure I'm, I know this is right. If you drop a buttered piece of bread, it falls on the floor, butter side down, every time. If a cat is dropped from a window or other high and towering places, inevitably it lands on its feet. Do you agree with both of those? I have dropped, I don't know how many pieces of bread with butter, and this guy's right. They always fall down on the buttered side, and when you pick it up, you get little pieces of carpet that come back up in the butter. By the way, do you eat it? Anyway, and the cat thing is true, true, true too. I mean, don't torture your animal, but if you toss your cat a little bit, they like that sometimes. They land on their feet. But now my faxer goes on. But what if you attach a buttered piece of bread, butter side up, to a cat's back, and toss them both out the window? Will the cat land on its feet, or will the butter splat on the ground? The secret of gravity revealed.
 
@@ -815,7 +815,7 @@ They didn't do this on purpose, I don't think.
 Well, Stan, it was very close because I almost read your first fax on the air, and I just barely got-I mean, email-and I just barely got the second one in time.
 
 [01:07:51] Stan Deyo:  
-Well, it may still be valid, but I wanted to double check because when the Navy expanded the color range on their charts, they did it so that they could take wilder fluctuations of temperature than we've been having. They upgraded it. Now, to us, what happens is when I try to subtract images from last week from this week, it doesn't work because the colors don't match anymore by number. so we've had to wait three days and then reloaded, or at least three three charts. And I still see that we have troubles in Indonesia, right up through the Philippines and to Northwest Australia. A severe earthquake warning is all I can say. It. I'm just looking over. Iceland may have a couple of small ones. New York is still under the threat. Southern California, Oregon, Mexico is probably the worst in the Northern Hemisphere.
+Well, it may still be valid, but I wanted to double check because when the Navy expanded the color range on their charts, they did it so that they could take wilder fluctuations of temperature than we've been having. They upgraded it. Now, to us, what happens is when I try to subtract images from last week from this week, it doesn't work because the colors don't match anymore by number. So we've had to wait three days and then reloaded, or at least three three charts. And I still see that we have troubles in Indonesia, right up through the Philippines and to Northwest Australia. A severe earthquake warning is all I can say. It. I'm just looking over. Iceland may have a couple of small ones. New York is still under the threat. Southern California, Oregon, Mexico is probably the worst in the Northern Hemisphere.
 
 [01:08:46] Art Bell:  
 Boy,
@@ -1040,7 +1040,7 @@ Do you know about where on the dial you're hearing it?
 It's in the high ranges. I'm not sure. Around eleven hundred, I think.
 
 [01:16:39] Art Bell:  
-Eleven. Oh, that could be. if it's a one thousand, yes, it could be KOMO in Seattle, and they go north and they go right over the pole.
+Eleven. Oh, that could be. If it's a one thousand, yes, it could be KOMO in Seattle, and they go north and they go right over the pole.
 
 [01:16:49] Caller 9:  
 Well, that very well could be with the something to do with the atmosphere and bouncing it off.
@@ -1349,10 +1349,10 @@ So they're way above the industry standard.
 Above,
 
 [01:31:41] Art Bell:  
-yeah,
+Yeah,
 
 [01:31:41] Paul Niskanen:  
-absolutely. Good, good, spacious, comfortable rooms, private facilities, spacious closet space, all of the extras that you would expect.
+Absolutely. Good, good, spacious, comfortable rooms, private facilities, spacious closet space, all of the extras that you would expect.
 
 [01:31:51] Art Bell:  
 How many people typically? What is the maximum capacity? I assume it is.
@@ -1394,7 +1394,7 @@ Well, that's a legitimate question, Art. The season in Scandinavia, when it's re
 Ah,
 
 [01:34:23] Paul Niskanen:  
-so they'll fill up. We've been selling one, for example, also earlier in the summer, and it's just about gone now. And the focus now seems to be moving to this August date.
+So they'll fill up. We've been selling one, for example, also earlier in the summer, and it's just about gone now. And the focus now seems to be moving to this August date.
 
 [01:34:35] Art Bell:  
 Oh boy! So in other words, it fills quickly.
@@ -1412,7 +1412,7 @@ When we leave Copenhagen, Denmark, we're bound for St. Petersburg, Russia, which
 Oh yes,
 
 [01:35:09] Paul Niskanen:  
-they can have their picture taken with you, and you'll share some of your stories. It'll be a good chance for people that have spoken with you throughout the years to, you know, have a chance to chat with you right in person. And that last year, that was a good time.
+They can have their picture taken with you, and you'll share some of your stories. It'll be a good chance for people that have spoken with you throughout the years to, you know, have a chance to chat with you right in person. And that last year, that was a good time.
 
 [01:35:23] Art Bell:  
 Yep, and I want to I want to tell everybody there are certain talk hosts who have gone on cruises, and then about one day out they fly back. I don't do that. I'll be along, as will my wife, Bob, and Sue Crane, the whole cruise.
@@ -1436,7 +1436,7 @@ That's correct.
 What does it mean to book? I mean,
 
 [01:35:58] Paul Niskanen:  
-well, that's a good question. Booking means calling, getting a stateroom or a place reserved, and it means putting up a deposit.
+Well, that's a good question. Booking means calling, getting a stateroom or a place reserved, and it means putting up a deposit.
 
 [01:36:07] Art Bell:  
 Right.
@@ -1457,7 +1457,7 @@ I got you. All right. Now I want to ask a question. We're going to be in St. Pet
 Yes,
 
 [01:36:30] Art Bell:  
-but I might get a wild hair and want to go to Moscow. Could I make a side trip to Moscow if I if I have the guts?
+But I might get a wild hair and want to go to Moscow. Could I make a side trip to Moscow if I if I have the guts?
 
 [01:36:40] Paul Niskanen:  
 There will be a side trip offered. It's by flight that you'll board a plane and fly to Moscow, have a full day of sightseeing there, and then be brought right back by plane back to the ship.
@@ -1571,10 +1571,10 @@ That's right, Art. Visby is and actually a Swedish fishing port, but it's also a
 Right
 
 [01:43:49] Paul Niskanen:  
-from Visby, we go to a fascinating place, Warnemünde, Germany. Warnemünde used to be in East Germany until the reunification,
+From Visby, we go to a fascinating place, Warnemünde, Germany. Warnemünde used to be in East Germany until the reunification,
 
 [01:44:01] Art Bell:  
-ah ha!
+Ah ha!
 
 [01:44:02] Paul Niskanen:  
 Ah, itself is an interesting place. It was a seaside resort for people in the socialist countries.
@@ -1637,7 +1637,7 @@ we go up to the capital of Norway, which of course is Oslo. We sail into the Osl
 Oh,
 
 [01:46:27] Paul Niskanen:  
-it is a fascinating city. There is so much to do, but let me just give you a couple of quick highlights. There is a museum with wonderful restorations of Viking ships. If people are interested in ships and marine lore and history, this is a fascinating place. Across the street from it is a museum with Thor Heyerdahl's Kon-Tiki raft.
+It is a fascinating city. There is so much to do, but let me just give you a couple of quick highlights. There is a museum with wonderful restorations of Viking ships. If people are interested in ships and marine lore and history, this is a fascinating place. Across the street from it is a museum with Thor Heyerdahl's Kon-Tiki raft.
 
 [01:46:51] Art Bell:  
 Wow!
@@ -1922,7 +1922,7 @@ Oh yes. Similarities. Yes.
 And. And
 
 [02:00:09] Art Bell:  
-what do you find similar, and what do you find different?
+What do you find similar, and what do you find different?
 
 [02:00:12] Caller 14 (Leonard):  
 Well, I find that there's some things that you know a lot more about than I do, and some things I know a lot more about than you do.
@@ -1946,7 +1946,7 @@ I know, it, it does, it... No, no, Leonard, that... No, that isn't the way it wo
 Well, now that's an example. I can say I choose to believe, or I choose not to believe, and that's the way you do. Now, if I know something a lot, I know a lot more about than you do. Well, then you do the same thing. You say I choose to believe, or I choose not to believe,
 
 [02:00:49] Art Bell:  
-and that's called free will.
+And that's called free will.
 
 [02:00:52] Caller 14 (Leonard):  
 Well, yeah, that's free will. That's where our free will comes in.
@@ -1955,10 +1955,10 @@ Well, yeah, that's free will. That's where our free will comes in.
 Right
 
 [02:00:55] Caller 14 (Leonard):  
-now, example, you've been looking for something that I found a long time ago, and
+Now, example, you've been looking for something that I found a long time ago, and
 
 [02:01:00] Art Bell:  
-yes, I know Leonard, and I'm glad that you have it.
+Yes, I know Leonard, and I'm glad that you have it.
 
 [02:01:03] Caller 14 (Leonard):  
 Well, I'm. I want to know that. I want you to tell you that you can find it too if you want it.
@@ -3249,7 +3249,7 @@ Well, she does have some. In
 Other words, that'd be a good practical application, you would think.
 
 [02:47:56] Caller 29 (Matt):  
-Right, you know, and if if she ever got it down to the point where she could tune it, I think she'd be able to do that. she she does have bad feelings sometimes in visions. One time in particular, we were going to take a trip up to Portland to visit her grandparents.
+Right, you know, and if if she ever got it down to the point where she could tune it, I think she'd be able to do that. She she does have bad feelings sometimes in visions. One time in particular, we were going to take a trip up to Portland to visit her grandparents.
 
 [02:48:12] Art Bell:  
 Oh yes,
@@ -3300,7 +3300,7 @@ It's going to be at the Portland Convention Center.
 Uh huh.
 
 [02:49:29] Art Bell:  
-It's going to be, and I already gave the date. Huh. and I can't tell you yet the time, but Portland Convention Center is going to be the place.
+It's going to be, and I already gave the date. Huh. And I can't tell you yet the time, but Portland Convention Center is going to be the place.
 
 [02:49:40] Caller 30 (Scott):  
 Okay, it just happens to be my birthday, and I was wondering: are you going to be selling books at the book signing?
@@ -3923,7 +3923,7 @@ Oh, I see.
 Have to wear gloves wherever I go.
 
 [03:12:08] Art Bell:  
-That would work. and of course, your shoes might have to be a little larger, wider, that is.
+That would work. And of course, your shoes might have to be a little larger, wider, that is.
 
 [03:12:15] Caller 35:  
 Yeah, they have to special order my shoes.

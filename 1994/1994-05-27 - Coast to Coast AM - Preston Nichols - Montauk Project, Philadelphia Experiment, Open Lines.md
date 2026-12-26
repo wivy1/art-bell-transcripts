@@ -1987,7 +1987,7 @@ Take care.
 Okay,
 
 [01:26:01] Art Bell:  
-bye-bye, Preston Nichols and the Montauk Project. And we're going to do a couple of hours of live open talk radio coming up next. There's a lot going on in the world. We need a little talk time this morning.
+Bye-bye, Preston Nichols and the Montauk Project. And we're going to do a couple of hours of live open talk radio coming up next. There's a lot going on in the world. We need a little talk time this morning.
 
 The Korean situation is, as I knew it would, deteriorating. The North Koreans are not allowing the inspectors to look at the fuel rods. It has suddenly become a very grave situation. As I'm sorry to say, I knew it would. We'll be back to talk about that and more in a moment.
 
@@ -2880,7 +2880,7 @@ I know. Thanks for the call, sir. Well, we're not at war, so you know the same t
 
 But you know, North Korea has submarines, and while our capital ships are pretty well protected, and the noisy old subs that North Korea has really wouldn't have much of a chance of getting one of our capital ships. I don't put it past them, but to try something like that.
 
-Now I'm going to do a little gun panel, not a panel. not a panel. I'm going to get two of you. I want one anti-gunner. I want one person who wants to ban guns to call me at the bottom of the hour break at area code 702-727-1222.
+Now I'm going to do a little gun panel, not a panel. Not a panel. I'm going to get two of you. I want one anti-gunner. I want one person who wants to ban guns to call me at the bottom of the hour break at area code 702-727-1222.
 
 When we go to the bottom of the hour break, anti-gunners, gun grabbers, people who think that every gun on the street ought to be confiscated, call area code 702-727-1222.
 

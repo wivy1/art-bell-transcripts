@@ -1993,10 +1993,10 @@ Well, if he's gone to some place, yes. Do you think maybe we could send him a me
 Well,
 
 [02:16:22] Caller 27:  
-this is the past. He'd be reading the future. Send him a message.
+This is the past. He'd be reading the future. Send him a message.
 
 [02:16:29] Art Bell:  
-what would you say to him?
+What would you say to him?
 
 [02:16:31] Caller 27:  
 I'd say, hey, give us a sign. Write to us.
@@ -2035,7 +2035,7 @@ hear us right now.
 Somehow can't get to us. But
 
 [02:17:16] Caller 27:  
-please come and talk to us. I'd love to hear from you.
+Please come and talk to us. I'd love to hear from you.
 
 [02:17:19] Art Bell:  
 I would too.
@@ -2143,7 +2143,7 @@ Well, you're just verifying what Madman said. Now, I'm afraid Madman might be go
 Well, I don't know. Could have been like sleight of hand or something, but it really was pretty peculiar. Those kind of transformers are really weird. If there's too big a load appears across of them,
 
 [02:26:35] Art Bell:  
-yep,
+Yep,
 
 [02:26:35] Caller 30:  
 they'll drive the voltage to zero for safety. And and and he made this really weird coil.
@@ -2902,7 +2902,7 @@ Yes.
 Yeah,
 
 [03:00:06] Caller 42 (Todd):  
-yeah, that's very funny.
+Yeah, that's very funny.
 
 [03:00:08] Art Bell:  
 Well, I don't know how funny it is.
@@ -2911,7 +2911,7 @@ Well, I don't know how funny it is.
 Well,
 
 [03:00:10] Art Bell:  
-it's odd, funny as in odd, maybe.
+It's odd, funny as in odd, maybe.
 
 [03:00:14] Caller 42 (Todd):  
 Yeah, that would be the way to put it.

@@ -1419,7 +1419,7 @@ Turn them loose. Yeah. You mean like on the farm?
 Yeah.
 
 [01:28:27] Art Bell:  
-That's works for me. Truly cruel, sir. you have a good morning. Yeah, all right. Thank you. People are so cruel these days. So cruel. If aliens are communicating with us by making crop circles, then how do we reply? Doug and Dave will be very busy, I suppose. That's from Ryan in Santa Barbara. East of the Rockies, you're on the air. Hi.
+That's works for me. Truly cruel, sir. You have a good morning. Yeah, all right. Thank you. People are so cruel these days. So cruel. If aliens are communicating with us by making crop circles, then how do we reply? Doug and Dave will be very busy, I suppose. That's from Ryan in Santa Barbara. East of the Rockies, you're on the air. Hi.
 
 [01:28:54] Caller 20 (Denny):  
 Good morning, Art Bell.
@@ -2631,7 +2631,7 @@ Really.
 I have the old time radio shows, and right on there is the commercials, and it says four out of five doctors recommend Camel cigarettes.
 
 [02:13:31] Art Bell:  
-I remember that. Where are they today? it's really hard to say. Plus, I'm not sure they ever really produced the exact survey, or on the other hand, maybe they did. I don't know. But it's a it's a good point. Thank you very much. Four out of five doctors recommend. Yeah. That was a taste test thing, though. I guess it wasn't actually a medical recommendation. First time caller line, you're on the air.
+I remember that. Where are they today? It's really hard to say. Plus, I'm not sure they ever really produced the exact survey, or on the other hand, maybe they did. I don't know. But it's a it's a good point. Thank you very much. Four out of five doctors recommend. Yeah. That was a taste test thing, though. I guess it wasn't actually a medical recommendation. First time caller line, you're on the air.
 
 [02:14:00] Caller 36:  
 Oh, Mr. Bell.
@@ -2769,7 +2769,7 @@ I had a couple questions for you.
 Okay.
 
 [02:19:25] Caller 39 (Kay):  
-Well, actually, I don't know. two things I wanted to say. I really enjoyed the Courtney Brown interview and the Graham Hancock.
+Well, actually, I don't know. Two things I wanted to say. I really enjoyed the Courtney Brown interview and the Graham Hancock.
 
 [02:19:34] Art Bell:  
 Good.
@@ -2940,7 +2940,7 @@ Yeah, there you go. I'm very lucky. I know that.
 Thanks a lot, Art.
 
 [02:22:44] Art Bell:  
-Thank you, sir. Take care. I've reflected on that many times. I'm very lucky. I'm a very lucky person because I do love doing what I do, and I get it. I I you know it's a broadcaster's dream. I mean, I get to do my show from home, and I get to do what I want, except when the you know those damn guys from the foreign relations council tell me what to do. I hate it when that happens. but other than that, I get to do exactly what I want to do, and it's wonderful. It's any broadcaster's dream. Ask them. First time caller line, you're on the air. Hello.
+Thank you, sir. Take care. I've reflected on that many times. I'm very lucky. I'm a very lucky person because I do love doing what I do, and I get it. I I you know it's a broadcaster's dream. I mean, I get to do my show from home, and I get to do what I want, except when the you know those damn guys from the foreign relations council tell me what to do. I hate it when that happens. But other than that, I get to do exactly what I want to do, and it's wonderful. It's any broadcaster's dream. Ask them. First time caller line, you're on the air. Hello.
 
 [02:23:27] Caller 41:  
 Yes, I'm from Atlanta, Georgia, and I'm visiting in Columbia, Tennessee.
@@ -3165,7 +3165,7 @@ Good morning, Art. This is Joe in Sacramento.
 Yes, sir.
 
 [02:32:36] Caller 44 (Joe):  
-You know, I just finished watching something on C-SPAN2 that was taped earlier today, and it was something about the Christian Coalition. and I'm speaking in reference to your pessimism towards, well, the general pessimism towards Bob Dole getting elected.
+You know, I just finished watching something on C-SPAN2 that was taped earlier today, and it was something about the Christian Coalition. And I'm speaking in reference to your pessimism towards, well, the general pessimism towards Bob Dole getting elected.
 
 [02:33:00] Art Bell:  
 Yes.
@@ -3582,7 +3582,7 @@ I'm looking forward to it. Thank you.
 Well, you have a wonderful trip, Art.
 
 [02:50:00] Art Bell:  
-Nice to talk to you. Take care. I really am looking forward to it. The 777 looks like a really interesting aircraft. So that'll be fun coming back on. And 747s are amazing aircraft. Period. and I I do I have as much trust in TWA as you can imagine, and I wouldn't dream of changing it to any other airline. So that tells you about how I feel about TWA. And United is also right up there. Both of them, in my opinion, superior airlines with first class maintenance. And there was not a damn thing wrong. I'll bet you in the end, we'll find there was nothing wrong with TWA's maintenance. There was nothing wrong with that aircraft, except that it got blown out of the sky. West of the Rockies, you're on the air. Hi,
+Nice to talk to you. Take care. I really am looking forward to it. The 777 looks like a really interesting aircraft. So that'll be fun coming back on. And 747s are amazing aircraft. Period. And I I do I have as much trust in TWA as you can imagine, and I wouldn't dream of changing it to any other airline. So that tells you about how I feel about TWA. And United is also right up there. Both of them, in my opinion, superior airlines with first class maintenance. And there was not a damn thing wrong. I'll bet you in the end, we'll find there was nothing wrong with TWA's maintenance. There was nothing wrong with that aircraft, except that it got blown out of the sky. West of the Rockies, you're on the air. Hi,
 
 [02:51:00] Caller 48:  
 Art.
@@ -3635,7 +3635,7 @@ There you go.
 [02:52:39] Art Bell:  
 Thank you for the call, sir. God bless America.
 
-Take care, indeed. For we need help from above at the moment, don't we? Imagine terrorism, just for the sake of it, not with any motive in mind, not trying to affect a nation's policy. Perverted as those ideas are with respect to the killing of innocent people, not even for that, just to terrorize people. I'll tell you something: they're a bunch of miserable, cowardly bastards, and they're not going to stop me from flying. and if they blow me up, it shouldn't stop you from flying. So that's just the way it is. It's a it's a an ill of the modern world, and we shouldn't let them win. And the only way they do win is if people become afraid, because that apparently is their goal. Well, I'm not going to be part of it. You're listening to the CBC Radio Network. We'll be right back.
+Take care, indeed. For we need help from above at the moment, don't we? Imagine terrorism, just for the sake of it, not with any motive in mind, not trying to affect a nation's policy. Perverted as those ideas are with respect to the killing of innocent people, not even for that, just to terrorize people. I'll tell you something: they're a bunch of miserable, cowardly bastards, and they're not going to stop me from flying. And if they blow me up, it shouldn't stop you from flying. So that's just the way it is. It's a it's a an ill of the modern world, and we shouldn't let them win. And the only way they do win is if people become afraid, because that apparently is their goal. Well, I'm not going to be part of it. You're listening to the CBC Radio Network. We'll be right back.
 
 [02:54:40] Ross Mitchell:  
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network. It is.
@@ -4052,7 +4052,7 @@ Yeah, that's also a truth.
 The habit really hard to give up.
 
 [03:11:30] Art Bell:  
-I know. boy, do I know. Thank you. And I have not yet given up. I've tried. Now I'm not going to be able to smoke on the airplane.
+I know. Boy, do I know. Thank you. And I have not yet given up. I've tried. Now I'm not going to be able to smoke on the airplane.
 
 [03:11:42] Art Bell:  
 TWA is not going to let me smoke, coming or going. Actually, that'd be going or coming. So it's the patch for the kid. There is one good thing about the patch, though. It makes me sleepy. And it works. Doesn't make me. I don't fully not want a cigarette, but it does work, sort of. But I am not looking forward to all those hours patched up, so to speak. West of the Rockies, you're on the air. Hello.

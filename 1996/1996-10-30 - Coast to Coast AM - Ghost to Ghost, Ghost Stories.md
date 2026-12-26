@@ -972,7 +972,7 @@ They really are, and I've had a number of guests lately, all of which have confi
 That might have been,
 
 [00:56:25] Art Bell:  
-or something may have been after you.
+Or something may have been after you.
 
 [00:56:27] Caller 12:  
 Right. Yeah. Within that home, there were odd things that would happen. Sometimes I'd be in my room and someone would call my name and say, "Come here," and I would be like playing the guitar or something, and I say, "Well, didn't want to be bothered," and I say, "What do you want?" It sounded like my mother. Three or four times this would happen. I finally go downstairs, disgusted. They wouldn't tell me, and there wouldn't be anybody in the house. It was just me. So the old home had belonged to a very large family. They built it in the 1800s, and they were still there, I think.
@@ -1076,7 +1076,7 @@ Understood.
 You know, we thought. You know, I mean, like we opened up the door and there's no one there. And you know, we thought, oh hi, you know, okay, someone's you know playing a joke,
 
 [01:00:58] Art Bell:  
-messing around with us, sure.
+Messing around with us, sure.
 
 [01:01:00] Caller 13:  
 Right. And well, we're out in the middle of the ocean. It's bound to get boring. But the thing is, is that we didn't hear anybody wandering around. We looked up on top. We weren't running around. It's the middle of the night.

@@ -197,7 +197,7 @@ You think is going to get reelected?
 Well, I already know that.
 
 [00:15:18] Andrew Gause:  
-It just breaks my heart, but the Federal Reserve and the and the current administration, or the Federal Reserve and the administration that they choose, work hand in hand with each other. the Fed cooperates with the president if they want to get him reelected. And in this case, Alan Greenspan's coming up for renomination next month.
+It just breaks my heart, but the Federal Reserve and the and the current administration, or the Federal Reserve and the administration that they choose, work hand in hand with each other. The Fed cooperates with the president if they want to get him reelected. And in this case, Alan Greenspan's coming up for renomination next month.
 
 [00:15:39] Art Bell:  
 Correct.
@@ -2788,7 +2788,7 @@ Yup.
 Yeah. And it's
 
 [02:49:27] Art Bell:  
-he is in no he is he is in no way connected to us or our sponsors or anybody else.
+He is in no he is he is in no way connected to us or our sponsors or anybody else.
 
 [02:49:33] Caller 34 (Jim):  
 Yeah, but he's selling gold.
@@ -2809,7 +2809,7 @@ I know they do.
 A lot of people sell gold. Yeah,
 
 [02:49:44] Caller 34 (Jim):  
-but gold is only suppose. Well, I shouldn't say this. I'm a CPA.
+But gold is only suppose. Well, I shouldn't say this. I'm a CPA.
 
 [02:49:49] Unknown Speaker 1 (recording):  
 Call the Wild Card Lines, area 702-727-1295.

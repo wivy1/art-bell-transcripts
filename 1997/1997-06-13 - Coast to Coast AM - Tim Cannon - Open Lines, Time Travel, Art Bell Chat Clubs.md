@@ -2636,7 +2636,7 @@ No, absolutely not.
 You guys are getting the same quality of guests that I'm getting,
 
 [02:34:42] Tim Cannon:  
-and they're coming willfully. And many times they're contacting me. I had a delightful call from Luba Brezhnev's folks, the people that are handling her, and spoke with him. We spoke with the gentleman that handles her, and she's shown a lot of interest in speaking at our clubs too.
+And they're coming willfully. And many times they're contacting me. I had a delightful call from Luba Brezhnev's folks, the people that are handling her, and spoke with him. We spoke with the gentleman that handles her, and she's shown a lot of interest in speaking at our clubs too.
 
 [02:35:00] Art Bell:  
 Wow!
@@ -2717,7 +2717,7 @@ Really?
 And if there's
 
 [02:37:04] Art Bell:  
-all right, so in Las Vegas, 702-593-7476.
+All right, so in Las Vegas, 702-593-7476.
 
 [02:37:11] Tim Cannon:  
 Correct.
@@ -2735,7 +2735,7 @@ Los Angeles is area code 213-965-5537.
 Again, the
 
 [02:37:25] Art Bell:  
-and where are they going to meet? Do you know?
+And where are they going to meet? Do you know?
 
 [02:37:26] Tim Cannon:  
 I'm not sure. I haven't been up on the website a couple days. I've been very busy, but I believe their meeting is coming up this week also. And again, if there's, I would like to say that we've got an awful large response from San Francisco and Chicago. I believe those two clubs should be popping up here in the next two to three weeks, folks. We really have to. I put them through quite a test in order to make them a coordinator. They have to have a telephone number that people can reach 24 hours a day, either in person or a message service. They have to have the places to meet, and I can confirm that they have to have a mailbox or at least an address where people can write and get information.

@@ -97,7 +97,7 @@ Well, because the dark side, as such, and there's great argument about this all 
 Right, but if if like say we're in a half moon,
 
 [00:15:20] Art Bell:  
-well,
+Well,
 
 [00:15:20] Caller 1 (Dan):  
 wouldn't we have enough ambient light reflected off of the Earth onto the dark side to be able to spot something?
@@ -217,7 +217,7 @@ Oh yeah, I got lots of tinfoil I can glue to my windows.
 Well,
 
 [00:23:08] Caller 4 (Jessie):  
-that irritates me though, because nobody asked me. So who decided?
+That irritates me though, because nobody asked me. So who decided?
 
 [00:23:12] Art Bell:  
 Well, I think that's my point. The Russians are just doing this. Now, what right do they have? This is an international thing. The sun, the moon, the darkness, the light-they fall upon all of us, and they don't have any right to do this unilaterally.
@@ -430,7 +430,7 @@ That's not quite daytime, but it's very close, and they're talking about hundred
 Hundreds,
 
 [00:31:48] Art Bell:  
-yeah, hundreds.
+Yeah, hundreds.
 
 [00:31:49] Caller 7 (Jed):  
 Amazing.
@@ -484,7 +484,7 @@ Somebody rang a bell. I don't know.
 They had tubes,
 
 [00:33:19] Art Bell:  
-tubes,
+Tubes,
 
 [00:33:19] Caller 8 (John):  
 little pipes going all over the ship,
@@ -505,7 +505,7 @@ And if they saw some smoke, the first thing they would do is go and smell it to 
 Yeah,
 
 [00:33:45] Caller 8 (John):  
-but that's what they used back then.
+But that's what they used back then.
 
 [00:33:46] Art Bell:  
 Well, what I found surprising about this Carnival Cruise Line story is that a number of passengers that I saw interviewed on CNN said, complained bitterly, and I don't blame them, that they saw coverage of the fire on TV in their in their cabins and weren't told about it by the crew.
@@ -514,7 +514,7 @@ Well, what I found surprising about this Carnival Cruise Line story is that a nu
 I believe some of them called on their cell phones. Yeah, to tell them there was a fire. You know
 
 [00:34:11] Art Bell:  
-exactly.
+Exactly.
 
 [00:34:13] Caller 8 (John):  
 I was on a on a cruise at one time about ten years ago.
@@ -556,7 +556,7 @@ I've been very lucky. I've been in the North Atlantic on a number of big ships a
 Oh yeah,
 
 [00:35:49] Art Bell:  
-and I loved it. I went up to the top of the ship where the radar was, winds gusting very severe, up at about 70 miles an hour. Bob Crane will tell you because he was with me, and I was laughing and having more fun, and people near me were turning green.
+And I loved it. I went up to the top of the ship where the radar was, winds gusting very severe, up at about 70 miles an hour. Bob Crane will tell you because he was with me, and I was laughing and having more fun, and people near me were turning green.
 
 [00:36:07] Caller 8 (John):  
 Yeah, I love it. The rougher it is. In fact, I slept through this thing where my wife told me everyone was out of their cabins. They were afraid. They were afraid. I slept right through it. I was mad at her for not waking me up.
@@ -2800,7 +2800,7 @@ Okay. Well, I love music. You know, the Andromedan perspective is that our entir
 All right. Well, this song this morning is about over. We're out of time. So again, to get your book, people can call your publisher during the day,
 
 [03:24:45] Alex Collier:  
-during the day,
+During the day,
 
 [03:24:46] Art Bell:  
 at area code 303-215-1923. That's 303-215-1923. And if you want to give the address, go ahead. People are not good with addresses; it takes them a long time to write them down.
@@ -2812,7 +2812,7 @@ Okay. Well, if if you want to just you know, send $25 to 601 16th Street, a mail
 Okay. And again, if they want to send you email, they can do that through your publisher. That address is Robinson R O B I N S O N J D, Japan Denmark at aol.com. Right,
 
 [03:25:35] Alex Collier:  
-right. Art, thank you very. Art, thank you very very much.
+Right. Art, thank you very. Art, thank you very very much.
 
 [03:25:37] Art Bell:  
 Oh, thank you, Alex. It was obviously a good recommendation. So many people made to me that I have you on the air, and we will have you back again, and we will we'll do that other thing.

@@ -229,7 +229,7 @@ Top of the morning, everybody. Ever really want to know what happened with the P
 Back now to Marshall Barnes in Ohio. Marshall, I'm going to tell you a little story about a fellow named Mad Man Marcum, and you tell me whether you think he's so mad because this relates. As a young fellow in or near Kansas City, Missouri, that I interviewed, I don't know, a couple of years ago now, and this young fellow had built a Jacob's ladder, a small scale model of a Jacob's ladder, you know, voltage running up, and he took a little screw, just a little metal screw, and he threw it through the center of this Jacob's ladder, and he claimed the little screw disappeared for a second, and then reappeared, actually going invisible for a second, and so the madman part of Marcum said, "Aha!" And he went out and appropriated, stole giant transformers from the power company. And he was in the middle of hooking these transformers up to the main line voltage coming in off the. He actually hooked it up and dimmed out the whole city. Well, they caught him for stealing the transformers, and he went to the pokey. And that's where the madman part of this comes from. But could such a thing occur?
 
 [00:23:01] Marshall Barnes:  
-Maybe. you know, I'd love to see somebody try it again. I mean, that's one of the things that that I did. I didn't. I haven't messed around with like actual electrical voltages or anything like that. But what I did do I tested the theory about refraction of light because the key to the whole Philadelphia experiment thing for me that I found where I made my major breakthrough was this one portion of the book where the scientist talks about that if they didn't do it correctly they'd end up with an unsteady mirage effect and an uneven refraction of light
+Maybe. You know, I'd love to see somebody try it again. I mean, that's one of the things that that I did. I didn't. I haven't messed around with like actual electrical voltages or anything like that. But what I did do I tested the theory about refraction of light because the key to the whole Philadelphia experiment thing for me that I found where I made my major breakthrough was this one portion of the book where the scientist talks about that if they didn't do it correctly they'd end up with an unsteady mirage effect and an uneven refraction of light
 
 [00:23:35] Art Bell:  
 Right
@@ -532,7 +532,7 @@ Yes, sir.
 Yes, you previously mentioned Dr. Hawking, in A Brief History of Time, he talks about no such thing as absolute space. So then, from that particular premise, we can conclude that if the ship disappears, that it is only relatively disappearing. That is to say, that it is still there, yet it is not there. You can't visually see it. Optic. Enhance the term optic as you've been using all night long. Now, knowing that all it is creating is an illusion, would it still create a depression in the water? Would it still be visible as an anomaly in the horizon?
 
 [00:49:33] Marshall Barnes:  
-Yeah. Okay. Now, the depression of water. Yes. In fact, all the all the witness accounts say that you could still see the outline of where the boat was in the water, but you couldn't see the boat. And in terms of like what you were talking about, like you know, disappearing but was still really there. That's what the optical invisibility thing was about. The teleportation aspect of it, which has been some people say it was a mistake, some people say it was done on purpose. That's a whole other part of the story where that's more extreme, where that something something happened and the ship actually teleported. In other words, it was no longer in the water at all, and it went to some other location and then came back again. That's another part of the story. but the initial invisibility factor-yeah, it was still in the water. You could see the depression in the water, but you couldn't see the boat. Excellent.
+Yeah. Okay. Now, the depression of water. Yes. In fact, all the all the witness accounts say that you could still see the outline of where the boat was in the water, but you couldn't see the boat. And in terms of like what you were talking about, like you know, disappearing but was still really there. That's what the optical invisibility thing was about. The teleportation aspect of it, which has been some people say it was a mistake, some people say it was done on purpose. That's a whole other part of the story where that's more extreme, where that something something happened and the ship actually teleported. In other words, it was no longer in the water at all, and it went to some other location and then came back again. That's another part of the story. But the initial invisibility factor-yeah, it was still in the water. You could see the depression in the water, but you couldn't see the boat. Excellent.
 
 [00:50:22] Art Bell:  
 All right, thank you very much, Marshall. What do we know about the eyewitnesses? What is the best eyewitness testimony regarding Philadelphia?
@@ -598,7 +598,7 @@ Hello, Marshall. My name is David. I want to make a comment and then ask you a q
 But not not with respect to UFOs. It did not. Well, it came up with respect to real research and real aircraft that exist now.
 
 [00:54:11] Caller 5 (David):  
-Right, and and that's what I'm talking about. When I was growing up, my father was a test pilot, and he worked on a lot of black projects, which I've only found out in later years. one one time, around 1973, we were on an air force base where there are a lot of those kind of projects going on, even now. And we were walking at night to the store, and we saw bright lights in the sky. A pattern of blue lights, and they seemed to hover for a while, and then took off instantaneously, out of sight. And as soon as we got to the store, my father used the payphone to place a call to report that sighting. And I know that if it had been any one of the black projects that were going on at that time in that area, that that wouldn't have happened. And that has that has always made me somewhat of a believer, although I'm skeptical about a lot of the reports. But anyway,
+Right, and and that's what I'm talking about. When I was growing up, my father was a test pilot, and he worked on a lot of black projects, which I've only found out in later years. One one time, around 1973, we were on an air force base where there are a lot of those kind of projects going on, even now. And we were walking at night to the store, and we saw bright lights in the sky. A pattern of blue lights, and they seemed to hover for a while, and then took off instantaneously, out of sight. And as soon as we got to the store, my father used the payphone to place a call to report that sighting. And I know that if it had been any one of the black projects that were going on at that time in that area, that that wouldn't have happened. And that has that has always made me somewhat of a believer, although I'm skeptical about a lot of the reports. But anyway,
 
 [00:55:28] Art Bell:  
 But a believer in what
@@ -856,7 +856,7 @@ Oh gosh, a lot of a lot of things.
 Like what?
 
 [01:13:12] Caller 11:  
-Well, for one thing, some of the people that were involved actually were missing arms and legs and stuff like that. Afterwards, he said they were actually there, yet, but they were invisible. The people that were on the ship. He was on the adjacent ship. he actually stuck his arm into the force field that surrounded the ship that was involved, and I mean, there's just real incredible stuff. And about some of the people meshing with the metal of the ship, you know, he confirmed that too.
+Well, for one thing, some of the people that were involved actually were missing arms and legs and stuff like that. Afterwards, he said they were actually there, yet, but they were invisible. The people that were on the ship. He was on the adjacent ship. He actually stuck his arm into the force field that surrounded the ship that was involved, and I mean, there's just real incredible stuff. And about some of the people meshing with the metal of the ship, you know, he confirmed that too.
 
 [01:13:47] Unknown Speaker 9:  
 All right.
@@ -1945,7 +1945,7 @@ I wonder where it was hangared.
 In a square hangar somewhere.
 
 [02:12:24] Caller 29 (Andreas):  
-Yeah, really. you know, if you had caller ID, you'd know who what number Charlie was calling from.
+Yeah, really. You know, if you had caller ID, you'd know who what number Charlie was calling from.
 
 [02:12:31] Art Bell:  
 That's true.
@@ -2020,7 +2020,7 @@ Hey, no problem.
 Yeah,
 
 [02:15:05] Art Bell:  
-all you do is get alien insurance.
+All you do is get alien insurance.
 
 [02:15:07] Caller 30:  
 Yeah, and then what if these aliens have pets, pet gremlins or something?
@@ -2032,7 +2032,7 @@ Well, they do. They're called the chupacabra.
 Uh huh. So,
 
 [02:15:17] Art Bell:  
-and they don't react well to a leash.
+And they don't react well to a leash.
 
 [02:15:19] Caller 30:  
 So as things happen.
@@ -2197,7 +2197,7 @@ Bigfoot. So you think it smacked of a little Yeti vanity?
 A bit, in the sense, in the sense that when when they froze the frame on this particular program, with the left hip facing the camera and the head turned towards the camera and the arms swinging astride, it seemed very reminiscent. I mean, again, I'm not in my league at all, but I mean,
 
 [02:24:42] Art Bell:  
-imagine how ugly we must seem to a yeti.
+Imagine how ugly we must seem to a yeti.
 
 [02:24:46] Caller 33:  
 Well, I mean, again, I mean,
@@ -2206,7 +2206,7 @@ Well, I mean, again, I mean,
 bare flesh, sure, slimy, bare flesh, no hair,
 
 [02:24:52] Caller 33:  
-sure. But you feel that we represent a threat to the yeti?
+Sure. But you feel that we represent a threat to the yeti?
 
 [02:24:56] Art Bell:  
 Oh, of course.
@@ -2227,7 +2227,7 @@ We eliminate differences, right? Like the Chinese say, you pound down the nail t
 Well, in terms of in terms of what you've seen, and in terms of your belief, and in terms of the feedback that you receive from your callers,
 
 [02:25:20] Art Bell:  
-the answer has to be I have no idea. You're going to ask me if I believe.
+The answer has to be I have no idea. You're going to ask me if I believe.
 
 [02:25:24] Caller 33:  
 Well, not really, because I understand your position, and if you were to take a side, you would eliminate half your viewers.
@@ -2326,7 +2326,7 @@ Yeah. Okay.
 Go.
 
 [02:28:04] Caller 35 (Bob):  
-Okay. responding to what you talked about Friday night about the six-year-old.
+Okay. Responding to what you talked about Friday night about the six-year-old.
 
 [02:28:11] Art Bell:  
 Yes.
@@ -2608,7 +2608,7 @@ All right. First of all, the proper name of it is the shofar. It is the horn, an
 I'm not. I'm not an expert in this field, but in the movies where they represent it as Gabriel's horn blowing,
 
 [02:39:18] Caller 38 (Clay):  
-uh-huh,
+Uh-huh,
 
 [02:39:19] Art Bell:  
 it makes a very unique. kind kind of sound like that. That's that's not quite it because I can't hit notes.
@@ -2620,7 +2620,7 @@ Oh, I understand. Well, I can't either, and I'm a singer. But I'm a movie a movi
 Sure.
 
 [02:39:54] Caller 38 (Clay):  
-And I want to tell you this story. I think your listeners will will be blown away as well if they believe it. and I've taken notes. I tend to stutter, so I've taken notes so that I can be concise here.
+And I want to tell you this story. I think your listeners will will be blown away as well if they believe it. And I've taken notes. I tend to stutter, so I've taken notes so that I can be concise here.
 
 [02:40:06] Art Bell:  
 Well, go ahead and do it because we don't have a lot of time.
@@ -2641,7 +2641,7 @@ Okay, we got to get on with the story.
 All right,
 
 [02:40:26] Art Bell:  
-go ahead.
+Go ahead.
 
 [02:40:27] Caller 38 (Clay):  
 It's the trumpet that the priest blew every time a trumpet was sounded in the Old Testament. It was blown when the walls of Jericho Jericho came down, which, by the way, archaeologists have discovered at the ruins of Jericho that those walls didn't just collapse into a bunch of pieces; they descended vertically intact, so that the tops of the walls are flush with the ground level. For thousands of years, they've used it to cast demons out of people who were so afflicted.
@@ -2653,7 +2653,7 @@ Right. Did you see the movie The Rapture?
 Yes.
 
 [02:40:56] Art Bell:  
-All right. the horns in there were very, very good, but again, they were encumbered by a lot of other sounds. So that's what I need. But I need it all by itself, strong, clear, and powerful. I appreciate the call. We're going to break here at the top of the hour, and I need my little shot of the Statler Brothers. So here it is, Flowers on the Wall. We'll be right back. This is CBC.
+All right. The horns in there were very, very good, but again, they were encumbered by a lot of other sounds. So that's what I need. But I need it all by itself, strong, clear, and powerful. I appreciate the call. We're going to break here at the top of the hour, and I need my little shot of the Statler Brothers. So here it is, Flowers on the Wall. We'll be right back. This is CBC.
 
 [02:41:29] Art Bell:  
 Just gotta have this every now and then. Don't know why I like it so much, but I do. From the High Desert, we'll be right back.

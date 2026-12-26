@@ -1358,7 +1358,7 @@ It is. Well, not always, but tonight I have people on because I figured some peo
 Oh yeah,
 
 [02:49:23] Don McAlvany:  
-it'll be good until about six or seven o'clock tomorrow night.
+It'll be good until about six or seven o'clock tomorrow night.
 
 [02:49:26] Art Bell:  
 All right. Also, is it good from Canada? Because I've got somebody here saying they've been trying to call from Canada.
@@ -1391,7 +1391,7 @@ Right.
 You look at the gambling casinos now. There's gambling in 37 states around the country. They're building casinos like they were going like there was no tomorrow. There's now lotteries in every state. Okay, this psychology, this speculative psychology, something for nothing, will do it. It's typical, and this is this was the whole subject matter of my newsletter, " Extraordinary Popular Delusions and the Madness of Crowds." This has happened before. It happened in the tulip mania. It happened in the Mississippi bubble. There there there are these periods where people just go ballistic. Here's what Charles Mackay said. He said, “in the reading of history of nations”—he wrote the book " Extraordinary Popular Delusions and the Madness of Crowds." He said, "in the reading the history of nations, we find that like individuals, they have their whims and peculiarities. There are seasons of excitement and recklessness when they care not what they do. We find that whole communities suddenly fix their minds upon one object and go mad in its pursuit; that millions of people become simultaneously impressed with one delusion and run after it till their attention is caught by some new folly more kept—captivating than the first. Money has often been the cause of the delusion of the multitudes. Sober nations have all at once become desperate gamblers and risked almost their entire existence upon the turn of a piece of paper. Men, it has been well said, think in herds. It will be seen that they go mad in herds, while they only recover their senses slowly and one at a time." And you could go on and on. I mean, this is a classic mania, and what you just described in the radio business-you could describe in dozens of business. The gambling industry, the real estate, the stock brokerage was
 
 [02:54:36] Art Bell:  
-sure.
+Sure.
 
 [02:54:37] Don McAlvany:  
 When I was on Wall Street, we always used to say you could tell the top of a market because the stock brokerage firms would always remodel their offices. They would expand their offices. They put down the new red carpet, and you could always tell that that was the top. The majority are always wrong. The majority of the people always do the wrong thing at the wrong time.
@@ -1481,7 +1481,7 @@ Well, there's some interesting things he said there. I agree with at least part 
 Yeah, but isn't that like preventing two tectonic plates from relieving pressure with small earthquakes? In other words, eventually,
 
 [03:03:46] Don McAlvany:  
-exactly,
+Exactly,
 
 [03:03:46] Art Bell:  
 we're going to get a big slip and a big quake.

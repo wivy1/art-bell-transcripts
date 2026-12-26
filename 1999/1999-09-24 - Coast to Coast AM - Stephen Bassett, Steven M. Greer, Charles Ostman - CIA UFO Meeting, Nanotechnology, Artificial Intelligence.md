@@ -1696,7 +1696,7 @@ Well, he's talking about a nanotechnological molecular little thing that would v
 Now, they tested this in humans yet, or no?
 
 [02:54:31] Art Bell:  
-you know that's kind of up in the air, sir. I, I, you know, Charles would say I think he would say no. Me, I'm not so sure. I'm sorry to say that, you know, but I'm a cynic. I'm so cynical now. I, I think that they would be first working on the ability to cause cancer, and then maybe the opposite. Now, would the opposite ever make it to the private sector and be sold as some final cure for cancer. I don't know. I don't know. Again, my cynicism says probably not. In other words, to reveal that we had the ability to do one would would would tell everybody we have the ability to do the other, and we can't reveal that we've reached that technological a point. So, would the dark forces keep it secret? Yeah, I'm afraid I believe that. I really am getting to be one cynical son of a gun, huh? Wildcard line, you're on the air. Hi.
+You know that's kind of up in the air, sir. I, I, you know, Charles would say I think he would say no. Me, I'm not so sure. I'm sorry to say that, you know, but I'm a cynic. I'm so cynical now. I, I think that they would be first working on the ability to cause cancer, and then maybe the opposite. Now, would the opposite ever make it to the private sector and be sold as some final cure for cancer. I don't know. I don't know. Again, my cynicism says probably not. In other words, to reveal that we had the ability to do one would would would tell everybody we have the ability to do the other, and we can't reveal that we've reached that technological a point. So, would the dark forces keep it secret? Yeah, I'm afraid I believe that. I really am getting to be one cynical son of a gun, huh? Wildcard line, you're on the air. Hi.
 
 [02:55:41] Caller 6:  
 Hello.
@@ -1717,7 +1717,7 @@ He referred to Helen Caldicott.
 Yes,
 
 [02:55:54] Caller 6:  
-she's a friend of Michio Kaku's.
+She's a friend of Michio Kaku's.
 
 [02:55:56] Art Bell:  
 Okay.
@@ -1810,7 +1810,7 @@ Yeah.
 I really respect him, but just, just to, just listen a little better than he does. That's all I'm trying to say. Just be
 
 [02:58:51] Art Bell:  
-all right. Well, you've sent the message.
+All right. Well, you've sent the message.
 
 [02:58:52] Caller 7 (Michael):  
 Okay. Thank you. Right.
@@ -1848,7 +1848,7 @@ And I think you're a great guy. I think you're wonderful, and I can see that you
 Oh
 
 [03:04:54] Caller 8:  
-and this is something that sort of fell into my lap a few years ago. My mom moved from Connecticut to Sedona, Arizona.
+And this is something that sort of fell into my lap a few years ago. My mom moved from Connecticut to Sedona, Arizona.
 
 [03:05:02] Art Bell:  
 That's quite a culture shock.
@@ -1857,7 +1857,7 @@ That's quite a culture shock.
 Oh boy, is it ever! But a beautiful place, incredible wilderness, and I was there for Christmas of '97, and I had a very odd experience. I mean, not X-Files odd or you know implants or anything like that bizarre. But
 
 [03:05:19] Art Bell:  
-where are you now, as a matter of curiosity?
+Where are you now, as a matter of curiosity?
 
 [03:05:21] Caller 8:  
 I'm in even more bizarre Bel Air,
@@ -1887,13 +1887,13 @@ have the same petroglyphs here in the desert.
 Well,
 
 [03:07:21] Art Bell:  
-in this part of the desert, we have. I've seen them.
+In this part of the desert, we have. I've seen them.
 
 [03:07:23] Caller 8:  
 They're beautiful,
 
 [03:07:24] Art Bell:  
-and they look like astronauts.
+And they look like astronauts.
 
 [03:07:27] Caller 8:  
 Yeah,
@@ -1902,7 +1902,7 @@ Yeah,
 I know
 
 [03:07:28] Caller 8:  
-absolutely.
+Absolutely.
 
 [03:07:28] Art Bell:  
 I know. I've seen them myself.
@@ -2064,7 +2064,7 @@ Yes, it seemed to me that your earlier guest tonight was pushing, I think, one o
 Yeah,
 
 [03:14:08] Caller 12:  
-we're not allowed to call it. We're not allowed to call it aggression. It's always defensive, and it seems to me that aggression,
+We're not allowed to call it. We're not allowed to call it aggression. It's always defensive, and it seems to me that aggression,
 
 [03:14:15] Art Bell:  
 sir, like beauty is in the eye of the beholder.
@@ -2124,7 +2124,7 @@ Say what?
 Say what? I said I. I said you're on the air. And you're you've got your radio on, so you don't know that you're all confused. Well,
 
 [03:17:28] Caller 13:  
-yeah, I do, but I'm just listening to Art, and Art's the only one that answers the phone.
+Yeah, I do, but I'm just listening to Art, and Art's the only one that answers the phone.
 
 [03:17:33] Art Bell:  
 Yeah, that's right. I'm the one. I'm the only one.
@@ -2163,7 +2163,7 @@ You would ask me that. I'm not.
 Well, it's him. He's the host. It was made in 1982, just before the big alignment. Well, I guess that
 
 [03:18:12] Art Bell:  
-oh, the planetary alignment.
+Oh, the planetary alignment.
 
 [03:18:14] Caller 13:  
 Yeah.

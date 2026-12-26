@@ -447,7 +447,7 @@ You've probably heard that. And why do we give people the death penalty? Why do 
 No, that isn't why we have the death penalty.
 
 [00:35:58] Caller 7:  
-Well. that's kind of the way it ends up looking to me.
+Well. That's kind of the way it ends up looking to me.
 
 [00:36:05] Art Bell:  
 We have it to prove that killing people is wrong. No, I don't think so. I think we have it for a sense of justice.
@@ -699,7 +699,7 @@ Now this was all at about what time of night?
 I would say probably about two thirty.
 
 [00:53:52] Art Bell:  
-Two thirty in the morning. All right. so that was at the end of what occurred that night.
+Two thirty in the morning. All right. So that was at the end of what occurred that night.
 
 [00:53:58] Caller 11 (Bugs):  
 Right. We didn't. We didn't do any more looking for him that night because you know this thing is bigger than both of us put together nearly.
@@ -1161,7 +1161,7 @@ I've been listening to your show for like about six months, and I think you're a
 Whatever you want, sir.
 
 [01:15:10] Caller 15 (Joe):  
-Oh, okay. well, I believe that guy compared to that other guy that talked about that story about UFOs.
+Oh, okay. Well, I believe that guy compared to that other guy that talked about that story about UFOs.
 
 [01:15:18] Art Bell:  
 I beg your pardon?
@@ -1672,13 +1672,13 @@ That's right.
 The
 
 [01:42:35] Art Bell:  
-and it's like a roll of the dice. I mean, if the DNA comes back as human, then you've got inevitably an investigation and at least a manslaughter charge, I bet.
+And it's like a roll of the dice. I mean, if the DNA comes back as human, then you've got inevitably an investigation and at least a manslaughter charge, I bet.
 
 [01:42:44] Caller 25:  
 Yeah, so I would, I would, I understand what Bugs says with all the incredulity in your audience, and you know, if I were Bugs, I might pull out too. And if I were you, I don't, I think I might respect his request to hold off on replaying the interview. And
 
 [01:42:58] Art Bell:  
-well, I've got to respect what I promised on a professional level, and that I will. Now, with regard to the replay of the interview, once it's public domain, I don't know, but he's made a request, and so I've got to think about that, and I will.
+Well, I've got to respect what I promised on a professional level, and that I will. Now, with regard to the replay of the interview, once it's public domain, I don't know, but he's made a request, and so I've got to think about that, and I will.
 
 [01:43:14] Caller 25:  
 Tough call. Okay, thanks a lot.
@@ -1750,7 +1750,7 @@ No, the heaviest bullet available for the two forty three is a one hundred seven
 I know, but if you're if you're loading your own,
 
 [01:45:38] Caller 27:  
-no, you can't make your own bullets. You have to buy them. You can vary the powder charge. You can't vary the weight of the bullet.
+No, you can't make your own bullets. You have to buy them. You can vary the powder charge. You can't vary the weight of the bullet.
 
 [01:45:44] Art Bell:  
 Well, the grains-that is the power, the charge, right?
@@ -1765,7 +1765,7 @@ Right.
 But
 
 [01:45:57] Art Bell:  
-right. But what I'm saying is, you could you could by putting as the appropriate amount of powder in create a bullet with that. No,
+Right. But what I'm saying is, you could you could by putting as the appropriate amount of powder in create a bullet with that. No,
 
 [01:46:05] Caller 27:  
 no. The weight of the bullet is the copper and lead projectile itself, and it's impossible for 243 to shoot a bullet that heavy because it will not catch it will not catch the rifling and fire. Another point was a when he was climbing through the brush. This is one of the old wives' tales that all semi knowledgeable gun people hear is he fired a 44 Magnum at this thing and knocked it back 4 feet.
@@ -1909,7 +1909,7 @@ Well,
 I don't know how many of your callers feel that way, but
 
 [01:54:32] Art Bell:  
-they feel every way from Sunday. If you've been listening, you already know that. All night. Yeah, so there you are. Interesting. interesting problem for me in this, and I've got some thinking to do about it.
+They feel every way from Sunday. If you've been listening, you already know that. All night. Yeah, so there you are. Interesting. Interesting problem for me in this, and I've got some thinking to do about it.
 
 [01:54:44] Caller 29 (Rick):  
 Oh yeah, I can see that.
@@ -1951,13 +1951,13 @@ Scared.
 I would be too. I don't say I'd say forget it. We sit on it this long, but
 
 [01:56:04] Art Bell:  
-yeah, I think that he's come full circle after listening, and I'm not I'm not surprised by that. I probably would too.
+Yeah, I think that he's come full circle after listening, and I'm not I'm not surprised by that. I probably would too.
 
 [01:56:10] Caller 30 (John):  
 Yeah, right. I believe. I'm. I agree with what you said about the age. As you get older, I'm one of those older guys, and
 
 [01:56:16] Art Bell:  
-sure,
+Sure,
 
 [01:56:17] Caller 30 (John):  
 you sure want to clear up the slate after a while.
@@ -2034,7 +2034,7 @@ I did too.
 But wouldn't the bodies have decayed by now? It was like
 
 [01:58:58] Art Bell:  
-Yes, yes, of course they would have. but decayed beyond identification? No. I mean, you can probably exhum since it was buried and wasn't there for scavengers. You could probably exhum and do genetic testing and other type of testing.
+Yes, yes, of course they would have. But decayed beyond identification? No. I mean, you can probably exhum since it was buried and wasn't there for scavengers. You could probably exhum and do genetic testing and other type of testing.
 
 [01:59:17] Caller 32 (Tillman):  
 So, so you think they could find some of the remains?
@@ -2193,7 +2193,7 @@ I-I would have to-to walk somebody right to it. Forget the pictures. Let's go do
 All right. I don't know how you do that. I-I don't know how you cover yourself legally. And I understand his reluctance. No, I would say don't forget the pictures. The pictures are of the creatures as they were when they were shot. So I wouldn't say forget the pictures. I would say that would be a good place to begin. Frankly, very good place to begin.
 
 [02:06:09] Art Bell:  
-Well, all right. The reaction continues to pour in, and guess what? I've got one more communication here from Bugs. and here it is. We knew what we were shooting at using two five hundred thousand candlepower quartz spotlights. Excuse me, quartz spotlights. We always knew what we were shooting at. These spotlights would light up the area for three hundred yards to see with. We used Weaver nine to fifteen by fifty power scopes. If we could not identify what we were looking at, we would not shoot. There were a lot of cattle in this part of the country, and you sure didn't want to shoot a cow. We were sportsmen in the true sense. We lost a lot of money by not shooting. The weapons we were using were were a Remington 700 BDL 243 caliber 125 grain bullet, a Weatherby 300 Magnum 280 grain bullet, the pistol I used was a Ruger 44 Magnum Blackhawk 240 grain bullet. The reason we hunted was that coyotes were bringing from $50 to $100 each, bobcats $750 or more on good nights. You could make $400 or $500, and I can't read you the rest of this. So there you are for whatever it's worth, and I of course have a flood of faxes here. Now what I intend to do is take the half hour that we had and replay it tomorrow night, probably in this hour, so I can be sure that everybody by then has heard it. I'm just getting flooded with faxes. The Bigfoot story, the tone of it, Art. I've hunted a lot. I've been around a lot of good old boys like this guy and his buddies. I know a lot about firearms. Everything he said sounded right on. The whole tone of his story sounded authentic, and I tend to believe it. It rings sincere. I sure hope he and his buddies agree to reveal the photos and the location of the graves. His description of the eyes reflecting light tends to make me think these things are more animal than human. Human eyes don't reflect light. They sound like the giants who roamed Earth, described in the Old Testament of the Bible. Could they behold over us? Or this? No doubt, the bug's account was real. To listen to him speak about how, after the incident, he gave up weapons, was a very telling modulation in his voice during this time. When you get the tape of it, listen closely. It was certain to me that he feels deeply about the experience and is wanting absolution before his own death. Mark in Honolulu. About bugs and the Bigfoot, another one from Riverside. By the way, hunting deer at night with a light is called jack lighting, and to my knowledge, has been illegal in the states for quite some time. Yes, I believe that's true. So the moral questions aside, the legal questions looming. I personally judge it to be a real story, and I don't know exactly where it's going to take me, but I think it's real. And if we ever want to settle this whole thing, this whole damn thing, with regard to Bigfoot, here is an opportunity, one that I can't let pass. So we'll see where it goes. East of the Rockies, you're on the air. Good morning.
+Well, all right. The reaction continues to pour in, and guess what? I've got one more communication here from Bugs. And here it is. We knew what we were shooting at using two five hundred thousand candlepower quartz spotlights. Excuse me, quartz spotlights. We always knew what we were shooting at. These spotlights would light up the area for three hundred yards to see with. We used Weaver nine to fifteen by fifty power scopes. If we could not identify what we were looking at, we would not shoot. There were a lot of cattle in this part of the country, and you sure didn't want to shoot a cow. We were sportsmen in the true sense. We lost a lot of money by not shooting. The weapons we were using were were a Remington 700 BDL 243 caliber 125 grain bullet, a Weatherby 300 Magnum 280 grain bullet, the pistol I used was a Ruger 44 Magnum Blackhawk 240 grain bullet. The reason we hunted was that coyotes were bringing from $50 to $100 each, bobcats $750 or more on good nights. You could make $400 or $500, and I can't read you the rest of this. So there you are for whatever it's worth, and I of course have a flood of faxes here. Now what I intend to do is take the half hour that we had and replay it tomorrow night, probably in this hour, so I can be sure that everybody by then has heard it. I'm just getting flooded with faxes. The Bigfoot story, the tone of it, Art. I've hunted a lot. I've been around a lot of good old boys like this guy and his buddies. I know a lot about firearms. Everything he said sounded right on. The whole tone of his story sounded authentic, and I tend to believe it. It rings sincere. I sure hope he and his buddies agree to reveal the photos and the location of the graves. His description of the eyes reflecting light tends to make me think these things are more animal than human. Human eyes don't reflect light. They sound like the giants who roamed Earth, described in the Old Testament of the Bible. Could they behold over us? Or this? No doubt, the bug's account was real. To listen to him speak about how, after the incident, he gave up weapons, was a very telling modulation in his voice during this time. When you get the tape of it, listen closely. It was certain to me that he feels deeply about the experience and is wanting absolution before his own death. Mark in Honolulu. About bugs and the Bigfoot, another one from Riverside. By the way, hunting deer at night with a light is called jack lighting, and to my knowledge, has been illegal in the states for quite some time. Yes, I believe that's true. So the moral questions aside, the legal questions looming. I personally judge it to be a real story, and I don't know exactly where it's going to take me, but I think it's real. And if we ever want to settle this whole thing, this whole damn thing, with regard to Bigfoot, here is an opportunity, one that I can't let pass. So we'll see where it goes. East of the Rockies, you're on the air. Good morning.
 
 [02:09:44] Caller 34 (Brett):  
 Hi, Art. This is Brett calling from Chicago.
@@ -2370,7 +2370,7 @@ Well, they what they did was
 They had some doubts about it. They didn't say trash. No,
 
 [02:17:37] Caller 36 (Lone Eagle):  
-They didn't. They said that some of the things he said just couldn't be true. the other thing is that I want Bugs to know that based on what he's already said, he's not going to be that hard to track. And if he has in fact done what he said he's done, based on his age, he was in his thirties when he did this.
+They didn't. They said that some of the things he said just couldn't be true. The other thing is that I want Bugs to know that based on what he's already said, he's not going to be that hard to track. And if he has in fact done what he said he's done, based on his age, he was in his thirties when he did this.
 
 [02:18:01] Art Bell:  
 Yeah,
@@ -2585,7 +2585,7 @@ right. It was me.
 It was you. Yes,
 
 [02:31:28] Art Bell:  
-no doubt about it. It's what I turned out to be. I was not a tadpole. I was not a frog. I am me.
+No doubt about it. It's what I turned out to be. I was not a tadpole. I was not a frog. I am me.
 
 [02:31:34] Caller 39:  
 Aha! Did you realize you were saying that at the time?
@@ -2633,7 +2633,7 @@ Well, it's different, isn't it?
 Yes, it sure is, and it's really great. And oh, I have a comment for Charlie the Liberal. Well, for one thing, I'm when I first heard about Waco on television, and shortly after it was over, the first thing I thought about was violation of the First Amendment, and in a lot of ways, the First Amendment is one of our most important because
 
 [02:34:50] Art Bell:  
-violation of the First in what respect?
+Violation of the First in what respect?
 
 [02:34:53] Caller 40 (Dee):  
 Well, freedom of religion, right to privacy. They didn't have any proof that they were making drugs in there, or they had illegal weapons in there. And those people had a right to live their own life, whether we agree with how they were living or not.
@@ -2933,7 +2933,7 @@ Ohio, Lucky. Okay.
 Yeah. I was wondering last week you said something about what would happen after the creation, or after a disaster? I mean.
 
 [02:54:13] Art Bell:  
-Yes. in other words, what would rise from the ashes of any major disaster, whatever it would be. Yes.
+Yes. In other words, what would rise from the ashes of any major disaster, whatever it would be. Yes.
 
 [02:54:20] Caller 45 (Lucky):  
 Anyways, it got me thinking about the last time that there was a disaster, and I know you don't like to talk about the Bible, but
@@ -3409,7 +3409,7 @@ Hi, Bill.
 And I was listening to this Bigfoot quandary all night long, and after having listened to you for years, I know you're going to weigh everything very carefully. But if there was any way that you could anonymously put this gentleman in touch with the research group,
 
 [03:22:21] Art Bell:  
-well, I offered to do that.
+Well, I offered to do that.
 
 [03:22:22] Caller 54 (Bill):  
 Well, hopefully he'll look at it from that direction, and maybe he can stay anonymous.

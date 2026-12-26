@@ -312,7 +312,7 @@ Well, they it's the first group I've heard of that is out there, I guess, now to
 You. I mean, the animal rights people breaking into research facilities-that kind of thing.
 
 [00:34:06] Caller 5:  
-All kind, yeah, arson. I guess all types of things. you probably talked about why the media does not link up the Unabomber with these type of left-wing animal rights environmental groups, like they tried to link up McVeigh with.
+All kind, yeah, arson. I guess all types of things. You probably talked about why the media does not link up the Unabomber with these type of left-wing animal rights environmental groups, like they tried to link up McVeigh with.
 
 [00:34:21] Art Bell:  
 Well, one one thing that has not been publicized, for example, is that the vice president's book was among those treasured little items that Mr. Kaczynski kept close to him. In fact, with underlined passages.
@@ -446,7 +446,7 @@ There. You think they're both down there stoking coal?
 Oh, I think one of them's probably running the place.
 
 [00:39:25] Art Bell:  
-Yeah, you're probably right about that too. All right, thanks. Okay, see you later. Yeah, who would you conjure up? What dead president? And what would you ask him? Boy, I'll tell you, it's a it's a good thing we cannot talk to the dead, or we'd just keep them working and advising Einstein. think about that. We'd be conjuring up all kinds of people, for all kinds of nefarious reasons. Now it's probably better that the dead stay dead, or at least in the plane of existence that they now reside, rather than being available for consultation. Boy, you imagine that, able to consult the dead about anything? At any rate, we're going to break here at the top of the hour, and we'll be right back.
+Yeah, you're probably right about that too. All right, thanks. Okay, see you later. Yeah, who would you conjure up? What dead president? And what would you ask him? Boy, I'll tell you, it's a it's a good thing we cannot talk to the dead, or we'd just keep them working and advising Einstein. Think about that. We'd be conjuring up all kinds of people, for all kinds of nefarious reasons. Now it's probably better that the dead stay dead, or at least in the plane of existence that they now reside, rather than being available for consultation. Boy, you imagine that, able to consult the dead about anything? At any rate, we're going to break here at the top of the hour, and we'll be right back.
 
 [00:41:00] Art Bell:  
 Top of the morning, everybody. Good to be here. I am Art Bell, and this is Open Line Talk Radio. Well, all right. We're talking about I don't know all kinds of things. Hillary, her talk with the dead. Which dead president would you like to talk to? What would you ask him? And I say him because we've not had any females in that office yet. The FBI files-that is a very serious story, very serious, very serious. Of all the stories they've got right now, this holding on to files on Americans-that many of them-for two years. This has got a long way to go, and I think if if none of these other things-Whitewater, the Travelgate business-which is, you know, there may be an abuse there-I don't know-but I'll tell you, in this FBI files business, they have got real problems, very serious, real problems. Now it has not affected polls yet. President remains high in the polls, and maybe he's going to remain high through this. Hard to believe, but he might. He just might. Listen, I've got something that I want to get on the air for you, and I will explain what it is in a moment. So, get your pencils ready. You might want to make some notes. It is also available as of right now on my web page, and I'll tell you all about it in a moment.
@@ -1540,7 +1540,7 @@ Hillary's hotline to the dead. How about that?
 You know, for a woman who's so self-confident and so smart, I'm really surprised how, when she gets in front of grand jury, she tends to forget a lot of things, and now she's apparently not doesn't have as much self-confidence as she I thought, and she needs to consult with people like Eleanor Roosevelt. I don't know.
 
 [01:31:26] Art Bell:  
-It's called grand jury forgetfulness. common disease.
+It's called grand jury forgetfulness. Common disease.
 
 [01:31:31] Caller 28 (Russell):  
 All right, Art.
@@ -2148,7 +2148,7 @@ I'm actually in Colorado.
 Okay, well that's included in the west.
 
 [01:55:48] Caller 37:  
-Oh, okay, okay. Yeah, I'm in northern Colorado. one thing I was wondering, you were talking about the metal that you had earlier.
+Oh, okay, okay. Yeah, I'm in northern Colorado. One thing I was wondering, you were talking about the metal that you had earlier.
 
 [01:55:55] Art Bell:  
 Well, I played the tape. Yes.
@@ -2694,7 +2694,7 @@ More like a traditional. It's kind of a cross between cellular and regular cordl
 I mean, I understand the technology is different. I just cares how they packaged it. Yeah.
 
 [02:16:23] Art Bell:  
-Very nice. Very handsome. if you get his catalog, you can see a photo.
+Very nice. Very handsome. If you get his catalog, you can see a photo.
 
 [02:16:27] Caller 49:  
 Can you still get it?

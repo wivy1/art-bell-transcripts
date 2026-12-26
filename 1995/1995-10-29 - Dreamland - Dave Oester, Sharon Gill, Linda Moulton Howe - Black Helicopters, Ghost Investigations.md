@@ -1241,7 +1241,7 @@ Mm-hmm.
 That one we have yet to follow up on.
 
 [01:29:46] Art Bell:  
-All right. Well, I'm sure. What do you do, by the way, on that score? I mean, people read your books, and then I take it they contact you and they want you to come and investigate. What, what kind of criterion do you use in trying to decide? you know, we're going to take a trip to Pittsburgh and, and take a look at this house or whatever.
+All right. Well, I'm sure. What do you do, by the way, on that score? I mean, people read your books, and then I take it they contact you and they want you to come and investigate. What, what kind of criterion do you use in trying to decide? You know, we're going to take a trip to Pittsburgh and, and take a look at this house or whatever.
 
 [01:30:05] Dave Oester:  
 A lot of times, we try to line up sightings in a general area that we're, that we're going to go to. A lot of times, it's a story. Is is how compelling is it?

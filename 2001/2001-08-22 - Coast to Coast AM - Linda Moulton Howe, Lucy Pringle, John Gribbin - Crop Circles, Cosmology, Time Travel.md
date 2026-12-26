@@ -1416,7 +1416,7 @@ Well, now I would say, if you believe that, we know they are here.
 Vice versa, exactly. It's quite interesting. I know it's very vague of what I'm saying, but I'm this is the first time I've ever called in, and my boyfriend's a huge fan. But just looking at it, I mean, I've become very intrigued with your show and all the fascinating things that you do and say on your show. And just by looking at it, just it's something that I have honestly never seen before in my life. And
 
 [02:26:29] Art Bell:  
-does it? Would you say it intrigues you? It scares you? You find it humorous? How? What kind of reaction do you have?
+Does it? Would you say it intrigues you? It scares you? You find it humorous? How? What kind of reaction do you have?
 
 [02:26:37] Caller 11 (Lisa):  
 More or less intriguing, maybe a little bit frightening because it's what do other people see that we don't see?
@@ -1635,7 +1635,7 @@ Maybe nah. I think so. I don't.
 I have no idea.
 
 [02:37:20] Caller 13 (Tiffany):  
-but I was talking to a medicine man, Native American, and he said that we do not. This is not we. We do not live here alone. We're not here alone. I didn't get too in details with him or anything like that, but you know, he scared me. You know, he scared me.
+But I was talking to a medicine man, Native American, and he said that we do not. This is not we. We do not live here alone. We're not here alone. I didn't get too in details with him or anything like that, but you know, he scared me. You know, he scared me.
 
 [02:37:41] Art Bell:  
 I appreciate the call, Tiff. I think it would be naive indeed to imagine that we are here alone, that others have not and are not visiting, and perhaps long before the first crack of human intelligence appeared on Earth, we had been visited. Possibly the 2001 scenario-you remember the obelisk-that intelligence was, whether it be by obelisk or some other way, injected into what crawled at that time upon Earth. Wildcard line, you're on the air. Hello.
@@ -1896,7 +1896,7 @@ That's interesting. Is it precisely the same?
 It's not precisely the same. They inside where the lines that come out from the centerpiece of it,
 
 [02:45:17] Art Bell:  
-yes,
+Yes,
 
 [02:45:17] Caller 18 (Jerry):  
 and circle around. There's six inside of there on the show. There's seven.
@@ -1905,7 +1905,7 @@ and circle around. There's six inside of there on the show. There's seven.
 Okay,
 
 [02:45:22] Caller 18 (Jerry):  
-that's really about the only difference. And
+That's really about the only difference. And
 
 [02:45:26] Art Bell:  
 on the face,

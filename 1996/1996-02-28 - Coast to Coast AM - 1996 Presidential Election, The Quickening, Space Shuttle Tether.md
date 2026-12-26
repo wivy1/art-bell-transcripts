@@ -1141,7 +1141,7 @@ Question for you.
 Yes.
 
 [01:25:28] Caller 17 (Dennis):  
-Actually, actually, a statement. most planets have a gravity well around them, don't they? That extend out pretty far.
+Actually, actually, a statement. Most planets have a gravity well around them, don't they? That extend out pretty far.
 
 [01:25:34] Art Bell:  
 Yes.
@@ -1710,7 +1710,7 @@ I just wanted. I'm sorry. Turn the stuff down. I wanted to tell you, I was on Mo
 Sorry.
 
 [01:52:58] Caller 24:  
-And they were just talking along, going through their process. and all of a sudden the line snapped. Yes. And as they went into their version of Houston, we have a problem.
+And they were just talking along, going through their process. And all of a sudden the line snapped. Yes. And as they went into their version of Houston, we have a problem.
 
 [01:53:10] Art Bell:  
 Mm-hmm.
@@ -1769,7 +1769,7 @@ Hey. Part of the so-called crisis, I think Bill Clinton is going to do the right
 It's held him in good stead so far, Charlie.
 
 [01:56:46] Caller 25 (Charlie):  
-Well, actually, you're 100 right. foreign policy has not even been greatly attacked by the Republicans.
+Well, actually, you're 100 right. Foreign policy has not even been greatly attacked by the Republicans.
 
 [01:56:52] Art Bell:  
 Maybe he'll send Jimmy Carter down there.
@@ -1874,7 +1874,7 @@ My mad Art Bell, Art. I want to talk a little bit about my favorite person. I li
 Well, you are,
 
 [02:02:39] Caller 26 (Sam):  
-but I'm not partisan. I mean, you know, I'm from a mixed race couple myself,
+But I'm not partisan. I mean, you know, I'm from a mixed race couple myself,
 
 [02:02:44] Art Bell:  
 and you are. Look, I am as long as I've known you, you've been a racist. What are you talking about?
@@ -1919,7 +1919,7 @@ Well, in that case, you should be here applauding the judicial system for having
 Well, what I'm
 
 [02:03:38] Art Bell:  
-wouldn't you like the opportunity to do that? Come on, come on, applaud the system, sir.
+Wouldn't you like the opportunity to do that? Come on, come on, applaud the system, sir.
 
 [02:03:42] Caller 26 (Sam):  
 Art, what I'm looking at, sir, I'm looking at.
@@ -2123,7 +2123,7 @@ Well, I believe the end of this is it's going to be for textiles and paper.
 Ah,
 
 [02:11:55] Caller 29 (Stan):  
-and it's supposed to be for the family farmer, so they can save the family farm.
+And it's supposed to be for the family farmer, so they can save the family farm.
 
 [02:12:00] Art Bell:  
 Well, it makes sense to me.
@@ -2419,7 +2419,7 @@ Did you? Did you see it?
 Well, there was something there. It was much bigger than a star, but it could have been an atmospheric effect because we had extremely clear skies, unusual for Portland. And
 
 [02:24:11] Art Bell:  
-ah, so you did see something.
+Ah, so you did see something.
 
 [02:24:12] Caller 34 (Elizabeth):  
 Very high winds. Well, I don't know what I saw, but anyway, sometime I'll talk about the UFO I saw on the ground, which I don't think many people have seen, but not tonight.
@@ -2455,7 +2455,7 @@ Must have been a hell of a disappointment.
 It was. In fact, the oldest book, except for Revelations, which was written about 200 BC, the oldest book in the New Testament is Thessalonians and the church in Thessaloniki wrote to Paul a very angry letter, which said, "You know, we've done everything you told us to do, but some of our relatives are dying," and they were very upset. And in fact, it's possible that Christian theology is based on Paul's very defensive, very convoluted response to that particular angry letter, where he kind of rewrites Christian doctrine. This is the case. And there's another interesting thing that makes me very suspicious about first century Christians, which is that the church in Asia Minor, you know, there were so many Christos around that particular part of the country. It may the Christ in St. Paul may not may not even be the the Messiah of the Palestinian Hellenistic Jews. It could be very. It could be a completely different Christos. In fact, Paul did not like Yahweh. We know that from reading his letters. He rejected Yahweh. He called him the demiurge, just as the just as the Gnostic Christians did. So anyway, I just I thought I'd throw that out. When I call next time, I'd like to talk about cattle mutilations. And
 
 [02:26:54] Art Bell:  
-that's quite a segue.
+That's quite a segue.
 
 [02:26:55] Caller 34 (Elizabeth):  
 Well, that's
@@ -2566,13 +2566,13 @@ Now that what he did, he dated actually in the layers. You know how they go by l
 Well, yeah, but a volcano would be bringing up lava that would have been under the earth for a very long time. Yes,
 
 [02:31:22] Caller 36:  
-it wasn't lava though. It was in the it was in the mud flow from when it overflowed the lake that's beneath the mountain.
+It wasn't lava though. It was in the it was in the mud flow from when it overflowed the lake that's beneath the mountain.
 
 [02:31:29] Art Bell:  
 Yeah,
 
 [02:31:30] Caller 36:  
-and it also explained how I think it's in California how they have the Petrified Forest.
+And it also explained how I think it's in California how they have the Petrified Forest.
 
 [02:31:36] Art Bell:  
 Right.

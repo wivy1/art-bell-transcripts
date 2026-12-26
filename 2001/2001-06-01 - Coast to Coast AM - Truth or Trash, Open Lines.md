@@ -3541,7 +3541,7 @@ Well, you know, I don't know. They really didn't say any. I, I, I would assume h
 But by the time this guy stopped, it was 14 miles later, and there was the
 
 [02:19:18] Caller 75 (Jeannie):  
-the bike was like stuck in the grill,
+The bike was like stuck in the grill,
 
 [02:19:20] Art Bell:  
 plastered on the grill.
@@ -3550,7 +3550,7 @@ plastered on the grill.
 So I don't know if the truck stopped because it just couldn't go anymore, or if if he didn't know he hit. I don't know the story,
 
 [02:19:31] Art Bell:  
-and you don't know what happened to the kid.
+And you don't know what happened to the kid.
 
 [02:19:33] Caller 75 (Jeannie):  
 Probably was killed.
@@ -3805,7 +3805,7 @@ Yes, I am.
 Yes,
 
 [02:25:03] Caller 76 (Troy):  
-yes, I am. And by the way, the pictures of Yeti are just so cute.
+Yes, I am. And by the way, the pictures of Yeti are just so cute.
 
 [02:25:07] Art Bell:  
 They are nice, aren't they? All right, thank you very much. All right, there you have it. He beat you, big time. True story. Victoria's Secret. And Fido spell the end to a marriage. Pathetic. East of the Rockies, you're on the air. Hello.
@@ -3919,7 +3919,7 @@ Pulled into a McDonald's and ordered some chicken McNuggets.
 Yeah,
 
 [02:36:02] Caller 83:  
-and while she was waiting for her order, somehow she got thrown out of the car. The car started up, went in, went into gear, and drove across the highway with the chihuahua in the car, and came right into the drove right into the right into the lane for the where you make your orders in the taco place. And when they opened the door, there was the chihuahua with his hands on the wheel, with his paws on the wheel.
+And while she was waiting for her order, somehow she got thrown out of the car. The car started up, went in, went into gear, and drove across the highway with the chihuahua in the car, and came right into the drove right into the right into the lane for the where you make your orders in the taco place. And when they opened the door, there was the chihuahua with his hands on the wheel, with his paws on the wheel.
 
 [02:36:44] Art Bell:  
 Yeah, you lied like a rug. No, there's no way.
@@ -3994,7 +3994,7 @@ that.
 Like the one on the TV. But
 
 [02:37:52] Art Bell:  
-all right, all right, all right, all right, all right. That's it. I'm sorry. I'm not buying into that. Not at all. Wildcard line, you're on the air. Hello.
+All right, all right, all right, all right, all right. That's it. I'm sorry. I'm not buying into that. Not at all. Wildcard line, you're on the air. Hello.
 
 [02:38:06] Caller 84:  
 Hello.
@@ -4186,13 +4186,13 @@ I remember those.
 Okay. Well, one time, when I was a little kid, I my little brother was three years younger than me. I was probably about six or seven or so, and I went out front and I decided to hide from them in the trash can. Right,
 
 [02:44:30] Art Bell:  
-right. And
+Right. And
 
 [02:44:31] Caller 86 (Gino):  
 I ducked down in it. Anyway, I got stuck in it. My legs bent in a certain way, and I could not get out. And I tipped it over, and I was crying and everything. My brother came out, and they had to call the fire department. The rescue squad came out. They couldn't get me out. And
 
 [02:44:50] Art Bell:  
-what?
+What?
 
 [02:44:51] Caller 86 (Gino):  
 Yeah, finally the guy next door had some some kind of tin snips or something, and he got me. As before, they had the jaws of life or anything, you know.
@@ -4264,7 +4264,7 @@ That's right.
 And
 
 [02:47:07] Art Bell:  
-there were, in fact, rumors.
+There were, in fact, rumors.
 
 [02:47:08] Caller 87:  
 Yeah, I and I hadn't heard anything else on that.
@@ -4333,13 +4333,13 @@ Proceed. Okay.
 When the Japanese bombed Pearl Harbor, yes, there was this Japanese bomber,
 
 [02:49:13] Art Bell:  
-yes,
+Yes,
 
 [02:49:14] Caller 88:  
 that bombed Pearl Harbor and then circled around to bomb again, and he saw this great big white building, and he told himself that he was going to bomb that building. When he come comes around again,
 
 [02:49:26] Art Bell:  
-yeah.
+Yeah.
 
 [02:49:26] Caller 88:  
 So he bombs Pearl Harbor again, and then comes around, and the building's not there when he comes around again.

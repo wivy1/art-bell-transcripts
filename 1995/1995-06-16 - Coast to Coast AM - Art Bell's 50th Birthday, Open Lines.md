@@ -1060,10 +1060,10 @@ And what do you have? Happy birthday in twenty one twenty minutes.
 Yes, something like that.
 
 [01:13:59] Caller 14 (Bob):  
-Okay. two items to discuss with you. First of all, I'm confused about this freedom of speech business. Is it liberals only who have freedom of speech?
+Okay. Two items to discuss with you. First of all, I'm confused about this freedom of speech business. Is it liberals only who have freedom of speech?
 
 [01:14:12] Art Bell:  
-Well, one would think so. when one examines the way most conservative statements are met by the left, yes. Uh huh.
+Well, one would think so. When one examines the way most conservative statements are met by the left, yes. Uh huh.
 
 [01:14:21] Caller 14 (Bob):  
 By the way, this is Bob in Sun City, Arizona.

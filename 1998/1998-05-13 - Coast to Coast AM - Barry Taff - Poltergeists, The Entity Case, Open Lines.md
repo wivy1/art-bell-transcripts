@@ -1925,7 +1925,7 @@ Okay, which was what?
 Yeah,
 
 [03:02:40] Art Bell:  
-you mean you can't tell us?
+You mean you can't tell us?
 
 [03:02:42] Caller 18 (John):  
 Well, basically, I think you'll probably remember if I tell you. I was asleep, and then something told me to look down, and I did, and I was there. I was sitting up, but my body was also asleep, right next right next to where I was sitting.
@@ -1973,7 +1973,7 @@ We don't record as a as well. Yes, we do actually, but we don't hold for years a
 Hey Art. Hey,
 
 [03:05:11] Art Bell:  
-yes.
+Yes.
 
 [03:05:11] Caller 19:  
 Cool voice changer, huh?
@@ -2072,7 +2072,7 @@ Yes.
 To come up with the scanners, and it occurred to me there's an awful lot of even surplus satellite dishes. And
 
 [03:08:03] Art Bell:  
-all right, I already see where you're going, sir, and I appreciate it. But I've got an idea, and you gave it to me, so you can consider yourself to be somewhat heroic. Boy, is this a cool idea! We'll do it next week. What do you say that we pick a frequency within the HF band and call for a communication? That we pick some quiet frequency somewhere in the HF band, shortwave, and we give that frequency out on the air and call for a communication and see what happens. What's the frequency, Dan? We can do it. I can do it. What will that cause? I don't know. But a frequency that would be unused any other way, and suggest, and then all go into the listening mode, over about twelve hours or so, or twenty-four hours from one show to the other, and see what we hear on that frequency. Tada! Thank you for that call, sir. Wildcard line, you're on the air.
+All right, I already see where you're going, sir, and I appreciate it. But I've got an idea, and you gave it to me, so you can consider yourself to be somewhat heroic. Boy, is this a cool idea! We'll do it next week. What do you say that we pick a frequency within the HF band and call for a communication? That we pick some quiet frequency somewhere in the HF band, shortwave, and we give that frequency out on the air and call for a communication and see what happens. What's the frequency, Dan? We can do it. I can do it. What will that cause? I don't know. But a frequency that would be unused any other way, and suggest, and then all go into the listening mode, over about twelve hours or so, or twenty-four hours from one show to the other, and see what we hear on that frequency. Tada! Thank you for that call, sir. Wildcard line, you're on the air.
 
 [03:09:31] Caller 21 (Gina):  
 Ah, hello, Art. Ah, this is Gina in Vegas. I've been trying to get a hold of you for about two months.
@@ -2390,7 +2390,7 @@ Yeah, wives are usually smarter.
 Yeah, this is the truth. Every time I talk to somebody about it, they say I'm crazy or something, you know. And me and my wife are the only ones that have seen this. And at that time,
 
 [03:20:20] Art Bell:  
-is your is your wife with you?
+Is your is your wife with you?
 
 [03:20:22] Caller 26 (Pete):  
 No, we're separated now.
@@ -2501,7 +2501,7 @@ Yeah, they're a they're a techno group.
 No.
 
 [03:22:57] Caller 27 (Jessie):  
-and it's an amazing, amazing version of that song, and they they took it to a whole new level.
+And it's an amazing, amazing version of that song, and they they took it to a whole new level.
 
 [03:23:02] Art Bell:  
 I love that. That song.
@@ -2603,7 +2603,7 @@ Huh. And
 and what kind of controls, or
 
 [03:25:20] Caller 28:  
-it's got all kinds of controls in it.
+It's got all kinds of controls in it.
 
 [03:25:24] Art Bell:  
 It does.
@@ -2753,7 +2753,7 @@ Well, when you look at the Zulu tribes against the British, other tribes that to
 Well,
 
 [03:30:14] Caller 29 (Mike):  
-it's not written anywhere. Don't shoot rockets at UFOs.
+It's not written anywhere. Don't shoot rockets at UFOs.
 
 [03:30:17] Art Bell:  
 Well, the way things are going, I'm sure the Indian government will fire something off at one of them, and that'll be it for us. I appreciate the call, sir, but I don't know. Remember, during Independence Day, they had to have signs up: "Please do not shoot at the saucers." And what were people in L.A. doing? Boom! Boom! Boom! Boom! Boom! Boom! Shooting at the saucers. Actually, as it turned out, they might as well have. Because they only wanted to kill us anyway. But you know, before you know what their intentions are, shooting at them as you know to start with is probably not what very well advised. Wildcard line. You're on the air.
@@ -2795,7 +2795,7 @@ I mean, it's
 a president. But I understand our reaction because look, you've got to believe the Pakistanis blow one up, the Chinese get nervous, they blow one up, the Japanese get nervous, the North Koreans get nervous, and one day, real soon, we have a nuclear conflict on our hands. So I mean, getting upset about this is the right reaction. But
 
 [03:32:50] Caller 30 (Mike):  
-well, I hope that I hope he's upset about the test and not the fact that he wasn't able sell them the technology to develop these.
+Well, I hope that I hope he's upset about the test and not the fact that he wasn't able sell them the technology to develop these.
 
 [03:32:57] Art Bell:  
 Oh God!
@@ -2804,7 +2804,7 @@ Oh God!
 I mean, you know,
 
 [03:33:01] Art Bell:  
-yeah, we're probably doing that in a lot of other countries.
+Yeah, we're probably doing that in a lot of other countries.
 
 [03:33:04] Caller 30 (Mike):  
 Oh, like in China, and I think that the Indians is just concerned about China as anyone else, and I don't see the president running around and ranting and raving about their weapons of mass destruction. I don't see an evenhandedness or it's always this. You have to subordinate to our.
@@ -2864,7 +2864,7 @@ I mean, we wouldn't-you got to think-we wouldn't be very viable on a commercial 
 Uh huh. Okay,
 
 [03:35:56] Art Bell:  
-right.
+Right.
 
 [03:35:58] Caller 31 (Kevin):  
 Um, can, ask the aliens, ask the MIBs that are out there to call you. Get them on the air.

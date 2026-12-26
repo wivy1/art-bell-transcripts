@@ -1365,7 +1365,7 @@ Okay.
 Two weeks ago in Phoenix,
 
 [02:41:08] Art Bell:  
-yeah,
+Yeah,
 
 [02:41:08] Caller 14 (Poker Dave):  
 a fourteen-year-old girl was abducted and gang raped, gang raped by thirty teenagers from a local neighborhood gang. They just rounded them up today.
@@ -1386,7 +1386,7 @@ And Keith Rowland, your website guy.
 Yeah,
 
 [02:41:42] Caller 14 (Poker Dave):  
-he's here in Mesa.
+He's here in Mesa.
 
 [02:41:43] Art Bell:  
 Oh, that's right.
@@ -1458,7 +1458,7 @@ No, I don't have cable.
 I'm telling you, how in his name or her name,
 
 [02:43:11] Caller 15:  
-her name
+Her name
 
 [02:43:12] Art Bell:  
 can can a biological entity or a plant be suspended or levitated by magnetism?
@@ -1473,7 +1473,7 @@ Oh well, that of course brings up, but the level of magnetism that it would take
 I don't either. You know, I was thinking about this cloning thing, and I-I don't understand what the big deal is about humans and stuff. But you know, I'm a vegetarian, but I was thinking in meat production and stuff. You know, they use a lot of chemicals and things these days, and maybe the cloning might take some of that out. And you know, our meat supply is very debased, and maybe that would make it better. You know, less antibiotics,
 
 [02:44:15] Art Bell:  
-yeah,
+Yeah,
 
 [02:44:16] Caller 15:  
 and stuff like that. What do you think?
@@ -1977,7 +1977,7 @@ No, it's F I S H O F F.
 Okay,
 
 [03:06:50] Art Bell:  
-but that's not going to do you any good because you're not going to be able to find it.
+But that's not going to do you any good because you're not going to be able to find it.
 
 [03:06:53] Caller 25 (Charlotte):  
 Okay, I have found that it is no longer produced, which you said it was in moratorium.
@@ -2007,16 +2007,16 @@ No, I can't give out his phone number.
 Okay,
 
 [03:07:23] Art Bell:  
-but I am going to have a conversation with George, and I'm going to try to figure out what can be done to get something back on the market again. George is now off into a whole new life, and he's not even thinking about Little Ballerina Blue. So I've got I've got to talk some talk to George here,
+But I am going to have a conversation with George, and I'm going to try to figure out what can be done to get something back on the market again. George is now off into a whole new life, and he's not even thinking about Little Ballerina Blue. So I've got I've got to talk some talk to George here,
 
 [03:07:46] Caller 25 (Charlotte):  
-okay,
+Okay,
 
 [03:07:47] Art Bell:  
 and get his mind back on track with Little Ballerina Blue, and I'll see what can be done. But I mean, you might as well just give it up because you can't get a copy of that right now,
 
 [03:07:58] Caller 25 (Charlotte):  
-okay.
+Okay.
 
 [03:07:59] Art Bell:  
 Except to tape it when I play it, which is
@@ -2235,7 +2235,7 @@ Uh.
 Now what exactly are you seeing the high desert there?
 
 [03:18:13] Art Bell:  
-pretty much the same thing. Now, I don't I didn't delineate the two tails yesterday, but earlier tonight I spoke with Alan Hale, and he said, yeah, there's no question about it. It has two tails, and that's not necessarily unusual for a comet, but there are a lot of unusual things about this comet. I'll be out there looking in about another half hour or so. How bright would you judge it to be?
+Pretty much the same thing. Now, I don't I didn't delineate the two tails yesterday, but earlier tonight I spoke with Alan Hale, and he said, yeah, there's no question about it. It has two tails, and that's not necessarily unusual for a comet, but there are a lot of unusual things about this comet. I'll be out there looking in about another half hour or so. How bright would you judge it to be?
 
 [03:18:34] Caller 29:  
 Well, I tell you what, I looked at Mars, and it's not as bright as Mars, but I tell you what, the diameter is wider than Mars. Now, what am I looking at? I got a—I got 12-by-80, 12-by-80 Celestron binoculars.
@@ -2250,7 +2250,7 @@ And it's really refined, and the diameter is fascinating. I looked at everything
 Oh, there's no question. Well, you're looking at the coma, the outgassing, and
 
 [03:19:04] Caller 29:  
-well, no, no, sir, and I can excuse me.
+Well, no, no, sir, and I can excuse me.
 
 [03:19:07] Art Bell:  
 Hold it, hold it. That is the outgassing that you're seeing. The what's called the coma, and it's about a million miles, or maybe even two million miles in diameter. That's big, and that's what you're seeing.

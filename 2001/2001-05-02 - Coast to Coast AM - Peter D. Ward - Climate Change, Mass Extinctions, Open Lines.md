@@ -1547,7 +1547,7 @@ Yes,
 I know. And to simply throw that out along with solar is so short-sighted,
 
 [02:16:32] Art Bell:  
-perhaps fatally short-sighted, I would say. Timothy in Battle Creek asks, "I want to understand here. From my physical sciences professor in college, he suggested that if we were truly in a global warming trend, that we would get colder before we get warmer. Please explain."
+Perhaps fatally short-sighted, I would say. Timothy in Battle Creek asks, "I want to understand here. From my physical sciences professor in college, he suggested that if we were truly in a global warming trend, that we would get colder before we get warmer. Please explain."
 
 [02:16:56] Peter D. Ward:  
 Well, it's a great point, and earlier in one of these segments, we tried to show how that indeed might happen. I think what his professor was talking about is the fact that global warming causes there to be more water in the atmosphere, and it creates more snow in the northern hemispheres. So you get more snowpack, which can create itself a cooler aspect. Once you build more ice, more sun reflects back in space. It's called albedo, and the temperature drops. We had a time, looks like about 700 million years ago, when the entire Earth froze. This is called Snowball Earth.
@@ -1574,7 +1574,7 @@ And Gaians believe that the Earth is a superorganism. It was in many respects pr
 Really,
 
 [02:18:05] Peter D. Ward:  
-carbon dioxide, the greenhouse warmer, suddenly the lack of it cooled the planet, and we froze. And we only got out of it because of volcanic exhalation of CO2 back into the atmosphere. This was a very scary moment in Earth history. It's only about a two or three year old theory, but is now there's so much evidence for it that it's pretty much accepted.
+Carbon dioxide, the greenhouse warmer, suddenly the lack of it cooled the planet, and we froze. And we only got out of it because of volcanic exhalation of CO2 back into the atmosphere. This was a very scary moment in Earth history. It's only about a two or three year old theory, but is now there's so much evidence for it that it's pretty much accepted.
 
 [02:18:26] Art Bell:  
 That's incredible. So we became nothing but an ice ball.
@@ -1604,7 +1604,7 @@ I'm calling from North Carolina.
 Okay,
 
 [02:19:22] Caller 6:  
-and I had a question. This was about the agricultural part, and it was just talking about the so-called terminating seed or the suicide genes. If anybody was familiar with that, yes, we talked about that. That's a really
+And I had a question. This was about the agricultural part, and it was just talking about the so-called terminating seed or the suicide genes. If anybody was familiar with that, yes, we talked about that. That's a really
 
 [02:19:42] Peter D. Ward:  
 great problem and something for us to be worried about. And for the listeners who aren't familiar with it, it is a genetically engineered gene that can make render seeds incapable of germinating after a certain amount of time. Because when you build these genetic seeds, obviously it's a super breed, and what happens is that it goes out in the field? You can justly take the seeds and not buy it anymore. So let's engineer into the seed then an ability that self-destructs it after a year or two years. Art is not as you understand these things.
@@ -1631,7 +1631,7 @@ Yes. Thank you.
 Uh huh. You're very welcome, and you're saying that that really could that really could occur. It could get loose that way. It
 
 [02:20:58] Peter D. Ward:  
-evolutionists are finding that genes do jump, and they jump not only between closely allied species, but in some cases, big jumps take place. And we know this happens in bacteria. That across entire kingdoms, a gene can jump from one organism to another. A gene is simply a piece of DNA.
+Evolutionists are finding that genes do jump, and they jump not only between closely allied species, but in some cases, big jumps take place. And we know this happens in bacteria. That across entire kingdoms, a gene can jump from one organism to another. A gene is simply a piece of DNA.
 
 [02:21:17] Art Bell:  
 Right.
@@ -1643,7 +1643,7 @@ And let's face it; these organisms don't care whose DNA
 it is. But they assure us this can't happen. There was I forget maybe it was wheat or some crop, and I saw a news report about it, and it said even though the scientists assured everybody that it couldn't affect anything else, it was killing butterflies or something or another,
 
 [02:21:35] Peter D. Ward:  
-correct. Monarch butterflies are being killed off by this. The Union of Concerned Scientists has been waging a war against this agricultural practice for years, quite unsuccessfully. Because there's huge money for these genetic crops,
+Correct. Monarch butterflies are being killed off by this. The Union of Concerned Scientists has been waging a war against this agricultural practice for years, quite unsuccessfully. Because there's huge money for these genetic crops,
 
 [02:21:50] Art Bell:  
 so they're just going to proceed with it.
@@ -1832,10 +1832,10 @@ But my genetics friends say that no, it's not. It's not going to happen. Actuall
 Oh, I know,
 
 [02:38:55] Peter D. Ward:  
-and it's an amazing thing. It's wonderful, but there will always be various identified groups. So we're not going to turn into the same image of each other. Now I love living in America because we have the diversity, and just when I go to Japan, I get a little claustrophobic because
+And it's an amazing thing. It's wonderful, but there will always be various identified groups. So we're not going to turn into the same image of each other. Now I love living in America because we have the diversity, and just when I go to Japan, I get a little claustrophobic because
 
 [02:39:12] Art Bell:  
-yeah,
+Yeah,
 
 [02:39:13] Peter D. Ward:  
 everybody's the same hair color.
@@ -1874,7 +1874,7 @@ And so that is the unfortunate prognosis for where you are.
 Wind, well,
 
 [02:41:58] Peter D. Ward:  
-lots of wind,
+Lots of wind,
 
 [02:41:59] Art Bell:  
 yeah, more wind. That's what we're getting-lots and lots of wind.
@@ -1919,7 +1919,7 @@ Oh boy!
 Because my classmate was Davy Johnston. I mean, the man who died was went to graduate school with me at Washington. We were really good friends, so we flew up over there and threw a flower out of the plane. And you know, living here, that's such a threat. If Rainier goes, the city of Tacoma can just kiss it goodbye, and we're going to see death just in an extraordinary fashion here,
 
 [02:43:56] Caller 9:  
-mind-boggling devastation.
+Mind-boggling devastation.
 
 [02:43:58] Peter D. Ward:  
 Completely, and it's the lahars, as you know, that pose the greatest threat.
@@ -2084,7 +2084,7 @@ Professor, I always ask all of my guests at this juncture. I have one more hour 
 Well, let's try a half hour and see how I feel. I'm getting sleepy. I worked damn hard yesterday, lecturing two lectures at UCLA. But
 
 [02:52:52] Art Bell:  
-yeah, and then you had to fly. You had to fly from LA, and all right, we'll go for another thirty and see how you're doing. All right?
+Yeah, and then you had to fly. You had to fly from LA, and all right, we'll go for another thirty and see how you're doing. All right?
 
 [02:52:58] Peter D. Ward:  
 Sounds great.

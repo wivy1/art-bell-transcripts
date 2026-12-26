@@ -925,7 +925,7 @@ Mm.
 And what you hear was this leaking air coming out of the poodle. We rushed it to the vet, and the vet said, "Well, you know, I don't think there's much I can do for it. I'll stay up with the animal this tonight, but I don't think it's going to live beyond 24 hours." And I went home, and I was a little crestfallen and quite perturbed and angry. And I said, "I'm not going to let that happen." So I sat down, got real quiet, got into a meditative state, and just put my hands out so that they were perhaps 2 feet apart, and I just said, I just said, "I will that that dog's etheric body, for want of a better term, or astral body, or its energy would show up," and I could feel this energy pouring out of my hands that got really hot, and it lasted maybe 10 minutes, and then it turned off. And I said, "Well, that's that." The next morning, we called up at nine o'clock, and the vet said—I said, "How's the dog?" And the vet said, "Well, you know, the dog's fine." He said, "If I didn't see it, I wouldn't have believed it. Ten minutes after ten, that hole sealed up right in front of my eyes," and that was a time I was doing
 
 [01:33:42] Art Bell:  
-wow
+Wow
 
 [01:33:42] Alan Mesher:  
 that meditation. So I said, "Wow, there's really something to this. Maybe I can do something."
@@ -940,7 +940,7 @@ I think that's fairly accurate, but I don't think it's completely accurate becau
 In the healer. That's exactly right. That's what it says.
 
 [01:34:58] Alan Mesher:  
-and that and that and that's not true. That healing actually is a combination. The kind of healing I do, anyway, is a combination of the ability to channel a very high level of power into the energy field and body of the client, but it also necessitates knowing what is going on inside the energy field of the client, where the blockages are, what they're about, and how best to go about working with that client so that those blockages come to the surface and can get discharged. My healing is not passive. The client has to participate. It's not just laying there or sitting there and receiving a flow of energy, because the work that I do goes very deep into the psyche of the client and brings up.
+And that and that and that's not true. That healing actually is a combination. The kind of healing I do, anyway, is a combination of the ability to channel a very high level of power into the energy field and body of the client, but it also necessitates knowing what is going on inside the energy field of the client, where the blockages are, what they're about, and how best to go about working with that client so that those blockages come to the surface and can get discharged. My healing is not passive. The client has to participate. It's not just laying there or sitting there and receiving a flow of energy, because the work that I do goes very deep into the psyche of the client and brings up.
 
 [01:35:43] Art Bell:  
 Well, out of curiosity, how did you get the dog to cooperate?
@@ -1090,7 +1090,7 @@ Sure.
 Mm-hmm. You know these statistics, I'm sure, with regard to the use of placebos in correction of psychological problems, even some physical problems. These statistics are amazing. If people think they're getting medication,
 
 [01:44:00] Alan Mesher:  
-right,
+Right,
 
 [01:44:01] Art Bell:  
 and they believe that medication will cure their problem, more times than not, it does. Which means that an awful lot of problems we have, physical and mental, are all mental, right? Wouldn't that be a fair conclusion?
@@ -1117,25 +1117,25 @@ That's right.
 Well, Art, let me ask you this: If people, when I'm working on them, find themselves getting either incredibly relaxed, more relaxed than they can believe, because they've been stressed out for years, and they get incredibly relaxed in five minutes,
 
 [01:44:50] Art Bell:  
-yes,
+Yes,
 
 [01:44:51] Alan Mesher:  
 or they start burning up, feeling like their bodies are on fire,
 
 [01:44:56] Art Bell:  
-yes,
+Yes,
 
 [01:44:56] Alan Mesher:  
 or they start getting very cold,
 
 [01:44:59] Art Bell:  
-yes,
+Yes,
 
 [01:44:59] Alan Mesher:  
 or they go hot and cold, or they shake,
 
 [01:45:01] Art Bell:  
-yes,
+Yes,
 
 [01:45:01] Alan Mesher:  
 and their whole bodies are vibrating, or all of a sudden something breaks inside them and they start sobbing and screaming and releasing all this heartbreak,
@@ -1222,7 +1222,7 @@ Well, first, let me give you my experience of it, because when I'm working with 
 All right, forget sex for a second. Then,
 
 [01:54:05] Alan Mesher:  
-then it's appropriate. But if you have someone who's not open but wants to attack you, you can't do that.
+Then it's appropriate. But if you have someone who's not open but wants to attack you, you can't do that.
 
 [01:54:09] Art Bell:  
 All right. Well, then that leaves leaves you open for a whopper of a question.
@@ -1246,7 +1246,7 @@ Possibly, but I would never try. I have never tried. It's certainly possible bec
 Well, Alan, if you were if you were sitting strapped in a chair,
 
 [01:54:53] Alan Mesher:  
-yes,
+Yes,
 
 [01:54:54] Art Bell:  
 with a bunch of thugs who had broken into your house and they were torturing your family, my guess is you'd give it a try.

@@ -50,7 +50,7 @@ I don't really feel old.
 Well, I admit, do you look old?
 
 [00:23:22] Art Bell:  
-John, I'm not either. I'm still there's more kid in me than I would want to admit. it's just thinking about that many years ago we did the interview. Anyway, we need to begin at the beginning, and I know you've told the story a gazillion times to a gazillion people, but there are a gazillion people here now, and so why are you called? This good way to begin. Why are you called Captain Crunch?
+John, I'm not either. I'm still there's more kid in me than I would want to admit. It's just thinking about that many years ago we did the interview. Anyway, we need to begin at the beginning, and I know you've told the story a gazillion times to a gazillion people, but there are a gazillion people here now, and so why are you called? This good way to begin. Why are you called Captain Crunch?
 
 [00:23:48] John Draper:  
 Well, Captain Crunch, of course, came from the Captain Crunch cereal, and back in those days, there was a toy whistle that came in the Captain Crunch cereal box.
@@ -323,7 +323,7 @@ Times. What What do you mean, we, Santa?
 Oh, me and quite a few other friends that were hacking the system at the time.
 
 [00:32:54] Art Bell:  
-Now I understand there was a way that this is something I can remember from the last interview. you told me that you could sort of have some mass hackers party line. In other words, you guys could find some empty-was it trunk or what? How did you do that?
+Now I understand there was a way that this is something I can remember from the last interview. You told me that you could sort of have some mass hackers party line. In other words, you guys could find some empty-was it trunk or what? How did you do that?
 
 [00:33:12] John Draper:  
 Okay, there existed a phone line in Vancouver, Canada, called the 2111 conference. To get into it, you could either use a Captain Crunch whistle and dial 604-555-1212, and then whistle it off, and then dial with the whistle, and then one, one, one, and he would drop into that conference. That was the favorite conference to the blind phone thief kids who can whistle that with their mouths because they have perfect pitch.
@@ -452,7 +452,7 @@ And he's a you're like out in the middle of nowhere, huh?
 I am at a private campground at the moment, up on Mount Tamalpais in the West.
 
 [00:37:44] Art Bell:  
-Uh huh. and that is that is sort of your temporary home, I take it.
+Uh huh. And that is that is sort of your temporary home, I take it.
 
 [00:37:50] John Draper:  
 It's one of many places that I usually wind
@@ -1094,7 +1094,7 @@ Yeah. So you were living in the Bay Area, right, Samson?
 Yeah, down in the Milpitas area, actually.
 
 [00:59:14] Art Bell:  
-Uh huh. and so they finally, I guess, got a warrant for your grand jury indictment or what?
+Uh huh. And so they finally, I guess, got a warrant for your grand jury indictment or what?
 
 [00:59:19] John Draper:  
 Yeah. So in May 1972, I was picked up just as I was leaving home from the college.
@@ -2497,7 +2497,7 @@ So that's the other edge of the sword. So what can you do about it?
 Well, if you were the guy in charge, captain in charge, what would you do? I mean, on the one side, the public screaming at you, things are blowing up. On the other, you're trying not to step on their privacy. So it is an interesting perspective from one who hacked. What would you do?
 
 [01:53:47] Caller 9:  
-That is a very good question. I know it takes an awful lot of thought on that one. what would I do? Yeah,
+That is a very good question. I know it takes an awful lot of thought on that one. What would I do? Yeah,
 
 [01:53:57] Art Bell:  
 I mean, you were total anti-establishment in every way, and yet even you have got to realize that we're facing people who want to kill us.
@@ -3028,7 +3028,7 @@ That's it. All right, thank you, Linda. Okay,
 Bye, bye.
 
 [02:07:44] Art Bell:  
-Take care. There's a 602 area code operator. that's amazing. She says there's more that's going on now, Captain.
+Take care. There's a 602 area code operator. That's amazing. She says there's more that's going on now, Captain.
 
 [02:07:53] John Draper:  
 Well, what can I
@@ -3043,7 +3043,7 @@ I mean, it's so easy technically to stop that boxes from working.
 The phone company needs you, Captain.
 
 [02:08:14] John Draper:  
-Yeah. and I'm appalled to find that some of these techniques people are using still work.
+Yeah. And I'm appalled to find that some of these techniques people are using still work.
 
 [02:08:21] Art Bell:  
 I'm appalled too, and that they do. I mean, you could save them millions of dollars. Now the phone company can contact you through your website, right? Oh yeah. Well, I can assure you there are people on high listening right now. So the captain is without job, right?
@@ -3243,7 +3243,7 @@ Be rude to somebody.
 Understood.
 
 [02:13:56] John Draper:  
-So I had somebody else call back the number, a social engineer, tell this party that that we called that we were the White Plains tandem switching office, that we were having some translation problems into that number. What number had we reached? and the man said you reached the White House. What? And it turns out to have been the CIA crisis line into the White House, a number that the CIA uses
+So I had somebody else call back the number, a social engineer, tell this party that that we called that we were the White Plains tandem switching office, that we were having some translation problems into that number. What number had we reached? And the man said you reached the White House. What? And it turns out to have been the CIA crisis line into the White House, a number that the CIA uses
 
 [02:14:26] Art Bell:  
 To
@@ -3389,7 +3389,7 @@ Well, I really I want to thank you for hanging in there so long.
 [02:19:43] John Draper:  
 Yeah. Okay.
 
-Ah, great. No problem. Don't worry. back earlier before the break, you asked me a question about reading files off of a person's hard disk from a machine.
+Ah, great. No problem. Don't worry. Back earlier before the break, you asked me a question about reading files off of a person's hard disk from a machine.
 
 [02:19:56] Art Bell:  
 Yeah.
@@ -3559,7 +3559,7 @@ Yeah. Hey, Seven. Let's get together in Cisco sometime and we'll talk it over co
 No problem.
 
 [02:27:47] Art Bell:  
-All right. peace, peace, gentlemen, peace. Okay. All right. Take care, Seven. Thank you. Bye. the famous or infamous-I'm not sure which-Seven. East of the Rockies, you're on the air with Captain Crunch. Hello.
+All right. Peace, peace, gentlemen, peace. Okay. All right. Take care, Seven. Thank you. Bye. The famous or infamous-I'm not sure which-Seven. East of the Rockies, you're on the air with Captain Crunch. Hello.
 
 [02:28:01] Caller 23:  
 Hello, Mr. Bell. Hi. Yes. I had a couple questions for Mr. Crunch.
@@ -4162,7 +4162,7 @@ I remember reading about you when I was young. I'm from Youngstown, Ohio.
 Okay.
 
 [02:45:31] Caller 29:  
-Hey. Fantastic. Hey. My own philosophy with this new anti-terrorism bill is I'm like that guy that gangster boss Goodfellas. I won't even have a phone or computer in my house. that's what I think about it. What's your take on that?
+Hey. Fantastic. Hey. My own philosophy with this new anti-terrorism bill is I'm like that guy that gangster boss Goodfellas. I won't even have a phone or computer in my house. That's what I think about it. What's your take on that?
 
 [02:45:49] John Draper:  
 Well, I don't think I'd go that far.

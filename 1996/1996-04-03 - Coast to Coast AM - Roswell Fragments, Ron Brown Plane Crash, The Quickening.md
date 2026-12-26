@@ -2420,7 +2420,7 @@ I was the guy with the first audiobook sign there at the book signing.
 Yes, sir.
 
 [02:44:59] Caller 30 (Bill):  
-Yes, sir. Hey, I wanted to talk to you a little bit about that California incident down there. Okay, it's just a crying shame with the attention that it's getting. you know, this boil has been coming up to a head for a long time down there, and unfortunately, I think that a officer or officers that were involved were just building up and relieving some of the steam that's actually building up on everybody down there as a whole.
+Yes, sir. Hey, I wanted to talk to you a little bit about that California incident down there. Okay, it's just a crying shame with the attention that it's getting. You know, this boil has been coming up to a head for a long time down there, and unfortunately, I think that a officer or officers that were involved were just building up and relieving some of the steam that's actually building up on everybody down there as a whole.
 
 [02:45:27] Art Bell:  
 Well, I would like to know how many times CNN has showed that particular the end part of that chase.

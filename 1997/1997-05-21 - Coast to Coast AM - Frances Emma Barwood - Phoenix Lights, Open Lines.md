@@ -1853,7 +1853,7 @@ Well, even if she lied about the affair, I mean, that's still they're charging h
 Well,
 
 [02:09:48] Caller 16 (John):  
-otherwise they could charge her for, you know, lying to an officer.
+Otherwise they could charge her for, you know, lying to an officer.
 
 [02:09:52] Art Bell:  
 Ah, well, but from what I'm hearing, they may be able to do that.
@@ -1997,7 +1997,7 @@ Well, the thing is, young people, I think, are. I know when I was young.
 I find I find that unimaginable. I mean,
 
 [02:16:25] Caller 18:  
-but it's the problem is that's what that's what it is, man. And it led me down a bad road because I thought that kind of stuff was cool, and man, I became an addict because I thought that kind of stuff was cool. And I have dealt with that for years because I thought that kind of thing was
+But it's the problem is that's what that's what it is, man. And it led me down a bad road because I thought that kind of stuff was cool, and man, I became an addict because I thought that kind of stuff was cool. And I have dealt with that for years because I thought that kind of thing was
 
 [02:16:48] Art Bell:  
 cool,
@@ -2030,7 +2030,7 @@ It was, it was the bottom of the line all the way around.
 Yeah.
 
 [02:17:16] Art Bell:  
-nothing chic about it. So I'm sorry that occurred to you, but I just and I guess maybe maybe I'm showing my age. I don't know. I can't imagine that that sells. How does somebody with tracks up their arm, emaciated, sitting down in a corner, droopy eyes, at the edge of death, literally, depending on the next dosage level, how does that appeal in terms of selling clothing? I, I, I just I don't buy it. Wild card line, you're on the air. Hi.
+Nothing chic about it. So I'm sorry that occurred to you, but I just and I guess maybe maybe I'm showing my age. I don't know. I can't imagine that that sells. How does somebody with tracks up their arm, emaciated, sitting down in a corner, droopy eyes, at the edge of death, literally, depending on the next dosage level, how does that appeal in terms of selling clothing? I, I, I just I don't buy it. Wild card line, you're on the air. Hi.
 
 [02:18:07] Caller 19 (Ellen):  
 Hi. I'm calling from Birmingham. My name is Ellen.
@@ -2060,7 +2060,7 @@ No, no, no, no. This is you've got them mixed up. There is another incident that
 Okay, because I clued in late. So
 
 [02:18:51] Art Bell:  
-yeah, yeah.
+Yeah, yeah.
 
 [02:18:52] Caller 19 (Ellen):  
 Okay, but I was going to say they were just they warned people because on they said it would be occurring again this weekend. So
@@ -2198,7 +2198,7 @@ Well, let me give you the Belmont, then.
 You're going to give us the Belmont. And
 
 [02:25:02] Caller 21 (Carl):  
-you're going to bet on this one now, right?
+You're going to bet on this one now, right?
 
 [02:25:03] Art Bell:  
 What kind of odds are we talking about here?
@@ -2312,7 +2312,7 @@ Well, actually, they ordered her not to come within a hundred, hundred feet or y
 Right. But
 
 [02:29:17] Art Bell:  
-you know, there there was a problem.
+You know, there there was a problem.
 
 [02:29:18] Caller 22:  
 And she goes ahead and picks him up and drives him over to her house.
@@ -2654,7 +2654,7 @@ I thought I thought John was going to try and get me because I, you know, I had 
 Yes,
 
 [02:45:27] Art Bell:  
-but it was entirely reasonable and a lot of fun.
+But it was entirely reasonable and a lot of fun.
 
 [02:45:31] Caller 26 (Don):  
 Well, John's John's a pretty good guy, but he gets a little carried away sometimes with some of his shows. I was the one that called in and mentioned that article that appeared in the Nashville paper Sunday about talk radio.
@@ -2746,7 +2746,7 @@ I have it on tape.
 Well, just as you were coming on the air, which was one o'clock our time this morning, one of the local TV stations was showing this, and I had you on the radio, and I had to turn you down for a little. I had never seen this movie, and I was fascinated by it. And of course, this is not the first movie ever made about time travel, but I noticed it was made back in 1980, and a very, very well-made motion picture: Kirk Douglas, Martin Sheen, Charles Durning, some major characters, and really, really well made. And I'm sure you remember the premise,
 
 [02:49:57] Art Bell:  
-of course. And I will have Terence McKenna on tomorrow night. We're going to be talking about the nature of time. You don't want to miss that one. Okay. All right.
+Of course. And I will have Terence McKenna on tomorrow night. We're going to be talking about the nature of time. You don't want to miss that one. Okay. All right.
 
 [02:50:05] Caller 26 (Don):  
 Enjoy the show, Art.

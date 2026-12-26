@@ -1150,7 +1150,7 @@ Well, they
 I would not call you.
 
 [01:21:59] Art Bell:  
-All right, thank you. Look, if you were so scared or paranoid that the feds would close in on you if you made a phone call to a talk station, then why'd you call? That's a crock. The FBI does not go hunt people down who have opinions. The FBI and the BATF may go take a look at somebody who makes a threat. You can't threaten somebody's life. You cannot call for insurrection. They might get interested in that. but you know, to imagine that the FBI closes in on anybody with a divergent opinion is ridiculous, absolutely ridiculous. It has not come to that. Big Brother is not in charge now. The thought police are not the ones calling the shots. No matter what you may think, it ain't so. America is still, by and large, a free country. The First Amendment is certainly alive and well. Listen to the debate going on in the media, not just here, everywhere. How often do you hear about the Feds closing in on somebody because they made a call to some talk show? That's on the face of it, ludicrous and untrue, and it's a product of the building paranoia that's out there, and it is building, and it is headed toward a climactic, dynamic ending. I'm afraid.
+All right, thank you. Look, if you were so scared or paranoid that the feds would close in on you if you made a phone call to a talk station, then why'd you call? That's a crock. The FBI does not go hunt people down who have opinions. The FBI and the BATF may go take a look at somebody who makes a threat. You can't threaten somebody's life. You cannot call for insurrection. They might get interested in that. But you know, to imagine that the FBI closes in on anybody with a divergent opinion is ridiculous, absolutely ridiculous. It has not come to that. Big Brother is not in charge now. The thought police are not the ones calling the shots. No matter what you may think, it ain't so. America is still, by and large, a free country. The First Amendment is certainly alive and well. Listen to the debate going on in the media, not just here, everywhere. How often do you hear about the Feds closing in on somebody because they made a call to some talk show? That's on the face of it, ludicrous and untrue, and it's a product of the building paranoia that's out there, and it is building, and it is headed toward a climactic, dynamic ending. I'm afraid.
 
 [01:24:17] Art Bell:  
 It's open line talk radio. Good morning, everybody. Whatever's on your mind is fair game. Bob Dole is quit. He's going to run for the presidency full time. A lot of people almost excited. Chupacabra news. The Freemen. I guess the Freemen have been the main topic all night. Trying to figure out how to get them out of there without violence. If you have any ideas about that, you're welcome to chime in on that or anything else.
@@ -1633,7 +1633,7 @@ Yeah. The guy who was saying. The guy who was saying that gun control means what
 I don't understand. Is this guy? How old was he when he? Or, I just can't. I am totally, totally in appalled the way that some of the people. out there think, and I'm just hoping that there's not a whole lot of them. And just wanted to tell you that the guy is probably an idiot.
 
 [01:45:17] Art Bell:  
-All right. Well, thank you very much for the call. He was confused, just confused. He somehow seems to be confusing the concept of gun ownership, the constitutional right to bear arms, with the right to use them illegally. I don't know how you get that confused, but he had it so. Now, with regard to the chipmunkara, it is an animal that was first apparently detected in Puerto Rico. then South America, Central America, Mexico, where it presently is causing havoc, it attacks its victims, leaves two marks on their neck, and withdraws all the blood of its victim. It seems to favor sheep. It's killed many, but also chickens, other animals, and now some humans. Reports have begun to come in of chupacabras in the U.S., California, Arizona, Texas, the border states. So whatever it is, it's moving fast. That's all we know right now. that's chupacabra. Where is it from? We don't know. Why is it here? We don't know. What's going to come of it? We don't know. But we're keeping track of it here, east of the Rockies. You're on the air. Hello.
+All right. Well, thank you very much for the call. He was confused, just confused. He somehow seems to be confusing the concept of gun ownership, the constitutional right to bear arms, with the right to use them illegally. I don't know how you get that confused, but he had it so. Now, with regard to the chipmunkara, it is an animal that was first apparently detected in Puerto Rico. then South America, Central America, Mexico, where it presently is causing havoc, it attacks its victims, leaves two marks on their neck, and withdraws all the blood of its victim. It seems to favor sheep. It's killed many, but also chickens, other animals, and now some humans. Reports have begun to come in of chupacabras in the U.S., California, Arizona, Texas, the border states. So whatever it is, it's moving fast. That's all we know right now. That's chupacabra. Where is it from? We don't know. Why is it here? We don't know. What's going to come of it? We don't know. But we're keeping track of it here, east of the Rockies. You're on the air. Hello.
 
 [01:46:51] Caller 15 (Shane):  
 Hi, Art. Hello.
@@ -1756,7 +1756,7 @@ Well, you raise a very good point.
 All right. Well, thanks a lot, Art.
 
 [01:53:00] Art Bell:  
-Thank you, sir. You raise a very good point. It is true that words count, and if people are given the mistaken impression that this is some sort of pure democracy, which it is not, then eventually, as the caller points out, it'll bring the problems that would be attendant with a real democracy, which basically is sort of anarchistic. and if you think we're in the process of voting largess to ourselves now, try and imagine what would occur in a pure democracy. On the first time caller line, you're on the air.
+Thank you, sir. You raise a very good point. It is true that words count, and if people are given the mistaken impression that this is some sort of pure democracy, which it is not, then eventually, as the caller points out, it'll bring the problems that would be attendant with a real democracy, which basically is sort of anarchistic. And if you think we're in the process of voting largess to ourselves now, try and imagine what would occur in a pure democracy. On the first time caller line, you're on the air.
 
 [01:53:55] Caller 31:  
 Hi, Art. I really enjoy your show.
@@ -2032,7 +2032,7 @@ If if I really wanted to be really stinky about it, what I could have done for t
 Well, you could try,
 
 [02:07:24] Caller 35 (Gary):  
-and you can do that against their accounts payable. And yes, it is law under the common law, which is still law in this land, whether the statutory courts want to want to recognize it or not. You can write checks against those liens. It is lawful because you bring them into your venue, and if they refuse to answer, then there's a default judgment that's filed.
+And you can do that against their accounts payable. And yes, it is law under the common law, which is still law in this land, whether the statutory courts want to want to recognize it or not. You can write checks against those liens. It is lawful because you bring them into your venue, and if they refuse to answer, then there's a default judgment that's filed.
 
 [02:07:48] Art Bell:  
 Yeah, well, until the money actually appears in the account, if you write a check against it, baby, that's a bounce check.
@@ -2050,7 +2050,7 @@ they didn't answer, and they wrote checks against their accounts receivable. Yes
 Yeah,
 
 [02:08:13] Caller 35 (Gary):  
-that's what I argue. The part about the Federal Reserve, I know what the story is on that.
+That's what I argue. The part about the Federal Reserve, I know what the story is on that.
 
 [02:08:17] Art Bell:  
 Right,
@@ -2203,7 +2203,7 @@ But there there is an end to it somewhere. Sure.
 I sure hope so. And about that fellow that called from Seattle,
 
 [02:15:42] Art Bell:  
-yes,
+Yes,
 
 [02:15:42] Caller 37 (Carolyn):  
 I wonder. I can understand. He does sound very frightened, but I wonder if he could get a recording and at least supply that to some people who might be able to help him out. And number two, I want to know if he's checked for any tracks out there. And let's see. I'm going to make a couple more comments and then I'll hang up.
@@ -2404,7 +2404,7 @@ Hoagland and Mr. Mitchell.
 Yes,
 
 [02:24:34] Caller 39 (John):  
-we had an electrical storm here. I'm calling from Murfreesboro, Tennessee.
+We had an electrical storm here. I'm calling from Murfreesboro, Tennessee.
 
 [02:24:37] Art Bell:  
 Yes, sir. Right.
@@ -2449,19 +2449,19 @@ Correct.
 And I think that Bill Clinton's got a lot of indefensible positions as commander in chief with a lot of the things that he's done, and I don't see why the Republicans aren't attacking him on that front. I think he's
 
 [02:26:22] Art Bell:  
-well. They will, they will, and Bill Clinton has turned our forces and control over to the UN, mistakenly so. In fact, admittedly mistakenly so, too many times. And I think Bob Dole would be a—I'd be a hell of a lot more secure with Bob Dole as commander in chief, than Bill Clinton, any day of the week.
+Well. They will, they will, and Bill Clinton has turned our forces and control over to the UN, mistakenly so. In fact, admittedly mistakenly so, too many times. And I think Bob Dole would be a—I'd be a hell of a lot more secure with Bob Dole as commander in chief, than Bill Clinton, any day of the week.
 
 [02:26:49] Caller 39 (John):  
 I heard a news report that when Bill Clinton went over to Bosnia for his series of photo ops,
 
 [02:26:55] Art Bell:  
-yes,
+Yes,
 
 [02:26:56] Caller 39 (John):  
 that there was one time where he was going to go up on the podium in front of several hundred U.S. troops there, and the order came down for them to remove their ammunition from their weapons,
 
 [02:27:09] Art Bell:  
-right
+Right
 
 [02:27:09] Caller 39 (John):  
 before the president went up on stage.
@@ -2506,7 +2506,7 @@ Yeah, I was just because you've always said that, and so I want to see how good 
 the Chupa Cargo yeah Cargo
 
 [02:29:44] Caller 40:  
-yeah I wanted to say to you that gee, there's a lot of other creatures out there too. For example, the gee, I can't even think now. I got on the phone, the jackalope. You heard about the jackalope, Art Bell? Hello, Art Bell.
+Yeah I wanted to say to you that gee, there's a lot of other creatures out there too. For example, the gee, I can't even think now. I got on the phone, the jackalope. You heard about the jackalope, Art Bell? Hello, Art Bell.
 
 [02:30:07] Art Bell:  
 Your party has hung up.
@@ -2827,7 +2827,7 @@ And to their children.
 Yes.
 
 [02:44:49] Caller 45 (Carla):  
-And all the things of being from Oklahoma City and the bombing. Some of the stories were that the FBI and ATF and there was one man on that top floor in the building, and the whole seventh floor was cleared out before the bomb went off. and the American people are paranoid. Yes, but there are there are many reasons and evidence of. Oh
+And all the things of being from Oklahoma City and the bombing. Some of the stories were that the FBI and ATF and there was one man on that top floor in the building, and the whole seventh floor was cleared out before the bomb went off. And the American people are paranoid. Yes, but there are there are many reasons and evidence of. Oh
 
 [02:45:14] Art Bell:  
 Look, look, yeah. Nobody, thank you. Nobody is saying that we should take our eyes off the federal government. I'd be the last one to say that. We have to keep our eyes on them. It's our job, and not all they have done is correct by a long shot. But it can go too far. The paranoia can easily, and in fact, is and has gone too far, and it's overdone. Not everybody has their phone tapped. Not everybody has to fear the federal agents coming to their door. Not everybody has to fear saying the wrong thing on a talk show and having the guys in the suits show up. It doesn't work that way. And that's what that caller was saying. He was just gone way too far. Now, does our government mix itself up in things it ought not be mixed up in? Carry sting operations too far? Even at times itself do things that are not legal?

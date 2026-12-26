@@ -308,7 +308,7 @@ Okay, we know there are pyramids in Egypt.
 Yes,
 
 [00:23:07] Art Bell:  
-we know now, or we're beginning to know, and I don't know if a lot of my audience is aware of this or not. But there have been now found pyramids submerged off the coast of Japan.
+We know now, or we're beginning to know, and I don't know if a lot of my audience is aware of this or not. But there have been now found pyramids submerged off the coast of Japan.
 
 [00:23:22] Wendy Lockwood:  
 Yes, there there are a lot of pyramids. Lemuria also created pyramids after the style of Atlantis. Atlantis was the leader, was was the chief nation in the world, and Lemuria followed, and then then we find, of course, we find lesser pyramids all all around the world, but the great ones, like the Pyramid of the Sun, the Great Pyramid in Egypt, the Great Pyramid on Unal, those are the ones that cover the great under subterranean worlds where the great Atlanteans live. The Halls of Amenti are beneath the Egyptian pyramid. It's the gateways to the Halls of Amenti, and my guru went there. Both of my gurus went there, and they went into the secret chambers of the pyramid. They saw the machines that built the pyramid. They saw the archives. They saw both of them were instrumental in returning the emerald tablets of Thoth the Atlantean to the Great Pyramid, which was beneath the pyramid in the Halls of Amenti, and it sends rays up through the apex of the pyramid, through the great diamond that's in the apex, and around the world to help purify man and help help us to evolve. And that's what that process is for. And I have a copy of the emerald tablets of Thoth the Atlantean, and it gives the history of the Great Pyramid, how he went there originally. Egypt was called the land of Khem, K-H-E-M, and they were barbarians. And he, when he fled sinking Atlantis, he and some of his followers went there on a cigar spaceship. They landed, and of course they frightened the barbarians terribly. But the barbarians were very threatening to them. He raised them up to a very high civilization. He buried the great spaceship beneath the Sphinx. It's there. I've been in astral projection and seen it.
@@ -368,7 +368,7 @@ If Atlantis was here, along with Lemuria, and there was a great war, and they we
 No, it's this is the last you might say, Ragnarok or Armageddon. This is the last one. We're in the last. We only have about 2,000 years left in material existence of Earth. This is the last Armageddon, and it's a purification we're going to go through. And all those forces that we call the serpent race or the serpent in the garden-they're all part. They're they're the same thing. All of those forces that cause the fall of humanity from a high civilization to barbarian will be removed from Earth and sealed on a far side of the cosmos, no longer to pull us down and create ignorance and sickness and death and aging and the whole thing. All of that will be removed,
 
 [00:28:14] Art Bell:  
-and we become pure spirit beings.
+And we become pure spirit beings.
 
 [00:28:18] Wendy Lockwood:  
 Well, yes, you want to call them that. We just, we won't be—
@@ -416,7 +416,7 @@ Or is that the wrong word for it?
 No, there's more being. There are more. There's more population of humanoids that live underground that live on the surface of the Earth. The Earth is honeycombed with great caverns and underground highways, and these caverns and underground highways are full of cities and they're teeming with life. And I guarantee you, 100%, you will learn this soon. I guarantee a lot of the things I'm saying. I don't build. I don't build my teachings on anything but what I've proven is truth. No theory with me. Little scary, but
 
 [00:31:02] Art Bell:  
-how do you? Okay, no, interesting. How do you? How do you present it to me, in such an assured fashion? How do you know? How do you know so surely what you're saying?
+How do you? Okay, no, interesting. How do you? How do you present it to me, in such an assured fashion? How do you know? How do you know so surely what you're saying?
 
 [00:31:13] Wendy Lockwood:  
 From my own experiences, for one thing. I believe, from many of the people I've met in my entire life, I think that I've had some of the most unusual experiences of anyone. If I ever had time, I'd write my life history, but I just don't have time. I'm too busy writing, trying to help the world to be a better place. But I base it upon my own experiences, and I teach other people how to prove it through their similar experiences. I teach them the methods how to do it, so they can prove it to themselves. I always tell my students, don't believe anything I say unless you intuitively know, or unless you prove it to yourself through the methods I give you, I don't. I don't try. I don't believe in mythology. I believe in truth, and that's my standard.
@@ -689,7 +689,7 @@ Pregnant? Pregnant for nine years?
 Nine years,
 
 [00:50:33] Caller 3 (Barbara):  
-nine years. God, I've been pregnant. I don't even.
+Nine years. God, I've been pregnant. I don't even.
 
 [00:50:35] Art Bell:  
 No wonder they're extinct.
@@ -815,7 +815,7 @@ But time is coming to a standstill soon.
 Okay. And then, in regards to Atlantis,
 
 [00:56:03] Wendy Lockwood:  
-yeah.
+Yeah.
 
 [00:56:03] Caller 4 (Mickey):  
 My understanding has always been that if you look at the world and you place it on a map, you can see where each country fits in with the other country. Right.

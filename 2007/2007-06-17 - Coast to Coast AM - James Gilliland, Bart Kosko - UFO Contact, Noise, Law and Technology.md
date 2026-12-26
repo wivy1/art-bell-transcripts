@@ -236,7 +236,7 @@ Hey, considering all the amazing work you've been doing, and also, too, congratu
 She's something else. Believe me, she's something else. I, you know, I don't want to sound like a, you know, a proud, beaming daddy, but I am, and she is the most aware. Ah, she actually stayed awake almost eight hours today, and that's ridiculous. I mean, she was born May 30, and if ever, I'll tell you, James, if ever there was an old soul,
 
 [00:27:33] James Gilliland:  
-mm-hmm.
+Mm-hmm.
 
 [00:27:34] Art Bell:  
 She's it. And anyway, back to these encounters. How many actual face to face kind of encounters have you had?

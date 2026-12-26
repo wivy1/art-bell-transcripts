@@ -1134,7 +1134,7 @@ we got hundreds of terrorists already here.
 Yeah,
 
 [01:45:45] Jack Anderson:  
-the FBI keeps a reasonably good account of them.
+The FBI keeps a reasonably good account of them.
 
 [01:45:49] Art Bell:  
 They seem to do their best.
@@ -1215,7 +1215,7 @@ Sure.
 Don't,
 
 [01:49:06] Art Bell:  
-but they vote for him.
+But they vote for him.
 
 [01:49:07] Jack Anderson:  
 But they vote for him because they're turned off on politics. This the danger. They are turned off, and because they're turned off, they don't turn out. And because they don't turn out, the political leaders cannot count on them to vote on election day, and so they go to the special interests where they're supported, and that further alienates the people, and it's a vicious circle. It's getting worse and worse, and we're in trouble. We're in serious trouble, and we ought to try. I hope you'll use your influence in this coming election year to try to get the American people to accept their responsibility as the owners of the government. The government belongs to we, the people, and we're going to lose it.
@@ -1386,7 +1386,7 @@ Oh no, they think I'm an arch-Republican.
 Yep,
 
 [01:59:33] Jack Anderson:  
-and the Republican leadership on Capitol Hill — they think I'm a Democrat.
+And the Republican leadership on Capitol Hill — they think I'm a Democrat.
 
 [01:59:41] Art Bell:  
 I'm sure that's true. Hold it right there, Jack. Jack Anderson is my guest, and we'll be back right after the news and whatever follows that. I'm Art Bell.

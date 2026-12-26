@@ -1419,7 +1419,7 @@ Very good, Art.
 All right,
 
 [01:29:00] Caller 18 (Mike):  
-thanks a lot.
+Thanks a lot.
 
 [01:29:01] Art Bell:  
 Thank you. And by the way, my book, my book is going to be physically available to be shipped again. This coming Tuesday, next Tuesday. I heard from my publisher today, and the second printing, the first batch of the second printing, finally is going to be here on Tuesday. So I suppose if you want an autographed copy, this is still the first edition, the second printing of the first edition. If you want an autographed copy of The Quickening before the second edition is gone, you could call now, anticipating they will be physically shipping your book out Tuesday. The number to call, are you ready? Is 1-800-864-7991. That's 1-800-864-7991. It is called The Quickening. And if you if you call an order between now and Monday, it will ship out on Tuesday morning. Name of that tune, East of the Rockies. You're on the air. Hi,
@@ -1458,7 +1458,7 @@ I understand
 flood radio going on and a lot of information you need to pick up, but
 
 [01:31:01] Art Bell:  
-well, actually, we're on KKXL 1440 on the dial in Grand Forks.
+Well, actually, we're on KKXL 1440 on the dial in Grand Forks.
 
 [01:31:06] Caller 19:  
 Oh, we are.
@@ -1482,7 +1482,7 @@ And so I would appreciate actually knowing that because I know that
 Let me let me switch over there. KX. Well, I don't want to turn my radio on. So
 
 [01:31:19] Art Bell:  
-no, go ahead. I'm giving you special dispensation to turn your radio on because KKXL, of course, was they had to abandon ship there. It'd be about 1440 on the dial.
+No, go ahead. I'm giving you special dispensation to turn your radio on because KKXL, of course, was they had to abandon ship there. It'd be about 1440 on the dial.
 
 [01:31:31] Caller 19:  
 Okay, I'm at 1440 now. Let me turn it up real quick here.
@@ -1644,13 +1644,13 @@ Yeah, well, yeah, Philadelphia Eagles, but or whatever. Well, anyway, that's I t
 Yes,
 
 [01:37:29] Caller 21 (Ken):  
-he lives out there in Oakdale, New York, out in Suffolk County.
+He lives out there in Oakdale, New York, out in Suffolk County.
 
 [01:37:33] Art Bell:  
 Yes,
 
 [01:37:33] Caller 21 (Ken):  
-he hears you on a station out in Ohio.
+He hears you on a station out in Ohio.
 
 [01:37:35] Art Bell:  
 Right.
@@ -1668,7 +1668,7 @@ I hope so, because we had a lot of you know people, my friends on the CB and ham
 Oh, I know it. I'm getting a million email messages and faxes asking when the hell are you going to be in New York City? What's the matter with these people?
 
 [01:38:38] Caller 21 (Ken):  
-can you hold me over?
+Can you hold me over?
 
 [01:38:39] Art Bell:  
 Yes, I could.
@@ -1701,7 +1701,7 @@ I just want to share you some of my findings, if I may. Okay, first of all, I di
 Oh yes, on reverse speech. Yes,
 
 [01:45:08] Caller 21 (Ken):  
-and I did for about six months, and some other people did as almost for as much as about a year, and I could tell you as a fact we thoroughly tested every everything every conceivable test, and I could verify beyond a shadow of a doubt that everything that David John Oates is saying is true, everything that he says it's it's a thorough test.
+And I did for about six months, and some other people did as almost for as much as about a year, and I could tell you as a fact we thoroughly tested every everything every conceivable test, and I could verify beyond a shadow of a doubt that everything that David John Oates is saying is true, everything that he says it's it's a thorough test.
 
 [01:45:34] Art Bell:  
 I know, I know, I believe you.
@@ -1728,7 +1728,7 @@ Oh yes.
 As and you could talk to her and you and you could verify this. There's a website that has a war crimes tribunal. That's by the war crimes tribunal, and believe it or not, the war crimes tribunal has indicted and convicted in absentia. I won't mention the names, but there were many key players in the Gulf War syndrome in the in the Gulf War that have wilfully knew about experimentation biological
 
 [01:47:08] Art Bell:  
-biological and otherwise. Sir, I couldn't agree with you more. There is going to be a reckoning. Make no mistake about it. There is going to be a reckoning. We have not been told the truth about what our troops were exposed to in that war. One can imagine many scenarios. that the injections they were given have caused what we now know to be the Gulf War syndrome, that there was a biological release by Saddam, that when we blew up Khmesea and other locations, that these things were released. You can even imagine they were in the warheads of Scud missiles that exploded over Saudi Arabia. You can imagine all kinds of things, but what you what seems hard for me to imagine is that none of it is true, and it will be years, no doubt, before we are told what really occurred. Are they covering it up? Do they know about it, and are they covering it up? That part I don't know. Is it real? You're damn right, it's real. Art. If the woman on 20/20 actually has a part of her donor's soul, does that make her a Siamese twin that is joined at the heart and lungs? I don't know. I don't know. That one's a real puzzle. Have you made contact with Mrs. Grissom? No. You know what? I called Mrs. Grissom and left a message on her answering machine, and this very kind lady, who is a cousin of the Mrs. Grissom that I was trying to locate, called back and said, " No, I'm her cousin," and left a message on my machine. So we are continuing to pursue the. I don't want to say real Mrs. Grissom because they both are, but Gus Grissom's widow. Art last night on one of the tabloid news shows, they had the mayor of Phoenix, Arizona, on the air. Guess what? She was talking about the recent UFOs over the city. She apparently has asked the government for an explanation and for protection, but has received no answer or action from the government except a denial from the nearby airbase that the objects did not come from there. I guess that would be a confirmation, and they had no explanation whatsoever for the phenomena. Wow, well that's certainly a change from they were flares, eh? What? And from Richard in Atlanta. Art, I'm at work. Can't make a long distance call to you. Yes, you can. I've got an eight hundred line. Now maybe you can't take time off work, but anyway, I need. I had a few thoughts about the heart lung transplant and wondered if your listeners had any feedback. First, what would be the results of mixing human and animal organs and/or blood? Oh my! You're right. You're right, Richard. Good Lord! If what 20/20 said was right last night, then oh, you're right, Richard. Aren't we transplanting parts of cows and things like that into humans, or trying to? There's a big problem with rejection, but they will inevitably cure that. And if a woman in her fifties has, as the result of a heart-lung transplant, adopted the cravings of a teenager who donated them, then is it not reasonable to conclude that organs harvested-I hate that word-from an animal would have a similar effect on a human being? East of the Rockies, you're on the air. Hi.
+Biological and otherwise. Sir, I couldn't agree with you more. There is going to be a reckoning. Make no mistake about it. There is going to be a reckoning. We have not been told the truth about what our troops were exposed to in that war. One can imagine many scenarios. that the injections they were given have caused what we now know to be the Gulf War syndrome, that there was a biological release by Saddam, that when we blew up Khmesea and other locations, that these things were released. You can even imagine they were in the warheads of Scud missiles that exploded over Saudi Arabia. You can imagine all kinds of things, but what you what seems hard for me to imagine is that none of it is true, and it will be years, no doubt, before we are told what really occurred. Are they covering it up? Do they know about it, and are they covering it up? That part I don't know. Is it real? You're damn right, it's real. Art. If the woman on 20/20 actually has a part of her donor's soul, does that make her a Siamese twin that is joined at the heart and lungs? I don't know. I don't know. That one's a real puzzle. Have you made contact with Mrs. Grissom? No. You know what? I called Mrs. Grissom and left a message on her answering machine, and this very kind lady, who is a cousin of the Mrs. Grissom that I was trying to locate, called back and said, " No, I'm her cousin," and left a message on my machine. So we are continuing to pursue the. I don't want to say real Mrs. Grissom because they both are, but Gus Grissom's widow. Art last night on one of the tabloid news shows, they had the mayor of Phoenix, Arizona, on the air. Guess what? She was talking about the recent UFOs over the city. She apparently has asked the government for an explanation and for protection, but has received no answer or action from the government except a denial from the nearby airbase that the objects did not come from there. I guess that would be a confirmation, and they had no explanation whatsoever for the phenomena. Wow, well that's certainly a change from they were flares, eh? What? And from Richard in Atlanta. Art, I'm at work. Can't make a long distance call to you. Yes, you can. I've got an eight hundred line. Now maybe you can't take time off work, but anyway, I need. I had a few thoughts about the heart lung transplant and wondered if your listeners had any feedback. First, what would be the results of mixing human and animal organs and/or blood? Oh my! You're right. You're right, Richard. Good Lord! If what 20/20 said was right last night, then oh, you're right, Richard. Aren't we transplanting parts of cows and things like that into humans, or trying to? There's a big problem with rejection, but they will inevitably cure that. And if a woman in her fifties has, as the result of a heart-lung transplant, adopted the cravings of a teenager who donated them, then is it not reasonable to conclude that organs harvested-I hate that word-from an animal would have a similar effect on a human being? East of the Rockies, you're on the air. Hi.
 
 [01:51:24] Caller 22 (Doug):  
 Good morning, Art. How you doing?
@@ -1827,7 +1827,7 @@ And how long have you been a fisherman?
 I've been a fisherman about seven, eight years,
 
 [01:55:01] Art Bell:  
-and when did the problem begin to develop?
+And when did the problem begin to develop?
 
 [01:55:03] Caller 23 (Lee):  
 About two years ago. That's when everything started breaking loose here. But the red tide-that's something else I could straighten out too, because the red tide coming here about three or four years ago, and it hasn't come back. The only problem we've gotten out with this little microbe talking

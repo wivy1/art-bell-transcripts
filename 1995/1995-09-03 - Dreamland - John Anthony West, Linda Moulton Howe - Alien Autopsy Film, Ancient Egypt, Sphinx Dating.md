@@ -278,7 +278,7 @@ I follow Gordon Michael Scallion.
 Right,
 
 [00:35:54] Art Bell:  
-And very closely. He's been on the program many times, and he receives many of the same sorts of criticisms. however, his predictions are eerily correct. And well,
+And very closely. He's been on the program many times, and he receives many of the same sorts of criticisms. However, his predictions are eerily correct. And well,
 
 [00:36:09] John Anthony West:  
 Some of them.

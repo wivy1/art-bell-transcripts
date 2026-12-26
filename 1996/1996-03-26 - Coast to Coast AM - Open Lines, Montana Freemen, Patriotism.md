@@ -171,7 +171,7 @@ No, I'm kidding with you. I-I don't think so. It is ostensibly a scientific expe
 Me either. I was just curious because I didn't hear anything about it prior to it, and all of a sudden it's on the news. It's like somebody just thought it up and did it.
 
 [00:28:50] Art Bell:  
-There you are. All right, sir. Thank you. That takes me back to what I said a little earlier. I think politically, I have. I'm kind of balanced. In other words, I am and always have been, despite what some would allege. I've been an ecologist. I believe in watching our ecology. We live here. This is our Earth. you don't have to be a rocket scientist to understand that we should not foul the same place we live in. On the other hand, we shouldn't go nuts and worship the Earth either. So somewhere between worshiping the Earth and its resources, and squandering them, and strip mining, and doing things to Earth that hurt it, somewhere in the middle there, there is a balance, and that's where I am. I'm not anti-ecology, nor am I crazily pro-ecology. I'm just, I'm kind of in the middle, and I think that's where more people than not really are. And because I call myself a conservative, and I am conservative, certainly economically, not blind to other issues, and the ecology is one of those. I'm watching carefully, and I hope you are too. Wildcard line, you're on the air.
+There you are. All right, sir. Thank you. That takes me back to what I said a little earlier. I think politically, I have. I'm kind of balanced. In other words, I am and always have been, despite what some would allege. I've been an ecologist. I believe in watching our ecology. We live here. This is our Earth. You don't have to be a rocket scientist to understand that we should not foul the same place we live in. On the other hand, we shouldn't go nuts and worship the Earth either. So somewhere between worshiping the Earth and its resources, and squandering them, and strip mining, and doing things to Earth that hurt it, somewhere in the middle there, there is a balance, and that's where I am. I'm not anti-ecology, nor am I crazily pro-ecology. I'm just, I'm kind of in the middle, and I think that's where more people than not really are. And because I call myself a conservative, and I am conservative, certainly economically, not blind to other issues, and the ecology is one of those. I'm watching carefully, and I hope you are too. Wildcard line, you're on the air.
 
 [00:30:09] Caller 4 (Bill):  
 Hello, Art.
@@ -893,7 +893,7 @@ Well, when I said wonderful, I meant from our informational point of view. I see
 What you're getting at.
 
 [01:13:58] Art Bell:  
-Yeah. what exactly is your take on what they're doing?
+Yeah. What exactly is your take on what they're doing?
 
 [01:14:04] Caller 13:  
 Well, I really don't know what they're doing. I don't know if they know what they're doing. He, he, you know, he got he got in with some of the wrong people, and I think that he. he had an identity crisis, and he got mixed up with a bunch of people that he shouldn't have. I don't know what he's what he plans on, you know, starting a revolution or whatnot, or what he's got going on in his thick little skull. And I'm not too happy about anything that's going on up there.
@@ -1199,7 +1199,7 @@ And tax law has changed over the years, hasn't it?
 By the few in power. Yes.
 
 [01:35:59] Art Bell:  
-Yeah. well, we are the guys who pick the people in power.
+Yeah. Well, we are the guys who pick the people in power.
 
 [01:36:04] Caller 18 (Wayne):  
 No, not really. If we were people to pick, no,
@@ -1448,7 +1448,7 @@ You don't think there's any possibility that they provoked any of this?
 No, sir, I don't. I really don't.
 
 [01:47:08] Caller 19:  
-Huh. now some of the things, one of the things that let me go through here, and one of the biggest things, as they were never told what the charges were during this whole thing today. First, they were told that they were it was for issuing fake money. Then later, the government changed it to a bad check, and so which is two completely different charges. So today, these people were not charged.
+Huh. Now some of the things, one of the things that let me go through here, and one of the biggest things, as they were never told what the charges were during this whole thing today. First, they were told that they were it was for issuing fake money. Then later, the government changed it to a bad check, and so which is two completely different charges. So today, these people were not charged.
 
 [01:47:33] Art Bell:  
 Well, yes, they were not charged, but the reason is that the proceeding was halted.
@@ -1556,7 +1556,7 @@ Yeah, exactly. No, and never, never, ever dreaming that this thing would get thi
 Why do you think it has?
 
 [01:53:33] Caller 20 (Murph):  
-Just like anything, how does anything get out of control? One thing leads to another. Yep. it's but but at this point, it has grown into, I believe, a volatile situation. There was a piece in a paper the other day. they had someone in Indiana, in the Midwest, somewhere, who was a licensed arms dealer, had received an order from these gentlemen For the list was was unbelievable. Hundreds and hundreds of thousands. Well, it was it was $1.4 million worth of arms and armament. And of course, the guy did not fill the order because the money was no good. But he did report it. He was he was an honest arms dealer, and didn't want to lose his license or anything. So he first thing he did was report it. But the list was was incredible. They had it in the paper, and I wish I had it in front of me because it had you know tens of thousands of rounds of ammunition and anti.
+Just like anything, how does anything get out of control? One thing leads to another. Yep. it's but but at this point, it has grown into, I believe, a volatile situation. There was a piece in a paper the other day. They had someone in Indiana, in the Midwest, somewhere, who was a licensed arms dealer, had received an order from these gentlemen For the list was was unbelievable. Hundreds and hundreds of thousands. Well, it was it was $1.4 million worth of arms and armament. And of course, the guy did not fill the order because the money was no good. But he did report it. He was he was an honest arms dealer, and didn't want to lose his license or anything. So he first thing he did was report it. But the list was was incredible. They had it in the paper, and I wish I had it in front of me because it had you know tens of thousands of rounds of ammunition and anti.
 
 [01:54:33] Art Bell:  
 Okay, well the word is out they are very heavily armed.
@@ -2025,7 +2025,7 @@ We
 Are not.
 
 [02:15:01] Caller 25 (Jim):  
-We will make our own money. We will, you know, we will do what we want. you know, there's there's nobody that that they answer to. Okay. Other than themselves.
+We will make our own money. We will, you know, we will do what we want. You know, there's there's nobody that that they answer to. Okay. Other than themselves.
 
 [02:15:13] Caller 24 (Bob):  
 Let's take your case there. They make their own money. Correct.

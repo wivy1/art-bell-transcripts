@@ -2018,13 +2018,13 @@ Now, wait a wait a moment. Wait a moment. Viruses are viruses. That includes the
 That may be. That
 
 [01:58:16] Art Bell:  
-well, no, that is.
+Well, no, that is.
 
 [01:58:17] Caller 5:  
 You have to test it yourself, or
 
 [01:58:19] Art Bell:  
-well, if if I'm not, but sir, if I'm not, sir, if I'm not getting sick now, staying home, and I start taking colloidal silver and I don't get sick, what the hell have I proven?
+Well, if if I'm not, but sir, if I'm not, sir, if I'm not getting sick now, staying home, and I start taking colloidal silver and I don't get sick, what the hell have I proven?
 
 [01:58:29] Caller 5:  
 All right, all right, think about it. Say you got a say you got a bunch of dead bodies floating in the river.
@@ -2036,7 +2036,7 @@ I give up.
 Anybody drinks from that river? Yeah,
 
 [01:58:38] Art Bell:  
-let's go on. Let's go on to your next question.
+Let's go on. Let's go on to your next question.
 
 [01:58:40] Caller 5:  
 All right, I have a comment about induct. You know, you realize the properties of a capacitor and inductor in parallel at resonance frequency. That back and forth motion that keeps that would theoretically keep on going forever,
@@ -2174,7 +2174,7 @@ Well, it's going to if the Earth suddenly changes like that, it's going to bring
 Yes,
 
 [02:07:26] Wayne Green:  
-and you know that is going to sweep the world. And of course, if you've read some of the books on history, you'll find that virtually every ancient civilization has a record of huge floods. So it's happened before. Apparently, the last one was ten thousand five hundred years ago, and that seems to be kind of the magic number.
+And you know that is going to sweep the world. And of course, if you've read some of the books on history, you'll find that virtually every ancient civilization has a record of huge floods. So it's happened before. Apparently, the last one was ten thousand five hundred years ago, and that seems to be kind of the magic number.
 
 [02:07:50] Art Bell:  
 Yeah, well, actually, eleven thousand five hundred.
@@ -2234,13 +2234,13 @@ Right. Right. Well, in 2012, I'll be 90 years old, and so I'll be very intereste
 Well, the reason I wrote the book I wrote is because I began to talk about this years ago, and people would tell me, “You're full of it. The only reason that you're thinking these things is because of the of the mass media. You know, the mass media. We're hearing more about it.” Bull. The fact is, if you read this book, my book, or probably others on the subject,
 
 [02:10:16] Wayne Green:  
-right,
+Right,
 
 [02:10:16] Art Bell:  
 you'll find that as you just suggested, with the stats you talked about,
 
 [02:10:20] Wayne Green:  
-sure,
+Sure,
 
 [02:10:21] Art Bell:  
 it's the truth.
@@ -2279,7 +2279,7 @@ Oh, Wayne,
 I do not worship. But
 
 [02:11:44] Art Bell:  
-all right, I'm going to have Bob back on. I've got to do it. But Bob, Bob, call me or something. We'll get you on first-time caller line. You're on the air with Wayne Green. Hello, where? Hi. Where are you?
+All right, I'm going to have Bob back on. I've got to do it. But Bob, Bob, call me or something. We'll get you on first-time caller line. You're on the air with Wayne Green. Hello, where? Hi. Where are you?
 
 [02:11:56] Caller 4 (Joy):  
 Enterprise, Oregon.
@@ -2405,7 +2405,7 @@ Do you want napalm?
 No,
 
 [02:15:36] Art Bell:  
-no.
+No.
 
 [02:15:37] Wayne Green:  
 But you know, where does gun control stop? They don't seem to. Well, we have any any any problems with automatic weapons.
@@ -2672,7 +2672,7 @@ Well, we're pretty we're pretty ornery up here.
 I know,
 
 [02:24:40] Wayne Green:  
-and part of the state constitution says that one one of the one of the one of the sections of the of the constitution says that if you see things are wrong, it is your duty as a citizen to do something about it.
+And part of the state constitution says that one one of the one of the one of the sections of the of the constitution says that if you see things are wrong, it is your duty as a citizen to do something about it.
 
 [02:24:54] Art Bell:  
 Mm-hmm. And so, what's happening there in New Hampshire? Got a big secession movement going on? Do you?
@@ -2741,7 +2741,7 @@ Well, start asking.
 Ask my questions, then talk about my time travel, and just throw that out and
 
 [02:26:16] Art Bell:  
-okay. Don't tell us what you want to do; just do it.
+Okay. Don't tell us what you want to do; just do it.
 
 [02:26:19] Caller 6 (Richard):  
 Okay, um, there was an article in the paper here about how our weapons scientists have come up with a smaller and cheaper way of detonating a hydrogen bomb, and have been petitioning the White House to test such devices. And I was wondering what Mr. Green thought of that, and if he thought if there isn't some technologies that we should not be exploring, and also if he has any ideas.
@@ -2840,7 +2840,7 @@ But anyway, we've gone through a whole lot of things. In fact, when you when you
 Rhino,
 
 [02:30:39] Caller 7 (Will):  
-whatever.
+Whatever.
 
 [02:30:41] Art Bell:  
 Huh.

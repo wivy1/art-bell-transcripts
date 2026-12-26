@@ -31,7 +31,7 @@ And a lot of people look on my desert and they say, "What a desolate, no man's, 
 Especially early in the morning.
 
 [00:02:03] Art Bell:  
-Oh yes, sir. Listen, I want to start taking calls in just a second here. That's exactly what we're going to do. Attention, audience. But first, this may seem silly, and we've had a lot of fun with it, but there's a little possibility. You know, I've had these people calling my show and sending me faxes, Ken, who claims to be immortal. Yeah, immortal. in our human future, or presently, is there even a remote possibility, Ken, of in essence immortality? Could, in other words, there seem to be exceptions to almost everything. There are even prostitutes in Africa that don't get AIDS. Yeah. So, could there be an exception?
+Oh yes, sir. Listen, I want to start taking calls in just a second here. That's exactly what we're going to do. Attention, audience. But first, this may seem silly, and we've had a lot of fun with it, but there's a little possibility. You know, I've had these people calling my show and sending me faxes, Ken, who claims to be immortal. Yeah, immortal. In our human future, or presently, is there even a remote possibility, Ken, of in essence immortality? Could, in other words, there seem to be exceptions to almost everything. There are even prostitutes in Africa that don't get AIDS. Yeah. So, could there be an exception?
 
 [00:02:55] Ken Goddard:  
 Well, there seems to be triggering mechanisms, genetics, that that essentially affect the aging process, that stop our cells from repairing.
@@ -106,7 +106,7 @@ Okay. I've got. They gave me a mailing address here. If people wanted to make a 
 Sure. We would have to direct the money actually to the Fish and Wildlife Foundation in Washington D.C. If you sent it to the Department of Interior, would go there and would would get to us eventually. We just can't take it directly.
 
 [00:07:22] Art Bell:  
-Oh, in that case, I can't give out. Somebody from your agency sent me an address in Eagle Point, Oregon. and I guess I guess maybe that is not not the right one, huh?
+Oh, in that case, I can't give out. Somebody from your agency sent me an address in Eagle Point, Oregon. And I guess I guess maybe that is not not the right one, huh?
 
 [00:07:35] Ken Goddard:  
 No, we the only people we could take the money from would be the Fish and Wildlife Foundation in Washington.
@@ -564,7 +564,7 @@ Hi, I'm a little nervous. I've never called into a show. Oh, don't.
 I'm very easy to talk. You can ask anything you wish.
 
 [00:26:56] Caller 8 (Lynn):  
-Okay. I got to give you a little background first. the early eighties, I was a street person in Phoenix, and since then I've kind of changed my life around. I'm doing very well, living here in Omaha. And during the time that I was in Phoenix, I did plasma donation. And at one point during this time, the people around the place asked us if anyone was willing to take an injection for $40, and they said it was sponsored by the United States government.
+Okay. I got to give you a little background first. The early eighties, I was a street person in Phoenix, and since then I've kind of changed my life around. I'm doing very well, living here in Omaha. And during the time that I was in Phoenix, I did plasma donation. And at one point during this time, the people around the place asked us if anyone was willing to take an injection for $40, and they said it was sponsored by the United States government.
 
 [00:27:34] Art Bell:  
 Of what?

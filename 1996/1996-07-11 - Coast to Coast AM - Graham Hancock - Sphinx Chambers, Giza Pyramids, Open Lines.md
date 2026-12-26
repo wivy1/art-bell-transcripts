@@ -197,7 +197,7 @@ I believe that that information could change the entire world, and I believe it 
 Well, I'm not sure what that says about our present state of social affairs. But Graham, you mentioned hints. Are there any hints about when these things should be found. I mean, is there any text, any anything that tells us the timeline when these things should be found?
 
 [00:31:42] Graham Hancock:  
-There is a curious suggestion of this, which is locked deeply into the entire ancient Egyptian system of knowledge, and this is connected to the changing patterns of the stars and the great cycle of the constellation of Orion, which, like all the stars in the sky, changes its positions over a 26,000 year cycle. And the effect of this change in position is to cause its altitude above the horizon to continuously rise for 13,000 years, then to fall for 13,000 years, then to rise again for 13,000 years. and if we go back to the beginning of that cycle, we find ourselves in the period when these monuments, when this incredible site was originally conceived, which I'm absolutely adamantly certain is the epoch of ten thousand five hundred BC. And it is now a simple astronomical fact that we're at the end of the current cycle. We're at the highest altitude, whereas at that time the stars were at the lowest altitude. We were then at the first time of Orion Osiris, and we are now at the last time. What would be in astronomical terms, literally the last of days. And there is a strong indication in that material that this is the time, the time we live in now. Of course, you're speaking in terms of vast expanses of thousands of years, and you would have to say, give or take 100 or 200 years, but it is our time. This appears to be the time that this was intended to happen. And when I look around the world and see the state and the mess that we are in, it frankly seems to me that this is indeed the time when we desperately need a vision from the past, something that will shake us up and help us to understand that we must absolutely must find a new direction in life as a species if we are not to completely blow it, completely waste and destroy the opportunity we've been given. And that's why I'm so concerned about the projects that are taking place at Giza. I'm concerned with the secrecy surrounding these projects, and I'm concerned that that object could actually be removed from those chambers, and it could be taken away without the rest of us knowing anything about it whatsoever.
+There is a curious suggestion of this, which is locked deeply into the entire ancient Egyptian system of knowledge, and this is connected to the changing patterns of the stars and the great cycle of the constellation of Orion, which, like all the stars in the sky, changes its positions over a 26,000 year cycle. And the effect of this change in position is to cause its altitude above the horizon to continuously rise for 13,000 years, then to fall for 13,000 years, then to rise again for 13,000 years. And if we go back to the beginning of that cycle, we find ourselves in the period when these monuments, when this incredible site was originally conceived, which I'm absolutely adamantly certain is the epoch of ten thousand five hundred BC. And it is now a simple astronomical fact that we're at the end of the current cycle. We're at the highest altitude, whereas at that time the stars were at the lowest altitude. We were then at the first time of Orion Osiris, and we are now at the last time. What would be in astronomical terms, literally the last of days. And there is a strong indication in that material that this is the time, the time we live in now. Of course, you're speaking in terms of vast expanses of thousands of years, and you would have to say, give or take 100 or 200 years, but it is our time. This appears to be the time that this was intended to happen. And when I look around the world and see the state and the mess that we are in, it frankly seems to me that this is indeed the time when we desperately need a vision from the past, something that will shake us up and help us to understand that we must absolutely must find a new direction in life as a species if we are not to completely blow it, completely waste and destroy the opportunity we've been given. And that's why I'm so concerned about the projects that are taking place at Giza. I'm concerned with the secrecy surrounding these projects, and I'm concerned that that object could actually be removed from those chambers, and it could be taken away without the rest of us knowing anything about it whatsoever.
 
 [00:33:54] Art Bell:  
 Now, I don't know a lot about the pyramids, but I remember all the old movies, Graham, about the pyramids and sand shifting and walls and rocks coming down. Is it not possible that if they go blundering in in the wrong way, Graham, there could be destruction?
@@ -1498,7 +1498,7 @@ Yes, yes. I've heard a lot of good things, but again, you know, take all the sil
 Well, you know, death is just nature's way of telling you to slow down. That's not what I called for. I wanted to get in while Graham was there,
 
 [02:25:46] Art Bell:  
-but you didn't.
+But you didn't.
 
 [02:25:47] Caller 24 (Kansas Corn-servative):  
 I know.
@@ -1531,7 +1531,7 @@ No.
 Well,
 
 [02:29:10] Art Bell:  
-but I mean you can send me the money if you want. But
+But I mean you can send me the money if you want. But
 
 [02:29:15] Caller 24 (Kansas Corn-servative):  
 Hey, what I originally called in for while Graham was there, I know we don't quote the Bible on, uh, your show, but we can paraphrase it.
@@ -1540,7 +1540,7 @@ Hey, what I originally called in for while Graham was there, I know we don't quo
 You can talk about it. Yes, you can.
 
 [02:29:23] Caller 24 (Kansas Corn-servative):  
-There's a passage, I believe it's in Isaiah, that's rather interesting. It says, depending upon what translation you read, it says there is a pillar and a monument, or some of the others say an altar, to God Almighty in the center of and at the border of Egypt. Now, most people assume they're talking about a pillar on one border and a monument over in the center someplace. But interestingly enough, there's upper and lower Egypt, and the Great Pyramid of Giza sits right at the boundary between upper and lower Egypt. it also sits smack dab in the middle of both of them. So I think they're talking about one thing.
+There's a passage, I believe it's in Isaiah, that's rather interesting. It says, depending upon what translation you read, it says there is a pillar and a monument, or some of the others say an altar, to God Almighty in the center of and at the border of Egypt. Now, most people assume they're talking about a pillar on one border and a monument over in the center someplace. But interestingly enough, there's upper and lower Egypt, and the Great Pyramid of Giza sits right at the boundary between upper and lower Egypt. It also sits smack dab in the middle of both of them. So I think they're talking about one thing.
 
 [02:30:10] Art Bell:  
 One of the things that struck me during that whole interview was his belief in reincarnation, followed by his statement with regard to the way he feels about the Sphinx and the whole Giza area of the pyramids, that it is in effect an alarm clock for mankind, that we are meant to be at about this time to learn the knowledge that is within, but that when we do, it will reveal to us that we've been doing it all the wrong way.
@@ -2029,7 +2029,7 @@ Well, according to somebody who called in C-SPAN yesterday, who was on the scene
 Okay, that that'd be a big problem. I mean,
 
 [02:57:02] Caller 30:  
-if that is true, I would say that should be taken into consideration.
+If that is true, I would say that should be taken into consideration.
 
 [02:57:06] Art Bell:  
 You bet it. You betcha. I look, this is not a president that I favor, nor is the challenger somebody that I favor. But I quite agree. You don't go to a rally where the president is and start shouting the F word. If that occurred, that's a problem. I don't care who the president is.
@@ -2277,7 +2277,7 @@ All righty.
 All right. Thank you very much. Have a good morning, and glad to have you along. That's Florida, WFTL in Fort Lauderdale, Miami.
 
 [03:07:20] Art Bell:  
-east of the Rockies. You're on the air. Hi.
+East of the Rockies. You're on the air. Hi.
 
 [03:07:23] Caller 34:  
 Oh my goodness, how are you?

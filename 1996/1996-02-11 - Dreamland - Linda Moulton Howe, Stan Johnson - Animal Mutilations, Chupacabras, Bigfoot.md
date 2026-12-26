@@ -1268,7 +1268,7 @@ Oh, I'm.
 It it would not have any relationship that we understand to where we are now in the third.
 
 [00:56:28] Caller 7:  
-Exactly, or really four dimensions, including time. it'd be like a two-dimensional creature trying to comprehend a three-dimensional creature, which is totally impossible. I mean, it's not perceivable to the human mind. I mean, well, the three-dimensional being. And another thing, what he's describing is hyperspace traveling. You know, from like at such far distances, in you know such little amount of time, vortices and such.
+Exactly, or really four dimensions, including time. It'd be like a two-dimensional creature trying to comprehend a three-dimensional creature, which is totally impossible. I mean, it's not perceivable to the human mind. I mean, well, the three-dimensional being. And another thing, what he's describing is hyperspace traveling. You know, from like at such far distances, in you know such little amount of time, vortices and such.
 
 [00:56:54] Art Bell:  
 Yes.

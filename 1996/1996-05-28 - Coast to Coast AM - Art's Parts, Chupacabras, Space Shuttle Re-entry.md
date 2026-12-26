@@ -241,7 +241,7 @@ All right. Well, when some negotiators went in, namely Bo Gritz, he came out ver
 When you say against your will, I think it's more through they're being more intimidated to stay in, more than physically held in. I think I read where O'Grady said that at one point my ex-wife said that she thought maybe she ought to come out, and then she was immediately surrounded by several, all and a few the others, and reminding her of the oath she. Of the oath and stuff like that. Yeah. And I think I think when they're saying they're in there against their will, I believe it's through more through intimidation than than actually being physically forced to stay in there.
 
 [00:32:54] Art Bell:  
-Okay. Well, the late news is the FBI has generators on the premises. They're all hooked up. they're ready to cut off power, which will cut off running water and a lot of other things, satellite and the rest of it. Do you think? I mean, what's your view? You're closer to this than I am. Is this going to end peacefully? Do you think? Are they going to finally come out if the FBI waits long enough, or is it going to end violently?
+Okay. Well, the late news is the FBI has generators on the premises. They're all hooked up. They're ready to cut off power, which will cut off running water and a lot of other things, satellite and the rest of it. Do you think? I mean, what's your view? You're closer to this than I am. Is this going to end peacefully? Do you think? Are they going to finally come out if the FBI waits long enough, or is it going to end violently?
 
 [00:33:21] Caller 3 (Steve):  
 Okay, first on the generators. From what I understand, they did cut the power today.
@@ -586,7 +586,7 @@ Called the chupacabra.
 Okay.
 
 [00:47:06] Art Bell:  
-And then we began to get reports. We've been reporting on this for months. Then we started to get reports from South America. Then Central America. then California, Texas, Arizona, Oregon. This thing is beginning to kill now here. All we ever had of this whatever in the hell it is were drawings, things that people would draw from eyewitness reports, that sort of thing. Then finally, I guess it was last week. Somebody sent me what is purported to be, he says, a picture of a chupacabra. It is about the ugliest, most evil thing you've ever seen in your whole life.
+And then we began to get reports. We've been reporting on this for months. Then we started to get reports from South America. Then Central America. Then California, Texas, Arizona, Oregon. This thing is beginning to kill now here. All we ever had of this whatever in the hell it is were drawings, things that people would draw from eyewitness reports, that sort of thing. Then finally, I guess it was last week. Somebody sent me what is purported to be, he says, a picture of a chupacabra. It is about the ugliest, most evil thing you've ever seen in your whole life.
 
 [00:47:48] Caller 9:  
 Have they determined what kind of animal it is descended from? Is it?
@@ -867,7 +867,7 @@ Okay. Where are you?
 I'm calling you from Honolulu, Hawaii. Listening to you on WOAI out of Texas.
 
 [00:59:57] Art Bell:  
-Wow. Wow. that's quite a shot.
+Wow. Wow. That's quite a shot.
 
 [01:00:02] Caller 16:  
 Well, I can't get you till ten o'clock here, and that'll be in about another thirty-six minutes.
@@ -1020,7 +1020,7 @@ Are you really
 Around the campfire? We're going to talk about it.
 
 [01:11:00] Art Bell:  
-Uh huh. Well, I wouldn't do that. You're braver than I am. Thank you. I do. I'm always afraid that. In fact, when sometimes I scare myself. You know, when we talk about these things on the Scare myself. We've had. I. I do a traditional every year at Halloween. We do nothing but. And when I talk about ghosts, we do it seriously. We don't let people joke around. We do serious ghost shows, and they have been so serious some years that they've scared the hell out of me. Hi, Art. I usually listen to KSTP or WOAI for the first hour. Now this. Bear in mind, this is coming from a place called Eagle, Nebraska. I get 3WE about the same as San Antonio. Wow, reception is not that good with my little portable, but it's almost acceptable listening. Holy mackerel! you mean 3WE is going all the way to Nebraska, Nebraska. I guess they're right. 38 states east of the Rockies. You're on the air. Hi.
+Uh huh. Well, I wouldn't do that. You're braver than I am. Thank you. I do. I'm always afraid that. In fact, when sometimes I scare myself. You know, when we talk about these things on the Scare myself. We've had. I. I do a traditional every year at Halloween. We do nothing but. And when I talk about ghosts, we do it seriously. We don't let people joke around. We do serious ghost shows, and they have been so serious some years that they've scared the hell out of me. Hi, Art. I usually listen to KSTP or WOAI for the first hour. Now this. Bear in mind, this is coming from a place called Eagle, Nebraska. I get 3WE about the same as San Antonio. Wow, reception is not that good with my little portable, but it's almost acceptable listening. Holy mackerel! You mean 3WE is going all the way to Nebraska, Nebraska. I guess they're right. 38 states east of the Rockies. You're on the air. Hi.
 
 [01:12:12] Caller 18 (Chris):  
 Good morning, Art.
@@ -1185,7 +1185,7 @@ I see.
 X-rays.
 
 [01:18:47] Art Bell:  
-All right. Well, that's very interesting, and we follow Bigfoot as well. Done a number of shows on Bigfoot, and I'll tell you, we had this incredible guy on the air who told us a story. I interviewed him for an hour about shooting some Bigfoot, or is it? Would the plural be big feet? I don't know. Anyway, he shot them and buried them, and was willing to show us where they were buried, dig them up. but his name was Bugs. Unfortunately, the audience scared the hell out of him. He was convinced he was going to be convicted of murder, and we have not heard from him since. and I was honor bound, not to replay that interview on the air unless he gave me permission, and he didn't. West of the Rockies, you're on the air. Hello. Hello.
+All right. Well, that's very interesting, and we follow Bigfoot as well. Done a number of shows on Bigfoot, and I'll tell you, we had this incredible guy on the air who told us a story. I interviewed him for an hour about shooting some Bigfoot, or is it? Would the plural be big feet? I don't know. Anyway, he shot them and buried them, and was willing to show us where they were buried, dig them up. But his name was Bugs. Unfortunately, the audience scared the hell out of him. He was convinced he was going to be convicted of murder, and we have not heard from him since. And I was honor bound, not to replay that interview on the air unless he gave me permission, and he didn't. West of the Rockies, you're on the air. Hello. Hello.
 
 [01:19:42] Caller 21:  
 How you doing?
@@ -2058,7 +2058,7 @@ I love it.
 Oh, you do already, huh?
 
 [01:52:03] Caller 34:  
-I did it voluntarily. I don't have a job. I work for myself. and you said you said the word creative.
+I did it voluntarily. I don't have a job. I work for myself. And you said you said the word creative.
 
 [01:52:10] Art Bell:  
 Yes.
@@ -3135,7 +3135,7 @@ Well,
 Ask anybody out there that's tried it.
 
 [02:41:44] Art Bell:  
-All right. thanks. well, we'll put in perspective what you said. Now, some of what you said may be true. But as a general rule, churches, I am certain, do not force you to pay back $200 for every fifty they give you an assistance. I simply, you're correct. I don't believe that. And as you mentioned, it does not matter that I do not believe it to you. I sense that you have a grudge against churches. You sound like you do, like you've got a big chip on your shoulder. That's what it sounds like to me. Now I could be wrong, and and you could be partially correct. I'm sure there is some dirty money, dirty dealings that churches do, but for the most part, I maintain they will do a more efficient job with the money in the private sector than government could ever hope to do, and if we take the money from the churches in taxation, what is God's treasure becoming Caesar's due? We're going to be sorry, very, very sorry. First-time caller line, you're on the air.
+All right. Thanks. Well, we'll put in perspective what you said. Now, some of what you said may be true. But as a general rule, churches, I am certain, do not force you to pay back $200 for every fifty they give you an assistance. I simply, you're correct. I don't believe that. And as you mentioned, it does not matter that I do not believe it to you. I sense that you have a grudge against churches. You sound like you do, like you've got a big chip on your shoulder. That's what it sounds like to me. Now I could be wrong, and and you could be partially correct. I'm sure there is some dirty money, dirty dealings that churches do, but for the most part, I maintain they will do a more efficient job with the money in the private sector than government could ever hope to do, and if we take the money from the churches in taxation, what is God's treasure becoming Caesar's due? We're going to be sorry, very, very sorry. First-time caller line, you're on the air.
 
 [02:43:00] Caller 49 (Richie):  
 Hey, Art, this is Richie in KABC Country.

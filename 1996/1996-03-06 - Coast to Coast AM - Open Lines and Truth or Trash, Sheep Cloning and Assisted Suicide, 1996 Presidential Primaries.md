@@ -505,7 +505,7 @@ Oh, that's your question. Mm-hmm. Well, I'm going to tell you what I told an aud
 Sure.
 
 [00:48:56] Art Bell:  
-Mm-hmm. Unfortunately, I think of the Macintosh the way I think of the Beta recorder. The Beta recorder arguably had a far superior picture to VHS. However, VHS, early on, now now of course it has very good picture now, but early on it didn't. but VHS out marketed Beta, and it became the standard. And that's kind of what's happening right now between IBM and Mac. Mac may have been a superior system, but IBM and their clones clearly, I believe, out marketed them.
+Mm-hmm. Unfortunately, I think of the Macintosh the way I think of the Beta recorder. The Beta recorder arguably had a far superior picture to VHS. However, VHS, early on, now now of course it has very good picture now, but early on it didn't. But VHS out marketed Beta, and it became the standard. And that's kind of what's happening right now between IBM and Mac. Mac may have been a superior system, but IBM and their clones clearly, I believe, out marketed them.
 
 [00:49:43] Caller 8 (James):  
 Well, there's certainly no doubt about that. But the there are tens of thousands of applications available for the Mac.
@@ -2614,7 +2614,7 @@ It is 100% trash.
 Thanks, Owen. We'll be right back.
 
 [02:18:34] Art Bell:  
-And we are doing Truth or Trash to the top of the hour, at least. And here we go again on our truth or trash line. You are upon the air. Where are you calling from, please? Ah, wait a minute. I didn't get you on the air right. let's see. There, there. Now you're on the air. I think. Where are you calling from, please?
+And we are doing Truth or Trash to the top of the hour, at least. And here we go again on our truth or trash line. You are upon the air. Where are you calling from, please? Ah, wait a minute. I didn't get you on the air right. Let's see. There, there. Now you're on the air. I think. Where are you calling from, please?
 
 [02:18:56] Caller 64 (Milo):  
 This is Milo in El Paso.
@@ -2701,7 +2701,7 @@ I'm sorry, I I missed that right story.
 All right. Well, thanks for the call then. And we'll go to the Wildcard line. You're on the air. Milo's story, Truth or Trash?
 
 [02:22:53] Caller 67:  
-Fascinating. obviously the man is is full of trash.
+Fascinating. Obviously the man is is full of trash.
 
 [02:22:57] Art Bell:  
 Really? Okay. Thank you very much. He trashed Milo's story. West of the Rockies, you're on the air. Truth or Trash?
@@ -3112,7 +3112,7 @@ All right, thank you very much. West of the Rockies, you're on the air. Truth or
 Well, I think it's trash, and if it's the truth, it should be classified anyway.
 
 [02:38:00] Art Bell:  
-Well, you may have a point there. You certainly may have a point there. I mean, that really is that's significant protocol breach. west of the Rockies. What do you think, Doug? Story, truth or trash? Nobody's going to do that. East of the Rockies, you're on the air. Doug, story, truth or trash?
+Well, you may have a point there. You certainly may have a point there. I mean, that really is that's significant protocol breach. West of the Rockies. What do you think, Doug? Story, truth or trash? Nobody's going to do that. East of the Rockies, you're on the air. Doug, story, truth or trash?
 
 [02:38:19] Caller 78:  
 I think it's trash.

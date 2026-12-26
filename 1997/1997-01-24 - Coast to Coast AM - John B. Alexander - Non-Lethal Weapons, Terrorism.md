@@ -1649,7 +1649,7 @@ Well, yeah, but but.
 Yeah, but
 
 [02:54:58] Art Bell:  
-yeah, but sir, wait, sir. President Clinton's remarks are accurate. He has reduced the deficit. What the American people do not understand is that's a reduction, not an elimination. So the debt, the debt has continued to accrue.
+Yeah, but sir, wait, sir. President Clinton's remarks are accurate. He has reduced the deficit. What the American people do not understand is that's a reduction, not an elimination. So the debt, the debt has continued to accrue.
 
 [02:55:17] Caller 17:  
 You didn't hear what I said.
@@ -1790,7 +1790,7 @@ Art.
 Yes,
 
 [03:03:30] Caller 20 (Bill):  
-let me turn off my radio.
+Let me turn off my radio.
 
 [03:03:31] Art Bell:  
 That'd be good.
@@ -2291,7 +2291,7 @@ Interesting show tonight. Very very excellent. Just want to make a couple of qui
 Well,
 
 [03:19:43] Caller 25 (Will):  
-secondly, I'm on doctor's side. It's great. I think he's a good American, and I'm on his side. I don't believe there is a conspiracy, but you know, you have to look at you have to look at what he did and say he was very honest, very open, but he did he did kind of skirt around a little bit.
+Secondly, I'm on doctor's side. It's great. I think he's a good American, and I'm on his side. I don't believe there is a conspiracy, but you know, you have to look at you have to look at what he did and say he was very honest, very open, but he did he did kind of skirt around a little bit.
 
 [03:20:03] Art Bell:  
 Oh, I, I, I agree.
@@ -2303,7 +2303,7 @@ Very professional.
 I agree, but look, somebody in, uh, thank you, in his position, as Ed Dames said, he obviously has knowledge of very highly classified projects. The government does have a right to keep secrets, so there are things he could say, and there are things he could not say. Operational details, that sort of thing, technical specific capabilities, and some projects that I'm sure, and mechanisms that exist that he can't talk about. But you know, if he could, he said, our reaction would be, well, oh yeah, I knew that, or I suspected that. So I do respect that. I understand there are things that people like the doctor cannot talk about. Obviously, there are. Ah, west of the Rockies, you're on the air. Hi,
 
 [03:21:03] Caller 26 (Rick):  
-hi, Art. Ah, it's Rick in Tacoma.
+Hi, Art. Ah, it's Rick in Tacoma.
 
 [03:21:06] Art Bell:  
 Yes, sir.
@@ -2372,7 +2372,7 @@ Well, it's not impossible. It's improbable.
 Okay, I think from what I understand from astronomers and what I've read, it
 
 [03:23:59] Art Bell:  
-either way, sir, it's academic.
+Either way, sir, it's academic.
 
 [03:24:02] Caller 28 (John):  
 Right.
@@ -2393,7 +2393,7 @@ Right. Right.
 So
 
 [03:24:24] Caller 28 (John):  
-precisely the point, but that that could be determined absolutely. But the second thing is, and I think it's much more important, is that this thing about you know Title Fifty and the fact that the Defense Department can experiment with biological and chemical agents on the American populations.
+Precisely the point, but that that could be determined absolutely. But the second thing is, and I think it's much more important, is that this thing about you know Title Fifty and the fact that the Defense Department can experiment with biological and chemical agents on the American populations.
 
 [03:24:44] Art Bell:  
 Yes.

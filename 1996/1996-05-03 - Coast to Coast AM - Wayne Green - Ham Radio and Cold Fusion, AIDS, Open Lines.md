@@ -116,7 +116,7 @@ Well, you've done a lot of what are called DXpeditions, right?
 That's one of the fun things that we have. I've had a life of adventure, mostly as a result of my interest in amateur radio, and getting on a ship and going to a desert island with five other guys for a few days to set up ham equipment on this island and make as many thousands of contacts as you can in that short period to give everybody a card saying I contacted that country. That's fun.
 
 [00:18:28] Art Bell:  
-You know, I think we talked about this before, Wayne. It seems like we did, but I've been a ham since I was twelve or just almost thirteen, and it there is a serious good old boys club in ham radio, and it's a it's a kind of a networking deal. and frankly, Wayne, a lot of jobs that I've had in my life have been as a direct result of ham radio. You know, you run run into somebody who interviews you; he's a ham, and you've got the job.
+You know, I think we talked about this before, Wayne. It seems like we did, but I've been a ham since I was twelve or just almost thirteen, and it there is a serious good old boys club in ham radio, and it's a it's a kind of a networking deal. And frankly, Wayne, a lot of jobs that I've had in my life have been as a direct result of ham radio. You know, you run run into somebody who interviews you; he's a ham, and you've got the job.
 
 [00:18:56] Wayne Green:  
 Oh, me too! My golly! For instance, I got interested in amateur radio teletype early on, and one of the teletype other teletype pioneers got me a job with the Guggenheim Museum on a Guggenheim grant, building a color organ. And if you're familiar with the Guggenheim Museum in New York and that strange mushroom shape, the reason that building was designed that way was to have that color organ as the center feature of the museum, and that's the project I was working on.
@@ -359,7 +359,7 @@ Yeah. We are at a historic low point, I believe, aren't we?
 This this is a minimum, and that means that some of our and what we have a number of amateur radio bands, different groups of frequencies that we can use, and each one of those amateur bands, as we call them, bands of frequencies, has different propagation characteristics. In other words, if I'm on the 20 meter band, which is the most a popular of the shortwave amateur bands, after a few days of using it, I know that at this time of the morning, I'll be able to talk to Japan, and then a little later, I'll be able to talk to South Africa, and then a little later, I'll be able to talk to South America, and so forth. And we know where those reflective layers that the sun builds for us up there on the up above the earth, we know about where they're going to be, and you get used to that. On the lower bands, we have a an eighty meter band. We know that during the daytime we're not going to make contacts very far, but at night we can talk all coast to coast without too much difficulty.
 
 [00:35:38] Art Bell:  
-You bet. As a matter of fact, I do a lot of eighty meter, seventy five meter work. all right, Wayne, where is it going from here? Where is ham radio going from here? I imagine by this time we would have geosynchronous satellites in orbit, and all sorts of things that have not happened.
+You bet. As a matter of fact, I do a lot of eighty meter, seventy five meter work. All right, Wayne, where is it going from here? Where is ham radio going from here? I imagine by this time we would have geosynchronous satellites in orbit, and all sorts of things that have not happened.
 
 [00:36:01] Wayne Green:  
 Well, of course, geosynchronous satellites cost a lot of money, and there is no source for that money for amateur radio. We do have a couple dozen satellites up there, amateur radio satellites that we can use, but they're they're not all talking with each other, making it so that we can make contacts all around the world, twenty four hours a day.
@@ -1118,7 +1118,7 @@ Really, it even grows hair.
 Right,
 
 [01:16:27] Art Bell:  
-Wayne. Why? When is he? wait a minute. All right, we'll get to that. When is the FDA and the BATF and lots of armed people going to break in and take Wayne Green away?
+Wayne. Why? When is he? Wait a minute. All right, we'll get to that. When is the FDA and the BATF and lots of armed people going to break in and take Wayne Green away?
 
 [01:16:38] Wayne Green:  
 Well, as soon as I claim anything for the machine and start selling them.
@@ -1688,7 +1688,7 @@ Would that last for the several days that it takes to? If you can buy enough bat
 This you can you can use car batteries, and you know they provide 12 volts. So by the time you have three of those, you've got 36 volts, and you're in pretty good shape.
 
 [01:37:57] Caller 1:  
-That sounds fascinating. For what it's worth, this is purely anecdotal. But I had an acquaintance that was working on one of the government research facilities out west, and he had mentioned that he had seen an actual device was about the size of a suitcase. he said they flipped it open. It had two probes. There was no external power source. It was all inside the suitcase. It was designed to stick the two probes in the ground into sandy soil, and it generated enough energy to fuse the sand into glass. So you could have an instant hard stand for some purpose out in a sandy area.
+That sounds fascinating. For what it's worth, this is purely anecdotal. But I had an acquaintance that was working on one of the government research facilities out west, and he had mentioned that he had seen an actual device was about the size of a suitcase. He said they flipped it open. It had two probes. There was no external power source. It was all inside the suitcase. It was designed to stick the two probes in the ground into sandy soil, and it generated enough energy to fuse the sand into glass. So you could have an instant hard stand for some purpose out in a sandy area.
 
 [01:38:35] Art Bell:  
 Wow!
@@ -2983,7 +2983,7 @@ Yeah, and so it kind of acts as if you remember, like if you have a glass table 
 Why would you hate to tell me that?
 
 [02:23:09] Caller 15:  
-Well, I'm a little reticent to say what I know about it. like I've been listening to you for months and months, Art on Hoagland, and I guarantee you, there's nothing on the moon.
+Well, I'm a little reticent to say what I know about it. Like I've been listening to you for months and months, Art on Hoagland, and I guarantee you, there's nothing on the moon.
 
 [02:23:22] Art Bell:  
 All right. Well, what are your qualifications? You're an expert.
@@ -3349,7 +3349,7 @@ Is that it?
 My question for you, Mister Green, is about the moon thing and everything. I mean, you explain a little bit here and there, but basically, you keep coming back to, "Well, why don't you read the book?" Right. I'm sorry, sir. I'm listening to a radio, and I drive a truck for a living. I okay. You know, I would like to hear more about things. I would just like to hear you explain more because I think you're a very intelligent person. But I would, I I too am inquisitive, but I don't seem to be hearing much from you other than read the book. All right.
 
 [02:35:01] Wayne Green:  
-Okay. Well, yes, because that that would be the topic for a couple of hours. There's the matter of the sun's heat. Cold does not radiate. You know how a thermos bottle works. and therefore we have this sun's heat because they're there on the moon only in the daytime, and you have to have an enormous cooling system to keep them from boiling. Number two, the solar flares and the solar wind, which cause our aurora, we're protected by the Van Allen belt. As soon as you get out of there, you have a thousand to a million times more radiation than the body can stand, and it takes an estimated six feet of lead to protect you from that. And they didn't have that on any of our trips out there. There's no, let's see now. There's no mention whatever at any time of these astronauts seeing the stars, and yet that's the one thing that's going to really jump out at you once you're outside there. Then there's a matter of the spacesuit pressure. It takes at least five or six pounds per square inch to keep the body from falling apart. And yet, if you have five or six pounds per square inch over our atmospheric pressure, you have something like a football which doesn't bend. And those suits should look like Michelin men. Then you have the matter of navigation, where they were able to pinpoint navigate over an enormous distance with almost no corrections, which is almost impossible. Then you have the 1967, when this whole thing first got going, and we had 11 astronauts die under strange circumstances, all in one year. Some of them reputed to be causing trouble and maybe blowing the whistle on this. So the book goes through all of these things in great detail.
+Okay. Well, yes, because that that would be the topic for a couple of hours. There's the matter of the sun's heat. Cold does not radiate. You know how a thermos bottle works. And therefore we have this sun's heat because they're there on the moon only in the daytime, and you have to have an enormous cooling system to keep them from boiling. Number two, the solar flares and the solar wind, which cause our aurora, we're protected by the Van Allen belt. As soon as you get out of there, you have a thousand to a million times more radiation than the body can stand, and it takes an estimated six feet of lead to protect you from that. And they didn't have that on any of our trips out there. There's no, let's see now. There's no mention whatever at any time of these astronauts seeing the stars, and yet that's the one thing that's going to really jump out at you once you're outside there. Then there's a matter of the spacesuit pressure. It takes at least five or six pounds per square inch to keep the body from falling apart. And yet, if you have five or six pounds per square inch over our atmospheric pressure, you have something like a football which doesn't bend. And those suits should look like Michelin men. Then you have the matter of navigation, where they were able to pinpoint navigate over an enormous distance with almost no corrections, which is almost impossible. Then you have the 1967, when this whole thing first got going, and we had 11 astronauts die under strange circumstances, all in one year. Some of them reputed to be causing trouble and maybe blowing the whistle on this. So the book goes through all of these things in great detail.
 
 [02:37:06] Art Bell:  
 All right, good Wayne. I'm glad you got to get to that. East of the Rockies, you're on the air with Wayne Green. Hi.
@@ -3448,7 +3448,7 @@ Ah.
 588-3205.
 
 [02:39:44] Art Bell:  
-All right. wonderful. Well, you're a pure joy to have on, Wayne.
+All right. Wonderful. Well, you're a pure joy to have on, Wayne.
 
 [02:39:49] Wayne Green:  
 Well, I've got so much more to talk about. We need another ten hours.

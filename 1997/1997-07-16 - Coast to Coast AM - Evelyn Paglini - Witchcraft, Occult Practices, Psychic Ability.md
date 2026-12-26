@@ -1211,7 +1211,7 @@ Okay, it is a wax figure in the shape of a female candle.
 Oh,
 
 [02:10:18] Evelyn Paglini:  
-and what you do is you can, if you cannot in your mind's eye know exactly what that person looks like, and you need help, then you can get a photograph or an image, and you can use that either behind the image candle or on the image candle, and then you can take if you have something of that person, and you can also infuse that, which will be sympathetic. Remember?
+And what you do is you can, if you cannot in your mind's eye know exactly what that person looks like, and you need help, then you can get a photograph or an image, and you can use that either behind the image candle or on the image candle, and then you can take if you have something of that person, and you can also infuse that, which will be sympathetic. Remember?
 
 [02:10:47] Art Bell:  
 Yes.
@@ -1286,7 +1286,7 @@ I didn't hear the word Necronom-
 The Necronomicon is
 
 [02:13:22] Caller 6 (Jason):  
-yes, ma'am.
+Yes, ma'am.
 
 [02:13:23] Evelyn Paglini:  
 a philosophy by Abdul Alhazred, excellent book.
@@ -1469,7 +1469,7 @@ That's like taking and putting a loaded gun into a hand of a child.
 Yeah,
 
 [02:27:27] Evelyn Paglini:  
-you do not do that because the child, even though it has seen its power in action, will not be able to resist firing it itself.
+You do not do that because the child, even though it has seen its power in action, will not be able to resist firing it itself.
 
 [02:27:40] Caller 9:  
 Yeah,
@@ -1538,10 +1538,10 @@ And I would like to address this to Evelyn. I had an experience about six, seven
 And wouldn't care to have the experience again, I'm sure.
 
 [02:31:25] Caller 10 (Chris):  
-no,
+No,
 
 [02:31:26] Art Bell:  
-and so you want to know what happened to you?
+And so you want to know what happened to you?
 
 [02:31:28] Caller 10 (Chris):  
 I want to know what happened, and I've always been a very logical thinking person. My cousins are are scientist was a professor at the University of Minnesota, and it I can't reason it out very well.

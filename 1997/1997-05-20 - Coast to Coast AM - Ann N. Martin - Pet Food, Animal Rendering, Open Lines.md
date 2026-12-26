@@ -3088,7 +3088,7 @@ I think grains is what they ought to be eating. You know, I'm not, but I'm not a
 Well, they're grazers. You know,
 
 [03:10:02] Art Bell:  
-at least the only thing I'm fairly sure of is they should not be eating other— Cows should not be eating cows. Cats shouldn't be eating cats.
+At least the only thing I'm fairly sure of is they should not be eating other— Cows should not be eating cows. Cats shouldn't be eating cats.
 
 [03:10:10] Caller 36 (Phyllis):  
 Absolutely.
@@ -3100,7 +3100,7 @@ Blah blah blah. That seems
 even if in the wild some tom cats will come back and eat kittens and lions. You know, they're the cubs if the mother doesn't protect them and keep them away. But those are still healthy animals, and it doesn't happen that often in the wild. But
 
 [03:10:29] Art Bell:  
-well, in the wild, I'm sure that among the animal population as well, with my other analogy, incest occasionally occurs as well. But in nature, if that is a consistent thing, then eventually it's going to kick in. But something's going to happen, something terrible. There's going to be a mutation, genetic trouble, whatever.
+Well, in the wild, I'm sure that among the animal population as well, with my other analogy, incest occasionally occurs as well. But in nature, if that is a consistent thing, then eventually it's going to kick in. But something's going to happen, something terrible. There's going to be a mutation, genetic trouble, whatever.
 
 [03:10:50] Caller 36 (Phyllis):  
 It'll breed out. They won't be able to survive.

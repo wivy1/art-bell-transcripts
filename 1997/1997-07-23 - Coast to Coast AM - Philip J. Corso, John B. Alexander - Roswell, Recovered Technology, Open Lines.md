@@ -2446,7 +2446,7 @@ right?
 And I was hoping I could get through in time to ask the colonel about this. You know, because you know, anytime if you've been around any military aircraft at all, let alone private aircraft,
 
 [02:58:32] Art Bell:  
-sure,
+Sure,
 
 [02:58:32] Caller 15 (Jim):  
 when they go into a bank and do turns,
@@ -2566,7 +2566,7 @@ But if you have him on again, it might be interesting to ask him if he had given
 Well, if that was true, then he should have called the book "The Day Before Roswell." I'll ask him when we have him on again. If we do,
 
 [03:09:19] Caller 17:  
-you know, it hit me during your program. I recalled that, and I'm pretty sure what he was trying to describe was some infrared photography that was actually the way he described it. It flew over a factory that was on a Sunday, and the photograph showed how many cars were in the parking lot the day before. they flew over a shed out in the desert and showed that a gentleman had been sitting in a rocking chair reading a newspaper the day before.
+You know, it hit me during your program. I recalled that, and I'm pretty sure what he was trying to describe was some infrared photography that was actually the way he described it. It flew over a factory that was on a Sunday, and the photograph showed how many cars were in the parking lot the day before. they flew over a shed out in the desert and showed that a gentleman had been sitting in a rocking chair reading a newspaper the day before.
 
 [03:09:47] Art Bell:  
 Oh boy!
@@ -2674,7 +2674,7 @@ For this material,
 I think he was talking about cloning the spider to get
 
 [03:13:18] Caller 19:  
-right, right. But why? You know, these things are are only readily visible from the air.
+Right, right. But why? You know, these things are are only readily visible from the air.
 
 [03:13:28] Art Bell:  
 What what's readily visible from the air?
@@ -2755,7 +2755,7 @@ Yeah, I know that's how everybody's reacting. I just but how do we break this ou
 Well, I the one the difference the thing that goes beyond that is that there's this is all technology and a consortium of people and groups that have been very cohesive for about fifty hundred years, and their higher, the deeper inner sanctum of the intelligentsia of that group, will let things trickle down in strange ways. Well, but they'll but they'll take their secrets to the grave with them, which is why I think he is he as much as he knows and as much as he's seen and as much as he is accurate, I believe he is still not as close to the source as we might hope. And I do believe that these
 
 [03:16:13] Art Bell:  
-that's probably that's probably right. I'm sure he would say so himself.
+That's probably that's probably right. I'm sure he would say so himself.
 
 [03:16:16] Caller 20:  
 But these are not extraterrestrials.

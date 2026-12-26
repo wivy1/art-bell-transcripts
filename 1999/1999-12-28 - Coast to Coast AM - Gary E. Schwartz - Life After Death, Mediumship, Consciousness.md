@@ -1736,7 +1736,7 @@ Yeah, right, right, right.
 And then once they discover that, you know, they find out whether there are emotional attachments that are really deep, and how they can be able to free the loved one from that attachment. In other words,
 
 [02:43:32] Art Bell:  
-but yeah, but you still didn't answer my question.
+But yeah, but you still didn't answer my question.
 
 [02:43:34] Caller 4:  
 Right.
@@ -1787,7 +1787,7 @@ She's a remarkable woman.
 I'm trying to remember. She got a heart, a lung, or
 
 [02:46:48] Gary E. Schwartz:  
-that's right. She had both a heart and lung transplant,
+That's right. She had both a heart and lung transplant,
 
 [02:46:50] Art Bell:  
 and came up with the cravings and the. In fact, the name of the donor. And now that to me, that one blew me away. I the cravings, well, interesting. But the name of the donor, and that's something they never give you.
@@ -1973,7 +1973,7 @@ Well, the here's what the mediums claim. The mediums claim that it doesn't matte
 That would make sense. Yes,
 
 [02:56:33] Gary E. Schwartz:  
-and by the way, one of our next experiments is to actually compare what happens when the sitter is literally in the same room versus hundreds or thousands of miles away to see whether it makes a difference. And our prediction is that it doesn't. So we agree with you that it's probably independent of distance.
+And by the way, one of our next experiments is to actually compare what happens when the sitter is literally in the same room versus hundreds or thousands of miles away to see whether it makes a difference. And our prediction is that it doesn't. So we agree with you that it's probably independent of distance.
 
 [02:56:50] Caller 6:  
 Excellent. Okay. My other question is: Are you familiar with Ed Dames?
@@ -2039,7 +2039,7 @@ which would manifest itself probably like the missing limb syndrome.
 Exactly. So, in fact, one of the things, by the way, and this gets back to your question, Art, about what do people report on the other side? Well, there have been a couple of things that we have observed. One thing, for example, is that people who have had Alzheimer's, for example,
 
 [03:03:28] Art Bell:  
-yes,
+Yes,
 
 [03:03:29] Gary E. Schwartz:  
 after they've, quote, died, they end up having their memory, and so that they're they they can go into their pre-Alzheimer's form, which is very
@@ -2210,7 +2210,7 @@ Do you mean like familiars, as in cats, for example, to witches, familiars?
 No, familiar spirits being spirits or demons, depending on your religious background, that that that hang around every person. So the theory is that when a medium or a psychic talks to supposedly the dead, they're actually speaking to
 
 [03:14:18] Art Bell:  
-oh I see
+Oh I see
 
 [03:14:19] Caller 10:  
 the spirit that has been hanging around the other person, and that is why that spirit know or that is why they know so much about that person.

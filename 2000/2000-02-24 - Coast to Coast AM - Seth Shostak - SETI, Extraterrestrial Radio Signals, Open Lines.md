@@ -2543,7 +2543,7 @@ Kind of an interesting message. Or you don't figure it out. You know, it's sort 
 It's almost impossible to contemplate. And have there been any studies done on, you know, even just those first years when you really didn't know all that much? In a lot of ways, that might be a more a wilder time because everything's possible at that point, and how the institutions would react, and that's what makes me ask you all these questions about the one area where we disagree, because I think the guys had come in on you, but
 
 [02:54:35] Seth Shostak:  
-well,
+Well,
 
 [02:54:35] Art Bell:  
 I know you say not, I just I think they would.
@@ -2561,10 +2561,10 @@ You're gonna have the you know the world's best cryptographers, I suppose, would
 Yes,
 
 [02:55:35] Seth Shostak:  
-that's one possibility. I don't think that's so likely, but it could happen, and maybe that's sort of what'll happen to us. We suddenly get in contact with an advanced civilization. We benefit from that. The other possibility is that you don't figure it out, sort of like you know the Indians-they got these books, and it's clearly due to some sort of advanced society on the other side of the ocean, but they don't actually figure out what the books mean. And then what happens? Well, you can say that's still profoundly interesting because now they at least know that there's somebody else out there, and I think that would be interesting. And maybe you know, who knows? The books become the object of study for a hundred years. Maybe we would be studying these bits from space for a hundred years. All the best minds in the world working away on it. You know, maybe various religious cults would would come into being. You know, the
+That's one possibility. I don't think that's so likely, but it could happen, and maybe that's sort of what'll happen to us. We suddenly get in contact with an advanced civilization. We benefit from that. The other possibility is that you don't figure it out, sort of like you know the Indians-they got these books, and it's clearly due to some sort of advanced society on the other side of the ocean, but they don't actually figure out what the books mean. And then what happens? Well, you can say that's still profoundly interesting because now they at least know that there's somebody else out there, and I think that would be interesting. And maybe you know, who knows? The books become the object of study for a hundred years. Maybe we would be studying these bits from space for a hundred years. All the best minds in the world working away on it. You know, maybe various religious cults would would come into being. You know, the
 
 [02:56:20] Art Bell:  
-there'd be cults, all right, but there would also be the mainstream world of theology, and you know, theologians would-I don't know what they do, frankly-but they'd be busy.
+There'd be cults, all right, but there would also be the mainstream world of theology, and you know, theologians would-I don't know what they do, frankly-but they'd be busy.
 
 [02:56:35] Seth Shostak:  
 That's right. In fact, some people have inquired of theologians what their reaction to all this would be, and as far as I-and it's been very limited research in that area, I must say. And what I recall of it was that, well, to begin with, theologians connected with the major Western religions didn't seem to have much trouble with the idea that we find intelligent life in space. That-that isn't so much of a problem. It would have been a problem in the Middle Ages, by the way, but it doesn't seem to be a problem anymore. They say, of course, you know, it's the greater glory of God. I mean, there are other civilizations elsewhere, so you know, we sort of expect that. But I think that's maybe, and I think you agree, a little bit naive, because I think that the actual impact would be far more dramatic. I mean, suddenly we don't have a special relationship necessarily with God anymore, because there are all these other children of God, as it were, elsewhere. So I think that that's a complicated scenario.
@@ -2645,7 +2645,7 @@ Right.
 And that's probably because there's a giant black hole down there. The evidence from the past oh 10 years has suggested that you know maybe the majority of galaxies have these big black holes in the centers. And in fact, that's not so surprising because you know when galaxies are young, they've got lots of stars near the middle. That's where most of the stars are. But you know, some of these stars start running into one another, and pretty soon they build up a big black hole. And those big black holes then sort of eat stuff that's around them. It slowly swallows the gas and dust that might be swirling around down there, and that makes for a very energetic show. It's tremendous fireworks that we can see from literally billions of light years away. So, you know, there's all that. Now that's nature at work, but there are some galaxies. I'm thinking of one that has the prosaic name M82, which looks like it's just blown apart. And
 
 [03:05:46] Art Bell:  
-blown apart.
+Blown apart.
 
 [03:05:47] Seth Shostak:  
 And probably it is just blowing apart. But you know, if if you're of a sort of a an imaginative bent, maybe you could construct a scenario where this is a galaxy where some civilization is run amuck. I'm not suggesting that myself, but there are objects in the sky that are pretty dramatic, and that you know we don't always fully understand yet. But I always prefer the natural explanations myself.
@@ -2816,7 +2816,7 @@ Exactly. Exactly. You could have told Chris Columbus 1492, look, Chris, you know
 Ah,
 
 [03:15:51] Seth Shostak:  
-you know these flashes here. I think this is a power problem.
+You know these flashes here. I think this is a power problem.
 
 [03:15:54] Art Bell:  
 Are you having a power problem there?

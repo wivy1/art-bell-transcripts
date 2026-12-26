@@ -2295,7 +2295,7 @@ That's right. Well, it's going to be an interesting year, and there are a lot of
 Well, they're certainly going to try to protect themselves. You see it with this White House, where Clinton can show himself to be a great master, great wonk, and great detail. Suddenly, they have these huge memory lapses on certain things. You're going to see a lot of that, but I think there will be, I think some of this is going to hurt. It is going to stick. And that may, funny enough, that the opposition and pro-growth Democrats play their cards right, might force the president to do some reforms that he might not do otherwise in the tax area.
 
 [03:04:01] Art Bell:  
-so in other words, somebody may actually have to pay for mistakes that were made.
+So in other words, somebody may actually have to pay for mistakes that were made.
 
 [03:04:07] Steve Forbes:  
 Revolutionary, isn't it?

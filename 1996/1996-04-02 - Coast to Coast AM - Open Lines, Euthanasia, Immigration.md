@@ -812,7 +812,7 @@ Mm-hmm.
 It was terrible.
 
 [00:58:23] Caller 10 (Tim):  
-I had an experience with a wild cat one time. I tried caught a pigeon. Huh. there was this wild cat, and I was in the Navy, and we were on a area where we shined our shoes, and I caught this pigeon.
+I had an experience with a wild cat one time. I tried caught a pigeon. Huh. There was this wild cat, and I was in the Navy, and we were on a area where we shined our shoes, and I caught this pigeon.
 
 [00:58:37] Art Bell:  
 Yes.
@@ -2233,7 +2233,7 @@ I'm just talking about what I'm talking about with you, if that's okay.
 I yeah, but I am not. I am not all the people in this country, or for that matter, the world. I'm only me.
 
 [02:31:17] Caller 27:  
-and they can do that today. You know that. Does that make them a god, or is that going to change your religion? All they are doing is—
+And they can do that today. You know that. Does that make them a god, or is that going to change your religion? All they are doing is—
 
 [02:31:24] Art Bell:  
 I already answered that. I already answered that. I already answered that, and the answer is no.
@@ -2485,7 +2485,7 @@ Well, it's not a great stretch. No, no. Nor very hard to be right about that. It
 Well, I found that myself. I was on the internet tonight and talking to some people on the chat line, and
 
 [02:47:15] Art Bell:  
-yeah,
+Yeah,
 
 [02:47:16] Caller 30 (Tony):  
 found the exact same thing.

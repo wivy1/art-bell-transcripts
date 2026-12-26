@@ -654,7 +654,7 @@ No, that's not true, because he said he didn't look at them.
 Right, but
 
 [00:54:13] Art Bell:  
-so if they found his fingerprints on them, he's caught in a boldface lie.
+So if they found his fingerprints on them, he's caught in a boldface lie.
 
 [00:54:17] Caller 3 (Doc):  
 Well, that's it. So he's a liar. Is that going to cost him the election?
@@ -684,13 +684,13 @@ Well, you did everything, but if you read between the lines there, with the soun
 Show me a politician that doesn't lie, and and so the American people understand that, but the thing of it is, there is absolutely no evidence that they used it. Just like Leon Panetta said, they didn't use it for anything, and that's the bottom line. And Republicans are trying to waste our tax dollars by holding these hearings, because, like you said, 82% of the American people are the same or better off than they were 4 years ago. Republicans know that, so the only way they think they can beat Clinton is throw this mud, but it's not going to work. So, you know, the Republicans should come out with some better ideas and try to outsell Clinton on those ideas. That's the only way they can beat Clinton. I have enough brains to tell them that. But anyhow, as far as these church fires go,
 
 [00:55:36] Art Bell:  
-yes,
+Yes,
 
 [00:55:36] Caller 3 (Doc):  
 I think the government is in denial that these were racist motivated, because I think the government is afraid of
 
 [00:55:43] Art Bell:  
-you mean Clinton?
+You mean Clinton?
 
 [00:55:45] Caller 3 (Doc):  
 Well, no, I'm talking about the whole government.
@@ -1023,7 +1023,7 @@ Yeah, looks that way, doesn't it?
 Yeah,
 
 [01:10:19] Caller 7 (Anita):  
-yeah. Well, I'm Anita from Portland. My husband is long haul truck driver, and he listens to you faithfully.
+Yeah. Well, I'm Anita from Portland. My husband is long haul truck driver, and he listens to you faithfully.
 
 [01:10:27] Art Bell:  
 Oh, he does.
@@ -1137,7 +1137,7 @@ No, it surprised me when I didn't hear a thing.
 All right. See you later. Of course, I would do it. Art, my name is Nathan from Bristol, Virginia, I guess it is. Yeah, listen to your show overnights on WXBQ in Bristol, Virginia. It's extremely enlightening. You should be informed of another haven for UFO sightings in a small city called Wytheville, Virginia. Is it Wytheville? I believe. At the junction of Interstates eighty-one and seventy-seven, for the past few years, there have been repeated sightings treated as local hubba by the TV stations. We've even heard a bit of it here in Bristol in 1992. I'll tell you what. I've got a. I've got a show coming up on UFOs in West Virginia, so maybe we can cover Virginia as well, east of the Rockies. You're on the air. Hi,
 
 [01:15:18] Caller 10:  
-hi, Art.
+Hi, Art.
 
 [01:15:19] Art Bell:  
 Hello.
@@ -1212,7 +1212,7 @@ No, no, no, no, no. This is the Aleutian chain out between Alaska and Russia. Ok
 Yes,
 
 [01:16:52] Art Bell:  
-and it could mean more coming.
+And it could mean more coming.
 
 [01:16:54] Caller 10:  
 Yes, I you know I've heard you mention before the quickening, and I'm sure if you've followed the geological logical activity and not only here in the United States but throughout the world. I mean, if you look at the at the Tethys, if you look at Southeast Asia, if you look at Asia itself, even you know Egypt, Asia Minor. No matter what part of the Earth you look at, the geological activity.
@@ -1284,7 +1284,7 @@ Yes.
 To call you,
 
 [01:18:53] Art Bell:  
-yes.
+Yes.
 
 [01:18:53] Caller 10:  
 I've been dialing ever since. That's been about three weeks, and now I'm through. You mentioned something about wanting some information on the Christian Identity group.
@@ -1308,7 +1308,7 @@ All right. What would you state their basic belief to be?
 Their belief is based on if you go back into Genesis and you find the the 13 tribes of Israel. Okay. It's really quite simple If you start from there, and there, where all of these you know children-Benjamin, Levi-okay,
 
 [01:19:51] Art Bell:  
-we can't afford to go through the whole thing.
+We can't afford to go through the whole thing.
 
 [01:19:53] Caller 10:  
 True, I know you can't. But to make it real simple, all of these children are a different race, or not not really a race, but a subrace. But it comes down to them being the white people, like Netherlands, Germany, Holland, Austria.

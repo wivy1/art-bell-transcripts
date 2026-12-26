@@ -901,7 +901,7 @@ Right.
 And you know I haven't heard anything more about this. We keep talking about the two that were on the plane, you know, on the airliner, that military pilots that saw it. Yeah, there were two in the air that actually went to the site.
 
 [01:34:09] Art Bell:  
-Mm-hmm. But they didn't make any. Yeah, but they didn't make any statements about something rising toward Flight 800. The reason the military guys are important is a) they're trained observers. Hold on. B) they ought to know the difference between a missile and whatever else. you know, they deal with missiles, so they know what a missile looks like. Oh, sure. So that impressed me.
+Mm-hmm. But they didn't make any. Yeah, but they didn't make any statements about something rising toward Flight 800. The reason the military guys are important is a) they're trained observers. Hold on. B) they ought to know the difference between a missile and whatever else. You know, they deal with missiles, so they know what a missile looks like. Oh, sure. So that impressed me.
 
 [01:34:32] Caller 19 (Marv):  
 Yeah. Well, see that these these were two other two military pilots that they did not see the missile. It's true, but they did see the white flash, and then a few seconds later saw the fireball.
@@ -1964,7 +1964,7 @@ Of course. So. What do you think about it? I mean, do you think that no matter w
 Yeah, I saw it. Now you know I thought it was a fairly clear photograph. I mean,
 
 [02:33:02] Art Bell:  
-fairly clear, yeah, grainy, but in other words, they were not they were not intending to take a picture of a missile. So obviously, it wasn't focused at infinity where it should have been to take a picture of a missile. It was focused on some people.
+Fairly clear, yeah, grainy, but in other words, they were not they were not intending to take a picture of a missile. So obviously, it wasn't focused at infinity where it should have been to take a picture of a missile. It was focused on some people.
 
 [02:33:15] Caller 38 (Ron):  
 Yeah, but it was still pretty good, I thought.
@@ -2072,7 +2072,7 @@ You mean you mean like the bill the president just signed?
 I think. Well, if you're talking about the welfare bill,
 
 [02:37:01] Art Bell:  
-indeed I am.
+Indeed I am.
 
 [02:37:02] Caller 39 (Charlie):  
 The difference between the welfare bill that Bill Clinton signed is that Bill Clinton is interested in actually moving people from welfare to work. You guys don't really give. Yeah, you listen to some of these Republicans. They don't give a damn about a person. Well, then, how come? What's going to happen to these children? They care less about it.

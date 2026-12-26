@@ -1631,7 +1631,7 @@ The only problem - I interviewed Seth Shostak from SETI.
 That's right.
 
 [02:14:46] Art Bell:  
-and he admits that a spread spectrum signal would be far more efficient. Far superior. However, decoding that, if you meant for someone to decode it, would be nigh on to impossible, unless you had the key. Now that's-
+And he admits that a spread spectrum signal would be far more efficient. Far superior. However, decoding that, if you meant for someone to decode it, would be nigh on to impossible, unless you had the key. Now that's-
 
 [02:15:03] Michio Kaku:  
 The whole point.

@@ -1016,7 +1016,7 @@ Turn your radio off, please.
 Okay,
 
 [00:49:40] Art Bell:  
-thanks.
+Thanks.
 
 [00:49:40] Caller 10:  
 Hello.
@@ -1097,7 +1097,7 @@ Well, you must have a much better intuition. Another thing that happened today, 
 and the UPS pilots are threatening to strike,
 
 [00:55:10] Caller 11 (Mike):  
-yeah, and that's another factor, and you know all of these factors put together.
+Yeah, and that's another factor, and you know all of these factors put together.
 
 [00:55:14] Art Bell:  
 I agree.
@@ -1244,7 +1244,7 @@ I see.
 Yeah, and
 
 [00:59:52] Art Bell:  
-oh, okay.
+Oh, okay.
 
 [00:59:53] Caller 13 (Martin):  
 Yeah, well, you know, it's not much of a police force, but you know, we try. You know, it's almost like a yeah.
@@ -1324,7 +1324,7 @@ Yeah, hi. Hi, Ryan from Phoenix, Ground Zero, as you like to say.
 Ground Zero, as we affectionately call it.
 
 [01:07:39] Caller 14 (Ryan):  
-yeah. I heard last night when you were talking to the fidget guy, you had that fax in from, what's his name? I can't place the name, but he said he was going to explain the lights that were over Phoenix.
+Yeah. I heard last night when you were talking to the fidget guy, you had that fax in from, what's his name? I can't place the name, but he said he was going to explain the lights that were over Phoenix.
 
 [01:07:51] Art Bell:  
 Ed Dames.
@@ -1453,7 +1453,7 @@ No, his dance was not genius; it was repulsive.
 But
 
 [01:11:13] Art Bell:  
-but his look. I don't argue with his music. I loved most of what Elvis did, or a lot of what he did, not all of it. But he's not a god.
+But his look. I don't argue with his music. I loved most of what Elvis did, or a lot of what he did, not all of it. But he's not a god.
 
 [01:11:24] Caller 16 (Tony):  
 Oh well, of course not. Nor is you know. Nor are you, and that's a lot of people who aren't gods that I can think of right now.
@@ -1483,7 +1483,7 @@ Well, then I fail to see the point. In other words, you're suggesting that peopl
 Yeah, exactly, and you know, because
 
 [01:12:24] Art Bell:  
-please,
+Please,
 
 [01:12:24] Caller 16 (Tony):  
 well, I do believe that there's a very small portion of white America that actually has any icons to speak of left. So you know, I'd more power to him as far, but you know, I think the guy had no talent at all. That's my personal opinion. I like a few of his songs, but again, he didn't write any of it.
@@ -1609,13 +1609,13 @@ No, never heard of it.
 Well, apparently the vehicle, Mr. Herzog from the University of Washington and somebody, Adam Bruckner from University of Washington as well. The vehicle dubbed the Smog Mobile gets its power by turning compressed liquid nitrogen into an expanding gas. The great thing is the pollution that comes out of it is actually there's no pollution. It's nil. It's absolutely zero. So it was just something I thought probably
 
 [01:18:31] Art Bell:  
-probably water, isn't it?
+Probably water, isn't it?
 
 [01:18:34] Caller 19:  
 Well, I'm not up on the technical thing. I just thought that would be need to be investigated because it really does open up a whole new bit of options there in terms of reducing
 
 [01:18:46] Art Bell:  
-all right. Well, I am I am open to all sorts of things like this. Thank you. The thing to do is to get to these people if you can, or get to me and get me a way to contact them. Otherwise, the pursuit is long and painful. So, if you can find a way to get me in touch with somebody that you want to have on as a guest, try and get me some sort of contact information. At the very least, a publisher if they've got a book, or obviously, best of all, a phone number if you can manage that. West of the Rockies, you're on the air. Hi.
+All right. Well, I am I am open to all sorts of things like this. Thank you. The thing to do is to get to these people if you can, or get to me and get me a way to contact them. Otherwise, the pursuit is long and painful. So, if you can find a way to get me in touch with somebody that you want to have on as a guest, try and get me some sort of contact information. At the very least, a publisher if they've got a book, or obviously, best of all, a phone number if you can manage that. West of the Rockies, you're on the air. Hi.
 
 [01:19:22] Caller 20 (Dave):  
 Hey, good morning, Art.

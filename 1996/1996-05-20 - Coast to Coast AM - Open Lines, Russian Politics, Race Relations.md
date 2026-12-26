@@ -433,7 +433,7 @@ All right.
 Okay. Thank you very Much.
 
 [00:46:29] Art Bell:  
-Thank you. I'll take a look. I'm telling you, this Eon-4 website is really weird. I sure would like to know who is behind that. Ostensibly, Apple is sponsoring it. I don't know whether that really means they are, or whether they're just using Apple computers. It's really hard to say. But somebody has gone to an awful lot of trouble. That's for sure. I really can't get over this Turner Diary business. I have not read the Turner Diaries. Have any of you? It apparently, the most amazing thing is, a Jew is going to publish it. He doesn't agree with a bit of it, but he's going to publish it. I think that's amazing. absolutely amazing. This guy was frightening because he was obviously very intelligent. But then I guess in his own way, so was Hitler. East of the Rockies, you're on the air. Good morning.
+Thank you. I'll take a look. I'm telling you, this Eon-4 website is really weird. I sure would like to know who is behind that. Ostensibly, Apple is sponsoring it. I don't know whether that really means they are, or whether they're just using Apple computers. It's really hard to say. But somebody has gone to an awful lot of trouble. That's for sure. I really can't get over this Turner Diary business. I have not read the Turner Diaries. Have any of you? It apparently, the most amazing thing is, a Jew is going to publish it. He doesn't agree with a bit of it, but he's going to publish it. I think that's amazing. Absolutely amazing. This guy was frightening because he was obviously very intelligent. But then I guess in his own way, so was Hitler. East of the Rockies, you're on the air. Good morning.
 
 [00:47:29] Caller 10:  
 Hi, Art Bell.
@@ -1692,7 +1692,7 @@ Well,
 I read it and watched it. You know, more than one.
 
 [01:44:52] Art Bell:  
-Then go watch it again because, in fact, in fact, that's what 16 Minutes said. Is this a representation of what you want and what you believe? and he said yes. Yep.
+Then go watch it again because, in fact, in fact, that's what 16 Minutes said. Is this a representation of what you want and what you believe? And he said yes. Yep.
 
 [01:45:02] Caller 25 (Jim):  
 Well, I don't agree with that.

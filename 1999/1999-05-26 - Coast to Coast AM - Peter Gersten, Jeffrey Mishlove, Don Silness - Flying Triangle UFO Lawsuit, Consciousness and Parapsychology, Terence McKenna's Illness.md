@@ -2088,7 +2088,7 @@ No, there's a reason to go slowly with cloning.
 Indeed,
 
 [02:49:39] Jeffrey Mishlove:  
-you know what I have heard though is that we can use cloning to prolong the human lifespan because we could be cloning organ replacements for ourselves that our tissues wouldn't reject.
+You know what I have heard though is that we can use cloning to prolong the human lifespan because we could be cloning organ replacements for ourselves that our tissues wouldn't reject.
 
 [02:49:52] Art Bell:  
 Well, that's the thought, but it's just another case though of you know how sometimes the best laid plans of mice, men, and sheep cloners. I'm just I somehow I'm not really surprised. I'm going to have to find out more about it. I just just now got the story west of the Rockies. You're on the air with Dr. Mishlove. Hello.
@@ -2103,7 +2103,7 @@ Yeah, I got you.
 Well, yeah, you mentioned a very interesting word there, mouse. I'll talk about that later. I wanted to say that I had an experience in about 1920 that might be able to explain the experience that you and your wife had walking at nighttime under that
 
 [02:50:33] Art Bell:  
-oh
+Oh
 
 [02:50:34] Caller 8:  
 a dark object that was moving slowly along and silently.
@@ -2112,10 +2112,10 @@ a dark object that was moving slowly along and silently.
 Yes,
 
 [02:50:37] Caller 8:  
-we'll talk about that another time because right now you've been in the long. I've been on here for what 45 minutes, and I think that's wonderful. I heard a lot of things up close, but we must really begin to discriminate. You used that word some half hour ago between science and surrealism, and we are not talking science when we're talking Hinduism. I have a something I must recommend. recommend a small book, small booklet. It's really not a
+We'll talk about that another time because right now you've been in the long. I've been on here for what 45 minutes, and I think that's wonderful. I heard a lot of things up close, but we must really begin to discriminate. You used that word some half hour ago between science and surrealism, and we are not talking science when we're talking Hinduism. I have a something I must recommend. recommend a small book, small booklet. It's really not a
 
 [02:51:10] Art Bell:  
-how, sir. How do you know that?
+How, sir. How do you know that?
 
 [02:51:12] Caller 8:  
 Well, I've lived long enough and had plenty of experience, and I've talked. I've got a book I want to mention now. It's called " Hinduism Invades the Church," and the church, of course, was the one that this woman way back. It's been at least 1964, so she must have been it. It must have been much earlier than that, 68, rather. So she was probably born in or going to school in the late 30s here in San Rafael in the convent high school, and she was a brilliant young woman, and she had the Bhagavad Gita. He mentioned under on on top of her history book or something in the back row in the back seat, and the teacher came back one day and took a look and saw it there, kind of snuck up on her, and gave her a kind of an ultimatum that you know you watch this and it'll be so and so. Well, anyway, this girl grew up, married a man who went to India. She was over in India for several years, and she had quite an experience. And so, if I can find these people that published this little newsletter about him, she wrote five letters back to the sisters, and those five letters explain the whole gamut of the whole false religions, but especially of Hinduism. And then she went into the she went into the tribes, what they call it, tribes of short people, dwarfs that had still had pretty primitive habits down here in one of the islands in the Pacific, and she said that that that that their whole process of thought and worship was was simply the same as Hinduism. But let's get away from that and get back to the tumor. I I have I have a great heart, a love for young man that was talking about. Isn't he the one that was remote viewing Satan?
@@ -2178,7 +2178,7 @@ Good morning, Art, and good morning, Dr. Mishlove. Good morning. Earlier in the 
 If you would yell at us a little bit,
 
 [02:57:08] Caller 9:  
-okay. There was a discussion of the proliferation of attention deficit disorder cases.
+Okay. There was a discussion of the proliferation of attention deficit disorder cases.
 
 [02:57:14] Art Bell:  
 Yes, diagnosed.
@@ -2484,7 +2484,7 @@ Yeah, that's a wonderful idea. I think, and it's a fabulous book too. I think th
 Caller,
 
 [03:16:53] Caller 14 (Chris):  
-well, I'm. It's it's just been so long since I read that book, but at the beginning of the conversation this morning at one o'clock my time here, you were talking about this universal intelligence that we are all very close to, and and I thought that the author of that book 25 years ago came close to that, and I just found it very interesting that the doctor here tonight is talking about those same things. So that's it. That's just the comment that I have. Thank you very much.
+Well, I'm. It's it's just been so long since I read that book, but at the beginning of the conversation this morning at one o'clock my time here, you were talking about this universal intelligence that we are all very close to, and and I thought that the author of that book 25 years ago came close to that, and I just found it very interesting that the doctor here tonight is talking about those same things. So that's it. That's just the comment that I have. Thank you very much.
 
 [03:17:26] Art Bell:  
 All right, good one it was. Thank you. East of the Rockies, you're on the air with Doctor Mishlove. Not a lot of time. Hi.
@@ -2502,7 +2502,7 @@ Okay. I'm calling on a car phone from the Virginia North Carolina border, and I'
 Boy, what a laser beam that thing is,
 
 [03:17:43] Caller 15:  
-and I hear you every day quite clearly. I want to make a quick point about the cloning of the sheep. I don't think it's quite the same as a degenerating copy, like on analog tape, and it keeps on degrading as you go along.
+And I hear you every day quite clearly. I want to make a quick point about the cloning of the sheep. I don't think it's quite the same as a degenerating copy, like on analog tape, and it keeps on degrading as you go along.
 
 [03:17:56] Art Bell:  
 Boy, it sure sure how. Okay,
@@ -2532,7 +2532,7 @@ Well, it would probably make better sense for them to clone embryos because they
 It's a good point, but again, would you get these? What do they call these things? The caps, these telomeres. Would you get them? That's what they're going to have to find out. at a fetal point, at a beginning point, or would you get them at the older point? No matter what you did,
 
 [03:19:21] Caller 15:  
-well, you're probably getting a perfect copy. of their older point. if you start out when they're three.
+Well, you're probably getting a perfect copy. of their older point. if you start out when they're three.
 
 [03:19:27] Art Bell:  
 Well, that's a good guess.

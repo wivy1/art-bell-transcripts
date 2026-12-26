@@ -161,7 +161,7 @@ It popped a 400 amp breaker.
 Yep.
 
 [00:08:58] Art Bell:  
-Oh my! all right. How much voltage? Well, okay. First of all, where'd you go to get the transformers?
+Oh my! All right. How much voltage? Well, okay. First of all, where'd you go to get the transformers?
 
 [00:09:06] Mike Marcum:  
 At the time I was living in Stanbury and King. Stanbury is a small town, and King City is about roughly the same size, and it's about 12 miles away down the road, down Route One Six Nine. I got from the substation to that town.
@@ -242,7 +242,7 @@ You paid them to help you.
 Yeah.
 
 [00:10:55] Art Bell:  
-Okay, so they were unwitting dupes. paid but unwitting. In other words, they were not considered or were.
+Okay, so they were unwitting dupes. Paid but unwitting. In other words, they were not considered or were.
 
 [00:11:06] Mike Marcum:  
 Well, they didn't. Basically, I didn't tell them I was stealing these things.
@@ -692,7 +692,7 @@ Yeah. Basically, I need like the strongest magnet. Well, basically, I need the s
 I've got you. I've got you. You can't much. You got high voltage. You won't need much current then. So.
 
 [00:24:33] Art Bell:  
-Yeah. Yeah. and you say this is going to be revolving. Now, by that, do you mean an actual mechanical revolving, or do you mean an?
+Yeah. Yeah. And you say this is going to be revolving. Now, by that, do you mean an actual mechanical revolving, or do you mean an?
 
 [00:24:42] Mike Marcum:  
 Basically, this. Now it's right.
@@ -1222,7 +1222,7 @@ Never thought about it. So
 Basically, oh well, I take that back. I kind of have, but I just figured, well, damn, I am, and not not.
 
 [00:40:14] Art Bell:  
-Case or oss or oss. Yeah. Uh huh. All right, Mike, hold on because the phones here are going nuts. The people remember you, obviously. They want to talk to you. stay right where you are, and we'll be back to you after the news. All right?
+Case or oss or oss. Yeah. Uh huh. All right, Mike, hold on because the phones here are going nuts. The people remember you, obviously. They want to talk to you. Stay right where you are, and we'll be back to you after the news. All right?
 
 [00:40:27] Mike Marcum:  
 Okay.
@@ -1763,7 +1763,7 @@ Six four five zero one. All right, good. Two o nine and a half, South Thirteenth
 Yeah. And if you put Madman on top, that I don't know if the postman will know who I am or not, but he probably will.
 
 [01:02:57] Art Bell:  
-Yeah. All right. here's a fax for you. Oh, well, I guess I'll hold that. All right. Here's a fax, dear. If this screw went several seconds into the future, wouldn't it always be those same several seconds into the future? I don't see how this screw can exist in the present and the future. If this screw did happen to go into the future, it suggests the screw had to travel backwards in time to get to the present from the future. Could you please have Mr. Marcum elaborate?
+Yeah. All right. Here's a fax for you. Oh, well, I guess I'll hold that. All right. Here's a fax, dear. If this screw went several seconds into the future, wouldn't it always be those same several seconds into the future? I don't see how this screw can exist in the present and the future. If this screw did happen to go into the future, it suggests the screw had to travel backwards in time to get to the present from the future. Could you please have Mr. Marcum elaborate?
 
 [01:03:28] Mike Marcum:  
 Well, what boils down to what I think happened is actually it went several seconds. I've been nice. I've been nice, but actually it was about just enough for me to measure. It's about roughly half a second.

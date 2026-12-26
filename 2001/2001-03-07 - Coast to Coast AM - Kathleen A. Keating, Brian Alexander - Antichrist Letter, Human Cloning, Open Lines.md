@@ -3578,7 +3578,7 @@ Yeah.
 If you consider the metaphysical possibilities,
 
 [02:56:04] Caller 34:  
-yeah.
+Yeah.
 
 [02:56:04] Art Bell:  
 With regard to time travel, and I think they are equally possible.
@@ -3707,7 +3707,7 @@ You have an evil spirit inside of you.
 Ah, yes. you know, after listening to a couple of your call-ins tonight,
 
 [03:02:08] Art Bell:  
-you don't feel as evil, huh?
+You don't feel as evil, huh?
 
 [03:02:12] Caller 36 (Tony):  
 No, no, it's not that. It's just I somehow I got a feeling this thing's been with me all my life, and I don't I just realized it, you know. But I, you know, I almost feel like it's alien instead of evil, you know. Well,
@@ -3719,7 +3719,7 @@ describe this evil. I mean, describe how it makes you feel, or how you think it'
 Well, it got in touch with me last April. This this next month will be one year, and it introduced itself as Abby Gay, Abby Gay, and it showed me a picture of a goat, and the goat had a kind of a silly grin on his face, you know,
 
 [03:02:48] Art Bell:  
-a grinning goat.
+A grinning goat.
 
 [03:02:49] Caller 36 (Tony):  
 Yep, that's what it was. I mean, I can only tell you what it was.
@@ -3755,7 +3755,7 @@ Just wait, wait, wait, wait. You've recorded it, as in on a tape recorder?
 Yeah, I got a lot. I've got a lot. In fact, about it, Albert Taylor was going to come out here and study it, but Albert, I think he's got a different take on this matter than me. And
 
 [03:03:46] Art Bell:  
-well, now what does the voice say? I am particularly impressed that you can record it on a recorder. What does it say? What kind of things?
+Well, now what does the voice say? I am particularly impressed that you can record it on a recorder. What does it say? What kind of things?
 
 [03:03:53] Caller 36 (Tony):  
 Well, I can't. I can't. had it sent to a linguistic company.
@@ -3767,7 +3767,7 @@ Right.
 They had it for three or four months or more, and they can't. They can't identify it either. And
 
 [03:04:03] Art Bell:  
-can you imitate it? I mean, can you sort of right now imitate it, or even play a tape?
+Can you imitate it? I mean, can you sort of right now imitate it, or even play a tape?
 
 [03:04:08] Caller 36 (Tony):  
 Oh, not right this second. No, I'll make a copy and send it to you if you want. Well, give me no strange words.
@@ -3821,7 +3821,7 @@ Well, it'll make it to her eventually. But I mean, you really should go to an ex
 Well,
 
 [03:06:08] Art Bell:  
-a real exorcist.
+A real exorcist.
 
 [03:06:08] Caller 36 (Tony):  
 I'm searching the internet for a whole year, and I'm right now. I'm into shamanism, trying to connect some people there. It's really an unbelievable thing.
@@ -3869,13 +3869,13 @@ Well, chupacabras have been said to go right through metal doors.
 Ah,
 
 [03:09:03] Art Bell:  
-that would go with. I'm not sure they have to pick locks. You don't want to tangle with a chupacabra.
+That would go with. I'm not sure they have to pick locks. You don't want to tangle with a chupacabra.
 
 [03:09:09] Caller 37 (Donna):  
 Oh, I don't intend to. I'll stay in my house. Thing also on your guest you had earlier this evening. I greatly enjoyed the coverage of that. I being a stem cell transplant recipient,
 
 [03:09:20] Art Bell:  
-you have received stem cells.
+You have received stem cells.
 
 [03:09:22] Caller 37 (Donna):  
 Yes, it's becoming a more and more common therapy now. From what I learned, I'm putting it all in layman's terms because I was too lazy to study while I was sick. But I was diagnosed with Hodgkin's disease a couple of years ago, and it was pretty resistant and didn't respond to regular chemotherapy.
@@ -3956,7 +3956,7 @@ zero zero zero nine one one.
 Yep, and then I dialed in your eight hundred eight ninety three zero nine zero three,
 
 [03:15:36] Art Bell:  
-and it went through that. That's a doggone thing. All right, well maybe people don't have to get hold of the AT&T operator. Maybe the answer is that they can do as you did and just put in a country code, and then away they go.
+And it went through that. That's a doggone thing. All right, well maybe people don't have to get hold of the AT&T operator. Maybe the answer is that they can do as you did and just put in a country code, and then away they go.
 
 [03:15:46] Caller 38:  
 Yeah.
@@ -3977,7 +3977,7 @@ No, just in Wellington, which is like the capital down there.
 Wellington,
 
 [03:16:07] Caller 38:  
-and it was it was a glow that they it was just like a glow seen up in the sky, and it got reported and everybody everybody saw a lot of people saw it, but when the experts came in, they said that it was most probably a meteorite, but people said that it looked like an inverted triangle.
+And it was it was a glow that they it was just like a glow seen up in the sky, and it got reported and everybody everybody saw a lot of people saw it, but when the experts came in, they said that it was most probably a meteorite, but people said that it looked like an inverted triangle.
 
 [03:16:25] Art Bell:  
 Oh please, yeah, you know we've got you've got a glow in the sky. They say it looks like a triangle. Now, does any of that sound like a meteorite? We've all seen meteorite meteorites fall, and they don't sit there and glow and look like triangles.
@@ -4241,7 +4241,7 @@ I would just think that they didn't know what they were talking about.
 Well,
 
 [03:26:06] Caller 40:  
-you know, you had a caller earlier who said he had been one of those people that experimented with it and it didn't go right.
+You know, you had a caller earlier who said he had been one of those people that experimented with it and it didn't go right.
 
 [03:26:11] Art Bell:  
 But what if they proved it to you conclusively?
@@ -4400,7 +4400,7 @@ I recall, yes.
 Me and my mother were coming home from a truck stop, and we saw a strange-looking star in the eastern sky that kind of seemed to flash like you know, red and blue. I kind of disregarded it, and the closer we got to our house,
 
 [03:29:34] Art Bell:  
-usually that's Venus.
+Usually that's Venus.
 
 [03:29:36] Caller 42:  
 Well,
@@ -4436,7 +4436,7 @@ Maybe, maybe it was a rocket.
 Well,
 
 [03:30:34] Art Bell:  
-they do fire them off, you know. From Vandenberg, we see them all the time here, and they, they look kind of like what you just said.
+They do fire them off, you know. From Vandenberg, we see them all the time here, and they, they look kind of like what you just said.
 
 [03:30:42] Caller 42:  
 Well, it was too close up, I think, to be a rocket. It also hovered around the hill that's right next to our house.
@@ -4448,7 +4448,7 @@ Ah.
 And
 
 [03:30:53] Art Bell:  
-rockets don't hover.
+Rockets don't hover.
 
 [03:30:54] Caller 42:  
 Rockets don't hover, and I thought I was going to get sick and throw up all over the car. I didn't know what this thing was, and my mom's like, "Run inside, get your camera," and I was like, "No, go back to the truck stop. If this is what I think it is, if you know, let it take everybody else. If it's going to take us, and so we sat there in the parking lot and watched this thing, you know, basically just ascend into the sky till you couldn't see it anymore, which is about a 10-minute period. Then we went home. We, you know, we came home and then we saw this whole Heaven's Gate thing on the TV,
@@ -4460,7 +4460,7 @@ and I and you connected them.
 Well,
 
 [03:31:34] Art Bell:  
-well, that was a time, you know, when Hale-Bopp was crossing our sky, of course, and it was visit very visible to the naked eye.
+Well, that was a time, you know, when Hale-Bopp was crossing our sky, of course, and it was visit very visible to the naked eye.
 
 [03:31:40] Caller 42:  
 Right, right, and I was like, well, that's kind of strange that you know these two things happen. And so the next night, you know, I could see that I saw something similar again, and I look through the binoculars and can totally see. It's like a. It was like a silver, you know, pyramid-shaped craft.

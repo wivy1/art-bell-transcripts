@@ -497,7 +497,7 @@ From the moon?
 From the moon. Basically,
 
 [00:21:16] Art Bell:  
-you know, I would entertain that option if it were given to me. Listen, there's somebody who would like to ask you a quick question on my international line. Where are you calling from?
+You know, I would entertain that option if it were given to me. Listen, there's somebody who would like to ask you a quick question on my international line. Where are you calling from?
 
 [00:21:27] Caller 3 (Larry):  
 Hi, my name is Larry. I'm calling from Sudbury, Ontario, 300 miles north of Toronto.

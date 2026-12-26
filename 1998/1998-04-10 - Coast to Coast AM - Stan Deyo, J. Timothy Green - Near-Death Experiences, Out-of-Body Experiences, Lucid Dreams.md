@@ -1973,7 +1973,7 @@ Okay, well then, let us do it again, my friend.
 Okay,
 
 [02:56:08] Art Bell:  
-we're out.
+We're out.
 
 [02:56:09] J. Timothy Green:  
 I just, I would like to give people my—if people would like to send me a self-addressed stamped envelope, I can send them articles which outline most of these ideas and also reference.
@@ -2117,7 +2117,7 @@ Yes.
 Okay, and I have it. I've had experiences where if I wanted to, I'd you know fall asleep, dream, whatnot, but like in the future, if I wanted and see the future within, I don't know who knows. Yes,
 
 [03:05:47] Art Bell:  
-but what what you also said is that more times than not, or as many times as it does come true, it doesn't come true. In other words, it might be a dire prediction of some sort that doesn't come true. You you there?
+But what what you also said is that more times than not, or as many times as it does come true, it doesn't come true. In other words, it might be a dire prediction of some sort that doesn't come true. You you there?
 
 [03:06:02] Caller 13 (Joe):  
 Yeah.
@@ -2201,7 +2201,7 @@ I'd love to.
 I first read about him in ’94, but you know, they replayed last weekend the Brain Doctor show, and I really enjoyed that show. By the way,
 
 [03:09:49] Art Bell:  
-thank you.
+Thank you.
 
 [03:09:50] Caller 15:  
 But I've wanted to ask Michio Kaku his thoughts on this. But when you really think about it, it would explain so much of the phenomenon, and you know things that happen, experiences like out-of-body experiences. Basically, I guess his theory is that us, so to speak, you know, our consciousness is actually not here; it's in another place, and we're kind of sort of plugged in via our brains into this reality. And when you think about it, so little is known about how our brain actually stores information.
@@ -2564,13 +2564,13 @@ Yeah. So the it seems like
 Dr. Green. I didn't catch all of the show, mind you, but he and Gregg Braden, also a previous guest,
 
 [03:26:35] Art Bell:  
-yes,
+Yes,
 
 [03:26:35] Caller 20 (Steve):  
 and other guests as well. They seem to be suggesting that there's this coming change in human consciousness, and
 
 [03:26:45] Art Bell:  
-well, as a matter of fact, did you hear his voice light up when I said, "Is it possible that there will be a complete breakdown between that side and this side?"
+Well, as a matter of fact, did you hear his voice light up when I said, "Is it possible that there will be a complete breakdown between that side and this side?"
 
 [03:26:55] Caller 20 (Steve):  
 I found that very interesting.
@@ -2582,7 +2582,7 @@ It's like he jumped at that.
 Yeah, yeah, very interesting indeed. In fact, I'm going to be very interested in sending a self-addressed stamped envelope to Dr. Green and getting some information from him. One of the things I was going to ask you was along the lines of lucid dreaming and whatnot. If you'd ever heard of a guy called Dr. Stephen LaBerge,
 
 [03:27:22] Art Bell:  
-that's a familiar name.
+That's a familiar name.
 
 [03:27:23] Caller 20 (Steve):  
 He wrote several books. I think what was one of them, " The Lucidity Dreaming," and what was *Exploring the World of Lucid Dreaming*. And he's the founder of something called the the Lucidity Institute, and they've got newsletters and they do all kinds of scientific research and whatnot. Anyway, if I can get a number or something to you, I heard your message there before about trying to get up guests on and whatnot. I'll try to fax that off to you a contact number or something.
@@ -2693,7 +2693,7 @@ That's right, and it's and it's an incredible amount of it.
 Now, now here's I've got something for you to contemplate. You mentioned atomic energy, and while we're not going to have time to get into,
 
 [03:32:41] Caller 21 (Andrew):  
-there's many things, of course.
+There's many things, of course.
 
 [03:32:43] Art Bell:  
 What your parallel is, I've got this thought for you: a soul, a consciousness, is energy. Correct. Correct. I think we all agree on that.

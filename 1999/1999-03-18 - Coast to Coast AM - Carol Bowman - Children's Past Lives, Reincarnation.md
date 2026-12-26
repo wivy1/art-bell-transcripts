@@ -2024,16 +2024,16 @@ You do not use the sandpaper.
 Yeah, yeah,
 
 [02:55:45] Caller 16 (Kathy):  
-obviously, but it works. You've seen these great big massagers that they use in chiropractors' offices.
+Obviously, but it works. You've seen these great big massagers that they use in chiropractors' offices.
 
 [02:55:50] Art Bell:  
 Yes,
 
 [02:55:52] Caller 16 (Kathy):  
-it beats that hands down. I swear, it feels great. You know, if
+It beats that hands down. I swear, it feels great. You know, if
 
 [02:55:58] Art Bell:  
-well, right now, if you got within a mile of me with that thing, I'd be running. Kind of, I'd be hunched over, but I'd be running.
+Well, right now, if you got within a mile of me with that thing, I'd be running. Kind of, I'd be hunched over, but I'd be running.
 
 [02:56:05] Caller 16 (Kathy):  
 It's fantastic. Now, if for example, you have Ramona run it on you,
@@ -2045,7 +2045,7 @@ try it. Look, she offered to walk on me in high heels, and I'm not going for tha
 But no, sometimes if you are feeling daring and have access to one, just make sure you have like a t-shirt because it'll get a little warm after a while, but
 
 [02:56:31] Art Bell:  
-no,
+No,
 
 [02:56:32] Caller 16 (Kathy):  
 I.
@@ -2255,7 +2255,7 @@ Uh huh. Some disease, I think.
 Maybe that was it. Germs,
 
 [03:09:48] Caller 20 (Harlan):  
-what killed him? I was just thinking-you never, you always see the UFOs in the sky. You never see them landing. Maybe that's
+What killed him? I was just thinking-you never, you always see the UFOs in the sky. You never see them landing. Maybe that's
 
 [03:09:53] Art Bell:  
 a-yeah, maybe it's a
@@ -2417,7 +2417,7 @@ Well, you can email I p p o z or z at I p p o z at hotmail.com.
 Okay,
 
 [03:21:05] Caller 23 (Ross):  
-that's very simple, and then we'll transfer that into our major system and then make it automate the whole thing. Okay, we'll try to keep you informed. I mean, we don't know what sort of woman this is, and we're just following it as it happens.
+That's very simple, and then we'll transfer that into our major system and then make it automate the whole thing. Okay, we'll try to keep you informed. I mean, we don't know what sort of woman this is, and we're just following it as it happens.
 
 [03:21:19] Art Bell:  
 Good enough. All right, that's ippoz at hotmail.com, and I guess you can get updates on what occurs in Oz. That's probably the Oz part. Oz, west of the Rockies. You're on the air.
@@ -2492,10 +2492,10 @@ Yes, sir.
 I had an interesting thought about this with all the talk that's been going on recently about the biological weapons and whatnot, and all the chemicals that you were speaking about last night with your guests, what's concocted in this? As far as you mentioned parts of human DNA and
 
 [03:24:15] Art Bell:  
-well, in this gel that has fallen, they certainly have identified human DNA. There's no question about that. Yes,
+Well, in this gel that has fallen, they certainly have identified human DNA. There's no question about that. Yes,
 
 [03:24:20] Caller 25 (Mark):  
-right. What I was thinking was possibly maybe the government is suspecting a possible biological weapons attack from somebody, and these chemicals that are that are causing people to get sick, as far as all mixed in with the human DNA and some kind
+Right. What I was thinking was possibly maybe the government is suspecting a possible biological weapons attack from somebody, and these chemicals that are that are causing people to get sick, as far as all mixed in with the human DNA and some kind
 
 [03:24:40] Art Bell:  
 of mass inoculation.

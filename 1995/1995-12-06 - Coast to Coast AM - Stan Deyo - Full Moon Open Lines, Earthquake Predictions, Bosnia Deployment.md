@@ -560,7 +560,7 @@ Well, I appreciate your call.
 I love your show, and you have a good evening.
 
 [00:55:44] Art Bell:  
-Thank you. I am a, I'm an ex-military person. I know what it means to follow lawful orders, and I do not agree with the UN. I do not agree with our participation. I don't want our men under command of anybody else. Thank you very much. They need to be under the command of American officers. I agree with that, but I am able in my head to separate that. the United States has made lawful treaties with member nations of the UN. They are lawful treaties. They are the law of the land. When Michael New said he would not adorn that on his uniform, which he was ordered to, he was breaking a portion of the UCMJ that says you will, you will obey lawful orders. And by God, it was lawful. Now, if you don't think it's lawful, you're out here in the private sector. Maybe you have a chance to change it. You get on the phone to Congressman or your senator and tell us to get the hell out of those treaties. To vote to get us out of those treaties, the proper way is for you to do it, for whoever doesn't like it to do it, not for Michael New to do it. First time caller line, you're on the air.
+Thank you. I am a, I'm an ex-military person. I know what it means to follow lawful orders, and I do not agree with the UN. I do not agree with our participation. I don't want our men under command of anybody else. Thank you very much. They need to be under the command of American officers. I agree with that, but I am able in my head to separate that. The United States has made lawful treaties with member nations of the UN. They are lawful treaties. They are the law of the land. When Michael New said he would not adorn that on his uniform, which he was ordered to, he was breaking a portion of the UCMJ that says you will, you will obey lawful orders. And by God, it was lawful. Now, if you don't think it's lawful, you're out here in the private sector. Maybe you have a chance to change it. You get on the phone to Congressman or your senator and tell us to get the hell out of those treaties. To vote to get us out of those treaties, the proper way is for you to do it, for whoever doesn't like it to do it, not for Michael New to do it. First time caller line, you're on the air.
 
 [00:57:13] Caller 10:  
 Hi, is this Art Bell?
@@ -1415,7 +1415,7 @@ Uh huh. All right. All right.
 He's listened to focus groups, Art.
 
 [01:49:25] Art Bell:  
-All right, Doc. Thanks. Look, I know how Clinton does business. you're right. He listens to focus groups, he reads polls, and and he acts based on that. It's called the old wet finger to the wind way of doing politics, and that's our president. All right. First time caller line, you're on the air. Hello.
+All right, Doc. Thanks. Look, I know how Clinton does business. You're right. He listens to focus groups, he reads polls, and and he acts based on that. It's called the old wet finger to the wind way of doing politics, and that's our president. All right. First time caller line, you're on the air. Hello.
 
 [01:49:52] Caller 25:  
 Hello. Yes, sir. This Art Bell.
@@ -1798,7 +1798,7 @@ Yeah. Wow. You know, I sent you a fax what about a week ago, but just before the
 Yes, you did.
 
 [02:08:12] Stan Deyo:  
-Since that time, about 40% of them have converted to action. like Gordon Michael, I try to say to folks, look, if you're in one of the areas that I say look out, you got about a one in three, one in four, maybe better chance that it will actually hit in the next four days. Be prepared. That's the best I can do. But what I've come across here in the last few days since I made that announcement is some information from a guy. I'll have to fax it to you later about what people should do before an earthquake or volcano occurs in their area, what people should do during one in various buildings or locations that they might be in, and what people should do after the disaster if they survive it.
+Since that time, about 40% of them have converted to action. Like Gordon Michael, I try to say to folks, look, if you're in one of the areas that I say look out, you got about a one in three, one in four, maybe better chance that it will actually hit in the next four days. Be prepared. That's the best I can do. But what I've come across here in the last few days since I made that announcement is some information from a guy. I'll have to fax it to you later about what people should do before an earthquake or volcano occurs in their area, what people should do during one in various buildings or locations that they might be in, and what people should do after the disaster if they survive it.
 
 [02:08:54] Art Bell:  
 Right.
@@ -2059,7 +2059,7 @@ People who have not been through earthquakes don't understand it. I've been thro
 I was born and raised in California and never have been afraid of earthquakes, never. But this was worse than anything that I've ever experienced or would want to experience again.
 
 [02:20:38] Art Bell:  
-Right. No, Kathy. Thank you. I understand. I have been through large earthquakes. It is debilitating to the spirit because there's nothing you can do. There's nowhere to run. The whole earth, everything below you, moves. things fall off the wall. You cannot imagine the fear generated by a large earthquake. The lasting fear. There is an immediate fear. There's a kind of a, you know. Eventually, of course, your mind begins to protect itself, and you begin to forget, and it fades as it should for your own protection into the background. You don't want to live with that kind of fear, and so your mind begins to blanket a bit, as it should. East of the Rockies, you're on the air. Hello.
+Right. No, Kathy. Thank you. I understand. I have been through large earthquakes. It is debilitating to the spirit because there's nothing you can do. There's nowhere to run. The whole earth, everything below you, moves. Things fall off the wall. You cannot imagine the fear generated by a large earthquake. The lasting fear. There is an immediate fear. There's a kind of a, you know. Eventually, of course, your mind begins to protect itself, and you begin to forget, and it fades as it should for your own protection into the background. You don't want to live with that kind of fear, and so your mind begins to blanket a bit, as it should. East of the Rockies, you're on the air. Hello.
 
 [02:21:32] Caller 31:  
 Hello, Art.
@@ -2083,7 +2083,7 @@ Well, Supreme Commander Compton, I think, still plans to go down. I don't know h
 Oh, okay. Well, I haven't heard no more. And the thing about the quickening, pretty amazing. I think a lot of people have a lot of feeling about, you know, what's going to happen and stuff.
 
 [02:22:03] Art Bell:  
-Well, I think that's because we are instinctual. We're animals, Steve. Some of us more than others, and we feel things. Thank you. Just like a dog or a cat, and they're domesticated. Probably have fewer instincts than animals live outside. We're animals. We're biological, electro magnetic beings, and we're made up mostly of water. and so if we pay attention, there are signals all around us. All we have to do is listen. Wildcard line, you're on the air.
+Well, I think that's because we are instinctual. We're animals, Steve. Some of us more than others, and we feel things. Thank you. Just like a dog or a cat, and they're domesticated. Probably have fewer instincts than animals live outside. We're animals. We're biological, electro magnetic beings, and we're made up mostly of water. And so if we pay attention, there are signals all around us. All we have to do is listen. Wildcard line, you're on the air.
 
 [02:22:39] Caller 32:  
 Hello, Art. This is 790

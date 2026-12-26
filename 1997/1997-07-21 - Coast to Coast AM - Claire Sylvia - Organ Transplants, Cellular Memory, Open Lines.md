@@ -856,7 +856,7 @@ Right, murderers and serial killers.
 Yes,
 
 [00:56:18] Caller 17:  
-and I had just talked to a man yesterday who is the head of Violence Research Foundation, and he was telling me some very interesting information of what they found out. He was familiar with Professor Professor Rain, who was on the show on the twenty was it twenty twenty or Dateline?
+And I had just talked to a man yesterday who is the head of Violence Research Foundation, and he was telling me some very interesting information of what they found out. He was familiar with Professor Professor Rain, who was on the show on the twenty was it twenty twenty or Dateline?
 
 [00:56:36] Art Bell:  
 Dateline, I think.
@@ -964,7 +964,7 @@ I'd have to split the rating from special effects, probably a nine, but it was s
 Well,
 
 [01:02:19] Caller 18 (Tim):  
-that's the best I could say.
+That's the best I could say.
 
 [01:02:20] Art Bell:  
 Well, tomorrow night I'm going to have Leonard Nimoy on again. I'll say, and I remember that there was nearly always a message, not necessarily political, but in latter episodes, I would say it began to be so. In Star Trek, delivered delivered in about the same way. Do you remember that?
@@ -1000,7 +1000,7 @@ Blythe, California.
 Yeah, I got out a map. I was thinking about that and run a line from Phoenix to Blythe, and these are right above the city of Blythe. And
 
 [01:03:34] Art Bell:  
-and what do they depict?
+And what do they depict?
 
 [01:03:36] Caller 19:  
 Well, there's a cougar, there's a spiral, and there's a snake.
@@ -1054,7 +1054,7 @@ Huh.
 Because I always enjoy the first hour of your show, where you know you introduce things and whatnot,
 
 [01:04:46] Art Bell:  
-set things up, sure.
+Set things up, sure.
 
 [01:04:47] Caller 20:  
 Yeah, on the old station. After when you change time, when we come in the second hour, it was really
@@ -1162,7 +1162,7 @@ Might not enjoy it as much. A Howard Stern fan or a radio person would really lo
 Well, let me ask you this: you know, I'm sure you recognize my voice. You know, I always bring Howard up. Of course. But I will say this, to be fair, though: do you not think the film was somewhat disingenuous in how they presented some things? Like,
 
 [01:07:09] Art Bell:  
-for example, what?
+For example, what?
 
 [01:07:10] Caller 20:  
 Well, like you know, when he left Washington, it was after that plane crashed into the bridge and the Potomac, and all that. You know the story I'm talking about?
@@ -1294,7 +1294,7 @@ No question about it.
 And the evidence are pointing to
 
 [01:11:53] Art Bell:  
-as a matter of fact, cats as watch cats. Cats are so good; they even see things that are not apparent to the human eye.
+As a matter of fact, cats as watch cats. Cats are so good; they even see things that are not apparent to the human eye.
 
 [01:12:01] Caller 22 (Robert):  
 That's correct.
@@ -1306,7 +1306,7 @@ And attack them.
 Well,
 
 [01:12:04] Art Bell:  
-constantly. I mean, haven't you ever seen your cat run across the room and jump on something that wasn't there? Well, just because you couldn't see it doesn't mean it wasn't there.
+Constantly. I mean, haven't you ever seen your cat run across the room and jump on something that wasn't there? Well, just because you couldn't see it doesn't mean it wasn't there.
 
 [01:12:13] Caller 22 (Robert):  
 That's right.
@@ -1318,7 +1318,7 @@ And they got it, and they saved you.
 Well, I'm just appreciative of the fact that they're publishing a magazine that explains to the novice how intelligent cats are, so they can better understand their own pets. And anyway, I just wanted to mention that fact for those people that are always trying to defend their cats because they love them and they just don't know what to say. And so, anyway, the
 
 [01:12:41] Art Bell:  
-well, that was that was very nice of you, and I appreciate it. And it's obvious to me, and has been for a long time, that cats are brighter than dogs. Dogs are lovable, happy to see you, and will lick you to death and jump all over you. Cats are far more refined, and they're glad to see you, but they don't have to express it by lapping your face. First time caller line, you're on the air. Hi.
+Well, that was that was very nice of you, and I appreciate it. And it's obvious to me, and has been for a long time, that cats are brighter than dogs. Dogs are lovable, happy to see you, and will lick you to death and jump all over you. Cats are far more refined, and they're glad to see you, but they don't have to express it by lapping your face. First time caller line, you're on the air. Hi.
 
 [01:13:05] Caller 23 (Terry):  
 Hi, Art. This is Terry from San Diego, California.
@@ -2944,7 +2944,7 @@ Oh, okay. I just thought that was interesting. Oh, it is. And in Georgia, did yo
 Yes, as a matter of fact. And then I got a message from the Lagrange MUFON guy who said we didn't know anything about it, and he gave me a fax number, and I said I'd be glad to send you all I've got on it, and I tried to, and his fax number was no answer, non-operative during the hours he said it was there. But let me read this to you. "Dear Art, I heard about the Lagrange UFO on your show, but I thought it had been declared to be a hoax. Then I received this week's copy of UFO Roundup, a weekly email publication, and lo and behold, V-shaped UFO appears over Lagrange, Georgia, Last weekend, at the same time, white UFOs were flying over Arizona. Radio station WGST in Georgia reported a UFO being seen over the last few nights over Lagrange. Morning DJ Ian Punnett, is that correct? P-O-N-N-E-T, reportedly interviewed the captain of the Lagrange PD about the incidents. The UFO was seen to hover, quote, for an extended period of time, end quote, on the night of Sunday, July 13, 1997. The object appeared to hover at an altitude of approximately 10,000 feet, or 3,030 meters. It was substantial in size and had the same characteristics V-shaped plus lights of the UFOs recently sighted in Phoenix. It was reportedly seen by thousands of people. On June 24th, pilot Jerry T. encountered unusual phenomena while flying over Lagrange. He reported while flying VFR visual flight rules at 5,000 feet in clear air under a perfectly smooth heavy overcast layer at 8,000. I saw what appeared to be five holes in the clouds about 5 miles east of Lagrange. The holes were perfectly round and approximately 300 yards, 900 feet, or 270 meters in size. Below each cloud was a residue of cloud that was very thin and transparent. It appeared to me that something punched downward, creating the holes and pushing some of the cloud vapor with it. Jerry ruled out air turbulence, pointing out that turbulence, depending on altitude, would cause the clouds to mix, erasing the hole. These openings remained intact for more than half an hour." So there you are.
 
 [03:04:17] Art Bell:  
-first time caller line. You're on the air.
+First time caller line. You're on the air.
 
 [03:04:19] Art Bell:  
 Hi.

@@ -1221,7 +1221,7 @@ here's what I think they do: when something really big like that happens and the
 Yeah,
 
 [01:48:19] Art Bell:  
-that's yeah. That's really what I think.
+That's yeah. That's really what I think.
 
 [01:48:20] Caller 15:  
 Yeah, unfortunately, that tends to be the way it happens. But yeah, you had Jim Marrs on the other day, and yeah, I just off the top of my head, I thought it might be a good idea for to get a sort of roundtable discussion going.
@@ -1266,7 +1266,7 @@ Now we're losing.
 Yeah,
 
 [01:49:25] Art Bell:  
-losing you, losing you. Are you there?
+Losing you, losing you. Are you there?
 
 [01:49:29] Caller 16 (Mike):  
 Yeah, I'm here.

@@ -3042,7 +3042,7 @@ You mean he's ready now to tell us where he got that photograph?
 Probably not. But
 
 [03:06:12] Art Bell:  
-well, then I'm not going to have him back on the show.
+Well, then I'm not going to have him back on the show.
 
 [03:06:14] Caller 46:  
 Well, what's up there now is that he's doing a weekly public demonstration of remote viewing, where anybody that wants to is supposed to be able to tell them to remote view something and see if they get it accurately or not. And also, he has up there a free manual that teaches you how to remote view, which I think may put Sytec out of business with and Ed Dames since Ed Dames is charging.
@@ -3147,7 +3147,7 @@ Unfortunately, no.
 No,
 
 [03:09:59] Caller 47 (Willow):  
-haven't yet.
+Haven't yet.
 
 [03:10:00] Art Bell:  
 It's going to run on C-SPAN in the morning.
@@ -3258,7 +3258,7 @@ amusing.
 Yeah,
 
 [03:16:08] Art Bell:  
-maybe sad. The fact,
+Maybe sad. The fact,
 
 [03:16:10] Caller 49 (Keith):  
 in a way,
@@ -3501,7 +3501,7 @@ No, I haven't. I'm a long haul trucker. I'm out here on the road.
 Nice. Well,
 
 [03:25:32] Caller 54:  
-but you might want to read that article, you know, and see what you think. See how plausible it is.
+But you might want to read that article, you know, and see what you think. See how plausible it is.
 
 [03:25:37] Art Bell:  
 Huh. All right. Well, maybe I will. Maybe I'll get that chance. But the plausibility of it being government anything after yesterday goes down by about a hundred percent. It was truly an insult. So I don't know what Popular Mechanics did. Just about everybody is going to be writing about Roswell as the anniversary comes up. Why would the Air Force, why or why or why would the Air Force, come and do this just ahead of the Roswell anniversary? Ah, knowing that it would do nothing but hype the whole thing up, they did absolutely nothing to lower the noise level of those who know there was a crash at Roswell. Only to raise it. Wild card line, you're on the air. Hi.

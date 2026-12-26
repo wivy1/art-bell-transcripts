@@ -233,7 +233,7 @@ Yeah.
 I wanted to hear more about that, and
 
 [00:28:58] Art Bell:  
-well, a lot of what she said, of course, was right down as you well know the alley of Richard C. Hoagland. But then I think when she got to some of the other stuff, I was thinking Richard's out there jumping up and down, you know, because it began with tetrahedral. Yeah. But then, but then, but then it degenerated to you can't see stars in space and a vegetation and trees on the moon, and I bet Richard sat back down again.
+Well, a lot of what she said, of course, was right down as you well know the alley of Richard C. Hoagland. But then I think when she got to some of the other stuff, I was thinking Richard's out there jumping up and down, you know, because it began with tetrahedral. Yeah. But then, but then, but then it degenerated to you can't see stars in space and a vegetation and trees on the moon, and I bet Richard sat back down again.
 
 [00:29:25] Caller 3 (Vince):  
 Yeah, yeah. I know that tetrahedral device. I wish I could get my hands on that thing and walk into my local Old Navy store, and I'd probably get some real good deals over there.
@@ -257,7 +257,7 @@ A couple? Just a couple?
 Well,
 
 [00:29:54] Art Bell:  
-okay. All right. Where are you?
+Okay. All right. Where are you?
 
 [00:29:56] Caller 4 (Steve):  
 Ogden, Utah.
@@ -296,7 +296,7 @@ Yeah, to some extent.
 So do I. Do you think that the number of cases now hundreds, when you count all I'm hearing about across the country, would be? I mean, they're going to come forward with a microbiologist of some sort soon, if they do run the story. Who will say we all carry this, and this number of cases is not unreasonable for this time of year, and it just condition. Do you are are you going to believe him when he says that?
 
 [00:31:01] Caller 4 (Steve):  
-no. Yeah, because, like I said, I have read that story, and I, I, you know, it's very realistic as far as what we're hearing today, and it was written at least three or four years ago.
+No. Yeah, because, like I said, I have read that story, and I, I, you know, it's very realistic as far as what we're hearing today, and it was written at least three or four years ago.
 
 [00:31:12] Art Bell:  
 The question is, why would this thing? I do agree it's been with us. I mean, we carry it around all of us. Why is it suddenly turning against us? That's the question.
@@ -1622,7 +1622,7 @@ Right.
 And it's very well documented. He was able to medically diagnose thousands of people,
 
 [02:22:10] Dale Graff:  
-yes.
+Yes.
 
 [02:22:11] Art Bell:  
 I guess if he'd been alive and in the military, probably would have been in your program, huh?
@@ -1721,7 +1721,7 @@ Yeah, that's like you know that's like witchcraft.
 Well,
 
 [02:26:56] Art Bell:  
-ah, yeah, no, it really is. It is.
+Ah, yeah, no, it really is. It is.
 
 [02:26:58] Dale Graff:  
 It does sound like that.
@@ -1742,7 +1742,7 @@ I think there's going to be a lot of analytical overlay. To quote a term from th
 Okay, but here's my take on it: remote viewing, remote sensing, whatever it is we want to call it, psi ability,
 
 [02:28:30] Dale Graff:  
-yeah,
+Yeah,
 
 [02:28:30] Art Bell:  
 is just a power or an ability, or I don't care, pick your word. But if you can, for example, heal somebody, if you can cause an irregular heartbeat to become regular, and we know science knows, for example, yogis can literally stop their own heart. Now, so so if you could, if you could literally heal somebody or help them, then it seems to me you could take somebody with a regular heartbeat and make it irregular. But that's just me. I look at as a power that could be used either way.
@@ -1763,7 +1763,7 @@ West Virginia. All right. Welcome to the program.
 I wanted to ask Mister Graff some questions. I wanted to know if he had ever run across knowledge of an ASA Army Security Agency program that was similar to his. It was called War Mage, and was back in the late ' 60s, like '67, '68 on. That used so-called volunteer GIs and enhanced their natural psychic abilities. The use of psychotropic drugs and hypnosis. And as my understanding, this place that was run out of a place called. Vint Hill Farm in Virginia. Now, Vint Hill Farm is an ASA base that's operated by the Signal Corps. You ever heard of like
 
 [02:30:31] Art Bell:  
-what was the what was sir what was the name of the operation again?
+What was the what was sir what was the name of the operation again?
 
 [02:30:35] Caller 10:  
 War Mage, capital W A R space capital M A G E
@@ -2111,7 +2111,7 @@ Well, well, my whole thing was I've read Psychic Warrior, yes, which is a fantas
 Well, Mr. Graff was the director of Operation Stargate. How's that? I mean,
 
 [02:50:40] Caller 14:  
-well, the whole thing is, I've read Psychic Warrior, and the name Stargate was, you know, I guess was Morehouse before Mr. Graff.
+Well, the whole thing is, I've read Psychic Warrior, and the name Stargate was, you know, I guess was Morehouse before Mr. Graff.
 
 [02:50:48] Art Bell:  
 That we can answer, I suppose. Where did Morehouse come in?
@@ -2138,7 +2138,7 @@ Is there any defense against remote viewing? In other words, if you are the Russ
 Well, I've seen people speculate on this, and I've talked about this a number of times with the project people. And if if you really really want to keep something from being perceived paranormally or through remote viewing or whatever,
 
 [02:52:52] Art Bell:  
-yes.
+Yes.
 
 [02:52:53] Dale Graff:  
 Then one one tactic would be to have lots of similar objects or things around. You know, just a concept to get the idea.
