@@ -1007,7 +1007,7 @@ Yeah, this is really fantastic information. I was a an MP assigned to the First 
 Well, I've heard about the large numbers of Iraqi men, women, and children that were found dead with no discernible cause of death. What we don't know is who used what on whom.
 
 [01:49:06] Art Bell:  
-But what we but what we do know is the Iraqis used gas against their own on several occasions. Joyce, hold on. We'll be right back.
+But what we do know is the Iraqis used gas against their own on several occasions. Joyce, hold on. We'll be right back.
 
 [01:50:59] Art Bell:  
 My guest is Joyce Riley. She treated Gulf War vets. She got sick, and now she's trying to expose what's really going on with whatever was released over there? And we'll get back to her in a moment.

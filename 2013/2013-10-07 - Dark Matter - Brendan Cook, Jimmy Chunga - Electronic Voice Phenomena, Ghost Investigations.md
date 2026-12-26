@@ -2753,7 +2753,7 @@ Say, thank you for such a great show. I don't know whether to turn it off or...
 I understand.
 
 [03:08:14] Caller 6:  
-One interesting, freaky, spooky show you guys have, and I thank the two guests for going out to gather this stuff. And I got, I got two quick questions, and I'll hang up and listen. But have either one of you ever experienced before you heard the audio on it, either a room temperature difference or some presence, you know, in the room where you got recording? And have you ever had anybody actually identify one of those voices, like the woman that got her neck broke?
+One interesting, freaky, spooky show you guys have, and I thank the two guests for going out to gather this stuff. And I got two quick questions, and I'll hang up and listen. But have either one of you ever experienced before you heard the audio on it, either a room temperature difference or some presence, you know, in the room where you got recording? And have you ever had anybody actually identify one of those voices, like the woman that got her neck broke?
 
 [03:08:45] Art Bell:  
 Got it. All right. So I think number two is on the ID. Well, yes. Clearly, they identified some of the people who had specific injuries or mortal injuries in this case. Right, guys.

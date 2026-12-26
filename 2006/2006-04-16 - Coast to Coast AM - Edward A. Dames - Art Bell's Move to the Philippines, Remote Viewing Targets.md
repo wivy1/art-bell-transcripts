@@ -620,7 +620,7 @@ Okay. The again, you were talking. You were mentioning what I consider my failur
 What can you tell us about her?
 
 [00:54:10] Edward A. Dames:  
-I took the I took the project on. I'm going to tell you something better. I took the project on only because my heart went out to Dave Holloway, her father. After reading after I read an excerpt from his book on the web, I couldn't help but put myself in his place. Usually, I only go after younger children because they're innocent. They're totally innocent, and evil's got got them. And we feel drawn to those cases more than others. But it was just pretty heartrending to read that.
+I took the project on. I'm going to tell you something better. I took the project on only because my heart went out to Dave Holloway, her father. After reading after I read an excerpt from his book on the web, I couldn't help but put myself in his place. Usually, I only go after younger children because they're innocent. They're totally innocent, and evil's got got them. And we feel drawn to those cases more than others. But it was just pretty heartrending to read that.
 
 [00:54:41] Art Bell:  
 Well, if you want to stick your neck out on Holloway, go ahead.

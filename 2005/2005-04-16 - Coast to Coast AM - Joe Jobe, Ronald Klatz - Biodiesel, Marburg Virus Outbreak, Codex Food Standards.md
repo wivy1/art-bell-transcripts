@@ -569,7 +569,7 @@ Well, they know that it it's that it it can be carried or it can be transmitted 
 Well, as sorry as I am for those in Africa, and I'm sure most Americans would join me in this, I read this horrid little novel recently, which actually was, I'm afraid, quite good. And it was a scenario in which, in this case, there was a horrible outbreak of something not even as bad as Marburg in China, and a couple of Al Qaeda terrorists went in and got blood samples, and they went away to a secret little location and started culturing this crap, and set it loose. Well, that would seem like a valid worry with respect to Marburg. I mean, for example, if somebody got a Marburg sample of the current Marburg in Africa and let it loose in Chicago,
 
 [00:58:08] Ronald Klatz:  
-It would not be pretty. It seems to be this new this new strain, and one again wonders how it went from a 23% lethality to you know its current 90% plus lethality.
+It would not be pretty. It seems to be this new strain, and one again wonders how it went from a 23% lethality to you know its current 90% plus lethality.
 
 [00:58:25] Art Bell:  
 Anybody have any thoughts like you?

@@ -2567,7 +2567,7 @@ Yeah, yep, that's me.
 Well, I just wanted to say a couple things about good old Charlie Liberal. I couldn't hardly stand sitting there listening to him.
 
 [02:57:02] Art Bell:  
-It's so repetitive and so predictable that I guess I'm getting. It's almost like an immunity, you know, when you get you get hit with something so many times, you finally start getting immune to it. It's just sort of like la da da da. You guys, you guys, you cruel guys, you child killers, blah blah blah.
+It's so repetitive and so predictable that I guess I'm getting. It's almost like an immunity, you know, when you get hit with something so many times, you finally start getting immune to it. It's just sort of like la da da da. You guys, you guys, you cruel guys, you child killers, blah blah blah.
 
 [02:57:21] Caller 45 (Don):  
 That was getting kind of repugnant to me. The idea that I would ever allow my grandparents or my children or anybody to suffer because of what I believed it just made me feel like he was calling me dirt other bad words.

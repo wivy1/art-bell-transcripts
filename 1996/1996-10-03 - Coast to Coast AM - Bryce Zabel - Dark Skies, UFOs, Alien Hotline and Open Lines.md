@@ -1133,7 +1133,7 @@ California.
 California, all right. Bryce, what about God? You know, she mentioned God. Will the series, in any way, touch on a creative force?
 
 [01:18:28] Bryce Zabel:  
-I think you can't do a series about another life form that is perceived as a hostile one to ours, and not get involved with what is God and is God God to everybody, and I think these are all issues. And in fact, I must tell you, we're doing an episode that takes place during the Alaska earthquake, where it's about it's about faith and whether you know what you believe in and so forth, and is quite interesting. The issue you raise, listen, I don't have any great answers to the ultimate mystery of the universe, but I think that you cannot do a show of this level without looking square in the eye of the idea of a creator and coming up with at least some take on it. So we'll give it a shot.
+I think you can't do a series about another life form that is perceived as a hostile one to ours, and not get involved with what is God and is God God to everybody, and I think these are all issues. And in fact, I must tell you, we're doing an episode that takes place during the Alaska earthquake, where it's about faith and whether you know what you believe in and so forth, and is quite interesting. The issue you raise, listen, I don't have any great answers to the ultimate mystery of the universe, but I think that you cannot do a show of this level without looking square in the eye of the idea of a creator and coming up with at least some take on it. So we'll give it a shot.
 
 [01:19:17] Art Bell:  
 Will you play with the concept that those aliens created us?

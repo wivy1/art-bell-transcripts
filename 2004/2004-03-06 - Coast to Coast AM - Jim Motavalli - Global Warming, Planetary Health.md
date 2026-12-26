@@ -1788,7 +1788,7 @@ Well, I'm not sure. Those. I mean, that's a proposal. I'm not sure that that is 
 Nationally, we've got giant increases in asthma rates anyway.
 
 [02:29:24] Jim Motavalli:  
-We do, we do, and I think that's going to create a battle. Many of the plants we're talking about, the coal-fired power plants, are grandfathered in. They've been there for a long time. They predate anyone's worrying about their emissions, and some of these plants are antiquated. But some of the some of the anti-pollution laws we have permit these plants to continue to be operated on an historic basis, and I think that's unfortunate. But coal is very cheap compared to natural gas, as the caller said.
+We do, we do, and I think that's going to create a battle. Many of the plants we're talking about, the coal-fired power plants, are grandfathered in. They've been there for a long time. They predate anyone's worrying about their emissions, and some of these plants are antiquated. But some of the anti-pollution laws we have permit these plants to continue to be operated on an historic basis, and I think that's unfortunate. But coal is very cheap compared to natural gas, as the caller said.
 
 [02:29:58] Art Bell:  
 Sure.

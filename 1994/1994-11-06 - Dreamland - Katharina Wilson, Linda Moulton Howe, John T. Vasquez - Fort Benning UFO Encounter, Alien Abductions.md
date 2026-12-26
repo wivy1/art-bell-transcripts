@@ -886,7 +886,7 @@ That really is the truth.
 Yeah, and that's something that's you know that's something that you know maybe it's just this little window over here with this beam of light shining through that you know it's just this little bit of belief that we're going to go in that direction. But I still have it there. It's not I just can't totally close off my mind to that possibility.
 
 [01:14:40] Art Bell:  
-Well, it's called it's called an open mind, Katharina.
+Well, it's called an open mind, Katharina.
 
 [01:14:43] Katharina Wilson:  
 Yeah, well, I guess

@@ -1093,7 +1093,7 @@ And the reason I want to bring it up to you is I remember way back during your H
 I wonder if I would do that. I mean, I have a big mouth, but if it was really a haunted house, would I go there and do a show? I might.
 
 [01:07:00] Caller 11 (Jeff):  
-Well, let me tell you this little this little story.
+Well, let me tell you this little story.
 
 [01:07:02] Art Bell:  
 And there might be dead air about in the middle of it.

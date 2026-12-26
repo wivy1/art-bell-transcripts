@@ -2296,7 +2296,7 @@ Sure.
 We eliminate differences, right? Like the Chinese say, you pound down the nail that sticks up.
 
 [02:25:12] Caller 33:  
-Well, in terms of in terms of what you've seen, and in terms of your belief, and in terms of the feedback that you receive from your callers,
+Well, in terms of what you've seen, and in terms of your belief, and in terms of the feedback that you receive from your callers,
 
 [02:25:20] Art Bell:  
 The answer has to be I have no idea. You're going to ask me if I believe.

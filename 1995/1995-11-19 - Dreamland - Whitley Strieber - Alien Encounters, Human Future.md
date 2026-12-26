@@ -749,7 +749,7 @@ Without our permission, spending our money on this without this whole secret, th
 Well, that sounds good, but it's not going to happen.
 
 [01:07:49] Whitley Strieber:  
-No, it's not. And I'll tell you why it's not. Because the politicians in power, the people in power, they like that black that black hole to drop a lot of money into into their own into their own districts and so forth. I mean, of course.
+No, it's not. And I'll tell you why it's not. Because the politicians in power, the people in power, they like that black hole to drop a lot of money into into their own into their own districts and so forth. I mean, of course.
 
 And in addition to that, the FBI gets stuff on these guys, and they come under control, and and they come to the point where there's things they can and can't do. I mean, I've seen that happen with federal judges right in my hometown.
 

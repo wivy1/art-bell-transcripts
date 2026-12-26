@@ -1834,7 +1834,7 @@ Well, you know what? I'm betting Texans will want to stay in the union.
 Well, it depends. A lot of people, a lot of people here in Texas have long thought that it was Texas would have been better off not getting into the union at all.
 
 [02:07:27] Art Bell:  
-Well, that is spilt milk, sir. Thank you. The question now is whether Texas wants to leave the union. And while there is a special provision within the constitution of the state of Texas, my bet is that aside from a small, relatively small group of people, the majority of Texans are quite pleased to be part of the USA. So I don't, I don't look for their picking up their Texas sticks and leaving any time soon. East of the Rockies, you're on the air. Hello.
+Well, that is spilt milk, sir. Thank you. The question now is whether Texas wants to leave the union. And while there is a special provision within the constitution of the state of Texas, my bet is that aside from a small, relatively small group of people, the majority of Texans are quite pleased to be part of the USA. So I don't look for their picking up their Texas sticks and leaving any time soon. East of the Rockies, you're on the air. Hello.
 
 [02:08:02] Caller 27:  
 Hi. Howdy. I'm calling from the Virgin Islands.

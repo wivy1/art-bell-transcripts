@@ -2039,7 +2039,7 @@ Well, I usually don't play that up too much because that puts suggestions in peo
 Never, nevertheless, it's a really good question. This time, you alluded to the fact that there might be some dangers. What are they?
 
 [02:45:30] Dale Graff:  
-I think if you don't have a balanced lifestyle, you can let your fantasies get in the way. So there is that danger, and the danger is from within. It's from your own ego getting out of control, or whatever might happen when you take you take yourself too seriously.
+I think if you don't have a balanced lifestyle, you can let your fantasies get in the way. So there is that danger, and the danger is from within. It's from your own ego getting out of control, or whatever might happen when you take yourself too seriously.
 
 [02:45:47] Art Bell:  
 Monsters from the id.

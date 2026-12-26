@@ -2057,7 +2057,7 @@ And leadership.
 I wouldn't want to press for, for example, a demonstration of a miracle. But I'm telling you, in this modern world, Robert, to preach what you're preaching is fine, and there's a lot of people doing it, and the world is still headed down that same rough road we talked about a little while ago. They're preaching their hearts away and using God's name and others in trying to get things redirected. So you're going to have to have more than good words to turn things around.
 
 [02:26:37] Robert D. Miles:  
-Well, and I think that's why we need the demonstrations. We need the we need the communities. We need the examples of people doing things that are positive, and then those need to be shown, and they need to be brought into the minds of people that they can do it too, and that they can work together and they can create together. I mean, look what we did with our space program when we had the goals, when we were looking at expansion instead of contraction.
+Well, and I think that's why we need the demonstrations. We need the communities. We need the examples of people doing things that are positive, and then those need to be shown, and they need to be brought into the minds of people that they can do it too, and that they can work together and they can create together. I mean, look what we did with our space program when we had the goals, when we were looking at expansion instead of contraction.
 
 [02:27:06] Art Bell:  
 Yes.

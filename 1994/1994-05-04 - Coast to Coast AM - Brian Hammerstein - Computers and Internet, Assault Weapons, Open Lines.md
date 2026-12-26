@@ -2816,7 +2816,7 @@ It certainly is, and I'll tell you what I'm going to do. I'm going to give a goo
 
 And so, in celebration of that apparent obvious fact, if you're in Eugene, Oregon, well, that's not true. There are 50,000 watt radio stations. So, actually, let's hold it open for anybody listening to KPNW at 1-800-618-8255. a half hour of purity celebration of KPNW, unilaterally extending the hours of the program, 1-800-618-8255,
 
-and next hour I will do another one on one on the issue of the assault, of the assault rifles. How does that sound, folks?
+and next hour I will do another one on one on the issue of the assault rifles. How does that sound, folks?
 
 On our toll free line, you're on the air. Good morning. Morning. Hello there.
 

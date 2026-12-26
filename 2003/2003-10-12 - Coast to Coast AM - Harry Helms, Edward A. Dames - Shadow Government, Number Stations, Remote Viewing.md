@@ -11,7 +11,7 @@ From the high desert and the great American Southwest, I bid you all good evenin
 Good evening, Art.
 
 [00:07:06] Art Bell:  
-Good evening, Harry. Hey, I'm gonna I'm gonna do a switcheroo on you here, and we're gonna talk about radio and pirate stuff in a minute. I want to talk about your new book, *Inside the Shadow Government*, and I and we're gonna have to be quick about this, but lay it on me. I usually stay away from this kind of thing, but what the hell? What I mean is, the shadow government real?
+Good evening, Harry. Hey, I'm gonna do a switcheroo on you here, and we're gonna talk about radio and pirate stuff in a minute. I want to talk about your new book, *Inside the Shadow Government*, and I and we're gonna have to be quick about this, but lay it on me. I usually stay away from this kind of thing, but what the hell? What I mean is, the shadow government real?
 
 [00:07:29] Harry Helms:  
 Yes, indeed, Art, and it is the standby plans that our government has in case of a catastrophic attack on the United States that would, in effect, decapitate our national leadership.

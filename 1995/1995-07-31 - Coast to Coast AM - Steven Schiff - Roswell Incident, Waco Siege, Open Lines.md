@@ -788,7 +788,7 @@ In other words, what I think is starting to come out of the hearings is that the
 Against. I understand all advice of people who knew about cults.
 
 [01:00:23] Steven Schiff:  
-Well, they got mixed advice on it. I would say this: the question is, when they briefed the attorney general, did they eliminate the possible counter counter scenarios of David Koresh coming out because they didn't believe it, or did they explain everything? In other words, when they went to Janet Reno, did they just say, "Well, there's no hope for anything, any kind of peaceful surrender"? Therefore, we've got to just do something here, without ever telling the attorney general all of the all of the possibilities.
+Well, they got mixed advice on it. I would say this: the question is, when they briefed the attorney general, did they eliminate the possible counter counter scenarios of David Koresh coming out because they didn't believe it, or did they explain everything? In other words, when they went to Janet Reno, did they just say, "Well, there's no hope for anything, any kind of peaceful surrender"? Therefore, we've got to just do something here, without ever telling the attorney general all of the possibilities.
 
 It seems to me that they had an obligation to explain all of the possibilities, even if they didn't believe that David Koresh would come out. I think they had an obligation to tell the attorney general what was going on, and I hope, among other things, we'll find out tomorrow if that was done.
 

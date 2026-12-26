@@ -1486,7 +1486,7 @@ The the chemicals and many of those things that's another story. I see much of t
 Water water, worth the price of gold.
 
 [02:20:17] Gordon-Michael Scallion:  
-Right. I mean, who? I wouldn't have believed 10 years ago that you know you're buying a bottle of water for a couple of dollars. True. And so you know it's going to increase that that much. So we're going to have problems. We solve some of the problems. Other the problems are going to be difficult. Fresh drinking water is going to be going to be a major problem. There will be some technology that will come out, filtration systems. There'll be a lot of that that will be it'll be forced out. We already have these technologies.
+Right. I mean, who? I wouldn't have believed 10 years ago that you know you're buying a bottle of water for a couple of dollars. True. And so you know it's going to increase that that much. So we're going to have problems. We solve some of the problems. Other the problems are going to be difficult. Fresh drinking water is going to be a major problem. There will be some technology that will come out, filtration systems. There'll be a lot of that that will be it'll be forced out. We already have these technologies.
 
 [02:20:48] Art Bell:  
 It would it would have to. One other question. We now have AIDS. We have other things that are attacking us. We have Ebola Zaire, and Ebola, several other varieties, things that are attacking human beings, diseases, the flesh eaters, the rest of it, that are occurring now on a scale that rivals the increase in activity in every other area we've talked about. What's going on with disease?

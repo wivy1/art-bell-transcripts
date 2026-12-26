@@ -734,7 +734,7 @@ Do? Well, you know, probably nobody has had as much feedback on this type of wor
 Mm. Sure.
 
 [01:34:53] Gordon-Michael Scallion:  
-Total denial. The next phase was that you know you start having dreams and nightmares, and so you say, "Well, I'll tell some of my closest friends," and then you do that, and they react. In that case, not positively, so you withdraw again, and then the dreams and nightmares will continue, and then you you finally it out, and then all of a sudden, before you know it, the information is out there. Now, for myself, what I've done is I said, I believe that you know, there's no way to totally protect yourself from anything. I mean, you can be you can be in the city like New York City tonight, you know, celebrating. You can be in a crowd and having a great time, and and somebody who you know who just like you know attack Harrison. You know, you just don't know what can happen.
+Total denial. The next phase was that you know you start having dreams and nightmares, and so you say, "Well, I'll tell some of my closest friends," and then you do that, and they react. In that case, not positively, so you withdraw again, and then the dreams and nightmares will continue, and then you you finally it out, and then all of a sudden, before you know it, the information is out there. Now, for myself, what I've done is I said, I believe that you know, there's no way to totally protect yourself from anything. I mean, you can be in the city like New York City tonight, you know, celebrating. You can be in a crowd and having a great time, and and somebody who you know who just like you know attack Harrison. You know, you just don't know what can happen.
 
 [01:35:45] Art Bell:  
 Yeah, here he was with giant fences and 24-hour day guards and all the rest of it, and it happened anyway.
@@ -757,7 +757,7 @@ It's done. I'm ready, and yeah, I've done what I can do.
 Right.
 
 [01:36:55] Gordon-Michael Scallion:  
-And then what I do is I make sure I spend my time trying to be centered and listen to those little urges inside that say you know don't do this or do this, and sometimes it just says don't do anything now. That's the hardest part. You know, listening to the fact of do nothing, wait for the next cycle to come along. You know, for your next guidance. So you know, it's the final clue is that you have to you have to really go deep within, and you have to learn to trust what you're getting. And if you're following that, and you're following your path, whatever you need, financially or healthwise or safety, you know, it'll be it'll be provided.
+And then what I do is I make sure I spend my time trying to be centered and listen to those little urges inside that say you know don't do this or do this, and sometimes it just says don't do anything now. That's the hardest part. You know, listening to the fact of do nothing, wait for the next cycle to come along. You know, for your next guidance. So you know, it's the final clue is that you have to really go deep within, and you have to learn to trust what you're getting. And if you're following that, and you're following your path, whatever you need, financially or healthwise or safety, you know, it'll be it'll be provided.
 
 [01:37:40] Art Bell:  
 Is your guidance about these events becoming more or less urgent than it was, say, a year or two years ago?

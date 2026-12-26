@@ -1898,7 +1898,7 @@ As the caller mentioned earlier, and I heard it mentioned to Ian. Not getting in
 That's probably a pretty good point.
 
 [02:49:26] David Hagberg:  
-I think it's a I think it's a very good point. I think it's a continually developing sort of a belief system, and he gathers people around him who I don't know if they're violent, but I think there are people who are at the end of their tether, who say to themselves, "What I'm doing right now seems to go nowhere. I need some sort of a cause, whatever it may be, and I need somebody, something to believe in." And bin Laden seems to you know be spitting into the wind against a gigantic evil Satan. And yeah, I think you are exactly- you are right on with it, but I don't think it's a done deal yet. I think it's a constantly evolving, a constantly changing and he'll fit his religious notions with whatever is happening at the moment, whatever suits him.
+I think it's a very good point. I think it's a continually developing sort of a belief system, and he gathers people around him who I don't know if they're violent, but I think there are people who are at the end of their tether, who say to themselves, "What I'm doing right now seems to go nowhere. I need some sort of a cause, whatever it may be, and I need somebody, something to believe in." And bin Laden seems to you know be spitting into the wind against a gigantic evil Satan. And yeah, I think you are exactly- you are right on with it, but I don't think it's a done deal yet. I think it's a constantly evolving, a constantly changing and he'll fit his religious notions with whatever is happening at the moment, whatever suits him.
 
 [02:50:23] Art Bell:  
 So a new religion, sort of.

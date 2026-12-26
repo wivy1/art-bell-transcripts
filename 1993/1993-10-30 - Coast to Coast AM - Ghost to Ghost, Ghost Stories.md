@@ -423,7 +423,7 @@ All right. Anyway, listen, I had an experience with a Ouija board, and just a no
 So how then, if that's the case, do you account for some of the stories like we've heard this morning-the lady with the car and no brakes, spirits that seem to be those of departed loved ones that are here to help?
 
 [00:48:19] Caller 7:  
-Well, a lot of times, you know, you don't have the full stories. A lot of a lot of these spirits may be, you know, intending to appear as benevolent when, in fact, the intentions may be very malign. That's not what I wanted to talk about. I want to give you my own experience very quickly.
+Well, a lot of times, you know, you don't have the full stories. A lot of these spirits may be, you know, intending to appear as benevolent when, in fact, the intentions may be very malign. That's not what I wanted to talk about. I want to give you my own experience very quickly.
 
 [00:48:33] Art Bell:  
 Sure.

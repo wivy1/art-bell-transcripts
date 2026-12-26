@@ -1581,7 +1581,7 @@ Yeah, well, not even, but in other words, the actual frequency is published on t
 So even amateurs with good ham equipment may have a shot, although because it's so weak, I mean this is a hundred and fifty foot dish. I think that it's going to be a little bit beyond your rig. Okay.
 
 [02:20:55] Art Bell:  
-Well, you know, I've got some really good UHF radios that cover that cover that frequency, and I've got a nice twelve and a half foot dish. Nothing I know.
+Well, you know, I've got some really good UHF radios that cover that frequency, and I've got a nice twelve and a half foot dish. Nothing I know.
 
 [02:21:03] Richard C. Hoagland:  
 Well, the problem is that if they're listening at the wrong time, in other words, if they think it's on, let's use Mars. Let's use Earth as an analogy. Assume that we landed, and I'm going to make up stuff here. Let's assume that they landed in L.A. when in fact it landed outside Moscow. If you were on Mars and trying to find the spacecraft, and you only listened when L.A. was in view,

@@ -2672,7 +2672,7 @@ Well, I guess to answer one of your questions. I, I would, as an individual, yes
 You would steal or kill to feed your family.
 
 [02:45:57] Caller 32 (Jim):  
-Well, no, as a matter of as a matter of personal defense, but not as a matter of convenience.
+Well, no, as a matter of personal defense, but not as a matter of convenience.
 
 [02:46:03] Art Bell:  
 Well, I don't know if a question of that magnitude fits into the word convenience. It's not a convenience. If your family is starving to death, you have serious decisions to make, right?

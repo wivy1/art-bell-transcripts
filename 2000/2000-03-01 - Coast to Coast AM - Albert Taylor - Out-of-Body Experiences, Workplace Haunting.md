@@ -74,7 +74,7 @@ I've been hearing, you know, because we have hallways in here.
 And what have you heard?
 
 [00:20:03] Caller 1:  
-I hear I hear people running down the hallways and things.
+I hear people running down the hallways and things.
 
 [00:20:08] Art Bell:  
 Running?

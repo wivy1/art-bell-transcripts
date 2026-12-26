@@ -1927,7 +1927,7 @@ Well, that would be now. There, I agree with you. I have said right along. The o
 It's already happening, including with the FBI files, with Whitewater, with what Hillary's been doing, with everybody who's been connected with Bill Clinton and all his close cronies, the only the only people who have been close to Bill Clinton that hasn't left.
 
 [02:42:09] Art Bell:  
-Yeah, you know what you got to worry about here, though. It's the timing of it. That's what that's what he's waiting for. But if all of that comes down heavily, which it may, because it's beginning to speed up substantially before the election, then you've got a Bill Clinton who is not going to run for re-election, and you've got
+Yeah, you know what you got to worry about here, though. It's the timing of it. That's what he's waiting for. But if all of that comes down heavily, which it may, because it's beginning to speed up substantially before the election, then you've got a Bill Clinton who is not going to run for re-election, and you've got
 
 [02:42:28] Caller 30:  
 A different candidate. Have you ever wondered why Bill Clinton hasn't declared his candidacy yet?

@@ -2078,7 +2078,7 @@ Well, it was weird because you know how you're—
 The trigger gets pulled and then what?
 
 [02:47:08] Caller 21 (Andrew):  
-Well, you know how you're in you're in first person and then you're in third person.
+Well, you know how you're in first person and then you're in third person.
 
 [02:47:11] Art Bell:  
 Yes.

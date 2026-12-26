@@ -1576,7 +1576,7 @@ Wow.
 And revere life. I never wanted to be anything but a mother, and I've had a real struggle with the abortion thing because although I don't believe in abortion personally, I have been involved with it a couple times, and I vowed that I would not be involved again.
 
 [01:44:47] Art Bell:  
-All right. But all right, hold hold it right there. We're at we're at a break point, and I will keep you on hold if you wish to be through the break. All right.
+All right. But all right, hold hold it right there. We're at a break point, and I will keep you on hold if you wish to be through the break. All right.
 
 [01:44:54] Caller 21 (Laura):  
 Yes. Thank you.

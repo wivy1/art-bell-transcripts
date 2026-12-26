@@ -149,7 +149,7 @@ Well, I mean, at first I'm thinking, okay, maybe did I just see what I think I s
 Right. So so at this point, Mike, were you endeavoring to produce some kind of time travel? Is that what you thought you were doing, or did you not know what you were doing?
 
 [00:16:49] Michael Marcum:  
-Well, I mean, basically, that. Well, like I said, when I first when I first discovered this, I was just making a fancy Jacob's ladder slash light show. So
+Well, I mean, basically, that. Well, like I said, when I first discovered this, I was just making a fancy Jacob's ladder slash light show. So
 
 [00:17:00] Art Bell:  
 Okay,

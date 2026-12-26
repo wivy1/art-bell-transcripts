@@ -779,7 +779,7 @@ Oh, you sure can. I'd be delighted. Thanks so much.
 Okay, and Mr. Bell, could you please also say your P.O. box number on the air?
 
 [01:11:26] Art Bell:  
-All right, I'll give I'll give my address out. Michael, we've only got just a very few seconds before the break. Red mercury, do you know what that is?
+All right, I'll give my address out. Michael, we've only got just a very few seconds before the break. Red mercury, do you know what that is?
 
 [01:11:33] Michael Lindemann:  
 Frankly, I hate to sound stupid, but I don't know about red mercury.

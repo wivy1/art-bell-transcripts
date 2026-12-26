@@ -1963,7 +1963,7 @@ Yes.
 A brilliant blue light, similar to what an explosion would look like, radiating from the ground up, on two separate occasions.
 
 [02:42:56] Art Bell:  
-Not that I'm aware of, and I listen to a lot of stories, but that you know that doesn't mean it didn't happen. I'm sure you saw it. Unfortunately, Nevada, because of the nature of our state, there are a lot of bases here. There is Area 51 just over the hill from me. There are several very secret installations, and a lot of a lot of stuff goes on here. A lot of stuff goes on in Nevada, so I'm not surprised. I mean, what given the number of secret things that go on here, anything you would see would have probably at least a 50% probability of being something that our government is doing. West of the Rockies, you're on the air. Hi.
+Not that I'm aware of, and I listen to a lot of stories, but that you know that doesn't mean it didn't happen. I'm sure you saw it. Unfortunately, Nevada, because of the nature of our state, there are a lot of bases here. There is Area 51 just over the hill from me. There are several very secret installations, and a lot of stuff goes on here. A lot of stuff goes on in Nevada, so I'm not surprised. I mean, what given the number of secret things that go on here, anything you would see would have probably at least a 50% probability of being something that our government is doing. West of the Rockies, you're on the air. Hi.
 
 [02:43:40] Caller 12 (Steve):  
 Good morning, Mr. Bell. How are you?

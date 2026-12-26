@@ -895,7 +895,7 @@ That's correct. That's correct.
 In fact, I am leaving PSI TECH in the next few months. I'm stepping aside. My vice president is going to take over the company. I am I have established the Technical Remote Viewing Institute this month, and I will be training again scientists and engineers and at the institutional level with a master's program so that people can teach this professionally.
 
 [01:18:02] Art Bell:  
-So in other words, you're going to you're going to leave the company that you have formed, PSI TECH. You're going to form a new company and you're going to begin teaching again at the master's level. That means in person, right?
+So in other words, you're going to leave the company that you have formed, PSI TECH. You're going to form a new company and you're going to begin teaching again at the master's level. That means in person, right?
 
 [01:18:14] Edward A. Dames:  
 Yes, I missed the classroom. I've had I founded PSI TECH 10 years ago. It's been it's been great. The public has now been made aware of what remote viewing is and training opportunities available to them. But I want to get back in the classroom with professionals again, Nobel laureates, Rhodes scholars, Pulitzer Prize winners, and and train people in specialty areas.

@@ -837,7 +837,7 @@ It changed. I mean, if you lived, you have to understand if you lived through yo
 Right.
 
 [01:16:32] Joel Rothschild:  
-No matter how skeptical you are, that happens to you. You're going to live a different life after that, because you're going to you're going to have knowledge that there really is something after this, and and that there's meaning and there's purpose in all of these moments of life. It's a tremendous experience for me, and I can only go so low, no matter what happens to me in life.
+No matter how skeptical you are, that happens to you. You're going to live a different life after that, because you're going to have knowledge that there really is something after this, and and that there's meaning and there's purpose in all of these moments of life. It's a tremendous experience for me, and I can only go so low, no matter what happens to me in life.
 
 [01:16:55] Art Bell:  
 Well, having come from the background you've come from, you know, being an atheist, where have you come from? In other words, you no longer are exactly an atheist. Do you believe in traditional God of the Bible now, as written? Have you made a conversion? Are you simply somewhere in between now, or what?
