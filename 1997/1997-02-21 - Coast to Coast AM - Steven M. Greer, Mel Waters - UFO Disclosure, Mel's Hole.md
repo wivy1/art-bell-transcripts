@@ -106,7 +106,7 @@ Well, we take it to mean that they chose not to say that these people could not 
 [00:20:05] Art Bell:  
 So do I. All right, Doctor. Hold on. We'll be right back to you. Doctor Steven Greer from CSETI is my guest. Some pretty heady stuff. I'm Art Bell, and this is CBC.
 
-[00:20:44] Announcer (recording):  
+[00:20:44] Ross Mitchell (recording):  
 Call Art Bell toll-free. West of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [00:21:07] Art Bell:  
@@ -322,7 +322,7 @@ To hear this man say that. So there's no question that these kind of projects ex
 [00:39:58] Art Bell:  
 All right, Doctor, hold it right there. We'll be back to you after the top of the hour. And I do quite agree with you. We'll be right back.
 
-[00:41:40] Announcer (recording):  
+[00:41:40] Ross Mitchell (recording):  
 Art Bell is taking calls on the wildcard line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [00:42:05] Art Bell:  
@@ -481,7 +481,7 @@ Okay, that's the other area. And the third area that we need help...
 [01:00:56] Art Bell:  
 Hold the third area, Doctor. We're at the bottom of the hour. We'll be right back. We will take a few calls in the next half hour. Doctor Steven M. Greer, CSETI's Steven Greer, is my guest, and we'll be right back.
 
-[01:01:45] Announcer (recording):  
+[01:01:45] Ross Mitchell (recording):  
 Call Art Bell toll-free. West of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [01:02:07] Art Bell:  
@@ -655,7 +655,7 @@ Thank you.
 [01:22:14] Art Bell:  
 Doctor Steven Greer from CSETI, and there you have it. A lot set up to occur this spring, isn't there? All right, everybody. When we come back, and we will open lines. Anything can and will happen. Stay right where you are. This is the American CBC Radio Network.
 
-[01:23:23] Announcer (recording):  
+[01:23:23] Ross Mitchell (recording):  
 Art Bell is taking calls on the wildcard line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [01:23:48] Art Bell:  
@@ -814,7 +814,7 @@ Thank you.
 [01:43:42] Art Bell:  
 All right. Sure. I this I've got to hear. I don't offhand remember it, but there's nothing like Memorex, huh? So we'll see if he really made that prediction coming up next. If so, right on target. We'll be right back.
 
-[01:44:28] Announcer (recording):  
+[01:44:28] Ross Mitchell (recording):  
 Call Art Bell toll-free. West of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [01:44:50] Art Bell:  
@@ -1411,7 +1411,7 @@ All right, you really have to see it.
 [02:04:11] Art Bell:  
 All right, thank you. Yes, you're right. I really have to see it. Look, we're going to Alaska. It's filling fast. If you want to come to Alaska with us, and we're going on the definitive real Alaskan cruise, really going into the interior of Alaska. You want to see the real Alaska? You come along on this one, folks. East of the Rockies, the number is 1-800-633-2732. You can call it all weekend long. It's filling fast. Get on it. 1-800-633-2732, or 1-800-848-7120 west of the Rockies. 1-800-848-7120. Love to have you come along with us to Alaska. We'll be right back.
 
-[02:05:21] Announcer (recording):  
+[02:05:21] Ross Mitchell (recording):  
 Art Bell is taking calls on the wildcard line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [02:05:46] Art Bell:  
@@ -1904,7 +1904,7 @@ Sure.
 [02:23:25] Art Bell:  
 All right. Good. Stand by. See if I can go find that press release. I'll read it to you. Not too many people ever get to do that, do they? I'm Art Bell and this is CBC.
 
-[02:24:08] Announcer (recording):  
+[02:24:08] Ross Mitchell (recording):  
 Call Art Bell toll-free. West of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [02:24:31] Art Bell:  
@@ -2382,7 +2382,7 @@ And they saw something swimming in the water, something big.
 [02:44:57] Art Bell:  
 Well, there have been a lot of disappearances up in the Reno area, and I'll tell you where those people are. They're at the bottom of Tahoe, in the muck, where they're stored until it decides that it wants a snack. That's right. So next time you go wading out into Tahoe, you think about that a little bit. Known about the Tahoe creature for a long time. Well, my nose is starting to hurt now. Maybe I can't leave this stuff on here. This is, by any measure, the worst, single worst superglue incident to ever occur to me, certainly. I've had minor brushes with it before, but this is the worst. All right, we're going to pause here, and I'm going to go look for some acetone or something. You're listening to the American CBC Radio Network. Be right back.
 
-[02:46:30] Announcer (recording):  
+[02:46:30] Ross Mitchell (recording):  
 Art Bell is taking calls on the wildcard line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [02:46:54] Art Bell:  
@@ -3021,7 +3021,7 @@ Do you know anything about the grid?
 [03:05:18] Art Bell:  
 I- Well, I know. Yes, thank you, sir, from Austin. I've heard about grid points, but I would have no way of knowing where they are and whether this is one of them. I wouldn't know. Now this is just a hole, and he's right. There is something a little paranormal about it when you consider the dog story. I tell you, Mel, hold on. All right, stand by. We'll be right back to you.
 
-[03:07:00] Announcer (recording):  
+[03:07:00] Ross Mitchell (recording):  
 Call Art Bell toll-free. West of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [03:07:22] Art Bell:  

@@ -3519,7 +3519,7 @@ So would that make you a farmer or rancher?
 Ha ha. Ha ha.
 
 [03:16:45] Caller 44 (Gary):  
-That's important.
+That's important, so you can get subsidized.
 
 [03:16:46] Art Bell:  
 Maybe both. Yeah, maybe both. I wonder how much money the government would give me, considering how big the plant would get, for not growing it.
