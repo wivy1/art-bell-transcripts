@@ -272,7 +272,7 @@ That's correct.
 That was actually their management level answer.
 
 [00:28:27] Gary North:  
-Now you can do that if, and the this, Art. Let's assume you really think it's going to come.
+Now you can do that if, and the if is this. Art, let's assume you really think it's going to come.
 
 [00:28:35] Art Bell:  
 Okay.
@@ -671,10 +671,10 @@ Oh my God!
 The fire marshal said to the mayor, "Don't you tell them that? Because if they do that, they'll fill their bathtubs with water, and if there's a fire, I will not be able to guarantee being able to put that fire out." And the poor mayor had to make a decision between the two bureaucrats. He sided with the fire marshal. Now they were very fortunate because within that six-hour period, Quebec Power did restore power operation. But they came within six hours of poisoning the public.
 
 [01:09:39] Art Bell:  
-All right. Well, here's a very important question. I think as we really get close to this date, various banks, all of these, the power grid, power companies. We could go on and on and on. They're going to begin to certainly know what may be about to happen. So in some cases, there will be preemptive shutdowns or brownouts, won't there? I mean, like what will begin to happen just before that critical date?
+All right. Well, here's a very important question. I think as we really get close to this date, the FAA, the various banks, all of these, the power grid, power companies. We could go on and on and on. They're going to begin to certainly know what may be about to happen. So in some cases, there will be preemptive shutdowns or brownouts, won't there? I mean, like what will begin to happen just before that critical date?
 
 [01:10:09] Gary North:  
-Well, I think you will begin to get brownouts. You will begin to get crisis runs. People will begin to try to get extra water or whatever it is they think that they need stuff. There'll be a run on stuff. They're going to charge it if they can to their credit card. You're going to see the supply of stuff disappear. Art. The reason why we have such an incredibly productive economy, why there's been this extraordinary output of goods and services for the past 25 years, is because there are no more inventories. When Sam Walton made real time computer transactions, the basis of Walmart, he cut probably 20 out of the marketing expenses, and everybody had to imitate him. Nobody's got any inventories anymore. And when you don't have inventories, it means that when there is a rush to get whatever it is, you can't get it. Now, let me give you an example.
+Well, I think you will begin to get brownouts. You will begin to get crisis runs. People will begin to try to get extra water or whatever it is they think that they need stuff. There'll be a run on stuff. They're going to charge it if they can to their credit card. You're going to see the supply of stuff disappear. Art. The reason why we have such an incredibly productive economy, why there's been this extraordinary output of goods and services for the past 25 years, is because there are no more inventories. When Sam Walton made real time computer transactions, the basis of Walmart, he cut probably 20% out of the marketing expenses, and everybody had to imitate him. Nobody's got any inventories anymore. And when you don't have inventories, it means that when there is a rush to get whatever it is, you can't get it. Now, let me give you an example.
 
 [01:11:08] Art Bell:  
 Okay.
@@ -779,7 +779,13 @@ So, what we do is almost academic, if not everybody else does it as well.
 That's the problem. It's the interoperability. That's the technical phrase. It's the problem of interoperability.
 
 [01:18:22] Art Bell:  
-What about national security? In other words, you've already said, and I read something from the AP on the military, deleting items like crazy. What about real defense systems like ICBMs? Now, you may not have knowledge in this area, but our big defense ring of nuclear long shots. What about those?
+What about national security? In other words, you've already said, and I read something from the AP on the military, deleting items like crazy. What about real defense systems like ICBMs? Now, you may not have knowledge in this area, but our big defense ring of nuclear-
+
+[01:18:42] Gary North:  
+Yeah.
+
+[01:18:42] Art Bell:  
+Long shots. What about those?
 
 [01:18:44] Gary North:  
 The global positioning system, which is going down on August 22nd of 1999.

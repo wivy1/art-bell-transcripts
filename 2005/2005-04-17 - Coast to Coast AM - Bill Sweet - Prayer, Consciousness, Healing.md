@@ -855,10 +855,10 @@ Still a mystery. And I think that there's many scenarios that could be involved 
 All right. Here's something I want to know. Did the police conclude that the father shot the son and then himself, or the other way around?
 
 [01:38:37] Bill Sweet:  
-My understanding is they think they shot themselves. I mean the they shot they shot themselves.
+My understanding is they think they shot themselves. I mean, they each shot- They shot themselves.
 
 [01:38:44] Art Bell:  
-There was one gun or two.
+There was one gun or two?
 
 [01:38:46] Bill Sweet:  
 Two.
@@ -873,7 +873,7 @@ And the point involved is that they didn't want to get the store where they boug
 Yeah, but this was nothing new. I mean, there was this intense, perhaps hatred of what Spindrift was doing.
 
 [01:39:34] Bill Sweet:  
-Well, a lot of things went wrong. For instance, we were going to have a be on a TV show, and they filmed it, and it was going to be great. And at the last minute, they called and said we were going to be kicked out because what we were doing was too controversial. And we asked them who stopped them who stopped it, and they said, "Well, we can't tell you who stopped it. It was just a business decision. Just all kinds of things happened. It's they were very strange."
+Well, a lot of things went wrong. For instance, we were going to be on a TV show, and they filmed it, and it was going to be great. And at the last minute, they called and said we were going to be kicked out because what we were doing was too controversial. And we asked them who stopped it, and they said, "Well, we can't tell you who stopped it. It was just a business decision." Just all kinds of things happened. It's- They were very strange.
 
 [01:39:52] Art Bell:  
 Okay, but this kind of work is going to be plagued by that kind of thing.

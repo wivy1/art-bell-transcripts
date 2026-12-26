@@ -176,13 +176,31 @@ Also, you know their press ask questions. I like that about Chile and other coun
 Art Bell is talking to first-time callers at area code 702-727-1222. That's area code 702-727-1222. This is Coast to Coast AM with Art Bell from the Kingdom of Nye. Now again, here's Art.
 
 [00:20:32] Art Bell:  
-Ah, that's me. Hello there, everybody. That's Ross Mitchell, voice God from KOH in Reno, my beloved Reno. If you are one of the poor, unfortunates out there who has not yet moved into the computer age, please stop and listen to me for a second. All right. For example, right now, if you'll go to my website at `www.artbell.com`, you will see. Click on the studio cam, and you will see what I am going to be doing. My wife is going to be doing this week, and if you don't think we're going to have fun with that, I'm holding something up. I'll leave it up for about a half hour on the studio cam where you can actually see me doing the show. About every 45 seconds, it clicks a photograph and sends it off to the masses out there, so you can see me doing the show. I try not to do things that would catch me in a funny position. Anyway, look, everything, everywhere you turn is the internet. From my website to everybody else's, and just about everybody has one now. So you should have a computer. But I better than anybody understand computers can be the most frustrating damn things on the face of the globe. It's a love hate relationship. I love them, but I hate them when I can't figure them out. Senior Computer Systems is different. It's a company, and I mean it's really different. I've checked them out. The concept is, well, it's not just a concept. It's a reality. It's here now. Here's the deal. You get an ultra fast computer with built in one on one live assistance. Now, does this mean a little guy lives inside your computer? No. But here's the deal. Suppose you're attempting to, you just get started. Get your computer. You want to send email, right? You're stuck. You simply push the F12 key on your computer, and you've got the SES Tech Center's help genie. Genie, it's a real live person by modem who actually looks at your computer screen and shows you precisely what to do. They tell you, they talk to you. The genie will help you with your email, show you how to surf the net, how to communicate with others who share your interests. The SES computer has plenty of memory and storage space. Is easily upgraded when you want to do that. Because computers change, the full package comes with get this monitor, printer, thirteen software programs, including Windows 95. I'm still here. I'm good. Here, let me read this aren't about Chile. Yes, their government is setting up a committee, and ours isn't. But even if our government did set up a committee on UFO study, I wouldn't trust them anyway. Would you? I think your show and organizations like Peter Davenport's are far more trustworthy as public entities than the government would ever be. That's Jerry in Ogden, Utah. Yeah, he could not have extended to me a greater compliment. Well, it is sadly. I mean, I'm a great fan of yours, Peter, but it's sadly true. It's sadly true. Anyway, Peter, go ahead.
+Ah, that's me. Hello there, everybody. That's Ross Mitchell, voice God from KOH in Reno, my beloved Reno. If you are one of the poor, unfortunates out there who has not yet moved into the computer age, please stop and listen to me for a second. All right. For example, right now, if you'll go to my website at `www.artbell.com`, you will see. Click on the studio cam, and you will see what I am going to be doing. My wife is going to be doing this week, and if you don't think we're going to have fun with that, I'm holding something up. I'll leave it up for about a half hour on the studio cam where you can actually see me doing the show. About every 45 seconds, it clicks a photograph and sends it off to the masses out there, so you can see me doing the show. I try not to do things that would catch me in a funny position. Anyway, look, everything, everywhere you turn is the internet. From my website to everybody else's, and just about everybody has one now. So you should have a computer. But I better than anybody understand computers can be the most frustrating damn things on the face of the globe. It's a love hate relationship. I love them, but I hate them when I can't figure them out. Senior Computer Systems is different. It's a company, and I mean it's really different. I've checked them out. The concept is, well, it's not just a concept. It's a reality. It's here now. Here's the deal. You get an ultra fast computer with built in one on one live assistance. Now, does this mean a little guy lives inside your computer? No. But here's the deal. Suppose you're attempting to, you just get started. Get your computer. You want to send email, right? You're stuck. You simply push the F12 key on your computer, and presto, you've got the SCS Tech Center's help genie. Genie! It's a real live person by modem who actually looks at your computer screen and shows you precisely what to do. They tell you, they talk to you. The genie will help you with your email, show you how to surf the net, how to communicate with others who share your interests. The SCS computer has plenty of memory and storage space, is easily upgraded when you want to do that because computers change. The full package comes with get this monitor, printer, thirteen software programs, including Windows 95.
+
+[00:23:09] Peter Davenport:  
+I'm still here.
+
+[00:23:10] Art Bell:  
+Good. Here, let me read this to you, Peter. "Hi, Art. About Chile. Yes, their government is setting up a committee, and ours isn't. But even if our government did set up a committee on UFO study, I wouldn't trust them anyway. Would you? I think your show and organizations like Peter Davenport's are far more trustworthy as public entities than the government would ever be." That's Jerry in Ogden, Utah.
+
+[00:23:41] Peter Davenport:  
+Yeah, he could not have extended to me a greater compliment.
+
+[00:23:45] Art Bell:  
+Well, it is sadly. I mean, I'm a great fan of yours, Peter, but it's sadly true. It's sadly true. Anyway, Peter, go ahead.
 
 [00:23:54] Peter Davenport:  
-Let me give just a thumbnail sketch of where those objects went Friday night to give our listeners some what happened. They came across the shore of Western Washington, in from the Pacific, somewhere over the town of Queets or Moclips. In fact, if anybody out in Western Washington had them come across the shore right over their heads, we'd like to hear from those people because we are trying to reconstruct the actual ground track. The vision, the scene was so dramatic. We have a report that there was a law enforcement organization down in southwestern Washington that had all of their police out in a parking lot watching this object as it went streaming across the sky. But it moved to the northeast over Olympic National Park, and in a minute or so, I'll play a report we got from a gentleman high up in those mountains. They then north of Lummi Island towards Vancouver, British Columbia, and it's there that we think they took their second turn. Because whereas they apparently had been going to the northeast as they approached Vancouver, they then went down the Canadian border between Canada and Washington. Because we have people all along the northern tier of Washington State, Leavenworth, Concrete, Tonasket, Methow, Nine Mile Falls. These are all towns that everybody in the state of Washington knows.
+Let me give just a thumbnail sketch of where those objects went Friday night to give our listeners some idea of what happened. They came across the shore of Western Washington, in from the Pacific, somewhere over the town of Queets or Moclips. In fact, if anybody out in Western Washington had them come across the shore right over their heads, we'd like to hear from those people because we are trying to reconstruct the actual ground track. The vision, the scene was so dramatic. We have a report that there was a law enforcement organization down in southwestern Washington that had all of their police out in a parking lot watching this object as it went streaming across the sky. But it moved to the northeast over Olympic National Park, and in a minute or so, I'll play a report we got from a gentleman high up in those mountains. They moved then north of Lummi Island towards Vancouver, British Columbia, and it's there that we think they took their second turn. Because whereas they apparently had been going to the northeast as they approached Vancouver, they then went down the Canadian border between Canada and Washington. Because we have people all along the northern tier of Washington State, Leavenworth, Concrete, Tonasket, Methow, Nine Mile Falls. These are all towns that everybody in the state of Washington knows.
 
 [00:25:17] Art Bell:  
-Peter, yeah, you said turn, right?
+Peter?
+
+[00:25:18] Peter Davenport:  
+Yeah.
+
+[00:25:19] Art Bell:  
+You said turn, right?
 
 [00:25:20] Peter Davenport:  
 Yes.
@@ -1067,10 +1085,22 @@ So hang tight. Dr. Leir and Whitley Strieber are my guests coming up, and we're 
 To talk with Art Bell from east of the Rockies, dial 1-800-825-5033. That's 1-800-825-5033. Now here again is Art Bell.
 
 [01:50:45] Art Bell:  
-My guest is Whitley Strieber, and boy, have we got a deal for you tonight. Whitley has a tape. He's got a videotape. The tape is called Pure Balance, this is something that I would consider a piece of dynamite. This tape teaches the meditation technique that Whitley used to improve or even bring on a close encounter. That's why I say it's piece of dynamite. Really, he says it can help you get into contact or get out of it. It can make the experiences you have work for you in some rather incredible ways. Whitley, very quickly, what this is a kind of a piece of dynamite. I mean, in a way, I look at it that way because here's a tape that actually, if they wanted, and I think people should be damn careful what they wish for. Right, could bring on contact.
+My guest is Whitley Strieber, and boy, have we got a deal for you tonight. Whitley has a tape. He's got a videotape. The tape is called Pure Balance, this is something that I would consider a piece of dynamite. This tape teaches the meditation technique that Whitley used to improve or even bring on a close encounter. That's why I say it's piece of dynamite. Really, he says it can help you get into contact or get out of it. It can make the experiences you have work for you in some rather incredible ways. Whitley, very quickly, what- This is a kind of a piece of dynamite. I mean, in a way, I look at-
+
+[01:51:37] Whitley Strieber:  
+Yeah.
+
+[01:51:38] Art Bell:  
+I look at it that way because here's a tape that actually, if they wanted, and I think people should be damn careful what they wish for-
+
+[01:51:46] Whitley Strieber:  
+Right.
+
+[01:51:47] Art Bell:  
+Could bring on contact.
 
 [01:51:48] Whitley Strieber:  
-Well, it has worked before for that, and I. But I must say that it's really to get in control of it, and to explore the situation. It. I made this tape over a year ago, and I did not release it because I wanted to be sure that as I spent some time with it, I felt like it was right. And this is close to what I did when I began to get my experience into focus. As anything I can communicate, it also has on it some of the most unusual video that I've ever seen to sort of set the scene at the beginning of the tape. That's quite unlike anything else that's been seen. It's stuff that I've worked on myself that I have not yet released, and so this would be the first time you would.
+Well, it has worked before for that, and I. But I must say that it's really to get in control of it, and to explore the situation. It. I made this tape over a year ago, and I did not release it because I wanted to be sure that as I spent some time with it, I felt like it was right. And this is close to what I did when I began to get my experience into focus. As anything I can communicate, it also has on it some of the most unusual video that I've ever seen to sort of set the scene at the beginning of the tape. Some video from- That's quite unlike anything else that's been seen. It's stuff that I've worked on myself that I have not yet released, and so this would be the first time you would.
 
 [01:52:43] Art Bell:  
 This is all unreleased material, then.
@@ -1256,19 +1286,67 @@ So Derrel showed me some X-rays, which happened to be his feet, and that was kin
 Let me stop you, Doctor and answer. Was there a history involved with this Texas patient that would indicate possibly an abduction or something that had occurred that related to what might have been in this patient's foot that made it interesting beyond the fact that the patient might have stepped on something or something at some point?
 
 [02:10:03] Dr. Roger Leir:  
-Yes, very definitely. Derrel had investigated over 250 cases, and this was one of the more interesting ones with a possible implant in the body. She had several abduction experiences, which were she related, and I have written these up. Of course, they will be in my book. Get finished. I have one more chapter to go. You know how that feels, right?
+Yes, very definitely. Derrel had investigated over 250 cases, and this was one of the more interesting ones with a possible implant in the body.
+
+[02:10:17] Art Bell:  
+Ah.
+
+[02:10:17] Dr. Roger Leir:  
+She had several abduction experiences, which were she related, and I have written these up. Of course, they will be in my book, should it ever get finished. I have one more chapter to go. You know how that feels, right?
 
 [02:10:35] Art Bell:  
-I do indeed. It's like giving birth, actually. Yeah, sure is. All right, Doctor. This is a great cliffhanger. Whitley and Doctor Leir, hold on. We're at the top of the hour. We're going to break here, and when we come back, we'll find out exactly what. I guess we'll find out what was in that foot, and we'll find out more about implants. Strange things. Do you believe? Are you a skeptic? Keep listening. This is Coast to Coast AM.
+I do indeed. It's like giving birth, actually.
+
+[02:10:38] Dr. Roger Leir:  
+Yeah, sure is.
+
+[02:10:40] Art Bell:  
+All right, Doctor. This is a great cliffhanger. Whitley and Doctor Leir, hold on. We're at the top of the hour. We're going to break here, and when we come back, we'll find out exactly what. I guess we'll find out what was in that foot, and we'll find out more about implants. Strange things. Do you believe? Are you a skeptic? Keep listening. This is Coast to Coast AM.
 
 [02:11:24] Ross Mitchell (recording):  
 To talk with Art Bell from west of the Rockies, including Montana, Wyoming, Colorado and New Mexico, dial 1-800-618-8255. That's 1-800-618-8255. Now again, here's Art.
 
 [02:12:07] Art Bell:  
-Once again, here I am. Good morning, Whitley Strieber and Dr. Roger Leir, a surgeon who's dealt with implants. Back in a moment. When it comes to information on ETs, if you're like me, you want to get as much as you can get your hands on. And I'm telling you, you've got to see Area 51: The Alien Interview. You may recall Extra, Strange Universe showed a few moments of it. Whitley Strieber, as a matter of fact, saw it and declared it to be absolutely disturbing. Smuggled out, spirited out of Area 51 by Victor, who remains to this day in I'd love to interview him again. You can get your hands on this 65-minute documentary now and examine it for yourself. It is $19.95 plus shipping and handling. Allow two weeks for delivery. If you want to know the truth, I guess this is one path. Anyway, here it is. You've been waiting for it. To get it, call 1-800-510-3420 right now. That's 1-800-510-3420. Now, just call 1-800-354-6846 and never again be intimidated by a computer. Oh, and they are intimidating, and just once more very quickly. Whitley has been with me and on my show for years now, at least three or, and he has never before on my program ever offered anything for sale. Nobody has ever seen this. This is material nobody else has. I call it pure dynamite. He calls it pure balance. It is a videotape that will actually now again I tell you be careful what you wish for. Teach you how to have a close encounter, or if you're having one you don't want to have, teach you how to stop it. Video never seen by the public, and I don't even know that it'll be offered anywhere else. He's personally autographing each one of these. They're $24.90. You can order 24 hours a day. If it's busy, call back tomorrow. But the offer is only going to be made on this show, and we hereby make it so. Take advantage or not, that's up to you. The number is 1-800-350-4639. It's really funny. Over the years, a lot of people have said, "I want to have a close encounter. I want to have a close encounter." And I always tell people why. Here's the way to it, I guess. If you wish, 1-800-350-4639. You can call right now. Back now to Whitley Strieber and Doctor Leir, gentlemen. You're both back on the air, and here we have this person from Texas with something in their foot. You were going to do the surgery pro bono. That somebody else sprung for the tickets to get the person there. The person came, Doctor, and what happened?
+Once again, here I am. Good morning, Whitley Strieber and Dr. Roger Leir, a surgeon who's dealt with implants. Back in a moment. When it comes to information on ETs, if you're like me, you want to get as much as you can get your hands on. And I'm telling you, you've got to see Area 51: The Alien Interview. You may recall Extra, Strange Universe showed a few moments of it. Whitley Strieber, as a matter of fact, saw it and declared it to be absolutely disturbing. Smuggled out, spirited out of Area 51 by Victor, who remains to this day in hiding. I'd love to interview him again. You can get your hands on this 65-minute documentary now and examine it for yourself. It is $19.95 plus shipping and handling. Allow two weeks for delivery. If you want to know the truth, I guess this is one path. Anyway, here it is. You've been waiting for it. To get it, call 1-800-510-3420 right now. That's 1-800-510-3420. Now, just call 1-800-354-6846 and never again be intimidated by a computer. Oh, and they are intimidating, and just once more very quickly. Whitley has been with me and on my show for years now, Whitley Strieber, and he has never before on my program ever offered anything for sale. Nobody has ever seen this. This is material nobody else has. I call it pure dynamite. He calls it pure balance. It is a videotape that will actually now again I tell you be careful what you wish for. Teach you how to have a close encounter, or if you're having one you don't want to have, teach you how to stop it. Video never seen by the public, and I don't even know that it'll be offered anywhere else. He's personally autographing each one of these. They're $24.90. You can order 24 hours a day. If it's busy, call back tomorrow. But the offer is only going to be made on this show, and we hereby make it so. Take advantage or not, that's up to you. The number is 1-800-350-4639. It's really funny. Over the years, a lot of people have said, "I want to have a close encounter. I want to have a close encounter." And I always tell people why. Here's the way to it, I guess. If you wish, 1-800-350-4639. You can call right now. Back now to Whitley Strieber and Doctor Leir, gentlemen. You're both back on the air, and here we have this person from Texas with something in their foot. You were going to do the surgery pro bono. That somebody else sprung for the tickets to get the person there. The person came, Doctor, and what happened?
 
 [02:15:18] Dr. Roger Leir:  
-Well, within the next two weeks following this agreement, Derrel called me and asked me if I could do an additional case. And this he described to me on the phone as someone with an apparent metallic foreign body in the hand. Well, since hands are not my specialty, I told him that I could possibly set up a surgical team and enlist the services of a general surgeon friend of mine. Sure. So, long story short, on August the 16th of 1995, we did these first two cases. One female with a two foreign bodies in the great toe of the left foot. One male patient with a metallic foreign body in the back of the left hand. Everything from that point on was, to me, nothing but a surprise. Because grounded with a scientific background, I began as a consummate skeptic. I've taken in numerous things certainly out of the foot, as you know, people step on all sorts of things. I've taken out hair, plastic, metallic bodies, glass, coral, all sorts of things. I can imagine. It's the foot is a real sort of a garbage can for puncture wounds and foreign bodies. Yes. Yes. So from the get go, as I said, these surgeries were a little different. Now, on the first case, which was the foot case, Derrel's a certified hypnoanesthesiologist, so he put the person out with hypnoanesthesia, and then I came in with two local anesthetics, the toe area. In other words, this lady was sunked.
+Well, within the next two weeks following this agreement, Derrel called me and asked me if I could do an additional case. And this he described to me on the phone as someone with an apparent metallic foreign body in the hand. Well, since hands are not my specialty, I told him that I could possibly set up a surgical team and enlist the services of a general surgeon friend of mine.
+
+[02:15:43] Art Bell:  
+Sure.
+
+[02:15:44] Dr. Roger Leir:  
+So, to make a long story short, on August the 16th of 1995, we did these first two cases. One female with a two foreign bodies in the great toe of the left foot. One male patient with a metallic foreign body in the back of the left hand.
+
+[02:16:10] Art Bell:  
+Mm-hmm.
+
+[02:16:12] Dr. Roger Leir:  
+Everything from that point on was, to me, nothing but a surprise. Because grounded with a scientific background, I began as a consummate skeptic. I've taken, in 33 years, numerous things certainly out of the foot, as you know, people step on-
+
+[02:16:34] Art Bell:  
+Sure.
+
+[02:16:35] Dr. Roger Leir:  
+All sorts of things. I've taken out hair, plastic, metallic bodies, glass, coral, all sorts of things.
+
+[02:16:44] Art Bell:  
+I can imagine.
+
+[02:16:45] Dr. Roger Leir:  
+It's- The foot is a real sort of a garbage can for puncture wounds and-
+
+[02:16:51] Art Bell:  
+Yes.
+
+[02:16:51] Dr. Roger Leir:  
+Foreign bodies.
+
+[02:16:52] Art Bell:  
+Yes.
+
+[02:16:53] Dr. Roger Leir:  
+So from the get go, as I said, these surgeries were a little different. Now, on the first case, which was the foot case, Derrel's a certified hypnoanesthesiologist, so he put the person out with hypnoanesthesia, and then I came in with two local anesthetics, anesthetized the toe area. In other words, this lady was zonked.
 
 [02:17:20] Art Bell:  
 Yes.
@@ -1364,10 +1442,10 @@ Except for this.
 Now, you said these had particular atypical nerve cells around them. Would that account for the extra sensitivity when you tried to probe them when you tried to touch them?
 
 [02:29:26] Dr. Roger Leir:  
-What else? What could it possibly be? It has to be. That's the only other. It's the only explanation. You're fooling around with in an area of a high density nerve cells. And see, most people believe that there's you know we have cells or sensory organs for pain, but we don't. Any sensory nerve under the right chemical and hormonal conditions can conduct pain. So if you want to you know get from point A to point B, and you own the car. You can all, you know, you can rent anybody's tracks, and that's the way the body works because we have two nervous systems: one the voluntary and the other the involuntary nervous system. And the involuntary nervous system uses the same tracks as the voluntary nervous system.
+What else? What could it possibly be? It has to be. That's the only other. It's the only explanation. You're fooling around with in an area of a high density nerve cells. And see, most people believe that there's you know we have cells or sensory organs for pain, but we don't. Any sensory nerve under the right chemical and hormonal conditions can conduct pain. So if you want to, you know, get a train from point A to point B, and you own the car. You can all, you know, you can rent anybody's tracks, and that's the way the body works because we have two nervous systems: one the voluntary and the other the involuntary nervous system. And the involuntary nervous system uses the same tracks as the voluntary nervous system.
 
 [02:30:24] Art Bell:  
-All right, Doctor, hold it right there. My guests Whitley Strieber and Doctor Roger Leir, and we're talking about implants. We can barely put biological materials in our own bodies without having some sort of reaction. As witness, the people who receive hearts and lungs and various body parts and have to take drugs to prevent rejection. Fascinating. I'm Art Bell. This is Coast to Coast AM.
+All right, Doctor, hold it right there. My guests Whitley Strieber and Doctor Roger Leir, and we're talking about implants. We can barely put biological materials in our own bodies without having some sort of reaction. As witness, the people who receive hearts and lungs and various body parts and have to take all kinds of drugs to prevent rejection. Fascinating. I'm Art Bell. This is Coast to Coast AM.
 
 [02:31:34] Ross Mitchell (recording):  
 Art Bell is talking to first-time callers at area code 702-727-1222. That's area code 702-727-1222. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
@@ -1379,16 +1457,31 @@ Yes, that's actually Nye County, Nevada, the wild, the new old West, as it says 
 Well, Art, you say that you're not a physician, but you certainly are a skilled, astute observer because that's most likely the cause. Now, when we were able to get this analysis, initial analysis done on the membrane, I was stunned again to find out what it was composed of. If this is it, if this is the thing that prevents the body from reacting to foreign objects, I mean, it's quite an interesting thing. It's only composed of three biological substances. One is called a protein coagulum, and if you would just picture, Art, a of Jell-O, just plain ordinary Jell-O, and then we'll add a few little things to it, like some dark brown granules. And these granules are what we call hemosiderin. Hemosiderin is a cousin to hemoglobin, which we find in the red cells. It's an iron compound and it's oxygen binding. So we have some our bowl of Jell-O. Now we've added a few brown granules, and then we're going to add some striations to it, some material which is going to hold this thing together. It looks maybe like strands of coconut in our Jell-O, and you won't guess what this is, but it's keratin, which is the outermost substance of our skin, and that's it. That's in totality. That is this membrane. Now, where in the world, in what pathology textbook has anyone ever described anything like this? And believe me, I'd look if there's somebody out there that knows where in a pathology book this might be found. I would certainly wish that they would get in touch with me and those that have been working on this and steer us in that direction.
 
 [02:38:46] Art Bell:  
-Doctor, I would think that a surgeons, for example, who put in artificial heart valves and that sort of thing, would be intensely interested in the sort of mixture described, wouldn't you?
+Doctor, I would think that surgeons, for example, who put in artificial heart valves and that sort of thing, would be intensely interested in the sort of mixture you just described, wouldn't you?
 
 [02:39:02] Dr. Roger Leir:  
-Well, not only surgeons are, but we've had some very large drug companies that are interested in taking a good hard look at this. And you know, if this membrane could be duplicated, just as you're saying, you could wrap anything in it and stick it inside the body. There would be no reason to have some individuals on immunosuppressive agents, Imuran and cyclosporine, and the numbers of others that are quite deleterious to the body. There is a price that you do pay for having an organ transplant. Yes. And if this can be eliminated, it would be a tremendous discovery for mankind.
+Well, not only surgeons, Art, but we've had some very large drug companies that are interested in taking a good hard look at this. And you know, if this membrane could be duplicated, just as you're saying, you could wrap anything in it and stick it inside the body. There would be no reason to have some individuals on immunosuppressive agents, Imuran and cyclosporine, and the numbers of others that are quite deleterious to the body. There is a price that you do pay for having an organ transplant.
+
+[02:39:38] Art Bell:  
+Yes.
+
+[02:39:39] Dr. Roger Leir:  
+And if this can be eliminated, it would be a tremendous discovery for mankind.
 
 [02:39:45] Art Bell:  
-Would think also. I mean, people have artificial hips put in, artificial all sorts of things, foreign objects in their body that would be received much more lovingly biologically with this on them.
+Well, I would think also. I mean, people have artificial hips put in, artificial all sorts of things, foreign objects in their body that would be received much more lovingly biologically with this on them.
 
 [02:40:00] Dr. Roger Leir:  
-Oh, sure. I mean, it's just would be fantastic. Now let's take a look at you know where would the keratin come from? You know, and I've had numerous discussions with pathologists, you know, trying to give me a clue. Well, you know, when you open the skin, you drag some keratin, and well, it doesn't become combined in a membrane. You know, it's impossible. So there hasn't been but one of the and Whitley will I'm sure attest to this too. One of the most common marks found on an abduction victim is what we have termed a scoop mark. A scoop mark, right? Absolutely, that's correct. And this scoop mark looks like you just took a little tiny spoon and you scoop something superficially out of the skin, and it leaves a depression.
+Oh, sure. I mean, it's just would be fantastic. Now let's take a look at you know where would the keratin come from? You know, and I've had numerous discussions with pathologists, you know, trying to give me a clue. Well, you know, when you open the skin, you drag some keratin, and well, it doesn't become combined in a membrane. You know, it's impossible. So there hasn't been a logical explanation. But one of the- And Whitley will, I'm sure, attest to this too. One of the most common marks found on an abduction victim is what we have termed a scoop mark.
+
+[02:40:42] Art Bell:  
+A scoop mark, right.
+
+[02:40:43] Whitley Strieber:  
+Absolutely, that's correct.
+
+[02:40:45] Dr. Roger Leir:  
+And this scoop mark looks like you just took a little tiny spoon and you scoop something superficially out of the skin, and it leaves a depression.
 
 [02:40:55] Art Bell:  
 Uh huh.
@@ -1400,16 +1493,28 @@ Now I've seen these when they were relatively new, and when they're relatively n
 I think the light bulb just went on. Let me guess. I'm just going to guess. Could it be that they are taking that little scoop to be part of the mixture that they put together to coat their implant with?
 
 [02:41:41] Dr. Roger Leir:  
-I think you're right on, and when I give you this other little part of the puzzle, you'll have. Get ready for this. This is amazing. You'll be amazed. Today we've done seven cases, and in two of the cases that we did, we chose individuals who had something on the skin, a scoop mark. And adjacent to this or below it was a little round, grayish-white ball. Now, I sent the material out and had analysis done of the soft tissue, including the scoop mark. And I went to several different laboratories. All the tests are blinded; no one knows what they're getting or what it is. I just say tissue adjacent to foreign body. Yes, sir. And they send me a report based on that. Well, all of these pieces of material, in other words, two cases, you know, sent out three times with a lot of different specimens. Every single came back with a diagnosis of solar elastosis. Now that sounds like a pretty long technical medical term, but to boil it down, it's very simple. It just means that the dermis, or the deep layer of the skin, has been exposed to a huge amount of ultraviolet UV. Now, can you take what you just said before and think this through? Suppose that there was available a small little instrument that would put out ultraviolet, and that little instrument could scoop keratin out of the skin, and at the same
+I think you're right on, and when I give you this other little part of the puzzle, you'll have. Get ready for this. This is amazing. You'll be amazed. Today we've done seven cases, and in two of the cases that we did, we chose individuals who had something on the skin, a scoop mark. And adjacent to this or below it was a little round, grayish-white ball. Now, I sent the material out and had analysis done of the soft tissue, including the scoop mark. And I went to several different laboratories. All the tests are blinded; no one knows what they're getting or what it is. I just say tissue adjacent to foreign body.
 
-[02:43:36] Art Bell:  
-Cauterizing a wound or something like that.
+[02:42:30] Art Bell:  
+Yes, sir.
+
+[02:42:31] Dr. Roger Leir:  
+And they send me a report based on that. Well, all of these pieces of material, in other words, two cases, you know, sent out three times with a lot of different specimens. Every single one came back with a diagnosis of solar elastosis. Now that sounds like a pretty long technical medical term, but to boil it down, it's very simple. It just means that the dermis, or the deep layer of the skin, has been exposed to a huge amount of ultraviolet UV. Now, can you take what you just said before and think this through? Suppose that there was available a small little instrument that would put out ultraviolet, and that little instrument could scoop keratin out of the skin, and at the same time seal it with the ultraviolet.
+
+[02:43:35] Art Bell:  
+As in cauterizing a wound or something like that?
 
 [02:43:38] Dr. Roger Leir:  
 As- yeah, as in cauterizing, but not to the point where you make a char. Because if you make a char, like with a laser, if you have a carbonized edge, you're going to heal by the ordinary means. But if you seal it, you see, if you emulsify it, if you seal it with black ultraviolet light, then you're creating a phenomena which has never been used.
 
 [02:44:03] Art Bell:  
-Now, now I flash back to Whitley's talking about this being with this wand. Yes, Whitley.
+Now-
+
+[02:44:03] Whitley Strieber:  
+Yes.
+
+[02:44:04] Art Bell:  
+Now I flash back to Whitley's talking about this being with this wand. Yes, Whitley?
 
 [02:44:11] Whitley Strieber:  
 Yes, that's right. That wand is something that I've not only experienced, but many people have written me about. I might add, by the way, that as soon as Roger told me about this solar elastosis finding, I was on the phone to the lab I've been working with here, and as I told him I would be, they are now searching for anything regarding the use of ultraviolet light or ultraviolet lasers in surgical applications, both in veterinary and in human medicine. We, no one could think of anything like this in human medicine, and there's just an off chance there might be something in veterinary medicine, but we don't think so. But I think what you're looking at here is the outcome of a completely unknown and unexplored surgical technique, and maybe even something that we weren't thinking about looking for until we saw this phenomenon. And now maybe they're going to start. We can start looking at ultraviolet light in a new way, just like the chemical companies are starting to look at this at these membranes. And you know, I have to tell you that I think that we're talking to an incredible man, Art, that he has done this, and Derrel Sims together have done this.
@@ -1448,13 +1553,25 @@ Well, we've done seven cases so far. Now I want to go back to your original ques
 When you discuss this with your colleagues, what sort of general reaction do you get, Doctor?
 
 [02:49:33] Dr. Roger Leir:  
-Well, I thought that you know at first I was reticent to even let anybody know you know what I was doing and I appeared on various television programs as Doctor X and Doctor Sam and Doctor This and Doctor That. But finally I sort of came out of the closet. I was very surprised that nobody made any comments. So when you do this, you need a lot of consulting people because you know I'm in my specialty. You may need somebody that's you know a neurosurgeon. Somebody may claim they have something in the head, or you may want to look at a chest cavity, or even GU problems I've had to ask, you know, colleagues. But let me tell you this: across the board, I really haven't had anybody that's ever snickered. They're all extremely interested, and that is to me was a very, very big surprise.
+Well, I thought that you know at first I was reticent to even let anybody know you know what I was doing and I appeared on various television programs as Doctor X and Doctor Sam and Doctor This and Doctor That. But finally I sort of came out of the closet. I was very surprised that nobody made any comments. So when you do this, you need a lot of consulting people because you know I'm in my specialty. You may need somebody that's you know a neurosurgeon. Somebody may claim they have something in the head, or you may want to look at a chest cavity, or even GU problems that occur. So I've had to ask, you know, colleagues. But let me tell you this: across the board, I really haven't had anybody that's ever snickered. They're all extremely interested, and that is to me was a very, very big surprise.
 
 [02:50:33] Whitley Strieber:  
-I'm finding that too in the scientific community here in Texas. Of people are very interested, and now that they're beginning to get their hands on material objects to work with, yes, hard evidence, hard evidence. There's really not a lot of resistance to that at all. I mean, if there's anybody who wishes there was, they're going to have a big surprise because the average scientist that I talk to is fascinated and eager this, so
+I'm finding that too in the scientific community here in Texas. Of people are very interested, and now that they're beginning to get their hands on material objects to work with,
+
+[02:50:44] Art Bell:  
+Yes. Hard evidence.
+
+[02:50:45] Whitley Strieber:  
+Hard evidence. There's really not a lot of resistance to that at all. I mean, if there's anybody who wishes there was, they're going to have a big surprise because the average scientist that I talk to is fascinated and eager to work on this.
 
 [02:51:01] Dr. Roger Leir:  
-You might say we've gotten ourselves into the physical evidence business. Right, and because we're using, you know, we're really trying to marry hard science to a field that they have never really looked at before. And because of our relationship with, like the Bigelow Group, we did get funding from Bob Bigelow, and we were able to use laboratories like Los Alamos, New Mexico Tech, University of California, and a number of you know well world renowned laboratories. Because of this, we have gained the favor and trust of a lot of individuals who have materials that they would not relinquish to any anybody else. They have turned them into us for analysis. We keep their identities strictly secret, and the results, whatever we find, is only released back to the person if they want to release it to the rest of the world, and they do not have fears. We do that. One of the things, just among many, I want to mention is that we have a piece of glass that has. This came out of a window, and embedded into this glass is a impression of two little hands and an arm, and this was taken from the bedroom of an abductee.
+So you might say we've gotten ourselves into the physical evidence business.
+
+[02:51:06] Whitley Strieber:  
+Right.
+
+[02:51:07] Dr. Roger Leir:  
+And because we're using, you know, we're really trying to marry hard science to a field that they have never really looked at before. And because of our relationship with, like the Bigelow Group, we did get funding from Bob Bigelow, and we were able to use laboratories like Los Alamos, New Mexico Tech, University of California, and a number of you know well world renowned laboratories. Because of this, we have gained the favor and trust of a lot of individuals who have materials that they would not relinquish to any anybody else. They have turned them into us for analysis. We keep their identities strictly secret, and the results, whatever we find, is only released back to the person if they want to release it to the rest of the world, and they do not have fears. We do that. One of the things, just among many, I want to mention is that we have a piece of glass that has. This came out of a window, and embedded into this glass is a impression of two little hands and an arm, and this was taken from the bedroom of an abductee.
 
 [02:52:29] Art Bell:  
 Oh my. Doctor, very quickly because we're short on time this hour. Is there a way people who think they have implants can contact you?
@@ -1502,10 +1619,16 @@ Okay, Art. Thank you, and good night.
 Art Bell is taking your calls on the Wild Card Line at area code 702-727-1295. That's 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [02:54:16] Art Bell:  
-It is, and what a fascinating time with Dr. Roger Leir. I would like to add that Dr. Leir is apparently going to make an appearance on Hard Copy this Tuesday, CBS at 7:30 p.m. or depending on where you are in the nation, check your guides. At any rate, Hard Copy this coming Tuesday if you would like to see Dr. Roger Leir. What an hour that was, huh? Whitley Strieber, back with us in a moment. Now you know considerably more about implants that you than you did before. I should say, folks, if we are a very mobile nation, we move a lot. We move around a lot, and so a lot of times, children, I'm a classic case, are not close to their parents, thousands of miles, or you know, in between. Now, I would like to suggest to you that Thanksgiving is coming up as you, I hope, know next Thursday. Now, I have an idea for you. If you cannot be with your parents, if you cannot be with your family, here's an idea. Send flowers. You know why? Because even though you're not there, and even though they're having Thanksgiving dinner, your presence will be all around them. I mean, simply all around them. It's that. It's that has that much impact when you send absolutely fresh flowers. A flower company that really is a flower farm. All they grow is miniature carnations. They do one thing and they do it very well, and they sell them to you wholesale. And the deal is sweet and simple: $42.95, and you get this gigantic shipment of flowers sent anywhere in the contiguous USA, delivered next day by FedEx. Now you can call them tonight and arrange to have them delivered just before Thanksgiving. Inside this big triangular box is a note from you saying I wish I could be there, mom or dad. Which is the sweet thing to do, you know. But think of me when you look at these. I don't know, I just made that up. Whatever message you would want to send, with your name at the bottom, all handwritten, very personal, very emotional, and extremely effective. Thanksgiving. You can order now while you're thinking about it, you know. Otherwise you forget it. The number is 1-800-562-6438. 1-800-562-6438. Well, of all the offers that I have ever heard a guest make on this program, I have never. This really is the first in all the years that I've been doing this program. Nobody has ever offered a product or tape that actually would allow you, if you have the cojones for it, to have a close encounter. A Whitley's tape, which has never touched the public hands before, Actually, it does two things. It's called Pure Balance, and it will either put you in a condition where you will be subject to, or will be able to have a close encounter, or if you have one and you don't want it anymore to get out of it. It's called Pure Balance. It's a videotape. It'll be autographed personally. Each box is going to be autographed personally. Whitley's about to find out what it's like to autograph a good zillion tapes, and that's I would say quite a catch. I've never heard this offered before ever, and I've talked to a lot of people. It's $24.90, and it's a good 24-hour number you can call. I'm going to give you the number now. But if you don't want to deal with a machine, you can call during the day in order and talk to a human being. About two weeks for delivery because he'll be signing his little hand away. The number to call right now or later today. But remember, this has not been offered before. It's offered now on my program. You're not going to hear it again. It's 1-800-350-4639. 1-800-350-4639. You can either try now or later today. Now back to Whitley Strieber. Whitley, what an that was! What an amazing hour!
+It is, and what a fascinating time with Dr. Roger Leir. I would like to add that Dr. Leir is apparently going to make an appearance on Hard Copy this Tuesday, CBS at 7:30 p.m. or depending on where you are in the nation, check your guides. At any rate, Hard Copy this coming Tuesday if you would like to see Dr. Roger Leir. What an hour that was, huh? Whitley Strieber, back with us in a moment. Now you know considerably more about implants that you than you did before. I should say, folks, if we are a very mobile nation, we move a lot. We move around a lot, and so a lot of times, children, I'm a classic case, are not close to their parents, thousands of miles, or you know, in between. Now, I would like to suggest to you that Thanksgiving is coming up as you, I hope, know next Thursday. Now, I have an idea for you. If you cannot be with your parents, if you cannot be with your family, here's an idea. Send flowers. You know why? Because even though you're not there, and even though they're having Thanksgiving dinner, your presence will be all around them. I mean, simply all around them. It's that. It's that has that much impact when you send absolutely fresh flowers. A flower company that really is a flower farm. All they grow is miniature carnations. They do one thing and they do it very well, and they sell them to you wholesale. And the deal is sweet and simple: $42.95, and you get this gigantic shipment of flowers sent anywhere in the contiguous USA, delivered next day by FedEx. Now you can call them tonight and arrange to have them delivered just before Thanksgiving. Inside this big triangular box is a note from you saying I wish I could be there, mom or dad. Which is the sweet thing to do, you know. But think of me when you look at these. I don't know, I just made that up. Whatever message you would want to send, with your name at the bottom, all handwritten, very personal, very emotional, and extremely effective. Thanksgiving. You can order now while you're thinking about it, you know. Otherwise you forget it. The number is 1-800-562-6438. 1-800-562-6438. Well, of all the offers that I have ever heard a guest make on this program, I have never. This really is the first in all the years that I've been doing this program. Nobody has ever offered a product or tape that actually would allow you, if you have the cojones for it, to have a close encounter. Whitley's tape, which has never touched the public hands before, does that. Actually, it does two things. It's called Pure Balance, and it will either put you in a condition where you will be subject to, or will be able to have a close encounter, or if you have one and you don't want it anymore to get out of it. It's called Pure Balance. It's a videotape. It'll be autographed personally. Each box is going to be autographed personally. Whitley's about to find out what it's like to autograph a good zillion tapes, and that's I would say quite a catch. I've never heard this offered before ever, and I've talked to a lot of people. It's $24.90, and it's a good 24-hour number you can call. I'm going to give you the number now. But if you don't want to deal with a machine, you can call during the day in order and talk to a human being. About two weeks for delivery because he'll be signing his little hand away. The number to call right now or later today. But remember, this has not been offered before. It's offered now on my program. You're not going to hear it again. It's 1-800-350-4639. 1-800-350-4639. You can either try now or later today. Now back to Whitley Strieber. Whitley, what an hour that was!
 
-[02:59:20] Whitley Strieber:  
-Yeah, he is an example of a real scientist who is finally taking an interest in this subject and coming up with hard evidence. It is hard to deny this. I mean, it's and you know, to those who like me are out there who think they may have implants in their bodies, I have been living with this thing, consciously living with it for 10 years since more than that now since 1986.
+[02:59:16] Whitley Strieber:  
+What an amazing hour!
+
+[02:59:18] Art Bell:  
+Yeah.
+
+[02:59:18] Whitley Strieber:  
+He is an example of a real scientist who is finally taking an interest in this subject and coming up with hard evidence. It is hard to deny this. I mean, it's and you know, to those who like me are out there who think they may have implants in their bodies, I have been living with this thing, consciously living with it for 10 years since more than that now since 1986.
 
 [02:59:51] Art Bell:  
 Get good and close to the phone for me.
@@ -1691,7 +1814,7 @@ Yes. Yes.
 Okay, before we answer that question, you have to tell us why you asked it.
 
 [03:23:38] Caller 3:  
-Okay. Well, first of all, I'm in my 40s, and when I was seven or eight years old, I had a. It was either a dream or something I saw on TV where I went into the ground. I know this is going to sound strange, but I go into the ground, and I can't remember a lot of it except I'm still there, and that's really all I remember. And about 20 years ago, when youngest child. I went in to have a typical laparoscope to make a small incision. You're totally sedated, and when they went in, they found that I had one fallopian tube, one ovary, one ureter, and one kidney.
+Okay. Well, first of all, I'm in my 40s, and when I was seven or eight years old, I had a. It was either a dream or something I saw on TV where I went into the ground. I know this is going to sound strange, but I go into the ground, and I can't remember a lot of it except I'm still there, and that's really all I remember. And about 20 years ago, when I had my youngest child, I went in to have a typical laparoscope to make a small incision. You're totally sedated, and when they went in, they found that I had one fallopian tube, one ovary, one ureter, and one kidney.
 
 [03:24:14] Art Bell:  
 My God!

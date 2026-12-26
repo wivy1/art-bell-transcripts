@@ -4030,16 +4030,16 @@ Oh, wonderful.
 Is that timing or what?
 
 [03:04:18] Caller 51 (Steve):  
-Well, I looked at the Republicans and the Democrats, and I see really no difference.
+Well, I looked at the Dublicans and the Remicats, and I see really no difference.
 
 [03:04:22] Art Bell:  
 I know.
 
 [03:04:24] Caller 51 (Steve):  
-The the Republican Party had two years to show me something, and
+The Republican Party had two years to show me something, and they have failed miserably.
 
 [03:04:28] Art Bell:  
-Clear about this. There is a difference in philosophy between conservative and liberal, but between the parties and their top candidates right now, you'd be lucky to slip a piece of paper in between the two. You know.
+Let me be clear about this. There is a difference in philosophy between conservative and liberal, but between the parties and their top candidates right now, you'd be lucky to slip a piece of paper in between the two. You know.
 
 [03:04:43] Caller 51 (Steve):  
 Well, anybody who tries to squeeze between Bill Clinton and Bob Dole is going to get mashed.

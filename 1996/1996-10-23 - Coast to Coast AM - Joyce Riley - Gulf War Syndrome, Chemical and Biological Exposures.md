@@ -179,19 +179,28 @@ He
 Has written a paper about it. It has appeared in the Journal of the American Medical Association. This does mimic AIDS. Thus, the pictures that I have seen of many of the Gulf War veterans that are dying look like an AIDS-related disease. There is weight loss, night sweats, headaches, rash, joint pain, lymph node swelling. Yes, they do mimic AIDS, but we are talking about death here. Art, I'm not talking about just some lymph node swelling and some rashes. I'm talking about the deaths of approximately fifteen thousand War veterans, of which the Department of Defense now admits to 6,500 deaths. We are talking about deaths of Gulf War veterans.
 
 [00:18:55] Art Bell:  
-What do all these death certificates say, Joyce? Hold on. We've got a break here at the bottom of the hour. All right, and we'll be right back to you. My guest is Joyce Riley. She's the she's an RN. She treated Gulf War vets. And I would suggest you actually turn the volume on your radio up a little bit and listen just a little more closely, because what might have been thousands of miles away and not affecting you is now at home, here, and may indeed affect us. I'm Art Bell, and this is CBC. now to Houston and Joyce Riley.
+What do all these death certificates say, Joyce? Hold on. We've got a break here at the bottom of the hour. All right, and we'll be right back to you. My guest is Joyce Riley. She's the she's an RN. She treated Gulf War vets. And I would suggest you actually turn the volume on your radio up a little bit and listen just a little more closely, because what might have been thousands of miles away and not affecting you is now at home, here, and may indeed affect us. I'm Art Bell, and this is CBC.
+
+[00:19:37] Art Bell:  
+Back now to Houston and Joyce Riley. Joyce?
 
 [00:19:41] Joyce Riley:  
-Joyce, yes, sir.
+Yes, sir.
 
 [00:19:41] Art Bell:  
-Welcome back. Thank you. No, you were the sir. I was. I was just enlisted. You were a captain, I understand.
+Welcome back.
 
-[00:19:49] Joyce Riley:  
-Captain. Yes, but you are the talk show
+[00:19:42] Joyce Riley:  
+Thank you.
+
+[00:19:44] Art Bell:  
+No, you were the sir. I was just enlisted. You were a captain, I understand. You were a captain.
+
+[00:19:50] Joyce Riley:  
+Yes, but you're the talk show host.
 
 [00:19:51] Art Bell:  
-Host. Yeah, well, that doesn't make me a sir. Believe me. Anyway, Joyce, I'm recalling a long time ago, back when we began talking about the AIDS epidemic, there was testimony of a Senate hearing in which it was discussed how would one construct a virus that would attack the They worked on this. There's absolutely no question about it. They worked on this, and I'm wondering if what we're dealing with today might not be the fruit of that labor.
+Yeah, well, that doesn't make me a sir. Believe me. Anyway, Joyce, I'm recalling a long time ago, back when we began talking about the AIDS epidemic, there was testimony of a Senate hearing in which it was discussed how would one construct a virus that would attack the immune system? They worked on this. There's absolutely no question about it. They worked on this, and I'm wondering if what we're dealing with today might not be the fruit of that labor.
 
 [00:20:27] Joyce Riley:  
 Well, I would tend to agree with you, and I would like to quote from that. And by the way, I want you to know, and everyone that is listening, that I utilize documentation. Part of my objective has been to bring forward the story of the Gulf War illness with documentation. I did not use opinion. I did not use my own conjecture because it is of no value.
@@ -743,16 +752,28 @@ Because this is not coming through your TV set.
 I should say not. I should say not. When we, I mean, the worst of what we've seen is that there were chemical releases that we didn't know about and we're now beginning to know about. And up to what are they saying, twenty thousand affected? I think at the moment. But my God, you're talking about a disease that's here, back here, and spreading like crazy.
 
 [01:14:51] Joyce Riley:  
-Well, you know, the sad part is I have sent out news releases. I have sent out the stories. I have tried to get the major news media outlets to cover this information. do
+Well, you know, the sad part is I have sent out news releases. I have sent out the stories. I have tried to get the major news media outlets to cover this information.
 
 [01:15:00] Art Bell:  
-They say?
+And what do they say?
 
 [01:15:01] Joyce Riley:  
-They say it couldn't happen in America. And I said the issue is not could it happen. The issue is is the evidence there to support it. And I will tell you that on the affiliates that you have here in Houston, KTRH Radio, yes, is the only station that has had me on the air. The only one in Houston. Obviously, George Bush is here. James Baker, Baylor College of Medicine, and Tanox Biosystems, which have been implicated in this whole scenario, and by the way, have been sued as a part of the lawsuit on behalf of Gulf War veterans. So this is a very tender area to talk about this issue. But I commend KTRH for doing this, and I would encourage all your listeners call your media and ask them why are you lying to us? Why have you not told us about the deaths of Gulf War veterans.
+They say it couldn't happen in America. And I said the issue is not could it happen. The issue is is the evidence there to support it. And I will tell you that on the affiliates that you have here in Houston, KTRH Radio,
+
+[01:15:13] Art Bell:  
+Yes.
+
+[01:15:13] Joyce Riley:  
+Is the only station that has had me on the air. The only one in Houston. Obviously, George Bush is here. James Baker, Baylor College of Medicine, and Tanox Biosystems, which have been implicated in this whole scenario, and by the way, have been sued as a part of the lawsuit on behalf of Gulf War veterans.
+
+[01:15:31] Art Bell:  
+Mm-hmm.
+
+[01:15:31] Joyce Riley:  
+So this is a very tender area to talk about this issue. But I commend KTRH for doing this, and I would encourage all your listeners call your media and ask them why are you lying to us? Why have you not told us about the deaths of Gulf War veterans?
 
 [01:15:46] Art Bell:  
-Joyce, do you have any center for information a number of people can call a web page, something up on the internet? What are the resources for digging into this?
+Joyce, do you have any center for information, a number people can call, a web page, something up on the internet? What are the resources for digging into this?
 
 [01:15:57] Joyce Riley:  
 Well, up until now, it has been myself doing this and providing information to Gulf War veterans. I provide all information to Gulf War veterans free of charge. There is a video, a two-hour documented video that we put out to Gulf War veterans to explain to them why they're ill, what happened, and all the government documents that I have to support this.
@@ -1196,7 +1217,7 @@ And I got a three-year-old child, and she's getting these rashes.
 May I please ask a question, caller?
 
 [01:40:29] Caller 9:  
-Yeah,
+Yeah, go ahead.
 
 [01:40:30] Art Bell:  
 After you got back, how long was it before your family, any of your family, began to show similar symptoms?
@@ -1229,25 +1250,37 @@ Hi, this is Joel from Minneapolis, Minnesota.
 Yes, sir.
 
 [01:41:40] Caller 10 (Joel):  
-I just have a couple of questions. She seemed, or she claimed that we engineered this bacteria, and then we sold it to Hussein. And I just have a comment. I'm a pre med student, and right now I've got a microbiology class and one of the things that we're going over right now is how it's pretty easy to genetically engineer different types of bacteria using the just basics. You know, Bacillus, Staph, you know, Strept, and then you know, E. coli is like a lab rat that we work on everything. And we've even engineered E. coli to produce human insulin. And he said that our professor told us that that they've got grad students now who at the university who will who will make these things on their own, or not on their own, but they'd know how to make them. And what I'm wondering is if you know, and they can get get the raw products from the same you know from a company. And I'm wondering, couldn't Hussein have just made it himself, and
+I just have a couple of questions. She seemed, or she claimed that we engineered this bacteria, and then we sold it to Hussein. And I just have a comment. I'm a pre med student, and right now I've got a microbiology class and one of the things that we're going over right now is how it's pretty easy to genetically engineer different types of bacteria using the just basics. You know, Bacillus, Staph, you know, Strept, and then you know, E. coli is like a lab rat that we work on everything. And we've even engineered E. coli to produce human insulin. And he said that our professor told us that that they've got grad students now who at the university who will who will make these things on their own, or not on their own, but they'd know how to make them. And what I'm wondering is if you know, and they can get get the raw products from the same you know from a company. And I'm wondering, couldn't Hussein have just made it himself, and then-
 
 [01:42:45] Art Bell:  
-Reasonable question. Yeah, sure, it's a reasonable question. We know he was trying to Joyce.
+It's a reasonable question. Yeah, sure, it's a reasonable question. We know he was trying to. Joyce?
 
 [01:42:49] Joyce Riley:  
-Well, he got them also from England and some from Germany too. So he didn't get it all from the United States. And I'm talking about documentation. I'm not talking about claiming that Saddam Hussein got it from us. I am. You've got you've
+Well, he got them also from England and some from Germany too. So he didn't get it all from the United States. And I'm talking about documentation. I'm not talking about claiming that Saddam Hussein got it from us. I am- I have got it in front of me.
 
 [01:43:02] Art Bell:  
-Got the batch numbers, don't you?
+You've got- You've got the batch numbers, don't you?
 
 [01:43:04] Joyce Riley:  
-Yes, I've got the batch numbers, so we know what he had and we know what he was going to use. And this was information that was available prior to the war. But let me make one statement. That's that genetic recombinant material that he is talking about is very deadly. And yes, we do have labs producing this stuff all over the country. There are biotech companies everywhere that are doing this. One thing I would mention also is extremely dangerous because it is now being transferred via Federal Express. great! Yes, I have invoices that show the mode of transportation is Federal Express. So don't be surprised if we have an incident before long. It's pretty frightening stuff, to tell you the truth.
+Yes, I've got the batch numbers, so we know what he had and we know what he was going to use. And this was information that was available prior to the war. But let me make one statement. That's that genetic recombinant material that he is talking about is very deadly. And yes, we do have labs producing this stuff all over the country. There are biotech companies everywhere that are doing this. One thing I would mention also is extremely dangerous because it is now being transferred via Federal Express.
+
+[01:43:31] Art Bell:  
+Oh, great.
+
+[01:43:31] Joyce Riley:  
+I have in-
+
+[01:43:32] Art Bell:  
+Oh, great!
+
+[01:43:33] Joyce Riley:  
+Yes, I have invoices that show the mode of transportation is Federal Express. So don't be surprised if we have an incident before long. It's pretty frightening stuff, to tell you the truth.
 
 [01:43:41] Art Bell:  
 Well, I guess they carry things as UPS and others. I mean, they don't even know what's in it. They just they carry packages from point A to point B. I get FedEx here, Federal Express all the time, just about every day at my house. So west of the Rockies, you're on the air. Hi.
 
 [01:43:57] Caller 11 (Pat):  
-Hi, Art. This is Pat from Southern Oregon. And this is kind of a little bit off the subject in way, but kind of in the same way, same line of what you've been talking about about the government's capable of. I was drafted in 1968, and I became really aware when I was in infantry training in AIT that the people around me were very low on the intelligence scale, and so I kind of checked into it. I found out that these people all had the same prefix, the first two numbers of the prefix, of the U.S. number, and it meant that no way, shape, or form could these guys ever join the service or begin it. And they drafted these guys by hundreds of thousands, trained them like the most cowboys, gave them a rifle, sent them over there to get the heads blown off. And they had a code number on it and a code name. The code name was Operation Clean Sweep, but I can't remember what the code number was. But I've had this confirmed twice by two people that were in intelligence in the service, and they talked to me and they told me that that was really what that really went on. One one guy was in the Air Force, one guy was in the
+Hi, Art. This is Pat from Southern Oregon. And this is kind of a little bit off the subject in way, but kind of in the same way, same line of what you've been talking about about the government's capable of. I was drafted in 1968, and I became really aware when I was in infantry training in AIT that the people around me were very low on the intelligence scale, and so I kind of checked into it. I found out that these people all had the same prefix, the first two numbers of the prefix, of the U.S. number, and it meant that no way, shape, or form could these guys ever join the service or be in it. And they drafted these guys by hundreds of thousands, trained them like the most cowboys, gave them a rifle, sent them over there to get the heads blown off. And they had a code number on it and a code name. The code name was Operation Clean Sweep, but I can't remember what the code number was. But I've had this confirmed twice by two people that were in intelligence in the service, and they talked to me and they told me that that was really what that really went on. One one guy was in the Air Force, one guy was in the
 
 [01:44:48] Art Bell:  
 Army. You're right. You're kind of off off the track a little bit here. That's interesting information, but a little bit off the track. First-time caller line. You're on the air with Joyce Riley. Hello.

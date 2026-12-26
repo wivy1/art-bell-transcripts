@@ -239,7 +239,13 @@ It's a pleasure to be back, Art. I have to say that was the fastest 20 minutes o
 Yes. Well, it's. I think it's at the very root of everything else that we talk about. I mean, we can discuss the evidence for past civilizations, and I think there's damn good evidence. We can discuss the fact that they may have left artifacts on the moon. They might have had space travel. Might have had genetic altering capabilities. We could discuss the possibility of extraterrestrial visitors who have tampered with our genetics, or may even be our creators for all we know. But whatever we're talking about, the Hall of Records, you name it, it all comes down to the same thing: is society prepared to accept this knowledge without toppling?
 
 [00:21:28] Gregg Braden:  
-Art, this is exactly the place. Actually, I thought we might end up here in about four hours in our discussion, and so we're beginning here. Who knows where we'll go? I believe this is the opportunity of discussions like this and of a program like yours. And I agree with you. I believe there are more people who are ready to embrace the possibility of a heritage much greater than we've ever been led to believe. Relatively few people who believe we're not ready for it, and those few, in many instances, are the ones who are dictating the policies that are preventing us from accessing that heritage. And I believe, and I've seen this in my own program. This is the 12th year now that I've offered these programs in one form or another. They watch the programs, they listen to shows like this. I'm sure. And I believe if we develop this information responsibly, and say yes, information was taken from us 1,700 years ago. Maybe, maybe it wasn't. I think it's how we go about embracing it and implementing it into our lives today that determines how quickly it is actually acknowledged and made public.
+Art, this is exactly the place. Actually, I thought we might end up here in about four hours in our discussion, and so we're beginning here. Who knows where we'll go? I believe this is the opportunity of discussions like this and of a program like yours. And I agree with you. I believe there are more people who are ready to embrace the possibility of a heritage much greater than we've ever been led to believe. Relatively few people who believe we're not ready for it, and those few, in many instances, are the ones who are dictating the policies that are preventing us from accessing that heritage. And I believe, and I've seen this in my own program. This is the 12th year now that I've offered these programs in one form or another. They watch the programs, they listen to shows like this.
+
+[00:22:22] Art Bell:  
+I'm sure.
+
+[00:22:23] Gregg Braden:  
+And I believe if we develop this information responsibly, and say yes, maybe that information was taken from us 1,700 years ago. Maybe, maybe it wasn't. I think it's how we go about embracing it and implementing it into our lives today that determines how quickly it is actually acknowledged and made public.
 
 [00:22:45] Art Bell:  
 And this is good. You're going to be the optimist. I'm going to be the pessimist. I'm going to, for example, say now, Gregg, I'm even willing to entertain the notion that there is a cabal of some sort, generally separate from our elected representative government, that is preventing this information from coming forth.
@@ -383,13 +389,19 @@ Well, you know, in the '90s, I worked for the Defense Department, working on the
 You worked on the MX.
 
 [00:32:58] Gregg Braden:  
-I worked on the Peacekeeper missile from '85 until '90. Was my-
+I worked on the Peacekeeper missile from '85 until '90. Was my software-
 
 [00:33:04] Art Bell:  
-What I'm curious, Gregg. We're going to get off to the side here, but I can't help but ask. I've never talked to anybody who did that. What sort of mental processes does one experience as you work on a world-ending weapon?
+What- I'm curious, Gregg. We're going to get off to the side here, but-
+
+[00:33:09] Gregg Braden:  
+Sure.
+
+[00:33:09] Art Bell:  
+I can't help but ask. I've never talked to anybody who did that. What sort of mental processes does one experience as you work on a world-ending weapon?
 
 [00:33:22] Gregg Braden:  
-The first thing I asked myself was, "Why me? Of all people, with my background, my beliefs, my understandings in peace and compassion.
+Well, Art, the first thing I asked myself was, "Why me?" Of all people, with my background, my beliefs, my understandings in peace and compassion,
 
 [00:33:31] Art Bell:  
 Yes.
