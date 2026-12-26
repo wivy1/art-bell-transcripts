@@ -50,19 +50,13 @@ The sun is a star. It's almost a million miles in diameter. Eight hundred and so
 Yes,
 
 [00:02:07] Richard C. Hoagland:  
-The standard model is that it's a
-
-[00:02:09] Art Bell:  
-Huge
-
-[00:02:09] Richard C. Hoagland:  
-Contained thermonuclear raging furnace,
+The standard model is that it's a huge contained thermonuclear raging furnace,
 
 [00:02:13] Art Bell:  
 Right,
 
 [00:02:15] Richard C. Hoagland:  
-Hydrogen bomb,
+Like a hydrogen bomb,
 
 [00:02:15] Art Bell:  
 Right?
@@ -170,13 +164,13 @@ That's a staggering amount of energy.
 Yes.
 
 [00:09:09] Richard C. Hoagland:  
-Incredible
+Incredible amount of energy.
 
 [00:09:11] Art Bell:  
-Amount
+All right.
 
 [00:09:12] Richard C. Hoagland:  
-Of energy. All right. Well, one tenth of a percent of that is variable. That's an enormous variability. It's like having a bank account. You know, if you say that your bank account varies by a tenth of a percent, doesn't mean anything. But let's say you have an annual income of $1 trillion. A tenth of a percent is one hell of a variability, right?
+Well, one tenth of a percent of that is variable. That's an enormous variability. It's like having a bank account. You know, if you say that your bank account varies by a tenth of a percent, doesn't mean anything. But let's say you have an annual income of $1 trillion. A tenth of a percent is one hell of a variability, right?
 
 [00:09:30] Art Bell:  
 Yes.
@@ -296,19 +290,25 @@ Right, with
 Highly sensitive solid state chips and components and spinning gyros, in other words, quivering bundle of finely tuned high tech hardware.
 
 [00:14:20] Art Bell:  
-Something like
+Something like a satellite, say.
 
 [00:14:21] Richard C. Hoagland:  
-A satellite, sir. Like a satellite, yes. This stuff is bad news because what it does is it charges up the surface of the satellite. The satellite rotating creates magnetic
+Like a satellite, yes. This stuff is bad news because what it does is it charges up the surface of the satellite. The satellite rotating creates magnetic fields.
 
 [00:14:32] Art Bell:  
-Fields. Yeah.
+Yeah.
 
 [00:14:33] Richard C. Hoagland:  
-And depending upon the strength of the material, how long it takes to go past the Earth, the blob is of course not a point. It's a blob. It takes some time for it to move past the Earth. Well, Telstar. It will cause all kinds of havoc with finely tuned satellite hardware in space. Right.
+And depending upon the strength of the material, how long it takes to go past the Earth, the blob is of course not a point. It's a blob. It takes some time for it to move past the Earth.
+
+[00:14:44] Art Bell:  
+Well, Telstar-
+
+[00:14:44] Richard C. Hoagland:  
+It will cause all kinds of havoc with finely tuned satellite hardware in space.
 
 [00:14:49] Art Bell:  
-Telstar 401 was lost along with, I guess, a couple of military satellites when with a more minor occurrence than this not long ago. How... I guess it's anybody's guess, Richard. It could either come and be relatively harmless, or it could be very harmful to satellites. Which well,
+Right. Telstar 401 was lost along with, I guess, a couple of military satellites when with a more minor occurrence than this not long ago. How... I guess it's anybody's guess, Richard. It could either come and be relatively harmless, or it could be very harmful to satellites. Which well,
 
 [00:15:08] Richard C. Hoagland:  
 I think the folks in the know know exactly how harmful, and they're not telling us, and that is bad news. That tells me that they're not being candid, and the fact that WWV four days after this event is not saying a damn thing about it indicates your government is not playing straight with you. If you wanted a more definitive example of how folks, when they get news they don't think we can handle, don't tell us the truth, that's a quintessence example.
@@ -538,11 +538,14 @@ Okay, but no matter which model, what effect would that have on the shuttle?
 [00:25:58] Richard C. Hoagland:  
 Well, here's what things get really interesting. In the standard model, it would be impossible to really predict accurately when one of these flares was going to occur.
 
+[00:26:07] Art Bell:  
+Uh-huh.
+
 [00:26:07] Richard C. Hoagland:  
-But in the hyperdimensional model, you
+But in the hyperdimensional model-
 
 [00:26:10] Art Bell:  
-Can predict it.
+You can predict it.
 
 [00:26:11] Richard C. Hoagland:  
 Well, there have been people already predicting it in the open literature, which I can refer you to, or better yet, I'll put it on our website, `www.enterprisemission.com`, or you can go to Art Bell, and there's a link
@@ -614,52 +617,73 @@ Please.
 NASA's got this model. They have refined Nelson's model. Some folks deep inside know about the physics and are using it in the space program. They're not telling you, all right? They somehow got wind of in their computer models that a big, huge event was going to happen on the sun before it happened on Saturday, and they had to come up with a cover story. And now they can't say, "Oh look, boys, we've been able to predict the sun based on hyperdimensional physics." Because if they did that, a whole bunch of other stuff would fall out of the closet. Not the least of which is free energy.
 
 [00:28:59] Art Bell:  
-We couldn't
+Yes.
 
 [00:29:00] Richard C. Hoagland:  
-Have that now.
+We couldn't have that now.
 
 [00:29:00] Art Bell:  
-No,
-
-[00:29:01] Art Bell:  
-Couldn't have. So
+No, couldn't have that.
 
 [00:29:02] Richard C. Hoagland:  
-They have to come up with an excuse. So they came up with this fuel cell. I mean, give me a break. They really think we're dumb. If there was a fuel cell problem, mission rules say you come home right away. They waited from Saturday until Tuesday.
+So they have to come up with an excuse. So they came up with this fuel cell. I mean, give me a break. They really think we're dumb. If there was a fuel cell problem, mission rules say you come home right away. They waited from Saturday until Tuesday.
 
 [00:29:18] Art Bell:  
 They did. It's true.
 
 [00:29:19] Richard C. Hoagland:  
-The reason is they know this thing's not going to hit till tomorrow, and they wanted to get as much experiment time in as they could. And they went to the hype of having
+The reason is they know this thing's not going to hit till tomorrow, and they wanted to get as much experiment time in as they could. And they went to the hype of having TV.
 
 [00:29:28] Art Bell:  
-TV. Yeah, but Richard, they were claiming that there was a slow erosion in the fuel cell, and if it reached X number of millivolts, of
+Yeah, but Richard, they were claiming that there was a slow erosion in the fuel cell, and if it reached X number of millivolts-
 
 [00:29:34] Richard C. Hoagland:  
-Course they were claiming that. Yeah, that's what they had to do with the cover
+Well, of course they were claiming that.
+
+[00:29:35] Art Bell:  
+Yeah.
+
+[00:29:36] Richard C. Hoagland:  
+That's what they had to do with the cover story.
 
 [00:29:37] Art Bell:  
-Story. All right, so here's an obvious question then. Now
+All right, so here's an obvious question then. If-
 
 [00:29:41] Richard C. Hoagland:  
-Again, this I don't have this as absolute
+Now again, this I don't have this as absolute data.
 
 [00:29:43] Art Bell:  
-Data.
+Okay.
 
 [00:29:43] Richard C. Hoagland:  
-This is my projection based on the fact that they didn't come home immediately.
+This is my projection-
+
+[00:29:44] Art Bell:  
+I understand.
+
+[00:29:45] Richard C. Hoagland:  
+Based on the fact that they didn't come home immediately.
 
 [00:29:47] Art Bell:  
-But if it's bad for the shuttle, then why is it okay for Mir?
+But if it's bad for the shuttle-
+
+[00:29:49] Richard C. Hoagland:  
+Yes.
+
+[00:29:49] Art Bell:  
+Then why is it okay for Mir?
 
 [00:29:51] Richard C. Hoagland:  
 Because Mir has shielding. The shuttle is meant to be a bus.
 
 [00:29:55] Art Bell:  
-I'm going to give you some news you didn't know. Okay. I have a lot of hams. In fact, I talked to MIR a couple of weeks ago. We talked to MIR.
+I'm going to give you some news you didn't know.
+
+[00:29:58] Richard C. Hoagland:  
+Okay.
+
+[00:29:58] Art Bell:  
+I have a lot of hams. In fact, I talked to MIR a couple of weeks ago. We talked to MIR.
 
 [00:30:03] Richard C. Hoagland:  
 Yes.
@@ -686,19 +710,31 @@ Well, it means they're probably very busy. You know, they've had some internal h
 I know.
 
 [00:30:20] Richard C. Hoagland:  
-They're probably not talking to anybody. But the Progress rocket docked successfully this afternoon. They've got enough lithium hydroxide canisters to last them for you know a couple of months now. And the reason they're not coming home is because it would be more dangerous to bring them home in that little Soyuz that's attached as a
+They're probably not talking to anybody. But the Progress rocket docked successfully this afternoon. They've got enough lithium hydroxide canisters to last them for you know a couple of months now. And the reason they're not coming home is because it would be more dangerous to bring them home in that little Soyuz that's attached as a lifeboat.
 
 [00:30:39] Art Bell:  
-Lifeboat. Yes.
+Yes.
 
 [00:30:40] Richard C. Hoagland:  
-Than it is to just have them ride it out. Remember, they're deep under the Earth's magnetic.
+Than it is to just have them ride it out. Remember, they're deep under the Earth's magnetic field.
 
 [00:30:44] Art Bell:  
-You said they've got solar cellar, or something. They have
+You said they've got a solar cellar-
+
+[00:30:46] Richard C. Hoagland:  
+Yeah.
+
+[00:30:46] Art Bell:  
+Storm-
+
+[00:30:47] Richard C. Hoagland:  
+Yeah.
+
+[00:30:47] Art Bell:  
+Or something.
 
 [00:30:48] Richard C. Hoagland:  
-A what's called a storm cellar.
+They have a what's called a storm cellar.
 
 [00:30:51] Art Bell:  
 Okay.
@@ -716,10 +752,10 @@ Well, no, it. Well, part of it is metal, part of it's lead, but most of it is ba
 All right. So anyway, it'll be interesting to watch the sun. You've got suspicions about why the shuttle is here, and now I would like to say congratulations on making Time Magazine.
 
 [00:31:25] Richard C. Hoagland:  
-Well, as Mark Twain used to say about being ridden out of town on a rail after being tarred and feathered, if it weren't for the honor of the thing, I'd just as soon pass it up. Tell them what we're talking
+Well, as Mark Twain used to say about being ridden out of town on a rail after being tarred and feathered, if it weren't for the honor of the thing, I'd just as soon pass it up. Tell them what we're talking about.
 
 [00:31:40] Art Bell:  
-About. All right. In an article which I've been telling my audience about, entitled "The Man Who Started the Myth," Time Magazine wrote about me, wrote about my show. You know, it's the connection they tried to make to the suicides in Rancho Santa Fe. And interestingly, as they wrote about me in their style, it says, "Other remarkable Bell shows" (I'm reading from the Time article) "have involved such subjects as a 57 Chevy that just fell out of the sky in Long Beach" (true), "a farmer who threw machinery and dead cows into a hole on his property and claimed that they never hit bottom" (true), "and an interview with Richard C. Hoagland who claims the government is suppressing news of alien structures on the Moon and Mars." Now, I did the interview with a guy from Time. Your name never came up, and yet you showed up
+All right. In an article which I've been telling my audience about, entitled "The Man Who Started the Myth," Time Magazine wrote about me, wrote about my show. You know, it's the connection they tried to make to the suicides in Rancho Santa Fe. And interestingly, as they wrote about me in their style, it says, "Other remarkable Bell shows" (I'm reading from the Time article) "have involved such subjects as a 57 Chevy that just fell out of the sky in Long Beach" (true), "a farmer who threw machinery and dead cows into a hole on his property and claimed that they never hit bottom" (true), "and an interview with Richard C. Hoagland who claims the government is suppressing news of alien structures on the Moon and Mars." Now, I did the interview with a guy from Time. Your name never came up, and yet you showed up
 
 [00:32:38] Richard C. Hoagland:  
 In the article. Isn't that interesting? I almost feel like Church Lady.
@@ -758,28 +794,46 @@ I believe that we have an actionable item. This is called libel. And in the morn
 Okay. But you know, I'm not sure about the actionable part, Richard, because it says can have harmful consequences. If they had said did have,
 
 [00:35:17] Richard C. Hoagland:  
-No,
+No.
 
 [00:35:18] Art Bell:  
-It would be different. He is. We are being tarred
+It would be different.
 
-[00:35:23] Richard C. Hoagland:  
-By association. We are the only person other than Courtney Brown who specifically went on a limb
+[00:35:18] Richard C. Hoagland:  
+It's nonsense. He is-
+
+[00:35:20] Art Bell:  
+They're very careful, Richard.
+
+[00:35:21] Richard C. Hoagland:  
+We are being tarred by association. We are the only person other than Courtney Brown who specifically went out on a limb on the Hale-Bopp thing.
 
 [00:35:29] Art Bell:  
-On the Hale-Bopp thing.
+Yeah.
 
 [00:35:29] Richard C. Hoagland:  
-We had nothing to do with spaceships and companions. In fact, I was on your show claiming.
+We had nothing to do with spaceships and companions. In fact, I was on your show claiming-
 
 [00:35:34] Art Bell:  
-Well, now to be fair, that that did
+Well, now to be fair, that-
 
 [00:35:36] Richard C. Hoagland:  
-Get
+Stating, stating-
 
 [00:35:36] Art Bell:  
-In the article, Richard. That did get in the article that Courtney Brown was the only one who said there was a spaceship behind Comet Hale or between the well beyond the comet.
+That did get in the article, Richard. That did get in the article that Courtney Brown was the only one who said there was a-
+
+[00:35:41] Richard C. Hoagland:  
+All right.
+
+[00:35:41] Art Bell:  
+Spaceship behind Comet Hale or between the-
+
+[00:35:43] Richard C. Hoagland:  
+Well-
+
+[00:35:44] Art Bell:  
+Beyond the comet.
 
 [00:35:44] Richard C. Hoagland:  
 I'm going to investigate what we can do because the only thing this country respects is legal action anymore. And what will happen if I can bring some kind of suit is that somebody in the mainstream will start paying attention to the data, to the fact that there is a remarkable data that this government is sitting on.
@@ -797,25 +851,28 @@ I did have her on. She was wonderful,
 Wasn't she? Isn't she incredible? I saw her at today's press conference, and she is eighty-eighty-five, I believe, and going strong. Anyway, she thought we were treated shabbily, and unless someone makes an issue of it, and I think to bring us in as the hind leg of the dog, when from day one I was saying, be careful, this comet is not what everyone is claiming is something more interesting. Tom Van Flandern and I did your show to provide another serious model for unusual aspects.
 
 [00:36:54] Art Bell:  
-Absolutely, we did all kinds of shows, and so to
+Absolutely, we did all kinds of shows, and so where-
 
 [00:36:56] Richard C. Hoagland:  
-Bring us in in this article on that subject is gratuitous, libelous nonsense. All
-
-[00:37:03] Richard C. Hoagland:  
-Right,
+To bring us in in this article on that subject is gratuitous, libelous nonsense.
 
 [00:37:03] Art Bell:  
-Well,
+All right, well-
 
 [00:37:03] Richard C. Hoagland:  
 And Jaroff is going to have to answer for it at some level.
 
 [00:37:06] Art Bell:  
-Keep me informed on how that goes. And we've got to go. But Richard, thank you so much for the report. And in the next few days or next week, we'll have you back after this has occurred, and we'll see what happens. We'll talk about it. Well,
+Well, keep me- keep me informed on-
+
+[00:37:08] Richard C. Hoagland:  
+We will definitely keep you informed.
+
+[00:37:09] Art Bell:  
+On how that goes. And we've got to go. But Richard, thank you so much for the report. And in the next few days or next week, we'll have you back after this has occurred, and we'll see what happens. We'll talk about it.
 
 [00:37:22] Richard C. Hoagland:  
-The key thing here is it's occurring at 19.5. That physics is unfortunately alive and well, and is being confirmed by this, and there is more. So stay tuned.
+Well, the key thing here is it's occurring at 19.5. That physics is unfortunately alive and well, and is being confirmed by this, and there is more. So stay tuned.
 
 [00:37:34] Art Bell:  
 All right, my friend. Talk to you soon, Richard C. Hoagland. From an area near Manhattan, actually, I think he is in Manhattan, overlooking it anyway. There you are. As for me, I wouldn't sue Mister Jaroff because I do on occasion absolutely nonsensical things, and sometimes very serious things. I simply assume that you are all adult enough out there to understand and separate one from the other. In other words, we're programming, I hope, to rational people.

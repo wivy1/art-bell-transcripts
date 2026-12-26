@@ -655,16 +655,16 @@ Really?
 Oh yes. The whole thing with the remote viewer thing about well, we can only observe; we can't affect what's at a distance.
 
 [00:56:45] Art Bell:  
-Yeah, yeah, yeah, yeah. Remote baloney.
+Yeah, yeah, yeah, yeah. Remote-
 
 [00:56:48] Caller 9:  
-That's
+That's baloney. That's baloney.
 
 [00:56:48] Art Bell:  
-Baloney. Really?
+Really?
 
 [00:56:49] Caller 9:  
-Oh yes.
+Oh yes. Well-
 
 [00:56:50] Art Bell:  
 What can you do? Lay it out.
@@ -856,10 +856,10 @@ Sure. And
 There's nothing wrong with that in the sense a large knife. In that sense, is not scary to me. Someone wearing a large knife that they told me walking down the street, they're a prepper. I wouldn't get worried, you know. Even if they look, they're in camouflage and they're kind of scary looking.
 
 [01:09:04] Art Bell:  
-Well, if society, the
+Well, if society-
 
 [01:09:05] Caller 12:  
-Person,
+Talk to the person.
 
 [01:09:06] Art Bell:  
 Yeah, if society reverted to a time before radio, then what would I be? I might as well just cease to exist, you know. Head to a Walmart restroom. Hello there on Skype. You're on the air.
@@ -1747,10 +1747,10 @@ Yeah. Thank you.
 Okay. Move on. Anyways, what they really wanted me to tell you about was a story I have. Goes back to Milton, Ontario. It was Halloween, actually close to Halloween, about two years ago, and I was coming back from a friend's house. It was about 4 a.m. in the morning, and wow. Anyway, I'm going over this bridge, and it's like it's a town where a lot of water runs through it. So there's a culvert with running water and cement edges.
 
 [01:53:19] Art Bell:  
-Yeah, gotta hurry those up a little
+Yeah, gotta hurry this up a little bit.
 
 [01:53:21] Caller 22:  
-Bit. Okay, the animal jumped right up over top of that bridge, landed in front of me, and it looked like a rabbit. It looked like it was covered in some kind of oil, like it came out of a tar slick. But the damn thing must have jumped about 15 feet to get over top of that bridge.
+Anyways, okay, the animal jumped right up over top of that bridge, landed in front of me, and it looked like a rabbit. It looked like it was covered in some kind of oil, like it came out of a tar slick. But the damn thing must have jumped about 15 feet to get over top of that bridge.
 
 [01:53:45] Art Bell:  
 How does a rabbit covered with oil jump 15 feet?
@@ -1915,7 +1915,7 @@ Yeah,
 Everybody around wants what you have, and they're everybody stealing in herds. It's
 
 [02:02:44] Art Bell:  
-I totally get
+I totally get it.
 
 [02:02:44] Caller 25 (Jerry):  
 Worse than anything that would ever happen on The Walking Dead.

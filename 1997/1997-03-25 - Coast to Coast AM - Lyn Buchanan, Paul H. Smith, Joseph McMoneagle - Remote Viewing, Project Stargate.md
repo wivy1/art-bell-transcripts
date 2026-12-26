@@ -65,13 +65,13 @@ Well, this is Paul. At least in my experience, you can't do it in the way that p
 Okay. For example, Saddam Hussein. Could you target Saddam Hussein and come up with his mood, his intentions, his in other words, what could you come up with regarding Saddam Hussein? I suppose it would apply to anybody, but he'd be certainly a difficult target.
 
 [00:15:38] Lyn Buchanan:  
-Right. This is Lyn. We did, in fact, do exactly that to come up with plans and intentions, to come up with background psychological information such as moods, logical ability, his outlook on life, philosophy, and so forth. Mainly plans and intentions, and this can be done. However, like Paul says, it's not a thing where you you know put the envelope to your head and say the answer is. It's
+Right. This is Lyn. We did, in fact, do exactly that to come up with plans and intentions, to come up with background psychological information such as moods, logical ability, his outlook on life, philosophy, and so forth. Mainly plans and intentions, and this can be done. However, like Paul says, it's not a thing where you you know put the envelope to your head and say the answer is. It's a-
 
 [00:16:16] Art Bell:  
-A all right, but you said.
+All right, but you said-
 
 [00:16:16] Lyn Buchanan:  
-Procedure.
+Slow procedure.
 
 [00:16:17] Art Bell:  
 Let me interrupt. You said plans. That that would really imply a fairly direct reading of somebody's a mind, rather than than mood. Plans imply we're going to attack Kuwait. you know, on a certain date.
@@ -113,7 +113,19 @@ If if you can find someone who can do it 100 of the time, I will believe that th
 Well, all right. Then what would the three of you say with regard to percentage of obviously people? I suppose could approach 50 50 on certain things. How far above that does remote viewing go?
 
 [00:19:17] Lyn Buchanan:  
-Actually, let me jump in here and say this is Lyn. Say that the 50 50 thing is right or wrong. If you have to select and tell a color of a card, for instance, you can say red or black. You have a 50/50 chance. What if you have to predict the color of a traffic light? Then you have a 33% chance. Right. If you have to predict the condition of a certain spot in the desert, how many percent do you have chance? The
+Actually, let me jump in here and say this is Lyn. Say that the 50 50 thing is right or wrong. If you have to select and tell a color of a card, for instance, you can say red or black. You have a 50/50 chance.
+
+[00:19:34] Art Bell:  
+Right.
+
+[00:19:34] Lyn Buchanan:  
+What if you have to predict the color of a traffic light? Then you have a 33% chance.
+
+[00:19:40] Art Bell:  
+Right.
+
+[00:19:40] Lyn Buchanan:  
+If you have to predict the condition of a certain spot in the desert, how many percent do you have chance? The
 
 [00:19:52] Art Bell:  
 Good point.
@@ -209,10 +221,10 @@ This is Joe. One of the a very very good example of that, since you brought up t
 Well, at least publicly. Now they suggested they stopped the remote viewing program altogether, and Stargate indeed has been disbanded. However, do all of you agree that the government is now doing absolutely no remote viewing work whatsoever? What do you believe?
 
 [00:30:02] Joseph McMoneagle:  
-This is Joe. I would agree with that. I have no knowledge whatsoever of anything that the government is now doing, either from a research or a collection standpoint, and that's okay. I happen to think that this belongs in the private sector or belongs in the public sector where many labs and many individuals can be participating in the research. Only I I would have to add that I think if any of that research is being done publicly, then it needs to be open to peer review and evaluation, criticism, discussion, that sort of
+This is Joe. I would agree with that. I have no knowledge whatsoever of anything that the government is now doing, either from a research or a collection standpoint, and that's okay. I happen to think that this belongs in the private sector or belongs in the public sector where many labs and many individuals can be participating in the research. Only I I would have to add that I think if any of that research is being done publicly, then it needs to be open to peer review and evaluation, criticism, discussion, that sort of thing.
 
 [00:30:39] Art Bell:  
-Thing. Can you, Joe, tell me whether the stock market's going to go up or down tomorrow?
+Can you, Joe, tell me whether the stock market's going to go up or down tomorrow?
 
 [00:30:44] Joseph McMoneagle:  
 With about the same percentage of accuracy that I discussed earlier, yes.
@@ -254,10 +266,10 @@ Sure.
 And nobody that has a political career wants to be caught dead standing next to any of those psychics. In fact, we had tremendous support from the Senate on down, and in some very important positions in government. And when those people were asked to respond, in particular to the Nightline program, without exception, all of them responded positively, but refused to go in the air or state that publicly.
 
 [00:36:53] Art Bell:  
-All right, I'm not surprised. All three of you have now turned to civilian application for remote viewing. Are there ethical and moral limits, or if I walk into one of your organizations with a whole bundle of money, and I say, look, I want to know what Mitsubishi is going to produce in the following area, what they're doing, will you do that for me? This
+All right, I'm not surprised. All three of you have now turned to civilian application for remote viewing. Are there ethical and moral limits, or if I walk into one of your organizations with a whole bundle of money, and I say, look, I want to know what Mitsubishi is going to produce in the following area, what they're doing, will you do that for me?
 
 [00:37:19] Lyn Buchanan:  
-Is Lyn. I have very definite moral and ethical limitations. There are certain things I will not teach, and basically, during the span of the course, just learning the basics, there is so much to learn that you don't really have time to learn all of those esoteric things anyway. Now, excuse me,
+This is Lyn. I have very definite moral and ethical limitations. There are certain things I will not teach, and basically, during the span of the course, just learning the basics, there is so much to learn that you don't really have time to learn all of those esoteric things anyway. Now, excuse me,
 
 [00:37:45] Art Bell:  
 Lyn. Wait, wait. There are certain things you won't teach.
@@ -374,16 +386,28 @@ I've been watching this on the net, and if you look very closely, the concept or
 Why do you guys? Let me restructure the question. Why do you guys not love Ed?
 
 [00:48:39] Lyn Buchanan:  
-There are several reasons. One, for one thing, when he got out of service, he started giving classified information to the public. Oh. While it was still classified, he is making claims that he ran the project, that he started the project, that it was you know that he briefed the president and and I mean these are laughable things. It not true. Happen.
+There are several reasons. One, for one thing, when he got out of service, he started giving classified information to the public.
+
+[00:48:59] Art Bell:  
+Oh.
+
+[00:49:01] Lyn Buchanan:  
+While it was still classified, he is making claims that he ran the project, that he started the project, that it was you know that he briefed the president and and I mean these are laughable things. It just didn't happen.
 
 [00:49:17] Art Bell:  
-You say not true.
+Not true. You say not true.
 
 [00:49:18] Lyn Buchanan:  
-Not true. All right. I I'd
+Not true.
+
+[00:49:20] Art Bell:  
+All right.
+
+[00:49:20] Lyn Buchanan:  
+And-
 
 [00:49:22] Joseph McMoneagle:  
-Like to make a comment here as well. This is Joe. Ed has also made claims that I've worked for him and that sort of thing, and those are emphatically not true statements.
+I, I'd like to make a comment here as well. This is Joe. Ed has also made claims that I've worked for him and that sort of thing, and those are emphatically not true statements.
 
 [00:49:35] Lyn Buchanan:  
 Yeah, he said I worked for him too, and I didn't.
@@ -392,7 +416,13 @@ Yeah, he said I worked for him too, and I didn't.
 All right, here's the facts. Mr. McMoneagle has said that Ed Dames, Ed Dames was never a remote viewer with the government, but was simply a person who was employed to interview prospective candidates for the government remote viewing program. Could you please ask him to comment on that?
 
 [00:49:57] Paul H. Smith:  
-Let me jump in there. Yeah, let Paul work on that. This is Paul.
+Let me jump in there on this.
+
+[00:49:58] Lyn Buchanan:  
+Yeah, let Paul work on that.
+
+[00:49:59] Paul H. Smith:  
+This is Paul.
 
 [00:50:00] Art Bell:  
 Okay, Paul.
@@ -491,10 +521,10 @@ That's right.
 So you open a bucket of worms where you have to be willing to then take on and defend whatever you said against the anthropologists, theologians, and revisionists. Exactly.
 
 [00:58:50] Art Bell:  
-Ed Dames has said, and I wish to ask you all about this, that there is in the next few years a point past which he really cannot see. He sees some large event which he can't quite discern, which he describes as possibly spiritual event of some sort, a massive spiritual event. Have any of you seen or sensed this? This
+Ed Dames has said, and I wish to ask you all about this, that there is in the next few years a point past which he really cannot see. He sees some large event which he can't quite discern, which he describes as possibly spiritual event of some sort, a massive spiritual event. Have any of you seen or sensed this?
 
 [00:59:17] Paul H. Smith:  
-Is Paul. course, being as close as we are to the turn of the millennium, just like the last time the millennium came around, there's a lot of hysteria almost, and I think they, in fact, they use the word hysteria when they talk about it historically, about cataclysms and all that sort of thing. I'm not saying it is fall prey to that, but it's certainly something to be concerned about. A lot of people are talking about end times, and you know, the Book of Revelations, you know, has all kinds of things in it that people seem to be seeing happening now. I'm not going to say those things aren't going to happen, but we have to be especially cautious when we deal, first of all, in future, because there there are a lot of technical problems with remote viewing future, and second of all, dealing with very emotional laden issues such as you know end times, coming cataclysms, and things like
+This is Paul. Of course, being as close as we are to the turn of the millennium, just like the last time the millennium came around, there's a lot of hysteria almost, and I think they, in fact, they use the word hysteria when they talk about it historically, about cataclysms and all that sort of thing. I'm not saying it is fall prey to that, but it's certainly something to be concerned about. A lot of people are talking about end times, and you know, the Book of Revelations, you know, has all kinds of things in it that people seem to be seeing happening now. I'm not going to say those things aren't going to happen, but we have to be especially cautious when we deal, first of all, in future, because there there are a lot of technical problems with remote viewing future, and second of all, dealing with very emotional laden issues such as you know end times, coming cataclysms, and things like
 
 [01:00:13] Art Bell:  
 That. I'm not. I'm not sure that's an answer to the question. Is there a point past which? Oh well,
@@ -527,10 +557,16 @@ However, I have right here on the computer a copy of the New York Times from May
 All right, let me let me pull away from this. You guys are going to have too much already having too much fun with this. Let's talk about the past for a second. One obvious target in the past of immense interest to people worldwide is whether there was really a man who walked the earth, who was the son of God called Christ. It must have been for you at some time an inevitably tempting target.
 
 [01:04:05] Lyn Buchanan:  
-This is Lyn. I had done a series of sessions on Colombian drug lords, Hussein, Qaddafi, and so forth, and was I
+This is Lyn. I had done a series of sessions on Colombian drug lords, Hussein, Qaddafi, and so forth, and was really-
 
 [01:04:21] Art Bell:  
-Tell you what, Lyn? May I interrupt you because we're at the bottom of the hour, and I like cliffhangers, so we'll come directly back to this. Lyn Buchanan, Joe McMoneagle, and Paul Smith, all members of Project Stargate, the U.S. military's remote viewing project, are my guests. It is a gathering of eagles, and it's kind of rare. So stick with us. Interesting stuff, and you just heard what's coming.
+I tell you what, Lyn. May I interrupt you because we're at the bottom of the hour, and I-
+
+[01:04:25] Lyn Buchanan:  
+All right.
+
+[01:04:25] Art Bell:  
+I like cliffhangers, so we'll come directly back to this. Lyn Buchanan, Joe McMoneagle, and Paul Smith, all members of Project Stargate, the U.S. military's remote viewing project, are my guests. It is a gathering of eagles, and it's kind of rare. So stick with us. Interesting stuff, and you just heard what's coming.
 
 [01:06:50] Art Bell:  
 My guests Lyn Buchanan, Joe McMoneagle, and Paul Smith, all back within several hundred miles of Washington D.C. one way or the other, all involved in the military's project Stargate. They'll be right back.
@@ -665,16 +701,22 @@ All right, I must ask this, and so I will, From Arkansas: "Art, ask your guests 
 Let's start with Lyn. Go ahead, Lyn.
 
 [01:19:11] Lyn Buchanan:  
-Oh, okay. I am firmly convinced that there
+Oh, okay. I am firmly convinced that there are.
 
 [01:19:15] Art Bell:  
-Are. Oh,
+Oh.
 
 [01:19:16] Lyn Buchanan:  
-Do I need to elucidate? I mean, well, I. I'll pass it on to whoever else.
+Do I need to elucidate? I mean-
+
+[01:19:20] Art Bell:  
+Well, I-
+
+[01:19:21] Lyn Buchanan:  
+I'll pass it on to everyone else first.
 
 [01:19:22] Art Bell:  
-Okay, Lyn, you say there are. Anybody else?
+Wouldn't dare stop you. Okay, Lyn, you say there are. Anybody else?
 
 [01:19:25] Paul H. Smith:  
 Well, this is Paul. I, I am convinced there are myself, and based on remote viewing. To the degree, extent, what their involvement is with the human race, I'm not even going to venture opinions on that. I think there are too many opinions already as far as all that's concerned. But I am convinced that there are what we would call aliens, and that what we call extraterrestrial conveyances, you know, UFOs, so to speak.
@@ -707,13 +749,13 @@ Absolutely.
 So when they said Stargate is declassified, they only generally meant the fact that it existed. That's generally so. Yes.
 
 [01:22:14] Paul H. Smith:  
-Well, here's Paul. The biggest body of material that's still classified and probably ought to remain classified deals with the actual projects themselves, and the reason for that is not the connection with remote viewing, but the connection with other intelligent sources and means. There is material in some of that, those projects that could potentially harm our intelligence collection capability, it might disclose the existence of some human source that we have, you know, and put
+Well, here's Paul. The biggest body of material that's still classified and probably ought to remain classified deals with the actual projects themselves, and the reason for that is not the connection with remote viewing, but the connection with other intelligent sources and means. There is material in some of that, those projects that could potentially harm our intelligence collection capability, it might disclose the existence of some human source that we have, you know, and-
 
 [01:22:46] Art Bell:  
-Them
+Human asset.
 
 [01:22:46] Paul H. Smith:  
-At risk. Or, you know, there's a lot of stuff in there that isn't even involved with remote viewing that is sensitive and important to American security.
+Put them at risk. Or, you know, there's a lot of stuff in there that isn't even involved with remote viewing that is sensitive and important to American security.
 
 [01:22:55] Joseph McMoneagle:  
 I would agree with that.
@@ -788,25 +830,37 @@ Okay, there is another as well, and it's the older one for those who don't have 
 Right.
 
 [01:33:29] Lyn Buchanan:  
-Dot Ameritel. A M E R I T E L. n e t
+Dot Ameritel. A M E R I T E L. Dot net. N E T.
 
 [01:33:39] Art Bell:  
-Slash
+Right.
 
 [01:33:42] Lyn Buchanan:  
-L u s e r s stands for local users
+Slash L u s e r s stands for local users
 
 [01:33:47] Art Bell:  
 Right
 
 [01:33:48] Lyn Buchanan:  
-Slash r v i e w e r r viewer and then it ends with
+Slash-
+
+[01:33:50] Art Bell:  
+Right.
+
+[01:33:51] Lyn Buchanan:  
+R v i e w e r, r viewer and then it ends with a slash.
 
 [01:33:58] Art Bell:  
-A slash. Can any of you remote view the day when these damn worldwide web addresses will get shorter and easier? All right, we will get those up. Now, before we leave the subject of aliens or dimensional beings or whatever it is that you all sense and agree would be out there, one obvious target in this area would have been the Roswell episode. And I've got a person faxing me from Los Angeles saying somebody must have tackled that one. Has anybody looked at Roswell? And if so, what have you determined?
+Can any of you remote view the day when these damn worldwide web addresses will get shorter and easier? All right, we will get those up. Now, before we leave the subject of aliens or dimensional beings or whatever it is that you all sense and agree would be out there, one obvious target in this area would have been the Roswell episode. And I've got a person faxing me from Los Angeles saying somebody must have tackled that one. Has anybody looked at Roswell? And if so, what have you determined?
 
 [01:34:37] Joseph McMoneagle:  
-I can I can respond to that first. I guess this is Joe. Okay, Joe. I had a private client who actually targeted me against Roswell, and at the time, I of course was totally blind to the actual target. And what I produced was essentially a very accurate description of the location that was being targeted in Roswell, which is the believed crash site. There were some indications that there probably was an incident there, but it did not involve an alien craft. It involved a possible midair collision between some earth earthbound traffic, and probably involved some materials that were sensitive.
+I can I can respond to that first. I guess this is Joe.
+
+[01:34:41] Art Bell:  
+Okay, Joe.
+
+[01:34:42] Joseph McMoneagle:  
+I had a private client who actually targeted me against Roswell, and at the time, I of course was totally blind to the actual target. And what I produced was essentially a very accurate description of the location that was being targeted in Roswell, which is the believed crash site. There were some indications that there probably was an incident there, but it did not involve an alien craft. It involved a possible midair collision between some earth earthbound traffic, and probably involved some materials that were sensitive.
 
 [01:35:25] Art Bell:  
 And hence, then of course, the story about the weather balloon.
@@ -863,19 +917,19 @@ And actually, over a period of time, of several meetings, sort of struck up a ve
 Right. Would it be your view they are probably still still have a project of that sort, either in China or Russia?
 
 [01:42:32] Joseph McMoneagle:  
-Oh, this is this is Joe. I can respond to that. I can say most emphatically that there are a number of countries-Russia, China, Hungary, a number of other countries-that are very heavily involved in pursuing remote viewing and researching it. It would be silly to suspect that they weren't using it for the obvious reasons that it can
+Oh, this is this is Joe. I can respond to that. I can say most emphatically that there are a number of countries-Russia, China, Hungary, a number of other countries-that are very heavily involved in pursuing remote viewing and researching it. It would be silly to suspect that they weren't using it for the obvious reasons that it can be used for.
 
 [01:42:58] Art Bell:  
-Be used for. Then, for that reason, above all the others I've heard so far, it again-it's so hard to imagine that our own government would not do it, knowing there are others out there doing it. So, if I had to make a guess, I'd say we're still doing it. But you guys say no.
+Mm-hmm. Then, for that reason, above all the others I've heard so far, it again-it's so hard to imagine that our own government would not do it, knowing there are others out there doing it. So, if I had to make a guess, I'd say we're still doing it. But you guys say no.
 
 [01:43:16] Paul H. Smith:  
 Well, this is Paul. Of course, anything is possible. You know, there's quite an extensive security secrecy infrastructure in the government, and it is, of course, feasible that maybe there is still somewhere very deep inside Langley or someplace a program. I also, like Joe, I've actually made inquiries of some contacts I have fairly deep in the system, and as far as they've been able to determine, there's nothing going on, and I can actually believe that. Just knowing the attitude of many of the very influential people out there in the government who disapproved heartily of the program, I can believe that that that has been written off, not because it didn't work, but because they were not comfortable with it.
 
 [01:44:06] Art Bell:  
-Well, then this is a very serious national security question. If China and Russia and Hungary and other countries are doing this, shouldn't we be? Absolutely.
+Well, then this is a very serious national security question. If China and Russia and Hungary and other countries are doing this, shouldn't we be?
 
 [01:44:16] Lyn Buchanan:  
-This is Lyn. Let me let me say that you're talking to security people here, and so you watch for words. When you asked this of Joe a while ago, his comment was that he doesn't know of any. I would say the same thing.
+Absolutely. This is Lyn. Let me let me say that you're talking to security people here, and so you watch for words. When you asked this of Joe a while ago, his comment was that he doesn't know of any. I would say the same thing.
 
 [01:44:32] Art Bell:  
 However,
@@ -992,16 +1046,22 @@ Exactly.
 All right. Again, it's inevitable. Ed Dames has done something that will affect the entire remote viewing community. He has released or is about to videotapes that purport to be able to teach the general public how to remote view at a price far less than the average remote viewing course apparently costs the public. Do you think a it is possible to teach somebody with that method, and B, what effect will it have, if any, with so many people out there trying to remote view?
 
 [01:57:44] Lyn Buchanan:  
-This is Lyn. I am hoping, actually, that it does work because I would love to see this talent brought out in more people, and I think overall it would, you know, raise the entire consciousness of humanity. I know that in my own philosophy of teaching, I find that every student is so
+This is Lyn. I am hoping, actually, that it does work because I would love to see this talent brought out in more people, and I think overall it would, you know, raise the entire consciousness of humanity. I know that in my own philosophy of teaching, I find that every student is so individual.
 
 [01:58:12] Art Bell:  
-Individual
+Mm-hmm.
 
 [01:58:12] Lyn Buchanan:  
-That I'm very adamant about individualized training, and I know that it is too. However, I think many of the general rules of remote viewing, of the basic rules of remote viewing, can probably be taught that way, and I'm very anxious to find out if if it works. I like I say, I hope it
+That I'm very adamant about individualized training, and I know that Ed is too. However, I think many of the general rules of remote viewing, of the basic rules of remote viewing, can probably be taught that way, and I'm very anxious to find out if if it works. I like I say, I hope it does.
 
 [01:58:38] Paul H. Smith:  
-Does. Let me jump in here. This is Paul. I taught myself how to play guitar, and it took me. Well, I'm still trying to master some of what normally would be elementary things to learn. If you have a accomplished teacher, it is possible to learn things on your own with books or videos or whatever. But it's amazing how much of a difference a good teacher will make. Sure. I kind of echo Lyn's feelings it would be great if it was successful, and I kind of wish Ed's fair amount of success in producing a quality video that that that can help people learn. But nonetheless, there's a lot to be said for having individual instruction, particularly on something as nuanced and as as difficult to grasp as as this remote viewing functioning is.
+Let me jump in here. This is Paul. I taught myself how to play guitar, and it took me. Well, I'm still trying to master some of what normally would be elementary things to learn. If you have a accomplished teacher, it is possible to learn things on your own with books or videos or whatever. But it's amazing how much of a difference a good teacher will make.
+
+[01:59:05] Art Bell:  
+Sure.
+
+[01:59:05] Paul H. Smith:  
+I kind of echo Lyn's feelings it would be great if it was successful, and I kind of wish Ed's fair amount of success in producing a quality video that that that can help people learn. But nonetheless, there's a lot to be said for having individual instruction, particularly on something as nuanced and as as difficult to grasp as as this remote viewing functioning is.
 
 [01:59:29] Art Bell:  
 All right.
@@ -1019,10 +1079,10 @@ No, in fact, I agree very much.
 Really? In other words, the natural talent aspect of it is either very important or not very important?
 
 [02:00:39] Lyn Buchanan:  
-I, as far as this is Lyn, as far as learning to connect, to get a conscious connection to that part of your subconscious mind which knows the universe or the information that's out there, that is extremely teachable. How much of the out there your subconscious is able to bring in, I think, is a matter of talent. And you know, like teaching a person to play the piano, there are some people who have the same number of fingers as the virtuoso, and yet will never be in a concert hall, even though they can learn to play the piano. And this is very much true. You can't expand what's already there. I think the amazing thing is to most people, how much is there? And most people who learn the remote viewing are just astounded by the amount of ability that they have in the
+I, as far as this is Lyn, as far as learning to connect, to get a conscious connection to that part of your subconscious mind which knows the universe or the information that's out there, that is extremely teachable. How much of the out there your subconscious is able to bring in, I think, is a matter of talent. And you know, like teaching a person to play the piano, there are some people who have the same number of fingers as the virtuoso, and yet will never be in a concert hall, even though they can learn to play the piano. And this is very much true. You can't expand what's already there. I think the amazing thing is to most people, how much is there? And most people who learn the remote viewing are just astounded by the amount of ability that they have in this field.
 
 [02:01:49] Art Bell:  
-Space. All right, you all have moved from the military program to the civilian program, and I've not really asked you about specifics that you have targets that you have done as civilians. So let me ask about a couple. Has anybody remote viewed Flight Eight Hundred?
+All right, you all have moved from the military program to the civilian program, and I've not really asked you about specifics that you have targets that you have done as civilians. So let me ask about a couple. Has anybody remote viewed Flight Eight Hundred?
 
 [02:02:08] Paul H. Smith:  
 Well, this is Paul. I have, in fact, I did it did that in support of a project that Ed Dames had. I've done some freelance remote viewing for SciTech, and in fact, the drawings that I forget what program Ed was on, but the ones he showed to the camera were sketches that I had made in the course of my sessions.
@@ -1079,10 +1139,10 @@ It's 1-800-766-8009, and that's Hampton Roads Publishing, and they will be glad 
 All right, that's 1-800-766-8009.
 
 [02:06:17] Joseph McMoneagle:  
-That's
+That's correct.
 
 [02:06:18] Art Bell:  
-Correct. Anybody else write a book?
+Anybody else write a book?
 
 [02:06:20] Paul H. Smith:  
 Not yet. Although I do plan to have a website up fairly soon.
@@ -2122,16 +2182,22 @@ Ah,
 But it's been done, and oh, it's been done successfully.
 
 [03:17:39] Art Bell:  
-Well, if remote influencing is possible, how about sending Ed McMahon and the gang up my driveway. They're
+Well, if remote influencing is possible, how about sending Ed McMahon and the gang up my driveway.
 
 [03:17:46] Lyn Buchanan:  
-Coming here first. I
+They're coming here first.
 
 [03:17:48] Art Bell:  
-See. Yeah, I understand that. Really, I do. First time caller line. You're on the air with Lyn Buchanan. Hello.
+I see. All right.
+
+[03:17:48] Lyn Buchanan:  
+Yeah.
+
+[03:17:49] Art Bell:  
+I understand that. Really, I do. First time caller line. You're on the air with Lyn Buchanan. Hello.
 
 [03:17:54] Caller 14 (John):  
-Is there? Am I on?
+Yes, sir. Am I on?
 
 [03:17:55] Art Bell:  
 You're on.
@@ -2239,10 +2305,10 @@ My second question: Would you favor us with one of your shareable remote forecas
 All right. In other words, some sort of something that you can tell us is going to occur that will serve as a test.
 
 [03:23:34] Lyn Buchanan:  
-Well, I basically already have the results that I've been getting from the plant pathogen thing, the attack on the
+Well, I basically already have the results that I've been getting from the plant pathogen thing, the attack on the U.S.
 
 [03:23:48] Art Bell:  
-U.S. Yes,
+Yes,
 
 [03:23:50] Lyn Buchanan:  
 I get the impressions that it's going to be happening sometime this spring or fall of this year.
@@ -2356,10 +2422,10 @@ I would presume if she doesn't, she can get it.
 Okay. I would say the easiest the easiest address to remember is `artbell.com`, and right there is a link to my page, and on my page is my address and phone number.
 
 [03:29:56] Art Bell:  
-All right, there you are, ma'am, and I might add that if you don't have a friend with a computer who can do it, you can go to a public library, and just remember my address, which is `www.artbell.com`. Now, let
+All right, there you are, ma'am, and I might add that if you don't have a friend with a computer who can do it, you can go to a public library, and just remember my address, which is `www.artbell.com`.
 
 [03:30:11] Lyn Buchanan:  
-Me also say that right at the present time, we are heavily backed up with the signed witness program cases, and so we're really bogged down until we can get more remote viewers working on these. So, I hope people won't be offended if you know if they call and have their police department call as well, and nothing is done that day. We have a we have tremendous backlog here.
+Now, let me also say that right at the present time, we are heavily backed up with the signed witness program cases, and so we're really bogged down until we can get more remote viewers working on these. So, I hope people won't be offended if you know if they call and have their police department call as well, and nothing is done that day. We have a we have tremendous backlog here.
 
 [03:30:44] Art Bell:  
 Completely understandable. West of the Rockies, you're on the air with Lyn Buchanan. Good morning.
