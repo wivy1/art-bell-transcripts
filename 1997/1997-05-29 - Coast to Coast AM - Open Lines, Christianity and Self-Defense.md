@@ -1404,7 +1404,7 @@ So don't say addict. I like the show. I enjoy the show.
 Yeah. Whatever. I love your show, especially the ones with. Oh, I can't remember the man's name from Oregon. With the UFO. Listening post.
 
 [01:29:50] Art Bell:  
-Oh no no no! It's Washington. You're talking about Peter Davenport from the UFO Reporting Center in Seattle.
+Oh no, no, no! It's Washington. You're talking about Peter Davenport from the UFO Reporting Center in Seattle.
 
 [01:29:57] Caller 20 (Dean):  
 Yeah, yeah.

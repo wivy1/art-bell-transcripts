@@ -36,7 +36,7 @@ No. We're on Sirius XM. Where have you been?
 Oh no, I think I've heard of you on the radio two or three years ago in AM radio, but maybe I'm just mistaking you with someone else.
 
 [00:07:44] Art Bell:  
-Oh no no no! You're not mistaking me with anybody. I was on AM radio for well most of my adult life.
+Oh no, no, no! You're not mistaking me with anybody. I was on AM radio for well most of my adult life.
 
 [00:07:52] Caller 1:  
 Oh okay yeah because my brother used to listen to you all the time at 3 a.m. and yes, 3 or 4 a.m.
@@ -48,7 +48,7 @@ That's right.
 Oh nice. Can I tell you? So where?
 
 [00:08:02] Art Bell:  
-Wait a minute. Wait wait wait wait wait wait. Where are you? You're in Toronto. Is that right?
+Wait a minute. Wait, wait, wait, wait, wait, wait. Where are you? You're in Toronto. Is that right?
 
 [00:08:07] Caller 1:  
 Yeah, just in Etobicoke.

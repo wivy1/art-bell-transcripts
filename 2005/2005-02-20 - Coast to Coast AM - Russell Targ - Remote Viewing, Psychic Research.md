@@ -145,7 +145,7 @@ God, I wonder how in the hell it got into the median and how.
 Well, I'll tell you, the car overturned.
 
 [00:29:58] Art Bell:  
-Oh no no! I've got that picture. Here's a part I wonder how it was smart enough to stay on the median instead of crossing into traffic and getting killed. That's amazing.
+Oh no, no! I've got that picture. Here's a part I wonder how it was smart enough to stay on the median instead of crossing into traffic and getting killed. That's amazing.
 
 [00:30:07] Caller 2 (Stephen):  
 This was absolutely the wildest story I'd ever heard, and it is true. And let me tell you what Delta Air Lines did: they took the cat to Delta Air Lines, and they flew the cat to Colorado with a gentleman and his wife.

@@ -209,7 +209,7 @@ Yeah. Well, what's the big deal with the fungus?
 Well, the big deal. Look, haven't you ever? Haven't- have you never watched a science fiction horror movie, sir?
 
 [00:28:09] Caller 2:  
-Oh yeah yeah yeah.
+Oh yeah, yeah, yeah.
 
 [00:28:10] Art Bell:  
 Well, don't you know what happens when the outer space fungus gets to Earth?

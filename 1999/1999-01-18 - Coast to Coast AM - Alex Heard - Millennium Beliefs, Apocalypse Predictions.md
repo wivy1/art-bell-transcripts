@@ -3080,7 +3080,7 @@ Oh yeah.
 The people who do like, you know, I don't know about the company that you advertise, but you know, a lot of these companies with storable food, you know, that are all of a sudden just, you know, popping up with mushrooms.
 
 [02:20:42] Art Bell:  
-Oh no no no no! They're all taking advantage of it. Even the BayGen with a light. All of that is, you know, getting ready kind of stuff.
+Oh no, no, no, no! They're all taking advantage of it. Even the BayGen with a light. All of that is, you know, getting ready kind of stuff.
 
 [02:20:49] Caller 11 (Gina):  
 Yeah, this geek was saying that you know a lot of this that from what he could tell was completely overblown.

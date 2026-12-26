@@ -1502,10 +1502,10 @@ Very well, sir. Thank you.
 That's great to hear you again. This is Steve in Ohio. Got a UFO story to tell you. A little quickie. I was just sitting here at my desk, minding my own business, just playing on the computer, and I sometimes go to the door and look out, and I looked out, and to the left of my house there was a green, kind of like a welding torch light, but it was in an empty field, which there used to be.
 
 [01:18:51] Art Bell:  
-Wait wait wait wait. Are you telling me this is happening tonight?
+Wait, wait, wait, wait. Are you telling me this is happening tonight?
 
 [01:18:54] Caller 13 (Steve):  
-No no no no no.
+No, no, no, no, no.
 
 [01:18:55] Art Bell:  
 Okay.

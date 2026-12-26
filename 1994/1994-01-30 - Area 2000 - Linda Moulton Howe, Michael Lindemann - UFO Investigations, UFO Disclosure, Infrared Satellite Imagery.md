@@ -80,7 +80,7 @@ Mm-hmm. I just opened the book randomly and I came upon a couple of pictures of 
 A very pristine. You couldn't say there's nothing gory about.
 
 [00:07:17] Art Bell:  
-Oh no no no no no. But this this is real stuff. I mean that's right. These are real pictures, and the book is filled with them. And for example, the crop circles. Boy, there are some incredibly well-detailed pictures of crop circles in here. Really well detailed. So everybody should know that's what they will get. I'm kind of giving them a hint because we've got a big surprise for the audience, don't we?
+Oh no, no, no, no, no. But this this is real stuff. I mean that's right. These are real pictures, and the book is filled with them. And for example, the crop circles. Boy, there are some incredibly well-detailed pictures of crop circles in here. Really well detailed. So everybody should know that's what they will get. I'm kind of giving them a hint because we've got a big surprise for the audience, don't we?
 
 [00:07:40] Linda Moulton Howe:  
 Well, yes, and I want you to announce the surprise, but so that people will also understand that with the crop circles is the first presentation ever of the work of the biophysicist Dr. Levengood, who we've had on Area 2000, and the work that he has done, in which he concludes that there are fundamental changes in the biophysical and biochemical structure of the plants that cannot be hoaxed. You can't change the molecular structure of a plant simply by walking on it. Something is affecting the molecular structure.

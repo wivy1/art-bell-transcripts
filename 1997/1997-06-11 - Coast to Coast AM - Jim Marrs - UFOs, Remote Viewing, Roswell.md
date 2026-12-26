@@ -1595,7 +1595,7 @@ Oh, Kido Slim, yes.
 Yes. Second thing is, I wondered if you would ask your guest, Mr. Marrs, if he has any insight onto about the major button thing about that military pilot who left his squad and then disappeared and then all of a sudden they're picking up little bitty pieces.
 
 [02:34:59] Art Bell:  
-Oh yeah yeah yeah.
+Oh yeah, yeah, yeah.
 
 [02:35:01] Caller 11:  
 Do you think that has anything to do with time travel or the interdimensional thing?

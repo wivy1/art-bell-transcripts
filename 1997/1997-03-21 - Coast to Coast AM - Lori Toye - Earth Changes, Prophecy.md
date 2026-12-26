@@ -1196,7 +1196,7 @@ They never call themselves that. That's a that's an excellent question because t
 That is interesting to note. Very very interesting.
 
 [01:32:44] Lori Toye:  
-Yeah yeah, but they do refer to themselves as a brotherhood and a sisterhood. They are indeed a fraternity of men and women who are dedicated to the universal spiritual uplifting of humanity.
+Yeah, yeah, but they do refer to themselves as a brotherhood and a sisterhood. They are indeed a fraternity of men and women who are dedicated to the universal spiritual uplifting of humanity.
 
 [01:32:57] Art Bell:  
 So it's a name we glued on.

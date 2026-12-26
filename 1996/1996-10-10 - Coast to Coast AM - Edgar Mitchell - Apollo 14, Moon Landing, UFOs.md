@@ -2843,7 +2843,7 @@ No, they didn't. Where'd you get that dream? That's somebody else's dream. That'
 You dream. You had a dream. You talked about it, and it was by a transmitter. It was Mexican authority.
 
 [03:13:39] Art Bell:  
-Oh oh oh oh. That must have been down in Tijuana. See, I worked down there.
+Oh, oh, oh, oh. That must have been down in Tijuana. See, I worked down there.
 
 [03:13:46] Caller 29 (Martin):  
 Yeah, and you had a dream about balancing boxes.

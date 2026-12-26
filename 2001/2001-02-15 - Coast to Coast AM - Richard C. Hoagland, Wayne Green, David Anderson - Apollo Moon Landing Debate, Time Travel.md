@@ -2002,7 +2002,7 @@ Great. This is good. It's good. I enjoy these types of conversations. Yeah. Esse
 I have two more questions if that's all right.
 
 [02:10:45] Art Bell:  
-Go go.
+Go, go.
 
 [02:10:46] Caller 1 (Anne):  
 One of the questions I had is, are you on seeing any residual field diffusion in any of your temporal bubble models or field models?

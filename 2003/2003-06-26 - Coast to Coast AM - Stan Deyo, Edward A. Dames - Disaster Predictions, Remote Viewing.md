@@ -157,7 +157,7 @@ And volcanoes. He ran the whole gamut of stuff like that. Of course
 The beginning of violent earth changes. That's what he was talking about.
 
 [00:27:26] Stan Deyo:  
-Exactly exactly.
+Exactly, exactly.
 
 [00:27:28] Art Bell:  
 Did he give any time frame?

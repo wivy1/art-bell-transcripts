@@ -1102,7 +1102,7 @@ Yeah, and I've been recently getting into some old computer systems here in Japa
 You're a hacker.
 
 [00:58:53] Caller 11 (Michelle):  
-Oh no no no!
+Oh no, no, no!
 
 [00:58:54] Art Bell:  
 Oh, so what do you mean by getting into? Oh, I see.

@@ -452,7 +452,7 @@ Around the world. So I wonder what that day was like when people genuinely, for 
 Well, you can just imagine it wasn't you know it wasn't a little back page article.
 
 [00:48:36] Art Bell:  
-Oh no no no! It was front page stuff. So what was it like? Can you recall it all?
+Oh no, no, no! It was front page stuff. So what was it like? Can you recall it all?
 
 [00:48:42] Roger Leir:  
 Well, I there was a lot of silence. I mean, you know, I remember the adults talking about it. It was, you know, a major thing in lives at that time. You know, 1947 was kind of a strange time because we had come out of the war.

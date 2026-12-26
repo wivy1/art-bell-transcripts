@@ -2428,7 +2428,7 @@ No, no, no.
 It was an F-14.
 
 [02:59:58] Caller 15:  
-Oh no no, it was pretty big.
+Oh no, no, it was pretty big.
 
 [03:00:01] Art Bell:  
 Well, but I mean, at that that close, an F-14 would be real obvious. I mean, it would come screeching over you just like a banshee. And
@@ -2452,7 +2452,7 @@ And then all of a sudden, when it finally had face the sun because the sun was s
 Well, so you're telling me it was not an F-14.
 
 [03:00:49] Caller 15:  
-Oh no no, no. This was a shadow ship.
+Oh no, no, no. This was a shadow ship.
 
 [03:00:54] Art Bell:  
 A shadow ship. Well, I suppose the shadow people need a way to get around.

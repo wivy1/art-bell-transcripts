@@ -840,7 +840,7 @@ Here and ride around and see all the sights here.
 Oh, you do have a river, Bob. I was going to say otherwise, cruising to Indiana would require more than an icebreaker.
 
 [00:39:31] Caller 11 (John):  
-Oh yeah yeah.
+Oh yeah, yeah.
 
 [00:39:32] Art Bell:  
 All right. Thank you very much for the call. We're going to break here at the top of the hour, and we'll be right back with more. The

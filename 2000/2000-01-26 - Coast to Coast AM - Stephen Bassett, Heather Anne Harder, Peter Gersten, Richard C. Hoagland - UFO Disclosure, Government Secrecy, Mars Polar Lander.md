@@ -2296,7 +2296,7 @@ Which was X-20,
 Right? So I'm wondering now. I may be mistaken, but please correct me if I'm wrong. That the International Space Station will have a circumpolar orbit?
 
 [02:57:57] Richard C. Hoagland:  
-Oh no no no no no! Now the highest orbit is now something like fifty some degrees to match the Baikonur launch site, but it is not polar at all. Okay.
+Oh no, no, no, no, no! Now the highest orbit is now something like fifty some degrees to match the Baikonur launch site, but it is not polar at all. Okay.
 
 [02:58:04] Caller 6 (John Vincent Sanders):  
 So so here's my scenario, and see what you think about it.

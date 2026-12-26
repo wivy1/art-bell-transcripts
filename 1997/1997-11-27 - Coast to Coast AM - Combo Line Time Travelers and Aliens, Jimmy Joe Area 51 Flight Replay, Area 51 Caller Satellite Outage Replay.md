@@ -1900,13 +1900,13 @@ Considering Ma Bell or whatever. Yeah, something. What anyway? I'm just so happy
 I'm dumbfounded too. Now, are you in a residence, calling from a residence, or a future payphone, or what?
 
 [01:35:32] Caller 18:  
-Oh no no no. This is actually my house.
+Oh no, no, no. This is actually my house.
 
 [01:35:35] Art Bell:  
 It's your house, and you have in some way modified your phone. Obviously.
 
 [01:35:39] Caller 18:  
-No no no. Actually, what it does, it's an easy principle. In what it is, is that there's three components to waves, and one is a breakdown wave.
+No, no, no. Actually, what it does, it's an easy principle. In what it is, is that there's three components to waves, and one is a breakdown wave.
 
 [01:35:50] Art Bell:  
 Yeah.

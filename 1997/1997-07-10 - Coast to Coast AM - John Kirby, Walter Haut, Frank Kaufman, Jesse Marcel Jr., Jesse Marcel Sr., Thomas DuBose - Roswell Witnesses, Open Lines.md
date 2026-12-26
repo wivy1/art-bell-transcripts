@@ -3112,7 +3112,7 @@ Ah, yes.
 So in other words, I picked all this up. You were programmed.
 
 [03:14:34] Caller 30:  
-Oh no no no! I went to school and learned. I've studied ancient time.
+Oh no, no, no! I went to school and learned. I've studied ancient time.
 
 [03:14:38] Art Bell:  
 Learned how to sound twentieth century ish.

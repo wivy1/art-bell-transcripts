@@ -864,7 +864,7 @@ That's correct.
 So you're saying that's one of ours.
 
 [01:36:27] Edward A. Dames:  
-Yeah yeah, that was one of ours. That was one of our prototypes, and that was the beginning of the end of the Blackbird program.
+Yeah, yeah, that was one of ours. That was one of our prototypes, and that was the beginning of the end of the Blackbird program.
 
 [01:36:34] Art Bell:  
 There's a fellow down in Australia, Stan Deyo. I don't know if you know of Stan or have heard of him, but Stan says a lot of things about our craft, just like you're saying, that we have these things and have had them for a long time.

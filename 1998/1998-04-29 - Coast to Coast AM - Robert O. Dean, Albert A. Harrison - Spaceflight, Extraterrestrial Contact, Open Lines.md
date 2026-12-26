@@ -131,7 +131,7 @@ Yes.
 Okay. On the second time, you said 900 miles long.
 
 [00:14:45] Art Bell:  
-Oh no no no no! Indeed not.
+Oh no, no, no, no! Indeed not.
 
 [00:14:47] Caller 1 (Ken):  
 I didn't have my recorder on, or I would have recorded it for you. In it.

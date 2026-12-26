@@ -382,7 +382,7 @@ Well, see, but the you have not yet a proven it. You have not yet b been recogni
 Oh sure.
 
 [00:38:08] Art Bell:  
-Oh no. Oh no. No no. No, no. I don't think so. Otherwise, you'd be dead.
+Oh no. Oh no. No, no. No, no. I don't think so. Otherwise, you'd be dead.
 
 [00:38:13] Caller 5:  
 Well, I'll tell you what. I've had a lot of stuff happen in my life.

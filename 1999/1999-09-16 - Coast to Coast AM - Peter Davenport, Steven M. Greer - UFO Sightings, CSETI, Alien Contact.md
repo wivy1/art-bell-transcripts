@@ -1430,7 +1430,7 @@ I think you know, and they're hearing voices. I think I could be wrong. I'm not 
 lot lot of years. But if I keep you on much longer, I'm going to owe you about forty bucks.
 
 [03:20:34] Caller 4 (Marcy):  
-Oh no no no! I do have a question to ask you though, because here I am, and call me. I'll truly put me on hold and take my number. Call me, and I want to ask. I'll tell you about psychic all day long. it's it was. I'm sure there are charlatans out there. I'm sure there were people that. And I'm not again psychic power. I don't like the term.
+Oh no, no, no! I do have a question to ask you though, because here I am, and call me. I'll truly put me on hold and take my number. Call me, and I want to ask. I'll tell you about psychic all day long. it's it was. I'm sure there are charlatans out there. I'm sure there were people that. And I'm not again psychic power. I don't like the term.
 
 [03:20:54] Art Bell:  
 Have you seen the advertisements on TV for the psychic psychic conjurer?

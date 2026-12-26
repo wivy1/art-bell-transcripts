@@ -1574,7 +1574,7 @@ And I said Oma, she said yeah Oma, and like, I got to know the neighbors in the 
 Let me guess, the lady's name who lived there, was Oma.
 
 [03:10:18] Caller 18 (Sean):  
-No no no, it turned out that she was a sweet old lady always baking for the children in the neighborhood, and all the children in the neighborhood referred to her as Oma. I guess she was a Dutch old lady, and in Dutch, grandma is Oma.
+No, no, no, it turned out that she was a sweet old lady always baking for the children in the neighborhood, and all the children in the neighborhood referred to her as Oma. I guess she was a Dutch old lady, and in Dutch, grandma is Oma.
 
 [03:10:34] Art Bell:  
 I understand. I understand. Thank you very, very much for the call. And let me say this: not only is it my belief that cats, cats see things that we don't see, but I believe that children do as well. And do you know why I believe that? Because they have not yet been conditioned not to see these things. And I think the reason a lot of adults don't see them is because they have been well conditioned not to see anything that their brain is not going to accept. Does that make sense to you? It certainly does to me. On the wildcard line, you're on the air. Hello.

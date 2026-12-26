@@ -526,7 +526,7 @@ You're a very valuable person. Have you ever? So you've consciously tested this 
 I just thought everybody could do this.
 
 [00:45:17] Art Bell:  
-No no no no. As I just told you, not me. Thank you.
+No, no, no, no. As I just told you, not me. Thank you.
 
 [00:45:23] Caller 7 (Mary):  
 I bet you could.

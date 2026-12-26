@@ -1710,7 +1710,7 @@ That's you.
 Yeah, I got - I'm the same person I called earlier. I guess.
 
 [02:23:53] Art Bell:  
-Oh no no no no! You're only allowed to call once. That's a hard and fast rule. East of the Rockies, you're on the air with Glenn Steckling.
+Oh no, no, no, no! You're only allowed to call once. That's a hard and fast rule. East of the Rockies, you're on the air with Glenn Steckling.
 
 [02:24:00] Caller 11 (Ed):  
 Hi.

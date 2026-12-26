@@ -2382,7 +2382,7 @@ Mm.
 Um, but I will say this much: I've listened with some amusement to the discussion of free speech, and I think, quite frankly, that what this country needs is number one, discipline; number two, direction; number three. Some I would I in fact I'm more in favor of tightening down restrictions on speech and expression. And also finally,
 
 [02:35:29] Art Bell:  
-Wait wait wait wait wait wait. Just don't be rushing past that. I want to know how how would you specifically tighten down on this speech thing? Exactly how? What would you do?
+Wait, wait, wait, wait, wait, wait. Just don't be rushing past that. I want to know how how would you specifically tighten down on this speech thing? Exactly how? What would you do?
 
 [02:35:40] Caller 33 (Monarchist):  
 Well, first of all, I think that the absolute. I think the first thing that we need to do is organize. For example, the Sheriff Arpaio in Phoenix crackdown on crime would be the first step. In other words, make the streets absolutely safe. Secondly, yes, yes.

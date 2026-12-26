@@ -181,7 +181,7 @@ Yes, sir.
 I was wondering. I was looking on the website yesterday, and I saw the transcript of the conversation with Hoagland, and I guess I think it's from an unidentified source in the military about some kind of a strategic strike that was going to come down.
 
 [00:25:21] Art Bell:  
-Oh no no no! It was a letter that I read. That's the transcript that you read. Yes.
+Oh no, no, no! It was a letter that I read. That's the transcript that you read. Yes.
 
 [00:25:27] Caller 3 (Greg):  
 Oh. Is there anything to that? Do you think?

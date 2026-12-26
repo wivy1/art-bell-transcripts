@@ -1477,7 +1477,7 @@ What?
 And other than that, he was fine. He just got up and they sent him home.
 
 [01:18:19] Art Bell:  
-What? Wait wait a minute. They sent him home.
+What? Wait, wait a minute. They sent him home.
 
 [01:18:21] Neil Slade:  
 They sent him home to recuperate. Now the thing was, is he was never the same. No no. He was never the same after that.

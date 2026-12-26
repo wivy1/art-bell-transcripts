@@ -32,7 +32,7 @@ Oh, come on, Linda. My wife dragged me to see Twilight. I know what a werewolf i
 And those, the Twilight wolves, are the least possible of them all. They don't make good boyfriends. You know, they take you out to the woods. You have to eat really terrible food. I mean, it's just not the way it is. And I don't really mean to make light of it because I know many people who've had really terrifying. There's something real. I mean, what I write about is not a non-existent fictional thing.
 
 [00:12:11] Art Bell:  
-Oh wait wait wait wait wait! Now you're going the other way. I say I ask, are werewolves real? And you say no. Totally crushing the entire interview, probably. And and now and now, not less than a minute later, we're talking about people who've had terrifying experiences with animals that that you're talking about, maybe werewolves.
+Oh wait, wait, wait, wait, wait! Now you're going the other way. I say I ask, are werewolves real? And you say no. Totally crushing the entire interview, probably. And and now and now, not less than a minute later, we're talking about people who've had terrifying experiences with animals that that you're talking about, maybe werewolves.
 
 [00:12:34] Linda S. Godfrey:  
 They look like werewolves.

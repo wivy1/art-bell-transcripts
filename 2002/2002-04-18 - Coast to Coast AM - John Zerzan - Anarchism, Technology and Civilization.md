@@ -107,7 +107,7 @@ You'll put out a little poco español.
 Boy, you better not have just done something bad to me.
 
 [00:34:34] Caller 1 (John):  
-Oh no no no no no no.
+Oh no, no, no, no, no, no.
 
 [00:34:37] Art Bell:  
 All right, thank you.

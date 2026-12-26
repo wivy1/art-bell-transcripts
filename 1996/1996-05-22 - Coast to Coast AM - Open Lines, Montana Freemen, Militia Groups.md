@@ -1340,7 +1340,7 @@ Sure,
 It's interesting that even the men in the Alamo allowed the women and the children to leave before it got bad. The only woman, the only white woman that is that stayed was Emily Dickinson, and she not Emily Dickinson. I forgot her first name. Dickinson, Dickinson's wife, and she only stayed because she wanted to stay with her husband, but they allowed all of those people to leave, and so these men are nothing more than a. And I know this is weird, and a lot of people that are sympathetic to them just sometimes happen to be, people who would, as you said, that the guy I forget his name, but the guy they wish wishes that all blacks and Jews would leave.
 
 [01:37:16] Art Bell:  
-Oh yeah yeah yeah. You know I'm going to have him on the air.
+Oh yeah, yeah, yeah. You know I'm going to have him on the air.
 
 [01:37:19] Caller 16:  
 Right, and of course I'm black, and so of course when they hear me, they they say, well of course he feels that way, but I truly look at it as a non-color issue, and when he's on, I hope I can get through.

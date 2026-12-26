@@ -824,13 +824,13 @@ Well, first of all, I'm pretty convinced that nobody walking this earth is immor
 But supposing we had the capability scientifically to turn the switch on.
 
 [00:34:13] Art Bell:  
-Hold on, sir. Wait a second. Wait wait wait a second, sir. Hold on. He said, Ken said, supposingly we suppose we had the scientific capability to throw that switch.
+Hold on, sir. Wait a second. Wait, wait, wait a second, sir. Hold on. He said, Ken said, supposingly we suppose we had the scientific capability to throw that switch.
 
 [00:34:23] Ken Goddard:  
 Should we do it?
 
 [00:34:24] Caller 9:  
-Oh no no no. That goes right into the new age thing.
+Oh no, no, no. That goes right into the new age thing.
 
 [00:34:30] Ken Goddard:  
 Uh huh.

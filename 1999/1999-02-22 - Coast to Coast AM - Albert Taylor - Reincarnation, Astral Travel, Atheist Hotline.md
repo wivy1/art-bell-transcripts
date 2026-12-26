@@ -1630,7 +1630,7 @@ I bet you missed this show.
 It's Dr. Malachi Martin.
 
 [01:19:47] Art Bell:  
-No. Oh no. No no no no no. See, you're anticipating what I was going to say.
+No. Oh no. No, no, no, no, no. See, you're anticipating what I was going to say.
 
 [01:19:51] Albert Taylor:  
 Okay.

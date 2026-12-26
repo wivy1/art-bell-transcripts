@@ -182,7 +182,7 @@ Okay. Well, you know, The Sopranos was on. I was over at my bud's house, and aft
 No, we're talking about tonight.
 
 [00:30:41] Caller 3 (Michael):  
-Oh no no, this was a few months ago on the last episode of The Sopranos season.
+Oh no, no, this was a few months ago on the last episode of The Sopranos season.
 
 [00:30:45] Art Bell:  
 Okay.

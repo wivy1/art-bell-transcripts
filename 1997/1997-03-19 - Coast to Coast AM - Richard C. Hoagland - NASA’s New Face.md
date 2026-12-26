@@ -3044,7 +3044,7 @@ Yep.
 All right, Richard. Jig's up, to use an old Navy term. Show's over and all that stuff. So say good night, Cosmos.
 
 [03:29:42] Richard C. Hoagland:  
-Oh no no no! I'll say steady as she goes. I'll at the helm again before you know it.
+Oh no, no, no! I'll say steady as she goes. I'll at the helm again before you know it.
 
 [03:29:51] Art Bell:  
 No more Navy metaphors. Good night, Richard.

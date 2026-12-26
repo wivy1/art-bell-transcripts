@@ -545,7 +545,7 @@ What?
 And my son died 24 years ago on July the 8th.
 
 [00:23:17] Art Bell:  
-Oh wait wait wait, slow down. Let me first ask you: 21 years ago, you say your son died.
+Oh wait, wait, wait, slow down. Let me first ask you: 21 years ago, you say your son died.
 
 [00:23:25] Caller 3:  
 24 years.

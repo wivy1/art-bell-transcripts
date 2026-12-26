@@ -782,7 +782,7 @@ Not with that one. No, no. I mean, the only well the only sense there was is tha
 No, no, no. I meant electrical storage. In other words, once you had the inductor nearby, would any excess energy be stored for to keep the chip going once you got out of range?
 
 [00:53:33] Kevin Warwick:  
-Not that way that we got it set up. No no. It was just at that moment you had the energy. It could transmit signals. It could receive signals at that time. But once you moved out of range, that's it.
+Not that way that we got it set up. No, no. It was just at that moment you had the energy. It could transmit signals. It could receive signals at that time. But once you moved out of range, that's it.
 
 [00:53:44] Art Bell:  
 Got.

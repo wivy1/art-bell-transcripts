@@ -1859,7 +1859,7 @@ Uh-huh.
 I was so embarrassed because I could hear her mind, and she was like a little trapped bird. She wanted so badly to be over with this job, that I kept trying to hurry. I was going from bookstore to bookstore signing books, and I was trying so hard to hurry so that I could get her out of there and get her back to where she wanted to go and what she wanted to do. It was such an acute feeling, but then within half hour or so, I was rushing off to the airport, and I forgot about that, and it faded and never came back. But it represented to me a little hint of what we're going to be, and like the strange synchronicity between this show and what happened on Sunday night has to do with that in a way that our minds are linked. It's not a coincidence and it's not an accident. It's because your mind and my mind and his mind are somehow linked, and we're creating this structure right now between the three of us, kind of playing off of each other. And there's an effort to maybe make it all a little bit more powerful and a little bit stronger in the minds of those who are receptive to it, and maybe close the minds of those who are just going to sit back and say, "Oh well, they cooked it all up." You know, it's all nonsense.
 
 [01:57:55] Art Bell:  
-Oh no! Oh no! No no! I know darn well it's not cooked up.
+Oh no! Oh no! No, no! I know darn well it's not cooked up.
 
 [01:58:01] Whitley Strieber:  
 No, absolutely not. Here, lying in front of us, that somehow or another, the show on Sunday night, what was said there, prefigured this, and I had no idea, frankly, that we were going to get into this this deeply tonight, even after I sent you the fax that I sent you earlier, which doesn't mention any of this.

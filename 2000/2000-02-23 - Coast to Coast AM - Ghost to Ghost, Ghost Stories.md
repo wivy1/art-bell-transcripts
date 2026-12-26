@@ -2036,7 +2036,7 @@ Yeah.
 Somebody else pulls that old antique computer out of storage.
 
 [01:49:44] Caller 16:  
-Oh no! No no no! I'm pretty sure no one's going to want that old thing.
+Oh no! No, no, no! I'm pretty sure no one's going to want that old thing.
 
 [01:49:50] Art Bell:  
 I appreciate your stories. Okay, son. What

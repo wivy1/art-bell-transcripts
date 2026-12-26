@@ -3770,7 +3770,7 @@ Yeah. The thing is that the conspiracy is that for years they've been saying alu
 Well, if they're steel cans, how come you can crunch them so easily?
 
 [03:15:22] Caller 40:  
-Oh no no no no! It's thin steel, and we've been paying prices that are unconscionable for it.
+Oh no, no, no, no! It's thin steel, and we've been paying prices that are unconscionable for it.
 
 [03:15:31] Art Bell:  
 That's the aluminum conspiracy.

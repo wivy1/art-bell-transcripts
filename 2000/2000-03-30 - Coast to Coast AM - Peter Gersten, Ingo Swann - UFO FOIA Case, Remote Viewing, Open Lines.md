@@ -1619,7 +1619,7 @@ I don't know that. You know, time, as we conceive it, is a very arbitrary thing.
 Except the implication of all this is that if you can be aware of what will occur in the future, reliably so, even, then we are but marionettes acting out the preordained.
 
 [02:04:58] Ingo Swann:  
-Oh no no, we're much more than that. We are extraordinary sensing systems whose sensing potentials and capabilities are not confined to the present. We can sense things in the past and in the future. We are sensing systems. We have and any life form that's going to have very much going for survival has to be able to sense beyond the present. And you've got to understand that what we call the present, the now, although it seems really big to us, is but a flickering moment between the past and the future.
+Oh no, no, we're much more than that. We are extraordinary sensing systems whose sensing potentials and capabilities are not confined to the present. We can sense things in the past and in the future. We are sensing systems. We have and any life form that's going to have very much going for survival has to be able to sense beyond the present. And you've got to understand that what we call the present, the now, although it seems really big to us, is but a flickering moment between the past and the future.
 
 [02:05:32] Art Bell:  
 You bet.

@@ -2303,7 +2303,7 @@ That actually is an approach I've heard from several quarters lately, that the i
 Yes, I believe that. That I absolutely believe that. And my approach is a biophysical approach rather than a pharmacological approach, using biophysics to affect that. And it looks really good, Art. Looks very, very good.
 
 [02:27:16] Art Bell:  
-You never fail to amaze me. Never never never. Every program. First time-
+You never fail to amaze me. Never, never, never. Every program. First time-
 
 [02:27:20] Edward A. Dames:  
 That's a worthwhile. That's a worthwhile project.

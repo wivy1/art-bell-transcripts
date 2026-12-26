@@ -608,7 +608,7 @@ Oh yeah, it was almost above me at one point.
 Right above you?
 
 [00:31:48] Sean:  
-Yeah yeah, 75 degrees out on the horizon.
+Yeah, yeah, 75 degrees out on the horizon.
 
 [00:31:52] Art Bell:  
 So, you saw a UFO. I mean that's the I guess that's all you can say if you're not willing to go further and you really can't based on what you saw. You saw an unidentified flying object.

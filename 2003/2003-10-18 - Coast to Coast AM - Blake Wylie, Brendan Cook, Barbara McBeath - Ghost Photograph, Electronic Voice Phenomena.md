@@ -524,7 +524,7 @@ Do they read minds?
 It makes you wonder, doesn't it?
 
 [01:02:06] Art Bell:  
-Ah yes yes. Do they read the minds of the living? That would clearly. How many times has that ever happened to you? Question answered prior to being posed.
+Ah yes, yes. Do they read the minds of the living? That would clearly. How many times has that ever happened to you? Question answered prior to being posed.
 
 [01:02:17] Brendan Cook:  
 It's happened before, but not very often. And I mean, obviously, that one is just so it just blows you away.
