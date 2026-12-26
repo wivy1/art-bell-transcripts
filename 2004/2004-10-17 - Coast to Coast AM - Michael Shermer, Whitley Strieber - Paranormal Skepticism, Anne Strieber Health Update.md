@@ -1525,7 +1525,7 @@ Well, of course, right? You'll never get elected. You don't tread that fine line
 But what about people? People seem to have so many talents for which there is really no explanation. Witching, water witching, is certainly one of them. Maybe there's even a little science, perhaps mixed in with this. I don't know, but it does seem that some people are blessed with the ability to find water. Have you ever looked into that?
 
 [01:55:33] Michael Shermer:  
-Yep. There's been a number of really good controlled tests of water witches in a laboratory where there are buckets of water and these are opaque boxes in which inside there are big five gallon jugs of Arrowhead water or just empty jugs of Arrowhead water. And the water witcher, the water dowser, has to determine which boxes have the water and which don't when they can't see through the boxes.
+Yep. There's been a number of really good controlled tests of water witches in a laboratory where there are buckets of water and these are opaque boxes in which inside there are big five-gallon jugs of Arrowhead water or just empty jugs of Arrowhead water. And the water witcher, the water dowser, has to determine which boxes have the water and which don't when they can't see through the boxes.
 
 [01:56:00] Art Bell:  
 You're telling me they couldn't.

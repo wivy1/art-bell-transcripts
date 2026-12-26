@@ -1076,7 +1076,7 @@ I know.
 So I think I don't think it's going to be so terrible to upset some of our paradigms. I mean, what if we upset the paradigm of war or bigotry or hatred? I mean, God forbid. We could even wind up with a peaceful world.
 
 [02:02:47] Art Bell:  
-Going back to something a little more solid for a second about the pyramids. Here's a fact. Maybe you can answer it. There are only a handful of cranes and crews in the world right that are able to lift 200 ton blocks, and that is their maximum lifting capacity. And let me go on. And to effect a move of such blocks to the site of the pyramid in question requires three separate setups, each taking months to create. Now, when you finally get these stones on the site, what the hell do you do then?
+Going back to something a little more solid for a second about the pyramids. Here's a fact. Maybe you can answer it. There are only a handful of cranes and crews in the world right that are able to lift 200-ton blocks, and that is their maximum lifting capacity. And let me go on. And to effect a move of such blocks to the site of the pyramid in question requires three separate setups, each taking months to create. Now, when you finally get these stones on the site, what the hell do you do then?
 
 [02:03:28] Boris Said:  
 Right. How do you place them? How do you remove whatever it is you lifted them with? How do you get whatever it is out from underneath the stone?

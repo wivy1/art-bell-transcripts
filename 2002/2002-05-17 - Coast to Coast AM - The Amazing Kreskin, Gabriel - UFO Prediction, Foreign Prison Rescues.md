@@ -2774,7 +2774,7 @@ James Bond is docile. Gets to mess around with women and gamble all the time.
 Yeah, that's true.
 
 [02:31:25] Gabriel:  
-I don't get any of that crap. I get to make little tents in the frigging desert in the middle of the night and sweat during the day and hump 115 pound packs all over the place. It's not exactly the most fun in the world, but if you like what you do, then you do what you like.
+I don't get any of that crap. I get to make little tents in the frigging desert in the middle of the night and sweat during the day and hump 115-pound packs all over the place. It's not exactly the most fun in the world, but if you like what you do, then you do what you like.
 
 [02:31:43] Art Bell:  
 So it's not exactly like the movies, huh?

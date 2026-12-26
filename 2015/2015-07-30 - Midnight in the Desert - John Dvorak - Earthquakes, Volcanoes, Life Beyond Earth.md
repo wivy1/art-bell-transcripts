@@ -1961,7 +1961,7 @@ This is Patrick in Richmond, Virginia, listening on WTWW shortwave at 5085 kiloh
 That's the way to give a promo.
 
 [02:18:59] Caller 8 (Patrick):  
-That is packing a whopping 100 kilowatt signal, and I think it's lighting up the ionosphere worldwide.
+That is packing a whopping 100-kilowatt signal, and I think it's lighting up the ionosphere worldwide.
 
 [02:19:06] Art Bell:  
 I'm sure.

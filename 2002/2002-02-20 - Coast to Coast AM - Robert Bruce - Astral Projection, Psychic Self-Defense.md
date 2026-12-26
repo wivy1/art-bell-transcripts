@@ -329,7 +329,7 @@ Yeah, I have proof, complete proof.
 What is your proof?
 
 [00:33:27] Caller 5 (Robert):  
-Now, now, look, the guy, he said he says he doesn't recognize the label, right? He won't find it. Why? Because in our timeline, in our dimension, they make two liter bottles. You read, it said 3 liters.
+Now, now, look, the guy, he said he says he doesn't recognize the label, right? He won't find it. Why? Because in our timeline, in our dimension, they make two-liter bottles. You read, it said 3 liters.
 
 [00:33:39] Art Bell:  
 I can't read it.

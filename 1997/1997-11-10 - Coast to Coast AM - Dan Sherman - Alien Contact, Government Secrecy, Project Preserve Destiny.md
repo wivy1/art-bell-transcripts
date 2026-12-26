@@ -905,7 +905,7 @@ No, actually, the experimentation phase had ended. I'm a genetically managed pro
 And the reason for all of this was global communications, in case electromagnetic communication would fail for whatever reason you can imagine that might occur.
 
 [01:23:00] Dan Sherman:  
-Now, I caution your listeners that is what I was told. That's not necessarily the truth, as we all know with the military. I'd like to go over one thing that you said. It seemed like you had equated the tone to the frequency in the sine wave, and there was actually the sine wave had absolutely no frequency. It's the tones in my earphones that I had to mentally hum that had to do with tones. The frequency, there was no frequency on the sine wave, so the sine wave was just a 180 degree sine wave, just a straight tone, so to speak.
+Now, I caution your listeners that is what I was told. That's not necessarily the truth, as we all know with the military. I'd like to go over one thing that you said. It seemed like you had equated the tone to the frequency in the sine wave, and there was actually the sine wave had absolutely no frequency. It's the tones in my earphones that I had to mentally hum that had to do with tones. The frequency, there was no frequency on the sine wave, so the sine wave was just a 180-degree sine wave, just a straight tone, so to speak.
 
 [01:23:38] Art Bell:  
 All right, already. What about since you've been out of the military now for how long?

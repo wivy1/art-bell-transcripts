@@ -1383,7 +1383,7 @@ Okay. My name is Julia, and all right. First, I'd like to thank you so very much
 Thank you.
 
 [01:56:01] Caller 5 (Julia):  
-You throughout my lifetime have just expanded my mind, as have you, Mr. McMoneagle. I spoke to you about 10 years ago at a Gateway program, and so and it's good. It's really good that you're still out there as well. All right. So I have a three part question, and then I guess I'll take my answer off the air. First off, it has to do with like the limits of remote viewing. I think limits are important, so that when we know what they are, we can transcend them and go beyond boundaries. So in the first one, there was a remote viewer on the unit named David Morehouse, and he came up with. He said that there was somebody that had developed a system that was an alarm system for remote viewers.
+You throughout my lifetime have just expanded my mind, as have you, Mr. McMoneagle. I spoke to you about 10 years ago at a Gateway program, and so and it's good. It's really good that you're still out there as well. All right. So I have a three-part question, and then I guess I'll take my answer off the air. First off, it has to do with like the limits of remote viewing. I think limits are important, so that when we know what they are, we can transcend them and go beyond boundaries. So in the first one, there was a remote viewer on the unit named David Morehouse, and he came up with. He said that there was somebody that had developed a system that was an alarm system for remote viewers.
 
 [01:56:45] Art Bell:  
 Okay, real quick, we're up on a break here. What's number three?

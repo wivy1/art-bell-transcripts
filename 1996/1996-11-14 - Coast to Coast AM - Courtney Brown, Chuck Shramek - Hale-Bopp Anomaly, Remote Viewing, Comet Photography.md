@@ -491,7 +491,7 @@ And this person perceived that this galactic council or some higher order was wa
 Well, well, I'm not sure. I want to omit that.
 
 [00:54:48] Courtney Brown:  
-Well, they're coming. They're more accurate as they're coming. All right. I'm on page 11, and it's a 40 page session, so I want to make sure I cover the most important stuff.
+Well, they're coming. They're more accurate as they're coming. All right. I'm on page 11, and it's a 40-page session, so I want to make sure I cover the most important stuff.
 
 [00:54:58] Art Bell:  
 All right.
@@ -857,7 +857,7 @@ Yes.
 Okay.
 
 [01:27:06] Chuck Shramek:  
-I can digitally measure the with with sixteen bit resolution. I can digitally measure each pixel, and across the front of that, every lit portion on there is fifty seven thousand, fifty seven thousand. It's very evenly lit, unlike the comet, which is which has a gradient to it from the center of the comet outward.
+I can digitally measure the with with sixteen-bit resolution. I can digitally measure each pixel, and across the front of that, every lit portion on there is fifty seven thousand, fifty seven thousand. It's very evenly lit, unlike the comet, which is which has a gradient to it from the center of the comet outward.
 
 [01:27:27] Art Bell:  
 And this object, when was the last time you observed Hale-Bopp, other than this this evening, this last evening,

@@ -644,7 +644,7 @@ When we lost control of the truck and it like drove into an embankment and stall
 Of course.
 
 [00:32:18] Caller 3:  
-And so by this time, I don't know, it's like three thirty in the morning. So we both we knew that we had to put it in four wheel drive, and he goes, "You get out," and I'm like, "You get out." So then he goes, "Let's both get out, get one wheel, and jump back in." So we both get out. We jump back. You know, we get back in the truck.
+And so by this time, I don't know, it's like three thirty in the morning. So we both we knew that we had to put it in four-wheel drive, and he goes, "You get out," and I'm like, "You get out." So then he goes, "Let's both get out, get one wheel, and jump back in." So we both get out. We jump back. You know, we get back in the truck.
 
 [00:32:34] Art Bell:  
 All the while, these things are hovering above.

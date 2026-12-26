@@ -2027,7 +2027,7 @@ Hey, I can understand that. Anyway, I was approached by a European consortium gr
 Okay.
 
 [02:06:40] Caller 18 (Gary):  
-What these guys have proposed and dropped in my lab is something that's. I think it's going to be very historic once it's completed. It's a it's a for lack of a better word, a vacuum vortex which will create electricity. And the way they're going to build this, and by the way, it's a 650 megawatt facility.
+What these guys have proposed and dropped in my lab is something that's. I think it's going to be very historic once it's completed. It's a it's a for lack of a better word, a vacuum vortex which will create electricity. And the way they're going to build this, and by the way, it's a 650-megawatt facility.
 
 [02:07:04] Art Bell:  
 Do you understand it well enough to explain it better than that? A vacuum vortex. Sure. I understand what a vacuum is.

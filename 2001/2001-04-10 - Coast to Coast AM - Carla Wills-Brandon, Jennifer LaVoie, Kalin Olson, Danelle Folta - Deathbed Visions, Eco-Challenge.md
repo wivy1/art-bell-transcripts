@@ -1445,7 +1445,7 @@ No, it's really. It actually, it isn't. Yeah.
 It's 1-800-851-9100. How has your book been greeted?
 
 [01:48:38] Carla Wills-Brandon:  
-Oh, that has been so interesting. I have received some of the most wonderful emails from people who have shared that this has been such a validation for them that they are so grateful for the book. They have just been wonderful. They have shared their experiences, and then I have been the topic of discussion on the message boards of skeptics. It's just really, it's a 180 degree turnaround. Where and what's so interesting about the skeptics is that I'm not stating that I'm proving anything. What I'm saying is, look at all of this. Let's take a look at this. This is fascinating.
+Oh, that has been so interesting. I have received some of the most wonderful emails from people who have shared that this has been such a validation for them that they are so grateful for the book. They have just been wonderful. They have shared their experiences, and then I have been the topic of discussion on the message boards of skeptics. It's just really, it's a 180-degree turnaround. Where and what's so interesting about the skeptics is that I'm not stating that I'm proving anything. What I'm saying is, look at all of this. Let's take a look at this. This is fascinating.
 
 [01:49:29] Art Bell:  
 A lot of the people on these message boards have no life.

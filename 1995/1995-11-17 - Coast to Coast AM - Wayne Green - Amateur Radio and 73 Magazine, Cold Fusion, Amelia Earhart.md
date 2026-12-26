@@ -958,7 +958,7 @@ Yeah, it's the lowest resistance, so that's where the current goes.
 Okay.
 
 [01:04:30] Wayne Green:  
-He found it took about 30 volts, 35 volts, which is just a few of these little, four of these nine volt transistor radio batteries,
+He found it took about 30 volts, 35 volts, which is just a few of these little, four of these nine-volt transistor radio batteries,
 
 [01:04:40] Art Bell:  
 Right?
@@ -1336,7 +1336,7 @@ We have Wayne Green's recommended book list, which has 49 books that you're craz
 Right.
 
 [01:25:24] Wayne Green:  
-And I have a thirty two page book of my editorials that haven't been published yet, and they cover an incredible variety of subjects, which I think they will find most interesting. A lot of it is ham oriented, but a lot isn't.
+And I have a thirty-two-page book of my editorials that haven't been published yet, and they cover an incredible variety of subjects, which I think they will find most interesting. A lot of it is ham oriented, but a lot isn't.
 
 [01:25:43] Art Bell:  
 I'm curious: are these books that are, excuse me, editorials that were too hot to handle? Editorials that
@@ -1954,7 +1954,7 @@ And we're fighting that just terribly here in this area.
 Well, no, it's being fought all across America. Wayne comments towers, hams need antennas. They need to go into the air. It's a fight, isn't it?
 
 [01:50:12] Wayne Green:  
-Well, my solution is very simple. That is, buy a 200 acre farm and the heck with them.
+Well, my solution is very simple. That is, buy a 200-acre farm and the heck with them.
 
 [01:50:19] Art Bell:  
 What about all the people though that can't?

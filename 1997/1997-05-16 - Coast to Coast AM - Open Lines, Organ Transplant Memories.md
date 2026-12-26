@@ -1884,7 +1884,7 @@ Yes.
 And you got sores on and things that happen, but I'm out of breath now because I was in the intensive care about three three or four weeks ago, and I just come back out. Nobody couldn't understand what was wrong with my breathing and everything. But if there's any way I told my son, we on the computer line here and everything. But he's my son's out there on his 10-inch telescope out there right now looking in the sky. And if there's any way that I could get in touch with you, so you could call me back, and maybe next week I could come on the line. I get settled down, something to talk, and I could tell you of what is jokers happened.
 
 [01:56:15] Art Bell:  
-All right. What I would like you to do is, I have nobody here that can pick up the phone. I you know, it's like a one man band operation here. So
+All right. What I would like you to do is, I have nobody here that can pick up the phone. I you know, it's like a one-man band operation here. So
 
 [01:56:23] Caller 23 (Lee):  
 I'm paying for this, so I'm willing to pay for until the break. Now, just a little bit.
@@ -2325,13 +2325,13 @@ What?
 Was going to have their five year and a half year old daughter.
 
 [02:19:45] Art Bell:  
-They have a five and a half year old daughter, and what these
+They have a five-and-a-half-year-old daughter, and what these
 
 [02:19:48] Caller 28:  
 People were going to at the hearings of the partial birth abortion.
 
 [02:19:52] Art Bell:  
-And and the five and a half year old was going to testify to say what?
+And and the five-and-a-half-year-old was going to testify to say what?
 
 [02:19:55] Caller 28:  
 Well, she wasn't allowed in. Barbara Boxer had fixed it in such a way they said, " Well, no, sir.”
@@ -2367,7 +2367,7 @@ Well, she's not a fetus at five. I know. So that's just stupid.
 I know.
 
 [02:20:34] Art Bell:  
-All right. Well, that's dumb. She's not a fetus. So you know, I find that a little hard to swallow. I mean, you know, a five and a half year old child is a child, is not a fetus. Period. Period. My attitude. My attitude on abortion is that if, if truly, the mother's life is at risk. In other words, if proceeding with the birth at the last minute in an emergency situation, a true emergency, not not a choice of convenience, because that's morally reprehensible, and it's the equivalent of murder. However, however, if at the very last moment there is a choice between the life of the child and the life of the mother, and there is a near certainty that to continue with that, I mean, I I can't look. I can only tell you what I would do in my own case. All right. If my wife was pregnant and the moment of birth was approaching, and the doctor came to me and said, "If we proceed, there is almost a certain chance your wife is going to die," I would say proceed with the abortion, assuming my wife at that point would be under some sort of general anesthetic or something, and I was the only one who could make the choice. To me, it would be a no-brainer. It sure wouldn't be easy, but that sure as hell would be my answer. I would not be prepared to lose my wife. Would you? Then the other side of the coin is the politics they play with it, and that is that. Give them an inch and they'll take a mile. And if we are aborting children at the last minute, sucking their brains out, the scissors business, and all that, for convenience, or even more horribly because you don't like the sex or something else of that child, then it's murder. Otherwise, it's a life versus a life, like the scales of justice. You've got to make a choice, a horrible choice. And I hope hell I never have to make it. West of the Rockies, you're on the air.
+All right. Well, that's dumb. She's not a fetus. So you know, I find that a little hard to swallow. I mean, you know, a five-and-a-half-year-old child is a child, is not a fetus. Period. Period. My attitude. My attitude on abortion is that if, if truly, the mother's life is at risk. In other words, if proceeding with the birth at the last minute in an emergency situation, a true emergency, not not a choice of convenience, because that's morally reprehensible, and it's the equivalent of murder. However, however, if at the very last moment there is a choice between the life of the child and the life of the mother, and there is a near certainty that to continue with that, I mean, I I can't look. I can only tell you what I would do in my own case. All right. If my wife was pregnant and the moment of birth was approaching, and the doctor came to me and said, "If we proceed, there is almost a certain chance your wife is going to die," I would say proceed with the abortion, assuming my wife at that point would be under some sort of general anesthetic or something, and I was the only one who could make the choice. To me, it would be a no-brainer. It sure wouldn't be easy, but that sure as hell would be my answer. I would not be prepared to lose my wife. Would you? Then the other side of the coin is the politics they play with it, and that is that. Give them an inch and they'll take a mile. And if we are aborting children at the last minute, sucking their brains out, the scissors business, and all that, for convenience, or even more horribly because you don't like the sex or something else of that child, then it's murder. Otherwise, it's a life versus a life, like the scales of justice. You've got to make a choice, a horrible choice. And I hope hell I never have to make it. West of the Rockies, you're on the air.
 
 [02:23:13] Caller 29 (Amos):  
 Yes, it is. Are you talking to this person?

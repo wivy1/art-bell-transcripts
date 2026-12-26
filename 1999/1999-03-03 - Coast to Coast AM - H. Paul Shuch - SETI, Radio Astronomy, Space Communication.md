@@ -832,7 +832,7 @@ Now, how much work do I have? I've got hardline running in from the dish to the 
 You're probably going to have to swap out the head end electronics part, and the reason is your satellite TV system is operating in the 3.7 to 4.2 gigahertz band. We don't believe that's the best frequency range for SETI. We could be wrong, and in fact, some people are using TVRO receivers, highly modified, albeit. And some people are listening in that band, and that's good because there are no wrong frequencies for SETI. There is no interplanetary band plan that anybody is adhering to, as far as we know. So
 
 [01:26:49] Art Bell:  
-I've got an old 90 degree LNA sitting up there right now.
+I've got an old 90-degree LNA sitting up there right now.
 
 [01:26:52] H. Paul Shuch:  
 Right. If you want to listen on 3.7 to 4.2, you've got a shot at it. But we believe, and this is highly speculative, we believe there are better frequencies, slightly lower in the microwave spectrum, in the region from 1.3 to 1.7 gigahertz, and that means you're going to need to use a different feedhorn and a different LNA. We can help you with that.
@@ -1057,7 +1057,7 @@ We're hoping, and that's the range that we're concentrating on at first. Of cour
 That's right.
 
 [01:44:14] H. Paul Shuch:  
-But that's where we're starting. So you've got your dish. You need to convert it to that L band region, from around 1.3 to around 1.7 gigs, and that means step one: get rid of your old C band feed horn and LNA. You're going to need an L band feed horn. These are fatter photons, so you need a bigger piece of pipe. You can build your own if you're good with tin snips and sheet metal and pop rivet guns, and we've built them out of three pound coffee cans. But if you want a really nice, commercially built feed horn, they cost $100 to $150.
+But that's where we're starting. So you've got your dish. You need to convert it to that L band region, from around 1.3 to around 1.7 gigs, and that means step one: get rid of your old C band feed horn and LNA. You're going to need an L band feed horn. These are fatter photons, so you need a bigger piece of pipe. You can build your own if you're good with tin snips and sheet metal and pop rivet guns, and we've built them out of three-pound coffee cans. But if you want a really nice, commercially built feed horn, they cost $100 to $150.
 
 [01:44:43] Art Bell:  
 That's not bad.
@@ -2425,7 +2425,7 @@ Kevin, that's a great question.
 Yes, it is.
 
 [03:09:09] H. Paul Shuch:  
-The answer is once we're really satisfied that we're not deceiving ourselves. Well, there's a protocol. There's a five step process. When you receive a signal, step one is you run a diagnostic on your equipment to make sure it's not lying to you. And step two is you run a diagnostic on yourself to make sure you're not lying to you. Step three is you get another station to verify it. Step four is you do collaborative analysis. And if the system passes, if the signal passes all four of those steps, step five is we tell everybody because this is not a person to person call. This message is not directed toward one organization or one government or one portion of the planet. This is a message that belongs to all of humankind.
+The answer is once we're really satisfied that we're not deceiving ourselves. Well, there's a protocol. There's a five-step process. When you receive a signal, step one is you run a diagnostic on your equipment to make sure it's not lying to you. And step two is you run a diagnostic on yourself to make sure you're not lying to you. Step three is you get another station to verify it. Step four is you do collaborative analysis. And if the system passes, if the signal passes all four of those steps, step five is we tell everybody because this is not a person to person call. This message is not directed toward one organization or one government or one portion of the planet. This is a message that belongs to all of humankind.
 
 [03:09:55] Art Bell:  
 So how would you actually do that, Doctor? Would you send out a mass email before anybody could put their censoring fingers on you?

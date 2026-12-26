@@ -302,7 +302,7 @@ Right.
 South of the base there. However, first thing that would happen, you'd have a security alert. Reaction force personnel would respond to the area, and they would basically stand by. I mean, we were really kind of at the mercy of a flying anything. Department of Defense personnel would have to give us authorization to fire a UFO. Whether it was, you know, an experimental aircraft, or if it was indeed some kind of alien entity, would not necessarily be a threat. While it would be suspicious that it would be hovering over our main limited area, it doesn't necessarily justify the use of deadly force. So there'd be a certain amount of thumb twiddling and fingernail chewing, but of course the weapons would be there as far as our.
 
 [00:34:35] Art Bell:  
-Could you? Could you? All right, Peter Davenport spoke with a civilian official who originally confirmed the incident for him, and that was several days ago. And now this civilian official suddenly has done a 180 degree turn around, and will not even admit that he spoke to Peter Davenport.
+Could you? Could you? All right, Peter Davenport spoke with a civilian official who originally confirmed the incident for him, and that was several days ago. And now this civilian official suddenly has done a 180-degree turn around, and will not even admit that he spoke to Peter Davenport.
 
 [00:34:57] Caller 5 (Eric):  
 Correct.
@@ -1451,7 +1451,7 @@ What for Nevada?
 Oh, California's got the big one.
 
 [01:46:53] Caller 14 (Bill):  
-Oh well, these are three digit and four digit numbers. They're called the daily numbers.
+Oh well, these are three-digit and four-digit numbers. They're called the daily numbers.
 
 [01:46:57] Art Bell:  
 I see.
@@ -2648,7 +2648,7 @@ All right, I appreciate the report.
 Okie doke.
 
 [02:39:32] Art Bell:  
-Thank you, and I cannot verify all of what he said, but I can verify parts of what he said. Indeed, there has been unattributable haze in Texas from something. I've been getting a lot of reports. I did note the reports of 118 degree temperatures in Mexico, the closing of schools and industry because of pollution that threatened lives south of it. So I don't discount what that man just said at all, but obviously something that serious requires verification. East of the Rockies, you're on the air. Hello.
+Thank you, and I cannot verify all of what he said, but I can verify parts of what he said. Indeed, there has been unattributable haze in Texas from something. I've been getting a lot of reports. I did note the reports of 118-degree temperatures in Mexico, the closing of schools and industry because of pollution that threatened lives south of it. So I don't discount what that man just said at all, but obviously something that serious requires verification. East of the Rockies, you're on the air. Hello.
 
 [02:40:09] Caller 29 (Doctor Strange Groove):  
 Yo, yo. Quickening, dude.

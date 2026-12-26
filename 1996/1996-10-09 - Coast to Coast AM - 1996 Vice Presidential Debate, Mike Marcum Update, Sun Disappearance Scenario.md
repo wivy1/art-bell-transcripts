@@ -354,7 +354,7 @@ Good morning, everybody. Good to Be here from the Tahitian and Hawaiian Islands 
 Hi, Art. I didn't hear what you were saying earlier about knives and stuff. Yes. Just the end of it. What were you?
 
 [00:51:29] Art Bell:  
-I really can't go all over it again, sir. I read a whole two page email from a fellow disappointed with my stand on guns, basically taking me to task for wishing to own a gun or owning a gun, and he said the world doesn't need guns. Blah blah blah. I can't really can't go back over it. It was just the gun knife argument.
+I really can't go all over it again, sir. I read a whole two-page email from a fellow disappointed with my stand on guns, basically taking me to task for wishing to own a gun or owning a gun, and he said the world doesn't need guns. Blah blah blah. I can't really can't go back over it. It was just the gun knife argument.
 
 [00:51:52] Caller 6:  
 Okay. Well, I'm a proponent of both guns and knives. I don't see why we should have that made illegal. I think the Second Amendment was perfectly clear on that.

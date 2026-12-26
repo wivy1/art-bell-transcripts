@@ -473,7 +473,7 @@ Yeah. Well, not the whole town. At first, I thought it was the whole town, but a
 Yeah, those kind of power outages are really bad. The brownouts kind of can damage stuff.
 
 [00:28:26] Michael Marcum:  
-Yeah, it was like, well, the 120 volt outlets was dropping down to eighty or ninety, so
+Yeah, it was like, well, the 120-volt outlets was dropping down to eighty or ninety, so
 
 [00:28:31] Art Bell:  
 That wasn't good.

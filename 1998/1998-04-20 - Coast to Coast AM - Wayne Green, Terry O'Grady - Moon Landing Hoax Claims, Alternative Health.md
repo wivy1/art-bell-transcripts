@@ -1542,7 +1542,7 @@ List of my stuff is costs a self addressed stamped envelope.
 That's it.
 
 [01:21:51] Wayne Green:  
-That's it. And the guide, the book that you're crazy if you haven't read, is a 36 page guide. That's five bucks, and that helps me buy more books. I spend that money right away.
+That's it. And the guide, the book that you're crazy if you haven't read, is a 36-page guide. That's five bucks, and that helps me buy more books. I spend that money right away.
 
 [01:22:05] Art Bell:  
 All right. What is the address? The magical address.
@@ -2327,7 +2327,7 @@ So watch your liquid level, folks.
 Right. Keep the electrolyte in there.
 
 [01:54:05] Art Bell:  
-And what voltage do you recommend? Like a nine volt battery, something like that?
+And what voltage do you recommend? Like a nine-volt battery, something like that?
 
 [01:54:08] Wayne Green:  
 Yeah, that's a good voltage. It doesn't make a lot of difference what voltage you use. It's just you know it puts so much so many watts of power into it, and you get so many watts of heat out.

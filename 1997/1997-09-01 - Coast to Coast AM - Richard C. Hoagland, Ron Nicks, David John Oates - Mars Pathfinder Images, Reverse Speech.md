@@ -899,7 +899,7 @@ So anyone who wants to stay in the water more than 20 minutes, all the surfers, 
 Otherwise, you're hypothermic.
 
 [01:14:32] Caller 13 (Rick):  
-You're in trouble. Yeah. This past month, no joke, my buddies and I've been surfing 70 degree water, bare chested, just trunks.
+You're in trouble. Yeah. This past month, no joke, my buddies and I've been surfing 70-degree water, bare chested, just trunks.
 
 [01:14:40] Art Bell:  
 I know.
@@ -1121,7 +1121,7 @@ Things, junk, artifacts, machines, broken machines, geometric stuff. I mean, it'
 Well, it certainly is localizes it somewhat.
 
 [01:35:28] Richard C. Hoagland:  
-In Ron's backyard, this is the most amazing thing, and the thing we need to do, and what we got on the website, which of course is on the enterprise website, connected through our yes, is the four page press release, which has gone out now, or is going out to all the major media in the country, and it's being posted on all other websites. And if you want to go over and copy it and post it and you know send it around, by all means, feel free. That's what we want you to do. And at the bottom of this release, which describes what we're going to talk about, and it describes some of our methodology, and the participants, some surprises, lose to a couple of surprise guests that we may have, and it looks like we're going to have one who is not so much a surprise anymore because he just told me he would come, Jim Dilettoso. We have two examples, two stunning examples before and after of what we're talking about.
+In Ron's backyard, this is the most amazing thing, and the thing we need to do, and what we got on the website, which of course is on the enterprise website, connected through our yes, is the four-page press release, which has gone out now, or is going out to all the major media in the country, and it's being posted on all other websites. And if you want to go over and copy it and post it and you know send it around, by all means, feel free. That's what we want you to do. And at the bottom of this release, which describes what we're going to talk about, and it describes some of our methodology, and the participants, some surprises, lose to a couple of surprise guests that we may have, and it looks like we're going to have one who is not so much a surprise anymore because he just told me he would come, Jim Dilettoso. We have two examples, two stunning examples before and after of what we're talking about.
 
 [01:36:20] Art Bell:  
 What you're suggesting, Richard, is that we landed in an area that you're calling a junkyard, which is evidence with remnants of a previous technological civilization. Is that fair statement?

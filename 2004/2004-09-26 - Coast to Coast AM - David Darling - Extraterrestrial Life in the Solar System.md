@@ -568,7 +568,7 @@ Whoa! You plugged it in to the wall.
 Yes,
 
 [00:37:10] Art Bell:  
-It had a 110 volt plug on it.
+It had a 110-volt plug on it.
 
 [00:37:12] Caller 7 (Wanda):  
 Yes, yes, that like the kind that my grandmother had on an old iron fan that was standing on the floor.

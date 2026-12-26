@@ -741,7 +741,7 @@ Correct. Back to the observer for a second. Another thing I heard that puzzled m
 [01:20:38] Stanley McDaniel:  
 What happened to the Challenger? This is a terrible situation. We would assume there would be so many backups and redundancies. Of course, the thing has to you do have to look at the weight. But yeah, that does seem very strange.
 
-Another thing that is strange is that there were apparently tests they could have performed, which they did not perform. I think they finally did. Yes, they did finally try to operate the French-Russian device. There was a signal, one watt signal, they could get from another radio on the Mars Observer, and they tried that and were unsuccessful.
+Another thing that is strange is that there were apparently tests they could have performed, which they did not perform. I think they finally did. Yes, they did finally try to operate the French-Russian device. There was a signal, one-watt signal, they could get from another radio on the Mars Observer, and they tried that and were unsuccessful.
 
 There was another suggestion that they use the laser altimeter, which was a laser beam that would help the observer find its distance from the planet and aim it at the Earth and possibly pick up that signal. I believe they rejected that as too much trouble or too expensive. It's not clear that they carried out every possible test to get it back.
 

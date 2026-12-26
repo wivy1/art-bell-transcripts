@@ -1739,7 +1739,7 @@ What I was thinking about is more like you know teens and stuff like that. Even 
 No, it's really a good question, Ed.
 
 [02:34:44] Edward A. Dames:  
-Well, my stepdaughter is 15. My son is 15. My youngest son is 13. My youngest son wants to learn remote viewing, and has been. The two 15 year olds, they know the kind of information that I'm putting out tonight. They're aware that I do that. I'm in the unfortunate position to have to, on the one hand, try to convince them that they should stay in school and study hard, and on the other hand, knowing that they're going to have to dig in the next couple of years. They're in the unfortunate position of having restless nights, wondering and nightmares. So it's hard all the way around. I don't know what to say about it.
+Well, my stepdaughter is 15. My son is 15. My youngest son is 13. My youngest son wants to learn remote viewing, and has been. The two 15-year-olds, they know the kind of information that I'm putting out tonight. They're aware that I do that. I'm in the unfortunate position to have to, on the one hand, try to convince them that they should stay in school and study hard, and on the other hand, knowing that they're going to have to dig in the next couple of years. They're in the unfortunate position of having restless nights, wondering and nightmares. So it's hard all the way around. I don't know what to say about it.
 
 [02:35:33] Art Bell:  
 What about advice to parents of these children? Any words of advice for them?

@@ -32,7 +32,7 @@ Not at all. We're professionals. They would affect the results of a trainee, som
 Alright, so the target was assigned random numbers and I think that was four sets of three numbers. Is that correct?
 
 [01:05:09] Edward A. Dames:  
-We standardized the procedure and it's two sets of four digit numbers. It's a set of two, four digit numbers picked at random.
+We standardized the procedure and it's two sets of four-digit numbers. It's a set of two, four digit numbers picked at random.
 
 [01:05:25] Art Bell:  
 Oh, I see, alright. In this case, they were picked by the camera man, is that so?
@@ -845,7 +845,7 @@ Shoot.
 Alright, here they come. First time caller line you're on the line with Major Ed Dames.
 
 [03:05:42] Caller 1 (Joe):  
-Ya, this is Joe from Las Vegas, Nevada. Ya, I do some remote viewing myself and I'd like to get the Major's opinion on it. Okay, in the remote future, I was driving to work and I watched the Sun rise in the wrong degree, wrong area, and then I noticed that the most prominent people, who had money, were all gone in their shelters. That day I got home and I watched the news and they said that Solar flares are affecting the weather, causing some areas of the world to have blizzards and some areas to have over 150 degree heat. Then, the next day, I watched a tidal wave come over the Mount Charleston area and flood out the whole Las Vegas area.
+Ya, this is Joe from Las Vegas, Nevada. Ya, I do some remote viewing myself and I'd like to get the Major's opinion on it. Okay, in the remote future, I was driving to work and I watched the Sun rise in the wrong degree, wrong area, and then I noticed that the most prominent people, who had money, were all gone in their shelters. That day I got home and I watched the news and they said that Solar flares are affecting the weather, causing some areas of the world to have blizzards and some areas to have over 150-degree heat. Then, the next day, I watched a tidal wave come over the Mount Charleston area and flood out the whole Las Vegas area.
 
 [03:07:06] Art Bell:  
 That would be some tidal wave considering Mount Charleston is 11,900 feet between us. I appreciate your call, sir.

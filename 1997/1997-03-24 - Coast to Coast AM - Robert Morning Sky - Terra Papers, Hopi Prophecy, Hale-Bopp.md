@@ -1363,7 +1363,7 @@ It does.
 Oh, that must be something.
 
 [02:27:16] Caller 17:  
-And I'm in Fairbanks, and even with the lights, you can see it. It's as clear as day. I'd like to ask Morning Sky if a two a two part question.
+And I'm in Fairbanks, and even with the lights, you can see it. It's as clear as day. I'd like to ask Morning Sky if a two a two-part question.
 
 [02:27:30] Art Bell:  
 Sure.

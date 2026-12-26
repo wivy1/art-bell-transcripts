@@ -685,7 +685,7 @@ Nothing on me moved. It's just that I shifted about 3 feet.
 Really.
 
 [00:58:23] Caller 9:  
-And I was a blur, and I come crashing down. And it was their description, not mine. That came to a conclusion. I've come to conclusion that it is a scenario. There's one guy who wrote about he tried to kill himself about eight times, seven or eight times. Finally, he decided to jump off a ten story building.
+And I was a blur, and I come crashing down. And it was their description, not mine. That came to a conclusion. I've come to conclusion that it is a scenario. There's one guy who wrote about he tried to kill himself about eight times, seven or eight times. Finally, he decided to jump off a ten-story building.
 
 [00:58:44] Art Bell:  
 Yeah.

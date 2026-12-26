@@ -1379,7 +1379,7 @@ A number of years ago, about eight years ago, the military I had tasked a milita
 Right.
 
 [01:58:43] Edward A. Dames:  
-And what we came up with in those days was the idea of a 12 degree pole shift. Now we do not know what that means. The 12 degrees appears to be accurate, but what we did not understand at the time was whether or not that meant 12 degrees in an axis shift in true north or 12 degrees in magnetic north. And we've never followed up on that research. There's just too much to look at.
+And what we came up with in those days was the idea of a 12-degree pole shift. Now we do not know what that means. The 12 degrees appears to be accurate, but what we did not understand at the time was whether or not that meant 12 degrees in an axis shift in true north or 12 degrees in magnetic north. And we've never followed up on that research. There's just too much to look at.
 
 [01:59:11] Art Bell:  
 It's interesting because 12 degrees is about what people have noticed. If there's an average about 12 degrees. Wildcard line, you're on the air with Major Ed Dames. Hi,

@@ -939,7 +939,7 @@ Yeah, about it's about 240 pages.
 Hardback.
 
 [01:06:13] Don Zaidle:  
-It is the first book of its kind, by the way, and it is the most complete, even though it is far from complete. I mean, you know, it would have to be a twelve volume set to be anywhere near complete. Dadgummit, can you stand by just a second, Art?
+It is the first book of its kind, by the way, and it is the most complete, even though it is far from complete. I mean, you know, it would have to be a twelve-volume set to be anywhere near complete. Dadgummit, can you stand by just a second, Art?
 
 [01:06:28] Art Bell:  
 I knew we were going for that. All right, yes, stand by. We'll stand by, and it is a beautiful book. And in a while here, I will hold it up so that you can see it on the studio cam, folks, while he's getting rid of the ringer on that thing. You may have to actually unplug it from the wall, Don. Are you there?
@@ -1736,7 +1736,7 @@ Hi. Hi. This is Judy in Mercedes.
 Okay, Judy, you're going to have to kind of yell at us a little bit. Go ahead.
 
 [02:05:52] Caller 10 (Judy):  
-Oh, I'm going to have to yell a little bit. Outside, then. What I was wanting to ask him is, I'll give you real kind of brief synopsis of what happened, and then maybe you can kind of tell me whether I was like hallucinating. We lived in Missouri, and I had a horse, and it was a nice, you know, spring day. The birds were out, the flowers were to the, you know, everything was going and good, and me and my horse felt like running. So we just took off down this dirt road and having a good old time. Nobody around, didn't hear nothing. Comes flying around this corner, she slams on the brakes, and the next thing I know, there's a heifer down, and I'm not talking like a little 200 pound heifer. I'm talking like a 600 pound heifer here, and she's still steaming. The blood is, you know, just gushing out of her neck, and there's like eight dogs around her, and the leader dog, you know, the head of the pack or whatever you want to call him, there was standing right there at her head, and me and my horse is about maybe eight, ten feet from him. And from what I had been told as a child, I knew better than to turn around and run, even though they had just brought down a kill because they were all on guard. So we kind of sidestepped by him, but I swear to God, and you can think I'm crazy if you want. This dog, he had gold eyes and he had the most intelligent look. It's like he was weighing the situation out, and he was-I swear-he was taking a, you know, sizing me up, figuring out whether it was worth the effort or not. They already had a kill. I didn't appear to be a threat, and he basically turned around and let me go. Is that normal?
+Oh, I'm going to have to yell a little bit. Outside, then. What I was wanting to ask him is, I'll give you real kind of brief synopsis of what happened, and then maybe you can kind of tell me whether I was like hallucinating. We lived in Missouri, and I had a horse, and it was a nice, you know, spring day. The birds were out, the flowers were to the, you know, everything was going and good, and me and my horse felt like running. So we just took off down this dirt road and having a good old time. Nobody around, didn't hear nothing. Comes flying around this corner, she slams on the brakes, and the next thing I know, there's a heifer down, and I'm not talking like a little 200-pound heifer. I'm talking like a 600-pound heifer here, and she's still steaming. The blood is, you know, just gushing out of her neck, and there's like eight dogs around her, and the leader dog, you know, the head of the pack or whatever you want to call him, there was standing right there at her head, and me and my horse is about maybe eight, ten feet from him. And from what I had been told as a child, I knew better than to turn around and run, even though they had just brought down a kill because they were all on guard. So we kind of sidestepped by him, but I swear to God, and you can think I'm crazy if you want. This dog, he had gold eyes and he had the most intelligent look. It's like he was weighing the situation out, and he was-I swear-he was taking a, you know, sizing me up, figuring out whether it was worth the effort or not. They already had a kill. I didn't appear to be a threat, and he basically turned around and let me go. Is that normal?
 
 [02:07:33] Don Zaidle:  
 Yeah, that's pretty much standard pack predator behavior. If you know, if you're not getting too close to their kill, or if there's no kill around, if you're not presenting a plausible predation opportunity, then yeah, that's that sounds like pretty well normal behavior.
@@ -2147,7 +2147,7 @@ I don't agree with everything you said, but I like your stories. Well, I have tw
 Yeah, that was a good defensive response on your part.
 
 [02:28:53] Caller 14 (Catherine):  
-Yeah, non threatening, but not running either. Luckily for him, because I also pulled out my 120,000 volt stun gun.
+Yeah, non threatening, but not running either. Luckily for him, because I also pulled out my 120,000-volt stun gun.
 
 [02:29:01] Don Zaidle:  
 Yeah, yeah. I like the way you think.

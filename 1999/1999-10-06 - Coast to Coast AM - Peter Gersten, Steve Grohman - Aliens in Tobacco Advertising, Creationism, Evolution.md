@@ -35,7 +35,7 @@ I know. And talking about weird, did you see that advertisement yet?
 As a matter of fact, I haven't. But I know. Where did it was a big what page or two page ad?
 
 [00:11:49] Peter Gersten:  
-It was a two page ad taken out in at least three weekly newspapers. One in Seattle.
+It was a two-page ad taken out in at least three weekly newspapers. One in Seattle.
 
 [00:11:55] Art Bell:  
 Yes.
@@ -3233,7 +3233,7 @@ Well, I did ask you to stop, right?
 Yeah, but I don't understand all that. I'm really it. It just you know you can tell me something, and I won't understand it. I just can't understand it. No matter how much you explain it to me, what upsets you, I can't. You know, I went to my group and I asked them, and a lot of them heard me, and a lot of them listen
 
 [02:46:31] Art Bell:  
-To you. If you come on and incessantly every night talk about nothing but twelve step programs and alcoholism and addiction, then we're not going to get along, and I'm not going to be able to put you on the air. Now that shouldn't be too hard to understand. You've got to try.
+To you. If you come on and incessantly every night talk about nothing but twelve-step programs and alcoholism and addiction, then we're not going to get along, and I'm not going to be able to put you on the air. Now that shouldn't be too hard to understand. You've got to try.
 
 [02:46:45] Caller 18 (Pamela):  
 Well, every night you talk to people about it, and your show is just like a meeting. You know, people call in and give their opinion, and it's very democratic.

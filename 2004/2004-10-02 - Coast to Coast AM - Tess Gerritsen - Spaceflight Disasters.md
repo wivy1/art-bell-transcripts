@@ -471,7 +471,7 @@ I do. I remember just about every detail of the space program.
 Okay.
 
 [00:49:51] Tess Gerritsen:  
-Well, they had tried an experimental docking with the Progress rocket, and things sort of went wrong, and Progress collided with Mir, and there appeared to be some sort of a breach in the hull. The station was starting to decompress, and for some reason, the three man crew of two Russians and one American aboard Mir did not evacuate. So Mir was beginning to tumble out of control, and this is all I was hearing on the news. I wasn't really clear what was going wrong.
+Well, they had tried an experimental docking with the Progress rocket, and things sort of went wrong, and Progress collided with Mir, and there appeared to be some sort of a breach in the hull. The station was starting to decompress, and for some reason, the three-man crew of two Russians and one American aboard Mir did not evacuate. So Mir was beginning to tumble out of control, and this is all I was hearing on the news. I wasn't really clear what was going wrong.
 
 [00:50:21] Art Bell:  
 Right.

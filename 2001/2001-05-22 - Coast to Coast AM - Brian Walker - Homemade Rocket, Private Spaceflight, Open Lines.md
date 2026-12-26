@@ -611,7 +611,7 @@ Yep, I'm going to launch above the dry lakebed, go straight up like an arrow, tu
 Still, this is-I mean-you're basically sitting on top of a possible bomb.
 
 [00:54:20] Brian Walker:  
-Well, actually, that's one of the reasons I've chosen the type of propulsion system using peroxide. Hydrogen peroxide in this purity, a 90% purity, is a very reactive chemical, and its reaction obviously is to produce lots of steam. And when it comes in contact with the catalyst, it produces, it expands 600% and comes out in the form of 1,300 degree steam. But it actually represents a very small chance of a catalytic type explosion. The fuel itself could leak out, but you can't really ignite it. It won't spontaneously combust itself unless it's acting with an oxidizer. So it's not quite as dangerous as sitting on top of like a bipropellant type rocket.
+Well, actually, that's one of the reasons I've chosen the type of propulsion system using peroxide. Hydrogen peroxide in this purity, a 90% purity, is a very reactive chemical, and its reaction obviously is to produce lots of steam. And when it comes in contact with the catalyst, it produces, it expands 600% and comes out in the form of 1,300-degree steam. But it actually represents a very small chance of a catalytic type explosion. The fuel itself could leak out, but you can't really ignite it. It won't spontaneously combust itself unless it's acting with an oxidizer. So it's not quite as dangerous as sitting on top of like a bipropellant type rocket.
 
 [00:55:07] Art Bell:  
 I didn't know hydrogen peroxide. I knew that in its pure form, it's extremely reactive. There's no question about that. What do you cause it to react with?
@@ -2711,7 +2711,7 @@ Oh, hey, thanks a lot. I appreciate it.
 Okay,
 
 [02:39:52] Brian Walker:  
-That was nice. I have a number of thoughts for after this, and yes, there's a lot of potential of marketing, which is a whole different thing, and I can't help but think of it because I'm in the business of obviously inventing and creating, and then turning it into something. But I'm trying not to focus on that too much because it takes away from the mission itself. But I would like to go and do bigger launches, higher launches, further launches. Not continuing in this one man crusade type thing that I'm doing this first one with. But I would like to move in that direction.
+That was nice. I have a number of thoughts for after this, and yes, there's a lot of potential of marketing, which is a whole different thing, and I can't help but think of it because I'm in the business of obviously inventing and creating, and then turning it into something. But I'm trying not to focus on that too much because it takes away from the mission itself. But I would like to go and do bigger launches, higher launches, further launches. Not continuing in this one-man crusade type thing that I'm doing this first one with. But I would like to move in that direction.
 
 [02:40:34] Art Bell:  
 Okay, stay good and close to the phone for me. We're having some oh connection troubles or something or another. I'm not sure what's changing exactly.

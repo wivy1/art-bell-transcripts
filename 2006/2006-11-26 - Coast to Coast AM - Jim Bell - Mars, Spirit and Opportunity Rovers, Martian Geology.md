@@ -1077,7 +1077,7 @@ Hello.
 The Bells are fine.
 
 [02:15:37] Caller 9 (Shane):  
-Oh, great! Real quick, two part question. Do any of the rovers have capabilities to record or measure sound in any scientific way, and in your professional opinion, why aren't these billion-dollar machines programmed to record, you know, such basic operations, which, in my novice mind, you know, would be easy to do? I would imagine.
+Oh, great! Real quick, two-part question. Do any of the rovers have capabilities to record or measure sound in any scientific way, and in your professional opinion, why aren't these billion-dollar machines programmed to record, you know, such basic operations, which, in my novice mind, you know, would be easy to do? I would imagine.
 
 [02:15:59] Jim Bell:  
 Sure, it's good. Good question, Shane. Neither rover has a microphone on board, and I think the reasons are sort of. I think there's sort of two reasons. One, there's in order to put a microphone on board, you have to allocate the mass and the power and the special wires and all that, and we just when the rovers were being designed and built, we were cutting things and removing things, not adding them, and so there was no way to add another component like a microphone. So that's one sort of pragmatic reason, just hard to get it on there.

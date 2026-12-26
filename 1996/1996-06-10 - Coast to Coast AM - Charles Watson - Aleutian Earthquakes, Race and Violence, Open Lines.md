@@ -1059,13 +1059,13 @@ Pumpkins?
 Yeah.
 
 [01:11:03] Art Bell:  
-Hey, you know. Hey, you know. We still have not received the demon seed, but some guy sent us two seeds, which he promises would grow 500 pound pumpkins.
+Hey, you know. Hey, you know. We still have not received the demon seed, but some guy sent us two seeds, which he promises would grow 500-pound pumpkins.
 
 [01:11:16] Caller 7 (Anita):  
 Oh, I have no doubt, but I have a theory about the demon seed.
 
 [01:11:21] Art Bell:  
-Wait a minute. Could you really grow a 500 pound pumpkin?
+Wait a minute. Could you really grow a 500-pound pumpkin?
 
 [01:11:25] Caller 7 (Anita):  
 Sure. It's been done.

@@ -1767,7 +1767,7 @@ Glitches hell. There's five to seven hours every day now. They've lost so many s
 Yeah, exactly. Because when you were kind of mentioning that, I came across this article from the Guardian. Russia raises its nuclear threat. I think I faxed it to you.
 
 [02:30:48] Caller 18:  
-Anyway, Putin is coming out tomorrow with this new military doctrine. Today, it's going to be published today. When you read this thing, it's exactly a 180 degree turn. Now, remember those rumors that Russia was now going to use their nuclear missiles in a conventional war?
+Anyway, Putin is coming out tomorrow with this new military doctrine. Today, it's going to be published today. When you read this thing, it's exactly a 180-degree turn. Now, remember those rumors that Russia was now going to use their nuclear missiles in a conventional war?
 
 [02:31:03] Art Bell:  
 Yes.

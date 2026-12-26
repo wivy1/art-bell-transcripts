@@ -756,7 +756,7 @@ I actually went to Terence's property in South Kona, back in, I don't know, must
 Right? Can you possibly walk into another room which is frog protected a little bit?
 
 [01:22:40] Caller 1:  
-No, I'm out here in the jungle. I'm in a one room place, and you know this is it.
+No, I'm out here in the jungle. I'm in a one-room place, and you know this is it.
 
 [01:22:48] Art Bell:  
 All right. Well, if you have a question, yeah, if you have a question, go ahead.

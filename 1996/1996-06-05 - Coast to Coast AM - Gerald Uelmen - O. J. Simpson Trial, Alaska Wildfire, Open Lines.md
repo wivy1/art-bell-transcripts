@@ -355,7 +355,7 @@ Ah, it should be in the bookstores. Ask for it if you don't see it. It's publish
 Certainly does. How long did it take you to write this?
 
 [00:42:02] Gerald Uelmen:  
-Actually, I didn't decide to even do a book until after the verdict came in. So I started writing it in November, and it took about three months of writing. When the verdict came down, I was in the midst of writing a play, and I'm equally excited about my play. It's going to open in Omaha on June 13th. It's a one man play on the life of William Jennings Bryan.
+Actually, I didn't decide to even do a book until after the verdict came in. So I started writing it in November, and it took about three months of writing. When the verdict came down, I was in the midst of writing a play, and I'm equally excited about my play. It's going to open in Omaha on June 13th. It's a one-man play on the life of William Jennings Bryan.
 
 [00:42:28] Art Bell:  
 Wow! Oh, wow! I had no idea you were doing that.
@@ -762,7 +762,7 @@ No, there really is no way. I'm the only one here at the moment. I've got a coup
 Okay.
 
 [01:34:07] Art Bell:  
-So I appreciate the offer, but there's no way to do it. You know, it's a one man band here.
+So I appreciate the offer, but there's no way to do it. You know, it's a one-man band here.
 
 [01:34:12] Caller 9:  
 Yeah. All right.

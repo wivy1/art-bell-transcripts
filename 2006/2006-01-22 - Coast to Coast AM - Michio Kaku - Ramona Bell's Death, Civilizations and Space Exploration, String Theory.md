@@ -237,7 +237,7 @@ And that'll cause an existential shock when people look up at the night sky and 
 Well, I'm not going to be shocked at all. But there are a lot of people who think that life is very rare. In fact, so rare that, well, frankly, we have not yet connected with anybody at the SETI level. We've not received the real signal yet, as far as I know. And these people can make a fairly strong case. That'll make you wonder, anyway, that there might not be others. Life may be so rare that maybe we're it.
 
 [01:00:40] Michio Kaku:  
-Yeah, I don't believe that. If you have a bunch of ants in the country, and they're trying to observe workers building a ten lane super highway next door.
+Yeah, I don't believe that. If you have a bunch of ants in the country, and they're trying to observe workers building a ten-lane super highway next door.
 
 [01:00:51] Art Bell:  
 Yes.
@@ -1194,7 +1194,7 @@ Oh, sure, I would definitely support it because you know, like I said, it's you 
 How much concern do you have that contact? Certainly, our military has a lot of concern about this kind of thing. That contact with another civilization could indeed be dangerous. How much concern would you?
 
 [02:06:38] Michio Kaku:  
-Yeah, it's possible. I mean, you know, if you're ants confronting workers building a ten lane superhighway, your concern is not that you're going to be invaded, not that you're going to be experimented with. Your concern is that you're going to get in the way.
+Yeah, it's possible. I mean, you know, if you're ants confronting workers building a ten-lane superhighway, your concern is not that you're going to be invaded, not that you're going to be experimented with. Your concern is that you're going to get in the way.
 
 [02:06:52] Art Bell:  
 Yeah.

@@ -4182,7 +4182,7 @@ I'm in Fremont, California, which is between San Francisco and San Jose on the E
 Right.
 
 [03:26:27] Caller 67:  
-Anyway, so I went out on my back porch because we're on a two level, two story home, and looking out on the porch, and it's very cloudy out there. But to the north of us, there were no clouds. So anyway, I'm out there and I'm watching, and I thought I saw it. I called my husband, and he comes running out from the bedroom, and he says, "No, no, no!" He said, "That's just a star. That's the clouds that are moving." So we stood there and we kept looking, and we were looking kind of like in different directions because we really didn't know exactly which way it would be coming.
+Anyway, so I went out on my back porch because we're on a two level, two-story home, and looking out on the porch, and it's very cloudy out there. But to the north of us, there were no clouds. So anyway, I'm out there and I'm watching, and I thought I saw it. I called my husband, and he comes running out from the bedroom, and he says, "No, no, no!" He said, "That's just a star. That's the clouds that are moving." So we stood there and we kept looking, and we were looking kind of like in different directions because we really didn't know exactly which way it would be coming.
 
 [03:26:58] Art Bell:  
 Right.

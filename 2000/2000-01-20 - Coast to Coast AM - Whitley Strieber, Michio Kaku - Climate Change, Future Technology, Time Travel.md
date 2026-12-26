@@ -139,7 +139,7 @@ And they will have shows that are produced with high quality production values. 
 Just like everybody can have a web page now.
 
 [00:16:26] Michio Kaku:  
-That's right. But now, in the future, you'll have motion picture video of your baby pictures on your channel, and you'll be able to be a one man broadcasting network.
+That's right. But now, in the future, you'll have motion picture video of your baby pictures on your channel, and you'll be able to be a one-man broadcasting network.
 
 [00:16:37] Art Bell:  
 You are in some ways describing a kind of a hell too, though.

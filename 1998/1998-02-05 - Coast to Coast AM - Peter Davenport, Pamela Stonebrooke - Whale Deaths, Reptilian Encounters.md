@@ -2582,7 +2582,7 @@ Well, hi. Thank you for accepting my phone call.
 Sure.
 
 [02:23:51] Caller 11:  
-I have a two part question, Art. I ask that you bear with me here.
+I have a two-part question, Art. I ask that you bear with me here.
 
 [02:23:55] Art Bell:  
 All right,

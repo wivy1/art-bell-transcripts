@@ -1172,7 +1172,7 @@ Pretty good, pretty good. Last time I talked to you, you were up here in KENI la
 That's right.
 
 [00:56:41] Caller 11 (Super Dave):  
-I got a few things I want to say. I myself have dabbled a little in micro, you know, tiny those little FM transmitters that are so tiny they run on a nine volt battery.
+I got a few things I want to say. I myself have dabbled a little in micro, you know, tiny those little FM transmitters that are so tiny they run on a nine-volt battery.
 
 [00:56:51] Art Bell:  
 Yes.
@@ -1703,7 +1703,7 @@ That's it. Good night. That's all from the high desert this night. Good night, a
 
 Pat Murphy is president of the Association of Clandestine Radio Enthusiasts, 1995 to the present time. Now, what does that mean, clandestine radio enthusiasts? That'd be a bunch of people that broadcast without license, either in the AM/FM broadcast band or on shortwave or maybe even on television. It would include all of those folks. He has written articles for Popular Communications, Monitoring Times, and other hobby communication magazines about pirate and clandestine radio phenomena.
 
-Past president of the National Association of Radio Talk Show Hosts. Wow, 1991 to 1992. Political analyst for WAVY-TV Channel 10, NBC in Norfolk, Virginia, 1986 to the present time. Director of operations for 4M Communications. Operator of a chain of all news stations in Virginia, 1996 to include the present time. Operations manager and morning talk show host for WTAR AM, 790, Norfolk, Virginia, through 1996, operations manager, morning talk show host for WNIS AM, 850, Norfolk, Virginia, 1986 through 1993, chief administrative aide for the governor of Montana. Wow, 1980 through 1986, owner of WYVA-FM, a fifty kilowatt Youngstown, Virginia radio station, 1976 through 1980, noon anchor of WTTG-TV 5 in Washington, D.C., and political reporter, 1972 through 1976, United States Marine Corps, 1966 through 1969 Vietnam service.
+Past president of the National Association of Radio Talk Show Hosts. Wow, 1991 to 1992. Political analyst for WAVY-TV Channel 10, NBC in Norfolk, Virginia, 1986 to the present time. Director of operations for 4M Communications. Operator of a chain of all news stations in Virginia, 1996 to include the present time. Operations manager and morning talk show host for WTAR AM, 790, Norfolk, Virginia, through 1996, operations manager, morning talk show host for WNIS AM, 850, Norfolk, Virginia, 1986 through 1993, chief administrative aide for the governor of Montana. Wow, 1980 through 1986, owner of WYVA-FM, a fifty-kilowatt Youngstown, Virginia radio station, 1976 through 1980, noon anchor of WTTG-TV 5 in Washington, D.C., and political reporter, 1972 through 1976, United States Marine Corps, 1966 through 1969 Vietnam service.
 
 Ah, University of Hawaii, a bachelor of science, political science degree. University of Montana, M.S. in government administration. Here is our man, Pat Murphy, to talk about clandestine or pirate, if you will, broadcasting. Pat, with this much commercial broadcasting in your background, even in your present a bio, how can you serve as president of such an association?
 
@@ -1758,7 +1758,7 @@ But and I think I've just had a fascination for it ever since. And it's remarkab
 Yeah, I think there were some real serious ones down in Florida recently, weren't there?
 
 [01:23:54] Pat Murphy:  
-Oh well, there was one. In fact, it was Tampa's Party Pirate in Tampa, where they used SWAT team of U.S. marshals to go in, which certainly is overkill. The guy had a 100 watt station. Most of these stations are twenty watt.
+Oh well, there was one. In fact, it was Tampa's Party Pirate in Tampa, where they used SWAT team of U.S. marshals to go in, which certainly is overkill. The guy had a 100-watt station. Most of these stations are twenty watt.
 
 [01:24:09] Art Bell:  
 That's pretty good size. A hundred watts, what on FM?
@@ -1773,7 +1773,7 @@ Oh, that's pretty serious.
 Well, sure.
 
 [01:24:15] Art Bell:  
-A 100 watt FM station gets out pretty well. Now, I have an affiliate in Tampa, WFLA.
+A 100-watt FM station gets out pretty well. Now, I have an affiliate in Tampa, WFLA.
 
 [01:24:19] Pat Murphy:  
 Yeah,
@@ -2161,7 +2161,7 @@ Unfortunately, my efforts at building a better transmitter and antenna, which I 
 Well, just about every commercial broadcast station called the commanding general of Amarillo Air Force Base and said, "What the hell are you guys doing out there?" About 10 minutes later, we were standing in front of the general, preparing to have our heads lopped off. And needless to say, that day we went off the air. But because we were on a federal, in a federal area, I guess it didn't go any farther. They shut it down. That was it. But for a year, boy, did we have fun. Yeah, we really had fun. Now,
 
 [01:47:19] Pat Murphy:  
-Well, certainly if you sold commercials, you would have drawn attention to yourself even faster. But I don't believe that a fifty watt or even a twenty watt station is going to take away revenue that the bigger broadcast stations are even going after at this point.
+Well, certainly if you sold commercials, you would have drawn attention to yourself even faster. But I don't believe that a fifty-watt or even a twenty-watt station is going to take away revenue that the bigger broadcast stations are even going after at this point.
 
 [01:47:39] Art Bell:  
 But if whatever proposal is made to the FCC is something the broadcasters can live with, then I think it's got a chance. I am a big proponent of low power of broadcasting. I really, really think it's a good idea. I really like the idea, but it's going to have to. I'm realistic. It's going to have to be something the commercial broadcasters can live with, or it doesn't stand a chance. Because you and I both know, money rules.
@@ -2502,7 +2502,7 @@ It's interesting. The FCC has focused on the FM micro-power broadcasters in the 
 Yeah, and I don't understand that because it's probably the most innocuous of them all. In other words, FM is local; it's line of sight mostly. It's low power. It's probably not nearly as bothersome as something ingressing into the AM band or having big television.
 
 [02:03:56] Pat Murphy:  
-All right, you got to think like a Fed, and the FM broadcasters are tied down to one location. There was a phenomenon I wrote about here about two years ago for one of the hobby magazines, where the pirates have come up with this little ten watt AM transmitter that they use on 6955 kilohertz.
+All right, you got to think like a Fed, and the FM broadcasters are tied down to one location. There was a phenomenon I wrote about here about two years ago for one of the hobby magazines, where the pirates have come up with this little ten-watt AM transmitter that they use on 6955 kilohertz.
 
 [02:04:14] Art Bell:  
 All right, that's really an important frequency. That is the current popular pirate frequency, right?
@@ -2783,7 +2783,7 @@ Yes.
 What are your comments on Rodger's rulemaking?
 
 [02:18:15] Pat Murphy:  
-I've got to tell you that the first thought that crosses my mind, and I'm sure you're familiar with the history of broadcasting, is back in the 1920s we started off with five, ten, twenty watt radio stations, and by the Second World War we've gotten up to 500 kilowatt WLW there in Cincinnati.
+I've got to tell you that the first thought that crosses my mind, and I'm sure you're familiar with the history of broadcasting, is back in the 1920s we started off with five, ten, twenty watt radio stations, and by the Second World War we've gotten up to 500-kilowatt WLW there in Cincinnati.
 
 [02:18:32] Art Bell:  
 Sure.

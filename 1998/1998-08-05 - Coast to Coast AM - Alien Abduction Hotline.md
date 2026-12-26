@@ -772,7 +772,7 @@ Yeah. Hi. Hi. I'm a 16-year-old abductee. I'm from Shadow Lake, Ontario, Canada.
 Tell it.
 
 [01:07:39] Caller 7:  
-Basically, I was abducted. I'd say probably eight or nine months ago, and I've been kind of afraid to talk about it because I took a survey on the internet because I had these really weird images in my head. So I took it, and they said there's a good probability that I've been abducted, and I don't know. Just I've seen things in my room. Basically, there was one night I was up late working, and I see these balls of light out outside my room and I live in a two story house, right?
+Basically, I was abducted. I'd say probably eight or nine months ago, and I've been kind of afraid to talk about it because I took a survey on the internet because I had these really weird images in my head. So I took it, and they said there's a good probability that I've been abducted, and I don't know. Just I've seen things in my room. Basically, there was one night I was up late working, and I see these balls of light out outside my room and I live in a two-story house, right?
 
 [01:08:18] Art Bell:  
 No drugs, right?

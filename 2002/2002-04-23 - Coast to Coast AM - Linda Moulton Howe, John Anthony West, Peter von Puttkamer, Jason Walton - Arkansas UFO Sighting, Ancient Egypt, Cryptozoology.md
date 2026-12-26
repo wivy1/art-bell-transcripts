@@ -1183,7 +1183,7 @@ Yes.
 All right, let's play that segment. Here on the chupacabra, here is Bob Buck.
 
 [01:44:18] Bob Buck (recording):  
-Not an animal I think you'd really want to upset. Anything can kill a healthy 1,500 pound bull. Run it down and kill it. I don't think most people would really want to come face to face with it.
+Not an animal I think you'd really want to upset. Anything can kill a healthy 1,500-pound bull. Run it down and kill it. I don't think most people would really want to come face to face with it.
 
 [01:44:33] Unknown Speaker 12 (recording):  
 And one night, we can hear rattling noises. Cages were bent in. Some of them just the wounds were in the neck. The ones that were laid on the floor, but the ones that were still in their cages, it seems like whatever it was was pulling the rabbits out of the cages.

@@ -587,7 +587,7 @@ Well, I met him a few weeks ago, and he turns out to be really brilliant. Oh man
 That's right.
 
 [00:52:29] Whitley Strieber:  
-That that the methodology by which the pyramid of Giza was built is unknown. That the means by which the sarcophagus in that pyramid was hollowed out, they used a drill press with an 8 ton weight to core that sarcophagus. We've got the cores. The angle of declension on those cores indicates the presence of an 8 ton drill press. There's a big problem with that. This was an early Iron Age thing. They did not know how to make any kind of metal that could withstand an 8 ton press against granite.
+That that the methodology by which the pyramid of Giza was built is unknown. That the means by which the sarcophagus in that pyramid was hollowed out, they used a drill press with an 8-ton weight to core that sarcophagus. We've got the cores. The angle of declension on those cores indicates the presence of an 8-ton drill press. There's a big problem with that. This was an early Iron Age thing. They did not know how to make any kind of metal that could withstand an 8-ton press against granite.
 
 [00:53:08] Art Bell:  
 So really, a lot of what he says underscores a lot of what you're saying, and vice versa. Oh

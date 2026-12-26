@@ -777,7 +777,7 @@ Well, salt certainly is a conductor.
 Absolutely, but okay. There's also other mineral factors.
 
 [00:56:54] Art Bell:  
-In fact, for those who doubt it, you can perform a basic experiment in a glass of water. You can take one side of a 110 volt line, the other side of a 110 volt line, put in a glass of water. It's dangerous. Don't do this. And the light will not come on. You can take a salt shaker and begin to put salt into the water, and it will cause conductivity, and that light will slowly begin to get brighter and brighter and brighter. The more the more the salt you put in, the more it gets bright.
+In fact, for those who doubt it, you can perform a basic experiment in a glass of water. You can take one side of a 110-volt line, the other side of a 110-volt line, put in a glass of water. It's dangerous. Don't do this. And the light will not come on. You can take a salt shaker and begin to put salt into the water, and it will cause conductivity, and that light will slowly begin to get brighter and brighter and brighter. The more the more the salt you put in, the more it gets bright.
 
 [00:57:22] Krsanna Duran:  
 Right, and you know somehow it affects magnetics, and I don't know how, but it's an observation that I've made, and I also noticed, and I thought it was really funny that up in New Mexico they are preparing a place to bury nuclear waste.

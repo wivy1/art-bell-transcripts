@@ -659,7 +659,7 @@ Right.
 Now, the other.
 
 [01:07:33] Art Bell:  
-I will tell you what little I do know about what you can feel and what you can't feel. But as a general circumstance, I mean, you can take a nine volt battery and put it on your tongue; you'll get a little tingle. You'll get nothing at all from your hands holding it with an average dry hand. I suppose it's going to take about fifty, forty-eight, fifty volts somewhere in there for the human to even begin to feel it. So the amount of current or and voltage that we're talking about here, at least voltage, must be fairly substantial. I would think substantially above 50 volts, and that's just an educated guess, Neil.
+I will tell you what little I do know about what you can feel and what you can't feel. But as a general circumstance, I mean, you can take a nine-volt battery and put it on your tongue; you'll get a little tingle. You'll get nothing at all from your hands holding it with an average dry hand. I suppose it's going to take about fifty, forty-eight, fifty volts somewhere in there for the human to even begin to feel it. So the amount of current or and voltage that we're talking about here, at least voltage, must be fairly substantial. I would think substantially above 50 volts, and that's just an educated guess, Neil.
 
 [01:08:14] Neil Slade:  
 Lawrence describes this doctor's power as industrial strength.

@@ -553,7 +553,7 @@ Excuse me.
 It doesn't matter. Anyway, what's up, Justin?
 
 [00:38:50] Caller 6 (Justin):  
-So I just wanted I wanted to say something real quick, and then have a like a two part question. And if we have time, I'd like to play like a short clip of a song for you, if that's okay.
+So I just wanted I wanted to say something real quick, and then have a like a two-part question. And if we have time, I'd like to play like a short clip of a song for you, if that's okay.
 
 [00:38:59] Art Bell:  
 We'll see. Let's go with the question first.
@@ -565,7 +565,7 @@ Okay. So I was thinking. I think in the next 200 years, I think we may move, sta
 And you really think that will happen within 200 years?
 
 [00:39:20] Caller 6 (Justin):  
-Maybe more. I mean, you look at the European Union and what that's done for Europe after a lot of history of infighting between different countries. I think that one world government is going to happen sooner or later, and I think it could solve many conflicts. My two part question is: Do you think ISIS wants to draw us out into combat, like what happened in?
+Maybe more. I mean, you look at the European Union and what that's done for Europe after a lot of history of infighting between different countries. I think that one world government is going to happen sooner or later, and I think it could solve many conflicts. My two-part question is: Do you think ISIS wants to draw us out into combat, like what happened in?
 
 [00:39:42] Art Bell:  
 Absolutely, without question, they want American troops on the ground, yes.

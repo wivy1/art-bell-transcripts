@@ -1000,7 +1000,7 @@ On the property in daylight with a couple of people about 300 yards away, and we
 Right.
 
 [02:13:16] Colm Kelleher:  
-And on the same property, we had a whole litany of animals that just disappear into thin air, and I'm talking like over a dozen since NIDS has purchased that property, and those, this particular property, it's not all that easy to lose animals. I mean, it's a 480 acre property, and can be searched pretty easily. But in spite of that, close to a dozen animals have never been recovered from the property. That's in addition to the animals that have died on the property.
+And on the same property, we had a whole litany of animals that just disappear into thin air, and I'm talking like over a dozen since NIDS has purchased that property, and those, this particular property, it's not all that easy to lose animals. I mean, it's a 480-acre property, and can be searched pretty easily. But in spite of that, close to a dozen animals have never been recovered from the property. That's in addition to the animals that have died on the property.
 
 [02:13:55] Art Bell:  
 Well, then again, some of these more esoteric things, like I know, for example, that NIDS has spent some effort. You know, there's a big life after death controversy. Of course, probably always will be. I don't know if we'll ever find out until our own moment comes. But I know that NIDS looked at that, and there was a whole rash for many years of life after death and near-death experiences and all the rest of that. So you've sort of given that a cursory look, at least, haven't you?

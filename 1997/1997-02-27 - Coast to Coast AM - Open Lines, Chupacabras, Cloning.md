@@ -475,7 +475,7 @@ Yeah.
 And so what the guy seems to have is like a wet version of one of these things. That, gee, how to describe it?
 
 [00:41:27] Art Bell:  
-Well, look, for one thing, a lot of the audience will not have heard what you're talking about. This is a man who called last night who said he's developed this incredible artificial ground slash noise filter. It's a two gallon bucket full of salt water, which would be a natural artificial ground to some degree. And then he's put two large permanent magnets, opposite polarity, at the bottom of the thing, and drops a ground wire in, and it cuts down interference, cuts down radio frequency, spurious emissions, that sort of thing, and I think that the guy is on to something. And it took a little while to get out last night, but it was absolutely fascinating. So we'll talk some more about it, sir.
+Well, look, for one thing, a lot of the audience will not have heard what you're talking about. This is a man who called last night who said he's developed this incredible artificial ground slash noise filter. It's a two-gallon bucket full of salt water, which would be a natural artificial ground to some degree. And then he's put two large permanent magnets, opposite polarity, at the bottom of the thing, and drops a ground wire in, and it cuts down interference, cuts down radio frequency, spurious emissions, that sort of thing, and I think that the guy is on to something. And it took a little while to get out last night, but it was absolutely fascinating. So we'll talk some more about it, sir.
 
 [00:42:12] Caller 7:  
 Yeah, but you know, the ocean with the magnetic lines of force of the Earth running through it has really the same effect, and it'll only pass very, very low frequency radio waves.

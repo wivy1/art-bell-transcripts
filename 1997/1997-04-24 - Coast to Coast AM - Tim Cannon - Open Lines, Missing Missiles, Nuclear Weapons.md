@@ -2050,7 +2050,7 @@ Not. I'm the only one here.
 Oh.
 
 [01:28:10] Art Bell:  
-I do this all by myself. I'm like a one man band.
+I do this all by myself. I'm like a one-man band.
 
 [01:28:13] Caller 28:  
 Very interesting.

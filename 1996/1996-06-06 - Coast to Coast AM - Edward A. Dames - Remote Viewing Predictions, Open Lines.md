@@ -2219,7 +2219,7 @@ Okay. Why it won't come to me, I don't know, but I'll get the call letters on th
 Okay. All right. All right. Thank you very much.
 
 [02:04:42] Art Bell:  
-Thank you, and take care. We are on the air in Vancouver. It's getting to be so many now. We're 275 affiliates on Coast, and we're at 196 on Dreamland. Do you know we're that close to 200 on Dreamland? We're going to be celebrating that, and then another 25, and we're going to be celebrating 300 on Coast. Not amazing. And I will dig out the affiliate in Vancouver, and I should know that they're a big 50,000 watt Vancouver station too. Doggone it. See, I'm beginning. It's getting so big. I'm starting to lose track. West of the Rockies, you're on the air.
+Thank you, and take care. We are on the air in Vancouver. It's getting to be so many now. We're 275 affiliates on Coast, and we're at 196 on Dreamland. Do you know we're that close to 200 on Dreamland? We're going to be celebrating that, and then another 25, and we're going to be celebrating 300 on Coast. Not amazing. And I will dig out the affiliate in Vancouver, and I should know that they're a big 50,000-watt Vancouver station too. Doggone it. See, I'm beginning. It's getting so big. I'm starting to lose track. West of the Rockies, you're on the air.
 
 [02:05:23] Caller 28 (Eric):  
 Hi, Art. How are you?

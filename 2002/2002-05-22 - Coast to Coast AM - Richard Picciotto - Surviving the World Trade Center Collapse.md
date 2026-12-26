@@ -1511,7 +1511,7 @@ Well, the siren. After I got out, I still didn't see any of the rescue workers. 
 Yeah,
 
 [01:59:28] Richard Picciotto:  
-They were being held back because of all these surrounding buildings, which again, one of them eventually fell. Forty-seven story building eventually fell. So, you know, and they didn't know where we were. So then, once I got out, I'm on top of these pilings. Josephine couldn't leave, and some of the other five men were banged up. You know that they couldn't climb out, and two of the guys were actually buried. That you know, we they were alive, but they were in a separate void. I didn't want to leave that area until we had help there. So then I'm saying, you know, until Mark, Mark, we're out. I could see the, you know, I could see daylight, and I would turn the siren on again.
+They were being held back because of all these surrounding buildings, which again, one of them eventually fell. Forty-seven-story building eventually fell. So, you know, and they didn't know where we were. So then, once I got out, I'm on top of these pilings. Josephine couldn't leave, and some of the other five men were banged up. You know that they couldn't climb out, and two of the guys were actually buried. That you know, we they were alive, but they were in a separate void. I didn't want to leave that area until we had help there. So then I'm saying, you know, until Mark, Mark, we're out. I could see the, you know, I could see daylight, and I would turn the siren on again.
 
 [02:00:11] Art Bell:  
 Yes.

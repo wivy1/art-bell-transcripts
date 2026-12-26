@@ -849,7 +849,7 @@ Candles, kerosene lights. I hauled our water by hand.
 I see. And when did that change?
 
 [00:53:37] Richard Perez:  
-Oh, about six or seven years into the process, I decided that hey, it was time to join the 20th century because 1880s life is just too damn tough. Mm-hmm. It's hauling water gets very, very old. But even though I'm 6 miles from the end of the nearest you know 120 volt light socket, I have a high voltage line running three quarters of a mile from my house.
+Oh, about six or seven years into the process, I decided that hey, it was time to join the 20th century because 1880s life is just too damn tough. Mm-hmm. It's hauling water gets very, very old. But even though I'm 6 miles from the end of the nearest you know 120-volt light socket, I have a high voltage line running three quarters of a mile from my house.
 
 [00:54:02] Art Bell:  
 All right. Oh, really?
@@ -903,7 +903,7 @@ Oh yes,
 You do. All right.
 
 [00:56:01] Richard Perez:  
-Oh, absolutely. I've garnered the days when everybody ran a 12 volt household. That was the very early days of off grid living back in the early '80s.
+Oh, absolutely. I've garnered the days when everybody ran a 12-volt household. That was the very early days of off grid living back in the early '80s.
 
 [00:56:11] Art Bell:  
 So in these days, then you can have the solar panels out there, folks, they can be feeding a battery bank, and that battery bank then goes to what's called an inverter, and that changes it into 120 or 240 volts, as you would normally have in your home. You run it into your house, and then what, Richard? What have you done inside the house?
@@ -1119,7 +1119,7 @@ Right.
 And if you're in a summer cooling area where you're running air conditioning and you have incandescent lights in your house, you're really nuts. You're working against yourself here. You go to a compact fluorescent light, which is delivering as much light for anywhere from a half to a third the amount of energy in, and it's producing very little heat.
 
 [01:13:36] Art Bell:  
-Yes, and I think we should catch people up on something, Richard. Some time ago, gee, just a few years ago, incandescent, or rather, the newer lighting, was very-it was kind of rare, and they were oddly shaped, weird bulbs. Well, people should go back to the stores in their area and look because now they're producing these incredible new bulbs that they well, they just screw in like any other bulb. They're made more conventionally looking now than they used to be. They're shorter, stubbier, easier to put in all over the place, and they're amazing because oh, say a what a 60 watt bulb might burn 18 watts in electricity instead of 60. It's amazing, and plus you can put your hand on it. It's cool. Plus it lasts how much longer, Richard?
+Yes, and I think we should catch people up on something, Richard. Some time ago, gee, just a few years ago, incandescent, or rather, the newer lighting, was very-it was kind of rare, and they were oddly shaped, weird bulbs. Well, people should go back to the stores in their area and look because now they're producing these incredible new bulbs that they well, they just screw in like any other bulb. They're made more conventionally looking now than they used to be. They're shorter, stubbier, easier to put in all over the place, and they're amazing because oh, say a what a 60-watt bulb might burn 18 watts in electricity instead of 60. It's amazing, and plus you can put your hand on it. It's cool. Plus it lasts how much longer, Richard?
 
 [01:14:27] Richard Perez:  
 Oh, seven to ten times longer.
@@ -1161,7 +1161,7 @@ Yes, indeed.
 Yes, this stuff is as efficient as the compact fluorescent is to the incandescent. The LED is that much more efficient than the compact fluorescent.
 
 [01:15:42] Art Bell:  
-Yes, they're beginning to make these folks now in 110 volt fixtures, these LED arrays, and man, they're incredible. I mean, I've got a few of them around here, and they use how much power for the equivalent of whatever?
+Yes, they're beginning to make these folks now in 110-volt fixtures, these LED arrays, and man, they're incredible. I mean, I've got a few of them around here, and they use how much power for the equivalent of whatever?
 
 [01:15:59] Richard Perez:  
 Well, for a say a 40-watt reading lamp on your desk, you'd use a watt and a half.
@@ -1200,7 +1200,7 @@ Yeah. So you know, Aunt Millie's when she died and left you her old Kelvinator. 
 Yeah.
 
 [01:18:06] Richard Perez:  
-And folks, you know, they take the old refrigerator and they do things like stick it out in the garage where it's hotter than hell all day, and let it run out there. These refrigerators are consuming an incredible amount of energy. For example, my wife Karen decided she wanted another refrigerator, and for years we had this 12 volt alternative energy refrigerator that cost a lot of money, and it worked great, but it was too small.
+And folks, you know, they take the old refrigerator and they do things like stick it out in the garage where it's hotter than hell all day, and let it run out there. These refrigerators are consuming an incredible amount of energy. For example, my wife Karen decided she wanted another refrigerator, and for years we had this 12-volt alternative energy refrigerator that cost a lot of money, and it worked great, but it was too small.
 
 [01:18:35] Art Bell:  
 Right.
@@ -2493,7 +2493,7 @@ Hello.
 Hello.
 
 [02:49:16] Caller 20:  
-I'm proud of you two fellows and what you've done so much better than myself. Two quick statements and a question. One, the question is: Do these LEDs that run off 120 volt AC make noise and interfere with my radio reception of Art Bell?
+I'm proud of you two fellows and what you've done so much better than myself. Two quick statements and a question. One, the question is: Do these LEDs that run off 120-volt AC make noise and interfere with my radio reception of Art Bell?
 
 [02:49:33] Art Bell:  
 The answer to that's no. I run them here, sir. They don't bother anything. Next question.

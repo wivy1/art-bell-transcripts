@@ -1741,7 +1741,7 @@ Yeah, we have several incidents in this documentary. The tether is only one.
 Yeah, you actually see a beam come up. I'm familiar with it.
 
 [02:44:29] David B. Sereda:  
-Yeah, there's a lot of things there. We've got a gathering over Africa of about eight or nine UFOs gathering in a circle. We have a UFO manifesting from another dimension. We've got a UFO that I'm able to calculate speed on at over 900,000 miles an hour, moving over the curvature of the Earth and disappearing on the horizon. We have a high speed, nearly 90 degree turn, which is something that just baffles physicists' minds. There's incredible amount of footage and investigation and a lot of compelling theories and arguments going along with each piece of footage.
+Yeah, there's a lot of things there. We've got a gathering over Africa of about eight or nine UFOs gathering in a circle. We have a UFO manifesting from another dimension. We've got a UFO that I'm able to calculate speed on at over 900,000 miles an hour, moving over the curvature of the Earth and disappearing on the horizon. We have a high speed, nearly 90-degree turn, which is something that just baffles physicists' minds. There's incredible amount of footage and investigation and a lot of compelling theories and arguments going along with each piece of footage.
 
 [02:45:04] Art Bell:  
 All right, and this is available again at a phone number right now. I presume now.

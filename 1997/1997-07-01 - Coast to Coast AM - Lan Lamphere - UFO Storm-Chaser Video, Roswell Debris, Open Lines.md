@@ -1045,7 +1045,7 @@ I beg your pardon.
 Is it incorporated in a frame of some kind?
 
 [01:13:10] Caller 19:  
-No. Well, anyway, I think I know what it is. What? If it's really from the early '50s or 40s or late '40s or whatever. Yes. It's consistent with a combination instrument. It's part magnetometer, part sail switch. It would go in the bottom of a well, one of the chambers of a collidometer, and it would their description of it being a airborne sensor. A collidometer is just a bunch of chambers in various sizes. Particles go through and make a 90 degree turn, and they fall out.
+No. Well, anyway, I think I know what it is. What? If it's really from the early '50s or 40s or late '40s or whatever. Yes. It's consistent with a combination instrument. It's part magnetometer, part sail switch. It would go in the bottom of a well, one of the chambers of a collidometer, and it would their description of it being a airborne sensor. A collidometer is just a bunch of chambers in various sizes. Particles go through and make a 90-degree turn, and they fall out.
 
 [01:13:40] Art Bell:  
 The problem with this is that every rare metals manufacturer we've gone to, just about every good one in the U.S.

@@ -228,7 +228,7 @@ As you would radar. Is that sure?
 
 And he decided to redesign the equipment for that. The basic mathematics, the basic approach was still the same, and the basic approach involved rotating fields-a rotating magnetic field outside of a rotating electric field, both counterclockwise-and the equipment design involved some changes, and particularly upping the power.
 
-Now von Neumann went up to a two megawatt power output with a booster on each RF transmitter. They-they can't say a standard AM transmitter, but a standard transmitter of the day, which they were pushing the state of the art because the output was 160 megahertz, which was high frequency in those days, but definitely within the realm of capability because radar was functional in those days, and they were running a still higher frequency.
+Now von Neumann went up to a two-megawatt power output with a booster on each RF transmitter. They-they can't say a standard AM transmitter, but a standard transmitter of the day, which they were pushing the state of the art because the output was 160 megahertz, which was high frequency in those days, but definitely within the realm of capability because radar was functional in those days, and they were running a still higher frequency.
 
 [00:31:25] Art Bell:  
 You say 160 megahertz.
@@ -256,7 +256,7 @@ In the case of the battleship and trying to outfit it without designing it from 
 Yes, it is.
 
 [00:33:16] Al Bielek:  
-And that one in the hold of the ship, along with the diesel electric generator, supplied power for the system, which was totally separate from ship's power. And that was an eight megawatt monster. So they had some heavy equipment in the hold, and the ship came down the ways in September of '42. When it dried out, they put the heavy equipment on board the ship, and then in September, I'm sorry, December of '42, the ship, under its own power, went to the Philadelphia Navy Yard in the interior section, which was a classified work, and the rest of the electronic equipment was installed.
+And that one in the hold of the ship, along with the diesel electric generator, supplied power for the system, which was totally separate from ship's power. And that was an eight-megawatt monster. So they had some heavy equipment in the hold, and the ship came down the ways in September of '42. When it dried out, they put the heavy equipment on board the ship, and then in September, I'm sorry, December of '42, the ship, under its own power, went to the Philadelphia Navy Yard in the interior section, which was a classified work, and the rest of the electronic equipment was installed.
 
 [00:33:52] Art Bell:  
 I wish to stop you for a second so that I can understand the layout of the fields again. You've got an RF field, I take it, first.

@@ -1565,7 +1565,7 @@ Yeah, I just wanted to say that very interesting show you're having tonight.
 It is actually yes.
 
 [02:21:57] Caller 19:  
-And I wanted to ask him one question. It's very obvious. I think he's hit right on it when he was talking about the UFOs and stuff. Somebody said it. Somebody said it this way: living symbols. So I guess it basically goes. It comes down to is I. I myself, I'm in like a twelve step program. I try going to church as much as I possibly can, but I realized halfway going through the twelve step program, I couldn't even say the name Jesus. I knew at that point that there was definitely something starting to, I mean, I was spiritually starting to have some kind of growth and realized that the, a lot more peace came back in my life. I, but I think everybody deals with demonic influence.
+And I wanted to ask him one question. It's very obvious. I think he's hit right on it when he was talking about the UFOs and stuff. Somebody said it. Somebody said it this way: living symbols. So I guess it basically goes. It comes down to is I. I myself, I'm in like a twelve-step program. I try going to church as much as I possibly can, but I realized halfway going through the twelve-step program, I couldn't even say the name Jesus. I knew at that point that there was definitely something starting to, I mean, I was spiritually starting to have some kind of growth and realized that the, a lot more peace came back in my life. I, but I think everybody deals with demonic influence.
 
 [02:23:02] Art Bell:  
 Yeah, I think so. All right, we're so short on time here, Ralph. Do you have anything to comment?

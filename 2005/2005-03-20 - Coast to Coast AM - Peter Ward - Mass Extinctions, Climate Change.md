@@ -1499,7 +1499,7 @@ No, it doesn't seem to be.
 Oh well, that's amazing.
 
 [01:47:37] Peter Ward:  
-It's far more related, I think, to just really crappy. Well, you know what we did is we opened up the Midwest and those regions. Everybody got 40 acres and a mule, and they were finding back in those days that a 40 acre farm would actually work. And that we always bemoan the loss of the mom and pop American farm. Well, those people didn't know how to farm, and you had just really poor practices, and it led to a whole lot of soil erosion.
+It's far more related, I think, to just really crappy. Well, you know what we did is we opened up the Midwest and those regions. Everybody got 40 acres and a mule, and they were finding back in those days that a 40-acre farm would actually work. And that we always bemoan the loss of the mom and pop American farm. Well, those people didn't know how to farm, and you had just really poor practices, and it led to a whole lot of soil erosion.
 
 [01:48:01] Art Bell:  
 Well, I just certainly learned something. I seem to recall in the Dust Bowl the people wishing, praying, dancing for rain, as though there had not been rain in a very great amount of time. I mean, it's certainly portrayed in the media as a climate event of some sort that there just was no rain. Peter, hold it right there. I mean, I'm learning something this night. How about the rest of you? Did you know that the Great Dust Bowl event was not a climate thing? I certainly didn't. I always thought that was exactly what it was-not poor mom and pop farming. This is the first time I've ever heard anything like that. But then again, that's what this program is for-learning things you didn't know. Peter Ward is my guest. I'm Art Bell. Oh yeah.

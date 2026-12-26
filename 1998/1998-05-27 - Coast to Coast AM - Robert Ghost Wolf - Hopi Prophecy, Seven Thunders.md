@@ -1364,7 +1364,7 @@ What is the purifier?
 The purifier is not so much an entity to my perception as it is a time of cleansing and rebirth. We're going back to the Earth being a living organism, a living being. She was just shot in the hip with five atomic bombs in India. She's feeling that wound. We're feeling that wound. Look at the weather. Every time they do this, there's something with the weather. And based on the information you spoke about last night, I think it might be an interesting thing if you go to the globe and you look at where Mexico is right now, Mexico City, and you look at the volcanic action that's going on there. You're talking about. I think we spoke a little bit earlier. You have ground temperatures in excess of 200 degrees.
 
 [01:54:10] Art Bell:  
-You and I spoke about it privately. I know it to be true. Yes, 200 degree ground temperatures in Mexico. Actually, you know what? There is actually reports of animals bursting into flames, walking on the ground.
+You and I spoke about it privately. I know it to be true. Yes, 200-degree ground temperatures in Mexico. Actually, you know what? There is actually reports of animals bursting into flames, walking on the ground.
 
 [01:54:23] Robert Ghost Wolf:  
 Wow,

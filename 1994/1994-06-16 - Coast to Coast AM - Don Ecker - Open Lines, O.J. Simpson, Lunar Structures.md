@@ -1825,7 +1825,7 @@ I'm bending that way because of the reports about how he had beat her up pretty 
 Yeah, that that's that's a problem. I agree, and the evidence does The reported evidence that we know about does seem to be leading in a very convincing direction.
 
 [01:33:17] Caller 21 (Mark):  
-A little more distressing news here in Reno. We're in the middle of a massive child search. We lost a three and a half year old girl out of her home.
+A little more distressing news here in Reno. We're in the middle of a massive child search. We lost a three-and-a-half-year-old girl out of her home.
 
 [01:33:27] Art Bell:  
 Oh, out of her out of out of her home.
@@ -1852,7 +1852,7 @@ I’m sure they will. I’m sure they will.
 Gonna be a big one … we don’t find her.
 
 [01:34:08] Art Bell:  
-Thank you for the news, sir. There's a there's some breaking news for all of you. That will be a national story. If a three and a half year old has been taken from her home in Reno while her mother was taking a shower. Sick. This is really, really a sick, sick society. Sometimes. This will be a follow up to the awful case, of course, in California. And I'm sure it will have national coverage. Really sick. Hi, on the wild card line, you're on the air. Hello.
+Thank you for the news, sir. There's a there's some breaking news for all of you. That will be a national story. If a three-and-a-half-year-old has been taken from her home in Reno while her mother was taking a shower. Sick. This is really, really a sick, sick society. Sometimes. This will be a follow up to the awful case, of course, in California. And I'm sure it will have national coverage. Really sick. Hi, on the wild card line, you're on the air. Hello.
 
 [01:34:50] Caller 22:  
 Good morning, Art.

@@ -1104,7 +1104,7 @@ That maybe violence is the cleansing part of overthrowing corrupt old regimes an
 All right, let's go to line. See what people have. First time caller line. You're on the air with Robert Young Pelton. Hi.
 
 [02:06:38] Caller 9:  
-Hey, how you doing? I got a quick two part question here. First of all, in Iraq, it's my understanding that it used to be divided up into three, you know, countries or territories. One with the Sunnis, one with the Kurds, and an area with the Shiites. And I guess the British came in and developed the country of Iraq. And I'm wondering, is that true?
+Hey, how you doing? I got a quick two-part question here. First of all, in Iraq, it's my understanding that it used to be divided up into three, you know, countries or territories. One with the Sunnis, one with the Kurds, and an area with the Shiites. And I guess the British came in and developed the country of Iraq. And I'm wondering, is that true?
 
 [02:07:03] Robert Young Pelton:  
 Yeah. What happened is that under the Ottomans, they had three sort of governates, if you want to call them that. The British, as they did in Saudi Arabia, figured they needed to extract the oil, so they combined these three groups together to essentially create a streamlined way to pull the oil out of the country.

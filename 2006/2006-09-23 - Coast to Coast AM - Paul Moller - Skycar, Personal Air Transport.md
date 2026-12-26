@@ -823,7 +823,7 @@ No, it's not. But the idea here would be flight on demand rather than schedule. 
 Okay, well, that's all right. I, you know, a bus would be more like you know getting on a 767 or something like that. Anyway, Paul, I like the idea of the small Skycar, and I guess you do too. East of the Rockies, you're on the air with Paul Moller. Hi.
 
 [01:43:56] Caller 10:  
-Yes, sir. In the '60s already, there were people that were interested in a one man helicopter, and you have these fine engines and these exotic computers. I think the one man helicopter not only would be very feasible, but would pave the way for the national system and the motorcycles around the world by the millions or one man vehicles.
+Yes, sir. In the '60s already, there were people that were interested in a one-man helicopter, and you have these fine engines and these exotic computers. I think the one-man helicopter not only would be very feasible, but would pave the way for the national system and the motorcycles around the world by the millions or one man vehicles.
 
 [01:44:24] Art Bell:  
 All right. Well, that is a, I guess, good question for Paul, because he did work on helicopters early on. Paul.

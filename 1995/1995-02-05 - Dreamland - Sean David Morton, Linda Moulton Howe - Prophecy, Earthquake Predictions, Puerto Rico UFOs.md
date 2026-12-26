@@ -124,7 +124,7 @@ Well, what's happening at the moment, and I assume that this is one of the thing
 Right.
 
 [00:14:33] Sean David Morton:  
-I do have a report that, if your listeners are interested in picking it up for me, it was written by Jorge Martín, who's the editor of OVNI magazine down there. And in this report, it's about a thirty page report that's got actual photographs of this body. It's got some twenty two different types of photographs. It's very very unusual.
+I do have a report that, if your listeners are interested in picking it up for me, it was written by Jorge Martín, who's the editor of OVNI magazine down there. And in this report, it's about a thirty-page report that's got actual photographs of this body. It's got some twenty two different types of photographs. It's very very unusual.
 
 [00:14:57] Art Bell:  
 Can you? I take it you've seen them. Can you describe this alien body?

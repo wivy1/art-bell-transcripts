@@ -2787,7 +2787,7 @@ Hey, I just wanted to let you know I've been trying to call you.
 Are you on a cellular phone or something?
 
 [02:01:35] Caller 44:  
-I'm trying to stop in a good cell spot here. North Dakota Highway Patrol. So I'm just out cruising North Dakota tonight. Beautiful 20 degree weather.
+I'm trying to stop in a good cell spot here. North Dakota Highway Patrol. So I'm just out cruising North Dakota tonight. Beautiful 20-degree weather.
 
 [02:01:44] Art Bell:  
 Well, you're breaking up terribly.

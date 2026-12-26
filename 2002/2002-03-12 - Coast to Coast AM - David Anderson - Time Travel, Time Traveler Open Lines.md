@@ -1523,7 +1523,7 @@ Not really very well. But as soon as, but when it was discovered that there was 
 That's true.
 
 [01:11:07] David Anderson:  
-Once we discovered that, now I can take in my hand a small battery, a single nine volt battery, put it in my hand, and power a transmitter that can send electromagnetic waves millions of miles into space.
+Once we discovered that, now I can take in my hand a small battery, a single nine-volt battery, put it in my hand, and power a transmitter that can send electromagnetic waves millions of miles into space.
 
 [01:11:18] Art Bell:  
 You're exactly right.

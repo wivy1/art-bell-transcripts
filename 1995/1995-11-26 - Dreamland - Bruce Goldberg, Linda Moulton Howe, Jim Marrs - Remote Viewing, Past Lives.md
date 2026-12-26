@@ -140,7 +140,7 @@ No, I've heard that before too. That's been around too. But the point is that se
 Well, it'd be a lot easier for me to assimilate that remark if it referred to a contemporary president.
 
 [00:14:05] Bruce Goldberg:  
-Oh, what we can do remote viewing would make a difference. But see, remote viewing is also relevant too because what happens is the title of your show, Dreamland. You see, when you deal with dreams, every time we have a dream when we go into the sleep cycle at night, the REM cycle or the fifth phase phase of the five stage sleep cycle is a dream. What we call dream level, which really is a form of an out of body experience. So really, every night we go to remote viewing when we go to sleep.
+Oh, what we can do remote viewing would make a difference. But see, remote viewing is also relevant too because what happens is the title of your show, Dreamland. You see, when you deal with dreams, every time we have a dream when we go into the sleep cycle at night, the REM cycle or the fifth phase phase of the five-stage sleep cycle is a dream. What we call dream level, which really is a form of an out of body experience. So really, every night we go to remote viewing when we go to sleep.
 
 [00:14:30] Art Bell:  
 All right, I want to ask you a question. Sure. I have because of the nature of the work I do. I do Dreamland Sunday nights. Then I do an all night show during the week.
@@ -382,7 +382,7 @@ No, I've heard that before too. That's been around too. But the point is that se
 Well, it'd be a lot easier for me to assimilate that remark if it referred to a contemporary president.
 
 [00:43:54] Bruce Goldberg:  
-Oh, what we can do remote viewing. What makes a difference? But see, remote viewings are also relevant too because what happens? The title of your show, Dreamland. You see, when you deal with dreams, every time we have a dream when we go into the sleep cycle at night, the REM cycle or the fifth phase phase of the five stage sleep cycle is a dream, what we call dream level, which really is form of an out of body experience. So really, every night we go remote viewing when we go to sleep.
+Oh, what we can do remote viewing. What makes a difference? But see, remote viewings are also relevant too because what happens? The title of your show, Dreamland. You see, when you deal with dreams, every time we have a dream when we go into the sleep cycle at night, the REM cycle or the fifth phase phase of the five-stage sleep cycle is a dream, what we call dream level, which really is form of an out of body experience. So really, every night we go remote viewing when we go to sleep.
 
 [00:44:20] Art Bell:  
 All right, I want to ask you a question. Sure. I have, because of the nature of the work I do, I do Dreamland Sunday nights. Then I do an all night show during the week.

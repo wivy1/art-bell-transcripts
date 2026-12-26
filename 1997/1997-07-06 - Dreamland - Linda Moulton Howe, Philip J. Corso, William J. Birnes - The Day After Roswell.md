@@ -740,13 +740,13 @@ It was a similar. It was came from the Ranger family. Let's put it this way.
 Huh.
 
 [01:44:00] Philip J. Corso:  
-I have the pamphlets. The pamphlets I have the Army sent me, non classified. I have them with me. They were all dated 1961, 62, and 63. So let's and then also there was another thing which I tell you happened. This is an interesting little story. I have a pamphlet written by General Britton, head of Army Material Command, in 1963. On the front page there is a photograph of a cart we built, three wheel cart.
+I have the pamphlets. The pamphlets I have the Army sent me, non classified. I have them with me. They were all dated 1961, 62, and 63. So let's and then also there was another thing which I tell you happened. This is an interesting little story. I have a pamphlet written by General Britton, head of Army Material Command, in 1963. On the front page there is a photograph of a cart we built, three-wheel cart.
 
 [01:44:29] Art Bell:  
 Yes.
 
 [01:44:29] Philip J. Corso:  
-This three wheel cart we took the integrated circuit in it, and instead of putting electricity in it, we put water in it. The cart went out, ran on water. And when I told Senator Glenn this, he got so nervous that I had to give him the photograph and told him, Senator, it was right up there, Harry Diamond Lab in North Carolina, in Philadelphia. Maybe you can call them and get them to see if they're still there.
+This three-wheel cart we took the integrated circuit in it, and instead of putting electricity in it, we put water in it. The cart went out, ran on water. And when I told Senator Glenn this, he got so nervous that I had to give him the photograph and told him, Senator, it was right up there, Harry Diamond Lab in North Carolina, in Philadelphia. Maybe you can call them and get them to see if they're still there.
 
 [01:44:52] Art Bell:  
 A process was it utilizing hydrogen from the water? Yes, but the hydrogen from the water.

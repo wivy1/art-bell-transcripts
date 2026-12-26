@@ -845,7 +845,7 @@ Okay, can you hear this?
 No, barely.
 
 [01:38:57] Caller 3 (Margaret):  
-Oh dear. I have been hearing. I read two articles in a newspaper. One yesterday, one the day before. They're both quite long, half page articles. Two long stories on NPR radio yesterday and today. And I'd like to hear if this has come up on your radar at all. It has to do with the severe shortage of computer professionals, information technology workers. Have you been hearing about that?
+Oh dear. I have been hearing. I read two articles in a newspaper. One yesterday, one the day before. They're both quite long, half-page articles. Two long stories on NPR radio yesterday and today. And I'd like to hear if this has come up on your radar at all. It has to do with the severe shortage of computer professionals, information technology workers. Have you been hearing about that?
 
 [01:39:21] Gerald Celente:  
 Yes.

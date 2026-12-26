@@ -957,13 +957,13 @@ Yes, or there's a third possibility. If that would be, if you bump into an anthi
 That's right. I have a problem in my driveway every now and then, and I do exactly that.
 
 [01:44:15] Michio Kaku:  
-Right? So there's the possibility that perhaps they'll ignore us because we're simply part of the background, and there's also the possibility that they could be very close to us and we wouldn't even know it. If you're ants and somebody's building a ten lane super highway next to your ant hill, the ants would not even know that there's a ten lane super highway being built next to their ant hill.
+Right? So there's the possibility that perhaps they'll ignore us because we're simply part of the background, and there's also the possibility that they could be very close to us and we wouldn't even know it. If you're ants and somebody's building a ten-lane super highway next to your ant hill, the ants would not even know that there's a ten-lane super highway being built next to their ant hill.
 
 [01:44:36] Art Bell:  
 Oh my god!
 
 [01:44:37] Michio Kaku:  
-They wouldn't have the sensors. They wouldn't have the imagination. They wouldn't have the intelligence to understand what this ten lane super highway is next door.
+They wouldn't have the sensors. They wouldn't have the imagination. They wouldn't have the intelligence to understand what this ten-lane super highway is next door.
 
 [01:44:46] Art Bell:  
 Oh lord! I never thought about this. So somebody could come along and just build a highway through us, and we'd be like an anthill gone.

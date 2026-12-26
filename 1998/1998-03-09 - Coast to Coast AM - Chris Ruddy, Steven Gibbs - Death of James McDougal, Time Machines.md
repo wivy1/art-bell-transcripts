@@ -1508,7 +1508,7 @@ Well, hopefully, you'd have your vehicle with you. What I suggest to a lot of pe
 So you're saying take your car.
 
 [01:31:46] Steven Gibbs:  
-Well, yeah. What you get is a DC a 12 volt DC or DC to AC inverter. Yep. That converts 12 volt DC into 150 volt AC that plugs right into your cigarette lighter, and that way, if you want to take your vehicle with you through time, you can just program that into the unit and off you go.
+Well, yeah. What you get is a DC a 12 volt DC or DC to AC inverter. Yep. That converts 12-volt DC into 150-volt AC that plugs right into your cigarette lighter, and that way, if you want to take your vehicle with you through time, you can just program that into the unit and off you go.
 
 [01:32:08] Art Bell:  
 Well, that might create another problem, Steven. If you suddenly ended up back in, say, the 1400s, with your car. Yeah. Right, right away there could be a problem.

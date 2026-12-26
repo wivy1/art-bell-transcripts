@@ -972,7 +972,7 @@ No landing. Plan B: take a scientific team back to the same place and attempt to
 Well, give me a little.
 
 [01:11:29] Edward A. Dames:  
-Yeah, we set up 31 different types of instruments into recorders, 12 channel recorders, and these instruments were anything from electromagnetic to ultraviolet to infrared, you name it. We had all kinds of sensors out, all kinds of transducers, and so our our our assignment was to gather ground truth to prove that the phenomenon was real. I'm not talking about UFOs that are Air Force or somebody else's Air Force. I'm talking about stuff that we just can't explain. It appears to be connected with an intelligence. So we did that. We got some of the nice IR photographs and nice the kinds of wave waveforms that look like artifacts of something out there.
+Yeah, we set up 31 different types of instruments into recorders, 12-channel recorders, and these instruments were anything from electromagnetic to ultraviolet to infrared, you name it. We had all kinds of sensors out, all kinds of transducers, and so our our our assignment was to gather ground truth to prove that the phenomenon was real. I'm not talking about UFOs that are Air Force or somebody else's Air Force. I'm talking about stuff that we just can't explain. It appears to be connected with an intelligence. So we did that. We got some of the nice IR photographs and nice the kinds of wave waveforms that look like artifacts of something out there.
 
 [01:12:19] Art Bell:  
 Okay, so I presume then, with your discipline, you take that evidence and you use it as a focal point to remote view about what the hell's going on, right?

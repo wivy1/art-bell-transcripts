@@ -2363,7 +2363,7 @@ And as I was heading home, and I was just passing the cemetery, there's a long k
 When you say big, how big?
 
 [02:03:31] Caller 24 (Noon):  
-Like the width of a two lane country road.
+Like the width of a two-lane country road.
 
 [02:03:34] Art Bell:  
 Oh, that's really big. So it'd be more like a sky worm, though, right?

@@ -754,7 +754,7 @@ Confession is good for the soul.
 Yeah, I was. I had a question about. You said you were talking about mice that you usually like to try to catch them and let them go, and I have a mouse. Well, I don't. No,
 
 [01:18:06] Art Bell:  
-I. I don't look. If there's a mouse in the house, and that's happened twice, my big 17 pound cat chases the mouse around.
+I. I don't look. If there's a mouse in the house, and that's happened twice, my big 17-pound cat chases the mouse around.
 
 [01:18:14] Caller 11 (Kevin):  
 Yeah.

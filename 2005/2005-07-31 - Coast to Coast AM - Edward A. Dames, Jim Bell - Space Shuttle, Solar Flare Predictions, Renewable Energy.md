@@ -1820,7 +1820,7 @@ I mean, Shell Solar warranties them for 25 years. British Petroleum warranties t
 Right.
 
 [01:45:57] Jim Bell:  
-There's a little bit of you know. There's some things that need to be done better in terms of being able to monitor them because, I mean, at the food co-op where I'm on the board, we have a 30 kilowatt system, and you know it provides about 30%, 35% of our energy, but it's hard to you know is any part of it malfunctioning? It's sort of we're sort of trying to figure out. Well, how can we measure that so if there is any problem, we can attend to it right away? Because it's if it isn't working properly, it's actually money out of our pocket.
+There's a little bit of you know. There's some things that need to be done better in terms of being able to monitor them because, I mean, at the food co-op where I'm on the board, we have a 30-kilowatt system, and you know it provides about 30%, 35% of our energy, but it's hard to you know is any part of it malfunctioning? It's sort of we're sort of trying to figure out. Well, how can we measure that so if there is any problem, we can attend to it right away? Because it's if it isn't working properly, it's actually money out of our pocket.
 
 [01:46:25] Art Bell:  
 That's right. That's correct. So you feel there's not sufficient monitoring available for this stuff? Need a little -
@@ -2558,7 +2558,7 @@ These new lights are incredible. These LED white LED lights.
 You know, I did. I went to a workshop recently, and they didn't really save energy in terms of amount of lumens like fluorescents do. I mean, fluorescents have their problems too, but
 
 [02:28:22] Art Bell:  
-Man, they got ones you can plug. You can screw into 110 volt sockets now, and they're absolutely amazing. I mean, they'll be alive and going after we're dead.
+Man, they got ones you can plug. You can screw into 110-volt sockets now, and they're absolutely amazing. I mean, they'll be alive and going after we're dead.
 
 [02:28:35] Jim Bell:  
 Well, and these, but see, these are the positive. These are the positive things that are there, and it's almost like all I'm talking about is integrating them, you know, so that we look at it, you know, as a whole community, as a whole region, or even as a whole country. I mean, like right now, I don't know what the exact number is, but we're I would bet it's in excess of $100 billion a year that we export out of our country just to pay for imported oil.

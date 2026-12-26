@@ -134,7 +134,7 @@ Ark of the Covenant Institute. You don't get that either. No. So, sure, I will t
 Right. Somebody might know somebody out there that might have information on that.
 
 [00:29:35] Art Bell:  
-I'm interested in any and all of that, as you well know. And so, yes, folks, I'll tell you what. If anybody out there is an expert on Atlantis or the Ark of the Covenant or any of the rest of these very interesting things, contact me by mail or email. I'm Art Bell at AOL dot com, or send me a fax. Three page limit. Anybody sending more than three pages, it'll never print out, and I'll never see it, and it is a waste. So otherwise, my fax number is area code 702-727-8499, 702-727-8499. A first time caller line, you're on the air. Cheerio.
+I'm interested in any and all of that, as you well know. And so, yes, folks, I'll tell you what. If anybody out there is an expert on Atlantis or the Ark of the Covenant or any of the rest of these very interesting things, contact me by mail or email. I'm Art Bell at AOL dot com, or send me a fax. Three-page limit. Anybody sending more than three pages, it'll never print out, and I'll never see it, and it is a waste. So otherwise, my fax number is area code 702-727-8499, 702-727-8499. A first time caller line, you're on the air. Cheerio.
 
 [00:30:26] Caller 3 (Richard):  
 Good evening, Art. Richard in Vancouver.

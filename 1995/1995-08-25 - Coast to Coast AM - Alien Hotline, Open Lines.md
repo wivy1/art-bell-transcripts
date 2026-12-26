@@ -6,7 +6,7 @@
 [00:00:24] Art Bell:  
 From the High Desert and the Great American Southwest. I bid you all good evening or good morning across all these many time zones, from the exotic Tahitian and Hawaiian Islands in the West, out to the Caribbean and the U.S. Virgin Islands, way out in the Atlantic, south into Northern South America, north we believe to the North Pole. One day we're going to get a report from there. This is Coast to Coast AM Friday night, Saturday morning version. Anything can happen, and I'll tell you it's going to be a weird night. I'll tell you right off the bat, it's going to be a weird night.
 
-For those of you wondering, I did not fix my fax machine. It died, and so there is now another in its place, and it will go off to the great masters who repair old fax machines. At any rate, the fax number is operative. So if you're wondering, it is area code 702-727-8499. If you want to get a fax in here, three page limit. 702-727-8499.
+For those of you wondering, I did not fix my fax machine. It died, and so there is now another in its place, and it will go off to the great masters who repair old fax machines. At any rate, the fax number is operative. So if you're wondering, it is area code 702-727-8499. If you want to get a fax in here, three-page limit. 702-727-8499.
 
 Now the news is kind of ho humish, as far as I'm concerned, and I'll run through it with you. And I'm going to get to the phones fairly quickly this morning. Friday night, Saturday mornings are designed to sort of be your thing, and so that should work out well.
 

@@ -749,7 +749,7 @@ Because what is concealed there was meant to be found. Because these were reposi
 Well, yes, but
 
 [01:43:47] Graham Hancock:  
-But the chambers under the Sphinx and the chamber inside the Great Pyramid were designed to contain records and tradition and information and secrets and wisdom, and these were intended to be found. You do not build a 200-foot-long shaft, 8 inches wide and 8 inches high, rising at an angle of 39 degrees through a 6,000,000 ton monument, leading to a door with two handles, unless it is your intention that at some time, at the right time, when the time is right, that that door should be opened.
+But the chambers under the Sphinx and the chamber inside the Great Pyramid were designed to contain records and tradition and information and secrets and wisdom, and these were intended to be found. You do not build a 200-foot-long shaft, 8 inches wide and 8 inches high, rising at an angle of 39 degrees through a 6,000,000-ton monument, leading to a door with two handles, unless it is your intention that at some time, at the right time, when the time is right, that that door should be opened.
 
 [01:44:23] Art Bell:  
 All right. Quickly, the work of Mr. Hoagland regarding the monuments of Mars and how it relates to what we have here on Earth that we've been talking about tonight.

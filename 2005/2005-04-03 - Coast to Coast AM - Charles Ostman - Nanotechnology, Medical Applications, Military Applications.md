@@ -2258,7 +2258,7 @@ Good. We've certainly covered an awful lot of ground this morning, haven't we? I
 Well, maybe not exactly, but the ad you just had on talking about the LED light bulbs-that's a perfect example of how we can improve energy consumption profile because the next generation of LEDs will be, in a sense, nano-enabled.
 
 [02:36:05] Art Bell:  
-Well, they're astounding. I mean, LEDs have come-oh my God-they have come so far in our lifetime, and now they have these versions, as were advertised, that plug into a 110 volt socket, and the amount of current you use is almost-you almost can't calculate. It's a tiny
+Well, they're astounding. I mean, LEDs have come-oh my God-they have come so far in our lifetime, and now they have these versions, as were advertised, that plug into a 110-volt socket, and the amount of current you use is almost-you almost can't calculate. It's a tiny
 
 [02:36:25] Charles Ostman:  
 Fraction, and that's exactly right. And now let's take it a step further. Let's say we had the next sort of nano-enabled version of LEDs, which is really right around the corner,

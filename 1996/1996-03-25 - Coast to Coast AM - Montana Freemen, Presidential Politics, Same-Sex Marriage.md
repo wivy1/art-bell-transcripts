@@ -357,7 +357,7 @@ Went from three o'clock in the afternoon to three twenty-eight. Not one word abo
 Really,
 
 [00:50:20] Caller 6 (Denise):  
-5 acres. It was taken down a week before the Super Bowl. We had all that lovely 80 degree weather.
+5 acres. It was taken down a week before the Super Bowl. We had all that lovely 80-degree weather.
 
 [00:50:26] Art Bell:  
 Yes.

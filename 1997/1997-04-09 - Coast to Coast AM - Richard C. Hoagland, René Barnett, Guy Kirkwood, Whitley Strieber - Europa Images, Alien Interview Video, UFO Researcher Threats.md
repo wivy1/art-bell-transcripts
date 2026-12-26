@@ -832,7 +832,7 @@ Well, I have a little bit to add to this, as I think I've referred to on a numbe
 And
 
 [00:55:02] Whitley Strieber:  
-But that's now that was one part of the thing. The other part of it is at the same time we were finding five gallon cans of gasoline in the basement of our house, opened next to the oil burner or the gas burner. And I was finding these in the morning after we would find them when the alarm system had been on all night and we'd been in the house. I complained to the state police and was visited by someone from the criminal investigation division. And we were told that, in all frankness, we were not-they couldn't really protect us because we were too far from the state police barracks, and we were very vulnerable. And it was clear that if this gasoline had caught on fire while we were in the house, our chances of escaping were small.
+But that's now that was one part of the thing. The other part of it is at the same time we were finding five-gallon cans of gasoline in the basement of our house, opened next to the oil burner or the gas burner. And I was finding these in the morning after we would find them when the alarm system had been on all night and we'd been in the house. I complained to the state police and was visited by someone from the criminal investigation division. And we were told that, in all frankness, we were not-they couldn't really protect us because we were too far from the state police barracks, and we were very vulnerable. And it was clear that if this gasoline had caught on fire while we were in the house, our chances of escaping were small.
 
 [00:55:58] Art Bell:  
 Yeah, it would have burned. It would have accelerated and burned very

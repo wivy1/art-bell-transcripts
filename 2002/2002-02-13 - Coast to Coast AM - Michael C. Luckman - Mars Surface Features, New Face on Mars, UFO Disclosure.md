@@ -1599,7 +1599,7 @@ I called Art, and I kind of didn't tell him what I saw. I wanted him to find it 
 All right. Describe what you're seeing.
 
 [01:51:46] Richard C. Hoagland:  
-Okay, what I'm seeing on the right-hand side, tilted at an angle, about 45 degree angle, is a smaller face, and the right eye, as you're looking at the screen of the human face,
+Okay, what I'm seeing on the right-hand side, tilted at an angle, about 45-degree angle, is a smaller face, and the right eye, as you're looking at the screen of the human face,
 
 [01:52:01] Art Bell:  
 Yes,
@@ -1665,7 +1665,7 @@ That are right next to each other, that are composite artistic creation, where w
 Yes,
 
 [01:53:03] Richard C. Hoagland:  
-We have hundred thousand year old examples in Paleolithic art.
+We have hundred-thousand-year-old examples in Paleolithic art.
 
 [01:53:06] Art Bell:  
 Boy, I do see it, Richard. God,

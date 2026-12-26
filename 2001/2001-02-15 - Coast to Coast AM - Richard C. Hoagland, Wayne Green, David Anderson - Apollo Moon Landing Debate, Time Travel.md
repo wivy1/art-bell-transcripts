@@ -1780,7 +1780,7 @@ Huh. Huh. Do you think? Do you think that's all? You really believe it's all wit
 Actually, we're demonstrating it today, and there's nothing. There's honestly, there's really nothing extreme about this. The real extreme thing will be: can we slow down time rate inside the field? The answer is absolutely yes. Can we speed it up? That's the easy part. Now, all right, well, can we reverse time inside the field? That is something we do not know if we can do. We do not know that yet. We know that we can put. We believe that the technology will allow putting a living person or animal inside the field and to slow the time so that while years pass on the outside, only a few days or a few minutes eventually here pass on the inside. So essentially, you move into the future without aging. But what we can't do right now is we can slow the time rate like that, or we can speed it up so you go you age faster than outside, which I don't think most people would want to do. But we don't know if we can actually reverse time yet.
 
 [01:57:48] Art Bell:  
-Okay, but how about this? How about the future when your technology is refined, when the power levels are much lower, and time dilation is achieved with a nine volt battery?
+Okay, but how about this? How about the future when your technology is refined, when the power levels are much lower, and time dilation is achieved with a nine-volt battery?
 
 [01:57:59] David Anderson:  
 Okay.

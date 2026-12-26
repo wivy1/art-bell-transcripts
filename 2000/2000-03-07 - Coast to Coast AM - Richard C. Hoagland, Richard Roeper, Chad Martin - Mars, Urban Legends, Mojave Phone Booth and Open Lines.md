@@ -1878,7 +1878,7 @@ This phone booth is sitting on a plateau, 4,200 feet up, in the middle of a Josh
 Right.
 
 [01:59:48] Chad Martin:  
-To the right, there's a there's three different ways to get up there. I believe a rancher has one of the ways blocked at the moment. I would suggest four wheel drive, even though I don't have a four wheel drive.
+To the right, there's a there's three different ways to get up there. I believe a rancher has one of the ways blocked at the moment. I would suggest four-wheel drive, even though I don't have a four-wheel drive.
 
 [01:59:59] Art Bell:  
 Why would anybody put a phone booth in a place where you'd need a four-wheel-drive vehicle to get to it?

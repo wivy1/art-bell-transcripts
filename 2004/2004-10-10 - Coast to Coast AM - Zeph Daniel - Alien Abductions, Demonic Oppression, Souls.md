@@ -61,7 +61,7 @@ Oh, you think so? Well, I can't disagree with you. I, you know, Mother Nature ne
 Yes, sir, she does.
 
 [00:25:01] Art Bell:  
-It's like hurricanes. If you have a lot of really warm water and excess temperature, then Mother Nature attempts to take that and convert it to a cooler temperature with violence. Lots of violence, like really big hurricanes, like hurricanes the size of which, well, tornadoes, violent weather of all sorts. Yeah, take a look at my webcam. That's pretty weird stuff. I mean, tornadoes in Nevada. It gave me. Well, with that 3,000 pound steel tower that you're looking at there, looked like it was aimed right at it to me. It was obviously a circulation, but it was airborne. It never came down to the ground, but it could have. And I'd have been like Dorothy, I suppose, in Nevada. Yet west of the Rockies, you're on the air. Hello.
+It's like hurricanes. If you have a lot of really warm water and excess temperature, then Mother Nature attempts to take that and convert it to a cooler temperature with violence. Lots of violence, like really big hurricanes, like hurricanes the size of which, well, tornadoes, violent weather of all sorts. Yeah, take a look at my webcam. That's pretty weird stuff. I mean, tornadoes in Nevada. It gave me. Well, with that 3,000-pound steel tower that you're looking at there, looked like it was aimed right at it to me. It was obviously a circulation, but it was airborne. It never came down to the ground, but it could have. And I'd have been like Dorothy, I suppose, in Nevada. Yet west of the Rockies, you're on the air. Hello.
 
 [00:25:55] Caller 2 (Michael):  
 Yeah, hello, Art. I'm going to turn my radio off.

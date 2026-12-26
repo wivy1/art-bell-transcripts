@@ -182,7 +182,7 @@ Well, that's one of the big secrets about the Cold War is that we were making is
 Well, I understand. I remember a lot of German resistance. Yeah, boy, I can see why they wouldn't be.
 
 [00:07:41] Robert O. Dean:  
-But what we did is we developed these systems, and they turned out to be rather efficient 40 pound packages, and now they fit into a suitcase. Yeah, and that's the thing that scares the hell out of me is because there may be a bunch of them out there running loose.
+But what we did is we developed these systems, and they turned out to be rather efficient 40-pound packages, and now they fit into a suitcase. Yeah, and that's the thing that scares the hell out of me is because there may be a bunch of them out there running loose.
 
 [00:07:56] Art Bell:  
 Well, then maybe you could tell me this. I have heard that we've got these hot response teams looking for exactly this kind of thing. Now, is it possible that somebody could get something like a suitcase nuke into this country without it being detected, one way or the other. I assume that we have tremendous detection techniques. I hope we do.
@@ -206,7 +206,7 @@ Not very well. The problem we're facing out here in the southwest is we've got a
 I know.
 
 [00:09:23] Robert O. Dean:  
-And not only is there a lot of pot and drugs moving, but you know I worry about those 40 pound suitcases. But we're doing the best we can.
+And not only is there a lot of pot and drugs moving, but you know I worry about those 40-pound suitcases. But we're doing the best we can.
 
 [00:09:31] Art Bell:  
 Jeez, you know.
@@ -436,7 +436,7 @@ That happened to what?
 I once interviewed a fellow who works in a silo here in, who worked in a silo in this country. Yeah, and he claims the same thing in that in the case he talked about, he said that they shut down some ICBMs.
 
 [00:18:48] Robert O. Dean:  
-Well, they did. They closed down a complete Minuteman facility up at near Minot, North Dakota. I interviewed one of the officers, and I've gotten the full report because I've talked to some of the guys who were there. And what these people did, they hovered over the facility. They lifted the 20 ton door off of the silo.
+Well, they did. They closed down a complete Minuteman facility up at near Minot, North Dakota. I interviewed one of the officers, and I've gotten the full report because I've talked to some of the guys who were there. And what these people did, they hovered over the facility. They lifted the 20-ton door off of the silo.
 
 [00:19:09] Art Bell:  
 Oh my!

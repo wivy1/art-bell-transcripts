@@ -2012,7 +2012,7 @@ I guess that was stupid.
 Anyway, what's up?
 
 [02:25:32] Caller 23 (Jeff):  
-Hey, Art, did I get you right about a was it a 6 ton air conditioner?
+Hey, Art, did I get you right about a was it a 6-ton air conditioner?
 
 [02:25:37] Art Bell:  
 Five.

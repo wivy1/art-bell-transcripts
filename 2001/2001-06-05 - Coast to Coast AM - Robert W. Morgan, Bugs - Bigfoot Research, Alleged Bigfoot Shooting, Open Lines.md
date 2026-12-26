@@ -625,7 +625,7 @@ So anyway, we came around and we came across this. We were going to cross this c
 So you're hunting with lights, then?
 
 [00:51:24] Bugs:  
-Oh yeah, we're using spotlights off the top off the roof of the pickup, using 500 watt halogen bulbs. It would light up anything from within a half a mile. You can see where you're standing, see the ground good.
+Oh yeah, we're using spotlights off the top off the roof of the pickup, using 500-watt halogen bulbs. It would light up anything from within a half a mile. You can see where you're standing, see the ground good.
 
 [00:51:40] Art Bell:  
 And anything with eyes lights up real well.

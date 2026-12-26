@@ -44,7 +44,7 @@ And what it was, I looked too, and you could see it with your naked eye at that 
 No.
 
 [00:10:32] Art Bell:  
-And this object was glowing like a 100 watt light bulb in front of you.
+And this object was glowing like a 100-watt light bulb in front of you.
 
 [00:10:37] Ramona Bell:  
 Literally.

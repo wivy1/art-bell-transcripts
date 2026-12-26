@@ -485,7 +485,7 @@ Well, no. You had a catastrophic explosion during launch, and you had a nuclear 
 That actually it's a pretty safe bet, isn't it?
 
 [00:48:34] Richard C. Hoagland:  
-Depends on how it's built. I mean, we have built things which can survive incredible catastrophes, all right, and keep on ticking. 3,000 Gs, things like that. Fire, you know, 2,000 degree temperatures. During the Apollo flights, they carried not nuclear reactors, but these SNAP devices, these solid-state nuclear RTGs, they're called.
+Depends on how it's built. I mean, we have built things which can survive incredible catastrophes, all right, and keep on ticking. 3,000 Gs, things like that. Fire, you know, 2,000-degree temperatures. During the Apollo flights, they carried not nuclear reactors, but these SNAP devices, these solid-state nuclear RTGs, they're called.
 
 [00:48:59] Art Bell:  
 Yeah, but yeah, but to some degree, a big reactor would be a roll of the dice to go to orbit.

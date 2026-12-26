@@ -500,7 +500,7 @@ A couple of things bothered me. I was wondering why these shafts were aligned on
 All right, well, hold that one. Let's tackle that one. Yeah, it is interesting.
 
 [01:09:21] Graham Hancock:  
-Let's tackle that one first. The shafts were never intended as sighting instruments on stars. The two shafts from the upper chamber, which cut all the way through the body of the monument and exit on the outside of the monument, the southern shaft of the upper chamber targeted the lowest of the three stars of Orion's belt in 2500 BC. But it was never intended as a sighting instrument by which that star could be seen. As a matter of fact, the shaft first goes in horizontally for about 8 feet before rising at the 45 degree angle that that targets it, like the barrel of a gun on that star. So there's a what is intended here is a symbolic connection with the star, not a not any kind of sighting instrument. And secondly, in terms of hidden chambers, the most inviting shafts are the northern and southern shafts of the lower chamber, which Egyptologists, on no good basis, like to call the Queen's Chamber.
+Let's tackle that one first. The shafts were never intended as sighting instruments on stars. The two shafts from the upper chamber, which cut all the way through the body of the monument and exit on the outside of the monument, the southern shaft of the upper chamber targeted the lowest of the three stars of Orion's belt in 2500 BC. But it was never intended as a sighting instrument by which that star could be seen. As a matter of fact, the shaft first goes in horizontally for about 8 feet before rising at the 45-degree angle that that targets it, like the barrel of a gun on that star. So there's a what is intended here is a symbolic connection with the star, not a not any kind of sighting instrument. And secondly, in terms of hidden chambers, the most inviting shafts are the northern and southern shafts of the lower chamber, which Egyptologists, on no good basis, like to call the Queen's Chamber.
 
 [01:10:22] Caller 4 (Ken):  
 Right.
@@ -2257,7 +2257,7 @@ I'm in Fort Lauderdale.
 Fort Lauderdale.
 
 [03:06:11] Caller 33:  
-Okay. There's a place down here called the Coral Castle, and it's a two story structure, and it was built by this very slight man from Latvia in the early part of the century, and it was just cut out of slabs of coral. And it's a two story structure with a wall of coral completely around it, and there's one slab which is a revolving door, which you can just push with your finger and turn it. And the thing must weigh about several tons.
+Okay. There's a place down here called the Coral Castle, and it's a two-story structure, and it was built by this very slight man from Latvia in the early part of the century, and it was just cut out of slabs of coral. And it's a two-story structure with a wall of coral completely around it, and there's one slab which is a revolving door, which you can just push with your finger and turn it. And the thing must weigh about several tons.
 
 [03:06:37] Art Bell:  
 Interesting.

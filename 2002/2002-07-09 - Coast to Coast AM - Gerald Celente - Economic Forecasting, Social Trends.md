@@ -934,7 +934,7 @@ You know when they used to come out and tell us, you know these companies that w
 Criminal optimism.
 
 [01:10:25] Gerald Celente:  
-You know I'm an Italian. If the Italians did what these guys are doing, they'd call it a mafia scam. But you dress these barkers up in three piece suits with their blue shirts and white collars, and they call them Wall Street analysts.
+You know I'm an Italian. If the Italians did what these guys are doing, they'd call it a mafia scam. But you dress these barkers up in three-piece suits with their blue shirts and white collars, and they call them Wall Street analysts.
 
 [01:10:43] Art Bell:  
 Yeah, watching the Wall Street reporters, you know, on CNBC and the Fox Financial Channel and stuff, is almost it's almost entertainment, actually. You know, they're pulling out their hair on TV.

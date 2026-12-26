@@ -1257,7 +1257,7 @@ Yeah, we have. Oh, yeah, we have all kinds of data recorders. We have on board r
 If you actually leave the atmosphere, you actually go into space. Then what? Then what brings it back?
 
 [01:34:02] Ky Michaelson:  
-Well, in order to stay in the station, I mean, what happens is really you need a really a two stage rocket. Where ours is just going to go into space, but you know, to pull away from the gravity of the Earth, you have to be going over 16,000 miles an hour.
+Well, in order to stay in the station, I mean, what happens is really you need a really a two-stage rocket. Where ours is just going to go into space, but you know, to pull away from the gravity of the Earth, you have to be going over 16,000 miles an hour.
 
 [01:34:16] Art Bell:  
 Right.

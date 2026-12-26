@@ -1042,7 +1042,7 @@ So although they kind of try to obscure it. In the first paragraph, they do say 
 Yes, I'm reading along with you.
 
 [01:14:09] Richard C. Hoagland:  
-There has been a 180 degree tone difference. Remember how Dr. Malin, who we'll get to in a few moments here, has been saying for years how incredibly, impossibly, it is stupidly difficult it is for him to take a picture of the face.
+There has been a 180-degree tone difference. Remember how Dr. Malin, who we'll get to in a few moments here, has been saying for years how incredibly, impossibly, it is stupidly difficult it is for him to take a picture of the face.
 
 [01:14:23] Art Bell:  
 It'll be in the tape, yes. Oh,

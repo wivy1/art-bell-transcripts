@@ -845,7 +845,7 @@ No, I don't believe so. I didn't say soul.
 Oh, you don't believe so? So it would be the same in every way except the soul.
 
 [01:03:06] Caller 13:  
-Yeah, I mean, what makes you you is the experiences that have happened to you. I mean, they've cloned trees like the big thousand year old Sherwood tree.
+Yeah, I mean, what makes you you is the experiences that have happened to you. I mean, they've cloned trees like the big thousand-year-old Sherwood tree.
 
 [01:03:14] Art Bell:  
 Yes.
@@ -2296,7 +2296,7 @@ My name's Todd.
 Todd. All right.
 
 [02:08:07] Caller 53 (Todd):  
-Let's see. About two years ago. Well, it was right during the Nicole Brown Simpson trial thing. Me and a bunch of buddies were camping in one of the most remote places in Oregon, up there, Three Sisters Wilderness, Metolius River area. Okay. Let me see. How do I start? Well, okay. You got to take four wheel drives to get up there. The roads really ready. It's about 30 miles of ready roads. Takes about two hours to get up to where we go.
+Let's see. About two years ago. Well, it was right during the Nicole Brown Simpson trial thing. Me and a bunch of buddies were camping in one of the most remote places in Oregon, up there, Three Sisters Wilderness, Metolius River area. Okay. Let me see. How do I start? Well, okay. You got to take four-wheel drives to get up there. The roads really ready. It's about 30 miles of ready roads. Takes about two hours to get up to where we go.
 
 [02:08:32] Art Bell:  
 Right.

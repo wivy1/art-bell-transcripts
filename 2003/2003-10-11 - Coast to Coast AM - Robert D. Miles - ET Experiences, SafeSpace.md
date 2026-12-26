@@ -1698,7 +1698,7 @@ Sure.
 So there are many who believe people like yourself have been fed. You'll excuse me, Robert, but a line of bull in order to have that accepted, so that when it does happen, people will willingly accept it. Have you considered the possibility that you were lied to?
 
 [02:01:02] Robert D. Miles:  
-Absolutely. Not only considered the possible possibility, but I've you know I've done an immense amount of research to try to logically and to emotionally come to grips with you know what it's all about. I later created an organic farm with windmills, 140 acre ranch up in northern Arizona, where I grew organic food and sold it to the health food stores.
+Absolutely. Not only considered the possible possibility, but I've you know I've done an immense amount of research to try to logically and to emotionally come to grips with you know what it's all about. I later created an organic farm with windmills, 140-acre ranch up in northern Arizona, where I grew organic food and sold it to the health food stores.
 
 [02:01:32] Art Bell:  
 Why?

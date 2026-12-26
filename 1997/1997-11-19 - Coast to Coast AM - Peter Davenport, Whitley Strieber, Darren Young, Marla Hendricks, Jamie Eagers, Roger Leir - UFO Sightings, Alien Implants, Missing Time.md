@@ -335,7 +335,7 @@ And all 40 specialists were part of the delivery team. You're listening to ABC N
 It's nighttime in orbit for the crew members of the Space Shuttle Columbia, who rocketed into space a few hours ago on the Kennedy from the Kennedy Space Center in Florida for a 16-day mission. Those on the scene included ABC's Jim Slade.
 
 [00:46:49] Jim Slade (ABC News):  
-After a spectacular launch, Columbia settled in where it's been 23 times before, on orbit, ready to begin a long ride. The six member crew was unpacking equipment within an hour after their arrival, ready to concentrate on experiments designed to learn how humans and plants can.
+After a spectacular launch, Columbia settled in where it's been 23 times before, on orbit, ready to begin a long ride. The six-member crew was unpacking equipment within an hour after their arrival, ready to concentrate on experiments designed to learn how humans and plants can.
 
 [00:47:25] Ross Mitchell (recording):  
 Art Bell is taking your calls on the Wild Card Line at area code 702-727-1295. That's 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.

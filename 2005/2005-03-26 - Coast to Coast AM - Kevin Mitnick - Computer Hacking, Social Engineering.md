@@ -1148,7 +1148,7 @@ There are literally tens of thousands, hundreds of thousands, millions. What
 I would say, hundreds of thousands. I mean, and we're not talking just in the United States, are we? I've been traveling all around the world doing speeches on security, and in most of these, even even in Asia, there's again, there people are running businesses are running open wireless networks, and once you're on the wireless network, once you associate with a wireless network, in most cases, you're behind the company's firewall, so it's as if you could walk into the company premises and plug in your laptop into their network, and it's pretty scary. And even if you're using encryption, they have a thing called WEP, which is like a privacy equivalency. It's supposed to encrypt your communications to safeguard your data. And
 
 [01:33:19] Art Bell:  
-Is 128 bit encryption safe? No,
+Is 128-bit encryption safe? No,
 
 [01:33:23] Kevin Mitnick:  
 Not using WEP because of the no because of the implementation of the protocol because of a flaw in the implementation. It basically takes an attacker to capture a number of packets, and once a certain number of packets are captured, let's say over a usual time period of six hours, basic you know with a program called Etherial or Ethereal was another way of saying it.
@@ -1940,7 +1940,7 @@ Hey,
 Hi, TJ.
 
 [02:15:47] Caller 7 (TJ):  
-I had a question about Internet Explorer. I've been using Firefox for about six months now, and it's such a great browser. It just blows Explorer out of the water. I have two part question. My first part was: Is it possible that Microsoft might have made Explorer vulnerable deliberately? And secondly, well,
+I had a question about Internet Explorer. I've been using Firefox for about six months now, and it's such a great browser. It just blows Explorer out of the water. I have two-part question. My first part was: Is it possible that Microsoft might have made Explorer vulnerable deliberately? And secondly, well,
 
 [02:16:10] Art Bell:  
 No one at a time. Answer.

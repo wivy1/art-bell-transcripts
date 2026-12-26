@@ -1966,7 +1966,7 @@ Only 8 to 12% of the people, but mostly consistently 10% of the people want to d
 Which is?
 
 [02:28:19] Caller 9:  
-I asked myself the question, and I asked two 72 year olds and three 68 year olds, and they said yes, the same motive as mine. Three 14 year olds said to me, "No way."
+I asked myself the question, and I asked two 72-year-olds and three 68-year-olds, and they said yes, the same motive as mine. Three 14-year-olds said to me, "No way."
 
 [02:28:28] Art Bell:  
 What's the wait a minute? What's the motive? Why

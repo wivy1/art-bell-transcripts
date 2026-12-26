@@ -323,7 +323,7 @@ It would be the end of it for a while. If the worst-case scenario happened, you 
 I know they're actually doing those models, Mark, right now. Actually, doing them right now, trying to decide if some buildings in New Orleans will stand or fall. We've heard information there might be 200 mile per hour wind gusts. They don't know a lot about that. We've heard that just a few moments ago that they have 60-foot waves around the eye wall. That seems. I can't even imagine that.
 
 [00:36:58] Mark Sudduth:  
-Six story building there. It's. It's very frightening. Let me give you another perspective on it. High rise buildings, typically 300 to 500 feet high, you can tack on a category up there for the wind speed. I have learned that by going to the National Hurricane Conference year after year for several years. A little side note: the National Hurricane Conference for this year for 2005 was held in none other than New Orleans.
+Six-story building there. It's. It's very frightening. Let me give you another perspective on it. High rise buildings, typically 300 to 500 feet high, you can tack on a category up there for the wind speed. I have learned that by going to the National Hurricane Conference year after year for several years. A little side note: the National Hurricane Conference for this year for 2005 was held in none other than New Orleans.
 
 [00:37:27] Art Bell:  
 New Orleans. So the winds are worse as you go up by quite a measure, correct?
@@ -392,7 +392,7 @@ For at least yeah, days or weeks.
 Yeah, it just keeps getting worse. The more we talk about it, it's that's why so many people I've seen on the news, national news stories, are just crying because it's just it's terrible. If this comes to pass as it looks right now, it'll definitely dwarf. This is not a bold statement. It'll dwarf what we went through with September 11th in terms of loss of life.
 
 [00:41:09] Art Bell:  
-Mark the temperatures in the Gulf, the water in the 90s that's feeding this godforsaken storm. How unusual is it for the Gulf waters to be at 85 and then well into even the 90 degree mark and better? That seems awfully hot, right? Isn't it?
+Mark the temperatures in the Gulf, the water in the 90s that's feeding this godforsaken storm. How unusual is it for the Gulf waters to be at 85 and then well into even the 90-degree mark and better? That seems awfully hot, right? Isn't it?
 
 [00:41:32] Mark Sudduth:  
 Yes, it's very unusual. We typically see waters in the mid 80s in the Gulf of Mexico, even off the coast of North Carolina, where I live. The water temperature is 30 degrees Celsius, are getting very close to 86, 87 degrees Fahrenheit, and that is well above normal. Most of the Atlantic Basin is very much above normal right now, temperature-wise on the sea surface, and also the deeper that water is warm, the more upper oceanic heat content is available for these lethal hurricanes, and the Gulf of Mexico has areas of very high upper oceanic heat content.
@@ -542,7 +542,7 @@ Well, yes, that's it. They're kind of like a heat engine that it allows the heat
 Okay. When the people at the National Weather Service or NOAA are asked whether you know any part of this can be attributed to global warming, forget the argument now about whether man's hand or a you know a natural cycle of nature is upon us. Whatever it is, it does seem as though everything's getting warmer. The water, the air, we're getting all these new records all the time. And the Gulf is how warm, Lyn?
 
 [00:56:10] Lyn Whitlake:  
-Well, water temperature here off the South Louisiana coast, off of Cameron here, has been running 90, 91 degrees recently. My God! And I don't remember that ever happening since I've lived here in about 30 years now. Generally speaking, we peak out in the mid 80s during the summertime, and 87, 88 would be considered very unusual. And I do not ever remember. It may have happened, and I just didn't see it. But I don't ever remember seeing 90 degree water temperatures before.
+Well, water temperature here off the South Louisiana coast, off of Cameron here, has been running 90, 91 degrees recently. My God! And I don't remember that ever happening since I've lived here in about 30 years now. Generally speaking, we peak out in the mid 80s during the summertime, and 87, 88 would be considered very unusual. And I do not ever remember. It may have happened, and I just didn't see it. But I don't ever remember seeing 90-degree water temperatures before.
 
 [00:56:39] Art Bell:  
 So, so then, is it really fair that somebody from NOAA, for example, would laugh and shake their head, "No way," when asked whether global warming might be a factor in what's going on here?

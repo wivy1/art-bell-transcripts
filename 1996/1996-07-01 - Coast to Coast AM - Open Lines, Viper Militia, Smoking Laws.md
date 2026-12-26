@@ -1154,7 +1154,7 @@ Very ugly. Yes. Now, where did you see the photograph?
 Friend of mine actually took a picture of the chupacabra right after he blew the little bugger's head off.
 
 [01:24:31] Art Bell:  
-So it's a two part picture?
+So it's a two-part picture?
 
 [01:24:34] Caller 18 (Dan):  
 No, just that one picture where it was just decapitated by a shotgun blast.

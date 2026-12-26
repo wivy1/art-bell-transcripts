@@ -706,7 +706,7 @@ Yes,
 You know you would have options as to how to deal with that. One of the way would be you could start hassling that person, throw rocks at him, and have your dog poop in his yard, or you know do all these negative things, or you could just kind of be quiet and held back and try not to disrupt and try to introduce yourself and be friendly.
 
 [00:58:14] Art Bell:  
-I'm more of a fan of 1,000 watt amplifiers with great big speakers, Mike, and then the recording you just heard, you know, do it like 1:30, 2:30, 3:30, 4:30 a.m.
+I'm more of a fan of 1,000-watt amplifiers with great big speakers, Mike, and then the recording you just heard, you know, do it like 1:30, 2:30, 3:30, 4:30 a.m.
 
 [00:58:27] Michael Rugg:  
 Yeah, I had a woman come in and she said she was awakened by a scream very much like that, and the cat on the foot of her bed went up to the ceiling and then under the bed.

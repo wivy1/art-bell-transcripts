@@ -476,7 +476,7 @@ Hi.
 Hi. Yeah, this is Ed in Altadena, California. Yeah, about the Star Trek. Of course, everybody got together. Was sort of a that was the '60s, and people you know got together and protested. That's right. MIT and Caltech got together, and all kinds of people got together and wrote the network. But also, if you, I'm sure you're going to get back on someplace. But you know, Art had a fellow who supposedly flew into Fifty One. I think that would make a good show. And by the way, where did you get the name Dark Skies?
 
 [00:35:21] Bryce Zabel:  
-Dark Skies actually came out of the mouth of my partner Brent Friedman one day. Who we it just we both kind of like two word titles, and Dark Skies just seemed to say what we were saying. That when you looked up, they were there was reason to be fearful. Ah, the Dark Skies.
+Dark Skies actually came out of the mouth of my partner Brent Friedman one day. Who we it just we both kind of like two-word titles, and Dark Skies just seemed to say what we were saying. That when you looked up, they were there was reason to be fearful. Ah, the Dark Skies.
 
 [00:35:42] Caller 4 (Ed):  
 Well, we're all behind you, and you know I just started to listen to Dark Skies, and then it

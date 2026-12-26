@@ -3587,7 +3587,7 @@ What?
 Stay the hell off 10 meters.
 
 [03:02:56] Caller 40:  
-Oh yes, yes. We're strictly 40 channel CB.
+Oh yes, yes. We're strictly 40-channel CB.
 
 [03:03:01] Art Bell:  
 I'm glad to hear that.

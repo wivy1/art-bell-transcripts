@@ -1996,7 +1996,7 @@ Hi, this is Joanne from Milwaukee.
 Hey, Joanne.
 
 [02:00:50] Caller 22 (Joanne):  
-Back in '95, I saw two triangular, black triangular aircraft in the sky. They had no cockpit. They had no landing gears. They were absolutely smooth and absolutely silent. And they kind of hovered there for a while, and then they did a vertical lift and did a simultaneously, they did this perfect 90 degree turn and were out of sight, literally in just a second.
+Back in '95, I saw two triangular, black triangular aircraft in the sky. They had no cockpit. They had no landing gears. They were absolutely smooth and absolutely silent. And they kind of hovered there for a while, and then they did a vertical lift and did a simultaneously, they did this perfect 90-degree turn and were out of sight, literally in just a second.
 
 [02:01:16] Art Bell:  
 Any doubt in your mind about what you saw?

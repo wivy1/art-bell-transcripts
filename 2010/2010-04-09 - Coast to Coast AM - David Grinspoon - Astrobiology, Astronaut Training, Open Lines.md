@@ -125,7 +125,7 @@ I didn't hear whether is that about the Cardinal Ratzinger story or?
 No, no, no. Well, the future, not future. Pope Benedict apparently, this according to the Associated Press, breaking it exclusively, resisted pleas to defrock a California priest with a record of molesting children, citing concerns including the good of the universal church. That's in quotes. It's all according to a letter with his signature, which of course belies the Vatican's claim that he had no role in blocking the removal of pedophile priests during his years as head of doctrinal- of the doctrinal watchdog office. That's serious stuff.
 
 [00:24:15] Ian Punnett:  
-It is. That's when he was still known as Cardinal Ratzinger, and this is before he became Pope. And this is, in fact, a 180 degree turn away from where they said he was-that he had no direct knowledge. And here they have a memo with his signature on it that says we shouldn't go forward with this. That's some of what we'll be talking about coming up on Sunday night on Coast.
+It is. That's when he was still known as Cardinal Ratzinger, and this is before he became Pope. And this is, in fact, a 180-degree turn away from where they said he was-that he had no direct knowledge. And here they have a memo with his signature on it that says we shouldn't go forward with this. That's some of what we'll be talking about coming up on Sunday night on Coast.
 
 [00:24:36] Art Bell:  
 That's like a Vatican Watergate.

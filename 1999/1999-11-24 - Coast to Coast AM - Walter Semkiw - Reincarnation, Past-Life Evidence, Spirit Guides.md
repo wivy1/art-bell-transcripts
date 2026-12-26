@@ -1335,7 +1335,7 @@ And and so if you there's intellectual learning and then there's emotional learn
 All right. The person goes on. Spiritual work talks about transcending the ego or surrendering the ego. How does that relate to building the ego, as your guest was suggesting?
 
 [01:56:56] Walter Semkiw:  
-Well, I think it's a two stage process. In the beginning, we have to build our ego, and then when our ego is strong enough, then we can start letting go of our ego and see what else is out there. One one thing that I've sort of noticed is that for some people, talking about reincarnation is really scary for them.
+Well, I think it's a two-stage process. In the beginning, we have to build our ego, and then when our ego is strong enough, then we can start letting go of our ego and see what else is out there. One one thing that I've sort of noticed is that for some people, talking about reincarnation is really scary for them.
 
 [01:57:19] Art Bell:  
 I know.

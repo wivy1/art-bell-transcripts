@@ -96,7 +96,7 @@ Okay. By the way, my mom says you have a wonderful nighttime voice.
 Oh, thank you.
 
 [00:34:44] Caller 2:  
-I wanted to tell you about my experience with my four and a half year old. I'll just cut to the chase real quick and tell you that he saw my third eye, and this happened the night before. I had been praying because I've got some health problems and praying to the archangels, you know, Michael, Raphael, Gabriel, and Uriel. And the next morning, I had just been in deep prayer that whole night and meditation, and so the morning I was in kind of a twilight between awake and asleep, and I was just in that medium state there, that twilight.
+I wanted to tell you about my experience with my four-and-a-half-year-old. I'll just cut to the chase real quick and tell you that he saw my third eye, and this happened the night before. I had been praying because I've got some health problems and praying to the archangels, you know, Michael, Raphael, Gabriel, and Uriel. And the next morning, I had just been in deep prayer that whole night and meditation, and so the morning I was in kind of a twilight between awake and asleep, and I was just in that medium state there, that twilight.
 
 [00:35:23] Art Bell:  
 Twilight zone.
@@ -1565,7 +1565,7 @@ Okay, hi, Art. Hello, and Graham. Yeah, Art for you. We had a storm. I'm in the 
 Oregon.
 
 [02:41:04] Caller 20 (Jack):  
-We had a storm come in here of 70 mile an hour winds. It knocked down the poles. I have a 7,600 volt line in the front of my yard. It wasn't that I had emergency power. Well, I probably wouldn't be talking to you right now.
+We had a storm come in here of 70 mile an hour winds. It knocked down the poles. I have a 7,600-volt line in the front of my yard. It wasn't that I had emergency power. Well, I probably wouldn't be talking to you right now.
 
 [02:41:17] Art Bell:  
 Yeah, the whole world right now is experiencing-
@@ -1943,7 +1943,7 @@ No, another thing I was going to get into was in China with the giant pyramid an
 Yeah.
 
 [03:03:21] Caller 27 (David):  
-They seem to attract or concentrate kinetic or magnetic energies. Now, if you knew something was going to happen and you were able, or if the magnetic pull of the planet was in flux and you could lift up a 1,000 pound block of stone and maneuver it where you wanted to, could this not, if the planet was in flux, when the planet was in flux, could not that centralized magnetic field draw up from the planet? I don't know if you.
+They seem to attract or concentrate kinetic or magnetic energies. Now, if you knew something was going to happen and you were able, or if the magnetic pull of the planet was in flux and you could lift up a 1,000-pound block of stone and maneuver it where you wanted to, could this not, if the planet was in flux, when the planet was in flux, could not that centralized magnetic field draw up from the planet? I don't know if you.
 
 [03:03:49] Graham Hancock:  
 I'm getting into an area that's out of my depth here.

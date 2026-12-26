@@ -2325,7 +2325,7 @@ And this is a classic. And I want to ask you before you disconnect at the end of
 Okay, no, tell me.
 
 [02:31:14] Caller 19 (Howard):  
-Okay, here it is. We came up the hill about 45 degree angle, turned right, and there we were. I was probably in about the third grade. My sister was in the sixth grade, and we saw the planet Mars, about 50 times the size of the Moon, directly in the horizon, straight ahead, and you could see the ice caps. You could see all the detail, and it was all there, as crystal clear as you could imagine.
+Okay, here it is. We came up the hill about 45-degree angle, turned right, and there we were. I was probably in about the third grade. My sister was in the sixth grade, and we saw the planet Mars, about 50 times the size of the Moon, directly in the horizon, straight ahead, and you could see the ice caps. You could see all the detail, and it was all there, as crystal clear as you could imagine.
 
 [02:31:53] Art Bell:  
 You both saw this.

@@ -284,7 +284,7 @@ Well, I gave it. I sent it to you. Okay. Listen, did you receive the tape? Did y
 Yes, I'm sure we've got it. But I don't recall having listened to it yet. I. You've got to understand that the show is so doggone big now that we bring our mail in here in bins, gigantic bins, and we're behind. So yes, of course, if you sent it, I'm sure I have it. But I can't tell you I've already listened
 
 [00:32:54] Caller 3 (Ken):  
-Because I because in that letter I wrote a three page letter. General text letter, the other one is the text of the Area 51 conversation, and the other one are the eight reversals, legitimate reversals that I found, and which I explained to you on the air.
+Because I because in that letter I wrote a three-page letter. General text letter, the other one is the text of the Area 51 conversation, and the other one are the eight reversals, legitimate reversals that I found, and which I explained to you on the air.
 
 [00:33:11] Art Bell:  
 Well, there shouldn't be a difference. In other words, reversals should be reversals should be reversals, right? And if there is a reversal there, and it is clear and not metaphoric, in other words, open to interpretation, now it should be the it should be read the same by everybody.

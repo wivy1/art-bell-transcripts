@@ -2234,7 +2234,7 @@ I am sure you know. They said it earlier. They'd love to travel. Travel takes mo
 We have not yet gone to Gettysburg. We are hopefully going to do that. As for Ground Zero, we've mentioned this on your show before. It's something. If we ever did it, there'd have to be quite a lot of time that passed.
 
 [02:40:36] Caller 8 (Scott):  
-Right. With just out of curiosity, I know me and a friend we've really been into the show all night, and I've got recording equipment of my own, of a little personal studio. I was wondering if would any equipment such as like a digital eight track recorder or anything like that work.
+Right. With just out of curiosity, I know me and a friend we've really been into the show all night, and I've got recording equipment of my own, of a little personal studio. I was wondering if would any equipment such as like a digital eight-track recorder or anything like that work.
 
 [02:40:52] Art Bell:  
 And that question comes up every show, so we'll deal with it right now. Everybody would say, "Yeah, come on, use mini CD or a digital format of some kind, and you will eliminate any noise." And your answer to that is-

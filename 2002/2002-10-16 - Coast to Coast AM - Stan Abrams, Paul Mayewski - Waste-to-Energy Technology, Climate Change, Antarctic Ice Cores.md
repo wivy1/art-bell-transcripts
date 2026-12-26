@@ -77,7 +77,7 @@ That's correct.
 That's a lot of tires. That's a lot of tires. All right, so there's a lot of fuel.
 
 [00:11:48] Stan Abrams:  
-It's a lot of fuel. So what we're going to do in Tonopah, we're going to anticipate to build a 27 megawatt plant, which is a power plant, which will be completely fueled by shredded tires, what we call tire-derived fuel (TDF).
+It's a lot of fuel. So what we're going to do in Tonopah, we're going to anticipate to build a 27-megawatt plant, which is a power plant, which will be completely fueled by shredded tires, what we call tire-derived fuel (TDF).
 
 [00:12:05] Art Bell:  
 All right, when you burn or gasify the tire stuff that you put in here, what happens to it in terms of the emissions produced from a plant like this?
@@ -233,7 +233,7 @@ Fairly quickly. Yes.
 All of them.
 
 [00:18:42] Stan Abrams:  
-Really. And they go away. There's nothing left. We take the steel out of it. And my chief engineer, Brian Culvey, did a cheat sheet for me today, and did some things that are astounding. This 27 megawatt plant that's going to burn close to 20 million tires a year, produces the same emissions per year per hour that 80 automobiles would produce driving down the road.
+Really. And they go away. There's nothing left. We take the steel out of it. And my chief engineer, Brian Culvey, did a cheat sheet for me today, and did some things that are astounding. This 27-megawatt plant that's going to burn close to 20 million tires a year, produces the same emissions per year per hour that 80 automobiles would produce driving down the road.
 
 [00:19:07] Art Bell:  
 Wow,

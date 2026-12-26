@@ -643,7 +643,7 @@ Hey, Art. This is John out in Seattle.
 Hello, John.
 
 [01:24:36] Caller 4 (John):  
-I just wanted to. I know that our weather out here in the Northwest has been in the news lately, but I know Lately, this year we've had extremely rare weather. I know it's been that way all across the country, not only around the world, but what I've just seen lately is we had a pretty mild winter up until we had a snowstorm, which dropped down into you know about 15 degrees. Then after that, it went up almost like a week later. We got all the rain and the floods and stuff, and now we're into like 60 degree weather. And last night, I tried to get in to talk to you last night, but we had reports on the radio saying that we have a burn ban in effect now.
+I just wanted to. I know that our weather out here in the Northwest has been in the news lately, but I know Lately, this year we've had extremely rare weather. I know it's been that way all across the country, not only around the world, but what I've just seen lately is we had a pretty mild winter up until we had a snowstorm, which dropped down into you know about 15 degrees. Then after that, it went up almost like a week later. We got all the rain and the floods and stuff, and now we're into like 60-degree weather. And last night, I tried to get in to talk to you last night, but we had reports on the radio saying that we have a burn ban in effect now.
 
 [01:25:23] Art Bell:  
 Well, it's been that way all over the country, as you know, and up, down, in, out, violent, horrible cold and snow, then ridiculously warm temperatures for the middle of the winter. And I know where you're obviously going. You're playing the HAARP on this one.

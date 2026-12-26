@@ -149,7 +149,7 @@ And well, they said like something about pop bottles frozen or something like th
 Oh, no, no, no, no! That was an email I read. The tree branches cracked, and you know he ducked. He thought he was about to get hit in the head, and this frozen pop bottle plops down on the ground along with the broken branches. He took photographs, called the police, sent photographs to us, and I've got them on the website. Yes, what about?
 
 [00:18:12] Caller 3 (Jeremy):  
-Well, look, another guy called says that there's no three liter pop bottles.
+Well, look, another guy called says that there's no three-liter pop bottles.
 
 [00:18:17] Art Bell:  
 Ah, somebody said that. Yes.

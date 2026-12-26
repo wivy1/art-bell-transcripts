@@ -557,13 +557,13 @@ Power systems with no moving parts, for example, simply tuned to the pulse of th
 I've heard a lot of talk, and of course they have meetings where they display these things and so forth and so on. But I have yet to see the first practical application. Have you seen it? In other words, can I go out and buy one of these machines today?
 
 [00:42:53] Gregg Braden:  
-I don't know if you can buy them in the states. They're being developed overseas. Where for 12 volt power systems for agricultural pumps, for example, in third world countries, power systems in homes that.
+I don't know if you can buy them in the states. They're being developed overseas. Where for 12-volt power systems for agricultural pumps, for example, in third world countries, power systems in homes that.
 
 [00:43:08] Art Bell:  
 Are you talking about free energy devices or over unity devices?
 
 [00:43:14] Gregg Braden:  
-Well, there's a lot of discussion about the two, and that's going to lead us into a you know a whole new conversation. But what I'll say is they're much more widely accepted. They're being developed now as alternatives. They're working them into heavily industrialized third world countries where they can't bring power lines, they're not going to burn kerosene at a gallon a minute, and for relatively light applications. And again, I'm saying 12 volt agricultural pumps, you know, things like that. They're not powering
+Well, there's a lot of discussion about the two, and that's going to lead us into a you know a whole new conversation. But what I'll say is they're much more widely accepted. They're being developed now as alternatives. They're working them into heavily industrialized third world countries where they can't bring power lines, they're not going to burn kerosene at a gallon a minute, and for relatively light applications. And again, I'm saying 12-volt agricultural pumps, you know, things like that. They're not powering
 
 [00:43:43] Art Bell:  
 12 volts from what?
@@ -575,7 +575,7 @@ Well, there's a lot of discussion about the two, and that's going to lead us int
 The question is, what's the device?
 
 [00:43:50] Gregg Braden:  
-12 volt pumps pumping water up out of the ground. I'm sorry.
+12-volt pumps pumping water up out of the ground. I'm sorry.
 
 [00:43:53] Art Bell:  
 Okay, the 12 volts being derived, the power source being derived from where?

@@ -318,7 +318,7 @@ Yeah, the instrument compass is spinning. Everything's all haywire. It's a brand
 Quick question: the brief feeling of weightlessness. If you're in a plane, that could come from a sudden loss of altitude.
 
 [00:33:42] David Pares:  
-That's correct. But as we still explore this particular story, and we relate it back to the theoretical concepts of Miguel Miguel Alcubierre in 1994, he lays out a very specific procedural thing of why people in a warp bubble how they would feel the momentum. There wouldn't be any momentum. In other words, you could make 90 degree turns. There would be the bubble would have certain characteristics, and in his case, as we determine or as I determine, was that he fits all the protocol for what Alcubierre was talking about. And interestingly, it was a non-sustainable warp bubble that allowed him to be a linear displacement of 100 miles from Bimini to Miami Beach, because the radar operator tells him on the radio, "The only aircraft I have is over Miami Beach. There's nothing in Bimini," and he gets all upset. And I guess the passengers are getting kind of upset as well.
+That's correct. But as we still explore this particular story, and we relate it back to the theoretical concepts of Miguel Miguel Alcubierre in 1994, he lays out a very specific procedural thing of why people in a warp bubble how they would feel the momentum. There wouldn't be any momentum. In other words, you could make 90-degree turns. There would be the bubble would have certain characteristics, and in his case, as we determine or as I determine, was that he fits all the protocol for what Alcubierre was talking about. And interestingly, it was a non-sustainable warp bubble that allowed him to be a linear displacement of 100 miles from Bimini to Miami Beach, because the radar operator tells him on the radio, "The only aircraft I have is over Miami Beach. There's nothing in Bimini," and he gets all upset. And I guess the passengers are getting kind of upset as well.
 
 [00:34:50] Art Bell:  
 I'm sure,
@@ -711,7 +711,7 @@ Yes, yes
 Demonstration.
 
 [01:13:17] David Pares:  
-Well, I'm very hopeful with this new 4,000 watt system that is being developed right now, and to be able to actually deploy this because this new system is going to be battery powered, we'll no longer be plugging into the circuits into the house here to run this thing.
+Well, I'm very hopeful with this new 4,000-watt system that is being developed right now, and to be able to actually deploy this because this new system is going to be battery powered, we'll no longer be plugging into the circuits into the house here to run this thing.
 
 [01:13:36] Art Bell:  
 Gotcha. When you say deploy, you mean what?
@@ -783,7 +783,7 @@ Midnight in the Desert spans the world. To call us from outside the U.S. and Can
 Good evening, morning, afternoon, whatever the case may be. This is really serious stuff. My guest is Professor Pares. He's president of the Space Warp Dynamics LLC, his company formed for this reason, a newly formed company that's conducting research and development of the first functional space warp motor. Serious stuff, folks. He teaches as an adjunct professor at the University of Nebraska in Omaha. Teaches astronomy, meteorology, geography, geology. Has taught college physics for six years, over six years now. So understand who you're listening to, professor. So you are in time. How far from the kind of demonstration that you talked about a little while ago?
 
 [01:19:14] David Pares:  
-Well, once the 4,000 watt system is fully assembled and delivered here, and then we test it and integrate it, we might be able to actually begin to see some really incredible results here by the end of the year. That's what I'm looking at.
+Well, once the 4,000-watt system is fully assembled and delivered here, and then we test it and integrate it, we might be able to actually begin to see some really incredible results here by the end of the year. That's what I'm looking at.
 
 [01:19:34] Art Bell:  
 The end of the year.
@@ -1047,7 +1047,7 @@ Hey, Art, great show, and Doctor Pares. I'd also like to comment on some of thos
 Yeah, go ahead.
 
 [01:52:12] Caller 2 (Ken):  
-I'm a I'm retired aerospace engineer, and I was one of those guys that checked designs and approved them for corporate and military aircraft, but I also worked with twin 50 watt CO2 lasers in stereo stereo lithography, and so I have a little bit of understanding about what you're talking about, but to put it in simple forms, have you considered the fact that this might be created from a feedback loop, not from the instrument that you're supplying power, but actually the warp that you're creating, that the warp is trying to fill in the gap of this bubble, and it's actually being enhanced by this, like a venturi effect, where space-time fabric is trying to fill in this bubble, and this is what's causing you to see more power out than what you're putting in, and I can take my comment off the air. Thank you.
+I'm a I'm retired aerospace engineer, and I was one of those guys that checked designs and approved them for corporate and military aircraft, but I also worked with twin 50-watt CO2 lasers in stereo stereo lithography, and so I have a little bit of understanding about what you're talking about, but to put it in simple forms, have you considered the fact that this might be created from a feedback loop, not from the instrument that you're supplying power, but actually the warp that you're creating, that the warp is trying to fill in the gap of this bubble, and it's actually being enhanced by this, like a venturi effect, where space-time fabric is trying to fill in this bubble, and this is what's causing you to see more power out than what you're putting in, and I can take my comment off the air. Thank you.
 
 [01:53:06] Art Bell:  
 Okay.

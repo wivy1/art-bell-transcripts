@@ -212,7 +212,7 @@ Now, what's interesting, and I forget who did this number system for us, but if 
 Okay.
 
 [00:23:29] Richard C. Hoagland:  
-And thirty-three, as you know, in this Masonic trail we've been following, somehow winding its way through NASA, is important. We also have an experimental, you know, new shuttle that they've got on the drawing board. It's called the X thirty-three, but we won't get into that tonight, of course not. So this signal was seen by our friend in California, and what he noticed, Art, was the thing that you saw, which is over a city. You're on the night side of the Earth. You're seeing brilliant moonlit clouds. We now know that it was a first quarter moon, and you're coming up on the terminator. You're a few minutes before dawn, which of course hits earlier when you're at altitude. The shuttle is about 220 miles up, moving at 17,500 miles an hour toward the northeast because it's in a 28.4 degree inclination to the equator. And we now know that they had swung down across the Pacific, up across South America, and we're approaching the west coast of South America over the Amazon Basin, looking back. And as you know, the camera operator was zooming the field of view.
+And thirty-three, as you know, in this Masonic trail we've been following, somehow winding its way through NASA, is important. We also have an experimental, you know, new shuttle that they've got on the drawing board. It's called the X thirty-three, but we won't get into that tonight, of course not. So this signal was seen by our friend in California, and what he noticed, Art, was the thing that you saw, which is over a city. You're on the night side of the Earth. You're seeing brilliant moonlit clouds. We now know that it was a first quarter moon, and you're coming up on the terminator. You're a few minutes before dawn, which of course hits earlier when you're at altitude. The shuttle is about 220 miles up, moving at 17,500 miles an hour toward the northeast because it's in a 28.4-degree inclination to the equator. And we now know that they had swung down across the Pacific, up across South America, and we're approaching the west coast of South America over the Amazon Basin, looking back. And as you know, the camera operator was zooming the field of view.
 
 [00:24:44] Art Bell:  
 Well, I guess we ought to preface this by saying, already significant things had begun to occur. We began to see things very much like the ones seen in STS 48. Things doing things they should not be doing. Well, no, no, no.
@@ -1171,7 +1171,7 @@ That was really kind of weird. The spacecraft itself is a tetrahedral spacecraft
 Yes.
 
 [01:41:51] Richard C. Hoagland:  
-Is this little 22 pound rover with two TV cameras, color, and some other gadgets on it? Right.
+Is this little 22-pound rover with two TV cameras, color, and some other gadgets on it? Right.
 
 [01:41:58] Art Bell:  
 Right.

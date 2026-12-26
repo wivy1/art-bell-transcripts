@@ -1252,7 +1252,7 @@ We have evidence of frozen organisms.
 The reason I say that is because in parts of Alaska, I saw a program not long ago. They were actually intentionally going into tundra country, you know, frozen tundra country, and attempting to dig up victims of the 1918 flu disaster. And you know, I wondered about that at the time. Was really a good idea or not? I understand the theory certainly that you get your hand on a specific good sample of the virus, and maybe you do some work trying to figure out how to prevent it should it get loose again. So that's certainly the theory, but a little bit of danger there.
 
 [02:10:56] Philip M. Tierno:  
-Well, to some degree, if you consider that we've isolated germs from the gut of a 40 million year old bee, and from a 250 million year old piece of frozen brine,
+Well, to some degree, if you consider that we've isolated germs from the gut of a 40-million-year-old bee, and from a 250-million-year-old piece of frozen brine,
 
 [02:11:09] Art Bell:  
 We have.

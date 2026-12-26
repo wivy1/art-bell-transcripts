@@ -634,7 +634,7 @@ Listen, that's just-it's so clear. I understand. It's so clear that you don't ne
 Here we go. Very loud, Australia. I mean, you know, the "We are where involved with Cydonia" grammatically correct sentence makes complete logical sense. It's totally congruent with what's been spoken forwards. I mean, you tell me this is a coincidence or even imagination. I mean, that's as plain as day.
 
 [01:03:39] Art Bell:  
-Well, we're all waiting to see if Pathfinder somehow magically ends up at Cydonia instead of the 19.5 degree landing spot they had picked out. Anyway, we're involved with Cydonia. Give me a break. There is no way that cannot be exactly what that man was thinking. Is there any other way? Any of you out there can imagine the word Cydonia could just pop up in reverse? Only in only perhaps in a world where time compression has become a natural fact, right?
+Well, we're all waiting to see if Pathfinder somehow magically ends up at Cydonia instead of the 19.5-degree landing spot they had picked out. Anyway, we're involved with Cydonia. Give me a break. There is no way that cannot be exactly what that man was thinking. Is there any other way? Any of you out there can imagine the word Cydonia could just pop up in reverse? Only in only perhaps in a world where time compression has become a natural fact, right?
 
 [01:07:05] Art Bell:  
 Only girls who had sung gospel when they were young could do this. That's all I've got to say about the Pointer Sisters. If you ever get a chance to see them live, don't miss it. They are as good live as they are here. The excitement in the audience, the whole place vibrates. They're one group you've got to see live.

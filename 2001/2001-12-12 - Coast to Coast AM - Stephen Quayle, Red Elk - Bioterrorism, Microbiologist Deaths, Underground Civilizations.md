@@ -2240,7 +2240,7 @@ Familiar with him?
 No, I've never met him.
 
 [02:29:50] Caller 5:  
-I was going to ask you on the prophecy of the Indians of North America, such as the return chief that Arvol Looking Horse is speaking of, and the Hopi, who the American government, very few people know, have gone to the Hopi to find out how to grow corn without water because they know a drought is coming. We're watching now. I watch the weather now, and we have no winter yet in the Midwest here, and it's December, and we're still in jackets at 40 degree weather. And with the Earth changes going on, when you mention the flip of the Earth, I just understood that it's going to be a year of no winter, and that's going to be the sign. But I don't think it's going to be 25 years. Do you believe this, Red Elk?
+I was going to ask you on the prophecy of the Indians of North America, such as the return chief that Arvol Looking Horse is speaking of, and the Hopi, who the American government, very few people know, have gone to the Hopi to find out how to grow corn without water because they know a drought is coming. We're watching now. I watch the weather now, and we have no winter yet in the Midwest here, and it's December, and we're still in jackets at 40-degree weather. And with the Earth changes going on, when you mention the flip of the Earth, I just understood that it's going to be a year of no winter, and that's going to be the sign. But I don't think it's going to be 25 years. Do you believe this, Red Elk?
 
 [02:30:34] Red Elk:  
 Honey, I said I'm stretching it at 25.

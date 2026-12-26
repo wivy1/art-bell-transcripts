@@ -908,7 +908,7 @@ I am doing that.
 Yeah. Well, if you have PV photovoltaic electricity, you're motivated to reduce your usage because your PV electricity is expensive.
 
 [01:35:40] Art Bell:  
-Yes, and I was in fact I swapped out the bulbs in this room, and it is just amazing, Richard. The old 60 watt bulbs that I had on the ceiling fixture here in my room would become so hot that you could not touch them.
+Yes, and I was in fact I swapped out the bulbs in this room, and it is just amazing, Richard. The old 60-watt bulbs that I had on the ceiling fixture here in my room would become so hot that you could not touch them.
 
 [01:35:54] Richard Heinberg:  
 Right.

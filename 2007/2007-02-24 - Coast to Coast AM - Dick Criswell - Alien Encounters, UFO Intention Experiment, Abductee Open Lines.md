@@ -572,7 +572,7 @@ Six.
 Six. Oh, oh, that was the very beginning. Okay, well, that'd get you interested all right. And how did- were there many of these encounters or just one?
 
 [00:50:06] Dick Criswell:  
-Over the period of, I'd say about- well, until I was age 17, it would just come and go. I mean, it was kind of a hit and miss type thing. It wasn't a constant, ongoing thing. But the other thing that was really interesting about these greys, we lived in a two story farmhouse, and these greys would come through the walls. And what scared me more than anything is they would just appear. They'd come through the wall just like it was nothing. And they told me that if I understood the concept, I could do the same thing. But alls I could do was bruise myself.
+Over the period of, I'd say about- well, until I was age 17, it would just come and go. I mean, it was kind of a hit and miss type thing. It wasn't a constant, ongoing thing. But the other thing that was really interesting about these greys, we lived in a two-story farmhouse, and these greys would come through the walls. And what scared me more than anything is they would just appear. They'd come through the wall just like it was nothing. And they told me that if I understood the concept, I could do the same thing. But alls I could do was bruise myself.
 
 [00:50:56] Art Bell:  
 Yeah. You so you tried a couple of walls?

@@ -371,7 +371,7 @@ That's right.
 And so the idea that you might have systems that blind is quite a bit of concern. And the answer is there are lasers that could be put on the battlefield that could blind. Now we also know that lasers are used in our ranging systems. Remember from again Desert Storm how we were able to hit the tanks with that accuracy had to do with laser range finders, it could tell us exactly where they were. Also, you have precision guided systems, and sometimes that guidance is a laser spot. So I just do not see the potential for taking them off the battlefield. I do not see them equally being used as a system to cause mass blindness. I think that would be patently illegal, and such systems would be determined to be illegal under all the treaties and conventions that we have.
 
 [00:48:34] Art Bell:  
-Why? Why would that be? That just doesn't make sense to me. If you could blind an enemy, effectively taking him out, requiring assistance from somebody who still has their eyesight, you've taken two people off the battlefield, and you have not killed, so why is that inhumane compared to dropping a 2,000 pound bomb and blowing people into little bitty pieces?
+Why? Why would that be? That just doesn't make sense to me. If you could blind an enemy, effectively taking him out, requiring assistance from somebody who still has their eyesight, you've taken two people off the battlefield, and you have not killed, so why is that inhumane compared to dropping a 2,000-pound bomb and blowing people into little bitty pieces?
 
 [00:48:59] John B. Alexander:  
 Well, I think the whole ethics of war issue is an oxymoron. However, there are a set of rules that we have agreed to, and one of those rules is no blinding systems.

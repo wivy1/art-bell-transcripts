@@ -221,7 +221,7 @@ Yeah
 Had a what the end result was they back then they carried these multi megaton gravity bombs and a couple of them got loose and went down they have what they call permissive action links they're basically a safety device that are built into each weapon at least the United States has and they have to be triggered sequentially in order for the bomb to go off there's usually like a series of say six or seven and on one of the bombs there was only one left all the others had been triggered so we would have had probably you know we would have had millions of tons of explosive power going off there the fallout would have gone all the way to New York City it probably would have killed most of the people in the North Carolina.
 
 [00:33:00] Art Bell:  
-So one more five volt little signal, and it would have been as you describe,
+So one more five-volt little signal, and it would have been as you describe,
 
 [00:33:07] Steven Starr:  
 Right? And you know, there's other accidents that we don't know

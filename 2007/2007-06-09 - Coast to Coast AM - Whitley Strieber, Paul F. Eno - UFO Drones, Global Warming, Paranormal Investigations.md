@@ -479,7 +479,7 @@ Oh goodness! How long is your show?
 It's a long show.
 
 [00:55:57] Paul F. Eno:  
-Yeah. Well, certainly there was the weeping Indian ghost, 1972, the case of the disturbed grave, 1973, but probably the one that really gave me a baptism by fire was in 1974 when I was working with Ed and Lorraine Warren, and it was the Bridgeport, Connecticut poltergeist outbreak. Now, if anybody is of our vintage, they may remember that all over the news there was headlines all over the world, and it was Bridgeport, Connecticut, and there was a little girl involved, her two parents, and the things that occurred were such as this: I was I stood in the kitchen with a number of Bridgeport policemen and firemen, and we saw a 300 pound refrigerator pick itself up, turn itself around, put itself back down.
+Yeah. Well, certainly there was the weeping Indian ghost, 1972, the case of the disturbed grave, 1973, but probably the one that really gave me a baptism by fire was in 1974 when I was working with Ed and Lorraine Warren, and it was the Bridgeport, Connecticut poltergeist outbreak. Now, if anybody is of our vintage, they may remember that all over the news there was headlines all over the world, and it was Bridgeport, Connecticut, and there was a little girl involved, her two parents, and the things that occurred were such as this: I was I stood in the kitchen with a number of Bridgeport policemen and firemen, and we saw a 300-pound refrigerator pick itself up, turn itself around, put itself back down.
 
 [00:56:40] Art Bell:  
 Oh my God!

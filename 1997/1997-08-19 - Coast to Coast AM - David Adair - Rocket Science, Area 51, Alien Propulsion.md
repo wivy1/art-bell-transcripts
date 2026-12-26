@@ -2714,7 +2714,7 @@ Yeah, not
 Not on that video. It doesn't.
 
 [03:22:20] David Adair:  
-Oh, it's not ice particles. Doesn't even look anything there. No, I know. I'm never seen ice particles too. 90 degree corners.
+Oh, it's not ice particles. Doesn't even look anything there. No, I know. I'm never seen ice particles too. 90-degree corners.
 
 [03:22:26] Caller 18 (Frank):  
 By the way, I've got another question too. On the engine you saw, Area 51. Did you notice there was any fiber optic particles or strands or anything with fiber optics?

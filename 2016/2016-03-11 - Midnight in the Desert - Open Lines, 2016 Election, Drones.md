@@ -523,7 +523,7 @@ Hello. But I guess I'll stick with the mundane. I have a question because I know
 No, that wait a minute, wait a minute, wait a minute. That's not fair. I'm not a huge Trump supporter. I'm excited by what's going on. I haven't decided if I'm a huge Trump supporter, but go ahead.
 
 [00:52:29] Caller 8 (Heather):  
-Well, I mean, how do you feel about him like kicking protesters out in like nine degree weather and saying to take their coat before they kick them out?
+Well, I mean, how do you feel about him like kicking protesters out in like nine-degree weather and saying to take their coat before they kick them out?
 
 [00:52:42] Art Bell:  
 Well, it's not as bad as water. It's not as bad as waterboarding.
@@ -607,7 +607,7 @@ Yeah. Okay.
 All right.
 
 [00:55:17] Caller 8 (Heather):  
-Yeah, but you're not supposed to like kick him out and take the clothes in like nine degree weather.
+Yeah, but you're not supposed to like kick him out and take the clothes in like nine-degree weather.
 
 [00:55:24] Art Bell:  
 I- Like I said. I mean, they really should have taken the shirt too.

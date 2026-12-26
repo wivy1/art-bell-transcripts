@@ -2021,7 +2021,7 @@ Well, then I think the word secret works.
 He's claiming that they're just cleaning the chambers up above.
 
 [02:37:00] Art Bell:  
-Of 8 pound rocks.
+Of 8-pound rocks.
 
 [02:37:02] Larry Hunter:  
 Exactly, of which was supposed to have been done seven years ago.

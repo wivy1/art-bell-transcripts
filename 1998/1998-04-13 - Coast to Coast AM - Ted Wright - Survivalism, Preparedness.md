@@ -2126,7 +2126,7 @@ And I hear you had a lot of people call in, and I've stored water up to two year
 Right.
 
 [02:20:22] Caller 20:  
-They come in 50 gallon size and smaller.
+They come in 50-gallon size and smaller.
 
 [02:20:25] Art Bell:  
 Right.

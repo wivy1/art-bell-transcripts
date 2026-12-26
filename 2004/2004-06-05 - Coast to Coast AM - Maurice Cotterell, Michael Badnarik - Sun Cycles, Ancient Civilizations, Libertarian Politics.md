@@ -587,7 +587,7 @@ It seems I can answer. It's not a problem biologically. From the moment electric
 But when?
 
 [01:22:25] Maurice Cotterell:  
-And what happens is it grows. Then on a daily basis and hourly basis, and it reaches a certain voltage, a threshold voltage, let's say, 10 millivolts. After eight or nine months, and after it reaches that 10 volts, it attracts down a 10 volt soul from God. So as the voltage reaches minus 10 volts in the fetus in the womb, it rips off 10 microvolts of positive voltage from God. So we get a bubble of energy attaching to the soul, plus 10 microvolts attaches to minus 10 microvolts. So the voltage is zero; it cancels out. But then we become a human being, half God, half devil, and this is why we are always arguing in our own minds, intellectually, as to what is right and what is wrong. The body wants to do one thing, but the soul wants to do something else.
+And what happens is it grows. Then on a daily basis and hourly basis, and it reaches a certain voltage, a threshold voltage, let's say, 10 millivolts. After eight or nine months, and after it reaches that 10 volts, it attracts down a 10-volt soul from God. So as the voltage reaches minus 10 volts in the fetus in the womb, it rips off 10 microvolts of positive voltage from God. So we get a bubble of energy attaching to the soul, plus 10 microvolts attaches to minus 10 microvolts. So the voltage is zero; it cancels out. But then we become a human being, half God, half devil, and this is why we are always arguing in our own minds, intellectually, as to what is right and what is wrong. The body wants to do one thing, but the soul wants to do something else.
 
 [01:23:17] Art Bell:  
 Oh, that's fascinating! Fascinating. Now, yes,

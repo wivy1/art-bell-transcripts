@@ -824,7 +824,7 @@ Hey, how are you doing? This is Jeremy. I'm in Gresham, Oregon.
 Yes, sir.
 
 [01:49:07] Caller 11 (Jeremy):  
-Yes, thanks for all the years there, Art. I appreciate it, and I don't mean to sound irritable or to be rude, but I would like to know from your guest, Micheal Sunanda, if it's kind of a two part question: if global warming, you know, one way or the other, if it's affected him personally and his family, and if he sees a serious solution to this problem and all this stuff here. Thanks.
+Yes, thanks for all the years there, Art. I appreciate it, and I don't mean to sound irritable or to be rude, but I would like to know from your guest, Micheal Sunanda, if it's kind of a two-part question: if global warming, you know, one way or the other, if it's affected him personally and his family, and if he sees a serious solution to this problem and all this stuff here. Thanks.
 
 [01:49:26] Art Bell:  
 All right, Michael, has it affected you personally, and do you see any solution?

@@ -1706,7 +1706,7 @@ Yeah, I had a question for Mr. Moller. The videos on his site of his test flight
 Well, it is vectored and they turn. It's a combination, and there's a number of reasons we added the partial rotation. One was that we found that when the vehicles were horizontal near the ground, it tended to suck up a lot of debris, and so we found that the safest thing to do is rotate them partially, but they still the flow is still deflected in the exit by a series of vanes that are part of our patent.
 
 [02:40:23] Art Bell:  
-But you start out at a fixed 45 degree angle, and then as you go forward,
+But you start out at a fixed 45-degree angle, and then as you go forward,
 
 [02:40:27] Paul Moller:  
 First the vanes go back to horizontal, and then the- sorry, then the nacelles go back to horizontal. That's the lifting pods and then the vanes themselves go back to horizontal, and then you end up in the previous configuration. But it's very observant of you to point that out that that is a change. It is a change. There's a number of other reasons, but I gave you the simple one that it really helped prevent debris being sucked into the engine as it approaches the ground.

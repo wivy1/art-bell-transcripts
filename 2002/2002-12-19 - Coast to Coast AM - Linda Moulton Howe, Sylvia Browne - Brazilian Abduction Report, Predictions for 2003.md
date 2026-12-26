@@ -863,7 +863,7 @@ Deadly sure. Yeah. So many times with psychic predictions, there's always a qual
 No, I don't. I don't deal in that. I, you know, if I get on a road and I get on a, let's say a, you know, a streak. I. No one can defer me. I'm just like a bulldog.
 
 [01:16:13] Art Bell:  
-Yeah, you're on a four lane highway here. You're racing down the road. This is a big one, and so you're.
+Yeah, you're on a four-lane highway here. You're racing down the road. This is a big one, and so you're.
 
 [01:16:18] Sylvia Browne:  
 No, I won't be deterred. You know, people can say, "Well, can you modify? Can you?" No, I won't. The same thing if I'm doing a reading for somebody. If I'm convinced that they have a hot gallbladder, I'm not going to back up. I don't care if they say they don't have pain. I'm going to still nag them until I'm half nuts or they are.

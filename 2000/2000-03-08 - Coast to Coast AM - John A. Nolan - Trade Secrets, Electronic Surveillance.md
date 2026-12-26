@@ -272,7 +272,7 @@ Well, you're right, but what I want is some sort of an attempt at an explanation
 Okay, how's that? How's that for a bottom line?
 
 [00:30:51] Caller 4 (TJ):  
-Well, I couldn't disagree with you. I mean, the weather around here has been strange to say the least. You know, we had 80 degree weather two days ago, breaking records all over the state.
+Well, I couldn't disagree with you. I mean, the weather around here has been strange to say the least. You know, we had 80-degree weather two days ago, breaking records all over the state.
 
 [00:31:00] Art Bell:  
 Yeah.

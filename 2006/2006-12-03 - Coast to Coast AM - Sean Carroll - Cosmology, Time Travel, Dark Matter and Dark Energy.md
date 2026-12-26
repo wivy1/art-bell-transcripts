@@ -339,7 +339,7 @@ Well, we what is certainly there, and certainly elsewhere in the universe, in ot
 So gravity, that which keeps our feet on the ground and so forth and so on, is mass.
 
 [00:52:21] Sean Carroll:  
-Gravity is created by mass. What gravity is is the curvature of spacetime. So that's why gravity comes involved when you want to make a time machine, because gravity is a manifestation of the fact that space and time are not like Euclid thought they were, with triangles having 180 degree angles inside, et cetera, et cetera, everything you learned in high school. But mass and other forms of energy actually warp space and time into each other.
+Gravity is created by mass. What gravity is is the curvature of spacetime. So that's why gravity comes involved when you want to make a time machine, because gravity is a manifestation of the fact that space and time are not like Euclid thought they were, with triangles having 180-degree angles inside, et cetera, et cetera, everything you learned in high school. But mass and other forms of energy actually warp space and time into each other.
 
 [00:52:47] Art Bell:  
 So the Earth warps space and time.

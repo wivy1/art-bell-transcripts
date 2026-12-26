@@ -956,7 +956,7 @@ Oh, you're not.
 What What is the IC-229A?
 
 [01:10:07] Caller 11:  
-25 watt VHF transceiver.
+25-watt VHF transceiver.
 
 [01:10:10] Art Bell:  
 Oh, two meters. Two meters.
@@ -2823,7 +2823,7 @@ Art Bell in the Kingdom of Nye, toll free at 1-800-618-8255, 1-800-618-TALK. Fir
 [02:26:54] Art Bell:  
 It certainly is, and I'll tell you what I'm going to do. I'm going to give a good half hour of nothing but calls on our toll-free line to people listening to KPNW in Eugene, Oregon, celebrating their reacquisition of the show. And indeed, the show went early. They began it at 11 o'clock. Then it was ending at two, and they were doing rush replays. And now they've extended it to five.
 
-And so, in celebration of that apparent obvious fact, if you're in Eugene, Oregon, well, that's not true. There are 50,000 watt radio stations. So, actually, let's hold it open for anybody listening to KPNW at 1-800-618-8255. a half hour of purity celebration of KPNW, unilaterally extending the hours of the program, 1-800-618-8255,
+And so, in celebration of that apparent obvious fact, if you're in Eugene, Oregon, well, that's not true. There are 50,000-watt radio stations. So, actually, let's hold it open for anybody listening to KPNW at 1-800-618-8255. a half hour of purity celebration of KPNW, unilaterally extending the hours of the program, 1-800-618-8255,
 
 and next hour I will do another one on one on the issue of the assault rifles. How does that sound, folks?
 

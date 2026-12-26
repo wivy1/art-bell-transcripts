@@ -1280,7 +1280,7 @@ The industry itself is deadly, and the way because I mean you know these aren't 
 Well, for that, according to you, we're going to need the Great Recession.
 
 [01:41:38] Gerald Celente:  
-Well, and again, that's what I'm doing myself. And this band that I'm putting together, this ten piece band, I'm using all young talent. You know, I'm using kids. You know, between the ages of kid. You know, when you get in your mid fifties, I get kids in their twenties.
+Well, and again, that's what I'm doing myself. And this band that I'm putting together, this ten-piece band, I'm using all young talent. You know, I'm using kids. You know, between the ages of kid. You know, when you get in your mid fifties, I get kids in their twenties.
 
 [01:41:52] Art Bell:  
 Well, as I said, if all this turns music around, maybe it'd be almost worth it.

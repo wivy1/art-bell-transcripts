@@ -29,7 +29,7 @@ All over the place. I mean, I just got slammed, absolutely slammed.
 Yeah, New York and Iowa, too. It just goes on and on and on.
 
 [00:03:04] Art Bell:  
-I know. So once again, I'm not sure what we've done. You've got to allow for the fact that we sent people out if they were able to look at the skies, even in five degree weather in some cases. But they saw UFOs by the gazillions. Now something worked. Something happened, and I'm sure. I guess it's not a surprise to you, right?
+I know. So once again, I'm not sure what we've done. You've got to allow for the fact that we sent people out if they were able to look at the skies, even in five-degree weather in some cases. But they saw UFOs by the gazillions. Now something worked. Something happened, and I'm sure. I guess it's not a surprise to you, right?
 
 [00:03:29] James Gilliland:  
 No, it wasn't actually.

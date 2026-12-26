@@ -182,7 +182,7 @@ Because this thing is like it takes up normally like 75 megabytes, of you know i
 Of course, yes.
 
 [00:28:27] Carl Lynch:  
-So you know then you're looking at a one megabyte file.
+So you know then you're looking at a one-megabyte file.
 
 [00:28:30] Art Bell:  
 So it's quite compressed.

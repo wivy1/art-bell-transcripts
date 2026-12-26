@@ -2605,7 +2605,7 @@ Good luck. First-time caller line, you're on the air with Father Malachi Martin.
 I'd like to know if I could talk to just leave Father Malachi my number to call me, toll-free, off the air.
 
 [02:15:46] Art Bell:  
-No, I have no way of doing that, sir. I'm here all by myself, and there is no producer to sit here and take a number. I just a one man band show here, so I can't do that. But you can write to the father.
+No, I have no way of doing that, sir. I'm here all by myself, and there is no producer to sit here and take a number. I just a one-man band show here, so I can't do that. But you can write to the father.
 
 [02:15:58] Caller 14:  
 Yeah.

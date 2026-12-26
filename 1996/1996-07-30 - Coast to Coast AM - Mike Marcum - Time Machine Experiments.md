@@ -77,7 +77,7 @@ Yeah.
 Through this little machine, you had. How big was the little one that you built?
 
 [00:06:52] Mike Marcum:  
-Well, it was a 20,000 volt spark at about 100 milliamps. So. That's the. That's like the transformer itself was stuck in a 5 gallon bucket of oil. So.
+Well, it was a 20,000-volt spark at about 100 milliamps. So. That's the. That's like the transformer itself was stuck in a 5-gallon bucket of oil. So.
 
 [00:07:03] Art Bell:  
 Oh, I see.
@@ -1246,7 +1246,7 @@ Yes.
 All right. I have as my guest, Madman Marcum, Mike Marcum, actually, who began by building a simple Jacob's ladder controlled by a laser, which, if I recall correctly, he took out of a laser disc machine. He threw a screw through it. It disappeared. Then he moved on up, borrowed, stole, actually, transformers from the power company got arrested just short of his gigantic experiment. Now there have been many developments, and he has done the most incredible job. He's got a garage now, a laboratory, where he has built what he believes to be a time machine, and it's big. I mean, the scale of this thing is massive, and we'll catch up on that in a second. Then we'll launch into the phones and let you talk to him while he's still here in this time frame. Honor it.
 
 [00:44:03] Art Bell:  
-All right, back now to Madman Marcum. Madman, because there is an audience that joins us at midnight, just if you would, you've now got it's out of your apartment. You're not using the power company power anymore, you are using this giant generator. You've got 15 kilowatt generator with a 440 output. You've got a whole series of gigantic transformers. How big again, please?
+All right, back now to Madman Marcum. Madman, because there is an audience that joins us at midnight, just if you would, you've now got it's out of your apartment. You're not using the power company power anymore, you are using this giant generator. You've got 15-kilowatt generator with a 440 output. You've got a whole series of gigantic transformers. How big again, please?
 
 [00:44:26] Mike Marcum:  
 They change 440 to 500,000 each.

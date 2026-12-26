@@ -1877,7 +1877,7 @@ Hi, thanks for taking my call.
 Sure.
 
 [02:33:14] Caller 32 (Dean):  
-I kind of have a two part question. Actually, is this something that's going to basically spread from bird to bird, and then an individual person will catch it from a bird, or is it going to break out into the human population, and then we'll catch it from each other?
+I kind of have a two-part question. Actually, is this something that's going to basically spread from bird to bird, and then an individual person will catch it from a bird, or is it going to break out into the human population, and then we'll catch it from each other?
 
 [02:33:30] Gary C. Ridenour:  
 That's a good question. The most of our cases right now is people have come in contact with a sick bird, and then have you know got the virus and died. In fact, most of them have died. Problem is going to be is that somebody may come in contact with the bird with the mutation of that'll go human to human, and that person will, you know, walk away from that bird and get sick, and then it'll start spreading to other humans, and away it goes.

@@ -2476,7 +2476,7 @@ There's a 1-pound weight at the bottom of it.
 One pound weight.
 
 [02:49:56] Mel Waters:  
-One pound weight. It's a triangular one pound weight.
+One-pound weight. It's a triangular one-pound weight.
 
 [02:50:00] Art Bell:  
 Okay.

@@ -164,7 +164,7 @@ Right? But I'm going to do it on your show for the first time because of who you
 Right.
 
 [00:14:39] James Collier:  
-And what happens is you open the back of those machines in the morning, and the precinct workers read the numbers off the back. There's a three digit counter for each candidate, up to 999 votes, because only a thousand votes per precinct in America is the rule, basically.
+And what happens is you open the back of those machines in the morning, and the precinct workers read the numbers off the back. There's a three-digit counter for each candidate, up to 999 votes, because only a thousand votes per precinct in America is the rule, basically.
 
 [00:14:54] Art Bell:  
 Gotcha.

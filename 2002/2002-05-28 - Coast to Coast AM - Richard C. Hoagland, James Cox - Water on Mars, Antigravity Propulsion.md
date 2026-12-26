@@ -1025,7 +1025,7 @@ Well, at least I'm glad that it's not 55, James.
 They would have trouble ticketing me because they would be on the ground.
 
 [00:50:02] Art Bell:  
-So speedy could you could probably get away with speedy. Well, a person almost has to believe if what you're telling us is true. I mean, you said you reduced 150 pound weight by 60 pounds,
+So speedy could you could probably get away with speedy. Well, a person almost has to believe if what you're telling us is true. I mean, you said you reduced 150-pound weight by 60 pounds,
 
 [00:50:15] James Cox:  
 Almost 50%,
@@ -2609,7 +2609,7 @@ Well, thank you very much. At least there's one person out there.
 Oh no. Well, there's actually three now.
 
 [02:09:39] Caller 3:  
-There's many more. They just can't all get through. One thing about your idea is, have you thought maybe a 360 degree design, a spherical design, yeah, rather than just two spinning, you know, side by side or whatever, rather make it like a tetrahedron?
+There's many more. They just can't all get through. One thing about your idea is, have you thought maybe a 360-degree design, a spherical design, yeah, rather than just two spinning, you know, side by side or whatever, rather make it like a tetrahedron?
 
 [02:10:05] James Cox:  
 Yeah, which would fit nicely into a flying saucer.

@@ -1205,7 +1205,7 @@ Yeah, that
 Is a highway.
 
 [01:37:41] Neal Sibley:  
-Well, you know, there's a small highway. I mean, it's a little two lane road, but but truckers at night
+Well, you know, there's a small highway. I mean, it's a little two-lane road, but but truckers at night
 
 [01:37:46] Art Bell:  
 See these lights.

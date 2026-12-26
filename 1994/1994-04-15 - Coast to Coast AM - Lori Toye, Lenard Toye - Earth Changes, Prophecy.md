@@ -1853,7 +1853,7 @@ It is a good question, and and let's listen, Lori. What will happen when the pol
 [01:52:34] Lori Toye:  
 Yeah, John. That's a great question because that's an important part of the prophecy. In the prophecies, it was stated that there would be three polar shifts and that they would occur only a few years apart.
 
-Excess water at the equator causes an imbalance in the rotation of the planet, and as the rising oceans cover land, this unbalanced weight causes other lands to sink. They say that the proportion of the land to ocean water starts the shifting of these poles, which move at the North Pole in a 90 degree angle, and the final shift shows the northern pole's resting place in the waters near the south end of Baffin Island, and that's in Canada, and it's about 2,600 kilometers north of New York City.
+Excess water at the equator causes an imbalance in the rotation of the planet, and as the rising oceans cover land, this unbalanced weight causes other lands to sink. They say that the proportion of the land to ocean water starts the shifting of these poles, which move at the North Pole in a 90-degree angle, and the final shift shows the northern pole's resting place in the waters near the south end of Baffin Island, and that's in Canada, and it's about 2,600 kilometers north of New York City.
 
 They also said that those shifts of the poles would correlate major earth changes that would happen at the same time.
 

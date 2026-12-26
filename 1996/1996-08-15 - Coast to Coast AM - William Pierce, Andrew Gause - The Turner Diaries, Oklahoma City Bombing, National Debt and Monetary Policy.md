@@ -1460,10 +1460,10 @@ What I don't know.
 American Eagles, they're called.
 
 [02:09:21] Caller 1:  
-Yes. Yeah, and you can do that with I understand with gold coin one ounce coins or with the silver coin, or for bullion I guess too.
+Yes. Yeah, and you can do that with I understand with gold coin one-ounce coins or with the silver coin, or for bullion I guess too.
 
 [02:09:28] Andrew Gause:  
-Yeah, you can do it with silver eagles, one ounce eagles, and gold eagles. Those are the two acceptable vehicles in the IRA.
+Yeah, you can do it with silver eagles, one-ounce eagles, and gold eagles. Those are the two acceptable vehicles in the IRA.
 
 [02:09:34] Caller 1:  
 Does that make sense to you?

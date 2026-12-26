@@ -1217,7 +1217,7 @@ No, I told I basically told them what it was. I said we're going to be walking t
 Gotcha.
 
 [01:39:50] Ellen Crystall:  
-I mean, in 10 degree weather, we were out crunching on snow, chasing after these things.
+I mean, in 10-degree weather, we were out crunching on snow, chasing after these things.
 
 [01:39:55] Art Bell:  
 That's devotion.

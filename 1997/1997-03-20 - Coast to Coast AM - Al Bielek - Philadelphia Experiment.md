@@ -658,7 +658,7 @@ Actually, it took almost a year. The Eldridge was unlike what the Navy's officia
 Wow.
 
 [00:46:24] Al Bielek:  
-Very large electric drive motor, a 750 horsepower. Gearboxes, a 8 megawatt diesel-electric power generator. The ship's power was totally inadequate for handling the requirements for the system, at least at that point. So they had their own separate power system, and all this had to be put in the hold. And then, of course, there was some other heavy equipment, and that was in there. They finally took it out of dry dock, took the ship under its own power to the Philadelphia Navy Yard, to the back section where they outfitted the rest of the electronics, the special antenna, the four strange conically shaped coils which Tesla designed to put on the deck for the rotating magnetic field.
+Very large electric drive motor, a 750 horsepower. Gearboxes, a 8-megawatt diesel-electric power generator. The ship's power was totally inadequate for handling the requirements for the system, at least at that point. So they had their own separate power system, and all this had to be put in the hold. And then, of course, there was some other heavy equipment, and that was in there. They finally took it out of dry dock, took the ship under its own power to the Philadelphia Navy Yard, to the back section where they outfitted the rest of the electronics, the special antenna, the four strange conically shaped coils which Tesla designed to put on the deck for the rotating magnetic field.
 
 [00:47:04] Art Bell:  
 Four Tesla coils.
@@ -1000,7 +1000,7 @@ There wasn't really much we could do because there was no basic change you could
 Well, at this point, the Navy is saying they don't care about optical invisibility. So presumably, to not have optical invisibility and yet still have radar invisibility, you would imagine some sort of significant technical modification would have been attempted.
 
 [01:11:25] Al Bielek:  
-The only thing they did was to reduce somewhat the angle of advance or the angle of phase shift in the time field. Now this gets into very complex math, but basically we were shifting the time field phase-wise. In the first test, about 60 degrees, which gave us optical invisibility, but the ship was still physically here in our domain. You relax it slightly, you can see the ship through a very strange haze, but it is still radar invisible at about a 45 degree phase shift.
+The only thing they did was to reduce somewhat the angle of advance or the angle of phase shift in the time field. Now this gets into very complex math, but basically we were shifting the time field phase-wise. In the first test, about 60 degrees, which gave us optical invisibility, but the ship was still physically here in our domain. You relax it slightly, you can see the ship through a very strange haze, but it is still radar invisible at about a 45-degree phase shift.
 
 [01:11:58] Art Bell:  
 So in other words, radar invisibility would occur with this field prior to optical invisibility. Correct. I've got you. I've got you. All right. So 12 August comes. Now you've got the Eldridge with how many people aboard?

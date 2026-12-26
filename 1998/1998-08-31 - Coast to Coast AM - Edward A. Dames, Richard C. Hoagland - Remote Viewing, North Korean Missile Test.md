@@ -251,7 +251,7 @@ That say what?
 All right. They say that today's Korean missile test was not a test, but in fact it was a failed attempt to take out a Japanese nuclear reactor, and for some reason the shot two shots, not one missile, but two failed.
 
 [00:18:52] Art Bell:  
-It was two missiles. Now at first I heard it was a single stage missile. They reported that came down in between Korea and Japan. Then the latter reports that no, it was a two stage missile. On stage one went in between Korea and Japan, and stage two went over Japanese airspace and into the drink.
+It was two missiles. Now at first I heard it was a single stage missile. They reported that came down in between Korea and Japan. Then the latter reports that no, it was a two-stage missile. On stage one went in between Korea and Japan, and stage two went over Japanese airspace and into the drink.
 
 [00:19:14] Richard C. Hoagland:  
 Well, I mean, look, if you haven't declared war against Japan, does it make any sense that you're going to fire a missile that you know is going to go over? I mean, your Cuba, Florida analogy was very appropriate.
@@ -395,10 +395,10 @@ Yeah, I don't disagree with that. I think that the powers that be, whether they 
 Well, they told him some things. They told him they provided him information that enough to give him what he wants. But there are long term projects in this government that span many different presidencies and they continue. And those kinds of projects are usually pretty close hold, even you know even in this country's military.
 
 [00:27:31] Art Bell:  
-So you believe then that what Korea did earlier was indeed a two stage test.
+So you believe then that what Korea did earlier was indeed a two-stage test.
 
 [00:27:40] Ed Dames:  
-Yes, I believe it was a two stage test, and I make no sense out of the idea that Richard had that it was targeted against a reactor. Okay. They could not have hit a reactor. They don't have that kind of accuracy. What they're trying for now is just to get their systems to work.
+Yes, I believe it was a two-stage test, and I make no sense out of the idea that Richard had that it was targeted against a reactor. Okay. They could not have hit a reactor. They don't have that kind of accuracy. What they're trying for now is just to get their systems to work.
 
 [00:27:56] Art Bell:  
 No, but you've got to admit, it's just a ballistic missile is just something that goes up in an arc and comes back down. That is the meaning of the word ballistic.

@@ -713,7 +713,7 @@ Well, Extraterrestrial Highway, easy to find. Little A'Le'Inn. You get on the Ex
 Right.
 
 [01:21:07] Roger Leir:  
-So we didn't have a four wheel drive, but we took the car and we drove as far as we could down this road. And this I did video. And we came across the weirdest set of telephone poles that I've ever seen. They were all high tension lines, and on the bottom set of wires were you know the look like telephone lines. But as we got closer to the edge of this mountain, about every third pole, one of these telephone or communications lines went down the pole and into the ground.
+So we didn't have a four-wheel drive, but we took the car and we drove as far as we could down this road. And this I did video. And we came across the weirdest set of telephone poles that I've ever seen. They were all high tension lines, and on the bottom set of wires were you know the look like telephone lines. But as we got closer to the edge of this mountain, about every third pole, one of these telephone or communications lines went down the pole and into the ground.
 
 [01:21:44] Art Bell:  
 Isn't that odd?

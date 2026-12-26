@@ -1847,7 +1847,7 @@ I would agree with that 100%.
 Oh, you would? All right. You had a follow up question, sir?
 
 [02:45:44] Caller 7 (Mike):  
-Yes. With respect, well, first of all, to the pyramids, I understand that there are three of them around the world at 120 degree increments, and that they are directly placed over our grid lines.
+Yes. With respect, well, first of all, to the pyramids, I understand that there are three of them around the world at 120-degree increments, and that they are directly placed over our grid lines.
 
 [02:46:01] Art Bell:  
 Right. And we're kind of in a hurry here. We don't have a lot of time.

@@ -1240,7 +1240,7 @@ A wishing machine.
 Wishing?
 
 [01:01:04] Caller 6:  
-Yes. It uses the device. He says that it was, I guess, originally built back in the '40s, and he said it uses a audio amplifier, a couple of copper plates, an antenna, a six volt battery, and you know a couple other little simple things like that.
+Yes. It uses the device. He says that it was, I guess, originally built back in the '40s, and he said it uses a audio amplifier, a couple of copper plates, an antenna, a six-volt battery, and you know a couple other little simple things like that.
 
 And he said that you would use a picture, and you would put it in between the two copper plates.
 

@@ -1643,7 +1643,7 @@ Yeah, I mean probably. I'm out. You know, ever since the ever since September 11
 Don't throw it in the towel.
 
 [01:59:39] Brian Walker:  
-Don't throw in the towel. This is important. This is what people need to see. I mean, I literally have had emails that have moved me to tears. I had a one line email that said, "You rocket guy, I just wanted to let you know that your project has brought one father and son closer together." And I have no idea if that was the father, if that was the son. I you know, I've had people tell me that they were on the verge of giving up, and when they'd heard about how many times I failed, because you know, between the ages of 20 and 35, I went off to do my- I built a two-man submarine in Fiji, and my goal was to put these in resorts where people would rent them and, you know, cruise around underwater to see everything. And I went out.
+Don't throw in the towel. This is important. This is what people need to see. I mean, I literally have had emails that have moved me to tears. I had a one-line email that said, "You rocket guy, I just wanted to let you know that your project has brought one father and son closer together." And I have no idea if that was the father, if that was the son. I you know, I've had people tell me that they were on the verge of giving up, and when they'd heard about how many times I failed, because you know, between the ages of 20 and 35, I went off to do my- I built a two-man submarine in Fiji, and my goal was to put these in resorts where people would rent them and, you know, cruise around underwater to see everything. And I went out.
 
 [02:00:17] Art Bell:  
 Pretty good idea, actually.

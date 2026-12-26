@@ -743,7 +743,7 @@ That's for real.
 That's real. That's always been that way since very first days, they built Mercury.
 
 [00:54:01] Art Bell:  
-Wow, I have no idea. All right, you began. You know, I keep reading this in your bio here. At the age of 17, you built a half ton rocket.
+Wow, I have no idea. All right, you began. You know, I keep reading this in your bio here. At the age of 17, you built a half-ton rocket.
 
 [00:54:17] David Adair:  
 Right,
@@ -986,7 +986,7 @@ Yeah, it was. It was pretty bad. What happened was while I was out in this huge 
 Is going to happen, yeah.
 
 [01:06:07] David Adair:  
-Right. If I run out there they all turn and run. So they knew whether walk or run depending on what's going on. So they got used to me and they got used to rockets roaring out of there and they did make a lot of noise. But what one this one day I was having a really difficult time. This was a two stage liquid fuel rocket. Anytime you start dealing with multi stage and cryogenic rocket engines, it is a difficult and complex thing to do. So I've got a two stage rocket and the first stage ignited and it's coming out of the silo just fine. It gets up even with the event horizon, the opening of the
+Right. If I run out there they all turn and run. So they knew whether walk or run depending on what's going on. So they got used to me and they got used to rockets roaring out of there and they did make a lot of noise. But what one this one day I was having a really difficult time. This was a two-stage liquid fuel rocket. Anytime you start dealing with multi stage and cryogenic rocket engines, it is a difficult and complex thing to do. So I've got a two-stage rocket and the first stage ignited and it's coming out of the silo just fine. It gets up even with the event horizon, the opening of the
 
 [01:06:49] Art Bell:  
 Event horizon. Yes.

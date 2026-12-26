@@ -1488,7 +1488,7 @@ In other words, Holly's saying that the chlorinated water will has a better shel
 Right. I'm glad. I'm glad I found that out.
 
 [02:17:25] Holly Deyo:  
-It doesn't cost you anything. Right. Take a two liter pop bottle.
+It doesn't cost you anything. Right. Take a two-liter pop bottle.
 
 [02:17:29] Caller 2 (Jessica):  
 I've already done all that.

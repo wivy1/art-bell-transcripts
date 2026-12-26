@@ -92,7 +92,7 @@ Well, you know, in one way you want to really laugh incredibly hard. In another 
 Did the press do its job at that press conference? I mean, they did ask about the six-year gap between the beginning of the experiments with the dummies and the experimental aircraft and the balloon trains and all the rest of it, beginning in 1953 through 1969. They asked this colonel, "How can you explain this six-year minimum difference?" And the colonel said his answer was time compression, that people forget dates and events, and they did come back and say, but six years, Colonel, and he just sort of looked perplexed, paused, and said, Well, I really don't have an answer.
 
 [00:18:59] Jaime Shandera:  
-Yeah, it's a shame somebody didn't ask him about dummy compression because you know with a number of bodies found together we only saw single dummies being dropped in individual parachutes. There's also a major discrepancy pointed out by the Time magazine article when the retired Colonel Weaver, and Weaver is an interesting name because Weaver is the one who gave birth to that six pound baby a couple of years ago. The report on the Mogul balloons, you know that six pound book of-
+Yeah, it's a shame somebody didn't ask him about dummy compression because you know with a number of bodies found together we only saw single dummies being dropped in individual parachutes. There's also a major discrepancy pointed out by the Time magazine article when the retired Colonel Weaver, and Weaver is an interesting name because Weaver is the one who gave birth to that six-pound baby a couple of years ago. The report on the Mogul balloons, you know that six-pound book of-
 
 [00:19:28] Art Bell:  
 Yes.
@@ -887,7 +887,7 @@ That is the moment the cover up began. Now, the question comes down in why? Why 
 Of course, and only that or something of that magnitude could account for that kind of curtain coming down. Not the fact I'm beginning to feed the Air Force story because the balloon trains were not around in 1947.
 
 [01:48:54] Jaime Shandera:  
-Well, actually they were around, and that's what the that six pound paper was saying earlier that the balloon trains were around in 47. But the later press conference was trying to answer this all this business about bodies and burned victims and all of that kind of thing.
+Well, actually they were around, and that's what the that six-pound paper was saying earlier that the balloon trains were around in 47. But the later press conference was trying to answer this all this business about bodies and burned victims and all of that kind of thing.
 
 [01:49:10] Art Bell:  
 Doctor Johnson, were you at that time hearing any stories that early about bodies, about craft, all the rest of it?

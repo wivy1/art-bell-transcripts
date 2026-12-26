@@ -1865,7 +1865,7 @@ That's great. And may I ask a question about video, Wayne?
 Sure.
 
 [02:02:29] Caller 9 (Wayne):  
-You had mentioned earlier about a hard disk recording in video, and I do a lot of producing in different DV formats. I know with MPEG-2 now, Sony has just introduced a 650 megabyte MPEG-2 recorder. Are they going to be coming out with anything soon that would record directly to DVD or something about larger capacity format? Do you know of?
+You had mentioned earlier about a hard disk recording in video, and I do a lot of producing in different DV formats. I know with MPEG-2 now, Sony has just introduced a 650-megabyte MPEG-2 recorder. Are they going to be coming out with anything soon that would record directly to DVD or something about larger capacity format? Do you know of?
 
 [02:02:50] Wayne Green:  
 You can bet on it. Of course, these things are developing very rapidly, and as I mentioned earlier, and Art is familiar with this, they've now developed a system of making discs about one inch in diameter, about the size of a, you know, a nickel. Well, how much does that hold? About 13 hours of television.

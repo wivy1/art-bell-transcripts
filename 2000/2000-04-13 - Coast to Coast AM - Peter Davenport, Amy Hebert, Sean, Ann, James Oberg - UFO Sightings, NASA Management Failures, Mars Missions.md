@@ -1121,7 +1121,7 @@ And they don't. Nobody reads the code.
 Nobody. Argued a point that was a software error that crashed. Probably crashed the Mars probe. We can get back to that because that's exactly what it was. It was a programming error that most likely did lead to the crash on Mars.
 
 [01:24:12] Caller 1 (Philip):  
-And that's sad because I've done red team reviews on code, you know, hardware and software code, and many times the code is you know like in a seven bit unique language. You know, they're very odd systems. It's not like everybody's using C++, and these are very tough to review. And people don't do the work, and people get far more bonus points by making sure that their simulation has great graphics, great presentation. You know, all the fluff, and there's no number crunching behind it that really is showing what the models are really doing.
+And that's sad because I've done red team reviews on code, you know, hardware and software code, and many times the code is you know like in a seven-bit unique language. You know, they're very odd systems. It's not like everybody's using C++, and these are very tough to review. And people don't do the work, and people get far more bonus points by making sure that their simulation has great graphics, great presentation. You know, all the fluff, and there's no number crunching behind it that really is showing what the models are really doing.
 
 [01:24:52] James Oberg:  
 In our job, Philip, nature won't let you get away with that. There's a famous bumper sticker we all should be wearing on our cars. It says that God forgives and that man forgives, nature never.

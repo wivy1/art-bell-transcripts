@@ -152,7 +152,7 @@ But I'd like to disagree with you on the Iraq war and weapons of mass destructio
 All right. Great. Turn your radio off, and then you're welcome to proceed to disagree with me. All right. So, in what way do you disagree with me on the Iraq war?
 
 [00:19:17] Caller 2 (Bob):  
-Well, I'm not going to give the site address, but the UN has a website, and they have 206 page letter that was dated January 29th, in 1999, Saddam had to list all the weapons of mass destruction he had. He had something like 13,000 tons. That's tons. Mustard gas, sarin gas, all these terrible things. I can't even pronounce half of them. They're so long.
+Well, I'm not going to give the site address, but the UN has a website, and they have 206-page letter that was dated January 29th, in 1999, Saddam had to list all the weapons of mass destruction he had. He had something like 13,000 tons. That's tons. Mustard gas, sarin gas, all these terrible things. I can't even pronounce half of them. They're so long.
 
 [00:19:45] Art Bell:  
 Yes.

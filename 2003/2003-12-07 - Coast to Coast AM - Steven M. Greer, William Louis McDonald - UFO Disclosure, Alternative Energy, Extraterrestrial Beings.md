@@ -233,7 +233,7 @@ It could if they don't handle it right. And this is the other point. If there co
 Time is very short. Why couldn't he do it?
 
 [00:42:01] Steven M. Greer:  
-He said they won't let me. And I said, and I just said, well, who are they? Of course. He says, well, you know who they are. And he smiled. And I said, yes, of course I know who they are. But the fact is, is that you know, the public is going. We're going to have to relentlessly continue to do this. And there's some good news here. I've just been invited to do a 5,000 word guest article for one of the world's most prestigious foreign affairs journals.
+He said they won't let me. And I said, and I just said, well, who are they? Of course. He says, well, you know who they are. And he smiled. And I said, yes, of course I know who they are. But the fact is, is that you know, the public is going. We're going to have to relentlessly continue to do this. And there's some good news here. I've just been invited to do a 5,000-word guest article for one of the world's most prestigious foreign affairs journals.
 
 [00:42:24] Art Bell:  
 All right. That. But you know what? We're going to have to end the interview on good news.

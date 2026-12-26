@@ -1635,7 +1635,7 @@ And about your last rock thrower, I think in 2,000 years there'll probably be tw
 Four lanes now.
 
 [02:36:13] Caller 8 (Dave):  
-Yeah, I understand. It's you know back then it was two lane mountain road with no you know halfway desert halfway through the.
+Yeah, I understand. It's you know back then it was two-lane mountain road with no you know halfway desert halfway through the.
 
 [02:36:19] Art Bell:  
 There were a lot of crosses on the road. Yeah, a lot of people died on that road.

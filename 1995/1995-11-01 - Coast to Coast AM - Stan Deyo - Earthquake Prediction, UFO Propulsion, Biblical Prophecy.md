@@ -2820,7 +2820,7 @@ Now that's down close to you. Can I ask you, Stan? I had a report that the typho
 It could be. I'd have to check the links on that. On my web page, I do have a link that goes into the whole American tornado and earthquake and hurricane watch, and you can actually plug in and get the track and velocity of it as every report comes in, plus some of the satellite photos of it.
 
 [02:39:16] Art Bell:  
-All right, are you aware that in Perth you're very close to the 19.5 degree angle that Mr. Hoagland talks about all the time?
+All right, are you aware that in Perth you're very close to the 19.5-degree angle that Mr. Hoagland talks about all the time?
 
 [02:39:25] Stan Deyo:  
 Yeah, look, I don't know about Richard stuff. I've followed up Cuddy's videos. I've studied his mathematics, and a lot of the things that are happening on the planet are outside the 19.5 north or south. Some of them are up around the 45 in Japan, and I'm not denying that there are a lot of things we don't understand about you know his tetrahedral mass and things like that. But certainly I see things happening outside the areas he has specified. If we go around saying, "Look, I live at 19.5 degrees. I better cut my wrists or move." That's ridiculous. No, I

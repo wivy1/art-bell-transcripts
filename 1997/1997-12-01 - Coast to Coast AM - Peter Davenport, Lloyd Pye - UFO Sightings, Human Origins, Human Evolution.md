@@ -1562,7 +1562,7 @@ Mine?
 Yeah.
 
 [02:47:29] Art Bell:  
-Sure. Three page maximum. Otherwise, it doesn't print out. Very important to know. It's area code 702.
+Sure. Three-page maximum. Otherwise, it doesn't print out. Very important to know. It's area code 702.
 
 [02:47:36] Caller 15 (James):  
 702\.

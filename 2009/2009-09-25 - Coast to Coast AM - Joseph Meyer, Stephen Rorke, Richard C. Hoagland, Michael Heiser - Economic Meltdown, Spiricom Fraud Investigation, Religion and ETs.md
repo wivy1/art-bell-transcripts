@@ -1081,7 +1081,7 @@ To basically study the impact of the space program on all different facets of Am
 A few what ifs.
 
 [01:49:59] Richard C. Hoagland (recording):  
-Meteorology, meteorological satellites, seeding of hurricanes, urban development as monitored by satellites from space, Teflon, new materials, new energy sources-the whole gamut. It's a 400 page book, which I've got one copy of.
+Meteorology, meteorological satellites, seeding of hurricanes, urban development as monitored by satellites from space, Teflon, new materials, new energy sources-the whole gamut. It's a 400-page book, which I've got one copy of.
 
 [01:50:18] Art Bell (recording):  
 But as part of it,

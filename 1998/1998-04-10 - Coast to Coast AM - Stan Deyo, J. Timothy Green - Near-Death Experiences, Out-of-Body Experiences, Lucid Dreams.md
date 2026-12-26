@@ -566,7 +566,7 @@ How common is that?
 That's not quite as common. It's about 10% of people who have near-death experiences will report a life review. So it is not one of the more common aspects of a near-death experience.
 
 [01:02:46] Art Bell:  
-Well, what about those who have experienced NDEs? How then does it change their lives? In the case of Dannion, he went from being a true bastard to a person who now helps people understand the nature of dying. He does hospice work. He's for real. So that's a 180 degree change. Is that typical?
+Well, what about those who have experienced NDEs? How then does it change their lives? In the case of Dannion, he went from being a true bastard to a person who now helps people understand the nature of dying. He does hospice work. He's for real. So that's a 180-degree change. Is that typical?
 
 [01:03:06] J. Timothy Green:  
 Very typical. People, I have never spoken to or even heard of anyone who has had a deep near-death experience who has not said, first and foremost, “I am no longer afraid of death.” And when they say this, this is not some type of superficial reworking of how they hold it. People who've had a deep near-death experience have are convinced in their own mind that they will survive physical death, and they look upon death kind of the way you or I would look upon coming home after an extended stay in a foreign country. I mean, they really look forward to it.

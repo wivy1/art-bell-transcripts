@@ -514,7 +514,7 @@ I remember that
 [00:53:06] Richard C. Hoagland:  
 We had a bunch of shirt sleeve guys, both in the press corps and in the engineering, you know, groups of NASA, hanging around monitors. I mean, I spent more sleepless nights at JPL up until I got to know a guy named Art Bell, watching data coming in from all over the solar system live, and not one person waived the proprietary rule. 
 
-Well, how do they? How would you get around this apparent paradox? How could you have the same science rules in place and yet have live data then and not have live data now? The answer comes down to NASA's cute little definition of yeah, because in those contracts the data was the high quality, full resolution stuff the scientists would ultimately analyze. Right. What they put out over TV over even before NASA Select over the monitors at JPL and the quick and dirty conversions. Was quick and dirty reduced NTSC 525 line resolution? Sure. I understand. Which technically, like a lawyer, didn't qualify as data. It was public relations. Now, there's no reason with. I mean, there's incredible algorithms around us. Oh, I know. We got laptops. We got the internet. We can see pictures from anywhere on Earth and off Earth in microseconds.
+Well, how do they? How would you get around this apparent paradox? How could you have the same science rules in place and yet have live data then and not have live data now? The answer comes down to NASA's cute little definition of yeah, because in those contracts the data was the high quality, full resolution stuff the scientists would ultimately analyze. Right. What they put out over TV over even before NASA Select over the monitors at JPL and the quick and dirty conversions. Was quick and dirty reduced NTSC 525-line resolution? Sure. I understand. Which technically, like a lawyer, didn't qualify as data. It was public relations. Now, there's no reason with. I mean, there's incredible algorithms around us. Oh, I know. We got laptops. We got the internet. We can see pictures from anywhere on Earth and off Earth in microseconds.
 
 [00:54:25] Art Bell:  
 So you're saying that data could easily, technically, be converted nearly immediately.
@@ -2455,7 +2455,7 @@ Hi, Joseph.
 Good evening, gentlemen. I have a question for Mister Hoagland. Mister Hoagland, as far as Mission Control, after say a spacecraft, our spacecraft leaves the atmosphere, they track it just by data alone, correct?
 
 [03:02:45] Richard C. Hoagland:  
-Well, they use radio. There are large antennas for the deep space tracking located about 120 degree intervals around the world, in Australia, in the southern United States, in the Southwest, a few miles to the west of Art, in South Africa, in Spain, and as Earth rotates, these big antennas, hundreds of feet across, can track a 25-watt signal literally to the edge of the solar system.
+Well, they use radio. There are large antennas for the deep space tracking located about 120-degree intervals around the world, in Australia, in the southern United States, in the Southwest, a few miles to the west of Art, in South Africa, in Spain, and as Earth rotates, these big antennas, hundreds of feet across, can track a 25-watt signal literally to the edge of the solar system.
 
 [03:03:09] Caller 10 (Joseph):  
 I see. Now, if would it be feasible for such a craft or this data to be simulated via a computer?

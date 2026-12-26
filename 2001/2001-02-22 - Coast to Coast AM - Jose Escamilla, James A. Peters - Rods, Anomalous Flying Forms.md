@@ -3281,7 +3281,7 @@ Well, there is a case where there was a haunted house in San Pedro, and there's 
 Of course.
 
 [03:06:20] Jose Escamilla:  
-And there are rods inside this haunted house where they have cold spots and everything else. But also, we've got footage taken by Chris Miller out of Arizona, out of in Michigan during 30 degree weather, where you've got rods flying in the sky at a cold temperature. So you know these, they seem to be all temperature rods.
+And there are rods inside this haunted house where they have cold spots and everything else. But also, we've got footage taken by Chris Miller out of Arizona, out of in Michigan during 30-degree weather, where you've got rods flying in the sky at a cold temperature. So you know these, they seem to be all temperature rods.
 
 [03:06:40] Caller 14 (Rob):  
 Right.

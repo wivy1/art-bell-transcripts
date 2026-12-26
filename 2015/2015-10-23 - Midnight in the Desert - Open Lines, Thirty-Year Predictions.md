@@ -417,7 +417,7 @@ No.
 Anyway, weird stuff. Okay, weird.
 
 [00:36:33] Caller 5 (Frank):  
-Yeah, yeah. We're in- Art- We decided to go there later that night. It was probably 9, 9:30 at night, and there's very few people out on this road. It's a cold country road, two lane road, and we got in his SUV and we turned on that road and we parked the SUV. Turned it off, and he's supposed to. You know, you always hear this stuff. You know, you knock on the window and you say something. I don't know what was knocked on the window. He knocked on the window like three times, and all of a sudden this cloud appeared in front of our and right in front of the SUV. And this witch, that's the only thing I can come up with. It was the most grotesque thing we ever seen. Art. It come down from the clouds right in front of our SUV.
+Yeah, yeah. We're in- Art- We decided to go there later that night. It was probably 9, 9:30 at night, and there's very few people out on this road. It's a cold country road, two-lane road, and we got in his SUV and we turned on that road and we parked the SUV. Turned it off, and he's supposed to. You know, you always hear this stuff. You know, you knock on the window and you say something. I don't know what was knocked on the window. He knocked on the window like three times, and all of a sudden this cloud appeared in front of our and right in front of the SUV. And this witch, that's the only thing I can come up with. It was the most grotesque thing we ever seen. Art. It come down from the clouds right in front of our SUV.
 
 [00:37:24] Art Bell:  
 You were moving at the time, right?

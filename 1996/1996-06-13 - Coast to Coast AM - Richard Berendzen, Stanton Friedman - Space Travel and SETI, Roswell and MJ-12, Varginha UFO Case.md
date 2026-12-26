@@ -2024,7 +2024,7 @@ Redondo Beach. Yes,
 [03:06:52] Caller 8 (Carol):  
 I remember because I had your home phone number. You had mine. We used to correspond. Now it's such a pleasure because the only time I get to see you was when you're on sightings. You know, it's such a pleasure to see you again, to talk to you again. Listen, I want to ask you a question. You answered my question about the autopsy because I wanted to know if you thought it was real or not. You know what they've been showing on TV.
 
-But the question I have for you, Art, also is what color when when you Stanton asked me what it looked like that I saw how big it was and so forth because it was going around but it was standing still and it was as high as a two story building. It was high up. I mean, not big that way.
+But the question I have for you, Art, also is what color when when you Stanton asked me what it looked like that I saw how big it was and so forth because it was going around but it was standing still and it was as high as a two-story building. It was high up. I mean, not big that way.
 
 [03:07:39] Unknown Speaker 1:  
 Yes. Yes.

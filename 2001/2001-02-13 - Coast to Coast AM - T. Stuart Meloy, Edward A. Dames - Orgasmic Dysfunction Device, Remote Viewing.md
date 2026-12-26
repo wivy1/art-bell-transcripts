@@ -68,7 +68,7 @@ Right, right. That's the idea of a spinal cord stimulator.
 Ah, is this something that can only be done in inpatient, or is it eventually something that can be done outpatient? In other words, you put the device in, and then they're able to control pain.
 
 [00:05:06] T. Stuart Meloy:  
-Well, the generally we do it in a two step process. I mean, first of all, for chronic pain management, we want to make sure that we haven't overlooked some simpler technique that would help you. I mean, you yourself mentioned that your problem, for example, is intermittent.
+Well, the generally we do it in a two-step process. I mean, first of all, for chronic pain management, we want to make sure that we haven't overlooked some simpler technique that would help you. I mean, you yourself mentioned that your problem, for example, is intermittent.
 
 [00:05:22] Art Bell:  
 Sure, we vary, yes.

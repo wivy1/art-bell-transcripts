@@ -1198,7 +1198,7 @@ Right.
 You know, for that you need physical forensic evidence, and it's not that kind of thing.
 
 [01:18:47] Albert Taylor:  
-Right. Even though I there's this one 82 year old woman that was attacked in Tustin, California, and she had this was the most shocking thing I'd seen in a long time. Art. She had bite marks on her upper thigh. I mean, close.
+Right. Even though I there's this one 82-year-old woman that was attacked in Tustin, California, and she had this was the most shocking thing I'd seen in a long time. Art. She had bite marks on her upper thigh. I mean, close.
 
 [01:19:02] Art Bell:  
 Wow.

@@ -868,7 +868,7 @@ You brought up the 911 system a lot this evening. I just wanted to add a little 
 Pass. I don't listen. There are some things I worked in a nine one one system in Monterey, so I know. Now you think about this. What if you cannot, for example, call a call an appropriate fire station?
 
 [01:13:02] Caller 8 (Larry):  
-Well, what happens is if it doesn't come in on the nine one one system, it defaults to a regular seven digit number, and you lose what is known as the ANI information. Probably when you worked at it, you only had the phone number, but
+Well, what happens is if it doesn't come in on the nine one one system, it defaults to a regular seven-digit number, and you lose what is known as the ANI information. Probably when you worked at it, you only had the phone number, but
 
 [01:13:13] Art Bell:  
 No, no, no. But I'm talking about dispatch responsibilities. If the software that allows you to hit the fire button and dispatch appropriately doesn't work, or electronic controls or data information going to police cars is no longer flowing,

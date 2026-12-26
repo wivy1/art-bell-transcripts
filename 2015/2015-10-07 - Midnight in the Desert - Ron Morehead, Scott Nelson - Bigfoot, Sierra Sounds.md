@@ -830,7 +830,7 @@ Not linguistically. I mean, not you know, not articulated. You know, by the same
 We do communicate with whistles. It's true.
 
 [01:08:06] Ron Morehead:  
-Sure. They seem to have a very, very flexible vocal cavity, a vocal range. Dr. Kirlin's report showed their range. They can go above, in, and below what a human can do, which gives the suggestion they can mimic almost any forest animal if they wanted to. And I know I've heard an 800 pound owl up there one time, and I've never saw an 800 pound owl.
+Sure. They seem to have a very, very flexible vocal cavity, a vocal range. Dr. Kirlin's report showed their range. They can go above, in, and below what a human can do, which gives the suggestion they can mimic almost any forest animal if they wanted to. And I know I've heard an 800-pound owl up there one time, and I've never saw an 800-pound owl.
 
 [01:08:35] Art Bell:  
 Now, Sasquatch lives at least I don't want to say near humans, but frequently around humans, and so you have to wonder if their language, such as it is, has been affected in any way by what they've heard from human beings.

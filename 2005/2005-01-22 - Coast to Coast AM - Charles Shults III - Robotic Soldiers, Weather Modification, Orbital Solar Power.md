@@ -2105,7 +2105,7 @@ Basically, yeah. It's a 100-pound satellite.
 100-pound satellite. Okay, I understand how you floated it through what we know as the atmosphere, but how did you then go through those other layers and escape to an entirely airless environment? How did you manage that, sir?
 
 [02:20:37] Caller 11:  
-A 500 pound explosive. So that was the dangerous part about it.
+A 500-pound explosive. So that was the dangerous part about it.
 
 [02:20:40] Art Bell:  
 So you blew it up there?

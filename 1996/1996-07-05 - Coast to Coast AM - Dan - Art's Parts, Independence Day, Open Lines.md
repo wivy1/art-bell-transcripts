@@ -710,7 +710,7 @@ Okay. Well, I think it might be better for me to just go at least today with my 
 All right.
 
 [00:57:48] Dan:  
-Because I'm doing some hard and careful considerations. I've put together about a 20 page letter that fully describes everything that I was involved in in this area back in the '70s. That will be mailed out to you if it hasn't already been mailed, so that you have a copy of it by the end of the weekend.
+Because I'm doing some hard and careful considerations. I've put together about a 20-page letter that fully describes everything that I was involved in in this area back in the '70s. That will be mailed out to you if it hasn't already been mailed, so that you have a copy of it by the end of the weekend.
 
 [00:58:08] Art Bell:  
 Okay. My advice to you would be to get that letter off quickly, and I will hope that it makes it here. I at times I've not had a lot of luck with the U.S. mail, so you might pick some sort of carrier, you know, some sort of private carrier. That's just a bit of advice, Dan. Hold on. We're at the bottom of the hour. We'll come right back to you. All right. All right. My guest is somebody we'll call Dan, and not give the rest of his name right now. He is a scientist, a physicist, and he knows a lot more than he's told so far about what we call Art's Parts. We'll be back to Dan in a moment. Remember, the new photograph of whatever that airplane is is up on my web page now. That's `www.artbell.com`. Please go take a look.

@@ -1454,7 +1454,7 @@ There we go. In any event, they the CIA sent us back a nice little letter. I had
 It sure is interesting, and they sure sound like they're interested. Perhaps if you can move to the next level, take it to the next level, get a little more documentation under your belt on this, you'll get more than just passing interest.
 
 [01:31:43] Clif High:  
-That may be. It's a very onerous and difficult process without the funding behind it. Doing this kind of thing at a two man level is excruciating for both George and myself.
+That may be. It's a very onerous and difficult process without the funding behind it. Doing this kind of thing at a two-man level is excruciating for both George and myself.
 
 [01:31:57] Art Bell:  
 How much bandwidth are you working with now?
@@ -1610,7 +1610,7 @@ Sure, it was written in straight C.
 Yeah, and if you were able to, how similar an approach were you able to discern they were taking with regard to what you do?
 
 [01:36:36] Clif High:  
-They were. That was what was so shocking was that to a certain extent they were operating off of some of the same design patterns that I had also discovered. So I recognized. almost instantly, as soon as I saw the few function templates that I had captured, I recognized them as being that same algorithm. And so I went looking for within that chunk of code. I tracked it down within my input from my bot and went and read the entire 2,048 bytes. That's all that I bring back is 2,048. Excuse me, 2,048 word chunks. And I was actually looking at their code, and it was remarkably similar. Mine is more efficient because I'm poor and don't have the resources that they're putting towards it. So whereas their whole lexicon is based around phonetic groupings, I've distilled everything down to integers, just because it's easier for machines to deal with integers than it is word groups.
+They were. That was what was so shocking was that to a certain extent they were operating off of some of the same design patterns that I had also discovered. So I recognized. almost instantly, as soon as I saw the few function templates that I had captured, I recognized them as being that same algorithm. And so I went looking for within that chunk of code. I tracked it down within my input from my bot and went and read the entire 2,048 bytes. That's all that I bring back is 2,048. Excuse me, 2,048-word chunks. And I was actually looking at their code, and it was remarkably similar. Mine is more efficient because I'm poor and don't have the resources that they're putting towards it. So whereas their whole lexicon is based around phonetic groupings, I've distilled everything down to integers, just because it's easier for machines to deal with integers than it is word groups.
 
 [01:37:34] Art Bell:  
 It must have been an awful shock, suddenly realizing,

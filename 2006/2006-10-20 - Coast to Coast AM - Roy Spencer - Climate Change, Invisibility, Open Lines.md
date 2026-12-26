@@ -1688,7 +1688,7 @@ I think he's sorry that it was a fizzle. That's what I think.
 Well -
 
 [02:03:16] Caller 22 (Alan):  
-You got to keep in mind, like they said, it was half a kiloton. Well, that's 500 pounds. We have conventional 500 pound bombs. A 500 pound bomb would probably take out a good portion of a Walmart, but that's about it.
+You got to keep in mind, like they said, it was half a kiloton. Well, that's 500 pounds. We have conventional 500-pound bombs. A 500-pound bomb would probably take out a good portion of a Walmart, but that's about it.
 
 [02:03:29] Art Bell:  
 Well, well, I'm not sure if it was actually 500 pounds or it might have been. I know it wasn't what they expected, although it did produce what a three. I'm sorry, a 4.2 as measured in Florida. So that sounds like more than 500 pounds.

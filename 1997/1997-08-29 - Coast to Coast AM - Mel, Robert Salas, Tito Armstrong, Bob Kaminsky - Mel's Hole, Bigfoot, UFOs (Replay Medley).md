@@ -86,7 +86,7 @@ There's a 1-pound weight at the bottom of it.
 One pound weight.
 
 [00:05:21] Mel Waters:  
-One pound weight. It's a triangular one pound weight.
+One-pound weight. It's a triangular one-pound weight.
 
 [00:05:25] Art Bell:  
 Okay.
@@ -1040,7 +1040,7 @@ Yes.
 Yes.
 
 [00:32:45] Caller 9:  
-I was wondering what was the Mel said that he had a triangular one pound weight on the end of the line.
+I was wondering what was the Mel said that he had a triangular one-pound weight on the end of the line.
 
 [00:32:54] Art Bell:  
 You're right.

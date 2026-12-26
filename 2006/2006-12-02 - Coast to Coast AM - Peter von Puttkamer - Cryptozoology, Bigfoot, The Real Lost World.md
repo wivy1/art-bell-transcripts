@@ -617,7 +617,7 @@ Yes.
 From down below, I mean, completely new.
 
 [01:31:22] Peter von Puttkamer:  
-You're climbing to the top through a forest that's got you know vipers in it and bullet ants. These ants that have venom that's like a snake that can actually kill you or put you in the hospital. Right. You've got a whole variety of things that can get you on the way up, and then there's a 45 degree slope. Now this mountain was considered unclimbable for decades, and people went around and around and around it looking for a way to the top. Yeah. And it was im Thurn that we can see his journey in our show, and we follow up the same 45 degree ramp that he took, and it's part of it is clinging to the cliff.
+You're climbing to the top through a forest that's got you know vipers in it and bullet ants. These ants that have venom that's like a snake that can actually kill you or put you in the hospital. Right. You've got a whole variety of things that can get you on the way up, and then there's a 45-degree slope. Now this mountain was considered unclimbable for decades, and people went around and around and around it looking for a way to the top. Yeah. And it was im Thurn that we can see his journey in our show, and we follow up the same 45-degree ramp that he took, and it's part of it is clinging to the cliff.
 
 [01:32:08] Art Bell:  
 Oh my god!

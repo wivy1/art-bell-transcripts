@@ -1867,7 +1867,7 @@ Doesn't the snake's jaw kind of disconnect so it can?
 That's right. That's exactly right. Now you what size rocks? I mean, did you eat what we would generally call a pebble?
 
 [01:42:40] Caller 16:  
-Oh no, like about a bird's egg size rock. I mean, I couldn't obviously take a 5 pound rock and swallow. Excuse me, swallow it. I mean, it was just a stone, nothing, you know, fancy.
+Oh no, like about a bird's egg size rock. I mean, I couldn't obviously take a 5-pound rock and swallow. Excuse me, swallow it. I mean, it was just a stone, nothing, you know, fancy.
 
 [01:42:54] Art Bell:  
 Well, look, I'm not exactly sure how to classify you, but you're definitely up there on a scale of ten.

@@ -475,7 +475,7 @@ I'll give you a really neat tip.
 Please.
 
 [00:30:48] Lia Marie Danks:  
-Take those two liter pop bottles, you know, the big plastic ones.
+Take those two-liter pop bottles, you know, the big plastic ones.
 
 [00:30:53] Art Bell:  
 Oh yes.

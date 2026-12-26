@@ -612,7 +612,7 @@ Well, is he right?
 No, I didn't have any idea, but it's a bonus to me.
 
 [00:57:14] Art Bell:  
-It's a bonus. Well, see, most real estate agents, you know, they don't pass on, even though they're required to law by law, information like that. Well, here we've got a nice little two bedroom haunted house, with a nice loft upstairs for hanging people. Yeah. So your own house. I mean, how long have you had the house before you came to know this?
+It's a bonus. Well, see, most real estate agents, you know, they don't pass on, even though they're required to law by law, information like that. Well, here we've got a nice little two-bedroom haunted house, with a nice loft upstairs for hanging people. Yeah. So your own house. I mean, how long have you had the house before you came to know this?
 
 [00:57:38] Barbara McBeath:  
 We had probably just lived in it for a couple of months before. Well, as soon as we, I brought my husband to look at it. He was aware of it. He said that there was something here.

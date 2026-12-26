@@ -65,7 +65,7 @@ All right, all right, all right. Very good. Let's for a second talk about NORAD 
 Good for you.
 
 [00:09:53] Art Bell:  
-And she said, "I'll send you a story." And as a matter of fact, I faxed it to you. It was in raw form at that point. Okay. And nobody is still sure why there was an alert, why there was a lockdown, why ID was suddenly required. I mean, they really got into a serious condition, and they may still be in one there. And I, you know, just just little talk show me. I'm thinking Cheyenne Mountain was supposed to withstand. Correct me if I'm wrong. A direct nuclear hit of some proportion. Pretty close, yeah. Pretty close, yeah. So, an A ten smashing into it, or a 500 pound bomb going off over it, or even some guy's big old truck bomb exploding in front of it,
+And she said, "I'll send you a story." And as a matter of fact, I faxed it to you. It was in raw form at that point. Okay. And nobody is still sure why there was an alert, why there was a lockdown, why ID was suddenly required. I mean, they really got into a serious condition, and they may still be in one there. And I, you know, just just little talk show me. I'm thinking Cheyenne Mountain was supposed to withstand. Correct me if I'm wrong. A direct nuclear hit of some proportion. Pretty close, yeah. Pretty close, yeah. So, an A ten smashing into it, or a 500-pound bomb going off over it, or even some guy's big old truck bomb exploding in front of it,
 
 [00:10:41] Richard C. Hoagland:  
 Wouldn't even notice.
@@ -95,7 +95,7 @@ May I ask a question here?
 Anything?
 
 [00:12:44] Art Bell:  
-Only single level, I think. If just for the sake of conversation, you were going to steal an A ten, and you wished to divert attention for a while, what would stop you from dropping one of your 500 pound bombs? Would that create an IR signature of the sort they saw? And then the plane, of course, would fly on to some other place. I'm not saying that has occurred. I'm just asking if that would be technically feasible.
+Only single level, I think. If just for the sake of conversation, you were going to steal an A ten, and you wished to divert attention for a while, what would stop you from dropping one of your 500-pound bombs? Would that create an IR signature of the sort they saw? And then the plane, of course, would fly on to some other place. I'm not saying that has occurred. I'm just asking if that would be technically feasible.
 
 [00:13:18] Richard C. Hoagland:  
 Yeah, of course it would be. The problem is that the bomb itself would not create the kind of sustained infrared signature that would indicate an aircraft crash.
@@ -2315,7 +2315,7 @@ All right, east of the Rockies, you're on the air with Richard C. Hoagland.
 Hello. Yeah, this is Rich calling from South Carolina. A-10 plane. Is it possible that might be different kind of bombs than than what they're telling us?
 
 [03:12:53] Art Bell:  
-Would be on that airplane, not 500 pound bombs, but something more dire, Richard.
+Would be on that airplane, not 500-pound bombs, but something more dire, Richard.
 
 [03:13:00] Richard C. Hoagland:  
 Well, I mean, you can pack a tactical nuke in in anything.

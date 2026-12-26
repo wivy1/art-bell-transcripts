@@ -959,7 +959,7 @@ And I have noticed because I'm a maintenance electrician, and one of the things 
 Right.
 
 [02:01:21] Caller 5:  
-And just something to do on the not quite so busy time, you can tie a 12 volt automotive wire light bulb across the two ends of this. Walk up on the field, up near the induction melting field, and boosh! There it is. If you get too close, pop.
+And just something to do on the not quite so busy time, you can tie a 12-volt automotive wire light bulb across the two ends of this. Walk up on the field, up near the induction melting field, and boosh! There it is. If you get too close, pop.
 
 [02:01:41] Art Bell:  
 That's really high power.
@@ -1382,7 +1382,7 @@ It was going to have a virtual abduction ride.
 Huh.
 
 [02:28:24] Caller 8:  
-And it would be enclosed in a 10 story building.
+And it would be enclosed in a 10-story building.
 
 [02:28:28] Art Bell:  
 Alien burgers, I'm sure, and such.
@@ -1667,7 +1667,7 @@ I spoke to you earlier of my job as I move portable MRI units around in the New 
 Oh, you do. That's your job to move them, huh?
 
 [02:52:06] Caller 11 (Tom):  
-Yes. They're 30 ton units. They put about 12 million watts of energy, and they're on all the time.
+Yes. They're 30-ton units. They put about 12 million watts of energy, and they're on all the time.
 
 [02:52:13] Art Bell:  
 12 million gausses of energy.

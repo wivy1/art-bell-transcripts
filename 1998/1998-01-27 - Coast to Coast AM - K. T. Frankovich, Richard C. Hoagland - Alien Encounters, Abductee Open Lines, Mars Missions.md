@@ -23,7 +23,7 @@ It wasn't permanent.
 No.
 
 [00:00:39] Art Bell:  
-Well, that was one definite medical effect, and during that time, could you see? For example, well, I've got to have some reference in a lighted room with a 100 watt light bulb. Could you go outside where it's dark, and would you see things as well as if it were lit, say, with a 100 watt bulb where you walked?
+Well, that was one definite medical effect, and during that time, could you see? For example, well, I've got to have some reference in a lighted room with a 100-watt light bulb. Could you go outside where it's dark, and would you see things as well as if it were lit, say, with a 100-watt bulb where you walked?
 
 [00:00:59] Caller 1:  
 Well, it felt different than that. I mean, there was definitely a feeling of things being dark. It's not like everything lit up, but well, let's say this: in a light with, in a room with no light except stray light coming into perhaps even an adjacent room from a street light. Oh yes, something outside. Yes, I could read a book.
@@ -743,7 +743,7 @@ It was just a sense you had.
 Right. It was just looking at this face and staring at it. It struck me that I was looking at a male,
 
 [00:36:47] Art Bell:  
-A male of some kind. All right, Katie, hold on. It is Katie Frankovich in Florida, and you're hearing about an encounter, quite well documented, as a matter of fact, and never told before. Four nine, obviously a gray. This is Coast to Coast AM. What appeared to be a male creature, about 4 feet 9 inches tall, a typical gray, in the middle of a lime grove. Her 200 pound attack dogs lie down, put their heads down on their paws, and sort of go into a dog catatonic state. And so that's where we'll pick it up. And here you are staring at this incredible creature, Katie, observing it as you would, I guess, a wild animal.
+A male of some kind. All right, Katie, hold on. It is Katie Frankovich in Florida, and you're hearing about an encounter, quite well documented, as a matter of fact, and never told before. Four nine, obviously a gray. This is Coast to Coast AM. What appeared to be a male creature, about 4 feet 9 inches tall, a typical gray, in the middle of a lime grove. Her 200-pound attack dogs lie down, put their heads down on their paws, and sort of go into a dog catatonic state. And so that's where we'll pick it up. And here you are staring at this incredible creature, Katie, observing it as you would, I guess, a wild animal.
 
 [00:37:36] K. T. Frankovich:  
 Yes.

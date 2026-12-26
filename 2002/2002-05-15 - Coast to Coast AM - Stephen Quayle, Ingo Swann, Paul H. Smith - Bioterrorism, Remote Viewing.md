@@ -74,7 +74,7 @@ And go through. So I think the Afghanistan story should be really paid attention
 Okay, we'll stay on top of that one. Listen, there's two other things I want to ask you about. Number one, the lead story this hour is in the weeks before the September 11 attacks, President Bush was told by U.S. intelligence that Osama bin Laden's terrorist network might hijack American airplanes, prompting the administration to issue a private warning to federal agencies. The White House acknowledged tonight. Now they thought they would be perhaps traditional hijackings, but they had that kind of warning, and they passed it on privately. That's the lead story this hour. And then there's one other in the last day or so. Frank from Norfolk, Nebraska, reminds me to please ask you what you know about this Mexican truck that was stolen at gunpoint on Friday with 96 barrels of sodium cyanide. And apparently, Fox News reported the FBI has admitted that this has occurred. And if they should get this cyanide, this sodium cyanide, into the U.S., what would it mean?
 
 [00:28:31] Stephen Quayle:  
-Well, first of all, cyanide, incredibly poisonous. I mean, that's the obvious thing. And 96 barrels, if they're 50 gallon drums, you know, that's quite a bit of cyanide.
+Well, first of all, cyanide, incredibly poisonous. I mean, that's the obvious thing. And 96 barrels, if they're 50-gallon drums, you know, that's quite a bit of cyanide.
 
 [00:28:41] Art Bell:  
 It certainly is.

@@ -896,7 +896,7 @@ Okay, so we get him to the hospital, and he was, you know, by the time I got the
 Well, once you've had an experience like this, it changes your life. There's no way it doesn't change your life. I'll give you that. I don't know the nature of this life that well, and I certainly don't know the nature of what comes after. But I guess your description is as good on one side as Matthew Alper's is on the other side. So who am I to disbelieve you? It's an amazing story, and so that began it. I mean, after that, you apparently were more sensitive to this whole thing.
 
 [01:22:26] Ronnie Rennae Foster:  
-Yeah, in fact, I took about a 180 degree turn of being an emergency medical technician, I went to go study with a, an Aztec medicine man who did psychic surgery. So like, complete opposite. And then it took about another 10 years before I had another encounter.
+Yeah, in fact, I took about a 180-degree turn of being an emergency medical technician, I went to go study with a, an Aztec medicine man who did psychic surgery. So like, complete opposite. And then it took about another 10 years before I had another encounter.
 
 [01:22:47] Art Bell:  
 Is there anything? Is there really anything to this psychic surgery? I mean, it's pretty wild stuff where they claim they're putting their hand into your body, that kind of thing, right?

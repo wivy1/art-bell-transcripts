@@ -3967,7 +3967,7 @@ And I have a friend, and I, and we went to. Well, his parents had a castle in Do
 Always wanted to live in a castle.
 
 [02:41:34] Caller 112 (Oliver):  
-Yeah, it's pretty big. But we went out and we went bicycling, and we went down to a city nearby, and we were camping on the campgrounds. And there was a oh, quite a few Girl Scouts are over there. They're called the Guides de France, and that was kind of fun. But well, we went bicycling with them, and we ended up staying in underneath an old schoolhouse, and which was like a two story schoolhouse.
+Yeah, it's pretty big. But we went out and we went bicycling, and we went down to a city nearby, and we were camping on the campgrounds. And there was a oh, quite a few Girl Scouts are over there. They're called the Guides de France, and that was kind of fun. But well, we went bicycling with them, and we ended up staying in underneath an old schoolhouse, and which was like a two-story schoolhouse.
 
 [02:42:02] Art Bell:  
 Okay, we've got to hurry.

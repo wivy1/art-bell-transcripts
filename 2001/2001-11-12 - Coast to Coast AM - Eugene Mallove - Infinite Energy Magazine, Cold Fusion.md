@@ -900,7 +900,7 @@ And every house, by the way, is already perfectly set up for this kind of reacto
 Yeah… you've got your air conditioning pipes, your condenser, everything's there.
 
 [01:32:40] Eugene Mallove:  
-The pipes… they're there… you don't need… Yeah, everything's there. Okay, the wiring through the house is there for your lights. All you need is a nice little generator down in your basement. Now, sometimes when we have power failures here in New Hampshire, I go out and I click on our five kilowatt electric generator that runs by gasoline. Now, if it were working by cold fusion, I wouldn't click it on. It would be always on, and it's very small. And a cold fusion generator, I wouldn't expect to be a heck of a lot bigger than that. I'd want 10 kilowatts, not not 5 kilowatts.
+The pipes… they're there… you don't need… Yeah, everything's there. Okay, the wiring through the house is there for your lights. All you need is a nice little generator down in your basement. Now, sometimes when we have power failures here in New Hampshire, I go out and I click on our five-kilowatt electric generator that runs by gasoline. Now, if it were working by cold fusion, I wouldn't click it on. It would be always on, and it's very small. And a cold fusion generator, I wouldn't expect to be a heck of a lot bigger than that. I'd want 10 kilowatts, not not 5 kilowatts.
 
 [01:33:15] George Noory:  
 How much do you think the generator would cost?
@@ -1879,7 +1879,7 @@ Well, okay. Anyway, what I wanted to really discuss with you just briefly is tha
 That's part of this Dennis Lee.
 
 [03:06:38] Caller 25 (Jack):  
-Yeah, well, I think Dennis Lee is just a front for it all. And the thing is, I was I put up about twelve bucks, I think it was, and they apparently what they what they're what they're saying they're going to do is to go ahead and they're going to produce a 30 kilowatt generator and they.
+Yeah, well, I think Dennis Lee is just a front for it all. And the thing is, I was I put up about twelve bucks, I think it was, and they apparently what they what they're what they're saying they're going to do is to go ahead and they're going to produce a 30-kilowatt generator and they.
 
 [03:06:57] Eugene Mallove:  
 Yeah, but this is this is nonsense.

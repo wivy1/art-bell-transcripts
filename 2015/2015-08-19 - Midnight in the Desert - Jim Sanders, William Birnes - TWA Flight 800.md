@@ -1322,7 +1322,7 @@ Hello. Great show as always.
 Thank you.
 
 [02:09:22] Caller 18 (Bob):  
-My name is Bob. I'm calling from Lawrence, Massachusetts, and I have a two part question for your guests, please. Okay. The first part is: Was there any debris of the plane wreckage found at the crash site? And the second part of the question is: If there was, and it could have been analyzed by an independent private science group could it have been determined whether it was a missile or a spock that caused the crash?
+My name is Bob. I'm calling from Lawrence, Massachusetts, and I have a two-part question for your guests, please. Okay. The first part is: Was there any debris of the plane wreckage found at the crash site? And the second part of the question is: If there was, and it could have been analyzed by an independent private science group could it have been determined whether it was a missile or a spock that caused the crash?
 
 [02:09:51] Jim Sanders:  
 Right, that's an easy one. Part of SEAL Team Six was at was in the area that night, and no other divers were allowed into the area for the first 72 hours. I had a Coast Guard source who was at the dock, part of the guard detail. Don't know where the dock was, but when all of these missile parts were brought up and brought in by a Coast Guard cutter, loaded onto trucks and taken off, and this guy said, and I got this from his best friend, not from him directly, that they were lined up. That detail was lined up and told that if any of it began to leak, they were all going to Leavenworth, and their pensions were gone.

@@ -675,7 +675,7 @@ Yeah, I just said a while ago they're stealing my federal. They're you know my f
 The Freeman didn't steal that. The government did. And let me let me explain something.
 
 [00:57:38] Caller 9 (Steve):  
-I don't think continuing to steal is going to solve the problem. Now I do feel stolen from because I pay taxes into that general fund, and we don't have funds to waste on some mamby pamby stakeout like they're having there for some crackpot group that decides that they don't want to pay their mortgage or whatever else. What if I say, what if I say I don't want to pay my credit card? I'm just tired of it, so I'm going to say I am a one man sovereign nation. That's called bankruptcy.
+I don't think continuing to steal is going to solve the problem. Now I do feel stolen from because I pay taxes into that general fund, and we don't have funds to waste on some mamby pamby stakeout like they're having there for some crackpot group that decides that they don't want to pay their mortgage or whatever else. What if I say, what if I say I don't want to pay my credit card? I'm just tired of it, so I'm going to say I am a one-man sovereign nation. That's called bankruptcy.
 
 [00:58:06] Caller 8 (Bob):  
 You can file bankruptcy if you don't want to pay it.
