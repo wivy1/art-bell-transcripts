@@ -2234,10 +2234,10 @@ I know.
 Now we have three political parties here, and
 
 [03:01:52] Art Bell:  
-you must really
+You must really-
 
 [03:01:53] Caller 14:  
-guarantee you. I guarantee you, Tony Blair and Labour are going to walk away with this election.
+I guarantee you. I guarantee you, Tony Blair and Labour are going to walk away with this election.
 
 [03:01:57] Art Bell:  
 You must really be in love.

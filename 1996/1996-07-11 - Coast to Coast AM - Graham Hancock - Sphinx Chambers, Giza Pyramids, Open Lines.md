@@ -1726,13 +1726,13 @@ Right.
 And they will return a card to you, a QSL, indicating that your reception was accurate and so forth and so on. And then there is ham radio QSL cards.
 
 [02:36:42] Caller 26 (Greg):  
-Right. These are ham. These are
+Right. These are ham. These are-
 
 [02:36:44] Art Bell:  
-ham cards. All right.
+Ham cards. All right.
 
 [02:36:45] Caller 26 (Greg):  
-Huh.
+Uh-huh.
 
 [02:36:45] Art Bell:  
 Well, so what is your question?
@@ -1762,10 +1762,10 @@ Uh-huh.
 So yeah, the answer is yes. I send out cards.
 
 [02:37:27] Caller 26 (Greg):  
-Okay. No, but I mean, well, I was just wondering if you knew if people would be, if people would collect ones that were the old one that somebody had already collected, you know, from the 50s or
+Okay. No, but I mean, well, I was just wondering if you knew if people would be, if people would collect ones that were the old one that somebody had already collected, you know, from the 50s or something.
 
 [02:37:37] Art Bell:  
-something. Yeah. Yes. There's people that collect. Yes.
+Yeah. Yes. There's people that collect. Yes.
 
 [02:37:41] Caller 26 (Greg):  
 Uh-huh.
@@ -1861,13 +1861,19 @@ you're exactly right about Bob Dole. Ah, this is his third major strike, and thr
 Well, now, now you do have to remember the ball game is not exactly over, Doc.
 
 [02:48:24] Caller 28 (Doctor Democrat):  
-Well, these are serious.
+Well, these are serious-
 
 [02:48:25] Art Bell:  
-Yes, they are
+Yes, they are.
 
 [02:48:27] Caller 28 (Doctor Democrat):  
-mistakes. Abortion, tobacco, and now the NAACP.
+Mistakes.
+
+[02:48:27] Art Bell:  
+Yes.
+
+[02:48:27] Caller 28 (Doctor Democrat):  
+Abortion, tobacco, and now the NAACP.
 
 [02:48:31] Art Bell:  
 Yeah, the Katie Couric thing.

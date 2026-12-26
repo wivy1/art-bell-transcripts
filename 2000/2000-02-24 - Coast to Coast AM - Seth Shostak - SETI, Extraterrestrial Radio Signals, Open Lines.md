@@ -2777,10 +2777,10 @@ Okay.
 Yeah, I was wondering. What about just dimensional changes? What What about if you're sending, we're sending signals and trying to receive signals in our dimension? What if they do not live or exist in our dimension?
 
 [03:13:02] Art Bell:  
-All right. Well, that's
+All right. Well, that's-
 
 [03:13:02] Caller 9:  
-how we're going to have to open a door. Try to learn how to open a door.
+Are we going to have to open a door? Try to learn how to open a door.
 
 [03:13:06] Art Bell:  
 Well, that's a perfectly reasonable question in a lot of ways. A lot of physicists right now are talking about the probability of at least ten dimensions. Now, I know that's out on the edge pretty far, but it's something that they're talking about. So, if there are other dimensions, then there could be conceivably other parallel worlds, even.

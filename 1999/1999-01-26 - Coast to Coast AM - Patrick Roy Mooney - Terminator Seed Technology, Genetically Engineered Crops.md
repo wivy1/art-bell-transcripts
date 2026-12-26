@@ -2055,10 +2055,16 @@ Yeah, good dose of it. But another comment too. I remember I mentioned you befor
 Yes,
 
 [02:37:10] Caller 23 (Eric):  
-And they mentioned that the in the show that the researchers had developed a technique for encasing the spores of the anthrax with a plastic, a polymer, in order to keep it. Great. To enable it to
+And they mentioned that the in the show that the researchers had developed a technique for encasing the spores of the anthrax with a plastic, a polymer, in order to keep it-
+
+[02:37:22] Art Bell:  
+Great.
+
+[02:37:23] Caller 23 (Eric):  
+To enable it to-
 
 [02:37:25] Art Bell:  
-live for longer period.
+To live for longer period.
 
 [02:37:26] Caller 23 (Eric):  
 To have longer survivability, but also to keep it more airborne for aerial dispersal. And the same polymer might be the fellow that developed it. Is now in the states. He defected to Britain, and then they transferred him to states. So now the U.S. military has that technology, and maybe this filament stuff you're talking about on the show last night might be that same technology because the guy is living somewhere in the states. I know that for a fact. He was on the show. They interviewed him personally in person. So they got all the details about that.

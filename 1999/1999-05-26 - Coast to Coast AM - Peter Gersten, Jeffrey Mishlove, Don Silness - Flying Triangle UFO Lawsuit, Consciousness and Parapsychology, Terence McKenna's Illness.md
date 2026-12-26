@@ -2454,10 +2454,10 @@ Yeah.
 A very very serious controversy. I understand it was literally voted out
 
 [03:13:47] Jeffrey Mishlove:  
-by the Council of Nicaea at about 300
+by the Council of Nicaea at about 300 A.D.
 
 [03:13:50] Art Bell:  
-A.D. Voted out, not not by deities but by men. Voted out the whole concept. We don't want it. We can't use it, and I guess the reasoning behind it would be, if people thought they had multiple lives to live, they would not be as controllable in the present life. You think that was the thinking?
+Voted out, not not by deities but by men. Voted out the whole concept. We don't want it. We can't use it, and I guess the reasoning behind it would be, if people thought they had multiple lives to live, they would not be as controllable in the present life. You think that was the thinking?
 
 [03:14:12] Jeffrey Mishlove:  
 It was done in the context of a time in which the church was was really struggling with the movement that was known as Gnosticism, and the Gnostics are very much like the modern New Age movement, believing that they can have a direct connection with the divine without the need to go through the church or the priesthood.

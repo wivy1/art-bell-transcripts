@@ -1319,7 +1319,13 @@ Yeah, it's like you're not welcome, and it's like they know what you're doing, a
 brings us back for more.
 
 [01:43:40] Brendan Cook:  
-Well, yeah, but especially in this house. This house, I rarely have bad feelings about places. I mean, I don't feel anything at all. I mean, I go into prisons and I don't feel anything there. This house, there was just something ominous about it that I did not like. And of course, you know, having the condenser mic, I had to sit there by myself waiting for people to show up. So I'm just sitting there, you know, trying to talk to people on the radio, and that actually leads us into the next voice.
+Well, yeah,
+
+[01:43:40] Art Bell:  
+You just-
+
+[01:43:41] Brendan Cook:  
+But especially in this house. This house, I rarely have bad feelings about places. I mean, I don't feel anything at all. I mean, I go into prisons and I don't feel anything there. This house, there was just something ominous about it that I did not like. And of course, you know, having the condenser mic, I had to sit there by myself waiting for people to show up. So I'm just sitting there, you know, trying to talk to people on the radio, and that actually leads us into the next voice.
 
 [01:44:10] Art Bell:  
 Okay, all right, number. Well, wait, before we do it, I'm going to let 16 go one more time, just because of the tone of the voice. 16 again, please, and we'll move on.

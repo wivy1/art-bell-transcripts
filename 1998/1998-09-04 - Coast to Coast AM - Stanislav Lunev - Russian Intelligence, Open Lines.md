@@ -1979,7 +1979,7 @@ And I was the front page news there.
 No kidding.
 
 [03:04:03] Art Bell:  
-You know, the FBI was saying that the letter I got was identical to the one that
+Yeah. You know, the FBI was saying that the letter I got was identical to the one that
 
 [03:04:08] Caller 15 (Brian):  
 they received.

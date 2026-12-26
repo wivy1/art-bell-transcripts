@@ -1943,7 +1943,7 @@ The dis discontinuity, he said. Yes, huh?
 [02:51:36] Caller 15 (Charlotte):  
 And I personally believe that it could probably have a lot to do with us coming out of our cave of the material realm and opening up to the awareness of a mathematical concepts of the whole universe of knowledge and becoming more of a spiritually
 
-[02:51:55] Art Bell:  
+[02:51:59] Art Bell:  
 aware.
 
 [02:52:00] Caller 15 (Charlotte):  

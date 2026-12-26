@@ -2738,10 +2738,10 @@ Yeah. Hi. I was just thinking that with this new LED technology, I think even wh
 Oh, absolutely.
 
 [02:48:21] Caller 34:  
-And I think conservation would be very helpful for a lot of folks. And President Eisenhower, I think, really shed a lot of light on what we're up against as far as the global military complex. I think 9/11 was contrived by them. And the
+And I think conservation would be very helpful for a lot of folks. And President Eisenhower, I think, really shed a lot of light on what we're up against as far as the global military complex. I think 9/11 was contrived by them. And I-
 
 [02:48:35] Art Bell:  
-military-industrial complex was what he warned against.
+The military-industrial complex was what he warned against.
 
 [02:48:38] Caller 34:  
 Yeah, and I think that these draconian beasts that have been conjuring up our and distorting our politics for the last several decades, and creating wars and strife and stuff, are the problem. If you took a few percent of your black project funding, you could build new refineries. You could fund fuel subsidies and technology for green energy. You could help everybody with the amount of money that those guys consume, free and clear of any congressional it seems discretion. And I really think

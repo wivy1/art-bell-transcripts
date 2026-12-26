@@ -1368,7 +1368,13 @@ Oh, sure.
 Where Betty and Barney were both terribly traumatized by that experience, and during the process of it, one of the taller guys, one of the human like greys, put his hand on Betty's forehead, and somehow the pain went away.
 
 [01:10:00] Art Bell:  
-Well, and I've interviewed Travis Walton. People who've taken lie detector tests were absolutely abducted. The movie Fire in the Sky, made about the Walton case. Listen, hold on with,
+Well, and I've interviewed Travis Walton. People who've taken lie detector tests were absolutely abducted.
+
+[01:10:06] Robert O. Dean:  
+Exactly.
+
+[01:10:07] Art Bell:  
+The movie Fire in the Sky, made about the Walton case. Listen, hold on with,
 
 [01:10:10] Art Bell:  
 Once again, here I am. Well, you're listening to Robert O. Dean. Robert O. Dean was an intelligence analyst at NATO. Robert O. Dean worked in a war room. Robert O. Dean worked for FEMA. And listen to what he's telling you. So what do you conclude? You've got to either conclude that he's crazy as a loon, or there's a real good chance he knows a lot of stuff we don't. And to me, the last one seems the greater possibility. We'll get back to him in a moment. We'll start taking calls. I want to talk a little bit about abduction, then we'll take calls.

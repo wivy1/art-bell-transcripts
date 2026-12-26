@@ -1090,7 +1090,7 @@ A defense contractor. Yes.
 So let's call propaganda what it is.
 
 [00:52:23] Art Bell:  
-Well, let's separate the black ops from the
+Yeah, well, let's separate the black ops from the
 
 [00:52:28] Caller 13:  
 entertainment.

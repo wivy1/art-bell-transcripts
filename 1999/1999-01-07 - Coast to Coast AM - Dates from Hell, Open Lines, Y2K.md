@@ -2149,7 +2149,13 @@ All the people on the internet
 are driving it nuts. Sure, they're tying up the phone line.
 
 [01:37:44] Art Bell:  
-Maybe that's it. Yeah. I wonder if that's it. All right. Thank you very much. What about it? Do you think that could be it? That's just a guess. That one just popped off the top of my little pointed head. All the people spending hours and hours on the internet, but these are all, well, no, they're not just local. Yes, they are. They're local exchange calls to local providers, which then use broadband phone lines. I don't know. I've got to think about that a little bit.
+Maybe, maybe that's it.
+
+[01:37:45] Caller 24 (Nick):  
+Yeah.
+
+[01:37:46] Art Bell:  
+I wonder if that's it. All right. Thank you very much. What about it? Do you think that could be it? That's just a guess. That one just popped off the top of my little pointed head. All the people spending hours and hours on the internet, but these are all, well, no, they're not just local. Yes, they are. They're local exchange calls to local providers, which then use broadband phone lines. I don't know. I've got to think about that a little bit.
 
 [01:38:20] Caller 25 (Ryan):  
 Yes, hello, Art. I'm just following up the call from the guy in Winnipeg a little while ago.
@@ -2431,13 +2437,31 @@ And carried on a romance over well over a year. I was a visitor in her home in N
 We would call them in this case spawn.
 
 [01:50:18] Caller 28 (John):  
-Whatever I don't know what you call them because this becomes a little bit of a problem that the powers that be have not answered yet. But 31 years later, she says, " I've made a mistake here," and and she files for
+Whatever I don't know what you call them because this becomes a little bit of a problem that the powers that be have not answered yet. But 31 years later, she says, "I've made a mistake here."
+
+[01:50:33] Art Bell:  
+Mm.
+
+[01:50:33] Caller 28 (John):  
+And and she files for
 
 [01:50:36] Art Bell:  
 divorce.
 
 [01:50:37] Caller 28 (John):  
-Divorce, no fault divorce, and now she is petitioning the Catholic Church for nullification of the past. You mean? And the Catholic Church has taken her testimony and agrees with her, and they've listed these canons whereby they say, well, no question, he suffered a grave lack of discretion, of judgment, fitness, competency, citing Canon 1095, Article.
+Divorce, no fault divorce,
+
+[01:50:40] Art Bell:  
+Mm.
+
+[01:50:40] Caller 28 (John):  
+And now she has petitioned the Catholic Church for nullification of the past.
+
+[01:50:50] Art Bell:  
+You mean-
+
+[01:50:51] Caller 28 (John):  
+And the Catholic Church has taken her testimony and agrees with her, and they've listed these canons whereby they say, well, no question, he suffered a grave lack of discretion, of judgment, fitness, competency, citing Canon 1095, Article.
 
 [01:51:12] Art Bell:  
 Yeah, actually, you know, the Church does not do this lightly. So you must have done something very terrible.
@@ -2518,10 +2542,10 @@ Hello.
 It's Jeff, your Alberta trucker here.
 
 [01:53:38] Art Bell:  
-Yes, sir. Yeah,
+Yes, sir.
 
 [01:53:39] Caller 30 (Jeff):  
-sitting in Lloydminster, Saskatchewan, where it's balmy minus 32 this morning.
+Yeah, sitting in Lloydminster, Saskatchewan, where it's balmy minus 32 this morning.
 
 [01:53:44] Art Bell:  
 Minus 32 degrees Celsius?
@@ -2533,19 +2557,19 @@ You got it.
 How are the roads?
 
 [01:53:52] Caller 30 (Jeff):  
-Actually, the roads are great. Roads are good. They haven't had any snow for about a week, so they're all
+Actually, the roads are great. Roads are good. They haven't had any snow for about a week, so they're all clean.
 
 [01:53:56] Art Bell:  
-clean. Uh huh. Well, that's still colder than.
+Uh huh. Well, that's still colder than-
 
 [01:53:59] Caller 30 (Jeff):  
 Well, it's warmer than the thirty-nine we had last night when I came through here.
 
 [01:54:03] Art Bell:  
-Yeah. Hey,
+Yeah.
 
 [01:54:03] Caller 30 (Jeff):  
-I was just calling there. I was thinking of a couple things. One was, and people talking about getting ready for the Y2K and things they can use.
+Hey, I was just calling there. I was thinking of a couple things. One was, and people talking about getting ready for the Y2K and things they can use.
 
 [01:54:12] Art Bell:  
 Yes.

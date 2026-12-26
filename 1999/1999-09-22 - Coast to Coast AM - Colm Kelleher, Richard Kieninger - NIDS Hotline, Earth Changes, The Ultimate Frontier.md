@@ -1428,7 +1428,13 @@ Yeah, there's a few funky movies out there though. Different versions of Romeo a
 Yes.
 
 [02:07:28] Caller 5 (Juliet):  
-Anyway, with all this talk, it was very interesting. By the way, listening to your show earlier, thank you. Are you welcome? You and your guest. And what what brought this to mind for me was with the brotherhood, was that I was wondering if anybody, any of your viewers are out there, any of your lady
+Anyway, with all this talk, it was very interesting. By the way, listening to your show earlier. Thank you.
+
+[02:07:35] Art Bell:  
+Oh, you're welcome.
+
+[02:07:35] Caller 5 (Juliet):  
+You and your guest. And what what brought this to mind for me was with the brotherhood, was that I was wondering if anybody, any of your viewers are out there, any of your lady
 
 [02:07:46] Art Bell:  
 listeners. I have listeners.

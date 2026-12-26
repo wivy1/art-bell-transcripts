@@ -2637,10 +2637,10 @@ Hello there.
 Yes, hello.
 
 [02:26:38] Art Bell:  
-Yes, turn your radio off. Turn it
+Yes, turn your radio off. Turn it-
 
 [02:26:40] Caller 29 (Italian Stallion):  
-off. This is Italian Stallion. How you doing?
+Yeah, turn it off. This is Italian Stallion. How you doing?
 
 [02:26:41] Art Bell:  
 All right.

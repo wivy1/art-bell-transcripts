@@ -2458,10 +2458,10 @@ It was. In fact, the oldest book, except for Revelations, which was written abou
 That's quite a segue.
 
 [02:26:55] Caller 34 (Elizabeth):  
-Well, that's
+Well, it's something I'm interested-
 
 [02:26:56] Art Bell:  
-interesting. Or maybe not.
+Maybe- or maybe not.
 
 [02:26:58] Caller 34 (Elizabeth):  
 I have a theory, and I'll present it next time.

@@ -3205,10 +3205,10 @@ Oh, it's truth. It's truth. What's your phone number for calling in a story?
 702-727-1222.
 
 [02:15:07] Caller 87:  
-Seven seven o two seven
+Seven- seven o two seven
 
 [02:15:09] Art Bell:  
-two seven one two two two.
+Seven two seven one two two two.
 
 [02:15:11] Caller 87:  
 Okay.
@@ -3523,10 +3523,10 @@ You know, like kind of an outcrop.
 Yeah, I've got you. I've got you.
 
 [02:27:26] Caller 95 (Seth):  
-And finally, I you know found the rock, but then I, I and there it was. You know, there was like cracks in it and stuff. It was like a rock people could climb on, and I dug around and finally I dug through a bunch of like, debris and leaves and stuff, and I couldn't believe it. There was, there is an old. I found an old piece of, fabric, kind of rotted and stuff, just but, and I kept digging down, and much to my surprise, I found the gold. How much
+And finally, I you know found the rock, but then I, I and there it was. You know, there was like cracks in it and stuff. It was like a rock people could climb on, and I dug around and finally I dug through a bunch of like, debris and leaves and stuff, and I couldn't believe it. There was, there is an old. I found an old piece of, fabric, kind of rotted and stuff, just but, and I kept digging down, and much to my surprise, I found the gold.
 
 [02:28:03] Art Bell:  
-gold, Seth?
+How much gold, Seth?
 
 [02:28:05] Caller 95 (Seth):  
 Six point two pounds.
@@ -3691,10 +3691,10 @@ It's a big one. I mean, it's almost the size of a dog's leg. You know,
 A frog leg the size of a dog's leg stuck in the air intake.
 
 [02:32:16] Caller 99 (Ralph):  
-Stuck in it. You know what I'm saying is the frogmen are out there. Get your weapons now because they're coming. That
+Stuck in it. You know what I'm saying is the frogmen are out there. Get your weapons now because they're coming.
 
 [02:32:25] Art Bell:  
-was it. I guess. Obviously, not a panel-quality story. On our truth or trash line, you're on the air. Hello.
+That was it, I guess. Obviously, not a panel-quality story. On our truth or trash line, you're on the air. Hello.
 
 [02:32:36] Caller 100 (Nancy):  
 Hi. Hello.
@@ -3775,10 +3775,10 @@ Well, this was part of some school that was all together.
 So, so you have got the world's smallest dolphin.
 
 [02:36:42] Caller 101 (Ben):  
-Well, my nephew caught it, so he's going to probably get all the glory. And that's
+Well, my nephew caught it, so he's going to probably get all the glory. And-
 
 [02:36:47] Art Bell:  
-incredible. All right, all right, Ben. Let's see first what they think of this story. Stay right where you are, Ben. This a three and a quarter inch. Do you realize? I mean, hold your finger out-a three and a quarter inch dolphin. What do you think of Ben's story, truth or trash? East of the Rockies, you're on the air.
+That's incredible. All right, all right, Ben. Let's see first what they think of this story. Stay right where you are, Ben. This a three and a quarter inch. Do you realize? I mean, hold your finger out-a three and a quarter inch dolphin. What do you think of Ben's story, truth or trash? East of the Rockies, you're on the air.
 
 [02:37:05] Caller 102:  
 This story… trash.
@@ -3973,10 +3973,10 @@ And underneath there was you know a room where where you can go, and well, we we
 Got about 30 seconds, Oliver.
 
 [02:42:38] Caller 112 (Oliver):  
-Okay, and I told her a plane just crashed, and there was about a hundred and seventy, somewhat dead, and there was one girl that survived, but she. And then about 20 minutes later, I said she's dead. She's
+Okay, and I told her a plane just crashed, and there was about a hundred and seventy, somewhat dead, and there was one girl that survived, but she. And then about 20 minutes later, I said, "She's dead."
 
 [02:42:54] Art Bell:  
-dead.
+She's dead?
 
 [02:42:55] Caller 112 (Oliver):  
 Yeah, in reference to the little girl.

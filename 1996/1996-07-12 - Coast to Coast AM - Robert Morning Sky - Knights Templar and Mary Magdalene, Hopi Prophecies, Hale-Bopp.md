@@ -433,10 +433,7 @@ Of Mary.
 Yeah.
 
 [00:49:44] Art Bell:  
-Ah, and it sounds to me, and you stop me if I'm wrong, but it sounds to me as though
-
-[00:49:50] Art Bell:  
-this is now not just what you are researching, as a scientist would research something, but something that you now believe is true.
+Ah, and it sounds to me, and you stop me if I'm wrong, but it sounds to me as though this is now not just what you are researching, as a scientist would research something, but something that you now believe is true.
 
 [00:50:01] Robert Morning Sky:  
 You mean the existence of Jesus and Mary, etc.?

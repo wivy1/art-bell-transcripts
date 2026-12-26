@@ -2953,16 +2953,16 @@ Station KOLD, which is an oldies kind of a station, a big band type thing. There
 Yes.
 
 [02:27:21] Pat Murphy:  
-There's Radio Free Speech, which talks strictly about government and the limitation of the right of free speech. And in fact, it was that station that took something that Rush did. Look up. I guess this guy has to have no life because he took what had to be hours and hours of Rush programs and sliced them up to say what they have Rush say. So instead
+There's Radio Free Speech, which talks strictly about government and the limitation of the right of free speech. And in fact, it was that station that took something that Rush did. Look up. I guess this guy has to have no life because he took what had to be hours and hours of Rush programs and sliced them up to say what they have Rush say.
 
 [02:27:42] Art Bell:  
-of instead of Rush saying what he normally says, Rush
+So instead of- instead of Rush saying what he normally says, Rush was-
 
 [02:27:45] Pat Murphy:  
-was opposite. Yeah,
+The opposite. Yeah.
 
 [02:27:46] Art Bell:  
-Rush was doing the opposite.
+Rush was doing the opposite?
 
 [02:27:48] Pat Murphy:  
 Yes,
