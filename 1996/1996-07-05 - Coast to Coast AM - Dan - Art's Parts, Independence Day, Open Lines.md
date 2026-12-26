@@ -109,16 +109,40 @@ All right, I'm unable to reach John. I got his answering machine, so I guess we'
 Art, this is Ray in Kansas City.
 
 [00:28:36] Art Bell:  
-Hi, Ray. I'm fine.
+Hi, Ray.
+
+[00:28:36] Caller 2 (Ray):  
+How are you?
+
+[00:28:37] Art Bell:  
+I'm fine.
 
 [00:28:38] Caller 2 (Ray):  
 I've just been wondering. Yeah, I better call you later, Art.
 
 [00:28:45] Art Bell:  
-You better call me later. Well, turn your radio off. That is number one. Okay. Reach over and turn that sucker off. Okay.
+You better call me later?
+
+[00:28:47] Caller 2 (Ray):  
+Well-
+
+[00:28:47] Art Bell:  
+Turn your radio off. That is number one. Okay? Reach over and-
+
+[00:28:51] Caller 2 (Ray):  
+Okay.
+
+[00:28:52] Art Bell:  
+Turn that sucker off. Okay?
 
 [00:28:55] Caller 2 (Ray):  
-I called you a few months ago about the international conspiracy to form a global government. Yeah. You know, I've been listening a lot to shortwave, and I've heard that some terrible things could possibly happen at the Olympics.
+I called you a few months ago about the international conspiracy to form a global government.
+
+[00:29:01] Art Bell:  
+Yeah.
+
+[00:29:04] Caller 2 (Ray):  
+You know, I've been listening a lot to shortwave, and I've heard that some terrible things could possibly happen at the Olympics.
 
 [00:29:13] Art Bell:  
 Well, there were two shakeups at the Olympics today. Matter of fact, one Olympic security guard was hit by a stray bullet, and somebody else crashed through one of the barriers. So it's not an auspicious beginning.
@@ -145,7 +169,7 @@ Turn your radio off.
 Okay.
 
 [00:31:00] Art Bell:  
-That's sweet.
+That's g-
 
 [00:31:00] Caller 3 (Don):  
 Is this Art Bell?
@@ -154,7 +178,13 @@ Is this Art Bell?
 Yes.
 
 [00:31:02] Caller 3 (Don):  
-Oh hi. Hi. I am Don. I'm calling from California, and I just wanted to say how much I really enjoy your show.
+Oh, hi.
+
+[00:31:03] Art Bell:  
+Hi.
+
+[00:31:04] Caller 3 (Don):  
+I am Don. I'm calling from California, and I just wanted to say how much I really enjoy your show.
 
 [00:31:09] Art Bell:  
 Ah, that's sweet. Where in California are you?
@@ -163,10 +193,10 @@ Ah, that's sweet. Where in California are you?
 I'm in Santa Maria. It's just about 20 miles.
 
 [00:31:18] Art Bell:  
-Oh, I know where it is. That's KSMA. Oh
+Oh, I know where it is. That's KSMA.
 
 [00:31:20] Caller 3 (Don):  
-Yeah.
+Oh, yeah.
 
 [00:31:21] Art Bell:  
 Yes, indeed. All right. Well, how old are you?
@@ -181,7 +211,7 @@ I'm 26.
 Oh, thank you. I love you.
 
 [00:31:30] Art Bell:  
-Love you. Do a lot of people tell you that?
+Do a lot of people tell you that?
 
 [00:31:34] Caller 3 (Don):  
 Oh yeah, I get that quite a lot actually.
@@ -220,10 +250,13 @@ Bye bye.
 Bye bye. That's very nice. Yes, you may have noticed I don't follow any particular format. We just do whatever we do on any given night. That's the way I like it, and so this program is never, ever predictable. East of the Rockies, you're on the air. Good morning.
 
 [00:32:23] Caller 4:  
-All right. When did this Tinsel incident happen?
+Art, when did this Tinsel incident happen?
 
 [00:32:25] Art Bell:  
 Today.
+
+[00:32:26] Caller 4:  
+Today?
 
 [00:32:26] Art Bell:  
 Oh, you mean when did it originally occur?
@@ -250,10 +283,10 @@ No. The recent aspect to it is it just got to me.
 Ah.
 
 [00:32:46] Art Bell:  
-So wonderful. Okay,
+So wonderful.
 
 [00:32:47] Caller 4:  
-That explains it. Because something like that would have made the papers.
+Okay, that explains it. Because something like that would have made the papers.
 
 [00:32:50] Art Bell:  
 Yeah, Silver Chaff.
@@ -274,7 +307,19 @@ Utica. Well, I'm not real happy about having it. That's why I tried to call that
 Yeah.
 
 [00:33:03] Art Bell:  
-As a matter of fact, maybe I'll try later in the show at, say, 3 o'clock or something my time. That'd be 6 o'clock your time. So we'll see. Yeah.
+As a matter of fact, maybe I'll try later in the show at, say, 3 o'clock or something my time. That'd be 6 o'clock your time.
+
+[00:33:08] Caller 4:  
+Yeah.
+
+[00:33:10] Art Bell:  
+So we'll see.
+
+[00:33:10] Caller 4:  
+Yeah.
+
+[00:33:11] Art Bell:  
+Mm-hmm.
 
 [00:33:11] Caller 4:  
 Okay, thanks, sir.
