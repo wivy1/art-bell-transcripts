@@ -899,7 +899,7 @@ Oh, I know a lot of yogis have.
 There's a fellow, and I got a lot of information on this fellow. His name is Swami Rama. Have you ever heard of Swami Rama? Swami Rama is a Himalayan, was a Himalayan yoga master. Grew up in the Himalayan mountains of India, and in the '60s came to the United States and began traveling in the Western countries to teach meditation and yoga. In the spring and autumn of 1970, he conducted at the request of the Menninger Foundation. This is a research establishment in Topeka, Kansas, with a long respected history. They were running a voluntary controls research program, and among the people that they invited to investigate with Swami Rama, there's another fellow, Jack Schwarz, who also demonstrated extraordinary voluntary controls of the mind and body, and demonstrated telekinesis and so on under very stringent laboratory conditions. Despite what the Amazing Randi might claim as scientists having the wool pulled over their eyes.
 
 [01:20:17] Art Bell:  
-Now, shouldn't this video cost Randi a million bucks?
+Now, shouldn't this video cost Randi 1 million bucks?
 
 [01:20:23] Neil Slade:  
 Yeah, it should, shouldn't it?
@@ -911,7 +911,7 @@ Yes, it should.
 It really should.
 
 [01:20:26] Art Bell:  
-It should make Randi's million bucks.
+It should make Randi's 1 million bucks.
 
 [01:20:28] Neil Slade:  
 Well, you know, I'll- I should pass that along to Lawrence and say, "Hey, listen, here's an easy million," and I'll mention that to him.

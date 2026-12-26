@@ -371,7 +371,7 @@ Right.
 You given that one any thought?
 
 [00:25:02] Vincent Lords:  
-I absolutely. I'm willing to do that. Take the million dollars and donate it to a charity. Like I said, I'm not doing this for money. You know. However, if some good can come out of this, then absolutely, I invite anybody that doubts it.
+I absolutely. I'm willing to do that. Take the $1 million and donate it to a charity. Like I said, I'm not doing this for money. You know. However, if some good can come out of this, then absolutely, I invite anybody that doubts it.
 
 [00:25:15] Art Bell:  
 You would donate it all to a charity?
@@ -398,7 +398,7 @@ If you really can levitate,
 Right.
 
 [00:25:37] Art Bell:  
-You deserve a million dollars, maybe more.
+You deserve $1 million, maybe more.
 
 [00:25:39] Vincent Lords:  
 Yeah. You know what I'm also scared of?

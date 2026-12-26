@@ -1232,7 +1232,7 @@ And how many field investigation teams do you think that would fund for one year
 Well, I don't know the answer to that. You may know better than I.
 
 [01:32:36] Art Bell:  
-Well, look. First of all, in the world of budgets for scientific work, four to five million dollars a year, despite what that caller might have thought, is a trivial, insignificant amount of money.
+Well, look. First of all, in the world of budgets for scientific work, $4 million to $5 million a year, despite what that caller might have thought, is a trivial, insignificant amount of money.
 
 [01:32:51] Seth Shostak:  
 Well, of course that's right.
@@ -2123,7 +2123,7 @@ And it's raining, of course.
 It's raining here too.
 
 [02:34:15] Caller 11 (Donna):  
-My question is extremely pragmatic. I'm going back to funding and the monies. Seth, I heard you say that you're working on a budget of four to five million dollars a year. Is that correct?
+My question is extremely pragmatic. I'm going back to funding and the monies. Seth, I heard you say that you're working on a budget of $4 million to $5 million a year. Is that correct?
 
 [02:34:25] Seth Shostak:  
 That is correct, Donna.

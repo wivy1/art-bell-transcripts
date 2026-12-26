@@ -1534,7 +1534,7 @@ Right? Well, you know, I had this weird idea that somebody would be interested i
 Right here,
 
 [01:32:53] Albert Taylor:  
-I was waiting for this money. I sold about maybe equivalent of one hundred thousand dollars worth of books, which would have paid for my printing bill and paid for my rent and probably started supporting me a little bit.
+I was waiting for this money. I sold about maybe equivalent of $100,000 worth of books, which would have paid for my printing bill and paid for my rent and probably started supporting me a little bit.
 
 [01:33:06] Art Bell:  
 Sure.
