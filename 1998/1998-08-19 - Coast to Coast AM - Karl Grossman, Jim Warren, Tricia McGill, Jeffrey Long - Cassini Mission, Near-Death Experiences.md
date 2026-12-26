@@ -848,7 +848,7 @@ We thought we'd lost you and the baby. I don't understand how. It's an absolute 
 Sure.
 
 [01:09:43] Tricia McGill:  
-Then later on, the nurse came in and she told the nurse. Now, the nurse had been used to hearing these kinds of tales, so the nurse thought, " Gosh, you know, I better listen to this woman because obviously nobody else wanted to be bothered with this weird woman." And she said, " You know, there is a red sticker on the ceiling fan, and it was in German, which didn't bother her. She could still read the sticker even though she was Polish, right? But nevertheless, that doesn't seem to be a problem when you're in this state. So the nurse ordered an orderly to go down and get a ladder, and they climbed up and confirmed that there was a sticker indeed on the underside of the ceiling fan.
+Then later on, the nurse came in and she told the nurse. Now, the nurse had been used to hearing these kinds of tales, so the nurse thought, "Gosh, you know, I better listen to this woman because obviously nobody else wanted to be bothered with this weird woman." And she said, " You know, there is a red sticker on the ceiling fan, and it was in German, which didn't bother her. She could still read the sticker even though she was Polish, right? But nevertheless, that doesn't seem to be a problem when you're in this state. So the nurse ordered an orderly to go down and get a ladder, and they climbed up and confirmed that there was a sticker indeed on the underside of the ceiling fan.
 
 [01:10:25] Art Bell:  
 Wow!

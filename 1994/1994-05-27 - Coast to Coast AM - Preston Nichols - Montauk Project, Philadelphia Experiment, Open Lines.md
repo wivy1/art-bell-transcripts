@@ -139,7 +139,7 @@ Well, after the stealth technology was developed, it was suggested that this is 
 
 Congress said, " No, we don't want this. This is mind control. This is too politically active. They were setting up to research literally mind control technologies.
 
-They went to the military and said, " Would you be interested in this kind of a weapon?" Of course, this is every tactician's dream. So the military said, " Yes, we are," and they gave them the old Montauk Air Force Station, which is only about forty miles away from Brookhaven Labs, that they can do this stuff in secrecy and not be under the watchful eye of the congressional committees.
+They went to the military and said, "Would you be interested in this kind of a weapon?" Of course, this is every tactician's dream. So the military said, "Yes, we are," and they gave them the old Montauk Air Force Station, which is only about forty miles away from Brookhaven Labs, that they can do this stuff in secrecy and not be under the watchful eye of the congressional committees.
 
 [00:10:16] Art Bell:  
 Well, when you say mind control, what exactly were they able to do to a person?

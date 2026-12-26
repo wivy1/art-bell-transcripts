@@ -240,7 +240,7 @@ All right, hold it right there, Richard. We'll be right back to you.
 [00:20:44] Art Bell:  
 Hi everybody, I'm Art Bell, and it's good to be here. Richard C. Hoagland is with us for an update, and we're going to ask him in a moment about the photographs that are on the internet and how to look at them.
 
-I've received a lot of email regarding the photographs that are up on my website, and I want to preface what I'm going to ask by saying that I received first a piece of email typical of some I have received that have said, " Simply, you've got to be kidding. This is just a bunch of blurry gobbledygook. What can we discern from these photographs? Nothing."
+I've received a lot of email regarding the photographs that are up on my website, and I want to preface what I'm going to ask by saying that I received first a piece of email typical of some I have received that have said, "Simply, you've got to be kidding. This is just a bunch of blurry gobbledygook. What can we discern from these photographs? Nothing."
 
 So what I thought it would be useful to do for all of you is to ask Richard how to look at these photographs, what they are seeing. Take what you consider a couple of the best photos, Richard, and explain to the people, if you would, it'll help a lot what they're seeing.
 

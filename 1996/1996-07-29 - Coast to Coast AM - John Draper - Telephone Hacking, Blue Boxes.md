@@ -4291,7 +4291,7 @@ Now back to Captain Crunch. Captain, are you there?
 Yep.
 
 [02:40:46] Art Bell:  
-All right. I've got a fax here from. It says, " Good morning, Art. I work as a telephone operator doing the graveyard shift at the Grand. Well, a hotel in San Francisco. I'm not going to give the name. I can always tell," she says, " when a PBX hacker is calling in to access a hotel line. Most common way is they pose as a Pac Bell or AT&T employee, and they say they're having a problem calling his or her office, and will call our hotel and ask to be connected to an operator with a telephone company. Oh, I see what they're doing now. I see what they're doing. So is that is that a new a new way to hack to get free calls? Apparently so. Oh,
+All right. I've got a fax here from. It says, "Good morning, Art. I work as a telephone operator doing the graveyard shift at the Grand. Well, a hotel in San Francisco. I'm not going to give the name. I can always tell," she says, " when a PBX hacker is calling in to access a hotel line. Most common way is they pose as a Pac Bell or AT&T employee, and they say they're having a problem calling his or her office, and will call our hotel and ask to be connected to an operator with a telephone company. Oh, I see what they're doing now. I see what they're doing. So is that is that a new a new way to hack to get free calls? Apparently so. Oh,
 
 [02:41:37] John Draper:  
 I've known quite some time that ever since they did the 10 xxx codes, so it's like 10288 for AT&T. You know, the A dial before the number.

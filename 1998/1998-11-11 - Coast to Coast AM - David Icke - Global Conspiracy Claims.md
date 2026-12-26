@@ -665,7 +665,7 @@ I probably took 20.
 Right, that was at the site. Like I said, there was a lot of problems with the darkness and the canopy was very heavy. I'm surprised that any of the video came out at all. In fact, if you listen to the audio, I am so distraught because through the viewfinder of the video camera, I could not see the obelisk half of the time.
 
 [00:55:10] Art Bell:  
-Actually, you kept saying, is this damn thing working?Is it working?
+Actually, you kept saying, is this damn thing working? Is it working?
 
 [00:55:18] Jonathan Reed:  
 Well, now that after realizing what happened, all I can assume is that the closer I was to the obelisk, the more distortion would happen with the video camera.

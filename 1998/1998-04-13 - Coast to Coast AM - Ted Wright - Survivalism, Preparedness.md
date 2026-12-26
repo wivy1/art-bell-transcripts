@@ -476,7 +476,7 @@ You're right. The big news could still be tomorrow when they do the city, becaus
 Yeah, me too.
 
 [00:32:07] Art Bell:  
-And he said, " You know, you're beginning to sound more like me than me." And I said, " That may be true, but we went through hell with this last photograph, and so I'm just I'll knock on wood. We'll see. All right, you take care. We'll see. Why am I pessimistic? I don't know. Because of what we went through with this last photograph. Surprised that Richard all of a sudden thinks it's going to be a clean shake this time. I'm not sure I feel that way, but I would be happily proven wrong if they get a good, clear photograph, and it proves unambiguously that these objects are not tricks of light and shadow. Then we are really off to the races in more ways than one, boy, society has got a real paradigm to turn over, don't they? Wildcard line, you're on the air.
+And he said, "You know, you're beginning to sound more like me than me." And I said, " That may be true, but we went through hell with this last photograph, and so I'm just I'll knock on wood. We'll see. All right, you take care. We'll see. Why am I pessimistic? I don't know. Because of what we went through with this last photograph. Surprised that Richard all of a sudden thinks it's going to be a clean shake this time. I'm not sure I feel that way, but I would be happily proven wrong if they get a good, clear photograph, and it proves unambiguously that these objects are not tricks of light and shadow. Then we are really off to the races in more ways than one, boy, society has got a real paradigm to turn over, don't they? Wildcard line, you're on the air.
 
 [00:33:09] Caller 7 (Bob):  
 Yeah, Art, this is Bob in Montana.
@@ -2063,7 +2063,7 @@ No, it's it's not too serious. He may or may not have to go for an operation for
 Okay.
 
 [02:18:48] Art Bell:  
-But assuming that he doesn't have to go for the operation, he'll be with us next Thursday. All right. Okay. Thank you very much. He's. I'm telling you, he told me straight out on the phone, “Art, we know it's true,” referring to the Catholic Church. He said, "Why do you think we have these observatories?" Cardinal Balducci, I think it is, is saying publicly, all over the Italian media, that the Church now knows it's true. I mean, this really is quite remarkable, and Father Martin said, " Yes, Art, it's true." And so, we'll talk about it with him next week. West of the Rockies, you're on the air. Hi.
+But assuming that he doesn't have to go for the operation, he'll be with us next Thursday. All right. Okay. Thank you very much. He's. I'm telling you, he told me straight out on the phone, “Art, we know it's true,” referring to the Catholic Church. He said, "Why do you think we have these observatories?" Cardinal Balducci, I think it is, is saying publicly, all over the Italian media, that the Church now knows it's true. I mean, this really is quite remarkable, and Father Martin said, "Yes, Art, it's true." And so, we'll talk about it with him next week. West of the Rockies, you're on the air. Hi.
 
 [02:19:33] Caller 20:  
 Hello. Hello. How are you, Art?

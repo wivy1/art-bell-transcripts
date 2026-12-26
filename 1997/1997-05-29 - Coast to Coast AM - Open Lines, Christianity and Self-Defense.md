@@ -2671,7 +2671,7 @@ No.
 See, tonight was the first time.
 
 [02:28:23] Art Bell:  
-I see. All right. Yeah, that's right. So Wayne Green was on a guy, and we were talking about this, and I shut down the lines for everything else, and I had dentists call in, and I said, " Is it true or not?" And I'll be damned if a couple of dentists didn't call in and say, " Well, yes, actually, it is true that when they use mercury in fillings and fill with root canals, that kind of thing, there is indeed the possibility, particularly if it deteriorates. You know how, like, when you get a filling and then years later it kind of starts falling apart.
+I see. All right. Yeah, that's right. So Wayne Green was on a guy, and we were talking about this, and I shut down the lines for everything else, and I had dentists call in, and I said, "Is it true or not?" And I'll be damned if a couple of dentists didn't call in and say, " Well, yes, actually, it is true that when they use mercury in fillings and fill with root canals, that kind of thing, there is indeed the possibility, particularly if it deteriorates. You know how, like, when you get a filling and then years later it kind of starts falling apart.
 
 [02:28:53] Caller 33 (Gary):  
 Yes,

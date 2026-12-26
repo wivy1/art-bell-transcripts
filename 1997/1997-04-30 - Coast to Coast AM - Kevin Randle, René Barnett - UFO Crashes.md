@@ -601,7 +601,7 @@ Which is one of the reasons I have an unlisted phone number. I don't want these 
 I understand.
 
 [00:58:18] Kevin Randle:  
-Yes. But that's it. The news media, unfortunately, has got to get their story right now, this minute, and tomorrow we'll have another one, and we have to get it right now, this minute. And they're not interested in what the truth is. I was at the offices of the Chicago Tribune, and the reporter told me never, never tell this story. We were talking about again the case at Roswell, and one of the editors says, " Well, I don't believe in that stuff." And I said, " Well, there's been a government cover-up, and I can prove it. I have the documentation. I mean, the documentation is there. I have a have a book coming out called Conspiracy of Silence, and the documentation is presented, and they're showing that there was an attempt to suppress UFO information. And the attitude of the editor, senior editors at the Chicago Tribune, is we don't care what the documentation says; we don't believe this stuff.
+Yes. But that's it. The news media, unfortunately, has got to get their story right now, this minute, and tomorrow we'll have another one, and we have to get it right now, this minute. And they're not interested in what the truth is. I was at the offices of the Chicago Tribune, and the reporter told me never, never tell this story. We were talking about again the case at Roswell, and one of the editors says, "Well, I don't believe in that stuff." And I said, " Well, there's been a government cover-up, and I can prove it. I have the documentation. I mean, the documentation is there. I have a have a book coming out called Conspiracy of Silence, and the documentation is presented, and they're showing that there was an attempt to suppress UFO information. And the attitude of the editor, senior editors at the Chicago Tribune, is we don't care what the documentation says; we don't believe this stuff.
 
 [00:59:08] Art Bell:  
 That's right. Well, and that's it.
@@ -619,7 +619,7 @@ Bop was a much better comet.
 Sure, we can only go by what they said, but the press roundly ignored that and told the story the way they wanted to tell it.
 
 [00:59:32] Kevin Randle:  
-But the press always tells the story the way they want to tell it, regardless of what the facts are. They get it in their mind that this is the way the story is, and then you have a very hard time of convincing them that that it's not that way. They have their own agenda. The New York Times is the best example of that. When the Air Force came out with the report in 1995 that said, " Well, we can explain Roswell as a weather balloon," didn't look at the story where the Air Force says, " You know, back in 1947, we said it was a weather balloon. We checked our weather records. We we lied back in 1947, and what we discovered is it was a weather balloon.
+But the press always tells the story the way they want to tell it, regardless of what the facts are. They get it in their mind that this is the way the story is, and then you have a very hard time of convincing them that that it's not that way. They have their own agenda. The New York Times is the best example of that. When the Air Force came out with the report in 1995 that said, "Well, we can explain Roswell as a weather balloon," didn't look at the story where the Air Force says, " You know, back in 1947, we said it was a weather balloon. We checked our weather records. We we lied back in 1947, and what we discovered is it was a weather balloon.
 
 [01:00:06] Art Bell:  
 That's right, crazy.

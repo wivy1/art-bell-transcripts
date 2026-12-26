@@ -1496,7 +1496,7 @@ And the one two days ago that wasn't the one.
 Okay.
 
 [01:45:07] Caller 19 (Janey):  
-Okay. The other thing is two nights ago, about eleven thirty. It's been raining all day. I remembered my new aviaria birds outside, and I wanted to go out and check on them. It's about eleven thirty at night, dark, cold, rainy, and I hear something rattling in the bushes. So I'm not afraid, and I just say, " Who's out there?" And I start going out to see what's in the bushes, and and I'm going, " Show yourself or get out of here. And all of a sudden, I remembered you talking about sending somebody into the woods, and I started laughing so hard I practically sat down in the mud.
+Okay. The other thing is two nights ago, about eleven thirty. It's been raining all day. I remembered my new aviaria birds outside, and I wanted to go out and check on them. It's about eleven thirty at night, dark, cold, rainy, and I hear something rattling in the bushes. So I'm not afraid, and I just say, "Who's out there?" And I start going out to see what's in the bushes, and and I'm going, " Show yourself or get out of here. And all of a sudden, I remembered you talking about sending somebody into the woods, and I started laughing so hard I practically sat down in the mud.
 
 [01:45:46] Art Bell:  
 You mean the inevitable woman in a low-cut blouse?

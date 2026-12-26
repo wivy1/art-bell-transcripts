@@ -2957,7 +2957,7 @@ It does.
 What is the Order of the Quest? Out of curiosity,
 
 [02:10:44] Caller 22:  
-The Order of the Quest and the Jason Society are the new societies that were developed between the heads of the Trilateral Commission and the Council of Foreign Relations ( CFR). These are the people that are.
+The Order of the Quest and the Jason Society are the new societies that were developed between the heads of the Trilateral Commission and the Council of Foreign Relations (CFR). These are the people that are.
 
 [02:10:57] Art Bell:  
 And what what? Order of the Quest. What and Jason? What are the goals of these organizations?

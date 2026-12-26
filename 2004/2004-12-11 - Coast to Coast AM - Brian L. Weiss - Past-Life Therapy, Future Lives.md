@@ -1510,7 +1510,7 @@ Well, it gets back to that thing about this being a test, a school. Do we really
 Okay, well, hold on, we're at the bottom of the hour. Dr. Brian Weiss is my guest. I'm Art Bell. Past and future lives, what we're talking about. This is the man who's done the research with very heavy credentials. If you have questions, that's why we're here.
 
 [02:32:51] Ross Mitchell (recording):  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222 . To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:33:32] Art Bell:  
 Boy, there is so much intuitive wisdom in much of the music. Have you noticed? You actually sit down and listen to the words. There is just a great deal of intuitive wisdom-the kind of wisdom that you wouldn't think would come to young musicians like this, but it did, didn't it? Dr. Brian Weiss is my guest, and he'll be right back with you.

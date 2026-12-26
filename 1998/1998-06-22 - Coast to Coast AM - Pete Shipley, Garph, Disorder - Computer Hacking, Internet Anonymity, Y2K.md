@@ -638,7 +638,7 @@ Something. One of the your Dr. Rice on Friday an interesting gentleman to have o
 You noticed that also.
 
 [00:50:47] Caller 9 (Steve):  
-Oh yeah, certainly. He was stuttering and stammering, and he was saying an awful lot of " you know"s, whereas before he was going on in a complete.
+Oh yeah, certainly. He was stuttering and stammering, and he was saying an awful lot of "you know"s, whereas before he was going on in a complete.
 
 [00:50:53] Art Bell:  
 Well, as you know, I yes, thank you. I read a fax to that effect, and then you know the second time that he started talking about the face, I listened closely, being alerted by the fax, and I began to hear it myself. But he was an awfully nice guy. Is an awfully nice guy. I would imagine now he is winging his way toward the Arctic from Canada. I'm Art Bell, and this is Coast to Coast AM.

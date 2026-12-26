@@ -1364,7 +1364,7 @@ You're seeing things. You're one of those conspiracy theorists. Well, the histor
 Richard, what about Shore? He should be available to you.
 
 [01:38:51] Richard C. Hoagland:  
-Well, I think he was going. I think he's also in Cairo. I have not called him because I just haven't called him because I expected to get the call from Said. But tomorrow, in my copious spare time, I am actually going to let sleeping dogs ( serious pun intended) lie here, because I'm going to lay out what's going to happen, and we'll just see whether it takes place according to what we figured out.
+Well, I think he was going. I think he's also in Cairo. I have not called him because I just haven't called him because I expected to get the call from Said. But tomorrow, in my copious spare time, I am actually going to let sleeping dogs (serious pun intended) lie here, because I'm going to lay out what's going to happen, and we'll just see whether it takes place according to what we figured out.
 
 [01:39:17] Art Bell:  
 And what exactly do you think will occur?

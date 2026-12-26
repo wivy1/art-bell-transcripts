@@ -3382,7 +3382,7 @@ Haven't been to an English mass ever. And
 Well, you're a lot safer than those that
 
 [03:08:52] Caller 20 (Marla):  
-Have. So I I found myself really having a hard time dealing with aliens. And and when you said okay, they are diabolical." Diabolical. I thought, " Okay, in my heart of hearts, that's what I've always thought." But I thought, " Well, okay, maybe they aren't because I hear these people say that." But it also makes you doubt your religion. It makes you doubt God.
+Have. So I I found myself really having a hard time dealing with aliens. And and when you said okay, they are diabolical." Diabolical. I thought, "Okay, in my heart of hearts, that's what I've always thought." But I thought, "Well, okay, maybe they aren't because I hear these people say that." But it also makes you doubt your religion. It makes you doubt God.
 
 [03:09:17] Kathleen A. Keating:  
 That's the whole idea behind it.

@@ -416,7 +416,7 @@ The only thing I've been able to do that's consistent is diagnose people, which,
 All right, question for you: Is this something that just is always present when you meet somebody, or do you call it up on demand or what?
 
 [00:43:50] Barry Taff:  
-Both. It's for example, I remember one instance: I went to see a movie with some friends, sat down in the seats in the theater, and I started and there's someone to my left. I don't know, a stranger sitting there, and I suddenly developed an acute pain in my left kidney, and it was killing me. But I didn't have it before I sat down, and you know, I'm in good health, and I thought this is odd, and I turned to the person and said, " This is going to sound really weird, but do you have a like a weak or a painful left kidney, and she said, " Yeah, how did you know?"
+Both. It's for example, I remember one instance: I went to see a movie with some friends, sat down in the seats in the theater, and I started and there's someone to my left. I don't know, a stranger sitting there, and I suddenly developed an acute pain in my left kidney, and it was killing me. But I didn't have it before I sat down, and you know, I'm in good health, and I thought this is odd, and I turned to the person and said, " This is going to sound really weird, but do you have a like a weak or a painful left kidney, and she said, "Yeah, how did you know?"
 
 [00:44:18] Art Bell:  
 Oh my!
@@ -722,7 +722,7 @@ It's quite extraordinary.
 Go ahead.
 
 [01:19:56] Barry Taff:  
-1976\. A student, UCLA, comes in our parapsychology lab, and he tells us of an incredible series of events that transpired at this house on Hollymont Drive in the Hollywood Hills. And he said that this woman walked in, and a throne chair flew across the room and pinned to the wall. A kettle came off the stove, flying through the air under its own power, dumped water over her head. That cabbage was flying around the house with a knife and it's chasing people. And I said, " Did you see this?" He goes, " Yes, we were all there." I said, " Is there any way we can gain access to this house?" He goes, " Of course. Let me, you know, make some calls." And subsequently, we ended up at this house owned by a man named Don Jolly, who was a banker. And while the first night we were there, all hell broke loose. Things started flying around the house. Objects took off and flew at people.
+1976\. A student, UCLA, comes in our parapsychology lab, and he tells us of an incredible series of events that transpired at this house on Hollymont Drive in the Hollywood Hills. And he said that this woman walked in, and a throne chair flew across the room and pinned to the wall. A kettle came off the stove, flying through the air under its own power, dumped water over her head. That cabbage was flying around the house with a knife and it's chasing people. And I said, "Did you see this?" He goes, "Yes, we were all there." I said, "Is there any way we can gain access to this house?" He goes, "Of course. Let me, you know, make some calls." And subsequently, we ended up at this house owned by a man named Don Jolly, who was a banker. And while the first night we were there, all hell broke loose. Things started flying around the house. Objects took off and flew at people.
 
 [01:20:49] Art Bell:  
 You saw this with the owners.

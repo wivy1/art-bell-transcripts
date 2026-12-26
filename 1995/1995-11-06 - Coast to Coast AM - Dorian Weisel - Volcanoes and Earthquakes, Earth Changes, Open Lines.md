@@ -1617,7 +1617,7 @@ I mean, where is this thing? You came to dance with a volatile volcano, and the 
 Yes, but Dorian, a little while ago you said it's insanity that the people in Mexico City are where they are.
 
 [02:03:58] Dorian Weisel:  
-That it is a it is is their choice. And so, if we tell everyone in Southern California every which way that we can that that place is a rock and roll geologic haven, and that they say, " Why God?" But they just turn around, go back to life. It's that to me is what I refer to as the insanity. A guy who says, " But I mean, I live here, and if it takes my home, if it takes my life, if it takes my invested energy, and I accept that dance. Then let him do whatever he wants.
+That it is a it is is their choice. And so, if we tell everyone in Southern California every which way that we can that that place is a rock and roll geologic haven, and that they say, "Why God?" But they just turn around, go back to life. It's that to me is what I refer to as the insanity. A guy who says, " But I mean, I live here, and if it takes my home, if it takes my life, if it takes my invested energy, and I accept that dance. Then let him do whatever he wants.
 
 [02:04:33] Art Bell:  
 And that would be you.

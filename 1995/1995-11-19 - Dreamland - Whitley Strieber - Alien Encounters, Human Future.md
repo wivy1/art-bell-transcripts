@@ -675,7 +675,7 @@ What these people are being exposed to it. Because if they are being exposed to 
 Well, the hypothesis given by Mr. Hoagland was, put simply, you take them down the long elevator to the bottom and you show them some secrets that make their little squabble look like absolute baloney. And he was hoping that there could be some camera shots of them if there is an agreement and their faces as they come out, just to try and judge what it is they might have seen, it's a fascinating hypothesis.
 
 [01:02:19] Whitley Strieber:  
-Well, indeed, and I was also struck by it. I thought it was very strange that Wright-Patt had been chosen, and I even made some inquiries about it among friends who might or might not know what what the why. And the theory was that it was so secure. So I immediately started asking, " Well, why is it so secure? Why that particular airbase would be so secure?" And said, " Oh, it's the most secure facility in the United States.
+Well, indeed, and I was also struck by it. I thought it was very strange that Wright-Patt had been chosen, and I even made some inquiries about it among friends who might or might not know what what the why. And the theory was that it was so secure. So I immediately started asking, "Well, why is it so secure? Why that particular airbase would be so secure?" And said, " Oh, it's the most secure facility in the United States.
 
 [01:02:45] Art Bell:  
 Camp David's very secure too.

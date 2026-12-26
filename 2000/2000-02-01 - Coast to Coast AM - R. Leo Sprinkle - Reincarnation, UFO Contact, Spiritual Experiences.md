@@ -473,7 +473,7 @@ And then people get discouraged and confused, and rather than sift through it, w
 So, if the real thing comes along, they just automatically reject it.
 
 [00:53:34] R. Leo Sprinkle:  
-I think so. So many people I've talked with, they said, " Well, the government said there is no such thing as flying saucer." I said, " Where did you hear that?" Well, you know, everybody who has these sightings gets ridiculed. I said, " Right, ridicule is the way to kill the messenger these days. Instead of well, although there are some people who've been killed, I think because of their investigations, but but still, in general, the best way that those in power have decided to deal with it is to ridicule those of us who describe our experiences, and that way, destroying the credibility.
+I think so. So many people I've talked with, they said, "Well, the government said there is no such thing as flying saucer." I said, "Where did you hear that?" Well, you know, everybody who has these sightings gets ridiculed. I said, " Right, ridicule is the way to kill the messenger these days. Instead of well, although there are some people who've been killed, I think because of their investigations, but but still, in general, the best way that those in power have decided to deal with it is to ridicule those of us who describe our experiences, and that way, destroying the credibility.
 
 Yeah, right.
 
@@ -792,7 +792,7 @@ Oh yeah.
 You know, if the average person is thrust into this kind of situation, they probably question their sanity and a lot of other really nasty things. Oh,
 
 [01:27:35] R. Leo Sprinkle:  
-I've had so many people say to me, " Do you think these experiences happen?" And I said, " Well, I don't know whether it's true for you, but other people have these kind of experiences. Oh, they said, " I wish you'd tell me I'm crazy, ' cause it'd be easier to deal with it than to have to learn how to be responsible and be more mature in dealing with it." So, yeah, the the choice to go crazy is a difficult one for many people, and some people choose to go crazy.
+I've had so many people say to me, "Do you think these experiences happen?" And I said, " Well, I don't know whether it's true for you, but other people have these kind of experiences. Oh, they said, "I wish you'd tell me I'm crazy, 'cause it'd be easier to deal with it than to have to learn how to be responsible and be more mature in dealing with it." So, yeah, the the choice to go crazy is a difficult one for many people, and some people choose to go crazy.
 
 [01:28:07] Art Bell:  
 Our wild card line, you're on the air with Professor Sprinkle. I'm Art Bell. Hi.
@@ -1098,7 +1098,7 @@ Oh, I see. I didn't know how much of it was physical and how much it was emotion
 No, I've done a lot of reading about this.
 
 [01:49:06] R. Leo Sprinkle:  
-Well, the comment is well taken. That many people argue that going from one life to another, if we remembered everything about the past, then we might be flooded with more than we could deal with. And I remember talking with my wife one time when we were jogging early in the morning and the sun was coming over the hill. And I said, " This is great. Let's get together in the next lifetime." And she said, " Please, one life at a time.
+Well, the comment is well taken. That many people argue that going from one life to another, if we remembered everything about the past, then we might be flooded with more than we could deal with. And I remember talking with my wife one time when we were jogging early in the morning and the sun was coming over the hill. And I said, "This is great. Let's get together in the next lifetime." And she said, " Please, one life at a time.
 
 [01:49:33] Caller 5:  
 Well, see, I agree because if if we knew, some years ago there was some. I didn't see the movie, and and I, it was some goofy movie about some billionaire who, for one month, was challenged to be a street person, but he knew that after one month he would go back to his normal life, and so.

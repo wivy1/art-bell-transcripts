@@ -1100,7 +1100,7 @@ Judgments?
 Judgments. Yeah. In other words, if you have a panoramic life review- Actually, we don't have enough time to do this before the break. We'll do it right after the break. So stay right there, Kevin. Kevin Ryerson is my guest. This is Coast to Coast AM.
 
 [01:41:02] Ross Mitchell (recording):  
-To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295 . To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:41:54] Art Bell:  
 You know it's really interesting. Interviewed, Simon and Garfunkel said these words really had no meaning. It's like an impressionistic painting. But they do have meaning, don't they?

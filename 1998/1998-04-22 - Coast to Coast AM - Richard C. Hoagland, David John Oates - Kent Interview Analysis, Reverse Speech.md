@@ -143,7 +143,7 @@ That I was going to get to that.
 We will protect you.
 
 [00:13:02] Richard C. Hoagland:  
-I offered him my hospitality. Yes. I said, " I hope you're not allergic to cats because I've got three." And well, I was doing anything to try to get him to come back down to the human level because this guy sounded on the edge of forever. He really sounded like somebody who's poised to jump off a bridge. I agree. And that kind of caught him up. And he said, " He says you're really serious about this." I said, " Absolutely," and I had Nick and Dana here, and I said, " You show up. Don't tell me when, what flight, whatever, or what bus. I said you show up and call me, and we'll have you picked up. I said you will be absolutely safe here. Nobody is going to pull anything if you're here. Nobody.
+I offered him my hospitality. Yes. I said, "I hope you're not allergic to cats because I've got three." And well, I was doing anything to try to get him to come back down to the human level because this guy sounded on the edge of forever. He really sounded like somebody who's poised to jump off a bridge. I agree. And that kind of caught him up. And he said, "He says you're really serious about this." I said, "Absolutely," and I had Nick and Dana here, and I said, " You show up. Don't tell me when, what flight, whatever, or what bus. I said you show up and call me, and we'll have you picked up. I said you will be absolutely safe here. Nobody is going to pull anything if you're here. Nobody.
 
 [00:13:41] Art Bell:  
 Right.
@@ -305,13 +305,13 @@ And then he started telling me about his brother and the documents and the fact 
 Yes.
 
 [00:24:32] Richard C. Hoagland:  
-He said, " Well, they're really after him because he took some pages out of a log." And I said, " Wait a minute, Kent." I said, " Just hold it there." I said, " This is a scam." I said, " This is an inside job. You're being put up to this. You're not a totally willing participant, but this is a number to basically attack Bell's credibility and mine. Well, there was this stunned silence in the phone booth. It was like I'd thrown a hand grenade into the small confined space of the phone booth. And then Kent said, after a very long pause, " How did you know?" And I said, " Because I said we reversed you." And he said, " Oh," and I can't use what he said.
+He said, "Well, they're really after him because he took some pages out of a log." And I said, "Wait a minute, Kent." I said, "Just hold it there." I said, "This is a scam." I said, " This is an inside job. You're being put up to this. You're not a totally willing participant, but this is a number to basically attack Bell's credibility and mine. Well, there was this stunned silence in the phone booth. It was like I'd thrown a hand grenade into the small confined space of the phone booth. And then Kent said, after a very long pause, " How did you know?" And I said, "Because I said we reversed you." And he said, "Oh," and I can't use what he said.
 
 [00:25:19] Art Bell:  
 Oh shoot!
 
 [00:25:21] Richard C. Hoagland:  
-It was a little stronger. And then he said he started telling me he completely changed. He said, You know," he said, " I I've got to tell you know, I work for and he named an agency that he ostensibly worked for, and he said this is part of the disinformation campaign, and it is targeted at Bell, all right."
+It was a little stronger. And then he said he started telling me he completely changed. He said, You know," he said, "I I've got to tell you know, I work for and he named an agency that he ostensibly worked for, and he said this is part of the disinformation campaign, and it is targeted at Bell, all right."
 
 [00:25:47] Art Bell:  
 Well, that's silly.

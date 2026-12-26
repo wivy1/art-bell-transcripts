@@ -323,7 +323,7 @@ That's right. But when I was in radio.
 Not a not a word about it.
 
 [00:15:45] Richard C. Hoagland:  
-Art, when I was in radio, I used to do radio when I was in the museum many, many moons ago. The station manager came down to me one day, and I was reading the weather, and he took me aside and he says, " Dick, Dick, no," I said, " What?" He says, " No, no, it's not partly cloudy.
+Art, when I was in radio, I used to do radio when I was in the museum many, many moons ago. The station manager came down to me one day, and I was reading the weather, and he took me aside and he says, "Dick, Dick, no," I said, "What?" He says, " No, no, it's not partly cloudy.
 
 [00:16:02] Art Bell:  
 It's partly sunny."

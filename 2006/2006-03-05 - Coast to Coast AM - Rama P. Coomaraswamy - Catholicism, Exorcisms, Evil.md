@@ -1094,7 +1094,7 @@ Well, he did have the gift of discernment.
 Yes.
 
 [01:11:42] Rama P. Coomaraswamy:  
-And I can remember walking down the street with him one day when he said those two people who passed just were involved in a murder, and I kind of looked at him strangely and said, " Wow, how do you know? And he said, " Oh, my my angels told me," because I think he was trying to deflect from any sense that he had particular abilities in this direction. But he he did have the gift of discernment, which has come out in stories that people have told me about when he heard their confessions and so forth.
+And I can remember walking down the street with him one day when he said those two people who passed just were involved in a murder, and I kind of looked at him strangely and said, " Wow, how do you know? And he said, "Oh, my my angels told me," because I think he was trying to deflect from any sense that he had particular abilities in this direction. But he he did have the gift of discernment, which has come out in stories that people have told me about when he heard their confessions and so forth.
 
 [01:12:29] Art Bell:  
 There is no question that he had some sort of gift. I wonder, and it's a strange thing to wonder, Father, but I wonder if in fact he did have a gift that some of us would call in the paranormal realm, but because of his background and because of his devotion to the church, he would just naturally attribute to something something from God.
@@ -1208,7 +1208,7 @@ Well, I think a great deal of it has to do with the fact that the clergy are not
 Wow.
 
 [01:22:43] Rama P. Coomaraswamy:  
-I would like to tell you a very interesting story. I had a young girl who was possessed, and actually Malachi was the one who saw her and made this diagnosis. I had been treating her as having schizophrenia, and other psychiatrists had treated her for various diagnoses. But I became suspicious. In any event, she said to me one day, " You don't understand pedophilia, and I was somewhat taken aback because, after all, I'm the expert. And so I said to her, " Well, tell me, what don't I understand?" And she said, " The joy of pedophilia is the destruction of innocence." And I found that a very striking statement.
+I would like to tell you a very interesting story. I had a young girl who was possessed, and actually Malachi was the one who saw her and made this diagnosis. I had been treating her as having schizophrenia, and other psychiatrists had treated her for various diagnoses. But I became suspicious. In any event, she said to me one day, " You don't understand pedophilia, and I was somewhat taken aback because, after all, I'm the expert. And so I said to her, "Well, tell me, what don't I understand?" And she said, "The joy of pedophilia is the destruction of innocence." And I found that a very striking statement.
 
 [01:23:37] Art Bell:  
 I do too. I, pedophilia is the destruction of innocence. I think that's certainly accurate.

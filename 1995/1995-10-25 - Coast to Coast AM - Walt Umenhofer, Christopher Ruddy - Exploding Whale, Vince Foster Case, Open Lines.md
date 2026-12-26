@@ -275,7 +275,7 @@ God, I don't have any idea how they came to that decision. But the tape that the
 Huh?
 
 [00:19:28] Walt Umenhofer:  
-And then and then they said, " What happens when you're the bureaucracy? When everything goes according to a plan?" I said, " Six months later, he got promoted.
+And then and then they said, "What happens when you're the bureaucracy? When everything goes according to a plan?" I said, " Six months later, he got promoted.
 
 [00:19:37] Art Bell:  
 He got promoted." You know, there's a sort of a thread. You say that was 25 years ago, huh?

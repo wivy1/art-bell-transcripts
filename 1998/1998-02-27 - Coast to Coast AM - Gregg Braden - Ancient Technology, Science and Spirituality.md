@@ -425,7 +425,7 @@ I know it was. I should have taken a minute to laugh. It was. It was a really ve
 Yeah, Peacekeeper.
 
 [00:34:40] Gregg Braden:  
-I thought Peacekeeper, you know, that sounds great. What's that? And they said, " Well, it's what we call the MX missile," and I thought, " My God,
+I thought Peacekeeper, you know, that sounds great. What's that? And they said, "Well, it's what we call the MX missile," and I thought, " My God,
 
 [00:34:47] Art Bell:  
 Nuclear winter generator.

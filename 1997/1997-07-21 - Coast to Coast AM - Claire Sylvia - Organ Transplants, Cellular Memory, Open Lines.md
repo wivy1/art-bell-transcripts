@@ -1915,7 +1915,7 @@ And then it was several months after that that I contacted the family, and they 
 Then, when you met the family, obviously, you got to learn about Tim's life.
 
 [01:52:43] Claire Sylvia:  
-Yeah, and that's when they corroborated all these things that were happening. I remember sitting in their living room that day, and we were corroborating the different things and talking about the food preferences and so forth. And they said, " Well, you know, Timmy's favorite food was chicken nuggets, and when he died, they had to pull ’em out of his motorcycle jacket. He had just bought them." When they said that, I said, " Oh my God!" And they said, " What's wrong?" I said, " Well, I never told anyone this, and I just thought of it now. But the first thing I did when they gave me permission to drive myself was I found myself going to a Kentucky Fried Chicken place to get chicken nuggets.
+Yeah, and that's when they corroborated all these things that were happening. I remember sitting in their living room that day, and we were corroborating the different things and talking about the food preferences and so forth. And they said, "Well, you know, Timmy's favorite food was chicken nuggets, and when he died, they had to pull ’em out of his motorcycle jacket. He had just bought them." When they said that, I said, "Oh my God!" And they said, "What's wrong?" I said, " Well, I never told anyone this, and I just thought of it now. But the first thing I did when they gave me permission to drive myself was I found myself going to a Kentucky Fried Chicken place to get chicken nuggets.
 
 [01:53:21] Art Bell:  
 Really,
@@ -2575,7 +2575,7 @@ Oh yes, yeah, yeah. There were many. Dr. Paul Pearsall. We use one of his storie
 I was afraid you were about to tell me they had a fight.
 
 [02:37:43] Claire Sylvia:  
-No, she resolved it, and after that, the man who lived with the heart said, " This is the first time since the transplant that I feel a lightness in my heart." And he said, " But I have one question for you. I keep hearing this clicking noise going click." She said that was the windshield wipers, and she was able to resolve. She the other thing she said was, " You know, now thank you for letting me do this. I feel that everything is copacetic." And he said, " You know, I've been using that word since the transplant, and I didn't even know that word. I've never used that before,” and she said, “My husband always used to use that word.”
+No, she resolved it, and after that, the man who lived with the heart said, "This is the first time since the transplant that I feel a lightness in my heart." And he said, "But I have one question for you. I keep hearing this clicking noise going click." She said that was the windshield wipers, and she was able to resolve. She the other thing she said was, " You know, now thank you for letting me do this. I feel that everything is copacetic." And he said, " You know, I've been using that word since the transplant, and I didn't even know that word. I've never used that before,” and she said, “My husband always used to use that word.”
 
 [02:38:22] Art Bell:  
 So then, obviously, for these reasons, you're becoming a big advocate of the transplant families and the recipient getting together.

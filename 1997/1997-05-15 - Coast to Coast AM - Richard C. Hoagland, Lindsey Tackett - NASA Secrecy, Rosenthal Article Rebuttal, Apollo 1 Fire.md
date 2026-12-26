@@ -750,7 +750,7 @@ Again, I iterate back to what I was saying with regard to the two dozen and then
 Savage and Ray Villard.
 
 [01:13:37] Lindsey Tackett:  
-Right, Savage and Villard. I didn't use their names because I didn't know their names, unfortunately. I said, " Well, what do you? Well, what about all that? Did you not know that? I believe that they said that they received thousands of faxes sent to them, or or they were receiving all those faxes, things to Richard's work and all that stuff." And and he said, " Well, and I was talking back to all these faxes that they got to to Hubble." And he said, " Well, well, I don't believe you. NASA told me that they only received about a hundred, and I couldn't believe it. After with these people, after they came on and was and was saying all that and and forget about that. But but but then it was he said, it doesn't matter. I wanted I wanted I got what I wanted, and that's the bottom line. And
+Right, Savage and Villard. I didn't use their names because I didn't know their names, unfortunately. I said, "Well, what do you? Well, what about all that? Did you not know that? I believe that they said that they received thousands of faxes sent to them, or or they were receiving all those faxes, things to Richard's work and all that stuff." And and he said, "Well, and I was talking back to all these faxes that they got to to Hubble." And he said, " Well, well, I don't believe you. NASA told me that they only received about a hundred, and I couldn't believe it. After with these people, after they came on and was and was saying all that and and forget about that. But but but then it was he said, it doesn't matter. I wanted I wanted I got what I wanted, and that's the bottom line. And
 
 [01:14:25] Art Bell:  
 What he wanted was the very worst tirades, the nut sounding cases. That's right. People were talking about the people trailing hellbop and all the rest. And wanting
@@ -978,7 +978,7 @@ Very revealing. Yes.
 Very revealing because if this is going on in other areas, if there are reporters who are so blatantly and vehemently injecting their attitudes behind the scenes into stories on other facets of Americana, other public policy positions, the attitude of agencies versus private individuals, whistleblowers, whatever, then we really are living in a culture where democracy, as we believe it should function, cannot function.
 
 [01:34:00] Art Bell:  
-Well, I must tell you, I had CNN here for I think a total of four hours last night, and we talked about this. And I said, Can you imagine that a news organization the size of the Associated Press would not pick up the telephone at the very least, pick up the telephone and attempt to talk to the principals he was writing about to try and determine both sides or at least get feedback from both sides to objectively try and write the story. And the person from CNN said, " Well, maybe they don't have the budget." What? Yeah, I know. And and I said, " Come on, Scripps Howard has the budget. Individual television stations in Sacramento. I've got one coming Sunday. Traveling here, they've got the budget. Newspapers in Las Vegas have the budget. And the Associated Press doesn't.
+Well, I must tell you, I had CNN here for I think a total of four hours last night, and we talked about this. And I said, Can you imagine that a news organization the size of the Associated Press would not pick up the telephone at the very least, pick up the telephone and attempt to talk to the principals he was writing about to try and determine both sides or at least get feedback from both sides to objectively try and write the story. And the person from CNN said, "Well, maybe they don't have the budget." What? Yeah, I know. And and I said, " Come on, Scripps Howard has the budget. Individual television stations in Sacramento. I've got one coming Sunday. Traveling here, they've got the budget. Newspapers in Las Vegas have the budget. And the Associated Press doesn't.
 
 [01:34:55] Richard C. Hoagland:  
 Fax here from the Gators at the University of Florida. The college station wants to talk to me, and they have the budget.
@@ -1478,7 +1478,7 @@ Yes, Dan.
 I would like to comment that I really appreciate listening to Richard. He's a great teacher because we have forgotten a lot of American people have forgotten how to think properly. They don't know how to use their intellect. Richard is teaching us in his way, even though it takes a little time, you know, to get to the bottom line, how to think again and how to evaluate and find our own answers. And I'm glad that this thing has happened, you know, with the Associated Press, because what that tells me, I have to go out there and do my own investigation to get to the truth. Yes, and Richard is teaching us how to do that. Well,
 
 [02:13:20] Richard C. Hoagland:  
-You know, sir, it's very interesting because a lot of people, from time to time, including Art last night, very artfully ( pun intended).
+You know, sir, it's very interesting because a lot of people, from time to time, including Art last night, very artfully (pun intended).
 
 [02:13:28] Art Bell:  
 Thank you.

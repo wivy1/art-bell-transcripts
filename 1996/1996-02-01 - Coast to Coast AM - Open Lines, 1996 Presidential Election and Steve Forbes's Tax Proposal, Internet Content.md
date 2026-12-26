@@ -430,7 +430,7 @@ Yeah.
 Oh well, you've got two more days then.
 
 [00:35:31] Caller 4 (Catherine):  
-No, I didn't take it. The nurse came with the shot, and I said, " I absolutely refuse." She said, " You know what?" I said, " You
+No, I didn't take it. The nurse came with the shot, and I said, "I absolutely refuse." She said, "You know what?" I said, " You
 
 [00:35:38] Art Bell:  
 Know what? You can do that. You can do that. I'll tell you. I'll tell you something. I've got a bad back.

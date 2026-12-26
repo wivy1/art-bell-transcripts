@@ -1585,7 +1585,7 @@ Right, and he said he was going to go up with you to Area 51.
 Whatever happened with that?
 
 [02:05:11] Sean David Morton:  
-He swore in front of a national audience that he would go with me to Area 51. He said, " Sean, it's my 500th episode of the Montel Williams Show. I swear that I will go out to Area 51 with you. This is my bodyguard, Big Joe. We're going to go with you."
+He swore in front of a national audience that he would go with me to Area 51. He said, "Sean, it's my 500th episode of the Montel Williams Show. I swear that I will go out to Area 51 with you. This is my bodyguard, Big Joe. We're going to go with you."
 
 We tried to put the trip together three times. He canceled all three times. The last time was the 5th of May. I put off a talk I was doing in Las Vegas. I was walking out the door with my airplane ticket in my hand, and his producer called and said, " Look, this has never happened before, but Montel has called. He's canceled. I didn't even get the call from him. This is what the producer was saying. It came from his assistant, and I said, ' I don't know, Alex. It sounds to me like he's being got to.' And he says, ' All I can tell you is just I've never seen this happen before.'
 

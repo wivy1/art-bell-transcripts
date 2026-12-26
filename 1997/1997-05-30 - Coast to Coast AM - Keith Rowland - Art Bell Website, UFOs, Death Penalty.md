@@ -1610,7 +1610,7 @@ Really,
 With the Giza on the helmet.
 
 [01:43:54] Art Bell:  
-Well, you know, it's funny. I did an interview with Mike Murphy, who's a good friend on KCMO, yesterday morning, and he asked me about Richard Hoagland, and he said, " What? What is your impression of Richard?" I said, " Every time I have him on, he says something, and you know, about halfway through the interview or the night, and I go, " Oh my God, Richard! Now you've really gone off the deep end." But then, two or three days, or a week, or two weeks later, lo and behold, what Richard said comes true, and it's happened again and again and again. So, it never ceases to amaze me, Eric. Yeah.
+Well, you know, it's funny. I did an interview with Mike Murphy, who's a good friend on KCMO, yesterday morning, and he asked me about Richard Hoagland, and he said, "What? What is your impression of Richard?" I said, " Every time I have him on, he says something, and you know, about halfway through the interview or the night, and I go, "Oh my God, Richard! Now you've really gone off the deep end." But then, two or three days, or a week, or two weeks later, lo and behold, what Richard said comes true, and it's happened again and again and again. So, it never ceases to amaze me, Eric. Yeah.
 
 [01:44:40] Caller 31 (Eric):  
 You know, when he was on the program about 10 days ago, he talked about the Apollo One astronauts. He claimed that they have the evidence that they were murdered by NASA.
@@ -3263,7 +3263,7 @@ Furthermore, in his philosophical musings, he reminded me something about someth
 Sure.
 
 [03:07:48] Caller 69 (Magic Christian):  
-He had a news conference one time when he invited in the press and into a little theater, and he was up on the stage in this throne-like thing, and he was surrounded by these big, tough-looking guys with Uzis and Mac-10s and whatnot. And one of the reporters said, " How come you have all this security here, Bhagwan? Are you afraid of dying?" And he just smiled, you know, that wise smile. He looked at the guy and he said, " No, I am not afraid of dying because when I die, to you I am gone, but to me you are gone.
+He had a news conference one time when he invited in the press and into a little theater, and he was up on the stage in this throne-like thing, and he was surrounded by these big, tough-looking guys with Uzis and Mac-10s and whatnot. And one of the reporters said, "How come you have all this security here, Bhagwan? Are you afraid of dying?" And he just smiled, you know, that wise smile. He looked at the guy and he said, " No, I am not afraid of dying because when I die, to you I am gone, but to me you are gone.
 
 [03:08:20] Art Bell:  
 I like that. All right, thank you.

@@ -2261,7 +2261,7 @@ Well, yeah, I mean, the short answer is yes. You know, my rule of thumb, you kno
 Well, Jim Marrs, Randolph Winters, many, many others have made exactly the same connection that you're making.
 
 [02:48:10] Richard C. Hoagland:  
-The interesting thing about Marrs, we talked this afternoon. He said, " You know, Dick, because I explained to him at some length, you know, the kind of computer way we're doing this." He said, " You and I have come to the same conclusion from totally separate directions,
+The interesting thing about Marrs, we talked this afternoon. He said, "You know, Dick, because I explained to him at some length, you know, the kind of computer way we're doing this." He said, " You and I have come to the same conclusion from totally separate directions,
 
 [02:48:24] Art Bell:  
 Right?

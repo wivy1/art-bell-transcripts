@@ -489,7 +489,7 @@ Yes, I think there are.
 I'm talking about nuts and bolts work here.
 
 [00:46:25] Marc Davenport:  
-Yes, as a matter of fact, there's a there's a man I met at Eureka Springs conference earlier this year. His name is Dr. David Froning, and David is a field propulsion engineer. He is one of the people who is trying to duplicate the things that the UFOs do. And he told me after he read my hypothesis about warping spacetime. He said, " Yes, that's what I'm talking about."
+Yes, as a matter of fact, there's a there's a man I met at Eureka Springs conference earlier this year. His name is Dr. David Froning, and David is a field propulsion engineer. He is one of the people who is trying to duplicate the things that the UFOs do. And he told me after he read my hypothesis about warping spacetime. He said, "Yes, that's what I'm talking about."
 
 And he said, " Our calculations show that there there is no reason why once we learn how to do this, we shouldn't be able to travel at literally a million times the speed of light, because we're not actually traveling through the intervening space at all. We are stepping outside of normal spacetime and stepping back into it at other coordinates. In a case like this, he said it would take much longer to get out of the Earth's atmosphere than it would to travel from here to say Alpha Centauri or a nearby star.
 
@@ -1007,7 +1007,7 @@ All right, Fritz, listen on the radio, please. He loves to ask everybody about t
 [01:35:16] Marc Davenport:  
 Well, I'll tell you. A lot of people who have studied Billy Meier's photographs have been baffled by how he could fake them, and I think possibly the reason for that is is maybe they aren't faked. Some some pretty high-powered photographic experts have failed to show how he could have faked these things, especially since the man only has one arm and he's you know he doesn't have you know.
 
-Steven Spielberg's people looked at these photographs and said, " Yes, we can duplicate them. It will cost about $50,000 a piece."
+Steven Spielberg's people looked at these photographs and said, "Yes, we can duplicate them. It will cost about $50,000 a piece."
 
 So if he's doing this with a Polaroid camera in one arm by himself with very little funds, then he's more of a genius than than we know. So I think that we should take a very serious look at these. I think they could well be genuine.
 

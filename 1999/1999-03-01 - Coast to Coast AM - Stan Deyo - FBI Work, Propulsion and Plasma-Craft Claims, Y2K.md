@@ -619,7 +619,7 @@ And so I ordered one of those. Push the button, and ordered a laser light for th
 Yes.
 
 [01:23:33] Stan Deyo:  
-And she says, "Oh, is this about the duty on those shirts I ordered? You know, from because she got me some shirts for my birthday and for Christmas, ordered them from the States." And she said, "You know, I never got a bill for that, so I didn't pay it." And they said, "No, we don't know anything about that. We're here on something else. Would you mind if we come in, ma'am?" And by that time, I was at the door, and I said, "Well, let me see your thing. Yeah, okay, fine. Come on in. You know, sit down and lounge and have a cuppa or something. No, I'd be all right. Very you know, sober faces like the FBI guys in the state, and these are federal police for the customs department. And he says, " You ordered a slingshot. Did you know that that was a forbidden weapon to order into the country?"
+And she says, "Oh, is this about the duty on those shirts I ordered? You know, from because she got me some shirts for my birthday and for Christmas, ordered them from the States." And she said, "You know, I never got a bill for that, so I didn't pay it." And they said, "No, we don't know anything about that. We're here on something else. Would you mind if we come in, ma'am?" And by that time, I was at the door, and I said, "Well, let me see your thing. Yeah, okay, fine. Come on in. You know, sit down and lounge and have a cuppa or something. No, I'd be all right. Very you know, sober faces like the FBI guys in the state, and these are federal police for the customs department. And he says, "You ordered a slingshot. Did you know that that was a forbidden weapon to order into the country?"
 
 [01:24:09] Art Bell:  
 What?
@@ -655,7 +655,7 @@ Well, I said to him, I suppose that's not legal. And he says, Are the edges shar
 Oh, Stan.
 
 [01:25:04] Stan Deyo:  
-Heck, I don't know. I went over and I felt the edge. I said, No, they're dull. He said, Okay, it's decorative. That's all right. And he's and I said, Well, what happens if I build myself a slingshot here on the property? And are you going to arrest me? And he said, Well, today we had to come to decide whether we were going to have to arrest you for trying to import illegal weapons. And he said, We're not going to. Now we see that you really did it in innocence. I said, Yeah. I said, Well, can I make one myself? Are you going to arrest me then?" He says, "Well, as long as you don't put that fancy little strap that goes around your wrist." And I said, "What's that got to do with it?" He said, " It makes it go faster." I said, " Well, I don't know that." I said, " It doesn't look deep."
+Heck, I don't know. I went over and I felt the edge. I said, No, they're dull. He said, Okay, it's decorative. That's all right. And he's and I said, Well, what happens if I build myself a slingshot here on the property? And are you going to arrest me? And he said, Well, today we had to come to decide whether we were going to have to arrest you for trying to import illegal weapons. And he said, We're not going to. Now we see that you really did it in innocence. I said, Yeah. I said, Well, can I make one myself? Are you going to arrest me then?" He says, "Well, as long as you don't put that fancy little strap that goes around your wrist." And I said, "What's that got to do with it?" He said, "It makes it go faster." I said, "Well, I don't know that." I said, "It doesn't look deep."
 
 [01:25:41] Art Bell:  
 Oh my God!

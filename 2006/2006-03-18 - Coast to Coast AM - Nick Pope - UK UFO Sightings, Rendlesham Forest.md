@@ -190,7 +190,7 @@ I see.
 But my main comment was,
 
 [00:17:15] Art Bell:  
-Boy, if you're a general, you'd be really ticked, you know. I mean, here come half a million Americans, you know, and the generals go, " Hey, okay, so where is our big weapons?" And he'd he'd do what? He'd say, " Well, you know, there's something about that that I was going to mention to you.
+Boy, if you're a general, you'd be really ticked, you know. I mean, here come half a million Americans, you know, and the generals go, "Hey, okay, so where is our big weapons?" And he'd he'd do what? He'd say, " Well, you know, there's something about that that I was going to mention to you.
 
 [00:17:29] Caller 3 (Jeff):  
 Yeah.

@@ -19,7 +19,7 @@ Very important. T-shirts, mugs, caps, all with Dark Matter, and they've got to h
 
 Tomorrow we've got open lines. I want to remind you, anything goes. Well, anything except bad language. That will get zapped along with you right away. But open lines means exactly that. I'm not going to have them screened.
 
-Oh, I have thought of a fix for some of our phone troubles. My board op back in D.C. Land of the truck drive-in. I think next couple days, few days. We'll take your name and put your name up there, so that way I can say, Hey, Richard, you're on the air. And hopefully, there's only one Richard on the lines. We've got quite a few, and that might work. It will not work for tomorrow night. Tomorrow night, you can just let the phone ring until I answer, and that way you'll know because you'll be the only one. You know, I'll just slam a line and say, " Hey there, you're on the air." Just so you'll know, time travelers are welcome. Those who are convinced they are the Antichrist, and you know what, there are a lot of people who are convinced they are the Antichrist are welcome. But basically, anything goes, anything at all.
+Oh, I have thought of a fix for some of our phone troubles. My board op back in D.C. Land of the truck drive-in. I think next couple days, few days. We'll take your name and put your name up there, so that way I can say, Hey, Richard, you're on the air. And hopefully, there's only one Richard on the lines. We've got quite a few, and that might work. It will not work for tomorrow night. Tomorrow night, you can just let the phone ring until I answer, and that way you'll know because you'll be the only one. You know, I'll just slam a line and say, "Hey there, you're on the air." Just so you'll know, time travelers are welcome. Those who are convinced they are the Antichrist, and you know what, there are a lot of people who are convinced they are the Antichrist are welcome. But basically, anything goes, anything at all.
 
 Well, looking very briefly at the news, Congress now has a 5% approval rating. I believe that's an all time low. 5%, government still closed. 5% approval rating, and CNN actually said earlier they suggested it possibly may be lower than the approval ra- rating in America. Al-Qaeda.
 
@@ -997,7 +997,7 @@ No, I'm not. No, I ain't one that's going to get to. I was going. I was going to
 Okay.
 
 [01:37:39] Caller 1 (Billy):  
-I had a geologist. He worked out on the oil rig, and I was just looking at my Bible and reading through it. He said, " Let me show you something." He was talking about. He said, " You know what wormwood means in Russia?" And I said, " I have no idea." And he said, "
+I had a geologist. He worked out on the oil rig, and I was just looking at my Bible and reading through it. He said, "Let me show you something." He was talking about. He said, "You know what wormwood means in Russia?" And I said, "I have no idea." And he said, "
 
 [01:38:02] Art Bell:  
 Well, I know what wormwood is, and we've had nothing yet that has dispensed away with a third of everything, you know, even

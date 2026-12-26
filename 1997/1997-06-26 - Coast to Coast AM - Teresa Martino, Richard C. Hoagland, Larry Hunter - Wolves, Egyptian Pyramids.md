@@ -815,7 +815,7 @@ I have had horses as well and love them. So wonderful. We've been down some of t
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:59:42] Art Bell:  
-In about 30 minutes, Richard C. Hoagland and company, and the lid gets blown off what's been going on in Egypt. It is the program you've been waiting for tomorrow night. David Oates, reversals Haines, the master of ceremonies at the Roswell news conference the other day. That's the other one you've been waiting for. I just can't wait. Humphrey. And if you want something that will take you back to the way things ought to be and sort of do a reset button for you, get Teresa's book, The Wolf, The Woman, The Wilderness. You can get it by calling area code 503-695-2211. 503-695-2211.. Now back to Teresa. Teresa, we've got a lot of people who would like to speak to you. So, are you ready?
+In about 30 minutes, Richard C. Hoagland and company, and the lid gets blown off what's been going on in Egypt. It is the program you've been waiting for tomorrow night. David Oates, reversals Haines, the master of ceremonies at the Roswell news conference the other day. That's the other one you've been waiting for. I just can't wait. Humphrey. And if you want something that will take you back to the way things ought to be and sort of do a reset button for you, get Teresa's book, The Wolf, The Woman, The Wilderness. You can get it by calling area code 503-695-2211. 503-695-2211. Now back to Teresa. Teresa, we've got a lot of people who would like to speak to you. So, are you ready?
 
 [01:00:47] Teresa Martino:  
 Yep, I'm ready.

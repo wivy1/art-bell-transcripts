@@ -122,7 +122,7 @@ A department that was actually in Northern Ohio near Youngstown. I didn't know t
 Yes.
 
 [00:13:14] Kenny Young:  
-And I said, " Well, you know, I'm calling about a UFO sighting. I know this is going to sound crazy, but I'm actually investigating some details about a UFO sighting." “Oh, oh, that was two years ago,” was the response I got. And so I just started taking notes. And of course, I didn't know I had a wrong number. And as I started gathering these details, I saw a picture emerging that was not what I had initially, you know, set out to look into.
+And I said, "Well, you know, I'm calling about a UFO sighting. I know this is going to sound crazy, but I'm actually investigating some details about a UFO sighting." “Oh, oh, that was two years ago,” was the response I got. And so I just started taking notes. And of course, I didn't know I had a wrong number. And as I started gathering these details, I saw a picture emerging that was not what I had initially, you know, set out to look into.
 
 [00:13:40] Art Bell:  
 Gee whiz, Kenny! You know this is how some of the greatest scientific discoveries of mankind have been made by total accident.

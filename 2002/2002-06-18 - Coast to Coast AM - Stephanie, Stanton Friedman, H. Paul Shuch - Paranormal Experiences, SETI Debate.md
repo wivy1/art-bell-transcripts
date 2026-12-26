@@ -1318,7 +1318,7 @@ That's right.
 Anybody in Georgia listening, please don't worry about it. That's not a personal insult.
 
 [01:26:47] H. Paul Shuch:  
-This is interesting speculation, but I think we have the opportunity to do some hard scientific research here. Certainly, if we do discover extraterrestrials in whatever form, artifacts, visitation, radio signals, robotic probes-any of these gives us an opportunity to learn a lot more about our origin, our history, and perhaps our future. And that's what's both SETI and Stan's research, which I like to call SETV ( SETV) research for extraterrestrial visitation. Both of these forms of research are seeking the same goal using different tools.
+This is interesting speculation, but I think we have the opportunity to do some hard scientific research here. Certainly, if we do discover extraterrestrials in whatever form, artifacts, visitation, radio signals, robotic probes-any of these gives us an opportunity to learn a lot more about our origin, our history, and perhaps our future. And that's what's both SETI and Stan's research, which I like to call SETV (SETV) research for extraterrestrial visitation. Both of these forms of research are seeking the same goal using different tools.
 
 [01:27:20] Stanton Friedman:  
 Yeah, but there's a difference in the immediacy. If the government recovered a crash-flying saucer, two of them actually in Roswell, and wreckage pieces as well as bodies, that puts a whole different look at things than say listening for signals.

@@ -188,7 +188,7 @@ Has there been any educated guess from anyone you know about what the source mig
 No, I haven't heard anything.
 
 [00:12:40] Art Bell:  
-My God Almighty, Linda! When you asked him, "If you don't know, then who would?," I could have driven a Mack truck through that silence!
+My God Almighty, Linda! When you asked him, "If you don't know, then who would?" I could have driven a Mack truck through that silence!
 
 [00:12:53] Linda Moulton Howe:  
 I think that they have been caught off guard.

@@ -910,7 +910,7 @@ God works to protect that reward. I mean, it tells us in Isaiah, Isaiah, for exa
 Or one year old.
 
 [01:45:54] Hugh Ross:  
-And then what it tells us in the next verse is that God knows the future of that individual, and if He sees in that future a lot of torment, He says, " You know what? This person's already proven himself or herself. I will deliver that person from this future torment, so they won't have to face all that."
+And then what it tells us in the next verse is that God knows the future of that individual, and if He sees in that future a lot of torment, He says, "You know what? This person's already proven himself or herself. I will deliver that person from this future torment, so they won't have to face all that."
 
 There's an interesting story in the Bible about a wicked king, and he had a large family, and God came to him and said, " Because of your wickedness, everyone in your family will live on and see torment, but your little he was probably only about six years old. He said he will die in the next few days on his bed because he's the only good one in your whole family. I will take him and deliver him from the torment that you and the rest of your family will face. And the whole point is that little boy went on to a heavenly reward. And as Paul points out in his writings, no matter how good it is here on planet Earth, it's far better in the kingdom of heaven. And so he says, for that reason, I would desire that my creator take me right now. But I also realize he's got a job for me to do here on Earth. He's got training he wants me to go through. And so he says I will stay here as long as he wants me to stay here. but when he says his time up, I'm ready to go. I'm raring to go.
 
@@ -1093,7 +1093,7 @@ At `reasons.org`. All right, doctors, hold on. We will be back shortly. What a p
 [02:02:40] Art Bell:  
 And with us this night, we're honored to have a very prestigious group, couple, Dr. Hugh Ross and Dr. Fuz Rana from Reasons to Believe. And if you want to read more about it and read more about their approach, it's all on their website, which is available from mine, of course. A link is there. You can just hop right over at `www.artbell.com`. In a moment, I've got a kind of an interesting fax that I want to read. Actually, there are two facts here, and then we'll get back to the calls.
 
-One from Bud in Rainy San Diego. He says, " Sounds like your guests, that would be you two, are saying that God isn't smart enough to create an ecosystem that is self-sustaining without predation."
+One from Bud in Rainy San Diego. He says, "Sounds like your guests, that would be you two, are saying that God isn't smart enough to create an ecosystem that is self-sustaining without predation."
 
 [02:03:37] Hugh Ross:  
 Well, that's a good point, but the predation is there. Realizing this is God's good creation and preparation for His perfect creation. Hey, if you read the Bible, you discover the next creation doesn't have this predation that we see in this creation. So the best is yet to come.

@@ -2640,7 +2640,7 @@ I appreciate your call, sir.
 Thank you so much.
 
 [02:42:18] Art Bell:  
-Thank you from Berkeley, listening to KSFO, our affiliate in San Francisco.Over 205 affiliates strong now. This is the largest live overnight talk program in America. If those at WSTA leave us now, all of us wish you Godspeed. We'll follow closely, and we'll be here tomorrow morning, assuming there's some sort of communications left. I'm Art Bell. This is the CBC Radio Network.
+Thank you from Berkeley, listening to KSFO, our affiliate in San Francisco. Over 205 affiliates strong now. This is the largest live overnight talk program in America. If those at WSTA leave us now, all of us wish you Godspeed. We'll follow closely, and we'll be here tomorrow morning, assuming there's some sort of communications left. I'm Art Bell. This is the CBC Radio Network.
 
 [02:43:54] Art Bell:  
 Here I am, and we'll do that in just one moment. I would like to say, it's been an incredible several hours of show here, and I've got a little catching up to do. So please bear with me. East of the Rockies, you're on the air. Good morning.

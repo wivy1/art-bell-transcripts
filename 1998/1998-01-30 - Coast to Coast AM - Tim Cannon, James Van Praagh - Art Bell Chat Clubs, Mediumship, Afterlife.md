@@ -191,7 +191,7 @@ Oh, did he really?
 Yes.
 
 [00:14:03] Art Bell:  
-Dannion, when he died, had a full life review. Now, so here I want to ask you, what actually happens when you die? Is Dannion's experience typical. In other words, do you relive? Dannion said, " God, it was interesting." He said, " You know, you have a full life review, and you feel
+Dannion, when he died, had a full life review. Now, so here I want to ask you, what actually happens when you die? Is Dannion's experience typical. In other words, do you relive? Dannion said, "God, it was interesting." He said, " You know, you have a full life review, and you feel
 
 [00:14:23] James Van Praagh:  
 Yes,

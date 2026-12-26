@@ -344,7 +344,7 @@ They'll be exploitative.
 That's yeah, something short of coming down and eating us, you know. I mean, but not good.
 
 [00:32:19] Marshall Masters:  
-Not good. Well, first off, if anyone lands and they come out and they say, " Take me to your leader," they're brains before they eat your brains, because what they're saying is, " Take me to whoever controls you. I want to control you through them." But I really wrestled with this philosophically and looked at the situation. I said, " Well, let's just imagine we're a humpback whale swimming along the coastline of California, and there's three ships in the water around us. One ship has got a bunch of folks with cameras, and they're taking pictures. And another boat has got a, you know, they've got a gun. You know, they want to shoot a harpoon through it.
+Not good. Well, first off, if anyone lands and they come out and they say, "Take me to your leader," they're brains before they eat your brains, because what they're saying is, " Take me to whoever controls you. I want to control you through them." But I really wrestled with this philosophically and looked at the situation. I said, " Well, let's just imagine we're a humpback whale swimming along the coastline of California, and there's three ships in the water around us. One ship has got a bunch of folks with cameras, and they're taking pictures. And another boat has got a, you know, they've got a gun. You know, they want to shoot a harpoon through it.
 
 [00:32:57] Art Bell:  
 It's an obvious whaler, yeah.

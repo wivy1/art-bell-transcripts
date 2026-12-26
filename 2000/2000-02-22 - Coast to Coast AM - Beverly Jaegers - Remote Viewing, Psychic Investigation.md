@@ -958,7 +958,7 @@ Another police officer was driving down the street and he scanned some boxes by 
 Right.
 
 [00:54:31] Beverly Jaegers:  
-And then he cast around a little bit and he, in his mind, he saw a certain face. He knew the face because he had arrested this person. So he went into the station and they said, " Well, there's a burglary just happened and let's say, Sunrise Hills, and he said, " Yes, I know." And the guy you want to pick up is Sam Smith. And they said, " Well, how do you know that?" And he says, " Well, I have the proceeds that he dropped on the roadside in the back of his lawn car." They picked him up, and guess who? He was the burglar.
+And then he cast around a little bit and he, in his mind, he saw a certain face. He knew the face because he had arrested this person. So he went into the station and they said, " Well, there's a burglary just happened and let's say, Sunrise Hills, and he said, "Yes, I know." And the guy you want to pick up is Sam Smith. And they said, "Well, how do you know that?" And he says, "Well, I have the proceeds that he dropped on the roadside in the back of his lawn car." They picked him up, and guess who? He was the burglar.
 
 [00:55:08] Art Bell:  
 This is pretty wild stuff.

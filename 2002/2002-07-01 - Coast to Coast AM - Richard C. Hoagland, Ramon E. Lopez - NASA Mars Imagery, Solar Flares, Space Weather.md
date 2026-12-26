@@ -1412,7 +1412,7 @@ Not necessarily.
 Wow, really?
 
 [01:57:10] Ramon E. Lopez:  
-Remember that certain cycles, such as the lunar cycle and the diurnal cycle ( day-night cycle), those things have been pretty hardwired through millions and millions of years of evolution into a variety of species. I mean, you just have to look at various cycles in nature. I mean, our day-night sleep cycle, the roughly lunar cycle for women in ovulation. There are some deep physiological links between these kinds of cycles and our evolution that have been there for millions of years.
+Remember that certain cycles, such as the lunar cycle and the diurnal cycle (day-night cycle), those things have been pretty hardwired through millions and millions of years of evolution into a variety of species. I mean, you just have to look at various cycles in nature. I mean, our day-night sleep cycle, the roughly lunar cycle for women in ovulation. There are some deep physiological links between these kinds of cycles and our evolution that have been there for millions of years.
 
 [01:57:46] Art Bell:  
 So then you don't dispute things like when people say there are more babies born at full moons. You don't dispute that sort of thing.

@@ -68,7 +68,7 @@ Oh yes, because the next thing we did was we sent it to my very good friend and 
 A vegetable layer.
 
 [00:09:33] Roger Leir:  
-A vegetable layer. So he called me on the phone and said, " Tell me what he found." And I said, " Well, you know, Bill, that may not be too unusual because if it is a claw or a nail, one of the most common things is they become infected with fungus, so you would find a vegetable layer.
+A vegetable layer. So he called me on the phone and said, "Tell me what he found." And I said, " Well, you know, Bill, that may not be too unusual because if it is a claw or a nail, one of the most common things is they become infected with fungus, so you would find a vegetable layer.
 
 [00:09:50] Art Bell:  
 Yes.
