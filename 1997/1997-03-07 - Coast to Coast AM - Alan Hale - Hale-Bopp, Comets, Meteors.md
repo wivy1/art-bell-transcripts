@@ -1278,8 +1278,8 @@ All right. We in the media, you're fairly prominent, Dr. Hale. Tom Bopp, on the 
 [01:31:59] Alan Hale:  
 He's a incredibly nice guy. He's very nice. I had not heard of Tom. I don't know if he'd heard of me or not prior to that infamous night.
 
-[01:32:08] Unknown Speaker 1:  
-Huh.
+[01:32:08] Art Bell:  
+Uh-huh.
 
 [01:32:09] Alan Hale:  
 Tom is an amateur astronomer who works and lives around Phoenix and was out with a few of his friends when he found the same little fuzzy object that I did at around the same time, and we've gotten to know each other. We've met met on a few occasions. We've done a few joint appearances, and he has done a few speaking engagements on his own. He's a quieter guy than I am. I he knows how to keep his mouth shut, whereas I don't. And but he's actually an incredibly nice guy, and is helping with this world pedestal that we're kind of being both kind of being put on for a while.
@@ -1866,7 +1866,7 @@ Yeah. In fact, Venus is probably the most commonly reported UFO of any object.
 [01:59:16] Art Bell:  
 Huh? You did acknowledge earlier in the program that there is a great likelihood that life is fairly common out there.
 
-[01:59:25] Unknown Speaker 2:  
+[01:59:25] Alan Hale:  
 Mm-hmm.
 
 [01:59:26] Art Bell:  
@@ -2377,10 +2377,19 @@ I believe you. Wow. I just it just rang once. I couldn't believe it.
 I know it's because I've got this line open for.
 
 [02:33:09] Caller 16:  
-Oh yeah. Okay. Well, I'd like to say hi to my wife. She's working right now. Probably this.
+Oh yeah. Okay. Well, I'd like to say hi to my wife. She's working right now. Probably lis-
 
-[02:33:12] Art Bell:  
-First time callers call area 702-727-1222. Oh, you're not allowed. Hold it now. See, you gave your last name. You're really having a problem here.
+[02:33:12] Unknown Speaker 1 (recording):  
+First time callers call area 702-727-1222.
+
+[02:33:18] Art Bell:  
+Oh, you're not allowed...
+
+[02:33:18] Caller 16:  
+Oh, I’m sorry, I said my last name.
+
+[02:33:19] Art Bell:  
+Hold it. Now see, you gave your last name. You're, you're really having a problem here.
 
 [02:33:22] Caller 16:  
 You bleep that out?
@@ -3000,15 +3009,15 @@ Yeah, I like the red rum. The
 Right. Well, there. All right. So apply that to your cocker spaniel and don't lock him in a cage. What's the matter with you? Here's an application for the word "poop." Wildcard line, you're on the air. Hello.
 
 [02:51:55] Caller 25 (Sam):  
-Yes. Hi.
+Yes. Hi. How are you?
 
 [02:51:56] Art Bell:  
-Hi.
+Hi. Uh, well, um...
 
-[02:51:56] Caller 25 (Sam):  
-Hi. Well. Hi.
+[02:51:58] Caller 25 (Sam):  
+Hey...
 
-[02:51:58] Art Bell (recording):  
+[02:51:58] Unknown Speaker 1 (recording):  
 Do the wild thing. It's 702-727-1295.
 
 [02:52:04] Art Bell:  

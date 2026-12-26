@@ -2360,10 +2360,13 @@ And I also like to state that just for the record for everyone, when you look at
 Right.
 
 [02:26:42] Caller 13 (Mars Revealer):  
-And even.
+And even...
 
-[02:26:43] Art Bell:  
-First time callers, area code 775-727-1222. I'm going to have to ask you. I had to bleep that out. We don't allow you to give out URLs on the air.
+[02:26:43] Unknown Speaker 1:  
+First time callers, area code 775-727-1222.
+
+[02:26:49] Art Bell:  
+I'm going to have to ask you... I had to bleep that out. We don't allow you to give out URLs on the air.
 
 [02:26:55] Caller 13 (Mars Revealer):  
 Oh no.
@@ -2372,13 +2375,19 @@ Oh no.
 No.
 
 [02:26:56] Caller 13 (Mars Revealer):  
-Oh, I'm sorry.
+Oh, I'm sorry about that.
 
 [02:26:57] Art Bell:  
-Sorry, I started that policy a long time ago, and somebody gave a URL that resulted in a porn pornography site, and so I ended up sending all these people over to this terrible site.
+Sorry, I started that policy a long time ago, and somebody gave a URL that resulted in a porn pornography site, and so I ended up sending all these people over to this
+
+[02:27:06] Caller 13 (Mars Revealer):  
+Oh, that figures.
+
+[02:27:06] Art Bell:  
+terrible site.
 
 [02:27:07] Caller 13 (Mars Revealer):  
-Something ruins it for the rest. I understand.
+Some, some nut ruins it for the rest. I understand.
 
 [02:27:09] Art Bell:  
 Something like that. Anyway, listen, your words are registered, and you know there's going to be a lot of

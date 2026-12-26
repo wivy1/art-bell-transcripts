@@ -167,9 +167,15 @@ They were not led into it.
 Right. It was a question that might be something like, "Have you ever felt there were entities in your room? Have you ever felt a sense of paralysis?" There was a number of questions that would tie somebody in with some of what people report in an abduction. And once they got their response, they were really quite surprised to discover how many people had answered in the affirmative. It was rather significant, and ultimately they put together a booklet that was sent out to therapists all over the country. Well, I received information about this booklet, and then somebody sent me a copy of it. No, actually, they told me about it on the telephone, and I said, "Well, who sent this booklet out?" And they just read in the corner of you know the return address said the Bigelow Holding Company, Las Vegas, Nevada. So what I did is I sent a note to the Bigelow Holding Company, just wanting to know about what kind of work they were doing in putting out this kind of booklet because I felt it was very appropriate to educate therapists about this phenomenon. And I received a telephone call from Mr. Bigelow, and we ended up. I was in Orange County, Southern California at the time,
 
 [00:18:45] Art Bell:  
-Doctor. Doctor, stand by. We'll be back to you. We're at the bottom of the hour. Doctor Barbie Taylor is my guest, and she will be back in a moment from Las Vegas. We're going to cover a lot of very interesting territory tonight. Stay right where you are.
+All right. Doctor. Doctor, stand by.
 
-[00:19:08] Ross Mitchell (recording):  
+[00:18:47] Barbie Taylor:  
+All right.
+
+[00:18:48] Art Bell:  
+We'll be back to you. We're at the bottom of the hour. Doctor Barbie Taylor is my guest, and she will be back in a moment from Las Vegas. We're going to cover a lot of very interesting territory tonight. Stay right where you are.
+
+[00:19:11] Unknown Speaker 1 (recording):  
 This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [00:20:41] Art Bell:  
@@ -331,8 +337,11 @@ I never saw the movie.
 [00:40:21] Art Bell:  
 Oh, you never saw something about it. Really, all right. Well, I will tell you a little more about it after the break, and we'll discuss it. Stay right there. Dr. Barbie Taylor is my guest, and she is in Las Vegas. She'll be back right after the news, as will I.
 
-[00:40:44] Unknown Speaker 1 (recording):  
-This is CBC. Here again, Art Bell.
+[00:40:35] Art Bell:  
+This is CBC.
+
+[00:40:47] Ross Mitchell (recording):  
+Here again, Art Bell.
 
 [00:40:49] Art Bell:  
 Once again, here I am. My guest is Dr. Barbie Taylor, and somehow we had a kind of a lousy phone connection, as we sometimes get to. Maybe somebody can explain that to me. I live in Pahrump, Nevada, which is 65 miles west of Las Vegas. Now, one would think that a telephone connection to Las Vegas would be a piece of cake, but I can get better connections to Cairo, Egypt, London, England, Tokyo, Japan, or Sydney, Australia, than I can get to Las Vegas. Don't ask me why, but we're going to pick up Dr. Taylor at the bottom of the hour, and she's going to switch locations, and we're going to see if we can get a little bit of a better connection. The topic is fascinating, and we'll get back to it in a moment. All right, a couple of items, and very interesting items at that. One is I want you to be sure to get up to my website, and tonight would be a good night to try. When I said it last night, everything went into gridlock as it so many times does. Dr. Barry Taff, who was on Dreamland, is going to be on this program Friday night, Saturday morning. He was the principal investigator into the case that later became known as the Entity with Barbara Hershey, the movie. Only he sent me the photographs from the real case, and they are on my website. And I want to be darn sure you get to see them before the show Friday night, Saturday morning. I mean, witnesses sitting around. One photograph you'll see several witnesses Themselves with cameras from a major university, and this young lady on the bed, and this-I wouldn't know what to call it-energy, not an aura, but energy, completely surrounding her, and about four or five additional photographs, some of other cases that simply are way beyond any explanation. So you go up there and take a look. It's `www.artbell.com`. `www.artbell.com`. Another item would be-I don't know how many of you heard it in LA. No doubt you would have. My good friend, Mr. KABC, gave me a call and we chatted a little bit. He does a program very much like mine, in the sense that we do not screen calls. There are very very few people in the industry who do not screen calls, and to me it's more fun. And he feels the same way, and so that's how we met. And he came up here, and we had a great visit. We kind of told that story, and now he precedes me, of course, on KABC in Los Angeles, and it's going to be quite a combination. So that was fun. Now, I received a fax, unfortunately, at the end of the show last night. Actually, I'm sorry, email. And the signal appears to be now gone. But Marty in Iowa, Iowa, mind you, middle of the country, wrote me an email saying, for the past several evenings, I've been getting an extremely strong signal centered on 5,720 kilohertz, lower sideband. And so I was very curious, and I tuned 5,720, and by golly, there it was, and it was the strangest signal I've ever heard. Now I'm not going to spend a lot of time on it right now because, as of tonight, it is not there. But last night it was just slamming in, and I've heard a lot of radio in my years because it's what I do. I've never heard a signal like that, and if some of you would be kind enough to check 5,720 kilohertz lower sideband, I would appreciate it from time to time. It's not there now, at least I don't think it is. But if you begin to hear that signal, please fax me, email me, call me, whatever, because I want a lot of people to listen. I want to know where it's coming from, and what it is. Enough said. Now, with Dr. Barbie Taylor, we were talking about the other side. She was commissioned by the Bigelow Foundation to investigate the world's best mediums. You know, in an effort to try and find out if there is something on the other side. And in the first hour, we talk about the nature of the brain, how much we know about the brain, whether or not, toward the end of the hour, it might be possible to, in effect, open. Let me back up. If the difference between this side and what is called the other side is frequency, then it might be possible in the hard sciences to create, in effect, a gate. You know, I don't want to use the well-worn Stargate scenario, but you get the idea. Some kind of gate that would allow transference from that side to this, and this side to that. What would the implications be? Can you imagine of such a portal, could it be done? Maybe. Does it involve the very nature of time or dimensionality? I don't know, but I have a feeling that if we move, and there are people doing work like Dr. Raymond Moody, and she mentioned Dr. Moody, if we do work in this area, it may become possible. And imagine the implications of that. Here's a fax I just got. Well, well put, Art. Your thoughts about death being more of a continuation for NDEs, at least for this one, the dividing line between death and the afterlife, is not the extreme delineation, the demarcation that it was prior to the experience. It is in effect a connecting flight, just no luggage allowed. Someone once said, "We are not human beings on a spiritual journey; we are spiritual beings on a human journey." That's Bob, in Austin, Texas, and that is a very interesting way to think about it. We are not human beings on a spiritual journey, even though we perceive ourselves that way. We're human. We're flesh and bone. with mortality in a limited time. Here, instead, you might want to think think of yourself as a spiritual being, on a rather short human journey. At any rate, we'll take a few calls. We'll pick up Dr. Barbie Taylor again at the bottom of the hour, and continue with this. East of the Rockies, you're on the air. Hi.
@@ -694,7 +703,7 @@ Sure.
 [00:59:07] Art Bell:  
 Good. Because I'm feeling this is going to be interesting. I wonder if he was in another dimension. We'll be right back.
 
-[00:59:30] Unknown Speaker 2 (recording):  
+[00:59:30] Ross Mitchell (recording):  
 This is the CBC Radio Network.
 
 [00:59:33] Art Bell:  
@@ -907,7 +916,7 @@ Well, see, I believe it can be all of the above. I don't think that those things
 [01:22:10] Art Bell:  
 Well, I have a feeling you're right, and I don't know. Stand by, Doctor. We'll be back to you. Which of the above is true? But one of them is, because clearly, very clearly, something really is going on. We'll be right back.
 
-[01:22:37] Unknown Speaker 1 (recording):  
+[01:22:37] Ross Mitchell (recording):  
 Here again, Art Bell.
 
 [01:22:38] Art Bell:  
@@ -1412,9 +1421,9 @@ You take care. That's Dr. Barbie Taylor. So, am I right about that? It's your la
 Yes, Taylor. That is correct.
 
 [02:03:33] Art Bell:  
-I was afraid for a second I might have had her confused with Albert Taylor, but I don't. They share the same last name, Dr. Barbie Taylor. All right, we're going to go into open lines for the next couple of hours. Anything you would like to talk about is fair game. I have this funny feeling that a lot of you are very interested in this OBE business. We've been in and out of that on the show now for quite some time. It is absolutely fascinating. The ability to leave your body and to go where, into what realm, for what reason. I'm not sure. I'm not convinced it is a good thing. And by the way, with regard to remote viewing, I'm not even convinced that's a good thing. Does that surprise me?
+I was afraid for a second I might have had her confused with Albert Taylor, but I don't. They share the same last name, Dr. Barbie Taylor. All right, we're going to go into open lines for the next couple of hours. Anything you would like to talk about is fair game. I have this funny feeling that a lot of you are very interested in this OBE business. We've been in and out of that on the show now for quite some time. It is absolutely fascinating. The ability to leave your body and to go where, into what realm, for what reason. I'm not sure. I'm not convinced it is a good thing. And by the way, with regard to remote viewing, I'm not even convinced that's a good thing. Does that surprise you?
 
-[02:04:26] Unknown Speaker 1 (recording):  
+[02:04:26] Art Bell:  
 This is CBC.
 
 [02:04:37] Art Bell:  
@@ -1445,16 +1454,22 @@ I threw it away. So I go to work out in my club, right?
 Yeah.
 
 [02:05:24] Caller 15 (PJ):  
-Go to workout club and I'm pedaling a stationary bike. Now. And ...
+Go to workout club and I'm pedaling a stationary bike.
 
-[02:05:30] Unknown Speaker 1 (recording):  
+[02:05:30] Art Bell:  
+Now.
+
+[02:05:30] Caller 15 (PJ):  
+And...
+
+[02:05:30] Unknown Speaker 2 (recording):  
 Call the wild card line, area 702-727-1295.
 
 [02:05:36] Caller 15 (PJ):  
 Yeah, assistant director Skinner on *The X-Files*.
 
 [02:05:42] Art Bell:  
-Wait, wait a minute. The assistant director for *The X-Files* came to sit next to me.
+Wait, wait a minute. The assistant director for *The X-Files* came to sat, came to sit next to you?
 
 [02:05:48] Caller 15 (PJ):  
 He plays the assistant director of the FBI.
@@ -1522,11 +1537,11 @@ Hello, Art.
 [02:08:08] Art Bell:  
 Hello.
 
-[02:08:09] Unknown Speaker 1 (recording):  
+[02:08:09] Unknown Speaker 2 (recording):  
 Call toll free 1-800-618-8255.
 
 [02:08:14] Caller 16:  
-Been calling up and bugging.
+Been calling up and bonging?
 
 [02:08:16] Art Bell:  
 Yeah, yep, yep, yep.
@@ -2257,20 +2272,29 @@ Yes, it is.
 [02:35:51] Caller 30 (Chuck):  
 Hey, Art.
 
-[02:35:54] Unknown Speaker 1 (recording):  
+[02:35:54] Unknown Speaker 2 (recording):  
 First time callers, call area 702-727-1222.
 
+[02:35:59] Caller 30 (Chuck):  
+Out here in Salem, Oregon.
+
 [02:35:59] Art Bell:  
-Chuck, Chuck, Chuck, Chuck, Chuck, Chuck. You're not allowed to give your last name on the air.
+Chuck, uh, no, Chuck, Chuck, Chuck, Chuck, Chuck.
+
+[02:36:02] Caller 30 (Chuck):  
+Pardon?
+
+[02:36:02] Art Bell:  
+Chuck, Chuck, Chuck. You're not allowed to give your last name on the air.
 
 [02:36:06] Caller 30 (Chuck):  
 Oh, I'm sorry.
 
 [02:36:07] Art Bell:  
-That's all right. I had to bleep it out. So we'll start again. It's Chuck. Okay.
+That's all right. I had to bleep it out. So we'll start again. It's Chuck.
 
 [02:36:11] Caller 30 (Chuck):  
-I'm here in Salem, Oregon.
+Okay. I'm here in Salem, Oregon.
 
 [02:36:13] Art Bell:  
 Yes, sir.
@@ -2875,7 +2899,7 @@ Maybe.
 [03:01:16] Art Bell:  
 We'll be right back.
 
-[03:01:28] Unknown Speaker 2 (recording):  
+[03:01:28] Ross Mitchell (recording):  
 This is the CBC Radio Network.
 
 [03:01:31] Art Bell:  

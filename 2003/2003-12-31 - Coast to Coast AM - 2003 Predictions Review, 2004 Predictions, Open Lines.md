@@ -2400,8 +2400,11 @@ Very good, sir.
 [01:48:23] Caller 36:  
 Okay. Now this was a premonition I had two nights ago. It was a dream. Okay. I woke up and I usually get the Daily News newspaper, and it was dated April 13th, 2004, and the full-page cover story read, "Legendary Radio."
 
-[01:48:42] Art Bell:  
-First-time callers, area code 775-727-1222. No, no, see, I'm not going to let you air that. I, I'm going to. I'll tell you what I'll do. Let's see. I'm going to record it. But that's all. I'm not going to air it. I asked some time ago at the beginning of the program that people not predict other people's deaths, and that's just what he did. So, no, no. West of the Rockies, you're on the air. Hello.
+[01:48:42] Unknown Speaker 1 (recording):  
+First-time callers, area code 775-727-1222.
+
+[01:48:48] Art Bell:  
+No, no, see, I'm not going to let you air that. I, I'm going to. I'll tell you what I'll do. Let's see. I'm going to record it. But that's all. I'm not going to air it. I asked some time ago at the beginning of the program that people not predict other people's deaths, and that's just what he did. So, no, no. West of the Rockies, you're on the air. Hello.
 
 [01:49:27] Caller 37 (Charlie):  
 Oh, I'm Charlie on Kauai listening to KQNG, KONG
@@ -2515,7 +2518,13 @@ Oh,
 Holding synchronicity because last year's pic was one second after as well.
 
 [01:54:21] Art Bell:  
-Ah, the initial picture indeed was taken one second after, but then I added a little contrast to it, and now it's two minutes and something. Ah, but you are quite correct, and in that regard, I try and time those pictures so that it occurs right at midnight. This time, I pulled the picture off and added a little contrast and put it back, but the original picture, he is absolutely correct, was taken at one second after midnight. East of the Rockies, you're on the air. Hello. Time callers, area code 775-727-1222. Hold it, hold it. We're not allowed to take last names on the air. So, Mike.
+Ah, the initial picture indeed was taken one second after, but then I added a little contrast to it, and now it's two minutes and something. Ah, but you are quite correct, and in that regard, I try and time those pictures so that it occurs right at midnight. This time, I pulled the picture off and added a little contrast and put it back, but the original picture, he is absolutely correct, was taken at one second after midnight. East of the Rockies, you're on the air. Hello.
+
+[01:54:51] Unknown Speaker 1 (recording):  
+Time callers, area code 775-727-1222.
+
+[01:54:56] Art Bell:  
+Hold it, hold it. We're not allowed to take last names on the air. So, Mike.
 
 [01:55:01] Caller 39 (Michael):  
 Michael.
@@ -3024,7 +3033,7 @@ Okay.
 [02:18:14] Caller 47 (Britta):  
 This is wonderful as in I'm a small person in a big world, and I kind of wrote some stuff down because I wanted to do something a little different because my life is small in a big world, and but my life contributes to a part of this world, and I have to belong.
 
-[02:18:38] Art Bell:  
+[02:18:38] Unknown Speaker 1 (recording):  
 Do the wild thing at 775-727-1295.
 
 [02:18:44] Caller 47 (Britta):  

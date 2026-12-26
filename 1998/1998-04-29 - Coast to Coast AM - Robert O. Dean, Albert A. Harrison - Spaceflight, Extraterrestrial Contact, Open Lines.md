@@ -197,7 +197,13 @@ I mean, you have actually seen the photograph, right?
 No, I have not.
 
 [00:16:09] Art Bell:  
-Oh. Call the Wild Card Lines area 702-727-1295. No, you shouldn't say that now. I bleeped that out. There's no reason to call about our on our Lord here in that way when we're just talking about a barbecue. But it was an experiment, you know. I just left the camera during the day on this construction project out there, and I asked people what it was, and it kind of proves a point. I mean, people said it was a garage, people said it was an underground bomb bunker, people said I got everything in the world, and yet you could see during the day people bringing bricks and slowly building the barbecue, and there was no question in my mind that it was a barbecue. But everybody thought it was everything else until the very end.
+Oh.
+
+[00:16:10] Unknown Speaker 1:  
+Call the Wild Card Lines, area 702-727-1295.
+
+[00:16:16] Art Bell:  
+Now, you shouldn't say that now. I bleeped that out. There's no reason to call about our on our Lord here in that way when we're just talking about a barbecue. But it was an experiment, you know. I just left the camera during the day on this construction project out there, and I asked people what it was, and it kind of proves a point. I mean, people said it was a garage, people said it was an underground bomb bunker, people said I got everything in the world, and yet you could see during the day people bringing bricks and slowly building the barbecue, and there was no question in my mind that it was a barbecue. But everybody thought it was everything else until the very end.
 
 [00:16:59] Caller 2 (Suliman):  
 I'll be darned. Well, I was just taking a shot in the dark, and I thought that you would utilize the space and the clear skies and the desert to create a mini observatory. Maybe it'll happen to you.

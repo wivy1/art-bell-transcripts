@@ -1238,7 +1238,13 @@ Listen to me. That didn't even sound human. I mean, not even close. Now,
 People that analyzed the tape, two different firms said that we were basically being fooled. This was a machine we were recording. This was not a human because humans can't make sounds like this. And you know what do you make out of it? I mean that those strange sounds, and I mean you know we were there. I mean it was my microphone.
 
 [02:05:25] Art Bell:  
-Can you do me just rewind it just a little bit and play a little more of it, and then the end again? I want to hear where he said that.
+Can you do me just rewind it just a little bit and play a little more of it, and then the end again? I want to
+
+[02:05:31] Barry Taff:  
+Okay.
+
+[02:05:31] Art Bell:  
+hear where he said that.
 
 [02:05:33] Barry Taff:  
 Okay, let me see if I can just sort of give it a best shot. Rewind a little bit.

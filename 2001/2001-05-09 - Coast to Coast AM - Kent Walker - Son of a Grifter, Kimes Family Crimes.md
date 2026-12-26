@@ -2167,7 +2167,7 @@ Yeah, in fact, she just interviewed me about a week ago.
 [02:40:16] Caller 11:  
 I saw her on Court TV. I had a woman call me out of the blue, who gave me a name of a man, now deceased, who was a con man and a kidnapper in this community, and she
 
-[02:40:30] Art Bell:  
+[02:40:30] Unknown Speaker 1:  
 Do the wild thing at 775-727-1295.
 
 [02:40:35] Caller 11:  
@@ -2614,7 +2614,7 @@ Yeah.
 [03:00:54] Caller 17:  
 He said shortly after failing college, he still had the business look, clean-cut look, and he got a preference of practice through his niece.
 
-[03:01:09] Ross Mitchell (recording):  
+[03:01:09] Unknown Speaker 1:  
 West of the Rockies, call toll-free 1-800-618-8255.
 
 [03:01:15] Caller 17:  

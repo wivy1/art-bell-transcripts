@@ -25,10 +25,28 @@ That is the Dana Ray Band, and remember, remember, you heard it first right here
 By the way, I just got- I mean, this is a high honor. There's absolutely no question about it. A very high honor indeed, and I just got nominated for a Marconi Award. Do you know what the- some of you probably know what a Marconi Award is. Others probably don't. But it is the highest award given in radio, and it's given by the National Association of Broadcasters. And this year the nominees are The Bob and Tom Show, Don Imus in the Morning, Jim Bohannon, the Jim Bohannon Show. This reads just like the Oscars, doesn't it? Rush Limbaugh, the Rush Limbaugh Show, and Art Bell, Coast to Coast AM with Art Bell. So, it is a high honor, whether you make it or not. It is indeed a very high honor to be nominated for a Marconi. So, I thank you. You got to go check out that picture on my website, folks. Right through the heart, you pixel people out there. Let me hear you explain this one away. Again, where do you go? `www.artbell.com`. Just one last thing. I've got so much, I know. And then we'll go to open lines here. A tremendous explosion took place on the surface of the sun last Tuesday. This is from the BBC, folks. Remember what Ed Dames said. Now let me read this again. A tremendous explosion took place on the surface of the sun last Tuesday, and for a few very nervous hours, astronomers did not know whether it was heading for Earth. The blast threw a jet of superheated plasma carrying magnetic energy into space at speeds of 1,000 kilometers per second, or about 600 miles per second. And the scientists who monitored this explosion called it a planet buster. A planet buster. Again, that's from BBC News. I thought you might be interested. Oh, by the way, Thursday night, no guest here. We're going to do ghosts. We haven't done ghosts in a while. We're going to do an entire night of ghosts. On- well, I call it, when I do that, Ghost to Ghost AM. So those of you who have good ghost stories will have your opportunity because that's all we're going to do on Thursday night. To the lines we go. First-time caller line, you're on the air. Good morning.
 
 [00:30:05] Art Bell:  
-Once, going twice. Gone. We do the wild thing at 775-727-1295. Okay, I'm going to have to bleep that out, unfortunately. You know, the rule here is first name only. First name only, and your first name is?
+Once, going twice. Gone. Wi-
+
+[00:30:07] Unknown Speaker 1:  
+Do the wild thing at 775-727-1295.
+
+[00:30:13] Art Bell:  
+Okay, I'm going to have to bleep that out, unfortunately.
 
 [00:30:14] Caller 1 (Torin):  
-Oh, sorry about that. I know, I’m—I’ve heard it. My first name is Torin.
+Oh, sorry about that.
+
+[00:30:16] Art Bell:  
+You know, the rule here is first name...
+
+[00:30:18] Caller 1 (Torin):  
+I know, I’m—I’ve heard it.
+
+[00:30:18] Art Bell:  
+First name only. First name only, and, and your first name is?
+
+[00:30:22] Caller 1 (Torin):  
+My first name is Torin.
 
 [00:30:23] Art Bell:  
 And you are from San Fran.
@@ -87,40 +105,46 @@ Whoa! This I didn't know, but I was, you know, thinking with the mass consciousn
 [00:32:13] Art Bell:  
 Yes, it does. It does work, sir. Thank you. But again, again, when you're wishing somebody to be well, it's unmistakably good and a fairly straightforward process. Or even when you're trying to bring rain, although I'm not sure about that one. But when you're trying to, when you're really trying to tamper with the basic forces of consciousness and nature and time and timelines and what's going to occur, you know the biggie in this dimension. I don't know. So I'm not rejecting the idea. It's just I have not fully bought into the idea yet. But be advised, I am thinking about it. Here's something that WABC in New York made up that I thought was really, really cute. Check this out.
 
-[00:33:03] Unknown Speaker 1 (recording):  
+[00:33:03] Unknown Speaker 2:  
 Can't sleep?
 
-[00:33:04] Unknown Speaker 2 (recording):  
+[00:33:04] Unknown Speaker 3:  
 Up antenna. Switch on. Press talk button.
 
-[00:33:09] Unknown Speaker 1 (recording):  
+[00:33:09] Unknown Speaker 2:  
 It's a journey into the unknown. With Art Bell.
 
-[00:33:14] Unknown Speaker 3 (recording):  
+[00:33:14] Unknown Speaker 4:  
 You're crazy.
 
-[00:33:15] Unknown Speaker 4 (recording):  
+[00:33:15] Unknown Speaker 5:  
 Are you crazy?
 
-[00:33:15] Unknown Speaker 5 (recording):  
+[00:33:15] Unknown Speaker 6:  
 Are you crazy?
 
-[00:33:18] Unknown Speaker 1 (recording):  
-Maybe he is crazy. What if he's right? Right.
+[00:33:18] Unknown Speaker 2:  
+Maybe he is crazy.
 
-[00:33:20] Unknown Speaker 6 (recording):  
+[00:33:19] Unknown Speaker 7:  
+Nah.
+
+[00:33:19] Unknown Speaker 2:  
+What if he's right? Right.
+
+[00:33:20] Unknown Speaker 8:  
 I thought you were crazy!
 
-[00:33:23] Unknown Speaker 7 (recording):  
+[00:33:23] Unknown Speaker 9:  
 This is a crazy man.
 
-[00:33:25] Unknown Speaker 1 (recording):  
+[00:33:25] Unknown Speaker 2:  
 Art Bell overnight.
 
-[00:33:26] Unknown Speaker 2 (recording):  
+[00:33:26] Unknown Speaker 3:  
 Ask for it by name.
 
-[00:33:28] Unknown Speaker 1 (recording):  
+[00:33:28] Unknown Speaker 2:  
 On 77 WABC.
 
 [00:33:31] Art Bell:  

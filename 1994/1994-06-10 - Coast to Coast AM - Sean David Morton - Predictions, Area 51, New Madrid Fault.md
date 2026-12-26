@@ -1300,7 +1300,13 @@ I have just a few points and a prediction I'd like to make for Mr. Morton. This 
 Hi, Craig.
 
 [01:55:05] Caller 6 (Craig):  
-Mr. Morton, let me start with.
+Mr. Morton,
+
+[01:55:06] Sean David Morton:  
+Sure.
+
+[01:55:06] Caller 6 (Craig):  
+let me start with poin-
 
 [01:55:07] Unknown Speaker 1 (recording):  
 Call us toll free at 1-800-618-8255.
@@ -1900,8 +1906,8 @@ That we will destroy the planet, and the great shakings will begin to destroy pr
 [02:27:02] Art Bell:  
 Bottom of the hours. Hold that thought. We'll be right back. Otherwise, it's going to be a great future, everybody. This is Coast to Coast AM.
 
-[02:27:23] Ross Mitchell (recording):  
-Call Art Bell in the Kingdom of Nye, toll free at 1-800-618-8255, 1-800-61-TALK. First time callers 702-727-1222, 702-727-1222 or use the wildcard line at 702-727-1295. This is Coast to Coast AM on the CBC Radio Network.
+[02:27:36] Ross Mitchell (recording):  
+Call Art Bell in the Kingdom of Nye, toll free at 1-800-618-8255, 1-800-618-TALK. First time callers 702-727-1222, 702-727-1222 or use the wildcard line at 702-727-1295. This is Coast to Coast AM on the CBC Radio Network.
 
 [02:28:03] Art Bell:  
 Sean Morton is my guest. Hi everybody, I'm Art Bell. This is Coast to Coast AM, and yes, this is some heavy stuff-prediction, prophecy-and I don't know what to say. Just keep listening. If you're so inclined, if it scares you, turn it off. Here is a Sean, if you're there. Here is a fax. Hello, Art. Would you please ask your guest the following question: Did Lee Harvey Oswald killed Kennedy.
@@ -2911,7 +2917,7 @@ Well, sorry everybody, the clock is the clock. I will be back with Dreamland Sun
 
 I want to thank you all for copies of this tape, of this show. You can call area code 503-664-7966. Please take the number down. It's going to save me having to repeat it a million times. Area code 503-664-7966.
 
-I want to say thank you. It has been a another wonderful week of talk radio, kind of a prophecies and predictions week with some of the moon thrown in. It's really been quite something. It's been quite a week, and we'll try and do it again next week. So for everybody at the network and behalf of everybody at the network, thank you and good night.
+I want to say thank you. It has been a another wonderful week of talk radio, kind of a prophecies and predictions week with some of the moon thrown in. It's really been quite something. It's been quite a week, and we'll try and do it again next week. So for everybody at the network, on behalf of everybody at the network, thank you and good night.
 
 [03:27:19] Unknown Speaker 2:  
 To order a copy of this program, call area code 503-664-7966.
