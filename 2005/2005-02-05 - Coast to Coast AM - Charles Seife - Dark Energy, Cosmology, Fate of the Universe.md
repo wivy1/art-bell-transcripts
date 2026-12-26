@@ -1950,13 +1950,13 @@ It does. It does because if things are too perfect, then you have to ask why did
 Yes, you do.
 
 [02:29:32] Charles Seife:  
-And the mechanism that many scientists have used to explain this is something called the anthropic principle. It's not entirely satisfying, but it basically says that things are the way they are. They have to. The universe can sustain life, because if they weren't that way, we wouldn't be here to wonder about it. In the same way, like the very fact of your creation is billions and billions of one against. Just looking back to your procreation, there were a hundred million possible sperm that could reach the egg that created you.
+And the mechanism that many scientists have used to explain this is something called the anthropic principle. It's not entirely satisfying, but it basically says that things are the way they are. They have to. The universe can sustain life, because if they weren't that way, we wouldn't be here to wonder about it. In the same way, like the very fact of your creation is billions and billions of one against. Just looking back to your procreation, there were 100 million possible sperm that could reach the egg that created you.
 
 [02:30:12] Art Bell:  
 Yes, but it was a real warrior that was me that made it.
 
 [02:30:16] Charles Seife:  
-Yes, but do you need to explain why that one of a hundred million reached that egg? It just did, and it happened to be you, Art Bell. And had that not been that one sperm that hit your - that egg, I wouldn't be sitting here chatting with Art Bell, and I might be chatting with another talk host wondering about similar things and wondering why it's not Artina Bellina somewhere. So it you always have to condition your thoughts upon the precondition that you're already here, wondering about these things. Again, it's not very satisfying.
+Yes, but do you need to explain why that one of 100 million reached that egg? It just did, and it happened to be you, Art Bell. And had that not been that one sperm that hit your - that egg, I wouldn't be sitting here chatting with Art Bell, and I might be chatting with another talk host wondering about similar things and wondering why it's not Artina Bellina somewhere. So it you always have to condition your thoughts upon the precondition that you're already here, wondering about these things. Again, it's not very satisfying.
 
 [02:30:58] Art Bell:  
 No, it's not satisfying at all.

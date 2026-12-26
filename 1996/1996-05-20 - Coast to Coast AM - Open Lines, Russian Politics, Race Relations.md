@@ -738,7 +738,7 @@ Yeah, I guess it is.
 Kind of puts the environmental fight in this country in perspective, though, doesn't it?
 
 [01:00:27] Art Bell:  
-40% of all babies born with mental defects. Maternity wards half empty. Two abortions for every birth. Eight hundred thousand more dying than born every year. Life expectancy to fall to is already fallen from sixty-five to fifty-eight. There should be a revolution going on there, and if there isn't one, there's going to be one. And when there is, I wonder what they're going to do with all those nuclear weapons.
+40% of all babies born with mental defects. Maternity wards half empty. Two abortions for every birth. 800,000 more dying than born every year. Life expectancy to fall to is already fallen from sixty-five to fifty-eight. There should be a revolution going on there, and if there isn't one, there's going to be one. And when there is, I wonder what they're going to do with all those nuclear weapons.
 
 [01:00:53] Caller 13:  
 Who knows? Let's see. But I mean, the I guess the gist of this book was discussing how the economy and so forth could not rebound because of these restraints that have been put on it. And some of the figures I gave as of 1990, and these are Russian estimates, were between 15 and 17% of the gross national product of that country,

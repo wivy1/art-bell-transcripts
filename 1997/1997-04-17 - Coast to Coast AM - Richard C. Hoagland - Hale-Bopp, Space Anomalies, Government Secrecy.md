@@ -1319,7 +1319,7 @@ Why don't we say to Warner, you know, think about it. All right. Apparently, we'
 It is, yes.
 
 [01:59:19] Richard C. Hoagland:  
-So we put one of these on video. The first major briefing where the head of the Lewis Research Center literally told the assembled audience, which was about 1,000 engineers and scientists in the auditorium there in Cleveland, as well as four thousand around the rest of the center watching on closed circuit television, all of whom were given an official government ID account number so they could charge their time watching my briefing to their official account. Isn't this rather extraordinary? That is, yes. Very, very. Anyway, we we they tape the whole thing.
+So we put one of these on video. The first major briefing where the head of the Lewis Research Center literally told the assembled audience, which was about 1,000 engineers and scientists in the auditorium there in Cleveland, as well as 4,000 around the rest of the center watching on closed circuit television, all of whom were given an official government ID account number so they could charge their time watching my briefing to their official account. Isn't this rather extraordinary? That is, yes. Very, very. Anyway, we we they tape the whole thing.
 
 [01:59:55] Art Bell:  
 All right, so they

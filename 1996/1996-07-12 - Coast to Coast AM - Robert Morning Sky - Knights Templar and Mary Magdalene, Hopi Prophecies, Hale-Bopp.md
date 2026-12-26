@@ -1738,7 +1738,7 @@ Hello.
 I have a few things I can go all over with this. The transuniversal idea, you know, people from another place came here.
 
 [02:19:18] Caller 31:  
-It's real easy for me to see that this planet could have just easily been an exile prison, so to speak. left here, and this whole idea of these forms of religion is kind of like a light kissing way to get out of prison, appease the warden, and maybe we'll go back. And after the last five thousand documented years, it's been diluted and corrupted so bad that we have a bunch of people running around, you know, insanely with this idea. And what I'd like to know is if it has that crossed your concept of what's been, what's gone on, what's going on.
+It's real easy for me to see that this planet could have just easily been an exile prison, so to speak. left here, and this whole idea of these forms of religion is kind of like a light kissing way to get out of prison, appease the warden, and maybe we'll go back. And after the last 5,000 documented years, it's been diluted and corrupted so bad that we have a bunch of people running around, you know, insanely with this idea. And what I'd like to know is if it has that crossed your concept of what's been, what's gone on, what's going on.
 
 [02:20:16] Robert Morning Sky:  
 Regards to this being like a penal colony,

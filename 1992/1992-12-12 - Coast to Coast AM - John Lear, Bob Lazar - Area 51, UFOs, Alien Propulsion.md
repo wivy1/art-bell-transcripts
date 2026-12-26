@@ -778,7 +778,7 @@ All right, all right, sir. We appreciate your call. Thank you very much. It is i
 Exactly, it's tough to talk about it. Irritates a lot of people. A lot of people have grown up with that belief, and they really believe it, and it just could cause a lot of problems. So I, you can see their point of view of not opening the door in the first place.
 
 [01:14:21] Art Bell:  
-While you were correct that five billion people are not waiting for Christ to return, of that billion, quite a significant number of them are here in this country, and it would disturb them greatly. Right.
+While you were correct that 5 billion people are not waiting for Christ to return, of that billion, quite a significant number of them are here in this country, and it would disturb them greatly. Right.
 
 All right. Let's take one more quick break here, John. Stand by a sec. You're listening to John Lear on the CBC and BRN radio network, and again I say, if this is all going to disturb you, then turn it off. Don't keep listening to see how disturbed you can really get. Just go ahead and turn it off because we're going to get into some pretty sensitive areas.
 

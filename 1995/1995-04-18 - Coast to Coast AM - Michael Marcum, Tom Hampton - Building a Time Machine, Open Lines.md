@@ -142,10 +142,10 @@ Well, the small transformer had changed a hundred. I don't know how many turns. 
 So you just kept winding.
 
 [00:08:08] Michael Marcum:  
-Yeah, until it got roughly twenty thousand volts.
+Yeah, until it got roughly 20,000 volts.
 
 [00:08:10] Art Bell:  
-Twenty thousand volts.
+20,000 volts.
 
 [00:08:12] Michael Marcum:  
 Yeah.
@@ -172,7 +172,7 @@ Yeah. So I was- let's see. It's probably about, about, tenth of an amp.
 Tenth of an amp. All right. Well-
 
 [00:08:46] Michael Marcum:  
-Yeah. That's a [unclear: considerable amount] when there's twenty thousand volts behind it.
+Yeah. That's a [unclear: considerable amount] when there's 20,000 volts behind it.
 
 [00:08:48] Art Bell:  
 Oh yeah, that'd knock you right on your butt.

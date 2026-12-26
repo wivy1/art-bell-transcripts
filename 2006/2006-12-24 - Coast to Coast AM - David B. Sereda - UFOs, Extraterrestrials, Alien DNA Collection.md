@@ -796,7 +796,7 @@ Well, it's always very interesting to have two eyewitnesses on at the same time.
 Well, I hope it is, is regards to David's singularity approach. David, would you comment about that so-called folding technique that was channeled recently to you by Summer Bacon here when she was in Sedona with you?
 
 [01:45:26] David B. Sereda:  
-Well, I mean, singularity goes far beyond you know wormholes. Wormholes, I suppose, are impossible because they require the negative energy of a hundred million suns, and the idea of folding two points in space and using an Einstein-Rosen bridge wormhole to get there is impossible physics, but there. But the singularity allows us to go between two points or fold space with tiny, tiny amounts of energy.
+Well, I mean, singularity goes far beyond you know wormholes. Wormholes, I suppose, are impossible because they require the negative energy of 100 million suns, and the idea of folding two points in space and using an Einstein-Rosen bridge wormhole to get there is impossible physics, but there. But the singularity allows us to go between two points or fold space with tiny, tiny amounts of energy.
 
 [01:45:54] Art Bell:  
 Don't say that about my favorite movie.

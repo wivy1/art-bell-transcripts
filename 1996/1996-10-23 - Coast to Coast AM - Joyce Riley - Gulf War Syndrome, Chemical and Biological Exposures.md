@@ -404,7 +404,7 @@ Excuse me, let me stop you again, cold. I had somebody tell me recently, Joyce, 
 Yes, I do. I've had many reports about fuel-air explosives that they were used by Saddam Hussein and possibly, and I won't go any farther than that right now, by the United States. Now, I know from the reports that I have received from the pilots that transferred the biological agents aboard their aircraft to Kuwait that they were transferred. That they know that they were used. You know, the issue is not was it fuel-air bombs? Was it scuds? Was it immunizations? The issue is we have dying troops. The problem is we have a disparity here between what the Pentagon is saying and what we're seeing among our military. They are dying. You have not heard about one report of a dying Gulf War veteran yet on the major news networks, and one has to ask the question: Why?
 
 [00:46:02] Art Bell:  
-You're saying fifteen thousand have died. Is that correct?
+You're saying 15,000 have died. Is that correct?
 
 [00:46:06] Joyce Riley:  
 That's correct.
@@ -749,7 +749,7 @@ Yes.
 Because this is not coming through your TV set.
 
 [01:14:29] Art Bell:  
-I should say not. I should say not. When we, I mean, the worst of what we've seen is that there were chemical releases that we didn't know about and we're now beginning to know about. And up to what are they saying, twenty thousand affected? I think at the moment. But my God, you're talking about a disease that's here, back here, and spreading like crazy.
+I should say not. I should say not. When we, I mean, the worst of what we've seen is that there were chemical releases that we didn't know about and we're now beginning to know about. And up to what are they saying, 20,000 affected? I think at the moment. But my God, you're talking about a disease that's here, back here, and spreading like crazy.
 
 [01:14:51] Joyce Riley:  
 Well, you know, the sad part is I have sent out news releases. I have sent out the stories. I have tried to get the major news media outlets to cover this information.
@@ -1109,7 +1109,7 @@ And he has died under eight feet of concrete right now in London for burial for 
 Joyce, how could it be held secret or away from the mainstream press that 67% of the sick Gulf War veterans have are beginning to have children with severe deformities? How could that be hidden?
 
 [01:35:51] Joyce Riley:  
-Well, just like fifteen thousand can die, and no one knows that because they are told, "Oh, well, people just have birth defects." Now, here is the tragedy of this,
+Well, just like 15,000 can die, and no one knows that because they are told, "Oh, well, people just have birth defects." Now, here is the tragedy of this,
 
 [01:36:00] Art Bell:  
 But not at that rate, Joyce. Not at that rate, and that's easily documentable when you're talking about sick Gulf War vets and 67%. That's over two thirds having deformed children. That's incredible.

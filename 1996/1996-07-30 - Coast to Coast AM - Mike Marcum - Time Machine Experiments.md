@@ -3423,7 +3423,7 @@ Yeah, I need a. Let's see. The main thing I need right now is for the output of 
 How big?
 
 [02:01:10] Mike Marcum:  
-Ten thousand volt. Let's see, at about twenty five thousand microfarads.
+10,000 volt. Let's see, at about 25,000 microfarads.
 
 [02:01:14] Art Bell:  
 Wow.

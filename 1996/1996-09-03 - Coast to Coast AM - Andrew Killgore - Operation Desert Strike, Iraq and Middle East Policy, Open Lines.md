@@ -80,7 +80,7 @@ Well, that is, I think, unstated. There has been an unstated goal of trying to b
 Yes,
 
 [00:15:50] Andrew Killgore:  
-Oh, of course. All jumbled up together. Yes, with no fighting capability, just a ten thousand vehicle traffic jam with the Iraqis fleeing. We stopped hitting them, I think, just because it well, it looked like a turkey shoot. It didn't look like they had any chance whatever of defending themselves. And also the UN resolution that we were under, which we were operating with the coalition that President George Bush put together, that goal was to, as clearly stated, was to get the Iraqi military out of Kuwait,
+Oh, of course. All jumbled up together. Yes, with no fighting capability, just a 10,000 vehicle traffic jam with the Iraqis fleeing. We stopped hitting them, I think, just because it well, it looked like a turkey shoot. It didn't look like they had any chance whatever of defending themselves. And also the UN resolution that we were under, which we were operating with the coalition that President George Bush put together, that goal was to, as clearly stated, was to get the Iraqi military out of Kuwait,
 
 [00:16:31] Art Bell:  
 Right,

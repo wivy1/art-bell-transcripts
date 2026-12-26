@@ -1349,7 +1349,7 @@ Yes, yes, yes. A couple of things. Are you the gentleman who built the explosive
 Pretty good, buddy. Yeah. No, I'm not the guy that built it, but I worked for the company that used to do that.
 
 [02:18:36] Caller 3:  
-Did you really? I'm wondering why. This is why I'm wondering. I talked with him, Bobby, 5 or 10 years ago, and he wrote a book about this. He wanted build a space station using these fuel tanks that were had you know spent fuel out of them and keep them in space, put them together to build a platform for a space station and use them to manufacture things like communication crystals, bio crystals, about ten thousand different kind of metal alloys. Right. Do y'all know who I'm talking about? He worked for a company in Southern California.
+Did you really? I'm wondering why. This is why I'm wondering. I talked with him, Bobby, 5 or 10 years ago, and he wrote a book about this. He wanted build a space station using these fuel tanks that were had you know spent fuel out of them and keep them in space, put them together to build a platform for a space station and use them to manufacture things like communication crystals, bio crystals, about 10,000 different kind of metal alloys. Right. Do y'all know who I'm talking about? He worked for a company in Southern California.
 
 [02:19:12] Gene Meyers:  
 Yeah, it was a division of TRW that made airbags for cars and that sort of thing.

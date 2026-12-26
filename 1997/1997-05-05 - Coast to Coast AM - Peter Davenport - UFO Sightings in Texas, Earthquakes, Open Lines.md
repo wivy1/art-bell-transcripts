@@ -1324,7 +1324,7 @@ Yeah, I. You know, at 8:46 p.m. California time, I seen like something that came
 Well, you are one of Gazillions who saw it. Apparently, it was over the Las Vegas area, is what we're getting, and was seen to the west in California. So it had to be a pretty, pretty doggone good altitude, I would say, to be seen that far away. So you're not the only one.
 
 [01:17:59] Caller 26 (Ron):  
-Well, and it fell to the ground. It was is like a. I beg your pardon. It was like something. It was like a bright star that actually like floated to the ground. I live at approximately four thousand elevation.
+Well, and it fell to the ground. It was is like a. I beg your pardon. It was like something. It was like a bright star that actually like floated to the ground. I live at approximately 4,000 elevation.
 
 [01:18:12] Art Bell:  
 Yes. And
