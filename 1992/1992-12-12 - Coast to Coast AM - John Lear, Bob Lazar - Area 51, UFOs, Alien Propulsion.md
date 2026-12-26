@@ -80,7 +80,7 @@ Sightings last night. Did a little segment on angels, and I hate starting on thi
 About that,
 
 [00:15:05] Art Bell:  
-Well, it relates in a sense because if that many people can believe in angels, I would think that also a very very high percentage could believe that these UFOs are more than just something unidentified.
+Well, it relates in a sense because if that many people can believe in angels, I would think that also a very, very high percentage could believe that these UFOs are more than just something unidentified.
 
 [00:15:19] John Lear:  
 No,
@@ -2764,7 +2764,7 @@ I don't know. There's plenty of them around. Apparently, there's a lot of UFO in
 Well, exactly. The ones that I've heard are not quite silent, but not far from it. And you don't hear them very long. The moment they're gone a little bit, they are silent.
 
 [03:34:33] John Lear:  
-I've heard of some of our helicopters that are very very quiet.
+I've heard of some of our helicopters that are very, very quiet.
 
 [03:34:36] Art Bell:  
 All right, hold on right there, John. We're going to do another quick break. You're listening to the CBC and BRN radio networks in the nighttime.

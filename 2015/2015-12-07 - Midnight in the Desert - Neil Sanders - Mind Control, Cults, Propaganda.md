@@ -51,7 +51,7 @@ Yeah. But Neil, it should be mundane. I mean, it makes me suspicious when I hear
 Exactly.
 
 [00:11:33] Art Bell:  
-Somebody like that. I expect the mundane and the other would be very very rare.
+Somebody like that. I expect the mundane and the other would be very, very rare.
 
 [00:11:39] Neil Sanders:  
 Well, that's exactly it. And it was the sort of the depth of detail that people were reporting and sort of the real all encompassing feeling of actually being there. That is certainly a very interesting experience. I've never had it done to myself, but as I say, I've done it a few times.
@@ -120,7 +120,7 @@ Yeah, yeah. I've got stuff. I'm fine.
 Okay, stuff. All right. All right. We are going to talk about mind control, and so for that purpose, define mind control.
 
 [00:15:21] Neil Sanders:  
-Well, I mean, it's a very very broad spectrum, really. I mean, anything that causes you to change your perspective or act in a way that would not be your own preferred way of acting could be defined as mind control. I mean, in the realm of sort of you know military application, MKULTRA, social control, and that sort of thing. It basically falls into to four subjects. The first would be truth serums, the search for some sort of mystical drug or potion or powder or whatever that can basically render somebody completely open in an interrogation scenario. The second would be the flip side to that, which is
+Well, I mean, it's a very, very broad spectrum, really. I mean, anything that causes you to change your perspective or act in a way that would not be your own preferred way of acting could be defined as mind control. I mean, in the realm of sort of you know military application, MKULTRA, social control, and that sort of thing. It basically falls into to four subjects. The first would be truth serums, the search for some sort of mystical drug or potion or powder or whatever that can basically render somebody completely open in an interrogation scenario. The second would be the flip side to that, which is
 
 [00:16:01] Art Bell:  
 Well, let's not go past that one yet. Hold on, you said they can give a drug that will render somebody absolutely open. In other words, there is nothing they would not tell you. Is that really true?
@@ -556,7 +556,7 @@ Well. There you go.
 Not really.
 
 [00:59:47] Neil Sanders:  
-This, but this is the problem. Again, that's the point because people have so very much invested into these ideas that basically it would be exactly the same thing. It's a very very complicated situation, and I don't think it could be solved in a sentence. But it is. It would be the same principle. Like somebody that's you know their entire life in the U.S. military is convinced that what they're doing is the right thing, and that this action will ultimately be successful. And they're aware of the collateral damage and other clever use of language, which means dead civilians, which again came out of Tavistock, by the way. But ultimately, they feel what their actions will do will be beneficial. Will be the right thing to do. And this is the problem that you're faced up against a terrorist organisation. So you've either got to show them that this is wrong. You've got to what you could do is you could reduce Confidence in the leadership, or reduce confidence in the structure, to show that basically there's certain juxtapositions and falsities in their narrative. You could certainly do that. What you could explain is you could show the passages from the Quran that expressly forbid absolutely everything that they're doing. But again, you're getting into lots of different things because again, it's not just a political manifestation.
+This, but this is the problem. Again, that's the point because people have so very much invested into these ideas that basically it would be exactly the same thing. It's a very, very complicated situation, and I don't think it could be solved in a sentence. But it is. It would be the same principle. Like somebody that's you know their entire life in the U.S. military is convinced that what they're doing is the right thing, and that this action will ultimately be successful. And they're aware of the collateral damage and other clever use of language, which means dead civilians, which again came out of Tavistock, by the way. But ultimately, they feel what their actions will do will be beneficial. Will be the right thing to do. And this is the problem that you're faced up against a terrorist organisation. So you've either got to show them that this is wrong. You've got to what you could do is you could reduce Confidence in the leadership, or reduce confidence in the structure, to show that basically there's certain juxtapositions and falsities in their narrative. You could certainly do that. What you could explain is you could show the passages from the Quran that expressly forbid absolutely everything that they're doing. But again, you're getting into lots of different things because again, it's not just a political manifestation.
 
 [01:01:12] Art Bell:  
 Well, now you're working on it a little bit here,
@@ -694,13 +694,13 @@ Yeah,
 It is. Yes. Okay. So you have, I think the audience can tell from listening to you, you have a view of America that would probably not consistent with most Americans who have been propagandized by their own government for a long time. Fair to say?
 
 [01:12:03] Neil Sanders:  
-No, not at all. I have a view of American and English foreign policy. I happen to think America is a fabulous place, and on a few times I've been lucky enough to be there, I've found it to be nothing but wonderfully courteous and fantastic. And it makes England look a bit poor, to be quite honest. So no, I really really like America. I'm suspicious of its foreign policy, but I'm suspicious of Russia's foreign policy. I'm suspicious of France's foreign policy. I'm suspicious of Israel's foreign policy and the UK's foreign policy. What I would go back to when you're saying about Assad being bad and stuff like that, you're absolutely right. I'm sure you could make a case that painting him was terrible. You could make that same case in Bahrain. You could make that same case in Saudi Arabia.
+No, not at all. I have a view of American and English foreign policy. I happen to think America is a fabulous place, and on a few times I've been lucky enough to be there, I've found it to be nothing but wonderfully courteous and fantastic. And it makes England look a bit poor, to be quite honest. So no, I really, really like America. I'm suspicious of its foreign policy, but I'm suspicious of Russia's foreign policy. I'm suspicious of France's foreign policy. I'm suspicious of Israel's foreign policy and the UK's foreign policy. What I would go back to when you're saying about Assad being bad and stuff like that, you're absolutely right. I'm sure you could make a case that painting him was terrible. You could make that same case in Bahrain. You could make that same case in Saudi Arabia.
 
 [01:12:52] Art Bell:  
 Sure.
 
 [01:12:53] Neil Sanders:  
-Why aren't we? And so that would be my point about propaganda: is that it's selective. It's selective, and that's again draws back to the concept of mind control and painting pictures in people's heads, and making connections, and forcing people to make choices based on limited information, and forcing that that decision very very quickly.
+Why aren't we? And so that would be my point about propaganda: is that it's selective. It's selective, and that's again draws back to the concept of mind control and painting pictures in people's heads, and making connections, and forcing people to make choices based on limited information, and forcing that that decision very, very quickly.
 
 [01:13:19] Art Bell:  
 British, the British Empire, of course, has sort of been in decline for a long time.
@@ -1436,7 +1436,7 @@ Yeah.
 All right. Again, I've heard. I've heard about it. I don't. I don't know. I've seen the various bits about it. There's a gentleman called oh, his name's escaping me, Nicholas Kollerstrom, who's apparently bringing out a book about it. But I'd have to read that to sort of pass comment. I could now. Here's the thing, right? Okay, I don't hold a strong opinion one way or the other. To be quite honest, I could understand why there was a television program in England called Blue Peter, right? Okay, it was for children, and they had a dog on there called Petra, and this dog died. And rather than like you know traumatise the children of the nation, they replaced it with a lookalike dog to you know to maintain the brand of Blue Peter for want of a better explanation. So I could kind of see because obviously the Beatles is a far bigger brand than Blue Peter, so I could see how that they might work. As to whether that that's true or not, and I mean, yourself, you seem very very sure of it. I don't know.
 
 [02:22:39] Art Bell:  
-I don't know either. So I'm just going to move on. Hello there, David. Your turn with Neil. Hello. Going once, going twice, gone. People, you cannot leave your devices on like that. If all we hear when you know when you call is that, it's very very bad. Hi on the phone, you're on the air. Hello there. Going once, going twice, gone. Hi on the phone, you're on the air.
+I don't know either. So I'm just going to move on. Hello there, David. Your turn with Neil. Hello. Going once, going twice, gone. People, you cannot leave your devices on like that. If all we hear when you know when you call is that, it's very, very bad. Hi on the phone, you're on the air. Hello there. Going once, going twice, gone. Hi on the phone, you're on the air.
 
 [02:23:09] Caller 8:  
 Yeah, I was just wanting to speak with Neil, and you know, I'm with you on that. There's a lot of people thinking that the Illuminati is causing all this stuff, but this really goes back to polarity. This whole world is built on polarity. I mean, positive, negative, male, female, charge and discharge, science and religion, and the bigger powers that be. We've been told time and time and again that we are controlled by principalities and powers, just like you know. Well, for example, you remember the Chick-fil-A event with the homosexuality thing. Does anybody remember that?

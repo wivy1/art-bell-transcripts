@@ -257,7 +257,7 @@ Basically, Art, there's already been a lot of controversy about these elders ste
 All right, I think we are hooked up. I believe we are hooked up. At any rate, that is the explanation. There have been threats, and so we are going to call.
 
 [00:19:41] Robert Ghost Wolf:  
-People. It's very dangerous for something like this to happen, and also this is, you know, it's quite unusual for elders to be willing to come out and speak like this. The thing is that we've hit a point in our progression through these changes where it's important to get the news out. It's important for the children of the world. It's important for all of us to hear what they have been trying to say now for many many years.
+People. It's very dangerous for something like this to happen, and also this is, you know, it's quite unusual for elders to be willing to come out and speak like this. The thing is that we've hit a point in our progression through these changes where it's important to get the news out. It's important for the children of the world. It's important for all of us to hear what they have been trying to say now for many, many years.
 
 [00:20:09] Art Bell:  
 All right, let's see if we can get the hookup going here. And I believe we're going to Phoenix, Arizona. And let's see if we have Grandfather Two on the line with us. Hello.

@@ -483,7 +483,7 @@ But I remember thinking at the time, "Oh my God, there are three dead men up the
 They never really tell you the whole story. They issue, you know, carefully worded press releases.
 
 [00:50:33] Tess Gerritsen:  
-No, but what really really got to me was the fact that the communications were probably still up, and what I was envisioning is there you are dying in this tin can, and everybody on Earth can hear you take your last breath. That's what's scary about it is that the people who love you can hear you dying.
+No, but what really, really got to me was the fact that the communications were probably still up, and what I was envisioning is there you are dying in this tin can, and everybody on Earth can hear you take your last breath. That's what's scary about it is that the people who love you can hear you dying.
 
 [00:50:50] Art Bell:  
 I'm sure that's NASA's nightmare.
@@ -830,7 +830,7 @@ In space, you're enclosed in a well. I like to. I think of it as a tomb, almost,
 Oh.
 
 [01:12:21] Tess Gerritsen:  
-By that point, you're probably dead. But just to go on with the gruesome scenario, as the pressure keeps falling all the way to vacuum, the blood in your veins will begin to boil. And then, as the pressure drops all the way down to a point where the boiling point and the freezing point merge, your blood will go from boiling to frozen solid in just about an instant. So, in all that time, probably communications is continuing, and people on Earth can hear you take your last scream. So, you know that's the kind of things that I kind of look into and imagine while I'm writing these books, and it really really raised my admiration for anybody who goes into space.
+By that point, you're probably dead. But just to go on with the gruesome scenario, as the pressure keeps falling all the way to vacuum, the blood in your veins will begin to boil. And then, as the pressure drops all the way down to a point where the boiling point and the freezing point merge, your blood will go from boiling to frozen solid in just about an instant. So, in all that time, probably communications is continuing, and people on Earth can hear you take your last scream. So, you know that's the kind of things that I kind of look into and imagine while I'm writing these books, and it really, really raised my admiration for anybody who goes into space.
 
 [01:13:00] Art Bell:  
 Tess, if something like that happened, would NASA release the details? Would we ever hear that?

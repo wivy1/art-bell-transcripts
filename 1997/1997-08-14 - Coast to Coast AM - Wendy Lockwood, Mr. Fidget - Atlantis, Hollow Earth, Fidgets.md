@@ -1115,7 +1115,7 @@ And I have seen many of the things that you're talking about.
 Thank you, dear.
 
 [01:13:46] Caller 8:  
-And I think part of the evidence or proof that you're looking for might be the City of Rocks State Park in New Mexico. In New Mexico. It seems to be an ancient foundation, a very very old foundation built by giants. And when I was there, I was I had visions of these very large, off-colored beings that had built it, and I really pondered about it until I heard you talk about the Atlanteans being giants tonight. And I was wondering if you were aware of the city of rocks.
+And I think part of the evidence or proof that you're looking for might be the City of Rocks State Park in New Mexico. In New Mexico. It seems to be an ancient foundation, a very, very old foundation built by giants. And when I was there, I was I had visions of these very large, off-colored beings that had built it, and I really pondered about it until I heard you talk about the Atlanteans being giants tonight. And I was wondering if you were aware of the city of rocks.
 
 [01:14:22] Wendy Lockwood:  
 Well, I know a lot about some of the ancient cities in north and the southwestern area. For instance, I don't know about that one. I've never heard of that one. But I know there are a lot of ruins down there, and there the Grand Canyon itself was where the site of a great city that was bombed by it was bombed by atomic. It was created. The Grand Canyon was created by atomic destruction.

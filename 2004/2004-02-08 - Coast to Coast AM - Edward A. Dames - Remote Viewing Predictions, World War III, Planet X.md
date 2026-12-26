@@ -926,7 +926,7 @@ Well, let me throw some gasoline on that fire.
 Okay.
 
 [01:16:08] Edward A. Dames:  
-The next thing up, I mentioned a number of months ago that avian born diseases would be a very very serious catastrophe, up and coming catastrophe. Well, overlapping that, I don't mean one comes after the next, but overlapping that is another very serious thing right around the corner.
+The next thing up, I mentioned a number of months ago that avian born diseases would be a very, very serious catastrophe, up and coming catastrophe. Well, overlapping that, I don't mean one comes after the next, but overlapping that is another very serious thing right around the corner.
 
 [01:16:27] Art Bell:  
 What?

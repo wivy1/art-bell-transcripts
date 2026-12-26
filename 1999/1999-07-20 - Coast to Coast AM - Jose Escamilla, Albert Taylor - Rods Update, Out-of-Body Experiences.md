@@ -661,7 +661,7 @@ Go back to bed and then lay perfectly still and in a very very comfortable posit
 Mm-hmm.
 
 [01:12:40] Albert Taylor:  
-Get all your scratching out of the way, itching your nose and whatever you're going to do because once you stop moving, you do not want to move under any circumstances because it's going to take a while for your metabolism and your body's functions to slowly slow down. Now, what you want to do with your mind is you want to keep your mind focused on something very very simple, and that could be just focus on relaxing each muscle in your body one at a time.
+Get all your scratching out of the way, itching your nose and whatever you're going to do because once you stop moving, you do not want to move under any circumstances because it's going to take a while for your metabolism and your body's functions to slowly slow down. Now, what you want to do with your mind is you want to keep your mind focused on something very, very simple, and that could be just focus on relaxing each muscle in your body one at a time.
 
 [01:13:11] Art Bell:  
 Now, I've done that as a method to fall asleep, and by the way, folks, it really does work. If you're having trouble sleeping, relax your finger, relax your hand, relax your arm, relax your shoulder, relax your body, relax your legs. Consciously sit there and go through each part of your body. Consciously relaxing it, and it does work. You actually-

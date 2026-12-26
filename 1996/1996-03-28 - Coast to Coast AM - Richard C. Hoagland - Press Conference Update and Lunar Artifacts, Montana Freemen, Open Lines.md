@@ -1944,7 +1944,7 @@ Well, I'm not sure of the status on warrants for people who are inside right now
 Yes.
 
 [02:13:12] Art Bell:  
-So I don't know the status, legal status of those who are who remain inside. I. I can't tell you. All I can tell you is that. As a matter of fact, that's a very very good question, and I will pursue that. We'll find somebody who can tell us that. All right.
+So I don't know the status, legal status of those who are who remain inside. I. I can't tell you. All I can tell you is that. As a matter of fact, that's a very, very good question, and I will pursue that. We'll find somebody who can tell us that. All right.
 
 [02:13:31] Caller 15 (Mike):  
 All right.

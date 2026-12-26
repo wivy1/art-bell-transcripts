@@ -494,7 +494,7 @@ And the light got very bright. Now, I have a background in my college education 
 Okay, we've got to wrap this up. Yeah.
 
 [00:29:34] Caller 4 (Jeff):  
-Anyway, so I and and this blinding light came out of my hand, and he was gone. The devil was gone, and I woke up, and the half of my there was a full moon outside, so about half my room was lit up, and the other half was in complete darkness. The complete darkness, it was so deep you couldn't see an inch through it, and I got very very afraid. I could feel a presence in the room, and so I started praying fervently, and over about a period of about five minutes, the darkness faded away, and it was light, and I could feel that the presence was gone.
+Anyway, so I and and this blinding light came out of my hand, and he was gone. The devil was gone, and I woke up, and the half of my there was a full moon outside, so about half my room was lit up, and the other half was in complete darkness. The complete darkness, it was so deep you couldn't see an inch through it, and I got very, very afraid. I could feel a presence in the room, and so I started praying fervently, and over about a period of about five minutes, the darkness faded away, and it was light, and I could feel that the presence was gone.
 
 [00:30:07] Art Bell:  
 Excellent, excellent story, Doctor. Thank you very much. The only thing I wonder, and I'm sure at times you wonder too, is you did, after all, make it through medical school. You are, after all, now making a very lucrative living in a private practice. Do you sometimes wonder? I wonder whether, in a weaker moment, you did make some kind of deal. Maybe not. Wildcard line, you're on the air. Hello.
@@ -781,7 +781,7 @@ In 1979.
 '79.
 
 [00:50:59] Dorian Weisel:  
-And actually moved here as a carpenter and became very very fascinated by the volcanic activity and made a major jump in my life where I just weasled weasled my way into a profession other than the one that I sort of took up as a young adult and that be being specifically photographically documenting volcanic activity.
+And actually moved here as a carpenter and became very, very fascinated by the volcanic activity and made a major jump in my life where I just weasled weasled my way into a profession other than the one that I sort of took up as a young adult and that be being specifically photographically documenting volcanic activity.
 
 [00:51:22] Art Bell:  
 How far are you from the Big Island's volcano?
@@ -1464,7 +1464,7 @@ Aloha. Hey, I'd like to know if what I would call a maximum major magma shift wo
 Or or Nevada?
 
 [01:53:37] Dorian Weisel:  
-Yeah, it depends which way those waves come from. But we are in a very very volatile environment relative to the ocean just leaping up and flapping us around. Even in our own cells here, we have the islands fall apart catastrophically when they do give up and have like we have evidence of tidal waves that have washed up onto Molokai, up to 1,200, 1,500 feet in elevation from catastrophic collapses of the Big Island in the last hundred thousand years. But as far as the idea of California falling into the water, I think you might consider that the water is going to come up a considerable amount, as well as these changes relative to the geologic structure, the breaking off of. But at the same time, we have this other phenomenon that's occurring right now, and it is very very dramatic, and that is that the ice shelves in the Antarctic are breaking off. The Larsen ice shelf is breaking up.
+Yeah, it depends which way those waves come from. But we are in a very, very volatile environment relative to the ocean just leaping up and flapping us around. Even in our own cells here, we have the islands fall apart catastrophically when they do give up and have like we have evidence of tidal waves that have washed up onto Molokai, up to 1,200, 1,500 feet in elevation from catastrophic collapses of the Big Island in the last hundred thousand years. But as far as the idea of California falling into the water, I think you might consider that the water is going to come up a considerable amount, as well as these changes relative to the geologic structure, the breaking off of. But at the same time, we have this other phenomenon that's occurring right now, and it is very, very dramatic, and that is that the ice shelves in the Antarctic are breaking off. The Larsen ice shelf is breaking up.
 
 [01:54:39] Art Bell:  
 True, it's true. I tell you, it's true. I saw an Associated Press article that backs up exactly what you just said.

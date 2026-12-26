@@ -526,7 +526,7 @@ Well, it won't. This is what we've now discovered.
 Oh.
 
 [00:57:29] Adair Butchins:  
-This was the big problem we were trying to discover. But all the observations so far seem to say that that will not happen. What will happen is the universe will expand forever. And this seems to have been. You can use other methods as well: galaxy counts at different distances, and examination of the size of very small distortions in the microwave background, which I'll explain later. And all these seem to indicate that the universe is infinite and expanding. And then, of course, according to scientists generally, the chances of intelligent life developing on planets like ours is very, very small. But if you have a vast number of events, then even very very small probabilities can get an awful lot of results.
+This was the big problem we were trying to discover. But all the observations so far seem to say that that will not happen. What will happen is the universe will expand forever. And this seems to have been. You can use other methods as well: galaxy counts at different distances, and examination of the size of very small distortions in the microwave background, which I'll explain later. And all these seem to indicate that the universe is infinite and expanding. And then, of course, according to scientists generally, the chances of intelligent life developing on planets like ours is very, very small. But if you have a vast number of events, then even very, very small probabilities can get an awful lot of results.
 
 [00:58:35] Art Bell:  
 Well, yes, the numbers grow rather large, considering the totality of the numbers. Yeah.

@@ -1073,7 +1073,7 @@ There's no such thing as time in those dimensions. It's more like an event or ex
 Did you say any of this publicly?
 
 [01:08:21] James Van Praagh:  
-No, I said it to a lot of my friends. I said actually I said it in lectures, but I didn't know what it meant. I knew there would be a war. I didn't know it'd be explosions. I didn't know it'd be planes involved. I just had that feeling, which tells me though that the spirit world or those dimensions were very very prepared and well aware that this event would happen over a year ago and preparing for it.
+No, I said it to a lot of my friends. I said actually I said it in lectures, but I didn't know what it meant. I knew there would be a war. I didn't know it'd be explosions. I didn't know it'd be planes involved. I just had that feeling, which tells me though that the spirit world or those dimensions were very, very prepared and well aware that this event would happen over a year ago and preparing for it.
 
 [01:08:42] Art Bell:  
 Well, it certainly does say something probably about time, about the very nature of time itself, that there could be this anticipatory reaction, then the event itself, and the aftermath. The event and the aftermath you can understand, but not the anticipation. That was really weird.

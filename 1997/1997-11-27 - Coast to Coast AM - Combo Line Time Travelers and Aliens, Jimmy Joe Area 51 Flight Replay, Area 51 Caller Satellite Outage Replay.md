@@ -4450,7 +4450,7 @@ I put that kind of in the same category here with this Flight 800. I kind of don
 Oh, I'm going to have him back pretty quick.
 
 [03:04:08] Caller 38 (Matt):  
-He's a really really interesting fellow. And of course, Richard Hoagland, I'd say he has to be in the top two.
+He's a really, really interesting fellow. And of course, Richard Hoagland, I'd say he has to be in the top two.
 
 [03:04:14] Art Bell:  
 Richard, I kind of expected he'd be back this week, but you know, Richard, he rarely gets things done when he says he's going to. So it'll probably be next week.

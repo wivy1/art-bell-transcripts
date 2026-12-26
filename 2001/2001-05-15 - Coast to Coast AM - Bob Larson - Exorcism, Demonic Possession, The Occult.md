@@ -1853,7 +1853,7 @@ Yeah, I've been listening to your show for geez, five six years now.
 Long time, huh?
 
 [02:33:13] Caller 13 (Brett):  
-Yeah, long time. You know, and I was just really really surprised that you had Bob Larson on of all people.
+Yeah, long time. You know, and I was just really, really surprised that you had Bob Larson on of all people.
 
 [02:33:19] Art Bell:  
 Why? I'll have anybody on. Yeah, pretty much.

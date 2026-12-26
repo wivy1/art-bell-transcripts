@@ -2926,7 +2926,7 @@ All right. Well, let me know how it goes.
 Oh, okay.
 
 [02:51:54] Art Bell:  
-All right. Take care. That's a lot of work digging. Here in the desert, particularly where we have caliche, boy, I don't know. I might rather have to just go and die than have to dig through this caliche. It's probably going to be my fate. But I'm really one of those who would not generally make the shelter. Although it probably makes sense to do so. If you listen to my guest carefully, I think he made a very very good case. I'd be one of the ones out there knocking. Let me in. Let me in. Bottom of the hour. We'll be right back. This is the American CBC Radio Network.
+All right. Take care. That's a lot of work digging. Here in the desert, particularly where we have caliche, boy, I don't know. I might rather have to just go and die than have to dig through this caliche. It's probably going to be my fate. But I'm really one of those who would not generally make the shelter. Although it probably makes sense to do so. If you listen to my guest carefully, I think he made a very, very good case. I'd be one of the ones out there knocking. Let me in. Let me in. Bottom of the hour. We'll be right back. This is the American CBC Radio Network.
 
 [02:52:35] Unknown Speaker 1 (recording):  
 This is the CBC Radio Network.

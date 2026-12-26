@@ -489,7 +489,7 @@ Yes, we did. Yes, we did. The that there is some cutoff, according to people, th
 Yeah, there's a bypass.
 
 [00:33:24] Art Bell:  
-Yes, we did get that. Thank you very very much for taking the time and trouble to call. But yes, we are very well aware of that. Very interesting answer to the whole thing. Wildcard line, you're on the air. Hello.
+Yes, we did get that. Thank you very, very much for taking the time and trouble to call. But yes, we are very well aware of that. Very interesting answer to the whole thing. Wildcard line, you're on the air. Hello.
 
 [00:33:36] Caller 8:  
 How are you doing tonight, Art?

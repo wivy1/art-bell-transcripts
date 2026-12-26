@@ -257,7 +257,7 @@ And then that changed. And again, he is saying that he was. I take it well. Let'
 Yes, thank you.
 
 [00:35:00] Art Bell:  
-All right. Well, that's a very very disturbing thing to receive. And how did you follow up?
+All right. Well, that's a very, very disturbing thing to receive. And how did you follow up?
 
 [00:35:05] David Peterson:  
 Okay, I was quite alarmed as you guys are expressing. I emailed this gentleman once and then twice. On the second email, I did receive a response, and in that email, I also asked him seven specific questions, so that I could get a feel for if this guy was legit. And he did answer each question succinctly. And if you'd like, I can.

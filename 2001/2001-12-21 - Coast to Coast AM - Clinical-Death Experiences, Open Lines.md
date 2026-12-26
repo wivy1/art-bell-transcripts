@@ -2436,7 +2436,7 @@ They were not angels. They were something almost like aliens, you might say, pla
 Okay, well, I don't wish to be at all insensitive, but has it occurred to you that perhaps you took the down escalator? Now, I don't mean that you went to hell, but you didn't exactly, you know, rise up.
 
 [03:39:28] Caller 25 (Barbara):  
-It was so beautiful up there, and telepathically we were speaking so nicely and everything, but they were stern and very very insensitive, you might say. And when I was in the and you know, I was coming alive, and you know, I, it was just horrible. All I can say is that all I, what I said was, darn. Well, it was a little worse than darn, you know. I mean, I was so disappointed, you know, that I had to come back in the condition, and that my mission had never been fulfilled. I never, I lost my singing voice.
+It was so beautiful up there, and telepathically we were speaking so nicely and everything, but they were stern and very, very insensitive, you might say. And when I was in the and you know, I was coming alive, and you know, I, it was just horrible. All I can say is that all I, what I said was, darn. Well, it was a little worse than darn, you know. I mean, I was so disappointed, you know, that I had to come back in the condition, and that my mission had never been fulfilled. I never, I lost my singing voice.
 
 [03:40:12] Art Bell:  
 Okay, well, how do you feel now about death? Do you have a normal fear of death now, or an enhanced fear of death?

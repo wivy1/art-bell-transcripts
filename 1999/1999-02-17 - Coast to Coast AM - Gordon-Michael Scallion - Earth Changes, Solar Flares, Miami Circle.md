@@ -151,7 +151,7 @@ There's a reason you don't go to California.
 Part of the reason is that I only had a main reason to go, and that was to give the message, and I did that, and then to go any time thereafter would be of no advantage. I could do the same thing as where I was. I needed to cut back on my travel. Going up to the West Coast is very difficult. If I was not publishing, you know, I wasn't publishing a newsletter and writing books. I could find the time, but it really takes me a whole week. I have very difficult time energy wise when I get out there.
 
 [00:16:07] Art Bell:  
-Gordon, if you let them, they will take your entire life. Hold on, we're at the bottom of the hour, and I have the same problem. I have a really really hard time saying no, and the number of offers is just absolutely staggering. And the fact of the matter is, if you don't learn to say no, not only do they take your life, but they literally eventually take your life. You'll not live through it. So a person has to learn to say no. I'm Art Bell. This is Coast to Coast AM. Gordon-Michael Scallion's here.
+Gordon, if you let them, they will take your entire life. Hold on, we're at the bottom of the hour, and I have the same problem. I have a really, really hard time saying no, and the number of offers is just absolutely staggering. And the fact of the matter is, if you don't learn to say no, not only do they take your life, but they literally eventually take your life. You'll not live through it. So a person has to learn to say no. I'm Art Bell. This is Coast to Coast AM. Gordon-Michael Scallion's here.
 
 [00:16:44] Art Bell:  
 Scallion and learning to say no, Gordon. Boy, are you right about that! And boy, have I found out about that in the last couple of years.

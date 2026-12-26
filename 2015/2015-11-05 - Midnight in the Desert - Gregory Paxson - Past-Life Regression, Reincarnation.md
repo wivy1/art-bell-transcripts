@@ -1125,7 +1125,7 @@ Okay, but you said you don't interfere with somebody being upset if you run into
 No, if I just keep asking questions, they will work their way through it.
 
 [01:11:29] Art Bell:  
-Okay, and tell me where the danger is. In other words, if they're very very upset and you, in some way, don't act in the right way, what could happen?
+Okay, and tell me where the danger is. In other words, if they're very, very upset and you, in some way, don't act in the right way, what could happen?
 
 [01:11:38] Gregory Paxson:  
 They can get stuck in it. Or, truly, yeah, they can finish the session and go around feeling uncon, you know, quite upset for days or longer.

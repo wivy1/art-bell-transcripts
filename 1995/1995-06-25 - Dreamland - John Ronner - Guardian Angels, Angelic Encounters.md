@@ -425,7 +425,7 @@ That's another good example.
 Yeah. Is that an example?
 
 [00:47:24] John Ronner:  
-I think intuition, the hunches that we have, are another very very common way that we are all affected by this phenomenon. Probably the most dramatic example of a hunch type of experience that comes to my mind immediately was a lady in Wisconsin who, let's see, how did that go? Her two sons were out on a joyride, and all of a sudden she was seized with this horrible feeling of dread that they were in mortal danger, and without really understanding why, she found herself bursting into tears. She flopped on her bed and started crying and praying for their lives. She had no logical reasons to do any of this.
+I think intuition, the hunches that we have, are another very, very common way that we are all affected by this phenomenon. Probably the most dramatic example of a hunch type of experience that comes to my mind immediately was a lady in Wisconsin who, let's see, how did that go? Her two sons were out on a joyride, and all of a sudden she was seized with this horrible feeling of dread that they were in mortal danger, and without really understanding why, she found herself bursting into tears. She flopped on her bed and started crying and praying for their lives. She had no logical reasons to do any of this.
 
 Short time later, the two boys come in, their faces are pale, and the story is that their car had been surrounded. Their car had stalled on a street and was surrounded by an armed, hostile gang armed with baseball bats and guns, banging on the windows of the station wagon with full force pounding of baseball bats on these windows for two minutes.
 

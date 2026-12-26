@@ -947,7 +947,7 @@ No, I didn't. I did. I didn't. Okay. So now you're up on the current sort of sta
 Yeah, pretty much. I mean, what we cover is mostly on the security testing side.
 
 [01:08:51] Art Bell:  
-All right. So let's talk about some current stuff. Like, for example, Sony. I mean, that was really really bad. What happened to Sony? And for that matter, the White House too. So, with regard to those two hacks, do you the government, of course, blame China, maybe?
+All right. So let's talk about some current stuff. Like, for example, Sony. I mean, that was really, really bad. What happened to Sony? And for that matter, the White House too. So, with regard to those two hacks, do you the government, of course, blame China, maybe?
 
 [01:09:10] Kevin Mitnick:  
 No, North Korea.

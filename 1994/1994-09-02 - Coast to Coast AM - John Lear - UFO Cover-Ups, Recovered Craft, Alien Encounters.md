@@ -579,7 +579,7 @@ Many pilots had heard it, and in 1985, I ran into a friend here in Las Vegas, an
 I understand. What about your dad, John? I know your dad had great abiding interest in all of this. Didn't any of that rub off on you, or did did was it self-ignited?
 
 [00:55:37] John Lear:  
-No, because there was just there was no proof. He was certain that they existed, and now that I look back, it's because of who his friends were. He was friends with General Vandenberg, who was first head of the CIA and original member of MJ-12. He was very very close friends with Jimmy Doolittle, who was up to his eyeballs in this alien stuff.
+No, because there was just there was no proof. He was certain that they existed, and now that I look back, it's because of who his friends were. He was friends with General Vandenberg, who was first head of the CIA and original member of MJ-12. He was very, very close friends with Jimmy Doolittle, who was up to his eyeballs in this alien stuff.
 
 But you know, he never let on to me, and it was just not a part of my interest. Sure, you know everybody's interested in flying saucers, but you know unless you see one or have hard evidence, it's just not a part of your life.
 

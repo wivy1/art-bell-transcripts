@@ -1389,7 +1389,7 @@ All right, Debbie.
 Okay.
 
 [01:38:58] Art Bell:  
-Thank you very very much for the call. There's another healthcare worker for you. Yeah, I'll remember these for a while. Wildcard line, you're on the air. Hello.
+Thank you very, very much for the call. There's another healthcare worker for you. Yeah, I'll remember these for a while. Wildcard line, you're on the air. Hello.
 
 [01:39:10] Caller 6:  
 Hello.

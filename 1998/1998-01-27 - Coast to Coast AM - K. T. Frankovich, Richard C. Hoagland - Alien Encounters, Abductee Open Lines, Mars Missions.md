@@ -808,7 +808,7 @@ Like it was hanging, but it was moving. It was moving. It was a definite blue gr
 Long hair.
 
 [00:42:44] K. T. Frankovich:  
-Very shiny looking fur, very healthy looking, very very thick, very thick.
+Very shiny looking fur, very healthy looking, very, very thick, very thick.
 
 I can remember standing there and thinking, move your head, move your head, so I can see you. I wanted to see the head very badly. Right. I didn't see any tail, and I could not see any paws. I was looking for paws. I could not see them because the body blocked it. At that, while I was standing there observing this, something very strange happened next. And I want to reiterate to everybody that it is my instinct to stand there and observe. It would not have been my reaction to leave under any circumstance.
 

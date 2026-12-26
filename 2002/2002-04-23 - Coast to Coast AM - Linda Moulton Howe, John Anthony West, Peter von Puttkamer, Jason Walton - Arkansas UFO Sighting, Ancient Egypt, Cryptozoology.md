@@ -824,7 +824,7 @@ Yeah, I think that there's a lot of credibility. I mean, I came away from this b
 Right.
 
 [01:12:45] Peter von Puttkamer:  
-And they were also using some remote viewers to get to places where people hadn't really looked before, and one of them was the Arecibo Space Telescope. So that was yeah, that was pretty fantastic. You know, I mean, we were really really out there on the edges of the paranormal.
+And they were also using some remote viewers to get to places where people hadn't really looked before, and one of them was the Arecibo Space Telescope. So that was yeah, that was pretty fantastic. You know, I mean, we were really, really out there on the edges of the paranormal.
 
 [01:13:06] Art Bell:  
 Okay, well that is my big question, and that is yeah, how much of this do you put in the category of paranormal? I mean, a lot of people, after all, think that Bigfoot is a leftover. Bigfoot actually lives here and simply hides effectively, and same with a lot of other creatures. Versus the paranormal that they blink in and they blink out might be from another dimension. I mean, who knows? Where do you put the weight there?
@@ -1588,7 +1588,7 @@ Yeah.
 Doesn't it? I mean, there have been pictures of Nessie, and we've all seen that long neck coming up out of the water. Sounds just like that.
 
 [02:22:08] Peter von Puttkamer:  
-Mm-hmm. Well, I, I mean, the one thing that we talked to, you know, a well-respected scientist, and about this whole phenomenon, and he was actually pretty open-minded about it. I mean, he said for him, the deep ocean is, you know, uncharted territory, and he is open to the idea of there being these types of creatures there, and a friend of his, he told us kind of off the record, I guess, but he said that a friend of his who is also you know whose opinion he respects as a trained scientist and so on did see a wake moving at about 20 knots through deep cove one day, and it just you know totally confused him. He couldn't figure out what it was. It wasn't a whale. It wasn't a seal, and it was very very odd. So he had an open mind. So I think that there's something to this.
+Mm-hmm. Well, I, I mean, the one thing that we talked to, you know, a well-respected scientist, and about this whole phenomenon, and he was actually pretty open-minded about it. I mean, he said for him, the deep ocean is, you know, uncharted territory, and he is open to the idea of there being these types of creatures there, and a friend of his, he told us kind of off the record, I guess, but he said that a friend of his who is also you know whose opinion he respects as a trained scientist and so on did see a wake moving at about 20 knots through deep cove one day, and it just you know totally confused him. He couldn't figure out what it was. It wasn't a whale. It wasn't a seal, and it was very, very odd. So he had an open mind. So I think that there's something to this.
 
 [02:23:07] Art Bell:  
 That's different for a scientist, right, Peter? Hold on. Ah, we're talking with a monster hunter. I guess we've agreed on that much. Peter von Puttkamer is my guest, and you've seen pictures of Nessie, I'm sure, right? Do you know that we actually know a lot less about what's at the very deepest part of our oceans than we know about near Earth space, which we inhabit on a regular basis. We don't inhabit the depths on a regular basis. I'm Art Bell.

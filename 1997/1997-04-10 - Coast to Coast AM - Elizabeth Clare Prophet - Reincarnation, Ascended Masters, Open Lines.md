@@ -527,7 +527,7 @@ He felt that we would be facing many challenges, especially in the 1990s, crossi
 As a matter of fact, there's a story that ran yesterday in a lot of papers that the Russians, for whatever indiscernible reason, are building very deep bomb shelters. Now that doesn't sound to me like a nation that's thinking war is all gone and over and not nothing to worry about. They're building very deep shelters in Russia.
 
 [00:55:02] Elizabeth Clare Prophet:  
-Well, they have been building them for many many years. I would say at least since the end of World War Two. So the Russians mean business, and they are building those shelters because they are determined that they are not going to be the ones that are going to lose this fight. And the Russians believe that he who hits first is the victor.
+Well, they have been building them for many, many years. I would say at least since the end of World War Two. So the Russians mean business, and they are building those shelters because they are determined that they are not going to be the ones that are going to lose this fight. And the Russians believe that he who hits first is the victor.
 
 [00:55:23] Art Bell:  
 Well, they may be right.

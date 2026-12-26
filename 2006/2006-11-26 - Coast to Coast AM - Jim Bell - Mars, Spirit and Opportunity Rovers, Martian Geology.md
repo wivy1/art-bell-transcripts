@@ -1361,7 +1361,7 @@ It contains about 150 photos, including some large four-foot-wide pullouts, pano
 Professor, what a pleasure it has been to have you here. You have a good night and thank you and God bless the phone system.
 
 [02:39:35] Jim Bell:  
-Thank you so much, Art. It's been great fun. I really really appreciate it.
+Thank you so much, Art. It's been great fun. I really, really appreciate it.
 
 [02:39:38] Art Bell:  
 Take care, my friend. And that's our weekend. Ladies and gentlemen, I will see you next weekend. Remember, I'm `artbell@mindspring.com`. Everybody have a great week ahead. Good night.

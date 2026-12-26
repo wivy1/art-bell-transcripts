@@ -95,7 +95,7 @@ Fast food.
 Seventy-three from a fellow ham.
 
 [00:25:18] Art Bell:  
-Thank you, my friend. It is kind of talk radio. Is kind of intellectual fast food, isn't it? That makes it sound junky. Sometimes it is. I mean, it's many things to me, and this goes to my philosophy of talk radio. You know, it is many many things, and when you tune into this program on any given night, you really never know what you're going to get-a digest of the news, maybe a little bit of commentary on it, but beyond that, you know there is no direction, nor do I wish for there to be. And it's more fun that way, and that is my philosophy of talk radio, and it is why I take unscreened calls like this one. East of the Rockies, you're on the air. Hello.
+Thank you, my friend. It is kind of talk radio. Is kind of intellectual fast food, isn't it? That makes it sound junky. Sometimes it is. I mean, it's many things to me, and this goes to my philosophy of talk radio. You know, it is many, many things, and when you tune into this program on any given night, you really never know what you're going to get-a digest of the news, maybe a little bit of commentary on it, but beyond that, you know there is no direction, nor do I wish for there to be. And it's more fun that way, and that is my philosophy of talk radio, and it is why I take unscreened calls like this one. East of the Rockies, you're on the air. Hello.
 
 [00:26:05] Caller 2:  
 How are you doing, Art?

@@ -1691,7 +1691,7 @@ I couldn't get the local university in Virginia, West Virginia, to do anything a
 Really,
 
 [02:18:07] John A. Keel:  
-That these were very strange footprints. They were very very large. If this was a dog, it must have weighed 500 pounds. And also, on one occasion, I found in the snow next to a road, I found one single human footprint.
+That these were very strange footprints. They were very, very large. If this was a dog, it must have weighed 500 pounds. And also, on one occasion, I found in the snow next to a road, I found one single human footprint.
 
 [02:18:27] Art Bell:  
 One single footprint.
@@ -1808,7 +1808,7 @@ All right, I know a lot of people would like to speak to you, so stay right wher
 Right.
 
 [02:21:56] Art Bell:  
-All right. John A. Keel, staying up very late with us, and believe me, he's been doing the rounds for the people who are releasing this movie. A lot of publicity, it's like all the time. So for him to spend this much time with us is really really something. Your opportunity to talk with John A. Keel coming up next. The World Trade Center burned for almost three months-a very, very long time-but not the longest burning fire in the U.S. Find out what blaze has burned a lot longer in the February issue of the After Dark newsletter. You can also read about evidence of UFO activity that's been covered up by NASA and how Dan Aykroyd got involved in the case. Plus, levitation, nanotechnology, and much, much more-it's all in the February issue of the After Dark newsletter. Call now 1-888-727-5505 for only $39.95. You'll get two free issues. 14 for the price of 12. That number to subscribe 1-888-727-5505 or log on to `artbell.com`. Hit the library link to the secure server.
+All right. John A. Keel, staying up very late with us, and believe me, he's been doing the rounds for the people who are releasing this movie. A lot of publicity, it's like all the time. So for him to spend this much time with us is really, really something. Your opportunity to talk with John A. Keel coming up next. The World Trade Center burned for almost three months-a very, very long time-but not the longest burning fire in the U.S. Find out what blaze has burned a lot longer in the February issue of the After Dark newsletter. You can also read about evidence of UFO activity that's been covered up by NASA and how Dan Aykroyd got involved in the case. Plus, levitation, nanotechnology, and much, much more-it's all in the February issue of the After Dark newsletter. Call now 1-888-727-5505 for only $39.95. You'll get two free issues. 14 for the price of 12. That number to subscribe 1-888-727-5505 or log on to `artbell.com`. Hit the library link to the secure server.
 
 [02:23:57] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from West of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.

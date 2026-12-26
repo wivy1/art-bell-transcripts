@@ -164,7 +164,7 @@ I've done that a whole lot of times on this program, you know, over the course o
 Interesting.
 
 [00:19:20] Sean David Morton:  
-Beginning in the fall of 2004, there's a pit in the Great Pyramid, which of course you've been to. Yes. There's a lip on the edge of that pit that relates to the date between November of 2004 to 2005, showing that there will be one last great warning to mankind. What that warning is, whether or not it's in the form of a solar flare or a red sky or a disease of some kind, there's a warning that those who are in tune, that those who are keyed in, you know, preferably everybody that listens to your program, as an example, will realize that this warning is coming, that things are about to get very very bad, and that phase one of a tribulation era begins in late 2005 to 2006.
+Beginning in the fall of 2004, there's a pit in the Great Pyramid, which of course you've been to. Yes. There's a lip on the edge of that pit that relates to the date between November of 2004 to 2005, showing that there will be one last great warning to mankind. What that warning is, whether or not it's in the form of a solar flare or a red sky or a disease of some kind, there's a warning that those who are in tune, that those who are keyed in, you know, preferably everybody that listens to your program, as an example, will realize that this warning is coming, that things are about to get very, very bad, and that phase one of a tribulation era begins in late 2005 to 2006.
 
 [00:20:05] Art Bell:  
 Sounds very, very much like what the Hopi say.

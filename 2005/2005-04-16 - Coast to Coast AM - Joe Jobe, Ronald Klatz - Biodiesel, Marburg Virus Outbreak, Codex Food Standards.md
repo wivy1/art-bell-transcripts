@@ -515,7 +515,7 @@ Well, there there have been a number of them who have died. I believe 12 healthc
 Right.
 
 [00:54:17] Ronald Klatz:  
-To give you more accurate numbers, as of from the World Health Organization on April fourteenth, they report that two hundred and twenty four cases. That's actually a correction from a previous report of two hundred and thirty five cases and two hundred and seven deaths. But that's still very very troubling numbers.
+To give you more accurate numbers, as of from the World Health Organization on April fourteenth, they report that two hundred and twenty four cases. That's actually a correction from a previous report of two hundred and thirty five cases and two hundred and seven deaths. But that's still very, very troubling numbers.
 
 [00:54:38] Art Bell:  
 That's horrible. And that doesn't mean that those are left will not die. It doesn't obviously break down the conditions. Maybe they
@@ -1873,7 +1873,7 @@ Yeah, it's scary, Art. It's like the Matrix. Only you know, I should have I shou
 Oh, jeez.
 
 [02:37:17] Ronald Klatz:  
-It's really really strange when you start looking at what's going on out there. So much that just doesn't make sense.
+It's really, really strange when you start looking at what's going on out there. So much that just doesn't make sense.
 
 [02:37:27] Art Bell:  
 Well, when your doctor's worried, folks. You ought to be worried. Usually, doctors are quiet guys with great bedside manners, and they're telling you that all is going to be well and you're getting better. That's the usual line, right?

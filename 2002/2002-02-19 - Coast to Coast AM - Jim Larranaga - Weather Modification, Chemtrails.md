@@ -1117,13 +1117,13 @@ All right, well send me some of the photographs. I'd appreciate it. That is extr
 Yeah, because the weeks prior to the Olympics, they were complaining it was too warm. Didn't have enough snow.
 
 [01:49:02] Art Bell:  
-I know. I know. What he just said is also very interesting, and that is, for example, here in the desert, Jim. Typically in the winter time, if we have clear skies, the minute the sun goes down and until the very early hours of the morning, I'm always awake in the very early hours of the morning. It gets extremely cold, very very quickly. However, and I'm talking about down in you know 20 or even into the teens, the winter. However, if during the day you disperse something and you cause this sort of murky cloudiness, this weird murky cloudiness to move in during the day, the nighttime temperatures there's no longer any radiational cooling because of course this murkiness is over our heads at night, and the difference can be 20 or 30 degrees, Jim.
+I know. I know. What he just said is also very interesting, and that is, for example, here in the desert, Jim. Typically in the winter time, if we have clear skies, the minute the sun goes down and until the very early hours of the morning, I'm always awake in the very early hours of the morning. It gets extremely cold, very, very quickly. However, and I'm talking about down in you know 20 or even into the teens, the winter. However, if during the day you disperse something and you cause this sort of murky cloudiness, this weird murky cloudiness to move in during the day, the nighttime temperatures there's no longer any radiational cooling because of course this murkiness is over our heads at night, and the difference can be 20 or 30 degrees, Jim.
 
 [01:49:55] Jim Larranaga:  
 Whoa!
 
 [01:49:56] Art Bell:  
-If you've got this kind of cloudiness over you and you don't get radiational cooling in the desert, you're talking about 20 or 30 degrees of difference. That's a very very serious amount of difference, and we generate different weather systems. You know, weather systems move generally west to east here, if you create a great difference in temperature at night, then what you get the next day moving east is decidedly different than it would have been otherwise.
+If you've got this kind of cloudiness over you and you don't get radiational cooling in the desert, you're talking about 20 or 30 degrees of difference. That's a very, very serious amount of difference, and we generate different weather systems. You know, weather systems move generally west to east here, if you create a great difference in temperature at night, then what you get the next day moving east is decidedly different than it would have been otherwise.
 
 [01:50:24] Jim Larranaga:  
 Definitely, it just carries the pattern forward. So that's interesting.

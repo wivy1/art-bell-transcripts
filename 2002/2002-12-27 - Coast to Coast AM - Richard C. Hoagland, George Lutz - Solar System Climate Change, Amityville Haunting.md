@@ -230,7 +230,7 @@ Well, it was twinkle, twinkle. Mars had a nice a Mars. Pluto had a nice fluffy a
 Oh, isn't that interesting?
 
 [00:14:51] Richard C. Hoagland:  
-But it was inside the orbit of Neptune, so it was expected because it was closer than the eighth planet, and its atmosphere is mostly, you know, carbon monoxide and nitrogen and methane, things that warm up at very very cold temperatures and are still gaseous. Well, a few weeks ago, there was another opportunity, and Pluto went in front of another set of stars, and they recorded those observations. Now Pluto has been receding from the sun. It is now beyond Neptune, moving out to its farthest point from the sun. And when a planet moves that far away from the sun, it gets a lot colder because out there the sun is almost like a bright star. It is so damned dim.
+But it was inside the orbit of Neptune, so it was expected because it was closer than the eighth planet, and its atmosphere is mostly, you know, carbon monoxide and nitrogen and methane, things that warm up at very, very cold temperatures and are still gaseous. Well, a few weeks ago, there was another opportunity, and Pluto went in front of another set of stars, and they recorded those observations. Now Pluto has been receding from the sun. It is now beyond Neptune, moving out to its farthest point from the sun. And when a planet moves that far away from the sun, it gets a lot colder because out there the sun is almost like a bright star. It is so damned dim.
 
 [00:15:39] Art Bell:  
 Right.

@@ -2168,7 +2168,7 @@ That's what he had to report. And the color green always a situation like this a
 That's correct.
 
 [02:21:23] Peter Davenport:  
-And this was a big one. This gentleman described it as approximately half the diameter of a full moon in the night sky. That is a very very large and very prominent object.
+And this was a big one. This gentleman described it as approximately half the diameter of a full moon in the night sky. That is a very, very large and very prominent object.
 
 [02:21:35] Art Bell:  
 Certainly is.

@@ -303,7 +303,7 @@ Well, did you read Debt of Honor?
 I know.
 
 [00:34:17] John B. Alexander:  
-That Tom Clancy's book, and that's based on the premise that a virus, in that case, a Trojan horse, was left on Wall Street, and time to collapse it would be very very serious. We had those problems, you know, during the bombing in the trade center. They actually took out the not the New York Stock Exchange, but one of the major international exchanges was there, and it went down for hours. It certainly disrupted interrupted things not only then, but it developed a lack of confidence in our ability to protect the system.
+That Tom Clancy's book, and that's based on the premise that a virus, in that case, a Trojan horse, was left on Wall Street, and time to collapse it would be very, very serious. We had those problems, you know, during the bombing in the trade center. They actually took out the not the New York Stock Exchange, but one of the major international exchanges was there, and it went down for hours. It certainly disrupted interrupted things not only then, but it developed a lack of confidence in our ability to protect the system.
 
 [00:35:00] Art Bell:  
 Let me tell you, Doctor, it took me off the air. The audio feed that goes from here to Oregon and then back to the East Coast was routed through there, and we were off the air for quite some number of hours before they got everything rerouted. affected a very great deal of communications.

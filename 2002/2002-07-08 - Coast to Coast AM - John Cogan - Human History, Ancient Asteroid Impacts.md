@@ -545,7 +545,7 @@ Oh no, man made it just barely by the skin of his teeth, but a lot of animals di
 How many of us humans do you think there might have been 10,500 years ago?
 
 [00:58:12] John Cogan:  
-Oh, I'm going to really really surprise you with this one. I think there are anywhere from 20 to 60 million human beings running around.
+Oh, I'm going to really, really surprise you with this one. I think there are anywhere from 20 to 60 million human beings running around.
 
 [00:58:20] Art Bell:  
 Really?

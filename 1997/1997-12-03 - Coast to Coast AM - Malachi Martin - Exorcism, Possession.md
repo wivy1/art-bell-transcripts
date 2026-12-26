@@ -1522,7 +1522,7 @@ My mother, another woman, and a young child in front of a fence with a house in 
 Yes.
 
 [01:34:08] Caller 3:  
-But the creature looks about 4 feet tall, a little hunched over, black kind of shawl, very kind of like a big nose, very very evil looking, and I am concerned that this could be demonic, and I am concerned about the intergenerational kind of effect that can have on. And if I
+But the creature looks about 4 feet tall, a little hunched over, black kind of shawl, very kind of like a big nose, very, very evil looking, and I am concerned that this could be demonic, and I am concerned about the intergenerational kind of effect that can have on. And if I
 
 [01:34:27] Malachi Martin:  
 Yeah yeah was there any trouble? There any trouble? And have you got the picture yet?

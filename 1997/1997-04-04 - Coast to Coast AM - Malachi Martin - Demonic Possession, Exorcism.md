@@ -2987,7 +2987,7 @@ How do you handle all your mail, Father?
 I have a helper, but I dictate always over every letter. I read every letter and make notes on it. And the ones which are acute, somebody with a real problem pressing, I answer myself by hand. Myself by hand.
 
 [03:25:52] Art Bell:  
-Then please, very very slowly, give your address again. A lot of people are slow. Indeed. You know they're reaching for a pen at this time of the morning. It's hard.
+Then please, very, very slowly, give your address again. A lot of people are slow. Indeed. You know they're reaching for a pen at this time of the morning. It's hard.
 
 [03:26:00] Malachi Martin:  
 Yes. The address is two one seven. Two hundred and seventeen. In other words, East sixty sixth Street, six sixth. New York. New York, one zero zero two one.

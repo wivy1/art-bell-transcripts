@@ -50,7 +50,7 @@ The only way for us to know, as experts, is to devote some time to look at the n
 Really?
 
 [00:16:44] Edward A. Dames:  
-Yeah, we had to describe the damage, which is very very serious. Not in Tokyo, but the there unfortunately as a worst case, the Monju fast breeder reactor is going to break, causing essentially another Chernobyl. We had to we described that and then pinpoint the earthquake in time. And when we did that, we looked at the nearest in time preceding recognizable events, which in this case was a very large international kite festival in Japan, and the in the Indianapolis 500 in the U.S. both occur in late spring, and then we had to pinpoint the years. We use proprietary techniques to do that, locking in on the year of 2005 for this event. Probably kill about 17,000 people outright, and another four oh 200 or 400,000 within the next.
+Yeah, we had to describe the damage, which is very, very serious. Not in Tokyo, but the there unfortunately as a worst case, the Monju fast breeder reactor is going to break, causing essentially another Chernobyl. We had to we described that and then pinpoint the earthquake in time. And when we did that, we looked at the nearest in time preceding recognizable events, which in this case was a very large international kite festival in Japan, and the in the Indianapolis 500 in the U.S. both occur in late spring, and then we had to pinpoint the years. We use proprietary techniques to do that, locking in on the year of 2005 for this event. Probably kill about 17,000 people outright, and another four oh 200 or 400,000 within the next.
 
 [00:17:33] Art Bell:  
 And is that a double containment type reactor?

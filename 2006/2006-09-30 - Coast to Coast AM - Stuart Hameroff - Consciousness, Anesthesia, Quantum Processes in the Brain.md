@@ -352,7 +352,7 @@ Well, that's still. And a. First of all, you might have dreamt at the beginning 
 Huh.
 
 [00:49:04] Stuart Hameroff:  
-And awareness and recall is a problem, but it's very very rare, and it's something we work very very hard to avoid.
+And awareness and recall is a problem, but it's very, very rare, and it's something we work very, very hard to avoid.
 
 [00:49:13] Art Bell:  
 What is it like doing what you do, being an anesthesiologist? What does that work like?
@@ -370,7 +370,7 @@ I'm sorry. Gas?
 No, it's all right.
 
 [00:49:28] Stuart Hameroff:  
-It's no, it's a very serious business. It's very critical. You know, we see patients. We don't have long-term rapport with our patients like family doctors, primary care physicians. But we see them on a very acute, critical phase in their life, and you know they deserve our complete attention. And it's a very very highly developed specialty. It's you know four years of college, four years of medical school, and then four more years of residency and internship, and then you're an anesthesiologist. So it's quite a serious deal because we have a lot of responsibility.
+It's no, it's a very serious business. It's very critical. You know, we see patients. We don't have long-term rapport with our patients like family doctors, primary care physicians. But we see them on a very acute, critical phase in their life, and you know they deserve our complete attention. And it's a very, very highly developed specialty. It's you know four years of college, four years of medical school, and then four more years of residency and internship, and then you're an anesthesiologist. So it's quite a serious deal because we have a lot of responsibility.
 
 [00:50:04] Art Bell:  
 Ah, indeed, you do. I've heard, and I don't want to get off on a tangent here, but I've heard some horror stories. For example, people suddenly waking up during open-heart surgery - that kind of thing.

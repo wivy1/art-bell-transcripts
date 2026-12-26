@@ -555,7 +555,7 @@ So that made it a issue of national security that is much more ominous than them
 Well, that's upsetting as well.
 
 [00:59:20] Kevin D. Randle:  
-Yes, but yes, because the Air Force is supposed to be able to keep our skies clear of foreign invaders, whomever they are, and clearly they were unable to do that. But they palmed that part of national security off. But when it came down to the missile silos, they became very very paranoid about that.
+Yes, but yes, because the Air Force is supposed to be able to keep our skies clear of foreign invaders, whomever they are, and clearly they were unable to do that. But they palmed that part of national security off. But when it came down to the missile silos, they became very, very paranoid about that.
 
 [00:59:37] Art Bell:  
 Seems to me the end of the Blue Book operation was something that said that whatever these things are, they're not a threat to national security, or something like that.
@@ -1216,7 +1216,7 @@ Okay.
 And I love time travel stories.
 
 [02:00:09] Art Bell:  
-Okay. So do I. Very very fond of them. Let's go to Skype, Philip. You're on the air.
+Okay. So do I. Very, very fond of them. Let's go to Skype, Philip. You're on the air.
 
 [02:00:17] Caller 9 (Philip):  
 Hey, Mister Art.

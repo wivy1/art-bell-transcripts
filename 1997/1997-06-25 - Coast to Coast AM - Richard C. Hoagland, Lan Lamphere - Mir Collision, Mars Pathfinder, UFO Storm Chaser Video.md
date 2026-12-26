@@ -680,7 +680,7 @@ I was guessing that debris picked up and dirt would begin to darken it too.
 Yes, it will. Yes, it will. And then you have like monster wedges, you know, who are they're going to be dark anyway? There's so much debris, dirt, and just all kinds of stuff, rock, you know, tree limbs, all kinds of stuff in it. Just makes them really dark. The big wedges usually form because of the moisture content in the air is so high, the dew point is so high that it condenses the air to begin with, and just you know condenses it all real fast. So these really wide tornadoes are basically there's a core, and then there's the wind fields, and those wind fields are usually an indication that you know that's where the wind field is. My what I'm trying to say that's where the wind field is. But the air condenses so rapidly that it forms these scud clouds. Basically, it's just scud trash, and it makes this big tornado.
 
 [01:23:47] Art Bell:  
-Well, I really really really admire what you do. I did a few years of it just you know as a hobby and for fun. And so I know what you do. Yeah, I know how crazy you got to be to do it. Now what you captured on tape is amazing. We're going to get a link in. In the meantime, watch your counter because it's going to go nuts.
+Well, I really, really, really admire what you do. I did a few years of it just you know as a hobby and for fun. And so I know what you do. Yeah, I know how crazy you got to be to do it. Now what you captured on tape is amazing. We're going to get a link in. In the meantime, watch your counter because it's going to go nuts.
 
 [01:24:07] Lan Lamphere:  
 It went to three thousand one hundred sixty-two, and we reset it at zero at around 12 o'clock. Yeah, there you are. There you are. So you have a very wide viewing audience.
@@ -698,7 +698,7 @@ So listen, I'm going to check back with you.
 Sure. I'm more than happy to.
 
 [01:24:26] Art Bell:  
-Well, I really appreciate that, and we're going to follow this story because you've got something very very important to a continuing investigation, and I know it's hard to say the word UFO, but I refuse to say it. It's really fair to say it. Unidentified flying object is certainly what you've got.
+Well, I really appreciate that, and we're going to follow this story because you've got something very, very important to a continuing investigation, and I know it's hard to say the word UFO, but I refuse to say it. It's really fair to say it. Unidentified flying object is certainly what you've got.
 
 [01:24:47] Lan Lamphere:  
 Well, I'm not necessarily sure of that. When I have someone who tells me that's what it is, yeah. When they crunch the numbers down and show me on,

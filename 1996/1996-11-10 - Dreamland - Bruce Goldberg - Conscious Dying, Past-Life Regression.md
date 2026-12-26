@@ -291,7 +291,7 @@ Back in December, the end of December of 1995.
 All right, and you took him back, and he claims he had the same experience.
 
 [00:21:39] Bruce Goldberg:  
-Right. He described the exact same, which is a very very dynamic experience of being surrounded by four entities who looked like they were dressed in almost like a monk's garb, except it was like a brownish color in a cheesecloth environment, and really, and oh yeah, he was now perfectly safe. Although if you looked at him, you saw a lot of emotions there. But he actually went back to that actual near-death experience, and after the show, of course, he commented on during the show. But he said, you know, doctor says minus the fact that I didn't feel like I was about to die every second, that was very that was what I went through a year ago. So he was-
+Right. He described the exact same, which is a very, very dynamic experience of being surrounded by four entities who looked like they were dressed in almost like a monk's garb, except it was like a brownish color in a cheesecloth environment, and really, and oh yeah, he was now perfectly safe. Although if you looked at him, you saw a lot of emotions there. But he actually went back to that actual near-death experience, and after the show, of course, he commented on during the show. But he said, you know, doctor says minus the fact that I didn't feel like I was about to die every second, that was very that was what I went through a year ago. So he was-
 
 [00:22:10] Art Bell:  
 What exactly now, robed figures, human beings or not?

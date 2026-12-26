@@ -1991,7 +1991,7 @@ That's right.
 On the sides, and so even though we stay focused straight forward, we have apparently better vision on the sides. If I was informed correctly.
 
 [02:33:54] Art Bell:  
-Oh, now that's really really interesting.
+Oh, now that's really, really interesting.
 
 [02:33:56] Joshua P. Warren:  
 Yeah, and so that could explain why some of these things are seen in the peripheral vision, but are not necessarily seen straight on. Just like some stars can be easier seen or seen more easily by using the sides of the eye. Secondly, one thing that is a theory I came across a while back, and one thing that I began to notice since then is several of the people who've told me they've had shadow people experiences within the past year are people who have DVD players and watch a lot of DVDs.

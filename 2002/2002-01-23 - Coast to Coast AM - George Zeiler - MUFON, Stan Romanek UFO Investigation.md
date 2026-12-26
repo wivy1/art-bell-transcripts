@@ -1429,7 +1429,7 @@ Well as bad and as hard as all of this is to contemplate and talk about. Again, 
 I'm always right, and the truth is that all of us may have a single piece. We may be looking at such traditional approaches that we haven't looked to the real issues that may solve what it is. We've come a long way in police science. We've come a long way in our space science, but you know, having trust in a few individuals, and that's what it boils down to. They have trust in a few individuals, and so they become icons, and so they're automatically right. But you know, energetic effect of combining them, Art, is really what's going to propel us into the future.
 
 [02:09:52] Art Bell:  
-Even some of the very best people that I've dealt with, who are really really good people, have fallen into the trap of getting into these gigantic fights with other people in the field. And I understand how they fall into it, and I understand how it happens. But I also understand that it has to be stopped somehow, or a very difficult case is going to be impossible to prove. All right, let's continue. First time caller line, you're on the air with George Zeiler. Hi.
+Even some of the very best people that I've dealt with, who are really, really good people, have fallen into the trap of getting into these gigantic fights with other people in the field. And I understand how they fall into it, and I understand how it happens. But I also understand that it has to be stopped somehow, or a very difficult case is going to be impossible to prove. All right, let's continue. First time caller line, you're on the air with George Zeiler. Hi.
 
 [02:10:24] Caller 13 (Kevin):  
 Hi, my name is Kevin, and I'm here at Fort Phantom in Abilene, Texas, on KLIF.

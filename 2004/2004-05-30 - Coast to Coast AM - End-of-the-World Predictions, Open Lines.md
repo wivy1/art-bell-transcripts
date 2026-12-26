@@ -2887,7 +2887,7 @@ Before we get there, we'll get ourselves, is what you're saying.
 Right.
 
 [02:16:56] Art Bell:  
-Yes, that's much much more likely, even according to great brains like Dr. Michio Kaku.
+Yes, that's much, much more likely, even according to great brains like Dr. Michio Kaku.
 
 [02:17:02] Caller 38 (Sean):  
 Which is the problem?
@@ -3241,7 +3241,7 @@ I said you did do it and a little faster.
 Oh yes.
 
 [02:29:08] Art Bell:  
-That's quite remarkable. All right. Thank you very very much for all of that. And whatever it means. West of the Rockies, you're on the air. Hello.
+That's quite remarkable. All right. Thank you very, very much for all of that. And whatever it means. West of the Rockies, you're on the air. Hello.
 
 [02:29:18] Caller 44:  
 Hello.

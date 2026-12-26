@@ -745,7 +745,7 @@ What I mentioned was that as part of a as training officer for the military team
 Well, occasionally when you get something that appears to be a hit because it has to do with the same topic, I at least like to call attention to that fact. There were over the years there have been quite a number of them. So, you know, what I tell people is, look, I know remote viewing is real. And by the way, since we're at the beginning of the program, the obligatory, just real quick, I know there's some who don't know what is remote viewing.
 
 [00:51:16] Edward A. Dames:  
-It's systematic clairvoyance, essentially systematic clairvoyance. There's three ways you can use it. You can use it to describe a distant, hidden target, a person, place, thing, or an event. You can use it to solve a problem, which requires some know-how, or you can use it in a predictive sense as a predictive study. If you want to see what it is in its basic and very very spectacular form, I would advise those parents who have children in the room just before you evict your children from Show, and you may want to do that. Have your kids go to their computers and hit the website, the URL, `readyourteachersmind.com` or `readyourparentsmind.com`, and see what children can do with this Mind Dazzle Kids Kit that we developed.
+It's systematic clairvoyance, essentially systematic clairvoyance. There's three ways you can use it. You can use it to describe a distant, hidden target, a person, place, thing, or an event. You can use it to solve a problem, which requires some know-how, or you can use it in a predictive sense as a predictive study. If you want to see what it is in its basic and very, very spectacular form, I would advise those parents who have children in the room just before you evict your children from Show, and you may want to do that. Have your kids go to their computers and hit the website, the URL, `readyourteachersmind.com` or `readyourparentsmind.com`, and see what children can do with this Mind Dazzle Kids Kit that we developed.
 
 [00:52:02] Art Bell:  
 Yeah, I'm sure a whole lot of parents are going to send them to a site says `readyourparentsmind.com`.
@@ -873,7 +873,7 @@ Doctor Doom moniker. That nom de guerre had nothing to do, believe it or not, wi
 Well,
 
 [01:01:14] Edward A. Dames:  
-And I would brief at the old executive office building in the White House things like very nasty biological warfare threats that were on the horizon, things that are highly classified, ways that you could die that had nothing to do with vaporization and megatonage and throwweights, very very diabolical. In fact, I'm going to talk about one of those tonight when I talk about China's most secret weapons program.
+And I would brief at the old executive office building in the White House things like very nasty biological warfare threats that were on the horizon, things that are highly classified, ways that you could die that had nothing to do with vaporization and megatonage and throwweights, very, very diabolical. In fact, I'm going to talk about one of those tonight when I talk about China's most secret weapons program.
 
 [01:01:39] Art Bell:  
 I,
@@ -1218,7 +1218,7 @@ The programs that are really secret are secret. That secret and that classified 
 Oh, of course.
 
 [01:33:55] Edward A. Dames:  
-Okay, but the other reason is less known, and that is because it gives away or telegraphs the goal of the country, and it may do. And not only that, may not just telegraph the end goal, but it may be something that a country is developing that would highly become highly embarrassing, very very embarrassing in terms of history.
+Okay, but the other reason is less known, and that is because it gives away or telegraphs the goal of the country, and it may do. And not only that, may not just telegraph the end goal, but it may be something that a country is developing that would highly become highly embarrassing, very, very embarrassing in terms of history.
 
 [01:34:20] Art Bell:  
 Yeah.
@@ -1540,7 +1540,7 @@ Well, I will tell you that I stand by as I have for the last six years and all o
 Yes.
 
 [01:53:56] Edward A. Dames:  
-So what I'll do on the second remote viewing colloquium when when that is given and that's called called timeline. What we're doing when we present that is we're looking at these very very critical events in human history coming up, and we are going to tag them with markers. When you see this happen, whether it's the Academy Awards or something else like that, then the next thing you'll see will be this. So we can bracket and bracket these critical events into some type of a window, because we cannot pull out calendrical time and remote viewing. Calendar time doesn't work. It's not part of this global mind. It's a convention that doesn't appear to be practical.
+So what I'll do on the second remote viewing colloquium when when that is given and that's called called timeline. What we're doing when we present that is we're looking at these very, very critical events in human history coming up, and we are going to tag them with markers. When you see this happen, whether it's the Academy Awards or something else like that, then the next thing you'll see will be this. So we can bracket and bracket these critical events into some type of a window, because we cannot pull out calendrical time and remote viewing. Calendar time doesn't work. It's not part of this global mind. It's a convention that doesn't appear to be practical.
 
 [01:54:39] Art Bell:  
 Well, you know how radio listeners are, Ed. When they hear a prediction made on a radio show, they nail it down, and they expect it to happen within a certain amount of time. They're very, you know, we all have a very short attention span, and if it doesn't happen pretty quick, then they're going to say, "Well, it just is not so." I've seen a lot of your predictions manifest over time, not exactly at the time that you said it would happen necessarily. I've seen you miss some of those. This is a case of that, I guess, but that doesn't mean it won't happen. You're saying it's still going to happen, right?

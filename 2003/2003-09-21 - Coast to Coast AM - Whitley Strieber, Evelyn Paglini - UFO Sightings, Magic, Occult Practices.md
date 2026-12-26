@@ -71,7 +71,7 @@ The first being from British Columbia, A gentleman, wife, stepped out on their d
 Oh, okay. What does it show? We don't have it, so describe it.
 
 [00:07:24] Whitley Strieber:  
-What it shows is a circular, very very shiny circular object. Now, what's interesting is that the object has a metallic ring around the edges of it, which fades over three frames. This ring does not is not retracted. It does not just disappear in one frame. It fades over three frames, and which is going to be a really hard thing to do with a model. The thing is not a digital insertion. It's definitely in that video. It has a black object that protrudes out of the edge of it. Then it it makes a begins to move and it changes. It exhibits its its side to the thing becomes a disc rather than a circle, and it morphs. It changes form, and something bizarre happens. It literally disappears, but not in a puff. Part of it you can see a sort of something, kind of flow off of it. That's clear, but seems to be this distorting an area of the sky as it moves away. It is a really weird piece of video.
+What it shows is a circular, very, very shiny circular object. Now, what's interesting is that the object has a metallic ring around the edges of it, which fades over three frames. This ring does not is not retracted. It does not just disappear in one frame. It fades over three frames, and which is going to be a really hard thing to do with a model. The thing is not a digital insertion. It's definitely in that video. It has a black object that protrudes out of the edge of it. Then it it makes a begins to move and it changes. It exhibits its its side to the thing becomes a disc rather than a circle, and it morphs. It changes form, and something bizarre happens. It literally disappears, but not in a puff. Part of it you can see a sort of something, kind of flow off of it. That's clear, but seems to be this distorting an area of the sky as it moves away. It is a really weird piece of video.
 
 [00:08:49] Art Bell:  
 So much of the UFO reporting seems to, when you listen to the stories, as I just listened to you, almost mix with the paranormal. I mean, it really does get close. It appeared, it disappeared, it morphed, you know, all that stuff.
@@ -1381,7 +1381,7 @@ Yes, from England to the Middle East, to here in America.
 Do you, Matt? Do you believe that to be true? You believe that to be true?
 
 [01:43:45] Evelyn Paglini:  
-I believe that to be true. There is several societies. Art, let me tell you something. I have recently shut down an avenue that I was involved with for many many years, and that was infiltration of secret societies. And because, let's say, the voice, all right, is a little bit too well known, I have now discontinued that aspect of me.
+I believe that to be true. There is several societies. Art, let me tell you something. I have recently shut down an avenue that I was involved with for many, many years, and that was infiltration of secret societies. And because, let's say, the voice, all right, is a little bit too well known, I have now discontinued that aspect of me.
 
 [01:44:13] Art Bell:  
 You were infiltrating secret societies.

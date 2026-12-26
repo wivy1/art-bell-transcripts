@@ -1601,7 +1601,7 @@ To put it, let me put it in short verse. I am not going to let the possibility o
 Well, you can also, I suppose, just do what the Spider-Man did. He was climbing a building earlier today on CNN, and he, you know, he goes whether they like it or not, and he gets arrested later. So big deal.
 
 [01:52:38] Brian Walker:  
-Well, actually, I really seriously doubt I would do that. I would basically exhaust every legal method of getting permission, and if it looked like it was just going to be too big of a problem, I have no doubt that the Mexican government would be much much more pleased to have me come down and launch there.
+Well, actually, I really seriously doubt I would do that. I would basically exhaust every legal method of getting permission, and if it looked like it was just going to be too big of a problem, I have no doubt that the Mexican government would be much, much more pleased to have me come down and launch there.
 
 [01:52:59] Art Bell:  
 Yeah, they wouldn't care. You'd just pay a certain amount of money to a certain group of people, and you'd launch.
@@ -2159,7 +2159,7 @@ Yes. The para the ram air wing is basically you know when you're skydiving or pa
 Right.
 
 [02:15:32] Brian Walker:  
-Those will be connected to small DC motors that can reel in those lines and reel them back out very very quickly.
+Those will be connected to small DC motors that can reel in those lines and reel them back out very, very quickly.
 
 [02:15:40] Caller 8:  
 Oh, I see.

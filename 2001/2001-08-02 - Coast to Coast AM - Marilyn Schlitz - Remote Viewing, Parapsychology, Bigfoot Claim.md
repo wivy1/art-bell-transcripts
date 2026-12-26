@@ -2015,7 +2015,7 @@ Amazing stories.
 Really?
 
 [01:41:43] Marilyn Schlitz:  
-Yeah, amazing stories. Stevenson's work is really very very important, I think, in terms of being systematic and being thorough.
+Yeah, amazing stories. Stevenson's work is really very, very important, I think, in terms of being systematic and being thorough.
 
 [01:41:52] Art Bell:  
 And do you think you're able to separate your own personal belief system? We haven't discussed that yet. Whatever it is, from the work you're doing.

@@ -122,7 +122,7 @@ Oh, it takes you know for about the next week or so. You're just - you're contem
 You're absolutely right.
 
 [00:08:33] James Gilliland:  
-And what you really do know about life, and it's a real shocker. I had a man here who was a well, he was a kung fu master and a qigong master. This man is very very well trained, and actually he's the one that filmed the mothership hovering over Portland State University.
+And what you really do know about life, and it's a real shocker. I had a man here who was a well, he was a kung fu master and a qigong master. This man is very, very well trained, and actually he's the one that filmed the mothership hovering over Portland State University.
 
 [00:08:51] Art Bell:  
 All right, let us not keep our witnesses waiting. We have with us Russ first. Russ, welcome.

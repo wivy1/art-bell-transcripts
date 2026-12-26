@@ -145,7 +145,7 @@ The hell tape,
 Yes. Yes, and that reminded me I had been listening to a commercial here in Phoenix for a while that teaches people how to work in the stock market. And every time I hear the thing come on, I want to scream, and I couldn't figure out why.
 
 [00:21:15] Art Bell:  
-You know, since you mentioned it, actually, if you've ever heard the market on one of their really really bad days, CNN covers them. You know, when the market's in sort of a crash situation, they'll always go down to the floor. Oh, it's horrible. And they put some poor little reporter down in the middle of this floor. People are running by, almost knocking the reporter over. Everybody's in a panic. And you're right, it sounds just like that, just like hell. I know. It does.
+You know, since you mentioned it, actually, if you've ever heard the market on one of their really, really bad days, CNN covers them. You know, when the market's in sort of a crash situation, they'll always go down to the floor. Oh, it's horrible. And they put some poor little reporter down in the middle of this floor. People are running by, almost knocking the reporter over. Everybody's in a panic. And you're right, it sounds just like that, just like hell. I know. It does.
 
 [00:21:45] Caller 4 (Kathy):  
 Now I know why I hate that ad.
@@ -2054,7 +2054,7 @@ Sure, sir. Sure.
 Software.
 
 [02:24:25] Art Bell:  
-Wildcard line at 775-727-1295. Want to put a particular brand name on the air? Oh, I'm sorry. There are many many pieces of software out there right now. Many companies make software which will allow you to record audio on your computer that on your hard drive. That's very common. Let's leave it at that.
+Wildcard line at 775-727-1295. Want to put a particular brand name on the air? Oh, I'm sorry. There are many, many pieces of software out there right now. Many companies make software which will allow you to record audio on your computer that on your hard drive. That's very common. Let's leave it at that.
 
 [02:24:46] Caller 16:  
 Okay. Okay. And my question for the professor is, and I jumped in a little late, so if you've already spoken about this, I apologize. But brown dwarfs, and if they would possibly be heading in our direction, what damage they could pose, and any satellites or planets they might have orbiting around them, if that's a possibility, and if life could possibly be on those.

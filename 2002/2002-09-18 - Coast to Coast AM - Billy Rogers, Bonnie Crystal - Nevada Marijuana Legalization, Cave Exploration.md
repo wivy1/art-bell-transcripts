@@ -1306,7 +1306,7 @@ Well, we timed the steam. It was sort of like Old Faithful. Every 40 minutes, it
 Yeah.
 
 [01:41:40] Bonnie Crystal:  
-And it was very very hot near what they call the rift zone, where magma flows up into the Kilauea crater, and then eventually flows out of Kilauea and on down to the sea and forms this new property, of course.
+And it was very, very hot near what they call the rift zone, where magma flows up into the Kilauea crater, and then eventually flows out of Kilauea and on down to the sea and forms this new property, of course.
 
 [01:41:54] Art Bell:  
 And so you timed it and descended.

@@ -1898,7 +1898,7 @@ Oh my God!
 And
 
 [02:14:46] Art Bell:  
-Well, I you know nothing you're saying about this is a surprise. I had a very very bad one time experience with a Ouija board that I don't talk about, and I think they open doors to areas that you don't want to go?
+Well, I you know nothing you're saying about this is a surprise. I had a very, very bad one time experience with a Ouija board that I don't talk about, and I think they open doors to areas that you don't want to go?
 
 [02:15:01] Caller 30 (Hawk):  
 Well, this one at the bottom. I went back because they, my family still doesn't believe that that's what caused our all of our family's trouble. Even though half of our family's dead now, and I looked to where it said it was manufactured, and this was just a couple of years ago, and I wrote it down, and then all that's left of it, all the rattles and all the other things are gone, but the board is still there, and it says-

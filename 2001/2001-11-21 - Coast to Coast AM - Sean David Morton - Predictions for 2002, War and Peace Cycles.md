@@ -1409,7 +1409,7 @@ And causes people to sell stock because the whole market runs on basically greed
 I believe that sure it does.
 
 [01:41:45] Sean David Morton:  
-People are afraid they sell, and you know when they're greedy they buy. So and but then you have a you're what's supposed to happen is you then have a real quiescent period on the sun when everything is very very calm and the sun behaves itself and people kind of crawl out of their hidey holes, so to speak, and then start buying stock, and then the market spikes.
+People are afraid they sell, and you know when they're greedy they buy. So and but then you have a you're what's supposed to happen is you then have a real quiescent period on the sun when everything is very, very calm and the sun behaves itself and people kind of crawl out of their hidey holes, so to speak, and then start buying stock, and then the market spikes.
 
 [01:42:03] Art Bell:  
 But isn't the sun's quiet period, if we get it, going to coincide with an awfully tumultuous period that you're also forecasting?

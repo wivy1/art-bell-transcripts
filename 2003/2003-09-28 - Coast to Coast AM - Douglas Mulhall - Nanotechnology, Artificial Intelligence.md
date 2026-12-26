@@ -698,7 +698,7 @@ Well, this stuff is super light to its strength. It's basically a factor of thir
 Wow!
 
 [01:10:51] Douglas Mulhall:  
-And so that's what makes it practical. But the interesting thing is that this guy, Brad Edwards, a scientist at Los Alamos, has figured out that you can actually weave these carbon ribbons together in a very very thin strand and and attach Microscopic treads to them,
+And so that's what makes it practical. But the interesting thing is that this guy, Brad Edwards, a scientist at Los Alamos, has figured out that you can actually weave these carbon ribbons together in a very, very thin strand and and attach Microscopic treads to them,
 
 [01:11:16] Art Bell:  
 And then of course it's going to get that much stronger. Any weave automatically is going to become that much stronger.

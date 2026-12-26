@@ -35,7 +35,7 @@ What kind of altitude were you at?
 Okay,
 
 [00:01:53] Mike Rogers:  
-That's pretty high. I was up in the fir country. Ponderosa pine grows all the way down to around 5,000-foot elevation, but this elevation we were we were in mixed conifer, a lot of fir, pretty dense area, and very very steep country right there on top of the rim.
+That's pretty high. I was up in the fir country. Ponderosa pine grows all the way down to around 5,000-foot elevation, but this elevation we were we were in mixed conifer, a lot of fir, pretty dense area, and very, very steep country right there on top of the rim.
 
 [00:02:09] Art Bell:  
 So you were winding your way down.
@@ -1082,7 +1082,7 @@ And this tree was almost 40 feet tall, and when I cut it down, I could immediate
 Sure.
 
 [01:12:53] Mike Rogers:  
-And they're not all exactly the same size, but relatively speaking, of the first 57 years of this tree's life, these rings are all pretty much the same size. They're basically very very small. After 1975, and the way I find 1975 is count back. You know, 17 years from the time this tree was cut down, and there's 1975, and all of a sudden these rings are three to five times bigger in width. And when you put the formula of actual volume into it, the formula for a cone, which is you know, a tree is actually a very tall cone. that you can obtain a volume cubic feet, what we came up with is that after 1975, in terms of volume, average per year growth, this tree was growing at a rate of 36 times what it was previously.
+And they're not all exactly the same size, but relatively speaking, of the first 57 years of this tree's life, these rings are all pretty much the same size. They're basically very, very small. After 1975, and the way I find 1975 is count back. You know, 17 years from the time this tree was cut down, and there's 1975, and all of a sudden these rings are three to five times bigger in width. And when you put the formula of actual volume into it, the formula for a cone, which is you know, a tree is actually a very tall cone. that you can obtain a volume cubic feet, what we came up with is that after 1975, in terms of volume, average per year growth, this tree was growing at a rate of 36 times what it was previously.
 
 [01:13:46] Art Bell:  
 Good Lord!

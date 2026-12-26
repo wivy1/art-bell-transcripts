@@ -217,7 +217,7 @@ Yes. I want to correct myself. I said five. I was thinking of a different camera
 Oh my.
 
 [00:24:39] Stanley McDaniel:  
-Yeah. So that's very very precise.
+Yeah. So that's very, very precise.
 
 [00:24:43] Art Bell:  
 Yes, indeed it is. With what we have right now, and with all the study you've done, how convinced? I mean, you heard the guest that Linda had. He suggested a 51% probability that the items on Mars, the structures, are artificial.

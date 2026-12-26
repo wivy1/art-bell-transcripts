@@ -562,7 +562,7 @@ It's known that these people, by their practices that they do, develop what are 
 Well, yes, by asking how they discerned aliens versus what you would have thought they would have come up with would be some sort of religious manifestation of some sort. Yes.
 
 [00:59:43] John Lash:  
-Right. Well, they did consider that aliens are involved in the religious life of humanity, but they were very very specific about these particular aliens that they describe in the Gnostic text, in the Gnostic text of Nag Hammadi. They call them Archons. I don't know if you've come across that word.
+Right. Well, they did consider that aliens are involved in the religious life of humanity, but they were very, very specific about these particular aliens that they describe in the Gnostic text, in the Gnostic text of Nag Hammadi. They call them Archons. I don't know if you've come across that word.
 
 [01:00:03] Art Bell:  
 I have. Archons. Is that correct?
@@ -1951,7 +1951,7 @@ I had to do that. There's an enormous amount of cross referencing that puts toge
 Caller. So I'm going to guess that you came across a great many consistencies, which led you to some of your final conclusions.
 
 [02:48:01] John Lash:  
-I did. I came across, and what's really stunning about the Gnostic material is that it's not only consistent with other ancient information, but it's consistent, in the second place, with the knowledge and the wisdom of indigenous peoples, and thirdly, it has very very close parallels to the latest findings in science and psychology, and that to me is a pretty powerful formula.
+I did. I came across, and what's really stunning about the Gnostic material is that it's not only consistent with other ancient information, but it's consistent, in the second place, with the knowledge and the wisdom of indigenous peoples, and thirdly, it has very, very close parallels to the latest findings in science and psychology, and that to me is a pretty powerful formula.
 
 [02:48:28] Caller 9:  
 Now, I myself, I'm a Christian man, and you know, I read my Bible. I believe that the Word of God is the Word of God, but I do not believe that it's the only source of information. I don't think it's right to be closed-minded and say, "Well, this is what the Bible says, therefore, anything from any other source is invalid."

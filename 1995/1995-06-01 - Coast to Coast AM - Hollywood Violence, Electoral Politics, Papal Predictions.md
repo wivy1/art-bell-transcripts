@@ -995,7 +995,7 @@ Yeah, there you are. Yeah, he had a guy talking on there a while back about the 
 No, that was me.
 
 [01:19:09] Caller 19:  
-Well, yeah, that's right. That was you. That's right. That's right. That's right. I'm sorry. All right. Excuse me. I find those very very fascinating. Just real quick. I've been hearing a lot about Bosnia tonight on CBS News or I think it was NBC News. They were talking about how the president was changing his mind again and that there might not be any ground troops committed. However, there are some 2,000 troops in Germany now preparing and so on and so forth.
+Well, yeah, that's right. That was you. That's right. That's right. That's right. I'm sorry. All right. Excuse me. I find those very, very fascinating. Just real quick. I've been hearing a lot about Bosnia tonight on CBS News or I think it was NBC News. They were talking about how the president was changing his mind again and that there might not be any ground troops committed. However, there are some 2,000 troops in Germany now preparing and so on and so forth.
 
 [01:19:37] Art Bell:  
 Live fire exercises. Yeah, they're getting ready to go in. Sure.

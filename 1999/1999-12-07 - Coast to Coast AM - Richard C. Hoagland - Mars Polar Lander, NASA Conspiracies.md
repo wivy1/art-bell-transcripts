@@ -311,7 +311,7 @@ Well, there's another thing I want to ask you about.
 And nothing has happened on that.
 
 [00:26:03] Art Bell:  
-Well, exactly. In other words, Congress gave NASA a mandate a long time ago to begin privatizing space, and NASA, with very very few exceptions, has not fulfilled that mandate at all.
+Well, exactly. In other words, Congress gave NASA a mandate a long time ago to begin privatizing space, and NASA, with very, very few exceptions, has not fulfilled that mandate at all.
 
 [00:26:19] Richard C. Hoagland:  
 Not only that, but it has also curtailed and choked off, and censored and sat upon all of the various private efforts, some of which I have been involved with, like Jerry Hudson, who tried to build a private rocket ship to basically take payloads into orbit much cheaper than NASA. NASA is a hundred pound gorilla. It has stifled competition. It does not want anybody to play in its sandbox, and yet it isn't playing in its sandbox, at least in a way that that we can appreciate, because there is some kind of internal war. There's some kind of internal thing going on between the left hand and the right hand, and neither group wants us to know that it exists. So the good guys, as I'll call them, they aid and abet the conspiracy. They aid and abet the criminal activity because they don't also want us to realize that there is this incredible dissension within the ranks for control of who is going to own space and who's going to own and have access to the information, the real information.

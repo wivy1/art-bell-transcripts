@@ -1913,7 +1913,7 @@ Early next year.
 Right.
 
 [02:37:26] Edward A. Dames:  
-So all I'm saying is the closest I can get that I've been able to get so far, and I don't think I'm going to do any more work on this, Art. I really think I'm finished with this stuff, because I want to go back to problem solving. I am, and I think this is close enough for government work. That when you see that event, very very soon after, will be the beginning of this kill shot sequence.
+So all I'm saying is the closest I can get that I've been able to get so far, and I don't think I'm going to do any more work on this, Art. I really think I'm finished with this stuff, because I want to go back to problem solving. I am, and I think this is close enough for government work. That when you see that event, very, very soon after, will be the beginning of this kill shot sequence.
 
 [02:37:50] Art Bell:  
 Well, that is very specific, at least as far as the shuttle coming down because of a meteor storm. That's very specific. All right, west of the Rockies, you're on the air with Major Ed Dames.

@@ -1013,7 +1013,7 @@ There is, and we get to the unique thing here as we get to this message because 
 All right.
 
 [01:32:51] Michael Horn:  
-So what we're talking about here, we've come to something that's called the Enoch prophecies or Henoch prophecies, and they have now been. They're putting them in the new edition of the book for anybody that wants to sit and go through. There's pages of them. They are very very intense and they cover a lot of territory. And we're going to go into that now. But when people get the book, they'll be able to go through.
+So what we're talking about here, we've come to something that's called the Enoch prophecies or Henoch prophecies, and they have now been. They're putting them in the new edition of the book for anybody that wants to sit and go through. There's pages of them. They are very, very intense and they cover a lot of territory. And we're going to go into that now. But when people get the book, they'll be able to go through.
 
 [01:33:12] Art Bell:  
 Let's hit the high points.

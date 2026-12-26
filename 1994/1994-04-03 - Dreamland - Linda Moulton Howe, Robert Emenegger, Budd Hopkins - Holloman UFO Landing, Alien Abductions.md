@@ -656,7 +656,7 @@ I think that there are undoubtedly aircraft under you know in the planning stage
 What about modes of travel, Budd? I've heard a lot of people talk about the bending of time and space and a leap across that bend. Have you heard a lot about that?
 
 [00:58:30] Budd Hopkins:  
-There are lots of theories of that sort, and we really don't know what to make of it. I mean, I don't. As I say, leave that kind of speculation to other people. I'd rather stay with the data and away from heavy speculation. It's a it's fun to do, but we know that this is going on in the lives of many many millions of people. Actually, how they get here, how they travel, where they're coming from.
+There are lots of theories of that sort, and we really don't know what to make of it. I mean, I don't. As I say, leave that kind of speculation to other people. I'd rather stay with the data and away from heavy speculation. It's a it's fun to do, but we know that this is going on in the lives of many, many millions of people. Actually, how they get here, how they travel, where they're coming from.
 
 I mean, the idea, for instance, that they are necessarily locked into a planetary system somewhere is not necessarily true. I mean, it's highly possible since we are we have had up in space a Skylab at one point, and space stations are going to be built by us and within not too long a period, orbiting Skylabs, and one could imagine that an environment could have been constructed, and it could be movable through space, and so they might not be tied down to a planet. Who knows?
 

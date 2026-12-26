@@ -122,7 +122,7 @@ Well, it's impossible if we think of things being separate from each other, but 
 But it, in the way you just described it, for example, you said if you were to get one of the particles at one particular angle, the other would. It's impossible, Nassim. It's impossible, and if it is possible, how? And if you don't know, which I don't think you do, don't be afraid to say you don't know. I just I can't fathom it. I've thought about this again and again and again, and it just won't come to me.
 
 [00:20:56] Nassim Haramein:  
-Right. Actually, you know, it's a really really good question that hasn't been answered very clearly at all from the mainstream, except for the last few years, where finally something that I, you know, I mentioned many, many moons ago. There is very famous physicists that are writing papers showing that most likely even subatomic particles are connected through what is called wormholes, which were never usually applied to entanglement because wormholes are a consequence of Einstein's equations, which usually deals with the big stuff, with the cosmological stuff, not the small stuff of quantum theory. So, but now it's becoming more and more obvious, and it's becoming realized that particles may be connected by teeny weeny wormholes, and that these wormholes is what is transferring the information, you know, instantaneously across scales.
+Right. Actually, you know, it's a really, really good question that hasn't been answered very clearly at all from the mainstream, except for the last few years, where finally something that I, you know, I mentioned many, many moons ago. There is very famous physicists that are writing papers showing that most likely even subatomic particles are connected through what is called wormholes, which were never usually applied to entanglement because wormholes are a consequence of Einstein's equations, which usually deals with the big stuff, with the cosmological stuff, not the small stuff of quantum theory. So, but now it's becoming more and more obvious, and it's becoming realized that particles may be connected by teeny weeny wormholes, and that these wormholes is what is transferring the information, you know, instantaneously across scales.
 
 [00:22:10] Art Bell:  
 That's fascinating. All right. Well, normally my idea of a wormhole was a sun that collapses, right, and creates this monster of a wormhole.
@@ -140,7 +140,7 @@ That's right, and so it's starting to become obvious, and really we're starting 
 Through what method? In other words, when we get a black hole, we know a sun collapses. But at the atomic level, what can possibly occur to create such a? Well, they're but they're powerful in what they allow, right?
 
 [00:23:31] Nassim Haramein:  
-Yeah, such an energetic event. Yeah, as a black hole. Right. That's a really really good question, Art. And you know, what to understand that we have to bring in something that's called the quantum vacuum fluctuations or the zero-point energy, as it's more popularly known. And it's it has to do that when you look at the very, very fine level when you look at like the bases of space-time at the you know way below the atomic structure, way below the nucleus of an atom, like at the very, very fine level. What we find is that it's not empty; that space is not empty at that scale. It's actually full of energy, and that energy may be the source of what's fueling these mini black holes that are that we end up experiencing as subatomic particles.
+Yeah, such an energetic event. Yeah, as a black hole. Right. That's a really, really good question, Art. And you know, what to understand that we have to bring in something that's called the quantum vacuum fluctuations or the zero-point energy, as it's more popularly known. And it's it has to do that when you look at the very, very fine level when you look at like the bases of space-time at the you know way below the atomic structure, way below the nucleus of an atom, like at the very, very fine level. What we find is that it's not empty; that space is not empty at that scale. It's actually full of energy, and that energy may be the source of what's fueling these mini black holes that are that we end up experiencing as subatomic particles.
 
 [00:24:31] Art Bell:  
 Well, I've heard it's speculated that there are very small, relatively small black holes that one could even, for example, pass through the Earth, and we might not even know it. Is that possible?
@@ -267,7 +267,7 @@ And it is, you know, it is unconventional, of course. Yes. However, a lot of evi
 Yes,
 
 [00:41:27] Nassim Haramein:  
-Not one single prediction was made that could be verified in laboratory. Not one single prediction. Yet this theory, within months of being published, produced a very very important prediction, and so it's very compelling and it's really simple. That's the crazy part about it, and that's one some of the criticism I get is that it seemed too simple.
+Not one single prediction was made that could be verified in laboratory. Not one single prediction. Yet this theory, within months of being published, produced a very, very important prediction, and so it's very compelling and it's really simple. That's the crazy part about it, and that's one some of the criticism I get is that it seemed too simple.
 
 [00:41:55] Art Bell:  
 Well, some of what Einstein produced turned out to be pretty simple and short too, right?
@@ -414,7 +414,7 @@ Well, it's true,
 And we don't experience huge impact from that. Other than the sun becomes very active and throws out sun flares, and if we were hit by one of those sun flares like directly, could be catastrophic for the Earth.
 
 [00:57:31] Art Bell:  
-Well, here's the thing. Let me just interject. We do have the magnetic field, which is exactly what protects us from those sun flares, right? So if it gets really really weak before it decides to do its flip thing, and there's a big sun flare, it'll cook. It'll cook us alive, literally.
+Well, here's the thing. Let me just interject. We do have the magnetic field, which is exactly what protects us from those sun flares, right? So if it gets really, really weak before it decides to do its flip thing, and there's a big sun flare, it'll cook. It'll cook us alive, literally.
 
 [00:57:53] Nassim Haramein:  
 Yeah, it could be a big problem. For instance, if it got really weak, even without a big sun flare, just from galactic cosmic rays and radiation from the sun and all this, it could be a big problem.
@@ -1163,7 +1163,7 @@ Right. The butterfly effect is that a small change could create a very large cha
 Yes.
 
 [02:04:00] Nassim Haramein:  
-And you know, I so directly related to the butterfly effect. I think there's something that's misunderstood about that, and is that you know, for instance, the idea that, and that's why it's called that way, that a butterfly in Africa could bat its wing and all of a sudden, eventually, produce a hurricane in Florida. There is scale. There's scale relationships in the universe that are very fundamental to the way the universe function, according to what I found, and these scales have to do with the impact of things on other things. Like for instance, our Earth has very little impact on the Sun. It doesn't even look like a grain of sand beside the Sun. It's very very teeny. The Sun can have a very large impact on the Earth, though, and so the same for the butterfly, meaning that like if the butterfly bats its wing, the probability of that eventually producing a hurricane are extremely extremely extremely low.
+And you know, I so directly related to the butterfly effect. I think there's something that's misunderstood about that, and is that you know, for instance, the idea that, and that's why it's called that way, that a butterfly in Africa could bat its wing and all of a sudden, eventually, produce a hurricane in Florida. There is scale. There's scale relationships in the universe that are very fundamental to the way the universe function, according to what I found, and these scales have to do with the impact of things on other things. Like for instance, our Earth has very little impact on the Sun. It doesn't even look like a grain of sand beside the Sun. It's very, very teeny. The Sun can have a very large impact on the Earth, though, and so the same for the butterfly, meaning that like if the butterfly bats its wing, the probability of that eventually producing a hurricane are extremely extremely extremely low.
 
 [02:05:15] Art Bell:  
 Right.

@@ -89,7 +89,7 @@ Mm-hmm. So it'd be kind of like still being at work to literally devour it every
 Yeah. Right. And a lot of things don't interest me, so I don't read them. But when I was down there, I was I had time, and I did read things that didn't really interest me, but I just wanted to stay up on them.
 
 [00:15:06] Art Bell:  
-So you had a really a very very mainstream career, right? Can you tell me a little bit about the Los Angeles riots? You are part of a team that won a Pulitzer, I guess.
+So you had a really a very, very mainstream career, right? Can you tell me a little bit about the Los Angeles riots? You are part of a team that won a Pulitzer, I guess.
 
 [00:15:19] Phillip H. Krapf:  
 Well, the whole metro staff actually won that award, and I was on the metro staff, and so I can claim that legitimately as you know one of my credentials. I have a plaque, I have a letter from the editor, I have a nice paperweight, and so I can legitimately claim it. Although the entire metro staff actually won that award,
@@ -1682,7 +1682,7 @@ Mm-hmm. Well, that's a worry for us all. In other words, that Phillip, what they
 I took them at their word.
 
 [01:53:53] Art Bell:  
-Because that's that really is very very important when you're contemplating contact.
+Because that's that really is very, very important when you're contemplating contact.
 
 [01:53:58] Phillip H. Krapf:  
 I know. I know. My account also differs from the stories of others who have different beliefs and experiences, and I'm just reporting what I experienced and what I was told, and that's all I know.

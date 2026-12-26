@@ -203,7 +203,7 @@ And in the very high res, you know, MGS shots, it now is definitely a rectangula
 Yes.
 
 [00:19:07] Richard C. Hoagland:  
-And all the western side looks very very eroded. Well, we've known for 20 years from the Viking data the prevailing winds and the erosive patterns on this part of the planet.
+And all the western side looks very, very eroded. Well, we've known for 20 years from the Viking data the prevailing winds and the erosive patterns on this part of the planet.
 
 [00:19:18] Art Bell:  
 Yes.

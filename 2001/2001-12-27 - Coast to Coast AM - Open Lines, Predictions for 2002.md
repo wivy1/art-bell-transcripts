@@ -1396,7 +1396,7 @@ Okay, I predicted under our president George W. Bush that we're going to go into
 Why do you think everybody is so dire?
 
 [01:33:45] Caller 21 (Rob):  
-Well, well, everything from war to comets hitting the Earth. I study astronomy and engineering and science and politics and you know there's probably a long shot chance, but it's a very very long shot chance that we're going to have a meteor hit the Earth or something like that. And that I think that the way our president is handling things is just the latest thing of his relationship with China, he's going to head off having-
+Well, well, everything from war to comets hitting the Earth. I study astronomy and engineering and science and politics and you know there's probably a long shot chance, but it's a very, very long shot chance that we're going to have a meteor hit the Earth or something like that. And that I think that the way our president is handling things is just the latest thing of his relationship with China, he's going to head off having-
 
 [01:34:21] Art Bell:  
 We just normalized relations.

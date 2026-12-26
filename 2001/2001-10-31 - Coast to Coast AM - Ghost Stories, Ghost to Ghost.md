@@ -1951,7 +1951,7 @@ No, no, the door to the upstairs area, which there have been rumors and newspape
 Yes.
 
 [01:38:00] Caller 21 (Mark):  
-It was really really scary. And anyway, I the door opened by itself.
+It was really, really scary. And anyway, I the door opened by itself.
 
 [01:38:06] Art Bell:  
 You saw the door with your own eyes open by itself?

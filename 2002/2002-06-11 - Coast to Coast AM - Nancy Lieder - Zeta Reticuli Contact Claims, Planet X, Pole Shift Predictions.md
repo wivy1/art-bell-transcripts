@@ -1832,7 +1832,7 @@ Yes. East of the Rockies, me?
 Yes.
 
 [02:24:03] Caller 7:  
-Yeah. Hi. I have two questions. I'd like to know if either you or your guests have heard of the ResidenSea, which is a great big boat, which has been built for rich people, very very luxurious, and if hopefully Mr. Bell or your guests have a an idea to go there because I know all your fans. If we don't survive, we sure would like you to survive.
+Yeah. Hi. I have two questions. I'd like to know if either you or your guests have heard of the ResidenSea, which is a great big boat, which has been built for rich people, very, very luxurious, and if hopefully Mr. Bell or your guests have a an idea to go there because I know all your fans. If we don't survive, we sure would like you to survive.
 
 [02:24:26] Art Bell:  
 Well, let me reiterate. Number one, I haven't heard of it. Number two, I definitely haven't been invited, nor do I have enough money to get on it anyway. So what about you, Nancy? Have you heard of this?

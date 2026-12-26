@@ -2339,7 +2339,7 @@ Sure.
 So, you know, they say it's worth a little bit of money. The government isn't funding this, and so they make donations to the SETI Institute to help us do this experiment.
 
 [02:38:01] Art Bell:  
-Seth, I think it's worth a lot of money, and I think that if we can talk anybody out there into leaving you their estate, or just sending you ten bucks or whatever it is, I really really really would like to get an address where people could make a donation.
+Seth, I think it's worth a lot of money, and I think that if we can talk anybody out there into leaving you their estate, or just sending you ten bucks or whatever it is, I really, really, really would like to get an address where people could make a donation.
 
 [02:38:16] Seth Shostak:  
 Well, I would recommend first off, of course, they can go to our website and find out, you know, a lot about us, and also how they can join up with our team SETI group if they want to do that, or if they just want to send a donation. But I'll give you the address. I mean, it's not such a big deal.

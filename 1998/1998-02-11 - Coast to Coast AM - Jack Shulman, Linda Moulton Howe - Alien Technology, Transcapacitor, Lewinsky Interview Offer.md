@@ -1514,7 +1514,7 @@ We're not only going to blow it wide open, but I'm beginning. You know, I get a 
 Well, Jack, do you have any way of conclusively proving right now that you are dealing with non-human advanced technology?
 
 [02:35:52] Jack Shulman:  
-No, other than our surmise and all, we have a preponderance of allegation and evidence combined, which makes a very very strong case.
+No, other than our surmise and all, we have a preponderance of allegation and evidence combined, which makes a very, very strong case.
 
 [02:36:02] Linda Moulton Howe:  
 There's nothing in these notebooks that ever says this is extraterrestrial.

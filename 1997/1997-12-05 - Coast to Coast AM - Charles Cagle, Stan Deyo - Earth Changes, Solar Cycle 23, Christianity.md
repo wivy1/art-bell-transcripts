@@ -152,7 +152,7 @@ And the field collapses toward the core of the Sun or to the core of the planet.
 Right.
 
 [00:17:41] Charles Cagle:  
-Now what happens in the core? Then there's a very very powerful current vector through the core of the Earth. And when that happens, large magnetic loop systems are going to start coming out on the surface of the Earth, just like they do on the Sun.
+Now what happens in the core? Then there's a very, very powerful current vector through the core of the Earth. And when that happens, large magnetic loop systems are going to start coming out on the surface of the Earth, just like they do on the Sun.
 
 [00:17:55] Art Bell:  
 Okay.

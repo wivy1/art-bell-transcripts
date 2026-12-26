@@ -275,7 +275,7 @@ There's a tribe of Indians in Indonesia. Is that correct, Jim?
 Yes. The Sanai.
 
 [00:41:47] Pat Fregia:  
-Is that correct? And they train their children to do this at a very very early age.
+Is that correct? And they train their children to do this at a very, very early age.
 
 [00:41:52] Art Bell:  
 Okay, well train me. How do you control your dreams?
@@ -437,7 +437,7 @@ Go back in our society, most people don't remember because our society doesn't v
 Well, tell me why we should value them. Tell me why you're convinced this is not some simple random firing of the synapses as our body recharges.
 
 [00:50:39] Jim Fregia:  
-Well, we've I've read all the theories that you're suggesting there, and we've also been interpreting dreams for a long time, and many many many times, hundreds of times, we get people where they can readily associate their dreams with what's going on in their lives, and especially when it comes to precognitive dreams, people dream about what's going to happen in the future.
+Well, we've I've read all the theories that you're suggesting there, and we've also been interpreting dreams for a long time, and many, many, many times, hundreds of times, we get people where they can readily associate their dreams with what's going on in their lives, and especially when it comes to precognitive dreams, people dream about what's going to happen in the future.
 
 [00:50:59] Pat Fregia:  
 Warnings about a cancer, an illness, a devastating event that's about to happen to a child. These aren't accidents. These aren't just spontaneous things that are taking place. They are information that we're receiving from a higher source that is preparing us and telling us how we can prevent. And if we can have these random mass dreams of the future, maybe we can see enough to sidestep this ecology thing, or sidestep these wars, or sidestep these natural events, or be prepared for them better.

@@ -1910,7 +1910,7 @@ Yes, Miss Evelyn. I was molested as a child, and I was abandoned. And then, I me
 But well, first of all, if you've been in a negative cycle for an immense amount of time, meaning many, many, many years, then I would suggest that you do a cleansing. A cleansing will remove all negativity, whether it has been sent to you, or whether you have been accumulating a negative cycle that is now feeding on itself. Once you do a cleansing, then you put a shield of protection on you, so that this way, if there is someone who has intent to do you harm, it will not penetrate.
 
 [01:52:56] Art Bell:  
-So, Evelyn, you can really, if you've just had what you're going to call a string of really really bad luck, you can assume some force is at work and go after and cure it generally, right?
+So, Evelyn, you can really, if you've just had what you're going to call a string of really, really bad luck, you can assume some force is at work and go after and cure it generally, right?
 
 [01:53:08] Evelyn Paglini:  
 Yes, you can absolutely.
@@ -2192,7 +2192,7 @@ Then you're going to call in the elements of air, fire, earth, and water. All of
 Mm-hmm. All right. That's a good square answer to the question. First time caller line. You're on the air with Doctor Paglini. Hello.
 
 [02:07:00] Caller 22:  
-Hi, Art. Hi, Doctor. Hi. Yeah. Say, very interesting. That some of these things you were mentioning today, some just click with me as far as what you were just discussing. As far as medical engineering. Mm-hmm. A few thousand years back, actually a little bit more than a few thousand years back, but what I wanted to suggest and mention as far as that you might have familiarity with, because I was planning on calling Art tomorrow, is this problem that we have had from these fellows out in the east, and as far as the spiritual aspects, as far as their worshiping of their deity and their effectiveness of their methods of how they went about doing what they did, and what I wanted to say was that not only them, and I believe that they had some empowerment by doing so, but I think there might have been some other people that are not part of their group, but are with within America that are very very well familiar with the elements and tapped into them, and assisted them, and had a very nice formula, and went about doing this.
+Hi, Art. Hi, Doctor. Hi. Yeah. Say, very interesting. That some of these things you were mentioning today, some just click with me as far as what you were just discussing. As far as medical engineering. Mm-hmm. A few thousand years back, actually a little bit more than a few thousand years back, but what I wanted to suggest and mention as far as that you might have familiarity with, because I was planning on calling Art tomorrow, is this problem that we have had from these fellows out in the east, and as far as the spiritual aspects, as far as their worshiping of their deity and their effectiveness of their methods of how they went about doing what they did, and what I wanted to say was that not only them, and I believe that they had some empowerment by doing so, but I think there might have been some other people that are not part of their group, but are with within America that are very, very well familiar with the elements and tapped into them, and assisted them, and had a very nice formula, and went about doing this.
 
 [02:08:24] Evelyn Paglini:  
 I will have to agree that there are some individuals across the world, as well as here in this nation, for their own gain, would join in this agenda. Yes.

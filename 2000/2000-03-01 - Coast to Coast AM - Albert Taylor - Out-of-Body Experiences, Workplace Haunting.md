@@ -808,7 +808,7 @@ I have a master's in aeronautical engineering and a doctorate in psychology and 
 That's a lot of education.
 
 [00:57:13] Albert Taylor:  
-Yeah, yeah, but you know, I think the latter, the doctorate, is what I love. The aeronautical engineering is what I thought I had to do to survive. You know what I mean? It was more of a financial kind of thing rather than what I really really wanted to do. Like I love philosophy, I love metaphysics, that kind of thing. Now, but that was something that I was guaranteed. But before that, I always thought that I was going to be an artist because I helped design the original cover of my book, the one where the guy's flying.
+Yeah, yeah, but you know, I think the latter, the doctorate, is what I love. The aeronautical engineering is what I thought I had to do to survive. You know what I mean? It was more of a financial kind of thing rather than what I really, really wanted to do. Like I love philosophy, I love metaphysics, that kind of thing. Now, but that was something that I was guaranteed. But before that, I always thought that I was going to be an artist because I helped design the original cover of my book, the one where the guy's flying.
 
 [00:57:44] Art Bell:  
 Right.
@@ -1150,7 +1150,7 @@ and yeah, plus and at a speed of Mach three plus.
 Mach three.
 
 [01:11:34] Albert Taylor:  
-Yeah, back and it was this. We're talking about a thirty to forty year old aircraft. Quite it's I mean very very old. So thirty to forty years ago,
+Yeah, back and it was this. We're talking about a thirty to forty year old aircraft. Quite it's I mean very, very old. So thirty to forty years ago,
 
 [01:11:42] Art Bell:  
 Have you ever been able to fly in one at that altitude?
@@ -2714,7 +2714,7 @@ Right. No, that didn't convince me at all. Nothing more. Leaving the body and mo
 But what did apparently do it was the meeting with this entity.
 
 [02:45:35] Albert Taylor:  
-Well, that plus on, like I said, July in July of 1993, I had that, and some people call it the Kundalini experience. I didn't know what it was. All I knew is, all of a sudden, my limited awareness that I thought was really broad was expanded so much and affected me so. I'm so profoundly. I had this. I really, and this is the best way I can describe it. Art. I knew beyond a shadow of a doubt I was home. I knew it, and I still do. That's what really did it for me. I knew that's where I originally came from. And to answer the caller as far as not fearing death, what it has done is I know beyond a shadow of a doubt that when this body dies, I'm going to be accountable for the life that I've lived. So it makes me very very much aware of everything I do. I don't take anything I do for granted because I truly know that I'm going to have to answer to somebody, if not to my higher self, on how I live this life. So it to me, and I wasn't a religious person at all, in any way, shape, or form. This has really affected me regarding something beyond just me.
+Well, that plus on, like I said, July in July of 1993, I had that, and some people call it the Kundalini experience. I didn't know what it was. All I knew is, all of a sudden, my limited awareness that I thought was really broad was expanded so much and affected me so. I'm so profoundly. I had this. I really, and this is the best way I can describe it. Art. I knew beyond a shadow of a doubt I was home. I knew it, and I still do. That's what really did it for me. I knew that's where I originally came from. And to answer the caller as far as not fearing death, what it has done is I know beyond a shadow of a doubt that when this body dies, I'm going to be accountable for the life that I've lived. So it makes me very, very much aware of everything I do. I don't take anything I do for granted because I truly know that I'm going to have to answer to somebody, if not to my higher self, on how I live this life. So it to me, and I wasn't a religious person at all, in any way, shape, or form. This has really affected me regarding something beyond just me.
 
 [02:46:47] Art Bell:  
 All right, I've got one more hour of show ahead of me, and you're welcome to stay on if you're awakened.
@@ -3181,7 +3181,7 @@ Well, look at the Friar. I mean, the one in Zorro, he wore a hood. You know, the
 Oh yeah.
 
 [03:16:38] Albert Taylor:  
-So you know, I think it's more of maybe possibly it could be negative, but just because you wear a hood doesn't mean it's negative because there are a lot of people who do do that. I don't know what it symbolizes. I think it's interesting, but it's only happened once out of a hundred, so it's in the in a very very small percentage of my experience.
+So you know, I think it's more of maybe possibly it could be negative, but just because you wear a hood doesn't mean it's negative because there are a lot of people who do do that. I don't know what it symbolizes. I think it's interesting, but it's only happened once out of a hundred, so it's in the in a very, very small percentage of my experience.
 
 [03:16:56] Art Bell:  
 All right, that's fair enough. East of the Rockies, you're on the air with Dr. Albert Taylor.

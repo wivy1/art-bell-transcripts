@@ -1736,7 +1736,7 @@ Ah, coming from underground, coming from water that is being melted underground,
 Yeah, that's right.
 
 [01:28:03] Richard C. Hoagland:  
-So the ground can be warmer and can trap energy more than the air. The air is very thin on Mars, so the air temperature is very very cool all the time. But the ground temperature can get up to 50, 60, 70, 80 degrees. Did you know that?
+So the ground can be warmer and can trap energy more than the air. The air is very thin on Mars, so the air temperature is very, very cool all the time. But the ground temperature can get up to 50, 60, 70, 80 degrees. Did you know that?
 
 [01:28:17] Art Bell:  
 Oh, I had heard that. Yes.

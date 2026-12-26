@@ -501,7 +501,7 @@ Well, now last I heard, they said, at least until noon tomorrow. The at least pa
 Yeah, I think they need to kind of take a couple steps back on this one and figure out what they want to do. Something else I was trying to figure out is why they would not declare a national emergency on something like this, especially when you have no idea if the airplane that's flying over your house isn't going to crash into a business or crash into a military facility or something.
 
 [00:42:44] Art Bell:  
-It's almost amazing that martial law has not been declared yet. However, it may well be. Thank you very much for the call. We're running toward the top of the hour. It may be that the behavior of the American people is so appropriate that they don't need to declare martial law. And that's the way I guess I would like to think of it. That all of you are acting in a rather appropriate, shocked, albeit but appropriate manner, and so the authorities have not felt the need for that yet. That's something to kind of mull over. That's something good, something on our side on a very very bad day.
+It's almost amazing that martial law has not been declared yet. However, it may well be. Thank you very much for the call. We're running toward the top of the hour. It may be that the behavior of the American people is so appropriate that they don't need to declare martial law. And that's the way I guess I would like to think of it. That all of you are acting in a rather appropriate, shocked, albeit but appropriate manner, and so the authorities have not felt the need for that yet. That's something to kind of mull over. That's something good, something on our side on a very, very bad day.
 
 [00:44:18] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
@@ -2016,7 +2016,7 @@ Right.
 So far.
 
 [02:42:24] Caller 35 (Jake):  
-But they are mothers and fathers who now are have kids that are homeless or parentless, not homeless, but parentless. And that's another real tragedy that we're going to have to deal with in the very very near future.
+But they are mothers and fathers who now are have kids that are homeless or parentless, not homeless, but parentless. And that's another real tragedy that we're going to have to deal with in the very, very near future.
 
 [02:42:38] Art Bell:  
 Sure, a lot of them were workers in that building. Again, 50,000 people on an average day at work in that in those buildings, in those towers, and another 100,000 every day visiting. So you can only-it's horrible to imagine how many might have been in there.

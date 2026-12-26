@@ -2936,7 +2936,7 @@ All right.
 Did he say that his stutter led him into that line of work, like to study speech?
 
 [02:50:30] Art Bell:  
-That's correct. Yes. Obviously, he would be very very interested in speech patterns, and so that's what led him there. Sure.
+That's correct. Yes. Obviously, he would be very, very interested in speech patterns, and so that's what led him there. Sure.
 
 [02:50:37] Caller 19 (Jane):  
 Yeah. Okay. And did you? And then another caller said something about rock music and backward masking. Did y'all talk about that?

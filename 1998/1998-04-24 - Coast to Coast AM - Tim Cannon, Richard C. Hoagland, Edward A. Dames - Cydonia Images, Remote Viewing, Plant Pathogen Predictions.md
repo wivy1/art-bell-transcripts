@@ -425,7 +425,7 @@ We locked onto the individual and we followed him forward in time, point to poin
 Right.
 
 [00:48:07] Edward A. Dames:  
-We could not understand what was going on. We adhered very very strictly to our rigorous protocols, and yet we could not pick up the idea of the Berlin Wall on this Brandenburg Gate. He just drove right through on his way to Germany. So we thought that something went wrong. But what went wrong was that we were looking at a space program, a Russian rocket launch that was in the future, and we could not conceive of a time where there was no Berlin Wall. This was long before the Cold War was over, and yet what we had done was slip in time because we had not constrained the search. That is the idea of tracking the Russian space program in time. All we did was look at the Russian space program, and our unconscious minds just carried that forward through time.
+We could not understand what was going on. We adhered very, very strictly to our rigorous protocols, and yet we could not pick up the idea of the Berlin Wall on this Brandenburg Gate. He just drove right through on his way to Germany. So we thought that something went wrong. But what went wrong was that we were looking at a space program, a Russian rocket launch that was in the future, and we could not conceive of a time where there was no Berlin Wall. This was long before the Cold War was over, and yet what we had done was slip in time because we had not constrained the search. That is the idea of tracking the Russian space program in time. All we did was look at the Russian space program, and our unconscious minds just carried that forward through time.
 
 [00:49:03] Art Bell:  
 Oh, that's remarkable.

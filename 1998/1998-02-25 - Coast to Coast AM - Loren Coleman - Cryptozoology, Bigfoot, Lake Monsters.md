@@ -329,7 +329,7 @@ Oh, I know. I have friends in Brazil. They don't laugh.
 No.
 
 [00:28:19] Loren Coleman:  
-Chupacabra is taken very seriously, and I think that you know because it's been in the Hispanic Latino community, people have only now beginning to you know realize that it's a very very widespread phenomenon and it's been there quite a few years and it's only recently. In my book Curious Encounters, I talked about things that I called Creatures of the Black Lagoon, which witnesses said look like the Gill-man, look like reptilian creatures with spikes in its head
+Chupacabra is taken very seriously, and I think that you know because it's been in the Hispanic Latino community, people have only now beginning to you know realize that it's a very, very widespread phenomenon and it's been there quite a few years and it's only recently. In my book Curious Encounters, I talked about things that I called Creatures of the Black Lagoon, which witnesses said look like the Gill-man, look like reptilian creatures with spikes in its head
 
 [00:28:53] Art Bell:  
 Yes.

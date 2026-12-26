@@ -421,7 +421,7 @@ Yeah, basically I do.
 Certainly, if they do get their hands on one, if Al Qaeda does, they will without question use it. If they will explode car bombs and take their own life in doing so, then I suppose from their point of view, the honor of detonating a big one in an American city wouldn't be hard to talk someone into it.
 
 [00:51:02] Fred Alan Wolf:  
-Well, it'd be very difficult, in my opinion, to get one into an American city by any kind of normal means, and it would be difficult to bring it in piecewise and then assemble it in an American city without causing some activity in the rather sensitive detection apparatuses or apparati, I would say, that now exist in most of the cities. We're pretty sensibly able to detect stuff like that, and radiation detection has become a great art, much much more refined than it was years and years ago.
+Well, it'd be very difficult, in my opinion, to get one into an American city by any kind of normal means, and it would be difficult to bring it in piecewise and then assemble it in an American city without causing some activity in the rather sensitive detection apparatuses or apparati, I would say, that now exist in most of the cities. We're pretty sensibly able to detect stuff like that, and radiation detection has become a great art, much, much more refined than it was years and years ago.
 
 [00:51:38] Art Bell:  
 God, I hope you're right.

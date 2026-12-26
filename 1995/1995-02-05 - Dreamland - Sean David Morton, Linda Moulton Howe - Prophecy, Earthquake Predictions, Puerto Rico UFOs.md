@@ -124,13 +124,13 @@ Well, what's happening at the moment, and I assume that this is one of the thing
 Right.
 
 [00:14:33] Sean David Morton:  
-I do have a report that, if your listeners are interested in picking it up for me, it was written by Jorge Martín, who's the editor of OVNI magazine down there. And in this report, it's about a thirty-page report that's got actual photographs of this body. It's got some twenty two different types of photographs. It's very very unusual.
+I do have a report that, if your listeners are interested in picking it up for me, it was written by Jorge Martín, who's the editor of OVNI magazine down there. And in this report, it's about a thirty-page report that's got actual photographs of this body. It's got some twenty two different types of photographs. It's very, very unusual.
 
 [00:14:57] Art Bell:  
 Can you? I take it you've seen them. Can you describe this alien body?
 
 [00:15:02] Sean David Morton:  
-It's approximately between eighteen and twenty-four inches tall. Let me see. No, sorry. Did you say specifically? It's well. Okay, I've got the report in front of me. Twenty-two inches tall. It has a very large skull. It has no ears. In other words, slits or apertures on the side. Very long arms with extended forearms. Four fingers with an opposable thumb. A webbing inside and in between the fingers itself. The skull is very large. The skin is sort of a mottled grayish color with very very large occipital eye holes. No teeth with very hard gums. Very small mouth.
+It's approximately between eighteen and twenty-four inches tall. Let me see. No, sorry. Did you say specifically? It's well. Okay, I've got the report in front of me. Twenty-two inches tall. It has a very large skull. It has no ears. In other words, slits or apertures on the side. Very long arms with extended forearms. Four fingers with an opposable thumb. A webbing inside and in between the fingers itself. The skull is very large. The skin is sort of a mottled grayish color with very, very large occipital eye holes. No teeth with very hard gums. Very small mouth.
 
 And the case was interesting because it was supposedly a young man who was in the military who was actually hiking in the woods outside of the capital city of Puerto Rico. And according to the story, and it's actually funny the way it's told. He claims that a group of these beings actually came out from underground from a cave. In other words, a group of about twenty of these things knocked him down and were dragging him through the woods, dragging him towards this cave, this underground passage. He apparently woke up during the middle of the abduction, managed to grab onto a tree, pull the branch off the tree, and then turned around and whacked one of these things in the head, and managed to fight off the rest of them. And apparently they ran back underground.
 
@@ -352,7 +352,7 @@ All right, updating you on our numbers, and we're about to get the phone lines o
 [00:40:27] Sean David Morton:  
 Well, specifically, and we talked about a lot about this on the last show when I was on, and I've spoken about this in my newsletter quite a great deal. That specifically, the Northridge quake, that fault, which is also called the Camarillo fault, was only discovered May 26th of 1993, and less than eight months later, you have one of the most damaging, most costly quakes in U.S. history occurring right along that particular fault. One of the few quakes, I might add, that actually relieved a huge amount of pressure from the San Andreas fault, and what experts felt was the only quake that they that they'd seen that actually relieved a lot of pressure in Southern California, because most quakes like that build up to larger quakes, except that one.
 
-And what we had talked about, and we had a lot of people that called on the show the last time, that there are specifically ELF frequency towers, and they're not exactly towers. They're actually they look like long railroad ties that are in Beatty, Nevada, which is right outside of Area 51, Edwards Air Force Base, and Moffett Field. Now, for the last couple of years, there have been very mysterious hums. One is called the Taos Hum in New Mexico, where many people are hearing these very very odd radio frequencies that some people can hear that other people cannot.
+And what we had talked about, and we had a lot of people that called on the show the last time, that there are specifically ELF frequency towers, and they're not exactly towers. They're actually they look like long railroad ties that are in Beatty, Nevada, which is right outside of Area 51, Edwards Air Force Base, and Moffett Field. Now, for the last couple of years, there have been very mysterious hums. One is called the Taos Hum in New Mexico, where many people are hearing these very, very odd radio frequencies that some people can hear that other people cannot.
 
 [00:41:40] Art Bell:  
 Right.

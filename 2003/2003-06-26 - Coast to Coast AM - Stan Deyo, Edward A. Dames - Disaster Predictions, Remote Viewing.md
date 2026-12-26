@@ -460,7 +460,7 @@ Well, it would mean the end, of course, of North Korea as a government. We would
 That's right.
 
 [00:53:43] Edward A. Dames:  
-Boeing Corporation is now teaching the Chinese how to make Boeing aircraft. That's great financially in the short run, but suicide in the long run. So there's a couple of reasons why we can't. The war would have to stop very very quickly. It would be a blitzkrieg on our part, and I have reason to believe that we're going to preempt, so we might be able to get one of those weapons, but they're going to be able to pop another one on the peninsula.
+Boeing Corporation is now teaching the Chinese how to make Boeing aircraft. That's great financially in the short run, but suicide in the long run. So there's a couple of reasons why we can't. The war would have to stop very, very quickly. It would be a blitzkrieg on our part, and I have reason to believe that we're going to preempt, so we might be able to get one of those weapons, but they're going to be able to pop another one on the peninsula.
 
 [00:54:09] Art Bell:  
 But you have remote viewed the fact that North Korea is going to use a nuclear weapon. Can you tell us anything about what you actually remote viewed with regard to that? I mean, how do you come upon the determination that these people are going to explode a nuke? What do you see that leads you to that?
@@ -835,7 +835,7 @@ Yeah.
 Maybe Ed, and maybe it goes dormant with a season and comes back too, like some other diseases we've seen, and maybe one of these times they don't manage to quarantine enough people.
 
 [01:23:11] Edward A. Dames:  
-Well, Artie, you have to look at the reservoir of the virus. In this case, for SARS that appears to be human, but let's just say for argument purposes that it's human. Okay, what we're faced with now is something much much more serious, much more serious because we've got at least something like West Nile, if not West Nile itself, being transmitted by mosquitoes to birds and other animals. You, it's too cost prohibitive to control those two vectors. There's no way to do it, and it's going to spread fast with the warm weather, and it's already got a foothold here. West Nile, at least in the U.S. and a couple of more right behind it. That's what's going to take the economy down. That years ago on your show, years ago, six or seven years ago, I said the cause of the next economic collapse of all things, and we didn't. We thought it was so silly. I didn't even want to say it on the air. I said the cause of the next global economic collapse will be disease.
+Well, Artie, you have to look at the reservoir of the virus. In this case, for SARS that appears to be human, but let's just say for argument purposes that it's human. Okay, what we're faced with now is something much, much more serious, much more serious because we've got at least something like West Nile, if not West Nile itself, being transmitted by mosquitoes to birds and other animals. You, it's too cost prohibitive to control those two vectors. There's no way to do it, and it's going to spread fast with the warm weather, and it's already got a foothold here. West Nile, at least in the U.S. and a couple of more right behind it. That's what's going to take the economy down. That years ago on your show, years ago, six or seven years ago, I said the cause of the next economic collapse of all things, and we didn't. We thought it was so silly. I didn't even want to say it on the air. I said the cause of the next global economic collapse will be disease.
 
 [01:24:12] Art Bell:  
 Well, I remember that. I remember that very well indeed. We should dig it up from the archives and play it. No, you're absolutely right. You did certainly say that, and that's what I've been. I was trying to point out a little earlier. For whatever you've missed, you've had a lot of really big hits. It's just that your detractors tend to, like with the CIA, and you know, they just go after the failures or the misses or the things that have not yet occurred, and they bring those to mind when they come after you. It's the normal human way to react to the kind of news that you give out, you know, news of catastrophes and disasters and the darker side of things. Ed Dames is my guest. I'm Art Bell from the High Desert. Riding this horse throughout the night, known as Coast to Coast AM. Stay right there.
@@ -1042,7 +1042,7 @@ Well, I'm an educator for one thing, so I teach workshops. I have one coming up 
 Haha! Really?
 
 [01:40:50] Edward A. Dames:  
-Yes, a big book, very very big.
+Yes, a big book, very, very big.
 
 [01:40:53] Art Bell:  
 Well, I was about to ask you if there was more money in actually going about and talking about remote viewing than there was actually in the remote viewing itself.
@@ -1273,7 +1273,7 @@ But this is a reality.
 Planet X never did hit when she said it would hit. Now, is Planet X is it in fact a reality? And if so, where is she, and when's she coming round the corner?
 
 [01:59:41] Edward A. Dames:  
-I don't know. It is a reality, and it does appear to be the causative agent for this precess or this wobble. We're not quite sure. It's so difficult to to. We're looking at an unprecedented geophysical event, and it's very very difficult. But there is a passing space body.
+I don't know. It is a reality, and it does appear to be the causative agent for this precess or this wobble. We're not quite sure. It's so difficult to to. We're looking at an unprecedented geophysical event, and it's very, very difficult. But there is a passing space body.
 
 [02:00:02] Art Bell:  
 Well, there you know, there's a lot more than Miss Lieder to say that that may be the case. Scientists, in fact, have spotted an object that's a burned-out sun or a large dark planet, or they don't know what out there. And then, of course, there is Mr. Sitchin that I've had the pleasure of interviewing, and there's a lot I think to that, and a lot of ancient things say it happened before.
@@ -1348,7 +1348,7 @@ The end of time in terms of the Mayan calendar or whatever.
 Oh, is that what you're going to call it? The end of time? You do have I written down here and something you sent me the end of time and I went huh, the end of time.
 
 [02:03:57] Edward A. Dames:  
-Yeah, I like that term because I used to think the Mayan calendar you know just ran out of room at around 2012 or so and just stopped there. But now I realize that was very very incorrect. That literally for them the end of one era, the end of the tulpa, and the beginning of the next, and it's right about now. What I think is so interesting is that we're born into this time where it's happening. That is fascinating. I mean, lots of as I've said before, lots of opportunity for character development.
+Yeah, I like that term because I used to think the Mayan calendar you know just ran out of room at around 2012 or so and just stopped there. But now I realize that was very, very incorrect. That literally for them the end of one era, the end of the tulpa, and the beginning of the next, and it's right about now. What I think is so interesting is that we're born into this time where it's happening. That is fascinating. I mean, lots of as I've said before, lots of opportunity for character development.
 
 [02:04:29] Art Bell:  
 Well, right now, not, not to pick on your timeline problem again, but I mean, how can you know for sure? Do you know for sure, Ed?

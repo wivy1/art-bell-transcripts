@@ -1547,4 +1547,4 @@ Good night.
 Good night.
 
 [02:49:39] Art Bell:  
-That's it, folks. That's Professor Beckwith, somebody I really wanted to have on the air. I'm very very glad he came on. A great mind in genetics in this country. From the high desert, I'm Art Bell. Good night.
+That's it, folks. That's Professor Beckwith, somebody I really wanted to have on the air. I'm very, very glad he came on. A great mind in genetics in this country. From the high desert, I'm Art Bell. Good night.

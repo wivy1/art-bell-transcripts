@@ -6458,7 +6458,7 @@ Yeah,
 I know to go, but I just haven't had time to go up there and take the darn test.
 
 [06:10:21] Art Bell:  
-A lot of older hams are going to really raise hell about that. Yeah, I know. You know what? They're wrong. They're wrong, and I appreciate your calls, sir. What the commission has done is to reduce the code requirement for all classes of license, including the highest, to five words per minute, which is very very slow and very easy to obtain. And I'm glad they've done it. It will increase the number of hams, and I don't think the fear of the quality of the people obtaining licenses will be justified. I think that you'll find that we'll still get a good group of people, and the technical test is still there, so they've got to know what they're doing. Once to the Rockies, you're on the air, huh?
+A lot of older hams are going to really raise hell about that. Yeah, I know. You know what? They're wrong. They're wrong, and I appreciate your calls, sir. What the commission has done is to reduce the code requirement for all classes of license, including the highest, to five words per minute, which is very, very slow and very easy to obtain. And I'm glad they've done it. It will increase the number of hams, and I don't think the fear of the quality of the people obtaining licenses will be justified. I think that you'll find that we'll still get a good group of people, and the technical test is still there, so they've got to know what they're doing. Once to the Rockies, you're on the air, huh?
 
 [06:11:19] Caller 57 (Olan):  
 Hi there, this is Olan in Culver City.
@@ -6650,7 +6650,7 @@ How how big?
 I think it's going to go through the roof. I think it's going to be fantastic this year, especially especially since the Y2K thing didn't turn out to be as bad as everybody thought.
 
 [06:17:22] Art Bell:  
-I think you're making a really really good point.
+I think you're making a really, really good point.
 
 [06:17:25] Caller 59 (Ron):  
 Yeah, in fact, another prediction I predicted after this cold snaps over, I'm going to go to Hawaii for a week.

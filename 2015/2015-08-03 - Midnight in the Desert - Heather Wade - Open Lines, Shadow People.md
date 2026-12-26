@@ -307,7 +307,7 @@ I was so- I can't tell you how terrifying it actually was, and I had three small
 That's even more horrifying because you're at that point you're between sleep and being very awake, and boy, if that doesn't give you a heart attack, I don't know what will.
 
 [00:38:50] Caller 3 (Debbie):  
-Well, it was really really frightening, and you know, and this went on for I don't know, I'd say years.
+Well, it was really, really frightening, and you know, and this went on for I don't know, I'd say years.
 
 [00:38:57] Art Bell:  
 Okay, did your Dick Tracy- years?

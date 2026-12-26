@@ -937,7 +937,7 @@ No, no.
 What's it called?
 
 [01:44:23] Art Bell:  
-The Bible Code, and it's basically Michael Drosnin, through years and years of research, decoded the Bible and found that every so many characters, a computer did it. There were predictions that were made within the body of the text of the Bible. It's very very interesting about earth changes and all kinds of things like that. But if you're not familiar with it, you're obviously not going to be able to address it. But there apparently are references to Japan. That's interesting, and I'll try and follow up on it. But it's nothing obviously you can comment on. East of the Rockies, you're on the air with Peter in Tokyo. Hello.
+The Bible Code, and it's basically Michael Drosnin, through years and years of research, decoded the Bible and found that every so many characters, a computer did it. There were predictions that were made within the body of the text of the Bible. It's very, very interesting about earth changes and all kinds of things like that. But if you're not familiar with it, you're obviously not going to be able to address it. But there apparently are references to Japan. That's interesting, and I'll try and follow up on it. But it's nothing obviously you can comment on. East of the Rockies, you're on the air with Peter in Tokyo. Hello.
 
 [01:45:01] Caller 3:  
 Hello, Art. I got to really say you're kind of a hard man to get a hold of at times.

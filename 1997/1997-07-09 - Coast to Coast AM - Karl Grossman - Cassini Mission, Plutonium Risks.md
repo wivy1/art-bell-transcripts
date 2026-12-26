@@ -836,7 +836,7 @@ Well, I have all kinds of people on. I like Lori Toye actually a lot, but I mean
 Yeah, well I just like I said I was just wondering how you felt about her and I just wanted to I really like your show and thanks very much.
 
 [01:15:21] Art Bell:  
-Okay, take care. Yeah, Lori Toye is a very very very interesting individual and I'm not down on all channeling. I simply and I'm totally unable to discern the real from the fraudulent, and I think there is more fraudulent than there is real. On my international line, you are on the air. Good morning.
+Okay, take care. Yeah, Lori Toye is a very, very, very interesting individual and I'm not down on all channeling. I simply and I'm totally unable to discern the real from the fraudulent, and I think there is more fraudulent than there is real. On my international line, you are on the air. Good morning.
 
 [01:15:46] Caller 6 (Scott):  
 Good morning, Art. My name is Scott, and I'm calling from southwestern British Columbia area. All right. I'm calling about last week about the space program. I'm calling this week about the space program.

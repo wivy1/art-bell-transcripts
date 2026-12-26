@@ -2254,7 +2254,7 @@ And have done a lot of work regarding some of the radar systems, both there and 
 All right, there might not have been reason for you to have clearance to see more than what you were working on.
 
 [01:48:56] Caller 31 (John):  
-Possible. I would tend to agree, but I think I've seen most of the things there. Also, I have to tell you, Art, you're quite popular out there. The camo dudes really really enjoy listening to you at night.
+Possible. I would tend to agree, but I think I've seen most of the things there. Also, I have to tell you, Art, you're quite popular out there. The camo dudes really, really enjoy listening to you at night.
 
 [01:49:12] Art Bell:  
 Oh, out there, I'm sure.
@@ -2275,7 +2275,7 @@ Oh well, I'll tell you something, sir. A lot of your colleagues have. I apprecia
 All right, bye bye.
 
 [01:49:42] Art Bell:  
-All right, take care. Yeah, look, I know. You should see, you should hear the things that fly over my home. I know damn well they listen to me up there. You know, Area 51, as you know, is just adjacent to where I am, and there are several really really strong 50,000-watt signals that just bear down on Area 51. So at this time of night, this show is heard almost exclusively up there. I mean, you can pick up other things, but we would be by far the strongest thing. And I've been told by many, many, many that the workers there listen to this program. No surprise there, none at all. I'm still curious about that door. That's been the most interesting thing to come out of the night so far. So far, that portal door. A wild card line, you're on the air. Hello.
+All right, take care. Yeah, look, I know. You should see, you should hear the things that fly over my home. I know damn well they listen to me up there. You know, Area 51, as you know, is just adjacent to where I am, and there are several really, really strong 50,000-watt signals that just bear down on Area 51. So at this time of night, this show is heard almost exclusively up there. I mean, you can pick up other things, but we would be by far the strongest thing. And I've been told by many, many, many that the workers there listen to this program. No surprise there, none at all. I'm still curious about that door. That's been the most interesting thing to come out of the night so far. So far, that portal door. A wild card line, you're on the air. Hello.
 
 [01:50:35] Caller 32 (Doug):  
 Art.

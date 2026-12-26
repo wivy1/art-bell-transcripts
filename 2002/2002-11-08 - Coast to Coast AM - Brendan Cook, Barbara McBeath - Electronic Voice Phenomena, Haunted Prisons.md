@@ -182,7 +182,7 @@ This is Margaret calling from Denver.
 Yo, Margaret.
 
 [00:24:30] Caller 4 (Margaret):  
-Okay. I have a story that I've actually, as I've heard you and others talking over the years, I've always kind of wondered about it. And this happened to me when I was about, see, 19 years old, and my grandmother had just passed away, and I was sitting out in the backyard. Actually, she lived with us, so I had a very very close relationship with her. And I was sitting out in the backyard, contemplating all of this, and with my boyfriend at the time. And all of a sudden, out of the corner of the garden, this huge ball of light, something like five thousand times the size of a firefly, zoomed into the yard, spun around, and then went straight up.
+Okay. I have a story that I've actually, as I've heard you and others talking over the years, I've always kind of wondered about it. And this happened to me when I was about, see, 19 years old, and my grandmother had just passed away, and I was sitting out in the backyard. Actually, she lived with us, so I had a very, very close relationship with her. And I was sitting out in the backyard, contemplating all of this, and with my boyfriend at the time. And all of a sudden, out of the corner of the garden, this huge ball of light, something like five thousand times the size of a firefly, zoomed into the yard, spun around, and then went straight up.
 
 [00:25:21] Art Bell:  
 Wow!

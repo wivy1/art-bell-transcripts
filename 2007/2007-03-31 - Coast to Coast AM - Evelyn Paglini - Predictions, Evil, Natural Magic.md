@@ -1170,7 +1170,7 @@ Yeah, I'm one of those people that would rather not encounter one of the.
 And yet, there are those who have dedicated their lives to the practice of demonology to gain this kind of power and knowledge. There are societies out there that are very old that we that you have had guests on talking about that do this kind of ritual ceremonial magic, calling upon these beings and these entities in order for them to succeed in whatever business venture. Okay, they have going whether it is the control of the world or not.
 
 [01:51:00] Art Bell:  
-I wonder how many of our very very successful businesses have something like this behind them.
+I wonder how many of our very, very successful businesses have something like this behind them.
 
 [01:51:08] Evelyn Paglini:  
 You'd be surprised.

@@ -653,7 +653,7 @@ One of the most important and very recent pieces of evidence comes from a theory
 Yes.
 
 [00:52:27] James Gardner:  
-And what the string theorists have discovered, very very recently, is that there are literally zillions of different kinds of universes that are allowed by that fundamental theory, none of which appear to be mathematically favored, let alone mathematically inevitable. And what these, what the theorists have been forced to say is, well, the only way we can explain that is to say that there are lots and lots of new universes being created all the time, only a tiny fraction of which have the qualities that are necessary to make them life friendly.
+And what the string theorists have discovered, very, very recently, is that there are literally zillions of different kinds of universes that are allowed by that fundamental theory, none of which appear to be mathematically favored, let alone mathematically inevitable. And what these, what the theorists have been forced to say is, well, the only way we can explain that is to say that there are lots and lots of new universes being created all the time, only a tiny fraction of which have the qualities that are necessary to make them life friendly.
 
 [00:53:14] Art Bell:  
 So life is rare.

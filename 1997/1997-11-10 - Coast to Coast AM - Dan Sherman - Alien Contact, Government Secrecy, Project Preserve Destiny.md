@@ -41,7 +41,7 @@ Yeah.
 When I think of black,
 
 [00:06:29] Dan Sherman:  
-Yeah, a black project is a project that is hidden from not only the public's view but most of the government as well. And top secret is only hidden from you know need to know basis the a certain degree the government, but a lot of people in the government know about it because they have you know a need to know. Whereas a gray program, there are very very very few people who have a need to know and therefore don't know.
+Yeah, a black project is a project that is hidden from not only the public's view but most of the government as well. And top secret is only hidden from you know need to know basis the a certain degree the government, but a lot of people in the government know about it because they have you know a need to know. Whereas a gray program, there are very, very, very few people who have a need to know and therefore don't know.
 
 [00:07:00] Art Bell:  
 Would that include the nation's highest officials?
@@ -563,7 +563,7 @@ Oh, believe me, I probably wouldn't be on your show if I had.
 Okay. Why did you decide to write the book and tell all of this? I mean, we haven't told the whole story yet, but I mean, why? Why even go public?
 
 [00:48:44] Dan Sherman:  
-Well, that's something that I had to come to terms with over the past couple years after I got out of the military, and a lot of people have asked me that. I'm going to be completely honest and say there are financial constraints involved with it. You know, I'm trying to put myself through school, and I know that it's a very very marketable experience. I know that the world is searching for that type of information, and you know I don't have. This is not like a huge revelation where you know I have pictures of aliens and all that stuff. My part of it was very very compartmentalized. I have very limited knowledge as to the whole big picture. Just I want to I'm very very curious to find out the rest of the picture. I want to know the picture just as much as everybody else does. And if I bring my part of the picture out into the public, and somebody else brings their picture out because you know they see that I've done it, maybe by default we'll start getting more of the pieces of the puzzle together.
+Well, that's something that I had to come to terms with over the past couple years after I got out of the military, and a lot of people have asked me that. I'm going to be completely honest and say there are financial constraints involved with it. You know, I'm trying to put myself through school, and I know that it's a very, very marketable experience. I know that the world is searching for that type of information, and you know I don't have. This is not like a huge revelation where you know I have pictures of aliens and all that stuff. My part of it was very, very compartmentalized. I have very limited knowledge as to the whole big picture. Just I want to I'm very, very curious to find out the rest of the picture. I want to know the picture just as much as everybody else does. And if I bring my part of the picture out into the public, and somebody else brings their picture out because you know they see that I've done it, maybe by default we'll start getting more of the pieces of the puzzle together.
 
 [00:49:58] Art Bell:  
 All right, at base X, wherever you were, you began communication not with other military people apparently, but with aliens. Is that accurate?
@@ -821,7 +821,7 @@ I'm not getting out.
 You're not getting out. Period.
 
 [01:12:08] Dan Sherman:  
-Well, he said you're not going to get out at your regular enlistment or your regular enlistment period. You know when it's up. And I thought, how in the world can he do that? I mean, I don't understand how can somebody do that? I just don't know the logistics of. I mean, obviously they can do a lot of things during war and all that stuff. They can extend your enlistment and all that, but I just didn't understand. Well, that got me very very upset. So I just took drastic measures. What I feel were drastic measures, anyway.
+Well, he said you're not going to get out at your regular enlistment or your regular enlistment period. You know when it's up. And I thought, how in the world can he do that? I mean, I don't understand how can somebody do that? I just don't know the logistics of. I mean, obviously they can do a lot of things during war and all that stuff. They can extend your enlistment and all that, but I just didn't understand. Well, that got me very, very upset. So I just took drastic measures. What I feel were drastic measures, anyway.
 
 [01:12:41] Art Bell:  
 Which were what?
@@ -1109,7 +1109,7 @@ And also, if someone were to tell you that, and they were telling you that you'r
 I definitely would.
 
 [01:35:45] Dan Sherman:  
-It was a very very adventurous time. I was totally enamored by the whole thing after getting over the shock of the actual information itself. But you know this had validated every person's childhood dream actually there's life elsewhere, you know.
+It was a very, very adventurous time. I was totally enamored by the whole thing after getting over the shock of the actual information itself. But you know this had validated every person's childhood dream actually there's life elsewhere, you know.
 
 [01:36:04] Caller 4 (Scott):  
 Yeah, or maybe their nightmare too, though. Well, because first of all, the morality of it they've kidnapped your mother, genetically altered her, and directed your life to be in the military.
@@ -1541,7 +1541,7 @@ No, I don't have any idea of. Was that all your question?
 I think so. Yes.
 
 [02:20:32] Dan Sherman:  
-I don't have any idea how they treated any people that they've ever met personally. If they have, I do know that they have a. In my communication, when you communicate intuitively, you have it's an extremely elaborate communication. It's not like the two dimensional, one dimensional, or even half dimensional communications that we have in comparison. It's an extremely elaborate, and you sense a lot of things in the peripheral that, quite frankly, are very very foreign to me. I didn't know exactly how to feel about them, but I sensed an extreme compassion for us, and it wasn't the same type of compassion that we have, I guess, but it was almost as if they took pity on us, or you know we were a lower life form, and they were very magnanimous, and you know that type of thing, and also I thought it quite interesting in one of the commu well several the communications they referred to us as water humans or water entities.
+I don't have any idea how they treated any people that they've ever met personally. If they have, I do know that they have a. In my communication, when you communicate intuitively, you have it's an extremely elaborate communication. It's not like the two dimensional, one dimensional, or even half dimensional communications that we have in comparison. It's an extremely elaborate, and you sense a lot of things in the peripheral that, quite frankly, are very, very foreign to me. I didn't know exactly how to feel about them, but I sensed an extreme compassion for us, and it wasn't the same type of compassion that we have, I guess, but it was almost as if they took pity on us, or you know we were a lower life form, and they were very magnanimous, and you know that type of thing, and also I thought it quite interesting in one of the commu well several the communications they referred to us as water humans or water entities.
 
 [02:21:48] Art Bell:  
 Really?

@@ -997,7 +997,7 @@ Hello. Hello. This is Melinda from Lubbock.
 Hi, Melinda.
 
 [02:10:19] Caller 3 (Melinda):  
-Hi. I've found this. I've found this show very very interesting. I had a question. I hear the scientific or supposedly scientific explanation of near-death experiences being, well, of course, this is what you would see-a tunnel and then light, because of the process of the brain dying and the cells dying from the outside in.
+Hi. I've found this. I've found this show very, very interesting. I had a question. I hear the scientific or supposedly scientific explanation of near-death experiences being, well, of course, this is what you would see-a tunnel and then light, because of the process of the brain dying and the cells dying from the outside in.
 
 [02:10:45] Brad Steiger:  
 Yes, right.

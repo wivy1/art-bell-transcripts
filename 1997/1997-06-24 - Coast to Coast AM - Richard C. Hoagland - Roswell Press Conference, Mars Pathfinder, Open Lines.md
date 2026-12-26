@@ -1493,7 +1493,7 @@ I'm in Houston.
 All right.
 
 [01:58:43] Caller 21 (Floyd):  
-I saw that ridiculous display, and you know, I today I became you know just very very concerned about something. I've been concerned about it for a while, but you know, it looks like our government is becoming more and more, for lack of a better word, I'm going to use the word oppressive. And yet we are the great leaders of freedom. We go out and try to solve everybody else's problems, and they're lying to the American public. Where is all this going to end?
+I saw that ridiculous display, and you know, I today I became you know just very, very concerned about something. I've been concerned about it for a while, but you know, it looks like our government is becoming more and more, for lack of a better word, I'm going to use the word oppressive. And yet we are the great leaders of freedom. We go out and try to solve everybody else's problems, and they're lying to the American public. Where is all this going to end?
 
 [01:59:25] Art Bell:  
 Well, it's hard to say. Where is it going to end? I don't know that it ever will. With our present government.

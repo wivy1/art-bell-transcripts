@@ -872,7 +872,7 @@ Or they can be the linchpin that pulls us together, and I do believe that if a s
 Would you suppose we'd be unifying because of the information or because of a perceived threat?
 
 [01:13:10] Michael Lindemann:  
-Well, I don't. I think the threat angle is going to be handled have to be handled very very carefully. If they simply told the bald faced truth about, for example, our military capability as against the aliens, we that would be you know that's that is a formula for disaster because our military capability is zero. Okay, we have no capability against them, and we've known that for 40 years, which is probably the biggest nightmare we've got, in terms of telling a good story.
+Well, I don't. I think the threat angle is going to be handled have to be handled very, very carefully. If they simply told the bald faced truth about, for example, our military capability as against the aliens, we that would be you know that's that is a formula for disaster because our military capability is zero. Okay, we have no capability against them, and we've known that for 40 years, which is probably the biggest nightmare we've got, in terms of telling a good story.
 
 But the question is, is there a military threat? And the answer may well be there isn't.
 

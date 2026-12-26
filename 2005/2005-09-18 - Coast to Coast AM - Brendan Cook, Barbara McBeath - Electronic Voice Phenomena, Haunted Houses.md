@@ -2213,7 +2213,7 @@ Fire away.
 First of all, what would you recommend for just like the home person who wants to try and catch anything in their house? Another thing is, I believe EVP seven from the Wiccan house. It sounded like the little boy said she didn't love me. And other than that, just thanks for the great show, Art, and thanks for discovering all this neat stuff with the EVPs, Brendan and Brenda.
 
 [02:22:13] Art Bell:  
-Yeah, you're very very welcome. Well, the first or the last rather was somewhat subjective. What about the first?
+Yeah, you're very, very welcome. Well, the first or the last rather was somewhat subjective. What about the first?
 
 [02:22:22] Brendan Cook:  
 Well, the first, you know, just a regular tape recorder would work fine. Even a lot of people, you know, have laptops. Just get a even a cheap microphone and hook it into your laptop. I mean, if you're using Windows, it has a free sound recorder built in. Mac has a free sound recorder built in.

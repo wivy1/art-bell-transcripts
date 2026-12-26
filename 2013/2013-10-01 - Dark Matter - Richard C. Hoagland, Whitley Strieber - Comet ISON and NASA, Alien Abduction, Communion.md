@@ -389,7 +389,7 @@ Let's go to four.
 Okay.
 
 [00:35:46] Richard C. Hoagland:  
-This is for people who don't look up in the sky anymore. I wanted to put up an image tonight of what a really really spectacular comet looks like. This is a photograph that was taken in the southern hemisphere, I think, in Australia in the summer, in the spring of 2011, when Comet McNaught flew by, and it was the orbit was such that you really couldn't see it from the northern hemisphere, but you had one heck of a view from the southern.
+This is for people who don't look up in the sky anymore. I wanted to put up an image tonight of what a really, really spectacular comet looks like. This is a photograph that was taken in the southern hemisphere, I think, in Australia in the summer, in the spring of 2011, when Comet McNaught flew by, and it was the orbit was such that you really couldn't see it from the northern hemisphere, but you had one heck of a view from the southern.
 
 [00:36:13] Art Bell:  
 God, that is absolutely gorgeous!

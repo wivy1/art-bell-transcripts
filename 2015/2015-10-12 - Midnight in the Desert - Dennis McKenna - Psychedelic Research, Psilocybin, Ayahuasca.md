@@ -680,7 +680,7 @@ Yeah, well, take a number. We'd all like to know.
 Yes.
 
 [01:13:20] Dennis McKenna:  
-Well, and the question is, how do you answer that question? You know, it's very very difficult. I mean, Terence was always trying to get the entities and whoever this logos that he could reliably contact on mushrooms to tell him something that he couldn't know that he couldn't possibly know any other way, and he would take that as proof of some kind that at least they're real, you know. This information is not coming from within him. Very hard. They're very tricky. These entities, you know they don't cough this up very easily, and I don't think he ever succeeded. You know, so it's you know it's complex, but you know, so it's sort of that the thing. It's sort of we fabricate our own reality, we fabricate our own hallucination, and we proceed to live there.
+Well, and the question is, how do you answer that question? You know, it's very, very difficult. I mean, Terence was always trying to get the entities and whoever this logos that he could reliably contact on mushrooms to tell him something that he couldn't know that he couldn't possibly know any other way, and he would take that as proof of some kind that at least they're real, you know. This information is not coming from within him. Very hard. They're very tricky. These entities, you know they don't cough this up very easily, and I don't think he ever succeeded. You know, so it's you know it's complex, but you know, so it's sort of that the thing. It's sort of we fabricate our own reality, we fabricate our own hallucination, and we proceed to live there.
 
 [01:14:15] Art Bell:  
 Yes, sir. Hold tight. We're at a break, and so I have to break. It's a good long one. We'll be right back.

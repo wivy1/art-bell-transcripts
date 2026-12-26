@@ -368,7 +368,7 @@ And the actions of the investigators after they find this apparent bullet hole a
 Not consistent with a professional at all, right?
 
 [00:32:29] Christopher Ruddy:  
-And it just raises the red flag and possibilities of cover-up come to mind and things like that. I think it is very very serious and there's a big problem here that they're not going to get around and there may have to be another autopsy. There wasn't a first one.
+And it just raises the red flag and possibilities of cover-up come to mind and things like that. I think it is very, very serious and there's a big problem here that they're not going to get around and there may have to be another autopsy. There wasn't a first one.
 
 [00:32:51] Art Bell:  
 Yeah. Well, a lot of people, some people after you were on last time, faxed me incredulous, saying, "Why would anybody bother to shoot somebody who was about to die in a plane crash?"
@@ -2123,7 +2123,7 @@ Uh-huh. Well, words have meaning.
 They certainly do. Words really have meaning, and I like what you said earlier. You said something about politics don't always affect what we do. Ultimately, I think that's true, and politics are getting out of.
 
 [02:37:26] Art Bell:  
-Well, what I said was that a hell of a lot of what's going on back in Washington right now is simply irrelevant to our lives. You know a lot of what they're arguing about and doing meaningless to us. Meaningless. On the other hand, when a story, thank you very much, like the one that we covered in the first hour with Chris Ruddy comes along, it demands attention. The funny part of it is that if you heard that first hour, I don't think there would be much attention at all, except for the way they have reacted. X-rays destroyed. X-rays missing. Lieutenant Colonel talks. Lieutenant Colonel gets put under virtual house arrest. Another Lieutenant Colonel gets so angry at what has happened that he joins the first lieutenant colonel in telling this story. You know that is a potential, or to me it's an indication of the kind of stonewalling that is to hide something very potentially serious, potentially even a capital crime. Now it may not be that, but their reaction is certainly very very suspicious, isn't it? First time caller line, you're on the air. Hello.
+Well, what I said was that a hell of a lot of what's going on back in Washington right now is simply irrelevant to our lives. You know a lot of what they're arguing about and doing meaningless to us. Meaningless. On the other hand, when a story, thank you very much, like the one that we covered in the first hour with Chris Ruddy comes along, it demands attention. The funny part of it is that if you heard that first hour, I don't think there would be much attention at all, except for the way they have reacted. X-rays destroyed. X-rays missing. Lieutenant Colonel talks. Lieutenant Colonel gets put under virtual house arrest. Another Lieutenant Colonel gets so angry at what has happened that he joins the first lieutenant colonel in telling this story. You know that is a potential, or to me it's an indication of the kind of stonewalling that is to hide something very potentially serious, potentially even a capital crime. Now it may not be that, but their reaction is certainly very, very suspicious, isn't it? First time caller line, you're on the air. Hello.
 
 [02:38:48] Caller 8 (Janina):  
 Hi, Art, this is Janina in Chicago.

@@ -100,7 +100,7 @@ Yeah.
 It's been used in interrogation and given in doses high enough that people are in sort of an oblivious, la la land state, and they're much more inclined to answer questions truthfully than they would have been if they had full control of their faculties and were resisting answering truthfully.
 
 [00:10:39] Art Bell:  
-So our government agencies would never use anything like that, would they? That's all you get anymore. That's all you get anymore is laughs when you're especially. All right. Well, look, nobody talks about it. I've talked to many, many, many, many men. Dannion Brinkley was here two days ago, yesterday actually. Thank you. And he's a big NDE type. I've talked to many many people who have had NDEs. White light relatives. Come on, there goes power again. Oh boy, this could be an interesting night. Anyway, the normal white light folks, but there is another side to it that just doesn't-it simply doesn't get talked about, and I easily understand why.
+So our government agencies would never use anything like that, would they? That's all you get anymore. That's all you get anymore is laughs when you're especially. All right. Well, look, nobody talks about it. I've talked to many, many, many, many men. Dannion Brinkley was here two days ago, yesterday actually. Thank you. And he's a big NDE type. I've talked to many, many people who have had NDEs. White light relatives. Come on, there goes power again. Oh boy, this could be an interesting night. Anyway, the normal white light folks, but there is another side to it that just doesn't-it simply doesn't get talked about, and I easily understand why.
 
 [00:11:29] Tricia McGill:  
 Yeah.

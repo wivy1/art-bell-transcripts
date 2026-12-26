@@ -1798,7 +1798,7 @@ Wait, let me explain here. Okay, give me my chance.
 Okay.
 
 [01:19:43] John Draper:  
-All right. The second time, 1976 it was, I got visited by a very very persistent individual down in the Los Angeles area, who just begged to come up and have me help him with his blue box. To get this guy off my back, I consented to having him come and visit me, provided that he would never bring the blue box in my presence or or keep it taken into my house for any reason. I agreed to meet him at at a at a place in a place far away from where I was.
+All right. The second time, 1976 it was, I got visited by a very, very persistent individual down in the Los Angeles area, who just begged to come up and have me help him with his blue box. To get this guy off my back, I consented to having him come and visit me, provided that he would never bring the blue box in my presence or or keep it taken into my house for any reason. I agreed to meet him at at a at a place in a place far away from where I was.
 
 [01:20:21] Art Bell:  
 You were just going to talk to him.

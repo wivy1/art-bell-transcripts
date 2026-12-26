@@ -209,7 +209,7 @@ It is.
 Seeing you depart this program after so many very successful years. I think if all could be said and measured, you probably deserve the Nobel Prize for having done what you've done over recent years.
 
 [00:35:42] Art Bell:  
-Oh, that's very very kind of you.
+Oh, that's very, very kind of you.
 
 [00:35:44] Peter Davenport:  
 We're all going to miss you up here in Seattle. I'm at a party with a bunch of UFO folks, fittingly, and we're all talking about the program and the fascinating guests you've had on and how generous you have been with the UFO community.

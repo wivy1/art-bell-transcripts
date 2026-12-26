@@ -1729,7 +1729,7 @@ Now you talked earlier about the chemical magnetite, which you felt was in the b
 Yes.
 
 [01:38:46] Neil Slade:  
-Yes. Okay. There's. We also know that the brain is 80 or 90% water. Okay. Very high water content in the brain. Right. In the brain, we know that the brain there's electrical and chemical activity within the brain. Now, one explanation that that may be responsible for the ability to cause effects in external objects outside of the brain is that these objects respond in the same way that the two strings in sympathetic vibration respond to each other. See, if you're talking about sitting in front of a computer, which is an electrical device, and you're talking about microcircuits and very very low voltage.
+Yes. Okay. There's. We also know that the brain is 80 or 90% water. Okay. Very high water content in the brain. Right. In the brain, we know that the brain there's electrical and chemical activity within the brain. Now, one explanation that that may be responsible for the ability to cause effects in external objects outside of the brain is that these objects respond in the same way that the two strings in sympathetic vibration respond to each other. See, if you're talking about sitting in front of a computer, which is an electrical device, and you're talking about microcircuits and very, very low voltage.
 
 [01:39:44] Art Bell:  
 That's correct. It's like affecting a cloud.

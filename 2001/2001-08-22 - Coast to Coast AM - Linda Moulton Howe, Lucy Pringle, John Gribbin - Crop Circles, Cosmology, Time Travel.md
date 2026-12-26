@@ -73,7 +73,7 @@ Lucy, Andreas emphasized that this is an undulating field. He was shocked to fin
 Excuse me, our photograph is a higher resolution than CNN had, but what they did do is their video showed the depth of the circles because they flew in, you know, at a lower angle, and these circles are rather deep, aren't they?
 
 [00:14:29] Lucy Pringle:  
-Well, the height of the crop is really at its greatest height that is going to be this summer because it is very very ripe. It won't grow any longer, won't grow any further or longer. I would say it's no more than about a meter, just over a meter. So that really gives you the depth, so to speak. But one woman who was very bright, She said she was on the perimeter, and she'd seen my photograph. And she said, right, there are thirteen circles to every arm, thirteen large circles to every arm. And she said, I'm going to go on the spiral and count around. Well, as she did so, she sort of disappeared from sight. And I thought, Good Lord, where on earth has she gone? Eventually, she sort of jumped up and down in the distance, and she shouted, I am in the centre. So off we went and joined her in the centre. But I mean, I've never experienced anything like that. It is the enormity and the obvious complexity and huge precision is something that we've never seen before. And what is so absolutely fascinating is the worldwide interest.
+Well, the height of the crop is really at its greatest height that is going to be this summer because it is very, very ripe. It won't grow any longer, won't grow any further or longer. I would say it's no more than about a meter, just over a meter. So that really gives you the depth, so to speak. But one woman who was very bright, She said she was on the perimeter, and she'd seen my photograph. And she said, right, there are thirteen circles to every arm, thirteen large circles to every arm. And she said, I'm going to go on the spiral and count around. Well, as she did so, she sort of disappeared from sight. And I thought, Good Lord, where on earth has she gone? Eventually, she sort of jumped up and down in the distance, and she shouted, I am in the centre. So off we went and joined her in the centre. But I mean, I've never experienced anything like that. It is the enormity and the obvious complexity and huge precision is something that we've never seen before. And what is so absolutely fascinating is the worldwide interest.
 
 [00:15:48] Art Bell:  
 Well, that may be because CNN, for example, was quoting this as the largest crop circle in the world history. Do the two of you agree with that?
@@ -411,7 +411,7 @@ Well, the short answer is yes, and there's nothing in the laws of physics as we 
 Really.
 
 [00:58:08] John Gribbin:  
-The long answer is that it will be very very difficult and involve manipulating huge amounts of mass. I mean, much more than the mass of our sun, for example. But it's one of the most exciting discoveries to theoretical physicists of the past 20 years or so is that there is nothing which prevents time travel according to the equations of physics as we understand them.
+The long answer is that it will be very, very difficult and involve manipulating huge amounts of mass. I mean, much more than the mass of our sun, for example. But it's one of the most exciting discoveries to theoretical physicists of the past 20 years or so is that there is nothing which prevents time travel according to the equations of physics as we understand them.
 
 [00:58:29] Art Bell:  
 Nothing that prevents time travel.
@@ -561,7 +561,7 @@ No, I mean, this is something that people- there's a guy called David Deutsch at
 A quantum computer.
 
 [01:18:30] John Gribbin:  
-A quantum computer which would you build one processor in effect, and you get a vast number. I mean, in principle, an infinite number of processors because the computers in all the parallel universes would be working on the same problem that you set your computer. So they'd solve it very very quickly, and you'd get the answer. And this is, I assure you, this is being taken seriously by people who understand the mathematics and the quantum physics much better than I do.
+A quantum computer which would you build one processor in effect, and you get a vast number. I mean, in principle, an infinite number of processors because the computers in all the parallel universes would be working on the same problem that you set your computer. So they'd solve it very, very quickly, and you'd get the answer. And this is, I assure you, this is being taken seriously by people who understand the mathematics and the quantum physics much better than I do.
 
 [01:18:57] Art Bell:  
 How much farther do you suppose our technological ability will have to go to begin experimenting with something like a quantum computer?
@@ -603,7 +603,7 @@ Yeah, well, you might land in one where our form of life is impossible, and so y
 Oh my! So, if somebody were to develop such an ability to transfer, how would we ever know if it worked?
 
 [01:24:46] John Gribbin:  
-Well, that's a very very big question. You only know if it works if you get something back. I mean, if somebody, you know, it's like H.G. Wells. I mean, H.G. Wells' story, The Time Machine, the character in there builds what he says is a time machine, and the story is told from the point of view of his guests. Although obviously his first person story is there, and at the end of the story he just disappears. Now you know the story is telling us that he's built a time machine and he's disappeared into the distant future, but we don't know. You know, people disappear. We don't know where they've gone. You've got to come back. That's the key to the whole thing.
+Well, that's a very, very big question. You only know if it works if you get something back. I mean, if somebody, you know, it's like H.G. Wells. I mean, H.G. Wells' story, The Time Machine, the character in there builds what he says is a time machine, and the story is told from the point of view of his guests. Although obviously his first person story is there, and at the end of the story he just disappears. Now you know the story is telling us that he's built a time machine and he's disappeared into the distant future, but we don't know. You know, people disappear. We don't know where they've gone. You've got to come back. That's the key to the whole thing.
 
 [01:25:25] Art Bell:  
 All right, Professor. Top of the hour. I know we've only got you for thirty more minutes. You've got a big day tomorrow, so stay right where you are. We'll be right back. I'm Art Bell.

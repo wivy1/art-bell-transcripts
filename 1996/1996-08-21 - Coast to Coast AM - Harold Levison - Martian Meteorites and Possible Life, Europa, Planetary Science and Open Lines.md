@@ -391,7 +391,7 @@ The seas on the Moon, the dark areas, don't have a lot of craters on them. That 
 Okay.
 
 [00:29:10] Harold Levison:  
-The Earth has very very very few craters, a handful. If you look at Mars, there's quite a few craters, indicating that the surface of Mars actually probably dates back a very long time, probably billions of years. So it's much easier to hide things on the Earth than it will be on Mars.
+The Earth has very, very, very few craters, a handful. If you look at Mars, there's quite a few craters, indicating that the surface of Mars actually probably dates back a very long time, probably billions of years. So it's much easier to hide things on the Earth than it will be on Mars.
 
 [00:29:28] Art Bell:  
 Do we know anything about how long it might take for microbial life to become early primitive life? I don't know, poliw something that would crawl from the oceans that were once there.

@@ -1145,7 +1145,7 @@ I think that there's going to be. It appears as though there's activity with the
 Yes.
 
 [01:38:38] Sean David Morton:  
-There's this like a solar perturbation that then amplifies it and causes this heat wave along with very very dangerous UV levels. UV levels of up to like nine and ten.
+There's this like a solar perturbation that then amplifies it and causes this heat wave along with very, very dangerous UV levels. UV levels of up to like nine and ten.
 
 [01:38:52] Art Bell:  
 All kinds of radiation, of course.
@@ -1289,7 +1289,7 @@ Okay.
 Wen Smith.
 
 [01:53:02] Sean David Morton:  
-Yes, Wen Smith. He came down. I we went to lunch actually at the Bottle Inn right over here. So, a very very nice man. Okay, let's get into political stuff.
+Yes, Wen Smith. He came down. I we went to lunch actually at the Bottle Inn right over here. So, a very, very nice man. Okay, let's get into political stuff.
 
 [01:53:12] Art Bell:  
 Yeah, political stuff.

@@ -1205,7 +1205,7 @@ Yes.
 You have.
 
 [01:43:10] Caller 8 (Carolyn):  
-Yes, the triangles are very very clear and specific. The squares are very very clear. The circles are very clear for about a month, and then they start fading away. I know.
+Yes, the triangles are very, very clear and specific. The squares are very, very clear. The circles are very clear for about a month, and then they start fading away. I know.
 
 [01:43:20] Art Bell:  
 I think I've got the picture. What I'm asking is, don't send me originals, but could you send some photographs?

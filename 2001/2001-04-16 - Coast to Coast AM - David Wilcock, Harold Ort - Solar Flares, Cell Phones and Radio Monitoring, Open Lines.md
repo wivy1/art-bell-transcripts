@@ -1775,7 +1775,7 @@ And just declare CB given back to the hams.
 You know, could you imagine that? So that would be like taking what is it here Z100 in New York that FM frequency and giving it to someone, it just there are so many how many millions and millions of sets out there that would be like throwing in the towel. I mean, talk about chaos.
 
 [01:44:28] Art Bell:  
-But you know, for example, I have and much to the chagrin of a recent group that I met with, I have in my RV I have a ham rig and I have a CB rig. To me, on the road, especially when you're a large profile vehicle, CB is really really important.
+But you know, for example, I have and much to the chagrin of a recent group that I met with, I have in my RV I have a ham rig and I have a CB rig. To me, on the road, especially when you're a large profile vehicle, CB is really, really important.
 
 [01:44:48] Harold Ort:  
 Sure is.

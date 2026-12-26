@@ -335,7 +335,7 @@ Albuquerque, New Mexico.
 Okay, go ahead.
 
 [00:37:36] Caller 3:  
-Last night, about eight twenty-five, I was out looking at Hale-Bopp when I noticed a like a star coming from the direction of it, heading southeast, and it was moving at a tremendous amount of speed. At first, I thought it was a satellite, but I got my wife. We both started looking at it, and it was moving so fast. By the time it got to us, it was straight above us, and then it started pulsating. It was putting out a very very bright light, and we watched it till it went over the horizon. Huh? It moved so fast that I never seen nothing as fast as that.
+Last night, about eight twenty-five, I was out looking at Hale-Bopp when I noticed a like a star coming from the direction of it, heading southeast, and it was moving at a tremendous amount of speed. At first, I thought it was a satellite, but I got my wife. We both started looking at it, and it was moving so fast. By the time it got to us, it was straight above us, and then it started pulsating. It was putting out a very, very bright light, and we watched it till it went over the horizon. Huh? It moved so fast that I never seen nothing as fast as that.
 
 [00:38:23] Peter Davenport:  
 If I might comment on that, Art, I'm pleased by the caller's report. We have taken many reports here on the hotline in Seattle, very similar to his. Objects streaking at very fast speeds going from horizon to horizon? I would again cite this case over Reno reported last Friday to us. It's one of just many. We hope to have them on the website sometime soon, so people may see with their own eyes what's being reported to us.
@@ -1280,7 +1280,7 @@ There's a number of reasons for that, Art.
 Yeah. Okay.
 
 [01:36:11] Edward A. Dames:  
-And all national security, of course. But for instance, let me give you a minimum reason. One reason would be that we - there would have to be detailed information about what we are responding to if in fact we're responding to a real threat, and that detailed information would represent what we know about a potential threat country, an enemy, a potential enemy, and that might be very very classified information and that simply would not be given away.
+And all national security, of course. But for instance, let me give you a minimum reason. One reason would be that we - there would have to be detailed information about what we are responding to if in fact we're responding to a real threat, and that detailed information would represent what we know about a potential threat country, an enemy, a potential enemy, and that might be very, very classified information and that simply would not be given away.
 
 [01:36:41] Art Bell:  
 Mm-hmm.

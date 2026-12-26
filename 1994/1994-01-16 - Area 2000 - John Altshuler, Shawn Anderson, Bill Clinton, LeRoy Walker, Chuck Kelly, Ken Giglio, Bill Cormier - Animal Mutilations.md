@@ -78,7 +78,7 @@ I can tell you is that there are a number of findings that are very unusual. The
 No, I don't blame you.
 
 [00:09:23] John Altshuler:  
-And I can assure you that there are a number of findings that are really pretty unusual. Pretty bizarre. And if we look at the findings that have occurred in these animals that have been found, there are a number of them that are very very difficult to explain in terms of what we as people, enormously capable as we are, in fact most are capable of doing. They're relatively well-known material that simply would defy human capability.
+And I can assure you that there are a number of findings that are really pretty unusual. Pretty bizarre. And if we look at the findings that have occurred in these animals that have been found, there are a number of them that are very, very difficult to explain in terms of what we as people, enormously capable as we are, in fact most are capable of doing. They're relatively well-known material that simply would defy human capability.
 
 And the examples, or a number of them, would include, would include one that these animals are found in a relatively trackless area. They're found out and found dead, you know, anywhere from a hundred feet to several hundred yards, or even miles, from the nearest road, the nearest farmhouse, ranch home, and the animals are found without any track, vehicular tracks or human tracks of any kind. Even though the ground may be wet, difficult to understand how that happens, but it does.
 

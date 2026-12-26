@@ -538,7 +538,7 @@ According to Cayce, they were built to align with the stars and to point to spec
 I do.
 
 [00:37:44] Gregory Little:  
-Yes, you watch. I see you watch very very carefully.
+Yes, you watch. I see you watch very, very carefully.
 
 [00:37:47] Art Bell:  
 Yes, Graham is going to be on.

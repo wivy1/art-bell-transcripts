@@ -2065,7 +2065,7 @@ Any idea what's going to precipitate this shift in consciousness?
 Just that I think things are becoming more transparent. For example, the Mayan calendar, which says it's the end in 2012. I think it's the end of deceit and treachery and lies and greed and all of these things. I think are coming to an end because it's becoming more apparent.
 
 [01:34:49] Art Bell:  
-You're a very very optimistic lady, aren't you?
+You're a very, very optimistic lady, aren't you?
 
 [01:34:52] Caller 35 (Susan):  
 Oh, absolutely. And even the fellow that said he was optimistic and he was negative about the money, you have to realize that the shift that's going on. People are becoming more conscious of their money, conscious of what they're spending. I also see us putting eventually putting filling our gas tanks with water with our water hose. I mean, a lot of this, the trains, all of this positive is coming because of our lack right now.

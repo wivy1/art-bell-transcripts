@@ -363,7 +363,7 @@ Anyway, I thought that was kind of an interesting coincidence the speed of light
 Hey, it's worthy of consideration.
 
 [00:23:23] Caller 4 (Mark):  
-Well, I just you know I've enjoyed your show for many many months, and I've told a lot of people about you, and we sure enjoy it, and that you're very open-minded and give us a lot of encouragement to think and go places that we haven't gone before. So
+Well, I just you know I've enjoyed your show for many, many months, and I've told a lot of people about you, and we sure enjoy it, and that you're very open-minded and give us a lot of encouragement to think and go places that we haven't gone before. So
 
 [00:23:37] Art Bell:  
 That's what keeps up because certainly suits me. Thank you. Yes, I going places we have not gone before. Society certainly is taking us in those directions, isn't it? Cloning. All of a sudden, cloning. I mean, out of nowhere, cloning. The stuff of science fiction novels only. Scientists squarely stating, of course. Well, it'll we're years and years away from that. You can talk about cloning if you want, but years and years away. Whoa, surprise! Now they've cloned monkeys. West of the Rockies, you're on the air. Hi.
@@ -3670,7 +3670,7 @@ Hi, Art.
 Hello.
 
 [02:36:57] Caller 54:  
-Good morning. I've got a Karen Lee Bixman newsletter if you want to get her on your show. She's actually usually very informative, very very well versed and studied most of her subjects. I was surprised to see your name in her.
+Good morning. I've got a Karen Lee Bixman newsletter if you want to get her on your show. She's actually usually very informative, very, very well versed and studied most of her subjects. I was surprised to see your name in her.
 
 [02:37:12] Art Bell:  
 So I am in there, huh?
@@ -3877,7 +3877,7 @@ Mm-hmm. I have a pair of 16 by 70 Fujinons, and you can get the whole comet and 
 Right. Very impressive.
 
 [02:42:38] Caller 57 (Steve):  
-It's really really nice. Say, I just wanted to let you know that I'm still working with Richard Hoagland.
+It's really, really nice. Say, I just wanted to let you know that I'm still working with Richard Hoagland.
 
 [02:42:43] Art Bell:  
 I imagine that,

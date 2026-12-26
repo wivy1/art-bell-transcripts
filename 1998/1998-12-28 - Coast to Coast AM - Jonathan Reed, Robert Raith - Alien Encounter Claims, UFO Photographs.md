@@ -712,7 +712,7 @@ Well, in this, you see everything.
 Right.
 
 [00:42:38] Jonathan Reed:  
-At that point, I, within the next few days, Gary and I decided we needed some help, and we set out to get people who could help us and that we could trust. Gary was a very very dear friend. 18 years I have known this person. I could trust him, and he and I set out to find some people to help us. During this process, again, we took him out of the freezer—Freddy, not Gary—and laid him down in the garage and did a much closer examination, which in the book we call a closer look, where I reviewed and took photographs of every part of this being as much as I could.
+At that point, I, within the next few days, Gary and I decided we needed some help, and we set out to get people who could help us and that we could trust. Gary was a very, very dear friend. 18 years I have known this person. I could trust him, and he and I set out to find some people to help us. During this process, again, we took him out of the freezer—Freddy, not Gary—and laid him down in the garage and did a much closer examination, which in the book we call a closer look, where I reviewed and took photographs of every part of this being as much as I could.
 
 [00:43:26] Robert Raith:  
 There was a professor that was supposed to be there.
@@ -724,7 +724,7 @@ Yes,
 But he was scared off. I mean, he was fascinated. He wanted to be involved with it. He didn't know exactly what it was all about, but he knew Jonathan. He was friends with Jonathan, and when the day came for him to show up, he called and just said, "I can't be there."
 
 [00:43:51] Jonathan Reed:  
-Basically, backed out without any reason, which is something that has happened many many times, including with a publisher currently. But I back to the story where we were. This the pictures that you now have, Art, are of the examination that Gary and I performed the close up topical examination. During that, I opened the eyes. I took close-up pictures of the eye, the eyelid, the mouth, as close as I could get in the mouth. I didn't have the kind of equipment necessary to do a fabulous interior capture.
+Basically, backed out without any reason, which is something that has happened many, many times, including with a publisher currently. But I back to the story where we were. This the pictures that you now have, Art, are of the examination that Gary and I performed the close up topical examination. During that, I opened the eyes. I took close-up pictures of the eye, the eyelid, the mouth, as close as I could get in the mouth. I didn't have the kind of equipment necessary to do a fabulous interior capture.
 
 [00:44:39] Art Bell:  
 I recall you saying that you actually had to kind of prop the 35-millimeter camera up to be able to take these.

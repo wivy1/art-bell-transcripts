@@ -1039,7 +1039,7 @@ I've heard it. Yeah, I kind of years ago I used to tell the kids, well, maybe th
 You know, really?
 
 [01:16:50] Ky Michaelson:  
-Yeah, it's a very very rare rocket.
+Yeah, it's a very, very rare rocket.
 
 [01:16:55] Art Bell:  
 You've been involved in a lot of movies, haven't you?

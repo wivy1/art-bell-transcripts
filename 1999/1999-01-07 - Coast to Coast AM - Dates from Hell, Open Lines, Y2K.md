@@ -721,7 +721,7 @@ And the first time I called was Speaking Wind, and I'm so sorry to hear about hi
 Speaking Wind has passed on.
 
 [00:46:54] Caller 9 (Lynn):  
-I know. I'm very very sorry to hear that. I was real disturbed by that. I was listening yesterday, and Michael Theroux was that his name?
+I know. I'm very, very sorry to hear that. I was real disturbed by that. I was listening yesterday, and Michael Theroux was that his name?
 
 [00:47:06] Art Bell:  
 Yes.

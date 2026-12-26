@@ -419,7 +419,7 @@ Well, that particular experience. The only part about that one- and that one is 
 
 But I, you know, can go back and there is a hybrid being that I call the Doctor that I have a picture of in the book that I've seen several times. He told me he had been visiting me since I- since 1965, which was when I was about five or six years old. I was born in 1960.
 
-And the crafts, you know, the ones that I see him in are usually very very large. You know, some people will call these motherships. I refer to them in the book sometimes as three-story malls, which is probably why I hate going to the mall and- but they're, they're- again, this particular craft is large. There's usually a hospital or clinic-type part- portion to the craft. Very wide hallways, curved walls. Sometimes there's slopes, sloping walkways within the craft. And in the hospital-like areas, there are clinical hospital rooms. They're usually fairly bare. There's a maybe a bed or a glass box. Very-
+And the crafts, you know, the ones that I see him in are usually very, very large. You know, some people will call these motherships. I refer to them in the book sometimes as three-story malls, which is probably why I hate going to the mall and- but they're, they're- again, this particular craft is large. There's usually a hospital or clinic-type part- portion to the craft. Very wide hallways, curved walls. Sometimes there's slopes, sloping walkways within the craft. And in the hospital-like areas, there are clinical hospital rooms. They're usually fairly bare. There's a maybe a bed or a glass box. Very-
 
 [00:38:50] Art Bell:  
 Similar to the descriptions given by other abductees.
@@ -446,7 +446,7 @@ And so I went to another room and there was a woman, a human woman, lying in a b
 Wow.
 
 [00:40:27] Katharina Wilson:  
-And I always called him the golden-eyed boy, seemed to have a neurological problem and was very very sick. And of course, I decided, well, he has golden eyes. He can't be my child.
+And I always called him the golden-eyed boy, seemed to have a neurological problem and was very, very sick. And of course, I decided, well, he has golden eyes. He can't be my child.
 
 That was before I really knew what I know about abductions today. And that is that there seems to be a hybridization type program going on where they're mixing. They appear to be mixing different races, you know, together. So while the- some of the children seem human, others are totally alien, and others are in between, where they have human and alien characteristics.
 
@@ -925,7 +925,7 @@ Yeah, I would say increasing numbers and leave it at that because I'm really... 
 What makes you think, Katharina, that we are not being, in effect, slowly - it's a hor- horrible scenario - but we are not being slowly replaced as as the gray replaced or joined the life force of the five-year-old boy you talked about?
 
 [01:16:45] Katharina Wilson:  
-Well, the you know when we talk about the existence of a soul, God, you know, can create many many different types of beings, not just human beings. I think that the mixing is probably you know perhaps there are alien souls incarnating on the planet, you know, into this Earth plane, if you will, and I don't see anything wrong with that.
+Well, the you know when we talk about the existence of a soul, God, you know, can create many, many different types of beings, not just human beings. I think that the mixing is probably you know perhaps there are alien souls incarnating on the planet, you know, into this Earth plane, if you will, and I don't see anything wrong with that.
 
 I mean, who's to say that I'm not an alien soul? You know, who's to say that I don't really belong here because of where my soul originated? You know, nobody can really, you know, that's not fair.
 

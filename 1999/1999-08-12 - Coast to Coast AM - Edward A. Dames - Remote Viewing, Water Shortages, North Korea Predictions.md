@@ -812,7 +812,7 @@ And we have other accurate areas, and I don't emphasize them on your show, but t
 Medical issues.
 
 [01:08:39] Edward A. Dames:  
-Yes, we're very very good and very very accurate at dealing with medical diagnoses, treatments, and cures. And I have not emphasized that on your show because if we do, I am inundated with thousands of emails asking for help, and I don't know what to do except wring my hands because I can't help that many people, specifically. Having said that, however, there are generic diseases and maladies that do have generic cures, and in those cases we could help a lot of people.
+Yes, we're very very good and very, very accurate at dealing with medical diagnoses, treatments, and cures. And I have not emphasized that on your show because if we do, I am inundated with thousands of emails asking for help, and I don't know what to do except wring my hands because I can't help that many people, specifically. Having said that, however, there are generic diseases and maladies that do have generic cures, and in those cases we could help a lot of people.
 
 [01:09:13] Art Bell:  
 I don't recall. I do believe that we discussed it last time, and I think you said you might take a look at it. But there's a big big controversy going on right now about jet contrails, and there are quite a number of people who believe that these jet contrails contain something other than the normal water vapor created by a jet, you know, passing rapidly through the air. Now, I know you're aware of this, and I think that we talked about the possibility of your looking at this. Did you?

@@ -1297,7 +1297,7 @@ Hi, John.
 Hey. Question for Ed Dames. This is where I see all this going with this Y2K thing and our money more or less going out the window. See if you agree with this or not. The computers may be going down and money going out the window. You see this as giving this so-called New World Order a an opportunity to more or less take control?
 
 [01:31:06] Art Bell:  
-Yeah, that's a really really good question. And let's take it a piece at a time. First of all, Ed, I've been interviewing substantial people in the know about the Y2K thing, and it's very very serious. No matter it seems who you listen to. Do you have any remote viewing information that says anything at all about this computer gigantic computer crash coming?
+Yeah, that's a really, really good question. And let's take it a piece at a time. First of all, Ed, I've been interviewing substantial people in the know about the Y2K thing, and it's very very serious. No matter it seems who you listen to. Do you have any remote viewing information that says anything at all about this computer gigantic computer crash coming?
 
 [01:31:32] Ed Dames:  
 No, we don't, and I think in-house generally agreed that we're not going to make it to Y2K. That Y2K will be preempted by other events, overcome by them.

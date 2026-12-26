@@ -776,7 +776,7 @@ For about two weeks.
 Two weeks, two weeks of digging, and then suddenly they find something and you're gone. Anything else to this? As in what you think they might have been hunting for?
 
 [00:35:49] Caller 5:  
-Well, what I found out from there later on from listening to radio transmissions, which was how I found out that they had teams of diggers up there, is what what the guys were scanning for was apparently something they lost. I couldn't completely understand, but something they they had they had it one time and then they lost. They're really really vague when they talk to each other about things.
+Well, what I found out from there later on from listening to radio transmissions, which was how I found out that they had teams of diggers up there, is what what the guys were scanning for was apparently something they lost. I couldn't completely understand, but something they they had they had it one time and then they lost. They're really, really vague when they talk to each other about things.
 
 [00:36:12] Art Bell:  
 So you don't know, but something they had, something

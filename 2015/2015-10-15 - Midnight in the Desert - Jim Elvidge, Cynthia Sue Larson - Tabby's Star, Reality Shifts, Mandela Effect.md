@@ -280,7 +280,7 @@ Well, now that brings up another topic. I don't think so either, Jim. However, i
 Oh yeah, and I actually I'm with you there, Art. Definitely. I you know I've read a lot of things about you know bending of space and then having your rocket you know follow the bend of space so that you kind of cheat relativity and actually get from point A to point B faster than the speed of light would otherwise allow you to do. Other things, you know, remote entanglement, where you could actually, you know, communicate with something remotely, you know, if those particles were originally entangled. I mean, who knows what technologies are out there 50 years ahead of us? We can barely understand that, let alone thousands of years ahead, which a you know a level two civilization obviously would be at least.
 
 [00:31:12] Art Bell:  
-Well, I'm old. I'm seventy, so I can remember the very very early days of radio. I remember the first television in the house, and I'm still alive. So a hell of a lot has happened. I am now holding in my hand an iPhone 6, and it has technology that was probably I don't know maybe a hundred times a thousand times, or even greater than that, greater than what the astronauts had when we went to the moon.
+Well, I'm old. I'm seventy, so I can remember the very, very early days of radio. I remember the first television in the house, and I'm still alive. So a hell of a lot has happened. I am now holding in my hand an iPhone 6, and it has technology that was probably I don't know maybe a hundred times a thousand times, or even greater than that, greater than what the astronauts had when we went to the moon.
 
 [00:31:45] Jim Elvidge:  
 Yep, absolutely.
@@ -439,7 +439,7 @@ In the you know in the story. What do you think had them go for the Dyson sphere
 I think because of the depth of the dip in luminosity. Nothing, a planet can't exist, and there's no known astronomical structure that's that big and that opaque that could cause that. So, what's left? Man-made.
 
 [00:46:19] Art Bell:  
-Everybody has experienced less sunlight. I think most of us have been through a sun eclipse, which is really weird. You know, the sun starts going away and going away and going away, and the air starts to look thin. It's really really weird.
+Everybody has experienced less sunlight. I think most of us have been through a sun eclipse, which is really weird. You know, the sun starts going away and going away and going away, and the air starts to look thin. It's really, really weird.
 
 [00:46:34] Jim Elvidge:  
 It is. It's very weird. One of the things I thought was interesting about this, when I first saw it, I thought, okay, it's possible that there could be something that moved in front of the telescope, but far closer to the telescope than the actual star was, and so it transited the star, but it was much, much smaller.

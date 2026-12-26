@@ -1205,7 +1205,7 @@ Okay. Well, I interviewed his people, and I don't know why, but they asked for a
 Huh.
 
 [01:08:51] Kathleen A. Keating:  
-And a couple of weeks later, it was really early in the morning, and my dog had to go out, and nobody else in the house was up, so I got the duty to do that. So I got up, took her out, and I was in my pajamas and opened the back door and let her out to go down. And she's quite a guard dog and very very feisty and barks a lot and doesn't tolerate anybody messing around her house. And there was this guy standing in the backyard in an Armani suit, charcoal Armani suit, and a turtleneck with his long hair pulled back, a very good looking guy. And I was like startled because there I was in my pajamas. It was embarrassing, you know. But the dog couldn't bark, and it was disturbing to me because it wouldn't take anything for her to cross the lawn and-
+And a couple of weeks later, it was really early in the morning, and my dog had to go out, and nobody else in the house was up, so I got the duty to do that. So I got up, took her out, and I was in my pajamas and opened the back door and let her out to go down. And she's quite a guard dog and very, very feisty and barks a lot and doesn't tolerate anybody messing around her house. And there was this guy standing in the backyard in an Armani suit, charcoal Armani suit, and a turtleneck with his long hair pulled back, a very good looking guy. And I was like startled because there I was in my pajamas. It was embarrassing, you know. But the dog couldn't bark, and it was disturbing to me because it wouldn't take anything for her to cross the lawn and-
 
 [01:09:44] Art Bell:  
 Could he easily have walked into your backyard? Do you have an open backyard?

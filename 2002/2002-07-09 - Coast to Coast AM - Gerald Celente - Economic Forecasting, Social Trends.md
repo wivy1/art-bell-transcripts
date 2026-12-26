@@ -1659,7 +1659,7 @@ And that we're not funded by anyone. We sell. I'm a publisher of you know I have
 Well, do corporations do you know? Do they read that journal? I mean,
 
 [02:13:16] Gerald Celente:  
-Oh, sure. Yeah, they subscribe to the journal. Many many people do that. You know, it's quite extensive group of people that are.
+Oh, sure. Yeah, they subscribe to the journal. Many, many people do that. You know, it's quite extensive group of people that are.
 
 [02:13:24] Art Bell:  
 All right, now West of the Rockies, you're on the air with Gerald Celente. Good morning.

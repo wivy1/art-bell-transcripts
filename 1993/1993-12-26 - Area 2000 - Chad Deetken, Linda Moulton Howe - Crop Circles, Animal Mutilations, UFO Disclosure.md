@@ -139,7 +139,7 @@ I'm currently in Seattle, enjoying Christmas with my relatives.
 Well, we've got a better connection than we did at that phone booth in England. Chad, I guess I'd like to begin with your career. How and why you got into all this? What in the world led you into this kind of research, Chad?
 
 [00:27:31] Chad Deetken:  
-Oh, Art. I've been interested in UFOs in the past, but not more than most ordinary citizens. Until 1990, when I saw a TV show, Unsolved Mysteries. It was on crop circles. It was quite a good show, and that was the first time I'd ever been exposed to the crop circle phenomenon. And it once I heard about the facts of this strange phenomenon, I realized immediately that there was something very very odd going on that we cannot explain in any way in traditional terms. Our science and technology was not able to explain what was going on here. And this was-it seemed to me that it was like a door that was opening to possibly another dimension.
+Oh, Art. I've been interested in UFOs in the past, but not more than most ordinary citizens. Until 1990, when I saw a TV show, Unsolved Mysteries. It was on crop circles. It was quite a good show, and that was the first time I'd ever been exposed to the crop circle phenomenon. And it once I heard about the facts of this strange phenomenon, I realized immediately that there was something very, very odd going on that we cannot explain in any way in traditional terms. Our science and technology was not able to explain what was going on here. And this was-it seemed to me that it was like a door that was opening to possibly another dimension.
 
 [00:28:19] Art Bell:  
 When, Chad, did the whole crop circle phenomenon begin? I mean, has it been going on forever? Is it just something that we noticed suddenly and you know have been going on for some time. Do you think, or did it have a definitive beginning?
@@ -479,7 +479,7 @@ Largest one to date.
 Oh boy, oh boy. Then you share really the same frustration that the people trying to research this UFO phenomenon do. It just it occurs and occurs and keeps occurring, but not so that you can carefully and scientifically document it, and almost seems to avoid areas where there are researchers or frays them. If you as you have just said, it must be tremendously frustrating.
 
 [01:02:33] Chad Deetken:  
-It's incredibly frustrating. We run into this constantly. About two years ago, Colin Andrews and a crew did the same thing. They were on a night watch with sophisticated equipment. They watched a field. They were up on a hill watching a field. They sat up all night. Just before the sun came up, while it was still dark, a fog descended on the field. There are many many witnesses to this. They have it on film.
+It's incredibly frustrating. We run into this constantly. About two years ago, Colin Andrews and a crew did the same thing. They were on a night watch with sophisticated equipment. They watched a field. They were up on a hill watching a field. They sat up all night. Just before the sun came up, while it was still dark, a fog descended on the field. There are many, many witnesses to this. They have it on film.
 
 A fog descended on the field, which is not totally uncommon in England. But took on this particular field, and when
 
@@ -493,7 +493,7 @@ Got it.
 There it was.
 
 [01:03:11] Chad Deetken:  
-There it was. What did they say? Right in front of their eyes, but they couldn't penetrate the fog. There it was. And this is this happened time and time again. It's very very obvious. The intelligence does not want to be seen. It's taking great lengths to be to avoid contacting us. And you mentioned Project Argus last year.
+There it was. What did they say? Right in front of their eyes, but they couldn't penetrate the fog. There it was. And this is this happened time and time again. It's very, very obvious. The intelligence does not want to be seen. It's taking great lengths to be to avoid contacting us. And you mentioned Project Argus last year.
 
 [01:03:35] Art Bell:  
 Yes. What exactly was that?

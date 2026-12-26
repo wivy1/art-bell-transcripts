@@ -202,10 +202,10 @@ All right.
 And I'm going to send it to him as images so he can actually demonstrate. you know, we were doing a lot of that as opposed to doing retype text, so people can see the authenticity of what comes in.
 
 [00:14:21] Art Bell:  
-It may be a little difficult because this is very very small text, Richard.
+It may be a little difficult because this is very, very small text, Richard.
 
 [00:14:26] Richard C. Hoagland:  
-We have very very good computers.
+We have very, very good computers.
 
 [00:14:28] Art Bell:  
 Well, okay.

@@ -2645,7 +2645,7 @@ In terms of hallucinogens in particular, and we're talking about mushrooms and L
 Sure.
 
 [02:58:58] Neil Slade:  
-So we have to just to function on a daily basis, we have to filter out this information, and that's what serotonin does. It's a buffer, it's a filter, and when you take psilocybin mushroom and you eat that, it has a chemical in it, psilocybin and psilocin, and they are very very similar to serotonin. So what they do is they flood these gateway switches and they plug into the serotonin receptors and they block the serotonin action from happening. And what that does then is it allows more information to go through the gateway and go into the frontal lobes. And so colors seem brighter.
+So we have to just to function on a daily basis, we have to filter out this information, and that's what serotonin does. It's a buffer, it's a filter, and when you take psilocybin mushroom and you eat that, it has a chemical in it, psilocybin and psilocin, and they are very, very similar to serotonin. So what they do is they flood these gateway switches and they plug into the serotonin receptors and they block the serotonin action from happening. And what that does then is it allows more information to go through the gateway and go into the frontal lobes. And so colors seem brighter.
 
 [02:59:40] Art Bell:  
 Oh yes.

@@ -588,7 +588,7 @@ I would hope so. I would I would really hope so. Certainly with regard to cancer
 Have you ever used or do you use drugs that are at the experimental stage in anti-aging? Do you use them yourself?
 
 [01:02:40] Ronald Klatz:  
-I do myself. I don't in patients. See, anti-aging doctors are really really conservative guys.
+I do myself. I don't in patients. See, anti-aging doctors are really, really conservative guys.
 
 [01:02:48] Art Bell:  
 Uh huh.

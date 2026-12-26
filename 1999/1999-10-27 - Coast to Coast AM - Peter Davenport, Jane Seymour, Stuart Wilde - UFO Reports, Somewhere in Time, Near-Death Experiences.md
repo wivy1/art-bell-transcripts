@@ -917,7 +917,7 @@ Yes, I knew Robert, and I hung out with him a little bit before he died, and tha
 Yes.
 
 [01:35:46] Stuart Wilde:  
-But by listening to a metronome, you can get your brain speed down very very low, and I learned that. I did an out of body thing with Robert Monroe maybe 20 years ago, maybe, and went on from that, and once you can do it, what happens is eventually you will see the near death tube without being in trauma surgery, because you will simulate death, but you're not actually dead. You're just lying in emotional state. You follow me?
+But by listening to a metronome, you can get your brain speed down very, very low, and I learned that. I did an out of body thing with Robert Monroe maybe 20 years ago, maybe, and went on from that, and once you can do it, what happens is eventually you will see the near death tube without being in trauma surgery, because you will simulate death, but you're not actually dead. You're just lying in emotional state. You follow me?
 
 [01:36:12] Art Bell:  
 I do, but isn't that kind of tickling the tail of the tiger?
@@ -1697,7 +1697,7 @@ Oh sure, it's what's called a integrated, polycentric integrated network. It's a
 Do you agree with that, Stuart?
 
 [02:32:41] Stuart Wilde:  
-Yes, I was certainly influenced by many many different writers, and also my books are very much laced with Taoist philosophy. And then all of my books have these very strange etheric techniques. So, for example, the book like The Quickening is a good example. There are certain techniques in there that I teach, like turbo thought and so on, which Blavatsky never taught and didn't dream of teaching. So everybody that's written anything about consciousness would be aware of resurrection writings, esoteric writings.
+Yes, I was certainly influenced by many, many different writers, and also my books are very much laced with Taoist philosophy. And then all of my books have these very strange etheric techniques. So, for example, the book like The Quickening is a good example. There are certain techniques in there that I teach, like turbo thought and so on, which Blavatsky never taught and didn't dream of teaching. So everybody that's written anything about consciousness would be aware of resurrection writings, esoteric writings.
 
 [02:33:11] Art Bell:  
 I've got you. Hold on, we'll be right back.

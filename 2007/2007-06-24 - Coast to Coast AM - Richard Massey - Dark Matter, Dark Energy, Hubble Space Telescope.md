@@ -794,7 +794,7 @@ I don't know. In a way, Professor, it would be kind of sad if we were it, becaus
 Yeah, it really makes you feel that the Earth is a very precious place that we ought to look after. It may be foggy here in Britain today, but it's certainly getting warmer and warmer as the years go by, and there's no snow certainly these days in winter.
 
 [01:17:49] Art Bell:  
-Well, hang on. Some ocean currents change, and it could really really get quite chilly there. Actually,
+Well, hang on. Some ocean currents change, and it could really, really get quite chilly there. Actually,
 
 [01:17:55] Richard Massey:  
 Yeah, that's the worst thing about global warming for the UK that it actually goes the other way round.
@@ -908,7 +908,7 @@ And we can basically carry on making some. We've just started making these disco
 All right, back up a little bit. What is the Bullet Cluster?
 
 [01:28:57] Richard Massey:  
-Okay, so this is really really exciting for astronomy because what the I mean the particle physicists get to smash stuff around in their labs, they get to move and interact with things. We don't. We're limited to staring through the end of a telescope, and we can't interact with anything. It's all the very romantic aspect of astronomy. But it's the infuriating bit that we can't get there and play around with it. But the Bullet Cluster offers us this chance to see what happens when you smash things together, and just like the particle physicists who smash atoms together and see what comes out to learn about sort of the properties of those things, this is a the Bullet Cluster is actually two clusters of galaxies which have recently collided into each other, smashed, and the bits have flown out in different directions.
+Okay, so this is really, really exciting for astronomy because what the I mean the particle physicists get to smash stuff around in their labs, they get to move and interact with things. We don't. We're limited to staring through the end of a telescope, and we can't interact with anything. It's all the very romantic aspect of astronomy. But it's the infuriating bit that we can't get there and play around with it. But the Bullet Cluster offers us this chance to see what happens when you smash things together, and just like the particle physicists who smash atoms together and see what comes out to learn about sort of the properties of those things, this is a the Bullet Cluster is actually two clusters of galaxies which have recently collided into each other, smashed, and the bits have flown out in different directions.
 
 [01:29:39] Art Bell:  
 Wow!
@@ -1094,7 +1094,7 @@ It's just too bright.
 It's too bright?
 
 [01:48:14] Richard Massey:  
-It's too bright. Yeah, this is a really sensitive instrument. I've taken a telescope and accidentally pointed it at a planet before that I didn't notice was in front. And if you take a an exposure of any sort of magnitude of any sort of length, then with these very very sensitive instruments, you just end up completely burning out everything. Everything appears just whited out, and the moon is incredibly bright by Hubble standards.
+It's too bright. Yeah, this is a really sensitive instrument. I've taken a telescope and accidentally pointed it at a planet before that I didn't notice was in front. And if you take a an exposure of any sort of magnitude of any sort of length, then with these very, very sensitive instruments, you just end up completely burning out everything. Everything appears just whited out, and the moon is incredibly bright by Hubble standards.
 
 [01:48:40] Art Bell:  
 Sure.
@@ -1178,7 +1178,7 @@ Agreement?
 I mean, your colleagues. In other words, when you write on your what you think about dark matter and what you think you have discovered, is there a general agreement?
 
 [01:55:58] Richard Massey:  
-Yeah, yeah, yeah, yeah. It's now becoming the crucial thing about dark matter is it doesn't just explain one phenomenon. It doesn't just explain spinning galaxies, or it doesn't just explain the universe being held together, or the Bullet Cluster behaving in a certain way, or the early universe collapsing into form these filaments. It explains very very many different things, and that's the that's a really crucial aspect of dark matter, and why it's become so widely accepted, is that scientifically it's really important that any sort of explanation that you invoke explains more than it's intrinsically complex. So dark matter explains lots of different phenomena altogether, and so there and and it really works as a very coherent picture as a whole, because it explains lots of things. People are generally widely accepted. I mean, of course, you know, when it was first introduced and it's explaining one thing away, then everybody was skeptical. Why would you invent something some mysterious new substance that's invisible? Yeah, right. Of course, nobody believed that. Yeah. Well, as time has gone, it seems that lots and lots and lots of different phenomena have been explained by this dark matter. That is why scientists are now widely believing that, as mysterious and unbelievable as it is, it really is the best explanation for all these different different stories.
+Yeah, yeah, yeah, yeah. It's now becoming the crucial thing about dark matter is it doesn't just explain one phenomenon. It doesn't just explain spinning galaxies, or it doesn't just explain the universe being held together, or the Bullet Cluster behaving in a certain way, or the early universe collapsing into form these filaments. It explains very, very many different things, and that's the that's a really crucial aspect of dark matter, and why it's become so widely accepted, is that scientifically it's really important that any sort of explanation that you invoke explains more than it's intrinsically complex. So dark matter explains lots of different phenomena altogether, and so there and and it really works as a very coherent picture as a whole, because it explains lots of things. People are generally widely accepted. I mean, of course, you know, when it was first introduced and it's explaining one thing away, then everybody was skeptical. Why would you invent something some mysterious new substance that's invisible? Yeah, right. Of course, nobody believed that. Yeah. Well, as time has gone, it seems that lots and lots and lots of different phenomena have been explained by this dark matter. That is why scientists are now widely believing that, as mysterious and unbelievable as it is, it really is the best explanation for all these different different stories.
 
 [01:57:19] Art Bell:  
 So we're relatively sure that we're not just taking the inexplicable, which is found all the time, and saying, "Okay, dark matter is the answer."

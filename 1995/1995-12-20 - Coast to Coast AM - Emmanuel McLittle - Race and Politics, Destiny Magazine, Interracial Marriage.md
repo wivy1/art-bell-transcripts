@@ -1135,7 +1135,7 @@ But I understand. But don't you feel? Let me tell you that I have an 18-year-old
 Yes,
 
 [01:24:07] Caller 4:  
-And you know, marriage in at its best is is work, and I think that's true regardless of races involved. What I would like to say is that our marriage has brought a tremendous amount of diversity into my life and to my husband's life, and it has genuinely strengthened our marriage. The work we've had to do around people's personal opinions and you know how we've dealt with that on a on an individual and together, you know, you know, our marriage has worked for going on 13 years now, and it's strengthened it. And the diversity that he's brought into my life, I am very very thankful for.
+And you know, marriage in at its best is is work, and I think that's true regardless of races involved. What I would like to say is that our marriage has brought a tremendous amount of diversity into my life and to my husband's life, and it has genuinely strengthened our marriage. The work we've had to do around people's personal opinions and you know how we've dealt with that on a on an individual and together, you know, you know, our marriage has worked for going on 13 years now, and it's strengthened it. And the diversity that he's brought into my life, I am very, very thankful for.
 
 [01:25:02] Emmanuel McLittle:  
 Yes.

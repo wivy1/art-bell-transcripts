@@ -1046,7 +1046,7 @@ Without feeling the wind and the air and all that.
 That's exactly right.
 
 [01:25:11] Albert Taylor:  
-Right. Well, the thing is, is when I started writing this book, the toughest thing I had to do was transfer or transfer that type of experience into an into English language that can really justify it, because it really goes beyond anything I can put into words. So that was very very tough for me also.
+Right. Well, the thing is, is when I started writing this book, the toughest thing I had to do was transfer or transfer that type of experience into an into English language that can really justify it, because it really goes beyond anything I can put into words. So that was very, very tough for me also.
 
 [01:25:32] Art Bell:  
 Well, I'm glad to hear that somebody else had trouble with it.

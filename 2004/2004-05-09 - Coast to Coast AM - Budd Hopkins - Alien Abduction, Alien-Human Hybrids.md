@@ -613,7 +613,7 @@ Because there's no way that one can make that kind of statement about this vast 
 Well, he readily admitted his ideas were controversial, very controversial today. But that is sincerely what he thought, and you're right; he had that as an article of faith.
 
 [00:48:15] Budd Hopkins:  
-It's an article of faith; it really is. And of course, I know that there are probably many very very conservative religious groups hither and yon around this planet of ours who would have that belief based on their own particular interpretations of whatever scriptures they follow. But I mean, to make that statement that we know about the rest of the universe and there's nothing there in terms of intelligent life or even lower life forms.
+It's an article of faith; it really is. And of course, I know that there are probably many very, very conservative religious groups hither and yon around this planet of ours who would have that belief based on their own particular interpretations of whatever scriptures they follow. But I mean, to make that statement that we know about the rest of the universe and there's nothing there in terms of intelligent life or even lower life forms.
 
 [00:48:45] Art Bell:  
 Well, he readily admitted that it would be quite a severe shock to his system, and so then you go back to this whole Brookings thing. And indeed, you know the scientists, the ones who have their careers, and we talked a little bit about careers depending on things panning out a certain way for scientists. And when they don't, they put them up on the shelf. You know that this is an important item for him. He'd be really shaken, and so I think a lot of scientists would be shaken, Budd, if there was contact.

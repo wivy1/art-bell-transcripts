@@ -859,7 +859,7 @@ Playing roulette specifically. What we do is that we actually used a and this wa
 Oh, yes.
 
 [01:00:21] Sean David Morton:  
-And who's now Doctor Elizabeth Targ, and she's a very very talented psychiatrist who's working on who's actually putting together statistical data of prayer and how prayer actually has helped and aids patients and you know various.
+And who's now Doctor Elizabeth Targ, and she's a very, very talented psychiatrist who's working on who's actually putting together statistical data of prayer and how prayer actually has helped and aids patients and you know various.
 
 [01:00:35] Art Bell:  
 Oh, I'm looking into that really hard right now.

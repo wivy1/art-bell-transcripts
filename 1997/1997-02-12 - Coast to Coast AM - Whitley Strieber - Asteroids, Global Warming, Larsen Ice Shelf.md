@@ -1174,7 +1174,7 @@ I think he's right on the money. Although the, I think that the species would go
 Like the dying process.
 
 [01:55:29] Whitley Strieber:  
-Yes, and I think that what would happen to us at that time probably would be that the mysteries that surround us of what we really are, where we came from, what the soul is or isn't, whether or not the dead exist, the meaning of our existence, and the way we live in sort of in a kind of enforced ignorance about our real nature-all of that would be revealed at that point. And what the death of the species would turn out, the physical death of the species would turn out to mean would probably be something very very different from what we now think.
+Yes, and I think that what would happen to us at that time probably would be that the mysteries that surround us of what we really are, where we came from, what the soul is or isn't, whether or not the dead exist, the meaning of our existence, and the way we live in sort of in a kind of enforced ignorance about our real nature-all of that would be revealed at that point. And what the death of the species would turn out, the physical death of the species would turn out to mean would probably be something very, very different from what we now think.
 
 [01:56:16] Art Bell:  
 Interesting. All right, east of the Rockies, you're on the air with Whitley Strieber and Art Bell. Good morning.

@@ -355,7 +355,7 @@ Right. Is that a very high band?
 Yes, it is.
 
 [00:17:52] Lee Shargel:  
-Yeah, well, that's where it's being broadcast from a very very high band.
+Yeah, well, that's where it's being broadcast from a very, very high band.
 
 [00:17:56] Art Bell:  
 Interestingly, the Ku band is exactly where the satellite dish outside my home is transmitting right now to get the signal around the country to the various affiliates. K-U band.

@@ -342,7 +342,7 @@ Well, yeah.
 In what sense?
 
 [00:52:08] Wil McCarthy:  
-Well, as I discuss in the book, there are devices, there are very very small electronic devices which are called quantum dots, and they are capable of trapping electrons in a space that's so small that they form these little clouds which resemble an atom.
+Well, as I discuss in the book, there are devices, there are very, very small electronic devices which are called quantum dots, and they are capable of trapping electrons in a space that's so small that they form these little clouds which resemble an atom.
 
 [00:52:27] Art Bell:  
 Quantum dots.
@@ -432,13 +432,13 @@ I think that a lot of technologies have the capability of biting us in the butt.
 Why? Why?
 
 [00:55:49] Wil McCarthy:  
-It has a lot of promise to do a lot of good, but at the same time, it's something we want to be very very careful about.
+It has a lot of promise to do a lot of good, but at the same time, it's something we want to be very, very careful about.
 
 [00:55:56] Art Bell:  
 Why?
 
 [00:55:57] Wil McCarthy:  
-Well, the vision of nanotechnology, what we're talking about there, basically, are very very small machines, machines which operate at the molecular level and which are capable of moving and manipulating individual atoms.
+Well, the vision of nanotechnology, what we're talking about there, basically, are very, very small machines, machines which operate at the molecular level and which are capable of moving and manipulating individual atoms.
 
 [00:56:09] Art Bell:  
 All right, that's important, and not to be confused with what we're going to talk about yet tonight. Hacking atoms or actually changing molecular structure-I guess is a way to put it-in other words, not that, not what you're going to talk about later. But this is these little teeny weeny machines, nanotechnology. We'll be
@@ -1601,7 +1601,7 @@ Oh, absolutely. Yeah, there are labs all over the world that are working with qu
 So this is not such a dream. It's under - the research is being done now.
 
 [02:21:53] Wil McCarthy:  
-The research is being done now. There have been laboratory demonstrations that are extremely promising, and really point the way to the future. The main thing that's constraining the research is that the people funding the research are government agencies that are very very interested in quantum computing, and so they're throwing money at anything that has the word quantum in it. Quantum dots, definitely, they want to throw some money there. The people that are doing the actual research are physicists and chemists who are primarily interested in learning new science. The physicists want to learn about electrons. They want to see how electrons behave, and they see the quantum dot as a laboratory for studying the electron. The chemists have a slightly different take on things. They use quantum dots for slightly different purposes with slightly different goals and intent. But still, fundamentally, they're interested in pure science.
+The research is being done now. There have been laboratory demonstrations that are extremely promising, and really point the way to the future. The main thing that's constraining the research is that the people funding the research are government agencies that are very, very interested in quantum computing, and so they're throwing money at anything that has the word quantum in it. Quantum dots, definitely, they want to throw some money there. The people that are doing the actual research are physicists and chemists who are primarily interested in learning new science. The physicists want to learn about electrons. They want to see how electrons behave, and they see the quantum dot as a laboratory for studying the electron. The chemists have a slightly different take on things. They use quantum dots for slightly different purposes with slightly different goals and intent. But still, fundamentally, they're interested in pure science.
 
 [02:22:51] Art Bell:  
 You're probably not an economist. Whatever else you are, you're probably not an economist. But maybe you are.
@@ -1820,7 +1820,7 @@ Yes,
 I have a question for Mr. McCarthy. I was reading recently about metallic hydrogen. I was just wondering, sort of open-ended question about his thoughts of the implications, possibilities, stability of that in the future. Will as a room temperature superconductor.
 
 [02:36:17] Wil McCarthy:  
-Well, the problem with metallic hydrogen is that it exists only either at extremely low temperatures or extremely high pressures. So, if you wanted to use it at room temperature, you'd have to have some way of keeping it under really really high compression. Certainly, though, with programmable matter, you would be able to introduce artificial atoms of hydrogen into your brick of semiconductor and create this sort of silicon hydrate material, which ordinarily wouldn't occur in nature, no one is really sure how the high temperature superconductors work. So it's a little bit difficult to speculate in that area about what might be possible. But certainly, right now people are trying to design new superconductors using only the 92 atoms of the periodic table, and that's a fairly limited palette of colors to work with. When we're able to design the atoms themselves and fit them together in any way that we like, I think that it's reasonable to suppose that we'll be able to design better superconductors than we have today.
+Well, the problem with metallic hydrogen is that it exists only either at extremely low temperatures or extremely high pressures. So, if you wanted to use it at room temperature, you'd have to have some way of keeping it under really, really high compression. Certainly, though, with programmable matter, you would be able to introduce artificial atoms of hydrogen into your brick of semiconductor and create this sort of silicon hydrate material, which ordinarily wouldn't occur in nature, no one is really sure how the high temperature superconductors work. So it's a little bit difficult to speculate in that area about what might be possible. But certainly, right now people are trying to design new superconductors using only the 92 atoms of the periodic table, and that's a fairly limited palette of colors to work with. When we're able to design the atoms themselves and fit them together in any way that we like, I think that it's reasonable to suppose that we'll be able to design better superconductors than we have today.
 
 [02:37:25] Art Bell:  
 Caller?

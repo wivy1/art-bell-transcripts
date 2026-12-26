@@ -398,7 +398,7 @@ Haiku. H-A-I-K-U, Hawaii, Paradise. ZIP code 96708. Again, that's Dr. Brian O'Le
 That's correct.
 
 [00:37:15] Art Bell:  
-All right, Doctor. We will do a longer show in the near future. Thank you. But I very very much appreciate your being a guest tonight and taking the time out. I guess at some earlier hour there in Hawaii. By the way, is it like paradise tonight?
+All right, Doctor. We will do a longer show in the near future. Thank you. But I very, very much appreciate your being a guest tonight and taking the time out. I guess at some earlier hour there in Hawaii. By the way, is it like paradise tonight?
 
 [00:37:33] Brian O'Leary:  
 Oh, it's very beautiful here, very, very beautiful.
@@ -857,7 +857,7 @@ Good morning. My name is Eileen. I'm calling you from the western part of Arizon
 Okay.
 
 [01:11:11] Caller 14 (Eileen):  
-And what I wanted to discuss was something that happened in this area, approximately May seventh. A friend and I were out. We do go swimming every evening, and I had heard a lady ask a few months ago as to whether anyone else had ever experienced anything when there was some real bad inclement weather, and we were deciding whether we were going to get into the pool or not because we had had a microburst out on the lake, and of course we had no idea what was going on. It was just very windy, and this it looked like a very large plastic bag, black plastic bag, that was headed toward the lake. It was almost like undulating, no lights on. And that's what it looked like. And the wind was blowing from the north to the south. And about 15 minutes later, one of the friends left, and there was another friend with me. And we looked up, and here this was about 40 feet over the house. No lights, going very very slow. I had my cell phone out with me, and I called the police. And of course, they tried to tell me that was maybe it was a remote controlled airplane or something. No sound. But on the bottom of this are were four circular orbs, and there was one in each corner because it seemed looked almost looked like it was triangular, and then one in the middle. And I was so glad there was someone here because I was sure my husband would have thought I was just absolutely crazy. But I didn't know whether anyone else had ever seen anything. It didn't look that large. It looked like maybe. Of course, you know you're so nervous.
+And what I wanted to discuss was something that happened in this area, approximately May seventh. A friend and I were out. We do go swimming every evening, and I had heard a lady ask a few months ago as to whether anyone else had ever experienced anything when there was some real bad inclement weather, and we were deciding whether we were going to get into the pool or not because we had had a microburst out on the lake, and of course we had no idea what was going on. It was just very windy, and this it looked like a very large plastic bag, black plastic bag, that was headed toward the lake. It was almost like undulating, no lights on. And that's what it looked like. And the wind was blowing from the north to the south. And about 15 minutes later, one of the friends left, and there was another friend with me. And we looked up, and here this was about 40 feet over the house. No lights, going very, very slow. I had my cell phone out with me, and I called the police. And of course, they tried to tell me that was maybe it was a remote controlled airplane or something. No sound. But on the bottom of this are were four circular orbs, and there was one in each corner because it seemed looked almost looked like it was triangular, and then one in the middle. And I was so glad there was someone here because I was sure my husband would have thought I was just absolutely crazy. But I didn't know whether anyone else had ever seen anything. It didn't look that large. It looked like maybe. Of course, you know you're so nervous.
 
 [01:13:11] Art Bell:  
 Of course.
@@ -2252,7 +2252,7 @@ I went down there and I, you know, met Richard, and I met Ken Johnston and you k
 Oh yes.
 
 [03:03:49] Caller 34 (Steve):  
-And we talked some data, talked shop, and had a great time in that stratospheric environment. It was very very rich to be able to go down there and you know talk with these people.
+And we talked some data, talked shop, and had a great time in that stratospheric environment. It was very, very rich to be able to go down there and you know talk with these people.
 
 [03:04:01] Art Bell:  
 Excellent.
@@ -2270,7 +2270,7 @@ And Keith if you're out there hi. He's out there. Yeah. You guys did one heck of
 That was amazing.
 
 [03:04:15] Caller 34 (Steve):  
-That was really really something. But I had to call and say hi and you know welcome back from your vacation.
+That was really, really something. But I had to call and say hi and you know welcome back from your vacation.
 
 [03:04:20] Art Bell:  
 Oh, it's good to be back.

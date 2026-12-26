@@ -1100,7 +1100,7 @@ I have been abducted.
 You have been,
 
 [01:02:13] Caller 20:  
-As in my parents also have. But what I'd like to know is, is with some more or less positive abductions, there's also some very very negative ones, and I'd like to know if the entity that comes in while you're sleeping periodically and would attack you, pull off the covers, and do you know sexually attack you? Are these also the greys? Does he have any idea?
+As in my parents also have. But what I'd like to know is, is with some more or less positive abductions, there's also some very, very negative ones, and I'd like to know if the entity that comes in while you're sleeping periodically and would attack you, pull off the covers, and do you know sexually attack you? Are these also the greys? Does he have any idea?
 
 [01:02:49] Art Bell:  
 Were you attacked in this manner?

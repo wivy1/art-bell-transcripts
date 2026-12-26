@@ -96,7 +96,7 @@ There may have been more.
 Okay.
 
 [00:11:54] Adam Ambrose:  
-Yeah, and everybody's attention was on the sky, and this object, as it drifted closer, it got lower, very very gradually. Also, so it's almost as if it was trying not to frighten us. Looking back in hindsight,
+Yeah, and everybody's attention was on the sky, and this object, as it drifted closer, it got lower, very, very gradually. Also, so it's almost as if it was trying not to frighten us. Looking back in hindsight,
 
 [00:12:13] Art Bell:  
 Yes.

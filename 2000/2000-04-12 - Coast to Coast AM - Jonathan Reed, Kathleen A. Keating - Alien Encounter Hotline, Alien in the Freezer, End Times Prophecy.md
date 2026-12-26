@@ -446,7 +446,7 @@ Is Link: An Extraterrestrial Odyssey.
 Link: An Extraterrestrial Odyssey. All right.
 
 [00:23:58] Jonathan Reed:  
-But I didn't come on here to sell the book. That's right. What I came on to say is that, you know, my encounter did change my life, as I'm sure it does many many people who walk through these doors, and you can never again go back because once you've seen this, it changes you forever.
+But I didn't come on here to sell the book. That's right. What I came on to say is that, you know, my encounter did change my life, as I'm sure it does many, many people who walk through these doors, and you can never again go back because once you've seen this, it changes you forever.
 
 [00:24:19] Art Bell:  
 Forever, of course, it does.

@@ -785,7 +785,7 @@ Actually, I'm glad you mentioned the thing in England, Roger. Do you know how th
 No, I don't.
 
 [01:32:19] Art Bell:  
-Don't. I wonder if it could be some sort of electronic surveillance. Because, gee, they were going to blow up all kinds of airliners en route to the U.S. from Great Britain and perhaps other areas in Europe. That would have been really really horrible. But they stopped it.
+Don't. I wonder if it could be some sort of electronic surveillance. Because, gee, they were going to blow up all kinds of airliners en route to the U.S. from Great Britain and perhaps other areas in Europe. That would have been really, really horrible. But they stopped it.
 
 [01:32:36] Roger Tolces:  
 Yeah, they did. And they did with wiretaps. I know they did have those locations tapped. The question was about that. The question was is whether they got onto who they were through data mining through this NSA flavor surveillance or whether you know what was or was it on the ground type intelligence that really got the main connection going to begin with. So

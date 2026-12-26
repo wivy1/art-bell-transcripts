@@ -716,7 +716,7 @@ Tucson, yes, sir.
 [01:05:34] Caller 2:  
 I want to ask Budd a question. Huh. I'm going back now, more than 50 years, when I was about seven years old, and there was a phenomenon that happened then that was followed by some strange things later on. But basically, what it was, I was, I remember, I was alone in the living room. I was about six or seven, and it was there was a Christmas tree with presents around it, and this is a memory that persisted all my life.
 
-A ball of light came in the window. It must have been about the size of a volleyball or basketball. Came in the window, went around the living room. I watched it, and went back out again. And sometimes I've asked myself, did this really happen? And there's nothing to say that it didn't. You know, it seems to be a very very extremely vivid recollection. You know.
+A ball of light came in the window. It must have been about the size of a volleyball or basketball. Came in the window, went around the living room. I watched it, and went back out again. And sometimes I've asked myself, did this really happen? And there's nothing to say that it didn't. You know, it seems to be a very, very extremely vivid recollection. You know.
 
 [01:06:37] Budd Hopkins:  
 Well, now the two situations here, you could have had an experience which we tend to associate with UFO experiences, conceivably even abductions, but there's also the phenomenon known as ball lightning. Do you know anything about what the weather was doing at the time, or whether this thing made any noise?
@@ -805,7 +805,7 @@ Okay, thank you.
 That, Budd, it seems to happen though, multiple times to people, not just once, but multiple times.
 
 [01:10:12] Budd Hopkins:  
-Begins in childhood. It's as if the person is a kind of a, as it were, tagged animal, and on it goes, and the person is picked up many many times, in their childhood.
+Begins in childhood. It's as if the person is a kind of a, as it were, tagged animal, and on it goes, and the person is picked up many, many times, in their childhood.
 
 Now this is just a very interesting thing that again this is something I found out tonight in one of my cases, but I have several cases where, as small children, people remember having been abducted, and at the end of the abduction, having been given a small object, almost like a reward. And in one case with one little boy, it was a kind of rather rare geode-like mineral formation. Very strange that there's actually something that is available and sold in stores to sell minerals and crystals and so forth. This little boy had a collection of three or four, and finally, when his mother found them, he told her that the little men gave them to him if he was good. And this is a little boy at the time, six years old. He had no access to a store where he could have bought these things. The mother gave them to me on the ground. She didn't want them in the house with her. She was very upset by them.
 

@@ -1742,7 +1742,7 @@ There it is. You can see they got a.
 And so that red area.
 
 [01:32:52] Warren Faidley:  
-Very very very significant event could occur tomorrow. And as a matter of fact, they've even discussed issuing a public information statement, and that's another rarity when they actually issue that kind of a statement. Now, I want to point out this could change. This is preliminary. This is early.
+Very, very, very significant event could occur tomorrow. And as a matter of fact, they've even discussed issuing a public information statement, and that's another rarity when they actually issue that kind of a statement. Now, I want to point out this could change. This is preliminary. This is early.
 
 [01:33:09] Art Bell:  
 Well, what does this likely mean, though? I mean, are they looking at the possibility of tornadoes there, severe thunderstorms, or is this just going to be like what happened to us today?
@@ -2033,7 +2033,7 @@ They weren't softballs in that particular storm. They were just under baseball s
 Aye aye aye.
 
 [01:51:27] Warren Faidley:  
-And then tangerine size, and then boom! It was hitting the top. Very very deafening sounds. As a matter of fact, some chasers even carry. I know one guy in Amarillo that carries a pair of headphones to block out the sound. It's so deafening loud. But
+And then tangerine size, and then boom! It was hitting the top. Very, very deafening sounds. As a matter of fact, some chasers even carry. I know one guy in Amarillo that carries a pair of headphones to block out the sound. It's so deafening loud. But
 
 [01:51:43] Art Bell:  
 Well, isn't it destroying your vehicle at that point-

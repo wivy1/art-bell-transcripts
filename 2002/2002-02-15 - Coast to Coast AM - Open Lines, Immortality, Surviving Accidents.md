@@ -1381,7 +1381,7 @@ Oh.
 And I lived down in Louisiana, and it was over a long bridge of water and swamp. So.
 
 [01:25:56] Art Bell:  
-Well, I've never had that one, but I have nodded off at the wheel when I was much much younger. I can remember like that. The head goes down, you back up, and oh my God, you're still on the road, and boy, talk about an adrenaline rush! It's like twenty five cups of coffee all at once. We'll be back.
+Well, I've never had that one, but I have nodded off at the wheel when I was much, much younger. I can remember like that. The head goes down, you back up, and oh my God, you're still on the road, and boy, talk about an adrenaline rush! It's like twenty five cups of coffee all at once. We'll be back.
 
 [01:28:09] Art Bell:  
 So far this morning, a lot of those claiming to be virtually invincible, unbreakable-not exactly anybody saying yet they're immortal-but before the morning's gone, my guess is we'll get to that. And anything else you want to do? Completely open lines? Anything you want to talk about? Absolutely fair game. On the first-time caller line, you're on the air. Good morning.

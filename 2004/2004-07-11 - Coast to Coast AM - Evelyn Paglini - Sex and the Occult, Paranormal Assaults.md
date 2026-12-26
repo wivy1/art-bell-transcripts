@@ -210,7 +210,7 @@ No. It's a- EG&G is quite a public company. However, they do a lot of secret stu
 Okay.
 
 [00:31:18] Art Bell:  
-Because you know they're the test site type people, right? EG&G, and so they're very public on one side and very very dark on the other side.
+Because you know they're the test site type people, right? EG&G, and so they're very public on one side and very, very dark on the other side.
 
 [00:31:28] Caller 4 (Jim):  
 Okay. 40 years ago, I had a friend stationed at Fort Lewis, not too far from Seattle. His father showed up unbeknownst to him, and he asked his father, he says, "What are you doing out here?" He says, "I'm headed for Hanford." He says, "What are you doing in Hanford?" He says, "None of your damn business." And he looked at him for a little bit and he said, "Let's just say it's an unconventional flight." And there's absolutely nothing over at Hanford-just mile after mile of desert.
@@ -411,7 +411,7 @@ Hey, I'd just like to say I'd like to comment on your movie.
 Oh, The Day After Tomorrow.
 
 [00:38:25] Caller 8 (Gerald):  
-Yes, yes, it was very very good. I was just wondering if I asked you how you came along to do that movie.
+Yes, yes, it was very, very good. I was just wondering if I asked you how you came along to do that movie.
 
 [00:38:33] Art Bell:  
 Well, first of all, I didn't do the movie. I wrote with Whitley Strieber The Coming Global Superstorm that became that movie.
@@ -2112,7 +2112,7 @@ Correct. More guidance and more discipline. They seek out those who are sensitiv
 Exactly.
 
 [02:24:24] Art Bell:  
-All right. Thank you very very much. Take care. That's really interesting and you know the fact that she had this reinforcement from a friend who actually saw it that must have meant so much.
+All right. Thank you very, very much. Take care. That's really interesting and you know the fact that she had this reinforcement from a friend who actually saw it that must have meant so much.
 
 [02:24:36] Evelyn Paglini:  
 That's the validation. That's the empowerment.
@@ -2175,7 +2175,7 @@ Can you hold on, sir? Sir, sir, sir. Hello. Wait. Stop. Wait. Pause. We're at a 
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:31:46] Art Bell:  
-It is indeed, and this is one very very hot topic in more ways than one. I'll tell you, Dr. Evelyn Paglini is my guest. We're restricting the phone calls to only those of you who have been attacked in the manner we've been discussing tonight. Now, I have been getting so many of the lines that I picked up have been from people just wanting her number. So we're going to give out the number again in a moment. Please do me a favor: get out a paper and a pencil if you want a contact number, and we'll get back to you in moments. Coming right up. Back into the night in more ways than one. My guest is Doctor Evelyn Paglini. She is a witch, and so that there is no mistaking it, everybody's got their pens and their pads ready. I want to give out these contact phone numbers again. And Evelyn, with regard to the one to contact you that we're about to give out, what would be the best hours for that?
+It is indeed, and this is one very, very hot topic in more ways than one. I'll tell you, Dr. Evelyn Paglini is my guest. We're restricting the phone calls to only those of you who have been attacked in the manner we've been discussing tonight. Now, I have been getting so many of the lines that I picked up have been from people just wanting her number. So we're going to give out the number again in a moment. Please do me a favor: get out a paper and a pencil if you want a contact number, and we'll get back to you in moments. Coming right up. Back into the night in more ways than one. My guest is Doctor Evelyn Paglini. She is a witch, and so that there is no mistaking it, everybody's got their pens and their pads ready. I want to give out these contact phone numbers again. And Evelyn, with regard to the one to contact you that we're about to give out, what would be the best hours for that?
 
 [02:32:52] Evelyn Paglini:  
 Tomorrow, starting about 8:30 in the morning.

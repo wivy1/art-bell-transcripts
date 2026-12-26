@@ -116,7 +116,7 @@ Well, I think that it depends on the season. If it takes, if this happens in lik
 Yes,
 
 [00:17:24] Whitley Strieber:  
-You'll see extraordinarily bad storms. We'd see the superstorm scenario in some form emerge, probably with very many really really intensive thunderstorms and really a type of storm that we don't have we don't record a sort of a what they call a supercell, but there would be very big mega supercells involved. It would be bad. It would be really really bad over all of Canada or eastern Canada and the northeastern end.
+You'll see extraordinarily bad storms. We'd see the superstorm scenario in some form emerge, probably with very many really, really intensive thunderstorms and really a type of storm that we don't have we don't record a sort of a what they call a supercell, but there would be very big mega supercells involved. It would be bad. It would be really, really bad over all of Canada or eastern Canada and the northeastern end.
 
 [00:18:02] Art Bell:  
 What kind of ultimate temperature change range would the Northeast look at?
@@ -428,7 +428,7 @@ It is the greatest environmental change recorded in probably at least 10,000 yea
 Yes
 
 [00:40:06] Whitley Strieber:  
-Recorded history. There's never been one this big in the history recorded history of mankind. It may be that the last time this happened, it destroyed a great civilization. Maybe that's what all the Atlantis legends are about. I don't know, but it is drastic. It is very very serious.
+Recorded history. There's never been one this big in the history recorded history of mankind. It may be that the last time this happened, it destroyed a great civilization. Maybe that's what all the Atlantis legends are about. I don't know, but it is drastic. It is very, very serious.
 
 [00:40:28] Art Bell:  
 It was maybe easy to ignore when it was not going to be in our lifetimes, but this legend is going to occur in our lifetimes. Or at least they're saying in here that that's what may be happening right now, starting. They said it was like, boom, like that, like throwing a switch. And once the switch was thrown, the end result was inevitable.

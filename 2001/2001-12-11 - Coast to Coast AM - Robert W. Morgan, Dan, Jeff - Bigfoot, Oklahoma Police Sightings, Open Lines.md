@@ -647,7 +647,7 @@ And we got there early that day, and we were going to meet up with two other peo
 Good idea,
 
 [01:14:07] Dan:  
-And grab the flashlights, and we walked. We kind of stealthily walked to the end of this mound of dirt, which probably about 20 feet long, and we walk down a little gravel road. And when we got positioned to the end of the mound of dirt, we both turn on our flashlights. And here's this creature, and it's like either laying flat on its belly or like low kneeling. You know, it's very very crouched down, very low.
+And grab the flashlights, and we walked. We kind of stealthily walked to the end of this mound of dirt, which probably about 20 feet long, and we walk down a little gravel road. And when we got positioned to the end of the mound of dirt, we both turn on our flashlights. And here's this creature, and it's like either laying flat on its belly or like low kneeling. You know, it's very, very crouched down, very low.
 
 [01:14:36] Art Bell:  
 Right.

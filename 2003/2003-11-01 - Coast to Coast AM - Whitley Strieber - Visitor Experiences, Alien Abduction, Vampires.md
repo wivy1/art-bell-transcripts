@@ -1070,7 +1070,7 @@ Well, I could, but I don't need to. I already know what the interview says.
 All right.
 
 [01:15:54] Whitley Strieber:  
-Anyway, this is a very very strong case because it's indistinguishable from a real event because it was a real event
+Anyway, this is a very, very strong case because it's indistinguishable from a real event because it was a real event
 
 [01:16:01] Art Bell:  
 Because it was a real event. Of course it was. All right. Well, since you are yourself an abductee.
@@ -1586,7 +1586,7 @@ Oh yeah, he would it would corroborate a lot, and I will try to get a hold of hi
 As we look at your abduction and we look at all the other abductions and what stories have come from them, there's still no consistent theme other than this reproductive aspect that that you're seeing about it all. And the
 
 [01:56:13] Whitley Strieber:  
-The reproductive aspect is persistent throughout all of the stories. But one of the problems I do have with like with Budd and with David Jacobs is that they tend to just filter out the stories that are really really weird. Instead of they really don't want to hear that. But the actual truth is that these letters that we got from around the world. I mean, the things that happen to people are beyond belief weird. I was actually really a kind of tame compared to what happened to some people.
+The reproductive aspect is persistent throughout all of the stories. But one of the problems I do have with like with Budd and with David Jacobs is that they tend to just filter out the stories that are really, really weird. Instead of they really don't want to hear that. But the actual truth is that these letters that we got from around the world. I mean, the things that happen to people are beyond belief weird. I was actually really a kind of tame compared to what happened to some people.
 
 [01:56:48] Art Bell:  
 Well, you know something. I'll tell you something, Whitley, and I have a lot of respect for those two gentlemen. But they have believe it or not, as far out on a limb as they are considered, and you both of us really far out. We're considered far out on a limb. If you take something that's just plain too weird, even though you might feel it has substantial value, it's so weird that it would perhaps compromise the limited out on the limb position that you've got now, and you might end up sawing yourself off. So they have limits too.
@@ -2288,7 +2288,7 @@ Well, first of all, the whole issue of dark matter and dark energy is a huge one
 Yes, I. You know what? I'm going to have a guest on that.
 
 [02:42:37] Whitley Strieber:  
-Well, see if these folks are coming from such worlds, it means that it may be that the physics of their worlds is very very different from ours, and that they may be coming from so close to us. You know, I had on that they're literally right here. I had the Astronomer Royal on Dreamland a couple of months ago, Sir Martin Rees, and he said a very very interesting thing in the interview. He said that as we understand it, the barrier between these parallel universes would be so impossible to come to cross that it would take all of the energy in our universe to enable us to cross the barrier to another one.
+Well, see if these folks are coming from such worlds, it means that it may be that the physics of their worlds is very, very different from ours, and that they may be coming from so close to us. You know, I had on that they're literally right here. I had the Astronomer Royal on Dreamland a couple of months ago, Sir Martin Rees, and he said a very very interesting thing in the interview. He said that as we understand it, the barrier between these parallel universes would be so impossible to come to cross that it would take all of the energy in our universe to enable us to cross the barrier to another one.
 
 [02:43:30] Art Bell:  
 Yes,

@@ -203,7 +203,7 @@ Just my immediate friends and family, and they all believe me. You know, because
 Oh, I believe you. I'm just suggesting that you should pursue this now and report it. Okay. Okay. There are any number of reporting agencies you can go to. So.
 
 [00:36:09] Caller 4 (Steve):  
-Well, I have a theory, and basically, when we were watching this thing, it was looked like it was searching for something in that field. It was flying very very low and slow, and at one point it looked like about half a mile out it landed. About 15 seconds later, it took off almost straight up, made absolutely no sound. Now I used to be an airplane mechanic.
+Well, I have a theory, and basically, when we were watching this thing, it was looked like it was searching for something in that field. It was flying very, very low and slow, and at one point it looked like about half a mile out it landed. About 15 seconds later, it took off almost straight up, made absolutely no sound. Now I used to be an airplane mechanic.
 
 [00:36:34] Art Bell:  
 Right.
@@ -2189,7 +2189,7 @@ And of course, you reach a average terminal velocity is around 120 miles an hour
 Really?
 
 [02:29:12] Brian Walker:  
-Yeah, he was falling very very fast. Interesting. I actually met him. He's one of my mentors growing up. I was always very very intrigued. He was so
+Yeah, he was falling very, very fast. Interesting. I actually met him. He's one of my mentors growing up. I was always very very intrigued. He was so
 
 [02:29:24] Art Bell:  
 So, wait, it's possible. It's conceivable. You could break the sound barrier.

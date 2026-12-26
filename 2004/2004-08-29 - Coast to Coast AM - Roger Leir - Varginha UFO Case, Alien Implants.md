@@ -1139,7 +1139,7 @@ Yeah, big big story. Investigated by numerous Brazilian investigators. Stan Frie
 Right.
 
 [01:32:47] Roger Leir:  
-Bob Pratt, who had spent quite a bit of time in Brazil investigating cases, was there also. I think Michael Hesemann that came there from Germany, but most of the investigation was done within the country by some very very well qualified Brazilian investigators. The lead investigator in the case is a very well respected attorney in Varginha who has a UFO institute and he's been investigating in the field for over 36 years. And his name is Ubirajara Rodrigues.
+Bob Pratt, who had spent quite a bit of time in Brazil investigating cases, was there also. I think Michael Hesemann that came there from Germany, but most of the investigation was done within the country by some very, very well qualified Brazilian investigators. The lead investigator in the case is a very well respected attorney in Varginha who has a UFO institute and he's been investigating in the field for over 36 years. And his name is Ubirajara Rodrigues.
 
 [01:33:27] Art Bell:  
 All right.

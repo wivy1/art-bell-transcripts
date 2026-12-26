@@ -1595,7 +1595,7 @@ Just okay.
 Good, Art. Kevin. Hey, here's a answer. What do you think about this? You're a tremendous expert. I long time ago, I was a phone phreaker and a cracker. That's a long, long time ago. When I go on the internet, Art, I just swap in. I have a removable C drive. I just pop out my C drive, pop in another C drive that has all the programs I use. I keep my data on my D drive. If anything does happen, which does happen, I don't have to go through 16 hours, eight hours the next day. All I do is pop out. You know.
 
 [01:58:53] Art Bell:  
-Yeah, I got the idea. It's actually pretty interesting. And who cares? Hold on a sec, Kevin. Would it be possible to put in a very very very easy switching arrangement to put indeed a sort of a dummy, don't care what you do to this drive, kind of drive in there when you go on the internet? What about it?
+Yeah, I got the idea. It's actually pretty interesting. And who cares? Hold on a sec, Kevin. Would it be possible to put in a very, very, very easy switching arrangement to put indeed a sort of a dummy, don't care what you do to this drive, kind of drive in there when you go on the internet? What about it?
 
 [01:59:13] Kevin Mitnick:  
 No, I have a better solution. There's a product out there called VMware, and it's where your it's where you have images of other guest operating systems. So what you could do is with your regular computer being the host, you just have a guest operating system. You boot the guest operating system,

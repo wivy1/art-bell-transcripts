@@ -1300,7 +1300,7 @@ There's a lot here. Yeah, there kind of is, although we covered some of the big 
 Really.
 
 [01:43:37] Jennifer Ouellette:  
-Recently, I've gotten very very interested in a phenomenon known as infrasound. I mean, we're all familiar with ultrasound. It's used for imaging. It can actually you know stop bleeding in accident victims and very break up kidney stones and things like that. Infrasound is kind of really low frequencies that we can't hear that aren't aware of. Certain animals use it to communicate, like manatees and elephants. What I found intriguing is that even though we can't hear it, sound is mechanical energy, and we are often kind of aware of infrasound. And that many scientists think that it actually explains the whole sensing of ghostly presence phenomenon. There's a very famous tale. A guy's actually doing research on this, and it's from 1998, I believe, where he actually saw a ghost. He felt the prickling on the back of his neck, and he saw a ghost. And it turned out to be infrasound at a certain frequency resonates with the natural frequency of the eye, and basically causes you to hallucinate, causes an optical illusion, and the brain tries to make sense of that by creating this like visual illusion. I think that's actually very interesting. That's almost cooler than ghosts being.
+Recently, I've gotten very, very interested in a phenomenon known as infrasound. I mean, we're all familiar with ultrasound. It's used for imaging. It can actually you know stop bleeding in accident victims and very break up kidney stones and things like that. Infrasound is kind of really low frequencies that we can't hear that aren't aware of. Certain animals use it to communicate, like manatees and elephants. What I found intriguing is that even though we can't hear it, sound is mechanical energy, and we are often kind of aware of infrasound. And that many scientists think that it actually explains the whole sensing of ghostly presence phenomenon. There's a very famous tale. A guy's actually doing research on this, and it's from 1998, I believe, where he actually saw a ghost. He felt the prickling on the back of his neck, and he saw a ghost. And it turned out to be infrasound at a certain frequency resonates with the natural frequency of the eye, and basically causes you to hallucinate, causes an optical illusion, and the brain tries to make sense of that by creating this like visual illusion. I think that's actually very interesting. That's almost cooler than ghosts being.
 
 [01:44:48] Art Bell:  
 So there goes the ghosts.
@@ -1591,7 +1591,7 @@ No, no, I really haven't. They've done some amazing things with that. I mean, th
 That's right.
 
 [02:02:31] Jennifer Ouellette:  
-But they actually, yeah, you can use magnetic fields and manipulate them to make them strong enough to support the weight of, say, a mouse or a frog or something. It's not anti gravity. It's not anti gravity. Has a very very specific meaning in a physics context, and that's not what this is. It sure looks like it, but it's not.
+But they actually, yeah, you can use magnetic fields and manipulate them to make them strong enough to support the weight of, say, a mouse or a frog or something. It's not anti gravity. It's not anti gravity. Has a very, very specific meaning in a physics context, and that's not what this is. It sure looks like it, but it's not.
 
 [02:02:51] Art Bell:  
 Is there likely ever to be, as the name would suggest, anti gravity?

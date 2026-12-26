@@ -953,7 +953,7 @@ Probably through their realtor is the only thing I can think of.
 I would imagine.
 
 [00:48:52] Caller 4 (Jean):  
-So anyway, my sister and I went over, and the gentleman's father was very upset, very very agitated, and it was quite obvious that we weren't really welcome there. But the young couple, they took us down to the basement, and they had been seeing this image down there, of a very tall young man with dark hair, but he had something shiny on his left breast, like a police badge.
+So anyway, my sister and I went over, and the gentleman's father was very upset, very, very agitated, and it was quite obvious that we weren't really welcome there. But the young couple, they took us down to the basement, and they had been seeing this image down there, of a very tall young man with dark hair, but he had something shiny on his left breast, like a police badge.
 
 [00:49:20] Art Bell:  
 Oh my!

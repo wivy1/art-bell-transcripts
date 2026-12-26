@@ -3074,7 +3074,7 @@ We had better be very careful about Quebec. I believe that Canada will hold toge
 That's what I said. It's going to be by the skin of its teeth.
 
 [03:18:35] Dannion Brinkley:  
-But what we better pay attention to is Canada is the true melting pot of the northern hemisphere, and these divisions are very very possible to come into existence, but I believe because Canada is the melting pot and it's showing its growth from the Chinese influx into B.C. to the the Quebec, the way Quebec sees itself as a monetary power, even into the eastern in Toronto in that area. These are three complete different sections. There's English and American, I mean English and European in the eastern part. There's Asian in the western part, and in the center is Quebec. This is the real place where you can watch what's going to happen in the world by watching how we integrate Chinese, how the French and the European of the Quebec and of the.
+But what we better pay attention to is Canada is the true melting pot of the northern hemisphere, and these divisions are very, very possible to come into existence, but I believe because Canada is the melting pot and it's showing its growth from the Chinese influx into B.C. to the the Quebec, the way Quebec sees itself as a monetary power, even into the eastern in Toronto in that area. These are three complete different sections. There's English and American, I mean English and European in the eastern part. There's Asian in the western part, and in the center is Quebec. This is the real place where you can watch what's going to happen in the world by watching how we integrate Chinese, how the French and the European of the Quebec and of the.
 
 [03:19:24] Art Bell:  
 They're actually doing very well with it in Western Canada. It's worked out very well.
@@ -3134,7 +3134,7 @@ It was fabulous.
 All right.
 
 [03:20:10] Caller 20 (Cindy):  
-It was really really good.
+It was really, really good.
 
 [03:20:11] Dannion Brinkley:  
 So you got to get Art to let me do a whole program on just being able to do that kind of thing.

@@ -977,7 +977,7 @@ Well, we've got enough people out there right now that I'm sure enough of them w
 In this hemisphere, yeah.
 
 [01:42:53] Art Bell:  
-Yeah. So you've got a compass, folks. You can actually, if you're able to position your bed, give it a try for a couple of weeks or a month and report back to me. And I'd be very very curious myself. I think we're connected to the earth, and I the Native Americans think that I just my intuition tells me it is true. So this really is worth a try. And you think in addition there's some protection from some of the more negative influences.
+Yeah. So you've got a compass, folks. You can actually, if you're able to position your bed, give it a try for a couple of weeks or a month and report back to me. And I'd be very, very curious myself. I think we're connected to the earth, and I the Native Americans think that I just my intuition tells me it is true. So this really is worth a try. And you think in addition there's some protection from some of the more negative influences.
 
 [01:43:23] Gordon-Michael Scallion:  
 I think so. You know, it's kind of like a nightly tune-up. You know, we've got a you know a 6- to 8-hour repair cycle. You know, while we're sleeping, our parts of our body are being repaired. You know, the lower trunk in particular is being repaired as we sleep.

@@ -2171,7 +2171,7 @@ I'm sorry.
 It's not my invisibility. I'm reading a story here on the scientists that are doing this.
 
 [02:35:01] Caller 31 (Troy):  
-Well, the current invisibility that we have, which is it can make you invisible to things like radar, visible light, microwave, and these are all forms of energy. However, though, it does not get you around your physical properties, which are things like, believe it or not, each and every one of us has a small gravimetric field which can be detected. It's very very difficult to do it on something as small as a human, but it can be done. I mean, obviously it's a lot easier on planets and such. The other thing is, anytime that a physical entity moves through any kind of body, whether it's a body of water, a body of gas, or whatever, it leaves a wake. And an example of this is if you've ever stood on the side of the road and had a big rig go by, and you get that blast of air.
+Well, the current invisibility that we have, which is it can make you invisible to things like radar, visible light, microwave, and these are all forms of energy. However, though, it does not get you around your physical properties, which are things like, believe it or not, each and every one of us has a small gravimetric field which can be detected. It's very, very difficult to do it on something as small as a human, but it can be done. I mean, obviously it's a lot easier on planets and such. The other thing is, anytime that a physical entity moves through any kind of body, whether it's a body of water, a body of gas, or whatever, it leaves a wake. And an example of this is if you've ever stood on the side of the road and had a big rig go by, and you get that blast of air.
 
 [02:35:57] Art Bell:  
 Sure.

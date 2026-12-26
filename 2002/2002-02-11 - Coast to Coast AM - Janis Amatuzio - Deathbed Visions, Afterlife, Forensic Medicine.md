@@ -583,7 +583,7 @@ That's a long time.
 Yes.
 
 [00:57:52] Art Bell:  
-Okay, we've got a break coming up. When we get back, I would very very much like to hear some of those stories. It sounds as though you and I are in very much the same sort of evolution of thinking about death. It's happened to me just by doing this program and interviewing people like Pam Reynolds and many, many others. Pam Reynolds was just sort of the clincher for me. But you know, this is a relatively big story. Maybe you know the biggest story in the entire world. Whether or not our mortal existence is all there is doesn't get any bigger than that, does it?
+Okay, we've got a break coming up. When we get back, I would very, very much like to hear some of those stories. It sounds as though you and I are in very much the same sort of evolution of thinking about death. It's happened to me just by doing this program and interviewing people like Pam Reynolds and many, many others. Pam Reynolds was just sort of the clincher for me. But you know, this is a relatively big story. Maybe you know the biggest story in the entire world. Whether or not our mortal existence is all there is doesn't get any bigger than that, does it?
 
 [00:58:28] Janis Amatuzio:  
 Yes, that's it. That is the ultimate question.

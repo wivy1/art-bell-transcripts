@@ -1218,7 +1218,7 @@ Hi. This is Zach. I'm from Bakersfield, California, and Art. I just want to say 
 Thank you.
 
 [01:58:42] Caller 14 (Zach):  
-And also, last time it snowed in Bakersfield, I can remember was in 1989, and there hasn't been more than six inches since 1932. And I think that's pretty strange, don't you? The connection between the two, what you were saying about the Air Force controlling the weather, and that the fact that it hasn't snowed since that long is very very odd to me. Also, McFarland, which is right outside, you know, it's in Kern County. They've been coming down with all sorts of respiratory illnesses. They're just rampant. I remember when the hospitals were all full in Bakersfield because my grandma just happened to be in the hospital at that time.
+And also, last time it snowed in Bakersfield, I can remember was in 1989, and there hasn't been more than six inches since 1932. And I think that's pretty strange, don't you? The connection between the two, what you were saying about the Air Force controlling the weather, and that the fact that it hasn't snowed since that long is very, very odd to me. Also, McFarland, which is right outside, you know, it's in Kern County. They've been coming down with all sorts of respiratory illnesses. They're just rampant. I remember when the hospitals were all full in Bakersfield because my grandma just happened to be in the hospital at that time.
 
 [01:59:27] Art Bell:  
 Mm-hmm.

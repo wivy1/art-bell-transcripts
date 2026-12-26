@@ -856,7 +856,7 @@ Oh, Andy, that's so creepy.
 It is.
 
 [01:05:34] Art Bell:  
-All right. Thank you very very much. That is a creepy story. It really is. Can you imagine being told not to do something by your daughter who could not possibly have known that you were doing it? Oh boy, that's creepy. All right, it's about that time. We'll pause here. No, wait a minute. I already did that, didn't I? Let's do this. There you go. Let's pause. It's Spooky Matter on Halloween night. It's solidly dark here now on the West Coast, as it should be.
+All right. Thank you very, very much. That is a creepy story. It really is. Can you imagine being told not to do something by your daughter who could not possibly have known that you were doing it? Oh boy, that's creepy. All right, it's about that time. We'll pause here. No, wait a minute. I already did that, didn't I? Let's do this. There you go. Let's pause. It's Spooky Matter on Halloween night. It's solidly dark here now on the West Coast, as it should be.
 
 [01:07:53] Ross Mitchell (recording):  
 If you have a serious Dark Matter to share, be not in fear as you dial 855-REAL-UFO. That's 855-732-5836.
@@ -1314,7 +1314,7 @@ Huh.
 It was a little disturbing because.
 
 [01:39:39] Art Bell:  
-No, that's not a little disturbing, hon. That's really really disturbing. And you know, once I'm digging in my backyard and I start finding bones, that's it. I stop. I call the police. But you found once again. How many bones, please?
+No, that's not a little disturbing, hon. That's really, really disturbing. And you know, once I'm digging in my backyard and I start finding bones, that's it. I stop. I call the police. But you found once again. How many bones, please?
 
 [01:39:55] Caller 15 (Stella):  
 I'd say about fifty. There's probably near a full like set of teeth, and several large. I'm gonna assume they're like phalanges, finger bones, you know. And but they're all. It doesn't look like somebody just. My friends tell me, "Oh, well, a long time ago, people would just bury their loved ones in their yard if they couldn't afford a funeral." And I said, "Well, that sounds a little odd to me, anyways." But if they're all in like hacked up pieces, which doesn't, there's no. I try to rationalize it, like, well, I can't really actually
@@ -2223,7 +2223,7 @@ Well, no, and plus all four of us were together, so it's not like somebody was t
 Yeah,
 
 [03:12:59] Caller 33 (Scott):  
-Yeah, yeah. Yeah, and then you know that you know we were all kind of freaked out at the time. I was like I said, I was like 20 at the time, and then the next day, my friend Jerry took us down to the basement of the lighthouse, and he dragged out all these old logs, all the logbooks from the lighthouse, from when the Coast Guard kept it, and from when civilians kept it. And if you go through page after page, and over the years there were many many entries of people writing down entries where ghostly things had happened, and some of them were just like standard ghostly stuff, like you know doors slamming and creaking noises and stuff. But the really cool ones were like entire floors would be painted, or brass would be polished, or stuff like that. And it was almost like this guy, this dead lighthouse keeper who threw himself off the top of the lighthouse, was haunting it and was trying to keep the place up, you know, kind of like you know, keep up his old duties. So
+Yeah, yeah. Yeah, and then you know that you know we were all kind of freaked out at the time. I was like I said, I was like 20 at the time, and then the next day, my friend Jerry took us down to the basement of the lighthouse, and he dragged out all these old logs, all the logbooks from the lighthouse, from when the Coast Guard kept it, and from when civilians kept it. And if you go through page after page, and over the years there were many, many entries of people writing down entries where ghostly things had happened, and some of them were just like standard ghostly stuff, like you know doors slamming and creaking noises and stuff. But the really cool ones were like entire floors would be painted, or brass would be polished, or stuff like that. And it was almost like this guy, this dead lighthouse keeper who threw himself off the top of the lighthouse, was haunting it and was trying to keep the place up, you know, kind of like you know, keep up his old duties. So
 
 [03:14:01] Art Bell:  
 That sounds like that's exactly right, and that is what occurred. And obviously, it was haunted. There are haunted places, right? And isn't it interesting that he had books, logs of prior hauntings. That would be eerie, wouldn't it? Really eerie to sit down after that had happened to you and begin reading of the years of hauntings. Wild stuff. All right, Kansas brings, Joe. Hi. Hold on. Hello. Going once.

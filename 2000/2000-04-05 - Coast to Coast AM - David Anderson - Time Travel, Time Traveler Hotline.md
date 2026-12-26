@@ -1190,7 +1190,7 @@ Yeah. You know, sometimes I wish I didn't have to say those four words, but it i
 Holy smokes, well, excuse me, but this is going to be breaking news for a lot of people, Doctor. I mean, that we can even do this. It's certainly news for me, and I didn't expect you to tell me this tonight. I thought you would be a theoretical research group only, not actually involved in the hardware. And so, what you're saying tonight is a total blow away for a lot of people. You understand that?
 
 [00:53:30] David Anderson:  
-Again, I understand that, and I guess I would let people know as well. As much as we have seen progress, like I said, we have many many challenges. We see the benefit to the medical community. The organ preservation experimentation that we're doing right now, that's a stepping stone. Like I said, the medical community has their eye on the possibility of eventually stasis field and disease regression.
+Again, I understand that, and I guess I would let people know as well. As much as we have seen progress, like I said, we have many, many challenges. We see the benefit to the medical community. The organ preservation experimentation that we're doing right now, that's a stepping stone. Like I said, the medical community has their eye on the possibility of eventually stasis field and disease regression.
 
 [00:53:54] Art Bell:  
 Sure.

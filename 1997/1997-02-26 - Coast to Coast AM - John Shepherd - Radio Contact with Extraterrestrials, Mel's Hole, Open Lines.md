@@ -212,7 +212,7 @@ Okay, it's what it is. It's basically the audio frequency, from 40 hertz to 25 k
 Exactly.
 
 [00:27:09] John Shepherd:  
-That is standard radio theory, and I don't dismiss it in any way. But what I did attempt to do here was try to make up or compensate somewhat for that fact by increasing the potential emitted electrical field by increasing the voltage very very high, and using what I had for space and antennas to try to send the signal out by increasing the potential of the dipole, the signal is fed to that to 60 or 100,000 volts. You get an impedance match, a better match, kind of like Nikola Tesla was doing, where he increased the voltage so much that it coupled with the air. It becomes a better impedance match that way.
+That is standard radio theory, and I don't dismiss it in any way. But what I did attempt to do here was try to make up or compensate somewhat for that fact by increasing the potential emitted electrical field by increasing the voltage very, very high, and using what I had for space and antennas to try to send the signal out by increasing the potential of the dipole, the signal is fed to that to 60 or 100,000 volts. You get an impedance match, a better match, kind of like Nikola Tesla was doing, where he increased the voltage so much that it coupled with the air. It becomes a better impedance match that way.
 
 [00:27:54] Art Bell:  
 All right, there is a photograph on the website with you standing there and a large antenna in the background that apparently is perched on a tower. And ever since I've seen that, I've been. What is that?

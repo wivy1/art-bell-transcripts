@@ -422,7 +422,7 @@ Yeah, it should be. But we could do it. Anyway, I have two things. First of all,
 Yes.
 
 [00:32:30] Caller 7:  
-And considering that I'm a pre baby boomer, I can remember from when I was a child. I don't remember how young I was at the time, but you came from a baby deficit time then. Yeah. Okay. Anyway. I can remember the contrails in the air and maintaining their shape for very very long periods of time. Mmm. Maybe 20 minutes.
+And considering that I'm a pre baby boomer, I can remember from when I was a child. I don't remember how young I was at the time, but you came from a baby deficit time then. Yeah. Okay. Anyway. I can remember the contrails in the air and maintaining their shape for very, very long periods of time. Mmm. Maybe 20 minutes.
 
 [00:33:05] Art Bell:  
 Oh yeah, well, depending on the atmosphere, that can certainly occur. It can still occur today, but chemtrails are a very different story from a white puffy little contrail. Very different. I mean, the sky can turn dirty, oily. You can get rainbow effects in the sky, that sort of thing, indicating there's a lot more in it than just you know, water mist.

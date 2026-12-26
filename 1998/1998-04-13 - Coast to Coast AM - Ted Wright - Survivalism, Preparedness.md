@@ -914,7 +914,7 @@ You know that sounds crazy, but it's not. I saw a 60 Minutes piece indicating th
 Yes.
 
 [01:02:48] Art Bell:  
-That the Midwest, given the right conditions, could once again, very very quickly, turn into the dust bowl that we once had.
+That the Midwest, given the right conditions, could once again, very, very quickly, turn into the dust bowl that we once had.
 
 [01:02:56] Ted Wright:  
 Now there's another aspect. Ah, when we have all these floods, these sewage plants and other contaminants are in the water, and they spread all over the growing areas. They do. They soak into the ground. As soon as the soil is ripe, the farmer goes out and plants on it. But we don't know what the condition of that soil is.
@@ -1538,7 +1538,7 @@ Yes.
 Three bedroom.
 
 [01:46:52] Ted Wright:  
-Yes. And you do it by digging into the side of a hill or terrain, and you line the hole with plastic, and then you start building a frame inside, and it's very insulated and it's very very nice. Now, we have to clarify semantics on underground, Art. Are we talking about 20 feet underground, or are we talking about in the side of a hill with the front of the house level with the hill and the rest of the house inside it?
+Yes. And you do it by digging into the side of a hill or terrain, and you line the hole with plastic, and then you start building a frame inside, and it's very insulated and it's very, very nice. Now, we have to clarify semantics on underground, Art. Are we talking about 20 feet underground, or are we talking about in the side of a hill with the front of the house level with the hill and the rest of the house inside it?
 
 [01:47:22] Art Bell:  
 Well, I presume that's what you're talking about.

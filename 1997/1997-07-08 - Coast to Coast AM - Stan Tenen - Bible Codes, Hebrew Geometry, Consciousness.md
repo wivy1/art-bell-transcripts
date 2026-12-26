@@ -1013,7 +1013,7 @@ So it's not the face per se that that convinces me. The geometry. It's the hand 
 All right.
 
 [02:11:38] Stan Tenen:  
-And also to be explicit, I found that that mathematical analysis very very intriguing and very very important. But the clincher for me is the fractal imagery photographs that are in Carlotto's book on Mars, which show that the face and some of the other objects in the area are quite anomalous when they're analyzed using fractal methods of analysis, which we've only recently developed. And so that combination of circumstances, I find is very very intriguing and suggestive. I'm hoping that one of these NASA missions to Mars is going to actually go back and have a good look.
+And also to be explicit, I found that that mathematical analysis very, very intriguing and very, very important. But the clincher for me is the fractal imagery photographs that are in Carlotto's book on Mars, which show that the face and some of the other objects in the area are quite anomalous when they're analyzed using fractal methods of analysis, which we've only recently developed. And so that combination of circumstances, I find is very, very intriguing and suggestive. I'm hoping that one of these NASA missions to Mars is going to actually go back and have a good look.
 
 [02:12:18] Art Bell:  
 Is it possible? This is a reach, but let me just open it up. That there was, whether there's water, was water. There very well could have been life. Obviously, the suggestion is there was life on Mars, intelligent at one time. What's there is too geometrically similar to what's here to not suggest that there was intelligent life there at one time. So, do you?

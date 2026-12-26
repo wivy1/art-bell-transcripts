@@ -933,7 +933,7 @@ Well, I'll tell you, scientific research is a contact sport.
 Yeah, really.
 
 [01:03:52] John Dvorak:  
-And you better have a helmet on because things will get very very heavy sometimes.
+And you better have a helmet on because things will get very, very heavy sometimes.
 
 [01:04:01] Art Bell:  
 Yes. Yes, I suppose so. I don't know whether

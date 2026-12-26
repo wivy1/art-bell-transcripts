@@ -95,7 +95,7 @@ So, do they honestly call it the broom closet?
 Yes, that's how we refer to it. Coming out of the broom closet.
 
 [00:11:18] Art Bell:  
-That's great. Okay. Oh God. Yes. When I originally advertised, I sort of said, well, you know, I want a cauldron stirring, spell casting, broom riding witch. And you are as close as it gets. Now, did you hear the many many interviews I did with Evelyn Paglini?
+That's great. Okay. Oh God. Yes. When I originally advertised, I sort of said, well, you know, I want a cauldron stirring, spell casting, broom riding witch. And you are as close as it gets. Now, did you hear the many, many interviews I did with Evelyn Paglini?
 
 [00:11:42] Debbie Anderson:  
 I heard very many of them. Yes. She was an amazing woman and such a great loss. She was such a wonderful teacher. And because of people like Dr. Paglini, it makes it easier for people like me to be out of the broom closet as a witch. She. Because she did so much good.

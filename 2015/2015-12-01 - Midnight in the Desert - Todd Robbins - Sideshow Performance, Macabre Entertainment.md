@@ -31,7 +31,7 @@ Okay. So
 Let me just say that it's an honor to be on with you because you're a true original. But I have to say it is one of the greatest honors of my life that the fact that you find what I do weird. You that have encountered everything and have met everyone and have been to the four corners of our world and found all the strange things. To think what I do is unusual, I find that a high honor, high praise indeed.
 
 [00:11:24] Art Bell:  
-Well, then definitely feel honored because I mean what you do is weird. A lot of it is just you know really really interesting and right down sort of the path that I travel on a nightly basis. But yeah, some of what you do is weird, Todd. You've got to admit it.
+Well, then definitely feel honored because I mean what you do is weird. A lot of it is just you know really, really interesting and right down sort of the path that I travel on a nightly basis. But yeah, some of what you do is weird, Todd. You've got to admit it.
 
 [00:11:39] Todd Robbins:  
 Yes, I like to jokingly say it's a pathetic plea for attention, but it gets it.
@@ -1650,7 +1650,7 @@ Demonic magic?
 Yeah.
 
 [02:08:21] Todd Robbins:  
-I don't. I'm not exactly clear. I mean, there's there is a kind of a dark form of magic called bizarre magic, which often affects people on a kind of a different level. It's not about your polite applause so much. It is drop jaw awe and often dread that because they're doing some really some very very dark things that are more shocking than really entertaining. So if that's what you're talking about, yeah, I do do know of folks that do that kind of stuff. But demonic magic, I'm not quite. I'm not really familiar with that.
+I don't. I'm not exactly clear. I mean, there's there is a kind of a dark form of magic called bizarre magic, which often affects people on a kind of a different level. It's not about your polite applause so much. It is drop jaw awe and often dread that because they're doing some really some very, very dark things that are more shocking than really entertaining. So if that's what you're talking about, yeah, I do do know of folks that do that kind of stuff. But demonic magic, I'm not quite. I'm not really familiar with that.
 
 [02:09:03] Art Bell:  
 So, caller, what are you talking about?

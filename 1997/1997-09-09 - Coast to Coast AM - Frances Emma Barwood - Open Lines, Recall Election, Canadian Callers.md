@@ -197,7 +197,7 @@ Oh my!
 I know it's coming. I did it with my last book, you know. I did a an audio tape, and it's like reliving the whole thing again. And if they will do it, oh, I'll do. Listen, I'll call in the morning. Thank you.
 
 [00:31:16] Caller 3 (Ann):  
-Wonderful. Well, I'm enjoying your open lines tonight, and I've tried to get through many many nights. As a matter of fact, I got through twice tonight, but the lady recording cut me off. You know, your party hasn't answered.
+Wonderful. Well, I'm enjoying your open lines tonight, and I've tried to get through many, many nights. As a matter of fact, I got through twice tonight, but the lady recording cut me off. You know, your party hasn't answered.
 
 [00:31:31] Art Bell:  
 I know.

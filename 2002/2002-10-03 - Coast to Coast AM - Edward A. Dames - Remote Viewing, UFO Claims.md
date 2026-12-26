@@ -1225,7 +1225,7 @@ No, no, no. We're looking at what the foreign terrorist. We first we have to est
 Yes.
 
 [01:39:05] Edward A. Dames:  
-This is where we put our money on that. I won't tell you why we're not going after the terrorists themselves, because it will give it would give something away to terrorists that we don't want to talk about. It would give them an advantage, but we can look at their targets very very easily.
+This is where we put our money on that. I won't tell you why we're not going after the terrorists themselves, because it will give it would give something away to terrorists that we don't want to talk about. It would give them an advantage, but we can look at their targets very, very easily.
 
 [01:39:26] Art Bell:  
 Well, when you make public one of their targets, does that change the net result?

@@ -159,7 +159,7 @@ Well, I'm open.
 Taking the fifth.
 
 [00:55:26] Michio Kaku:  
-You see, some people there's something called the giggle factor. When you ask a scientist about flying saucers, about God, about evil and stuff like that, the reaction, their reaction is basically to giggle. I don't believe in giggling. I believe that we know we should take some of these questions very very seriously, and we shouldn't simply you know snicker like unfortunately some of my friends do.
+You see, some people there's something called the giggle factor. When you ask a scientist about flying saucers, about God, about evil and stuff like that, the reaction, their reaction is basically to giggle. I don't believe in giggling. I believe that we know we should take some of these questions very, very seriously, and we shouldn't simply you know snicker like unfortunately some of my friends do.
 
 [00:55:53] Art Bell:  
 Oh.

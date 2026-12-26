@@ -795,7 +795,7 @@ All right, on that note, we've got a pause. Top of the hour. You're listening to
 Back now to Dave Talbott. Dave, we were talking about the vilification of Velikovsky, and when did- do you think that regular science and scientists vilified Velikovsky because his theories seemed to validate biblical explanations?
 
 [01:17:00] Dave Talbott:  
-I do think that that was one of the reasons, and they said so explicitly. I think there were other reasons as well. I think every leading scientist of the day was entrenched in a framework that had existed by inertia for many many decades, and life's work was invested in those theoretical frameworks. Textbooks were written, classes were taught, with these theoretical frameworks leading the way.
+I do think that that was one of the reasons, and they said so explicitly. I think there were other reasons as well. I think every leading scientist of the day was entrenched in a framework that had existed by inertia for many, many decades, and life's work was invested in those theoretical frameworks. Textbooks were written, classes were taught, with these theoretical frameworks leading the way.
 
 Velikovsky was proposing to remove the rug entirely, and they just felt that that was completely untenable, and it was just too preposterous to even take the time to read. So the denunciations of Velikovsky generally were written by scientists who had not even read his book. That's how horrendous that controversy really was.
 

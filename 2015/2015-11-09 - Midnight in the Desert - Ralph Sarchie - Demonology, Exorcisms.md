@@ -1079,7 +1079,7 @@ I have it.
 Yes, you do. Would that be posted somewhere or somewhere somebody could look at it? I'm really interested.
 
 [01:57:27] Ralph Sarchie:  
-No, you know what? At this particular point, those in those days, people did not want anybody to know who they were. Confidentiality was a very very important thing to the people you know that that came to me for help. This day in this day and age is a little different. Everybody wants to seem to you know to get on TV and to let the world know you know that they're suffering from diabolical activity. Things have changed, but you know I took the video. I have it. I gave it to Marty Stalker to incorporate into Hostage to the Devil.
+No, you know what? At this particular point, those in those days, people did not want anybody to know who they were. Confidentiality was a very, very important thing to the people you know that that came to me for help. This day in this day and age is a little different. Everybody wants to seem to you know to get on TV and to let the world know you know that they're suffering from diabolical activity. Things have changed, but you know I took the video. I have it. I gave it to Marty Stalker to incorporate into Hostage to the Devil.
 
 [01:58:07] Art Bell:  
 Oh, really?

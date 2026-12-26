@@ -2372,7 +2372,7 @@ All right,
 The link off the website `www.roswellrods.com`.
 
 [02:31:48] Art Bell:  
-Ah, right. We've got a link, of course, on my website to you, but again, anybody who's seriously interested in a story, and you know what, television should really really be interested in this because there's so much visual. TV needs visual, and you guys have definitely got visual.
+Ah, right. We've got a link, of course, on my website to you, but again, anybody who's seriously interested in a story, and you know what, television should really, really be interested in this because there's so much visual. TV needs visual, and you guys have definitely got visual.
 
 [02:32:06] Jose Escamilla:  
 We got the stuff. The stuff enough. You got proof.

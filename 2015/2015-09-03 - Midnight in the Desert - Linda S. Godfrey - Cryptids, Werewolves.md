@@ -620,7 +620,7 @@ Oh yeah. There you go. Now, take a good look at the blow up of the size of that 
 Mhm.
 
 [01:16:19] Art Bell:  
-That is big. That's really really big.
+That is big. That's really, really big.
 
 [01:16:23] Linda S. Godfrey:  
 It is.

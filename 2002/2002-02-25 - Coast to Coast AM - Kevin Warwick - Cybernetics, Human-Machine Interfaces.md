@@ -1327,7 +1327,7 @@ Oh, sure. Yeah, sure. Yes.
 Oh gosh.
 
 [01:46:35] Kevin Warwick:  
-Yeah, yeah. But I accept that. I mean, hopefully it won't be too great, but there will be something for sure. Yeah. But as a scientist, it's important to have a look. The gentleman that just spoke. I mean, what we're doing hopefully will help research in that area. So years to come, the spinal stimulators will be that bit better. Will be that bit more improved, and so on. That if we can contribute in that area, just a small amount, then I'll be very very happy.
+Yeah, yeah. But I accept that. I mean, hopefully it won't be too great, but there will be something for sure. Yeah. But as a scientist, it's important to have a look. The gentleman that just spoke. I mean, what we're doing hopefully will help research in that area. So years to come, the spinal stimulators will be that bit better. Will be that bit more improved, and so on. That if we can contribute in that area, just a small amount, then I'll be very, very happy.
 
 [01:47:02] Art Bell:  
 Professor, when do you believe, based on when the operation is going to occur, when do you believe that you will have results sufficient to talk about? How long will it be?

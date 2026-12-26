@@ -128,7 +128,7 @@ We're going to keep our mouths shut, and maybe the fact that they ignore it send
 It was.
 
 [00:13:28] Whitley Strieber:  
-Yeah, indeed, that we begin to do things that say no, we're ready to do something. We're not going to ignore this anymore, and I think we should build that, and we should do more of it because in the years, the 11 years I had of close encounters with the visitors, a lot of close encounters, a lot of them. I learned that they are very very adept at picking up thought. They do it as naturally as we pick up vocal sounds, just as easily.
+Yeah, indeed, that we begin to do things that say no, we're ready to do something. We're not going to ignore this anymore, and I think we should build that, and we should do more of it because in the years, the 11 years I had of close encounters with the visitors, a lot of close encounters, a lot of them. I learned that they are very, very adept at picking up thought. They do it as naturally as we pick up vocal sounds, just as easily.
 
 [00:14:01] Art Bell:  
 Oh, Whitley, I've got to ask you now. On two occasions, I've had the opportunity to interview this fellow Jim Sparks, and I wonder if you heard the programs either one of them.
@@ -396,7 +396,7 @@ That's correct. Now, I should say that I wasn't involved in this. But the whole 
 Do you know how they did that and what the results were?
 
 [00:51:17] Nick Pope:  
-Yes, it's in a sense it's a story of triumph and tragedy. The triumph, I think, is that the ministry was prepared to do this at all. There have been many people here who say that it was a waste of time and money, and of course the defence budget is under huge pressure. There are many many competing responsibilities. The situation in Iraq and Afghanistan, of course, amongst other things. But I think it's commendable that the government was prepared to think outside the box like this and dare perhaps to speculate about well about the unknown.
+Yes, it's in a sense it's a story of triumph and tragedy. The triumph, I think, is that the ministry was prepared to do this at all. There have been many people here who say that it was a waste of time and money, and of course the defence budget is under huge pressure. There are many, many competing responsibilities. The situation in Iraq and Afghanistan, of course, amongst other things. But I think it's commendable that the government was prepared to think outside the box like this and dare perhaps to speculate about well about the unknown.
 
 [00:52:03] Art Bell:  
 Well, that's way outside the box, right? How did they actually conduct the study?
@@ -898,7 +898,7 @@ Hold on a sec, caller. Hold on a sec, Nick.
 I believe this involved the police helicopter at Brighton.
 
 [02:14:13] Caller 4 (Tim):  
-Absolutely, yes, and my question is tonight is that although the film was taken and I mean it was very very apparent that the security personnel involved that were following this thing they were extremely agitated and excited. It was as if they really had found something that was really out of you know their normal realm of experience. And to my knowledge, it left British airspace, and that's about all I know. Do you know whatever happened with that? And that, like I said, that. Pardon me. After seeing the film and reading on the website, Art, what it was about, nothing ever else was said about it.
+Absolutely, yes, and my question is tonight is that although the film was taken and I mean it was very, very apparent that the security personnel involved that were following this thing they were extremely agitated and excited. It was as if they really had found something that was really out of you know their normal realm of experience. And to my knowledge, it left British airspace, and that's about all I know. Do you know whatever happened with that? And that, like I said, that. Pardon me. After seeing the film and reading on the website, Art, what it was about, nothing ever else was said about it.
 
 [02:15:12] Art Bell:  
 All right. Well, Tim, he's obviously familiar with the story. Nick.

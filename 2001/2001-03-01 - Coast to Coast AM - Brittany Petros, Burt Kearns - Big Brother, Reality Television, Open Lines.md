@@ -1252,7 +1252,7 @@ That was Mel's Hole, actually.
 Mel's Hole.
 
 [01:21:52] Art Bell:  
-Actually, you all came in and did a profile of me that was very very well done. I still think it's one of the best profiles that was done, along with the one NBC did for the Today Show. But it was really really a nice profile, and I enjoyed your people. And yes, then when Mel's Hole came along, y'all actually went up to Washington and did an investigation.
+Actually, you all came in and did a profile of me that was very very well done. I still think it's one of the best profiles that was done, along with the one NBC did for the Today Show. But it was really, really a nice profile, and I enjoyed your people. And yes, then when Mel's Hole came along, y'all actually went up to Washington and did an investigation.
 
 [01:22:12] Burt Kearns:  
 Yeah, I wanted to find that hole.

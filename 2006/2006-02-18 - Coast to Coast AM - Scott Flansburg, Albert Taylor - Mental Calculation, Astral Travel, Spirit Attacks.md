@@ -1273,7 +1273,7 @@ The psychiatrist, of course, Albert would say. Look, even with regard to the bit
 Right.
 
 [01:21:56] Art Bell:  
-The mind, the human mind is a very very powerful thing, and if it believes that it's been attacked, it will actually produce marks and bruises and things like that.
+The mind, the human mind is a very, very powerful thing, and if it believes that it's been attacked, it will actually produce marks and bruises and things like that.
 
 [01:22:08] Albert Taylor:  
 Right.
@@ -1318,7 +1318,7 @@ They go burn sage. I'm not sure about the prayer that they say. They burn some t
 Sounds almost like it sounds almost like an exorcism of sorts.
 
 [01:24:22] Albert Taylor:  
-Yeah, to some degree, I guess maybe it's closely related, because it is something very very negative and very destructive. And they seem to be they. And also, what they do is what we do is we empower the person so that they don't. They realize that they don't have to be a victim, and that all those things together has had some positive results, where the people have no longer been victims and reported that the phenomenon and attacks have ceased in 80%. But like I said, there's was one a couple women that she called me from Vegas. She was on vacation with her husband at 2 o'clock in the morning, and was telling me that it was still attacking. And there's nothing we could do for her.
+Yeah, to some degree, I guess maybe it's closely related, because it is something very, very negative and very destructive. And they seem to be they. And also, what they do is what we do is we empower the person so that they don't. They realize that they don't have to be a victim, and that all those things together has had some positive results, where the people have no longer been victims and reported that the phenomenon and attacks have ceased in 80%. But like I said, there's was one a couple women that she called me from Vegas. She was on vacation with her husband at 2 o'clock in the morning, and was telling me that it was still attacking. And there's nothing we could do for her.
 
 [01:25:03] Art Bell:  
 I know, Albert. I get the calls. I talk to the women. It's true. And that's when I started doing programs on these attacks. I started realizing, oh my God, this is real. Not only is it real, but it's really prevalent.

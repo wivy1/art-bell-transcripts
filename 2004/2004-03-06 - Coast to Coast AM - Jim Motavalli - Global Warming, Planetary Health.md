@@ -559,7 +559,7 @@ Well, let me just comment on that idea that what we're experiencing is a natural
 Right.
 
 [00:53:43] Jim Motavalli:  
-Goes up and down, and it's very evenly up and down. But if you see it on a scale now, you'll see that from the period where we started burning coal and started using the internal combustion engine, you see an absolute straight line up. And if you see this on charts, it's very very disconcerting because you can see where we started doing this, and the temperature rise absolutely correlates with that. And we can tell what the climate was over time over the last 400,000 years because of ice cores that have been taken in the Antarctic. They are able to look at these ice cores to measure the quality or the quantity of carbon dioxide in the air.
+Goes up and down, and it's very evenly up and down. But if you see it on a scale now, you'll see that from the period where we started burning coal and started using the internal combustion engine, you see an absolute straight line up. And if you see this on charts, it's very, very disconcerting because you can see where we started doing this, and the temperature rise absolutely correlates with that. And we can tell what the climate was over time over the last 400,000 years because of ice cores that have been taken in the Antarctic. They are able to look at these ice cores to measure the quality or the quantity of carbon dioxide in the air.
 
 [00:54:25] Art Bell:  
 Sure.

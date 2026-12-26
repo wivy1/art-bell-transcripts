@@ -3151,7 +3151,7 @@ You're damn right, and move away as quick as possible.
 Anyways,
 
 [03:10:42] Caller 33 (Barry):  
-I wanted to mention here. We've got many many mediums of technology, and the gentleman who suggested radar, I think, was onto something. You know, say, for instance, that Guinness was a, you know, came out and was going to- you know, they're pretty thorough with their investigation before they're going to print you.
+I wanted to mention here. We've got many, many mediums of technology, and the gentleman who suggested radar, I think, was onto something. You know, say, for instance, that Guinness was a, you know, came out and was going to- you know, they're pretty thorough with their investigation before they're going to print you.
 
 [03:11:07] Art Bell:  
 Yeah, that's true.

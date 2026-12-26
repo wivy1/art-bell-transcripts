@@ -239,7 +239,7 @@ I don't think so, and I can't give you a lot of details, but there are still wit
 Oh.
 
 [00:19:09] John Kirby:  
-He seems to have remarkable connections. In fact, he told me two years ago that the Air Force was going to talk about a strange foreign aircraft. He called it as part of the explanation for Roswell, which turned out to be potentially the Japanese balloon experiments, and that turned out to be correct. And I don't know how he knew that two years in advance, but he apparently has good contacts in the government, and he tells me that records are still available, but the trick is finding them. So, a lot of us are really preoccupied with trying to find those. But it's very very difficult to chase down records.
+He seems to have remarkable connections. In fact, he told me two years ago that the Air Force was going to talk about a strange foreign aircraft. He called it as part of the explanation for Roswell, which turned out to be potentially the Japanese balloon experiments, and that turned out to be correct. And I don't know how he knew that two years in advance, but he apparently has good contacts in the government, and he tells me that records are still available, but the trick is finding them. So, a lot of us are really preoccupied with trying to find those. But it's very, very difficult to chase down records.
 
 [00:19:42] Art Bell:  
 What do you think's going on now? In other words, Area 51 now?

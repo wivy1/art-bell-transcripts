@@ -131,7 +131,7 @@ Won't that be good?
 Yeah, that's tremendous.
 
 [00:11:28] Kraig Kitchin:  
-That one of the great things that we've discovered in the last several months with your schedule and working around it is that there are some very very fascinating hosts that bring a different perspective. And if we can bring that on Saturday with one individual and on Sunday with another individual, the idea that there might be seven nights of exploration on the topics. I mean, just even listening to you on Friday night talk about another glacier coming off of the Ross Shelf,
+That one of the great things that we've discovered in the last several months with your schedule and working around it is that there are some very, very fascinating hosts that bring a different perspective. And if we can bring that on Saturday with one individual and on Sunday with another individual, the idea that there might be seven nights of exploration on the topics. I mean, just even listening to you on Friday night talk about another glacier coming off of the Ross Shelf,
 
 [00:11:56] Art Bell:  
 Unbelievable. Yes.

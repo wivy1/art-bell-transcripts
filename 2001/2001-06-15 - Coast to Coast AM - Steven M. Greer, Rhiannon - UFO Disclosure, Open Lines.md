@@ -1682,7 +1682,7 @@ Where it just kind of is thicker in the center and kind of drops down on the sid
 Right.
 
 [02:22:07] Caller 16:  
-I'm just I'm shaking right now just thinking about it. It was one of the most incredible things I've ever seen, if not the most. I know. I will never forget it. I'm actually hoping maybe there's some people out there that were with me at this time. It was absolutely incredible, and I actually do. I wanted to mention I know personally a very very good friend of mine who was back, back in D.C. just a couple weeks ago, who was speaking with the Congress people, and he's been writing to the senators and everything, and they told him they didn't know what to do with all this information they gave him. With Dr. Greer.
+I'm just I'm shaking right now just thinking about it. It was one of the most incredible things I've ever seen, if not the most. I know. I will never forget it. I'm actually hoping maybe there's some people out there that were with me at this time. It was absolutely incredible, and I actually do. I wanted to mention I know personally a very, very good friend of mine who was back, back in D.C. just a couple weeks ago, who was speaking with the Congress people, and he's been writing to the senators and everything, and they told him they didn't know what to do with all this information they gave him. With Dr. Greer.
 
 [02:22:50] Art Bell:  
 That's right. The only thing that's going to move it now, they're correct, is a massive letter-writing campaign, and I mean really, really massive. Everybody listening tonight has got to make up their mind that they're not going to sit this one out. They're actually going to write a letter.

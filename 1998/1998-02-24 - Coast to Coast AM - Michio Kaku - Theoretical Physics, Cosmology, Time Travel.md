@@ -488,7 +488,7 @@ Well, the experimental data that we have, okay, would take us to a few seconds a
 Yes.
 
 [00:38:09] Michio Kaku:  
-And we see this background radiation, which is the afterglow of the explosion. We've measured the afterglow, and by calculating how much afterglow there is, we can calculate the physics down to a few seconds after the Big Bang, when the universe is perhaps maybe the size of a bowling ball. Okay, when you get smaller than a bowling ball, then you start to have you have to invoke the unified field theory, which is what I work on. Okay, and we think that perhaps even smaller than a quark was a string, a very very tiny string, and the string existed in you know ten dimensional hyperspace. So the universe was much smaller than a bowling ball, much smaller than an apple, was basically the size of a string, which was, you know even smaller than a quark.
+And we see this background radiation, which is the afterglow of the explosion. We've measured the afterglow, and by calculating how much afterglow there is, we can calculate the physics down to a few seconds after the Big Bang, when the universe is perhaps maybe the size of a bowling ball. Okay, when you get smaller than a bowling ball, then you start to have you have to invoke the unified field theory, which is what I work on. Okay, and we think that perhaps even smaller than a quark was a string, a very, very tiny string, and the string existed in you know ten dimensional hyperspace. So the universe was much smaller than a bowling ball, much smaller than an apple, was basically the size of a string, which was, you know even smaller than a quark.
 
 [00:38:54] Art Bell:  
 Well then, professor, why are there not more Big Bangs?

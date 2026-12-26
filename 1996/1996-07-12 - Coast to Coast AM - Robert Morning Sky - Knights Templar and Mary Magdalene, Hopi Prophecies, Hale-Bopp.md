@@ -607,7 +607,7 @@ And again, not being someone who has any official status or position, I don't ha
 Yes,
 
 [01:00:12] Robert Morning Sky:  
-You know I found it quite an interesting paradox or contradiction because here I'm denied any status or position within my own tribe and I'm not petitioning or asking for that. I can live quite well with that, you know, fate. But to be then invited by other elders to stand with them and address this, I was very very proud. What obviously I was not able to attend the conference. I was very disappointed. But what I would say is that by and large, those individuals, the elders who
+You know I found it quite an interesting paradox or contradiction because here I'm denied any status or position within my own tribe and I'm not petitioning or asking for that. I can live quite well with that, you know, fate. But to be then invited by other elders to stand with them and address this, I was very, very proud. What obviously I was not able to attend the conference. I was very disappointed. But what I would say is that by and large, those individuals, the elders who
 
 [01:00:43] Caller 6 (Richard):  
 Are holding the star knowledge, One of the things I have discovered after the fact is that they did not attend the conference. That they themselves have had some difficulties. In fact, one of the elders who did speak at the conference, I was called just last week
@@ -1194,7 +1194,7 @@ Yes.
 exactly what he said.
 
 [01:43:35] Robert Morning Sky:  
-Yes, and he this this is a harbinger of Nibiru, and and my understanding, and unfortunately, I wish I had more contact with the gentleman. I I am not sure when he suggests the return of Nibiru occurs, but in a book that we published a few months ago called Prophecy, in it we link the Blue Star Kachina, the Mesopotamian goddess, the sun disk of the Egyptians, and Nibiru. We have an entire linguistic study on Nibiru and how, in fact, the term Nibiru is what gave birth to the term Nephilim, which is obviously a biblical term referring to the sons of the gods of long ago, and so I hesitate almost to mention it in the very very brief time. But Nibiru I suggest is linked with the Hale-Bopp comet, which is linked with Hopi prophecies, which ties in dramatically well with Mister Sitchin's work. I do not disagree with virtually anything he says. What we do disagree on are just minor interpretations of some old words.
+Yes, and he this this is a harbinger of Nibiru, and and my understanding, and unfortunately, I wish I had more contact with the gentleman. I I am not sure when he suggests the return of Nibiru occurs, but in a book that we published a few months ago called Prophecy, in it we link the Blue Star Kachina, the Mesopotamian goddess, the sun disk of the Egyptians, and Nibiru. We have an entire linguistic study on Nibiru and how, in fact, the term Nibiru is what gave birth to the term Nephilim, which is obviously a biblical term referring to the sons of the gods of long ago, and so I hesitate almost to mention it in the very, very brief time. But Nibiru I suggest is linked with the Hale-Bopp comet, which is linked with Hopi prophecies, which ties in dramatically well with Mister Sitchin's work. I do not disagree with virtually anything he says. What we do disagree on are just minor interpretations of some old words.
 
 [01:44:40] Art Bell:  
 All right, first time caller line, you're on the air with Robert Morning Sky. Good morning.
@@ -1377,7 +1377,7 @@ So I'll listen off the air. Thank you. Good night.
 Good night.
 
 [01:59:11] Robert Morning Sky:  
-Thank you again. It's always for me, and this is my prejudice. It's always so, heartening to find someone else who is of a primitive society who supports what we're doing. So thank her very very much. I am not sufficiently knowledgeable of this individual that she spoke of to be able to make a comment, and so with great apologies, I I simply can't answer.
+Thank you again. It's always for me, and this is my prejudice. It's always so, heartening to find someone else who is of a primitive society who supports what we're doing. So thank her very, very much. I am not sufficiently knowledgeable of this individual that she spoke of to be able to make a comment, and so with great apologies, I I simply can't answer.
 
 [01:59:34] Art Bell:  
 All right.

@@ -118,7 +118,7 @@ Okay, so you personally observed this, right?
 Yes, I did, for about an hour and a half.
 
 [00:23:53] Art Bell:  
-So an hour and a half. That's really really a long sighting.
+So an hour and a half. That's really, really a long sighting.
 
 [00:23:57] Timothy Good:  
 Thousands, thousands of witnesses all over London and the home counties saw this thing.
@@ -1573,7 +1573,7 @@ Huh. All right. Well, stay away from my house, Michael.
 Okay.
 
 [02:27:35] Art Bell:  
-All right. See you later. Thank you. People come to me, and it's pretty easy to recognize because, well, first of all, of course, my house is fenced. But people, it's a dead end road, so you can't miss them. They come cruising by very very slowly, and then they stop at the end of the road, you know, dead end, and they turn around and they come back, and very very slowly they're moving, and then usually they stop. You see a camera eke out the window and take a number of photographs, and then eventually they continue on. It's a little strange, but we've learned to sort of live with it. Hello there, in New Jersey, Holly. How are you?
+All right. See you later. Thank you. People come to me, and it's pretty easy to recognize because, well, first of all, of course, my house is fenced. But people, it's a dead end road, so you can't miss them. They come cruising by very, very slowly, and then they stop at the end of the road, you know, dead end, and they turn around and they come back, and very, very slowly they're moving, and then usually they stop. You see a camera eke out the window and take a number of photographs, and then eventually they continue on. It's a little strange, but we've learned to sort of live with it. Hello there, in New Jersey, Holly. How are you?
 
 [02:28:28] Caller 19 (Holly):  
 Yes, good. How are you?

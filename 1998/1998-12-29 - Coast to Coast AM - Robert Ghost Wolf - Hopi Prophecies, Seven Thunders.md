@@ -1572,7 +1572,7 @@ Now, I don't know how to ask you to comment on this, but was there-see how I can
 There was no history that he told me in our conversations about that at all. He had a lot of plans for the future.
 
 [02:04:40] Art Bell:  
-Well, he was also, though, giving some information here on the air that many would consider very controversial, very very upsetting to those who heard it. Prophecy, much as you are doing now, and do you
+Well, he was also, though, giving some information here on the air that many would consider very controversial, very, very upsetting to those who heard it. Prophecy, much as you are doing now, and do you
 
 [02:05:04] Robert Ghost Wolf:  
 Feel that he might have become a target?

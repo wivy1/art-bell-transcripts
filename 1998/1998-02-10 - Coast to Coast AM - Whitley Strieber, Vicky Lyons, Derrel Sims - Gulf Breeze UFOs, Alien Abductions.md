@@ -416,7 +416,7 @@ I think the first thing, from my own personal experience and all the letters I'v
 I understand.
 
 [00:33:09] Whitley Strieber:  
-In the presence of this photographer and his assistant, we were, you know, I mean, they're not in this at all, and they're very very sweet people, but they're not in this.
+In the presence of this photographer and his assistant, we were, you know, I mean, they're not in this at all, and they're very, very sweet people, but they're not in this.
 
 [00:33:20] Art Bell:  
 Well, you know, there's quite a bit of evidence, Whitley, that the U.S. military is shooting at these things.
@@ -1175,7 +1175,7 @@ Now, why in the world would ask that if I already knew? And when he said, "Well,
 Yes.
 
 [01:42:43] Derrel Sims:  
-Looks very closely, face to face with him, and looks back at the being sitting there, and says he's telling the truth. He doesn't know, and the story just gets more bizarre. The an amazing thing happens during this time, and to give a little background on Dale, Linda Moulton Howe interviewed Dale once, and she says, in her opinion, that Dale is one of the clearest-headed people she's ever met in her entire life. He can clearly tell the difference between his emotional state and the events that occur. This is the kind of qualifications that my senior investigator has in the eyes of someone like Linda Moulton Howe. If that carries any weight with anyone else, so he's very very clear. He does not make things up or add to anything. He also, the being asked him right off the bat, he wanted to know why I did what I did.
+Looks very closely, face to face with him, and looks back at the being sitting there, and says he's telling the truth. He doesn't know, and the story just gets more bizarre. The an amazing thing happens during this time, and to give a little background on Dale, Linda Moulton Howe interviewed Dale once, and she says, in her opinion, that Dale is one of the clearest-headed people she's ever met in her entire life. He can clearly tell the difference between his emotional state and the events that occur. This is the kind of qualifications that my senior investigator has in the eyes of someone like Linda Moulton Howe. If that carries any weight with anyone else, so he's very, very clear. He does not make things up or add to anything. He also, the being asked him right off the bat, he wanted to know why I did what I did.
 
 [01:43:39] Art Bell:  
 I bet.

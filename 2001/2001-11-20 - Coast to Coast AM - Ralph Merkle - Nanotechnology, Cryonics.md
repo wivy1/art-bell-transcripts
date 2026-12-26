@@ -835,7 +835,7 @@ It's the way to do it. Well, actually, you know, a lot of people back before abo
 Yes.
 
 [00:49:20] Ralph Merkle:  
-And move individual atoms. Now, what it is, it's really just a very very very sharp stick, and if you have a really really really sharp stick. Then the atom at the end of the stick can be brought right up to a surface.
+And move individual atoms. Now, what it is, it's really just a very, very, very sharp stick, and if you have a really really really sharp stick. Then the atom at the end of the stick can be brought right up to a surface.
 
 [00:49:38] Art Bell:  
 You're telling me there's actually a tool you can use.

@@ -1218,7 +1218,7 @@ Well, in my view, you know, I look at the situation, and you know, if we're deal
 I kind of get that feeling. It's just kind of an instinct type feeling, you know. And it just what we're doing with our GMOs and plastics and everything else is basically, you know, destroying the DNA code in the human race.
 
 [02:51:21] Roger Leir:  
-Well, that's true. GMOs are doing exactly that because when you take DNA from a spider and you inject it into the corn seed, and then you get hybrid corn that you feed cattle, and then the cattle become congenitally deformed within three and a half years, and the plant shrinks half the size and won't take up water. I mean, you're not doing much good for the human race. You know, that's really really bad stuff.
+Well, that's true. GMOs are doing exactly that because when you take DNA from a spider and you inject it into the corn seed, and then you get hybrid corn that you feed cattle, and then the cattle become congenitally deformed within three and a half years, and the plant shrinks half the size and won't take up water. I mean, you're not doing much good for the human race. You know, that's really, really bad stuff.
 
 [02:51:55] Caller 6 (Jeff):  
 That's not looking real good for us if we keep you know hugging our chemist guys. You know, it's not looking good. And you know,

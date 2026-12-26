@@ -1098,7 +1098,7 @@ Mm-hmm. Just like a movie.
 Wow.
 
 [01:20:44] James Van Praagh:  
-Exactly. But it's very fast. It's very very quick. It's very rapid fire, rapid fire, rapid fire. And I have to tell them very very often to slow down, slow down. I have not processed it yet because they're going too quick. Their frequency is way too fast. See, they have to slow themselves down to a level that I'm able to receive it. They mentally do it because the spirit world-it's all thought. It's all done with thought. So when they come down to this earth level, they slow themselves down to my level, and they start transmitting these thoughts to me or these visions.
+Exactly. But it's very fast. It's very, very quick. It's very rapid fire, rapid fire, rapid fire. And I have to tell them very very often to slow down, slow down. I have not processed it yet because they're going too quick. Their frequency is way too fast. See, they have to slow themselves down to a level that I'm able to receive it. They mentally do it because the spirit world-it's all thought. It's all done with thought. So when they come down to this earth level, they slow themselves down to my level, and they start transmitting these thoughts to me or these visions.
 
 [01:21:13] Art Bell:  
 If we were to receive word from one of these research projects, like the one you talked about, that actually there's been a path of communication electronically established with the other side, and the world would suddenly collectively realize there absolutely is another side.
@@ -1566,7 +1566,7 @@ And I'm serious. This is what I'm getting here because he comes to you with a lo
 Yeah.
 
 [01:38:56] James Van Praagh:  
-Hold on, because you know somebody's talking very very fast. This man is a lovely man. Your father is a lovely man, and that his vibration is a sweet vibration. You understand? He's a sweet soul. Now, when I ask you yes and no, I only do that to get validation from what I'm hearing. That's why I ask questions.
+Hold on, because you know somebody's talking very, very fast. This man is a lovely man. Your father is a lovely man, and that his vibration is a sweet vibration. You understand? He's a sweet soul. Now, when I ask you yes and no, I only do that to get validation from what I'm hearing. That's why I ask questions.
 
 [01:39:11] Caller 4 (Sherry):  
 Okay. Okay.

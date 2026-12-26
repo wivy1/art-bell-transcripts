@@ -2531,7 +2531,7 @@ Things have changed radically. South Africa is basically the main idea about Sou
 I know
 
 [03:14:56] Caller 16 (Marius):  
-little people, about all these sort of very very interesting things, which which which seems sort of connected to me to the topic that we often discuss on your show.
+little people, about all these sort of very, very interesting things, which which which seems sort of connected to me to the topic that we often discuss on your show.
 
 [03:15:10] Art Bell:  
 Well, I can tell you this: I sure would like to get a satellite that would get us to South Africa. It's not impossible, and actually get the show on the South African station there and get regular regular callers. Wouldn't that be great?

@@ -775,7 +775,7 @@ It goes up and then the engine shuts off, the Earth turns underneath it, and it 
 That's right. Yes.
 
 [01:02:32] Edward A. Dames:  
-Okay, it's very hard, very very difficult, as you might know, to stop warheads from after after they're slung out from a bus, a reentry vehicle, to stop the warheads.
+Okay, it's very hard, very, very difficult, as you might know, to stop warheads from after after they're slung out from a bus, a reentry vehicle, to stop the warheads.
 
 [01:02:44] Art Bell:  
 Well, once they're starting to reenter, then you got a
@@ -1078,7 +1078,7 @@ It's very interesting. Yeah. All right. Listen.
 But I have been listening to your program, and I I really enjoy I've enjoyed your shows lately quite a bit. And you both your guests and your callers very interesting shows.
 
 [01:20:35] Art Bell:  
-Uh huh. Thank you. On a past program, I threw out to you another assignment. One of the strangest things, one of the more inexplicable things in the entire world, other than the pyramids, you know, at Giza, I've been in them. They're inexplicable. Even the experts in Egypt get to a point where they throw up their hands and they say we don't have the slightest idea how they were built. In Florida, there's this coral castle, and this man who built this coral castle and seemingly did the absolute impossible, and moved these giant rocks, tons and tons of giant rocks in building this coral castle, and then at one point had to move the whole damn thing and virtually did it overnight. I mean, he did things that just and and then we have this picture, Ed, of the inside the coral castle, what appears to be some sort of mechanical magnetic. It almost looks like I don't know some sort of something out of a movie, some sort of mechanical device that's got magnetism or even electromagnetism involved and a hand crank. It's a doggone thing. But I mean, all of this is history. This man really did do this, and I sort of assigned you, see what you can find out about the construction of the Coral Castle, and I'd really really love to hear what you've got to say on the subject.
+Uh huh. Thank you. On a past program, I threw out to you another assignment. One of the strangest things, one of the more inexplicable things in the entire world, other than the pyramids, you know, at Giza, I've been in them. They're inexplicable. Even the experts in Egypt get to a point where they throw up their hands and they say we don't have the slightest idea how they were built. In Florida, there's this coral castle, and this man who built this coral castle and seemingly did the absolute impossible, and moved these giant rocks, tons and tons of giant rocks in building this coral castle, and then at one point had to move the whole damn thing and virtually did it overnight. I mean, he did things that just and and then we have this picture, Ed, of the inside the coral castle, what appears to be some sort of mechanical magnetic. It almost looks like I don't know some sort of something out of a movie, some sort of mechanical device that's got magnetism or even electromagnetism involved and a hand crank. It's a doggone thing. But I mean, all of this is history. This man really did do this, and I sort of assigned you, see what you can find out about the construction of the Coral Castle, and I'd really, really love to hear what you've got to say on the subject.
 
 [01:22:04] Edward A. Dames:  
 Well, we cracked it, Art.
@@ -1735,7 +1735,7 @@ Not anymore. We're all. We're all. We're all of us are in training now. We train
 But isn't that turning down an awful lot of money?
 
 [02:03:10] Edward A. Dames:  
-Yeah, it is our. But you know this. How much money does a person need? I mean, you know, we all have our individual interests as well. Now the individual interests are very different. For instance, my primary hobby is the nature of the soul, and others like Aaron Donahue who is very very professional. His is analytics and exploring other metaphysical and esoteric things. But so we have hobbies of ours. F. M. Bonsall III is on associative remote viewing and other things.
+Yeah, it is our. But you know this. How much money does a person need? I mean, you know, we all have our individual interests as well. Now the individual interests are very different. For instance, my primary hobby is the nature of the soul, and others like Aaron Donahue who is very, very professional. His is analytics and exploring other metaphysical and esoteric things. But so we have hobbies of ours. F. M. Bonsall III is on associative remote viewing and other things.
 
 [02:03:45] Art Bell:  
 Yeah, you certainly have taken your remote viewing abilities down a very different road than the rest of the team. And I don't hear the rest of the team criticizing you. They just, you know, there are inevitable questions when I have these other remote viewers on, and you know they'll ask people ask about you, and they don't criticize you. They really just sort of suggest that they don't look at those things.

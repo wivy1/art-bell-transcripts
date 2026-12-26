@@ -3033,7 +3033,7 @@ This is Sam. I'll give my name as Sam.
 Okay.
 
 [02:07:41] Caller 48 (Sam):  
-I've been listening to your program. It's very very interesting. I do have to say that I have seen a flying saucer, and I did see this in my backyard. And I was with someone else when I did see it. It was a about as oh, it was just gigantic. It was about four times as big as my house.
+I've been listening to your program. It's very, very interesting. I do have to say that I have seen a flying saucer, and I did see this in my backyard. And I was with someone else when I did see it. It was a about as oh, it was just gigantic. It was about four times as big as my house.
 
 [02:08:04] Art Bell:  
 That's big.

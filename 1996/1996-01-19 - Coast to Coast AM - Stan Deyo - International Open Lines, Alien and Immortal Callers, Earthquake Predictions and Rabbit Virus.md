@@ -3650,7 +3650,7 @@ It is a bit of both. It's very lonely having the ones you love die on you. I lov
 No, you outlived both of them.
 
 [03:03:04] Caller 32 (Gabriella):  
-I'm sorry. Yes, excuse me. I outlived both of them, and it was very very painful. But of course, it is eternal youth. You know, I look like a 22-year-old woman, constantly. Great, that's about the right time to be. And I'm quite attractive, so I say it's you know a plus on that hand. But
+I'm sorry. Yes, excuse me. I outlived both of them, and it was very, very painful. But of course, it is eternal youth. You know, I look like a 22-year-old woman, constantly. Great, that's about the right time to be. And I'm quite attractive, so I say it's you know a plus on that hand. But
 
 [03:03:22] Art Bell:  
 Will you will you marry again?

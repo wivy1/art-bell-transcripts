@@ -532,7 +532,7 @@ Replenish that implies there were
 People before.
 
 [00:53:38] Art Bell:  
-There were people. Oh boy, is that astute of you, sir? Very interesting. So very very interesting.
+There were people. Oh boy, is that astute of you, sir? Very interesting. So very, very interesting.
 
 [00:53:44] Caller 9:  
 So throw that out there for the people, then they won't all be convinced that Adam and Eve were the very first people on the planet.
@@ -1066,7 +1066,7 @@ What is that?
 Lycanthropy. It's a psychological term for werewolf.
 
 [01:14:22] Art Bell:  
-Oh. You know, I could swear that earlier a trucker called and described what sounded very very much like a werewolf.
+Oh. You know, I could swear that earlier a trucker called and described what sounded very, very much like a werewolf.
 
 [01:14:31] Caller 13:  
 I didn't catch that, but someone brought to my attention on the Fantastic Four

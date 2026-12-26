@@ -2581,7 +2581,7 @@ Yeah, I love that. Actually, I love it when people don't know and actually just 
 Yeah, they bloviate. You know, they're authorities on everything, and you know they pinpoint it. But this guy,
 
 [02:18:46] Art Bell:  
-To be fair, there you know there aren't that many authorities on the whole idea of many lives or reincarnation or any of that. There's not many authorities, but this fellow was really really good.
+To be fair, there you know there aren't that many authorities on the whole idea of many lives or reincarnation or any of that. There's not many authorities, but this fellow was really, really good.
 
 [02:19:01] Caller 39 (Joe):  
 Yeah, I hope we. I certainly hope you have him on again. I just want to let you know that my wife and I, our favorite thing in bed is to listen to you.

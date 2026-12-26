@@ -326,7 +326,7 @@ Right, and he did it in three weeks after an image of a woman floating in space.
 Right.
 
 [00:31:22] Tess Gerritsen:  
-So that was the first thing that tipped me off that there's something really really weird about this. And then I went, I saw the movie, visually spectacular. I mean, these were some great shots.
+So that was the first thing that tipped me off that there's something really, really weird about this. And then I went, I saw the movie, visually spectacular. I mean, these were some great shots.
 
 [00:31:32] Art Bell:  
 Oh, it was.
@@ -470,7 +470,7 @@ I don't know. I don't know whether it's that or whether they came up with some s
 I see.
 
 [00:37:35] Tess Gerritsen:  
-So then Warner Brothers turned it over to a you know really really powerful law firm against my lawyers. And the first thing they did was you know file a motion to dismiss, which is absolutely expected. That's what they would do. But
+So then Warner Brothers turned it over to a you know really, really powerful law firm against my lawyers. And the first thing they did was you know file a motion to dismiss, which is absolutely expected. That's what they would do. But
 
 [00:37:50] Art Bell:  
 Always,

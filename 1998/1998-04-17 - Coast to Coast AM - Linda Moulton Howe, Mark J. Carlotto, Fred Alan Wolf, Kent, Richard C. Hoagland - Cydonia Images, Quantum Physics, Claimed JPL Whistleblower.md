@@ -1156,7 +1156,7 @@ Yes. One of my duties was to Federal Express out photographs, and the day in que
 Makes sense, right?
 
 [01:45:16] Kent:  
-And they roll them up very very loosely there, and my job is to take the photographs and put them into the Federal Express cylinders, put the cap onto the Federal Express cylinder, seal it, take it down to the lady where the Federal Express machine is, and then she fills out the labels, puts them on there, and puts them into the outbound box for Federal Express.
+And they roll them up very, very loosely there, and my job is to take the photographs and put them into the Federal Express cylinders, put the cap onto the Federal Express cylinder, seal it, take it down to the lady where the Federal Express machine is, and then she fills out the labels, puts them on there, and puts them into the outbound box for Federal Express.
 
 [01:45:37] Art Bell:  
 Sure, makes sense.

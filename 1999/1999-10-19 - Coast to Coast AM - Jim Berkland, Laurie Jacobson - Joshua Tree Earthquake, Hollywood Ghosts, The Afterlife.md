@@ -1374,7 +1374,7 @@ And then later,
 Yeah, and then later on, she gave him more, and then she laid down next to him and sort of talked him away. You have no regrets. It's easy to let go, and he just. She said his breathing just got less and less, and he just sort of floated away. And he believed in the Tibetan Book of the Dead, which says the way you exit this world has a very direct effect on how you enter the next.
 
 [01:55:55] Art Bell:  
-Well, that part I really buy because people who die violently tend to produce some sort of ghostly appearance. People who die with a great love, an unrequited great love, tend to remain. People who die with something very much undone, unfinished, tend to somehow hang around. All of this seems to the way you die does seem to affect whether you transition easily or in a very very troubled way. And you mentioned the drugs, and that might be a very troubled way, or maybe conversely, it made it a very easy way. I don't know. What do you say?
+Well, that part I really buy because people who die violently tend to produce some sort of ghostly appearance. People who die with a great love, an unrequited great love, tend to remain. People who die with something very much undone, unfinished, tend to somehow hang around. All of this seems to the way you die does seem to affect whether you transition easily or in a very, very troubled way. And you mentioned the drugs, and that might be a very troubled way, or maybe conversely, it made it a very easy way. I don't know. What do you say?
 
 [01:56:46] Laurie Jacobson:  
 He believed he had experimented with LSD. He believed it was a very spiritual drug. He didn't take it casually the way we think of in the '60s. It was, you know, a highly treasured experience for him.

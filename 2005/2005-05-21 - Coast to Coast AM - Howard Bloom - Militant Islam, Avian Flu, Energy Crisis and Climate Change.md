@@ -814,7 +814,7 @@ And because it's lobbying us to give it something called long wave frequency son
 All right. Well, the big question here is not whether the hardware is there, because I guess it is, but whether they can actually get to control it.
 
 [01:11:43] Howard Bloom:  
-Well, I think they can probably very easily get to control it because it's been known for a very very long time among Pakistan experts that there are large factions in the Pakistan military who feel far more loyal to Osama than and to his ideals than they feel to Pervez Musharraf. And as I say, taking over Karachi-that's something they've been practicing for a long time. Now I have a friend in the State Department who's West Point graduate. He knows Pakistan very well. He says there's no way this could happen. But we come from a long line of humans who said, for example, the great aerodynamic expert in the 1890s who said no one will ever be able to get a heavier-than-air flying machine off the ground. Sometimes even experts are dead wrong.
+Well, I think they can probably very easily get to control it because it's been known for a very, very long time among Pakistan experts that there are large factions in the Pakistan military who feel far more loyal to Osama than and to his ideals than they feel to Pervez Musharraf. And as I say, taking over Karachi-that's something they've been practicing for a long time. Now I have a friend in the State Department who's West Point graduate. He knows Pakistan very well. He says there's no way this could happen. But we come from a long line of humans who said, for example, the great aerodynamic expert in the 1890s who said no one will ever be able to get a heavier-than-air flying machine off the ground. Sometimes even experts are dead wrong.
 
 [01:12:27] Art Bell:  
 So it's your view that America, as we know it, would not survive.
@@ -988,7 +988,7 @@ If people don't, there's an old saying, and you probably know it much better tha
 Not.
 
 [01:33:01] Howard Bloom:  
-So if it came down to a very very fragile human being, because Winston Churchill was a very fragile human being, and if he hadn't dared speak from the midst of his fragility, what would you and I have left today?
+So if it came down to a very, very fragile human being, because Winston Churchill was a very fragile human being, and if he hadn't dared speak from the midst of his fragility, what would you and I have left today?
 
 [01:33:14] Art Bell:  
 Indeed, not much, not much at all. Certainly, we wouldn't be doing this right now, would we?

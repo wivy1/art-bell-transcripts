@@ -2138,7 +2138,7 @@ Yes. Yeah, there was one fellow that I regressed in Denver many years ago, that 
 Yeah, no, it's a long show. I know.
 
 [02:14:01] Bryan Jameison:  
-Oh no, that's fine. But he held a very very high security clearance for a job with the United States government.
+Oh no, that's fine. But he held a very, very high security clearance for a job with the United States government.
 
 [02:14:09] Art Bell:  
 Uh huh.

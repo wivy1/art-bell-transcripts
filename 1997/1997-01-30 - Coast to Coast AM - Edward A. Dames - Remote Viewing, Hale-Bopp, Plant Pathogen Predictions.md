@@ -1627,7 +1627,7 @@ I I I don't know specifically what the question is, but I think I can give you s
 Sure.
 
 [02:21:12] Ed Dames:  
-The specific question, and you go to sleep, putting a lot of energy into that question to the exclusion of all other data and noise. When you wake up, you've got about 30 seconds. Get the answer because it's there, and it's very very accurate.
+The specific question, and you go to sleep, putting a lot of energy into that question to the exclusion of all other data and noise. When you wake up, you've got about 30 seconds. Get the answer because it's there, and it's very, very accurate.
 
 [02:21:27] Art Bell:  
 And very fleeting, I guess.

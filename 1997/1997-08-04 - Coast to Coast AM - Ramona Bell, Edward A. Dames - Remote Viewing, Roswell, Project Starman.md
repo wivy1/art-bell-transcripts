@@ -1586,7 +1586,7 @@ It's nothing about Father Martin. It's something. It's a series of topical searc
 Right.
 
 [02:24:58] Ed Dames:  
-By topical search, I mean that instead of a discrete target, a thing or a person or place or an event. We're looking at a topic, and we don't really know the parameters of the search, so it's sort of a very general swath. We begin with a series of TRV technical remote viewing probes to see what we're dealing with, and we conducted these probes against four topics that were very very interesting to us. And I want to give you the results of those probes if you're interested.
+By topical search, I mean that instead of a discrete target, a thing or a person or place or an event. We're looking at a topic, and we don't really know the parameters of the search, so it's sort of a very general swath. We begin with a series of TRV technical remote viewing probes to see what we're dealing with, and we conducted these probes against four topics that were very, very interesting to us. And I want to give you the results of those probes if you're interested.
 
 [02:25:34] Art Bell:  
 Am I?

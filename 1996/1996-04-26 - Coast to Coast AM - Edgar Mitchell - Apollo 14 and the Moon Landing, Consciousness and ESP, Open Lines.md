@@ -2205,7 +2205,7 @@ Yeah, that's where this information comes from. A way of looking at it. This is 
 Sure.
 
 [02:51:44] Edgar Mitchell:  
-So if we say that that memory, that information, is coherent, that there is a way that it is preserved, that is about as good a scientific description of the soul as one can come up with, and we now have a mechanism for how that is preserved and carried forward. That's what I'm working on at the moment, and it's a testable hypothesis. Science is going to be able to deal with this very very shortly.
+So if we say that that memory, that information, is coherent, that there is a way that it is preserved, that is about as good a scientific description of the soul as one can come up with, and we now have a mechanism for how that is preserved and carried forward. That's what I'm working on at the moment, and it's a testable hypothesis. Science is going to be able to deal with this very, very shortly.
 
 [02:52:15] Art Bell:  
 You believe that we will begin to get a grasp on it, actually?

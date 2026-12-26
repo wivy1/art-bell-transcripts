@@ -1784,7 +1784,7 @@ Well, the problem is here in the U.S. Most of the time, they only launch those t
 Right.
 
 [02:16:47] Warren Faidley:  
-Occasionally, if it looks like it's going to be a big day, they'll send up an extra balloon. But that's one of the weaknesses. It's just an example of one of the weaknesses in forecasting. Is there's that large void of data between certain hours that prevent forecasters from making a really really positive forecast. And there's other little things like that. So I think you know at some point somebody has to be willing to put the money and the technology into it to make more accurate forecasts. Although of course nowadays I think you can say the forecasting is a lot more accurate than it was say 10 or 20 years ago.
+Occasionally, if it looks like it's going to be a big day, they'll send up an extra balloon. But that's one of the weaknesses. It's just an example of one of the weaknesses in forecasting. Is there's that large void of data between certain hours that prevent forecasters from making a really, really positive forecast. And there's other little things like that. So I think you know at some point somebody has to be willing to put the money and the technology into it to make more accurate forecasts. Although of course nowadays I think you can say the forecasting is a lot more accurate than it was say 10 or 20 years ago.
 
 [02:17:24] Art Bell:  
 Well, I'm going to go to my experience here over the last say month. A lot of times they will forecast 40 mile per hour better winds, perhaps gusts to 60, and it just doesn't happen. And it doesn't happen four or five times. And then suddenly yesterday it happened. It didn't just happen. It happened beyond their wildest expectations of the forecast. I mean we had almost hundred mile an hour winds here, and they were talking about maybe gusts to 60. So they seem to miss it on one side or the other, and that causes people, you know, after you cry wolf about three or four times, people go, ah, yeah, right. You know, we're used to wind here in the desert; no big deal. And then you get the almost hundred mile an hour winds that destroy things.
@@ -2297,7 +2297,7 @@ They weren't softballs in that particular storm. They were just under baseball s
 Aye aye aye.
 
 [03:08:43] Warren Faidley:  
-And then tangerine size, and then boom! It was hitting the top. Very very deafening sounds. Matter of fact, some chasers even carry. I know one guy in Amarillo that carries a pair of headphones to block out the sound. It's so deafening loud. But
+And then tangerine size, and then boom! It was hitting the top. Very, very deafening sounds. Matter of fact, some chasers even carry. I know one guy in Amarillo that carries a pair of headphones to block out the sound. It's so deafening loud. But
 
 [03:08:59] Art Bell:  
 Well, isn't it destroying your vehicle at that point?

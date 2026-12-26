@@ -423,7 +423,7 @@ Okay, I do have a question.
 Yeah.
 
 [00:45:57] Art Bell:  
-I understand the nature of the storms in that area and they get very violent cloud tops very high. We also though in the mid part of the United States, spring and fall, we have very very similar conditions with gigantic thunderstorms forming frequently, producing tornadoes, but really high cloud tops. So what's unique do you think about the Bermuda area versus the central U.S. bad storms?
+I understand the nature of the storms in that area and they get very violent cloud tops very high. We also though in the mid part of the United States, spring and fall, we have very, very similar conditions with gigantic thunderstorms forming frequently, producing tornadoes, but really high cloud tops. So what's unique do you think about the Bermuda area versus the central U.S. bad storms?
 
 [00:46:28] David Pares:  
 Well, when we talk about oceanic thunderstorms, and this is anywhere in the world,

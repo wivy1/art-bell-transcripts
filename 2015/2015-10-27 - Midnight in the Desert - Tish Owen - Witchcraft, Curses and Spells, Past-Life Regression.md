@@ -182,7 +182,7 @@ Okay, it depends. Again, I'm not going to recommend it because yes, I do, and I'
 Yes,
 
 [00:18:25] Tish Owen:  
-And I and so I absolutely have to believe it. So somebody's going to have to really do something really really bad for me to want them to die in a fire.
+And I and so I absolutely have to believe it. So somebody's going to have to really do something really, really bad for me to want them to die in a fire.
 
 [00:18:34] Art Bell:  
 Yeah, that's bad.

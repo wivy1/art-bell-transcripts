@@ -1865,7 +1865,7 @@ Exactly.
 Yeah.
 
 [01:52:02] Art Bell:  
-Exactly. You know they're there, and they know that you know. Mm-hmm. And that's really really interesting. But I don't know. I don't think I'd go stay in a hotel like that. But it's got to be better in a graveyard. All right. On to number 12.
+Exactly. You know they're there, and they know that you know. Mm-hmm. And that's really, really interesting. But I don't know. I don't think I'd go stay in a hotel like that. But it's got to be better in a graveyard. All right. On to number 12.
 
 [01:52:17] Brendan Cook:  
 All right. Well, in this one, we're in a graveyard. So. Me and GIS member Barry were walking around in a cemetery in Wyoming, and I had made a comment that a lot of the headstones we were passing were Mason headstones.

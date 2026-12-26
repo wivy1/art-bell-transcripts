@@ -424,7 +424,7 @@ Yeah, well, that's see, and again, this is where the robots can really excel. Is
 That's exactly right. Yes.
 
 [00:45:56] Daniel H. Wilson:  
-And so, whenever they're what's called really domain specific. So, if the robot is in an area, it can learn one area really really well. And in fact, the types of systems that solve those sorts of problems, they can diagnose medical problems. They're called expert systems, and all they are is just huge collections of rules. And they actually outperform generally whenever they get very specific, they outperform humans, even surgeons, even you know doctors with years and years of experience will they just don't have as you know as big a hard drive.
+And so, whenever they're what's called really domain specific. So, if the robot is in an area, it can learn one area really, really well. And in fact, the types of systems that solve those sorts of problems, they can diagnose medical problems. They're called expert systems, and all they are is just huge collections of rules. And they actually outperform generally whenever they get very specific, they outperform humans, even surgeons, even you know doctors with years and years of experience will they just don't have as you know as big a hard drive.
 
 [00:46:29] Art Bell:  
 Well, how do we make decisions? We're just nothing but a huge collection of rules, really ourselves.
@@ -952,7 +952,7 @@ So yeah, this is already all of this is going together. What's really interestin
 Sure. Sure.
 
 [01:35:50] Daniel H. Wilson:  
-And so that means figuring out who the people are, and that means that can mean some face recognition stuff going on. So, these cars are really really aware of their local area, and they have to be.
+And so that means figuring out who the people are, and that means that can mean some face recognition stuff going on. So, these cars are really, really aware of their local area, and they have to be.
 
 [01:36:05] Art Bell:  
 By the way, I haven't tested it, and I should. I wonder if my camera would recognize the head of a human turned away from it, or only one turned toward it.

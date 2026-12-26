@@ -239,7 +239,7 @@ And also, I was going. I was going to mention the thing with the fungal idea.
 Yes.
 
 [00:31:18] Caller 4 (Dee):  
-Which also sounds very very much like what Ed Dames was talking about as well, and that could possibly be.
+Which also sounds very, very much like what Ed Dames was talking about as well, and that could possibly be.
 
 [00:31:24] Art Bell:  
 You are not the first to have noted that.

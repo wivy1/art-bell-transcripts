@@ -332,7 +332,7 @@ Well, it's it isn't anything new, and among agriculturalists, in terms of being 
 Interesting, you should mention pathogen. Of course, you had said a plant pathogen would separate from Hale-Bopp and would enter probably over Africa. There are many people who saw a very large object enter over Greenland and crash into Greenland and is now covered by the snow. Nobody has any idea what it is, and a couple of people faxed and asked if you might have some idea.
 
 [00:45:31] Ed Dames:  
-No, we have not. We did not remote view that object, but we wondered if it might have been that cylinder that we had described earlier, and so we ran more more remote viewing sessions, did more work, and that particular cylinder is still in or out to Earth intercept, very much closer, very close indeed. As of the fifth of this month, it was still on an Earth intercept trajectory, and we don't have its exact position in space. That's one thing we can't do as remote viewers. It's very very difficult, especially when an object may be moving half a million miles a day. So, but we do have its expected Earth entry point, and that is over northwest continental Africa, Mauritania, and it will begin to disintegrate there, moving to the southeast, and the impact from the studies that we have done, the impact is expected along an imaginary line from Eritrea in the north to Swaziland in the south, but center mass in the Burundi Lake Victoria region, where there will actually be a remnant of the cylinder that we expect to impact and crater. The rest having disintegrated in the atmosphere. This particular cylinder appears to contain, for all intents purposes, a plant pathogen.
+No, we have not. We did not remote view that object, but we wondered if it might have been that cylinder that we had described earlier, and so we ran more more remote viewing sessions, did more work, and that particular cylinder is still in or out to Earth intercept, very much closer, very close indeed. As of the fifth of this month, it was still on an Earth intercept trajectory, and we don't have its exact position in space. That's one thing we can't do as remote viewers. It's very, very difficult, especially when an object may be moving half a million miles a day. So, but we do have its expected Earth entry point, and that is over northwest continental Africa, Mauritania, and it will begin to disintegrate there, moving to the southeast, and the impact from the studies that we have done, the impact is expected along an imaginary line from Eritrea in the north to Swaziland in the south, but center mass in the Burundi Lake Victoria region, where there will actually be a remnant of the cylinder that we expect to impact and crater. The rest having disintegrated in the atmosphere. This particular cylinder appears to contain, for all intents purposes, a plant pathogen.
 
 [00:47:03] Art Bell:  
 Something that would eventually spread and kill all green growing things.
@@ -752,7 +752,7 @@ Is together we're going to look at as a practice target, a very easy one. As you
 That's right.
 
 [01:23:00] Ed Dames:  
-And it's a very very easy target, Art. It's a cinch to do when you're when you when you're trained in remote viewing. So working with our students.
+And it's a very, very easy target, Art. It's a cinch to do when you're when you when you're trained in remote viewing. So working with our students.
 
 [01:23:10] Art Bell:  
 You're going to try to you're going to try to find where Ebola is coming.

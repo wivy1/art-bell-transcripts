@@ -347,7 +347,7 @@ You know, in the very very early time, but not now. Now we understand very very 
 Of course.
 
 [00:31:20] Mark Burnett:  
-Don't show graphic violence or grossness. It's unnecessary. People can join the dots. The audience are very very smart. They'll figure it out and join the dots. If you just show them bits and pieces, you don't need to be graphic.
+Don't show graphic violence or grossness. It's unnecessary. People can join the dots. The audience are very, very smart. They'll figure it out and join the dots. If you just show them bits and pieces, you don't need to be graphic.
 
 [00:31:33] Art Bell:  
 Absolutely, I agree. There was going to be. There was rumour of, and several newspaper articles about possibility of a Survivor Mir back when the Mir, the space station, was still up. We heard that you were in negotiations or negotiating with the Russians about perhaps getting somebody up on Mir, the winner of a Survivor Mir. Is that true?

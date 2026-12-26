@@ -1173,7 +1173,7 @@ Good evening.
 [02:14:07] Caller 16:  
 I wanted to say something about the chambers underneath the Sphinx. I heard from some sources that if you are not the chosen people that are meant to find the right room underneath the Sphinx that has ancient artifacts of highly technological, advanced equipment. But shortly, you won't get out of it alive.
 
-That's what I've heard. Now, I've also heard that there's a the tunnel underneath the Great Pyramid used to be open to tourists and to visitors, and many many people would go down there, and what they would think would manifest, whether it would actually manifest to everyone or to them. And several people got ill, and several people, from what I understand, and died from it. And then they since closed it off. Now, I wanted to address that when Graham was on, but I know he's off now. I wonder if in the future he might be able to respond to that.
+That's what I've heard. Now, I've also heard that there's a the tunnel underneath the Great Pyramid used to be open to tourists and to visitors, and many, many people would go down there, and what they would think would manifest, whether it would actually manifest to everyone or to them. And several people got ill, and several people, from what I understand, and died from it. And then they since closed it off. Now, I wanted to address that when Graham was on, but I know he's off now. I wonder if in the future he might be able to respond to that.
 
 [02:15:15] Art Bell:  
 Yes, you can be sure that when, as I said, he returns to these shores, he will be here again, sir.

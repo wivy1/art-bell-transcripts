@@ -1158,7 +1158,7 @@ And I know that you have a wide circle of professional colleagues, and I'm wonde
 Good question, and I'm not able to recall right now. But human genetic memory. There are some people who are doing work along this line, and I'm not thinking of a specific name right now. But if you write to me, 105 South Fourth Street, in Laramie, eight two zero seven zero. Maybe by that time I'll be able to give it better information.
 
 [01:52:41] Art Bell:  
-All right, that's really really good advice, and I'm going to ask you to give out that address again. Also, your book, of course. Where is your book available? Soul samples.
+All right, that's really, really good advice, and I'm going to ask you to give out that address again. Also, your book, of course. Where is your book available? Soul samples.
 
 [01:52:53] R. Leo Sprinkle:  
 It's available through Granite Publishing of Columbus, North Carolina, two eight seven two two.

@@ -89,7 +89,7 @@ Ted Turner, who has Jane and CNN and baseball teams. I saw him once. Oh, I don't
 Yes. And that's what I saw that so clearly. And yet, when I examined it as best I could as a young man, it became clear to me that simply pursuing possessions and power and the things that the world seems to urge us to do itself leads to nowhere. And so I began, really very young, a study of different kinds of thought systems of how a man could live and pursue something that wasn't tied to whether or not everybody else agreed. You were something, you know, and that's what really started me. I think that I just did not understand life taken at you know what it appeared to be and what you should what everybody said you should be doing. So I started to search around.
 
 [00:11:19] Art Bell:  
-Well, if you look at America generally, all across America, we are for the most part not a spiritual people. We are a very very material people.
+Well, if you look at America generally, all across America, we are for the most part not a spiritual people. We are a very, very material people.
 
 [00:11:30] Guy Finley:  
 Right. That's exactly right. And this is a I think one of the pressing issues in most of the books that I write is how did this come about? Because you know really our founding fathers, the Constitution, and I don't want to get into it too deeply because I'm not a scholar of these things. But we were not intended to be a democracy, but a republic, and you know it was all of this business based on the principles of God, and lots of people thought it was divine providence that even got us over here. So everything kind of went screwy in the last couple hundred years. And

@@ -755,7 +755,7 @@ And you're wondering why?
 Yeah, and you're obviously not going to have the answer.
 
 [00:45:12] Mark Eberhart:  
-Well, but you do realize that they can build things that, for instance, computers that come up to military specifications, they are much more reliable, but by the same token, they're much more expensive. And so you know, it's playing the game. I mean, how much do you want to pay for your computer, and you want it to last long enough that it that the next generation of computers going to get there. But I agree with you. There's a lot of design that could make things much much easier. We could.
+Well, but you do realize that they can build things that, for instance, computers that come up to military specifications, they are much more reliable, but by the same token, they're much more expensive. And so you know, it's playing the game. I mean, how much do you want to pay for your computer, and you want it to last long enough that it that the next generation of computers going to get there. But I agree with you. There's a lot of design that could make things much, much easier. We could.
 
 [00:45:44] Art Bell:  
 I want it. I want it to last long enough so that I look at it one day and say this sucker is too slow. It's out. I want a new one.

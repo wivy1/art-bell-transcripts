@@ -446,7 +446,7 @@ And I couldn't really, I think she whispered to me, but I can't hear very well i
 Right.
 
 [00:54:24] Mark Fuhrman:  
-And if you're not going to respect the answer, why did you ask? So this photographer, lo and behold, we went up to the waiting area for our plane, and the photographer was on the ramp, standing in front of us taking pictures. And I was very very protective over my family. I'm in the public eye not by choice, but just of the very nature of what happened.
+And if you're not going to respect the answer, why did you ask? So this photographer, lo and behold, we went up to the waiting area for our plane, and the photographer was on the ramp, standing in front of us taking pictures. And I was very, very protective over my family. I'm in the public eye not by choice, but just of the very nature of what happened.
 
 [00:54:51] Art Bell:  
 Sure.

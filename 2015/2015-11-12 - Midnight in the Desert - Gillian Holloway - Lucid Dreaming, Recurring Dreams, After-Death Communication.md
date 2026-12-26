@@ -1337,7 +1337,7 @@ Exactly. You know what? Another thing too, I wanted to ask your guest. I tend to
 How does that help you?
 
 [01:34:29] Caller 7 (Dino):  
-You know what? I think just the music or the talking in the background keeps me from dreaming. I guess, but if I were to turn the show off or take the headphones off, I would definitely have a dream, and it's always a very very vivid dream. And I don't know why. Maybe my I'm just overactive or something. I don't know. But what I just was wondering what she thought of that.
+You know what? I think just the music or the talking in the background keeps me from dreaming. I guess, but if I were to turn the show off or take the headphones off, I would definitely have a dream, and it's always a very, very vivid dream. And I don't know why. Maybe my I'm just overactive or something. I don't know. But what I just was wondering what she thought of that.
 
 [01:34:55] Gillian Holloway:  
 Well, Dino, Are your dreams that are hyper vivid? Do they seem like they're really happening? I mean, does it kind of feel like they're real?

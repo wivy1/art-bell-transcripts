@@ -2269,7 +2269,7 @@ Hello. Yes. Yes. I'm Tammy from Bakersfield.
 Yes, Tammy.
 
 [03:17:21] Caller 25 (Tammy):  
-Yes. And the one thing I've been very very puzzled over is I have been for many years thinking very seriously about doing past life regression. Basically, due to my family, they sometimes tell me that once in a while, when I am talking in my sleep, that I'm speaking in an entirely different language.
+Yes. And the one thing I've been very, very puzzled over is I have been for many years thinking very seriously about doing past life regression. Basically, due to my family, they sometimes tell me that once in a while, when I am talking in my sleep, that I'm speaking in an entirely different language.
 
 [03:18:02] Evelyn Paglini:  
 Oh.

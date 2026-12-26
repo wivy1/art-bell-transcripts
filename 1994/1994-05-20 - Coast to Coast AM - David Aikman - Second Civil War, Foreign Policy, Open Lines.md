@@ -155,7 +155,7 @@ But then the scenario changed, and communism fell, and I had to come up with a d
 Just as a matter of interest, how likely do you consider it to be that either with for some domestic reason or some economic reason there would be a civil war in America? How likely do you consider it?
 
 [00:12:13] David Aikman:  
-Well, I think, in a sense, it is not terribly likely. I mean, we live in an extraordinary country, Art, where the political center of gravity is very very low down. It would take an enormous catastrophe to rock this country out of its democratic base, and that's a wonderful fact to be aware of.
+Well, I think, in a sense, it is not terribly likely. I mean, we live in an extraordinary country, Art, where the political center of gravity is very, very low down. It would take an enormous catastrophe to rock this country out of its democratic base, and that's a wonderful fact to be aware of.
 
 At the same time, I wrote my book before the Los Angeles riots, and in it, I predicted that one of the trigger events for the formation of a kind of alternative political base, which turns into one side in the civil war called the People's Movement, would be precisely massive rioting in America's inner cities.
 

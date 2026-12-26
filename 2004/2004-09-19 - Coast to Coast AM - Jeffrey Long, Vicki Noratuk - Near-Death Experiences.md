@@ -179,7 +179,7 @@ Huh.
 Just great big old insight smile, huh?
 
 [00:25:35] Caller 4 (Tim):  
-Oh yeah, and I was really really happy that night. So can you please upload it, Art, please?
+Oh yeah, and I was really, really happy that night. So can you please upload it, Art, please?
 
 [00:25:41] Art Bell:  
 I don't know. Email me. We'll make a deal. Okay. I'll see you later. Oh man. Well, that was the first reaction of that type that I've heard of so far. Well, the stuff I got. That's the best yet. Well, let's see here. All right, sir. I'm not absolutely certain which one it was, but call your wife. Get her in. Is she in there? She's there. All right. You all have a good night there now. East of the Rockies, you're on the air. Hello.
@@ -1706,7 +1706,7 @@ Yeah, very common.
 Okay.
 
 [02:05:55] Jeffrey Long:  
-There's less. Some cultures, particularly the Japanese, are a little bit have a little less probability of going through a tunnel than others, but certainly there's a very distinct percentage of the near death experiences that have that. Lights. You know, different cultures may have somewhat different probabilities of encountering a light, but that's certainly a very important part of it. The feelings of peace, love, and the intensity of those feelings, surpassing anything on earth, is also very very common. Deceased relatives, again, very very common.
+There's less. Some cultures, particularly the Japanese, are a little bit have a little less probability of going through a tunnel than others, but certainly there's a very distinct percentage of the near death experiences that have that. Lights. You know, different cultures may have somewhat different probabilities of encountering a light, but that's certainly a very important part of it. The feelings of peace, love, and the intensity of those feelings, surpassing anything on earth, is also very, very common. Deceased relatives, again, very, very common.
 
 [02:06:27] Art Bell:  
 All right, but Vicki said she met Jesus. She came into the presence of Jesus. Do others report coming into the presence of Buddha or into a presence of a god?
@@ -2081,7 +2081,7 @@ Go to the International Association for Near-Death Studies Board of Directors. I
 Really?
 
 [02:37:49] Jeffrey Long:  
-Yeah, yeah. So I think there is some. The evidence is not as strong as it is with other elements of near death experience, but some of the life reviews, and we've talked about that tonight. A few of these people, when they have life reviews, actually go back to review lives that they had prior to their current earthly life. That's very very unusual. But I've had people describe even a series of lives they may be describing that they felt had the same sense, the personality they were themselves, and yet they were in different cultures, different times. They may be male, they may be female, and yet they always knew it was themselves.
+Yeah, yeah. So I think there is some. The evidence is not as strong as it is with other elements of near death experience, but some of the life reviews, and we've talked about that tonight. A few of these people, when they have life reviews, actually go back to review lives that they had prior to their current earthly life. That's very, very unusual. But I've had people describe even a series of lives they may be describing that they felt had the same sense, the personality they were themselves, and yet they were in different cultures, different times. They may be male, they may be female, and yet they always knew it was themselves.
 
 [02:38:26] Art Bell:  
 Isn't that something?

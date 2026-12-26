@@ -779,7 +779,7 @@ And move away as quick as possible.
 They'd bring- Well-
 
 [00:23:39] Caller 6 (Barry):  
-Anyways, I wanted to mention here. We've got many many mediums of technology, and the gentleman who suggested radar, I think, was onto something. You know, say for instance that Guinness was a you know came out and was going to you know they're pretty thorough with their investigation before they're going to they'll print you.
+Anyways, I wanted to mention here. We've got many, many mediums of technology, and the gentleman who suggested radar, I think, was onto something. You know, say for instance that Guinness was a you know came out and was going to you know they're pretty thorough with their investigation before they're going to they'll print you.
 
 [00:24:08] Art Bell:  
 Yeah, that's true.

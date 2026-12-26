@@ -2037,7 +2037,7 @@ I wish you all the blessings for you, your wife, and your little one for the new
 Thank you.
 
 [02:28:55] Caller 49 (Pamela):  
-And my prediction is, I had a dream a while back about an earthquake, and in the dream I was getting off an airplane, and an earthquake struck the minute my feet touched the ground, and I could tell I was very very sure that in the dream I was at the Los Angeles International Airport, and so after that dream, I prayed because I wanted to know the date, so if it was really real, I could help people and warn them. And I got the date March 7th, 2007.
+And my prediction is, I had a dream a while back about an earthquake, and in the dream I was getting off an airplane, and an earthquake struck the minute my feet touched the ground, and I could tell I was very, very sure that in the dream I was at the Los Angeles International Airport, and so after that dream, I prayed because I wanted to know the date, so if it was really real, I could help people and warn them. And I got the date March 7th, 2007.
 
 [02:29:28] Art Bell:  
 Oh my!

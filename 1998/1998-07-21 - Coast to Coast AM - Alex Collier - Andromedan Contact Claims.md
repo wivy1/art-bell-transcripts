@@ -706,7 +706,7 @@ Well, maybe not the initial, but you know, let me finish.
 Okay.
 
 [00:58:08] Alex Collier:  
-Let me finish the rest. Okay. Okay. What occurred to me was I was brought on board of a ship. I was. I woke up. I was lying on a table, and there were two beings standing next to me. To my right was a very tall man with blue skin, with no hair, and to my left was a very short man, very very old looking, whose skin was very pale white. And, Art, I had instant recognition of them. Instant recognition-I knew them. And there are two beings. The tall one, his name is Morenae. If you were to take the tone of his symbol or holographic symbol, because they are a telepathic race, Morenae has learned to speak English to use his vocal cords. Vissaeus never did. He was strictly telepathic.
+Let me finish the rest. Okay. Okay. What occurred to me was I was brought on board of a ship. I was. I woke up. I was lying on a table, and there were two beings standing next to me. To my right was a very tall man with blue skin, with no hair, and to my left was a very short man, very, very old looking, whose skin was very pale white. And, Art, I had instant recognition of them. Instant recognition-I knew them. And there are two beings. The tall one, his name is Morenae. If you were to take the tone of his symbol or holographic symbol, because they are a telepathic race, Morenae has learned to speak English to use his vocal cords. Vissaeus never did. He was strictly telepathic.
 
 [00:59:01] Art Bell:  
 Okay, you're racing past this. I want to back you up. I mean, suddenly you're on a ship.

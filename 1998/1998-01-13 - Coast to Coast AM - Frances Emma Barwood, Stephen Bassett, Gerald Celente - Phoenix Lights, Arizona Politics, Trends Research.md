@@ -722,7 +722,7 @@ When did that occur?
 That occurred about a year and a half ago. Then, two weeks after, two or three weeks after that, we saw the suicide of the head of Russia's nuclear, excuse me, National Academy of Science. Okay. And of course, this isn't making the news. So, is the destruction of the planet possible, either through outside or man-made circumstances? I would say yes.
 
 [01:29:58] Art Bell:  
-What I watched very carefully the Gulf War. The Gulf War was really really interesting. The difference in the Gulf War seemed to be technology, and the U.S. had night vision, something I'm advertising here. They had night vision, and they could see the enemy, and the enemy could not see us, and we blew them away in incredible numbers that way, along with the new guided cruise missiles and all the rest of it. What is the nature of warfare? Assuming that we remain alive to continue to be the warring type of people that we are, how will the nature of warfare change?
+What I watched very carefully the Gulf War. The Gulf War was really, really interesting. The difference in the Gulf War seemed to be technology, and the U.S. had night vision, something I'm advertising here. They had night vision, and they could see the enemy, and the enemy could not see us, and we blew them away in incredible numbers that way, along with the new guided cruise missiles and all the rest of it. What is the nature of warfare? Assuming that we remain alive to continue to be the warring type of people that we are, how will the nature of warfare change?
 
 [01:30:44] Gerald Celente:  
 Well, the Gulf War showed that there's no nation on earth that could challenge the United States face to face. So what we're going to see is more weapons of mass destruction, the suitcase-sized weapons that a former general of the Soviet Army, Alexander Lebed, said that they're missing a hundred of.
@@ -851,7 +851,7 @@ Oh dear. I have been hearing. I read two articles in a newspaper. One yesterday,
 Yes.
 
 [01:39:22] Caller 3 (Margaret):  
-Okay. Well, my I've been reading in industry press for quite a number of years now that big business companies want to import foreign workers into the United States. They're much much cheaper than American workers, and they've been doing it overseas, but it just doesn't work as well. They need to bring them into the country. My concern is that the only area left in the American economy where average workers can earn a decent wage is in the information technology field, and my concern is that right now the ducks are being set up to destroy the computer field, just as skilled manufacturing has been destroyed. I'd like to hear if that's come up at all in because right now what they want to do is they want to. I notice there's bills before Congress to open up the immigration.
+Okay. Well, my I've been reading in industry press for quite a number of years now that big business companies want to import foreign workers into the United States. They're much, much cheaper than American workers, and they've been doing it overseas, but it just doesn't work as well. They need to bring them into the country. My concern is that the only area left in the American economy where average workers can earn a decent wage is in the information technology field, and my concern is that right now the ducks are being set up to destroy the computer field, just as skilled manufacturing has been destroyed. I'd like to hear if that's come up at all in because right now what they want to do is they want to. I notice there's bills before Congress to open up the immigration.
 
 [01:40:09] Art Bell:  
 Yes. All right. Let's see what Gerald has to say about that, Gerald.
@@ -1145,7 +1145,7 @@ Is that correct?
 Yes.
 
 [02:10:07] Art Bell:  
-Okay. Apparently, a very very valued newsletter. How long have you been producing this?
+Okay. Apparently, a very, very valued newsletter. How long have you been producing this?
 
 [02:10:15] Gerald Celente:  
 Since 1991.

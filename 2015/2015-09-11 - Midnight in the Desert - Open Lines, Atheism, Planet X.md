@@ -2770,7 +2770,7 @@ So, in other words, you're sort of drinking coffee and just coming into the worl
 Yes,
 
 [02:09:38] Art Bell:  
-It is pretty esoteric stuff for this time of the morning for you. Okay, well, thank you very very much.
+It is pretty esoteric stuff for this time of the morning for you. Okay, well, thank you very, very much.
 
 [02:09:45] Caller 31 (Jarek):  
 Art, may I say something more? Just one thing.

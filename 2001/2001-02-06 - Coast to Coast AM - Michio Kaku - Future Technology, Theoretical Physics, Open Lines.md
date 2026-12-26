@@ -62,7 +62,7 @@ Yes, and I am sure hoping he is listening, so he will get back there to them, an
 Oh yes.
 
 [00:19:09] Caller 1 (Reba):  
-And I wished you guys a very very happy New Year, and but you know I really wanted to know what kind of a hat Ramona was wearing was one thing, and also I made.
+And I wished you guys a very, very happy New Year, and but you know I really wanted to know what kind of a hat Ramona was wearing was one thing, and also I made.
 
 [00:19:22] Art Bell:  
 She's in the next room. She may come tell me. I don't know.
@@ -101,7 +101,7 @@ Dan Aykroyd.
 Wonderful.
 
 [00:20:02] Art Bell:  
-Dan had a very very serious UFO sighting himself.
+Dan had a very, very serious UFO sighting himself.
 
 [00:20:07] Caller 1 (Reba):  
 Well, we have him up here all the time. It's nothing new up here.

@@ -1597,7 +1597,7 @@ Oh wow! I'm on already.
 You're on the air. Yes.
 
 [01:45:35] Caller 34:  
-Wow! This is amazing. I can't believe I'm talking to you. Okay, let me turn on my radio. Okay, my prediction is that I think within a few weeks of the new year that there's going to be chaos in the United States. I think there's going to be, I would I'm predicting a major, either terrorist or war is going to unfold and oil's go up and it's going to totally shut down our economy and it's going to happen really really quickly within the next month.
+Wow! This is amazing. I can't believe I'm talking to you. Okay, let me turn on my radio. Okay, my prediction is that I think within a few weeks of the new year that there's going to be chaos in the United States. I think there's going to be, I would I'm predicting a major, either terrorist or war is going to unfold and oil's go up and it's going to totally shut down our economy and it's going to happen really, really quickly within the next month.
 
 [01:46:16] Art Bell:  
 Wow, that's pretty severe.

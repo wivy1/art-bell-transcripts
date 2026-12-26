@@ -1131,7 +1131,7 @@ Oh, really?
 Yeah, we get about three weeks in the spring, three weeks in the fall.
 
 [01:40:02] Art Bell:  
-Now I know you have had several signals that really got you guys really really excited. Now, have you heard anything at all down there this time that piqued any interest?
+Now I know you have had several signals that really got you guys really, really excited. Now, have you heard anything at all down there this time that piqued any interest?
 
 [01:40:14] Seth Shostak:  
 Yes, we have actually, Art.

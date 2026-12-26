@@ -1271,7 +1271,7 @@ I'm sorry, yeah,
 Compare notes. Yeah,
 
 [02:08:30] J. Timothy Green:  
-And the only people there are a lot of people who I have worked with. I have led groups, lucid dream groups, and many people catch on very very quickly. Other people don't quite catch on, and but if you analyze and if you work with them for a while, you can find out why. For instance, as you said in your own case, there's some fears. In my case, there were some belief systems that I had to that were blocking my way. There also are some.
+And the only people there are a lot of people who I have worked with. I have led groups, lucid dream groups, and many people catch on very, very quickly. Other people don't quite catch on, and but if you analyze and if you work with them for a while, you can find out why. For instance, as you said in your own case, there's some fears. In my case, there were some belief systems that I had to that were blocking my way. There also are some.
 
 [02:09:03] Art Bell:  
 Would that be your traditional academic background as a psychologist that held you back?

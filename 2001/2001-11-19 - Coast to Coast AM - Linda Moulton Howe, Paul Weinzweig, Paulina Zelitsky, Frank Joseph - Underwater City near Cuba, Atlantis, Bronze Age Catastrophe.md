@@ -341,7 +341,7 @@ Think you could do that?
 I could probably do that.
 
 [00:34:44] Art Bell:  
-I really really would appreciate it. And you contact me privately by email. All right?
+I really, really would appreciate it. And you contact me privately by email. All right?
 
 [00:34:49] Caller 4 (Jennifer):  
 Okay.

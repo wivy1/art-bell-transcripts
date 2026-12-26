@@ -1205,10 +1205,10 @@ It would also increase air pressure. Hyperbaric chambers are being used now in q
 That's true.
 
 [01:21:39] Kent Hovind:  
-High pressure oxygen therapy just really really works.
+High pressure oxygen therapy just really, really works.
 
 [01:21:42] Art Bell:  
-It really really does. Yes.
+It really, really does. Yes.
 
 [01:21:44] Kent Hovind:  
 So, high pressure. I think the whole world was designed for man to be

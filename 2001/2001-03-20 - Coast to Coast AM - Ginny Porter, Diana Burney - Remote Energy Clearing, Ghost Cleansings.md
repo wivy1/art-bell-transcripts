@@ -263,7 +263,7 @@ There is a slight trade off. In other words, when you have your water heater off
 Well, I still save a lot in my electric bill.
 
 [00:26:32] Art Bell:  
-I would imagine you do, ma'am. Thank you. Yeah, everybody has to save. Unfortunately, we're in a present circumstance where we really do have to do that. I tell you, I think we're really really headed for trouble this summer. Supposedly, you Californians were all taken care of with all the extra money to buy the power, but gee whiz, the power is going out anyway. And that was on the first warm day. Try to imagine what's going to happen when the temperatures in Sacramento and Fresno and all those areas that really inland California, actually just about anywhere, begin to go up to the desert temperatures, and the air conditioners click on, oh God! West of the Rockies, you're on the air. Hello.
+I would imagine you do, ma'am. Thank you. Yeah, everybody has to save. Unfortunately, we're in a present circumstance where we really do have to do that. I tell you, I think we're really, really headed for trouble this summer. Supposedly, you Californians were all taken care of with all the extra money to buy the power, but gee whiz, the power is going out anyway. And that was on the first warm day. Try to imagine what's going to happen when the temperatures in Sacramento and Fresno and all those areas that really inland California, actually just about anywhere, begin to go up to the desert temperatures, and the air conditioners click on, oh God! West of the Rockies, you're on the air. Hello.
 
 [00:27:15] Caller 5 (Ricky):  
 Hi, Art. This is Ricky from Santa Barbara.
@@ -851,7 +851,7 @@ We have both. Both.
 We have both.
 
 [00:54:44] Ginny Porter:  
-Oh yes, we check for. I mean, ETs are. I mean, we, for instance, ETs is one of those 80 categories, and but there are a number of other areas too that are off the planet too. But ETs are more than just ETs for us because there are different areas of ETs that we check for as far as whether the whether there are implants involved or whether there are what we call inner shadows and overshadows. I mean, there's it gets fairly complicated, and I really don't want to get into the details of each of the categories. But there are tremendous numbers of influences that ETs by themselves can have on a person. In fact, many many times people call us, and they feel they're almost ashamed to mention that they've had involvement with ETs. But so many more people now are calling us with those types of energies. Until it's become fairly, I won't say common, but it certainly is increasing.
+Oh yes, we check for. I mean, ETs are. I mean, we, for instance, ETs is one of those 80 categories, and but there are a number of other areas too that are off the planet too. But ETs are more than just ETs for us because there are different areas of ETs that we check for as far as whether the whether there are implants involved or whether there are what we call inner shadows and overshadows. I mean, there's it gets fairly complicated, and I really don't want to get into the details of each of the categories. But there are tremendous numbers of influences that ETs by themselves can have on a person. In fact, many, many times people call us, and they feel they're almost ashamed to mention that they've had involvement with ETs. But so many more people now are calling us with those types of energies. Until it's become fairly, I won't say common, but it certainly is increasing.
 
 [00:55:50] Art Bell:  
 Why do you think it's increasing? Any ideas?
@@ -1730,7 +1730,7 @@ We didn't think very much.
 Somebody didn't like the work you were doing.
 
 [01:47:48] Ginny Porter:  
-Yeah, a lot of somebodies. Seriously, though, of the entities, these very very high level energies that we're working with were actually creating problems for us.
+Yeah, a lot of somebodies. Seriously, though, of the entities, these very, very high level energies that we're working with were actually creating problems for us.
 
 [01:48:03] Art Bell:  
 So your work can be dangerous.

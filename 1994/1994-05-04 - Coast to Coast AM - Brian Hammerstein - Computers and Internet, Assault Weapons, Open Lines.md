@@ -3094,7 +3094,7 @@ It is. The whole thing is a fraud. That's what Wayne LaPierre called it yesterda
 And just the way that they have it, and the way that it's worded, I can't help but feel that with the way the situation is with the government and the way that people are starting to wake up, that primarily what they're trying to do is ban militia weapons.
 
 [02:35:45] Art Bell:  
-Well, look, the real truth here is that these guns are no different than hunting guns that can have big clips in them as well, so there you can say they're banning militia weapons, but they're not really because they would have to ban many many hundreds of additional guns to do that, because any of these guns would be good militia guns. So what they're doing is just stupid feel good legislation. That's all it is.
+Well, look, the real truth here is that these guns are no different than hunting guns that can have big clips in them as well, so there you can say they're banning militia weapons, but they're not really because they would have to ban many, many hundreds of additional guns to do that, because any of these guns would be good militia guns. So what they're doing is just stupid feel good legislation. That's all it is.
 
 [02:36:17] Caller 40 (Kevin):  
 Yes, I do understand that. I also understand too that in a portion of I think it's in the crime bill. I may be mistaken. In the last page, there's a paragraph that states that with through the present legislative stuff that they're working on, that they do have the ability to at that point say that they were going to go for, for instance, all the hunting rifles, the rimfire, which would include the twenty two s and so forth. So, I think anybody that's been paying attention to what's actually going on, they can see what's coming down the road, and they they themselves have make it has made it perfectly clear through the handgun with Sarah Brady, her little organization of criminals, that they plan to disarm America to accomplish their agenda. I mean, that's really what it boils down to.
@@ -4139,7 +4139,7 @@ Only we certainly can have a mortar. That's not correct.
 Really?
 
 [03:20:37] Caller 57 (Charles):  
-Yeah, you can possess a mortar or a LAW rocket, but the tax stamp is more expensive for it, and you have to also register each round, and the tax stamps for those are very expensive. There's very very few of them held in private hands. I know people here in Arizona who have legally possessed LAW rockets.
+Yeah, you can possess a mortar or a LAW rocket, but the tax stamp is more expensive for it, and you have to also register each round, and the tax stamps for those are very expensive. There's very, very few of them held in private hands. I know people here in Arizona who have legally possessed LAW rockets.
 
 [03:20:53] Art Bell:  
 Wow.

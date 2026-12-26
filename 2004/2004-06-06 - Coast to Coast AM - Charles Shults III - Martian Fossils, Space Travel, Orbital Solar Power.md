@@ -422,7 +422,7 @@ I don't know. And then I'm a musician, and last night I was playing, and three t
 Yes.
 
 [00:36:55] Caller 6:  
-I noticed blinks, but last night it seemed to hit right at the time when we were playing, so I caught a little bit of a glitch, you know, like something skipped, but it couldn't have been electronic or anything else, and it was a almost as if you know time stopped and started again really really fast, or I just happened to be aware of something that was right at the time.
+I noticed blinks, but last night it seemed to hit right at the time when we were playing, so I caught a little bit of a glitch, you know, like something skipped, but it couldn't have been electronic or anything else, and it was a almost as if you know time stopped and started again really, really fast, or I just happened to be aware of something that was right at the time.
 
 [00:37:22] Art Bell:  
 Well, maybe time did take a skip or a hop, and that of course is one of my favorite things to investigate. And that is time and the nature of time, and perhaps its linear, progressive movement is not precise, and maybe very occasionally there's a little hitch in time, and something happens, or you get a glimpse of something you should not, or a vibratory rate changes, perhaps from nothing, any more ominous than viewing a computer screen, which has a certain refresh rate, which then puts your brain in a slightly different gear, and all of a sudden you see something you would not otherwise have seen. East of the Rockies, you are on the air. Hi.

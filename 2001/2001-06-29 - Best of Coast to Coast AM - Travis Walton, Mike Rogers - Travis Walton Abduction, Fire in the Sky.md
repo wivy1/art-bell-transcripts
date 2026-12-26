@@ -1799,7 +1799,7 @@ Seven thousand five hundred feet, almost exactly.
 Okay.
 
 [01:47:18] Mike Rogers:  
-That's pretty high. I was up in the fir country. Ponderosa pine grows all the way down to around 5,000-foot elevation, but at this elevation, we were in mixed conifer, a lot of fir, pretty dense area, and very very steep country right there on top of the rim.
+That's pretty high. I was up in the fir country. Ponderosa pine grows all the way down to around 5,000-foot elevation, but at this elevation, we were in mixed conifer, a lot of fir, pretty dense area, and very, very steep country right there on top of the rim.
 
 [01:47:35] Art Bell:  
 So you were winding your way down.
@@ -2477,7 +2477,7 @@ Anyway, he took me down the ramp onto floor below, and I tried to look around be
 Right?
 
 [02:36:41] Travis Walton:  
-Basically human-looking people. He sat me in the chair and went on out the door on the other side. They came over to me and I started, you know, asking them all these questions again, thinking, you know, that since they didn't have helmets on, that maybe they could hear me and would be able to speak to me. But they didn't answer me and they started taking me over towards this table, and they started putting me up on this table. And I was starting to, you know, have second thoughts about was that had I been rescued? You know, they weren't answering my questions, and I was. Their silence was very very upsetting, you know. So I started to resist, and and and there was just too many of them, and I was still very weak, and they didn't have too much trouble putting me down onto this table, although I did able I was able to get my hand free. They put this mask over my face, and I almost was able to pull it away before I blacked out and just lost consciousness.
+Basically human-looking people. He sat me in the chair and went on out the door on the other side. They came over to me and I started, you know, asking them all these questions again, thinking, you know, that since they didn't have helmets on, that maybe they could hear me and would be able to speak to me. But they didn't answer me and they started taking me over towards this table, and they started putting me up on this table. And I was starting to, you know, have second thoughts about was that had I been rescued? You know, they weren't answering my questions, and I was. Their silence was very, very upsetting, you know. So I started to resist, and and and there was just too many of them, and I was still very weak, and they didn't have too much trouble putting me down onto this table, although I did able I was able to get my hand free. They put this mask over my face, and I almost was able to pull it away before I blacked out and just lost consciousness.
 
 [02:37:46] Art Bell:  
 So there was some kind of anesthetic,
@@ -2866,7 +2866,7 @@ Pine trees grow extremely slow. To give you an example of that, see, I went back
 Sure.
 
 [03:00:40] Mike Rogers:  
-And they're not all exactly the same size, but relatively speaking, the first 57 years of this tree's life, these rings are all pretty much the same size. They're basically very very small. After 1975, and the way I find 1975 is count back, you know, 17 years from the time this tree was cut down, and there's 1975, and all of a sudden these rings are three to five times bigger in width. And when you put the formula of actual volume into it, the formula for a cone, which is you know a tree is actually a very tall cone, so that you can obtain a volume cubic feet. What we came up with is that after 1975, in terms of volume, average per year growth, this tree was growing at a rate of 36 times what it was previously.
+And they're not all exactly the same size, but relatively speaking, the first 57 years of this tree's life, these rings are all pretty much the same size. They're basically very, very small. After 1975, and the way I find 1975 is count back, you know, 17 years from the time this tree was cut down, and there's 1975, and all of a sudden these rings are three to five times bigger in width. And when you put the formula of actual volume into it, the formula for a cone, which is you know a tree is actually a very tall cone, so that you can obtain a volume cubic feet. What we came up with is that after 1975, in terms of volume, average per year growth, this tree was growing at a rate of 36 times what it was previously.
 
 [03:01:33] Art Bell:  
 Good lord.

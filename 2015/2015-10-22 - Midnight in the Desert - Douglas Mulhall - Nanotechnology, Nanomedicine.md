@@ -617,7 +617,7 @@ Car tires-
 You live in a nice neighborhood.
 
 [01:11:50] Douglas Mulhall:  
-Well, it's kind of like you know one of these neighborhoods that's halfway between the farm and the city. But in Germany, the strength of Germany is that in these small communities you have very very sophisticated industries, so they're called the Mittelstand, and they you know they are the strength of Germany. That's why Germany is the only country that has trade surplus with China.
+Well, it's kind of like you know one of these neighborhoods that's halfway between the farm and the city. But in Germany, the strength of Germany is that in these small communities you have very, very sophisticated industries, so they're called the Mittelstand, and they you know they are the strength of Germany. That's why Germany is the only country that has trade surplus with China.
 
 [01:12:13] Art Bell:  
 Yeah, that was an economic comment.

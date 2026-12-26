@@ -1106,7 +1106,7 @@ These explorations have been very, very valuable and have been worth the risks t
 Right.
 
 [01:54:04] Daniel Pinchbeck:  
-So clearly, those are those would be you know if it was possible, good places to start. And especially if it's conducted with somebody who's knowledgeable, who's a shaman, who's been trained in some way. I mean, the music is very important. I mean, basically, you know, my understanding is that in indigenous tribal societies, the rates of mental illness are much much lower than they are in modern industrial society.
+So clearly, those are those would be you know if it was possible, good places to start. And especially if it's conducted with somebody who's knowledgeable, who's a shaman, who's been trained in some way. I mean, the music is very important. I mean, basically, you know, my understanding is that in indigenous tribal societies, the rates of mental illness are much, much lower than they are in modern industrial society.
 
 [01:54:32] Art Bell:  
 Do you think that a native shaman would speak sufficiently to a person that he's about to introduce to a trip of this sort, and that a traditional shaman would look for those signs, those negative signs that would indicate a potential bad or disastrous trip, and stop it and not proceed?
@@ -1178,7 +1178,7 @@ While you drink ayahuasca and you sing, and it's pretty intense. And at first, I
 Yeah.
 
 [02:00:07] Daniel Pinchbeck:  
-And I ran out, and I went back to my hammock, and the ayahuasca was very very strong.
+And I ran out, and I went back to my hammock, and the ayahuasca was very, very strong.
 
 [02:00:12] Art Bell:  
 Yes.
@@ -1601,7 +1601,7 @@ But it's basically sort of sends you into a kind of waking dream state.
 Huh.
 
 [02:28:54] Daniel Pinchbeck:  
-Very very visionary, and you know, people just have really really wonderful experiences. Yeah.
+Very very visionary, and you know, people just have really, really wonderful experiences. Yeah.
 
 [02:29:02] Art Bell:  
 Well, apparently after they have other problems.

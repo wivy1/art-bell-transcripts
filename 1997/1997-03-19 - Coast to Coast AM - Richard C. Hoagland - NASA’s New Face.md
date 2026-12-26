@@ -488,7 +488,7 @@ AM fifteen hundred KSTP.
 Call Art Bell toll-free, west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [00:46:15] Art Bell:  
-It is. Good morning, everybody. Richard C. Hoagland is my guest from Manhattan, New York. He's winner of the Angström Science Award, a one-time advisor to NASA and science advisor to Walter Cronkite, and we're talking of many many things this morning. I think you'll find it fascinating. Stay right where you are and buckle in. All right, we've been discussing the ozone in the first hour, and toward that end, Richard, let me come back to you with this, Art. I have read that CFCs are four times heavier than air. If that's true, how in the world can CFCs float up to the ozone layer?
+It is. Good morning, everybody. Richard C. Hoagland is my guest from Manhattan, New York. He's winner of the Angström Science Award, a one-time advisor to NASA and science advisor to Walter Cronkite, and we're talking of many, many things this morning. I think you'll find it fascinating. Stay right where you are and buckle in. All right, we've been discussing the ozone in the first hour, and toward that end, Richard, let me come back to you with this, Art. I have read that CFCs are four times heavier than air. If that's true, how in the world can CFCs float up to the ozone layer?
 
 [00:47:10] Richard C. Hoagland:  
 Well, first of all, they're kicked up by remember convection. Remember why fires are dangerous in spacecraft on Earth?

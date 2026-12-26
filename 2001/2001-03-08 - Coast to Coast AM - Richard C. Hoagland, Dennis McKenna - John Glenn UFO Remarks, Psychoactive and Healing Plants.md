@@ -1370,7 +1370,7 @@ Yeah. Well, the point I'm trying to make is, I've gone on. I've gone to college.
 Thank you.
 
 [02:25:36] Caller 7:  
-The reality of the situation is, most other people that I know, who also during those days had been similarly involved in those sorts of things, went on to be very successful in their careers. The percentage of casualties, I think, is very very small. I think there's greater casualties from the later drug. See, there's an early drug wave, and then the next one was the cocaine, heroin, speed, methamphetamine wave.
+The reality of the situation is, most other people that I know, who also during those days had been similarly involved in those sorts of things, went on to be very successful in their careers. The percentage of casualties, I think, is very, very small. I think there's greater casualties from the later drug. See, there's an early drug wave, and then the next one was the cocaine, heroin, speed, methamphetamine wave.
 
 [02:26:05] Art Bell:  
 Which came with the materialism wave, by the way.
@@ -1400,7 +1400,7 @@ Yes. Well, your caller makes a couple of interesting points that I'd like to com
 Yes.
 
 [02:28:10] Dennis McKenna:  
-And most people, in fact, who have, you know, in which these things have played a role, are anything but dysfunctional. You know, they are generally high-functioning, creative people, often on the cutting edge of whatever their field is. I mean, the whole computer and net revolution, you know the Silicon Valley revolution was largely spearheaded by people who were involved with psychedelics. So there is that element. You know, it doesn't. You know, again, in a very very small number of cases, some people do run into problems.
+And most people, in fact, who have, you know, in which these things have played a role, are anything but dysfunctional. You know, they are generally high-functioning, creative people, often on the cutting edge of whatever their field is. I mean, the whole computer and net revolution, you know the Silicon Valley revolution was largely spearheaded by people who were involved with psychedelics. So there is that element. You know, it doesn't. You know, again, in a very, very small number of cases, some people do run into problems.
 
 [02:28:51] Art Bell:  
 Something went wrong. Sure. Most. No, he was right. In the great majority of cases, these people are now productive citizens. All right, we've got a break here. We'll be right back. Doctor Dennis McKenna is my guest. I'm Art Bell, and this is Coast to Coast AM.

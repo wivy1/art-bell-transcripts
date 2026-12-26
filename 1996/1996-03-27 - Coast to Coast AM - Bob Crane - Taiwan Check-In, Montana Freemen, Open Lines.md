@@ -1323,7 +1323,7 @@ Actually, I'm going to be real honest with you. Got we have folks on the fringe 
 Yeah, I know.
 
 [01:47:27] Caller 11:  
-Now, really and truly, the you know the patriot community is very very responsible. We do have these loudmouths out here, but for the most part, everybody but the press ignores them.
+Now, really and truly, the you know the patriot community is very, very responsible. We do have these loudmouths out here, but for the most part, everybody but the press ignores them.
 
 [01:47:38] Art Bell:  
 Well, I had one on the show a little while ago.

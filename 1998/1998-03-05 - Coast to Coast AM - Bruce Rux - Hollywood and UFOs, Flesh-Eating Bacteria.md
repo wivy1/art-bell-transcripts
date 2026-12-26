@@ -2038,7 +2038,7 @@ Let's take a look just at Stargate. What's the movie Stargate about? We've been 
 That's true.
 
 [01:51:40] Caller 12 (Dusty Garza):  
-Well, that that is very very true. But now, what proof or what have you heard about Dean? I mean, I'd be curious to know.
+Well, that that is very, very true. But now, what proof or what have you heard about Dean? I mean, I'd be curious to know.
 
 [01:51:46] Bruce Rux:  
 No, I don't say in the book that he's hooked up or anything like that because I don't know and I haven't done enough personal research on him to say. But I do find it very interesting that he was making a movie that seems to tally so very closely with actual ascertainable facts, and that of course the most recent thing he did was this major doomsday Independence Day thing.

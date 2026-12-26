@@ -1179,7 +1179,7 @@ That's what we're doing tonight. Each little bit starts every time I go out and 
 A very complex life masks them.
 
 [03:13:48] Robert Ghost Wolf:  
-Absolutely, absolutely, we are caught behind many many masks. I think one one one of one of the problems that that and Grandfather Martin up in Hualapilla talks to me about with people. He says, you know, the problem with the people in the outside world, meaning outside of Hopi land, is that everybody gets caught in their different people that they think that they are, and so they never pay enough attention to who they are, and so they think that they're lost. That makes sense.
+Absolutely, absolutely, we are caught behind many, many masks. I think one one one of one of the problems that that and Grandfather Martin up in Hualapilla talks to me about with people. He says, you know, the problem with the people in the outside world, meaning outside of Hopi land, is that everybody gets caught in their different people that they think that they are, and so they never pay enough attention to who they are, and so they think that they're lost. That makes sense.
 
 [03:14:22] Art Bell:  
 Yep. East of the Rockies. You're on the air with Robert Ghost Wolf.

@@ -1486,7 +1486,7 @@ And all this story of mysterious clouds over the planet that you mentioned a cou
 Yes.
 
 [01:21:47] Caller 22 (Tony):  
-Doesn't it kind of make sense that there there just could be a widespread biological hazard that that at least ten different biological hazards that we should be concerned about very very much right now?
+Doesn't it kind of make sense that there there just could be a widespread biological hazard that that at least ten different biological hazards that we should be concerned about very, very much right now?
 
 [01:21:59] Art Bell:  
 Could be.

@@ -846,7 +846,7 @@ That's true, but I want to get back to the that that is correct. Those events ha
 Yes.
 
 [01:34:52] Edward A. Dames:  
-Now there have been very very enigmatic things happen at U.S. bases, but they remain unexplained. And any government that purports to have control of its populace or maintain control of its citizenry is not going to release a report that says we don't know what this is. You and I both understand the reasons why for that.
+Now there have been very, very enigmatic things happen at U.S. bases, but they remain unexplained. And any government that purports to have control of its populace or maintain control of its citizenry is not going to release a report that says we don't know what this is. You and I both understand the reasons why for that.
 
 [01:35:11] Art Bell:  
 Well, let me tell you a little story about Gordon Cooper, the astronaut, he said that he was at Edwards Air Force Base when a military film team was filming something or another, regular duty, and they were out on a flight line and they saw a craft come down, three legs extend, the damn thing landed on the ground, they kept rolling, they had film of it. This is Gordon Cooper now, and they started moving toward this craft. It rose into the air, the three landing wheels or whatever it was extended into the craft, and it just shot straight up. Well, they had all this on film. They sent it to Washington, according to Cooper, where it disappeared for all time.

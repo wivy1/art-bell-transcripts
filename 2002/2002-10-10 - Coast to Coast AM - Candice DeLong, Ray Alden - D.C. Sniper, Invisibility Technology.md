@@ -152,7 +152,7 @@ He is. Yes, he is acting as God. He is acting in a God. He is involved in godlik
 Yes.
 
 [00:11:55] Candice DeLong:  
-Generally speaking, when people suffering from that kind of condition commit a crime, they're caught within days because their thinking is very very disorganized.
+Generally speaking, when people suffering from that kind of condition commit a crime, they're caught within days because their thinking is very, very disorganized.
 
 [00:12:06] Art Bell:  
 So they make mistakes.
@@ -395,7 +395,7 @@ Unabomber?
 Probabilities.
 
 [00:29:42] Candice DeLong:  
-Probabilities. The probability I think is that he is not going to stop for a while yet. Initially, when this started last week, there was this bomb. There was a bombardment. The greatest intensity of the murder spree was last week. Five people in 36 hours, or something, a very short amount of time. Then it slowed down. One of the things that we saw, we have seen in some other types of serial killers, not shooters. There's no sexual motivation. There's nothing going on sexually between this killer and his victims. That's obvious. But in other types of killings and killing sprees, what we see is initially a lot of victims, and then it slows down. And it's almost like imagine that you're very very angry with someone, and if you're prone to violence, and you're going to lose control and wail on them.
+Probabilities. The probability I think is that he is not going to stop for a while yet. Initially, when this started last week, there was this bomb. There was a bombardment. The greatest intensity of the murder spree was last week. Five people in 36 hours, or something, a very short amount of time. Then it slowed down. One of the things that we saw, we have seen in some other types of serial killers, not shooters. There's no sexual motivation. There's nothing going on sexually between this killer and his victims. That's obvious. But in other types of killings and killing sprees, what we see is initially a lot of victims, and then it slows down. And it's almost like imagine that you're very, very angry with someone, and if you're prone to violence, and you're going to lose control and wail on them.
 
 [00:30:39] Art Bell:  
 In other words, you begin to satiate yourself.
@@ -784,7 +784,7 @@ That is exactly what it is. We're going to try and find out as much about this m
 Hi, Art.
 
 [01:05:04] Art Bell:  
-Hi. All right, Ray. I want to, in my mind, I want to try and understand this. I understand that computer processing has become fast and small, and very very efficient. And I assume that's at the nucleus of what you do. Would that be correct?
+Hi. All right, Ray. I want to, in my mind, I want to try and understand this. I understand that computer processing has become fast and small, and very, very efficient. And I assume that's at the nucleus of what you do. Would that be correct?
 
 [01:05:27] Ray Alden:  
 No, the preferred embodiment really would not use processing.

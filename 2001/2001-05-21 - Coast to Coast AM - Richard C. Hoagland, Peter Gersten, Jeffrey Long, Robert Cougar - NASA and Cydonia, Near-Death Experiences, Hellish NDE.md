@@ -1568,7 +1568,7 @@ That so, and then finally the generally when people have mystical experiences, y
 That's right.
 
 [02:03:26] Jeffrey Long:  
-Was sickened trying to resist this overwhelming temptation. The take I got on this, Art, is, and this is what's so chilling about this account, is that this wasn't anything. And like most near death experiencers, the experience really is not what they're expecting. And you can ask them directly, and very very few will say that this is what they expected. And I ask that on as part of my research. What my take on this is that he encountered a diabolic, markedly intelligent evil being, an evil being that was so cunning that right from the moment they introduced themselves, they used family terms-grandmother, grandfather-to try to make him feel like he was one of them.
+Was sickened trying to resist this overwhelming temptation. The take I got on this, Art, is, and this is what's so chilling about this account, is that this wasn't anything. And like most near death experiencers, the experience really is not what they're expecting. And you can ask them directly, and very, very few will say that this is what they expected. And I ask that on as part of my research. What my take on this is that he encountered a diabolic, markedly intelligent evil being, an evil being that was so cunning that right from the moment they introduced themselves, they used family terms-grandmother, grandfather-to try to make him feel like he was one of them.
 
 [02:04:06] Art Bell:  
 Oh, oh, yes.
@@ -2170,7 +2170,7 @@ Yes. And it made the same noise that a person that you spoke about, oh here thre
 Oh yes.
 
 [02:56:37] Caller 11 (Kim):  
-Yes, and it made that very same sound. Well, this airplane vehicle whatever it was going very very slow. I mean it was just going so slow you couldn't even imagine how slow it was going.
+Yes, and it made that very same sound. Well, this airplane vehicle whatever it was going very, very slow. I mean it was just going so slow you couldn't even imagine how slow it was going.
 
 [02:56:52] Art Bell:  
 Right.

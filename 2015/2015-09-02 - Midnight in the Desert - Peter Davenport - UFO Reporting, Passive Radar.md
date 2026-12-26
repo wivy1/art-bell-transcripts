@@ -152,7 +152,7 @@ All right, Peter Davenport, hold tight. Peter Davenport of the National UFO Repo
 While midnight sweeps across America, you've found an oasis for the mind. To call Midnight in the Desert, please dial 1-952-CALL-ART. That's 1-952-225-5278.
 
 [00:26:56] Art Bell:  
-My guest is Peter Davenport, and since he was very very young, he has been incredible. He has been taking UFO reports, cataloging them, working along with MUFON actually in some in many cases I guess, and it's a hell of a job. I know Peter likes it best when you report these things between 2 and 5 in the morning, right, Peter?
+My guest is Peter Davenport, and since he was very, very young, he has been incredible. He has been taking UFO reports, cataloging them, working along with MUFON actually in some in many cases I guess, and it's a hell of a job. I know Peter likes it best when you report these things between 2 and 5 in the morning, right, Peter?
 
 [00:27:23] Peter Davenport:  
 Thanks a lot for that, Art. They can report it to the answering service during those hours. Yes, yes.
@@ -815,7 +815,7 @@ It would be very, very unsettling. And so I'm satisfied that that was a real eve
 I have never seen any a resolution. I believe that they. All I ever heard, Peter, was that they never. They tore everything apart. They never found a thing wrong. Now maybe that's wrong. But that's what I heard.
 
 [01:47:28] Peter Davenport:  
-They left everything in place, is my understanding too. You're exactly correct, based on the information available to me. I've talked to Jim Klotz in Seattle about this often. Very very capable UFO researcher, and he is satisfied that their investigation of it, their collection of documents through Freedom of Information Act, is solid. And I tend to agree with him. If Jim Klotz says it, and Robert Salas says it, and Robert Hastings says it. I'm satisfied that it's true.
+They left everything in place, is my understanding too. You're exactly correct, based on the information available to me. I've talked to Jim Klotz in Seattle about this often. Very, very capable UFO researcher, and he is satisfied that their investigation of it, their collection of documents through Freedom of Information Act, is solid. And I tend to agree with him. If Jim Klotz says it, and Robert Salas says it, and Robert Hastings says it. I'm satisfied that it's true.
 
 [01:48:04] Art Bell:  
 So, at that point, it seems to me, Peter, there is no way, unless, as you have pointed out earlier, they have made a landing, there is some sort of understanding or agreement going on, or they're manipulating things as they go, that that could not be regarded as a severe threat to national security. I mean, really severe. And the fact that they haven't, or that we don't know about it, I guess that could be it. They have, and we don't know about it. Or you're right.

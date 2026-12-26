@@ -2754,7 +2754,7 @@ And very close election monitored, all computerized.
 Yep.
 
 [02:04:31] Caller 41:  
-Very well done. Very very well done. I was there in, let's see, I was there in 1979 July when the Sandinistas took over the government. I was in the capital, and then I was there again.
+Very well done. Very, very well done. I was there in, let's see, I was there in 1979 July when the Sandinistas took over the government. I was in the capital, and then I was there again.
 
 [02:04:44] Art Bell:  
 No kidding.
@@ -3561,7 +3561,7 @@ Well, that's what I mean. You know, and I know you had him before that. Yes. Oh.
 Of course.
 
 [02:34:44] Caller 50:  
-I think he's very very interesting, and or him or any any guest who would give the arguments against reincarnation.
+I think he's very, very interesting, and or him or any any guest who would give the arguments against reincarnation.
 
 [02:34:54] Art Bell:  
 Do you think he does not believe in it?

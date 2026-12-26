@@ -3256,7 +3256,7 @@ Well, I'll see what I can do. All right.
 All right.
 
 [03:17:52] Art Bell:  
-Thank you. Thank you very much. Again, though, there are all kinds of anomalies you get when you subject a video camera to very very intense light. But sounds interesting. East of the Rockies, you're on the air. Hi.
+Thank you. Thank you very much. Again, though, there are all kinds of anomalies you get when you subject a video camera to very, very intense light. But sounds interesting. East of the Rockies, you're on the air. Hi.
 
 [03:18:10] Caller 43 (Matt):  
 Yes, Art.

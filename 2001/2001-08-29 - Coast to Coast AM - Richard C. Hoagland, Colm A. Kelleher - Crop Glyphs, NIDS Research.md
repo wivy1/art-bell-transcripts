@@ -140,7 +140,7 @@ Gosh, Colm, I agree with you. It would have to suggest a machine of some sort. T
 Yeah.
 
 [00:12:29] Art Bell:  
-That's all there is to it. Yeah, and so this is a really really big story. And I guess obviously the people you associate with are at least treating it that way as well. Because even if it means our government did it from the air, that's a big big story.
+That's all there is to it. Yeah, and so this is a really, really big story. And I guess obviously the people you associate with are at least treating it that way as well. Because even if it means our government did it from the air, that's a big big story.
 
 [00:12:45] Colm Kelleher:  
 It is. It is a big story. Now, the other part of the discussion that has been raging with within NIDS is the naysayers who are, you know, they're technically adept physicists as well and engineering backgrounds, and they're saying that it couldn't be done. So, you know, there's a group saying yes, it can be done, and then there's another equally expert group saying no, it can't be done. So, it's certainly not a anyway resolve. It's just been a really, really intense and intensive discussion.
@@ -209,7 +209,7 @@ Well, that's one of the really interesting issues because, according to the info
 That is correct.
 
 [00:17:27] Colm Kelleher:  
-Now, I went over to southern England to investigate the crop circle crop formation situation a few years ago, and after a rainy night, if you're tramping around in those fields, you very very quickly get about 6 inches of very thick, dense mud on the bottom of your boots. I mean, it's impossible to avoid that, and so it slows you down. Number one, but secondly, it makes you leave tracks. It would be very very difficult to avoid leaving tracks like that on the ground, especially during rain.
+Now, I went over to southern England to investigate the crop circle crop formation situation a few years ago, and after a rainy night, if you're tramping around in those fields, you very, very quickly get about 6 inches of very thick, dense mud on the bottom of your boots. I mean, it's impossible to avoid that, and so it slows you down. Number one, but secondly, it makes you leave tracks. It would be very, very difficult to avoid leaving tracks like that on the ground, especially during rain.
 
 [00:18:01] Art Bell:  
 So the NIDS position on all of this right now is very interesting, or fascinated, or
@@ -240,7 +240,7 @@ It's area code 702-798-1700. And you can also log on to our website at `www.nids
 All right. So in other words, if you've got something you want to say, folks, that number is available right now. Normally not at night, but tonight it is. At area code 702-798-1700, and I'm going to try and do something. I've got a little bit of echo coming on here, so let me try this again. That's 702-798-1700. Okay, Colm. If you have any more on these incredible things in England, fine. If not, we'll move on to whatever else you have.
 
 [00:22:23] Colm Kelleher:  
-Well, I was just going to mention that in 1996, in the summer of '96, I was with a group of people who were one of the first into the so-called Julia Set, which was a formation that appeared very quickly across the road, across the highway from Stonehenge. And the interesting thing about entering this formation was number one, we were completely befuddled as to what the formation, the whole formation looked like. As far as you could see, all you could see were different sized circles, and we kept on walking. We just had no idea what it looked like. And then a day later, when somebody had taken an aerial shot of it, we realized what exactly it looked like. But to us on the ground, it was almost impossible to see what the overall shape was. The second thing that we noticed, I was with a group. There was four of us total, and all four of us experienced dizziness and disorientation after going in there. And this was very very fresh. This formation apparently had just appeared, less than 24 hours. And we were one of the first people in, but two of the people with us had to leave the formation because they felt so nauseous. Myself and this other guy were in there to collect samples, so we had a protocol that we were following that was essentially the Levengood protocol, which is gathering 10 sets of samples from within the formation and then 10 sets of controls at varying distances from the formation, and then shipping the plants back to him. And we had an enormous amount of difficulty in actually focusing and concentrating and overcoming the dizziness and disorientation to accomplish collecting those samples. It took us literally. It took us hours.
+Well, I was just going to mention that in 1996, in the summer of '96, I was with a group of people who were one of the first into the so-called Julia Set, which was a formation that appeared very quickly across the road, across the highway from Stonehenge. And the interesting thing about entering this formation was number one, we were completely befuddled as to what the formation, the whole formation looked like. As far as you could see, all you could see were different sized circles, and we kept on walking. We just had no idea what it looked like. And then a day later, when somebody had taken an aerial shot of it, we realized what exactly it looked like. But to us on the ground, it was almost impossible to see what the overall shape was. The second thing that we noticed, I was with a group. There was four of us total, and all four of us experienced dizziness and disorientation after going in there. And this was very, very fresh. This formation apparently had just appeared, less than 24 hours. And we were one of the first people in, but two of the people with us had to leave the formation because they felt so nauseous. Myself and this other guy were in there to collect samples, so we had a protocol that we were following that was essentially the Levengood protocol, which is gathering 10 sets of samples from within the formation and then 10 sets of controls at varying distances from the formation, and then shipping the plants back to him. And we had an enormous amount of difficulty in actually focusing and concentrating and overcoming the dizziness and disorientation to accomplish collecting those samples. It took us literally. It took us hours.
 
 [00:24:21] Art Bell:  
 That's remarkable. I've heard that before, but yes, that's remarkable.
@@ -1005,7 +1005,7 @@ Well, in this story, there is a bit of speculation. I have interviewed any numbe
 Yeah,
 
 [01:38:53] Art Bell:  
-It is not the only project of its type around the world. There is a lot of research going on right now by the military and civilian connected companies into bouncing very very high power RF signals off the ionosphere. They say that one application of this technology would be to confuse and disrupt the mental processes, the thinking processes of enemy troops, for example. And you know, there's a lot of speculation going on that a little bit of testing might be underway.
+It is not the only project of its type around the world. There is a lot of research going on right now by the military and civilian connected companies into bouncing very, very high power RF signals off the ionosphere. They say that one application of this technology would be to confuse and disrupt the mental processes, the thinking processes of enemy troops, for example. And you know, there's a lot of speculation going on that a little bit of testing might be underway.
 
 [01:39:34] Colm Kelleher:  
 So you're saying then that the radio frequencies are bouncing back, and then that they're vibrating within the skulls, and they're being heard as a hum.
@@ -1170,7 +1170,7 @@ Yes, exactly.
 What was the report? Did you get just something massive in Maine? I have not heard anything.
 
 [01:47:47] Colm Kelleher:  
-Yeah, it was on the internet actually in the last couple of days, and I can't remember which site it was on, but I came across a very very large UFO just as he described. But details are really scanty, and quite honestly, before the call, we hadn't followed it up because of the lack of detail.
+Yeah, it was on the internet actually in the last couple of days, and I can't remember which site it was on, but I came across a very, very large UFO just as he described. But details are really scanty, and quite honestly, before the call, we hadn't followed it up because of the lack of detail.
 
 [01:48:08] Art Bell:  
 All right. Well, maybe you've got it now. We'll see.

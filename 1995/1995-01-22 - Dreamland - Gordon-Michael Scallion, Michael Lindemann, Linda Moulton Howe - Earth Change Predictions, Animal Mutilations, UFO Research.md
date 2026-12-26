@@ -342,7 +342,7 @@ I published and predicted that there was going to be a quake that was going to o
 
 And and that's where the difficulty comes because with Japan, for example, I've had before December 7 when I did my predictions for '95, I probably had ten predictions for different pieces of Japan, different quakes entirely. And three of those have already occurred since December 7. I've had over twenty visions of Japan, and so there are multiple ones, and so it becomes very difficult.
 
-Occasionally, what will happen is that I'll if it's something very very important, I've noticed if I think about it, you know, like if I'm searching, wondering, you know, is this going to be in the winter time?
+Occasionally, what will happen is that I'll if it's something very, very important, I've noticed if I think about it, you know, like if I'm searching, wondering, you know, is this going to be in the winter time?
 
 [00:32:56] Art Bell:  
 Sure.
@@ -896,7 +896,7 @@ And the first thing I found out was we had a 12-hour power outage. Well, you kno
 Yes.
 
 [01:30:07] Michael Lindemann:  
-Therefore, even a moderate quake turns turns into a devastating social phenomenon very very quickly. People should not underestimate this. Even a quake substantially less than what Scallion is talking about causes devastating ripple effects, and people have to know if they're anywhere near a quake zone, you've got to do more preparation probably than you've done. You will find yourself in bad shape if you don't, and that I think is just prudent.
+Therefore, even a moderate quake turns turns into a devastating social phenomenon very, very quickly. People should not underestimate this. Even a quake substantially less than what Scallion is talking about causes devastating ripple effects, and people have to know if they're anywhere near a quake zone, you've got to do more preparation probably than you've done. You will find yourself in bad shape if you don't, and that I think is just prudent.
 
 As regards a quake of the magnitude Scallion is talking about, there is no real precedent in modern times for the kind of devastation that could occur.
 

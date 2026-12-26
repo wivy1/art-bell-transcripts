@@ -757,7 +757,7 @@ Well, if it was being used, let's say it was on a jet and it was flying in a war
 Right?
 
 [01:05:01] Dan:  
-One could theorize that you could create a situation where the magnetic fields would become very very small or actually become negative.
+One could theorize that you could create a situation where the magnetic fields would become very, very small or actually become negative.
 
 [01:05:10] Art Bell:  
 In other words, you could actually repel gravity.
@@ -1359,7 +1359,7 @@ I can tell you this: earlier tonight, I saw on television that ID4 has now surpa
 That's true. That's very true, especially repeated viewing. Okay, well, you have a good night. Thank you very much.
 
 [01:39:43] Art Bell:  
-All right, thank you for the call, and have a good morning. That's one test. I'm not a person who, you know, generally watches a movie more than once. Ramona does. She'll do that all the time. Occasionally, though, if a movie is really really good, I will watch it more than once. And I've had quite a few people in their personal review of ID4 say they're going back tomorrow. So when you start to hear that, you know it's got to be something. Anyway, we're going to break here at the bottom of the hour. I'm Art Bell, and you are listening to the most unpredictable radio program on the air. It's called Coast to Coast AM. Day to day, never the same, and that's exactly the way I like it, and apparently it's the way you like it too. Glad you're here. We'll be right back.
+All right, thank you for the call, and have a good morning. That's one test. I'm not a person who, you know, generally watches a movie more than once. Ramona does. She'll do that all the time. Occasionally, though, if a movie is really, really good, I will watch it more than once. And I've had quite a few people in their personal review of ID4 say they're going back tomorrow. So when you start to hear that, you know it's got to be something. Anyway, we're going to break here at the bottom of the hour. I'm Art Bell, and you are listening to the most unpredictable radio program on the air. It's called Coast to Coast AM. Day to day, never the same, and that's exactly the way I like it, and apparently it's the way you like it too. Glad you're here. We'll be right back.
 
 [01:41:22] Art Bell:  
 Well, everybody, are you having a nice weekend, a holiday, a good long holiday weekend? We're here live, in case any of you are wondering. This is not a repeat. We're here live, and we will, by the way, be here live Sunday with Dreamland as well. Coming this Sunday should be interesting. Curt Sutherly, author of *Strange Encounters: UFOs, Aliens and Monsters Among Us*. Ah, that'll be fun. I like monsters. I really like monsters. Anyway, here is a fax typical of that which I've received regarding the second hour interview this morning. It's really typical from Dick in Hawaii. Who do you consider the best actor of our time? Robert De Niro, Sean Penn, Nicolas Cage-they're all great. I doubt any of them could call you as an act and have the same underlying quiver of fear that I heard in your caller Dan tonight. Dan came across as totally legit. The guy was scared to death, and I don't know any any actor who can fake that tone of absolute fear. That was not some guy calling Art Bell to put over a hoax. I believe the guy, and I wish him luck. Typical. Thank you. That's Dick in Hawaii. Anyway, back to the lines. First-time caller line, you're on the air. Good morning. Hello. Hello.

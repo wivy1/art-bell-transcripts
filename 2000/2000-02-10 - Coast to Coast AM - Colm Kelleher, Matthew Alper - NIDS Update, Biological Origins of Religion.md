@@ -56,7 +56,7 @@ Where the fourth police officer picked it up through binoculars at about 10,000 
 Did any witnesses report sound?
 
 [00:06:54] Colm Kelleher:  
-Two of them reported a very barely audible hum. One of the police officers actually shut off his lights, shut off his vehicle engine, and shut everything down so that he could actually get out of his vehicle and listen to it. And he said that there was no sound, and that as close as the object came to him was about a thousand feet in his estimation. Now, one of the interesting things about it was the ability, apparently, to accelerate to extremely high speeds, which it did from Lebanon to about Shiloh, and apparently it covered that gap in a very very short time. We're talking seconds, several miles, and several in a few seconds.
+Two of them reported a very barely audible hum. One of the police officers actually shut off his lights, shut off his vehicle engine, and shut everything down so that he could actually get out of his vehicle and listen to it. And he said that there was no sound, and that as close as the object came to him was about a thousand feet in his estimation. Now, one of the interesting things about it was the ability, apparently, to accelerate to extremely high speeds, which it did from Lebanon to about Shiloh, and apparently it covered that gap in a very, very short time. We're talking seconds, several miles, and several in a few seconds.
 
 [00:07:41] Art Bell:  
 So, I'm sure you've done some calculations, or somebody did. How fast would it have been going?
@@ -82,7 +82,7 @@ Well, yeah, we do have to remember these figures are approximate. A couple of se
 Even if you took it by half.
 
 [00:09:16] Colm Kelleher:  
-Yeah. Either way, it's very very fast. The other thing that that seems to be puzzling, if we're talking about a secret stealth black military program that that is flying a blimp, is that the craft was literally festooned with blinding lights. According to at least two of the police officers, the lights were extremely bright. It was traveling at about a thousand feet, so that's very very low.
+Yeah. Either way, it's very, very fast. The other thing that that seems to be puzzling, if we're talking about a secret stealth black military program that that is flying a blimp, is that the craft was literally festooned with blinding lights. According to at least two of the police officers, the lights were extremely bright. It was traveling at about a thousand feet, so that's very, very low.
 
 [00:09:45] Art Bell:  
 Our military wouldn't do that. I mean, if it's a stealth aircraft and you're flying over populated areas of the U.S., albeit some of them sparsely, you wouldn't put blinding lights on the craft, would you?

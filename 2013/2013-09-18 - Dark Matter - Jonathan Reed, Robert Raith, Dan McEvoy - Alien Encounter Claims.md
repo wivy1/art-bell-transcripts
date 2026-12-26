@@ -1168,7 +1168,7 @@ Two days in.
 All right.
 
 [01:42:37] Jonathan Reed:  
-And I was angry, and they were right. There was a police car there. They drove away. The police car followed them. Well, at that point, I was angry. I was afraid. I was, quite honestly, I was very very disturbed at that moment, thinking how could the people that we pay to protect us be doing this to me? How could this turn around? Because I was a believer in the American way of life. I was a believer that your police department did things to protect you from people like this.
+And I was angry, and they were right. There was a police car there. They drove away. The police car followed them. Well, at that point, I was angry. I was afraid. I was, quite honestly, I was very, very disturbed at that moment, thinking how could the people that we pay to protect us be doing this to me? How could this turn around? Because I was a believer in the American way of life. I was a believer that your police department did things to protect you from people like this.
 
 [01:43:22] Art Bell:  
 And I guess by now you believe this is part of the American way of life.

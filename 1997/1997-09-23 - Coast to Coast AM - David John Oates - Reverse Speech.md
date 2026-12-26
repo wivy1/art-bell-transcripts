@@ -2190,7 +2190,7 @@ And the reversal on this one is they want to get through. They want to get throu
 I can. No, sure, they want to get through.
 
 [01:43:50] David John Oates:  
-And again. They want to get through. And you know, I want you to compare this to the reversals on Steve, who he played earlier, which indicated he was not being completely truthful. Now this one here is adding extra dimensions to the story. He's not saying this is not true. His reversals is giving extra information to what he's saying forwards. Right. That reversal there was also found by many many people who emailed and faxed me. So a lot of people who found that you did a very good job. And here's the next one.
+And again. They want to get through. And you know, I want you to compare this to the reversals on Steve, who he played earlier, which indicated he was not being completely truthful. Now this one here is adding extra dimensions to the story. He's not saying this is not true. His reversals is giving extra information to what he's saying forwards. Right. That reversal there was also found by many, many people who emailed and faxed me. So a lot of people who found that you did a very good job. And here's the next one.
 
 [01:44:24] Unknown Speaker 6 (recording):  
 I'm sorry, the government knows about them, and there's a lot of safe areas in this world that they could begin moving the population to.

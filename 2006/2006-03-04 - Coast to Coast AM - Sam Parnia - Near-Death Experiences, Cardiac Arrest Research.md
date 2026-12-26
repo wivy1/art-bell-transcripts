@@ -779,7 +779,7 @@ One hell of a test.
 Yes, absolutely.
 
 [01:02:03] Art Bell:  
-Wow. So so then you're telling me that the percentage must be very very high for a healthy person. If you induce it to stop, then the possibility of restarting it is 70%, 80%, 90.
+Wow. So so then you're telling me that the percentage must be very, very high for a healthy person. If you induce it to stop, then the possibility of restarting it is 70%, 80%, 90.
 
 [01:02:18] Sam Parnia:  
 I mean, those people obviously it's 100% in those people. Nobody would want to go for a test to have a device inserted if they thought they had a 20% risk of dying.
@@ -1352,7 +1352,7 @@ Well, yes. What is the? Are you familiar with the fact that there's been some sc
 All right. Well, a lot of people, like this man, do believe, doctor, that there's the mind or the brain, and then there is a separate spiritual or consciousness that you just spoke about. Is that your belief?
 
 [02:00:17] Sam Parnia:  
-Well, you see, historically, there has been the concept that there is a soul, and if you look back to, you know, whether philosophical literature or religious literature, essentially it's a concept that it's something that gives us life and that remains after we die. No one could probably describe in detail exactly what the nature of this this is, but it's a concept that we have that goes back generations and many many years, and in science today, what we're trying to understand is what is consciousness. Again, what is it that gives us life, that gives us our thoughts and our personality and who we are? And it may be that we're all describing the same concept. It's just that we're calling it different things.
+Well, you see, historically, there has been the concept that there is a soul, and if you look back to, you know, whether philosophical literature or religious literature, essentially it's a concept that it's something that gives us life and that remains after we die. No one could probably describe in detail exactly what the nature of this this is, but it's a concept that we have that goes back generations and many, many years, and in science today, what we're trying to understand is what is consciousness. Again, what is it that gives us life, that gives us our thoughts and our personality and who we are? And it may be that we're all describing the same concept. It's just that we're calling it different things.
 
 [02:00:59] Art Bell:  
 Yes.

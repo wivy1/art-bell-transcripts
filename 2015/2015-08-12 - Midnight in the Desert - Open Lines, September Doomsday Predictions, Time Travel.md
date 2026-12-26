@@ -1441,7 +1441,7 @@ And I'm happy to talk to you too. And it's my first call from Belgium. So now I'
 Yeah.
 
 [01:06:03] Art Bell:  
-All right, my friend. Thank you very very much for calling. Feel free to call again. Going to the phone lines, anonymous. I believe it is. You're on the air. Hello, anonymous. This is your chance. Going once. Going twice. Hello. Going.
+All right, my friend. Thank you very, very much for calling. Feel free to call again. Going to the phone lines, anonymous. I believe it is. You're on the air. Hello, anonymous. This is your chance. Going once. Going twice. Hello. Going.
 
 [01:06:23] Caller 12 (Idaho):  
 Hi, this is Idaho.

@@ -110,7 +110,7 @@ And I don't know how long we'll hold that. I don't think we're going to say we'r
 All right, are we, Ambassador? Then are we picking a fight? In other words, is this the first step to put to make him so angry that he'll strike at us so we can go back at him and literally take Baghdad. Is that what our objective is? Do you believe?
 
 [00:18:52] Andrew Killgore:  
-I don't. I. I can't quite see us. I've heard, in the last few days, people argue. I think Sam Donaldson on the TV show said we should, you know, go on in and and take the country and get rid of Saddam Hussein. Because I don't think we'd have anyone with us if we did it. And Iraq is about eight, nineteen to twenty million people. It's a big place. I think we would have to send in a very very large number of troops, and then we'd have to set up a government, and then we'd have people against us.
+I don't. I. I can't quite see us. I've heard, in the last few days, people argue. I think Sam Donaldson on the TV show said we should, you know, go on in and and take the country and get rid of Saddam Hussein. Because I don't think we'd have anyone with us if we did it. And Iraq is about eight, nineteen to twenty million people. It's a big place. I think we would have to send in a very, very large number of troops, and then we'd have to set up a government, and then we'd have people against us.
 
 [00:19:24] Art Bell:  
 Yeah, I've heard a half million troops.

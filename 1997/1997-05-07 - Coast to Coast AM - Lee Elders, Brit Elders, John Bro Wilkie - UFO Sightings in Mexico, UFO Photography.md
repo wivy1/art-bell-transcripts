@@ -1175,7 +1175,7 @@ Yes. The devil.
 I see. All right. Well, how do you two react when you hear about? When you hear about the religious angle, how do you guys react to that?
 
 [01:34:06] Brit Elders:  
-I don't know that it plays into it too much, other than creation, exists in everything as far as I'm concerned. And you have to take this on a very very personal level because everyone's religion is different. So I have a tough time attaching any religious aspect to it. There's not enough communication going on with E.T.s to attach anything to it.
+I don't know that it plays into it too much, other than creation, exists in everything as far as I'm concerned. And you have to take this on a very, very personal level because everyone's religion is different. So I have a tough time attaching any religious aspect to it. There's not enough communication going on with E.T.s to attach anything to it.
 
 [01:34:28] Art Bell:  
 That's what I would have said. I can't attach anything to it. I don't know what it is, but when we get these kind of clear photographs, I really, really want to know.

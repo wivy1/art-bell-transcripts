@@ -1673,13 +1673,13 @@ All right. So who knows? Maybe it went somewhere. I will let you know when that 
 Well, that's what I said. I think it may be the edge of disclosure. Then, if it really is that hard-hitting, and Arthur is lending his voice to it, yep. Maybe, maybe finally, maybe the establishment has-
 
 [02:39:19] Eugene Mallove:  
-Just one cautionary note. I don't want to rain on anyone's parade, and I'm very very happy about this.
+Just one cautionary note. I don't want to rain on anyone's parade, and I'm very, very happy about this.
 
 [02:39:25] Richard C. Hoagland:  
 Says he was sitting there in a blizzard. Go ahead.
 
 [02:39:26] Eugene Mallove:  
-Yeah, I'm very very very happy to hear that this will happen. This is one of the best pieces of news I've heard in a long time. But the establishment has an amazing ability to explain away almost anything they want. And on the other hand, images, pictures speak a thousand words. Very powerful. Very very powerful, and so maybe this will crack. Because when people see those glass tunnels, I know they look. I agree with you both. They look very much like glass tunnels. I don't think that there's this dune explanation is the dune explanation makes as much sense for the glass tunnels as you know tritium found in cold fusion experiments in the early days, which was clearly found at our national labs, is just some contamination from nuclear bomb testing. This is crazy.
+Yeah, I'm very very very happy to hear that this will happen. This is one of the best pieces of news I've heard in a long time. But the establishment has an amazing ability to explain away almost anything they want. And on the other hand, images, pictures speak a thousand words. Very powerful. Very, very powerful, and so maybe this will crack. Because when people see those glass tunnels, I know they look. I agree with you both. They look very much like glass tunnels. I don't think that there's this dune explanation is the dune explanation makes as much sense for the glass tunnels as you know tritium found in cold fusion experiments in the early days, which was clearly found at our national labs, is just some contamination from nuclear bomb testing. This is crazy.
 
 [02:40:18] Art Bell:  
 Is that what they said?

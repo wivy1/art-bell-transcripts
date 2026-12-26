@@ -404,7 +404,7 @@ Okay. That is a relatively newcomer to the cleansing of water systems. It's amaz
 Oh yes,
 
 [00:44:02] Mike Castle:  
-And at the same time, as a different effect on a metallic ion that you may have and other contaminants or heavy metals, but it's essentially just destroying. It's same thing you would get if you would in fact take it through formaldehyde. It in fact is a bactericide. It's a very very powerful bactericide.
+And at the same time, as a different effect on a metallic ion that you may have and other contaminants or heavy metals, but it's essentially just destroying. It's same thing you would get if you would in fact take it through formaldehyde. It in fact is a bactericide. It's a very, very powerful bactericide.
 
 [00:44:28] Art Bell:  
 Huh.
@@ -532,7 +532,7 @@ I don't know. Well, bio warfare and some of the things that you've had on your w
 See what it would do,
 
 [00:55:24] Mike Castle:  
-Just to see what it would do. But it is horrendously more toxic as a heavy metal. Cadmium is very very toxic, and it is a known human carcinogen. It takes very small, minute amounts to bring about the same effect that you would get from something like we're talking about, bacteria.
+Just to see what it would do. But it is horrendously more toxic as a heavy metal. Cadmium is very, very toxic, and it is a known human carcinogen. It takes very small, minute amounts to bring about the same effect that you would get from something like we're talking about, bacteria.
 
 [00:55:42] Art Bell:  
 All right, let's go to the phones. West of the Rockies, you're on the air with Mike Castle. Hello.

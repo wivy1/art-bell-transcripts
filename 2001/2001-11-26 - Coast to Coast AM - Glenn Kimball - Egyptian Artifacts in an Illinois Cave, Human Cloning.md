@@ -240,7 +240,7 @@ Well, now let's hold it to cloning. What's your view of cloning?
 My view of cloning is like it's mixed emotions because you know, for one thing, it's tampering with things that should be done by God. But there's another side to it too. If it can help people and save lives,
 
 [00:19:28] Art Bell:  
-I wonder if people are upset it. You know, they were shocked and surprised when we cloned Dolly the sheep. You remember that? Yeah. But now all of a sudden that it's a human being, it's a whole different story. And all of a sudden it's really really big news. We've cloned a human being. Do you think that people are angry because there's not apparently a lot of difference and difficulty between cloning Dolly and cloning the human of human being?
+I wonder if people are upset it. You know, they were shocked and surprised when we cloned Dolly the sheep. You remember that? Yeah. But now all of a sudden that it's a human being, it's a whole different story. And all of a sudden it's really, really big news. We've cloned a human being. Do you think that people are angry because there's not apparently a lot of difference and difficulty between cloning Dolly and cloning the human of human being?
 
 [00:19:57] Caller 3 (Nancy):  
 I think that there are going to be people who are going to be angry about it anyway, regardless of what they do. It's just something to complain about.

@@ -204,7 +204,7 @@ Yeah, there's other ways of describing that, of course.
 I'm protected by keeping my head straight in the sand. Yeah, sure, I can go with that.
 
 [00:25:37] Edward A. Dames:  
-So anyway, I'm and I'm kind of getting close to retirement too. So I would encourage a lot of people to learn remote viewing, really really learn it and keep themselves safe.
+So anyway, I'm and I'm kind of getting close to retirement too. So I would encourage a lot of people to learn remote viewing, really, really learn it and keep themselves safe.
 
 [00:25:52] Art Bell:  
 Okay, here we've got a little hitch, right? Now I know that you produce remote viewing material so people can learn to remote view themselves.

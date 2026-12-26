@@ -481,7 +481,7 @@ Now we have no way to look to know where we are. We know that the event is an ea
 Right.
 
 [00:57:55] Edward A. Dames:  
-The area in Indonesia is so homogeneous, particularly where the earthquake occurred. It's so homogeneous that everything looks the same. So even even when we sketch the nearest unique features, it's very difficult to pinpoint where we are in Asia. So we had to go with just the geofix techniques and the geofix positions. In the case of the this next event, which happens to be not an earthquake but a volcano, an extremely powerful, dangerous eruption, very very powerful, an eruption that we've sketched. That is potentially very deadly to the people that live there. In fact, the last time this mountain erupted, the last time this area erupted, it took 150 people with it. This time, the potential is much larger in terms of death.
+The area in Indonesia is so homogeneous, particularly where the earthquake occurred. It's so homogeneous that everything looks the same. So even even when we sketch the nearest unique features, it's very difficult to pinpoint where we are in Asia. So we had to go with just the geofix techniques and the geofix positions. In the case of the this next event, which happens to be not an earthquake but a volcano, an extremely powerful, dangerous eruption, very, very powerful, an eruption that we've sketched. That is potentially very deadly to the people that live there. In fact, the last time this mountain erupted, the last time this area erupted, it took 150 people with it. This time, the potential is much larger in terms of death.
 
 [00:58:45] Art Bell:  
 All right.
@@ -1414,7 +1414,7 @@ And the videography,
 Yes.
 
 [02:08:25] Edward A. Dames:  
-Conjunction with them reporting on their own experiences, not Ed Dames, but some very prominent people, that is a very different animal, very very different.
+Conjunction with them reporting on their own experiences, not Ed Dames, but some very prominent people, that is a very different animal, very, very different.
 
 [02:08:36] Art Bell:  
 Well, you're right. Of course, it is. It would be at the least regarded as a very major incident. Photography, lots of important people to say, "Yeah, I was there. I saw it. It happened."

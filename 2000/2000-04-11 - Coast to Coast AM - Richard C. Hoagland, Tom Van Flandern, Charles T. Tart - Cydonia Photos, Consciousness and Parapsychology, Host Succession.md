@@ -650,7 +650,7 @@ Oh yes.
 We chose that one deliberately. We're going to you know spit in the eyes of the gods. The phone number, if you want more info, is 602-850-3254, and we'll return.
 
 [00:38:39] Art Bell:  
-Well, I wouldn't be spitting in the eyes of any gods if I were you. Professor, thank you very very much for being here tonight.
+Well, I wouldn't be spitting in the eyes of any gods if I were you. Professor, thank you very, very much for being here tonight.
 
 [00:38:47] Tom Van Flandern:  
 Pleasure, Art.
@@ -2018,7 +2018,7 @@ Yes, it is. But you can call me Nada.
 And you're an attorney.
 
 [03:15:43] Caller 1 (Barbara):  
-Yes, I am. Since 1982. Okay. I'm presently on a long-term sabbatical, but I wanted to tell both of you, gentlemen, Charlie and you, Art. There's no need to be defensive. You are both warriors and courageous to step out and prepare the world for these changing times. And I herald you both. And you have. I've. This is like the third time I've heard your show, and I'm very very impressed by the both of you and the courage that you have in stepping out. And as far as I'm concerned, this is an excellent time to pack a bowl and have a deep and honest communion with both of your souls. And I lend my services in any way to the promotion of any type of freedom for individuals to choose their life.
+Yes, I am. Since 1982. Okay. I'm presently on a long-term sabbatical, but I wanted to tell both of you, gentlemen, Charlie and you, Art. There's no need to be defensive. You are both warriors and courageous to step out and prepare the world for these changing times. And I herald you both. And you have. I've. This is like the third time I've heard your show, and I'm very, very impressed by the both of you and the courage that you have in stepping out. And as far as I'm concerned, this is an excellent time to pack a bowl and have a deep and honest communion with both of your souls. And I lend my services in any way to the promotion of any type of freedom for individuals to choose their life.
 
 [03:16:41] Art Bell:  
 All right. Well, that is another important aspect or issue of all this. It's more of a political issue than it is anything else. But I happen to subscribe to that personal freedoms. Now, when they get in front of somebody else's nose, they're no longer personal freedoms. But you know, she's basically saying that what you do in the privacy of your own home is none of anybody else's damn business, and I guess I subscribe to that, doctor.

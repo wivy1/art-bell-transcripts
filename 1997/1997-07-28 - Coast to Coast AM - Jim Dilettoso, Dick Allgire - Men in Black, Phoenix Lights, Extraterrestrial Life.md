@@ -503,7 +503,7 @@ All right, let me go straight to the bottom line.
 Sure.
 
 [00:40:14] Art Bell:  
-I've heard descriptions just like the one you're telling me. I've had my own experience. This means to me that dogs, cats, other animals, maybe all animals have souls, have an existence. I don't know if maybe it's a word people are going to argue with when I say souls, but they have an afterlife as do we, and maybe repetitive lives, as we may, if reincarnation is real. And there are many many profound questions that need to be answered quickly if what we believe may be true is true. I mean, if they have souls,
+I've heard descriptions just like the one you're telling me. I've had my own experience. This means to me that dogs, cats, other animals, maybe all animals have souls, have an existence. I don't know if maybe it's a word people are going to argue with when I say souls, but they have an afterlife as do we, and maybe repetitive lives, as we may, if reincarnation is real. And there are many, many profound questions that need to be answered quickly if what we believe may be true is true. I mean, if they have souls,
 
 [00:40:58] Caller 8 (Lisa):  
 We shouldn't be eating them, right?

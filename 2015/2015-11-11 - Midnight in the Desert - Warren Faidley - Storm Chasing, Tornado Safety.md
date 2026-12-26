@@ -496,7 +496,7 @@ Back again before the days of radar,
 Yes.
 
 [01:08:01] Warren Faidley:  
-We would do that. And the scariest thing is at night because that's when it's really really spooky.
+We would do that. And the scariest thing is at night because that's when it's really, really spooky.
 
 [01:08:05] Art Bell:  
 God, do I agree with that.
@@ -522,7 +522,7 @@ Well, there's people that try to put probes into tornadoes into the path of torn
 Well, it's changed a lot since we last talked, and certainly since I chased and you began chasing, a lot has changed. And I guess there is a pretty big danger out there. How close have you come to being inside a tornado yourself?
 
 [01:13:04] Warren Faidley:  
-Well, I've been in the circulation of very weak tornadoes, and it wasn't on purpose. One time, we drove real close to a landspout tornado, which is still a tornado, but it's not derived from a really strong mesocyclone, so they're rarely destructive. And we were actually in that circulation for a little bit on the outside edges of it, but I knew that it wasn't going to be a major tornado. I could tell you know the height of the storm and the base and a lot of other things, and but you know that's something you try not to do because again you just don't know how strong a tornado is going to get. It may start out as a EF0 and suddenly come down, which I've seen them do into a very very strong tornado in just a few minutes, if not seconds. So there's no way to really second guess how strong a tornado is going to be. You can look at radar and velocities and things like that, and if you're really good about reading that kind of data, but there's just no guarantee. You just don't know what's going to happen, what's going to be picked up that tornado, picked up by the tornado, and you know hurled into you. So it's not a real good thing to try to actually get into to the center of a tornado.
+Well, I've been in the circulation of very weak tornadoes, and it wasn't on purpose. One time, we drove real close to a landspout tornado, which is still a tornado, but it's not derived from a really strong mesocyclone, so they're rarely destructive. And we were actually in that circulation for a little bit on the outside edges of it, but I knew that it wasn't going to be a major tornado. I could tell you know the height of the storm and the base and a lot of other things, and but you know that's something you try not to do because again you just don't know how strong a tornado is going to get. It may start out as a EF0 and suddenly come down, which I've seen them do into a very, very strong tornado in just a few minutes, if not seconds. So there's no way to really second guess how strong a tornado is going to be. You can look at radar and velocities and things like that, and if you're really good about reading that kind of data, but there's just no guarantee. You just don't know what's going to happen, what's going to be picked up that tornado, picked up by the tornado, and you know hurled into you. So it's not a real good thing to try to actually get into to the center of a tornado.
 
 [01:14:13] Art Bell:  
 Even though you basically know what you're doing, it's still possible that Mother Nature can fool you, or you make the wrong decision. I imagine you've come pretty close to losing your life at some point.
@@ -548,7 +548,7 @@ Well, unlike you know a tornado, you would associate with an actual thunderstorm
 Well, you know, what actually forms them? They form and they go away just like regular tornadoes, except I don't know what powers them. It's just I guess
 
 [01:20:15] Warren Faidley:  
-It's thermals. You know, generally when you have a hot day, you have the rising air, and usually there's almost always a little bit of wind associated that'll get them to rotate, and that's all they are. They're very simple, you know, creations. There's nothing really really complex about them. They can be large and they can be destructive. You know, here out here in Tucson, a lot of times you'll have you know sheds that are carried away by
+It's thermals. You know, generally when you have a hot day, you have the rising air, and usually there's almost always a little bit of wind associated that'll get them to rotate, and that's all they are. They're very simple, you know, creations. There's nothing really, really complex about them. They can be large and they can be destructive. You know, here out here in Tucson, a lot of times you'll have you know sheds that are carried away by
 
 [01:20:38] Art Bell:  
 Oh yeah,

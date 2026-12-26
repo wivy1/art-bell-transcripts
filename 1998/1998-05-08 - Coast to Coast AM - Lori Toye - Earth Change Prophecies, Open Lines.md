@@ -791,7 +791,7 @@ Well, they're always very interested in prophecy.
 Sure, but when you go on a national radio program like this, even though I deal with a lot of material of this nature, you're then talking to a much wider body of people, many of whom have never even been exposed to prophecy before, and I wonder if you have ever noted yourself the reaction of anger in some of the mail you get or emails or whatever.
 
 [01:16:42] Lori Toye:  
-Oh yes, and that kind of comes to the territory. Yep. I've noticed when people see an I Am America map for the first time, the reaction is either strong like or strong dislike, and there's generally no in between. It's either they like it or they hate it, and I have observed that very very early on.
+Oh yes, and that kind of comes to the territory. Yep. I've noticed when people see an I Am America map for the first time, the reaction is either strong like or strong dislike, and there's generally no in between. It's either they like it or they hate it, and I have observed that very, very early on.
 
 [01:17:03] Art Bell:  
 Mm-hmm.
@@ -836,7 +836,7 @@ So the question is, is there a vortex in Ketchikan?
 Well, a friend of mine told me that just yesterday that there's a vortex here.
 
 [01:20:47] Lori Toye:  
-Well, there are vortices all over the planet. There are small ones. There's large ones. There are old ones. There are new ones, and they're all of varying degrees and different sizes. But these types of vortices that we're talking about are much much larger. They're almost 200 miles across. But there is one in Alaska. It's on the world map, and it's part. It crosses over from Alaska into Canada.
+Well, there are vortices all over the planet. There are small ones. There's large ones. There are old ones. There are new ones, and they're all of varying degrees and different sizes. But these types of vortices that we're talking about are much, much larger. They're almost 200 miles across. But there is one in Alaska. It's on the world map, and it's part. It crosses over from Alaska into Canada.
 
 [01:21:15] Art Bell:  
 All right.
@@ -1409,13 +1409,13 @@ Oh yes.
 No doubt.
 
 [01:53:06] Art Bell:  
-Oh yes, I agree completely, and I really really appreciate your reading that that segment. Does that strike home at all?
+Oh yes, I agree completely, and I really, really appreciate your reading that that segment. Does that strike home at all?
 
 [01:53:15] Lori Toye:  
 Well, it does. Another thing that I do remember: one of the masters, his face was very close to mine, and there was just such a sense of beauty about this master, almost as if angelic would be the best way to put it. But I really did feel a sense that some people later have described as when they have like a death experience. But I felt that sense of warmth, love, and acceptance.
 
 [01:53:50] Art Bell:  
-Exactly. That's exactly what was has been described in so many near death experiences. And then there are others. I interviewed a man, very very interesting man. I don't know if you happen to catch or hear about the interview. His name is Matthew Alper, and I'm going to have him back on again, because what he said haunts me. He said that we as mortal beings fear death as a natural thing. We fear death, and that you know he does not believe in God. And he said that what has happened is that through the process of evolution, our brains have had to have a deal, a way to deal internally with the prospect of death. And so he has written a book called The God Part of the Brain, and its contention basically is that evolution has given us a natural a part of the brain that causes us to believe in a deity, causes us to believe in something beyond the grave, because to not believe is not tenable, and most people would not be able to remain sane without some sort of belief. What would you say to somebody like that?
+Exactly. That's exactly what was has been described in so many near death experiences. And then there are others. I interviewed a man, very, very interesting man. I don't know if you happen to catch or hear about the interview. His name is Matthew Alper, and I'm going to have him back on again, because what he said haunts me. He said that we as mortal beings fear death as a natural thing. We fear death, and that you know he does not believe in God. And he said that what has happened is that through the process of evolution, our brains have had to have a deal, a way to deal internally with the prospect of death. And so he has written a book called The God Part of the Brain, and its contention basically is that evolution has given us a natural a part of the brain that causes us to believe in a deity, causes us to believe in something beyond the grave, because to not believe is not tenable, and most people would not be able to remain sane without some sort of belief. What would you say to somebody like that?
 
 [01:55:06] Lori Toye:  
 Well, there's there is truth in it. I mean, I think that we have to have something to believe in. It's very important that we have something.

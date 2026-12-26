@@ -2311,7 +2311,7 @@ Okay. The answer is that it does not engulf the entire object. But moving things
 I see.
 
 [02:28:49] David Anderson:  
-We have measured. We have run signals back and forth in and out of the field, both optical and through conductors in and out of the field, and the results we see are very very predictable.
+We have measured. We have run signals back and forth in and out of the field, both optical and through conductors in and out of the field, and the results we see are very, very predictable.
 
 [02:28:59] Caller 5:  
 I see. I had wondered because the caller earlier had asked about traveling kind of through time, and this goes towards a warp like a warp drive, if you will, if you have something that can actually encompass that field where you get some particle off of it actually could go through time kind of as a warp drive almost. That's why I was wondering that.

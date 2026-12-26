@@ -565,7 +565,7 @@ Yeah. This is the just one paragraph, the only paragraph that mentions anything 
 Well, how do you account for that? In other words, people did see them.
 
 [00:33:40] Robert Salas:  
-Absolutely. And so this is just a plain indication that the Air Force was covering this whole thing up, even even in it. And this document was classified, and even in this classified document, they were covering up the fact that many many airmen saw these UFOs, and these UFOs were reported to us officers in the capsules, and we reported them to our commanders, and at no time were our stories disproven in any way. So, what else can I say?
+Absolutely. And so this is just a plain indication that the Air Force was covering this whole thing up, even even in it. And this document was classified, and even in this classified document, they were covering up the fact that many, many airmen saw these UFOs, and these UFOs were reported to us officers in the capsules, and we reported them to our commanders, and at no time were our stories disproven in any way. So, what else can I say?
 
 [00:34:20] Art Bell:  
 Yeah. All right. Another avenue of underlining what you've said here would be to get some of the others to come forward.

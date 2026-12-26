@@ -1633,7 +1633,7 @@ Oh boy, do they ever! Listen, I had a guest on the other night who said, "Look, 
 Well, yeah, there was also the speculation. Is I mean, I seems kind of funny that our radar would affect their navigation, but that's certainly one of the theories during that time in the Southwest that we were experimenting with all kinds of different types of radar, excuse me. Somehow that might have affected their navigation. But you know, this is all as far as I'm concerned. This is all kind of speculation on our behalf. But the one thing that seems evident is that we know they're real. You know what's behind them. We don't honestly know what their agenda necessarily is. They seem to be one step ahead of us. The government, as far as I'm concerned, doesn't really know. In my once again, I have to clearly say I just don't think they know. I know they know they're real. But
 
 [03:22:57] Art Bell:  
-All right, well, listen. Time is really really short, guys. Eric in Wisconsin, very quickly.
+All right, well, listen. Time is really, really short, guys. Eric in Wisconsin, very quickly.
 
 [03:23:03] Caller 18 (Eric):  
 Yes, I have a question for you guys. In since you do documentaries and movies, is ever since the '50s they've been coming out with TV shows and movies that deal with aliens. And in your opinion, do you think this is a way of Hollywood kind of saturating our communities and everything with aliens, so that it'll smooth out the cultural shock of when we actually do get visited?

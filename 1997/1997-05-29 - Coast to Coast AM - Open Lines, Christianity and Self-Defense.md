@@ -2927,7 +2927,7 @@ Absolutely. It's written, well documented.
 Thank you.
 
 [02:41:19] Caller 37 (Ed):  
-The thing I really appreciated about it, and besides the bibliography and the documentation, is some of the conclusions that you made were very very accurate, especially the ones dealing with socially how we've basically become narcissistic.
+The thing I really appreciated about it, and besides the bibliography and the documentation, is some of the conclusions that you made were very, very accurate, especially the ones dealing with socially how we've basically become narcissistic.
 
 [02:41:35] Art Bell:  
 Oh yes.

@@ -281,7 +281,7 @@ Yeah, we do.
 What?
 
 [00:36:35] Courtney Brown:  
-The evidence is very clear on this. Wherever there are beings, they organize themselves. Wherever there are people or beings of any type, they organize themselves, and we now know that there is a very large galactic federation, for lack of a better word. The beings in the galaxy are organized, and they have made a decision amongst themselves to awaken us at this time. To they have been slowly trying to do this. There has been tremendous resistance among the human population, forceful secrecy among our governments, and it's been very very frustrating on the part of the ETs to awaken us. They have decided, for various reasons that I may be talking about, we do have remote viewing information on this at another Art Bell show, but they have decided that it is absolutely essential that we awaken now, and that they are doing their absolute best to make this as smooth a transition as possible. I can only say, Art, that they have been up against a very, very stubborn species, us.
+The evidence is very clear on this. Wherever there are beings, they organize themselves. Wherever there are people or beings of any type, they organize themselves, and we now know that there is a very large galactic federation, for lack of a better word. The beings in the galaxy are organized, and they have made a decision amongst themselves to awaken us at this time. To they have been slowly trying to do this. There has been tremendous resistance among the human population, forceful secrecy among our governments, and it's been very, very frustrating on the part of the ETs to awaken us. They have decided, for various reasons that I may be talking about, we do have remote viewing information on this at another Art Bell show, but they have decided that it is absolutely essential that we awaken now, and that they are doing their absolute best to make this as smooth a transition as possible. I can only say, Art, that they have been up against a very, very stubborn species, us.
 
 [00:37:39] Art Bell:  
 Doctor, do you have any idea what this vessel, this ship, that we're getting light and radio signals from, and have verified on photographic film here, what this ship is going to do when it gets near Earth? Comet Hale-Bopp will pass within 123 million miles of Earth in around April 1st.
@@ -1584,7 +1584,7 @@ No, it's not a hoax. I spent some time today and yesterday talking to various as
 Yes.
 
 [02:14:35] Whitley Strieber:  
-What might it be? If in terms of a natural object, in other words, what would there be that's emitting a radio signal that that is appears like this, other than something that's intelligently controlled? And the only possibility would be as if it was a type of star, a very small, very very low energy star. But the problem with that is, a star like that would have a very enormous gravity, and the comet wouldn't be in front of it. It'd be either orbiting it or wouldn't be there at all. It'd been absorbed into it long ago.
+What might it be? If in terms of a natural object, in other words, what would there be that's emitting a radio signal that that is appears like this, other than something that's intelligently controlled? And the only possibility would be as if it was a type of star, a very small, very, very low energy star. But the problem with that is, a star like that would have a very enormous gravity, and the comet wouldn't be in front of it. It'd be either orbiting it or wouldn't be there at all. It'd been absorbed into it long ago.
 
 [02:15:22] Art Bell:  
 Precisely.

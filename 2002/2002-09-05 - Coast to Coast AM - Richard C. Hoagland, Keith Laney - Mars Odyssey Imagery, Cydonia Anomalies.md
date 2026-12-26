@@ -890,7 +890,7 @@ This is called science, everybody.
 All right. Okay. Fine. I'll buy that.
 
 [00:34:03] Richard C. Hoagland:  
-But this is what's so wild, Art. Look at the details of the MOLA scan. All right. Look really really close.
+But this is what's so wild, Art. Look at the details of the MOLA scan. All right. Look really, really close.
 
 [00:34:11] Art Bell:  
 Where do you want me?

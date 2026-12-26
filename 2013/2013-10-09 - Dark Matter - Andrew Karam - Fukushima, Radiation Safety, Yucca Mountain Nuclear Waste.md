@@ -682,7 +682,7 @@ Okay.
 But in all honesty, I had not, or as far as I know, Yucca Mountain itself isn't receiving waste. But I do believe that the Department of Energy, at least they used to dispose of some radioactive waste from the DOE complex at the Nevada Test Site. And so it could be trucks of that are going out there. But I've got to give you an I don't know on that one.
 
 [01:11:50] Art Bell:  
-Okay, no problem. Let's talk about the high-level stuff, the really really dangerous stuff. Now we've got a lot of it right stored underneath reactors, mostly sitting in heavy water. I think safely. You love that word, safely. Heavy water, right? And that's the stuff that we're going to have to store for some period of time, actually.
+Okay, no problem. Let's talk about the high-level stuff, the really, really dangerous stuff. Now we've got a lot of it right stored underneath reactors, mostly sitting in heavy water. I think safely. You love that word, safely. Heavy water, right? And that's the stuff that we're going to have to store for some period of time, actually.
 
 [01:12:16] Andrew Karam:  
 Yeah, and this is another one of those things. To me, I guess the way that I look at things is everything is a trade-off. Yeah, there's no perfect answer to anything. The advantages of what we have right now are that we don't have to transport the radioactive waste. We can basically leave it at the place where it was formed, and so that reduces the risks from transportation. You know, you don't have to worry about a train running into your spent fuel canister if the spent fuel canister never crosses a train track,
@@ -1925,7 +1925,7 @@ Yeah, no, you're right, and I guess I just think if I need to fix a leaky faucet
 Oh yeah. All right. Well, have a good one. Thanks.
 
 [02:35:47] Art Bell:  
-Thank you. That was well said. I too have lived in Japan for many many years, Andy, and he could not be more correct. For the Japanese to ask for outside assistance is almost unheard of. They just don't do that unless they're at the total end of their rope, radioactive rope.
+Thank you. That was well said. I too have lived in Japan for many, many years, Andy, and he could not be more correct. For the Japanese to ask for outside assistance is almost unheard of. They just don't do that unless they're at the total end of their rope, radioactive rope.
 
 [02:36:09] Andrew Karam:  
 Yeah, and that's one of the things that really surprised me about being invited to go there to help out. Was it just floored me that they were asking for outside help?
@@ -2247,7 +2247,7 @@ The other extreme is if none of it gets locked into the sediments, if it all flu
 I was thinking it would redefine the whole term dead zones, but maybe not.
 
 [02:57:31] Andrew Karam:  
-No, I don't think that it would. You know, and again, the reason why is that it's a really really big ocean, and the amount of radioactivity is huge. If you're standing right in the middle of it, or even if you dump it all into, you know, say a couple square miles.
+No, I don't think that it would. You know, and again, the reason why is that it's a really, really big ocean, and the amount of radioactivity is huge. If you're standing right in the middle of it, or even if you dump it all into, you know, say a couple square miles.
 
 [02:57:48] Art Bell:  
 Well, then, professor, how about that as a solution? Just wash the whole damn thing out to the ocean.

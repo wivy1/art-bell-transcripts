@@ -738,7 +738,7 @@ All right, you get credit. Credit is due. You hit it. All right, so you hit it. 
 Yeah.
 
 [00:54:32] Art Bell:  
-Since you hit one, we're going to be very very interested in what you're going to predict tonight.
+Since you hit one, we're going to be very, very interested in what you're going to predict tonight.
 
 [00:54:37] Caller 15 (Bill):  
 Yeah, this one's a bit humorous, not this dull thing like last year. I'm doing a prediction in 2009. Coast to Coast listeners will form an insomniacs club.
@@ -974,7 +974,7 @@ Why do you think that will be? In other words, what will be the precipitating fa
 A lot looking at the economy and a lot of layoffs, a lot of foreclosures, a lot of homeless. People are just going to want what somebody else has.
 
 [01:09:14] Art Bell:  
-Well said, sir. I really really hope you're wrong, and I really fear that you might be right. And to top it off, you're going to be number 13.
+Well said, sir. I really, really hope you're wrong, and I really fear that you might be right. And to top it off, you're going to be number 13.
 
 [01:09:22] Caller 18 (Keith):  
 Okay.
@@ -1283,7 +1283,7 @@ Okay. No problem.
 I love you.
 
 [01:24:51] Art Bell:  
-I appreciate the call and the prediction, and certainly a lot of areas in the south really needed water. So I guess it's going to go the other way, and they're going to get too much. I think it's going to be a very cold winter, a very very cold winter, and I think that does have something to do with, despite what the scientists don't want to admit, I think it has a lot to do with the sun. But, que sera. Wild card line, you're on the air. Hi.
+I appreciate the call and the prediction, and certainly a lot of areas in the south really needed water. So I guess it's going to go the other way, and they're going to get too much. I think it's going to be a very cold winter, a very, very cold winter, and I think that does have something to do with, despite what the scientists don't want to admit, I think it has a lot to do with the sun. But, que sera. Wild card line, you're on the air. Hi.
 
 [01:25:17] Caller 24 (Tom):  
 Yes. Hi. I have a prediction for you tonight.

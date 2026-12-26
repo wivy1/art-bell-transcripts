@@ -538,7 +538,7 @@ I appreciate you having the line here for me to call in.
 Sure.
 
 [00:46:08] Caller 11:  
-Wanted to talk a little bit about more about cloning. I hope to push you more towards back on the fence a little bit. It sounds like you're heading towards the no side, and I think it's very very important that we not fear this technology as quick as it's okay being vilified.
+Wanted to talk a little bit about more about cloning. I hope to push you more towards back on the fence a little bit. It sounds like you're heading towards the no side, and I think it's very, very important that we not fear this technology as quick as it's okay being vilified.
 
 [00:46:22] Art Bell:  
 Okay, let's rock. I mean, I'm glad to offer up my worries and fears to you, and you can instead. Why don't you start? Why should I be in favor of cloning?

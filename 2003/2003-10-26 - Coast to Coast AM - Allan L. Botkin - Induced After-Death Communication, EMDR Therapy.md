@@ -1106,7 +1106,7 @@ And I taught them how to do this procedure, and they got just as good at it as I
 Sure.
 
 [01:29:47] Allan L. Botkin:  
-Well, he came in and sat down, and while I was working with the patient, for some reason this intern closed his eyes and started giving himself eye movement. Well, something very very unusual happened, which was my intern essentially eavesdropped in on my patient's ADC. They had the exact same experience at the exact same time.
+Well, he came in and sat down, and while I was working with the patient, for some reason this intern closed his eyes and started giving himself eye movement. Well, something very, very unusual happened, which was my intern essentially eavesdropped in on my patient's ADC. They had the exact same experience at the exact same time.
 
 [01:30:09] Art Bell:  
 Holy mackerel!

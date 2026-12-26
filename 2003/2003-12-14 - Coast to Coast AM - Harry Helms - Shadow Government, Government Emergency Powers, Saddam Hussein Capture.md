@@ -233,7 +233,7 @@ Yeah, right on. I absolutely agree. Why they weren't there? Perhaps Al Qaeda was
 I agree.
 
 [00:15:55] Art Bell:  
-All right, sir. Thank you very very much for the call and take care. It's become a magnet for terrorists worldwide now to get to Iraq and to kill U.S. servicemen and women. East of the Rockies, you're on the air. Hello.
+All right, sir. Thank you very, very much for the call and take care. It's become a magnet for terrorists worldwide now to get to Iraq and to kill U.S. servicemen and women. East of the Rockies, you're on the air. Hello.
 
 [00:16:12] Caller 7 (Douglas):  
 Yeah. Hi.

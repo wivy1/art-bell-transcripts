@@ -1172,7 +1172,7 @@ Well, it depends on whether we're talking about beings from other other systems 
 Right?
 
 [01:32:16] Bruce Moen:  
-Or whether we're talking about beings who exist. I guess I would say within such a large perspective that human existence it would just be a very very small portion of their existence that they would know about.
+Or whether we're talking about beings who exist. I guess I would say within such a large perspective that human existence it would just be a very, very small portion of their existence that they would know about.
 
 [01:32:35] Art Bell:  
 A lot of people are sending me computer messages suggesting that you are encounter you're being fooled. This would be a Christian perspective that you're being fooled. That these are demons that are painting a picture for you that ain't so, but you're buying it. What do you say to them?

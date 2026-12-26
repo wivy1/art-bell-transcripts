@@ -407,7 +407,7 @@ When somebody is coming across as truthful as a Travis Walton or a Bill English,
 Yeah.
 
 [00:53:39] William Louis McDonald:  
-In other words, somebody with the credentials of a Hal Puthoff, and you know, put those two things together, you have no choice. You utterly have no choice. And then when you run into other individuals telling different parts of the same story, it becomes a very very complex puzzle, and as the pieces fall into place, my specialty, Art, above and beyond everything else, is I am a person who composites information. I listen carefully, and I find common factors in testimony, common factors in other people's research that they share on a quid pro quo basis.
+In other words, somebody with the credentials of a Hal Puthoff, and you know, put those two things together, you have no choice. You utterly have no choice. And then when you run into other individuals telling different parts of the same story, it becomes a very, very complex puzzle, and as the pieces fall into place, my specialty, Art, above and beyond everything else, is I am a person who composites information. I listen carefully, and I find common factors in testimony, common factors in other people's research that they share on a quid pro quo basis.
 
 [00:54:18] Art Bell:  
 How did you digest and render the Philip Corso information before he passed on? I of course had the honor of interviewing him a number of times.

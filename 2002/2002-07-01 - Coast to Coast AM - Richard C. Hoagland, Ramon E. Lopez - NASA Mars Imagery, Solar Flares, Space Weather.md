@@ -812,7 +812,7 @@ I have not heard of that, and I would be very surprised if there was any effect,
 No, you wouldn't think so.
 
 [01:02:23] Ramon E. Lopez:  
-It's not. Yeah, it's going to be a very very small effect.
+It's not. Yeah, it's going to be a very, very small effect.
 
 [01:02:27] Art Bell:  
 All right, doctor, hold tight. We're at the bottom of the hour. We'll be right back. Doctor Ramon E. Lopez is my guest, and we're talking about what else? The sun up there. You ought to see this photo. Nice.
@@ -1019,7 +1019,7 @@ I can believe that some people might, you know, throw out a crazy idea like that
 Oh yes,
 
 [01:21:37] Ramon E. Lopez:  
-And the moon is pulling on us all the time. We're also pulling on the moon. No, it's not very likely that you could even just from theoretically, you could move a rock in a way that you could get it to graze Earth. You could move Earth's orbit very much at all, because Earth would pull on the rock. The rock would pull on Earth. The forces would be the same, but the accelerations would be divided by the mass. The force divided by the mass, and so the acceleration on the Earth and the change in the Earth's velocity would be very very tiny unless the rock was of comparable size to the Earth. So you would have to move something like say the size of Venus and swing it by the Earth before you would get much of an effect on Earth's orbit.
+And the moon is pulling on us all the time. We're also pulling on the moon. No, it's not very likely that you could even just from theoretically, you could move a rock in a way that you could get it to graze Earth. You could move Earth's orbit very much at all, because Earth would pull on the rock. The rock would pull on Earth. The forces would be the same, but the accelerations would be divided by the mass. The force divided by the mass, and so the acceleration on the Earth and the change in the Earth's velocity would be very, very tiny unless the rock was of comparable size to the Earth. So you would have to move something like say the size of Venus and swing it by the Earth before you would get much of an effect on Earth's orbit.
 
 [01:22:27] Art Bell:  
 Well, I didn't think much of the idea at the time myself. I thought you know just a little small miscalculation one way or the other. Anyway,

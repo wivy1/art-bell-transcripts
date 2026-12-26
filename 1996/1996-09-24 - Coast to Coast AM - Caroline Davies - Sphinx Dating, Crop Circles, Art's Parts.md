@@ -2195,13 +2195,13 @@ I don't think a person made that one either. I don't think people make perhaps t
 Sure.
 
 [02:13:14] Caroline Davies:  
-And what I found interesting. Now this all gets mixed up because people are very very passionate, as you know, about these, and they're very passionate about their research and what they're doing.
+And what I found interesting. Now this all gets mixed up because people are very, very passionate, as you know, about these, and they're very passionate about their research and what they're doing.
 
 [02:13:24] Art Bell:  
 Yes.
 
 [02:13:25] Caroline Davies:  
-So I really really understand that. When I decided to stand objectively, out of the ring of passion and out of the ring of what these are, and just sort of look objectively at everybody's stories. Say that there are a group of people who have become pretty good at making these. You know, they've got their craft down. They've been practicing for a while. They made some bad ones, and they got it down. What my observation of this, and correlating all my material, is that with some of these glyphs that people are making, is that the effect of them actually isn't different than the ones that our unknown friends are. In that sense, people go in and they'll have healing experiences or mystical experiences. They'll be able to be doused, or the people it's been said that are making them will have phenomena happen around them, or you know, one guy will make a. I've been told this story by a very reliable source that one guy was sitting down, and quite a few times had drawn what he was going to do, and then he would turn up in the field, and it would be there. And stories like that make it very fascinating.
+So I really, really understand that. When I decided to stand objectively, out of the ring of passion and out of the ring of what these are, and just sort of look objectively at everybody's stories. Say that there are a group of people who have become pretty good at making these. You know, they've got their craft down. They've been practicing for a while. They made some bad ones, and they got it down. What my observation of this, and correlating all my material, is that with some of these glyphs that people are making, is that the effect of them actually isn't different than the ones that our unknown friends are. In that sense, people go in and they'll have healing experiences or mystical experiences. They'll be able to be doused, or the people it's been said that are making them will have phenomena happen around them, or you know, one guy will make a. I've been told this story by a very reliable source that one guy was sitting down, and quite a few times had drawn what he was going to do, and then he would turn up in the field, and it would be there. And stories like that make it very fascinating.
 
 [02:14:32] Art Bell:  
 All right. What is also fascinating, though, is that many of the larger ones have had the affected crops tested. Doctor Levengood tested a lot of them,

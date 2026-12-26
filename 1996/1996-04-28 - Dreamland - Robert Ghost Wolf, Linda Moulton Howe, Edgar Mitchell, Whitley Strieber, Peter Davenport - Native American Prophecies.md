@@ -844,7 +844,7 @@ Well, we have two distinct views. One is going to be repeated tonight. I ran the
 [01:24:33] Robert Ghost Wolf:  
 My view is that it's a total artificial satellite.
 
-It was brought here many many many years ago, and there was there are many many stories in our history in Native American history, of when there were two moons, and one of those moons is now orbiting Mars. Well, one of the original moons from here is now orbiting Mars.
+It was brought here many, many, many years ago, and there was there are many many stories in our history in Native American history, of when there were two moons, and one of those moons is now orbiting Mars. Well, one of the original moons from here is now orbiting Mars.
 
 [01:24:55] Art Bell:  
 Wouldn't be Phobos, would it?

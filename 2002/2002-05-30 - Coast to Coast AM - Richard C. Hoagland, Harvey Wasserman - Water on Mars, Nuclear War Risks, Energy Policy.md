@@ -1650,7 +1650,7 @@ Yeah, well, it's you know it's corporate. Actually, the big conflict inside the 
 Yeah, but if you here here in this country, if you're talking about buying congressmen or senators, wind is nowhere close to being able to come up with the kind of money that oil can. I mean, I just you know, I mean that is the reality. I mean, you're
 
 [01:44:35] Harvey Wasserman:  
-Right about that. But there's an interesting dynamic that's going on because it's actually got bipartisan support now because wind is very very popular in the Great Plains, you know, Dakota's, Minnesota, Colorado, for obvious reasons, and it actually could be the savior of what's left of the family farm. Many family farms now are actually deriving more money from wind than they are from corn and soybeans. We won't talk about the hemp crop, but you know, and so you have Republican support from the Great Plains and the environmental community, which has many of the you know some clout with the Democrats.
+Right about that. But there's an interesting dynamic that's going on because it's actually got bipartisan support now because wind is very, very popular in the Great Plains, you know, Dakota's, Minnesota, Colorado, for obvious reasons, and it actually could be the savior of what's left of the family farm. Many family farms now are actually deriving more money from wind than they are from corn and soybeans. We won't talk about the hemp crop, but you know, and so you have Republican support from the Great Plains and the environmental community, which has many of the you know some clout with the Democrats.
 
 [01:45:11] Art Bell:  
 You can talk about hemp if you want to. Hemp, they said. What happened, Harvey? Are you there?
@@ -2223,7 +2223,7 @@ And and so what I'm getting at is that when you were talking about the overfligh
 All these. But sir, Iraq is presently building as fast as they are able biological and nuclear weapons to be used against us, and that that's fact. Harvey, how do you deal with that? How do you deal with a country that is building weapons of mass destruction, which are to be used on us, and that is what they're doing?
 
 [02:15:53] Harvey Wasserman:  
-It's a really devastating question, and you know, we at the top of the hour, I talked about talking about taking measures, and it's very very difficult, and you know, nuclear and chemical and biological warfare on a whole other level, and there has to be an international authority that can bring these people to justice, and you know one one thing that really bothers me: what the Bush administration has done is
+It's a really devastating question, and you know, we at the top of the hour, I talked about talking about taking measures, and it's very, very difficult, and you know, nuclear and chemical and biological warfare on a whole other level, and there has to be an international authority that can bring these people to justice, and you know one one thing that really bothers me: what the Bush administration has done is
 
 [02:16:18] Art Bell:  
 We're the international authority. Even if the UN gets involved, who does the heavy lifting? It's the U.S.

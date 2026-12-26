@@ -1649,7 +1649,7 @@ Yes.
 [01:51:24] Dean Radin:  
 Well, if human experience can feel that interconnectedness, then it seems likely that some part of us is aware of what's going on elsewhere and also elsewhen. Unfortunately, for the point of view of survival of an organism, that's a real bad thing, because if I'm wandering around in the forest and I'm paying attention to the tiger that's not in front of me, but the four million tigers that are scattered all around the planet, the likelihood of me continuing to live is quite low, because the tiger in front of me is going to jump on me. So, I can see that the organism has evolved in such a way as to pay very tight attention to what is close to me, both in space and in time. That's the only way I can survive. What that means is that we've evolved over millions of years to become creatures that are not psychic. And in fact, we're really good at not being psychic.
 
-So, if this hypothesis were true, then you would say, well, if we really do have connection, we can connect to this interconnected world out there. It's not going to happen in the ordinary waking state, because that's the state that evolution has pushed. It might happen in a state where we're not an ordinary state, like dreaming, or a drug-induced state, or some other very high emotional state, something of that sort. And in fact, when you look at when the where the spontaneous psychic events occur, they're very very rarely occurring in the ordinary waking state.
+So, if this hypothesis were true, then you would say, well, if we really do have connection, we can connect to this interconnected world out there. It's not going to happen in the ordinary waking state, because that's the state that evolution has pushed. It might happen in a state where we're not an ordinary state, like dreaming, or a drug-induced state, or some other very high emotional state, something of that sort. And in fact, when you look at when the where the spontaneous psychic events occur, they're very, very rarely occurring in the ordinary waking state.
 
 [01:53:03] Art Bell:  
 Since you mentioned it, I have to ask about this. You mentioned perhaps even a drug-induced state. Is there any ongoing experimentation that you're aware of, Dean, involving induced drug states of one sort or another?
@@ -2256,7 +2256,7 @@ It would be what's called mu-metal-shielded.
 Okay.
 
 [02:34:58] Dean Radin:  
-Be magnetically shielded. It's a little bit more difficult than simply that as well, because the frequencies that we're talking about are very very slow. We're talking about electromagnetic and magnetic frequencies down at 10 hertz and below. Very slow frequencies.
+Be magnetically shielded. It's a little bit more difficult than simply that as well, because the frequencies that we're talking about are very, very slow. We're talking about electromagnetic and magnetic frequencies down at 10 hertz and below. Very slow frequencies.
 
 [02:35:15] Art Bell:  
 Very yes.

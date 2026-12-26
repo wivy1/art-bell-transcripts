@@ -1607,7 +1607,7 @@ Eight or nine months. Okay, round trip, 18 months. All right, that's right. So, 
 Depending, well, you'd have to look at all the numbers and you know the various sizings and all that, but I would say ballpark, you could probably cut it by a third.
 
 [01:48:29] Art Bell:  
-Wow. All right. And that number would get much much bigger as your destination got farther out.
+Wow. All right. And that number would get much, much bigger as your destination got farther out.
 
 [01:48:36] Richard C. Hoagland:  
 That's right, because you have a longer runway.
@@ -2558,7 +2558,7 @@ You could get there by driving across the surface with GPS and other navigationa
 How bad are the dust storms on Mars, Richard?
 
 [02:48:39] Richard C. Hoagland:  
-Well, they're not like in Nevada. The Nevada ones, you know, your 98 mile an hour winds the other night were really really bad because we have a very dense atmosphere.
+Well, they're not like in Nevada. The Nevada ones, you know, your 98 mile an hour winds the other night were really, really bad because we have a very dense atmosphere.
 
 [02:48:48] Art Bell:  
 Yes,

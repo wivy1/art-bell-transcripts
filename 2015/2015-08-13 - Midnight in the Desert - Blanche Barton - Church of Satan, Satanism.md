@@ -549,7 +549,7 @@ You know what a Ouija board is, right?
 Yes.
 
 [01:07:44] Art Bell:  
-Okay. I don't think a Ouija board per se is dangerous, but I had a very very bad experience with one that I will not discuss and never have publicly. I think that it is the intent of the users of that board that brings about some of the bad experiences that people have had. What do you think?
+Okay. I don't think a Ouija board per se is dangerous, but I had a very, very bad experience with one that I will not discuss and never have publicly. I think that it is the intent of the users of that board that brings about some of the bad experiences that people have had. What do you think?
 
 [01:08:06] Blanche Barton:  
 I'd say you're definitely on the right track with that. I would also say that, as I was trying to explain, if you have any residual doubts or fears or guilt, that's a good medium for those things to open up to you and start attacking you. But again, not from something outside. You're conjuring it for yourself.

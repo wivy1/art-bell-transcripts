@@ -582,7 +582,7 @@ Well, it's interesting. Watching the news over the last several nights, you can 
 That's right.
 
 [01:00:00] Ted Flynn:  
-They're taking away our liberties. They- we're being taxed to the hilt. We have Big Brother tracking us through Social Security numbers. They can tell where you eat, what kind of socks you wear, all sorts of things through your credit card. They have the ability to track really through communications very very well. That there's a big paper trail. They know, you know, your health, everything about you.
+They're taking away our liberties. They- we're being taxed to the hilt. We have Big Brother tracking us through Social Security numbers. They can tell where you eat, what kind of socks you wear, all sorts of things through your credit card. They have the ability to track really through communications very, very well. That there's a big paper trail. They know, you know, your health, everything about you.
 
 [01:00:25] Art Bell:  
 Yes.

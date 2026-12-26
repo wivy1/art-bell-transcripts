@@ -752,7 +752,7 @@ It is that, and because of that, and this raw lust for vengeance. Although at th
 All right. Now it sounds when I'm listening between your words, it sounds like I don't know either. You're sorry for some of what you did, or you regret what you did, or you have reservations now about the work you did. I'm trying to put it together as I listen to you. I hear that in between all the words.
 
 [01:23:47] David Race Bannon:  
-And you're very very astute, Art. That's certainly true. Seven years of therapy later, I can talk about it. My feelings are very complicated on this, as I mentioned previously, there are many of the individuals that we targeted that I would come upon them as we tracked them, actually in the act of abusing these children. We would see the videos of their actions and certainly be filled with disgust and felt that our role was entirely justified. Having said that, when you felt the dull throbbing horror of taking another human being's life, no matter what the justification, it's difficult not to feel some remorse.
+And you're very, very astute, Art. That's certainly true. Seven years of therapy later, I can talk about it. My feelings are very complicated on this, as I mentioned previously, there are many of the individuals that we targeted that I would come upon them as we tracked them, actually in the act of abusing these children. We would see the videos of their actions and certainly be filled with disgust and felt that our role was entirely justified. Having said that, when you felt the dull throbbing horror of taking another human being's life, no matter what the justification, it's difficult not to feel some remorse.
 
 [01:24:34] Art Bell:  
 Yes. Does that dull with the years, or does it grow?

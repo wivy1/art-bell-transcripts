@@ -268,7 +268,7 @@ And three things, if I may. First of all, I've received my C. Crane radio just t
 All right.
 
 [00:21:58] Caller 4 (Arnie):  
-And I haven't exhausted everything on the dial. I want to stay tuned to your program in the meantime, but I'm very very impressed so far. And I actually picked up 1110. I believe it's KFAB Omaha-Council Bluffs in Nebraska. That like this is thousands of miles away.
+And I haven't exhausted everything on the dial. I want to stay tuned to your program in the meantime, but I'm very, very impressed so far. And I actually picked up 1110. I believe it's KFAB Omaha-Council Bluffs in Nebraska. That like this is thousands of miles away.
 
 [00:22:15] Art Bell:  
 Yes, I know there is no other radio like it. Period. You're lucky because you know what they're selling out, and we've got to wait for the next batch to come that are produced, unfortunately, and they're being grabbed up so quickly now that the word has spread like wildfire about the radio, and they're going.

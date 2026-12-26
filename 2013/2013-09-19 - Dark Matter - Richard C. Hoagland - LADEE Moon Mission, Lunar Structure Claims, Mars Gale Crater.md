@@ -108,7 +108,7 @@ Okay, West Coast. And how, pray tell, did you hear about the show?
 I was a listener forever, for just for years and years and years, and I had wanted. I actually had kind of wanted a Sirius radio for a while. I hadn't bothered, and then I heard somewhere somehow. I think I was keeping an eye on your website, or I saw an announcement somewhere. I'm not even 100% sure where. But as soon as I saw that you were coming back on here, that was enough. I bought it right away.
 
 [00:09:48] Art Bell:  
-Cool. All right. Well, I really really appreciate your call, and it's good to know that you're listening up there in Canada.
+Cool. All right. Well, I really, really appreciate your call, and it's good to know that you're listening up there in Canada.
 
 [00:09:54] Caller 2:  
 Yeah, it's just great to hear your voice again, and I'll be listening from now on.
@@ -174,7 +174,7 @@ You know the old fashioned flashlights.
 Yeah. Yeah.
 
 [00:12:00] Art Bell:  
-So it kind of covers a lot. Okay, listen. Thank you very very much. I just I wanted to be sure we were getting into Canada. All right, there we go.
+So it kind of covers a lot. Okay, listen. Thank you very, very much. I just I wanted to be sure we were getting into Canada. All right, there we go.
 
 [00:12:08] Caller 3:  
 Yeah, I'm listening to you on the other side.
@@ -1686,7 +1686,7 @@ Yes, sir.
 Yeah. Well, we're going to have problems anyway because science is look the way
 
 [01:50:45] Art Bell:  
-Those are big ones. Those are really really big ones.
+Those are big ones. Those are really, really big ones.
 
 [01:50:48] Richard C. Hoagland:  
 So you've got JC calls you all the time. If JC were confronted tomorrow with evidence of a lunar civilization, do you think it would matter? Do you think it would matter a whit to him?

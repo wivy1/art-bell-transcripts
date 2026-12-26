@@ -1961,7 +1961,7 @@ All right.
 All right. Thanks.
 
 [01:55:50] Art Bell:  
-Thank. Thanks very much for the call. It was very very good. Did any of the rest of you catch that program? It was an NBC special, two hours long on angels, and it was very very good. And I guess here is where I would like to stop for a second and note and don't you? Why do you suppose we're beginning to see so many programs about this? About past life regression, about life after death or near death experiences and UFOs. Why is there so much suddenly in the media about this subject that almost nobody until recently would touch? On the first time caller line, you're on the air.
+Thank. Thanks very much for the call. It was very very good. Did any of the rest of you catch that program? It was an NBC special, two hours long on angels, and it was very, very good. And I guess here is where I would like to stop for a second and note and don't you? Why do you suppose we're beginning to see so many programs about this? About past life regression, about life after death or near death experiences and UFOs. Why is there so much suddenly in the media about this subject that almost nobody until recently would touch? On the first time caller line, you're on the air.
 
 [01:56:34] Caller 25 (Ron):  
 Hello, Art.

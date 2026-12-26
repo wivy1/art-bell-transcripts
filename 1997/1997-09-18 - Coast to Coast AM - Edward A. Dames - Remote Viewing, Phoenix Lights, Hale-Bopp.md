@@ -176,7 +176,7 @@ I would agree. You, but now wait a minute. All right, fine. You believe in remot
 Well, if I do that, it could cause a paradox.
 
 [00:31:43] Art Bell:  
-Well, all right then. Then that's where the discussion ends, Steve. Because if you tell me that you know what he's going to say, and then I ask you to go ahead, this is a near term event, Steve, one that you could have finally convinced us all with, and you pull the paradox thing on me. So I'm not buying it, Steve. You could have really really established some tremendous credibility there, Steve. All you had to do was drop on us a couple of the things that he was going to say. I mean, I've already given away the categories, at least some of them that he's going to talk about. You really messed up your chance, Steve. Wildcard line. You're on the air. Good evening, morning, whatever.
+Well, all right then. Then that's where the discussion ends, Steve. Because if you tell me that you know what he's going to say, and then I ask you to go ahead, this is a near term event, Steve, one that you could have finally convinced us all with, and you pull the paradox thing on me. So I'm not buying it, Steve. You could have really, really established some tremendous credibility there, Steve. All you had to do was drop on us a couple of the things that he was going to say. I mean, I've already given away the categories, at least some of them that he's going to talk about. You really messed up your chance, Steve. Wildcard line. You're on the air. Good evening, morning, whatever.
 
 [00:32:34] Caller 4:  
 Yes, good afternoon or good evening, there, Art.

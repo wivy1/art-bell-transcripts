@@ -620,7 +620,7 @@ Well, what you make sure you have is a highly redundant system, as you may know.
 Oh yeah,
 
 [01:12:08] Paul Moller:  
-And they get away with that by having computers that keep them stable. But of course, they have great redundancy. They have four computers in such a way that one computer can fail; the other one will take over if that fails. Another one takes over, and they've been pretty successful. They've had actually very very few failures due to computers because of that system.
+And they get away with that by having computers that keep them stable. But of course, they have great redundancy. They have four computers in such a way that one computer can fail; the other one will take over if that fails. Another one takes over, and they've been pretty successful. They've had actually very, very few failures due to computers because of that system.
 
 [01:12:25] Art Bell:  
 So that's exactly what you would do with this aircraft. That you'd have that much redundancy?
@@ -866,7 +866,7 @@ People can go to their broker and become part of our company.
 Well, now that's new.
 
 [01:34:53] Paul Moller:  
-It's very new. It's very new. It's very exciting because it gives everybody a chance to participate in this to a small degree. In the past, quite frankly, and I always resented this. The only people who could invest in us were very very rich people who could afford to lose it. Now that we're you know we've got this public offering, people can come out here and put modest amounts of money in into our company and become a participant in it.
+It's very new. It's very new. It's very exciting because it gives everybody a chance to participate in this to a small degree. In the past, quite frankly, and I always resented this. The only people who could invest in us were very, very rich people who could afford to lose it. Now that we're you know we've got this public offering, people can come out here and put modest amounts of money in into our company and become a participant in it.
 
 [01:35:17] Art Bell:  
 Oh, that's a big jump. Yeah, when companies are very small, it's like you've got to be a millionaire to even be allowed to invest at that level because it's so risky.
@@ -1463,7 +1463,7 @@ Thank you. What's up, sir? Would you have a question?
 Yes. On this license for the car, is this going to be something akin to maybe a multi engine aircraft, or is it going to be something that's much simpler, something more attainable for the average person?
 
 [02:23:11] Art Bell:  
-All right, this is a very very good question. We should come back to this. He's asking about licensing. You know what? What you'll have to go through to operate this vehicle. And you said there's already a license that exists.
+All right, this is a very, very good question. We should come back to this. He's asking about licensing. You know what? What you'll have to go through to operate this vehicle. And you said there's already a license that exists.
 
 [02:23:22] Paul Moller:  
 There's already a powered-lift pilot's license, and it there is no skill required to fly this vehicle. What is required is your knowledge of the what they call ground school. What do you have to do? What are the rules of the air? What do you have to watch out for? Because the vehicle itself is it's like giving you onboard lessons at all times. It does what you want to do, but it does it in a control manner inherent in the design. So it'll be very easy to fly. And as I said earlier, I've been the test pilot for the last 30 years. I've never had a pilot's license. It's very easy to fly. I've never felt that I was in danger flying this vehicle,

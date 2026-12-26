@@ -77,7 +77,7 @@ Well, yeah, they waited for a few days until the whole head and the inside of th
 Yeah, I wonder if the FedEx guy knew what he was carrying.
 
 [00:09:44] Colm Kelleher:  
-Well, it was packed on ice, and it was really really well packed, so there was no odor, there was no nothing right, nothing unusual.
+Well, it was packed on ice, and it was really, really well packed, so there was no odor, there was no nothing right, nothing unusual.
 
 [00:09:54] Art Bell:  
 Okay, so you get cow's head, and
@@ -359,7 +359,7 @@ Yeah. Well, it did have blood in it, and it did have it. It didn't have anything
 I'm aware. This lead on oxindole, you say it's being followed. I don't know how much you can talk about it, but I would. How? Let me ask this. How anxious would you say law enforcement is in Montana and the other areas where these things have occurred to get to the bottom of it?
 
 [00:39:25] Colm Kelleher:  
-Well, we are really fortunate to be working with several very motivated police officers up there in Montana, and it's kind of like a throwback to some of the law enforcement officers who were working these cases in the '70s and who got very very frustrated because they never solve them, they have passed some of their expertise onto these this new generation up in northwest Montana, and they're kind of carrying on the investigations. But they're highly motivated. I should say that the majority of law enforcement people that we know of are less than motivated to solve these crimes because they're just too weird. So only a subset of the law enforcement people that we know of are really motivated to go after this. And we're really fortunate that we're working with these people. You can say the same thing in the veterinary profession. Only a subset of veterinarians will bother to actually go out and do a necropsy or autopsy on an animal-
+Well, we are really fortunate to be working with several very motivated police officers up there in Montana, and it's kind of like a throwback to some of the law enforcement officers who were working these cases in the '70s and who got very, very frustrated because they never solve them, they have passed some of their expertise onto these this new generation up in northwest Montana, and they're kind of carrying on the investigations. But they're highly motivated. I should say that the majority of law enforcement people that we know of are less than motivated to solve these crimes because they're just too weird. So only a subset of the law enforcement people that we know of are really motivated to go after this. And we're really fortunate that we're working with these people. You can say the same thing in the veterinary profession. Only a subset of veterinarians will bother to actually go out and do a necropsy or autopsy on an animal-
 
 [00:40:30] Art Bell:  
 Too weird again.

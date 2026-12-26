@@ -146,7 +146,7 @@ Oh yes.
 Good.
 
 [00:21:49] Malachi Martin:  
-That's what I am, and that's what I profess to be. Good. I'm just noting that small point as a consequence of my the status I sought to get. About politicking clergy, yes. About politics itself, it's a very very trying affair for the soul, Art, I think, because you've got to make so many compromises.
+That's what I am, and that's what I profess to be. Good. I'm just noting that small point as a consequence of my the status I sought to get. About politicking clergy, yes. About politics itself, it's a very, very trying affair for the soul, Art, I think, because you've got to make so many compromises.
 
 [00:22:09] Art Bell:  
 Well, yes, and I, you know, I don't want to launch into a big political discussion, but I'll say this about politics: there was a day when I discussed it frequently, or even most of the time on the radio, and in the last years, Father.
@@ -2615,7 +2615,7 @@ But the difficulty is that there does seem to be suggestive evidence that before
 Yeah.
 
 [03:04:20] Malachi Martin:  
-Well, you know the difficulty, and the Nephilim is one of the mysterious and the Bnei Elohim, the sons of God, they're all very very shadowy figures in that in those first chapters of Genesis.
+Well, you know the difficulty, and the Nephilim is one of the mysterious and the Bnei Elohim, the sons of God, they're all very, very shadowy figures in that in those first chapters of Genesis.
 
 [03:04:32] Caller 16 (Nick):  
 Right. Well, you know if God populated this planet with humans, is there the possibility that Satan or Lucifer populated other planets with their concept, and could they possibly be the aliens we're encountering at this time?

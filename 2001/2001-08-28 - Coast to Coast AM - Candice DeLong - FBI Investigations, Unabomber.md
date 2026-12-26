@@ -974,7 +974,7 @@ I'm really curious, and I think a lot of people are. Maybe you can answer this i
 Yes, that's correct.
 
 [00:53:06] Art Bell:  
-All right. A lot of Americans would like to know, and I would like to know. I think the FBI has been doing over the years a really really good job of preventing major terrorist acts, you know, except for a few, of course, that we could talk about, but otherwise preventing terrorist acts. And I wonder if Americans understood how many attempts at terrorism there have been in America. Would they be shocked?
+All right. A lot of Americans would like to know, and I would like to know. I think the FBI has been doing over the years a really, really good job of preventing major terrorist acts, you know, except for a few, of course, that we could talk about, but otherwise preventing terrorist acts. And I wonder if Americans understood how many attempts at terrorism there have been in America. Would they be shocked?
 
 [00:53:35] Candice DeLong:  
 Oh goodness, probably. But you know, whether it's stopping one unbelievable, you know, what would have been an unbelievable horrible disaster, or stopping ten little ones, you know. But I mean, yeah, we and those are the things you don't hear about.
@@ -1043,7 +1043,7 @@ Possibly. Wow. Wow. Possibly. You know, I, and you know, if that sounds like a d
 That's right.
 
 [00:58:17] Candice DeLong:  
-Yeah, and so it's hard to say. That's a decision that would be made at very very high levels of the FBI and the DOJ.
+Yeah, and so it's hard to say. That's a decision that would be made at very, very high levels of the FBI and the DOJ.
 
 [00:58:27] Art Bell:  
 Well, also sometimes is it not possible that in the field, there is no way for you to call and say, "Hey, can I rob the bank to get to the atomic bomb?" You don't have time or any way to ask that kind of permission. And then what?
@@ -1895,7 +1895,7 @@ You know, but generally it's not premeditated. What we do know, because of study
 Yes,
 
 [01:51:53] Candice DeLong:  
-They don't kill them that way. And by the way, that almost never happens. Where siblings kill each other, even in anger, sometimes it's accidental. But I mean, you're not going to see. You rarely see a seven-year-old picking up a baseball bat and smashing the skull of a three-year-old. It happens not too often. And generally, what happens is, what we know when these things happen, the adult in the house picks up the phone and calls 911. Now, that's a very very high statistic. 95%.
+They don't kill them that way. And by the way, that almost never happens. Where siblings kill each other, even in anger, sometimes it's accidental. But I mean, you're not going to see. You rarely see a seven-year-old picking up a baseball bat and smashing the skull of a three-year-old. It happens not too often. And generally, what happens is, what we know when these things happen, the adult in the house picks up the phone and calls 911. Now, that's a very, very high statistic. 95%.
 
 [01:52:23] Art Bell:  
 It sure is.

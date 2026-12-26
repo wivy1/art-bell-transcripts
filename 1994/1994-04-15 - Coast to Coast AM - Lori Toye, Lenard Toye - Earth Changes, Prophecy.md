@@ -2121,7 +2121,7 @@ What the prophecy basically does-it's an X-ray, kind of God in a certain sense-s
 
 If you look at the areas where there are the greatest change on the I Am America map, or even the world map for that, those are the areas where there are great conflicts, where there is great intolerance.
 
-And the funny thing about a world prophecy of changes, which is in effect recorded in many many scriptural texts of having happened in a cyclical manner, the reality of it is that basically no one is untouched.
+And the funny thing about a world prophecy of changes, which is in effect recorded in many, many scriptural texts of having happened in a cyclical manner, the reality of it is that basically no one is untouched.
 
 So whether your firm belief in Judaism says that this can't happen, it's not relevant. Whether your firm belief is that you're a Christian, or that you're a Buddhist, or you're a Hindu, or you're a Muslim. Guess what, world? There isn't any of us who will be untouched, and whatever we decide is the only way that we perceive God.
 
@@ -2149,7 +2149,7 @@ So then, when she had this vision and these prophecies, and she came to you and 
 [02:06:58] Lenard Toye:  
 Well, we'll go back a little further. We'll go back a little further.
 
-One of the things that I'm going to fess up to is that I have what many many people would call an affliction, and just as the oh I would say the artists of old would see glowing lights around people.
+One of the things that I'm going to fess up to is that I have what many, many people would call an affliction, and just as the oh I would say the artists of old would see glowing lights around people.
 
 [02:07:21] Art Bell:  
 Yes.

@@ -854,7 +854,7 @@ But you can make a turn, and that's where you can head. You can visit.
 Can you really?
 
 [01:24:10] Brad Steiger:  
-I believe so, and we've done it many many times with individuals and subjects, and come back with extraordinary information. Again, you know, probably it's not going to satisfy every living cynic on the planet. But I think if you're at all open, will accept the same type of evidence that would be found in a legal court of law to prove something is real. Then I say yes.
+I believe so, and we've done it many, many times with individuals and subjects, and come back with extraordinary information. Again, you know, probably it's not going to satisfy every living cynic on the planet. But I think if you're at all open, will accept the same type of evidence that would be found in a legal court of law to prove something is real. Then I say yes.
 
 [01:24:34] Art Bell:  
 All right, let's go to the phones. First time caller line. You're on the air with Art Bell and Brad Steiger.

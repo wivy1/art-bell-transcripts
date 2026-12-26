@@ -988,7 +988,7 @@ Yes.
 And what is the answer?
 
 [01:12:19] Elton Elliott:  
-And the well, the answer is, is that they're talking about phased array diamond, diamond structures, diamond-like structures, so that you structure them very very precisely and very hard patterns, so that they simply flow along.
+And the well, the answer is, is that they're talking about phased array diamond, diamond structures, diamond-like structures, so that you structure them very, very precisely and very hard patterns, so that they simply flow along.
 
 [01:12:34] Art Bell:  
 They actually flow and don't. They are their own lubricant. The very, the very precise nature of them is lubricant. God, that's fascinating. Elton Elliott is my guest. He'll be right back now. UFO News World Report. A little name change from UFO Facts. UFO News World Report. Please be very polite with him.

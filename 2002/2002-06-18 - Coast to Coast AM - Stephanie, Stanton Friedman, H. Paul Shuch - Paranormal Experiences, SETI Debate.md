@@ -877,7 +877,7 @@ And you are. Remind me where you are.
 I'm in Fredericton, New Brunswick, Canada, 73 miles east of Houlton, Maine, which is on the border between Maine and Canada. Four hours ahead of you.
 
 [00:46:08] Art Bell:  
-Four time zones. Yep. Yep. All right. Well, was I did did I say incorrectly that you would probably state that in your view we need not be looking out, you know, many many light years, waiting for a signal because they're right here, right now. I mean, that's basically your position or have been here. That's better.
+Four time zones. Yep. Yep. All right. Well, was I did did I say incorrectly that you would probably state that in your view we need not be looking out, you know, many, many light years, waiting for a signal because they're right here, right now. I mean, that's basically your position or have been here. That's better.
 
 [00:46:31] Stanton Friedman:  
 Yeah, I don't have anybody in my living room here. I mean, my office.
@@ -1234,7 +1234,7 @@ But doctor, you just said what we don't know.
 Yes, but doctor, you just said such a long-term cover-up wouldn't be possible.
 
 [01:20:15] H. Paul Shuch:  
-No, I said that eventually the information will out. It is already outing for a awful lot of information that was kept secret for many many years.
+No, I said that eventually the information will out. It is already outing for a awful lot of information that was kept secret for many, many years.
 
 [01:20:22] Stanton Friedman:  
 Maybe on Roswell, it finally came out, and the government continues to lie about it. But again, Art, the distinction is between are you covering up a signal subject to interpretation and from somebody a long ways away? In other words, we're not going there tomorrow, and they're not coming here tomorrow.
@@ -1886,7 +1886,7 @@ All right, hold, both of you hold on. You agreeers, you hold on. I'm Art Bell fr
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies dial 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [02:05:33] Art Bell:  
-These are two great men in their own fields: a nuclear physicist, Stanton Friedman, and Dr. Paul Shuch, who is headed. He has been head of the SETI League and continues to be involved in the SETI League. And they both, frankly, have a great deal in common. In fact, really, all three of us have a great deal in common in terms of what we're looking for, what we imagine might be true. So, what I think I'll do is to begin opening the phone lines for the audience and let them field your questions. That's coming right up. By the way, when I'm in the next hour, 2 a.m. Pacific time, in about I don't know 47 minutes or so from now, I will be myself radiating heavily on thirty-eight thirty on the seventy-five-meter ham band. That's three eight three zero thirty-eight thirty on the seventy-five-meter ham band. You might find it very very interesting. Ham radio is an awful lot of fun, as the good doctor I'm sure would tell you, isn't it, doctor?
+These are two great men in their own fields: a nuclear physicist, Stanton Friedman, and Dr. Paul Shuch, who is headed. He has been head of the SETI League and continues to be involved in the SETI League. And they both, frankly, have a great deal in common. In fact, really, all three of us have a great deal in common in terms of what we're looking for, what we imagine might be true. So, what I think I'll do is to begin opening the phone lines for the audience and let them field your questions. That's coming right up. By the way, when I'm in the next hour, 2 a.m. Pacific time, in about I don't know 47 minutes or so from now, I will be myself radiating heavily on thirty-eight thirty on the seventy-five-meter ham band. That's three eight three zero thirty-eight thirty on the seventy-five-meter ham band. You might find it very, very interesting. Ham radio is an awful lot of fun, as the good doctor I'm sure would tell you, isn't it, doctor?
 
 [02:06:41] H. Paul Shuch:  
 Oh, absolutely. Ham radio is a training ground for all kinds of technological careers. I mean, you and I got our start in ham radio, and look where it's taken us.
@@ -1982,7 +1982,7 @@ If I were writing
 Before,
 
 [02:11:45] H. Paul Shuch:  
-If I were writing the prime directive, I think that would be one of my basic rules. The pity of it all is we have some wonderful radio astronomy facilities in India, the GMRT, the Giant Metrewave Radio Telescope, using ropes and stressed parabolas and trusses to pull all this stuff together very very cheaply. What we like to call the Indian rope trick. They are absolute geniuses in that part of the world at developing wonderful technology. And unfortunately, that same capacity for technology has led them to the nuclear brink.
+If I were writing the prime directive, I think that would be one of my basic rules. The pity of it all is we have some wonderful radio astronomy facilities in India, the GMRT, the Giant Metrewave Radio Telescope, using ropes and stressed parabolas and trusses to pull all this stuff together very, very cheaply. What we like to call the Indian rope trick. They are absolute geniuses in that part of the world at developing wonderful technology. And unfortunately, that same capacity for technology has led them to the nuclear brink.
 
 [02:12:15] Art Bell:  
 Yeah.

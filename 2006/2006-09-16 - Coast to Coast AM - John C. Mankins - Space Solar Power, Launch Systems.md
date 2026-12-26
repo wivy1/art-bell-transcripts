@@ -377,7 +377,7 @@ Yeah, the nice thing about space is it's actually fairly benign. So once you hav
 Wow.
 
 [00:55:46] John C. Mankins:  
-And once you've we've looked at it, once you deploy these studies or these satellites, as in all things with economics, the question is how long does it last before you have to start repairing it and replacing it and so on? But certainly for decades, a communication satellite will last 10, 15 years, and then the thing that tends to fail first is that it runs out of fuel, so it has difficulty maintaining its position. The satellite pieces themselves last for a very very long time.
+And once you've we've looked at it, once you deploy these studies or these satellites, as in all things with economics, the question is how long does it last before you have to start repairing it and replacing it and so on? But certainly for decades, a communication satellite will last 10, 15 years, and then the thing that tends to fail first is that it runs out of fuel, so it has difficulty maintaining its position. The satellite pieces themselves last for a very, very long time.
 
 [00:56:16] Art Bell:  
 Okay, how about this? With communication satellites, you can do spot beams. In other words, you can service a fairly specific area of the country from geosynchronous orbit. Now, one of the problems I guess you'd have with solar power would be you get it to a place, but then you've got to get it to the grid, right? Could you service with the equivalent of spot beams several earthly locations with, for example, one or two different satellites doing this work?
@@ -590,7 +590,7 @@ Yeah. Just to follow on what you said for a moment, another area where you don't
 That's right.
 
 [01:25:14] John C. Mankins:  
-And so it's in very very pervasive ways that the growth in the global economy is putting pressure on U.S. energy. But the I think the answer has to be absolutely yes, and there has been ongoing interest in certainly in Japan, certainly in Europe, and in other countries in new energy supplies and in space solar power systems.
+And so it's in very, very pervasive ways that the growth in the global economy is putting pressure on U.S. energy. But the I think the answer has to be absolutely yes, and there has been ongoing interest in certainly in Japan, certainly in Europe, and in other countries in new energy supplies and in space solar power systems.
 
 [01:25:39] Art Bell:  
 All right, so it should be an international effort. No, that's an absolute yes.
@@ -614,7 +614,7 @@ It's a it's like I said it's a stupendous engineering project.
 Yes.
 
 [01:26:26] John C. Mankins:  
-But it has taken such a long time, and it was so hard to put the international agreements into place, and there's just it's been very very hard because of a lot of the political factors. All the major countries all built their own habitat module, their pressurized module. In a business case, like for example the Boeing 777, you end up with one company making the tail section. You don't end up with five companies making tail sections.
+But it has taken such a long time, and it was so hard to put the international agreements into place, and there's just it's been very, very hard because of a lot of the political factors. All the major countries all built their own habitat module, their pressurized module. In a business case, like for example the Boeing 777, you end up with one company making the tail section. You don't end up with five companies making tail sections.
 
 [01:26:54] Art Bell:  
 That's right.

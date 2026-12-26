@@ -743,7 +743,7 @@ And move away as quick as possible.
 They'd bring- Well-
 
 [00:24:41] Caller 6 (Barry):  
-Anyways, I wanted to mention here, we've got many many mediums of technology, and the gentleman who suggested radar I think was onto something. You know, say for instance that Guinness was a you know came out and was going to you know they're pretty thorough with their investigation before they're going to print you.
+Anyways, I wanted to mention here, we've got many, many mediums of technology, and the gentleman who suggested radar I think was onto something. You know, say for instance that Guinness was a you know came out and was going to you know they're pretty thorough with their investigation before they're going to print you.
 
 [00:25:09] Art Bell:  
 Yeah, that's true.
@@ -3692,7 +3692,7 @@ Yeah. This is the just one paragraph, the only paragraph that mentions anything 
 That well, how do you account for that? In other words, people did see them.
 
 [03:12:40] Robert Salas:  
-Absolutely. And so this is just a plain indication that the Air Force was covering this whole thing up, even in it. And this document was classified, and even in this classified document, they were covering up the fact that many many airmen saw these UFOs, and these UFOs were reported to us officers in the capsules, and we reported them to our commanders. And at no time were our stories disproven in any way. So, what else can I say?
+Absolutely. And so this is just a plain indication that the Air Force was covering this whole thing up, even in it. And this document was classified, and even in this classified document, they were covering up the fact that many, many airmen saw these UFOs, and these UFOs were reported to us officers in the capsules, and we reported them to our commanders. And at no time were our stories disproven in any way. So, what else can I say?
 
 [03:13:19] Art Bell:  
 Yeah. All right. Another avenue of underlining what you've said here would be to get some of the others to come forward.

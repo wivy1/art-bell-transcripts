@@ -164,7 +164,7 @@ I think the most promising thing is going to be biohydrogen.
 Biohydrogen.
 
 [00:11:48] Charles Ostman:  
-Let me explain that. Craig Venter, who you may have heard of, he founded the company Celera. He's the one who ran the private version of the human genome project. Very very bright guy. I've had the pleasure of talking to him a couple of times. This is a guy who's really down to spreadsheets and brass tacks mixed with science. No, no fooling around for this guy. But what he's doing right now, he's actually out at sea on a boat with a crew, and they're investigating these deep sea deep trench microbes that live on a chemical as opposed to a sunlight based ecosystem. The significance of that is that these microbes generate huge amounts of methane. I mean, extraordinary in terms of the volume to mass ratio and that sort of thing. There's no other organism even close.
+Let me explain that. Craig Venter, who you may have heard of, he founded the company Celera. He's the one who ran the private version of the human genome project. Very, very bright guy. I've had the pleasure of talking to him a couple of times. This is a guy who's really down to spreadsheets and brass tacks mixed with science. No, no fooling around for this guy. But what he's doing right now, he's actually out at sea on a boat with a crew, and they're investigating these deep sea deep trench microbes that live on a chemical as opposed to a sunlight based ecosystem. The significance of that is that these microbes generate huge amounts of methane. I mean, extraordinary in terms of the volume to mass ratio and that sort of thing. There's no other organism even close.
 
 [00:12:32] Art Bell:  
 I understand there is a very great deal of methane at the bottom of our oceans.
@@ -1292,7 +1292,7 @@ Well, it could, and we've got a few bridge technologies that are getting us ther
 You've got to be kidding!
 
 [01:25:11] Charles Shults III:  
-No, absolutely, very very odd things have been discovered due to investigation of this sort of phenomenon. And when you hear what I got to say, young,
+No, absolutely, very, very odd things have been discovered due to investigation of this sort of phenomenon. And when you hear what I got to say, young,
 
 [01:25:20] Art Bell:  
 No, go right ahead. I want to understand how you know anything to do with abduction is going to produce something in the real world. So sure,

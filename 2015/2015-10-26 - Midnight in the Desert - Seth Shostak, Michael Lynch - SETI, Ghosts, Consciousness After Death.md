@@ -1307,7 +1307,7 @@ That was just my theory. Okay, listen. A lot of people. A lot of- I'm somebody w
 You would have to go to some place that's public and that advertises that they're haunted, and then you could take your equipment with you. Like I said, sometimes a still camera is better than a video camera if you don't have the right frequencies. But that's the way you kind of get started. I don't recommend going to cemeteries, but with my equipment at night, they have certain restrictions, and I've been to several at night, and I don't get a lot of evidence. I get more evidence walking down the street. Like I got more evidence walking down the street of Tombstone, Arizona, than I did inside the Bird Cage.
 
 [01:56:51] Art Bell:  
-You know that's really really interesting because the best EVP people I know also say they don't get their best evidence in cemeteries. They go to places like prisons.
+You know that's really, really interesting because the best EVP people I know also say they don't get their best evidence in cemeteries. They go to places like prisons.
 
 [01:57:03] Michael Lynch:  
 Yes,

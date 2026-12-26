@@ -522,7 +522,7 @@ Already have. In fact, Doctor Ring has just written a new book, and he's probabl
 On the radio.
 
 [00:59:11] Raymond Fowler:  
-When you talk to people who have gone through what Doctor Bullard says, the tour in the other world and in the theophany, which most abductees don't go through, what they describe is very similar to what people who have the near-death experience describe. So much so that this is another aspect of the abduction phenomenon I'm concentrating on as well, and it's caused Doctor Ring, who has been working with the near-death experience for many many years, to look at the UFO phenomenon for the first time after he met Betty and Bob Andreasson, but Luca is now Betty and Bob Luca, and the Andreasson Affair and the investigations into them has led him to look into the whole UFO abduction phenomenon.
+When you talk to people who have gone through what Doctor Bullard says, the tour in the other world and in the theophany, which most abductees don't go through, what they describe is very similar to what people who have the near-death experience describe. So much so that this is another aspect of the abduction phenomenon I'm concentrating on as well, and it's caused Doctor Ring, who has been working with the near-death experience for many, many years, to look at the UFO phenomenon for the first time after he met Betty and Bob Andreasson, but Luca is now Betty and Bob Luca, and the Andreasson Affair and the investigations into them has led him to look into the whole UFO abduction phenomenon.
 
 So all of a sudden, you have the NDE expert coming from one direction and so-called UFO expert coming another direction, and meeting each other.
 

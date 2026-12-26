@@ -1850,7 +1850,7 @@ Yes. Even my grandmother looked very young. Her voice was my identifier. She did
 No kidding.
 
 [01:26:12] Pamela Reynolds:  
-No kidding. My uncle as well. I didn't see anyone old, and I didn't see anyone very very young. It was as if everyone I saw was perfect.
+No kidding. My uncle as well. I didn't see anyone old, and I didn't see anyone very, very young. It was as if everyone I saw was perfect.
 
 [01:26:24] Art Bell:  
 Well, I guess this is a kind of an ultimate question, Pam. But if you had no brain waves, you had no neural functions firing. Your brain was dead meat.
@@ -1901,7 +1901,7 @@ It was very cool, and it you know I was working at the time six days a week 30 h
 Whoa!
 
 [01:28:40] Art Bell:  
-And I had a really really strict schedule. I mean, when you broadcast like this, your life revolves around it. It's not just something you do. Your life revolves around it, and so I had a very strict regimen. And when I went off to Paris, all of that got cattywampus. It just my life turned upside down. All of a sudden, I had free time, and my mind was free, and I was relaxed and totally out of my normal environment. And my wife and I were lying in a bed in Paris, and Pam, I went out of my body. I have never experienced anything like this in my life. It was like I instantly, at ten zillion miles an hour, went up above Paris, way up above, somewhere up above Paris, and I was in a completely joyful state. I mean, I had never felt such overwhelming joy in my whole life. Nothing like it.
+And I had a really, really strict schedule. I mean, when you broadcast like this, your life revolves around it. It's not just something you do. Your life revolves around it, and so I had a very strict regimen. And when I went off to Paris, all of that got cattywampus. It just my life turned upside down. All of a sudden, I had free time, and my mind was free, and I was relaxed and totally out of my normal environment. And my wife and I were lying in a bed in Paris, and Pam, I went out of my body. I have never experienced anything like this in my life. It was like I instantly, at ten zillion miles an hour, went up above Paris, way up above, somewhere up above Paris, and I was in a completely joyful state. I mean, I had never felt such overwhelming joy in my whole life. Nothing like it.
 
 [01:29:35] Pamela Reynolds:  
 Exactly.
@@ -2888,7 +2888,7 @@ Whereas you show you, it's sort of like you took a picture and now you're able t
 And it's all as if it's happening right now. It's not a memory of an event that happened 10 years ago. It's an event that's ongoing.
 
 [02:13:58] Caller 12 (Adam):  
-That's really really fascinating.
+That's really, really fascinating.
 
 [02:13:59] Art Bell:  
 Yeah, it is. It is. Go ahead. I'm sorry.

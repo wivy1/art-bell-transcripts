@@ -612,7 +612,7 @@ All right.
 They can go visit our web page at `www.seismo-watch.com`, and they can leave me or our group a message that they'd like to receive these these bulletins.
 
 [00:38:44] Art Bell:  
-All right, but I really really really love your fax service. I mean, I get boom, an earthquake occurs, and I've got a nice a drawing of the world geography shows me just where it is and all the information about it. That's 1-800-852-2960. Right. That's
+All right, but I really, really, really love your fax service. I mean, I get boom, an earthquake occurs, and I've got a nice a drawing of the world geography shows me just where it is and all the information about it. That's 1-800-852-2960. Right. That's
 
 [00:39:04] Charles Watson:  
 It.

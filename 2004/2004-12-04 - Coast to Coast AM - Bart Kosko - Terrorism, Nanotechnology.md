@@ -1062,7 +1062,7 @@ It's a fuzzy boundary. I think we will have surmounted it within 10 years. But h
 Well, we might have to do that if we're not ready for the leap.
 
 [01:36:16] Bart Kosko:  
-That's right. And how that leap will come in some unforeseen way in some journal paper of the hundreds or now thousands that get published, we really don't know. There are many many attempts, and it's the big game to play, and everybody's in it.
+That's right. And how that leap will come in some unforeseen way in some journal paper of the hundreds or now thousands that get published, we really don't know. There are many, many attempts, and it's the big game to play, and everybody's in it.
 
 [01:36:30] Art Bell:  
 And you, there's no question in your mind that's a game that can be played. In other words-

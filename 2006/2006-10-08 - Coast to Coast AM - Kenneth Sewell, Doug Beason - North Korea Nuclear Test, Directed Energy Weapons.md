@@ -885,7 +885,7 @@ Yeah, that's a great question. In fact, from the news reports, the unclassified 
 I see.
 
 [02:23:55] Doug Beason:  
-So, it's possible, but also there are other characteristics that are different. One characteristic is that the high explosive test lasts much longer. Nuclear tests are over very quickly. I can't get into the right you know exact time scales, but happened on the order of sub-millisecond, where a millisecond is a thousandth of a second. Conventional high explosive tests, like we see in TNT or C4 or whatever, last over many many tens of milliseconds. So there's a time difference that you'll also see. And since they haven't said anything about the time differences, I'm sure that's part of the data that they're analyzing right now.
+So, it's possible, but also there are other characteristics that are different. One characteristic is that the high explosive test lasts much longer. Nuclear tests are over very quickly. I can't get into the right you know exact time scales, but happened on the order of sub-millisecond, where a millisecond is a thousandth of a second. Conventional high explosive tests, like we see in TNT or C4 or whatever, last over many, many tens of milliseconds. So there's a time difference that you'll also see. And since they haven't said anything about the time differences, I'm sure that's part of the data that they're analyzing right now.
 
 [02:24:43] Art Bell:  
 Would it be your view, doctor, without telling me again anything at all classified, that at the highest levels we already know if this was a nuclear test or not?

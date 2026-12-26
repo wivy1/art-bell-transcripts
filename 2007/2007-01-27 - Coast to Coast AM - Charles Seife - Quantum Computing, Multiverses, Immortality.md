@@ -1043,7 +1043,7 @@ Okay, well let them respond.
 And the slave species, it's the other way around. The ones that keep slaves, the queen wins.
 
 [02:01:26] Charles Seife:  
-Okay, that's really really interesting, and I was unaware of that actually, but I have to say that ants as you have different lifestyles for different sorts of ants and in any I mean the reason I used it, my version was actually obviously oversimplified and part of the reason I brought it up was to show that the individual the organism is not necessarily what you should expect to be competing and surviving. It's really the information.
+Okay, that's really, really interesting, and I was unaware of that actually, but I have to say that ants as you have different lifestyles for different sorts of ants and in any I mean the reason I used it, my version was actually obviously oversimplified and part of the reason I brought it up was to show that the individual the organism is not necessarily what you should expect to be competing and surviving. It's really the information.
 
 [02:02:01] Caller 7 (Mike):  
 Your point is correct about their genes being parasites on the individual. Sometimes they're doing what's best for themselves at the expense and some of these are of retrovirus origin,
@@ -1352,7 +1352,7 @@ You're absolutely touching upon the subject that Stephen Hawking was himself str
 Okay, well, I wish I could have watched the whole show.
 
 [02:29:34] Charles Seife:  
-It's a really interesting question because Stephen Hawking thought that you know black holes swallow information, they eventually disappear, so they must be destroying information or passing them somewhere. Whereas John Preskill and some other physicists said, no, in fact, the black hole isn't really destroying information, but it must be releasing it somehow into this universe. And this was the source of that famous bet that was settled a couple of years ago, where Hawking conceded defeat. He conceded that you know black holes don't actually pass information to other universes or take them away from our universe. In fact, it must be spit back out somehow. So that is most scientists believe that it is not possible. But in fact, I mean that was an open question. It really still is an open question to some extent. But so you've gotten your fingers around a very very profound question.
+It's a really interesting question because Stephen Hawking thought that you know black holes swallow information, they eventually disappear, so they must be destroying information or passing them somewhere. Whereas John Preskill and some other physicists said, no, in fact, the black hole isn't really destroying information, but it must be releasing it somehow into this universe. And this was the source of that famous bet that was settled a couple of years ago, where Hawking conceded defeat. He conceded that you know black holes don't actually pass information to other universes or take them away from our universe. In fact, it must be spit back out somehow. So that is most scientists believe that it is not possible. But in fact, I mean that was an open question. It really still is an open question to some extent. But so you've gotten your fingers around a very, very profound question.
 
 [02:30:38] Art Bell:  
 All right, wild card line, Mayumi. That sounds Japanese in Sacramento. You're on the air.

@@ -179,7 +179,7 @@ That's right. We sort of had homes here because we, of course, we're in the proj
 Yes.
 
 [00:24:12] Lyn Buchanan:  
-And the project, when I took over the database, I saw that there were there was some work called binary work, where they were doing exactly that, and it had been an experiment. And the continually highest scorer in it was a person named Joe McMoneagle, who even one time scored 100% on on 52 cards. Wow. I was very very impressed. I should someday reach that.
+And the project, when I took over the database, I saw that there were there was some work called binary work, where they were doing exactly that, and it had been an experiment. And the continually highest scorer in it was a person named Joe McMoneagle, who even one time scored 100% on on 52 cards. Wow. I was very, very impressed. I should someday reach that.
 
 [00:24:47] Art Bell:  
 Did you say 100%?
