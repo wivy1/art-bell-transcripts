@@ -1220,10 +1220,22 @@ Yeah, no, I understand.
 So I enter this place and I'm looking around, and I'm feeling all kinds of different things. People have always tried to, you know, I've looked for years, Art, to find a word to describe what over there is like. And the best English word is "sensual." It's hard when you say it when you go to looking at the context everybody applies to that word when you look it up in an unabridged dictionary. It's the best definition that I know of. It was sensations, and it was a control sensation and a wonderment and-
 
 [01:29:56] Art Bell:  
-Sensual, euphoric. How far? Euphoria, past euphoric.
+Sensual. Euphoric? How far? How far?
+
+[01:29:59] Dannion Brinkley:  
+Oh, past euphoria.
+
+[01:30:01] Art Bell:  
+Past euphoric.
 
 [01:30:02] Dannion Brinkley:  
-Yeah, ecstasy. You know, and you know, a sustained ecstasy. You know, not something out of context. Everybody, I'm not. Nothing but take it out of context.
+Yeah, ecstasy. You know, and you know, a sustained ecstasy. You know, not something out of context. Everybody, I'm not-
+
+[01:30:09] Art Bell:  
+Nothing but-
+
+[01:30:09] Dannion Brinkley:  
+Trying to take it out of context. I'm trying to give it a word.
 
 [01:30:11] Art Bell:  
 Nothing around you but white light?
@@ -1883,7 +1895,7 @@ Right. Well, I knew from the visions that this would be a guideline in the basis
 All right, Dannion, you know something about a machine, don't you? That's being developed. Now listen very carefully, everybody. Now in Germany and South America, which will attempt-
 
 [02:12:44] Dannion Brinkley:  
-It won't attempt, Art.
+No, won't attempt, Art.
 
 [02:12:46] Art Bell:  
 To communicate with the other side.
@@ -2114,7 +2126,7 @@ There's got to be such a big difference.
 Well, it is a big difference. But you, there are times like now with Compassion in Action. Knows 4,800 of them, and the stories that they tell me that the things that happen to them, and they have to come and tell Daddy. You know, have to come and run it by me. And these are the people who really get out every day, hundreds of hours, Art. You know, 27,000 hours my people put in VAs and places across America. That's 27,130.3 documented hours. There's another 34,000 that can't come under the criteria, you know. But the basis of what they have achieved and why, because like me, a hospice volunteer for 24 years because I know that's where I am the closest to that world out there.
 
 [02:25:04] Art Bell:  
-I understand. You're passionate about all this. Folks, what- again, I'm- I want to ask you, Dan, what is your current condition? How are your blood levels?
+I understand. You hear the passion about all this, folks. What- again, I'm- well, I want to ask you, Dan, what is your current condition? How are your blood levels?
 
 [02:25:14] Dannion Brinkley:  
 Better than they've ever been, Art. By looking at the machinery, the photon machines, and looking at the different diagnostics machines that were in the vision, like I'm going back to Colorado Springs where the Tesla coil was invented to look at another piece of equipment that analyzes. I have to say that these two machines that I've discovered, and the doctors realizing that my body was not producing enough blood.
@@ -3487,20 +3499,26 @@ I will go and find it and sit down and set up as strict a protocol and study as 
 [03:27:36] Caller 13 (Ed):  
 No, I just wonder. You know, they won't even give it to my wife anymore because they were giving her as small as she could and as they could, and she was hemorrhaging internally. She liked to die.
 
+[03:27:46] Art Bell:  
+Mm-hmm.
+
 [03:27:46] Dannion Brinkley:  
 That's what happened to me when I had the third near-death experience.
 
-[03:27:50] Art Bell:  
+[03:27:50] Caller 13 (Ed):  
 Yeah.
 
-[03:27:50] Dannion Brinkley:  
-Yep.
-
 [03:27:50] Art Bell:  
-In the brain.
+Yep. In the brain, yet.
 
 [03:27:51] Dannion Brinkley:  
-Yeah. Yeah. But I- but, Art, remember those worlds. What I want to talk about sometime is the worlds that are being created. Oh, you know, people look for purgatory in that blue-gray place in the third near-death experience because of prayer, Art. I slowed down. There was a slowing of my vibration, and so as I moved from the blue-gray place to the tunnel, I discovered that there are worlds that exist there. Remember, I used to be so frantic trying to figure out how to say this.
+Yeah.
+
+[03:27:52] Caller 13 (Ed):  
+Yeah.
+
+[03:27:52] Dannion Brinkley:  
+But I- but, Art, remember those worlds. What I want to talk about sometime is the worlds that are being created. Oh, you know, people look for purgatory in that blue-gray place in the third near-death experience because of prayer, Art. I slowed down. There was a slowing of my vibration, and so as I moved from the blue-gray place to the tunnel, I discovered that there are worlds that exist there. Remember, I used to be so frantic trying to figure out how to say this.
 
 [03:28:23] Art Bell:  
 I do.
