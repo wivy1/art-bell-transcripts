@@ -68,10 +68,10 @@ Oh, I know you. I'm sure you would.
 And I think it's really important. I've spoken with so many people that, you know, it is mind-boggling. First of all, how many people saw whatever this was that that traveled 400 miles over the valley?
 
 [00:13:17] Art Bell:  
-The flares.
+The flares?
 
 [00:13:18] Frances Emma Barwood:  
-Yeah.
+Yeah, right.
 
 [00:13:20] Art Bell:  
 We had a couple of other witnesses on last night that have never come forward before. And what's happening now, Frances, is a lot of people who were scared to death to come forward are now beginning to all come forward, and a lot of them are telling stories that go well beyond just a craft.

@@ -1690,7 +1690,7 @@ Sure.
 So I'm pretty sure we got something far more advanced than that.
 
 [02:26:15] Art Bell:  
-I think so. If you project what was kept secret from us then, and simply project forward to now and imagine that that much ahead, then yes, you're right.
+Yeah, I think so. If you project what was kept secret from us then, and simply project forward to now and imagine that that much ahead, then yes, you're right.
 
 [02:26:26] Caller 4 (Fred):  
 Right, and one other thing, I just want to say, I personally think there are far more intelligent life out there than us. I think they come from galaxies beyond galaxies.

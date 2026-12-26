@@ -2024,7 +2024,13 @@ I'm actually shocked that I got through.
 how accurate do you think remote viewing is?
 
 [02:34:20] Art Bell:  
-Well, I think he made a pretty good case that that is one of the greatest possibilities for communication when communication and transportation wouldn't seem possible back then. So, how accurate is it? Well, you heard him describe. I don't know if you call it remote viewing or if you call it channeling or whatever. But if you speak technical text in another language, you've got to figure it's pretty accurate, right?
+Well, I think he made a pretty good case that that is one of the greatest possibilities for communication when communication and transportation wouldn't seem possible back then. So, how accurate is it? Well, you heard him describe. I don't know if you call it remote viewing or if you call it channeling or whatever. But if you speak technical text in another language, you've got to figure it's pretty accurate.
+
+[02:34:49] Caller 15 (Tim):  
+Yeah.
+
+[02:34:50] Art Bell:  
+Right?
 
 [02:34:51] Caller 15 (Tim):  
 Yeah, it's interesting. It is. Well, God, so many questions. A little time. God, I can't think of anything else to talk about. I'm just shocked that I actually got through.

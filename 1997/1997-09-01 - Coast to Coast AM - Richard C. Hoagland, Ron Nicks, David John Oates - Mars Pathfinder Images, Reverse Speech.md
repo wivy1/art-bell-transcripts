@@ -1592,7 +1592,13 @@ David,
 Yes, Richard.
 
 [02:13:36] Richard C. Hoagland:  
-The first forward section you played was from Matt Golombek, who is the Pathfinder project scientist, young guy that we've seen on most of the press conferences.
+The first forward section you played was from Matt Golombek, who is the Pathfinder project scientist.
+
+[02:13:42] David John Oates:  
+Right.
+
+[02:13:42] Richard C. Hoagland:  
+Young guy that we've seen on most of the press conferences.
 
 [02:13:46] David John Oates:  
 Right.
@@ -1889,19 +1895,37 @@ You, the taxpayers, no doubt, David. Right? Can we go back? There were a couple 
 Oh, oh, sure. Yeah, I can. I can pull them up fairly easily. I'm going to that subdirectory now.
 
 [02:38:44] Art Bell:  
-I wanted Richard to hear those and get Richard's reaction to those because they were quite striking. Right.
+I wanted Richard to hear those and get Richard's reaction to those because they were quite striking.
 
 [02:38:49] David John Oates:  
-Okay. We're moving to Cydonia, but so let's play the. Let's play the probably one of my favorites first. The we're involved with Cydonia. Yeah, we'll run that one shortly
+Right. Okay. We're moving to Cydonia, but so let's play the. Let's play the probably one of my favorites first. The "we're involved with Cydonia."
+
+[02:39:02] Art Bell:  
+Yeah.
+
+[02:39:02] David John Oates:  
+We'll run that one.
 
 [02:39:04] Don Savage (recording):  
-After it got there when the mapping began that year. Viking Orbiter One sent back the picture, and somebody noticed it on there, and it's kind of a neat thing.
+Shortly after it got there when the mapping began that year. Viking Orbiter One sent back the picture, and somebody noticed it on there, and it's kind of a neat thing, too.
 
 [02:39:16] David John Oates:  
-Okay, this reversal is we're involved with Cydonia. Very loud, Cydonia. Very loud, Cydonia. Very clear.
+Okay, this reversal is "we're involved with Cydonia."
+
+[02:39:20] Don Savage (recording):  
+Very loud, Cydonia. Very loud, Cydonia.
+
+[02:39:24] David John Oates:  
+Very clear.
 
 [02:39:24] Art Bell:  
-Very loud, Cydonia. Yeah, we're involved with Cydonia. I mean that the chances of that randomly coming in reverse have got to be. Oh, Cydonia is not a word that comes up forward randomly.
+Yes.
+
+[02:39:25] Don Savage (recording):  
+Very loud, Cydonia.
+
+[02:39:27] Art Bell:  
+Yeah, we're involved with Cydonia. I mean that the chances of that randomly coming in reverse have got to be. Oh, Cydonia is not a word that comes up forward randomly.
 
 [02:39:37] Richard C. Hoagland:  
 It certainly is not.

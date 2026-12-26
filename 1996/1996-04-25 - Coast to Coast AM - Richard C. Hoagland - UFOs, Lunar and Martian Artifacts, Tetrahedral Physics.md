@@ -227,7 +227,7 @@ That's almost what I was going to say. All right. And when I think what her husb
 Well,
 
 [00:26:32] Richard C. Hoagland:  
-You're going to have an interesting.
+You're going to have an interesting interview.
 
 [00:26:33] Art Bell:  
 What do you expect he will say? Just a little prediction. What do you expect?
@@ -2176,7 +2176,13 @@ Go ahead. Yes, Sir. Thank you. Is that?
 Is one other quick quote is that a fool blurts out all he knows all at once, but a wise man holds his tongue. Therefore, in listening to your program, you have done so. See, and that by golly, at this time there is certainly time that, like you said, we're ready.
 
 [02:25:23] Art Bell:  
-All right, sir. I appreciate the call. There is another kind of tyranny, though, Richard, and another kind of censorship. Even in our supposed free society today, there is a censorship of omission, and there is a tyranny of inaccurate information. So while we have personal freedoms as the world may never have known before, I don't know what good they do you without without information, without real good information. You have no direction to go, but in a circle.
+All right, sir. I appreciate the call. There is another kind of tyranny, though, Richard, and another kind of censorship. Even in our supposed free society today, there is a censorship of omission.
+
+[02:25:36] Richard C. Hoagland:  
+Yes.
+
+[02:25:37] Art Bell:  
+And there is a tyranny of inaccurate information. So while we have personal freedoms as the world may never have known before, I don't know what good they do you without without information, without real good information. You have no direction to go, but in a circle.
 
 [02:25:57] Richard C. Hoagland:  
 Art, it's even more basic. When Ben Franklin was asked by that nameless woman after the Continental Congress, you know, in Philadelphia, what kind of a government we had, and he said to her, "Madam, a republic." If we can. He also then added, "If you can keep it,

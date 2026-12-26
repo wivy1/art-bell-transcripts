@@ -1414,7 +1414,7 @@ Very interesting
 With earthquakes and with a lot of this phenomenon. I also learned at the same time how to use the same type of technique for very specific stocks on the stock market.
 
 [01:57:45] Art Bell:  
-You've had a psychic intuition of that sort, though, are you then able to use remote viewing? I don't know. Let's just take an example. Let's say something awful happened somewhere in Florida. Could you then, once you knew you had a hot spot on your hands, look ahead at that place in Florida and try and get a remote viewing concept of what happened? Or is it too tough
+After you've had a psychic intuition of that sort, though, are you then able to use remote viewing? I don't know. Let's just take an example. Let's say something awful happened somewhere in Florida. Could you then, once you knew you had a hot spot on your hands, look ahead at that place in Florida and try and get a remote viewing concept of what happened? Or is it too tough
 
 [01:58:11] Sean David Morton:  
 In the past, or what's going to happen in the future?

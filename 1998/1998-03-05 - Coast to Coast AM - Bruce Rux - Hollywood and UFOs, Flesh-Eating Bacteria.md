@@ -1327,7 +1327,7 @@ I really must join you in that. I'm disappointed.
 There's a guy that's writing books on these topics.
 
 [01:22:13] Art Bell:  
-I know, but remember now he's writing.
+I know, but you remember now he's writing books.
 
 [01:22:15] Bruce Rux:  
 I've been fully briefed and familiarized with Contact by people who have seen it, and I have read the novel.

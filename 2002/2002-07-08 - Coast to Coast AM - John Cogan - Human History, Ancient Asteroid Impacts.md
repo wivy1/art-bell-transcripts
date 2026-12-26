@@ -833,13 +833,19 @@ All right,
 And then also I went before the asteroid impact and analyzed the world scene, and then after the asteroid impact again I analyzed the world scene. So I take a little different approach to what happened, but he certainly should get credit for the idea, and he did an excellent job too. He was quite authentic.
 
 [01:21:53] Art Bell:  
-And what does all this mean to us? I mean, no matter how it happened, considering present day and looking to our future and looking to the you know the current world and what could or might happen, what difference does this make to us today? Instead of well,
+And what does all this mean to us? I mean, no matter how it happened, considering present day and looking to our future and looking to the you know the current world and what could or might happen, what difference does this make to us today? Instead of-
 
 [01:22:11] John Cogan:  
-We can get nailed again any time, Mark. We are wrapped up in our own little problems and stuff. But you know, we just got missed by one a couple weeks ago that went by 75,000 miles away, one third of the way to the moon.
+Well, we can get nailed again any time, Mark. We are wrapped up in our own little problems and stuff. But you know, we just got missed by one a couple weeks ago that went by
+
+[01:22:20] Art Bell:  
+Oh, I know.
+
+[01:22:21] John Cogan:  
+75,000 miles away, one third of the way to the moon.
 
 [01:22:24] Art Bell:  
-Actually, they didn't even know about it until I think it was one or two days afterward.
+Yeah, actually, they didn't even know about it until I think it was one or two days afterward.
 
 [01:22:28] John Cogan:  
 That's right.

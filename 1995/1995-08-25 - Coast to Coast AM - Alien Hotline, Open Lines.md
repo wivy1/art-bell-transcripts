@@ -558,7 +558,7 @@ There was there was a day, sir, in America when we had goals. Remember, we're go
 Well, I remember the '60s. I'm a '60s kid.
 
 [00:38:51] Art Bell:  
-Right, and we went to the moon, didn't we? We did it.
+Yeah, right, and we went to the moon, didn't we? We did it.
 
 [00:38:54] Caller 7 (Tim):  
 It was exciting.

@@ -596,7 +596,7 @@ Yeah.
 And they just can't suck enough. I'm telling you, they're horrible. I mean, it sounds like people are underwater. They get digitized. They begin dropping out. It's awful. And I get calls all the time. And the people are so well-intentioned. Truckers have them. Everybody has them now.
 
 [00:49:25] Harold Ort:  
-They are. They're very well-intentioned. But the system is all on overload, and it's all about money. Of course, it's all on overload, and it's a horrible system.
+Yeah, they are. They're very well-intentioned. But the system is all on overload, and it's all about money. Of course, it's all on overload, and it's a horrible system.
 
 [00:49:35] Art Bell:  
 But it doesn't sound better than it used to. It sounds worse.

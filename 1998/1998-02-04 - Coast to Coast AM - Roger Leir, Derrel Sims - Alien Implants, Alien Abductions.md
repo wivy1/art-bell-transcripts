@@ -861,7 +861,13 @@ They look at the campfire, and it's already burnt down.
 Oh my! So lots of missing time.
 
 [01:08:42] Derrel Sims:  
-Very much so. What's amazing about the story is, a few years later, this lady's mother goes into the hospital for a heart surgery. For some reason, the doctor decides to X-ray her from head to toe, and guess what he found in her feet? Like her daughter, and the doctor asks her the same question. Now, mother hears the skeptic. She says, and the doctor looks at her and says, "When did you have that surgery?" She's heard this one before, and she says, "I've never had a surgery." He said, "Obviously, you have. Where'd you get those surgical clips in your feet?" We also think that the brother has these as well, but he will not submit to any kind of surgery whatsoever, any kind of X-ray or anything. He is absolutely terrified by the whole event.
+Very much so. What's amazing about the story is, a few years later, this lady's mother goes into the hospital for a heart surgery. For some reason, the doctor decides to X-ray her from head to toe.
+
+[01:08:57] Art Bell:  
+Mm-hmm.
+
+[01:08:58] Derrel Sims:  
+And guess what he found in her feet? Just like her daughter. And the doctor asks her the same question. Now, Mother here's the skeptic. She says, and the doctor looks at her and says, "When did you have that surgery?" She's heard this one before, and she says, "I've never had a surgery." He said, "Obviously, you have. Where'd you get those surgical clips in your feet?" We also think that the brother has these as well, but he will not submit to any kind of surgery whatsoever, any kind of X-ray or anything. He is absolutely terrified by the whole event.
 
 [01:09:31] Art Bell:  
 So it would have been the whole family.

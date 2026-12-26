@@ -2189,7 +2189,7 @@ Well, yes, I'd have to do a splashdown at that point.
 Oh.
 
 [02:16:16] Caller 8:  
-And that's not in the cards for just like a land. It's not in the cards to do a water landing.
+And that's not in the cards for just like a land launch? It's not in the cards to do a water landing?
 
 [02:16:25] Brian Walker:  
 Oh, I don't want to do- I don't want to do a water landing.
@@ -3038,13 +3038,16 @@ Yeah, Gene Gluhareff, the man who invented those engines. We both worked with Ge
 I'll be darned.
 
 [02:57:19] Caller 15 (Bill):  
+So it's a small world.
+
+[02:57:19] Art Bell:  
 All right.
 
 [02:57:20] Art Bell:  
 It is a small world. Thank you very much.
 
 [02:57:22] Caller 15 (Bill):  
-It's a pleasure talking to you. I love your show. I've listened to you for years.
+Art, it's a pleasure talking to you. I love your show. I've listened to you for years.
 
 [02:57:24] Art Bell:  
 Take care. Well, I mean that was an outrageous comment I made, but I mean basically it was true. From your first design capsule design to the one that appears to be quite workable right now, there have been several steps where people have looked at it and basically said, "Hey, you're going to die, right?"

@@ -361,7 +361,7 @@ These would be tenured individuals, right?
 Yes. Yes. Well, that's the whole idea of the academic system: is for intellectual freedom. You basically have job security, so you can go where no one has gone before.
 
 [00:56:56] Art Bell:  
-To do this kind of thing, folks, you've got to be tenured. If not, they will strangle you academically and toss you to the wind.
+Yeah, to do this kind of thing, folks, you've got to be tenured. If not, they will strangle you academically and toss you to the wind.
 
 [00:57:03] Richard C. Hoagland:  
 In some places, you know it depends on where you are. Anyway, they a bunch of these guys got together. A guy named Roger Nelson and a guy named Dean Radin, who is over at Ed Mitchell's stomping grounds in California.

@@ -532,7 +532,7 @@ Yeah.
 Is it Arizona or New Mexico?
 
 [00:40:11] Caller 9 (Alan):  
-I can't remember. I'm not.
+Yeah, I can't remember. I'm not sure.
 
 [00:40:13] Art Bell:  
 Anyway, he's sort of retired away from Nevada and away from all of this. But yes, he staunchly maintains his story, what he saw, what he did. He doesn't enlarge on it. He hasn't magnified the story over the years, it's still the same story, and you either believe him, I guess, or not.

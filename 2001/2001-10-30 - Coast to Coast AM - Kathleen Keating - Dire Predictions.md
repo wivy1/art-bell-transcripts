@@ -1166,10 +1166,10 @@ It doesn't. You can do it by hand, and I know people that do use hand manipulati
 Take a long time, though.
 
 [01:13:57] Kathleen Keating:  
-Yeah, it would, but they can do it. Some rabbis are possess the whole Torah in their heads, and they can recite it.
+Yeah, it would, but they can do it. Some rabbis, Art, possess the whole Torah in their heads, and they can recite it.
 
 [01:14:03] Art Bell:  
-Okay, but you're still not answering my question. My question really is, why would God put such a code in the Bible at all? Why?
+Yeah, okay, but you're still not answering my question. My question really is, why would God put such a code in the Bible at all? Why?
 
 [01:14:12] Kathleen Keating:  
 Because he wanted to give us a fair chance in these times to know what's coming and what isn't coming, and to tell us who's behind it because he loves us. Why would he think that Art Bell would be in the high desert on radio with a back problem? Before the beginning of time, he wrote that, and it was there. And he thought of you. Why wouldn't he tell?
@@ -1658,7 +1658,7 @@ Yeah, I hear there's a lot of that going on.
 Yeah, and so we're now going back. The pendulum is swinging back the other way. But when it swings that way, I'm afraid that we're opening the door for worse terrorist attacks than we've ever imagined.
 
 [01:35:02] Art Bell:  
-Okay, hold it right there. What we're going to do when we get back is open the lines for Kathleen Keating. This is pretty heavy stuff, to be sure. We're talking about the Bible Code. We're talking about the terrorism that's going on and what's going to happen. And none of it sounds too good, with sort of a slim hope that if there are enough prayers, it might be averted or averted for a while. Otherwise, somebody out there is getting ready to rock. I'm Art Bell, and this is Coast to Coast AM. All right, we're about to go to the phones here, but here's some pretty rough stuff from Barbara in Virginia. Says, "Art, ask that vile woman why a benevolent God would wait to help us until we prayed. Gazillions of fools like Kathleen Keating have been praying for centuries, and things just keep getting worse. She is full of-" and then it cuts off because it only lets you say so much.
+Okay, hold it right there. What we're going to do when we get back is open the lines for Kathleen Keating. This is pretty heavy stuff, to be sure. We're talking about the Bible Code. We're talking about the terrorism that's going on and what's going to happen. And none of it sounds too good, with sort of a slim hope that if there are enough prayers, it might be averted or averted for a while. Otherwise, somebody out there is getting ready to rock. I'm Art Bell, and this is Coast to Coast AM. All right, we're about to go to the phones here, but here's some pretty rough stuff from Barbara in Virginia. Says, "Art, ask that vile woman why a benevolent God would wait to help us until we prayed. Gazillions of fools like Kathleen Keating have been praying for centuries, and things just keep getting worse. She is full of-" and then it cuts off because it only lets you say so much. Mercy.
 
 [01:36:11] Kathleen Keating:  
 You know what?

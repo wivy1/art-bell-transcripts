@@ -435,7 +435,7 @@ Well, you know, I wouldn't doubt that. I would not doubt that at all.
 Well, so I'm not sure it matters which administration is in. The anti gun movement war, if you want, is on.
 
 [00:54:48] Caller 7 (Kim):  
-It is, and one of these days it's going to blow up in somebody's face.
+Yes, it is, and one of these days it's going to blow up in somebody's face.
 
 [00:54:54] Art Bell:  
 Well, that certainly may be. As the squeeze continues, it's like trying to squeeze more and water, more and more water through a thin pipe. Eventually, something is going to burst. I don't doubt that for a second. What I have come to believe, and it is cynical, I know, but it is that both parties now are pretty much in cahoots to get the same thing done. So I don't know that you scare anybody by saying, "Oh my God, four more years, Bill Clinton, all our guns will be gone." I suspect either way. frankly, no matter what happens, the move against guns will continue. You might try an argument suggesting that the pace of one party will be greater than of the other, but I'm not even sure about that. First-time caller line, you're on the air. Hello,

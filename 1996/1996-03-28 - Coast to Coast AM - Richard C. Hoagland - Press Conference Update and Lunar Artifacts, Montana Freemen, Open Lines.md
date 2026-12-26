@@ -1657,13 +1657,13 @@ Yeah, but you didn't say that you were leaving out the facts. The facts that, an
 NBC, not CBS, not ABC, sir.
 
 [01:53:50] Caller 12:  
-It was ABC equipment.
+No, it was ABC equipment.
 
 [01:53:51] Art Bell:  
 No, it was NBC.
 
 [01:53:53] Caller 12:  
-Was it?
+Was it NBC?
 
 [01:53:53] Art Bell:  
 Brokaw reported straight out factually that their television camera and their videotape were taken at gunpoint with shotguns from men who pulled up behind the NBC van. Uh huh. So, so that was NBC. This ABC thing is a totally different story, sir.

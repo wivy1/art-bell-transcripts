@@ -1829,17 +1829,35 @@ Yeah.
 [02:02:35] Caller 22:  
 You know, the Genesis Project, which was actually called the Genesis Project, was what the Germans were doing during World War II, and that was the formula for synthetic petroleum.
 
+[02:02:45] Art Bell:  
+Mm-hmm.
+
 [02:02:47] Caller 22:  
-And you know, of course, I'm sure you've heard. Of course, you've been in this business for years. You've heard many people say, and many your guests say that there is a formula for synthetic petroleum. Well, look here. On your question,
+And you know, of course, I'm sure you've heard. Of course, you've been in this business for years. You've heard many people say, and many your guests say that there is a formula for synthetic petroleum.
+
+[02:03:00] Art Bell:  
+Maybe.
+
+[02:03:01] Caller 22:  
+Well, look here. On your question-
 
 [02:03:02] Art Bell:  
-I've heard a lot of things said, man. I've heard about the 150 mile carburetor. I've heard about. Oh, I've heard. Hey, listen. Hey, we're talking gas from regular water. I've heard all that. Yeah.
+I've heard a lot of things said, man. I've heard about the 150 mile carburetor. I've heard about-
+
+[02:03:06] Caller 22:  
+Oh.
+
+[02:03:07] Art Bell:  
+I've heard- Hey, listen. Hey, we're talking gas from regular water. I've heard all that. Yeah.
 
 [02:03:14] Caller 22:  
 Oh.
 
 [02:03:15] Art Bell:  
 But I haven't seen it.
+
+[02:03:15] Caller 22:  
+The crisis is real.
 
 [02:03:15] Art Bell:  
 I haven't seen it, though.

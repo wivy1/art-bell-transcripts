@@ -492,7 +492,7 @@ Oh, that's too bad.
 And I did want to hear it. And I usually I'm either out on a ghost investigation or sleeping.
 
 [00:48:46] Art Bell:  
-I know you two are very, very busy. I know. Well, it was as I described a little while ago. You know, all the blood gone from the body. Maybe there was one thing that I didn't add: no heartbeat and measured, absolutely not one neuron firing, no neural activity, brain death for an hour, death, brain death, no neural activity. And this-
+Yeah, I know you two are very, very busy. I know. Well, it was as I described a little while ago. You know, all the blood gone from the body. Maybe there was one thing that I didn't add: no heartbeat and measured, absolutely not one neuron firing, no neural activity, brain death for an hour, death, brain death, no neural activity. And this-
 
 [00:49:10] Barbara McBeath:  
 I have heard about her, and I really would have liked to have heard that show.
@@ -1158,13 +1158,13 @@ All right, here comes what's number eight here.
 This one, we were with a local Fox crew at a theater that's been kind of revamped. It's a historical theater, and I was showing the cameraman something that I had recorded on my videotape while they were doing a take with an employee at this place. And I have been told this several times at different locations, but this voice says, "Why don't you sit there?" I've been told to sit down a lot at different locations.
 
 [01:32:10] Art Bell:  
-The other side wants you to sit.
+The other side wants you to sit, huh?
 
 [01:32:13] Barbara McBeath:  
 They want me to sit down.
 
 [01:32:15] Art Bell:  
-Right. Why was Fox there? They were doing a report on a haunted place.
+All right. Why was Fox there? They were doing a report on a haunted place.
 
 [01:32:21] Barbara McBeath:  
 On this theater, yes.
