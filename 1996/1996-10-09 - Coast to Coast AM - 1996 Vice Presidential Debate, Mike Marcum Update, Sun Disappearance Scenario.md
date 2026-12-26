@@ -2956,7 +2956,43 @@ Hi, Todd.
 I was just curious. I've heard a lot about it, but I didn't know anything about it. What is a Jacob's ladder exactly?
 
 [02:59:09] Art Bell:  
-Well, have you ever seen? They build a bunch of them for school, and you will see they start out. It's kind of like a. Let's see how could I explain it. It's like you took two straightened out clothes hangers made of metal, right? Uh huh. And started them out close together at the bottom and had them far apart at the top, and the spark would go up to the top. huh. Have you seen that? Yeah, I've seen that. I said Jacob's ladder. Now that's a basic Jacob's ladder. Of course, he took it a lot further than that, and he had a laser igniting it at the bottom, and he was using extreme high voltage, right? Producing a very large electromagnetic field, and now he's using rotating magnetic fields as well in his latest experiments. Wow, that's fascinating. Of course, for now, he may be gone. You heard the article I read, right?
+Well, have you ever seen? They build a bunch of them for school, and you will see they start out. It's kind of like a. Let's see how could I explain it. It's like you took two straightened out clothes hangers made of metal, right?
+
+[02:59:21] Caller 42 (Todd):  
+Uh-huh.
+
+[02:59:21] Art Bell:  
+And started them out close together at the bottom and had them far apart at the top, and the spark would go up to the top.
+
+[02:59:30] Caller 42 (Todd):  
+Uh-huh.
+
+[02:59:31] Art Bell:  
+Have you seen that?
+
+[02:59:31] Caller 42 (Todd):  
+Yeah, I've seen that.
+
+[02:59:32] Art Bell:  
+That's a Jacob's ladder.
+
+[02:59:34] Caller 42 (Todd):  
+Hmm.
+
+[02:59:34] Art Bell:  
+Now that's a basic Jacob's ladder. Of course, he took it a lot further than that, and he had a laser igniting it at the bottom, and he was using extreme high voltage.
+
+[02:59:46] Caller 42 (Todd):  
+Right.
+
+[02:59:46] Art Bell:  
+Producing a very large electromagnetic field, and now he's using rotating magnetic fields as well in his latest experiments. And-
+
+[02:59:58] Caller 42 (Todd):  
+Wow, that's fascinating.
+
+[02:59:59] Art Bell:  
+Of course, for now, he may be gone. You heard the article I read, right?
 
 [03:00:05] Caller 42 (Todd):  
 Yes.

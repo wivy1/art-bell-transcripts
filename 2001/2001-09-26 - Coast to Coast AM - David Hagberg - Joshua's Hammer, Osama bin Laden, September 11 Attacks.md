@@ -145,16 +145,22 @@ My first reaction was the same as yours, but if you can pull yourself back from 
 Okay,
 
 [00:26:12] Caller 2 (Sherry):  
-And think what's going on right now and what events it can trigger. What I would love be able to just say, okay, we can just.
+And think what's going on right now and what events it can trigger. What- I would love to be able to just say, okay, we can just-
 
 [00:26:22] Art Bell:  
-Okay, Sherry, what concerns you about?
+Okay, Sherry, what, what, what concerns you about-
 
 [00:26:24] Caller 2 (Sherry):  
-Osama bin Laden, and that would be that.
+Osama bin Laden, and that would be that. But someone would take his place.
 
 [00:26:27] Art Bell:  
-Okay, stop. Stop for a second. Stop for a second, Sherry. What do you see aside from the fact that we kill him and somebody else comes along? Uh huh. What else do you think could happen?
+Okay, stop. Stop for a second. Stop for a second, Sherry. What do you see aside from the fact that we kill him and somebody else comes along?
+
+[00:26:36] Caller 2 (Sherry):  
+Mm-hmm.
+
+[00:26:37] Art Bell:  
+What else do you think could happen?
 
 [00:26:40] Caller 2 (Sherry):  
 Well, for one thing, we seem to be rallying all these people, all these countries, to our side.

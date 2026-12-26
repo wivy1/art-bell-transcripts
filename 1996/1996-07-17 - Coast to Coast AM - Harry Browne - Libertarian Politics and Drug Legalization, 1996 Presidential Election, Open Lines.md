@@ -829,10 +829,16 @@ Absolutely.
 All right, wildcard line. You're on the air with Harry Browne. Hi.
 
 [01:57:22] Caller 7:  
-Hi. I'd like to know if Harry supports California's Prop One Hundred and Eighteen.
+Hi. I'd like to know if Harry supports California's Prop 178?
 
 [01:57:26] Art Bell:  
-One Eighty Seven. You mean? Uh huh. All right. The border. Good topic.
+187, you mean?
+
+[01:57:28] Caller 7:  
+187.
+
+[01:57:28] Art Bell:  
+Uh-huh. All right. The border. Good topic.
 
 [01:57:30] Harry Browne:  
 Yeah. I don't want to appear to be hedging on this. I have not read the bill. All I know is what I read in the papers, and which means I know very little about it. But I do support open borders, and I do support getting rid of the welfare state because I think that the problem we have today is not too much immigration; it is too much welfare state. And if we had, if we dismantle the welfare state, then we're no longer going to attract people who are coming here just to get on the gravy train. Instead, we would once again be attracting the people who are fleeing oppression, who are trying to find a country where they can be free of government and raise their families, go into business, and do productive things and make a way for themselves in this world which they couldn't do in the old world from which they came. So what we need to do is not try to solve what seem to be the problems of immigration by putting more government on top of the problems government has already created. Let's get rid of the welfare state first, and if there's still a problem with integration, pardon me, with immigration, let's discuss it at that point.

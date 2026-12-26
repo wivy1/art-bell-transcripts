@@ -563,10 +563,22 @@ Yes, Scottish Rite Mason.
 It is possible, is it not? There that there are things that you are not yet privy to.
 
 [00:49:00] Caller 5 (Colin):  
-No, no, but I have friends that are like the 33rd degree. Basically, is a is is a person who runs Scottish right Masonry. Yes. Basically, what it is. Uh huh. And that's the thing that I find interesting. And. But even
+No, no, but I have friends that are like- The 33rd degree basically is a person who runs Scottish Rite Masonry. That's-
 
-[00:49:16] Art Bell:  
-How can you know for sure?
+[00:49:08] Art Bell:  
+Yes.
+
+[00:49:09] Caller 5 (Colin):  
+basically what it is.
+
+[00:49:10] Art Bell:  
+Uh-huh.
+
+[00:49:11] Caller 5 (Colin):  
+And that's the thing that I find interesting. And, and-
+
+[00:49:15] Art Bell:  
+But even how, how can you know for sure?
 
 [00:49:19] Caller 5 (Colin):  
 Yeah, this is true, you know. Art, you've intrigued me.
@@ -857,7 +869,13 @@ Well, I don't know whether you had heard, but not long ago, we did a couple of S
 Oh wow.
 
 [01:04:49] Art Bell:  
-And you didn't know that, huh? Mm hmm. Uh huh. You missed them, huh? Well, anyway, in due time, I think you will find us gracing the airwaves of WABC. So I'm trying to tell you something's going to happen. Hang in there.
+And you didn't know that, huh?
+
+[01:04:51] Caller 8:  
+Mm-mm.
+
+[01:04:51] Art Bell:  
+Uh-huh. You missed them, huh? Well, anyway, in due time, I think you will find us gracing the airwaves of WABC. So I'm trying to tell you something's going to happen. Hang in there.
 
 [01:05:08] Caller 8:  
 Great. In the meantime, I'll catch the skip in the late night.

@@ -72,10 +72,22 @@ Oh, he doesn't.
 He doesn't.
 
 [00:26:32] Caller 1:  
-Oh, really? Uh huh. Well, Do you believe that the other night that he got into the phone line?
+Oh, really?
+
+[00:26:34] Art Bell:  
+Uh-huh.
+
+[00:26:35] Caller 1:  
+Well, do you believe that the other night that he got into the phone line?
 
 [00:26:44] Art Bell:  
-I considered his getting in to be almost impossible, actually. Okay. The odds of it, I mean. Thank you. If you really sit down and think about what he did and how he did it. Yeah, almost impossible. The odds of his being able to get through at will like that are just about nil. I mean, really, when you consider how many million people are out there and dialing, probably not dialing. I would say hundreds of thousands are dialing. So, what are the odds of one guy getting through? Not very good at any given instant, that's for sure. So, there you are. First-time caller line, you're on the air. Good morning.
+I considered his getting in to be almost impossible, actually.
+
+[00:26:51] Caller 1:  
+Okay.
+
+[00:26:51] Art Bell:  
+And the odds of it, I mean. Thank you. If you really sit down and think about what he did and how he did it. Yeah, almost impossible. The odds of his being able to get through at will like that are just about nil. I mean, really, when you consider how many million people are out there and dialing, probably not dialing. I would say hundreds of thousands are dialing. So, what are the odds of one guy getting through? Not very good at any given instant, that's for sure. So, there you are. First-time caller line, you're on the air. Good morning.
 
 [00:27:30] Caller 2 (Paul):  
 Hello, Art. This is Paul calling from Berkeley.

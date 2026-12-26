@@ -2429,7 +2429,25 @@ Yeah, I studied in Russia 2 years ago, and I'm looking. I want to go back and se
 Saint Well, I'm told Saint Petersburg, which is where the cruise ship is going, is beautiful-the most beautiful place you can see in Russia. But then, I'm debating whether I should get on a plane and go to Moscow. I kind of want to see Moscow. I know it's dark and sinister and scary, and the mobs there-the Russian mob-and all that. But I want to see it.
 
 [01:48:40] Caller 23 (Matt):  
-It's incredible. I studied in St. Petersburg, and I was there in the middle of winter, so I can't wait to see it in the middle of summer when it's all going to be lit up and it'll be light most of the time instead of dark. That's right. Moscow is just incredible, and I mean, of course, I was there right before October. You know, when you know, I was there in '93, January from January to May of '93. Huh. So this was before the coup happened, and so it was a little different. And so Moscow little bit more scary than it was even when I was there.
+It's incredible. I studied in St. Petersburg.
+
+[01:48:44] Art Bell:  
+Ah.
+
+[01:48:44] Caller 23 (Matt):  
+And I was there in the middle of winter, so I can't wait to see it in the middle of summer when it's all going to be lit up and it'll be light most of the time instead of dark.
+
+[01:48:51] Art Bell:  
+That's right.
+
+[01:48:51] Caller 23 (Matt):  
+But Moscow is just incredible, and I mean, of course, I was there right before October. You know, when you know, I was there in '93, January from January to May of '93.
+
+[01:49:01] Art Bell:  
+Uh-huh.
+
+[01:49:02] Caller 23 (Matt):  
+So this was before the coup happened, and so it was a little different. And so Moscow is a little bit more scary than it was even when I was there.
 
 [01:49:09] Art Bell:  
 Right.

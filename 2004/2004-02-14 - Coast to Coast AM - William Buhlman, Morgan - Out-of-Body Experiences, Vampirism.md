@@ -96,16 +96,40 @@ Oh yes, sir. It's you make it into a bed, and I sleep in it during the day.
 Oh, that's right. That's another thing about vampires. They don't like the sun, or the sun. I guess I've been told could even conceivably be deadly.
 
 [00:06:48] Morgan:  
-Well, not for me, but I avoid the sunlight. Not a good thing for me.
+Well, not for me, but I avoid the sunlight.
+
+[00:06:51] Art Bell:  
+Do you?
+
+[00:06:51] Morgan:  
+Not a good thing for me.
 
 [00:06:52] Art Bell:  
-You shy away. Mm-hmm. Mm-hmm. Stakes have always been probably not, and I don't refer to the ones you grill. They've just been not the favorite thing of vampires through the ages. Is that still true?
+You shy away.
+
+[00:06:53] Morgan:  
+Mm-hmm.
+
+[00:06:54] Art Bell:  
+Hmm.
+
+[00:06:55] Morgan:  
+Mm-hmm.
+
+[00:06:56] Art Bell:  
+Stakes have always been probably not, and I don't refer to the ones you grill. They've just been not the favorite thing of vampires through the ages. Is that still true?
 
 [00:07:05] Morgan:  
 That is very true.
 
 [00:07:06] Art Bell:  
-Very true. So, and it's also then obviously or apparently true that if you drive a stake through the heart of a vampire, then you have finally and really disposed of that vampire. Is that a true statement?
+Very true.
+
+[00:07:06] Morgan:  
+Mm-hmm.
+
+[00:07:07] Art Bell:  
+So, and it's also then obviously or apparently true that if you drive a stake through the heart of a vampire, then you have finally and really disposed of that vampire. Is that a true statement?
 
 [00:07:20] Morgan:  
 Only if the head has been detached from the corpse.
@@ -171,22 +195,31 @@ But there must have been something. I mean, like I said, did you cut your hand a
 Early on, so yes, but today we use a method of intravenous needles to withdraw blood and put that into a chalice to drink.
 
 [00:08:57] Art Bell:  
+So-
+
+[00:08:58] Morgan:  
 Blood from the vein.
 
 [00:08:59] Art Bell:  
-Oh, very much like a nurse might withdraw. Mm-hmm.
+Oh, very much like a nurse might withdraw.
 
-[00:09:03] Morgan:  
-We have a
+[00:09:01] Morgan:  
+Mm-hmm. Mm-hmm. And we have a-
 
 [00:09:03] Art Bell:  
-Really
+Really?
 
 [00:09:04] Morgan:  
 We have a nurse in our group.
 
 [00:09:06] Art Bell:  
-You do? Mm-hmm. Well, I suppose that profession might expose one to blood and bring one to the lust for it, huh?
+You do?
+
+[00:09:06] Morgan:  
+Mm-hmm.
+
+[00:09:07] Art Bell:  
+Well, I suppose that profession might expose one to blood and bring one to the lust for it, huh?
 
 [00:09:15] Morgan:  
 Mm-hmm. And in that process, the awakening of the senses through the blood is a wonderful way to experience so many beautiful things in life, such as using it for out-of-body experiences.
@@ -354,10 +387,16 @@ No.
 No, we draw blood from the vein from a willing donor.
 
 [00:14:35] Art Bell:  
-So that's the modern vampire world, huh? Mm-hmm. From a willing donor.
+So that's the modern vampire world, huh?
+
+[00:14:37] Morgan:  
+Mm-hmm. Mm-hmm.
+
+[00:14:38] Art Bell:  
+From a willing donor.
 
 [00:14:40] Morgan:  
-I would be very leery of someone walking in an alley who would want to bite you on the neck.
+Mm-hmm. I would be very leery of someone walking in an alley who would want to bite you on the neck.
 
 [00:14:46] Art Bell:  
 Well, see, I know I shouldn't be, but I'm even a little leery when the Red Cross would like my blood. But I mean, to get a solicitation from you, for example, I just I can't imagine how people, how you could talk people, even leaning sort of in your direction, to you know, time to give for the cause.
@@ -1205,19 +1244,37 @@ Hey, hello. Good morning, Morgan. Mhm. I was just wondering. This is Jazz Cat in
 No.
 
 [00:36:46] Art Bell:  
-What is that? Some kind of plug? That's a plug, huh?
+What is that?
+
+[00:36:46] Caller 7 (Jazz Cat):  
+Okay.
+
+[00:36:46] Art Bell:  
+Some kind of plug? That's a plug, huh?
 
 [00:36:49] Caller 7 (Jazz Cat):  
 No.
 
 [00:36:50] Art Bell:  
-Do you have a serious question? Come on, we got a vampire here. You don't get a chance to ask a vampire a question every day. Okay.
+Do you have a serious question? Come on, we got a vampire here. You don't get a chance to ask a vampire a question every, every
+
+[00:36:55] Morgan:  
+No.
+
+[00:36:55] Art Bell:  
+day.
 
 [00:36:56] Caller 7 (Jazz Cat):  
-No,
+Okay. No, that's it, actually.
 
 [00:36:59] Art Bell:  
-That's it. That's that's it. All right. Just a plug. West of the Rockies, you're on the air with Morgan the Vampire. Hello.
+That's, that's it. All right.
+
+[00:37:00] Morgan:  
+Mm.
+
+[00:37:00] Art Bell:  
+Just a plug. West of the Rockies, you're on the air with Morgan the Vampire. Hello.
 
 [00:37:06] Caller 8 (Fred):  
 Hi.
