@@ -487,10 +487,10 @@ All right, Timothy McVeigh. For a second aside, how do you feel about the fact t
 Well, I don't know that I have. I don't know that I am upset by this claim or or that I am pleased by this claim. I am not sure that the claim is true. You know what you call the extreme right is a pretty heterogeneous bunch of people. There are a lot of different types of folks. There there are these Identity Christians. I understand that. That's what these people up in Montana are-the Montana Freemen. There are people with other ideas, and I doubt that the the all of the people who are opposed to the government for one reason or another could agree that the Turner Diaries is is a Bible for them. I think maybe a lot of people who are opposed to the government find certain ideas of interest in the Turner Diaries, but I don't think that, as a whole, they would accept it as a Bible.
 
 [00:53:19] Art Bell:  
-Are you a religious
+Are you a religious man?
 
 [00:53:21] William Pierce:  
-Man? I am a religious person. I'm, I guess, what you would call a nature worshiper.
+I am a religious person. I'm, I guess, what you would call a nature worshiper.
 
 [00:53:29] Art Bell:  
 Do you believe in a creator?

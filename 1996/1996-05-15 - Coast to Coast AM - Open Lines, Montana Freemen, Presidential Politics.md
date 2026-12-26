@@ -1075,10 +1075,10 @@ I've been a little bit upset about the fact that you've mentioned that you're ge
 No, I didn't say that.
 
 [01:18:56] Caller 20 (Mike):  
-Well, you misheard it. In
+Well...
 
-[01:18:58] Art Bell:  
-Fact, quite to the contrary, I took two full days of nothing but calls from Montana about the Freemen.
+[01:18:56] Art Bell:  
+You misheard it. In fact, quite to the contrary, I took two full days of nothing but calls from Montana about the Freemen.
 
 [01:19:08] Caller 20 (Mike):  
 Well, the reason I was curious or a little bit upset about it is I used to work in the switcher for the 702 area code in Nevada.
@@ -1255,16 +1255,13 @@ But my thing is is on the one hand, you know, you call people who you know, and 
 Oh no, wait a minute, sir! Don't don't confuse gun control.
 
 [01:28:07] Caller 21:  
-Why
+Why not?
 
 [01:28:07] Art Bell:  
-Not? That's
+With, with, with...
 
 [01:28:08] Caller 21:  
-The
-
-[01:28:08] Unknown Speaker 2:  
-Strongly thought.
+That's an issue that you feel strongly about, is it not?
 
 [01:28:08] Art Bell:  
 No, no, no, no, no, no, no, no, no! No, don't confuse gun control with taking guns and holding off the law.
@@ -1273,13 +1270,13 @@ No, no, no, no, no, no, no, no, no! No, don't confuse gun control with taking gu
 Okay.
 
 [01:28:17] Art Bell:  
-Please,
+Please.
 
 [01:28:18] Caller 21:  
-Art. If it
+Art, if it became law...
 
 [01:28:19] Art Bell:  
-Becomes that's not that's not an incongruity. It's a it's a it's a misunderstanding on your part.
+That's not, that's not an incongruity. It's a it's a it's a misunderstanding on your part.
 
 [01:28:23] Caller 21:  
 No, let me ask you a question. If it came to the point that the government said all of a sudden, you know, you cannot have guns anymore.
@@ -1924,13 +1921,13 @@ That's bad.
 Yeah, I'm starting to feel bad.
 
 [02:01:51] Art Bell:  
-That's bad. I wouldn't like that. It's like hearing a noise coming from your basement.
+That's bad. I wouldn't like that. It's like hearing a noise coming from your basement. It's bad.
 
 [02:01:55] Caller 34:  
-It's
+Yeah.
 
 [02:01:55] Art Bell:  
-Bad. Yeah, very bad.
+Very bad.
 
 [02:01:56] Caller 34:  
 The noise that I'm trying to find is.
@@ -1957,22 +1954,28 @@ Okay. I had heard that you had a recording someone had played on the air about S
 Oh, I do.
 
 [02:02:36] Caller 34:  
-Okay. This is what I'm trying to get at is that this noise doesn't sound like too many animals I've heard, and I've
+Okay. This is what I'm trying to get at is that this noise doesn't sound like too many animals I've heard, and I've kind of
 
 [02:02:43] Art Bell:  
-Kind of
+No.
 
 [02:02:44] Caller 34:  
-Gone through the list.
+gone through the list.
 
 [02:02:44] Art Bell:  
 Is it really a horrible noise?
 
 [02:02:46] Caller 34:  
-Yeah, it's a really kind of a longing moan
+Yeah, it's a really kind of a longing moan or a...
 
 [02:02:49] Art Bell:  
-Or a. Yeah. Yeah. Well, see, I wouldn't like that. I see. I stand by my original statement. That's how you find out what it is, sir. I appreciate the call. You just you get some young lady to help you out. Find some reason to send her into the woods and see what happens. Yeah, guess she didn't come back. We'll be right back.
+Yeah.
+
+[02:02:50] Caller 34:  
+Yeah.
+
+[02:02:51] Art Bell:  
+Well, see, I wouldn't like that. I see. I stand by my original statement. That's how you find out what it is, sir. I appreciate the call. You just you get some young lady to help you out. Find some reason to send her into the woods and see what happens. Yeah, guess she didn't come back. We'll be right back.
 
 [02:04:01] Art Bell:  
 All right, back to the lines and east of the Rockies we go. You're on the air. Hi.
@@ -3291,8 +3294,8 @@ Really?
 [03:07:09] Caller 52:  
 Sure it is.
 
-[03:07:10] Unknown Speaker 3:  
-Huh.
+[03:07:10] Art Bell:  
+Uh-huh.
 
 [03:07:10] Caller 52:  
 It's just way of scaring people. Way of way of controlling people. The chupacabras are coming. You know. What they need. What you need is a little little chupacabra repellent. That'll keep them away.
@@ -3373,13 +3376,25 @@ Hi, Art. Charles from St. Louis.
 Yes, sir.
 
 [03:10:54] Caller 54 (Charles):  
-About the chupacabra. Yep. Is it ed? Do you think it would be edible? What is? I
+About the chupacabra.
+
+[03:10:56] Art Bell:  
+Yep.
+
+[03:10:57] Caller 54 (Charles):  
+Is it ed... Do you think it would be edible? What is...
 
 [03:11:00] Art Bell:  
-Think it'd be tough. Probably tough meat, you know. Think
+I think it'd be tough.
+
+[03:11:03] Caller 54 (Charles):  
+Okay.
+
+[03:11:03] Art Bell:  
+Probably tough meat, you know.
 
 [03:11:05] Caller 54 (Charles):  
-It'd be tough, huh?
+Think it'd be tough, huh?
 
 [03:11:06] Art Bell:  
 Like stringy steak.
@@ -3468,11 +3483,8 @@ They set up their own bank. Oh. And then they.
 [03:14:18] Art Bell:  
 Well, in other words, in other words, look. If I set up my own bank, all right, and I wrote a lien against some state senator, a senator I didn't like, or something like that. And you and wait a minute, let me finish. And and you came over to my house, and you did a bunch of work for me, and I paid you with this check, and you took it to your bank, and they laughed at you and said, "There's no money to pay you out of this." Now, would you feel that I did something wrong to you?
 
-[03:14:46] Unknown Speaker 4:  
-Yeah,
-
 [03:14:46] Caller 56:  
-I'm not saying that they did do something wrong. I'm not saying that they didn't do something.
+Yeah, I'm not saying that they did do something wrong. I'm not saying that they didn't do something.
 
 [03:14:53] Art Bell:  
 No, I'm just saying, would you would you feel cheated if that happened?

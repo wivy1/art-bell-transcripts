@@ -1742,10 +1742,10 @@ All right. You all call 1-800-624-7779. That's 1-800-624-7779, and this is the o
 I'm planning on it. I wouldn't miss it, Art.
 
 [01:50:51] Art Bell:  
-Well, the Far East was sure a blast, so I'm. That
+Well, the Far East was sure a blast, so I'm...
 
 [01:50:53] Paul Niskanen:  
-was fun.
+That was fun.
 
 [01:50:54] Art Bell:  
 I'm really looking forward to this one.
@@ -2372,10 +2372,10 @@ That's fine. Say it.
 What the people are going to witness is the plague the detrimental plague that takes place? Happens in Southern New York. It comes from Manhattan Island. It will appear as a radiation cloud that is caused by HAARP itself.
 
 [02:22:48] Art Bell:  
-Can you give us any sort of dates when you feel this will occur? I mean, that is important after all timing. It
+Can you give us any sort of dates when you feel this will occur? I mean, that is important after all, timing.
 
 [02:22:54] Caller 19:  
-Will happen just before the Great Storm on the East Coast.
+It will happen just before the Great Storm on the East Coast.
 
 [02:22:59] Art Bell:  
 Holy mackerel!
@@ -2384,10 +2384,10 @@ Holy mackerel!
 The Great Storm.
 
 [02:23:02] Art Bell:  
-So in
+So in other words...
 
 [02:23:02] Caller 19:  
-Other words, it will have to sign itself of an earthquake that follows a line from Central United States coming up to Michigan, right straight to Manhattan.
+It will have the sign itself of an earthquake that follows a line from Central United States coming up to Michigan, right straight to Manhattan.
 
 [02:23:13] Art Bell:  
 To Manhattan?
@@ -2396,10 +2396,10 @@ To Manhattan?
 Yes, the Great Storm comes after because of the radiation cloud.
 
 [02:23:17] Art Bell:  
-Well, that's awful because there are the radiation cloud? It
+Well, that's awful because there are... The radiation cloud?
 
 [02:23:19] Caller 19:  
-Is a. This is the bringing of a plague.
+It is a... This is the bringing of a plague.
 
 [02:23:22] Art Bell:  
 Plague?
@@ -2525,7 +2525,7 @@ And she didn't look a day older the last time I saw her.
 I wonder what number of husband you were.
 
 [02:25:57] Caller 20:  
-I have no idea. I think I was. He told me number two, but I kind of doubt that.
+I have no idea. I think I was... She told me number two, but I kind of doubt that.
 
 [02:26:04] Art Bell:  
 She may.
@@ -2540,10 +2540,16 @@ May.
 There may have been a couple of zeros after that. Right.
 
 [02:26:08] Caller 20:  
-And I know you have an eye for a pretty woman. She is the most gorgeous woman I've ever met.
+And I know you have an eye for a pretty woman.
 
-[02:26:16] Art Bell:  
-Really? That's a hell of a story. Now, do you think that was your daughter?
+[02:26:12] Art Bell:  
+I do.
+
+[02:26:12] Caller 20:  
+She is the most gorgeous woman I've ever met.
+
+[02:26:14] Art Bell:  
+Gorgeous. Really? That's a hell of a story. Now, do you think that was your daughter?
 
 [02:26:21] Caller 20:  
 No, she was not not not
@@ -3650,19 +3656,16 @@ Yes, it's very apparent to me, and I feel that I've been put here for some reaso
 Do you have a first name you would like to give us?
 
 [03:04:31] Caller 32 (Gabriella):  
-Oh, my first name is Gabriella.
+Yeah. Oh, my first name is Gabriella.
 
 [03:04:33] Art Bell:  
 Figures.
 
-[03:04:34] Caller 32 (Gabriella):  
-Kind of
+[03:04:36] Art Bell:  
+Kind of a...
 
-[03:04:35] Art Bell:  
-A
-
-[03:04:35] Caller 32 (Gabriella):  
-Figure.
+[03:04:36] Caller 32 (Gabriella):  
+Does it figure?
 
 [03:04:36] Art Bell:  
 Kind of a-I don't know-sort of a mystical name.

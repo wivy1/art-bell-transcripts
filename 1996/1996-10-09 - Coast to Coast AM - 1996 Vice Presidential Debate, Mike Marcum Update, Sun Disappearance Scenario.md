@@ -91,10 +91,16 @@ I thought I made it. I thought I made it abundantly clear that—
 No, you were disappointed in them, but you never really said.
 
 [00:23:29] Art Bell:  
-Sir, sir, sir. I said specifically. I said, when it gets to the point where a party, a political party, abandons its core ideology, which is what the Republicans did when they voted that way. Then it's all over, and there is no difference between the parties, in my estimation, whatsoever. Now, how how much more how much more clear could that
+Sir, sir, sir. I said specifically. I said, when it gets to the point where a party, a political party, abandons its core ideology, which is what the Republicans did when they voted that way. Then it's all over, and there is no difference between the parties, in my estimation, whatsoever. Now, how, how much...
+
+[00:23:52] Caller 2 (Jake):  
+Okay, now...
+
+[00:23:52] Art Bell:  
+more, how much more clear could that be?
 
 [00:23:54] Caller 2 (Jake):  
-Be? Now let's go into the dialogue. Just now, offhandedly, you said something about Al Gore and in quotes, practically the environmentalist. What should it have been, Dan Quayle, the environmentalist?
+All right, now let's go into the dialogue. Just now, offhandedly, you said something about Al Gore and in quotes, practically the environmentalist. What should it have been, Dan Quayle, the environmentalist?
 
 [00:24:10] Art Bell:  
 No, I simply noted a fact. Al Gore considers himself an environmentalist, a technocrat.
@@ -282,10 +288,10 @@ Yes.
 Well, I'll tell you what. I'm in the medical field, and I'm thinking, okay, the possibilities of them taking, harvesting an organ
 
 [00:38:38] Art Bell:  
-From
+Mm-hmm.
 
 [00:38:38] Caller 5:  
-A person.
+from a person.
 
 [00:38:39] Art Bell:  
 Yes.
@@ -620,25 +626,25 @@ Yes, I do.
 Let me go off, and then you take them for another. Look, you want to—
 
 [01:04:56] Art Bell:  
-You want to come after me, brother? Come after me. Don't come on here and give me kissy face when you're on here, and then go on some other talk show on another radio station.
+You want to come after me, brother? Come after me. Don't come on here and give me kissy face when you're on here, and then go on some other talk show on another radio station
 
 [01:05:04] Caller 10 (Radio Free America):  
-I don't somewhere kiss
+I don't kiss...
 
 [01:05:05] Art Bell:  
-Your
+somewhere.
 
 [01:05:05] Caller 10 (Radio Free America):  
-Face
+Kiss your face
 
 [01:05:06] Art Bell:  
-Or
+And...
 
 [01:05:07] Caller 10 (Radio Free America):  
-Something else. Well, yes you
+or anything else.
 
-[01:05:08] Art Bell:  
-Do.
+[01:05:07] Art Bell:  
+Well, yes, you do. Yes, you do.
 
 [01:05:09] Caller 10 (Radio Free America):  
 No, I don't.
@@ -2722,16 +2728,22 @@ Oh, By the way, I didn't really call about this, but have you heard about the ne
 Look, yeah, I know about it. They're talking about RF levels for safety and that kind of thing.
 
 [02:50:31] Caller 40 (Dwight):  
-And we got heart going on up there, and they're worried about us.
+And we got HAARP going on up there, and they're worried about us?
 
 [02:50:33] Art Bell:  
-Yeah, really. I mean, look, I really don't think it's going to result in that. I know what the proposed rulemaking is, but
+Yeah, really. I mean, look, I really don't think it's going to result in that. I know what
+
+[02:50:39] Caller 40 (Dwight):  
+Yeah.
+
+[02:50:39] Art Bell:  
+the proposed rulemaking is, but...
 
 [02:50:41] Caller 40 (Dwight):  
-I
+Yeah.
 
 [02:50:42] Art Bell:  
-Got my SB-220 here, and that sucker's running fifty watt limit or not.
+I got my SB-220 here, and that sucker's running fifty watt limit or not.
 
 [02:50:46] Caller 40 (Dwight):  
 Oh yeah, me too. Anyway, what I called about a couple of days ago, there was a couple of things on Paul Harvey that called my attention. He mentioned Courtney Brown.

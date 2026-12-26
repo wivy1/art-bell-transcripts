@@ -239,16 +239,10 @@ I actually this is the part. We actually had a lot of fun. Lyn, particularly whe
 How many of you were there in totality?
 
 [00:34:29] Paul H. Smith:  
-Well, Paul here. Just like any unit or any organization that's in flux with people moving in and out at any one time, the answer would be different. I think the most number of viewers we had in the organization at any one time was about seven. Then, of course, with support personnel, you know, you had the operations officer, the branch chief, secretarial, and you know, a couple of monitors, analysts types. You know, so maybe roughly ten to a dozen would probably
+Well, Paul here. Just like any unit or any organization that's in flux with people moving in and out at any one time, the answer would be different. I think the most number of viewers we had in the organization at any one time was about seven. Then, of course, with support personnel, you know, you had the operations officer, the branch chief, secretarial, and you know, a couple of monitors, analysts types. You know, so maybe roughly ten to a dozen would probably be at the largest size it was.
 
-[00:35:04] Art Bell:  
-At the largest size
-
-[00:35:04] Paul H. Smith:  
-It
-
-[00:35:04] Art Bell:  
-Was. All right. Even given what you said about the politics of remote viewing, and you know, religious paradigms and all the rest of it being challenged in the nature of the military people, Fact is, if you guys really were able to do what you say you were able to do, you would be such a national asset that it's almost impossible for me to believe that the government would just say, "Okay, that's it. We quit. We're not going to do it anymore. We don't care what what Muammar Gaddafi is doing, or at least care to find out this way what he's doing, or any other bad hot spot in the world. We give up. Goodbye." It's hard to believe. I mean, it's just not like our government. They're hard bitten or pragmatic, but you all should know that.
+[00:35:07] Art Bell:  
+All right. Even given what you said about the politics of remote viewing, and you know, religious paradigms and all the rest of it being challenged in the nature of the military people, Fact is, if you guys really were able to do what you say you were able to do, you would be such a national asset that it's almost impossible for me to believe that the government would just say, "Okay, that's it. We quit. We're not going to do it anymore. We don't care what what Muammar Gaddafi is doing, or at least care to find out this way what he's doing, or any other bad hot spot in the world. We give up. Goodbye." It's hard to believe. I mean, it's just not like our government. They're hard bitten or pragmatic, but you all should know that.
 
 [00:35:50] Joseph McMoneagle:  
 This is Joe. I'd like to respond to that directly. It that's true. That's one that's one perception that that one might have about the government. however, a lot of the politics involved the managerial responsibilities for these for this program, and as the media has you know blatantly shown since the November '95 exposure of the project, the giggle factor goes up when someone starts talking about psychics.
@@ -941,16 +935,7 @@ Yes, I think it might not be the first time it's happened.
 All right. Look, we talked a little while ago about remote influencing. To the average person, that's really frightening. The ability to influence another's thoughts or actions at a distance. So, an obvious follow-up question to that is: Would there be a defense against an attempt to remotely influence?
 
 [01:47:25] Joseph McMoneagle:  
-This
-
-[01:47:25] Art Bell:  
-Is
-
-[01:47:25] Joseph McMoneagle:  
-Joe. Let
-
-[01:47:26] Art Bell:  
-Me.
+This is Joe. Let me...
 
 [01:47:26] Joseph McMoneagle:  
 I had responded to that earlier, and there's an additional comment I can make in that regard. While there is evidence that there probably is a capacity for some form of remote influencing, the problem has been that because of ethical and human use reasons, whenever those experiments are done, you have to inform the person, the target individual, that they're participating in a remote influencing experiment, and as long as those particular rules are in existence, it would be tantamount to impossible to know whether or not remote influencing is actually taking place as a result of unknown targeting, or whether or not, by virtue of the fact, the person knows they're involved in that kind of experiment, they're actually willing, willingly opening themselves to being targeted. So it's an issue that probably won't be answered until someone has come about with an approved protocol that can target individuals without them knowing or unwitting targeting.
@@ -989,10 +974,10 @@ In the
 Oh, let me ask you something. Do you know of any country in the world that doesn't have a open source literature office? I mean, San Marino has has a little guy that sits in the building. You know.
 
 [01:55:28] Paul H. Smith:  
-Right. And and your and and the point I made was once you've said it, you don't know who's going to hear it. But intent is part of the the definition of treason. If you intend to release information to a known enemy, that's treason. If you're just spewing it out, maybe that's stupidity or maybe that's lack of care or something else, but it's not treason. All
+Right. And and your and and the point I made was once you've said it, you don't know who's going to hear it. But intent is part of the the definition of treason. If you intend to release information to a known enemy, that's treason. If you're just spewing it out, maybe that's stupidity or maybe that's lack of care or something else, but it's not treason.
 
 [01:55:50] Art Bell:  
-Right. And to be clear, none of you used the word treason. Treason was the word used in the facts. Perhaps a reasonable interpretation or not reasonable of of the allegation of release of classified materials. So we'll leave that there. On with this now, Art. Please ask Paul Smith if he's ever RV'd to find out where the 116 lost pages went. For your information, it's a Mormon thing. Yeah, that's from Ron in Birmingham, Alabama.
+All right. And to be clear, none of you used the word treason. Treason was the word used in the fax. Perhaps a reasonable interpretation or not reasonable of of the allegation of release of classified materials. So we'll leave that there. On with this now, Art. Please ask Paul Smith if he's ever RV'd to find out where the 116 lost pages went. For your information, it's a Mormon thing. Yeah, that's from Ron in Birmingham, Alabama.
 
 [01:56:24] Paul H. Smith:  
 And as a matter of fact, no, I haven't. Part of the problem with remote viewing is you can't task yourself. If you do, then you're already asking for trouble. Ah. You know, you you know what the target is, and you already have preconceived ideas about the target. If you say, Oh, I'm going to go remote view X, then you're very likely to find that X what you expected to find, whether or not it's really there. Even if I were interested in, you know, going into these historical things and looking at all the past historical events dealing with, you know, my religion or any other religion. If I were to task myself, the information wouldn't be valid.
@@ -1901,13 +1886,7 @@ Back now to Lyn Buchanan. It is your hour with him. Whatever questions you might
 The answer is yes. However, let me say that that type of work is sometimes achieved much more easily by some other disciplines.
 
 [02:57:11] Lyn Buchanan:  
-I've
-
-[02:57:12] Art Bell:  
-Heard it
-
-[02:57:12] Lyn Buchanan:  
-Said that remote viewing.
+I've heard it said that remote viewing...
 
 [02:57:16] Art Bell:  
 You're not talking about bar hopping, right?

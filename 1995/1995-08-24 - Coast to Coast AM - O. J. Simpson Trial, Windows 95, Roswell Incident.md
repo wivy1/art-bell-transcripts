@@ -1127,10 +1127,10 @@ Oh, I don't disagree. I mean, look, I think it was 19%, wasn't it? That's a damn
 Right, and even on Meet the Press, one of the guys said that you know most of the people that voted for Buchanan were Iowans, so you know he held his own.
 
 [01:37:24] Art Bell:  
-Look, let me tell you, I could still get behind Pat Buchanan. He's the only one that I'm even flirting with getting behind, and the rest of them right now. I
+Look, let me tell you, I could still get behind Pat Buchanan. He's the only one that I'm even flirting with getting behind, and the rest of them right now, eh.
 
 [01:37:36] Caller 15 (Radio Free Oklahoma):  
-Know you. Yeah, no. But I wanted to kind of bring up Gingrich because I know that you know you're thinking about voting for him too. But you remember when you know I was calling it Benedict Gingrich for the crime bill, right?
+I know you're... Yeah, I know. But I wanted to kind of bring up Gingrich because I know that you know you're thinking about voting for him too. But you remember when you know I was calling it Benedict Gingrich for the crime bill, right?
 
 [01:37:45] Art Bell:  
 I remember you.
@@ -1267,13 +1267,13 @@ Let's look at what the Republicans have done. All they do is they are against st
 No, no, no, no, no, no, no. They're just against your concept of those things.
 
 [01:44:55] Caller 17 (Charlie):  
-No, no,
+No, no, what they are...
 
 [01:44:56] Art Bell:  
-We're
+You're confused.
 
-[01:44:56] Caller 17 (Charlie):  
-Confused. And well, I think Ronald Reagan put it best. He said that the government. What is what? Did what was that line? Government that governs least, and that's what they basically think. They don't want the government to do anything, and if the government doesn't do anything, they don't have any ideas.
+[01:44:57] Caller 17 (Charlie):  
+And well, I think Ronald Reagan put it best. He said that the government. What is what? Did what was that line? Government that governs least, and that's what they basically think. They don't want the government to do anything, and if the government doesn't do anything, they don't have any ideas.
 
 [01:45:13] Art Bell:  
 In many cases, that is exactly right. Government that governs least governs best.
@@ -2654,11 +2654,11 @@ Exactly.
 [02:46:58] Art Bell:  
 Yeah.
 
-[02:46:59] Unknown Speaker 5:  
-All
+[02:46:59] Caller 37:  
+All right. Thanks, Art.
 
 [02:47:00] Art Bell:  
-Right. Thanks, Bert. All right. Right. It doesn't take a rocket scientist to figure that out. They are bereft of ideas. New. When I say ideas, I mean new ideas. America and anybody can see it. We've got to change. The direction we're going in is not good. We must change. I think people on both sides of the aisle know that we must change. Well, in what way? Do you want to get deeper in debt? No, I don't think so. That threatens our very existence now. Well, what got us into debt? Well, the policies that we've had for a long time-liberal policies. So, what are you going to do? Expand those ideas and the government and the money we spend? Well, that's going to take us down a sure road, huh? So, the only people with viable, real ideas, serious ideas, right now, are the Republicans. But remember, Bill Clinton is really good at taking somebody's idea and calling it his own. East of the Rockies, you're on the air.
+All right. Right. It doesn't take a rocket scientist to figure that out. They are bereft of ideas. New. When I say ideas, I mean new ideas. America and anybody can see it. We've got to change. The direction we're going in is not good. We must change. I think people on both sides of the aisle know that we must change. Well, in what way? Do you want to get deeper in debt? No, I don't think so. That threatens our very existence now. Well, what got us into debt? Well, the policies that we've had for a long time-liberal policies. So, what are you going to do? Expand those ideas and the government and the money we spend? Well, that's going to take us down a sure road, huh? So, the only people with viable, real ideas, serious ideas, right now, are the Republicans. But remember, Bill Clinton is really good at taking somebody's idea and calling it his own. East of the Rockies, you're on the air.
 
 [02:48:11] Caller 38 (Sue):  
 Hi, Art.

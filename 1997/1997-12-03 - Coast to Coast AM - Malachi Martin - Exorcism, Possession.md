@@ -709,16 +709,22 @@ Yeah, obsessed in that good sense. Yeah, not even the Calvin Klein kind. Obsessi
 Yes, I could use a joke, huh?
 
 [00:45:16] Malachi Martin:  
-Yes. But I know it's a question of destiny. They factor your destiny before you were born, before you were conceived, before your parents were married, was such that you would achieve this eminence, and apparently it fits into God's plan. Oh, I hope. And I'm not saying that to bother you up, and not bothering you up at all. I'm loading on your shoulders, broader though they may be, a responsibility that ain't easy because he will look you straight in the eye, Art. One day, when you pass over, and say, "Now tell me, Art, how did you really do?"
+Yes. But I know it's a question of destiny. They factor your destiny before you were born, before you were conceived, before your parents were married, was such that you would achieve this eminence, and apparently it fits into God's plan.
+
+[00:45:34] Art Bell:  
+Oh, I hope so.
+
+[00:45:35] Malachi Martin:  
+And I'm not saying that to butter you up, and not buttering you up at all. I'm loading on your shoulders, broader though they may be, a responsibility that ain't easy because he will look you straight in the eye, Art. One day, when you pass over, and say, "Now tell me, Art, how did you really do?"
 
 [00:45:54] Art Bell:  
 I worried all the way.
 
 [00:45:56] Malachi Martin:  
-What
+What do you...
 
 [00:45:56] Art Bell:  
-You? I worried all the way. You know, you discussed the responsibility. I worry all the time about the responsibility. As a matter of fact, I don't think that somebody in my position should have as much influence as I can have. I it worries me all the time.
+I worried all the way. You know, you discussed the responsibility. I worry all the time about the responsibility. As a matter of fact, I don't think that somebody in my position should have as much influence as I can have. I it worries me all the time.
 
 [00:46:11] Malachi Martin:  
 I know. Well, I'm sure all the other eminent men in various fields say the same thing. And I, without breaking confidences, and you speak about me as having worked with two popes, and I did. I've worked with very eminent men, and behind the scenes, the best of them used to shed tears over their weaknesses, really, and over their fears. Yeah, and then straighten the hump in their shoulders as they say and march ahead.

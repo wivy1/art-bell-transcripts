@@ -205,13 +205,19 @@ Hey, Art. A couple of quick points. Were you aware that in all of American presi
 No, I wasn't aware of that, but I'm not surprised by that.
 
 [00:33:33] Caller 3:  
-And on this, including third parties into the debates, I understand the dilemma on this, but the other side of it is, do we want our system to turn into an Italy where three people get in a phone booth, form a party, and have a candidate.
+And on this, including third parties into the debates, I understand the dilemma on this, but the other side of it is, do we want our system to turn into an Italy
+
+[00:33:45] Art Bell:  
+Well...
+
+[00:33:45] Caller 3:  
+where three people get in a phone booth, form a party, and have a candidate?
 
 [00:33:49] Art Bell:  
-You
+Mm.
 
 [00:33:49] Caller 3:  
-Know, and it's a mess.
+You know, and it's a mess.
 
 [00:33:51] Art Bell:  
 I know they've got about fifty parties in Italy, actually.
@@ -1849,13 +1855,13 @@ Suppose your mother and father hadn't been there.
 I think they would have let him in.
 
 [02:30:32] Art Bell:  
-You think they would have? I
+You think they would have?
 
 [02:30:33] Caller 26:  
-Think they
+I think they would have.
 
 [02:30:33] Art Bell:  
-Would have. Based on what?
+Based on what?
 
 [02:30:36] Caller 26:  
 Based on his attitude, the way he presented himself, and just also there was other family members there that knew the situation. They were, you know, it's just not my mother and father. My brother and sister were there also. But as far as any rights denied me or him as a couple when we were living together, I didn't see anything. Now, it did cost money. We did have to go through lawyers. Actually, when we split up, we had a dissolutionment of partnership, which is a legal term, basically means divorce.
