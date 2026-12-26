@@ -98,16 +98,16 @@ And so we're all glad to hear. We're trying to track this. Not that it is your f
 Actually, actually, this does fit in, and I'll show you how we can do this. We can all do a remote viewing last Friday night and see what happened. The I don't know what's going on with that either, because you told me that earlier this evening. I hadn't heard of it, but then again, I'm not a news hound. But maybe maybe you could do a new book and call it The Art of Expose.
 
 [00:11:25] Art Bell:  
-Yeah, no kidding. I
+Yeah, no kidding.
 
 [00:11:26] Bruce Goldberg:  
-Know what's going on. But I would like to make a couple of comments about remote viewing, about your previous guest Jim. He's quite correct, by the way. Remote viewing, which has really replaced the term of astral projection that was used in the '70s, and what it reality well, what it really means is a more scientific way of doing an out of body experience under laboratory controlled circumstances.
+I know what's going on. But I would like to make a couple of comments about remote viewing, about your previous guest Jim. He's quite correct, by the way. Remote viewing, which has really replaced the term of astral projection that was used in the '70s, and what it reality well, what it really means is a more scientific way of doing an out of body experience under laboratory controlled circumstances.
 
 [00:11:45] Art Bell:  
-And
+Mm.
 
 [00:11:46] Bruce Goldberg:  
-Yes, I'm familiar with the research, the work of Russell Targ, SRI, what used to be SRI anyway, with Keith Harary and a few others. Yes, you do do a form of time travel. Yes, you can go backwards and forwards in time because what you're doing is an out of body experience, and I think your listeners are more familiar with the concept of near-death experiences, which is a form of an out-of-body experience. The difference with this, of course, is remote viewing. You don't have to be near clinical death to have it happen. But in near-death experience work, the work of Ray Moody as well as more so Kenneth Ring from the University of Connecticut shows that people do have precognitive experiences, which have been very documented as a result of these near-death experience or out-of-body experiences.
+And yes, I'm familiar with the research, the work of Russell Targ, SRI, what used to be SRI anyway, with Keith Harary and a few others. Yes, you do do a form of time travel. Yes, you can go backwards and forwards in time because what you're doing is an out of body experience, and I think your listeners are more familiar with the concept of near-death experiences, which is a form of an out-of-body experience. The difference with this, of course, is remote viewing. You don't have to be near clinical death to have it happen. But in near-death experience work, the work of Ray Moody as well as more so Kenneth Ring from the University of Connecticut shows that people do have precognitive experiences, which have been very documented as a result of these near-death experience or out-of-body experiences.
 
 [00:12:25] Art Bell:  
 All right. So in other words, from your point of view, this validates your work. It's a different approach, but the same the same general thing.
@@ -535,25 +535,25 @@ Well, actually, it is because you know most scientific discoveries, if you look 
 All right. Well, I have done Now let me tell you what I've done, doctor. It's very interesting. I'm an electronic nut. I've enjoyed electronics all my life. Became a ham at 12 years old, and I have been fixing electronic gadgets all my life. And I'm a madman when it comes to it. In other words, I either fix it or break it beyond any possibility of repair. Okay. And I'm that kind of madman. I keep going at it until I get it. That's impossible. Or that's right. That's right. And many times I've worked on something and worked on worked on it. Spent the whole day on it. I'm pounding on walls, hitting my head on the wall, and going nuts. And I finally give up and I say, " Damn it, that's it," and go to bed. And the next morning, this has happened many times. I wake up and I know what it is. I know exactly what was wrong, and I go straight to it and fix it.
 
 [01:01:30] Bruce Goldberg:  
-What Thomas Edison did. There's an old story about Thomas Edison that's been corroborated many times. What he did was he knew right before falling asleep he had his greatest insights, but of course he could fall asleep and not remember them. So what he would do, he would lie on his couch in his house in New York somewhere, and he would have these metal balls like beauty on the bounty gear in his hand, and he would have a metal plate placed right just just under where his hands were. When he was just about to fall asleep, he dropped the metal balls into the pan, wake himself up, take that brilliant idea and invent the light bulb. That's a true story. He did that too. Motion picture camera and projector. He did it with light bulb. He did it with dozens, dozens of other inventions. So right before going to sleep, into your dreamland level, so to speak, you have your most profound intuitiveness, your most profound scientific predictors, this really progress? What you
-
-[01:02:16] Unknown Speaker 1:  
-Doing?
+What Thomas Edison did. There's an old story about Thomas Edison that's been corroborated many times. What he did was he knew right before falling asleep he had his greatest insights, but of course he could fall asleep and not remember them. So what he would do, he would lie on his couch in his house in New York somewhere, and he would have these metal balls like beauty on the bounty gear in his hand, and he would have a metal plate placed right just just under where his hands were. When he was just about to fall asleep, he dropped the metal balls into the pan, wake himself up, take that brilliant idea and invent the light bulb. That's a true story. He did that too. Motion picture camera and projector. He did it with light bulb. He did it with dozens, dozens of other inventions. So right before going to sleep, into your dreamland level, so to speak, you have your most profound intuitiveness, your most profound scientific predictors, this really progress? What you're doing is actually-
 
 [01:02:17] Art Bell:  
-If he had known Dr. Goldberg, then could you have put him in an alpha state during wakefulness, and maybe today we'd have a better light bulb. And
+Well, if he had known Dr. Goldberg, then could you have put him in an alpha state during wakefulness, and maybe today we'd have a better light bulb. And
 
 [01:02:26] Bruce Goldberg:  
 We have the exact the exact rate to kill JFK.
 
 [01:02:31] Art Bell:  
-All right, Dr. Goldberg, stay right where you are. Nine one. The faxes are just pouring in on this earthquake business. Yes, I know, folks. We all heard it from various sources, and it is odd. Here's here's just I'll give you a sample. Art regarding the mystery earthquake the other night. I too was very curious. I too heard the report of a magnitude eight point five. So got into the internet to the usual Art Bell listener websites, and gave me, and here is the following from USGS, and he, and it is not recorded here. And he goes on. Either there is a strange cover-up going on, can't figure out why, or possibly Reuters and everyone relying on them, like ABC, made a typo of the magnitude, and/or are trying to ignore it, and hoping nobody notices. So yet we don't know whether it was misreported, or reported accurately, and is simply being shut up right now. We have no idea, and this is not normally the case with earthquakes. So who knows? Back to Dr. Goldberg. Are you there, Doctor? I'm here. All right, not in
+All right, Dr. Goldberg, stay right where you are. Nine one. The faxes are just pouring in on this earthquake business. Yes, I know, folks. We all heard it from various sources, and it is odd. Here's here's just I'll give you a sample. Art regarding the mystery earthquake the other night. I too was very curious. I too heard the report of a magnitude eight point five. So got into the internet to the usual Art Bell listener websites, and gave me, and here is the following from USGS, and he, and it is not recorded here. And he goes on. Either there is a strange cover-up going on, can't figure out why, or possibly Reuters and everyone relying on them, like ABC, made a typo of the magnitude, and/or are trying to ignore it, and hoping nobody notices. So yet we don't know whether it was misreported, or reported accurately, and is simply being shut up right now. We have no idea, and this is not normally the case with earthquakes. So who knows? Back to Dr. Goldberg. Are you there, Doctor?
 
-[01:03:36] Unknown Speaker 2:  
-The
+[01:03:35] Bruce Goldberg:  
+I'm here.
+
+[01:03:36] Art Bell:  
+All right.
 
 [01:03:36] Bruce Goldberg:  
-Sakhalin Island. I have made it. I'm here.
+Not in the Sakhalin Island. I have made it. I'm here.
 
 [01:03:39] Art Bell:  
 All right, they're lined up like crazy to talk to you. So let us do it. East of the Rockies, you're on the air with Doctor Bruce Goldberg. Hi.
@@ -576,13 +576,22 @@ Okay. Have you supposed to see any earthquakes in like the Tennessee area?
 [01:03:57] Bruce Goldberg:  
 You understand, I don't see earthquakes. My patients report me the materials. I don't have from my materials and from my progressions with patients. Tennessee has never come up with earthquakes at all.
 
-[01:04:08] Unknown Speaker 3:  
+[01:04:08] Caller 2 (David):  
 Okay.
 
 [01:04:09] Bruce Goldberg:  
-East Coast actually was East Coast. The only things that I have heard have been interestingly New York, and that's not going to be for 55 years. You're okay.
+East Coast actually was East Coast. The only things that I have heard have been interestingly New York, and that's not going to be for 55 years.
 
-[01:04:18] Unknown Speaker 4:  
+[01:04:16] Art Bell:  
+Boy.
+
+[01:04:16] Caller 2 (David):  
+Uh-huh.
+
+[01:04:17] Bruce Goldberg:  
+But you're okay.
+
+[01:04:18] Caller 2 (David):  
 Okay.
 
 [01:04:18] Art Bell:  
@@ -681,38 +690,41 @@ The superconscious mind tape.
 [01:08:38] Caller 4 (Diane):  
 Yes.
 
-[01:08:39] Art Bell:  
-Maybe
-
 [01:08:39] Bruce Goldberg:  
-That
+Remember that one, yes.
+
+[01:08:39] Caller 4 (Diane):  
+Yes.
 
 [01:08:39] Art Bell:  
-One. Yes. All right. All right. Thank you very much. We appreciate your call. And East of the Rockies, you're on the air with Doctor Goldberg. Hello.
+All right. All right. Thank you very much.
+
+[01:08:41] Bruce Goldberg:  
+Thank you, Diane.
+
+[01:08:41] Art Bell:  
+We appreciate your call. And East of the Rockies, you're on the air with Doctor Goldberg. Hello.
 
 [01:08:45] Caller 5:  
-Hi, Art. Was that Dianne Feinstein?
+Hi, Art.
+
+[01:08:46] Art Bell:  
+Hello.
+
+[01:08:46] Caller 5:  
+Was that Dianne Feinstein?
 
 [01:08:48] Bruce Goldberg:  
-No,
+No, no, no, no.
 
 [01:08:50] Caller 5:  
-No, no,
+Oh, who is that?
 
 [01:08:50] Bruce Goldberg:  
-No. Who is that? It's
-
-[01:08:51] Caller 5:  
-A
-
-[01:08:51] Bruce Goldberg:  
-Different.
-
-[01:08:51] Caller 5:  
-I can't get all that.
+It's a different- I can't give you her last name. She's a former patient.
 
 [01:08:52] Caller 5:  
-Is that that prophetic, Diana?
+Is that that prophetic Diana?
 
 [01:08:53] Art Bell:  
 Well, no, we protect the last names of... What can we do for you?
@@ -780,13 +792,10 @@ Well, Bonnie, I appreciate your response, but again, everybody's entitled to the
 Yeah, but you're taking the voice of some patients.
 
 [01:10:15] Bruce Goldberg:  
-I'm taking the voice. I'm taking the corroboration of thousands of patients.
+I'm taking the voice. I'm taking the corroboration of thousands of patients since 1977.
 
-[01:10:17] Unknown Speaker 5:  
-Man
-
-[01:10:18] Caller 6 (Bonnie):  
-Was born again.
+[01:10:17] Caller 6 (Bonnie):  
+Man was born again.
 
 [01:10:19] Bruce Goldberg:  
 We'll find out. Just, just be patient. I'm a very patient man. I waited. Well, I started doing this in 1977. That was 23 years before the year 2000. So I can wait another 5 years.
@@ -851,11 +860,11 @@ This is a physical science. Quantum physics is a proven hard science. Yes, just 
 [01:13:44] Art Bell:  
 Yes, but I was relating the possibility false memory syndrome into it or the injection. We're going to have to hold this until we get back. It's very interesting path to follow, as a matter of fact. Doctor Bruce Goldberg is my guest, and I presume most of you, except the ladies, call attention. You don't like him. We'll be back in a moment with Dreamland. I'm Art Bell. Stay right there.
 
-[01:14:05] Unknown Speaker 6:  
-Radio that
+[01:14:08] Unknown Speaker 1:  
+Radio that makes a difference. Talk radio.
 
-[01:14:09] Ross Mitchell (recording):  
-Makes a difference. Talk radio. Call Art Bell, toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
+[01:14:23] Ross Mitchell (recording):  
+Call Art Bell, toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [01:14:45] Art Bell:  
 The one is the very same. Back to Dr. Goldberg in just a moment. Again, there's a very, very, very narrow window-a special opportunity for you to get a an autographed copy of my book. They made me do a thousand of them, and Between now and December fourth, you can get one. Make a good Christmas present for you or somebody else, I suppose. If you would like a an autographed copy of my book, The Art of Talk, behind the scenes for 11 years of this talk program and a whole lot more, you've got a call right now. Supplies will be exhausted shortly. I'm sure I'll be coming on before December fourth and telling you that it's all over. And so that's a caveat. If they're sold out, they're sold out. But they will be able to tell you when you call whether or not you can get one. The number is 1-800-864-7991. We can ask Dr. Goldberg about this. There are several ways this currency change definitely can affect your savings, your investments, and all the rest of it. So pick up the phone and get the free information they offer. The number is use my name. The number is 1-800-877-9799. No obligation, no cost, just free information. 1-800-877-9799. Back now to Doctor Goldberg, Doctor. Yes. we we kind of left off at the top of the hour, in the middle of this. In other words, I was asking, and so in a way was the caller, whether or not as a clinician, you in effect at times consciously or even unconsciously, and I'm sure you've mull this over. lead a patient?
@@ -1061,13 +1070,16 @@ Well, I was referring to was on July fifteenth of ninety four. He was on Encount
 Okay, two things. What does Armageddon mean?
 
 [01:32:13] Bruce Goldberg:  
-Well, I'm just referring to the biblical reference of the world ending and whatever the of course I'm not trying to get to the theological aspect of the Antichrist. I'm not going into all that. I'm just talking about the major calamities of the geophysical disasters, the earthquakes, the tornadoes, the floods, the major major geophysical disasters that will significantly impair civilization as we
+Well, I'm just referring to the biblical reference of the world ending and whatever the of course I'm not trying to get to the theological aspect of the Antichrist. I'm not going into all that. I'm just talking about the major calamities of the geophysical disasters, the earthquakes, the tornadoes, the floods, the major major geophysical disasters that will significantly impair civilization as we know it.
 
 [01:32:35] Art Bell:  
-Know it. Well, on the other hand, though biblically, Doctor, it does describe such events prior to the return of right. Of
+Well, on the other hand, though biblically, Doctor, it does describe such events prior to the return of-
+
+[01:32:42] Caller 8:  
+It does.
 
 [01:32:43] Bruce Goldberg:  
-Course, it does. But but the point is that even even even Nostradamus, when he talks about his form of an Armageddon, even he talks about how going into the year twenty one something after a major nuclear war, which of course didn't happen because it was supposed to begin in 1988 according to Nostradamus in May, that it was a very positive, beautiful world, and the 21st century was beautiful, et cetera. Even he said that, which the Bible does too. After the Armageddon, so to speak. What that means is reversed. People don't get that. All they get this is this is the calls I get. You have to be from my perspective. The calls I get are people who are shaking on the phone. Their voices are hoarse. I'm saying. They're sitting there looking for their Prozac, you know, and they're saying, " Doctor, my life is over. What am I going to do? I don't know if I can see you. You may be the last person on the earth. I say this to. I mean, when I hear that, I see myself. I've got a responsibility here.
+Right. Of course it does. But but the point is that even even even Nostradamus, when he talks about his form of an Armageddon, even he talks about how going into the year twenty one something after a major nuclear war, which of course didn't happen because it was supposed to begin in 1988 according to Nostradamus in May, that it was a very positive, beautiful world, and the 21st century was beautiful, et cetera. Even he said that, which the Bible does too. After the Armageddon, so to speak. What that means is reversed. People don't get that. All they get this is this is the calls I get. You have to be from my perspective. The calls I get are people who are shaking on the phone. Their voices are hoarse. I'm saying. They're sitting there looking for their Prozac, you know, and they're saying, " Doctor, my life is over. What am I going to do? I don't know if I can see you. You may be the last person on the earth. I say this to. I mean, when I hear that, I see myself. I've got a responsibility here.
 
 [01:33:29] Art Bell:  
 All right.
@@ -1087,11 +1099,11 @@ Have you heard anything about the recent chamber that they discovered underneath
 [01:33:37] Art Bell:  
 I've heard a great deal about it. All right, thank you very much. Yes, I have heard, and I heard that there was a portion of the chamber that was damaged in the recent earthquake in Egypt, by the way, that one. There's no argument about the reporting on that one. Actually, the earthquake was in Israel and damaged a portion of a chamber in Egypt. That much I know. Back in a moment from an area near what's called Dreamland, Area 51. This is Dreamland.
 
-[01:34:15] Unknown Speaker 3:  
+[01:34:15] Unknown Speaker 2:  
 The coast a with our step
 
-[01:34:17] Unknown Speaker 7:  
-And our bed.
+[01:34:17] Unknown Speaker 3:  
+And Art Bell.
 
 [01:34:19] Art Bell:  
 Okay, here again I am. Boy, talk about something that is hard to put your finger on. I've got a fax here from somebody else who sent me a USGS report that is now reporting the earthquake originally reported as 8.5 as 8. Excuse me, 6.4 at a depth of 33 kilometers in the islands K U R I L Kuril, I believe, islands of the former Soviet Union. So I've had this now reported at every magnitude under the sun, literally under the sun, and they do indeed report it as 6.4. So I have no idea what to believe. Somebody called a little while ago. I'm sure you heard them and said 5.8 and thought it was a case of dyslexia. I have no idea what Booze is. You will hear the original reports on the Coast Show that is going to repeat if you get it following this program this morning. Absolutely incredible, nothing short of incredible. GMX, hard water, no problem. GMX
@@ -1221,14 +1233,17 @@ Well. Also, don't forget, social sciences as in behavioral sciences are really n
 [01:46:33] Art Bell:  
 All right, doctor. Hold on, we'll be right back to you. Doctor Bruce Goldberg is my guest.
 
-[01:46:38] Unknown Speaker 8:  
-We
-
-[01:46:38] Unknown Speaker 9:  
-Are.
+[01:46:38] Unknown Speaker 4:  
+We are-
 
 [01:46:38] Art Bell:  
-And another number for you is Doctor Goldberg's. His tapes, his information, all the rest of it. 1-800-KARMA-4-U. That's an easy number to remember, right, doctor? One eight hundred.
+And another number for you is Doctor Goldberg's. His tapes, his information, all the rest of it. 1-800-KARMA-4-U. That's an easy number to remember, right, doctor?
+
+[01:46:48] Bruce Goldberg:  
+That's right.
+
+[01:46:48] Art Bell:  
+One eight hundred.
 
 [01:46:48] Bruce Goldberg:  
 You can also write to me at 4300 Natoma, N as Nancy, A-T-O-M-A Avenue in Woodland Hills, California 91364.

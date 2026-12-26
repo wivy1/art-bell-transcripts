@@ -527,19 +527,25 @@ Basically, we have what's called in Atlanta, which is our equivalent of Detroit,
 So, in other words, that is your Detroit?
 
 [00:22:15] Caller 2 (Robert):  
-Yeah, Atlanta is basically our Detroit. Basically, I guess would be called a lot of. I'm going to be polite here. I guess a lot of y'all prefer to call blacks, right? I want to make sure that I don't fuckin' anybody. But blacks
+Yeah, Atlanta is basically our Detroit. Basically, I guess would be called a lot of. I'm going to be polite here. I guess a lot of y'all prefer to call Negroes blacks, right? I want to make sure that I don't offend anybody. But blacks moved into-
 
 [00:22:34] Art Bell:  
-Moved into in this yes dimension would be proper. Okay,
+Blacks in this time, in this, yes, dimension would be proper.
 
 [00:22:38] Caller 2 (Robert):  
-Would be blacks. Okay, blacks moved up into I guess the Iowa area, and there's a town, very large town there called New Jerusalem, which is the
+Okay, would be blacks.
+
+[00:22:39] Art Bell:  
+Yes.
+
+[00:22:39] Caller 2 (Robert):  
+Okay, blacks moved up into I guess the Iowa area, and there's a town, very large town there called New Jerusalem, which is the-
 
 [00:22:47] Art Bell:  
-New Jerusalem in
+New Jerusalem in Iowa?
 
 [00:22:48] Caller 2 (Robert):  
-Iowa, United States.
+United States.
 
 [00:22:49] Art Bell:  
 Now he asked about cars. Can you describe any automobiles?

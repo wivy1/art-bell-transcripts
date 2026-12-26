@@ -356,22 +356,40 @@ Yes.
 Oh, this is Bob from Tacoma, Washington.
 
 [00:23:14] Art Bell:  
-Hello, Bob. How are you?
+Hello, Bob.
 
 [00:23:15] Caller 5 (Bob):  
-Okay. Enjoy your show. Thank you. The guy that was on tonight was really kind of interesting in so much as you know he just didn't display any ego whatsoever. I thought that was kind of unique. But the reason I'm calling we're about the same age. Do you remember a show called You
+How are you?
+
+[00:23:16] Art Bell:  
+Okay.
+
+[00:23:16] Caller 5 (Bob):  
+Enjoy your show.
+
+[00:23:17] Art Bell:  
+Thank you.
+
+[00:23:19] Caller 5 (Bob):  
+The guy that was on tonight was really kind of interesting in so much as you know he just didn't display any ego whatsoever. I thought that was kind of unique. But the reason I'm calling we're about the same age. And do you remember a show called You Asked for It?
 
 [00:23:35] Art Bell:  
-Asked for It? Sure.
+Sure.
 
 [00:23:36] Caller 5 (Bob):  
 Do you?
 
-[00:23:38] Art Bell:  
-Of course. Do you remember seeing it in the early fifties?
+[00:23:36] Art Bell:  
+Of course.
+
+[00:23:38] Caller 5 (Bob):  
+Do you remember seeing it in the early fifties?
+
+[00:23:41] Art Bell:  
+Yes.
 
 [00:23:41] Caller 5 (Bob):  
-Yes. On that show, they had like seven flying saucers going over Mount Rainier.
+On that show, they had like seven flying saucers going over Mount Rainier.
 
 [00:23:47] Art Bell:  
 Ah, I'm not sure I remember that. I certainly remember you asked for it.

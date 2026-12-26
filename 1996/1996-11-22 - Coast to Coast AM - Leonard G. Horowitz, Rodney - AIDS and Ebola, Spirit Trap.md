@@ -23,10 +23,10 @@ Yes, I'm speaking tomorrow, actually a Monday night at the. Let's see, where am 
 I see. Well, at least it has dried up for you. It's been very wet through California in my area. It's finally beginning to dry up a little. Doctor, what in the world got you interested in viruses? The tough one, tough ones, AIDS, Ebola, level four, I think they call them.
 
 [00:02:27] Leonard G. Horowitz:  
-Yeah. Well, you remember the case of the Florida dentist who infected his patients with the AIDS virus? Of
+Yeah. Well, you remember the case of the Florida dentist who infected his patients with the AIDS virus?
 
 [00:02:33] Art Bell:  
-Course.
+Of course.
 
 [00:02:34] Leonard G. Horowitz:  
 Well, I became the chief investigator of the murder theory in that case. I at the time that was a July 27th, 1990, when the case broke. I was operating as the chief professional advisor for the largest dental and medical catalog supply company in the world, and the CEO asked me because of my background. I have a master's public health from Harvard in behavioral science. I was a dentist for 16 years. I got a degree from Tufts. I had another master's degree in health education, and my background was in media, health education, health promotion, and fear, anxiety, and so I was asked to develop patient educational literature to help allay people's fear of going into dental and medical offices. You remember how afraid everyone was?
@@ -269,10 +269,10 @@ Well, my take is on regard to the Ebola that they have been re-releasing Ebola. 
 Re-releasing? Well, I wasn't even aware that they originally released Ebola. I've heard all kinds of things. It comes from the inside of caves, maybe crystals. Nobody really knows for sure where Ebola comes from. Do you?
 
 [00:23:38] Leonard G. Horowitz:  
-Yes, I do. It comes from most plausibly, based on the science, John Landon's Litton Bionetics research study that began in 1965, where he took 18 monkeys, he inoculated them with the mother of Ebola, which was Marburg. He actually the mother of Ebola was Marburg. The mother of Marburg was what John Landen used. So like the grandmother of Ebola, John Landen took that. He inoculated that virus into 18 monkeys. 9 of them, he reported, died. The other nine were shipped to vaccine production facilities. Now you remember the movie Outbreak? Of
+Yes, I do. It comes from most plausibly, based on the science, John Landon's Litton Bionetics research study that began in 1965, where he took 18 monkeys, he inoculated them with the mother of Ebola, which was Marburg. He actually the mother of Ebola was Marburg. The mother of Marburg was what John Landen used. So like the grandmother of Ebola, John Landen took that. He inoculated that virus into 18 monkeys. 9 of them, he reported, died. The other nine were shipped to vaccine production facilities. Now you remember the movie Outbreak?
 
 [00:24:17] Art Bell:  
-Course.
+Of course.
 
 [00:24:18] Leonard G. Horowitz:  
 You remember to save the United States, the researchers had to find that monkey that lived.
@@ -497,10 +497,10 @@ The way.
 Dr. Leonard Horowitz is a Harvard graduate. He's here talking to us about viruses, and I asked about Ebola prior to the hour, top of the hour. He said, "Well, if Ebola became airborne and got loose in one of our cities, it would quickly burn out after taking one of our cities." And I suppose then there'd be even more funding, wouldn't there, Doctor?
 
 [00:37:05] Leonard G. Horowitz:  
-Indeed. You know, before we begin, you know, I'd be grateful to ask you if we might give your listeners information on where they might get the book. Of
+Indeed. You know, before we begin, you know, I'd be grateful to ask you if we might give your listeners information on where they might get the book.
 
 [00:37:12] Art Bell:  
-Course.
+Of course.
 
 [00:37:12] Leonard G. Horowitz:  
 Great. The information is so important, and you know, I think we'd like to get the documents into the people's hands.
@@ -587,13 +587,7 @@ Right.
 It's as simple as that. They're doing it. Whatever we acquire the technical ability to do, we seem to do. So, I had not long ago Dr. Joyce Riley. I bet you know who she is.
 
 [00:42:50] Leonard G. Horowitz:  
-Good friend of
-
-[00:42:51] Art Bell:  
-Mine. She's a
-
-[00:42:51] Leonard G. Horowitz:  
-Wonderful lady.
+Good friend of mine. She's a wonderful lady.
 
 [00:42:52] Art Bell:  
 Yes, I had her on the program, and she talked about the Gulf War so-called syndrome.
@@ -2029,19 +2023,16 @@ Yes, sir.
 Have you checked to see if your cat was not responding to the ultrasonic waves as opposed to the entity?
 
 [02:12:26] Rodney:  
-No, I haven't. Check that
+No, I haven't.
+
+[02:12:27] Art Bell:  
+Ah.
 
 [02:12:27] Caller 10 (Fritz):  
-Out.
+Check that out.
 
 [02:12:28] Rodney:  
-Okay.
-
-[02:12:29] Caller 10 (Fritz):  
-I
-
-[02:12:29] Rodney:  
-Might have to go get another cat.
+Okay. I might have to go get another cat.
 
 [02:12:33] Caller 10 (Fritz):  
 Set up another room too.
@@ -2050,22 +2041,19 @@ Set up another room too.
 Right.
 
 [02:12:35] Caller 10 (Fritz):  
-And with the waves coming out this entity from all sides, wouldn't they be penetrating right through to the center of where the entity was stationed? Oh,
+And with the waves coming out this entity from all sides, wouldn't they be penetrating right through to the center of where the entity was stationed?
+
+[02:12:46] Art Bell:  
+Oh.
 
 [02:12:46] Rodney:  
-No,
-
-[02:12:46] Caller 10 (Fritz):  
-They're
-
-[02:12:46] Rodney:  
-Facing away.
+No, they're facing away.
 
 [02:12:48] Caller 10 (Fritz):  
-Facing away,
+Facing away.
 
 [02:12:48] Rodney:  
-Right? That it's like a drop light cover, like a dome shape, and it's facing the walls.
+Right. That it's like a drop light cover, like a dome shape, and it's facing the walls.
 
 [02:12:55] Unknown Speaker 5:  
 Uh huh.
@@ -3111,10 +3099,10 @@ All right, but I've got to ask again the specific question: Does it sound logica
 Absolutely.
 
 [02:44:11] Art Bell:  
-It
+It does.
 
 [02:44:11] Caller 23 (John):  
-Couldn't have done it. As I said, he couldn't have done it a couple of years ago because the astral plane and the physical plane were too far apart. But now they're being brought together. It's like mentioned in Redfield's " The Tenth Insight," where the afterlife world and the physical world are being brought together. Now, this is essential for bringing about the new age.
+It couldn't have done it. As I said, he couldn't have done it a couple of years ago because the astral plane and the physical plane were too far apart. But now they're being brought together. It's like mentioned in Redfield's " The Tenth Insight," where the afterlife world and the physical world are being brought together. Now, this is essential for bringing about the new age.
 
 [02:44:34] Art Bell:  
 All right. Well, look, that's getting pretty deep. What does he do with this thing?

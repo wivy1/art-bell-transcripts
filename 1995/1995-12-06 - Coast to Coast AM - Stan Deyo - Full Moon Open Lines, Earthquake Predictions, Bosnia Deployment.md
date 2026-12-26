@@ -680,10 +680,10 @@ Where'd you get that from?
 That's part of the peace agreement.
 
 [01:09:15] Caller 12 (Joe):  
-And what about the the Shiite Muslims that are there? Are they going to
+And what about the the Shiite Muslims that are there? Are they going to calm down, or-
 
 [01:09:20] Art Bell:  
-Calm down? Muslims are. Are they going to come down? How do I know? No, they're not. Is the killing going to stop there? No, it's not. No, the answer is no.
+Well, Muslims are- Oh, are they going to come down? How do I know? No, they're not. Is the killing going to stop there? No, it's not. No, the answer is no.
 
 [01:09:29] Caller 12 (Joe):  
 What about?
@@ -1849,10 +1849,10 @@ Yes, sir.
 Now, I take those color images of the entire planet twice a day, and I use a program called Photoshop and subtract one image from the first part of the day from the second one, and I also subtract other days prior to that to get the change in temperature.
 
 [02:10:08] Art Bell:  
-I
+Mm-hmm.
 
 [02:10:08] Stan Deyo:  
-Don't want the absolute temperature; I want the change in temperature. See if it's warming up or if it's cooling down in various areas of the ocean. Now, in the beginning, this was just an idle curiosity, but very quickly I realized that these temperature changes, when they went up and down next to each other in tight little patterns, earthquakes or volcanoes occurred within a few days in those areas. Now, what is causing it? Is it magma movements beneath the crust? I mean, this is quite unusual to have something like this happen. Is it something to do in the ionosphere, or is it something to do with simply pressure in the crust generating a temperature differential just from the pure pressure, which heats up the water a degree or so, or half degree.
+I don't want the absolute temperature; I want the change in temperature. See if it's warming up or if it's cooling down in various areas of the ocean. Now, in the beginning, this was just an idle curiosity, but very quickly I realized that these temperature changes, when they went up and down next to each other in tight little patterns, earthquakes or volcanoes occurred within a few days in those areas. Now, what is causing it? Is it magma movements beneath the crust? I mean, this is quite unusual to have something like this happen. Is it something to do in the ionosphere, or is it something to do with simply pressure in the crust generating a temperature differential just from the pure pressure, which heats up the water a degree or so, or half degree.
 
 [02:10:50] Art Bell:  
 Right.

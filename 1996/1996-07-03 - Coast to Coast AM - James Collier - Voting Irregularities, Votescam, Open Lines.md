@@ -134,10 +134,10 @@ This will later, as we'll get into this story, lead on to Watergate. But anyway,
 Well, I still don't understand what you're saying went on. In other words, I understand you're saying that the reporting was inaccurate.
 
 [00:13:37] James Collier:  
-No, the reporting was a hundred percent correct, and what went
+No, the reporting was a hundred percent correct. And what went on-
 
 [00:13:42] Art Bell:  
-On? Well, for what they were looking at, which was not a representative sample, that's what you said, right?
+Well, for what they were looking at, which was not a representative sample, that's what you said, right?
 
 [00:13:47] James Collier:  
 Right. They had nothing. They had absolutely no input. Zero.
@@ -1870,22 +1870,28 @@ I have a question about here. We had a primary. There was a Republican running a
 In the state of California? A group out of Irvine, California, called DMF. I don't remember what DMF stands for. It's a company. I did three hours on Pacifica Radio there out of L.A. the last in '92, and we tracked it down then with the Jon Rappoport. And DMF runs the elections for the state of California.
 
 [01:34:42] Caller 15:  
-One other
+One other question.
 
 [01:34:42] James Collier:  
-Question, and by the way, the reel of tape that the vote is counted on in L.A. goes 20 miles away to Downey to be counted.
+And by the way, the reel of tape that the vote is counted on in L.A. goes 20 miles away to Downey to be counted.
 
 [01:34:53] Caller 15:  
-Well, you can invalidate a ballot, and I'm trying to explain this to Art by just punching an extra hole if it's a vote for only three of the the following. Oh no, there's six on the list. You punch the extra hole.
+Well, you can invalidate a ballot, and I'm trying to explain this to Art by just punching an extra hole if it says vote for only three of the the following.
+
+[01:35:00] Art Bell:  
+Oh no, I-
+
+[01:35:00] Caller 15:  
+And there's six on the list. You punch the extra hole.
 
 [01:35:03] Art Bell:  
-I'm with you. The
+I'm with you.
 
 [01:35:03] Caller 15:  
-Whole ballot is okay. I'm with
+The whole ballot is- Okay, the question is-
 
 [01:35:05] Art Bell:  
-You. That's what that guy in California just said. He had been doing. He admitted
+I'm with you. That's what that guy in California just said he had been doing. He admitted he had been doing it.
 
 [01:35:09] Caller 15:  
 Exactly. The question is, if it's counted at the precinct level, we still have cards here, the paper. If it's counted, how can they invalidate it when it gets to the county seat and the main election? In other words, how can they invalidate what's already been validated on the precinct level? What does that tell you?
@@ -2234,13 +2240,13 @@ They own the count.
 This perpetuates the illusion of a two party system, which there is none.
 
 [01:51:30] James Collier:  
-There isn't a no. It's one party. It's called indispensable enemies, and they pretend that they're two. Oh, I forgot. The head of the Democratic National Committee was there, Kirk, and the head of the Republican National Committee, Fahrenkopf. We're meeting together in the same room, plotting,
+There isn't a no. It's one party. It's called indispensable enemies, and they pretend that they're two. Oh, I forgot. The head of the Democratic National Committee was there, Kirk, and the head of the Republican National Committee, Fahrenkopf. We're meeting together in the same room, plotting.
 
 [01:51:47] Art Bell:  
-And
+Well-
 
 [01:51:47] James Collier:  
-We print the transcript of the meeting.
+And we print the transcript of the meeting.
 
 [01:51:50] Art Bell:  
 Where did you get a transcript of the meeting?
@@ -2249,25 +2255,31 @@ Where did you get a transcript of the meeting?
 From the people who printed the transcript.
 
 [01:51:56] Art Bell:  
-The
+Um-
 
 [01:51:57] James Collier:  
-Things that we did. I mean, in the back of the tape, there's the sniper's nest in Dallas. The Watergate was never bugged. It was a third-degree burglary, but it was never bugged. That's why Woodward and Bernstein never won the Pulitzer Prize.
+The things that we did. I mean, in the back of the tape, there's the sniper's nest in Dallas. The Watergate was never bugged. It was a third-degree burglary, but it was never bugged. That's why Woodward and Bernstein never won the Pulitzer Prize.
 
 [01:52:10] Art Bell:  
 All right.
 
 [01:52:11] James Collier:  
-Because the media knew it was never bugged. It was a war between Richard Nixon and Katharine Graham over her television license in Miami for rigging the elections there, and Nixon was going to get her, so she had to get him. Well, I remember that. They needed a federal offense, so they pretended there was a bug, and that whole story is documented in FBI files in the book.
+Because the media knew it was never bugged. It was a war between Richard Nixon and Katharine Graham over her television license in Miami for rigging the elections there, and Nixon was going to get her, so she had to get him.
+
+[01:52:23] Art Bell:  
+Well, I remember that fight, yeah.
+
+[01:52:23] James Collier:  
+And they needed a federal offense, so they pretended there was a bug, and that whole story is documented in FBI files in the book.
 
 [01:52:31] Art Bell:  
 All right, wild card line. You're on the air with James Collier. Would have been. No, I guess we missed somebody. East of the Rockies. You're on the air with James Collier. Hi.
 
 [01:52:38] Caller 21 (Madison):  
-Hi. Thanks a lot. This is Madison. Just a quick question. How do you think this relates to poll taking and all the polls we always? They own the
+Hi. Thanks a lot. This is Madison. Just a quick question. How do you think this relates to poll taking and all the polls we always-
 
 [01:52:45] James Collier:  
-Polls. The media owns the polls. Check it out. It's ABC poll, NBC poll, CBS poll, Washington Post poll. What do you think of that, Art? I've argued with you about polls before.
+They own the polls. The media owns the polls. Check it out. It's ABC poll, NBC poll, CBS poll, Washington Post poll. What do you think of that, Art? I've argued with you about polls before.
 
 [01:52:55] Art Bell:  
 Well, look.
@@ -3082,28 +3094,22 @@ Nemo Maraschino. yeah. He also wrote another book called "Every Man Is Atomic."
 Every man is atomic.
 
 [02:42:06] Caller 33:  
-That's right. Hey,
-
-[02:42:08] Art Bell:  
-You
-
-[02:42:08] Caller 33:  
-Know, good uncle. I
+That's right. Hey, you know, good, I'm going-
 
 [02:42:13] Art Bell:  
-Think he wigged out on us. You know, as you listen to something like that, you sort of picture somebody self-immolating. I had a guest on that once. Even got a picture. It's really pathetic. All you can see is a guy's leg, and the rest of it's all burned up. It's horrible. I mean, it sounds like he might have just sort of caught on fire, and you know, east of the Rockies, you're on the air. Hello. Let
+I think he wigged out on us. You know, as you listen to something like that, you sort of picture somebody self-immolating. I had a guest on that once. Even got a picture. It's really pathetic. All you can see is a guy's leg, and the rest of it's all burned up. It's horrible. I mean, it sounds like he might have just sort of caught on fire, and you know, east of the Rockies, you're on the air. Hello.
 
 [02:42:38] Caller 34:  
-Me turn this down.
+Let me turn this down.
 
 [02:42:39] Art Bell:  
-Yeah, I'll turn your radio down.
+Yeah, well, turn your radio down.
 
 [02:42:40] Caller 34:  
-I'm sorry about that. That's
+I'm sorry about that.
 
 [02:42:41] Art Bell:  
-All right.
+That's all right.
 
 [02:42:42] Caller 34:  
 I have an unusually stupid question for you, sir.
@@ -3259,16 +3265,16 @@ Can you believe they actually put an ad in the Seattle Times? huh. And it got re
 Really, that's great. All right, another thing I wanted to ask you too. You did it last time. The space shuttle. When's it supposed to come down? Come back into.
 
 [02:46:15] Art Bell:  
-I will let you know. I don't know yet, but if it comes down at a time that will be advantageous for all of us,
+I will let you know. I don't know yet, but if it comes down at a time that will be advantageous for all of us-
 
 [02:46:22] Caller 35 (Ron):  
-Did
+Mm-hmm.
 
 [02:46:22] Art Bell:  
-You see it
+Did you see it last time?
 
 [02:46:23] Caller 35 (Ron):  
-Last time? You know what, Art? You said to be out there 15 minutes to four.
+You know what, Art? You said to be out there 15 minutes to four.
 
 [02:46:27] Art Bell:  
 Yep.
@@ -3596,10 +3602,10 @@ Yes, Benjamin,
 The new prime minister.
 
 [03:01:44] Art Bell:  
-I
+Mm-hmm.
 
 [03:01:45] Caller 41:  
-Was just teasing.
+I was just teasing.
 
 [03:01:46] Art Bell:  
 When the Israelis went screaming in and
