@@ -942,7 +942,7 @@ Yes, I consider there to be a parallel universe which has a boundary or an inter
 That there is a universal consciousness. You think there is a consciousness beyond the individual self-awareness. You think there is a greater collective consciousness.
 
 [01:38:15] Adair Butchins:  
-Well, I think that there certainly could be, and I think that the.
+Well, I think that there certainly could be, and I think that the-
 
 [01:38:19] Art Bell:  
 I do too.

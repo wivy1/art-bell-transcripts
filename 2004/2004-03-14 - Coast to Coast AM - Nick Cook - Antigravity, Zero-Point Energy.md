@@ -397,7 +397,7 @@ I tried that a little while ago. I'm going to have to learn a little more about 
 But it's a great thing for them to offer, sir. Great.
 
 [00:37:12] Caller 7:  
-I've got the CD burner and all that stuff. I just haven't figured out how to do the.
+I've got the CD burner and all that stuff. I just haven't figured out how to do the-
 
 [00:37:17] Art Bell:  
 You will learn. All you do is you make the MP3 the way you want. I guess I haven't tried it yet either from the site, but you get essentially end up with an MP3 and you just burn it right to a CD. You'll learn. It's easy.

@@ -2170,7 +2170,7 @@ You can always shoot us an email, hun. We'll be glad to work with you pro bono. 
 So pro bono is good. All right, we've got to leave it there because we're running out of time. If they want to send you an email, how do they do it?
 
 [03:26:32] Nicole Sebastian:  
-Well, they can go to our website, `trustyourself.tv`, like television, and they'll take it right to the website. They can get a hold of us through there. They can order the books, do it yourself system, give us a call, send us an email, you know, donate to our.
+Well, they can go to our website, `trustyourself.tv`, like television, and they'll take it right to the website. They can get a hold of us through there. They can order the books, do it yourself system, give us a call, send us an email, you know, donate to our-
 
 [03:26:49] Art Bell:  
 You know, I want to interrupt you because it says here `trustyourselfsystem.com`.

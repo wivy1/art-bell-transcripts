@@ -2480,7 +2480,7 @@ Yeah,
 But it was announced as a nuclear test, and there is a corresponding date for that test. And what they have listed as the test is completely false information. That was the detonation of the reactor at the test site.
 
 [02:45:42] Art Bell:  
-The detonation. So it exploded with the force of you say they announced it as a.
+The detonation. So it exploded with the force of you say they announced it as a-
 
 [02:45:48] Bob Lazar:  
 It was a low-yield test.

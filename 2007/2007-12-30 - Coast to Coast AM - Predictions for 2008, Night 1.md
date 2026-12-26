@@ -772,7 +772,7 @@ Yeah.
 Why?
 
 [00:46:13] Caller 13 (Andrew):  
-Oh well, the recent events, like, well, they've been like sending us a lot of bad stuff, you know. Like the.
+Oh well, the recent events, like, well, they've been like sending us a lot of bad stuff, you know. Like the-
 
 [00:46:22] Art Bell:  
 Going to go to war because of toys with lead paint.

@@ -1562,7 +1562,7 @@ Good. Good. I'm with the Downwinders over here, and I read an article in the Pah
 Not only no, but hell no. Let's roll over this one more time, okay?
 
 [02:06:07] Caller 6 (John):  
-Okay. Someone emailed me a.
+Okay. Someone emailed me a-
 
 [02:06:09] Art Bell:  
 First of all, who are the Downwinders?

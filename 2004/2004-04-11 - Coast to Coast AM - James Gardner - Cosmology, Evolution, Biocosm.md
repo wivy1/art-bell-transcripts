@@ -887,7 +887,7 @@ That would be one testable implication of it.
 That's interesting to contemplate.
 
 [01:12:12] James Gardner:  
-And I think that's you know there's a.
+And I think that's you know there's a-
 
 [01:12:14] Art Bell:  
 And how close do you think we are to that?

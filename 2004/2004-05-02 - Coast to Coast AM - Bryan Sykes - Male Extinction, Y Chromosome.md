@@ -222,7 +222,7 @@ For to you know.
 For energy, yes.
 
 [00:34:50] Caller 5:  
-Right, right. Well, I was thinking that that system might be used to power up or to work to help to power up a space plane, as it were. If you had two satellites bracketing the plane on its line of flight upwards, and you had the receiver dishes on port and starboard side in the fuselage. You know the SRBs from the.
+Right, right. Well, I was thinking that that system might be used to power up or to work to help to power up a space plane, as it were. If you had two satellites bracketing the plane on its line of flight upwards, and you had the receiver dishes on port and starboard side in the fuselage. You know the SRBs from the-
 
 [00:35:22] Art Bell:  
 In other words, you're suggesting that a satellite, a collecting energy instead of beaming it. Hold, slow down. Instead of beaming it back toward Earth, could project it in a beam to a spacecraft that would then accelerate away from Earth, continuing to use this energy to build its acceleration.

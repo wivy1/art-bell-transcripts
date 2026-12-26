@@ -2643,7 +2643,7 @@ They actually did. They had two missions that landed. Well, they had three missi
 Right, right.
 
 [02:44:04] Richard C. Hoagland:  
-But you're talking about, your my dear dear friend, you're grasping at straws. There is no way statistically that we could have landed. Plus, those landing coordinates were nowhere near Gale Crater from the trajectory analysis. That is not an answer. I actually have a very good friend who was involved in the early space program from the.
+But you're talking about, your my dear dear friend, you're grasping at straws. There is no way statistically that we could have landed. Plus, those landing coordinates were nowhere near Gale Crater from the trajectory analysis. That is not an answer. I actually have a very good friend who was involved in the early space program from the-
 
 [02:44:25] Art Bell:  
 I'm grasping at pipes, Richard.

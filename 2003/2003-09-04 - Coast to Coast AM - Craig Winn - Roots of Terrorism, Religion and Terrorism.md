@@ -440,7 +440,7 @@ I spoke a lot about that and and *In the Company of Good and Evil*. And what I s
 Meaning that America will cease to become the economic power it has been and perhaps can be said is now. And
 
 [00:54:14] Craig Winn:  
-Correct. I believe that is the.
+Correct. I believe that is the-
 
 [00:54:16] Art Bell:  
 Are we talking about decades here? How quickly could this occur?

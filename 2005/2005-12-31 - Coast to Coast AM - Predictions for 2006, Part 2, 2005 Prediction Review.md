@@ -3403,7 +3403,7 @@ And there's no way that I can possibly tie these in. So let me.
 Well, of course there is. I mean, if a ship doesn't actually come all the way down, but beams some cows up, that would all fit.
 
 [02:23:52] Caller 65:  
-This is good. This could. This could be, or I could segue into something to do with a.
+This is good. This could. This could be, or I could segue into something to do with a-
 
 [02:23:56] Art Bell:  
 Come on now, we need an honest to goodness thought out prediction.

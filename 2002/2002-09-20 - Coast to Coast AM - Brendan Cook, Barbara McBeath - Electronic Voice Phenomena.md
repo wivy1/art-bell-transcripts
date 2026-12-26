@@ -431,7 +431,7 @@ Cape Cod.
 Cape Cod. All right. Proceed.
 
 [00:34:43] Caller 8:  
-I'd like to talk to Art about the.
+I'd like to talk to Art about the-
 
 [00:34:46] Art Bell:  
 This is Art, sir. You're on the air.

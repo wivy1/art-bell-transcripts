@@ -1533,7 +1533,7 @@ Oh, absolutely.
 Okay, so something the size of Yellowstone, 50 million years apart or so, that would throw up enough dust to probably do what?
 
 [01:47:18] James McCanney:  
-Well, we'd go into a mini ice age. There's a good record of one, and I'm trying to think of the.
+Well, we'd go into a mini ice age. There's a good record of one, and I'm trying to think of the-
 
 [01:47:23] Art Bell:  
 That would really screw up global warming.

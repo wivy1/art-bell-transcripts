@@ -392,7 +392,7 @@ Right. It is inspired by The Coming Global Superstorm. It's called The Day After
 And so that tells you what kind of class film it's going to be, folks.
 
 [00:47:48] Whitley Strieber:  
-Very, very big film. It's the talk of Hollywood right now. Actually, it's a.
+Very, very big film. It's the talk of Hollywood right now. Actually, it's a-
 
 [00:47:53] Art Bell:  
 And so that's actually like underway, or either underway or about to be underway?

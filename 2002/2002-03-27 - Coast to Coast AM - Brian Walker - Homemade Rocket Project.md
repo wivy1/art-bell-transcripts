@@ -1250,7 +1250,7 @@ That water is glued to the inside surface. When you begin to slow that bucket do
 Yes.
 
 [01:37:55] Brian Walker:  
-So if you consider that the space shuttle is traveling at such an incredible speed, the centrifugal forces in there, if that was not being counteracted by the pull of gravity, would have them glued to the opposite side of the space shuttle. So that's kind of a you know there's a kind of a.
+So if you consider that the space shuttle is traveling at such an incredible speed, the centrifugal forces in there, if that was not being counteracted by the pull of gravity, would have them glued to the opposite side of the space shuttle. So that's kind of a you know there's a kind of a-
 
 [01:38:11] Art Bell:  
 So then, really, in your flight, even though it's 30 miles, you will not experience. You will not experience weightlessness at all. In fact, you'll have almost one g at that altitude.

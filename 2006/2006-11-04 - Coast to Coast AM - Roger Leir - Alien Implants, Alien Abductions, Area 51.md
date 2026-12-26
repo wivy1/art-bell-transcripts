@@ -731,7 +731,7 @@ No, I mean that's not can't be because you know they have certainly they have mo
 Certainly.
 
 [01:22:29] Roger Leir:  
-Secret stuff. But you're not going to spend that kind of money on that kind of a base and a.
+Secret stuff. But you're not going to spend that kind of money on that kind of a base and a-
 
 [01:22:35] Art Bell:  
 On top of that, they annexed a lot more land recently, and that can't be for nothing as well. Doctor Leir, hold tight. We're at the top of the hour. We'll be back shortly. Doctor Roger Leir, I'm Art Bell in Manila, the Philippines. Here I am, indeed. Doctor Roger Leir is my guest, and over the years he has progressed from a standard medical practice, a podiatrist, to an interest in ufology, and then progress to removing implants, removing things allegedly implanted by aliens. There's no other word for it. He just recently took a trip to Area 51 that you just heard described, and saw a large triangular craft, and that really, really piqued my interest because, of course, that was my sighting. God, what a story! What a story that was. Anyway, back to Doctor Leir in a moment.

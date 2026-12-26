@@ -914,7 +914,7 @@ A very capitalistic idea. A lesbian Tupperware party.
 I bet I could get rich.
 
 [01:29:44] J.C.:  
-And look at how this is why you are so deceptive, Mister Bell, because you could turn the Lord's words around and turn them into satanic propaganda. You truly are the devil's mouthpiece. This is an example right here of why you are so evil. And Missy, look. What you need to do is take off the flannel shirt, get into a church, and find a man. All you need is the right man that will change you back, turn you into a.
+And look at how this is why you are so deceptive, Mister Bell, because you could turn the Lord's words around and turn them into satanic propaganda. You truly are the devil's mouthpiece. This is an example right here of why you are so evil. And Missy, look. What you need to do is take off the flannel shirt, get into a church, and find a man. All you need is the right man that will change you back, turn you into a-
 
 [01:30:11] Art Bell:  
 I'm sure that Robin would say that lesbianism is simply as natural to her as heterosexuality. Well, I won't say is to you because you don't want anything to do with sex, but to most other people, J.C.

@@ -547,7 +547,7 @@ We hit the guardrail. It threw both of us out at 110 miles per hour.
 Oh my God.
 
 [00:52:49] Caller 7 (Anne):  
-Yeah, and it was about 11 o'clock at nighttime, on Labor Day weekend, on a Saturday night. There was lots of traffic. The incoming traffic should have killed me alone, much less the.
+Yeah, and it was about 11 o'clock at nighttime, on Labor Day weekend, on a Saturday night. There was lots of traffic. The incoming traffic should have killed me alone, much less the-
 
 [00:53:00] Art Bell:  
 Where did you land?

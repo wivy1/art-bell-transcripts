@@ -1789,7 +1789,7 @@ Yeah.
 So I went back to sleep and tried to, you know, retain whatever I could of my composure at the age of three.
 
 [01:45:31] Art Bell:  
-Indeed. Listen, can you hold? We've got to do a.
+Indeed. Listen, can you hold? We've got to do a-
 
 [01:45:34] Caller 17 (Rob):  
 I will hold.

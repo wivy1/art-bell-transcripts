@@ -1174,7 +1174,7 @@ Malachi Martin.
 Yes.
 
 [00:55:11] Caller 14:  
-You know, I mean, I am a, I was a Catholic. I am a.
+You know, I mean, I am a, I was a Catholic. I am a-
 
 [00:55:16] Art Bell:  
 Doesn't matter. You made a deal with the devil.

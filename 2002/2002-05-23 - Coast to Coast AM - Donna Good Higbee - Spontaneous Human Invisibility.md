@@ -731,7 +731,7 @@ Many of the finest UFO reporters I know, and that includes Peter Davenport, who 
 Yeah, yeah, you have to do that. You have to do that, and then there are some you can just tell by the emotional content in their letter that they are feeling this. They are upset.
 
 [01:17:27] Art Bell:  
-Now, how much correlation is there with invisibility and sightings by the people reporting these invisibility stories of apparent non-human entities? And I don't mean as in a.
+Now, how much correlation is there with invisibility and sightings by the people reporting these invisibility stories of apparent non-human entities? And I don't mean as in a-
 
 [01:17:46] Donna Good Higbee:  
 In an encounter, you mean?
@@ -896,7 +896,7 @@ You're actually saying, you developed a technique, a way that you could at will 
 Okay, how I started out is that years ago when I was just a kid, and I came across a book one time about how the ninjas, you know, the Japanese ninjas, they would have like this called was a cloak of invisibility, and where apparently their enemy couldn't see them. And I thought I could probably do that, and I used to just play around and just like putting myself into an altered state, and having like my friends and people not really see me, you know they would just look right past you. And like years, I just kind of like played it, played around with it, and then years later I got on a police permit. This was on a big city, and I thought, well, how can I use this a lot of my police work? Well, I practice projecting a lot of this when all when people would be making like drug deals on the street and stuff like that, and I would of course I'd be in full uniform, and I would have it where they would just see me as a regular person, and of course you know I would make an arrest and
 
 [01:33:29] Art Bell:  
-In other words, they didn't see you as a.
+In other words, they didn't see you as a-
 
 [01:33:31] Caller 5 (Ron):  
 They never saw me as a police officer. They didn't see my uniform. They saw me just as a regular person, because that's what I was projecting to them.

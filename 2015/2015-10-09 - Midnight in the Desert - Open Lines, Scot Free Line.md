@@ -1685,7 +1685,7 @@ It's now defunct.
 All right.
 
 [01:31:47] Caller 22 (Paul):  
-We went in on a snowy night, and thought we could slip in and slip out, and we got in this area, and the military police were all over us. Now we were very fit. We parked our vehicle like 3 miles out, jogged in, and we were trying to move, and every time we moved, they moved, and finally we got our.
+We went in on a snowy night, and thought we could slip in and slip out, and we got in this area, and the military police were all over us. Now we were very fit. We parked our vehicle like 3 miles out, jogged in, and we were trying to move, and every time we moved, they moved, and finally we got our-
 
 [01:32:19] Art Bell:  
 Were you running?

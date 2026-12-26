@@ -2813,7 +2813,7 @@ You heard me on Tom Leykis.
 Yes, that's probably where you got a lot of your Australian. All of a sudden, a lot of Australian audience came, probably from that show.
 
 [02:24:18] Art Bell:  
-That could be. The thing about Australia is that it's the right time in Australia. In other words, it's you know kind of the middle of the.
+That could be. The thing about Australia is that it's the right time in Australia. In other words, it's you know kind of the middle of the-
 
 [02:24:26] Caller 25 (Dave Carr):  
 It's only 4:45 p.m. in the afternoon.

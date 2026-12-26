@@ -2280,7 +2280,7 @@ Okay.
 What can I do for you?
 
 [02:41:14] Caller 17:  
-Okay, what the problem is? I received a.
+Okay, what the problem is? I received a-
 
 [02:41:16] Art Bell:  
 You're gonna have to speak up.

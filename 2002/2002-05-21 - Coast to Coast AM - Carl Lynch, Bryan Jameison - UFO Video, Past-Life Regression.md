@@ -1037,7 +1037,7 @@ Well, you just might not. We're just dealing with words here, though, Bryan. You
 Well, it's an opportunity to learn what it's like.
 
 [01:11:27] Art Bell:  
-Well, that's a.
+Well, that's a-
 
 [01:11:28] Bryan Jameison:  
 It gives you a chance to learn what not to do by doing it.

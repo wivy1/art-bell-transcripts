@@ -1898,7 +1898,7 @@ So I'm awfully worried about you there, Art.
 Why?
 
 [02:01:29] Caller 40:  
-Because. Because of the.
+Because. Because of the-
 
 [02:01:31] Art Bell:  
 I'm not. I'm not here. I'm not anywhere near Yellowstone.

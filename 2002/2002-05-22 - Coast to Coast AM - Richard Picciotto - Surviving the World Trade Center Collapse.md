@@ -218,7 +218,7 @@ People and drugs, that's what goes across border.
 And I had another question: How would I find out where I can get you guys when there's a Dodger game on? Because this station, the Dodgers preempt everybody. I guess that's part of their contract.
 
 [00:30:34] Art Bell:  
-It is. It is part of the.
+It is. It is part of the-
 
 [00:30:36] Caller 4 (Rick):  
 And actually, the station here replays the first couple of hours of the show after the show ends, so I can usually get the start of the game.

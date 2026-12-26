@@ -567,7 +567,7 @@ I've never told a story before.
 I can imagine that. And do you think that your little sewer cat there was a friend or foe?
 
 [00:37:30] Caller 6:  
-I think that he was like a. How can you say he was a.
+I think that he was like a. How can you say he was a-
 
 [00:37:37] Art Bell:  
 Friend or foe, sir?

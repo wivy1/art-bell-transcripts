@@ -2099,7 +2099,7 @@ Well, they've created a four-foot scale model by accident, and it was a-
 But but how? Just before you get going too much, even in 1,500 feet, there can't be enough pressure, can there, really, to account for that much energy?
 
 [02:08:30] Caller 18 (Gary):  
-Well, at 1,500 feet, the air, the barometric pressure, is different than here on planet Earth. But it's a.
+Well, at 1,500 feet, the air, the barometric pressure, is different than here on planet Earth. But it's a-
 
 [02:08:37] Art Bell:  
 I beg your pardon? Oh, you mean at 1,500 feet, sir? I live in the high desert. We're at 2,600 plus here. Okay. So.

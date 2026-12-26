@@ -2761,7 +2761,7 @@ Yeah, and he goes lower than that.
 I. It's incredible. I know. It's like. I love him doing them, and I begged him to do them, and he does, of course. But it's always a little intimidating coming on after that voice.
 
 [02:08:45] Caller 43 (Dean):  
-Yeah, when you hear him on the phone talking personal to him, man, it sounds like you're calling a.
+Yeah, when you hear him on the phone talking personal to him, man, it sounds like you're calling a-
 
 [02:08:50] Art Bell:  
 Sounds like you're calling lion's den, or sounds like you're calling God, actually.

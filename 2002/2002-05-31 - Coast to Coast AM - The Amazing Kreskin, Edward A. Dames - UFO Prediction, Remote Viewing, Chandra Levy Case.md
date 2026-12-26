@@ -368,7 +368,7 @@ Right on. But there's some pretty interesting data points. I'm not sure if they'
 You're saying it's about a sort of a biological cycle, really?
 
 [00:32:29] Caller 4 (Newbreed):  
-Yeah, right. But I mean, it really doesn't have anything to do with us, which I'd be glad to say if it did, you know. But it's just part of the.
+Yeah, right. But I mean, it really doesn't have anything to do with us, which I'd be glad to say if it did, you know. But it's just part of the-
 
 [00:32:36] Art Bell:  
 We don't know though, because we haven't been around with an industrial world to ever move through one of those cycles that you just talked about. So you can't possibly know what our effect would be on it.

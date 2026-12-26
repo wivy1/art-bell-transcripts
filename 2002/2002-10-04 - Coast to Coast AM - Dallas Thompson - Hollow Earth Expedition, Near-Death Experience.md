@@ -3038,7 +3038,7 @@ But you can't be sure it's not the rocket ship to hell.
 To be straight with you.
 
 [02:04:11] Dallas Thompson:  
-That's a possibility. If well, you guys keep telling me this, maybe I'll back out completely. Oh. I don't think so. But I've taken all of it in consideration, and if it's not me, it'll be a different explorer. But there's going to be a.
+That's a possibility. If well, you guys keep telling me this, maybe I'll back out completely. Oh. I don't think so. But I've taken all of it in consideration, and if it's not me, it'll be a different explorer. But there's going to be a-
 
 [02:04:27] Art Bell:  
 If not you, then who? Right.

@@ -413,7 +413,7 @@ They should not be there.
 And what did they say they thought they were?
 
 [00:37:34] Caller 4 (Grace):  
-They don't know. And before I went and had the MRI done, I was on a ship that had a great big bright light on it, you know, like the.
+They don't know. And before I went and had the MRI done, I was on a ship that had a great big bright light on it, you know, like the-
 
 [00:37:48] Art Bell:  
 Whoa, whoa, whoa, whoa! You were taken aboard a spacecraft.
@@ -2222,7 +2222,7 @@ Uh huh,
 And he does this. Now to try to speed up the story, I know you're on a time frame.
 
 [02:13:23] Art Bell:  
-No, no, let's take this as an.
+No, no, let's take this as an-
 
 [02:13:25] Caller 22:  
 I'm just nervous. I never really spoke about this.

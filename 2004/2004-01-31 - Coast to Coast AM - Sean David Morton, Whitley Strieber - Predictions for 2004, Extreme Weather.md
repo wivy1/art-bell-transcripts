@@ -940,7 +940,7 @@ Yeah,
 Is that right?
 
 [01:34:37] Sean David Morton:  
-And that's going to be, and the time coding of that is later this year. And we're looking at, and I have to give this warning. Although, let me get, let me give the caveat on this too. You want to talk about the.
+And that's going to be, and the time coding of that is later this year. And we're looking at, and I have to give this warning. Although, let me get, let me give the caveat on this too. You want to talk about the-
 
 [01:34:48] Art Bell:  
 I would like to know, for example, with respect to the attack on Israel.

@@ -1618,7 +1618,7 @@ Right. Yeah. What you do is you'd have the box hollow on the inside, and what yo
 I got it.
 
 [02:01:04] Ray Alden:  
-Your hand would basically be. You wouldn't see the.
+Your hand would basically be. You wouldn't see the-
 
 [02:01:06] Art Bell:  
 It would disappear into the box into nothing, right?

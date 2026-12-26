@@ -1221,7 +1221,7 @@ You are on a ride with Robert D. Miles, one he took not too long ago, and you're
 Well, actually, I, you know, I'm thinking that I had clothes on, my sleeping attire. You know, frankly, I sleep in the nude, So I had, I didn't have pajamas, and and.
 
 [01:28:36] Art Bell:  
-So you were dressed. You were just dressed out of the blue, or you were dressed because you had a.
+So you were dressed. You were just dressed out of the blue, or you were dressed because you had a-
 
 [01:28:41] Robert D. Miles:  
 I I was awakened and had already actually gotten dressed.

@@ -527,7 +527,7 @@ Yeah, sorry. I'm driving at the moment. With the prospect that the aliens have b
 Okay, do you have a question for Linda? A specific question.
 
 [02:46:08] Caller 2 (David):  
-I was just wondering if it's possible that they're not just here to watch us. They're performing experiments and testing theories on evolution, and they've been doing this for millions of years. And it kind of ties in with the conversations and the things that were revealed when we were talking with Richard C. Hoagland about Mars and the Moon and the possibility that there was a.
+I was just wondering if it's possible that they're not just here to watch us. They're performing experiments and testing theories on evolution, and they've been doing this for millions of years. And it kind of ties in with the conversations and the things that were revealed when we were talking with Richard C. Hoagland about Mars and the Moon and the possibility that there was a-
 
 [02:46:40] Art Bell:  
 I'm not sure it ties in with all of that, but it certainly does. I mean, you said that they've been experimenting or shepherding us for millions of years, and it does sound like that's what Linda has been saying. And it's a pretty tough pill to swallow. I would say that you know these are the people that may be responsible for our creation, may be responsible for our evolution. They may be that which I guess we have called God. I really hate to put it that way, but I can't think of any other way to say it, Linda. Is that accurate?
