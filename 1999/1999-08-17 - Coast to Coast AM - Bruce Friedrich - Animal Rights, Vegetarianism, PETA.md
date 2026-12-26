@@ -3310,16 +3310,28 @@ It's also good for you, no matter what.
 Sure. Sure it is.
 
 [03:11:08] Art Bell:  
-You know, he kept referring to this one doctor. That's fine. But I refuse to believe that it's not good for you. I have looked at vegans, and I'm telling you, inevitably, they look pale. They look emaciated. They're usually skinny. They look sickly. And then when you put a few good steaks into them and a little bit of good meat, they
+You know, he kept referring to this one doctor. That's fine. But I refuse to believe that it's not good for you. I have looked at vegans, and I'm telling you, inevitably,
+
+[03:11:19] Caller 18:  
+They don't look good.
+
+[03:11:19] Art Bell:  
+They look pale. They look emaciated.
+
+[03:11:21] Caller 18:  
+They don't look good.
+
+[03:11:21] Art Bell:  
+They're usually skinny. They look sickly. And then when you put a few good steaks into them and a little bit of good meat, they start...
 
 [03:11:29] Caller 18:  
-get some color. You
+Get some color.
 
 [03:11:30] Art Bell:  
-bet they do. They
+You bet they do.
 
 [03:11:31] Caller 18:  
-get some color. But what I wanted to ask him, what I really wanted to ask him when he was on, was, what if he got his wish? What if he got his wish that, say, tomorrow morning, when everybody woke up, we were going to be these vegetarians?
+They get some color. But what I wanted to ask him, what I really wanted to ask him when he was on, was, what if he got his wish? What if he got his wish that, say, tomorrow morning, when everybody woke up, we were going to be these vegetarians?
 
 [03:11:51] Art Bell:  
 Well, you know what? Do you—do you remember what they did—

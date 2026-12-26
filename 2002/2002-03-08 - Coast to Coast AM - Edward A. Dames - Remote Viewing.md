@@ -1031,19 +1031,25 @@ The milk. Yeah, but the milk was tainted not because of the cow itself. Art. It 
 And you think this will be found out and?
 
 [01:26:49] Edward A. Dames:  
-Very quietly, uh huh. And very quietly, it will go away. Very, it will all go away. It won't. You won't see it again. But it'll all be real quiet for obvious reasons.
+Very quietly, uh huh. And very quietly,
+
+[01:26:51] Art Bell:  
+Very quietly.
+
+[01:26:51] Edward A. Dames:  
+It will go away. Very, it will all go away. It won't. You won't see it again. But it'll all be real quiet for obvious reasons.
 
 [01:26:59] Art Bell:  
-Well, okay. What about these zillions of reports now of adults also getting this? I mean, how does it?
-
-[01:27:08] Edward A. Dames:  
-How
-
-[01:27:08] Art Bell:  
-Does that drink
+Well, okay. What about these zillions of reports now of adults also getting this? I mean, how does it... How does that...
 
 [01:27:09] Edward A. Dames:  
-Milk and milk products? And some of the milk companies in the United States are very, very big.
+Adults drink milk and milk products. And some of the milk companies in the United States are
+
+[01:27:13] Art Bell:  
+Just not as much as children.
+
+[01:27:13] Edward A. Dames:  
+Very, very big.
 
 [01:27:15] Art Bell:  
 Just not as much as children.

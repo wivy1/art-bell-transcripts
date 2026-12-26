@@ -19,13 +19,10 @@ Yeah, Art.
 Yes.
 
 [00:26:38] Caller 1 (Kevin):  
-Let me turn down the
-
-[00:26:39] Unknown Speaker 1:  
-Turn off
+Let me turn down the... turn off the radio.
 
 [00:26:39] Art Bell:  
-The radio. Turn it off. There you go.
+Turn it off. There you go.
 
 [00:26:41] Caller 1 (Kevin):  
 Yeah, this is cool. Being the first caller.
@@ -534,13 +531,13 @@ Did you happen to see the coverage on this last Sunday of Russia?
 No, I didn't. But I've been doing some work in that, and it's just appalling what's going on over there. There's incredible things that. I mean, the Chernobyl disaster. Just a little bit of that information is starting to leak out.
 
 [00:52:15] Art Bell:  
-They should have had a revolution already there. Yeah,
+They should have had a revolution already there.
 
 [00:52:18] Caller 11 (Dave):  
-They
+Yeah, they should have.
 
 [00:52:18] Art Bell:  
-Should. Based on what I see here, this country should be torn apart.
+Based on what I see here, this country should be torn apart.
 
 [00:52:22] Caller 11 (Dave):  
 Oh yeah, and it is. We're going to be having a revolution here. Here in Santa Cruz, in our marine sanctuary, we had a Freeman boater standoff.
@@ -884,17 +881,23 @@ Well, but you said that the Yeltsin is trailing Zaganas pretty badly. But as far
 [01:09:14] Art Bell:  
 That is not true.
 
-[01:09:15] Unknown Speaker 2:  
-That
+[01:09:15] Caller 16 (Dmitri):  
+That is not true?
 
 [01:09:16] Art Bell:  
-Is not true. That is not true.
+That is not true.
 
 [01:09:17] Caller 16 (Dmitri):  
-Wow. Well, in this case, well, I don't want to say since my father told me. Yes, Mr.
+Wow. Well, in this case, well, I don't want to say since
 
-[01:09:27] Art Bell:  
-Sir, Mr. Yeltsin is in single digits.
+[01:09:24] Art Bell:  
+Mr...
+
+[01:09:25] Caller 16 (Dmitri):  
+My father told me.
+
+[01:09:26] Art Bell:  
+Yes, Mr... Sir, Mr. Yeltsin is in single digits.
 
 [01:09:30] Caller 16 (Dmitri):  
 Maybe you're talking about Mr. Gorbachev now. Mr. Gorbachev is really in single digits.
@@ -1308,16 +1311,34 @@ They can work together in this country. That's not the issue. That the issue was
 Well, who's going to make that decision? You ain't making that decision.
 
 [01:28:58] Caller 23 (Douglas):  
-The Question wasn't that wasn't the issue. Who should make the decision? I think
+The question wasn't...
+
+[01:28:58] Caller 24 (Curtis):  
+Neither is the white race.
+
+[01:29:00] Caller 23 (Douglas):  
+That wasn't the issue. Who should make the decision?
 
 [01:29:02] Caller 24 (Curtis):  
-We're
+I think we're misinterpreting history here.
 
-[01:29:02] Caller 23 (Douglas):  
-Misinterpreting history here quite clearly. Should they be moved out? I say yes, they should. Should
+[01:29:03] Caller 23 (Douglas):  
+Art stated the issue quite clearly. Should they be moved out? I say yes, they should.
 
 [01:29:07] Caller 24 (Curtis):  
-They be moved out? Well, you know what? You're not speaking any substance. First of all, that's not going to happen. So you might as well eliminate that. Wasn't what hard asked. Will they? Shall we move them out? We don't have to show.
+Should they be moved out? Well, you know what? You're not speaking any substance. First of all, that's not going to happen. So you might as well eliminate this...
+
+[01:29:13] Caller 23 (Douglas):  
+That wasn't what Art asked.
+
+[01:29:14] Caller 24 (Curtis):  
+This will they... Shall we move them out? We...
+
+[01:29:16] Caller 23 (Douglas):  
+That wasn't what Art asked.
+
+[01:29:16] Caller 24 (Curtis):  
+Don't have control over that.
 
 [01:29:17] Art Bell:  
 No, no, no. He's really quite correct. That is the premise of the Turner Diaries that blacks, Hispanics, and Jews be moved out of America.
@@ -1359,10 +1380,25 @@ Why don't you look at the admissions test for the University of California? Why 
 The Asians, pal? You want to get down to racism? Asians are supposedly superior and smarter than than the white race. So why don't you why don't you explain that away?
 
 [01:30:17] Caller 23 (Douglas):  
-That's that Wasn't the issue. Blah Blah blah blah. Art Bell didn't ask about Asians. Asians is Ethnic,
+That's... That wasn't the issue.
+
+[01:30:18] Caller 24 (Curtis):  
+Blah blah blah blah.
+
+[01:30:19] Caller 23 (Douglas):  
+Art Bell...
+
+[01:30:19] Caller 24 (Curtis):  
+I thought so.
+
+[01:30:20] Caller 23 (Douglas):  
+Art Bell didn't ask about Asians. Art Bell asked about...
+
+[01:30:22] Caller 24 (Curtis):  
+Asians is ethnic, isn't it?
 
 [01:30:23] Art Bell:  
-Isn't it? No, he asked about Asians. That's a fair question. Answer it.
+No, he asked about Asians. That's a fair question. Answer it.
 
 [01:30:27] Caller 23 (Douglas):  
 Art, your premise was should blacks
@@ -1374,16 +1410,31 @@ Answer the question?
 Yeah, no, it is fair that he asked that question. I think it's a reasonable place to go with this discussion. What about the issue? No, I think that it is a fair question.
 
 [01:30:41] Caller 23 (Douglas):  
-Oh, but it's a change in the issue. If you say I'll change the issue, then we'll go on to a different no,
+Oh, but it's a change in the issue. If you say I'll change the issue,
 
-[01:30:45] Unknown Speaker 3:  
-No.
+[01:30:43] Art Bell:  
+Okay, fine.
+
+[01:30:44] Caller 23 (Douglas):  
+Then we'll go on to a different issue.
 
 [01:30:45] Art Bell:  
-Fine. If you can't answer it,
+No, no, no, fine. If you can't answer it, that's fine.
 
 [01:30:46] Caller 23 (Douglas):  
-I can't answer it. You want to change it? No, no. Go ahead. The Asians do score better. Yes, that's right.
+I can answer it. You want to change it?
+
+[01:30:48] Art Bell:  
+Yeah... No, no. Go... go ahead.
+
+[01:30:49] Caller 23 (Douglas):  
+Okay, here's a new one.
+
+[01:30:50] Art Bell:  
+Go ahead.
+
+[01:30:50] Caller 23 (Douglas):  
+The Asians do score better. Yes, that's right.
 
 [01:30:53] Caller 24 (Curtis):  
 They're also ethnic.
@@ -1395,10 +1446,10 @@ They're what?
 You heard me. They're also ethnic.
 
 [01:30:56] Caller 23 (Douglas):  
-Yes, that's right. And your
+Yes, that's right. And your point is?
 
 [01:30:58] Caller 24 (Curtis):  
-Point is? They fall under. First of all, I'm black, and they fall under the same category as blacks and Hispanics. I mean, Asian. Get over it.
+They fall under. First of all, I'm black, and they fall under the same category as blacks and Hispanics. I mean, Asian. Get over it.
 
 [01:31:06] Caller 23 (Douglas):  
 What Category that is? They're a different race.
@@ -1592,14 +1643,20 @@ Paul. All right. The subject is the Turner Diaries, gentlemen, or at least the s
 [01:41:55] Caller 25 (Jim):  
 Well, let me start out by saying First of all, I have to say that I believe in God, and I have to say that I think God loves all people, whether they're white or black, equally.
 
-[01:42:09] Unknown Speaker 4:  
+[01:42:09] Caller 26 (Paul):  
 Uh huh.
 
 [01:42:10] Caller 25 (Jim):  
 And what I'm talking about here is I would like to see a society where everyone has the most, the best chance at you know good healthcare, prosperity, housing, that kind of thing. And the way I believe that we get there is an exact opposite direction of where our country has been headed. I would like to go back to the days of literacy tests. I would like to see, basically, it would come down a well. What we had in this country when this country was started was only white male Christian property owners could vote, and I dare say that if we had that today, that blacks in this country would be a hundred times better off.
 
 [01:43:01] Caller 26 (Paul):  
-Okay, can I interrupt you and ask you something? Where are you from? Michigan.
+Okay, can I interrupt you and ask you something?
+
+[01:43:03] Caller 25 (Jim):  
+Yeah.
+
+[01:43:03] Caller 26 (Paul):  
+Where are you from? Michigan?
 
 [01:43:05] Caller 25 (Jim):  
 Yes.
@@ -1617,19 +1674,19 @@ Are you part Irish?
 I'm a European American.
 
 [01:43:12] Caller 26 (Paul):  
-European American. Okay. So what gives you the right to say what you're going in my country? Well, I
+European American. Okay. So what gives you the right to say what you're going in my country?
 
 [01:43:19] Caller 25 (Jim):  
-Don't understand your point.
+Well, I don't understand your point.
 
 [01:43:21] Caller 26 (Paul):  
 You're a foreigner yourself. What are you talking about?
 
 [01:43:23] Caller 25 (Jim):  
-Okay. So
+Okay. So are you a foreigner?
 
 [01:43:24] Caller 26 (Paul):  
-Are you a foreigner? Run our country when you're a foreigner.
+How can you tell us how to run our country when you're a foreigner?
 
 [01:43:27] Caller 25 (Jim):  
 Are you a foreigner?
@@ -1638,13 +1695,16 @@ Are you a foreigner?
 Well, of course I am.
 
 [01:43:30] Caller 25 (Jim):  
-Well,
+Well, I don't understand...
 
 [01:43:30] Caller 26 (Paul):  
-I'm not trying to tell people how to run the country either. I'm trying to say get along with everybody.
+But I'm not trying to tell people how to run the country either. I'm trying to say get along with everybody.
+
+[01:43:34] Caller 25 (Jim):  
+Okay. First of all, I want to say that I...
 
 [01:43:35] Caller 26 (Paul):  
-First of all, God created everybody. He did create everybody equal. Okay, so here we are equal.
+You said God created everybody. He did create everybody equal. Okay, so here we are equal.
 
 [01:43:40] Caller 25 (Jim):  
 I agree with that, and I do not want to have a repeat of the conversation that we just heard,
@@ -1653,46 +1713,58 @@ I agree with that, and I do not want to have a repeat of the conversation that w
 Right?
 
 [01:43:45] Caller 25 (Jim):  
-Which was low IQ and
+Which was low IQ and antagonistic.
 
 [01:43:47] Caller 26 (Paul):  
-Antagonistic. No, no, no, no. The thing about it is, is a person white, black, green, purple, or indifferent. If they think they're better than somebody else, then they're going to be treated worse. Simply, okay. In my neighborhood, we have black people that say they're equal to white people, but yet they continuously single themselves out with the black entertainment network and the black chamber of commerce and the Hispanic chamber of commerce and this and that and the other. But you know, that's my question: is why they continuously single themselves out. I look at everybody as equal, my brothers and my sisters. If my sister married a black man or a Hispanic man or something like that, hey, great. You know.
+Right. No, no, no, no. The thing about it is, is a person white, black, green, purple, or indifferent. If they think they're better than somebody else, then they're going to be treated worse. Simply, okay. In my neighborhood, we have black people that say they're equal to white people, but yet they continuously single themselves out with the black entertainment network and the black chamber of commerce and the Hispanic chamber of commerce and this and that and the other. But you know, that's my question: is why they continuously single themselves out. I look at everybody as equal, my brothers and my sisters. If my sister married a black man or a Hispanic man or something like that, hey, great. You know.
 
 [01:44:27] Caller 25 (Jim):  
-Well, I'm not sure, but I believe that possibly Art is mistakenly misrepresenting the author of the Turner Diaries.
+Well, I'm not sure, but I believe that possibly Art is mistakenly misrepresenting the author of the Turner Diaries...
 
 [01:44:38] Art Bell:  
-No, I'm
+No, I'm not.
 
 [01:44:39] Caller 25 (Jim):  
-Not. Opinions? No,
+Opinions.
 
-[01:44:40] Unknown Speaker 5:  
-He's
+[01:44:40] Caller 26 (Paul):  
+No, he's not.
 
 [01:44:40] Art Bell:  
-Not. I'm not.
+No, I'm not.
 
 [01:44:41] Caller 25 (Jim):  
 Well, no, when you said get rid of them,
 
 [01:44:44] Art Bell:  
-That's exactly what he said.
+That's exactly...
+
+[01:44:45] Caller 26 (Paul):  
+That's what he said.
 
 [01:44:46] Art Bell:  
-That's what I watched it.
+That's what I said.
+
+[01:44:46] Caller 26 (Paul):  
+I watched it.
 
 [01:44:47] Art Bell:  
 Yeah, so did I.
 
-[01:44:48] Unknown Speaker 5:  
-Well,
-
 [01:44:48] Caller 25 (Jim):  
-I read it and watched it. You know, more than one.
+Well, I taped it and watched it, you know, more than once.
 
 [01:44:52] Art Bell:  
-Then go watch it again because, in fact, in fact, that's what 16 Minutes said. Is this a representation of what you want and what you believe? And he said yes. Yep.
+Then go watch it again because, in fact,
+
+[01:44:54] Caller 26 (Paul):  
+Really.
+
+[01:44:55] Art Bell:  
+In fact, that's what 60 Minutes said. Is this a representation of what you want and what you believe? And he said yes.
+
+[01:45:00] Caller 26 (Paul):  
+Yep.
 
 [01:45:02] Caller 25 (Jim):  
 Well, I don't agree with that.
@@ -2136,10 +2208,7 @@ Well, I don't think that's the kind of attitude KCMO is talking about.
 I don't think that people should be strung up, though.
 
 [02:08:39] Art Bell:  
-You
-
-[02:08:39] Unknown Speaker 6:  
-Don't,
+You don't?
 
 [02:08:39] Caller 32 (Beverly):  
 Or put out of the country. But I think there's a definite problem.
@@ -2756,10 +2825,10 @@ What did?
 The dumbing down of America.
 
 [02:37:07] Art Bell:  
-The
+Hmm.
 
 [02:37:07] Caller 44:  
-Intolerance. The liberal fanatic liberal agenda. And we have absolutely no civility left.
+The intolerance. The liberal fanatic liberal agenda. And we have absolutely no civility left.
 
 [02:37:20] Art Bell:  
 Very little.

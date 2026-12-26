@@ -2333,13 +2333,31 @@ And
 All right, the interruption first. What do you want to know?
 
 [01:59:35] Caller 16 (Barbara and Mark):  
-Okay. Was that person flipped out or
+Okay. Was that person flipped out or...
 
 [01:59:41] Art Bell:  
-Sounded flipped out to me? Yeah, but did it have anything? Did it now? Did it have anything to do with our failure? It was a. I must admit, of all the times that it would go out, that was a pretty weird time.
+Sounded flipped out to me.
+
+[01:59:42] Caller 16 (Barbara and Mark):  
+Yeah. My husband heard more of it.
+
+[01:59:43] Art Bell:  
+But did it have anything?
+
+[01:59:44] Caller 16 (Barbara and Mark):  
+Hang on.
+
+[01:59:45] Art Bell:  
+Did it... Now, did it have anything to do with our failure? It was a. I must admit, of all the times that it would go out, that was a pretty weird time.
 
 [01:59:52] Caller 16 (Barbara and Mark):  
-Yes, Art. This is Mark, her husband. Yes, and our phones went dead.
+Yes, Art. This is Mark, her husband.
+
+[01:59:57] Art Bell:  
+Yes.
+
+[01:59:57] Caller 16 (Barbara and Mark):  
+And our phones went dead.
 
 [02:00:00] Art Bell:  
 Your phones went dead.

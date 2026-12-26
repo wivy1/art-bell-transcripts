@@ -1999,10 +1999,10 @@ Child.
 Yes.
 
 [01:41:04] Caller 20 (Jim):  
-And if they were single, I just used $5,000. You know, for a single person, I just they got a five thousand deduction. How? I
+And if they were single, I just used $5,000. You know, for a single person, I just they got a five thousand deduction. How... you know...
 
 [01:41:13] Art Bell:  
-Thought they would get a $13,000.
+I thought they would get a $13,000.
 
 [01:41:15] Caller 20 (Jim):  
 Pardon?
@@ -2011,10 +2011,10 @@ Pardon?
 Single person would get thirteen thousand, right?
 
 [01:41:18] Caller 20 (Jim):  
-No,
+No, five.
 
 [01:41:19] Art Bell:  
-Five. Single deduction for themselves and five for the children. Isn't that what you just said?
+Single deduction for themselves and five for the children. Isn't that what you just said?
 
 [01:41:24] Caller 20 (Jim):  
 No, a married couple gets thirteen thousand.
@@ -2026,7 +2026,13 @@ Oh, I see. All right.
 Two people.
 
 [01:41:29] Art Bell:  
-All right, so. Okay, so the bottom line is.
+All right, so...
+
+[01:41:30] Caller 20 (Jim):  
+Because they're married.
+
+[01:41:31] Art Bell:  
+Okay, so the bottom line is...
 
 [01:41:32] Caller 20 (Jim):  
 The bottom line was. The people that make the most money paid less taxes than current, and the people that are every single one of them went up. Who was in? Actually, it's an extreme. It's. My dog's barking.
@@ -3147,10 +3153,10 @@ I guess it couldn't hurt, but people seem to run to gold. And if you look at the
 That's true, but I mean, you know, for availability to have something that you can
 
 [02:34:24] Art Bell:  
-Say you
+I hear you.
 
 [02:34:25] Caller 32:  
-Might want to have some silver around.
+Say you might want to have some silver around as well.
 
 [02:34:26] Art Bell:  
 No, that's right. I'm sure you do. Thank you very much. That's well said. If things really went to hell, gold would be the coin of the realm, or whatever it is we had left. Gold has survived through the ages and will continue to. For as long as man has been trading with man, gold has been it. Now, don't translate that to mean I think we ought to go back to the gold standard. We are past that now. But I still believe in gold, for the individual, for your own protection. Turning into a big, big free commercial for North American Trading here, but it really is true. North American Trading or anybody else. It's a safety thing. Now, when you buy gold coins, there are several ways you can buy them. You can buy them for their numismatic value, a very high quality uncirculated gold coin, or you can buy kind of a scungy coin. And personally, for those who just want to hold gold, that's what I recommend. Buy a scungy coin. Doesn't matter. An ounce of gold is an ounce of gold, unless you are most particularly interested in the numismatic or collectible value. What you really want is an ounce of gold. Are you following me? So, if you buy kind of a scungy coin, you're going to buy it at very close to or just above the actual price of an ounce of gold. You'll get a little bit of numismatic value, but basically you're getting an ounce of gold. Are we tracking here? First-time caller line, you're on the air. Hi.

@@ -1179,19 +1179,25 @@ That's right.
 Guess what?
 
 [02:14:11] Art Bell:  
-What
+What?
 
 [02:14:11] Caller 16 (Chris):  
-Satellite went down? I missed it again.
+Satellite went down. I missed it again.
 
 [02:14:13] Art Bell:  
 Oh no!
 
 [02:14:14] Caller 16 (Chris):  
-It went down about a about an hour and a half into the interview.
+It went down about a about an hour and a half into the interview. So what I would like to do
 
 [02:14:18] Art Bell:  
-So that was the night. Okay, okay. So that was the night that they were getting clobbered near Louisville, right?
+Oh, that was the night...
+
+[02:14:19] Caller 16 (Chris):  
+Is call...
+
+[02:14:19] Art Bell:  
+Well, okay, okay. So that was the night that they were getting clobbered near Louisville, right?
 
 [02:14:24] Caller 16 (Chris):  
 Yes, sir.

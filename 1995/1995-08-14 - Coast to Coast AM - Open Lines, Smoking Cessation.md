@@ -783,29 +783,38 @@ Yes. Somebody else called. We were just, of course, doing a what-if, but they sa
 [00:58:19] Caller 13 (Bob):  
 That would be. I'm sure CNN would cover that too.
 
-[00:58:22] Caller 13 (Bob):  
-Absolutely. Also, if the O.J. Simpson trial ends before the comet hits us, one thing I'm really looking forward to are the interviews by Doug Llewellyn afterwards.
+[00:58:22] Art Bell:  
+Absolutely.
+
+[00:58:23] Caller 13 (Bob):  
+Also, if the O.J. Simpson trial ends before the comet hits us, one thing I'm really looking forward to are the interviews by Doug Llewellyn afterwards.
 
 [00:58:34] Art Bell:  
-Yes, and now to Wolf Blitzer for the latest on the White House from the White House on the comet. On the comet. That's right. And the president would come on and say, "Ladies and gentlemen, there is nothing to worry about. This is not a bad comet. It's going to miss." I mean, it is the one instance I said last week in which you'd want to have President Clinton in the White House, a guy who would tell you anything.
+Yes, and now to Wolf Blitzer for the latest on the White House from the White House on the comet.
+
+[00:58:43] Caller 13 (Bob):  
+On the comet.
+
+[00:58:44] Art Bell:  
+That's right. And the president would come on and say, "Ladies and gentlemen, there is nothing to worry about. This is not a bad comet. It's going to miss." I mean, it is the one instance I said last week in which you'd want to have President Clinton in the White House, a guy who would tell you anything.
 
 [00:59:00] Caller 13 (Bob):  
-Right. And then then we'd see Hillary dressed up in her leather,
+Right. And then then we'd see Hillary dressed up in her leather, having fun with dynamite.
 
-[00:59:04] Art Bell:  
-Having
+[00:59:07] Art Bell:  
+Yeah.
 
-[00:59:04] Caller 13 (Bob):  
-Fun with
-
-[00:59:05] Art Bell:  
-Dynamite.
-
-[00:59:07] Caller 13 (Bob):  
-Yeah. Thank you much. I appreciate it and love listening to your show.
+[00:59:08] Caller 13 (Bob):  
+Art, thank you much. I appreciate it and love listening to your show.
 
 [00:59:10] Art Bell:  
-Before you leave, am I right or wrong about that? Would most guys like to play around with dynamite?
+Before you leave,
+
+[00:59:12] Caller 13 (Bob):  
+Yeah.
+
+[00:59:12] Art Bell:  
+Am I right or wrong about that? Would most guys like to play around with dynamite?
 
 [00:59:18] Caller 13 (Bob):  
 I know I'd like to.

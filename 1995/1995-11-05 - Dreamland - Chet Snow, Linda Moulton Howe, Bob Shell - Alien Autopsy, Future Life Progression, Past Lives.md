@@ -798,13 +798,19 @@ Well, I think it's sort of the question of a self-fulfilling prophecy or not.
 Yes.
 
 [01:09:03] Chet Snow:  
-And I've heard this many times. My take on this is that when we started this research, which was ten, fifteen years ago now, Dr. Wambach started it. No one in the public was talking about these things, and in fact, these were the incidents of literally hundreds of people quite independently that were coming up with this as the scenarios in their unconscious.
+And I've heard this many times. My take on this is that when we started this research, which was ten, fifteen years ago now, Dr. Wambach started it. No one in the public was talking about these things, and in fact, these were the incidents of literally hundreds of people quite independently
+
+[01:09:21] Art Bell:  
+Yes.
+
+[01:09:21] Chet Snow:  
+That were coming up with this as the scenarios in their unconscious.
 
 [01:09:25] Art Bell:  
-I know, but are they, are they
+I know, but are they, are they sort of...
 
 [01:09:27] Chet Snow:  
-Sort of? And so now I see it as not so much that because people are talking about it, we're creating it, but in fact, it is coming to light, and people are becoming aware of it because it is coming so much closer to it. I personally feel that it's very important to look ahead so that you get a glimpse of what might be, and then you can make choices that are informed choices. See, I believe in information. That's my. That's my. I guess Helen Wambach said I have a research bump somewhere up there. I've looked for it. My wife hasn't found it yet, but we're still trying.
+And so, so now I see it as not so much that because people are talking about it, we're creating it, but in fact, it is coming to light, and people are becoming aware of it because it is coming so much closer to it. I personally feel that it's very important to look ahead so that you get a glimpse of what might be, and then you can make choices that are informed choices. See, I believe in information. That's my. That's my. I guess Helen Wambach said I have a research bump somewhere up there. I've looked for it. My wife hasn't found it yet, but we're still trying.
 
 [01:10:01] Art Bell:  
 All right, west of the Rockies, you're on the air with Doctor Snow. Hi.

@@ -256,11 +256,8 @@ Elizabeth, when say these thirty-nine, actually in America, in the last year we 
 [00:29:53] Elizabeth Clare Prophet:  
 The soul of the deceased is is stuck where what is the saying that goes? Wherever we are, that's where we lie. You know, in a conclusion, after a fashion.
 
-[00:30:11] Elizabeth Clare Prophet:  
-So
-
-[00:30:11] Art Bell:  
-A kind of
+[00:30:10] Art Bell:  
+Hmm. So, a kind of...
 
 [00:30:12] Elizabeth Clare Prophet:  
 What we're saying here is, is the soul is sealed in the seat of the soul chakra, and that soul must move to gain her immortality. These individuals need to have their loved ones and all of us pray for them to get out of this level where they are stuck and into a realm of the heaven world where they can learn what went wrong, why it went wrong, and how not to do it again. The next time you have an opportunity to once again be born through a mother and have life again.
@@ -284,10 +281,10 @@ You have in Montana, Elizabeth built. What do you have there? What do you say yo
 We have a community, which is the community of the Holy Spirit, and we produce our publications and our teachings. We have a center where we nourish our churches throughout the world.
 
 [00:32:19] Art Bell:  
-We're
+Mm-hmm.
 
 [00:32:20] Elizabeth Clare Prophet:  
-Located all over the world, and we publish our books. We nurture those who are in our centers around the world, and it's an ongoing mission to bring the lost teachings of Jesus Christ into the Aquarian Age, and to learn from Saint Germain, the Hierarch of the Aquarian Age, how to use the Violet Flame to transmute our karma.
+We're located all over the world, and we publish our books. We nurture those who are in our centers around the world, and it's an ongoing mission to bring the lost teachings of Jesus Christ into the Aquarian Age, and to learn from Saint Germain, the Hierarch of the Aquarian Age, how to use the Violet Flame to transmute our karma.
 
 [00:32:43] Art Bell:  
 When does the Aquarian Age begin?
@@ -602,10 +599,10 @@ Why have you decided to go back on the circuit? To go back on the air? You've wr
 Yes,
 
 [01:00:31] Art Bell:  
-I've
+And...
 
 [01:00:32] Elizabeth Clare Prophet:  
-Written my book.
+I've written my book.
 
 [01:00:32] Art Bell:  
 And suddenly you're very public again. What changed? Why did you decide to do that?
@@ -689,10 +686,10 @@ Well, that's an interesting question. Yes, how how do you know where you are in 
 Are you saying, are you talking about a brand new soul
 
 [01:09:34] Art Bell:  
-That
+Yes.
 
 [01:09:34] Elizabeth Clare Prophet:  
-Hasn't incarnated before, versus someone who's been here thousands of years?
+That hasn't incarnated before, versus someone who's been here thousands of years?
 
 [01:09:37] Art Bell:  
 Yeah, sure. Have I been around a lot of times previously, or am I relatively new at all this? What? How would you know?
@@ -842,10 +839,10 @@ Yes.
 And I started studying them, and I found them to be very full of very loving energy, and I think very spiritual, and I found there was ways in which there was much to learn about why, what the purpose of life is, and you know it's too bad that we have to try to put Mrs. Prophet through some kind of sieve and litmus test about you know are you crazy and do you have a cult and do they do suicides and drugs and this and that because I think the media has specialized in perversity and the story about Mary Baker Eddy is similar because when she discovered you know Christian Science which said you know people can heal themselves Jesus healed himself and therefore you can too and she taught that she was attacked from every single quarter
 
 [01:20:12] Art Bell:  
-On
+Of course.
 
 [01:20:12] Caller 4:  
-Her. It seems like we're in a spiritual warfare. warfare, where people are attacked if they have a message of love and healing, and they just want to help others. Because it seems like this seems to be the dawn of the real hardening of heart. It's warned in the Bible that you know the worst thing is the hardening of heart, and we all seem to be getting that way toward one another because of media sensationalism. So, you know, I would like to ask Mrs. Prophet, you know, what she would recommend is a book which someone might go to the bookstore and pick up just to investigate what your teachings are. Which book do you think they could start with?
+On earth. It seems like we're in a spiritual warfare where people are attacked if they have a message of love and healing, and they just want to help others. Because it seems like this seems to be the dawn of the real hardening of heart. It's warned in the Bible that you know the worst thing is the hardening of heart, and we all seem to be getting that way toward one another because of media sensationalism. So, you know, I would like to ask Mrs. Prophet, you know, what she would recommend is a book which someone might go to the bookstore and pick up just to investigate what your teachings are. Which book do you think they could start with?
 
 [01:20:52] Art Bell:  
 All right, that's a good question. You have written many books. Which would you recommend as a beginner?
@@ -1916,10 +1913,10 @@ Well, I have to say that myself. I lived in North Carolina for a couple of years
 Well, actually, Elizabeth Clare Prophet was a lot more positive about where all this is going than I am.
 
 [02:36:32] Caller 23 (Rick):  
-I'm
+Uh-huh.
 
 [02:36:32] Art Bell:  
-Afraid I'm not that positive. I think we've passed the point of no return.
+I'm afraid I'm not that positive. I think we've passed the point of no return.
 
 [02:36:37] Caller 23 (Rick):  
 Right, like with the planes.
@@ -1928,28 +1925,46 @@ Right, like with the planes.
 Yep, yep, yep. I do, and that doesn't mean the end of the world. As I keep telling everybody, it just means we're going to have a change, and I think that thank you very much that I've documented that. Again, book plug, book plug. This is really important to me. This is really important to me. I didn't write this book to make a bunch of money. If it makes money, fine. You know, authors don't make a lot of money in books. I wrote this book because I wanted you to know. I wanted to document for you carefully exactly what I've been telling you. And I'm not a Native American, but I do believe that we are pushing Mother Earth, and she's getting ready to push back. As a matter of fact, the first pressure can be felt all around us, in every area of human endeavor. Socially, we talked about the blank-eyed little kids that are killing each other at an ever-increasing rate. Violence among our young is just absolutely going through the roof. Down a little bit, did you know, for adults, but going way up among the young. Why do you suppose that might be? Way up. That's where we've got our problem. Drug use among the young, way up. Economically, look down a few years, and you'll see what's going to happen. I describe it in the book. Politically, my God, what a mess! I view both present political parties as hopeless disasters, crippled by scandal and by meaningless debate. And I could go on and on and on, and I do in this book. That was the whole point of the book, and it's all quite well documented. Is it simply a product of modern media? In other words, we're hearing more about it. That's the argument detractors would make of what I believe. Well, my book will prove to you that indeed it is not simply more mass communication. That this trending, this quickening, is very real, absolutely real, and occurring now. We're in the middle of it now. And that's why I wrote this book. It's important to me. It's really important to me, and I think it's important to everybody. And I'm not a prophet, so I sure can't tell you what's coming. I can only tell you something is. A change is on the way. And when you have read this, you will be convinced. Again, my book is called The Quickening. West of the Rockies, you're on the air. Hi.
 
 [02:39:52] Caller 24 (Charlie):  
-Good morning, Art. Good morning, sir. This is Charlie calling from Medford. Yes, sir. And I just want to make a little comment here, real quick, about if you've been watching any of your local network news on TV lately in the past two or three days about that missing bomber,
+Good morning, Art.
+
+[02:39:53] Art Bell:  
+Good morning, sir.
+
+[02:39:54] Caller 24 (Charlie):  
+This is Charlie calling from Medford.
+
+[02:39:55] Art Bell:  
+Yes, sir.
+
+[02:39:55] Caller 24 (Charlie):  
+And I just want to make a little comment here, real quick, about if you've been watching any of your local network news on TV lately in the past two or three days about that missing bomber,
 
 [02:40:06] Art Bell:  
-Ah, the A-10. Uh-huh.
+Ah, the A-10.
 
 [02:40:07] Caller 24 (Charlie):  
-Have you noticed how you know even our local channels here in the Medford area are dropping little insidious little hints that this guy has just up and flown the coop with the plane?
+Uh-huh. Have you noticed how you know even our local channels here in the Medford area are dropping little insidious little hints that this guy has just up and flown the coop with the plane?
 
 [02:40:18] Art Bell:  
-Sure,
-
-[02:40:19] Caller 24 (Charlie):  
-Broken arrow
-
-[02:40:19] Art Bell:  
-Kind of
+Sure, broken arrow kind of deal.
 
 [02:40:20] Caller 24 (Charlie):  
-Deal. Oh yeah, they're just dropping these insidious little hints and they're slowly brainwashing the general public. Now, when they find the plane, if it winds up being a crash or down airplane for whatever reason, they're going to still be saying he was trying to fly it to Outer Mongolia somewhere and trying to make him out to be some sort of a crook. And well, what if something did go wrong? You know what the heck? This is the way our media is going anymore.
+Oh yeah, they're just dropping these insidious little hints and they're slowly brainwashing the general public. Now, when they find the plane, if it winds up being a crash or down airplane for whatever reason, they're going to still be saying he was trying to fly it to Outer Mongolia somewhere and trying to make him out to be some sort of a crook. And well, what if something did go wrong? You know what the heck? This is the way our media is going anymore.
 
 [02:40:43] Art Bell:  
-Well, that's because it's that, sir. That's sir, sir, sir, sir, sir. That's because it's a sexy story to tell. Now, now, now, listen to me for a moment. For some reason or another, he was in the mountainous area of Colorado. If his airplane went down in the mountains of Colorado, it may be arguably years if it crashed before the crash site is ever located.
+Well, that's because it's that, sir. That's sir, sir, sir, sir, sir. That's because it's a sexy story to tell.
+
+[02:40:53] Caller 24 (Charlie):  
+And they're...
+
+[02:40:53] Art Bell:  
+Now, now, now, listen to me for a moment.
+
+[02:40:55] Caller 24 (Charlie):  
+Go ahead.
+
+[02:40:55] Art Bell:  
+For some reason or another, he was in the mountainous area of Colorado. If his airplane went down in the mountains of Colorado, it may be arguably years if it crashed before the crash site is ever located.
 
 [02:41:11] Caller 24 (Charlie):  
 Oh, for sure.

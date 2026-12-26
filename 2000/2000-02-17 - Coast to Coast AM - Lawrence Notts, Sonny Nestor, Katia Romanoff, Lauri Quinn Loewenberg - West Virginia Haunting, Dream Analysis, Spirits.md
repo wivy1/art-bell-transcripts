@@ -2513,19 +2513,25 @@ But he had to ask the spirits for permission.
 No, he didn't ask anybody. He just signed a contract.
 
 [02:30:35] Caller 5:  
-So, that was one of the things I wanted to say on that point was that he basically is getting what he deserves, according to what the spirits believe in. You
+So, that was one of the things I wanted to say on that point was that he basically is getting what he deserves, according to what the spirits believe in.
 
 [02:30:45] Art Bell:  
-know,
+You know, though...
 
 [02:30:46] Katia Romanoff:  
-too bad. Too bad those who destroy the rainforest, as we speak, you know, a football field every second of the rainforest is getting.
+Too bad. Too bad those who destroy the rainforest, as we speak, you know, a football field every second of the rainforest is getting.
 
 [02:30:53] Art Bell:  
 What they deserve?
 
 [02:30:54] Katia Romanoff:  
-Yeah. Too bad. They're.
+Yeah.
+
+[02:30:54] Caller 5:  
+Yeah, they probably...
+
+[02:30:55] Katia Romanoff:  
+Too bad they're not...
 
 [02:30:55] Art Bell:  
 You know, I think in the case of this man, that's a little unfair because at the time that he signed the contract to have the land cleared, he didn't know what had been there.

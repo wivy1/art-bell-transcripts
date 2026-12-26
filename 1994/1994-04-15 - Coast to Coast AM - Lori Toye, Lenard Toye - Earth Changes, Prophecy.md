@@ -114,16 +114,13 @@ And that dream was a point of departure for me.
 Well, what unnerved me, Lori, was looking at this map. We discussed for just a moment before airtime, the ancient prophecies business on NBC. You saw that?
 
 [00:09:30] Lori Toye:  
-Yeah, I saw part of it. I didn't see all of it.
+Uh-huh. Yeah, I saw part of it. I didn't see all of it.
 
 [00:09:33] Art Bell:  
 Okay. Well,
 
-[00:09:34] Unknown Speaker 2:  
-The
-
 [00:09:34] Lori Toye:  
-KLN.
+At the tail end.
 
 [00:09:35] Art Bell:  
 Yeah, a lot of the prophecy regarding Earth change paralleled exactly what I see on this map, and that unnerved me a little bit. How detailed were your dreams?
@@ -1143,10 +1140,10 @@ Did you see your own death?
 Ah, yeah, yeah. Basically, I'm in some sort of a I call kind of a socialistic of facility for the elderly, and I'm it's like 2004 deal. I've been certain of 2004 for a long time.
 
 [01:16:06] Art Bell:  
-All right, sir. Thank you, Lori. Do a lot of people experience prophecy? Do you think or
+All right, sir. Thank you. Lori, do a lot of people experience prophecy, do you think? Or is it...
 
 [01:16:14] Lori Toye:  
-Thousands of them do thousands? And in the course of time, I've worked with this for six years, which is really just a small amount of time. We get letters in every day. People talking about the same experiences I've had, either dreams, visions, out-of-body experience, something given to them in meditation, very much as this man shared with us.
+Thousands of them do. Thousands. And in the course of time, I've worked with this for six years, which is really just a small amount of time. We get letters in every day. People talking about the same experiences I've had, either dreams, visions, out-of-body experience, something given to them in meditation, very much as this man shared with us.
 
 This is a very common thing, and I think where we're at now in terms of evolution or science is that we're just starting to tap into the full potential of what we are, of what we carry within us, and and we're always calling it quote unquote psychic, or we're always labeling and putting it into that area when when.
 

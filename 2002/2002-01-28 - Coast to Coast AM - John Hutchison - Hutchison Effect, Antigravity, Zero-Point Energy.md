@@ -107,25 +107,25 @@ When I was activating the electrostatics and also the Tesla coil machinery and t
 Okay.
 
 [00:05:50] John Hutchison:  
-And I was using also RF generation equipment at four five five kilohertz. At four point, I'm sorry. Say again. Sorry, four five five, four hundred
+And I was using also RF generation equipment at four five five kilohertz.
+
+[00:05:57] Art Bell:  
+At four point... I'm sorry, say again?
+
+[00:05:59] John Hutchison:  
+Sorry, four five five?
 
 [00:06:02] Art Bell:  
-And fifty-five kilohertz.
+Four hundred and fifty-five kilohertz?
 
-[00:06:03] John Hutchison:  
-Yeah,
+[00:06:02] John Hutchison:  
+Hertz. Yeah.
 
 [00:06:03] Art Bell:  
-That's
+That's the IF frequency of most broadcast radios.
 
-[00:06:04] John Hutchison:  
-The
-
-[00:06:04] Art Bell:  
-Ion frequency
-
-[00:06:06] John Hutchison:  
-Of most broadcast radios. That's right. And playing with these fields, I always was playing with something like that, even prior to the Tesla interest.
+[00:06:07] John Hutchison:  
+That's right. And playing with these fields, I always was playing with something like that, even prior to the Tesla interest.
 
 [00:06:16] Art Bell:  
 Now, I'm just curious. Before we move on, are you aware that the alleged Philadelphia experiment, which used large electromagnetic fields and rotating RF fields, actually actually has a lot of parallels to what you're talking to me about right now?
@@ -1774,10 +1774,10 @@ John,
 That's an interesting one there. What came to my mind was an old movie by Fred Astaire where he was tap dancing on the walls of the building. Is that what you mean?
 
 [01:30:35] Caller 6 (Steve):  
-Yeah, well, something similar to that. But now here's the thing: look, I wasn't there, so I don't know. But here's another thing that I considered: is it possible that your laboratory was located on one of the planet's ley lines or near one of the planet's ley lines, so that that helped the effect that you are trying to create. Is it
+Yeah, well, something similar to that. But now here's the thing: look, I wasn't there, so I don't know. But here's another thing that I considered: is it possible that your laboratory was located on one of the planet's ley lines or near one of the planet's ley lines, so that that helped the effect that you are trying to create? Is it possible to...
 
 [01:30:51] Art Bell:  
-Possible? That's a really, really good question. Hold it right there, John. What about that? Is it true that it might work in some places and not other places?
+Yeah, that's a really, really good question. Hold it right there, John. What about that? Is it true that it might work in some places and not other places?
 
 [01:31:00] John Hutchison:  
 No, it seemed to work in all different locations. There's about five different locations where the laboratory was in the Greater Vancouver area.
