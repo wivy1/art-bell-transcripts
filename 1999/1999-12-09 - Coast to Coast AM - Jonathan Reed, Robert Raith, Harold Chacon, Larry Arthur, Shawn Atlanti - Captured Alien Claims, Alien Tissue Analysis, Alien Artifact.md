@@ -754,16 +754,16 @@ Doctor, doctor, I'm just a layman, so I'm going to ask a layman like question in
 Okay. In terms of the technology that humanity has right now,
 
 [01:14:42] Art Bell:  
-Yes, yes,
+Yes, yes.
 
 [01:14:44] Harold Chacon:  
-We can deal with genes. Yeah, we can open DNA strands. But as you know, even the human genome is not completely set right now. So we don't even know our own DNA system completely. We cannot say actually all how many how many genes we have working for certain situations in our body. So it's very difficult right now to tamper something like this. It's very it would be very difficult to add a chromosome
+We can deal with genes. Yeah, we can open DNA strands. But as you know, even the human genome is not completely set right now. So we don't even know our own DNA system completely. We cannot say actually all- how many genes we have working for certain situations in our body. So it's very difficult right now to tamper something like this. It's very- it would be very difficult to add a chromosome-
 
 [01:15:14] Art Bell:  
-Right
+Right.
 
 [01:15:14] Harold Chacon:  
-To a cell and keep it alive and and especially a chromosome because you have to link them all together. Chromosomes they react to specific metabolic reactions in the body. So for right now, I would say that for humanity, it's impossible.
+To a cell and keep it alive. And especially a chromosome, because you have to link them all together. Chromosomes, they react to specific metabolic reactions in the body. So for right now, I would say that for humanity, it's impossible.
 
 [01:15:30] Art Bell:  
 All right,
@@ -2708,25 +2708,46 @@ And that's exactly what we have here. Another case where, and people say, "Well,
 Well, I think let me tell you two something. I think one of the reasons you get a very angry reaction to your story is because it's so well documented. In other words, most stories of this kind are just sort of told, and you you've got to believe this, you've got to believe a description, you've got to believe this or that. With your story, you've got photographs, you've got physical evidence, you've got witnesses, you've got a lot, and and and so it's such a strong story that for those who don't believe in this sort of thing, they get angry.
 
 [03:09:37] Robert Raith:  
-They get absolutely furious because they're grasping at fumes. What was that fax that that came over your show the other day when Richard was on your show about well this can't be real Richard has too much information
+They get absolutely furious because they're grasping at fumes. What was that fax that came over your show the other day when Richard was on your show about, "Well, this can't be real. Richard has too much information"?
 
 [03:09:49] Art Bell:  
-Yeah
+Yeah.
 
 [03:09:50] Robert Raith:  
-And the same thing with the photographs the photographs are too clear were blurry
+And the same thing with the photographs.
+
+[03:09:50] Jonathan Reed:  
+Right, and these photographs, these photographs are too clear.
+
+[03:09:52] Robert Raith:  
+Well, if the photographs were blurry-
 
 [03:09:55] Art Bell:  
-That's another thing
+That's another thing.
 
 [03:09:56] Robert Raith:  
-Absolutely
+Absolutely asinine.
 
 [03:09:57] Art Bell:  
-That's another thing you put a photograph up on the website of a UFO and a lot of times people take pictures of UFOs that do come out blurry because they're scared they're in shock you know they don't get a good photograph well in your case you got very clear photographs and so what's the complaint what's the bitch they're too clear too clear
+That's another thing. You put a photograph up on the website of a UFO, and a lot of times people take pictures of UFOs that do come out blurry because they're scared, they're in shock, you know, they don't get a good photograph. Well, in your case you got very clear photographs, and so what's the complaint? What's the bitch? They're too clear!
+
+[03:10:15] Robert Raith:  
+Too clear. And, you know, for-
 
 [03:10:16] Jonathan Reed:  
-I want to say something in reality though we have had 90% positive reinforcing support from thousands I mean thousands of emailers and your listeners, Art. We have dedicated the book to you and your listeners.
+Right. I want to say something. In reality, though, we have had 90% positive,
+
+[03:10:23] Robert Raith:  
+Oh, absolutely.
+
+[03:10:24] Jonathan Reed:  
+Reinforcing support from thousands-
+
+[03:10:27] Art Bell:  
+Oh, I know.
+
+[03:10:27] Jonathan Reed:  
+I mean thousands of emailers and your listeners, Art. We have dedicated the book to you and your listeners.
 
 [03:10:36] Art Bell:  
 Oh, I didn't know that.

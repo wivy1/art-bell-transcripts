@@ -971,37 +971,37 @@ No, I wouldn't.
 Well, when you see the video, I will show you the blank frame. I will take you through the catalogs and show you side by side comparisons, and then I come up on the actual picture, which the number is AS10-32-4822, and then I turn on the picture, and it's absolutely stunning. There's nothing wrong with it except there are things on the picture that NASA never got around to telling us about.
 
 [00:58:28] Art Bell:  
-Telling us about? Calling our attention to
+Telling us about. Calling our attention to.
 
 [00:58:31] Richard C. Hoagland:  
-Yeah
+Yeah.
 
 [00:58:32] Art Bell:  
-Well
+Well-
 
 [00:58:32] Richard C. Hoagland:  
-Now the even more interesting thing is we began to go in through this process in depth and I began to order the same frames from Houston and from other archives
+Now, the even more interesting thing is we began to go in through this process in depth, and I began to order the same frames from Houston and from other archives.
 
 [00:58:41] Art Bell:  
-Sure
+Sure.
 
 [00:58:42] Richard C. Hoagland:  
-Guess what? Things change. There are several 4822s
+Guess what? Things change. There are several 4822s.
 
 [00:58:48] Art Bell:  
-Oh my
+Oh, my.
 
 [00:58:49] Richard C. Hoagland:  
-And some of them have things on them that others don't and some of them have brilliant specular reflections caused by planar surfaces that are literally a mile square
+And some of them have things on them that others don't, and some of them have brilliant specular reflections caused by planar surfaces that are literally a mile square.
 
 [00:59:02] Art Bell:  
-A mile square
+A mile square?
 
 [00:59:03] Richard C. Hoagland:  
-Mile square, rough calculation. Have you ever flown past New York or Los Angeles at sunset or any major city
+A mile square. Rough calculation. Have you ever flown past New York or Los Angeles at sunset or any major city?
 
 [00:59:11] Art Bell:  
-Yes
+Yes.
 
 [00:59:12] Richard C. Hoagland:  
 And you've seen the brilliant reflections of the skyscrapers and all those glass buildings now with parallel, you know, windows that form mirrors at sunset at the right angle?

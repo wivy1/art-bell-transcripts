@@ -107,28 +107,37 @@ Right, right. That's what it was then, and that's in the Minuteman system. The o
 All right. Is it the old picture? Is it like in the movies, Robert, where you wear a gun, the other guy wears a gun, you've got to put in keys simultaneously and turn them? I mean, is the movie depiction of the way it is roughly correct?
 
 [00:05:13] Robert Salas:  
-Again, we're talking back 1967 period time
+Again, we're talking back 1967 period time.
 
 [00:05:16] Art Bell:  
-Right
+Right.
 
-[00:05:18] Unknown Speaker 2:  
-Yeah
+[00:05:18] Robert Salas:  
+Yeah, we wore weapons down there and we had keys, and-
 
-[00:05:19] Robert Salas:  
-We wore weapons down there and we had keys and and you know all all of this I believe is public information
+[00:05:24] Art Bell:  
+Mm-hmm.
+
+[00:05:25] Robert Salas:  
+And, you know, all of this, I believe, is public information.
 
 [00:05:32] Art Bell:  
-Correct
+Correct.
 
 [00:05:33] Robert Salas:  
-I've seen photographs of what the LCFs or LCCs look look like down there and they're very accurate
+I've seen photographs of what the LCFs or LCCs look like down there, and they're very accurate.
 
 [00:05:41] Art Bell:  
-Right I'm going to try and ask you about you know if I refer to Hollywood then you can either tell me something is right or wrong I certainly don't want to ask you anything and be very careful don't say anything that that you ought not say
+Right. I'm going to try and ask you about- you know, if I refer to Hollywood, then you can either tell me something is right or wrong. I certainly don't want to ask you anything, and be very careful. Don't say anything that-
+
+[00:05:52] Robert Salas:  
+Right.
+
+[00:05:53] Art Bell:  
+That you ought not say.
 
 [00:05:54] Robert Salas:  
-Right
+Right.
 
 [00:05:54] Art Bell:  
 I am curious and I've got to ask before we get onto the body of the story here. I was always captivated. I guess is the right word, by the amount of responsibility that somebody like yourself would have had down in a launch command center. And what were the psychological pressures like? Is it that you are so trained that you would just automatically do what you're supposed to do, or do you constantly, in your own mind, agonize over what you might have to do if your job description ever was called on?
